@@ -11,7 +11,10 @@
     "generar:audio": "python3 scripts/generar_audio.py",
     "generar:texturas": "python3 scripts/generar_texturas.py",
     "typecheck": "tsc --noEmit && tsc --noEmit -p scripts",
-    "reglas": "tsx scripts/reglas.ts"
+    "reglas": "tsx scripts/reglas.ts",
+    "recursos:subir": "node scripts/recursos.mjs subir",
+    "recursos:bajar": "node scripts/recursos.mjs bajar",
+    "recursos:estado": "node scripts/recursos.mjs estado"
   },
   "dependencies": {
     "@react-three/drei": "10.7.9",

@@ -57,7 +57,7 @@ No tienen excepción.
    propio. Origen y licencia de cada asset en `fuentes.md`.
 4. **Nada de plantillas clonadas.** Cada video tiene al menos una secuencia visual pensada para su
    tema. La plantilla es gramática, no molde.
-5. **Archivos pesados fuera de git.** La voz grabada (WAV), las imágenes pesadas y `out/` están en
+5. **Archivos pesados fuera de git, en Cloudflare R2** (bucket `historia-recursos`, decidido por Gerson el 2026-11-28; `npm run recursos:subir` / `recursos:bajar`, con el manifiesto `recursos/manifiesto.json` en git). La voz grabada (WAV), las imágenes pesadas y `out/` están en
    `.gitignore` (excepción: SVG, JSON, fuentes tipográficas y el audio chico: el sintetizado, la
    música ya recortada a la escena en MP3, a 128–192 kb/s y 2 MB o menos por escena, y la narración
    de ElevenLabs en MP3 en `voz/`. Los WAV originales de Suno y sus stems quedan fuera, en

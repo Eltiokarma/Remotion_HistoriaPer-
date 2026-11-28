@@ -1,0 +1,290 @@
+{
+  "bucket": "historia-recursos",
+  "archivos": {
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/comprador-a-toma-folio.png": {
+      "sha256": "6d6e866b2274994be1768c8114191fd551188c5a3144aa7145025830cfb8e83a",
+      "bytes": 2020504,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/comprador-b-entrega-sobre.png": {
+      "sha256": "7c77fab052c768216af72053424561d8879e12336249b0d1d3ff67067caad698",
+      "bytes": 1990258,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-archivo.png": {
+      "sha256": "410a9140ecb97009fab3b296447b8dee098343bd49c6ac18fce08512b685dc75",
+      "bytes": 5530462,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-limpio-chincha.png": {
+      "sha256": "ffe189a87753108c61fad548a63c475ba99a4e674db0364dff28f16367010f84",
+      "bytes": 3159583,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png": {
+      "sha256": "8a0c0536df0bc969fc7ab5e32424b7754bb36048ecb0a2d9494a08a95600a0c7",
+      "bytes": 4829162,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-historiador.png": {
+      "sha256": "15b06f58751166c6b446f27efeeb321065f77aa6f6731ae1ae05f7b1b3dee457",
+      "bytes": 4208522,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/funcionario-revisa-reclamo.png": {
+      "sha256": "c5da4ce403753b1f3609d32a93477c5bb0b17fbfeff3fc020510c8e9ab53d16e",
+      "bytes": 2242341,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/intermediario-explica-tramite.png": {
+      "sha256": "38d75e3f40bd58c62aca71c70b6f73fcc2d82f779d9120861691e7a006170781",
+      "bytes": 2105538,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-01-saco-guano-abierto.png": {
+      "sha256": "5a3f57ceb50a56e08c26d2376ee8eddaab675924be8a99e2462a600292cc7ca5",
+      "bytes": 2418789,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-02-saco-guano-cerrado.png": {
+      "sha256": "8376eb5e4ea73859aa793450151bbba7191dcde86947d6521c0fbc2e77cbfada",
+      "bytes": 2358836,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-03-folio-reclamo-pestana-roja.png": {
+      "sha256": "3c2018f5558d2f1c86095829c7e7a530a35dda0d7e3976693004bc3228c8cbe6",
+      "bytes": 3205183,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png": {
+      "sha256": "97725867c0dbab49a57ede6ca5f90e1479462b65b9116e8bb74d212dfe0c93ac",
+      "bytes": 3334638,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-05-pila-vales.png": {
+      "sha256": "f588dfbd2a34ca02704d2f587ef4bd9dba814ba8cb04e35dda9598b44af14772",
+      "bytes": 3552300,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-06-sobre-pago.png": {
+      "sha256": "b4ea7ec2df5e9f197e1afe794b84f7e5b1d4a3deb159141ed8f603c19fa46b3c",
+      "bytes": 2884137,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-07-carpeta-abierta.png": {
+      "sha256": "5a469d5cc23c07a39afbd09f5974804f8ddb398c1d93e22590587e7b42e44546",
+      "bytes": 3239336,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-07-carpeta-cerrada.png": {
+      "sha256": "a57e0b07391a174e8294bfce8274da746ceb350b460bbf61644271d412fa94a1",
+      "bytes": 3541036,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-08-libro-ley-abierto.png": {
+      "sha256": "bca92bd58ba6334008f27cb47c75d843005e89d090d4b33b279e104cb076415f",
+      "bytes": 2832305,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png": {
+      "sha256": "17e40ea236b3a3aaa6521e111ca564edc2e6c9523b8d6bc13476deb66fbcc4d3",
+      "bytes": 2773494,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-10-bono-deuda-externa.png": {
+      "sha256": "4eef9f435652ffdd67c086ec65c6a7bc4b61699392ad125d3915151abadee039",
+      "bytes": 3303787,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-11-pagina-periodico.png": {
+      "sha256": "ea811c6a63b65586046a059242bae48374eecd77e2544c4c693996fe87582702",
+      "bytes": 3779649,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png": {
+      "sha256": "ad86a2929fc5bc0a53c6b3a0c3c21c71b44268f1d5c6feda5809fe89c059a8ef",
+      "bytes": 3123464,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-13-carta-elias.png": {
+      "sha256": "823d6d39afece33c2ccdf165bb78c7985654adfca59dd5c13d5d07cb56130d7f",
+      "bytes": 2527477,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-14-oficio-echenique.png": {
+      "sha256": "3c8bcb1994c5e2c60caf923b9d99ee34e96beb7143ba5a8e796f0fe9db7db591",
+      "bytes": 2850245,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-15-recibo-novoa.png": {
+      "sha256": "89eaa46c103ddc6dfbc185672716a1717f0e5bd0f3a036e9d1d9e8171e81f125",
+      "bytes": 1441454,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-16-sello-papel-sellado.png": {
+      "sha256": "b6348b3dec708ebe6b617b7758cecf10d59402b8fe2bb24311e41166e82f9438",
+      "bytes": 605753,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-islas.png": {
+      "sha256": "400bca0e3fd842fb4b3e67c23d91c568e0213af5b319ff90ac13a8484e072fdd",
+      "bytes": 2368851,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-mar.png": {
+      "sha256": "27a7fff25b984e8ba07abe1dae3c5a4e2756ffe1ce34db936d5b29371966f23d",
+      "bytes": 4134144,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png": {
+      "sha256": "db8cb031d3f1ef82d8aa89ac3872660983362d1b810069f93329f65300f33b9f",
+      "bytes": 2837431,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-08-estado.png": {
+      "sha256": "07741d6829498a87d284e1d0aa9eb8ef16390237e3c6046ba99d0757bf0ea1c3",
+      "bytes": 3285685,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/plano-completo-chincha.png": {
+      "sha256": "e6c6aba05615eb6bd255e58285eac849752305209ec6f79c83d4c60082945747",
+      "bytes": 3803441,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/reclamante-a-ofrece-folio.png": {
+      "sha256": "434f45f2b33f8b0e37055e5c67009a66e1c64d0341f6fa8e1a500bf2a6ffecab",
+      "bytes": 2152484,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/reclamante-b-recibe-pago.png": {
+      "sha256": "104e2c15d21e2471bc0b5d9929f15b8644717a9280c968022848ad5167c7d049",
+      "bytes": 2047072,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/reclamante-recibe-vale.png": {
+      "sha256": "b3db5f4a36a4c8d4dacee196f05b362ee029f58aa3c28e13cbcdac39e48046f9",
+      "bytes": 2103686,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/textura-papel-grabado.png": {
+      "sha256": "ca423975faadd220ca922f66a0407f566d5f3115992ab511aa81ea2d583af20a",
+      "bytes": 2635474,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-1b-vierte-guano.png": {
+      "sha256": "06d8321305e5fe77fbb7d8401c02ce9bb9956214e1f1ef5d0eaacb14c3b1f411",
+      "bytes": 1456856,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-2a-sujeta-saco.png": {
+      "sha256": "a919bc2c51b444636f946d0b9ac4f345935229acd7f06d28f9e1702ea0d175aa",
+      "bytes": 2005367,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-2b-levanta-saco.png": {
+      "sha256": "c931382fa7e1f19e80b378b722a7f421672d31efe391414dd70547da7bf73529",
+      "bytes": 1619353,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-2c-transporta-saco.png": {
+      "sha256": "ce95b5d624825f2f7c735fedf798a26860678ee02606d2dd95f9dcc968093468",
+      "bytes": 1740616,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-grupo-1-pala.png": {
+      "sha256": "211797e144a137cd1c3967a213ce20117ac652f72973678ed0de4018fbe2e0aa",
+      "bytes": 194253,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-grupo-2-saco-sombrero.png": {
+      "sha256": "9a4184ae0ff5c408357f5c7ca2da7e2ab9c1d4edc226bc63defd71cd51c58e4c",
+      "bytes": 191627,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-grupo-3-saco-chullo.png": {
+      "sha256": "955a9737a75ba6d7408925d6511bc8991b2bc8f61cd30fa21fe353ee89dd7d40",
+      "bytes": 197376,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-grupo-4-carretilla.png": {
+      "sha256": "aa090b205bb3c5383eb0610b150cd0d22601a07eee09ef3ba699a8f98962921f",
+      "bytes": 273725,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajadores-grupo-fondo.png": {
+      "sha256": "9e2e89212458d1e8dcc0f91364f3cdc1346634c435d50bf5a0929cf4ef849bae",
+      "bytes": 879349,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/grabado-1855-gratitud-de-los-gallinazos.png": {
+      "sha256": "7abcb98929814df928571fff3ef09fba8ed0007f0cb707f78c205cb74057f79d",
+      "bytes": 127724,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/grabado-1859-zamacueca-politica-44.png": {
+      "sha256": "bce9608ff0a240929108270982467267ef48c592928fbc447e962bcbeaabaa0e",
+      "bytes": 162632,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Castilla1.jpg": {
+      "sha256": "7fd6488ba7b2a0d748d7d5bfff7c3575333ec231e4040ba05eb2e6a3f43ae3ed",
+      "bytes": 105937,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Domingo_Elias.jpg": {
+      "sha256": "b58c382036ee8aaef860308ca840d57ee48cc3c9b151deb159b1d01c6c04a1d1",
+      "bytes": 367673,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Jose_Rufino_Echenique.jpg": {
+      "sha256": "f940fa68873bde88ab074b6a04a42d334393eefc58436ed33031eddb630f9583",
+      "bytes": 374617,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Juan_Crisostomo_Torrico.jpg": {
+      "sha256": "89da2cfe1621d7be79ed8007d748541cc21279f5f931464ffb3355c2950a637d",
+      "bytes": 423390,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Manuel_de_Mendiburu_Bonet.jpg": {
+      "sha256": "b117ab3dbb75015cd3b75a8049de7a49cab788488971c4985f71e3ead3b6211b",
+      "bytes": 41950,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png": {
+      "sha256": "705beb394d0f6e7d950fa8eb6581ce629ec4193a26f53db13642a0679db26a91",
+      "bytes": 1926523,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png": {
+      "sha256": "aa9146c69a1c6b173641193abdd3aa06930e607979b4684c9b2214f15d6b66fc",
+      "bytes": 1980653,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-novoa.png": {
+      "sha256": "e27a043eb43b59d5fb1ed21c975160544a835633f058f1b031cdf14d86b0d703",
+      "bytes": 1390111,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-torrico.png": {
+      "sha256": "eb12522254c632d096ca2fe1447d49a68db6d64afd01c45dd1c5d78851cc8a0b",
+      "bytes": 1891724,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/retrato-echenique.png": {
+      "sha256": "141ac1993e44f104a8b47ee73ce74571b9ef5b40ba4f6229d16bb854f39ed0be",
+      "bytes": 200221,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/retrato-elias.png": {
+      "sha256": "910fce3be728305ee58666c44bc4536c06e10f5e104e9bf3ca7a2c665d89ce57",
+      "bytes": 250040,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/retrato-torrico.png": {
+      "sha256": "dedf20965f5d8f8fe51c309e1bbe809e02d79b4b30b33fc40c0f396192128710",
+      "bytes": 136601,
+      "subido": "2026-11-28"
+    }
+  }
+}

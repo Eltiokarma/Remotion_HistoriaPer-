@@ -157,7 +157,7 @@ Se llamaba Alfonso Quiroz Norris. Nació en Lima, en mil novecientos cincuenta y
 
 De chico fue nadador de competencia: representó al Perú en las categorías infantil y juvenil. [PAUSA 1s]
 
-Marcos Cueto, historiador y amigo suyo desde los quince años, escribió el prólogo de su último libro. [PAUSA 0,5s] Cuenta que esa disciplina de la piscina la llevó después a los archivos. [PAUSA 0,6s] Y lo resume en una sola palabra: [PAUSA 0,5s] inagotable. [PAUSA 2s]
+El prólogo de su último libro lo escribió Marcos Cueto, historiador y amigo suyo desde los quince años. [PAUSA 0,5s] Cuenta que esa disciplina de la piscina la llevó después a los archivos. [PAUSA 0,6s] Y lo resume en una sola palabra: [PAUSA 0,5s] inagotable. [PAUSA 2s]
 
 **Imagen:**
 - «Se llamaba…»: el nombre y los años sobre papel, `ALFONSO W. QUIROZ NORRIS · 1956 — 2013` (`solemne`). Con «Lima», el mapa del Perú que se acerca a Lima, con la ficha `LIMA · 1956 · ≈ 1,4 MILLONES DE HABITANTES (ESTIMADO)`. Es la opción que el director dejó `EN OBSERVACIÓN`, y la cámara baja de país a ciudad porque la fecha necesita un lugar (§2.7).
@@ -328,7 +328,7 @@ Es el pico del episodio. Responde la pregunta de la ESC 3 y trae el giro.
 **VO:**
 Después del guano siguió encontrando escándalos. [PAUSA 0,5s] Y notó algo que escribió en el prefacio de su último libro: en el Perú, la corrupción no era algo esporádico, sino sistémico. [PAUSA 1,5s]
 
-Pero, según escribió, la mayoría de los estudiosos la veía como algo anecdótico, y hasta de cierta utilidad. [PAUSA 1s] En mil novecientos noventa y cinco encontró estudios nuevos sobre cuánto daña la corrupción al crecimiento. [PAUSA 1,2s]
+La mayoría de los estudiosos la veía de otro modo: como algo anecdótico, y hasta de cierta utilidad. [PAUSA 1s] En mil novecientos noventa y cinco encontró estudios nuevos sobre cuánto daña la corrupción al crecimiento. [PAUSA 1,2s]
 
 En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio? [PAUSA 0,5s] Salió en un libro de homenaje a Félix Denegri Luna, el que le había dicho que mirara el siglo diecinueve. [PAUSA 1s]
 
@@ -336,7 +336,7 @@ Ese mismo año cayó el régimen de Fujimori y Montesinos, y su caída dejó abu
 
 Con todo eso le sacó la cuenta al Perú, década por década, desde la colonia hasta el año dos mil. [PAUSA 1s] Encontró épocas de corrupción moderada, alta y muy alta. [PAUSA 1s] Ninguna de corrupción baja. [SILENCIO 2s] Ni una, en toda la historia que estudió. [PAUSA 1,5s]
 
-Y en esa cuenta está el régimen contra el que militó de estudiante. [PAUSA 1s] Décadas después, lo midió con la misma vara que a los demás. [PAUSA 0,6s] Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta. [PAUSA 1,2s] Y no es el único pico: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato al de Fujimori. [PAUSA 1,2s] Él mismo llamó a sus cálculos estimados preliminares, sujetos a revisión. [PAUSA 1,2s]
+Y en esa cuenta está el régimen contra el que militó de estudiante. [PAUSA 1s] Décadas después, lo midió con la misma vara que a los demás. [PAUSA 0,6s] Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta. [PAUSA 1,2s] Y no es el único pico: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato tardío al gobierno de Fujimori. [PAUSA 1,2s] Él mismo llamó a sus cálculos estimados preliminares, sujetos a revisión. [PAUSA 1,2s]
 
 Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta. [PAUSA 0,6s] Los gobiernos cambiaban, y la corrupción subía y bajaba, pero nunca llegó a ser baja. [PAUSA 2s]
 
@@ -374,7 +374,7 @@ Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta. [PAU
 **VO:**
 La pregunta de esta serie es esa: por qué, si cambian los gobiernos, la corrupción nunca llega a ser baja. [PAUSA 1,5s]
 
-Para responderla, la serie sigue su libro en orden, desde mil setecientos cincuenta. [PAUSA 0,6s] No va por presidentes, sino por lo que se repartía en cada época: el botín. [PAUSA 0,8s] La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil. [PAUSA 1,2s] Un tramo por botín. [PAUSA 1,2s]
+Para responderla, la serie sigue su libro en orden, desde mil setecientos cincuenta. [PAUSA 0,6s] Y lo corta en tramos según lo que se repartía en cada época: el botín. [PAUSA 0,8s] La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil. [PAUSA 1,2s] Un tramo por botín. [PAUSA 1,2s]
 
 Cada tramo trae su cuenta: la cifra que Quiroz calculó para esa época. [PAUSA 0,8s] Cómo la sacó, lo vemos en el primer episodio. [PAUSA 1s]
 
@@ -552,3 +552,138 @@ Contador de la sesión (`scratchpad/cuenta_prologo.py`): palabras de la **VO** s
 | **Total** | **1 175** | **1:48** | **7:55** | **77 %** |
 
 La voz queda en el 80 % o menos de cada escena, que es el tope del semáforo (CLAUDE §8); la meta del episodio es un 70 %, y no se alcanza. Las ESC 5 y 6 están en el borde. La escaleta medirá de nuevo con la toma real, que agrega el aire de los respiros (revisión del 10 de noviembre). Ninguna oración pasa de 25 palabras; la única que llega a 25 es la primera del gancho, que ya estaba aprobada.
+
+## Acta del Escribano (28 de noviembre de 2026)
+
+```
+ACTA · 001-el-hombre/guion-v2.md (Prólogo) · 28 de noviembre de 2026
+Escenas leídas: 11 · Altas: 0 · Medias: 16 (13 aplicadas, 3 para Gerson) · Bajas: 6 (aplicadas)
+Oración más corta de la voz: 3 palabras («Y perdió.»). No aplica el mínimo de 10: es voz.
+Oración más larga: 25 palabras (la primera del gancho, aprobada).
+Fila de largos del párrafo del giro (ESC 7), ya corregido: 13 · 12 · 15 · 23 · 11.
+Duración con las correcciones: 1 205 palabras, 1:49 de pausas, 8 min 6 s (a 3,2 palabras por segundo).
+Con los recortes propuestos: 1 136 palabras, 7 min 46 s, y la voz entre el 73 y el 79 % de cada escena.
+No doy fe: quedan 0 altas y 3 medias, que son decisiones de Gerson.
+```
+
+Cotejado contra el libro (`scratchpad/all.txt`): el prólogo de Cueto entero (pp. 15–29), el prefacio (pp. 31–32), los agradecimientos (pp. 33–35), la introducción (pp. 55–57), el comienzo del cap. 1 (p. 59) y las pp. 83–84, la p. 441, la p. 519, el epílogo (pp. 531–532), la p. 535, el cuadro 1.2 (p. 125), el cuadro A.7 (pp. 551–553) y la p. 554. También el `fuentes.md`, las dos revisiones de Gerson, el `mapa-serie.md`, el `arco-estructura.md` y el gancho y la ESC 9 del Ep. 1.
+
+### 1. Verdad
+
+**Lo que pidió el encargo, una por una.**
+- **El giro de la p. 441 es fiel.** Quiroz escribe «podemos considerar al régimen militar "revolucionario" como el más corrupto del periodo, seguido por el primer gobierno de Alan García (cuadro A.7)». El periodo es el del cap. 6, 1963–1989. La voz («Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta») dice lo mismo y conserva el «podemos considerar» como «lo consideró». En el A.7 (p. 553), la «Revolución» militar tiene 43 % del gasto y 5,0 % del PBI, el valor más alto del periodo. Agregué en la Fuente la frase completa y las cifras.
+- **La clasificación coincide con las pp. 532 y 554.** La p. 554 tiene tres clases: muy alta, alta y moderada. Dice además: «no se detectaron evidencias de periodos de corrupción baja o muy baja». La p. 532 dice: «No ha habido ningún periodo o ciclo histórico de poca o baja corrupción». Hay un matiz que la imagen no respetaba. Quiroz no clasifica las décadas coloniales con su escala: «Partiendo del periodo colonial tardío, en el que se asume que los niveles de corrupción eran muy altos» (p. 554). La voz se sostiene igual («en toda la historia que estudió»), porque la p. 532 habla de todos los ciclos examinados.
+- **Las fechas de la vida de Quiroz cuadran.** 1956–2013 está en el título del prólogo (p. 15). La PUCP en 1974 está en la p. 15. La tesis de 1980, en la p. 17. En 1981 ya tenía la beca de Columbia (p. 19). El prólogo se firmó en Río de Janeiro en febrero de 2013 (p. 29). La primera edición es de mayo de 2013, según los créditos. El 2 de enero de 2013 viene de *Histórica* (`fuentes.md`): no lo reabrí.
+- **El prólogo es de Cueto,** y el guion nunca se lo atribuye a Quiroz. El «prefacio» de la ESC 7 sí es de Quiroz (pp. 31–32), y está bien atribuido.
+
+**Hallazgos.**
+
+| # | Gravedad | Dónde | Decía | Problema | Quedó |
+|---|---|---|---|---|---|
+| 1 | Media | ESC 9, VO | «El libro empieza en Huancavelica, en mil setecientos cincuenta y ocho.» | El libro empieza en 1757, con el nombramiento. 1758 es la llegada (p. 59). | «El libro empieza con un marino español que llega a Huancavelica en mil setecientos cincuenta y ocho.» Aplicado. |
+| 2 | Media | ESC 7, Imagen | tramo colonial «de 1690 a 1819» | El cuadro 1.2 empieza en 1680-1689 (p. 125). | 1680–1819, sin bandas por década y con la nota `VIRREINATO TARDÍO · SE ASUME MUY ALTA (P. 554)`. Aplicado. |
+| 3 | Media | ESC 7, Imagen | bandas «en escala real» y un «piso de moderada» | La escala usa dos criterios (gasto y PBI), y la p. 554 no fija un piso para moderada. | Rótulos `NIVEL SEGÚN EL % DEL PBI` y `BAJA · NO SE DETECTÓ (P. 554)`; se anota que el piso es una construcción nuestra. Aplicado. |
+| 4 | Media | ESC 8, Imagen | cuadros `1.1 Y 1.2`, `A.3`, `A.4`, `A.5–A.7` para cuatro tramos | No coincidían con `mapa-serie.md`. | I `1.1 Y 1.2`, II `A.3`, III `A.3`, IV `A.3 Y A.4`. Aplicado. |
+| 5 | Media | ESC 5, VO | «Los historiadores de entonces decían…» | Justo después de «Europa compraba», «de entonces» se oye como el siglo XIX. Cueto habla de la historiografía de cuando Quiroz estudiaba (p. 18). | «Cuando él estudiaba, los historiadores decían…». Aplicado. |
+| 6 | Baja | ESC 6, VO | «en palabras de Cueto, la máxima autoridad en la historia financiera del Perú» | Cueto escribe «peruana» (p. 20). | «…historia financiera peruana». Aplicado. |
+| 7 | Baja | ESC 7, Fuente | solo «el más corrupto del periodo» | Faltaba la frase completa y la serie que la sostiene. | Agregados la p. 441 completa, el A.7 y la p. 532. Aplicado. |
+
+**Pendientes del borrador que quedan resueltos.**
+- El tramo colonial: va sin bandas por década (hallazgo 2).
+- «Semanas después de la muerte»: es seguro. El prólogo está firmado en febrero (p. 29) y la muerte fue el 2 de enero, así que son de 4 a 8 semanas.
+- Cueto como historiador: el propio prólogo lo sostiene. Se cuenta entre los «muchos estudiantes de historia económica y social» de la revista de Bonilla (p. 17), y es editor de un volumen de historia contemporánea de América Latina (n. 12, p. 28). Que hoy sea historiador de oficio sale de memoria.
+- «La mayoría de los estudiosos» (p. 31) no dice si son peruanos o de todas partes, y la voz tampoco lo precisa. Está bien así.
+
+### 2. Composición
+
+- **El ángulo sostiene el video.** Va de la pregunta de 1974 a una cuenta, y de la cuenta a la pregunta de la serie. Cada escena trabaja para él: Braudel da la mirada, el guano es la primera prueba, la regresión es el oficio y la ESC 7 trae la respuesta. Pasa la prueba del folleto: solo la ESC 8 tiene oraciones que podrían mudarse a otra serie, y es la que menos lo necesita.
+- **El giro de la p. 441 sí se podía leer como la venganza de un militante.** Lo empujaban tres cosas: la frase «un régimen que él conocía bien», el volante trotskista sobre el escalón de los setenta y un juicio que quedaba como el único del gráfico. La cautela de «preliminares» no alcanza, porque no dice que la vara fue la misma para todos. Y certificar su imparcialidad por el cambio de ideas ya lo descartó la revisión externa del 3 de noviembre. La corrección se apoya en el libro, sin cambiar el orden ni el eje (aplicada; Gerson puede volver atrás):
+  - «Y en esa cuenta está el régimen contra el que militó de estudiante. Décadas después, lo midió con la misma vara que a los demás.»
+  - Después de la frase de la p. 441: «Y no es el único pico: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato tardío al gobierno de Fujimori.» Es la p. 532, que pone juntos el Docenio militar y el fujimorato. El fujimorato llega a 50 % del gasto y 4,5 % del PBI (p. 519), casi lo mismo que el régimen militar. En pantalla se encienden los ocho picos de la p. 532, y el del fujimorato lleva una ficha a la altura de la del docenio.
+  - Así el giro queda como estaba (el estudiante y el régimen) y la sospecha se cae con un dato, no con un adjetivo. El riesgo que queda: el volante sigue sobre los setenta. Es la yuxtaposición del video y la dejé.
+- **El cierre deja eco.** «Únicamente nos queda leer y estudiar sus publicaciones» y «Eso vamos a hacer» cierran el retorno de Cueto (ESC 2 → ESC 8). Las pruebas de imprenta vuelven y se cierran (ESC 1 → ESC 10). «Y perdió» abre el Ep. 1 sin cerrarlo. Hay un roce con el Ep. 1: su gancho repite la mina, el mercurio, la plata y «Ulloa intentó limpiar esa mina». Lo que se repite es la cosecha y está bien, pero el mercurio sobra en el Prólogo (recorte R2).
+- **La ESC 8 informa, pero sonaba a tráiler** por acumulación. Hacía cinco promesas seguidas con tres «vamos a» y un «no por presidentes, sino por…». Dejé un solo «vamos a», el de Cueto, que es el remate. Lo demás pasó a la serie como sujeto («la serie sigue su libro», «lo corta en tramos»), y las preguntas quedaron como hecho («las preguntas son las mismas»). El resto informa: cada tramo nombra su objeto.
+- **Conceptos:** guano, deuda, regresión, larga duración y botín se presentan antes de usarse. «Sistémico» entra con su contrario, «esporádico».
+- **Conectores:** «pero / por eso» se cumple entre todas las escenas (ver el «Taller»). Dentro de la ESC 7 corregí un «en cambio» con un inciso entre el sujeto y el verbo («la mayoría de los estudiosos, escribió, la veía»). Ahora dice: «La mayoría de los estudiosos la veía de otro modo: como algo anecdótico…».
+- **Carga de nombres y cifras (6 por minuto como máximo):**
+  - ESC 9: unos 6 en 22 s, cerca de 16 por minuto. Recorte R2.
+  - ESC 5: unos 7 en 49 s, cerca de 8,6 por minuto. Recorte R3.
+  - ESC 2: unos 5 en 27 s. Lo pidió el director (el mapa de Lima en 1956), así que queda; con una pausa más larga después de «inagotable» respira.
+  - ESC 0: pasa del tope, pero las cifras son el golpe aprobado.
+- **Curva y silencio:** 4 · 2 · 2 · 3 · 3 · 4 · 2 · 5 · 3 · 4 · 1 está bien. Hay un `[SILENCIO 2s]`, justo después del dato más fuerte («Ninguna de corrupción baja»).
+
+### 3. Párrafo
+
+Cada párrafo de la voz tiene una sola función. El de la ESC 7 sobre 1995 y el ensayo de 2000 mezclaba dos hechos sueltos. Con el recorte R1 queda solo el ensayo, que es el que cosecha a Denegri.
+
+### 4. Oración (25 palabras como máximo, y al oído)
+
+| # | Gravedad | Dónde | Decía | Problema | Quedó |
+|---|---|---|---|---|---|
+| 8 | Media | ESC 3 | «un pequeño partido trotskista que lo criticaba con dureza» | Al oído, «lo» es Quiroz: el partido lo criticaba a él. | «…que criticaba con dureza al régimen». Aplicado. |
+| 9 | Media | ESC 6 | «…Herbert Klein se fija en él y le ofrece una beca. Y aprende historia cuantitativa» | El sujeto que se oye en la segunda oración es Klein. | «Y Quiroz aprende historia cuantitativa». Aplicado. |
+| 10 | Media | ESC 2 | «Marcos Cueto, historiador y amigo suyo desde los quince años, escribió el prólogo…» | Un inciso de ocho palabras entre el sujeto y el verbo. | «El prólogo de su último libro lo escribió Marcos Cueto, historiador y amigo suyo desde los quince años.» Aplicado. |
+| 11 | Media | ESC 7 | «la mayoría de los estudiosos, escribió, la veía» | Inciso entre el sujeto y el verbo, y dos «escribió» seguidos. | Ver la composición. Aplicado. |
+| 12 | Baja | ESC 1 | «revisa, con minuciosidad, las pruebas» | Las comas cortan el verbo de su complemento. | Sin comas. Aplicado. |
+| 13 | Baja | ESC 5 | «La respuesta llega cuando la serie llegue» | Eco de «llega» y «llegue». | «La respuesta vendrá cuando…». Aplicado. |
+
+Ninguna oración pasa de 25 palabras. La nueva del giro tiene 23.
+
+### 5. Palabra, norma y lista negra
+
+- El `grep` de la lista negra sale limpio en la voz: «viaje» y «vale la pena» aparecen solo en las notas.
+- **La figura «no es X, es Y» se repetía** (Baja). Aparecía en la ESC 0 (aprobada), la ESC 3, la ESC 6 (aprobada), la ESC 7 (paráfrasis de la p. 31) y la ESC 8. Saqué la de la ESC 8. Las otras tienen función o ya están aprobadas.
+- Norma: sin faltas. Los números van en palabras, «adónde» lleva tilde y los genéricos van en minúscula.
+
+### 6. Imagen
+
+| # | Gravedad | Dónde | Problema | Quedó |
+|---|---|---|---|---|
+| 14 | Media | ESC 8 | Siete nombres en unos 5 s no se leen a 17 caracteres por segundo, y competían con la línea, los objetos y las casillas. | Siete cuadritos; solo `ANTONIO DE ULLOA · 1758` lleva nombre, y los demás entran en su episodio. Un solo foco: la línea. Aplicado. |
+| 15 | Media | ESC 7 | Los signos de interrogación del ensayo iban en rojo, y la pregunta no es culpa ni corrección. | Van en ocre. Aplicado. |
+| 16 | Baja | ESC 7 | El pie de la p. 57 repetía la cautela que dice la voz. | Solo la fuente: `ESTIMADOS PRELIMINARES · P. 57`. Aplicado. |
+| 17 | Media | ESC 9 | El medallón de Ulloa no prohibía la IA, y en el scratchpad hay `medallones-chatgpt.zip`. | «Se redibuja a mano, en vector… Nunca una cara generada con IA». Aplicado. |
+| 18 | Media | ESC 3 | La voz dice la lista «reforma agraria, empresas extranjeras nacionalizadas…» mientras los afiches la escriben. | Recorte R6, para Gerson. |
+| 19 | Media | ESC 8 | Las cinco preguntas se escriben en la pizarra mientras la voz las dice, y la pregunta de la serie también. | Para Gerson: declarar la excepción `texto-repite-voz` en `escenas.json`, con el motivo «las cinco preguntas son la ficha que vuelve en cada episodio», o dejar que las escriba la pizarra en una pausa sin voz. |
+
+Movimiento: toda cámara tiene motivo. Rojo: fuera de los puntos 15 y 17, solo marca culpa o corrección (la tajada, los puntos, el sello, los cómplices, la tacha, el subrayado y `¿IMPUNES?`). No se muestran caras de Quiroz ni de Cueto.
+
+### Qué apliqué
+
+Los hallazgos 1 a 17, salvo el 18 y el 19, y la corrección del giro (composición). También actualicé la decisión 6 de «Decisiones de escritura», que citaba la frase vieja del giro, y la línea de «Estado» de la cabecera. No toqué el eje, el orden, el gancho aprobado ni otros archivos.
+
+### Recortes que propongo
+
+Con las correcciones, el Prólogo dura unos 8 min 6 s: el giro equilibrado suma 19 palabras. Estos recortes lo dejan en unos 7 min 46 s. Con la tarjeta y los 5 s del tema final queda cerca de los 8 min, así que no sobra margen si la toma real sale más lenta.
+
+| # | Escena | Qué sale | Ahorro | Por qué |
+|---|---|---|---|---|
+| R1 | 7 | «En mil novecientos noventa y cinco encontró estudios nuevos sobre cuánto daña la corrupción al crecimiento.» | unos 5 s | Es el hecho más suelto del pico. `mapa-serie.md` ya le da otro lugar: «una línea en el Ep. 4». |
+| R2 | 9 | «Ahí estaba la única mina importante de mercurio de América, y ese mercurio servía para refinar la plata.» | unos 7 s | Lo dice entero el gancho del Ep. 1, y baja la carga de unos 16 a 10 por minuto. El título de la tarjeta conserva el mercurio. |
+| R3 | 5 | «…Félix Denegri Luna, un estudioso de la historia, dueño de una gran biblioteca en Lima» → «…Félix Denegri Luna, dueño de una gran biblioteca» | unos 2 s | La ficha ya dice `SU BIBLIOTECA, LIMA`. |
+| R4 | 6 | «Allí, el historiador Herbert Klein se fija en él y le ofrece una beca.» → «Allí, Herbert Klein le ofrece una beca.» | unos 2 s | La ficha da el cargo. |
+| R5 | 8 | «Cómo la sacó, lo vemos en el primer episodio.» | unos 4 s | Es la promesa más de tráiler de la escena; el Ep. 1 la cumple sin anunciarla. |
+| R6 | 3 | «…un país nuevo: reforma agraria, empresas extranjeras nacionalizadas, el fin del pasado oligárquico.» → «…un país nuevo.» | unos 3 s | Los afiches ya escriben esa lista (hallazgo 18). |
+| Respiros | 2, 5, 6, 7 y 8 | Se alargan cinco pausas de párrafo: después de «inagotable» (2,5 s), de «cómplices» (2,5 s), de «cuánto pesa» (2,5 s), de «sujetos a revisión» (2,5 s) y de «Un tramo por botín» (2 s). | suma unos 5 s | Con eso, la voz queda entre el 73 y el 79 % de cada escena, sin pasar del 80. |
+
+Si hace falta más, el R7 lleva a la pantalla la frase del homenaje a Denegri (ESC 7, unos 7 s): la ficha `HOMENAJE · PUCP, 2000` ya hace el retorno. Lo dejo aparte porque se pierde el retorno en la voz. La meta del 70 % no se alcanza sin cortar el pico ni el gancho aprobado, y no lo propongo.
+
+### Qué queda para Gerson
+
+1. Si entra el giro equilibrado de la ESC 7 («con la misma vara que a los demás» y «no es el único pico»), o si prefiere el giro solo.
+2. Los recortes R1 a R6 y los respiros. Sin ellos, el Prólogo pasa de los 8 min.
+3. La ESC 8: declarar la excepción `texto-repite-voz` para las cinco preguntas y la pregunta de la serie, o dejar que la pizarra las escriba en una pausa.
+4. La ESC 3: el recorte R6, o afiches que no repitan la voz.
+5. Las dudas del borrador que siguen abiertas: el orden nuevo, «producía» o «produce», los soles, cuándo se limpian las pruebas y la cita de la p. 531 guardada para el epílogo.
+6. Fuera de este archivo, para cuando apruebe: `mapa-serie.md` dice que la colonia tiene cuadros «por periodos desde 1690», pero el cuadro 1.2 empieza en 1680 (p. 125). Hay que corregirlo allí.
+
+### [VERIFICAR]
+
+- El retrato de Ulloa de dominio público para el medallón (ESC 9). Si no aparece, va una silueta.
+- El 2 de enero de 2013 y el nacimiento en Lima: vienen de *Histórica* y de Contreras (`fuentes.md`), y no los reabrí en esta revisión.
+- Que Marcos Cueto sea historiador de oficio: el libro lo deja ver, pero no lo dice con esas palabras.
+- Los botines de los tramos IV en adelante (ESC 8): siguen sin leerse, como dice el borrador.
+
+### Fe
+
+**No doy fe.** No quedan altas. Quedan tres medias que necesitan una decisión de Gerson: la duración, que pasa de 8 min mientras no entren los recortes; el texto que repite la voz en la ESC 3 (punto 18), y el de la ESC 8 (punto 19). Además, Gerson tiene que aprobar o rechazar el giro corregido, y el medallón de Ulloa no se dibuja mientras no aparezca el retrato. Con los recortes y una decisión sobre las ESC 3 y 8, el guion queda listo para recibir fe en una segunda pasada.
