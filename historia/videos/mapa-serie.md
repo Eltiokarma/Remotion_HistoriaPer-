@@ -7,7 +7,7 @@
 
 **Hasta dónde llega el libro:**
 - Los capítulos y la cuenta van de 1750 a 2000.
-- La cuenta década por década va de 1820 a 1999 (cuadros A.3 a A.7). La colonia tiene sus propios cuadros (1.1 y 1.2), por periodos desde 1690.
+- La cuenta década por década va de 1820 a 1999 (cuadros A.3 a A.7). La colonia tiene sus propios cuadros (1.1 y 1.2), por periodos desde 1680.
 - El epílogo narra, sin cuenta, de 2000 a 2011–2012.
 - La serie termina donde termina el libro. Seguir después sería trabajo con otras fuentes, y lo decide Gerson cuando lleguemos.
 
@@ -20,7 +20,7 @@
 | Tramo | Botín | Años | Q (capítulo y secciones) | Cuenta | Estado |
 |---|---|---|---|---|---|
 | **0 · Presentación** | el autor y su pregunta | — | prólogo de Cueto, prefacio, introducción | — | Prólogo hecho; falta su puente final |
-| **I · La plata y el mercurio** | las minas, los cargos que se compraban y el contrabando de plata | 1750–1820 | cap. 1: «Desvelando abusos», «Purgatorio minero» (Huancavelica), «Plata y contrabando», «Círculos de patronazgo virreinales», «Ciclos de corrupción colonial» | cuadros 1.1 y 1.2 (pp. 122–126): por periodos desde 1690; el pico es 1710–1719, con 88 % del gasto | por leer |
+| **I · La plata y el mercurio** | las minas, los cargos que se compraban y el contrabando de plata | 1750–1820 | cap. 1: «Desvelando abusos», «Purgatorio minero» (Huancavelica), «Plata y contrabando», «Círculos de patronazgo virreinales», «Ciclos de corrupción colonial» | cuadros 1.1 y 1.2 (pp. 122–126): por periodos desde 1680; el pico es 1710–1719, con 88 % del gasto | por leer |
 | **II · El botín de la independencia** | lo confiscado y lo prestado en Londres | 1821–1849 | cap. 2: «Saqueo patriota», «Turbios préstamos externos», «Círculos de patronazgo caudillesco» | A.3: años veinte, treinta y cuarenta (27, 22 y 25 millones); A.7: independencia temprana, 139 % del gasto | **Ep. 2**, estructura v2 |
 | **III · El guano** | el guano, y las deudas que se pagaron con él | 1840–1859 | cap. 2: «El azote del régimen guanero», «Escándalos de la consolidación de la deuda», «Compensación de la manumisión», «Venalidad impertérrita» | A.3: años cincuenta (50 millones, el doble que los cuarenta); A.7: Echenique 65 % | **Ep. 3** y **Ep. 4**, estructura v2 |
 | **IV · El guano monopolizado y las obras** | el monopolio del guano, el contrato Dreyfus y los ferrocarriles | 1860–1879 | cap. 3: «Negocios guaneros monopólicos», «El infame Contrato Dreyfus», «Avalancha de obras públicas», «Hacia la bancarrota» | A.3 y A.4: años sesenta y setenta (los setenta tienen el mayor monto del siglo y el menor porcentaje del gasto, 20 %; pp. 238 y 546–548) | por leer; semilla en el Ep. 4 (Dreyfus, 1869) |
