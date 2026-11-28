@@ -119,7 +119,7 @@ Lo calculó un historiador limeño. [PAUSA 0,8s] Y no llegó a ver su libro en e
 **Cambio:** de una cifra sin dueño a un hombre que corrige su libro contra el tiempo.
 
 **VO:**
-Nueva York. Ese historiador revisa, con minuciosidad, las pruebas de imprenta. Es la traducción al español de su último libro. [PAUSA 1s]
+Nueva York. Ese historiador revisa con minuciosidad las pruebas de imprenta. Es la traducción al español de su último libro. [PAUSA 1s]
 
 No le queda mucho tiempo, y lo sabe. [PAUSA 1,5s]
 
@@ -183,7 +183,7 @@ Marcos Cueto, historiador y amigo suyo desde los quince años, escribió el pró
 **VO:**
 En mil novecientos setenta y cuatro entra a la Universidad Católica, entre los primeros puestos del examen de admisión. [PAUSA 0,6s] Entra en pleno gobierno militar. [PAUSA 0,8s] Y en contra de él. [PAUSA 1,2s]
 
-El régimen de Velasco anunciaba un país nuevo: reforma agraria, empresas extranjeras nacionalizadas, el fin del pasado oligárquico. [PAUSA 0,8s] Quiroz militó un tiempo en un pequeño partido trotskista que lo criticaba con dureza. [PAUSA 1,2s]
+El régimen de Velasco anunciaba un país nuevo: reforma agraria, empresas extranjeras nacionalizadas, el fin del pasado oligárquico. [PAUSA 0,8s] Quiroz militó un tiempo en un pequeño partido trotskista que criticaba con dureza al régimen. [PAUSA 1,2s]
 
 Para un estudiante de esa época, la historia no era un curso más: era la manera de responder una pregunta. [PAUSA 0,6s] ¿El país estaba cambiando de verdad? ¿O repetía lo de siempre? [PAUSA 2,5s]
 
@@ -256,11 +256,11 @@ Antes iba al final, como recuerdo. Ahora va en su año, antes del viaje (ver «T
 **VO:**
 Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso de la historia, dueño de una gran biblioteca en Lima. [PAUSA 0,8s] Le sugirió mirar con más cuidado el siglo diecinueve. [PAUSA 1,5s]
 
-Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono. [PAUSA 0,6s] Los historiadores de entonces decían que esa riqueza se había derrochado en lujos. [PAUSA 1,2s]
+Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono. [PAUSA 0,6s] Cuando él estudiaba, los historiadores decían que esa riqueza se había derrochado en lujos. [PAUSA 1,2s]
 
 Quiroz siguió una deuda que el Estado decidió pagar con esa plata, en mil ochocientos cincuenta. [PAUSA 0,6s] Y encontró algo peor. [PAUSA 0,6s] Se había inflado el valor de la deuda para enriquecerse a costa del Estado. Y adentro del mismo Estado había funcionarios cómplices. [PAUSA 1,2s]
 
-Fue su tesis, en mil novecientos ochenta: su primer caso. [PAUSA 0,8s] ¿Adónde fue a parar esa plata? [PAUSA 1s] La respuesta llega cuando la serie llegue a mil ochocientos cincuenta. [PAUSA 1,5s]
+Fue su tesis, en mil novecientos ochenta: su primer caso. [PAUSA 0,8s] ¿Adónde fue a parar esa plata? [PAUSA 1s] La respuesta vendrá cuando la serie llegue a mil ochocientos cincuenta. [PAUSA 1,5s]
 
 **Imagen:** el comienzo de `MecanismoDeuda` (`hasta: consolidacion`), con lo que el director ya pidió: el libro que se hojea y el paneo del Estado a los vales.
 - «Félix Denegri Luna»: su ficha, `FÉLIX DENEGRI LUNA · SU BIBLIOTECA, LIMA`. Vuelve en la ESC 7.
@@ -292,11 +292,11 @@ Un caso muestra cómo funciona. Para saber cuánto pesa, y si se repite, hay que
 
 A comienzos de los ochenta, buena parte de los historiadores peruanos miraba a París. [PAUSA 0,5s] Era la ciudad de Braudel, y ahí se habían formado sus propios profesores. [PAUSA 0,9s] Él se va a Nueva York, a la Universidad de Columbia. [PAUSA 1,8s]
 
-Allí, el historiador Herbert Klein se fija en él y le ofrece una beca. [PAUSA 0,8s] Y aprende historia cuantitativa: pensar el pasado con números, no solo con discursos. [PAUSA 1,5s]
+Allí, el historiador Herbert Klein se fija en él y le ofrece una beca. [PAUSA 0,8s] Y Quiroz aprende historia cuantitativa: pensar el pasado con números, no solo con discursos. [PAUSA 1,5s]
 
 Una de sus herramientas se llama regresión. Imagina muchos puntos desordenados: cada uno, un dato. A simple vista, solo ruido. [PAUSA 0,6s] La regresión busca la línea que mejor pasa entre todos. Si hay una tendencia, ayuda a verla, y dice cuánto pesa. [PAUSA 1,5s]
 
-Con los años se vuelve, en palabras de Cueto, la máxima autoridad en la historia financiera del Perú. [PAUSA 1s] Y sus ideas también se mueven: de aquel joven trotskista pasa a una postura liberal. [PAUSA 1,2s]
+Con los años se vuelve, en palabras de Cueto, la máxima autoridad en la historia financiera peruana. [PAUSA 1s] Y sus ideas también se mueven: de aquel joven trotskista pasa a una postura liberal. [PAUSA 1,2s]
 
 Entonces ya sabía hacer las dos cosas: contar, y contrastar cada cifra con los documentos. [PAUSA 2s]
 
@@ -328,7 +328,7 @@ Es el pico del episodio. Responde la pregunta de la ESC 3 y trae el giro.
 **VO:**
 Después del guano siguió encontrando escándalos. [PAUSA 0,5s] Y notó algo que escribió en el prefacio de su último libro: en el Perú, la corrupción no era algo esporádico, sino sistémico. [PAUSA 1,5s]
 
-En cambio, la mayoría de los estudiosos, escribió, la veía como algo anecdótico, y hasta de cierta utilidad. [PAUSA 1s] En mil novecientos noventa y cinco encontró estudios nuevos sobre cuánto daña la corrupción al crecimiento. [PAUSA 1,2s]
+Pero, según escribió, la mayoría de los estudiosos la veía como algo anecdótico, y hasta de cierta utilidad. [PAUSA 1s] En mil novecientos noventa y cinco encontró estudios nuevos sobre cuánto daña la corrupción al crecimiento. [PAUSA 1,2s]
 
 En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio? [PAUSA 0,5s] Salió en un libro de homenaje a Félix Denegri Luna, el que le había dicho que mirara el siglo diecinueve. [PAUSA 1s]
 
@@ -336,19 +336,20 @@ Ese mismo año cayó el régimen de Fujimori y Montesinos, y su caída dejó abu
 
 Con todo eso le sacó la cuenta al Perú, década por década, desde la colonia hasta el año dos mil. [PAUSA 1s] Encontró épocas de corrupción moderada, alta y muy alta. [PAUSA 1s] Ninguna de corrupción baja. [SILENCIO 2s] Ni una, en toda la historia que estudió. [PAUSA 1,5s]
 
-Y en esa cuenta hay un régimen que él conocía bien. [PAUSA 1s] El estudiante que militó en contra del gobierno militar lo midió décadas después. [PAUSA 0,6s] Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta. [PAUSA 1,2s] Él mismo llamó a sus cálculos estimados preliminares, sujetos a revisión. [PAUSA 1,2s]
+Y en esa cuenta está el régimen contra el que militó de estudiante. [PAUSA 1s] Décadas después, lo midió con la misma vara que a los demás. [PAUSA 0,6s] Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta. [PAUSA 1,2s] Y no es el único pico: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato al de Fujimori. [PAUSA 1,2s] Él mismo llamó a sus cálculos estimados preliminares, sujetos a revisión. [PAUSA 1,2s]
 
 Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta. [PAUSA 0,6s] Los gobiernos cambiaban, y la corrupción subía y bajaba, pero nunca llegó a ser baja. [PAUSA 2s]
 
 **Imagen:** piezas que ya existen en el 000 (s06 y s08), puestas en otro orden.
 - «escribió en el prefacio»: las pruebas de imprenta de la ESC 1 vuelven un instante, abiertas en el prefacio. La frase textual se subraya en rojo: «en el Perú, la corrupción no era algo esporádico sino, más bien, un elemento sistémico, enraizado en estructuras centrales de la sociedad» (p. 31).
 - «anecdótico»: la cita completa, en mono chico, porque la voz la recorta: «un difundido fenómeno que la mayoría de estudiosos consideraba anecdótico, intratable por lo espinoso y hasta de cierta utilidad práctica» (p. 31). Con «mil novecientos noventa y cinco», la ficha `1995 · ESTUDIOS SOBRE CORRUPCIÓN Y CRECIMIENTO`.
-- «un ensayo»: el título se escribe a máquina, «Historia de la corrupción en el Perú: ¿es factible su estudio?», con los signos de interrogación grandes y en rojo (`ligero` al teclear, `solemne` en los signos). Con «Félix Denegri Luna» vuelve su ficha de la ESC 5, ahora con una línea más: `HOMENAJE · PUCP, 2000`. Es el retorno: el que abrió el primer caso le da lugar a la pregunta.
+- «un ensayo»: el título se escribe a máquina, «Historia de la corrupción en el Perú: ¿es factible su estudio?», con los signos de interrogación grandes y en ocre (`ligero` al teclear, `solemne` en los signos). En ocre y no en rojo: la pregunta no es culpa ni corrección (CLAUDE §1.3). Con «Félix Denegri Luna» vuelve su ficha de la ESC 5, ahora con una línea más: `HOMENAJE · PUCP, 2000`. Es el retorno: el que abrió el primer caso le da lugar a la pregunta.
 - «Fujimori y Montesinos»: el televisor de tubo con estática, `REC` y `2000`. No se muestra ninguna imagen de los vladivideos. Debajo, la ficha `CAÍDA DEL RÉGIMEN · NOVIEMBRE DE 2000`.
-- «le sacó la cuenta»: corte al gráfico de niveles de 000·s08, que ya tiene datos reales. Es una línea escalonada del % del PBI por década, de 1820 a 1999 (cuadros A.4 y A.6), sobre las bandas de Quiroz en escala real (moderada, alta, muy alta). Se dibuja de izquierda a derecha (`pesado`). A la izquierda se agrega el tramo colonial con el cuadro 1.2, de 1690 a 1819 [VERIFICAR: ver «Pendientes»]. Con «moderada, alta y muy alta», cada banda se enciende con su nombre.
-- «Ninguna de corrupción baja.»: aparece la cuarta banda, `BAJA`, debajo de todo, vacía. En el silencio parpadea una vez y se queda. El punto más bajo, 1,0 % en 1900–1909, toca el piso de «moderada» y no lo cruza. Nada más se mueve (quietud antes y durante el golpe).
-- «un régimen que él conocía bien»: vuelve el volante trotskista de la ESC 3 y se apoya sobre el escalón de los años setenta. Es la yuxtaposición deliberada del video (CLAUDE §3). Con «Lo consideró…», la cita en pantalla: «podemos considerar al régimen militar "revolucionario" como el más corrupto del periodo», con `CAP. 6 · 1963–1989 · P. 441`.
-- «estimados preliminares»: al pie, en mono chico, «obviamente sujetos a revisión y a errores de subestimación o sobrestimación» (p. 57).
+- «le sacó la cuenta»: corte al gráfico de niveles de 000·s08, que ya tiene datos reales. Es una línea escalonada del % del PBI por década, de 1820 a 1999 (cuadros A.4 y A.6), sobre las bandas de Quiroz en escala real (moderada, alta, muy alta). Se dibuja de izquierda a derecha (`pesado`). A la izquierda se agrega el tramo colonial con el cuadro 1.2, de 1680 a 1819 (el cuadro empieza en 1680-1689, p. 125). Ese tramo va sin bandas por década, con una sola nota: `VIRREINATO TARDÍO · SE ASUME MUY ALTA (P. 554)`, porque Quiroz no clasifica las décadas coloniales con su escala. Con «moderada, alta y muy alta», cada banda se enciende con su nombre. Al pie, en mono chico: `NIVEL SEGÚN EL % DEL PBI`, porque la escala de la p. 554 tiene dos criterios (gasto y PBI) y el gráfico usa uno.
+- «Ninguna de corrupción baja.»: aparece la cuarta banda, `BAJA`, debajo de todo, vacía. En el silencio parpadea una vez y se queda. El punto más bajo, 1,0 % en 1900–1909, toca el piso de «moderada» y no lo cruza. Ese piso es nuestro: la p. 554 dice «1 o 2 por ciento del PBI» y no fija un límite de abajo; el rótulo de la banda vacía dice `BAJA · NO SE DETECTÓ (P. 554)`. Nada más se mueve (quietud antes y durante el golpe).
+- «el régimen contra el que militó»: vuelve el volante trotskista de la ESC 3 y se apoya sobre el escalón de los años setenta, con la ficha `DOCENIO MILITAR · 1968–1980`. Es la yuxtaposición deliberada del video (CLAUDE §3). Con «Lo consideró…», la cita en pantalla: «podemos considerar al régimen militar "revolucionario" como el más corrupto del periodo», con `CAP. 6 · 1963–1989 · P. 441`.
+- «no es el único pico»: el volante se queda quieto y se encienden, en ocre, los escalones de los periodos que la p. 532 llama de corrupción alta o sumamente alta, de izquierda a derecha (`natural`): el virreinato tardío, los primeros caudillos, los años cincuenta del siglo XIX, el guano tardío, el militarismo de la posguerra, el Oncenio de Leguía, el docenio militar y el fujimorato. El último lleva su ficha, `FUJIMORATO · 1990–2000`, a la misma altura que la del docenio. Debajo: `COINCIDEN CON LOS REGÍMENES MÁS AUTORITARIOS · EPÍLOGO, P. 532`. La imagen dice lo que la voz no puede: la vara es la misma a los dos lados del espectro.
+- «estimados preliminares»: al pie, solo la fuente, `ESTIMADOS PRELIMINARES · P. 57`. La voz ya dice la cautela; la pantalla no la repite.
 - «Entonces…»: arriba del gráfico vuelve la capa nerviosa de la ESC 4, con los nombres de los gobiernos que pasan rápido (`ligero`). Abajo, la línea de la corrupción sube y baja despacio y no toca la banda vacía. Es la imagen que junta el episodio: lo de arriba cambia, lo de abajo persiste. La cámara se abre hasta ver las dos capas (`solemne`).
 
 **Sonido:** teclas; estática; la música cae a una nota grave con el gráfico. `[SILENCIO 2s]`: sin música ni ambiente, solo el parpadeo de la banda, sin efecto. Después, la música vuelve en un acorde con «Ni una». Con el volante, el sonido del papel que se apoya.
@@ -359,7 +360,8 @@ Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta. [PAU
 - El ensayo de 2000, en el homenaje a Denegri (PUCP, 2000, pp. 684–690): prólogo, p. 23.
 - La caída del régimen en noviembre de 2000, que «generó abundantes fuentes históricas que exponían las dimensiones sistémicas de planes y redes»: prefacio, p. 32.
 - La cuenta por década: cuadro 1.2 (p. 125), A.4 (p. 548) y A.6 (p. 550). La escala y «no se detectaron evidencias de periodos de corrupción baja o muy baja»: p. 554. «No ha habido ningún periodo o ciclo histórico de poca o baja corrupción»: epílogo, p. 532.
-- El régimen militar, «el más corrupto del periodo»: cap. 6, p. 441. Que militó contra él: prólogo, p. 16.
+- El régimen militar, «el más corrupto del periodo», «seguido por el primer gobierno de Alan García (cuadro A.7)»: cap. 6, p. 441. Que militó contra él: prólogo, p. 16. En el A.7 (pp. 552–553), la «Revolución» militar (1968–1980) tiene 43 % del gasto y 5,0 % del PBI; Belaúnde 2.º, 3,8 %; García 1.º, 4,0 %.
+- Los picos y los regímenes autoritarios: «Los periodos en los cuales la corrupción alcanzó niveles altos o sumamente altos coincidieron con los regímenes más autoritarios: el virreinato tardío (1800-1820), […] el Docenio militar (1968-1980) y el fujimorato (la década de 1990)» (epílogo, p. 532). El fujimorato: 50 % del gasto y 4,5 % del PBI (p. 519; A.7).
 - «estimados preliminares, obviamente sujetos a revisión»: p. 57.
 - Los ciclos, que suben y bajan «pese a las variaciones cíclicas»: p. 554.
 
@@ -372,13 +374,13 @@ Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta. [PAU
 **VO:**
 La pregunta de esta serie es esa: por qué, si cambian los gobiernos, la corrupción nunca llega a ser baja. [PAUSA 1,5s]
 
-Para responderla vamos a seguir su libro en orden, desde mil setecientos cincuenta. [PAUSA 0,6s] No vamos por presidentes, sino por lo que se repartía en cada época: el botín. [PAUSA 0,8s] La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil. [PAUSA 1,2s] Un tramo por botín. [PAUSA 1,2s]
+Para responderla, la serie sigue su libro en orden, desde mil setecientos cincuenta. [PAUSA 0,6s] No va por presidentes, sino por lo que se repartía en cada época: el botín. [PAUSA 0,8s] La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil. [PAUSA 1,2s] Un tramo por botín. [PAUSA 1,2s]
 
 Cada tramo trae su cuenta: la cifra que Quiroz calculó para esa época. [PAUSA 0,8s] Cómo la sacó, lo vemos en el primer episodio. [PAUSA 1s]
 
 Y en cada capítulo de su libro hay alguien que denunció. [PAUSA 0,5s] Quiroz lo contó desde ellos, y nosotros también. [PAUSA 1s]
 
-En cada tramo vamos a buscar lo mismo: desde cuándo, quiénes, cómo, cuánto. [PAUSA 0,5s] Y si castigaron a alguien. [PAUSA 1,5s]
+En cada tramo, las preguntas son las mismas: desde cuándo, quiénes, cómo, cuánto. [PAUSA 0,5s] Y si castigaron a alguien. [PAUSA 1,5s]
 
 Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo. [PAUSA 0,5s] Escribió que únicamente nos quedaba leer y estudiar sus publicaciones. [PAUSA 1s] Eso vamos a hacer. [PAUSA 1,5s]
 
@@ -386,8 +388,8 @@ Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo. [PAUS
 - «La pregunta de esta serie…»: sobre la pizarra, en tiza, la pregunta escrita entera. Es la frase que la gente anota. Queda arriba, chica, durante toda la escena.
 - «desde mil setecientos cincuenta»: sale la línea de 1750 a 2000, con el largo real de sus años (`pesado`).
 - «el botín»: la palabra se escribe en tiza junto a la línea. Con cada botín que la voz nombra, su tramo se enciende con su objeto y sus años: una gota de mercurio (`1750–1820`), un bono de Londres (`1821–1849`), un saco de guano (`1840–1859`) y un riel (`1860–1879`). Con «y así hasta el año dos mil», la cámara recorre hacia la derecha el resto de los tramos (`pesado`; el motivo es el tiempo que falta), que se encienden sin nombre, solo con sus años, y frena en `2000`. [DEFINIR: ver «Pendientes».]
-- «su cuenta»: en cada tramo encendido aparece una casilla de cifra vacía, `¿?`, con su cuadro debajo (`CUADROS 1.1 Y 1.2`, `A.3`, `A.4`, `A.5–A.7`). Las casillas no se llenan: eso lo hace cada episodio.
-- «alguien que denunció»: sobre la línea, los siete nombres en el año de su capítulo, a dos alturas para que no se pisen: `ANTONIO DE ULLOA`, `DOMINGO ELÍAS`, `FRANCISCO GARCÍA CALDERÓN LANDA`, `MANUEL GONZÁLEZ PRADA`, `JORGE BASADRE`, `HÉCTOR VARGAS HAYA` y `MARIO VARGAS LLOSA`. Cada uno lleva su cuadrito rojo de corrector. La voz no los nombra: son siete nombres nuevos, y la pantalla los da para que se lean (§8).
+- «su cuenta»: en cada tramo encendido aparece una casilla de cifra vacía, `¿?`, con su cuadro debajo, como en `mapa-serie.md`: `CUADROS 1.1 Y 1.2` (I), `A.3` (II), `A.3` (III) y `A.3 Y A.4` (IV). Las casillas no se llenan: eso lo hace cada episodio.
+- «alguien que denunció»: sobre la línea, un cuadrito de corrector por capítulo, siete en total, que se encienden de izquierda a derecha con un tic cada uno (`ligero`). Solo el primero lleva nombre legible: `ANTONIO DE ULLOA · 1758`, porque es el del episodio siguiente. Los otros seis (Domingo Elías, Francisco García Calderón Landa, Manuel González Prada, Jorge Basadre, Héctor Vargas Haya y Mario Vargas Llosa, p. 55) entran con su nombre en su episodio. Siete nombres en unos 5 s no se leen a 17 caracteres por segundo, y la escena ya tiene un foco: la línea.
 - «desde cuándo, quiénes…»: en la pizarra, cinco preguntas en columna, que se escriben con la voz: `¿DESDE CUÁNDO?`, `¿QUIÉNES?`, `¿CÓMO?`, `¿CUÁNTO?` y `¿IMPUNES?`. La última se subraya en rojo.
 - «Marcos Cueto»: vuelve su ficha de la ESC 2, con una línea más: `RÍO DE JANEIRO · FEBRERO DE 2013`. Debajo, la cita textual: «Únicamente nos queda leer y estudiar sus publicaciones» (p. 29).
 - «Eso vamos a hacer.»: la línea baja y arriba aparece el índice de la serie (`IndiceSerie`), con el Prólogo encendido (gramática de la serie, §1.3).
@@ -410,12 +412,12 @@ Es el puente al Ep. 1. «Intentó limpiarla. Y perdió.» viene del 000 (ESC 10)
 **Cambio:** de «vamos a leerlo» a «el libro empieza con un honesto que pierde».
 
 **VO:**
-El libro empieza en Huancavelica, en mil setecientos cincuenta y ocho. [PAUSA 0,6s] Ahí estaba la única mina importante de mercurio de América, y ese mercurio servía para refinar la plata. [PAUSA 1s] Ese año llega Antonio de Ulloa, un marino español, a gobernar la provincia y a vigilar la mina. [PAUSA 1s] Intentó limpiarla. [PAUSA 0,5s] Y perdió. [PAUSA 2s]
+El libro empieza con un marino español que llega a Huancavelica en mil setecientos cincuenta y ocho. [PAUSA 0,6s] Ahí estaba la única mina importante de mercurio de América, y ese mercurio servía para refinar la plata. [PAUSA 1s] El marino, Antonio de Ulloa, venía a gobernar la provincia y a vigilar la mina. [PAUSA 1s] Intentó limpiarla. [PAUSA 0,5s] Y perdió. [PAUSA 2s]
 
 **Imagen:**
 - «Huancavelica»: un perfil de cordillera y un punto rojo que baja hasta el pueblo (`pesado`; el motivo es llegar al lugar). Ficha `HUANCAVELICA · NOVIEMBRE DE 1758 · ≈ 3600 M S. N. M.`.
 - «mercurio… la plata»: una gota de mercurio, con temblor de líquido, que se vuelve una barra de plata (`natural`).
-- «Antonio de Ulloa»: su ficha, `ANTONIO DE ULLOA · CAPITÁN DE NAVÍO · GOBERNADOR DE HUANCAVELICA, 1758–1764`. El medallón se redibuja desde un retrato de dominio público, y si no hay, va una silueta [VERIFICAR].
+- «Antonio de Ulloa»: su ficha, `ANTONIO DE ULLOA · CAPITÁN DE NAVÍO · GOBERNADOR DE HUANCAVELICA, 1758–1764`. El medallón se redibuja a mano, en vector, desde un retrato de dominio público, y si no hay, va una silueta [VERIFICAR]. Nunca una cara generada con IA, tampoco a partir del retrato.
 - «Intentó limpiarla.»: la mina en grabado, quieta.
 - «Y perdió.»: corte a negro de 10 cuadros. Lo pide el diagnóstico (§8: no se pierde).
 
