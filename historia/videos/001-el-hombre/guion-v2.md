@@ -5,7 +5,7 @@
 **Pregunta central del episodio:** ¿Quién le sacó la cuenta al Perú, y qué pregunta nos dejó? Se abre en el gancho («lo calculó un historiador») y se cierra en la ESC 8, con la pregunta de la serie.
 **Pregunta de la serie:** si cambian los gobiernos, ¿por qué la corrupción nunca llega a ser baja? (ESC 7 y ESC 8).
 **Palabra del episodio:** *la larga duración* (en francés, *la longue durée*: Braudel, 1958). Sin cambio.
-**Duración estimada:** unas 1 090 palabras de voz. A 3,2 palabras por segundo (la tasa real de `eleven_v4`), son 5 min 41 s de voz y 2 min 2 s de pausas: **unos 7 min 43 s**, más la tarjeta final. A 2,6 palabras por segundo, la tasa del encargo común, serían unos 9 min. La cuenta está al final, en «Decisiones de escritura».
+**Duración estimada:** 1 175 palabras de voz. A 3,2 palabras por segundo (la tasa real de `eleven_v4`), son 6 min 7 s de voz y 1 min 48 s de pausas escritas: **unos 7 min 55 s**, con la tarjeta final. A 2,6 palabras por segundo, la tasa del encargo común, serían unos 9 min 19 s. La tabla por escena está al final, en «Nota de cuenta».
 **Estado:** borrador del Escribidor, para el Escribano. Escrito el 28 de noviembre de 2026 sobre `guion.md` (corregido el 21 de noviembre), que no se toca: lo leen los scripts de la voz y del render.
 
 Las marcas entre corchetes son de dirección: `[PAUSA 1s]` va a la voz; `[SILENCIO 2s]` quita también la música, y va una sola vez. **Imagen** dice qué aparece con cada frase, con su peso de movimiento (`solemne`, `pesado`, `natural`, `ligero`, `tenso`) y, si la cámara se mueve, de qué a qué y por qué. Lo que está en pantalla no se lee en voz alta: los nombres completos, las fechas exactas, las cifras exactas y las citas textuales van en fichas.
@@ -181,9 +181,9 @@ Marcos Cueto, historiador y amigo suyo desde los quince años, escribió el pró
 **Cambio:** de «un estudiante brillante» a «un estudiante contra el régimen, con una pregunta que no sabe contestar».
 
 **VO:**
-En mil novecientos setenta y cuatro entra a la Universidad Católica, entre los primeros puestos del examen de admisión, en pleno gobierno militar. [PAUSA 0,8s] Y en contra de él. [PAUSA 1s]
+En mil novecientos setenta y cuatro entra a la Universidad Católica, entre los primeros puestos del examen de admisión. [PAUSA 0,6s] Entra en pleno gobierno militar. [PAUSA 0,8s] Y en contra de él. [PAUSA 1,2s]
 
-El régimen de Velasco anunciaba un país nuevo: reforma agraria, empresas extranjeras nacionalizadas, el fin del pasado oligárquico. [PAUSA 0,8s] Quiroz militó un tiempo en un pequeño partido trotskista que lo criticaba con dureza. [PAUSA 1s]
+El régimen de Velasco anunciaba un país nuevo: reforma agraria, empresas extranjeras nacionalizadas, el fin del pasado oligárquico. [PAUSA 0,8s] Quiroz militó un tiempo en un pequeño partido trotskista que lo criticaba con dureza. [PAUSA 1,2s]
 
 Para un estudiante de esa época, la historia no era un curso más: era la manera de responder una pregunta. [PAUSA 0,6s] ¿El país estaba cambiando de verdad? ¿O repetía lo de siempre? [PAUSA 2,5s]
 
@@ -254,9 +254,9 @@ Antes iba al final, como recuerdo. Ahora va en su año, antes del viaje (ver «T
 **Cambio:** de «la élite derrochó la riqueza del guano» a «la deuda se infló a propósito, con funcionarios cómplices adentro del Estado».
 
 **VO:**
-Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso de la historia, dueño de una gran biblioteca en Lima. [PAUSA 0,5s] Le sugirió mirar con más cuidado el siglo diecinueve. [PAUSA 1s]
+Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso de la historia, dueño de una gran biblioteca en Lima. [PAUSA 0,8s] Le sugirió mirar con más cuidado el siglo diecinueve. [PAUSA 1,5s]
 
-Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono. [PAUSA 0,6s] Los historiadores de entonces decían que esa riqueza se había derrochado en lujos. [PAUSA 1s]
+Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono. [PAUSA 0,6s] Los historiadores de entonces decían que esa riqueza se había derrochado en lujos. [PAUSA 1,2s]
 
 Quiroz siguió una deuda que el Estado decidió pagar con esa plata, en mil ochocientos cincuenta. [PAUSA 0,6s] Y encontró algo peor. [PAUSA 0,6s] Se había inflado el valor de la deuda para enriquecerse a costa del Estado. Y adentro del mismo Estado había funcionarios cómplices. [PAUSA 1,2s]
 
@@ -288,17 +288,15 @@ Fue su tesis, en mil novecientos ochenta: su primer caso. [PAUSA 0,8s] ¿Adónde
 **Cambio:** de «encontró un caso» a «aprendió a contar, y a contrastar cada cifra con los documentos».
 
 **VO:**
-Un caso muestra cómo funciona un mecanismo. Para saber cuánto pesa y si se repite, hay que contar. [PAUSA 1s]
+Un caso muestra cómo funciona. Para saber cuánto pesa, y si se repite, hay que contar. [PAUSA 1,5s]
 
-A comienzos de los ochenta hace algo poco común. Buena parte de los historiadores peruanos miraba a París, la ciudad de Braudel, donde se habían formado sus propios profesores. [PAUSA 0,9s] Él se va a Nueva York, a la Universidad de Columbia. [PAUSA 1,8s]
+A comienzos de los ochenta, buena parte de los historiadores peruanos miraba a París. [PAUSA 0,5s] Era la ciudad de Braudel, y ahí se habían formado sus propios profesores. [PAUSA 0,9s] Él se va a Nueva York, a la Universidad de Columbia. [PAUSA 1,8s]
 
-Allí, el historiador Herbert Klein se fija en él y le ofrece una beca. [PAUSA 0,5s] Y aprende historia cuantitativa: pensar el pasado con números, no solo con discursos. [PAUSA 1s]
+Allí, el historiador Herbert Klein se fija en él y le ofrece una beca. [PAUSA 0,8s] Y aprende historia cuantitativa: pensar el pasado con números, no solo con discursos. [PAUSA 1,5s]
 
 Una de sus herramientas se llama regresión. Imagina muchos puntos desordenados: cada uno, un dato. A simple vista, solo ruido. [PAUSA 0,6s] La regresión busca la línea que mejor pasa entre todos. Si hay una tendencia, ayuda a verla, y dice cuánto pesa. [PAUSA 1,5s]
 
-De otro profesor, Kenneth Maxwell, aprende que un buen historiador combina la profundidad con la claridad. [PAUSA 1,2s]
-
-Con los años se vuelve, en palabras de Cueto, la máxima autoridad en la historia financiera del Perú. [PAUSA 0,8s] Y sus ideas también se mueven: de aquel joven trotskista pasa a una postura liberal. [PAUSA 1,2s]
+Con los años se vuelve, en palabras de Cueto, la máxima autoridad en la historia financiera del Perú. [PAUSA 1s] Y sus ideas también se mueven: de aquel joven trotskista pasa a una postura liberal. [PAUSA 1,2s]
 
 Entonces ya sabía hacer las dos cosas: contar, y contrastar cada cifra con los documentos. [PAUSA 2s]
 
@@ -307,7 +305,6 @@ Entonces ya sabía hacer las dos cosas: contar, y contrastar cada cifra con los 
 - El viaje Lima → Nueva York, como está: París se apaga, con `SUS PROFESORES EN LA PUCP · HERACLIO BONILLA · ALBERTO FLORES GALINDO` junto a la ruta que llega entera y se borra. La cámara hace el viaje en la pausa de 1,8 s (`pesado`; el motivo es el trayecto), con los paralelos y el contador de ≈ 5900 km.
 - Ficha `COLUMBIA UNIVERSITY · BECA · H. S. KLEIN`. Título en pantalla: **«Pensar la historia con números, no solo con discursos.»**
 - **La regresión, en tres tiempos.** Primero los puntos solos y desordenados («solo ruido»), quietos un momento. Con «la línea que mejor pasa», la recta busca su lugar entre ellos (`natural`). Con «cuánto pesa», la recta se inclina hasta su pendiente (`solemne`). Rótulo `Regresión`. Es una ilustración sin datos ni ejes, como hoy, porque en el libro no hay regresión (ficha, §11).
-- «Kenneth Maxwell»: la balanza `PROFUNDIDAD` / `CLARIDAD`, que se equilibra en la pausa (`pesado`).
 - «la máxima autoridad»: los lomos del estante con los títulos (*La deuda defraudada*, *Banqueros en conflicto*, *Deudas olvidadas*, *Domestic and foreign finance in modern Peru*) y la ficha `BARUCH COLLEGE · CUNY · NUEVA YORK`. La carrera se lee; no se narra.
 - «sus ideas también se mueven»: la brújula llega a los dos topes, de `1970s` a `1990s–2000s`, con golpe y rebote. En el polo de los setenta, `MILITANTE TROTSKISTA · CONTRA EL GOBIERNO MILITAR`. En el otro, `POSTURA LIBERAL · IGUALDAD DE OPORTUNIDADES`. Sin «izquierda» ni «derecha».
 - «Entonces…»: el fichero `ARCHIVO` y la nube de puntos, uno al lado del otro. Una ficha se levanta del fichero y un punto vuela en arco al papel (`ligero`). Es la imagen que junta la sección: número y documento.
@@ -316,7 +313,6 @@ Entonces ya sabía hacer las dos cosas: contar, y contrastar cada cifra con los 
 
 **Fuente:**
 - París como «la meca», Columbia, la beca de Klein, la historia cuantitativa y las regresiones múltiples: prólogo, p. 18 (C13, C14). Los profesores formados en París: `fuentes.md`, s05.
-- Maxwell, «combinar la profundidad con la claridad»: p. 19 (C15).
 - «la máxima autoridad en la historia financiera peruana»: p. 20. Los títulos: pp. 17 y 20. Baruch y CUNY: p. 21.
 - La postura liberal y la igualdad de oportunidades: pp. 22–23 (C16).
 - Contrastar cifras y documentos: «contrastando y cruzando información de origen cuantitativo y cualitativo» (p. 29).
@@ -330,17 +326,17 @@ Es el pico del episodio. Responde la pregunta de la ESC 3 y trae el giro.
 **Cambio:** de «¿el país cambia o repite?» a «cambiaron los gobiernos y la corrupción nunca fue baja, y el régimen contra el que militó salió el más corrupto de su periodo».
 
 **VO:**
-Después del guano siguió encontrando escándalos. Y notó algo que escribió en el prefacio de su último libro: en el Perú, la corrupción no era algo esporádico, sino sistémico. [PAUSA 1,2s]
+Después del guano siguió encontrando escándalos. [PAUSA 0,5s] Y notó algo que escribió en el prefacio de su último libro: en el Perú, la corrupción no era algo esporádico, sino sistémico. [PAUSA 1,5s]
 
-Faltaba con qué estudiarla, escribió. La mayoría de los estudiosos la veía como algo anecdótico, y hasta de cierta utilidad. [PAUSA 0,8s] En mil novecientos noventa y cinco encontró estudios nuevos que medían cuánto daña la corrupción al crecimiento de los países en desarrollo. [PAUSA 1s]
+En cambio, la mayoría de los estudiosos, escribió, la veía como algo anecdótico, y hasta de cierta utilidad. [PAUSA 1s] En mil novecientos noventa y cinco encontró estudios nuevos sobre cuánto daña la corrupción al crecimiento. [PAUSA 1,2s]
 
 En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio? [PAUSA 0,5s] Salió en un libro de homenaje a Félix Denegri Luna, el que le había dicho que mirara el siglo diecinueve. [PAUSA 1s]
 
-Ese mismo año cayó el régimen de Fujimori y Montesinos. Su caída dejó abundantes pruebas de cómo funcionaban sus redes. [PAUSA 1,2s]
+Ese mismo año cayó el régimen de Fujimori y Montesinos, y su caída dejó abundantes pruebas. [PAUSA 1,5s]
 
 Con todo eso le sacó la cuenta al Perú, década por década, desde la colonia hasta el año dos mil. [PAUSA 1s] Encontró épocas de corrupción moderada, alta y muy alta. [PAUSA 1s] Ninguna de corrupción baja. [SILENCIO 2s] Ni una, en toda la historia que estudió. [PAUSA 1,5s]
 
-Y en esa cuenta hay un régimen que él conocía bien. [PAUSA 0,6s] El estudiante que militó en contra del gobierno militar lo midió décadas después. [PAUSA 0,6s] Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta. [PAUSA 1,2s] Él mismo llamó a sus cálculos estimados preliminares, sujetos a revisión. [PAUSA 1,2s]
+Y en esa cuenta hay un régimen que él conocía bien. [PAUSA 1s] El estudiante que militó en contra del gobierno militar lo midió décadas después. [PAUSA 0,6s] Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta. [PAUSA 1,2s] Él mismo llamó a sus cálculos estimados preliminares, sujetos a revisión. [PAUSA 1,2s]
 
 Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta. [PAUSA 0,6s] Los gobiernos cambiaban, y la corrupción subía y bajaba, pero nunca llegó a ser baja. [PAUSA 2s]
 
@@ -376,15 +372,15 @@ Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta. [PAU
 **VO:**
 La pregunta de esta serie es esa: por qué, si cambian los gobiernos, la corrupción nunca llega a ser baja. [PAUSA 1,5s]
 
-Para responderla vamos a seguir su libro en orden, desde mil setecientos cincuenta. [PAUSA 0,6s] No vamos por presidentes, sino por lo que se repartía en cada época: el botín. [PAUSA 0,8s] La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil. [PAUSA 1s] Un tramo por botín. [PAUSA 1,2s]
+Para responderla vamos a seguir su libro en orden, desde mil setecientos cincuenta. [PAUSA 0,6s] No vamos por presidentes, sino por lo que se repartía en cada época: el botín. [PAUSA 0,8s] La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil. [PAUSA 1,2s] Un tramo por botín. [PAUSA 1,2s]
 
-Cada tramo trae su cuenta: cuánto costó la corrupción en esa época, con la cifra que calculó Quiroz. [PAUSA 0,6s] Cómo la sacó, lo vemos en el primer episodio. [PAUSA 1s]
+Cada tramo trae su cuenta: la cifra que Quiroz calculó para esa época. [PAUSA 0,8s] Cómo la sacó, lo vemos en el primer episodio. [PAUSA 1s]
 
 Y en cada capítulo de su libro hay alguien que denunció. [PAUSA 0,5s] Quiroz lo contó desde ellos, y nosotros también. [PAUSA 1s]
 
 En cada tramo vamos a buscar lo mismo: desde cuándo, quiénes, cómo, cuánto. [PAUSA 0,5s] Y si castigaron a alguien. [PAUSA 1,5s]
 
-Marcos Cueto firmó su prólogo en Río de Janeiro, semanas después de la muerte de su amigo. [PAUSA 0,5s] Escribió que únicamente nos quedaba leer y estudiar sus publicaciones. [PAUSA 1s] Eso vamos a hacer. [PAUSA 1,5s]
+Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo. [PAUSA 0,5s] Escribió que únicamente nos quedaba leer y estudiar sus publicaciones. [PAUSA 1s] Eso vamos a hacer. [PAUSA 1,5s]
 
 **Imagen:** la `LineaDeTiempo` de 000·s10 se vuelve el mapa de la serie. En el 000 iba por capítulos; aquí va por tramos.
 - «La pregunta de esta serie…»: sobre la pizarra, en tiza, la pregunta escrita entera. Es la frase que la gente anota. Queda arriba, chica, durante toda la escena.
@@ -469,15 +465,17 @@ Esto es lo que cambió respecto del guion del 21 de noviembre y de la estructura
    - «inagotable» (ESC 2);
    - la larga duración de Braudel, con su palabra quieta y su remate (ESC 4);
    - la regresión explicada en tres tiempos (ESC 6), sin atarla a la cuenta;
+   - la ficha de Cueto y la cita del volante (ESC 2 y ESC 3);
    - el sello de 1850 y «¿Adónde fue a parar esa plata?» (ESC 5).
-9. **La cautela de los cálculos se mudó** de la ESC 6 («Cambió de ideas. Sus cálculos eran provisionales…») a la ESC 7, junto a las cifras que cuida. En la ESC 6, la frase certificaba rigor por un cambio de ideas, que es lo que la revisión externa del 3 de noviembre había objetado.
-10. **La brújula pierde la cita «La fragilidad institucional genera, pues, corrupción»** (p. 531) en su polo liberal. Es la respuesta de Quiroz a la pregunta de la serie: si sale en el Prólogo, aunque sea solo en pantalla, la serie empieza contestada. Queda guardada para el epílogo de la serie (ver «Dudas para Gerson»).
-11. **Nombres y cifras en la voz, por escena.** El tope es de 6 por minuto, y lo que pasa del tope va a la pantalla:
+9. **Sale la línea de Maxwell** («un buen historiador combina la profundidad con la claridad», ESC 6) y, con ella, la balanza. Es cierta (p. 19) y es el lema del canal, pero no sirve al ángulo, y sin ella el episodio baja de los 8 minutos. Si Gerson la quiere, vuelve en el mismo lugar con 17 palabras y unos 7 s.
+10. **La cautela de los cálculos se mudó** de la ESC 6 («Cambió de ideas. Sus cálculos eran provisionales…») a la ESC 7, junto a las cifras que cuida. En la ESC 6, la frase certificaba rigor por un cambio de ideas, que es lo que la revisión externa del 3 de noviembre había objetado.
+11. **La brújula pierde la cita «La fragilidad institucional genera, pues, corrupción»** (p. 531) en su polo liberal. Es la respuesta de Quiroz a la pregunta de la serie: si sale en el Prólogo, aunque sea solo en pantalla, la serie empieza contestada. Queda guardada para el epílogo de la serie (ver «Dudas para Gerson»).
+12. **Nombres y cifras en la voz, por escena.** El tope es de 6 por minuto, y lo que pasa del tope va a la pantalla:
     - Los siete denunciantes van solo en pantalla (ESC 8). La voz nombra a Ulloa, y en la ESC 9.
     - En la ESC 7, *Corrupt Circles* (2008) y los años 1963–1989 van solo en pantalla.
     - El 42 % y el 4,9 % de los años setenta no entran: son de la serie por década (A.6), y el juicio de Quiroz se apoya en el A.7. Así no se mezclan dos series en una frase (acta del Escribano sobre la versión 1, n.º 10).
-12. **El mínimo de 10 palabras no se aplica a la voz,** como se decidió en el Ep. 3 (decisión 6): es texto para el oído. Se quedan solo los remates con función: «Y en contra de él.», «Y encontró algo peor.», «Ninguna de corrupción baja.», «Un tramo por botín.», «Y si castigaron a alguien.», «Eso vamos a hacer.», «Intentó limpiarla.» y «Y perdió.». No hay rachas de oraciones cortas sin enlace.
-13. **Lo que el Prólogo siembra y cosecha** (corrige la tabla de hilos de `arco-estructura.md` cuando se apruebe):
+13. **El mínimo de 10 palabras no se aplica a la voz,** como se decidió en el Ep. 3 (decisión 6): es texto para el oído. Se quedan solo los remates con función: «Y en contra de él.», «Y encontró algo peor.», «Ninguna de corrupción baja.», «Un tramo por botín.», «Y si castigaron a alguien.», «Eso vamos a hacer.», «Intentó limpiarla.» y «Y perdió.». No hay rachas de oraciones cortas sin enlace.
+14. **Lo que el Prólogo siembra y cosecha** (corrige la tabla de hilos de `arco-estructura.md` cuando se apruebe):
 
     | Hilo | Se siembra | Se cosecha |
     |---|---|---|
@@ -490,7 +488,7 @@ Esto es lo que cambió respecto del guion del 21 de noviembre y de la estructura
     | La cuenta de cada época | Prólogo ESC 8 (la promesa) | Ep. 1, ESC 9 (el método), y cada episodio |
     | Huancavelica, 1758, y Ulloa | Prólogo ESC 9 | Ep. 1, ESC 0 |
 
-14. **La duración.** Medida con el contador del Escribidor (`scratchpad/vo.py`): palabras de la **VO** sin las marcas de pausa, a 3,2 palabras por segundo, más las pausas escritas. La tabla está en la nota de cuenta, al final. El aumento sobre los 5:37 de hoy viene casi entero de las ESC 7, 8 y 9, que son lo nuevo que el encargo pide.
+15. **La duración.** Medida con un contador de la sesión (`scratchpad/cuenta_prologo.py`, adaptado de `vo.py`): palabras de la **VO** sin las marcas de pausa, a 3,2 palabras por segundo, más las pausas escritas. La tabla está en la nota de cuenta, al final. El aumento sobre los 5:37 de hoy viene casi entero de las ESC 7, 8 y 9, que son lo nuevo que el encargo pide.
 
 ## Lo que este guion obliga a cambiar fuera de él
 
@@ -508,7 +506,7 @@ Nada de esto se hace hasta que Gerson apruebe el guion.
   - la línea de tiempo por tramos, con sus objetos y sus casillas de cifra (ESC 8);
   - la ficha de Ulloa con su medallón (ESC 9).
 - **fuentes.md:** registrar los datos nuevos con su página: el prefacio (pp. 31–32), el homenaje a Denegri (p. 23), la p. 441, la p. 55, la p. 59 y las pp. 83–84. La fila de s07 («Próximo: 1850 · La deuda defraudada») ya no vale.
-- **glosario.txt:** Huancavelica, Ulloa, Montesinos, Denegri y Maxwell, si no están.
+- **glosario.txt:** Huancavelica, Ulloa, Montesinos y Denegri, si no están.
 - **arco-estructura.md:** la tabla de hilos (decisión 13) y la línea «Prólogo hecho; falta su puente final» de `mapa-serie.md`.
 - **Escaleta:** medir el semáforo de §8 con la voz nueva, sobre todo en la ESC 7 (la más cargada) y en la ESC 8.
 
@@ -529,13 +527,26 @@ Nada de esto se hace hasta que Gerson apruebe el guion.
 3. **«Producía» o «produce»** en la primera frase del gancho (decisión 3).
 4. **«Soles» en el gancho:** se queda, como está aprobado y justificado en `fuentes.md`. Se anota solo porque «cada diez soles que gastaba el Estado» desde 1820 suena a moneda de época.
 5. **¿Cuándo se limpian las pruebas de imprenta?** Antes era «al final del arco, en 0·4». Ya no hay arco. Propuesta: al final de la serie, en el epílogo.
-6. **La cita «La fragilidad institucional genera, pues, corrupción»** sale de la brújula y se guarda para el epílogo de la serie (decisión 10). ¿De acuerdo?
-7. **La duración.** Unos 7 min 43 s es más que los 5:37 de hoy y menos que el techo de 8 min. Si hay que recortar, lo primero que puede salir es la línea de Maxwell (ESC 6, unos 7 s) y la frase de 1995 (ESC 7, unos 8 s). La de 1995 tiene su lugar previsto en el Prólogo (`mapa-serie.md`).
+6. **La cita «La fragilidad institucional genera, pues, corrupción»** sale de la brújula y se guarda para el epílogo de la serie (decisión 11). ¿De acuerdo?
+7. **La duración.** Unos 7 min 55 s es más que los 5:37 de hoy y queda justo debajo del techo de 8 min. La cuenta es a 3,2 palabras por segundo; si la toma real sale más lenta, se pasa. Lo primero que puede salir: la frase de 1995 (ESC 7, unos 6 s), aunque `mapa-serie.md` le reservaba lugar en el Prólogo, y la línea de las ideas que se mueven (ESC 6, unos 5 s), aunque prepara el giro. Lo que no conviene cortar es la ESC 7: es el pico.
 
 ## Nota de cuenta
 
-Contador del Escribidor (`scratchpad/vo.py`): palabras de la **VO** sin las marcas, a 3,2 palabras por segundo, más las pausas escritas. La pausa de 6 s de la cruz cuenta entera.
+Contador de la sesión (`scratchpad/cuenta_prologo.py`): palabras de la **VO** sin las marcas, a 3,2 palabras por segundo, más las pausas escritas. La pausa de 6 s de la cruz cuenta entera.
 
-| Escena | Palabras | Pausas | Total |
-|---|---|---|---|
-| (se completa con la medición) | | | |
+| Escena | Palabras | Pausas | Total | Voz en la escena |
+|---|---|---|---|---|
+| ESC 0 · El gancho | 70 | 5,7 s | 0:28 | 79 % |
+| ESC 1 · Los días extra | 80 | 13,5 s | 0:39 | 65 % |
+| ESC 2 · Inagotable | 67 | 5,4 s | 0:26 | 79 % |
+| ESC 3 · Y en contra de él | 92 | 7,7 s | 0:37 | 79 % |
+| ESC 4 · Larga duración | 117 | 12,1 s | 0:49 | 75 % |
+| ESC 5 · El primer caso | 126 | 9,8 s | 0:49 | 80 % |
+| ESC 6 · Aprender a medir | 170 | 13,3 s | 1:06 | 80 % |
+| ESC 7 · Ni una | 234 | 19,3 s | 1:32 | 79 % |
+| ESC 8 · La serie | 161 | 13,6 s | 1:04 | 79 % |
+| ESC 9 · Huancavelica, 1758 | 51 | 5,1 s | 0:21 | 76 % |
+| ESC 10 · Cierre | 7 | 2,5 s | 0:05 | — |
+| **Total** | **1 175** | **1:48** | **7:55** | **77 %** |
+
+La voz queda en el 80 % o menos de cada escena, que es el tope del semáforo (CLAUDE §8); la meta del episodio es un 70 %, y no se alcanza. Las ESC 5 y 6 están en el borde. La escaleta medirá de nuevo con la toma real, que agrega el aire de los respiros (revisión del 10 de noviembre). Ninguna oración pasa de 25 palabras; la única que llega a 25 es la primera del gancho, que ya estaba aprobada.
