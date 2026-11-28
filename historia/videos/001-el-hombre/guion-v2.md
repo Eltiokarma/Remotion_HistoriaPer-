@@ -6,7 +6,7 @@
 **Pregunta de la serie:** si cambian los gobiernos, ¿por qué la corrupción nunca llega a ser baja? (ESC 7 y ESC 8).
 **Palabra del episodio:** *la larga duración* (en francés, *la longue durée*: Braudel, 1958). Sin cambio.
 **Duración estimada:** 1 175 palabras de voz. A 3,2 palabras por segundo (la tasa real de `eleven_v4`), son 6 min 7 s de voz y 1 min 48 s de pausas escritas: **unos 7 min 55 s**, con la tarjeta final. A 2,6 palabras por segundo, la tasa del encargo común, serían unos 9 min 19 s. La tabla por escena está al final, en «Nota de cuenta».
-**Estado:** borrador del Escribidor, para el Escribano. Escrito el 28 de noviembre de 2026 sobre `guion.md` (corregido el 21 de noviembre), que no se toca: lo leen los scripts de la voz y del render.
+**Estado:** borrador del Escribidor, revisado y corregido por el Escribano el 28 de noviembre de 2026 (acta al final; la duración de esta cabecera es la del borrador, y la nueva está en el acta). Escrito el 28 de noviembre de 2026 sobre `guion.md` (corregido el 21 de noviembre), que no se toca: lo leen los scripts de la voz y del render.
 
 Las marcas entre corchetes son de dirección: `[PAUSA 1s]` va a la voz; `[SILENCIO 2s]` quita también la música, y va una sola vez. **Imagen** dice qué aparece con cada frase, con su peso de movimiento (`solemne`, `pesado`, `natural`, `ligero`, `tenso`) y, si la cámara se mueve, de qué a qué y por qué. Lo que está en pantalla no se lee en voz alta: los nombres completos, las fechas exactas, las cifras exactas y las citas textuales van en fichas.
 
@@ -360,7 +360,7 @@ Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta. [PAU
 - El ensayo de 2000, en el homenaje a Denegri (PUCP, 2000, pp. 684–690): prólogo, p. 23.
 - La caída del régimen en noviembre de 2000, que «generó abundantes fuentes históricas que exponían las dimensiones sistémicas de planes y redes»: prefacio, p. 32.
 - La cuenta por década: cuadro 1.2 (p. 125), A.4 (p. 548) y A.6 (p. 550). La escala y «no se detectaron evidencias de periodos de corrupción baja o muy baja»: p. 554. «No ha habido ningún periodo o ciclo histórico de poca o baja corrupción»: epílogo, p. 532.
-- El régimen militar, «el más corrupto del periodo», «seguido por el primer gobierno de Alan García (cuadro A.7)»: cap. 6, p. 441. Que militó contra él: prólogo, p. 16. En el A.7 (pp. 552–553), la «Revolución» militar (1968–1980) tiene 43 % del gasto y 5,0 % del PBI; Belaúnde 2.º, 3,8 %; García 1.º, 4,0 %.
+- El régimen militar, «el más corrupto del periodo», «seguido por el primer gobierno de Alan García (cuadro A.7)»: cap. 6, p. 441. Que militó contra él: prólogo, p. 16. En el A.7 (p. 553), la «Revolución» militar (1968–1980) tiene 43 % del gasto y 5,0 % del PBI; Belaúnde 2.º, 3,8 %; García 1.º, 4,0 %.
 - Los picos y los regímenes autoritarios: «Los periodos en los cuales la corrupción alcanzó niveles altos o sumamente altos coincidieron con los regímenes más autoritarios: el virreinato tardío (1800-1820), […] el Docenio militar (1968-1980) y el fujimorato (la década de 1990)» (epílogo, p. 532). El fujimorato: 50 % del gasto y 4,5 % del PBI (p. 519; A.7).
 - «estimados preliminares, obviamente sujetos a revisión»: p. 57.
 - Los ciclos, que suben y bajan «pese a las variaciones cíclicas»: p. 554.
@@ -460,7 +460,7 @@ Esto es lo que cambió respecto del guion del 21 de noviembre y de la estructura
    - «todo lo que produce» pasa a «todo lo que producía», porque el promedio es de 1820 a 2000 y en presente se oía como una cifra de hoy. Si Gerson prefiere el presente, se vuelve atrás sin tocar nada más.
 4. **«Casi nadie lee» sale de la ESC 1.** La revisión del 30 de octubre lo pedía («"Casi nadie / alguien lee" sale») y el guion del 21 de noviembre todavía lo tenía.
 5. **«Nuestro historiador» pasa a «Ese historiador».** Por la distancia respetuosa (guía §2.8: «No tenemos esa cercanía»), y porque retoma al «historiador limeño» del gancho.
-6. **«Y en contra de él.» vuelve** (estaba en el 000; `direccion-historia` §8 la pide). Va pegada a «en pleno gobierno militar», que es su antecedente, y la frase del régimen de Velasco pasa después. En la ESC 7 retorna cambiada: «El estudiante que militó en contra del gobierno militar lo midió décadas después.»
+6. **«Y en contra de él.» vuelve** (estaba en el 000; `direccion-historia` §8 la pide). Va pegada a «en pleno gobierno militar», que es su antecedente, y la frase del régimen de Velasco pasa después. En la ESC 7 retorna cambiada: «Y en esa cuenta está el régimen contra el que militó de estudiante.» (frase corregida por el Escribano; ver el acta).
 7. **Cueto anuncia su prólogo en la ESC 2** («escribió el prólogo de su último libro»), para que su frase de la ESC 8 tenga a quién volver. Es un dato que ya estaba en la ficha de pantalla.
 8. **Lo que se conserva tal cual,** como pide el diagnóstico:
    - los días extra (ESC 1);
