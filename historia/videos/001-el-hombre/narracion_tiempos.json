@@ -194,72 +194,72 @@
   ]
  },
  "s04": {
-  "duracion": 51.21,
+  "duracion": 53.01,
   "frases": [
    {
     "texto": "Casi con seguridad fue en un curso de Franklin Pease donde leyó por primera vez a Fernand Braudel, un historiador francés.",
     "desde": 0.3,
-    "hasta": 7.04,
+    "hasta": 7.2,
     "cubre": 0.9523809523809523
    },
    {
     "texto": "Ese autor sostenía que la historia no corre a una sola velocidad.",
-    "desde": 8.04,
-    "hasta": 11.64,
+    "desde": 8.2,
+    "hasta": 11.78,
     "cubre": 1.0
    },
    {
     "texto": "Arriba van los acontecimientos: los gobiernos, las guerras, las noticias.",
-    "desde": 12.06,
-    "hasta": 16.86,
+    "desde": 12.2,
+    "hasta": 16.999,
     "cubre": 1.0
    },
    {
     "texto": "Se mueven rápido, como las olas.",
-    "desde": 17.28,
-    "hasta": 19.18,
+    "desde": 17.42,
+    "hasta": 19.42,
     "cubre": 1.0
    },
    {
     "texto": "Debajo avanzan la economía y la sociedad, a un paso más lento.",
-    "desde": 20.18,
-    "hasta": 24.12,
+    "desde": 20.42,
+    "hasta": 24.5,
     "cubre": 1.0
    },
    {
     "texto": "Y en el fondo está la relación del hombre con su medio: la tierra, el clima.",
-    "desde": 25.12,
-    "hasta": 29.52,
+    "desde": 25.5,
+    "hasta": 30.26,
     "cubre": 1.0
    },
    {
     "texto": "Eso casi no se mueve.",
-    "desde": 30.02,
-    "hasta": 31.42,
+    "desde": 30.7,
+    "hasta": 32.06,
     "cubre": 1.0
    },
    {
-    "texto": "A esa historia lenta, Braudel la llamó larga duración.",
-    "desde": 32.92,
-    "hasta": 36.26,
+    "texto": "Braudel le dio un nombre a ese tiempo lento: la larga duración.",
+    "desde": 33.56,
+    "hasta": 37.26,
     "cubre": 1.0
    },
    {
     "texto": "Quiroz se quedó con esa idea: aprendió a mirar lo que persiste, como las estructuras de la economía.",
-    "desde": 38.26,
-    "hasta": 43.48,
+    "desde": 39.26,
+    "hasta": 44.52,
     "cubre": 1.0
    },
    {
     "texto": "Hay cosas que siguen igual aunque cambien los gobiernos.",
-    "desde": 44.48,
-    "hasta": 47.3,
+    "desde": 45.52,
+    "hasta": 48.32,
     "cubre": 1.0
    },
    {
-    "texto": "Esa mirada larga guía esta serie.",
-    "desde": 48.8,
-    "hasta": 50.92,
+    "texto": "La larga duración es también la mirada de esta serie.",
+    "desde": 49.82,
+    "hasta": 52.72,
     "cubre": 1.0
    }
   ]
@@ -318,96 +318,84 @@
   ]
  },
  "s06": {
-  "duracion": 66.79,
+  "duracion": 59.01,
   "frases": [
    {
-    "texto": "Un caso muestra cómo funciona un robo.",
-    "desde": 0.3,
-    "hasta": 2.62,
-    "cubre": 1.0
-   },
-   {
-    "texto": "Para saber si se repite, y cuánto pesa, hay que contar.",
-    "desde": 3.08,
-    "hasta": 6.5,
-    "cubre": 1.0
-   },
-   {
     "texto": "A comienzos de los ochenta, buena parte de los historiadores peruanos miraba a París.",
-    "desde": 8.0,
-    "hasta": 12.42,
+    "desde": 0.3,
+    "hasta": 4.98,
     "cubre": 1.0
    },
    {
     "texto": "Era la ciudad de Braudel, y ahí se habían formado sus propios profesores.",
-    "desde": 12.84,
-    "hasta": 16.82,
+    "desde": 5.44,
+    "hasta": 9.52,
     "cubre": 1.0
    },
    {
     "texto": "Quiroz, en cambio, se fue a Nueva York, a la Universidad de Columbia.",
-    "desde": 17.18,
-    "hasta": 20.96,
+    "desde": 9.92,
+    "hasta": 13.62,
     "cubre": 1.0
    },
    {
     "texto": "Allí, el historiador Herbert Klein le ofreció una beca.",
-    "desde": 22.76,
-    "hasta": 25.76,
+    "desde": 15.42,
+    "hasta": 18.34,
     "cubre": 1.0
    },
    {
     "texto": "Y aprendió historia cuantitativa: pensar el pasado con números, no solo con discursos.",
-    "desde": 26.1,
-    "hasta": 31.18,
+    "desde": 18.72,
+    "hasta": 23.76,
     "cubre": 1.0
    },
    {
     "texto": "Una de sus herramientas se llama regresión.",
-    "desde": 32.68,
-    "hasta": 34.86,
+    "desde": 25.26,
+    "hasta": 27.38,
     "cubre": 1.0
    },
    {
     "texto": "Imagina muchos puntos desordenados: cada uno, un dato.",
-    "desde": 35.24,
-    "hasta": 38.82,
+    "desde": 27.8,
+    "hasta": 31.44,
     "cubre": 1.0
    },
    {
     "texto": "A simple vista, solo ruido.",
-    "desde": 39.16,
-    "hasta": 40.86,
+    "desde": 31.82,
+    "hasta": 33.48,
     "cubre": 1.0
    },
    {
     "texto": "La regresión traza la línea que mejor pasa entre todos.",
-    "desde": 41.22,
-    "hasta": 44.3,
+    "desde": 33.88,
+    "hasta": 36.9,
     "cubre": 1.0
    },
    {
     "texto": "Si hay una tendencia, la deja ver y mide su fuerza.",
-    "desde": 44.7,
-    "hasta": 47.68,
+    "desde": 37.28,
+    "hasta": 40.24,
     "cubre": 1.0
    },
    {
     "texto": "Con los años llegó a ser, en palabras de Cueto, la máxima autoridad en la historia financiera peruana.",
-    "desde": 49.18,
-    "hasta": 54.64,
+    "desde": 41.74,
+    "hasta": 47.04,
     "cubre": 1.0
    },
    {
     "texto": "Sus ideas también cambiaron: de aquel joven trotskista pasó a una postura liberal.",
-    "desde": 55.64,
-    "hasta": 60.26,
+    "desde": 48.04,
+    "hasta": 52.58,
     "cubre": 1.0
    },
    {
     "texto": "Así reunió las dos cosas: contar, y contrastar cada cifra con los documentos.",
-    "desde": 61.46,
-    "hasta": 66.46,
+    "desde": 53.78,
+    "hasta": 58.68,
     "cubre": 1.0
    }
   ]

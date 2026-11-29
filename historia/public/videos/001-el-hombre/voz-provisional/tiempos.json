@@ -165,7 +165,7 @@
   ]
  },
  "s04": {
-  "duracion": 60.79,
+  "duracion": 63.48,
   "frases": [
    {
     "desde": 0.3,
@@ -204,23 +204,23 @@
    },
    {
     "desde": 37.64,
-    "hasta": 41.1,
-    "texto": "A esa historia lenta, Braudel la llamó larga duración."
+    "hasta": 42.25,
+    "texto": "Braudel le dio un nombre a ese tiempo lento: la larga duración."
    },
    {
-    "desde": 43.1,
-    "hasta": 50.02,
+    "desde": 44.25,
+    "hasta": 51.18,
     "texto": "Quiroz se quedó con esa idea: aprendió a mirar lo que persiste, como las estructuras de la economía."
    },
    {
-    "desde": 51.02,
-    "hasta": 54.48,
+    "desde": 52.18,
+    "hasta": 55.64,
     "texto": "Hay cosas que siguen igual aunque cambien los gobiernos."
    },
    {
-    "desde": 55.98,
-    "hasta": 58.29,
-    "texto": "Esa mirada larga guía esta serie."
+    "desde": 57.14,
+    "hasta": 60.98,
+    "texto": "La larga duración es también la mirada de esta serie."
    }
   ]
  },
@@ -270,81 +270,71 @@
   ]
  },
  "s06": {
-  "duracion": 78.46,
+  "duracion": 69.54,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 2.99,
-    "texto": "Un caso muestra cómo funciona un robo."
-   },
-   {
-    "desde": 3.49,
-    "hasta": 7.72,
-    "texto": "Para saber si se repite, y cuánto pesa, hay que contar."
-   },
-   {
-    "desde": 9.22,
-    "hasta": 14.61,
+    "hasta": 5.68,
     "texto": "A comienzos de los ochenta, buena parte de los historiadores peruanos miraba a París."
    },
    {
-    "desde": 14.96,
-    "hasta": 19.96,
+    "desde": 6.03,
+    "hasta": 11.03,
     "texto": "Era la ciudad de Braudel, y ahí se habían formado sus propios profesores."
    },
    {
-    "desde": 20.86,
-    "hasta": 25.86,
+    "desde": 11.93,
+    "hasta": 16.93,
     "texto": "Quiroz, en cambio, se fue a Nueva York, a la Universidad de Columbia."
    },
    {
-    "desde": 27.66,
-    "hasta": 31.12,
+    "desde": 18.73,
+    "hasta": 22.2,
     "texto": "Allí, el historiador Herbert Klein le ofreció una beca."
    },
    {
-    "desde": 31.92,
-    "hasta": 36.92,
+    "desde": 23.0,
+    "hasta": 28.0,
     "texto": "Y aprendió historia cuantitativa: pensar el pasado con números, no solo con discursos."
    },
    {
-    "desde": 38.42,
-    "hasta": 41.11,
+    "desde": 29.5,
+    "hasta": 32.19,
     "texto": "Una de sus herramientas se llama regresión."
    },
    {
-    "desde": 41.46,
-    "hasta": 44.54,
+    "desde": 32.54,
+    "hasta": 35.62,
     "texto": "Imagina muchos puntos desordenados: cada uno, un dato."
    },
    {
-    "desde": 44.89,
-    "hasta": 46.81,
+    "desde": 35.97,
+    "hasta": 37.89,
     "texto": "A simple vista, solo ruido."
    },
    {
-    "desde": 47.41,
-    "hasta": 51.26,
+    "desde": 38.49,
+    "hasta": 42.33,
     "texto": "La regresión traza la línea que mejor pasa entre todos."
    },
    {
-    "desde": 51.61,
-    "hasta": 55.84,
+    "desde": 42.68,
+    "hasta": 46.92,
     "texto": "Si hay una tendencia, la deja ver y mide su fuerza."
    },
    {
-    "desde": 57.34,
-    "hasta": 64.26,
+    "desde": 48.42,
+    "hasta": 55.34,
     "texto": "Con los años llegó a ser, en palabras de Cueto, la máxima autoridad en la historia financiera peruana."
    },
    {
-    "desde": 65.26,
-    "hasta": 70.26,
+    "desde": 56.34,
+    "hasta": 61.34,
     "texto": "Sus ideas también cambiaron: de aquel joven trotskista pasó a una postura liberal."
    },
    {
-    "desde": 71.46,
-    "hasta": 76.46,
+    "desde": 62.54,
+    "hasta": 67.54,
     "texto": "Así reunió las dos cosas: contar, y contrastar cada cifra con los documentos."
    }
   ]

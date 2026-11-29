@@ -199,9 +199,9 @@ Sin cambios de fondo: es la escena que el diagnóstico pide no perder. Solo se u
 **VO:**
 Casi con seguridad fue en un curso de Franklin Pease donde leyó por primera vez a Fernand Braudel, un historiador francés. [PAUSA 1s] Ese autor sostenía que la historia no corre a una sola velocidad. [PAUSA 0,6s]
 
-Arriba van los acontecimientos: los gobiernos, las guerras, las noticias. Se mueven rápido, como las olas. [PAUSA 1s] Debajo avanzan la economía y la sociedad, a un paso más lento. [PAUSA 1s] Y en el fondo está la relación del hombre con su medio: la tierra, el clima. Eso casi no se mueve. [PAUSA 1,5s] A esa historia lenta, Braudel la llamó larga duración. [PAUSA 2s]
+Arriba van los acontecimientos: los gobiernos, las guerras, las noticias. Se mueven rápido, como las olas. [PAUSA 1s] Debajo avanzan la economía y la sociedad, a un paso más lento. [PAUSA 1s] Y en el fondo está la relación del hombre con su medio: la tierra, el clima. Eso casi no se mueve. [PAUSA 1,5s] Braudel le dio un nombre a ese tiempo lento: la larga duración. [PAUSA 2s]
 
-Quiroz se quedó con esa idea: aprendió a mirar lo que persiste, como las estructuras de la economía. [PAUSA 1s] Hay cosas que siguen igual aunque cambien los gobiernos. [PAUSA 1,5s] Esa mirada larga guía esta serie. [PAUSA 2,5s]
+Quiroz se quedó con esa idea: aprendió a mirar lo que persiste, como las estructuras de la economía. [PAUSA 1s] Hay cosas que siguen igual aunque cambien los gobiernos. [PAUSA 1,5s] La larga duración es también la mirada de esta serie. [PAUSA 2,5s]
 
 **Imagen:** la segunda mitad de `TiempoLargo`, en la pizarra verde de tiza (§2.3; `LICENCIA` del aula, registrada en `fuentes.md`).
 - «Franklin Pease»: el encabezado de la clase, `Etnohistoria Andina · F. Pease`, se escribe en tiza (`ligero`). Con «Braudel», su ficha: `F. BRAUDEL · LA LARGA DURACIÓN`.
@@ -262,8 +262,6 @@ Quiroz siguió la deuda que el gobierno decidió pagar con el dinero del guano, 
 **Cambio:** de «encontró un caso» a «aprendió a contar, y a contrastar cada cifra con los documentos».
 
 **VO:**
-Un caso muestra cómo funciona un robo. [PAUSA 0,5s] Para saber si se repite, y cuánto pesa, hay que contar. [PAUSA 1,5s]
-
 A comienzos de los ochenta, buena parte de los historiadores peruanos miraba a París. Era la ciudad de Braudel, y ahí se habían formado sus propios profesores. [PAUSA 0,9s] Quiroz, en cambio, se fue a Nueva York, a la Universidad de Columbia. [PAUSA 1,8s] Allí, el historiador Herbert Klein le ofreció una beca. [PAUSA 0,8s] Y aprendió historia cuantitativa: pensar el pasado con números, no solo con discursos. [PAUSA 1,5s]
 
 Una de sus herramientas se llama regresión. Imagina muchos puntos desordenados: cada uno, un dato. A simple vista, solo ruido. [PAUSA 0,6s] La regresión traza la línea que mejor pasa entre todos. Si hay una tendencia, la deja ver y mide su fuerza. [PAUSA 1,5s]
@@ -679,3 +677,7 @@ Después de escuchar la voz, Gerson pidió corregir cuatro cosas. Reescribí tod
 La copia anterior está en el historial de git. Los datos y las fuentes no cambian.
 
 **ESC 5, primera frase (Gerson, 29 de noviembre de 2026).** «Lo marcó Félix Denegri…» se prestaba a un mal sentido al oírse. Ahora dice: «un estudioso le abrió otro camino: Félix Denegri Luna, dueño de una gran biblioteca en Lima. Fue él quien le sugirió…».
+
+**ESC 4 y ESC 6 (Gerson, 29 de noviembre de 2026).**
+- *La larga duración* es un término de Braudel, y la voz ahora lo presenta como tal: «Braudel le dio un nombre a ese tiempo lento: la larga duración». Lleva el artículo, como en la traducción de *la longue durée*. El remate también lo nombra: «La larga duración es también la mirada de esta serie».
+- Sale de la ESC 6 el puente «Un caso muestra cómo funciona un robo. Para saber si se repite, y cuánto pesa, hay que contar». Era una frase suelta. La escena empieza en «A comienzos de los ochenta…».

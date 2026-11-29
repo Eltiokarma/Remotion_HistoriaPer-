@@ -24,7 +24,7 @@ EMOCION = {
     "s03": [B, B, S, S, B, B, B, B],
     "s04": [B, B, B, B, B, B, B, B, B, S, S],
     "s05": [B, B, B, B, S, S, S, S],
-    "s06": [B, B, B, B, B, B, B, B, B, B, B, B, B, B, B],
+    "s06": [B, B, B, B, B, B, B, B, B, B, B, B, B],
     "s07": [S, S, S, S, S, S, S, S, S, Q, Q, S, S, S, S, S, S, Q],
     "s08": [S, B, B, B, B, B, B, B, S, Q, Q, B],
     "s09": [B, B, B, Q, Q],
