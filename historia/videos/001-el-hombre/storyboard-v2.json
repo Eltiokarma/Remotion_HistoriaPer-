@@ -160,6 +160,19 @@
        "t": "PROMEDIO 1820–2000 · ESTIMADOS PRELIMINARES",
        "soporte": "tira de cartón",
        "lectura_cps": 9.8
+      },
+      {
+       "en_s": 4.4,
+       "cue": "tres y el cuatro",
+       "t": "3–4 % · LO QUE PRODUCE EL PAÍS (PBI), CADA AÑO",
+       "soporte": "cifra y rótulo de la barra",
+       "lectura_cps": 10.4,
+       "ya_en_remotion": true,
+       "lineas": [
+        "3–4 %",
+        "LO QUE PRODUCE EL PAÍS (PBI), CADA AÑO"
+       ],
+       "nota": "Ya lo dibuja Gancho (props.pbi en escenas.json); faltaba en el storyboard. Al entrar, el contador 1820 → 2000 se atenúa."
       }
      ],
      "camara": {
@@ -199,6 +212,15 @@
        "t": "COSTO ESTIMADO: LO QUE NO LLEGÓ A SU FIN PÚBLICO (DESVÍOS E INVERSIÓN PERDIDA)",
        "soporte": "tira de cartón",
        "lectura_cps": 10.9
+      },
+      {
+       "en_s": 4.1,
+       "cue": "diez soles",
+       "t": "PRESUPUESTO DEL ESTADO",
+       "soporte": "rótulo de las monedas",
+       "lectura_cps": 7.2,
+       "ya_en_remotion": true,
+       "nota": "Ya lo dibuja Gancho (props.monedas.rotulo); va con la cifra 30–40 %. Dice de qué es el porcentaje."
       }
      ],
      "camara": {
@@ -345,6 +367,16 @@
        "t": "NUEVA YORK · 2012",
        "soporte": "ficha a máquina",
        "lectura_cps": 2.3
+      },
+      {
+       "en_s": 2.5,
+       "cue": "pruebas de imprenta",
+       "t": "PRUEBAS DE IMPRENTA · VERSIÓN EN ESPAÑOL",
+       "soporte": "tira de cartón",
+       "lectura_cps": 8.4,
+       "nuevo": true,
+       "agregar_en": "PruebasDeImprenta · beats ficha, correcciones",
+       "nota": "Concepto nuevo (pruebas de imprenta) y qué libro es. La ficha NUEVA YORK · 2012 ya se leyó y se queda encendida, como pide el guion."
       }
      ],
      "camara": {
@@ -597,7 +629,18 @@
      "verbo": "presentar",
      "idea": "Antes del archivo, la piscina.",
      "composicion": "El agua azul cubre la página entera; los carriles corren en horizontal, de izquierda a derecha, con aire a la derecha.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en_s": 0.9,
+       "cue": "nadador",
+       "t": "NATACIÓN · PERÚ · INFANTIL Y JUVENIL",
+       "soporte": "tira de cartón",
+       "lectura_cps": 7.5,
+       "nuevo": true,
+       "agregar_en": "Presentacion · beat piscina",
+       "nota": "Sobre el agua azul, en caja negra al 50 %. Prólogo, p. 15."
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -628,6 +671,16 @@
        "t": "MARCOS CUETO · PRÓLOGO, PP. 15–29",
        "soporte": "ficha a máquina",
        "lectura_cps": 9.1
+      },
+      {
+       "en_s": 3.1,
+       "cue": "historiador",
+       "t": "HISTORIADOR · AMIGO DESDE LOS 15 AÑOS",
+       "soporte": "ficha a máquina (segunda línea de la de Cueto)",
+       "lectura_cps": 12.3,
+       "nuevo": true,
+       "agregar_en": "Presentacion · beat ficha",
+       "nota": "Se teclea bajo MARCOS CUETO · PRÓLOGO, PP. 15–29; es el cargo que la voz dice. La p. 15 dice «desde poco antes que cumpliéramos 16 años»: la voz redondea a quince. Vuelve con la ficha en 8.10."
       }
      ],
      "camara": {
@@ -727,6 +780,15 @@
        "t": "PUCP · 1974",
        "soporte": "sello",
        "lectura_cps": 2.0
+      },
+      {
+       "en_s": 5.0,
+       "cue": "examen de admisión",
+       "t": "ADMISIÓN · 1974",
+       "soporte": "sello",
+       "lectura_cps": 9.7,
+       "ya_en_remotion": true,
+       "nota": "Ya está en TiempoLargo (escenas.json), junto al sello PUCP · 1974."
       }
      ],
      "camara": {
@@ -826,6 +888,17 @@
        "t": "UN PAÍS NUEVO",
        "soporte": "afiche",
        "lectura_cps": 2.9
+      },
+      {
+       "en_s": 5.3,
+       "cue": "oligárquico",
+       "t": "FIN DEL PASADO OLIGÁRQUICO",
+       "soporte": "afiche",
+       "sigue_en": "3.5",
+       "lectura_cps": 3.7,
+       "nuevo": true,
+       "agregar_en": "TiempoLargo · beats afiches, afiche1–3",
+       "nota": "Cuarto afiche, con su palabra, como los otros tres (excepción texto-repite-voz). Entra a 1,1 s del final: pide que el acercamiento de 3.5 empiece 0,5 s después del corte, con el afiche todavía en cuadro. Prólogo, p. 16 («pasado oligárquico»)."
       }
      ],
      "camara": {
@@ -859,6 +932,16 @@
        "soporte": "volante",
        "lectura_cps": 10.9,
        "nota": "Propuesta: el cuerpo del volante (la cita textual de la p. 16, 129 caracteres) se ve en letra de volante pero no hace falta leerlo entero, porque la voz lo dice; legibles, el título y el pie. A 17 caracteres por segundo, el volante entero pide 10,8 s y el plano dura 5,9."
+      },
+      {
+       "en_s": 2.5,
+       "cue": "trotskista",
+       "t": "MILITANTE · PARTIDO TROTSKISTA",
+       "soporte": "tira de cartón",
+       "lectura_cps": 8.8,
+       "nuevo": true,
+       "agregar_en": "TiempoLargo · beats volante, leer",
+       "nota": "El cuerpo del volante no se lee entero (ver la nota del volante); el concepto queda escrito. Entra con la cámara ya quieta, sobre el volante. Es la misma forma del polo de 6.10 (MILITANTE TROTSKISTA)."
       }
      ],
      "camara": {
@@ -957,6 +1040,27 @@
        "t": "F. BRAUDEL · LA LARGA DURACIÓN",
        "soporte": "ficha a máquina",
        "lectura_cps": 13.3
+      },
+      {
+       "en_s": 2.5,
+       "cue": "Franklin Pease",
+       "t": "FRANKLIN PEASE · PROFESOR DE LA PUCP",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 7.1,
+       "nuevo": true,
+       "agregar_en": "TiempoLargo · beats clase, braudel",
+       "nota": "Nombre completo y papel: la tiza solo dice «F. Pease». Prólogo, p. 16: «en el curso de Etnohistoria Andina de Pease», en la PUCP. Con la ficha de Braudel (5,3 s) se atenúa."
+      },
+      {
+       "en_s": 5.9,
+       "cue": "historiador francés",
+       "t": "HISTORIADOR FRANCÉS · 1902–1985",
+       "soporte": "ficha a máquina (segunda línea de la de Braudel)",
+       "sigue_en": "4.2",
+       "lectura_cps": 5.4,
+       "nuevo": true,
+       "agregar_en": "TiempoLargo · beats clase, braudel",
+       "nota": "Cargo que dice la voz y los años, que no dice. Los años son de memoria, por confirmar (sin fuente en fuentes.md)."
       }
      ],
      "camara": {
@@ -1305,6 +1409,20 @@
        "t": "SIGLO XIX · GUANO",
        "soporte": "ficha a máquina",
        "lectura_cps": 3.9
+      },
+      {
+       "en_s": 1.6,
+       "cue": "excremento",
+       "t": "GUANO = EXCREMENTO DE AVES MARINAS · ABONO QUE COMPRABA EUROPA",
+       "soporte": "tira de cartón",
+       "lectura_cps": 18.4,
+       "nuevo": true,
+       "agregar_en": "MecanismoDeuda · beats islas, sacos",
+       "lineas": [
+        "GUANO = EXCREMENTO DE AVES MARINAS",
+        "ABONO QUE COMPRABA EUROPA"
+       ],
+       "nota": "Concepto nuevo de la serie. Q, pp. 164–165; prólogo, p. 18."
       }
      ],
      "camara": {
@@ -1407,6 +1525,15 @@
        "t": "EJEMPLO ILUSTRATIVO",
        "soporte": "rótulo chico",
        "lectura_cps": 4.4
+      },
+      {
+       "en_s": 1.9,
+       "cue": "Se había inflado",
+       "t": "DEUDA INFLADA · PRÓLOGO, P. 18",
+       "soporte": "tira de cartón",
+       "lectura_cps": 6.9,
+       "nuevo": true,
+       "nota": "El concepto del Ep. 3 («cómo se infla la deuda»). La tira LA ÉLITE LO DERROCHÓ EN LUJOS ya está tachada y cuenta como atenuada; quedan dos plenos con EJEMPLO ILUSTRATIVO."
       }
      ],
      "camara": {
@@ -1580,6 +1707,16 @@
        "t": "SUS PROFESORES EN LA PUCP · HERACLIO BONILLA · ALBERTO FLORES GALINDO",
        "soporte": "nota de ruta",
        "lectura_cps": 14.0
+      },
+      {
+       "en_s": 0.0,
+       "cue": "A comienzos",
+       "t": "COMIENZOS DE LOS AÑOS OCHENTA",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 2.9,
+       "nuevo": true,
+       "agregar_en": "AprenderAMedir · beats mapa, paris, paris_notas, duda",
+       "nota": "La fecha que dice la voz. París ya lleva su nombre en el mapa (AprenderAMedir, esquema). Década en letras."
       }
      ],
      "camara": {
@@ -1645,6 +1782,16 @@
        "t": "COLUMBIA UNIVERSITY · BECA · H. S. KLEIN",
        "soporte": "ficha a máquina",
        "lectura_cps": 9.4
+      },
+      {
+       "en_s": 3.3,
+       "cue": "Herbert Klein",
+       "t": "HERBERT S. KLEIN · HISTORIADOR",
+       "soporte": "ficha a máquina (segunda línea de la de Columbia)",
+       "lectura_cps": 16.0,
+       "nuevo": true,
+       "agregar_en": "AprenderAMedir · beat ficha",
+       "nota": "Nombre completo y cargo (el acta del Escribano, R4, ya contaba con que «la ficha da el cargo»). Se teclea al terminar la primera línea. Prólogo, p. 18."
       }
      ],
      "camara": {
@@ -1676,6 +1823,16 @@
        "t": "Pensar la historia con números, no solo con discursos.",
        "soporte": "título",
        "lectura_cps": 16.0
+      },
+      {
+       "en_s": 0.9,
+       "cue": "historia cuantitativa",
+       "t": "HISTORIA CUANTITATIVA",
+       "soporte": "tira de cartón",
+       "lectura_cps": 4.2,
+       "nuevo": true,
+       "agregar_en": "AprenderAMedir · beat discursos",
+       "nota": "El nombre del concepto; el título «Pensar la historia con números…» dice qué es. Prólogo, p. 18."
       }
      ],
      "camara": {
@@ -1791,6 +1948,20 @@
        "t": "BARUCH COLLEGE · CUNY · NUEVA YORK",
        "soporte": "ficha a máquina",
        "lectura_cps": 6.3
+      },
+      {
+       "en_s": 1.6,
+       "cue": "en palabras de Cueto",
+       "t": "«la máxima autoridad en la historia · financiera peruana» · M. CUETO, P. 20",
+       "soporte": "cita",
+       "lectura_cps": 15.9,
+       "nuevo": true,
+       "agregar_en": "AprenderAMedir · beats estante, temas",
+       "lineas": [
+        "«la máxima autoridad en la historia",
+        "financiera peruana» · M. CUETO, P. 20"
+       ],
+       "nota": "La voz cita a Cueto: va la cita con su página. Los lomos se leen como imagen; con la ficha de Baruch son dos rótulos."
       }
      ],
      "camara": {
@@ -2027,6 +2198,16 @@
        "t": "Historia de la corrupción en el Perú: ¿es factible su estudio?",
        "soporte": "título a máquina",
        "lectura_cps": 14.7
+      },
+      {
+       "en_s": 0.9,
+       "cue": "dos mil",
+       "t": "ENSAYO · 2000",
+       "soporte": "pie a máquina",
+       "lectura_cps": 2.3,
+       "nuevo": true,
+       "agregar_en": "LaPregunta (000·s06) · beat titulo",
+       "nota": "El año que dice la voz, bajo el título. La ficha 1995 de 7.4 se atenúa."
       }
      ],
      "camara": {
@@ -2090,6 +2271,20 @@
        "t": "CAÍDA DEL RÉGIMEN · NOVIEMBRE DE 2000",
        "soporte": "ficha a máquina",
        "lectura_cps": 6.6
+      },
+      {
+       "en_s": 2.2,
+       "cue": "Fujimori",
+       "t": "ALBERTO FUJIMORI, PRESIDENTE · VLADIMIRO MONTESINOS, ASESOR",
+       "soporte": "ficha a máquina (líneas 2 y 3 de CAÍDA DEL RÉGIMEN)",
+       "lectura_cps": 13.7,
+       "nuevo": true,
+       "agregar_en": "LaPregunta (000·s06) · beat tv",
+       "lineas": [
+        "ALBERTO FUJIMORI, PRESIDENTE",
+        "VLADIMIRO MONTESINOS, ASESOR"
+       ],
+       "nota": "Personas con su cargo, sin cara. Con la primera línea son 95 caracteres en 5,6 s (17,0 c/s): justo en el tope. Los años del gobierno ya van en 7.12 (FUJIMORATO · 1990–2000). El cargo de Montesinos es de memoria: [VERIFICAR] con el prefacio (p. 32) o el cap. 7."
       }
      ],
      "camara": {
@@ -2237,6 +2432,16 @@
        "soporte": "cita",
        "lectura_cps": 16.6,
        "nota": "Propuesta: «CAP. 6 · 1963–1989» pasa a la tira de cartón del docenio o a fuentes.md; con él son 119 caracteres en 5,9 s."
+      },
+      {
+       "en_s": 3.4,
+       "cue": "sesenta",
+       "t": "1963–1989",
+       "soporte": "corchete sobre el eje del gráfico",
+       "sigue_en": "7.12",
+       "lectura_cps": 0.8,
+       "nuevo": true,
+       "nota": "El periodo que dice la voz, como marca sobre las décadas del gráfico, no como otro rótulo de lectura: la cita ya lleva 16,6 c/s. Es el «CAP. 6 · 1963–1989» que la nota de la cita mandaba fuera. Q, cap. 6."
       }
      ],
      "camara": {
@@ -2505,6 +2710,40 @@
        "t": "2000",
        "soporte": "marca de línea",
        "lectura_cps": 1.8
+      },
+      {
+       "en_s": 0.0,
+       "cue": "La plata",
+       "t": "PLATA Y MERCURIO",
+       "soporte": "nombre de tramo (bajo sus años)",
+       "lectura_cps": 1.9,
+       "nuevo": true,
+       "nota": "Cada tramo lleva su botín escrito bajo sus años: el objeto solo (gota, bono, saco, riel) no nombra el concepto. Cuenta como un solo rótulo con sus años."
+      },
+      {
+       "en_s": 2.8,
+       "cue": "préstamos de Londres",
+       "t": "PRÉSTAMOS DE LONDRES",
+       "soporte": "nombre de tramo (bajo sus años)",
+       "lectura_cps": 3.6,
+       "nuevo": true,
+       "nota": "Tiene 1,0 s antes del tramo siguiente; se queda visible (atenuado) en el tablero que acumula."
+      },
+      {
+       "en_s": 3.8,
+       "cue": "el guano",
+       "t": "GUANO",
+       "soporte": "nombre de tramo (bajo sus años)",
+       "lectura_cps": 1.1,
+       "nuevo": true
+      },
+      {
+       "en_s": 4.7,
+       "cue": "ferrocarriles",
+       "t": "FERROCARRILES",
+       "soporte": "nombre de tramo (bajo sus años)",
+       "lectura_cps": 3.5,
+       "nuevo": true
       }
      ],
      "camara": {
@@ -2835,7 +3074,32 @@
      "verbo": "transformar",
      "idea": "El mercurio era la llave de la plata.",
      "composicion": "Una gota de mercurio al centro, grande; se vuelve una barra de plata en el mismo lugar.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en_s": 2.2,
+       "cue": "mercurio",
+       "t": "MERCURIO · LA ÚNICA MINA IMPORTANTE DE AMÉRICA",
+       "soporte": "tira de cartón",
+       "lectura_cps": 10.4,
+       "nuevo": true,
+       "agregar_en": "Denunciantes (000·s10) · beats mercurio, plata",
+       "lineas": [
+        "MERCURIO",
+        "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"
+       ],
+       "nota": "La ficha de Huancavelica (sigue desde 9.1) se atenúa. Q, cap. 1, p. 59."
+      },
+      {
+       "en_s": 4.7,
+       "cue": "refinar",
+       "t": "SIRVE PARA REFINAR LA PLATA",
+       "soporte": "etiqueta junto a la barra",
+       "lectura_cps": 14.1,
+       "nuevo": true,
+       "agregar_en": "Denunciantes (000·s10) · beats mercurio, plata",
+       "nota": "Junto a la barra. Ojo: la gota que «se vuelve» barra puede leerse como que el mercurio se convierte en plata (ver dudas)."
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
