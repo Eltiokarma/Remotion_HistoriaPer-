@@ -56,11 +56,11 @@ Cumple lo que siembra el puente del Prólogo: Huancavelica, 1758, Ulloa, «Inten
 **Cambio:** de «llega un gobierno nuevo» a «el saliente no entrega las cuentas, y en menos de seis años el acusado es el que llegó».
 
 **VO:**
-Huancavelica, noviembre de mil setecientos cincuenta y ocho. [PAUSA 0,8s] Antonio de Ulloa, marino y hombre de ciencia, llega a gobernar este pueblo y su mina, la única fuente importante de mercurio en América. [PAUSA 0,6s] Al mercurio también se le llamaba azogue, y era fundamental para refinar la plata. [PAUSA 1,2s]
+Huancavelica, noviembre de mil setecientos cincuenta y ocho. [PAUSA 0,8s] Antonio de Ulloa, marino y hombre de ciencia, llega a gobernar este pueblo y su mina, la única fuente importante de mercurio en América. [PAUSA 0,6s] A ese metal también se le llamaba azogue, y era fundamental para refinar la plata. [PAUSA 1,2s]
 
 Hasta entonces mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas. No se las entregó: ni las del tesoro, ni las de los mineros, ni las del mercurio. [PAUSA 1s]
 
-Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año. [PAUSA 0,8s] Un trabajador libre de la mina ganaba unos doscientos. [PAUSA 1,5s]
+Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año. [PAUSA 0,8s] Un trabajador libre de la mina recibía unos doscientos. [PAUSA 1,5s]
 
 Ulloa intentó limpiar esa mina. [PAUSA 0,5s] En menos de seis años, el acusado era él. [PAUSA 1,5s]
 
@@ -91,7 +91,7 @@ Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién pod�
 **VO:**
 No era la primera vez que Ulloa denunciaba algo así. [PAUSA 0,6s] En mil setecientos treinta y cinco, el rey lo mandó a Quito con otro joven marino, Jorge Juan. [PAUSA 0,5s] Iban a ayudar a unos científicos franceses a medir la forma de la Tierra. [PAUSA 0,4s] Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente. [PAUSA 1,2s]
 
-En mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros del rey. Hacia el final, lo dijeron en una línea: [PAUSA 0,5s] «Empieza el abuso del Perú desde aquellos que debieran corregirlo». [PAUSA 1,5s]
+En mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros de la Corona. Hacia el final, lo dijeron en una línea: [PAUSA 0,5s] «Empieza el abuso del Perú desde aquellos que debieran corregirlo». [PAUSA 1,5s]
 
 Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí. [PAUSA 0,6s] Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción. [PAUSA 1s]
 
@@ -117,11 +117,11 @@ Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de
 **Cambio:** de «el rey nombraba a sus funcionarios» a «el rey les vendía el cargo para pagar sus guerras».
 
 **VO:**
-Pero el abuso que denunciaban venía de mucho antes. [PAUSA 0,5s] Según Ulloa y Juan, desde mil seiscientos treinta y tres el rey vendía en el Perú los puestos de su tesoro. [PAUSA 0,4s] Después vendió otros más altos, hasta el de juez. [PAUSA 0,4s] Los compradores eran sobre todo criollos ricos, nacidos aquí. [PAUSA 0,6s] A eso se le llamaba un cargo venal: un cargo que se compraba. [PAUSA 1,2s]
+Pero el abuso que denunciaban venía de mucho antes. [PAUSA 0,5s] Según Ulloa y Juan, desde mil seiscientos treinta y tres el rey vendía en el Perú los puestos de su tesoro. [PAUSA 0,4s] Después sumó otros más altos, hasta el de juez. [PAUSA 0,4s] Los compradores eran sobre todo criollos ricos, nacidos aquí. [PAUSA 0,6s] A eso se le llamaba un cargo venal: un cargo que se pagaba para obtenerlo. [PAUSA 1,2s]
 
 Según Quiroz, el rey los vendía para pagar sus guerras en Europa sin cobrarles más impuestos a las élites de aquí. [PAUSA 1,2s]
 
-Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos. [PAUSA 0,4s] Murió antes de llegar a Lima. [PAUSA 1s] Según Quiroz, una carta anónima de esos años lo explicaba: el que compraba un cargo también vendía. [PAUSA 1s] La venta de cargos se abolió recién en mil ochocientos doce. [PAUSA 1,2s]
+Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos. [PAUSA 0,4s] Murió antes de llegar a Lima. [PAUSA 1s] Según Quiroz, una carta anónima de esos años lo explicaba: el que compraba un cargo también vendía. [PAUSA 1s] Esa práctica se abolió recién en mil ochocientos doce. [PAUSA 1,2s]
 
 Para lo que el virrey ganaba ilegalmente desde su puesto, Quiroz usa una palabra: su premio. [PAUSA 2,5s]
 
@@ -153,7 +153,7 @@ Es el «antes de Ulloa», y coincide con el pico de los cuadros (ESC 9).
 **VO:**
 Un ejemplo de antes de Ulloa. [PAUSA 0,4s] En mil setecientos siete llegó a Lima el virrey marqués de Castelldosrius. [PAUSA 0,5s] No compró el cargo: el rey se lo dio como recompensa. [PAUSA 0,5s] Pero llegaba, dice Quiroz, «fuertemente endeudado», y tal vez contaba con recuperar su fortuna en el Perú. [PAUSA 1,2s]
 
-Se asoció con comerciantes de alto rango, nacidos en España, que metían mercancía de contrabando, contra un decreto del rey, en barcos franceses. [PAUSA 0,6s] De un contrabando de unos tres millones de pesos en mercancía, el virrey se quedó con la cuarta parte. [PAUSA 1,2s]
+Se asoció con comerciantes de alto rango, nacidos en España, que metían mercancía de contrabando, contra un decreto del rey, en barcos franceses. [PAUSA 0,6s] De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte. [PAUSA 1,2s]
 
 Lo denunciaron comerciantes rivales. [PAUSA 0,4s] En Madrid, el fiscal del caso calculó que, en diez años, los franceses se habían llevado cerca de cien millones de pesos en plata. [PAUSA 0,6s] Y sostuvo que el palacio del virrey se había convertido en un «burdel». [PAUSA 1,2s]
 
@@ -184,13 +184,13 @@ Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas. Lo 
 **Cambio:** de «el cargo cuesta» a «el cargo se recupera exprimiendo a los indios, y al final se compra al juez».
 
 **VO:**
-Abajo estaba, por ejemplo, el corregidor, la autoridad del rey en una provincia. [PAUSA 0,4s] Él cobraba el tributo, el pago anual que la ley les imponía a los indios varones adultos. [PAUSA 0,8s] Según Ulloa y Juan, lo cobraba también a los que la ley dejaba fuera. [PAUSA 0,5s] Y con ayuda de caciques y curas llevaba doble cuenta: reportaba menos indios y se quedaba con la diferencia. [PAUSA 1,5s]
+Abajo estaba, por ejemplo, el corregidor, la autoridad del rey en una provincia. [PAUSA 0,4s] Él cobraba el tributo, el pago anual que la ley les imponía a los indios varones adultos. [PAUSA 0,8s] Según Ulloa y Juan, se lo exigía también a los que la ley dejaba fuera. [PAUSA 0,5s] Y con ayuda de caciques y curas llevaba doble cuenta: reportaba menos indios y se quedaba con la diferencia. [PAUSA 1,5s]
 
-Además estaba el reparto: el corregidor obligaba a los indios a comprarle mercancías y mulas a precios exorbitantes. [PAUSA 0,6s] Las quejas contra los corregidores venían desde que se creó el cargo, en la década de mil quinientos sesenta. [PAUSA 1,2s]
+Además estaba el reparto: el corregidor obligaba a los indios a comprarle mercancías y mulas a precios exorbitantes. [PAUSA 0,6s] Las quejas contra ese cargo venían desde que se creó, en la década de mil quinientos sesenta. [PAUSA 1,2s]
 
 Y estaba la mita, el trabajo forzado de los indios en las minas. [PAUSA 0,5s] Ya en mil seiscientos veintidós se denunciaba que en Huancavelica los derrumbes mataban a muchos indios. [PAUSA 2s]
 
-Unos años antes, el cronista indígena Guamán Poma había dibujado los abusos de corregidores y curas contra los indios. [PAUSA 0,5s] Quiroz considera su obra el primer tratado contra la corrupción que causaba el maltrato a los indios. [PAUSA 1,2s]
+Unos años antes, el cronista indígena Guamán Poma había dibujado los abusos de corregidores y curas. [PAUSA 0,5s] Quiroz considera su obra el primer tratado contra la corrupción que causaba el maltrato a los indios. [PAUSA 1,2s]
 
 Al terminar su mandato, cada autoridad pasaba por un juicio de residencia, una revisión de lo que había hecho. [PAUSA 0,5s] Pero, según Ulloa y Juan, corregidores y virreyes simplemente sobornaban al juez para evitar el castigo. [PAUSA 1,2s]
 
@@ -219,13 +219,13 @@ Entonces, el ciclo tenía tres pasos: pagar por el cargo, recuperarlo desde abaj
 **Cambio:** de «la mina da plata al rey» a «el mercurio del rey hacía plata para los particulares».
 
 **VO:**
-Pero no solo se exprimía a los indios: también al rey, en su propia mina. [PAUSA 0,5s] El mercurio era un monopolio del rey: solo él podía comprarlo y repartirlo. [PAUSA 0,4s] Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros. [PAUSA 1s]
+Pero no solo se exprimía a los indios: también al rey, en su propia mina. [PAUSA 0,5s] El mercurio era un monopolio de la Corona: solo él podía comprarlo y repartirlo. [PAUSA 0,4s] Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros. [PAUSA 1s]
 
-Según Ulloa, los mineros lo vendían por su cuenta a particulares, que lo usaban para hacer plata a escondidas. [PAUSA 1s]
+Según Ulloa, los mineros lo vendían por su cuenta a particulares, que lo usaban para refinar a escondidas. [PAUSA 1s]
 
-Por toda la plata se le pagaba al rey la quinta parte al fundirla en barras selladas: el quinto real. [PAUSA 0,6s] La plata que no pasaba por esa fundición quedaba como plata piña: sin sellar y sin quintar. [PAUSA 0,6s] Con ella, los comerciantes de Lima pagaban el contrabando. [PAUSA 0,4s] Así el rey perdía dos veces: el quinto de la plata y el impuesto de la mercancía. [PAUSA 1,5s]
+Al fundir el metal en barras selladas, se le pagaba al rey la quinta parte: el quinto real. [PAUSA 0,6s] La plata que no pasaba por esa fundición quedaba como plata piña: sin sellar y sin quintar. [PAUSA 0,6s] Con ella, los comerciantes de Lima pagaban el contrabando. [PAUSA 0,4s] Así el rey perdía dos veces: el quinto de la plata y el impuesto de la mercancía. [PAUSA 1,5s]
 
-Y según Ulloa, las deudas de los mineros pasaron años sin cobrarse, por un descuido fraudulento. [PAUSA 0,5s] Algunos mineros sacaban mineral de la misma roca que sostenía la mina, y tapaban el hueco con desmonte. [PAUSA 1,5s]
+Y según Ulloa, las deudas de los mineros pasaron años sin cobrarse, por un descuido fraudulento. [PAUSA 0,5s] Algunos sacaban mineral de la misma roca que sostenía la mina, y tapaban el hueco con desmonte. [PAUSA 1,5s]
 
 Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y el mercurio del rey terminaba haciendo plata para otros. [PAUSA 2s]
 
@@ -257,15 +257,15 @@ Es el clímax del episodio y lleva el único silencio.
 **VO:**
 Por eso Ulloa llegó a encarcelar. [PAUSA 0,5s] En octubre de mil setecientos sesenta metió presos a los veedores, los encargados de vigilar la mina. [PAUSA 0,3s] Los acusó de permitir que se explotara de forma peligrosa. [PAUSA 1,2s]
 
-Los presos tenían defensores con contactos en la corte del virrey. [PAUSA 0,4s] A fines de mil setecientos sesenta y uno, un juez de Lima llegó de visita, soltó a los presos y cortó su proceso. [PAUSA 1,2s]
+Los detenidos tenían defensores con contactos en la corte del virrey. [PAUSA 0,4s] A fines de mil setecientos sesenta y uno, un juez de Lima llegó de visita, soltó a los presos y cortó su proceso. [PAUSA 1,2s]
 
-Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia. [PAUSA 0,4s] Las primeras decisiones fueron a favor de Ulloa. [PAUSA 0,4s] Pero el nuevo virrey, Manuel de Amat, y Holgado abrieron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado. [PAUSA 1,5s]
+Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia. [PAUSA 0,4s] Las primeras decisiones fueron a su favor. [PAUSA 0,4s] Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado. [PAUSA 1,5s]
 
-Según Ulloa, Amat estaba furioso porque Ulloa se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos. [PAUSA 0,6s] Si Ulloa decía la verdad, así se cobraba el premio del virrey. [PAUSA 1,5s]
+Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos. [PAUSA 0,6s] Si decía la verdad, así se cobraba el premio del virrey. [PAUSA 1,5s]
 
-Ulloa pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio de continuos desabrimientos». [PAUSA 0,8s] En mil setecientos sesenta y cuatro dejó el Perú. [PAUSA 1s] Quiroz lo resume así: «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales, [PAUSA 0,6s] y perdió». [SILENCIO 2s]
+Pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio de continuos desabrimientos». [PAUSA 0,8s] En mil setecientos sesenta y cuatro dejó el Perú. [PAUSA 1s] Quiroz lo resume así: «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales, [PAUSA 0,6s] y perdió». [SILENCIO 2s]
 
-Ulloa le mandó a Amat una última carta, con los delitos que el virrey había dejado sin castigo. [PAUSA 0,5s] En venganza, Amat metió preso a Juan de Alasta, su fiador, el que respondía por Ulloa con sus bienes. [PAUSA 0,6s] En la cárcel, Alasta mostró señales de locura. [PAUSA 2s]
+Le mandó a Amat una última carta, con los delitos que el virrey había dejado sin castigo. [PAUSA 0,5s] En venganza, Amat metió preso a Juan de Alasta, su fiador, el que respondía por Ulloa con sus bienes. [PAUSA 0,6s] En la cárcel, Alasta mostró señales de locura. [PAUSA 2s]
 
 **Imagen:**
 - «encarcelar»: la línea de tiempo de Ulloa, de 1758 a 1764, ocupa el ancho de la pantalla; la cámara la recorre de izquierda a derecha a lo largo de toda la escena, `pesado`, y se detiene en cada marca cuando la voz la nombra.
@@ -330,9 +330,9 @@ Los reformadores tampoco duraron: Areche se fue impopular, y unos años después
 **VO:**
 Pero a los que abusaban casi nunca los castigaron. [PAUSA 0,4s] Quiroz llama a los juicios de residencia mecanismos «de prominente ineficacia». [PAUSA 0,4s] Escribe que «la mayoría de las veces, los residenciados eran absueltos o reprendidos levemente». [PAUSA 1,2s]
 
-Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción. [PAUSA 0,5s] Los castigos claros que cuenta el libro cayeron sobre funcionarios medianos, o sobre los que denunciaban. [PAUSA 1,2s]
+Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción. [PAUSA 0,5s] Los castigos claros que cuenta Quiroz cayeron sobre funcionarios medianos, o sobre los que denunciaban. [PAUSA 1,2s]
 
-Quiroz advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción. [PAUSA 1,2s]
+Y advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción. [PAUSA 1,2s]
 
 Entonces, ¿quién podía pararlo? [PAUSA 0,5s] Ulloa perdió, Túpac Amaru fue ejecutado y los reformadores fueron relevados. [PAUSA 0,5s] Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció». [PAUSA 2,5s]
 
@@ -398,7 +398,7 @@ Entonces, según Quiroz, el abuso que denunció Ulloa costaba el equivalente a e
 **VO:**
 Pero la colonia se acabó, y su sistema no. [PAUSA 0,5s] En mil ochocientos veintiuno, el virrey Pezuela fue depuesto, según Quiroz, «por sus claras falencias, defectos militares y venalidad». [PAUSA 0,5s] Lo depuso el general La Serna, y para Quiroz quizás fue el primer golpe militar moderno del Perú. [PAUSA 1,2s]
 
-La colonia dejó también un crédito público: préstamos con interés que la élite le hacía al tesoro. [PAUSA 0,5s] La república lo heredó. [PAUSA 0,6s] Y sus caudillos, según Quiroz, «heredaron la influencia de los oficiales militares del tardío sistema colonial». [PAUSA 1,5s]
+La colonia dejó también un crédito público: préstamos con interés que la élite le hacía al tesoro. [PAUSA 0,5s] La república se quedó con él. [PAUSA 0,6s] Y sus caudillos, según Quiroz, «heredaron la influencia de los oficiales militares del tardío sistema colonial». [PAUSA 1,5s]
 
 El informe secreto de Ulloa y Juan se publicó recién en mil ochocientos veintiséis, en Londres. [PAUSA 0,4s] Un comerciante inglés lo editó para advertir sobre las malas condiciones políticas y de inversión que heredaban las nuevas repúblicas. [PAUSA 0,8s] Para entonces, el Perú ya le debía plata a Londres. [PAUSA 1,5s]
 
@@ -599,3 +599,34 @@ Las cifras de duración del encabezado del guion (12 min 32 s) quedan reemplazad
 1. **Se aprueba el gráfico de la ESC 9**, tal como lo describe la [PROPUESTA]: un pliego milimetrado sobre la mesa, la pieza nueva `CuadroPorDecada`, el eje fijo de 0 a 100 % y nunca las dos series a la vez. El `DEFINIR` queda resuelto, y antes de usarlo en el episodio se hace una muestra en `laboratorio/`.
 2. **Se aprueban los respiros de montaje del storyboard** (unos 86 s). Con ellos la voz queda en el 74 % del tiempo y se cierra la media del Escribano sobre la proporción de voz (hallazgo 21). Hay que confirmarlo con la escaleta cuando exista la voz.
 3. **Sale el 88 % de 1710–1719.** No va en la voz ni en la pantalla, y la cuenta del episodio usa solo 1750–1819.
+
+## Reescritura para el oído (29 de noviembre de 2026)
+
+Antes de generar la voz, con las reglas que Gerson fijó en el Prólogo (ninguna palabra ni verbo repetido en dos oraciones seguidas). No cambia ningún dato ni cita.
+
+| Antes | Ahora | Por qué |
+|---|---|---|
+| «[PAUSA 0,6s] Al mercurio también se le llamaba azogue,» | «[PAUSA 0,6s] A ese metal también se le llamaba azogue,» | «mercurio» dos veces seguidas |
+| «Un trabajador libre de la mina ganaba unos doscientos.» | «Un trabajador libre de la mina recibía unos doscientos.» | «ganado» y «ganaba» |
+| «escribieron un informe secreto para los ministros del rey.» | «escribieron un informe secreto para los ministros de la Corona.» | «rey» en la oración anterior |
+| «Después vendió otros más altos, hasta el de juez.» | «Después sumó otros más altos, hasta el de juez.» | «vendía» y «vendió» |
+| «A eso se le llamaba un cargo venal: un cargo que se compraba.» | «A eso se le llamaba un cargo venal: un cargo que se pagaba para obtene» | «compradores» y «compraba» |
+| «La venta de cargos se abolió recién en mil ochocientos doce.» | «Esa práctica se abolió recién en mil ochocientos doce.» | «vendía» y «venta» |
+| «De un contrabando de unos tres millones de pesos en mercancía, el virr» | «De ese negocio, de unos tres millones de pesos, el virrey se quedó con» | «contrabando» y «mercancía» repetidos |
+| «Según Ulloa y Juan, lo cobraba también a los que la ley dejaba fuera.» | «Según Ulloa y Juan, se lo exigía también a los que la ley dejaba fuera» | «cobraba» dos veces |
+| «Las quejas contra los corregidores venían desde que se creó el cargo, » | «Las quejas contra ese cargo venían desde que se creó, en la década de » | «corregidor» seguido |
+| «había dibujado los abusos de corregidores y curas contra los indios.» | «había dibujado los abusos de corregidores y curas.» | «indios» en tres oraciones seguidas |
+| «El mercurio era un monopolio del rey:» | «El mercurio era un monopolio de la Corona:» | «rey» seguido |
+| «que lo usaban para hacer plata a escondidas.» | «que lo usaban para refinar a escondidas.» | «plata» en tres oraciones seguidas |
+| «Por toda la plata se le pagaba al rey la quinta parte al fundirla en b» | «Al fundir el metal en barras selladas, se le pagaba al rey la quinta p» | ídem |
+| «Algunos mineros sacaban mineral de la misma roca» | «Algunos sacaban mineral de la misma roca» | «mineros» seguido |
+| «Los presos tenían defensores con contactos» | «Los detenidos tenían defensores con contactos» | «presos» seguido |
+| «Las primeras decisiones fueron a favor de Ulloa.» | «Las primeras decisiones fueron a su favor.» | «Ulloa» seguido |
+| «abrieron nuevas investigaciones» | «iniciaron nuevas investigaciones» | «abrió» y «abrieron» |
+| «Amat estaba furioso porque Ulloa se negó» | «Amat estaba furioso porque él se negó» | «Ulloa» dos veces en la oración |
+| «Si Ulloa decía la verdad, así se cobraba el premio del virrey.» | «Si decía la verdad, así se cobraba el premio del virrey.» | «Ulloa» seguido |
+| «Ulloa pidió una y otra vez que lo relevaran,» | «Pidió una y otra vez que lo relevaran,» | «Ulloa» seguido |
+| «Ulloa le mandó a Amat una última carta,» | «Le mandó a Amat una última carta,» | «Ulloa» en la cita anterior |
+| «Los castigos claros que cuenta el libro cayeron» | «Los castigos claros que cuenta Quiroz cayeron» | «libro» seguido |
+| «Quiroz advierte que el historiador no es un juez:» | «Y advierte que el historiador no es un juez:» | «Quiroz» seguido |
+| «La república lo heredó.» | «La república se quedó con él.» | «heredó» y «heredaron» |

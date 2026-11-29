@@ -56,8 +56,10 @@ def tiza(texto, x, y, w=1400, en=0, size=40, **kw):
     return {"tipo": "tiza", "texto": texto, "x": x, "y": y, "w": w, "en": en, "size": size, "color": "tiza", "fuente": "imprenta", **kw}
 
 
-def eti(texto, en, lado="abajo", hasta=None, size=24, margen=14):
+def eti(texto, en, lado="abajo", hasta=None, size=24, margen=14, estilo=None):
     e = {"texto": texto, "en": round(en, 2), "lado": lado, "size": size, "margen": margen}
+    if estilo:
+        e["estilo"] = estilo
     if hasta is not None:
         e["hasta"] = round(hasta, 2)
     return e
@@ -140,3 +142,37 @@ def ajustar_fuentes(capas, prefijo, ajuste):
             c["ajuste"] = ajuste
         ajustar_fuentes(c.get("hijos", []), prefijo, ajuste)
     return capas
+
+
+def a_carriles(rotulos, fin):
+    """Rótulos de fondo oscuro (ficha, tira, pie) al carril de abajo, a la izquierda o a la derecha si coinciden en el tiempo:
+    no tapan lo escrito arriba (LECCIONES_ANIMATIC, 12). Las citas van arriba, al centro."""
+    ocupado = {"izq": [], "der": []}
+    for r in sorted(rotulos, key=lambda r: r["en"]):
+        if r["forma"] == "cita":
+            r.setdefault("x", 960)
+            r["y"], r["alinea"], r["caja"] = 70, "centro", True
+            r.setdefault("ancho", 1400)
+            continue
+        if r["forma"] not in ("ficha", "tira", "pie"):
+            continue
+        hasta = r.get("hasta", fin)
+        carril = "izq" if all(h <= r["en"] for (_, h) in ocupado["izq"]) else "der"
+        ocupado[carril].append((r["en"], hasta))
+        n = len(r["texto"]) if isinstance(r["texto"], list) else 1
+        r["y"] = 1040 - 44 * n - (6 if r["forma"] == "tira" else 0)
+        r["x"], r["alinea"] = (110, "izquierda") if carril == "izq" else (1810, "derecha")
+        r["caja"] = r["forma"] != "tira"
+    return rotulos
+
+
+def libro(src, cx, cy, x, y, w, en, titulo, pie=None, **kw):
+    """Un libro real con su portada (de frente, sin texto) y su título grande en tinta sobre la etiqueta clara.
+    (cx, cy): centro de la etiqueta en fracción de la portada (3:4)."""
+    h = w * 4 / 3
+    lineas = titulo if isinstance(titulo, list) else [titulo]
+    size = w * (0.095 if len(lineas) <= 2 else 0.075)
+    hijos = [txt(lineas, w * cx, h * cy - (size * 0.2 if pie else 0), w * 0.72, en + 0.2, round(size), "tinta", "titulo", dura=0.4)]
+    if pie:
+        hijos.append(txt(pie, w * cx, h * cy + size * 0.62 * len(lineas) + size * 0.15, w * 0.72, en + 0.4, round(size * 0.5), "#6b4a2e", "mono", dura=0.4))
+    return img(src, x, y, w, en, hijos=hijos + kw.pop("hijos", []), **kw)

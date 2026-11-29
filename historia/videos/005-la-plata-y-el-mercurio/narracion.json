@@ -1,0 +1,558 @@
+{
+ "voz": "sku3dGbfu1taqEDqvHsQ",
+ "nombre": "Joder Jolines",
+ "tipo": "clon de la voz de Gerson",
+ "modelo": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.65,
+  "similarity_boost": 0.8
+ },
+ "nota": "Generado por narracion_construir.py desde guion.md; no se edita a mano. Una toma por escena (scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. Ep. 1, con eleven_v4.",
+ "respiro_minimo": 1.0,
+ "nota_respiro": "v4 encadena los párrafos (las pausas de 1 a 1,2 s salían de ~0,45 s): desde 1 s se garantizan con el aire de la toma, para que cada párrafo tenga su corte al editar.",
+ "cortes": {
+  "s06": {
+   "13": 2.0
+  }
+ },
+ "frases": {
+  "s00": [
+   [
+    "[calm] [serious] Huancavelica, noviembre de mil setecientos cincuenta y ocho.",
+    0.8
+   ],
+   [
+    "[calm] [serious] Antonio de Ulloa, marino y hombre de ciencia, llega a gobernar este pueblo y su mina, la única fuente importante de mercurio en América.",
+    0.6
+   ],
+   [
+    "[calm] [serious] A ese metal también se le llamaba azogue, y era fundamental para refinar la plata.",
+    1.2
+   ],
+   [
+    "[calm] [serious] Hasta entonces mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas.",
+    0.35
+   ],
+   [
+    "[calm] [serious] No se las entregó: ni las del tesoro, ni las de los mineros, ni las del mercurio.",
+    1.0
+   ],
+   [
+    "[calm] [serious] Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año.",
+    0.8
+   ],
+   [
+    "[calm] [serious] Un trabajador libre de la mina recibía unos doscientos.",
+    1.5
+   ],
+   [
+    "[calm] [serious] Ulloa intentó limpiar esa mina.",
+    0.5
+   ],
+   [
+    "[calm] [serious] En menos de seis años, el acusado era él.",
+    1.5
+   ],
+   [
+    "[serious] [softly] Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién podía pararlo?",
+    2.0
+   ]
+  ],
+  "s01": [
+   [
+    "[calm] [warm] No era la primera vez que Ulloa denunciaba algo así.",
+    0.6
+   ],
+   [
+    "[calm] [warm] En mil setecientos treinta y cinco, el rey lo mandó a Quito con otro joven marino, Jorge Juan.",
+    0.5
+   ],
+   [
+    "[calm] [warm] Iban a ayudar a unos científicos franceses a medir la forma de la Tierra.",
+    0.4
+   ],
+   [
+    "[calm] [warm] Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
+    1.2
+   ],
+   [
+    "[calm] [warm] En mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros de la Corona.",
+    0.35
+   ],
+   [
+    "[calm] [warm] Hacia el final, lo dijeron en una línea:",
+    0.5
+   ],
+   [
+    "[calm] [warm] «Empieza el abuso del Perú desde aquellos que debieran corregirlo».",
+    1.5
+   ],
+   [
+    "[calm] [warm] Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí.",
+    0.6
+   ],
+   [
+    "[calm] [warm] Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción.",
+    1.0
+   ]
+  ],
+  "s02": [
+   [
+    "[calm] [warm] Pero el abuso que denunciaban venía de mucho antes.",
+    0.5
+   ],
+   [
+    "[calm] [warm] Según Ulloa y Juan, desde mil seiscientos treinta y tres el rey vendía en el Perú los puestos de su tesoro.",
+    0.4
+   ],
+   [
+    "[calm] [warm] Después sumó otros más altos, hasta el de juez.",
+    0.4
+   ],
+   [
+    "[calm] [warm] Los compradores eran sobre todo criollos ricos, nacidos aquí.",
+    0.6
+   ],
+   [
+    "[calm] [warm] A eso se le llamaba un cargo venal: un cargo que se pagaba para obtenerlo.",
+    1.2
+   ],
+   [
+    "[calm] [warm] Según Quiroz, el rey los vendía para pagar sus guerras en Europa sin cobrarles más impuestos a las élites de aquí.",
+    1.2
+   ],
+   [
+    "[calm] [warm] Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos.",
+    0.4
+   ],
+   [
+    "[calm] [warm] Murió antes de llegar a Lima.",
+    1.0
+   ],
+   [
+    "[calm] [warm] Según Quiroz, una carta anónima de esos años lo explicaba: el que compraba un cargo también vendía.",
+    1.0
+   ],
+   [
+    "[calm] [warm] Esa práctica se abolió recién en mil ochocientos doce.",
+    1.2
+   ],
+   [
+    "[calm] [warm] Para lo que el virrey ganaba ilegalmente desde su puesto, Quiroz usa una palabra: su premio.",
+    2.5
+   ],
+   [
+    "[calm] [warm] Entonces, el rey vendía los cargos, y el que pagaba por uno venía a sacar de él lo que había pagado.",
+    2.0
+   ]
+  ],
+  "s03": [
+   [
+    "[calm] [warm] Un ejemplo de antes de Ulloa.",
+    0.4
+   ],
+   [
+    "[calm] [warm] En mil setecientos siete llegó a Lima el virrey marqués de Castelldosrius.",
+    0.5
+   ],
+   [
+    "[calm] [warm] No compró el cargo: el rey se lo dio como recompensa.",
+    0.5
+   ],
+   [
+    "[calm] [warm] Pero llegaba, dice Quiroz, «fuertemente endeudado», y tal vez contaba con recuperar su fortuna en el Perú.",
+    1.2
+   ],
+   [
+    "[calm] [warm] Se asoció con comerciantes de alto rango, nacidos en España, que metían mercancía de contrabando, contra un decreto del rey, en barcos franceses.",
+    0.6
+   ],
+   [
+    "[calm] [warm] De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte.",
+    1.2
+   ],
+   [
+    "[calm] [warm] Lo denunciaron comerciantes rivales.",
+    0.4
+   ],
+   [
+    "[calm] [warm] En Madrid, el fiscal del caso calculó que, en diez años, los franceses se habían llevado cerca de cien millones de pesos en plata.",
+    0.6
+   ],
+   [
+    "[calm] [warm] Y sostuvo que el palacio del virrey se había convertido en un «burdel».",
+    1.2
+   ],
+   [
+    "[calm] [warm] Castelldosrius fue separado del cargo, una sanción con pocos precedentes, y murió en Lima esperando su apelación.",
+    1.0
+   ],
+   [
+    "[calm] [warm] Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas.",
+    0.35
+   ],
+   [
+    "[calm] [warm] Lo grueso se sacaba más abajo.",
+    1.5
+   ]
+  ],
+  "s04": [
+   [
+    "[calm] [serious] Abajo estaba, por ejemplo, el corregidor, la autoridad del rey en una provincia.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Él cobraba el tributo, el pago anual que la ley les imponía a los indios varones adultos.",
+    0.8
+   ],
+   [
+    "[calm] [serious] Según Ulloa y Juan, se lo exigía también a los que la ley dejaba fuera.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Y con ayuda de caciques y curas llevaba doble cuenta: reportaba menos indios y se quedaba con la diferencia.",
+    1.5
+   ],
+   [
+    "[calm] [serious] Además estaba el reparto: el corregidor obligaba a los indios a comprarle mercancías y mulas a precios exorbitantes.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Las quejas contra ese cargo venían desde que se creó, en la década de mil quinientos sesenta.",
+    1.2
+   ],
+   [
+    "[calm] [serious] Y estaba la mita, el trabajo forzado de los indios en las minas.",
+    0.5
+   ],
+   [
+    "[serious] [softly] Ya en mil seiscientos veintidós se denunciaba que en Huancavelica los derrumbes mataban a muchos indios.",
+    2.0
+   ],
+   [
+    "[calm] [serious] Unos años antes, el cronista indígena Guamán Poma había dibujado los abusos de corregidores y curas.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Quiroz considera su obra el primer tratado contra la corrupción que causaba el maltrato a los indios.",
+    1.2
+   ],
+   [
+    "[calm] [serious] Al terminar su mandato, cada autoridad pasaba por un juicio de residencia, una revisión de lo que había hecho.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Pero, según Ulloa y Juan, corregidores y virreyes simplemente sobornaban al juez para evitar el castigo.",
+    1.2
+   ],
+   [
+    "[calm] [serious] Entonces, el ciclo tenía tres pasos: pagar por el cargo, recuperarlo desde abajo y comprar al juez.",
+    2.0
+   ]
+  ],
+  "s05": [
+   [
+    "[calm] [serious] Pero no solo se exprimía a los indios: también al rey, en su propia mina.",
+    0.5
+   ],
+   [
+    "[calm] [serious] El mercurio era un monopolio de la Corona: solo él podía comprarlo y repartirlo.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros.",
+    1.0
+   ],
+   [
+    "[calm] [serious] Según Ulloa, los mineros lo vendían por su cuenta a particulares, que lo usaban para refinar a escondidas.",
+    1.0
+   ],
+   [
+    "[calm] [serious] Al fundir el metal en barras selladas, se le pagaba al rey la quinta parte: el quinto real.",
+    0.6
+   ],
+   [
+    "[calm] [serious] La plata que no pasaba por esa fundición quedaba como plata piña: sin sellar y sin quintar.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Con ella, los comerciantes de Lima pagaban el contrabando.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Así el rey perdía dos veces: el quinto de la plata y el impuesto de la mercancía.",
+    1.5
+   ],
+   [
+    "[calm] [serious] Y según Ulloa, las deudas de los mineros pasaron años sin cobrarse, por un descuido fraudulento.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Algunos sacaban mineral de la misma roca que sostenía la mina, y tapaban el hueco con desmonte.",
+    1.5
+   ],
+   [
+    "[calm] [serious] Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y el mercurio del rey terminaba haciendo plata para otros.",
+    2.0
+   ]
+  ],
+  "s06": [
+   [
+    "[calm] [serious] Por eso Ulloa llegó a encarcelar.",
+    0.5
+   ],
+   [
+    "[calm] [serious] En octubre de mil setecientos sesenta metió presos a los veedores, los encargados de vigilar la mina.",
+    0.3
+   ],
+   [
+    "[calm] [serious] Los acusó de permitir que se explotara de forma peligrosa.",
+    1.2
+   ],
+   [
+    "[calm] [serious] Los detenidos tenían defensores con contactos en la corte del virrey.",
+    0.4
+   ],
+   [
+    "[calm] [serious] A fines de mil setecientos sesenta y uno, un juez de Lima llegó de visita, soltó a los presos y cortó su proceso.",
+    1.2
+   ],
+   [
+    "[calm] [serious] Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Las primeras decisiones fueron a su favor.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado.",
+    1.5
+   ],
+   [
+    "[calm] [serious] Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Si decía la verdad, así se cobraba el premio del virrey.",
+    1.5
+   ],
+   [
+    "[calm] [serious] Pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio de continuos desabrimientos».",
+    0.8
+   ],
+   [
+    "[calm] [serious] En mil setecientos sesenta y cuatro dejó el Perú.",
+    1.0
+   ],
+   [
+    "[calm] [serious] Quiroz lo resume así: «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales,",
+    0.6
+   ],
+   [
+    "[serious] [softly] y perdió».",
+    2.0
+   ],
+   [
+    "[calm] [serious] Le mandó a Amat una última carta, con los delitos que el virrey había dejado sin castigo.",
+    0.5
+   ],
+   [
+    "[calm] [serious] En venganza, Amat metió preso a Juan de Alasta, su fiador, el que respondía por Ulloa con sus bienes.",
+    0.6
+   ],
+   [
+    "[serious] [softly] En la cárcel, Alasta mostró señales de locura.",
+    2.0
+   ]
+  ],
+  "s07": [
+   [
+    "[calm] [serious] Pero la Corona igual quiso reformar.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Desde mil setecientos setenta y siete lo intentó José Antonio de Areche, un visitador: un enviado de Madrid con amplios poderes.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Trabajaba con una copia del informe secreto de Ulloa y Juan.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Según Quiroz, las reformas buscaban que el Perú produjera más rentas para la Corona.",
+    1.2
+   ],
+   [
+    "[calm] [serious] En mil setecientos ochenta estalló una gran rebelión.",
+    0.4
+   ],
+   [
+    "[calm] [serious] La encabezó José Gabriel Condorcanqui, un cacique del Cuzco que tomó el nombre de Túpac Amaru Segundo.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Había intentado por la vía legal remediar los abusos contra los indios, y había fracasado.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Pedía abolir el corregidor, el reparto, el tributo y la mita.",
+    0.8
+   ],
+   [
+    "[calm] [serious] Para Quiroz, era otro reformador contra la corrupción de los funcionarios, en la tradición de Guamán Poma.",
+    0.5
+   ],
+   [
+    "[serious] [softly] Fue apresado y ejecutado.",
+    2.0
+   ],
+   [
+    "[calm] [serious] En mil setecientos ochenta y cuatro, la Corona abolió dos de las cosas que él pedía: los corregidores y el reparto.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Y creó las intendencias: en cada provincia, un intendente manejaba las rentas sin pasar por el virrey.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Al principio, la recaudación creció.",
+    1.0
+   ],
+   [
+    "[calm] [serious] Pero, según Quiroz, los intendentes empezaron a asumir «la misma autoridad despótica que los corregidores», y la venta forzada a los indios siguió.",
+    1.0
+   ],
+   [
+    "[calm] [serious] Los reformadores tampoco duraron: Areche se fue impopular, y unos años después llamaron a Madrid a su sucesor.",
+    1.5
+   ]
+  ],
+  "s08": [
+   [
+    "[calm] [serious] Pero a los que abusaban casi nunca los castigaron.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Quiroz llama a los juicios de residencia mecanismos «de prominente ineficacia».",
+    0.4
+   ],
+   [
+    "[calm] [serious] Escribe que «la mayoría de las veces, los residenciados eran absueltos o reprendidos levemente».",
+    1.2
+   ],
+   [
+    "[calm] [serious] Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Los castigos claros que cuenta Quiroz cayeron sobre funcionarios medianos, o sobre los que denunciaban.",
+    1.2
+   ],
+   [
+    "[calm] [serious] Y advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción.",
+    1.2
+   ],
+   [
+    "[calm] [serious] Entonces, ¿quién podía pararlo?",
+    0.5
+   ],
+   [
+    "[calm] [serious] Ulloa perdió, Túpac Amaru fue ejecutado y los reformadores fueron relevados.",
+    0.5
+   ],
+   [
+    "[serious] [softly] Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció».",
+    2.5
+   ]
+  ],
+  "s09": [
+   [
+    "[calm] [warm] Por eso Quiroz no buscó condenas: sacó la cuenta.",
+    1.0
+   ],
+   [
+    "[calm] [warm] Primero suma lo desviado: el premio del virrey, lo que sacaban los cargos, las deudas sin cobrar y los impuestos perdidos por el contrabando.",
+    0.6
+   ],
+   [
+    "[calm] [warm] Después compara esa suma con lo que gastaba el virreinato y con el tamaño de toda su economía, el PBI.",
+    0.8
+   ],
+   [
+    "[calm] [warm] Para la colonia, estima el PBI a partir de la plata.",
+    0.4
+   ],
+   [
+    "[calm] [warm] Y advierte que su cálculo del costo es provisional y conservador.",
+    1.5
+   ],
+   [
+    "[calm] [warm] En los años de este episodio, según la década, la corrupción costó el equivalente a entre tres y seis de cada diez pesos del gasto.",
+    2.0
+   ],
+   [
+    "[calm] [warm] En la mayoría de esas décadas eran unos dos millones de pesos al año.",
+    0.5
+   ],
+   [
+    "[calm] [warm] Por cuenta nuestra, eso alcanzaba para el sueldo de un año de diez mil trabajadores libres de la mina.",
+    1.5
+   ],
+   [
+    "[calm] [warm] Frente a toda la economía, la proporción era mucho menor: entre dos y cinco de cada cien pesos.",
+    1.2
+   ],
+   [
+    "[calm] [warm] Entonces, según Quiroz, el abuso que denunció Ulloa costaba el equivalente a entre tres y seis de cada diez pesos del gasto.",
+    2.0
+   ]
+  ],
+  "s10": [
+   [
+    "[calm] [warm] Pero la colonia se acabó, y su sistema no.",
+    0.5
+   ],
+   [
+    "[calm] [warm] En mil ochocientos veintiuno, el virrey Pezuela fue depuesto, según Quiroz, «por sus claras falencias, defectos militares y venalidad».",
+    0.5
+   ],
+   [
+    "[calm] [warm] Lo depuso el general La Serna, y para Quiroz quizás fue el primer golpe militar moderno del Perú.",
+    1.2
+   ],
+   [
+    "[calm] [warm] La colonia dejó también un crédito público: préstamos con interés que la élite le hacía al tesoro.",
+    0.5
+   ],
+   [
+    "[calm] [warm] La república se quedó con él.",
+    0.6
+   ],
+   [
+    "[calm] [warm] Y sus caudillos, según Quiroz, «heredaron la influencia de los oficiales militares del tardío sistema colonial».",
+    1.5
+   ],
+   [
+    "[calm] [warm] El informe secreto de Ulloa y Juan se publicó recién en mil ochocientos veintiséis, en Londres.",
+    0.4
+   ],
+   [
+    "[calm] [warm] Un comerciante inglés lo editó para advertir sobre las malas condiciones políticas y de inversión que heredaban las nuevas repúblicas.",
+    0.8
+   ],
+   [
+    "[calm] [warm] Para entonces, el Perú ya le debía plata a Londres.",
+    1.5
+   ],
+   [
+    "[calm] [warm] Entonces, la colonia se fue, pero dejó sus militares, sus préstamos y sus redes de favores.",
+    1.5
+   ],
+   [
+    "[calm] [warm] Próximo episodio: Saqueo patriota.",
+    2.0
+   ]
+  ]
+ }
+}

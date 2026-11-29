@@ -590,6 +590,96 @@
       "sha256": "f47c4e538934ebc9ef12f2cba4f0dbf54a38f0e0b623ed0bddde93e9e0c57141",
       "bytes": 2086351,
       "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/bg-carcel.png": {
+      "sha256": "54c3d35ed29d229e5d52eaf6f0bf2e4752b48ac6dcd5e221b374138a94047655",
+      "bytes": 7575580,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/bg-mina-interior.png": {
+      "sha256": "c25eb8d475632d18ffc93706fcebdb31fcd2be2c5ac37f86739f620001571cb5",
+      "bytes": 8081414,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/callao-puerto.png": {
+      "sha256": "dfb39c721f09099fd7c15e521701c3864d24904ead84bc160a5138f6a5d40cfe",
+      "bytes": 5622331,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/cuzco-1780.png": {
+      "sha256": "9ef67617e2f92894c9b7cd8e9a1eea43c9847f20f2bd683cac8d558ed6979b66",
+      "bytes": 6812263,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/fig-mitayos.png": {
+      "sha256": "94dd9d1cf70359bc5a6d97ecb6173d521507077ba0a85279309be4c3ad92a40a",
+      "bytes": 3947857,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-londres-1826.png": {
+      "sha256": "7f402248c98e14a7191aa14f16abad6e4d1d0dfba21d957780cea01a87a6e257",
+      "bytes": 9014963,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png": {
+      "sha256": "21f4ec608b97fab3169b1235b9e471b9262796e8204e8175ec1e3f706fc90aaf",
+      "bytes": 8011542,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/lima-plaza-colonial.png": {
+      "sha256": "e6f4e077f40dd3183fd820ecc4a7ef49837f8c670be8903eac8bb1c34bb3968d",
+      "bytes": 4764934,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-cacique.png": {
+      "sha256": "c913f87bb31a03d528119e7022ada631483cb7c8462dca23d693f122072a47f1",
+      "bytes": 4549191,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez.png": {
+      "sha256": "855ec2838466efbcc63023e4d5141678db39b02416df8b220a5375aa5b79da3f",
+      "bytes": 4142662,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-rey.png": {
+      "sha256": "f24bbfe58367c8fcfdbff1bef209cdb2361d477bab4bfd05ed9853fdb09a8062",
+      "bytes": 4321390,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-virrey.png": {
+      "sha256": "a67be57e55fe97b62acceb22fd662690a4897fa46f6a601d8b68739a539ae4c9",
+      "bytes": 4865378,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-cuadrante.png": {
+      "sha256": "25e55b39b85bcff2ae83ba4fad4060cdf489d7bb6a250df16d1ab5d4067083f2",
+      "bytes": 3960107,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-mulas.png": {
+      "sha256": "6131ab18877cf0ebcc70c6af7eec14eec712acd86e7736b072b2c5638ee0bad1",
+      "bytes": 4002812,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-plata-pina.png": {
+      "sha256": "0772ad8123928a9e2b4a8642748cef4b50c27a4962e660ea2e2f5424130c56f1",
+      "bytes": 5965849,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-reparto.png": {
+      "sha256": "f801ecc2459c2779881fee03e233205b236813f17f9fce0eb48d1ec85f0de029",
+      "bytes": 7660599,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/pueblo-andino.png": {
+      "sha256": "b81131d35b7fe6450b003ad1e2b2acb4984dba1c9248ef086299a7edfb56255c",
+      "bytes": 6928819,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/quito-volcan.png": {
+      "sha256": "f8af2ca578cfee8b374807ba26c3494930d8b203a20c591d30bd185423ba5ad3",
+      "bytes": 6524729,
+      "subido": "2026-11-29"
     }
   }
 }

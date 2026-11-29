@@ -1,0 +1,4706 @@
+{
+ "id": "005-la-plata-y-el-mercurio",
+ "titulo": "Ep. 1 · La plata y el mercurio",
+ "formato": "largo",
+ "fps": 30,
+ "ancho": 1920,
+ "alto": 1080,
+ "paleta": {
+  "fondo": "#1c1b19",
+  "papel": "#ede4d3",
+  "ocre": "#c2a878",
+  "rojo": "#b3261e",
+  "verde": "#5e6b4e"
+ },
+ "pregunta_central": "Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién podía pararlo?",
+ "atmosfera": {
+  "grano": 0.08,
+  "vineta": 0.4
+ },
+ "excepciones": [
+  {
+   "regla": "paleta",
+   "motivo": "ilustraciones de Higgsfield y de la galería del Ep. 3, con un mismo grado de color (Mesa)"
+  },
+  {
+   "regla": "texto-repite-voz",
+   "escenas": [
+    "s00",
+    "s01",
+    "s06",
+    "s08"
+   ],
+   "motivo": "la pregunta central y las citas textuales se escriben mientras se dicen"
+  },
+  {
+   "regla": "estados-musica",
+   "motivo": "animatic: música provisional de la biblioteca del canal, continua (LECCIONES_ANIMATIC, 21)"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s00",
+   "seccion": "gancho: Huancavelica, 1758",
+   "componente": "Mesa",
+   "duracion_s": 52.49,
+   "cola_s": 1.6,
+   "intensidad": 3,
+   "cambio": "de «una mina lejana» a «el que quiso limpiarla terminó acusado»",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {},
+   "intencion": "yuxtaposición: 30 000 pesos del interino junto a los 200 del trabajador libre, en dos barras de la misma escala",
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/capas/cielo-andino.png",
+      "x": 960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "z": -1.2,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 960,
+      "y": 160,
+      "w": 1920,
+      "h": 160,
+      "n": 2,
+      "vel": 14,
+      "size": 22,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 162,
+      "z": -0.7749999999999999
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/capas/huancavelica-montes.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.35
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-silueta-marino.png",
+      "x": 1500,
+      "y": 400,
+      "w": 300,
+      "en": 4.26,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "ANTONIO DE ULLOA",
+        "MARINO Y HOMBRE DE CIENCIA · GOBERNADOR, 1758"
+       ],
+       "en": 4.56,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      },
+      "z": 0.05,
+      "mueve": [
+       {
+        "en": 20.21,
+        "dura": 0.8,
+        "x": 1650,
+        "y": 250,
+        "escala": 0.6
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png",
+      "x": 700,
+      "y": 790,
+      "w": 340,
+      "en": 11.03,
+      "entra": "cae",
+      "piso": true,
+      "z": 0.1,
+      "etiqueta": {
+       "texto": [
+        "MERCURIO · AZOGUE",
+        "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"
+       ],
+       "en": 14.65,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/obj-barras-plata.png",
+      "x": 1110,
+      "y": 830,
+      "w": 280,
+      "en": 17.09,
+      "entra": "cae",
+      "piso": true,
+      "z": 0.1,
+      "etiqueta": {
+       "texto": "SIRVE PARA REFINAR LA PLATA",
+       "en": 17.29,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 60
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png",
+      "x": 2360,
+      "y": 420,
+      "w": 260,
+      "en": 20.61,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "EL GOBERNADOR INTERINO",
+        "PROVISIONAL, HASTA 1758"
+       ],
+       "en": 20.91,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
+      "x": 2820,
+      "y": 420,
+      "w": 250,
+      "en": 27.06,
+      "entra": "cae",
+      "rot": -3,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "CUENTAS DE",
+         "EL TESORO"
+        ],
+        "x": 125,
+        "y": 120,
+        "w": 220,
+        "en": 27.16,
+        "size": 24,
+        "color": "tinta",
+        "fuente": "imprenta"
+       },
+       {
+        "tipo": "texto",
+        "texto": "NO ENTREGADAS",
+        "x": 125,
+        "y": 250,
+        "w": 220,
+        "en": 27.56,
+        "size": 22,
+        "color": "rojo",
+        "fuente": "mono",
+        "rot": -8
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
+      "x": 3150,
+      "y": 420,
+      "w": 250,
+      "en": 28.26,
+      "entra": "cae",
+      "rot": 2,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "CUENTAS DE",
+         "LOS MINEROS"
+        ],
+        "x": 125,
+        "y": 120,
+        "w": 220,
+        "en": 28.360000000000003,
+        "size": 24,
+        "color": "tinta",
+        "fuente": "imprenta"
+       },
+       {
+        "tipo": "texto",
+        "texto": "NO ENTREGADAS",
+        "x": 125,
+        "y": 250,
+        "w": 220,
+        "en": 28.76,
+        "size": 22,
+        "color": "rojo",
+        "fuente": "mono",
+        "rot": -8
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
+      "x": 3480,
+      "y": 420,
+      "w": 250,
+      "en": 29.35,
+      "entra": "cae",
+      "rot": -1,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "CUENTAS DE",
+         "EL MERCURIO"
+        ],
+        "x": 125,
+        "y": 120,
+        "w": 220,
+        "en": 29.450000000000003,
+        "size": 24,
+        "color": "tinta",
+        "fuente": "imprenta"
+       },
+       {
+        "tipo": "texto",
+        "texto": "NO ENTREGADAS",
+        "x": 125,
+        "y": 250,
+        "w": 220,
+        "en": 29.85,
+        "size": 22,
+        "color": "rojo",
+        "fuente": "mono",
+        "rot": -8
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "barra",
+      "x": 3150,
+      "y": 740,
+      "w": 1000,
+      "h": 60,
+      "valor": 100,
+      "llena": 34.82,
+      "en": 34.52,
+      "color": "#f3d58a",
+      "fondo": "#5a4636",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "EL INTERINO: MÁS DE 30 000 PESOS AL AÑO, POR MEDIOS ILÍCITOS",
+        "x": 500,
+        "y": -46,
+        "w": 1000,
+        "en": 34.720000000000006,
+        "size": 30,
+        "color": "papel",
+        "fuente": "imprenta"
+       }
+      ]
+     },
+     {
+      "tipo": "barra",
+      "x": 3150,
+      "y": 880,
+      "w": 1000,
+      "h": 60,
+      "valor": 0.7,
+      "llena": 38.86,
+      "en": 38.56,
+      "color": "#f3d58a",
+      "fondo": "#5a4636",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "UN TRABAJADOR LIBRE DE LA MINA: UNOS 200",
+        "x": 500,
+        "y": -46,
+        "w": 1000,
+        "en": 38.760000000000005,
+        "size": 30,
+        "color": "papel",
+        "fuente": "imprenta"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-silueta-marino.png",
+      "x": 2360,
+      "y": 800,
+      "w": 220,
+      "en": 40.74,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": "INTENTÓ LIMPIAR LA MINA",
+       "en": 40.94,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14,
+       "hasta": 44.4
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": "EN MENOS DE 6 AÑOS: EL ACUSADO",
+      "x": 2360,
+      "y": 945,
+      "w": 640,
+      "en": 44.5,
+      "size": 30,
+      "color": "#f3a08c",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "velo",
+      "color": "#0e0c0a",
+      "w": 2400,
+      "en": 46.760000000000005,
+      "dura": 0.6,
+      "opacidad": 0.85,
+      "fija": true
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "Si los que debían corregir el abuso eran los mismos que abusaban,",
+       "¿quién podía pararlo?"
+      ],
+      "x": 960,
+      "y": 540,
+      "w": 1500,
+      "en": 47.06,
+      "size": 50,
+      "color": "papel",
+      "fuente": "libro",
+      "fija": true,
+      "peso": "solemne",
+      "dura": 0.8
+     }
+    ],
+    "camara": [
+     {
+      "en": 0.3,
+      "dura": 12.0,
+      "x": 1040,
+      "y": 560,
+      "escala": 1.15,
+      "peso": "solemne"
+     },
+     {
+      "en": 20.11,
+      "dura": 1.4,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 27.36,
+      "nombre": "hoja",
+      "volumen": 0.3
+     },
+     {
+      "en": 28.560000000000002,
+      "nombre": "hoja",
+      "volumen": 0.3
+     },
+     {
+      "en": 29.650000000000002,
+      "nombre": "hoja",
+      "volumen": 0.3
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0.18,
+      "forma": "ficha",
+      "texto": [
+       "HUANCAVELICA",
+       "NOVIEMBRE DE 1758"
+      ],
+      "x": 110,
+      "y": 952,
+      "hasta": 4.06,
+      "alinea": "izquierda",
+      "caja": true
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s00-a1.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   }
+  },
+  {
+   "id": "s01",
+   "seccion": "el informe secreto",
+   "componente": "Mesa",
+   "duracion_s": 42.97,
+   "cola_s": 1.6,
+   "intensidad": 1,
+   "cambio": "de «un marino de ciencia» a «un informe que dice que el abuso empieza arriba»",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {},
+   "intencion": "",
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/capas/cielo-andino.png",
+      "x": 960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "z": -1.2,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 960,
+      "y": 150,
+      "w": 1920,
+      "h": 150,
+      "n": 3,
+      "vel": 18,
+      "size": 14,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 153,
+      "z": -0.7749999999999999
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/quito-volcan.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.35
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-rey.png",
+      "x": 300,
+      "y": 300,
+      "w": 200,
+      "en": 5.53,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": "EL REY LOS MANDA · 1735",
+       "en": 5.73,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-silueta-marino.png",
+      "x": 1240,
+      "y": 420,
+      "w": 230,
+      "en": 6.36,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "ANTONIO DE ULLOA",
+        "MARINO"
+       ],
+       "en": 6.56,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-silueta-marino.png",
+      "x": 1600,
+      "y": 420,
+      "w": 230,
+      "en": 7.97,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "JORGE JUAN",
+        "MARINO"
+       ],
+       "en": 8.17,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-cuadrante.png",
+      "x": 760,
+      "y": 760,
+      "w": 360,
+      "en": 10.04,
+      "entra": "abajo",
+      "piso": true,
+      "z": 0.12,
+      "etiqueta": {
+       "texto": [
+        "MEDIR LA FORMA DE LA TIERRA",
+        "CON CIENTÍFICOS FRANCESES"
+       ],
+       "en": 10.34,
+       "lado": "der",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "ORDEN APARTE:",
+       "INFORMAR AL REY SOBRE LOS LUGARES Y SU GENTE"
+      ],
+      "x": 1350,
+      "y": 900,
+      "w": 860,
+      "en": 14.57,
+      "size": 30,
+      "color": "papel",
+      "fuente": "imprenta",
+      "respaldo": true
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/libro-manuscrito.png",
+      "x": 2520,
+      "y": 560,
+      "w": 420,
+      "en": 21.9,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "INFORME",
+         "SECRETO"
+        ],
+        "x": 210.0,
+        "y": 143.22000000000003,
+        "w": 302.4,
+        "en": 22.099999999999998,
+        "size": 40,
+        "color": "tinta",
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "ULLOA Y JUAN · 1749",
+        "x": 210.0,
+        "y": 206.661,
+        "w": 302.4,
+        "en": 22.299999999999997,
+        "size": 20,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
+       }
+      ],
+      "entra": "cae"
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "«Empieza el abuso del Perú",
+       "desde aquellos que debieran corregirlo»"
+      ],
+      "x": 3250,
+      "y": 420,
+      "w": 1000,
+      "en": 27.4,
+      "size": 50,
+      "color": "papel",
+      "fuente": "libro"
+     },
+     {
+      "tipo": "texto",
+      "texto": "ULLOA Y JUAN, SEGÚN Q, p. 72",
+      "x": 3250,
+      "y": 560,
+      "w": 800,
+      "en": 28.0,
+      "size": 22,
+      "color": "ocre",
+      "fuente": "mono"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-virrey.png",
+      "x": 3250,
+      "y": 800,
+      "w": 220,
+      "en": 32.89,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "EL VIRREY",
+        "GOBIERNA EN NOMBRE DEL REY, CON LOS PODEROSOS DE AQUÍ"
+       ],
+       "en": 33.19,
+       "lado": "der",
+       "size": 24,
+       "margen": 14
+      }
+     }
+    ],
+    "camara": [
+     {
+      "en": 0.3,
+      "dura": 14.0,
+      "x": 980,
+      "y": 560,
+      "escala": 1.12,
+      "peso": "solemne"
+     },
+     {
+      "en": 21.4,
+      "dura": 1.4,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 22.2,
+      "nombre": "carpeta",
+      "volumen": 0.35
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 40.36,
+      "forma": "tira",
+      "texto": [
+       "TEXTO FUNDADOR DE LA TRADICIÓN ANTICORRUPCIÓN",
+       "SEGÚN QUIROZ"
+      ],
+      "x": 110,
+      "y": 946,
+      "alinea": "izquierda",
+      "caja": false
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s01-a1.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   }
+  },
+  {
+   "id": "s02",
+   "seccion": "cargos en venta",
+   "componente": "Mesa",
+   "duracion_s": 63.43,
+   "cola_s": 1.6,
+   "intensidad": 3,
+   "cambio": "de «autoridades del rey» a «cargos que se compraban y se cobraban»",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {},
+   "intencion": "",
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "regla",
+      "x": 960,
+      "y": 170,
+      "w": 1500,
+      "h": 110,
+      "anios": [
+       1620,
+       1820
+      ],
+      "en": 5.0,
+      "dura": 1.6,
+      "marcas": [
+       {
+        "anio": 1633,
+        "texto": "EL REY VENDE CARGOS",
+        "en": 5.7
+       },
+       {
+        "anio": 1812,
+        "texto": "SE ABOLIÓ",
+        "en": 46.17
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-rey.png",
+      "x": 330,
+      "y": 520,
+      "w": 240,
+      "en": 7.18,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": "EL REY VENDE",
+       "en": 7.38,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
+      "x": 760,
+      "y": 520,
+      "w": 230,
+      "en": 8.62,
+      "entra": "cae",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "CARGO DEL",
+         "TESORO"
+        ],
+        "x": 115,
+        "y": 140,
+        "w": 200,
+        "en": 8.719999999999999,
+        "size": 26,
+        "color": "tinta",
+        "fuente": "imprenta"
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
+      "x": 1060,
+      "y": 540,
+      "w": 230,
+      "en": 12.55,
+      "entra": "cae",
+      "rot": 3,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "CARGO DE",
+         "JUEZ"
+        ],
+        "x": 115,
+        "y": 140,
+        "w": 200,
+        "en": 12.65,
+        "size": 26,
+        "color": "tinta",
+        "fuente": "imprenta"
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/comprador-a-toma-folio.png",
+      "x": 1500,
+      "y": 560,
+      "w": 380,
+      "en": 15.0,
+      "entra": "der",
+      "etiqueta": {
+       "texto": [
+        "CRIOLLOS RICOS",
+        "NACIDOS AQUÍ · LOS COMPRADORES"
+       ],
+       "en": 15.3,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "CARGO VENAL:",
+       "UN CARGO QUE SE PAGABA PARA OBTENERLO"
+      ],
+      "x": 900,
+      "y": 860,
+      "w": 1100,
+      "en": 18.78,
+      "size": 34,
+      "color": "#f3d58a",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "texto",
+      "texto": "PARA PAGAR SUS GUERRAS EN EUROPA, SIN MÁS IMPUESTOS A LAS ÉLITES",
+      "x": 900,
+      "y": 960,
+      "w": 1500,
+      "en": 25.21,
+      "size": 28,
+      "color": "papel",
+      "fuente": "imprenta",
+      "sale": 32.71
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-virrey.png",
+      "x": 2500,
+      "y": 460,
+      "w": 320,
+      "en": 33.01,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "EL CONDE DE CAÑETE",
+        "COMPRA EL CARGO DE VIRREY"
+       ],
+       "en": 33.31,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      },
+      "apaga": [
+       {
+        "en": 36.3,
+        "nivel": 0.35,
+        "dura": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 2500,
+      "y": 800,
+      "w": 200,
+      "en": 34.14,
+      "entra": "cae",
+      "piso": true,
+      "etiqueta": {
+       "texto": "250 000 PESOS",
+       "en": 34.34,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14,
+       "estilo": "dato"
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": "MURIÓ ANTES DE LLEGAR A LIMA",
+      "x": 2500,
+      "y": 230,
+      "w": 700,
+      "en": 36.3,
+      "size": 30,
+      "color": "#f3a08c",
+      "fuente": "imprenta",
+      "sale": 57.1
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/obj-19-carta-1852.png",
+      "x": 3320,
+      "y": 520,
+      "w": 380,
+      "en": 39.49,
+      "entra": "der",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "«El que compraba",
+         "un cargo",
+         "también vendía»"
+        ],
+        "x": 190,
+        "y": 200,
+        "w": 340,
+        "en": 39.89,
+        "size": 30,
+        "color": "tinta",
+        "fuente": "libro"
+       }
+      ],
+      "etiqueta": {
+       "texto": [
+        "UNA CARTA ANÓNIMA",
+        "SEGÚN QUIROZ"
+       ],
+       "en": 39.79,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "velo",
+      "color": "#0e0c0a",
+      "w": 2400,
+      "en": 54.67,
+      "dura": 0.6,
+      "opacidad": 0.85,
+      "fija": true,
+      "sale": 57.1
+     },
+     {
+      "tipo": "texto",
+      "texto": "premio",
+      "x": 960,
+      "y": 540,
+      "w": 1500,
+      "en": 54.97,
+      "size": 130,
+      "color": "papel",
+      "fuente": "libro",
+      "fija": true,
+      "peso": "solemne",
+      "dura": 0.8,
+      "sale": 57.1
+     },
+     {
+      "tipo": "texto",
+      "texto": "LA PALABRA DE QUIROZ · Q, p. 122",
+      "x": 960,
+      "y": 671.0,
+      "w": 900,
+      "en": 55.57,
+      "size": 22,
+      "color": "ocre",
+      "fuente": "mono",
+      "fija": true,
+      "sale": 57.1
+     }
+    ],
+    "camara": [
+     {
+      "en": 32.51,
+      "dura": 1.4,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 34.44,
+      "nombre": "monedas",
+      "volumen": 0.25
+     },
+     {
+      "en": 39.79,
+      "nombre": "carta",
+      "volumen": 0.35
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 57.4,
+      "forma": "tira",
+      "texto": "PAGAR POR EL CARGO → SACAR DE ÉL LO PAGADO",
+      "x": 110,
+      "y": 990,
+      "alinea": "izquierda",
+      "caja": false
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s02-a1.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   }
+  },
+  {
+   "id": "s03",
+   "seccion": "el virrey que llegó endeudado",
+   "componente": "Mesa",
+   "duracion_s": 61.99,
+   "cola_s": 1.6,
+   "intensidad": 3,
+   "cambio": "de «un virrey» a «un virrey socio del contrabando; y era lo más chico»",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {},
+   "intencion": "",
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/capas/cielo-lima.png",
+      "x": 960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "z": -1.2,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 960,
+      "y": 140,
+      "w": 1920,
+      "h": 140,
+      "n": 4,
+      "vel": 20,
+      "size": 12,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 144,
+      "z": -0.7749999999999999
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/lima-plaza-colonial.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.35
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-virrey.png",
+      "x": 1480,
+      "y": 380,
+      "w": 300,
+      "en": 4.98,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "MARQUÉS DE CASTELLDOSRIUS",
+        "VIRREY, 1707 · EL REY LE DIO EL CARGO"
+       ],
+       "en": 5.28,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      },
+      "z": 0.05
+     },
+     {
+      "tipo": "texto",
+      "texto": "«FUERTEMENTE ENDEUDADO» · Q, p. 61",
+      "x": 1480,
+      "y": 700,
+      "w": 720,
+      "en": 12.85,
+      "size": 30,
+      "color": "#f3d58a",
+      "fuente": "imprenta",
+      "respaldo": true
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/bg-mar-panoramico.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.8,
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 60,
+        "x": 2760,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/callao-puerto.png",
+      "x": 2960,
+      "y": 560,
+      "w": 2040,
+      "en": 0,
+      "sombra": false,
+      "z": -0.2,
+      "id": "fondo"
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png",
+      "x": 3850,
+      "y": 700,
+      "w": 520,
+      "en": 22.330000000000002,
+      "entra": "aparece",
+      "flota": {
+       "amp": 4,
+       "vel": 0.22,
+       "giro": 0.6
+      },
+      "z": 0.12,
+      "piso": true,
+      "mueve": [
+       {
+        "en": 22.330000000000002,
+        "dura": 6.0,
+        "x": 3350,
+        "peso": "pesado"
+       }
+      ],
+      "etiqueta": {
+       "texto": [
+        "BARCOS FRANCESES",
+        "CONTRABANDO, CONTRA UN DECRETO DEL REY"
+       ],
+       "en": 24.23,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "barra",
+      "x": 2760,
+      "y": 280,
+      "w": 900,
+      "h": 60,
+      "valor": 25,
+      "llena": 31.099999999999998,
+      "en": 26.72,
+      "color": "#f3d58a",
+      "fondo": "#5a4636",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "CONTRABANDO: ≈ 3 MILLONES DE PESOS · EL VIRREY, LA CUARTA PARTE",
+        "x": 450,
+        "y": -46,
+        "w": 1000,
+        "en": 26.919999999999998,
+        "size": 28,
+        "color": "papel",
+        "fuente": "imprenta"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 4960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-juez.png",
+      "x": 4420,
+      "y": 460,
+      "w": 280,
+      "en": 35.27,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "EL FISCAL, EN MADRID",
+        "CALCULA EL DAÑO"
+       ],
+       "en": 35.57,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": "≈ 100 MILLONES DE PESOS EN PLATA",
+      "x": 5250,
+      "y": 380,
+      "w": 1000,
+      "en": 40.8,
+      "size": 48,
+      "color": "#f3d58a",
+      "fuente": "titulo"
+     },
+     {
+      "tipo": "texto",
+      "texto": "SE LOS LLEVARON LOS FRANCESES, EN 10 AÑOS",
+      "x": 5250,
+      "y": 460,
+      "w": 1000,
+      "en": 41.4,
+      "size": 28,
+      "color": "papel",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "texto",
+      "texto": "EL PALACIO DEL VIRREY: UN «BURDEL»",
+      "x": 5250,
+      "y": 600,
+      "w": 1000,
+      "en": 46.36,
+      "size": 32,
+      "color": "papel",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-virrey.png",
+      "x": 5250,
+      "y": 800,
+      "w": 200,
+      "en": 48.94,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "SEPARADO DEL CARGO",
+        "MURIÓ EN LIMA ESPERANDO SU APELACIÓN"
+       ],
+       "en": 49.24,
+       "lado": "der",
+       "size": 24,
+       "margen": 14
+      },
+      "apaga": [
+       {
+        "en": 51.44,
+        "nivel": 0.35,
+        "dura": 1.0
+       }
+      ]
+     },
+     {
+      "tipo": "velo",
+      "color": "#0e0c0a",
+      "w": 2400,
+      "en": 59.32,
+      "dura": 0.6,
+      "opacidad": 0.85,
+      "fija": true
+     },
+     {
+      "tipo": "texto",
+      "texto": "Lo grueso se sacaba más abajo.",
+      "x": 960,
+      "y": 540,
+      "w": 1500,
+      "en": 59.62,
+      "size": 56,
+      "color": "papel",
+      "fuente": "libro",
+      "fija": true,
+      "peso": "solemne",
+      "dura": 0.8
+     }
+    ],
+    "camara": [
+     {
+      "en": 0.3,
+      "dura": 10.0,
+      "x": 1000,
+      "y": 520,
+      "escala": 1.12,
+      "peso": "solemne"
+     },
+     {
+      "en": 22.13,
+      "dura": 1.4,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 34.67,
+      "dura": 1.4,
+      "x": 4960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 32.98,
+      "forma": "tira",
+      "texto": "LO DENUNCIARON COMERCIANTES RIVALES",
+      "x": 110,
+      "y": 990,
+      "hasta": 48.74,
+      "alinea": "izquierda",
+      "caja": false
+     },
+     {
+      "en": 54.7,
+      "forma": "tira",
+      "texto": "EN LAS CUENTAS DE QUIROZ, LO DEL VIRREY ERA DE LO MÁS CHICO",
+      "x": 110,
+      "y": 990,
+      "alinea": "izquierda",
+      "caja": false
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s03-a1.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   }
+  },
+  {
+   "id": "s04",
+   "seccion": "lo que se sacaba desde abajo",
+   "componente": "Mesa",
+   "duracion_s": 79.03,
+   "cola_s": 1.6,
+   "intensidad": 4,
+   "cambio": "de «el abuso arriba» a «el ciclo: pagar el cargo, sacar desde abajo, comprar al juez»",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {},
+   "intencion": "",
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/capas/cielo-andino.png",
+      "x": 960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "z": -1.2,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 960,
+      "y": 150,
+      "w": 1920,
+      "h": 150,
+      "n": 3,
+      "vel": 16,
+      "size": 14,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 153,
+      "z": -0.7749999999999999
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/pueblo-andino.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.35
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-virrey.png",
+      "x": 1520,
+      "y": 360,
+      "w": 260,
+      "en": 1.98,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "EL CORREGIDOR",
+        "LA AUTORIDAD DEL REY EN LA PROVINCIA"
+       ],
+       "en": 2.28,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      },
+      "z": 0.05
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
+      "x": 520,
+      "y": 760,
+      "w": 220,
+      "en": 6.16,
+      "entra": "cae",
+      "z": 0.1,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "TRIBUTO",
+         "INDIOS VARONES",
+         "ADULTOS"
+        ],
+        "x": 110,
+        "y": 150,
+        "w": 200,
+        "en": 6.26,
+        "size": 22,
+        "color": "tinta",
+        "fuente": "imprenta"
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
+      "x": 790,
+      "y": 770,
+      "w": 220,
+      "en": 17.19,
+      "entra": "cae",
+      "z": 0.1,
+      "rot": 4,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "DOBLE",
+         "CUENTA"
+        ],
+        "x": 110,
+        "y": 120,
+        "w": 200,
+        "en": 17.290000000000003,
+        "size": 26,
+        "color": "tinta",
+        "fuente": "imprenta"
+       },
+       {
+        "tipo": "texto",
+        "texto": [
+         "REPORTA MENOS",
+         "SE QUEDA LA DIFERENCIA"
+        ],
+        "x": 110,
+        "y": 230,
+        "w": 200,
+        "en": 17.790000000000003,
+        "size": 16,
+        "color": "rojo",
+        "fuente": "mono"
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-mulas.png",
+      "x": 1900,
+      "y": 820,
+      "w": 620,
+      "en": 23.22,
+      "entra": "izq",
+      "z": 0.15,
+      "piso": true,
+      "mueve": [
+       {
+        "en": 23.22,
+        "dura": 7.0,
+        "x": 1350,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-reparto.png",
+      "x": 1250,
+      "y": 900,
+      "w": 330,
+      "en": 23.919999999999998,
+      "entra": "cae",
+      "z": 0.15,
+      "piso": true,
+      "etiqueta": {
+       "texto": [
+        "EL REPARTO",
+        "MERCANCÍAS Y MULAS A PRECIOS EXORBITANTES"
+       ],
+       "en": 24.12,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 24
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-mina-interior.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.3
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 3010,
+      "y": 330,
+      "w": 220,
+      "color": "#ffcf7a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": -0.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/fig-mitayos.png",
+      "x": 2200,
+      "y": 760,
+      "w": 900,
+      "en": 35.51,
+      "entra": "aparece",
+      "z": 0.15,
+      "sombra": false,
+      "mueve": [
+       {
+        "en": 35.51,
+        "dura": 12.0,
+        "x": 2760,
+        "peso": "natural"
+       }
+      ],
+      "etiqueta": {
+       "texto": [
+        "LA MITA",
+        "TRABAJO FORZADO EN LAS MINAS"
+       ],
+       "en": 36.41,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "1622: LOS DERRUMBES DE HUANCAVELICA",
+       "MATABAN A MUCHOS INDIOS"
+      ],
+      "x": 3420,
+      "y": 300,
+      "w": 820,
+      "en": 43.67,
+      "size": 32,
+      "color": "papel",
+      "fuente": "imprenta",
+      "respaldo": true
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 4960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/libro-manuscrito.png",
+      "x": 4470,
+      "y": 520,
+      "w": 380,
+      "en": 49.08,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "NUEVA",
+         "CORÓNICA"
+        ],
+        "x": 190.0,
+        "y": 129.58,
+        "w": 273.59999999999997,
+        "en": 49.28,
+        "size": 36,
+        "color": "tinta",
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "GUAMÁN POMA · c. 1615",
+        "x": 190.0,
+        "y": 186.979,
+        "w": 273.59999999999997,
+        "en": 49.48,
+        "size": 18,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
+       }
+      ],
+      "entra": "cae",
+      "etiqueta": {
+       "texto": [
+        "EL PRIMER TRATADO CONTRA LA CORRUPCIÓN",
+        "QUE MALTRATABA A LOS INDIOS · SEGÚN QUIROZ"
+       ],
+       "en": 53.2,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14,
+       "hasta": 62.12
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-juez.png",
+      "x": 5150,
+      "y": 420,
+      "w": 240,
+      "en": 62.32,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "JUICIO DE RESIDENCIA",
+        "LA REVISIÓN AL TERMINAR EL CARGO"
+       ],
+       "en": 62.62,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 5650,
+      "y": 420,
+      "w": 200,
+      "en": 68.58,
+      "entra": "izq",
+      "piso": true,
+      "mueve": [
+       {
+        "en": 68.78,
+        "dura": 1.2,
+        "x": 5300,
+        "y": 450,
+        "peso": "natural"
+       }
+      ],
+      "etiqueta": {
+       "texto": "SOBORNO AL JUEZ",
+       "en": 68.98,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 30
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 4560,
+      "y": 900,
+      "w": 330,
+      "h": 120,
+      "color": "#2b2018",
+      "en": 74.58,
+      "entra": "cae",
+      "dura": 0.35,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "PAGAR",
+        "x": 165,
+        "y": 42,
+        "w": 320,
+        "en": 74.67999999999999,
+        "size": 34,
+        "color": "#f3d58a",
+        "fuente": "imprenta"
+       },
+       {
+        "tipo": "texto",
+        "texto": "POR EL CARGO",
+        "x": 165,
+        "y": 86,
+        "w": 320,
+        "en": 74.78,
+        "size": 22,
+        "color": "papel",
+        "fuente": "mono"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 4960,
+      "y": 900,
+      "w": 330,
+      "h": 120,
+      "color": "#2b2018",
+      "en": 75.88,
+      "entra": "cae",
+      "dura": 0.35,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "RECUPERARLO",
+        "x": 165,
+        "y": 42,
+        "w": 320,
+        "en": 75.97999999999999,
+        "size": 34,
+        "color": "#f3d58a",
+        "fuente": "imprenta"
+       },
+       {
+        "tipo": "texto",
+        "texto": "DESDE ABAJO",
+        "x": 165,
+        "y": 86,
+        "w": 320,
+        "en": 76.08,
+        "size": 22,
+        "color": "papel",
+        "fuente": "mono"
+       }
+      ]
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        4735,
+        900
+       ],
+       [
+        4785,
+        900
+       ]
+      ],
+      "en": 75.88,
+      "dura": 0.4,
+      "color": "papel",
+      "grosor": 3,
+      "x": 960,
+      "y": 540
+     },
+     {
+      "tipo": "caja",
+      "x": 5360,
+      "y": 900,
+      "w": 330,
+      "h": 120,
+      "color": "#2b2018",
+      "en": 77.56,
+      "entra": "cae",
+      "dura": 0.35,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "COMPRAR",
+        "x": 165,
+        "y": 42,
+        "w": 320,
+        "en": 77.66,
+        "size": 34,
+        "color": "#f3d58a",
+        "fuente": "imprenta"
+       },
+       {
+        "tipo": "texto",
+        "texto": "AL JUEZ",
+        "x": 165,
+        "y": 86,
+        "w": 320,
+        "en": 77.76,
+        "size": 22,
+        "color": "papel",
+        "fuente": "mono"
+       }
+      ]
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        5135,
+        900
+       ],
+       [
+        5185,
+        900
+       ]
+      ],
+      "en": 77.56,
+      "dura": 0.4,
+      "color": "papel",
+      "grosor": 3,
+      "x": 960,
+      "y": 540
+     }
+    ],
+    "camara": [
+     {
+      "en": 0.3,
+      "dura": 14.0,
+      "x": 1000,
+      "y": 560,
+      "escala": 1.12,
+      "peso": "solemne"
+     },
+     {
+      "en": 35.51,
+      "dura": 1.4,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 37.11,
+      "dura": 9.0,
+      "x": 2960,
+      "y": 560,
+      "escala": 1.15,
+      "peso": "solemne"
+     },
+     {
+      "en": 48.48,
+      "dura": 1.4,
+      "x": 4960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 74.88,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 76.17999999999999,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 77.86,
+      "nombre": "golpe",
+      "volumen": 0.2
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 29.76,
+      "forma": "tira",
+      "texto": "QUEJAS DESDE LA DÉCADA DE 1560",
+      "x": 110,
+      "y": 990,
+      "hasta": 35.71,
+      "alinea": "izquierda",
+      "caja": false
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s04-a1.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   }
+  },
+  {
+   "id": "s05",
+   "seccion": "la mina del rey",
+   "componente": "Mesa",
+   "duracion_s": 63.45,
+   "cola_s": 1.6,
+   "intensidad": 3,
+   "cambio": "de «exprimir a los indios» a «robarle también al rey en su mina»",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {},
+   "intencion": "",
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-rey.png",
+      "x": 360,
+      "y": 380,
+      "w": 260,
+      "en": 3.32,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "LA CORONA",
+        "EL MERCURIO ERA SU MONOPOLIO"
+       ],
+       "en": 6.41,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png",
+      "x": 900,
+      "y": 420,
+      "w": 360,
+      "en": 6.41,
+      "entra": "cae",
+      "piso": true,
+      "mueve": [
+       {
+        "en": 18.35,
+        "dura": 1.4,
+        "x": 1500,
+        "y": 440,
+        "peso": "natural"
+       }
+      ],
+      "etiqueta": {
+       "texto": "SE VENDÍA POR SU CUENTA A PARTICULARES",
+       "en": 19.55,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14,
+       "hasta": 26.5
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 360,
+      "y": 700,
+      "w": 200,
+      "en": 12.86,
+      "entra": "cae",
+      "piso": true,
+      "sale": 26.4,
+      "mueve": [
+       {
+        "en": 13.16,
+        "dura": 1.2,
+        "x": 900,
+        "y": 720,
+        "peso": "natural"
+       }
+      ],
+      "etiqueta": {
+       "texto": "ADELANTO A LOS MINEROS",
+       "en": 13.46,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14,
+       "hasta": 18.15
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/obj-barras-plata.png",
+      "x": 480,
+      "y": 860,
+      "w": 300,
+      "en": 26.7,
+      "entra": "cae",
+      "piso": true,
+      "etiqueta": {
+       "texto": [
+        "EL QUINTO REAL",
+        "BARRAS SELLADAS · 1/5 PARA EL REY"
+       ],
+       "en": 27.0,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-plata-pina.png",
+      "x": 1260,
+      "y": 860,
+      "w": 200,
+      "en": 31.29,
+      "entra": "cae",
+      "piso": true,
+      "etiqueta": {
+       "texto": [
+        "PLATA PIÑA",
+        "SIN SELLAR, SIN QUINTAR"
+       ],
+       "en": 31.59,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": "EL REY PERDÍA DOS VECES: EL QUINTO Y EL IMPUESTO DEL CONTRABANDO",
+      "x": 1150,
+      "y": 180,
+      "w": 1300,
+      "en": 37.87,
+      "size": 30,
+      "color": "#f3a08c",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-mina-interior.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.3
+     },
+     {
+      "tipo": "texto",
+      "texto": "DEUDAS DE LOS MINEROS: AÑOS SIN COBRARSE",
+      "x": 2960,
+      "y": 200,
+      "w": 1300,
+      "en": 44.18,
+      "size": 34,
+      "color": "papel",
+      "fuente": "imprenta",
+      "respaldo": true
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "SACABAN MINERAL DE LA ROCA QUE SOSTENÍA LA MINA",
+       "Y TAPABAN EL HUECO CON DESMONTE"
+      ],
+      "x": 2960,
+      "y": 860,
+      "w": 1500,
+      "en": 50.71,
+      "size": 32,
+      "color": "#f3d58a",
+      "fuente": "imprenta",
+      "respaldo": true
+     }
+    ],
+    "camara": [
+     {
+      "en": 43.58,
+      "dura": 1.4,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 45.18,
+      "dura": 10.0,
+      "x": 2960,
+      "y": 560,
+      "escala": 1.18,
+      "peso": "solemne"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 13.16,
+      "nombre": "monedas",
+      "volumen": 0.25
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 35.81,
+      "forma": "tira",
+      "texto": "CON PLATA PIÑA SE PAGABA EL CONTRABANDO",
+      "x": 110,
+      "y": 990,
+      "hasta": 39.37,
+      "alinea": "izquierda",
+      "caja": false
+     },
+     {
+      "en": 55.42,
+      "forma": "tira",
+      "texto": [
+       "EL VIRREY, SU PREMIO · EL CORREGIDOR, LOS INDIOS",
+       "EL MERCURIO DEL REY, PLATA PARA OTROS"
+      ],
+      "x": 110,
+      "y": 946,
+      "alinea": "izquierda",
+      "caja": false
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s05-a1.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   }
+  },
+  {
+   "id": "s06",
+   "seccion": "Ulloa contra la red",
+   "componente": "Mesa",
+   "duracion_s": 87.91,
+   "cola_s": 1.6,
+   "intensidad": 5,
+   "cambio": "de «Ulloa denuncia» a «Ulloa pierde»",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "sil_desde": 70.07,
+    "sil_hasta": 72.2
+   },
+   "intencion": "el único silencio del episodio, después de «y perdió»; la cámara queda quieta",
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-carcel.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.3
+     },
+     {
+      "tipo": "siluetas",
+      "x": 760,
+      "y": 700,
+      "w": 520,
+      "h": 220,
+      "n": 4,
+      "en": 5.62,
+      "color": "#3a2e24"
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "LOS VEEDORES, PRESOS",
+       "OCTUBRE DE 1760"
+      ],
+      "x": 760,
+      "y": 470,
+      "w": 600,
+      "en": 5.92,
+      "size": 32,
+      "color": "papel",
+      "fuente": "imprenta",
+      "respaldo": true
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-juez.png",
+      "x": 1450,
+      "y": 420,
+      "w": 240,
+      "en": 20.55,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "UN JUEZ DE LIMA",
+        "LOS SUELTA · FINES DE 1761"
+       ],
+       "en": 20.85,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-silueta-marino.png",
+      "x": 2960,
+      "y": 520,
+      "w": 300,
+      "en": 25.19,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-juez.png",
+      "x": 2420,
+      "y": 420,
+      "w": 240,
+      "en": 25.39,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "DIEGO DE HOLGADO",
+        "FISCAL · LE ABRE UN JUICIO"
+       ],
+       "en": 25.69,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-virrey.png",
+      "x": 3500,
+      "y": 420,
+      "w": 260,
+      "en": 32.48,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "MANUEL DE AMAT",
+        "EL NUEVO VIRREY"
+       ],
+       "en": 32.78,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        2560,
+        470
+       ],
+       [
+        2700,
+        420
+       ],
+       [
+        2810,
+        500
+       ]
+      ],
+      "en": 35.44,
+      "dura": 0.6,
+      "color": "#f3a08c",
+      "grosor": 4,
+      "x": 960,
+      "y": 540
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        3360,
+        470
+       ],
+       [
+        3220,
+        420
+       ],
+       [
+        3110,
+        500
+       ]
+      ],
+      "en": 35.64,
+      "dura": 0.6,
+      "color": "#f3a08c",
+      "grosor": 4,
+      "x": 960,
+      "y": 540
+     },
+     {
+      "tipo": "texto",
+      "texto": "LO ACUSAN DE LO MISMO QUE ÉL DENUNCIÓ",
+      "x": 2960,
+      "y": 760,
+      "w": 1200,
+      "en": 36.04,
+      "size": 32,
+      "color": "#f3a08c",
+      "fuente": "imprenta",
+      "sale": 45.66
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 3500,
+      "y": 760,
+      "w": 200,
+      "en": 45.86,
+      "entra": "cae",
+      "piso": true,
+      "etiqueta": {
+       "texto": "10 000 PESOS · EL SOBORNO ACOSTUMBRADO",
+       "en": 46.16,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": "«UN PURGATORIO DE CONTINUOS DESABRIMIENTOS»",
+      "x": 2960,
+      "y": 920,
+      "w": 1500,
+      "en": 55.38,
+      "size": 30,
+      "color": "papel",
+      "fuente": "libro",
+      "sale": 58.0
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-carcel.png",
+      "x": 4960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.6,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/obj-19-carta-1852.png",
+      "x": 4600,
+      "y": 560,
+      "w": 330,
+      "en": 72.3,
+      "entra": "cae",
+      "etiqueta": {
+       "texto": [
+        "LA ÚLTIMA CARTA A AMAT",
+        "LOS DELITOS SIN CASTIGO"
+       ],
+       "en": 72.6,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png",
+      "x": 5350,
+      "y": 480,
+      "w": 280,
+      "en": 80.22,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "JUAN DE ALASTA",
+        "SU FIADOR · PRESO POR VENGANZA"
+       ],
+       "en": 80.52,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      },
+      "apaga": [
+       {
+        "en": 84.56,
+        "nivel": 0.35,
+        "dura": 1.5
+       }
+      ]
+     },
+     {
+      "tipo": "velo",
+      "color": "#0e0c0a",
+      "w": 2400,
+      "en": 61.300000000000004,
+      "dura": 0.6,
+      "opacidad": 0.85,
+      "fija": true,
+      "sale": 72.0
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "«Ulloa se enfrentó a un bastión de intereses corruptos,",
+       "coludidos con las más altas autoridades coloniales,",
+       "y perdió»"
+      ],
+      "x": 960,
+      "y": 540,
+      "w": 1500,
+      "en": 61.6,
+      "size": 44,
+      "color": "papel",
+      "fuente": "libro",
+      "fija": true,
+      "peso": "solemne",
+      "dura": 0.8,
+      "sale": 72.0
+     },
+     {
+      "tipo": "texto",
+      "texto": "Q, p. 78",
+      "x": 960,
+      "y": 672.4,
+      "w": 900,
+      "en": 62.2,
+      "size": 22,
+      "color": "ocre",
+      "fuente": "mono",
+      "fija": true,
+      "sale": 72.0
+     }
+    ],
+    "camara": [
+     {
+      "en": 24.79,
+      "dura": 1.4,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 71.9,
+      "dura": 1.4,
+      "x": 4960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 5.62,
+      "nombre": "golpe",
+      "volumen": 0.25
+     },
+     {
+      "en": 46.16,
+      "nombre": "monedas",
+      "volumen": 0.25
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 58.2,
+      "forma": "ficha",
+      "texto": [
+       "1764",
+       "ULLOA DEJA EL PERÚ"
+      ],
+      "x": 110,
+      "y": 952,
+      "hasta": 61.2,
+      "alinea": "izquierda",
+      "caja": true
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s06-a1.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15,
+    "silencio": {
+     "desde_beat": "sil_desde",
+     "hasta_beat": "sil_hasta"
+    }
+   }
+  },
+  {
+   "id": "s07",
+   "seccion": "la rebelión y la reforma",
+   "componente": "Mesa",
+   "duracion_s": 79.35,
+   "cola_s": 1.6,
+   "intensidad": 4,
+   "cambio": "de «la Corona reforma» a «la reforma también se corrompe»",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {},
+   "intencion": "",
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-juez.png",
+      "x": 420,
+      "y": 440,
+      "w": 260,
+      "en": 6.62,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "JOSÉ ANTONIO DE ARECHE",
+        "VISITADOR · UN ENVIADO DE MADRID, 1777"
+       ],
+       "en": 6.92,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/libro-manuscrito.png",
+      "x": 1000,
+      "y": 560,
+      "w": 340,
+      "en": 11.53,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "INFORME",
+         "SECRETO"
+        ],
+        "x": 170.0,
+        "y": 115.94000000000001,
+        "w": 244.79999999999998,
+        "en": 11.729999999999999,
+        "size": 32,
+        "color": "tinta",
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "COPIA DE ARECHE",
+        "x": 170.0,
+        "y": 167.297,
+        "w": 244.79999999999998,
+        "en": 11.93,
+        "size": 16,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
+       }
+      ],
+      "entra": "der"
+     },
+     {
+      "tipo": "texto",
+      "texto": "LA META: MÁS RENTAS PARA LA CORONA",
+      "x": 1450,
+      "y": 860,
+      "w": 800,
+      "en": 17.5,
+      "size": 30,
+      "color": "#f3d58a",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/capas/cielo-andino.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "z": -1.2,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 70,
+        "x": 2610,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 2960,
+      "y": 150,
+      "w": 1920,
+      "h": 150,
+      "n": 2,
+      "vel": 14,
+      "size": 18,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 152,
+      "z": -0.7749999999999999
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/cuzco-1780.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.35
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-cacique.png",
+      "x": 3480,
+      "y": 380,
+      "w": 300,
+      "en": 24.49,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "JOSÉ GABRIEL CONDORCANQUI",
+        "TÚPAC AMARU II · CACIQUE DEL CUZCO"
+       ],
+       "en": 24.79,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      },
+      "z": 0.05,
+      "apaga": [
+       {
+        "en": 44.58,
+        "nivel": 0.3,
+        "dura": 1.2
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 2330,
+      "y": 860,
+      "w": 300,
+      "h": 90,
+      "color": "#2b2018",
+      "en": 35.24,
+      "entra": "cae",
+      "dura": 0.35,
+      "z": 0.1,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "CORREGIDOR",
+        "x": 150,
+        "y": 45,
+        "w": 280,
+        "en": 35.34,
+        "size": 32,
+        "color": "papel",
+        "fuente": "imprenta"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 2670,
+      "y": 860,
+      "w": 300,
+      "h": 90,
+      "color": "#2b2018",
+      "en": 36.24,
+      "entra": "cae",
+      "dura": 0.35,
+      "z": 0.1,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "REPARTO",
+        "x": 150,
+        "y": 45,
+        "w": 280,
+        "en": 36.34,
+        "size": 32,
+        "color": "papel",
+        "fuente": "imprenta"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 3010,
+      "y": 860,
+      "w": 300,
+      "h": 90,
+      "color": "#2b2018",
+      "en": 37.05,
+      "entra": "cae",
+      "dura": 0.35,
+      "z": 0.1,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "TRIBUTO",
+        "x": 150,
+        "y": 45,
+        "w": 280,
+        "en": 37.15,
+        "size": 32,
+        "color": "papel",
+        "fuente": "imprenta"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 3350,
+      "y": 860,
+      "w": 300,
+      "h": 90,
+      "color": "#2b2018",
+      "en": 37.92,
+      "entra": "cae",
+      "dura": 0.35,
+      "z": 0.1,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "MITA",
+        "x": 150,
+        "y": 45,
+        "w": 280,
+        "en": 38.02,
+        "size": 32,
+        "color": "papel",
+        "fuente": "imprenta"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 4960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 4330,
+      "y": 300,
+      "w": 300,
+      "h": 90,
+      "color": "#2b2018",
+      "en": 49.82,
+      "entra": "aparece",
+      "dura": 0.3,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "CORREGIDOR",
+        "x": 150,
+        "y": 45,
+        "w": 280,
+        "en": 49.82,
+        "size": 32,
+        "color": "papel",
+        "fuente": "imprenta",
+        "tacha": 51.42
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 4670,
+      "y": 300,
+      "w": 300,
+      "h": 90,
+      "color": "#2b2018",
+      "en": 49.82,
+      "entra": "aparece",
+      "dura": 0.3,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "REPARTO",
+        "x": 150,
+        "y": 45,
+        "w": 280,
+        "en": 49.82,
+        "size": 32,
+        "color": "papel",
+        "fuente": "imprenta",
+        "tacha": 51.82
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 5010,
+      "y": 300,
+      "w": 300,
+      "h": 90,
+      "color": "#2b2018",
+      "en": 49.82,
+      "entra": "aparece",
+      "dura": 0.3,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "TRIBUTO",
+        "x": 150,
+        "y": 45,
+        "w": 280,
+        "en": 49.82,
+        "size": 32,
+        "color": "papel",
+        "fuente": "imprenta"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 5350,
+      "y": 300,
+      "w": 300,
+      "h": 90,
+      "color": "#2b2018",
+      "en": 49.82,
+      "entra": "aparece",
+      "dura": 0.3,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "MITA",
+        "x": 150,
+        "y": 45,
+        "w": 280,
+        "en": 49.82,
+        "size": 32,
+        "color": "papel",
+        "fuente": "imprenta"
+       }
+      ]
+     },
+     {
+      "tipo": "texto",
+      "texto": "1784: LA CORONA ABOLIÓ DOS DE LAS COSAS QUE PEDÍA",
+      "x": 4960,
+      "y": 450,
+      "w": 1500,
+      "en": 51.12,
+      "size": 32,
+      "color": "#f3d58a",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-virrey.png",
+      "x": 4520,
+      "y": 700,
+      "w": 220,
+      "en": 55.52,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "EL INTENDENTE",
+        "MANEJA LAS RENTAS SIN EL VIRREY"
+       ],
+       "en": 55.82,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": "AL PRINCIPIO, LA RECAUDACIÓN CRECIÓ",
+      "x": 5300,
+      "y": 660,
+      "w": 900,
+      "en": 61.02,
+      "size": 30,
+      "color": "papel",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "«LA MISMA AUTORIDAD DESPÓTICA",
+       "QUE LOS CORREGIDORES» · Q, p. 112"
+      ],
+      "x": 5300,
+      "y": 780,
+      "w": 900,
+      "en": 67.96,
+      "size": 30,
+      "color": "#f3a08c",
+      "fuente": "imprenta"
+     }
+    ],
+    "camara": [
+     {
+      "en": 21.75,
+      "dura": 1.4,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 23.35,
+      "dura": 10.0,
+      "x": 3000,
+      "y": 560,
+      "escala": 1.14,
+      "peso": "solemne"
+     },
+     {
+      "en": 49.62,
+      "dura": 1.4,
+      "x": 4960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 35.54,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 36.54,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 37.349999999999994,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 38.22,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 51.42,
+      "nombre": "lapiz",
+      "volumen": 0.3
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 22.35,
+      "forma": "ficha",
+      "texto": [
+       "1780",
+       "UNA GRAN REBELIÓN"
+      ],
+      "x": 110,
+      "y": 952,
+      "hasta": 24.29,
+      "alinea": "izquierda",
+      "caja": true
+     },
+     {
+      "en": 44.58,
+      "forma": "tira",
+      "texto": "FUE APRESADO Y EJECUTADO",
+      "x": 110,
+      "y": 990,
+      "hasta": 49.62,
+      "alinea": "izquierda",
+      "caja": false
+     },
+     {
+      "en": 73.14,
+      "forma": "tira",
+      "texto": "ARECHE SE FUE IMPOPULAR · LLAMARON A MADRID A SU SUCESOR",
+      "x": 110,
+      "y": 990,
+      "alinea": "izquierda",
+      "caja": false
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s07-a1.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   }
+  },
+  {
+   "id": "s08",
+   "seccion": "residencias que no castigaban",
+   "componente": "Mesa",
+   "duracion_s": 51.47,
+   "cola_s": 1.6,
+   "intensidad": 3,
+   "cambio": "de «¿quién podía pararlo?» a «nadie: la corrupción venció»",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {},
+   "intencion": "",
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-juez.png",
+      "x": 960,
+      "y": 420,
+      "w": 300,
+      "en": 0.3,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "JUICIOS DE RESIDENCIA",
+        "«DE PROMINENTE INEFICACIA» · Q"
+       ],
+       "en": 3.9,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "«ABSUELTOS O REPRENDIDOS",
+       "LEVEMENTE»"
+      ],
+      "x": 960,
+      "y": 720,
+      "w": 1300,
+      "en": 8.44,
+      "size": 40,
+      "color": "papel",
+      "fuente": "libro",
+      "sale": 15.200000000000001
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "VIRREYES: NINGUNA PENA POR CORRUPCIÓN",
+       "EN SU RESIDENCIA, QUE REGISTRE EL LIBRO"
+      ],
+      "x": 960,
+      "y": 720,
+      "w": 1400,
+      "en": 15.4,
+      "size": 34,
+      "color": "#f3d58a",
+      "fuente": "imprenta",
+      "sale": 28.560000000000002
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "LOS CASTIGADOS: FUNCIONARIOS MEDIANOS",
+       "Y LOS QUE DENUNCIABAN"
+      ],
+      "x": 960,
+      "y": 860,
+      "w": 1400,
+      "en": 22.36,
+      "size": 34,
+      "color": "#f3a08c",
+      "fuente": "imprenta",
+      "sale": 28.560000000000002
+     },
+     {
+      "tipo": "texto",
+      "texto": "EL HISTORIADOR NO ES UN JUEZ · Q, p. 43",
+      "x": 960,
+      "y": 760,
+      "w": 1300,
+      "en": 28.76,
+      "size": 34,
+      "color": "papel",
+      "fuente": "imprenta",
+      "sale": 36.099999999999994
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-silueta-marino.png",
+      "x": 520,
+      "y": 720,
+      "w": 220,
+      "en": 38.74,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "apaga": [
+       {
+        "en": 39.34,
+        "nivel": 0.35,
+        "dura": 0.6
+       }
+      ],
+      "etiqueta": {
+       "texto": "PERDIÓ",
+       "en": 38.94,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-cacique.png",
+      "x": 960,
+      "y": 720,
+      "w": 220,
+      "en": 39.54,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "apaga": [
+       {
+        "en": 40.14,
+        "nivel": 0.35,
+        "dura": 0.6
+       }
+      ],
+      "etiqueta": {
+       "texto": "EJECUTADO",
+       "en": 39.74,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-juez.png",
+      "x": 1400,
+      "y": 720,
+      "w": 220,
+      "en": 40.54,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "apaga": [
+       {
+        "en": 41.14,
+        "nivel": 0.35,
+        "dura": 0.6
+       }
+      ],
+      "etiqueta": {
+       "texto": "RELEVADOS",
+       "en": 40.74,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "velo",
+      "color": "#0e0c0a",
+      "w": 2400,
+      "en": 43.52,
+      "dura": 0.6,
+      "opacidad": 0.85,
+      "fija": true
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "«A pesar de serios intentos por efectuar reformas,",
+       "la corrupción profundamente arraigada venció»"
+      ],
+      "x": 960,
+      "y": 540,
+      "w": 1500,
+      "en": 43.82,
+      "size": 48,
+      "color": "papel",
+      "fuente": "libro",
+      "fija": true,
+      "peso": "solemne",
+      "dura": 0.8
+     },
+     {
+      "tipo": "texto",
+      "texto": "Q, p. 126",
+      "x": 960,
+      "y": 647.2,
+      "w": 900,
+      "en": 44.42,
+      "size": 22,
+      "color": "ocre",
+      "fuente": "mono",
+      "fija": true
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 36.3,
+      "forma": "tira",
+      "texto": "¿QUIÉN PODÍA PARARLO?",
+      "x": 110,
+      "y": 990,
+      "hasta": 43.42,
+      "alinea": "izquierda",
+      "caja": false
+     }
+    ],
+    "camara": [],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s08-a1.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   }
+  },
+  {
+   "id": "s09",
+   "seccion": "la cuenta de la colonia",
+   "componente": "Mesa",
+   "duracion_s": 62.33,
+   "cola_s": 1.6,
+   "intensidad": 3,
+   "cambio": "de «casos» a «una cifra: entre 3 y 6 de cada 10 pesos del gasto»",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {},
+   "intencion": "",
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 540,
+      "w": 1400,
+      "h": 800,
+      "color": "#e9dfc8",
+      "en": 0.2,
+      "entra": "abajo",
+      "dura": 0.7,
+      "peso": "pesado",
+      "sombra": true,
+      "sale": 32.160000000000004,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "LA CUENTA DE QUIROZ",
+        "x": 380,
+        "y": 70,
+        "w": 600,
+        "en": 2.92,
+        "size": 40,
+        "color": "tinta",
+        "fuente": "imprenta",
+        "alinea": "izquierda"
+       },
+       {
+        "tipo": "texto",
+        "texto": "+ EL PREMIO DEL VIRREY",
+        "x": 640,
+        "y": 170,
+        "w": 1040,
+        "en": 6.03,
+        "size": 30,
+        "color": "tinta",
+        "fuente": "imprenta",
+        "alinea": "izquierda"
+       },
+       {
+        "tipo": "texto",
+        "texto": "+ LO QUE SACABAN LOS CARGOS",
+        "x": 640,
+        "y": 232,
+        "w": 1040,
+        "en": 8.18,
+        "size": 30,
+        "color": "tinta",
+        "fuente": "imprenta",
+        "alinea": "izquierda"
+       },
+       {
+        "tipo": "texto",
+        "texto": "+ LAS DEUDAS SIN COBRAR",
+        "x": 640,
+        "y": 294,
+        "w": 1040,
+        "en": 8.86,
+        "size": 30,
+        "color": "tinta",
+        "fuente": "imprenta",
+        "alinea": "izquierda"
+       },
+       {
+        "tipo": "texto",
+        "texto": "+ LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO",
+        "x": 640,
+        "y": 356,
+        "w": 1040,
+        "en": 10.22,
+        "size": 30,
+        "color": "tinta",
+        "fuente": "imprenta",
+        "alinea": "izquierda"
+       },
+       {
+        "tipo": "caja",
+        "x": 700,
+        "y": 430,
+        "w": 1100,
+        "h": 3,
+        "color": "tinta",
+        "en": 14.700000000000001,
+        "entra": "izq",
+        "dura": 0.5
+       },
+       {
+        "tipo": "texto",
+        "texto": "÷ LO QUE GASTABA EL VIRREINATO",
+        "x": 640,
+        "y": 490,
+        "w": 1040,
+        "en": 14.9,
+        "size": 32,
+        "color": "rojo",
+        "fuente": "imprenta",
+        "alinea": "izquierda"
+       },
+       {
+        "tipo": "texto",
+        "texto": "÷ EL PBI, ESTIMADO DESDE LA PLATA",
+        "x": 640,
+        "y": 560,
+        "w": 1040,
+        "en": 20.59,
+        "size": 32,
+        "color": "rojo",
+        "fuente": "imprenta",
+        "alinea": "izquierda"
+       },
+       {
+        "tipo": "texto",
+        "texto": "PROVISIONAL Y CONSERVADOR",
+        "x": 700,
+        "y": 680,
+        "w": 900,
+        "en": 24.57,
+        "size": 28,
+        "color": "#6b4a2e",
+        "fuente": "mono"
+       }
+      ]
+     },
+     {
+      "tipo": "texto",
+      "texto": "DE CADA 10 PESOS DEL GASTO",
+      "x": 960,
+      "y": 230,
+      "w": 1400,
+      "en": 32.56,
+      "size": 40,
+      "color": "papel",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 330,
+      "y": 430,
+      "w": 130,
+      "en": 32.760000000000005,
+      "entra": "cae",
+      "dura": 0.35,
+      "piso": true,
+      "apaga": [
+       {
+        "en": 33.96,
+        "nivel": 1,
+        "dura": 0.6
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 330,
+      "y": 525,
+      "w": 110,
+      "h": 8,
+      "color": "#f3d58a",
+      "en": 33.96,
+      "entra": "izq",
+      "dura": 0.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 470,
+      "y": 430,
+      "w": 130,
+      "en": 32.82000000000001,
+      "entra": "cae",
+      "dura": 0.35,
+      "piso": true,
+      "apaga": [
+       {
+        "en": 33.96,
+        "nivel": 1,
+        "dura": 0.6
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 470,
+      "y": 525,
+      "w": 110,
+      "h": 8,
+      "color": "#f3d58a",
+      "en": 34.04,
+      "entra": "izq",
+      "dura": 0.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 610,
+      "y": 430,
+      "w": 130,
+      "en": 32.88,
+      "entra": "cae",
+      "dura": 0.35,
+      "piso": true,
+      "apaga": [
+       {
+        "en": 33.96,
+        "nivel": 1,
+        "dura": 0.6
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 610,
+      "y": 525,
+      "w": 110,
+      "h": 8,
+      "color": "#f3d58a",
+      "en": 34.12,
+      "entra": "izq",
+      "dura": 0.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 750,
+      "y": 430,
+      "w": 130,
+      "en": 32.940000000000005,
+      "entra": "cae",
+      "dura": 0.35,
+      "piso": true,
+      "apaga": [
+       {
+        "en": 33.96,
+        "nivel": 0.4,
+        "dura": 0.6
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 890,
+      "y": 430,
+      "w": 130,
+      "en": 33.00000000000001,
+      "entra": "cae",
+      "dura": 0.35,
+      "piso": true,
+      "apaga": [
+       {
+        "en": 33.96,
+        "nivel": 0.4,
+        "dura": 0.6
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 1030,
+      "y": 430,
+      "w": 130,
+      "en": 33.06,
+      "entra": "cae",
+      "dura": 0.35,
+      "piso": true,
+      "apaga": [
+       {
+        "en": 33.96,
+        "nivel": 0.4,
+        "dura": 0.6
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 1170,
+      "y": 430,
+      "w": 130,
+      "en": 33.120000000000005,
+      "entra": "cae",
+      "dura": 0.35,
+      "piso": true,
+      "apaga": [
+       {
+        "en": 33.96,
+        "nivel": 0.4,
+        "dura": 0.6
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 1310,
+      "y": 430,
+      "w": 130,
+      "en": 33.18000000000001,
+      "entra": "cae",
+      "dura": 0.35,
+      "piso": true,
+      "apaga": [
+       {
+        "en": 33.96,
+        "nivel": 0.4,
+        "dura": 0.6
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 1450,
+      "y": 430,
+      "w": 130,
+      "en": 33.24,
+      "entra": "cae",
+      "dura": 0.35,
+      "piso": true,
+      "apaga": [
+       {
+        "en": 33.96,
+        "nivel": 0.4,
+        "dura": 0.6
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 1590,
+      "y": 430,
+      "w": 130,
+      "en": 33.300000000000004,
+      "entra": "cae",
+      "dura": 0.35,
+      "piso": true,
+      "apaga": [
+       {
+        "en": 33.96,
+        "nivel": 0.4,
+        "dura": 0.6
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 750,
+      "y": 525,
+      "w": 110,
+      "h": 8,
+      "color": "#c9a24f",
+      "en": 35.2,
+      "entra": "izq",
+      "dura": 0.3
+     },
+     {
+      "tipo": "caja",
+      "x": 890,
+      "y": 525,
+      "w": 110,
+      "h": 8,
+      "color": "#c9a24f",
+      "en": 35.28,
+      "entra": "izq",
+      "dura": 0.3
+     },
+     {
+      "tipo": "caja",
+      "x": 1030,
+      "y": 525,
+      "w": 110,
+      "h": 8,
+      "color": "#c9a24f",
+      "en": 35.36,
+      "entra": "izq",
+      "dura": 0.3
+     },
+     {
+      "tipo": "texto",
+      "texto": "ENTRE 3 Y 6 · SEGÚN LA DÉCADA",
+      "x": 960,
+      "y": 600,
+      "w": 1200,
+      "en": 34.760000000000005,
+      "size": 34,
+      "color": "#f3d58a",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "texto",
+      "texto": "≈ 2 MILLONES DE PESOS AL AÑO",
+      "x": 960,
+      "y": 730,
+      "w": 1200,
+      "en": 39.02,
+      "size": 44,
+      "color": "#f3d58a",
+      "fuente": "titulo"
+     },
+     {
+      "tipo": "siluetas",
+      "x": 960,
+      "y": 880,
+      "w": 1300,
+      "h": 120,
+      "n": 20,
+      "en": 44.08,
+      "color": "#cdb58a"
+     },
+     {
+      "tipo": "texto",
+      "texto": "= EL SUELDO DE UN AÑO DE 10 000 TRABAJADORES LIBRES DE LA MINA · CUENTA NUESTRA",
+      "x": 960,
+      "y": 975,
+      "w": 1600,
+      "en": 44.379999999999995,
+      "size": 26,
+      "color": "papel",
+      "fuente": "imprenta",
+      "sale": 47.519999999999996
+     }
+    ],
+    "sfx": [
+     {
+      "en": 32.86,
+      "nombre": "monedas",
+      "volumen": 0.2
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 47.72,
+      "forma": "tira",
+      "texto": [
+       "FRENTE A TODA LA ECONOMÍA: ENTRE 2 Y 5 DE CADA 100",
+       "Q, CUADROS 1.1 Y 1.2"
+      ],
+      "x": 110,
+      "y": 946,
+      "alinea": "izquierda",
+      "caja": false
+     }
+    ],
+    "camara": [],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s09-a1.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   }
+  },
+  {
+   "id": "s10",
+   "seccion": "lo que hereda la república",
+   "componente": "Mesa",
+   "duracion_s": 60.41,
+   "cola_s": 4.0,
+   "intensidad": 1,
+   "cambio": "de «la colonia se acaba» a «su sistema sigue»",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {},
+   "intencion": "",
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "regla",
+      "x": 960,
+      "y": 150,
+      "w": 1500,
+      "h": 110,
+      "anios": [
+       1810,
+       1830
+      ],
+      "en": 5.46,
+      "dura": 1.5,
+      "marcas": [
+       {
+        "anio": 1821,
+        "texto": "PEZUELA, DEPUESTO",
+        "en": 6.06
+       },
+       {
+        "anio": 1826,
+        "texto": "EL INFORME, EN LONDRES",
+        "en": 38.09,
+        "arriba": false
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-virrey.png",
+      "x": 420,
+      "y": 450,
+      "w": 260,
+      "en": 5.76,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "VIRREY PEZUELA",
+        "«FALENCIAS, DEFECTOS MILITARES Y VENALIDAD»"
+       ],
+       "en": 6.06,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14,
+       "hasta": 37.89
+      },
+      "apaga": [
+       {
+        "en": 13.57,
+        "nivel": 0.4,
+        "dura": 0.6
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-mariscal.png",
+      "x": 900,
+      "y": 450,
+      "w": 260,
+      "en": 13.07,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "GENERAL LA SERNA",
+        "¿EL PRIMER GOLPE MILITAR MODERNO?"
+       ],
+       "en": 13.37,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14,
+       "hasta": 37.89
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 1450,
+      "y": 430,
+      "w": 220,
+      "en": 19.65,
+      "entra": "cae",
+      "piso": true,
+      "etiqueta": {
+       "texto": [
+        "CRÉDITO PÚBLICO",
+        "PRÉSTAMOS DE LA ÉLITE AL TESORO"
+       ],
+       "en": 19.95,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14,
+       "hasta": 37.89
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
+      "x": 1450,
+      "y": 760,
+      "w": 200,
+      "en": 26.13,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "LOS CAUDILLOS",
+        "HEREDAN LA INFLUENCIA MILITAR"
+       ],
+       "en": 26.43,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14,
+       "hasta": 37.89
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/libro-londres-1826.png",
+      "x": 520,
+      "y": 800,
+      "w": 300,
+      "en": 38.09,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "NOTICIAS",
+         "SECRETAS",
+         "DE AMÉRICA"
+        ],
+        "x": 150.0,
+        "y": 119.5,
+        "w": 216.0,
+        "en": 38.290000000000006,
+        "size": 22,
+        "color": "tinta",
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "LONDRES · 1826",
+        "x": 150.0,
+        "y": 169.225,
+        "w": 216.0,
+        "en": 38.49,
+        "size": 11,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
+       }
+      ],
+      "entra": "cae",
+      "etiqueta": {
+       "texto": "UN COMERCIANTE INGLÉS LO PUBLICA",
+       "en": 39.66,
+       "lado": "der",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-10-bono-deuda-externa.png",
+      "x": 960,
+      "y": 860,
+      "w": 300,
+      "en": 47.6,
+      "entra": "cae",
+      "etiqueta": {
+       "texto": "EL PERÚ YA DEBÍA A LONDRES",
+       "en": 47.9,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "velo",
+      "color": "#0e0c0a",
+      "w": 2400,
+      "en": 57.28,
+      "dura": 0.6,
+      "opacidad": 0.85,
+      "fija": true
+     },
+     {
+      "tipo": "texto",
+      "texto": "PRÓXIMO EPISODIO",
+      "x": 960,
+      "y": 470,
+      "w": 900,
+      "en": 57.68,
+      "size": 30,
+      "color": "ocre",
+      "fuente": "mono",
+      "fija": true
+     },
+     {
+      "tipo": "texto",
+      "texto": "Saqueo patriota",
+      "x": 960,
+      "y": 560,
+      "w": 1200,
+      "en": 57.98,
+      "size": 80,
+      "color": "papel",
+      "fuente": "libro",
+      "fija": true,
+      "peso": "solemne",
+      "dura": 0.8
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 50.46,
+      "forma": "tira",
+      "texto": [
+       "LA COLONIA SE FUE Y DEJÓ:",
+       "SUS MILITARES, SUS PRÉSTAMOS, SUS REDES DE FAVORES"
+      ],
+      "x": 110,
+      "y": 946,
+      "hasta": 57.18,
+      "alinea": "izquierda",
+      "caja": false
+     }
+    ],
+    "camara": [],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s10-a1.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   }
+  }
+ ]
+}

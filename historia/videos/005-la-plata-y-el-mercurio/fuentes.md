@@ -271,3 +271,11 @@ Ninguna se descargó todavía. Las caras de personas reales no se generan con IA
 - Quién nombró a Vega como interino.
 - Las entradas de cohecho y prevaricato del *Diccionario de autoridades*: no se usan.
 - Las definiciones agregadas ([DEF]): interino, corregidor, fiador, visitador e intendente. No son del libro. El Escribano las juzgó el 21 de noviembre de 2026: corrigió interino («mientras no hay titular»), corregidor («la autoridad del rey en una provincia») y fiador («con sus bienes»), y acotó intendente; la de fiador queda por verificar en el DLE.
+
+## Animatic A1 (29 de noviembre de 2026)
+
+**Voz.** `voz/s00.mp3` a `voz/s10.mp3`, «Joder Jolines» (`eleven_v4`), desde `guion.md` con la reescritura para el oído (24 cambios, al final del guion). 11 min 45 s; guion entre 99 y 100 %. La alerta de s10 se escuchó con Scribe: la voz dice «La Serna»; Scribe lo escribe «Laserna».
+
+**Imágenes de Higgsfield** (`gpt_image_2_6`, 18 imágenes, 36 créditos, con la galería del canal como referencia de estilo; en `imagenes/higgsfield/` y en R2): el interior de la mina, los mitayos (figuras genéricas, sin rostro identificable), Quito con el volcán, el cuadrante, la plaza de Lima, el puerto del Callao, un pueblo andino y el Cuzco (los lugares sin cielo, para ponerles el suyo detrás), las mulas, las mercancías del reparto, la plata piña, la cárcel, dos portadas (el manuscrito y el libro de Londres de 1826) y cuatro siluetas sin cara (rey, virrey, juez, cacique). Ninguna es retrato de una persona real; los nombres los escribe Remotion. Se reutilizan del Prólogo y del Ep. 3 la mina de Huancavelica, los cielos, el mar, el barco, la mesa, las monedas, el mercurio, las barras y varias siluetas.
+
+**Música provisional** (`musica/sNN-a1.mp3`): `musica_construir.py`, con pistas de la biblioteca del canal (000, 001 y 003), continua y sin silencios internos. Sin ambientes sintetizados.
