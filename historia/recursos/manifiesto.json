@@ -285,6 +285,41 @@
       "sha256": "dedf20965f5d8f8fe51c309e1bbe809e02d79b4b30b33fc40c0f396192128710",
       "bytes": 136601,
       "subido": "2026-11-28"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-1.png": {
+      "sha256": "99adbaf7ecf5e96f2a28562362676025fbc78aa4ade89fcb4080c29661bb4912",
+      "bytes": 2139658,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-11.png": {
+      "sha256": "b14d0c4d0c832020f600aac6dec479ac1d7e4d2d793afaa32bbe38fc45dd7cfb",
+      "bytes": 2063829,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-2.png": {
+      "sha256": "3d846ead591d20d6e8a5a079bfd7fe93343ddb29c5e9fdc7581d272f71be45d0",
+      "bytes": 2006659,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-3.png": {
+      "sha256": "feb72009bc837e233d1474d2a8cc975a8d200422bbd8c409bd8dff8423638931",
+      "bytes": 1896930,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-4.png": {
+      "sha256": "1b76a069e680831f03c88899c2bdf2612bcaa5606e7ce158619b1e4029855e0f",
+      "bytes": 2183341,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-5.png": {
+      "sha256": "851b2b4475a7eee5b607aa7ee2dd066217176d4c4a29fb7380fbbb5b133f9154",
+      "bytes": 2295661,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-9.png": {
+      "sha256": "f47c4e538934ebc9ef12f2cba4f0dbf54a38f0e0b623ed0bddde93e9e0c57141",
+      "bytes": 2086351,
+      "subido": "2026-11-29"
     }
   }
 }
