@@ -1,41 +1,35 @@
 {
  "s00": {
-  "duracion": 31.8,
+  "duracion": 27.19,
   "frases": [
    {
-    "texto": "Desde mil ochocientos veinte... la corrupción le costó al Perú, en promedio, entre el tres y el cuatro por ciento... de todo lo que produce.",
+    "texto": "Desde mil ochocientos veinte, la corrupción le costó al Perú, en promedio, entre el tres y el cuatro por ciento de todo lo que producía.",
     "desde": 0.3,
-    "hasta": 10.8,
+    "hasta": 9.38,
     "cubre": 1.0
    },
    {
-    "texto": "Cada año.",
-    "desde": 12.34,
-    "hasta": 12.98,
+    "texto": "Y le costó, en promedio, el equivalente a tres o cuatro de cada diez soles que gastaba el Estado.",
+    "desde": 10.38,
+    "hasta": 16.34,
     "cubre": 1.0
    },
    {
-    "texto": "Del presupuesto del Estado, de cada diez soles... se fueron entre tres y cuatro.",
-    "desde": 14.43,
-    "hasta": 19.55,
-    "cubre": 1.0
-   },
-   {
-    "texto": "No son casos sueltos: es el sistema. Y viene desde la colonia.",
-    "desde": 21.2,
-    "hasta": 25.86,
+    "texto": "No son casos sueltos: es el sistema, y viene desde la colonia.",
+    "desde": 17.54,
+    "hasta": 21.7,
     "cubre": 1.0
    },
    {
     "texto": "Lo calculó un historiador limeño.",
-    "desde": 27.51,
-    "hasta": 29.09,
+    "desde": 22.9,
+    "hasta": 24.58,
     "cubre": 1.0
    },
    {
     "texto": "Y no llegó a ver su libro en español.",
-    "desde": 29.83,
-    "hasta": 31.59,
+    "desde": 25.14,
+    "hasta": 26.82,
     "cubre": 1.0
    }
   ]
