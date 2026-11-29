@@ -12,7 +12,7 @@ Actualizado: **2026-11-29**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **32** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **33** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -87,6 +87,7 @@ gantt
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
   Estructura escena por escena del arco de presentación (final del 0·1, 0·2, 0·3 partido en dos, ¿se puede medir?), con expedientes de fuentes y acta del Escribano :done, e2arcoestructura, 2026-11-21, 1d
+  Animatic del Ep. 3 (guion v2) con el material de la galería y VectorCraft voz eleven_v4, pieza Mesa, 7 imágenes de Higgsfield :done, e2animaticep3v2, 2026-11-29, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -506,6 +507,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Bloqueo: Espera las decisiones de Gerson: recortes propuestos por el Escribano en cada episodio (el Ep. 3 tiene fe; los Ep. 1, 2 y 4 la tienen al aplicar los recortes) y las frases que son inferencia nuestra. Después: adaptar narracion_construir.py y storyboard a los guiones v2 y regenerar la voz.
   - Evidencia: [005-la-plata-y-el-mercurio/guion.md](historia/videos/005-la-plata-y-el-mercurio/guion.md) · [002-saqueo-patriota/guion-v2.md](historia/videos/002-saqueo-patriota/guion-v2.md) · [003-la-deuda-defraudada/guion-v2.md](historia/videos/003-la-deuda-defraudada/guion-v2.md) · [004-el-lavado/guion.md](historia/videos/004-el-lavado/guion.md)
+- [x] **Animatic del Ep. 3 (guion v2) con el material de la galería y VectorCraft: voz eleven_v4, pieza Mesa, 7 imágenes de Higgsfield** `e2-animatic-ep3-v2` — ✅ hecho
+  - Entregable: historia/videos/003-la-deuda-defraudada/escenas.json (8 escenas, 182 capas, 66 rótulos) + historia/src/escenas/Mesa + historia/out/ep3-animatic-A1.mp4 (fuera de git) + informe
+  - Depende de: `e2-arco-guiones`
+  - Prevista: — · Real: 2026-11-29
+  - Tiempo: H ¿? · A ¿? · R 645 s en contenedor · tokens ¿?
+  - Evidencia: [003-la-deuda-defraudada/escenas.json](historia/videos/003-la-deuda-defraudada/escenas.json) · [diseno/animatic-ep3-INFORME.md](historia/videos/003-la-deuda-defraudada/diseno/animatic-ep3-INFORME.md) · [003-la-deuda-defraudada/animatic_construir.py](historia/videos/003-la-deuda-defraudada/animatic_construir.py) · [Mesa/Escena.tsx](historia/src/escenas/Mesa/Escena.tsx)
 
 ## Máquinas
 

@@ -1725,6 +1725,34 @@
         "render_s": 510,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "e2-animatic-ep3-v2",
+      "fase": "e2",
+      "titulo": "Animatic del Ep. 3 (guion v2) con el material de la galería y VectorCraft: voz eleven_v4, pieza Mesa, 7 imágenes de Higgsfield",
+      "entregable": "historia/videos/003-la-deuda-defraudada/escenas.json (8 escenas, 182 capas, 66 rótulos) + historia/src/escenas/Mesa + historia/out/ep3-animatic-A1.mp4 (fuera de git) + informe",
+      "estado": "hecho",
+      "depende_de": [
+        "e2-arco-guiones"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-11-29",
+        "fin": "2026-11-29"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/escenas.json",
+        "historia/videos/003-la-deuda-defraudada/diseno/animatic-ep3-INFORME.md",
+        "historia/videos/003-la-deuda-defraudada/animatic_construir.py",
+        "historia/src/escenas/Mesa/Escena.tsx"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 645,
+        "maquina": "contenedor"
+      }
     }
   ]
 }
