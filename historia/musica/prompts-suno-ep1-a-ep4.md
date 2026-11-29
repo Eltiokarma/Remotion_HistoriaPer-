@@ -24,7 +24,7 @@ guion. Es orientativa: el corte final se decide con la voz.
 
 ## 0. Lo que hay que subir
 
-**22 pistas en cinco zips**, uno por episodio y uno para el tema del canal. Cada archivo se nombra
+**24 pistas en seis zips**, uno por episodio y uno para el tema del canal. Cada archivo se nombra
 como su prompt. Si conservas las dos tomas que da Suno, agrega `-a` y `-b` al nombre
 (`ep1-tension-a.wav`, `ep1-tension-b.wav`).
 
@@ -35,6 +35,7 @@ como su prompt. Si conservas las dos tomas que da Suno, agrega `-a` y `-b` al no
 | `ep3-musica.zip` | `ep3-tension.wav` · `ep3-respiro.wav` · `ep3-recorrido.wav` · `ep3-golpe.wav` · `ep3-cierre.wav` |
 | `ep4-musica.zip` | `ep4-tension.wav` · `ep4-respiro.wav` · `ep4-lavado.wav` · `ep4-golpe.wav` · `ep4-cierre.wav` |
 | `tema-canal.zip` | `tema-canal.wav` |
+| `prologo-musica.zip` | `prologo-cuenta.wav` · `prologo-serie.wav` (agregadas el 2026-11-29) |
 
 Cada zip lleva también un `enlaces.txt` con una línea por pista: archivo, enlace de la canción en
 Suno y fecha. Con eso las registro en el `fuentes.md` del episodio (plan, fecha y prompt). Conviene
@@ -133,6 +134,89 @@ mayor (`Dm–C–Bb–A`); la frase de respuesta va al relativo mayor (fa) y vue
 andino más reconocible. El `Dm9` final queda abierto sobre la tarjeta.
 **Dónde va:** al final de cada video. Entra con el negro, de 2 a 4 s antes de la tarjeta, y sigue de
 4 a 6 s después (DIRECCION §2.15). Es la única pista con quena.
+
+---
+
+## 2b. Prólogo · Alfonso W. Quiroz · `prologo-musica.zip`
+
+Gerson los pidió el 2026-11-29. Son las dos únicas pistas nuevas del Prólogo. Las demás escenas siguen con lo que ya suena en el 001 (las pistas sintetizadas y la G), y desde aquí **se reutiliza siempre la biblioteca** (`docs/REGLAS_SUNO.md`, regla 16).
+
+**El color:** el estudio del historiador, entre Lima y Nueva York. Es la familia de la serie, pero en su versión de hoy: piano de cola, cuarteto de cuerdas moderno, frame drum y woodblock (el reloj de medir). Está centrado en re menor, el tono del tema del canal, para que el tema llegue como casa y no como cambio.
+
+### `prologo-cuenta.wav` · 2:20 (ESC 7, «Ni una»; también sirve para la ESC 4, la larga duración)
+
+**STYLE**
+```
+Minimalist modern chamber piece, grand piano repeating a patient low ostinato in D minor, string quartet entering one voice at a time with long sustained notes, cello holding a deep pedal, soft frame drum marking slow pulses like years passing, dry woodblock ticking like a clock that counts; instrumental, close intimate room sound, gentle tape warmth, wide stereo strings; steady 72 BPM, gradual layering decade by decade into a dense unresolved peak, then everything drops to a single held piano chord; no vocals, no singing, no humming, no voice, no choir, no quena, no pan flute, no charango, no synths, no drum kit, no epic trailer drums
+```
+
+**LYRICS**
+```
+[Grand Piano] [Woodblock]
+[Dm] [Dm/C] [Bbmaj7] [A7sus4]
+
+[Grand Piano] [Cello] [Woodblock]
+[Dm] [Dm/C] [Bbmaj7] [A7sus4]
+[Dm] [Dm/C] [Gm9] [A7sus4]
+
+[Grand Piano] [Cello] [Viola] [Frame Drum] [Woodblock]
+[Dm9] [Bbmaj7] [Gm9] [A7b9]
+[Dm9] [Bbmaj7] [Gm9] [A7b9]
+
+[Grand Piano] [Cello] [Viola] [Violin] [Frame Drum] [Woodblock]
+[Bbmaj7] [Gm9] [Em7b5] [A7b9]
+[Bbmaj7] [Gm9] [Em7b5] [A7b9]
+
+[Grand Piano]
+[Dm] [Dm/C] [Bbmaj7] [A7sus4]
+```
+
+**Teoría.**
+- El bajo baja por grados (re, do, si bemol, la), el descenso del lamento. Es la misma idea que la chacona del Ep. 1, pero en el piano de hoy: la cuenta sigue el mismo camino que la historia.
+- Los instrumentos entran de a uno, como las barras que suben década por década. El pico se queda en `A7b9` sin resolver; ahí se corta en seco para el `[SILENCIO 2s]` de «Ninguna de corrupción baja».
+- El cierre deja el piano solo, con el ostinato del comienzo, y sirve para «Intentó limpiarla. Y perdió.».
+
+**Dónde va:**
+- **ESC 7:** del gráfico de niveles al pico. El montaje corta antes del silencio y retoma con el último bloque, solo piano.
+- **ESC 4:** los dos primeros bloques sirven para la larga duración de Braudel.
+
+### `prologo-serie.wav` · 2:25 (ESC 8, la serie; ESC 9, el puente a Huancavelica)
+
+**STYLE**
+```
+Neoclassical journey through centuries, a recurring D minor motif passed from instrument to instrument, baroque harp opening alone, period string quartet joining with light classical phrasing, salon piano taking the motif with romantic rubato, concert harp and soft timpani widening the horizon, frame drum keeping a walking pulse; instrumental, warm hall reverb that grows wider with each era, clear acoustic mix; steady 84 BPM, a map of eras unfolding one after another, then the music thins to harp and a low sustained A for the arrival at a cold mountain mine; no vocals, no singing, no humming, no voice, no choir, no quena, no pan flute, no charango, no synths, no drum kit
+```
+
+**LYRICS**
+```
+[Baroque Harp]
+[Dm] [Gm] [A] [Dm]
+
+[Baroque Harp] [Period String Quartet] [Frame Drum]
+[Dm] [Gm] [C] [F]
+[Bb] [Gm] [A] [Dm]
+
+[Salon Piano] [Period String Quartet] [Frame Drum]
+[Dm9] [Bbmaj7] [Gm9] [A7]
+[F] [C/E] [Dm9] [A7]
+
+[Concert Harp] [Salon Piano] [Period String Quartet] [Timpani] [Frame Drum]
+[Bbmaj7] [F/A] [Gm9] [A7]
+[Dm9] [Bbmaj7] [Gm9] [Asus4]
+
+[Baroque Harp] [Cello]
+[Dm] [Gm] [Asus4] [A]
+```
+
+**Teoría.**
+- Un mismo motivo en re menor pasa por los timbres de cada episodio, en el orden de la serie: el arpa barroca (Ep. 1), el cuarteto clásico (Ep. 2), el piano de salón (Ep. 3) y el arpa de concierto con timbales (Ep. 4). Es un mapa sonoro de los tramos, y el espectador lo vuelve a oír cuando llega cada episodio.
+- La progresión pasa por el relativo mayor (fa) en el centro, que es la serie abierta, y vuelve.
+- Termina en la mayor, la dominante. Queda suspendida, como pide el puente a Huancavelica, y entrega al tema del canal en re menor de la ESC 10, y después al `ep1-tension` en mi frigio cuando empiece el Ep. 1.
+
+**Dónde va:**
+- **ESC 8:** cada bloque, con su tramo en la pizarra.
+- **ESC 9:** el último bloque, arpa y cello en la, bajo «Ahí llega Antonio de Ulloa».
+- El negro de «Y perdió» corta todo, y el tema entra con la tarjeta.
 
 ---
 

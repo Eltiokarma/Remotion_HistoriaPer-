@@ -84,6 +84,8 @@ En la web de Suno cada frase del STYLE aparece como un enlace (`[frase](https://
     - Claude las baja, las anota en `fuentes.md` (plan, fecha, prompt) y las recorta a cada escena con `scripts/montar_musica.py`.
     - Los WAV originales y los stems no van a git (CLAUDE §1.1·5).
 
+16. **Siempre se reutiliza** (Gerson, 2026-11-29). La biblioteca ya generada (`historia/musica/prompts-suno-ep1-a-ep4.md`: el tema del canal, el Prólogo y los episodios 1 a 4) se usa en cualquier video. Un video nuevo se arma con esas pistas, recortadas a sus beats. Se pide una pista nueva a Suno solo cuando ninguna pista de la biblioteca sirve para un estado, y hay que decir por qué.
+
 ## Además, en el canal de historia
 
 - La quena y la pentatónica andina se reservan para el tema del canal, que es gramática de la serie (CLAUDE §1.3).

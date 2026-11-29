@@ -104,7 +104,7 @@ Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de
 - «un informe secreto»: el manuscrito, con su título real abreviado: `«DISCURSO Y REFLEXIONES POLÍTICAS…» · 1749`. Con la cita, la cámara se acerca `solemne` a una sola línea que se escribe a pluma, legible: «Empieza el abuso del Perú desde aquellos que debieran corregirlo». El corrector la subraya en rojo. Quietud de 1,5 s.
 - «Hablaban del virrey»: debajo de la cita, una corona (el rey, lejos, en Madrid) y un sillón con la ficha `VIRREY`, unido por una línea roja a un grupo de siluetas `GRUPOS DE PODER LOCALES`. Es el piso de arriba de la pirámide del botín, que empieza aquí.
 - «un texto fundador»: la cita de Quiroz en una tarjeta, con su página.
-- Sin voz, al cerrar la escena (recorte R2: salió de la voz), en un respiro de montaje de unos 5 s: la entrada del *Diccionario de autoridades* en tipografía de época, completa como la transcribe Quiroz (p. 76, n. 39), como textura; se leen solo dos líneas, de a una: la definición, «mala costumbre, o abuso, introducido contra la ley», y la última, «corruptela de algunos Corregidores», que el corrector subraya. Ficha: `DICCIONARIO DE LA REAL ACADEMIA · 1729`. La palabra queda escrita en la pizarra de tiza. Si el respiro no se corta, sale la entrada y queda solo la palabra en la pizarra.
+- Sin voz, al cerrar la escena (recorte R2: salió de la voz), en un respiro de montaje de unos 7 s: la entrada del *Diccionario de autoridades* en tipografía de época, completa como la transcribe Quiroz (p. 76, n. 39), como textura; se leen solo dos líneas, de a una: la definición, «mala costumbre, o abuso, introducido contra la ley», y la última, «corruptela de algunos Corregidores», que el corrector subraya. Ficha: `DICCIONARIO DE LA REAL ACADEMIA · 1729`. La palabra queda escrita en la pizarra de tiza. Si el respiro no se corta, sale la entrada y queda solo la palabra en la pizarra.
 
 **Sonido:** la pluma en la cita; el agua en los papeles al mar; un tic por cada lugar de la ruta.
 
@@ -564,3 +564,31 @@ Los de la lista de arriba siguen abiertos (retratos y licencias, Guamán Poma f.
 **No doy fe todavía.** Quedan 0 altas y 1 media: la proporción de voz (hallazgo 21), que depende de los recortes y se comprueba con la escaleta (`npm run escaleta -- 005-la-plata-y-el-mercurio`). Doy fe de la verdad del texto de voz tal como queda: cada dato y cada cita tienen su página y su atribución. Con los recortes aprobados y la escaleta sin escenas en rojo, el guion pasa sin otra lectura de verdad; los cambios de Gerson que agreguen datos sí vuelven al Escribano.
 
 **La lección:** el vicio que más se repitió fue el mismo de la estructura v1, ahora en la oración: un verbo («se llevaba», «pagaba», «se cobraron», «sacarlo») o un pronombre («lo», «había dejado», «el gobernador») que dice más que la página. Prueba para la próxima: leer cada verbo de una cifra o de un castigo y preguntar si la página dice ese verbo; leer cada pronombre en voz alta y decir a quién cae.
+
+## Recortes aplicados (29 de noviembre de 2026)
+
+Gerson aprobó los cinco recortes del acta el 29 de noviembre de 2026. Se aplicaron tal como los propone el acta: lo que salió de la voz pasó a la sección **Imagen** de su escena, sin voz y en un respiro de montaje cortado en una pausa de párrafo (con la regla del Escribano para los rótulos sin voz: si el respiro no se corta, el rótulo sale). No se tocó otra frase de la voz.
+
+| # | Escena | Qué salió de la voz | Palabras | Pausas que salen | Adónde fue |
+|---|---|---|---|---|---|
+| R1 | ESC 6 | «Dos historiadores explican el fracaso de Ulloa… para que funcionaran las colonias.» | 32 | 1,9 s | Las dos tarjetas de la pizarra, de a una, en un respiro de unos 7 s al cerrar la escena, después de la quietud de Alasta |
+| R2 | ESC 1 | «Y ya había una palabra para eso: un diccionario de la época definía la corruptela…» | 25 | 1,5 s | La entrada del diccionario en tiza al cerrar la escena, en un respiro de unos 7 s; se leen solo la definición y la línea de los corregidores |
+| R3 | ESC 6 | «Contra el interino de las cuentas… El libro no registra ninguna pena contra él.» | 24 | 1,5 s | Sale también de la imagen de la ESC 6; la silueta de Vega cierra su hilo en la columna `SIN PENA REGISTRADA EN EL LIBRO` de la ESC 8 |
+| R4 | ESC 1 | «Años después, cuando volvían a España… sus papeles secretos.» y el «Aun así» siguiente | 25 | 1,5 s | El barco y los papeles al mar, sin voz, después de la ruta, en un respiro de unos 5,5 s, con dos fichas de a una |
+| R5 | ESC 8 | «La residencia de Amat tuvo ciento veintiuna piezas, y el libro tampoco registra su sentencia.» | 15 | 0,6 s | La pila de legajos y la casilla vacía, sin voz, en un respiro de unos 4,5 s; el rótulo de las demandas entra solo si el respiro llega a 8 s |
+| | | **Total** | **121** | **7,0 s** | |
+
+**Referentes.** Uno solo quedaba suelto: con R4 salía el barco capturado, y el «Aun así» de la oración siguiente ya no tenía contra qué ir. Se quitó el «Aun así»; la oración empieza en «En mil setecientos cuarenta y nueve escribieron…», y su sujeto sigue siendo el de la oración anterior (Ulloa y Juan). Los otros cuatro recortes son oraciones enteras que cierran su párrafo o su escena, y ninguna frase que queda las nombra.
+
+**Las palabras y la duración** (a 3,2 palabras por segundo más las pausas escritas):
+
+| | Palabras de voz | Voz | Pausas y silencio | Total |
+|---|---|---|---|---|
+| Antes de los recortes | 2003 | 10 min 26 s | 126 s | 12 min 32 s |
+| Después de los recortes | 1882 | 9 min 48 s | 119 s | **11 min 47 s** |
+| Con los respiros de montaje del storyboard v2 (unos 86 s, entre ellos los 24 s de los recortes) | 1882 | 9 min 48 s | unos 205 s | **13 min 13 s**, más los 6 s de la tarjeta |
+
+Las cifras de duración del encabezado del guion (12 min 32 s) quedan reemplazadas por esta tabla.
+
+**La media que dejó abierta el Escribano (hallazgo 21, la voz en el 83 % del tiempo).** Los recortes solos no la cierran: sacan voz y sus pausas en la misma proporción, y la voz sigue en el 83 %. La cierran en el papel junto con los respiros de montaje que reparte el `storyboard-v2.md`: con ellos, la voz queda en el 74 % del episodio y ninguna escena pasa del 79 % (CLAUDE §8: máximo 80 %, meta 70 %). Queda por medir con la escaleta (`npm run escaleta -- 005-la-plata-y-el-mercurio`) cuando exista la voz provisional; hasta entonces la media sigue abierta y el Escribano no da fe.
+
