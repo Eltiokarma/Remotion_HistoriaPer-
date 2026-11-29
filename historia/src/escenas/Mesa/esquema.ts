@@ -40,7 +40,9 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     y: z.number().default(540),
     /** Ancho (la imagen conserva su proporción). */
     w: z.number().positive().default(400),
-    /** Alto: solo para caja, barra y siluetas. */
+    /** Imagen con `h`: qué parte se ve al recortarla (object-position, p. ej. «50% 80%»). */
+    encuadre: z.string().default('50% 50%'),
+    /** Alto: caja, barra y siluetas; en una imagen, la recorta a ese alto. */
     h: z.number().positive().optional(),
     rot: z.number().default(0),
     escala: z.number().positive().default(1),
@@ -69,6 +71,8 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     fuente: z.enum(['libro', 'maquina', 'titulo', 'mono', 'caligrafia', 'imprenta', 'imprentaItalica', 'afiche']).default('libro'),
     alinea: z.enum(['izquierda', 'centro', 'derecha']).default('centro'),
     negrita: z.boolean().default(false),
+    /** Texto sobre una ilustración: placa oscura detrás para llegar a 4,5:1 (diseño y animación, «Acceso»). */
+    respaldo: z.boolean().default(false),
     /** El corrector: subraya o tacha en rojo en ese segundo. */
     subraya: z.number().optional(),
     tacha: z.number().optional(),
@@ -91,6 +95,19 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     traba: z.number().optional(),
     /** Siluetas: una fila de figuras iguales, sin cara. */
     fondo: color.optional(),
+    /**
+     * Etiqueta pegada al objeto que nombra (tira de cartón con su cuadrito rojo, sistema de la escena 3 del Ep. 3):
+     * entra con la palabra, se queda mientras el objeto esté y no se va a una esquina del cuadro.
+     */
+    etiqueta: z.object({
+      texto: z.union([z.string(), z.array(z.string()).max(3)]),
+      en: z.number(),
+      hasta: z.number().optional(),
+      lado: z.enum(['abajo', 'arriba', 'izq', 'der']).default('abajo'),
+      size: z.number().default(24),
+      /** Corrimiento extra desde el borde del objeto (px). */
+      margen: z.number().default(14),
+    }).optional(),
     hijos: z.array(esquemaCapa).optional(),
   }),
 );
@@ -103,6 +120,18 @@ export const esquema = z.object({
   camara: z.array(z.object({ en: z.number(), dura: z.number().positive().default(1.5), x: z.number(), y: z.number(), escala: z.number().positive().default(1), peso: peso.default('pesado') })).default([]),
   /** Encuadre inicial. */
   inicio: z.object({ x: z.number().default(960), y: z.number().default(540), escala: z.number().positive().default(1) }).default({ x: 960, y: 540, escala: 1 }),
+  /**
+   * Corrección de color de la escena, igual para todo lo que está en la mesa: las imágenes vienen de fuentes
+   * distintas (galería, Higgsfield, VectorCraft, grabados) y así se ven de un solo mundo. `calidez` es un
+   * baño ocre (0–1) y `negros` levanta o hunde las sombras.
+   */
+  grado: z.object({
+    contraste: z.number().default(1.06),
+    saturacion: z.number().default(0.86),
+    brillo: z.number().default(0.97),
+    calidez: z.number().min(0).max(1).default(0.14),
+    negros: z.number().min(0).max(1).default(0.06),
+  }).default({ contraste: 1.06, saturacion: 0.86, brillo: 0.97, calidez: 0.14, negros: 0.06 }),
   /** Efectos de sonido, cada uno en su segundo. */
   sfx: z.array(z.object({ en: z.number(), nombre: z.string(), volumen: z.number().default(0.5), dura: z.number().optional() })).default([]),
   /** Rótulos comunes (los dibuja VideoLargo encima). */

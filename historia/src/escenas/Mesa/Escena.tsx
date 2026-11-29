@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react';
-import { AbsoluteFill, Img, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Img, staticFile, useCurrentFrame } from 'remotion';
 import type { z } from 'zod';
 import { Pizarra } from '../../components/atmosfera/Pizarra';
 import { Sfx } from '../../components/audio/Sfx';
@@ -51,6 +51,32 @@ const Silueta: React.FC<{ color: string }> = ({ color }) => (
   </svg>
 );
 
+/** Tira de cartón pegada al objeto (como las de la muestra 16, versión E6): cae y se clava, sin deformar el texto. */
+const Etiqueta: React.FC<{ e: C; t: number; pal: Paleta }> = ({ e, t, pal }) => {
+  if (t < e.en) return null;
+  const k = tramo(t, e.en, 0.32, 'tenso');
+  const sale = e.hasta === undefined ? 0 : tramo(t, e.hasta, 0.4, 'natural');
+  if (sale >= 1) return null;
+  const lineas: string[] = Array.isArray(e.texto) ? e.texto : [e.texto];
+  const pos: CSSProperties =
+    e.lado === 'abajo' ? { left: '50%', top: `calc(100% + ${e.margen}px)`, transform: 'translateX(-50%)' }
+    : e.lado === 'arriba' ? { left: '50%', bottom: `calc(100% + ${e.margen}px)`, transform: 'translateX(-50%)' }
+    : e.lado === 'izq' ? { right: `calc(100% + ${e.margen}px)`, top: '50%', transform: 'translateY(-50%)' }
+    : { left: `calc(100% + ${e.margen}px)`, top: '50%', transform: 'translateY(-50%)' };
+  return (
+    <div style={{ position: 'absolute', ...pos, opacity: clamp(k * 3) * (1 - sale) }}>
+      <div style={{ background: '#3b2a20', border: '1px solid rgba(239,230,207,.16)', boxShadow: '1px 2px 2px rgba(0,0,0,.55), 4px 7px 10px rgba(0,0,0,.3)',
+        padding: '8px 16px 9px', display: 'flex', gap: 12, alignItems: 'flex-start',
+        transform: `translateY(${(1 - k) * -26}px) rotate(${-1 + asienta(t, e.en + 0.32, 1.4, 16, 7)}deg)` }}>
+        <span style={{ width: 10, height: 10, marginTop: e.size * 0.42, background: pal.rojo, flex: 'none' }} />
+        <div style={{ fontFamily: fuente.mono, fontSize: e.size, letterSpacing: '0.12em', color: pal.papel, whiteSpace: 'nowrap', lineHeight: 1.3 }}>
+          {lineas.map((l, i) => <div key={i} style={i ? { fontSize: e.size * 0.78, opacity: 0.8 } : undefined}>{l}</div>)}
+        </div>
+      </div>
+    </div>
+  );
+};
+
 /** Una capa con su movimiento; los hijos van dentro y la siguen. */
 const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: number; ruta: string }> = ({ c, t, pal, videoId, fps, ruta }) => {
   const { k, s, visible } = presencia(t, c);
@@ -82,7 +108,9 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
     filter: filtros.length ? filtros.join(' ') : undefined,
   };
   const hijos = (c.hijos ?? []).map((h: C, i: number) => <Capa key={h.id ?? i} c={h} t={t} pal={pal} videoId={videoId} fps={fps} ruta={`${ruta}-${i}`} />);
-  const src = (r: string) => (r.startsWith('compartido/') ? compartido(r.slice('compartido/'.length)) : delVideo(videoId, r));
+  const etiqueta = c.etiqueta ? <Etiqueta e={c.etiqueta} t={t} pal={pal} /> : null;
+  // `compartido/…` es la biblioteca común; `videos/<otro>/…`, el material de otro episodio; lo demás, de este video
+  const src = (r: string) => (r.startsWith('compartido/') ? compartido(r.slice('compartido/'.length)) : r.startsWith('videos/') ? staticFile(r) : delVideo(videoId, r));
 
   if (c.tipo === 'velo' || c.tipo === 'caja') {
     return <div style={{ ...base, ...(c.tipo === 'velo' ? { width: c.w > 1920 ? c.w : 1920 * 1.2, height: 1080 * 1.2 } : { height: c.h ?? 200, borderRadius: 4 }), background: colorDe(c.color, pal) }}>{hijos}</div>;
@@ -93,8 +121,9 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   if (c.tipo === 'imagen') {
     return (
       <div style={base}>
-        <Img src={src(c.src)} style={{ width: c.w, display: 'block' }} />
+        <Img src={src(c.src)} style={{ width: c.w, display: 'block', ...(c.h ? { height: c.h, objectFit: 'cover', objectPosition: c.encuadre } : {}) }} />
         {hijos}
+        {etiqueta}
       </div>
     );
   }
@@ -105,7 +134,8 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
     return (
       <div style={{ ...base, width: c.w, textAlign: c.alinea === 'izquierda' ? 'left' : c.alinea === 'derecha' ? 'right' : 'center',
         fontFamily: fuente[c.fuente as keyof typeof fuente], fontSize: c.size, lineHeight: 1.15, color: colorDe(c.color, pal), fontWeight: c.negrita ? 700 : 400,
-        letterSpacing: c.fuente === 'mono' || c.fuente === 'maquina' ? '0.06em' : undefined }}>
+        letterSpacing: c.fuente === 'mono' || c.fuente === 'maquina' ? '0.06em' : undefined,
+        ...(c.respaldo ? { background: 'rgba(20,16,12,.78)', padding: '10px 18px 12px', boxShadow: '0 6px 18px rgba(0,0,0,.35)' } : {}) }}>
         {lineas.map((l, i) => (
           <div key={i}>
             {sub >= 0 ? <TrazoRojo k={sub} color={pal.rojo} tipo="subrayar" grosor={5} semilla={`${ruta}-s${i}`}>{l}</TrazoRojo>
@@ -229,12 +259,17 @@ export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
   }
   const mundo = [...props.capas.filter((c: C) => !c.fija && c.id === 'fondo'), ...props.capas.filter((c: C) => !c.fija && c.id !== 'fondo')];
   const fijas = props.capas.filter((c: C) => c.fija);
+  const g = props.grado;
   return (
     <AbsoluteFill style={{ backgroundColor: colorDe(props.fondo, pal), overflow: 'hidden' }}>
       <div style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformOrigin: '0 0',
+        filter: `contrast(${g.contraste}) saturate(${g.saturacion}) brightness(${g.brillo})`,
         transform: `translate(960px, 540px) scale(${ce}) translate(${-cx}px, ${-cy}px)` }}>
         {mundo.map((c: C, i: number) => <Capa key={c.id ?? i} c={c} t={t} pal={pal} videoId={video.id} fps={fps} ruta={`m${i}`} />)}
       </div>
+      {/* el baño de color y las sombras levantadas: una sola luz para todas las fuentes */}
+      <AbsoluteFill style={{ background: pal.ocre, mixBlendMode: 'soft-light', opacity: g.calidez, pointerEvents: 'none' }} />
+      <AbsoluteFill style={{ background: '#2a2018', mixBlendMode: 'lighten', opacity: g.negros, pointerEvents: 'none' }} />
       {fijas.map((c: C, i: number) => <Capa key={c.id ?? `f${i}`} c={c} t={t} pal={pal} videoId={video.id} fps={fps} ruta={`f${i}`} />)}
       {props.sfx.map((s, i) => <Sfx key={i} nombre={s.nombre} en={s.en} fps={fps} volumen={s.volumen} dura={s.dura} />)}
     </AbsoluteFill>

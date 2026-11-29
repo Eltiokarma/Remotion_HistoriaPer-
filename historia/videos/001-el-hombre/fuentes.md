@@ -116,3 +116,13 @@ Consultadas el 27/10/2026.
 | *Anuario Colombiano de Historia Social y de la Cultura*, «Índice de autores», p. 299 ([PDF](https://revistas.unal.edu.co/index.php/achsc/article/download/18386/19295/59566), consultado el 31/10/2026) | Heraclio Bonilla, doctorado en Historia Económica por la Universidad de París, 1970 (s05) |
 | José Luis Rénique, «Flores Galindo, Alberto C. (1949–1990)», *Encyclopedia of Latin American History and Culture* ([Encyclopedia.com](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/flores-galindo-alberto-c-1949-1990), consultado el 31/10/2026) | Flores Galindo se formó en la École des Hautes Études en Sciences Sociales de París (s05) |
 | Entrevista de Pedro Escribano a Marcos Cueto, *La República*, [reproducida por el IEP](https://iep.org.pe/noticias/la-corrupcion-ha-impedido-el-desarrollo-del-peru/) (14/05/2013); reseñas en [*Apuntes*](https://revistas.up.edu.pe/index.php/apuntes/article/download/699/710/710) (Universidad del Pacífico) y en el [*Anuario Colombiano de Historia Social y de la Cultura*](http://www.scielo.org.co/pdf/achsc/v41n2/v41n2a14.pdf) 41.2 (2014) | Revisadas para C29: llaman póstumo al libro, pero ninguna dice que lo fuera por decisión suya ni menciona amenazas |
+
+## Animatic P3: ilustraciones de Higgsfield (29 de noviembre de 2026)
+
+Pedido de Gerson: el Prólogo en el mismo mundo ilustrado del Ep. 3. 22 imágenes generadas con Higgsfield (`gpt_image_2_6`, calidad alta, 2 créditos cada una, 44 en total), con imágenes de la galería del Ep. 3 como referencia de estilo. Están en `public/videos/001-el-hombre/imagenes/higgsfield/` y en R2. Son ilustración genérica: ningún retrato de una persona real; las personas van en silueta sin cara. Se descartó la del nadador por pedido de Gerson.
+
+- Fondos: estudio en Nueva York (2012), calle de Lima (años cincuenta), piscina de competencia, patio universitario (1974, carteles en blanco), paisaje andino, biblioteca de una casa limeña, París (1980), Manhattan (1980), mina de mercurio de Huancavelica (siglo XVIII).
+- Objetos: pruebas de imprenta, libro moderno sin texto, escarpines de bebé, volantes mimeografiados, objetos de lujo de 1850, casetes VHS, riel de ferrocarril, barras de plata, frasco de mercurio, periódicos viejos.
+- Siluetas: historiador moderno (Quiroz, sin cara) y marino del siglo XVIII (Ulloa).
+
+Del Ep. 3 se reutilizan la galería (mar, islas, barco, mesa, archivo, vales, Estado, monedas, bono, saco de guano, folio) y sus siluetas (`videos/003-la-deuda-defraudada/fuentes.md`). Los títulos, fechas y nombres sobre los objetos los escribe Remotion.

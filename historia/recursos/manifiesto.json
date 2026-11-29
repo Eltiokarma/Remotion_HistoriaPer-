@@ -1,6 +1,111 @@
 {
   "bucket": "historia-recursos",
   "archivos": {
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-andes.png": {
+      "sha256": "f8390b06d7591805b79ecd2c33404997d635a48e340e514775c3a38d081f186d",
+      "bytes": 4551210,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-biblioteca-lima.png": {
+      "sha256": "b304e9433db7383157410e088abd850d7d101b3e01b8e766296b1dfcff7fc4b4",
+      "bytes": 4475828,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-huancavelica.png": {
+      "sha256": "ee0d8293a197bad3e3823f64e028cc242458d40382c3f7c1a8ac0c8e30ed5218",
+      "bytes": 4274793,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-lima-1950.png": {
+      "sha256": "f21a88331b62397c707c73b31c2c4be07ecd5aab23ce95afedc8e70cb8edebb0",
+      "bytes": 4236611,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-nueva-york-1980.png": {
+      "sha256": "67cc5d4d3e7019d706943feae733a0fe1c2e6618dfac390094ce7b08eae5cae5",
+      "bytes": 3672754,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-nueva-york-estudio.png": {
+      "sha256": "9e41a77328a962e5d011b33eb323bcc565294af0a4e0d79bf71f278534892f38",
+      "bytes": 3989569,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-paris.png": {
+      "sha256": "23bec16b12529e2cb8eaaad0252af2bab401e4db61008bc159321b20fd1044bd",
+      "bytes": 3997930,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-patio-1974.png": {
+      "sha256": "2d3b9f319cf001243a495233741ff97826e6aeb19c1f68e4d135e57476634916",
+      "bytes": 4320691,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-piscina-lima.png": {
+      "sha256": "10dde89e4cc60f3956eb634f8e0a382b96f7a405481cdf46e8d70be0c609bf8a",
+      "bytes": 3802467,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/medallon-silueta-historiador.png": {
+      "sha256": "fb7fb0698ae1e5a44ad90a6242da6bb13163316279fb1ab39299018e7318b65e",
+      "bytes": 1056546,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/medallon-silueta-marino.png": {
+      "sha256": "994f08a5bd05ee3576e7887fef622c388112b3f07c44b95737f6fd4a48b8cc89",
+      "bytes": 1100079,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-barras-plata.png": {
+      "sha256": "833e01724f299d51aae1075d34990058e29f66ef6e2aa8f4e026abf8b32a6181",
+      "bytes": 1318750,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-libro-moderno.png": {
+      "sha256": "6ea2efdedab0132e02d48aaff69c95fb6b1985126deafe39d7a56df3634fdae9",
+      "bytes": 1725017,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-lujos.png": {
+      "sha256": "410fe42a9177ea2712178eda19f171f21f819330876511195ee0188f7eb70c5c",
+      "bytes": 1763271,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png": {
+      "sha256": "dd86be7da4321bcef5c2ae2ccd278c01257fefa1e36faf2730f73b37e9bab8e5",
+      "bytes": 1399879,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-periodicos.png": {
+      "sha256": "8c4dfb23ee5398898d8b48f798fa6bafbc92fd48c3e5739c7f8db144139b3228",
+      "bytes": 1976148,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-pruebas-imprenta.png": {
+      "sha256": "0021dcce553f1a5475bb38c684838235b61319aec526fc6dcd5448f106afbd2d",
+      "bytes": 1233419,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-riel.png": {
+      "sha256": "752debe91e49b9c7546e0c25259992c07b17e3a72ff1b145a6351bd92588a117",
+      "bytes": 966095,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-vhs.png": {
+      "sha256": "323c09109fe53fb6bd2929c7dd1fb892e134b0f69ab6848e72aa4b52ede5a0f6",
+      "bytes": 1552476,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-volantes.png": {
+      "sha256": "f353da6ee1ab34e73065f0b6bb764765062c2979922ab346c145461cee218920",
+      "bytes": 1579402,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-zapatitos.png": {
+      "sha256": "e0e4669e989dfffd4cfd698d4406823d50b4361d81d35e9ad4ded7582eebfc5d",
+      "bytes": 1649608,
+      "subido": "2026-11-29"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/comprador-a-toma-folio.png": {
       "sha256": "6d6e866b2274994be1768c8114191fd551188c5a3144aa7145025830cfb8e83a",
       "bytes": 2020504,
