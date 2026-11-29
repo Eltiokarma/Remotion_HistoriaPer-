@@ -120,6 +120,16 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     ondula: z.object({ amp: z.number().default(4), bandas: z.number().int().default(12), vel: z.number().default(0.25), fase: z.number().default(0.9) }).optional(),
     /** Plano en 3D, como en Photoshop: la capa se inclina en perspectiva (grados). */
     plano: z.object({ rx: z.number().default(0), ry: z.number().default(0), persp: z.number().default(1400) }).optional(),
+    /**
+     * Profundidad (Gerson: «que se vea que estás entrando al mundo»). 0 es el plano de la mesa; negativo, más lejos
+     * (el cielo, el fondo); positivo, más cerca de la cámara (un recorte de escenografía en primer plano). Al acercarse
+     * o al panear, lo cercano crece y se corre más que lo lejano: paralaje. A escala 1 todo se ve como se compuso.
+     */
+    z: z.number().min(-4).max(0.6).default(0),
+    /** Corrección de color de la capa, para que un recorte de otra fuente no se vea mal pegado. */
+    ajuste: z.object({ brillo: z.number().default(1), contraste: z.number().default(1), saturacion: z.number().default(1), tono: z.number().default(0), sepia: z.number().default(0) }).optional(),
+    /** Sombra de contacto debajo del objeto (lo que se apoya en el suelo, el agua o la mesa no flota). */
+    piso: z.boolean().default(false),
     /** Aves: velocidad media (px/s, negativa vuela a la izquierda), tamaño y semilla; el área es x, y, w, h. */
     vel: z.number().default(40),
     semilla: z.number().default(7),

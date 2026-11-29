@@ -1,4 +1,4 @@
-import type { CSSProperties } from 'react';
+import { Fragment, type CSSProperties } from 'react';
 import { AbsoluteFill, Img, staticFile, useCurrentFrame } from 'remotion';
 import type { z } from 'zod';
 import { Pizarra } from '../../components/atmosfera/Pizarra';
@@ -143,6 +143,7 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   if (c.sombra && (c.tipo === 'imagen' || c.tipo === 'pila' || c.tipo === 'caja')) filtros.push('drop-shadow(4px 10px 9px rgba(0,0,0,.5))');
   if (fo > 0) filtros.push(`drop-shadow(0 0 ${14 * fo}px ${pal.ocre})`);
   if (nivel < 1) filtros.push(`grayscale(${(1 - nivel) * 0.8}) brightness(${mix(0.45, 1, nivel)})`);
+  if (c.ajuste) filtros.push(`brightness(${c.ajuste.brillo}) contrast(${c.ajuste.contraste}) saturate(${c.ajuste.saturacion}) hue-rotate(${c.ajuste.tono}deg) sepia(${c.ajuste.sepia})`);
   const base: CSSProperties = {
     position: 'absolute', left: x + dx, top: y + dy, width: c.w, height: c.h,
     transform: `translate(-50%, -50%)${c.plano ? ` perspective(${c.plano.persp}px) rotateX(${c.plano.rx}deg) rotateY(${c.plano.ry}deg)` : ''} rotate(${rot}deg) scale(${esc * kEsc})`, opacity: opac,
@@ -162,6 +163,8 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   if (c.tipo === 'imagen') {
     return (
       <div style={base}>
+        {c.piso ? <div style={{ position: 'absolute', left: '8%', width: '84%', bottom: -c.w * 0.025, height: c.w * 0.07, borderRadius: '50%',
+          background: 'radial-gradient(ellipse at center, rgba(0,0,0,.55) 0%, rgba(0,0,0,.25) 45%, transparent 72%)', filter: 'blur(4px)' }} /> : null}
         {(() => {
           const corrido = c.deriva ? t * c.deriva.vx : 0;
           const tes = <Teselas src={src(c.src)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} />;
@@ -312,6 +315,22 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   return null;
 };
 
+/**
+ * La cámara para una capa según su profundidad z (modelo de cámara estenopeica con la mesa en z = 0). La escala de la
+ * cámara es un acercamiento (dolly): una capa crece (1 − z) / (1/ce − z), así que a ce = 1 todo se ve como se compuso y
+ * al entrar lo cercano crece más que lo lejano. En un paneo, una capa se corre 1/(1 − z) veces lo que se corre la mesa,
+ * medido desde el centro de su lugar (cada lugar está a 2000 px): al llegar a un lugar, todo queda alineado.
+ */
+const camaraDe = (c: C, cx: number, cy: number, ce: number): string => {
+  const z = Math.min(c.z ?? 0, 1 / ce - 0.08);
+  const sc = (1 - z) / (1 / ce - z);
+  const pf = 1 / (1 - z);
+  const lx = 960 + 2000 * Math.round(((c.x ?? 960) - 960) / 2000), ly = 540;
+  const ax = 960 - lx * sc + (lx - cx) * sc * pf;
+  const ay = 540 - ly * sc + (ly - cy) * sc * pf;
+  return `translate(${ax}px, ${ay}px) scale(${sc})`;
+};
+
 /** La mesa de capas (ver esquema.ts). */
 export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
   const fps = video.fps;
@@ -327,11 +346,20 @@ export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
   const g = props.grado;
   return (
     <AbsoluteFill style={{ backgroundColor: colorDe(props.fondo, pal), overflow: 'hidden' }}>
-      <div style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformOrigin: '0 0',
-        filter: `contrast(${g.contraste}) saturate(${g.saturacion}) brightness(${g.brillo})`,
-        transform: `translate(960px, 540px) scale(${ce}) translate(${-cx}px, ${-cy}px)` }}>
-        {mundo.map((c: C, i: number) => <Capa key={c.id ?? i} c={c} t={t} pal={pal} videoId={video.id} fps={fps} ruta={`m${i}`} />)}
-      </div>
+      <AbsoluteFill style={{ filter: `contrast(${g.contraste}) saturate(${g.saturacion}) brightness(${g.brillo})` }}>
+        {mundo.map((c: C, i: number) => {
+          const capa = (
+            <div style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformOrigin: '0 0', transform: camaraDe(c, cx, cy, ce) }}>
+              <Capa c={c} t={t} pal={pal} videoId={video.id} fps={fps} ruta={`m${i}`} />
+            </div>
+          );
+          if (!c.z) return <Fragment key={c.id ?? i}>{capa}</Fragment>;
+          // una capa con profundidad se recorta a los bordes de su lugar: en el paneo, lo lejano no asoma en el lugar vecino
+          const lx = 960 + 2000 * Math.round(((c.x ?? 960) - 960) / 2000);
+          const x0 = 960 + (lx - 1000 - cx) * ce, x1 = x0 + 2000 * ce;
+          return <AbsoluteFill key={c.id ?? i} style={{ clipPath: `inset(0 ${Math.max(0, 1920 - x1)}px 0 ${Math.max(0, x0)}px)` }}>{capa}</AbsoluteFill>;
+        })}
+      </AbsoluteFill>
       {/* el baño de color y las sombras levantadas: una sola luz para todas las fuentes */}
       <AbsoluteFill style={{ background: pal.ocre, mixBlendMode: 'soft-light', opacity: g.calidez, pointerEvents: 'none' }} />
       <AbsoluteFill style={{ background: '#2a2018', mixBlendMode: 'lighten', opacity: g.negros, pointerEvents: 'none' }} />

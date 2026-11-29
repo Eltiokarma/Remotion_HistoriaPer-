@@ -101,7 +101,7 @@ def rot(en, forma, texto, x, y, hasta=None, **kw):
     return r
 
 
-def vivo(src, cielo=None, mar=None, aves=None, luces=(), nivel=0.78, en=0, **kw):
+def vivo(src, cielo=None, mar=None, aves=None, luces=(), primer=(), nivel=0.78, en=0, z=-0.5, ajuste=None, **kw):
     """Un fondo vivo (collage animado): la ilustración quieta y, encima, copias recortadas con máscara que se mueven.
 
     cielo = (y0, y1, vx): franja del cielo, en % del alto, que deriva a vx px/s (las nubes).
@@ -110,18 +110,34 @@ def vivo(src, cielo=None, mar=None, aves=None, luces=(), nivel=0.78, en=0, **kw)
     luces = [(x, y, diámetro, color)]: luces que respiran (ventanas, lámparas).
     Todo va con id «fondo» (debajo de lo que se nombra) y con el mismo apagado que la base.
     """
-    base = fondo(src, en=en, nivel=nivel, **kw)
+    # cada plano lleva su profundidad: el cielo lejos, el lugar a media distancia, los recortes cerca (paralaje al entrar)
+    base = fondo(src, en=en, nivel=nivel, z=z, **kw)
+    if ajuste:
+        base["ajuste"] = ajuste
     out = [base]
     ap = base["apaga"]
     if cielo:
         y0, y1, vx = cielo
-        out.append(dict(base, mascara={"y0": y0, "y1": y1, "suave": 8}, deriva={"vx": vx}, apaga=ap))
+        out.append(dict(base, mascara={"y0": y0, "y1": y1, "suave": 8}, deriva={"vx": vx}, apaga=ap, z=z - 0.6))
     if mar:
         y0, y1, amp = mar
-        out.append(dict(base, mascara={"y0": y0, "y1": y1, "suave": 4}, ondula={"amp": amp, "bandas": 14, "vel": 0.22, "fase": 0.8}, apaga=ap))
+        out.append(dict(base, mascara={"y0": y0, "y1": y1, "suave": 4}, ondula={"amp": amp, "bandas": 14, "vel": 0.22, "fase": 0.8}, apaga=ap, z=z + 0.15))
     if aves:
         n, y, alto, vel, size = aves
-        out.append({"tipo": "aves", "id": "fondo", "x": 960, "y": y, "w": 1920, "h": alto, "n": n, "vel": vel, "size": size, "en": en, "entra": "corte", "semilla": int(y + n)})
+        out.append({"tipo": "aves", "id": "fondo", "x": 960, "y": y, "w": 1920, "h": alto, "n": n, "vel": vel, "size": size, "en": en, "entra": "corte",
+                    "semilla": int(y + n), "z": z - 0.3})
     for (x, y, d, color) in luces:
-        out.append({"tipo": "luz", "id": "fondo", "x": x, "y": y, "w": d, "color": color, "en": en, "entra": "corte", "opacidad": 0.55})
+        out.append({"tipo": "luz", "id": "fondo", "x": x, "y": y, "w": d, "color": color, "en": en, "entra": "corte", "opacidad": 0.55, "z": z})
+    # recortes de la escenografía en primer plano (x0, x1, y0, y1 en %): crecen más rápido que el fondo al entrar
+    for (x0, x1, y0, y1) in primer:
+        out.append(dict(base, mascara={"x0": x0, "x1": x1, "y0": y0, "y1": y1, "suave": 1.5}, apaga=ap, z=0.18, sombra=False))
     return out
+
+
+def ajustar_fuentes(capas, prefijo, ajuste):
+    """Corrección de color por fuente: las imágenes de otra galería se llevan al tono de esta (no se ven mal pegadas)."""
+    for c in capas:
+        if str(c.get("src", "")).startswith(prefijo) and "ajuste" not in c:
+            c["ajuste"] = ajuste
+        ajustar_fuentes(c.get("hijos", []), prefijo, ajuste)
+    return capas

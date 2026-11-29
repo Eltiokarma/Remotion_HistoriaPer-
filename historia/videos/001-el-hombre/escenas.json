@@ -130,7 +130,14 @@
         "nivel": 0.55,
         "dura": 0.01
        }
-      ]
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "barra",
@@ -185,7 +192,14 @@
         "dura": 0.6
        }
       ],
-      "sale": 17.3
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "caja",
@@ -215,7 +229,14 @@
         "dura": 0.6
        }
       ],
-      "sale": 17.3
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "caja",
@@ -245,7 +266,14 @@
         "dura": 0.6
        }
       ],
-      "sale": 17.3
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "caja",
@@ -275,7 +303,14 @@
         "dura": 0.6
        }
       ],
-      "sale": 17.3
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "caja",
@@ -305,7 +340,14 @@
         "dura": 0.6
        }
       ],
-      "sale": 17.3
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -323,7 +365,14 @@
         "dura": 0.6
        }
       ],
-      "sale": 17.3
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -341,7 +390,14 @@
         "dura": 0.6
        }
       ],
-      "sale": 17.3
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -359,7 +415,14 @@
         "dura": 0.6
        }
       ],
-      "sale": 17.3
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -377,7 +440,14 @@
         "dura": 0.6
        }
       ],
-      "sale": 17.3
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -395,7 +465,14 @@
         "dura": 0.6
        }
       ],
-      "sale": 17.3
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "texto",
@@ -445,6 +522,13 @@
        "size": 24,
        "margen": 14,
        "hasta": 21.2
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
       }
      },
      {
@@ -505,7 +589,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/medallon-quiroz-b.png",
+      "src": "imagenes/higgsfield/medallon-quiroz-a.png",
       "x": 760,
       "y": 520,
       "w": 420,
@@ -663,7 +747,8 @@
         "nivel": 0.55,
         "dura": 4.0
        }
-      ]
+      ],
+      "z": -0.5
      },
      {
       "tipo": "luz",
@@ -674,7 +759,8 @@
       "color": "#ffe3a0",
       "en": 0,
       "entra": "corte",
-      "opacidad": 0.55
+      "opacidad": 0.55,
+      "z": -0.5
      },
      {
       "tipo": "luz",
@@ -685,7 +771,8 @@
       "color": "#ffd27a",
       "en": 0,
       "entra": "corte",
-      "opacidad": 0.55
+      "opacidad": 0.55,
+      "z": -0.5
      },
      {
       "tipo": "luz",
@@ -696,7 +783,8 @@
       "color": "#ffd27a",
       "en": 0,
       "entra": "corte",
-      "opacidad": 0.55
+      "opacidad": 0.55,
+      "z": -0.5
      },
      {
       "tipo": "luz",
@@ -707,7 +795,8 @@
       "color": "#ffd27a",
       "en": 0,
       "entra": "corte",
-      "opacidad": 0.55
+      "opacidad": 0.55,
+      "z": -0.5
      },
      {
       "tipo": "imagen",
@@ -845,11 +934,11 @@
     ],
     "camara": [
      {
-      "en": 3.3400000000000003,
-      "dura": 6.0,
+      "en": 0.2,
+      "dura": 9.0,
       "x": 900,
       "y": 600,
-      "escala": 1.08,
+      "escala": 1.14,
       "peso": "solemne"
      },
      {
@@ -967,6 +1056,7 @@
         "dura": 0.01
        }
       ],
+      "z": -0.5,
       "dura": 0.8
      },
      {
@@ -986,6 +1076,7 @@
         "dura": 0.01
        }
       ],
+      "z": -1.1,
       "dura": 0.8,
       "mascara": {
        "y0": 0,
@@ -1008,11 +1099,39 @@
       "size": 12,
       "en": 0,
       "entra": "corte",
-      "semilla": 155
+      "semilla": 155,
+      "z": -0.8
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/medallon-quiroz-b.png",
+      "src": "imagenes/higgsfield/bg-lima-1950.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "aparece",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "z": 0.18,
+      "dura": 0.8,
+      "mascara": {
+       "x0": 0,
+       "x1": 27,
+       "y0": 0,
+       "y1": 100,
+       "suave": 1.5
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-quiroz-a.png",
       "x": 960,
       "y": 470,
       "w": 420,
@@ -1057,7 +1176,8 @@
         "nivel": 0.78,
         "dura": 0.01
        }
-      ]
+      ],
+      "z": -0.5
      },
      {
       "tipo": "imagen",
@@ -1076,6 +1196,7 @@
         "dura": 0.01
        }
       ],
+      "z": -1.1,
       "mascara": {
        "y0": 0,
        "y1": 30,
@@ -1102,6 +1223,7 @@
         "dura": 0.01
        }
       ],
+      "z": -0.35,
       "mascara": {
        "y0": 52,
        "y1": 100,
@@ -1126,7 +1248,34 @@
       "size": 11,
       "en": 0,
       "entra": "corte",
-      "semilla": 123
+      "semilla": 123,
+      "z": -0.8
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-piscina-lima.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "z": 0.18,
+      "mascara": {
+       "x0": 0,
+       "x1": 100,
+       "y0": 84,
+       "y1": 100,
+       "suave": 1.5
+      }
      },
      {
       "tipo": "texto",
@@ -1159,7 +1308,14 @@
         "nivel": 0.5,
         "dura": 0.01
        }
-      ]
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -1221,12 +1377,28 @@
     ],
     "camara": [
      {
+      "en": 0.3,
+      "dura": 6.51,
+      "x": 900,
+      "y": 560,
+      "escala": 1.18,
+      "peso": "solemne"
+     },
+     {
       "en": 6.56,
       "dura": 1.2,
       "x": 2960,
       "y": 540,
       "escala": 1,
       "peso": "pesado"
+     },
+     {
+      "en": 7.96,
+      "dura": 4.5,
+      "x": 3000,
+      "y": 600,
+      "escala": 1.15,
+      "peso": "solemne"
      },
      {
       "en": 11.94,
@@ -1335,7 +1507,8 @@
         "nivel": 0.78,
         "dura": 0.01
        }
-      ]
+      ],
+      "z": -0.5
      },
      {
       "tipo": "imagen",
@@ -1354,6 +1527,7 @@
         "dura": 0.01
        }
       ],
+      "z": -1.1,
       "mascara": {
        "y0": 0,
        "y1": 18,
@@ -1375,7 +1549,34 @@
       "size": 10,
       "en": 0,
       "entra": "corte",
-      "semilla": 94
+      "semilla": 94,
+      "z": -0.8
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-patio-1974.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "z": 0.18,
+      "mascara": {
+       "x0": 0,
+       "x1": 22,
+       "y0": 0,
+       "y1": 100,
+       "suave": 1.5
+      }
      },
      {
       "tipo": "caja",
@@ -1505,10 +1706,10 @@
     "camara": [
      {
       "en": 0.3,
-      "dura": 9.0,
-      "x": 1000,
-      "y": 540,
-      "escala": 1.06,
+      "dura": 14.0,
+      "x": 1040,
+      "y": 560,
+      "escala": 1.16,
       "peso": "solemne"
      }
     ],
@@ -1702,6 +1903,13 @@
       },
       "deriva": {
        "vx": 30
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
       }
      },
      {
@@ -2086,7 +2294,32 @@
         "nivel": 0.78,
         "dura": 0.01
        }
-      ]
+      ],
+      "z": -0.5
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1520,
+      "y": 470,
+      "w": 300,
+      "color": "#ffe8b0",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.55,
+      "z": -0.5
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 930,
+      "y": 420,
+      "w": 220,
+      "color": "#ffd98a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.55,
+      "z": -0.5
      },
      {
       "tipo": "imagen",
@@ -2105,36 +2338,40 @@
         "dura": 0.01
        }
       ],
+      "z": 0.18,
       "mascara": {
-       "y0": 8,
-       "y1": 60,
-       "suave": 8
-      },
-      "deriva": {
-       "vx": 0
+       "x0": 0,
+       "x1": 18,
+       "y0": 0,
+       "y1": 100,
+       "suave": 1.5
       }
      },
      {
-      "tipo": "luz",
-      "id": "fondo",
-      "x": 1520,
-      "y": 470,
-      "w": 300,
-      "color": "#ffe8b0",
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-biblioteca-lima.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
       "en": 0,
-      "entra": "corte",
-      "opacidad": 0.55
-     },
-     {
-      "tipo": "luz",
       "id": "fondo",
-      "x": 930,
-      "y": 420,
-      "w": 220,
-      "color": "#ffd98a",
-      "en": 0,
+      "sombra": false,
       "entra": "corte",
-      "opacidad": 0.55
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "z": 0.18,
+      "mascara": {
+       "x0": 30,
+       "x1": 75,
+       "y0": 78,
+       "y1": 100,
+       "suave": 1.5
+      }
      },
      {
       "tipo": "imagen",
@@ -2185,32 +2422,14 @@
         "nivel": 0.78,
         "dura": 0.01
        }
-      ]
-     },
-     {
-      "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-mar.png",
-      "x": 2960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.78,
-        "dura": 0.01
-       }
       ],
-      "mascara": {
-       "y0": 0,
-       "y1": 52,
-       "suave": 8
-      },
-      "deriva": {
-       "vx": 9
+      "z": -0.7,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
       }
      },
      {
@@ -2230,6 +2449,41 @@
         "dura": 0.01
        }
       ],
+      "z": -1.2999999999999998,
+      "mascara": {
+       "y0": 0,
+       "y1": 52,
+       "suave": 8
+      },
+      "deriva": {
+       "vx": 9
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-mar.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.5499999999999999,
       "mascara": {
        "y0": 54,
        "y1": 100,
@@ -2240,6 +2494,13 @@
        "bandas": 14,
        "vel": 0.22,
        "fase": 0.8
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
       }
      },
      {
@@ -2254,7 +2515,8 @@
       "size": 13,
       "en": 0,
       "entra": "corte",
-      "semilla": 237
+      "semilla": 237,
+      "z": -1.0
      },
      {
       "tipo": "imagen",
@@ -2268,6 +2530,7 @@
        "amp": 1,
        "vel": 0.1
       },
+      "z": -0.25,
       "etiqueta": {
        "texto": [
         "GUANO",
@@ -2277,6 +2540,13 @@
        "lado": "arriba",
        "size": 24,
        "margen": -200
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
       }
      },
      {
@@ -2291,6 +2561,8 @@
        "vel": 0.22,
        "giro": 0.6
       },
+      "z": 0.12,
+      "piso": true,
       "etiqueta": {
        "texto": "ABONO PARA EUROPA",
        "en": 15.66,
@@ -2305,7 +2577,14 @@
         "x": 2520,
         "peso": "natural"
        }
-      ]
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -2323,7 +2602,14 @@
         "nivel": 0.55,
         "dura": 0.01
        }
-      ]
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -2374,6 +2660,13 @@
        "size": 24,
        "margen": 14,
        "hasta": 35.5
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
       }
      },
      {
@@ -2391,7 +2684,14 @@
         "n": 16,
         "dura": 2.0
        }
-      ]
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -2453,17 +2753,40 @@
         "color": "tinta",
         "fuente": "libro"
        }
-      ]
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      }
     ],
     "camara": [
+     {
+      "en": 0.3,
+      "dura": 9.0,
+      "x": 1100,
+      "y": 520,
+      "escala": 1.16,
+      "peso": "solemne"
+     },
      {
       "en": 12.1,
       "dura": 1.4,
       "x": 2960,
       "y": 540,
-      "escala": 1,
+      "escala": 1.0,
       "peso": "pesado"
+     },
+     {
+      "en": 13.6,
+      "dura": 7.0,
+      "x": 3000,
+      "y": 560,
+      "escala": 1.2,
+      "peso": "solemne"
      },
      {
       "en": 21.5,
@@ -2593,7 +2916,8 @@
         "nivel": 0.78,
         "dura": 0.01
        }
-      ]
+      ],
+      "z": -0.5
      },
      {
       "tipo": "imagen",
@@ -2612,6 +2936,7 @@
         "dura": 0.01
        }
       ],
+      "z": -1.1,
       "mascara": {
        "y0": 0,
        "y1": 40,
@@ -2633,7 +2958,8 @@
       "size": 11,
       "en": 0,
       "entra": "corte",
-      "semilla": 176
+      "semilla": 176,
+      "z": -0.8
      },
      {
       "tipo": "luz",
@@ -2644,7 +2970,8 @@
       "color": "#ffcf7a",
       "en": 0,
       "entra": "corte",
-      "opacidad": 0.55
+      "opacidad": 0.55,
+      "z": -0.5
      },
      {
       "tipo": "luz",
@@ -2655,7 +2982,8 @@
       "color": "#ffcf7a",
       "en": 0,
       "entra": "corte",
-      "opacidad": 0.55
+      "opacidad": 0.55,
+      "z": -0.5
      },
      {
       "tipo": "luz",
@@ -2666,7 +2994,34 @@
       "color": "#ffcf7a",
       "en": 0,
       "entra": "corte",
-      "opacidad": 0.55
+      "opacidad": 0.55,
+      "z": -0.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-paris.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "z": 0.18,
+      "mascara": {
+       "x0": 0,
+       "x1": 100,
+       "y0": 72,
+       "y1": 100,
+       "suave": 1.5
+      }
      },
      {
       "tipo": "texto",
@@ -2699,7 +3054,8 @@
         "nivel": 0.78,
         "dura": 0.01
        }
-      ]
+      ],
+      "z": -0.5
      },
      {
       "tipo": "imagen",
@@ -2718,6 +3074,7 @@
         "dura": 0.01
        }
       ],
+      "z": -1.1,
       "mascara": {
        "y0": 0,
        "y1": 30,
@@ -2744,6 +3101,7 @@
         "dura": 0.01
        }
       ],
+      "z": -0.35,
       "mascara": {
        "y0": 66,
        "y1": 100,
@@ -2768,7 +3126,8 @@
       "size": 11,
       "en": 0,
       "entra": "corte",
-      "semilla": 144
+      "semilla": 144,
+      "z": -0.8
      },
      {
       "tipo": "imagen",
@@ -2815,12 +3174,28 @@
     ],
     "camara": [
      {
+      "en": 0.3,
+      "dura": 9.0,
+      "x": 1000,
+      "y": 500,
+      "escala": 1.14,
+      "peso": "solemne"
+     },
+     {
       "en": 10.8,
       "dura": 2.0,
       "x": 2960,
       "y": 540,
       "escala": 1,
       "peso": "pesado"
+     },
+     {
+      "en": 12.9,
+      "dura": 8.0,
+      "x": 2960,
+      "y": 560,
+      "escala": 1.12,
+      "peso": "solemne"
      }
     ],
     "rotulos": [
@@ -2970,7 +3345,14 @@
           "nivel": 0.55,
           "dura": 0.01
          }
-        ]
+        ],
+        "ajuste": {
+         "brillo": 1.0,
+         "contraste": 0.97,
+         "saturacion": 0.86,
+         "tono": -4,
+         "sepia": 0.14
+        }
        },
        {
         "tipo": "imagen",
@@ -3152,7 +3534,14 @@
         "nivel": 0.55,
         "dura": 0.01
        }
-      ]
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -3262,7 +3651,8 @@
           "nivel": 0.7,
           "dura": 0.01
          }
-        ]
+        ],
+        "z": -0.5
        },
        {
         "tipo": "luz",
@@ -3273,7 +3663,34 @@
         "color": "#ffd98a",
         "en": 0,
         "entra": "corte",
-        "opacidad": 0.55
+        "opacidad": 0.55,
+        "z": -0.5
+       },
+       {
+        "tipo": "imagen",
+        "src": "imagenes/higgsfield/bg-biblioteca-lima.png",
+        "x": 960,
+        "y": 540,
+        "w": 2040,
+        "en": 0,
+        "id": "fondo",
+        "sombra": false,
+        "entra": "corte",
+        "apaga": [
+         {
+          "en": 0,
+          "nivel": 0.7,
+          "dura": 0.01
+         }
+        ],
+        "z": 0.18,
+        "mascara": {
+         "x0": 0,
+         "x1": 18,
+         "y0": 0,
+         "y1": 100,
+         "suave": 1.5
+        }
        },
        {
         "tipo": "imagen",
@@ -3664,7 +4081,14 @@
         "nivel": 0.55,
         "dura": 0.01
        }
-      ]
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "texto",
@@ -3769,6 +4193,13 @@
        "lado": "abajo",
        "size": 19,
        "margen": 14
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
       }
      },
      {
@@ -3802,6 +4233,13 @@
        "lado": "abajo",
        "size": 19,
        "margen": 14
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
       }
      },
      {
@@ -3920,7 +4358,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/medallon-quiroz-b.png",
+      "src": "imagenes/higgsfield/medallon-quiroz-a.png",
       "x": 960,
       "y": 380,
       "w": 170,
@@ -4263,7 +4701,8 @@
         "nivel": 0.55,
         "dura": 1.0
        }
-      ]
+      ],
+      "z": -0.5
      },
      {
       "tipo": "imagen",
@@ -4287,6 +4726,7 @@
         "dura": 1.0
        }
       ],
+      "z": -1.1,
       "mascara": {
        "y0": 0,
        "y1": 28,
@@ -4308,7 +4748,39 @@
       "size": 22,
       "en": 0,
       "entra": "corte",
-      "semilla": 162
+      "semilla": 162,
+      "z": -0.8
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-huancavelica.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.85,
+        "dura": 0.01
+       },
+       {
+        "en": 18.71,
+        "nivel": 0.55,
+        "dura": 1.0
+       }
+      ],
+      "z": 0.18,
+      "mascara": {
+       "x0": 0,
+       "x1": 30,
+       "y0": 35,
+       "y1": 100,
+       "suave": 1.5
+      }
      },
      {
       "tipo": "imagen",
@@ -4318,6 +4790,8 @@
       "w": 360,
       "en": 6.84,
       "entra": "cae",
+      "piso": true,
+      "z": 0.1,
       "etiqueta": {
        "texto": [
         "MERCURIO",
@@ -4337,6 +4811,8 @@
       "w": 300,
       "en": 10.14,
       "entra": "cae",
+      "piso": true,
+      "z": 0.1,
       "etiqueta": {
        "texto": "SIRVE PARA REFINAR LA PLATA",
        "en": 10.34,
@@ -4370,10 +4846,10 @@
     "camara": [
      {
       "en": 0.3,
-      "dura": 12.0,
-      "x": 1000,
-      "y": 520,
-      "escala": 1.05,
+      "dura": 16.0,
+      "x": 1060,
+      "y": 540,
+      "escala": 1.2,
       "peso": "solemne"
      }
     ],
