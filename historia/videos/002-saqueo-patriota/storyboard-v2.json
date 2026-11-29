@@ -192,6 +192,11 @@
      "composicion": "Centro: una balanza nivelada; en el platillo izquierdo una libra de oro, en el derecho cinco pesos de plata. El contrato se atenúa detrás.",
      "pantalla": [
       {
+       "en": "«La libra esterlina»",
+       "t": "£ = LIBRA ESTERLINA, MONEDA BRITÁNICA",
+       "nuevo": true
+      },
+      {
        "en": "«la moneda británica»",
        "t": "£1 ≈ 5 PESOS · £1 DE 1822 ≈ 750 SOLES DE HOY*"
       },
@@ -321,6 +326,11 @@
        "en": "«un segundo préstamo»",
        "t": "+ 1825",
        "ficha": true
+      },
+      {
+       "en": "«la mitad»",
+       "t": "AL PERÚ LLEGÓ LA MITAD",
+       "nuevo": true
       }
      ],
      "camara": {
@@ -549,6 +559,12 @@
      "composicion": "Tercio izquierdo: el legajo cae sobre ADENTRO. Rótulos debajo de la pila. AFUERA, a la derecha, atenuado.",
      "pantalla": [
       {
+       "en": "«Según Quiroz»",
+       "t": "ALFONSO W. QUIROZ · HISTORIADOR",
+       "ficha": true,
+       "nuevo": true
+      },
+      {
        "en": "«más de catorce millones»",
        "t": "+ 14 000 000 DE PESOS · DEUDA COLONIAL HEREDADA"
       },
@@ -748,7 +764,13 @@
      "verbo": "juzgar",
      "idea": "Según Quiroz, abusaron de la expropiación en nombre de la causa patriota.",
      "composicion": "El mismo mapa; la luz se cierra sobre las manzanas del centro comercial, en el tercio central. Nada se agrega.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«la expropiación»",
+       "t": "EXPROPIAR = EL ESTADO TOMA UN BIEN PRIVADO",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -817,7 +839,13 @@
      "verbo": "mostrar",
      "idea": "Monteagudo confiscó caudales para redes de espías.",
      "composicion": "Tercio izquierdo: la ficha de Monteagudo. Hilos finos salen de ella hacia puntos del mapa, a la derecha.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«confiscó caudales»",
+       "t": "CAUDALES → REDES DE ESPÍAS · Q, P. 131",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -885,7 +913,14 @@
      "verbo": "expulsar",
      "idea": "En 1822 lo expulsaron de Lima.",
      "composicion": "El mapa entero; la ficha de Monteagudo sale por el borde superior (el norte) y el lugar queda vacío.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«En mil ochocientos veintidós»",
+       "t": "MONTEAGUDO · EXPULSADO DE LIMA · 1822",
+       "ficha": true,
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -1065,6 +1100,12 @@
      "pantalla": [
       {
        "en": "«José Rufino Echenique»",
+       "t": "JOSÉ RUFINO ECHENIQUE · OFICIAL PREMIADO",
+       "ficha": true,
+       "nuevo": true
+      },
+      {
+       "en": "«José Rufino Echenique»",
        "t": "→ PRESIDENTE EN 1851"
       }
      ],
@@ -1211,7 +1252,13 @@
      "verbo": "marcar",
      "idea": "Crueles, rapaces, sin principios: el juicio del testigo.",
      "composicion": "Detalle de la carta: la palabra «invasores», al centro, subrayada. El resto de la carta fuera de foco.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«crueles, rapaces»",
+       "t": "«crueles, rapaces…» · TUDOR, EN Q, P. 135",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -1279,7 +1326,14 @@
      "verbo": "tomar",
      "idea": "Confiscó los bienes de los refugiados del Callao.",
      "composicion": "Tercio derecho: la silueta del Real Felipe. Sus bienes, como papeles, viajan en arco hacia la mesa, que entra por la izquierda.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«la fortaleza del Callao»",
+       "t": "FORTALEZA DEL REAL FELIPE · CALLAO",
+       "ficha": true,
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "movimiento",
       "motivo": "Lo tomado llega a la cuenta: la cámara retrocede de la fortaleza a la mesa de las dos deudas (pesado) y frena."
@@ -1390,6 +1444,12 @@
      "pantalla": [
       {
        "en": "«Sucre»",
+       "t": "ANTONIO JOSÉ DE SUCRE · MARISCAL",
+       "ficha": true,
+       "nuevo": true
+      },
+      {
+       "en": "«Sucre»",
        "t": "LA PRIMERA GENERACIÓN DE CAUDILLOS",
        "ficha": true
       },
@@ -1438,6 +1498,11 @@
       {
        "en": "«prestarle sin pagarles»",
        "t": "PRÉSTAMOS DE EMERGENCIA: ≈ 3 000 000 DE PESOS, 1821–1845; MUCHOS, IMPAGOS HASTA LOS AÑOS SESENTA"
+      },
+      {
+       "en": "«billetes sin respaldo»",
+       "t": "BILLETES SIN RESPALDO",
+       "nuevo": true
       }
      ],
      "camara": {
@@ -1694,6 +1759,11 @@
      "composicion": "Pizarra a un lado del mapa, tercio izquierdo: un papel con £100 arriba y, debajo, el precio con el espacio en blanco. El mapa, atenuado a la derecha.",
      "pantalla": [
       {
+       "en": "«Un bono es»",
+       "t": "BONO: PAPEL DE DEUDA QUE SE COMPRA Y VENDE",
+       "nuevo": true
+      },
+      {
        "en": "«un bono»",
        "t": "£100 ≈ 75 000 SOLES DE HOY*"
       },
@@ -1749,6 +1819,12 @@
        "en": "«Quiroz llama a esos tratos»",
        "t": "GENERAL · PARTE DE UNA HACIENDA CONFISCADA",
        "ficha": true
+      },
+      {
+       "en": "«impropios e incompatibles»",
+       "t": "«impropias e incompatibles con su misión» · Q, P. 137",
+       "nuevo": true,
+       "sigue_en": "4.6"
       }
      ],
      "camara": {
@@ -2099,6 +2175,11 @@
        "t": "£1 816 000* · ≈ 1240 MILLONES DE SOLES DE HOY*"
       },
       {
+       "en": "«la mitad»",
+       "t": "AL PERÚ LLEGÓ LA MITAD",
+       "nuevo": true
+      },
+      {
        "en": "«comisiones, gastos e intereses»",
        "t": "COMISIONES · GASTOS · INTERESES POR ADELANTADO"
       },
@@ -2168,6 +2249,12 @@
      "composicion": "Tercio izquierdo: el pizarrón de la bolsa con su línea de precios. Tercio derecho: la ruta Londres–Lima, que se corta. La ficha IMPAGO al centro, abajo.",
      "pantalla": [
       {
+       "en": "«se desplomó la bolsa de Londres»",
+       "t": "BOLSA DE LONDRES: DESPLOME, FINES DE 1825",
+       "ficha": true,
+       "nuevo": true
+      },
+      {
        "en": "«dejó de pagar»",
        "t": "IMPAGO · 1826"
       }
@@ -2204,6 +2291,11 @@
       {
        "en": "«a treinta»",
        "t": "PRECIO: 30 DE CADA 100"
+      },
+      {
+       "en": "«treinta libras»",
+       "t": "£30* ≈ [VERIFICAR] SOLES DE HOY*",
+       "nuevo": true
       },
       {
        "en": "tras el precio",
@@ -2357,6 +2449,11 @@
       {
        "en": "«un millón ochocientas mil libras»",
        "t": "£1 816 000* · ≈ 1240 MILLONES DE SOLES DE HOY*"
+      },
+      {
+       "en": "«no volvió a abrirse»",
+       "t": "BOLSA DE LONDRES CERRADA PARA EL PERÚ HASTA FINES DE LOS AÑOS CUARENTA",
+       "nuevo": true
       },
       {
        "en": "con la primera cifra con «*»",
@@ -2525,7 +2622,14 @@
      "verbo": "matizar",
      "idea": "Una parte salía de contrabando.",
      "composicion": "El mismo plano: la mayoría de las barras sigue a la luz; unas pocas, en el borde izquierdo, quedan en sombra.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«de contrabando»",
+       "t": "CONTRABANDO = SACAR SIN PASAR POR ADUANA",
+       "nuevo": true,
+       "sigue_en": "6.5"
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -2593,6 +2697,12 @@
      "composicion": "El diario al centro; la ficha de Gibbs, en ocre, entra por el borde derecho y se queda. El rótulo de la cifra abajo.",
      "pantalla": [
       {
+       "en": "«En julio de mil ochocientos veinticinco»",
+       "t": "4 DE JULIO DE 1825",
+       "ficha": true,
+       "nuevo": true
+      },
+      {
        "en": "«sesenta mil dólares»",
        "t": "60 000 DÓLARES · ≈ 7 MILLONES DE SOLES DE HOY* [VERIFICAR]"
       },
@@ -2643,6 +2753,12 @@
        "en": "«plata piña»",
        "t": "PLATA PIÑA · SIN QUINTAR",
        "ficha": true
+      },
+      {
+       "en": "«desde Arequipa»",
+       "t": "AREQUIPA",
+       "ficha": true,
+       "nuevo": true
       }
      ],
      "camara": {
@@ -2823,6 +2939,11 @@
      "pantalla": [
       {
        "en": "«pena de muerte»",
+       "t": "LEY: PENA DE MUERTE AL ADUANERO CÓMPLICE",
+       "nuevo": true
+      },
+      {
+       "en": "«pena de muerte»",
        "t": "«la corrupción es demasiado inveterada…» · WILLIMOTT, 1828"
       }
      ],
@@ -2905,6 +3026,11 @@
        "ficha": true
       },
       {
+       "en": "«el excremento de las aves marinas»",
+       "t": "GUANO = EXCREMENTO DE AVES MARINAS",
+       "nuevo": true
+      },
+      {
        "en": "tras la ficha",
        "t": "«generalmente se supone que el huano es el excremento de aves marinas […] y se le ha usado en la agricultura como abono desde tiempos inmemoriales»"
       }
@@ -2983,6 +3109,12 @@
      "composicion": "El contrato sobre la mesa, al centro; los medallones de Gamarra (izquierda) y de Castilla (derecha) sobre él.",
      "pantalla": [
       {
+       "en": "«En noviembre de mil ochocientos cuarenta»",
+       "t": "NOVIEMBRE DE 1840 · CONTRATO DEL GUANO",
+       "ficha": true,
+       "nuevo": true
+      },
+      {
        "en": "«Agustín Gamarra»",
        "t": "AGUSTÍN GAMARRA · PRESIDENTE",
        "ficha": true
@@ -3027,6 +3159,12 @@
        "en": "«Años antes»",
        "t": "1829 · ACUSADO DE COMPLICIDAD EN EL CONTRABANDO DE LICOR POR ARICA",
        "ficha": true
+      },
+      {
+       "en": "«subprefecto de Tarapacá»",
+       "t": "SUBPREFECTO DE TARAPACÁ",
+       "ficha": true,
+       "nuevo": true
       }
      ],
      "camara": {
@@ -3194,6 +3332,11 @@
      "idea": "El Estado necesitaba dinero con urgencia: se acercaba la guerra con Bolivia.",
      "composicion": "El contrato al centro. En la pausa, el corrector lo tacha y el rótulo queda abajo.",
      "pantalla": [
+      {
+       "en": "«una guerra con Bolivia»",
+       "t": "GUERRA CON BOLIVIA · 1841 [VERIFICAR]",
+       "nuevo": true
+      },
       {
        "en": "en la pausa",
        "t": "RESCINDIDO EN 1841 · QUIRÓS, ALLIER & CO. SIGUIÓ EN EL NEGOCIO DEL GUANO"
@@ -3685,6 +3828,11 @@
       {
        "en": "tras la ficha",
        "t": "«Las condiciones de este contrato son tan extraordinarias…»"
+      },
+      {
+       "en": "«una cuarta parte»",
+       "t": "UNA CUARTA PARTE DEL GUANO, PAGADA EN PAPELES DEPRECIADOS",
+       "nuevo": true
       }
      ],
      "camara": {
@@ -3966,6 +4114,11 @@
        "en": "al partirse la flecha",
        "t": "BONISTAS · GRAN BRETAÑA",
        "ficha": true
+      },
+      {
+       "en": "«la mitad»",
+       "t": "50 % DEL GUANO VENDIDO EN GRAN BRETAÑA",
+       "nuevo": true
       }
      ],
      "camara": {
@@ -3999,11 +4152,15 @@
      "pantalla": [
       {
        "en": "«tres millones seiscientas mil libras»",
-       "t": "BONOS ACTIVOS (EL PRINCIPAL): £1 759 100"
+       "t": "BONOS ACTIVOS (EL PRINCIPAL): £1 759 100* · ≈ [VERIFICAR] MILLONES DE SOLES DE HOY*",
+       "t_antes": "BONOS ACTIVOS (EL PRINCIPAL): £1 759 100",
+       "conversion_agregada": true
       },
       {
        "en": "tras el anterior",
-       "t": "BONOS PASIVOS (INTERESES ATRASADOS): £1 854 700"
+       "t": "BONOS PASIVOS (INTERESES ATRASADOS): £1 854 700* · ≈ [VERIFICAR] MILLONES DE SOLES DE HOY*",
+       "t_antes": "BONOS PASIVOS (INTERESES ATRASADOS): £1 854 700",
+       "conversion_agregada": true
       },
       {
        "en": "tras el anterior",
