@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-11-19",
+  "actualizado": "2026-11-29",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -1697,6 +1697,33 @@
         "agente": null,
         "render_s": null,
         "maquina": null
+      }
+    },
+    {
+      "id": "e1-animatic-prologo-v2",
+      "fase": "e1",
+      "titulo": "Animatic del Prólogo (guion v2) sobre la voz eleven_v4: 11 escenas, rótulos de §5, auditoría P1 → P2",
+      "entregable": "historia/videos/001-el-hombre/escenas.json (11 escenas ancladas a la voz) + historia/out/prologo-animatic-P2.mp4 (fuera de git) + informe de auditoría",
+      "estado": "hecho",
+      "depende_de": [
+        "e1-voz"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-11-29",
+        "fin": "2026-11-29"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/escenas.json",
+        "historia/videos/001-el-hombre/diseno/animatic-prologo-INFORME.md",
+        "historia/videos/001-el-hombre/escaleta.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 510,
+        "maquina": "contenedor"
       }
     }
   ]

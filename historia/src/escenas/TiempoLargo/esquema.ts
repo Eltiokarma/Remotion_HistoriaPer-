@@ -58,6 +58,7 @@ export const beats = {
   afiche1: 'se pega el primer afiche',
   afiche2: 'se pega el segundo',
   afiche3: '(con 3 titulares) se pega el tercero',
+  afiche4: '(con 4 titulares) se pega el cuarto',
   despegue: 'una esquina se despega: debajo hay afiches viejos',
   volante: 'entra el volante',
   leer: '(opcional) la cámara se acerca al volante para leerlo',
@@ -77,7 +78,7 @@ export const beats = {
 
 /** Con `parte`, qué beats usa cada mitad (los de la otra no hacen falta). */
 export const partes = {
-  epoca: ['sello', 'primeros', 'afiches', 'afiche1', 'afiche2', 'afiche3', 'despegue', 'volante', 'leer', 'vuelve'],
+  epoca: ['sello', 'primeros', 'afiches', 'afiche1', 'afiche2', 'afiche3', 'afiche4', 'despegue', 'volante', 'leer', 'vuelve'],
   capas: ['capas', 'braudel', 'capa1', 'capa2', 'capa3', 'bajar', 'palabra', 'subir', 'realce', 'remate'],
 };
 

@@ -72,13 +72,15 @@ const Mezcla: React.FC<Props & { actividad: number[] | null }> = ({ escena, vide
   const duck = Math.pow(10, (cfg.duck_db ?? -14) / 20);
   const duckAmbiente = Math.pow(10, (cfg.duck_ambiente_db ?? DUCK_AMBIENTE_DB) / 20);
   const sil = cfg.silencio;
+  const retraso = Math.round((escena.voz_retraso_s ?? 0) * fps);
 
   const volumen = (p: Ventana, conDuck: boolean, cuanto = duck) => (f: number): number => {
     const t = (f - j) / fps; // tiempo de la escena
     const bordes = Math.min(1, f / Math.max(FADE_MIN, j), (total - f) / Math.max(FADE_MIN, l));
     const tramo = ventana(t, p.desde_beat ? b[p.desde_beat] : undefined, p.hasta_beat ? b[p.hasta_beat] : undefined);
     const silencio = sil ? 1 - ventana(t, b[sil.desde_beat], b[sil.hasta_beat], 0.35) : 1;
-    const habla = conDuck && actividad ? actividad[Math.max(0, Math.min(actividad.length - 1, f - j))] ?? 0 : 0;
+    const fv = f - j - retraso; // frame de la voz (empieza después del retraso)
+    const habla = conDuck && actividad && fv >= 0 ? actividad[Math.min(actividad.length - 1, fv)] ?? 0 : 0;
     return Math.max(0, p.nivel * bordes * tramo * silencio * (1 - (1 - cuanto) * habla));
   };
 
@@ -97,8 +99,8 @@ const Mezcla: React.FC<Props & { actividad: number[] | null }> = ({ escena, vide
         <Audio key={a.nombre} src={ambiente(a.nombre)} loop volume={volumen(a, true, duckAmbiente)} name={`ambiente ${a.nombre}`} />
       ))}
       {escena.vozSrc ? (
-        <Sequence from={j} durationInFrames={escena.frames} layout="none" name={escena.vozProvisional ? 'voz provisional' : 'voz'}>
-          <Audio src={staticFile(escena.vozSrc)} volume={(f) => Math.min(1, f / FADE_MIN, (escena.frames - f) / FADE_MIN)} />
+        <Sequence from={j + retraso} durationInFrames={escena.frames - retraso} layout="none" name={escena.vozProvisional ? 'voz provisional' : 'voz'}>
+          <Audio src={staticFile(escena.vozSrc)} volume={(f) => Math.min(1, f / FADE_MIN, (escena.frames - retraso - f) / FADE_MIN)} />
         </Sequence>
       ) : null}
     </>

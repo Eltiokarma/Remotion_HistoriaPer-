@@ -33,6 +33,10 @@ export const esquema = z.object({
   lazo: z.object({ de: z.string(), a: z.string() }).optional(),
   capitulos: z.array(z.object({ desde: z.number().int(), hasta: z.number().int(), titulo: z.string() })).min(1).max(12),
   encabezado: z.string().default('Índice'),
+  /** false: sin la lista que se tacha (la escena empieza en la cordillera). */
+  lista: z.boolean().default(true),
+  /** 'perdio': la escena termina en el negro de «perdió» (sin la línea de la serie; el resto lo cuenta otra escena). */
+  hasta: z.enum(['perdio']).optional(),
 });
 
 export const beats = {

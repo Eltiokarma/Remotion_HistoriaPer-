@@ -37,7 +37,7 @@ export const Denunciantes: React.FC<EscenaProps<P>> = ({ escena, props, video })
   const tNombres = props.denunciantes.map((_, i) => T(`nombre_${i + 1}`, tOtros + 2.3 + i * 2.2));
   const noche = mezclar(pal.fondo, '#000000', 0.3);
   const finNegro = tPerdio + NEGRO_FRAMES / fps;
-  const fase = t < tCordillera + 0.6 ? 1 : t < tMercurio ? 2 : t < tPerdio ? 3 : t < finNegro ? 4 : 5;
+  const fase = t < tCordillera + 0.6 ? 1 : t < tMercurio ? 2 : t < tPerdio ? 3 : t < finNegro || props.hasta === 'perdio' ? 4 : 5;
   // la lista se corre un poco hacia la derecha antes de irse (anticipación) y sale en arco, como un papel que se retira de la mesa
   const sale = anticipa(t, tCordillera, 0.9, 'pesado', 0.03, 0.3);
   const brillo = tramo(t, tLimpiar, 1.4, 'natural');
@@ -137,7 +137,7 @@ export const Denunciantes: React.FC<EscenaProps<P>> = ({ escena, props, video })
               <Ficha texto={props.ficha} t={t - tHuanca - 0.3} color={pal.papel} acento={pal.rojo} size={30} />
             </div>
           ) : null}
-          {sale < 1 ? (
+          {sale < 1 && props.lista ? (
             <AbsoluteFill style={{ transform: `translate(${-2100 * sale}px, ${-arqueo(sale, 60)}px) rotate(${-4 * sale}deg)` }}>
               <Papel color={pal.papel} envejecido={0.3}>
                 {Array.from({ length: 16 }, (_, i) => (
@@ -191,18 +191,20 @@ export const Denunciantes: React.FC<EscenaProps<P>> = ({ escena, props, video })
         </AbsoluteFill>
       ) : null}
 
-      <Sfx nombre="lapiz" en={tTacha} fps={fps} volumen={0.28} />
+      {props.lista ? <Sfx nombre="lapiz" en={tTacha} fps={fps} volumen={0.28} /> : null}
       <Sfx nombre="hoja" en={tCordillera} fps={fps} volumen={0.5} />
       <Sfx nombre="soplo" en={tHuanca} fps={fps} volumen={0.3} />
       {props.ficha.split('').map((ch, i) => (ch === ' ' ? null : <Sfx key={`k${i}`} nombre={`tecla-${(i % 3) + 1}`} en={tHuanca + 0.3 + i / 18} fps={fps} volumen={0.25} />))}
       <Sfx nombre="gota" en={tMercurio + 0.7} fps={fps} volumen={0.7} />
       <Sfx nombre="metal" en={tPlata + 1.2} fps={fps} volumen={0.5} />
       <Sfx nombre="soplo" en={tLimpiar} fps={fps} volumen={0.35} />
+      {props.hasta !== 'perdio' ? <>
       {cruces.map((c, i) => <Sfx key={`x${i}`} nombre="tic" en={c} fps={fps} volumen={0.16} />)}
       {tNombres.map((n, i) => <Sfx key={`n${i}`} nombre="pluma" en={n - 0.05} fps={fps} volumen={0.2} />)}
       {hayLazo ? <Sfx nombre="lapiz" en={tLazo + 0.1} fps={fps} volumen={0.16} /> : null}
       {caps.map((_, i) => <Sfx key={`c${i}`} nombre="tic" en={tCiclos + 0.1 + i * 0.28} fps={fps} volumen={0.3} />)}
       <Sfx nombre="hoja" en={tSerie + 0.5} fps={fps} volumen={0.4} />
+      </> : null}
     </AbsoluteFill>
   );
 };

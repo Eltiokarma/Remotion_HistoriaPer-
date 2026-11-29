@@ -33,9 +33,9 @@ export const medir = (videoId: string, e: Escena): Medida => {
     if (!existsSync(archivo)) continue;
     const d = duracionAudio(archivo);
     if (d === null) continue;
-    return { duracion: d + (e.cola_s ?? COLA_S), voz: provisional ? 'provisional' : 'real', k: e.beats_ajustados ? 1 : d / e.duracion_s };
+    return { duracion: (e.voz_retraso_s ?? 0) + d + (e.cola_s ?? COLA_S), voz: provisional ? 'provisional' : 'real', k: e.beats_ajustados ? 1 : d / e.duracion_s };
   }
-  return { duracion: e.duracion_s + (e.cola_s ?? COLA_S), voz: 'ninguna', k: 1 };
+  return { duracion: (e.voz_retraso_s ?? 0) + e.duracion_s + (e.cola_s ?? COLA_S), voz: 'ninguna', k: 1 };
 };
 
 export const mmss = (s: number) => { const r = Math.round(s); return `${Math.floor(r / 60)}:${String(r % 60).padStart(2, '0')}`; };
