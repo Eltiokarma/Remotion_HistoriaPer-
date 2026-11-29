@@ -265,54 +265,54 @@
   ]
  },
  "s05": {
-  "duracion": 40.67,
+  "duracion": 40.53,
   "frases": [
    {
     "texto": "Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso con una gran biblioteca en Lima.",
     "desde": 0.3,
-    "hasta": 6.06,
+    "hasta": 6.12,
     "cubre": 0.9411764705882353
    },
    {
     "texto": "Denegri le sugirió mirar con más cuidado el siglo diecinueve.",
-    "desde": 6.98,
-    "hasta": 9.14,
+    "desde": 7.06,
+    "hasta": 9.18,
     "cubre": 0.8
    },
    {
     "texto": "Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono.",
-    "desde": 10.64,
-    "hasta": 15.44,
+    "desde": 10.68,
+    "hasta": 15.42,
     "cubre": 1.0
    },
    {
     "texto": "En esos años, los historiadores decían que esa riqueza se había derrochado en lujos.",
-    "desde": 15.86,
-    "hasta": 20.54,
+    "desde": 15.88,
+    "hasta": 20.56,
     "cubre": 1.0
    },
    {
     "texto": "Quiroz siguió la deuda que el gobierno decidió pagar con el dinero del guano, en mil ochocientos cincuenta.",
-    "desde": 21.74,
-    "hasta": 27.1,
+    "desde": 21.76,
+    "hasta": 27.0,
     "cubre": 1.0
    },
    {
     "texto": "Y encontró algo peor.",
-    "desde": 27.52,
-    "hasta": 28.72,
+    "desde": 27.38,
+    "hasta": 28.6,
     "cubre": 1.0
    },
    {
     "texto": "Esa deuda se había inflado para que unos pocos se enriquecieran a costa del Estado, con funcionarios cómplices adentro.",
-    "desde": 29.16,
-    "hasta": 35.52,
+    "desde": 29.06,
+    "hasta": 35.46,
     "cubre": 1.0
    },
    {
     "texto": "Ese fue su primer caso: su tesis de mil novecientos ochenta.",
-    "desde": 36.72,
-    "hasta": 40.28,
+    "desde": 36.66,
+    "hasta": 40.24,
     "cubre": 1.0
    }
   ]
@@ -413,114 +413,114 @@
   ]
  },
  "s07": {
-  "duracion": 101.09,
+  "duracion": 99.77,
   "frases": [
    {
     "texto": "Después del guano vinieron otros escándalos.",
     "desde": 0.3,
-    "hasta": 2.78,
+    "hasta": 2.76,
     "cubre": 1.0
    },
    {
     "texto": "En el prefacio de su último libro escribió lo que fue viendo: en el Perú, la corrupción no era esporádica, sino sistémica.",
-    "desde": 3.38,
-    "hasta": 10.62,
+    "desde": 3.26,
+    "hasta": 10.28,
     "cubre": 1.0
    },
    {
     "texto": "La mayoría de los estudiosos pensaba otra cosa: que era anecdótica, y hasta útil en cierta medida.",
-    "desde": 12.12,
-    "hasta": 17.58,
+    "desde": 11.78,
+    "hasta": 17.38,
     "cubre": 1.0
    },
    {
     "texto": "En mil novecientos noventa y cinco leyó estudios nuevos sobre el daño que la corrupción le hace al crecimiento.",
-    "desde": 18.58,
-    "hasta": 23.94,
+    "desde": 18.38,
+    "hasta": 23.72,
     "cubre": 1.0
    },
    {
     "texto": "En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio?",
-    "desde": 25.14,
-    "hasta": 30.16,
+    "desde": 24.92,
+    "hasta": 29.92,
     "cubre": 1.0
    },
    {
     "texto": "Apareció en un libro de homenaje a Félix Denegri Luna, el mismo que le había señalado el siglo diecinueve.",
-    "desde": 30.62,
-    "hasta": 35.44,
+    "desde": 30.34,
+    "hasta": 35.24,
     "cubre": 0.8947368421052632
    },
    {
     "texto": "Ese mismo año cayó el régimen de Fujimori y Montesinos, y dejó abundantes pruebas.",
-    "desde": 36.44,
-    "hasta": 41.2,
+    "desde": 36.24,
+    "hasta": 40.94,
     "cubre": 1.0
    },
    {
     "texto": "Con todo ese material calculó la corrupción del Perú década por década, desde la colonia hasta el año dos mil.",
-    "desde": 42.7,
-    "hasta": 48.56,
+    "desde": 42.44,
+    "hasta": 48.3,
     "cubre": 1.0
    },
    {
     "texto": "Halló épocas de corrupción moderada, alta y muy alta.",
-    "desde": 49.56,
-    "hasta": 53.2,
+    "desde": 49.3,
+    "hasta": 52.9,
     "cubre": 1.0
    },
    {
     "texto": "Ninguna de corrupción baja.",
-    "desde": 54.2,
-    "hasta": 55.72,
+    "desde": 53.9,
+    "hasta": 55.3,
     "cubre": 1.0
    },
    {
     "texto": "Ni una, en toda la historia que estudió.",
-    "desde": 58.08,
-    "hasta": 60.64,
+    "desde": 57.74,
+    "hasta": 60.26,
     "cubre": 1.0
    },
    {
     "texto": "En esa cuenta también aparece el régimen contra el que militó de estudiante.",
-    "desde": 62.14,
-    "hasta": 65.84,
+    "desde": 61.76,
+    "hasta": 65.24,
     "cubre": 1.0
    },
    {
     "texto": "Décadas después, lo midió con la misma vara que a los demás.",
-    "desde": 66.84,
-    "hasta": 70.12,
+    "desde": 66.24,
+    "hasta": 69.38,
     "cubre": 1.0
    },
    {
     "texto": "Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta.",
-    "desde": 70.58,
-    "hasta": 74.78,
+    "desde": 69.86,
+    "hasta": 73.98,
     "cubre": 1.0
    },
    {
     "texto": "Y no está solo: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato tardío al gobierno de Fujimori.",
-    "desde": 75.98,
-    "hasta": 83.48,
+    "desde": 75.18,
+    "hasta": 82.52,
     "cubre": 1.0
    },
    {
     "texto": "Él mismo presentó esas cifras como estimados preliminares, sujetos a revisión.",
-    "desde": 84.68,
-    "hasta": 89.0,
+    "desde": 83.72,
+    "hasta": 87.9,
     "cubre": 1.0
    },
    {
     "texto": "Entonces, la pregunta de mil novecientos setenta y cuatro ya tenía respuesta.",
-    "desde": 90.2,
-    "hasta": 94.66,
+    "desde": 89.1,
+    "hasta": 93.54,
     "cubre": 1.0
    },
    {
     "texto": "Los gobiernos cambiaban y la corrupción subía o retrocedía, pero nunca llegó a niveles bajos.",
-    "desde": 95.16,
-    "hasta": 100.8,
+    "desde": 94.0,
+    "hasta": 99.44,
     "cubre": 1.0
    }
   ]
