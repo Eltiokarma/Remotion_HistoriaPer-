@@ -4,7 +4,7 @@
 **Formato:** 100 % Remotion · 1920×1080 · 30 fps
 **Pregunta central:** si los que debían corregir el abuso eran los que abusaban, ¿quién podía pararlo? Sale de la frase de Ulloa y Juan (Q, p. 72). Se abre en el gancho y se responde en la ESC 8, con la frase de Quiroz: «la corrupción profundamente arraigada venció» (p. 126).
 **Palabra del episodio:** *premio*. Lo que se llevaba el virrey, «su premio» (Q, p. 122), y lo que no recibía el honesto: Aponte se retira sin «premio» alguno (p. 78). Va quieta, a pantalla completa, en la ESC 2.
-**Duración estimada:** unos 12 min 32 s, más la tarjeta y el tema final. Son 2003 palabras de voz a 3,2 palabras por segundo (10 min 26 s), más 126 s de pausas y silencio escritos. La tasa de 2,6 del borrador era lenta: la voz de la serie leyó 1719 palabras en 9 min 28 s con sus pausas (unas 3,0 palabras por segundo en total); con esa tasa saldría 11 min 1 s. La voz ocupa el 83 % del tiempo, por encima del 80 % de CLAUDE §8 (meta, 70 %): los recortes que propone el acta del Escribano bajan la voz a unas 1880 palabras. Se mide de nuevo con la voz provisional.
+**Duración estimada:** unos 13 min 13 s con los respiros de montaje del storyboard (ver «Recortes aplicados»). Antes de los recortes: unos 12 min 32 s, más la tarjeta y el tema final. Son 2003 palabras de voz a 3,2 palabras por segundo (10 min 26 s), más 126 s de pausas y silencio escritos. La tasa de 2,6 del borrador era lenta: la voz de la serie leyó 1719 palabras en 9 min 28 s con sus pausas (unas 3,0 palabras por segundo en total); con esa tasa saldría 11 min 1 s. La voz ocupa el 83 % del tiempo, por encima del 80 % de CLAUDE §8 (meta, 70 %): los recortes que propone el acta del Escribano bajan la voz a unas 1880 palabras. Se mide de nuevo con la voz provisional.
 **Estado:** borrador del Escribidor, revisado y corregido por el Escribano el 21 de noviembre de 2026 (acta al final). Pendiente de Gerson. Escrito el 21 de noviembre de 2026 sobre la estructura versión 2 (`../arco-estructura.md`, «Ep. 1») y el expediente `../000-quiroz/diseno/expediente-ep1-colonia.md`, cotejado con el texto del libro. Cada dato y su página están en [fuentes.md](fuentes.md).
 
 Las marcas entre corchetes son de dirección: `[PAUSA 1s]` va a la voz; `[SILENCIO 2s]` quita también la música, y va una sola vez. **Imagen** dice qué aparece con cada frase, con su peso de movimiento (`solemne`, `pesado`, `natural`, `ligero`, `tenso`) y el porqué de la cámara. Lo que está en pantalla no se lee en voz alta: nombres completos, cargos, fechas y cifras exactas van en las fichas. **Regla del Escribano para los rótulos «sin voz»** (los de esquina): entran solo en una pausa que alcance para leerlos (unos 17 caracteres por segundo) y no comparten la pantalla con otro texto nuevo; si la pausa no alcanza, el rótulo sale. Un foco a la vez.
@@ -382,7 +382,7 @@ Entonces, según Quiroz, el abuso que denunció Ulloa costaba el equivalente a e
 - «entre tres y seis de cada diez»: una fila de diez monedas; según la barra que brilla, de tres a seis se ponen rojas. El corrector subraya `28 %` y `59 %`.
 - «unos dos millones»: rótulo `COSTO ANUAL ESTIMADO, POR DÉCADA: ENTRE 1,3 Y 2,3 MILLONES DE PESOS`. «diez mil trabajadores»: la pila mínima de la ESC 0 (`~200 PESOS AL AÑO`) se multiplica en una cuadrícula hasta `× 10 000`, con `CÁLCULO NUESTRO: 2 000 000 ÷ 200`.
 - «Frente a toda la economía»: el recipiente del PBI brilla y el del gasto se apaga; las mismas siete barras, ahora con el porcentaje del PBI, mucho más bajas: `ENTRE 2 % Y 5 % DEL PBI`. Nunca se ven las dos series a la vez (mapa-serie, «una sola serie por comparación»).
-- En pantalla, sin voz, en la esquina izquierda, apagado, antes de 1750: `PICO ANTERIOR: 1710-1719, 88 % DEL GASTO · CON UN GASTO HUNDIDO A 2,4 MILLONES`. Y en el extremo derecho, la barra `1810-19: 41 %` lleva una etiqueta que mira al episodio siguiente: `PRIMERA FILA DEL CUADRO A.7 · SIGUE EN EL EP. 2`.
+- En el extremo derecho, la barra `1810-19: 41 %` lleva una etiqueta que mira al episodio siguiente: `PRIMERA FILA DEL CUADRO A.7 · SIGUE EN EL EP. 2`.
 - «Entonces»: el gráfico entero, la columna de los cuatro rubros y la fila de diez monedas quedan juntos, quietos, durante la pausa.
 
 **Sonido:** la música vuelve, presente. Un tic por barra que crece. Nada de efecto en la cifra: la dice la voz.
@@ -592,3 +592,10 @@ Las cifras de duración del encabezado del guion (12 min 32 s) quedan reemplazad
 
 **La media que dejó abierta el Escribano (hallazgo 21, la voz en el 83 % del tiempo).** Los recortes solos no la cierran: sacan voz y sus pausas en la misma proporción, y la voz sigue en el 83 %. La cierran en el papel junto con los respiros de montaje que reparte el `storyboard-v2.md`: con ellos, la voz queda en el 74 % del episodio y ninguna escena pasa del 79 % (CLAUDE §8: máximo 80 %, meta 70 %). Queda por medir con la escaleta (`npm run escaleta -- 005-la-plata-y-el-mercurio`) cuando exista la voz provisional; hasta entonces la media sigue abierta y el Escribano no da fe.
 
+
+
+## Decisiones de Gerson (29 de noviembre de 2026)
+
+1. **Se aprueba el gráfico de la ESC 9**, tal como lo describe la [PROPUESTA]: un pliego milimetrado sobre la mesa, la pieza nueva `CuadroPorDecada`, el eje fijo de 0 a 100 % y nunca las dos series a la vez. El `DEFINIR` queda resuelto, y antes de usarlo en el episodio se hace una muestra en `laboratorio/`.
+2. **Se aprueban los respiros de montaje del storyboard** (unos 86 s). Con ellos la voz queda en el 74 % del tiempo y se cierra la media del Escribano sobre la proporción de voz (hallazgo 21). Hay que confirmarlo con la escaleta cuando exista la voz.
+3. **Sale el 88 % de 1710–1719.** No va en la voz ni en la pantalla, y la cuenta del episodio usa solo 1750–1819.

@@ -872,7 +872,7 @@
       "tipo": "quieta"
      },
      "movimiento": "La ficha sale rápido por el norte (tenso): lo que estorba sale rápido.",
-     "efecto": "Los hilos de 2.3 se cortan al salir la ficha.",
+     "efecto": "Los hilos de 2.4 se cortan al salir la ficha.",
      "sonido": {
       "pista": "ep2-golpe (segundo bloque, el acorde patriótico)",
       "estado_pista": "prompt escrito en musica/prompts-suno-ep1-a-ep4.md; pista sin generar",
@@ -1174,7 +1174,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of an open handwritten letter centered on a table, an oval portrait medallion with a blank face in the left third, a short blank cardboard label strip across the letter.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of an open handwritten letter with illegible scribble lines centered on a table, an oval portrait medallion with a blank face in the left third, a short blank cardboard label strip across the letter.",
      "silencio": false
     },
     {
@@ -1201,7 +1201,7 @@
      "piezas": [
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Close-up of a handwritten letter, one short blank label strip in the center underlined by a quick pen stroke, the rest of the page out of focus, one small red mark.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Close-up of a handwritten letter covered in illegible scribble lines, one short blank label strip in the center underlined by a quick pen stroke, the rest of the page out of focus, one small red mark.",
      "silencio": false
     },
     {
@@ -1616,7 +1616,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: two oval portrait medallions with blank faces in the left third with blank typed cards, a handwritten letter in the right third with a long blank cardboard label strip, a faded city skyline map behind.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: two oval portrait medallions with blank faces in the left third with blank typed cards, a handwritten letter with illegible scribble lines in the right third with a long blank cardboard label strip, a faded city skyline map behind.",
      "silencio": false
     },
     {
