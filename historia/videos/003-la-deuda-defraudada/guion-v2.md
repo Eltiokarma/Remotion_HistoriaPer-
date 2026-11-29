@@ -128,8 +128,6 @@ Entonces, un reclamo podía pasar por cuatro manos: alguien vende barato, otro c
 
 A eso Quiroz le da un nombre preciso. Para él, la corrupción es el mal uso del poder público por camarillas de funcionarios, coludidas con intereses privados. [PAUSA 0,6s] Buscan ventajas económicas o políticas: desvían recursos públicos y tuercen las políticas del Estado y sus instituciones, contra el desarrollo de la sociedad. [PAUSA 1s] No es solo el tosco saqueo de los fondos públicos, como se suele creer. [PAUSA 1,2s]
 
-Para el Perú, Quiroz habla de una corrupción administrativa, política y sistemática. [PAUSA 0,6s] En la consolidación se ven las tres, aunque el reparto es nuestro. [PAUSA 0,6s] La administrativa está en la oficina: la firma falsa, el empleado sobornado. La política llega hasta los ministros, como vamos a ver. [PAUSA 0,6s] Y la sistemática, dice Quiroz, aparece cuando las reglas que protegen el desarrollo no existen, están torcidas o cambian a cada rato. [PAUSA 0,8s] Como los dos huecos de la ley: reglas que no existían. [PAUSA 2s]
-
 **Imagen:**
 - Con «La idea era buena»: un comerciante vuelve a acercarse al edificio del Estado, `natural`. Es el «crédito público» de la versión aprobada.
 - Con «dos huecos», como está: el corrector encierra en rojo dos renglones vacíos de la ley, `RECLAMOS MAL SUSTENTADOS` y `TRASPASO`.
@@ -143,11 +141,6 @@ Para el Perú, Quiroz habla de una corrupción administrativa, política y siste
   - Son rótulos de tres o cuatro palabras, no la frase de la voz: cada uno cabe en una línea de 42 caracteres y se lee en lo que dura su frase.
   - Debajo, chica, la definición textual completa de la p. 38, para quien ponga pausa.
 - Con «tosco saqueo»: la tiza escribe `NO SOLO «EL TOSCO SAQUEO DE LOS FONDOS PÚBLICOS» · Q, p. 38`.
-- **Los tres apellidos** se escriben como tres columnas que se quedan. Cada una recibe, con flecha de tiza, una pieza del circuito de la derecha:
-  - `ADMINISTRATIVA` ← la firma tachada de 2E;
-  - `POLÍTICA` ← un recuadro vacío con `MINISTROS · ESC 4`, que se llena en la ESC 4;
-  - `SISTEMÁTICA` ← los dos renglones encerrados en rojo de la ley. Debajo, `REGLAS «INEXISTENTES, DISTORSIONADAS O INESTABLES» · Q, p. 45`.
-  - Arriba de las tres, `Q, p. 54`, y una nota `EL REPARTO EN ESTE CASO ES NUESTRO`.
 - Al final, la cámara se abre, `natural`, y quedan juntos el circuito y la pizarra: el mecanismo y su nombre. Quietos durante la pausa.
 
 **Sonido:** un tic por cada mano del circuito en la frase del «Entonces»; la tiza suena en cada renglón; la música sostiene las dos pausas finales.
@@ -191,7 +184,7 @@ No sabemos adónde fue cada peso de la diferencia. Lo que sí documenta Quiroz e
 
 ## ESC 4 — «Me los firmara de preferencia» (≈ 1 min 35 s)
 
-Escena nueva de la estructura v2. Responde «¿quiénes?» con las cartas de La Fuente, los coroneles, el suegro y el grabado de Torrico de 1855. Llena el recuadro `POLÍTICA` de la pizarra de la ESC 2.
+Escena nueva de la estructura v2. Responde «¿quiénes?» con las cartas de La Fuente, los coroneles, el suegro y el grabado de Torrico de 1855.
 
 **Cambio:** de «un caso» a «una red con un mariscal, coroneles y parientes».
 
@@ -200,7 +193,7 @@ Novoa no fue un caso aislado. [PAUSA 0,6s] En enero de mil ochocientos cincuenta
 
 En junio le volvió a escribir por el resto de ese expediente, que había salido con la firma de uno de ellos. [PAUSA 0,6s] Esta vez le decía: «Estos cuarenta mil y pico de pesos me pertenecen a mí exclusivamente». [PAUSA 1s] Es decir, los vales iban a nombre de otros, y él mismo decía que eran suyos. [PAUSA 1,5s]
 
-Según Quiroz, bajo el mando de Echenique, de La Fuente y sobre todo de Torrico, varios coroneles del ejército actuaron como figuras satélites intermediarias. [PAUSA 0,6s] Uno de ellos, el coronel Felipe Coz, recibió vales por más de setecientos mil pesos: el quinto monto más grande de la consolidación. [PAUSA 1,2s]
+Entre los coroneles que cobraron, Felipe Coz recibió vales por más de setecientos mil pesos: el quinto monto más grande. [PAUSA 1,2s]
 
 La familia también cobró. Pío Tristán, el suegro de Echenique, de pronto se vio metido en tratos que le rindieron ciento veinticuatro mil pesos en vales, según Quiroz. [PAUSA 1,5s]
 
@@ -215,11 +208,11 @@ Entonces, la red tenía un mariscal que pedía firmas, coroneles que cobraban y 
 - La carta del 7 de enero entra `tenso` y se asienta. Tinta sobre papel, transcripción textual, no facsímil: `«TIENE U. A LA FIRMA UNOS VALES DE CONSOLIDACIÓN VALOR DE 98,000 PESOS QUE PERTENECEN A DON JUAN DE DIOS CARRIÓN Y D. MAXIMILIANO ALBERTINI. ME HARÍA U. UN DISTINGUIDO SERVICIO SI U. ME LOS FIRMARA DE PREFERENCIA» · LIMA, 7 DE ENERO DE 1852 · Q, n. 121`. Con «de preferencia», el corrector la subraya en rojo. La cifra de 98 000 está solo en la carta: la voz no la dice.
 - La carta del 3 de junio entra igual y se pone encima, corrida, sin tapar la primera: `«ESTOS 40 MIL Y PICO DE PESOS ME PERTENECEN A MÍ EXCLUSIVAMENTE» · LIMA, 3 DE JUNIO DE 1852`. Con «eran suyos», dos vales con los nombres `CARRIÓN` y `ALBERTINI` se dan vuelta, `ligero`, y en el reverso dice `LA FUENTE`. Abajo, chico: `ADEMÁS, A SU NOMBRE: 82 500 PESOS EN VALES · Q, n. 121`.
 - «coroneles»: tres siluetas de uniforme (no hay retratos; no se inventan caras), con sus nombres `CNEL. FELIPE RIVAS · CNEL. FELIPE COZ · CNEL. PASCUAL SACO`. La cita `«FIGURAS SATÉLITES INTERMEDIARIAS» · Q, p. 175` se escribe encima. Las tres siluetas giran alrededor del medallón de Torrico, `ligero`: la palabra *satélite* hecha imagen.
-- «el coronel Felipe Coz»: brilla solo él. Rótulo `731 200 PESOS EN VALES · 5.º MONTO MÁS GRANDE · Q, n. 122`.
+- «Felipe Coz»: brilla solo él. Rótulo `731 200 PESOS EN VALES · 5.º MONTO MÁS GRANDE · Q, n. 122`.
 - «Pío Tristán»: silueta, ficha `PÍO TRISTÁN · SUEGRO DE ECHENIQUE`, unida al medallón de Echenique por una línea de parentesco. Cita `«REPENTINAMENTE» · Q, p. 175` y `124 000 PESOS EN VALES`. En la pausa que sigue, no antes, en la misma franja de parientes y sin que la voz lo diga: `LA VIUDA DEL MINISTRO PIÉROLA: UN VALE DE 50 000 PESOS EN SU TESTAMENTO · 1857 · Q, p. 175`.
 - **El grabado.** Con «un grabado de Lima», la mesa se oscurece y el grabado de 1855 entra como un papel más, a media pantalla (la resolución no da para más), con su sombra de contacto. Ficha `«GRATITUD DE LOS GALLINAZOS» · CÁNDIDO, «ADEFESIOS», LIMA, 1855 · BNP`. La cámara se acerca, `pesado`, de la carroza al cigarro: el motivo es el dato que la voz nombra. En el cigarro no se escribe nada todavía: el pie de Quiroz, con la palabra del episodio, queda para la ESC 5.
 - En pantalla, sin voz, en el tablero del «Entonces» y no en la pausa del grabado (1 s no alcanza para leer 40 y 75 caracteres a 17 por segundo): `ECHENIQUE: 13 800 PESOS EN VALES, OFICIALMENTE · Q, n. 126` bajo su medallón y `TORRICO: 23 100 OFICIALMENTE, «PERO TUVO UNA PARTICIPACIÓN MUCHO MAYOR» · Q, n. 120` bajo el suyo, uno después del otro, y se quedan en el tablero hasta el corte.
-- «Entonces»: la cámara se abre y la red queda completa sobre la mesa: Echenique y Torrico al centro; La Fuente con sus cartas; los coroneles; Tristán y la viuda. El recuadro `POLÍTICA` de la pizarra de la ESC 2, que asoma en el borde, se llena con un `✓` de tiza.
+- «Entonces»: la cámara se abre y la red queda completa sobre la mesa: Echenique y Torrico al centro; La Fuente con sus cartas; los coroneles; Tristán y la viuda.
 
 **Sonido:** el papel de las cartas, seco; una pluma en «de preferencia»; las siluetas sin efecto. En el grabado, la música en tensión baja y queda solo un viento leve; ningún efecto cómico. Un golpe de cierre suave con el «Entonces».
 
@@ -268,9 +261,9 @@ En mil ochocientos cincuenta y dos, nadie iba a pararlos desde el gobierno. Seg�
 
 Quiroz lo llama una cínica pretensión, y le responde con los expedientes. La mayoría de los reclamantes originales quedaron fuera, igual que los pequeños inversionistas que habrían podido participar. [PAUSA 1,5s]
 
-A nosotros, la defensa de Echenique nos recuerda una vieja idea: que la corrupción es un aceite que hace andar una maquinaria trabada. [PAUSA 0,8s] Contra esa idea, Quiroz cita los estudios de los años noventa: más corrupción va con menos inversión y menos crecimiento. [PAUSA 0,6s] En lugar de aceitar la maquinaria del Estado, dice, la corrupción es grava. [PAUSA 2s] Con la consolidación, según Quiroz, el capitalismo peruano perdió la oportunidad de construir sus finanzas sobre una deuda pública transparente. [PAUSA 1,5s]
+Quiroz cita los estudios de los años noventa: más corrupción va con menos inversión y menos crecimiento. [PAUSA 0,6s] En lugar de aceitar la maquinaria del Estado, dice, la corrupción es grava. [PAUSA 2s] Con la consolidación, según Quiroz, el capitalismo peruano perdió la oportunidad de construir sus finanzas sobre una deuda pública transparente. [PAUSA 1,5s]
 
-Por eso, cuando Quiroz saca la cuenta, suma también la inversión que no llegó. [PAUSA 0,6s] Ya lo vimos en el episodio de la colonia: junta lo desviado, directo e indirecto, y lo compara con lo que gastaba el Estado. [PAUSA 0,8s] Para el gobierno de Echenique, su estimado equivale a unos sesenta y cinco de cada cien pesos que gastaba el Estado. [PAUSA 2s]
+Por eso, cuando Quiroz saca la cuenta, suma también la inversión que no llegó. [PAUSA 0,6s] Para el gobierno de Echenique, su estimado equivale a unos sesenta y cinco de cada cien pesos que gastaba el Estado. [PAUSA 2s]
 
 Entonces, la consolidación no repartió la riqueza del guano entre miles de familias: la concentró, y dañó el crédito que debía levantar. [PAUSA 2s]
 
@@ -279,9 +272,9 @@ Entonces, la consolidación no repartió la riqueza del guano entre miles de fam
 - «ya caído»: la ficha de Echenique cambia de `PRESIDENTE · 1851–1855` a un libro, `«EL GENERAL ECHENIQUE, PRESIDENTE DESPOJADO DEL PERÚ, EN SU VINDICACIÓN» · NUEVA YORK, 1855 · Q, n. 117`. Con «miles de familias», el libro se abre y en la página aparece, en tinta, `MILES DE FAMILIAS` (es la paráfrasis de Quiroz; no lleva comillas de Echenique).
 - «cínica pretensión»: el corrector rojo la escribe al margen, como nota, con `«CÍNICA PRETENSIÓN» · Q, p. 173`. Con «le responde con los expedientes», la cámara pasa del libro a la pila de vales, `natural`. Con «quedaron fuera», muchas figuras chicas de reclamantes (sin caras, todas iguales en silueta) quedan a un lado de una línea; del otro lado, la pila.
 - En la pausa después de «quedaron fuera»: la pila se concentra en pocos montones con nombre de casa o de comerciante, sin cifras: `CASI ÍNTEGRAMENTE CONCENTRADOS ENTRE UNOS CUANTOS COMERCIANTES Y ESPECULADORES · Q, p. 173`.
-- **Grava, no aceite (en la pizarra).** Paneo a la pizarra, `pesado`, que sigue la flecha que sale de la pila. Un engranaje de tiza gira con una gota de aceite: el rótulo `«ACEITE» QUE LUBRICA OBSTÁCULOS BUROCRÁTICOS · ASÍ LO VEÍAN ALGUNOS · Q, p. 40`. Con «más corrupción», dos flechas de tiza: `MÁS CORRUPCIÓN → MENOS INVERSIÓN Y CRECIMIENTO · Q, p. 536`. Con «es grava», cae grava entre los dientes y el engranaje se traba, `tenso` hasta el golpe y después quieto: es la única exageración del episodio (CLAUDE §4, principio 10). La palabra `«GRAVA» · Q, p. 537` queda escrita. Quieto durante la pausa de 2 s.
+- **Grava, no aceite (en la pizarra).** Paneo a la pizarra, `pesado`, que sigue la flecha que sale de la pila. Un engranaje de tiza gira con una gota de aceite: el rótulo `«ACEITE» QUE LUBRICA OBSTÁCULOS BUROCRÁTICOS · ASÍ LO VEÍAN ALGUNOS · Q, p. 40`. Desde el recorte del 29 de noviembre de 2026 la voz ya no presenta la idea del aceite: la presenta este rótulo, que entra con «Quiroz cita los estudios» y se queda hasta «es grava». Con «más corrupción», dos flechas de tiza: `MÁS CORRUPCIÓN → MENOS INVERSIÓN Y CRECIMIENTO · Q, p. 536`. Con «es grava», cae grava entre los dientes y el engranaje se traba, `tenso` hasta el golpe y después quieto: es la única exageración del episodio (CLAUDE §4, principio 10). La palabra `«GRAVA» · Q, p. 537` queda escrita. Quieto durante la pausa de 2 s.
 - «una deuda pública transparente»: la cita `«UNA TRANSPARENTE DEUDA PÚBLICA» · Q, p. 173`, en tiza, bajo el engranaje trabado.
-- **La cuenta.** Con «la inversión que no llegó», al lado del engranaje se dibuja un hueco punteado: lo que no se construyó, sin cifra. Con «el episodio de la colonia», la tarjeta del método del Ep. 1 vuelve chica (`FONDOS DESVIADOS, DIRECTOS E INDIRECTOS ÷ GASTO DEL ESTADO`). Con «sesenta y cinco de cada cien», una barra de cien pesos se llena, `natural`, hasta 65, en rojo: `ECHENIQUE (1851–1855): ≈ 65 % DEL GASTO PÚBLICO · ESTIMADO · Q, CUADRO A.7, p. 551`. Más chico, debajo y en gris, la fila anterior del mismo cuadro: `CASTILLA 1.º (1845–1851): 41 %`. Y en la nota: `EL COSTO INCLUYE LA INVERSIÓN QUE NO LLEGÓ · 5,0 % DEL PBI`. No se mezcla con otros cuadros.
+- **La cuenta.** Con «saca la cuenta», la tarjeta del método del Ep. 1 vuelve chica y se queda junto a la barra: `EL MÉTODO · EP. 1` y, debajo, `FONDOS DESVIADOS, DIRECTOS E INDIRECTOS ÷ GASTO DEL ESTADO`. La voz ya no lo recuerda: lo recuerda la tarjeta (recorte del 29 de noviembre de 2026). Con «la inversión que no llegó», al lado del engranaje se dibuja un hueco punteado: lo que no se construyó, sin cifra. Con «sesenta y cinco de cada cien», una barra de cien pesos se llena, `natural`, hasta 65, en rojo: `ECHENIQUE (1851–1855): ≈ 65 % DEL GASTO PÚBLICO · ESTIMADO · Q, CUADRO A.7, p. 551`. Más chico, debajo y en gris, la fila anterior del mismo cuadro: `CASTILLA 1.º (1845–1851): 41 %`. Y en la nota: `EL COSTO INCLUYE LA INVERSIÓN QUE NO LLEGÓ · 5,0 % DEL PBI`. No se mezcla con otros cuadros.
 - «Entonces»: la cámara se abre, `pesado`, y quedan juntos el libro de Echenique, la pila concentrada, el engranaje trabado y la barra de 65. Quietos.
 
 **Sonido:** la música vuelve en tensión con «miles de familias»; el engranaje cruje y se traba con un golpe seco, y después solo papel en la pausa; la barra se llena sin efecto.
@@ -477,3 +470,28 @@ El del Prólogo quedó resuelto (ver la lista). Agrego tres:
 - Las frases que cambié son mías, así que conviene que otro agente las lea en frío.
 - Los `[VERIFICAR]` bloquean el render final, no el guion.
 - Falta el visto bueno de Gerson sobre los recortes y el eje.
+
+## Recortes aplicados (29 de noviembre de 2026)
+
+Gerson aprobó el 29 de noviembre de 2026 los recortes que recomendó el Escribano en su acta («Qué queda para Gerson», n.º 1). Se aplicaron todos, y nada más del texto aprobado. No se recortan la frase de Clay ni los ejemplos del comerciante y el hacendado.
+
+1. **ESC 2 · los tres apellidos.** Sale el párrafo «Para el Perú, Quiroz habla de una corrupción administrativa, política y sistemática…» (79 palabras y 4,6 s de pausas). Con él salen de la **Imagen** las tres columnas de la pizarra, el recuadro `POLÍTICA · ESC 4` y su `✓` de tiza en la ESC 4, y la frase de la ESC 4 que decía que esa escena lo llenaba. La definición de la p. 38 se queda entera. La escena cierra ahora con «No es solo el tosco saqueo… como se suele creer», con su pausa de 1,2 s; en el storyboard, un respiro de montaje la lleva a 2 s.
+2. **ESC 6 · el aceite.** Sale la frase puente «A nosotros, la defensa de Echenique nos recuerda una vieja idea: que la corrupción es un aceite…», con su pausa de 0,8 s, y «Contra esa idea, Quiroz cita…» queda en «Quiroz cita…», como propuso el Escribano. Los estudios de los años noventa se quedan, porque el «Por eso […] suma también la inversión que no llegó» depende de ellos. La idea del aceite pasa a la pantalla: el rótulo de la p. 40 entra con «Quiroz cita los estudios» y se queda hasta «es grava».
+3. **ESC 4 · las figuras satélites.** Sale «Según Quiroz, bajo el mando de Echenique, de La Fuente y sobre todo de Torrico, varios coroneles del ejército actuaron como figuras satélites intermediarias», con su pausa de 0,6 s. Coz se queda, con la frase del Escribano: «Entre los coroneles que cobraron, Felipe Coz recibió vales por más de setecientos mil pesos: el quinto monto más grande». La cita `«FIGURAS SATÉLITES INTERMEDIARIAS» · Q, p. 175` ya estaba en pantalla y se queda; el disparador de Coz pasa de «el coronel Felipe Coz» a «Felipe Coz».
+4. **ESC 6 · el recordatorio del método.** Sale «Ya lo vimos en el episodio de la colonia: junta lo desviado, directo e indirecto, y lo compara con lo que gastaba el Estado», con su pausa de 0,8 s. Pasa a la pantalla: la tarjeta del método del Ep. 1 entra con «saca la cuenta», con `EL MÉTODO · EP. 1` y la fórmula, y se queda junto a la barra de 65.
+
+**Referentes.** Ninguno quedó suelto. «Quiroz cita los estudios» ya no tiene antecedente que resolver; «Entre los coroneles que cobraron» presenta a los coroneles por sí sola; «Para el gobierno de Echenique, su estimado…» sigue apoyada en «cuando Quiroz saca la cuenta», la frase anterior.
+
+**Palabras de voz y duración** (contadas con los años en palabras; duración a 3,2 palabras por segundo más las pausas y el silencio escritos, sin la tarjeta final):
+
+| | Palabras | Pausas y silencio | Duración |
+|---|---:|---:|---:|
+| Antes | 1764 | 102,8 s | 10 min 54 s |
+| Después | 1608 | 96,0 s | **9 min 59 s** |
+| Diferencia | −156 | −6,8 s | −55 s |
+
+Por escena, después: ESC 0, 30 s · ESC 1, 1 min 58 s · ESC 2, 1 min 18 s · ESC 3, 1 min 34 s · ESC 4, 1 min 21 s · ESC 5, 1 min 5 s · ESC 6, 1 min 13 s · ESC 7, 1 min 1 s.
+
+Con la velocidad medida en `guion.md` que usó el Escribano (unas 3 palabras por segundo, pausas incluidas), el ahorro es el mismo que él calculó, unos 53 s, y el episodio queda en unos 8 min 45 s. Las dos cuentas se acercarán cuando se mida la voz provisional.
+
+**Las medias del Escribano.** El acta no dejó medias abiertas: aplicó las 15. Los recortes cierran dos de los asuntos que dejó para Gerson: el n.º 1 (los recortes de la decisión 17) y, de paso, el hallazgo 7, porque el párrafo de los tres adjetivos, que era el más débil en la verdad, ya no está. También bajan las atribuciones del n.º 3: «según Quiroz» pasa de 10 a 9 y «Quiroz», de 24 a 21. Siguen abiertos los n.º 2 (la exageración del engranaje), 4, 5 y 6.

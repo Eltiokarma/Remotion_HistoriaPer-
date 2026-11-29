@@ -1,0 +1,2506 @@
+{
+ "titulo": "La deuda defraudada · Storyboard v2",
+ "fecha": "2026-11-29",
+ "estado": "Propuesta del agente para revisión de Gerson, sobre guion-v2.md con los recortes del Escribano aplicados el 29 de noviembre de 2026. Duraciones estimadas a 3,2 palabras por segundo más las pausas del guion: no hay voz nueva todavía.",
+ "guion": "guion-v2.md",
+ "criterio": "direccion-historia (§2, §4, §5), estructura-visual-motion (Block: constantes, progresión, excepción reservada; storyboard como reescritura), historia/CLAUDE.md §3–§8 (párrafo audiovisual, texto que no repite la voz, cámara con motivo, ≥ 20 % quieta). Brief común del 29 de noviembre de 2026: un solo cambio de idea por plano, de 2 a 12 s, nunca tres seguidos de la misma duración (±10 %).",
+ "sistema": {
+  "constantes": [
+   "Tres lugares con función fija. El lugar: el mapa Natural Earth y el grabado de islas v3 (ESC 1, ESC 7). La mesa del expediente, en cenital y desaturada (sistema de la muestra 16, E6): ahí están los papeles, la red y la pila, del gancho a la ESC 6. La pizarra de mano, apoyada en el borde izquierdo de esa misma mesa y vista en el mismo cenital: ahí va lo que es concepto (la consolidación, la definición de corrupción, la grava, la cuenta). Un paneo a la izquierda lleva del caso al concepto (2.8 y 6.6); es el mismo gesto las dos veces. Decisión de este storyboard, para Gerson: en la versión 1 la pizarra era un espacio aparte.",
+   "Papel, tinta y fichas a máquina con cuadrito rojo (gramática de la serie). Una ficha nueva por vez. Los objetos y papeles son PNG de ChatGPT en el mismo estilo de grabado que las figuras, sin texto: las cifras, nombres y fechas los rotula Remotion encima.",
+   "Cámara quieta mientras se lee o se escucha un dato. Los objetos se mueven; la cámara no, al mismo tiempo.",
+   "Personajes solo donde hay una acción que la voz describe: cargar el guano (ESC 1) y vender, comprar, gestionar y aprobar el reclamo (ESC 1 y 2). Son PNG de la galería con aspecto de grabado y representan funciones, no personas. Las personas reales (Castilla, Echenique, Elías, Torrico, La Fuente, Mendiburu, Coz, Tristán) van con ficha o etiqueta y, si existe, con su retrato de época en dominio público; si no, con una silueta. Nunca una cara inventada.",
+   "Cada documento lleva encima una etiqueta corta con su dueño o responsable y su función («ELÍAS · GESTIÓN», «NOVOA · VALES APROBADOS»): cuando hay tres papeles en la mesa, se sabe de quién es cada uno. Las etiquetas acompañan al papel cuando se mueve. Decidido por Gerson el 20 de noviembre de 2026.",
+   "Los rótulos y las etiquetas de dueño van en tiras de cartón, con el texto en tinta (muestra 16, capas E5 y E6, elegidas por Gerson el 21 de noviembre de 2026). Reemplazan a la caja negra al 50 % que se había decidido el 20 de noviembre.",
+   "Medallón junto al nombre de cada persona real: con su cara si hay retrato de época en dominio público (Elías, Echenique, Torrico; Castilla, Mendiburu y La Fuente por verificar o por generar), o con una silueta (Novoa, los coroneles, Tristán, la viuda de Piérola). Decidido por Gerson el 20 de noviembre de 2026.",
+   "Presentación de personaje (muestra 16, versión F, pedida por Gerson el 21 de noviembre de 2026): la primera vez que la voz nombra a una persona, su medallón y su nombre completo con su función salen en primer plano, al centro, con la mesa desenfocada y oscurecida. Dura 1,8 s y a los 1,3 s el medallón viaja en arco a su lugar. Una sola vez por persona en el episodio: Castilla (1.1), Echenique (1.13, antes en 3C), Novoa (3.2), Elías (3.4), Torrico (3.9), La Fuente y Mendiburu (4.2)."
+  ],
+  "progresion": "La pila de vales: baja en el gancho (5 millones), crece a 24 con el rojo de culpa (0.2), vuelve a crecer vale por vale en la ESC 5 con su franja roja del 16 %, se concentra en pocas manos (5.5, 6.5) y queda junto al grabado y al libro de Echenique. Con ella progresa la red: un caso (ESC 3), un mariscal, coroneles y parientes (ESC 4), un nombre (ESC 5), un gobierno (6.1). Y progresa la pizarra: un renglón (consolidar), tres (la definición), un engranaje trabado y una barra de 65.",
+  "excepciones": [
+   "La cifra de Novoa (3.7): la mesa se vacía en «Días después»; el vale entra solo, sin halo, y se queda quieto en el único silencio del episodio (2 s más 1 s de montaje). Decidido por Gerson tras el animatic (muestra 16, D).",
+   "Los consolidados (5.6): la única palabra a pantalla completa, quieta, con la música baja (no es silencio) y 1 s de montaje (muestra 17, A8).",
+   "El engranaje que se traba (6.7): la única exageración del episodio (CLAUDE §4, principio 10). Propuesta: un golpe y un temblor de 3 cuadros, sin rebote; la fuerza la decide Gerson (acta del Escribano, n.º 2)."
+  ],
+  "recorridos": "La cámara viaja solo con motivo de la voz: a Chincha (1.2), de la plata de afuera a la deuda de adentro (1.5), del caso al concepto (2.8 y 6.6), del libro a la pila (6.4), al cigarro del grabado (4.10), del archivo a la mesa (5.1), de vuelta a las pruebas de imprenta (7.1) y del vale al mapa de Londres (7.6). Se abre para juntar lo dicho al final de cada párrafo grande (1.16, 2.7, 2.10, 4.12, 5.7, 6.11). Siempre arranca despacio, viaja y frena (`pesado` o `solemne`). Mientras la cámara se mueve, los papeles están quietos.",
+  "rojo": "Corrector: encerrar los dos huecos de la ley, subrayar «ilegales», tachar la firma falsa, subrayar el plazo, «de preferencia», «cínica pretensión», tachar la versión de los lujos. Culpa: el subrayado de los 24 millones, la flecha hacia el Estado deudor, la franja del 16 %, la barra de 65. Nada más.",
+  "texto": "Solo lo que la voz no dice: fecha exacta, cifra exacta, nombre completo con cargo, fuente. Máximo dos rótulos a la vez. Excepciones declaradas: la pregunta del episodio (0.4), los renglones de la pizarra (de una a seis palabras), las citas textuales con página, «miles de familias» (6.3, que el corrector contesta) y las etiquetas de dueño. Desde el recorte del 29 de noviembre de 2026, tres ideas que salieron de la voz quedan solo en pantalla: las «figuras satélites» (4.8), el «aceite» (6.6) y el método del Ep. 1 (6.9).",
+  "respiros": "La voz manda. Los respiros de montaje (campo `respiro`) alargan el plano sin tocar la voz: solo donde hay que leer un rótulo largo, en las dos excepciones de silencio y palabra, y al cierre de un párrafo grande.",
+  "animatics": "Muestra 16 (`laboratorio/muestras/16-animatic-novoa/`, versión E6, con los arreglos de Gerson del 21 de noviembre y la capa de presentaciones de F): ESC 3 entera. Muestra 17 (`laboratorio/muestras/17-animatic-s04/`, parte A, versión A8): planos 4.1 y 4.2, que aquí son la ESC 5. La parte 4.3 (Londres y el canje) pasó al Ep. 4. El campo `animatic` dice la muestra y la versión; `animatic_plano`, el plano de la muestra; `cambio_animatic`, qué cambia. Un plano con animatic lleva boceto solo si cambia su imagen."
+ },
+ "escenas": [
+  {
+   "s": "s00",
+   "titulo": "El gancho",
+   "cambia": "De «una deuda es una deuda» a «una deuda se puede inflar, y alguien la infló».",
+   "intensidad": 3,
+   "espacio": "La mesa del expediente, en cenital, con las pruebas de imprenta abiertas.",
+   "entrada": "Negro; 1 s de papel sin voz; aparecen las pruebas de imprenta abiertas sobre la mesa.",
+   "salida": "Corte J: el mar de la ESC 1 entra 12 cuadros antes que su imagen. La franja de islas de 0.3 ya lo anunció.",
+   "planos": [
+    {
+     "id": "0.1",
+     "voz": "En mil ochocientos cincuenta y uno, el Estado peruano reconocía una deuda de unos cinco millones de pesos con sus propios ciudadanos. [PAUSA 0,8s]",
+     "dur_s": 7.7,
+     "pantalla_s": 7.7,
+     "verbo": "situar",
+     "idea": "En 1851 el Estado reconoce una deuda interna de unos cinco millones.",
+     "composicion": "Plano general cenital. Pruebas de imprenta abiertas en los dos tercios de la derecha, atenuadas. Foco: una pila baja de vales en el tercio izquierdo, sobre la página. La ficha cae arriba a la izquierda.",
+     "pantalla": [
+      {
+       "en": "«mil ochocientos cincuenta y uno»",
+       "t": "DEUDA INTERNA CONSOLIDADA · 1851",
+       "ficha": true
+      },
+      {
+       "en": "«cinco millones»",
+       "t": "≈ 5 MILLONES DE PESOS"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha cae `natural` y asienta (cartón 0,05). La pila no se mueve: es la base contra la que se medirá lo que viene.",
+     "efecto": "Ninguno.",
+     "sonido": "Sin música (estado ausente, `ep3` sin pista en el gancho). Papel; tecleo breve de la ficha.",
+     "piezas": [
+      "PruebasDeImprenta",
+      "Ficha",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-05-pila-vales.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down wide shot of a dark wooden desk. Open printer's proofs of a book fill the right two thirds, drawn faint. On the left third, a short stack of paper bonds, the clear focal point. A small typed index card drops at upper left, motion lines. Static camera."
+    },
+    {
+     "id": "0.2",
+     "voz": "Un año después, la cuenta llegaba a veinticuatro millones: casi cinco veces la cifra anterior. [PAUSA 1,2s]",
+     "dur_s": 5.9,
+     "respiro": 1,
+     "pantalla_s": 6.9,
+     "verbo": "crecer",
+     "idea": "Un año después, casi cinco veces más.",
+     "composicion": "Mismo encuadre. La pila crece hacia arriba del cuadro y pasa a ser la masa dominante del tercio izquierdo; las pruebas quedan atrás. El rótulo nuevo va arriba de la pila, el viejo queda a su altura de 5, como marca.",
+     "pantalla": [
+      {
+       "en": "«veinticuatro millones»",
+       "t": "24 MILLONES DE PESOS · 1852"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La pila crece `pesado`, de una vez, y asienta (papel 0,025). Lo que se mueve es la pila; la cámara no. El subrayado rojo entra `ligero` cuando la pila ya está quieta.",
+     "efecto": "Subrayado rojo de culpa bajo «24»: es la deuda inflada. Un respiro de 1 s con la pila quieta.",
+     "sonido": "Golpe grave cuando la pila termina de crecer. Sin música.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-05-pila-vales.png",
+      "TrazoRojo",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Same top-down desk. The paper stack on the left has grown tall, about five times its former height, a faint ghost line marking the old height. Arrow showing upward growth. Static camera. One small red mark."
+    },
+    {
+     "id": "0.3",
+     "voz": "Y eso pasó justo cuando el país, por fin, tenía con qué pagar: el guano. [PAUSA 1s]",
+     "dur_s": 5.7,
+     "pantalla_s": 5.7,
+     "verbo": "contrastar",
+     "idea": "Creció justo cuando el país podía pagar.",
+     "composicion": "La pila se queda en el tercio izquierdo. En el tercio derecho, encima de las pruebas, entra una franja horizontal de mar con las islas v3, en su azul: es la única zona de color frío del plano. Nada tapa la pila.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La franja del mar se desliza desde la derecha `natural` con «el guano» y se queda. Es la misma imagen que abre la ESC 1: la siembra.",
+     "efecto": "Ninguno.",
+     "sonido": "El mar entra con «el guano», bajo. Sin música.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-islas.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-mar.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Same desk. Tall paper stack on the left third. On the right third, a horizontal strip of sea with small rocky islands and seabirds slides in over the proofs, drawn like an engraving. Arrow from right. Static camera."
+    },
+    {
+     "id": "0.4",
+     "voz": "¿Cómo se infla la deuda de un país que, por fin, puede pagarla? [PAUSA 1,5s]",
+     "dur_s": 5.6,
+     "pantalla_s": 5.6,
+     "verbo": "preguntar",
+     "idea": "La pregunta del episodio.",
+     "composicion": "La cámara no se mueve: la pizarra de mano está apoyada en el borde izquierdo de la mesa y la pregunta se escribe sobre ella, a la altura de la pila. Foco en la tiza; la pila y el mar se atenúan un 30 %.",
+     "pantalla": [
+      {
+       "en": "con la voz",
+       "t": "¿CÓMO SE INFLA LA DEUDA DE UN PAÍS QUE, POR FIN, PUEDE PAGARLA?"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tiza escribe `ligero`, al ritmo de la voz; «POR FIN» brilla al final. Excepción declarada de texto que repite la voz: es la pregunta del episodio (sistema, «texto»).",
+     "efecto": "Brillo sobre «POR FIN».",
+     "sonido": "Nada de música: solo la tiza y el papel.",
+     "piezas": [
+      "Pizarra",
+      "Tiza",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Same desk, top-down. A small hand slate lies at the left edge next to the tall stack; chalk lines being written across it, rendered as illegible scribbles. Stack and sea strip faded. Static camera."
+    },
+    {
+     "id": "0.5",
+     "voz": "La respuesta quedó escrita en expedientes, vales y cartas con firma. [PAUSA 2s]",
+     "dur_s": 5.4,
+     "respiro": 1.5,
+     "pantalla_s": 6.9,
+     "verbo": "prometer",
+     "idea": "Las pruebas existen: tres papeles.",
+     "composicion": "Debajo de la pregunta, de izquierda a derecha, tres papeles en fila sobre las pruebas de imprenta: un expediente, un vale y una carta con firma. Ocupan el tercio inferior; la pregunta queda arriba.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los tres papeles entran `ligero`, uno por palabra, con 2–6 cuadros de desfase al asentarse, y se quedan. Vuelven en las ESC 3, 1 y 4.",
+     "efecto": "Ninguno. Respiro de 1,5 s con el cuadro terminado.",
+     "sonido": "Tres hojas, una por papel. Sin música.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-07-carpeta-cerrada.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-20-carta-la-fuente.png (prioridad 1, por generar)",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Same desk. Below the slate with the question, three papers land in a row on the lower third: a closed file folder, a single bond certificate, a folded letter with a signature flourish. Small arrows for each entrance. Static camera."
+    }
+   ]
+  },
+  {
+   "s": "s01",
+   "titulo": "Los papeles viejos",
+   "cambia": "De «el guano resolvió las deudas» a «el guano les puso precio a unos papeles que casi no valían nada, y el que iba a firmarlos llegaba debiendo favores».",
+   "intensidad": 2,
+   "espacio": "Empieza en el lugar (mapa y grabado de islas v3) y, con el recorrido de 1.5, pasa a la mesa del expediente, donde se arma el tablero que se acumula hasta el «Entonces».",
+   "entrada": "El mar del gancho se abre a pantalla completa: el espectador ya lo vio en 0.3.",
+   "salida": "Corte L: el tablero completo queda quieto en la pausa de 2 s; la ESC 2 entra con el mismo tablero (misma mesa).",
+   "planos": [
+    {
+     "id": "1.1",
+     "voz": "Perú, hacia mil ochocientos cincuenta. Han pasado casi treinta años desde la independencia y gobierna Ramón Castilla. [PAUSA 1s]",
+     "dur_s": 6.3,
+     "pantalla_s": 6.3,
+     "verbo": "situar",
+     "idea": "Dónde y cuándo: el Perú de 1850, con Castilla.",
+     "composicion": "Mapa de la costa central a pantalla completa, Lima en el tercio izquierdo. Ficha de lugar arriba a la izquierda; ficha de Castilla, con su medallón, abajo a la derecha (presentación en primer plano, 1,8 s, con el mapa desenfocado).",
+     "pantalla": [
+      {
+       "en": "«Perú»",
+       "t": "PERÚ · HACIA 1850",
+       "ficha": true
+      },
+      {
+       "en": "«Ramón Castilla»",
+       "t": "RAMÓN CASTILLA · PRESIDENTE · 1845–1851"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Presentación de personaje (sistema): el medallón sale al centro y a los 1,3 s viaja en arco `pesado` a su ficha.",
+     "efecto": "Mapa sin fronteras de 1850.",
+     "sonido": "Mar y aves (corte J). Sin música.",
+     "piezas": [
+      "Mapa",
+      "Ficha",
+      "medallon-castilla.png (prioridad 1, por generar; [VERIFICAR] licencia)",
+      "diseno/recursos-escena01/svg/1a-localizacion/1a-mapa-costa-central.svg"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of a simple coastal map of central Peru drawn in engraving style, coastline only, a dot for a city on the left third. Center: an oval portrait medallion with a blank face, large, background blurred; a curved arrow shows it flying to the lower right corner onto a blank cardboard label strip. Static camera."
+    },
+    {
+     "id": "1.2",
+     "voz": "Frente a Pisco están las islas de Chincha, cubiertas de guano. Como vimos en el episodio anterior, en Gran Bretaña lo compran como abono. [PAUSA 1s]",
+     "dur_s": 8.5,
+     "pantalla_s": 8.5,
+     "verbo": "ir",
+     "idea": "Las islas del guano, frente a Pisco; Gran Bretaña lo compra.",
+     "composicion": "La cámara viaja de Lima al sur y frena sobre Chincha, que queda en el centro; el mapa se funde con el grabado de las islas v3. Con «abono», la ficha del Ep. 2 entra chica en la esquina superior derecha.",
+     "pantalla": [
+      {
+       "en": "«Chincha»",
+       "t": "ISLAS DE CHINCHA · FRENTE A PISCO"
+      },
+      {
+       "en": "«abono»",
+       "t": "CONSIGNATARIO · VENDE EL GUANO DEL ESTADO · ADELANTA PLATA",
+       "ficha": true
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "Ir al lugar que nombra la voz: de Lima a Chincha. Arranca despacio, viaja y frena (`pesado`) sobre el localizador."
+     },
+     "movimiento": "Mientras la cámara viaja, nada más se mueve. La ficha del consignatario entra `natural` cuando la cámara ya frenó: es un recordatorio, no una presentación.",
+     "efecto": "Localizador de Chincha con su pulso; lo recorrido se enciende.",
+     "sonido": "Mar y aves; un tic al pasar Pisco. Sin música.",
+     "piezas": [
+      "Mapa",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-islas.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-limpio-chincha.png",
+      "Ficha",
+      "base: lámina 1A"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Map of the Peruvian central coast; a dotted travel line runs from a city south to a cluster of small islands offshore, ending in a soft circle. Dolly arrow along the coast, then the islands rendered as an engraving with birds. A small blank cardboard label strip in the upper right corner."
+    },
+    {
+     "id": "1.3",
+     "voz": "Sacarlo exige mucho trabajo. En las islas hay jornaleros libres, pero también presos, personas esclavizadas y trabajadores chinos sometidos a trabajo forzoso. [PAUSA 2s: el cargamento sube al barco, sin voz]",
+     "dur_s": 8.9,
+     "pantalla_s": 8.9,
+     "verbo": "mostrar",
+     "idea": "Sacar el guano exige trabajo, y no siempre libre.",
+     "composicion": "Plano general del grabado de las islas: trabajadores en el tercio inferior, de espaldas o de perfil y a escala de grupo; el barco en el tercio derecho. Ningún rótulo sobre una figura: el aspecto no documenta la condición de nadie.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Extracción, llenado y embarque sobre la misma ilustración, `natural`. En la pausa sin voz, los sacos suben al barco; la cámara está quieta.",
+     "efecto": "Ninguno. Nada de cadenas, precios ni gestos de sufrimiento teatral.",
+     "sonido": "`ep3-recorrido`, primer bloque (piano y claves), protagonista en la pausa sin voz: prompt escrito, sin generar. Pala y sacos en la pausa.",
+     "piezas": [
+      "trabajador-grupo-1-pala.png",
+      "trabajador-grupo-2-saco-sombrero.png",
+      "trabajador-grupo-4-carretilla.png",
+      "trabajadores-grupo-fondo.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-01-saco-guano-abierto.png",
+      "base: lámina 1B"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide engraving-like view of a rocky guano island: small groups of workers seen from behind or in profile, shovels and sacks, at group scale in the lower third; a sailing ship on the right third with a gangway, sacks moving up it. No individual faces. Static camera."
+    },
+    {
+     "id": "1.4",
+     "voz": "Con la plata del guano, el Estado ya había arreglado su deuda de Londres.",
+     "dur_s": 4.4,
+     "pantalla_s": 4.4,
+     "verbo": "recordar",
+     "idea": "El guano ya pagó la deuda de afuera.",
+     "composicion": "Corte a la mesa. Diagrama 1C chico en el centro (venta → adelanto → Estado). En el tercio derecho, una carpeta recibe el sello y sale del cuadro hacia la derecha: Londres está a la derecha (vuelve en la ESC 7).",
+     "pantalla": [
+      {
+       "en": "«Londres»",
+       "t": "ARREGLADA · 1849"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El diagrama pasa `natural` en dos segundos: ya se vio en el Ep. 2. El sello cae desde arriba (se pasa apenas de tamaño y vuelve) y la carpeta sale `pesado` a la derecha.",
+     "efecto": "Sello seco.",
+     "sonido": "Entra `ep3-respiro` con «Con la plata del guano» (presente): prompt escrito, sin generar. Golpe de sello.",
+     "piezas": [
+      "Sello",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-07-carpeta-cerrada.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-08-estado.png",
+      "base: lámina 1C"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk. A tiny three-step diagram of paper cards connected by arrows in the center. On the right, a closed folder with a round stamp landing on it, then an arrow pushing the folder out of frame to the right. Static camera."
+    },
+    {
+     "id": "1.5",
+     "voz": "Ahora podía atender la de adentro: lo que les debía a sus propios ciudadanos desde la guerra de independencia, y a veces desde la colonia. [PAUSA 1s]",
+     "dur_s": 8.8,
+     "pantalla_s": 8.8,
+     "verbo": "pasar",
+     "idea": "De la deuda de afuera a la deuda de adentro.",
+     "composicion": "La cámara sigue el ingreso del Estado hacia la izquierda y descubre una carpeta de reclamos gruesa en el tercio izquierdo, que queda como foco; el diagrama sale por la derecha.",
+     "pantalla": [
+      {
+       "en": "«de adentro»",
+       "t": "DEUDA INTERNA · DESDE LA INDEPENDENCIA, A VECES DESDE LA COLONIA"
+      }
+     ],
+     "camara": {
+      "tipo": "paneo",
+      "motivo": "Lo que dice la voz: de la plata de afuera a la deuda de adentro. Paneo a la izquierda `pesado`, sigue la flecha del ingreso y frena en la carpeta."
+     },
+     "movimiento": "Mientras la cámara se mueve, la carpeta está quieta; al frenar, se abre apenas `natural`.",
+     "efecto": "Ninguno.",
+     "sonido": "`ep3-respiro`, presente. Una hoja al abrirse la carpeta.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-07-carpeta-abierta.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-03-folio-reclamo-pestana-roja.png",
+      "base: lámina 1D"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk. Pan arrow from right to left following a thin arrow line on the table, ending at a thick open folder of old claims on the left third, papers frayed. The small diagram exiting on the right edge."
+    },
+    {
+     "id": "1.6",
+     "voz": "Esa deuda tenía orígenes distintos. Un comerciante, por ejemplo, le había prestado dinero al gobierno en un apuro.",
+     "dur_s": 5.6,
+     "pantalla_s": 5.6,
+     "verbo": "ejemplificar",
+     "idea": "Un reclamo puede ser un préstamo.",
+     "composicion": "La carpeta queda al centro-izquierda. Del lado izquierdo sale el primer reclamo: el comerciante (figura de función, no persona real) con su folio; foco en él.",
+     "pantalla": [
+      {
+       "en": "«comerciante»",
+       "t": "EJEMPLO · PRÉSTAMO AL GOBIERNO"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El folio sale de la carpeta `natural`; la figura entra detrás, sin gesto.",
+     "efecto": "Ninguno.",
+     "sonido": "`ep3-respiro`. Hoja.",
+     "piezas": [
+      "reclamante-a-ofrece-folio.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-03-folio-reclamo-pestana-roja.png",
+      "base: lámina 2A"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot over the desk: from an open folder, a claim paper slides out to the left; behind it, an engraved generic merchant figure offering the paper, seen at three quarters, simple features. Static camera."
+    },
+    {
+     "id": "1.7",
+     "voz": "Un hacendado reclamaba el ganado y las cosechas que se habían llevado para mantener a las tropas. [PAUSA 1,2s]",
+     "dur_s": 6.5,
+     "pantalla_s": 6.5,
+     "verbo": "agrupar",
+     "idea": "O un bien tomado por las tropas; los dos son deuda interna.",
+     "composicion": "El segundo reclamo entra a la derecha del primero. Al final, los dos quedan juntos bajo una tira de cartón en el tercio superior.",
+     "pantalla": [
+      {
+       "en": "«hacendado»",
+       "t": "EJEMPLO · GANADO Y COSECHAS TOMADOS PARA LAS TROPAS"
+      },
+      {
+       "en": "en la pausa",
+       "t": "DEUDA INTERNA"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El folio del hacendado entra `natural`; en la pausa, la tira cae `natural` y los dos folios se acercan un poco bajo ella.",
+     "efecto": "Ninguno.",
+     "sonido": "`ep3-respiro`. Hoja.",
+     "piezas": [
+      "reclamante-b-recibe-pago.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-03-folio-reclamo-pestana-roja.png",
+      "base: lámina 2A"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Same desk. Two claim papers side by side, left and right of center, each with a small generic figure; above them a blank cardboard label strip lands, grouping both. Static camera."
+    },
+    {
+     "id": "1.8",
+     "voz": "En mil ochocientos cincuenta, durante el gobierno de Castilla, se dio una ley para ordenarla: revisar cada reclamo, decidir cuánto valía y empezar a pagarlo. A esa operación se le llamó consolidación. [PAUSA 1s]",
+     "dur_s": 11.0,
+     "pantalla_s": 11.0,
+     "verbo": "ordenar",
+     "idea": "La ley de 1850 ordena la deuda: eso es la consolidación.",
+     "composicion": "La hoja de la ley entra en el tercio derecho; un reclamo pasa de «presentado» a «reconocido» en el centro. Con «consolidación», en la pizarra de mano del borde izquierdo se escribe el primer renglón del tablero, que se queda.",
+     "pantalla": [
+      {
+       "en": "«En mil ochocientos cincuenta»",
+       "t": "LEY DEL 16 DE MARZO DE 1850",
+       "ficha": true
+      },
+      {
+       "en": "«revisar cada reclamo»",
+       "t": "PRESENTADO → RECONOCIDO"
+      },
+      {
+       "en": "«consolidación»",
+       "t": "CONSOLIDAR: RECONOCER UN RECLAMO VIEJO Y DARLE UN VALE"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La pluma tacha «presentado» y escribe «reconocido» `ligero`. La tiza escribe en un solo trazo seguido.",
+     "efecto": "Ninguno.",
+     "sonido": "`ep3-respiro`. La pluma en «revisar cada reclamo»; la tiza.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-08-libro-ley-abierto.png",
+      "obj-18-hoja-ley.png (prioridad 1, por generar)",
+      "Pluma",
+      "Pizarra",
+      "Tiza",
+      "base: lámina 2B"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk. A sheet of law on the right third; at center a claim paper with a pen crossing out one stamp area and writing another. At the left edge, a small slate with one chalk line of scribbles. Static camera."
+    },
+    {
+     "id": "1.9",
+     "voz": "Cuando un reclamo se aprobaba, el acreedor recibía un vale: un papel en el que el Estado se comprometía a pagarle esa suma, con intereses. [PAUSA 0,6s]",
+     "dur_s": 8.4,
+     "pantalla_s": 8.4,
+     "verbo": "definir",
+     "idea": "Qué es un vale.",
+     "composicion": "Plano medio: el vale solo, grande, al centro, quieto. Las monedas quedan aparte en el tercio inferior derecho, separadas por aire: el vale no es efectivo.",
+     "pantalla": [
+      {
+       "en": "«un vale»",
+       "t": "OBLIGACIÓN DEL ESTADO"
+      },
+      {
+       "en": "«con intereses»",
+       "t": "6 % DE INTERÉS · [VERIFICAR] si es anual"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El vale entra `pesado` y se queda. Nada más se mueve.",
+     "efecto": "Ninguno.",
+     "sonido": "`ep3-respiro`. Hoja.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "base: lámina 2C"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot top-down: one large bond certificate centered, ornate border, blank fields. In the lower right, a small separate heap of coins with empty space between them. Static camera."
+    },
+    {
+     "id": "1.10",
+     "voz": "No era plata en la mano, sino una promesa de pago, y esa promesa se podía vender. [PAUSA 1,2s]",
+     "dur_s": 6.5,
+     "pantalla_s": 6.5,
+     "verbo": "circular",
+     "idea": "El vale se puede vender.",
+     "composicion": "El vale en el centro. Dos manos sin cara: una a la izquierda que lo entrega, otra a la derecha que lo recibe. El vale termina en el tercio derecho.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Con «se podía vender», el vale cambia de mano una vez, `ligero`, en arco.",
+     "efecto": "Ninguno.",
+     "sonido": "`ep3-respiro`. Un papel seco cuando el vale cambia de mano.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png",
+      "comprador-a-toma-folio.png",
+      "base: lámina 2C"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk. A bond certificate passes in a small arc from a hand at left to a hand at right, curved motion arrow. Hands only, sleeves of the 1850s. Static camera."
+    },
+    {
+     "id": "1.11",
+     "voz": "Antes de mil ochocientos cincuenta, muchos de esos reclamos viejos casi no valían nada. [PAUSA 0,6s]",
+     "dur_s": 5.0,
+     "pantalla_s": 5.0,
+     "verbo": "situar",
+     "idea": "Antes de la ley, los reclamos casi no valían.",
+     "composicion": "Una pila de reclamos viejos en el tercio izquierdo, gris, con polvo; ocupa poco cuadro. El resto de la mesa, vacío y oscuro.",
+     "pantalla": [
+      {
+       "en": "«Antes de mil ochocientos cincuenta»",
+       "t": "ANTES DE 1850"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Nada se mueve: la pila ya está ahí, sin brillo.",
+     "efecto": "Papel desaturado.",
+     "sonido": "`ep3-respiro`, baja.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-03-folio-reclamo-pestana-roja.png",
+      "Papel desaturado en Remotion"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk, mostly empty and dark. On the left third, a dusty, untidy pile of old claim papers, flat grey values, curled corners. Static camera."
+    },
+    {
+     "id": "1.12",
+     "voz": "Pero desde fines de los años cuarenta, antes incluso de la ley, algunos ya se iban garantizando con vales. [PAUSA 1,2s]",
+     "dur_s": 7.1,
+     "respiro": 2,
+     "pantalla_s": 9.1,
+     "verbo": "valorizar",
+     "idea": "Algunos reclamos empezaron a valer antes de la ley.",
+     "composicion": "A dos o tres reclamos de la pila les cae un vale encima, y esos pasan de gris a ocre: son los únicos con color. En la pausa, en la pizarra del borde izquierdo, la cita de Quiroz debajo del primer renglón.",
+     "pantalla": [
+      {
+       "en": "«fines de los años cuarenta»",
+       "t": "DESDE FINES DE LOS AÑOS 1840 · ANTES DE LA LEY"
+      },
+      {
+       "en": "en la pausa",
+       "t": "«EL TOQUE DE MIDAS DE LA CONSOLIDACIÓN» · Q, p. 170"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los vales caen `natural` sobre los reclamos y asientan (papel 0,025); el color sube `natural`. No se dibuja oro: el brillo lo pone el papel.",
+     "efecto": "Respiro de montaje de 2 s para leer la cita (49 caracteres).",
+     "sonido": "`ep3-respiro`; tiza.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-03-folio-reclamo-pestana-roja.png",
+      "Tiza"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Same dusty pile on the left. Two or three bond certificates drop onto a few claims, which are the only papers touched by ochre. At the far left edge, the slate with a second line of chalk scribble. Static camera."
+    },
+    {
+     "id": "1.13",
+     "voz": "En mil ochocientos cincuenta y uno llegó a la presidencia José Rufino Echenique. Era uno de los oficiales premiados del episodio anterior. [PAUSA 1s]",
+     "dur_s": 7.9,
+     "pantalla_s": 7.9,
+     "verbo": "presentar",
+     "idea": "Llega Echenique, un oficial premiado en el Ep. 2.",
+     "composicion": "Plano nuevo (antes en 3C). Presentación en primer plano: medallón grande al centro, mesa desenfocada. Después, el medallón se asienta en el tercio derecho del tablero, con la tarjeta del Ep. 2 detrás, corrida hacia la izquierda.",
+     "pantalla": [
+      {
+       "en": "«José Rufino Echenique»",
+       "t": "JOSÉ RUFINO ECHENIQUE · PRESIDENTE · 1851–1855"
+      },
+      {
+       "en": "«premiados»",
+       "t": "OFICIALES PREMIADOS CON BIENES CONFISCADOS · EP. 2",
+       "ficha": true
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Presentación (sistema): 1,8 s; a los 1,3 s el medallón viaja en arco `pesado` a su lugar en el tablero. La tarjeta del Ep. 2 se desliza detrás `natural`: es el hilo sembrado allá.",
+     "efecto": "Desenfoque y oscurecido del 35 % de la mesa solo durante la presentación.",
+     "sonido": "`ep3-respiro`. Hoja de la tarjeta.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
+      "Tarjeta",
+      "Ficha"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Center: a large oval portrait medallion with a blank face, sharp, over a blurred dark desk. Curved arrow carrying it to the right third, where a small blank cardboard label strip waits; behind it, a second card slides in at an angle. Static camera."
+    },
+    {
+     "id": "1.14",
+     "voz": "Según Quiroz, había gastado en ganar la elección mucho más de lo que podía ganar como presidente. [PAUSA 0,6s]",
+     "dur_s": 5.9,
+     "pantalla_s": 5.9,
+     "verbo": "endeudar",
+     "idea": "Llegó gastado: la elección le costó más de lo que ganaría.",
+     "composicion": "Bajo el medallón de Echenique, dos columnas de papel sin cifras: la de la izquierda (lo que gastó) alta, la de la derecha (lo que ganaría) baja. Es una comparación cualitativa y lo dice el rótulo.",
+     "pantalla": [
+      {
+       "en": "«mucho más»",
+       "t": "GASTO EN LA ELECCIÓN > SUELDO DE PRESIDENTE · SIN CIFRAS · Q, p. 168"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Las dos columnas suben `natural` a la vez y frenan; la alta tarda más.",
+     "efecto": "Diagrama cualitativo, sin escala.",
+     "sonido": "`ep3-respiro`.",
+     "piezas": [
+      "BarraUnidades (cualitativo)",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Close on the right third of the desk: the blank-faced oval medallion, and below it two paper stacks, a tall one on the left and a short one on the right, no numbers. Static camera."
+    },
+    {
+     "id": "1.15",
+     "voz": "Y según un diplomático estadounidense, las casas del guano buscaban asegurarse la influencia del nuevo presidente con préstamos personales. [PAUSA 1,2s]",
+     "dur_s": 7.1,
+     "pantalla_s": 7.1,
+     "verbo": "atar",
+     "idea": "Las casas del guano le prestan para tenerlo de su lado.",
+     "composicion": "La cita entra como tarjeta en el tercio izquierdo del tablero; del medallón de Echenique sale un hilo hacia la ficha del consignatario (de 1.2), que vuelve a encenderse. El medallón queda a la derecha.",
+     "pantalla": [
+      {
+       "en": "«un diplomático estadounidense»",
+       "t": "«ASEGURAR LA INFLUENCIA DEL NUEVO PRESIDENTE MEDIANTE PRÉSTAMOS PERSONALES» · J. RANDOLPH CLAY, SEGÚN Q, p. 168"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tarjeta entra `natural`; el hilo se dibuja `ligero` del consignatario al medallón.",
+     "efecto": "La cita queda hasta el «Entonces» (6,5 s de lectura a 17 caracteres por segundo: la tarjeta sigue a la vista en 1.16).",
+     "sonido": "`ep3-respiro`. Hoja.",
+     "piezas": [
+      "Tarjeta",
+      "Ficha",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Desk tableau: on the left third a quotation card with illegible lines; a thin thread drawn from a small label card in the corner to the blank oval medallion on the right. Static camera."
+    },
+    {
+     "id": "1.16",
+     "voz": "Entonces, había reclamos viejos, una ley para pagarlos, vales que se vendían y un presidente que las casas del guano querían de su lado. [PAUSA 2s]",
+     "dur_s": 9.5,
+     "pantalla_s": 9.5,
+     "verbo": "recapitular",
+     "idea": "El tablero completo antes del negocio.",
+     "composicion": "La cámara se abre y queda el tablero entero, en fila de izquierda a derecha: reclamos, ley, vale, Echenique; la carpeta sellada asoma en el borde derecho. La pizarra de mano, con sus dos renglones, en el borde izquierdo.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "apertura",
+      "motivo": "Juntar lo dicho (CLAUDE §8): abrir hasta ver el tablero completo mientras la voz enumera; frena `pesado` y queda quieta en la pausa."
+     },
+     "movimiento": "Mientras la cámara se abre, nada se mueve; cada pieza se enciende un instante cuando la voz la nombra.",
+     "efecto": "Encendido breve por pieza.",
+     "sonido": "`ep3-respiro`, que sostiene la pausa de 2 s y se apaga.",
+     "piezas": [
+      "todas las de la escena"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide top-down view of the whole desk: from left to right a slate with chalk lines, a pile of claims, a law sheet, a bond, an oval medallion with a blank face; a stamped folder at the right edge. Zoom-out arrows at the corners, then hold."
+    }
+   ]
+  },
+  {
+   "s": "s02",
+   "titulo": "La ley de los dos huecos",
+   "cambia": "De «pagar las deudas es una buena idea» a «una buena idea con dos huecos, y lo que entró por ellos tiene un nombre: corrupción».",
+   "intensidad": 3,
+   "espacio": "La mesa: el circuito de papeles a la derecha, la pizarra de mano a la izquierda. Un paneo a la izquierda lleva del caso al concepto.",
+   "entrada": "Desde el tablero de la ESC 1, la ley sube al centro.",
+   "salida": "Corte J: la carpeta de Novoa baja sobre el circuito; el sonido de la hoja entra antes.",
+   "planos": [
+    {
+     "id": "2.1",
+     "voz": "La idea de la consolidación era buena, y Quiroz lo reconoce: un Estado que paga lo que debe recupera la confianza de quienes podrían prestarle.",
+     "dur_s": 7.8,
+     "pantalla_s": 7.8,
+     "verbo": "justificar",
+     "idea": "La idea era buena: pagar devuelve la confianza.",
+     "composicion": "El edificio del Estado en el tercio derecho; un comerciante (figura de función) entra por la izquierda y se acerca. Foco en el espacio entre los dos, que se acorta.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El comerciante se acerca `natural`: es el crédito que vuelve.",
+     "efecto": "Ninguno.",
+     "sonido": "Entra `ep3-tension`, primer bloque (presente): prompt escrito, sin generar.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-08-estado.png",
+      "reclamante-a-ofrece-folio.png",
+      "base: lámina 5A.1"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Desk tableau: a small engraved government building on the right third; a merchant figure on the left walks toward it, arrow shortening the gap. Static camera."
+    },
+    {
+     "id": "2.2",
+     "voz": "Para él, la consolidación fue un fundamento del crédito público moderno en el Perú. [PAUSA 1,2s]",
+     "dur_s": 5.6,
+     "pantalla_s": 5.6,
+     "verbo": "citar",
+     "idea": "Para Quiroz, fue un fundamento del crédito moderno.",
+     "composicion": "Sobre el edificio del Estado, una tira de cartón con la cita; el comerciante ya está junto a la puerta. El conjunto queda en el tercio derecho, la izquierda libre para la ley que sigue.",
+     "pantalla": [
+      {
+       "en": "«fundamento»",
+       "t": "«FUNDAMENTO IMPORTANTE DEL CRÉDITO PÚBLICO MODERNO» · Q, p. 169"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tira cae `natural` y se queda.",
+     "efecto": "Cita textual: admitida aunque la voz la parafrasee.",
+     "sonido": "`ep3-tension`.",
+     "piezas": [
+      "Tarjeta",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-08-estado.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Same tableau: the merchant now beside the building door; a blank cardboard label strip settles above the roof. Left half of the frame empty. Static camera."
+    },
+    {
+     "id": "2.3",
+     "voz": "Pero la ley tenía dos huecos, según Quiroz. No tenía reglas claras para los reclamos mal sustentados, ni para vender o traspasar un vale. [PAUSA 1s]",
+     "dur_s": 8.5,
+     "pantalla_s": 8.5,
+     "verbo": "señalar",
+     "idea": "La ley tenía dos huecos.",
+     "composicion": "Plano medio de la hoja de la ley, al centro. Dos renglones vacíos, uno arriba y otro abajo, que el corrector encierra.",
+     "pantalla": [
+      {
+       "en": "«mal sustentados»",
+       "t": "RECLAMOS MAL SUSTENTADOS"
+      },
+      {
+       "en": "«traspasar»",
+       "t": "TRASPASO"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El corrector encierra cada renglón `ligero`, uno con cada frase.",
+     "efecto": "Rojo de corrector.",
+     "sonido": "`ep3-tension`. Pluma.",
+     "piezas": [
+      "obj-18-hoja-ley.png (prioridad 1, por generar)",
+      "TrazoRojo"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a law sheet centered on the desk; two empty ruled lines circled by a quick pen loop, one near the top, one near the bottom. One small red mark."
+    },
+    {
+     "id": "2.4",
+     "voz": "Por esos huecos entró el negocio. Los especuladores compraban reclamos viejos muy barato y luego negociaban que el Estado los reconociera por un valor muchas veces mayor. [PAUSA 1s]",
+     "dur_s": 9.4,
+     "respiro": 1.5,
+     "pantalla_s": 10.9,
+     "verbo": "comparar",
+     "idea": "Comprar barato, hacer reconocer por mucho más.",
+     "composicion": "El mismo reclamo pasa del reclamante (izquierda) al comprador (centro). Debajo, dos columnas: «precio de compra» baja a la izquierda, «valor reconocido» alta a la derecha. La diferencia de alturas es el foco.",
+     "pantalla": [
+      {
+       "en": "«muy barato»",
+       "t": "PRECIO DE COMPRA"
+      },
+      {
+       "en": "«muchas veces mayor»",
+       "t": "VALOR RECONOCIDO"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El papel cambia de mano `ligero`; la columna alta sube `pesado`. Sin cifras inventadas.",
+     "efecto": "Respiro de 1,5 s con la comparación quieta.",
+     "sonido": "`ep3-tension`. Papel seco.",
+     "piezas": [
+      "reclamante-b-recibe-pago.png",
+      "comprador-a-toma-folio.png",
+      "comprador-b-entrega-sobre.png",
+      "BarraUnidades (cualitativo)",
+      "base: lámina 2D"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Desk tableau: a claim paper passes from a figure on the left to a figure at center. Below, two paper columns without numbers, a short one on the left and a tall one on the right. Static camera."
+    },
+    {
+     "id": "2.5",
+     "voz": "Para lograrlo había ayuda. Algunos capitalistas movían los expedientes a cambio de comisiones, y algunos funcionarios prometían un reconocimiento privilegiado a cambio de participaciones y comisiones ilegales. [PAUSA 0,6s]",
+     "dur_s": 9.0,
+     "pantalla_s": 9.0,
+     "verbo": "distinguir",
+     "idea": "El intermediario y el funcionario; lo ilegal es el acuerdo.",
+     "composicion": "Entran el intermediario (centro-derecha) y el funcionario (tercio derecho), cada uno con su tira de función. El acuerdo ilegal se rotula; no se dibuja un pago.",
+     "pantalla": [
+      {
+       "en": "«capitalistas»",
+       "t": "INTERMEDIARIO · MUEVE EL EXPEDIENTE POR COMISIÓN"
+      },
+      {
+       "en": "«funcionarios»",
+       "t": "FUNCIONARIO · RECONOCIMIENTO PRIVILEGIADO"
+      },
+      {
+       "en": "«ilegales»",
+       "t": "PARTICIPACIONES Y COMISIONES ILEGALES"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Cada figura entra `natural` con su palabra. La tira de «ilegales» se subraya en rojo.",
+     "efecto": "Máximo dos rótulos a la vez: la tira del intermediario se retira cuando entra la de «ilegales».",
+     "sonido": "`ep3-tension`.",
+     "piezas": [
+      "intermediario-explica-tramite.png",
+      "funcionario-revisa-reclamo.png",
+      "TrazoRojo",
+      "base: lámina 2E"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Desk tableau continuing to the right: a broker figure explaining a file at center-right, an official at a small desk on the right third reviewing it; blank cardboard label strips under each; one strip underlined. Static camera. One small red mark."
+    },
+    {
+     "id": "2.6",
+     "voz": "También se falsificaron documentos y firmas, y se sobornó a empleados del gobierno. [PAUSA 1s]",
+     "dur_s": 5.1,
+     "pantalla_s": 5.1,
+     "verbo": "falsificar",
+     "idea": "También hubo firmas falsas y sobornos.",
+     "composicion": "Detalle: una firma en el tercio izquierdo y su calco que se superpone; el corrector la tacha.",
+     "pantalla": [
+      {
+       "en": "«sobornó»",
+       "t": "«SE SOBORNÓ A LOS EMPLEADOS DEL GOBIERNO» · Q, p. 171"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La firma se calca `ligero` sobre otra; la tachadura entra cuando el calco termina.",
+     "efecto": "Rojo de corrector.",
+     "sonido": "`ep3-tension`. Pluma que raspa.",
+     "piezas": [
+      "Pluma",
+      "TrazoRojo",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Close-up detail: a signature flourish on a sheet, and a second traced copy sliding over it slightly offset; one quick strike-through across the copy. One small red mark."
+    },
+    {
+     "id": "2.7",
+     "voz": "Entonces, un reclamo podía pasar por cuatro manos: alguien vende barato, otro compra, un tercero mueve el expediente y un funcionario lo aprueba. [PAUSA 2,5s]",
+     "dur_s": 9.7,
+     "pantalla_s": 9.7,
+     "verbo": "recapitular",
+     "idea": "Las cuatro manos de un reclamo.",
+     "composicion": "El circuito completo, de izquierda a derecha: reclamante, comprador, intermediario, funcionario, unidos por flechas. Queda en los dos tercios de la derecha del cuadro: la izquierda se reserva para la pizarra.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "apertura",
+      "motivo": "Juntar lo dicho: abrir hasta ver las cuatro manos mientras la voz las cuenta; frena `pesado` y queda quieta en la pausa de 2,5 s."
+     },
+     "movimiento": "Una mano se enciende con cada verbo; las flechas ya están.",
+     "efecto": "Encendido por mano.",
+     "sonido": "Un tic por cada mano; `ep3-tension` sostiene la pausa.",
+     "piezas": [
+      "las cuatro figuras de la escena",
+      "base: lámina 2F"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide top-down tableau: four small figures in a row from left to right, linked by arrows, a paper moving along them; empty space on the left quarter. Zoom-out arrows at corners, then hold."
+    },
+    {
+     "id": "2.8",
+     "voz": "A eso Quiroz le da un nombre preciso. Para él, la corrupción es el mal uso del poder público por camarillas de funcionarios, coludidas con intereses privados. [PAUSA 0,6s]",
+     "dur_s": 9.0,
+     "pantalla_s": 9.0,
+     "verbo": "definir",
+     "idea": "Ese circuito tiene nombre: corrupción. Quiénes.",
+     "composicion": "La pizarra de mano llena los dos tercios de la izquierda; el circuito queda visible y atenuado a la derecha. Primer renglón de tiza arriba.",
+     "pantalla": [
+      {
+       "en": "«camarillas»",
+       "t": "QUIÉNES: CAMARILLAS + INTERESES PRIVADOS"
+      }
+     ],
+     "camara": {
+      "tipo": "paneo",
+      "motivo": "Del caso al concepto: paneo a la izquierda `pesado`, siguiendo la flecha del funcionario hasta la pizarra (DIRECCION §2.11)."
+     },
+     "movimiento": "Mientras la cámara se mueve, nada más se mueve; la tiza escribe cuando la cámara frena.",
+     "efecto": "Solo brilla el renglón que se nombra.",
+     "sonido": "`ep3-tension`. Tiza.",
+     "piezas": [
+      "Pizarra",
+      "CapasTiza"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Pan arrow to the left: the slate now fills the left two thirds, one line of chalk scribble at the top; the four-figure circuit faded on the right third."
+    },
+    {
+     "id": "2.9",
+     "voz": "Buscan ventajas económicas o políticas: desvían recursos públicos y tuercen las políticas del Estado y sus instituciones, contra el desarrollo de la sociedad. [PAUSA 1s]",
+     "dur_s": 8.2,
+     "pantalla_s": 8.2,
+     "verbo": "definir",
+     "idea": "Cómo y contra qué.",
+     "composicion": "Segundo y tercer renglón debajo del primero; solo brilla el que se nombra. Debajo, chica, la definición textual completa de la p. 38, para quien ponga pausa.",
+     "pantalla": [
+      {
+       "en": "«desvían»",
+       "t": "CÓMO: DESVÍAN RECURSOS, TUERCEN REGLAS"
+      },
+      {
+       "en": "«desarrollo»",
+       "t": "CONTRA QUÉ: EL DESARROLLO"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tiza escribe `ligero`, un renglón por frase.",
+     "efecto": "Brillo del renglón nombrado.",
+     "sonido": "`ep3-tension`. Tiza.",
+     "piezas": [
+      "Pizarra",
+      "CapasTiza"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Same slate: three chalk lines now, the newest one slightly brighter; tiny dense chalk text at the bottom. Circuit faded on the right. Static camera."
+    },
+    {
+     "id": "2.10",
+     "voz": "No es solo el tosco saqueo de los fondos públicos, como se suele creer. [PAUSA 1,2s]",
+     "dur_s": 5.6,
+     "respiro": 0.8,
+     "pantalla_s": 6.4,
+     "verbo": "cerrar",
+     "idea": "No es solo robar la caja: el mecanismo y su nombre, juntos.",
+     "composicion": "La tiza escribe la cita bajo los tres renglones. La cámara se abre y quedan juntos la pizarra (izquierda) y el circuito (derecha): el mecanismo y su nombre.",
+     "pantalla": [
+      {
+       "en": "«tosco saqueo»",
+       "t": "NO SOLO «EL TOSCO SAQUEO DE LOS FONDOS PÚBLICOS» · Q, p. 38"
+      }
+     ],
+     "camara": {
+      "tipo": "apertura",
+      "motivo": "Juntar el mecanismo y su nombre (CLAUDE §8): se abre `natural` y queda quieta en la pausa."
+     },
+     "movimiento": "Tras la apertura, todo quieto. Con el recorte del 29 de noviembre la escena cierra aquí: el respiro de 0,8 s lleva la pausa a 2 s.",
+     "efecto": "Ninguno.",
+     "sonido": "`ep3-tension` sostiene la pausa y baja.",
+     "piezas": [
+      "Pizarra",
+      "Tiza"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide top-down: slate with four chalk lines on the left half, the four-figure circuit on the right half, both fully visible. Zoom-out arrows, then hold."
+    }
+   ]
+  },
+  {
+   "s": "s03",
+   "titulo": "El expediente de Novoa",
+   "cambia": "De «así funcionaba» a «así se aprobó un reclamo que el presidente había dado por vencido».",
+   "intensidad": 5,
+   "espacio": "La mesa del expediente en cenital, desaturada: el sistema de la muestra 16 (E6), sin cambios.",
+   "entrada": "Desde el circuito, la carpeta de Novoa baja a la mesa.",
+   "salida": "La carpeta de Novoa se cierra y queda al borde: la ESC 4 empieza con ella.",
+   "nota": "Todos los planos tienen animatic (muestra 16, E6). Hay que rehacer la voz s03 con el texto de guion-v2 y volver a anclar `linea.ts`: cambian «dos de las cuatro manos», el acuerdo legítimo, «no era el único», la frase de Echenique y la de Torrico.",
+   "planos": [
+    {
+     "id": "3.1",
+     "voz": "Un expediente muestra con nombres y cifras dos de las cuatro manos: el intermediario y el funcionario. [PAUSA 0,6s]",
+     "dur_s": 5.9,
+     "pantalla_s": 5.9,
+     "verbo": "anunciar",
+     "idea": "Un caso real con dos de las cuatro manos.",
+     "composicion": "La carpeta de Novoa entra a la mesa vacía y queda en el tercio izquierdo.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Como en el animatic.",
+     "efecto": "Como en el animatic.",
+     "sonido": "`ep3-tension`, baja. Hoja.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-07-carpeta-abierta.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png"
+     ],
+     "animatic": "16 E6",
+     "animatic_plano": "3.1",
+     "cambio_animatic": "Solo la voz: «dos de esas manos» pasa a «dos de las cuatro manos».",
+     "boceto": null
+    },
+    {
+     "id": "3.2",
+     "voz": "Ignacia Novoa de Arredondo reclamaba el valor de una hacienda expropiada. Entre sus bienes contaba a quinientas personas esclavizadas, y además pedía lo que la hacienda habría dejado de ganar durante treinta y dos años. [PAUSA 1s]",
+     "dur_s": 11.9,
+     "pantalla_s": 11.9,
+     "verbo": "presentar",
+     "idea": "Qué reclamaba Novoa.",
+     "composicion": "Presentación de Novoa (silueta) y folio de la solicitud con el sello del papel sellado; tres renglones editoriales.",
+     "pantalla": [
+      {
+       "en": "«Ignacia Novoa»",
+       "t": "IGNACIA NOVOA DE ARREDONDO · RECLAMANTE"
+      },
+      {
+       "en": "«hacienda»",
+       "t": "HACIENDA EXPROPIADA · 500 PERSONAS ESCLAVIZADAS · LUCRO CESANTE · 32 AÑOS"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Como en el animatic: el renglón de las personas esclavizadas aparece solo y se sostiene.",
+     "efecto": "Como en el animatic.",
+     "sonido": "La música sale con el renglón de las personas esclavizadas.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-novoa.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-16-sello-papel-sellado.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png"
+     ],
+     "animatic": "16 E6",
+     "animatic_plano": "3.1",
+     "boceto": null
+    },
+    {
+     "id": "3.3",
+     "voz": "En el Perú de entonces, la esclavitud era legal: se abolió unos años después. [PAUSA 1,5s]",
+     "dur_s": 5.9,
+     "pantalla_s": 5.9,
+     "verbo": "situar",
+     "idea": "Era legal; se abolió en 1854.",
+     "composicion": "Ficha pequeña de la abolición junto al folio.",
+     "pantalla": [
+      {
+       "en": "«se abolió»",
+       "t": "ABOLICIÓN · DECRETO DE HUANCAYO · 3 DE DICIEMBRE DE 1854",
+       "ficha": true
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Como en el animatic.",
+     "efecto": "Como en el animatic.",
+     "sonido": "Sin música.",
+     "piezas": [
+      "Ficha"
+     ],
+     "animatic": "16 E6",
+     "animatic_plano": "3.1",
+     "boceto": null
+    },
+    {
+     "id": "3.4",
+     "voz": "Su intermediario era Domingo Elías, uno de los capitalistas más importantes del país. Gestionaba el reclamo a cambio de una comisión, en un acuerdo que Quiroz considera legítimo. Y no era el único reclamo que movía. [PAUSA 0,6s]",
+     "dur_s": 11.8,
+     "pantalla_s": 11.8,
+     "verbo": "presentar",
+     "idea": "Elías gestiona por comisión, legítima, y no solo este reclamo.",
+     "composicion": "Como en el animatic: presentación de Elías y su carta en el tercio derecho. Nuevo: con «no era el único», detrás del expediente de Novoa asoman, desenfocados, dos lomos de carpeta sin nombre, en el borde superior izquierdo.",
+     "pantalla": [
+      {
+       "en": "«Domingo Elías»",
+       "t": "DOMINGO ELÍAS · INTERMEDIARIO"
+      },
+      {
+       "en": "«legítimo»",
+       "t": "ACUERDO LEGÍTIMO, SEGÚN QUIROZ · Q, p. 171"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los lomos se deslizan `natural` desde fuera del cuadro y quedan desenfocados: se siembran para la ESC 4 y el Ep. 4.",
+     "efecto": "Desenfoque de los lomos (no compiten con la carta).",
+     "sonido": "Hoja.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-13-carta-elias.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-07-carpeta-cerrada.png ×2"
+     ],
+     "animatic": "16 E6",
+     "animatic_plano": "3.2",
+     "cambio_animatic": "Dos frases nuevas en la voz y los dos lomos detrás del expediente.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk, desaturated: an open claim folder on the left third, a merchant's letter on the right third with a small blank-faced oval medallion and a blank cardboard label strip. Behind the folder, at the top left edge, two blurred spines of other closed folders sliding in. Static camera."
+    },
+    {
+     "id": "3.5",
+     "voz": "En mil ochocientos cincuenta y dos intentó que el gobierno lo aprobara por quinientos mil a seiscientos mil pesos. Para sí esperaba doscientos mil. [PAUSA 1s]",
+     "dur_s": 8.5,
+     "pantalla_s": 8.5,
+     "verbo": "pedir",
+     "idea": "Lo que pedía Elías y lo que esperaba para sí.",
+     "composicion": "Como en el animatic: el intervalo en la carta, con la conversión debajo de esa línea y la comisión más chica.",
+     "pantalla": [
+      {
+       "en": "«quinientos mil»",
+       "t": "ELÍAS PIDE: DE 500 000 A 600 000 PESOS"
+      },
+      {
+       "en": "«quinientos mil»",
+       "t": "≈ 70–85 MILLONES DE SOLES DE HOY*"
+      },
+      {
+       "en": "«doscientos mil»",
+       "t": "SU COMISIÓN ESPERADA: 200 000 PESOS"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Como en el animatic.",
+     "efecto": "Como en el animatic.",
+     "sonido": "Hoja.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-13-carta-elias.png"
+     ],
+     "animatic": "16 E6",
+     "animatic_plano": "3.2",
+     "boceto": null
+    },
+    {
+     "id": "3.6",
+     "voz": "El presidente Echenique respondió que el reclamo estaba fuera de plazo. [PAUSA 1,5s]",
+     "dur_s": 4.9,
+     "pantalla_s": 4.9,
+     "verbo": "frenar",
+     "idea": "El presidente lo da por vencido.",
+     "composicion": "El oficio de Echenique entra al tercio derecho con su etiqueta (medallón chico y nombre corto) y se asienta sobre el expediente; el corrector subraya el plazo. Sin presentación en primer plano: Echenique ya se presentó en 1.13.",
+     "pantalla": [
+      {
+       "en": "«fuera de plazo»",
+       "t": "FUERA DE PLAZO"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El oficio entra `pesado` con la etiqueta ya puesta; tras 0,5 s de quietud, el subrayado rojo. El documento se detiene.",
+     "efecto": "Rojo de corrector.",
+     "sonido": "`ep3-golpe` entra muy baja desde «fuera de plazo»: prompt escrito, sin generar.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-14-oficio-echenique.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
+      "TrazoRojo"
+     ],
+     "animatic": "16 E6",
+     "animatic_plano": "3.3",
+     "cambio_animatic": "Cambia el plano 3C del animatic: la escena de Echenique pasó al comienzo (1.13), así que aquí se quita la presentación en primer plano de la versión F (1,8 s con la mesa desenfocada, en «José» a los 45,92 s de la voz vieja) y el oficio entra directamente con su etiqueta. La voz se acorta: sale «El presidente ya era José Rufino Echenique, que había sucedido a Castilla».",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desaturated desk: an official letter slides in from the right and settles over the open claim folder; a small blank-faced oval medallion on its blank cardboard label strip. A short underline under one line of the letter. Static camera, no blur. One small red mark."
+    },
+    {
+     "id": "3.7",
+     "voz": "Días después, el reclamo se aprobó. [PAUSA 0,8s] Por novecientos cuarenta y ocho mil quinientos pesos en vales. [SILENCIO 2s]",
+     "dur_s": 7.8,
+     "respiro": 1,
+     "pantalla_s": 8.8,
+     "verbo": "revelar",
+     "idea": "Días después se aprueba: 948 500 pesos en vales.",
+     "composicion": "Excepción reservada: la mesa se vacía en «Días después»; con la cifra, el vale entra solo al centro y se queda quieto.",
+     "pantalla": [
+      {
+       "en": "«novecientos cuarenta y ocho mil quinientos»",
+       "t": "948 500 PESOS EN VALES"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Como en el animatic: entra `pesado`, sin halo, y no se mueve más.",
+     "efecto": "Un solo papel en cuadro. Respiro de montaje de 1 s.",
+     "sonido": "El único silencio del episodio: absoluto, 2 s más 1 s de montaje.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png"
+     ],
+     "animatic": "16 E6",
+     "animatic_plano": "3.4",
+     "excepcion": true,
+     "boceto": null
+    },
+    {
+     "id": "3.8",
+     "voz": "Era mucho más de lo que había pedido el propio Elías: de una vez y media a casi el doble. [PAUSA 1s]",
+     "dur_s": 7.2,
+     "pantalla_s": 7.2,
+     "verbo": "comparar",
+     "idea": "Mucho más de lo pedido.",
+     "composicion": "Como en el animatic: vuelve la carta de Elías, más abajo, con la etiqueta corta «Elías · lo que pedía».",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Como en el animatic.",
+     "efecto": "Como en el animatic.",
+     "sonido": "`ep3-golpe` vuelve, baja, con «Era mucho más».",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-13-carta-elias.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png"
+     ],
+     "animatic": "16 E6",
+     "animatic_plano": "3.5",
+     "boceto": null
+    },
+    {
+     "id": "3.9",
+     "voz": "Según Quiroz, se aprobó gracias a la participación directa del ministro de Guerra, Juan Crisóstomo Torrico. [PAUSA 0,6s] Torrico le aseguró a Novoa que el reclamo solamente podía aprobarse con su intervención. [PAUSA 1s]",
+     "dur_s": 11.0,
+     "pantalla_s": 11.0,
+     "verbo": "atribuir",
+     "idea": "Torrico intervino y se lo hizo saber a Novoa.",
+     "composicion": "Como en el animatic: presentación de Torrico y su ficha en x 850. Nuevo: con «le aseguró», una línea de la ficha se escribe en tinta debajo del cargo; la ficha crece hacia abajo, sin tocar la etiqueta del vale.",
+     "pantalla": [
+      {
+       "en": "«Juan Crisóstomo Torrico»",
+       "t": "JUAN CRISÓSTOMO TORRICO · MINISTRO DE GUERRA · [VERIFICAR] el cargo en 1852"
+      },
+      {
+       "en": "«le aseguró»",
+       "t": "LE ASEGURÓ A NOVOA QUE «SOLAMENTE PODRÍA SER APROBADO CON SU INTERVENCIÓN» · Q, p. 171"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La línea se escribe en tinta, `ligero`, al ritmo de la voz. La línea empieza fuera de las comillas: son palabras de Quiroz.",
+     "efecto": "Texto en tinta (multiply), como en E5–E6.",
+     "sonido": "`ep3-golpe`, baja. Pluma.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-torrico.png",
+      "Ficha",
+      "MaquinaDeEscribir"
+     ],
+     "animatic": "16 E6",
+     "animatic_plano": "3.5",
+     "cambio_animatic": "Frase nueva en la voz y una línea nueva en la ficha de Torrico. El plano 3.5 del animatic queda partido en 3.8 y 3.9.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desaturated desk: bond at center, merchant letter lower left; on the right, a typed card with a small blank-faced oval medallion, and a new line of handwriting being inked beneath the typed lines, pen nib at its end. Static camera."
+    },
+    {
+     "id": "3.10",
+     "voz": "Y Quiroz anota que Novoa probablemente recibió alrededor de ciento ochenta mil pesos, también en vales. [PAUSA 2s]",
+     "dur_s": 7.0,
+     "pantalla_s": 7.0,
+     "verbo": "estimar",
+     "idea": "Lo que Novoa probablemente recibió, de los 948 500.",
+     "composicion": "Como en el animatic: el recibo de Novoa, «su parte».",
+     "pantalla": [
+      {
+       "en": "«ciento ochenta mil»",
+       "t": "PROBABLEMENTE RECIBIÓ ≈ 180 000 DE LOS 948 500, EN VALES"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Como en el animatic.",
+     "efecto": "Como en el animatic.",
+     "sonido": "Hoja.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-15-recibo-novoa.png"
+     ],
+     "animatic": "16 E6",
+     "animatic_plano": "3.6",
+     "boceto": null
+    },
+    {
+     "id": "3.11",
+     "voz": "No sabemos adónde fue cada peso de la diferencia. Lo que sí documenta Quiroz es quién dijo que el reclamo estaba fuera de plazo, quién intervino después y cuánto se terminó aprobando. [PAUSA 2s]",
+     "dur_s": 12.0,
+     "pantalla_s": 12.0,
+     "verbo": "delimitar",
+     "idea": "Lo que no se sabe y lo que sí está documentado.",
+     "composicion": "Como en el animatic: el espacio entre los folios queda vacío; Echenique, Torrico y la cifra se encienden de a uno.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Como en el animatic.",
+     "efecto": "Tres focos sucesivos.",
+     "sonido": "`ep3-golpe` se apaga en la pausa.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png"
+     ],
+     "animatic": "16 E6",
+     "animatic_plano": "3.7",
+     "boceto": null
+    }
+   ]
+  },
+  {
+   "s": "s04",
+   "titulo": "«Me los firmara de preferencia»",
+   "cambia": "De «un caso» a «una red con un mariscal, coroneles y parientes».",
+   "intensidad": 3,
+   "espacio": "La misma mesa cenital de la ESC 3 (sistema de la muestra 16). Las cartas llegan `tenso`; la cámara está quieta mientras entran los papeles.",
+   "entrada": "La carpeta de Novoa se cierra y se corre al borde; detrás, los lomos sembrados en 3.4 se multiplican.",
+   "salida": "Corte L sobre la red completa; la ESC 5 la lleva al archivo.",
+   "planos": [
+    {
+     "id": "4.1",
+     "voz": "Novoa no fue un caso aislado. [PAUSA 0,6s]",
+     "dur_s": 2.5,
+     "pantalla_s": 2.5,
+     "verbo": "ampliar",
+     "idea": "Novoa fue uno de varios.",
+     "composicion": "La carpeta de Novoa, cerrada, en el borde izquierdo. Detrás, los dos lomos de 3.4 se enfocan y aparecen más, en fila hacia la derecha. La mesa queda libre en el centro para las cartas.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La carpeta se cierra `natural`; los lomos se deslizan `natural`, en cascada con 2–6 cuadros de desfase.",
+     "efecto": "Ninguno.",
+     "sonido": "Entra `ep3-tension`, bloque 1 (tensión baja). Hojas.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-07-carpeta-cerrada.png",
+      "obj-26-legajo-atado.png (prioridad 1, por generar)",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desaturated desk: a closed folder at the far left; behind it a row of other closed folders and tied bundles sliding in toward the right, staggered. Center of the desk empty. Static camera."
+    },
+    {
+     "id": "4.2",
+     "voz": "En enero de mil ochocientos cincuenta y dos, el mariscal La Fuente, el del episodio anterior, le escribió al ministro de Hacienda, Manuel de Mendiburu. [PAUSA 0,6s]",
+     "dur_s": 8.4,
+     "pantalla_s": 8.4,
+     "verbo": "presentar",
+     "idea": "Un mariscal le escribe al ministro de Hacienda.",
+     "composicion": "Dos presentaciones seguidas en primer plano: La Fuente y después Mendiburu. Sus medallones se asientan: La Fuente en el tercio izquierdo, Mendiburu en el derecho; entre los dos, el lugar de las cartas.",
+     "pantalla": [
+      {
+       "en": "«La Fuente»",
+       "t": "MARISCAL ANTONIO GUTIÉRREZ DE LA FUENTE · MINISTRO DE GUERRA DE ECHENIQUE «EN ALGÚN MOMENTO» · Q, p. 174"
+      },
+      {
+       "en": "«Mendiburu»",
+       "t": "MANUEL DE MENDIBURU · MINISTRO DE HACIENDA · 1852"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Cada presentación dura 1,8 s y su medallón viaja en arco `pesado` a su lugar. Detrás de La Fuente, la tarjeta del Ep. 2 se desliza y vuelve a irse.",
+     "efecto": "Desenfoque de la mesa solo durante las presentaciones.",
+     "sonido": "`ep3-tension`.",
+     "piezas": [
+      "medallon-la-fuente.png (retrato por buscar; si no hay, medallon-silueta-militar-1850.png)",
+      "medallon-mendiburu.png (prioridad 1, por generar; [VERIFICAR] licencia y época del retrato)",
+      "Tarjeta"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Two beats in one frame: a large oval medallion with a blank face at center over a blurred desk, arrow sending it to the left third; then a second blank-faced medallion, arrow sending it to the right third. Empty space between them."
+    },
+    {
+     "id": "4.3",
+     "voz": "Le pedía firmar unos vales que estaban a nombre de otras dos personas. [PAUSA 0,6s]",
+     "dur_s": 4.7,
+     "pantalla_s": 4.7,
+     "verbo": "pedir",
+     "idea": "La carta de enero: vales a nombre de otros.",
+     "composicion": "La carta del 7 de enero entra entre los dos medallones y ocupa el centro. Transcripción textual en tinta, no facsímil.",
+     "pantalla": [
+      {
+       "en": "al asentarse",
+       "t": "«TIENE U. A LA FIRMA UNOS VALES DE CONSOLIDACIÓN VALOR DE 98,000 PESOS QUE PERTENECEN A DON JUAN DE DIOS CARRIÓN Y D. MAXIMILIANO ALBERTINI…» · LIMA, 7 DE ENERO DE 1852 · Q, n. 121"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La carta llega `tenso` desde la izquierda y frena en seco.",
+     "efecto": "La carta sigue a la vista en 4.4: entre los dos planos hay 11 s para leerla.",
+     "sonido": "Papel seco.",
+     "piezas": [
+      "obj-20-carta-la-fuente.png (prioridad 1, por generar)",
+      "MaquinaDeEscribir"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk: a handwritten letter shoots in from the left with speed lines and stops abruptly at center, between two small oval medallions on the left and right. Static camera."
+    },
+    {
+     "id": "4.4",
+     "voz": "Y le decía: «Me haría usted un distinguido servicio si usted me los firmara de preferencia». [PAUSA 1,2s]",
+     "dur_s": 6.2,
+     "pantalla_s": 6.2,
+     "verbo": "subrayar",
+     "idea": "«De preferencia».",
+     "composicion": "Plano medio de la carta: la última línea, en el tercio inferior, es el foco; el resto se atenúa.",
+     "pantalla": [
+      {
+       "en": "«de preferencia»",
+       "t": "«ME HARÍA U. UN DISTINGUIDO SERVICIO SI U. ME LOS FIRMARA DE PREFERENCIA»"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El corrector subraya «de preferencia» `ligero`, cuando la voz lo dice.",
+     "efecto": "Rojo de corrector. La cifra de 98 000 está solo en la carta: la voz no la dice.",
+     "sonido": "Una pluma en «de preferencia».",
+     "piezas": [
+      "obj-20-carta-la-fuente.png",
+      "TrazoRojo"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the handwritten letter; the last line of illegible script near the bottom is underlined with one quick stroke; upper lines dimmed. Static camera. One small red mark."
+    },
+    {
+     "id": "4.5",
+     "voz": "En junio le volvió a escribir por el resto de ese expediente, que había salido con la firma de uno de ellos. [PAUSA 0,6s]",
+     "dur_s": 7.5,
+     "pantalla_s": 7.5,
+     "verbo": "insistir",
+     "idea": "La carta de junio.",
+     "composicion": "La segunda carta entra y se pone encima de la primera, corrida a la derecha, sin taparla.",
+     "pantalla": [
+      {
+       "en": "al asentarse",
+       "t": "LIMA, 3 DE JUNIO DE 1852 · Q, n. 121",
+       "ficha": true
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Llega `tenso` y frena en seco, como la primera: misma gramática, segunda vez.",
+     "efecto": "Ninguno.",
+     "sonido": "Papel seco.",
+     "piezas": [
+      "obj-20-carta-la-fuente.png (segunda copia)"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk: a second handwritten letter arrives with speed lines and stops overlapping the first one, offset to the right so both remain visible. Static camera."
+    },
+    {
+     "id": "4.6",
+     "voz": "Esta vez le decía: «Estos cuarenta mil y pico de pesos me pertenecen a mí exclusivamente». [PAUSA 1s]",
+     "dur_s": 6.0,
+     "pantalla_s": 6.0,
+     "verbo": "citar",
+     "idea": "«Me pertenecen a mí exclusivamente».",
+     "composicion": "Plano medio de la segunda carta; la línea citada al centro.",
+     "pantalla": [
+      {
+       "en": "con la cita",
+       "t": "«ESTOS 40 MIL Y PICO DE PESOS ME PERTENECEN A MÍ EXCLUSIVAMENTE»"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La línea se enciende en tinta, sin subrayado: el rojo ya se usó en la primera.",
+     "efecto": "Ninguno.",
+     "sonido": "`ep3-tension`, baja.",
+     "piezas": [
+      "obj-20-carta-la-fuente.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the second letter, one line of illegible script at the center darker and sharper than the rest. Static camera."
+    },
+    {
+     "id": "4.7",
+     "voz": "Es decir, los vales iban a nombre de otros, y él mismo decía que eran suyos. [PAUSA 1,5s]",
+     "dur_s": 6.5,
+     "pantalla_s": 6.5,
+     "verbo": "revelar",
+     "idea": "A nombre de otros, y según él, suyos.",
+     "composicion": "Debajo de las cartas, dos vales con los nombres de otros; se dan vuelta y en el reverso dice La Fuente. Abajo, chico, lo que tenía a su nombre.",
+     "pantalla": [
+      {
+       "en": "antes de «es decir»",
+       "t": "CARRIÓN · ALBERTINI"
+      },
+      {
+       "en": "«eran suyos»",
+       "t": "LA FUENTE"
+      },
+      {
+       "en": "en la pausa",
+       "t": "ADEMÁS, A SU NOMBRE: 82 500 PESOS EN VALES · Q, n. 121"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los dos vales se dan vuelta `ligero`, uno detrás del otro (4 cuadros de desfase).",
+     "efecto": "Ninguno: el giro basta.",
+     "sonido": "Dos papeles que se dan vuelta.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png",
+      "obj-21-vale-reverso.png (prioridad 1, por generar)"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk: below two overlapping letters, two bond certificates flipping over in sequence, curved flip arrows, the second one half-turned showing its plain back. Static camera."
+    },
+    {
+     "id": "4.8",
+     "voz": "Entre los coroneles que cobraron, Felipe Coz recibió vales por más de setecientos mil pesos: el quinto monto más grande. [PAUSA 1,2s]",
+     "dur_s": 7.5,
+     "pantalla_s": 7.5,
+     "verbo": "ampliar",
+     "idea": "Coroneles que cobraron; Coz, el quinto monto.",
+     "composicion": "Tres siluetas de uniforme en el tercio derecho, en órbita lenta alrededor del medallón de Torrico. Con «Felipe Coz», solo él queda iluminado y su rótulo abajo.",
+     "pantalla": [
+      {
+       "en": "«coroneles»",
+       "t": "CNEL. FELIPE RIVAS · CNEL. FELIPE COZ · CNEL. PASCUAL SACO"
+      },
+      {
+       "en": "«coroneles»",
+       "t": "«FIGURAS SATÉLITES INTERMEDIARIAS» · Q, p. 175"
+      },
+      {
+       "en": "«Felipe Coz»",
+       "t": "731 200 PESOS EN VALES · 5.º MONTO MÁS GRANDE · Q, n. 122"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Las siluetas giran `ligero` un cuarto de vuelta alrededor de Torrico y se detienen con «Felipe Coz». Desde el recorte del 29 de noviembre, la órbita y la cita cargan solas lo de «satélites»: la voz ya no lo dice.",
+     "efecto": "Máximo dos rótulos: la fila de nombres se apaga cuando entra el de Coz.",
+     "sonido": "`ep3-tension`. Las siluetas, sin efecto.",
+     "piezas": [
+      "medallon-silueta-militar-1850.png ×3 (prioridad 1, por generar)",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-torrico.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk, right third: a small oval medallion with a blank face in the middle, three uniformed silhouette medallions arranged around it on a faint circular orbit line, one of them brighter than the others. Static camera."
+    },
+    {
+     "id": "4.9",
+     "voz": "La familia también cobró. Pío Tristán, el suegro de Echenique, de pronto se vio metido en tratos que le rindieron ciento veinticuatro mil pesos en vales, según Quiroz. [PAUSA 1,5s]",
+     "dur_s": 10.2,
+     "respiro": 1.5,
+     "pantalla_s": 11.7,
+     "verbo": "emparentar",
+     "idea": "El suegro del presidente también cobró.",
+     "composicion": "Franja de parientes en el tercio inferior: silueta de Tristán unida al medallón de Echenique (arriba) por una línea de parentesco. En la pausa, en la misma franja, la viuda de Piérola.",
+     "pantalla": [
+      {
+       "en": "«Pío Tristán»",
+       "t": "PÍO TRISTÁN · SUEGRO DE ECHENIQUE · «REPENTINAMENTE» · Q, p. 175"
+      },
+      {
+       "en": "«ciento veinticuatro mil»",
+       "t": "124 000 PESOS EN VALES"
+      },
+      {
+       "en": "en la pausa",
+       "t": "LA VIUDA DEL MINISTRO PIÉROLA: UN VALE DE 50 000 PESOS EN SU TESTAMENTO · 1857 · Q, p. 175"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La línea de parentesco se dibuja `natural`. La viuda entra después, no a la vez: un foco por vez.",
+     "efecto": "Respiro de 1,5 s para leer la viuda; su rótulo se queda en el tablero de 4.12, donde se puede releer.",
+     "sonido": "`ep3-tension`.",
+     "piezas": [
+      "medallon-silueta-civil-1830.png (prioridad 1, por generar)",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk, lower third: a civilian silhouette medallion connected by a thin family line up to a blank-faced oval medallion; later a second silhouette appears beside it in the same strip. Static camera."
+    },
+    {
+     "id": "4.10",
+     "voz": "En mil ochocientos cincuenta y cinco, un grabado de Lima dibujó así a Torrico: en una carroza tirada por gallinazos, fumando un cigarro carísimo. [PAUSA 1s]",
+     "dur_s": 8.5,
+     "pantalla_s": 8.5,
+     "verbo": "mostrar",
+     "idea": "Cómo lo vio Lima: Torrico en carroza de gallinazos.",
+     "composicion": "La mesa se oscurece y el grabado de 1855 entra como un papel más, a media pantalla (la resolución no da para más), centrado, con sombra de contacto. Ficha arriba a la izquierda.",
+     "pantalla": [
+      {
+       "en": "«un grabado de Lima»",
+       "t": "«GRATITUD DE LOS GALLINAZOS» · CÁNDIDO, «ADEFESIOS», LIMA, 1855 · BNP",
+       "ficha": true
+      }
+     ],
+     "camara": {
+      "tipo": "acercamiento",
+      "motivo": "El dato que la voz nombra: de la carroza al cigarro, `pesado`. El grabado está quieto mientras la cámara se acerca."
+     },
+     "movimiento": "El grabado entra `natural`; la cámara se acerca después, cuando ya asentó.",
+     "efecto": "Mesa oscurecida un 40 %. Grabado de dominio público ([VERIFICAR] condiciones de la BNP).",
+     "sonido": "La música baja y queda solo un viento leve. Ningún efecto cómico.",
+     "piezas": [
+      "grabado-1855-gratitud-de-los-gallinazos.png",
+      "Ficha"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Darkened desk; a period caricature engraving placed at center as a sheet of paper, half the frame wide, showing a carriage pulled by large vultures, a seated figure smoking (no recognizable face). Dolly-in arrow toward the cigar."
+    },
+    {
+     "id": "4.11",
+     "voz": "Según Quiroz, ese cigarro representa los millones de pesos repartidos en la consolidación. [PAUSA 1,5s]",
+     "dur_s": 5.6,
+     "pantalla_s": 5.6,
+     "verbo": "interpretar",
+     "idea": "El cigarro son los millones repartidos.",
+     "composicion": "Detalle del cigarro, quieto, a la derecha del centro; el resto del grabado sale del cuadro. En el cigarro no se escribe nada todavía: el pie de Quiroz queda para la ESC 5.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Nada se mueve: la cámara llegó en 4.10 y aquí se queda.",
+     "efecto": "Ninguno.",
+     "sonido": "Solo viento.",
+     "piezas": [
+      "grabado-1855-gratitud-de-los-gallinazos.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Extreme close-up of an engraving detail: a hand holding a large cigar with a curl of smoke, crosshatched, right of center. Static camera."
+    },
+    {
+     "id": "4.12",
+     "voz": "Entonces, la red tenía un mariscal que pedía firmas, coroneles que cobraban y parientes que recibían vales. [PAUSA 2s]",
+     "dur_s": 7.3,
+     "respiro": 2.5,
+     "pantalla_s": 9.8,
+     "verbo": "recapitular",
+     "idea": "La red completa.",
+     "composicion": "La cámara se abre y la red queda completa sobre la mesa: Echenique y Torrico al centro; La Fuente con sus cartas a la izquierda; los coroneles a la derecha; Tristán y la viuda abajo. Bajo los medallones del centro, las sumas oficiales.",
+     "pantalla": [
+      {
+       "en": "«Entonces»",
+       "t": "ECHENIQUE: 13 800 PESOS EN VALES, OFICIALMENTE · Q, n. 126"
+      },
+      {
+       "en": "en la pausa",
+       "t": "TORRICO: 23 100 OFICIALMENTE, «PERO TUVO UNA PARTICIPACIÓN MUCHO MAYOR» · Q, n. 120"
+      }
+     ],
+     "camara": {
+      "tipo": "apertura",
+      "motivo": "Juntar la red que la voz enumera; frena `pesado` y queda quieta mientras se leen las dos sumas."
+     },
+     "movimiento": "Mientras la cámara se abre, nada se mueve. Los dos rótulos entran uno después del otro y se quedan hasta el corte.",
+     "efecto": "Respiro de 2,5 s: los dos rótulos necesitan 2,4 y 4,4 s de lectura.",
+     "sonido": "Un golpe de cierre suave con «Entonces»; `ep3-tension` sale.",
+     "piezas": [
+      "todas las de la escena"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide top-down desk: a network of oval medallions and silhouettes connected by thin lines, two blank-faced medallions at center, letters on the left, three uniform silhouettes on the right, two silhouettes in a strip at the bottom. Zoom-out arrows, then hold."
+    }
+   ]
+  },
+  {
+   "s": "s05",
+   "titulo": "De cinco a veinticuatro millones",
+   "cambia": "De «algunos casos» a «la deuda se multiplicó casi por cinco, y la red recibió su nombre».",
+   "intensidad": 4,
+   "espacio": "El archivo y la mesa: el sistema de la muestra 17 (A8), partes 4.1 y 4.2. La parte 4.3 (Londres y el canje) pasó al Ep. 4 y no va aquí.",
+   "entrada": "La carpeta de Novoa entra en su estante del archivo y la cámara baja a la mesa (17 A8).",
+   "salida": "Corte J: el papel del libro de Echenique entra antes que su imagen.",
+   "nota": "Los planos 5.1–5.3 y 5.5–5.7 tienen animatic (muestra 17, A8, planos 4.1 y 4.2). Hay que rehacer la voz con el texto de guion-v2: sale «Novoa fue un caso entre muchos» (pasó a la ESC 4), «más dudosos» pasa a «más fraudulentos», entra el párrafo del 16 % y el «Entonces».",
+   "planos": [
+    {
+     "id": "5.1",
+     "voz": "Quiroz anota que los expedientes más fraudulentos pasaron en los meses anteriores a dos plazos: junio y octubre de mil ochocientos cincuenta y dos. [PAUSA 1s]",
+     "dur_s": 8.5,
+     "pantalla_s": 8.5,
+     "verbo": "acelerar",
+     "idea": "Los peores expedientes pasaron antes de dos plazos.",
+     "composicion": "Como en el animatic: archivo → mesa; línea de 1852 con junio y octubre; los expedientes se apilan antes de cada marca.",
+     "pantalla": [
+      {
+       "en": "«junio y octubre»",
+       "t": "JUNIO 1852 · OCTUBRE 1852"
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "Como en el animatic: del archivo a la mesa, `pesado`, cuando la carpeta de Novoa ya está en su estante."
+     },
+     "movimiento": "Como en el animatic: más rápido mientras se acerca cada marca (`tenso`).",
+     "efecto": "Como en el animatic.",
+     "sonido": "`ep3-recorrido`, protagonista en la carrera: un tic por expediente, que se acelera.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-archivo.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-07-carpeta-cerrada.png",
+      "LineaDeTiempo"
+     ],
+     "animatic": "17 A8",
+     "animatic_plano": "4.1",
+     "cambio_animatic": "Solo el anclaje: la carpeta de Novoa va al estante sobre «Quiroz anota…», porque «Novoa fue un caso entre muchos» pasó a la ESC 4 (4.1). La imagen no cambia.",
+     "boceto": null
+    },
+    {
+     "id": "5.2",
+     "voz": "Así la deuda pasó de cinco a veinticuatro millones de pesos. Esos millones eran deuda reconocida en vales, que el Estado tendría que pagar después. [PAUSA 0,8s]",
+     "dur_s": 8.6,
+     "pantalla_s": 8.6,
+     "verbo": "crecer",
+     "idea": "La pila del gancho, ahora con su causa: de 5 a 24 millones que pagará el Estado.",
+     "composicion": "Como en el animatic: un vale por millón; tiras «5 millones · 1851» y «24 millones · 1852»; el Estado deudor con la flecha roja de culpa.",
+     "pantalla": [
+      {
+       "en": "«cinco»",
+       "t": "5 MILLONES · 1851"
+      },
+      {
+       "en": "«veinticuatro»",
+       "t": "24 MILLONES · 1852"
+      },
+      {
+       "en": "«el Estado»",
+       "t": "ESTADO PERUANO · DEUDOR"
+      }
+     ],
+     "camara": {
+      "tipo": "acercamiento",
+      "motivo": "Como en el animatic (A3): 1 → 1,06, `solemne`, hacia la pila y su diferencia, desde «Esos millones»."
+     },
+     "movimiento": "Como en el animatic.",
+     "efecto": "Como en el animatic. Es la misma pila del gancho: el espectador la reconoce.",
+     "sonido": "`ep3-recorrido`.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-08-estado.png",
+      "TrazoRojo"
+     ],
+     "animatic": "17 A8",
+     "animatic_plano": "4.1",
+     "boceto": null
+    },
+    {
+     "id": "5.3",
+     "voz": "Y no toda la diferencia fue fraude: para saberlo, hay que abrir los expedientes uno por uno. [PAUSA 1,2s]",
+     "dur_s": 6.5,
+     "pantalla_s": 6.5,
+     "verbo": "matizar",
+     "idea": "No todo fue fraude: hay que abrir carpeta por carpeta.",
+     "composicion": "Como en el animatic: la llave «la diferencia: 19 millones» y una sola carpeta que se abre, el resto cerrado.",
+     "pantalla": [
+      {
+       "en": "«la diferencia»",
+       "t": "LA DIFERENCIA: 19 MILLONES"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Como en el animatic.",
+     "efecto": "Como en el animatic.",
+     "sonido": "`ep3-recorrido` baja.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-07-carpeta-abierta.png"
+     ],
+     "animatic": "17 A8",
+     "animatic_plano": "4.1",
+     "boceto": null
+    },
+    {
+     "id": "5.4",
+     "voz": "Quiroz estudió la documentación oficial de la consolidación. Estima que aproximadamente el dieciséis por ciento de esa deuda fue directamente a funcionarios venales y a sus secuaces. [PAUSA 1,5s]",
+     "dur_s": 9.9,
+     "pantalla_s": 9.9,
+     "verbo": "medir",
+     "idea": "Cerca del 16 % fue directo a funcionarios.",
+     "composicion": "La pila de 24 al centro-izquierda. Con «dieciséis», una franja ocupa el 16 % de su alto, abajo, en rojo de culpa. En la pausa, al lado derecho y sin sumarse, otra franja con otro patrón (rayado gris) para el 30 %. La advertencia, abajo a lo ancho.",
+     "pantalla": [
+      {
+       "en": "«dieciséis por ciento»",
+       "t": "≈ 16 % · DIRECTO A FUNCIONARIOS Y SUS SECUACES · Q, p. 172"
+      },
+      {
+       "en": "en la pausa",
+       "t": "MÁS DEL 30 % · POR COMISIONES ILEGALES"
+      },
+      {
+       "en": "en la pausa",
+       "t": "ESTAS CIFRAS NO SE SUMAN: SON ESTIMADOS DE QUIROZ QUE SE SUPERPONEN"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La franja roja sube `pesado` hasta el 16 % y para. La del 30 % entra `natural`, separada por aire. Nunca un gráfico de sectores; la franja respeta la altura real (16 % del alto).",
+     "efecto": "Rojo de culpa en la franja del 16 %; la del 30 % en gris rayado. Máximo dos rótulos: el del 16 % se achica cuando entra la advertencia.",
+     "sonido": "`ep3-recorrido` sale; queda papel.",
+     "piezas": [
+      "obj-05-pila-vales.png o la pila de vales de 17 A8",
+      "Barra",
+      "TrazoRojo"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium top-down shot: a tall stack of bonds left of center with its bottom band shaded as a distinct block; to its right, separated by a gap, a second narrow hatched column; a long empty label strip along the bottom. Static camera. One small red mark."
+    },
+    {
+     "id": "5.5",
+     "voz": "Los vales terminaron concentrados en pocas manos. Según Quiroz, la red que se benefició reunía a varias docenas de personas, y en la época les dieron nombres. [PAUSA 1s]",
+     "dur_s": 9.4,
+     "pantalla_s": 9.4,
+     "verbo": "concentrar",
+     "idea": "Pocas manos, varias docenas de personas.",
+     "composicion": "Como en el animatic: la pila se reparte y se junta en tres pilas; las fichas de la red salen unidas a cada pila. Los medallones y siluetas de la ESC 4 se reúsan como fichas.",
+     "pantalla": [
+      {
+       "en": "«varias docenas»",
+       "t": "«VARIAS DOCENAS DE PERSONAS» · Q, p. 174"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Como en el animatic.",
+     "efecto": "Como en el animatic.",
+     "sonido": "Papel.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png",
+      "medallones de la ESC 4"
+     ],
+     "animatic": "17 A8",
+     "animatic_plano": "4.2",
+     "cambio_animatic": "Las fichas de la red pasan a ser los medallones y siluetas de la ESC 4, que el espectador ya conoce.",
+     "boceto": null
+    },
+    {
+     "id": "5.6",
+     "voz": "Les decían los consolidados. [PAUSA 2,5s]",
+     "dur_s": 3.8,
+     "respiro": 1,
+     "pantalla_s": 4.8,
+     "verbo": "nombrar",
+     "idea": "La palabra del episodio.",
+     "composicion": "Como en el animatic: «los consolidados» a pantalla completa, quieta, al centro. Debajo, chica, la página.",
+     "pantalla": [
+      {
+       "en": "«consolidados»",
+       "t": "los consolidados"
+      },
+      {
+       "en": "«consolidados»",
+       "t": "Q, p. 174"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Quieta, `solemne` al entrar.",
+     "efecto": "Excepción reservada: la única palabra a pantalla completa. Respiro de montaje de 1 s.",
+     "sonido": "La música sostiene baja; solo papel. Sin silencio: el único es el de 948 500.",
+     "piezas": [
+      "palabra del episodio (código)"
+     ],
+     "animatic": "17 A8",
+     "animatic_plano": "4.2",
+     "excepcion": true,
+     "boceto": null
+    },
+    {
+     "id": "5.7",
+     "voz": "La palabra que nombraba una forma de pagar las deudas del Estado terminó nombrando a las personas vinculadas con el robo político. [PAUSA 2s]",
+     "dur_s": 8.9,
+     "pantalla_s": 8.9,
+     "verbo": "cosechar",
+     "idea": "La palabra pasó de una ley a unas personas; el grabado se cierra.",
+     "composicion": "Como en el animatic, la tira «Consolidación · ley de 1850» a la izquierda y la flecha hacia «Los consolidados». Nuevo: con «terminó nombrando», vuelve el grabado de Torrico al tercio derecho, en el mismo encuadre del cigarro con que se dejó en 4.11, y la cámara se abre a la imagen entera; se escribe su pie.",
+     "pantalla": [
+      {
+       "en": "«una forma de pagar»",
+       "t": "CONSOLIDACIÓN · LEY DE 1850"
+      },
+      {
+       "en": "«robo político»",
+       "t": "«CABECILLA DE LOS CONSOLIDADOS» · Q, fig. 3"
+      }
+     ],
+     "camara": {
+      "tipo": "apertura",
+      "motivo": "La cosecha del grabado: del cigarro (donde quedó en 4.11) a la imagen entera, `solemne`. Reemplaza el acercamiento 1 → 1,07 de A3 en este tramo."
+     },
+     "movimiento": "La flecha se dibuja `ligero`; el grabado entra quieto y la cámara se abre. El pie se escribe en tinta cuando la cámara frena.",
+     "efecto": "Lo que la ESC 4 dejó abierto se cierra con la palabra.",
+     "sonido": "Solo papel; la música baja.",
+     "piezas": [
+      "grabado-1855-gratitud-de-los-gallinazos.png",
+      "Tarjeta"
+     ],
+     "animatic": "17 A8",
+     "animatic_plano": "4.2",
+     "cambio_animatic": "El grabado de la ESC 4 vuelve aquí y la cámara se abre sobre él; en A8 este tramo era solo la tira, la flecha y la red que se volvía roja.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Split composition: on the left third a blank cardboard label strip with an arrow curving to a second strip at center; on the right third the caricature engraving with the carriage and vultures, first cropped on the cigar, then zoom-out arrows to the whole picture, a short caption line under it."
+    },
+    {
+     "id": "5.8",
+     "voz": "Entonces, la deuda creció casi cinco veces en un año, y una parte de esos vales fue a parar a los consolidados. [PAUSA 2s]",
+     "dur_s": 8.9,
+     "respiro": 1.5,
+     "pantalla_s": 10.4,
+     "verbo": "recapitular",
+     "idea": "La pila inflada y quienes la cobraron, juntos.",
+     "composicion": "La pila de 24 con su franja roja en el tercio izquierdo; el grabado entero en el tercio derecho; entre los dos, la etiqueta «los consolidados» sobre la red. Quietos.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Nada se mueve: la imagen junta lo dicho.",
+     "efecto": "Respiro de 1,5 s.",
+     "sonido": "Papel; la música vuelve a subir apenas al final para el corte J.",
+     "piezas": [
+      "obj-05-pila-vales.png",
+      "grabado-1855-gratitud-de-los-gallinazos.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide top-down desk: tall bond stack with its shaded bottom band on the left third, the caricature engraving on the right third, a small cluster of medallions with a label strip between them. Everything still. Static camera. One small red mark."
+    }
+   ]
+  },
+  {
+   "s": "s06",
+   "titulo": "Miles de familias",
+   "cambia": "De «alguien tendría que pararlos» a «el presidente decía que había beneficiado a miles de familias, y la cuenta dice lo contrario».",
+   "intensidad": 3,
+   "espacio": "La mesa (la red, el libro, la pila) y la pizarra de mano a la izquierda (la grava y la cuenta). El paneo a la izquierda vuelve a llevar del caso al concepto, como en la ESC 2.",
+   "entrada": "La red de la ESC 4 vuelve atenuada; se encienden solo Echenique y sus ministros.",
+   "salida": "Corte L: el tablero completo, quieto, y la música se retira hacia la ESC 7.",
+   "planos": [
+    {
+     "id": "6.1",
+     "voz": "En mil ochocientos cincuenta y dos, nadie iba a pararlos desde el gobierno. Según Quiroz, Echenique y la mayoría de sus ministros encabezaban intereses que buscaban beneficios ilícitos. [PAUSA 1s]",
+     "dur_s": 9.8,
+     "pantalla_s": 9.8,
+     "verbo": "señalar",
+     "idea": "El gobierno era parte: nadie iba a pararlos.",
+     "composicion": "La red de la ESC 4 atenuada; Echenique al centro y sus ministros (Torrico, La Fuente) encendidos. La cita en una tarjeta en el tercio inferior.",
+     "pantalla": [
+      {
+       "en": "«la mayoría de sus ministros»",
+       "t": "«LAS MÁS ALTAS AUTORIDADES, ENTRE ELLAS ECHENIQUE Y LA MAYORÍA DE SUS MINISTROS […], ENCABEZABAN OBSCUROS INTERESES» · Q, p. 174"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los ministros se encienden `natural` de a uno, con 4 cuadros de desfase.",
+     "efecto": "Atenuado del resto de la red.",
+     "sonido": "`ep3-tension`, bloque 1.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-torrico.png",
+      "medallon-la-fuente.png",
+      "Tarjeta"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk: a dimmed network of medallions; at center a blank-faced oval medallion and two others connected to it are bright. A quotation card with illegible lines at the bottom third. Static camera."
+    },
+    {
+     "id": "6.2",
+     "voz": "Y Echenique, ya caído, todavía defendió la consolidación por escrito. [PAUSA 0,6s]",
+     "dur_s": 3.7,
+     "pantalla_s": 3.7,
+     "verbo": "cambiar",
+     "idea": "Ya caído, Echenique se defiende por escrito.",
+     "composicion": "La ficha del presidente se da vuelta y en su lugar queda un libro cerrado, al centro, con el medallón chico encima.",
+     "pantalla": [
+      {
+       "en": "«ya caído»",
+       "t": "«EL GENERAL ECHENIQUE, PRESIDENTE DESPOJADO DEL PERÚ, EN SU VINDICACIÓN» · NUEVA YORK, 1855 · Q, n. 117"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha gira `natural` y se vuelve libro: el mismo objeto, otro estado.",
+     "efecto": "El título del libro sigue a la vista en 6.3 (5,6 s más) para alcanzar a leerse.",
+     "sonido": "Cartón que gira.",
+     "piezas": [
+      "obj-23-folleto-cerrado.png (prioridad 1, por generar)",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk: a card flipping over at center and becoming a small closed book with a small blank-faced oval medallion resting on its cover. Static camera."
+    },
+    {
+     "id": "6.3",
+     "voz": "Según Quiroz, sostenía que, a pesar de la especulación, miles de familias se habían beneficiado con ella. [PAUSA 1,2s]",
+     "dur_s": 6.5,
+     "pantalla_s": 6.5,
+     "verbo": "citar",
+     "idea": "Su defensa: miles de familias.",
+     "composicion": "El libro se abre al centro; en la página derecha aparece, en tinta, la frase. Es paráfrasis de Quiroz: sin comillas de Echenique.",
+     "pantalla": [
+      {
+       "en": "«miles de familias»",
+       "t": "MILES DE FAMILIAS"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El libro se abre `pesado`; la tinta aparece `natural`.",
+     "efecto": "Excepción declarada de texto que repite la voz: dos palabras, que el corrector corrige en 6.4.",
+     "sonido": "`ep3-tension` sube con «miles de familias».",
+     "piezas": [
+      "obj-24-folleto-abierto.png (prioridad 1, por generar)"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down: a small book opening at center, one short line of handwriting appearing on the right page. Static camera."
+    },
+    {
+     "id": "6.4",
+     "voz": "Quiroz lo llama una cínica pretensión, y le responde con los expedientes.",
+     "dur_s": 3.8,
+     "pantalla_s": 3.8,
+     "verbo": "corregir",
+     "idea": "Quiroz lo corrige, con los expedientes.",
+     "composicion": "En el margen del libro, el corrector escribe; después la cámara pasa del libro (izquierda) a la pila de vales (derecha).",
+     "pantalla": [
+      {
+       "en": "«cínica pretensión»",
+       "t": "«CÍNICA PRETENSIÓN» · Q, p. 173"
+      }
+     ],
+     "camara": {
+      "tipo": "paneo",
+      "motivo": "La respuesta de Quiroz: del libro a la pila, `natural`, con «le responde con los expedientes»."
+     },
+     "movimiento": "Primero escribe el corrector (cámara quieta); después se mueve la cámara (los papeles quietos).",
+     "efecto": "Rojo de corrector en el margen.",
+     "sonido": "Pluma.",
+     "piezas": [
+      "obj-24-folleto-abierto.png",
+      "TrazoRojo"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down: open book on the left with a short margin note being written; pan arrow toward a tall stack of bonds on the right. One small red mark."
+    },
+    {
+     "id": "6.5",
+     "voz": "La mayoría de los reclamantes originales quedaron fuera, igual que los pequeños inversionistas que habrían podido participar. [PAUSA 1,5s]",
+     "dur_s": 6.8,
+     "respiro": 1.5,
+     "pantalla_s": 8.3,
+     "verbo": "excluir",
+     "idea": "Los reclamantes y los pequeños quedaron fuera; los vales, en pocos.",
+     "composicion": "Una línea de tiza en la mesa: a la izquierda, muchas figuras chicas de reclamantes en silueta, todas iguales y sin caras; a la derecha, la pila. En la pausa, la pila se concentra en pocos montones con nombre de casa o de comerciante, sin cifras.",
+     "pantalla": [
+      {
+       "en": "en la pausa",
+       "t": "«CASI ÍNTEGRAMENTE CONCENTRADOS ENTRE UNOS CUANTOS COMERCIANTES Y ESPECULADORES» · Q, p. 173"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Las siluetas se quedan quietas del otro lado de la línea; la pila se reparte en pocos montones `pesado`.",
+     "efecto": "Respiro de 1,5 s para leer la cita (78 caracteres).",
+     "sonido": "`ep3-tension`. Papel.",
+     "piezas": [
+      "reclamante-a-ofrece-folio.png y reclamante-recibe-vale.png, oscurecidos a silueta",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down desk divided by a chalk line: on the left, a crowd of many small identical faceless silhouettes standing; on the right, the bond stack splitting into three heaps with blank label strips. Static camera."
+    },
+    {
+     "id": "6.6",
+     "voz": "Quiroz cita los estudios de los años noventa: más corrupción va con menos inversión y menos crecimiento. [PAUSA 0,6s]",
+     "dur_s": 5.9,
+     "pantalla_s": 5.9,
+     "verbo": "contradecir",
+     "idea": "La idea del aceite, y lo que dicen los estudios.",
+     "composicion": "La pizarra de mano llena los dos tercios de la izquierda; la pila concentrada queda a la derecha, atenuada. En la pizarra, un engranaje de tiza que gira con una gota de aceite (arriba) y dos flechas (abajo).",
+     "pantalla": [
+      {
+       "en": "«Quiroz cita»",
+       "t": "«ACEITE» QUE LUBRICA OBSTÁCULOS BUROCRÁTICOS · ASÍ LO VEÍAN ALGUNOS · Q, p. 40"
+      },
+      {
+       "en": "«más corrupción»",
+       "t": "MÁS CORRUPCIÓN → MENOS INVERSIÓN Y CRECIMIENTO · Q, p. 536"
+      }
+     ],
+     "camara": {
+      "tipo": "paneo",
+      "motivo": "Del caso al concepto, como en 2.8: paneo a la izquierda `pesado`, siguiendo la flecha que sale de la pila."
+     },
+     "movimiento": "El engranaje gira `natural` desde que la cámara frena. Desde el recorte del 29 de noviembre, el rótulo del aceite presenta la idea que la voz ya no dice, y se queda hasta 6.7.",
+     "efecto": "Dos rótulos a la vez, el máximo.",
+     "sonido": "`ep3-tension`. Tiza.",
+     "piezas": [
+      "Pizarra",
+      "Engranaje",
+      "Tiza"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Pan arrow left: a slate fills the left two thirds; on it a chalk gear turning with a drop falling onto its teeth, and two chalk arrows below. Faded bond heaps on the right."
+    },
+    {
+     "id": "6.7",
+     "voz": "En lugar de aceitar la maquinaria del Estado, dice, la corrupción es grava. [PAUSA 2s]",
+     "dur_s": 6.1,
+     "pantalla_s": 6.1,
+     "verbo": "trabar",
+     "idea": "La corrupción no aceita: es grava.",
+     "composicion": "El engranaje al centro de la pizarra. Con «grava», cae grava entre los dientes y se traba; la palabra queda escrita debajo.",
+     "pantalla": [
+      {
+       "en": "«grava»",
+       "t": "«GRAVA» · Q, p. 537"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La grava cae `tenso` hasta el golpe; el engranaje se traba y queda quieto durante la pausa de 2 s. Es la exageración que el CLAUDE §4 nombra; su fuerza queda para Gerson (acta, n.º 2).",
+     "efecto": "Exageración declarada (principio 10). Propuesta: un solo golpe y un temblor de 3 cuadros, sin rebote, para no competir con 948 500.",
+     "sonido": "`ep3-golpe`, su pico, recortado al golpe; el engranaje cruje y se traba con un golpe seco; después solo papel.",
+     "piezas": [
+      "Engranaje",
+      "Tiza"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Close on the slate: a chalk gear with gravel falling between its teeth, jammed, small impact lines; a word scribbled beneath it. Static camera."
+    },
+    {
+     "id": "6.8",
+     "voz": "Con la consolidación, según Quiroz, el capitalismo peruano perdió la oportunidad de construir sus finanzas sobre una deuda pública transparente. [PAUSA 1,5s]",
+     "dur_s": 7.8,
+     "pantalla_s": 7.8,
+     "verbo": "perder",
+     "idea": "Se perdió una deuda pública transparente.",
+     "composicion": "Bajo el engranaje trabado, la cita en tiza. El engranaje no se mueve más.",
+     "pantalla": [
+      {
+       "en": "«transparente»",
+       "t": "«UNA TRANSPARENTE DEUDA PÚBLICA» · Q, p. 173"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tiza escribe `ligero`; nada más se mueve.",
+     "efecto": "Ninguno.",
+     "sonido": "`ep3-tension`, baja.",
+     "piezas": [
+      "Tiza"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Slate close-up: the jammed chalk gear at top, a new line of chalk scribble being written beneath it. Static camera."
+    },
+    {
+     "id": "6.9",
+     "voz": "Por eso, cuando Quiroz saca la cuenta, suma también la inversión que no llegó. [PAUSA 0,6s]",
+     "dur_s": 5.0,
+     "pantalla_s": 5.0,
+     "verbo": "sumar",
+     "idea": "La cuenta suma lo que no llegó.",
+     "composicion": "La tarjeta del método del Ep. 1 entra chica en el tercio derecho de la pizarra; al lado del engranaje, un hueco punteado: lo que no se construyó, sin cifra.",
+     "pantalla": [
+      {
+       "en": "«saca la cuenta»",
+       "t": "EL MÉTODO · EP. 1 — FONDOS DESVIADOS, DIRECTOS E INDIRECTOS ÷ GASTO DEL ESTADO"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tarjeta entra `natural`; el hueco se dibuja punteado, `ligero`. Desde el recorte, la tarjeta recuerda el método que la voz ya no recuerda.",
+     "efecto": "La tarjeta queda hasta el final de la escena (3,3 s de lectura que se cumplen en 6.10).",
+     "sonido": "`ep3-tension`. Hoja.",
+     "piezas": [
+      "Tarjeta (la del Ep. 1)",
+      "Tiza"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Slate: the jammed gear on the left; next to it a dotted empty outline of a building-like shape; on the right third, a small card being placed. Static camera."
+    },
+    {
+     "id": "6.10",
+     "voz": "Para el gobierno de Echenique, su estimado equivale a unos sesenta y cinco de cada cien pesos que gastaba el Estado. [PAUSA 2s]",
+     "dur_s": 8.6,
+     "respiro": 1.5,
+     "pantalla_s": 10.1,
+     "verbo": "cuantificar",
+     "idea": "Sesenta y cinco de cada cien pesos del gasto.",
+     "composicion": "Una barra de cien pesos horizontal en el tercio inferior de la pizarra se llena hasta 65 en rojo. Debajo, más chico y en gris, la fila anterior del mismo cuadro.",
+     "pantalla": [
+      {
+       "en": "«sesenta y cinco»",
+       "t": "ECHENIQUE (1851–1855): ≈ 65 % DEL GASTO PÚBLICO · ESTIMADO · Q, CUADRO A.7, p. 551"
+      },
+      {
+       "en": "en la pausa",
+       "t": "CASTILLA 1.º (1845–1851): 41 %"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La barra se llena `natural` hasta 65 y para, sin contador que suba: la cifra final aparece de una vez.",
+     "efecto": "Rojo de culpa en la barra. Respiro de 1,5 s.",
+     "sonido": "La barra se llena sin efecto.",
+     "piezas": [
+      "BarraUnidades",
+      "Barra (cuadro A.7)"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Slate lower third: a long horizontal bar divided into a hundred small cells, about two thirds filled with dark shading; a shorter grey bar beneath it. Static camera. One small red mark."
+    },
+    {
+     "id": "6.11",
+     "voz": "Entonces, la consolidación no repartió la riqueza del guano entre miles de familias: la concentró, y dañó el crédito que debía levantar. [PAUSA 2s]",
+     "dur_s": 8.9,
+     "respiro": 1.5,
+     "pantalla_s": 10.4,
+     "verbo": "recapitular",
+     "idea": "No repartió: concentró.",
+     "composicion": "La cámara se abre: el libro de Echenique a la derecha, la pila concentrada, el engranaje trabado y la barra de 65 a la izquierda. La nota del PBI entra abajo.",
+     "pantalla": [
+      {
+       "en": "«dañó el crédito»",
+       "t": "EL COSTO INCLUYE LA INVERSIÓN QUE NO LLEGÓ · 5,0 % DEL PBI · [VERIFICAR] que el A.7 la incluya"
+      }
+     ],
+     "camara": {
+      "tipo": "apertura",
+      "motivo": "Juntar lo dicho: la defensa y la cuenta en un solo cuadro. Se abre `pesado` y queda quieta."
+     },
+     "movimiento": "Mientras la cámara se abre, nada se mueve.",
+     "efecto": "Respiro de 1,5 s.",
+     "sonido": "`ep3-tension` se apaga en la pausa.",
+     "piezas": [
+      "todas las de la escena"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide top-down: slate on the left half with a jammed gear and a two-thirds-filled bar; on the right half, three bond heaps and an open small book with a margin note. Zoom-out arrows, then hold. One small red mark."
+    }
+   ]
+  },
+  {
+   "s": "s07",
+   "titulo": "El primer caso de Quiroz",
+   "cambia": "De «este caso es del siglo XIX» a «este caso es el comienzo de Quiroz, y todavía no termina».",
+   "intensidad": 2,
+   "espacio": "Las pruebas de imprenta del gancho; después el mapa de Lima a Londres del Ep. 2; al final, las pruebas otra vez.",
+   "entrada": "La música se retira; la cámara baja de la pila a las pruebas de imprenta.",
+   "salida": "Las pruebas se cierran, sin limpiarse; fundido a negro; tarjeta PRÓXIMO · EL LAVADO con el tema del canal.",
+   "planos": [
+    {
+     "id": "7.1",
+     "voz": "Al comienzo de esta serie nos preguntamos adónde fue a parar la plata del guano. [PAUSA 1s]",
+     "dur_s": 5.7,
+     "pantalla_s": 5.7,
+     "verbo": "volver",
+     "idea": "Volvemos a la pregunta de la serie.",
+     "composicion": "La cámara baja de la pila a las pruebas de imprenta del gancho, que ocupan el cuadro. La tarjeta del Prólogo entra chica en el tercio superior izquierdo.",
+     "pantalla": [
+      {
+       "en": "«Al comienzo de esta serie»",
+       "t": "¿ADÓNDE FUE A PARAR ESA PLATA? · PRÓLOGO",
+       "ficha": true
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "El círculo con el gancho: de la pila a las pruebas de imprenta, `solemne`."
+     },
+     "movimiento": "La tarjeta entra `natural` cuando la cámara frena.",
+     "efecto": "Ninguno.",
+     "sonido": "La música se retira con «Al comienzo de esta serie».",
+     "piezas": [
+      "PruebasDeImprenta",
+      "Tarjeta"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Tilt-down arrow from a bond stack to open printer's proofs of a book filling the frame, top-down; a small card in the upper left corner."
+    },
+    {
+     "id": "7.2",
+     "voz": "Esa pregunta también estuvo detrás de la tesis de Alfonso Quiroz. [PAUSA 0,6s]",
+     "dur_s": 4.0,
+     "pantalla_s": 4.0,
+     "verbo": "presentar",
+     "idea": "La tesis de Quiroz partió de esa pregunta.",
+     "composicion": "Ficha a máquina de la tesis sobre las pruebas, tercio izquierdo.",
+     "pantalla": [
+      {
+       "en": "«la tesis»",
+       "t": "ALFONSO W. QUIROZ · TESIS DE BACHILLER · 1980 · «LA CONSOLIDACIÓN DE LA DEUDA INTERNA PERUANA, 1850-1858»",
+       "ficha": true
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha se escribe a máquina, letra por letra.",
+     "efecto": "La ficha sigue en 7.3: 103 caracteres necesitan unos 6 s.",
+     "sonido": "Tecleo; casi sin música.",
+     "piezas": [
+      "Ficha",
+      "MaquinaDeEscribir"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down: open proofs; on the left third a typed index card being typed out, typewriter keys suggested by small strike marks. Static camera."
+    },
+    {
+     "id": "7.3",
+     "voz": "Según el historiador Marcos Cueto, Quiroz quería comprobar si la riqueza del guano se había derrochado en lujos, como decían los historiadores de entonces. [PAUSA 0,8s]",
+     "dur_s": 8.3,
+     "pantalla_s": 8.3,
+     "verbo": "plantear",
+     "idea": "La versión de entonces: derroche en lujos.",
+     "composicion": "En el margen derecho de las pruebas, en tiza tenue, la versión de entonces. La fuente bajo la ficha.",
+     "pantalla": [
+      {
+       "en": "«Marcos Cueto»",
+       "t": "PRÓLOGO DE MARCOS CUETO, Q, pp. 17–18"
+      },
+      {
+       "en": "«derrochado en lujos»",
+       "t": "LA RIQUEZA DEL GUANO SE DERROCHÓ EN LUJOS (LA HISTORIOGRAFÍA DE ENTONCES)"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tiza escribe tenue, `ligero`.",
+     "efecto": "Tiza tenue: es la versión que se va a corregir.",
+     "sonido": "Papel.",
+     "piezas": [
+      "Tiza",
+      "PruebasDeImprenta"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down proofs: a faint line of chalk-like scribble in the right margin; the typed card on the left. Static camera."
+    },
+    {
+     "id": "7.4",
+     "voz": "Encontró otra cosa: algunos habían exagerado el valor de la deuda para enriquecerse a costa del Estado. [PAUSA 1s]",
+     "dur_s": 6.3,
+     "pantalla_s": 6.3,
+     "verbo": "corregir",
+     "idea": "Encontró otra cosa: la deuda exagerada.",
+     "composicion": "El corrector tacha la versión de entonces; debajo, en tinta, el hallazgo.",
+     "pantalla": [
+      {
+       "en": "«Encontró otra cosa»",
+       "t": "LA DEUDA SE EXAGERÓ PARA ENRIQUECERSE A COSTA DEL ESTADO"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tachadura entra `ligero`; el hallazgo se escribe después.",
+     "efecto": "Rojo de corrector. Texto que casi repite la voz: queda para Gerson (acta, n.º 4).",
+     "sonido": "Pluma.",
+     "piezas": [
+      "TrazoRojo",
+      "Tiza"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down proofs: the faint margin scribble crossed out with one stroke, a new darker line written beneath it. Static camera. One small red mark."
+    },
+    {
+     "id": "7.5",
+     "voz": "Presentó su tesis en mil novecientos ochenta, y siete años después la publicó como libro. Se llama *La deuda defraudada*, como este episodio. [PAUSA 2s]",
+     "dur_s": 9.2,
+     "pantalla_s": 9.2,
+     "verbo": "cerrar",
+     "idea": "La tesis se volvió el libro, y el libro da nombre al episodio.",
+     "composicion": "Una segunda ficha cae sobre la primera. Con «como este episodio», brilla el título del episodio en las pruebas. En la pausa, el índice de la serie, con el capítulo del Ep. 3 encendido, sobre el tercio derecho.",
+     "pantalla": [
+      {
+       "en": "«la publicó como libro»",
+       "t": "1987 · «LA DEUDA DEFRAUDADA: CONSOLIDACIÓN DE 1850 Y DOMINIO ECONÓMICO EN EL PERÚ»",
+       "ficha": true
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha cae `natural`; el índice entra en la pausa y queda quieto.",
+     "efecto": "Brillo del título en las pruebas.",
+     "sonido": "Hoja. Sin música.",
+     "piezas": [
+      "Ficha",
+      "IndiceSerie",
+      "PruebasDeImprenta"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down proofs: a second typed card lands on top of the first; one title line on the proof page glows faintly in ochre; on the right third, a vertical table of contents list with one entry highlighted. Static camera."
+    },
+    {
+     "id": "7.6",
+     "voz": "Pero la historia de estos vales no terminó en Lima. [PAUSA 0,6s]",
+     "dur_s": 3.7,
+     "pantalla_s": 3.7,
+     "verbo": "viajar",
+     "idea": "La historia sigue fuera de Lima.",
+     "composicion": "Un vale se levanta de la pila; la cámara lo sigue y se llega al mapa del Ep. 2 con Lima a la izquierda y Londres a la derecha.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "El viaje que dice la voz: sigue el vale de la mesa al mapa, `pesado`."
+     },
+     "movimiento": "El vale se levanta `ligero`; la cámara lo sigue; el vale queda sobre Lima.",
+     "efecto": "Ninguno.",
+     "sonido": "Un tic al cambiar de espacio.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png",
+      "Mapa"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A single bond lifting off a desk, a following camera arrow, transitioning to a simple Atlantic map with a dot on the left (Lima) and a dot on the upper right (London)."
+    },
+    {
+     "id": "7.7",
+     "voz": "En septiembre de mil ochocientos cincuenta y dos, Echenique escribió una carta de recomendación para la casa Murrieta, de Londres. Era la misma casa del arreglo de mil ochocientos cuarenta y nueve. [PAUSA 0,6s]",
+     "dur_s": 10.6,
+     "pantalla_s": 10.6,
+     "verbo": "recomendar",
+     "idea": "Una carta a la casa del arreglo de 1849.",
+     "composicion": "La carta, sin texto inventado, junto a Lima. Junto a Londres, la tarjeta del Ep. 2 se enciende.",
+     "pantalla": [
+      {
+       "en": "«una carta de recomendación»",
+       "t": "ECHENIQUE A LOS SEÑORES MURRIETA · LIMA, 10 DE SEPTIEMBRE DE 1852 · Q, n. 139",
+       "ficha": true
+      },
+      {
+       "en": "«arreglo»",
+       "t": "MURRIETA · ARREGLO DE 1849"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La carta entra `natural`; la tarjeta de Londres se enciende. La nota al margen de Mendiburu no se muestra: es del Ep. 4.",
+     "efecto": "Ninguno.",
+     "sonido": "`ep3-cierre`, piano solo: prompt escrito, sin generar.",
+     "piezas": [
+      "obj-19-carta-echenique-murrieta.png (prioridad 1, por generar)",
+      "Tarjeta",
+      "Mapa"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Map: next to the left dot a folded letter with a wax-free seal; next to the upper right dot a small card lights up. Static camera."
+    },
+    {
+     "id": "7.8",
+     "voz": "La carta recomendaba a Mendiburu. Al año siguiente, Echenique lo envió a Londres con dos encargos. [PAUSA 0,8s]",
+     "dur_s": 5.8,
+     "pantalla_s": 5.8,
+     "verbo": "enviar",
+     "idea": "Mendiburu va a Londres.",
+     "composicion": "El medallón de Mendiburu viaja por una ruta en arco de Lima a Londres; lo recorrido se enciende y lo que falta queda punteado.",
+     "pantalla": [
+      {
+       "en": "«Al año siguiente»",
+       "t": "1853 · MINISTRO PLENIPOTENCIARIO EN LONDRES · Q, p. 179"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El medallón viaja `pesado` en arco; la cámara quieta, el mapa ya abarca el viaje.",
+     "efecto": "Lo recorrido se enciende en ocre.",
+     "sonido": "Un tic por tramo del viaje.",
+     "piezas": [
+      "medallon-mendiburu.png",
+      "Mapa"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Map: a small blank-faced oval medallion traveling along a curved arc from the left dot to the upper right dot; the traveled part solid, the rest dotted. Static camera."
+    },
+    {
+     "id": "7.9",
+     "voz": "Uno era volver a negociar ese arreglo. El otro tenía que ver con los vales. [PAUSA 2,5s]",
+     "dur_s": 7.2,
+     "pantalla_s": 7.2,
+     "verbo": "abrir",
+     "idea": "Dos encargos; el segundo queda cerrado.",
+     "composicion": "Dos sobres junto a Londres: el primero rotulado; el segundo cerrado, con un vale asomando, sin nada escrito.",
+     "pantalla": [
+      {
+       "en": "«volver a negociar»",
+       "t": "RENEGOCIAR EL ARREGLO DE 1849"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los sobres entran `natural`; el vale asoma apenas en el segundo y no sale.",
+     "efecto": "Ninguno: queda abierto para el Ep. 4.",
+     "sonido": "`ep3-cierre` sostiene la pausa.",
+     "piezas": [
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-06-sobre-pago.png ×2",
+      "../../public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Map, upper right: two envelopes beside the London dot; the first with a blank cardboard label strip, the second closed with the corner of a bond peeking out. Static camera."
+    },
+    {
+     "id": "7.10",
+     "voz": "",
+     "dur_s": 6.0,
+     "pantalla_s": 6.0,
+     "verbo": "cerrar",
+     "idea": "El libro se cierra; sigue el Ep. 4.",
+     "composicion": "Corte a las pruebas de imprenta, que se cierran sin limpiarse. Fundido a negro. Tarjeta centrada.",
+     "pantalla": [
+      {
+       "en": "sobre el negro",
+       "t": "PRÓXIMO · EL LAVADO"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Las pruebas se cierran `pesado`.",
+     "efecto": "Fundido a negro.",
+     "sonido": "Con el negro y la tarjeta, solo el tema del canal (quena sobre bombo y charango), de 4 a 6 s después de la tarjeta.",
+     "piezas": [
+      "PruebasDeImprenta",
+      "tema-canal.wav (prompt escrito, sin generar)"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down: printer's proofs closing like a book, closing arrow, still showing marks on the pages; then a black frame with a small blank card at center."
+    }
+   ]
+  }
+ ],
+ "metricas": {
+  "planos": 83,
+  "duracion_s": 623.4,
+  "voz_y_pausas_s": 598.6,
+  "respiros_de_montaje_s": 18.8,
+  "tarjeta_final_s": 6,
+  "camara_quieta_pct": 80,
+  "intensidad": [
+   3,
+   2,
+   3,
+   5,
+   3,
+   4,
+   3,
+   2
+  ],
+  "silencio": "3.7: 2 s de silencio absoluto después de «novecientos cuarenta y ocho mil quinientos pesos en vales», más 1 s de montaje.",
+  "bocetos_a_generar": 70,
+  "planos_con_animatic": 17,
+  "planos_con_animatic_que_cambian": [
+   "3.4",
+   "3.6",
+   "3.9",
+   "5.7"
+  ]
+ }
+}
