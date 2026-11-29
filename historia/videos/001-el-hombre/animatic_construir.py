@@ -28,7 +28,7 @@ G3 = "videos/003-la-deuda-defraudada/imagenes/chatgpt/"
 H3 = "videos/003-la-deuda-defraudada/imagenes/higgsfield/"
 R3 = "videos/003-la-deuda-defraudada/imagenes/retratos/"
 VC3 = "videos/003-la-deuda-defraudada/vectorcraft/"
-QUIROZ = H + "medallon-silueta-historiador.png"
+QUIROZ = H + "medallon-quiroz-b.png"  # redibujo de la foto que dio Gerson (29 nov. 2026); la silueta queda de respaldo
 
 
 def mesa(nivel=0.55):

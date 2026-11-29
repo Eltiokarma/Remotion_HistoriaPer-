@@ -126,3 +126,5 @@ Pedido de Gerson: el Prólogo en el mismo mundo ilustrado del Ep. 3. 22 imágene
 - Siluetas: historiador moderno (Quiroz, sin cara) y marino del siglo XVIII (Ulloa).
 
 Del Ep. 3 se reutilizan la galería (mar, islas, barco, mesa, archivo, vales, Estado, monedas, bono, saco de guano, folio) y sus siluetas (`videos/003-la-deuda-defraudada/fuentes.md`). Los títulos, fechas y nombres sobre los objetos los escribe Remotion.
+
+**Medallón de Quiroz (29 de noviembre de 2026).** `medallon-quiroz-a.png` (camisa) y `medallon-quiroz-b.png` (saco, el que se usa): redibujos en el estilo de los medallones de la serie, hechos con Higgsfield a partir de una fotografía de Alfonso W. Quiroz que entregó Gerson (`fotografía_alfonsoquiroznorris.jpeg`, Quiroz con su perro en su estudio). Origen y permiso de la foto: [VERIFICAR antes de publicar; anotar aquí quién la tomó y la autorización]. No es una fotografía: es una ilustración basada en ella, y así se presenta.
