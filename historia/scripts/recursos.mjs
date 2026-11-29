@@ -28,6 +28,7 @@ const MANIFIESTO = path.join(RAIZ, 'recursos/manifiesto.json');
 /** Lo que vive en R2: rutas relativas a historia/, como expresiones regulares. */
 const INCLUIR = [
   /^public\/videos\/[^/]+\/imagenes\/.+/,
+  /^public\/videos\/[^/]+\/bocetos\/.+/,
   /^public\/videos\/[^/]+\/musica\/suno\/.+/,
   /^public\/videos\/[^/]+\/voz\/.+\.wav$/,
   /^public\/compartido\/imagenes\/.+/,

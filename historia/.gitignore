@@ -5,6 +5,7 @@ public/videos/*/voz/*
 # La narración de ElevenLabs (MP3, liviana) sí va a git: el render de la CI la necesita.
 !public/videos/*/voz/*.mp3
 public/videos/*/imagenes/
+public/videos/*/bocetos/
 # La música de Suno (WAV originales y stems): pesada, se guarda en Drive. En git queda su registro en fuentes.md.
 public/videos/*/musica/suno/
 __pycache__/
