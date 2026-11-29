@@ -230,7 +230,7 @@ Antes iba al final, como recuerdo. Ahora va en su año, antes del viaje (ver «T
 **Cambio:** de «la élite derrochó la riqueza del guano» a «la deuda se infló a propósito, con funcionarios cómplices adentro del Estado».
 
 **VO:**
-Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso con una gran biblioteca en Lima. [PAUSA 0,8s] Denegri le sugirió mirar con más cuidado el siglo diecinueve. [PAUSA 1,5s]
+Fuera de la universidad, un estudioso le abrió otro camino: Félix Denegri Luna, dueño de una gran biblioteca en Lima. [PAUSA 0,8s] Fue él quien le sugirió mirar con más cuidado el siglo diecinueve. [PAUSA 1,5s]
 
 Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono. [PAUSA 0,6s] En esos años, los historiadores decían que esa riqueza se había derrochado en lujos. [PAUSA 1,2s]
 
@@ -677,3 +677,5 @@ Después de escuchar la voz, Gerson pidió corregir cuatro cosas. Reescribí tod
 5. **La emoción, pareja.** Hay un tono base por escena y no hay saltos de una frase a otra (ver `narracion_construir.py`).
 
 La copia anterior está en el historial de git. Los datos y las fuentes no cambian.
+
+**ESC 5, primera frase (Gerson, 29 de noviembre de 2026).** «Lo marcó Félix Denegri…» se prestaba a un mal sentido al oírse. Ahora dice: «un estudioso le abrió otro camino: Félix Denegri Luna, dueño de una gran biblioteca en Lima. Fue él quien le sugirió…».

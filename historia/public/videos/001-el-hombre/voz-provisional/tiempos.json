@@ -225,46 +225,46 @@
   ]
  },
  "s05": {
-  "duracion": 49.95,
+  "duracion": 51.88,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 6.84,
-    "texto": "Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso con una gran biblioteca en Lima."
+    "hasta": 7.99,
+    "texto": "Fuera de la universidad, un estudioso le abrió otro camino: Félix Denegri Luna, dueño de una gran biblioteca en Lima."
    },
    {
-    "desde": 7.64,
-    "hasta": 11.48,
-    "texto": "Denegri le sugirió mirar con más cuidado el siglo diecinueve."
+    "desde": 8.79,
+    "hasta": 13.41,
+    "texto": "Fue él quien le sugirió mirar con más cuidado el siglo diecinueve."
    },
    {
-    "desde": 12.98,
-    "hasta": 18.37,
+    "desde": 14.91,
+    "hasta": 20.29,
     "texto": "Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono."
    },
    {
-    "desde": 18.97,
-    "hasta": 24.35,
+    "desde": 20.89,
+    "hasta": 26.28,
     "texto": "En esos años, los historiadores decían que esa riqueza se había derrochado en lujos."
    },
    {
-    "desde": 25.55,
-    "hasta": 32.48,
+    "desde": 27.48,
+    "hasta": 34.4,
     "texto": "Quiroz siguió la deuda que el gobierno decidió pagar con el dinero del guano, en mil ochocientos cincuenta."
    },
    {
-    "desde": 33.08,
-    "hasta": 34.62,
+    "desde": 35.0,
+    "hasta": 36.54,
     "texto": "Y encontró algo peor."
    },
    {
-    "desde": 35.22,
-    "hasta": 42.52,
+    "desde": 37.14,
+    "hasta": 44.45,
     "texto": "Esa deuda se había inflado para que unos pocos se enriquecieran a costa del Estado, con funcionarios cómplices adentro."
    },
    {
-    "desde": 43.72,
-    "hasta": 47.95,
+    "desde": 45.65,
+    "hasta": 49.88,
     "texto": "Ese fue su primer caso: su tesis de mil novecientos ochenta."
    }
   ]
