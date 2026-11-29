@@ -687,3 +687,14 @@ Si hace falta más, el R7 lleva a la pantalla la frase del homenaje a Denegri (E
 ### Fe
 
 **No doy fe.** No quedan altas. Quedan tres medias que necesitan una decisión de Gerson: la duración, que pasa de 8 min mientras no entren los recortes; el texto que repite la voz en la ESC 3 (punto 18), y el de la ESC 8 (punto 19). Además, Gerson tiene que aprobar o rechazar el giro corregido, y el medallón de Ulloa no se dibuja mientras no aparezca el retrato. Con los recortes y una decisión sobre las ESC 3 y 8, el guion queda listo para recibir fe en una segunda pasada.
+
+## Decisiones de Gerson (29 de noviembre de 2026)
+
+1. **El giro equilibrado entra.** La ESC 7 queda como la corrigió el Escribano: «con la misma vara que a los demás», junto con los picos de la p. 532.
+2. **No se recorta.** El Prólogo dura unos 8 minutos y Gerson lo acepta así. La meta de 70 % de voz no se alcanza, y eso se declara.
+3. **La voz dice las cinco preguntas de la ESC 8** mientras la pizarra las escribe. Para `escenas.json` quedan dos excepciones declaradas:
+   - `texto-repite-voz` en la ESC 8, con el motivo «las cinco preguntas son la ficha que vuelve en cada episodio; se escriben mientras se dicen para que el espectador las reconozca después»;
+   - `texto-repite-voz` en la ESC 3 (los afiches), por la misma decisión de no recortar, con el motivo «los afiches son objetos de época que se leen como imagen, no como rótulo».
+4. **`ensenar`:** la voz pasa del 70 % que pide la meta del episodio; el motivo es la decisión de Gerson de no recortar el Prólogo.
+
+**Con estas decisiones quedan resueltas las tres medias abiertas del acta.** Lo que sigue: regenerar la voz completa con `eleven_v4`, reordenar `escenas.json` y adaptar los scripts al guion v2.
