@@ -91,24 +91,20 @@ Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién pod�
 **VO:**
 No era la primera vez que Ulloa denunciaba algo así. [PAUSA 0,6s] En mil setecientos treinta y cinco, el rey lo mandó a Quito con otro joven marino, Jorge Juan. [PAUSA 0,5s] Iban a ayudar a unos científicos franceses a medir la forma de la Tierra. [PAUSA 0,4s] Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente. [PAUSA 1,2s]
 
-Años después, cuando volvían a España, los británicos capturaron el barco de Ulloa, y él alcanzó a echar al mar sus papeles secretos. [PAUSA 1,5s]
-
-Aun así, en mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros del rey. Hacia el final, lo dijeron en una línea: [PAUSA 0,5s] «Empieza el abuso del Perú desde aquellos que debieran corregirlo». [PAUSA 1,5s]
+En mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros del rey. Hacia el final, lo dijeron en una línea: [PAUSA 0,5s] «Empieza el abuso del Perú desde aquellos que debieran corregirlo». [PAUSA 1,5s]
 
 Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí. [PAUSA 0,6s] Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción. [PAUSA 1s]
-
-Y ya había una palabra para eso: un diccionario de la época definía la corruptela como una mala costumbre o un abuso contra la ley. [PAUSA 1,5s]
 
 **Imagen:**
 - «mil setecientos treinta y cinco»: línea de tiempo horizontal, la primera del episodio, que recorre `natural` de 1758 hacia atrás, a 1735; un tic por década. Ficha: `1735 · ENCARGO DEL REY FELIPE V`. Medallones de Ulloa y Jorge Juan [VERIFICAR retratos], con `ULLOA, 19 AÑOS · JUAN, 22 AÑOS`.
 - «medir la forma de la Tierra»: en el mapa, un arco de meridiano cerca de Quito, trazado en tiza.
 - «una orden aparte»: un segundo sobre, lacrado, se separa del primero, `ligero`. Rótulo: `INSTRUCCIONES SEPARADAS · 22 DE ABRIL DE 1735`. Es el objeto que importa: brilla él y se apaga el arco.
 - En la pausa después de «su gente», sin voz: la ruta, en el mapa, recorre `pesado` Quito, Lima, Cartagena, Panamá y los puertos de Chile; cada lugar se enciende cuando la línea pasa. Rótulo: `1736-1744`. Al terminar, la cámara se abre y la ruta queda entera.
-- «cuando volvían a España»: un barco pequeño en el Atlántico; los papeles caen al agua y se hunden despacio (`ligero`, sin bucle visible). Ficha: `OCTUBRE DE 1744 · REGRESAN EN BARCOS SEPARADOS`.
+- Sin voz, después de la ruta (recorte R4: salió de la voz), en un respiro de montaje de unos 5,5 s cortado en la misma pausa: un barco pequeño en el Atlántico; los papeles caen al agua y se hunden despacio (`ligero`, sin bucle visible). Ficha: `OCTUBRE DE 1744 · REGRESAN EN BARCOS SEPARADOS`; después, sola, `CAPTURADO POR LOS BRITÁNICOS, ULLOA ECHA AL MAR SUS PAPELES`. Si el respiro no se corta, la ficha sale y quedan el barco y los papeles.
 - «un informe secreto»: el manuscrito, con su título real abreviado: `«DISCURSO Y REFLEXIONES POLÍTICAS…» · 1749`. Con la cita, la cámara se acerca `solemne` a una sola línea que se escribe a pluma, legible: «Empieza el abuso del Perú desde aquellos que debieran corregirlo». El corrector la subraya en rojo. Quietud de 1,5 s.
 - «Hablaban del virrey»: debajo de la cita, una corona (el rey, lejos, en Madrid) y un sillón con la ficha `VIRREY`, unido por una línea roja a un grupo de siluetas `GRUPOS DE PODER LOCALES`. Es el piso de arriba de la pirámide del botín, que empieza aquí.
 - «un texto fundador»: la cita de Quiroz en una tarjeta, con su página.
-- «corruptela»: la entrada del *Diccionario de autoridades* en tipografía de época, completa como la transcribe Quiroz (p. 76, n. 39); el corrector subraya la última línea, «corruptela de algunos Corregidores». Ficha: `DICCIONARIO DE LA REAL ACADEMIA · 1729`. La palabra queda escrita en la pizarra de tiza.
+- Sin voz, al cerrar la escena (recorte R2: salió de la voz), en un respiro de montaje de unos 5 s: la entrada del *Diccionario de autoridades* en tipografía de época, completa como la transcribe Quiroz (p. 76, n. 39), como textura; se leen solo dos líneas, de a una: la definición, «mala costumbre, o abuso, introducido contra la ley», y la última, «corruptela de algunos Corregidores», que el corrector subraya. Ficha: `DICCIONARIO DE LA REAL ACADEMIA · 1729`. La palabra queda escrita en la pizarra de tiza. Si el respiro no se corta, sale la entrada y queda solo la palabra en la pizarra.
 
 **Sonido:** la pluma en la cita; el agua en los papeles al mar; un tic por cada lugar de la ruta.
 
@@ -271,10 +267,6 @@ Ulloa pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgat
 
 Ulloa le mandó a Amat una última carta, con los delitos que el virrey había dejado sin castigo. [PAUSA 0,5s] En venganza, Amat metió preso a Juan de Alasta, su fiador, el que respondía por Ulloa con sus bienes. [PAUSA 0,6s] En la cárcel, Alasta mostró señales de locura. [PAUSA 2s]
 
-Contra el interino de las cuentas, Ulloa solo había conseguido una orden para sacarlo de Huancavelica. [PAUSA 0,3s] El libro no registra ninguna pena contra él. [PAUSA 1,2s]
-
-Dos historiadores explican el fracaso de Ulloa porque no supo negociar con los corruptos. [PAUSA 0,4s] Según Quiroz, para ellos la corrupción fue «un factor necesario, y hasta positivo» para que funcionaran las colonias. [PAUSA 1,5s]
-
 **Imagen:**
 - «encarcelar»: la línea de tiempo de Ulloa, de 1758 a 1764, ocupa el ancho de la pantalla; la cámara la recorre de izquierda a derecha a lo largo de toda la escena, `pesado`, y se detiene en cada marca cuando la voz la nombra.
 - «los veedores»: en la pizarra, `VEEDOR = ENCARGADO DE VIGILAR LA MINA`. Fichas `JOSÉ CAMPUZANO · JUAN AFINO · VEEDORES` y `JOSÉ GORDILLO · TENIENTE DE VEEDOR`, siluetas detrás de una reja que cae `tenso`, sin rebote (es metal). Marca `OCTUBRE DE 1760`.
@@ -289,8 +281,8 @@ Dos historiadores explican el fracaso de Ulloa porque no supo negociar con los c
 - «y perdió»: corte a la pizarra vacía. La frase de Quiroz se escribe entera, en tiza, y la cámara se queda quieta. Durante el silencio no se mueve nada.
 - «una última carta»: ficha `PANAMÁ · 5 DE DICIEMBRE DE 1764 · ÚLTIMA CARTA A AMAT`. En una esquina, sin voz: `AMAT AL CONSEJO, 1765: QUE «UN HECHO IGUAL NO QUEDE SIN CASTIGO»… CONTRA ULLOA`.
 - «Juan de Alasta»: en la pizarra, `FIADOR = EL QUE RESPONDE POR OTRO CON SU DINERO`. Silueta de Alasta detrás de la misma reja de los veedores, que ahora se cierra sobre él. Con «señales de locura», la imagen se queda quieta; no se dramatiza.
-- «Al interino de las cuentas»: la silueta de Vega de la ESC 0 vuelve, sin sello. Rótulo `ORDEN PARA SACARLO DE HUANCAVELICA · NINGUNA PENA REGISTRADA EN EL LIBRO`.
-- «Algunos historiadores»: dos tarjetas enfrentadas en la pizarra. Izquierda: `NO SUPO NEGOCIAR · MOLINA MARTÍNEZ, 1995; MCFARLANE, 1996`. Derecha: `«UN FACTOR NECESARIO, Y HASTA POSITIVO» · ASÍ LO VEN, SEGÚN QUIROZ`. El corrector subraya la derecha.
+- (Recorte R3: Vega salió de la voz y de esta escena. Su silueta de la ESC 0 vuelve en la columna `SIN PENA REGISTRADA EN EL LIBRO` de la ESC 8.)
+- Sin voz, al cerrar la escena (recorte R1: salió de la voz), en un respiro de montaje de unos 7 s después de la quietud de Alasta: dos tarjetas enfrentadas en la pizarra, que entran de a una. Izquierda: `NO SUPO NEGOCIAR · MOLINA MARTÍNEZ, 1995; MCFARLANE, 1996`. Derecha: `«UN FACTOR NECESARIO, Y HASTA POSITIVO» · ASÍ LO VEN, SEGÚN QUIROZ`. El corrector subraya la derecha. Si el respiro no se corta, las tarjetas salen.
 
 **Sonido:** la música en tensión desde la reja de Mesía; un golpe con la acusación. Después de «y perdió», 2 s de silencio absoluto (CLAUDE §6). La música vuelve muy baja con «una última carta».
 
@@ -338,7 +330,7 @@ Los reformadores tampoco duraron: Areche se fue impopular, y unos años después
 **VO:**
 Pero a los que abusaban casi nunca los castigaron. [PAUSA 0,4s] Quiroz llama a los juicios de residencia mecanismos «de prominente ineficacia». [PAUSA 0,4s] Escribe que «la mayoría de las veces, los residenciados eran absueltos o reprendidos levemente». [PAUSA 1,2s]
 
-Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción. [PAUSA 0,5s] La residencia de Amat tuvo ciento veintiuna piezas, y el libro tampoco registra su sentencia. [PAUSA 0,6s] Los castigos claros que cuenta el libro cayeron sobre funcionarios medianos, o sobre los que denunciaban. [PAUSA 1,2s]
+Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción. [PAUSA 0,5s] Los castigos claros que cuenta el libro cayeron sobre funcionarios medianos, o sobre los que denunciaban. [PAUSA 1,2s]
 
 Quiroz advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción. [PAUSA 1,2s]
 
@@ -349,8 +341,8 @@ Entonces, ¿quién podía pararlo? [PAUSA 0,5s] Ulloa perdió, Túpac Amaru fue 
 - «de prominente ineficacia»: la balanza del juez de la ESC 4 vuelve. La cita entera, en pantalla, debajo.
 - «absueltos o reprendidos levemente»: una fila de expedientes con sellos que caen uno tras otro, `ligero`: `ABSUELTO`, `REPRENDIDO`, `ABSUELTO`. Ninguno rojo.
 - «perdieron el cargo»: tres fichas en la línea de tiempo, apagadas: `CASTELLDOSRIUS · SEPARADO EN 1709`, `GUIRIOR · REEMPLAZADO EN 1780`, `PEZUELA · DEPUESTO EN 1821`. Debajo de las tres: `PENA POR CORRUPCIÓN EN SU RESIDENCIA, REGISTRADA EN EL LIBRO: NINGUNA`.
-- «ciento veintiuna piezas»: una pila de legajos `pesado`, `RESIDENCIA DE AMAT · 1777 · 121 PIEZAS`, con una casilla vacía `SENTENCIA: NO REGISTRADA EN EL LIBRO`. Al lado, sin voz: `DEMANDAS DE PARTICULARES CONTRA AMAT: MÁS DE 750 000 PESOS`.
-- «los castigos claros»: dos columnas. A la izquierda, `CASTIGADOS`: `TRES EMPLEADOS DE LA MINA DE HUANCAVELICA, PRESOS (FINES DE LA DÉCADA DE 1780)`, `UN OFICIAL DEL CONSULADO QUE DESTAPÓ UN CONTRABANDO (1711)`, `JUAN DE ALASTA`. A la derecha, `SIN PENA REGISTRADA EN EL LIBRO`: los virreyes, Vega y los veedores que soltó Mesía. Ulloa no va en ninguna: lo acusaron, pero el libro no da su sentencia. El rojo es para la columna de la derecha.
+- Sin voz (recorte R5: salió de la voz), en un respiro de montaje de unos 4,5 s después de «una pena por corrupción»: una pila de legajos `pesado`, `RESIDENCIA DE AMAT · 1777 · 121 PIEZAS`, y después una casilla vacía `SENTENCIA: NO REGISTRADA EN EL LIBRO`. El rótulo de las demandas, `DEMANDAS DE PARTICULARES CONTRA AMAT: MÁS DE 750 000 PESOS`, entra tercero y solo si el respiro llega a unos 8 s; si no, sale (regla del Escribano para los rótulos sin voz).
+- «los castigos claros»: dos columnas. A la izquierda, `CASTIGADOS`: `TRES EMPLEADOS DE LA MINA DE HUANCAVELICA, PRESOS (FINES DE LA DÉCADA DE 1780)`, `UN OFICIAL DEL CONSULADO QUE DESTAPÓ UN CONTRABANDO (1711)`, `JUAN DE ALASTA`. A la derecha, `SIN PENA REGISTRADA EN EL LIBRO`: los virreyes, Vega (su silueta de la ESC 0, que aquí cierra su hilo: recorte R3) y los veedores que soltó Mesía. Ulloa no va en ninguna: lo acusaron, pero el libro no da su sentencia. El rojo es para la columna de la derecha.
 - «el historiador no es un juez»: en la pizarra, la cita textual completa: el análisis «no debe asumir, por tanto, el papel de jueces anacrónicos del pasado» y «la falta de sentencias condenatorias no implica que no haya habido corrupción» (Q, p. 43).
 - «Entonces»: la pregunta del gancho vuelve a la pizarra, `¿QUIÉN PODÍA PARARLO?`. Debajo se escribe la respuesta de Quiroz, entre comillas. Es el remate de la sección: tamaño grande, sola, quieta durante la pausa de 2,5 s.
 
@@ -381,6 +373,7 @@ Entonces, según Quiroz, el abuso que denunció Ulloa costaba el equivalente a e
 
 **Imagen:**
 - Es la escena del gráfico (DIRECCION §2.10: cada barra es un dato real y dice qué es). Va en motion graphics propio sobre papel, no en la pizarra [DEFINIR con Gerson: la guía deja la decisión al director].
+  **[PROPUESTA del agente, 29 de noviembre de 2026; decide Gerson.]** Un solo pliego de papel milimetrado, a máquina, sobre la mesa del expediente (`fondo-mesa-expediente.png`), como la hoja de trabajo de Quiroz: el gráfico es un papel más del expediente, no una pantalla. En Remotion, una pieza nueva del catálogo, `CuadroPorDecada` (`src/escenas/` o `src/components/graficos/`), en SVG de 1920 × 1080, con props desde `escenas.json`: `serie` (década, valor y fuente de cada barra), `base` (`gasto` o `pbi`), `eje` fijo de 0 a 100 %, `crece` (0–1 por barra) y `subraya` (las barras que marca el corrector). Reglas: el eje no cambia entre las dos series, para que el paso al PBI se vea como una caída real y no como un cambio de escala; cada barra crece con `tramo(…, 'pesado')`, sin deformarse (CLAUDE §4), con su década y su porcentaje escritos a máquina al llegar; el tic por barra sale del mismo beat. Al cambiar de base, las barras bajan en su sitio (`pesado`) y el título del eje se reescribe (`% DEL GASTO DEL VIRREINATO` → `% DEL PBI`): las dos series nunca a la vez. La columna de los cuatro rubros sale de la pirámide del botín (la misma pieza que se desarma), los dos recipientes son la otra pieza nueva del inventario y la fila de diez monedas es `obj-27-moneda-plata.png` × 10, con el rojo de culpa en las que se encienden. Se prueba antes en `historia/laboratorio/` con una muestra de 5 s.
 - «suma los fondos desviados»: la pirámide del botín de la ESC 5 se desarma: sus cuatro pisos se apilan como cuatro bloques de una columna, `pesado`, y cada uno se rotula al llegar con su nombre del cuadro 1.1: `I PREMIO DEL VIRREY` · `II OTRAS IRREGULARIDADES DE OFICIALES` · `III INEFICIENCIA LIGADA A LA CORRUPCIÓN` · `IV RENTAS PERDIDAS POR EL CONTRABANDO`. El bloque II es el más alto: se ve sin decirlo que lo grueso estaba abajo. El ejemplo de la suma va en dos líneas y solo durante la pausa de 0,6 s y el arranque de «Después compara» (unos 4,5 s de lectura): `CUADRO 1.1 · AMAT, 1761-1776` / `0,3 + 1,2 + 0,5 + 0,3 = 2,3 MILLONES DE PESOS AL AÑO`. Si no alcanza, sale.
 - «lo que gastaba el virreinato»: a la derecha de la columna aparecen dos recipientes, uno al lado del otro: `GASTO DEL VIRREINATO` (chico) y `PBI · TODA LA ECONOMÍA` (grande). Solo brilla el que la voz nombra.
 - «a partir de la plata»: dentro del recipiente del PBI, una barra de plata ocupa una décima parte: `SUPUESTO: LA PLATA ERA EL 10 % DEL PBI (7 % DESDE 1777, SOLO BAJO PERÚ)`.

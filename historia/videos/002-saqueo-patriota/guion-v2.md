@@ -4,7 +4,7 @@
 **Formato:** 100 % Remotion · 1920×1080 · 30 fps
 **Pregunta central:** ¿Cómo nace endeudado un país que acaba de liberarse? Se abre en el gancho y se responde en la ESC 9, con el arreglo de Londres y la pila de adentro sin pagar.
 **Palabra del episodio:** *saqueo patriota* (título de Quiroz, p. 130). Va a pantalla completa, quieta, al final de la ESC 2.
-**Duración estimada:** 2150 palabras de voz después de las correcciones del Escribano. Con la voz real de la serie (eleven_v4, unas 3,2 palabras por segundo) dan 11 min 12 s, más 2 min de pausas escritas: **unos 13 min 12 s** de narración, sin contar la tarjeta final. Con la tasa global medida (1719 palabras en 9 min 28 s, pausas incluidas) darían unos 11 min 50 s; el valor real cae entre los dos. La meta es de 12 min: los recortes propuestos están en el acta del Escribano. Se mide de nuevo con la voz provisional. (El cálculo anterior, a 2,6 palabras por segundo, daba 15 min 50 s.)
+**Duración estimada:** 2150 palabras de voz después de las correcciones del Escribano. Con la voz real de la serie (eleven_v4, unas 3,2 palabras por segundo) dan 11 min 12 s, más 2 min de pausas escritas: **unos 13 min 12 s** de narración, sin contar la tarjeta final. Con la tasa global medida (1719 palabras en 9 min 28 s, pausas incluidas) darían unos 11 min 50 s; el valor real cae entre los dos. La meta es de 12 min: los recortes propuestos están en el acta del Escribano. Se mide de nuevo con la voz provisional. (El cálculo anterior, a 2,6 palabras por segundo, daba 15 min 50 s.) **Después de los recortes del 29 de noviembre de 2026:** 1999 palabras y unos 12 min 18 s de narración; ver «Recortes aplicados», al final.
 **Estado:** borrador del Escribidor, para el Escribano. Escrito el 21 de noviembre de 2026 sobre la estructura aprobada (`arco-estructura.md`, «Ep. 2 · Saqueo patriota (versión 2)») y el expediente (`diseno/expediente.md`). Reaprovecha la voz del guion v1 que ya pasó por el Escribano (`guion.md`, que no se toca porque lo leen los scripts de la voz) y corrige lo que el expediente marca en su §7.
 
 Las marcas entre corchetes son de dirección: `[PAUSA 1s]` va a la voz; `[SILENCIO 2s]` quita también la música (una sola vez en el episodio, en la ESC 3). **Imagen** dice qué aparece con cada frase, con su peso de movimiento (`solemne`, `pesado`, `natural`, `ligero`, `tenso`) y qué hace la cámara y por qué. **Fuente** da la página: Q es Quiroz 2013 y V es Vizcarra 2011. Lo que va en pantalla no se lee en voz alta: nombres completos, cargos, fechas exactas, cifras exactas y su equivalente en soles de hoy.
@@ -129,7 +129,7 @@ Quiroz le puso un nombre a todo esto. [PAUSA 1s] Saqueo patriota. [PAUSA 2,5s]
 - «a oficiales»: las haciendas viajan en arco hacia una fila de fichas de oficiales (`natural`). Lista en pantalla, sin voz: `SUCRE · O'HIGGINS · ECHENIQUE · REYES · CERDEÑA · PLAZA, «ENTRE OTROS»` (p. 132). En la esquina, el antecedente colonial: `COMO EN LA VENTA DE LAS HACIENDAS JESUITAS, 1767–1780: «IRREGULARIDADES, FAVORITISMO Y PATRONAZGO»` (p. 131).
 - «el premio»: la palabra del Ep. 1 vuelve en su tipografía de entonces, `PREMIO`, sobre la ficha de una hacienda. Se mueve poco: solo cambia lo que tiene debajo (del virrey a la hacienda).
 - «José Rufino Echenique»: su medallón (el de la galería del 0·3) se ilumina en la fila y gana una flecha punteada que sale del cuadro: `→ PRESIDENTE EN 1851`. Bucle abierto hacia el Ep. 3.
-- En provincias, sin voz y a un costado: `SAYÁN, OCTUBRE DE 1821 · CAPITÁN JUAN DELGADO · 58 TESTIGOS CONFIRMAN LOS CARGOS` y `COCHRANE SE APROPIA DE LA PLATA EN BARRAS` (p. 132). Se leen en la pausa de 1,2 s.
+- En provincias, sin voz y a un costado, un solo rótulo: `SAYÁN, OCTUBRE DE 1821 · CAPITÁN JUAN DELGADO · 58 TESTIGOS CONFIRMAN LOS CARGOS` (p. 132). Se lee en unos 4 s: la pausa de 1,2 s más un respiro de montaje. Cochrane y la plata en barras pasan a la descripción del video (recorte de pantalla del acta, M15).
 - «Saqueo patriota»: todo se apaga. La palabra del episodio, a pantalla completa, quieta (`solemne`, entrada lenta y sin desplazamiento). Se queda los 2,5 s de la pausa.
 
 **Sonido:** campanas de Lima lejos al abrir; un golpe de lacre por cada casa marcada, y solo en las tres primeras. Con la palabra del episodio, la música queda sola, en un acorde sostenido (estado: protagonista breve).
@@ -145,7 +145,7 @@ Quiroz le puso un nombre a todo esto. [PAUSA 1s] Saqueo patriota. [PAUSA 2,5s]
 **Carga en la voz:** 1824, Bolívar, Callao, 1826, un millón, Sucre (6).
 
 **VO:**
-Un testigo extranjero lo vio así en mayo de mil ochocientos veinticuatro. [PAUSA 0,5s] El cónsul de Estados Unidos en Lima llamó invasores a los que vinieron a proclamar la libertad y la independencia. [PAUSA 0,5s] Escribió que eran crueles, rapaces, carentes de principios e incapaces. [PAUSA 1,2s]
+En mayo de mil ochocientos veinticuatro, el cónsul de Estados Unidos en Lima llamó invasores a los que vinieron a proclamar la libertad y la independencia. [PAUSA 0,5s] Escribió que eran crueles, rapaces, carentes de principios e incapaces. [PAUSA 1,2s]
 
 Bolívar llegó para la campaña final y siguió el mismo camino. [PAUSA 0,5s] Confiscó los bienes de los que se habían refugiado en la fortaleza del Callao, el último bastión realista. [PAUSA 0,5s] Y ordenó tomar los adornos de plata de las iglesias para mantener al ejército. [PAUSA 0,8s] En mil ochocientos veintiséis, con el Estado en extrema penuria y endeudado, el Congreso lo recompensó con más de un millón de pesos. [PAUSA 1,2s]
 
@@ -178,23 +178,23 @@ Entonces, lo que se tomó en nombre de la patria no desapareció: se volvió deu
 
 **Cambio:** de «el préstamo era la salida» a «los que lo negociaron hacían negocio propio».
 **Intensidad:** 3.
-**Carga en la voz:** García del Río, Paroissien, Kinder, 1823, Riva-Agüero, cien mil pesos, La Fuente (7). Presenta el bono y su precio.
+**Carga en la voz:** Paroissien, Kinder, 1823, Riva-Agüero, cien mil pesos, La Fuente (6; García del Río pasó a pantalla con el recorte R4). Presenta el bono y su precio.
 
 **VO:**
-Ya desde mil ochocientos veintidós, con el crédito arruinado adentro, se buscaba dinero afuera. [PAUSA 0,6s] El primer préstamo lo negociaron dos enviados y amigos de San Martín: Juan García del Río y el médico británico James Paroissien. [PAUSA 0,6s] El contratista fue un banquero de Londres, Thomas Kinder. [PAUSA 1s]
+Ya desde mil ochocientos veintidós, con el crédito arruinado adentro, se buscaba dinero afuera. [PAUSA 0,6s] El primer préstamo lo negociaron dos enviados y amigos de San Martín; uno era el médico británico James Paroissien. [PAUSA 0,6s] El contratista fue un banquero de Londres, Thomas Kinder. [PAUSA 1s]
 
 Kinder vendía el préstamo en bonos a compradores de Londres. [PAUSA 0,5s] Un bono es un papel de deuda que se compra y se vende, y su precio se cuenta sobre cien. [PAUSA 1,2s]
 
-Mientras negociaba con Kinder en nombre del Perú, Paroissien hacía negocios privados con el mismo Kinder. [PAUSA 0,6s] San Martín ya lo había recompensado con el grado de general y con parte de una hacienda confiscada. [PAUSA 0,6s] Quiroz llama a esos tratos impropios e incompatibles con su misión. [PAUSA 1,2s]
+Mientras negociaba con Kinder en nombre del Perú, Paroissien hacía negocios privados con el mismo Kinder. [PAUSA 0,6s] Quiroz llama a esos tratos impropios e incompatibles con su misión. [PAUSA 1,2s]
 
 El Congreso aprobó el préstamo en mil ochocientos veintitrés, con José de la Riva-Agüero como primer presidente del Perú. [PAUSA 0,6s] A Riva-Agüero lo acusaron de presionar por una ley que le diera cien mil pesos del préstamo y valiosas tierras del Estado. [PAUSA 0,5s] Según la acusación, eran para él y para sus socios. [PAUSA 0,6s] Uno de sus acusadores fue el general La Fuente, el mismo que lo había depuesto. [PAUSA 1,5s]
 
 **Imagen:**
 - La ruta Londres–Lima, en el mapa (no en la pizarra: es un trayecto). El barco de los enviados recorre el Atlántico (`pesado`); la cámara lo sigue y frena en Londres. Ficha `LONDRES · 1822`. Al llegar, la cámara se abre para que se vea la ruta entera.
-- «dos enviados»: medallones de García del Río (ficha `JUAN GARCÍA DEL RÍO · «EL COLOMBIANO»`) y de Paroissien (`JAMES PAROISSIEN · MÉDICO BRITÁNICO`). Debajo, la carta de los propios enviados, en un fragmento textual que se lee en 4 s: `«ha inducido ya a varios especuladores a solicitarnos para facilitar la realización de un empréstito» · LONDRES, 7 DE SEPTIEMBRE DE 1822`. La frase completa, con «exceziva [sic]», va en la descripción. Y `SAN MARTÍN LES DIO 40 000 PESOS PARA SUELDOS Y LEGACIÓN` (n. 24).
+- «dos enviados»: medallones de García del Río (ficha `JUAN GARCÍA DEL RÍO · «EL COLOMBIANO»`; su nombre ya no va en la voz: recorte R4) y de Paroissien (`JAMES PAROISSIEN · MÉDICO BRITÁNICO`). Debajo, la carta de los propios enviados, en un fragmento textual que se lee en 4 s: `«ha inducido ya a varios especuladores a solicitarnos para facilitar la realización de un empréstito» · LONDRES, 7 DE SEPTIEMBRE DE 1822`. La frase completa, con «exceziva [sic]», va en la descripción. Y `SAN MARTÍN LES DIO 40 000 PESOS PARA SUELDOS Y LEGACIÓN` (n. 24).
 - «Thomas Kinder»: silueta con ficha `BANQUERO · CONTRATISTA DE LA EMISIÓN`.
 - «un bono»: pizarra de tiza a un lado del mapa. Un papel con `£100` arriba y, debajo, `PRECIO: __ DE CADA 100`, con el espacio en blanco. No se pone un precio inventado: el número llega en la ESC 5, con el dato real (`ligero`).
-- «Paroissien hacía negocios privados»: un trazo une a Paroissien con Kinder por arriba (`EN NOMBRE DEL PERÚ`) y otro por abajo (`NEGOCIOS PRIVADOS`). Los dos trazos brillan a la vez: es una comparación. Con «el grado de general», a la ficha de Paroissien se le suma `GENERAL · PARTE DE UNA HACIENDA CONFISCADA`.
+- «Paroissien hacía negocios privados»: un trazo une a Paroissien con Kinder por arriba (`EN NOMBRE DEL PERÚ`) y otro por abajo (`NEGOCIOS PRIVADOS`). Los dos trazos brillan a la vez: es una comparación. Con «Quiroz llama a esos tratos», a la ficha de Paroissien se le suma, sin voz, `GENERAL · PARTE DE UNA HACIENDA CONFISCADA` (la recompensa de San Martín salió de la voz: recorte R3).
 - «Riva-Agüero»: medallón y ficha `JOSÉ DE LA RIVA-AGÜERO · PRIMER PRESIDENTE · 1823`. Sin voz: `«SE LE CONCEDIÓ […] EL MÁS ALTO RANGO MILITAR, A PESAR DE NO HABER PARTICIPADO EN BATALLA ALGUNA»` (p. 138).
 - «cien mil pesos»: rótulo `100 000 PESOS + «VALIOSAS CONCESIONES DE TIERRAS DEL ESTADO» · ≈ 11 MILLONES DE SOLES DE HOY*` (`natural`). La ficha dice `ACUSACIÓN`, no `HECHO`.
 - «el general La Fuente»: su medallón entra y se pone frente a Riva-Agüero. Ficha `ANTONIO GUTIÉRREZ DE LA FUENTE · LO DEPUSO EN 1823 · LO ACUSÓ EN SU MANIFIESTO, TRUJILLO, 1824`. Sin voz, la cita: `«la increíble y espantosa dilapidación de los caudales públicos»`. Esta ficha no se va: vuelve en la ESC 6.
@@ -210,7 +210,7 @@ El Congreso aprobó el préstamo en mil ochocientos veintitrés, con José de la
 
 **Cambio:** de «llegó el dinero» a «llegó la mitad, y los diplomáticos terminaron siendo acreedores del Estado».
 **Intensidad:** 4.
-**Carga en la voz:** 1825, Robertson, dos por ciento, 1826, treinta, Ulloa y Juan (6).
+**Carga en la voz:** 1825, Robertson, dos por ciento, 1826, treinta (5; Ulloa y Juan pasaron a pantalla con el recorte R1).
 
 **VO:**
 En enero de mil ochocientos veinticinco se contrató un segundo préstamo, otra vez con Kinder. [PAUSA 0,5s] Lo contrató un nuevo agente del Perú, el comerciante John Parish Robertson, que cobraba una comisión del dos por ciento. [PAUSA 0,5s] Bolívar esperaba ansioso ese dinero, y una parte era para comprar fusiles. [PAUSA 1s]
@@ -218,8 +218,6 @@ En enero de mil ochocientos veinticinco se contrató un segundo préstamo, otra 
 Kinder no entregó el dinero convenido, y el Estado no pudo cubrir los intereses. [PAUSA 0,6s] De los dos préstamos, al Perú llegó la mitad, después de comisiones, gastos e intereses cobrados por adelantado. [PAUSA 0,6s] Según Quiroz, lo poco que llegó se malgastó además en pagos exagerados a los oficiales del ejército de Bolívar. [PAUSA 1,2s]
 
 A fines de mil ochocientos veinticinco se desplomó la bolsa de Londres, y en mil ochocientos veintiséis el Perú dejó de pagar. [PAUSA 0,6s] Ese año, según los diplomáticos peruanos en Londres, sus bonos llegaron a caer a treinta: treinta libras por cada cien que prometían. [PAUSA 1,2s]
-
-Ese mismo año, en Londres, un comerciante inglés publicó el informe secreto de Ulloa y Juan, el del episodio anterior. [PAUSA 0,5s] Lo publicó para advertir sobre las malas condiciones políticas y de inversión que heredaba Hispanoamérica. [PAUSA 0,5s] Quiroz no une los dos hechos: solo coinciden las fechas. [PAUSA 1s]
 
 Sin sueldo, los diplomáticos peruanos en Londres terminaron siendo acreedores del mismo Estado que representaban. [PAUSA 0,5s] Y según Quiroz, encontraron la forma de enriquecerse con comisiones y tratos impropios. [PAUSA 1,2s]
 
@@ -233,10 +231,10 @@ Entonces, de Londres quedó una deuda de cerca de un millón ochocientas mil lib
 - «llegó la mitad»: vuelven las cien monedas del gancho, ahora como suma de los dos préstamos: `£1 816 000* · ≈ 1240 MILLONES DE SOLES DE HOY*`. La mitad se queda en Londres, dividida en tres montones rotulados `COMISIONES`, `GASTOS` e `INTERESES POR ADELANTADO` (`pesado`). Cierra el bucle de la ESC 0.
 - «a los oficiales»: la mitad que llegó a Lima se reparte hacia fichas de oficiales del ejército de Bolívar, sin nombres.
 - «se desplomó la bolsa»: una línea de precios en el pizarrón de la bolsa cae (`tenso`) y la ruta Londres–Lima se corta en rojo. Ficha `IMPAGO · 1826`.
-- «a treinta»: vuelve la pizarra del bono de la ESC 4 y el espacio en blanco se llena: `PRECIO: 30 DE CADA 100` (`solemne`). Sin voz, la cita: `«el abatido crédito que se hallan los fondos del Perú que algún día han descendido a 30» · OLMEDO Y PAREDES, LONDRES, 2 DE MARZO DE 1826`. Debajo: `1826–1849: «FRECUENTEMENTE POR DEBAJO DEL 20 % DEL VALOR NOMINAL»` (V, p. 11).
-- «un comerciante inglés publicó el informe»: entra el libro de 1826 con su portada legible, `NOTICIAS SECRETAS DE AMÉRICA · JORGE JUAN Y ANTONIO DE ULLOA · LONDRES, 1826 · ED. DAVID BARRY`. Es el «Discurso» de 1749 del Ep. 1. El libro y la ficha `IMPAGO · 1826` quedan lado a lado, separados por una línea fina sin flecha: coinciden en el año y nada más. Ninguna flecha los une.
-- «Sin sueldo»: ficha `JOSÉ J. OLMEDO Y JOSÉ GREGORIO PAREDES · LONDRES, 1826 · PAGABAN LOS GASTOS «CON SUS PROPIOS RECURSOS Y CON CRÉDITO PRIVADO»` (p. 140). Se atenúa antes de «enriquecerse»: a ellos el libro no los acusa. Con «acreedores», la palabra entre comillas, como la escribe Quiroz: `«ACREEDORES» DEL ESTADO · FINES DE LOS AÑOS VEINTE Y AÑOS TREINTA`. Con «enriquecerse», entra la ficha del caso que el libro nombra: `JUAN MANUEL ITURREGUI · LEGACIÓN EN LONDRES, 1827–1838`. Semilla del Ep. 4, sin voz: `JUAN MANUEL ITURREGUI, 1827: COMPRAR LOS BONOS «CONSULTANDO EL MAYOR SECRETO»` (n. 32), y `«IMPOSIBLE VIVIR EN LONDRES […] SIN UN GASTO DE £ DOS MIL CUANDO MENOS; Y LA ASIGNACIÓN QUE SE ME HACE ES DE OCHOCIENTOS»` (n. 31).
-- «Entonces»: la mesa de las dos deudas, con el contrato de afuera más grueso y la mitad de sus monedas en Londres. Al costado, sin voz: `NUEVA GRANADA «SENTÓ ESTE PATRÓN» EN 1820; LUEGO, CHILE Y MÉXICO` (p. 136). La cámara se abre y queda quieta.
+- «a treinta»: vuelve la pizarra del bono de la ESC 4 y el espacio en blanco se llena: `PRECIO: 30 DE CADA 100` (`solemne`). Sin voz, la cita: `«el abatido crédito que se hallan los fondos del Perú que algún día han descendido a 30» · OLMEDO Y PAREDES, LONDRES, 2 DE MARZO DE 1826`. Es la única cifra de los bonos en pantalla: el `«FRECUENTEMENTE POR DEBAJO DEL 20 %»` de V pasa a la descripción (recorte de pantalla del acta, M16).
+- En la pausa de 1,2 s después de «a treinta», sin voz (el párrafo salió de la voz: recorte R1): entra el libro de 1826 con su portada legible, `NOTICIAS SECRETAS DE AMÉRICA · JORGE JUAN Y ANTONIO DE ULLOA · LONDRES, 1826 · ED. DAVID BARRY`. Es el «Discurso» de 1749 del Ep. 1. El libro y la ficha `IMPAGO · 1826` quedan lado a lado, separados por una línea fina sin flecha: coinciden en el año y nada más. Ninguna flecha los une. Necesita unos 4 s de lectura: la pausa más un respiro de montaje.
+- «Sin sueldo»: ficha `JOSÉ J. OLMEDO Y JOSÉ GREGORIO PAREDES · LONDRES, 1826 · PAGABAN LOS GASTOS «CON SUS PROPIOS RECURSOS Y CON CRÉDITO PRIVADO»` (p. 140). Se atenúa antes de «enriquecerse»: a ellos el libro no los acusa. Con «acreedores», la palabra entre comillas, como la escribe Quiroz: `«ACREEDORES» DEL ESTADO · FINES DE LOS AÑOS VEINTE Y AÑOS TREINTA`. Con «enriquecerse», entra la ficha del caso que el libro nombra: `JUAN MANUEL ITURREGUI · LEGACIÓN EN LONDRES, 1827–1838`. Semilla del Ep. 4, sin voz, una sola cita: `JUAN MANUEL ITURREGUI, 1827: COMPRAR LOS BONOS «CONSULTANDO EL MAYOR SECRETO»` (n. 32). La de los gastos en Londres (n. 31) pasa a la descripción (recorte de pantalla del acta, M16).
+- «Entonces»: la mesa de las dos deudas, con el contrato de afuera más grueso y la mitad de sus monedas en Londres. La cámara se abre y queda quieta. (El rótulo de Nueva Granada, Chile y México salió de la pantalla: recorte del acta, M16.)
 
 **Sonido:** el ruido de la bolsa de Londres crece hasta «se desplomó» y se corta en un golpe grave (estado: tensión → golpe). Después, solo un reloj de pared en la legación vacía. La música vuelve con «Entonces».
 
@@ -248,7 +246,7 @@ Entonces, de Londres quedó una deuda de cerca de un millón ochocientas mil lib
 
 **Cambio:** de «el problema era la deuda» a «la riqueza también salía, con autoridades que lo protegían».
 **Intensidad:** 3.
-**Carga en la voz:** el dólar, 1819–1825, veintisiete millones, Witt, 1825, sesenta mil, Gibbs, doscientos mil, Castilla (9 en unos 108 s). Presenta el dólar.
+**Carga en la voz:** el dólar, 1819–1825, veintisiete millones, Witt, 1825, sesenta mil, Gibbs, doscientos mil (8; Castilla pasó a la ESC 7 con el recorte R2). Presenta el dólar.
 
 **VO:**
 Antes y después del impago, la riqueza del país salía por mar. [PAUSA 0,5s] Aquí aparece otra moneda, el dólar de Estados Unidos: para el siglo diecinueve, Quiroz cuenta un peso como un dólar. [PAUSA 1s]
@@ -257,7 +255,7 @@ El cónsul británico en Lima hizo una cuenta. [PAUSA 0,4s] Entre mil ochociento
 
 Un comerciante alemán en Lima, Heinrich Witt, lo dejó escrito en su diario. [PAUSA 0,5s] En julio de mil ochocientos veinticinco supervisó un despacho de sesenta mil dólares para la casa inglesa Antony Gibbs. [PAUSA 0,5s] Ese día habló con el arriero que había traído plata piña desde Arequipa, la plata sin quintar del episodio anterior. [PAUSA 0,5s] Habló también con un piloto que se había comprometido a subirla de contrabando a un barco de guerra. [PAUSA 0,4s] Se hizo esa noche, sin contratiempos. [PAUSA 1,2s]
 
-En tierra, el contrabando tenía protectores. [PAUSA 0,5s] Según un diplomático francés, como prefecto de Arequipa, La Fuente protegía el contrabando y desvió fondos públicos hasta juntar al menos doscientos mil pesos. [PAUSA 0,6s] Era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos. [PAUSA 1s] A Ramón Castilla, que años después sería presidente, también lo acusaron en esos años de ayudar al contrabando de licor. [PAUSA 1s]
+En tierra, el contrabando tenía protectores. [PAUSA 0,5s] Según un diplomático francés, como prefecto de Arequipa, La Fuente protegía el contrabando y desvió fondos públicos hasta juntar al menos doscientos mil pesos. [PAUSA 0,6s] Era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos. [PAUSA 1s]
 
 La ley tenía pena de muerte para el aduanero que ayudara al contrabando. [PAUSA 0,5s] Según Quiroz, rara vez se aplicaba: los investigados diluían las pesquisas con sobornos y testigos falsos. [PAUSA 1s]
 
@@ -272,7 +270,6 @@ Entonces, mientras el Perú se endeudaba y dejaba de pagar en Londres, la plata 
 - «esa noche»: ahora sí, la carga sube a oscuras a un bote y del bote al barco de guerra (`tenso`; es el único movimiento en cuadro, la cámara quieta). La ficha `ANTONY GIBBS & SONS` queda en el borde, en ocre: vuelve en la ESC 8.
 - «En tierra»: la cámara sube del mar al mapa del sur (`pesado`; el motivo es pasar del barco a quien lo protegía). Vuelve la ficha de La Fuente de la ESC 4, ahora con `PREFECTO DE AREQUIPA · FINES DE LOS AÑOS VEINTE`. Rótulo `≥ 200 000 PESOS · ≈ 23 MILLONES DE SOLES DE HOY*` y su fuente: `SEGÚN EL DIPLOMÁTICO FRANCÉS BARRÈRE, 4 DE ABRIL DE 1831`.
 - «el mismo La Fuente»: su cita contra Riva-Agüero, `«espantosa dilapidación»`, reaparece en chico junto a la cifra. Las dos brillan a la vez: es una comparación.
-- «Ramón Castilla»: medallón redibujado y ficha `SUBPREFECTO DE TARAPACÁ · 1829 · ACUSADO DE COMPLICIDAD EN EL CONTRABANDO DE LICOR POR ARICA`. Una flecha punteada sale del cuadro: `→ 1840`.
 - «pena de muerte»: la ley impresa, con su artículo subrayado por el corrector, se archiva en un cajón que se cierra (`pesado`). Sin voz: `«la corrupción es demasiado inveterada…» · WILLIMOTT, 1828` (p. 144).
 - «Entonces»: plano general del puerto y el mapa del sur, con las tres fichas (Ricketts, Witt, La Fuente) a la vista.
 
@@ -286,14 +283,14 @@ Entonces, mientras el Perú se endeudaba y dejaba de pagar en Londres, la plata 
 
 **Cambio:** de «no hay con qué pagar» a «hay con qué, y el primer contrato va a un antiguo socio del banquero de los préstamos».
 **Intensidad:** 5. Es el pico del episodio: el mismo círculo une 1822 con 1840.
-**Carga en la voz:** los años treinta, 1840, Gamarra, nueve años, noventa mil pesos, cincuenta por ciento, Vidal (7 en unos 110 s).
+**Carga en la voz:** los años treinta, 1840, Gamarra, Tarapacá, nueve años, noventa mil pesos, la mitad, Vidal (8, con Tarapacá, que llegó de la ESC 6 con el recorte R2).
 
 **VO:**
 Pero en las islas de la costa había otra riqueza: el guano, el excremento de las aves marinas. [PAUSA 0,6s] En los años treinta, unos experimentos encontraron que el guano peruano tenía mucho nitrógeno y fósforo. [PAUSA 0,5s] Eso le daba ventaja sobre otros abonos. [PAUSA 1,2s]
 
-En noviembre de mil ochocientos cuarenta, el presidente Agustín Gamarra y su ministro de Hacienda, Ramón Castilla, dieron el primer contrato del guano. [PAUSA 0,5s] Era el mismo Castilla al que habían acusado de contrabando. [PAUSA 0,8s] Por nueve años, una sola sociedad podría sacar todo el guano que quisiera y venderlo en Europa. [PAUSA 0,5s] La formaban un capitalista peruano y tres socios franceses. [PAUSA 0,5s] El peruano había sido socio de Kinder y de Robertson en Londres, en los años de los primeros préstamos. [PAUSA 1s] A cambio, la sociedad pagó solo noventa mil pesos, en cuotas, en efectivo y en billetes. [PAUSA 0,6s] El Estado necesitaba dinero con urgencia, porque se acercaba una guerra con Bolivia. [PAUSA 1,2s]
+En noviembre de mil ochocientos cuarenta, el presidente Agustín Gamarra y su ministro de Hacienda, Ramón Castilla, dieron el primer contrato del guano. [PAUSA 0,5s] Años antes, como subprefecto de Tarapacá, lo habían acusado de ayudar al contrabando de licor. [PAUSA 0,8s] Por nueve años, una sola sociedad podría sacar todo el guano que quisiera y venderlo en Europa. [PAUSA 0,5s] La formaban un capitalista peruano y tres socios franceses. [PAUSA 0,5s] El peruano había sido socio de Kinder y de Robertson en Londres, en los años de los primeros préstamos. [PAUSA 1s] A cambio, la sociedad pagó solo noventa mil pesos, en cuotas, en efectivo y en billetes. [PAUSA 0,6s] El Estado necesitaba dinero con urgencia, porque se acercaba una guerra con Bolivia. [PAUSA 1,2s]
 
-Un año después, un diplomático de Estados Unidos informó a su gobierno sobre el negocio. [PAUSA 0,4s] Según él, el guano se vendía en Inglaterra con una ganancia neta de al menos el cincuenta por ciento. [PAUSA 1s]
+Según un diplomático de Estados Unidos, en Inglaterra el guano dejaba una ganancia neta de al menos la mitad. [PAUSA 1s]
 
 Quiroz escribe que fuentes independientes dan fe de sobornos a las más altas autoridades para conseguir estos contratos. [PAUSA 0,6s] El general Francisco de Vidal recordó en sus memorias el dinero que le ofrecía un agente de esa sociedad. [PAUSA 0,4s] Si lo hubiera aceptado, escribió, se habría convertido en el mayor millonario de la república. [PAUSA 1,2s]
 
@@ -303,18 +300,19 @@ Entonces, el Perú por fin tenía con qué pagar, y el primer contrato fue a par
 - Las islas, en el grabado del 0·3, con el mar azul de verdad (DIRECCION §2.13) y las aves. Ficha `ISLAS GUANERAS · COSTA DEL PERÚ`. La cámara entra despacio desde el mar hacia la isla (`solemne`; el motivo es presentar la riqueza nueva). Después, quieta.
 - «el excremento de las aves marinas»: la cita textual en un papel de la época: `«generalmente se supone que el huano es el excremento de aves marinas […] y se le ha usado en la agricultura como abono desde tiempos inmemoriales»`.
 - «nitrógeno y fósforo»: un frasco de laboratorio y las fichas `N` y `P` (`ligero`); al lado, el hueso y la sangre seca, más chicos y en gris. Ficha `EXPERIMENTOS · AÑOS 1830`.
-- «noviembre de mil ochocientos cuarenta»: el contrato sobre la mesa, con los medallones de Gamarra y de Castilla. A Castilla le vuelve la flecha `→ 1840` de la ESC 6, y ahí se cierra (`natural`).
+- «noviembre de mil ochocientos cuarenta»: el contrato sobre la mesa, con los medallones de Gamarra y de Castilla (`natural`).
+- «Años antes»: a la ficha de Castilla se le suma, sin repetir lo que dice la voz, `1829 · ACUSADO DE COMPLICIDAD EN EL CONTRABANDO DE LICOR POR ARICA` (p. 160). Viene de la ESC 6 con el recorte R2; ya no hay flecha `→ 1840` que cerrar.
 - «un capitalista peruano y tres socios franceses»: fichas `FRANCISCO QUIRÓS (CON S)` y `AQUILES ALLIER · CARLOS BARROILHET · M. DUTEY` → `QUIRÓS, ALLIER & CO.`. La voz no dice el nombre, para que no se confunda con Quiroz.
 - «socio de Kinder»: la ficha de Quirós que quedó en el borde de Londres en la ESC 4 cruza el mapa en arco y se encima sobre la del contrato (`pesado`). Por un instante, las dos brillan juntas: `LONDRES, 1822–1825` y `LIMA, 1840`. Es la yuxtaposición deliberada del episodio.
 - «noventa mil pesos»: la cifra, sola y chica, al pie de la isla entera: `90 000 PESOS (18 000 LIBRAS) · NUEVE AÑOS · ≈ 10 MILLONES DE SOLES DE HOY*`. Sin voz, la palabra de Quiroz: `«EXTREMADAMENTE RENTABLE CONTRATO MONOPÓLICO»`.
-- «un diplomático de Estados Unidos»: silueta y ficha `J. C. PICKETT · LIMA, 27 DE NOVIEMBRE DE 1841`. Cita: `«ganancia neta de al menos 50 [por ciento]»`. El precio de la tonelada no sale hasta resolverse [VERIFICAR].
+- «un diplomático de Estados Unidos»: silueta y ficha `J. C. PICKETT · LIMA, 27 DE NOVIEMBRE DE 1841` (la fecha, «un año después», salió de la voz con el recorte R5). Cita: `«ganancia neta de al menos 50 [por ciento]»`. El precio de la tonelada no sale hasta resolverse [VERIFICAR].
 - En la pausa después de «guerra con Bolivia», sin voz: el corrector tacha el contrato en rojo (`tenso`) y queda `RESCINDIDO EN 1841 · QUIRÓS, ALLIER & CO. SIGUIÓ EN EL NEGOCIO DEL GUANO` (pp. 165 y 167). «Consignataria» no se usa aquí: el concepto llega en la ESC 8.
 - «fuentes independientes»: la frase textual, `«Fuentes independientes dan fe del pago de sobornos a las más altas autoridades»`. Con Vidal, solo su ficha: `GENERAL FRANCISCO DE VIDAL · MEMORIA ESCRITA EN 1855 · EL AGENTE: LUCAS FONSECA`. La frase del millonario no se escribe: la dice la voz, y son palabras de Quiroz que resumen a Vidal, no de Vidal.
 - «Entonces»: la cámara se abre hasta que se ven, a la vez, Londres con Kinder (izquierda, apagado) y las islas con el contrato (derecha, en ocre). Quieta durante la pausa.
 
 **Sonido:** el mar y las aves al abrir, con viento. La música pasa de presente a tensión cuando aparece el contrato, y llega a su punto más alto con el arco de Quirós de Londres a Lima. Un golpe de sello cuando el corrector tacha el contrato.
 
-**Fuente:** Q, p. 165 (el informe de Pickett a Webster, Lima, 27 de noviembre de 1841: el guano «se le ha usado en la agricultura como abono desde tiempos inmemoriales» y «[se] vende en Inglaterra a diez dólares la tonelada dando una ganancia neta de al menos 50 [por ciento]»; noviembre de 1840, Gamarra y «su ministro de Hacienda Castilla» otorgan «el primer y extremadamente rentable contrato monopólico del guano» a Francisco Quirós y a Allier, Barroilhet y Dutey; 90 000 pesos (18 000 libras) «en cuotas en efectivo y billetes» por nueve años, «extracción y venta ilimitadas del guano en Europa»; la guerra con Bolivia; rescindido en 1841 y reemplazado por un consorcio con «una participación local y extranjera más amplia»; «Fuentes independientes dan fe del pago de sobornos a las más altas autoridades»; Vidal y Lucas Fonseca, «el mayor millonario de la república»); p. 154, n. 69 (Quirós, socio de Kinder, Robertson y otros en Londres, 1822–1825); p. 167 (Quirós, Allier & Co., entre las consignatarias); V, p. 18 (los experimentos de los años treinta: «nitrógeno y fósforo», «hueso o sangre disecada»). Gamarra como presidente en noviembre de 1840 y Pickett como diplomático de EE. UU.: confirmados por Gerson el 21 de noviembre de 2026 (acta del guion v1). Soles: `fuentes.md`.
+**Fuente:** Q, p. 165 (el informe de Pickett a Webster, Lima, 27 de noviembre de 1841: el guano «se le ha usado en la agricultura como abono desde tiempos inmemoriales» y «[se] vende en Inglaterra a diez dólares la tonelada dando una ganancia neta de al menos 50 [por ciento]»; noviembre de 1840, Gamarra y «su ministro de Hacienda Castilla» otorgan «el primer y extremadamente rentable contrato monopólico del guano» a Francisco Quirós y a Allier, Barroilhet y Dutey; 90 000 pesos (18 000 libras) «en cuotas en efectivo y billetes» por nueve años, «extracción y venta ilimitadas del guano en Europa»; la guerra con Bolivia; rescindido en 1841 y reemplazado por un consorcio con «una participación local y extranjera más amplia»; «Fuentes independientes dan fe del pago de sobornos a las más altas autoridades»; Vidal y Lucas Fonseca, «el mayor millonario de la república»); p. 154, n. 69 (Quirós, socio de Kinder, Robertson y otros en Londres, 1822–1825); p. 160 (Castilla, subprefecto de Tarapacá en 1829, acusado «de complicidad en el contrabando de licor a través del puerto de Arica»; pasó aquí desde la ESC 6 con el recorte R2); p. 167 (Quirós, Allier & Co., entre las consignatarias); V, p. 18 (los experimentos de los años treinta: «nitrógeno y fósforo», «hueso o sangre disecada»). Gamarra como presidente en noviembre de 1840 y Pickett como diplomático de EE. UU.: confirmados por Gerson el 21 de noviembre de 2026 (acta del guion v1). Soles: `fuentes.md`.
 
 ---
 
@@ -331,7 +329,7 @@ Según Quiroz, esos adelantos llegaron a cobrar hasta el uno por ciento de inter
 
 Desde mil ochocientos cuarenta y dos, el consignatario más importante fue la casa Gibbs. [PAUSA 0,5s] Es la misma casa para la que Witt despachaba plata en mil ochocientos veinticinco. [PAUSA 1,2s] Para Quiroz, con ese arreglo los consignatarios tenían pocos incentivos para ser honestos con las cuentas del guano. [PAUSA 1s]
 
-Un diplomático de Estados Unidos describió uno de esos préstamos. [PAUSA 0,4s] El gobierno aceptó que una cuarta parte de lo que dejaba la venta del guano se le pagara con papeles de deuda depreciados. [PAUSA 0,4s] Esos papeles valían alrededor de la quinta parte de lo que decían. [PAUSA 1s]
+En uno de esos préstamos, según un diplomático de Estados Unidos, el gobierno aceptó papeles de deuda depreciados. [PAUSA 0,3s] Con ellos le pagaron una cuarta parte de lo que dejaba la venta del guano. [PAUSA 0,4s] Esos papeles valían alrededor de la quinta parte de lo que decían. [PAUSA 1s]
 
 En los años cuarenta, según la investigadora Catalina Vizcarra, el guano le dejó al Estado unos cinco millones y medio de pesos. [PAUSA 0,4s] La mayor parte llegó como adelantos. [PAUSA 1,2s]
 
@@ -362,9 +360,9 @@ Entonces, el guano se gastaba antes de venderse, y el que lo vendía era tambié
 **VO:**
 Para que Londres volviera a prestar, había que arreglar la deuda vieja. [PAUSA 1,5s] El arreglo se firmó el treinta y uno de enero de mil ochocientos cuarenta y nueve. [PAUSA 0,4s] A los dueños de los bonos les tocaría la mitad de lo que dejara el guano vendido en Gran Bretaña. [PAUSA 0,6s] Con los intereses atrasados, la deuda reconocida llegó a unos tres millones seiscientas mil libras: casi el doble de lo prestado. [PAUSA 1,2s]
 
-Para cambiar los bonos viejos por nuevos, los negociadores de Castilla eligieron una casa de Londres que Quiroz llama de dudoso prestigio. [PAUSA 0,5s] Su contrato incluía un premio no revelado para los comisionados peruanos. [PAUSA 0,5s] Es la palabra del episodio anterior. [PAUSA 0,6s] Los comisionados cobraron además en bonos nuevos, y según Quiroz más que duplicaron esa ganancia en poco tiempo. [PAUSA 1,5s]
+Para cambiar los bonos viejos por nuevos, los negociadores de Castilla eligieron una casa de Londres que Quiroz llama de dudoso prestigio. [PAUSA 0,5s] Su contrato incluía un premio no revelado para los comisionados peruanos. [PAUSA 0,6s] Los comisionados cobraron además en bonos nuevos, y según Quiroz más que duplicaron esa ganancia en poco tiempo. [PAUSA 1,5s]
 
-Queda la última pregunta: ¿alguien pagó por todo lo anterior? [PAUSA 1s] A los oficiales premiados con haciendas, el libro no les registra ningún castigo. [PAUSA 0,5s] Contra Kinder, los diplomáticos peruanos descartaron un pleito: en Londres, escribieron, sería un mal mayor. [PAUSA 0,5s] A La Fuente lo sacaron del cargo en mil ochocientos treinta y uno, acusado de conspiración y peculado. [PAUSA 0,4s] Años después volvió al gobierno, y llegó a ministro de Hacienda. [PAUSA 0,5s] Y sobre los negociadores del arreglo hubo sospechas, pero el libro no registra ninguna sanción. [PAUSA 1s]
+Queda la última pregunta: ¿alguien pagó por todo lo anterior? [PAUSA 1s] A La Fuente lo sacaron del cargo en mil ochocientos treinta y uno, acusado de conspiración y peculado. [PAUSA 0,4s] Años después volvió al gobierno, y llegó a ministro de Hacienda. [PAUSA 1s]
 
 Hubo una excepción. [PAUSA 0,4s] A José de La Mar lo recompensaron con una hacienda, y pronto se la devolvió a su legítimo dueño. [PAUSA 0,5s] Quiroz la llama una acción correcta, ignorada por otros líderes republicanos. [PAUSA 1,5s]
 
@@ -382,7 +380,7 @@ Próximo episodio: La deuda defraudada.
 - «una casa de Londres»: ficha `CRISTÓBAL DE MURRIETA & CO. · «DE DUDOSO PRESTIGIO»`. Ficha de los negociadores: `JOAQUÍN JOSÉ DE OSMA · FELIPE BARREDA · FRANCISCO DE RIVERO (ASESOR)`.
 - «un premio no revelado»: la palabra `«PREMIO»` vuelve en la tipografía del Ep. 1 y de la ESC 2, ahora en rojo, sobre el contrato de Murrieta. Es la tercera y última vez que aparece.
 - «más que duplicaron»: sin voz, la versión de su rival: `SEGÚN MENDIBURU, EN 1871: LOS TOMARON «A 33 Y LOS VENDIERON A 108»` (n. 138). La ficha dice `ACUSACIÓN DE UN RIVAL`.
-- «¿alguien pagó?»: la pizarra se llena como un libro mayor de dos columnas, `CASO` y `CASTIGO`, que se completa fila por fila con la voz y no se borra: `OFICIALES PREMIADOS · NINGUNO REGISTRADO`; `KINDER · SIN PLEITO EN 1826 («UN MAL MAYOR»)`; `LA FUENTE · DESTITUIDO EN 1831 → VUELVE; MINISTRO DE HACIENDA EN 1843`; `ADUANEROS · «RARA VEZ»`; `OSMA, BARREDA Y RIVERO · «CRECIENTE SOSPECHA», SIN SANCIÓN`. La columna `CASTIGO` queda casi vacía (`natural`, una fila por vez; solo brilla la fila que se nombra).
+- «¿alguien pagó?»: la pizarra se llena como un libro mayor de dos columnas, `CASO` y `CASTIGO`, que se completa fila por fila y no se borra. Con el recorte R9 el libro mayor va casi sin voz: las filas de los oficiales y de Kinder se escriben solas en la pausa después de la pregunta; la de La Fuente, con su frase; las de los aduaneros y de los negociadores, solas en la pausa siguiente. Esas filas mudas necesitan unos 5 s de lectura más que las pausas escritas: van como respiro de montaje. Las filas: `OFICIALES PREMIADOS · NINGUNO REGISTRADO`; `KINDER · SIN PLEITO EN 1826 («UN MAL MAYOR»)`; `LA FUENTE · DESTITUIDO EN 1831 → VUELVE; MINISTRO DE HACIENDA EN 1843`; `ADUANEROS · «RARA VEZ»`; `OSMA, BARREDA Y RIVERO · «CRECIENTE SOSPECHA», SIN SANCIÓN`. La columna `CASTIGO` queda casi vacía (`natural`, una fila por vez; solo brilla la fila que se escribe).
 - «Hubo una excepción»: abajo, separada por una raya, una fila en ocre: `LA MAR · DEVOLVIÓ OCUCAJE · «UNA ACCIÓN CORRECTA IGNORADA POR OTROS LÍDERES REPUBLICANOS»`.
 - «la cuenta»: el libro mayor se desliza a la izquierda (paneo, DIRECCION §2.11) y deja lugar a dos barras sobre la misma base, `GASTO DEL ESTADO = 10`. La primera, `COLONIA TARDÍA, 1810–1820: 4` (41 %); la segunda, `INDEPENDENCIA TEMPRANA, 1821–1829: 14` (139 %), que pasa la línea del gasto (`solemne`; quietud de 1 s antes de que la segunda barra crezca). Las dos del cuadro A.7. La barra entera lleva `INCLUYE COSTOS INDIRECTOS: CONTRABANDO E INVERSIÓN PERDIDA`; la parte que sobresale no se rotula aparte, porque el cuadro no la descompone así.
 - Debajo, en otra caja y con otro color, para que no se mezclen las series: `CUADRO A.3 · MILLONES DE PESOS POR DÉCADA: 1820–1829: 27 · 1830–1839: 22 · 1840–1849: 25`.
@@ -575,3 +573,50 @@ Con R1 a R8 se ganan unos 42 s, y la narración baja a unos 12 min 30 s. Con R9,
 ### Fe
 
 **No doy fe.** Quedan 0 altas y 4 medias: M15 y M16 (lectura en pantalla), M18 (carga de las ESC 4 y 6) y M19 (la duración). Las cuatro tienen su arreglo en los recortes, y los decide Gerson. Con esos recortes aplicados, el texto de voz queda en condiciones de dar fe en una pasada corta. Siguen siendo filtros aparte el lector en frío y la escucha con la voz provisional.
+
+---
+
+## Recortes aplicados (29 de noviembre de 2026)
+
+Gerson aprobó el 29 de noviembre de 2026 los recortes R1 a R9 del acta del Escribano y los dos recortes de pantalla. Quedan aplicados en la voz, en la **Imagen** de cada escena y, donde cambiaron, en la **Carga** y la **Fuente**. Lo que salió de la voz y el acta manda a pantalla está en la **Imagen** de su escena, marcado con el número del recorte.
+
+| # | Escena | Qué se hizo | Ahorro medido |
+|---|---|---|---|
+| R1 | ESC 5 | Sale de la voz el párrafo de las *Noticias secretas* (tres oraciones). El libro de 1826 y `IMPAGO · 1826`, con la línea sin flecha, entran sin voz en la pausa después de «a treinta». | 45 palabras y 2 s de pausas: 16,1 s |
+| R2 | ESC 6 → ESC 7 | Sale de la ESC 6 la oración de Castilla y el licor. En la ESC 7, «Era el mismo Castilla al que habían acusado de contrabando» pasa a «Años antes, como subprefecto de Tarapacá, lo habían acusado de ayudar al contrabando de licor». La ficha de Castilla y la p. 160 pasan a la ESC 7; la flecha `→ 1840` ya no hace falta. | 15 palabras netas y 1 s de pausa: 5,7 s |
+| R3 | ESC 4 | Sale «San Martín ya lo había recompensado con el grado de general y con parte de una hacienda confiscada». La ficha de Paroissien lo muestra, sin voz, con «Quiroz llama a esos tratos». | 18 palabras y 0,6 s: 6,2 s |
+| R4 | ESC 4 | «…dos enviados y amigos de San Martín; uno era el médico británico James Paroissien». García del Río queda en su medallón. | 3 palabras: 0,9 s |
+| R5 | ESC 7 | Pickett en una oración: «Según un diplomático de Estados Unidos, en Inglaterra el guano dejaba una ganancia neta de al menos la mitad». La fecha queda en su ficha. | 15 palabras y 0,4 s: 5,1 s |
+| R6 | ESC 3 | «En mayo de mil ochocientos veinticuatro, el cónsul de Estados Unidos en Lima llamó invasores…». Sale «Un testigo extranjero lo vio así». | 6 palabras y 0,5 s: 2,4 s |
+| R7 | ESC 8 | «En uno de esos préstamos, según un diplomático de Estados Unidos, el gobierno aceptó papeles de deuda depreciados. Con ellos le pagaron una cuarta parte de lo que dejaba la venta del guano.» | 0,1 s (ver abajo) |
+| R8 | ESC 9 | Sale «Es la palabra del episodio anterior». Lo dice el `«PREMIO»` en la tipografía del Ep. 1. | 6 palabras y 0,5 s: 2,4 s |
+| R9 | ESC 9 | El balance como libro mayor casi sin voz: quedan la pregunta, La Fuente y La Mar. Los oficiales, Kinder, los aduaneros y los negociadores van solo en sus filas, que se escriben en las pausas. | 43 palabras y 1,5 s: 14,9 s |
+| Pantalla | ESC 2 | De los dos rótulos de provincias queda el de Delgado y sus 58 testigos, unos 4 s. Cochrane pasa a la descripción del video. | — |
+| Pantalla | ESC 5 | Salen el rótulo de Nueva Granada, la segunda cita de Iturregui (la de los gastos en Londres) y la cifra de V («por debajo del 20 %»), que pasan a la descripción. Queda una sola cifra de los bonos, el 30 de Olmedo y Paredes, que es la que dice la voz y la que llena la pizarra del bono. | — |
+
+**Antes y después** (palabras de la voz sin las marcas, más la suma de `[PAUSA]` y `[SILENCIO]`, a 3,2 palabras por segundo):
+
+| | Palabras | Pausas | Narración |
+|---|---|---|---|
+| Antes | 2150 | 120,0 s | 13 min 12 s |
+| Después | 1999 | 113,4 s | **12 min 18 s** (624,7 s de voz + 113,4 s de pausas) |
+
+Por escena, después: ESC 0, 38,0 s · ESC 1, 49,1 s · ESC 2, 69,3 s · ESC 3, 72,3 s · ESC 4, 60,5 s · ESC 5, 72,7 s · ESC 6, 88,3 s · ESC 7, 89,9 s · ESC 8, 82,2 s · ESC 9, 115,8 s.
+
+Con la tasa global medida de la voz real (1719 palabras en 9 min 28 s, pausas incluidas), las 1999 palabras darían unos 11 min. El valor real cae entre los dos y se mide con la voz provisional.
+
+**Lo que la cuenta no incluye.** Tres rótulos que ahora van sin voz necesitan más tiempo de lectura que la pausa escrita: el de Delgado (ESC 2), el libro de 1826 (ESC 5) y las filas mudas del libro mayor (ESC 9). Van como respiros de montaje, sin tocar la voz: unos 3 s, 3 s y 5 s. Con ellos, el episodio en pantalla queda en unos 12 min 29 s, sin la tarjeta final. El storyboard (`storyboard-v2.json`) los lleva en su campo `respiro`.
+
+**Dónde me aparté de la letra del acta, y por qué:**
+- **R7.** Juntada en una sola oración, como la proponía el acta, daba 34 palabras, por encima del tope de 25. La partí en dos y ahorra casi nada (0,1 s, contra los 2 s que estimaba el acta). Si Gerson prefiere, se deja como estaba.
+- **R6.** La oración nueva tiene 26 palabras escritas (24 si «mil ochocientos veinticuatro» cuenta como una cifra, como hace el acta). La dejé como la redactó el acta; si se quiere bajar del tope, sale «en Lima», que ya está en la ficha de Tudor.
+- **Referentes sueltos.** Ninguno: la ESC 7 conserva «lo» con Castilla en la oración anterior, y en la ESC 4 «esos tratos» sigue teniendo detrás los «negocios privados».
+- Corregí la **Carga** de las ESC 4, 5, 6 y 7, agregué la p. 160 a la **Fuente** de la ESC 7 y una línea en la cabecera que remite a esta sección. No toqué nada más.
+
+**Las medias del Escribano.** Con los recortes se cierran las que dejó abiertas:
+- **M15** (lectura en la ESC 2): un solo rótulo, con 4 s de lectura.
+- **M16** (un foco a la vez en la ESC 5): salen tres piezas de pantalla y la voz pierde un párrafo.
+- **M18** (carga): la ESC 4 queda en 6 nombres y cifras en 60,5 s (6 por minuto) y la ESC 6 en 8 en 88,3 s (5,4 por minuto). Las dos cumplen el tope de 6 por minuto.
+- **M19** (duración): 12 min 18 s por la cuenta lenta y unos 11 min por la tasa medida, contra una meta de 12 min. Queda a 18 s de la meta en el peor caso; se confirma con la voz provisional.
+
+La duda 1 del Escribidor (la duración) queda resuelta. La duda 2 (la segunda vuelta del «premio») se resuelve a medias: sale la frase que la señalaba (R8), pero la palabra sigue en la voz, porque es la de la p. 179, y la pantalla la marca en rojo con la tipografía del Ep. 1. La fe la da el Escribano en su pasada corta; yo no la doy.

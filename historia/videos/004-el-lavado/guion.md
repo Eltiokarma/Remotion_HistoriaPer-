@@ -43,7 +43,7 @@ Primero el golpe (DIRECCION_DE_VIDEO §2.5): tres hechos con fuente, la persona 
 **Cambio:** de «la deuda se infló» a «se infló, se investigó y se volvió a pagar».
 
 **VO:**
-Lima, mil ochocientos cincuenta y cinco. Una junta del Estado empieza a revisar la deuda de la consolidación. [PAUSA 0,6s] Va a encontrar más de doce millones de pesos en expedientes irregulares o ilegales: más de la mitad de toda esa deuda. [PAUSA 1,2s]
+Lima, mil ochocientos cincuenta y cinco. Una junta del Estado empieza a revisar la deuda de la consolidación. [PAUSA 0,6s] Va a encontrar millones de pesos en expedientes irregulares o ilegales: más de la mitad de toda esa deuda. [PAUSA 1,2s]
 
 Dos años después, una ley restaura todos los acuerdos sobre bonos y cambios de vales que se habían suspendido. [PAUSA 1,2s]
 
@@ -53,7 +53,7 @@ Y en esos años, el ministro de Hacienda es el hombre que había denunciado el f
 
 **Imagen:**
 - Las pruebas de imprenta abren el episodio (gramática de la serie), con el capítulo 2 de Quiroz. Sobre ellas, la ficha a máquina `LIMA · FEBRERO DE 1855 · JUNTA DE EXAMEN FISCAL`.
-- «más de doce millones»: la pila de 24 vales del 0·3 (un vale por millón) entra a la mesa, `pesado`. El corrector marca en rojo, de un trazo `ligero`, poco más de la mitad de la pila. Rótulo `12,2 MILLONES DE PESOS · 141 EXPEDIENTES IRREGULARES O ILEGALES`.
+- «millones de pesos» (recorte 4: el «más de doce» de la voz pasa al rótulo): la pila de 24 vales del 0·3 (un vale por millón) entra a la mesa, `pesado`. El corrector marca en rojo, de un trazo `ligero`, poco más de la mitad de la pila. Rótulo `12,2 MILLONES DE PESOS · 141 EXPEDIENTES IRREGULARES O ILEGALES`.
 - «una ley»: cae el sello `LEY DEL 11 DE MARZO DE 1857`, `tenso` en la caída y aplastamiento de papel al tocar (0,025). La marca roja se borra a medias, `natural`.
 - «Domingo Elías»: su medallón (redibujo del retrato de Commons) entra con la etiqueta `DOMINGO ELÍAS · MINISTRO DE HACIENDA · 1855`. A su lado, un vale suyo: `111 000 PESOS EN VALES`. Quietos los dos: la yuxtaposición hace el juicio.
 - «¿Cómo se le quita la mancha…?»: la pregunta se escribe sobre la pila, en tinta. Nada más se mueve.
@@ -106,9 +106,9 @@ Es el párrafo que enseña el mecanismo. La voz es la versión corregida por el 
 **Cambio:** de «un vale manchado» a «un bono limpio que el Estado debe pagar entero».
 
 **VO:**
-En agosto de mil ochocientos cincuenta y dos, el Estado ya había contratado un cambio de vales por bonos con el contratista Joseph Hegan. Era por dos millones de pesos en vales, y el gobierno le adelantó los bonos en Londres. [PAUSA 0,6s] Quiroz llama a ese negocio una especulación muy rentable. [PAUSA 1s]
+En agosto de mil ochocientos cincuenta y dos, el Estado ya había contratado un cambio de vales por bonos con el contratista Joseph Hegan. Era por dos millones de pesos en vales, y el gobierno le adelantó los bonos en Londres. [PAUSA 0,6s] Quiroz llama a ese negocio una especulación muy rentable. [PAUSA 2s]
 
-Los contratos grandes llegaron en mil ochocientos cincuenta y tres, con dos casas que vendían el guano del Estado. Una era Uribarren, de París; la otra, Montané, el antiguo socio de Gibbs. [PAUSA 0,6s] Cada casa le entregaba vales al Estado, y el Estado le daba bonos nuevos de deuda externa por ellos. [PAUSA 0,6s] Según Quiroz, con esos dos contratos se cambió, en silencio, cerca de la mitad de toda la deuda consolidada. [PAUSA 0,8s] Hacerlo en secreto tampoco era nuevo: en mil ochocientos veintisiete, Iturregui ya había propuesto comprar en secreto los bonos peruanos baratos. [PAUSA 1,2s]
+Los contratos grandes llegaron en mil ochocientos cincuenta y tres, con dos casas que vendían el guano del Estado. Una era Uribarren, de París; la otra, Montané, el antiguo socio de Gibbs. [PAUSA 0,6s] Cada casa le entregaba vales al Estado, y el Estado le daba bonos nuevos de deuda externa por ellos. [PAUSA 0,6s] Según Quiroz, con esos dos contratos se cambió, en silencio, cerca de la mitad de toda la deuda consolidada. [PAUSA 1,2s]
 
 En el mercado, un vale se vendía por alrededor del cuarenta por ciento de lo que tenía escrito. El bono nuevo, en cambio, pronto llegó a valer casi todo lo que tenía escrito. [PAUSA 0,6s] Las dos casas habían juntado vales antes de firmar. Al cambiarlos, ganaron con la subida: por cada peso escrito, un bono valía en el mercado más del doble que un vale. [PAUSA 1,2s]
 
@@ -118,13 +118,13 @@ Entonces, por un lado entraban vales que valían poco, y por el otro salían bon
 
 **Imagen:**
 - «un cambio de vales por bonos»: **el canje del animatic (A8)** en el Atlántico: el vale `VALE · DEUDA INTERNA` se vuelve bono `BONO NUEVO · DEUDA EXTERNA`, con el arco ocre, `solemne`. Se queda quieto mientras la voz explica a Hegan.
-- «Joseph Hegan»: etiqueta en tira de cartón, sin medallón (no hay retrato de dominio público conocido; si se quiere cara, silueta sin rasgos) [DEFINIR]: `JOSEPH HEGAN · CONTRATISTA · AGOSTO DE 1852 · 2 MILLONES DE PESOS EN VALES`. Con «adelantó los bonos en Londres», un bono viaja de Londres a Lima, `pesado`, y en sentido contrario un vale sale de Lima y se detiene a un cuarto del camino: `HEGAN ENTREGABA 500 000 EN VALES AL PRINCIPIO, Y EL RESTO EN DOS AÑOS (Q, N. 143)`. Lo que la voz no dice lo dice el viaje desigual.
-- «una especulación muy rentable»: un trazo corto al sur de Lima con el rótulo `CON ELLA FINANCIÓ EL PROYECTO DEL FERROCARRIL TACNA–ARICA (Q, P. 180)`. Debajo, más chico: `HEGAN QUISO VENDER SUS DERECHOS DE CONSTRUCCIÓN ANTES DE EMPEZAR LA OBRA (Q, N. 143)`.
+- «Joseph Hegan»: etiqueta en tira de cartón, sin medallón (no hay retrato de dominio público conocido; si se quiere cara, silueta sin rasgos) [DEFINIR]: `JOSEPH HEGAN · CONTRATISTA · AGOSTO DE 1852 · 2 MILLONES DE PESOS EN VALES`. Con «adelantó los bonos en Londres», un bono viaja de Londres a Lima, `pesado`, y en sentido contrario un vale sale de Lima y se detiene a un cuarto del camino. Sin rótulo (acta del Escribano, Imagen n.º 4: sale el de los 500 000): lo que la voz no dice lo dice el viaje desigual.
+- «una especulación muy rentable»: en la pausa de 2 s que sigue, sin voz, un trazo corto al sur de Lima con el rótulo `CON ELLA FINANCIÓ EL PROYECTO DEL FERROCARRIL TACNA–ARICA (Q, P. 180)`. Después, en la pausa siguiente y de a uno, más chico: `HEGAN QUISO VENDER SUS DERECHOS DE CONSTRUCCIÓN ANTES DE EMPEZAR LA OBRA (Q, N. 143)`. Como la pausa de la voz tras «Gibbs» (0,6 s) ya la ocupan las casas, esa pausa es un respiro de montaje de 1,5 s pegado a la de 2 s: la voz no cambia. Así entra un rótulo por vez y ninguno mientras la voz sigue (acta, Imagen n.º 4).
 - «dos casas»: los rótulos del animatic `URIBARREN ET CIE. · PARÍS` y `MONTANÉ ET CIE. · PARÍS` con `CASAS A LAS QUE EL ESTADO ENCARGABA LA VENTA DEL GUANO`. Q no da la sede de Montané; la da Vizcarra (Tabla 1, p. 14: «Montané (Paris)»). Con «el antiguo socio de Gibbs», una tercera línea: `SOCIO PRINCIPAL DE GIBBS EN EL GUANO EN LOS AÑOS CUARENTA (VIZCARRA, N. 42)`.
 - «entregaba» y «daba»: el vale viaja de París a Lima y el bono vuelve, `solemne`, con un tic cada uno (animatic 4.3b).
 - En la pausa que sigue, sin voz: el medallón de Mendiburu, ya presentado en la ESC 1, cae con etiqueta sobre el contrato con Uribarren, que dice en tinta «hasta 6 millones de pesos en vales» y lleva la tira `FIRMADO POR MENDIBURU EN LONDRES`. Al lado, el contrato con Montané: «3 millones de pesos en vales», con `FIRMADO EN LIMA`. El acercamiento lento que junta los dos contratos va hasta «la mitad», `solemne` (motivo: la voz los suma).
 - «en silencio»: el canje se repite en el mapa sin el tic. Arriba, `CON LOS DOS CONTRATOS: ≈ 46 % DE TODA LA DEUDA CONSOLIDADA` [VERIFICAR si incluye a Hegan].
-- «Iturregui»: en Londres, una ficha chica: `JUAN MANUEL ITURREGUI · LONDRES, 1827 · PROPONE COMPRAR EN SECRETO LOS BONOS PERUANOS DEPRECIADOS (Q, P. 141)`. Sin medallón (es del Ep. 2: va con etiqueta).
+- En la pausa después de «la mitad», sin voz (recorte 1 del Escribano: la oración de Iturregui sale de la voz y queda aquí): en Londres, una ficha chica: `JUAN MANUEL ITURREGUI · LONDRES, 1827 · PROPONE COMPRAR EN SECRETO LOS BONOS PERUANOS DEPRECIADOS (Q, P. 141)`. Sin medallón (es del Ep. 2: va con etiqueta). Sin la voz, el enlace con «en silencio» ya no se afirma [INF]: la ficha queda junto al canje mudo y el espectador hace la relación. Para leerla (unos 105 caracteres, 6 s a 17 por segundo) se suma un respiro de montaje de 5 s a la pausa de 1,2 s.
 - «En el mercado»: vuelta a la mesa (animatic 4.3c). El vale y el bono, cada uno con su barra. `≈ 40 %` y después `CASI EL 100 %`, de a uno, `pesado`; el 46 % ya salió. La cámara se acerca despacio a las barras (motivo: la ganancia de cambiar).
 - «juntado vales»: en las manos de las casas, el vale chico se multiplica **antes** de una línea vertical rotulada `FIRMA DEL CONTRATO`. Con «más del doble», el arco del animatic: `QUIEN TENÍA VALES, AL CAMBIARLOS: ≈ 2,5 VECES MÁS`.
 - «En el papel»: las barras salen; debajo del vale, `6 %`; debajo del bono, `4,5 %` (la voz ya no dice las cifras: dice «menos interés», y la pantalla da cuánto). Es una comparación: los dos números quedan a la vista juntos, y es el único par de porcentajes de la escena.
@@ -150,8 +150,6 @@ Denunció también expedientes con nombre, como la donación de un millón de pe
 
 Elías no denunciaba desde afuera. Él mismo movía expedientes por comisión, y Echenique le había quitado el contrato para cargar el guano. [PAUSA 0,6s] Su denuncia traía información y también defendía sus intereses. [PAUSA 1,2s]
 
-En Londres también hubo alarma, por otras razones. Según Vizcarra, a los dueños de bonos peruanos les preocuparon las deudas nuevas de mil ochocientos cincuenta y tres. Muchos vieron el cambio de vales como un pago a aliados del gobierno. [PAUSA 0,6s] Y un informe británico calculó en Chincha mucho menos guano del que se había estimado. Los bonos peruanos se vendieron más baratos, y después se recuperaron. [PAUSA 1,2s]
-
 Quiroz distingue dos cosas que no siempre suben y bajan juntas. La corrupción percibida depende de los escándalos que se destapan, y cambia rápido. La corrupción sistémica está metida en las instituciones y en las redes, y cambia más despacio. [PAUSA 1s] Entonces, con las cartas de Elías, lo que se percibía subió de golpe. Pero el fraude venía de antes, y nadie fue castigado. [PAUSA 2s]
 
 **Imagen:**
@@ -163,7 +161,7 @@ Quiroz distingue dos cosas que no siempre suben y bajan juntas. La corrupción p
 - En pantalla, sin voz, atribuido: `SEGÚN CASÓS Y ELÍAS, ECHENIQUE HABRÍA RECIBIDO, POR VÍAS INDIRECTAS, HASTA 2 MILLONES DE PESOS (Q, N. 126)`. (Sale «eran sus enemigos políticos»: la n. 126 no lo dice.)
 - «A quien apresó fue a Elías»: la carta de Elías se aparta de la mesa, `tenso`. «una revolución»: su medallón cruza la mesa hacia el de Echenique, `tenso`, y se detiene a un palmo.
 - «Elías no denunciaba desde afuera»: vuelve la mesa. Bajo el medallón de Elías, dos papeles más: `COMISIONES POR EXPEDIENTES (Q, P. 170)` y `CONTRATO DEL CARGUÍO DEL GUANO · 1849 · REVOCADO POR ECHENIQUE (Q, P. 162)`. **No se dibujan los trabajadores**: sobre el papel del contrato, quieto, la línea `CON TRABAJADORES CHINOS ENDEUDADOS, PERSONAS ESCLAVIZADAS Y PRESOS`.
-- «En Londres»: el mapa, con la cámara en Londres. Entra un gráfico con datos reales, de puntos que brillan uno a uno con su palabra (DIRECCION §2.10): `DIFERENCIA DE RENDIMIENTO DE LOS BONOS PERUANOS FRENTE A LOS BRITÁNICOS` con `1853 · ≈ 1,5 %`, `ABRIL DE 1854 · 5,1 %`, `JULIO DE 1854 · 3,3 %`, `HASTA AGOSTO DE 1855 · ≈ 3 %` y `DESPUÉS · 2,3 %`. Con «un informe británico», la marca `MORESBY · TIMES, 25 DE MARZO DE 1854 · 7 MILLONES DE TONELADAS, MENOS DE UN TERCIO DE LO ESTIMADO`, junto al pico, y debajo `VIZCARRA: «COINCIDE» CON EL PICO (PP. 30–31)`. El gráfico no se une con las cartas de Elías: Vizcarra no lo hace.
+- Después de «defendía sus intereses», sin voz (recorte 2 del Escribano: el párrafo de Londres sale de la voz y queda en el gráfico, como pedía la estructura), en un respiro de montaje de unos 9 s con la música en tensión: el mapa, con la cámara en Londres. Entra un gráfico con datos reales, de puntos que brillan uno a uno con su palabra (DIRECCION §2.10): `DIFERENCIA DE RENDIMIENTO DE LOS BONOS PERUANOS FRENTE A LOS BRITÁNICOS` con `1853 · ≈ 1,5 %`, `ABRIL DE 1854 · 5,1 %`, `JULIO DE 1854 · 3,3 %`, `HASTA AGOSTO DE 1855 · ≈ 3 %` y `DESPUÉS · 2,3 %`. Después del pico, la marca `MORESBY · TIMES, 25 DE MARZO DE 1854 · 7 MILLONES DE TONELADAS, MENOS DE UN TERCIO DE LO ESTIMADO`, junto al pico, y debajo `VIZCARRA: «COINCIDE» CON EL PICO (PP. 30–31)`. El gráfico no se une con las cartas de Elías: Vizcarra no lo hace.
 - «Quiroz distingue»: **pizarra verde de tiza** (es un concepto). Dos columnas que se escriben de a una, con su palabra: `PERCIBIDA · SUBE Y BAJA CON LOS ESCÁNDALOS` y `SISTÉMICA · LIGADA A LAS INSTITUCIONES Y A LAS REDES`. Debajo, `Q, P. 48`. Brilla la columna que se nombra; la otra se apaga.
 - «Entonces»: en la pizarra, una flecha de tiza sube de golpe en la columna de la percibida; la columna de la sistémica no cambia. Queda quieta en la pausa de 2 s.
 
@@ -285,7 +283,7 @@ El cierre ya no pregunta por el método (Gerson, 21 de noviembre de 2026). Recue
 **Cambio:** de «este caso dejó papeles» a «y esos papeles muestran que los mismos seguían ahí».
 
 **VO:**
-¿Cuánto costó la corrupción de esos años? Según la estimación de Quiroz, en la década de mil ochocientos cincuenta costó el doble que en la de mil ochocientos cuarenta. Fueron unos cinco millones de pesos al año: más de la mitad de lo que gastaba el Estado. [PAUSA 1,5s]
+¿Cuánto costó la corrupción de esos años? Según la estimación de Quiroz, en la década de mil ochocientos cincuenta costó el doble que en la de mil ochocientos cuarenta: más de la mitad de lo que gastaba el Estado cada año. [PAUSA 1,5s]
 
 Esa cuenta se puede sacar, en parte, porque este caso dejó papeles: informes, cartas, notas y diarios. [PAUSA 0,6s] Mucha corrupción se hace, justamente, para no dejar huellas en los papeles oficiales. Pero Quiroz encontró que igual quedan rastros. [PAUSA 1,5s]
 
@@ -482,3 +480,43 @@ Con 1 y 2, el episodio queda en unos 9 min 30 s de voz y pausas, y unos 9 min 55
 ### Fe
 
 **No doy fe todavía.** Quedan 0 altas y 4 medias: la carga de nombres y cifras del gancho, de la ESC 2 y de la ESC 7, y los rótulos simultáneos de Hegan (Imagen, n.º 4). Con los recortes 1, 3 y 4 y el arreglo de los rótulos de Hegan (o con la excepción declarada para el gancho), la doy. La voz se vuelve a medir con la toma real.
+
+## Recortes aplicados (29 de noviembre de 2026)
+
+Gerson aprobó los recortes del Escribano el 29 de noviembre de 2026. Se aplicaron los cuatro del acta y el arreglo de los rótulos de Hegan (Imagen, n.º 4). Lo que sale de la voz pasa a la sección **Imagen** de su escena. No se tocó nada más del texto aprobado.
+
+| # | Escena | Qué sale de la voz | Adónde va |
+|---|---|---|---|
+| 1 | ESC 2 | «Hacerlo en secreto tampoco era nuevo: en mil ochocientos veintisiete, Iturregui ya había propuesto comprar en secreto los bonos peruanos baratos.» | A la ficha de Iturregui, que ahora entra en la pausa después de «la mitad», sin voz. Se suma un respiro de montaje de 5 s para leerla. La pausa que cierra el párrafo queda en 1,2 s, la que tenía el párrafo antes del recorte. |
+| 2 | ESC 3 | El párrafo de Londres, de cinco oraciones (desde «En Londres también hubo alarma» hasta «y después se recuperaron»). | Al gráfico del diferencial con la marca de Moresby, en un respiro de montaje de unos 9 s después de «defendía sus intereses», con la música en tensión. |
+| 3 | ESC 7 | «Fueron unos cinco millones de pesos al año:». La oración queda «…costó el doble que en la de mil ochocientos cuarenta: más de la mitad de lo que gastaba el Estado cada año.», como la escribió el Escribano. | Al rótulo `≈ 5 MILLONES AL AÑO · 63 % DEL GASTO DEL ESTADO (Q, P. 189)`, que ya estaba. |
+| 4 | ESC 0 | «más de doce» (queda «Va a encontrar millones de pesos…»). | Al rótulo `12,2 MILLONES DE PESOS · 141 EXPEDIENTES IRREGULARES O ILEGALES`, que ya estaba. Se cambió la señal de imagen («millones de pesos»). |
+| Hegan | ESC 2 | Nada de la voz. La pausa después de «muy rentable» pasa de 1 a 2 s. | Sale el rótulo de los 500 000: lo dice el viaje desigual del vale. Tacna–Arica entra en la pausa de 2 s. Los derechos de construcción entran después, en un respiro de montaje de 1,5 s pegado a esa pausa, porque la pausa siguiente de la voz (0,6 s, después de «Gibbs») ya la ocupan las casas. Un rótulo por vez, y ninguno mientras la voz habla. |
+
+Ningún recorte deja un referente suelto. «Quiroz distingue dos cosas…» (ESC 3) sigue sin antecedente que perder; «más de la mitad de lo que gastaba el Estado cada año» (ESC 7) se apoya en «costó».
+
+**Palabras de voz:** 1 676 antes, 1 580 después (−96). Por escena: ESC 0, de 103 a 100; ESC 2, de 296 a 275; ESC 3, de 278 a 212; ESC 7, de 150 a 144. Se contaron con un script sobre los bloques **VO**, sin las marcas entre corchetes.
+
+**Duración nueva:** 1 580 palabras a 3,2 por segundo dan 493,8 s. Las pausas y el silencio escritos suman 72,2 s (antes, 73,8). Total: **566,0 s, unos 9 min 26 s** de voz con sus pausas, contra 9 min 58 s antes. Los tres respiros de montaje nuevos suman 15,5 s (Hegan 1,5, Iturregui 5 y Londres 9), y con ellos son unos 9 min 42 s. No incluye la tarjeta de cierre ni los demás respiros de montaje, que se deciden en el storyboard (`storyboard-v2.md`). Se mide de nuevo con la voz.
+
+| Escena | Antes | Después |
+|---|---:|---:|
+| ESC 0 | 39,2 s | 38,2 s |
+| ESC 1 | 63,4 s | 63,4 s |
+| ESC 2 | 104,0 s | 97,6 s |
+| ESC 3 | 98,3 s | 75,8 s |
+| ESC 4 | 66,7 s | 66,7 s |
+| ESC 5 | 97,2 s | 97,2 s |
+| ESC 6 | 74,0 s | 74,0 s |
+| ESC 7 | 54,8 s | 52,9 s |
+
+**¿Cierran las medias abiertas del Escribano?** El Escribano dejó cuatro: la carga de nombres y cifras del gancho, de la ESC 2 y de la ESC 7, y los rótulos simultáneos de Hegan. Puso como condición para dar fe los recortes 1, 3 y 4 y el arreglo de Hegan, y las cuatro cosas están aplicadas. Recontadas con su mismo conteo:
+
+- **Hegan:** cerrada. Queda un rótulo por vez, siempre en una pausa.
+- **ESC 2:** cerrada. Pasa de unos 12 datos en 104 s a unos 10 en 98 s de voz, unos 6 por minuto, en el tope.
+- **Gancho:** baja de unos 6 en 39 s a unos 5 en 38 s, que siguen siendo unos 8 por minuto. El acta ya decía que el gancho pasa el tope por diseño. Gerson decide si se declara la excepción `ensenar`.
+- **ESC 7:** baja de unos 8 en 55 s a unos 7 en 53 s, también unos 8 por minuto. El Escribano escribió que el recorte la baja «hacia el tope», no hasta el tope. Si Gerson quiere bajarla más, el candidato es dejar solo en pantalla la frase de la lista de fuentes («informes, cartas, notas y diarios»). No lo apliqué: el acta no lo propone.
+
+El recorte 2 no lo pedía el acta para dar fe, pero lo aprobó Gerson. Deja la ESC 3 en 76 s, cerca de los 90 que preveía la estructura.
+
+Con el acta cumplida, el Escribano tiene que confirmar la fe en otra pasada. Este agente no la da.
