@@ -401,7 +401,8 @@ for e in esc.values():
         nivel = (a_.get("musica") or {}).get("nivel", 0.34)
         a_["musica"] = {"archivo": f"{e['id']}-p6.mp3", "nivel": nivel}
         a_.setdefault("duck_db", -15)
-    a_["ambientes"] = [x for x in a_.get("ambientes", []) if x["nombre"] not in ("cuarto", "ciudad")]
+    # todos los ambientes de la biblioteca son sintetizados (ruido filtrado): suenan a estática; fuera hasta tener grabaciones reales
+    a_["ambientes"] = []
     if not a_["ambientes"]:
         a_.pop("ambientes")
 esc["s01"]["audio"].pop("silencio", None)

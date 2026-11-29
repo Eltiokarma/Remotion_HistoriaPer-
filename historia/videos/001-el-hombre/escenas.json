@@ -1592,14 +1592,6 @@
      "archivo": "s02-p6.mp3",
      "nivel": 0.39
     },
-    "ambientes": [
-     {
-      "nombre": "agua",
-      "nivel": 0.8,
-      "desde_beat": "piscina",
-      "hasta_beat": "renglon"
-     }
-    ],
     "duck_db": -15
    },
    "estado_musica": "presente"
@@ -2840,13 +2832,6 @@
      "archivo": "s05-p6.mp3",
      "nivel": 0.4
     },
-    "ambientes": [
-     {
-      "nombre": "mar",
-      "nivel": 0.7,
-      "hasta_beat": "flecha"
-     }
-    ],
     "duck_db": -15
    },
    "camara": [
@@ -4974,13 +4959,6 @@
     "fondo": "#1c1b19"
    },
    "audio": {
-    "ambientes": [
-     {
-      "nombre": "viento",
-      "nivel": 0.6,
-      "hasta_beat": "perdio"
-     }
-    ],
     "musica": {
      "archivo": "s09-p6.mp3",
      "nivel": 0.34
