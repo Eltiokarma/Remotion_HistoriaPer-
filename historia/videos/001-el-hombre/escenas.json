@@ -173,7 +173,8 @@
       "valor": 3.5,
       "llena": 5.390000000000001,
       "en": 0.3,
-      "color": "rojo",
+      "color": "#f3d58a",
+      "fondo": "#5a4636",
       "hijos": [
        {
         "tipo": "texto",
@@ -193,11 +194,11 @@
       "tipo": "texto",
       "texto": "3–4 %",
       "x": 330,
-      "y": 425,
+      "y": 430,
       "w": 300,
       "en": 5.79,
       "size": 64,
-      "color": "rojo",
+      "color": "#f3d58a",
       "fuente": "titulo",
       "sale": 17.3
      },
@@ -738,11 +739,29 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/obj-libro-moderno.png",
+      "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
       "x": 1300,
       "y": 560,
       "w": 300,
       "en": 23.87,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "HISTORIA DE LA",
+         "CORRUPCIÓN",
+         "EN EL PERÚ"
+        ],
+        "x": 150.0,
+        "y": 100.0,
+        "w": 216.0,
+        "en": 24.07,
+        "size": 22,
+        "color": "tinta",
+        "fuente": "titulo",
+        "dura": 0.4
+       }
+      ],
       "entra": "der",
       "etiqueta": {
        "texto": "SU LIBRO EN ESPAÑOL",
@@ -804,25 +823,27 @@
        "PROMEDIO · Q, CUADROS A.4 Y A.6"
       ],
       "x": 110,
-      "y": 110,
-      "hasta": 14.4,
-      "caja": true
+      "y": 946,
+      "hasta": 11.03,
+      "caja": false,
+      "alinea": "izquierda"
      },
      {
       "en": 11.23,
       "forma": "tira",
       "texto": "3 O 4 DE CADA 10 SOLES DEL GASTO",
       "x": 110,
-      "y": 900,
+      "y": 990,
       "hasta": 17.4,
-      "caja": true
+      "caja": false,
+      "alinea": "izquierda"
      }
     ],
     "fondo": "#1c1b19"
    },
    "audio": {
     "musica": {
-     "archivo": "s00-tajadas.mp3",
+     "archivo": "s00-p6.mp3",
      "nivel": 0.39
     },
     "duck_db": -14
@@ -1038,31 +1059,44 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/obj-libro-moderno.png",
+      "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
       "x": 960,
       "y": 560,
-      "w": 360,
+      "w": 380,
       "en": 26.39,
-      "entra": "aparece",
-      "peso": "solemne",
-      "dura": 1.2,
       "hijos": [
        {
         "tipo": "texto",
         "texto": [
-         "HISTORIA",
-         "DE LA CORRUPCIÓN",
+         "HISTORIA DE LA",
+         "CORRUPCIÓN",
          "EN EL PERÚ"
         ],
-        "x": 190,
-        "y": 250,
-        "w": 300,
-        "en": 26.79,
-        "size": 22,
+        "x": 190.0,
+        "y": 120.96666666666667,
+        "w": 273.59999999999997,
+        "en": 26.59,
+        "size": 28,
         "color": "tinta",
-        "fuente": "imprenta"
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "ALFONSO W. QUIROZ",
+        "x": 190.0,
+        "y": 183.95166666666668,
+        "w": 273.59999999999997,
+        "en": 26.79,
+        "size": 14,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
        }
       ],
+      "entra": "aparece",
+      "peso": "solemne",
+      "dura": 1.2,
       "etiqueta": {
        "texto": [
         "IEP · IDL · LIMA",
@@ -1129,30 +1163,20 @@
       "forma": "ficha",
       "texto": "NUEVA YORK · 2012",
       "x": 110,
-      "y": 110,
+      "y": 996,
       "hasta": 8.34,
-      "caja": true
+      "caja": true,
+      "alinea": "izquierda"
      }
     ],
     "fondo": "#1c1b19"
    },
    "audio": {
     "musica": {
-     "archivo": "s01-el-hombre.mp3",
-     "nivel": 0.39,
-     "desde_beat": "final"
+     "archivo": "s01-p6.mp3",
+     "nivel": 0.39
     },
-    "ambientes": [
-     {
-      "nombre": "cuarto",
-      "nivel": 0.6
-     }
-    ],
-    "duck_db": -16,
-    "silencio": {
-     "desde_beat": "fecha",
-     "hasta_beat": "linea"
-    }
+    "duck_db": -16
    },
    "camara": [
     {
@@ -1425,22 +1449,39 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/obj-libro-moderno.png",
+      "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
       "x": 4560,
       "y": 560,
-      "w": 280,
+      "w": 300,
       "en": 14.530000000000001,
       "hijos": [
        {
         "tipo": "texto",
-        "texto": "PRÓLOGO",
-        "x": 140,
-        "y": 230,
-        "w": 240,
+        "texto": [
+         "HISTORIA DE LA",
+         "CORRUPCIÓN",
+         "EN EL PERÚ"
+        ],
+        "x": 150.0,
+        "y": 95.5,
+        "w": 216.0,
         "en": 14.73,
         "size": 22,
         "color": "tinta",
-        "fuente": "imprenta"
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "PRÓLOGO DE M. CUETO",
+        "x": 150.0,
+        "y": 145.225,
+        "w": 216.0,
+        "en": 14.930000000000001,
+        "size": 11,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
        }
       ],
       "etiqueta": {
@@ -1528,43 +1569,35 @@
       "forma": "ficha",
       "texto": "LIMA · 1956",
       "x": 110,
-      "y": 110,
+      "y": 996,
       "hasta": 6.56,
-      "caja": true
+      "caja": true,
+      "alinea": "izquierda"
      },
      {
       "en": 20.45,
       "forma": "tira",
       "texto": "LA DISCIPLINA DE LA PISCINA, A LOS ARCHIVOS",
       "x": 110,
-      "y": 900,
+      "y": 990,
       "hasta": 23.08,
-      "caja": true
+      "caja": false,
+      "alinea": "izquierda"
      }
     ],
     "fondo": "#1c1b19"
    },
    "audio": {
     "musica": {
-     "archivo": "s02-el-hombre.mp3",
+     "archivo": "s02-p6.mp3",
      "nivel": 0.39
     },
     "ambientes": [
-     {
-      "nombre": "cuarto",
-      "nivel": 0.5,
-      "hasta_beat": "piscina"
-     },
      {
       "nombre": "agua",
       "nivel": 0.8,
       "desde_beat": "piscina",
       "hasta_beat": "renglon"
-     },
-     {
-      "nombre": "cuarto",
-      "nivel": 0.5,
-      "desde_beat": "renglon"
      }
     ],
     "duck_db": -15
@@ -1824,44 +1857,40 @@
        "ENTRE LOS PRIMEROS PUESTOS"
       ],
       "x": 110,
-      "y": 110,
+      "y": 952,
       "hasta": 10.52,
-      "caja": true
+      "caja": true,
+      "alinea": "izquierda"
      },
      {
       "en": 6.99,
       "forma": "tira",
       "texto": "GOBIERNO MILITAR · 1968–1980",
       "x": 1810,
-      "y": 110,
+      "y": 990,
       "alinea": "derecha",
       "hasta": 24.06,
-      "caja": true
+      "caja": false
      },
      {
       "en": 10.82,
       "forma": "ficha",
       "texto": "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO",
       "x": 110,
-      "y": 110,
+      "y": 996,
       "size": 22,
       "hasta": 18.76,
-      "caja": true
+      "caja": true,
+      "alinea": "izquierda"
      }
     ],
     "fondo": "#1c1b19"
    },
    "audio": {
     "musica": {
-     "archivo": "s03-pais-nuevo.mp3",
+     "archivo": "s03-p6.mp3",
      "nivel": 0.42
     },
-    "ambientes": [
-     {
-      "nombre": "ciudad",
-      "nivel": 0.6
-     }
-    ],
     "duck_db": -15
    },
    "camara": [
@@ -2268,9 +2297,10 @@
        "PROFESOR DE LA PUCP"
       ],
       "x": 110,
-      "y": 110,
+      "y": 952,
       "hasta": 4.72,
-      "caja": true
+      "caja": true,
+      "alinea": "izquierda"
      },
      {
       "en": 4.82,
@@ -2280,17 +2310,18 @@
        "HISTORIADOR FRANCÉS · 1902–1985"
       ],
       "x": 110,
-      "y": 110,
+      "y": 952,
       "hasta": 11.78,
-      "caja": true
+      "caja": true,
+      "alinea": "izquierda"
      },
      {
       "en": 37.26,
       "forma": "pie",
       "texto": "«LA LONGUE DURÉE» · F. BRAUDEL, ANNALES, 1958",
-      "x": 960,
-      "y": 960,
-      "alinea": "centro",
+      "x": 110,
+      "y": 996,
+      "alinea": "izquierda",
       "hasta": 41.26,
       "caja": true
      },
@@ -2299,24 +2330,19 @@
       "forma": "tira",
       "texto": "QUIROZ: MIRAR LO QUE PERSISTE",
       "x": 110,
-      "y": 110,
+      "y": 990,
       "hasta": 49.62,
-      "caja": true
+      "caja": false,
+      "alinea": "izquierda"
      }
     ],
     "fondo": "#1c1b19"
    },
    "audio": {
     "musica": {
-     "archivo": "s04-tres-velocidades.mp3",
+     "archivo": "s04-p6.mp3",
      "nivel": 0.31
     },
-    "ambientes": [
-     {
-      "nombre": "cuarto",
-      "nivel": 0.5
-     }
-    ],
     "duck_db": -15
    },
    "estado_musica": "ausente → las capas entran con su frase (arriba, debajo, al fondo) → solo el fondo en la palabra → vuelven todas"
@@ -2706,50 +2732,42 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
+      "src": "imagenes/higgsfield/libros/libro-tesis.png",
       "x": 4760,
-      "y": 760,
+      "y": 720,
       "w": 300,
       "en": 39.67,
-      "entra": "cae",
       "hijos": [
        {
         "tipo": "texto",
         "texto": [
-         "TESIS DE BACHILLER",
-         "1980"
+         "LA CONSOLIDACIÓN",
+         "DE LA DEUDA",
+         "INTERNA PERUANA"
         ],
-        "x": 150,
-        "y": 120,
-        "w": 260,
-        "en": 39.97,
+        "x": 159.0,
+        "y": 107.50000000000001,
+        "w": 216.0,
+        "en": 39.870000000000005,
         "size": 22,
         "color": "tinta",
-        "fuente": "maquina"
+        "fuente": "titulo",
+        "dura": 0.4
        },
        {
         "tipo": "texto",
-        "texto": [
-         "«La consolidación",
-         "de la deuda interna",
-         "peruana, 1850-1858»"
-        ],
-        "x": 150,
-        "y": 260,
-        "w": 260,
-        "en": 40.57,
-        "size": 20,
-        "color": "tinta",
-        "fuente": "libro"
+        "texto": "TESIS · PUCP · 1980",
+        "x": 159.0,
+        "y": 157.22500000000002,
+        "w": 216.0,
+        "en": 40.07,
+        "size": 11,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
        }
       ],
-      "ajuste": {
-       "brillo": 1.0,
-       "contraste": 0.97,
-       "saturacion": 0.86,
-       "tono": -4,
-       "sepia": 0.14
-      }
+      "entra": "cae"
      }
     ],
     "camara": [
@@ -2809,16 +2827,17 @@
       "forma": "tira",
       "texto": "DEUDA INFLADA · PRÓLOGO, P. 18",
       "x": 110,
-      "y": 110,
+      "y": 990,
       "hasta": 39.77,
-      "caja": true
+      "caja": false,
+      "alinea": "izquierda"
      }
     ],
     "fondo": "#1c1b19"
    },
    "audio": {
     "musica": {
-     "archivo": "s06-la-deuda.mp3",
+     "archivo": "s05-p6.mp3",
      "nivel": 0.4
     },
     "ambientes": [
@@ -2826,11 +2845,6 @@
       "nombre": "mar",
       "nivel": 0.7,
       "hasta_beat": "flecha"
-     },
-     {
-      "nombre": "cuarto",
-      "nivel": 0.5,
-      "desde_beat": "flecha"
      }
     ],
     "duck_db": -15
@@ -3137,9 +3151,10 @@
       "forma": "ficha",
       "texto": "COMIENZOS DE LOS AÑOS OCHENTA",
       "x": 110,
-      "y": 110,
+      "y": 996,
       "hasta": 10.9,
-      "caja": true
+      "caja": true,
+      "alinea": "izquierda"
      },
      {
       "en": 19.77,
@@ -3149,9 +3164,10 @@
        "EL PASADO CON NÚMEROS"
       ],
       "x": 110,
-      "y": 110,
+      "y": 946,
       "hasta": 25.01,
-      "caja": true
+      "caja": false,
+      "alinea": "izquierda"
      }
     ],
     "fondo": "#1c1b19"
@@ -3320,10 +3336,10 @@
        },
        {
         "tipo": "imagen",
-        "src": "imagenes/higgsfield/obj-libro-moderno.png",
+        "src": "imagenes/higgsfield/libros/libro-deuda-defraudada.png",
         "x": 560,
         "y": 560,
-        "w": 300,
+        "w": 320,
         "en": 0.2,
         "hijos": [
          {
@@ -3332,24 +3348,36 @@
            "LA DEUDA",
            "DEFRAUDADA"
           ],
-          "x": 150,
-          "y": 230,
-          "w": 240,
+          "x": 160.0,
+          "y": 181.65333333333334,
+          "w": 230.39999999999998,
           "en": 0.4,
-          "size": 20,
+          "size": 30,
           "color": "tinta",
-          "fuente": "imprenta"
+          "fuente": "titulo",
+          "dura": 0.4
+         },
+         {
+          "tipo": "texto",
+          "texto": "1987",
+          "x": 160.0,
+          "y": 229.98933333333335,
+          "w": 230.39999999999998,
+          "en": 0.6000000000000001,
+          "size": 15,
+          "color": "#6b4a2e",
+          "fuente": "mono",
+          "dura": 0.4
          }
         ]
        },
        {
         "tipo": "imagen",
-        "src": "imagenes/higgsfield/obj-libro-moderno.png",
-        "x": 820,
+        "src": "imagenes/higgsfield/libros/libro-banqueros.png",
+        "x": 900,
         "y": 580,
-        "w": 280,
+        "w": 300,
         "en": 0.5,
-        "rot": 4,
         "hijos": [
          {
           "tipo": "texto",
@@ -3357,15 +3385,29 @@
            "BANQUEROS",
            "EN CONFLICTO"
           ],
-          "x": 140,
-          "y": 220,
-          "w": 240,
+          "x": 150.0,
+          "y": 146.3,
+          "w": 216.0,
           "en": 0.7,
-          "size": 18,
+          "size": 28,
           "color": "tinta",
-          "fuente": "imprenta"
+          "fuente": "titulo",
+          "dura": 0.4
+         },
+         {
+          "tipo": "texto",
+          "texto": "1989",
+          "x": 150.0,
+          "y": 191.615,
+          "w": 216.0,
+          "en": 0.9,
+          "size": 14,
+          "color": "#6b4a2e",
+          "fuente": "mono",
+          "dura": 0.4
          }
-        ]
+        ],
+        "rot": 4
        },
        {
         "tipo": "imagen",
@@ -3434,15 +3476,9 @@
    ],
    "audio": {
     "musica": {
-     "archivo": "s05-aprender-a-medir.mp3",
+     "archivo": "s06-p6.mp3",
      "nivel": 0.29
     },
-    "ambientes": [
-     {
-      "nombre": "ciudad",
-      "nivel": 0.55
-     }
-    ],
     "duck_db": -15
    },
    "camara": [
@@ -3524,25 +3560,42 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/obj-libro-moderno.png",
+      "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
       "x": 1300,
       "y": 560,
-      "w": 380,
+      "w": 360,
       "en": 3.49,
-      "entra": "der",
       "hijos": [
        {
         "tipo": "texto",
-        "texto": "PREFACIO",
-        "x": 190,
-        "y": 220,
-        "w": 300,
-        "en": 3.79,
-        "size": 24,
+        "texto": [
+         "HISTORIA DE LA",
+         "CORRUPCIÓN",
+         "EN EL PERÚ"
+        ],
+        "x": 180.0,
+        "y": 114.6,
+        "w": 259.2,
+        "en": 3.6900000000000004,
+        "size": 27,
         "color": "tinta",
-        "fuente": "imprenta"
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "PREFACIO",
+        "x": 180.0,
+        "y": 174.27,
+        "w": 259.2,
+        "en": 3.89,
+        "size": 14,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
        }
       ],
+      "entra": "der",
       "etiqueta": {
        "texto": "NO ESPORÁDICA: SISTÉMICA",
        "en": 9.68,
@@ -3571,9 +3624,9 @@
       "en": 4.09,
       "forma": "pie",
       "texto": "PREFACIO, P. 31",
-      "x": 1300,
-      "y": 860,
-      "alinea": "centro",
+      "x": 110,
+      "y": 996,
+      "alinea": "izquierda",
       "hasta": 18.18,
       "caja": true
      },
@@ -3585,9 +3638,10 @@
        "ESTUDIOS: LA CORRUPCIÓN DAÑA EL CRECIMIENTO"
       ],
       "x": 110,
-      "y": 110,
+      "y": 952,
       "hasta": 25.15,
-      "caja": true
+      "caja": true,
+      "alinea": "izquierda"
      }
     ],
     "fondo": "#1c1b19"
@@ -3638,7 +3692,7 @@
        },
        {
         "tipo": "imagen",
-        "src": "imagenes/higgsfield/obj-libro-moderno.png",
+        "src": "imagenes/higgsfield/libros/libro-homenaje.png",
         "x": 700,
         "y": 600,
         "w": 360,
@@ -3650,13 +3704,26 @@
            "¿ES FACTIBLE",
            "SU ESTUDIO?"
           ],
-          "x": 180,
-          "y": 240,
-          "w": 300,
-          "en": 0.5,
-          "size": 22,
+          "x": 180.0,
+          "y": 170.76,
+          "w": 259.2,
+          "en": 0.4,
+          "size": 34,
           "color": "tinta",
-          "fuente": "imprenta"
+          "fuente": "titulo",
+          "dura": 0.4
+         },
+         {
+          "tipo": "texto",
+          "texto": "ENSAYO · 2000",
+          "x": 180.0,
+          "y": 225.13799999999998,
+          "w": 259.2,
+          "en": 0.6000000000000001,
+          "size": 17,
+          "color": "#6b4a2e",
+          "fuente": "mono",
+          "dura": 0.4
          }
         ],
         "etiqueta": {
@@ -3699,9 +3766,10 @@
          "V. MONTESINOS, ASESOR"
         ],
         "x": 110,
-        "y": 110,
+        "y": 952,
         "hasta": 16.84,
-        "caja": true
+        "caja": true,
+        "alinea": "izquierda"
        }
       ],
       "fondo": "#1c1b19"
@@ -3961,16 +4029,15 @@
     }
    ],
    "audio": {
-    "ambientes": [
-     {
-      "nombre": "cuarto",
-      "nivel": 0.5
-     }
-    ],
     "silencio": {
      "desde_beat": "sil_desde",
      "hasta_beat": "sil_hasta"
-    }
+    },
+    "musica": {
+     "archivo": "s07-p6.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
    },
    "estado_musica": "ausente: no hay pista para esta escena (las de Suno del Prólogo no existen todavía); el silencio deliberado de 2 s va tras «Ninguna de corrupción baja»"
   },
@@ -4140,8 +4207,8 @@
       "y": 815,
       "w": 300,
       "en": 24.97,
-      "size": 20,
-      "color": "rojo",
+      "size": 24,
+      "color": "#f3a08c",
       "fuente": "mono",
       "sale": 29.720000000000002
      },
@@ -4202,8 +4269,8 @@
       "y": 815,
       "w": 300,
       "en": 25.22,
-      "size": 20,
-      "color": "rojo",
+      "size": 24,
+      "color": "#f3a08c",
       "fuente": "mono",
       "sale": 29.720000000000002
      },
@@ -4264,8 +4331,8 @@
       "y": 815,
       "w": 300,
       "en": 25.47,
-      "size": 20,
-      "color": "rojo",
+      "size": 24,
+      "color": "#f3a08c",
       "fuente": "mono",
       "sale": 29.720000000000002
      },
@@ -4319,8 +4386,8 @@
       "y": 815,
       "w": 300,
       "en": 25.72,
-      "size": 20,
-      "color": "rojo",
+      "size": 24,
+      "color": "#f3a08c",
       "fuente": "mono",
       "sale": 29.720000000000002
      },
@@ -4374,8 +4441,8 @@
       "y": 815,
       "w": 300,
       "en": 25.97,
-      "size": 20,
-      "color": "rojo",
+      "size": 24,
+      "color": "#f3a08c",
       "fuente": "mono",
       "sale": 29.720000000000002
      },
@@ -4595,7 +4662,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/obj-libro-moderno.png",
+      "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
       "x": 760,
       "y": 560,
       "w": 320,
@@ -4603,14 +4670,31 @@
       "hijos": [
        {
         "tipo": "texto",
-        "texto": "PRÓLOGO",
-        "x": 160,
-        "y": 230,
-        "w": 260,
-        "en": 45.779999999999994,
-        "size": 22,
+        "texto": [
+         "HISTORIA DE LA",
+         "CORRUPCIÓN",
+         "EN EL PERÚ"
+        ],
+        "x": 160.0,
+        "y": 101.86666666666667,
+        "w": 230.39999999999998,
+        "en": 45.68,
+        "size": 24,
         "color": "tinta",
-        "fuente": "imprenta"
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "PRÓLOGO DE M. CUETO",
+        "x": 160.0,
+        "y": 154.90666666666667,
+        "w": 230.39999999999998,
+        "en": 45.879999999999995,
+        "size": 12,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
        }
       ],
       "etiqueta": {
@@ -4706,12 +4790,11 @@
     "fondo": "#1c1b19"
    },
    "audio": {
-    "ambientes": [
-     {
-      "nombre": "cuarto",
-      "nivel": 0.5
-     }
-    ]
+    "musica": {
+     "archivo": "s08-p6.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
    },
    "estado_musica": "ausente: no hay pista para esta escena (la del Prólogo no existe todavía; el storyboard pedía presente sin duelo)"
   },
@@ -4808,7 +4891,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-mercurio.png",
-      "x": 520,
+      "x": 640,
       "y": 780,
       "w": 360,
       "en": 6.84,
@@ -4882,9 +4965,10 @@
       "forma": "ficha",
       "texto": "HUANCAVELICA · 1758",
       "x": 110,
-      "y": 110,
+      "y": 996,
       "hasta": 14.55,
-      "caja": true
+      "caja": true,
+      "alinea": "izquierda"
      }
     ],
     "fondo": "#1c1b19"
@@ -4896,7 +4980,12 @@
       "nivel": 0.6,
       "hasta_beat": "perdio"
      }
-    ]
+    ],
+    "musica": {
+     "archivo": "s09-p6.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
    },
    "estado_musica": "ausente: viento de altura; con «Y perdió», todo se corta con el negro"
   },
@@ -4933,13 +5022,6 @@
      "archivo": "s07-tema.mp3",
      "nivel": 0.55
     },
-    "ambientes": [
-     {
-      "nombre": "cuarto",
-      "nivel": 0.5,
-      "hasta_beat": "negro"
-     }
-    ],
     "duck_db": -12
    },
    "camara": [
