@@ -79,7 +79,7 @@
       "TrazoRojo",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a wooden desk, an open book proof spread in the center filling two thirds of the frame, a pen underlining a short line on the right page, edges of the desk falling into shadow. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Top-down view of a wooden desk, an open book proof spread in the center filling two thirds of the frame, a pen underlining a short line on the right page, edges of the desk falling into shadow. One small red mark."
     },
     {
      "id": "0.2",
@@ -114,7 +114,7 @@
       "Mapa",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Map of South America in engraved style, camera descending toward the central Andes, a small dot on the left third, a blank typewritten index card on the right third, a curved arrow showing the descent from the whole continent to the dot. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Map of South America in engraved style, camera descending toward the central Andes, a small dot on the left third, a blank typewritten index card on the right third, a curved arrow showing the descent from the whole continent to the dot. One small red mark."
     },
     {
      "id": "0.3",
@@ -149,7 +149,7 @@
       "Ficha",
       "Mapa"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Oval portrait medallion with a blank face in the center foreground, an engraved map blurred and darkened behind it, a curved arrow showing the medallion moving to the right third, a blank cardboard label strip beneath it."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Oval portrait medallion with a blank face in the center foreground, an engraved map blurred and darkened behind it, a curved arrow showing the medallion moving to the right third, a blank cardboard label strip beneath it."
     },
     {
      "id": "0.4",
@@ -188,7 +188,7 @@
       "obj-29-barra-plata.png",
       "Mapa"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Close-up of a single droplet of liquid mercury on an engraved map, slightly flattened on impact, a thin arrow running right to a small silver bar, a blank cardboard label strip above the droplet."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close-up of a single droplet of liquid mercury on an engraved map, slightly flattened on impact, a thin arrow running right to a small silver bar, a blank cardboard label strip above the droplet."
     },
     {
      "id": "0.5",
@@ -223,7 +223,7 @@
       "Ficha",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a wooden desk, on the left third an oval medallion with a dark featureless silhouette and a blank typewritten card, on the right third an empty space on the desk."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Top-down view of a wooden desk, on the left third an oval medallion with a dark featureless silhouette and a blank typewritten card, on the right third an empty space on the desk."
     },
     {
      "id": "0.6",
@@ -265,7 +265,9 @@
       "obj-36-libro-cuentas-cerrado.png",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, three ledger books in a row on the right third, the first drawn solid, the other two only as dashed empty outlines, small blank labels on their spines."
+     "boceto": null,
+     "boceto_de": "0.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, three ledger books in a row on the right third, the first drawn solid, the other two only as dashed empty outlines, small blank labels on their spines."
     },
     {
      "id": "0.7",
@@ -304,7 +306,9 @@
       "obj-27-moneda-plata.png",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a tall stack of silver coins rising on the left third, an upward arrow beside it, a blank cardboard label strip next to the top of the stack."
+     "boceto": null,
+     "boceto_de": "0.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a tall stack of silver coins rising on the left third, an upward arrow beside it, a blank cardboard label strip next to the top of the stack."
     },
     {
      "id": "0.8",
@@ -351,7 +355,9 @@
       "TrazoRojo",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a tall coin stack on the left and a tiny coin stack on the right, a curly bracket drawn between them, two faint blank cardboard label strips in between. One small red mark."
+     "boceto": null,
+     "boceto_de": "0.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a tall coin stack on the left and a tiny coin stack on the right, a curly bracket drawn between them, two faint blank cardboard label strips in between. One small red mark."
     },
     {
      "id": "0.9",
@@ -379,7 +385,7 @@
      "piezas": [
       "GotaMercurio"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Extreme close-up of a mercury droplet in the center of the frame, a light layer of dust being brushed away from its surface, nothing else in frame."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Extreme close-up of a mercury droplet in the center of the frame, a light layer of dust being brushed away from its surface, nothing else in frame."
     },
     {
      "id": "0.10",
@@ -408,7 +414,9 @@
       "medallon-ulloa.png",
       "Sello"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Oval portrait medallion with a blank face centered in the frame, a rubber stamp mark landing across it, everything else empty. One small red mark."
+     "boceto": null,
+     "boceto_de": "0.3",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Oval portrait medallion with a blank face centered in the frame, a rubber stamp mark landing across it, everything else empty. One small red mark."
     },
     {
      "id": "0.11",
@@ -442,7 +450,7 @@
       "Pizarra",
       "Tiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard filling the frame, a single illegible line of chalk scribble being written across the center, a stick of chalk at the end of the line."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark chalkboard filling the frame, a single illegible line of chalk scribble being written across the center, a stick of chalk at the end of the line."
     }
    ]
   },
@@ -500,7 +508,7 @@
       "medallon-jorge-juan.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A horizontal timeline crossing the frame at mid height with tick marks, an arrow pointing left along it, two oval portrait medallions with blank faces side by side on the left third, a blank typewritten card on the right third."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A horizontal timeline crossing the frame at mid height with tick marks, an arrow pointing left along it, two oval portrait medallions with blank faces side by side on the left third, a blank typewritten card on the right third."
     },
     {
      "id": "1.2",
@@ -529,7 +537,7 @@
       "Mapa",
       "Tiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map of northern South America, a long chalk arc drawn north to south through the center, a small dot marking a city in the middle."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Engraved map of northern South America, a long chalk arc drawn north to south through the center, a small dot marking a city in the middle."
     },
     {
      "id": "1.3",
@@ -564,7 +572,7 @@
       "obj-42-pliego-lacrado.png",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, two envelopes in the center, the second one with a wax seal sliding away to the right third, a small arrow showing its movement."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Top-down view of a desk, two envelopes in the center, the second one with a wax seal sliding away to the right third, a small arrow showing its movement."
     },
     {
      "id": "1.4",
@@ -598,7 +606,7 @@
      "piezas": [
       "Mapa"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map of the Pacific coast of South America and the Caribbean, a dotted route line linking five coastal points, the line solid behind and dashed ahead, a curved arrow indicating the camera pulling back to show the whole route."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Engraved map of the Pacific coast of South America and the Caribbean, a dotted route line linking five coastal points, the line solid behind and dashed ahead, a curved arrow indicating the camera pulling back to show the whole route."
     },
     {
      "id": "1.5",
@@ -636,7 +644,7 @@
       "obj-62-navio-siglo-xviii.png",
       "obj-09-folio-sencillo.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide view of the open ocean, a small eighteenth-century sailing ship on the left third, loose sheets of paper falling into the water in the center and sinking slowly."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide view of the open ocean, a small eighteenth-century sailing ship on the left third, loose sheets of paper falling into the water in the center and sinking slowly."
     },
     {
      "id": "1.6",
@@ -671,7 +679,7 @@
       "Ficha",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down medium shot of an open handwritten manuscript in the center of a desk, dense lines of illegible script, a blank typewritten card below it."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Top-down medium shot of an open handwritten manuscript in the center of a desk, dense lines of illegible script, a blank typewritten card below it."
     },
     {
      "id": "1.7",
@@ -707,7 +715,7 @@
       "Pluma",
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Extreme close-up of a single handwritten line across the center of an old page, a quill pen at the end of the line, a pen underline beneath it, an arrow showing the camera pushing in. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Extreme close-up of a single handwritten line across the center of an old page, a quill pen at the end of the line, a pen underline beneath it, an arrow showing the camera pushing in. One small red mark."
     },
     {
      "id": "1.8",
@@ -747,7 +755,7 @@
       "obj-55-siluetas-grupo-colonial.png",
       "PiramideBotin"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Small crown in the upper left distance, an ornate colonial armchair in the center, a group of dark featureless silhouettes on the right third, a line connecting the chair to the group, the chair sitting at the tip of a faint pyramid outline. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Small crown in the upper left distance, an ornate colonial armchair in the center, a group of dark featureless silhouettes on the right third, a line connecting the chair to the group, the chair sitting at the tip of a faint pyramid outline. One small red mark."
     },
     {
      "id": "1.9",
@@ -782,7 +790,9 @@
       "obj-25-cuaderno-manuscrito-abierto.png",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a quotation card in the center with blank lines, an open manuscript faded behind it."
+     "boceto": null,
+     "boceto_de": "1.6",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a quotation card in the center with blank lines, an open manuscript faded behind it."
     },
     {
      "id": "1.10",
@@ -825,7 +835,7 @@
       "CapasTiza",
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard, a dense block of small illegible chalk scribble on the left two thirds with two lines highlighted, one large illegible chalk scribble on the right third, a pen underline under the last highlighted line. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark chalkboard, a dense block of small illegible chalk scribble on the left two thirds with two lines highlighted, one large illegible chalk scribble on the right third, a pen underline under the last highlighted line. One small red mark."
     }
    ]
   },
@@ -871,7 +881,7 @@
      "piezas": [
       "LineaDeTiempo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A long horizontal timeline crossing the frame at mid height, many tick marks, a long arrow traveling far to the left beyond the earlier mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A long horizontal timeline crossing the frame at mid height, many tick marks, a long arrow traveling far to the left beyond the earlier mark."
     },
     {
      "id": "2.2",
@@ -907,7 +917,7 @@
       "Ficha",
       "LineaDeTiempo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A timeline along the top third, below it an auction counter in the center of the frame with a large iron key and a small blank price tag on it."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A timeline along the top third, below it an auction counter in the center of the frame with a large iron key and a small blank price tag on it."
     },
     {
      "id": "2.3",
@@ -945,7 +955,9 @@
       "obj-34-mostrador-remate.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Auction counter in the center, two blank cardboard label strips placed on it one after the other, the first one faded, the second one bright."
+     "boceto": null,
+     "boceto_de": "2.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Auction counter in the center, two blank cardboard label strips placed on it one after the other, the first one faded, the second one bright."
     },
     {
      "id": "2.4",
@@ -974,7 +986,9 @@
       "obj-55-siluetas-grupo-colonial.png",
       "obj-34-mostrador-remate.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A group of well-dressed dark silhouettes seen from behind on the left third, facing an auction counter in the center."
+     "boceto": null,
+     "boceto_de": "2.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A group of well-dressed dark silhouettes seen from behind on the left third, facing an auction counter in the center."
     },
     {
      "id": "2.5",
@@ -1008,7 +1022,7 @@
       "Pizarra",
       "Tiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with one line of illegible chalk scribble in the center, an equals sign in the middle of the line."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark chalkboard with one line of illegible chalk scribble in the center, an equals sign in the middle of the line."
     },
     {
      "id": "2.6",
@@ -1043,7 +1057,7 @@
       "obj-27-moneda-plata.png",
       "obj-63-canones.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map of the Atlantic Ocean, a curved arrow made of small coins arcing from South America on the left to tiny cannons in Europe on the right."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Engraved map of the Atlantic Ocean, a curved arrow made of small coins arcing from South America on the left to tiny cannons in Europe on the right."
     },
     {
      "id": "2.7",
@@ -1077,7 +1091,9 @@
       "obj-33-sillon-virrey.png",
       "obj-34-mostrador-remate.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An ornate colonial armchair placed on an auction counter in the center of the frame, a small blank price tag hanging from it, faint labels at both sides."
+     "boceto": null,
+     "boceto_de": "2.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An ornate colonial armchair placed on an auction counter in the center of the frame, a small blank price tag hanging from it, faint labels at both sides."
     },
     {
      "id": "2.8",
@@ -1105,7 +1121,7 @@
      "piezas": [
       "obj-33-sillon-virrey.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An empty ornate colonial armchair alone in the center of the frame, nothing around it."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. An empty ornate colonial armchair alone in the center of the frame, nothing around it."
     },
     {
      "id": "2.9",
@@ -1139,7 +1155,9 @@
       "Pizarra",
       "Tiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with one illegible line of chalk scribble in the center and a smaller blank cardboard label strip below it."
+     "boceto": null,
+     "boceto_de": "2.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with one illegible line of chalk scribble in the center and a smaller blank cardboard label strip below it."
     },
     {
      "id": "2.10",
@@ -1174,7 +1192,9 @@
       "LineaDeTiempo",
       "obj-34-mostrador-remate.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A long horizontal timeline spanning the entire frame, a thick lit segment covering almost all of it, an arrow traveling to the right end, a small closed counter at the left."
+     "boceto": null,
+     "boceto_de": "2.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A long horizontal timeline spanning the entire frame, a thick lit segment covering almost all of it, an arrow traveling to the right end, a small closed counter at the left."
     },
     {
      "id": "2.11",
@@ -1208,7 +1228,7 @@
       "GotaMercurio",
       "obj-33-sillon-virrey.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A single large illegible scribbled word shape written across the center of an off-white sheet, a mercury droplet resting on top of it, wide empty margins around it."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A single large illegible scribbled word shape written across the center of an off-white sheet, a mercury droplet resting on top of it, wide empty margins around it."
     },
     {
      "id": "2.12",
@@ -1244,7 +1264,9 @@
       "obj-33-sillon-virrey.png",
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An auction counter with a key and an armchair on it in the center, a small tag hanging from the chair, a curved arrow looping from the counter back to the chair. One small red mark."
+     "boceto": null,
+     "boceto_de": "2.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An auction counter with a key and an armchair on it in the center, a small tag hanging from the chair, a curved arrow looping from the counter back to the chair. One small red mark."
     }
    ]
   },
@@ -1297,7 +1319,7 @@
       "medallon-castelldosrius.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A horizontal timeline with an arrow moving left, then an oval portrait medallion with a blank face in the center foreground with the background darkened, a blank typewritten card beside it."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A horizontal timeline with an arrow moving left, then an oval portrait medallion with a blank face in the center foreground with the background darkened, a blank typewritten card beside it."
     },
     {
      "id": "3.2",
@@ -1332,7 +1354,9 @@
       "Ficha",
       "Sello"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An oval medallion with a blank face on the left third, a typewritten card in the center receiving a stamp mark, no price tags anywhere."
+     "boceto": null,
+     "boceto_de": "3.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An oval medallion with a blank face on the left third, a typewritten card in the center receiving a stamp mark, no price tags anywhere."
     },
     {
      "id": "3.3",
@@ -1370,7 +1394,9 @@
       "Ficha",
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A typewritten index card in the center, a short phrase on it marked with a pen, a second blank cardboard label strip of the same size directly below. One small red mark."
+     "boceto": null,
+     "boceto_de": "3.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A typewritten index card in the center, a short phrase on it marked with a pen, a second blank cardboard label strip of the same size directly below. One small red mark."
     },
     {
      "id": "3.4",
@@ -1405,7 +1431,7 @@
       "Tiza",
       "obj-55-siluetas-grupo-colonial.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with one line of illegible chalk scribble in the center, a small group of dark silhouettes in the lower left corner."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark chalkboard with one line of illegible chalk scribble in the center, a small group of dark silhouettes in the lower left corner."
     },
     {
      "id": "3.5",
@@ -1448,7 +1474,7 @@
       "obj-62-navio-siglo-xviii.png",
       "obj-33-sillon-virrey.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved coastal map, three small sailing ships arriving from the left toward a harbor in the center, a quarter of a rectangular label breaking off and arcing to an armchair on the right third, a curved arrow showing its path."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Engraved coastal map, three small sailing ships arriving from the left toward a harbor in the center, a quarter of a rectangular label breaking off and arcing to an armchair on the right third, a curved arrow showing its path."
     },
     {
      "id": "3.6",
@@ -1486,7 +1512,7 @@
       "obj-55-siluetas-grupo-colonial.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A group of dark silhouettes on the left third, a long blank typewritten card on the right third with a shorter blank label strip under it."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A group of dark silhouettes on the left third, a long blank typewritten card on the right third with a shorter blank label strip under it."
     },
     {
      "id": "3.7",
@@ -1519,7 +1545,7 @@
      "piezas": [
       "obj-29-barra-plata.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A single large silver ingot in the center of the frame, a blank cardboard label strip attached to it, empty space around it."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A single large silver ingot in the center of the frame, a blank cardboard label strip attached to it, empty space around it."
     },
     {
      "id": "3.8",
@@ -1552,7 +1578,7 @@
      "piezas": [
       "SiluetaPalacio"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A flat dark silhouette of a colonial palace across the lower half of the frame, a single blank cardboard label strip above it in the center."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A flat dark silhouette of a colonial palace across the lower half of the frame, a single blank cardboard label strip above it in the center."
     },
     {
      "id": "3.9",
@@ -1594,7 +1620,7 @@
      "piezas": [
       "LineaDeTiempo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A horizontal timeline with three tick marks close together, each with a blank label strip, the last one faded, an arrow showing the camera panning from the first to the last."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A horizontal timeline with three tick marks close together, each with a blank label strip, the last one faded, an arrow showing the camera panning from the first to the last."
     },
     {
      "id": "3.10",
@@ -1629,7 +1655,7 @@
       "PiramideBotin",
       "obj-33-sillon-virrey.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A tall pyramid diagram, a narrow band at the top with a tiny armchair, a wide empty dashed band at the bottom, a downward arrow showing the camera tilting from top to bottom."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A tall pyramid diagram, a narrow band at the top with a tiny armchair, a wide empty dashed band at the bottom, a downward arrow showing the camera tilting from top to bottom."
     }
    ]
   },
@@ -1680,7 +1706,7 @@
       "PiramideBotin",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A pyramid diagram on the left half, a blank cardboard label strip arcing into its second band, a curved arrow showing the path."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A pyramid diagram on the left half, a blank cardboard label strip arcing into its second band, a curved arrow showing the path."
     },
     {
      "id": "4.2",
@@ -1715,7 +1741,7 @@
       "Tiza",
       "obj-41-siluetas-indigenas-de-pie.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with one line of illegible chalk scribble in the upper half, a row of standing dignified dark silhouettes faint along the lower half, no faces, no tags on them."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark chalkboard with one line of illegible chalk scribble in the upper half, a row of standing dignified dark silhouettes faint along the lower half, no faces, no tags on them."
     },
     {
      "id": "4.3",
@@ -1750,7 +1776,9 @@
       "Tiza",
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with a main line of illegible chalk scribble and a smaller second line beneath it, the second line circled with a pen mark. One small red mark."
+     "boceto": null,
+     "boceto_de": "4.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with a main line of illegible chalk scribble and a smaller second line beneath it, the second line circled with a pen mark. One small red mark."
     },
     {
      "id": "4.4",
@@ -1789,7 +1817,7 @@
       "TrazoRojo",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of two open ledgers side by side in the center, the left one with a long column of tally marks, the right one with a shorter column, the extra part of the left column circled and sliding down out of the book. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Top-down view of two open ledgers side by side in the center, the left one with a long column of tally marks, the right one with a shorter column, the extra part of the left column circled and sliding down out of the book. One small red mark."
     },
     {
      "id": "4.5",
@@ -1824,7 +1852,7 @@
       "obj-38-fardos-tela.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A mule standing on the left third, bundles of cloth in the center with small blank price tags growing larger, a blank cardboard label strip on the right third."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A mule standing on the left third, bundles of cloth in the center with small blank price tags growing larger, a blank cardboard label strip on the right third."
     },
     {
      "id": "4.6",
@@ -1858,7 +1886,9 @@
       "LineaDeTiempo",
       "obj-38-fardos-tela.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A long timeline across the upper half with one tick lit far on the left, faint bundles of cloth in the lower half."
+     "boceto": null,
+     "boceto_de": "4.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A long timeline across the upper half with one tick lit far on the left, faint bundles of cloth in the lower half."
     },
     {
      "id": "4.7",
@@ -1893,7 +1923,7 @@
       "obj-39-estribo-roca.png",
       "obj-45-candil-mina.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Cross-section of a mine tunnel in engraved style filling the frame, damaged rock pillars holding up the ceiling in the center, tools and a small oil lamp on the right third."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Cross-section of a mine tunnel in engraved style filling the frame, damaged rock pillars holding up the ceiling in the center, tools and a small oil lamp on the right third."
     },
     {
      "id": "4.8",
@@ -1928,7 +1958,7 @@
       "obj-45-candil-mina.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. The same mine tunnel cross-section, now darker, the small lamp on the right extinguished, a thin wisp of smoke, a small blank card in the lower right corner."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. The same mine tunnel cross-section, now darker, the small lamp on the right extinguished, a thin wisp of smoke, a small blank card in the lower right corner."
     },
     {
      "id": "4.9",
@@ -1963,7 +1993,7 @@
       "Ficha",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a framed rectangular page with a line drawing (only rough figures, no detail) in the center at half the frame width, a blank typewritten card on the right."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Top-down view of a desk, a framed rectangular page with a line drawing (only rough figures, no detail) in the center at half the frame width, a blank typewritten card on the right."
     },
     {
      "id": "4.10",
@@ -1997,7 +2027,7 @@
      "piezas": [
       "guaman-poma-f495 (de época, por bajar)"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Close-up of an old line drawing page, the camera pushing in toward a few coins drawn between two rough figures, a blank caption strip below."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close-up of an old line drawing page, the camera pushing in toward a few coins drawn between two rough figures, a blank caption strip below."
     },
     {
      "id": "4.11",
@@ -2033,7 +2063,7 @@
       "obj-31-balanza.png",
       "obj-47-mesa-juez-frontal.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with one line of illegible chalk scribble at the top, below it a judge's table seen from the front with a balance scale on it, no person."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark chalkboard with one line of illegible chalk scribble at the top, below it a judge's table seen from the front with a balance scale on it, no person."
     },
     {
      "id": "4.12",
@@ -2063,7 +2093,7 @@
       "obj-31-balanza.png",
       "obj-06-sobre-pago.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A judge's table seen from the front, a balance scale on top perfectly still, an envelope sliding underneath the table from left to right, an arrow showing its path."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A judge's table seen from the front, a balance scale on top perfectly still, an envelope sliding underneath the table from left to right, an arrow showing its path."
     },
     {
      "id": "4.13",
@@ -2106,7 +2136,7 @@
       "TrazoRojo",
       "PiramideBotin"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Three blank cardboard label strips in a row across the frame connected by arrows, a final arrow looping underneath from the last back to the first, a small pyramid diagram in the upper right corner. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Three blank cardboard label strips in a row across the frame connected by arrows, a final arrow looping underneath from the last back to the first, a small pyramid diagram in the upper right corner. One small red mark."
     }
    ]
   },
@@ -2152,7 +2182,7 @@
       "Mapa",
       "CaminoMercurio"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map, a mine marker on the left third, a thick glossy liquid-metal line beginning to flow from it toward the right."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Engraved map, a mine marker on the left third, a thick glossy liquid-metal line beginning to flow from it toward the right."
     },
     {
      "id": "5.2",
@@ -2186,7 +2216,9 @@
       "CaminoMercurio",
       "obj-64-almacen-azogue.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map, a glossy liquid-metal line running from a mine on the left to a small building with a coat of arms on the right third, a blank cardboard label strip over the middle of the line."
+     "boceto": null,
+     "boceto_de": "5.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map, a glossy liquid-metal line running from a mine on the left to a small building with a coat of arms on the right third, a blank cardboard label strip over the middle of the line."
     },
     {
      "id": "5.3",
@@ -2221,7 +2253,9 @@
       "obj-27-moneda-plata.png",
       "obj-64-almacen-azogue.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map, a liquid-metal line flowing right from a mine to a building, above it an arc of small coins flowing left from the building back to the mine."
+     "boceto": null,
+     "boceto_de": "5.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map, a liquid-metal line flowing right from a mine to a building, above it an arc of small coins flowing left from the building back to the mine."
     },
     {
      "id": "5.4",
@@ -2255,7 +2289,9 @@
       "CaminoMercurio",
       "obj-55-siluetas-grupo-colonial.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map, a liquid-metal line splitting into two branches in the center, one thin branch continuing to a building on the right, the other branch curving down to a group of dark silhouettes in the lower right. One small red mark."
+     "boceto": null,
+     "boceto_de": "5.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map, a liquid-metal line splitting into two branches in the center, one thin branch continuing to a building on the right, the other branch curving down to a group of dark silhouettes in the lower right. One small red mark."
     },
     {
      "id": "5.5",
@@ -2285,7 +2321,9 @@
       "obj-46-horno-fundicion.png",
       "obj-30-plata-pina.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A small furnace on the lower right with a liquid-metal line flowing into it, a cone-shaped lump of silver emerging beside it, no marks on the silver."
+     "boceto": null,
+     "boceto_de": "5.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A small furnace on the lower right with a liquid-metal line flowing into it, a cone-shaped lump of silver emerging beside it, no marks on the silver."
     },
     {
      "id": "5.6",
@@ -2320,7 +2358,7 @@
       "Tiza",
       "obj-29-barra-plata.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard, a chalk drawing of an ingot divided into five equal parts in the center, one part shaded, a blank label strip below."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark chalkboard, a chalk drawing of an ingot divided into five equal parts in the center, one part shaded, a blank label strip below."
     },
     {
      "id": "5.7",
@@ -2355,7 +2393,9 @@
       "obj-29-barra-plata.png",
       "obj-30-plata-pina.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A chalk ingot divided into five parts on the left and a cone-shaped lump of silver on the right, side by side at the same size on a dark chalkboard."
+     "boceto": null,
+     "boceto_de": "5.6",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A chalk ingot divided into five parts on the left and a cone-shaped lump of silver on the right, side by side at the same size on a dark chalkboard."
     },
     {
      "id": "5.8",
@@ -2386,7 +2426,9 @@
       "obj-62-navio-siglo-xviii.png",
       "obj-38-fardos-tela.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved coastal map, a cone of silver arcing from a small furnace to a sailing ship at the coast on the left, bundles of cloth being unloaded beside the ship."
+     "boceto": null,
+     "boceto_de": "5.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved coastal map, a cone of silver arcing from a small furnace to a sailing ship at the coast on the left, bundles of cloth being unloaded beside the ship."
     },
     {
      "id": "5.9",
@@ -2427,7 +2469,7 @@
       "Mapa",
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map seen wide showing a full path: mine, building, split line, small furnace and ship, an open ledger in the lower right corner with two empty boxes marked, arrows showing the camera pulling back. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Engraved map seen wide showing a full path: mine, building, split line, small furnace and ship, an open ledger in the lower right corner with two empty boxes marked, arrows showing the camera pulling back. One small red mark."
     },
     {
      "id": "5.10",
@@ -2461,7 +2503,7 @@
       "LibroContable",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of an open ledger in the center, a column of dates in the margin flipping by, the payment column left empty."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Top-down view of an open ledger in the center, a column of dates in the margin flipping by, the payment column left empty."
     },
     {
      "id": "5.11",
@@ -2501,7 +2543,7 @@
       "obj-44-desmonte.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Cross-section of a mine tunnel, a central rock pillar being thinned, the hollow being filled with loose rubble, a blank card at the top."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Cross-section of a mine tunnel, a central rock pillar being thinned, the hollow being filled with loose rubble, a blank card at the top."
     },
     {
      "id": "5.12",
@@ -2539,7 +2581,9 @@
       "LibroContable",
       "GotaMercurio"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An open ledger on the left, one blank cardboard label strip in the center, a second faded strip below it, a dull droplet next to the second line."
+     "boceto": null,
+     "boceto_de": "5.10",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An open ledger on the left, one blank cardboard label strip in the center, a second faded strip below it, a dull droplet next to the second line."
     },
     {
      "id": "5.13",
@@ -2573,7 +2617,7 @@
      "piezas": [
       "PiramideBotin"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A large four-tier pyramid diagram in the center of the frame, each tier with a blank cardboard label strip, arrows at the corners showing the camera pulling back."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A large four-tier pyramid diagram in the center of the frame, each tier with a blank cardboard label strip, arrows at the corners showing the camera pulling back."
     }
    ]
   },
@@ -2635,7 +2679,7 @@
       "medallon-silueta-colonial-civil.png",
       "Pizarra"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A horizontal timeline along the top of the frame with an arrow moving right, below it three dark featureless silhouettes in the center behind iron bars falling from above."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A horizontal timeline along the top of the frame with an arrow moving right, below it three dark featureless silhouettes in the center behind iron bars falling from above."
     },
     {
      "id": "6.2",
@@ -2664,7 +2708,9 @@
       "obj-32-reja.png",
       "obj-39-estribo-roca.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Iron bars with silhouettes behind them on the left, a small thinned rock pillar on the right third."
+     "boceto": null,
+     "boceto_de": "6.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Iron bars with silhouettes behind them on the left, a small thinned rock pillar on the right third."
     },
     {
      "id": "6.3",
@@ -2699,7 +2745,7 @@
       "Ficha",
       "Mapa"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An oval medallion with a dark featureless silhouette on the lower left, a thin line rising diagonally toward a small city marker in the upper right."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. An oval medallion with a dark featureless silhouette on the lower left, a thin line rising diagonally toward a small city marker in the upper right."
     },
     {
      "id": "6.4",
@@ -2736,7 +2782,9 @@
       "medallon-silueta-colonial-toga.png",
       "obj-07-carpeta-abierta.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A timeline at the top with an arrow advancing slightly, iron bars rising, silhouettes stepping out, a document folder in the center being cut in two by a straight line."
+     "boceto": null,
+     "boceto_de": "6.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A timeline at the top with an arrow advancing slightly, iron bars rising, silhouettes stepping out, a document folder in the center being cut in two by a straight line."
     },
     {
      "id": "6.5",
@@ -2775,7 +2823,7 @@
       "obj-07-carpeta-abierta.png",
       "medallon-silueta-colonial-toga.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An oval portrait medallion with a blank face on the left third facing an open document folder in the center, a smaller featureless silhouette medallion on the right."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. An oval portrait medallion with a blank face on the left third facing an open document folder in the center, a smaller featureless silhouette medallion on the right."
     },
     {
      "id": "6.6",
@@ -2804,7 +2852,9 @@
       "obj-07-carpeta-abierta.png",
       "Sello"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An open document folder in the center, two small stamp marks landing on its pages."
+     "boceto": null,
+     "boceto_de": "6.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An open document folder in the center, two small stamp marks landing on its pages."
     },
     {
      "id": "6.7",
@@ -2839,7 +2889,9 @@
       "obj-07-carpeta-abierta.png",
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An oval portrait medallion with a blank face on the right third, in the center a document being overwritten line by line, an arrow showing the writing reversed onto another document beside it. One small red mark."
+     "boceto": null,
+     "boceto_de": "6.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. An oval portrait medallion with a blank face on the right third, in the center a document being overwritten line by line, an arrow showing the writing reversed onto another document beside it. One small red mark."
     },
     {
      "id": "6.8",
@@ -2873,7 +2925,7 @@
       "obj-06-sobre-pago.png",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a single sealed envelope lying still in the center, a blank cardboard label strip above it."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Top-down view of a desk, a single sealed envelope lying still in the center, a blank cardboard label strip above it."
     },
     {
      "id": "6.9",
@@ -2908,7 +2960,9 @@
       "GotaMercurio",
       "PiramideBotin"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A small illegible word shape with a droplet on it descending in an arc from the tip of a small pyramid to land on a sealed envelope in the center."
+     "boceto": null,
+     "boceto_de": "6.8",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A small illegible word shape with a droplet on it descending in an arc from the tip of a small pyramid to land on a sealed envelope in the center."
     },
     {
      "id": "6.10",
@@ -2946,7 +3000,9 @@
       "Tarjeta",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a quotation card in the center with blank lines, a smaller card in the lower right corner."
+     "boceto": null,
+     "boceto_de": "6.8",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a quotation card in the center with blank lines, a smaller card in the lower right corner."
     },
     {
      "id": "6.11",
@@ -2982,7 +3038,7 @@
       "medallon-ulloa.png",
       "Mapa"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A timeline reaching its right end at the top of the frame, below it a map of Peru with an oval medallion moving up and out of the top edge, an arrow showing its exit."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A timeline reaching its right end at the top of the frame, below it a map of Peru with an oval medallion moving up and out of the top edge, an arrow showing its exit."
     },
     {
      "id": "6.12",
@@ -3016,7 +3072,7 @@
       "Pizarra",
       "Tiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark empty chalkboard with three lines of illegible chalk scribble in the center, the last words short and isolated, the chalk stick lying still below."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark empty chalkboard with three lines of illegible chalk scribble in the center, the last words short and isolated, the chalk stick lying still below."
     },
     {
      "id": "6.13",
@@ -3051,7 +3107,9 @@
       "Ficha",
       "fondo-mesa-expediente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a single folded letter in the center, a blank typewritten card on the right third."
+     "boceto": null,
+     "boceto_de": "6.8",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a single folded letter in the center, a blank typewritten card on the right third."
     },
     {
      "id": "6.14",
@@ -3086,7 +3144,7 @@
       "obj-32-reja.png",
       "medallon-silueta-colonial-civil.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A chalkboard line on the left third, a single dark featureless silhouette in the center behind iron bars closing down."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A chalkboard line on the left third, a single dark featureless silhouette in the center behind iron bars closing down."
     },
     {
      "id": "6.15",
@@ -3115,7 +3173,9 @@
       "obj-32-reja.png",
       "medallon-silueta-colonial-civil.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A single dark featureless silhouette alone behind iron bars in the center of the frame, empty space around."
+     "boceto": null,
+     "boceto_de": "6.14",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A single dark featureless silhouette alone behind iron bars in the center of the frame, empty space around."
     },
     {
      "id": "6.16",
@@ -3154,7 +3214,7 @@
       "Tarjeta",
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with two cards facing each other, one on the left half and one on the right half, the right card underlined with a pen mark. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark chalkboard with two cards facing each other, one on the left half and one on the right half, the right card underlined with a pen mark. One small red mark."
     }
    ]
   },
@@ -3212,7 +3272,7 @@
       "Pizarra",
       "Tiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A timeline with an arrow jumping right, an oval portrait medallion with a blank face in the center foreground, a chalkboard line on the right third."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A timeline with an arrow jumping right, an oval portrait medallion with a blank face in the center foreground, a chalkboard line on the right third."
     },
     {
      "id": "7.2",
@@ -3246,7 +3306,7 @@
       "obj-58-manuscrito-cerrado.png",
       "medallon-areche.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A closed manuscript sliding from the center toward an oval medallion on the left, a blank cardboard label strip on the manuscript cover."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A closed manuscript sliding from the center toward an oval medallion on the left, a blank cardboard label strip on the manuscript cover."
     },
     {
      "id": "7.3",
@@ -3280,7 +3340,9 @@
       "Tarjeta",
       "obj-48-corona.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A quotation card in the center with blank lines, a faint crown behind it."
+     "boceto": null,
+     "boceto_de": "7.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A quotation card in the center with blank lines, a faint crown behind it."
     },
     {
      "id": "7.4",
@@ -3314,7 +3376,7 @@
      "piezas": [
       "Mapa"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map of the southern Andes, an arrow showing the camera traveling south to a small marker on the right third."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Engraved map of the southern Andes, an arrow showing the camera traveling south to a small marker on the right third."
     },
     {
      "id": "7.5",
@@ -3348,7 +3410,7 @@
       "obj-40-silueta-tupac-amaru-ii.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A tall dignified standing silhouette with no facial features in the center of the frame, a blank typewritten card on the right third."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A tall dignified standing silhouette with no facial features in the center of the frame, a blank typewritten card on the right third."
     },
     {
      "id": "7.6",
@@ -3383,7 +3445,9 @@
       "Sello",
       "obj-40-silueta-tupac-amaru-ii.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A closed document folder with a stamp traveling to the left edge and returning unchanged, a faint standing silhouette on the right, a double arrow showing the round trip."
+     "boceto": null,
+     "boceto_de": "7.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A closed document folder with a stamp traveling to the left edge and returning unchanged, a faint standing silhouette on the right, a double arrow showing the round trip."
     },
     {
      "id": "7.7",
@@ -3421,7 +3485,9 @@
       "obj-40-silueta-tupac-amaru-ii.png",
       "Tiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A standing silhouette in the center, four short blank label strips appearing around it one by one."
+     "boceto": null,
+     "boceto_de": "7.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A standing silhouette in the center, four short blank label strips appearing around it one by one."
     },
     {
      "id": "7.8",
@@ -3452,7 +3518,7 @@
       "guaman-poma-f495 (de época, por bajar)",
       "medallon-ulloa.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Three elements in a row across the frame: a small framed line drawing on the left, a standing silhouette in the center, an oval medallion with a blank face on the right, joined by a thin line, arrows showing the camera pulling back."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Three elements in a row across the frame: a small framed line drawing on the left, a standing silhouette in the center, an oval medallion with a blank face on the right, joined by a thin line, arrows showing the camera pulling back."
     },
     {
      "id": "7.9",
@@ -3485,7 +3551,7 @@
      "piezas": [
       "obj-40-silueta-tupac-amaru-ii.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A single standing silhouette alone in the center of a fully dark frame, nothing else."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A single standing silhouette alone in the center of a fully dark frame, nothing else."
     },
     {
      "id": "7.10",
@@ -3520,7 +3586,7 @@
       "Tiza",
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with four short illegible chalk scribbles in a row, the first two crossed out with pen strokes, the last two untouched. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark chalkboard with four short illegible chalk scribbles in a row, the first two crossed out with pen strokes, the last two untouched. One small red mark."
     },
     {
      "id": "7.11",
@@ -3554,7 +3620,7 @@
       "Ficha",
       "obj-33-sillon-virrey.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A blank cardboard label strip in the center, a faded armchair on the right third."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A blank cardboard label strip in the center, a faded armchair on the right third."
     },
     {
      "id": "7.12",
@@ -3587,7 +3653,9 @@
      "piezas": [
       "Barra"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A small horizontal bar gauge in the lower center rising slightly, a blank label strip beside it."
+     "boceto": null,
+     "boceto_de": "7.11",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A small horizontal bar gauge in the lower center rising slightly, a blank label strip beside it."
     },
     {
      "id": "7.13",
@@ -3621,7 +3689,9 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Two identical blank cardboard label strips, one sliding exactly on top of the other in the center, a quotation strip below."
+     "boceto": null,
+     "boceto_de": "7.11",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Two identical blank cardboard label strips, one sliding exactly on top of the other in the center, a quotation strip below."
     },
     {
      "id": "7.14",
@@ -3656,7 +3726,9 @@
       "Ficha",
       "obj-33-sillon-virrey.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Two blank cards exiting the frame to the left one after another, an armchair on the right third regaining full tone."
+     "boceto": null,
+     "boceto_de": "7.11",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Two blank cards exiting the frame to the left one after another, an armchair on the right third regaining full tone."
     }
    ]
   },
@@ -3707,7 +3779,7 @@
       "obj-31-balanza.png",
       "obj-47-mesa-juez-frontal.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A judge's table seen from the front with a balance scale on top in the center, a long blank caption strip below."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A judge's table seen from the front with a balance scale on top in the center, a long blank caption strip below."
     },
     {
      "id": "8.2",
@@ -3741,7 +3813,7 @@
       "obj-07-carpeta-cerrada.png",
       "Sello"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A row of closed document folders across the lower half of the frame, small stamp marks landing on each one in sequence."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A row of closed document folders across the lower half of the frame, small stamp marks landing on each one in sequence."
     },
     {
      "id": "8.3",
@@ -3781,7 +3853,7 @@
       "medallon-castelldosrius.png",
       "medallon-pezuela.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A timeline across the upper half with three faded cards hanging from it, a single blank label strip spanning below all three."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A timeline across the upper half with three faded cards hanging from it, a single blank label strip spanning below all three."
     },
     {
      "id": "8.4",
@@ -3819,7 +3891,7 @@
       "obj-26-legajo-atado.png",
       "medallon-amat.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A tall stack of tied bundles of papers on the left third, an empty box drawn on the right third."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. A tall stack of tied bundles of papers on the left third, an empty box drawn on the right third."
     },
     {
      "id": "8.5",
@@ -3858,7 +3930,7 @@
       "medallon-silueta-colonial-civil.png",
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Two columns of blank cardboard label strips, one on each half of the frame, a small featureless silhouette medallion in the right column, the right column framed with a pen mark. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Two columns of blank cardboard label strips, one on each half of the frame, a small featureless silhouette medallion in the right column, the right column framed with a pen mark. One small red mark."
     },
     {
      "id": "8.6",
@@ -3896,7 +3968,7 @@
       "Pizarra",
       "CapasTiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with two blocks of illegible chalk scribble, one in the upper half and one in the lower half."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark chalkboard with two blocks of illegible chalk scribble, one in the upper half and one in the lower half."
     },
     {
      "id": "8.7",
@@ -3933,7 +4005,9 @@
       "obj-40-silueta-tupac-amaru-ii.png",
       "medallon-areche.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A chalkboard with one line of illegible chalk scribble at the top, below it in a row a small oval medallion with a stamp mark, a small standing silhouette and a small card, all fading."
+     "boceto": null,
+     "boceto_de": "8.6",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A chalkboard with one line of illegible chalk scribble at the top, below it in a row a small oval medallion with a stamp mark, a small standing silhouette and a small card, all fading."
     },
     {
      "id": "8.8",
@@ -3967,7 +4041,9 @@
       "Pizarra",
       "Tiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with a short line at the top and a large block of illegible chalk scribble alone in the center, wide empty space around it."
+     "boceto": null,
+     "boceto_de": "8.6",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with a short line at the top and a large block of illegible chalk scribble alone in the center, wide empty space around it."
     }
    ]
   },
@@ -4013,7 +4089,7 @@
       "fondo-mesa-expediente.png",
       "CuadroPorDecada"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a wooden desk, a blank sheet of graph paper sliding into the center and settling."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Top-down view of a wooden desk, a blank sheet of graph paper sliding into the center and settling."
     },
     {
      "id": "9.2",
@@ -4059,7 +4135,9 @@
       "PiramideBotin",
       "CuadroPorDecada"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Sheet of graph paper on a desk, on the left third a pyramid breaking apart into four stacked blocks forming a column, the second block clearly the tallest, blank label strips beside each block."
+     "boceto": null,
+     "boceto_de": "9.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Sheet of graph paper on a desk, on the left third a pyramid breaking apart into four stacked blocks forming a column, the second block clearly the tallest, blank label strips beside each block."
     },
     {
      "id": "9.3",
@@ -4097,7 +4175,9 @@
       "MaquinaDeEscribir",
       "CuadroPorDecada"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper with a stacked block column on the left and two short typewritten lines appearing beside it."
+     "boceto": null,
+     "boceto_de": "9.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper with a stacked block column on the left and two short typewritten lines appearing beside it."
     },
     {
      "id": "9.4",
@@ -4135,7 +4215,9 @@
       "Recipientes",
       "CuadroPorDecada"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper, a stacked block column on the left, two containers side by side in the center and right, one small and one large, the small one highlighted."
+     "boceto": null,
+     "boceto_de": "9.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper, a stacked block column on the left, two containers side by side in the center and right, one small and one large, the small one highlighted."
     },
     {
      "id": "9.5",
@@ -4169,7 +4251,7 @@
       "Recipientes",
       "obj-29-barra-plata.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A large container with a small silver ingot filling one tenth of it at the bottom, a blank label strip beside it."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A large container with a small silver ingot filling one tenth of it at the bottom, a blank label strip beside it."
     },
     {
      "id": "9.6",
@@ -4203,7 +4285,9 @@
       "MaquinaDeEscribir",
       "CuadroPorDecada"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper with a blank typewritten label strip in the upper right corner at the same size as a title strip at the top."
+     "boceto": null,
+     "boceto_de": "9.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper with a blank typewritten label strip in the upper right corner at the same size as a title strip at the top."
     },
     {
      "id": "9.7",
@@ -4242,7 +4326,7 @@
       "obj-27-moneda-plata.png",
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper with seven vertical bars of varying height on the right two thirds, a fixed axis on the left, below them a row of ten coins with some of them shaded, two bars underlined with a pen mark. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Graph paper with seven vertical bars of varying height on the right two thirds, a fixed axis on the left, below them a row of ten coins with some of them shaded, two bars underlined with a pen mark. One small red mark."
     },
     {
      "id": "9.8",
@@ -4276,7 +4360,9 @@
       "MaquinaDeEscribir",
       "CuadroPorDecada"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper with faded bars, a single blank typewritten label strip in the center."
+     "boceto": null,
+     "boceto_de": "9.7",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper with faded bars, a single blank typewritten label strip in the center."
     },
     {
      "id": "9.9",
@@ -4314,7 +4400,7 @@
       "obj-28-columna-monedas.png",
       "BarraUnidades"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper filling with a dense grid of tiny coin stacks spreading from the upper left corner row by row."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Graph paper filling with a dense grid of tiny coin stacks spreading from the upper left corner row by row."
     },
     {
      "id": "9.10",
@@ -4352,7 +4438,9 @@
       "CuadroPorDecada",
       "Recipientes"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper with seven bars shrinking to very short heights on the same fixed axis, a large container highlighted at the side, a downward arrow on the bars."
+     "boceto": null,
+     "boceto_de": "9.7",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper with seven bars shrinking to very short heights on the same fixed axis, a large container highlighted at the side, a downward arrow on the bars."
     },
     {
      "id": "9.11",
@@ -4387,7 +4475,9 @@
       "PiramideBotin",
       "obj-27-moneda-plata.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper on a desk showing a block column on the left, seven bars in the center-right, a row of ten coins below, a small label strip on the last bar. One small red mark."
+     "boceto": null,
+     "boceto_de": "9.7",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Graph paper on a desk showing a block column on the left, seven bars in the center-right, a row of ten coins below, a small label strip on the last bar. One small red mark."
     }
    ]
   },
@@ -4445,7 +4535,7 @@
       "Ficha",
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A timeline with an arrow reaching its right end, an oval portrait medallion with a blank face in the center foreground, a blank label strip on the right. One small red mark."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A timeline with an arrow reaching its right end, an oval portrait medallion with a blank face in the center foreground, a blank label strip on the right. One small red mark."
     },
     {
      "id": "10.2",
@@ -4478,7 +4568,9 @@
      "piezas": [
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A quotation card in the center with blank lines, an oval medallion faded on the left."
+     "boceto": null,
+     "boceto_de": "10.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A quotation card in the center with blank lines, an oval medallion faded on the left."
     },
     {
      "id": "10.3",
@@ -4517,7 +4609,7 @@
       "Tiza",
       "LineaDeTiempo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark chalkboard with one line of illegible chalk scribble at the top and a short timeline with two ticks below it."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark chalkboard with one line of illegible chalk scribble at the top and a short timeline with two ticks below it."
     },
     {
      "id": "10.4",
@@ -4550,7 +4642,7 @@
      "piezas": [
       "obj-15-recibo-novoa.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A narrow promissory note traveling in an arc from the left side to the right edge of the frame, a blank label strip at the right edge, an arrow showing the path."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. A narrow promissory note traveling in an arc from the left side to the right edge of the frame, a blank label strip at the right edge, an arrow showing the path."
     },
     {
      "id": "10.5",
@@ -4584,7 +4676,7 @@
       "obj-56-silueta-oficial-colonial.png",
       "obj-57-silueta-caudillo.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A standing military silhouette in the center, the same outline shown twice overlapping with only the sash changing, a blank caption strip below."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A standing military silhouette in the center, the same outline shown twice overlapping with only the sash changing, a blank caption strip below."
     },
     {
      "id": "10.6",
@@ -4619,7 +4711,7 @@
       "Mapa",
       "PortadaLibro"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map of the Atlantic from South America to England, an arrow showing the camera traveling northeast, a small printed book landing on a dot in England."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Engraved map of the Atlantic from South America to England, an arrow showing the camera traveling northeast, a small printed book landing on a dot in England."
     },
     {
      "id": "10.7",
@@ -4653,7 +4745,7 @@
       "PortadaLibro",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Close-up of a book cover with blank title area in the center, a blank typewritten card below."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close-up of a book cover with blank title area in the center, a blank typewritten card below."
     },
     {
      "id": "10.8",
@@ -4686,7 +4778,9 @@
      "piezas": [
       "Mapa"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map of the Atlantic, a dashed line leaving South America toward England and stopping short, a small blank label at its end."
+     "boceto": null,
+     "boceto_de": "10.6",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Engraved map of the Atlantic, a dashed line leaving South America toward England and stopping short, a small blank label at its end."
     },
     {
      "id": "10.9",
@@ -4716,7 +4810,7 @@
       "obj-15-recibo-novoa.png",
       "obj-57-silueta-caudillo.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A pyramid diagram in the center, a narrow promissory note on the right, a standing military silhouette on the left, all still."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. A pyramid diagram in the center, a narrow promissory note on the right, a standing military silhouette on the left, all still."
     },
     {
      "id": "10.10",
@@ -4745,7 +4839,7 @@
       "PruebasDeImprenta",
       "IndiceSerie"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down view of a desk, a book proof closing in the center, a small index card list beside it with one line highlighted."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Top-down view of a desk, a book proof closing in the center, a small index card list beside it with one line highlighted."
     },
     {
      "id": "10.11",
@@ -4778,7 +4872,7 @@
      "piezas": [
       "GotaMercurio"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. A dark frame with a single blank card in the center and a small mercury droplet next to it."
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. A dark frame with a single blank card in the center and a small mercury droplet next to it."
     }
    ]
   }

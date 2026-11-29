@@ -96,7 +96,7 @@
      "piezas": [
       "PruebasDeImprenta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down medium shot of an open stack of printer's proofs on a dark table, centered, pages slightly lifting, deep shadows at the frame edges.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Top-down medium shot of an open stack of printer's proofs on a dark table, centered, pages slightly lifting, deep shadows at the frame edges.",
      "silencio": false
     },
     {
@@ -132,7 +132,7 @@
       "Ficha",
       "MaquinaDeEscribir"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a nineteenth-century loan contract lying still on a dark wooden desk at night, contract in the right third, a blank typed index card in the upper left third, rain streaks on a window suggested at the far edge.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a nineteenth-century loan contract lying still on a dark wooden desk at night, contract in the right third, a blank typed index card in the upper left third, rain streaks on a window suggested at the far edge.",
      "silencio": false
     },
     {
@@ -175,7 +175,9 @@
       "obj-22-contrato-emprestito.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the same contract centered on the desk, a blank cardboard label strip laid across its middle and a smaller one below it, a faint ochre glow on the upper strip.",
+     "boceto": null,
+     "boceto_de": "0.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the same contract centered on the desk, a blank cardboard label strip laid across its middle and a smaller one below it, a faint ochre glow on the upper strip.",
      "silencio": false
     },
     {
@@ -215,7 +217,7 @@
       "obj-27-moneda-plata.png ×5",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of an antique brass balance scale centered and level, one gold coin on the left pan, a small stack of five silver coins on the right pan, the contract blurred behind, a blank cardboard label strip below the scale.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of an antique brass balance scale centered and level, one gold coin on the left pan, a small stack of five silver coins on the right pan, the contract blurred behind, a blank cardboard label strip below the scale.",
      "silencio": false
     },
     {
@@ -256,7 +258,9 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: in the left third an oval portrait medallion with a blank face beside a folded old newspaper page; in the right third a separate loose sheet of paper with a blank cardboard label strip; the contract and scale faded in the background.",
+     "boceto": null,
+     "boceto_de": "0.4",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: in the left third an oval portrait medallion with a blank face beside a folded old newspaper page; in the right third a separate loose sheet of paper with a blank cardboard label strip; the contract and scale faded in the background.",
      "silencio": false
     },
     {
@@ -299,7 +303,7 @@
       "BarraUnidades",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of a long horizontal row of one hundred small coins across the middle of the frame; the last quarter of the coins slides away toward the right edge with motion lines; two blank cardboard label strips in the lower third. One small red mark.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot of a long horizontal row of one hundred small coins across the middle of the frame; the last quarter of the coins slides away toward the right edge with motion lines; two blank cardboard label strips in the lower third. One small red mark.",
      "silencio": false
     },
     {
@@ -333,7 +337,9 @@
       "obj-27-moneda-plata.png ×200",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of two stacked horizontal rows of coins in the center; the right half of both rows slides out of frame to the right with a heavy arrow; a small blank typed card beside the upper row. One small red mark.",
+     "boceto": null,
+     "boceto_de": "0.6",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of two stacked horizontal rows of coins in the center; the right half of both rows slides out of frame to the right with a heavy arrow; a small blank typed card beside the upper row. One small red mark.",
      "silencio": false
     },
     {
@@ -366,7 +372,9 @@
       "obj-22-contrato-emprestito.png",
       "Sello"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the contract centered on the desk, a heavy rubber stamp impression pressed onto its lower half in dark grey, faded rows of coins behind.",
+     "boceto": null,
+     "boceto_de": "0.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the contract centered on the desk, a heavy rubber stamp impression pressed onto its lower half in dark grey, faded rows of coins behind.",
      "silencio": false
     },
     {
@@ -399,7 +407,9 @@
       "obj-22-contrato-emprestito.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the stamped contract alone in the center of a dark desk, a long blank cardboard label strip in the upper third above it, everything else fading into darkness.",
+     "boceto": null,
+     "boceto_de": "0.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the stamped contract alone in the center of a dark desk, a long blank cardboard label strip in the upper third above it, everything else fading into darkness.",
      "silencio": false
     }
    ]
@@ -445,7 +455,7 @@
       "Tiza",
       "CapasTiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a dark chalkboard divided into two columns, the right column topped by a blank cardboard label strip with bright chalk lines, the left column still empty.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a dark chalkboard divided into two columns, the right column topped by a blank cardboard label strip with bright chalk lines, the left column still empty.",
      "silencio": false
     },
     {
@@ -479,7 +489,9 @@
       "Tiza",
       "CapasTiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the same chalkboard, now the left column written and bright under its blank cardboard label strip, the right column faint.",
+     "boceto": null,
+     "boceto_de": "1.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the same chalkboard, now the left column written and bright under its blank cardboard label strip, the right column faint.",
      "silencio": false
     },
     {
@@ -522,7 +534,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down shot of a wooden table with two empty marked spots, left and right, each with a blank cardboard label strip; a contract already lies on the right spot; a tied bundle of old documents slides in from the left edge; a small downward arrow at the top shows the camera tilting down from a chalkboard.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Top-down shot of a wooden table with two empty marked spots, left and right, each with a blank cardboard label strip; a contract already lies on the right spot; a tied bundle of old documents slides in from the left edge; a small downward arrow at the top shows the camera tilting down from a chalkboard.",
      "silencio": false
     },
     {
@@ -565,7 +577,9 @@
       "obj-26-legajo-atado.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down shot of the table: a thick tied bundle of documents landing on the left spot with a soft impact, two blank cardboard label strips under it, the right spot dimmed.",
+     "boceto": null,
+     "boceto_de": "1.3",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down shot of the table: a thick tied bundle of documents landing on the left spot with a soft impact, two blank cardboard label strips under it, the right spot dimmed.",
      "silencio": false
     },
     {
@@ -599,7 +613,7 @@
       "TrazoRojo",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Close-up detail of a sheet of paper under a document bundle, a blank cardboard label strip across it, a quick pen underline beneath part of the strip, one small red mark.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close-up detail of a sheet of paper under a document bundle, a blank cardboard label strip across it, a quick pen underline beneath part of the strip, one small red mark.",
      "silencio": false
     },
     {
@@ -644,7 +658,9 @@
       "obj-09-folio-sencillo.png ×3",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down shot of the table: four loose sheets falling in a cascade onto the left pile, the last one with a thin arrow drawn toward the contract on the right spot, two blank cardboard label strips under the left pile.",
+     "boceto": null,
+     "boceto_de": "1.3",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Top-down shot of the table: four loose sheets falling in a cascade onto the left pile, the last one with a thin arrow drawn toward the contract on the right spot, two blank cardboard label strips under the left pile.",
      "silencio": false
     },
     {
@@ -673,7 +689,7 @@
      "piezas": [
       "fondo-mesa-expediente.png (mesa de las dos deudas, pieza nueva de catálogo)"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide top-down shot of the whole table with two piles of documents, the left pile taller, the right one a single contract with a bundle, small outward arrows at the corners showing the camera pulling back slightly.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide top-down shot of the whole table with two piles of documents, the left pile taller, the right one a single contract with a bundle, small outward arrows at the corners showing the camera pulling back slightly.",
      "silencio": false
     }
    ]
@@ -719,7 +735,7 @@
       "plano de Lima de dominio público [VERIFICAR] o Mapa (esquema en código)",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of an old paper city map of colonial Lima centered on a table, grid of blocks and a river at the top, a blank typed index card in the upper left third.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot of an old paper city map of colonial Lima centered on a table, grid of blocks and a river at the top, a blank typed index card in the upper left third.",
      "silencio": false
     },
     {
@@ -747,7 +763,7 @@
       "Mapa",
       "Luz"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of the same old city map, a pool of light narrowing onto the central blocks, the edges darkening.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot of the same old city map, a pool of light narrowing onto the central blocks, the edges darkening.",
      "silencio": false
     },
     {
@@ -788,7 +804,7 @@
       "Sello",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium-wide shot: two oval portrait medallions with blank faces in the left third, each with a blank typed card; on the old map to the right, small wax seal marks appearing one by one on house blocks, only one highlighted.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium-wide shot: two oval portrait medallions with blank faces in the left third, each with a blank typed card; on the old map to the right, small wax seal marks appearing one by one on house blocks, only one highlighted.",
      "silencio": false
     },
     {
@@ -816,7 +832,9 @@
       "medallon-monteagudo.png",
       "Mapa (hilos)"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of one oval portrait medallion with a blank face on the left, thin threads fanning out from it toward several dots on an old city map to the right.",
+     "boceto": null,
+     "boceto_de": "2.3",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of one oval portrait medallion with a blank face on the left, thin threads fanning out from it toward several dots on an old city map to the right.",
      "silencio": false
     },
     {
@@ -854,7 +872,7 @@
       "obj-23-folleto-cerrado.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a small closed nineteenth-century pamphlet lying centered on a table over a faded map, a blank cardboard label strip on its cover and a longer blank strip in the lower third.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a small closed nineteenth-century pamphlet lying centered on a table over a faded map, a blank cardboard label strip on its cover and a longer blank strip in the lower third.",
      "silencio": false
     },
     {
@@ -882,7 +900,9 @@
       "medallon-monteagudo.png",
       "Mapa"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of the old map with one portrait medallion card sliding out through the top edge, motion arrow pointing up, broken threads left behind.",
+     "boceto": null,
+     "boceto_de": "2.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of the old map with one portrait medallion card sliding out through the top edge, motion arrow pointing up, broken threads left behind.",
      "silencio": false
     },
     {
@@ -915,7 +935,7 @@
       "Tarjeta",
       "Mapa (recuadro de provincia)"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: in the right third a small inset map of a provincial valley with a blank cardboard label strip beneath it; the city map faded in the left two thirds.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: in the right third a small inset map of a provincial valley with a blank cardboard label strip beneath it; the city map faded in the left two thirds.",
      "silencio": false
     },
     {
@@ -955,7 +975,9 @@
       "obj-61-letrero-se-vende.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of the map with several country estates marked along the coast, a small hanging wooden sign attached to one on the right, a blank cardboard label strip in the lower third.",
+     "boceto": null,
+     "boceto_de": "2.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of the map with several country estates marked along the coast, a small hanging wooden sign attached to one on the right, a blank cardboard label strip in the lower third.",
      "silencio": false
     },
     {
@@ -993,7 +1015,7 @@
       "Ficha ×6",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium-wide shot: small estate markers traveling in curved arcs from a map on the left to a row of blank typed cards on the right, a long blank cardboard label strip in the lower third and a small one in the upper right corner.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium-wide shot: small estate markers traveling in curved arcs from a map on the left to a row of blank typed cards on the right, a long blank cardboard label strip in the lower third and a small one in the upper right corner.",
      "silencio": false
     },
     {
@@ -1027,7 +1049,7 @@
       "Tarjeta (tipografía del Ep. 1)",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a single blank cardboard label strip centered over a small card showing a country estate drawing, a faint ghost of a throne-like chair underneath fading away.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a single blank cardboard label strip centered over a small card showing a country estate drawing, a faint ghost of a throne-like chair underneath fading away.",
      "silencio": false
     },
     {
@@ -1060,7 +1082,9 @@
       "medallon-echenique.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a row of typed cards with one oval portrait medallion with a blank face highlighted in the right third, a dotted arrow leaving the frame to the right toward a blank cardboard label strip.",
+     "boceto": null,
+     "boceto_de": "2.9",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a row of typed cards with one oval portrait medallion with a blank face highlighted in the right third, a dotted arrow leaving the frame to the right toward a blank cardboard label strip.",
      "silencio": false
     },
     {
@@ -1088,7 +1112,7 @@
       "Luz",
       "viñeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of the map board darkening from the edges toward an empty center, heavy vignette, nothing in focus.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot of the map board darkening from the edges toward an empty center, heavy vignette, nothing in focus.",
      "silencio": false
     },
     {
@@ -1122,7 +1146,7 @@
      "piezas": [
       "Tarjeta (palabra del episodio)"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Full-frame close shot of a large blank cardboard label strip centered on textured paper, perfectly still, soft even light, nothing else.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Full-frame close shot of a large blank cardboard label strip centered on textured paper, perfectly still, soft even light, nothing else.",
      "silencio": false
     }
    ]
@@ -1174,7 +1198,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of an open handwritten letter with illegible scribble lines centered on a table, an oval portrait medallion with a blank face in the left third, a short blank cardboard label strip across the letter.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of an open handwritten letter with illegible scribble lines centered on a table, an oval portrait medallion with a blank face in the left third, a short blank cardboard label strip across the letter.",
      "silencio": false
     },
     {
@@ -1201,7 +1225,7 @@
      "piezas": [
       "TrazoRojo"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Close-up of a handwritten letter covered in illegible scribble lines, one short blank label strip in the center underlined by a quick pen stroke, the rest of the page out of focus, one small red mark.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close-up of a handwritten letter covered in illegible scribble lines, one short blank label strip in the center underlined by a quick pen stroke, the rest of the page out of focus, one small red mark.",
      "silencio": false
     },
     {
@@ -1242,7 +1266,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a single oval portrait medallion with a blank face in the foreground center, a dark blurred table behind, a blank typed card under the medallion and a blank cardboard label strip in the lower right.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a single oval portrait medallion with a blank face in the foreground center, a dark blurred table behind, a blank typed card under the medallion and a blank cardboard label strip in the lower right.",
      "silencio": false
     },
     {
@@ -1271,7 +1295,7 @@
       "silueta del Real Felipe (pieza nueva de catálogo, desde un grabado de dominio público [VERIFICAR])",
       "fondo-mesa-expediente.png (mesa de las dos deudas, pieza nueva de catálogo)"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot: the dark silhouette of a coastal fortress in the right third, loose papers flying in curved arcs toward a wooden table entering from the left, an arrow showing the camera pulling back.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Wide shot: the dark silhouette of a coastal fortress in the right third, loose papers flying in curved arcs toward a wooden table entering from the left, an arrow showing the camera pulling back.",
      "silencio": false
     },
     {
@@ -1299,7 +1323,7 @@
       "obj-49-caliz-candelero.png",
       "obj-50-cofre-caudales.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of an engraved chalice and a candlestick moving from the left into an open wooden strongbox on the right, its lid about to close, no people.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of an engraved chalice and a candlestick moving from the left into an open wooden strongbox on the right, its lid about to close, no people.",
      "silencio": false
     },
     {
@@ -1348,7 +1372,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: a blank typed card in the left third, a long blank cardboard label strip in the center, a shorter blank strip with an arrow pointing out of the right edge.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: a blank typed card in the left third, a long blank cardboard label strip in the center, a shorter blank strip with an arrow pointing out of the right edge.",
      "silencio": false
     },
     {
@@ -1394,7 +1418,9 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of two oval portrait medallions with blank faces side by side in the center, a blank typed card between them, a faint blank strip behind, and a blank cardboard label strip at the right edge.",
+     "boceto": null,
+     "boceto_de": "3.6",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of two oval portrait medallions with blank faces side by side in the center, a blank typed card between them, a faint blank strip behind, and a blank cardboard label strip at the right edge.",
      "silencio": false
     },
     {
@@ -1431,7 +1457,7 @@
       "obj-51-fajo-billetes.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium top-down shot of the left pile on the table, small signed receipts falling onto it, a bundle of banknotes on top turning pale, a downward arrow showing the camera moving down to the pile, a blank cardboard label strip below.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Medium top-down shot of the left pile on the table, small signed receipts falling onto it, a bundle of banknotes on top turning pale, a downward arrow showing the camera moving down to the pile, a blank cardboard label strip below.",
      "silencio": false
     },
     {
@@ -1464,7 +1490,9 @@
       "obj-09-folio-sencillo.png ×8",
       "Sello"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium top-down shot of a pile of papers being covered by new stamped sheets falling on top, the pile visibly growing taller, a blank stamp mark on each new sheet.",
+     "boceto": null,
+     "boceto_de": "3.8",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium top-down shot of a pile of papers being covered by new stamped sheets falling on top, the pile visibly growing taller, a blank stamp mark on each new sheet.",
      "silencio": false
     },
     {
@@ -1491,7 +1519,7 @@
      "piezas": [
       "fondo-mesa-expediente.png (mesa de las dos deudas, pieza nueva de catálogo)"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a tall pile of papers standing alone slightly left of center on a dark table, completely still, empty space around it, heavy quiet.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Medium shot of a tall pile of papers standing alone slightly left of center on a dark table, completely still, empty space around it, heavy quiet.",
      "silencio": true
     },
     {
@@ -1518,7 +1546,7 @@
      "piezas": [
       "fondo-mesa-expediente.png (mesa de las dos deudas, pieza nueva de catálogo)"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide top-down shot of the whole table, the left pile clearly taller than the right pile, both still.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide top-down shot of the whole table, the left pile clearly taller than the right pile, both still.",
      "silencio": false
     }
    ]
@@ -1568,7 +1596,7 @@
       "obj01-07-barco.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of an old map of the Atlantic, a small sailing ship moving diagonally from bottom left toward top right, the traveled route drawn solid behind it and dotted ahead, a long arrow showing the camera following the ship.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot of an old map of the Atlantic, a small sailing ship moving diagonally from bottom left toward top right, the traveled route drawn solid behind it and dotted ahead, a long arrow showing the camera following the ship.",
      "silencio": false
     },
     {
@@ -1616,7 +1644,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: two oval portrait medallions with blank faces in the left third with blank typed cards, a handwritten letter with illegible scribble lines in the right third with a long blank cardboard label strip, a faded city skyline map behind.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: two oval portrait medallions with blank faces in the left third with blank typed cards, a handwritten letter with illegible scribble lines in the right third with a long blank cardboard label strip, a faded city skyline map behind.",
      "silencio": false
     },
     {
@@ -1650,7 +1678,7 @@
       "medallon-silueta-civil-1830-chistera.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of an oval medallion with a dark top-hatted silhouette and a blank face centered, a blank typed card beneath, a dim map of London behind.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of an oval medallion with a dark top-hatted silhouette and a blank face centered, a blank typed card beneath, a dim map of London behind.",
      "silencio": false
     },
     {
@@ -1694,7 +1722,7 @@
       "Tiza",
       "obj-10-bono-deuda-externa.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a small chalkboard in the left third showing a bond certificate drawing with two blank cardboard label strips, one with an empty gap, a faded map on the right.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Medium shot of a small chalkboard in the left third showing a bond certificate drawing with two blank cardboard label strips, one with an empty gap, a faded map on the right.",
      "silencio": false
     },
     {
@@ -1739,7 +1767,9 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: one oval portrait medallion with a blank face on the left, a top-hatted silhouette medallion on the right, two curved lines connecting them, one above and one below, each with a short blank cardboard label strip.",
+     "boceto": null,
+     "boceto_de": "4.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: one oval portrait medallion with a blank face on the left, a top-hatted silhouette medallion on the right, two curved lines connecting them, one above and one below, each with a short blank cardboard label strip.",
      "silencio": false
     },
     {
@@ -1780,7 +1810,9 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of an oval portrait medallion with a blank face in the center foreground, a blank typed card beneath, a long blank cardboard label strip in the lower third.",
+     "boceto": null,
+     "boceto_de": "4.3",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of an oval portrait medallion with a blank face in the center foreground, a blank typed card beneath, a long blank cardboard label strip in the lower third.",
      "silencio": false
     },
     {
@@ -1825,7 +1857,9 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: an oval portrait medallion with a blank face in the left third, a long blank cardboard label strip in the center with a small blank typed card pinned on top of it.",
+     "boceto": null,
+     "boceto_de": "4.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: an oval portrait medallion with a blank face in the left third, a long blank cardboard label strip in the center with a small blank typed card pinned on top of it.",
      "silencio": false
     },
     {
@@ -1871,7 +1905,9 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: two oval portrait medallions with blank faces facing each other, left and right, a blank cardboard label strip beneath them, and a small faded blank card in the upper right corner over a map of London.",
+     "boceto": null,
+     "boceto_de": "4.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: two oval portrait medallions with blank faces facing each other, left and right, a blank cardboard label strip beneath them, and a small faded blank card in the upper right corner over a map of London.",
      "silencio": false
     }
    ]
@@ -1927,7 +1963,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of an old map framed on London with a route line leaving toward the bottom left, a blank typed card in the upper left and a blank cardboard label strip in the lower third.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of an old map framed on London with a route line leaving toward the bottom left, a blank typed card in the upper left and a blank cardboard label strip in the lower third.",
      "silencio": false
     },
     {
@@ -1967,7 +2003,9 @@
       "Mapa",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium-wide shot: a silhouette medallion with a blank face in the right third over London, a thin line crossing the ocean to a small blank typed card at bottom left near Lima.",
+     "boceto": null,
+     "boceto_de": "5.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium-wide shot: a silhouette medallion with a blank face in the right third over London, a thin line crossing the ocean to a small blank typed card at bottom left near Lima.",
      "silencio": false
     },
     {
@@ -2006,7 +2044,7 @@
       "obj-09-folio-sencillo.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a single handwritten order sheet in the center, a small oval portrait medallion with a blank face in the left third, a blank cardboard label strip below the sheet.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a single handwritten order sheet in the center, a small oval portrait medallion with a blank face in the left third, a blank cardboard label strip below the sheet.",
      "silencio": false
     },
     {
@@ -2042,7 +2080,7 @@
       "obj01-07-barco.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of the Atlantic map, a small ship stopped in the middle of the ocean, the route ahead of it dotted and faded, a long blank cardboard label strip in the lower third.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot of the Atlantic map, a small ship stopped in the middle of the ocean, the route ahead of it dotted and faded, a long blank cardboard label strip in the lower third.",
      "silencio": false
     },
     {
@@ -2085,7 +2123,7 @@
       "obj-12-monedas.png ×3",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium-wide shot of a row of coins in the center; half of them gathered on the right into three separate small heaps, each with a short blank cardboard label strip, a longer blank strip at the top.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium-wide shot of a row of coins in the center; half of them gathered on the right into three separate small heaps, each with a short blank cardboard label strip, a longer blank strip at the top.",
      "silencio": false
     },
     {
@@ -2113,7 +2151,9 @@
       "obj-27-moneda-plata.png ×50",
       "Ficha ×5"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: a small group of coins on the left spreading out in curved paths toward a row of blank typed cards along the bottom of the frame.",
+     "boceto": null,
+     "boceto_de": "5.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: a small group of coins on the left spreading out in curved paths toward a row of blank typed cards along the bottom of the frame.",
      "silencio": false
     },
     {
@@ -2147,7 +2187,7 @@
       "Mapa",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot: a stock exchange price board in the left third with a line dropping sharply, a map route on the right broken by a cut, a blank cardboard label strip at the bottom center, one small red mark on the cut.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot: a stock exchange price board in the left third with a line dropping sharply, a map route on the right broken by a cut, a blank cardboard label strip at the bottom center, one small red mark on the cut.",
      "silencio": false
     },
     {
@@ -2186,7 +2226,7 @@
       "obj-10-bono-deuda-externa.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the small chalkboard with the bond drawing centered, the empty gap now filled with a chalk number shape, a long blank cardboard label strip in the lower third.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Medium shot of the small chalkboard with the bond drawing centered, the empty gap now filled with a chalk number shape, a long blank cardboard label strip in the lower third.",
      "silencio": false
     },
     {
@@ -2219,7 +2259,7 @@
       "PortadaLibro (la del Ep. 1)",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a closed old book on the left and a small blank card on the right, separated by a thin vertical line with no arrow, a blank cardboard label strip under the book.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a closed old book on the left and a small blank card on the right, separated by a thin vertical line with no arrow, a blank cardboard label strip under the book.",
      "silencio": false
     },
     {
@@ -2257,7 +2297,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: a blank typed card in the left third, a blank cardboard label strip in the center, an empty office desk faintly behind.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: a blank typed card in the left third, a blank cardboard label strip in the center, an empty office desk faintly behind.",
      "silencio": false
     },
     {
@@ -2297,7 +2337,9 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: a blank typed card in the right third with a blank cardboard label strip below it; a faded card on the left.",
+     "boceto": null,
+     "boceto_de": "5.10",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: a blank typed card in the right third with a blank cardboard label strip below it; a faded card on the left.",
      "silencio": false
     },
     {
@@ -2339,7 +2381,7 @@
       "obj-12-monedas.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide top-down shot of the whole table, the right pile thicker now with a few coins beside it, the left pile still taller, a blank cardboard label strip under the right pile, small outward arrows showing the camera pulling back.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide top-down shot of the whole table, the right pile thicker now with a few coins beside it, the left pile still taller, a blank cardboard label strip under the right pile, small outward arrows showing the camera pulling back.",
      "silencio": false
     }
    ]
@@ -2386,7 +2428,7 @@
       "obj-52-fragata-guerra.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide night shot of a harbor seen from the sea, dark water in the lower third, a warship silhouette in the right third, a few lantern lights on the shore, a blank typed card in the upper left.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide night shot of a harbor seen from the sea, dark water in the lower third, a warship silhouette in the right third, a few lantern lights on the shore, a blank typed card in the upper left.",
      "silencio": false
     },
     {
@@ -2420,7 +2462,7 @@
       "obj-27-moneda-plata.png ×2",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a dark chalkboard with two coins of exactly the same size touching edge to edge in the center, a blank cardboard label strip above them.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a dark chalkboard with two coins of exactly the same size touching edge to edge in the center, a blank cardboard label strip above them.",
      "silencio": false
     },
     {
@@ -2468,7 +2510,9 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide night shot of the harbor, a line of small silver bars being lifted onto a warship in the right third under lantern light, a blank typed card and a blank cardboard label strip in the lower left.",
+     "boceto": null,
+     "boceto_de": "6.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide night shot of the harbor, a line of small silver bars being lifted onto a warship in the right third under lantern light, a blank typed card and a blank cardboard label strip in the lower left.",
      "silencio": false
     },
     {
@@ -2497,7 +2541,9 @@
       "obj-29-barra-plata.png",
       "obj-59-farol.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide night shot of the same harbor, most silver bars still lit near the ship, a few bars at the left edge sinking into shadow as one lantern goes dark.",
+     "boceto": null,
+     "boceto_de": "6.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide night shot of the same harbor, most silver bars still lit near the ship, a few bars at the left edge sinking into shadow as one lantern goes dark.",
      "silencio": false
     },
     {
@@ -2532,7 +2578,7 @@
       "obj-25-cuaderno-manuscrito-abierto.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of an open handwritten diary centered on a table, a silhouette medallion with a blank face in the upper left third, illegible scribble lines on the pages.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of an open handwritten diary centered on a table, a silhouette medallion with a blank face in the upper left third, illegible scribble lines on the pages.",
      "silencio": false
     },
     {
@@ -2577,7 +2623,9 @@
       "Tarjeta",
       "Marcador"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the open diary in the center, a blank typed card entering from the right edge with a soft ochre tint, a blank cardboard label strip below the diary.",
+     "boceto": null,
+     "boceto_de": "6.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the open diary in the center, a blank typed card entering from the right edge with a soft ochre tint, a blank cardboard label strip below the diary.",
      "silencio": false
     },
     {
@@ -2612,7 +2660,7 @@
       "Mapa (mapa chico del sur)",
       "obj-30-plata-pina.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: a blank typed card entering from the left edge next to a lump of raw silver, and in the lower right corner a small inset map with a dotted line running along a coast.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: a blank typed card entering from the left edge next to a lump of raw silver, and in the lower right corner a small inset map with a dotted line running along a coast.",
      "silencio": false
     },
     {
@@ -2648,7 +2696,9 @@
       "obj-52-fragata-guerra.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide night shot of dark water, a small rowboat with a covered load crossing from the left third toward a warship in the right third, no lights on the boat, a blank cardboard label strip at the top.",
+     "boceto": null,
+     "boceto_de": "6.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide night shot of dark water, a small rowboat with a covered load crossing from the left third toward a warship in the right third, no lights on the boat, a blank cardboard label strip at the top.",
      "silencio": false
     },
     {
@@ -2677,7 +2727,7 @@
       "fondo-callao-noche.png",
       "Mapa"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Vertical transition shot: dark sea at the bottom of the frame giving way to an old paper map of the southern coast at the top, a large upward arrow showing the camera tilting up.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Vertical transition shot: dark sea at the bottom of the frame giving way to an old paper map of the southern coast at the top, a large upward arrow showing the camera tilting up.",
      "silencio": false
     },
     {
@@ -2722,7 +2772,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of an old map of the southern coast, an oval portrait medallion with a blank face and a blank typed card in the left third, a long blank cardboard label strip below center.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of an old map of the southern coast, an oval portrait medallion with a blank face and a blank typed card in the left third, a long blank cardboard label strip below center.",
      "silencio": false
     },
     {
@@ -2754,7 +2804,9 @@
      "piezas": [
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: two blank cardboard label strips side by side in the center, equally lit, a medallion card on the left.",
+     "boceto": null,
+     "boceto_de": "6.10",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: two blank cardboard label strips side by side in the center, equally lit, a medallion card on the left.",
      "silencio": false
     },
     {
@@ -2790,7 +2842,7 @@
       "TrazoRojo",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a printed law sheet centered, one line underlined with a quick pen stroke, the sheet sliding down into an open desk drawer at the bottom, a blank cardboard label strip in the upper right, one small red mark.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a printed law sheet centered, one line underlined with a quick pen stroke, the sheet sliding down into an open desk drawer at the bottom, a blank cardboard label strip in the upper right, one small red mark.",
      "silencio": false
     },
     {
@@ -2819,7 +2871,7 @@
       "Mapa",
       "Ficha ×3"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide composite shot: a night harbor in the lower half, an old paper map in the upper half, three blank typed cards spread across left, center and right thirds.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide composite shot: a night harbor in the lower half, an old paper map in the upper half, three blank typed cards spread across left, center and right thirds.",
      "silencio": false
     }
    ]
@@ -2875,7 +2927,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of rocky guano islands in engraving style in the center, sea birds circling, open sea in front, a blank typed card in the upper left and a blank cardboard label strip on a small old sheet in the lower right, an arrow showing the camera moving slowly toward the island.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot of rocky guano islands in engraving style in the center, sea birds circling, open sea in front, a blank typed card in the upper left and a blank cardboard label strip on a small old sheet in the lower right, an arrow showing the camera moving slowly toward the island.",
      "silencio": false
     },
     {
@@ -2916,7 +2968,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a glass laboratory flask in the center with two small blank cards beside it, and to the right, smaller and paler, a bone and a little heap of dried powder.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a glass laboratory flask in the center with two small blank cards beside it, and to the right, smaller and paler, a bone and a little heap of dried powder.",
      "silencio": false
     },
     {
@@ -2957,7 +3009,7 @@
       "medallon-castilla.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a contract centered on a wooden table, an oval portrait medallion with a blank face on its left side and another on its right side, small blank typed cards under each.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a contract centered on a wooden table, an oval portrait medallion with a blank face on its left side and another on its right side, small blank typed cards under each.",
      "silencio": false
     },
     {
@@ -2991,7 +3043,7 @@
       "medallon-castilla.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Close medium shot of one oval portrait medallion with a blank face in the right third, a typed card beneath it receiving a new blank line, the rest dimmed.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close medium shot of one oval portrait medallion with a blank face in the right third, a typed card beneath it receiving a new blank line, the rest dimmed.",
      "silencio": false
     },
     {
@@ -3041,7 +3093,7 @@
       "Ficha ×5",
       "obj01-06-islas.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: four small blank typed cards in a row in the lower third sliding together into one card in the center, faded island engraving behind.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: four small blank typed cards in a row in the lower third sliding together into one card in the center, faded island engraving behind.",
      "silencio": false
     },
     {
@@ -3081,7 +3133,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of an old map with London in the upper left and a coastline with small islands in the lower right, a typed card traveling along a long curved arc across the ocean, two blank cardboard label strips glowing at both ends of the arc.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot of an old map with London in the upper left and a coastline with small islands in the lower right, a typed card traveling along a long curved arc across the ocean, two blank cardboard label strips glowing at both ends of the arc.",
      "silencio": false
     },
     {
@@ -3124,7 +3176,9 @@
       "obj01-06-mar.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of the whole guano island filling the frame, a very small blank cardboard label strip at its foot in the center, a second strip near the top.",
+     "boceto": null,
+     "boceto_de": "7.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of the whole guano island filling the frame, a very small blank cardboard label strip at its foot in the center, a second strip near the top.",
      "silencio": false
     },
     {
@@ -3160,7 +3214,9 @@
       "TrazoRojo",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the contract centered, a single bold diagonal pen strike across it, a blank cardboard label strip below, one small red mark.",
+     "boceto": null,
+     "boceto_de": "7.3",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the contract centered, a single bold diagonal pen strike across it, a blank cardboard label strip below, one small red mark.",
      "silencio": false
     },
     {
@@ -3199,7 +3255,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: a silhouette medallion with a blank face in the left third with a blank typed card, a blank cardboard label strip in the center.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: a silhouette medallion with a blank face in the left third with a blank typed card, a blank cardboard label strip in the center.",
      "silencio": false
     },
     {
@@ -3232,7 +3288,9 @@
       "obj-09-folio-sencillo.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a single loose sheet of paper centered with a long blank cardboard label strip, a struck-through contract faded behind it.",
+     "boceto": null,
+     "boceto_de": "7.3",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a single loose sheet of paper centered with a long blank cardboard label strip, a struck-through contract faded behind it.",
      "silencio": false
     },
     {
@@ -3265,7 +3323,9 @@
      "piezas": [
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a blank typed card in the left third on a dark table, empty space in the center.",
+     "boceto": null,
+     "boceto_de": "7.9",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a blank typed card in the left third on a dark table, empty space in the center.",
      "silencio": false
     },
     {
@@ -3294,7 +3354,9 @@
      "piezas": [
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot identical to the previous one, a typed card on the left and a large empty space in the center of a dark table, completely still.",
+     "boceto": null,
+     "boceto_de": "7.9",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot identical to the previous one, a typed card on the left and a large empty space in the center of a dark table, completely still.",
      "silencio": false
     },
     {
@@ -3325,7 +3387,7 @@
       "medallon-silueta-civil-1830-chistera.png",
       "obj-22-contrato-emprestito.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot split by value: on the left a dark map of London with a top-hatted silhouette medallion, on the right bright guano islands with a contract, small outward arrows showing the camera pulling back.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot split by value: on the left a dark map of London with a top-hatted silhouette medallion, on the right bright guano islands with a contract, small outward arrows showing the camera pulling back.",
      "silencio": false
     }
    ]
@@ -3376,7 +3438,7 @@
       "Tiza",
       "CapasTiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a dark chalkboard, a chalk box on the left with a blank cardboard label strip, an arrow to a second chalk box in the center with its own blank strip.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a dark chalkboard, a chalk box on the left with a blank cardboard label strip, an arrow to a second chalk box in the center with its own blank strip.",
      "silencio": false
     },
     {
@@ -3413,7 +3475,9 @@
       "Pizarra",
       "Tiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the chalkboard now with three chalk boxes in a row left to right connected by arrows, each with a blank cardboard label strip.",
+     "boceto": null,
+     "boceto_de": "8.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the chalkboard now with three chalk boxes in a row left to right connected by arrows, each with a blank cardboard label strip.",
      "silencio": false
     },
     {
@@ -3446,7 +3510,9 @@
       "Pizarra",
       "Tiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the chalkboard with the three boxes and a returning arrow curving underneath from the middle box back to the left box, a blank cardboard label strip under the returning arrow.",
+     "boceto": null,
+     "boceto_de": "8.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the chalkboard with the three boxes and a returning arrow curving underneath from the middle box back to the left box, a blank cardboard label strip under the returning arrow.",
      "silencio": false
     },
     {
@@ -3479,7 +3545,9 @@
       "Pizarra",
       "Tiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the chalkboard scheme, a short blank cardboard label strip glowing softly on top of the returning arrow at the bottom.",
+     "boceto": null,
+     "boceto_de": "8.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the chalkboard scheme, a short blank cardboard label strip glowing softly on top of the returning arrow at the bottom.",
      "silencio": false
     },
     {
@@ -3514,7 +3582,9 @@
       "TrazoRojo",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the chalkboard scheme, a small quick pen arrow from the middle box to a small blank card in the upper right, one small red mark.",
+     "boceto": null,
+     "boceto_de": "8.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the chalkboard scheme, a small quick pen arrow from the middle box to a small blank card in the upper right, one small red mark.",
      "silencio": false
     },
     {
@@ -3561,7 +3631,9 @@
       "obj-25-cuaderno-manuscrito-abierto.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the chalkboard scheme, a typed card with an ochre tint sliding into the middle box, a small open diary beside it, two blank cardboard label strips at the bottom.",
+     "boceto": null,
+     "boceto_de": "8.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the chalkboard scheme, a typed card with an ochre tint sliding into the middle box, a small open diary beside it, two blank cardboard label strips at the bottom.",
      "silencio": false
     },
     {
@@ -3588,7 +3660,9 @@
      "piezas": [
       "Pizarra"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the full chalkboard scheme, only the middle box and the returning arrow brighter, the rest dim, completely still.",
+     "boceto": null,
+     "boceto_de": "8.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the full chalkboard scheme, only the middle box and the returning arrow brighter, the rest dim, completely still.",
      "silencio": false
     },
     {
@@ -3630,7 +3704,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: a silhouette medallion with a blank face and a blank typed card in the left third; a long horizontal bar across the center-right with its last quarter filled with small old papers, a blank cardboard label strip above.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Medium shot: a silhouette medallion with a blank face and a blank typed card in the left third; a long horizontal bar across the center-right with its last quarter filled with small old papers, a blank cardboard label strip above.",
      "silencio": false
     },
     {
@@ -3664,7 +3738,7 @@
       "obj-09-folio-sencillo.png",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of several small old papers in a row, each with a thin vertical bar beside it that has dropped to one fifth of its height, a blank cardboard label strip above.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Medium shot of several small old papers in a row, each with a thin vertical bar beside it that has dropped to one fifth of its height, a blank cardboard label strip above.",
      "silencio": false
     },
     {
@@ -3713,7 +3787,9 @@
       "Tarjeta",
       "Marcador"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: a blank typed card in the left third, a long blank cardboard label strip in the center and a shorter one below it, the chalkboard scheme faded behind.",
+     "boceto": null,
+     "boceto_de": "8.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: a blank typed card in the left third, a long blank cardboard label strip in the center and a shorter one below it, the chalkboard scheme faded behind.",
      "silencio": false
     },
     {
@@ -3740,7 +3816,9 @@
      "piezas": [
       "Pizarra"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium-wide shot of the complete chalkboard scheme of boxes and arrows, the returning arrow underneath highlighted, perfectly still.",
+     "boceto": null,
+     "boceto_de": "8.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium-wide shot of the complete chalkboard scheme of boxes and arrows, the returning arrow underneath highlighted, perfectly still.",
      "silencio": false
     }
    ]
@@ -3793,7 +3871,7 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium-wide shot of an old map route between two cities with a visible break in the middle, a printed decree sheet in the left third struck through with one diagonal pen line, a blank cardboard label strip below it, one small red mark.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium-wide shot of an old map route between two cities with a visible break in the middle, a printed decree sheet in the left third struck through with one diagonal pen line, a blank cardboard label strip below it, one small red mark.",
      "silencio": false
     },
     {
@@ -3832,7 +3910,9 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of one oval portrait medallion with a blank face centered with a blank typed card, a long blank cardboard label strip beneath, a faded map route behind.",
+     "boceto": null,
+     "boceto_de": "9.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of one oval portrait medallion with a blank face centered with a blank typed card, a long blank cardboard label strip beneath, a faded map route behind.",
      "silencio": false
     },
     {
@@ -3866,7 +3946,9 @@
       "Mapa",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the map route with its break being stitched closed by a line of short cross stitches, a blank typed card near the upper right city, one small red mark under the stitches.",
+     "boceto": null,
+     "boceto_de": "9.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the map route with its break being stitched closed by a line of short cross stitches, a blank typed card near the upper right city, one small red mark under the stitches.",
      "silencio": false
     },
     {
@@ -3901,7 +3983,7 @@
       "Mapa",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium-wide shot: small engraved islands in the lower left, an arrow rising from them that splits into two equal branches, one branch reaching a blank typed card in the upper right.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium-wide shot: small engraved islands in the lower left, an arrow rising from them that splits into two equal branches, one branch reaching a blank typed card in the upper right.",
      "silencio": false
     },
     {
@@ -3953,7 +4035,7 @@
       "Tarjeta",
       "Marcador"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium top-down shot of the right pile on the table growing in two stacked layers of bond certificates, an outlined empty shape of half that height beside it, three blank cardboard label strips stacked to the left.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Medium top-down shot of the right pile on the table growing in two stacked layers of bond certificates, an outlined empty shape of half that height beside it, three blank cardboard label strips stacked to the left.",
      "silencio": false
     },
     {
@@ -3992,7 +4074,7 @@
       "obj-22-contrato-emprestito.png",
       "Ficha"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: a contract with a blank typed card in the right third, another blank typed card in the left third, a dark table between them.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: a contract with a blank typed card in the right third, another blank typed card in the left third, a dark table between them.",
      "silencio": false
     },
     {
@@ -4025,7 +4107,9 @@
       "obj-22-contrato-emprestito.png",
       "Tarjeta (tipografía del Ep. 1)"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a contract centered on the table with a single blank cardboard label strip laid across it, one small red mark on the strip.",
+     "boceto": null,
+     "boceto_de": "9.6",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a contract centered on the table with a single blank cardboard label strip laid across it, one small red mark on the strip.",
      "silencio": false
     },
     {
@@ -4064,7 +4148,9 @@
       "Ficha",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a small stack of bond certificates doubling in height beside a contract, a blank cardboard label strip in the lower third and a small blank typed card next to it.",
+     "boceto": null,
+     "boceto_de": "9.6",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a small stack of bond certificates doubling in height beside a contract, a blank cardboard label strip in the lower third and a small blank typed card next to it.",
      "silencio": false
     },
     {
@@ -4108,7 +4194,7 @@
       "LibroContable",
       "Tiza"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of a chalkboard ruled as a two-column ledger, two blank cardboard label strips as column headers, two rows filled on the left side and the right column mostly empty.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a chalkboard ruled as a two-column ledger, two blank cardboard label strips as column headers, two rows filled on the left side and the right column mostly empty.",
      "silencio": false
     },
     {
@@ -4143,7 +4229,9 @@
       "LibroContable",
       "medallon-la-fuente.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the ledger chalkboard, a third row being written with a small arrow in its middle, a tiny oval portrait medallion with a blank face at the left margin of the row.",
+     "boceto": null,
+     "boceto_de": "9.9",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the ledger chalkboard, a third row being written with a small arrow in its middle, a tiny oval portrait medallion with a blank face at the left margin of the row.",
      "silencio": false
     },
     {
@@ -4180,7 +4268,9 @@
       "Pizarra",
       "LibroContable"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the ledger chalkboard with five rows filled on the left and the right column almost empty, a last row being written.",
+     "boceto": null,
+     "boceto_de": "9.9",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the ledger chalkboard with five rows filled on the left and the right column almost empty, a last row being written.",
      "silencio": false
     },
     {
@@ -4215,7 +4305,9 @@
       "LibroContable",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the ledger chalkboard, a horizontal line drawn below the rows and one separate row beneath it with a soft ochre glow.",
+     "boceto": null,
+     "boceto_de": "9.9",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the ledger chalkboard, a horizontal line drawn below the rows and one separate row beneath it with a soft ochre glow.",
      "silencio": false
     },
     {
@@ -4249,7 +4341,9 @@
       "LibroContable",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium-wide shot of the complete ledger chalkboard, still, the single ochre row at the bottom with a blank cardboard label strip.",
+     "boceto": null,
+     "boceto_de": "9.9",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium-wide shot of the complete ledger chalkboard, still, the single ochre row at the bottom with a blank cardboard label strip.",
      "silencio": false
     },
     {
@@ -4290,7 +4384,7 @@
       "barras de los cuadros A.3 y A.7 (pieza nueva de catálogo)",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot: the ledger board sliding off to the left, two vertical bar outlines on a common baseline on the right with a horizontal reference line, the first bar filled to less than half, an arrow showing the camera panning right.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: the ledger board sliding off to the left, two vertical bar outlines on a common baseline on the right with a horizontal reference line, the first bar filled to less than half, an arrow showing the camera panning right.",
      "silencio": false
     },
     {
@@ -4323,7 +4417,9 @@
       "Barra",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of two vertical bars on a common baseline, the second bar rising above the horizontal reference line, a blank cardboard label strip above it.",
+     "boceto": null,
+     "boceto_de": "9.14",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of two vertical bars on a common baseline, the second bar rising above the horizontal reference line, a blank cardboard label strip above it.",
      "silencio": false
     },
     {
@@ -4362,7 +4458,9 @@
       "Barra",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the two bars, a blank cardboard label strip along the tall second bar, and below, a separate small box with a different tone holding a long blank strip.",
+     "boceto": null,
+     "boceto_de": "9.14",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the two bars, a blank cardboard label strip along the tall second bar, and below, a separate small box with a different tone holding a long blank strip.",
      "silencio": false
     },
     {
@@ -4399,7 +4497,7 @@
       "obj-26-legajo-atado.png",
       "obj-22-contrato-emprestito.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide top-down shot of the table with two piles, the right one stamped, the left one taller and unstamped with loose papers visible, an arrow showing the camera returning to the table.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Wide top-down shot of the table with two piles, the right one stamped, the left one taller and unstamped with loose papers visible, an arrow showing the camera returning to the table.",
      "silencio": false
     },
     {
@@ -4427,7 +4525,7 @@
       "fondo-mesa-expediente.png (mesa de las dos deudas, pieza nueva de catálogo)",
       "obj-51-fajo-billetes.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium top-down shot of the tall left pile, a pale bundle of banknotes on top lifting slightly, the right pile out of focus.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Medium top-down shot of the tall left pile, a pale bundle of banknotes on top lifting slightly, the right pile out of focus.",
      "silencio": false
     },
     {
@@ -4455,7 +4553,7 @@
       "fondo-mesa-expediente.png (mesa de las dos deudas, pieza nueva de catálogo)",
       "obj01-06-islas.png"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot: small engraved islands in the upper right, a dotted arrow reaching across the frame toward the tall left pile of papers and stopping just short of it, everything still.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Wide shot: small engraved islands in the upper right, a dotted arrow reaching across the frame toward the tall left pile of papers and stopping just short of it, everything still.",
      "silencio": false
     },
     {
@@ -4491,7 +4589,7 @@
       "IndiceSerie",
       "Tarjeta"
      ],
-     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Medium shot of the printer's proofs closing in the center, a series index strip with one segment highlighted below, a blank cardboard label strip at the bottom.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of the printer's proofs closing in the center, a series index strip with one segment highlighted below, a blank cardboard label strip at the bottom.",
      "silencio": false
     }
    ]
