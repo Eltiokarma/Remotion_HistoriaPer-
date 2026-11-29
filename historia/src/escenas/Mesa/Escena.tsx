@@ -7,6 +7,7 @@ import { Engranaje } from '../../components/graficos/Engranaje';
 import { TextoTiza, TIZA } from '../../components/texto/Tiza';
 import { TrazoRojo } from '../../components/texto/TrazoRojo';
 import { asienta, clamp, mix, tramo } from '../../direction/anim';
+import { azar } from '../../direction/azar';
 import type { EscenaProps, Paleta } from '../../esquema';
 import { compartido, delVideo } from '../../estilo/recursos';
 import { fuente } from '../../estilo/fuentes';
@@ -77,6 +78,46 @@ const Etiqueta: React.FC<{ e: C; t: number; pal: Paleta }> = ({ e, t, pal }) => 
   );
 };
 
+/** Máscara de borde suave en % de la caja (CSS mask, dos degradados que se intersecan). */
+const mascaraCss = (m: C): CSSProperties => {
+  const v = `linear-gradient(to bottom, transparent ${m.y0 - m.suave}%, #000 ${m.y0}%, #000 ${m.y1}%, transparent ${m.y1 + m.suave}%)`;
+  const h = `linear-gradient(to right, transparent ${m.x0 - m.suave}%, #000 ${m.x0}%, #000 ${m.x1}%, transparent ${m.x1 + m.suave}%)`;
+  return { maskImage: `${v}, ${h}`, WebkitMaskImage: `${v}, ${h}`, maskComposite: 'intersect', WebkitMaskComposite: 'source-in' } as CSSProperties;
+};
+
+/** La imagen, quieta o derivando: en deriva se repite en espejo (tile j, espejado si j es impar), sin costura. */
+const Teselas: React.FC<{ src: string; w: number; h?: number; encuadre: string; corrido: number }> = ({ src, w, h, encuadre, corrido }) => {
+  const est = (extra: CSSProperties): CSSProperties => ({ width: w, display: 'block', ...(h ? { height: h, objectFit: 'cover', objectPosition: encuadre } : {}), ...extra });
+  if (!corrido) return <Img src={src} style={est({})} />;
+  const j0 = Math.floor(-corrido / w);
+  return (
+    <div style={{ position: 'relative', overflow: 'hidden' }}>
+      <Img src={src} style={est({ visibility: 'hidden' })} />
+      {[j0 - 1, j0, j0 + 1].map((j) => (
+        <Img key={j} src={src} style={est({ position: 'absolute', top: 0, left: j * w + corrido, transform: ((j % 2) + 2) % 2 ? 'scaleX(-1)' : undefined })} />
+      ))}
+    </div>
+  );
+};
+
+/** Bandada: cada ave cruza el área a su velocidad y aletea; todo sale de la semilla (el mismo vuelo en cada render). */
+const Aves: React.FC<{ c: C; t: number; color: string }> = ({ c, t, color }) => {
+  const r = azar(c.semilla);
+  const W = c.w, H = c.h ?? 300;
+  const aves = Array.from({ length: c.n }, () => ({ x: r.n() * (W + 200), y: r.rango(0.1, 0.9) * H, v: c.vel * r.rango(0.75, 1.25), f: r.rango(2.2, 3.6), s: c.size * r.rango(0.7, 1.2), fase: r.n() * 6.28 }));
+  return (
+    <svg width={W} height={H} style={{ overflow: 'visible', display: 'block' }}>
+      {aves.map((a, i) => {
+        const x = ((((a.x + a.v * t) % (W + 200)) + (W + 200)) % (W + 200)) - 100;
+        const y = a.y + 8 * Math.sin(t * 0.6 + a.fase);
+        const ala = a.s * (0.15 + 0.55 * (0.5 + 0.5 * Math.sin(t * a.f * 6.28 + a.fase)));
+        const d = `M${-a.s} ${-ala} Q${-a.s / 2} ${-ala * 0.2} 0 0 Q${a.s / 2} ${-ala * 0.2} ${a.s} ${-ala}`;
+        return <path key={i} d={d} transform={`translate(${x} ${y})`} fill="none" stroke={color} strokeWidth={Math.max(1.5, a.s / 7)} strokeLinecap="round" strokeLinejoin="round" />;
+      })}
+    </svg>
+  );
+};
+
 /** Una capa con su movimiento; los hijos van dentro y la siguen. */
 const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: number; ruta: string }> = ({ c, t, pal, videoId, fps, ruta }) => {
   const { k, s, visible } = presencia(t, c);
@@ -104,7 +145,7 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   if (nivel < 1) filtros.push(`grayscale(${(1 - nivel) * 0.8}) brightness(${mix(0.45, 1, nivel)})`);
   const base: CSSProperties = {
     position: 'absolute', left: x + dx, top: y + dy, width: c.w, height: c.h,
-    transform: `translate(-50%, -50%) rotate(${rot}deg) scale(${esc * kEsc})`, opacity: opac,
+    transform: `translate(-50%, -50%)${c.plano ? ` perspective(${c.plano.persp}px) rotateX(${c.plano.rx}deg) rotateY(${c.plano.ry}deg)` : ''} rotate(${rot}deg) scale(${esc * kEsc})`, opacity: opac,
     filter: filtros.length ? filtros.join(' ') : undefined,
   };
   const hijos = (c.hijos ?? []).map((h: C, i: number) => <Capa key={h.id ?? i} c={h} t={t} pal={pal} videoId={videoId} fps={fps} ruta={`${ruta}-${i}`} />);
@@ -121,7 +162,21 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   if (c.tipo === 'imagen') {
     return (
       <div style={base}>
-        <Img src={src(c.src)} style={{ width: c.w, display: 'block', ...(c.h ? { height: c.h, objectFit: 'cover', objectPosition: c.encuadre } : {}) }} />
+        {(() => {
+          const corrido = c.deriva ? t * c.deriva.vx : 0;
+          const tes = <Teselas src={src(c.src)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} />;
+          const cuerpo = c.ondula ? (
+            <div style={{ position: 'relative' }}>
+              <div style={{ visibility: 'hidden' }}>{tes}</div>
+              {Array.from({ length: c.ondula.bandas }, (_, i) => {
+                const a0 = (i / c.ondula.bandas) * 100, a1 = ((i + 1) / c.ondula.bandas) * 100;
+                const dx = c.ondula.amp * Math.sin(2 * Math.PI * c.ondula.vel * t + i * c.ondula.fase);
+                return <div key={i} style={{ position: 'absolute', inset: 0, clipPath: `inset(${a0}% 0 ${100 - a1 - 0.4}% 0)`, transform: `translateX(${dx}px)` }}>{tes}</div>;
+              })}
+            </div>
+          ) : tes;
+          return c.mascara ? <div style={mascaraCss(c.mascara)}>{cuerpo}</div> : cuerpo;
+        })()}
         {hijos}
         {etiqueta}
       </div>
@@ -229,6 +284,16 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
         <Engranaje paleta={pal} id={ruta} x={c.radio * 1.3} y={c.radio * 1.3} radio={c.radio} dientes={c.dientes} angulo={ang} />
       </svg>
     );
+  }
+  if (c.tipo === 'aves') {
+    return <div style={{ ...base, width: c.w, height: c.h ?? 300, filter: undefined }}><Aves c={c} t={t} color={colorDe(c.color === 'tinta' ? '#3a3026' : c.color, pal)} /></div>;
+  }
+  if (c.tipo === 'luz') {
+    // una luz que respira: suma de senos lentos, sin azar por cuadro
+    const resp = 0.82 + 0.1 * Math.sin(t * 1.7 + c.x * 0.013) + 0.08 * Math.sin(t * 4.3 + c.y * 0.021);
+    const col = colorDe(c.color === 'tinta' ? '#ffd98a' : c.color, pal);
+    return <div style={{ ...base, width: c.w, height: c.h ?? c.w, borderRadius: '50%', opacity: opac * resp, filter: undefined,
+      background: `radial-gradient(circle, ${col} 0%, ${col}66 30%, transparent 70%)`, mixBlendMode: 'screen' }} />;
   }
   if (c.tipo === 'siluetas') {
     const n = c.n as number;

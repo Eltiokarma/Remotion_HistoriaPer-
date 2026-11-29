@@ -99,3 +99,29 @@ def rot(en, forma, texto, x, y, hasta=None, **kw):
     if hasta is not None:
         r["hasta"] = round(hasta, 2)
     return r
+
+
+def vivo(src, cielo=None, mar=None, aves=None, luces=(), nivel=0.78, en=0, **kw):
+    """Un fondo vivo (collage animado): la ilustración quieta y, encima, copias recortadas con máscara que se mueven.
+
+    cielo = (y0, y1, vx): franja del cielo, en % del alto, que deriva a vx px/s (las nubes).
+    mar = (y0, y1, amp): franja del agua que ondula con esa amplitud en px.
+    aves = (n, y, alto, vel, size): una bandada que cruza en esa franja (px del cuadro).
+    luces = [(x, y, diámetro, color)]: luces que respiran (ventanas, lámparas).
+    Todo va con id «fondo» (debajo de lo que se nombra) y con el mismo apagado que la base.
+    """
+    base = fondo(src, en=en, nivel=nivel, **kw)
+    out = [base]
+    ap = base["apaga"]
+    if cielo:
+        y0, y1, vx = cielo
+        out.append(dict(base, mascara={"y0": y0, "y1": y1, "suave": 8}, deriva={"vx": vx}, apaga=ap))
+    if mar:
+        y0, y1, amp = mar
+        out.append(dict(base, mascara={"y0": y0, "y1": y1, "suave": 4}, ondula={"amp": amp, "bandas": 14, "vel": 0.22, "fase": 0.8}, apaga=ap))
+    if aves:
+        n, y, alto, vel, size = aves
+        out.append({"tipo": "aves", "id": "fondo", "x": 960, "y": y, "w": 1920, "h": alto, "n": n, "vel": vel, "size": size, "en": en, "entra": "corte", "semilla": int(y + n)})
+    for (x, y, d, color) in luces:
+        out.append({"tipo": "luz", "id": "fondo", "x": x, "y": y, "w": d, "color": color, "en": en, "entra": "corte", "opacidad": 0.55})
+    return out

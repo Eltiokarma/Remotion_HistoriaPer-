@@ -26,14 +26,14 @@ const mueve = z.object({
 
 type CapaIn = {
   id?: string;
-  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja';
+  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz';
   [k: string]: unknown;
 };
 
 export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
   z.object({
     id: z.string().optional(),
-    tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja']),
+    tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja', 'aves', 'luz']),
     /** Imagen: ruta en public/videos/<video>/ (o `compartido/...`). */
     src: z.string().optional(),
     x: z.number().default(960),
@@ -108,6 +108,21 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
       /** Corrimiento extra desde el borde del objeto (px). */
       margen: z.number().default(14),
     }).optional(),
+    /**
+     * El mundo vivo (Gerson, 29 de noviembre de 2026: «collage animado, que el mundo esté vivo»). Una ilustración se
+     * recorta con una máscara de borde suave (en % de la imagen) y lo de adentro se mueve: el cielo que deriva, el mar
+     * que ondula. Se usan juntas sobre copias de la misma imagen: la base quieta y encima la parte que vive.
+     */
+    mascara: z.object({ x0: z.number().default(0), x1: z.number().default(100), y0: z.number().default(0), y1: z.number().default(100), suave: z.number().default(6) }).optional(),
+    /** Deriva continua dentro de la máscara (px/s): nubes, corriente. Se repite en espejo, sin costura. */
+    deriva: z.object({ vx: z.number().default(8) }).optional(),
+    /** Oleaje: franjas horizontales que se mecen desfasadas (amplitud en px, cuántas franjas, ciclos por segundo). */
+    ondula: z.object({ amp: z.number().default(4), bandas: z.number().int().default(12), vel: z.number().default(0.25), fase: z.number().default(0.9) }).optional(),
+    /** Plano en 3D, como en Photoshop: la capa se inclina en perspectiva (grados). */
+    plano: z.object({ rx: z.number().default(0), ry: z.number().default(0), persp: z.number().default(1400) }).optional(),
+    /** Aves: velocidad media (px/s, negativa vuela a la izquierda), tamaño y semilla; el área es x, y, w, h. */
+    vel: z.number().default(40),
+    semilla: z.number().default(7),
     hijos: z.array(esquemaCapa).optional(),
   }),
 );

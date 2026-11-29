@@ -654,11 +654,60 @@
       "entra": "corte",
       "apaga": [
        {
+        "en": 0,
+        "nivel": 0.85,
+        "dura": 0.01
+       },
+       {
         "en": 9.5,
         "nivel": 0.55,
         "dura": 4.0
        }
       ]
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1135,
+      "y": 300,
+      "w": 260,
+      "color": "#ffe3a0",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.55
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1450,
+      "y": 250,
+      "w": 90,
+      "color": "#ffd27a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.55
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1600,
+      "y": 330,
+      "w": 70,
+      "color": "#ffd27a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.55
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1530,
+      "y": 420,
+      "w": 80,
+      "color": "#ffd27a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.55
      },
      {
       "tipo": "imagen",
@@ -922,6 +971,47 @@
      },
      {
       "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-lima-1950.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "aparece",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "dura": 0.8,
+      "mascara": {
+       "y0": 0,
+       "y1": 34,
+       "suave": 8
+      },
+      "deriva": {
+       "vx": 7
+      }
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 960,
+      "y": 150,
+      "w": 1920,
+      "h": 160,
+      "n": 5,
+      "vel": 22,
+      "size": 12,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 155
+     },
+     {
+      "tipo": "imagen",
       "src": "imagenes/higgsfield/medallon-silueta-historiador.png",
       "x": 960,
       "y": 470,
@@ -968,6 +1058,75 @@
         "dura": 0.01
        }
       ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-piscina-lima.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "mascara": {
+       "y0": 0,
+       "y1": 30,
+       "suave": 8
+      },
+      "deriva": {
+       "vx": 6
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-piscina-lima.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "mascara": {
+       "y0": 52,
+       "y1": 100,
+       "suave": 4
+      },
+      "ondula": {
+       "amp": 2.5,
+       "bandas": 14,
+       "vel": 0.22,
+       "fase": 0.8
+      }
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 2960,
+      "y": 120,
+      "w": 1920,
+      "h": 120,
+      "n": 3,
+      "vel": 30,
+      "size": 11,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 123
      },
      {
       "tipo": "texto",
@@ -1177,6 +1336,46 @@
         "dura": 0.01
        }
       ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-patio-1974.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "mascara": {
+       "y0": 0,
+       "y1": 18,
+       "suave": 8
+      },
+      "deriva": {
+       "vx": 5
+      }
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 960,
+      "y": 90,
+      "w": 1920,
+      "h": 120,
+      "n": 4,
+      "vel": 26,
+      "size": 10,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 94
      },
      {
       "tipo": "caja",
@@ -1494,7 +1693,16 @@
        "margen": -1680
       },
       "h": 300,
-      "encuadre": "50% 85%"
+      "encuadre": "50% 85%",
+      "ondula": {
+       "amp": 6,
+       "bandas": 10,
+       "vel": 0.45,
+       "fase": 0.9
+      },
+      "deriva": {
+       "vx": 30
+      }
      },
      {
       "tipo": "caja",
@@ -1546,7 +1754,10 @@
        "margen": -1680
       },
       "h": 300,
-      "encuadre": "50% 55%"
+      "encuadre": "50% 55%",
+      "deriva": {
+       "vx": 6
+      }
      },
      {
       "tipo": "caja",
@@ -1603,7 +1814,10 @@
        "margen": -1680
       },
       "h": 300,
-      "encuadre": "50% 55%"
+      "encuadre": "50% 55%",
+      "deriva": {
+       "vx": 1.2
+      }
      },
      {
       "tipo": "texto",
@@ -1876,6 +2090,54 @@
      },
      {
       "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-biblioteca-lima.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "mascara": {
+       "y0": 8,
+       "y1": 60,
+       "suave": 8
+      },
+      "deriva": {
+       "vx": 0
+      }
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1520,
+      "y": 470,
+      "w": 300,
+      "color": "#ffe8b0",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.55
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 930,
+      "y": 420,
+      "w": 220,
+      "color": "#ffd98a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.55
+     },
+     {
+      "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png",
       "x": 1450,
       "y": 430,
@@ -1927,6 +2189,75 @@
      },
      {
       "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-mar.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "mascara": {
+       "y0": 0,
+       "y1": 52,
+       "suave": 8
+      },
+      "deriva": {
+       "vx": 9
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-mar.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "mascara": {
+       "y0": 54,
+       "y1": 100,
+       "suave": 4
+      },
+      "ondula": {
+       "amp": 4,
+       "bandas": 14,
+       "vel": 0.22,
+       "fase": 0.8
+      }
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 2960,
+      "y": 230,
+      "w": 1920,
+      "h": 260,
+      "n": 7,
+      "vel": -34,
+      "size": 13,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 237
+     },
+     {
+      "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-islas.png",
       "x": 3180,
       "y": 560,
@@ -1966,7 +2297,15 @@
        "lado": "arriba",
        "size": 24,
        "margen": 14
-      }
+      },
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 14,
+        "x": 2520,
+        "peso": "natural"
+       }
+      ]
      },
      {
       "tipo": "imagen",
@@ -2257,6 +2596,79 @@
       ]
      },
      {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-paris.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "mascara": {
+       "y0": 0,
+       "y1": 40,
+       "suave": 8
+      },
+      "deriva": {
+       "vx": 6
+      }
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 960,
+      "y": 170,
+      "w": 1920,
+      "h": 160,
+      "n": 6,
+      "vel": 20,
+      "size": 11,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 176
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 380,
+      "y": 640,
+      "w": 70,
+      "color": "#ffcf7a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.55
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 760,
+      "y": 700,
+      "w": 60,
+      "color": "#ffcf7a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.55
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1180,
+      "y": 690,
+      "w": 60,
+      "color": "#ffcf7a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.55
+     },
+     {
       "tipo": "texto",
       "texto": [
        "SUS PROFESORES",
@@ -2288,6 +2700,75 @@
         "dura": 0.01
        }
       ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-nueva-york-1980.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "mascara": {
+       "y0": 0,
+       "y1": 30,
+       "suave": 8
+      },
+      "deriva": {
+       "vx": 8
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-nueva-york-1980.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.78,
+        "dura": 0.01
+       }
+      ],
+      "mascara": {
+       "y0": 66,
+       "y1": 100,
+       "suave": 4
+      },
+      "ondula": {
+       "amp": 3.5,
+       "bandas": 14,
+       "vel": 0.22,
+       "fase": 0.8
+      }
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 2960,
+      "y": 140,
+      "w": 1920,
+      "h": 140,
+      "n": 4,
+      "vel": -28,
+      "size": 11,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 144
      },
      {
       "tipo": "imagen",
@@ -2782,6 +3263,17 @@
           "dura": 0.01
          }
         ]
+       },
+       {
+        "tipo": "luz",
+        "id": "fondo",
+        "x": 930,
+        "y": 420,
+        "w": 220,
+        "color": "#ffd98a",
+        "en": 0,
+        "entra": "corte",
+        "opacidad": 0.55
        },
        {
         "tipo": "imagen",
@@ -3762,11 +4254,61 @@
       "entra": "corte",
       "apaga": [
        {
+        "en": 0,
+        "nivel": 0.85,
+        "dura": 0.01
+       },
+       {
         "en": 18.71,
         "nivel": 0.55,
         "dura": 1.0
        }
       ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-huancavelica.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.85,
+        "dura": 0.01
+       },
+       {
+        "en": 18.71,
+        "nivel": 0.55,
+        "dura": 1.0
+       }
+      ],
+      "mascara": {
+       "y0": 0,
+       "y1": 28,
+       "suave": 8
+      },
+      "deriva": {
+       "vx": 5
+      }
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 960,
+      "y": 160,
+      "w": 1920,
+      "h": 160,
+      "n": 2,
+      "vel": 14,
+      "size": 22,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 162
      },
      {
       "tipo": "imagen",

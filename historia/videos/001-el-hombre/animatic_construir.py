@@ -19,7 +19,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent.parent / "scripts"))
-from mesa_lib import Voz, cam, celdas, eti, fondo, img, medallon, rot, tiza, txt  # noqa: E402
+from mesa_lib import Voz, cam, celdas, eti, fondo, img, medallon, rot, tiza, txt, vivo  # noqa: E402
 
 V = Voz(AQUI)
 W, FIN = V.W, V.FIN
@@ -72,7 +72,8 @@ s00 = {"capas": g0, "sfx": [{"en": W(s, 1, "diez") + 0.06 * k, "nombre": "moneda
 s = "s01"
 mur = W(s, 6, "murió")
 sal = W(s, 7, "libro")
-g1 = [fondo(H + "bg-nueva-york-estudio.png", apaga=[{"en": W(s, 3, "tiempo"), "nivel": 0.55, "dura": 4.0}]),
+g1 = [*vivo(H + "bg-nueva-york-estudio.png", apaga=[{"en": 0, "nivel": 0.85, "dura": 0.01}, {"en": W(s, 3, "tiempo"), "nivel": 0.55, "dura": 4.0}],
+           luces=[(1135, 300, 260, "#ffe3a0"), (1450, 250, 90, "#ffd27a"), (1600, 330, 70, "#ffd27a"), (1530, 420, 80, "#ffd27a")]),
       img(H + "obj-pruebas-imprenta.png", 640, 700, 620, W(s, 1, "pruebas"), entra="abajo", peso="pesado",
           etiqueta=eti(["PRUEBAS DE IMPRENTA", "LA TRADUCCIÓN AL ESPAÑOL"], W(s, 2, "traducción"), "arriba", hasta=mur - 0.4)),
       txt(["AGRADECIMIENTOS", "A SUS MÉDICOS"], 1250, 330, 460, W(s, 4, "médicos"), 30, "papel", "imprenta", sale=mur - 0.4, respaldo=True),
@@ -91,11 +92,11 @@ s01 = {"capas": g1, "camara": [{"en": W(s, 1, "pruebas") - 0.3, "dura": 6.0, "x"
 # ───────── s02 · quién era: Lima 1956, la piscina, Cueto, «inagotable» ─────────
 s = "s02"
 lima, pis, cue = W(s, 1, "lima"), W(s, 2, "nadador"), W(s, 3, "cueto")
-g2a = [fondo(H + "bg-lima-1950.png", entra="aparece", dura=0.8),
+g2a = [*vivo(H + "bg-lima-1950.png", cielo=(0, 34, 7), aves=(5, 150, 160, 22, 12), entra="aparece", dura=0.8),
        medallon(QUIROZ, 960, 470, 420, 0.2, mueve=[{"en": lima - 0.1, "dura": 0.8, "x": 1560, "y": 300, "escala": 0.5}],
                 etiqueta=eti(["ALFONSO W. QUIROZ NORRIS", "HISTORIADOR · 1956–2013"], 0.6, hasta=lima - 0.2)),
        ]
-g2b = [fondo(H + "bg-piscina-lima.png"),
+g2b = [*vivo(H + "bg-piscina-lima.png", cielo=(0, 30, 6), mar=(52, 100, 2.5), aves=(3, 120, 120, 30, 11)),
        txt(["NADADOR DE COMPETENCIA", "PERÚ · INFANTIL Y JUVENIL"], 1350, 300, 640, pis + 0.3, 30, "papel", "mono", respaldo=True),
        ]
 g2c = [fondo(G3 + "fondo-archivo.png", apaga=[{"en": 0, "nivel": 0.5, "dura": 0.01}]),
@@ -112,7 +113,7 @@ s02 = {"capas": celdas(g2a, g2b, g2c), "camara": [cam(pis - 0.4, 1, 1.2), cam(W(
 s = "s03"
 afi = W(s, 3, "régimen")
 AF = [(565, 520, "REFORMA AGRARIA", W(s, 3, "reforma")), (1010, 470, "NACIONALIZACIÓN", W(s, 3, "empresas")), (1440, 520, "UN PAÍS NUEVO", W(s, 3, "país"))]
-g3 = [fondo(H + "bg-patio-1974.png")]
+g3 = [*vivo(H + "bg-patio-1974.png", cielo=(0, 18, 5), aves=(4, 90, 120, 26, 10))]
 for x, y, t3, en in AF:
     g3.append({"tipo": "caja", "x": x, "y": y, "w": 380, "h": 120, "color": "#a3322a", "en": en, "entra": "cae", "dura": 0.35,
                "hijos": [txt(t3, 190, 60, 360, en, 34, "papel", "afiche", negrita=True)]})
@@ -147,6 +148,13 @@ for (src, y, en, nombre, der) in [(G3 + "obj01-06-mar.png", 220, c1, "LOS ACONTE
     c = banda(src, y, en, nombre, en + 0.3, der)
     c["h"] = BANDA
     c["encuadre"] = "50% 85%" if "mar" in src else "50% 55%"
+    if "mar" in src:
+        c["ondula"] = {"amp": 6, "bandas": 10, "vel": 0.45, "fase": 0.9}
+        c["deriva"] = {"vx": 30}
+    elif "lima" in src:
+        c["deriva"] = {"vx": 6}
+    else:
+        c["deriva"] = {"vx": 1.2}
     c["apaga"] = [{"en": 0, "nivel": 0.45, "dura": 0.01}, {"en": en, "nivel": 1, "dura": 0.6}, {"en": en + 4.2, "nivel": 0.6, "dura": 0.8}]
     if y == 860:
         c["apaga"].append({"en": pal - 0.2, "nivel": 1.0, "dura": 0.8})
@@ -166,13 +174,14 @@ s04 = {"capas": g4, "grado": {"contraste": 1.04, "saturacion": 0.8, "brillo": 0.
 # ───────── s05 · Denegri, el guano, los lujos que no fueron, la deuda inflada ─────────
 s = "s05"
 gua, luj, deu, peo, tes = W(s, 2, "guano"), W(s, 3, "lujos"), W(s, 4, "deuda"), W(s, 5, "peor"), W(s, 7, "tesis")
-g5a = [fondo(H + "bg-biblioteca-lima.png"),
+g5a = [*vivo(H + "bg-biblioteca-lima.png", cielo=(8, 60, 0), luces=[(1520, 470, 300, "#ffe8b0"), (930, 420, 220, "#ffd98a")]),
        medallon(H3 + "medallon-silueta-anciano.png", 1450, 430, 300, W(s, 0, "félix"), etiqueta=eti(["FÉLIX DENEGRI LUNA", "SU BIBLIOTECA, LIMA"], W(s, 0, "félix") + 0.3)),
        txt("SIGLO XIX", 560, 300, 420, W(s, 1, "siglo"), 56, "papel", "titulo", respaldo=True)]
-g5b = [fondo(G3 + "obj01-06-mar.png"),
+g5b = [*vivo(G3 + "obj01-06-mar.png", cielo=(0, 52, 9), mar=(54, 100, 4), aves=(7, 230, 260, -34, 13)),
        img(G3 + "obj01-06-islas.png", 1180, 560, 1250, 0, sombra=False, flota={"amp": 1, "vel": 0.1},
            etiqueta=eti(["GUANO", "EXCREMENTO DE AVES MARINAS"], gua + 0.3, "arriba", margen=-200)),
-       img(G3 + "obj01-07-barco.png", 360, 720, 440, 0, flota={"amp": 4, "vel": 0.22, "giro": 0.6}, etiqueta=eti("ABONO PARA EUROPA", W(s, 2, "europa"), "arriba"))]
+       img(G3 + "obj01-07-barco.png", 360, 720, 440, 0, flota={"amp": 4, "vel": 0.22, "giro": 0.6}, etiqueta=eti("ABONO PARA EUROPA", W(s, 2, "europa"), "arriba"),
+           mueve=[{"en": 0, "dura": 14, "x": 520, "peso": "natural"}])]
 g5c = [mesa(),
        img(H + "obj-lujos.png", 560, 520, 560, luj - 0.2, etiqueta=eti("LO QUE SE DECÍA: SE DERROCHÓ EN LUJOS", luj + 0.2, hasta=peo + 0.6),
            apaga=[{"en": peo, "nivel": 0.35, "dura": 0.6}]),
@@ -193,9 +202,9 @@ s05 = {"capas": celdas(g5a, g5b, g5c), "camara": [cam(W(s, 2) - 0.5, 1, 1.4), ca
 s = "s06"
 ny, kl, reg = W(s, 2, "nueva york"), W(s, 3, "herbert"), V.f(s, 5)["desde"] - 0.25
 max_en = W(s, 10)
-g6a = [fondo(H + "bg-paris.png"),
+g6a = [*vivo(H + "bg-paris.png", cielo=(0, 40, 6), aves=(6, 170, 160, 20, 11), luces=[(380, 640, 70, "#ffcf7a"), (760, 700, 60, "#ffcf7a"), (1180, 690, 60, "#ffcf7a")]),
        txt(["SUS PROFESORES", "SE FORMARON EN PARÍS"], 1500, 260, 600, W(s, 1, "profesores"), 28, "papel", "mono", respaldo=True)]
-g6b = [fondo(H + "bg-nueva-york-1980.png"),
+g6b = [*vivo(H + "bg-nueva-york-1980.png", cielo=(0, 30, 8), mar=(66, 100, 3.5), aves=(4, 140, 140, -28, 11)),
        medallon(QUIROZ, 600, 700, 220, ny + 0.4, etiqueta=eti(["COLUMBIA UNIVERSITY", "NUEVA YORK"], ny + 0.8)),
        medallon(H3 + "medallon-silueta-anciano.png", 1300, 700, 200, kl, etiqueta=eti(["HERBERT S. KLEIN", "HISTORIADOR · LE OFRECE UNA BECA"], kl + 0.3)),
        ]
@@ -222,7 +231,7 @@ g7a = [mesa(),
            etiqueta=eti("NO ESPORÁDICA: SISTÉMICA", W(s, 1, "sistémica") + 0.1)),
        txt(["LA MAYORÍA DE LOS ESTUDIOSOS:", "«ANECDÓTICO… Y HASTA DE CIERTA UTILIDAD»"], 960, 190, 1500, W(s, 2, "anecdótica"), 30, "papel", "mono"),
        ]
-g7b = [fondo(H + "bg-biblioteca-lima.png", apaga=[{"en": 0, "nivel": 0.7, "dura": 0.01}]),
+g7b = [*vivo(H + "bg-biblioteca-lima.png", nivel=0.7, luces=[(930, 420, 220, "#ffd98a")]),
        img(H + "obj-libro-moderno.png", 700, 600, 360, 0.2, hijos=[txt(["¿ES FACTIBLE", "SU ESTUDIO?"], 180, 240, 300, 0.5, 22, "tinta", "imprenta")],
            etiqueta=eti(["ENSAYO · 2000", "HOMENAJE A FÉLIX DENEGRI LUNA"], W(s, 5, "homenaje") - ens)),
        img(H + "obj-vhs.png", 1350, 640, 460, cai - ens, entra="cae", etiqueta=eti(["CAE EL RÉGIMEN · NOV. DE 2000", "ABUNDANTES PRUEBAS"], cai - ens + 0.4))]
@@ -270,7 +279,7 @@ s08 = {"capas": g8,
 # ───────── s09 · Huancavelica, 1758: la mina, el mercurio, Ulloa ─────────
 s = "s09"
 ul = W(s, 2, "antonio")
-g9 = [fondo(H + "bg-huancavelica.png", apaga=[{"en": W(s, 4, "perdió"), "nivel": 0.55, "dura": 1.0}]),
+g9 = [*vivo(H + "bg-huancavelica.png", cielo=(0, 28, 5), aves=(2, 160, 160, 14, 22), apaga=[{"en": 0, "nivel": 0.85, "dura": 0.01}, {"en": W(s, 4, "perdió"), "nivel": 0.55, "dura": 1.0}]),
       img(H + "obj-mercurio.png", 520, 780, 360, W(s, 1, "mercurio"), entra="cae", etiqueta=eti(["MERCURIO", "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"], W(s, 1, "mercurio") + 0.3, "arriba")),
       img(H + "obj-barras-plata.png", 1000, 820, 300, W(s, 1, "plata"), entra="cae", etiqueta=eti("SIRVE PARA REFINAR LA PLATA", W(s, 1, "plata") + 0.2)),
       medallon(H + "medallon-silueta-marino.png", 1480, 420, 320, ul, etiqueta=eti(["ANTONIO DE ULLOA", "MARINO · GOBERNADOR, 1758–1764"], ul + 0.3))]
