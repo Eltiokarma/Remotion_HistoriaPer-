@@ -21,6 +21,11 @@
       "bytes": 4236611,
       "subido": "2026-11-29"
     },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-mar-panoramico.png": {
+      "sha256": "b99fbe5a9a05fca2bd09f001a50a8e11d7961e1e4a132abd70dd7d167bec3685",
+      "bytes": 3604810,
+      "subido": "2026-11-29"
+    },
     "public/videos/001-el-hombre/imagenes/higgsfield/bg-nueva-york-1980.png": {
       "sha256": "67cc5d4d3e7019d706943feae733a0fe1c2e6618dfac390094ce7b08eae5cae5",
       "bytes": 3672754,
@@ -44,6 +49,16 @@
     "public/videos/001-el-hombre/imagenes/higgsfield/bg-piscina-lima.png": {
       "sha256": "10dde89e4cc60f3956eb634f8e0a382b96f7a405481cdf46e8d70be0c609bf8a",
       "bytes": 3802467,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/isla-guano-completa.png": {
+      "sha256": "36140a430963f813058d348eca5af676f46f854c99a352caba6e4b4e5384fbd0",
+      "bytes": 3665078,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/isla-guano-lejana.png": {
+      "sha256": "3c520a72696588ef666ae47277ee5c981d3b17c03d989a75163cd47aeffa6618",
+      "bytes": 1027848,
       "subido": "2026-11-29"
     },
     "public/videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-a.png": {

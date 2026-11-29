@@ -178,10 +178,13 @@ gua, luj, deu, peo, tes = W(s, 2, "guano"), W(s, 3, "lujos"), W(s, 4, "deuda"), 
 g5a = [*vivo(H + "bg-biblioteca-lima.png", luces=[(1520, 470, 300, "#ffe8b0"), (930, 420, 220, "#ffd98a")], primer=[(0, 18, 0, 100), (30, 75, 78, 100)]),
        medallon(H3 + "medallon-silueta-anciano.png", 1450, 430, 300, W(s, 0, "félix"), etiqueta=eti(["FÉLIX DENEGRI LUNA", "SU BIBLIOTECA, LIMA"], W(s, 0, "félix") + 0.3)),
        txt("SIGLO XIX", 560, 300, 420, W(s, 1, "siglo"), 56, "papel", "titulo", respaldo=True)]
-g5b = [*vivo(G3 + "obj01-06-mar.png", cielo=(0, 52, 9), mar=(54, 100, 4), aves=(7, 230, 260, -34, 13), z=-0.7),
-       img(G3 + "obj01-06-islas.png", 1180, 560, 1250, 0, sombra=False, flota={"amp": 1, "vel": 0.1}, z=-0.25,
-           etiqueta=eti(["GUANO", "EXCREMENTO DE AVES MARINAS"], gua + 0.3, "arriba", margen=-200)),
-       img(G3 + "obj01-07-barco.png", 360, 720, 440, 0, flota={"amp": 4, "vel": 0.22, "giro": 0.6}, z=0.12, piso=True, etiqueta=eti("ABONO PARA EUROPA", W(s, 2, "europa"), "arriba"),
+# el guano en planos (la isla completa, generada de nuevo para poder moverse a su alrededor): cielo lejos, isla lejana,
+# isla grande a media distancia, barco cerca con su sombra en el agua
+g5b = [*vivo(H + "bg-mar-panoramico.png", cielo=(0, 50, 9), mar=(51, 100, 4), aves=(7, 200, 240, -34, 13), z=-0.8, w=2520),
+       img(H + "isla-guano-lejana.png", 1580, 440, 620, 0, sombra=False, z=-0.55, mascara={"y0": 0, "y1": 90, "suave": 2}, ajuste={"brillo": 1.04, "contraste": 0.9, "saturacion": 0.8, "tono": 0, "sepia": 0.05}),
+       img(H + "isla-guano-completa.png", 980, 420, 1200, 0, sombra=False, z=-0.25, mascara={"y0": 0, "y1": 99, "suave": 1},
+           etiqueta=eti(["GUANO", "EXCREMENTO DE AVES MARINAS"], gua + 0.3, "arriba", margen=-260)),
+       img(G3 + "obj01-07-barco.png", 330, 760, 440, 0, flota={"amp": 4, "vel": 0.22, "giro": 0.6}, z=0.12, piso=True, etiqueta=eti("ABONO PARA EUROPA", W(s, 2, "europa"), "arriba"),
            mueve=[{"en": 0, "dura": 14, "x": 520, "peso": "natural"}])]
 g5c = [mesa(),
        img(H + "obj-lujos.png", 560, 520, 560, luj - 0.2, etiqueta=eti("LO QUE SE DECÍA: SE DERROCHÓ EN LUJOS", luj + 0.2, hasta=peo + 0.6),
@@ -195,7 +198,7 @@ g5c = [mesa(),
        img(G3 + "obj-09-folio-sencillo.png", 760, 760, 300, tes - 0.3, entra="cae", hijos=[
            txt(["TESIS DE BACHILLER", "1980"], 150, 120, 260, tes, 22, "tinta", "maquina"),
            txt(["«La consolidación", "de la deuda interna", "peruana, 1850-1858»"], 150, 260, 260, tes + 0.6, 20, "tinta", "libro")])]
-s05 = {"capas": celdas(g5a, g5b, g5c), "camara": [cam(0.3, 0, 9.0, 1100, 520, 1.16, "solemne"), cam(W(s, 2) - 0.5, 1, 1.4, 960, 540, 1.0), cam(W(s, 2) + 1.0, 1, 7.0, 1000, 560, 1.2, "solemne"), cam(luj - 0.5, 2, 1.4)],
+s05 = {"capas": celdas(g5a, g5b, g5c), "camara": [cam(0.3, 0, 9.0, 1100, 520, 1.16, "solemne"), cam(W(s, 2) - 0.5, 1, 1.4, 960, 540, 1.0), cam(W(s, 2) + 1.0, 1, 8.0, 1060, 520, 1.25, "solemne"), cam(luj - 0.5, 2, 1.4)],
        "sfx": [{"en": peo + 0.1, "nombre": "lapiz", "volumen": 0.35}, {"en": W(s, 6, "inflado") + 2.0, "nombre": "golpe", "volumen": 0.3}, {"en": tes, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 6, "enriquecieran"), "tira", "DEUDA INFLADA · PRÓLOGO, P. 18", 110, 110, hasta=tes - 0.2)]}
 
