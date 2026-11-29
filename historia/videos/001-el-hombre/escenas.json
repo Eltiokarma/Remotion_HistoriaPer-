@@ -93,7 +93,7 @@
    "id": "s00",
    "seccion": "gancho",
    "componente": "Mesa",
-   "duracion_s": 25.16,
+   "duracion_s": 25.11,
    "cola_s": 1.4,
    "intensidad": 4,
    "cambio": "de «la corrupción son casos sueltos» a «es un sistema con una cifra, y alguien la calculó»",
@@ -140,6 +140,31 @@
       }
      },
      {
+      "tipo": "regla",
+      "x": 960,
+      "y": 190,
+      "w": 1300,
+      "h": 100,
+      "anios": [
+       1820,
+       2000
+      ],
+      "en": 0.3,
+      "dura": 3.0,
+      "sale": 17.3,
+      "marcas": [
+       {
+        "anio": 1820,
+        "texto": "DESDE",
+        "en": 0.5
+       },
+       {
+        "anio": 2000,
+        "en": 3.0
+       }
+      ]
+     },
+     {
       "tipo": "barra",
       "x": 960,
       "y": 330,
@@ -152,14 +177,14 @@
       "hijos": [
        {
         "tipo": "texto",
-        "texto": "TODO LO QUE PRODUCÍA EL PAÍS · 100",
+        "texto": "TODO LO QUE PRODUCÍA EL PAÍS",
         "x": 650,
-        "y": -40,
+        "y": -46,
         "w": 1200,
         "en": 0.5,
-        "size": 24,
+        "size": 34,
         "color": "papel",
-        "fuente": "mono"
+        "fuente": "imprenta"
        }
       ],
       "sale": 17.3
@@ -168,10 +193,10 @@
       "tipo": "texto",
       "texto": "3–4 %",
       "x": 330,
-      "y": 420,
+      "y": 425,
       "w": 300,
       "en": 5.79,
-      "size": 40,
+      "size": 64,
       "color": "rojo",
       "fuente": "titulo",
       "sale": 17.3
@@ -478,47 +503,70 @@
       "tipo": "texto",
       "texto": "DE CADA 10 SOLES QUE GASTABA EL ESTADO",
       "x": 960,
-      "y": 790,
+      "y": 800,
       "w": 1400,
       "en": 12.85,
-      "size": 26,
+      "size": 36,
       "color": "papel",
-      "fuente": "mono",
+      "fuente": "imprenta",
       "sale": 17.3
      },
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-barras-plata.png",
       "x": 420,
-      "y": 560,
-      "w": 280,
+      "y": 480,
+      "w": 260,
       "en": 17.6,
       "entra": "cae",
       "dura": 0.4,
       "sale": 21.3,
+      "piso": true,
       "etiqueta": {
        "texto": "COLONIA",
        "en": 17.8,
-       "lado": "abajo",
+       "lado": "arriba",
        "size": 24,
        "margen": 14,
        "hasta": 21.2
       }
      },
      {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        420,
+        600
+       ],
+       [
+        267.6923076923077,
+        742
+       ]
+      ],
+      "en": 17.900000000000002,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.6,
+      "sale": 21.3
+     },
+     {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-02-saco-guano-cerrado.png",
-      "x": 780,
-      "y": 560,
-      "w": 280,
-      "en": 17.85,
+      "x": 820,
+      "y": 480,
+      "w": 260,
+      "en": 17.900000000000002,
       "entra": "cae",
       "dura": 0.4,
       "sale": 21.3,
+      "piso": true,
       "etiqueta": {
        "texto": "GUANO",
-       "en": 18.05,
-       "lado": "abajo",
+       "en": 18.1,
+       "lado": "arriba",
        "size": 24,
        "margen": 14,
        "hasta": 21.2
@@ -532,38 +580,41 @@
       }
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/obj-riel.png",
-      "x": 1140,
-      "y": 560,
-      "w": 280,
-      "en": 18.1,
-      "entra": "cae",
-      "dura": 0.4,
-      "sale": 21.3,
-      "etiqueta": {
-       "texto": "FERROCARRILES",
-       "en": 18.3,
-       "lado": "abajo",
-       "size": 24,
-       "margen": 14,
-       "hasta": 21.2
-      }
+      "tipo": "flecha",
+      "puntos": [
+       [
+        820,
+        600
+       ],
+       [
+        844.6153846153846,
+        742
+       ]
+      ],
+      "en": 18.200000000000003,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.6,
+      "sale": 21.3
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/obj-vhs.png",
-      "x": 1500,
-      "y": 560,
-      "w": 280,
-      "en": 18.35,
+      "src": "imagenes/higgsfield/obj-riel.png",
+      "x": 1220,
+      "y": 480,
+      "w": 260,
+      "en": 18.200000000000003,
       "entra": "cae",
       "dura": 0.4,
       "sale": 21.3,
+      "piso": true,
       "etiqueta": {
-       "texto": "2000",
-       "en": 18.55,
-       "lado": "abajo",
+       "texto": "FERROCARRILES",
+       "en": 18.4,
+       "lado": "arriba",
        "size": 24,
        "margen": 14,
        "hasta": 21.2
@@ -573,19 +624,99 @@
       "tipo": "flecha",
       "puntos": [
        [
-        300,
-        400
+        1220,
+        600
        ],
        [
-        1640,
-        400
+        960.0,
+        742
        ]
       ],
-      "en": 17.8,
-      "dura": 1.2,
-      "color": "rojo",
-      "grosor": 4,
+      "en": 18.500000000000004,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.6,
       "sale": 21.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-vhs.png",
+      "x": 1620,
+      "y": 480,
+      "w": 260,
+      "en": 18.5,
+      "entra": "cae",
+      "dura": 0.4,
+      "sale": 21.3,
+      "piso": true,
+      "etiqueta": {
+       "texto": "2000",
+       "en": 18.7,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14,
+       "hasta": 21.2
+      }
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        1620,
+        600
+       ],
+       [
+        1710.0,
+        742
+       ]
+      ],
+      "en": 18.8,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.6,
+      "sale": 21.3
+     },
+     {
+      "tipo": "regla",
+      "x": 960.0,
+      "y": 760,
+      "w": 1500,
+      "h": 120,
+      "anios": [
+       1740,
+       2000
+      ],
+      "en": 17.400000000000002,
+      "dura": 1.6,
+      "sale": 21.3,
+      "marcas": [
+       {
+        "anio": 1750,
+        "en": 17.900000000000002,
+        "arriba": false
+       },
+       {
+        "anio": 1850,
+        "en": 18.200000000000003,
+        "arriba": false
+       },
+       {
+        "anio": 1870,
+        "en": 18.500000000000004,
+        "arriba": false
+       },
+       {
+        "anio": 2000,
+        "en": 18.8,
+        "arriba": false
+       }
+      ]
      },
      {
       "tipo": "imagen",
@@ -702,7 +833,7 @@
    "id": "s01",
    "seccion": "los días extra",
    "componente": "Mesa",
-   "duracion_s": 37.17,
+   "duracion_s": 32.29,
    "cola_s": 1.2,
    "intensidad": 2,
    "cambio": "de una cifra sin dueño a un hombre que corrige su libro contra el tiempo",
@@ -717,18 +848,18 @@
     "abajo": 18.74,
     "muerte": 23.14,
     "fecha": 24.91,
-    "linea": 27.51,
-    "recorre": 28.11,
-    "mayo": 31.95,
-    "final": 33.46,
-    "hombre": 35.04,
-    "encontro": 36.32
+    "linea": 26.41,
+    "recorre": 23.27,
+    "mayo": 27.11,
+    "final": 28.62,
+    "hombre": 30.2,
+    "encontro": 31.48
    },
    "props": {
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-nueva-york-estudio.png",
+      "src": "imagenes/higgsfield/capas/estudio-sala.png",
       "x": 960,
       "y": 540,
       "w": 2040,
@@ -748,19 +879,7 @@
         "dura": 4.0
        }
       ],
-      "z": -0.5
-     },
-     {
-      "tipo": "luz",
-      "id": "fondo",
-      "x": 1135,
-      "y": 300,
-      "w": 260,
-      "color": "#ffe3a0",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.55,
-      "z": -0.5
+      "z": -0.4
      },
      {
       "tipo": "luz",
@@ -771,8 +890,8 @@
       "color": "#ffd27a",
       "en": 0,
       "entra": "corte",
-      "opacidad": 0.55,
-      "z": -0.5
+      "opacidad": 0.5,
+      "z": -0.4
      },
      {
       "tipo": "luz",
@@ -783,8 +902,8 @@
       "color": "#ffd27a",
       "en": 0,
       "entra": "corte",
-      "opacidad": 0.55,
-      "z": -0.5
+      "opacidad": 0.5,
+      "z": -0.4
      },
      {
       "tipo": "luz",
@@ -795,8 +914,50 @@
       "color": "#ffd27a",
       "en": 0,
       "entra": "corte",
-      "opacidad": 0.55,
-      "z": -0.5
+      "opacidad": 0.5,
+      "z": -0.4
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/estudio-escritorio.png",
+      "x": 1180,
+      "y": 800,
+      "w": 1250,
+      "en": 0,
+      "sombra": false,
+      "z": 0.12,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.85,
+        "dura": 0.01
+       },
+       {
+        "en": 9.5,
+        "nivel": 0.55,
+        "dura": 4.0
+       }
+      ],
+      "id": "fondo"
+     },
+     {
+      "tipo": "luz",
+      "x": 1095,
+      "y": 510,
+      "w": 300,
+      "color": "#ffe3a0",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": 0.12,
+      "id": "fondo",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ]
      },
      {
       "tipo": "imagen",
@@ -861,7 +1022,7 @@
       "en": 22.82,
       "dura": 1.2,
       "peso": "solemne",
-      "sale": 30.63
+      "sale": 25.79
      },
      {
       "tipo": "texto",
@@ -873,7 +1034,7 @@
       "size": 44,
       "color": "papel",
       "fuente": "maquina",
-      "sale": 30.63
+      "sale": 25.79
      },
      {
       "tipo": "imagen",
@@ -881,7 +1042,7 @@
       "x": 960,
       "y": 560,
       "w": 360,
-      "en": 31.23,
+      "en": 26.39,
       "entra": "aparece",
       "peso": "solemne",
       "dura": 1.2,
@@ -896,7 +1057,7 @@
         "x": 190,
         "y": 250,
         "w": 300,
-        "en": 31.63,
+        "en": 26.79,
         "size": 22,
         "color": "tinta",
         "fuente": "imprenta"
@@ -907,7 +1068,7 @@
         "IEP · IDL · LIMA",
         "MAYO DE 2013"
        ],
-       "en": 31.83,
+       "en": 26.99,
        "lado": "abajo",
        "size": 24,
        "margen": 14
@@ -919,13 +1080,13 @@
       "x": 1450,
       "y": 520,
       "w": 260,
-      "en": 34.85,
+      "en": 30.01,
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
       "etiqueta": {
        "texto": "ESE HOMBRE",
-       "en": 35.05,
+       "en": 30.21,
        "lado": "abajo",
        "size": 24,
        "margen": 14
@@ -942,7 +1103,7 @@
       "peso": "solemne"
      },
      {
-      "en": 30.63,
+      "en": 25.79,
       "dura": 0.01,
       "x": 960,
       "y": 540,
@@ -957,7 +1118,7 @@
       "volumen": 0.3
      },
      {
-      "en": 31.63,
+      "en": 26.79,
       "nombre": "golpe",
       "volumen": 0.2
      }
@@ -1021,7 +1182,7 @@
    "id": "s02",
    "seccion": "inagotable",
    "componente": "Mesa",
-   "duracion_s": 26.1,
+   "duracion_s": 26.05,
    "cola_s": 1.8,
    "intensidad": 2,
    "cambio": "de un desconocido a alguien con una disciplina que va a llevar a los archivos",
@@ -1041,51 +1202,30 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-lima-1950.png",
+      "src": "imagenes/higgsfield/capas/cielo-lima.png",
       "x": 960,
       "y": 540,
-      "w": 2040,
+      "w": 2700,
       "en": 0,
       "id": "fondo",
       "sombra": false,
-      "entra": "aparece",
+      "entra": "corte",
+      "z": -1.2,
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.78,
+        "nivel": 0.8,
         "dura": 0.01
        }
       ],
-      "z": -0.5,
-      "dura": 0.8
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-lima-1950.png",
-      "x": 960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "aparece",
-      "apaga": [
+      "mueve": [
        {
         "en": 0,
-        "nivel": 0.78,
-        "dura": 0.01
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
        }
-      ],
-      "z": -1.1,
-      "dura": 0.8,
-      "mascara": {
-       "y0": 0,
-       "y1": 34,
-       "suave": 8
-      },
-      "deriva": {
-       "vx": 7
-      }
+      ]
      },
      {
       "tipo": "aves",
@@ -1100,11 +1240,11 @@
       "en": 0,
       "entra": "corte",
       "semilla": 155,
-      "z": -0.8
+      "z": -0.7749999999999999
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-lima-1950.png",
+      "src": "imagenes/higgsfield/capas/lima-calles.png",
       "x": 960,
       "y": 540,
       "w": 2040,
@@ -1115,19 +1255,41 @@
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.78,
+        "nivel": 0.8,
         "dura": 0.01
        }
       ],
-      "z": 0.18,
-      "dura": 0.8,
-      "mascara": {
-       "x0": 0,
-       "x1": 27,
-       "y0": 0,
-       "y1": 100,
-       "suave": 1.5
-      }
+      "z": -0.35,
+      "dura": 0.8
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/lima-auto.png",
+      "x": 1700,
+      "y": 930,
+      "w": 520,
+      "en": 0,
+      "sombra": false,
+      "z": 0.15,
+      "piso": true,
+      "mueve": [
+       {
+        "en": 0.5,
+        "dura": 22,
+        "x": 1420,
+        "y": 960,
+        "escala": 1.12,
+        "peso": "natural"
+       }
+      ],
+      "id": "fondo",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ]
      },
      {
       "tipo": "imagen",
@@ -1162,79 +1324,30 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-piscina-lima.png",
+      "src": "imagenes/higgsfield/capas/cielo-lima.png",
       "x": 2960,
       "y": 540,
-      "w": 2040,
+      "w": 2700,
       "en": 0,
       "id": "fondo",
       "sombra": false,
       "entra": "corte",
+      "z": -1.2,
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.78,
+        "nivel": 0.8,
         "dura": 0.01
        }
       ],
-      "z": -0.5
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-piscina-lima.png",
-      "x": 2960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
+      "mueve": [
        {
         "en": 0,
-        "nivel": 0.78,
-        "dura": 0.01
+        "dura": 70,
+        "x": 2610,
+        "peso": "natural"
        }
-      ],
-      "z": -1.1,
-      "mascara": {
-       "y0": 0,
-       "y1": 30,
-       "suave": 8
-      },
-      "deriva": {
-       "vx": 6
-      }
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-piscina-lima.png",
-      "x": 2960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.78,
-        "dura": 0.01
-       }
-      ],
-      "z": -0.35,
-      "mascara": {
-       "y0": 52,
-       "y1": 100,
-       "suave": 4
-      },
-      "ondula": {
-       "amp": 2.5,
-       "bandas": 14,
-       "vel": 0.22,
-       "fase": 0.8
-      }
+      ]
      },
      {
       "tipo": "aves",
@@ -1249,11 +1362,11 @@
       "en": 0,
       "entra": "corte",
       "semilla": 123,
-      "z": -0.8
+      "z": -0.7749999999999999
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-piscina-lima.png",
+      "src": "imagenes/higgsfield/capas/piscina-recinto.png",
       "x": 2960,
       "y": 540,
       "w": 2040,
@@ -1264,18 +1377,11 @@
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.78,
+        "nivel": 0.8,
         "dura": 0.01
        }
       ],
-      "z": 0.18,
-      "mascara": {
-       "x0": 0,
-       "x1": 100,
-       "y0": 84,
-       "y1": 100,
-       "suave": 1.5
-      }
+      "z": -0.35
      },
      {
       "tipo": "texto",
@@ -1469,7 +1575,7 @@
    "id": "s03",
    "seccion": "y en contra de él",
    "componente": "Mesa",
-   "duracion_s": 34.27,
+   "duracion_s": 34.23,
    "cola_s": 2.3,
    "intensidad": 3,
    "cambio": "de «un estudiante brillante» a «un estudiante contra el régimen, con una pregunta que no sabe contestar»",
@@ -1493,49 +1599,30 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-patio-1974.png",
+      "src": "imagenes/higgsfield/capas/cielo-lima.png",
       "x": 960,
       "y": 540,
-      "w": 2040,
+      "w": 2700,
       "en": 0,
       "id": "fondo",
       "sombra": false,
       "entra": "corte",
+      "z": -1.2,
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.78,
+        "nivel": 0.8,
         "dura": 0.01
        }
       ],
-      "z": -0.5
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-patio-1974.png",
-      "x": 960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
+      "mueve": [
        {
         "en": 0,
-        "nivel": 0.78,
-        "dura": 0.01
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
        }
-      ],
-      "z": -1.1,
-      "mascara": {
-       "y0": 0,
-       "y1": 18,
-       "suave": 8
-      },
-      "deriva": {
-       "vx": 5
-      }
+      ]
      },
      {
       "tipo": "aves",
@@ -1550,11 +1637,11 @@
       "en": 0,
       "entra": "corte",
       "semilla": 94,
-      "z": -0.8
+      "z": -0.7749999999999999
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-patio-1974.png",
+      "src": "imagenes/higgsfield/capas/patio-arquitectura.png",
       "x": 960,
       "y": 540,
       "w": 2040,
@@ -1565,18 +1652,11 @@
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.78,
+        "nivel": 0.8,
         "dura": 0.01
        }
       ],
-      "z": 0.18,
-      "mascara": {
-       "x0": 0,
-       "x1": 22,
-       "y0": 0,
-       "y1": 100,
-       "suave": 1.5
-      }
+      "z": -0.35
      },
      {
       "tipo": "caja",
@@ -1802,7 +1882,7 @@
    "id": "s04",
    "seccion": "larga duración",
    "componente": "Mesa",
-   "duracion_s": 53.05,
+   "duracion_s": 53.01,
    "cola_s": 2.3,
    "intensidad": 3,
    "cambio": "de «la historia es lo que pasa» a «la historia corre a tres velocidades, y lo lento es lo que persiste»",
@@ -1856,11 +1936,11 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-mar.png",
+      "src": "imagenes/higgsfield/bg-mar-panoramico.png",
       "x": 960,
       "y": 220,
       "w": 1700,
-      "en": 12.08,
+      "en": 0.4,
       "entra": "aparece",
       "dura": 0.8,
       "sombra": true,
@@ -1891,25 +1971,13 @@
        "en": 12.38,
        "lado": "der",
        "size": 24,
-       "margen": -1680
+       "margen": -1680,
+       "hasta": 35.86
       },
       "h": 300,
-      "encuadre": "50% 85%",
-      "ondula": {
-       "amp": 6,
-       "bandas": 10,
-       "vel": 0.45,
-       "fase": 0.9
-      },
+      "encuadre": "0% 80%",
       "deriva": {
-       "vx": 30
-      },
-      "ajuste": {
-       "brillo": 1.0,
-       "contraste": 0.97,
-       "saturacion": 0.86,
-       "tono": -4,
-       "sepia": 0.14
+       "vx": 1.6
       }
      },
      {
@@ -1928,7 +1996,7 @@
       "x": 960,
       "y": 540,
       "w": 1700,
-      "en": 20.3,
+      "en": 0.4,
       "entra": "aparece",
       "dura": 0.8,
       "sombra": true,
@@ -1959,12 +2027,13 @@
        "en": 20.6,
        "lado": "der",
        "size": 24,
-       "margen": -1680
+       "margen": -1680,
+       "hasta": 35.86
       },
       "h": 300,
-      "encuadre": "50% 55%",
+      "encuadre": "0% 55%",
       "deriva": {
-       "vx": 6
+       "vx": 0.35
       }
      },
      {
@@ -1983,7 +2052,7 @@
       "x": 960,
       "y": 860,
       "w": 1700,
-      "en": 25.88,
+      "en": 0.4,
       "entra": "aparece",
       "dura": 0.8,
       "sombra": true,
@@ -2019,12 +2088,13 @@
        "en": 26.18,
        "lado": "der",
        "size": 24,
-       "margen": -1680
+       "margen": -1680,
+       "hasta": 35.86
       },
       "h": 300,
-      "encuadre": "50% 55%",
+      "encuadre": "0% 55%",
       "deriva": {
-       "vx": 1.2
+       "vx": 0.05
       }
      },
      {
@@ -2255,7 +2325,7 @@
    "id": "s05",
    "seccion": "el primer caso",
    "componente": "Mesa",
-   "duracion_s": 42.4,
+   "duracion_s": 42.37,
    "cola_s": 4.8,
    "intensidad": 4,
    "cambio": "de «la élite derrochó la riqueza del guano» a «la deuda se infló a propósito, con funcionarios cómplices adentro del Estado»",
@@ -2280,7 +2350,7 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-biblioteca-lima.png",
+      "src": "imagenes/higgsfield/capas/biblioteca-sala.png",
       "x": 960,
       "y": 540,
       "w": 2040,
@@ -2291,11 +2361,11 @@
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.78,
+        "nivel": 0.8,
         "dura": 0.01
        }
       ],
-      "z": -0.5
+      "z": -0.35
      },
      {
       "tipo": "luz",
@@ -2306,72 +2376,45 @@
       "color": "#ffe8b0",
       "en": 0,
       "entra": "corte",
-      "opacidad": 0.55,
-      "z": -0.5
+      "opacidad": 0.5,
+      "z": -0.35
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/biblioteca-mesa.png",
+      "x": 900,
+      "y": 820,
+      "w": 1150,
+      "en": 0,
+      "sombra": false,
+      "z": 0.14,
+      "id": "fondo",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ]
      },
      {
       "tipo": "luz",
-      "id": "fondo",
-      "x": 930,
-      "y": 420,
-      "w": 220,
+      "x": 940,
+      "y": 520,
+      "w": 260,
       "color": "#ffd98a",
       "en": 0,
       "entra": "corte",
-      "opacidad": 0.55,
-      "z": -0.5
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-biblioteca-lima.png",
-      "x": 960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
+      "opacidad": 0.5,
+      "z": 0.14,
       "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.78,
+        "nivel": 0.8,
         "dura": 0.01
        }
-      ],
-      "z": 0.18,
-      "mascara": {
-       "x0": 0,
-       "x1": 18,
-       "y0": 0,
-       "y1": 100,
-       "suave": 1.5
-      }
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-biblioteca-lima.png",
-      "x": 960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.78,
-        "dura": 0.01
-       }
-      ],
-      "z": 0.18,
-      "mascara": {
-       "x0": 30,
-       "x1": 75,
-       "y0": 78,
-       "y1": 100,
-       "suave": 1.5
-      }
+      ]
      },
      {
       "tipo": "imagen",
@@ -2407,82 +2450,6 @@
       "respaldo": true
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-mar-panoramico.png",
-      "x": 2960,
-      "y": 540,
-      "w": 2520,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.78,
-        "dura": 0.01
-       }
-      ],
-      "z": -0.8
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-mar-panoramico.png",
-      "x": 2960,
-      "y": 540,
-      "w": 2520,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.78,
-        "dura": 0.01
-       }
-      ],
-      "z": -1.4,
-      "mascara": {
-       "y0": 0,
-       "y1": 50,
-       "suave": 8
-      },
-      "deriva": {
-       "vx": 9
-      }
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-mar-panoramico.png",
-      "x": 2960,
-      "y": 540,
-      "w": 2520,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.78,
-        "dura": 0.01
-       }
-      ],
-      "z": -0.65,
-      "mascara": {
-       "y0": 51,
-       "y1": 100,
-       "suave": 4
-      },
-      "ondula": {
-       "amp": 4,
-       "bandas": 14,
-       "vel": 0.22,
-       "fase": 0.8
-      }
-     },
-     {
       "tipo": "aves",
       "id": "fondo",
       "x": 2960,
@@ -2495,7 +2462,34 @@
       "en": 0,
       "entra": "corte",
       "semilla": 207,
-      "z": -1.1
+      "z": -1.0
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-mar-panoramico.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.8,
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 60,
+        "x": 2760,
+        "peso": "natural"
+       }
+      ]
      },
      {
       "tipo": "imagen",
@@ -2864,7 +2858,7 @@
    "id": "s06",
    "seccion": "aprender a medir",
    "componente": "Mesa",
-   "duracion_s": 59.04,
+   "duracion_s": 59.01,
    "cola_s": 1.8,
    "intensidad": 2,
    "cambio": "de «encontró un caso» a «aprendió a contar, y a contrastar cada cifra con los documentos»",
@@ -2897,49 +2891,30 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-paris.png",
+      "src": "imagenes/higgsfield/capas/cielo-atardecer.png",
       "x": 960,
       "y": 540,
-      "w": 2040,
+      "w": 2700,
       "en": 0,
       "id": "fondo",
       "sombra": false,
       "entra": "corte",
+      "z": -1.2,
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.78,
+        "nivel": 0.8,
         "dura": 0.01
        }
       ],
-      "z": -0.5
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-paris.png",
-      "x": 960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
+      "mueve": [
        {
         "en": 0,
-        "nivel": 0.78,
-        "dura": 0.01
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
        }
-      ],
-      "z": -1.1,
-      "mascara": {
-       "y0": 0,
-       "y1": 40,
-       "suave": 8
-      },
-      "deriva": {
-       "vx": 6
-      }
+      ]
      },
      {
       "tipo": "aves",
@@ -2954,47 +2929,11 @@
       "en": 0,
       "entra": "corte",
       "semilla": 176,
-      "z": -0.8
-     },
-     {
-      "tipo": "luz",
-      "id": "fondo",
-      "x": 380,
-      "y": 640,
-      "w": 70,
-      "color": "#ffcf7a",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.55,
-      "z": -0.5
-     },
-     {
-      "tipo": "luz",
-      "id": "fondo",
-      "x": 760,
-      "y": 700,
-      "w": 60,
-      "color": "#ffcf7a",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.55,
-      "z": -0.5
-     },
-     {
-      "tipo": "luz",
-      "id": "fondo",
-      "x": 1180,
-      "y": 690,
-      "w": 60,
-      "color": "#ffcf7a",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.55,
-      "z": -0.5
+      "z": -0.7749999999999999
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-paris.png",
+      "src": "imagenes/higgsfield/capas/paris-techos.png",
       "x": 960,
       "y": 540,
       "w": 2040,
@@ -3005,18 +2944,47 @@
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.78,
+        "nivel": 0.8,
         "dura": 0.01
        }
       ],
-      "z": 0.18,
-      "mascara": {
-       "x0": 0,
-       "x1": 100,
-       "y0": 72,
-       "y1": 100,
-       "suave": 1.5
-      }
+      "z": -0.35
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 380,
+      "y": 640,
+      "w": 70,
+      "color": "#ffcf7a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": -0.35
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 760,
+      "y": 700,
+      "w": 60,
+      "color": "#ffcf7a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": -0.35
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1180,
+      "y": 690,
+      "w": 60,
+      "color": "#ffcf7a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": -0.35
      },
      {
       "tipo": "texto",
@@ -3035,79 +3003,30 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-nueva-york-1980.png",
+      "src": "imagenes/higgsfield/capas/cielo-rio-ny.png",
       "x": 2960,
       "y": 540,
-      "w": 2040,
+      "w": 2700,
       "en": 0,
       "id": "fondo",
       "sombra": false,
       "entra": "corte",
+      "z": -1.2,
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.78,
+        "nivel": 0.8,
         "dura": 0.01
        }
       ],
-      "z": -0.5
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-nueva-york-1980.png",
-      "x": 2960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
+      "mueve": [
        {
         "en": 0,
-        "nivel": 0.78,
-        "dura": 0.01
+        "dura": 70,
+        "x": 2610,
+        "peso": "natural"
        }
-      ],
-      "z": -1.1,
-      "mascara": {
-       "y0": 0,
-       "y1": 30,
-       "suave": 8
-      },
-      "deriva": {
-       "vx": 8
-      }
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-nueva-york-1980.png",
-      "x": 2960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.78,
-        "dura": 0.01
-       }
-      ],
-      "z": -0.35,
-      "mascara": {
-       "y0": 66,
-       "y1": 100,
-       "suave": 4
-      },
-      "ondula": {
-       "amp": 3.5,
-       "bandas": 14,
-       "vel": 0.22,
-       "fase": 0.8
-      }
+      ]
      },
      {
       "tipo": "aves",
@@ -3122,7 +3041,26 @@
       "en": 0,
       "entra": "corte",
       "semilla": 144,
-      "z": -0.8
+      "z": -0.7749999999999999
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/ny-skyline.png",
+      "x": 2960,
+      "y": 600,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.35
      },
      {
       "tipo": "imagen",
@@ -3221,102 +3159,133 @@
    "tramos": [
     {
      "desde_s": 25.01,
-     "componente": "AprenderAMedir",
-     "beats": {
-      "regresion": 26.78,
-      "caen": 28.5,
-      "recta": 34.54,
-      "pendiente": 37.6,
-      "mapa": 25.01,
-      "puntos": 25.01,
-      "discursos": 25.01,
-      "estante": 59.5,
-      "balanza": 59.5,
-      "temas": 59.5,
-      "brujula": 59.5,
-      "izquierda": 59.5,
-      "giro": 59.5
-     },
+     "componente": "Mesa",
+     "beats": {},
      "props": {
-      "origen": {
-       "nombre": "Lima",
-       "lon": -77.04,
-       "lat": -12.05
-      },
-      "tentacion": {
-       "nombre": "París",
-       "lon": 2.35,
-       "lat": 48.86
-      },
-      "destino": {
-       "nombre": "Nueva York",
-       "lon": -74,
-       "lat": 40.71
-      },
-      "distancia_km": 5900,
-      "ficha": "COLUMBIA UNIVERSITY · BECA · H. S. KLEIN",
-      "balanza": [
-       "PROFUNDIDAD",
-       "CLARIDAD"
-      ],
-      "temas": [
-       "La deuda defraudada",
-       "Banqueros en conflicto",
-       "Deudas olvidadas",
-       "Domestic and foreign finance"
-      ],
-      "brujula": [
-       "1970s",
-       "1990s–2000s"
-      ],
-      "encuadre": [
-       -105,
-       -28,
-       22,
-       62
-      ],
-      "aula": false,
-      "ficha_estante": "BARUCH COLLEGE · CUNY · NUEVA YORK",
-      "explicar_regresion": true,
-      "titulo_metodo": "Pensar la historia con números, no solo con discursos.",
-      "rotulo_grafico": "Regresión",
-      "brujula_polos": "izquierda-derecha",
-      "brujula_notas": [
-       [
-        "MILITANTE TROTSKISTA",
-        "CONTRA EL GOBIERNO MILITAR"
-       ],
-       [
-        "POSTURA LIBERAL",
-        "IGUALDAD DE OPORTUNIDADES"
-       ]
-      ],
-      "fichero": true,
-      "tentacion_notas": [
-       "SUS PROFESORES EN LA PUCP",
-       "HERACLIO BONILLA",
-       "ALBERTO FLORES GALINDO"
-      ],
-      "vectorcraft": {
-       "viaje": "vectorcraft/tanda06-viaje.json",
-       "regresion": "vectorcraft/tanda06-regresion.json",
-       "costo": "vectorcraft/tanda06-costo.json"
-      },
-      "laminas": {
-       "balanza": "vectorcraft/balanza-video01.json",
-       "estante": "vectorcraft/biblioteca-video01.json",
-       "brujula": "vectorcraft/brujula-video01.json",
-       "fichero": "vectorcraft/tanda04-fichero.json",
-       "viaje": {
-        "archivo": "vectorcraft/tanda06-viaje.json",
-        "mercator": {
-         "ecuador_y": 820.2,
-         "escala": 551.2
+      "capas": [
+       {
+        "tipo": "imagen",
+        "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+        "x": 960,
+        "y": 540,
+        "w": 2040,
+        "en": 0,
+        "id": "fondo",
+        "sombra": false,
+        "entra": "corte",
+        "apaga": [
+         {
+          "en": 0,
+          "nivel": 0.55,
+          "dura": 0.01
+         }
+        ],
+        "ajuste": {
+         "brillo": 1.0,
+         "contraste": 0.97,
+         "saturacion": 0.86,
+         "tono": -4,
+         "sepia": 0.14
         }
+       },
+       {
+        "tipo": "caja",
+        "x": 960,
+        "y": 560,
+        "w": 1400,
+        "h": 820,
+        "color": "#e9dfc8",
+        "en": 0.1,
+        "entra": "abajo",
+        "dura": 0.7,
+        "peso": "pesado",
+        "sombra": true,
+        "hijos": [
+         {
+          "tipo": "texto",
+          "texto": "REGRESIÓN",
+          "x": 180,
+          "y": 70,
+          "w": 360,
+          "en": 1.76,
+          "size": 40,
+          "color": "tinta",
+          "fuente": "imprenta",
+          "alinea": "izquierda"
+         },
+         {
+          "tipo": "dispersion",
+          "x": 700,
+          "y": 470,
+          "w": 1080,
+          "h": 560,
+          "n": 30,
+          "semilla": 11,
+          "en": 3.68,
+          "dura": 2.4,
+          "recta": 9.46,
+          "residuos": 12.79
+         },
+         {
+          "tipo": "texto",
+          "texto": "CADA PUNTO, UN DATO",
+          "x": 1050,
+          "y": 80,
+          "w": 560,
+          "en": 5.1,
+          "size": 30,
+          "color": "rojo",
+          "fuente": "mono",
+          "sale": 6.81
+         },
+         {
+          "tipo": "texto",
+          "texto": "A SIMPLE VISTA: RUIDO",
+          "x": 1050,
+          "y": 80,
+          "w": 560,
+          "en": 6.81,
+          "size": 30,
+          "color": "rojo",
+          "fuente": "mono",
+          "sale": 8.87
+         },
+         {
+          "tipo": "texto",
+          "texto": "LA RECTA QUE MEJOR PASA",
+          "x": 1050,
+          "y": 80,
+          "w": 560,
+          "en": 8.87,
+          "size": 30,
+          "color": "rojo",
+          "fuente": "mono",
+          "sale": 12.27
+         },
+         {
+          "tipo": "texto",
+          "texto": "LA TENDENCIA Y SU FUERZA",
+          "x": 1050,
+          "y": 80,
+          "w": 560,
+          "en": 12.79,
+          "size": 30,
+          "color": "rojo",
+          "fuente": "mono"
+         }
+        ]
        }
-      }
+      ],
+      "sfx": [
+       {
+        "en": 9.46,
+        "nombre": "lapiz",
+        "volumen": 0.3
+       }
+      ],
+      "fondo": "#1c1b19"
      },
-     "nota": "la regresión, con el gráfico que ya existía"
+     "nota": "la regresión, dibujada en tinta sobre la mesa"
     },
     {
      "desde_s": 41.54,
@@ -3494,7 +3463,7 @@
    "id": "s07",
    "seccion": "ni una",
    "componente": "Mesa",
-   "duracion_s": 99.81,
+   "duracion_s": 99.77,
    "cola_s": 2.4,
    "intensidad": 5,
    "cambio": "de «¿el país cambia o repite?» a «cambiaron los gobiernos y la corrupción nunca fue baja; y el régimen contra el que militó salió el más corrupto de su periodo, medido con la misma vara»",
@@ -3632,7 +3601,7 @@
       "capas": [
        {
         "tipo": "imagen",
-        "src": "imagenes/higgsfield/bg-biblioteca-lima.png",
+        "src": "imagenes/higgsfield/capas/biblioteca-sala.png",
         "x": 960,
         "y": 540,
         "w": 2040,
@@ -3647,30 +3616,17 @@
           "dura": 0.01
          }
         ],
-        "z": -0.5
-       },
-       {
-        "tipo": "luz",
-        "id": "fondo",
-        "x": 930,
-        "y": 420,
-        "w": 220,
-        "color": "#ffd98a",
-        "en": 0,
-        "entra": "corte",
-        "opacidad": 0.55,
-        "z": -0.5
+        "z": -0.35
        },
        {
         "tipo": "imagen",
-        "src": "imagenes/higgsfield/bg-biblioteca-lima.png",
-        "x": 960,
-        "y": 540,
-        "w": 2040,
+        "src": "imagenes/higgsfield/capas/biblioteca-mesa.png",
+        "x": 900,
+        "y": 820,
+        "w": 1150,
         "en": 0,
-        "id": "fondo",
         "sombra": false,
-        "entra": "corte",
+        "z": 0.14,
         "apaga": [
          {
           "en": 0,
@@ -3678,14 +3634,7 @@
           "dura": 0.01
          }
         ],
-        "z": 0.18,
-        "mascara": {
-         "x0": 0,
-         "x1": 18,
-         "y0": 0,
-         "y1": 100,
-         "suave": 1.5
-        }
+        "id": "fondo"
        },
        {
         "tipo": "imagen",
@@ -4029,7 +3978,7 @@
    "id": "s08",
    "seccion": "la serie",
    "componente": "Mesa",
-   "duracion_s": 55.22,
+   "duracion_s": 55.19,
    "cola_s": 2.0,
    "intensidad": 3,
    "cambio": "de «un libro» a «una serie con mapa: un tramo por botín, cada uno con su cuenta y su denunciante»",
@@ -4101,70 +4050,97 @@
       "sale": 29.720000000000002
      },
      {
-      "tipo": "caja",
+      "tipo": "regla",
       "x": 960,
       "y": 330,
-      "w": 1700,
-      "h": 5,
-      "color": "papel",
+      "w": 1600,
+      "h": 110,
+      "anios": [
+       1750,
+       2000
+      ],
       "en": 8.59,
-      "entra": "izq",
-      "dura": 1.2,
-      "sale": 29.720000000000002
-     },
-     {
-      "tipo": "texto",
-      "texto": "1750",
-      "x": 130,
-      "y": 300,
-      "w": 200,
-      "en": 9.28,
-      "size": 24,
-      "color": "papel",
-      "fuente": "mono",
-      "sale": 29.720000000000002
-     },
-     {
-      "tipo": "texto",
-      "texto": "2000",
-      "x": 1790,
-      "y": 300,
-      "w": 200,
-      "en": 9.58,
-      "size": 24,
-      "color": "papel",
-      "fuente": "mono",
-      "sale": 29.720000000000002
+      "dura": 2.0,
+      "sale": 29.720000000000002,
+      "marcas": [
+       {
+        "anio": 1750,
+        "en": 9.28,
+        "arriba": false
+       },
+       {
+        "anio": 1821,
+        "en": 18.08,
+        "arriba": false
+       },
+       {
+        "anio": 1840,
+        "en": 19.58,
+        "arriba": false
+       },
+       {
+        "anio": 1860,
+        "en": 20.24,
+        "arriba": false
+       },
+       {
+        "anio": 2000,
+        "en": 22.28,
+        "arriba": false
+       }
+      ]
      },
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-barras-plata.png",
       "x": 290,
-      "y": 560,
-      "w": 250,
+      "y": 600,
+      "w": 230,
       "en": 15.74,
       "entra": "cae",
       "dura": 0.4,
       "sale": 29.720000000000002,
+      "piso": true,
       "etiqueta": {
        "texto": [
-        "I · PLATA Y MERCURIO",
-        "1750–1820"
+        "PLATA Y MERCURIO",
+        "I · 1750–1820"
        ],
        "en": 15.99,
        "lado": "abajo",
-       "size": 19,
+       "size": 18,
        "margen": 14
       }
      },
      {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        290,
+        500
+       ],
+       [
+        160.0,
+        372
+       ]
+      ],
+      "en": 15.94,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.55,
+      "sale": 29.720000000000002
+     },
+     {
       "tipo": "texto",
-      "texto": "CIFRA DE QUIROZ",
+      "texto": "+ SU CIFRA",
       "x": 290,
-      "y": 790,
+      "y": 815,
       "w": 300,
       "en": 24.97,
-      "size": 18,
+      "size": 20,
       "color": "rojo",
       "fuente": "mono",
       "sale": 29.720000000000002
@@ -4173,21 +4149,22 @@
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-10-bono-deuda-externa.png",
       "x": 625,
-      "y": 560,
-      "w": 250,
+      "y": 600,
+      "w": 230,
       "en": 18.08,
       "entra": "cae",
       "dura": 0.4,
       "sale": 29.720000000000002,
+      "piso": true,
       "etiqueta": {
        "texto": [
-        "II · PRÉSTAMOS DE LONDRES",
-        "1821–1849"
+        "PRÉSTAMOS DE LONDRES",
+        "II · 1821–1849"
        ],
        "en": 18.33,
        "lado": "abajo",
-       "size": 19,
-       "margen": 14
+       "size": 18,
+       "margen": 96
       },
       "ajuste": {
        "brillo": 1.0,
@@ -4198,13 +4175,34 @@
       }
      },
      {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        625,
+        500
+       ],
+       [
+        614.4,
+        372
+       ]
+      ],
+      "en": 18.279999999999998,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.55,
+      "sale": 29.720000000000002
+     },
+     {
       "tipo": "texto",
-      "texto": "CIFRA DE QUIROZ",
+      "texto": "+ SU CIFRA",
       "x": 625,
-      "y": 790,
+      "y": 815,
       "w": 300,
       "en": 25.22,
-      "size": 18,
+      "size": 20,
       "color": "rojo",
       "fuente": "mono",
       "sale": 29.720000000000002
@@ -4213,20 +4211,21 @@
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-02-saco-guano-cerrado.png",
       "x": 960,
-      "y": 560,
-      "w": 250,
+      "y": 600,
+      "w": 230,
       "en": 19.58,
       "entra": "cae",
       "dura": 0.4,
       "sale": 29.720000000000002,
+      "piso": true,
       "etiqueta": {
        "texto": [
-        "III · GUANO",
-        "1840–1859"
+        "GUANO",
+        "III · 1840–1859"
        ],
        "en": 19.83,
        "lado": "abajo",
-       "size": 19,
+       "size": 18,
        "margen": 14
       },
       "ajuste": {
@@ -4238,13 +4237,34 @@
       }
      },
      {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        960,
+        500
+       ],
+       [
+        736.0,
+        372
+       ]
+      ],
+      "en": 19.779999999999998,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.55,
+      "sale": 29.720000000000002
+     },
+     {
       "tipo": "texto",
-      "texto": "CIFRA DE QUIROZ",
+      "texto": "+ SU CIFRA",
       "x": 960,
-      "y": 790,
+      "y": 815,
       "w": 300,
       "en": 25.47,
-      "size": 18,
+      "size": 20,
       "color": "rojo",
       "fuente": "mono",
       "sale": 29.720000000000002
@@ -4253,31 +4273,53 @@
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-riel.png",
       "x": 1295,
-      "y": 560,
-      "w": 250,
+      "y": 600,
+      "w": 230,
       "en": 20.24,
       "entra": "cae",
       "dura": 0.4,
       "sale": 29.720000000000002,
+      "piso": true,
       "etiqueta": {
        "texto": [
-        "IV · FERROCARRILES",
-        "1860–1879"
+        "FERROCARRILES",
+        "IV · 1860–1879"
        ],
        "en": 20.49,
        "lado": "abajo",
-       "size": 19,
-       "margen": 14
+       "size": 18,
+       "margen": 96
       }
      },
      {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        1295,
+        500
+       ],
+       [
+        864.0,
+        372
+       ]
+      ],
+      "en": 20.439999999999998,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.55,
+      "sale": 29.720000000000002
+     },
+     {
       "tipo": "texto",
-      "texto": "CIFRA DE QUIROZ",
+      "texto": "+ SU CIFRA",
       "x": 1295,
-      "y": 790,
+      "y": 815,
       "w": 300,
       "en": 25.72,
-      "size": 18,
+      "size": 20,
       "color": "rojo",
       "fuente": "mono",
       "sale": 29.720000000000002
@@ -4286,45 +4328,67 @@
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-vhs.png",
       "x": 1630,
-      "y": 560,
-      "w": 250,
+      "y": 600,
+      "w": 230,
       "en": 22.28,
       "entra": "cae",
       "dura": 0.4,
       "sale": 29.720000000000002,
+      "piso": true,
       "etiqueta": {
        "texto": [
-        "… HASTA 2000",
+        "HASTA 2000",
         "X · EL ESTADO CAPTURADO"
        ],
        "en": 22.53,
        "lado": "abajo",
-       "size": 19,
+       "size": 18,
        "margen": 14
       }
      },
      {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        1630,
+        500
+       ],
+       [
+        1760.0,
+        372
+       ]
+      ],
+      "en": 22.48,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.55,
+      "sale": 29.720000000000002
+     },
+     {
       "tipo": "texto",
-      "texto": "CIFRA DE QUIROZ",
+      "texto": "+ SU CIFRA",
       "x": 1630,
-      "y": 790,
+      "y": 815,
       "w": 300,
       "en": 25.97,
-      "size": 18,
+      "size": 20,
       "color": "rojo",
       "fuente": "mono",
       "sale": 29.720000000000002
      },
      {
       "tipo": "texto",
-      "texto": "EL BOTÍN: LO QUE SE REPARTÍA",
+      "texto": "EL BOTÍN: LO QUE SE REPARTÍA EN CADA ÉPOCA",
       "x": 960,
-      "y": 400,
-      "w": 1200,
+      "y": 900,
+      "w": 1400,
       "en": 14.79,
-      "size": 26,
+      "size": 28,
       "color": "ocre",
-      "fuente": "mono",
+      "fuente": "imprenta",
       "sale": 29.720000000000002
      },
      {
@@ -4391,20 +4455,20 @@
       "tipo": "texto",
       "texto": "EN CADA CAPÍTULO, ALGUIEN QUE DENUNCIÓ",
       "x": 960,
-      "y": 560,
-      "w": 1400,
+      "y": 580,
+      "w": 1500,
       "en": 30.52,
-      "size": 30,
+      "size": 40,
       "color": "papel",
-      "fuente": "mono",
+      "fuente": "imprenta",
       "sale": 38.33
      },
      {
       "tipo": "caja",
-      "x": 280,
-      "y": 520,
-      "w": 300,
-      "h": 110,
+      "x": 240,
+      "y": 540,
+      "w": 340,
+      "h": 150,
       "color": "#26392f",
       "en": 40.4,
       "entra": "cae",
@@ -4413,11 +4477,11 @@
        {
         "tipo": "tiza",
         "texto": "¿DESDE CUÁNDO?",
-        "x": 150,
-        "y": 55,
-        "w": 280,
+        "x": 170,
+        "y": 75,
+        "w": 330,
         "en": 40.5,
-        "size": 32,
+        "size": 33,
         "color": "tiza",
         "fuente": "imprenta",
         "alinea": "centro"
@@ -4427,10 +4491,10 @@
      },
      {
       "tipo": "caja",
-      "x": 620,
-      "y": 520,
-      "w": 300,
-      "h": 110,
+      "x": 600,
+      "y": 540,
+      "w": 340,
+      "h": 150,
       "color": "#26392f",
       "en": 40.98,
       "entra": "cae",
@@ -4439,11 +4503,11 @@
        {
         "tipo": "tiza",
         "texto": "¿QUIÉNES?",
-        "x": 150,
-        "y": 55,
-        "w": 280,
+        "x": 170,
+        "y": 75,
+        "w": 330,
         "en": 41.08,
-        "size": 32,
+        "size": 33,
         "color": "tiza",
         "fuente": "imprenta",
         "alinea": "centro"
@@ -4454,9 +4518,9 @@
      {
       "tipo": "caja",
       "x": 960,
-      "y": 520,
-      "w": 300,
-      "h": 110,
+      "y": 540,
+      "w": 340,
+      "h": 150,
       "color": "#26392f",
       "en": 41.64,
       "entra": "cae",
@@ -4465,11 +4529,11 @@
        {
         "tipo": "tiza",
         "texto": "¿CÓMO?",
-        "x": 150,
-        "y": 55,
-        "w": 280,
+        "x": 170,
+        "y": 75,
+        "w": 330,
         "en": 41.74,
-        "size": 32,
+        "size": 33,
         "color": "tiza",
         "fuente": "imprenta",
         "alinea": "centro"
@@ -4479,10 +4543,10 @@
      },
      {
       "tipo": "caja",
-      "x": 1300,
-      "y": 520,
-      "w": 300,
-      "h": 110,
+      "x": 1320,
+      "y": 540,
+      "w": 340,
+      "h": 150,
       "color": "#26392f",
       "en": 42.07,
       "entra": "cae",
@@ -4491,11 +4555,11 @@
        {
         "tipo": "tiza",
         "texto": "¿CUÁNTO?",
-        "x": 150,
-        "y": 55,
-        "w": 280,
+        "x": 170,
+        "y": 75,
+        "w": 330,
         "en": 42.17,
-        "size": 32,
+        "size": 33,
         "color": "tiza",
         "fuente": "imprenta",
         "alinea": "centro"
@@ -4505,11 +4569,11 @@
      },
      {
       "tipo": "caja",
-      "x": 1640,
-      "y": 520,
-      "w": 300,
-      "h": 110,
-      "color": "#26392f",
+      "x": 1680,
+      "y": 540,
+      "w": 340,
+      "h": 150,
+      "color": "#3b1f1a",
       "en": 43.24,
       "entra": "cae",
       "dura": 0.35,
@@ -4517,11 +4581,11 @@
        {
         "tipo": "tiza",
         "texto": "¿IMPUNES?",
-        "x": 150,
-        "y": 55,
-        "w": 280,
+        "x": 170,
+        "y": 75,
+        "w": 330,
         "en": 43.54,
-        "size": 32,
+        "size": 33,
         "color": "tiza",
         "fuente": "imprenta",
         "alinea": "centro"
@@ -4655,7 +4719,7 @@
    "id": "s09",
    "seccion": "Huancavelica, 1758",
    "componente": "Mesa",
-   "duracion_s": 19.72,
+   "duracion_s": 19.69,
    "cola_s": 0.6,
    "intensidad": 4,
    "cambio": "de «vamos a leerlo» a «el libro empieza con un honesto que pierde»",
@@ -4677,59 +4741,30 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-huancavelica.png",
+      "src": "imagenes/higgsfield/capas/cielo-andino.png",
       "x": 960,
       "y": 540,
-      "w": 2040,
+      "w": 2700,
       "en": 0,
       "id": "fondo",
       "sombra": false,
       "entra": "corte",
+      "z": -1.2,
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.85,
+        "nivel": 0.8,
         "dura": 0.01
-       },
-       {
-        "en": 18.71,
-        "nivel": 0.55,
-        "dura": 1.0
        }
       ],
-      "z": -0.5
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-huancavelica.png",
-      "x": 960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
+      "mueve": [
        {
         "en": 0,
-        "nivel": 0.85,
-        "dura": 0.01
-       },
-       {
-        "en": 18.71,
-        "nivel": 0.55,
-        "dura": 1.0
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
        }
-      ],
-      "z": -1.1,
-      "mascara": {
-       "y0": 0,
-       "y1": 28,
-       "suave": 8
-      },
-      "deriva": {
-       "vx": 5
-      }
+      ]
      },
      {
       "tipo": "aves",
@@ -4744,11 +4779,11 @@
       "en": 0,
       "entra": "corte",
       "semilla": 162,
-      "z": -0.8
+      "z": -0.7749999999999999
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-huancavelica.png",
+      "src": "imagenes/higgsfield/capas/huancavelica-montes.png",
       "x": 960,
       "y": 540,
       "w": 2040,
@@ -4768,14 +4803,7 @@
         "dura": 1.0
        }
       ],
-      "z": 0.18,
-      "mascara": {
-       "x0": 0,
-       "x1": 30,
-       "y0": 35,
-       "y1": 100,
-       "suave": 1.5
-      }
+      "z": -0.35
      },
      {
       "tipo": "imagen",
@@ -4811,7 +4839,7 @@
       "etiqueta": {
        "texto": "SIRVE PARA REFINAR LA PLATA",
        "en": 10.34,
-       "lado": "abajo",
+       "lado": "arriba",
        "size": 24,
        "margen": 14
       }
@@ -4876,7 +4904,7 @@
    "id": "s10",
    "seccion": "cierre",
    "componente": "Cierre",
-   "duracion_s": 3.81,
+   "duracion_s": 3.77,
    "cola_s": 6.5,
    "voz_retraso_s": 2.2,
    "intensidad": 1,

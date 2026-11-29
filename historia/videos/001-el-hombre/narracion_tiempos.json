@@ -35,7 +35,7 @@
   ]
  },
  "s01": {
-  "duracion": 37.129,
+  "duracion": 32.29,
   "frases": [
    {
     "texto": "Nueva York.",
@@ -81,14 +81,14 @@
    },
    {
     "texto": "El libro salió en mayo.",
-    "desde": 31.179,
-    "hasta": 32.459,
+    "desde": 26.34,
+    "hasta": 27.62,
     "cubre": 1.0
    },
    {
     "texto": "Estos videos son sobre ese hombre, y sobre lo que encontró.",
-    "desde": 33.459,
-    "hasta": 36.759,
+    "desde": 28.62,
+    "hasta": 31.92,
     "cubre": 1.0
    }
   ]

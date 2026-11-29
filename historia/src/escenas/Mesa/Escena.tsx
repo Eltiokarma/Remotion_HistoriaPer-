@@ -64,15 +64,20 @@ const Etiqueta: React.FC<{ e: C; t: number; pal: Paleta }> = ({ e, t, pal }) => 
     : e.lado === 'arriba' ? { left: '50%', bottom: `calc(100% + ${e.margen}px)`, transform: 'translateX(-50%)' }
     : e.lado === 'izq' ? { right: `calc(100% + ${e.margen}px)`, top: '50%', transform: 'translateY(-50%)' }
     : { left: `calc(100% + ${e.margen}px)`, top: '50%', transform: 'translateY(-50%)' };
+  // jerarquía tipográfica (diseño y animación, «Carácter»): el nombre o la cifra mandan; el cargo o la unidad acompañan
+  const estilo = e.estilo ?? (lineas.length > 1 ? 'persona' : 'nota');
+  const l1: CSSProperties = estilo === 'dato'
+    ? { fontFamily: fuente.titulo, fontSize: e.size * 1.7, color: pal.papel, lineHeight: 1.0, letterSpacing: '0.01em' }
+    : estilo === 'persona'
+      ? { fontFamily: fuente.imprenta, fontSize: e.size * 1.3, color: pal.papel, lineHeight: 1.1, letterSpacing: '0.04em' }
+      : { fontFamily: fuente.imprenta, fontSize: e.size * 1.1, color: pal.papel, lineHeight: 1.15, letterSpacing: '0.04em' };
+  const l2: CSSProperties = { fontFamily: fuente.mono, fontSize: Math.max(15, e.size * 0.7), color: pal.ocre, letterSpacing: '0.14em', lineHeight: 1.35, marginTop: 4 };
   return (
     <div style={{ position: 'absolute', ...pos, opacity: clamp(k * 3) * (1 - sale) }}>
-      <div style={{ background: '#3b2a20', border: '1px solid rgba(239,230,207,.16)', boxShadow: '1px 2px 2px rgba(0,0,0,.55), 4px 7px 10px rgba(0,0,0,.3)',
-        padding: '8px 16px 9px', display: 'flex', gap: 12, alignItems: 'flex-start',
-        transform: `translateY(${(1 - k) * -26}px) rotate(${-1 + asienta(t, e.en + 0.32, 1.4, 16, 7)}deg)` }}>
-        <span style={{ width: 10, height: 10, marginTop: e.size * 0.42, background: pal.rojo, flex: 'none' }} />
-        <div style={{ fontFamily: fuente.mono, fontSize: e.size, letterSpacing: '0.12em', color: pal.papel, whiteSpace: 'nowrap', lineHeight: 1.3 }}>
-          {lineas.map((l, i) => <div key={i} style={i ? { fontSize: e.size * 0.78, opacity: 0.8 } : undefined}>{l}</div>)}
-        </div>
+      <div style={{ background: 'rgba(36,26,19,.94)', boxShadow: '0 2px 3px rgba(0,0,0,.5), 0 10px 22px rgba(0,0,0,.35)',
+        padding: '10px 20px 11px 16px', borderLeft: `4px solid ${pal.rojo}`, whiteSpace: 'nowrap',
+        transform: `translateY(${(1 - k) * -22}px) rotate(${-0.6 + asienta(t, e.en + 0.32, 1.0, 16, 7)}deg)` }}>
+        {lineas.map((l, i) => <div key={i} style={i ? l2 : l1}>{l}</div>)}
       </div>
     </div>
   );
@@ -85,19 +90,14 @@ const mascaraCss = (m: C): CSSProperties => {
   return { maskImage: `${v}, ${h}`, WebkitMaskImage: `${v}, ${h}`, maskComposite: 'intersect', WebkitMaskComposite: 'source-in' } as CSSProperties;
 };
 
-/** La imagen, quieta o derivando: en deriva se repite en espejo (tile j, espejado si j es impar), sin costura. */
+/**
+ * La imagen. Con `deriva` y recorte (`h`), lo que se ve dentro del recorte se corre despacio (una franja de mar, un
+ * cielo ancho): se mueve el encuadre de una sola imagen completa, sin copias ni máscaras que deformen.
+ */
 const Teselas: React.FC<{ src: string; w: number; h?: number; encuadre: string; corrido: number }> = ({ src, w, h, encuadre, corrido }) => {
-  const est = (extra: CSSProperties): CSSProperties => ({ width: w, display: 'block', ...(h ? { height: h, objectFit: 'cover', objectPosition: encuadre } : {}), ...extra });
-  if (!corrido) return <Img src={src} style={est({})} />;
-  const j0 = Math.floor(-corrido / w);
-  return (
-    <div style={{ position: 'relative', overflow: 'hidden' }}>
-      <Img src={src} style={est({ visibility: 'hidden' })} />
-      {[j0 - 1, j0, j0 + 1].map((j) => (
-        <Img key={j} src={src} style={est({ position: 'absolute', top: 0, left: j * w + corrido, transform: ((j % 2) + 2) % 2 ? 'scaleX(-1)' : undefined })} />
-      ))}
-    </div>
-  );
+  const [ex, ey] = encuadre.split(' ');
+  const pos = h && corrido ? `${clamp(parseFloat(ex) + corrido, 0, 100)}% ${ey ?? '50%'}` : encuadre;
+  return <Img src={src} style={{ width: w, display: 'block', ...(h ? { height: h, objectFit: 'cover', objectPosition: pos } : {}) }} />;
 };
 
 /** Bandada: cada ave cruza el área a su velocidad y aletea; todo sale de la semilla (el mismo vuelo en cada render). */
@@ -297,6 +297,70 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
     const col = colorDe(c.color === 'tinta' ? '#ffd98a' : c.color, pal);
     return <div style={{ ...base, width: c.w, height: c.h ?? c.w, borderRadius: '50%', opacity: opac * resp, filter: undefined,
       background: `radial-gradient(circle, ${col} 0%, ${col}66 30%, transparent 70%)`, mixBlendMode: 'screen' }} />;
+  }
+  if (c.tipo === 'regla') {
+    const [a0, a1] = c.anios ?? [0, 1];
+    const W = c.w, H = c.h ?? 160, y0 = H / 2;
+    const xa = (an: number) => ((an - a0) / (a1 - a0)) * W;
+    const dib = tramo(t, c.en, c.dura, 'pesado');
+    const papel = colorDe('papel', pal), ocre = colorDe('ocre', pal);
+    const dec = [] as number[];
+    for (let an = Math.ceil(a0 / 10) * 10; an <= a1; an += 10) dec.push(an);
+    return (
+      <div style={{ ...base, width: W, height: H }}>
+        <svg width={W} height={H} style={{ overflow: 'visible', display: 'block' }}>
+          <line x1={0} y1={y0} x2={W * dib} y2={y0} stroke={papel} strokeOpacity={0.75} strokeWidth={2.5} strokeLinecap="round" />
+          {dec.map((an) => {
+            const x = xa(an), vis = clamp((dib * W - x) / 40 + 1);
+            const mayor = an % 50 === 0;
+            return vis > 0 ? <line key={an} x1={x} y1={y0 - (mayor ? 9 : 4)} x2={x} y2={y0 + (mayor ? 9 : 4)} stroke={papel} strokeOpacity={0.6 * vis} strokeWidth={mayor ? 2 : 1.2} /> : null;
+          })}
+          {dib > 0.98 ? <path d={`M${W - 2} ${y0 - 7} L${W + 8} ${y0} L${W - 2} ${y0 + 7}`} fill="none" stroke={papel} strokeOpacity={0.75} strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round" /> : null}
+        </svg>
+        {(c.marcas ?? []).map((m: C, i: number) => {
+          const x = xa(m.anio);
+          const en = m.en ?? c.en + c.dura * ((m.anio - a0) / (a1 - a0));
+          const k = tramo(t, en, 0.4, 'natural');
+          if (k <= 0) return null;
+          const arriba = m.arriba !== false;
+          return (
+            <div key={i} style={{ position: 'absolute', left: x, top: y0, opacity: k }}>
+              <div style={{ position: 'absolute', left: -7, top: -7, width: 14, height: 14, borderRadius: '50%', background: ocre, boxShadow: `0 0 0 4px rgba(194,168,120,.25)`, transform: `scale(${0.6 + 0.4 * k})` }} />
+              <div style={{ position: 'absolute', left: 0, transform: 'translateX(-50%)', ...(arriba ? { bottom: 18 } : { top: 18 }), textAlign: 'center', whiteSpace: 'nowrap' }}>
+                {arriba && m.texto ? <div style={{ fontFamily: fuente.imprenta, fontSize: 30, color: papel, letterSpacing: '0.04em' }}>{m.texto}</div> : null}
+                <div style={{ fontFamily: fuente.mono, fontSize: 24, color: ocre, letterSpacing: '0.12em' }}>{m.anio}</div>
+                {!arriba && m.texto ? <div style={{ fontFamily: fuente.imprenta, fontSize: 30, color: papel, letterSpacing: '0.04em' }}>{m.texto}</div> : null}
+              </div>
+            </div>
+          );
+        })}
+        {hijos}
+      </div>
+    );
+  }
+  if (c.tipo === 'dispersion') {
+    const W = c.w, H = c.h ?? 400, r = azar(c.semilla);
+    const tinta = colorDe('tinta', pal);
+    const pts = Array.from({ length: c.n }, () => { const u = r.rango(0.06, 0.94); return { u, v: clamp(0.12 + c.pendiente * u + r.rango(-c.ruido, c.ruido), 0.04, 0.96) }; });
+    const X = (u: number) => u * W, Y = (v: number) => H - v * H;
+    const kr = c.recta === undefined ? 0 : tramo(t, c.recta, 1.4, 'pesado');
+    const kres = c.residuos === undefined ? 0 : tramo(t, c.residuos, 0.8, 'natural');
+    const linea = (u: number) => 0.12 + c.pendiente * u;
+    return (
+      <div style={{ ...base, width: W, height: H }}>
+        <svg width={W} height={H} style={{ overflow: 'visible', display: 'block' }}>
+          <line x1={0} y1={H} x2={W} y2={H} stroke={tinta} strokeOpacity={0.55} strokeWidth={2} />
+          <line x1={0} y1={H} x2={0} y2={0} stroke={tinta} strokeOpacity={0.55} strokeWidth={2} />
+          {kres > 0 ? pts.map((p, i) => <line key={`r${i}`} x1={X(p.u)} y1={Y(p.v)} x2={X(p.u)} y2={Y(linea(p.u))} stroke={colorDe('ocre', pal)} strokeWidth={2} strokeDasharray="5 5" opacity={kres} />) : null}
+          {pts.map((p, i) => {
+            const k = tramo(t, c.en + (i / c.n) * c.dura, 0.35, 'tenso');
+            return k > 0 ? <circle key={i} cx={X(p.u)} cy={Y(p.v) - (1 - k) * 30} r={7} fill={tinta} opacity={clamp(k * 2)} /> : null;
+          })}
+          {kr > 0 ? <line x1={X(0.02)} y1={Y(linea(0.02))} x2={X(0.02 + 0.96 * kr)} y2={Y(linea(0.02 + 0.96 * kr))} stroke={pal.rojo} strokeWidth={5} strokeLinecap="round" /> : null}
+        </svg>
+        {hijos}
+      </div>
+    );
   }
   if (c.tipo === 'siluetas') {
     const n = c.n as number;

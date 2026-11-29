@@ -117,7 +117,7 @@ Nueva York. [PAUSA 0,5s] Ese historiador revisa con minuciosidad las pruebas de 
 
 En los agradecimientos menciona a sus médicos, que alargaron esos días para que pudiera terminar el trabajo. [PAUSA 1s] Unas líneas más abajo celebra el nacimiento de su hijo. [PAUSA 1,5s]
 
-Murió en enero de dos mil trece. [PAUSA 6s] El libro salió en mayo. [PAUSA 1s] Estos videos son sobre ese hombre, y sobre lo que encontró. [PAUSA 1,5s]
+Murió en enero de dos mil trece. [PAUSA 1,5s] El libro salió en mayo. [PAUSA 1s] Estos videos son sobre ese hombre, y sobre lo que encontró. [PAUSA 1,5s]
 
 **Imagen:** la escena de hoy, con la secuencia de la muerte que pidió el director (§2.8).
 - Ficha `NUEVA YORK · 2012`, más grande y encendida, a la vista todo el tiempo que se mueve el documento (`solemne`). Sobre la prueba de arriba se dibujan correcciones rojas: tachones, una flecha, un «ok» (`ligero`).

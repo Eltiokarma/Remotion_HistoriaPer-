@@ -51,6 +51,86 @@
       "bytes": 3802467,
       "subido": "2026-11-29"
     },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/biblioteca-mesa.png": {
+      "sha256": "fb10413c76236fa37c115b474ed3a90ee5a150355fa937cf40c0906d9a392961",
+      "bytes": 4665237,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/biblioteca-sala.png": {
+      "sha256": "858e1f43fadf2b8803f836c34ffc277e5de8928115d64412089c7e838135a9b9",
+      "bytes": 7707828,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/cielo-andino.png": {
+      "sha256": "38368fef2461ccc349892c73f89cdd7879a307b36b364ccab1dbc1e30b0e6f0f",
+      "bytes": 4079549,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/cielo-atardecer.png": {
+      "sha256": "6b9c325d22df3aa6cdcaf39509c8b4e78a72f7014935efec23b909134201ea89",
+      "bytes": 3913131,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/cielo-lima.png": {
+      "sha256": "417a726376712d13f165a3627ab4f43209654067b9b2a1b5ee083954c0383953",
+      "bytes": 3789058,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/cielo-rio-ny.png": {
+      "sha256": "f6993640aea6a4f8e4c32182707d019084dcedb2cbb3479a524ad7df089f8122",
+      "bytes": 3922248,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/estudio-escritorio.png": {
+      "sha256": "ded80a2498482122fa4ffe54baf15033780243a265957831ae2b6d9124960225",
+      "bytes": 4123091,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/estudio-sala.png": {
+      "sha256": "e3dd567b04d6bbeb4cd1eb68df94b1fe4c20388bac4468c52d2b32b8bb8fcb20",
+      "bytes": 6860020,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/huancavelica-montes.png": {
+      "sha256": "634fad32a2e297a9013f655ddcf379efa8ca0108e05824baa016e597050b904e",
+      "bytes": 6551913,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/lima-auto.png": {
+      "sha256": "0cf273e38de79ca621d0d638c63f7be7e7c635794277eb451648c31e67756be8",
+      "bytes": 4865395,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/lima-calles.png": {
+      "sha256": "f50fb50870a48dac9509eab160df9cf0407a477058a8391edd04bf5705147ff5",
+      "bytes": 5901187,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/nubes-sueltas.png": {
+      "sha256": "6177d296cba7244ddff33713b73292e7a27837f1dbc8739bb7bb43f1b25f83c2",
+      "bytes": 925328,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/ny-skyline.png": {
+      "sha256": "b92d82b2fde7fa79c88343a9e8c18816e0013daf16b35922ab4260dacd986154",
+      "bytes": 2346964,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/paris-techos.png": {
+      "sha256": "1ff5bba0f32ec5801f49b2a2fb03e4dd8e1d70e131c4932264ad24fe59a75e09",
+      "bytes": 4820161,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/patio-arquitectura.png": {
+      "sha256": "1d7f05cabd79fcff3a6093fa1494aef38489bcb7998a82027a70164b684d4404",
+      "bytes": 6964551,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/piscina-recinto.png": {
+      "sha256": "6c59e1fab221c05c5dfe8c9762399b04ed95fb1be7659aec2432d6c4340bcd92",
+      "bytes": 5096576,
+      "subido": "2026-11-29"
+    },
     "public/videos/001-el-hombre/imagenes/higgsfield/isla-guano-completa.png": {
       "sha256": "36140a430963f813058d348eca5af676f46f854c99a352caba6e4b4e5384fbd0",
       "bytes": 3665078,

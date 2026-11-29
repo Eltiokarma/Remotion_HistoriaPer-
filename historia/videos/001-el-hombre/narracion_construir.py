@@ -33,7 +33,7 @@ EMOCION = {
 
 # Tomas aparte, donde el guion pide una pausa larga: la muerte (s01, 6 s sobre negro) y el silencio de
 # «Ninguna de corrupción baja» (s07). {frase después de la cual se corta: aire en s}
-CORTES = {"s01": {"6": 6.0}, "s07": {"9": 2.0}}
+CORTES = {"s07": {"9": 2.0}}  # el silencio de 6 s tras la muerte se quitó (Gerson, 29 nov. 2026): queda una pausa de 1,4 s
 
 
 def frases_del_guion():

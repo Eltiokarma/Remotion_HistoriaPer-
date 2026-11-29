@@ -26,14 +26,14 @@ const mueve = z.object({
 
 type CapaIn = {
   id?: string;
-  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz';
+  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz' | 'regla' | 'dispersion';
   [k: string]: unknown;
 };
 
 export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
   z.object({
     id: z.string().optional(),
-    tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja', 'aves', 'luz']),
+    tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja', 'aves', 'luz', 'regla', 'dispersion']),
     /** Imagen: ruta en public/videos/<video>/ (o `compartido/...`). */
     src: z.string().optional(),
     x: z.number().default(960),
@@ -107,6 +107,8 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
       size: z.number().default(24),
       /** Corrimiento extra desde el borde del objeto (px). */
       margen: z.number().default(14),
+      /** persona: nombre grande y cargo; dato: cifra grande y su unidad; nota: una línea sobria. */
+      estilo: z.enum(['persona', 'dato', 'nota']).optional(),
     }).optional(),
     /**
      * El mundo vivo (Gerson, 29 de noviembre de 2026: «collage animado, que el mundo esté vivo»). Una ilustración se
@@ -130,6 +132,17 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     ajuste: z.object({ brillo: z.number().default(1), contraste: z.number().default(1), saturacion: z.number().default(1), tono: z.number().default(0), sepia: z.number().default(0) }).optional(),
     /** Sombra de contacto debajo del objeto (lo que se apoya en el suelo, el agua o la mesa no flota). */
     piso: z.boolean().default(false),
+    /**
+     * Regla de tiempo (reemplaza a la flecha suelta: diseño y animación, «orientación»): una línea fina que se dibuja de
+     * `anios[0]` a `anios[1]`, con marcas de década y las fechas que importan, cada una con su rótulo y su segundo.
+     */
+    anios: z.tuple([z.number(), z.number()]).optional(),
+    marcas: z.array(z.object({ anio: z.number(), texto: z.string().optional(), en: z.number().optional(), arriba: z.boolean().default(true) })).optional(),
+    /** Dispersión (la regresión dibujada en tinta): puntos que caen, la recta que mejor pasa y los residuos. */
+    recta: z.number().optional(),
+    residuos: z.number().optional(),
+    pendiente: z.number().default(0.55),
+    ruido: z.number().default(0.16),
     /** Aves: velocidad media (px/s, negativa vuela a la izquierda), tamaño y semilla; el área es x, y, w, h. */
     vel: z.number().default(40),
     semilla: z.number().default(7),

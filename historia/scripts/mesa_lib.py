@@ -101,36 +101,35 @@ def rot(en, forma, texto, x, y, hasta=None, **kw):
     return r
 
 
-def vivo(src, cielo=None, mar=None, aves=None, luces=(), primer=(), nivel=0.78, en=0, z=-0.5, ajuste=None, **kw):
-    """Un fondo vivo (collage animado): la ilustración quieta y, encima, copias recortadas con máscara que se mueven.
+def vivo(lugar, cielo=None, aves=None, luces=(), extras=(), nivel=0.8, en=0, z=-0.35, cielo_z=-1.2, cielo_vx=5, ajuste=None, **kw):
+    """Un lugar vivo, armado con capas separadas (Gerson, 29 nov. 2026: «cada cosa se genera aparte; nada se corta»).
 
-    cielo = (y0, y1, vx): franja del cielo, en % del alto, que deriva a vx px/s (las nubes).
-    mar = (y0, y1, amp): franja del agua que ondula con esa amplitud en px.
-    aves = (n, y, alto, vel, size): una bandada que cruza en esa franja (px del cuadro).
-    luces = [(x, y, diámetro, color)]: luces que respiran (ventanas, lámparas).
-    Todo va con id «fondo» (debajo de lo que se nombra) y con el mismo apagado que la base.
+    lugar: la ilustración del lugar (si tiene el cielo transparente, el cielo va detrás como capa propia).
+    cielo: una imagen ancha de cielo, lejos (cielo_z), que se corre despacio (cielo_vx px/s) detrás del lugar.
+    aves = (n, y, alto, vel, size): bandada procedural en esa franja.
+    luces = [(x, y, diámetro, color)]: luces que respiran.
+    extras: capas ya armadas (muebles, un auto) que van delante del lugar, cada una con su profundidad.
+    Nada usa máscaras ni copias de la misma imagen.
     """
-    # cada plano lleva su profundidad: el cielo lejos, el lugar a media distancia, los recortes cerca (paralaje al entrar)
-    base = fondo(src, en=en, nivel=nivel, z=z, **kw)
-    if ajuste:
-        base["ajuste"] = ajuste
-    out = [base]
-    ap = base["apaga"]
+    out = []
+    ap = [{"en": 0, "nivel": nivel, "dura": 0.01}]
     if cielo:
-        y0, y1, vx = cielo
-        out.append(dict(base, mascara={"y0": y0, "y1": y1, "suave": 8}, deriva={"vx": vx}, apaga=ap, z=z - 0.6))
-    if mar:
-        y0, y1, amp = mar
-        out.append(dict(base, mascara={"y0": y0, "y1": y1, "suave": 4}, ondula={"amp": amp, "bandas": 14, "vel": 0.22, "fase": 0.8}, apaga=ap, z=z + 0.15))
+        out.append({"tipo": "imagen", "src": cielo, "x": 960, "y": 540, "w": 2700, "en": en, "id": "fondo", "sombra": False, "entra": "corte",
+                    "z": cielo_z, "apaga": ap, "mueve": [{"en": 0, "dura": 70, "x": 960 - cielo_vx * 70, "peso": "natural"}]})
     if aves:
         n, y, alto, vel, size = aves
         out.append({"tipo": "aves", "id": "fondo", "x": 960, "y": y, "w": 1920, "h": alto, "n": n, "vel": vel, "size": size, "en": en, "entra": "corte",
-                    "semilla": int(y + n), "z": z - 0.3})
+                    "semilla": int(y + n), "z": (cielo_z + z) / 2})
+    base = fondo(lugar, en=en, nivel=nivel, z=z, **kw)
+    if ajuste:
+        base["ajuste"] = ajuste
+    out.append(base)
     for (x, y, d, color) in luces:
-        out.append({"tipo": "luz", "id": "fondo", "x": x, "y": y, "w": d, "color": color, "en": en, "entra": "corte", "opacidad": 0.55, "z": z})
-    # recortes de la escenografía en primer plano (x0, x1, y0, y1 en %): crecen más rápido que el fondo al entrar
-    for (x0, x1, y0, y1) in primer:
-        out.append(dict(base, mascara={"x0": x0, "x1": x1, "y0": y0, "y1": y1, "suave": 1.5}, apaga=ap, z=0.18, sombra=False))
+        out.append({"tipo": "luz", "id": "fondo", "x": x, "y": y, "w": d, "color": color, "en": en, "entra": "corte", "opacidad": 0.5, "z": z})
+    for c in extras:
+        c.setdefault("id", "fondo")
+        c.setdefault("apaga", ap)
+        out.append(c)
     return out
 
 
