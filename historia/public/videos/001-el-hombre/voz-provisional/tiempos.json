@@ -1,6 +1,6 @@
 {
  "s00": {
-  "duracion": 32.92,
+  "duracion": 33.69,
   "frases": [
    {
     "desde": 0.3,
@@ -9,28 +9,28 @@
    },
    {
     "desde": 10.92,
-    "hasta": 18.22,
-    "texto": "Y le costó, en promedio, el equivalente a tres o cuatro de cada diez soles que gastaba el Estado."
+    "hasta": 17.45,
+    "texto": "Medida contra el presupuesto, equivale a tres o cuatro de cada diez soles que gastaba el Estado."
    },
    {
-    "desde": 19.42,
+    "desde": 18.65,
     "hasta": 24.04,
-    "texto": "No son casos sueltos: es el sistema, y viene desde la colonia."
+    "texto": "No hablamos de casos aislados, sino de un sistema que viene desde la colonia."
    },
    {
     "desde": 25.24,
-    "hasta": 27.16,
-    "texto": "Lo calculó un historiador limeño."
+    "hasta": 27.93,
+    "texto": "Esa cuenta la hizo un historiador limeño."
    },
    {
-    "desde": 27.96,
-    "hasta": 31.42,
+    "desde": 28.73,
+    "hasta": 32.19,
     "texto": "Y no llegó a ver su libro en español."
    }
   ]
  },
  "s01": {
-  "duracion": 45.27,
+  "duracion": 44.65,
   "frases": [
    {
     "desde": 0.3,
@@ -38,49 +38,49 @@
     "texto": "Nueva York."
    },
    {
-    "desde": 1.42,
-    "hasta": 4.88,
+    "desde": 1.57,
+    "hasta": 5.03,
     "texto": "Ese historiador revisa con minuciosidad las pruebas de imprenta."
    },
    {
-    "desde": 5.23,
-    "hasta": 8.69,
+    "desde": 5.38,
+    "hasta": 8.84,
     "texto": "Es la traducción al español de su último libro."
    },
    {
-    "desde": 9.69,
-    "hasta": 12.77,
+    "desde": 9.84,
+    "hasta": 12.92,
     "texto": "No le queda mucho tiempo, y lo sabe."
    },
    {
-    "desde": 14.27,
-    "hasta": 21.58,
-    "texto": "En los agradecimientos, les da las gracias a sus médicos por alargar estos días, para poder completar la tarea."
+    "desde": 14.42,
+    "hasta": 20.96,
+    "texto": "En los agradecimientos menciona a sus médicos, que alargaron esos días para que pudiera terminar el trabajo."
    },
    {
-    "desde": 22.58,
-    "hasta": 26.42,
+    "desde": 21.96,
+    "hasta": 25.8,
     "texto": "Unas líneas más abajo celebra el nacimiento de su hijo."
    },
    {
-    "desde": 27.92,
-    "hasta": 30.62,
+    "desde": 27.3,
+    "hasta": 30.0,
     "texto": "Murió en enero de dos mil trece."
    },
    {
-    "desde": 36.62,
-    "hasta": 38.54,
+    "desde": 36.0,
+    "hasta": 37.92,
     "texto": "El libro salió en mayo."
    },
    {
-    "desde": 39.54,
-    "hasta": 43.77,
+    "desde": 38.92,
+    "hasta": 43.15,
     "texto": "Estos videos son sobre ese hombre, y sobre lo que encontró."
    }
   ]
  },
  "s02": {
-  "duracion": 32.2,
+  "duracion": 31.05,
   "frases": [
    {
     "desde": 0.3,
@@ -99,73 +99,73 @@
    },
    {
     "desde": 13.6,
-    "hasta": 20.53,
-    "texto": "El prólogo de su último libro lo escribió Marcos Cueto, historiador y amigo suyo desde los quince años."
+    "hasta": 20.14,
+    "texto": "El prólogo de ese libro lo escribió Marcos Cueto, historiador y amigo suyo desde los quince años."
    },
    {
-    "desde": 21.03,
-    "hasta": 26.03,
-    "texto": "Cuenta que esa disciplina de la piscina la llevó después a los archivos."
+    "desde": 20.64,
+    "hasta": 25.26,
+    "texto": "Según Cueto, Quiroz llevó la disciplina de la piscina a los archivos."
    },
    {
-    "desde": 26.63,
-    "hasta": 29.32,
-    "texto": "Y lo resume en una sola palabra:"
+    "desde": 25.86,
+    "hasta": 28.17,
+    "texto": "Para describirlo le basta una palabra:"
    },
    {
-    "desde": 29.82,
-    "hasta": 30.2,
+    "desde": 28.67,
+    "hasta": 29.05,
     "texto": "inagotable."
    }
   ]
  },
  "s03": {
-  "duracion": 44.12,
+  "duracion": 42.58,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 7.61,
-    "texto": "En mil novecientos setenta y cuatro entra a la Universidad Católica, entre los primeros puestos del examen de admisión."
+    "hasta": 6.07,
+    "texto": "En mil novecientos setenta y cuatro ingresa a la Universidad Católica, entre los primeros puestos."
    },
    {
-    "desde": 8.21,
-    "hasta": 10.13,
-    "texto": "Entra en pleno gobierno militar."
+    "desde": 6.67,
+    "hasta": 8.98,
+    "texto": "Lo hace en pleno gobierno militar."
    },
    {
-    "desde": 10.93,
-    "hasta": 12.85,
+    "desde": 9.78,
+    "hasta": 11.7,
     "texto": "Y en contra de él."
    },
    {
-    "desde": 14.05,
-    "hasta": 20.98,
-    "texto": "El régimen de Velasco anunciaba un país nuevo: reforma agraria, empresas extranjeras nacionalizadas, el fin del pasado oligárquico."
+    "desde": 12.9,
+    "hasta": 19.82,
+    "texto": "El régimen de Velasco prometía un país nuevo: reforma agraria, empresas extranjeras nacionalizadas, el fin del pasado oligárquico."
    },
    {
-    "desde": 21.78,
-    "hasta": 27.55,
-    "texto": "Quiroz militó un tiempo en un pequeño partido trotskista que criticaba con dureza al régimen."
+    "desde": 20.62,
+    "hasta": 26.01,
+    "texto": "Quiroz militó un tiempo en un pequeño partido trotskista que lo criticaba con dureza."
    },
    {
-    "desde": 28.75,
-    "hasta": 36.44,
+    "desde": 27.21,
+    "hasta": 34.9,
     "texto": "Para un estudiante de esa época, la historia no era un curso más: era la manera de responder una pregunta."
    },
    {
-    "desde": 37.04,
-    "hasta": 39.35,
+    "desde": 35.5,
+    "hasta": 37.81,
     "texto": "¿El país estaba cambiando de verdad?"
    },
    {
-    "desde": 39.7,
-    "hasta": 41.62,
+    "desde": 38.16,
+    "hasta": 40.08,
     "texto": "¿O repetía lo de siempre?"
    }
   ]
  },
  "s04": {
-  "duracion": 58.1,
+  "duracion": 60.79,
   "frases": [
    {
     "desde": 0.3,
@@ -174,392 +174,367 @@
    },
    {
     "desde": 9.38,
-    "hasta": 13.61,
-    "texto": "Braudel decía que la historia no corre a una sola velocidad."
+    "hasta": 13.99,
+    "texto": "Ese autor sostenía que la historia no corre a una sola velocidad."
    },
    {
-    "desde": 14.21,
-    "hasta": 18.05,
-    "texto": "Arriba están los acontecimientos: los gobiernos, las guerras, las noticias."
+    "desde": 14.59,
+    "hasta": 18.44,
+    "texto": "Arriba van los acontecimientos: los gobiernos, las guerras, las noticias."
    },
    {
-    "desde": 18.4,
-    "hasta": 20.33,
-    "texto": "Cambian rápido, como las olas."
+    "desde": 18.79,
+    "hasta": 21.1,
+    "texto": "Se mueven rápido, como las olas."
    },
    {
-    "desde": 21.33,
-    "hasta": 25.56,
-    "texto": "Más abajo están la economía y la sociedad, que cambian despacio."
+    "desde": 22.1,
+    "hasta": 26.71,
+    "texto": "Debajo avanzan la economía y la sociedad, a un paso más lento."
    },
    {
-    "desde": 26.56,
-    "hasta": 31.94,
-    "texto": "Y al fondo, la relación del hombre con su medio: la tierra, el clima."
+    "desde": 27.71,
+    "hasta": 33.87,
+    "texto": "Y en el fondo está la relación del hombre con su medio: la tierra, el clima."
    },
    {
-    "desde": 32.29,
-    "hasta": 33.83,
-    "texto": "Casi no se mueve."
+    "desde": 34.22,
+    "hasta": 36.14,
+    "texto": "Eso casi no se mueve."
    },
    {
-    "desde": 35.33,
-    "hasta": 38.41,
-    "texto": "A esa historia lenta la llamó larga duración."
+    "desde": 37.64,
+    "hasta": 41.1,
+    "texto": "A esa historia lenta, Braudel la llamó larga duración."
    },
    {
-    "desde": 40.41,
-    "hasta": 46.56,
-    "texto": "Quiroz se quedó con eso: aprendió a apreciar lo que persiste, las estructuras de la economía."
+    "desde": 43.1,
+    "hasta": 50.02,
+    "texto": "Quiroz se quedó con esa idea: aprendió a mirar lo que persiste, como las estructuras de la economía."
    },
    {
-    "desde": 47.56,
-    "hasta": 51.02,
-    "texto": "Hay cosas que no cambian aunque cambien los gobiernos."
+    "desde": 51.02,
+    "hasta": 54.48,
+    "texto": "Hay cosas que siguen igual aunque cambien los gobiernos."
    },
    {
-    "desde": 52.52,
-    "hasta": 55.6,
-    "texto": "Esa mirada larga es la de esta serie."
+    "desde": 55.98,
+    "hasta": 58.29,
+    "texto": "Esa mirada larga guía esta serie."
    }
   ]
  },
  "s05": {
-  "duracion": 59.3,
-  "frases": [
-   {
-    "desde": 0.3,
-    "hasta": 8.38,
-    "texto": "Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso de la historia, dueño de una gran biblioteca en Lima."
-   },
-   {
-    "desde": 9.18,
-    "hasta": 12.64,
-    "texto": "Le sugirió mirar con más cuidado el siglo diecinueve."
-   },
-   {
-    "desde": 14.14,
-    "hasta": 19.52,
-    "texto": "Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono."
-   },
-   {
-    "desde": 20.12,
-    "hasta": 25.51,
-    "texto": "Cuando él estudiaba, los historiadores decían que esa riqueza se había derrochado en lujos."
-   },
-   {
-    "desde": 26.71,
-    "hasta": 32.86,
-    "texto": "Quiroz siguió una deuda que el Estado decidió pagar con esa plata, en mil ochocientos cincuenta."
-   },
-   {
-    "desde": 33.46,
-    "hasta": 35.0,
-    "texto": "Y encontró algo peor."
-   },
-   {
-    "desde": 35.6,
-    "hasta": 40.98,
-    "texto": "Se había inflado el valor de la deuda para enriquecerse a costa del Estado."
-   },
-   {
-    "desde": 41.33,
-    "hasta": 44.41,
-    "texto": "Y adentro del mismo Estado había funcionarios cómplices."
-   },
-   {
-    "desde": 45.61,
-    "hasta": 49.46,
-    "texto": "Fue su tesis, en mil novecientos ochenta: su primer caso."
-   },
-   {
-    "desde": 50.26,
-    "hasta": 52.57,
-    "texto": "¿Adónde fue a parar esa plata?"
-   },
-   {
-    "desde": 53.57,
-    "hasta": 57.8,
-    "texto": "La respuesta vendrá cuando la serie llegue a mil ochocientos cincuenta."
-   }
-  ]
- },
- "s06": {
-  "duracion": 80.38,
-  "frases": [
-   {
-    "desde": 0.3,
-    "hasta": 2.22,
-    "texto": "Un caso muestra cómo funciona."
-   },
-   {
-    "desde": 2.57,
-    "hasta": 6.8,
-    "texto": "Para saber cuánto pesa, y si se repite, hay que contar."
-   },
-   {
-    "desde": 8.3,
-    "hasta": 13.69,
-    "texto": "A comienzos de los ochenta, buena parte de los historiadores peruanos miraba a París."
-   },
-   {
-    "desde": 14.19,
-    "hasta": 19.19,
-    "texto": "Era la ciudad de Braudel, y ahí se habían formado sus propios profesores."
-   },
-   {
-    "desde": 20.09,
-    "hasta": 24.32,
-    "texto": "Él se va a Nueva York, a la Universidad de Columbia."
-   },
-   {
-    "desde": 26.12,
-    "hasta": 31.5,
-    "texto": "Allí, el historiador Herbert Klein se fija en él y le ofrece una beca."
-   },
-   {
-    "desde": 32.3,
-    "hasta": 37.69,
-    "texto": "Y Quiroz aprende historia cuantitativa: pensar el pasado con números, no solo con discursos."
-   },
-   {
-    "desde": 39.19,
-    "hasta": 41.88,
-    "texto": "Una de sus herramientas se llama regresión."
-   },
-   {
-    "desde": 42.23,
-    "hasta": 45.31,
-    "texto": "Imagina muchos puntos desordenados: cada uno, un dato."
-   },
-   {
-    "desde": 45.66,
-    "hasta": 47.58,
-    "texto": "A simple vista, solo ruido."
-   },
-   {
-    "desde": 48.18,
-    "hasta": 52.03,
-    "texto": "La regresión busca la línea que mejor pasa entre todos."
-   },
-   {
-    "desde": 52.38,
-    "hasta": 56.61,
-    "texto": "Si hay una tendencia, ayuda a verla, y dice cuánto pesa."
-   },
-   {
-    "desde": 58.11,
-    "hasta": 64.65,
-    "texto": "Con los años se vuelve, en palabras de Cueto, la máxima autoridad en la historia financiera peruana."
-   },
-   {
-    "desde": 65.65,
-    "hasta": 71.42,
-    "texto": "Y sus ideas también se mueven: de aquel joven trotskista pasa a una postura liberal."
-   },
-   {
-    "desde": 72.62,
-    "hasta": 78.38,
-    "texto": "Entonces ya sabía hacer las dos cosas: contar, y contrastar cada cifra con los documentos."
-   }
-  ]
- },
- "s07": {
-  "duracion": 120.03,
-  "frases": [
-   {
-    "desde": 0.3,
-    "hasta": 2.61,
-    "texto": "Después del guano siguió encontrando escándalos."
-   },
-   {
-    "desde": 3.11,
-    "hasta": 11.95,
-    "texto": "Y notó algo que escribió en el prefacio de su último libro: en el Perú, la corrupción no era algo esporádico, sino sistémico."
-   },
-   {
-    "desde": 13.45,
-    "hasta": 20.38,
-    "texto": "La mayoría de los estudiosos la veía de otro modo: como algo anecdótico, y hasta de cierta utilidad."
-   },
-   {
-    "desde": 21.38,
-    "hasta": 27.53,
-    "texto": "En mil novecientos noventa y cinco encontró estudios nuevos sobre cuánto daña la corrupción al crecimiento."
-   },
-   {
-    "desde": 28.73,
-    "hasta": 35.65,
-    "texto": "En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio?"
-   },
-   {
-    "desde": 36.15,
-    "hasta": 43.85,
-    "texto": "Salió en un libro de homenaje a Félix Denegri Luna, el que le había dicho que mirara el siglo diecinueve."
-   },
-   {
-    "desde": 44.85,
-    "hasta": 51.0,
-    "texto": "Ese mismo año cayó el régimen de Fujimori y Montesinos, y su caída dejó abundantes pruebas."
-   },
-   {
-    "desde": 52.5,
-    "hasta": 60.19,
-    "texto": "Con todo eso le sacó la cuenta al Perú, década por década, desde la colonia hasta el año dos mil."
-   },
-   {
-    "desde": 61.19,
-    "hasta": 64.65,
-    "texto": "Encontró épocas de corrupción moderada, alta y muy alta."
-   },
-   {
-    "desde": 65.65,
-    "hasta": 67.19,
-    "texto": "Ninguna de corrupción baja."
-   },
-   {
-    "desde": 69.19,
-    "hasta": 72.27,
-    "texto": "Ni una, en toda la historia que estudió."
-   },
-   {
-    "desde": 73.77,
-    "hasta": 78.77,
-    "texto": "Y en esa cuenta está el régimen contra el que militó de estudiante."
-   },
-   {
-    "desde": 79.77,
-    "hasta": 84.38,
-    "texto": "Décadas después, lo midió con la misma vara que a los demás."
-   },
-   {
-    "desde": 84.98,
-    "hasta": 90.75,
-    "texto": "Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta."
-   },
-   {
-    "desde": 91.95,
-    "hasta": 100.8,
-    "texto": "Y no es el único pico: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato tardío al gobierno de Fujimori."
-   },
-   {
-    "desde": 102.0,
-    "hasta": 106.23,
-    "texto": "Él mismo llamó a sus cálculos estimados preliminares, sujetos a revisión."
-   },
-   {
-    "desde": 107.43,
-    "hasta": 111.66,
-    "texto": "Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta."
-   },
-   {
-    "desde": 112.26,
-    "hasta": 118.03,
-    "texto": "Los gobiernos cambiaban, y la corrupción subía y bajaba, pero nunca llegó a ser baja."
-   }
-  ]
- },
- "s08": {
-  "duracion": 75.82,
-  "frases": [
-   {
-    "desde": 0.3,
-    "hasta": 7.99,
-    "texto": "La pregunta de esta serie es esa: por qué, si cambian los gobiernos, la corrupción nunca llega a ser baja."
-   },
-   {
-    "desde": 9.49,
-    "hasta": 14.49,
-    "texto": "Para responderla, la serie sigue su libro en orden, desde mil setecientos cincuenta."
-   },
-   {
-    "desde": 15.09,
-    "hasta": 20.86,
-    "texto": "Y lo corta en tramos según lo que se repartía en cada época: el botín."
-   },
-   {
-    "desde": 21.66,
-    "hasta": 30.51,
-    "texto": "La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil."
-   },
-   {
-    "desde": 31.71,
-    "hasta": 33.25,
-    "texto": "Un tramo por botín."
-   },
-   {
-    "desde": 34.45,
-    "hasta": 39.45,
-    "texto": "Cada tramo trae su cuenta: la cifra que Quiroz calculó para esa época."
-   },
-   {
-    "desde": 40.25,
-    "hasta": 43.71,
-    "texto": "Cómo la sacó, lo vemos en el primer episodio."
-   },
-   {
-    "desde": 44.71,
-    "hasta": 48.94,
-    "texto": "Y en cada capítulo de su libro hay alguien que denunció."
-   },
-   {
-    "desde": 49.44,
-    "hasta": 52.52,
-    "texto": "Quiroz lo contó desde ellos, y nosotros también."
-   },
-   {
-    "desde": 53.52,
-    "hasta": 58.52,
-    "texto": "En cada tramo, las preguntas son las mismas: desde cuándo, quiénes, cómo, cuánto."
-   },
-   {
-    "desde": 59.02,
-    "hasta": 60.94,
-    "texto": "Y si castigaron a alguien."
-   },
-   {
-    "desde": 62.44,
-    "hasta": 67.44,
-    "texto": "Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo."
-   },
-   {
-    "desde": 67.94,
-    "hasta": 71.78,
-    "texto": "Escribió que únicamente nos quedaba leer y estudiar sus publicaciones."
-   },
-   {
-    "desde": 72.78,
-    "hasta": 74.32,
-    "texto": "Eso vamos a hacer."
-   }
-  ]
- },
- "s09": {
-  "duracion": 26.17,
+  "duracion": 49.95,
   "frases": [
    {
     "desde": 0.3,
     "hasta": 6.84,
-    "texto": "El libro empieza con un marino español que llega a Huancavelica en mil setecientos cincuenta y ocho."
+    "texto": "Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso con una gran biblioteca en Lima."
    },
    {
-    "desde": 7.44,
-    "hasta": 14.36,
-    "texto": "Ahí estaba la única mina importante de mercurio de América, y ese mercurio servía para refinar la plata."
+    "desde": 7.64,
+    "hasta": 11.48,
+    "texto": "Denegri le sugirió mirar con más cuidado el siglo diecinueve."
    },
    {
-    "desde": 15.36,
-    "hasta": 21.13,
-    "texto": "El marino, Antonio de Ulloa, venía a gobernar la provincia y a vigilar la mina."
+    "desde": 12.98,
+    "hasta": 18.37,
+    "texto": "Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono."
    },
    {
-    "desde": 22.13,
-    "hasta": 22.9,
+    "desde": 18.97,
+    "hasta": 24.35,
+    "texto": "En esos años, los historiadores decían que esa riqueza se había derrochado en lujos."
+   },
+   {
+    "desde": 25.55,
+    "hasta": 32.48,
+    "texto": "Quiroz siguió la deuda que el gobierno decidió pagar con el dinero del guano, en mil ochocientos cincuenta."
+   },
+   {
+    "desde": 33.08,
+    "hasta": 34.62,
+    "texto": "Y encontró algo peor."
+   },
+   {
+    "desde": 35.22,
+    "hasta": 42.52,
+    "texto": "Esa deuda se había inflado para que unos pocos se enriquecieran a costa del Estado, con funcionarios cómplices adentro."
+   },
+   {
+    "desde": 43.72,
+    "hasta": 47.95,
+    "texto": "Ese fue su primer caso: su tesis de mil novecientos ochenta."
+   }
+  ]
+ },
+ "s06": {
+  "duracion": 78.46,
+  "frases": [
+   {
+    "desde": 0.3,
+    "hasta": 2.99,
+    "texto": "Un caso muestra cómo funciona un robo."
+   },
+   {
+    "desde": 3.49,
+    "hasta": 7.72,
+    "texto": "Para saber si se repite, y cuánto pesa, hay que contar."
+   },
+   {
+    "desde": 9.22,
+    "hasta": 14.61,
+    "texto": "A comienzos de los ochenta, buena parte de los historiadores peruanos miraba a París."
+   },
+   {
+    "desde": 14.96,
+    "hasta": 19.96,
+    "texto": "Era la ciudad de Braudel, y ahí se habían formado sus propios profesores."
+   },
+   {
+    "desde": 20.86,
+    "hasta": 25.86,
+    "texto": "Quiroz, en cambio, se fue a Nueva York, a la Universidad de Columbia."
+   },
+   {
+    "desde": 27.66,
+    "hasta": 31.12,
+    "texto": "Allí, el historiador Herbert Klein le ofreció una beca."
+   },
+   {
+    "desde": 31.92,
+    "hasta": 36.92,
+    "texto": "Y aprendió historia cuantitativa: pensar el pasado con números, no solo con discursos."
+   },
+   {
+    "desde": 38.42,
+    "hasta": 41.11,
+    "texto": "Una de sus herramientas se llama regresión."
+   },
+   {
+    "desde": 41.46,
+    "hasta": 44.54,
+    "texto": "Imagina muchos puntos desordenados: cada uno, un dato."
+   },
+   {
+    "desde": 44.89,
+    "hasta": 46.81,
+    "texto": "A simple vista, solo ruido."
+   },
+   {
+    "desde": 47.41,
+    "hasta": 51.26,
+    "texto": "La regresión traza la línea que mejor pasa entre todos."
+   },
+   {
+    "desde": 51.61,
+    "hasta": 55.84,
+    "texto": "Si hay una tendencia, la deja ver y mide su fuerza."
+   },
+   {
+    "desde": 57.34,
+    "hasta": 64.26,
+    "texto": "Con los años llegó a ser, en palabras de Cueto, la máxima autoridad en la historia financiera peruana."
+   },
+   {
+    "desde": 65.26,
+    "hasta": 70.26,
+    "texto": "Sus ideas también cambiaron: de aquel joven trotskista pasó a una postura liberal."
+   },
+   {
+    "desde": 71.46,
+    "hasta": 76.46,
+    "texto": "Así reunió las dos cosas: contar, y contrastar cada cifra con los documentos."
+   }
+  ]
+ },
+ "s07": {
+  "duracion": 118.88,
+  "frases": [
+   {
+    "desde": 0.3,
+    "hasta": 2.61,
+    "texto": "Después del guano vinieron otros escándalos."
+   },
+   {
+    "desde": 3.11,
+    "hasta": 11.57,
+    "texto": "En el prefacio de su último libro escribió lo que fue viendo: en el Perú, la corrupción no era esporádica, sino sistémica."
+   },
+   {
+    "desde": 13.07,
+    "hasta": 19.61,
+    "texto": "La mayoría de los estudiosos pensaba otra cosa: que era anecdótica, y hasta útil en cierta medida."
+   },
+   {
+    "desde": 20.61,
+    "hasta": 27.92,
+    "texto": "En mil novecientos noventa y cinco leyó estudios nuevos sobre el daño que la corrupción le hace al crecimiento."
+   },
+   {
+    "desde": 29.12,
+    "hasta": 36.04,
+    "texto": "En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio?"
+   },
+   {
+    "desde": 36.54,
+    "hasta": 43.85,
+    "texto": "Apareció en un libro de homenaje a Félix Denegri Luna, el mismo que le había señalado el siglo diecinueve."
+   },
+   {
+    "desde": 44.85,
+    "hasta": 50.23,
+    "texto": "Ese mismo año cayó el régimen de Fujimori y Montesinos, y dejó abundantes pruebas."
+   },
+   {
+    "desde": 51.73,
+    "hasta": 59.42,
+    "texto": "Con todo ese material calculó la corrupción del Perú década por década, desde la colonia hasta el año dos mil."
+   },
+   {
+    "desde": 60.42,
+    "hasta": 63.88,
+    "texto": "Halló épocas de corrupción moderada, alta y muy alta."
+   },
+   {
+    "desde": 64.88,
+    "hasta": 66.42,
+    "texto": "Ninguna de corrupción baja."
+   },
+   {
+    "desde": 68.42,
+    "hasta": 71.5,
+    "texto": "Ni una, en toda la historia que estudió."
+   },
+   {
+    "desde": 73.0,
+    "hasta": 78.0,
+    "texto": "En esa cuenta también aparece el régimen contra el que militó de estudiante."
+   },
+   {
+    "desde": 79.0,
+    "hasta": 83.62,
+    "texto": "Décadas después, lo midió con la misma vara que a los demás."
+   },
+   {
+    "desde": 84.22,
+    "hasta": 89.98,
+    "texto": "Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta."
+   },
+   {
+    "desde": 91.18,
+    "hasta": 99.26,
+    "texto": "Y no está solo: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato tardío al gobierno de Fujimori."
+   },
+   {
+    "desde": 100.46,
+    "hasta": 104.69,
+    "texto": "Él mismo presentó esas cifras como estimados preliminares, sujetos a revisión."
+   },
+   {
+    "desde": 105.89,
+    "hasta": 110.51,
+    "texto": "Entonces, la pregunta de mil novecientos setenta y cuatro ya tenía respuesta."
+   },
+   {
+    "desde": 111.11,
+    "hasta": 116.88,
+    "texto": "Los gobiernos cambiaban y la corrupción subía o retrocedía, pero nunca llegó a niveles bajos."
+   }
+  ]
+ },
+ "s08": {
+  "duracion": 64.39,
+  "frases": [
+   {
+    "desde": 0.3,
+    "hasta": 6.07,
+    "texto": "De ahí nace la pregunta de esta serie: ¿por qué el Perú nunca logró controlarla?"
+   },
+   {
+    "desde": 7.57,
+    "hasta": 11.8,
+    "texto": "Para responderla, seguiremos su libro en orden, desde mil setecientos cincuenta."
+   },
+   {
+    "desde": 12.4,
+    "hasta": 17.78,
+    "texto": "Lo dividimos en tramos, según lo que se repartía en cada época: el botín."
+   },
+   {
+    "desde": 18.58,
+    "hasta": 27.43,
+    "texto": "La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil."
+   },
+   {
+    "desde": 28.63,
+    "hasta": 32.86,
+    "texto": "Cada tramo trae la cifra que Quiroz calculó para sus años."
+   },
+   {
+    "desde": 33.66,
+    "hasta": 37.89,
+    "texto": "Y en cada capítulo de su libro aparece alguien que denunció."
+   },
+   {
+    "desde": 38.39,
+    "hasta": 43.01,
+    "texto": "Quiroz contó cada etapa desde esos denunciantes, y así la contaremos nosotros."
+   },
+   {
+    "desde": 44.01,
+    "hasta": 48.24,
+    "texto": "En cada video responderemos cinco preguntas: desde cuándo, quiénes, cómo, cuánto."
+   },
+   {
+    "desde": 48.74,
+    "hasta": 50.28,
+    "texto": "Y si hubo castigo."
+   },
+   {
+    "desde": 51.78,
+    "hasta": 56.78,
+    "texto": "Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo."
+   },
+   {
+    "desde": 57.28,
+    "hasta": 61.12,
+    "texto": "Escribió que solo nos quedaba leer y estudiar sus publicaciones."
+   },
+   {
+    "desde": 62.12,
+    "hasta": 62.89,
+    "texto": "Eso haremos."
+   }
+  ]
+ },
+ "s09": {
+  "duracion": 22.71,
+  "frases": [
+   {
+    "desde": 0.3,
+    "hasta": 4.53,
+    "texto": "El libro empieza en Huancavelica, en mil setecientos cincuenta y ocho."
+   },
+   {
+    "desde": 5.13,
+    "hasta": 11.67,
+    "texto": "Ahí estaba la única mina importante de mercurio de América, un metal fundamental para refinar la plata."
+   },
+   {
+    "desde": 12.67,
+    "hasta": 17.67,
+    "texto": "Ese año llega a gobernar la provincia un marino español, Antonio de Ulloa."
+   },
+   {
+    "desde": 18.67,
+    "hasta": 19.44,
     "texto": "Intentó limpiarla."
    },
    {
-    "desde": 23.4,
-    "hasta": 24.17,
+    "desde": 19.94,
+    "hasta": 20.71,
     "texto": "Y perdió."
    }
   ]

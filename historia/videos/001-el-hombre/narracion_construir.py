@@ -14,32 +14,21 @@ AQUI = Path(__file__).resolve().parent
 
 # Etiquetas de audio de ElevenLabs (v3/v4), por escena y frase. Regla del canal: calma, no drama;
 # lo fuerte se dice más bajo, no más alto (direccion-historia §3). Emociones de la tercera acta.
+# Un tono base por escena y cambios suaves (Gerson, 29 de noviembre de 2026: «aplanar un poco la emoción,
+# sin picos ni saltos de una frase a otra»). Solo tres familias: cálido, serio y bajo.
+B, S, Q = "[calm] [warm]", "[calm] [serious]", "[serious] [softly]"
 EMOCION = {
-    "s00": ["[serious] [slowly]", "[calm] [measured]", "[firm]", "[softly]", "[sad] [quietly]"],
-    "s01": ["[calm] [quietly]", "[calm] [observant]", "[calm]", "[softly] [serious]",
-            "[gentle] [warm]", "[warm] [softly]", "[quietly] [slowly]", "[calm] [low voice]", "[calm] [warm]"],
-    "s02": ["[calm] [warm]", "[calm]", "[light] [warm]", "[calm] [storytelling]",
-            "[calm] [warm]", "[calm]", "[softly] [admiring]"],
-    "s03": ["[calm] [storytelling]", "[calm]", "[dry] [firm]", "[measured]",
-            "[calm] [measured]", "[thoughtful]", "[curious] [softly]", "[thoughtful] [slowly]"],
-    "s04": ["[calm] [careful]", "[teacher] [clear]", "[teacher]", "[light]", "[calm] [teacher]",
-            "[calm] [slowly]", "[softly] [slowly]", "[calm] [warm]", "[thoughtful]", "[serious] [measured]", "[calm] [firm]"],
-    "s05": ["[calm] [warm]", "[calm]", "[teacher] [clear]", "[dry] [ironic]", "[calm] [storytelling]",
-            "[serious] [low voice]", "[serious] [measured]", "[serious] [restrained anger]", "[calm] [measured]",
-            "[curious] [softly]", "[calm]"],
-    "s06": ["[calm] [teacher]", "[clear] [firm]", "[calm] [storytelling]", "[calm]", "[calm] [measured]",
-            "[warm]", "[calm] [clear]", "[teacher] [light]", "[teacher] [clear]", "[light] [dry]",
-            "[teacher] [clear]", "[clear] [measured]", "[warm] [admiring]", "[calm] [measured]", "[calm] [firm]"],
-    "s07": ["[calm] [storytelling]", "[serious] [clear]", "[dry] [measured]", "[calm] [measured]",
-            "[curious] [measured]", "[warm] [softly]", "[serious] [measured]", "[firm] [clear]",
-            "[serious] [measured]", "[serious] [low voice] [slowly]", "[quietly] [slowly]",
-            "[calm] [measured]", "[calm] [even]", "[serious] [fair]", "[serious] [measured]",
-            "[calm] [careful]", "[thoughtful]", "[serious] [low voice]"],
-    "s08": ["[serious] [clear]", "[calm] [teacher]", "[clear] [teacher]", "[calm] [measured]", "[firm]",
-            "[clear] [measured]", "[calm] [light]", "[calm] [warm]", "[warm] [firm]", "[clear] [measured]",
-            "[serious] [low voice]", "[softly] [warm]", "[softly] [sad]", "[calm] [firm]"],
-    "s09": ["[calm] [storytelling]", "[calm] [clear]", "[calm] [measured]", "[serious] [softly]", "[quietly] [slowly]"],
-    "s10": ["[calm] [warm]"],
+    "s00": [S, S, S, B, Q],
+    "s01": [B, B, B, Q, B, B, Q, Q, B],
+    "s02": [B, B, B, B, B, B, B],
+    "s03": [B, B, S, S, B, B, B, B],
+    "s04": [B, B, B, B, B, B, B, B, B, S, S],
+    "s05": [B, B, B, B, S, S, S, S],
+    "s06": [B, B, B, B, B, B, B, B, B, B, B, B, B, B, B],
+    "s07": [S, S, S, S, S, S, S, S, S, Q, Q, S, S, S, S, S, S, Q],
+    "s08": [S, B, B, B, B, B, B, B, S, Q, Q, B],
+    "s09": [B, B, B, Q, Q],
+    "s10": [B],
 }
 
 # Tomas aparte, donde el guion pide una pausa larga: la muerte (s01, 6 s sobre negro) y el silencio de
@@ -84,7 +73,7 @@ def main():
         "nombre": "Joder Jolines",
         "tipo": "clon de la voz de Gerson",
         "modelo": "eleven_v4",
-        "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+        "voice_settings": {"stability": 0.65, "similarity_boost": 0.8},
         "nota": "Generado por narracion_construir.py desde guion.md; no se edita a mano. Una toma por escena "
                 "(scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. "
                 "Prólogo v2, con eleven_v4 (antes se hizo con eleven_v3).",

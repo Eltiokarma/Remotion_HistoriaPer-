@@ -86,15 +86,9 @@ Es el gancho aprobado y corregido el 21 de noviembre. Solo cambian dos cosas: lo
 **Cambio:** de «la corrupción son casos sueltos» a «es un sistema con una cifra, y alguien la calculó».
 
 **VO:**
-Desde mil ochocientos veinte, la corrupción le costó al Perú, en promedio, entre el tres y el cuatro por ciento de todo lo que producía. [PAUSA 1s]
+Desde mil ochocientos veinte, la corrupción le costó al Perú, en promedio, entre el tres y el cuatro por ciento de todo lo que producía. [PAUSA 1s] Medida contra el presupuesto, equivale a tres o cuatro de cada diez soles que gastaba el Estado. [PAUSA 1,2s]
 
-Y le costó, en promedio, el equivalente a tres o cuatro de cada diez soles que gastaba el Estado. [PAUSA 1,2s]
-
-No son casos sueltos: es el sistema, y viene desde la colonia. [PAUSA 1,2s]
-
-Lo calculó un historiador limeño. [PAUSA 0,8s] Y no llegó a ver su libro en español. [PAUSA 1,5s]
-
-<!-- bucle: ¿quién era? -->
+No hablamos de casos aislados, sino de un sistema que viene desde la colonia. [PAUSA 1,2s] Esa cuenta la hizo un historiador limeño. [PAUSA 0,8s] Y no llegó a ver su libro en español. [PAUSA 1,5s]
 
 **Imagen:** la escena `Gancho` de hoy, sin cambios de dibujo. Cámara quieta: se mueven los elementos.
 - «Desde mil ochocientos veinte…»: un contador corre de 1820 a 2000 (`natural`) y la barra de lo que produce el país aparece en cien partes. En «tres y el cuatro», la tajada se tiñe: el 3 % en rojo lleno y el cuarto rayado. Desde ahí cae una tajada por década, `tenso`, y se apila abajo. Debajo: `PROMEDIO 1820–2000 · ESTIMADOS PRELIMINARES`.
@@ -119,17 +113,11 @@ Lo calculó un historiador limeño. [PAUSA 0,8s] Y no llegó a ver su libro en e
 **Cambio:** de una cifra sin dueño a un hombre que corrige su libro contra el tiempo.
 
 **VO:**
-Nueva York. Ese historiador revisa con minuciosidad las pruebas de imprenta. Es la traducción al español de su último libro. [PAUSA 1s]
+Nueva York. [PAUSA 0,5s] Ese historiador revisa con minuciosidad las pruebas de imprenta. Es la traducción al español de su último libro. [PAUSA 1s] No le queda mucho tiempo, y lo sabe. [PAUSA 1,5s]
 
-No le queda mucho tiempo, y lo sabe. [PAUSA 1,5s]
+En los agradecimientos menciona a sus médicos, que alargaron esos días para que pudiera terminar el trabajo. [PAUSA 1s] Unas líneas más abajo celebra el nacimiento de su hijo. [PAUSA 1,5s]
 
-En los agradecimientos, les da las gracias a sus médicos por alargar estos días, para poder completar la tarea. [PAUSA 1s]
-
-Unas líneas más abajo celebra el nacimiento de su hijo. [PAUSA 1,5s]
-
-Murió en enero de dos mil trece. [PAUSA 6s: una cruz sobre negro; la fecha; 2,5 s quietos; recién después el punto rojo y la cámara recorre los meses] El libro salió en mayo. [PAUSA 1s]
-
-Estos videos son sobre ese hombre, y sobre lo que encontró. [PAUSA 1,5s]
+Murió en enero de dos mil trece. [PAUSA 6s] El libro salió en mayo. [PAUSA 1s] Estos videos son sobre ese hombre, y sobre lo que encontró. [PAUSA 1,5s]
 
 **Imagen:** la escena de hoy, con la secuencia de la muerte que pidió el director (§2.8).
 - Ficha `NUEVA YORK · 2012`, más grande y encendida, a la vista todo el tiempo que se mueve el documento (`solemne`). Sobre la prueba de arriba se dibujan correcciones rojas: tachones, una flecha, un «ok» (`ligero`).
@@ -153,11 +141,9 @@ Estos videos son sobre ese hombre, y sobre lo que encontró. [PAUSA 1,5s]
 **Cambio:** de un desconocido a alguien con una disciplina que va a llevar a los archivos.
 
 **VO:**
-Se llamaba Alfonso Quiroz Norris. Nació en Lima, en mil novecientos cincuenta y seis. [PAUSA 0,8s]
+Se llamaba Alfonso Quiroz Norris. Nació en Lima, en mil novecientos cincuenta y seis. [PAUSA 0,8s] De chico fue nadador de competencia: representó al Perú en las categorías infantil y juvenil. [PAUSA 1s]
 
-De chico fue nadador de competencia: representó al Perú en las categorías infantil y juvenil. [PAUSA 1s]
-
-El prólogo de su último libro lo escribió Marcos Cueto, historiador y amigo suyo desde los quince años. [PAUSA 0,5s] Cuenta que esa disciplina de la piscina la llevó después a los archivos. [PAUSA 0,6s] Y lo resume en una sola palabra: [PAUSA 0,5s] inagotable. [PAUSA 2s]
+El prólogo de ese libro lo escribió Marcos Cueto, historiador y amigo suyo desde los quince años. [PAUSA 0,5s] Según Cueto, Quiroz llevó la disciplina de la piscina a los archivos. [PAUSA 0,6s] Para describirlo le basta una palabra: [PAUSA 0,5s] inagotable. [PAUSA 2s]
 
 **Imagen:**
 - «Se llamaba…»: el nombre y los años sobre papel, `ALFONSO W. QUIROZ NORRIS · 1956 — 2013` (`solemne`). Con «Lima», el mapa del Perú que se acerca a Lima, con la ficha `LIMA · 1956 · ≈ 1,4 MILLONES DE HABITANTES (ESTIMADO)`. Es la opción que el director dejó `EN OBSERVACIÓN`, y la cámara baja de país a ciudad porque la fecha necesita un lugar (§2.7).
@@ -181,13 +167,11 @@ El prólogo de su último libro lo escribió Marcos Cueto, historiador y amigo s
 **Cambio:** de «un estudiante brillante» a «un estudiante contra el régimen, con una pregunta que no sabe contestar».
 
 **VO:**
-En mil novecientos setenta y cuatro entra a la Universidad Católica, entre los primeros puestos del examen de admisión. [PAUSA 0,6s] Entra en pleno gobierno militar. [PAUSA 0,8s] Y en contra de él. [PAUSA 1,2s]
+En mil novecientos setenta y cuatro ingresa a la Universidad Católica, entre los primeros puestos. [PAUSA 0,6s] Lo hace en pleno gobierno militar. [PAUSA 0,8s] Y en contra de él. [PAUSA 1,2s]
 
-El régimen de Velasco anunciaba un país nuevo: reforma agraria, empresas extranjeras nacionalizadas, el fin del pasado oligárquico. [PAUSA 0,8s] Quiroz militó un tiempo en un pequeño partido trotskista que criticaba con dureza al régimen. [PAUSA 1,2s]
+El régimen de Velasco prometía un país nuevo: reforma agraria, empresas extranjeras nacionalizadas, el fin del pasado oligárquico. [PAUSA 0,8s] Quiroz militó un tiempo en un pequeño partido trotskista que lo criticaba con dureza. [PAUSA 1,2s]
 
 Para un estudiante de esa época, la historia no era un curso más: era la manera de responder una pregunta. [PAUSA 0,6s] ¿El país estaba cambiando de verdad? ¿O repetía lo de siempre? [PAUSA 2,5s]
-
-<!-- bucle: ¿cambiaba o repetía? Se responde en la ESC 7. -->
 
 **Imagen:** la primera mitad de `TiempoLargo`, hasta el afiche que se despega.
 - «En mil novecientos setenta y cuatro…»: el sello `PUCP · 1974` cae (`tenso`) y rebota una vez. Con «gobierno militar», la ficha `GOBIERNO MILITAR DE VELASCO · 1968–1975`.
@@ -213,19 +197,11 @@ Sin cambios de fondo: es la escena que el diagnóstico pide no perder. Solo se u
 **Cambio:** de «la historia es lo que pasa» a «la historia corre a tres velocidades, y lo lento es lo que persiste».
 
 **VO:**
-Casi con seguridad fue en un curso de Franklin Pease donde leyó por primera vez a Fernand Braudel, un historiador francés. [PAUSA 1s]
+Casi con seguridad fue en un curso de Franklin Pease donde leyó por primera vez a Fernand Braudel, un historiador francés. [PAUSA 1s] Ese autor sostenía que la historia no corre a una sola velocidad. [PAUSA 0,6s]
 
-Braudel decía que la historia no corre a una sola velocidad. [PAUSA 0,6s]
+Arriba van los acontecimientos: los gobiernos, las guerras, las noticias. Se mueven rápido, como las olas. [PAUSA 1s] Debajo avanzan la economía y la sociedad, a un paso más lento. [PAUSA 1s] Y en el fondo está la relación del hombre con su medio: la tierra, el clima. Eso casi no se mueve. [PAUSA 1,5s] A esa historia lenta, Braudel la llamó larga duración. [PAUSA 2s]
 
-Arriba están los acontecimientos: los gobiernos, las guerras, las noticias. Cambian rápido, como las olas. [PAUSA 1s]
-
-Más abajo están la economía y la sociedad, que cambian despacio. [PAUSA 1s]
-
-Y al fondo, la relación del hombre con su medio: la tierra, el clima. Casi no se mueve. [PAUSA 1,5s]
-
-A esa historia lenta la llamó larga duración. [PAUSA 2s]
-
-Quiroz se quedó con eso: aprendió a apreciar lo que persiste, las estructuras de la economía. [PAUSA 1s] Hay cosas que no cambian aunque cambien los gobiernos. [PAUSA 1,5s] Esa mirada larga es la de esta serie. [PAUSA 2,5s]
+Quiroz se quedó con esa idea: aprendió a mirar lo que persiste, como las estructuras de la economía. [PAUSA 1s] Hay cosas que siguen igual aunque cambien los gobiernos. [PAUSA 1,5s] Esa mirada larga guía esta serie. [PAUSA 2,5s]
 
 **Imagen:** la segunda mitad de `TiempoLargo`, en la pizarra verde de tiza (§2.3; `LICENCIA` del aula, registrada en `fuentes.md`).
 - «Franklin Pease»: el encabezado de la clase, `Etnohistoria Andina · F. Pease`, se escribe en tiza (`ligero`). Con «Braudel», su ficha: `F. BRAUDEL · LA LARGA DURACIÓN`.
@@ -254,13 +230,11 @@ Antes iba al final, como recuerdo. Ahora va en su año, antes del viaje (ver «T
 **Cambio:** de «la élite derrochó la riqueza del guano» a «la deuda se infló a propósito, con funcionarios cómplices adentro del Estado».
 
 **VO:**
-Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso de la historia, dueño de una gran biblioteca en Lima. [PAUSA 0,8s] Le sugirió mirar con más cuidado el siglo diecinueve. [PAUSA 1,5s]
+Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso con una gran biblioteca en Lima. [PAUSA 0,8s] Denegri le sugirió mirar con más cuidado el siglo diecinueve. [PAUSA 1,5s]
 
-Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono. [PAUSA 0,6s] Cuando él estudiaba, los historiadores decían que esa riqueza se había derrochado en lujos. [PAUSA 1,2s]
+Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono. [PAUSA 0,6s] En esos años, los historiadores decían que esa riqueza se había derrochado en lujos. [PAUSA 1,2s]
 
-Quiroz siguió una deuda que el Estado decidió pagar con esa plata, en mil ochocientos cincuenta. [PAUSA 0,6s] Y encontró algo peor. [PAUSA 0,6s] Se había inflado el valor de la deuda para enriquecerse a costa del Estado. Y adentro del mismo Estado había funcionarios cómplices. [PAUSA 1,2s]
-
-Fue su tesis, en mil novecientos ochenta: su primer caso. [PAUSA 0,8s] ¿Adónde fue a parar esa plata? [PAUSA 1s] La respuesta vendrá cuando la serie llegue a mil ochocientos cincuenta. [PAUSA 1,5s]
+Quiroz siguió la deuda que el gobierno decidió pagar con el dinero del guano, en mil ochocientos cincuenta. [PAUSA 0,6s] Y encontró algo peor. [PAUSA 0,6s] Esa deuda se había inflado para que unos pocos se enriquecieran a costa del Estado, con funcionarios cómplices adentro. [PAUSA 1,2s] Ese fue su primer caso: su tesis de mil novecientos ochenta. [PAUSA 2s]
 
 **Imagen:** el comienzo de `MecanismoDeuda` (`hasta: consolidacion`), con lo que el director ya pidió: el libro que se hojea y el paneo del Estado a los vales.
 - «Félix Denegri Luna»: su ficha, `FÉLIX DENEGRI LUNA · SU BIBLIOTECA, LIMA`. Vuelve en la ESC 7.
@@ -270,7 +244,7 @@ Fue su tesis, en mil novecientos ochenta: su primer caso. [PAUSA 0,8s] ¿Adónde
 - «una deuda… en mil ochocientos cincuenta»: la cámara sigue al barco hasta el Estado y hace un paneo a la izquierda, por la flecha de la plata, hasta los vales (`pesado`; el motivo es seguir la plata, §2.11). Cae el sello rojo `1850`.
 - «Se había inflado…»: el monto del vale de arriba sube, con el rótulo `EJEMPLO ILUSTRATIVO`. Con «funcionarios cómplices», se encienden siluetas rotuladas `funcionario` adentro del edificio. El rojo es la culpa.
 - «Fue su tesis»: la ficha `TESIS DE BACHILLER · 1980 · «LA CONSOLIDACIÓN DE LA DEUDA INTERNA PERUANA, 1850-1858»`.
-- «¿Adónde fue a parar esa plata?»: la pregunta se escribe fuerte, palabra por palabra, con la última línea en rojo (§2.14). Es un pico de la escena. Queda sobre la pila sellada.
+- Después de «su tesis de mil novecientos ochenta», **sin voz** (Gerson, 2026-11-29): la pregunta `¿ADÓNDE FUE A PARAR ESA PLATA?` se escribe en pantalla, palabra por palabra, con la última línea en rojo (§2.14), y debajo, más chico, `SE RESPONDE EN EL EPISODIO 3`. Queda sobre la pila sellada durante la pausa de 2 s.
 
 **Sonido:** mar; los sacos; el sello. La pista G de Suno, con su acorde ~0,5 s después de la pregunta, cuando la voz ya la soltó (tercera escucha del 10 de noviembre).
 
@@ -288,17 +262,13 @@ Fue su tesis, en mil novecientos ochenta: su primer caso. [PAUSA 0,8s] ¿Adónde
 **Cambio:** de «encontró un caso» a «aprendió a contar, y a contrastar cada cifra con los documentos».
 
 **VO:**
-Un caso muestra cómo funciona. Para saber cuánto pesa, y si se repite, hay que contar. [PAUSA 1,5s]
+Un caso muestra cómo funciona un robo. [PAUSA 0,5s] Para saber si se repite, y cuánto pesa, hay que contar. [PAUSA 1,5s]
 
-A comienzos de los ochenta, buena parte de los historiadores peruanos miraba a París. [PAUSA 0,5s] Era la ciudad de Braudel, y ahí se habían formado sus propios profesores. [PAUSA 0,9s] Él se va a Nueva York, a la Universidad de Columbia. [PAUSA 1,8s]
+A comienzos de los ochenta, buena parte de los historiadores peruanos miraba a París. Era la ciudad de Braudel, y ahí se habían formado sus propios profesores. [PAUSA 0,9s] Quiroz, en cambio, se fue a Nueva York, a la Universidad de Columbia. [PAUSA 1,8s] Allí, el historiador Herbert Klein le ofreció una beca. [PAUSA 0,8s] Y aprendió historia cuantitativa: pensar el pasado con números, no solo con discursos. [PAUSA 1,5s]
 
-Allí, el historiador Herbert Klein se fija en él y le ofrece una beca. [PAUSA 0,8s] Y Quiroz aprende historia cuantitativa: pensar el pasado con números, no solo con discursos. [PAUSA 1,5s]
+Una de sus herramientas se llama regresión. Imagina muchos puntos desordenados: cada uno, un dato. A simple vista, solo ruido. [PAUSA 0,6s] La regresión traza la línea que mejor pasa entre todos. Si hay una tendencia, la deja ver y mide su fuerza. [PAUSA 1,5s]
 
-Una de sus herramientas se llama regresión. Imagina muchos puntos desordenados: cada uno, un dato. A simple vista, solo ruido. [PAUSA 0,6s] La regresión busca la línea que mejor pasa entre todos. Si hay una tendencia, ayuda a verla, y dice cuánto pesa. [PAUSA 1,5s]
-
-Con los años se vuelve, en palabras de Cueto, la máxima autoridad en la historia financiera peruana. [PAUSA 1s] Y sus ideas también se mueven: de aquel joven trotskista pasa a una postura liberal. [PAUSA 1,2s]
-
-Entonces ya sabía hacer las dos cosas: contar, y contrastar cada cifra con los documentos. [PAUSA 2s]
+Con los años llegó a ser, en palabras de Cueto, la máxima autoridad en la historia financiera peruana. [PAUSA 1s] Sus ideas también cambiaron: de aquel joven trotskista pasó a una postura liberal. [PAUSA 1,2s] Así reunió las dos cosas: contar, y contrastar cada cifra con los documentos. [PAUSA 2s]
 
 **Imagen:** la escena `AprenderAMedir`, con otro reparto del tiempo.
 - «Un caso… hay que contar»: la pila de vales sellada de la ESC 5 se queda; a su lado aparece un fichero vacío, `ARCHIVO` (`natural`). Es la transición, sin corte (§2.11).
@@ -326,19 +296,15 @@ Es el pico del episodio. Responde la pregunta de la ESC 3 y trae el giro.
 **Cambio:** de «¿el país cambia o repite?» a «cambiaron los gobiernos y la corrupción nunca fue baja, y el régimen contra el que militó salió el más corrupto de su periodo».
 
 **VO:**
-Después del guano siguió encontrando escándalos. [PAUSA 0,5s] Y notó algo que escribió en el prefacio de su último libro: en el Perú, la corrupción no era algo esporádico, sino sistémico. [PAUSA 1,5s]
+Después del guano vinieron otros escándalos. [PAUSA 0,5s] En el prefacio de su último libro escribió lo que fue viendo: en el Perú, la corrupción no era esporádica, sino sistémica. [PAUSA 1,5s] La mayoría de los estudiosos pensaba otra cosa: que era anecdótica, y hasta útil en cierta medida. [PAUSA 1s]
 
-La mayoría de los estudiosos la veía de otro modo: como algo anecdótico, y hasta de cierta utilidad. [PAUSA 1s] En mil novecientos noventa y cinco encontró estudios nuevos sobre cuánto daña la corrupción al crecimiento. [PAUSA 1,2s]
+En mil novecientos noventa y cinco leyó estudios nuevos sobre el daño que la corrupción le hace al crecimiento. [PAUSA 1,2s] En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio? [PAUSA 0,5s] Apareció en un libro de homenaje a Félix Denegri Luna, el mismo que le había señalado el siglo diecinueve. [PAUSA 1s] Ese mismo año cayó el régimen de Fujimori y Montesinos, y dejó abundantes pruebas. [PAUSA 1,5s]
 
-En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio? [PAUSA 0,5s] Salió en un libro de homenaje a Félix Denegri Luna, el que le había dicho que mirara el siglo diecinueve. [PAUSA 1s]
+Con todo ese material calculó la corrupción del Perú década por década, desde la colonia hasta el año dos mil. [PAUSA 1s] Halló épocas de corrupción moderada, alta y muy alta. [PAUSA 1s] Ninguna de corrupción baja. [SILENCIO 2s] Ni una, en toda la historia que estudió. [PAUSA 1,5s]
 
-Ese mismo año cayó el régimen de Fujimori y Montesinos, y su caída dejó abundantes pruebas. [PAUSA 1,5s]
+En esa cuenta también aparece el régimen contra el que militó de estudiante. [PAUSA 1s] Décadas después, lo midió con la misma vara que a los demás. [PAUSA 0,6s] Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta. [PAUSA 1,2s] Y no está solo: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato tardío al gobierno de Fujimori. [PAUSA 1,2s]
 
-Con todo eso le sacó la cuenta al Perú, década por década, desde la colonia hasta el año dos mil. [PAUSA 1s] Encontró épocas de corrupción moderada, alta y muy alta. [PAUSA 1s] Ninguna de corrupción baja. [SILENCIO 2s] Ni una, en toda la historia que estudió. [PAUSA 1,5s]
-
-Y en esa cuenta está el régimen contra el que militó de estudiante. [PAUSA 1s] Décadas después, lo midió con la misma vara que a los demás. [PAUSA 0,6s] Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta. [PAUSA 1,2s] Y no es el único pico: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato tardío al gobierno de Fujimori. [PAUSA 1,2s] Él mismo llamó a sus cálculos estimados preliminares, sujetos a revisión. [PAUSA 1,2s]
-
-Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta. [PAUSA 0,6s] Los gobiernos cambiaban, y la corrupción subía y bajaba, pero nunca llegó a ser baja. [PAUSA 2s]
+Él mismo presentó esas cifras como estimados preliminares, sujetos a revisión. [PAUSA 1,2s] Entonces, la pregunta de mil novecientos setenta y cuatro ya tenía respuesta. [PAUSA 0,6s] Los gobiernos cambiaban y la corrupción subía o retrocedía, pero nunca llegó a niveles bajos. [PAUSA 2s]
 
 **Imagen:** piezas que ya existen en el 000 (s06 y s08), puestas en otro orden.
 - «escribió en el prefacio»: las pruebas de imprenta de la ESC 1 vuelven un instante, abiertas en el prefacio. La frase textual se subraya en rojo: «en el Perú, la corrupción no era algo esporádico sino, más bien, un elemento sistémico, enraizado en estructuras centrales de la sociedad» (p. 31).
@@ -372,17 +338,11 @@ Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta. [PAU
 **Cambio:** de «un libro» a «una serie con mapa: un tramo por botín, cada uno con su cuenta y su denunciante».
 
 **VO:**
-La pregunta de esta serie es esa: por qué, si cambian los gobiernos, la corrupción nunca llega a ser baja. [PAUSA 1,5s]
+De ahí nace la pregunta de esta serie: ¿por qué el Perú nunca logró controlarla? [PAUSA 1,5s] Para responderla, seguiremos su libro en orden, desde mil setecientos cincuenta. [PAUSA 0,6s] Lo dividimos en tramos, según lo que se repartía en cada época: el botín. [PAUSA 0,8s] La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil. [PAUSA 1,2s]
 
-Para responderla, la serie sigue su libro en orden, desde mil setecientos cincuenta. [PAUSA 0,6s] Y lo corta en tramos según lo que se repartía en cada época: el botín. [PAUSA 0,8s] La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil. [PAUSA 1,2s] Un tramo por botín. [PAUSA 1,2s]
+Cada tramo trae la cifra que Quiroz calculó para sus años. [PAUSA 0,8s] Y en cada capítulo de su libro aparece alguien que denunció. [PAUSA 0,5s] Quiroz contó cada etapa desde esos denunciantes, y así la contaremos nosotros. [PAUSA 1s] En cada video responderemos cinco preguntas: desde cuándo, quiénes, cómo, cuánto. [PAUSA 0,5s] Y si hubo castigo. [PAUSA 1,5s]
 
-Cada tramo trae su cuenta: la cifra que Quiroz calculó para esa época. [PAUSA 0,8s] Cómo la sacó, lo vemos en el primer episodio. [PAUSA 1s]
-
-Y en cada capítulo de su libro hay alguien que denunció. [PAUSA 0,5s] Quiroz lo contó desde ellos, y nosotros también. [PAUSA 1s]
-
-En cada tramo, las preguntas son las mismas: desde cuándo, quiénes, cómo, cuánto. [PAUSA 0,5s] Y si castigaron a alguien. [PAUSA 1,5s]
-
-Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo. [PAUSA 0,5s] Escribió que únicamente nos quedaba leer y estudiar sus publicaciones. [PAUSA 1s] Eso vamos a hacer. [PAUSA 1,5s]
+Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo. [PAUSA 0,5s] Escribió que solo nos quedaba leer y estudiar sus publicaciones. [PAUSA 1s] Eso haremos. [PAUSA 1,5s]
 
 **Imagen:** la `LineaDeTiempo` de 000·s10 se vuelve el mapa de la serie. En el 000 iba por capítulos; aquí va por tramos.
 - «La pregunta de esta serie…»: sobre la pizarra, en tiza, la pregunta escrita entera. Es la frase que la gente anota. Queda arriba, chica, durante toda la escena.
@@ -412,7 +372,7 @@ Es el puente al Ep. 1. «Intentó limpiarla. Y perdió.» viene del 000 (ESC 10)
 **Cambio:** de «vamos a leerlo» a «el libro empieza con un honesto que pierde».
 
 **VO:**
-El libro empieza con un marino español que llega a Huancavelica en mil setecientos cincuenta y ocho. [PAUSA 0,6s] Ahí estaba la única mina importante de mercurio de América, y ese mercurio servía para refinar la plata. [PAUSA 1s] El marino, Antonio de Ulloa, venía a gobernar la provincia y a vigilar la mina. [PAUSA 1s] Intentó limpiarla. [PAUSA 0,5s] Y perdió. [PAUSA 2s]
+El libro empieza en Huancavelica, en mil setecientos cincuenta y ocho. [PAUSA 0,6s] Ahí estaba la única mina importante de mercurio de América, un metal fundamental para refinar la plata. [PAUSA 1s] Ese año llega a gobernar la provincia un marino español, Antonio de Ulloa. [PAUSA 1s] Intentó limpiarla. [PAUSA 0,5s] Y perdió. [PAUSA 2s]
 
 **Imagen:**
 - «Huancavelica»: un perfil de cordillera y un punto rojo que baja hasta el pueblo (`pesado`; el motivo es llegar al lugar). Ficha `HUANCAVELICA · NOVIEMBRE DE 1758 · ≈ 3600 M S. N. M.`.
@@ -698,3 +658,22 @@ Si hace falta más, el R7 lleva a la pantalla la frase del homenaje a Denegri (E
 4. **`ensenar`:** la voz pasa del 70 % que pide la meta del episodio; el motivo es la decisión de Gerson de no recortar el Prólogo.
 
 **Con estas decisiones quedan resueltas las tres medias abiertas del acta.** Lo que sigue: regenerar la voz completa con `eleven_v4`, reordenar `escenas.json` y adaptar los scripts al guion v2.
+
+
+## Reescritura para el oído (29 de noviembre de 2026)
+
+Después de escuchar la voz, Gerson pidió corregir cuatro cosas. Reescribí toda la voz con estas reglas:
+
+1. **Ninguna palabra ni verbo se repite en frases seguidas.** Ejemplos:
+   - el gancho decía «le costó… Y le costó, en promedio»;
+   - la ESC 3 decía «entra… Entra»;
+   - la ESC 4 decía «cambian» cuatro veces;
+   - la ESC 5 decía «Estado» tres veces;
+   - la ESC 7 decía «encontró» tres veces, «cayó… caída» y «subía y bajaba… baja»;
+   - la ESC 9 repetía «marino», «mina» y «mercurio».
+2. **Salen las frases sueltas.** «¿Adónde fue a parar esa plata? La respuesta vendrá…» queda solo escrita en pantalla. «Cómo la sacó, lo vemos en el primer episodio», «Un tramo por botín» y los comentarios de bucle salen de la voz.
+3. **Nada que se preste a doble sentido.** «se fija en él» pasa a «le ofreció una beca»; «el único pico» pasa a «no está solo»; «si castigaron a alguien» pasa a «si hubo castigo».
+4. **Claridad antes que adorno.** Los sujetos quedan explícitos donde un pronombre era ambiguo: «Según Cueto, Quiroz llevó…» y «Quiroz, en cambio, se fue…».
+5. **La emoción, pareja.** Hay un tono base por escena y no hay saltos de una frase a otra (ver `narracion_construir.py`).
+
+La copia anterior está en el historial de git. Los datos y las fuentes no cambian.

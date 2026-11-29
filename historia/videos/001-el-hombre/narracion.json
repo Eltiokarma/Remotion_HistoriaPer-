@@ -4,7 +4,7 @@
  "tipo": "clon de la voz de Gerson",
  "modelo": "eleven_v4",
  "voice_settings": {
-  "stability": 0.5,
+  "stability": 0.65,
   "similarity_boost": 0.8
  },
  "nota": "Generado por narracion_construir.py desde guion.md; no se edita a mano. Una toma por escena (scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. Prólogo v2, con eleven_v4 (antes se hizo con eleven_v3).",
@@ -21,57 +21,57 @@
  "frases": {
   "s00": [
    [
-    "[serious] [slowly] Desde mil ochocientos veinte, la corrupción le costó al Perú, en promedio, entre el tres y el cuatro por ciento de todo lo que producía.",
+    "[calm] [serious] Desde mil ochocientos veinte, la corrupción le costó al Perú, en promedio, entre el tres y el cuatro por ciento de todo lo que producía.",
     1.0
    ],
    [
-    "[calm] [measured] Y le costó, en promedio, el equivalente a tres o cuatro de cada diez soles que gastaba el Estado.",
+    "[calm] [serious] Medida contra el presupuesto, equivale a tres o cuatro de cada diez soles que gastaba el Estado.",
     1.2
    ],
    [
-    "[firm] No son casos sueltos: es el sistema, y viene desde la colonia.",
+    "[calm] [serious] No hablamos de casos aislados, sino de un sistema que viene desde la colonia.",
     1.2
    ],
    [
-    "[softly] Lo calculó un historiador limeño.",
+    "[calm] [warm] Esa cuenta la hizo un historiador limeño.",
     0.8
    ],
    [
-    "[sad] [quietly] Y no llegó a ver su libro en español.",
+    "[serious] [softly] Y no llegó a ver su libro en español.",
     1.5
    ]
   ],
   "s01": [
    [
-    "[calm] [quietly] Nueva York.",
+    "[calm] [warm] Nueva York.",
+    0.5
+   ],
+   [
+    "[calm] [warm] Ese historiador revisa con minuciosidad las pruebas de imprenta.",
     0.35
    ],
    [
-    "[calm] [observant] Ese historiador revisa con minuciosidad las pruebas de imprenta.",
-    0.35
-   ],
-   [
-    "[calm] Es la traducción al español de su último libro.",
+    "[calm] [warm] Es la traducción al español de su último libro.",
     1.0
    ],
    [
-    "[softly] [serious] No le queda mucho tiempo, y lo sabe.",
+    "[serious] [softly] No le queda mucho tiempo, y lo sabe.",
     1.5
    ],
    [
-    "[gentle] [warm] En los agradecimientos, les da las gracias a sus médicos por alargar estos días, para poder completar la tarea.",
+    "[calm] [warm] En los agradecimientos menciona a sus médicos, que alargaron esos días para que pudiera terminar el trabajo.",
     1.0
    ],
    [
-    "[warm] [softly] Unas líneas más abajo celebra el nacimiento de su hijo.",
+    "[calm] [warm] Unas líneas más abajo celebra el nacimiento de su hijo.",
     1.5
    ],
    [
-    "[quietly] [slowly] Murió en enero de dos mil trece.",
+    "[serious] [softly] Murió en enero de dos mil trece.",
     6.0
    ],
    [
-    "[calm] [low voice] El libro salió en mayo.",
+    "[serious] [softly] El libro salió en mayo.",
     1.0
    ],
    [
@@ -85,361 +85,341 @@
     0.35
    ],
    [
-    "[calm] Nació en Lima, en mil novecientos cincuenta y seis.",
+    "[calm] [warm] Nació en Lima, en mil novecientos cincuenta y seis.",
     0.8
    ],
    [
-    "[light] [warm] De chico fue nadador de competencia: representó al Perú en las categorías infantil y juvenil.",
+    "[calm] [warm] De chico fue nadador de competencia: representó al Perú en las categorías infantil y juvenil.",
     1.0
    ],
    [
-    "[calm] [storytelling] El prólogo de su último libro lo escribió Marcos Cueto, historiador y amigo suyo desde los quince años.",
+    "[calm] [warm] El prólogo de ese libro lo escribió Marcos Cueto, historiador y amigo suyo desde los quince años.",
     0.5
    ],
    [
-    "[calm] [warm] Cuenta que esa disciplina de la piscina la llevó después a los archivos.",
+    "[calm] [warm] Según Cueto, Quiroz llevó la disciplina de la piscina a los archivos.",
     0.6
    ],
    [
-    "[calm] Y lo resume en una sola palabra:",
+    "[calm] [warm] Para describirlo le basta una palabra:",
     0.5
    ],
    [
-    "[softly] [admiring] inagotable.",
+    "[calm] [warm] inagotable.",
     2.0
    ]
   ],
   "s03": [
    [
-    "[calm] [storytelling] En mil novecientos setenta y cuatro entra a la Universidad Católica, entre los primeros puestos del examen de admisión.",
+    "[calm] [warm] En mil novecientos setenta y cuatro ingresa a la Universidad Católica, entre los primeros puestos.",
     0.6
    ],
    [
-    "[calm] Entra en pleno gobierno militar.",
+    "[calm] [warm] Lo hace en pleno gobierno militar.",
     0.8
    ],
    [
-    "[dry] [firm] Y en contra de él.",
+    "[calm] [serious] Y en contra de él.",
     1.2
    ],
    [
-    "[measured] El régimen de Velasco anunciaba un país nuevo: reforma agraria, empresas extranjeras nacionalizadas, el fin del pasado oligárquico.",
+    "[calm] [serious] El régimen de Velasco prometía un país nuevo: reforma agraria, empresas extranjeras nacionalizadas, el fin del pasado oligárquico.",
     0.8
    ],
    [
-    "[calm] [measured] Quiroz militó un tiempo en un pequeño partido trotskista que criticaba con dureza al régimen.",
+    "[calm] [warm] Quiroz militó un tiempo en un pequeño partido trotskista que lo criticaba con dureza.",
     1.2
    ],
    [
-    "[thoughtful] Para un estudiante de esa época, la historia no era un curso más: era la manera de responder una pregunta.",
+    "[calm] [warm] Para un estudiante de esa época, la historia no era un curso más: era la manera de responder una pregunta.",
     0.6
    ],
    [
-    "[curious] [softly] ¿El país estaba cambiando de verdad?",
+    "[calm] [warm] ¿El país estaba cambiando de verdad?",
     0.35
    ],
    [
-    "[thoughtful] [slowly] ¿O repetía lo de siempre?",
+    "[calm] [warm] ¿O repetía lo de siempre?",
     2.5
    ]
   ],
   "s04": [
    [
-    "[calm] [careful] Casi con seguridad fue en un curso de Franklin Pease donde leyó por primera vez a Fernand Braudel, un historiador francés.",
+    "[calm] [warm] Casi con seguridad fue en un curso de Franklin Pease donde leyó por primera vez a Fernand Braudel, un historiador francés.",
     1.0
    ],
    [
-    "[teacher] [clear] Braudel decía que la historia no corre a una sola velocidad.",
+    "[calm] [warm] Ese autor sostenía que la historia no corre a una sola velocidad.",
     0.6
    ],
    [
-    "[teacher] Arriba están los acontecimientos: los gobiernos, las guerras, las noticias.",
+    "[calm] [warm] Arriba van los acontecimientos: los gobiernos, las guerras, las noticias.",
     0.35
    ],
    [
-    "[light] Cambian rápido, como las olas.",
+    "[calm] [warm] Se mueven rápido, como las olas.",
     1.0
    ],
    [
-    "[calm] [teacher] Más abajo están la economía y la sociedad, que cambian despacio.",
+    "[calm] [warm] Debajo avanzan la economía y la sociedad, a un paso más lento.",
     1.0
    ],
    [
-    "[calm] [slowly] Y al fondo, la relación del hombre con su medio: la tierra, el clima.",
+    "[calm] [warm] Y en el fondo está la relación del hombre con su medio: la tierra, el clima.",
     0.35
    ],
    [
-    "[softly] [slowly] Casi no se mueve.",
+    "[calm] [warm] Eso casi no se mueve.",
     1.5
    ],
    [
-    "[calm] [warm] A esa historia lenta la llamó larga duración.",
+    "[calm] [warm] A esa historia lenta, Braudel la llamó larga duración.",
     2.0
    ],
    [
-    "[thoughtful] Quiroz se quedó con eso: aprendió a apreciar lo que persiste, las estructuras de la economía.",
+    "[calm] [warm] Quiroz se quedó con esa idea: aprendió a mirar lo que persiste, como las estructuras de la economía.",
     1.0
    ],
    [
-    "[serious] [measured] Hay cosas que no cambian aunque cambien los gobiernos.",
+    "[calm] [serious] Hay cosas que siguen igual aunque cambien los gobiernos.",
     1.5
    ],
    [
-    "[calm] [firm] Esa mirada larga es la de esta serie.",
+    "[calm] [serious] Esa mirada larga guía esta serie.",
     2.5
    ]
   ],
   "s05": [
    [
-    "[calm] [warm] Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso de la historia, dueño de una gran biblioteca en Lima.",
+    "[calm] [warm] Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso con una gran biblioteca en Lima.",
     0.8
    ],
    [
-    "[calm] Le sugirió mirar con más cuidado el siglo diecinueve.",
+    "[calm] [warm] Denegri le sugirió mirar con más cuidado el siglo diecinueve.",
     1.5
    ],
    [
-    "[teacher] [clear] Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono.",
+    "[calm] [warm] Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono.",
     0.6
    ],
    [
-    "[dry] [ironic] Cuando él estudiaba, los historiadores decían que esa riqueza se había derrochado en lujos.",
+    "[calm] [warm] En esos años, los historiadores decían que esa riqueza se había derrochado en lujos.",
     1.2
    ],
    [
-    "[calm] [storytelling] Quiroz siguió una deuda que el Estado decidió pagar con esa plata, en mil ochocientos cincuenta.",
+    "[calm] [serious] Quiroz siguió la deuda que el gobierno decidió pagar con el dinero del guano, en mil ochocientos cincuenta.",
     0.6
    ],
    [
-    "[serious] [low voice] Y encontró algo peor.",
+    "[calm] [serious] Y encontró algo peor.",
     0.6
    ],
    [
-    "[serious] [measured] Se había inflado el valor de la deuda para enriquecerse a costa del Estado.",
-    0.35
-   ],
-   [
-    "[serious] [restrained anger] Y adentro del mismo Estado había funcionarios cómplices.",
+    "[calm] [serious] Esa deuda se había inflado para que unos pocos se enriquecieran a costa del Estado, con funcionarios cómplices adentro.",
     1.2
    ],
    [
-    "[calm] [measured] Fue su tesis, en mil novecientos ochenta: su primer caso.",
-    0.8
-   ],
-   [
-    "[curious] [softly] ¿Adónde fue a parar esa plata?",
-    1.0
-   ],
-   [
-    "[calm] La respuesta vendrá cuando la serie llegue a mil ochocientos cincuenta.",
-    1.5
+    "[calm] [serious] Ese fue su primer caso: su tesis de mil novecientos ochenta.",
+    2.0
    ]
   ],
   "s06": [
    [
-    "[calm] [teacher] Un caso muestra cómo funciona.",
-    0.35
-   ],
-   [
-    "[clear] [firm] Para saber cuánto pesa, y si se repite, hay que contar.",
-    1.5
-   ],
-   [
-    "[calm] [storytelling] A comienzos de los ochenta, buena parte de los historiadores peruanos miraba a París.",
+    "[calm] [warm] Un caso muestra cómo funciona un robo.",
     0.5
    ],
    [
-    "[calm] Era la ciudad de Braudel, y ahí se habían formado sus propios profesores.",
+    "[calm] [warm] Para saber si se repite, y cuánto pesa, hay que contar.",
+    1.5
+   ],
+   [
+    "[calm] [warm] A comienzos de los ochenta, buena parte de los historiadores peruanos miraba a París.",
+    0.35
+   ],
+   [
+    "[calm] [warm] Era la ciudad de Braudel, y ahí se habían formado sus propios profesores.",
     0.9
    ],
    [
-    "[calm] [measured] Él se va a Nueva York, a la Universidad de Columbia.",
+    "[calm] [warm] Quiroz, en cambio, se fue a Nueva York, a la Universidad de Columbia.",
     1.8
    ],
    [
-    "[warm] Allí, el historiador Herbert Klein se fija en él y le ofrece una beca.",
+    "[calm] [warm] Allí, el historiador Herbert Klein le ofreció una beca.",
     0.8
    ],
    [
-    "[calm] [clear] Y Quiroz aprende historia cuantitativa: pensar el pasado con números, no solo con discursos.",
+    "[calm] [warm] Y aprendió historia cuantitativa: pensar el pasado con números, no solo con discursos.",
     1.5
    ],
    [
-    "[teacher] [light] Una de sus herramientas se llama regresión.",
+    "[calm] [warm] Una de sus herramientas se llama regresión.",
     0.35
    ],
    [
-    "[teacher] [clear] Imagina muchos puntos desordenados: cada uno, un dato.",
+    "[calm] [warm] Imagina muchos puntos desordenados: cada uno, un dato.",
     0.35
    ],
    [
-    "[light] [dry] A simple vista, solo ruido.",
+    "[calm] [warm] A simple vista, solo ruido.",
     0.6
    ],
    [
-    "[teacher] [clear] La regresión busca la línea que mejor pasa entre todos.",
+    "[calm] [warm] La regresión traza la línea que mejor pasa entre todos.",
     0.35
    ],
    [
-    "[clear] [measured] Si hay una tendencia, ayuda a verla, y dice cuánto pesa.",
+    "[calm] [warm] Si hay una tendencia, la deja ver y mide su fuerza.",
     1.5
    ],
    [
-    "[warm] [admiring] Con los años se vuelve, en palabras de Cueto, la máxima autoridad en la historia financiera peruana.",
+    "[calm] [warm] Con los años llegó a ser, en palabras de Cueto, la máxima autoridad en la historia financiera peruana.",
     1.0
    ],
    [
-    "[calm] [measured] Y sus ideas también se mueven: de aquel joven trotskista pasa a una postura liberal.",
+    "[calm] [warm] Sus ideas también cambiaron: de aquel joven trotskista pasó a una postura liberal.",
     1.2
    ],
    [
-    "[calm] [firm] Entonces ya sabía hacer las dos cosas: contar, y contrastar cada cifra con los documentos.",
+    "[calm] [warm] Así reunió las dos cosas: contar, y contrastar cada cifra con los documentos.",
     2.0
    ]
   ],
   "s07": [
    [
-    "[calm] [storytelling] Después del guano siguió encontrando escándalos.",
+    "[calm] [serious] Después del guano vinieron otros escándalos.",
     0.5
    ],
    [
-    "[serious] [clear] Y notó algo que escribió en el prefacio de su último libro: en el Perú, la corrupción no era algo esporádico, sino sistémico.",
+    "[calm] [serious] En el prefacio de su último libro escribió lo que fue viendo: en el Perú, la corrupción no era esporádica, sino sistémica.",
     1.5
    ],
    [
-    "[dry] [measured] La mayoría de los estudiosos la veía de otro modo: como algo anecdótico, y hasta de cierta utilidad.",
+    "[calm] [serious] La mayoría de los estudiosos pensaba otra cosa: que era anecdótica, y hasta útil en cierta medida.",
     1.0
    ],
    [
-    "[calm] [measured] En mil novecientos noventa y cinco encontró estudios nuevos sobre cuánto daña la corrupción al crecimiento.",
+    "[calm] [serious] En mil novecientos noventa y cinco leyó estudios nuevos sobre el daño que la corrupción le hace al crecimiento.",
     1.2
    ],
    [
-    "[curious] [measured] En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio?",
+    "[calm] [serious] En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio?",
     0.5
    ],
    [
-    "[warm] [softly] Salió en un libro de homenaje a Félix Denegri Luna, el que le había dicho que mirara el siglo diecinueve.",
+    "[calm] [serious] Apareció en un libro de homenaje a Félix Denegri Luna, el mismo que le había señalado el siglo diecinueve.",
     1.0
    ],
    [
-    "[serious] [measured] Ese mismo año cayó el régimen de Fujimori y Montesinos, y su caída dejó abundantes pruebas.",
+    "[calm] [serious] Ese mismo año cayó el régimen de Fujimori y Montesinos, y dejó abundantes pruebas.",
     1.5
    ],
    [
-    "[firm] [clear] Con todo eso le sacó la cuenta al Perú, década por década, desde la colonia hasta el año dos mil.",
+    "[calm] [serious] Con todo ese material calculó la corrupción del Perú década por década, desde la colonia hasta el año dos mil.",
     1.0
    ],
    [
-    "[serious] [measured] Encontró épocas de corrupción moderada, alta y muy alta.",
+    "[calm] [serious] Halló épocas de corrupción moderada, alta y muy alta.",
     1.0
    ],
    [
-    "[serious] [low voice] [slowly] Ninguna de corrupción baja.",
+    "[serious] [softly] Ninguna de corrupción baja.",
     2.0
    ],
    [
-    "[quietly] [slowly] Ni una, en toda la historia que estudió.",
+    "[serious] [softly] Ni una, en toda la historia que estudió.",
     1.5
    ],
    [
-    "[calm] [measured] Y en esa cuenta está el régimen contra el que militó de estudiante.",
+    "[calm] [serious] En esa cuenta también aparece el régimen contra el que militó de estudiante.",
     1.0
    ],
    [
-    "[calm] [even] Décadas después, lo midió con la misma vara que a los demás.",
+    "[calm] [serious] Décadas después, lo midió con la misma vara que a los demás.",
     0.6
    ],
    [
-    "[serious] [fair] Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta.",
+    "[calm] [serious] Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta.",
     1.2
    ],
    [
-    "[serious] [measured] Y no es el único pico: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato tardío al gobierno de Fujimori.",
+    "[calm] [serious] Y no está solo: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato tardío al gobierno de Fujimori.",
     1.2
    ],
    [
-    "[calm] [careful] Él mismo llamó a sus cálculos estimados preliminares, sujetos a revisión.",
+    "[calm] [serious] Él mismo presentó esas cifras como estimados preliminares, sujetos a revisión.",
     1.2
    ],
    [
-    "[thoughtful] Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta.",
+    "[calm] [serious] Entonces, la pregunta de mil novecientos setenta y cuatro ya tenía respuesta.",
     0.6
    ],
    [
-    "[serious] [low voice] Los gobiernos cambiaban, y la corrupción subía y bajaba, pero nunca llegó a ser baja.",
+    "[serious] [softly] Los gobiernos cambiaban y la corrupción subía o retrocedía, pero nunca llegó a niveles bajos.",
     2.0
    ]
   ],
   "s08": [
    [
-    "[serious] [clear] La pregunta de esta serie es esa: por qué, si cambian los gobiernos, la corrupción nunca llega a ser baja.",
+    "[calm] [serious] De ahí nace la pregunta de esta serie: ¿por qué el Perú nunca logró controlarla?",
     1.5
    ],
    [
-    "[calm] [teacher] Para responderla, la serie sigue su libro en orden, desde mil setecientos cincuenta.",
+    "[calm] [warm] Para responderla, seguiremos su libro en orden, desde mil setecientos cincuenta.",
     0.6
    ],
    [
-    "[clear] [teacher] Y lo corta en tramos según lo que se repartía en cada época: el botín.",
+    "[calm] [warm] Lo dividimos en tramos, según lo que se repartía en cada época: el botín.",
     0.8
    ],
    [
-    "[calm] [measured] La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil.",
+    "[calm] [warm] La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil.",
     1.2
    ],
    [
-    "[firm] Un tramo por botín.",
-    1.2
-   ],
-   [
-    "[clear] [measured] Cada tramo trae su cuenta: la cifra que Quiroz calculó para esa época.",
+    "[calm] [warm] Cada tramo trae la cifra que Quiroz calculó para sus años.",
     0.8
    ],
    [
-    "[calm] [light] Cómo la sacó, lo vemos en el primer episodio.",
-    1.0
-   ],
-   [
-    "[calm] [warm] Y en cada capítulo de su libro hay alguien que denunció.",
+    "[calm] [warm] Y en cada capítulo de su libro aparece alguien que denunció.",
     0.5
    ],
    [
-    "[warm] [firm] Quiroz lo contó desde ellos, y nosotros también.",
+    "[calm] [warm] Quiroz contó cada etapa desde esos denunciantes, y así la contaremos nosotros.",
     1.0
    ],
    [
-    "[clear] [measured] En cada tramo, las preguntas son las mismas: desde cuándo, quiénes, cómo, cuánto.",
+    "[calm] [warm] En cada video responderemos cinco preguntas: desde cuándo, quiénes, cómo, cuánto.",
     0.5
    ],
    [
-    "[serious] [low voice] Y si castigaron a alguien.",
+    "[calm] [serious] Y si hubo castigo.",
     1.5
    ],
    [
-    "[softly] [warm] Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo.",
+    "[serious] [softly] Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo.",
     0.5
    ],
    [
-    "[softly] [sad] Escribió que únicamente nos quedaba leer y estudiar sus publicaciones.",
+    "[serious] [softly] Escribió que solo nos quedaba leer y estudiar sus publicaciones.",
     1.0
    ],
    [
-    "[calm] [firm] Eso vamos a hacer.",
+    "[calm] [warm] Eso haremos.",
     1.5
    ]
   ],
   "s09": [
    [
-    "[calm] [storytelling] El libro empieza con un marino español que llega a Huancavelica en mil setecientos cincuenta y ocho.",
+    "[calm] [warm] El libro empieza en Huancavelica, en mil setecientos cincuenta y ocho.",
     0.6
    ],
    [
-    "[calm] [clear] Ahí estaba la única mina importante de mercurio de América, y ese mercurio servía para refinar la plata.",
+    "[calm] [warm] Ahí estaba la única mina importante de mercurio de América, un metal fundamental para refinar la plata.",
     1.0
    ],
    [
-    "[calm] [measured] El marino, Antonio de Ulloa, venía a gobernar la provincia y a vigilar la mina.",
+    "[calm] [warm] Ese año llega a gobernar la provincia un marino español, Antonio de Ulloa.",
     1.0
    ],
    [
@@ -447,7 +427,7 @@
     0.5
    ],
    [
-    "[quietly] [slowly] Y perdió.",
+    "[serious] [softly] Y perdió.",
     2.0
    ]
   ],
