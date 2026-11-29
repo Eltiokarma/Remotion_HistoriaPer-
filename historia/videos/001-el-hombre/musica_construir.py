@@ -45,9 +45,13 @@ for s, fuentes in PLAN.items():
     args = []
     for f in ins:
         args += ["-i", str(f)]
-    fc, cadena = "", "[0]"
+    # las pistas de la biblioteca traen silencios hechos para los cortes de la versión anterior (Braudel empezaba con 10 s
+    # mudos; la de la cuenta, con un hueco de 4,5 s): se quitan antes de unir, para que no quede ningún vacío
+    SIN_SILENCIO = "silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.5:stop_threshold=-45dB"
+    fc = "".join(f"[{i}]{SIN_SILENCIO}[s{i}];" for i in range(len(ins)))
+    cadena = "[s0]"
     for i in range(1, len(ins)):
-        fc += f"{cadena}[{i}]acrossfade=d=3:c1=tri:c2=tri[x{i}];"
+        fc += f"{cadena}[s{i}]acrossfade=d=3:c1=tri:c2=tri[x{i}];"
         cadena = f"[x{i}]"
     fc += f"{cadena}atrim=0:{L:.2f},afade=t=in:d=1.0,afade=t=out:st={L - 0.8:.2f}:d=0.8"
     out = PUB / "001-el-hombre" / "musica" / f"{s}-p6.mp3"
