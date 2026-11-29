@@ -24,6 +24,7 @@ import * as CirculosCorruptos from './CirculosCorruptos/esquema';
 import * as Denunciantes from './Denunciantes/esquema';
 import * as Marcador from './Marcador/esquema';
 import * as Gancho from './Gancho/esquema';
+import * as Mesa from './Mesa/esquema';
 
 export const CATALOGO = {
   DiasYManuscrito,
@@ -43,6 +44,7 @@ export const CATALOGO = {
   Denunciantes,
   Marcador,
   Gancho,
+  Mesa,
 } as const;
 
 export type NombreEscena = keyof typeof CATALOGO;

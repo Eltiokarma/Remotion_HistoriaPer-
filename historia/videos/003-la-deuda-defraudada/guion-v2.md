@@ -46,7 +46,7 @@ Primero el golpe (DIRECCION_DE_VIDEO §2.5): dos cifras con fuente, la paradoja 
 **VO:**
 En mil ochocientos cincuenta y uno, el Estado peruano reconocía una deuda de unos cinco millones de pesos con sus propios ciudadanos. [PAUSA 0,8s] Un año después, la cuenta llegaba a veinticuatro millones: casi cinco veces la cifra anterior. [PAUSA 1,2s]
 
-Y eso pasó justo cuando el país, por fin, tenía con qué pagar: el guano. [PAUSA 1s]
+Y eso pasó justo cuando el país tenía, al fin, una riqueza con qué cubrirla: el guano. [PAUSA 1s]
 
 ¿Cómo se infla la deuda de un país que, por fin, puede pagarla? [PAUSA 1,5s] La respuesta quedó escrita en expedientes, vales y cartas con firma. [PAUSA 2s]
 
@@ -74,7 +74,7 @@ Perú, hacia mil ochocientos cincuenta. Han pasado casi treinta años desde la i
 
 Frente a Pisco están las islas de Chincha, cubiertas de guano. Como vimos en el episodio anterior, en Gran Bretaña lo compran como abono. [PAUSA 1s]
 
-Sacarlo exige mucho trabajo. En las islas hay jornaleros libres, pero también presos, personas esclavizadas y trabajadores chinos sometidos a trabajo forzoso. [PAUSA 2s: el cargamento sube al barco, sin voz]
+Sacarlo exige muchos brazos. En las islas hay jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso. [PAUSA 2s: el cargamento sube al barco, sin voz]
 
 Con la plata del guano, el Estado ya había arreglado su deuda de Londres. Ahora podía atender la de adentro: lo que les debía a sus propios ciudadanos desde la guerra de independencia, y a veces desde la colonia. [PAUSA 1s]
 
@@ -82,11 +82,11 @@ Esa deuda tenía orígenes distintos. Un comerciante, por ejemplo, le había pre
 
 En mil ochocientos cincuenta, durante el gobierno de Castilla, se dio una ley para ordenarla: revisar cada reclamo, decidir cuánto valía y empezar a pagarlo. A esa operación se le llamó consolidación. [PAUSA 1s]
 
-Cuando un reclamo se aprobaba, el acreedor recibía un vale: un papel en el que el Estado se comprometía a pagarle esa suma, con intereses. [PAUSA 0,6s] No era plata en la mano, sino una promesa de pago, y esa promesa se podía vender. [PAUSA 1,2s]
+Cuando un reclamo se aprobaba, el acreedor recibía un vale: un papel en el que el Estado se comprometía a devolverle esa suma, con intereses. [PAUSA 0,6s] No era plata en la mano, sino una promesa de pago, y esa promesa se podía vender. [PAUSA 1,2s]
 
-Antes de mil ochocientos cincuenta, muchos de esos reclamos viejos casi no valían nada. [PAUSA 0,6s] Pero desde fines de los años cuarenta, antes incluso de la ley, algunos ya se iban garantizando con vales. [PAUSA 1,2s]
+Antes de mil ochocientos cincuenta, muchos de esos reclamos viejos casi no valían nada. [PAUSA 0,6s] Pero desde fines de los años cuarenta, cuando aún no había ley, algunos ya se iban garantizando con vales. [PAUSA 1,2s]
 
-En mil ochocientos cincuenta y uno llegó a la presidencia José Rufino Echenique. Era uno de los oficiales premiados del episodio anterior. [PAUSA 1s] Según Quiroz, había gastado en ganar la elección mucho más de lo que podía ganar como presidente. [PAUSA 0,6s] Y según un diplomático estadounidense, las casas del guano buscaban asegurarse la influencia del nuevo presidente con préstamos personales. [PAUSA 1,2s]
+En mil ochocientos cincuenta y uno llegó a la presidencia José Rufino Echenique. Era uno de los oficiales premiados del episodio anterior. [PAUSA 1s] Según Quiroz, había gastado en la campaña mucho más de lo que podía ganar como presidente. [PAUSA 0,6s] Y según un diplomático estadounidense, las casas del guano buscaban asegurarse su influencia con préstamos personales. [PAUSA 1,2s]
 
 Entonces, había reclamos viejos, una ley para pagarlos, vales que se vendían y un presidente que las casas del guano querían de su lado. [PAUSA 2s]
 
@@ -116,17 +116,17 @@ La segunda mitad de la antigua ESC 2, con la definición de corrupción de Quiro
 **Cambio:** de «pagar las deudas es una buena idea» a «una buena idea con dos huecos, y lo que entró por ellos tiene un nombre: corrupción».
 
 **VO:**
-La idea de la consolidación era buena, y Quiroz lo reconoce: un Estado que paga lo que debe recupera la confianza de quienes podrían prestarle. Para él, la consolidación fue un fundamento del crédito público moderno en el Perú. [PAUSA 1,2s]
+La idea de la consolidación era buena, y Quiroz lo reconoce: un Estado que paga lo que debe recupera la confianza de quienes podrían prestarle. Para él, fue un fundamento del crédito público moderno en el Perú. [PAUSA 1,2s]
 
-Pero la ley tenía dos huecos, según Quiroz. No tenía reglas claras para los reclamos mal sustentados, ni para vender o traspasar un vale. [PAUSA 1s]
+Pero la ley tenía dos huecos, según Quiroz. Le faltaban reglas claras para los reclamos mal sustentados y para vender o traspasar un vale. [PAUSA 1s]
 
-Por esos huecos entró el negocio. Los especuladores compraban reclamos viejos muy barato y luego negociaban que el Estado los reconociera por un valor muchas veces mayor. [PAUSA 1s]
+Por esos huecos entró el negocio. Los especuladores compraban reclamos viejos muy barato y luego gestionaban que el Estado los reconociera por un valor muchas veces mayor. [PAUSA 1s]
 
-Para lograrlo había ayuda. Algunos capitalistas movían los expedientes a cambio de comisiones, y algunos funcionarios prometían un reconocimiento privilegiado a cambio de participaciones y comisiones ilegales. [PAUSA 0,6s] También se falsificaron documentos y firmas, y se sobornó a empleados del gobierno. [PAUSA 1s]
+Para lograrlo había ayuda. Algunos capitalistas movían los expedientes por encargo, y ciertos funcionarios prometían un reconocimiento privilegiado a cambio de participaciones y comisiones ilegales. [PAUSA 0,6s] También se falsificaron documentos y firmas, y se sobornó a empleados del gobierno. [PAUSA 1s]
 
 Entonces, un reclamo podía pasar por cuatro manos: alguien vende barato, otro compra, un tercero mueve el expediente y un funcionario lo aprueba. [PAUSA 2,5s]
 
-A eso Quiroz le da un nombre preciso. Para él, la corrupción es el mal uso del poder público por camarillas de funcionarios, coludidas con intereses privados. [PAUSA 0,6s] Buscan ventajas económicas o políticas: desvían recursos públicos y tuercen las políticas del Estado y sus instituciones, contra el desarrollo de la sociedad. [PAUSA 1s] No es solo el tosco saqueo de los fondos públicos, como se suele creer. [PAUSA 1,2s]
+A eso Quiroz le da un nombre preciso. Para él, la corrupción es el mal uso del poder público por camarillas de funcionarios, coludidas con intereses privados. [PAUSA 0,6s] Buscan ventajas económicas o de poder: desvían recursos del Estado y tuercen sus normas e instituciones, contra el desarrollo de la sociedad. [PAUSA 1s] No es solo el tosco saqueo de los fondos públicos, como se suele creer. [PAUSA 1,2s]
 
 **Imagen:**
 - Con «La idea era buena»: un comerciante vuelve a acercarse al edificio del Estado, `natural`. Es el «crédito público» de la versión aprobada.
@@ -156,15 +156,15 @@ Storyboard 3A a 3F. El dato más fuerte del episodio y el único silencio. El te
 **Cambio:** de «así funcionaba» a «así se aprobó un reclamo que el presidente había dado por vencido».
 
 **VO:**
-Un expediente muestra con nombres y cifras dos de las cuatro manos: el intermediario y el funcionario. [PAUSA 0,6s] Ignacia Novoa de Arredondo reclamaba el valor de una hacienda expropiada. Entre sus bienes contaba a quinientas personas esclavizadas, y además pedía lo que la hacienda habría dejado de ganar durante treinta y dos años. [PAUSA 1s] En el Perú de entonces, la esclavitud era legal: se abolió unos años después. [PAUSA 1,5s]
+Un expediente muestra con nombres y cifras dos de las cuatro manos: el intermediario y el funcionario. [PAUSA 0,6s] Ignacia Novoa de Arredondo reclamaba el valor de una hacienda expropiada. Entre sus bienes contaba a quinientas personas esclavizadas, y además pedía lo que la propiedad habría dejado de ganar durante treinta y dos años. [PAUSA 1s] En el Perú de entonces, la esclavitud era legal: se abolió unos años después. [PAUSA 1,5s]
 
-Su intermediario era Domingo Elías, uno de los capitalistas más importantes del país. Gestionaba el reclamo a cambio de una comisión, en un acuerdo que Quiroz considera legítimo. Y no era el único reclamo que movía. [PAUSA 0,6s] En mil ochocientos cincuenta y dos intentó que el gobierno lo aprobara por quinientos mil a seiscientos mil pesos. Para sí esperaba doscientos mil. [PAUSA 1s]
+Su intermediario era Domingo Elías, uno de los capitalistas más importantes del país. Gestionaba el reclamo a cambio de una comisión, en un acuerdo que Quiroz considera legítimo. Y no era el único expediente que movía. [PAUSA 0,6s] En mil ochocientos cincuenta y dos intentó que el gobierno lo aprobara por quinientos mil a seiscientos mil pesos. Para sí esperaba doscientos mil. [PAUSA 1s]
 
 El presidente Echenique respondió que el reclamo estaba fuera de plazo. [PAUSA 1,5s]
 
-Días después, el reclamo se aprobó. [PAUSA 0,8s] Por novecientos cuarenta y ocho mil quinientos pesos en vales. [SILENCIO 2s] Era mucho más de lo que había pedido el propio Elías: de una vez y media a casi el doble. [PAUSA 1s]
+Días después, se aprobó. [PAUSA 0,8s] Por novecientos cuarenta y ocho mil quinientos pesos en vales. [SILENCIO 2s] Era mucho más de lo que había pedido el propio Elías: de una vez y media a casi el doble. [PAUSA 1s]
 
-Según Quiroz, se aprobó gracias a la participación directa del ministro de Guerra, Juan Crisóstomo Torrico. [PAUSA 0,6s] Torrico le aseguró a Novoa que el reclamo solamente podía aprobarse con su intervención. [PAUSA 1s] Y Quiroz anota que Novoa probablemente recibió alrededor de ciento ochenta mil pesos, también en vales. [PAUSA 2s]
+Según Quiroz, eso fue posible gracias a la participación directa del ministro de Guerra, Juan Crisóstomo Torrico. [PAUSA 0,6s] Torrico le aseguró a Novoa que el reclamo solamente podía aprobarse con su intervención. [PAUSA 1s] Y Quiroz anota que ella probablemente recibió alrededor de ciento ochenta mil pesos, también en vales. [PAUSA 2s]
 
 No sabemos adónde fue cada peso de la diferencia. Lo que sí documenta Quiroz es quién dijo que el reclamo estaba fuera de plazo, quién intervino después y cuánto se terminó aprobando. [PAUSA 2s]
 
@@ -191,11 +191,11 @@ Escena nueva de la estructura v2. Responde «¿quiénes?» con las cartas de La 
 **VO:**
 Novoa no fue un caso aislado. [PAUSA 0,6s] En enero de mil ochocientos cincuenta y dos, el mariscal La Fuente, el del episodio anterior, le escribió al ministro de Hacienda, Manuel de Mendiburu. [PAUSA 0,6s] Le pedía firmar unos vales que estaban a nombre de otras dos personas. [PAUSA 0,6s] Y le decía: «Me haría usted un distinguido servicio si usted me los firmara de preferencia». [PAUSA 1,2s]
 
-En junio le volvió a escribir por el resto de ese expediente, que había salido con la firma de uno de ellos. [PAUSA 0,6s] Esta vez le decía: «Estos cuarenta mil y pico de pesos me pertenecen a mí exclusivamente». [PAUSA 1s] Es decir, los vales iban a nombre de otros, y él mismo decía que eran suyos. [PAUSA 1,5s]
+En junio le volvió a escribir por el resto de ese expediente, que había salido con la firma de uno de ellos. [PAUSA 0,6s] Esta vez fue más directo: «Estos cuarenta mil y pico de pesos me pertenecen a mí exclusivamente». [PAUSA 1s] Los vales iban a nombre de otros, y él mismo afirmaba que eran suyos. [PAUSA 1,5s]
 
 Entre los coroneles que cobraron, Felipe Coz recibió vales por más de setecientos mil pesos: el quinto monto más grande. [PAUSA 1,2s]
 
-La familia también cobró. Pío Tristán, el suegro de Echenique, de pronto se vio metido en tratos que le rindieron ciento veinticuatro mil pesos en vales, según Quiroz. [PAUSA 1,5s]
+La familia tampoco se quedó fuera. Pío Tristán, el suegro de Echenique, de pronto se vio metido en tratos que le rindieron ciento veinticuatro mil pesos en vales, según Quiroz. [PAUSA 1,5s]
 
 En mil ochocientos cincuenta y cinco, un grabado de Lima dibujó así a Torrico: en una carroza tirada por gallinazos, fumando un cigarro carísimo. [PAUSA 1s] Según Quiroz, ese cigarro representa los millones de pesos repartidos en la consolidación. [PAUSA 1,5s]
 
@@ -227,11 +227,11 @@ Planos 4.1 y 4.2 del animatic A8 (la pila crece y recibe nombre), con el párraf
 **Cambio:** de «algunos casos» a «la deuda se multiplicó casi por cinco, y la red recibió su nombre».
 
 **VO:**
-Quiroz anota que los expedientes más fraudulentos pasaron en los meses anteriores a dos plazos: junio y octubre de mil ochocientos cincuenta y dos. [PAUSA 1s] Así la deuda pasó de cinco a veinticuatro millones de pesos. Esos millones eran deuda reconocida en vales, que el Estado tendría que pagar después. [PAUSA 0,8s] Y no toda la diferencia fue fraude: para saberlo, hay que abrir los expedientes uno por uno. [PAUSA 1,2s]
+Quiroz anota que los expedientes más fraudulentos pasaron en los meses anteriores a dos plazos: junio y octubre de mil ochocientos cincuenta y dos. [PAUSA 1s] Así la deuda saltó de cinco a veinticuatro millones de pesos. Eran millones reconocidos en vales, que el Estado tendría que pagar después. [PAUSA 0,8s] Y no toda la diferencia fue fraude: para saberlo, hay que abrir los expedientes uno por uno. [PAUSA 1,2s]
 
 Quiroz estudió la documentación oficial de la consolidación. Estima que aproximadamente el dieciséis por ciento de esa deuda fue directamente a funcionarios venales y a sus secuaces. [PAUSA 1,5s]
 
-Los vales terminaron concentrados en pocas manos. Según Quiroz, la red que se benefició reunía a varias docenas de personas, y en la época les dieron nombres. [PAUSA 1s] Les decían los consolidados. [PAUSA 2,5s] La palabra que nombraba una forma de pagar las deudas del Estado terminó nombrando a las personas vinculadas con el robo político. [PAUSA 2s]
+Los vales terminaron concentrados en pocas manos. Según Quiroz, la red que se benefició reunía a varias docenas de personas, y en la época le dieron un nombre. [PAUSA 1s] Les decían los consolidados. [PAUSA 2,5s] La palabra que designaba una forma de pagar las deudas del Estado terminó señalando a las personas vinculadas con el robo político. [PAUSA 2s]
 
 Entonces, la deuda creció casi cinco veces en un año, y una parte de esos vales fue a parar a los consolidados. [PAUSA 2s]
 
@@ -257,7 +257,7 @@ Responde «¿impunes?» para 1852: nadie los iba a parar desde el gobierno. La r
 **Cambio:** de «alguien tendría que pararlos» a «el presidente decía que había beneficiado a miles de familias, y la cuenta dice lo contrario».
 
 **VO:**
-En mil ochocientos cincuenta y dos, nadie iba a pararlos desde el gobierno. Según Quiroz, Echenique y la mayoría de sus ministros encabezaban intereses que buscaban beneficios ilícitos. [PAUSA 1s] Y Echenique, ya caído, todavía defendió la consolidación por escrito. [PAUSA 0,6s] Según Quiroz, sostenía que, a pesar de la especulación, miles de familias se habían beneficiado con ella. [PAUSA 1,2s]
+En mil ochocientos cincuenta y dos, nadie iba a pararlos desde el gobierno. Echenique y la mayoría de sus ministros, dice Quiroz, encabezaban intereses que buscaban beneficios ilícitos. [PAUSA 1s] Y el mismo Echenique, ya caído, defendió la consolidación por escrito. [PAUSA 0,6s] Sostenía que, a pesar de la especulación, miles de familias se habían beneficiado con ella. [PAUSA 1,2s]
 
 Quiroz lo llama una cínica pretensión, y le responde con los expedientes. La mayoría de los reclamantes originales quedaron fuera, igual que los pequeños inversionistas que habrían podido participar. [PAUSA 1,5s]
 
@@ -292,9 +292,9 @@ Cierra dos hilos de la serie (la pregunta del Prólogo y la tesis de Quiroz) y a
 <!-- bucle: ¿qué iba a hacer Mendiburu en Londres con los vales? Se responde en el Ep. 4. -->
 
 **VO:**
-Al comienzo de esta serie nos preguntamos adónde fue a parar la plata del guano. [PAUSA 1s] Esa pregunta también estuvo detrás de la tesis de Alfonso Quiroz. [PAUSA 0,6s] Según el historiador Marcos Cueto, Quiroz quería comprobar si la riqueza del guano se había derrochado en lujos, como decían los historiadores de entonces. [PAUSA 0,8s] Encontró otra cosa: algunos habían exagerado el valor de la deuda para enriquecerse a costa del Estado. [PAUSA 1s] Presentó su tesis en mil novecientos ochenta, y siete años después la publicó como libro. Se llama *La deuda defraudada*, como este episodio. [PAUSA 2s]
+Al comienzo de esta serie nos preguntamos adónde fue a parar la plata del guano. [PAUSA 1s] Esa pregunta también estuvo detrás de la tesis de Alfonso Quiroz. [PAUSA 0,6s] Según el historiador Marcos Cueto, Quiroz quería comprobar si la riqueza del guano se había derrochado en lujos, como sostenían los estudios de entonces. [PAUSA 0,8s] Encontró otra cosa: algunos habían exagerado el valor de la deuda para enriquecerse a costa del Estado. [PAUSA 1s] Presentó su tesis en mil novecientos ochenta, y siete años después la publicó como libro. Se llama *La deuda defraudada*, como este episodio. [PAUSA 2s]
 
-Pero la historia de estos vales no terminó en Lima. [PAUSA 0,6s] En septiembre de mil ochocientos cincuenta y dos, Echenique escribió una carta de recomendación para la casa Murrieta, de Londres. Era la misma casa del arreglo de mil ochocientos cuarenta y nueve. [PAUSA 0,6s] La carta recomendaba a Mendiburu. Al año siguiente, Echenique lo envió a Londres con dos encargos. [PAUSA 0,8s] Uno era volver a negociar ese arreglo. El otro tenía que ver con los vales. [PAUSA 2,5s]
+Pero la historia de estos vales no terminó en Lima. [PAUSA 0,6s] En septiembre de mil ochocientos cincuenta y dos, Echenique escribió una carta para la casa Murrieta, de Londres: la misma del arreglo de mil ochocientos cuarenta y nueve. [PAUSA 0,6s] En ella recomendaba a Mendiburu. Al año siguiente, lo envió a Inglaterra con dos encargos. [PAUSA 0,8s] Uno era volver a negociar ese arreglo. El otro tenía que ver con los vales. [PAUSA 2,5s]
 
 **Imagen:**
 - «Al comienzo de esta serie»: la tarjeta del Prólogo vuelve, chica: `¿ADÓNDE FUE A PARAR ESA PLATA?`. La cámara baja de la pila de vales a las pruebas de imprenta del libro, `solemne`: es el círculo con el gancho.
@@ -495,3 +495,31 @@ Por escena, después: ESC 0, 30 s · ESC 1, 1 min 58 s · ESC 2, 1 min 18 s · E
 Con la velocidad medida en `guion.md` que usó el Escribano (unas 3 palabras por segundo, pausas incluidas), el ahorro es el mismo que él calculó, unos 53 s, y el episodio queda en unos 8 min 45 s. Las dos cuentas se acercarán cuando se mida la voz provisional.
 
 **Las medias del Escribano.** El acta no dejó medias abiertas: aplicó las 15. Los recortes cierran dos de los asuntos que dejó para Gerson: el n.º 1 (los recortes de la decisión 17) y, de paso, el hallazgo 7, porque el párrafo de los tres adjetivos, que era el más débil en la verdad, ya no está. También bajan las atribuciones del n.º 3: «según Quiroz» pasa de 10 a 9 y «Quiroz», de 24 a 21. Siguen abiertos los n.º 2 (la exageración del engranaje), 4, 5 y 6.
+
+## Reescritura para el oído (29 de noviembre de 2026)
+
+Antes de generar la voz se aplicaron las reglas que Gerson fijó al revisar el Prólogo: ninguna palabra ni verbo repetido en dos oraciones seguidas, nada que se preste a doble sentido y emoción pareja. No cambia ningún dato ni ninguna cita.
+
+| ESC | Antes | Ahora | Por qué |
+|---|---|---|---|
+| 0 | «por fin, tenía con qué pagar» | «tenía, al fin, una riqueza con qué cubrirla» | la pregunta siguiente repite «por fin» y «pagarla» |
+| 1 | «mucho trabajo… trabajadores chinos… trabajo forzoso» | «muchos brazos… inmigrantes chinos… trabajo forzoso» | tres veces «trabajo» en dos oraciones |
+| 1 | «pagarle esa suma» | «devolverle esa suma» | «pagarlo» y «pago» al lado |
+| 1 | «antes incluso de la ley» | «cuando aún no había ley» | «Antes de 1850» en la oración anterior |
+| 1 | «gastado en ganar la elección… podía ganar» | «gastado en la campaña… podía ganar» | «ganar» dos veces |
+| 1 | «la influencia del nuevo presidente» | «su influencia» | «presidencia», «presidente», «presidente» en tres oraciones |
+| 2 | «la consolidación fue» | «fue» | «consolidación» en la oración anterior |
+| 2 | «No tenía reglas» | «Le faltaban reglas» | «tenía dos huecos» antes |
+| 2 | «negociaban» | «gestionaban» | «el negocio» antes |
+| 2 | «a cambio de comisiones, y algunos funcionarios» | «por encargo, y ciertos funcionarios» | «a cambio de», «comisiones» y «algunos» dos veces en la misma oración |
+| 2 | «ventajas económicas o políticas… tuercen las políticas del Estado» | «ventajas económicas o de poder… tuercen sus normas e instituciones» | «políticas» dos veces; la definición textual de la p. 38 sigue en pantalla |
+| 3 | «lo que la hacienda habría dejado de ganar» | «lo que la propiedad…» | «hacienda» en la oración anterior |
+| 3 | «el único reclamo que movía» / «el reclamo se aprobó» / «se aprobó gracias» | «el único expediente» / «se aprobó» / «eso fue posible gracias» | «reclamo» y «se aprobó» seguidos |
+| 3 | «que Novoa probablemente recibió» | «que ella…» | «a Novoa» en la oración anterior |
+| 4 | «Esta vez le decía… Es decir… decía que eran suyos» | «Esta vez fue más directo… Los vales… afirmaba que eran suyos» | «decir» tres veces |
+| 4 | «La familia también cobró» | «La familia tampoco se quedó fuera» | «cobraron» en la oración anterior |
+| 5 | «pasaron… pasó… Esos millones eran deuda» | «pasaron… saltó… Eran millones reconocidos» | «pasar» y «deuda» seguidos |
+| 5 | «les dieron nombres… nombraba… nombrando» | «le dieron un nombre… designaba… señalando» | «nombre» tres veces |
+| 6 | «Según Quiroz, Echenique… Y Echenique… Según Quiroz, sostenía» | «Echenique…, dice Quiroz,… Y el mismo Echenique… Sostenía» | «Echenique» y «según Quiroz» dos veces; la fuente (Q, p. 173) va en pantalla |
+| 7 | «el historiador… los historiadores» | «el historiador… los estudios» | repetición |
+| 7 | «carta de recomendación… la misma casa… La carta recomendaba… Echenique lo envió a Londres» | «carta para la casa Murrieta, de Londres: la misma del arreglo… En ella recomendaba… lo envió a Inglaterra» | «casa», «carta», «recomendar», «Echenique» y «Londres» repetidos |

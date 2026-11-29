@@ -1,6 +1,6 @@
 {
  "s00": {
-  "duracion": 60.62,
+  "duracion": 36.8,
   "frases": [
    {
     "desde": 0.3,
@@ -9,43 +9,28 @@
    },
    {
     "desde": 9.56,
-    "hasta": 16.1,
-    "texto": "Un año después, la cuenta llegaba a veinticuatro millones: casi cinco veces la de un año antes."
+    "hasta": 15.33,
+    "texto": "Un año después, la cuenta llegaba a veinticuatro millones: casi cinco veces la cifra anterior."
    },
    {
-    "desde": 17.3,
-    "hasta": 22.3,
-    "texto": "Años más tarde, una junta del propio Estado revisó a fondo esa deuda."
+    "desde": 16.53,
+    "hasta": 23.07,
+    "texto": "Y eso pasó justo cuando el país tenía, al fin, una riqueza con qué cubrirla: el guano."
    },
    {
-    "desde": 22.65,
-    "hasta": 29.57,
-    "texto": "Encontró más de doce millones en expedientes irregulares o ilegales: más de la mitad de toda esa deuda."
+    "desde": 24.07,
+    "hasta": 29.07,
+    "texto": "¿Cómo se infla la deuda de un país que, por fin, puede pagarla?"
    },
    {
-    "desde": 30.77,
-    "hasta": 40.39,
-    "texto": "Y en mil ochocientos cincuenta y siete, una ley volvió a dejar circular los títulos de esa deuda, también los que la junta había marcado."
-   },
-   {
-    "desde": 41.89,
-    "hasta": 44.97,
-    "texto": "¿Cómo se infla la deuda de un país?"
-   },
-   {
-    "desde": 45.97,
-    "hasta": 52.12,
-    "texto": "Los historiadores de su tiempo decían que la riqueza del guano se había derrochado en lujos."
-   },
-   {
-    "desde": 52.47,
-    "hasta": 58.62,
-    "texto": "Alfonso Quiroz quiso comprobarlo en su primera investigación, y encontró que la deuda se había inflado."
+    "desde": 30.57,
+    "hasta": 34.8,
+    "texto": "La respuesta quedó escrita en expedientes, vales y cartas con firma."
    }
   ]
  },
  "s01": {
-  "duracion": 55.49,
+  "duracion": 142.55,
   "frases": [
    {
     "desde": 0.3,
@@ -59,518 +44,533 @@
    },
    {
     "desde": 8.19,
-    "hasta": 16.27,
-    "texto": "Frente a Pisco están las islas de Chincha, cubiertas de guano: el excremento de las aves marinas, acumulado sobre la roca."
+    "hasta": 12.42,
+    "texto": "Frente a Pisco están las islas de Chincha, cubiertas de guano."
    },
    {
-    "desde": 16.87,
-    "hasta": 20.71,
-    "texto": "En Gran Bretaña lo compran como abono para los campos."
+    "desde": 12.77,
+    "hasta": 17.77,
+    "texto": "Como vimos en el episodio anterior, en Gran Bretaña lo compran como abono."
    },
    {
-    "desde": 21.71,
-    "hasta": 23.25,
-    "texto": "Sacarlo exige mucho trabajo."
+    "desde": 18.77,
+    "hasta": 20.31,
+    "texto": "Sacarlo exige muchos brazos."
    },
    {
-    "desde": 23.6,
-    "hasta": 30.52,
-    "texto": "En las islas hay jornaleros libres, pero también presos, personas esclavizadas y trabajadores chinos sometidos a trabajo forzoso."
+    "desde": 20.66,
+    "hasta": 27.58,
+    "texto": "En las islas hay jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso."
    },
    {
-    "desde": 32.52,
-    "hasta": 37.14,
-    "texto": "El guano pertenece al Estado, que encarga su venta a casas comerciales."
+    "desde": 29.58,
+    "hasta": 34.97,
+    "texto": "Con la plata del guano, el Estado ya había arreglado su deuda de Londres."
    },
    {
-    "desde": 37.49,
-    "hasta": 42.87,
-    "texto": "Ellas lo venden, se quedan con una comisión y le adelantan dinero al gobierno."
+    "desde": 35.32,
+    "hasta": 44.93,
+    "texto": "Ahora podía atender la de adentro: lo que les debía a sus propios ciudadanos desde la guerra de independencia, y a veces desde la colonia."
    },
    {
-    "desde": 43.87,
-    "hasta": 53.49,
-    "texto": "Con esa plata, el Estado puede por fin atender algo que arrastraba desde la guerra de independencia, y a veces desde la colonia: sus deudas."
+    "desde": 45.93,
+    "hasta": 47.85,
+    "texto": "Esa deuda tenía orígenes distintos."
+   },
+   {
+    "desde": 48.2,
+    "hasta": 53.2,
+    "texto": "Un comerciante, por ejemplo, le había prestado dinero al gobierno en un apuro."
+   },
+   {
+    "desde": 53.55,
+    "hasta": 60.09,
+    "texto": "Un hacendado reclamaba el ganado y las cosechas que se habían llevado para mantener a las tropas."
+   },
+   {
+    "desde": 61.29,
+    "hasta": 70.91,
+    "texto": "En mil ochocientos cincuenta, durante el gobierno de Castilla, se dio una ley para ordenarla: revisar cada reclamo, decidir cuánto valía y empezar a pagarlo."
+   },
+   {
+    "desde": 71.26,
+    "hasta": 73.95,
+    "texto": "A esa operación se le llamó consolidación."
+   },
+   {
+    "desde": 74.95,
+    "hasta": 84.57,
+    "texto": "Cuando un reclamo se aprobaba, el acreedor recibía un vale: un papel en el que el Estado se comprometía a devolverle esa suma, con intereses."
+   },
+   {
+    "desde": 85.17,
+    "hasta": 91.7,
+    "texto": "No era plata en la mano, sino una promesa de pago, y esa promesa se podía vender."
+   },
+   {
+    "desde": 92.9,
+    "hasta": 98.29,
+    "texto": "Antes de mil ochocientos cincuenta, muchos de esos reclamos viejos casi no valían nada."
+   },
+   {
+    "desde": 98.89,
+    "hasta": 106.2,
+    "texto": "Pero desde fines de los años cuarenta, cuando aún no había ley, algunos ya se iban garantizando con vales."
+   },
+   {
+    "desde": 107.4,
+    "hasta": 112.4,
+    "texto": "En mil ochocientos cincuenta y uno llegó a la presidencia José Rufino Echenique."
+   },
+   {
+    "desde": 112.75,
+    "hasta": 116.21,
+    "texto": "Era uno de los oficiales premiados del episodio anterior."
+   },
+   {
+    "desde": 117.21,
+    "hasta": 123.36,
+    "texto": "Según Quiroz, había gastado en la campaña mucho más de lo que podía ganar como presidente."
+   },
+   {
+    "desde": 123.96,
+    "hasta": 130.12,
+    "texto": "Y según un diplomático estadounidense, las casas del guano buscaban asegurarse su influencia con préstamos personales."
+   },
+   {
+    "desde": 131.32,
+    "hasta": 140.55,
+    "texto": "Entonces, había reclamos viejos, una ley para pagarlos, vales que se vendían y un presidente que las casas del guano querían de su lado."
    }
   ]
  },
  "s02": {
-  "duracion": 134.8,
+  "duracion": 93.69,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 2.22,
-    "texto": "Esas deudas tenían orígenes distintos."
+    "hasta": 9.92,
+    "texto": "La idea de la consolidación era buena, y Quiroz lo reconoce: un Estado que paga lo que debe recupera la confianza de quienes podrían prestarle."
    },
    {
-    "desde": 2.57,
-    "hasta": 7.57,
-    "texto": "Un comerciante, por ejemplo, le había prestado dinero al gobierno en un apuro."
+    "desde": 10.27,
+    "hasta": 14.88,
+    "texto": "Para él, fue un fundamento del crédito público moderno en el Perú."
    },
    {
-    "desde": 7.92,
-    "hasta": 14.46,
-    "texto": "Un hacendado reclamaba el ganado y las cosechas que se habían llevado para mantener a las tropas."
-   },
-   {
-    "desde": 15.26,
-    "hasta": 21.42,
-    "texto": "A lo que el Estado les debía a sus propios ciudadanos se le llamaba deuda interna."
-   },
-   {
-    "desde": 22.62,
-    "hasta": 32.23,
-    "texto": "En mil ochocientos cincuenta, durante el gobierno de Castilla, se dio una ley para ordenarla: revisar cada reclamo, decidir cuánto valía y empezar a pagarlo."
-   },
-   {
-    "desde": 32.58,
-    "hasta": 35.27,
-    "texto": "A esa operación se le llamó consolidación."
-   },
-   {
-    "desde": 36.27,
-    "hasta": 44.73,
-    "texto": "La idea era buena, y Quiroz lo reconoce: un Estado que paga lo que debe recupera la confianza de quienes podrían prestarle."
-   },
-   {
-    "desde": 45.08,
-    "hasta": 50.47,
-    "texto": "Para él, la consolidación fue un fundamento del crédito público moderno en el Perú."
-   },
-   {
-    "desde": 51.67,
-    "hasta": 61.28,
-    "texto": "Cuando un reclamo se aprobaba, el acreedor recibía un vale: un papel en el que el Estado se comprometía a pagarle esa suma, con intereses."
-   },
-   {
-    "desde": 61.88,
-    "hasta": 68.42,
-    "texto": "No era plata en la mano, sino una promesa de pago, y esa promesa se podía vender."
-   },
-   {
-    "desde": 69.62,
-    "hasta": 72.7,
+    "desde": 16.08,
+    "hasta": 19.16,
     "texto": "Pero la ley tenía dos huecos, según Quiroz."
    },
    {
-    "desde": 73.05,
-    "hasta": 79.2,
-    "texto": "No tenía reglas claras para los reclamos mal sustentados, ni para vender o traspasar un vale."
+    "desde": 19.51,
+    "hasta": 25.66,
+    "texto": "Le faltaban reglas claras para los reclamos mal sustentados y para vender o traspasar un vale."
    },
    {
-    "desde": 80.2,
-    "hasta": 82.51,
+    "desde": 26.66,
+    "hasta": 28.97,
     "texto": "Por esos huecos entró el negocio."
    },
    {
-    "desde": 82.86,
-    "hasta": 87.48,
-    "texto": "Antes de mil ochocientos cincuenta, muchos reclamos viejos casi no valían nada."
+    "desde": 29.32,
+    "hasta": 37.4,
+    "texto": "Los especuladores compraban reclamos viejos muy barato y luego gestionaban que el Estado los reconociera por un valor muchas veces mayor."
    },
    {
-    "desde": 87.83,
-    "hasta": 95.52,
-    "texto": "Los especuladores los compraban muy barato y luego negociaban que el Estado los reconociera por un valor muchas veces mayor."
-   },
-   {
-    "desde": 96.52,
-    "hasta": 98.06,
+    "desde": 38.4,
+    "hasta": 39.93,
     "texto": "Para lograrlo había ayuda."
    },
    {
-    "desde": 98.41,
-    "hasta": 107.25,
-    "texto": "Algunos capitalistas movían los expedientes a cambio de comisiones, y algunos funcionarios prometían un reconocimiento privilegiado a cambio de participaciones y comisiones ilegales."
+    "desde": 40.28,
+    "hasta": 48.36,
+    "texto": "Algunos capitalistas movían los expedientes por encargo, y ciertos funcionarios prometían un reconocimiento privilegiado a cambio de participaciones y comisiones ilegales."
    },
    {
-    "desde": 108.25,
-    "hasta": 115.18,
-    "texto": "Quiroz no condena toda gestión: en el caso que vamos a ver, la comisión del intermediario era legítima."
+    "desde": 48.96,
+    "hasta": 53.96,
+    "texto": "También se falsificaron documentos y firmas, y se sobornó a empleados del gobierno."
    },
    {
-    "desde": 115.53,
-    "hasta": 122.45,
-    "texto": "Lo que llama ilegal son las participaciones y comisiones que se pagaban a cambio de un reconocimiento privilegiado."
-   },
-   {
-    "desde": 123.45,
-    "hasta": 132.3,
+    "desde": 54.96,
+    "hasta": 63.81,
     "texto": "Entonces, un reclamo podía pasar por cuatro manos: alguien vende barato, otro compra, un tercero mueve el expediente y un funcionario lo aprueba."
+   },
+   {
+    "desde": 66.31,
+    "hasta": 69.38,
+    "texto": "A eso Quiroz le da un nombre preciso."
+   },
+   {
+    "desde": 69.73,
+    "hasta": 77.04,
+    "texto": "Para él, la corrupción es el mal uso del poder público por camarillas de funcionarios, coludidas con intereses privados."
+   },
+   {
+    "desde": 77.64,
+    "hasta": 86.1,
+    "texto": "Buscan ventajas económicas o de poder: desvían recursos del Estado y tuercen sus normas e instituciones, contra el desarrollo de la sociedad."
+   },
+   {
+    "desde": 87.1,
+    "hasta": 92.49,
+    "texto": "No es solo el tosco saqueo de los fondos públicos, como se suele creer."
    }
   ]
  },
  "s03": {
-  "duracion": 105.65,
+  "duracion": 113.8,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 6.45,
-    "texto": "Un expediente muestra con nombres y cifras dos de esas manos: el intermediario y el funcionario."
+    "hasta": 6.84,
+    "texto": "Un expediente muestra con nombres y cifras dos de las cuatro manos: el intermediario y el funcionario."
    },
    {
-    "desde": 7.05,
-    "hasta": 11.28,
+    "desde": 7.44,
+    "hasta": 11.67,
     "texto": "Ignacia Novoa de Arredondo reclamaba el valor de una hacienda expropiada."
    },
    {
-    "desde": 11.63,
-    "hasta": 20.87,
-    "texto": "Entre sus bienes contaba a quinientas personas esclavizadas, y además pedía lo que la hacienda habría dejado de ganar durante treinta y dos años."
+    "desde": 12.02,
+    "hasta": 21.25,
+    "texto": "Entre sus bienes contaba a quinientas personas esclavizadas, y además pedía lo que la propiedad habría dejado de ganar durante treinta y dos años."
    },
    {
-    "desde": 21.87,
-    "hasta": 27.25,
+    "desde": 22.25,
+    "hasta": 27.63,
     "texto": "En el Perú de entonces, la esclavitud era legal: se abolió unos años después."
    },
    {
-    "desde": 28.75,
-    "hasta": 33.75,
+    "desde": 29.13,
+    "hasta": 34.13,
     "texto": "Su intermediario era Domingo Elías, uno de los capitalistas más importantes del país."
    },
    {
-    "desde": 34.1,
-    "hasta": 37.18,
-    "texto": "Gestionaba el reclamo a cambio de una comisión."
+    "desde": 34.48,
+    "hasta": 40.25,
+    "texto": "Gestionaba el reclamo a cambio de una comisión, en un acuerdo que Quiroz considera legítimo."
    },
    {
-    "desde": 37.53,
-    "hasta": 44.83,
+    "desde": 40.6,
+    "hasta": 43.68,
+    "texto": "Y no era el único expediente que movía."
+   },
+   {
+    "desde": 44.28,
+    "hasta": 51.59,
     "texto": "En mil ochocientos cincuenta y dos intentó que el gobierno lo aprobara por quinientos mil a seiscientos mil pesos."
    },
    {
-    "desde": 45.18,
-    "hasta": 47.11,
+    "desde": 51.94,
+    "hasta": 53.86,
     "texto": "Para sí esperaba doscientos mil."
    },
    {
-    "desde": 48.11,
-    "hasta": 52.72,
-    "texto": "El presidente ya era José Rufino Echenique, que había sucedido a Castilla."
+    "desde": 54.86,
+    "hasta": 59.09,
+    "texto": "El presidente Echenique respondió que el reclamo estaba fuera de plazo."
    },
    {
-    "desde": 53.07,
-    "hasta": 56.53,
-    "texto": "Echenique respondió que el reclamo estaba fuera de plazo."
+    "desde": 60.59,
+    "hasta": 62.13,
+    "texto": "Días después, se aprobó."
    },
    {
-    "desde": 58.03,
-    "hasta": 60.34,
-    "texto": "Días después, el reclamo se aprobó."
-   },
-   {
-    "desde": 61.14,
-    "hasta": 64.99,
+    "desde": 62.93,
+    "hasta": 66.78,
     "texto": "Por novecientos cuarenta y ocho mil quinientos pesos en vales."
    },
    {
-    "desde": 66.99,
-    "hasta": 74.68,
+    "desde": 68.78,
+    "hasta": 76.47,
     "texto": "Era mucho más de lo que había pedido el propio Elías: de una vez y media a casi el doble."
    },
    {
-    "desde": 75.68,
-    "hasta": 81.83,
-    "texto": "Según Quiroz, se aprobó gracias a la participación directa del ministro de Guerra, Juan Crisóstomo Torrico."
+    "desde": 77.47,
+    "hasta": 84.01,
+    "texto": "Según Quiroz, eso fue posible gracias a la participación directa del ministro de Guerra, Juan Crisóstomo Torrico."
    },
    {
-    "desde": 82.83,
-    "hasta": 88.99,
-    "texto": "Y Quiroz anota que Novoa probablemente recibió alrededor de ciento ochenta mil pesos, también en vales."
+    "desde": 84.61,
+    "hasta": 89.99,
+    "texto": "Torrico le aseguró a Novoa que el reclamo solamente podía aprobarse con su intervención."
    },
    {
     "desde": 90.99,
-    "hasta": 94.45,
+    "hasta": 97.15,
+    "texto": "Y Quiroz anota que ella probablemente recibió alrededor de ciento ochenta mil pesos, también en vales."
+   },
+   {
+    "desde": 99.15,
+    "hasta": 102.61,
     "texto": "No sabemos adónde fue cada peso de la diferencia."
    },
    {
-    "desde": 94.8,
-    "hasta": 103.65,
+    "desde": 102.96,
+    "hasta": 111.8,
     "texto": "Lo que sí documenta Quiroz es quién dijo que el reclamo estaba fuera de plazo, quién intervino después y cuánto se terminó aprobando."
    }
   ]
  },
  "s04": {
-  "duracion": 327.95,
+  "duracion": 97.41,
   "frases": [
    {
     "desde": 0.3,
     "hasta": 2.61,
-    "texto": "Novoa fue un caso entre muchos."
+    "texto": "Novoa no fue un caso aislado."
    },
    {
-    "desde": 2.96,
-    "hasta": 11.03,
-    "texto": "Quiroz anota que los expedientes más dudosos pasaron antes de dos plazos: junio y octubre de mil ochocientos cincuenta y dos."
+    "desde": 3.21,
+    "hasta": 12.82,
+    "texto": "En enero de mil ochocientos cincuenta y dos, el mariscal La Fuente, el del episodio anterior, le escribió al ministro de Hacienda, Manuel de Mendiburu."
    },
    {
-    "desde": 12.03,
-    "hasta": 16.27,
-    "texto": "Así la deuda pasó de cinco a veinticuatro millones de pesos."
+    "desde": 13.42,
+    "hasta": 18.42,
+    "texto": "Le pedía firmar unos vales que estaban a nombre de otras dos personas."
    },
    {
-    "desde": 16.62,
-    "hasta": 22.0,
-    "texto": "Esos millones eran deuda reconocida en vales, que el Estado tendría que pagar después."
+    "desde": 19.02,
+    "hasta": 25.18,
+    "texto": "Y le decía: «Me haría usted un distinguido servicio si usted me los firmara de preferencia»."
    },
    {
-    "desde": 22.35,
-    "hasta": 28.89,
-    "texto": "Y no toda la diferencia fue fraude: para saberlo, hay que abrir los expedientes uno por uno."
+    "desde": 26.38,
+    "hasta": 34.84,
+    "texto": "En junio le volvió a escribir por el resto de ese expediente, que había salido con la firma de uno de ellos."
    },
    {
-    "desde": 30.39,
-    "hasta": 33.08,
-    "texto": "Los vales terminaron concentrados en pocas manos."
+    "desde": 35.44,
+    "hasta": 41.98,
+    "texto": "Esta vez fue más directo: «Estos cuarenta mil y pico de pesos me pertenecen a mí exclusivamente»."
    },
    {
-    "desde": 33.43,
-    "hasta": 41.12,
-    "texto": "Según Quiroz, la red que se benefició reunía a varias docenas de personas, y en la época les dieron nombres."
+    "desde": 42.98,
+    "hasta": 48.36,
+    "texto": "Los vales iban a nombre de otros, y él mismo afirmaba que eran suyos."
    },
    {
-    "desde": 42.12,
-    "hasta": 43.66,
-    "texto": "Les decían los consolidados."
+    "desde": 49.86,
+    "hasta": 57.55,
+    "texto": "Entre los coroneles que cobraron, Felipe Coz recibió vales por más de setecientos mil pesos: el quinto monto más grande."
    },
    {
-    "desde": 46.16,
-    "hasta": 54.62,
-    "texto": "La palabra que nombraba una forma de pagar las deudas del Estado terminó nombrando a las personas vinculadas con el robo político."
+    "desde": 58.75,
+    "hasta": 61.06,
+    "texto": "La familia tampoco se quedó fuera."
    },
    {
-    "desde": 56.62,
-    "hasta": 65.08,
-    "texto": "Muchos de esos vales se cambiaron por bonos de deuda externa, la que el Estado tenía con acreedores de fuera del país."
+    "desde": 61.41,
+    "hasta": 70.64,
+    "texto": "Pío Tristán, el suegro de Echenique, de pronto se vio metido en tratos que le rindieron ciento veinticuatro mil pesos en vales, según Quiroz."
    },
    {
-    "desde": 65.43,
-    "hasta": 73.9,
-    "texto": "Un bono era también una promesa de pago, como el vale, pero de la deuda externa y no de la deuda interna."
+    "desde": 72.14,
+    "hasta": 81.37,
+    "texto": "En mil ochocientos cincuenta y cinco, un grabado de Lima dibujó así a Torrico: en una carroza tirada por gallinazos, fumando un cigarro carísimo."
    },
    {
-    "desde": 74.25,
-    "hasta": 82.32,
-    "texto": "La deuda externa del Perú había empezado en Londres, con los préstamos que el Estado pidió durante la guerra de independencia."
+    "desde": 82.37,
+    "hasta": 87.37,
+    "texto": "Según Quiroz, ese cigarro representa los millones de pesos repartidos en la consolidación."
    },
    {
-    "desde": 82.67,
-    "hasta": 88.06,
-    "texto": "Como vimos en el episodio anterior, el Estado dejó de pagarlos casi de inmediato."
-   },
-   {
-    "desde": 88.41,
-    "hasta": 96.48,
-    "texto": "Dejó de pagar porque las condiciones de los préstamos eran de usura y porque no tenía con qué cubrir los intereses."
-   },
-   {
-    "desde": 96.83,
-    "hasta": 106.45,
-    "texto": "En mil ochocientos cuarenta y nueve, cuando la venta del guano ya le daba dinero, el Estado arregló esa deuda con sus acreedores de Londres."
-   },
-   {
-    "desde": 106.8,
-    "hasta": 115.65,
-    "texto": "Según la investigadora Catalina Vizcarra, el arreglo destinó a la deuda la mitad de lo que dejaba el guano vendido en Gran Bretaña."
-   },
-   {
-    "desde": 116.0,
-    "hasta": 121.77,
-    "texto": "Para Castilla, el arreglo debía revivir el crédito que el país había perdido en Europa."
-   },
-   {
-    "desde": 122.77,
-    "hasta": 132.77,
-    "texto": "Para cambiar vales por bonos, el Estado firmó contratos con dos casas comerciales a las que encargaba la venta del guano: Uribarren, de París, y Montané."
-   },
-   {
-    "desde": 133.12,
-    "hasta": 139.27,
-    "texto": "Cada casa le entregaba vales al Estado, y el Estado le daba bonos nuevos por ellos."
-   },
-   {
-    "desde": 139.62,
-    "hasta": 145.77,
-    "texto": "El contrato con Uribarren lo firmó en Londres Manuel de Mendiburu, el enviado del presidente Echenique."
-   },
-   {
-    "desde": 146.12,
-    "hasta": 149.2,
-    "texto": "El contrato con Montané se firmó en Lima."
-   },
-   {
-    "desde": 149.55,
-    "hasta": 155.32,
-    "texto": "Con esos dos contratos se cambió cerca de la mitad de toda la deuda consolidada."
-   },
-   {
-    "desde": 156.12,
-    "hasta": 163.04,
-    "texto": "En el mercado, un vale se vendía por alrededor del cuarenta por ciento de lo que tenía escrito."
-   },
-   {
-    "desde": 163.39,
-    "hasta": 168.39,
-    "texto": "El bono nuevo pronto llegó a valer casi todo lo que tenía escrito."
-   },
-   {
-    "desde": 168.74,
-    "hasta": 175.28,
-    "texto": "Uribarren y Montané habían juntado vales antes de firmar sus contratos, así que ganaron con el cambio."
-   },
-   {
-    "desde": 176.28,
-    "hasta": 185.13,
-    "texto": "Quiroz llama a ese cambio un lavado: se diseñó para que los vales manchados por su origen salieran limpios, en forma de bonos."
-   },
-   {
-    "desde": 187.13,
-    "hasta": 194.43,
-    "texto": "En agosto de mil ochocientos cincuenta y tres, Domingo Elías publicó dos cartas en El Comercio contra la consolidación."
-   },
-   {
-    "desde": 194.78,
-    "hasta": 199.4,
-    "texto": "Ya estaba peleado con Echenique y con Torrico por el caso Novoa."
-   },
-   {
-    "desde": 199.75,
-    "hasta": 208.21,
-    "texto": "Según Quiroz, sostuvo que la consolidación no beneficiaba a los reclamantes originales, sino a los agiotistas: los que especulaban con los vales."
-   },
-   {
-    "desde": 209.21,
-    "hasta": 212.67,
-    "texto": "Lo encarcelaron, y al salir se levantó contra Echenique."
-   },
-   {
-    "desde": 213.67,
-    "hasta": 215.6,
-    "texto": "Elías no denunciaba desde afuera."
-   },
-   {
-    "desde": 215.95,
-    "hasta": 222.87,
-    "texto": "Él mismo había movido expedientes por comisión, así que su denuncia trae información y también defiende sus intereses."
-   },
-   {
-    "desde": 223.22,
-    "hasta": 229.76,
-    "texto": "Quiroz lo resume así: defendió reformas contra la corrupción, pero no dejó de beneficiarse de compensaciones oficiales."
-   },
-   {
-    "desde": 231.26,
-    "hasta": 238.95,
-    "texto": "En mil ochocientos cincuenta y cinco cayó Echenique, volvió Castilla y una junta fiscal revisó los expedientes de la consolidación."
-   },
-   {
-    "desde": 239.3,
-    "hasta": 246.99,
-    "texto": "Encontró más de doce millones de pesos en ciento cuarenta y un expedientes irregulares o ilegales, y otros cuatro robados."
-   },
-   {
-    "desde": 248.49,
-    "hasta": 255.03,
-    "texto": "Una ley de diciembre de mil ochocientos cincuenta y seis suspendió el pago de los vales fraudulentos."
-   },
-   {
-    "desde": 255.38,
-    "hasta": 262.69,
-    "texto": "Algunas personas fueron llevadas a juicio, pero muchas ya habían huido del país, entre ellas Torrico, Echenique y Mendiburu."
-   },
-   {
-    "desde": 263.69,
-    "hasta": 273.3,
-    "texto": "Los que tenían los vales protestaron: decían que un vale era como un billete, y que quien lo había comprado no tenía por qué perder."
-   },
-   {
-    "desde": 273.65,
-    "hasta": 281.35,
-    "texto": "Los diplomáticos de Gran Bretaña y de Francia los respaldaron, y barcos ingleses y franceses rondaban las islas del guano."
-   },
-   {
-    "desde": 281.7,
-    "hasta": 286.31,
-    "texto": "En el país, además, el general Vivanco se había alzado en armas."
-   },
-   {
-    "desde": 287.81,
-    "hasta": 298.2,
-    "texto": "En marzo de mil ochocientos cincuenta y siete, Castilla y el Congreso dieron una ley que restauró los acuerdos sobre bonos y conversión que se habían suspendido."
-   },
-   {
-    "desde": 298.55,
-    "hasta": 306.62,
-    "texto": "Quiroz la llama una ley de tabla rasa, porque en los hechos absolvía a los especuladores y funcionarios que se beneficiaron."
-   },
-   {
-    "desde": 306.97,
-    "hasta": 314.67,
-    "texto": "En el papel, en cambio, dejaba en pie la responsabilidad penal, como anota César Antonio Ugarte en mil novecientos veintiséis."
-   },
-   {
-    "desde": 315.87,
-    "hasta": 322.02,
-    "texto": "Entonces, la junta encontró expedientes irregulares o ilegales, pero los vales ya habían cambiado de manos."
-   },
-   {
-    "desde": 322.37,
-    "hasta": 325.45,
-    "texto": "Y una ley volvió a ponerlos en circulación."
+    "desde": 88.87,
+    "hasta": 95.41,
+    "texto": "Entonces, la red tenía un mariscal que pedía firmas, coroneles que cobraban y parientes que recibían vales."
    }
   ]
  },
  "s05": {
-  "duracion": 63.9,
+  "duracion": 77.58,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 6.45,
-    "texto": "Echenique la defendió: decía que el dinero de la consolidación había creado una clase capitalista nacional."
+    "hasta": 9.53,
+    "texto": "Quiroz anota que los expedientes más fraudulentos pasaron en los meses anteriores a dos plazos: junio y octubre de mil ochocientos cincuenta y dos."
    },
    {
-    "desde": 7.45,
-    "hasta": 9.76,
-    "texto": "Quiroz le responde con los expedientes."
+    "desde": 10.53,
+    "hasta": 14.76,
+    "texto": "Así la deuda saltó de cinco a veinticuatro millones de pesos."
    },
    {
-    "desde": 10.11,
+    "desde": 15.11,
+    "hasta": 19.73,
+    "texto": "Eran millones reconocidos en vales, que el Estado tendría que pagar después."
+   },
+   {
+    "desde": 20.53,
+    "hasta": 27.07,
+    "texto": "Y no toda la diferencia fue fraude: para saberlo, hay que abrir los expedientes uno por uno."
+   },
+   {
+    "desde": 28.27,
+    "hasta": 31.34,
+    "texto": "Quiroz estudió la documentación oficial de la consolidación."
+   },
+   {
+    "desde": 31.69,
+    "hasta": 39.0,
+    "texto": "Estima que aproximadamente el dieciséis por ciento de esa deuda fue directamente a funcionarios venales y a sus secuaces."
+   },
+   {
+    "desde": 40.5,
+    "hasta": 43.19,
+    "texto": "Los vales terminaron concentrados en pocas manos."
+   },
+   {
+    "desde": 43.54,
+    "hasta": 51.62,
+    "texto": "Según Quiroz, la red que se benefició reunía a varias docenas de personas, y en la época le dieron un nombre."
+   },
+   {
+    "desde": 52.62,
+    "hasta": 54.16,
+    "texto": "Les decían los consolidados."
+   },
+   {
+    "desde": 56.66,
+    "hasta": 65.12,
+    "texto": "La palabra que designaba una forma de pagar las deudas del Estado terminó señalando a las personas vinculadas con el robo político."
+   },
+   {
+    "desde": 67.12,
+    "hasta": 75.58,
+    "texto": "Entonces, la deuda creció casi cinco veces en un año, y una parte de esos vales fue a parar a los consolidados."
+   }
+  ]
+ },
+ "s06": {
+  "duracion": 87.08,
+  "frases": [
+   {
+    "desde": 0.3,
+    "hasta": 5.3,
+    "texto": "En mil ochocientos cincuenta y dos, nadie iba a pararlos desde el gobierno."
+   },
+   {
+    "desde": 5.65,
+    "hasta": 11.42,
+    "texto": "Echenique y la mayoría de sus ministros, dice Quiroz, encabezaban intereses que buscaban beneficios ilícitos."
+   },
+   {
+    "desde": 12.42,
     "hasta": 16.65,
+    "texto": "Y el mismo Echenique, ya caído, defendió la consolidación por escrito."
+   },
+   {
+    "desde": 17.25,
+    "hasta": 23.02,
+    "texto": "Sostenía que, a pesar de la especulación, miles de familias se habían beneficiado con ella."
+   },
+   {
+    "desde": 24.22,
+    "hasta": 28.83,
+    "texto": "Quiroz lo llama una cínica pretensión, y le responde con los expedientes."
+   },
+   {
+    "desde": 29.18,
+    "hasta": 35.72,
     "texto": "La mayoría de los reclamantes originales quedaron fuera, igual que los pequeños inversionistas que habrían podido participar."
    },
    {
-    "desde": 17.0,
-    "hasta": 19.69,
-    "texto": "Las ganancias se concentraron en pocas manos."
+    "desde": 37.22,
+    "hasta": 43.76,
+    "texto": "Quiroz cita los estudios de los años noventa: más corrupción va con menos inversión y menos crecimiento."
    },
    {
-    "desde": 20.04,
-    "hasta": 26.58,
-    "texto": "Para él, el capitalismo peruano perdió la oportunidad de construir sus finanzas sobre una deuda pública transparente."
+    "desde": 44.36,
+    "hasta": 49.36,
+    "texto": "En lugar de aceitar la maquinaria del Estado, dice, la corrupción es grava."
    },
    {
-    "desde": 28.58,
-    "hasta": 35.12,
-    "texto": "Este caso se puede reconstruir porque quedaron papeles: reclamos, vales, cartas y el informe de una junta."
+    "desde": 51.36,
+    "hasta": 59.05,
+    "texto": "Con la consolidación, según Quiroz, el capitalismo peruano perdió la oportunidad de construir sus finanzas sobre una deuda pública transparente."
    },
    {
-    "desde": 35.47,
-    "hasta": 43.16,
-    "texto": "Con ellos se separa lo que se aprobó de lo que solo se puede estimar, como lo que recibió Novoa."
+    "desde": 60.55,
+    "hasta": 65.94,
+    "texto": "Por eso, cuando Quiroz saca la cuenta, suma también la inversión que no llegó."
    },
    {
-    "desde": 44.66,
-    "hasta": 48.12,
-    "texto": "Pero mucha corrupción se hace para no dejar papeles."
+    "desde": 66.54,
+    "hasta": 74.62,
+    "texto": "Para el gobierno de Echenique, su estimado equivale a unos sesenta y cinco de cada cien pesos que gastaba el Estado."
    },
    {
-    "desde": 48.47,
-    "hasta": 58.47,
-    "texto": "Quiroz quiso sacar una cuenta más grande, la de casi dos siglos de república, y para eso tenía que medir lo que escondían quienes la practicaban."
+    "desde": 76.62,
+    "hasta": 85.08,
+    "texto": "Entonces, la consolidación no repartió la riqueza del guano entre miles de familias: la concentró, y dañó el crédito que debía levantar."
+   }
+  ]
+ },
+ "s07": {
+  "duracion": 72.02,
+  "frases": [
+   {
+    "desde": 0.3,
+    "hasta": 6.07,
+    "texto": "Al comienzo de esta serie nos preguntamos adónde fue a parar la plata del guano."
    },
    {
-    "desde": 59.97,
-    "hasta": 61.9,
-    "texto": "¿Se puede medir la corrupción?"
+    "desde": 7.07,
+    "hasta": 11.3,
+    "texto": "Esa pregunta también estuvo detrás de la tesis de Alfonso Quiroz."
+   },
+   {
+    "desde": 11.9,
+    "hasta": 21.13,
+    "texto": "Según el historiador Marcos Cueto, Quiroz quería comprobar si la riqueza del guano se había derrochado en lujos, como sostenían los estudios de entonces."
+   },
+   {
+    "desde": 21.93,
+    "hasta": 28.47,
+    "texto": "Encontró otra cosa: algunos habían exagerado el valor de la deuda para enriquecerse a costa del Estado."
+   },
+   {
+    "desde": 29.47,
+    "hasta": 35.24,
+    "texto": "Presentó su tesis en mil novecientos ochenta, y siete años después la publicó como libro."
+   },
+   {
+    "desde": 35.59,
+    "hasta": 38.67,
+    "texto": "Se llama La deuda defraudada, como este episodio."
+   },
+   {
+    "desde": 40.67,
+    "hasta": 44.51,
+    "texto": "Pero la historia de estos vales no terminó en Lima."
+   },
+   {
+    "desde": 45.11,
+    "hasta": 55.88,
+    "texto": "En septiembre de mil ochocientos cincuenta y dos, Echenique escribió una carta para la casa Murrieta, de Londres: la misma del arreglo de mil ochocientos cuarenta y nueve."
+   },
+   {
+    "desde": 56.48,
+    "hasta": 58.4,
+    "texto": "En ella recomendaba a Mendiburu."
+   },
+   {
+    "desde": 58.75,
+    "hasta": 62.6,
+    "texto": "Al año siguiente, lo envió a Inglaterra con dos encargos."
+   },
+   {
+    "desde": 63.4,
+    "hasta": 66.09,
+    "texto": "Uno era volver a negociar ese arreglo."
+   },
+   {
+    "desde": 66.44,
+    "hasta": 69.52,
+    "texto": "El otro tenía que ver con los vales."
    }
   ]
  }

@@ -274,3 +274,23 @@ Gerson decidió usar el grabado de Torrico («con todo, esa es la imagen precisa
 | `grabado-1859-zamacueca-politica-44.png` (621 × 397 px) | Caricatura de *La Zamacueca Política*, n.º 44, 1859: un militar y una mula cargada de guano frente a la casa «GIBSMONTANSCROFFF… Y C°», con el cartel «DINERO SOBRE PRENDAS… VEN CAROSOS» | «Fig. 4. Adelantos a cuenta de la exportación del guano. Costosa y viciada dependencia fiscal con respecto a adelantos o préstamos irregulares de contratistas extranjeros (Gibbs, Montané)… durante la segunda administración del general Ramón Castilla (1855-1862). "A ver . . . Míster . . . tres millones pronto . . . ¡Doble interés, si no mí no entiende!". *La Zamacueca Política*, n.° 44, 1859. Biblioteca Nacional del Perú, Lima.» | **Dominio público**, por la misma razón (1859). | 0·2, ESC 8 (los adelantos), o 0·4, ESC 6 (Gibbs y Montané). Es de 1859: en pantalla va con su año. |
 
 La resolución alcanza para un plano a media pantalla. Para pantalla completa conviene buscar el original en la Biblioteca Digital de la BNP.
+
+## Animatic v2 del episodio (29 de noviembre de 2026)
+
+**Voz.** `voz/s00.mp3` a `voz/s07.mp3`, «Joder Jolines» (`eleven_v4`), generadas con `scripts/narracion.py` desde `guion-v2.md` con la reescritura para el oído (ver el guion, sección del mismo nombre). 10 min 12 s de voz, guion entre 97 y 100 %. Las frases que el script marcó REVISAR en la s03 se escucharon con Scribe: la voz dice el texto completo; el aviso venía de las cifras transcritas en dígitos.
+
+**Imágenes nuevas, generadas con Higgsfield** (`gpt_image_2_6`, calidad alta, fondo transparente, 2 créditos cada una, 14 en total), con tres imágenes de la galería como referencia de estilo (`medallon-novoa.png`, `trabajador-2c-transporta-saco.png`, `obj-07-carpeta-cerrada.png`). Están en `public/videos/003-la-deuda-defraudada/imagenes/higgsfield/` y en R2. Son ilustración genérica: las siluetas no tienen cara y no pretenden parecido con nadie; ninguna es retrato de una persona real.
+
+| Archivo | Qué es | Dónde va |
+|---|---|---|
+| `medallon-silueta-mariscal.png` | silueta de un mariscal (bicornio, charreteras, banda), sin cara | La Fuente, que no tiene retrato de dominio público a mano (ESC 4–6) |
+| `medallon-silueta-coronel.png` | silueta de un oficial con quepí | los coroneles y Mendiburu (ESC 4 y 7); el retrato de Courret de Mendiburu sigue [VERIFICAR] por licencia |
+| `medallon-silueta-anciano.png` | silueta de un caballero mayor | Pío Tristán (ESC 4) |
+| `hacendado-reclama.png` | hacendado genérico hacia 1850, con un papel en la mano | el ejemplo del hacendado (ESC 1) |
+| `obj-17-reclamos-viejos.png` | pila de expedientes viejos atados, sin texto legible | la deuda de adentro y los reclamos «casi sin valor» (ESC 1) |
+| `obj-18-libro-1855.png` | libro chico de época, cerrado, etiqueta en blanco | la *Vindicación* de Echenique (ESC 6) y el libro de Quiroz (ESC 7); los títulos los escribe Remotion |
+| `obj-19-carta-1852.png` | carta manuscrita sin palabras legibles, con firma | las cartas de La Fuente (ESC 4), la firma falsificada (ESC 2) y la carta a Murrieta (ESC 7); los textos que se leen son las transcripciones de Q, n. 121, escritas por Remotion |
+
+**Láminas de VectorCraft reutilizadas** (muestra 15 del laboratorio, copiadas a `public/videos/003-la-deuda-defraudada/vectorcraft/`): mapa del Perú, edificio del Estado, mapa de Gran Bretaña y flecha comercial. Geografía con procedencia Natural Earth, como se registró en la revisión de las islas.
+
+**Música provisional.** `musica/s00-animatic.mp3` a `s07-animatic.mp3`: recortes y fundidos de la biblioteca del canal (pistas del 000 y del Prólogo, ya registradas en sus `fuentes.md`), por la regla 16 de `docs/REGLAS_SUNO.md`. Se reemplazan cuando estén las pistas de Suno del episodio.

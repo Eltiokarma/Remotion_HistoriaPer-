@@ -1,0 +1,4947 @@
+{
+ "id": "003-la-deuda-defraudada",
+ "titulo": "Ep. 3 · La deuda defraudada",
+ "formato": "largo",
+ "fps": 30,
+ "ancho": 1920,
+ "alto": 1080,
+ "paleta": {
+  "fondo": "#1d1813",
+  "papel": "#ede4d3",
+  "ocre": "#c2a878",
+  "rojo": "#b3261e",
+  "verde": "#5e6b4e"
+ },
+ "pregunta_central": "¿Cómo se infla la deuda de un país que, por fin, puede pagarla?",
+ "atmosfera": {
+  "grano": 0.08,
+  "vineta": 0.4
+ },
+ "excepciones": [
+  {
+   "regla": "paleta",
+   "motivo": "las ilustraciones de la galería del episodio (mar, islas, barco, trabajadores) y las láminas de VectorCraft traen sus colores; la pizarra es verde (DIRECCION_DE_VIDEO §2.3)"
+  },
+  {
+   "regla": "texto-repite-voz",
+   "escenas": [
+    "s00"
+   ],
+   "motivo": "la pregunta central se escribe mientras se dice: es la que el episodio responde (guion v2, ESC 0)"
+  },
+  {
+   "regla": "estados-musica",
+   "motivo": "animatic: las pistas de Suno del episodio no existen todavía; la música es provisional, recortada de la biblioteca del canal (REGLAS_SUNO, regla 16)"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s00",
+   "seccion": "gancho",
+   "componente": "Mesa",
+   "duracion_s": 30.91,
+   "cola_s": 1.6,
+   "intensidad": 3,
+   "cambio": "de «una deuda es una deuda» a «una deuda se puede inflar, y alguien la infló»",
+   "intencion": "la pila crece sola, con cámara quieta; el mar entra al costado sin tapar la pila; la pregunta y los tres papeles que vuelven",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "pila": 12.74
+   },
+   "props": {
+    "fondo": "#241c16",
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "texto",
+      "texto": "LA DEUDA DEFRAUDADA",
+      "x": 960,
+      "y": 90,
+      "w": 1400,
+      "en": 0.2,
+      "size": 30,
+      "color": "papel",
+      "fuente": "mono",
+      "entra": "aparece",
+      "dura": 1.2,
+      "opacidad": 0.55
+     },
+     {
+      "tipo": "pila",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 620,
+      "y": 700,
+      "w": 380,
+      "n": 0,
+      "dy": -9,
+      "en": 0,
+      "pasos": [
+       {
+        "en": 4.73,
+        "n": 5,
+        "dura": 1.4
+       },
+       {
+        "en": 10.14,
+        "n": 24,
+        "dura": 2.6
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj01-06-mar.png",
+      "x": 1440,
+      "y": 420,
+      "w": 820,
+      "en": 19.86,
+      "dura": 1.0,
+      "peso": "solemne"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj01-06-islas.png",
+      "x": 1470,
+      "y": 430,
+      "w": 760,
+      "en": 20.06,
+      "dura": 1.0,
+      "sombra": false,
+      "flota": {
+       "amp": 1.5,
+       "vel": 0.12
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "¿Cómo se infla la deuda de un país",
+       "que, por fin, puede pagarla?"
+      ],
+      "x": 1380,
+      "y": 760,
+      "w": 900,
+      "en": 21.36,
+      "size": 44,
+      "color": "papel",
+      "fuente": "libro",
+      "entra": "abajo",
+      "peso": "solemne",
+      "dura": 1.0
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-07-carpeta-cerrada.png",
+      "x": 1100,
+      "y": 960,
+      "w": 230,
+      "en": 28.24,
+      "entra": "cae",
+      "dura": 0.45,
+      "peso": "ligero"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 1400,
+      "y": 960,
+      "w": 230,
+      "en": 28.99,
+      "entra": "cae",
+      "dura": 0.45,
+      "peso": "ligero"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-19-carta-1852.png",
+      "x": 1700,
+      "y": 950,
+      "w": 150,
+      "en": 29.45,
+      "entra": "cae",
+      "dura": 0.45,
+      "peso": "ligero"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 5.03,
+      "nombre": "hoja",
+      "volumen": 0.35
+     },
+     {
+      "en": 12.74,
+      "nombre": "golpe",
+      "volumen": 0.55
+     },
+     {
+      "en": 28.639999999999997,
+      "nombre": "carpeta",
+      "volumen": 0.3
+     },
+     {
+      "en": 29.389999999999997,
+      "nombre": "hoja",
+      "volumen": 0.3
+     },
+     {
+      "en": 29.849999999999998,
+      "nombre": "carta",
+      "volumen": 0.3
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 3.95,
+      "forma": "ficha",
+      "texto": [
+       "DEUDA INTERNA CONSOLIDADA · 1851",
+       "≈ 5 MILLONES DE PESOS"
+      ],
+      "x": 110,
+      "y": 150,
+      "hasta": 9.94
+     },
+     {
+      "en": 11.34,
+      "forma": "tira",
+      "texto": [
+       "24 MILLONES DE PESOS · 1852",
+       "CASI 5 VECES MÁS · Q, p. 170"
+      ],
+      "x": 110,
+      "y": 150,
+      "hasta": 21.06
+     },
+     {
+      "en": 20.46,
+      "forma": "tira",
+      "texto": "EL GUANO: CON QUÉ PAGAR",
+      "x": 1080,
+      "y": 120,
+      "hasta": 24.36
+     }
+    ],
+    "camara": []
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s00-animatic.mp3",
+     "nivel": 0.32
+    },
+    "ambientes": [
+     {
+      "nombre": "cuarto",
+      "nivel": 0.5
+     }
+    ],
+    "duck_db": -15
+   }
+  },
+  {
+   "id": "s01",
+   "seccion": "los papeles viejos",
+   "componente": "Mesa",
+   "duracion_s": 121.29,
+   "cola_s": 2.0,
+   "intensidad": 2,
+   "cambio": "de «el guano resolvió las deudas» a «el guano les puso precio a unos papeles que casi no valían nada, y el que iba a firmarlos llegaba debiendo favores»",
+   "intencion": "recorrido por la mesa, un lugar por idea: mapa, islas, trabajo, Estado y deuda de adentro, ejemplos, ley, vale, reclamos viejos, Echenique; al final, el tablero",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "islas": 10.13,
+    "trabajo_fin": 29.16,
+    "tablero": 112.94
+   },
+   "props": {
+    "fondo": "#1d1813",
+    "capas": [
+     {
+      "tipo": "velo",
+      "id": "fondo",
+      "color": "#3f6470",
+      "w": 2040,
+      "en": 0,
+      "entra": "corte",
+      "x": 960,
+      "y": 540
+     },
+     {
+      "tipo": "imagen",
+      "src": "vectorcraft/mapa-peru.svg",
+      "x": 960,
+      "y": 540,
+      "w": 1920,
+      "en": 0,
+      "sombra": false,
+      "entra": "corte"
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        1080,
+        780
+       ],
+       [
+        1010,
+        720
+       ],
+       [
+        925,
+        692
+       ]
+      ],
+      "en": 9.25,
+      "dura": 0.8,
+      "color": "ocre",
+      "grosor": 4,
+      "x": 960,
+      "y": 540
+     },
+     {
+      "tipo": "texto",
+      "texto": "PISCO",
+      "x": 1120,
+      "y": 800,
+      "w": 200,
+      "en": 9.55,
+      "size": 30,
+      "color": "papel",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj01-06-mar.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj01-06-islas.png",
+      "x": 3180,
+      "y": 560,
+      "w": 1250,
+      "en": 0,
+      "sombra": false,
+      "flota": {
+       "amp": 1.0,
+       "vel": 0.1
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj01-07-barco.png",
+      "x": 2330,
+      "y": 720,
+      "w": 420,
+      "en": 0,
+      "flota": {
+       "amp": 4,
+       "vel": 0.22,
+       "giro": 0.6
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "vectorcraft/08_mapa_gran_bretana.svg",
+      "x": 2960,
+      "y": 540,
+      "w": 1920,
+      "en": 14.45,
+      "sombra": false,
+      "entra": "izq",
+      "dura": 0.9
+     },
+     {
+      "tipo": "imagen",
+      "src": "vectorcraft/13_flujo_comercial.svg",
+      "x": 2960,
+      "y": 540,
+      "w": 1920,
+      "en": 15.049999999999999,
+      "sombra": false,
+      "dura": 1.0
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-limpio-chincha.png",
+      "x": 4960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/trabajador-grupo-1-pala.png",
+      "x": 4380,
+      "y": 760,
+      "w": 260,
+      "en": 20.73,
+      "entra": "izq"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/trabajador-grupo-2-saco-sombrero.png",
+      "x": 4700,
+      "y": 760,
+      "w": 230,
+      "en": 22.64,
+      "entra": "izq"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/trabajador-grupo-3-saco-chullo.png",
+      "x": 5000,
+      "y": 760,
+      "w": 230,
+      "en": 23.65,
+      "entra": "izq"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/trabajador-grupo-4-carretilla.png",
+      "x": 5360,
+      "y": 760,
+      "w": 380,
+      "en": 25.26,
+      "entra": "izq"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj01-07-barco.png",
+      "x": 5700,
+      "y": 520,
+      "w": 420,
+      "en": 27.66,
+      "entra": "der",
+      "dura": 1.4,
+      "peso": "pesado",
+      "flota": {
+       "amp": 3,
+       "vel": 0.2,
+       "giro": 0.5
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-02-saco-guano-cerrado.png",
+      "x": 5380,
+      "y": 820,
+      "w": 120,
+      "en": 27.86,
+      "mueve": [
+       {
+        "en": 28.060000000000002,
+        "dura": 1.3,
+        "x": 5690,
+        "y": 560,
+        "escala": 0.6,
+        "peso": "pesado"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 6960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "vectorcraft/estado.svg",
+      "x": 6960,
+      "y": 470,
+      "w": 1920,
+      "en": 0,
+      "sombra": false,
+      "entra": "aparece"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-07-carpeta-cerrada.png",
+      "x": 7460,
+      "y": 300,
+      "w": 300,
+      "en": 32.11,
+      "mueve": [
+       {
+        "en": 34.97,
+        "dura": 1.1,
+        "x": 8300,
+        "y": 260,
+        "peso": "pesado"
+       }
+      ],
+      "sale": 35.87
+     },
+     {
+      "tipo": "texto",
+      "texto": "ARREGLADA · 1849",
+      "x": 7460,
+      "y": 300,
+      "w": 260,
+      "en": 32.71,
+      "size": 26,
+      "color": "rojo",
+      "fuente": "mono",
+      "entra": "crece",
+      "peso": "tenso",
+      "dura": 0.3,
+      "mueve": [
+       {
+        "en": 34.97,
+        "dura": 1.1,
+        "x": 8300,
+        "y": 260,
+        "peso": "pesado"
+       }
+      ],
+      "sale": 35.87
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-17-reclamos-viejos.png",
+      "x": 7520,
+      "y": 760,
+      "w": 460,
+      "en": 34.97,
+      "entra": "abajo"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 8960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/comprador-a-toma-folio.png",
+      "x": 8600,
+      "y": 560,
+      "w": 520,
+      "en": 44.46,
+      "entra": "izq"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/hacendado-reclama.png",
+      "x": 9330,
+      "y": 560,
+      "w": 470,
+      "en": 48.52,
+      "entra": "der"
+     },
+     {
+      "tipo": "texto",
+      "texto": "DEUDA INTERNA",
+      "x": 8960,
+      "y": 120,
+      "w": 900,
+      "en": 42.16,
+      "size": 54,
+      "color": "papel",
+      "fuente": "titulo"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 10960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-08-libro-ley-abierto.png",
+      "x": 10620,
+      "y": 520,
+      "w": 820,
+      "en": 0,
+      "entra": "abajo",
+      "peso": "pesado"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-03-folio-reclamo-pestana-roja.png",
+      "x": 11440,
+      "y": 500,
+      "w": 400,
+      "en": 59.51,
+      "entra": "der",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "RECLAMO",
+        "x": 200,
+        "y": 120,
+        "w": 340,
+        "en": 59.51,
+        "size": 34,
+        "color": "tinta",
+        "fuente": "imprenta"
+       },
+       {
+        "tipo": "texto",
+        "texto": "POR REVISAR",
+        "x": 200,
+        "y": 400,
+        "w": 320,
+        "en": 59.809999999999995,
+        "size": 30,
+        "color": "tinta",
+        "fuente": "mono",
+        "sale": 62.68
+       },
+       {
+        "tipo": "texto",
+        "texto": "RECONOCIDO",
+        "x": 200,
+        "y": 400,
+        "w": 320,
+        "en": 62.68,
+        "size": 38,
+        "color": "rojo",
+        "fuente": "imprenta",
+        "entra": "crece",
+        "peso": "tenso",
+        "dura": 0.3,
+        "rot": -8
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 10960,
+      "y": 960,
+      "w": 1500,
+      "h": 120,
+      "color": "#26392f",
+      "en": 65.12,
+      "hijos": [
+       {
+        "tipo": "tiza",
+        "texto": "CONSOLIDAR: RECONOCER UN RECLAMO VIEJO Y DARLE UN VALE",
+        "x": 750,
+        "y": 62,
+        "w": 1400,
+        "en": 65.42,
+        "size": 36,
+        "color": "tiza",
+        "fuente": "imprenta",
+        "alinea": "centro"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 12960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 12760,
+      "y": 470,
+      "w": 760,
+      "en": 0,
+      "entra": "abajo",
+      "peso": "pesado",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "VALE DE CONSOLIDACIÓN",
+        "x": 380,
+        "y": 120,
+        "w": 640,
+        "en": 70.25,
+        "size": 34,
+        "color": "tinta",
+        "fuente": "imprenta"
+       },
+       {
+        "tipo": "texto",
+        "texto": "OBLIGACIÓN DEL ESTADO",
+        "x": 380,
+        "y": 230,
+        "w": 640,
+        "en": 71.92,
+        "size": 40,
+        "color": "tinta",
+        "fuente": "imprentaItalica"
+       },
+       {
+        "tipo": "texto",
+        "texto": "6 % DE INTERÉS",
+        "x": 380,
+        "y": 320,
+        "w": 640,
+        "en": 74.04,
+        "size": 32,
+        "color": "rojo",
+        "fuente": "mono"
+       }
+      ],
+      "mueve": [
+       {
+        "en": 79.26,
+        "dura": 1.0,
+        "x": 13380,
+        "y": 540,
+        "escala": 0.8,
+        "rot": 4,
+        "peso": "ligero"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-12-monedas.png",
+      "x": 13500,
+      "y": 820,
+      "w": 300,
+      "en": 75.38,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "NO ES EFECTIVO",
+        "x": 150,
+        "y": 115,
+        "w": 300,
+        "en": 76.94,
+        "size": 26,
+        "color": "rojo",
+        "fuente": "mono",
+        "entra": "crece"
+       }
+      ],
+      "sale": 78.96000000000001
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 14960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-17-reclamos-viejos.png",
+      "x": 14700,
+      "y": 560,
+      "w": 640,
+      "en": 0,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.3,
+        "dura": 0.01
+       },
+       {
+        "en": 90.78,
+        "nivel": 1,
+        "dura": 1.2
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 14640,
+      "y": 380,
+      "w": 300,
+      "en": 90.17,
+      "entra": "cae",
+      "rot": -8
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 14790,
+      "y": 430,
+      "w": 300,
+      "en": 90.52,
+      "entra": "cae",
+      "rot": 6
+     },
+     {
+      "tipo": "caja",
+      "x": 15450,
+      "y": 560,
+      "w": 760,
+      "h": 330,
+      "color": "#26392f",
+      "en": 91.11999999999999,
+      "hijos": [
+       {
+        "tipo": "tiza",
+        "texto": [
+         "«EL TOQUE DE MIDAS",
+         "DE LA CONSOLIDACIÓN»",
+         "Q, p. 170"
+        ],
+        "x": 380,
+        "y": 165,
+        "w": 720,
+        "en": 91.52,
+        "size": 46,
+        "color": "tiza",
+        "fuente": "imprenta",
+        "alinea": "centro"
+       }
+      ]
+     },
+     {
+      "tipo": "velo",
+      "id": "fondo",
+      "w": 2040,
+      "color": "#1d1813",
+      "en": 0,
+      "entra": "corte",
+      "x": 16960,
+      "y": 540
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-archivo.png",
+      "x": 16960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.35,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 17450,
+      "y": 330,
+      "w": 620,
+      "h": 130,
+      "color": "#3b2a20",
+      "en": 98.09,
+      "entra": "der",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "EP. 2 · OFICIALES PREMIADOS",
+         "CON BIENES CONFISCADOS"
+        ],
+        "x": 310,
+        "y": 65,
+        "w": 600,
+        "en": 98.09,
+        "size": 28,
+        "color": "papel",
+        "fuente": "mono"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/retratos/medallon-echenique.png",
+      "x": 16760,
+      "y": 470,
+      "w": 520,
+      "en": 0,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 18960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj01-06-islas.png",
+      "x": 18420,
+      "y": 300,
+      "w": 560,
+      "en": 112.94,
+      "sombra": false
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-17-reclamos-viejos.png",
+      "x": 19000,
+      "y": 300,
+      "w": 360,
+      "en": 113.76
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-08-libro-ley-abierto.png",
+      "x": 19520,
+      "y": 300,
+      "w": 460,
+      "en": 115.0
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 18640,
+      "y": 760,
+      "w": 400,
+      "en": 116.11
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/retratos/medallon-echenique.png",
+      "x": 19300,
+      "y": 760,
+      "w": 300,
+      "en": 117.64,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
+     }
+    ],
+    "camara": [
+     {
+      "en": 9.05,
+      "dura": 1.6,
+      "x": 980,
+      "y": 720,
+      "escala": 2.0,
+      "peso": "pesado"
+     },
+     {
+      "en": 9.63,
+      "dura": 1.4,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 16.86,
+      "dura": 1.2,
+      "x": 4960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 29.06,
+      "dura": 1.2,
+      "x": 6960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 34.77,
+      "dura": 1.4,
+      "x": 7500,
+      "y": 600,
+      "escala": 1.15,
+      "peso": "pesado"
+     },
+     {
+      "en": 41.76,
+      "dura": 1.2,
+      "x": 8960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 53.82,
+      "dura": 1.2,
+      "x": 10960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 66.64,
+      "dura": 1.2,
+      "x": 12960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 80.58,
+      "dura": 1.2,
+      "x": 14960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 94.91,
+      "dura": 1.0,
+      "x": 16960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 112.64,
+      "dura": 1.4,
+      "x": 18960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 28.060000000000002,
+      "nombre": "saco",
+      "volumen": 0.5
+     },
+     {
+      "en": 29.060000000000002,
+      "nombre": "saco",
+      "volumen": 0.4
+     },
+     {
+      "en": 32.71,
+      "nombre": "sello",
+      "volumen": 0.45
+     },
+     {
+      "en": 59.51,
+      "nombre": "pluma",
+      "volumen": 0.3
+     },
+     {
+      "en": 62.68,
+      "nombre": "sello",
+      "volumen": 0.4
+     },
+     {
+      "en": 79.26,
+      "nombre": "hoja",
+      "volumen": 0.4
+     },
+     {
+      "en": 90.47,
+      "nombre": "hoja",
+      "volumen": 0.3
+     },
+     {
+      "en": 91.52,
+      "nombre": "lapiz",
+      "volumen": 0.25
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0.18,
+      "forma": "ficha",
+      "texto": "PERÚ · HACIA 1850",
+      "x": 110,
+      "y": 120,
+      "hasta": 6.94
+     },
+     {
+      "en": 7.24,
+      "forma": "ficha",
+      "texto": [
+       "RAMÓN CASTILLA",
+       "PRESIDENTE · 1845–1851"
+      ],
+      "x": 110,
+      "y": 120,
+      "hasta": 9.83
+     },
+     {
+      "en": 10.13,
+      "forma": "tira",
+      "texto": [
+       "ISLAS DE CHINCHA",
+       "FRENTE A PISCO"
+      ],
+      "x": 110,
+      "y": 120,
+      "hasta": 14.25
+     },
+     {
+      "en": 14.45,
+      "forma": "tira",
+      "texto": "EN GRAN BRETAÑA: ABONO",
+      "x": 110,
+      "y": 120,
+      "hasta": 16.96
+     },
+     {
+      "en": 20.73,
+      "forma": "tira",
+      "texto": [
+       "JORNALEROS · PRESOS · PERSONAS ESCLAVIZADAS",
+       "INMIGRANTES CHINOS EN TRABAJO FORZOSO"
+      ],
+      "x": 110,
+      "y": 120,
+      "hasta": 28.96
+     },
+     {
+      "en": 29.7,
+      "forma": "tira",
+      "texto": "LA DEUDA DE LONDRES: ARREGLADA EN 1849",
+      "x": 110,
+      "y": 120,
+      "hasta": 35.27
+     },
+     {
+      "en": 37.1,
+      "forma": "tira",
+      "texto": [
+       "LA DEUDA DE ADENTRO",
+       "DESDE LA INDEPENDENCIA, Y A VECES DESDE LA COLONIA"
+      ],
+      "x": 110,
+      "y": 120,
+      "hasta": 41.76
+     },
+     {
+      "en": 44.46,
+      "forma": "tira",
+      "texto": "EJEMPLO: PRESTÓ EN UN APURO",
+      "x": 160,
+      "y": 900,
+      "size": 22,
+      "hasta": 53.82
+     },
+     {
+      "en": 48.52,
+      "forma": "tira",
+      "texto": "EJEMPLO: GANADO Y COSECHAS PARA LAS TROPAS",
+      "x": 1000,
+      "y": 900,
+      "size": 22,
+      "hasta": 53.82
+     },
+     {
+      "en": 58.36,
+      "forma": "ficha",
+      "texto": "LEY DEL 16 DE MARZO DE 1850",
+      "x": 110,
+      "y": 120,
+      "hasta": 66.74
+     },
+     {
+      "en": 65.22,
+      "forma": "tira",
+      "texto": "CONSOLIDACIÓN",
+      "x": 1250,
+      "y": 120,
+      "hasta": 66.74
+     },
+     {
+      "en": 84.36,
+      "forma": "tira",
+      "texto": "CASI SIN VALOR",
+      "x": 110,
+      "y": 120,
+      "hasta": 86.13
+     },
+     {
+      "en": 86.33,
+      "forma": "tira",
+      "texto": [
+       "DESDE FINES DE LOS AÑOS 1840",
+       "ANTES DE LA LEY"
+      ],
+      "x": 110,
+      "y": 120,
+      "hasta": 94.91
+     },
+     {
+      "en": 95.51,
+      "forma": "ficha",
+      "texto": [
+       "JOSÉ RUFINO ECHENIQUE",
+       "PRESIDENTE · 1851–1855"
+      ],
+      "x": 1150,
+      "y": 560,
+      "hasta": 101.99
+     },
+     {
+      "en": 102.29,
+      "forma": "tira",
+      "texto": [
+       "GASTÓ EN LA CAMPAÑA",
+       "MÁS DE LO QUE PODÍA GANAR · Q, p. 168"
+      ],
+      "x": 1150,
+      "y": 560,
+      "hasta": 105.85
+     },
+     {
+      "en": 105.6,
+      "forma": "cita",
+      "texto": "«Asegurar la influencia del nuevo presidente mediante préstamos personales»",
+      "x": 1150,
+      "y": 560,
+      "pie": "J. RANDOLPH CLAY, DIPLOMÁTICO DE EE. UU., SEGÚN Q, p. 168",
+      "ancho": 680,
+      "hasta": 113.54
+     }
+    ]
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s01-animatic.mp3",
+     "nivel": 0.3
+    },
+    "ambientes": [
+     {
+      "nombre": "mar",
+      "nivel": 0.8,
+      "hasta_beat": "trabajo_fin"
+     },
+     {
+      "nombre": "cuarto",
+      "nivel": 0.5,
+      "desde_beat": "trabajo_fin"
+     }
+    ],
+    "duck_db": -15
+   },
+   "camara": [
+    {
+     "beat": "islas",
+     "movimiento": "del mapa a Pisco y a las islas; después, de un lugar de la mesa al siguiente",
+     "motivo": "la voz recorre de la costa a las islas, de la plata de afuera a la deuda de adentro: el espectador recorre con ella"
+    },
+    {
+     "beat": "tablero",
+     "movimiento": "al tablero del «Entonces»",
+     "motivo": "junta lo dicho en una imagen (§8)"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "seccion": "la ley de los dos huecos",
+   "componente": "Mesa",
+   "duracion_s": 82.71,
+   "cola_s": 2.0,
+   "intensidad": 3,
+   "cambio": "de «pagar las deudas es una buena idea» a «una buena idea con dos huecos, y lo que entró por ellos tiene un nombre: corrupción»",
+   "intencion": "los huecos subrayados en la ley; el papel que cambia de mano; las cuatro manos con un tic cada una; la pizarra con la definición; la cámara se abre y quedan el circuito y su nombre",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "pizarra": 61.02
+   },
+   "props": {
+    "fondo": "#1d1813",
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "vectorcraft/estado.svg",
+      "x": 1100,
+      "y": 470,
+      "w": 1920,
+      "en": 0,
+      "sombra": false
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/comprador-a-toma-folio.png",
+      "x": 250,
+      "y": 600,
+      "w": 420,
+      "en": 0.4,
+      "mueve": [
+       {
+        "en": 1.5,
+        "dura": 3.0,
+        "x": 520,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-08-libro-ley-abierto.png",
+      "x": 2960,
+      "y": 560,
+      "w": 1300,
+      "en": 0,
+      "entra": "abajo",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "RECLAMOS MAL SUSTENTADOS: ________",
+        "x": 340,
+        "y": 300,
+        "w": 540,
+        "en": 18.87,
+        "size": 30,
+        "color": "tinta",
+        "fuente": "maquina",
+        "subraya": 19.37
+       },
+       {
+        "tipo": "texto",
+        "texto": "TRASPASO DE VALES: ________",
+        "x": 960,
+        "y": 300,
+        "w": 540,
+        "en": 20.37,
+        "size": 30,
+        "color": "tinta",
+        "fuente": "maquina",
+        "subraya": 20.87
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 4960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/reclamante-a-ofrece-folio.png",
+      "x": 4420,
+      "y": 580,
+      "w": 460,
+      "en": 0,
+      "entra": "izq"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/comprador-a-toma-folio.png",
+      "x": 5500,
+      "y": 580,
+      "w": 460,
+      "en": 0.2,
+      "entra": "der"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-03-folio-reclamo-pestana-roja.png",
+      "x": 4640,
+      "y": 520,
+      "w": 170,
+      "en": 25.57,
+      "mueve": [
+       {
+        "en": 25.87,
+        "dura": 1.2,
+        "x": 5300,
+        "y": 520,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 6960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/intermediario-explica-tramite.png",
+      "x": 6500,
+      "y": 580,
+      "w": 470,
+      "en": 35.24,
+      "entra": "izq"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/funcionario-revisa-reclamo.png",
+      "x": 7420,
+      "y": 580,
+      "w": 470,
+      "en": 38.48,
+      "entra": "der"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-19-carta-1852.png",
+      "x": 6960,
+      "y": 760,
+      "w": 260,
+      "en": 45.05,
+      "entra": "cae",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "firma",
+        "x": 175,
+        "y": 300,
+        "w": 160,
+        "en": 46.39,
+        "size": 34,
+        "color": "rojo",
+        "fuente": "caligrafia",
+        "tacha": 46.99
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 8960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/reclamante-a-ofrece-folio.png",
+      "x": 8300,
+      "y": 560,
+      "w": 330,
+      "en": 53.28
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/comprador-a-toma-folio.png",
+      "x": 8760,
+      "y": 560,
+      "w": 330,
+      "en": 54.41
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/intermediario-explica-tramite.png",
+      "x": 9200,
+      "y": 560,
+      "w": 330,
+      "en": 55.06
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/funcionario-revisa-reclamo.png",
+      "x": 9640,
+      "y": 560,
+      "w": 330,
+      "en": 57.92
+     },
+     {
+      "tipo": "texto",
+      "texto": "VENDE BARATO",
+      "x": 8300,
+      "y": 860,
+      "w": 400,
+      "en": 53.480000000000004,
+      "size": 26,
+      "color": "papel",
+      "fuente": "mono"
+     },
+     {
+      "tipo": "texto",
+      "texto": "COMPRA",
+      "x": 8760,
+      "y": 860,
+      "w": 400,
+      "en": 54.61,
+      "size": 26,
+      "color": "papel",
+      "fuente": "mono"
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        8430,
+        360
+       ],
+       [
+        8630,
+        360
+       ]
+      ],
+      "en": 54.41,
+      "dura": 0.5,
+      "color": "ocre",
+      "grosor": 4,
+      "x": 960,
+      "y": 540
+     },
+     {
+      "tipo": "texto",
+      "texto": "MUEVE EL EXPEDIENTE",
+      "x": 9200,
+      "y": 860,
+      "w": 400,
+      "en": 55.260000000000005,
+      "size": 26,
+      "color": "papel",
+      "fuente": "mono"
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        8890,
+        360
+       ],
+       [
+        9070,
+        360
+       ]
+      ],
+      "en": 55.06,
+      "dura": 0.5,
+      "color": "ocre",
+      "grosor": 4,
+      "x": 960,
+      "y": 540
+     },
+     {
+      "tipo": "texto",
+      "texto": "APRUEBA",
+      "x": 9640,
+      "y": 860,
+      "w": 400,
+      "en": 58.120000000000005,
+      "size": 26,
+      "color": "papel",
+      "fuente": "mono"
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        9330,
+        360
+       ],
+       [
+        9510,
+        360
+       ]
+      ],
+      "en": 57.92,
+      "dura": 0.5,
+      "color": "ocre",
+      "grosor": 4,
+      "x": 960,
+      "y": 540
+     },
+     {
+      "tipo": "pizarra",
+      "x": 10960,
+      "y": 540,
+      "en": 0,
+      "entra": "corte"
+     },
+     {
+      "tipo": "tiza",
+      "texto": "CORRUPCIÓN, SEGÚN QUIROZ",
+      "x": 10960,
+      "y": 170,
+      "w": 1500,
+      "en": 62.07,
+      "size": 54,
+      "color": "tiza",
+      "fuente": "imprenta",
+      "alinea": "centro"
+     },
+     {
+      "tipo": "tiza",
+      "texto": "QUIÉNES: CAMARILLAS + INTERESES PRIVADOS",
+      "x": 10960,
+      "y": 330,
+      "w": 1500,
+      "en": 66.38,
+      "size": 42,
+      "color": "tiza",
+      "fuente": "imprenta",
+      "alinea": "centro",
+      "foco": [
+       {
+        "en": 66.38,
+        "hasta": 70.2
+       }
+      ]
+     },
+     {
+      "tipo": "tiza",
+      "texto": "CÓMO: DESVÍAN RECURSOS, TUERCEN REGLAS",
+      "x": 10960,
+      "y": 450,
+      "w": 1500,
+      "en": 72.21,
+      "size": 42,
+      "color": "tiza",
+      "fuente": "imprenta",
+      "alinea": "centro",
+      "foco": [
+       {
+        "en": 72.21,
+        "hasta": 75.81
+       }
+      ]
+     },
+     {
+      "tipo": "tiza",
+      "texto": "CONTRA QUÉ: EL DESARROLLO",
+      "x": 10960,
+      "y": 570,
+      "w": 1500,
+      "en": 75.81,
+      "size": 42,
+      "color": "tiza",
+      "fuente": "imprenta",
+      "alinea": "centro",
+      "foco": [
+       {
+        "en": 75.81,
+        "hasta": 77.9
+       }
+      ]
+     },
+     {
+      "tipo": "tiza",
+      "texto": "NO SOLO «EL TOSCO SAQUEO DE LOS FONDOS PÚBLICOS» · Q, p. 38",
+      "x": 10960,
+      "y": 740,
+      "w": 1600,
+      "en": 79.47,
+      "size": 34,
+      "color": "tiza",
+      "fuente": "imprenta",
+      "alinea": "centro"
+     }
+    ],
+    "camara": [
+     {
+      "en": 13.18,
+      "dura": 1.2,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 22.06,
+      "dura": 1.2,
+      "x": 4960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 32.6,
+      "dura": 1.2,
+      "x": 6960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 49.48,
+      "dura": 1.2,
+      "x": 8960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 60.42,
+      "dura": 1.6,
+      "x": 10960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 82.58,
+      "dura": 2.2,
+      "x": 9960,
+      "y": 540,
+      "escala": 0.5,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 19.37,
+      "nombre": "lapiz",
+      "volumen": 0.3
+     },
+     {
+      "en": 20.87,
+      "nombre": "lapiz",
+      "volumen": 0.3
+     },
+     {
+      "en": 25.87,
+      "nombre": "hoja",
+      "volumen": 0.35
+     },
+     {
+      "en": 45.05,
+      "nombre": "carta",
+      "volumen": 0.3
+     },
+     {
+      "en": 53.28,
+      "nombre": "tic",
+      "volumen": 0.4
+     },
+     {
+      "en": 54.41,
+      "nombre": "tic",
+      "volumen": 0.4
+     },
+     {
+      "en": 55.06,
+      "nombre": "tic",
+      "volumen": 0.4
+     },
+     {
+      "en": 57.92,
+      "nombre": "tic",
+      "volumen": 0.4
+     },
+     {
+      "en": 66.38,
+      "nombre": "lapiz",
+      "volumen": 0.25
+     },
+     {
+      "en": 72.21,
+      "nombre": "lapiz",
+      "volumen": 0.25
+     },
+     {
+      "en": 75.81,
+      "nombre": "lapiz",
+      "volumen": 0.25
+     },
+     {
+      "en": 79.47,
+      "nombre": "lapiz",
+      "volumen": 0.25
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 3.83,
+      "forma": "tira",
+      "texto": "QUIEN PAGA SUS DEUDAS RECUPERA LA CONFIANZA",
+      "x": 110,
+      "y": 120,
+      "hasta": 8.88
+     },
+     {
+      "en": 9.61,
+      "forma": "cita",
+      "texto": "«Fundamento importante del crédito público moderno»",
+      "x": 110,
+      "y": 120,
+      "pie": "Q, p. 169",
+      "ancho": 900,
+      "hasta": 13.28
+     },
+     {
+      "en": 14.46,
+      "forma": "tira",
+      "texto": "DOS HUECOS EN LA LEY",
+      "x": 110,
+      "y": 120,
+      "hasta": 22.16
+     },
+     {
+      "en": 27.16,
+      "forma": "tira",
+      "texto": "PRECIO DE COMPRA: MUY BAJO",
+      "x": 160,
+      "y": 900,
+      "hasta": 32.7
+     },
+     {
+      "en": 30.87,
+      "forma": "tira",
+      "texto": "VALOR RECONOCIDO: MUCHAS VECES MAYOR",
+      "x": 1020,
+      "y": 900,
+      "hasta": 33.5
+     },
+     {
+      "en": 35.24,
+      "forma": "ficha",
+      "texto": [
+       "INTERMEDIARIO",
+       "MUEVE EL EXPEDIENTE"
+      ],
+      "x": 110,
+      "y": 120,
+      "hasta": 49.58
+     },
+     {
+      "en": 38.48,
+      "forma": "ficha",
+      "texto": [
+       "FUNCIONARIO",
+       "PARTICIPACIONES Y COMISIONES ILEGALES"
+      ],
+      "x": 1100,
+      "y": 120,
+      "hasta": 49.58
+     },
+     {
+      "en": 51.96,
+      "forma": "tira",
+      "texto": "UN RECLAMO, CUATRO MANOS",
+      "x": 110,
+      "y": 120,
+      "hasta": 60.52
+     },
+     {
+      "en": 67.38,
+      "forma": "pie",
+      "texto": "Definición completa: Q, p. 38",
+      "x": 960,
+      "y": 950,
+      "alinea": "centro",
+      "hasta": 79.27
+     }
+    ]
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s02-animatic.mp3",
+     "nivel": 0.28
+    },
+    "ambientes": [
+     {
+      "nombre": "cuarto",
+      "nivel": 0.5
+     }
+    ],
+    "duck_db": -15
+   },
+   "camara": [
+    {
+     "beat": "pizarra",
+     "movimiento": "paneo a la pizarra y, al final, se abre",
+     "motivo": "del mecanismo a su nombre; al abrirse quedan juntos el circuito y la definición"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "seccion": "el expediente de Novoa",
+   "componente": "Mesa",
+   "duracion_s": 95.39,
+   "cola_s": 2.0,
+   "intensidad": 5,
+   "cambio": "de «así funcionaba» a «así se aprobó un reclamo que el presidente había dado por vencido»",
+   "intencion": "sistema de la escena 3 (versión F): presentación en primer plano y un papel por dueño; en «Días después» la mesa se apaga y el vale cae solo, con el único silencio del episodio",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "dias": 51.66,
+    "cifra": 53.8,
+    "silencio_desde": 56.91,
+    "silencio_hasta": 59.05
+   },
+   "props": {
+    "fondo": "#1d1813",
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.5,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-07-carpeta-abierta.png",
+      "x": 960,
+      "y": 560,
+      "w": 900,
+      "en": 0,
+      "entra": "abajo",
+      "peso": "pesado",
+      "sale": 6.760000000000001
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/retratos/medallon-novoa.png",
+      "x": 960,
+      "y": 470,
+      "w": 440,
+      "en": 6.86,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "mueve": [
+       {
+        "en": 8.46,
+        "dura": 0.8,
+        "x": 250,
+        "y": 250,
+        "escala": 0.36,
+        "peso": "natural"
+       }
+      ],
+      "apaga": [
+       {
+        "en": 51.66,
+        "nivel": 0.25,
+        "dura": 0.9
+       },
+       {
+        "en": 84.69999999999999,
+        "nivel": 1,
+        "dura": 1.2
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-03-folio-reclamo-pestana-roja.png",
+      "x": 420,
+      "y": 600,
+      "w": 430,
+      "en": 8.46,
+      "entra": "izq",
+      "apaga": [
+       {
+        "en": 51.66,
+        "nivel": 0.25,
+        "dura": 0.9
+       },
+       {
+        "en": 84.69999999999999,
+        "nivel": 1,
+        "dura": 1.2
+       }
+      ],
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "HACIENDA EXPROPIADA"
+        ],
+        "x": 215,
+        "y": 230,
+        "w": 380,
+        "en": 9.55,
+        "size": 28,
+        "color": "tinta",
+        "fuente": "maquina"
+       },
+       {
+        "tipo": "texto",
+        "texto": [
+         "500 PERSONAS",
+         "ESCLAVIZADAS"
+        ],
+        "x": 215,
+        "y": 330,
+        "w": 380,
+        "en": 12.58,
+        "size": 28,
+        "color": "tinta",
+        "fuente": "maquina"
+       },
+       {
+        "tipo": "texto",
+        "texto": [
+         "LUCRO CESANTE",
+         "32 AÑOS"
+        ],
+        "x": 215,
+        "y": 450,
+        "w": 380,
+        "en": 17.97,
+        "size": 28,
+        "color": "tinta",
+        "fuente": "maquina"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-07-carpeta-cerrada.png",
+      "x": 1050,
+      "y": 300,
+      "w": 300,
+      "en": 36.77,
+      "entra": "arriba",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.45,
+        "dura": 0.01
+       },
+       {
+        "en": 51.66,
+        "nivel": 0.25,
+        "dura": 0.9
+       }
+      ],
+      "rot": -5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-07-carpeta-cerrada.png",
+      "x": 1150,
+      "y": 340,
+      "w": 300,
+      "en": 37.07,
+      "entra": "arriba",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.45,
+        "dura": 0.01
+       },
+       {
+        "en": 51.66,
+        "nivel": 0.25,
+        "dura": 0.9
+       }
+      ],
+      "rot": 4
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/retratos/medallon-elias.png",
+      "x": 960,
+      "y": 470,
+      "w": 440,
+      "en": 27.21,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "mueve": [
+       {
+        "en": 28.810000000000002,
+        "dura": 0.8,
+        "x": 830,
+        "y": 250,
+        "escala": 0.36
+       }
+      ],
+      "apaga": [
+       {
+        "en": 51.66,
+        "nivel": 0.25,
+        "dura": 0.9
+       },
+       {
+        "en": 84.69999999999999,
+        "nivel": 1,
+        "dura": 1.2
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-13-carta-elias.png",
+      "x": 960,
+      "y": 640,
+      "w": 400,
+      "en": 29.810000000000002,
+      "entra": "abajo",
+      "apaga": [
+       {
+        "en": 51.66,
+        "nivel": 0.25,
+        "dura": 0.9
+       },
+       {
+        "en": 84.69999999999999,
+        "nivel": 1,
+        "dura": 1.2
+       }
+      ],
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "PIDE: 500 000",
+         "A 600 000 PESOS"
+        ],
+        "x": 200,
+        "y": 250,
+        "w": 360,
+        "en": 42.07,
+        "size": 30,
+        "color": "tinta",
+        "fuente": "maquina"
+       },
+       {
+        "tipo": "texto",
+        "texto": [
+         "SU COMISIÓN:",
+         "200 000"
+        ],
+        "x": 200,
+        "y": 400,
+        "w": 360,
+        "en": 45.06,
+        "size": 28,
+        "color": "rojo",
+        "fuente": "maquina"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/retratos/medallon-echenique.png",
+      "x": 1500,
+      "y": 250,
+      "w": 160,
+      "en": 47.37,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "apaga": [
+       {
+        "en": 51.66,
+        "nivel": 0.25,
+        "dura": 0.9
+       },
+       {
+        "en": 84.69999999999999,
+        "nivel": 1,
+        "dura": 1.2
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-14-oficio-echenique.png",
+      "x": 1500,
+      "y": 640,
+      "w": 380,
+      "en": 47.37,
+      "entra": "der",
+      "apaga": [
+       {
+        "en": 51.66,
+        "nivel": 0.25,
+        "dura": 0.9
+       },
+       {
+        "en": 84.69999999999999,
+        "nivel": 1,
+        "dura": 1.2
+       }
+      ],
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "FUERA DE PLAZO",
+        "x": 190,
+        "y": 280,
+        "w": 360,
+        "en": 49.76,
+        "size": 34,
+        "color": "rojo",
+        "fuente": "imprenta",
+        "entra": "crece",
+        "peso": "tenso",
+        "dura": 0.3,
+        "rot": -6
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 960,
+      "y": 520,
+      "w": 980,
+      "en": 53.8,
+      "entra": "cae",
+      "dura": 0.7,
+      "peso": "solemne",
+      "sale": 84.5,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "948 500",
+        "x": 490,
+        "y": 260,
+        "w": 800,
+        "en": 54.099999999999994,
+        "size": 120,
+        "color": "tinta",
+        "fuente": "titulo"
+       },
+       {
+        "tipo": "texto",
+        "texto": "PESOS EN VALES",
+        "x": 490,
+        "y": 380,
+        "w": 800,
+        "en": 54.4,
+        "size": 40,
+        "color": "tinta",
+        "fuente": "mono"
+       }
+      ],
+      "mueve": [
+       {
+        "en": 59.1,
+        "dura": 0.9,
+        "x": 960,
+        "y": 360,
+        "escala": 0.62,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/retratos/medallon-torrico.png",
+      "x": 420,
+      "y": 760,
+      "w": 260,
+      "en": 71.09,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "sale": 84.5
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-15-recibo-novoa.png",
+      "x": 1560,
+      "y": 640,
+      "w": 190,
+      "en": 78.36,
+      "entra": "der",
+      "sale": 84.5,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "PROBABLE-",
+         "MENTE",
+         "≈ 180 000",
+         "PESOS",
+         "EN VALES"
+        ],
+        "x": 95,
+        "y": 300,
+        "w": 180,
+        "en": 80.59,
+        "size": 22,
+        "color": "tinta",
+        "fuente": "maquina"
+       }
+      ]
+     }
+    ],
+    "camara": [
+     {
+      "en": 84.7,
+      "dura": 2.0,
+      "x": 960,
+      "y": 560,
+      "escala": 0.92,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 8.46,
+      "nombre": "hoja",
+      "volumen": 0.35
+     },
+     {
+      "en": 28.810000000000002,
+      "nombre": "carta",
+      "volumen": 0.35
+     },
+     {
+      "en": 49.76,
+      "nombre": "sello",
+      "volumen": 0.45
+     },
+     {
+      "en": 47.37,
+      "nombre": "hoja",
+      "volumen": 0.3
+     },
+     {
+      "en": 78.36,
+      "nombre": "hoja",
+      "volumen": 0.3
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 2.78,
+      "forma": "tira",
+      "texto": "2 DE LAS 4 MANOS: INTERMEDIARIO Y FUNCIONARIO",
+      "x": 110,
+      "y": 110,
+      "hasta": 6.66
+     },
+     {
+      "en": 7.16,
+      "forma": "ficha",
+      "texto": [
+       "IGNACIA NOVOA DE ARREDONDO",
+       "RECLAMANTE"
+      ],
+      "x": 960,
+      "y": 760,
+      "alinea": "centro",
+      "hasta": 9.56
+     },
+     {
+      "en": 23.07,
+      "forma": "ficha",
+      "texto": [
+       "ABOLICIÓN DE LA ESCLAVITUD",
+       "HUANCAYO · 3 DE DICIEMBRE DE 1854"
+      ],
+      "x": 110,
+      "y": 960,
+      "hasta": 27.01
+     },
+     {
+      "en": 27.51,
+      "forma": "ficha",
+      "texto": [
+       "DOMINGO ELÍAS",
+       "INTERMEDIARIO · CAPITALISTA"
+      ],
+      "x": 960,
+      "y": 760,
+      "alinea": "centro",
+      "hasta": 29.91
+     },
+     {
+      "en": 35.34,
+      "forma": "tira",
+      "texto": "COMISIÓN LEGÍTIMA, SEGÚN QUIROZ",
+      "x": 110,
+      "y": 960,
+      "hasta": 39.08
+     },
+     {
+      "en": 42.67,
+      "forma": "pie",
+      "texto": "≈ 70–85 MILLONES DE SOLES DE HOY* · Q, p. 171",
+      "x": 960,
+      "y": 990,
+      "alinea": "centro",
+      "hasta": 47.17
+     },
+     {
+      "en": 47.37,
+      "forma": "ficha",
+      "texto": [
+       "ECHENIQUE",
+       "PRESIDENTE"
+      ],
+      "x": 1640,
+      "y": 150,
+      "hasta": 51.66
+     },
+     {
+      "en": 62.69,
+      "forma": "tira",
+      "texto": "1,6 A 1,9 VECES LO QUE PEDÍA ELÍAS",
+      "x": 960,
+      "y": 640,
+      "alinea": "centro",
+      "hasta": 70.89
+     },
+     {
+      "en": 71.09,
+      "forma": "ficha",
+      "texto": [
+       "JUAN CRISÓSTOMO TORRICO",
+       "MINISTRO DE GUERRA"
+      ],
+      "x": 600,
+      "y": 660,
+      "hasta": 78.26
+     },
+     {
+      "en": 72.36,
+      "forma": "cita",
+      "texto": "Le aseguró a Novoa que el reclamo «solamente podría ser aprobado con su intervención»",
+      "x": 600,
+      "y": 820,
+      "pie": "Q, p. 171",
+      "ancho": 820,
+      "hasta": 78.26
+     },
+     {
+      "en": 85.3,
+      "forma": "tira",
+      "texto": "DOCUMENTADO: QUIÉN DIJO «FUERA DE PLAZO», QUIÉN INTERVINO, CUÁNTO SE APROBÓ",
+      "x": 960,
+      "y": 990,
+      "alinea": "centro",
+      "size": 22
+     }
+    ]
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s03-animatic.mp3",
+     "nivel": 0.3
+    },
+    "ambientes": [
+     {
+      "nombre": "cuarto",
+      "nivel": 0.5
+     }
+    ],
+    "duck_db": -15,
+    "silencio": {
+     "desde_beat": "silencio_desde",
+     "hasta_beat": "silencio_hasta"
+    }
+   },
+   "camara": [
+    {
+     "beat": "cifra",
+     "movimiento": "quieta hasta el final; se abre al tablero",
+     "motivo": "la cifra pesa con la cámara quieta; el tablero junta a los cuatro"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "seccion": "me los firmara de preferencia",
+   "componente": "Mesa",
+   "duracion_s": 80.031,
+   "cola_s": 1.6,
+   "intensidad": 3,
+   "cambio": "de «un caso» a «una red con un mariscal, coroneles y parientes»",
+   "intencion": "las cartas entran tensas y frenan al leerse; las siluetas sin cara alrededor de Torrico (satélites); el grabado de 1855 y la cámara al cigarro",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "grabado": 60.12,
+    "tablero": 73.44
+   },
+   "props": {
+    "fondo": "#1d1813",
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.5,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-07-carpeta-cerrada.png",
+      "x": 960,
+      "y": 560,
+      "w": 600,
+      "en": 0,
+      "sale": 1.4,
+      "mueve": [
+       {
+        "en": 0.6,
+        "dura": 0.8,
+        "x": 1500,
+        "y": 1100,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-mariscal.png",
+      "x": 960,
+      "y": 460,
+      "w": 420,
+      "en": 5.34,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "mueve": [
+       {
+        "en": 7.14,
+        "dura": 0.8,
+        "x": 260,
+        "y": 230,
+        "escala": 0.45
+       }
+      ],
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-coronel.png",
+      "x": 960,
+      "y": 460,
+      "w": 420,
+      "en": 9.66,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "mueve": [
+       {
+        "en": 11.46,
+        "dura": 0.8,
+        "x": 1660,
+        "y": 230,
+        "escala": 0.45
+       }
+      ],
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-19-carta-1852.png",
+      "x": 560,
+      "y": 640,
+      "w": 470,
+      "en": 15.5,
+      "entra": "izq",
+      "peso": "tenso",
+      "dura": 0.4,
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ],
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "«Me haría U. un distinguido",
+         "servicio si U. me los firmara",
+         "de preferencia»"
+        ],
+        "x": 235,
+        "y": 300,
+        "w": 440,
+        "en": 16.0,
+        "size": 28,
+        "color": "tinta",
+        "fuente": "libro",
+        "subraya": 19.34
+       },
+       {
+        "tipo": "texto",
+        "texto": "LIMA, 7 DE ENERO DE 1852",
+        "x": 235,
+        "y": 520,
+        "w": 440,
+        "en": 16.400000000000002,
+        "size": 18,
+        "color": "tinta",
+        "fuente": "mono"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-19-carta-1852.png",
+      "x": 1000,
+      "y": 680,
+      "w": 470,
+      "en": 28.009999999999998,
+      "entra": "der",
+      "peso": "tenso",
+      "dura": 0.4,
+      "rot": 3,
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ],
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "«Estos 40 mil y pico de pesos",
+         "me pertenecen a mí",
+         "exclusivamente»"
+        ],
+        "x": 235,
+        "y": 300,
+        "w": 440,
+        "en": 28.509999999999998,
+        "size": 28,
+        "color": "tinta",
+        "fuente": "libro"
+       },
+       {
+        "tipo": "texto",
+        "texto": "LIMA, 3 DE JUNIO DE 1852",
+        "x": 235,
+        "y": 520,
+        "w": 440,
+        "en": 28.91,
+        "size": 18,
+        "color": "tinta",
+        "fuente": "mono"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 1520,
+      "y": 520,
+      "w": 330,
+      "en": 34.34,
+      "entra": "cae",
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ],
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "CARRIÓN",
+        "x": 165,
+        "y": 110,
+        "w": 300,
+        "en": 34.34,
+        "size": 30,
+        "color": "tinta",
+        "fuente": "maquina",
+        "sale": 36.76
+       },
+       {
+        "tipo": "texto",
+        "texto": "LA FUENTE",
+        "x": 165,
+        "y": 110,
+        "w": 300,
+        "en": 36.86,
+        "size": 30,
+        "color": "rojo",
+        "fuente": "maquina",
+        "entra": "crece"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 1600,
+      "y": 640,
+      "w": 330,
+      "en": 34.86,
+      "entra": "cae",
+      "rot": 5,
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ],
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "ALBERTINI",
+        "x": 165,
+        "y": 110,
+        "w": 300,
+        "en": 34.86,
+        "size": 30,
+        "color": "tinta",
+        "fuente": "maquina",
+        "sale": 37.059999999999995
+       },
+       {
+        "tipo": "texto",
+        "texto": "LA FUENTE",
+        "x": 165,
+        "y": 110,
+        "w": 300,
+        "en": 37.16,
+        "size": 30,
+        "color": "rojo",
+        "fuente": "maquina",
+        "entra": "crece"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/retratos/medallon-torrico.png",
+      "x": 960,
+      "y": 860,
+      "w": 170,
+      "en": 39.16,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-coronel.png",
+      "x": 720,
+      "y": 900,
+      "w": 120,
+      "en": 39.36,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-coronel.png",
+      "x": 1200,
+      "y": 900,
+      "w": 120,
+      "en": 39.559999999999995,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ],
+      "foco": [
+       {
+        "en": 40.54
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-coronel.png",
+      "x": 960,
+      "y": 1010,
+      "w": 110,
+      "en": 39.76,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/retratos/medallon-echenique.png",
+      "x": 300,
+      "y": 860,
+      "w": 160,
+      "en": 48.82,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-anciano.png",
+      "x": 300,
+      "y": 600,
+      "w": 150,
+      "en": 49.02,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ]
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        300,
+        680
+       ],
+       [
+        300,
+        775
+       ]
+      ],
+      "en": 49.22,
+      "dura": 0.4,
+      "color": "papel",
+      "grosor": 3,
+      "punta": false,
+      "apaga": [
+       {
+        "en": 59.82,
+        "nivel": 0.2,
+        "dura": 0.8
+       },
+       {
+        "en": 73.14,
+        "nivel": 1,
+        "dura": 1.0
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/grabado-1855-gratitud-de-los-gallinazos.png",
+      "x": 960,
+      "y": 520,
+      "w": 1100,
+      "en": 60.12,
+      "entra": "abajo",
+      "dura": 0.8,
+      "peso": "pesado",
+      "sale": 72.94
+     }
+    ],
+    "camara": [
+     {
+      "en": 64.74,
+      "dura": 2.4,
+      "x": 942.4,
+      "y": 486.31161290322586,
+      "escala": 2.2,
+      "peso": "pesado"
+     },
+     {
+      "en": 72.94,
+      "dura": 1.6,
+      "x": 960,
+      "y": 560,
+      "escala": 0.95,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 15.700000000000001,
+      "nombre": "carta",
+      "volumen": 0.45
+     },
+     {
+      "en": 19.34,
+      "nombre": "pluma",
+      "volumen": 0.3
+     },
+     {
+      "en": 28.209999999999997,
+      "nombre": "carta",
+      "volumen": 0.45
+     },
+     {
+      "en": 36.76,
+      "nombre": "hoja",
+      "volumen": 0.35
+     },
+     {
+      "en": 73.44,
+      "nombre": "golpe",
+      "volumen": 0.25
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 5.64,
+      "forma": "ficha",
+      "texto": [
+       "MARISCAL ANTONIO GUTIÉRREZ DE LA FUENTE",
+       "«EN ALGÚN MOMENTO» MINISTRO DE GUERRA · Q, p. 174"
+      ],
+      "x": 110,
+      "y": 340,
+      "size": 22,
+      "hasta": 15.4
+     },
+     {
+      "en": 9.96,
+      "forma": "ficha",
+      "texto": [
+       "MANUEL DE MENDIBURU",
+       "MINISTRO DE HACIENDA · 1852"
+      ],
+      "x": 1810,
+      "y": 340,
+      "alinea": "derecha",
+      "hasta": 16.2
+     },
+     {
+      "en": 13.74,
+      "forma": "tira",
+      "texto": "VALES A NOMBRE DE OTRAS DOS PERSONAS",
+      "x": 110,
+      "y": 960,
+      "hasta": 18.3
+     },
+     {
+      "en": 18.3,
+      "forma": "pie",
+      "texto": "LA CARTA PIDE FIRMAR 98 000 PESOS EN VALES · Q, n. 121",
+      "x": 110,
+      "y": 990,
+      "hasta": 28.01
+     },
+     {
+      "en": 37.36,
+      "forma": "pie",
+      "texto": "ADEMÁS, A SU NOMBRE: 82 500 PESOS EN VALES · Q, n. 121",
+      "x": 1100,
+      "y": 990,
+      "hasta": 40.96
+     },
+     {
+      "en": 40.96,
+      "forma": "cita",
+      "texto": "«Figuras satélites intermediarias»",
+      "x": 1320,
+      "y": 990,
+      "pie": "Q, p. 175",
+      "hasta": 48.52
+     },
+     {
+      "en": 40.54,
+      "forma": "tira",
+      "texto": [
+       "CNEL. FELIPE COZ",
+       "731 200 PESOS EN VALES · EL 5.º MONTO MÁS GRANDE"
+      ],
+      "x": 1320,
+      "y": 850,
+      "size": 22,
+      "hasta": 48.52
+     },
+     {
+      "en": 49.12,
+      "forma": "ficha",
+      "texto": [
+       "PÍO TRISTÁN · SUEGRO DE ECHENIQUE",
+       "«REPENTINAMENTE» · 124 000 PESOS EN VALES"
+      ],
+      "x": 420,
+      "y": 560,
+      "size": 22,
+      "hasta": 59.82
+     },
+     {
+      "en": 56.52,
+      "forma": "pie",
+      "texto": "LA VIUDA DEL MINISTRO PIÉROLA: UN VALE DE 50 000 PESOS EN SU TESTAMENTO · 1857 · Q, p. 175",
+      "x": 110,
+      "y": 1010,
+      "hasta": 62.32
+     },
+     {
+      "en": 60.62,
+      "forma": "ficha",
+      "texto": [
+       "«GRATITUD DE LOS GALLINAZOS»",
+       "CÁNDIDO, «ADEFESIOS», LIMA, 1855 · BNP"
+      ],
+      "x": 110,
+      "y": 110,
+      "hasta": 66.04
+     },
+     {
+      "en": 74.64,
+      "forma": "pie",
+      "texto": "ECHENIQUE: 13 800 PESOS EN VALES, OFICIALMENTE · Q, n. 126",
+      "x": 110,
+      "y": 1000,
+      "size": 18
+     },
+     {
+      "en": 75.64,
+      "forma": "pie",
+      "texto": "TORRICO: 23 100 OFICIALMENTE, «PERO TUVO UNA PARTICIPACIÓN MUCHO MAYOR» · Q, n. 120",
+      "x": 1810,
+      "y": 1040,
+      "alinea": "derecha",
+      "size": 18
+     }
+    ]
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s04-animatic.mp3",
+     "nivel": 0.3
+    },
+    "ambientes": [
+     {
+      "nombre": "cuarto",
+      "nivel": 0.5,
+      "hasta_beat": "grabado"
+     },
+     {
+      "nombre": "viento",
+      "nivel": 0.5,
+      "desde_beat": "grabado",
+      "hasta_beat": "tablero"
+     },
+     {
+      "nombre": "cuarto",
+      "nivel": 0.5,
+      "desde_beat": "tablero"
+     }
+    ],
+    "duck_db": -15
+   },
+   "camara": [
+    {
+     "beat": "grabado",
+     "movimiento": "se acerca del grabado al cigarro y vuelve a la mesa",
+     "motivo": "el dato que la voz nombra es el cigarro"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "seccion": "de cinco a veinticuatro millones",
+   "componente": "Mesa",
+   "duracion_s": 67.33,
+   "cola_s": 1.6,
+   "intensidad": 4,
+   "cambio": "de «algunos casos» a «la deuda se multiplicó casi por cinco, y la red recibió su nombre»",
+   "intencion": "la misma pila del gancho vuelve a crecer; dos barras que no se suman; la palabra del episodio quieta; el grabado vuelve desde el cigarro y se abre",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "palabra": 47.99
+   },
+   "props": {
+    "fondo": "#1d1813",
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 820,
+      "w": 1500,
+      "h": 6,
+      "color": "papel",
+      "en": 0.3
+     },
+     {
+      "tipo": "texto",
+      "texto": "1852",
+      "x": 960,
+      "y": 880,
+      "w": 300,
+      "en": 0.3,
+      "size": 32,
+      "color": "papel",
+      "fuente": "mono"
+     },
+     {
+      "tipo": "texto",
+      "texto": "JUNIO",
+      "x": 620,
+      "y": 770,
+      "w": 200,
+      "en": 5.72,
+      "size": 30,
+      "color": "rojo",
+      "fuente": "mono"
+     },
+     {
+      "tipo": "texto",
+      "texto": "OCTUBRE",
+      "x": 1300,
+      "y": 770,
+      "w": 200,
+      "en": 6.18,
+      "size": 30,
+      "color": "rojo",
+      "fuente": "mono"
+     },
+     {
+      "tipo": "pila",
+      "src": "imagenes/chatgpt/obj-07-carpeta-cerrada.png",
+      "x": 500,
+      "y": 690,
+      "w": 220,
+      "n": 0,
+      "dy": -18,
+      "dx": 1,
+      "pasos": [
+       {
+        "en": 2.31,
+        "n": 8,
+        "dura": 2.6
+       }
+      ]
+     },
+     {
+      "tipo": "pila",
+      "src": "imagenes/chatgpt/obj-07-carpeta-cerrada.png",
+      "x": 1180,
+      "y": 690,
+      "w": 220,
+      "n": 0,
+      "dy": -18,
+      "dx": -1,
+      "pasos": [
+       {
+        "en": 5.68,
+        "n": 11,
+        "dura": 2.2
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "pila",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 2620,
+      "y": 760,
+      "w": 400,
+      "n": 5,
+      "dy": -12,
+      "en": 0,
+      "dura": 0.3,
+      "pasos": [
+       {
+        "en": 11.53,
+        "n": 24,
+        "dura": 2.4
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-07-carpeta-cerrada.png",
+      "x": 3350,
+      "y": 560,
+      "w": 520,
+      "en": 21.470000000000002,
+      "sale": 23.17
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-07-carpeta-abierta.png",
+      "x": 3350,
+      "y": 560,
+      "w": 520,
+      "en": 23.17,
+      "entra": "corte",
+      "sale": 28.12
+     },
+     {
+      "tipo": "barra",
+      "x": 3350,
+      "y": 430,
+      "w": 760,
+      "h": 56,
+      "valor": 16,
+      "llena": 30.03,
+      "en": 29.73,
+      "color": "rojo",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "≈ 16 % · DIRECTO A FUNCIONARIOS Y SUS SECUACES",
+        "x": 380,
+        "y": -34,
+        "w": 760,
+        "en": 30.03,
+        "size": 22,
+        "color": "papel",
+        "fuente": "mono"
+       }
+      ]
+     },
+     {
+      "tipo": "barra",
+      "x": 3350,
+      "y": 600,
+      "w": 760,
+      "h": 56,
+      "valor": 30,
+      "llena": 35.300000000000004,
+      "en": 35.1,
+      "color": "ocre",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "MÁS DEL 30 % · POR COMISIONES ILEGALES",
+        "x": 380,
+        "y": -34,
+        "w": 760,
+        "en": 35.1,
+        "size": 22,
+        "color": "papel",
+        "fuente": "mono"
+       }
+      ]
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "ESTAS CIFRAS NO SE SUMAN:",
+       "SON ESTIMADOS DE QUIROZ QUE SE SUPERPONEN"
+      ],
+      "x": 3350,
+      "y": 730,
+      "w": 800,
+      "en": 35.9,
+      "size": 22,
+      "color": "papel",
+      "fuente": "mono",
+      "opacidad": 0.8
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/retratos/medallon-echenique.png",
+      "x": 3200,
+      "y": 930,
+      "w": 130,
+      "en": 38.56,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/retratos/medallon-torrico.png",
+      "x": 3380,
+      "y": 930,
+      "w": 130,
+      "en": 38.760000000000005,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-mariscal.png",
+      "x": 3560,
+      "y": 930,
+      "w": 130,
+      "en": 38.96,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
+     },
+     {
+      "tipo": "velo",
+      "color": "#0e0c0a",
+      "en": 47.690000000000005,
+      "dura": 0.6,
+      "sale": 51.32,
+      "fija": true,
+      "x": 2960,
+      "y": 540
+     },
+     {
+      "tipo": "texto",
+      "texto": "los consolidados",
+      "x": 2960,
+      "y": 500,
+      "w": 1600,
+      "en": 47.99,
+      "size": 120,
+      "color": "papel",
+      "fuente": "libro",
+      "peso": "solemne",
+      "dura": 0.9,
+      "sale": 51.32,
+      "fija": true
+     },
+     {
+      "tipo": "texto",
+      "texto": "Q, p. 174",
+      "x": 2960,
+      "y": 630,
+      "w": 600,
+      "en": 48.59,
+      "size": 26,
+      "color": "papel",
+      "fuente": "mono",
+      "sale": 51.32,
+      "fija": true,
+      "opacidad": 0.7
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/grabado-1855-gratitud-de-los-gallinazos.png",
+      "x": 4700,
+      "y": 520,
+      "w": 1100,
+      "en": 51.32,
+      "entra": "corte"
+     }
+    ],
+    "inicio": {
+     "x": 960,
+     "y": 540,
+     "escala": 1
+    },
+    "camara": [
+     {
+      "en": 9.28,
+      "dura": 1.4,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 51.32,
+      "dura": 0.01,
+      "x": 2682.4,
+      "y": 486.31161290322586,
+      "escala": 2.2,
+      "peso": "natural"
+     },
+     {
+      "en": 51.72,
+      "dura": 3.5,
+      "x": 2700,
+      "y": 560,
+      "escala": 1.0,
+      "peso": "solemne"
+     },
+     {
+      "en": 60.12,
+      "dura": 1.8,
+      "x": 3700,
+      "y": 560,
+      "escala": 0.62,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 2.31,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 2.61,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 2.91,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 3.21,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 3.51,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 3.81,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 4.109999999999999,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 4.41,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 5.68,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 5.88,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 6.08,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 6.279999999999999,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 6.4799999999999995,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 6.68,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 6.88,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 7.08,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 7.279999999999999,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 7.4799999999999995,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 7.68,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 13.93,
+      "nombre": "golpe",
+      "volumen": 0.45
+     },
+     {
+      "en": 23.17,
+      "nombre": "carpeta",
+      "volumen": 0.35
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 2.31,
+      "forma": "cita",
+      "texto": "«Los expedientes más fraudulentos»",
+      "x": 110,
+      "y": 110,
+      "pie": "Q, p. 170",
+      "hasta": 9.38
+     },
+     {
+      "en": 11.03,
+      "forma": "tira",
+      "texto": "1851: ≈ 5 MILLONES",
+      "x": 110,
+      "y": 110,
+      "hasta": 12.13
+     },
+     {
+      "en": 12.33,
+      "forma": "tira",
+      "texto": [
+       "1852: 24 MILLONES DE PESOS",
+       "DEUDA RECONOCIDA EN VALES"
+      ],
+      "x": 110,
+      "y": 110,
+      "hasta": 21.47
+     },
+     {
+      "en": 25.96,
+      "forma": "ficha",
+      "texto": [
+       "EL ESTUDIO DE QUIROZ",
+       "LA DOCUMENTACIÓN OFICIAL DE LA CONSOLIDACIÓN"
+      ],
+      "x": 110,
+      "y": 110,
+      "size": 22,
+      "hasta": 36.3
+     },
+     {
+      "en": 42.77,
+      "forma": "tira",
+      "texto": "VARIAS DOCENAS DE PERSONAS · Q, p. 174",
+      "x": 110,
+      "y": 110,
+      "hasta": 47.59
+     },
+     {
+      "en": 52.52,
+      "forma": "cita",
+      "texto": "«Cabecilla de los consolidados»",
+      "x": 110,
+      "y": 110,
+      "pie": "Q, fig. 3 (pie del grabado de Torrico)",
+      "hasta": 60.02
+     }
+    ]
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s05-animatic.mp3",
+     "nivel": 0.3
+    },
+    "ambientes": [
+     {
+      "nombre": "cuarto",
+      "nivel": 0.5
+     }
+    ],
+    "duck_db": -15
+   },
+   "camara": [
+    {
+     "beat": "palabra",
+     "movimiento": "vuelve al grabado desde el cigarro y se abre a la imagen entera",
+     "motivo": "lo que la ESC 4 dejó abierto se cierra con la palabra"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "seccion": "miles de familias",
+   "componente": "Mesa",
+   "duracion_s": 77.35,
+   "cola_s": 1.8,
+   "intensidad": 3,
+   "cambio": "de «alguien tendría que pararlos» a «el presidente decía que había beneficiado a miles de familias, y la cuenta dice lo contrario»",
+   "intencion": "el libro de Echenique y la nota del corrector; las siluetas afuera y los vales adentro; el engranaje que se traba con grava (única exageración); la barra de 65",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "grava": 44.92
+   },
+   "props": {
+    "fondo": "#1d1813",
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/retratos/medallon-echenique.png",
+      "x": 960,
+      "y": 380,
+      "w": 300,
+      "en": 0.3,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "foco": [
+       {
+        "en": 4.62,
+        "hasta": 13.32
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/retratos/medallon-torrico.png",
+      "x": 620,
+      "y": 560,
+      "w": 200,
+      "en": 6.34,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-mariscal.png",
+      "x": 1300,
+      "y": 560,
+      "w": 200,
+      "en": 6.54,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-coronel.png",
+      "x": 800,
+      "y": 760,
+      "w": 150,
+      "en": 6.74,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-coronel.png",
+      "x": 1120,
+      "y": 760,
+      "w": 150,
+      "en": 6.9399999999999995,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-18-libro-1855.png",
+      "x": 2520,
+      "y": 540,
+      "w": 560,
+      "en": 0,
+      "entra": "abajo",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "VINDICACIÓN",
+         "NUEVA YORK, 1855"
+        ],
+        "x": 300,
+        "y": 200,
+        "w": 360,
+        "en": 0.5,
+        "size": 24,
+        "color": "tinta",
+        "fuente": "imprenta"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-08-libro-ley-abierto.png",
+      "x": 3330,
+      "y": 540,
+      "w": 900,
+      "en": 16.34,
+      "entra": "der",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "MILES DE FAMILIAS",
+        "x": 650,
+        "y": 300,
+        "w": 380,
+        "en": 18.65,
+        "size": 36,
+        "color": "tinta",
+        "fuente": "caligrafia"
+       },
+       {
+        "tipo": "texto",
+        "texto": [
+         "«CÍNICA",
+         "PRETENSIÓN»",
+         "Q, p. 173"
+        ],
+        "x": 260,
+        "y": 300,
+        "w": 300,
+        "en": 23.71,
+        "size": 30,
+        "color": "rojo",
+        "fuente": "caligrafia",
+        "rot": -6
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 4960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "siluetas",
+      "x": 4600,
+      "y": 620,
+      "w": 820,
+      "h": 170,
+      "n": 14,
+      "en": 28.04,
+      "color": "#8a7a66"
+     },
+     {
+      "tipo": "caja",
+      "x": 5100,
+      "y": 560,
+      "w": 6,
+      "h": 520,
+      "color": "papel",
+      "en": 29.62
+     },
+     {
+      "tipo": "pila",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 5360,
+      "y": 720,
+      "w": 260,
+      "n": 18,
+      "dy": -10,
+      "en": 28.34
+     },
+     {
+      "tipo": "pila",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 5640,
+      "y": 720,
+      "w": 260,
+      "n": 14,
+      "dy": -10,
+      "en": 33.620000000000005
+     },
+     {
+      "tipo": "texto",
+      "texto": "QUEDARON FUERA",
+      "x": 4600,
+      "y": 800,
+      "w": 700,
+      "en": 29.62,
+      "size": 30,
+      "color": "papel",
+      "fuente": "mono"
+     },
+     {
+      "tipo": "pizarra",
+      "x": 6960,
+      "y": 540,
+      "en": 0,
+      "entra": "corte"
+     },
+     {
+      "tipo": "engranaje",
+      "x": 6560,
+      "y": 470,
+      "radio": 170,
+      "dientes": 16,
+      "en": 0,
+      "traba": 45.02
+     },
+     {
+      "tipo": "tiza",
+      "texto": [
+       "«ACEITE» QUE LUBRICA",
+       "OBSTÁCULOS BUROCRÁTICOS",
+       "ASÍ LO VEÍAN ALGUNOS · Q, p. 40"
+      ],
+      "x": 6560,
+      "y": 840,
+      "w": 760,
+      "en": 0.3,
+      "size": 30,
+      "color": "tiza",
+      "fuente": "imprenta",
+      "alinea": "centro",
+      "sale": 44.92
+     },
+     {
+      "tipo": "tiza",
+      "texto": [
+       "MÁS CORRUPCIÓN →",
+       "MENOS INVERSIÓN Y CRECIMIENTO",
+       "Q, p. 536"
+      ],
+      "x": 7340,
+      "y": 330,
+      "w": 900,
+      "en": 37.4,
+      "size": 40,
+      "color": "tiza",
+      "fuente": "imprenta",
+      "alinea": "centro"
+     },
+     {
+      "tipo": "tiza",
+      "texto": "«GRAVA» · Q, p. 537",
+      "x": 6560,
+      "y": 840,
+      "w": 760,
+      "en": 45.120000000000005,
+      "size": 52,
+      "color": "tiza",
+      "fuente": "imprenta",
+      "alinea": "centro"
+     },
+     {
+      "tipo": "tiza",
+      "texto": "«UNA TRANSPARENTE DEUDA PÚBLICA» · Q, p. 173",
+      "x": 7340,
+      "y": 640,
+      "w": 900,
+      "en": 54.34,
+      "size": 34,
+      "color": "tiza",
+      "fuente": "imprenta",
+      "alinea": "centro"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 8960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 8520,
+      "y": 330,
+      "w": 680,
+      "h": 170,
+      "color": "#3b2a20",
+      "en": 58.2,
+      "entra": "izq",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "EL MÉTODO · EP. 1",
+         "FONDOS DESVIADOS, DIRECTOS E INDIRECTOS",
+         "÷ GASTO DEL ESTADO"
+        ],
+        "x": 340,
+        "y": 85,
+        "w": 640,
+        "en": 58.2,
+        "size": 24,
+        "color": "papel",
+        "fuente": "mono"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 8520,
+      "y": 660,
+      "w": 560,
+      "h": 220,
+      "color": "#00000000",
+      "en": 59.49,
+      "hijos": [
+       {
+        "tipo": "flecha",
+        "puntos": [
+         [
+          0,
+          0
+         ],
+         [
+          560,
+          0
+         ]
+        ],
+        "en": 59.49,
+        "dura": 0.6,
+        "punteada": true,
+        "punta": false,
+        "color": "papel",
+        "grosor": 3
+       },
+       {
+        "tipo": "flecha",
+        "puntos": [
+         [
+          0,
+          220
+         ],
+         [
+          560,
+          220
+         ]
+        ],
+        "en": 59.49,
+        "dura": 0.6,
+        "punteada": true,
+        "punta": false,
+        "color": "papel",
+        "grosor": 3
+       },
+       {
+        "tipo": "texto",
+        "texto": "LA INVERSIÓN QUE NO LLEGÓ",
+        "x": 280,
+        "y": 110,
+        "w": 520,
+        "en": 59.89,
+        "size": 26,
+        "color": "papel",
+        "fuente": "mono",
+        "opacidad": 0.8
+       }
+      ]
+     },
+     {
+      "tipo": "barra",
+      "x": 9360,
+      "y": 470,
+      "w": 820,
+      "h": 80,
+      "valor": 65,
+      "llena": 64.04,
+      "en": 61.14,
+      "color": "rojo",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "DE CADA 100 PESOS DE GASTO",
+        "x": 410,
+        "y": -40,
+        "w": 820,
+        "en": 61.14,
+        "size": 22,
+        "color": "papel",
+        "fuente": "mono"
+       }
+      ]
+     },
+     {
+      "tipo": "barra",
+      "x": 9360,
+      "y": 640,
+      "w": 820,
+      "h": 34,
+      "valor": 41,
+      "llena": 66.58,
+      "en": 66.28,
+      "color": "#6d655a"
+     }
+    ],
+    "camara": [
+     {
+      "en": 12.92,
+      "dura": 1.3,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 26.78,
+      "dura": 1.3,
+      "x": 4960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 34.32,
+      "dura": 1.5,
+      "x": 6960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 56.16,
+      "dura": 1.4,
+      "x": 8960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 68.78,
+      "dura": 2.4,
+      "x": 6960,
+      "y": 540,
+      "escala": 0.42,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 18.65,
+      "nombre": "pluma",
+      "volumen": 0.3
+     },
+     {
+      "en": 23.71,
+      "nombre": "lapiz",
+      "volumen": 0.35
+     },
+     {
+      "en": 35.120000000000005,
+      "nombre": "engranaje",
+      "volumen": 0.25,
+      "dura": 10.0
+     },
+     {
+      "en": 44.97,
+      "nombre": "grava",
+      "volumen": 0.5
+     },
+     {
+      "en": 45.04,
+      "nombre": "traba",
+      "volumen": 0.55
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 4.74,
+      "forma": "cita",
+      "texto": "«Las más altas autoridades, entre ellas Echenique y la mayoría de sus ministros […], encabezaban obscuros intereses»",
+      "x": 960,
+      "y": 900,
+      "alinea": "centro",
+      "pie": "Q, p. 174",
+      "ancho": 1300,
+      "hasta": 13.72
+     },
+     {
+      "en": 13.72,
+      "forma": "ficha",
+      "texto": [
+       "«EL GENERAL ECHENIQUE, PRESIDENTE DESPOJADO DEL PERÚ, EN SU VINDICACIÓN»",
+       "NUEVA YORK, 1855 · Q, n. 117"
+      ],
+      "x": 110,
+      "y": 110,
+      "size": 20,
+      "hasta": 23.51
+     },
+     {
+      "en": 30.65,
+      "forma": "tira",
+      "texto": "CONCENTRADOS «ENTRE UNOS CUANTOS COMERCIANTES Y ESPECULADORES» · Q, p. 173",
+      "x": 110,
+      "y": 110,
+      "size": 20,
+      "hasta": 35.52
+     },
+     {
+      "en": 64.04,
+      "forma": "tira",
+      "texto": [
+       "ECHENIQUE (1851–1855): ≈ 65 % DEL GASTO PÚBLICO",
+       "ESTIMADO · Q, CUADRO A.7, p. 551"
+      ],
+      "x": 950,
+      "y": 200,
+      "size": 22,
+      "hasta": 69.68
+     },
+     {
+      "en": 65.24,
+      "forma": "pie",
+      "texto": "CASTILLA 1.º (1845–1851): 41 % · EL COSTO INCLUYE LA INVERSIÓN QUE NO LLEGÓ · 5,0 % DEL PBI",
+      "x": 950,
+      "y": 700,
+      "hasta": 71.48
+     }
+    ]
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s06-animatic.mp3",
+     "nivel": 0.28
+    },
+    "ambientes": [
+     {
+      "nombre": "cuarto",
+      "nivel": 0.5
+     }
+    ],
+    "duck_db": -15
+   },
+   "camara": [
+    {
+     "beat": "grava",
+     "movimiento": "de la red al libro, a los excluidos, a la pizarra y a la barra; al final se abre",
+     "motivo": "cada lugar responde a la frase que lo nombra; el «Entonces» junta los cuatro"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "seccion": "el primer caso de Quiroz",
+   "componente": "Mesa",
+   "duracion_s": 56.77,
+   "cola_s": 5.0,
+   "intensidad": 1,
+   "cambio": "de «este caso es del siglo XIX» a «este caso es el comienzo de Quiroz, y todavía no termina»",
+   "intencion": "la tesis y el libro con su título; el viaje a Londres con un tic por tramo; dos sobres, uno cerrado; negro y la tarjeta del episodio siguiente",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "negro": 58.04
+   },
+   "props": {
+    "fondo": "#1d1813",
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 300,
+      "w": 900,
+      "h": 110,
+      "color": "#3b2a20",
+      "en": 0.3,
+      "sale": 7.71,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "¿ADÓNDE FUE A PARAR ESA PLATA?",
+        "x": 450,
+        "y": 55,
+        "w": 880,
+        "en": 0.3,
+        "size": 40,
+        "color": "papel",
+        "fuente": "libro"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-09-folio-sencillo.png",
+      "x": 620,
+      "y": 560,
+      "w": 520,
+      "en": 7.71,
+      "entra": "abajo",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "ALFONSO W. QUIROZ",
+         "TESIS DE BACHILLER · 1980"
+        ],
+        "x": 260,
+        "y": 180,
+        "w": 460,
+        "en": 8.01,
+        "size": 24,
+        "color": "tinta",
+        "fuente": "maquina"
+       },
+       {
+        "tipo": "texto",
+        "texto": [
+         "«La consolidación de la deuda",
+         "interna peruana, 1850-1858»"
+        ],
+        "x": 260,
+        "y": 330,
+        "w": 460,
+        "en": 8.61,
+        "size": 26,
+        "color": "tinta",
+        "fuente": "libro"
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1380,
+      "y": 420,
+      "w": 820,
+      "h": 330,
+      "color": "#26392f",
+      "en": 13.639999999999999,
+      "hijos": [
+       {
+        "tipo": "tiza",
+        "texto": [
+         "LA RIQUEZA DEL GUANO",
+         "SE DERROCHÓ EN LUJOS"
+        ],
+        "x": 410,
+        "y": 95,
+        "w": 760,
+        "en": 14.04,
+        "size": 36,
+        "color": "tiza",
+        "fuente": "imprenta",
+        "alinea": "centro",
+        "opacidad": 0.65,
+        "apaga": [
+         {
+          "en": 18.0,
+          "nivel": 0.4
+         }
+        ]
+       },
+       {
+        "tipo": "caja",
+        "x": 410,
+        "y": 100,
+        "w": 640,
+        "h": 6,
+        "color": "rojo",
+        "en": 17.5,
+        "entra": "izq",
+        "dura": 0.5
+       },
+       {
+        "tipo": "tiza",
+        "texto": [
+         "LA DEUDA SE EXAGERÓ PARA",
+         "ENRIQUECERSE A COSTA DEL ESTADO"
+        ],
+        "x": 410,
+        "y": 240,
+        "w": 780,
+        "en": 19.55,
+        "size": 34,
+        "color": "tiza",
+        "fuente": "imprenta",
+        "alinea": "centro"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-18-libro-1855.png",
+      "x": 1380,
+      "y": 830,
+      "w": 420,
+      "en": 29.11,
+      "entra": "cae",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "LA DEUDA",
+         "DEFRAUDADA",
+         "1987"
+        ],
+        "x": 210,
+        "y": 150,
+        "w": 260,
+        "en": 29.41,
+        "size": 22,
+        "color": "tinta",
+        "fuente": "imprenta"
+       }
+      ],
+      "foco": [
+       {
+        "en": 31.6,
+        "hasta": 34.88
+       }
+      ]
+     },
+     {
+      "tipo": "velo",
+      "id": "fondo",
+      "w": 2040,
+      "color": "#24312b",
+      "en": 0,
+      "entra": "corte",
+      "x": 2960,
+      "y": 540
+     },
+     {
+      "tipo": "caja",
+      "x": 2420,
+      "y": 760,
+      "w": 22,
+      "h": 22,
+      "color": "ocre",
+      "en": 0.2
+     },
+     {
+      "tipo": "imagen",
+      "src": "vectorcraft/08_mapa_gran_bretana.svg",
+      "x": 3000,
+      "y": 540,
+      "w": 1920,
+      "en": 0,
+      "sombra": false
+     },
+     {
+      "tipo": "texto",
+      "texto": "LIMA",
+      "x": 2330,
+      "y": 810,
+      "w": 200,
+      "en": 0.2,
+      "size": 34,
+      "color": "papel",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "texto",
+      "texto": "LONDRES",
+      "x": 3540,
+      "y": 460,
+      "w": 260,
+      "en": 0.2,
+      "size": 34,
+      "color": "papel",
+      "fuente": "imprenta"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-19-carta-1852.png",
+      "x": 2700,
+      "y": 520,
+      "w": 220,
+      "en": 41.14,
+      "entra": "cae",
+      "hijos": []
+     },
+     {
+      "tipo": "texto",
+      "texto": "MURRIETA · ARREGLO DE 1849",
+      "x": 3500,
+      "y": 520,
+      "w": 420,
+      "en": 43.35,
+      "size": 24,
+      "color": "ocre",
+      "fuente": "mono"
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        2420,
+        760
+       ],
+       [
+        2900,
+        220
+       ],
+       [
+        3500,
+        330
+       ]
+      ],
+      "en": 49.39,
+      "dura": 1.6,
+      "peso": "pesado",
+      "color": "ocre",
+      "grosor": 4,
+      "x": 960,
+      "y": 540
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-coronel.png",
+      "x": 2420,
+      "y": 760,
+      "w": 150,
+      "en": 47.49,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "mueve": [
+       {
+        "en": 49.39,
+        "dura": 0.8,
+        "x": 2700,
+        "y": 360,
+        "peso": "natural"
+       },
+       {
+        "en": 50.19,
+        "dura": 0.8,
+        "x": 3500,
+        "y": 330,
+        "peso": "pesado"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-06-sobre-pago.png",
+      "x": 3280,
+      "y": 640,
+      "w": 300,
+      "en": 51.64,
+      "entra": "cae",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "RENEGOCIAR",
+         "EL ARREGLO DE 1849"
+        ],
+        "x": 150,
+        "y": 110,
+        "w": 280,
+        "en": 52.55,
+        "size": 22,
+        "color": "tinta",
+        "fuente": "mono"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-04-vale.png",
+      "x": 3650,
+      "y": 610,
+      "w": 200,
+      "en": 54.470000000000006,
+      "rot": -12
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/chatgpt/obj-06-sobre-pago.png",
+      "x": 3650,
+      "y": 660,
+      "w": 300,
+      "en": 54.27,
+      "entra": "cae"
+     },
+     {
+      "tipo": "velo",
+      "color": "#000000",
+      "en": 58.04,
+      "dura": 1.0,
+      "fija": true,
+      "x": 2960,
+      "y": 540
+     },
+     {
+      "tipo": "texto",
+      "texto": "PRÓXIMO · EL LAVADO",
+      "x": 2960,
+      "y": 540,
+      "w": 1200,
+      "en": 58.839999999999996,
+      "size": 54,
+      "color": "papel",
+      "fuente": "titulo",
+      "fija": true,
+      "peso": "solemne",
+      "dura": 1.0
+     }
+    ],
+    "camara": [
+     {
+      "en": 34.48,
+      "dura": 1.6,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 7.81,
+      "nombre": "hoja",
+      "volumen": 0.3
+     },
+     {
+      "en": 17.5,
+      "nombre": "lapiz",
+      "volumen": 0.3
+     },
+     {
+      "en": 29.509999999999998,
+      "nombre": "golpe",
+      "volumen": 0.25
+     },
+     {
+      "en": 41.54,
+      "nombre": "carta",
+      "volumen": 0.35
+     },
+     {
+      "en": 49.39,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 49.79,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 50.19,
+      "nombre": "tic",
+      "volumen": 0.3
+     },
+     {
+      "en": 50.59,
+      "nombre": "tic",
+      "volumen": 0.3
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0.6,
+      "forma": "pie",
+      "texto": "PRÓLOGO DE LA SERIE",
+      "x": 960,
+      "y": 380,
+      "alinea": "centro",
+      "hasta": 7.71
+     },
+     {
+      "en": 10.43,
+      "forma": "ficha",
+      "texto": [
+       "MARCOS CUETO, HISTORIADOR",
+       "PRÓLOGO DEL LIBRO DE QUIROZ · Q, pp. 17–18"
+      ],
+      "x": 110,
+      "y": 110,
+      "size": 22,
+      "hasta": 24.44
+     },
+     {
+      "en": 37.63,
+      "forma": "ficha",
+      "texto": [
+       "ECHENIQUE A LOS SEÑORES MURRIETA",
+       "LIMA, 10 DE SEPTIEMBRE DE 1852 · Q, n. 139"
+      ],
+      "x": 110,
+      "y": 110,
+      "size": 22,
+      "hasta": 49.19
+     },
+     {
+      "en": 48.47,
+      "forma": "ficha",
+      "texto": [
+       "MANUEL DE MENDIBURU · 1853",
+       "MINISTRO PLENIPOTENCIARIO EN LONDRES · Q, p. 179"
+      ],
+      "x": 110,
+      "y": 110,
+      "size": 22,
+      "hasta": 57.84
+     }
+    ]
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s07-animatic.mp3",
+     "nivel": 0.34
+    },
+    "ambientes": [
+     {
+      "nombre": "cuarto",
+      "nivel": 0.5
+     }
+    ],
+    "duck_db": -15
+   },
+   "camara": [
+    {
+     "beat": "negro",
+     "movimiento": "del libro al mapa",
+     "motivo": "el viaje de los vales que dice la voz"
+    }
+   ]
+  }
+ ]
+}

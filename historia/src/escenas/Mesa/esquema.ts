@@ -1,0 +1,128 @@
+import { z } from 'zod';
+import type { Ejemplo } from '../ejemplo';
+
+/**
+ * La mesa de capas: una escena que se arma solo con datos. Sirve para los episodios que cuentan con papeles,
+ * láminas y personajes ya dibujados (la galería y las láminas de VectorCraft del Ep. 3): cada capa entra con
+ * su palabra, con su peso, y la cámara se mueve solo cuando el `camara` de escenas.json dice por qué.
+ *
+ * Coordenadas del «mundo» en px de 1920 × 1080 (se puede salir del cuadro: la cámara viaja). `x`, `y` son el
+ * centro de la capa. Los hijos se ubican dentro de su padre, desde su esquina de arriba a la izquierda, y
+ * heredan su movimiento: el texto que va escrito sobre un vale viaja con el vale.
+ */
+
+const peso = z.enum(['solemne', 'pesado', 'natural', 'ligero', 'tenso']);
+const color = z.string(); // 'papel' | 'tinta' | 'ocre' | 'rojo' | 'verde' | 'tiza' | '#rrggbb'
+
+const mueve = z.object({
+  en: z.number(),
+  dura: z.number().positive().default(0.8),
+  x: z.number().optional(),
+  y: z.number().optional(),
+  escala: z.number().positive().optional(),
+  rot: z.number().optional(),
+  peso: peso.default('natural'),
+});
+
+type CapaIn = {
+  id?: string;
+  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja';
+  [k: string]: unknown;
+};
+
+export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
+  z.object({
+    id: z.string().optional(),
+    tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja']),
+    /** Imagen: ruta en public/videos/<video>/ (o `compartido/...`). */
+    src: z.string().optional(),
+    x: z.number().default(960),
+    y: z.number().default(540),
+    /** Ancho (la imagen conserva su proporción). */
+    w: z.number().positive().default(400),
+    /** Alto: solo para caja, barra y siluetas. */
+    h: z.number().positive().optional(),
+    rot: z.number().default(0),
+    escala: z.number().positive().default(1),
+    /** Fija en pantalla: no la mueve la cámara (velos, títulos). */
+    fija: z.boolean().default(false),
+    en: z.number().default(0),
+    sale: z.number().optional(),
+    /** Cómo llega: aparece, cae (desde arriba, se asienta), entra de un lado, crece, o se escribe (tiza). */
+    entra: z.enum(['aparece', 'cae', 'izq', 'der', 'abajo', 'arriba', 'crece', 'corte']).default('aparece'),
+    dura: z.number().positive().default(0.6),
+    peso: peso.default('natural'),
+    opacidad: z.number().min(0).max(1).default(1),
+    sombra: z.boolean().default(true),
+    /** Oscila apenas (el mar, un barco que se mece): amplitud en px y velocidad. */
+    flota: z.object({ amp: z.number().default(3), vel: z.number().default(0.35), giro: z.number().default(0) }).optional(),
+    /** Brillo de foco: la capa que nombra la voz (DIRECCION_DE_VIDEO §2.2). */
+    foco: z.array(z.object({ en: z.number(), hasta: z.number().optional() })).optional(),
+    /** Se apaga (gris y oscura) cuando el foco pasa a otra cosa; `nivel` 0 = apagada del todo, 1 = normal. */
+    apaga: z.array(z.object({ en: z.number(), nivel: z.number().min(0).max(1), dura: z.number().default(0.5) })).optional(),
+    /** Movimientos después de entrar. */
+    mueve: z.array(mueve).optional(),
+    /** Texto (texto, tiza): una línea o varias. */
+    texto: z.union([z.string(), z.array(z.string())]).optional(),
+    size: z.number().positive().default(40),
+    color: color.default('tinta'),
+    fuente: z.enum(['libro', 'maquina', 'titulo', 'mono', 'caligrafia', 'imprenta', 'imprentaItalica', 'afiche']).default('libro'),
+    alinea: z.enum(['izquierda', 'centro', 'derecha']).default('centro'),
+    negrita: z.boolean().default(false),
+    /** El corrector: subraya o tacha en rojo en ese segundo. */
+    subraya: z.number().optional(),
+    tacha: z.number().optional(),
+    /** Pila: cuántos papeles hay y cómo crece (cada paso agrega papeles de a uno, hasta `n`). */
+    n: z.number().int().min(0).default(1),
+    pasos: z.array(z.object({ en: z.number(), n: z.number().int().min(0), dura: z.number().positive().default(1.2) })).optional(),
+    dx: z.number().default(0),
+    dy: z.number().default(-14),
+    /** Barra: valor de 0 a 100 al que llega, con su segundo de llenado. */
+    valor: z.number().min(0).max(100).optional(),
+    llena: z.number().optional(),
+    /** Flecha: puntos del mundo (o del padre), punteada o llena, y cuánto tarda en dibujarse. */
+    puntos: z.array(z.tuple([z.number(), z.number()])).optional(),
+    punteada: z.boolean().default(false),
+    grosor: z.number().default(5),
+    punta: z.boolean().default(true),
+    /** Engranaje: gira desde `en` y se traba en `traba` (con su golpe). */
+    radio: z.number().default(120),
+    dientes: z.number().int().default(14),
+    traba: z.number().optional(),
+    /** Siluetas: una fila de figuras iguales, sin cara. */
+    fondo: color.optional(),
+    hijos: z.array(esquemaCapa).optional(),
+  }),
+);
+
+export const esquema = z.object({
+  /** Color del fondo detrás de todo (antes de las capas). */
+  fondo: color.default('#1c1b19'),
+  capas: z.array(esquemaCapa).min(1),
+  /** La cámara: de dónde a dónde mira (centro del mundo y escala), cada movimiento con su beat y su motivo en `camara`. */
+  camara: z.array(z.object({ en: z.number(), dura: z.number().positive().default(1.5), x: z.number(), y: z.number(), escala: z.number().positive().default(1), peso: peso.default('pesado') })).default([]),
+  /** Encuadre inicial. */
+  inicio: z.object({ x: z.number().default(960), y: z.number().default(540), escala: z.number().positive().default(1) }).default({ x: 960, y: 540, escala: 1 }),
+  /** Efectos de sonido, cada uno en su segundo. */
+  sfx: z.array(z.object({ en: z.number(), nombre: z.string(), volumen: z.number().default(0.5), dura: z.number().optional() })).default([]),
+  /** Rótulos comunes (los dibuja VideoLargo encima). */
+  rotulos: z.array(z.unknown()).optional(),
+});
+
+export type Capa = z.infer<typeof esquemaCapa> & Record<string, never>;
+
+export const beats = {};
+
+export const ejemplo: Ejemplo<typeof esquema> = {
+  duracion_s: 6,
+  cola_s: 0,
+  beats: {},
+  props: {
+    fondo: '#2a2420',
+    capas: [
+      { tipo: 'velo', color: '#3b3027', opacidad: 1 },
+      { tipo: 'pila', src: 'imagenes/chatgpt/obj-04-vale.png', x: 960, y: 640, w: 420, n: 5, pasos: [{ en: 1.5, n: 24, dura: 2.5 }], dy: -9 },
+      { tipo: 'texto', texto: 'EJEMPLO', x: 960, y: 200, size: 60, color: 'papel', en: 0.5 },
+    ],
+  },
+};
