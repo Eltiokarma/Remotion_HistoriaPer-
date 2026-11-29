@@ -12,7 +12,7 @@ Actualizado: **2026-11-29**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **33** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **34** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -83,6 +83,7 @@ gantt
   Narración con la voz de ElevenLabs «Joder Jolines» (una toma por escena) :done, e1voz, 2026-11-10, 1d
   Ambientes y efectos reales (Freesound o ElevenLabs) :done, e1ambientes, 2026-11-10, 1d
   Animatic del Prólogo (guion v2) sobre la voz eleven_v4 11 escenas, rótulos de §5, auditoría P1 → P2 :done, e1animaticprologov2, 2026-11-29, 1d
+  Prólogo P5 el mundo ilustrado y vivo (Higgsfield por capas, profundidad, regla de tiempo, regresión en tinta, tipografía auditada) :done, e1animaticprologop5, 2026-11-29, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -422,6 +423,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-11-29
   - Tiempo: H ¿? · A ¿? · R 510 s en contenedor · tokens ¿?
   - Evidencia: [001-el-hombre/escenas.json](historia/videos/001-el-hombre/escenas.json) · [diseno/animatic-prologo-INFORME.md](historia/videos/001-el-hombre/diseno/animatic-prologo-INFORME.md) · [001-el-hombre/escaleta.md](historia/videos/001-el-hombre/escaleta.md)
+- [x] **Prólogo P5: el mundo ilustrado y vivo (Higgsfield por capas, profundidad, regla de tiempo, regresión en tinta, tipografía auditada)** `e1-animatic-prologo-p5` — ✅ hecho
+  - Entregable: historia/videos/001-el-hombre/animatic_construir.py + escenas.json + historia/out/prologo-animatic-P5.mp4 (fuera de git)
+  - Depende de: `e1-animatic-prologo-v2`
+  - Prevista: — · Real: 2026-11-29
+  - Tiempo: H ¿? · A ¿? · R 682 s en contenedor · tokens ¿?
+  - Evidencia: [001-el-hombre/animatic_construir.py](historia/videos/001-el-hombre/animatic_construir.py) · [Mesa/Escena.tsx](historia/src/escenas/Mesa/Escena.tsx) · [scripts/mesa_lib.py](historia/scripts/mesa_lib.py) · [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md)
 
 ### Episodio 0·3 · La deuda defraudada
 

@@ -1753,6 +1753,34 @@
         "render_s": 645,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "e1-animatic-prologo-p5",
+      "fase": "e1",
+      "titulo": "Prólogo P5: el mundo ilustrado y vivo (Higgsfield por capas, profundidad, regla de tiempo, regresión en tinta, tipografía auditada)",
+      "entregable": "historia/videos/001-el-hombre/animatic_construir.py + escenas.json + historia/out/prologo-animatic-P5.mp4 (fuera de git)",
+      "estado": "hecho",
+      "depende_de": [
+        "e1-animatic-prologo-v2"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-11-29",
+        "fin": "2026-11-29"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/animatic_construir.py",
+        "historia/src/escenas/Mesa/Escena.tsx",
+        "historia/scripts/mesa_lib.py",
+        "historia/videos/001-el-hombre/fuentes.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 682,
+        "maquina": "contenedor"
+      }
     }
   ]
 }
