@@ -398,3 +398,11 @@ Cómo se midió: el momento de cada palabra se estimó a 3,2 palabras por segund
 | **Episodio** | 618,8 s | **135** | **99** | **122** | **13,1** | |
 
 Lo que muestra la tabla: el gancho y la ESC 1 son los más densos (19 datos por minuto) y es donde más conviene medir con la voz real si el espectador alcanza a leer. Las cuentas de «escritos antes» y «escritos ahora» son conteos del agente sobre el JSON; no se midieron con la escaleta.
+
+**Dudas para Gerson.**
+
+1. El campo `sistema.texto` del JSON todavía dice «Solo lo que la voz no dice». Choca con la regla nueva de CLAUDE §5 y no se tocó, porque el encargo era solo el campo `pantalla`. ¿Se reescribe?
+2. Dos datos de planos A8 quedaron sin escribir: el año de los contratos (2.4; Vizcarra, p. 14, da mayo de 1853) y «crédito afuera» (1.10). Propuesta: `MAYO DE 1853` dentro de las etiquetas de los contratos de 2.5, y nada en 1.10, que es la imagen que junta lo dicho.
+3. Witt (6.11): la voz dice «el comerciante». Propuesta: la etiqueta pasa a `HEINRICH WITT · COMERCIANTE · DIARIO, 20 DE NOVIEMBRE DE 1871`, en dos líneas y con un respiro de 1 s.
+4. ¿Quiroz lleva ficha la primera vez que la voz lo nombra en el episodio (1.5)? Aquí se decidió que no.
+5. 3.3: los dos renglones en tinta de *El Comercio* dicen lo que la voz **no** dice (el guano finito, la conversión) mientras la voz habla de los agiotistas. Con la tira nueva son tres textos para un plano de 7,6 s. Si molesta, los renglones pasan a 3.2.

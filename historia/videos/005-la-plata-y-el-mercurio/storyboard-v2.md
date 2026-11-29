@@ -315,3 +315,79 @@ No hay versión anterior del storyboard del Ep. 1: esta es la primera, y la audi
 5. **El corte duro de la ESC 6 a la 7** y la yuxtaposición del rojo sobre Ulloa: se declaran en `escenas.json` si se aprueban.
 6. **La muerte de Túpac Amaru** (7.9): silueta sobre negro, 4,2 s, música protagonista; la fecha 1781 solo si se verifica. Sigue abierta la pregunta del acta sobre la secuencia de muerte de DIRECCION §2.8.
 7. **Los medallones y la lámina de Guamán Poma** siguen en [VERIFICAR]: sin ellos no hay render final; para el animatic sirven siluetas.
+
+## Revisión de pantalla (29 de noviembre de 2026)
+
+Revisé el campo `pantalla` de los 129 planos contra la voz, con la regla nueva de CLAUDE §5: cada dato clave que dice la voz se escribe en pantalla, corto, cuando se dice. La voz y los demás campos no se tocaron, y ningún rótulo existente se borró ni se cambió. Los 23 rótulos nuevos llevan `"nuevo": true`; cuatro llevan `"sigue_en"` porque no alcanzan a leerse en su plano a 17 caracteres por segundo. Los tiempos salen de la voz a 3,2 palabras por segundo, sin voz provisional, así que son aproximados. El 88 % de 1710-1719 sigue fuera: Gerson lo quitó y no vuelve ni en la voz ni en la pantalla. La cuenta de la ESC 9 usa solo 1750-1819.
+
+**Rótulos agregados: 23.**
+
+| Plano | Con | Rótulo | Forma | Sigue en |
+|---|---|---|---|---|
+| 0.3 | «la única fuente importante» | `ÚNICA FUENTE IMPORTANTE DE MERCURIO EN AMÉRICA` | tira | |
+| 0.5 | «provisional» | `INTERINO = PROVISIONAL` | tira | |
+| 0.10 | «menos de seis años» | `EN MENOS DE 6 AÑOS` | tira | |
+| 1.1 | «Quito» | `QUITO` | ficha de lugar | |
+| 1.2 | «científicos franceses» | `MISIÓN FRANCESA · MEDIR LA FORMA DE LA TIERRA` | tira | |
+| 1.7 | al terminar de escribirse la cita | `Q, P. 72` | página de la cita | |
+| 1.9 | «Quiroz» | `ALFONSO W. QUIROZ · HISTORIADOR` | ficha | 1.10 |
+| 2.4 | «criollos» | `CRIOLLO = NACIDO EN AMÉRICA` | tira | |
+| 2.7 | «el conde de Cañete» | `CONDE DE CAÑETE · VIRREY POR COMPRA` | ficha | |
+| 3.1 | «Lima» | `LIMA · 1707` | ficha de lugar | |
+| 3.7 | «Madrid» | `MADRID` | ficha de lugar | |
+| 4.8 | «Huancavelica» | `MINA DE HUANCAVELICA · DERRUMBES` | ficha de lugar | |
+| 4.9 | «Guamán Poma» | `GUAMÁN POMA · CRONISTA INDÍGENA` | ficha | |
+| 4.10 | «el primer tratado» | `PRIMER TRATADO CONTRA LA CORRUPCIÓN · Q, P. 77` | tira | |
+| 5.10 | «las deudas de los mineros» | `DEUDAS DE LOS MINEROS: AÑOS SIN COBRAR` | tira | |
+| 6.2 | «de forma peligrosa» | `«EXPLOTACIÓN RIESGOSA» · Q, P. 87` | cita | |
+| 6.10 | «un purgatorio» | `«UN PURGATORIO DE CONTINUOS DESABRIMIENTOS» · Q, P. 83` | cita | 6.11 |
+| 6.14 | «Juan de Alasta» | `JUAN DE ALASTA · FIADOR DE ULLOA` | ficha | 6.15 |
+| 7.1 | «mil setecientos setenta y siete» | `DESDE 1777` | ficha de fecha | |
+| 7.11 | «manejaba las rentas» | `INTENDENTE = MANEJA LAS RENTAS SIN EL VIRREY` | tira | |
+| 8.2 | «Escribe que» | `«LA MAYORÍA DE LAS VECES […] ERAN ABSUELTOS O REPRENDIDOS LEVEMENTE» · Q, P. 69` | cita, en dos líneas | 8.3 |
+| 10.2 | «el general La Serna» | `LA SERNA · GENERAL` | ficha | |
+| 10.8 | «ya le debía» | `DEUDA CON LONDRES` | tira, junto al `1822` | |
+
+Ninguno pasa de 42 caracteres por línea ni de dos líneas. Ninguno va en rojo. Las páginas salen del guion y de fuentes.md (pp. 72, 77, 83, 87 y 69). En 6.10 y 8.2 la cita ya estaba en la composición, pero no en el campo `pantalla`. En 8.2 se cortó «los residenciados» con […] para que entre en dos líneas sin perder «la mayoría de las veces», que es la condición que la escena necesita.
+
+**Lo que ya estaba.** De 129 datos clave de la voz, 104 ya estaban escritos en su plano o desde antes: las fichas de Ulloa, Vega, Castelldosrius, Aponte, Campuzano, Afino, Gordillo, Aguirre, Mesía, Holgado, Amat, Areche, Túpac Amaru II, Escobedo, Pezuela y David Barry; todas las fechas de la voz salvo 1777; las cifras (30 000, 200, 250 000, 3 millones, 25 %, 100 millones, 10 000, 2,3 millones, las barras de la ESC 9, 10 000 trabajadores, 2 a 5 % del PBI); los conceptos (azogue, cargo venal, premio, contrabando, corregidor, tributo, reparto, mita, juicio de residencia, monopolio, quinto real, plata piña, veedor, fiador, visitador, crédito público), y las citas de 1.9, 6.12, 8.1, 8.6 y 8.8 con su página. La abolición de 1784 (corregidor y reparto) ya se lee en las tachaduras de la pizarra de 7.7.
+
+**Donde no cupo, y por qué.**
+
+- **1.1, el cargo de Jorge Juan («marino»).** El plano ya lleva tres rótulos en 9,8 s. Propuesta para Gerson: sumarlo al rótulo existente, `ULLOA, 19 AÑOS · JUAN, 22 AÑOS · MARINOS`; no lo hice porque toca un rótulo que ya estaba.
+- **2.8, «murió antes de llegar a Lima».** El guion decidió que el sillón vacío lo diga sin rótulo. Si se aplica la regla nueva, cabe `MUERE ANTES DE LLEGAR A LIMA` (28 caracteres, 1,6 s); decide Gerson.
+- **4.4, «caciques».** Entre «caciques» y «doble cuenta» hay unos 1,5 s, y el plano ya tiene dos rótulos. El concepto queda sin definir; la palabra sale en la lista de exentos de 4.3 y en la ficha de Túpac Amaru II («CACIQUE DE TINTA»).
+- **5.11, la roca que sostenía la mina.** La voz no dice «estribo»; lo muestra el corte de la mina, y el plano ya lleva dos rótulos.
+- **6.10 y 6.11, la tarjeta de 1763** (`«LA HORRIBLE TEMPESTAD DE PERSECUCIONES» · 1763`, que ya estaba). Con la cita nueva y la glosa, desde «un purgatorio» hacen falta unos 7,3 s de lectura, y quedan unos 2 s del plano más los 3,8 s de 6.11. O sale la tarjeta de 1763, o 6.11 gana un respiro de 1,5 s.
+
+**Observaciones sobre rótulos que ya estaban** (no los cambié):
+
+- **6.1** muestra tres rótulos en unos 3 s (`OCTUBRE DE 1760`, la definición de veedor y la ficha de los tres presos): pasa el límite de dos plenos.
+- **Pasan de dos líneas de 42 caracteres:** 2.6 (110), 5.11 (93), 5.13 (87), 8.3 (94), 8.5 (168), 8.6 (90), 8.8 (108) y 9.7 (109). Las de 8.8 y 9.7 son una cita y una fila de cifras, que pueden ir en tres líneas por excepción; 8.5 tendría que partirse en dos rótulos.
+- **Citas sin página en pantalla:** 2.6, 3.3, 3.8, 3.9, 4.10 (la leyenda de Guamán Poma), 5.12, 6.8, 6.10 (la de 1763), 6.16, 7.2, 7.3, 7.13, 10.1, 10.2 y 10.5. Las páginas están en el guion; falta decidir si van todas, porque alargan cada rótulo unos 0,5 s.
+
+**Datos clave por minuto.** Cuento cada persona con su cargo, fecha, cifra, lugar, concepto nuevo y cita que dice la voz, una vez por escena. Es una medida más amplia que la del semáforo (≤ 6 nombres y cifras nuevos por minuto), porque también entran los conceptos y las citas.
+
+| Escena | Duración | Datos clave | Ya escritos | Agregados | Sin rótulo | Por minuto |
+|---|---|---|---|---|---|---|
+| 0 · Gancho | 59,3 s | 12 | 9 | 3 | 0 | 12,1 |
+| 1 · El informe secreto | 61,3 s | 11 | 8 | 3 (y la página de la cita) | 0 (falta el cargo de Jorge Juan) | 10,8 |
+| 2 · Cargos en venta | 71,4 s | 12 | 9 | 2 | 1 (2.8) | 10,1 |
+| 3 · El virrey que llegó endeudado | 65,8 s | 14 | 12 | 2 | 0 | 12,8 |
+| 4 · Lo que se sacaba desde abajo | 87,4 s | 14 | 10 | 3 | 1 (4.4) | 9,6 |
+| 5 · La mina del rey | 79,0 s | 9 | 7 | 1 | 1 (5.11) | 6,8 |
+| 6 · Ulloa contra la red | 98,5 s | 15 | 12 | 3 | 0 | 9,1 |
+| 7 · La rebelión y la reforma | 82,3 s | 15 | 13 | 2 | 0 | 10,9 |
+| 8 · Residencias que no castigaban | 56,9 s | 8 | 7 | 1 | 0 | 8,4 |
+| 9 · La cuenta de la colonia | 73,0 s | 9 | 9 | 0 | 0 | 7,4 |
+| 10 · Lo que hereda la república | 64,1 s | 10 | 8 | 2 | 0 | 9,4 |
+| **Episodio** | **799,0 s** | **129** | **104** | **22 (y una página)** | **3** | **9,7** |
+
+La densidad más alta está en el gancho y en la ESC 3, con más de 12 datos por minuto; la más baja, en la ESC 5 y en la cuenta de la ESC 9. La regla nueva no agrega datos a la voz: agrega rótulos a datos que la voz ya decía. Por eso no cambia el semáforo de la escaleta, pero sí la carga de lectura, que hay que mirar en el animatic.
+
+**Dudas para Gerson.**
+
+1. **Quiroz (1.9).** Ya tiene su Prólogo (001). Le puse una ficha corta la primera vez que la voz lo nombra en este episodio; si el Prólogo basta, sale.
+2. **«Caudillos» (10.5).** Es un concepto nuevo de la serie y la voz no lo define. Una definición en pantalla no saldría del libro, así que no la puse.
+3. **9.7, «entre tres y seis de cada diez».** La barra de 1790-1799 marca 28 %, un poco menos de tres de cada diez. Es un redondeo, pero conviene que el Escribano lo mire con la pantalla al lado.
+4. **El nombre de La Serna (10.2).** Lo dejé como lo da Quiroz, sin nombre de pila, porque no lo confirmé en el libro.
