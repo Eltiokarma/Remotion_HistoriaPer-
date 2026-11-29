@@ -73,6 +73,13 @@
        "en": "«Lima»",
        "t": "LIMA · FEBRERO DE 1855 · JUNTA DE EXAMEN FISCAL",
        "ficha": true
+      },
+      {
+       "nuevo": true,
+       "en": "«consolidación»",
+       "t": "DEUDA DE LA CONSOLIDACIÓN",
+       "sigue_en": "0.2",
+       "nota": "tira de cartón; concepto de la serie. 25 caracteres, 1,5 s: cae al final de la voz y sigue al comienzo de 0.2"
       }
      ],
      "camara": {
@@ -108,6 +115,12 @@
       {
        "en": "«millones de pesos»",
        "t": "12,2 MILLONES DE PESOS · 141 EXPEDIENTES IRREGULARES O ILEGALES"
+      },
+      {
+       "nuevo": true,
+       "en": "«más de la mitad»",
+       "t": "MÁS DE LA MITAD DE LA DEUDA CONSOLIDADA",
+       "nota": "tira de cartón junto al trazo rojo (Q, p. 183). 39 caracteres, 2,3 s; la ficha de 0.1 ya está atenuada"
       }
      ],
      "camara": {
@@ -142,6 +155,12 @@
       {
        "en": "«una ley»",
        "t": "LEY DEL 11 DE MARZO DE 1857"
+      },
+      {
+       "nuevo": true,
+       "en": "«restaura»",
+       "t": "RESTAURA LOS ACUERDOS SUSPENDIDOS",
+       "nota": "tira bajo el sello (Q, p. 185). 33 caracteres, 1,9 s"
       }
      ],
      "camara": {
@@ -250,7 +269,14 @@
      "verbo": "anunciar",
      "idea": "La respuesta está en otro lugar.",
      "composicion": "Centro: el vale de encima se levanta apenas; la cámara empieza a subir y deja la mesa abajo.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«Londres»",
+       "t": "LONDRES",
+       "nota": "tira chica en el borde por donde sube la cámara; anuncia el lugar de la ESC 1"
+      }
+     ],
      "camara": {
       "tipo": "sube",
       "motivo": "La voz anuncia otro lugar: la cámara sube para salir de la mesa hacia Londres. Arranca despacio y no llega: el corte la recoge en la ESC 1."
@@ -293,6 +319,13 @@
        "en": "«septiembre»",
        "t": "ECHENIQUE A MURRIETA · LIMA, 10 DE SEPTIEMBRE DE 1852",
        "etiqueta": true
+      },
+      {
+       "nuevo": true,
+       "en": "«el presidente Echenique»",
+       "t": "JOSÉ RUFINO ECHENIQUE · PRESIDENTE · 1851–1855",
+       "ficha": true,
+       "nota": "bajo su medallón, en dos líneas (JOSÉ RUFINO ECHENIQUE / PRESIDENTE · 1851–1855). 46 caracteres, 2,7 s. Años: cuadro A.7, p. 551"
       }
      ],
      "camara": {
@@ -738,7 +771,14 @@
      "verbo": "probar",
      "idea": "El Estado adelantó los bonos; los vales llegaban de a poco.",
      "composicion": "El mapa entero. Un bono viaja de Londres a Lima (diagonal descendente); en sentido contrario, un vale sale de Lima y se detiene a un cuarto del camino. Lo desigual de los dos viajes es el foco.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«adelantó»",
+       "t": "BONOS ADELANTADOS EN LONDRES",
+       "nota": "tira junto al bono que viaja de Londres a Lima (Q, p. 180). 28 caracteres, 1,6 s. No es el rótulo de los 500 000 que quitó el Escribano"
+      }
+     ],
      "camara": {
       "tipo": "quieta",
       "motivo": null
@@ -769,6 +809,12 @@
      "idea": "Un negocio muy rentable, que financió un ferrocarril.",
      "composicion": "Detalle del sur del Perú en el mapa: un trazo corto de Tacna a Arica, foco. Debajo, la primera tira; en el respiro, la segunda, más chica.",
      "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«especulación»",
+       "t": "«ESPECULACIÓN ALTAMENTE RENTABLE» · Q, P. 180",
+       "nota": "cita textual de Q (la voz dice «muy rentable»), en dos líneas. 45 caracteres, 2,6 s: se atenúa cuando entra la tira del ferrocarril"
+      },
       {
        "en": "pausa de 2 s, sin voz",
        "t": "CON ELLA FINANCIÓ EL PROYECTO DEL FERROCARRIL TACNA–ARICA (Q, P. 180)"
@@ -1117,7 +1163,14 @@
      "verbo": "atar",
      "idea": "Pero el Estado comprometía su crédito afuera.",
      "composicion": "Al fondo, atenuada, la ruta del guano de la ESC 1. Centro: el bono, atado con un cordel que se tensa hacia la ruta, arriba a la derecha.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«comprometía»",
+       "t": "COMPROMETÍA SU CRÉDITO AFUERA (Q, P. 181)",
+       "nota": "tira sobre el cordel que ata el bono a la ruta del guano; paráfrasis, sin comillas. 41 caracteres, 2,4 s"
+      }
+     ],
      "camara": {
       "tipo": "quieta",
       "motivo": null
@@ -1332,7 +1385,22 @@
      "verbo": "relacionar",
      "idea": "Lo empujaba una pelea con el gobierno.",
      "composicion": "Al otro lado de la mesa (arriba a la derecha), los medallones de Echenique y Torrico. Un hilo de tinta los une con la carta del caso Novoa, a la izquierda.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«Torrico»",
+       "t": "JUAN CRISÓSTOMO TORRICO · MINISTRO DE GUERRA",
+       "ficha": true,
+       "sigue_en": "3.3",
+       "nota": "bajo su medallón, en dos líneas; primera vez en el episodio. Cargo: Q, p. 171 (el del caso Novoa, Ep. 3). 44 caracteres, 2,6 s"
+      },
+      {
+       "nuevo": true,
+       "en": "«caso Novoa»",
+       "t": "CASO NOVOA",
+       "nota": "etiqueta en el hilo de tinta que une los medallones con la carta"
+      }
+     ],
      "camara": {
       "tipo": "quieta",
       "motivo": null
@@ -1370,6 +1438,13 @@
       {
        "en": "«agiotistas»",
        "t": "DEUDA INTERNA CONVERTIDA EN EXTERNA"
+      },
+      {
+       "nuevo": true,
+       "en": "«los que especulaban»",
+       "t": "AGIOTISTAS = LOS QUE ESPECULABAN CON VALES",
+       "sigue_en": "3.4",
+       "nota": "tira de cartón; concepto nuevo. 42 caracteres, 2,5 s. Al entrar, el renglón «DEPÓSITOS DE GUANO: FINITOS» se atenúa"
       },
       {
        "en": "pausa",
@@ -1890,6 +1965,12 @@
        "en": "«decretado la libertad»",
        "t": "DECRETO DE HUANCAYO · 3 DE DICIEMBRE DE 1854",
        "etiqueta": true
+      },
+      {
+       "nuevo": true,
+       "en": "«personas esclavizadas»",
+       "t": "ABOLICIÓN DE LA ESCLAVITUD",
+       "nota": "tira sobre la hoja del decreto, como en el 0·3 (3A). 26 caracteres, 1,5 s"
       }
      ],
      "camara": {
@@ -1922,6 +2003,12 @@
      "idea": "Se pagó a los antiguos dueños: casi ocho millones.",
      "composicion": "Un libro de cuentas abierto, centrado, con tres columnas. Arriba, la tasa; al pie, el total. La hoja del decreto queda atrás, atenuada. Sin figuras, cadenas ni cuerpos.",
      "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«indemnizó»",
+       "t": "INDEMNIZACIÓN A LOS ANTIGUOS DUEÑOS",
+       "nota": "tira sobre el libro (Q, p. 182); responde al «otra indemnización» del gancho (0.4). 35 caracteres, 2,1 s; se atenúa con el total"
+      },
       {
        "en": "«trescientos pesos»",
        "t": "300 PESOS POR PERSONA LIBERADA"
@@ -1968,6 +2055,12 @@
        "en": "«Elías»",
        "t": "DOMINGO ELÍAS · 370 · 111 000 PESOS EN VALES",
        "nota": "el renglón"
+      },
+      {
+       "nuevo": true,
+       "en": "«el tercer antiguo dueño»",
+       "t": "EL TERCER ANTIGUO DUEÑO MÁS IMPORTANTE (Q, P. 182)",
+       "nota": "tira junto al renglón, en dos líneas (… MÁS IMPORTANTE / (Q, P. 182)). 50 caracteres, 2,9 s"
       }
      ],
      "camara": {
@@ -2034,6 +2127,12 @@
      "idea": "Era pago de favores: el mismo nombre que Elías había denunciado.",
      "composicion": "Vuelve la carpeta de Montemar de la ESC 3 al tercio izquierdo; un renglón del libro, a la derecha. Un hilo de tinta los une.",
      "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«favores políticos»",
+       "t": "FAVORES POLÍTICOS (Q, P. 182)",
+       "nota": "tira sobre el hilo que une las dos carpetas. 29 caracteres, 1,7 s"
+      },
       {
        "en": "«favores políticos»",
        "t": "CONDE DE MONTEMAR",
@@ -2221,7 +2320,14 @@
      "verbo": "huir",
      "idea": "Los acusados se fueron.",
      "composicion": "Tres medallones en fila en el centro de la mesa; salen por la derecha, uno por vez, opacos.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«Torrico»",
+       "t": "HUYERON: TORRICO · ECHENIQUE · MENDIBURU",
+       "nota": "tira que se escribe nombre por nombre mientras sale cada medallón; queda cuando ya salieron (Q, p. 183). 40 caracteres, 2,4 s"
+      }
+     ],
      "camara": {
       "tipo": "quieta",
       "motivo": null
@@ -2359,6 +2465,18 @@
       {
        "en": "«Vivanco»",
        "t": "VIVANCO · ALZADO EN ARMAS"
+      },
+      {
+       "nuevo": true,
+       "en": "«las islas del guano»",
+       "t": "ISLAS DEL GUANO",
+       "nota": "tira chica sobre las islas. 15 caracteres, 0,9 s; el rótulo de Vivanco ya se atenuó"
+      },
+      {
+       "nuevo": true,
+       "en": "«Barcos de guerra»",
+       "t": "BARCOS DE GUERRA INGLESES Y FRANCESES",
+       "nota": "tira junto a los barcos del horizonte (Q, p. 184). 37 caracteres, 2,2 s"
       }
      ],
      "camara": {
@@ -2427,6 +2545,12 @@
        "en": "«otra ley»",
        "t": "CASTILLA Y EL CONGRESO · LEY DEL 11 DE MARZO DE 1857",
        "etiqueta": true
+      },
+      {
+       "nuevo": true,
+       "en": "«Restauró»",
+       "t": "RESTAURA LOS ACUERDOS SUSPENDIDOS",
+       "nota": "la misma tira del gancho (0.3), con las mismas palabras: el espectador reconoce la ley. 33 caracteres, 1,9 s; la etiqueta de la ley ya se leyó"
       }
      ],
      "camara": {
@@ -2458,7 +2582,15 @@
      "verbo": "absolver",
      "idea": "Tabla rasa: en los hechos, una absolución.",
      "composicion": "Detalle de la pila con la ley encima. El corrector intenta tachar y la marca roja se borra.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«tabla rasa»",
+       "t": "LEY DE «TABLA RASA» · Q, P. 185",
+       "sigue_en": "5.12",
+       "nota": "tira sobre la hoja de ley; concepto del episodio. 31 caracteres, 1,8 s. Queda quieta durante el silencio (no se mueve nada)"
+      }
+     ],
      "camara": {
       "tipo": "quieta",
       "motivo": null
@@ -2517,6 +2649,13 @@
      "idea": "En la letra, la responsabilidad penal seguía.",
      "composicion": "El margen de la ley ocupa el cuadro: la nota se escribe en tinta, no como ficha.",
      "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«el historiador»",
+       "t": "CÉSAR ANTONIO UGARTE · HISTORIADOR",
+       "ficha": true,
+       "nota": "ficha chica; la nota del margen pone el año (1926). 34 caracteres, 2 s"
+      },
       {
        "en": "«Ugarte»",
        "t": "UGARTE (1926): SE MANTUVO LA RESPONSABILIDAD PENAL",
@@ -2701,6 +2840,12 @@
       {
        "en": "«París»",
        "t": "PARÍS · SU FORTUNA PASÓ A SU VIUDA, SEGÚN WITT (Q, P. 176)"
+      },
+      {
+       "nuevo": true,
+       "en": "«fortuna mal habida»",
+       "t": "«FORTUNA MAL HABIDA» · Q, P. 200",
+       "nota": "cita textual en tinta. 32 caracteres, 1,9 s; la tira de PARÍS ya se atenúa"
       },
       {
        "en": "«ministro plenipotenciario»",
@@ -3304,6 +3449,13 @@
       {
        "en": "«Nicanor González»",
        "t": "NICANOR GONZÁLEZ · 156 750"
+      },
+      {
+       "nuevo": true,
+       "en": "«desvío de fondos»",
+       "t": "TASADOR JUDICIAL EN LOS AÑOS CINCUENTA (Q, P. 176)",
+       "sigue_en": "7.8",
+       "nota": "junto al renglón de González, en dos líneas. 50 caracteres, 2,9 s; sigue en la pausa de 7.8 junto a «el viejo consolidado»"
       }
      ],
      "camara": {

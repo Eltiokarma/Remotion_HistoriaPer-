@@ -130,6 +130,11 @@
       {
        "en": "Antonio de Ulloa",
        "t": "ANTONIO DE ULLOA (1716-1795) · GOBERNADOR Y SUPERINTENDENTE DE LA MINA"
+      },
+      {
+       "en": "la única fuente importante",
+       "t": "ÚNICA FUENTE IMPORTANTE DE MERCURIO EN AMÉRICA",
+       "nuevo": true
       }
      ],
      "camara": {
@@ -204,6 +209,11 @@
       {
        "en": "interino",
        "t": "PABLO DE LA VEGA Y BÁRCENA · GOBERNADOR INTERINO · 1755-1758"
+      },
+      {
+       "en": "provisional",
+       "t": "INTERINO = PROVISIONAL",
+       "nuevo": true
       }
      ],
      "camara": {
@@ -397,7 +407,13 @@
      "verbo": "revelar",
      "idea": "Se invierte: el acusado es él.",
      "composicion": "El medallón de Ulloa al centro, solo. El sello rojo cae sobre él. Quietud de 1,5 s sobre el sello.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "menos de seis años",
+       "t": "EN MENOS DE 6 AÑOS",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -485,6 +501,11 @@
        "t": "1735 · ENCARGO DEL REY FELIPE V"
       },
       {
+       "en": "Quito",
+       "t": "QUITO",
+       "nuevo": true
+      },
+      {
        "en": "Jorge Juan",
        "t": "ULLOA, 19 AÑOS · JUAN, 22 AÑOS"
       }
@@ -520,7 +541,13 @@
      "verbo": "mostrar",
      "idea": "La misión pública: medir la Tierra.",
      "composicion": "El mapa, con Quito en el centro; un arco de meridiano se traza en tiza de norte a sur sobre él.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "científicos franceses",
+       "t": "MISIÓN FRANCESA · MEDIR LA FORMA DE LA TIERRA",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -695,6 +722,11 @@
       {
        "en": "al escribirse",
        "t": "(la cita, escrita a pluma, legible)"
+      },
+      {
+       "en": "al terminar de escribirse",
+       "t": "Q, P. 72",
+       "nuevo": true
       }
      ],
      "camara": {
@@ -768,6 +800,12 @@
      "idea": "Quiroz lo pone como el principio de una tradición.",
      "composicion": "Centro: una tarjeta de cita sobre la mesa, con su página; el manuscrito atenuado detrás.",
      "pantalla": [
+      {
+       "en": "Quiroz",
+       "t": "ALFONSO W. QUIROZ · HISTORIADOR",
+       "nuevo": true,
+       "sigue_en": "1.10"
+      },
       {
        "en": "un texto fundador",
        "t": "«PUEDE CONSIDERÁRSELE COMO UN TEXTO FUNDADOR…» · Q, P. 62"
@@ -969,7 +1007,13 @@
      "verbo": "presentar",
      "idea": "Quién compraba: criollos ricos.",
      "composicion": "Delante del mostrador, en el tercio izquierdo, un grupo de siluetas bien vestidas, de espaldas a la cámara, mirando el mostrador.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "criollos",
+       "t": "CRIOLLO = NACIDO EN AMÉRICA",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -1070,6 +1114,11 @@
      "idea": "Hasta el cargo de virrey estaba en venta.",
      "composicion": "El mostrador; el sillón del virrey sube al centro con su etiqueta de precio. Las fichas anteriores, atenuadas a los lados.",
      "pantalla": [
+      {
+       "en": "el conde de Cañete",
+       "t": "CONDE DE CAÑETE · VIRREY POR COMPRA",
+       "nuevo": true
+      },
       {
        "en": "doscientos cincuenta mil pesos",
        "t": "250 000 PESOS · DÉCADA DE 1690"
@@ -1296,6 +1345,11 @@
      "idea": "Un virrey de 1707.",
      "composicion": "La línea de tiempo vuelve a 1707. Presentación de personaje: el medallón al centro; después viaja al tercio izquierdo y su ficha queda a la derecha.",
      "pantalla": [
+      {
+       "en": "Lima",
+       "t": "LIMA · 1707",
+       "nuevo": true
+      },
       {
        "en": "Castelldosrius",
        "t": "MARQUÉS DE CASTELLDOSRIUS · VIRREY 1707-1710 · PRIMER VIRREY BORBÓN"
@@ -1525,6 +1579,11 @@
      "idea": "La cifra del fiscal: cien millones en diez años.",
      "composicion": "Una sola barra de plata, grande, al centro, con su etiqueta. No se dibujan cien millones de monedas.",
      "pantalla": [
+      {
+       "en": "Madrid",
+       "t": "MADRID",
+       "nuevo": true
+      },
       {
        "en": "cien millones",
        "t": "~100 MILLONES DE PESOS EN 10 AÑOS · SEGÚN EL FISCAL DEL CONSEJO, 1710"
@@ -1939,6 +1998,11 @@
       {
        "en": "mil seiscientos veintidós",
        "t": "JUAN DE APONTE · MEMORIAL AL REY · HUAMANGA, 24 DE ABRIL DE 1622"
+      },
+      {
+       "en": "Huancavelica",
+       "t": "MINA DE HUANCAVELICA · DERRUMBES",
+       "nuevo": true
       }
      ],
      "camara": {
@@ -1971,6 +2035,11 @@
      "idea": "Alguien lo había dibujado antes: Guamán Poma.",
      "composicion": "La lámina del f. 495 a media pantalla, en el centro, sobre la mesa; la ficha a la derecha.",
      "pantalla": [
+      {
+       "en": "Guamán Poma",
+       "t": "GUAMÁN POMA · CRONISTA INDÍGENA",
+       "nuevo": true
+      },
       {
        "en": "Guamán Poma",
        "t": "HACIA 1615 · BIBLIOTECA REAL, COPENHAGUE"
@@ -2009,6 +2078,11 @@
       {
        "en": "el primer tratado",
        "t": "«CORREGIDOR Y ENCOMENDERO TIENEN PENDENCIAS SOBRE LOS REALES QUIEN HA DE LLEVAR MÁS»"
+      },
+      {
+       "en": "el primer tratado",
+       "t": "PRIMER TRATADO CONTRA LA CORRUPCIÓN · Q, P. 77",
+       "nuevo": true
       }
      ],
      "camara": {
@@ -2483,6 +2557,11 @@
      "composicion": "El libro de deudas de los mineros, abierto en el centro; al margen, las fechas que pasan de a una sin que se marque nada.",
      "pantalla": [
       {
+       "en": "las deudas de los mineros",
+       "t": "DEUDAS DE LOS MINEROS: AÑOS SIN COBRAR",
+       "nuevo": true
+      },
+      {
        "en": "descuido fraudulento",
        "t": "SEGÚN ULLOA"
       }
@@ -2691,7 +2770,13 @@
      "verbo": "explicar",
      "idea": "El cargo: dejar que se explotara la mina con peligro.",
      "composicion": "Detrás de la reja, a la derecha, el estribo adelgazado de la ESC 5, pequeño, recordado.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "de forma peligrosa",
+       "t": "«EXPLOTACIÓN RIESGOSA» · Q, P. 87",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -2977,6 +3062,12 @@
      "pantalla": [
       {
        "en": "un purgatorio",
+       "t": "«UN PURGATORIO DE CONTINUOS DESABRIMIENTOS» · Q, P. 83",
+       "nuevo": true,
+       "sigue_en": "6.11"
+      },
+      {
+       "en": "un purgatorio",
        "t": "DESABRIMIENTO: DISGUSTO"
       },
       {
@@ -3123,6 +3214,12 @@
      "composicion": "La pizarra con la definición a la izquierda; al centro, la silueta de Alasta detrás de la misma reja de los veedores, que se cierra sobre él.",
      "pantalla": [
       {
+       "en": "Juan de Alasta",
+       "t": "JUAN DE ALASTA · FIADOR DE ULLOA",
+       "nuevo": true,
+       "sigue_en": "6.15"
+      },
+      {
        "en": "su fiador",
        "t": "FIADOR = EL QUE RESPONDE POR OTRO CON SU DINERO"
       }
@@ -3244,6 +3341,11 @@
      "idea": "La Corona manda un reformador.",
      "composicion": "La línea de tiempo salta a 1777. Presentación de Areche al centro; después, al tercio izquierdo. La definición en la pizarra, a la derecha.",
      "pantalla": [
+      {
+       "en": "mil setecientos setenta y siete",
+       "t": "DESDE 1777",
+       "nuevo": true
+      },
       {
        "en": "Areche",
        "t": "JOSÉ ANTONIO DE ARECHE · VISITADOR GENERAL"
@@ -3602,6 +3704,11 @@
       {
        "en": "las intendencias",
        "t": "INTENDENTE"
+      },
+      {
+       "en": "manejaba las rentas",
+       "t": "INTENDENTE = MANEJA LAS RENTAS SIN EL VIRREY",
+       "nuevo": true
       }
      ],
      "camara": {
@@ -3792,6 +3899,12 @@
      "idea": "Absueltos o apenas reprendidos.",
      "composicion": "Una fila de expedientes de izquierda a derecha en la mitad inferior; los sellos caen uno tras otro. Ninguno rojo.",
      "pantalla": [
+      {
+       "en": "Escribe que",
+       "t": "«LA MAYORÍA DE LAS VECES […] ERAN ABSUELTOS O REPRENDIDOS LEVEMENTE» · Q, P. 69",
+       "nuevo": true,
+       "sigue_en": "8.3"
+      },
       {
        "en": "absueltos",
        "t": "ABSUELTO · REPRENDIDO · ABSUELTO"
@@ -4549,6 +4662,11 @@
      "composicion": "La cita de Quiroz, con «quizás» al mismo tamaño, al centro.",
      "pantalla": [
       {
+       "en": "el general La Serna",
+       "t": "LA SERNA · GENERAL",
+       "nuevo": true
+      },
+      {
        "en": "quizás",
        "t": "«QUIZÁS FUERA EL PRIMER GOLPE MILITAR MODERNO EN EL PERÚ»"
       }
@@ -4761,6 +4879,11 @@
       {
        "en": "ya le debía",
        "t": "1822"
+      },
+      {
+       "en": "ya le debía",
+       "t": "DEUDA CON LONDRES",
+       "nuevo": true
       }
      ],
      "camara": {

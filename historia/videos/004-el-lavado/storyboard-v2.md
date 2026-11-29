@@ -332,3 +332,69 @@ La pide `historia/CLAUDE.md` §14. Se hizo con `estructura-visual-motion` (las c
 5. **La aguada del cierre** (7.9) es una `IDEA` y no se ejecuta sin tu visto bueno.
 6. **El diario de Witt** (6.11): el guion pide el folio sencillo, y el inventario recomienda el cuaderno del Ep. 2 (`obj-25`). Aquí va el cuaderno.
 7. **Bocetos.** Son 76 por generar, y el encargo no dice con qué herramienta. Si es Higgsfield, todavía no está probado en el canal (inventario, «Lo que bloquea», n.º 1), así que primero va una prueba de estilo en el laboratorio.
+
+## Revisión de pantalla (29 de noviembre de 2026)
+
+Pedido de Gerson del 29 de noviembre de 2026 (CLAUDE §5): cada dato clave que dice la voz se escribe en pantalla, corto, cuando se dice. Se revisó el campo `pantalla` de los 91 planos del JSON. Los rótulos nuevos llevan `"nuevo": true`; ninguno de los que ya estaban se borró ni se cambió, y no se tocaron la voz ni los demás campos.
+
+**Rótulos agregados: 23**, en 21 planos.
+
+| Plano | Forma | Rótulo | Caracteres | Sigue en |
+| --- | --- | --- | --- | --- |
+| 0.1 | tira | `DEUDA DE LA CONSOLIDACIÓN` | 25 | 0.2 |
+| 0.2 | tira | `MÁS DE LA MITAD DE LA DEUDA CONSOLIDADA` | 39 | |
+| 0.3 | tira | `RESTAURA LOS ACUERDOS SUSPENDIDOS` | 33 | |
+| 0.6 | tira | `LONDRES` | 7 | |
+| 1.1 | ficha | `JOSÉ RUFINO ECHENIQUE · PRESIDENTE · 1851–1855` (dos líneas) | 46 | |
+| 2.2 | tira | `BONOS ADELANTADOS EN LONDRES` | 28 | |
+| 2.3 | cita | `«ESPECULACIÓN ALTAMENTE RENTABLE» · Q, P. 180` (dos líneas) | 45 | |
+| 2.12 | tira | `COMPROMETÍA SU CRÉDITO AFUERA (Q, P. 181)` | 41 | |
+| 3.2 | ficha | `JUAN CRISÓSTOMO TORRICO · MINISTRO DE GUERRA` (dos líneas) | 44 | 3.3 |
+| 3.2 | tira | `CASO NOVOA` | 10 | |
+| 3.3 | tira | `AGIOTISTAS = LOS QUE ESPECULABAN CON VALES` | 42 | 3.4 |
+| 4.4 | tira | `ABOLICIÓN DE LA ESCLAVITUD` | 26 | |
+| 4.5 | tira | `INDEMNIZACIÓN A LOS ANTIGUOS DUEÑOS` | 35 | |
+| 4.6 | tira | `EL TERCER ANTIGUO DUEÑO MÁS IMPORTANTE (Q, P. 182)` (dos líneas) | 50 | |
+| 4.8 | tira | `FAVORES POLÍTICOS (Q, P. 182)` | 29 | |
+| 5.4 | tira | `HUYERON: TORRICO · ECHENIQUE · MENDIBURU` | 40 | |
+| 5.8 | tira | `ISLAS DEL GUANO` | 15 | |
+| 5.8 | tira | `BARCOS DE GUERRA INGLESES Y FRANCESES` | 37 | |
+| 5.10 | tira | `RESTAURA LOS ACUERDOS SUSPENDIDOS` (la misma del gancho) | 33 | |
+| 5.11 | cita | `LEY DE «TABLA RASA» · Q, P. 185` | 31 | 5.12 (quieta en el silencio) |
+| 5.13 | ficha | `CÉSAR ANTONIO UGARTE · HISTORIADOR` | 34 | |
+| 6.3 | cita | `«FORTUNA MAL HABIDA» · Q, P. 200` | 32 | |
+| 7.7 | tira | `TASADOR JUDICIAL EN LOS AÑOS CINCUENTA (Q, P. 176)` (dos líneas) | 50 | 7.8 |
+
+Cómo se midió: el momento de cada palabra se estimó a 3,2 palabras por segundo dentro de la duración del plano (la misma tasa del storyboard), y la lectura a 17 caracteres por segundo. Ninguna línea pasa de 42 caracteres ni ningún rótulo de dos líneas. Donde entraba un tercero, la nota de cada rótulo dice cuál se atenúa; las etiquetas de dueño siguen siendo la excepción declarada en «Sistema». Cada dato nuevo tiene su fila en `fuentes.md` (Q, pp. 171, 176, 180–185, 200; cuadro A.7, p. 551; U para Ugarte, con la página todavía en `[VERIFICAR]`). Los cuatro de cita llevan solo palabras que `fuentes.md` copia entre comillas.
+
+**Datos que ya estaban.** Casi todos. El storyboard ya escribía las fechas exactas, las cifras (12,2 millones, 141 expedientes, 111 000, 2 millones, 46 %, 40 % y casi 100 %, 6 % y 4,5 %, 300 pesos, casi 8 millones, 370, 25 y 50 millones, 63 %), los nombres con su papel (Elías, Mendiburu, Hegan, Uribarren, Montané, Gibbs, Huet, Sulivan, Vivanco, Witt, Casós, González, Joaquín Torrico), las leyes de 1856 y 1857, los conceptos de pizarra (percibida y sistémica), el par vale y bono, y las citas con su página. Los planos del animatic 17 (A8: 1.2, 1.6–1.10, 2.1, 2.4–2.6, 2.8–2.10, 2.15 y 2.16) ya tenían sus rótulos probados y no se les agregó ninguno.
+
+**Planos donde no cupo, y por qué.**
+
+- 0.4, «por otra indemnización»: ya hay dos rótulos plenos (la etiqueta de Elías y los 111 000). El concepto se escribe en 4.5, cuando la voz lo explica; en el gancho queda como pregunta.
+- 1.1, `CASA MURRIETA · LONDRES`: la ficha de Echenique ocupa hasta casi el final del plano, y 1.2 es la presentación de Mendiburu (A8). El nombre de Murrieta ya está en la etiqueta de la carta y Londres en la tira de 0.6 y en el mapa de 1.6.
+- 1.10, «crédito afuera», y 2.4, el año 1853 de los contratos: son planos A8 y ya tienen su carga. Propuesta en las dudas.
+- 1.5 y siguientes, «Según Quiroz»: no se rotula; Quiroz es el autor de la serie, presentado en el Ep. 0, y la sigla Q de cada cita ya lo nombra.
+- 3.3, «reclamantes originales»: el plano ya lleva dos renglones en tinta y la tira de los agiotistas.
+- 3.5, la prisión de Elías y la revolución: `fuentes.md` no da el año (Q, p. 172, dice «a poco de la publicación»). Sin fecha, un rótulo solo repetiría la frase.
+- 4.4, por qué decretó Castilla la libertad («respaldo popular», «reclutar soldados»): sería transcribir la voz; queda el decreto y la abolición.
+- 5.1, «exhaustiva», y 5.4, los juicios: no son datos sino calificación y hecho sin resultados (Q no los da).
+- 6.5, «probablemente, sobornos»: la cita textual (Q, p. 168) pasa de 42 caracteres por línea y el plano ya tiene dos rótulos en 5,6 s.
+- 6.8, «No sabemos de ninguna condena»: la ausencia de rótulo es la decisión del guion («Ningún sello de condena»).
+- 6.11, «el comerciante» Heinrich Witt: la etiqueta del diario ya ocupa el plano (47 caracteres en 5,3 s). Propuesta en las dudas.
+
+**Datos clave por minuto.** Cuenta los datos que dice la voz (personas, fechas, cifras, lugares, conceptos y citas, también los que se repiten de otra escena). No es la misma medida del semáforo de §8 (nombres y cifras **nuevos**, ≤ 6 por minuto), que sale de la escaleta.
+
+| Escena | Duración | Datos en la voz | Escritos antes | Escritos ahora | Por minuto | Lo que sigue sin escribir |
+| --- | --- | --- | --- | --- | --- | --- |
+| s00 · El gancho | 38,2 s | 12 | 7 | 11 | 18,8 | indemnización (va en 4.5) |
+| s01 · De vuelta a Londres | 63,3 s | 20 | 15 | 16 | 19,0 | Londres en 1.1, Quiroz, el impago (lo dice la ✕), crédito |
+| s02 · El lavado | 106,6 s | 22 | 18 | 21 | 12,4 | 1853 de los contratos (A8) |
+| s03 · La denuncia | 91,9 s | 17 | 12 | 15 | 11,1 | reclamantes originales, revolución |
+| s04 · Los que denunciaron, cobran | 71,6 s | 14 | 9 | 13 | 11,7 | los motivos de la abolición |
+| s05 · La junta y la tabla rasa | 104,7 s | 18 | 10 | 16 | 10,3 | «exhaustiva», los juicios |
+| s06 · Los que volvieron | 75,6 s | 18 | 15 | 16 | 14,3 | sobornos probables de Gibbs, «ninguna condena» (decisión) |
+| s07 · Los papeles y el viejo consolidado | 66,9 s | 14 | 13 | 14 | 12,6 | — |
+| **Episodio** | 618,8 s | **135** | **99** | **122** | **13,1** | |
+
+Lo que muestra la tabla: el gancho y la ESC 1 son los más densos (19 datos por minuto) y es donde más conviene medir con la voz real si el espectador alcanza a leer. Las cuentas de «escritos antes» y «escritos ahora» son conteos del agente sobre el JSON; no se midieron con la escaleta.

@@ -250,3 +250,64 @@ Revisión del propio storyboard, sin animatic nuevo: es una hipótesis hasta ver
 - **Un plano largo por párrafo.** Los planos de 11 a 12 s caen en Novoa (3.2), Elías (3.4), Torrico (3.9), lo que sí está documentado (3.11) y Tristán con la viuda (4.9). En el gancho y en la ESC 1 los planos son cortos y la cámara casi no se mueve: es la exposición (afinidad); el contraste sube hacia la ESC 3.
 - **Riesgo que queda.** La ESC 1 tiene 16 planos en 1 min 58 s y es la de intensidad 2: puede sentirse como lista. Si en el animatic se siente así, 1.6 y 1.7 (los dos ejemplos) se juntan en un plano de 12,1 s y 1.14 se funde con 1.15.
 
+
+## Revisión de pantalla (29 de noviembre de 2026)
+
+Regla nueva de `historia/CLAUDE.md` §5: cada dato clave que dice la voz se escribe en pantalla, corto, cuando se dice. Se revisó el campo `pantalla` de los 83 planos. Los tiempos se estimaron a 3,2 palabras por segundo con las pausas del guion (no hay voz nueva) y la lectura, a 17 caracteres por segundo. Las tablas de las escenas de arriba no se tocaron: los rótulos nuevos están solo en el JSON, con `"nuevo": true`.
+
+**Rótulos agregados: 22.**
+
+| Plano | Rótulo nuevo | Forma | Con |
+|---|---|---|---|
+| 0.2 | `≈ 5 VECES EN UN AÑO` | tira | «casi cinco veces» |
+| 0.3 | `GUANO` | tira | «el guano» |
+| 1.1 | `INDEPENDENCIA: 1821 · CASI 30 AÑOS` | tira | «casi treinta años» |
+| 1.2 | `GRAN BRETAÑA · LO COMPRA COMO ABONO` | tira | «Gran Bretaña» |
+| 1.3 | `JORNALEROS · PRESOS · ESCLAVIZADOS · CHINOS EN TRABAJO FORZOSO` | tira, arriba, lejos de las figuras | «jornaleros libres» |
+| 1.4 | `DEUDA EXTERNA · LONDRES` | tira, sigue en 1.5 | «deuda de Londres» |
+| 1.9 | `VALE` | título de la tira «OBLIGACIÓN DEL ESTADO» | «un vale» |
+| 1.10 | `PROMESA DE PAGO · SE PUEDE VENDER` | tira | «una promesa de pago» |
+| 1.11 | `RECLAMOS VIEJOS · CASI SIN VALOR` | tira | «casi no valían nada» |
+| 1.14 | `ALFONSO W. QUIROZ (Q) · HISTORIADOR` | ficha | «Quiroz» |
+| 2.4 | `ESPECULADOR · COMPRA RECLAMOS BARATOS` | tira de función | «especuladores» |
+| 2.6 | `DOCUMENTOS Y FIRMAS FALSIFICADOS` | tira | «falsificaron» |
+| 2.7 | `4 MANOS · VENDE, COMPRA, MUEVE, APRUEBA` | tira | «cuatro manos» |
+| 2.8 | `CORRUPCIÓN = MAL USO DEL PODER PÚBLICO` | título de la pizarra | «la corrupción» |
+| 3.1 | `2 DE LAS 4 MANOS: INTERMEDIARIO Y FUNCIONARIO` | tira (falta en la muestra 16: la voz cambió) | «dos de las cuatro manos» |
+| 3.5 | `1852` | en la carta de Elías | «mil ochocientos cincuenta y dos» |
+| 3.8 | `≈ 1,6 A 1,9 VECES LO QUE PEDÍA ELÍAS` | tira entre el vale y la carta | «de una vez y media» |
+| 4.11 | `CIGARRO = MILLONES REPARTIDOS` | tira junto al cigarro, no encima | «ese cigarro» |
+| 5.8 | `5 → 24 MILLONES · CASI 5 VECES EN UN AÑO` | tira | «casi cinco veces» |
+| 6.1 | `1852` | ficha | «En mil ochocientos cincuenta y dos» |
+| 6.5 | `FUERA: RECLAMANTES ORIGINALES Y PEQUEÑOS INVERSIONISTAS` | tira | «reclamantes originales» |
+| 7.5 | `TESIS · 1980` | tira, antes de la ficha de 1987 | «mil novecientos ochenta» |
+
+Cuentas de 3.8: 948 500 ÷ 600 000 = 1,58 y 948 500 ÷ 500 000 = 1,90. La fecha de 1821 (1.1) es de memoria, por confirmar con la fuente del Ep. 1.
+
+**Lo que ya estaba.** La mayoría de los datos ya tenía su rótulo: las cifras del gancho (5 y 24 millones, 1851 y 1852), las fichas de Castilla, Echenique, La Fuente, Mendiburu, Torrico, Coz, Tristán y Quiroz en 7.2, la ley del 16 de marzo de 1850, la consolidación, el 6 % de interés, las citas con su página, los montos de la red (82 500, 731 200, 124 000, 13 800, 23 100), el 16 % y el 30 %, el 65 % y el 41 %, y las fechas de las cartas. En la ESC 3 y la ESC 5 los rótulos probados de las muestras 16 y 17 cubren casi todo, aunque el JSON no los repita: los renglones de la carpeta de Novoa, de la carta de Elías y del vale (948 500 y su conversión a soles), las fichas «ECHENIQUE · FUERA DE PLAZO» y «TORRICO · INTERVINO» en 3.11, y la pila con 5, 24 y la diferencia de 19 millones. Ahí solo se agregaron los tres rótulos que faltaban (3.1, 3.5, 3.8), y en esos planos no se anotó `sigue_en`: los tiempos los manda el animatic.
+
+**`sigue_en`.** Se anotó en 26 rótulos (25 que ya estaban y uno nuevo, el de 1.4) cuya lectura no termina dentro de su plano. Casi todos son citas largas: 1.15 → 1.16, 4.3 → 4.4, 6.1 → 6.2, 6.2 → 6.3, 6.5 → 6.6, 6.9 → 6.10, 7.2 → 7.3.
+
+**Planos donde no cupo, y por qué.**
+
+- **6.6, «los estudios de los años noventa».** El plano ya tiene dos rótulos a la vez («ACEITE» y «MÁS CORRUPCIÓN → MENOS INVERSIÓN»), que es el máximo. La fecha podría entrar en el segundo («ESTUDIOS DE LOS AÑOS 1990: …»), pero ese cambio toca un rótulo que ya estaba.
+- **7.3, el cargo de Marcos Cueto.** Dos rótulos ya ocupan el plano. «PRÓLOGO DE MARCOS CUETO» dice su papel en el libro, aunque no «historiador».
+- **4.12, el rótulo de Torrico en la pausa (83 caracteres).** Necesita 4,9 s y tiene 4,5. El plano siguiente es de otra escena (5.1), así que no puede seguir ahí: hace falta medio segundo más de respiro o un rótulo más corto. No se anotó `sigue_en`.
+- **6.11, «5,0 % DEL PBI».** Necesita 5,5 s y tiene 5,4, y después viene la ESC 7. Cuando se quite el `[VERIFICAR]`, el texto queda más corto y entra.
+- **4.3 y 4.4, dos citas largas seguidas.** La carta del 7 de enero (180 caracteres) necesita 10,6 s y su plano dura 4,7: termina en 4.4, donde entra otra cita de 73 caracteres. Quedan dos citas largas a la vez durante unos 6 s.
+- **Más de dos líneas de 42 caracteres.** Diez rótulos que ya estaban pasan de 84 caracteres: 1.15, 3.9 (la cita de Torrico), 4.2 (La Fuente), 4.3, 4.9 (la viuda de Piérola), 6.1, 6.2, 6.5, 6.11 y 7.2. Son citas o fichas con título de libro: van como tarjeta de cita, no como tira, o se acortan.
+
+**Datos clave por minuto.** Se cuenta un dato por cada persona, fecha, cifra, lugar, concepto o cita que dice la voz. La columna «sin rótulo» son los que no cupieron.
+
+| Escena | Duración | Datos clave | Ya en pantalla | Agregados | Sin rótulo | Datos por minuto |
+|---|---:|---:|---:|---:|---:|---:|
+| 0 · El gancho | 0:33 | 7 | 5 | 2 | 0 | 12,8 |
+| 1 · Los papeles viejos | 1:59 | 27 | 19 | 8 | 0 | 13,6 |
+| 2 · La ley de los dos huecos | 1:20 | 17 | 13 | 4 | 0 | 12,7 |
+| 3 · El expediente de Novoa | 1:35 | 18 | 15 | 3 | 0 | 11,4 |
+| 4 · «Me los firmara de preferencia» | 1:25 | 20 | 19 | 1 | 0 | 14,1 |
+| 5 · De cinco a veinticuatro millones | 1:07 | 14 | 13 | 1 | 0 | 12,5 |
+| 6 · Miles de familias | 1:17 | 16 | 13 | 2 | 1 | 12,4 |
+| 7 · El primer caso de Quiroz | 1:07 | 12 | 10 | 1 | 1 | 10,8 |
+
+Son entre 11 y 14 datos por minuto. Esta cuenta incluye conceptos y citas, así que no es la medida de §8 (≤ 6 nombres y cifras nuevos por minuto): esa se mide con `npm run escaleta` cuando haya voz. Aun así, la ESC 1 y la ESC 4 son las más cargadas, y eso coincide con el riesgo de «lista» que ya anotaba la auditoría.

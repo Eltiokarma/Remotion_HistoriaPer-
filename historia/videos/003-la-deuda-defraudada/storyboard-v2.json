@@ -83,6 +83,11 @@
       {
        "en": "«veinticuatro millones»",
        "t": "24 MILLONES DE PESOS · 1852"
+      },
+      {
+       "en": "«casi cinco veces»",
+       "t": "≈ 5 VECES EN UN AÑO",
+       "nuevo": true
       }
      ],
      "camara": {
@@ -106,7 +111,13 @@
      "verbo": "contrastar",
      "idea": "Creció justo cuando el país podía pagar.",
      "composicion": "La pila se queda en el tercio izquierdo. En el tercio derecho, encima de las pruebas, entra una franja horizontal de mar con las islas v3, en su azul: es la única zona de color frío del plano. Nada tapa la pila.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«el guano»",
+       "t": "GUANO",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -203,8 +214,14 @@
        "ficha": true
       },
       {
+       "en": "«casi treinta años»",
+       "t": "INDEPENDENCIA: 1821 · CASI 30 AÑOS",
+       "nuevo": true
+      },
+      {
        "en": "«Ramón Castilla»",
-       "t": "RAMÓN CASTILLA · PRESIDENTE · 1845–1851"
+       "t": "RAMÓN CASTILLA · PRESIDENTE · 1845–1851",
+       "sigue_en": "1.2"
       }
      ],
      "camara": {
@@ -235,9 +252,15 @@
        "t": "ISLAS DE CHINCHA · FRENTE A PISCO"
       },
       {
+       "en": "«Gran Bretaña»",
+       "t": "GRAN BRETAÑA · LO COMPRA COMO ABONO",
+       "nuevo": true
+      },
+      {
        "en": "«abono»",
        "t": "CONSIGNATARIO · VENDE EL GUANO DEL ESTADO · ADELANTA PLATA",
-       "ficha": true
+       "ficha": true,
+       "sigue_en": "1.3"
       }
      ],
      "camara": {
@@ -264,7 +287,14 @@
      "verbo": "mostrar",
      "idea": "Sacar el guano exige trabajo, y no siempre libre.",
      "composicion": "Plano general del grabado de las islas: trabajadores en el tercio inferior, de espaldas o de perfil y a escala de grupo; el barco en el tercio derecho. Ningún rótulo sobre una figura: el aspecto no documenta la condición de nadie.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«jornaleros libres»",
+       "t": "JORNALEROS · PRESOS · ESCLAVIZADOS · CHINOS EN TRABAJO FORZOSO",
+       "nota": "Arriba, en el cielo del grabado y lejos de las figuras: no rotula a nadie.",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -292,8 +322,15 @@
      "composicion": "Corte a la mesa. Diagrama 1C chico en el centro (venta → adelanto → Estado). En el tercio derecho, una carpeta recibe el sello y sale del cuadro hacia la derecha: Londres está a la derecha (vuelve en la ESC 7).",
      "pantalla": [
       {
+       "en": "«deuda de Londres»",
+       "t": "DEUDA EXTERNA · LONDRES",
+       "nuevo": true,
+       "sigue_en": "1.5"
+      },
+      {
        "en": "«Londres»",
-       "t": "ARREGLADA · 1849"
+       "t": "ARREGLADA · 1849",
+       "sigue_en": "1.5"
       }
      ],
      "camara": {
@@ -418,7 +455,8 @@
       },
       {
        "en": "«consolidación»",
-       "t": "CONSOLIDAR: RECONOCER UN RECLAMO VIEJO Y DARLE UN VALE"
+       "t": "CONSOLIDAR: RECONOCER UN RECLAMO VIEJO Y DARLE UN VALE",
+       "sigue_en": "1.9"
       }
      ],
      "camara": {
@@ -451,8 +489,15 @@
        "t": "OBLIGACIÓN DEL ESTADO"
       },
       {
+       "en": "«un vale»",
+       "t": "VALE",
+       "nota": "Título de la tira «OBLIGACIÓN DEL ESTADO», encima de ella.",
+       "nuevo": true
+      },
+      {
        "en": "«con intereses»",
-       "t": "6 % DE INTERÉS · [VERIFICAR] si es anual"
+       "t": "6 % DE INTERÉS · [VERIFICAR] si es anual",
+       "sigue_en": "1.10"
       }
      ],
      "camara": {
@@ -476,7 +521,13 @@
      "verbo": "circular",
      "idea": "El vale se puede vender.",
      "composicion": "El vale en el centro. Dos manos sin cara: una a la izquierda que lo entrega, otra a la derecha que lo recibe. El vale termina en el tercio derecho.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«una promesa de pago»",
+       "t": "PROMESA DE PAGO · SE PUEDE VENDER",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -504,6 +555,11 @@
       {
        "en": "«Antes de mil ochocientos cincuenta»",
        "t": "ANTES DE 1850"
+      },
+      {
+       "en": "«casi no valían nada»",
+       "t": "RECLAMOS VIEJOS · CASI SIN VALOR",
+       "nuevo": true
       }
      ],
      "camara": {
@@ -568,7 +624,8 @@
       {
        "en": "«premiados»",
        "t": "OFICIALES PREMIADOS CON BIENES CONFISCADOS · EP. 2",
-       "ficha": true
+       "ficha": true,
+       "sigue_en": "1.14"
       }
      ],
      "camara": {
@@ -594,8 +651,15 @@
      "composicion": "Bajo el medallón de Echenique, dos columnas de papel sin cifras: la de la izquierda (lo que gastó) alta, la de la derecha (lo que ganaría) baja. Es una comparación cualitativa y lo dice el rótulo.",
      "pantalla": [
       {
+       "en": "«Quiroz»",
+       "t": "ALFONSO W. QUIROZ (Q) · HISTORIADOR",
+       "ficha": true,
+       "nuevo": true
+      },
+      {
        "en": "«mucho más»",
-       "t": "GASTO EN LA ELECCIÓN > SUELDO DE PRESIDENTE · SIN CIFRAS · Q, p. 168"
+       "t": "GASTO EN LA ELECCIÓN > SUELDO DE PRESIDENTE · SIN CIFRAS · Q, p. 168",
+       "sigue_en": "1.15"
       }
      ],
      "camara": {
@@ -621,7 +685,8 @@
      "pantalla": [
       {
        "en": "«un diplomático estadounidense»",
-       "t": "«ASEGURAR LA INFLUENCIA DEL NUEVO PRESIDENTE MEDIANTE PRÉSTAMOS PERSONALES» · J. RANDOLPH CLAY, SEGÚN Q, p. 168"
+       "t": "«ASEGURAR LA INFLUENCIA DEL NUEVO PRESIDENTE MEDIANTE PRÉSTAMOS PERSONALES» · J. RANDOLPH CLAY, SEGÚN Q, p. 168",
+       "sigue_en": "1.16"
       }
      ],
      "camara": {
@@ -762,6 +827,11 @@
      "composicion": "El mismo reclamo pasa del reclamante (izquierda) al comprador (centro). Debajo, dos columnas: «precio de compra» baja a la izquierda, «valor reconocido» alta a la derecha. La diferencia de alturas es el foco.",
      "pantalla": [
       {
+       "en": "«especuladores»",
+       "t": "ESPECULADOR · COMPRA RECLAMOS BARATOS",
+       "nuevo": true
+      },
+      {
        "en": "«muy barato»",
        "t": "PRECIO DE COMPRA"
       },
@@ -804,7 +874,8 @@
       },
       {
        "en": "«ilegales»",
-       "t": "PARTICIPACIONES Y COMISIONES ILEGALES"
+       "t": "PARTICIPACIONES Y COMISIONES ILEGALES",
+       "sigue_en": "2.6"
       }
      ],
      "camara": {
@@ -833,8 +904,14 @@
      "composicion": "Detalle: una firma en el tercio izquierdo y su calco que se superpone; el corrector la tacha.",
      "pantalla": [
       {
+       "en": "«falsificaron»",
+       "t": "DOCUMENTOS Y FIRMAS FALSIFICADOS",
+       "nuevo": true
+      },
+      {
        "en": "«sobornó»",
-       "t": "«SE SOBORNÓ A LOS EMPLEADOS DEL GOBIERNO» · Q, p. 171"
+       "t": "«SE SOBORNÓ A LOS EMPLEADOS DEL GOBIERNO» · Q, p. 171",
+       "sigue_en": "2.7"
       }
      ],
      "camara": {
@@ -858,7 +935,13 @@
      "verbo": "recapitular",
      "idea": "Las cuatro manos de un reclamo.",
      "composicion": "El circuito completo, de izquierda a derecha: reclamante, comprador, intermediario, funcionario, unidos por flechas. Queda en los dos tercios de la derecha del cuadro: la izquierda se reserva para la pizarra.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«cuatro manos»",
+       "t": "4 MANOS · VENDE, COMPRA, MUEVE, APRUEBA",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "apertura",
       "motivo": "Juntar lo dicho: abrir hasta ver las cuatro manos mientras la voz las cuenta; frena `pesado` y queda quieta en la pausa de 2,5 s."
@@ -881,6 +964,12 @@
      "idea": "Ese circuito tiene nombre: corrupción. Quiénes.",
      "composicion": "La pizarra de mano llena los dos tercios de la izquierda; el circuito queda visible y atenuado a la derecha. Primer renglón de tiza arriba.",
      "pantalla": [
+      {
+       "en": "«la corrupción»",
+       "t": "CORRUPCIÓN = MAL USO DEL PODER PÚBLICO",
+       "nota": "Título de la pizarra, sobre el renglón de «QUIÉNES».",
+       "nuevo": true
+      },
       {
        "en": "«camarillas»",
        "t": "QUIÉNES: CAMARILLAS + INTERESES PRIVADOS"
@@ -979,7 +1068,14 @@
      "verbo": "anunciar",
      "idea": "Un caso real con dos de las cuatro manos.",
      "composicion": "La carpeta de Novoa entra a la mesa vacía y queda en el tercio izquierdo.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«dos de las cuatro manos»",
+       "t": "2 DE LAS 4 MANOS: INTERMEDIARIO Y FUNCIONARIO",
+       "nota": "Falta en la muestra 16: la voz de 3.1 cambió.",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -1100,6 +1196,12 @@
      "composicion": "Como en el animatic: el intervalo en la carta, con la conversión debajo de esa línea y la comisión más chica.",
      "pantalla": [
       {
+       "en": "«mil ochocientos cincuenta y dos»",
+       "t": "1852",
+       "nota": "En la carta de Elías, encima de «pide».",
+       "nuevo": true
+      },
+      {
        "en": "«quinientos mil»",
        "t": "ELÍAS PIDE: DE 500 000 A 600 000 PESOS"
       },
@@ -1194,7 +1296,14 @@
      "verbo": "comparar",
      "idea": "Mucho más de lo pedido.",
      "composicion": "Como en el animatic: vuelve la carta de Elías, más abajo, con la etiqueta corta «Elías · lo que pedía».",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«de una vez y media»",
+       "t": "≈ 1,6 A 1,9 VECES LO QUE PEDÍA ELÍAS",
+       "nota": "948 500 ÷ 600 000 = 1,58; 948 500 ÷ 500 000 = 1,90. Entre el vale y la carta de Elías.",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -1338,11 +1447,13 @@
      "pantalla": [
       {
        "en": "«La Fuente»",
-       "t": "MARISCAL ANTONIO GUTIÉRREZ DE LA FUENTE · MINISTRO DE GUERRA DE ECHENIQUE «EN ALGÚN MOMENTO» · Q, p. 174"
+       "t": "MARISCAL ANTONIO GUTIÉRREZ DE LA FUENTE · MINISTRO DE GUERRA DE ECHENIQUE «EN ALGÚN MOMENTO» · Q, p. 174",
+       "sigue_en": "4.3"
       },
       {
        "en": "«Mendiburu»",
-       "t": "MANUEL DE MENDIBURU · MINISTRO DE HACIENDA · 1852"
+       "t": "MANUEL DE MENDIBURU · MINISTRO DE HACIENDA · 1852",
+       "sigue_en": "4.3"
       }
      ],
      "camara": {
@@ -1369,7 +1480,8 @@
      "pantalla": [
       {
        "en": "al asentarse",
-       "t": "«TIENE U. A LA FIRMA UNOS VALES DE CONSOLIDACIÓN VALOR DE 98,000 PESOS QUE PERTENECEN A DON JUAN DE DIOS CARRIÓN Y D. MAXIMILIANO ALBERTINI…» · LIMA, 7 DE ENERO DE 1852 · Q, n. 121"
+       "t": "«TIENE U. A LA FIRMA UNOS VALES DE CONSOLIDACIÓN VALOR DE 98,000 PESOS QUE PERTENECEN A DON JUAN DE DIOS CARRIÓN Y D. MAXIMILIANO ALBERTINI…» · LIMA, 7 DE ENERO DE 1852 · Q, n. 121",
+       "sigue_en": "4.4"
       }
      ],
      "camara": {
@@ -1395,7 +1507,8 @@
      "pantalla": [
       {
        "en": "«de preferencia»",
-       "t": "«ME HARÍA U. UN DISTINGUIDO SERVICIO SI U. ME LOS FIRMARA DE PREFERENCIA»"
+       "t": "«ME HARÍA U. UN DISTINGUIDO SERVICIO SI U. ME LOS FIRMARA DE PREFERENCIA»",
+       "sigue_en": "4.5"
       }
      ],
      "camara": {
@@ -1484,7 +1597,8 @@
       },
       {
        "en": "en la pausa",
-       "t": "ADEMÁS, A SU NOMBRE: 82 500 PESOS EN VALES · Q, n. 121"
+       "t": "ADEMÁS, A SU NOMBRE: 82 500 PESOS EN VALES · Q, n. 121",
+       "sigue_en": "4.8"
       }
      ],
      "camara": {
@@ -1557,7 +1671,8 @@
       },
       {
        "en": "en la pausa",
-       "t": "LA VIUDA DEL MINISTRO PIÉROLA: UN VALE DE 50 000 PESOS EN SU TESTAMENTO · 1857 · Q, p. 175"
+       "t": "LA VIUDA DEL MINISTRO PIÉROLA: UN VALE DE 50 000 PESOS EN SU TESTAMENTO · 1857 · Q, p. 175",
+       "sigue_en": "4.10"
       }
      ],
      "camara": {
@@ -1610,7 +1725,14 @@
      "verbo": "interpretar",
      "idea": "El cigarro son los millones repartidos.",
      "composicion": "Detalle del cigarro, quieto, a la derecha del centro; el resto del grabado sale del cuadro. En el cigarro no se escribe nada todavía: el pie de Quiroz queda para la ESC 5.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«ese cigarro»",
+       "t": "CIGARRO = MILLONES REPARTIDOS",
+       "nota": "Junto al cigarro, no encima: el pie de Quiroz sigue reservado para 5.7.",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -1776,11 +1898,13 @@
       },
       {
        "en": "en la pausa",
-       "t": "MÁS DEL 30 % · POR COMISIONES ILEGALES"
+       "t": "MÁS DEL 30 % · POR COMISIONES ILEGALES",
+       "sigue_en": "5.5"
       },
       {
        "en": "en la pausa",
-       "t": "ESTAS CIFRAS NO SE SUMAN: SON ESTIMADOS DE QUIROZ QUE SE SUPERPONEN"
+       "t": "ESTAS CIFRAS NO SE SUMAN: SON ESTIMADOS DE QUIROZ QUE SE SUPERPONEN",
+       "sigue_en": "5.5"
       }
      ],
      "camara": {
@@ -1901,7 +2025,13 @@
      "verbo": "recapitular",
      "idea": "La pila inflada y quienes la cobraron, juntos.",
      "composicion": "La pila de 24 con su franja roja en el tercio izquierdo; el grabado entero en el tercio derecho; entre los dos, la etiqueta «los consolidados» sobre la red. Quietos.",
-     "pantalla": [],
+     "pantalla": [
+      {
+       "en": "«casi cinco veces»",
+       "t": "5 → 24 MILLONES · CASI 5 VECES EN UN AÑO",
+       "nuevo": true
+      }
+     ],
      "camara": {
       "tipo": "quieta"
      },
@@ -1935,8 +2065,15 @@
      "composicion": "La red de la ESC 4 atenuada; Echenique al centro y sus ministros (Torrico, La Fuente) encendidos. La cita en una tarjeta en el tercio inferior.",
      "pantalla": [
       {
+       "en": "«En mil ochocientos cincuenta y dos»",
+       "t": "1852",
+       "ficha": true,
+       "nuevo": true
+      },
+      {
        "en": "«la mayoría de sus ministros»",
-       "t": "«LAS MÁS ALTAS AUTORIDADES, ENTRE ELLAS ECHENIQUE Y LA MAYORÍA DE SUS MINISTROS […], ENCABEZABAN OBSCUROS INTERESES» · Q, p. 174"
+       "t": "«LAS MÁS ALTAS AUTORIDADES, ENTRE ELLAS ECHENIQUE Y LA MAYORÍA DE SUS MINISTROS […], ENCABEZABAN OBSCUROS INTERESES» · Q, p. 174",
+       "sigue_en": "6.2"
       }
      ],
      "camara": {
@@ -1964,7 +2101,8 @@
      "pantalla": [
       {
        "en": "«ya caído»",
-       "t": "«EL GENERAL ECHENIQUE, PRESIDENTE DESPOJADO DEL PERÚ, EN SU VINDICACIÓN» · NUEVA YORK, 1855 · Q, n. 117"
+       "t": "«EL GENERAL ECHENIQUE, PRESIDENTE DESPOJADO DEL PERÚ, EN SU VINDICACIÓN» · NUEVA YORK, 1855 · Q, n. 117",
+       "sigue_en": "6.3"
       }
      ],
      "camara": {
@@ -2044,8 +2182,14 @@
      "composicion": "Una línea de tiza en la mesa: a la izquierda, muchas figuras chicas de reclamantes en silueta, todas iguales y sin caras; a la derecha, la pila. En la pausa, la pila se concentra en pocos montones con nombre de casa o de comerciante, sin cifras.",
      "pantalla": [
       {
+       "en": "«reclamantes originales»",
+       "t": "FUERA: RECLAMANTES ORIGINALES Y PEQUEÑOS INVERSIONISTAS",
+       "nuevo": true
+      },
+      {
        "en": "en la pausa",
-       "t": "«CASI ÍNTEGRAMENTE CONCENTRADOS ENTRE UNOS CUANTOS COMERCIANTES Y ESPECULADORES» · Q, p. 173"
+       "t": "«CASI ÍNTEGRAMENTE CONCENTRADOS ENTRE UNOS CUANTOS COMERCIANTES Y ESPECULADORES» · Q, p. 173",
+       "sigue_en": "6.6"
       }
      ],
      "camara": {
@@ -2129,7 +2273,8 @@
      "pantalla": [
       {
        "en": "«transparente»",
-       "t": "«UNA TRANSPARENTE DEUDA PÚBLICA» · Q, p. 173"
+       "t": "«UNA TRANSPARENTE DEUDA PÚBLICA» · Q, p. 173",
+       "sigue_en": "6.9"
       }
      ],
      "camara": {
@@ -2156,7 +2301,8 @@
      "pantalla": [
       {
        "en": "«saca la cuenta»",
-       "t": "EL MÉTODO · EP. 1 — FONDOS DESVIADOS, DIRECTOS E INDIRECTOS ÷ GASTO DEL ESTADO"
+       "t": "EL MÉTODO · EP. 1 — FONDOS DESVIADOS, DIRECTOS E INDIRECTOS ÷ GASTO DEL ESTADO",
+       "sigue_en": "6.10"
       }
      ],
      "camara": {
@@ -2284,7 +2430,8 @@
       {
        "en": "«la tesis»",
        "t": "ALFONSO W. QUIROZ · TESIS DE BACHILLER · 1980 · «LA CONSOLIDACIÓN DE LA DEUDA INTERNA PERUANA, 1850-1858»",
-       "ficha": true
+       "ficha": true,
+       "sigue_en": "7.3"
       }
      ],
      "camara": {
@@ -2316,7 +2463,8 @@
       },
       {
        "en": "«derrochado en lujos»",
-       "t": "LA RIQUEZA DEL GUANO SE DERROCHÓ EN LUJOS (LA HISTORIOGRAFÍA DE ENTONCES)"
+       "t": "LA RIQUEZA DEL GUANO SE DERROCHÓ EN LUJOS (LA HISTORIOGRAFÍA DE ENTONCES)",
+       "sigue_en": "7.4"
       }
      ],
      "camara": {
@@ -2370,6 +2518,11 @@
      "idea": "La tesis se volvió el libro, y el libro da nombre al episodio.",
      "composicion": "Una segunda ficha cae sobre la primera. Con «como este episodio», brilla el título del episodio en las pruebas. En la pausa, el índice de la serie, con el capítulo del Ep. 3 encendido, sobre el tercio derecho.",
      "pantalla": [
+      {
+       "en": "«mil novecientos ochenta»",
+       "t": "TESIS · 1980",
+       "nuevo": true
+      },
       {
        "en": "«la publicó como libro»",
        "t": "1987 · «LA DEUDA DEFRAUDADA: CONSOLIDACIÓN DE 1850 Y DOMINIO ECONÓMICO EN EL PERÚ»",
