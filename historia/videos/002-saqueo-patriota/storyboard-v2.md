@@ -605,3 +605,78 @@ Lo revisé sobre los datos, sin animatic: es un diagnóstico de plan, no de imag
 6. **La carta de Tudor** usa `obj-13-carta-elias.png`; si quieres un papel distinto por dueño en toda la serie, va `obj-19`.
 7. **El orden de la ESC 6** (Callao antes que la pizarra del dólar), si no lo apruebas, se invierte 6.1 con 6.2 sin tocar nada más.
 8. **Tres escenas pasan del 80 % de voz** con las pausas del guion: la ESC 1 (85 %), la ESC 6 (87 %) y la ESC 8 (85 %). Para bajar al 80 % harían falta unos 3 s de respiro en la ESC 1, 8 s en la ESC 6 y 5 s en la ESC 8, en sus pausas de párrafo. No los puse: lo decide la escaleta con la voz real, que suele dejar más aire que la cuenta a 3,2 palabras por segundo.
+
+
+## Revisión de pantalla (29 de noviembre de 2026)
+
+Revisé el campo `pantalla` de los 117 planos con la regla nueva de CLAUDE §5: cada dato clave que dice la voz se escribe en pantalla, corto, cuando se dice. Las formas son las de la casa (ficha a máquina para persona, cargo, lugar y fecha; tira de cartón para cifra o concepto; cita con su página) y salen del 0·3 (ESC 3 de `guion.md`) y de la muestra 16. Los tiempos se estimaron con la voz a 3,2 palabras por segundo y la lectura a 17 caracteres por segundo, sin voz real; la escaleta los confirmará.
+
+**Cuánto agregué.** 27 rótulos nuevos, marcados `"nuevo": true` en `storyboard-v2.json` y con **nuevo:** en las tablas de arriba. Además, en 9.5 las dos capas de bonos ganaron su «*» y su equivalente en soles, como pidió Gerson para toda cifra en libras; el texto anterior quedó en `t_antes` y el rótulo lleva `"conversion_agregada": true`. No borré ningún rótulo ni toqué la voz ni los demás campos.
+
+| Plano | Dato de la voz | Rótulo nuevo | Forma |
+|---|---|---|---|
+| 0.4 | la libra esterlina | `£ = LIBRA ESTERLINA, MONEDA BRITÁNICA` | tira (concepto) |
+| 0.7 | la mitad | `AL PERÚ LLEGÓ LA MITAD` | tira (cifra) |
+| 1.4 | Quiroz | `ALFONSO W. QUIROZ · HISTORIADOR` | ficha |
+| 2.2 | la expropiación | `EXPROPIAR = EL ESTADO TOMA UN BIEN PRIVADO` | tira (concepto) |
+| 2.4 | caudales para espías | `CAUDALES → REDES DE ESPÍAS · Q, P. 131` | tira |
+| 2.6 | 1822, la expulsión | `MONTEAGUDO · EXPULSADO DE LIMA · 1822` | ficha |
+| 2.11 | Echenique | `JOSÉ RUFINO ECHENIQUE · OFICIAL PREMIADO` | ficha |
+| 3.2 | la cita de Tudor | `«crueles, rapaces…» · TUDOR, EN Q, P. 135` | cita |
+| 3.4 | la fortaleza del Callao | `FORTALEZA DEL REAL FELIPE · CALLAO` | ficha (lugar) |
+| 3.7 | su mariscal Sucre | `ANTONIO JOSÉ DE SUCRE · MARISCAL` | ficha |
+| 3.8 | billetes sin respaldo | `BILLETES SIN RESPALDO` | tira (concepto) |
+| 4.4 | el bono | `BONO: PAPEL DE DEUDA QUE SE COMPRA Y VENDE` | tira (concepto) |
+| 4.5 | la cita de Quiroz | `«impropias e incompatibles con su misión» · Q, P. 137` | cita, sigue en 4.6 |
+| 5.5 | la mitad | `AL PERÚ LLEGÓ LA MITAD` | tira (cifra) |
+| 5.7 | fines de 1825, la bolsa | `BOLSA DE LONDRES: DESPLOME, FINES DE 1825` | ficha |
+| 5.8 | treinta libras | `£30* ≈ [VERIFICAR] SOLES DE HOY*` | tira (cifra) |
+| 5.12 | hasta fines de los años cuarenta | `BOLSA DE LONDRES CERRADA PARA EL PERÚ HASTA FINES DE LOS AÑOS CUARENTA` | tira |
+| 6.4 | el contrabando | `CONTRABANDO = SACAR SIN PASAR POR ADUANA` | tira (concepto), sigue en 6.5 |
+| 6.6 | julio de 1825 | `4 DE JULIO DE 1825` | ficha |
+| 6.7 | Arequipa | `AREQUIPA` | ficha sobre el mapa chico |
+| 6.12 | la pena de muerte | `LEY: PENA DE MUERTE AL ADUANERO CÓMPLICE` | tira |
+| 7.1 | el guano | `GUANO = EXCREMENTO DE AVES MARINAS` | tira (concepto) |
+| 7.3 | noviembre de 1840 | `NOVIEMBRE DE 1840 · CONTRATO DEL GUANO` | ficha |
+| 7.4 | subprefecto de Tarapacá | `SUBPREFECTO DE TARAPACÁ` | línea de la ficha de Castilla |
+| 7.8 | la guerra con Bolivia | `GUERRA CON BOLIVIA · 1841 [VERIFICAR]` | tira |
+| 8.8 | una cuarta parte | `UNA CUARTA PARTE DEL GUANO, PAGADA EN PAPELES DEPRECIADOS` | tira (cifra) |
+| 9.4 | la mitad del guano | `50 % DEL GUANO VENDIDO EN GRAN BRETAÑA` | tira (cifra) |
+
+**Qué ya estaba.** La mayor parte de los datos ya tenía su rótulo: todas las fechas de apertura de escena (Londres 1822, Lima 1821–1822, Callao 1819–1825, islas guaneras, Londres 1849); casi todas las personas con su ficha (San Martín, Monteagudo, Tudor, Bolívar, García del Río, Paroissien, Kinder, Riva-Agüero, La Fuente, Robertson, Olmedo y Paredes, Iturregui, Ricketts, Witt, Gamarra, Castilla, Quirós, Pickett, Vidal, Clay, Vizcarra, Murrieta, Osma, Barreda y Rivero); las cifras en libras con su equivalente en soles y su «*» (0.3, 0.4, 0.6, 4.4, 5.1, 5.3, 5.5, 5.12, 7.7, 9.5); las cifras en pesos y dólares (14 y 7 millones, 2 millones, más de 1 millón, 100 000, 27 millones, 60 000, 200 000, 90 000, 5,5 millones); los conceptos de la pizarra (las dos deudas, el precio sobre cien, 1 peso = 1 dólar, el consignatario, el adelanto, la deuda pública), y las citas de Quiroz con su página en 0.5, 1.3 y 1.5.
+
+**Planos sin espacio y por qué.**
+
+- **9.5** es el plano más cargado del episodio: cinco rótulos y el pie en 7,8 s piden unos 17 s de lectura. Con la conversión de las dos capas, `BONOS PASIVOS (INTERESES ATRASADOS)` pasa de dos líneas de 42 caracteres. No cabe sin un respiro de montaje de unos 6 s o sin sacar las capas a un plano propio.
+- **0.4**: la balanza (`£1 ≈ 5 PESOS · £1 DE 1822 ≈ 750 SOLES DE HOY*`) entra con «la moneda británica» y le quedan unos 2,0 s para 2,6 s de lectura. La tira nueva de la libra cabe porque entra antes, con «La libra esterlina».
+- **6.4** dura 3,2 s y el concepto de contrabando entra al final: por eso sigue en 6.5, atenuado cuando aparece la ficha de Witt.
+- **4.5**: la cita de Quiroz entra después de la pausa de 0,6 s y sigue en 4.6, atenuada bajo la ficha de Riva-Agüero.
+- **3.4**: la cámara retrocede de la fortaleza a la mesa. La ficha del Real Felipe va pegada a la silueta y sale de cuadro con ella; si el montaje la deja leer mientras la cámara se mueve, rompe la constante «cámara quieta mientras se lee», y entonces conviene que la cámara espere 2 s.
+- **No agregué** rótulo para la plata de las iglesias (3.5), porque el cáliz y el candelero ya la muestran; para «el mayor millonario de la república» (7.12), porque el acta M6 decidió que esas palabras son de Quiroz y no de Vidal, y para el silencio de 3.10, que es la excepción reservada.
+- Rótulos que ya estaban y no alcanzan a leerse en su plano a 17 caracteres por segundo, aun con el respiro calculado: 2.9, 3.3, 3.7, 4.2, 4.8, 5.8, 5.10, 7.1 y 9.2 (todos con citas largas, que ya figuran en la lista de recortes de «Para Gerson»). Además, 18 rótulos anteriores pasan de 84 caracteres (dos líneas de 42); el más largo es la cita del huano en 7.1, con 147.
+
+**Datos clave por minuto.** Cuenta personas con su cargo, fechas, cifras, lugares, conceptos nuevos y citas que dice la voz; es más amplia que la métrica de `ritmo.ts` (≤ 6 nombres y cifras nuevos por minuto), que solo cuenta nombres y cifras.
+
+| Escena | Duración | Datos clave en la voz | Por minuto | Ya en pantalla | Agregados | Sin rótulo |
+|---|---|---|---|---|---|---|
+| 0 · Gancho | 0:40,5 | 11 | 16,3 | 9 | 2 | 0 |
+| 1 · Nacer debiendo | 0:49,0 | 7 | 8,6 | 6 | 1 | 0 |
+| 2 · Saqueo patriota | 1:13,8 | 12 | 9,8 | 8 | 4 | 0 |
+| 3 · Lo tomado se vuelve deuda | 1:17,7 | 12 | 9,3 | 7 | 4 | 1 (plata de las iglesias, en imagen) |
+| 4 · El primer préstamo | 1:08,4 | 13 | 11,4 | 11 | 2 | 0 |
+| 5 · El segundo préstamo y el impago | 1:20,4 | 12 | 9,0 | 8 | 4 | 0 |
+| 6 · La plata que se iba por mar | 1:28,3 | 15 | 10,2 | 11 | 4 | 0 |
+| 7 · Un tesoro de excremento | 1:39,3 | 20 | 12,1 | 15 | 4 | 1 (el millonario, acta M6) |
+| 8 · La década de los adelantos | 1:23,2 | 12 | 8,7 | 11 | 1 | 0 |
+| 9 · El arreglo de 1849 y el balance | 2:12,0 | 16 | 7,3 | 15 | 1 (y 2 conversiones) | 0 |
+
+El gancho es el tramo más denso (16 datos por minuto en 40 s), y la ESC 7, la que más datos acumula. Las dos son candidatas a mirar con la voz real.
+
+**Dudas para Gerson.**
+
+1. **Citas que la voz lee.** En 3.2 y 4.5 la voz dice la cita casi textual. La regla nueva pide la cita con su página, y el acta M12 había decidido no transcribir a Tudor. Puse solo un fragmento con su página en 3.2 (`«crueles, rapaces…»`) y la frase entera en 4.5, que es corta. ¿Vale ese criterio para las dos?
+2. **Las conversiones que faltan.** Siguen con [VERIFICAR] las de 6.6, 8.10 y 9.5, y ahora también las £30 de 5.8. Para 5.8 hay dos cuentas posibles: con la libra de 1825, unos 16 600 soles; con la de 1822 (el bono de 1822), unos 22 500. Falta el índice de 1826 y el de 1849 en `fuentes.md`.
+3. **Grandes cifras en pesos y dólares sin soles**: los 3 millones de préstamos de emergencia (3.8, de 1821 a 1845), los 850 000 dólares de Clay (8.8, 1848) y las tres décadas del cuadro A.3 (9.16). Abarcan años con índices distintos; ¿se convierten o se dejan sin soles?
+4. **Fichas sin cargo.** San Martín (2.3) no lleva `PROTECTOR DEL PERÚ`, y Pickett (7.9) y Clay (8.8) no llevan `DIPLOMÁTICO DE EE. UU.`, aunque la voz lo dice. Paroissien y García del Río no llevan su papel de enviados (4.2). No las cambié porque ya estaban; si se aprueba, es una línea más en cada ficha.
+5. **Datos de memoria.** El año de la guerra con Bolivia (1841, en 7.8) no está en el guion ni en `fuentes.md`, y va con [VERIFICAR]. La definición de expropiar (2.2) y la de contrabando (6.4) son mías, simplificadas.
+6. **La mitad dos veces.** `AL PERÚ LLEGÓ LA MITAD` se repite igual en 0.7 y 5.5, a propósito: es el mismo dato y el término no cambia.
