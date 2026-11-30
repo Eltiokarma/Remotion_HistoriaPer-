@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-11-17",
+  "actualizado": "2026-11-30",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -1429,6 +1429,31 @@
         "render_s": null,
         "maquina": null
       }
+    },
+    {
+      "id": "f0-quiroz-markdown-partes-2-6",
+      "fase": "f0",
+      "titulo": "Convertir las partes 2 a 6 de Quiroz 2013 a Markdown",
+      "entregable": "Texto por página, cinco partes, versión unificada, nueve cuadros e índice de correspondencia PDF/libro.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-11-30",
+        "fin": "2026-11-30"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/bibliografia/quiroz-2013-texto/README.md",
+        "historia/bibliografia/quiroz-2013-texto/Control_conversion.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "513 páginas del PDF original (104–616); texto del libro impreso 105–615. Conversión automática revisada con controles de continuidad y tablas; ilustraciones referenciadas, no incrustadas. La extracción no implica revisión histórica de todo el contenido."
     }
   ]
 }

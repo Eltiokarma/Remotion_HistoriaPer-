@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-11-17**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-11-30**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-11-17**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **28** · 🔄 en curso: **7** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **3** · ✖️ descartado: **1**
+✅ hecho: **29** · 🔄 en curso: **7** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **3** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -44,6 +44,7 @@ gantt
   Skills oficiales de Remotion instalados y revisados :done, f0skillremotion, 2026-11-03, 1d
   Reglas del canal comprobadas en el código :done, f0reglascodigo, 2026-11-03, 1d
   Texturas que Remotion no espera (Papel y otras) prevención común :done, infrapapel, 2026-11-03, 1d
+  Convertir las partes 2 a 6 de Quiroz 2013 a Markdown :done, f0quirozmarkdownpartes26, 2026-11-30, 1d
   section Fase 1 · Tanda 1 de muestras (5 s)
   01 Diez monedas → 30 % (Manim) :done, t1manim, 2026-11-03, 1d
   02 Cordillera, lago y barco en tinta (SVG + Rough.js) :done, t1tinta, 2026-11-03, 1d
@@ -141,6 +142,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A turno 2 (ver INFORME_TECNICO §8.2) · R ¿? · tokens ¿?
   - Nota: El defecto original no se pudo reproducir (6 intentos): la prevención no está validada contra él.
   - Evidencia: [atmosfera/PrecargaTexturas.tsx](historia/src/components/atmosfera/PrecargaTexturas.tsx) · [infra-texturas/sin-cambio-de-imagen.json](historia/laboratorio/resultados/infra-texturas/sin-cambio-de-imagen.json) · [laboratorio/INFORME_TECNICO.md](historia/laboratorio/INFORME_TECNICO.md)
+- [x] **Convertir las partes 2 a 6 de Quiroz 2013 a Markdown** `f0-quiroz-markdown-partes-2-6` — ✅ hecho
+  - Entregable: Texto por página, cinco partes, versión unificada, nueve cuadros e índice de correspondencia PDF/libro.
+  - Prevista: — · Real: 2026-11-30
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 513 páginas del PDF original (104–616); texto del libro impreso 105–615. Conversión automática revisada con controles de continuidad y tablas; ilustraciones referenciadas, no incrustadas. La extracción no implica revisión histórica de todo el contenido.
+  - Evidencia: [quiroz-2013-texto/README.md](historia/bibliografia/quiroz-2013-texto/README.md) · [quiroz-2013-texto/Control_conversion.json](historia/bibliografia/quiroz-2013-texto/Control_conversion.json)
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
 

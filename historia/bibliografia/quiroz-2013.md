@@ -1,5 +1,7 @@
 # Quiroz 2013 — fichas de lectura
 
+**Texto fuente incorporado el 30 de noviembre de 2026:** [partes 2 a 6 en Markdown](quiroz-2013-texto/README.md), con índice por página, notas y cuadros. Corresponde a las páginas 104–616 del PDF original (texto numerado del libro 105–615). La conversión amplía el material disponible; no significa que todo ese tramo ya tenga fichas de lectura o guiones revisados.
+
 Alfonso W. Quiroz, *Historia de la corrupción en el Perú*. Traducción de Javier Flores Espinoza.
 Lima: Instituto de Estudios Peruanos / Instituto de Defensa Legal, 2013 (Serie Perú Problema, 38;
 1.ª ed., mayo de 2013; 2000 ejemplares). Edición en inglés: *Corrupt Circles: A History of Unbound

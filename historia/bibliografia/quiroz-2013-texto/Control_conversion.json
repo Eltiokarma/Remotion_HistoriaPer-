@@ -1,0 +1,22 @@
+{
+  "paginas_pdf": 513,
+  "paginas_con_texto": 505,
+  "posiciones_sin_texto": [
+    128,
+    190,
+    240,
+    442,
+    520,
+    534,
+    616,
+    617
+  ],
+  "cabeceras_numeradas_verificadas": 496,
+  "desfase_pdf_a_impreso": 1,
+  "paginas_prosa_comprobadas_sin_perdida_alfanumerica": 493,
+  "cuadros_distintos": 9,
+  "filas_A7": 26,
+  "imagenes_incrustadas": false,
+  "cotejo_visual_integral": false,
+  "notas": "Conversión del texto extraído; no reconstruye imágenes ni relaciones gráficas. Sin revisión paleográfica/editorial palabra por palabra."
+}
