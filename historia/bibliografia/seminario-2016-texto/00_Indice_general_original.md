@@ -334,3 +334,4 @@ Bruno Seminario, *El desarrollo de la economía peruana en la era moderna. Preci
 ## Nota de transcripción
 
 Se eliminaron únicamente folios y encabezados corridos de cada página, y los puntos de guía se sustituyeron por una columna de páginas. Se unieron las líneas de una misma entrada. La expresión «Organización del libro» se recuperó del texto codificado de la página 5. Se conserva «siglo XVIII» en el apartado I del capítulo VI tal como aparece en el índice del PDF. No se ha comprobado esa discrepancia con el encabezado del capítulo. No se ha realizado todavía un cotejo visual del índice.
+

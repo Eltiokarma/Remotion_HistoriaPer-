@@ -1,6 +1,6 @@
 # Bruno Seminario (2016) en Markdown
 
-**En curso: páginas 1–50 convertidas y preparadas en 1 bloques.**
+**En curso: páginas 1–300 convertidas y preparadas en 6 bloques.**
 
 *El desarrollo de la economía peruana en la era moderna. Precios, población, demanda y producción desde 1700.* Universidad del Pacífico. Primera edición impresa: julio de 2015; versión e-book: agosto de 2016. ISBN e-book: 978-9972-57-364-4.
 
@@ -16,17 +16,23 @@
 | Parte | Páginas del PDF | Markdown |
 |---:|---:|---|
 | 1 | 1–50 | [Parte_01_PDF_0001-0050.md](Parte_01_PDF_0001-0050.md) |
+| 2 | 51–100 | [Parte_02_PDF_0051-0100.md](Parte_02_PDF_0051-0100.md) |
+| 3 | 101–150 | [Parte_03_PDF_0101-0150.md](Parte_03_PDF_0101-0150.md) |
+| 4 | 151–200 | [Parte_04_PDF_0151-0200.md](Parte_04_PDF_0151-0200.md) |
+| 5 | 201–250 | [Parte_05_PDF_0201-0250.md](Parte_05_PDF_0201-0250.md) |
+| 6 | 251–300 | [Parte_06_PDF_0251-0300.md](Parte_06_PDF_0251-0300.md) |
 
 ## Criterios y límites
 
 - Es una transcripción del texto recuperable, no un resumen ni una edición crítica. Se mantienen notas, bibliografía, nombres, cifras y cautelas del autor.
 - Cada página tiene un ancla estable. El folio impreso se indica solo cuando se detecta expresamente en su encabezado. El PDF tiene 1.301 páginas; la ficha editorial dice 1.300.
-- Se reparó la correspondencia Unicode de siete fuentes en una copia de trabajo del PDF. El original no se modificó. Las ligaduras «fi» y «fl» se expandieron. No se hizo OCR ni se adivinaron cifras.
+- Se reparó la correspondencia Unicode de siete fuentes en una copia de trabajo del PDF. El original no se modificó. Las ligaduras «fi» y «fl» se expandieron. No se hizo OCR ni se adivinaron cifras. La portada interior (página 3), dibujada como contornos, se transcribió visualmente.
 - En páginas de prosa se retiran encabezados corridos y se unen líneas por párrafo. Los cortes de palabra se unen solo cuando la palabra completa aparece en el texto extraído; los otros conservan el guion.
-- Índices y páginas con tablas, gráficos o fórmulas utilizan bloques monoespaciados para conservar la posición aproximada de sus elementos. **Las imágenes no están incrustadas y las fórmulas no se reconstruyeron en LaTeX.** Consultar el PDF para las curvas, mapas, fracciones, superíndices y celdas combinadas.
+- Índices y páginas con tablas, gráficos o fórmulas utilizan bloques monoespaciados para conservar la posición aproximada de sus elementos. **Las páginas con gráficos, imágenes o contornos detectados incluyen una vista PNG desplegable del original.** En ella se conservan las curvas, mapas y fórmulas que no tienen texto extraíble. Las fórmulas no se reconstruyeron en LaTeX; para citas o cálculos se debe cotejar la vista original.
+- Se corrigió la orientación de 181 páginas con tablas o gráficos girados; sus rótulos con otra orientación se conservan por separado. Las vistas PNG tienen 2.200 píxeles en su lado mayor, en escala de grises.
 - Los números de notas pueden quedar en la línea de texto. Las notas que continúan en otra página mantienen esa separación. No se corrigieron posibles erratas del original.
 - Se comprueba automáticamente la continuidad de páginas, la ausencia de códigos sin resolver y la conservación de las secuencias numéricas de cada página, contando repeticiones aunque cambie el orden de columnas. Esto no sustituye el cotejo visual.
-- Hubo cotejo visual de muestras de prosa, fuentes, tablas y fórmulas; no revisión editorial de las 1.301 páginas palabra por palabra.
+- Hubo cotejo visual de las páginas 3, 31, 64, 132 y 260 y de una lámina de glifos de las fuentes; no revisión editorial de las 1.301 páginas palabra por palabra.
 
 ## Identificación del archivo
 

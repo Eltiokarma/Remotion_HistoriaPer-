@@ -2,22 +2,22 @@
 
 Actualizado: **2026-11-30**.
 
-**En curso: páginas 1–50 convertidas y preparadas en 1 bloques.**
+**En curso: páginas 1–300 convertidas y preparadas en 6 bloques.**
 
 ## Punto de reanudación
 
-Continuar en la **página 51 del PDF**, parte 2. Los bloques posteriores siguen pendientes de publicación.
+Continuar en la **página 301 del PDF**, parte 7. Los bloques posteriores siguen pendientes de publicación.
 
 ## Bloques
 
 | Parte | Páginas PDF | Estado |
 |---:|---:|---|
 | 1 | 1–50 | [Convertida](Parte_01_PDF_0001-0050.md) |
-| 2 | 51–100 | Pendiente |
-| 3 | 101–150 | Pendiente |
-| 4 | 151–200 | Pendiente |
-| 5 | 201–250 | Pendiente |
-| 6 | 251–300 | Pendiente |
+| 2 | 51–100 | [Convertida](Parte_02_PDF_0051-0100.md) |
+| 3 | 101–150 | [Convertida](Parte_03_PDF_0101-0150.md) |
+| 4 | 151–200 | [Convertida](Parte_04_PDF_0151-0200.md) |
+| 5 | 201–250 | [Convertida](Parte_05_PDF_0201-0250.md) |
+| 6 | 251–300 | [Convertida](Parte_06_PDF_0251-0300.md) |
 | 7 | 301–350 | Pendiente |
 | 8 | 351–400 | Pendiente |
 | 9 | 401–450 | Pendiente |
