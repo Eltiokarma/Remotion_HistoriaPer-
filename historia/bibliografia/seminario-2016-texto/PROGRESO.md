@@ -2,11 +2,11 @@
 
 Actualizado: **2026-11-30**.
 
-**En curso: páginas 1–900 convertidas y preparadas en 18 bloques.**
+**Conversión textual completa: 1.301 páginas en 27 archivos Markdown.**
 
 ## Punto de reanudación
 
-Continuar en la **página 901 del PDF**, parte 19. Los bloques posteriores siguen pendientes de publicación.
+No quedan bloques de texto pendientes. Una revisión futura puede concentrarse en convertir las tablas en datos estructurados y las fórmulas en LaTeX, cotejando con las vistas originales incluidas y con el PDF.
 
 ## Bloques
 
@@ -30,15 +30,15 @@ Continuar en la **página 901 del PDF**, parte 19. Los bloques posteriores sigue
 | 16 | 751–800 | [Convertida](Parte_16_PDF_0751-0800.md) |
 | 17 | 801–850 | [Convertida](Parte_17_PDF_0801-0850.md) |
 | 18 | 851–900 | [Convertida](Parte_18_PDF_0851-0900.md) |
-| 19 | 901–950 | Pendiente |
-| 20 | 951–1000 | Pendiente |
-| 21 | 1001–1050 | Pendiente |
-| 22 | 1051–1100 | Pendiente |
-| 23 | 1101–1150 | Pendiente |
-| 24 | 1151–1200 | Pendiente |
-| 25 | 1201–1250 | Pendiente |
-| 26 | 1251–1300 | Pendiente |
-| 27 | 1301–1301 | Pendiente |
+| 19 | 901–950 | [Convertida](Parte_19_PDF_0901-0950.md) |
+| 20 | 951–1000 | [Convertida](Parte_20_PDF_0951-1000.md) |
+| 21 | 1001–1050 | [Convertida](Parte_21_PDF_1001-1050.md) |
+| 22 | 1051–1100 | [Convertida](Parte_22_PDF_1051-1100.md) |
+| 23 | 1101–1150 | [Convertida](Parte_23_PDF_1101-1150.md) |
+| 24 | 1151–1200 | [Convertida](Parte_24_PDF_1151-1200.md) |
+| 25 | 1201–1250 | [Convertida](Parte_25_PDF_1201-1250.md) |
+| 26 | 1251–1300 | [Convertida](Parte_26_PDF_1251-1300.md) |
+| 27 | 1301–1301 | [Convertida](Parte_27_PDF_1301-1301.md) |
 
 ## Incidencia resuelta
 

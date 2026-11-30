@@ -1,6 +1,6 @@
 # Bruno Seminario (2016) en Markdown
 
-**En curso: páginas 1–900 convertidas y preparadas en 18 bloques.**
+**Conversión textual completa: 1.301 páginas en 27 archivos Markdown.**
 
 *El desarrollo de la economía peruana en la era moderna. Precios, población, demanda y producción desde 1700.* Universidad del Pacífico. Primera edición impresa: julio de 2015; versión e-book: agosto de 2016. ISBN e-book: 978-9972-57-364-4.
 
@@ -33,6 +33,15 @@
 | 16 | 751–800 | [Parte_16_PDF_0751-0800.md](Parte_16_PDF_0751-0800.md) |
 | 17 | 801–850 | [Parte_17_PDF_0801-0850.md](Parte_17_PDF_0801-0850.md) |
 | 18 | 851–900 | [Parte_18_PDF_0851-0900.md](Parte_18_PDF_0851-0900.md) |
+| 19 | 901–950 | [Parte_19_PDF_0901-0950.md](Parte_19_PDF_0901-0950.md) |
+| 20 | 951–1000 | [Parte_20_PDF_0951-1000.md](Parte_20_PDF_0951-1000.md) |
+| 21 | 1001–1050 | [Parte_21_PDF_1001-1050.md](Parte_21_PDF_1001-1050.md) |
+| 22 | 1051–1100 | [Parte_22_PDF_1051-1100.md](Parte_22_PDF_1051-1100.md) |
+| 23 | 1101–1150 | [Parte_23_PDF_1101-1150.md](Parte_23_PDF_1101-1150.md) |
+| 24 | 1151–1200 | [Parte_24_PDF_1151-1200.md](Parte_24_PDF_1151-1200.md) |
+| 25 | 1201–1250 | [Parte_25_PDF_1201-1250.md](Parte_25_PDF_1201-1250.md) |
+| 26 | 1251–1300 | [Parte_26_PDF_1251-1300.md](Parte_26_PDF_1251-1300.md) |
+| 27 | 1301–1301 | [Parte_27_PDF_1301-1301.md](Parte_27_PDF_1301-1301.md) |
 
 ## Criterios y límites
 
