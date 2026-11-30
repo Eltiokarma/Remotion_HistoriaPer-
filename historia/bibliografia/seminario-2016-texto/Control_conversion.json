@@ -1,0 +1,74 @@
+{
+  "fuente": {
+    "source_name": "SeminarioBruno2016.pdf",
+    "source_bytes": 8296815,
+    "source_sha256": "c320ff89ba1f4d9d52ce00f16d6890e47542692286613935a106a51cb4389f47",
+    "pdf_pages": 1301
+  },
+  "paginas_convertidas": 50,
+  "rango_convertido": [
+    1,
+    50
+  ],
+  "estado": "en_curso",
+  "partes": [
+    {
+      "parte": 1,
+      "inicio_pdf": 1,
+      "fin_pdf": 50,
+      "archivo": "Parte_01_PDF_0001-0050.md",
+      "bytes": 215279,
+      "sha256": "19596ec9e337221d3b0064eae2f277a39ce4b6c87d18695db13e6abcf71aadc6"
+    }
+  ],
+  "controles": {
+    "cobertura_continua": true,
+    "caracteres_cid_sin_resolver": 0,
+    "caracteres_de_control": 0,
+    "multiconjunto_de_cifras_por_pagina_preservado": true
+  },
+  "metodo_fuentes": "Mapeo CID de la fuente GentiumBasic incrustada y comprobación visual de atlas de glifos; mapas independientes para SymbolMT, Calibri y TimesNewRoman. Se agrega ToUnicode únicamente a una copia de trabajo.",
+  "fuentes_reparadas": [
+    {
+      "source_font_id": 5353,
+      "font": "GentiumBasic",
+      "mapped_glyphs": 131
+    },
+    {
+      "source_font_id": 5369,
+      "font": "GentiumBasic-Bold",
+      "mapped_glyphs": 63
+    },
+    {
+      "source_font_id": 5374,
+      "font": "GentiumBasic-Italic",
+      "mapped_glyphs": 78
+    },
+    {
+      "source_font_id": 5379,
+      "font": "SymbolMT",
+      "mapped_glyphs": 17
+    },
+    {
+      "source_font_id": 5387,
+      "font": "Calibri",
+      "mapped_glyphs": 2
+    },
+    {
+      "source_font_id": 5404,
+      "font": "GentiumBasic-BoldItalic",
+      "mapped_glyphs": 40
+    },
+    {
+      "source_font_id": 5414,
+      "font": "TimesNewRomanPSMT",
+      "mapped_glyphs": 1
+    }
+  ],
+  "limites": [
+    "Las figuras no están incrustadas; sus rótulos no reproducen curvas, mapas ni relaciones geométricas.",
+    "Las tablas se conservan como disposición textual; no son tablas semánticas reconstruidas celda por celda.",
+    "Las fórmulas conservan texto y posición aproximada, no una reconstrucción LaTeX.",
+    "Cotejo visual por muestras; no revisión editorial integral palabra por palabra."
+  ]
+}

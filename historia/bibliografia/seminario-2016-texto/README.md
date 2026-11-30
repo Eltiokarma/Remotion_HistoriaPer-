@@ -1,23 +1,38 @@
-# Bruno Seminario (2016): conversión por partes
+# Bruno Seminario (2016) en Markdown
 
-**Estado: entrega inicial; conversión integral pendiente.** El único texto convertido en este primer bloque es el [índice general original, páginas 5–10](00_Indice_general_original.md). No contiene todavía el cuerpo del libro, las tablas, los gráficos ni la bibliografía final.
+**En curso: páginas 1–50 convertidas y preparadas en 1 bloques.**
 
-## Obra y archivo fuente
+*El desarrollo de la economía peruana en la era moderna. Precios, población, demanda y producción desde 1700.* Universidad del Pacífico. Primera edición impresa: julio de 2015; versión e-book: agosto de 2016. ISBN e-book: 978-9972-57-364-4.
 
-- **Autor:** Bruno Seminario.
-- **Título:** *El desarrollo de la economía peruana en la era moderna. Precios, población, demanda y producción desde 1700*.
-- **Edición:** Universidad del Pacífico; primera edición impresa, julio de 2015; primera edición e-book, agosto de 2016.
-- **ISBN impreso:** 978-9972-57-332-3.
-- **ISBN e-book:** 978-9972-57-364-4.
-- **Archivo recibido:** `SeminarioBruno2016.pdf`, 8.296.815 bytes, **1.301 páginas de PDF**.
-- La ficha editorial indica 1.300 páginas. No se equipara automáticamente esa cifra con la cantidad de páginas del archivo.
+## Abrir y continuar
 
-## Cómo continuar
+- [Índice general original](00_Indice_general_original.md), páginas 5–10.
+- [Progreso y punto de reanudación](PROGRESO.md).
+- [Correspondencia por página](Indice_paginas.csv) y [control de conversión](Control_conversion.json).
+- PDF original suministrado: SeminarioBruno2016.pdf.
 
-Consultar [PROGRESO.md](PROGRESO.md): contiene el punto de reanudación, el problema detectado y el plan de 27 bloques de hasta 50 páginas. Cada bloque deberá preservar la posición de página del PDF, notas y límites de la extracción. Los capítulos largos pueden abarcar varios bloques.
+## Partes
 
-## Límite de esta entrega
+| Parte | Páginas del PDF | Markdown |
+|---:|---:|---|
+| 1 | 1–50 | [Parte_01_PDF_0001-0050.md](Parte_01_PDF_0001-0050.md) |
 
-El lector disponible recupera texto, pero algunas fuentes del PDF salen codificadas: por ejemplo, «Universidad» aparece como «8QLYHUVLGDG». En otros pasajes, cifras y signos se convierten en caracteres de control o saltos de línea. No se publica esa extracción como transcripción fiable. La descarga directa del PDF falló, por lo que se necesita acceso local al archivo para corregir las fuentes o hacer OCR y cotejar resultados.
+## Criterios y límites
 
-Esta conversión no transfiere los derechos de autor del libro ni modifica su atribución.
+- Es una transcripción del texto recuperable, no un resumen ni una edición crítica. Se mantienen notas, bibliografía, nombres, cifras y cautelas del autor.
+- Cada página tiene un ancla estable. El folio impreso se indica solo cuando se detecta expresamente en su encabezado. El PDF tiene 1.301 páginas; la ficha editorial dice 1.300.
+- Se reparó la correspondencia Unicode de siete fuentes en una copia de trabajo del PDF. El original no se modificó. Las ligaduras «fi» y «fl» se expandieron. No se hizo OCR ni se adivinaron cifras.
+- En páginas de prosa se retiran encabezados corridos y se unen líneas por párrafo. Los cortes de palabra se unen solo cuando la palabra completa aparece en el texto extraído; los otros conservan el guion.
+- Índices y páginas con tablas, gráficos o fórmulas utilizan bloques monoespaciados para conservar la posición aproximada de sus elementos. **Las imágenes no están incrustadas y las fórmulas no se reconstruyeron en LaTeX.** Consultar el PDF para las curvas, mapas, fracciones, superíndices y celdas combinadas.
+- Los números de notas pueden quedar en la línea de texto. Las notas que continúan en otra página mantienen esa separación. No se corrigieron posibles erratas del original.
+- Se comprueba automáticamente la continuidad de páginas, la ausencia de códigos sin resolver y la conservación de las secuencias numéricas de cada página, contando repeticiones aunque cambie el orden de columnas. Esto no sustituye el cotejo visual.
+- Hubo cotejo visual de muestras de prosa, fuentes, tablas y fórmulas; no revisión editorial de las 1.301 páginas palabra por palabra.
+
+## Identificación del archivo
+
+- Archivo: `SeminarioBruno2016.pdf`.
+- Tamaño: 8,296,815 bytes.
+- SHA-256: `c320ff89ba1f4d9d52ce00f16d6890e47542692286613935a106a51cb4389f47`.
+- Fecha de conversión: 2026-11-30.
+
+La atribución y los derechos del libro pertenecen a sus titulares originales.
