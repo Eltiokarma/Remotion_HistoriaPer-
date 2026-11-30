@@ -2,11 +2,11 @@
 
 Actualizado: **2026-11-30**.
 
-**En curso: páginas 1–300 convertidas y preparadas en 6 bloques.**
+**En curso: páginas 1–600 convertidas y preparadas en 12 bloques.**
 
 ## Punto de reanudación
 
-Continuar en la **página 301 del PDF**, parte 7. Los bloques posteriores siguen pendientes de publicación.
+Continuar en la **página 601 del PDF**, parte 13. Los bloques posteriores siguen pendientes de publicación.
 
 ## Bloques
 
@@ -18,12 +18,12 @@ Continuar en la **página 301 del PDF**, parte 7. Los bloques posteriores siguen
 | 4 | 151–200 | [Convertida](Parte_04_PDF_0151-0200.md) |
 | 5 | 201–250 | [Convertida](Parte_05_PDF_0201-0250.md) |
 | 6 | 251–300 | [Convertida](Parte_06_PDF_0251-0300.md) |
-| 7 | 301–350 | Pendiente |
-| 8 | 351–400 | Pendiente |
-| 9 | 401–450 | Pendiente |
-| 10 | 451–500 | Pendiente |
-| 11 | 501–550 | Pendiente |
-| 12 | 551–600 | Pendiente |
+| 7 | 301–350 | [Convertida](Parte_07_PDF_0301-0350.md) |
+| 8 | 351–400 | [Convertida](Parte_08_PDF_0351-0400.md) |
+| 9 | 401–450 | [Convertida](Parte_09_PDF_0401-0450.md) |
+| 10 | 451–500 | [Convertida](Parte_10_PDF_0451-0500.md) |
+| 11 | 501–550 | [Convertida](Parte_11_PDF_0501-0550.md) |
+| 12 | 551–600 | [Convertida](Parte_12_PDF_0551-0600.md) |
 | 13 | 601–650 | Pendiente |
 | 14 | 651–700 | Pendiente |
 | 15 | 701–750 | Pendiente |

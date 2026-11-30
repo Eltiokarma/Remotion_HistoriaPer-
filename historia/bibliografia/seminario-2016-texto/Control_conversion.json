@@ -5,10 +5,10 @@
     "source_sha256": "c320ff89ba1f4d9d52ce00f16d6890e47542692286613935a106a51cb4389f47",
     "pdf_pages": 1301
   },
-  "paginas_convertidas": 300,
+  "paginas_convertidas": 600,
   "rango_convertido": [
     1,
-    300
+    600
   ],
   "estado": "en_curso",
   "partes": [
@@ -57,8 +57,56 @@
       "inicio_pdf": 251,
       "fin_pdf": 300,
       "archivo": "Parte_06_PDF_0251-0300.md",
-      "bytes": 176578,
-      "sha256": "60e46aec9cbae8fa7b6b5f737419d8d4980cda83f2cf5a44aaffeedb6a287841"
+      "bytes": 176626,
+      "sha256": "228337663009ba9552e8d3819e6ba81fdd210c01a6efb4847a8698ce62048a87"
+    },
+    {
+      "parte": 7,
+      "inicio_pdf": 301,
+      "fin_pdf": 350,
+      "archivo": "Parte_07_PDF_0301-0350.md",
+      "bytes": 199930,
+      "sha256": "8ee467671d941940e81c9831648c3977d138a153bce6127eed12653c6b62c6c9"
+    },
+    {
+      "parte": 8,
+      "inicio_pdf": 351,
+      "fin_pdf": 400,
+      "archivo": "Parte_08_PDF_0351-0400.md",
+      "bytes": 189396,
+      "sha256": "12c342e35cf93cc828df5d591b4d156eae0a8e54f6235e3d37a71246c03ad809"
+    },
+    {
+      "parte": 9,
+      "inicio_pdf": 401,
+      "fin_pdf": 450,
+      "archivo": "Parte_09_PDF_0401-0450.md",
+      "bytes": 149146,
+      "sha256": "7e66bd6e4b07f48e87bc126a4dac92a6c533784d1672329d6399d70f86f49912"
+    },
+    {
+      "parte": 10,
+      "inicio_pdf": 451,
+      "fin_pdf": 500,
+      "archivo": "Parte_10_PDF_0451-0500.md",
+      "bytes": 173012,
+      "sha256": "6a9931f2823fd2c76eb1590f65cdf981258f001d66ed104e50491a566ba310a7"
+    },
+    {
+      "parte": 11,
+      "inicio_pdf": 501,
+      "fin_pdf": 550,
+      "archivo": "Parte_11_PDF_0501-0550.md",
+      "bytes": 190271,
+      "sha256": "1b846886aa113a20c040dbcf21462f18dd81a800de9548678d20a7f050fed2dc"
+    },
+    {
+      "parte": 12,
+      "inicio_pdf": 551,
+      "fin_pdf": 600,
+      "archivo": "Parte_12_PDF_0551-0600.md",
+      "bytes": 181723,
+      "sha256": "51f0b992a05bc37b178f417fde1158b3cb4e52efc4e0397ac233e0da25271faf"
     }
   ],
   "controles": {
@@ -552,9 +600,684 @@
       "file": "imagenes/pagina-0279.png",
       "bytes": 71057,
       "sha256": "2a42d0c4b0e242000d4ac4c11d30d8ee87ba915c641ab78da97ac9177c12bc3e"
+    },
+    {
+      "page": 338,
+      "shapes": 2,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0338.png",
+      "bytes": 141425,
+      "sha256": "690deefbe9cf797a5f2f7af764b7984d01d401f8d0db5582a6fe8195933a5dfe"
+    },
+    {
+      "page": 342,
+      "shapes": 23,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0342.png",
+      "bytes": 102462,
+      "sha256": "657b0a5ee28ddca5ece9bd85182c6baf53eff6b4cfb59bd2d2acc8bce255a43e"
+    },
+    {
+      "page": 350,
+      "shapes": 7,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0350.png",
+      "bytes": 186946,
+      "sha256": "4659cdd28fbb05f4ec9deed4ccf83cc3403f93b34e08a662e746b2fd35f69a9a"
+    },
+    {
+      "page": 354,
+      "shapes": 1,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0354.png",
+      "bytes": 161778,
+      "sha256": "ede5639190fa4565e4823ddbb45f52a8635bbfc52891afe93f4ed45668e435a5"
+    },
+    {
+      "page": 357,
+      "shapes": 7,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0357.png",
+      "bytes": 178123,
+      "sha256": "17af68044aa7cdc1c81fa74161c8b0a088308c96571f52cefd2d3dc0030b9eb1"
+    },
+    {
+      "page": 358,
+      "shapes": 1,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0358.png",
+      "bytes": 138230,
+      "sha256": "eec14dc511102f0cfd600ae10f9cb499c11778024df38d30f51bb62c507b47af"
+    },
+    {
+      "page": 376,
+      "shapes": 2,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0376.png",
+      "bytes": 164623,
+      "sha256": "fd4995ede8fed23a360c3e6df1041f06e1041b05ce9c5b3650705a7d2b129985"
+    },
+    {
+      "page": 378,
+      "shapes": 3,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0378.png",
+      "bytes": 176626,
+      "sha256": "6174f4e850aac97facb9308cbbb48a154d55272cb7f0046d8657beeb4b3bf797"
+    },
+    {
+      "page": 381,
+      "shapes": 76,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0381.png",
+      "bytes": 175231,
+      "sha256": "22e5f2e95485a7d0f03b79bd39a266bb3e44967b12b745d792b6fd45b226b641"
+    },
+    {
+      "page": 382,
+      "shapes": 40,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0382.png",
+      "bytes": 153120,
+      "sha256": "00ead917f5ed3b32e742f7b5197c7bf3a807e785c8bfc8b405afe5242707fc53"
+    },
+    {
+      "page": 383,
+      "shapes": 38,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0383.png",
+      "bytes": 178248,
+      "sha256": "64b96e693caa4d71f4a67e05ba2b1de88ba1babec1f61b3592389773d148629d"
+    },
+    {
+      "page": 384,
+      "shapes": 100,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0384.png",
+      "bytes": 102271,
+      "sha256": "29f2d5f5a9b3ebff035c39a02a40ac65d621dec133ba664a1b7ee9fe3fb885a0"
+    },
+    {
+      "page": 385,
+      "shapes": 33,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0385.png",
+      "bytes": 84319,
+      "sha256": "cb891bd8eaebb60977f812478959f08467443921d182c18c7d6c4998723ed0ac"
+    },
+    {
+      "page": 386,
+      "shapes": 95,
+      "images": 7,
+      "caption": false,
+      "file": "imagenes/pagina-0386.png",
+      "bytes": 112243,
+      "sha256": "82024c56938a86fc34c81ee30ff235bf03769f994d493c0098ad8007d3f69513"
+    },
+    {
+      "page": 387,
+      "shapes": 22,
+      "images": 1,
+      "caption": false,
+      "file": "imagenes/pagina-0387.png",
+      "bytes": 137012,
+      "sha256": "a9502f76cbf20b0c1fc588aad07bc333fd769d4bdf45e2335193f5523a96db9c"
+    },
+    {
+      "page": 390,
+      "shapes": 37,
+      "images": 20,
+      "caption": false,
+      "file": "imagenes/pagina-0390.png",
+      "bytes": 69134,
+      "sha256": "333b3fe75bc219e02784ef4324e6daf7e6d02113c749efdcefce57f5b591552f"
+    },
+    {
+      "page": 392,
+      "shapes": 5,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0392.png",
+      "bytes": 165113,
+      "sha256": "986dbea6bdea3d2510c604c873e3e4ab8c50b7bc2416d9e63556e37ad9143405"
+    },
+    {
+      "page": 393,
+      "shapes": 27,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0393.png",
+      "bytes": 189344,
+      "sha256": "ae8076c3edf66a19b9797d1aa89513bac0d6fbd1b3d2f9baa3d367723d41fb24"
+    },
+    {
+      "page": 397,
+      "shapes": 7,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0397.png",
+      "bytes": 150316,
+      "sha256": "a9de2ad95f7e8d37752e2eb08d0309b24ac52d2d8543c00f4a395e5825890b8a"
+    },
+    {
+      "page": 404,
+      "shapes": 7,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0404.png",
+      "bytes": 164415,
+      "sha256": "a58fd951dcdbffa67a8a66e190a85760b5b16bd0e3ffcdda6b2cb4b9373aca31"
+    },
+    {
+      "page": 405,
+      "shapes": 7,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0405.png",
+      "bytes": 165448,
+      "sha256": "e097c0449d130ef42180a2797467af5b702858fdb93d9c87c7365e4f4ba07efc"
+    },
+    {
+      "page": 406,
+      "shapes": 7,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0406.png",
+      "bytes": 173081,
+      "sha256": "b0e697fb21a2618a1cde7cbf8e159ba97f8ec58a5edc0fdd7adb61254e753313"
+    },
+    {
+      "page": 407,
+      "shapes": 7,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0407.png",
+      "bytes": 147385,
+      "sha256": "2bd700406b42011fc99c49bb8c6e15554e3f46d34e7684fd1de9e3eb74556034"
+    },
+    {
+      "page": 408,
+      "shapes": 7,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0408.png",
+      "bytes": 184158,
+      "sha256": "e098e45a0fc74289d4e1a6e8994678a2de972d259e701b62792d054342949282"
+    },
+    {
+      "page": 409,
+      "shapes": 1,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0409.png",
+      "bytes": 184380,
+      "sha256": "6f121f64812ec0cbd69ddb4b9292338258ec36c96f1a49d9a7e79e8c639fe1dc"
+    },
+    {
+      "page": 412,
+      "shapes": 7,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0412.png",
+      "bytes": 141656,
+      "sha256": "9553b0a17216747c4df344d760f6c6175a32c2a37b25dea60ef09ce33ce47d66"
+    },
+    {
+      "page": 413,
+      "shapes": 1,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0413.png",
+      "bytes": 127915,
+      "sha256": "21ea47c1da1ec59bd2d646b02ba606289f47251f10e1bc3f55a47f36e77abc74"
+    },
+    {
+      "page": 414,
+      "shapes": 1,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0414.png",
+      "bytes": 151269,
+      "sha256": "1b98f919b32890b1d90ba32c96c23c73a0a3c337b343c049d612d2497ae3efec"
+    },
+    {
+      "page": 415,
+      "shapes": 7,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0415.png",
+      "bytes": 163816,
+      "sha256": "795a414569e0eb8bbe255fcad654f9afc9747095877b55f702650836403fbddb"
+    },
+    {
+      "page": 417,
+      "shapes": 1,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0417.png",
+      "bytes": 120250,
+      "sha256": "56f48f502c24f6233e88f12d7422c7b267009b1f9a3006d2b883fc1b9e40771e"
+    },
+    {
+      "page": 418,
+      "shapes": 1,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0418.png",
+      "bytes": 137797,
+      "sha256": "1df9637f4c1e6191f4f7e494b4b618c0e02d90ce390e7c41b25c8ab2a88e56e3"
+    },
+    {
+      "page": 419,
+      "shapes": 8,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0419.png",
+      "bytes": 68861,
+      "sha256": "adcecc7e69351adbd080b7c749d5d6ed04af8a2278df73b34c1d833d411a67c4"
+    },
+    {
+      "page": 424,
+      "shapes": 0,
+      "images": 1,
+      "caption": false,
+      "file": "imagenes/pagina-0424.png",
+      "bytes": 331806,
+      "sha256": "c47c99c73429200e6d0631ee60a79a28764f0287681a0155ebafa0d883dfa12e"
+    },
+    {
+      "page": 425,
+      "shapes": 0,
+      "images": 1,
+      "caption": false,
+      "file": "imagenes/pagina-0425.png",
+      "bytes": 344997,
+      "sha256": "7371431f744c9350a85eb5f616b25ccd6088592b97436a5230da5dfc8e5cbe84"
+    },
+    {
+      "page": 442,
+      "shapes": 0,
+      "images": 1,
+      "caption": false,
+      "file": "imagenes/pagina-0442.png",
+      "bytes": 425483,
+      "sha256": "5cd69d1d24f3909f0b50a112699dc11afe5883a528d0bb0fd4c789547699f4a3"
+    },
+    {
+      "page": 451,
+      "shapes": 2,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0451.png",
+      "bytes": 61658,
+      "sha256": "eaf2be44a83b3ec76d516dfb78279d4de8adb798bda7a33791df2f5329364e55"
+    },
+    {
+      "page": 452,
+      "shapes": 3,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0452.png",
+      "bytes": 153042,
+      "sha256": "2315ab18ff84a0d882ed33556434b71961a6642260135e9802e14d393fe7ac16"
+    },
+    {
+      "page": 453,
+      "shapes": 10,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0453.png",
+      "bytes": 132423,
+      "sha256": "ea24fde020dac8211962e6c3bad7cc1b7f6256fbec4b4f6472fee1119a78ad1b"
+    },
+    {
+      "page": 464,
+      "shapes": 2,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0464.png",
+      "bytes": 51234,
+      "sha256": "5357eb040c26a5965105713f09da4db7528882f37c49c4c56e76b014dfd2e1f1"
+    },
+    {
+      "page": 468,
+      "shapes": 2,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0468.png",
+      "bytes": 45210,
+      "sha256": "418324f2fcbddbecc81cdcef84c4c88f60128725cd79ba874a7e2b96f53c2ef0"
+    },
+    {
+      "page": 470,
+      "shapes": 0,
+      "images": 1,
+      "caption": false,
+      "file": "imagenes/pagina-0470.png",
+      "bytes": 597218,
+      "sha256": "d2d90ada67dcaad2717df6b104892fea71b6d26ea9aca9eafab49e2ff0ed7e98"
+    },
+    {
+      "page": 473,
+      "shapes": 2,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0473.png",
+      "bytes": 51861,
+      "sha256": "16dea151fcc4ccd134f7be29f6f34dc84851fcc30f3b0b0108de04cb8ef55e48"
+    },
+    {
+      "page": 480,
+      "shapes": 3,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0480.png",
+      "bytes": 74314,
+      "sha256": "85c39570c662582a4e360ba0a933db08d706a108412439ea7cfcb4ca8fc215ac"
+    },
+    {
+      "page": 485,
+      "shapes": 322,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0485.png",
+      "bytes": 90145,
+      "sha256": "77e5c554b9d901661be3d2f6f4bac154504cff3e85cf443d3b6cbea9289411aa"
+    },
+    {
+      "page": 490,
+      "shapes": 2,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0490.png",
+      "bytes": 224903,
+      "sha256": "2553c540f9b7a36333a6a9d9b69e5b8532daa579e5c898bbfb1e11f4b9d63a22"
+    },
+    {
+      "page": 494,
+      "shapes": 2,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0494.png",
+      "bytes": 56267,
+      "sha256": "ed0cac3ea2d38310336a93b8ca9d693b3b4a25bdbbf3e1c0471cd43d51bea4e7"
+    },
+    {
+      "page": 495,
+      "shapes": 4,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0495.png",
+      "bytes": 58324,
+      "sha256": "6575a2f06612eda0b666dfa84c4a99f725abe5ac8157e632dcf3e064d078f3c9"
+    },
+    {
+      "page": 496,
+      "shapes": 113,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0496.png",
+      "bytes": 206853,
+      "sha256": "b8f2e7115d4b9fd5cc3a7736ab8cfadb258786b0f62629cb9251f81bba990830"
+    },
+    {
+      "page": 497,
+      "shapes": 5,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0497.png",
+      "bytes": 202982,
+      "sha256": "52c6ebf37347b2dbf4de1eab17d91d0796e4c765c2a3200271b459623175357b"
+    },
+    {
+      "page": 498,
+      "shapes": 3,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0498.png",
+      "bytes": 74950,
+      "sha256": "c3845c0d2bca57979fe310e2da1b39b5b245ac8222be4609c093bbc18596f071"
+    },
+    {
+      "page": 537,
+      "shapes": 1,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0537.png",
+      "bytes": 59349,
+      "sha256": "fcb930fd367f49f657eba944e0f1d09d24369dc3b8b20e46e08762afb859d0b8"
+    },
+    {
+      "page": 538,
+      "shapes": 9,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0538.png",
+      "bytes": 61716,
+      "sha256": "b29d95952c26fbc4e06f7e44a1d0837a83fbd8994c3665ddca04b7314245662d"
+    },
+    {
+      "page": 547,
+      "shapes": 44,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0547.png",
+      "bytes": 196383,
+      "sha256": "82b2de27684b7f03d3c9ef82c45d24895dbaaf6a2f37fc9d9d78ffdcfd88f804"
+    },
+    {
+      "page": 550,
+      "shapes": 16,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0550.png",
+      "bytes": 73520,
+      "sha256": "26b3e7fdeb5bc8f2ea1aab9be5b043706e0435ff8511f2355c4c017ec7e4dec6"
+    },
+    {
+      "page": 556,
+      "shapes": 19,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0556.png",
+      "bytes": 108408,
+      "sha256": "65509494d1f9ba452e5b594890c24dafc4f839b2d6a51f54309abcd23512a86b"
+    },
+    {
+      "page": 559,
+      "shapes": 2,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0559.png",
+      "bytes": 50535,
+      "sha256": "13b79ce0ca957e7b943024b225a63a997c3534c2de222abe48ecc8c27fb7e5a0"
+    },
+    {
+      "page": 560,
+      "shapes": 12,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0560.png",
+      "bytes": 160208,
+      "sha256": "9ad455566b9c2d94ed3df318a4e42d62c3041ab05f94ee44b66b76d8a0dde75e"
+    },
+    {
+      "page": 561,
+      "shapes": 1,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0561.png",
+      "bytes": 147831,
+      "sha256": "f825b39080b3aeebbea16063ed6cc7dc88d0730a0a5380a96f83915b522277a6"
+    },
+    {
+      "page": 569,
+      "shapes": 21,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0569.png",
+      "bytes": 195838,
+      "sha256": "6dfc73b64c3ee58268614ce8844c6af8e3b0dea0bab103b26eb3b7fa7b0000cf"
+    },
+    {
+      "page": 570,
+      "shapes": 162,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0570.png",
+      "bytes": 63493,
+      "sha256": "1b4717b46bd70b07fc634efae706c2bed156f355549f01f5554523924a328edd"
+    },
+    {
+      "page": 571,
+      "shapes": 64,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0571.png",
+      "bytes": 145553,
+      "sha256": "315f9c3ba19e8b43c7cd18bef8becc1d4445085a30e33f7d4816cb9de4996383"
+    },
+    {
+      "page": 572,
+      "shapes": 145,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0572.png",
+      "bytes": 171669,
+      "sha256": "60c06ddbed164e1d79771cd8931c237e7b4eb62afea1a902e30c1c7d4ca9e7b8"
+    },
+    {
+      "page": 578,
+      "shapes": 7,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0578.png",
+      "bytes": 139938,
+      "sha256": "91aebf52011ceaac39391574894df102fe2c31118c0fd1187c492119ba133652"
+    },
+    {
+      "page": 579,
+      "shapes": 4,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0579.png",
+      "bytes": 64128,
+      "sha256": "8c91d08a036d52fb5967f232874fc9ed6310bd0723df081cd70b2d03f7cf4153"
+    },
+    {
+      "page": 580,
+      "shapes": 1,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0580.png",
+      "bytes": 132003,
+      "sha256": "a9018e469a0de45997ce0900d45c1672fb08e83ae09660fdf721e986a777cec0"
+    },
+    {
+      "page": 581,
+      "shapes": 2,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0581.png",
+      "bytes": 142663,
+      "sha256": "51225393ebb83f848d6cb785a22f9fe71f1005a6522e9ee738f6150f628ec5c3"
+    },
+    {
+      "page": 583,
+      "shapes": 96,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0583.png",
+      "bytes": 162165,
+      "sha256": "91947315fa13f1b541a6017e9bc6e449a97d4e07f997100393b9cfb71749e45f"
+    },
+    {
+      "page": 584,
+      "shapes": 2,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0584.png",
+      "bytes": 133189,
+      "sha256": "8b7b4e1c0f72ecb059c9e5b3a767506f9e2cf93bca10c9ebcfc7381f8eab029e"
+    },
+    {
+      "page": 585,
+      "shapes": 1,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0585.png",
+      "bytes": 51339,
+      "sha256": "5663bc60826d7f265b68935b30160b11a04bdd572b50135be2093a9a7764e7e1"
+    },
+    {
+      "page": 586,
+      "shapes": 8,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0586.png",
+      "bytes": 71307,
+      "sha256": "ef461f94636ea00ba25a125c42b884260a3df2eb2d625f2ade5a25783e0f0958"
+    },
+    {
+      "page": 587,
+      "shapes": 40,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0587.png",
+      "bytes": 122708,
+      "sha256": "1100243672f024130b1feb4905ff256a5511635ebdca81786b0d9fedd6a7d4a8"
+    },
+    {
+      "page": 588,
+      "shapes": 9,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0588.png",
+      "bytes": 83412,
+      "sha256": "7f9ec4a94f9946088e56000025e78ec33ac84917280e57cf09238615221a9406"
+    },
+    {
+      "page": 592,
+      "shapes": 597,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0592.png",
+      "bytes": 87140,
+      "sha256": "041e5d470a75898d58493e162cc8a0344e3c14bfb00762c85a7903c3877cb12e"
+    },
+    {
+      "page": 593,
+      "shapes": 7,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0593.png",
+      "bytes": 66537,
+      "sha256": "c3317a882702a1e28262988b46fe4f5b1ce64e827b6c4e339ccc50100a1fd174"
+    },
+    {
+      "page": 598,
+      "shapes": 8,
+      "images": 0,
+      "caption": false,
+      "file": "imagenes/pagina-0598.png",
+      "bytes": 92458,
+      "sha256": "9ae4d577ce1015fb87d1f19abddca6ec551334895a1611f2d4d9d55a1be7090b"
     }
   ],
-  "paginas_con_orientacion_normalizada": 24,
+  "paginas_con_orientacion_normalizada": 60,
   "muestras_cotejadas": [
     3,
     31,
