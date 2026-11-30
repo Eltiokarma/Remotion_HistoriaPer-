@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-11-29**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-11-30**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-11-29**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **34** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **35** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -84,6 +84,7 @@ gantt
   Ambientes y efectos reales (Freesound o ElevenLabs) :done, e1ambientes, 2026-11-10, 1d
   Animatic del Prólogo (guion v2) sobre la voz eleven_v4 11 escenas, rótulos de §5, auditoría P1 → P2 :done, e1animaticprologov2, 2026-11-29, 1d
   Prólogo P5 el mundo ilustrado y vivo (Higgsfield por capas, profundidad, regla de tiempo, regresión en tinta, tipografía auditada) :done, e1animaticprologop5, 2026-11-29, 1d
+  Ep. 1 · La plata y el mercurio voz eleven_v4 y animatic A1 con la Mesa, siguiendo LECCIONES_ANIMATIC :done, e1banimaticep1a1, 2026-11-29, 2d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -429,6 +430,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-11-29
   - Tiempo: H ¿? · A ¿? · R 682 s en contenedor · tokens ¿?
   - Evidencia: [001-el-hombre/animatic_construir.py](historia/videos/001-el-hombre/animatic_construir.py) · [Mesa/Escena.tsx](historia/src/escenas/Mesa/Escena.tsx) · [scripts/mesa_lib.py](historia/scripts/mesa_lib.py) · [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md)
+- [x] **Ep. 1 · La plata y el mercurio: voz eleven_v4 y animatic A1 con la Mesa, siguiendo LECCIONES_ANIMATIC** `e1b-animatic-ep1-a1` — ✅ hecho
+  - Entregable: historia/videos/005-la-plata-y-el-mercurio/escenas.json + animatic_construir.py + historia/out/ep1-animatic-A1.mp4 (fuera de git)
+  - Depende de: `e1-animatic-prologo-p5`
+  - Prevista: — · Real: 2026-11-29 → 2026-11-30
+  - Tiempo: H ¿? · A ¿? · R 1157 s en contenedor · tokens ¿?
+  - Evidencia: [videos/LECCIONES_ANIMATIC.md](historia/videos/LECCIONES_ANIMATIC.md) · [005-la-plata-y-el-mercurio/animatic_construir.py](historia/videos/005-la-plata-y-el-mercurio/animatic_construir.py) · [005-la-plata-y-el-mercurio/fuentes.md](historia/videos/005-la-plata-y-el-mercurio/fuentes.md)
 
 ### Episodio 0·3 · La deuda defraudada
 
