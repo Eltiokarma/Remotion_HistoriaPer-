@@ -23,8 +23,11 @@ Generados el **2026-12-01** con Higgsfield para las piezas de laboratorio de `DI
 |---|---|
 | Antes (`balance`, 2026-12-01) | 762,75 |
 | Después de la tanda de 7 hojas | 749,00 |
-| Después de la sorpresa (final) | **747,00** |
-| **Gastado** | **15,75** (tope 20). Sin repeticiones: ninguna salida falló los criterios |
+| Después de la sorpresa | **747,00** |
+| **Gastado en la primera tanda** | **15,75** (tope 20). Sin repeticiones: ninguna salida falló los criterios |
+| Antes de rehacer el cuervo (`balance`, 2026-12-01) | 747 |
+| Después de las dos variantes del cuervo | **743** |
+| **Gastado en los ajustes** | **4** (tope 8): dos generaciones de 2; gato y rojos, por programación (0) |
 
 Costo por imagen (cotizado con `estimate_image_cost` y coincidente con el saldo): 2 créditos (`high`, 2k),
 1,75 (`medium`, 2k).
@@ -37,7 +40,8 @@ Ruta base: `historia/public/compartido/imagenes/expediente/`.
 |---|---|---|---|
 | `mascotas/gato-hoja.png` → `mascotas/gato/gato-{frente,perfil,tranquilo,robando,sorprendido}.png` | `c2238f21-a128-4a2a-a710-18a29f089b81` | Hoja de expresiones de un gato original en linóleo de tres tintas (ultramar, ocre, negro) + líneas blancas talladas; ojos redondos ocre con pupila negra, bigotes blancos largos, orejas en punta, cola larga en curva, de pie; frente, perfil, tranquilo, robando un pescado ocre, sorprendido; sin rojo, sin texto; fondo transparente | 2 |
 | `mascotas/gato-sorpresa.png` | `cca8aef7-ae2a-4983-a0d3-f1a39a4f89f0` | Mismo gato (referencia: la hoja anterior), sorpresa de medio cuerpo sobre fondo rojo plano, ojos al doble, boca abierta con colmillos, pelo erizado; mismo grabado; sin texto | 2 |
-| `mascotas/cuervo-hoja.png` → `mascotas/cuervo/cuervo-{frente,perfil,posado,ladeado,galleta}.png` | `04996868-28e6-4f7a-b0f2-fe61c3085ac8` | Hoja de expresiones de un cuervo original en linóleo (negro y gris oscuro) con plumas marcadas en blanco, ojo blanco con pupila chica, pico gris oscuro, patas finas; frente, perfil, posado en un tablón, mirando a cámara con la cabeza ladeada, llevándose una galleta ocre lisa; sin rojo, sin texto; transparente | 2 |
+| `mascotas/cuervo-hoja.png` (v2, vigente) → `mascotas/cuervo/cuervo-{frente,perfil,posado,ladeado,galleta}.png` | `f50e10e8-03cb-45f1-b162-19d1b95f8fe6` | Ver «Ajustes de Gerson» abajo | 2 (+2 de la variante descartada `b190bed0-1983-4531-8bba-9f0a5016498d`) |
+| `mascotas/cuervo-hoja-v1.png` (primera versión, con ceño) | `04996868-28e6-4f7a-b0f2-fe61c3085ac8` | Hoja de expresiones de un cuervo original en linóleo (negro y gris oscuro) con plumas marcadas en blanco, ojo blanco con pupila chica, pico gris oscuro, patas finas; frente, perfil, posado en un tablón, mirando a cámara con la cabeza ladeada, llevándose una galleta ocre lisa; sin rojo, sin texto; transparente | 2 |
 | `hojas/recortes-hoja-1.png` → `recortes/{barra-plata,frasco-azogue,sello-lacre,pluma-tintero,reloj-bolsillo}.png` | `40555284-d420-4e03-9703-5774c938d512` | Cinco recortes estilo Vox, semitono de periódico con borde blanco de tijera, objetos de la colonia (s. XVIII): barra de plata sin marcas, frasco de hierro de azogue con saquito de cuero, sello de lacre con escudo sin letras, pluma de ganso en tintero, reloj de bolsillo con esfera sin números; sin texto ni caras | 2 |
 | `hojas/recortes-hoja-2.png` → `recortes/{bolsa-monedas,exclamacion,lupa,apreton-manos,cadena-oro,lentes-oscuros}.png` | `67fd9603-e43f-4bb1-821f-e3861bed1162` | Seis recortes Vox en semitono con acento ocre/oro: bolsa de monedas sin marcas, signo de exclamación de papel ocre, lupa de bronce, apretón de manos con mangas de levita y puños de encaje (c. 1820), cadena de oro gruesa, lentes oscuros de frente; sin texto ni caras | 2 |
 | `corcho/corcho-original.png` → `corcho/corcho-fondo.jpg`, `corcho/corcho-fondo-1920.jpg` | `2a13e416-5fb2-4941-9695-923527dd834f` | Superficie de corcho vista de frente que llena el cuadro, sin marco ni objetos ni texto. El original sale naranja y saturado: se entonó por programación (color 0,62, brillo 0,86, contraste 1,12, grano con semilla 18) | 1,75 |
@@ -61,6 +65,38 @@ Ruta base: `historia/public/compartido/imagenes/expediente/`.
   amarillo limón que ocre, y en la sorpresa el rayado es más denso y el contorno más «afelpado» que en la hoja.
 - **Consistencia del cuervo:** las cinco figuras coinciden (plumas blancas, ojo blanco, pico y patas grises). El gesto de
   cabeza ladeada es leve (se lee mejor por el ojo desplazado que por el giro). El ceño le da una mirada más de «malo» que
-  de «vivo»: a decidir con Gerson.
+  de «vivo»: a decidir con Gerson. *(Resuelto: ver «Ajustes de Gerson».)*
 - **Corcho:** la textura generada tiene grano grande, algo blando y repetitivo; sirve de fondo pero se nota a
   pantalla completa. Alternativa sin créditos: textura de corcho por programación (ruido) en Remotion.
+
+## Ajustes de Gerson (2026-12-01)
+
+Decisiones sobre la primera hoja (registradas también en `DIRECCION_EXPEDIENTE.md` §4). Los originales quedan al lado
+con sufijo **`-v1`** (`gato-hoja-v1.png`, `gato/gato-*-v1.png`, `gato-sorpresa-v1.png`, `cuervo-hoja-v1.png`,
+`cuervo/cuervo-*-v1.png`, `hojas/{chinches,papeles,recortes}-hoja[-1]-v1.png`, `chinche-roja-v1.png`,
+`cartulina-{a,b}-v1.png`, `sello-lacre-v1.png`). Se cambiaron las **hojas** y las piezas se volvieron a cortar con las
+mismas funciones de `recortar_recursos.py` (mismos nombres y tamaños), así que correr el script otra vez da lo mismo.
+
+1. **Ojo del gato ocre** (por programación, 0 créditos). En HSV, un peso suave para el amarillo (tono 39–55° pleno,
+   se apaga hacia 27° y 67°; saturación > 0,25; valor > 0,25), limitado a los iris: los componentes amarillos fuertes
+   dilatados 6 px y, en la hoja, solo por encima de y = 620 (las cabezas). Cambio: tono −8°, saturación ×0,84,
+   valor ×0,81 (#F5BC14 → ≈ #C8902E), así se conservan el grano y las sombras. Comprobado: en la hoja cambian solo
+   9 manchas (los 9 ojos), en la sorpresa solo los 2 ojos; el alfa queda igual, el **pescado sigue amarillo**
+   (no es ojo) y el **fondo rojo de la sorpresa no cambia** (0 píxeles rojos tocados). Sin Higgsfield.
+2. **Cuervo con mirada de vivo** (Higgsfield, `gpt_image_2_6`, 16:9, 2k, `high`, transparente, referencia: la hoja v1
+   subida como `image_references`). Prompt resumido: misma hoja, mismos cinco gestos, cuerpo, plumas y textura; solo
+   cambia la cara: curioso y pícaro, sin cejas, sin ceño ni párpado, ojo blanco redondo con pupila chica; en el cuarto
+   gesto la cabeza entera inclinada ~30°. La primera salida (`b190bed0…`, descartada) quitó el ceño pero las pupilas
+   salieron grandes y centradas (cara de susto). La segunda (`f50e10e8…`, con la primera como referencia) pide la
+   pupila chica hacia el borde delantero del ojo, mirando de reojo algo que brilla: **es la vigente**. Mismo cuerpo,
+   tablón y galleta; el ladeado se lee por la cabeza girada y el pico en diagonal. Pupilas todavía algo más grandes
+   que «chicas»: si Gerson las quiere menores, se puede retocar por programación.
+3. **Rojos apagados → marrón** (por programación, 0 créditos). Peso suave para el rojo (tono a ≤ 16° de 2° pleno,
+   se apaga hasta 30°; saturación desde 0,10, o 0,06 en la línea fina de las cartulinas), limitado a la chinche roja
+   (su componente en la hoja), a la región del sello en `recortes-hoja-1` y, en `papeles-hoja`, a 3 px de la línea roja
+   (sin eso el papel blanco se teñía un poco). Tono → 22°, saturación y valor escalados para que el rojo típico de
+   cada pieza caiga en #7A4A2E, con lo que luces y sombras guardan su proporción. El nombre `chinche-roja.png` se
+   conserva aunque ahora es marrón. Las demás chinches, los otros recortes y la nota amarilla quedan iguales
+   (comprobado píxel a píxel; en la nota cambian solo 38 píxeles transparentes).
+
+`contactos.jpg` se regeneró con todas las piezas vigentes (sin los `-v1`), ahora con chinches y papeles.
