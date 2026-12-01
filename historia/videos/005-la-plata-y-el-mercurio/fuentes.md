@@ -614,3 +614,8 @@ Siguen abiertos:
 5. El aspecto del ingenio y del horno antes de generar N10 y N11: hay descripción escrita (Barba) y falta ver las láminas.
 6. Las glosas *alcabala*, *desabrimiento* y *sentarse*, que vienen de la v3 y no se buscaron en esta pasada.
 7. Siguen abiertos los de la v3: licencia de las salidas de Higgsfield, CC BY-SA de las fotos de Castelldosrius y Guirior, la lámina de Guamán Poma.
+
+
+### Soborno de Huancavelica (cotejado con la parte 1 del libro, 2026-12-01)
+
+Quiroz, p. 88 y n. 68: Ulloa «reportó a sus superiores en Madrid que Amat era un virrey venal, enfurecido porque Ulloa se había rehusado a entregarle el soborno acostumbrado de 10.000 pesos con el cual el puesto de gobernador de Huancavelica estaba extraoficialmente gravado para beneficio privado del virrey» (cita a Whitaker, «Antonio de Ulloa», p. 181; cartas de 1761-1765, AGI). La voz conserva que es versión de Ulloa. La misma página da el orden de Holgado: segunda averiguación, juicio de residencia, decisiones iniciales favorables a Ulloa y después nuevas investigaciones de Amat y Holgado.
