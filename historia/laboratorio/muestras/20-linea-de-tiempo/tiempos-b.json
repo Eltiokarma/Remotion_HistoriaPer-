@@ -1,0 +1,194 @@
+{
+ "_generado_por": "laboratorio/muestras/20-linea-de-tiempo/construir.py (no editar a mano)",
+ "clips": [
+  {
+   "id": "A1",
+   "escena": "s04",
+   "desde": 0.0,
+   "hasta": 5.25,
+   "en": 0.5
+  },
+  {
+   "id": "A2",
+   "escena": "s04",
+   "desde": 22.2,
+   "hasta": 34.6,
+   "en": 6.1
+  },
+  {
+   "id": "B1",
+   "escena": "s06",
+   "desde": 23.7,
+   "hasta": 46.98,
+   "en": 24.3
+  }
+ ],
+ "fin_voz": 47.58,
+ "en": {
+  "corregidores": 2.7,
+  "foto_reparto": 7.26,
+  "flecha_reparto": 8.76,
+  "esc_mesa": 10.44,
+  "esc_mulas": 11.24,
+  "esc_cita": 11.75,
+  "h-corregidor-1560": 16.64,
+  "holgado": 25.78,
+  "flecha_juicio": 26.72,
+  "h-residencia-1762": 27.76,
+  "amat": 32.66,
+  "h-amat-1761": 33.01,
+  "flecha_investigaciones": 34.36,
+  "amat_furioso": 42.16,
+  "flecha_soborno": 44.4,
+  "cifra_soborno": 46.71,
+  "utileria": 50.9,
+  "ulloa": -1,
+  "h-ulloa-1758": -1,
+  "h-venta-1633": -1,
+  "h-informe-1749": -1
+ },
+ "anclas": {
+  "corregidores": {
+   "ancla_voz": "el corregidor",
+   "escena": "s04",
+   "en_la_toma": 2.1,
+   "en_el_video": 2.6,
+   "metodo": "palabra",
+   "frase": "Abajo estaba, por ejemplo, el corregidor, la autoridad del rey en una provincia."
+  },
+  "foto_reparto": {
+   "ancla_voz": "el reparto",
+   "escena": "s04",
+   "en_la_toma": 23.26,
+   "en_el_video": 7.16,
+   "metodo": "palabra",
+   "frase": "Además estaba el reparto: el corregidor obligaba a los indios a comprarle mercancías y mulas a precios exorbitantes."
+  },
+  "flecha_reparto": {
+   "ancla_voz": "obligaba a los indios",
+   "escena": "s04",
+   "en_la_toma": 24.86,
+   "en_el_video": 8.76,
+   "metodo": "palabra",
+   "frase": "Además estaba el reparto: el corregidor obligaba a los indios a comprarle mercancías y mulas a precios exorbitantes."
+  },
+  "esc_mesa": {
+   "ancla_voz": "mercancías",
+   "escena": "s04",
+   "en_la_toma": 26.54,
+   "en_el_video": 10.44,
+   "metodo": "palabra",
+   "frase": "Además estaba el reparto: el corregidor obligaba a los indios a comprarle mercancías y mulas a precios exorbitantes."
+  },
+  "esc_mulas": {
+   "ancla_voz": "mulas",
+   "escena": "s04",
+   "en_la_toma": 27.34,
+   "en_el_video": 11.24,
+   "metodo": "palabra",
+   "frase": "Además estaba el reparto: el corregidor obligaba a los indios a comprarle mercancías y mulas a precios exorbitantes."
+  },
+  "esc_cita": {
+   "ancla_voz": "a precios exorbitantes",
+   "escena": "s04",
+   "en_la_toma": 27.7,
+   "en_el_video": 11.6,
+   "metodo": "palabra",
+   "frase": "Además estaba el reparto: el corregidor obligaba a los indios a comprarle mercancías y mulas a precios exorbitantes."
+  },
+  "h-corregidor-1560": {
+   "ancla_voz": "década de mil quinientos sesenta",
+   "escena": "s04",
+   "en_la_toma": 32.64,
+   "en_el_video": 16.54,
+   "metodo": "palabra",
+   "frase": "Las quejas contra ese cargo venían desde que se creó, en la década de mil quinientos sesenta."
+  },
+  "holgado": {
+   "ancla_voz": "Diego de Holgado",
+   "escena": "s06",
+   "en_la_toma": 25.08,
+   "en_el_video": 25.68,
+   "metodo": "palabra",
+   "frase": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia."
+  },
+  "flecha_juicio": {
+   "ancla_voz": "le abrió a Ulloa",
+   "escena": "s06",
+   "en_la_toma": 26.02,
+   "en_el_video": 26.62,
+   "metodo": "palabra",
+   "frase": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia."
+  },
+  "h-residencia-1762": {
+   "ancla_voz": "juicio de residencia",
+   "escena": "s06",
+   "en_la_toma": 27.06,
+   "en_el_video": 27.66,
+   "metodo": "palabra",
+   "frase": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia."
+  },
+  "amat": {
+   "ancla_voz": "Manuel de Amat",
+   "escena": "s06",
+   "en_la_toma": 31.96,
+   "en_el_video": 32.56,
+   "metodo": "palabra",
+   "frase": "Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado."
+  },
+  "h-amat-1761": {
+   "ancla_voz": "Manuel de Amat",
+   "escena": "s06",
+   "en_la_toma": 31.96,
+   "en_el_video": 32.56,
+   "metodo": "palabra",
+   "frase": "Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado."
+  },
+  "flecha_investigaciones": {
+   "ancla_voz": "iniciaron nuevas investigaciones",
+   "escena": "s06",
+   "en_la_toma": 33.66,
+   "en_el_video": 34.26,
+   "metodo": "palabra",
+   "frase": "Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado."
+  },
+  "amat_furioso": {
+   "ancla_voz": "furioso",
+   "escena": "s06",
+   "en_la_toma": 41.56,
+   "en_el_video": 42.16,
+   "metodo": "palabra",
+   "frase": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos."
+  },
+  "flecha_soborno": {
+   "ancla_voz": "soborno acostumbrado",
+   "escena": "s06",
+   "en_la_toma": 43.7,
+   "en_el_video": 44.3,
+   "metodo": "palabra",
+   "frase": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos."
+  },
+  "cifra_soborno": {
+   "ancla_voz": "diez mil pesos",
+   "escena": "s06",
+   "en_la_toma": 46.01,
+   "en_el_video": 46.61,
+   "metodo": "proporcional",
+   "frase": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos."
+  },
+  "utileria": {
+   "ancla_voz": "soborno acostumbrado",
+   "escena": "s06",
+   "en_la_toma": 43.7,
+   "en_el_video": 44.3,
+   "metodo": "palabra",
+   "frase": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos."
+  }
+ },
+ "por_verificar": [
+  {
+   "id": "h-residencia-1762",
+   "motivo": "El libro no fecha el juicio: la voz lo pone «después» de la visita del juez de Lima, a fines de 1761 (p. 88). El año es una ubicación nuestra."
+  }
+ ]
+}

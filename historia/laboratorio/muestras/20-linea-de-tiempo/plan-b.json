@@ -1,0 +1,169 @@
+{
+ "_que_es": "Plan de la muestra 20, pasada B. La voz termina en «diez mil pesos»: la frase «así se cobraba el premio del virrey» no se entiende y se regrabará en el episodio (Gerson, 2026-12-01).",
+ "video": "005-la-plata-y-el-mercurio",
+ "clips": [
+  {
+   "id": "A1",
+   "escena": "s04",
+   "desde": 0.0,
+   "hasta": 5.25,
+   "en": 0.5
+  },
+  {
+   "id": "A2",
+   "escena": "s04",
+   "desde": 22.2,
+   "hasta": 34.6,
+   "en": 6.1
+  },
+  {
+   "id": "B1",
+   "escena": "s06",
+   "desde": 23.7,
+   "hasta": 46.98,
+   "en": 24.3
+  }
+ ],
+ "piezas": [
+  {
+   "id": "corregidores",
+   "clip": "A1",
+   "ancla_voz": "el corregidor",
+   "desfase": 0.1,
+   "que": "cartulina LOS CORREGIDORES, con marco de investigado"
+  },
+  {
+   "id": "foto_reparto",
+   "clip": "A2",
+   "ancla_voz": "el reparto",
+   "desfase": 0.1,
+   "que": "la foto del reparto (el escenario de collage, chico)"
+  },
+  {
+   "id": "flecha_reparto",
+   "clip": "A2",
+   "ancla_voz": "obligaba a los indios",
+   "desfase": 0.0,
+   "que": "flecha de flujo REPARTO FORZOSO"
+  },
+  {
+   "id": "esc_mesa",
+   "clip": "A2",
+   "ancla_voz": "mercancías",
+   "desfase": 0.0,
+   "que": "dentro de la foto: la mesa de mercancías"
+  },
+  {
+   "id": "esc_mulas",
+   "clip": "A2",
+   "ancla_voz": "mulas",
+   "desfase": 0.0,
+   "que": "dentro de la foto: las tres mulas"
+  },
+  {
+   "id": "esc_cita",
+   "clip": "A2",
+   "ancla_voz": "a precios exorbitantes",
+   "desfase": 0.15,
+   "que": "dentro de la foto: la cita con su página"
+  },
+  {
+   "id": "h-corregidor-1560",
+   "clip": "A2",
+   "ancla_voz": "década de mil quinientos sesenta",
+   "desfase": 0.1,
+   "que": "etiqueta del hito y barra del cargo"
+  },
+  {
+   "id": "holgado",
+   "clip": "B1",
+   "ancla_voz": "Diego de Holgado",
+   "desfase": 0.1,
+   "que": "silueta del fiscal (autoridad: sin bando)"
+  },
+  {
+   "id": "flecha_juicio",
+   "clip": "B1",
+   "ancla_voz": "le abrió a Ulloa",
+   "desfase": 0.1,
+   "que": "flecha de denuncia Holgado → Ulloa"
+  },
+  {
+   "id": "h-residencia-1762",
+   "clip": "B1",
+   "ancla_voz": "juicio de residencia",
+   "desfase": 0.1,
+   "que": "etiqueta del hito (fecha por verificar)"
+  },
+  {
+   "id": "amat",
+   "clip": "B1",
+   "ancla_voz": "Manuel de Amat",
+   "desfase": 0.1,
+   "que": "foto de Amat, con marco de investigado"
+  },
+  {
+   "id": "h-amat-1761",
+   "clip": "B1",
+   "ancla_voz": "Manuel de Amat",
+   "desfase": 0.45,
+   "que": "etiqueta del hito y barra 1761-1776"
+  },
+  {
+   "id": "flecha_investigaciones",
+   "clip": "B1",
+   "ancla_voz": "iniciaron nuevas investigaciones",
+   "desfase": 0.1,
+   "que": "flecha de denuncia Amat → Ulloa"
+  },
+  {
+   "id": "amat_furioso",
+   "clip": "B1",
+   "ancla_voz": "furioso",
+   "desfase": 0.0,
+   "que": "la expresión: Amat sale del marco"
+  },
+  {
+   "id": "flecha_soborno",
+   "clip": "B1",
+   "ancla_voz": "soborno acostumbrado",
+   "desfase": 0.1,
+   "que": "flecha de dinero punteada Ulloa → Amat"
+  },
+  {
+   "id": "cifra_soborno",
+   "clip": "B1",
+   "ancla_voz": "diez mil pesos",
+   "desfase": 0.1,
+   "que": "el rótulo con la cifra"
+  },
+  {
+   "id": "utileria",
+   "clip": "B1",
+   "ancla_voz": "soborno acostumbrado",
+   "que": "lentes, cadena, gorra, reloj y fajo sobre Amat",
+   "en": 50.9,
+   "tarde_motivo": "entra en el silencio que sigue a la sorpresa del gato: es el remate de la escena, no un dato nuevo"
+  },
+  {
+   "id": "ulloa",
+   "previa": "s00",
+   "que": "foto de Ulloa, con marco de denunciante: ya estaba en el tablero"
+  },
+  {
+   "id": "h-ulloa-1758",
+   "previa": "s00",
+   "que": "hito de la llegada de Ulloa"
+  },
+  {
+   "id": "h-venta-1633",
+   "previa": "s02",
+   "que": "hito de la venta de cargos"
+  },
+  {
+   "id": "h-informe-1749",
+   "previa": "s01",
+   "que": "hito del informe secreto"
+  }
+ ]
+}

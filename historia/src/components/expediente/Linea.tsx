@@ -130,6 +130,8 @@ const OCRE_OSCURO = '#6b5332';
 export const ALTO_RIEL = 104;
 /** A qué distancia del eje cuelga la etiqueta de un hito (centro de la etiqueta). */
 const CUELGA = 164;
+/** Con el riel arriba (`lado="abajo"`): a qué distancia del eje cuelga la etiqueta de cada franja (deja sitio a dos filas de barras). */
+export const FRANJA = { cerca: 205, lejos: 345 } as const;
 
 export type EstadoHito = {
   /** Segundo en que entra su etiqueta (undefined: todavía no se nombró y no se dibuja; -1: ya estaba). */
@@ -149,7 +151,17 @@ export const RielMundo: React.FC<{
   linea: Linea; camara: Camara; t: number; y?: number; estados: Record<string, EstadoHito>; cursor?: number | null;
   /** 0–1: cuánto de la cinta está tendida (para desenrollarla al abrir). */
   tendida?: number;
-}> = ({ linea, camara, t, y = 0, estados, cursor = null, tendida = 1 }) => {
+  /**
+   * `abajo` (Gerson, 2026-12-01, tras ver la muestra 20 A): el riel va en la parte SUPERIOR del cuadro y todo cuelga
+   * debajo, para que las flechas no crucen la cinta. Los dos carriles pasan a ser dos franjas bajo el riel: `arriba` es la
+   * franja cercana (etiqueta a `FRANJA.cerca` px del eje) y `abajo` la lejana (`FRANJA.lejos`); las barras se apilan bajo
+   * la cinta, una fila por barra, en el orden de `linea.hitos`. `ambos` es la forma de la muestra A (hitos a los dos lados).
+   */
+  lado?: 'ambos' | 'abajo';
+}> = ({ linea, camara, t, y = 0, estados, cursor = null, tendida = 1, lado = 'ambos' }) => {
+  const soloAbajo = lado === 'abajo';
+  const conBarra = linea.hitos.filter((h) => h.hasta !== null);
+  const filaDe = (id: string) => Math.max(0, conBarra.findIndex((h) => h.id === id));
   const v = vistaDe(camara);
   const total = anchoDe(linea);
   const izq = Math.max(-40, v.x0), der = Math.min((total + 40) * tendida, v.x1);
@@ -225,23 +237,24 @@ export const RielMundo: React.FC<{
         const e = estados[h.id];
         const x0 = xDeFecha(linea, h.fecha), x1 = Math.min(xDeAno(linea, Math.min(h.hasta!, e.barraHasta!)), der);
         if (x1 <= x0 || x1 < izq || x0 > der) return null;
-        const arriba = h.carril === 'arriba';
+        const arriba = !soloAbajo && h.carril === 'arriba';
         const color = h.bando && h.bando !== 'doble' ? BANDOS[h.bando].color : OCRE_OSCURO;
         const xi = Math.max(x0, izq);
         const alto = 38;
+        const yBarra = arriba ? y - ALTO_RIEL / 2 - alto : y + ALTO_RIEL / 2 + (soloAbajo ? filaDe(h.id) * alto : 0);
         // el rótulo empieza después del corredor, que puede estar parado en el inicio de la barra (arriba, además, está su año)
-        const xRotulo = Math.max(x0 + (arriba ? 128 : 72), Math.min(bordeIzq + 26, x1 - 40));
+        const xRotulo = Math.max(x0 + (arriba ? 128 : soloAbajo ? 22 : 72), Math.min(bordeIzq + 26, x1 - 40));
         const texto = h.barra ?? '';
         // el rótulo solo se escribe cuando la barra ya es más larga que él (nunca un texto fuera de su pieza)
         const cabe = x1 - xRotulo > texto.length * 16.4 + 24;
         return (
           <div key={`b${h.id}`}>
-            <div style={{ position: 'absolute', left: xi, top: arriba ? y - ALTO_RIEL / 2 - alto : y + ALTO_RIEL / 2, width: x1 - xi, height: alto, background: color,
+            <div style={{ position: 'absolute', left: xi, top: yBarra, width: x1 - xi, height: alto, background: color,
               opacity: mix(0.72, 1, e.foco ?? 1), boxShadow: sombraCaja(3) }} />
             {/* el extremo que avanza: un filete claro, para que se vea que la barra crece */}
-            {e.barraHasta! < h.hasta! ? <div style={{ position: 'absolute', left: x1 - 4, top: arriba ? y - ALTO_RIEL / 2 - alto : y + ALTO_RIEL / 2, width: 4, height: alto, background: '#f6f0e2' }} /> : null}
+            {e.barraHasta! < h.hasta! ? <div style={{ position: 'absolute', left: x1 - 4, top: yBarra, width: 4, height: alto, background: '#f6f0e2' }} /> : null}
             {cabe ? (
-              <div style={{ position: 'absolute', left: xRotulo, top: (arriba ? y - ALTO_RIEL / 2 - alto : y + ALTO_RIEL / 2) + 5, fontFamily: fuente.maquina, fontSize: 27, lineHeight: 1,
+              <div style={{ position: 'absolute', left: xRotulo, top: yBarra + 5, fontFamily: fuente.maquina, fontSize: 27, lineHeight: 1,
                 color: '#f6f0e2', letterSpacing: '0.06em', whiteSpace: 'nowrap' }}>{texto}</div>
             ) : null}
           </div>
@@ -256,10 +269,10 @@ export const RielMundo: React.FC<{
         if (x < izq - 400 || x > der + 400) return null;
         const k = e.en < 0 ? 1 : tramo(t, e.en, 0.3, 'tenso');
         if (k <= 0) return null;
-        const s = h.carril === 'arriba' ? -1 : 1;
+        const s = soloAbajo ? 1 : h.carril === 'arriba' ? -1 : 1;
         const foco = e.foco ?? 1;
         const rebote = e.en < 0 ? 0 : asienta(t, e.en + 0.3, 5, 22, 9);
-        const yEt = y + s * (CUELGA + (h.hasta !== null ? 38 : 0)) + s * rebote;
+        const yEt = (soloAbajo ? y + (h.carril === 'arriba' ? FRANJA.cerca : FRANJA.lejos) : y + s * (CUELGA + (h.hasta !== null ? 38 : 0))) + s * rebote;
         const color = h.bando && h.bando !== 'doble' ? BANDOS[h.bando].color : OCRE_OSCURO;
         const dudoso = !!h.verificar || !h.fuente.trim();
         return (
@@ -299,7 +312,8 @@ export const lugarDeHito = (linea: Linea, h: Hito, y = 0): { x: number; y: numbe
  * cursor en el año del que se habla. Aparece cuando la cámara sale del corcho y se va cuando vuelve (`k`, 0–1): la línea
  * no desaparece nunca más de un plano (§17.2).
  */
-export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rotulo?: string; ancho?: number; alto?: number }> = ({ linea, cursor, k, rotulo, ancho = 1920, alto = 1080 }) => {
+export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rotulo?: string; ancho?: number; alto?: number;
+  /** En el borde de arriba del cuadro (riel arriba, Gerson 2026-12-01). */ arriba?: boolean }> = ({ linea, cursor, k, rotulo, ancho = 1920, alto = 1080, arriba = false }) => {
   if (k <= 0) return null;
   const M = 150, H = 44;
   const total = anchoDe(linea);
@@ -311,7 +325,7 @@ export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rot
   const texto = rotulo ?? String(Math.round(cursor));
   const anchoRotulo = texto.length * 16.4 + 28;
   return (
-    <div style={{ position: 'absolute', left: 0, top: alto - 88 + (1 - k) * 100, width: ancho, height: 88, opacity: clamp(k * 1.5) }}>
+    <div style={{ position: 'absolute', left: 0, top: arriba ? 10 - (1 - k) * 110 : alto - 88 + (1 - k) * 100, width: ancho, height: 88, opacity: clamp(k * 1.5) }}>
       <div style={{ position: 'absolute', left: M - 26, top: 34, width: ancho - 2 * M + 52, height: H, background: 'rgba(235,226,207,.94)', boxShadow: '0 2px 6px rgba(0,0,0,.5)' }} />
       <svg width={ancho} height={88} style={{ position: 'absolute', left: 0, top: 0 }}>
         <line x1={M} x2={ancho - M} y1={34 + H - 9} y2={34 + H - 9} stroke={TINTA} strokeWidth={2} opacity={0.75} />

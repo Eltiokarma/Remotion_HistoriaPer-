@@ -1,6 +1,7 @@
 """Muestra 20 · constructor: de `plan.json` + `linea.json` + la voz ya grabada del Ep. 1 a `tiempos.json`.
 
-Desde historia/:  python3 laboratorio/muestras/20-linea-de-tiempo/construir.py
+Desde historia/:  python3 laboratorio/muestras/20-linea-de-tiempo/construir.py          (versión A)
+                  python3 laboratorio/muestras/20-linea-de-tiempo/construir.py --b      (pasada B: plan-b, linea-b → tiempos-b)
                   python3 laboratorio/muestras/20-linea-de-tiempo/construir.py --probar-falla   (debe fallar: es la prueba)
 
 Aplica la regla «nada entra antes de ser nombrado» (DIRECCION_EXPEDIENTE §17.3) con `scripts/expediente_lib.py`:
@@ -19,8 +20,10 @@ HISTORIA = AQUI.parents[2]
 sys.path.insert(0, str(HISTORIA / 'scripts'))
 import expediente_lib as X  # noqa: E402
 
-plan = json.loads((AQUI / 'plan.json').read_text(encoding='utf-8'))
-linea = X.leer_linea(AQUI / 'linea.json')
+# pasada B: `--b` lee plan-b.json y linea-b.json y escribe tiempos-b.json
+SUF = '-b' if '--b' in sys.argv else ''
+plan = json.loads((AQUI / f'plan{SUF}.json').read_text(encoding='utf-8'))
+linea = X.leer_linea(AQUI / f'linea{SUF}.json')
 frases = json.loads((HISTORIA / 'videos' / plan['video'] / 'narracion_tiempos.json').read_text(encoding='utf-8'))
 palabras = json.loads((AQUI / 'voz_palabras.json').read_text(encoding='utf-8'))
 clips = {c['id']: c for c in plan['clips']}
@@ -65,7 +68,7 @@ salida = {
     'clips': plan['clips'], 'fin_voz': round(fin_voz, 3), 'en': en, 'anclas': anclas,
     'por_verificar': [{'id': h['id'], 'motivo': h.get('verificar') or 'sin fuente'} for h in X.hitos_por_verificar(linea)],
 }
-(AQUI / 'tiempos.json').write_text(json.dumps(salida, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+(AQUI / f'tiempos{SUF}.json').write_text(json.dumps(salida, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
 for pid, a in anclas.items():
     print(f"{pid:26s} «{a['ancla_voz']}» → {a['en_el_video']:6.2f} s ({a['metodo']}) · entra en {en[pid]:6.2f} s")
 for a in avisos:
