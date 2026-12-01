@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-11-30**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-11-30**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **29** · 🔄 en curso: **7** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **3** · ✖️ descartado: **1**
+✅ hecho: **31** · 🔄 en curso: **7** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **3** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -79,6 +79,8 @@ gantt
   Integrar los 16 diseños aprobados de VectorCraft conservando la animación :done, e1laminas, 2026-11-10, 1d
   Narración con la voz de ElevenLabs «Joder Jolines» (una toma por escena) :done, e1voz, 2026-11-10, 1d
   Ambientes y efectos reales (Freesound o ElevenLabs) :done, e1ambientes, 2026-11-10, 1d
+  Auditoría YouTube de 0·1 y 0·2 (títulos y completitud) :done, e1e2auditoriayoutube, 2026-12-01, 1d
+  Descargar los recursos gráficos de Higgsfield para 0·3 y 0·4 :done, e3e4recursoshiggsfield, 2026-12-01, 1d
 ```
 
 Sin fecha (20): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso).
@@ -413,6 +415,18 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-11-10
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md) · [scripts/generar_audio.py](historia/scripts/generar_audio.py)
+- [x] **Auditoría YouTube de 0·1 y 0·2 (títulos y completitud)** `e1e2-auditoria-youtube` — ✅ hecho
+  - Entregable: Una auditoría por video: qué falta para publicar, 10 títulos y 3 finalistas, gancho y retención, borrador de descripción.
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Con el skill experto-youtube. 0·1: listo para render, no para publicar (faltan título, miniatura, descripción, subtítulos y dos licencias). 0·2: sin locución ni escenas.json.
+  - Evidencia: [001-el-hombre/auditoria_youtube_2026-12-01.md](historia/videos/001-el-hombre/auditoria_youtube_2026-12-01.md) · [002-la-deuda-defraudada/auditoria_youtube_2026-12-01.md](historia/videos/002-la-deuda-defraudada/auditoria_youtube_2026-12-01.md)
+- [x] **Descargar los recursos gráficos de Higgsfield para 0·3 y 0·4** `e3e4-recursos-higgsfield` — ✅ hecho
+  - Entregable: 35 PNG fuera de git (6 para 0·3, 29 para 0·4) y su inventario con id, prompt y uso previsto.
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Asignación por lectura del prompt contra diagnostico.md §4; las «probables» las confirma Gerson. Licencia de Higgsfield pendiente de registrar en fuentes.md.
+  - Evidencia: [003-se-puede-medir/recursos_higgsfield.md](historia/videos/003-se-puede-medir/recursos_higgsfield.md) · [004-la-cuenta/recursos_higgsfield.md](historia/videos/004-la-cuenta/recursos_higgsfield.md)
 
 ### Episodio 0·2 · La deuda defraudada
 

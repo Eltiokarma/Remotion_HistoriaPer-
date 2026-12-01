@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -1454,6 +1454,56 @@
         "maquina": null
       },
       "nota": "513 páginas del PDF original (104–616); texto del libro impreso 105–615. Conversión automática revisada con controles de continuidad y tablas; ilustraciones referenciadas, no incrustadas. La extracción no implica revisión histórica de todo el contenido."
+    },
+    {
+      "id": "e1e2-auditoria-youtube",
+      "fase": "e1",
+      "titulo": "Auditoría YouTube de 0·1 y 0·2 (títulos y completitud)",
+      "entregable": "Una auditoría por video: qué falta para publicar, 10 títulos y 3 finalistas, gancho y retención, borrador de descripción.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/auditoria_youtube_2026-12-01.md",
+        "historia/videos/002-la-deuda-defraudada/auditoria_youtube_2026-12-01.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Con el skill experto-youtube. 0·1: listo para render, no para publicar (faltan título, miniatura, descripción, subtítulos y dos licencias). 0·2: sin locución ni escenas.json."
+    },
+    {
+      "id": "e3e4-recursos-higgsfield",
+      "fase": "e1",
+      "titulo": "Descargar los recursos gráficos de Higgsfield para 0·3 y 0·4",
+      "entregable": "35 PNG fuera de git (6 para 0·3, 29 para 0·4) y su inventario con id, prompt y uso previsto.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-se-puede-medir/recursos_higgsfield.md",
+        "historia/videos/004-la-cuenta/recursos_higgsfield.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Asignación por lectura del prompt contra diagnostico.md §4; las «probables» las confirma Gerson. Licencia de Higgsfield pendiente de registrar en fuentes.md."
     }
   ]
 }
