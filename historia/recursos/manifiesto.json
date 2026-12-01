@@ -86,6 +86,16 @@
       "bytes": 4457247,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/hojas/cuerpo-levita.png": {
+      "sha256": "32b1b51ae583f7a4b3b5901fa483c5a9e25756e87436994bbc2949386f61a933",
+      "bytes": 5847739,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/hojas/cuervo-hoja-moneda.png": {
+      "sha256": "249ea96a0b643ee0c28f2d140cec9f69ae0c68f7f348fecc74fcb768b74cedca",
+      "bytes": 3890978,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/hojas/papeles-hoja-v1.png": {
       "sha256": "21167cf4f3cad21e05105069d487f024b4d12ae4edee6c0a052b7ca2e7feb33f",
       "bytes": 4555916,
@@ -114,6 +124,11 @@
     "public/compartido/imagenes/expediente/hojas/recortes-hoja-3.png": {
       "sha256": "9f0d514be25d1ff2eb95cb8038dcb71b44255fb224d8629763b9645d881b34a1",
       "bytes": 9042702,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/hojas/recortes-hoja-ep2.png": {
+      "sha256": "717e4b6c369cb06eb182a93999ad1190c3e9463ad7ff25b0680d04f975116df9",
+      "bytes": 8718519,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/mascotas/cuervo-hoja-2.png": {
@@ -246,6 +261,11 @@
       "bytes": 651783,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-picotea-moneda.png": {
+      "sha256": "5a3e5b655f521dac1ba2ec86824d6761b5c5e4c9ed15c3d67f86ae2974090a85",
+      "bytes": 1096056,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-posado-v1.png": {
       "sha256": "b2ec3a2e6e87011b1ef42fa1d36dafef943c25b63113a75206ae85085e9495ac",
       "bytes": 707529,
@@ -282,8 +302,8 @@
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-vuela-moneda.png": {
-      "sha256": "cdd606767a9f83ea9502740d4382531840df8390729fa1fa0d92c77c10e7e708",
-      "bytes": 969139,
+      "sha256": "267b4e1d19cb16c40f491c293d42b57ae7114cb6a901983d7fb5c4149f5173d7",
+      "bytes": 1812663,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/mascotas/cuervo/galleta.png": {
@@ -446,9 +466,19 @@
       "bytes": 1761974,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/recortes/bono-londres.png": {
+      "sha256": "736b1cdbffdc19817305c0477be7df82bd8b552a4c2f54485df817c1cbf20aa4",
+      "bytes": 2619307,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/recortes/cadena-oro.png": {
       "sha256": "a1af99bf2d8d9961ef8b41eb7dfd7f21d500fcdc1afdef3182f0eb962af60654",
       "bytes": 992810,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/cuerpo-levita.png": {
+      "sha256": "3b2e0019de13a1b18b68886ac4e5b36411d8777364c4f62b603ced324d51fd3e",
+      "bytes": 5585628,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/recortes/exclamacion.png": {
@@ -491,6 +521,11 @@
       "bytes": 3147879,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/recortes/papeles-deuda.png": {
+      "sha256": "b392e4427beea7ed04735b56d4c5bded6fb84dcb21f2666da440a690a6df6be0",
+      "bytes": 2058244,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/recortes/plata-pina-cono.png": {
       "sha256": "a1a7594a6d712516a0bd724fa4bc28227df30d72166a69a859998fb95ea7fae1",
       "bytes": 1943157,
@@ -506,6 +541,11 @@
       "bytes": 1533634,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/recortes/saco-guano.png": {
+      "sha256": "d17d3cdb2a604b82c41ad8962af87797496e28825fc22f3cfa82ccdc425c47f0",
+      "bytes": 1469260,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/recortes/sello-lacre-v1.png": {
       "sha256": "75e8237cbcd7fd85be873b594b64fd1ec36a364ae592b1cca0c8fe6defee8b41",
       "bytes": 1417137,
@@ -514,6 +554,11 @@
     "public/compartido/imagenes/expediente/recortes/sello-lacre.png": {
       "sha256": "5f3b4e35a357e7cbd19a05c887ce858f2d7d81d47f395afd47deca06cbb48417",
       "bytes": 1387039,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/sobre-apreton.png": {
+      "sha256": "e559d66894b7cff27d4805e6300afe8647b51e5465e9a58a698cea25d749c5d5",
+      "bytes": 1802686,
       "subido": "2026-12-01"
     },
     "public/videos/001-el-hombre/imagenes/higgsfield/bg-andes.png": {
@@ -825,6 +870,11 @@
       "sha256": "ffe189a87753108c61fad548a63c475ba99a4e674db0364dff28f16367010f84",
       "bytes": 3159583,
       "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mapa-ruta-1825.png": {
+      "sha256": "172b6981b4da1a797ab5c98ca1954efbb6f0b1a3a19d07ec6be5531675845173",
+      "bytes": 9453814,
+      "subido": "2026-12-01"
     },
     "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png": {
       "sha256": "8a0c0536df0bc969fc7ab5e32424b7754bb36048ecb0a2d9494a08a95600a0c7",

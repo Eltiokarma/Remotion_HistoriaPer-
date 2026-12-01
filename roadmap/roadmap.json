@@ -2059,7 +2059,7 @@
       "fase": "e2",
       "titulo": "Ep. 2 Saqueo patriota: animatic A2 con el corcho como eje (guion v4), toma 0 de s09 regrabada y recursos del expediente",
       "entregable": "historia/videos/002-saqueo-patriota/revision_A2_2026-12-01.md + animatic_construir.py, escenas.json, narracion_construir.py, musica_construir.py, recursos_A2.py, subtitulos.es.srt",
-      "estado": "en_curso",
+      "estado": "hecho",
       "depende_de": [
         "e2c-saqueo-voz-animatic-a1",
         "expediente-manuscritos",
@@ -2068,7 +2068,7 @@
       "prevista": null,
       "real": {
         "inicio": "2026-12-01",
-        "fin": null
+        "fin": "2026-12-01"
       },
       "bloqueo": null,
       "evidencia": [
@@ -2080,9 +2080,10 @@
       "tiempo": {
         "humano_min": null,
         "agente": null,
-        "render_s": null,
+        "render_s": 6033,
         "maquina": "contenedor"
-      }
+      },
+      "nota": "Animatic A2 de 798,3 s (13:18,3, ffprobe) a escala 0,5 (historia/out/ep2-a2.mp4, fuera de git). Render medido: 4708 s el completo (concurrency 4) + 1325 s para rehacer la ESC 9 tras corregir dos tramos en negro (+93 s de unión con ffmpeg). Voz: solo la toma 0 de s09 regenerada (eleven_v4); s00–s08 sin cambios y 28 pausas alargadas resueltas en el montaje (voz_respiros, 62,0 s). Higgsfield: 8 créditos medidos (677 → 669). Corcho de 87 piezas, 54 flechas, 8 actas, 4 hilos crudos. Falta: visto bueno de Gerson; subir recursos a R2; pendientes_compartidos_A2.md."
     },
     {
       "id": "serie-direccion-expediente",

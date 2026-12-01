@@ -1219,7 +1219,8 @@ MASCOTAS += [("s07", "gato", round(cin7 + 1.2, 1), round(cin7 + 2.6, 1), ["sorpr
 # ═════════ armado de cada escena ═════════
 A1 = {"s00": s00, "s01": s01, "s02": s02, "s03": s03, "s04": s04, "s05": s05, "s06": s06, "s07": s07, "s08": s08, "s09": s09}
 # s09: el libro mayor CASO / CASTIGO del A1 (g9e) lo reemplaza la lluvia de sellos en la fila de actas del corcho
-A1["s09"]["capas"] = celdas(g9a, g9b, g9c, g9d, [], g9f) + [c for c in s09["capas"] if c.get("fija")]
+_fuera = {id(c) for c in g9e}   # las capas de g9e ya están movidas a su celda (mover cambia en el lugar): se quitan, no se vuelven a mover
+A1["s09"]["capas"] = [c for c in s09["capas"] if id(c) not in _fuera]
 ES_SALIDA = lambda c: c["x"] > 2000 * BASE - 1000   # noqa: E731
 
 
