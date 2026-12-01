@@ -343,3 +343,137 @@ nuevas de la muestra 18 (CONTINÚA, acta abierta, sello de dos pasos, flecha acu
 tallas de exageración). **Por episodio**: el cuervo presente en cada vuelta al corcho; de 3 a 5 reacciones cortas;
 1 o 2 respiros (gesto tierno y después travesura, ~5 s); 1 sorpresa del gato sobre ocre. En total, no más de unos
 12 s agregados. Cada aparición declara su función de tono: mantiene, potencia o relaja.
+
+## 17. Dirección v2: la línea de tiempo (Gerson, 2026-12-01, tras ver el Ep. 1 A3 y el Ep. 2 A2)
+
+Gerson vio los dos animatics: «en general están bien, sin embargo hay que hacer correcciones importantes». Esta
+sección **manda sobre las anteriores** donde choquen (sobre todo §1, §2 y §16). Todo lo de abajo es encargo suyo; lo
+marcado *propuesta* es cómo se resuelve y se confirma en la muestra 20.
+
+### 17.1 El diagnóstico (qué falló)
+
+- Todo en un solo corcho: flechas superpuestas, información dispersa, texto que no entra en su pieza. Nutritivo, pero
+  uno se pierde.
+- Piezas que entran **antes** de que la voz las nombre (los corregidores, Ep. 1).
+- Transiciones que se sienten «presentación de PowerPoint»; tampoco debe parecer Prezi.
+- Mascotas escasas y sin arco.
+- Al abrir un acta no se distingue quién robó y quién denunció.
+- Pocas imágenes por tema (una hacienda, un barco); poca vida de collage.
+- Explicaciones que quedan al aire (quinto real, plata piña) y arranques sin contexto (Ep. 2: la guerra de
+  independencia sin fecha ni marco).
+
+### 17.2 La línea de tiempo es la columna del video
+
+- El video se ordena sobre una **línea de tiempo** con fechas; cada suceso se ubica en su año y **desde ahí** salen las
+  flechas. Las flechas pueden ser largas (la línea corre décadas). No todo tiene que estar en cámara: lo que no toca
+  queda lejos del foco, **mientras no sea desorden**.
+- La línea se dibuja y se muestra **casi todo el video**: lleva de la mano al espectador por la historia temporal.
+- *Propuesta de forma*: dos presencias de la misma línea.
+  1. **Riel en el mundo**: una cinta horizontal dentro del corcho, con marcas por década y año; las piezas cuelgan
+     arriba y abajo de su fecha. La cámara viaja por el riel.
+  2. **Riel de cuadro**: cuando la cámara sale a una foto, un mapa o una escena, queda una tira fina en el borde
+     inferior con el tramo del episodio y un cursor en el año del que se habla. Nunca desaparece más de un plano.
+- *Propuesta de datos* (`videos/<ep>/linea.json`, fuente única; el animatic la lee):
+  ```json
+  { "desde": 1560, "hasta": 1821, "px_por_ano": 60,
+    "tramos": [{ "id": "t1", "desde": 1560, "hasta": 1650, "titulo": "…" }],
+    "hitos": [{ "id": "h-ulloa-1758", "fecha": "1758", "hasta": null, "carril": "arriba|abajo",
+                "piezas": ["ulloa"], "ancla_voz": "frase exacta de la narración", "fuente": "Quiroz p. …" }] }
+  ```
+  Un hito sin `fuente` o con fecha dudosa lleva `[VERIFICAR]` y no entra a un render final. Duraciones (un cargo de
+  1761 a 1776) se dibujan como barra sobre el riel, no como punto.
+- **Corcho más grande o infinito**: se hace por programación (*propuesta*: textura de corcho en mosaico sin costura y
+  mundo de ancho libre; solo se dibuja lo que cae cerca de la cámara, que además abarata el render). Higgsfield queda
+  para texturas y detalles, no para el tablero entero.
+
+### 17.3 Orden, foco y limpieza
+
+- **Nada entra antes de ser nombrado.** Una pieza entra en la palabra que la nombra o hasta medio segundo después.
+  *Propuesta*: cada pieza declara su `ancla_voz` y el constructor falla si su entrada cae antes del ancla.
+- Las flechas que no se usan **bajan de opacidad o se van**; solo la relación de la que se habla está encendida.
+  Rótulos de flechas viejas: ocultos fuera de la zona encendida (resuelve el pendiente 7 del A2).
+- Los **adornos alrededor de los personajes** que no informan, fuera.
+- Ningún texto fuera de su pieza: si no entra, se acorta con el escribano o la pieza crece.
+
+### 17.4 Dos bandos, dos colores
+
+- Al abrir un expediente tiene que verse de inmediato si es de alguien que **robó** o de alguien que **denunció o
+  cuidó**. Gerson sabe que es una generalización y la acepta porque agrupa.
+- Dos colores opuestos, psicológicamente claros (rojo y azul u otros): *propuesta* **almagre** (el rojo teñido de
+  marrón de §14) para investigados y **azul añil** para denunciantes, distinto del ultramar del gato. Va en el marco de
+  la foto, la pestaña y la cabecera del acta, y se repite con una señal que no dependa del color (forma de la pestaña
+  y palabra: INVESTIGADO / DENUNCIÓ). El que hizo las dos cosas lleva marco partido. La muestra 20 comprueba el par
+  con la skill teoria-del-color (contraste y daltonismo).
+- El bando sale del reparto (`expediente/reparto.json`) y **solo** con respaldo del libro; sin respaldo, sin color.
+
+### 17.5 Collage animado de verdad: más imágenes, cámara y profundidad
+
+- **Más recursos, sin tope chico de créditos**: Gerson libera el gasto en Higgsfield («no tienes que limitarte») y en
+  ElevenLabs. Se sigue avisando el costo antes de cada tanda grande.
+- **Varias imágenes por mención**: si se habla de haciendas, varias haciendas; si de barcos, cada uno el suyo: de
+  contrabando, mercante, español, francés, inglés, con **bandera** cuando se pueda. Las banderas son de época y se
+  verifican antes de generar (`[VERIFICAR]`: pabellón español anterior y posterior a 1785, francés, británico).
+- **Es un collage en un escenario**: se quitan fondos, se recortan personajes de una imagen general y se les da
+  movimiento por capas. Para eso se generan imágenes **más grandes** (para paneos y zoom sin pixelar) y otras chicas;
+  hay acercamientos, alejamientos y paneos.
+- **Cámara con profundidad**: sí se puede en Remotion (perspectiva de CSS en 3D con punto de fuga animable, o React
+  Three Fiber como en la muestra 04). Se usa para separar capas en Z, mover el punto focal y hacer que algo **salga
+  del marco** de su foto hacia el espectador. Con medida: el desenfoque por capa encarece el render.
+- **Sombras**: se corrigen. Una sola luz para todo el tablero; sombra de contacto y sombra arrojada según la altura
+  de la pieza; al levantarse una pieza su sombra se separa y se ablanda.
+- **Transiciones**: prohibido el deslizar-y-fundir de diapositiva. Catálogo *propuesto*: entrar por zoom a una foto que
+  cobra vida (capas con paralaje), corte por coincidencia de forma, viaje por el riel de fechas, un objeto que cruza y
+  tapa, y cambio de foco entre capas. Cada episodio alterna; ninguna se repite tres veces seguidas.
+
+### 17.6 Mascotas: más presencia y un arco
+
+- Aparecen **más** (se levanta el tope de ~12 s de §16; *propuesta*: de 8 a 12 apariciones por episodio) y son
+  **consecuentes consigo mismas**, en tres escalones:
+  1. **Roban poquito** (el pescado, la galleta): son pícaros chicos.
+  2. **Se impresionan** cuando el robo es grande y **nos roban a nosotros**.
+  3. **Exageración total** cuando algo no cuadra: el ascenso del que robó, o el robo del que debía cuidar.
+- El escalón de cada aparición se anota en el guion y no se salta el orden dentro del episodio.
+
+### 17.7 Caricatura: más utilería y expresiones
+
+- **Más utilería de ladrón** (regla de época de §11: solo a quien el libro atribuye responsabilidad): varios tipos de
+  cadenas de oro, **relojes de oro**, más lentes, **gorra de rapero**, **fajos de billetes verdes** de historieta
+  estilo Vox, y **puros de mafioso** cuando dos partes negocian.
+- **Expresiones por personaje**: el mismo rostro con variantes (furioso, mañoso, cerrando un trato). Ejemplo de
+  Gerson: el virrey Amat furioso cuando no le pagan un soborno, o con cara de mafioso al hacer un trato. Cada
+  expresión se apoya en un hecho del libro (si la fuente no cuenta el enojo, no se dibuja) y lleva la marca
+  RECREACIÓN como las demás.
+
+### 17.8 Guion: empezar desde ahí
+
+- Se **vuelve al guion** para dar tiempo a animar: más aire en las escenas que lo piden, y nuevas tomas de voz donde
+  haga falta (ElevenLabs liberado).
+- **Explicaciones**: revisar las que quedan al aire. Ep. 1: el **quinto real** y la **plata piña** (qué es, por qué
+  importa que saliera sin quintar, y que el mercurio se recupera al calentar la amalgama). Se entendía el fondo, no
+  el mecanismo.
+- **Ganchos entre episodios**: cuidar el enlace con el anterior y con el siguiente. Ep. 2 arranca con la guerra de
+  independencia **sin contexto**: hace falta una frase de marco (cuándo empieza, quién llega, quién es depuesto).
+- Todo texto, de voz o de pantalla, sigue pasando por el escribano.
+
+### 17.9 Para quien continúe (otro modelo u otra sesión)
+
+Gerson pide dejar esquemas e indicios para que el trabajo se pueda retomar con coherencia. Por eso: los datos mandan
+sobre el código (`linea.json`, `reparto.json`, `escenas.json`), cada decisión queda en este archivo con su fecha, y
+cada episodio lleva su lista de planos y recursos antes de generar nada.
+
+## 18. Orden de trabajo de la v2
+
+| Paso | Qué | Sale | Depende de |
+|---|---|---|---|
+| 1 | Anotar la dirección (esta §17) | este archivo | hecho |
+| 2a | **Muestra 20 · línea de tiempo**: riel en el mundo y de cuadro, corcho sin fin, dos bandos, cámara con profundidad y salida de marco, sombras, tres transiciones, arco de mascotas, utilería y expresiones, sobre ~40 s reales del Ep. 1 | `laboratorio/muestras/20-linea-de-tiempo/` + video corto | 1 |
+| 2b | **Guion Ep. 1 v4**: explicaciones (quinto, piña), aire para animar, escalones de mascotas, `linea.json`, lista de planos y recursos | `005…/guion-v4.md`, `linea.json`, `planos_v4.md` | 1 |
+| 2c | **Guion Ep. 2 v5**: marco de la guerra, ganchos, lo mismo que 2b | `002…/guion-v5.md`, `linea.json`, `planos_v5.md` | 1 |
+| 3 | Gerson ve la muestra 20 y lee los cambios de guion | visto bueno | 2a–2c |
+| 4 | Generar recursos por lista (aviso de créditos por tanda), subir a R2 | imágenes + `fuentes.md` | 3 |
+| 5 | Voz nueva de lo que cambió | tomas + tiempos | 3 |
+| 6 | Animatic Ep. 1 A4, después Ep. 2 A3. **Un render a la vez**; correcciones por escena, render completo una vez | `out/…` + informe | 4, 5 |
+| 7 | Ep. 3 y Ep. 4 nacen ya con la v2 | — | 6 |
+
+2a, 2b y 2c corren a la vez porque no tocan los mismos archivos: 2a es dueño de `src/` y del laboratorio; 2b y 2c
+solo escriben en la carpeta de su episodio.
