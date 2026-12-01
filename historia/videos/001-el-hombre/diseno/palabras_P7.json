@@ -1,0 +1,1007 @@
+{
+"nota": "Inicio y fin de cada palabra en la toma de voz (voz/sNN.mp3), medidos con faster-whisper (modelo small, int8, CPU) el 2026-12-01 para la revisión P7. Las cifras vienen en dígitos porque así las transcribe whisper; los nombres propios pueden venir mal escritos (Brodell = Braudel).",
+"s00": [
+{
+"p": "Desde",
+"desde": 0.0,
+"hasta": 0.4
+},
+{
+"p": "1820,",
+"desde": 0.4,
+"hasta": 1.46
+},
+{
+"p": "la",
+"desde": 2.08,
+"hasta": 2.16
+},
+{
+"p": "corrupción",
+"desde": 2.16,
+"hasta": 2.64
+},
+{
+"p": "le",
+"desde": 2.64,
+"hasta": 2.78
+},
+{
+"p": "costó",
+"desde": 2.78,
+"hasta": 3.08
+},
+{
+"p": "al",
+"desde": 3.08,
+"hasta": 3.18
+},
+{
+"p": "Perú",
+"desde": 3.18,
+"hasta": 3.52
+},
+{
+"p": "en",
+"desde": 3.52,
+"hasta": 3.8
+},
+{
+"p": "promedio",
+"desde": 3.8,
+"hasta": 4.44
+},
+{
+"p": "entre",
+"desde": 4.44,
+"hasta": 4.96
+},
+{
+"p": "el",
+"desde": 4.96,
+"hasta": 5.16
+},
+{
+"p": "3",
+"desde": 5.16,
+"hasta": 5.38
+},
+{
+"p": "y",
+"desde": 5.38,
+"hasta": 5.66
+},
+{
+"p": "el",
+"desde": 5.66,
+"hasta": 5.78
+},
+{
+"p": "4",
+"desde": 5.78,
+"hasta": 6.08
+},
+{
+"p": "%",
+"desde": 6.08,
+"hasta": 6.54
+},
+{
+"p": "de",
+"desde": 6.54,
+"hasta": 6.86
+},
+{
+"p": "todo",
+"desde": 6.86,
+"hasta": 7.16
+},
+{
+"p": "lo",
+"desde": 7.16,
+"hasta": 7.34
+},
+{
+"p": "que",
+"desde": 7.34,
+"hasta": 7.46
+},
+{
+"p": "producía.",
+"desde": 7.46,
+"hasta": 8.02
+},
+{
+"p": "Medida",
+"desde": 8.94,
+"hasta": 9.36
+},
+{
+"p": "contra",
+"desde": 9.36,
+"hasta": 9.6
+},
+{
+"p": "el",
+"desde": 9.6,
+"hasta": 9.76
+},
+{
+"p": "presupuesto,",
+"desde": 9.76,
+"hasta": 10.44
+},
+{
+"p": "equivale",
+"desde": 10.66,
+"hasta": 11.12
+},
+{
+"p": "a",
+"desde": 11.12,
+"hasta": 11.26
+},
+{
+"p": "3",
+"desde": 11.26,
+"hasta": 11.54
+},
+{
+"p": "o",
+"desde": 11.54,
+"hasta": 11.78
+},
+{
+"p": "4",
+"desde": 11.78,
+"hasta": 12.2
+},
+{
+"p": "de",
+"desde": 12.2,
+"hasta": 12.36
+},
+{
+"p": "cada",
+"desde": 12.36,
+"hasta": 12.54
+},
+{
+"p": "10",
+"desde": 12.54,
+"hasta": 12.9
+},
+{
+"p": "soles",
+"desde": 12.9,
+"hasta": 13.32
+},
+{
+"p": "que",
+"desde": 13.32,
+"hasta": 13.44
+},
+{
+"p": "gastaba",
+"desde": 13.44,
+"hasta": 13.84
+},
+{
+"p": "el",
+"desde": 13.84,
+"hasta": 13.94
+},
+{
+"p": "Estado.",
+"desde": 13.94,
+"hasta": 14.28
+},
+{
+"p": "No",
+"desde": 15.38,
+"hasta": 15.66
+},
+{
+"p": "hablamos",
+"desde": 15.66,
+"hasta": 15.96
+},
+{
+"p": "de",
+"desde": 15.96,
+"hasta": 16.12
+},
+{
+"p": "casos",
+"desde": 16.12,
+"hasta": 16.3
+},
+{
+"p": "aislados,",
+"desde": 16.3,
+"hasta": 16.88
+},
+{
+"p": "sino",
+"desde": 17.16,
+"hasta": 17.4
+},
+{
+"p": "de",
+"desde": 17.4,
+"hasta": 17.56
+},
+{
+"p": "un",
+"desde": 17.56,
+"hasta": 17.62
+},
+{
+"p": "sistema",
+"desde": 17.62,
+"hasta": 18.06
+},
+{
+"p": "que",
+"desde": 18.06,
+"hasta": 18.28
+},
+{
+"p": "viene",
+"desde": 18.28,
+"hasta": 18.56
+},
+{
+"p": "desde",
+"desde": 18.56,
+"hasta": 18.8
+},
+{
+"p": "la",
+"desde": 18.8,
+"hasta": 18.98
+},
+{
+"p": "colonia.",
+"desde": 18.98,
+"hasta": 19.46
+},
+{
+"p": "Esa",
+"desde": 20.58,
+"hasta": 20.86
+},
+{
+"p": "cuenta",
+"desde": 20.86,
+"hasta": 21.14
+},
+{
+"p": "la",
+"desde": 21.14,
+"hasta": 21.36
+},
+{
+"p": "hizo",
+"desde": 21.36,
+"hasta": 21.54
+},
+{
+"p": "un",
+"desde": 21.54,
+"hasta": 21.66
+},
+{
+"p": "historiador",
+"desde": 21.66,
+"hasta": 22.08
+},
+{
+"p": "limeño",
+"desde": 22.08,
+"hasta": 22.6
+},
+{
+"p": "y",
+"desde": 22.6,
+"hasta": 23.14
+},
+{
+"p": "no",
+"desde": 23.14,
+"hasta": 23.28
+},
+{
+"p": "llegó",
+"desde": 23.28,
+"hasta": 23.48
+},
+{
+"p": "a",
+"desde": 23.48,
+"hasta": 23.6
+},
+{
+"p": "ver",
+"desde": 23.6,
+"hasta": 23.72
+},
+{
+"p": "su",
+"desde": 23.72,
+"hasta": 23.86
+},
+{
+"p": "libro",
+"desde": 23.86,
+"hasta": 24.08
+},
+{
+"p": "en",
+"desde": 24.08,
+"hasta": 24.24
+},
+{
+"p": "español.",
+"desde": 24.24,
+"hasta": 24.46
+}
+],
+"s04": [
+{
+"p": "Casi",
+"desde": 0.0,
+"hasta": 0.52
+},
+{
+"p": "con",
+"desde": 0.52,
+"hasta": 0.72
+},
+{
+"p": "seguridad",
+"desde": 0.72,
+"hasta": 1.16
+},
+{
+"p": "fue",
+"desde": 1.16,
+"hasta": 1.58
+},
+{
+"p": "en",
+"desde": 1.58,
+"hasta": 1.74
+},
+{
+"p": "un",
+"desde": 1.74,
+"hasta": 1.84
+},
+{
+"p": "curso",
+"desde": 1.84,
+"hasta": 2.1
+},
+{
+"p": "de",
+"desde": 2.1,
+"hasta": 2.28
+},
+{
+"p": "Franklin",
+"desde": 2.28,
+"hasta": 2.64
+},
+{
+"p": "Peace",
+"desde": 2.64,
+"hasta": 3.12
+},
+{
+"p": "donde",
+"desde": 3.12,
+"hasta": 3.42
+},
+{
+"p": "leyó",
+"desde": 3.42,
+"hasta": 3.8
+},
+{
+"p": "por",
+"desde": 3.8,
+"hasta": 3.94
+},
+{
+"p": "primera",
+"desde": 3.94,
+"hasta": 4.32
+},
+{
+"p": "vez",
+"desde": 4.32,
+"hasta": 4.62
+},
+{
+"p": "a",
+"desde": 4.62,
+"hasta": 4.84
+},
+{
+"p": "Fernan",
+"desde": 4.84,
+"hasta": 5.2
+},
+{
+"p": "Brodell,",
+"desde": 5.2,
+"hasta": 5.76
+},
+{
+"p": "un",
+"desde": 6.1,
+"hasta": 6.2
+},
+{
+"p": "historiador",
+"desde": 6.2,
+"hasta": 6.6
+},
+{
+"p": "francés.",
+"desde": 6.6,
+"hasta": 7.32
+},
+{
+"p": "Ese",
+"desde": 8.02,
+"hasta": 8.34
+},
+{
+"p": "autor",
+"desde": 8.34,
+"hasta": 8.62
+},
+{
+"p": "sostenía",
+"desde": 8.62,
+"hasta": 9.24
+},
+{
+"p": "que",
+"desde": 9.24,
+"hasta": 9.4
+},
+{
+"p": "la",
+"desde": 9.4,
+"hasta": 9.5
+},
+{
+"p": "historia",
+"desde": 9.5,
+"hasta": 9.84
+},
+{
+"p": "no",
+"desde": 9.84,
+"hasta": 10.16
+},
+{
+"p": "corre",
+"desde": 10.16,
+"hasta": 10.54
+},
+{
+"p": "a",
+"desde": 10.54,
+"hasta": 10.7
+},
+{
+"p": "una",
+"desde": 10.7,
+"hasta": 10.84
+},
+{
+"p": "sola",
+"desde": 10.84,
+"hasta": 11.08
+},
+{
+"p": "velocidad.",
+"desde": 11.08,
+"hasta": 11.6
+},
+{
+"p": "Arriba",
+"desde": 12.16,
+"hasta": 12.54
+},
+{
+"p": "van",
+"desde": 12.54,
+"hasta": 12.7
+},
+{
+"p": "los",
+"desde": 12.7,
+"hasta": 12.84
+},
+{
+"p": "acontecimientos,",
+"desde": 12.84,
+"hasta": 13.64
+},
+{
+"p": "los",
+"desde": 14.2,
+"hasta": 14.28
+},
+{
+"p": "gobiernos,",
+"desde": 14.28,
+"hasta": 14.96
+},
+{
+"p": "las",
+"desde": 15.28,
+"hasta": 15.38
+},
+{
+"p": "guerras,",
+"desde": 15.38,
+"hasta": 15.86
+},
+{
+"p": "las",
+"desde": 16.24,
+"hasta": 16.34
+},
+{
+"p": "noticias.",
+"desde": 16.34,
+"hasta": 16.84
+},
+{
+"p": "Se",
+"desde": 17.28,
+"hasta": 17.48
+},
+{
+"p": "mueven",
+"desde": 17.48,
+"hasta": 17.72
+},
+{
+"p": "rápido,",
+"desde": 17.72,
+"hasta": 18.18
+},
+{
+"p": "como",
+"desde": 18.56,
+"hasta": 18.8
+},
+{
+"p": "las",
+"desde": 18.8,
+"hasta": 18.98
+},
+{
+"p": "olas.",
+"desde": 18.98,
+"hasta": 19.4
+},
+{
+"p": "Debajo",
+"desde": 20.4,
+"hasta": 20.9
+},
+{
+"p": "avanzan",
+"desde": 20.9,
+"hasta": 21.46
+},
+{
+"p": "la",
+"desde": 21.46,
+"hasta": 21.58
+},
+{
+"p": "economía",
+"desde": 21.58,
+"hasta": 22.2
+},
+{
+"p": "y",
+"desde": 22.2,
+"hasta": 22.3
+},
+{
+"p": "la",
+"desde": 22.3,
+"hasta": 22.4
+},
+{
+"p": "sociedad",
+"desde": 22.4,
+"hasta": 22.88
+},
+{
+"p": "a",
+"desde": 22.88,
+"hasta": 23.46
+},
+{
+"p": "un",
+"desde": 23.46,
+"hasta": 23.56
+},
+{
+"p": "paso",
+"desde": 23.56,
+"hasta": 23.78
+},
+{
+"p": "más",
+"desde": 23.78,
+"hasta": 24.06
+},
+{
+"p": "lento.",
+"desde": 24.06,
+"hasta": 24.44
+},
+{
+"p": "Y",
+"desde": 25.1,
+"hasta": 25.56
+},
+{
+"p": "en",
+"desde": 25.56,
+"hasta": 25.66
+},
+{
+"p": "el",
+"desde": 25.66,
+"hasta": 25.78
+},
+{
+"p": "fondo",
+"desde": 25.78,
+"hasta": 26.18
+},
+{
+"p": "está",
+"desde": 26.18,
+"hasta": 26.58
+},
+{
+"p": "la",
+"desde": 26.58,
+"hasta": 26.7
+},
+{
+"p": "relación",
+"desde": 26.7,
+"hasta": 27.1
+},
+{
+"p": "del",
+"desde": 27.1,
+"hasta": 27.3
+},
+{
+"p": "hombre",
+"desde": 27.3,
+"hasta": 27.6
+},
+{
+"p": "con",
+"desde": 27.6,
+"hasta": 27.82
+},
+{
+"p": "su",
+"desde": 27.82,
+"hasta": 27.96
+},
+{
+"p": "medio,",
+"desde": 27.96,
+"hasta": 28.26
+},
+{
+"p": "la",
+"desde": 28.84,
+"hasta": 28.88
+},
+{
+"p": "tierra,",
+"desde": 28.88,
+"hasta": 29.24
+},
+{
+"p": "el",
+"desde": 29.76,
+"hasta": 29.82
+},
+{
+"p": "clima.",
+"desde": 29.82,
+"hasta": 30.22
+},
+{
+"p": "Eso",
+"desde": 30.66,
+"hasta": 30.86
+},
+{
+"p": "casi",
+"desde": 30.86,
+"hasta": 31.28
+},
+{
+"p": "no",
+"desde": 31.28,
+"hasta": 31.52
+},
+{
+"p": "se",
+"desde": 31.52,
+"hasta": 31.66
+},
+{
+"p": "mueve.",
+"desde": 31.66,
+"hasta": 32.02
+},
+{
+"p": "Brodell",
+"desde": 33.46,
+"hasta": 33.88
+},
+{
+"p": "le",
+"desde": 33.88,
+"hasta": 34.04
+},
+{
+"p": "dio",
+"desde": 34.04,
+"hasta": 34.18
+},
+{
+"p": "un",
+"desde": 34.18,
+"hasta": 34.3
+},
+{
+"p": "nombre",
+"desde": 34.3,
+"hasta": 34.62
+},
+{
+"p": "a",
+"desde": 34.62,
+"hasta": 34.74
+},
+{
+"p": "ese",
+"desde": 34.74,
+"hasta": 34.88
+},
+{
+"p": "tiempo",
+"desde": 34.88,
+"hasta": 35.18
+},
+{
+"p": "lento,",
+"desde": 35.18,
+"hasta": 35.58
+},
+{
+"p": "la",
+"desde": 36.12,
+"hasta": 36.24
+},
+{
+"p": "larga",
+"desde": 36.24,
+"hasta": 36.66
+},
+{
+"p": "duración.",
+"desde": 36.66,
+"hasta": 37.14
+},
+{
+"p": "Quiroz",
+"desde": 38.98,
+"hasta": 39.58
+},
+{
+"p": "se",
+"desde": 39.58,
+"hasta": 39.68
+},
+{
+"p": "quedó",
+"desde": 39.68,
+"hasta": 39.92
+},
+{
+"p": "con",
+"desde": 39.92,
+"hasta": 40.1
+},
+{
+"p": "esa",
+"desde": 40.1,
+"hasta": 40.24
+},
+{
+"p": "idea,",
+"desde": 40.24,
+"hasta": 40.54
+},
+{
+"p": "aprendió",
+"desde": 41.04,
+"hasta": 41.42
+},
+{
+"p": "a",
+"desde": 41.42,
+"hasta": 41.48
+},
+{
+"p": "mirar",
+"desde": 41.48,
+"hasta": 41.74
+},
+{
+"p": "lo",
+"desde": 41.74,
+"hasta": 41.86
+},
+{
+"p": "que",
+"desde": 41.86,
+"hasta": 41.98
+},
+{
+"p": "persiste,",
+"desde": 41.98,
+"hasta": 42.58
+},
+{
+"p": "como",
+"desde": 42.9,
+"hasta": 43.06
+},
+{
+"p": "las",
+"desde": 43.06,
+"hasta": 43.22
+},
+{
+"p": "estructuras",
+"desde": 43.22,
+"hasta": 43.76
+},
+{
+"p": "de",
+"desde": 43.76,
+"hasta": 43.92
+},
+{
+"p": "la",
+"desde": 43.92,
+"hasta": 44.0
+},
+{
+"p": "economía.",
+"desde": 44.0,
+"hasta": 44.5
+},
+{
+"p": "Hay",
+"desde": 45.48,
+"hasta": 45.62
+},
+{
+"p": "cosas",
+"desde": 45.62,
+"hasta": 45.86
+},
+{
+"p": "que",
+"desde": 45.86,
+"hasta": 46.1
+},
+{
+"p": "siguen",
+"desde": 46.1,
+"hasta": 46.4
+},
+{
+"p": "igual",
+"desde": 46.4,
+"hasta": 46.76
+},
+{
+"p": "aunque",
+"desde": 46.76,
+"hasta": 47.0
+},
+{
+"p": "cambien",
+"desde": 47.0,
+"hasta": 47.52
+},
+{
+"p": "los",
+"desde": 47.52,
+"hasta": 47.7
+},
+{
+"p": "gobiernos.",
+"desde": 47.7,
+"hasta": 48.22
+},
+{
+"p": "La",
+"desde": 49.58,
+"hasta": 49.88
+},
+{
+"p": "larga",
+"desde": 49.88,
+"hasta": 50.16
+},
+{
+"p": "duración",
+"desde": 50.16,
+"hasta": 50.66
+},
+{
+"p": "es",
+"desde": 50.66,
+"hasta": 51.08
+},
+{
+"p": "también",
+"desde": 51.08,
+"hasta": 51.32
+},
+{
+"p": "la",
+"desde": 51.32,
+"hasta": 51.5
+},
+{
+"p": "mirada",
+"desde": 51.5,
+"hasta": 51.9
+},
+{
+"p": "de",
+"desde": 51.9,
+"hasta": 52.06
+},
+{
+"p": "esta",
+"desde": 52.06,
+"hasta": 52.26
+},
+{
+"p": "serie.",
+"desde": 52.26,
+"hasta": 52.54
+}
+]
+}

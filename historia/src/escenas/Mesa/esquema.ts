@@ -26,14 +26,14 @@ const mueve = z.object({
 
 type CapaIn = {
   id?: string;
-  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz' | 'regla' | 'dispersion';
+  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz' | 'regla' | 'dispersion' | 'particulas';
   [k: string]: unknown;
 };
 
 export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
   z.object({
     id: z.string().optional(),
-    tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja', 'aves', 'luz', 'regla', 'dispersion']),
+    tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja', 'aves', 'luz', 'regla', 'dispersion', 'particulas']),
     /** Imagen: ruta en public/videos/<video>/ (o `compartido/...`). */
     src: z.string().optional(),
     x: z.number().default(960),
@@ -120,6 +120,17 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     deriva: z.object({ vx: z.number().default(8) }).optional(),
     /** Oleaje: franjas horizontales que se mecen desfasadas (amplitud en px, cuántas franjas, ciclos por segundo). */
     ondula: z.object({ amp: z.number().default(4), bandas: z.number().int().default(12), vel: z.number().default(0.25), fase: z.number().default(0.9) }).optional(),
+    /**
+     * Agua que se mueve de verdad (Prólogo P7, Braudel: «que se vea el movimiento del agua»). Cada franja horizontal de
+     * la imagen (en px de la capa, desde arriba) se ondula con su propio ruido y su propia velocidad: un filtro de
+     * desplazamiento sobre la imagen entera, sin copias ni máscaras. `vx` en px/s (cuánto corre el ruido), `fuerza` en
+     * px de desplazamiento, `frec` = [horizontal, vertical] del ruido; la franja despierta en `en` (tarda `dura`).
+     */
+    agua: z.array(z.object({
+      y0: z.number(), y1: z.number(), vx: z.number().default(20), fuerza: z.number().default(10),
+      frec: z.tuple([z.number(), z.number()]).default([0.01, 0.04]), octavas: z.number().int().default(2), suave: z.number().default(14),
+      en: z.number().default(0), dura: z.number().positive().default(1.2), semilla: z.number().default(3),
+    })).optional(),
     /** Plano en 3D, como en Photoshop: la capa se inclina en perspectiva (grados). */
     plano: z.object({ rx: z.number().default(0), ry: z.number().default(0), persp: z.number().default(1400) }).optional(),
     /**
@@ -143,6 +154,8 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     residuos: z.number().optional(),
     pendiente: z.number().default(0.55),
     ruido: z.number().default(0.16),
+    /** Partículas (lo que flota en el agua): `n` puntos que corren a `vel` px/s dentro de w × h, con una estela de largo `estela` segundos. */
+    estela: z.number().default(0),
     /** Aves: velocidad media (px/s, negativa vuela a la izquierda), tamaño y semilla; el área es x, y, w, h. */
     vel: z.number().default(40),
     semilla: z.number().default(7),

@@ -100,6 +100,72 @@ const Teselas: React.FC<{ src: string; w: number; h?: number; encuadre: string; 
   return <Img src={src} style={{ width: w, display: 'block', ...(h ? { height: h, objectFit: 'cover', objectPosition: pos } : {}) }} />;
 };
 
+/**
+ * Agua viva sobre una sola imagen: cada franja se desplaza con su ruido, que corre a su velocidad. El ruido se mueve
+ * corriendo el espacio del filtro (`translateX(d)`) y devolviendo la imagen (`translateX(-d)`): la imagen queda quieta y
+ * solo el agua se mueve. La franja sale de un `feFlood` con subregión, difuminado en vertical (el borde no corta).
+ */
+const AguaViva: React.FC<{ id: string; t: number; w: number; h: number; bandas: C[]; children: React.ReactNode }> = ({ id, t, w, h, bandas, children }) => {
+  let cuerpo = <>{children}</>;
+  const defs = bandas.map((b: C, i: number) => {
+    const d = t * b.vx;
+    const fuerza = b.fuerza * tramo(t, b.en, b.dura, 'natural');
+    const fid = `${id}-agua${i}`;
+    const pad = b.suave * 3;
+    cuerpo = (
+      <div style={{ transform: `translateX(${d}px)` }}>
+        <div style={{ filter: fuerza > 0.05 ? `url(#${fid})` : undefined }}>
+          <div style={{ transform: `translateX(${-d}px)` }}>{cuerpo}</div>
+        </div>
+      </div>
+    );
+    return (
+      <filter key={fid} id={fid} filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" x={-d - 40} y={-40} width={w + 80} height={h + 80} colorInterpolationFilters="sRGB">
+        <feFlood floodColor="#808080" result="gris" />
+        <feTurbulence type="fractalNoise" baseFrequency={`${b.frec[0]} ${b.frec[1]}`} numOctaves={b.octavas} seed={b.semilla}
+          x={-d - 40} y={b.y0 - pad} width={w + 80} height={b.y1 - b.y0 + 2 * pad} result="ruido0" />
+        <feColorMatrix in="ruido0" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0 1"
+          x={-d - 40} y={b.y0 - pad} width={w + 80} height={b.y1 - b.y0 + 2 * pad} result="ruido1" />
+        <feMerge result="ruido"><feMergeNode in="gris" /><feMergeNode in="ruido1" /></feMerge>
+        <feFlood floodColor="#000" result="negro" />
+        <feFlood floodColor="#fff" x={-d - 40} y={b.y0} width={w + 80} height={b.y1 - b.y0} result="blanco" />
+        <feMerge result="banda0"><feMergeNode in="negro" /><feMergeNode in="blanco" /></feMerge>
+        <feGaussianBlur in="banda0" stdDeviation={`0 ${b.suave}`} result="banda" />
+        <feComposite in="ruido" in2="banda" operator="arithmetic" k1={1} k2={0} k3={-0.5} k4={0.5} result="mapa" />
+        <feDisplacementMap in="SourceGraphic" in2="mapa" scale={fuerza} xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    );
+  });
+  return (
+    <div style={{ position: 'relative', width: w, height: h, overflow: 'hidden' }}>
+      <svg width={0} height={0} style={{ position: 'absolute' }}><defs>{defs}</defs></svg>
+      {cuerpo}
+    </div>
+  );
+};
+
+/** Lo que flota en el agua: puntos que corren a su velocidad, con una estela corta (se lee la rapidez). Todo de la semilla. */
+const Particulas: React.FC<{ c: C; t: number; color: string }> = ({ c, t, color }) => {
+  const r = azar(c.semilla);
+  const W = c.w, H = c.h ?? 200;
+  const ps = Array.from({ length: c.n }, () => ({ x: r.n() * (W + 80), y: r.rango(0.05, 0.95) * H, v: c.vel * r.rango(0.7, 1.3), s: c.size * r.rango(0.5, 1.3), fase: r.n() * 6.28, a: r.rango(0.35, 1) }));
+  return (
+    <svg width={W} height={H} style={{ overflow: 'hidden', display: 'block' }}>
+      {ps.map((p, i) => {
+        const x = ((((p.x + p.v * t) % (W + 80)) + (W + 80)) % (W + 80)) - 40;
+        const y = p.y + 3 * Math.sin(t * 0.4 + p.fase);
+        const largo = Math.abs(p.v) * c.estela;
+        return (
+          <g key={i} opacity={p.a}>
+            {largo > 1 ? <line x1={x - Math.sign(p.v) * largo} y1={y} x2={x} y2={y} stroke={color} strokeOpacity={0.45} strokeWidth={p.s * 0.6} strokeLinecap="round" /> : null}
+            <circle cx={x} cy={y} r={p.s / 2} fill={color} />
+          </g>
+        );
+      })}
+    </svg>
+  );
+};
+
 /** Bandada: cada ave cruza el área a su velocidad y aletea; todo sale de la semilla (el mismo vuelo en cada render). */
 const Aves: React.FC<{ c: C; t: number; color: string }> = ({ c, t, color }) => {
   const r = azar(c.semilla);
@@ -155,7 +221,7 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   const src = (r: string) => (r.startsWith('compartido/') ? compartido(r.slice('compartido/'.length)) : r.startsWith('videos/') ? staticFile(r) : delVideo(videoId, r));
 
   if (c.tipo === 'velo' || c.tipo === 'caja') {
-    return <div style={{ ...base, ...(c.tipo === 'velo' ? { width: c.w > 1920 ? c.w : 1920 * 1.2, height: 1080 * 1.2 } : { height: c.h ?? 200, borderRadius: 4 }), background: colorDe(c.color, pal) }}>{hijos}</div>;
+    return <div style={{ ...base, ...(c.tipo === 'velo' ? { width: c.w > 1920 ? c.w : 1920 * 1.2, height: 1080 * 1.2 } : { height: c.h ?? 200, borderRadius: 4 }), background: colorDe(c.color, pal) }}>{hijos}{etiqueta}</div>;
   }
   if (c.tipo === 'pizarra') {
     return <div style={{ ...base, width: 1920, height: 1080 }}><Pizarra />{hijos}</div>;
@@ -167,7 +233,8 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
           background: 'radial-gradient(ellipse at center, rgba(0,0,0,.55) 0%, rgba(0,0,0,.25) 45%, transparent 72%)', filter: 'blur(4px)' }} /> : null}
         {(() => {
           const corrido = c.deriva ? t * c.deriva.vx : 0;
-          const tes = <Teselas src={src(c.src)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} />;
+          const tes0 = <Teselas src={src(c.src)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} />;
+          const tes = c.agua?.length ? <AguaViva id={ruta} t={t} w={c.w} h={c.h ?? c.w * 9 / 16} bandas={c.agua}>{tes0}</AguaViva> : tes0;
           const cuerpo = c.ondula ? (
             <div style={{ position: 'relative' }}>
               <div style={{ visibility: 'hidden' }}>{tes}</div>
@@ -290,6 +357,9 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   }
   if (c.tipo === 'aves') {
     return <div style={{ ...base, width: c.w, height: c.h ?? 300, filter: undefined }}><Aves c={c} t={t} color={colorDe(c.color === 'tinta' ? '#3a3026' : c.color, pal)} /></div>;
+  }
+  if (c.tipo === 'particulas') {
+    return <div style={{ ...base, width: c.w, height: c.h ?? 200, filter: undefined }}><Particulas c={c} t={t} color={colorDe(c.color === 'tinta' ? 'papel' : c.color, pal)} /></div>;
   }
   if (c.tipo === 'luz') {
     // una luz que respira: suma de senos lentos, sin azar por cuadro

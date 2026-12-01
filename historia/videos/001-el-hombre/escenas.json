@@ -142,8 +142,8 @@
      {
       "tipo": "regla",
       "x": 960,
-      "y": 190,
-      "w": 1300,
+      "y": 170,
+      "w": 1400,
       "h": 100,
       "anios": [
        1820,
@@ -167,53 +167,79 @@
      {
       "tipo": "barra",
       "x": 960,
-      "y": 330,
-      "w": 1300,
-      "h": 70,
+      "y": 420,
+      "w": 1400,
+      "h": 80,
       "valor": 3.5,
-      "llena": 5.390000000000001,
-      "en": 0.3,
+      "llena": 5.0600000000000005,
+      "en": 2.0,
       "color": "#f3d58a",
       "fondo": "#5a4636",
+      "sale": 8.94,
       "hijos": [
        {
         "tipo": "texto",
-        "texto": "TODO LO QUE PRODUCÍA EL PAÍS",
-        "x": 650,
-        "y": -46,
-        "w": 1200,
-        "en": 0.5,
-        "size": 34,
+        "texto": "TODO LO QUE PRODUCÍA EL PAÍS (PBI)",
+        "x": 700,
+        "y": -50,
+        "w": 1300,
+        "en": 2.2,
+        "size": 36,
         "color": "papel",
         "fuente": "imprenta"
        }
-      ],
-      "sale": 17.3
+      ]
      },
      {
       "tipo": "texto",
       "texto": "3–4 %",
-      "x": 330,
-      "y": 430,
-      "w": 300,
-      "en": 5.79,
-      "size": 64,
+      "x": 560,
+      "y": 530,
+      "w": 600,
+      "en": 5.16,
+      "size": 96,
       "color": "#f3d58a",
       "fuente": "titulo",
+      "alinea": "izquierda",
+      "sale": 8.94
+     },
+     {
+      "tipo": "texto",
+      "texto": "DEL PBI · CADA AÑO, EN PROMEDIO",
+      "x": 660,
+      "y": 610,
+      "w": 800,
+      "en": 5.5600000000000005,
+      "size": 32,
+      "color": "ocre",
+      "fuente": "imprenta",
+      "alinea": "izquierda",
+      "sale": 8.94
+     },
+     {
+      "tipo": "texto",
+      "texto": "EL PRESUPUESTO DEL ESTADO",
+      "x": 960,
+      "y": 380,
+      "w": 1300,
+      "en": 9.76,
+      "size": 36,
+      "color": "papel",
+      "fuente": "imprenta",
       "sale": 17.3
      },
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
       "x": 330,
-      "y": 640,
+      "y": 500,
       "w": 140,
-      "en": 12.45,
+      "en": 9.76,
       "entra": "cae",
       "dura": 0.35,
       "apaga": [
        {
-        "en": 11.23,
+        "en": 11.26,
         "nivel": 1,
         "dura": 0.6
        }
@@ -230,27 +256,28 @@
      {
       "tipo": "caja",
       "x": 330,
-      "y": 740,
+      "y": 572,
       "w": 120,
       "h": 8,
       "color": "rojo",
-      "en": 11.62,
+      "en": 11.26,
       "entra": "izq",
       "dura": 0.3,
+      "opacidad": 1,
       "sale": 17.3
      },
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
       "x": 470,
-      "y": 640,
+      "y": 500,
       "w": 140,
-      "en": 12.51,
+      "en": 9.82,
       "entra": "cae",
       "dura": 0.35,
       "apaga": [
        {
-        "en": 11.23,
+        "en": 11.26,
         "nivel": 1,
         "dura": 0.6
        }
@@ -267,27 +294,28 @@
      {
       "tipo": "caja",
       "x": 470,
-      "y": 740,
+      "y": 572,
       "w": 120,
       "h": 8,
       "color": "rojo",
-      "en": 11.719999999999999,
+      "en": 11.36,
       "entra": "izq",
       "dura": 0.3,
+      "opacidad": 1,
       "sale": 17.3
      },
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
       "x": 610,
-      "y": 640,
+      "y": 500,
       "w": 140,
-      "en": 12.569999999999999,
+      "en": 9.879999999999999,
       "entra": "cae",
       "dura": 0.35,
       "apaga": [
        {
-        "en": 11.23,
+        "en": 11.26,
         "nivel": 1,
         "dura": 0.6
        }
@@ -304,27 +332,28 @@
      {
       "tipo": "caja",
       "x": 610,
-      "y": 740,
+      "y": 572,
       "w": 120,
       "h": 8,
       "color": "rojo",
-      "en": 11.819999999999999,
+      "en": 11.459999999999999,
       "entra": "izq",
       "dura": 0.3,
+      "opacidad": 1,
       "sale": 17.3
      },
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
       "x": 750,
-      "y": 640,
+      "y": 500,
       "w": 140,
-      "en": 12.629999999999999,
+      "en": 9.94,
       "entra": "cae",
       "dura": 0.35,
       "apaga": [
        {
-        "en": 11.23,
+        "en": 11.26,
         "nivel": 1,
         "dura": 0.6
        }
@@ -341,27 +370,28 @@
      {
       "tipo": "caja",
       "x": 750,
-      "y": 740,
+      "y": 572,
       "w": 120,
       "h": 8,
       "color": "rojo",
-      "en": 11.92,
+      "en": 11.56,
       "entra": "izq",
       "dura": 0.3,
+      "opacidad": 0.45,
       "sale": 17.3
      },
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
       "x": 890,
-      "y": 640,
+      "y": 500,
       "w": 140,
-      "en": 12.69,
+      "en": 10.0,
       "entra": "cae",
       "dura": 0.35,
       "apaga": [
        {
-        "en": 11.23,
+        "en": 11.26,
         "nivel": 0.45,
         "dura": 0.6
        }
@@ -379,14 +409,14 @@
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
       "x": 1030,
-      "y": 640,
+      "y": 500,
       "w": 140,
-      "en": 12.75,
+      "en": 10.06,
       "entra": "cae",
       "dura": 0.35,
       "apaga": [
        {
-        "en": 11.23,
+        "en": 11.26,
         "nivel": 0.45,
         "dura": 0.6
        }
@@ -404,14 +434,14 @@
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
       "x": 1170,
-      "y": 640,
+      "y": 500,
       "w": 140,
-      "en": 12.809999999999999,
+      "en": 10.12,
       "entra": "cae",
       "dura": 0.35,
       "apaga": [
        {
-        "en": 11.23,
+        "en": 11.26,
         "nivel": 0.45,
         "dura": 0.6
        }
@@ -429,14 +459,14 @@
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
       "x": 1310,
-      "y": 640,
+      "y": 500,
       "w": 140,
-      "en": 12.87,
+      "en": 10.18,
       "entra": "cae",
       "dura": 0.35,
       "apaga": [
        {
-        "en": 11.23,
+        "en": 11.26,
         "nivel": 0.45,
         "dura": 0.6
        }
@@ -454,14 +484,14 @@
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
       "x": 1450,
-      "y": 640,
+      "y": 500,
       "w": 140,
-      "en": 12.93,
+      "en": 10.24,
       "entra": "cae",
       "dura": 0.35,
       "apaga": [
        {
-        "en": 11.23,
+        "en": 11.26,
         "nivel": 0.45,
         "dura": 0.6
        }
@@ -479,14 +509,14 @@
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
       "x": 1590,
-      "y": 640,
+      "y": 500,
       "w": 140,
-      "en": 12.989999999999998,
+      "en": 10.3,
       "entra": "cae",
       "dura": 0.35,
       "apaga": [
        {
-        "en": 11.23,
+        "en": 11.26,
         "nivel": 0.45,
         "dura": 0.6
        }
@@ -502,14 +532,28 @@
      },
      {
       "tipo": "texto",
-      "texto": "DE CADA 10 SOLES QUE GASTABA EL ESTADO",
-      "x": 960,
-      "y": 800,
-      "w": 1400,
-      "en": 12.85,
-      "size": 36,
-      "color": "papel",
+      "texto": "3–4 DE CADA 10",
+      "x": 660,
+      "y": 660,
+      "w": 800,
+      "en": 11.209999999999999,
+      "size": 96,
+      "color": "#f3d58a",
+      "fuente": "titulo",
+      "alinea": "izquierda",
+      "sale": 17.3
+     },
+     {
+      "tipo": "texto",
+      "texto": "SOLES QUE GASTABA EL ESTADO",
+      "x": 660,
+      "y": 740,
+      "w": 800,
+      "en": 11.66,
+      "size": 32,
+      "color": "ocre",
       "fuente": "imprenta",
+      "alinea": "izquierda",
       "sale": 17.3
      },
      {
@@ -774,22 +818,22 @@
     ],
     "sfx": [
      {
-      "en": 12.45,
+      "en": 9.76,
       "nombre": "monedas",
       "volumen": 0.12
      },
      {
-      "en": 12.629999999999999,
+      "en": 9.94,
       "nombre": "monedas",
       "volumen": 0.12
      },
      {
-      "en": 12.809999999999999,
+      "en": 10.12,
       "nombre": "monedas",
       "volumen": 0.12
      },
      {
-      "en": 12.989999999999998,
+      "en": 10.3,
       "nombre": "monedas",
       "volumen": 0.12
      },
@@ -816,22 +860,9 @@
     ],
     "rotulos": [
      {
-      "en": 4.99,
+      "en": 5.76,
       "forma": "tira",
-      "texto": [
-       "ENTRE 3 Y 4 % DEL PBI · DESDE 1820",
-       "PROMEDIO · Q, CUADROS A.4 Y A.6"
-      ],
-      "x": 110,
-      "y": 946,
-      "hasta": 11.03,
-      "caja": false,
-      "alinea": "izquierda"
-     },
-     {
-      "en": 11.23,
-      "forma": "tira",
-      "texto": "3 O 4 DE CADA 10 SOLES DEL GASTO",
+      "texto": "QUIROZ · APÉNDICE, CUADROS A.4 Y A.6, P. 554",
       "x": 110,
       "y": 990,
       "hasta": 17.4,
@@ -1934,337 +1965,478 @@
       "entra": "corte"
      },
      {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-mar-corte.png",
+      "x": 960,
+      "y": 540,
+      "w": 1980,
+      "h": 1080,
+      "en": 0.4,
+      "entra": "aparece",
+      "dura": 1.0,
+      "sombra": false,
+      "agua": [
+       {
+        "y0": 150,
+        "y1": 312,
+        "vx": 110,
+        "fuerza": 18,
+        "frec": [
+         0.007,
+         0.022
+        ],
+        "octavas": 2,
+        "suave": 10,
+        "en": 12.16,
+        "dura": 1.0,
+        "semilla": 3
+       },
+       {
+        "y0": 150,
+        "y1": 312,
+        "vx": -75,
+        "fuerza": 12,
+        "frec": [
+         0.012,
+         0.03
+        ],
+        "octavas": 2,
+        "suave": 10,
+        "en": 12.16,
+        "dura": 1.0,
+        "semilla": 9
+       },
+       {
+        "y0": 318,
+        "y1": 724,
+        "vx": 18,
+        "fuerza": 44,
+        "frec": [
+         0.0015,
+         0.005
+        ],
+        "octavas": 1,
+        "suave": 40,
+        "en": 20.4,
+        "dura": 2.0,
+        "semilla": 5
+       }
+      ]
+     },
+     {
+      "tipo": "particulas",
+      "x": 960,
+      "y": 236,
+      "w": 1930,
+      "h": 120,
+      "n": 40,
+      "vel": 140,
+      "size": 4.5,
+      "estela": 0.2,
+      "color": "#f4efe2",
+      "opacidad": 0.8,
+      "en": 12.16,
+      "dura": 0.8,
+      "semilla": 21
+     },
+     {
+      "tipo": "particulas",
+      "x": 960,
+      "y": 520,
+      "w": 1930,
+      "h": 380,
+      "n": 60,
+      "vel": 18,
+      "size": 6,
+      "estela": 2.2,
+      "color": "#dbe9df",
+      "opacidad": 0.75,
+      "en": 20.4,
+      "dura": 1.5,
+      "semilla": 22
+     },
+     {
+      "tipo": "particulas",
+      "x": 960,
+      "y": 800,
+      "w": 1930,
+      "h": 100,
+      "n": 26,
+      "vel": 1.0,
+      "size": 5,
+      "estela": 0,
+      "color": "#efdcb2",
+      "opacidad": 0.7,
+      "en": 25.78,
+      "dura": 1.5,
+      "semilla": 23
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 160,
+      "w": 1960,
+      "h": 340,
+      "color": "linear-gradient(to bottom, transparent 0%, rgba(14,11,8,0.66) 10%, rgba(14,11,8,0.66) 90%, transparent 100%)",
+      "en": 0,
+      "entra": "corte",
+      "dura": 0.6,
+      "sombra": false,
+      "sale": 12.16
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 522,
+      "w": 1960,
+      "h": 440,
+      "color": "linear-gradient(to bottom, transparent 0%, rgba(14,11,8,0.66) 10%, rgba(14,11,8,0.66) 90%, transparent 100%)",
+      "en": 0,
+      "entra": "corte",
+      "dura": 0.6,
+      "sombra": false,
+      "sale": 20.4
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 915,
+      "w": 1960,
+      "h": 390,
+      "color": "linear-gradient(to bottom, transparent 0%, rgba(14,11,8,0.66) 10%, rgba(14,11,8,0.66) 90%, transparent 100%)",
+      "en": 0,
+      "entra": "corte",
+      "dura": 0.6,
+      "sombra": false,
+      "sale": 25.78
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 160,
+      "w": 1960,
+      "h": 340,
+      "color": "linear-gradient(to bottom, transparent 0%, rgba(14,11,8,0.45) 10%, rgba(14,11,8,0.45) 90%, transparent 100%)",
+      "en": 36.04,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sombra": false,
+      "sale": 44.88
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 522,
+      "w": 1960,
+      "h": 440,
+      "color": "linear-gradient(to bottom, transparent 0%, rgba(14,11,8,0.45) 10%, rgba(14,11,8,0.45) 90%, transparent 100%)",
+      "en": 36.04,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sombra": false
+     },
+     {
       "tipo": "texto",
-      "texto": "FERNAND BRAUDEL · LA HISTORIA CORRE A TRES VELOCIDADES",
+      "texto": "LA HISTORIA CORRE A TRES VELOCIDADES",
       "x": 960,
       "y": 70,
       "w": 1600,
-      "en": 11.11,
-      "size": 24,
-      "color": "papel",
-      "fuente": "mono",
-      "opacidad": 0.8
+      "en": 11.08,
+      "size": 34,
+      "color": "tinta",
+      "fuente": "imprenta",
+      "sale": 35.84
      },
      {
       "tipo": "caja",
-      "x": 960,
-      "y": 220,
-      "w": 1700,
-      "h": 284,
+      "x": 1820,
+      "y": 236,
+      "w": 4,
+      "h": 4,
       "color": "#00000000",
-      "en": 12.08,
-      "hijos": []
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-mar-panoramico.png",
-      "x": 960,
-      "y": 220,
-      "w": 1700,
-      "en": 0.4,
-      "entra": "aparece",
-      "dura": 0.8,
-      "sombra": true,
-      "flota": {
-       "amp": 10,
-       "vel": 0.5
-      },
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.45,
-        "dura": 0.01
-       },
-       {
-        "en": 12.08,
-        "nivel": 1,
-        "dura": 0.6
-       },
-       {
-        "en": 16.28,
-        "nivel": 0.6,
-        "dura": 0.8
-       }
-      ],
-      "hijos": [],
+      "en": 12.84,
+      "sombra": false,
       "etiqueta": {
-       "texto": "LOS ACONTECIMIENTOS · RÁPIDO",
-       "en": 12.38,
-       "lado": "der",
-       "size": 24,
-       "margen": -1680,
-       "hasta": 35.86
-      },
-      "h": 300,
-      "encuadre": "0% 80%",
-      "deriva": {
-       "vx": 1.6
+       "texto": [
+        "LOS ACONTECIMIENTOS",
+        "RÁPIDO, COMO LAS OLAS"
+       ],
+       "en": 12.84,
+       "lado": "izq",
+       "size": 26,
+       "margen": 0,
+       "hasta": 35.84
       }
      },
      {
       "tipo": "caja",
-      "x": 960,
-      "y": 540,
-      "w": 1700,
-      "h": 284,
+      "x": 1820,
+      "y": 470,
+      "w": 4,
+      "h": 4,
       "color": "#00000000",
-      "en": 20.3,
-      "hijos": []
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-lima-1950.png",
-      "x": 960,
-      "y": 540,
-      "w": 1700,
-      "en": 0.4,
-      "entra": "aparece",
-      "dura": 0.8,
-      "sombra": true,
-      "flota": {
-       "amp": 3,
-       "vel": 0.12
-      },
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.45,
-        "dura": 0.01
-       },
-       {
-        "en": 20.3,
-        "nivel": 1,
-        "dura": 0.6
-       },
-       {
-        "en": 24.5,
-        "nivel": 0.6,
-        "dura": 0.8
-       }
-      ],
-      "hijos": [],
+      "en": 21.58,
+      "sombra": false,
       "etiqueta": {
-       "texto": "ECONOMÍA Y SOCIEDAD · LENTO",
-       "en": 20.6,
-       "lado": "der",
-       "size": 24,
-       "margen": -1680,
-       "hasta": 35.86
-      },
-      "h": 300,
-      "encuadre": "0% 55%",
-      "deriva": {
-       "vx": 0.35
+       "texto": [
+        "ECONOMÍA Y SOCIEDAD",
+        "MÁS LENTO"
+       ],
+       "en": 21.58,
+       "lado": "izq",
+       "size": 26,
+       "margen": 0,
+       "hasta": 35.84
       }
      },
      {
       "tipo": "caja",
-      "x": 960,
-      "y": 860,
-      "w": 1700,
-      "h": 284,
+      "x": 1820,
+      "y": 820,
+      "w": 4,
+      "h": 4,
       "color": "#00000000",
-      "en": 25.88,
-      "hijos": []
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-andes.png",
-      "x": 960,
-      "y": 860,
-      "w": 1700,
-      "en": 0.4,
-      "entra": "aparece",
-      "dura": 0.8,
-      "sombra": true,
-      "flota": {
-       "amp": 0.4,
-       "vel": 0.04
-      },
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.45,
-        "dura": 0.01
-       },
-       {
-        "en": 25.88,
-        "nivel": 1,
-        "dura": 0.6
-       },
-       {
-        "en": 30.08,
-        "nivel": 0.6,
-        "dura": 0.8
-       },
-       {
-        "en": 36.059999999999995,
-        "nivel": 1.0,
-        "dura": 0.8
-       }
-      ],
-      "hijos": [],
+      "en": 28.88,
+      "sombra": false,
       "etiqueta": {
-       "texto": "LA TIERRA, EL CLIMA · CASI NO SE MUEVE",
-       "en": 26.18,
-       "lado": "der",
-       "size": 24,
-       "margen": -1680,
-       "hasta": 35.86
-      },
-      "h": 300,
-      "encuadre": "0% 55%",
-      "deriva": {
-       "vx": 0.05
+       "texto": [
+        "LA TIERRA, EL CLIMA",
+        "CASI NO SE MUEVE"
+       ],
+       "en": 28.88,
+       "lado": "izq",
+       "size": 26,
+       "margen": 0,
+       "hasta": 35.84
       }
      },
      {
       "tipo": "texto",
       "texto": "VIRREINATO",
-      "x": 300,
-      "y": 220,
-      "w": 300,
-      "en": 45.9,
-      "size": 20,
+      "x": 2150,
+      "y": 218,
+      "w": 360,
+      "en": 45.08,
+      "size": 30,
       "color": "papel",
-      "fuente": "mono",
-      "entra": "arriba",
+      "fuente": "imprenta",
+      "respaldo": true,
       "dura": 0.3,
-      "sale": 47.3
+      "sale": 50.68,
+      "mueve": [
+       {
+        "en": 45.08,
+        "dura": 6.0,
+        "x": -260,
+        "peso": "natural"
+       }
+      ]
      },
      {
       "tipo": "texto",
       "texto": "SAN MARTÍN",
-      "x": 450,
-      "y": 220,
-      "w": 300,
-      "en": 46.22,
-      "size": 20,
+      "x": 2150,
+      "y": 254,
+      "w": 360,
+      "en": 45.58,
+      "size": 30,
       "color": "papel",
-      "fuente": "mono",
-      "entra": "arriba",
+      "fuente": "imprenta",
+      "respaldo": true,
       "dura": 0.3,
-      "sale": 47.62
+      "sale": 51.18,
+      "mueve": [
+       {
+        "en": 45.58,
+        "dura": 6.0,
+        "x": -260,
+        "peso": "natural"
+       }
+      ]
      },
      {
       "tipo": "texto",
       "texto": "CASTILLA",
-      "x": 600,
-      "y": 220,
-      "w": 300,
-      "en": 46.54,
-      "size": 20,
+      "x": 2150,
+      "y": 218,
+      "w": 360,
+      "en": 46.08,
+      "size": 30,
       "color": "papel",
-      "fuente": "mono",
-      "entra": "arriba",
+      "fuente": "imprenta",
+      "respaldo": true,
       "dura": 0.3,
-      "sale": 47.94
+      "sale": 51.68,
+      "mueve": [
+       {
+        "en": 46.08,
+        "dura": 6.0,
+        "x": -260,
+        "peso": "natural"
+       }
+      ]
      },
      {
       "tipo": "texto",
       "texto": "PIÉROLA",
-      "x": 750,
-      "y": 220,
-      "w": 300,
-      "en": 46.86,
-      "size": 20,
+      "x": 2150,
+      "y": 254,
+      "w": 360,
+      "en": 46.58,
+      "size": 30,
       "color": "papel",
-      "fuente": "mono",
-      "entra": "arriba",
+      "fuente": "imprenta",
+      "respaldo": true,
       "dura": 0.3,
-      "sale": 48.26
+      "sale": 52.18,
+      "mueve": [
+       {
+        "en": 46.58,
+        "dura": 6.0,
+        "x": -260,
+        "peso": "natural"
+       }
+      ]
      },
      {
       "tipo": "texto",
       "texto": "LEGUÍA",
-      "x": 900,
-      "y": 220,
-      "w": 300,
-      "en": 47.18,
-      "size": 20,
+      "x": 2150,
+      "y": 218,
+      "w": 360,
+      "en": 47.08,
+      "size": 30,
       "color": "papel",
-      "fuente": "mono",
-      "entra": "arriba",
+      "fuente": "imprenta",
+      "respaldo": true,
       "dura": 0.3,
-      "sale": 48.58
+      "sale": 52.68,
+      "mueve": [
+       {
+        "en": 47.08,
+        "dura": 6.0,
+        "x": -260,
+        "peso": "natural"
+       }
+      ]
      },
      {
       "tipo": "texto",
       "texto": "ODRÍA",
-      "x": 1050,
-      "y": 220,
-      "w": 300,
-      "en": 47.5,
-      "size": 20,
+      "x": 2150,
+      "y": 254,
+      "w": 360,
+      "en": 47.58,
+      "size": 30,
       "color": "papel",
-      "fuente": "mono",
-      "entra": "arriba",
+      "fuente": "imprenta",
+      "respaldo": true,
       "dura": 0.3,
-      "sale": 48.9
+      "sale": 53.18,
+      "mueve": [
+       {
+        "en": 47.58,
+        "dura": 6.0,
+        "x": -260,
+        "peso": "natural"
+       }
+      ]
      },
      {
       "tipo": "texto",
       "texto": "BELAÚNDE",
-      "x": 1200,
-      "y": 220,
-      "w": 300,
-      "en": 47.82,
-      "size": 20,
+      "x": 2150,
+      "y": 218,
+      "w": 360,
+      "en": 48.08,
+      "size": 30,
       "color": "papel",
-      "fuente": "mono",
-      "entra": "arriba",
+      "fuente": "imprenta",
+      "respaldo": true,
       "dura": 0.3,
-      "sale": 49.22
+      "sale": 53.68,
+      "mueve": [
+       {
+        "en": 48.08,
+        "dura": 6.0,
+        "x": -260,
+        "peso": "natural"
+       }
+      ]
      },
      {
       "tipo": "texto",
       "texto": "VELASCO",
-      "x": 1350,
-      "y": 220,
-      "w": 300,
-      "en": 48.14,
-      "size": 20,
+      "x": 2150,
+      "y": 254,
+      "w": 360,
+      "en": 48.58,
+      "size": 30,
       "color": "papel",
-      "fuente": "mono",
-      "entra": "arriba",
+      "fuente": "imprenta",
+      "respaldo": true,
       "dura": 0.3,
-      "sale": 49.54
+      "sale": 54.18,
+      "mueve": [
+       {
+        "en": 48.58,
+        "dura": 6.0,
+        "x": -260,
+        "peso": "natural"
+       }
+      ]
      },
      {
       "tipo": "texto",
       "texto": "GARCÍA",
-      "x": 1500,
-      "y": 220,
-      "w": 300,
-      "en": 48.46,
-      "size": 20,
+      "x": 2150,
+      "y": 218,
+      "w": 360,
+      "en": 49.08,
+      "size": 30,
       "color": "papel",
-      "fuente": "mono",
-      "entra": "arriba",
+      "fuente": "imprenta",
+      "respaldo": true,
       "dura": 0.3,
-      "sale": 49.86
+      "sale": 54.68,
+      "mueve": [
+       {
+        "en": 49.08,
+        "dura": 6.0,
+        "x": -260,
+        "peso": "natural"
+       }
+      ]
      },
      {
       "tipo": "texto",
       "texto": "FUJIMORI",
-      "x": 1650,
-      "y": 220,
-      "w": 300,
-      "en": 48.78,
-      "size": 20,
+      "x": 2150,
+      "y": 254,
+      "w": 360,
+      "en": 49.58,
+      "size": 30,
       "color": "papel",
-      "fuente": "mono",
-      "entra": "arriba",
+      "fuente": "imprenta",
+      "respaldo": true,
       "dura": 0.3,
-      "sale": 50.18
+      "sale": 55.18,
+      "mueve": [
+       {
+        "en": 49.58,
+        "dura": 6.0,
+        "x": -260,
+        "peso": "natural"
+       }
+      ]
      },
      {
       "tipo": "texto",
       "texto": "la larga duración",
-      "x": 960,
-      "y": 860,
+      "x": 760,
+      "y": 920,
       "w": 900,
-      "en": 36.26,
+      "en": 36.24,
       "size": 84,
       "color": "papel",
       "fuente": "libro",
@@ -2275,9 +2447,9 @@
     ],
     "grado": {
      "contraste": 1.04,
-     "saturacion": 0.8,
-     "brillo": 0.95,
-     "calidez": 0.16,
+     "saturacion": 0.86,
+     "brillo": 0.98,
+     "calidez": 0.14,
      "negros": 0.05
     },
     "rotulos": [
@@ -2303,12 +2475,12 @@
       ],
       "x": 110,
       "y": 952,
-      "hasta": 11.78,
+      "hasta": 11.86,
       "caja": true,
       "alinea": "izquierda"
      },
      {
-      "en": 37.26,
+      "en": 37.24,
       "forma": "pie",
       "texto": "«LA LONGUE DURÉE» · F. BRAUDEL, ANNALES, 1958",
       "x": 110,

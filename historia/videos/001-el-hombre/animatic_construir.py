@@ -64,26 +64,49 @@ def velo(color="#14110e", **kw):
 
 
 # ───────── s00 · el gancho: lo que cuesta, contra qué se mide, desde cuándo, y quién lo midió ─────────
+# P7 (Gerson, 1 dic. 2026, auditoría YouTube §3): las dos cifras tienen bases distintas y los mismos números. Cada una va
+# con su base como objeto propio (la barra de lo que produce el país; las diez monedas del presupuesto), rotulada, y nunca
+# las dos a la vez: la barra y su cifra salen con «Medida» y las monedas llegan con «presupuesto». Los segundos de las
+# palabras están medidos en la toma (faster-whisper, diseno/palabras_P7.json), no estimados por letras.
+PAL = json.loads((AQUI / "diseno" / "palabras_P7.json").read_text(encoding="utf-8"))
+
+
+def P(s_, palabra, n=1):
+    """Inicio medido de la n-ésima palabra que empieza con `palabra` en la toma de la escena `s_`."""
+    hits = [w["desde"] for w in PAL[s_] if w["p"].lower().strip(",.:;«»").startswith(palabra.lower())]
+    if len(hits) < n:
+        raise SystemExit(f"{s_}: no está «{palabra}» ({n}) en palabras_P7.json")
+    return hits[n - 1]
+
+
 s = "s00"
-pbi_en, pres_en, sis_en, his_en = W(s, 0, "tres"), W(s, 1, "presupuesto"), W(s, 2, "sistema"), W(s, 3, "historiador")
+fig1, medida, pres, fig2 = P(s, "3", 1), P(s, "medida"), P(s, "presupuesto"), P(s, "3", 2)
+sis_en, his_en = W(s, 2, "sistema"), W(s, 3, "historiador")
+AMBAR = "#f3d58a"
+BX0 = 260  # borde izquierdo de las dos bases: la barra y la fila de monedas empiezan en el mismo lugar
 monedas = []
 for k in range(10):
-    x = 330 + k * 140
+    x = BX0 + 70 + k * 140
     roja = k < 4
-    monedas.append(img(G3 + "obj-12-monedas.png", x, 640, 140, W(s, 1, "diez") + 0.06 * k, entra="cae", dura=0.35,
-                       apaga=[{"en": W(s, 1, "tres"), "nivel": 1 if roja else 0.45, "dura": 0.6}]))
-    if roja:
-        monedas.append({"tipo": "caja", "x": x, "y": 740, "w": 120, "h": 8, "color": "rojo", "en": W(s, 1, "cuatro") + 0.1 * k, "entra": "izq", "dura": 0.3})
+    monedas.append(img(G3 + "obj-12-monedas.png", x, 500, 140, pres + 0.06 * k, entra="cae", dura=0.35,
+                       apaga=[{"en": fig2, "nivel": 1 if roja else 0.45, "dura": 0.6}]))
+    if roja:  # la cuarta va a media tinta: «tres o cuatro»
+        monedas.append({"tipo": "caja", "x": x, "y": 572, "w": 120, "h": 8, "color": "rojo", "en": fig2 + 0.1 * k, "entra": "izq", "dura": 0.3,
+                        "opacidad": 1 if k < 3 else 0.45})
 cadena = [("obj-barras-plata.png", "COLONIA", H), ("obj-02-saco-guano-cerrado.png", "GUANO", G3), ("obj-riel.png", "FERROCARRILES", H), ("obj-vhs.png", "2000", H)]
 g0 = [mesa(),
-      {"tipo": "regla", "x": 960, "y": 190, "w": 1300, "h": 100, "anios": [1820, 2000], "en": 0.3, "dura": 3.0, "sale": sis_en - 0.3,
+      {"tipo": "regla", "x": 960, "y": 170, "w": 1400, "h": 100, "anios": [1820, 2000], "en": 0.3, "dura": 3.0, "sale": sis_en - 0.3,
        "marcas": [{"anio": 1820, "texto": "DESDE", "en": 0.5}, {"anio": 2000, "en": 3.0}]},
-      {"tipo": "barra", "x": 960, "y": 330, "w": 1300, "h": 70, "valor": 3.5, "llena": pbi_en + 0.4, "en": 0.3, "color": "#f3d58a", "fondo": "#5a4636",
-       "hijos": [txt("TODO LO QUE PRODUCÍA EL PAÍS", 650, -46, 1200, 0.5, 34, "papel", "imprenta")],
-       "sale": sis_en - 0.3},
-      txt("3–4 %", 330, 430, 300, pbi_en + 0.8, 64, "#f3d58a", "titulo", sale=sis_en - 0.3),
+      # base 1: todo lo que producía el país (el PBI), una barra entera; la cifra es su rebanada
+      {"tipo": "barra", "x": 960, "y": 420, "w": 1400, "h": 80, "valor": 3.5, "llena": fig1 - 0.1, "en": 2.0, "color": AMBAR, "fondo": "#5a4636", "sale": medida,
+       "hijos": [txt("TODO LO QUE PRODUCÍA EL PAÍS (PBI)", 700, -50, 1300, 2.2, 36, "papel", "imprenta")]},
+      txt("3–4 %", BX0 + 300, 530, 600, fig1, 96, AMBAR, "titulo", alinea="izquierda", sale=medida),
+      txt("DEL PBI · CADA AÑO, EN PROMEDIO", BX0 + 400, 610, 800, fig1 + 0.4, 32, "ocre", "imprenta", alinea="izquierda", sale=medida),
+      # base 2: el presupuesto del Estado, diez monedas; la cifra son cuatro de ellas
+      txt("EL PRESUPUESTO DEL ESTADO", 960, 380, 1300, pres, 36, "papel", "imprenta", sale=sis_en - 0.3),
       *[dict(m, sale=sis_en - 0.3) for m in monedas],
-      txt("DE CADA 10 SOLES QUE GASTABA EL ESTADO", 960, 800, 1400, W(s, 1, "diez") + 0.4, 36, "papel", "imprenta", sale=sis_en - 0.3)]
+      txt("3–4 DE CADA 10", BX0 + 400, 660, 800, fig2 - 0.05, 96, AMBAR, "titulo", alinea="izquierda", sale=sis_en - 0.3),
+      txt("SOLES QUE GASTABA EL ESTADO", BX0 + 400, 740, 800, fig2 + 0.4, 32, "ocre", "imprenta", alinea="izquierda", sale=sis_en - 0.3)]
 # los cuatro botines en fila y, debajo, la regla de tiempo con su año: cada uno baja a su fecha con una guía fina
 CAD_X = [420, 820, 1220, 1620]
 CAD_ANIO = [1750, 1850, 1870, 2000]
@@ -99,10 +122,10 @@ g0 += [{"tipo": "regla", "x": RX0 + RW / 2, "y": 760, "w": RW, "h": 120, "anios"
         "marcas": [{"anio": a_, "en": sis_en + 0.3 * k + 0.3, "arriba": False} for k, a_ in enumerate(CAD_ANIO)]},
        medallon(QUIROZ, 760, 520, 420, his_en, etiqueta=eti("UN HISTORIADOR LIMEÑO", his_en + 0.3)),
        libro("historia", 1300, 560, 300, W(s, 4, "libro"), ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], entra="der", etiqueta=eti("SU LIBRO EN ESPAÑOL", W(s, 4, "libro") + 0.2))]
-s00 = {"capas": g0, "sfx": [{"en": W(s, 1, "diez") + 0.06 * k, "nombre": "monedas", "volumen": 0.12} for k in range(0, 10, 3)]
+s00 = {"capas": g0, "sfx": [{"en": pres + 0.06 * k, "nombre": "monedas", "volumen": 0.12} for k in range(0, 10, 3)]
        + [{"en": sis_en + 0.25 * k + 0.3, "nombre": "golpe", "volumen": 0.2} for k in range(4)],
-       "rotulos": [rot(pbi_en, "tira", ["ENTRE 3 Y 4 % DEL PBI · DESDE 1820", "PROMEDIO · Q, CUADROS A.4 Y A.6"], 110, 110, hasta=W(s, 1, "tres") - 0.2),
-                   rot(W(s, 1, "tres"), "tira", "3 O 4 DE CADA 10 SOLES DEL GASTO", 110, 900, hasta=sis_en - 0.2)]}
+       # la fuente, sin cifra (las cifras ya están con su base): una sola tira para las dos
+       "rotulos": [rot(fig1 + 0.6, "tira", "QUIROZ · APÉNDICE, CUADROS A.4 Y A.6, P. 554", 110, 110, hasta=sis_en - 0.2)]}
 
 # ───────── s01 · Nueva York: las pruebas, el tiempo que queda, la muerte, el libro ─────────
 s = "s01"
@@ -168,42 +191,64 @@ s03 = {"capas": g3, "camara": [{"en": W(s, 0), "dura": 14.0, "x": 1040, "y": 560
                    rot(afi, "ficha", "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO", 110, 110, hasta=W(s, 4) - 0.2, size=22)]}
 
 # ───────── s04 · Braudel: tres velocidades, una sobre otra ─────────
+# P7 (Gerson, 1 dic. 2026: «que calce bien, que se vea el movimiento del agua»). Antes eran tres franjas de tres imágenes
+# sin relación (el mar, Lima, los Andes) que solo se corrían de lado. Ahora es la imagen de Braudel: un solo corte del mar
+# (Higgsfield, bg-mar-corte.png). Cada capa despierta con su palabra medida en la toma y se mueve a su velocidad: la
+# superficie rápida y nerviosa (dos ruidos que corren en sentidos contrarios), la corriente media lenta, el fondo casi
+# quieto (solo un sedimento que apenas deriva). La cámara no se mueve: lo que se mueve es el agua.
 s = "s04"
-c1, c2, c3 = W(s, 2, "arriba"), W(s, 4, "debajo"), W(s, 5, "fondo")
-pal = W(s, 7, "larga duración")
-BANDA = 300
+c1, c2, c3 = P(s, "arriba"), P(s, "debajo"), P(s, "fondo")
+e1, e2, e3 = P(s, "acontecimientos"), P(s, "economía"), P(s, "tierra")
+vel_en = P(s, "velocidad")
+pal = P(s, "larga", 1)
+gobs = P(s, "hay")
+OSC = "rgba(14,11,8,0.66)"
+OSC2 = "rgba(14,11,8,0.45)"
 
 
-def banda(src, y, en, nombre, eti_en, deriva):
-    return {"tipo": "imagen", "src": src, "x": 960, "y": y, "w": 1700, "en": en, "entra": "aparece", "dura": 0.8, "sombra": True,
-            "flota": deriva, "apaga": [{"en": en, "nivel": 0.5, "dura": 0.01}],
-            "hijos": [], "etiqueta": eti(nombre, eti_en, "der", margen=-1680)}
+def sombra_franja(y, h, en, sale=None, color=OSC, entra="corte", dura=0.6):
+    """Velo sobre una franja (no es una máscara: es una tela oscura encima); se retira cuando la voz nombra la capa."""
+    grad = f"linear-gradient(to bottom, transparent 0%, {color} 10%, {color} 90%, transparent 100%)"
+    c = {"tipo": "caja", "x": 960, "y": y, "w": 1960, "h": h, "color": grad, "en": en, "entra": entra, "dura": dura, "sombra": False}
+    if sale is not None:
+        c["sale"] = round(sale, 2)
+    return c
 
 
+def rotulo_capa(y, en, texto):
+    return {"tipo": "caja", "x": 1820, "y": y, "w": 4, "h": 4, "color": "#00000000", "en": en, "sombra": False,
+            "etiqueta": eti(texto, en, "izq", hasta=pal - 0.4, size=26, margen=0)}
+
+
+SUP, COL = (150, 312), (318, 724)  # la superficie y la columna de agua, en px de la imagen (1980 × 1080)
 g4 = [velo("#1a1612"),
-      txt("FERNAND BRAUDEL · LA HISTORIA CORRE A TRES VELOCIDADES", 960, 70, 1600, W(s, 1, "velocidad"), 24, "papel", "mono", opacidad=0.8)]
-for (src, y, en, nombre, der) in [(H + "bg-mar-panoramico.png", 220, c1, "LOS ACONTECIMIENTOS · RÁPIDO", {"amp": 10, "vel": 0.5}),
-                                  (H + "bg-lima-1950.png", 540, c2, "ECONOMÍA Y SOCIEDAD · LENTO", {"amp": 3, "vel": 0.12}),
-                                  (H + "bg-andes.png", 860, c3, "LA TIERRA, EL CLIMA · CASI NO SE MUEVE", {"amp": 0.4, "vel": 0.04})]:
-    c = banda(src, y, en, nombre, en + 0.3, der)
-    c["etiqueta"]["hasta"] = round(pal - 0.4, 2)
-    c["en"] = 0.4  # las tres franjas están desde el comienzo, apagadas: cada una se enciende cuando la voz la nombra
-    c["h"] = BANDA
-    c["encuadre"] = "50% 85%" if "mar" in src else "50% 55%"
-    # cada franja corre a su velocidad: el mar rápido, la ciudad lenta, la tierra casi quieta (se corre el encuadre de una sola imagen)
-    c["encuadre"] = "0% 80%" if "mar" in src else "0% 55%"
-    c["deriva"] = {"vx": 1.6 if "mar" in src else 0.35 if "lima" in src else 0.05}
-    c["apaga"] = [{"en": 0, "nivel": 0.45, "dura": 0.01}, {"en": en, "nivel": 1, "dura": 0.6}, {"en": en + 4.2, "nivel": 0.6, "dura": 0.8}]
-    if y == 860:
-        c["apaga"].append({"en": pal - 0.2, "nivel": 1.0, "dura": 0.8})
-    g4.append({"tipo": "caja", "x": 960, "y": y, "w": 1700, "h": BANDA - 16, "color": "#00000000", "en": en, "hijos": []})
-    g4.append(c)
+      {"tipo": "imagen", "src": H + "bg-mar-corte.png", "x": 960, "y": 540, "w": 1980, "h": 1080, "en": 0.4, "entra": "aparece", "dura": 1.0, "sombra": False,
+       "agua": [{"y0": SUP[0], "y1": SUP[1], "vx": 110, "fuerza": 18, "frec": [0.007, 0.022], "octavas": 2, "suave": 10, "en": c1, "dura": 1.0, "semilla": 3},
+                {"y0": SUP[0], "y1": SUP[1], "vx": -75, "fuerza": 12, "frec": [0.012, 0.03], "octavas": 2, "suave": 10, "en": c1, "dura": 1.0, "semilla": 9},
+                {"y0": COL[0], "y1": COL[1], "vx": 18, "fuerza": 44, "frec": [0.0015, 0.005], "octavas": 1, "suave": 40, "en": c2, "dura": 2.0, "semilla": 5}]},
+      # lo que flota: espuma veloz arriba, motas lentas en la corriente, sedimento casi quieto abajo (se lee la rapidez)
+      {"tipo": "particulas", "x": 960, "y": 236, "w": 1930, "h": 120, "n": 40, "vel": 140, "size": 4.5, "estela": 0.2, "color": "#f4efe2", "opacidad": 0.8,
+       "en": c1, "dura": 0.8, "semilla": 21},
+      {"tipo": "particulas", "x": 960, "y": 520, "w": 1930, "h": 380, "n": 60, "vel": 18, "size": 6, "estela": 2.2, "color": "#dbe9df", "opacidad": 0.75,
+       "en": c2, "dura": 1.5, "semilla": 22},
+      {"tipo": "particulas", "x": 960, "y": 800, "w": 1930, "h": 100, "n": 26, "vel": 1.0, "size": 5, "estela": 0, "color": "#efdcb2", "opacidad": 0.7,
+       "en": c3, "dura": 1.5, "semilla": 23},
+      # cada franja está a oscuras hasta que la voz la nombra
+      sombra_franja(160, 340, 0, c1), sombra_franja(522, 440, 0, c2), sombra_franja(915, 390, 0, c3),
+      # con «la larga duración» el foco baja al fondo; con «hay cosas que siguen igual» vuelve la superficie (pasan los gobiernos)
+      sombra_franja(160, 340, pal - 0.2, gobs - 0.6, OSC2, "aparece", 0.8), sombra_franja(522, 440, pal - 0.2, None, OSC2, "aparece", 0.8),
+      txt("LA HISTORIA CORRE A TRES VELOCIDADES", 960, 70, 1600, vel_en, 34, "tinta", "imprenta", sale=pal - 0.4),
+      rotulo_capa(236, e1, ["LOS ACONTECIMIENTOS", "RÁPIDO, COMO LAS OLAS"]),
+      rotulo_capa(470, e2, ["ECONOMÍA Y SOCIEDAD", "MÁS LENTO"]),
+      rotulo_capa(820, e3, ["LA TIERRA, EL CLIMA", "CASI NO SE MUEVE"])]
+# los gobiernos pasan arrastrados por la superficie, rápido, mientras el fondo sigue igual
 GOB = ["VIRREINATO", "SAN MARTÍN", "CASTILLA", "PIÉROLA", "LEGUÍA", "ODRÍA", "BELAÚNDE", "VELASCO", "GARCÍA", "FUJIMORI"]
 for k, gob in enumerate(GOB):
-    t0 = W(s, 9, "cambien") - 1.2 + 0.32 * k
-    g4.append(txt(gob, 300 + 150 * k, 220, 300, t0, 20, "papel", "mono", entra="arriba", dura=0.3, sale=t0 + 1.4))
-g4 += [txt("la larga duración", 960, 860, 900, pal, 84, "papel", "libro", peso="solemne", dura=0.9, respaldo=True)]
-s04 = {"capas": g4, "grado": {"contraste": 1.04, "saturacion": 0.8, "brillo": 0.95, "calidez": 0.16, "negros": 0.05},
+    t0 = round(gobs - 0.4 + 0.5 * k, 2)
+    g4.append(txt(gob, 2150, 236 + (18 if k % 2 else -18), 360, t0, 30, "papel", "imprenta", respaldo=True, dura=0.3, sale=t0 + 5.6,
+                  mueve=[{"en": t0, "dura": 6.0, "x": -260, "peso": "natural"}]))
+g4 += [txt("la larga duración", 760, 920, 900, pal, 84, "papel", "libro", peso="solemne", dura=0.9, respaldo=True)]
+s04 = {"capas": g4, "grado": {"contraste": 1.04, "saturacion": 0.86, "brillo": 0.98, "calidez": 0.14, "negros": 0.05},
        "rotulos": [rot(W(s, 0, "franklin"), "ficha", ["FRANKLIN PEASE", "PROFESOR DE LA PUCP"], 110, 110, hasta=W(s, 0, "fernand") - 0.1),
                    rot(W(s, 0, "fernand"), "ficha", ["FERNAND BRAUDEL", "HISTORIADOR FRANCÉS · 1902–1985"], 110, 110, hasta=c1 - 0.3),
                    rot(pal + 1.0, "pie", "«LA LONGUE DURÉE» · F. BRAUDEL, ANNALES, 1958", 960, 960, alinea="centro", hasta=W(s, 8) + 2),
