@@ -294,3 +294,102 @@ misma máquina mientras tanto (carga no controlada). Si importa, medir otra vez 
 **Verificación:** `npm run typecheck` y `npm run reglas` sin errores; `npm run validar` de 001, 005 y 002: «Todo en orden».
 **Pendiente:** los PNG del cuervo (y sus `-v2`) viven en R2 (`recursos/manifiesto.json`): hay que subirlos con
 `npm run recursos:subir` para que otra máquina los tenga; no se subieron en este paso.
+
+## Estados nuevos que piden los manuscritos (2026-12-01)
+
+Lo que las pasadas de fe de los cuatro manuscritos (`videos/*/revision_manuscrito_*_fe.md`, secciones de código y de
+recursos que faltan) y DIRECCION_EXPEDIENTE §14–15 le piden a las piezas. **Estado:** render técnico correcto y revisión
+visual del agente; **sin aprobar por Gerson**. Ninguna pieza lleva datos de un episodio: todo llega por props. Las muestras
+están en [`MuestraNuevos.tsx`](MuestraNuevos.tsx) y toman los datos de `reparto.json` (por `datos.ts`) o, donde el reparto
+no los tiene, del guion que los pide (los sellos de La Fuente, `002…/guion-v4.md`; la carta del 7 de enero de 1852,
+`003…/guion-v3.md`, ESC 4).
+
+| Muestra | MP4 | Cuadros (ffprobe) | s | Render (s, pared) | Pico PSS (MB) |
+|---|---|---|---|---|---|
+| Acta de dos pasos con CONTINÚA (La Fuente) | `historia/laboratorio/out/18h-acta-dos-pasos/final.mp4` | 420 | 14,0 | 22,9 | 2522 |
+| Acta abierta (Torrico) | `historia/laboratorio/out/18i-acta-abierta/final.mp4` | 240 | 8,0 | 16,0 | 2273 |
+| Flecha acusada, varios rótulos y ramas | `historia/laboratorio/out/18j-flechas-nuevas/final.mp4` | 180 | 6,0 | 12,0 | 1945 |
+| Hilo crudo, RECREACIÓN y sorpresa en ocre | `historia/laboratorio/out/18k-hilo-recreacion/final.mp4` | 180 | 6,0 | 14,8 | 2181 |
+| La exageración en tres niveles | `historia/laboratorio/out/18l-exageracion/final.mp4` | 150 | 5,0 | 43,6 | 2482 |
+
+**Medido** con `scripts/medir.py` en el contenedor de la sesión (Xeon 2,1 GHz, 4 hilos, sin GPU), 1920 × 1080, 30 fps,
+con sonido; registros en `resultados/18{h,i,j,k,l}-*/final.json`, hojas de contactos y `revision.json` al lado. Las
+actas y los dos corchos pasan de 5 s a propósito (hay que leerlos; la excepción está en `laboratorio/remotion/Root.tsx`).
+Capturas: [`actas-nuevas.jpg`](../../resultados/18-expediente/actas-nuevas.jpg),
+[`flechas-hilo-exageracion.jpg`](../../resultados/18-expediente/flechas-hilo-exageracion.jpg),
+[`sorpresa-ocre.jpg`](../../resultados/18-expediente/sorpresa-ocre.jpg).
+
+![actas](../../resultados/18-expediente/actas-nuevas.jpg)
+![flechas, hilo y exageración](../../resultados/18-expediente/flechas-hilo-exageracion.jpg)
+
+### Qué se agregó a cada pieza
+
+| Pieza | Qué hay de nuevo | Cómo se usa |
+|---|---|---|
+| `Acta.tsx` | **CONTINÚA**, un estado propio: tono `continua` (violeta de tampón `#4a2f7a`, la tinta de copiar de oficina) y **forma propia**, un banderín que apunta a la derecha, hacia el episodio que viene. Ningún sello de pena tiene esa forma (todos son rectángulos), así que no se lee como IMPUNE, SIN PENA REGISTRADA, ASCENDIDO, ABSUELTO, CASTIGADO ni SEPARADO DEL CARGO | `selloContinua(n)` da el texto `CONTINÚA EN EL EP. n`. Como sello principal de un acta sin veredicto (`sello={{ ...selloContinua(4), en }}`) o, chico, al pie de un acta ya sellada (`continua={{ ...selloContinua(3), en, tachaEn? }}`); `tachaEn`: el corrector lo tacha cuando el caso se cierra (Ep. 2, C5, el CONTINÚA de Ulloa) |
+| | **Acta abierta**: sin sello (o con el banderín por sello), el lugar del sello se ve como un recuadro punteado vacío; un campo con `valor: ''` queda como línea en blanco | `sello` ahora es opcional |
+| | **Sello de dos pasos** (Ep. 2: `DESTITUIDO · 1831` → `MINISTRO DE HACIENDA · 1843`): cae el primero; cuando cae el segundo, más abajo y girado al revés, el primero se aclara (lo que fue antes) y el corrector traza una flecha roja del uno al otro | `sello={[primero, segundo]}` |
+| | Los textos de sello se parten por el «·» y, si lo de antes es largo, en tres renglones; la letra se achica hasta caber (Oswald ≈ 0,55 em por letra, medido en estos cuadros) y nunca se sale del marco (`textLength` como último recurso) | — |
+| | **Corregido:** `selloDe()` no conocía `sin_pena_registrada`, el valor que el reparto usa ahora (Vega, Amat, Kinder…): caía en «EL LIBRO NO LO DICE». Ahora da SIN PENA REGISTRADA | — |
+| `Flecha.tsx` | Estado **`acusada`**: el trazo entero (no es algo que no pasó, es algo que el libro no da por probado), un **«?»** grande del corrector sobre la punta, escrito a mano después de que la punta llega, y la segunda línea `SEGÚN LA ACUSACIÓN` en el rótulo (cambia con `segunAcusacion`) | `estado="acusada"` |
+| | **Varios rótulos** sobre un mismo trazo: cada uno en su punto del recorrido (`pos`, 0–1), su lado y su segundo | `rotulos={[{ texto, pos, lado?, en? }]}` |
+| | **Ramas**: flechas del mismo tipo que salen de un punto del tronco hacia otra pieza; se dibujan cuando el tronco pasa por ahí | `ramas={[{ desde, a, texto?, en? }]}` |
+| | El rótulo ahora se aleja de la flecha según lo que **mide** en esa dirección (en una flecha empinada, medio ancho, no medio alto) y va derecho en una flecha casi vertical. **Observado:** la galería 18b queda igual salvo el rótulo de `cargo` (en L), que ahora se apoya junto a su tramo en vez de alejarse por los otros dos | — |
+| `Corcho.tsx` | **`HiloCrudo`**, un enlace aparte (no es un tipo de flecha): algodón sin teñir, hueso `#f4eedf`, mate, más grueso y opaco que el rojo, con la torsión en rayitas oblicuas y fibras sueltas en los extremos. No recibe color (nunca es rojo), no lleva rótulo ni dirección | `<HiloCrudo de a en t />`, de chinche a chinche |
+| `Recorte.tsx` | **`Exageracion`** con nivel 1–3 (DIRECCION_EXPEDIENTE §14: a más monto, cadena más grande y hasta dos pares): 1 = cadena chica y un par; 2 = mediana y un par; 3 = grande con segunda vuelta y dos pares (el segundo, subido a la frente). `lentes` cambia los pares cuando el guion lo pide (Amat y Pezuela: grande con un par). `tira` pega una línea de cautela debajo (`SEGÚN ULLOA`). Crece a la vista: lentes, cadena 0,35 s después y lo del nivel 3 de a 0,3 s | `encima={<Exageracion nivel padre ojos tira? />}` sobre un `Recorte` |
+| `Sorpresa.tsx` (nuevo) | La sorpresa del gato **en ocre por defecto** (§15), con `gato-sorpresa-ocre.png` de la muestra 19 (fondo `#c2a778` medido, igual al ocre de `FONDOS_SORPRESA`). `Gato.tsx` no se tocó (lo trabaja la muestra 19) y su `SorpresaGato` sigue en rojo por defecto para no cambiar las muestras hechas | `<Sorpresa t en dura />`; otro fondo con `fondo` |
+| `Recreacion.tsx` (nuevo) | **`MarcaRecreacion`**: tirita de papel en una esquina del documento generado, a máquina, en tinta, con filete fino; viaja con el documento | `<MarcaRecreacion esquina tam texto? />` dentro del contenedor del papel |
+
+### Contraste (medido)
+
+[`medir_contraste.py --nuevos`](medir_contraste.py) → `resultados/18-expediente/contraste-nuevos.json` (WCAG 2.x;
+«en el cuadro» = mediana del 4 % más oscuro de una caja contra la mitad clara, en el MP4 final).
+
+| Qué | Nominal | En el cuadro |
+|---|---|---|
+| CONTINÚA, violeta sobre la hoja | 8,63:1 | 6,91:1 |
+| MINISTRO DE HACIENDA, ocre | 5,11:1 | 4,23:1 (letra grande: pide 3:1) |
+| DESTITUIDO aclarado (paso anterior) | 3,20:1 | 3,28:1: a propósito pesa menos; sigue sobre 3:1 |
+| SEGÚN LA ACUSACIÓN, tinta sobre su tira | 13,55:1 | 13,48:1 |
+| «?» rojo sobre su halo de papel | 5,18:1 | — |
+| RECREACIÓN, tinta sobre su tira | 14,28:1 | 11,95:1 |
+| Hilo crudo sobre el corcho | — | 3,95:1 (el hilo rojo, 1,55:1: el crudo se ve más que el rojo) |
+| Hilo crudo contra la cartulina | 1,06:1 (apenas más claro) | — |
+| Gato azul sobre el ocre | — | 5,93:1 |
+
+ΔE OKLab del violeta de CONTINÚA contra las otras tintas de sello: 0,085 con el azul de ABSUELTO (cercano), 0,12–0,25 con
+las demás. **Por eso CONTINÚA no se apoya en el color:** su forma (banderín con flecha) y su lugar (al pie, a la derecha,
+o en el hueco del sello de un acta abierta) son la señal. Hilo crudo contra hilo rojo: ΔE 0,50.
+
+### Pase de imagen y lo que se corrigió
+
+- **Sello de dos pasos:** en la primera versión `MINISTRO DE HACIENDA` se salía del marco (la letra se calculaba a 0,5 em
+  por mayúscula) y, al corregirlo a 0,6 em, quedaba en 21 px, ilegible. Ahora va en tres renglones (`MINISTRO DE /
+  HACIENDA / 1843`). Los dos sellos se achicaron a 280 px para que el segundo no se saliera de la hoja.
+- **Varios rótulos:** en una flecha diagonal los tres rótulos se pisaban entre sí y tapaban el trazo (el rótulo se alejaba
+  medio alto aunque la flecha fuera casi vertical). Se corrigió la regla en `Flecha.tsx` (arriba) y la muestra pasó a una
+  deuda vertical con los tres rótulos a la derecha, uno por momento (1822, 1825, 1849).
+- **Ramas:** el rótulo de la flecha en L se iba lejos de su tramo; en L, el rótulo se apoya en su tramo.
+- **«?» de la acusada:** tapaba el nombre de la ficha; ahora va un poco antes de la punta y hacia arriba.
+- **Hilos sobre las fichas:** iban sobre el texto; ahora van de chinche a chinche. El hilo rojo de comparación va entre
+  dos chinches sueltas: entre dos personas habría afirmado una relación de culpa que no se muestra aquí.
+- **Acta abierta:** el recuadro del sello no aparecía si el acta tenía el banderín por sello; ahora se ve vacío hasta que cae.
+- **Observado y no corregido:** `revisar.py` marca un parpadeo local en 18l, cuadro 129 (una zona, salto 10,3 con
+  umbral 10). Es el golpe de pegado (`asienta` de la escala, ±0,1 %) sobre la trama de semitono de la cadena grande:
+  remuestrea los puntos y hierve un cuadro (**inferido** de los PNG de los cuadros 128–130 y 145). A tamaño real no se
+  ve como parpadeo. Las otras cuatro: cero parpadeos y cero cuadros vacíos.
+
+### Para Gerson
+
+1. CONTINÚA en violeta de tampón con forma de banderín, y el acta abierta con el recuadro del sello vacío.
+2. El sello de dos pasos: el primero se aclara y el corrector une los dos con una flecha.
+3. La flecha acusada con el «?» rojo sobre la punta.
+4. El hilo crudo (hueso, mate, con torsión) frente al rojo.
+5. Las tres tallas: la grande con segunda vuelta se sale del recorte a propósito (caricatura). En la muestra Vega lleva
+   la talla chica solo para enseñarla: §15 dice que en el episodio va **sin** cadena.
+6. RECREACIÓN como tirita en la esquina; en la muestra dice `RECREACIÓN · TEXTO DE Q, N. 121`, como pide el guion del Ep. 3.
+
+**Verificación:** `npm run typecheck` y `npm run reglas` sin errores; `npm run validar` de 001, 005 y 002: «Todo en orden».
+**No verificado:** el sonido escuchado con criterio, la prueba con otra persona, el render en la laptop de Gerson.
+**Qué costó:** render 109,3 s de pared los cinco finales (más un intento de 18h que falló en el cuadro 305 por un efecto de
+sonido de 0,4 s, más corto que sus dos fundidos: se alargó a 0,6 s). Agente y humano: no medidos. Créditos: ninguno.

@@ -1,0 +1,68 @@
+{
+ "nominal": {
+  "continua_violeta_sobre_hoja": 8.63,
+  "ministro_ocre_sobre_hoja": 5.11,
+  "destituido_tinta_sobre_hoja": 13.9,
+  "destituido_apagado_45pct_sobre_hoja": 3.2,
+  "segun_la_acusacion_sobre_su_tira": 13.55,
+  "pregunta_roja_sobre_su_halo": 5.18,
+  "recreacion_tinta_sobre_su_tira": 14.28,
+  "hilo_crudo_sobre_cartulina": 1.0,
+  "delta_e_oklab_continua_vs_otros_sellos": {
+   "azul_absuelto": 0.085,
+   "tinta_castigado": 0.204,
+   "gris": 0.122,
+   "rojo_impune": 0.252,
+   "sin_pena": 0.191,
+   "ocre_ascendido": 0.236
+  },
+  "delta_e_oklab_hilo_crudo_vs_rojo": 0.497
+ },
+ "medido_en_el_cuadro": {
+  "18h_continua": {
+   "tinta": "#4f387c",
+   "papel": "#e2dacb",
+   "contraste": 6.91
+  },
+  "18h_destituido_apagado": {
+   "tinta": "#7f776a",
+   "papel": "#e5ddcd",
+   "contraste": 3.28
+  },
+  "18h_ministro": {
+   "tinta": "#816224",
+   "papel": "#e6decd",
+   "contraste": 4.23
+  },
+  "18j_segun_la_acusacion": {
+   "tinta": "#22190a",
+   "papel": "#ebe2d1",
+   "contraste": 13.48
+  },
+  "18k_recreacion": {
+   "tinta": "#35261a",
+   "papel": "#f0e8d9",
+   "contraste": 11.95
+  },
+  "18k_hilo_crudo_sobre_corcho": {
+   "hilo": "#f5ebd9",
+   "corcho": "#8b6f54",
+   "contraste": 3.95
+  },
+  "18k_hilo_rojo_sobre_corcho": {
+   "hilo": "#a32a20",
+   "corcho": "#8b6f54",
+   "contraste": 1.55
+  },
+  "18k_cartulina": {
+   "papel": "#ede7e2",
+   "hilo_crudo_contra_cartulina": 1.06
+  },
+  "18k_sorpresa_gato_sobre_ocre": {
+   "gato": "#001591",
+   "fondo": "#c1a677",
+   "contraste": 5.93
+  }
+ },
+ "metodo": "WCAG 2.x; medido = mediana del 4 % más oscuro de la caja (2 % más claro para el hilo crudo) contra la mediana de la mitad clara (oscura) de la misma caja"
+}

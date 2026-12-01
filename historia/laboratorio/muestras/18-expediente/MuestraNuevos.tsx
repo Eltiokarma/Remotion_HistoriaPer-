@@ -1,7 +1,7 @@
 import { AbsoluteFill, Img, staticFile, useCurrentFrame } from 'remotion';
 import { Sfx } from '../../../src/components/audio/Sfx';
 import { Acta, selloContinua, type CampoActa, type SelloActa } from '../../../src/components/expediente/Acta';
-import { Cartulina, Hilo, HiloCrudo, Pieza, TableroCorcho } from '../../../src/components/expediente/Corcho';
+import { Cartulina, Chinche, Hilo, HiloCrudo, Pieza, TableroCorcho } from '../../../src/components/expediente/Corcho';
 import { Flecha } from '../../../src/components/expediente/Flecha';
 import { MarcaRecreacion } from '../../../src/components/expediente/Recreacion';
 import { Exageracion, Recorte, type NivelExageracion } from '../../../src/components/expediente/Recorte';
@@ -66,7 +66,7 @@ export const MuestraActaDosPasos: React.FC = () => {
       {todos.map((c, i) => <Sfx key={i} nombre={`tecla-${(i % 3) + 1}`} en={c.en} fps={FPS} volumen={0.35} />)}
       <Sfx nombre="sello" en={sellos[0].en} fps={FPS} volumen={0.8} />
       <Sfx nombre="sello" en={sellos[1].en} fps={FPS} volumen={0.8} />
-      <Sfx nombre="lapiz" en={sellos[1].en + 0.25} fps={FPS} volumen={0.35} dura={0.4} />
+      <Sfx nombre="lapiz" en={sellos[1].en + 0.25} fps={FPS} volumen={0.35} dura={0.6} />
       <Sfx nombre="sello" en={enC} fps={FPS} volumen={0.55} />
     </AbsoluteFill>
   );
@@ -148,10 +148,10 @@ export const MuestraFlechasNuevas: React.FC = () => {
         {/* acusada: el trazo rojo entero, el «?» del corrector sobre la punta y SEGÚN LA ACUSACIÓN */}
         <Flecha de={[495, 170]} a={[895, 175]} tipo={acusa.tipo} estado="acusada" texto={acusa.texto} en={2.2} dura={0.8} t={t} fps={FPS} curva={-0.18} ladoRotulo={1} semilla="nuevos-acusada" />
         {/* ramas: un nombramiento que se abre en dos (Castilla nombra a los dos comisionados) */}
-        <Flecha de={[1320, 612]} a={[1000, 772]} tipo={comis.tipo} texto={comis.texto} en={3.1} dura={0.8} t={t} fps={FPS} ladoRotulo={-1} semilla="nuevos-ramas"
+        <Flecha de={[1320, 612]} a={[1000, 772]} tipo={comis.tipo} rotulos={[{ texto: comis.texto ?? "", pos: 0.58, lado: 1 }]} en={3.1} dura={0.8} t={t} fps={FPS} ladoRotulo={1} semilla="nuevos-ramas"
           ramas={[{ desde: 0.12, a: [1640, 772] }]} />
       </TableroCorcho>
-      <Leyenda x={780} y={560} t={t} en={2.6} titulo="VARIOS RÓTULOS" sub="un trazo, tres momentos" />
+      <Leyenda x={700} y={770} t={t} en={2.6} titulo="VARIOS RÓTULOS" sub="un trazo, tres momentos" />
       <Leyenda x={1560} y={140} t={t} en={3.3} titulo="ACUSADA" sub="«?» y SEGÚN LA ACUSACIÓN" />
       <Leyenda x={1320} y={995} t={t} en={4.2} titulo="CON RAMAS" sub="un origen, dos destinos" />
       <Sfx nombre="lapiz" en={1.0} fps={FPS} volumen={0.35} dura={1.2} />
@@ -173,25 +173,26 @@ export const MuestraHiloRecreacion: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: '#17110c', overflow: 'hidden' }}>
       <TableroCorcho>
-        {/* lo que dejó el Ep. 1: la ficha de La Serna, ya en el tablero */}
-        <Ficha id="la_serna" x={260} y={220} t={t} rot={-2} />
-        <Ficha id="sucre" x={760} y={560} cae={0.2} t={t} rot={1.5} />
-        <HiloCrudo de={[175, 275]} a={[680, 600]} en={0.7} t={t} />
-        {/* para comparar: el hilo rojo de la culpa entre dos piezas del mismo episodio */}
-        <Ficha id="pezuela" x={260} y={800} t={t} rot={1} />
-        <Hilo de={[180, 860]} a={[680, 640]} en={1.3} t={t} />
+        {/* lo que dejó el Ep. 1: la ficha de La Serna, ya en el tablero; el hilo crudo va de chinche a chinche */}
+        <Ficha id="la_serna" x={300} y={240} t={t} rot={-2} />
+        <Ficha id="sucre" x={880} y={600} cae={0.2} t={t} rot={1.5} />
+        <HiloCrudo de={[390, 159]} a={[970, 519]} en={0.7} t={t} />
+        {/* para comparar el material (sin piezas: no afirma ninguna relación): el hilo rojo de la culpa */}
+        <Chinche x={170} y={880} color="negra" t={t} />
+        <Chinche x={760} y={830} color="negra" t={t} />
+        <Hilo de={[170, 880]} a={[760, 830]} en={1.3} t={t} />
         {/* un papel generado con un texto real encima: lleva RECREACIÓN */}
         <Pieza x={1440} y={500} ancho={560} rot={2} cae={1.9} t={t} chinche={{ color: 'crema', dx: 0, dy: -340 }}>
           <div style={{ position: 'relative', width: 560, height: 750 }}>
             <Img src={staticFile(RUTA_CARTA)} style={{ width: 560, height: 750, display: 'block' }} />
             <div style={{ position: 'absolute', left: 44, right: 44, top: 300, background: 'rgba(241,234,219,.95)', padding: '14px 18px', boxShadow: '0 3px 6px rgba(0,0,0,.3)',
               fontFamily: fuente.maquina, fontSize: 27, lineHeight: 1.25, color: '#231a12' }}>{CARTA}</div>
-            <MarcaRecreacion esquina="arriba-der" tam={24} texto="RECREACIÓN · TEXTO DE Q, N. 121" />
+            <MarcaRecreacion esquina="abajo-izq" tam={24} margen={34} texto="RECREACIÓN · TEXTO DE Q, N. 121" />
           </div>
         </Pieza>
       </TableroCorcho>
       <Leyenda x={500} y={40} t={t} en={1.6} titulo="HILO CRUDO" sub="viene del episodio anterior" />
-      <Leyenda x={500} y={960} t={t} en={2.0} titulo="HILO ROJO" sub="culpa" />
+      <Leyenda x={500} y={930} t={t} en={2.0} titulo="HILO ROJO" sub="culpa (para comparar)" />
       <Sorpresa t={t} en={4.1} dura={1.4} />
       <Sfx nombre="hoja" en={0.2} fps={FPS} volumen={0.3} />
       <Sfx nombre="soplo" en={0.7} fps={FPS} volumen={0.25} />
@@ -212,7 +213,7 @@ export const MuestraHiloRecreacion: React.FC = () => {
  */
 const RETRATOS: { id: string; nivel: NivelExageracion; src: string; recorte: { cx: number; cy: number; ancho: number }; ojos: [number, number]; tira?: string }[] = [
   { id: 'vega', nivel: 1, src: 'videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-vega.png', recorte: { cx: 0.5, cy: 0.46, ancho: 0.5 }, ojos: [0.47, 0.36], tira: 'SEGÚN ULLOA' },
-  { id: 'la_fuente', nivel: 2, src: 'videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-fuente-1825.png', recorte: { cx: 0.5, cy: 0.45, ancho: 0.46 }, ojos: [0.47, 0.36] },
+  { id: 'la_fuente', nivel: 2, src: 'videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-fuente-1825.png', recorte: { cx: 0.5, cy: 0.45, ancho: 0.46 }, ojos: [0.46, 0.41] },
   { id: 'castelldosrius', nivel: 3, src: 'videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-virrey.png', recorte: { cx: 0.5, cy: 0.46, ancho: 0.5 }, ojos: [0.47, 0.36] },
 ];
 
@@ -233,11 +234,11 @@ export const MuestraExageracion: React.FC = () => {
           );
         })}
       </TableroCorcho>
-      {RETRATOS.map((r, i) => {
-        const p = persona(r.id);
-        return <Leyenda key={r.id} x={330 + 30 + i * 600} y={905} t={t} en={1.0 + i * 0.75} titulo={`NIVEL ${r.nivel} · ${nombreCorto(p).split(',')[0].toUpperCase()}`}
-          sub={['cadena chica, un par', 'cadena mediana, un par', 'cadena grande, dos pares'][i]} />;
-      })}
+      {/* leyenda de laboratorio: el apellido por el que el guion los nombra */}
+      {RETRATOS.map((r, i) => (
+        <Leyenda key={r.id} x={330 + 30 + i * 600} y={905} t={t} en={1.0 + i * 0.75} titulo={`NIVEL ${r.nivel} · ${['VEGA', 'LA FUENTE', 'CASTELLDOSRIUS'][i]}`}
+          sub={['cadena chica, un par', 'cadena mediana, un par', 'cadena grande, dos pares'][i]} />
+      ))}
       <Sfx nombre="soplo" en={0.2} fps={FPS} volumen={0.3} />
       {RETRATOS.map((r, i) => <Sfx key={r.id} nombre="golpe" en={1.0 + i * 0.75} fps={FPS} volumen={0.45 + i * 0.1} />)}
       {RETRATOS.map((r, i) => <Sfx key={`m${r.id}`} nombre="monedas" en={1.35 + i * 0.75} fps={FPS} volumen={0.3 + i * 0.1} dura={0.7} />)}

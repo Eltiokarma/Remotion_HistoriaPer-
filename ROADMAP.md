@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **51** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **52** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -106,6 +106,7 @@ gantt
   Rostros del expediente (Ep. 1–4) :done, expedienterostros, 2026-12-01, 1d
   Manuscritos con el expediente Ep. 1 v3, Ep. 2 v4, Ep. 3 v3, Ep. 4 v2 :done, expedientemanuscritos, 2026-12-01, 1d
   Las mascotas dentro del video respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19) :done, lab19mascotas, 2026-12-01, 1d
+  Piezas del expediente con lo que piden los manuscritos CONTINÚA, acta abierta y de dos pasos, flecha acusada, varios rótulos y ramas, hilo crudo, tallas de exageración, sorpresa en ocre y RECREACIÓN :done, lab18estadosnuevos, 2026-12-01, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -646,6 +647,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 147.4 s en contenedor · tokens ¿?
   - Nota: DIRECCION_EXPEDIENTE §14 y §15. Higgsfield: 4 créditos (697 → 693). Render: tramo del Ep. 2 62,7 s + finales 51,9 s (19a) y 32,8 s (19b), sin contar las repeticiones. Cada respiro con acción alarga la escena 5,0 s. Recomendación: presencia del cuervo en cada vuelta al corcho, 3–5 reacciones cortas, 1–2 respiros con acción y 1 sorpresa por episodio (≤ 12 s agregados). Falta el visto bueno de Gerson, subir los PNG nuevos a R2 y la prueba con otra persona.
   - Evidencia: [19-mascotas-en-el-video/INFORME.md](historia/laboratorio/muestras/19-mascotas-en-el-video/INFORME.md) · [18-expediente/RECURSOS.md](historia/laboratorio/muestras/18-expediente/RECURSOS.md) · [19a-respiro/final-caliente.json](historia/laboratorio/resultados/19a-respiro/final-caliente.json) · [19b-corcho-mascotas/final-caliente.json](historia/laboratorio/resultados/19b-corcho-mascotas/final-caliente.json)
+- [x] **Piezas del expediente con lo que piden los manuscritos: CONTINÚA, acta abierta y de dos pasos, flecha acusada, varios rótulos y ramas, hilo crudo, tallas de exageración, sorpresa en ocre y RECREACIÓN** `lab-18-estados-nuevos` — ✅ hecho
+  - Entregable: Acta.tsx, Flecha.tsx, Corcho.tsx (HiloCrudo), Recorte.tsx (Exageracion), Sorpresa.tsx y Recreacion.tsx; cinco clips (18h–18l) y la sección «Estados nuevos que piden los manuscritos» del INFORME.md de la muestra 18
+  - Depende de: `lab-18-ajustes`
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R 109.3 s en contenedor · tokens ¿?
+  - Nota: DIRECCION_EXPEDIENTE §14–15 y las pasadas de fe de los cuatro manuscritos. CONTINÚA en violeta de tampón con forma de banderín (8,63:1 nominal, 6,91:1 en el cuadro). selloDe() ahora reconoce sin_pena_registrada. Gato.tsx no se tocó: la sorpresa en ocre por defecto va en Sorpresa.tsx. Un parpadeo local en 18l (golpe de pegado sobre el semitono), observado y no corregido. Falta el visto bueno de Gerson.
+  - Evidencia: [18-expediente/INFORME.md](historia/laboratorio/muestras/18-expediente/INFORME.md) · [18-expediente/contraste-nuevos.json](historia/laboratorio/resultados/18-expediente/contraste-nuevos.json) · [18h-acta-dos-pasos/final.json](historia/laboratorio/resultados/18h-acta-dos-pasos/final.json) · [18l-exageracion/final.json](historia/laboratorio/resultados/18l-exageracion/final.json)
 
 ## Máquinas
 

@@ -1,0 +1,20 @@
+{
+  "video": "out/18l-exageracion/final.mp4",
+  "cuadros": 150,
+  "cambio_medio": 2.446,
+  "cambio_maximo": {
+    "cuadro": 15,
+    "valor": 19.05
+  },
+  "parpadeos": [],
+  "parpadeos_locales": [
+    {
+      "cuadro": 129,
+      "zonas": 1,
+      "salto_max": 10.3
+    }
+  ],
+  "cuadros_vacios": [],
+  "cambio_medio_ultimo_segundo": 1.365,
+  "metodo": "gris 320×180, todos los cuadros; parpadeo global = salto medio > 4 y > 4× la diferencia entre sus vecinos; parpadeo local = lo mismo por zona de una rejilla 8×8 con umbral 10; vacío = desviación < 2. No ve: el primer y el último cuadro como parpadeo (no tienen dos vecinos), defectos que duran 2 cuadros o más, defectos que no cambian el brillo (color, forma), errores de contenido."
+}

@@ -2242,6 +2242,35 @@
         "maquina": "contenedor"
       },
       "nota": "DIRECCION_EXPEDIENTE §14 y §15. Higgsfield: 4 créditos (697 → 693). Render: tramo del Ep. 2 62,7 s + finales 51,9 s (19a) y 32,8 s (19b), sin contar las repeticiones. Cada respiro con acción alarga la escena 5,0 s. Recomendación: presencia del cuervo en cada vuelta al corcho, 3–5 reacciones cortas, 1–2 respiros con acción y 1 sorpresa por episodio (≤ 12 s agregados). Falta el visto bueno de Gerson, subir los PNG nuevos a R2 y la prueba con otra persona."
+    },
+    {
+      "id": "lab-18-estados-nuevos",
+      "fase": "e2",
+      "titulo": "Piezas del expediente con lo que piden los manuscritos: CONTINÚA, acta abierta y de dos pasos, flecha acusada, varios rótulos y ramas, hilo crudo, tallas de exageración, sorpresa en ocre y RECREACIÓN",
+      "entregable": "Acta.tsx, Flecha.tsx, Corcho.tsx (HiloCrudo), Recorte.tsx (Exageracion), Sorpresa.tsx y Recreacion.tsx; cinco clips (18h–18l) y la sección «Estados nuevos que piden los manuscritos» del INFORME.md de la muestra 18",
+      "estado": "hecho",
+      "depende_de": [
+        "lab-18-ajustes"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/laboratorio/muestras/18-expediente/INFORME.md",
+        "historia/laboratorio/resultados/18-expediente/contraste-nuevos.json",
+        "historia/laboratorio/resultados/18h-acta-dos-pasos/final.json",
+        "historia/laboratorio/resultados/18l-exageracion/final.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 109.3,
+        "maquina": "contenedor"
+      },
+      "nota": "DIRECCION_EXPEDIENTE §14–15 y las pasadas de fe de los cuatro manuscritos. CONTINÚA en violeta de tampón con forma de banderín (8,63:1 nominal, 6,91:1 en el cuadro). selloDe() ahora reconoce sin_pena_registrada. Gato.tsx no se tocó: la sorpresa en ocre por defecto va en Sorpresa.tsx. Un parpadeo local en 18l (golpe de pegado sobre el semitono), observado y no corregido. Falta el visto bueno de Gerson."
     }
   ]
 }

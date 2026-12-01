@@ -309,7 +309,8 @@ export const Flecha: React.FC<FlechaProps> = ({
     // empinada, medio ANCHO del rótulo, no medio alto)
     const nx = -Math.sin(angM) * lado, ny = Math.cos(angM) * lado;
     // el del medio mira todo el trazo (como siempre); los demás, solo su vecindad, para no irse lejos por una curva ajena
-    const vecinos = pos === 0.5 ? base : base.filter((p) => Math.hypot(p[0] - centro[0], p[1] - centro[1]) < LB * 0.3);
+    // la en L va pegada a su tramo (sus otros tramos son rectos y lo alejarían de más)
+    const vecinos = e.cuerpo === 'en_l' ? [] : pos === 0.5 ? base : base.filter((p) => Math.hypot(p[0] - centro[0], p[1] - centro[1]) < LB * 0.3);
     const sobresale = Math.max(0, ...vecinos.map((p) => (p[0] - centro[0]) * nx + (p[1] - centro[1]) * ny));
     // una flecha casi vertical lleva el rótulo derecho (girarlo 14° no lo alinea y solo lo tuerce)
     const giro = Math.abs(ang) > 60 ? 0 : clamp(ang, -14, 14);

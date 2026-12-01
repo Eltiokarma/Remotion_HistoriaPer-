@@ -146,7 +146,84 @@ def sellos():
 
 SIN_PENA = "#8a4b3e"
 
+def cuadro(muestra, n):
+    """Un cuadro del MP4 final (ffmpeg, cuadro n contado desde 0) como arreglo RGB."""
+    import subprocess
+    import numpy as np
+    from PIL import Image
+    from io import BytesIO
+    mp4 = H / "laboratorio" / "out" / muestra / "final.mp4"
+    png = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp4), "-vf", f"select=eq(n\\,{n})", "-vsync", "0", "-frames:v", "1", "-f", "image2", "-c:v", "png", "-"],
+                         check=True, capture_output=True).stdout
+    return np.asarray(Image.open(BytesIO(png)).convert("RGB")).astype(float)
+
+
+def hexa(v):
+    return "#" + "".join(f"{int(round(x)):02x}" for x in v)
+
+
+def tinta_y_fondo(im, caja, oscuro=True, pct=4):
+    """Mediana del `pct` % más oscuro (o más claro) de la caja contra la mediana del resto: la tinta y su papel, medidos."""
+    import numpy as np
+    x0, y0, x1, y1 = caja
+    px = im[y0:y1, x0:x1].reshape(-1, 3)
+    lum = px @ np.array([0.2126, 0.7152, 0.0722])
+    orden = np.argsort(lum if oscuro else -lum)
+    k = max(1, len(px) * pct // 100)
+    t, f = np.median(px[orden[:k]], axis=0), np.median(px[orden[len(px) // 2:]] if oscuro else px[orden[len(px) // 2:]], axis=0)
+    return hexa(t), hexa(f)
+
+
+def nuevos():
+    """Muestras 18h–18l: contraste nominal (WCAG 2.x sobre su papel) y medido en el cuadro final (cajas a mano, en px de 1920 × 1080)."""
+    hoja, papel_rotulo = "#efe7d6", "#ede4d3"
+    nominal = {
+        "continua_violeta_sobre_hoja": cr("#4a2f7a", hoja),
+        "ministro_ocre_sobre_hoja": cr("#7d5a12", hoja),
+        "destituido_tinta_sobre_hoja": cr("#231a12", hoja),
+        "destituido_apagado_45pct_sobre_hoja": cr(mezcla("#231a12", 0.92 * 0.55, hoja), hoja),
+        "segun_la_acusacion_sobre_su_tira": cr("#231a12", papel_rotulo),
+        "pregunta_roja_sobre_su_halo": cr("#b3261e", papel_rotulo),
+        "recreacion_tinta_sobre_su_tira": cr("#231a12", "#f1eadb"),
+        "hilo_crudo_sobre_cartulina": cr("#f4eedf", "#f3eee3"),
+        "delta_e_oklab_continua_vs_otros_sellos": {k: round(sum((x - y) ** 2 for x, y in zip(oklab("#4a2f7a"), oklab(v))) ** 0.5, 3)
+                                                   for k, v in {"azul_absuelto": "#2c4a73", "tinta_castigado": "#231a12", "gris": "#4a4d52", "rojo_impune": "#b3261e",
+                                                                "sin_pena": SIN_PENA, "ocre_ascendido": "#7d5a12"}.items()},
+        "delta_e_oklab_hilo_crudo_vs_rojo": round(sum((x - y) ** 2 for x, y in zip(oklab("#f4eedf"), oklab("#a32a20"))) ** 0.5, 3),
+    }
+    medido = {}
+    im = cuadro("18h-acta-dos-pasos", 415)
+    for nombre, caja in {"continua": (1275, 955, 1590, 1035), "destituido_apagado": (330, 760, 590, 880), "ministro": (340, 905, 600, 1020)}.items():
+        t, f = tinta_y_fondo(im, caja)
+        medido[f"18h_{nombre}"] = {"tinta": t, "papel": f, "contraste": cr(t, f)}
+    im = cuadro("18j-flechas-nuevas", 175)
+    t, f = tinta_y_fondo(im, (585, 262, 880, 292))
+    medido["18j_segun_la_acusacion"] = {"tinta": t, "papel": f, "contraste": cr(t, f)}
+    im = cuadro("18k-hilo-recreacion", 110)
+    t, f = tinta_y_fondo(im, (1205, 856, 1700, 900))
+    medido["18k_recreacion"] = {"tinta": t, "papel": f, "contraste": cr(t, f)}
+    h, c = tinta_y_fondo(im, (640, 300, 800, 440), oscuro=False, pct=2)
+    medido["18k_hilo_crudo_sobre_corcho"] = {"hilo": h, "corcho": c, "contraste": cr(h, c)}
+    # el hilo rojo, para comparar: su color nominal sobre el mismo corcho medido (en el cuadro, el hilo de 4 px se mezcla con su sombra)
+    medido["18k_hilo_rojo_sobre_corcho"] = {"hilo": "#a32a20", "corcho": c, "contraste": cr("#a32a20", c)}
+    # la cartulina de las fichas, medida en el cuadro (mediana de su zona sin letras): el hilo crudo tiene que ser al menos tan claro
+    import numpy as np
+    zona = im[300:330, 160:330].reshape(-1, 3)
+    medido["18k_cartulina"] = {"papel": hexa(np.median(zona, axis=0)), "hilo_crudo_contra_cartulina": cr("#f4eedf", hexa(np.median(zona, axis=0)))}
+    im = cuadro("18k-hilo-recreacion", 140)
+    t, f = tinta_y_fondo(im, (300, 200, 1600, 900), oscuro=True, pct=30)
+    medido["18k_sorpresa_gato_sobre_ocre"] = {"gato": t, "fondo": f, "contraste": cr(t, f)}
+    res = {"nominal": nominal, "medido_en_el_cuadro": medido,
+           "metodo": "WCAG 2.x; medido = mediana del 4 % más oscuro de la caja (2 % más claro para el hilo crudo) contra la mediana de la mitad clara (oscura) de la misma caja"}
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "contraste-nuevos.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(res, ensure_ascii=False, indent=1))
+
+
 if __name__ == "__main__":
+    if len(sys.argv) == 2 and sys.argv[1] == "--nuevos":
+        nuevos()
+        sys.exit(0)
     if len(sys.argv) == 4 and sys.argv[1] == "--corcho":
         corcho(sys.argv[2], sys.argv[3])
     elif len(sys.argv) == 2 and sys.argv[1] == "--sellos":
