@@ -10,16 +10,29 @@ CELDA = 2000  # cada «lugar» de una escena está a 2000 px del anterior: la c�
 
 
 class Voz:
-    def __init__(self, carpeta):
+    """Los tiempos de la voz, en segundos de la escena.
+
+    `respiros` (A3, DIRECCION_EXPEDIENTE §12): {escena: [(k, segundos), …]} intercala un respiro de montaje sin voz en la pausa
+    que sigue a la frase k de la toma ya grabada (la toma no se regraba: el motor la parte, `voz_respiros` de escenas.json).
+    Todo lo que devuelven W y FIN ya está corrido por los respiros de antes; `respiro(s, k)` da la ventana sin voz.
+    """
+
+    def __init__(self, carpeta, respiros=None):
         self.T = json.loads((Path(carpeta) / "narracion_tiempos.json").read_text(encoding="utf-8"))
+        self.R = {s: sorted(v) for s, v in (respiros or {}).items()}
 
     def f(self, s, i):
         return self.T[s]["frases"][i]
 
+    def corre(self, s, i):
+        """Segundos de respiro que hay antes de la frase i."""
+        return sum(d for k, d in self.R.get(s, []) if k < i)
+
     def W(self, s, i, palabra=None, n=1, antes=0.12):
         fr = self.f(s, i)
+        c = self.corre(s, i)
         if palabra is None:
-            return round(fr["desde"], 2)
+            return round(fr["desde"] + c, 2)
         txt = fr["texto"].lower()
         pos = -1
         for _ in range(n):
@@ -27,13 +40,35 @@ class Voz:
         if pos < 0:
             raise SystemExit(f"{s}[{i}]: no está «{palabra}» en «{fr['texto']}»")
         k = pos / max(1, len(txt))
-        return round(max(0, fr["desde"] + (fr["hasta"] - fr["desde"]) * k - antes), 2)
+        return round(max(0, fr["desde"] + (fr["hasta"] - fr["desde"]) * k - antes) + c, 2)
 
     def FIN(self, s, i):
-        return round(self.f(s, i)["hasta"], 2)
+        return round(self.f(s, i)["hasta"] + self.corre(s, i), 2)
 
     def dur(self, s):
+        """Duración del MP3 (sin respiros)."""
         return self.T[s]["duracion"]
+
+    def total(self, s):
+        """La voz con sus respiros intercalados (sin la cola)."""
+        return round(self.T[s]["duracion"] + sum(d for _, d in self.R.get(s, [])), 2)
+
+    def en_voz(self, s, k):
+        """Segundo del MP3 donde se intercala el respiro de la pausa que sigue a la frase k: el centro de la pausa."""
+        fr = self.T[s]["frases"]
+        a = fr[k]["hasta"]
+        b = fr[k + 1]["desde"] if k + 1 < len(fr) else self.T[s]["duracion"]
+        return round((a + b) / 2, 3)
+
+    def respiro(self, s, k):
+        """(desde, hasta) en segundos de la escena: de que termina la frase k a que empieza la siguiente (pausa + respiro)."""
+        fr = self.T[s]["frases"]
+        hasta = self.W(s, k + 1) if k + 1 < len(fr) else round(self.total(s), 2)
+        return self.FIN(s, k), hasta
+
+    def voz_respiros(self, s):
+        """Para escenas.json: [{en (segundo del MP3), dura}]."""
+        return [{"en": self.en_voz(s, k), "dura": d} for k, d in self.R.get(s, [])]
 
 
 def img(src, x, y, w, en=0, **kw):

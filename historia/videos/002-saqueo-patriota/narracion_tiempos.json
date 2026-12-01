@@ -639,144 +639,162 @@
   ]
  },
  "s09": {
-  "duracion": 117.31,
+  "duracion": 149.83,
   "frases": [
    {
     "texto": "Para que Londres volviera a prestar, había que arreglar la deuda vieja.",
     "desde": 0.3,
-    "hasta": 4.08,
+    "hasta": 3.92,
     "cubre": 1.0
    },
    {
     "texto": "Castilla, ya presidente, se lo encargó a dos comisionados peruanos.",
-    "desde": 5.08,
-    "hasta": 9.1,
+    "desde": 4.92,
+    "hasta": 8.92,
     "cubre": 1.0
    },
    {
     "texto": "El acuerdo se firmó en enero de mil ochocientos cuarenta y nueve.",
-    "desde": 9.56,
-    "hasta": 12.8,
+    "desde": 9.38,
+    "hasta": 12.6,
     "cubre": 1.0
    },
    {
     "texto": "A los dueños de los bonos les tocaría la mitad de lo que dejara el guano vendido en Gran Bretaña.",
-    "desde": 13.24,
-    "hasta": 17.7,
+    "desde": 13.04,
+    "hasta": 17.48,
     "cubre": 1.0
    },
    {
     "texto": "Con los intereses atrasados, la deuda reconocida llegó a unos tres millones seiscientas mil libras: casi el doble de lo prestado.",
-    "desde": 18.16,
-    "hasta": 25.48,
+    "desde": 17.88,
+    "hasta": 25.36,
     "cubre": 0.8571428571428571
    },
    {
     "texto": "Para canjear los bonos viejos, los comisionados eligieron una casa de Londres que Quiroz llama de dudoso prestigio.",
-    "desde": 26.68,
-    "hasta": 32.82,
+    "desde": 27.86,
+    "hasta": 34.08,
     "cubre": 1.0
    },
    {
     "texto": "Ese contrato incluía un premio no revelado para ellos.",
-    "desde": 33.26,
-    "hasta": 36.22,
+    "desde": 34.44,
+    "hasta": 37.42,
     "cubre": 1.0
    },
    {
     "texto": "Además recibieron su comisión en bonos nuevos, y según Quiroz más que duplicaron esa ganancia en poco tiempo.",
-    "desde": 36.66,
-    "hasta": 42.74,
+    "desde": 37.82,
+    "hasta": 43.84,
     "cubre": 1.0
    },
    {
-    "texto": "Falta la cuenta: lo que costó la corrupción, comparado con lo que gastaba el Estado.",
-    "desde": 44.24,
-    "hasta": 48.64,
+    "texto": "Falta la cuenta que sacó Alfonso Quiroz: lo que costó la corrupción, comparado con lo que gastaba el Estado.",
+    "desde": 48.84,
+    "hasta": 54.5,
     "cubre": 1.0
    },
    {
     "texto": "Al final de la colonia, ese costo equivalía a unos cuatro de cada diez pesos del gasto.",
-    "desde": 49.04,
-    "hasta": 53.92,
+    "desde": 54.86,
+    "hasta": 59.7,
     "cubre": 1.0
    },
    {
     "texto": "En la independencia temprana, por cada diez pesos que gastaba el Estado, equivalía a casi catorce.",
-    "desde": 54.28,
-    "hasta": 59.66,
+    "desde": 60.02,
+    "hasta": 65.36,
     "cubre": 1.0
    },
    {
     "texto": "Pasa de diez porque Quiroz cuenta también costos indirectos: el contrabando y la inversión que no llegó.",
-    "desde": 60.66,
-    "hasta": 66.2,
+    "desde": 66.36,
+    "hasta": 71.88,
     "cubre": 1.0
    },
    {
     "texto": "Queda la última pregunta: ¿alguien pagó por todo lo anterior?",
-    "desde": 67.7,
-    "hasta": 71.08,
+    "desde": 73.38,
+    "hasta": 76.82,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Contra Kinder, los diplomáticos peruanos vieron un solo remedio: un juicio en Inglaterra.",
+    "desde": 77.82,
+    "hasta": 82.78,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Lo llamaron un mal mayor, porque allí los pleitos eran lentos y muy caros.",
+    "desde": 83.12,
+    "hasta": 87.62,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Los contratos de los comisionados se criticaron después, por la sospecha de que ellos mismos se habían beneficiado con el canje.",
+    "desde": 88.62,
+    "hasta": 94.82,
     "cubre": 1.0
    },
    {
     "texto": "A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, acusado de conspiración y de peculado.",
-    "desde": 72.08,
-    "hasta": 78.0,
+    "desde": 95.82,
+    "hasta": 101.74,
     "cubre": 1.0
    },
    {
     "texto": "Peculado es robar los fondos públicos que uno tiene a su cargo.",
-    "desde": 78.34,
-    "hasta": 81.62,
+    "desde": 102.02,
+    "hasta": 105.26,
     "cubre": 1.0
    },
    {
     "texto": "Años después volvió al gobierno, y llegó a ministro de Hacienda.",
-    "desde": 82.0,
-    "hasta": 85.08,
+    "desde": 105.58,
+    "hasta": 108.76,
     "cubre": 1.0
    },
    {
     "texto": "Hubo una excepción.",
-    "desde": 86.08,
-    "hasta": 87.1,
+    "desde": 112.76,
+    "hasta": 113.7,
     "cubre": 1.0
    },
    {
     "texto": "José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron.",
-    "desde": 87.48,
-    "hasta": 94.9,
+    "desde": 114.04,
+    "hasta": 121.44,
     "cubre": 1.0
    },
    {
     "texto": "Londres quedó arreglado.",
-    "desde": 96.4,
-    "hasta": 97.58,
+    "desde": 124.44,
+    "hasta": 125.68,
     "cubre": 1.0
    },
    {
     "texto": "Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria.",
-    "desde": 98.0,
-    "hasta": 102.54,
+    "desde": 125.98,
+    "hasta": 130.72,
     "cubre": 1.0
    },
    {
     "texto": "Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados.",
-    "desde": 102.92,
-    "hasta": 109.1,
+    "desde": 131.12,
+    "hasta": 137.88,
     "cubre": 1.0
    },
    {
     "texto": "Esa deuda también se iba a pagar con el guano.",
-    "desde": 109.54,
-    "hasta": 112.04,
+    "desde": 138.44,
+    "hasta": 141.06,
     "cubre": 1.0
    },
    {
     "texto": "Próximo episodio: La deuda defraudada.",
-    "desde": 113.84,
-    "hasta": 116.8,
+    "desde": 146.36,
+    "hasta": 149.32,
     "cubre": 1.0
    }
   ]

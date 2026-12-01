@@ -7,7 +7,7 @@
   "stability": 0.65,
   "similarity_boost": 0.8
  },
- "nota": "Generado por narracion_construir.py desde guion-v3.md; no se edita a mano. Una toma por escena (scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. Ep. 2, con eleven_v4 (como el Ep. 1).",
+ "nota": "Generado por narracion_construir.py desde guion-v4.md; no se edita a mano. Una toma por escena (scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. Ep. 2, con eleven_v4 (como el Ep. 1).",
  "respiro_minimo": 1.0,
  "nota_respiro": "v4 encadena los párrafos (las pausas de 1 a 1,2 s salían de ~0,45 s): desde 1 s se garantizan con el aire de la toma, para que cada párrafo tenga su corte al editar.",
  "cortes": {
@@ -15,7 +15,56 @@
    "8": 2.0
   },
   "s09": {
-   "21": 1.5
+   "24": 5.0
+  }
+ },
+ "nota_respiros_montaje": "Pausas que el v4 alarga sin regrabar (s00 a s08): segundos de más después de cada frase; se resuelven en el montaje (voz_respiros).",
+ "respiros_montaje": {
+  "s00": {
+   "5": 1.0
+  },
+  "s01": {
+   "4": 1.0,
+   "6": 2.5
+  },
+  "s02": {
+   "5": 4.8,
+   "11": 1.0
+  },
+  "s03": {
+   "0": 1.8,
+   "4": 4.8,
+   "5": 1.3,
+   "9": 2.5
+  },
+  "s04": {
+   "2": 1.5,
+   "6": 1.3,
+   "10": 2.5
+  },
+  "s05": {
+   "1": 2.5,
+   "6": 2.3,
+   "8": 2.8,
+   "11": 2.0
+  },
+  "s06": {
+   "3": 1.0,
+   "8": 1.3,
+   "11": 2.0,
+   "12": 3.5
+  },
+  "s07": {
+   "2": 2.0,
+   "5": 1.5,
+   "7": 1.3,
+   "8": 2.0,
+   "12": 4.5
+  },
+  "s08": {
+   "6": 1.8,
+   "9": 1.0,
+   "12": 4.5
   }
  },
  "frases": {
@@ -452,7 +501,7 @@
    ],
    [
     "[calm] [serious] Con los intereses atrasados, la deuda reconocida llegó a unos tres millones seiscientas mil libras: casi el doble de lo prestado.",
-    1.2
+    2.5
    ],
    [
     "[calm] [serious] Para canjear los bonos viejos, los comisionados eligieron una casa de Londres que Quiroz llama de dudoso prestigio.",
@@ -464,10 +513,10 @@
    ],
    [
     "[calm] [serious] Además recibieron su comisión en bonos nuevos, y según Quiroz más que duplicaron esa ganancia en poco tiempo.",
-    1.5
+    5.0
    ],
    [
-    "[calm] [serious] Falta la cuenta: lo que costó la corrupción, comparado con lo que gastaba el Estado.",
+    "[calm] [serious] Falta la cuenta que sacó Alfonso Quiroz: lo que costó la corrupción, comparado con lo que gastaba el Estado.",
     0.6
    ],
    [
@@ -487,6 +536,18 @@
     1.0
    ],
    [
+    "[calm] [serious] Contra Kinder, los diplomáticos peruanos vieron un solo remedio: un juicio en Inglaterra.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Lo llamaron un mal mayor, porque allí los pleitos eran lentos y muy caros.",
+    1.0
+   ],
+   [
+    "[calm] [serious] Los contratos de los comisionados se criticaron después, por la sospecha de que ellos mismos se habían beneficiado con el canje.",
+    1.0
+   ],
+   [
     "[calm] [serious] A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, acusado de conspiración y de peculado.",
     0.3
    ],
@@ -496,7 +557,7 @@
    ],
    [
     "[calm] [serious] Años después volvió al gobierno, y llegó a ministro de Hacienda.",
-    1.0
+    4.0
    ],
    [
     "[calm] [serious] Hubo una excepción.",
@@ -504,7 +565,7 @@
    ],
    [
     "[calm] [serious] José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron.",
-    1.5
+    3.0
    ],
    [
     "[calm] [serious] Londres quedó arreglado.",
@@ -520,7 +581,7 @@
    ],
    [
     "[serious] [softly] Esa deuda también se iba a pagar con el guano.",
-    1.5
+    5.0
    ],
    [
     "[calm] [warm] Próximo episodio: La deuda defraudada.",

@@ -540,7 +540,7 @@
   ]
  },
  "s09": {
-  "duracion": 140.92,
+  "duracion": 176.12,
   "frases": [
    {
     "desde": 0.3,
@@ -568,93 +568,108 @@
     "texto": "Con los intereses atrasados, la deuda reconocida llegó a unos tres millones seiscientas mil libras: casi el doble de lo prestado."
    },
    {
-    "desde": 32.75,
-    "hasta": 39.67,
+    "desde": 34.05,
+    "hasta": 40.97,
     "texto": "Para canjear los bonos viejos, los comisionados eligieron una casa de Londres que Quiroz llama de dudoso prestigio."
    },
    {
-    "desde": 40.17,
-    "hasta": 43.63,
+    "desde": 41.47,
+    "hasta": 44.93,
     "texto": "Ese contrato incluía un premio no revelado para ellos."
    },
    {
-    "desde": 44.23,
-    "hasta": 51.15,
+    "desde": 45.53,
+    "hasta": 52.45,
     "texto": "Además recibieron su comisión en bonos nuevos, y según Quiroz más que duplicaron esa ganancia en poco tiempo."
    },
    {
-    "desde": 52.65,
-    "hasta": 58.42,
-    "texto": "Falta la cuenta: lo que costó la corrupción, comparado con lo que gastaba el Estado."
+    "desde": 57.45,
+    "hasta": 64.76,
+    "texto": "Falta la cuenta que sacó Alfonso Quiroz: lo que costó la corrupción, comparado con lo que gastaba el Estado."
    },
    {
-    "desde": 59.02,
-    "hasta": 65.56,
+    "desde": 65.36,
+    "hasta": 71.9,
     "texto": "Al final de la colonia, ese costo equivalía a unos cuatro de cada diez pesos del gasto."
    },
    {
-    "desde": 66.16,
-    "hasta": 72.32,
+    "desde": 72.5,
+    "hasta": 78.65,
     "texto": "En la independencia temprana, por cada diez pesos que gastaba el Estado, equivalía a casi catorce."
    },
    {
-    "desde": 73.32,
-    "hasta": 79.85,
+    "desde": 79.65,
+    "hasta": 86.19,
     "texto": "Pasa de diez porque Quiroz cuenta también costos indirectos: el contrabando y la inversión que no llegó."
    },
    {
-    "desde": 81.35,
-    "hasta": 85.2,
+    "desde": 87.69,
+    "hasta": 91.54,
     "texto": "Queda la última pregunta: ¿alguien pagó por todo lo anterior?"
    },
    {
-    "desde": 86.2,
-    "hasta": 93.89,
+    "desde": 92.54,
+    "hasta": 97.54,
+    "texto": "Contra Kinder, los diplomáticos peruanos vieron un solo remedio: un juicio en Inglaterra."
+   },
+   {
+    "desde": 97.94,
+    "hasta": 103.32,
+    "texto": "Lo llamaron un mal mayor, porque allí los pleitos eran lentos y muy caros."
+   },
+   {
+    "desde": 104.32,
+    "hasta": 112.4,
+    "texto": "Los contratos de los comisionados se criticaron después, por la sospecha de que ellos mismos se habían beneficiado con el canje."
+   },
+   {
+    "desde": 113.4,
+    "hasta": 121.09,
     "texto": "A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, acusado de conspiración y de peculado."
    },
    {
-    "desde": 94.19,
-    "hasta": 98.81,
+    "desde": 121.39,
+    "hasta": 126.01,
     "texto": "Peculado es robar los fondos públicos que uno tiene a su cargo."
    },
    {
-    "desde": 99.31,
-    "hasta": 103.54,
+    "desde": 126.51,
+    "hasta": 130.74,
     "texto": "Años después volvió al gobierno, y llegó a ministro de Hacienda."
    },
    {
-    "desde": 104.54,
-    "hasta": 105.69,
+    "desde": 134.74,
+    "hasta": 135.89,
     "texto": "Hubo una excepción."
    },
    {
-    "desde": 106.09,
-    "hasta": 115.32,
+    "desde": 136.29,
+    "hasta": 145.52,
     "texto": "José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron."
    },
    {
-    "desde": 116.82,
-    "hasta": 117.98,
+    "desde": 148.52,
+    "hasta": 149.68,
     "texto": "Londres quedó arreglado."
    },
    {
-    "desde": 118.48,
-    "hasta": 124.63,
+    "desde": 150.18,
+    "hasta": 156.33,
     "texto": "Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria."
    },
    {
-    "desde": 125.13,
-    "hasta": 132.05,
+    "desde": 156.83,
+    "hasta": 163.75,
     "texto": "Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados."
    },
    {
-    "desde": 132.85,
-    "hasta": 136.7,
+    "desde": 164.55,
+    "hasta": 168.4,
     "texto": "Esa deuda también se iba a pagar con el guano."
    },
    {
-    "desde": 138.2,
-    "hasta": 140.12,
+    "desde": 173.4,
+    "hasta": 175.32,
     "texto": "Próximo episodio: La deuda defraudada."
    }
   ]

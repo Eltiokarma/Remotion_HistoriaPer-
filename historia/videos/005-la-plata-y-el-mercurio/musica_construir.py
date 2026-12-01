@@ -1,4 +1,4 @@
-"""Música continua del Ep. 1 (A1, 29 de noviembre de 2026): una pista por escena que cubre toda la escena.
+"""Música continua del Ep. 1 (A1, 29 de noviembre de 2026; A3, 1 de diciembre): una pista por escena que cubre toda la escena.
 
     python3 historia/videos/005-la-plata-y-el-mercurio/musica_construir.py            → todas las escenas
     python3 historia/videos/005-la-plata-y-el-mercurio/musica_construir.py s01 s10    → solo esas
@@ -6,6 +6,9 @@
 Gerson notó huecos y cortes secos: tres escenas no tenían pista y otras pistas duraban menos que su escena. Cada pista
 sale de la biblioteca del canal (REGLAS_SUNO, regla 16), se encadena con fundidos cruzados de 3 s si hace falta, y entra y
 sale con fundido. Es provisional hasta que estén las pistas de Suno del Prólogo.
+
+A3: la escena dura la voz, más los respiros de montaje intercalados en la toma (`voz_respiros` de escenas.json), más la cola. Las
+pistas del A3 se escriben como `sNN-a3.mp3` (las `-a1` quedan para reconstruir el A2 desde git). Sin ambientes (LECCIONES 20).
 """
 import json
 import subprocess
@@ -46,11 +49,13 @@ def dur(f):
 for s, fuentes in PLAN.items():
     if sys.argv[1:] and s not in sys.argv[1:]:
         continue
-    L = T[s]["duracion"] + (E[s].get("cola_s") or 0) + 1.0
+    resp = sorted((r["en"], r["dura"]) for r in E[s].get("voz_respiros", []) or [])
+    corre = lambda x: x + sum(d for en, d in resp if en <= x)  # noqa: E731  (segundo del MP3 → segundo de la escena)
+    L = T[s]["duracion"] + sum(d for _, d in resp) + (E[s].get("cola_s") or 0) + 1.0
     tema = TEMA.get(s)
     if tema:
         # la pista de la escena llega hasta donde termina el fundido al tema; el tema llena el resto
-        t_tema = T[s]["frases"][tema["frase"]]["desde"] - tema["antes"]
+        t_tema = corre(T[s]["frases"][tema["frase"]]["desde"]) - tema["antes"]
         L_tema, L = L, t_tema + 3.0
     ins, total = [], 0.0
     while total < L:
@@ -80,6 +85,6 @@ for s, fuentes in PLAN.items():
                f"[{k}]silenceremove=start_periods=1:start_threshold=-45dB,volume={tema['db']}dB,atrim=0:{resto:.2f},"
                f"afade=t=out:st={resto - 2.5:.2f}:d=2.5[tema];[base][tema]acrossfade=d=3:c1=tri:c2=tri,alimiter=limit=0.95")
         L = L_tema
-    out = PUB / "005-la-plata-y-el-mercurio" / "musica" / f"{s}-a1.mp3"
+    out = PUB / "005-la-plata-y-el-mercurio" / "musica" / f"{s}-a3.mp3"
     subprocess.run(["ffmpeg", "-v", "error", "-y", *args, "-filter_complex", fc, "-b:a", "128k", str(out)], check=True)
     print(s, f"{L:.1f} s", out.name, f"{out.stat().st_size / 1e6:.1f} MB")
