@@ -1,0 +1,403 @@
+# EPISODIO 4 — El lavado (versión 2, con el expediente)
+
+**Serie:** Historia de la corrupción en el Perú (basada en Alfonso W. Quiroz, IEP/IDL, 2013) · episodio 4
+**Formato:** 100 % Remotion · 1920×1080 · 30 fps
+**Pregunta central:** ¿Cómo se le quita la mancha a una deuda? Se abre en el gancho y se responde dos veces: en la ESC 2 (los vales se cambian por bonos de Londres) y en la ESC 5 (la ley de tabla rasa).
+**Palabra del episodio:** *lavar* (Q, p. 181): «estas maniobras de conversión se diseñaron para "lavar" instrumentos financieros manchados por su origen corrupto durante la consolidación».
+**Duración estimada:** ver «Duración» al final (velocidad medida del Ep. 3: 2,61 palabras por segundo con sus pausas).
+**Estado:** borrador del Escribidor, 1 de diciembre de 2026, para el Escribano y para Gerson. No reemplaza a `guion.md`. Aplica `auditoria_youtube_guion_2026-12-01.md` y la dirección nueva (`../DIRECCION_EXPEDIENTE.md`): corcho, once flechas, actas con sello, rostros como foto, recortes de época, gato y cuervo, y §12 (el video puede crecer). Qué cambió y por qué: `revision_manuscrito_v2.md`.
+
+Las marcas entre corchetes son de dirección: `[PAUSA 1s]` va a la voz; `[SILENCIO 2s]` quita también la música, y va una sola vez. **Imagen** dice qué aparece con cada frase, con su peso de movimiento (`solemne`, `pesado`, `natural`, `ligero`, `tenso`) y el motivo de cada cámara. **Fuente** apunta a la página; lo que no está todavía en [fuentes.md](fuentes.md) va listado en `revision_manuscrito_v2.md`. Lo que está en pantalla no se lee en voz alta: nombres completos, cargos, fechas exactas y cifras exactas van en las cartulinas, las flechas y las actas. **[INF]** es inferencia nuestra y se dice como tal. **Respiro de montaje** es tiempo sin voz que se suma en el montaje (§12): la imagen sigue sola.
+
+**Regla de los rótulos sin voz:** entran solo en una pausa que alcance para leerlos (17 caracteres por segundo) y no comparten la pantalla con otro texto nuevo. En el corcho hay muchos rótulos quietos; la regla vale para lo que **entra**: no más de dos rótulos nuevos a la vez (DIRECCION_EXPEDIENTE §8).
+
+**El corcho de este episodio.** Abre como lo dejó el Ep. 3 (las piezas del reparto con `ep3`, ver «Piezas por escena» en la revisión): fotos de Echenique, Torrico, Mendiburu, La Fuente, Elías y Castilla; siluetas con cartulina de Novoa, Coz, Rivas, Saco y Tristán; recortes de los consolidados, los especuladores, los funcionarios y las casas del guano; la carta a Murrieta con su flecha de favor `RECOMIENDA A MENDIBURU`. El Ep. 4 le agrega su propia franja, de izquierda a derecha en el tiempo: el canje (1852–1853), la denuncia (1853), la manumisión (1855), la junta y las leyes (1855–1857), los que volvieron (1861–1865) y Dreyfus (1869). Detrás de la zona de lectura, el corcho va más liso u oscuro (DIRECCION §13). Lo del Ep. 2 queda atenuado al borde, sin borrarse. Cada salida del corcho entra en una pieza (una foto, un papel) y sigue en la Mesa o en el mapa; cada vuelta deja la pieza clavada con su flecha.
+
+**Las flechas que más pesan aquí:** `contrato` (sello de lacre, cardenillo) para los canjes, el guano de Gibbs y Dreyfus; `castigo` (cadena de puntas, gris hierro) para la cárcel de Elías, las fugas, la tabla rasa y el «sin castigo» de Gibbs. Un castigo que faltó se dibuja **tachado** por el corrector.
+
+Encadenamiento (prueba de «pero» y «por eso», `direccion-historia` §2.2):
+
+```
+ESC 0  Se encontró el fraude, se suspendió el pago, y en menos de tres meses otra ley lo
+       restauró todo; para entonces, buena parte de esa deuda se cobraba en Londres.
+       → ¿Cómo se le quita la mancha a una deuda? POR ESO volvemos al corcho:
+ESC 1  Qué era la consolidación, qué era un vale, cuánto creció; y Mendiburu va a Londres
+       con un encargo que tenía que ver con los vales.
+       → POR ESO la deuda de adentro se podía mandar afuera:
+ESC 2  Un vale de mil pesos valía cuatrocientos; un bono de mil, casi mil. Cambiarlos lavaba.
+       → PERO alguien habló:
+ESC 3  Elías denuncia, va preso y encabeza una revolución.
+       → PERO el que denunció llegó al poder:
+ESC 4  Ministro de Hacienda, cobra su parte de la indemnización de la manumisión.
+       → PERO igual se investigó:
+ESC 5  La junta encuentra, una ley suspende, Hegan y los diplomáticos presionan, otra ley restaura.
+       → PERO la fuga no fue el final:
+ESC 6  Los que huyeron volvieron, y algunos con cargo.
+       → POR ESO, ¿qué dice la cuenta de cada uno?:
+ESC 7  Dos actas, la del que firmó y la del que denunció: ninguna condena registrada.
+       → PERO la cuenta del país sí se puede sacar:
+ESC 8  La década costó el doble; la ley de 1857 reforzó la costumbre; en 1869, el viejo consolidado.
+```
+
+Curva de intensidad propuesta: `3 · 2 · 4 · 3 · 4 · 5 · 3 · 3 · 2`. El pico es la tabla rasa (ESC 5), con el único silencio; el reenganche de la mitad es Elías (ESC 4); el cierre baja.
+
+Cameos (DIRECCION §4, dos en el episodio): el **cuervo** en el respiro entre la ESC 2 y la ESC 3, después del párrafo más cargado; la **sorpresa del gato** al cerrar la ESC 5, cuando la ley deja todo en pie. Ninguno cae sobre la manumisión ni sobre un dato de sufrimiento.
+
+---
+
+## ESC 0 — El gancho
+
+Primero el golpe (DIRECCION_DE_VIDEO §2.5): tres hechos con fuente y sin jerga, y la pregunta. Ni «bonos», ni «cambios de vales», ni «acuerdos suspendidos»: lo que se dice aquí se entiende sin el Ep. 3. Elías sale del gancho y se guarda para la mitad (auditoría, §2 y §7).
+
+**Cambio:** de «una deuda se infló» a «se descubrió el fraude y aun así la deuda quedó en pie, y en otro país».
+
+**VO:**
+Lima, mil ochocientos cincuenta y cinco. Una junta del Estado empieza a revisar, expediente por expediente, una deuda que el gobierno anterior había reconocido. [PAUSA 0,6s] Va a encontrar que más de la mitad salió de expedientes irregulares o ilegales. [PAUSA 1,2s]
+
+A fines del año siguiente, una ley suspende el pago de esos papeles fraudulentos. [PAUSA 0,8s] Menos de tres meses después, otra ley restaura todo lo suspendido. [PAUSA 1,2s]
+
+Y para entonces, buena parte de esa deuda ya no se cobraba en Lima, sino en Londres. [PAUSA 1,5s]
+
+¿Cómo se le quita la mancha a una deuda? [PAUSA 1s] La respuesta está en este corcho. [PAUSA 1,5s]
+<!-- bucle: ¿cómo se limpia una deuda sucia, y por qué terminó en Londres? Se cierra en la ESC 2 y en la ESC 5. -->
+
+**Imagen:**
+- Abren las pruebas de imprenta (gramática de la serie), capítulo 2 de Quiroz, y sobre ellas la ficha a máquina `LIMA · FEBRERO DE 1855 · JUNTA DE EXAMEN FISCAL`. Las pruebas se apartan y queda **el corcho como lo dejó el Ep. 3**, quieto, en plano general, con su luz de lámpara: nada se mueve 1 s.
+- «Una junta del Estado»: cae al centro de la franja libre una pieza nueva, el informe de la junta (`obj-17-informe-junta.png`), y una chinche la clava, `tenso`, con su golpe. Cartulina `JUNTA DE EXAMEN FISCAL · 1855`. Es la primera pieza del Ep. 4: el espectador que viene del Ep. 3 ve que el tablero sigue.
+- «expediente por expediente»: una **lupa** de recorte (§11, `recortes/lupa.png`) levita sobre el informe, `ligero`, y se pega.
+- «más de la mitad»: sobre la pila de vales del Ep. 3 que ya está en el corcho (24 vales, uno por millón), el corrector marca en rojo, de un trazo `ligero`, poco más de la mitad. Rótulo `12,2 MILLONES DE PESOS · 141 EXPEDIENTES`. Flecha `denuncia` (rayada, tinta) de la junta a los consolidados: `141 EXPEDIENTES`.
+- «una ley suspende»: la hoja de ley impresa (`obj-18-hoja-ley.png`) se clava con `LEY DEL 29 DE DICIEMBRE DE 1856 · SUSPENSIÓN`. La marca roja se queda.
+- «otra ley restaura»: una segunda hoja de ley cae encima de la primera, `tenso`, con aplastamiento de papel (0,025): `LEY DEL 11 DE MARZO DE 1857`. La marca roja se borra a medias, `natural`.
+- «sino en Londres»: un hilo ocre sale de la pila y se tiende fuera del cuadro, hacia la derecha, donde el corcho tiene clavada una postal del Támesis… en blanco (todavía no se explica). Rótulo `LONDRES`. No es una flecha del reparto: es la promesa del episodio.
+- «¿Cómo se le quita la mancha…?»: la pregunta se escribe en tinta sobre una nota amarilla clavada (`corcho/papeles/nota-amarilla.png`). Nada más se mueve.
+- «este corcho»: la cámara retrocede, `pesado`, hasta que se ve el tablero entero (motivo: la voz señala el tablero como el lugar de la respuesta).
+- Cámara quieta en todo el gancho salvo el último beat.
+
+**Sonido:** corcho y papel; el golpe de la chinche; un golpe grave con la ley de 1857. La música está ausente hasta la pregunta y entra, baja, con «este corcho».
+
+**Fuente:** Q, p. 183 y n. 147 (junta «exhaustiva», 12,2 millones, «más de la mitad de toda la deuda interna consolidada», 141 expedientes irregulares o ilegales); n. 127 (Junta de Examen Fiscal, febrero de 1855); Q, p. 183 (ley del 29 de diciembre de 1856: suspendió «del servicio de la deuda a los vales… que tuvieron su origen en reclamos fraudulentos»; detuvo la conversión); Q, p. 185 (ley del 11 de marzo de 1857, «restauró todos los acuerdos suspendidos»); Q, pp. 172–173 («alrededor del 50 por ciento se convirtió en deuda externa») y p. 180 (bonos emitidos en Londres). «Menos de tres meses»: del 29 de diciembre de 1856 al 11 de marzo de 1857, cálculo nuestro.
+
+---
+
+## ESC 1 — Lo que había en el corcho
+
+El repaso del Ep. 3 en unos 25 s, recorriendo el corcho de pieza en pieza: es lo que el episodio necesitaba para sostenerse solo (auditoría, §1 y §7). Sale la nota al margen; la carta a Murrieta queda en una frase porque ya está clavada; el arreglo de 1849 queda en una.
+
+**Cambio:** de «no sé qué es esta deuda» a «sé qué es un vale, cuánto creció la deuda y qué encargo llevaba Mendiburu a Londres».
+
+**VO:**
+Esta deuda empezó en mil ochocientos cincuenta. Una ley mandó revisar y pagar lo que el Estado les debía a sus propios ciudadanos desde la independencia, y a esa operación se le llamó consolidación. [PAUSA 0,6s] Cada reclamo aprobado se pagaba con un vale: un papel en el que el Estado prometía devolver la suma con intereses, y que se podía vender. [PAUSA 0,8s] En un solo año, esa deuda saltó de cinco a veinticuatro millones de pesos. [PAUSA 0,6s] A la red que se benefició, en Lima le decían los consolidados. [PAUSA 1,5s]
+
+En mil ochocientos cincuenta y tres, el presidente Echenique mandó a Londres a Manuel de Mendiburu, con una carta de recomendación para los banqueros Murrieta. [PAUSA 0,6s] Llevaba dos encargos. Uno era renegociar el arreglo con los acreedores de Londres. El otro tenía que ver con los vales: cambiar parte de la deuda de adentro por deuda nueva de afuera. [PAUSA 1,2s]
+
+Desde mil ochocientos cuarenta y nueve, el Perú pagaba su vieja deuda de Londres con la mitad de lo que dejaba el guano vendido allá. Así había vuelto a tener crédito afuera. [PAUSA 0,6s] Ese crédito se medía en bonos. Un bono es una promesa de pago, como el vale, pero de la deuda de afuera, y se cobraba en Londres. [PAUSA 1s]
+
+Entonces, había vales que en Lima valían poco, y un país con crédito en Londres. Con ese crédito, la deuda de adentro se podía mandar afuera. [PAUSA 2s]
+
+**Imagen:**
+- «Esta deuda empezó»: la cámara recorre el corcho de izquierda a derecha, `solemne`, deteniéndose en cada pieza que la voz toca; la que se nombra brilla y las demás se atenúan (motivo: el repaso **es** un recorrido por lo que ya se sabe). Ficha a máquina en el carril de abajo: `LEY DEL 16 DE MARZO DE 1850`.
+- «consolidación»: la cartulina `CONSOLIDACIÓN DE LA DEUDA INTERNA` brilla. Una flecha `deuda` (ondulada, violeta) que ya estaba, de los acreedores originales al Estado (`RECLAMOS VIEJOS`), se repasa con un brillo, sin redibujarse.
+- «un vale»: el vale del Ep. 3 (`obj-04-vale.png`) sale de su chinche y viene a primer plano, `pesado`, girado apenas. Dos tiras de cartón, de a una: `PROMESA DE PAGO · CON INTERESES` y `SE PODÍA VENDER`. Vuelve a su chinche.
+- «de cinco a veinticuatro millones»: junto a la pila, dos cifras escritas en tinta sobre la cartulina, de a una: `1851 · 5 MILLONES` → `1852 · 24 MILLONES`. Un recorte de **signo de exclamación** (§11, `recortes/exclamacion.png`) levita y se pega al lado del 24, `ligero`.
+- «los consolidados»: el recorte de los consolidados (la palabra del Ep. 3) brilla con su página chica, `Q, P. 174`. Se queda 1,5 s quieto: es el respiro del repaso.
+- «Echenique mandó a Londres»: las dos flechas del final del Ep. 3, que ya estaban clavadas, brillan una tras otra: `cargo` (en L, azul) de Echenique a Mendiburu, `PLENIPOTENCIARIO, 1853`, y `favor` (con lazo) de Echenique a Murrieta, `RECOMIENDA A MENDIBURU`. La carta (`obj-19-carta-echenique-murrieta.png`) con su etiqueta `LIMA, 10 DE SEPTIEMBRE DE 1852`. **Mendiburu se presenta**: la cámara entra en su foto (de medallón a foto por programación, retrato de Courret con `RETRATO DE HACIA 1879` en chico) y su cartulina `MANUEL DE MENDIBURU · MINISTRO DE HACIENDA EN 1852 · PLENIPOTENCIARIO EN LONDRES, 1853`.
+- «dos encargos»: dos tiras bajo su foto, de a una, con su palabra: `1 · RENEGOCIAR EL ARREGLO DE 1849` y `2 · CAMBIAR DEUDA INTERNA POR EXTERNA`. La segunda se subraya en rojo: es la que responde el final del Ep. 3.
+- «Desde mil ochocientos cuarenta y nueve» (**salida del corcho**): la cámara entra en la postal del Támesis del gancho y la postal se vuelve **el mapa del plano 4.3a** (Lima, Londres; costa de Natural Earth), en el mismo encuadre. Solo dos piezas del animatic, para no volver a contar el Ep. 2: el saco de guano viaja de las islas a Gran Bretaña por el sur del Atlántico, `solemne` (motivo: el guano viaja, como dice la voz), con `VENTA EN GRAN BRETAÑA`; con «la mitad», la flecha ocre al bono y `50 % → BONISTAS DE LONDRES (VIZCARRA, P. 26)`. La ruta de los préstamos de 1822 y 1825 y la ✕ del impago salen: son del Ep. 2.
+- «Un bono es»: en el Atlántico, el vale (`VALE · DEUDA INTERNA · LIMA`) y el bono (`BONO · DEUDA EXTERNA · LONDRES`), quietos, uno junto al otro.
+- «Entonces»: la cámara se abre, `pesado`, hasta ver Lima y Londres juntos, y el mapa se encoge de vuelta a postal y se clava en el corcho (**vuelta**). Queda quieto en la pausa de 2 s: la imagen que junta lo dicho.
+
+**Sonido:** un tic suave cada vez que la cámara se detiene en una pieza; el saco con el guano. La música presente, baja, desde el gancho; sostiene la pausa final.
+
+**Fuente:** Q, p. 170 (ley del 16 de marzo de 1850; créditos «que databan de la guerra de independencia»; «de cinco millones de pesos en 1851 a 24 millones en 1852»); Q, pp. 169–170 y Ep. 3 `fuentes.md` (el vale, endosable; su interés del 6 %, Q, p. 180); Q, p. 174 (los consolidados); Q, p. 179 y n. 139 (carta de Echenique a Murrieta, Lima, 10 de septiembre de 1852; Mendiburu en Londres en 1853 y sus dos tareas); Q, n. 121 (ministro de Hacienda en 1852); V, p. 26 (la mitad del guano vendido en Gran Bretaña, contratos del 31 de enero de 1849); Q, p. 178 (bonos de 1849). «Había vuelto a tener crédito afuera»: texto aprobado de `guion.md`, ESC 1.
+
+---
+
+## ESC 2 — El lavado
+
+El párrafo que enseña el mecanismo. Cambia el orden de la v1: primero un vale de mil pesos contado de punta a punta con el único canje documentado peso por peso (Hegan), y después los contratos grandes, sin el inventario de Uribarren y Montané en la voz (auditoría, §3, n.º 2).
+
+**Cambio:** de «un vale manchado que vale poco» a «un bono limpio que el Estado debe pagar entero».
+
+**VO:**
+El primer cambio fue el más chico, y sirve para ver cómo funcionaba. [PAUSA 0,6s] En agosto de mil ochocientos cincuenta y dos, el Estado contrató con Joseph Hegan un cambio de dos millones de pesos en vales por dos millones en bonos. [PAUSA 0,6s] Hegan entregaría los vales de a pocos, a lo largo de dos años. Los bonos, en cambio, se los adelantaron en Londres. [PAUSA 1,2s]
+
+Pongamos un vale de mil pesos. En el mercado, ese vale se vendía por unos cuatrocientos. [PAUSA 0,6s] Un bono de mil pesos, en cambio, pronto llegó a venderse por casi mil. [PAUSA 0,6s] Así que quien entregaba vales y recibía bonos por la misma suma escrita convertía unos cuatrocientos pesos de mercado en casi mil. [PAUSA 0,8s] Quiroz llama al negocio de Hegan una especulación muy rentable. [PAUSA 2s]
+
+Al año siguiente llegaron los contratos grandes, con dos casas que vendían el guano del Estado. [PAUSA 0,6s] Esas casas habían juntado vales antes de firmar, y ganaron con la subida. [PAUSA 0,6s] Según Quiroz, con esos cambios, cerca de la mitad de toda la deuda de la consolidación se volvió deuda de Londres, en silencio. [PAUSA 1,2s]
+
+En el papel, el Estado pagaba menos interés, porque el bono rendía menos que el vale. [PAUSA 0,6s] Pero, según Quiroz, comprometía su crédito afuera para pagar una deuda creada en gran parte con deshonestidad en su propia administración. Y esos cambios hacían más difícil investigarla y anularla después. [PAUSA 1,2s]
+
+Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el Estado debía pagar enteros. [PAUSA 0,6s] Quiroz llama a esos cambios un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, en forma de bonos. [PAUSA 2,5s]
+
+**Imagen:**
+- «El primer cambio» (**salida del corcho**): la cámara entra en la postal-mapa que se clavó en la ESC 1 y vuelve **el canje del animatic (A8)** en el Atlántico. Hegan no tiene retrato: en el corcho, antes de entrar, se clava su cartulina con silueta sin rasgos [DEFINIR silueta o solo cartulina] `JOSEPH HEGAN · CONTRATISTA · AGOSTO DE 1852`.
+- «dos millones de pesos en vales por dos millones en bonos»: dos fajos iguales, uno a cada lado del Atlántico, con `2 000 000` escrito en tinta en los dos: la igualdad de la suma escrita se ve. El arco ocre del canje los une, `solemne`.
+- «de a pocos» / «se los adelantaron»: el viaje desigual del animatic: el bono entero viaja de Londres a Lima, `pesado`; el vale sale de Lima y se detiene a un cuarto del camino. Sin rótulo: lo dice el viaje.
+- «Pongamos un vale de mil pesos» (**respiro del mecanismo**, la escena que la v1 no tenía): vuelta a la Mesa, cámara quieta. Un vale y un bono de `1 000 PESOS` escritos en grande, lado a lado. Debajo de cada uno, una balanza de mercado (dibujada en tinta, del mismo mundo): la del vale baja hasta `≈ 400`, `pesado`; la del bono sube hasta `≈ 1 000`, `pesado`, de a una y con su palabra. Pie chico: `VALES ≈ 40 % · BONOS «CASI A LA PAR» · Q, N. 143`.
+- «convertía unos cuatrocientos… en casi mil»: el vale de 1 000 entra por la izquierda de una mesa, desaparece bajo un sello de lacre (`recortes/sello-lacre.png`) y sale por la derecha como bono de 1 000; la balanza pasa de 400 a 1 000. Rótulo, en la pausa, solo: `CÁLCULO NUESTRO · CANJE PESO POR PESO, COMO EL DE HEGAN`. Es el único lugar donde la pantalla multiplica, y lo hace con el contrato que sí lo documenta.
+- «una especulación muy rentable»: en la pausa de 2 s, sin voz, un trazo corto al sur de Lima con `CON ELLA FINANCIÓ EL FERROCARRIL TACNA–ARICA (Q, P. 180)`. Vuelta al corcho: entre el Estado y Hegan se dibuja la flecha `contrato` (sello de lacre en medio), `CANJE: 2 MILLONES`.
+- «los contratos grandes»: dos cartulinas se clavan en la franja, de a una, `tenso`: `URIBARREN ET CIE. · PARÍS` y `MONTANÉ ET CIE. · PARÍS`, con una nota común `VENDÍAN EL GUANO DEL ESTADO`. Del medallón-foto de Mendiburu a Uribarren, flecha `contrato`, `HASTA 6 MILLONES`; con la tira `FIRMADO POR MENDIBURU EN LONDRES`. Del Estado a Montané, flecha `contrato`, `3 MILLONES EN VALES`, con `FIRMADO EN LIMA`. Los nombres no se dicen: se leen (auditoría, §3, n.º 2).
+- En la pausa después de «antes de firmar» (respiro de montaje de 1,5 s): de cada casa sale una flecha `flujo` (hueca, ocre) hacia el Estado, `BONOS POR VALES`. Una línea vertical en tinta, `FIRMA DEL CONTRATO`, separa los vales que ya tenían de los que cambiaron.
+- «cerca de la mitad»: sobre la pila de 24 vales, el corrector rodea en ocre (no en rojo: es el dato, no la culpa) la mitad que se fue. Rótulo `≈ LA MITAD DE LA DEUDA CONSOLIDADA SE VOLVIÓ DEUDA EXTERNA · Q, PP. 172–173`. Más chico, en la pausa siguiente: `CON LOS DOS CONTRATOS: «CERCA DEL 46 %» (Q, P. 180)` [VERIFICAR si incluye a Hegan].
+- «en silencio»: el canje se repite en el mapa de la postal sin el tic.
+- En la pausa siguiente, respiro de montaje de 5 s (de la v1): la ficha de Iturregui en Londres, `1827 · PROPONE COMPRAR EN SECRETO LOS BONOS PERUANOS DEPRECIADOS (Q, P. 141)`, como recorte que levita al borde de la franja del Ep. 2: el hilo con la serie queda en pantalla.
+- «En el papel»: bajo el vale, `6 %`; bajo el bono, `4,5 %`. Los dos quedan juntos: es el único par de porcentajes de la escena.
+- «comprometía su crédito»: el bono se ata con un cordel a la ruta del guano de la postal. «más difícil investigarla»: una carpeta `INVESTIGACIÓN` se cierra sobre el vale, `pesado`.
+- «Entonces»: los dos flujos a la vista, quietos: vales que entran por la izquierda, bonos que salen por la derecha.
+- «manchados»: el vale se mancha de rojo, `natural`. «limpios»: el vale queda debajo del bono, `pesado`.
+- **La palabra del episodio**: `lavar` a pantalla completa, sobre papel, quieta durante la pausa de 2,5 s. Debajo, más chico, `Q, P. 181`. Es la única excepción tipográfica del episodio.
+- **Vuelta al corcho y respiro del cuervo** (respiro de montaje de 4 s, sin voz): la franja del canje queda completa, con sus tres contratos y su flujo. El **cuervo** se posa en el borde del marco, ladea la cabeza, mira a cámara (`cuervo/cuervo-ladeado.png`) y se lleva en el pico una moneda brillante de un recorte de bolsa de monedas (`recortes/bolsa-monedas.png`) que no es de ningún expediente. Sale de cuadro. Nada del dato cambia: el cuervo roba lo que brilla, no un papel del corcho.
+
+**Sonido:** un tic por cada viaje del vale y del bono; «en silencio» sin tic. En la balanza, un roce de madera por cada plato. La música baja desde «Pongamos un vale» y se retira en la palabra: solo papel. Con el cuervo, un aleteo y un tintineo de moneda; la música vuelve, ligera, en ese respiro.
+
+**Fuente:** Q, p. 180 y n. 143 (Hegan, agosto de 1852, «otra conversión de dos millones de pesos en vales»; el gobierno «le adelantó a Hegan dos millones de pesos en bonos… en Londres», Hegan «depositaría en Lima solamente 500.000 en vales y el resto a lo largo de dos años»; vales a «alrededor del 40 por ciento de su valor nominal», bonos «casi a la par»; «especulación altamente rentable»; el ferrocarril Tacna-Arica); Q, p. 180 (Uribarren et Cie., «hasta seis millones», firmado por Mendiburu en Londres; Montané et Cie., tres millones, firmado en Lima; «habían acumulado vales antes de la firma… se beneficiaron con el alza repentina»; «silenciosamente convertida»; 6 % y 4,5 %); Q, pp. 172–173 («alrededor del 50 por ciento se convirtió en deuda externa mediante unos turbios tratos y contratos de conversión»); V, p. 14 (Montané en París); Q, p. 141 (Iturregui); Q, p. 181 («comprometer el crédito externo», «deshonestidad administrativa», «prevenían futuras investigaciones», «lavar»). El ejemplo de mil pesos es **cálculo nuestro** sobre las dos cotizaciones de la n. 143, con el canje peso por peso del contrato de Hegan.
+
+---
+
+## ESC 3 — La denuncia
+
+«El caso Novoa» se presenta en una frase, con nombre y lo que pasó: quien no vio el Ep. 3 lo entiende (auditoría, §3).
+
+**Cambio:** de «nadie dice nada» a «uno habla, lo apresan y hay revolución».
+
+**VO:**
+Pero alguien habló. [PAUSA 0,6s] En agosto de mil ochocientos cincuenta y tres, Domingo Elías publicó dos cartas en El Comercio contra la consolidación. [PAUSA 0,6s] Elías era uno de los capitalistas más importantes del país, y conocía el negocio por dentro. Había movido el expediente de Ignacia Novoa, que se aprobó gracias al ministro de Guerra, Torrico, por mucho más de lo pedido. [PAUSA 0,8s] Según Quiroz, esa pelea con Echenique y con Torrico lo llevó a denunciar. [PAUSA 1s]
+
+Elías sostenía que la consolidación no beneficiaba a los reclamantes originales, sino a los agiotistas: los que especulaban con los vales. [PAUSA 0,8s] Denunció también expedientes con nombre, como la donación de un millón de pesos a los herederos de Bolívar, que según él se tramitó con sobornos. [PAUSA 0,8s] El gobierno no procesó a ninguno de los acusados. A quien apresó fue a Elías, que al salir encabezó una revolución contra Echenique. [PAUSA 1s] Según Quiroz, la documentación oficial confirma hoy el grueso de esas denuncias. [PAUSA 1,2s]
+
+Elías no denunciaba desde afuera. Él mismo movía expedientes por comisión, y Echenique le había quitado el contrato para cargar el guano. [PAUSA 0,6s] Su denuncia traía información y también defendía sus intereses. [PAUSA 1,2s]
+
+Quiroz distingue dos cosas que no siempre suben y bajan juntas. La corrupción percibida depende de los escándalos que se destapan, y cambia rápido. La corrupción sistémica está metida en las instituciones y en las redes, y cambia más despacio. [PAUSA 1s] Entonces, con las cartas de Elías, lo que se percibía subió de golpe. Pero el fraude venía de antes, y nadie fue castigado. [PAUSA 2s]
+
+**Imagen:**
+- «Pero alguien habló»: el corcho, quieto. La foto de Elías (de medallón a foto, ya clavada desde el Ep. 3) brilla; todo lo demás se atenúa.
+- «dos cartas en El Comercio»: un recorte de periódico de época (página de *El Comercio*, semitono, borde de tijera, §11) se clava junto a su foto, `tenso`: `EL COMERCIO · 12 Y 16 DE AGOSTO DE 1853`. Flecha `denuncia` (rayada, tinta) de Elías a los consolidados: `CARTAS, AGOSTO 1853`. Un **signo de exclamación** de recorte levita sobre la página: el revuelo.
+- «el expediente de Ignacia Novoa»: la silueta de Novoa y la flecha `parentesco_negocio` del Ep. 3 (`INTERMEDIARIO`) y la `favor` de Torrico a Novoa (`«CON SU INTERVENCIÓN»`) brillan, una tras otra. Al lado de la cartulina de Novoa, en tinta, `PEDÍA 500 000–600 000 · SE APROBÓ POR 948 500` (Ep. 3). Nada se redibuja: el corcho recuerda.
+- «contra la consolidación» (en la pausa): sobre el recorte del periódico, dos renglones en tinta, como resumen y no como facsímil: `DEPÓSITOS DE GUANO: FINITOS` y `DEUDA INTERNA CONVERTIDA EN EXTERNA`; debajo, chico: `RESUMEN DE QUIROZ, PP. 171–172`.
+- «herederos de Bolívar»: una carpeta-recorte `HEREDEROS DE BOLÍVAR · 1 000 000 DE PESOS` se clava; flecha `denuncia`, `1 MILLÓN CON SOBORNOS`. Junto a ella, sin hilo que las una (el libro no dice que sean el mismo dinero), las dos tiras de la v1 en la pausa: `1826 · UN CONGRESO «SERVIL» RECOMPENSÓ A BOLÍVAR CON MÁS DE UN MILLÓN (Q, P. 133)`, después `1853 · COTES COBRÓ 555 000 PESOS COMO AGENTE DE VENEZUELA (Q, P. 176 Y N. 128)`. Las carpetas `CONDE DE MONTEMAR` y `MANUEL APARICIO`, solo con su nombre.
+- «El gobierno no procesó»: de Echenique a los herederos de Bolívar, flecha `castigo` (cadena de puntas) `NO LOS PROCESA`, que el corrector **tacha** en rojo al terminar de dibujarse: el castigo que faltó.
+- «A quien apresó fue a Elías»: de Echenique a Elías, flecha `castigo`, `LO APRESA`, `tenso`. Su foto se inclina en la chinche, como si la hubieran empujado.
+- «encabezó una revolución»: de Elías a Echenique, flecha `cargo` (en L), `ENCABEZA LA REVOLUCIÓN` (el «golpe» se dibuja como cargo, DIRECCION §2).
+- «confirma hoy el grueso»: el corrector subraya en rojo el recorte del periódico. Rótulo `«CONFIRMAN EL GRUESO DE LAS DENUNCIAS HECHAS POR ELÍAS» · Q, P. 172`.
+- En pantalla, sin voz, atribuido (en la pausa de 1,2 s más un respiro de montaje de 1,5 s): `SEGÚN CASÓS Y ELÍAS, ECHENIQUE HABRÍA RECIBIDO, POR VÍAS INDIRECTAS, HASTA 2 MILLONES DE PESOS (Q, N. 126)`.
+- «Elías no denunciaba desde afuera»: bajo su foto, dos notas: `COMISIONES POR EXPEDIENTES (Q, P. 170)` y el contrato del carguío con la flecha `contrato` de Echenique a Elías, `LE QUITA EL CARGUÍO`, **tachada** (se deshizo). Sobre el contrato, quieta, la línea `CON TRABAJADORES CHINOS ENDEUDADOS, PERSONAS ESCLAVIZADAS Y PRESOS`. No se dibujan los trabajadores.
+- Respiro de montaje de unos 9 s (de la v1), con la música en tensión: **salida del corcho** por la postal de Londres al gráfico del diferencial de Vizcarra (`1853 · ≈ 1,5 %` … `ABRIL DE 1854 · 5,1 %` … `DESPUÉS · 2,3 %`) con la marca de Moresby (`TIMES, 25 DE MARZO DE 1854`) y `VIZCARRA: «COINCIDE» CON EL PICO (PP. 30–31)`. No se une con las cartas de Elías.
+- «Quiroz distingue»: **pizarra verde de tiza** (salida): `PERCIBIDA · SUBE Y BAJA CON LOS ESCÁNDALOS` y `SISTÉMICA · LIGADA A LAS INSTITUCIONES Y A LAS REDES`; `Q, P. 48`. Brilla la columna que se nombra.
+- «Entonces»: una flecha de tiza sube de golpe en la percibida; la sistémica no cambia. La pizarra se vuelve una nota y se clava en el corcho junto a la denuncia (**vuelta**). Quieto en la pausa de 2 s.
+
+**Sonido:** papel y corcho; un golpe seco con «LO APRESA»; la música entra en tensión con «una revolución» y baja con «Elías no denunciaba». En la pizarra, solo la tiza.
+
+**Fuente:** Q, pp. 170–172 y n. 112 y 114 (los capitalistas más importantes, «entre ellos Elías»; el expediente de Novoa; la disputa con Torrico; «Este flagrante conflicto con Echenique y Torrico llevó a Elías a denunciar»; las dos cartas del 12 y 16 de agosto de 1853; los agiotistas); Ep. 3 `fuentes.md` (500 000–600 000 y 948 500 pesos, Q, p. 171); Q, p. 172 (herederos de Bolívar, Montemar, Aparicio; «el gobierno no hizo nada para procesar»; prisión y revolución; «confirman el grueso»); Q, pp. 133 y 176 y n. 128; Q, n. 126; Q, pp. 162 y 170 (los intereses de Elías); V, pp. 30–31; Q, p. 48.
+
+---
+
+## ESC 4 — El que denunció, cobra
+
+El giro de Elías, que en la v1 se gastaba en el gancho, queda aquí como **reenganche de la mitad** (auditoría, §2 y §7). La manumisión se cuenta con la lista y los montos: nunca con personas como mercancía.
+
+**Cambio:** de «llegaron los que denunciaron» a «repitieron el favor con su gente».
+
+**VO:**
+Pero el que denunció llegó al poder. [PAUSA 1s] La revolución se volvió una guerra civil en casi todo el país. En mil ochocientos cincuenta y cinco cayó Echenique, volvió Castilla, y Elías fue su ministro de Hacienda. [PAUSA 1s]
+
+En plena guerra, Castilla había decretado la libertad de las personas esclavizadas. Según Quiroz, lo hizo para ganar respaldo popular y para reclutar soldados. [PAUSA 1s]
+
+Ya en el poder, el nuevo gobierno indemnizó a los antiguos dueños, con trescientos pesos por cada persona liberada. En total les entregó casi ocho millones de pesos, la mayor parte en vales. [PAUSA 0,8s] En la lista de la indemnización hay un renglón con el nombre del ministro de Hacienda. Domingo Elías, el tercer antiguo dueño más importante, recibió ciento once mil pesos en vales. [PAUSA 1,5s]
+
+Algunos antiguos dueños pusieron en sus listas a personas que ya habían muerto, o inflaron las cifras. [PAUSA 0,6s] Y esos vales se pagaron puntualmente: hacia mil ochocientos sesenta, el Estado ya los rescataba casi por todo lo que decían. [PAUSA 0,8s] Según Quiroz, Castilla y Elías pagaban así favores políticos, para asegurar el respaldo de la élite al nuevo gobierno, a costa del Estado. [PAUSA 1s]
+
+Entonces, para Quiroz, el nuevo gobierno repetía en otra forma los favores del Estado a un grupo pequeño. Era lo mismo que Elías había denunciado en sus cartas. [PAUSA 2s]
+
+**Imagen:**
+- «Pero el que denunció llegó al poder»: corte duro al corcho, quieto, con la foto de Elías al centro (el corte es el reenganche; se declara `"transicion_salida": "duro"` en la ESC 3). Un **reloj de bolsillo** de recorte (`recortes/reloj-bolsillo.png`) levita junto a la foto: el tiempo corre.
+- «una guerra civil en casi todo el país» (**salida**): la cámara entra en la foto de Castilla y la foto se vuelve el mapa del Perú del Ep. 3 (sin fronteras de 1850), con manchas de tinta que se extienden, `pesado`. Rótulo `GUERRA CIVIL` [VERIFICAR los años]. La cámara se aleja con la mancha (motivo: «casi todo el país»).
+- «cayó Echenique» (**vuelta**): en el corcho, la foto de Echenique se descuelga de una chinche y queda colgando de la otra, torcida. De Castilla a Elías, flecha `cargo` (en L), `MINISTRO DE HACIENDA`. Bajo la foto de Elías, el folio impreso `MANIFIESTO DE 1855` con, en tinta, «pandilla de falsos patriotas y negociantes desalmados» (Q, p. 181).
+- «decretado la libertad»: la hoja de ley `DECRETO DE HUANCAYO · 3 DE DICIEMBRE DE 1854` se clava.
+- «indemnizó» (**salida a la Mesa**, sin corcho alrededor: el tono cambia): un libro de cuentas abierto (resumen editorial, no facsímil) con tres columnas, `ANTIGUO DUEÑO`, `PERSONAS LIBERADAS`, `PESOS`. Arriba: `300 PESOS POR PERSONA LIBERADA`. Con «en total», al pie: `≈ 2,8 MILLONES EN EFECTIVO + 5,2 MILLONES EN VALES = CASI 8 MILLONES`. **Respeto:** la imagen es la lista y sus montos; nunca figuras, cadenas ni cuerpos. Ningún recorte de exageración y ningún cameo en esta escena.
+- «Domingo Elías»: el corrector encierra en rojo un renglón: `DOMINGO ELÍAS · 370 · 111 000 PESOS EN VALES`. La foto de Elías se pega al margen del libro. Cámara quieta en la pausa de 1,5 s.
+- «personas que ya habían muerto»: algunos renglones reciben al margen una marca de corrector `?`, sin nombres. Rótulo `RECLAMOS INFLADOS O CON PERSONAS YA FALLECIDAS (Q, P. 182)`.
+- «se pagaron puntualmente»: al pie del libro, en tinta, `1860–1861 · SE AMORTIZABAN «CASI A LA PAR» (Q, P. 182)`. El vale de manumisión queda junto al vale de consolidación de la ESC 2 (el de la balanza en 400): la diferencia se ve sin decirla.
+- «favores políticos» (**vuelta al corcho**): el libro se cierra y se clava, cerrado, con su cartulina `INDEMNIZACIÓN DE LA MANUMISIÓN · 1855`. Del Estado a los antiguos dueños, flecha `dinero` (lisa, roja), `CASI 8 MILLONES`; del Estado a Elías, `dinero`, `111 000 EN VALES`; de Castilla a los antiguos dueños, flecha `favor` (con lazo), `FAVORES POLÍTICOS`. La carpeta `CONDE DE MONTEMAR` de la ESC 3 se une con un hilo de tinta a la nota `FERNANDO CARRILLO DE ALBORNOZ`: el mismo nombre en los dos repartos (Q, pp. 172 y 182).
+- «Entonces»: **yuxtaposición deliberada del episodio** (CLAUDE §3): el recorte de *El Comercio* de 1853 y el libro cerrado de 1855, uno al lado del otro en el corcho, unidos solo por la foto de Elías entre los dos. Quietos durante la pausa.
+
+**Sonido:** la música se retira en «indemnizó»: solo papel y la pluma del corrector. Nada de efectos sobre el libro de cuentas. Vuelve baja con el «Entonces».
+
+**Fuente:** Q, p. 181 (guerra civil «en casi todas las regiones del país»; caída de Echenique; Castilla y «su ministro de Hacienda, el mismo Elías»; el manifiesto de 1855; la manumisión de 1854 «para ganar respaldo popular y reclutar soldados»; los vales de manumisión, al 6 %; el plan que «repetía en diversa forma los favores oficiales otorgados a un pequeño grupo privilegiado»); Q, p. 182 (300 pesos; 2,8 y 5,2 millones; «casi ocho millones»; Elías, «el tercer expropietario de esclavos más importante», 111 000 pesos en vales, 370; Carrillo de Albornoz; esclavos muertos y cantidades infladas; «El servicio de la deuda de los vales de manumisión fue pagado puntualmente y, para el periodo 1860-1861, estos papeles se amortizaban casi a la par»; «Pagaban así favores políticos… a costa del erario nacional»); Q, p. 172 (Montemar); decreto de Huancayo (Ep. 3 `fuentes.md`); cuadro A.7, p. 551.
+
+---
+
+## ESC 5 — La junta y la tabla rasa
+
+El pico. Se suma una frase con fuente que cierra un hilo del propio episodio: el contratista del primer canje encabeza una de las peticiones para restaurar los bonos (Q, n. 150).
+
+**Cambio:** de «por fin los investigan» a «una ley los absuelve en los hechos».
+
+**VO:**
+Aun así, se investigó. Según Quiroz, la junta de mil ochocientos cincuenta y cinco hizo una investigación exhaustiva, y al principio la respaldaron el gobierno y el Congreso. [PAUSA 0,8s] A fines de mil ochocientos cincuenta y seis, una ley suspendió el pago de los vales fraudulentos. También detuvo, por un tiempo, los cambios por bonos. [PAUSA 0,6s] Algunas personas fueron llevadas a juicio, pero muchas ya habían huido del país, entre ellas Torrico, Echenique y Mendiburu. [PAUSA 1,2s]
+
+Los que tenían vales y bonos protestaron: decían que un vale era como un billete, y que quien lo había comprado no tenía por qué perder. [PAUSA 0,6s] Una de esas peticiones, en enero de mil ochocientos cincuenta y siete, la encabezaba José Hegan: el mismo nombre del primer cambio de vales por bonos. [PAUSA 1s] La junta respondía que un vale seguía siendo una deuda del Estado, y que el fraude podía anularlo. [PAUSA 1s]
+
+Los diplomáticos de Gran Bretaña y de Francia respaldaron a los que tenían vales y bonos. El general Vivanco se había alzado en armas, y sus barcos amenazaban las islas del guano. Barcos de guerra ingleses y franceses estaban listos para intervenir. [PAUSA 0,8s] Según Quiroz, aceptar lo que pedían los extranjeros era probablemente lo único que Castilla podía hacer para seguir en el poder. [PAUSA 1,2s]
+
+En marzo de mil ochocientos cincuenta y siete, Castilla y el Congreso dieron otra ley. Restauró todos los acuerdos sobre bonos y cambios que se habían suspendido. Quiroz la llama una ley de tabla rasa, porque en los hechos absolvía a los especuladores y funcionarios que se beneficiaron. [SILENCIO 2s] En el papel, en cambio, dejaba en pie la responsabilidad penal, como anota el historiador César Antonio Ugarte. [PAUSA 1,2s]
+
+Entonces, la junta encontró expedientes irregulares o ilegales, pero los vales ya habían cambiado de manos y tenían barcos y diplomáticos detrás. Y una ley volvió a ponerlos en circulación. [PAUSA 2,5s]
+
+**Imagen:**
+- «la junta de mil ochocientos cincuenta y cinco»: en el corcho, el informe de la junta del gancho brilla; su cartulina suma `«EXHAUSTIVA» · Q, P. 183`. La marca roja del gancho vuelve entera sobre la pila, `natural`. En la pausa: cuatro huecos punteados entre los papeles, `4 EXPEDIENTES ROBADOS`, sin monto.
+- «una ley suspendió»: la ley del 29 de diciembre de 1856, ya clavada desde el gancho, brilla. Flecha `castigo` de la junta a los especuladores, `PAGO SUSPENDIDO, 1856` [propuesta para el reparto].
+- «huido del país»: las fotos de Torrico, Echenique y Mendiburu se descuelgan de a una, rápido, `tenso`, cada una con su roce, y salen del cuadro por la derecha; quedan sus chinches y el contorno claro donde estaban. Desde la junta, tres flechas `castigo` cortas hacia los huecos, `HUYÓ ANTES DEL JUICIO`, **tachadas**: el castigo que faltó.
+- «como un billete» (**salida a la Mesa**): un vale endosado pasa de mano en mano, `natural` (`obj-21-vale-reverso.png`, con sus endosos); dos tiras: `LOS TENEDORES: COMO UN BILLETE` y `LA JUNTA: UNA OBLIGACIÓN DEL ESTADO`. Quedan las dos a la vista.
+- «José Hegan» (**vuelta al corcho**): la cartulina de Hegan de la ESC 2 brilla. Junto a ella se clava la petición: `TENEDORES DE BONOS DE LA DEUDA TRASLADADA · 29 DE ENERO DE 1857 · ENCABEZADOS POR JOSÉ HEGAN (Q, N. 150)`. Flecha `deuda` (ondulada) de los tenedores al Estado, `PIDEN RESTAURAR, 1857` [propuesta para el reparto]. La voz dice «el mismo nombre», no «el mismo hombre»: Q escribe «Joseph Hegan» en la p. 180 y «José Hegan & Co.» en la n. 143 [INF: la misma persona].
+- «diplomáticos»: dos cartulinas sin foto, `ALBERT HUET · FRANCIA` y `STEPHEN HENRY SULIVAN · GRAN BRETAÑA`; flecha `proteccion` (cuadriculada, verde) hacia los especuladores, `RESPALDAN A TENEDORES`. En pantalla solamente: `NO APOYARÍAN A CASTILLA SI NO SE RECONOCÍAN TODOS LOS VALES CONVERTIDOS (Q, PP. 184–185)`.
+- «Barcos de guerra» (**salida**): las islas v3 con barcos en el horizonte, `pesado`; la cámara se acerca despacio a los barcos (motivo: la presión llega por mar). Un recorte de barco de guerra de vela y vapor (§11, época: 1850) se pega al borde. Rótulo `VIVANCO · ALZADO EN ARMAS`.
+- «probablemente lo único» (**vuelta**): la foto de Castilla, sola, con la luz de la lámpara. `«PROBABLEMENTE EL ÚNICO» ARREGLO PARA MANTENERSE EN EL PODER (Q, P. 185)`; «probablemente» al mismo tamaño.
+- «otra ley»: la ley del 11 de marzo de 1857 del gancho brilla. De Castilla y del Congreso a los especuladores, flecha `castigo`, `TABLA RASA, 1857`, y de Castilla a Uribarren, `CANJES RESTAURADOS`. «tabla rasa»: el corrector intenta tachar la pila y la marca roja se borra, `natural`. Sobre la cartulina de los especuladores cae el sello del acta, `ABSUELTO`, con su base chica: `«ABSOLVÍA, EN EFECTO» · Q, P. 185`. **Silencio de 2 s sobre la imagen quieta**: la pila sin marca, la ley encima, el sello. Nada se mueve.
+- «responsabilidad penal»: después del silencio, nota en tinta en el margen de la ley: `UGARTE (1926): SE MANTUVO LA RESPONSABILIDAD PENAL` [VERIFICAR página de U].
+- En pantalla, sin voz: `ELÍAS SE OPUSO A RESTITUIR LOS VALES Y TUVO QUE DEJAR EL GABINETE (Q, P. 186)`; flecha `cargo` de Castilla a Elías, `MINISTRO DE HACIENDA`, **tachada**.
+- «Entonces»: el corcho entero de la sección, quieto: la pila sin marca, el informe, las dos leyes, la petición de Hegan, los diplomáticos, los barcos.
+- **La sorpresa del gato** (respiro de montaje de 3 s, después de la pausa de 2,5 s): el **gato** azul, de levita (vestuario de la época, DIRECCION §4), entra de puntillas al pie del corcho con un pescado robado; ve la ley de 1857 encima de la pila sin marca, y **corte seco** de 1,4 s a la sorpresa (fondo rojo, ojos al doble, boca abierta; `mascotas/gato-sorpresa.png`, como en la muestra 18g). Corte seco de vuelta al corcho: el gato ya no está; el pescado quedó en el suelo. Es el robo tan grande que hasta el ladrón se sorprende. No cae sobre el silencio ni sobre ningún dato de sufrimiento. [DEFINIR: Gerson decide si encaja después del pico.]
+
+**Sonido:** la música en tensión desde «Los que tenían vales», con tambor grave con los barcos. Se corta en seco con «se beneficiaron»: **el silencio del episodio**, 2 s sin música ni ambiente. Vuelve el papel con Ugarte, y la música, baja, con el «Entonces». En la sorpresa, golpe y campana en el cuadro del corte; vuelve el ambiente del corcho.
+
+**Fuente:** Q, p. 183 y n. 147 (la junta, «exhaustiva», respaldo inicial; 12,2 millones, 141 expedientes, cuatro robados; ley del 29 de diciembre de 1856; juicios y fugas); Q, pp. 183–184 (el argumento del billete; la Junta y la Dirección de Crédito Nacional; «juicios y peticiones encabezados por los más poderosos comerciantes y financistas»); **Q, p. 184, n. 150** («Representación hecha al gobierno por la comisión de "tenedores de bonos de la deuda trasladada" encabezados por José Hegan, Angel Richon y José Vicente Oyague, 29 de enero de 1857»); Q, p. 184 (Vivanco; navíos rebeldes y barcos de guerra ingleses y franceses «prestos a intervenir»); Q, pp. 184–185 (Huet y Sulivan; «probablemente el único»); Q, p. 185 (ley del 11 de marzo de 1857, «tabla rasa», «absolvía, en efecto»); U (responsabilidad penal); Q, p. 186 (Elías deja el gabinete).
+
+---
+
+## ESC 6 — Los que volvieron
+
+En la v1 eran cinco párrafos de «Fulano hizo tal cosa» (auditoría, §3, n.º 4). Aquí quedan tres vueltas (Echenique, Torrico, Gibbs) que el corcho cuenta con un solo gesto: las fotos que salieron por la derecha vuelven a clavarse. Mendiburu y Elías pasan a sus actas (ESC 7).
+
+**Cambio:** de «huyeron» a «volvieron, y algunos con cargo».
+
+**VO:**
+Y la fuga no fue el final. [PAUSA 0,6s] Echenique conspiró desde el exilio y regresó a Lima en mil ochocientos sesenta y uno. Lo eligieron diputado, y le devolvieron sus propiedades y los sueldos que reclamaba. [PAUSA 1s]
+
+Torrico pasó esos años en París, gastando lo que Quiroz llama su fortuna mal habida. Después, el gobierno lo nombró ministro plenipotenciario en esa misma ciudad. [PAUSA 1s]
+
+La casa Gibbs, otra de las que vendían el guano del Estado, había prorrogado en secreto su contrato, con un gran adelanto y, probablemente, sobornos. Una comisión del segundo gobierno de Castilla la investigó y la dejó sin castigo. [PAUSA 1s]
+
+Entonces, los que huyeron volvieron, y algunos con cargo. En mil ochocientos setenta y uno, el comerciante Heinrich Witt volvió sobre esos años en su diario. Se engañaban enormemente, escribió, quienes creían que la corrupción había tocado techo con la consolidación. [PAUSA 2s]
+
+**Imagen:**
+- «Y la fuga no fue el final»: a la derecha de la franja del Ep. 4 se clava una regla de tiempo en tinta (`regla`, LECCIONES n.º 17), de 1855 a 1871, y la cámara la recorre año por año, `solemne` (motivo: la voz avanza dieciséis años y el espectador los recorre). Un reloj de bolsillo de recorte marca el paso.
+- «Echenique»: su foto vuelve a entrar por la derecha y se clava en `1861 · VUELVE A LIMA`; nota `1862 · DIPUTADO`. Del Estado a Echenique, flecha `flujo` (hueca, ocre), `PROPIEDADES Y SUELDOS`. Más chico, en la pausa: `RESTITUCIÓN DE SUS PROPIEDADES Y SALARIOS (Q, P. 205)`. Encima de su foto, la **cadena de oro y los lentes oscuros** de la muestra 18e, pegados como recorte (el reparto lo da por responsable con base Q, pp. 171 y 174).
+- «Torrico»: su foto vuelve a `PARÍS`; de Pezet a Torrico, flecha `cargo` (en L), `PLENIPOTENCIARIO, 1865`. Con «fortuna mal habida», la **cadena de oro** se le pega como recorte (Q, p. 200: «fortuna mal habida»; Q, fig. 3: «cabecilla de los consolidados»). Tira, en la pausa: `SU FORTUNA PASÓ A SU VIUDA, SEGÚN WITT (Q, P. 176)`.
+- «La casa Gibbs»: su cartulina (del Ep. 2) brilla; del Estado a Gibbs, flecha `contrato`, `PRÓRROGA SECRETA, 1853`; de Castilla a Gibbs, flecha `castigo`, `«SIN CASTIGO», 1856`, **tachada**. Después, a media pantalla (**salida**), el grabado de *La Zamacueca Política*, n.º 44, con su año en grande: `1859`, y pie chico `ADELANTOS DE GIBBS Y MONTANÉ AL SEGUNDO GOBIERNO DE CASTILLA · BNP`. La cámara se acerca despacio al cartel de la casa del grabado, `solemne`. El grabado no se anima ni se recorta.
+- «Entonces» (**vuelta**): la regla entera, quieta, con las fotos en su año. Ningún sello de condena.
+- «Heinrich Witt»: entra una página de diario (folio de la galería) con `HEINRICH WITT · DIARIO · 20 DE NOVIEMBRE DE 1871` y en tinta, textual: «se engañaban enormemente quienes así lo pensaron» (Q, p. 191). Flecha `denuncia` de Witt (testigo) a los consolidados, `«SE ENGAÑABAN»`. Quieta en la pausa.
+
+**Sonido:** un tic por cada foto que vuelve a clavarse. La música presente, en un tono menos tenso que la ESC 5. Con Witt, solo papel.
+
+**Fuente:** Q, p. 205 (Echenique: conspira desde el exilio, regresa en 1861, diputado en 1862, restitución); Q, p. 200 (Torrico, «fortuna mal habida» en París; 1865, plenipotenciario, nombrado por Pezet); Q, fig. 3 (Torrico, «cabecilla de los consolidados»); Q, p. 168 (prórroga secreta de Gibbs en 1853, «un cuantioso adelanto y, probablemente, el soborno de funcionarios»; comisión de 1856, «sin castigo»); Q, p. 167 (Gibbs, «el más importante consignatario guanero» en 1842-1861); Q, fig. 4 (*La Zamacueca Política*, n.º 44, 1859); Q, p. 176 y n. 129 (Witt y las viudas); Q, p. 191 y n. 1 (Witt, 20 de noviembre de 1871).
+
+---
+
+## ESC 7 — Dos actas
+
+Escena nueva (DIRECCION §3 y §12): el acta de quien firmó el canje más grande y la de quien denunció y también cobró. Las dos se llenan con la voz, se sellan y se clavan. La idea de Quiroz sobre la prueba del historiador (p. 43) encuentra aquí su imagen: un sello que dice **SIN PENA REGISTRADA** no dice «inocente».
+
+**Cambio:** de «no hubo condena, así que no pasó nada» a «no hay condena registrada, y aun así la cuenta de cada uno se puede sacar».
+
+**VO:**
+Dos nombres sirven para cerrar la cuenta del lavado. [PAUSA 0,8s] El primero es Mendiburu. Firmó en Londres el contrato más grande, por hasta seis millones de pesos en vales. [PAUSA 0,6s] Años después escribió que en Londres solo había recibido una comisión legal. [PAUSA 0,6s] Huyó antes de los juicios, y hacia mil ochocientos sesenta estaba entre los amigos de Echenique en el Congreso. [PAUSA 1,5s]
+
+El segundo es Elías, el que denunció. Como ministro de Hacienda, cobró su parte de la indemnización que repartía su propio gobierno. [PAUSA 0,6s] Después se opuso a restituir los vales y tuvo que dejar el gabinete. Intentó ser presidente, no lo logró y se retiró de la política hasta su muerte. [PAUSA 1,5s]
+
+Ninguna de las dos actas registra una condena. [PAUSA 0,8s] Para Quiroz, eso no cierra el caso: la prueba del historiador no es la del juez. Trabaja con probabilidades, y la falta de una sentencia no quiere decir que no hubo corrupción. [PAUSA 2s]
+
+**Imagen:**
+- «Dos nombres»: el corcho, plano general, quieto. Dos carpetas de manila vacías se clavan una al lado de la otra, `tenso`.
+- «El primero es Mendiburu»: la cámara entra en la primera carpeta (`pesado`) y se abre **el acta** (`Acta`, muestra 18c), que se llena a máquina, cada campo con la palabra de la voz:
+  - foto con clip: Mendiburu (de medallón a foto, `RETRATO DE HACIA 1879`);
+  - `MANUEL DE MENDIBURU · MINISTRO DE HACIENDA, 1852 · PLENIPOTENCIARIO EN LONDRES, 1853`;
+  - QUÉ HIZO: `FIRMÓ EN LONDRES EL CANJE DE VALES POR BONOS CON URIBARREN`;
+  - CUÁNTO: `HASTA 6 MILLONES DE PESOS EN VALES`; con «comisión legal», debajo: `SEGÚN ÉL: «SÓLO TUVO UNA COMISIÓN LEGAL» (BORRADOR DE 1871)`;
+  - QUIÉN LO DENUNCIÓ: `ELÍAS, EN SUS CARTAS DE 1853 (CONTRA LA CONVERSIÓN)`;
+  - A QUIÉN PERJUDICÓ: `AL ESTADO: COMPROMETIÓ SU CRÉDITO EXTERNO`;
+  - QUÉ LE PASÓ: `HUYÓ ANTES DE LOS JUICIOS · HACIA 1860, EN EL CONGRESO`;
+  - FUENTE: `Q, PP. 179–181, 183 Y 205 (N. 36)`.
+  Con la pausa de 1,5 s, cae el sello **SIN PENA REGISTRADA** (base INF: el libro no registra pena), `tenso`, con aplastamiento de papel; quietud de 0,8 s antes del sello. La carpeta se cierra y se clava junto a su foto.
+- «El segundo es Elías»: la segunda carpeta, igual:
+  - foto con chinche: Elías;
+  - `DOMINGO ELÍAS · CAPITALISTA · MINISTRO DE HACIENDA, 1855`;
+  - QUÉ HIZO: `DENUNCIÓ LA CONSOLIDACIÓN (1853); COMO MINISTRO, COBRÓ LA INDEMNIZACIÓN QUE REPARTÍA SU GOBIERNO`;
+  - CUÁNTO: `111 000 PESOS EN VALES`;
+  - QUIÉN LO DENUNCIÓ: `NINGUNO REGISTRADO` (Quiroz juzga, nadie lo acusó en el libro);
+  - A QUIÉN PERJUDICÓ: `AL ERARIO: «FAVORES POLÍTICOS… A COSTA DEL ERARIO NACIONAL»`;
+  - QUÉ LE PASÓ: `DEJÓ EL GABINETE · 1858, CANDIDATURA FALLIDA · 1867, MUERE`;
+  - FUENTE: `Q, PP. 181–182, 186–187`.
+  Sello: **SIN PENA REGISTRADA** [DEFINIR: el reparto le pone `ascendido`, por su paso de preso a ministro; aquí el acta trata de la indemnización, y el libro no registra pena]. Ninguna exageración de recorte sobre Elías: su acta toca la manumisión.
+- «Ninguna de las dos actas»: las dos carpetas clavadas, lado a lado, con sus dos sellos iguales. Quietas.
+- «Para Quiroz» (**salida**): **pizarra de tiza**, una sola frase, textual: «La falta de sentencias condenatorias no implica que no haya habido corrupción» (Q, p. 43). Debajo, en tiza más chica: `LA PRUEBA HISTÓRICA: «MÁS DEL ÁMBITO DE LA PROBABILIDAD QUE DE LA CERTEZA ABSOLUTA»`. La pizarra se vuelve nota y se clava entre las dos actas (**vuelta**). Quieta en la pausa de 2 s.
+
+**Sonido:** la máquina de escribir de cada campo, baja; un golpe seco con cada sello. La música, presente y baja; se retira en la pizarra. Solo la tiza.
+
+**Fuente:** Q, n. 121 y p. 179 (cargos de Mendiburu); Q, p. 180 (contrato de Uribarren firmado por Mendiburu en Londres, «hasta seis millones»; Mendiburu «siempre justificó sus actos como desinteresados… también se le otorgó una comisión "legal"») y n. 142 (borrador de carta a Echenique de 1871: en «las ventajosas operaciones de Londres [de 1853] sólo tuvo una comisión legal»); Q, p. 171 (las cartas de Elías denuncian «su conversión en deuda externa»); Q, p. 181 (comprometer el crédito externo); Q, p. 183 (huida); Q, p. 205, n. 36 (Mendiburu entre los amigos de Echenique en el Congreso, hacia 1860); Q, pp. 181–182 (Elías ministro; 111 000 pesos; «a costa del erario nacional»); Q, pp. 186–187 (deja el gabinete; 1858; 1867); Q, p. 43 (la prueba histórica).
+
+---
+
+## ESC 8 — Los papeles y el viejo consolidado
+
+Cierre: la cuenta en una frase, los papeles, y una frase nueva con fuente que une la ley de 1857 con lo que viene (Q, p. 186). La acusación a Nicanor González va atribuida (auditoría, §6).
+
+**Cambio:** de «este caso dejó papeles» a «y esos papeles muestran que los mismos seguían ahí».
+
+**VO:**
+¿Cuánto costó la corrupción de esos años? Según la estimación de Quiroz, en la década de mil ochocientos cincuenta costó el doble que en la de mil ochocientos cuarenta: más de la mitad de lo que gastaba el Estado cada año. [PAUSA 1,5s]
+
+Esa cuenta se puede sacar, en parte, porque este caso dejó papeles. [PAUSA 0,6s] Mucha corrupción se hace, justamente, para no dejar huellas en los papeles oficiales. Pero Quiroz encontró que igual quedan rastros. [PAUSA 1,2s]
+
+Y esos papeles muestran que la ley de mil ochocientos cincuenta y siete no cerró nada. Según Quiroz, al restituir esa deuda, reforzó una costumbre: compañías extranjeras que compraban a funcionarios para ganar contratos del guano cada vez mayores. [PAUSA 1s]
+
+En mil ochocientos sesenta y nueve, el Perú firmó uno de esos contratos con la casa Dreyfus. Para que se ratificara, Dreyfus hizo entrar como accionistas a peruanos interesados en defenderlo. [PAUSA 1s] Entre ellos estaba un hermano de Torrico. Y estaba Nicanor González, al que Quiroz cuenta entre los que facilitaron el desvío de fondos públicos en los años cincuenta. [PAUSA 0,8s] En su libro, lo llama el viejo consolidado. [PAUSA 2,5s]
+
+**Imagen:**
+- «¿Cuánto costó?» (**salida**): el cuadro A.3 en motion graphics propio, dibujado en tinta sobre papel (LECCIONES n.º 18). Dos barras que crecen de a una, `pesado`: `1840–1849 · 25 MILLONES DE PESOS` y `1850–1859 · 50 MILLONES DE PESOS`. Debajo: `ESTIMADO · INCLUYE LA INVERSIÓN QUE NO LLEGÓ · CUADRO A.3, P. 546`. Con «más de la mitad», cuando las barras están quietas: `≈ 5 MILLONES AL AÑO · 63 % DEL GASTO DEL ESTADO (Q, P. 189)`.
+- «este caso dejó papeles» (**vuelta**): el corcho entero del Ep. 4, plano general. Brillan, de a uno, `natural`, los papeles que la sección clavó: el informe de la junta, las dos cartas de Elías, la carta a Murrieta, las dos leyes, la petición de Hegan, el diario de Witt, las dos actas. En el carril de abajo, la lista que la voz ya no dice: `INFORMES · CARTAS · NOTAS · DIARIOS`.
+- «para no dejar huellas»: tira `«SE EJECUTAN PRECISAMENTE PARA EVITAR DEJAR HUELLAS EN LA DOCUMENTACIÓN OFICIAL» · Q, P. 538`. Con «igual quedan rastros», la tira se aparta y entra `JUICIOS · INVESTIGACIONES PARLAMENTARIAS · CORRESPONDENCIA · MEMORIAS · DIARIOS · PANFLETOS (Q, P. 41)`.
+- «la ley de mil ochocientos cincuenta y siete no cerró nada»: la ley de 1857 brilla; de ella sale un hilo de tinta que corre hacia la derecha, fuera de la franja de los años cincuenta. Nota: `«LA RESTITUCIÓN EN 1857… SENTÓ IMPORTANTES BASES»· Q, P. 186`.
+- «compañías extranjeras que compraban a funcionarios»: un recorte de **apretón de manos con levita** dentro de un sobre (`recortes/apreton-manos.png`) levita y se pega al final del hilo, `ligero`.
+- «En mil ochocientos sesenta y nueve»: la regla de la ESC 6 se alarga hasta `1869`, `solemne`. Ficha a máquina: `PARÍS · 5 DE JULIO DE 1869 · CONTRATO DREYFUS · RATIFICADO EN LIMA EL 17 DE AGOSTO`. Del Estado a Dreyfus, flecha `contrato`, `GUANO, 1869`.
+- «accionistas»: una lista de suscriptores (resumen editorial, no facsímil) se clava y se escribe renglón por renglón, `ligero`: `FERNANDO CASÓS · 95 000 FRANCOS`; `CORONEL JOAQUÍN TORRICO, HERMANO DE JUAN CRISÓSTOMO · 47 500`; `JUAN MARTÍN ECHENIQUE, HIJO DEL EXPRESIDENTE · 100 000`; `NICANOR GONZÁLEZ · 156 750`. Arriba: `ACCIONES DEL NEGOCIO DREYFUS · Q, PP. 207–208`. De Dreyfus a cada uno, flecha `dinero`, de a una y sin voz encima: `ACCIONES: 47 500 FR.` (con «un hermano de Torrico»; la flecha `parentesco_negocio` `HERMANO` lo une con la foto de Torrico) y `ACCIONES: 156 750 FR.` (con González). Las de Casós y Juan Martín Echenique, en la pausa.
+- «el viejo consolidado»: el corrector subraya en rojo el renglón de González, una sola vez, `ligero`. Junto al renglón, en tinta: «el viejo consolidado». Un hilo rojo corto lo une al recorte de los consolidados del Ep. 3: el tablero cierra el círculo con el comienzo del episodio. Nada más se mueve durante la pausa de 2,5 s.
+- Las pruebas de imprenta del capítulo se cierran sobre el corcho (gramática de la serie). Después, el índice de la serie con el tramo III encendido y el IV asomando.
+- Tarjeta final: **no** `PRÓXIMO · DREYFUS` mientras el Ep. 5 no exista (auditoría, §2): `EL EXPEDIENTE SIGUE ABIERTO` con la pantalla final hacia la lista de la serie y el Ep. 3. [DEFINIR: el texto de la tarjeta.]
+
+**Sonido:** la música se retira con «¿Cuánto costó?» y vuelve, protagonista y baja, con el corcho de papeles. Con «el viejo consolidado», solo la pluma del corrector. El tema del canal entra con la tarjeta (CLAUDE §1.3).
+
+**Fuente:** cuadro A.3, p. 546; Q, pp. 188–189 (el doble, cinco millones al año, 63 %); Q, p. 538 («precisamente para evitar dejar huellas»); Q, p. 41; **Q, p. 186** («el soborno de funcionarios claves por parte de compañías e inversionistas extranjeros… era una práctica claramente establecida para lograr contratos cada vez mayores de consignación del guano y obras públicas. La restitución en 1857 de los instrumentos de deuda fraudulentos sentó importantes bases para la vigorización de esta onerosa tendencia»); Q, p. 207 (contrato del 5 de julio de 1869); Q, p. 208 (acciones; «el viejo consolidado Nicanor González, por 156.750»; Casós, Joaquín Torrico, Juan Martín Echenique; ratificación del 17 de agosto de 1869); Q, p. 176 (Nicanor González, entre los que facilitaron el desvío de fondos en la década de 1850); Q, p. 205 (Juan Martín, hijo de Echenique).
+
+---
+
+## Decisiones de escritura
+
+Lo que cambió respecto de `guion.md`, en corto (el detalle y el porqué, en `revision_manuscrito_v2.md`). Todo cambio de eje u orden espera el visto bueno de Gerson.
+
+1. **El gancho sin jerga y sin Elías.** Tres hechos que se entienden sin el Ep. 3 (la junta, la suspensión, la restauración en menos de tres meses) y el lugar adonde se fue la deuda (Londres). Elías pasa a reenganche de la mitad (ESC 4).
+2. **El repaso del Ep. 3 en el corcho (ESC 1).** Consolidación, vale, de 5 a 24 millones y los consolidados, en unos 25 s, recorriendo piezas que ya estaban clavadas. Salen la nota al margen y el arreglo de 1849 contado en tres frases; quedan en una.
+3. **Un vale de mil pesos contado de punta a punta (ESC 2),** con el único canje documentado peso por peso (Hegan, n. 143). La frase «por cada peso escrito, un bono valía más del doble» sale: suponía el canje uno a uno para todos.
+4. **Uribarren y Montané salen de la voz** y quedan en sus cartulinas y flechas. «El antiguo socio de Gibbs» sale con ellos.
+5. **«Cerca de la mitad» se apoya en Q, pp. 172–173** («alrededor del 50 por ciento se convirtió en deuda externa»), que no depende de si el 46 % de la p. 180 incluye a Hegan.
+6. **Novoa presentado (ESC 3)** en una frase, en vez de «el caso Novoa».
+7. **Hegan vuelve en la ESC 5** al frente de una petición de tenedores de bonos (Q, n. 150): cierra el hilo del primer canje. Se dice «el mismo nombre».
+8. **La ESC 6 se parte en dos.** Los que volvieron (Echenique, Torrico, Gibbs, Witt) y una escena nueva, «Dos actas» (Mendiburu y Elías), con la idea de la p. 43 junto a los sellos.
+9. **Cierre con un puente con fuente (ESC 8, Q, p. 186)** y González atribuido. La tarjeta `PRÓXIMO · DREYFUS` sale hasta que exista el Ep. 5.
+10. **Dos cameos**, el cuervo y la sorpresa del gato, en respiros que no tocan la manumisión ni el silencio.
+11. **Respeto en la ESC 4:** «a personas que ya habían muerto» (antes «esclavos que ya habían muerto»); el renglón de Elías se lee en la lista, sin «por trescientas setenta personas» en la voz.
+12. **Remates cortos** (regla de 10 palabras no aplicada a la voz, como en la v1): «Pero alguien habló.», «Y la fuga no fue el final.», «Ninguna de las dos actas registra una condena.», «En su libro, lo llama el viejo consolidado.».
+
+## Pendientes `[VERIFICAR]` y `[DEFINIR]`
+
+- [VERIFICAR] Si el «cerca del 46 %» (p. 180) incluye a Hegan. Ya no toca la voz (que usa pp. 172–173); toca el rótulo chico de la ESC 2.
+- [VERIFICAR] El canje uno a uno de Uribarren y Montané. Ya no toca la voz ni la pantalla: el ejemplo usa a Hegan. El rótulo `≈ 2,5 VECES MÁS` de la v1 sale.
+- [VERIFICAR] [INF] Que el «José Hegan» de la n. 150 sea el «Joseph Hegan» de la p. 180 (la n. 143 dice «José Hegan & Co.»). La voz dice «el mismo nombre».
+- [VERIFICAR] Los años de la guerra civil (rótulo de la ESC 4) y la fecha de la caída de Echenique.
+- [VERIFICAR] La página de Ugarte (U).
+- [VERIFICAR] Licencias: retrato de Mendiburu fuera de EE. UU.; etiqueta de EE. UU. del de Elías; BNP; términos de Higgsfield para el gato, el cuervo, el corcho y los recortes.
+- [VERIFICAR] Que «hacia mil ochocientos sesenta, el Estado ya los rescataba casi por todo lo que decían» sea una lectura fiel de «para el periodo 1860-1861, estos papeles se amortizaban casi a la par» (p. 182). Alternativa literal: «hacia mil ochocientos sesenta, se amortizaban casi a la par».
+- [DEFINIR] Silueta o solo cartulina para Hegan.
+- [DEFINIR] El sello del acta de Elías: SIN PENA REGISTRADA (propuesto) o ASCENDIDO (reparto).
+- [DEFINIR] Si la sorpresa del gato encaja después del pico de la ESC 5.
+- [DEFINIR] El texto de la tarjeta final.
+- [DEFINIR] El corcho «como lo dejó el Ep. 3»: el Ep. 3 todavía no se rehízo con el corcho; aquí se toma el reparto con `ep3`. Si el Ep. 3 deja otro tablero, la ESC 0 y la ESC 1 se ajustan a ese.
