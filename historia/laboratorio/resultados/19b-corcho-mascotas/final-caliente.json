@@ -1,31 +1,31 @@
 {
   "muestra": "19b-corcho-mascotas",
   "etapa": "final-caliente",
-  "inicio_utc": "2026-12-01T17:50:58+00:00",
+  "inicio_utc": "2026-12-01T17:56:25+00:00",
   "comando": "npx remotion render laboratorio/remotion/index.ts lab-19b-corcho-mascotas laboratorio/out/19b-corcho-mascotas/final.mp4",
   "codigo_salida": 0,
-  "segundos_pared": 29.7,
-  "segundos_cpu": 77.1,
+  "segundos_pared": 32.8,
+  "segundos_cpu": 81.1,
   "segundos_cpu_por_tipo": {
-    "chrome": 38.1,
-    "ffmpeg": 26.5,
-    "node": 12.2,
+    "chrome": 39.5,
+    "ffmpeg": 27.1,
+    "node": 14.2,
     "otros": 0.3
   },
-  "segundos_cpu_rusage": 39.7,
+  "segundos_cpu_rusage": 43.1,
   "cpu_metodo": "segundos_cpu: suma de utime+stime de cada proceso del árbol (Chrome incluido), última lectura de /proc/<pid>/stat cada 0,25 s; lo que hace un proceso en su último cuarto de segundo se pierde. segundos_cpu_rusage: getrusage(RUSAGE_CHILDREN), solo hijos esperados; no cuenta a Chrome (registros anteriores al 2026-11-05 solo tienen esta).",
   "condicion": "caliente",
-  "pico_pss_mb": 2681,
-  "pico_rss_mb": 3347,
+  "pico_pss_mb": 2759,
+  "pico_rss_mb": 3479,
   "pico_pss_por_tipo": {
     "otros": {
-      "pss_mb": 44,
+      "pss_mb": 35,
       "rss_mb": 68,
       "procesos": 2
     },
     "node": {
-      "pss_mb": 724,
-      "rss_mb": 746,
+      "pss_mb": 728,
+      "rss_mb": 760,
       "procesos": 2
     },
     "ffmpeg": {
@@ -34,20 +34,20 @@
       "procesos": 1
     },
     "chrome": {
-      "pss_mb": 1361,
-      "rss_mb": 1964,
+      "pss_mb": 1444,
+      "rss_mb": 2081,
       "procesos": 8
     }
   },
   "pico_rss_por_tipo": {
     "otros": {
-      "pss_mb": 44,
+      "pss_mb": 35,
       "rss_mb": 68,
       "procesos": 2
     },
     "node": {
-      "pss_mb": 724,
-      "rss_mb": 746,
+      "pss_mb": 728,
+      "rss_mb": 760,
       "procesos": 2
     },
     "ffmpeg": {
@@ -56,8 +56,8 @@
       "procesos": 1
     },
     "chrome": {
-      "pss_mb": 1361,
-      "rss_mb": 1964,
+      "pss_mb": 1444,
+      "rss_mb": 2081,
       "procesos": 8
     }
   },
@@ -93,6 +93,6 @@
     "fps": "30/1",
     "codec": "h264",
     "audio": "aac",
-    "mb": 5.25
+    "mb": 5.28
   }
 }

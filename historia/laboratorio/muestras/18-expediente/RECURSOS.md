@@ -100,3 +100,62 @@ mismas funciones de `recortar_recursos.py` (mismos nombres y tamaños), así que
    (comprobado píxel a píxel; en la nota cambian solo 38 píxeles transparentes).
 
 `contactos.jpg` se regeneró con todas las piezas vigentes (sin los `-v1`), ahora con chinches y papeles.
+
+## Cuadros clave nuevos de las mascotas (muestra 19, 2026-12-01)
+
+Para animar cuadro a cuadro de verdad (DIRECCION_EXPEDIENTE §14: más reacciones, gestos tiernos ante lo triste, presencia en
+el corcho). Mismo modelo y ajustes que la primera tanda (`gpt_image_2_6`, 16:9, `2k`, `high`, fondo transparente); cada
+hoja se hizo con **nuestra hoja vigente como referencia** (`image_references`): `gato-hoja.png` con el ojo ocre y
+`cuervo-hoja.png` con las pupilas chicas, subidas a Higgsfield el 2026-12-01. **Sin aprobar por Gerson.**
+
+| Momento | Créditos |
+|---|---|
+| Antes (`balance`, 2026-12-01, 17:27 UTC) | 697 (entre el saldo anterior, 743, y este gastaron otras tareas) |
+| Después de las dos hojas (`balance`) | **693** |
+| **Gastado** | **4** (tope 16): dos generaciones de 2, sin repeticiones |
+
+| Archivo | Id de generación | Prompt resumido | Créditos |
+|---|---|---|---|
+| `mascotas/gato-hoja-2.png` → `mascotas/gato/gato-{orejas-abajo,reojo,pescado-escondido,tira-hilo}.png` | `18cf38f2-ad3b-4919-9b84-b250751066fa` | El mismo gato de la hoja de referencia (diseño, proporciones, ultramar con trazos blancos, ojo ocre, bigotes, cola, de pie); cuatro poses: triste con las orejas caídas y la mirada abajo; de reojo hacia la derecha con media sonrisa pícara; de frente, cara de inocente, con el pescado escondido detrás que asoma por un costado; de perfil, agachado, tirando con los dientes de un hilo rojo fino. Sin rojo salvo el hilo, sin texto, transparente | 2 |
+| `mascotas/cuervo-hoja-2.png` → `mascotas/cuervo/cuervo-{chinche-frente,chinche-perfil,suelta-galleta,alas}.png`, `cuervo/galleta.png` y `cuervo/chinche-cuervo.png` | `ce2aebc8-6e73-4737-90f9-9d0d9881ec76` | El mismo cuervo (plumas blancas, ojo blanco con pupila chica hacia adelante, sin ceño, pico y patas grises); cuatro poses: posado de frente en una chinche marrón; posado en la misma chinche, de tres cuartos, con la cabeza inclinada ~30°; con la cabeza baja dejando caer la galleta ocre; de frente con las alas abiertas. Sin rojo, sin texto, transparente | 2 |
+
+**Recorte:** `python3 laboratorio/muestras/19-mascotas-en-el-video/recortar_mascotas.py` (desde `historia/`), mismo método que
+`recortar_recursos.py` (un componente conexo del alfa por pieza, ordenados por x). Dos piezas tienen un paso más:
+
+- `gato-tira-hilo.png`: el hilo de la hoja llegaba al borde de la imagen; se borra lo que sobresale de las manos (el
+  punto azul más a la derecha) y Remotion dibuja el hilo y lo tensa. La boca queda en (693, 315) de la pieza
+  (`BOCA_TIRA_HILO` en `Gato.tsx`).
+- `cuervo-suelta-galleta.png` y `galleta.png` salen separados (la galleta es otro componente), para que la galleta caiga
+  por programación. Las tres rayitas de movimiento de la hoja quedan fuera (miden menos que el umbral de pieza).
+- `chinche-cuervo.png`: la chinche sola, cortada de `cuervo-chinche-frente` por debajo del 73 % del alto, para posar
+  cualquier pose de pie del cuervo sobre una chinche (`Cuervo` con `enChinche`).
+
+**Revisión (mirada cada pieza a tamaño de hoja y recortada):**
+
+- **Consistencia del gato:** mismo ultramar, rayado, bigotes y cola. Ojo **medido**: mediana de los iris (201, 141, 43) en
+  la hoja vigente y (206, 141, 46) en la nueva, así que no hizo falta corregir el ocre. Las orejas caídas se leen como
+  tristeza, no como enojo; el pescado escondido es el mismo pescado ocre de la pose «robando».
+- **Consistencia del cuervo:** mismas plumas y textura; pupila chica y hacia adelante (mirada de vivo), sin ceño. **No
+  cumple:** el «ladeado en la chinche» salió de tres cuartos, sin la cabeza inclinada. En las muestras el gesto de ladear la
+  cabeza usa la pose `ladeado` de la primera hoja posada sobre `chinche-cuervo.png` (0 créditos); la de tres cuartos se usa
+  como «mira hacia un lado» (`chinche-perfil`).
+- **Escala:** el gato de pie mide 1206 px en la hoja nueva y 1173–1189 en la primera; triste (1081) y tirando (1087) es
+  más bajo por la postura, no más chico. `POSES_GATO` guarda esa altura relativa para que no cambie de tamaño al cambiar
+  de pose.
+- **Texto, caras reales, rojo:** ninguno, salvo el hilo rojo del gato (que se borra).
+
+## La sorpresa del gato en fondos de la paleta (muestra 19, por programación, 0 créditos)
+
+`mascotas/gato-sorpresa-{negro,verde,ocre}.png`: la misma `gato-sorpresa.png` con **solo el fondo plano cambiado** por
+`fondo` `#1c1b19`, `verde` `#5e6b4e` y `ocre` `#c2a878` de la paleta del canal (`recortar_mascotas.py`). Gerson eligió
+después el **ocre para toda la serie** (DIRECCION_EXPEDIENTE §15); negro y verde quedan como alternativas.
+
+- Fondo = rojo puro (R > 150, G < 80, B < 80), incluidos los huequitos entre los pelos, dilatado 4 px para el borde suave y
+  sin tocar nada con verde ≥ 110 (el ocre de los ojos). En cada píxel de esa zona se estima cuánto es fondo por su
+  «exceso de rojo» (R − (G + B)/2, de −40 a 242) y se le suma esa fracción de (color nuevo − rojo): el contorno se
+  conserva sin halo.
+- **Medido:** 2 467 242 píxeles tocados (60,4 %); rojo puro que queda: 0; ojos tocados: 1 de 201 196 píxeles. Quedan 480
+  píxeles rojizos sueltos dentro del pelo (de 4,1 millones), invisibles a tamaño de pantalla.
+- Primera versión (descartada): solo cambiaba el fondo que toca el borde y dejaba puntitos rojos entre los pelos; una
+  segunda, con solo el umbral de exceso de rojo, teñía 125 929 píxeles de los ojos. Ninguna llegó a un clip final salvo
+  la primera, en el render del corcho que se rehízo.

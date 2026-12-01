@@ -1,10 +1,10 @@
 {
   "video": "out/19b-corcho-mascotas/final.mp4",
   "cuadros": 450,
-  "cambio_medio": 1.623,
+  "cambio_medio": 1.736,
   "cambio_maximo": {
     "cuadro": 285,
-    "valor": 54.35
+    "valor": 75.3
   },
   "parpadeos": [],
   "parpadeos_locales": [],

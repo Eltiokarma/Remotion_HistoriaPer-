@@ -24,7 +24,7 @@ import { cargoYAnos, nombreCorto, persona, relacion } from '../18-expediente/dat
  *   6,4       el cuervo gira hacia La Fuente
  *   7,4–8,3   sobre el hilo tenso se dibuja la flecha del dinero: ESTADO → LA FUENTE, «≥ 200 000 DESVIADOS»
  *   8,4–9,1   la cámara va a la cifra (motivo: es el dato) · quieto
- *   9,5–10,9  corte a la sorpresa del gato sobre verde de la paleta (potencia la emoción: el acusador también)
+ *   9,5–10,9  corte a la sorpresa del gato sobre ocre (DIRECCION_EXPEDIENTE §15: ocre en toda la serie); potencia la emoción: el acusador también
  *  10,9–12,2  vuelta: el gato suelta el hilo, se asusta y se va; la cámara se abre (solemne)
  *  12,2–12,8  el cuervo, con el tablero entero a la vista, abre las alas (salta en su chinche)
  *  13,4–15,0  el cuervo ladea la cabeza hacia la cámara · quieto
@@ -135,7 +135,7 @@ export const MuestraCorchoMascotas: React.FC = () => {
         <Cuervo pose={poseCuervo} x={PUNTA_CUERVO[0]} y={PUNTA_CUERVO[1]} alto={ALTO_CUERVO} enChinche voltea={volteaCuervo} salto={saltoCuervo} giro={giroCuervo} />
         <Gato pose={poseGato} x={xGato} y={PIES + susto} alto={ALTO_GATO} paso={paso} altoPaso={10} giro={giroGato} />
       </div>
-      <SorpresaGato t={t} en={9.5} dura={1.4} fondo="verde" />
+      <SorpresaGato t={t} en={9.5} dura={1.4} fondo="ocre" />
       {/* música de fondo: la de la ESC 4 del Ep. 2 A1 (provisional), baja; se aparta en la sorpresa */}
       <Audio src={delVideo('002-saqueo-patriota', 'musica/s04-a1.mp3')}
         volume={(f) => {

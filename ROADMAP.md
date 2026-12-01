@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **50** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **51** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -105,6 +105,7 @@ gantt
   Ajustes aprobados de la muestra 18 sello SIN PENA REGISTRADA distinto de IMPUNE, corcho liso detrás de la lectura y pupilas del cuervo más chicas :done, lab18ajustes, 2026-12-01, 1d
   Rostros del expediente (Ep. 1–4) :done, expedienterostros, 2026-12-01, 1d
   Manuscritos con el expediente Ep. 1 v3, Ep. 2 v4, Ep. 3 v3, Ep. 4 v2 :done, expedientemanuscritos, 2026-12-01, 1d
+  Las mascotas dentro del video respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19) :done, lab19mascotas, 2026-12-01, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -638,6 +639,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Falta la pasada del escribano (fe) y las decisiones de Gerson.
   - Evidencia: [005-la-plata-y-el-mercurio/guion-v3.md](historia/videos/005-la-plata-y-el-mercurio/guion-v3.md) · [002-saqueo-patriota/guion-v4.md](historia/videos/002-saqueo-patriota/guion-v4.md) · [003-la-deuda-defraudada/guion-v3.md](historia/videos/003-la-deuda-defraudada/guion-v3.md) · [004-el-lavado/guion-v2.md](historia/videos/004-el-lavado/guion-v2.md)
+- [x] **Las mascotas dentro del video: respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19)** `lab-19-mascotas` — ✅ hecho
+  - Entregable: Dos clips de 15 s con sonido (19a respiro, 19b corcho), ocho cuadros clave nuevos del gato y el cuervo, la sorpresa en negro, verde y ocre, Cuervo.tsx y Gato.tsx ampliado, e INFORME.md con la función de tono de cada aparición y la recomendación de cuántas por episodio
+  - Depende de: `lab-18-ajustes`
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R 147.4 s en contenedor · tokens ¿?
+  - Nota: DIRECCION_EXPEDIENTE §14 y §15. Higgsfield: 4 créditos (697 → 693). Render: tramo del Ep. 2 62,7 s + finales 51,9 s (19a) y 32,8 s (19b), sin contar las repeticiones. Cada respiro con acción alarga la escena 5,0 s. Recomendación: presencia del cuervo en cada vuelta al corcho, 3–5 reacciones cortas, 1–2 respiros con acción y 1 sorpresa por episodio (≤ 12 s agregados). Falta el visto bueno de Gerson, subir los PNG nuevos a R2 y la prueba con otra persona.
+  - Evidencia: [19-mascotas-en-el-video/INFORME.md](historia/laboratorio/muestras/19-mascotas-en-el-video/INFORME.md) · [18-expediente/RECURSOS.md](historia/laboratorio/muestras/18-expediente/RECURSOS.md) · [19a-respiro/final-caliente.json](historia/laboratorio/resultados/19a-respiro/final-caliente.json) · [19b-corcho-mascotas/final-caliente.json](historia/laboratorio/resultados/19b-corcho-mascotas/final-caliente.json)
 
 ## Máquinas
 

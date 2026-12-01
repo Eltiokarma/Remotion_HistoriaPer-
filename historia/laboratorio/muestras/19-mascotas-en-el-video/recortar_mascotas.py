@@ -76,11 +76,11 @@ PALETA = {'negro': (0x1c, 0x1b, 0x19), 'verde': (0x5e, 0x6b, 0x4e), 'ocre': (0xc
 p = np.array(Image.open(R / 'gato-sorpresa.png').convert('RGB')).astype(np.float32)
 rojo = np.median(p[:20, :20].reshape(-1, 3), axis=0)
 exceso = p[..., 0] - (p[..., 1] + p[..., 2]) / 2            # rojo puro ≈ 240; azul ≈ −75; blanco ≈ 0
-fondo = exceso > 120
-lab, n = nd.label(fondo)
-borde = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
-fondo = np.isin(lab, list(borde))                           # solo el fondo que toca el borde (no la boca)
-zona = nd.binary_dilation(fondo, iterations=4)              # y el borde suave del contorno
+# todo lo rojo puro es fondo: el plano y los huequitos entre los pelos (una primera versión cambiaba solo el fondo que
+# toca el borde y dejaba puntitos rojos en el pelo). Rojo puro = verde y azul casi nulos: el ocre de los ojos tiene
+# verde ≈ 140 y no entra (con un umbral de «exceso» solo, se teñían los ojos).
+fondo = (p[..., 0] > 150) & (p[..., 1] < 80) & (p[..., 2] < 80)
+zona = nd.binary_dilation(fondo, iterations=4) & (p[..., 1] < 110)  # el borde suave del contorno, sin tocar el ocre
 e_rojo = float(rojo[0] - (rojo[1] + rojo[2]) / 2)
 w = np.clip((exceso + 40) / (e_rojo + 40), 0, 1) * zona     # cuánto de cada píxel es fondo
 for nombre, col in PALETA.items():

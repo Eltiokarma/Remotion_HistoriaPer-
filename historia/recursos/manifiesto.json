@@ -111,6 +111,11 @@
       "bytes": 7716945,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/mascotas/cuervo-hoja-2.png": {
+      "sha256": "6e65108f1ccbf4f44aaa363e1939473f3586963a529a70ad0a6523fdd2e7d0fa",
+      "bytes": 4218869,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/mascotas/cuervo-hoja-v1.png": {
       "sha256": "a9f0ba2ed1c6ead8f61027bdb7e0d2d77bde94e9fd4b6ba929412f7add223bde",
       "bytes": 4009238,
@@ -124,6 +129,26 @@
     "public/compartido/imagenes/expediente/mascotas/cuervo-hoja.png": {
       "sha256": "d6ba7499bbe63139f4e95ddbdbd5e86e49c1bc0683c3dc7a2cc17848146e25fe",
       "bytes": 3693703,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/chinche-cuervo.png": {
+      "sha256": "5f3ec295f87b019014c12e2384a288daf335208d3ecc8fd810a38591ecfea875",
+      "bytes": 119144,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-alas.png": {
+      "sha256": "2b12e8af135cee217cc1b52776269cc3f24394a4558e9ac4fee8115aa65901cf",
+      "bytes": 1094274,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-chinche-frente.png": {
+      "sha256": "01d08d9d8bf06f745e9380c26298602969e4cab286a2b799890266441d9159f5",
+      "bytes": 671958,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-chinche-perfil.png": {
+      "sha256": "5b01d117bbbacd3caa87c6d336cea3b64d20a3e2d9b4275ef320b23aba751c6a",
+      "bytes": 741231,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-frente-v1.png": {
@@ -201,6 +226,21 @@
       "bytes": 690237,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-suelta-galleta.png": {
+      "sha256": "14cfe4cd160b34e27ac4787f55b36ee1f0654f995d613e68b2406c19e4d9c887",
+      "bytes": 755680,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/galleta.png": {
+      "sha256": "61793d5fb390b5517077427c7562af90b41d938351e77253a231d235fbf43bf5",
+      "bytes": 68481,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato-hoja-2.png": {
+      "sha256": "1b63819178ab1a290cce1cc2585e5895205017a80340d1ef03da0d87bfa92751",
+      "bytes": 5205531,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/mascotas/gato-hoja-v1.png": {
       "sha256": "215aee6ef931086468f4e7ceae1a2a2ef441607a37a6d86ed159bcde1c96e8c5",
       "bytes": 5601667,
@@ -211,9 +251,24 @@
       "bytes": 5326597,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/mascotas/gato-sorpresa-negro.png": {
+      "sha256": "6fb3a9388dfeaa803233ee93efa7425134f6554c440adc4ad903d2c525eeb1d2",
+      "bytes": 4121555,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato-sorpresa-ocre.png": {
+      "sha256": "5bb7b7da98ff59e545b43cd2e774a5be09fe05a4aebbc585f4fa0f8d38d74b46",
+      "bytes": 4303693,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/mascotas/gato-sorpresa-v1.png": {
       "sha256": "adcfafd4ff1d503624e84889c2acd540207f2ab99c6baba12205909fd15af1f6",
       "bytes": 4610957,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato-sorpresa-verde.png": {
+      "sha256": "905344cd9bc7405ba6fd48274c6cf1066235deecbe8fab91f424a07d1726d5f1",
+      "bytes": 4219701,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/mascotas/gato-sorpresa.png": {
@@ -231,6 +286,11 @@
       "bytes": 898275,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-orejas-abajo.png": {
+      "sha256": "b256c448ee625e9de4d7bd403262abdf20793ced340f78b6bd20e6e65d89a74f",
+      "bytes": 913550,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/mascotas/gato/gato-perfil-v1.png": {
       "sha256": "9fef65c7478ee20421181af71e491d3d489f5cb35cd32a552f64be119d8c8faf",
       "bytes": 751938,
@@ -239,6 +299,16 @@
     "public/compartido/imagenes/expediente/mascotas/gato/gato-perfil.png": {
       "sha256": "e0bf5ff7880020edd3cd10e9086b3ff9a9e8b655311f696b111ca9bbb687b603",
       "bytes": 751367,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-pescado-escondido.png": {
+      "sha256": "d5f04c847aeaf69c045c3b93e854ce0330befe6db27cd0a05e6f01a7270d1143",
+      "bytes": 1032415,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-reojo.png": {
+      "sha256": "57d0cd17da3c1a1a353bb2c12749930924d549438667326603d2ac91a71c3769",
+      "bytes": 979414,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/mascotas/gato/gato-robando-v1.png": {
@@ -259,6 +329,11 @@
     "public/compartido/imagenes/expediente/mascotas/gato/gato-sorprendido.png": {
       "sha256": "d97856a0624ee7a23db832bb3f4960c1f81ed05c13a1df82fd808cc8b672f574",
       "bytes": 1068991,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-tira-hilo.png": {
+      "sha256": "6df2709e80ce05daad8036747ffae88ffd7c826c76f30fd5c926cad67e68f182",
+      "bytes": 1082847,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/mascotas/gato/gato-tranquilo-v1.png": {
