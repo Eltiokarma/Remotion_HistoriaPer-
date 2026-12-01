@@ -18,11 +18,14 @@ import { MuestraFlechas, MuestraFlechasHervidas } from '../muestras/18-expedient
 import { MuestraFoto } from '../muestras/18-expediente/MuestraFoto';
 import { MuestraGato, MuestraSorpresa } from '../muestras/18-expediente/MuestraGato';
 import { MuestraRecortes } from '../muestras/18-expediente/MuestraRecortes';
+import { MuestraCorchoMascotas, TOTAL_19B } from '../muestras/19-mascotas-en-el-video/MuestraCorchoMascotas';
+import { MuestraRespiro, TOTAL_19A } from '../muestras/19-mascotas-en-el-video/MuestraRespiro';
 import { ALTO, ANCHO, DURACION, FPS } from './comun';
 
 /**
  * Las muestras del laboratorio: 5 s exactos, 1920 × 1080, 30 fps. Excepción declarada (con motivo, en su INFORME):
- * el corcho (8 s) y el acta (12 s) de la muestra 18 necesitan tiempo para ir y volver y para leer (DIRECCION_EXPEDIENTE §12).
+ * el corcho (8 s) y el acta (12 s) de la muestra 18 necesitan tiempo para ir y volver y para leer (DIRECCION_EXPEDIENTE §12);
+ * las dos de la 19 duran 15 s porque Gerson pidió ver las mascotas dentro de un tramo de video de ese largo (§14).
  */
 const MUESTRAS: { id: string; componente: React.FC; frames?: number }[] = [
   { id: 'lab-02-cordillera-tinta', componente: CordilleraTinta },
@@ -44,6 +47,8 @@ const MUESTRAS: { id: string; componente: React.FC; frames?: number }[] = [
   { id: 'lab-18e-recortes', componente: MuestraRecortes },
   { id: 'lab-18f-gato', componente: MuestraGato },
   { id: 'lab-18g-sorpresa', componente: MuestraSorpresa },
+  { id: 'lab-19a-respiro', componente: MuestraRespiro, frames: TOTAL_19A },
+  { id: 'lab-19b-corcho-mascotas', componente: MuestraCorchoMascotas, frames: TOTAL_19B },
 ];
 
 /** Cada muestra lleva la misma precarga de texturas que los episodios (VideoLargo). */

@@ -19,3 +19,5 @@ laboratorio/muestras/16-animatic-novoa/public/
 laboratorio/muestras/17-animatic-s04/public/
 # Imágenes compartidas (pesadas): viven en R2, como las de cada video.
 public/compartido/imagenes/
+# muestra 19: el tramo del Ep. 2 renderizado y su cuadro congelado (se rehacen con el comando del INFORME)
+public/laboratorio/19-mascotas-en-el-video/
