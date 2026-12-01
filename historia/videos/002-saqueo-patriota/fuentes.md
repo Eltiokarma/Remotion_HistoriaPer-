@@ -1,4 +1,6 @@
-# Fuentes del 0·2 · Saqueo patriota
+# Fuentes del Ep. 2 · Saqueo patriota
+
+(Antes «0·2», con la numeración vieja. El guion vigente es `guion-v3.md`; el acta del Escribano del v2 está al final de `guion-v2.md`, y la del v1, al final de `guion.md`.)
 
 ## Q · Alfonso W. Quiroz
 
@@ -39,6 +41,7 @@ Pedido de Gerson: toda cifra en libras esterlinas, y también las grandes cifras
 | 200 000 pesos (Gutiérrez de la Fuente) | ≈ 23 millones |
 | 27 millones de dólares en plata y oro (1819–1825) | ≈ 3100 millones |
 | 90 000 pesos (18 000 libras), primer contrato del guano, 1840 | ≈ 10 millones (por las dos vías da entre 10 y 11) |
+| 60 000 dólares (despacho de Witt, julio de 1825) | ≈ 7 millones (60 000 × 115 = 6,9 millones; la misma tasa de 1825 de arriba; anotada el 1 de diciembre de 2026) |
 
 **Límites.**
 
@@ -46,7 +49,8 @@ Pedido de Gerson: toda cifra en libras esterlinas, y también las grandes cifras
 - Para antes de 1913 no hay una serie oficial única, y las calculadoras difieren en un 10 a 15 %.
 - Miden poder de compra. Medidas como parte de la economía de la época, esas sumas pesarían mucho más.
 - Por la libra y el peso no se llega al mismo número: 1 libra de 1822 ≈ 4,4 pesos, que por la vía del dólar darían unos 500 soles y no 750. Por eso cada moneda se convierte con el índice de su propio país, y todo va con asterisco.
-- [VERIFICAR] Que 1 peso = 1 dólar valga también para la década de 1820. Quiroz da la equivalencia para el siglo XIX en su apéndice.
+- Que 1 peso = 1 dólar valga también para la década de 1820: **resuelto como atribución** el 1 de diciembre de 2026. El cuadro A.3 va «en millones de pesos y soles» desde la fila 1820–1829, con la nota «1 peso = 8 reales = 1 dólar americano» (Q, p. 546): la equivalencia es de Quiroz y la aplica desde 1820. En pantalla va atribuida a él. Si es exacta para la historia monetaria de 1825 no se afirma.
+- [VERIFICAR] Faltan aquí las conversiones de las 3 613 800 libras de 1849, de los 5,5 millones de pesos de los años cuarenta y de las 30 libras de 1826 (storyboard, plano 5.8): necesitan los índices de esos años.
 
 ## Retratos (por buscar)
 
@@ -66,3 +70,20 @@ Medallones para San Martín, Monteagudo, Sucre, O'Higgins, Bolívar, García del
   - En la década de 1840, el Estado recibió unos 5,5 millones de pesos por el guano, en su mayoría como adelantos: préstamos de corto plazo con intereses altos, respaldados por el guano.
 - **p. 25.** «una creciente demanda de fertilizantes en el extranjero».
 - **p. 26.** Los contratos con los tenedores de bonos y con la casa Gibbs se firmaron el 31 de enero de 1849 y asignaban parte de los ingresos del guano (al principio, el 50 % de lo vendido en el mercado británico) al pago de la deuda. Gibbs entregaba esos ingresos a Murrieta, la casa que emitía los bonos, sin que interviniera el gobierno peruano.
+
+## Añadidos del guion v3 (1 de diciembre de 2026)
+
+Páginas de Quiroz que el v3 usa por primera vez o que resolvieron un `[VERIFICAR]`. Cotejadas en `historia/bibliografia/quiroz-2013-texto/Texto_extraido_por_pagina.txt` (página impresa).
+
+- **p. 131.** Las propiedades «confiscadas a españoles y criollos realistas» (de ahí la definición de *realistas* en la ESC 2).
+- **p. 135.** La cita completa de Tudor: «los invasores que vinieron a proclamar la libertad y la independencia eran crueles, rapaces, carentes de principios e incapaces» (n. 18: Callao, 3 de mayo de 1824). Los cuatro tipos de reclamo de la deuda interna, «aproximadamente siete millones de pesos».
+- **p. 139.** «el comerciante John Parish Robertson, quien cobraba la considerable comisión del 2 por ciento»: la comisión es de Robertson. Kinder «no proporcionó el adelanto convenido» y el Estado recibió el 50 % «después de deducidas las elevadas comisiones, costos de transacción y pagos de interés por adelantado» (la voz dice «de entrada» para no gastar el término *adelanto* antes de la ESC 8).
+- **p. 142, n. 33.** En 1836, el ministro de Relaciones Exteriores se quejó de que las naves de guerra extranjeras recibían «barras de plata y oro» sin pagar los derechos oficiales.
+- **p. 144.** La pena de muerte para los oficiales de aduanas; «Estas medidas rara vez eran aplicadas».
+- **p. 153.** «obligó al vicepresidente La Fuente a que dejara su cargo en abril de 1831, acusándolo de conspiración y peculado». La definición de *peculado* que dice la voz es nuestra, sin comillas (de memoria; por confirmar en el DLE).
+- **p. 158.** En 1843, «Como ministro de Hacienda en el breve gobierno del general Francisco Vidal, se sospechaba que La Fuente había huido con 23.000 dólares». Solo en pantalla, con la cautela («se sospechaba»).
+- **p. 165.** «ante la proximidad de una guerra con Bolivia», sin año: el año que pone el storyboard (1841) no sale de aquí.
+- **p. 178.** En diciembre de 1848, «el presidente Castilla nombró a Joaquín José de Osma y Felipe Barreda» para reestructurar la deuda, «asistidos por el diplomático Francisco de Rivero»; en enero de 1849 eligieron a Murrieta, «de dudoso prestigio».
+- **p. 179.** Los intereses impagos «recalculados a 65 por ciento de su valor»; el «premio» no revelado «para los comisionados peruanos».
+- **p. 545.** «Desde la época colonial, el contrabando contribuyó a la pérdida de la renta tributaria debida por el comercio y la plata, a una tasa de 20 por ciento […]. En el temprano periodo republicano, tales tasas perduraron». Es la base de «plata sin quintar, que no había pagado el impuesto de la quinta parte» en 1825 [INF: Quiroz no usa ahí la palabra *quinto*; el quinto real como impuesto del 20 % a la plata está en el Ep. 1, Q, p. 92, `../005-la-plata-y-el-mercurio/fuentes.md`].
+- **pp. 546–551.** Cuadro A.3 (1820–1829: 27 millones, con sus cinco categorías, entre ellas las indirectas); cuadro A.4 (1820–1829: costo de 135 % del gasto y 6,1 % del PBI, con el A.3 como fuente, p. 548); el A.7 se arma «luego de calcular los costos de la corrupción en las décadas» (p. 550) y da para la independencia temprana 139 % del gasto y 6,1 % del PBI (p. 551). Por eso la voz dice que la cifra incluye costos indirectos.

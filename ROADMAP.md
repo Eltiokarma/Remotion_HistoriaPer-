@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **40** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **41** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -95,6 +95,7 @@ gantt
   Animatic del Ep. 3 (guion v2) con el material de la galería y VectorCraft voz eleven_v4, pieza Mesa, 7 imágenes de Higgsfield :done, e2animaticep3v2, 2026-11-29, 1d
   Auditoría YouTube de los guiones del Ep. 2, Ep. 3 y Ep. 4 :done, serieauditoriayoutubeguionesep24, 2026-12-01, 1d
   Bajar de R2 los recursos gráficos (Ep. 3 y Ep. 4) :done, serierecursosr2ep3ep4, 2026-12-01, 1d
+  Ep. 2 Saqueo patriota manuscrito v3 para voz y animatic (auditoría YouTube C1–C9 aplicada, pasadas de escribano, YouTube y animación, [VERIFICAR] cerrados con la bibliografía) :done, e2saqueomanuscritov3, 2026-12-01, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -563,6 +564,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: El Ep. 4 no tiene imágenes en R2: sus 10 imágenes de Higgsfield del inventario (unos 20 créditos) no se han generado y esperan el visto bueno de Gerson.
   - Evidencia: [recursos/manifiesto.json](historia/recursos/manifiesto.json)
+- [x] **Ep. 2 Saqueo patriota: manuscrito v3 para voz y animatic (auditoría YouTube C1–C9 aplicada, pasadas de escribano, YouTube y animación, [VERIFICAR] cerrados con la bibliografía)** `e2-saqueo-manuscrito-v3` — ✅ hecho
+  - Entregable: historia/videos/002-saqueo-patriota/guion-v3.md y revision_manuscrito_v3.md
+  - Depende de: `serie-auditoria-youtube-guiones-ep2-4`
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [002-saqueo-patriota/guion-v3.md](historia/videos/002-saqueo-patriota/guion-v3.md) · [002-saqueo-patriota/revision_manuscrito_v3.md](historia/videos/002-saqueo-patriota/revision_manuscrito_v3.md) · [002-saqueo-patriota/fuentes.md](historia/videos/002-saqueo-patriota/fuentes.md)
 
 ## Máquinas
 

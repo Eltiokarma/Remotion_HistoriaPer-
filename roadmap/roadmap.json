@@ -1940,6 +1940,33 @@
         "maquina": null
       },
       "nota": "validar --final: Prólogo, 1 error (2 [VERIFICAR] de licencias de herramientas: Suno y ElevenLabs); Ep. 1, 1 error (18 [VERIFICAR]: 12 marcas y 6 renglones de «Pendientes»). Medallón de Quiroz: decisión de Gerson del 2026-12-01 (se publica sin permiso del fotógrafo; si hay reclamo, silueta); la URL de la foto no está en el repo. Siguen: «Ni una…» del Prólogo, música definitiva, revisión de subtítulos y capítulos sobre el MP4, ficha de Quiroz y cola de s10 del Ep. 1."
+    },
+    {
+      "id": "e2-saqueo-manuscrito-v3",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: manuscrito v3 para voz y animatic (auditoría YouTube C1–C9 aplicada, pasadas de escribano, YouTube y animación, [VERIFICAR] cerrados con la bibliografía)",
+      "entregable": "historia/videos/002-saqueo-patriota/guion-v3.md y revision_manuscrito_v3.md",
+      "estado": "hecho",
+      "depende_de": [
+        "serie-auditoria-youtube-guiones-ep2-4"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/guion-v3.md",
+        "historia/videos/002-saqueo-patriota/revision_manuscrito_v3.md",
+        "historia/videos/002-saqueo-patriota/fuentes.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      }
     }
   ]
 }
