@@ -62,7 +62,7 @@ El corcho **acumula**: nada se borra de un episodio a otro dentro de la serie. L
 
 **Por qué.** Las líneas rojas y las flechas básicas no alcanzan: todas dicen «algo une a estos dos», y no qué.
 
-Las ocho categorías de abajo quedan aprobadas (Gerson, 2026-12-01), **abiertas a cambios**: si un episodio
+Las categorías de abajo quedan aprobadas (Gerson, 2026-12-01), **abiertas a cambios**: si un episodio
 pide otra relación, se agrega con su flecha y se anota aquí.
 
 **Primero se categorizan las relaciones, después se dibujan.** Cada tipo de relación tiene su flecha, siempre
@@ -79,6 +79,15 @@ la misma en toda la serie, para que el espectador la aprenda (es el término cla
 | Parentesco, sociedad o negocio | Elías y sus socios |
 | Castigo o sanción (y su falta) | la Junta de Examen Fiscal, la ley de tabla rasa |
 | Flujo de mercancía o recurso | plata, mercurio, guano |
+| **Contrato** o concesión que reparte el botín (no es cargo ni pago: es el permiso de sacar) | el monopolio del guano de 1840, el contrato Dreyfus |
+| **Despojo**: lo que se toma por la fuerza en nombre del Estado o de la causa | préstamos forzosos, la plata de las iglesias |
+| **Favor**: trato preferente sin pago registrado (abrirle la puerta a alguien antes) | la firma «de preferencia» que pide La Fuente |
+
+Las tres últimas las agregó Gerson el 2026-12-01 (son once). No se aprobaron «golpe» ni «antecedente»: esas
+relaciones van como «cargo» (deponer es quitar el cargo) y como «denuncia» (el hilo de los denunciantes).
+**Papeles** de cada persona en el expediente: investigado, cómplice, denunciante, perjudicado, autoridad y
+**testigo** (quien dejó escrito lo que pasó sin denunciarlo ni tomar parte, como los diplomáticos o el diario
+de Witt), agregado por Gerson el 2026-12-01.
 
 **Cómo se ven.** Variedad real de formas, como en la referencia: lisa, rayada, cuadriculada, ondulada,
 punteada, en L, en curva, en cadena de puntas. **De colores** (dentro de la paleta de la serie, §8) y **con
@@ -184,7 +193,7 @@ generadas siguen sirviendo como piezas: cambian de lugar (al corcho, a una foto,
 Respondidas por Gerson el 2026-12-01:
 
 1. El Prólogo **no** lleva corcho (§1).
-2. Las ocho categorías alcanzan, abiertas a cambios (§2).
+2. Las ocho categorías alcanzan, abiertas a cambios (§2); después se sumaron contrato, despojo y favor, y el papel de testigo.
 3. Se llaman «gato» y «cuervo», azul y negro; el resto de sus rasgos, fijo en la tabla de §4.
 4. El acta suma «a quién perjudicó» y buena información en cada campo (§3).
 

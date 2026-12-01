@@ -6,7 +6,7 @@ Uso:  python3 -I historia/videos/expediente/comprobar.py [ruta/al/reparto.json]
 Revisa:
   - ids únicos en `personas`;
   - que cada relación apunte a ids existentes (de y a);
-  - tipos de relación válidos: los ocho de DIRECCION_EXPEDIENTE §2 más los de `tipos_propuestos`;
+  - tipos de relación válidos: los once de DIRECCION_EXPEDIENTE §2 más los de `tipos_propuestos`;
   - papel, que_le_paso, episodio e imagen.tipo dentro de sus listas;
   - que cada persona y cada relación tenga al menos una fuente o un pendiente;
   - textos de flecha de 22 caracteres o menos y en mayúsculas;
@@ -19,8 +19,11 @@ import sys
 from collections import Counter, defaultdict
 
 TIPOS_BASE = {"dinero", "cargo", "proteccion", "denuncia", "deuda",
-              "parentesco_negocio", "castigo", "flujo"}
-PAPELES_BASE = {"investigado", "complice", "denunciante", "perjudicado", "autoridad"}
+              "parentesco_negocio", "castigo", "flujo",
+              # aprobados por Gerson el 2026-12-01
+              "contrato", "despojo", "favor"}
+PAPELES_BASE = {"investigado", "complice", "denunciante", "perjudicado", "autoridad",
+                "testigo"}  # testigo: aprobado por Gerson el 2026-12-01
 QUE_LE_PASO = {"castigado", "absuelto", "ascendido", "impune", "murio_antes", "sin_dato"}
 TIPOS_IMAGEN = {None, "retrato_dominio_publico", "medallon_generado", "silueta"}
 MAX_FLECHA = 22
