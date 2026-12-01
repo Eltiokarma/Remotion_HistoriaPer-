@@ -131,7 +131,7 @@ export const ALTO_RIEL = 104;
 /** A qué distancia del eje cuelga la etiqueta de un hito (centro de la etiqueta). */
 const CUELGA = 164;
 /** Con el riel arriba (`lado="abajo"`): a qué distancia del eje cuelga la etiqueta de cada franja (deja sitio a dos filas de barras). */
-export const FRANJA = { cerca: 205, lejos: 345 } as const;
+export const FRANJA = { cerca: 205, lejos: 356 } as const;
 
 export type EstadoHito = {
   /** Segundo en que entra su etiqueta (undefined: todavía no se nombró y no se dibuja; -1: ya estaba). */

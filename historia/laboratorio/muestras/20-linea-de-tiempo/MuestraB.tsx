@@ -46,7 +46,7 @@ import tiempos from './tiempos-b.json';
  *
  * 76,3 s. Los tiempos de voz vienen de `tiempos-b.json` (`construir.py --b`): nada entra antes de ser nombrado.
  */
-export const TOTAL_20B = 2290;
+export const TOTAL_20B = 2310;
 
 const linea = esquemaLinea.parse(lineaJson);
 const EN = tiempos.en as Record<string, number>;
@@ -69,20 +69,20 @@ const PREMIO = 50.0; // en el silencio después de la sorpresa: la cámara va a 
 const CRUCE = 53.3, CRUCE_DURA = 1.0;
 const ACTAS = mitadDeCruce(CRUCE, CRUCE_DURA);
 const ACTA_2 = 63.3;
-const LEYENDA = 72.8;
-const CPS = 22;
+const LEYENDA = 73.6;
+const CPS = 28; // la máquina escribe a 28 letras por segundo; cada acta queda en pantalla lo que se tarda en leerla a 17
 
 // --- el mundo: la cinta en y = 0, ARRIBA; todo cuelga debajo (etiquetas en dos franjas: 205 y 345 px) ------------
-const TAPA = -52; // borde de arriba de la cinta
 /** y de la cámara para que la cinta quede en el borde de arriba del cuadro a esa escala (110 px de aire para el corredor). */
 const conRiel = (escala: number) => 540 / escala - 110;
 const CORR = { x: 900, y: 470, ancho: 460 };
 const FOTO_REP = { x: 1750, y: 450, ancho: 600 };
 const VENTANA = { x: FOTO_REP.x, y: FOTO_REP.y - 21, ancho: 568 };
-const ULLOA = { x: xDeFecha(linea, '1758') - 60, y: 720, ancho: 250 };
+const ULLOA = { x: xDeFecha(linea, '1758') - 220, y: 720, ancho: 250 };
 const AMAT = { x: X(1761), y: 640, ancho: 250 };
 const HOLGADO = { x: X(1762) + 420, y: 730, ancho: 220 };
-const MEDIO = { x: 6330, y: conRiel(0.88), escala: 0.88 };
+const MEDIO = { x: 6230, y: conRiel(0.88), escala: 0.88 };
+const PERCHA_A: [number, number] = [1300, 372]; // y la de la década de 1560
 const PERCHA: [number, number] = [6765, 730]; // la chinche donde se posa el cuervo al llegar
 const LEY = { x: 9600, y: -1500 };
 const altoFoto = (ancho: number) => (ancho * 0.88) / 0.8 + ancho * 0.26;
@@ -98,14 +98,14 @@ const TOMAS: Toma3D[] = [
   // el viaje llega a un plano abierto con el tramo poblado
   { en: VIAJE, dura: VIAJE_DURA, x: 6200, y: conRiel(0.8), escala: 0.8, peso: 'solemne', anticipa: 0.012 },
   // «el fiscal Diego de Holgado»: baja a Ulloa y al fiscal (la cinta sale de cuadro: queda el riel de cuadro)
-  { en: 25.2, dura: 0.95, x: 6400, y: 720, escala: 0.98, peso: 'pesado' },
-  // «el nuevo virrey, Manuel de Amat»
-  { en: 31.7, dura: 1.0, x: 6440, y: 590, escala: 1.3, peso: 'pesado' },
+  { en: 25.2, dura: 0.95, x: 6330, y: conRiel(0.92), escala: 0.92, peso: 'pesado' },
+  // «el nuevo virrey, Manuel de Amat»: un paso hacia él
+  { en: 31.7, dura: 1.0, x: 6400, y: conRiel(1.08), escala: 1.08, peso: 'pesado' },
   // «iniciaron nuevas investigaciones»: se abre para ver a los tres, con la cinta arriba
   { en: 34.0, dura: 1.0, x: MEDIO.x, y: MEDIO.y, escala: MEDIO.escala, peso: 'solemne' },
   { en: CERCA, dura: 1.0, x: AMAT.x - 10, y: AMAT.y - 30, escala: 1.6, fugaX: -170, fugaY: 60, peso: 'pesado' },
   { en: LEJOS, dura: 1.0, x: MEDIO.x, y: MEDIO.y, escala: MEDIO.escala, fugaX: 0, fugaY: 0, peso: 'pesado' },
-  { en: PREMIO, dura: 0.85, x: AMAT.x + 20, y: AMAT.y + 30, escala: 1.5, peso: 'pesado' },
+  { en: PREMIO, dura: 0.85, x: AMAT.x + 20, y: AMAT.y + 50, escala: 1.5, peso: 'pesado' },
   { en: LEYENDA - 0.02, dura: 0.02, x: LEY.x, y: LEY.y + 20, escala: 1.12, peso: 'natural' },
 ];
 
@@ -287,22 +287,22 @@ export const MuestraLineaDeTiempoB: React.FC = () => {
   const apagaFoco = kFoco * 0.55;
 
   // --- el cuervo en el corcho: posado, entra a la foto, SALE de ella con la moneda, viaja, llega
-  const POSADO_X = 1330;
+  const POSADO_X = PERCHA_A[0];
   const ENTRA = ZOOM + 0.05, SALE = VUELTA + 0.15, POSA = SALE + 1.25, DESPEGA = 19.45, ATERRIZA = VIAJE + VIAJE_DURA - 0.25;
-  let pose: PoseCuervo = 'frente', cx = POSADO_X, cy = TAPA + 4, alturaC = 8, zC = 60, giroC = 0, opC = 1, altoC = 170, enChinche = false;
+  let pose: PoseCuervo = 'frente', cx = POSADO_X, cy = PERCHA_A[1], alturaC = 8, zC = 60, giroC = 0, opC = 1, altoC = 170, enChinche = true;
   if (t >= 5.9 && t < 6.9) pose = 'ladeado';
   if (t >= ENTRA && t < SALE) {
     // se mete en la foto: vuela hacia la ventana y se achica hasta perderse en ella
     const k = tramo(t, ENTRA, 0.85, 'natural');
     pose = Math.floor(frame / 5) % 2 === 0 ? 'vuela-arriba' : 'vuela-abajo';
-    cx = mix(POSADO_X, VENTANA.x + 90, k); cy = mix(TAPA, VENTANA.y - 20, k) - Math.sin(k * Math.PI) * 90;
+    cx = mix(POSADO_X, VENTANA.x + 90, k); cy = mix(PERCHA_A[1] - 60, VENTANA.y - 20, k) - Math.sin(k * Math.PI) * 90; enChinche = false;
     altoC = mix(170, 60, k); opC = 1 - tramo(t, ENTRA + 0.6, 0.25, 'natural'); alturaC = 40; zC = mix(60, 26, k);
   }
   if (t >= SALE && t < POSA) {
     // sale del marco de la foto hacia el corcho, con la moneda: crece y se despega (z sube y vuelve a bajar al posarse)
     const k = tramo(t, SALE, POSA - SALE, 'natural');
     pose = 'vuela-moneda';
-    cx = mix(VENTANA.x + 150, POSADO_X, k); cy = mix(VENTANA.y + 60, TAPA + 2, k) - Math.sin(k * Math.PI) * 60;
+    cx = mix(VENTANA.x + 150, POSADO_X, k); cy = mix(VENTANA.y + 60, PERCHA_A[1] - 50, k) - Math.sin(k * Math.PI) * 90; enChinche = false;
     altoC = mix(70, 170, tramo(t, SALE, 0.6, 'ligero')); opC = tramo(t, SALE, 0.12, 'natural'); zC = 26 + 190 * Math.sin(k * Math.PI) + 34 * k; alturaC = 12 + 60 * Math.sin(k * Math.PI);
     giroC = mix(-14, 0, k);
   }
@@ -311,8 +311,9 @@ export const MuestraLineaDeTiempoB: React.FC = () => {
   if (enVuelo) {
     const k = tramo(t, DESPEGA, 0.5, 'natural'), kb = tramo(t, ATERRIZA - 0.6, 0.6, 'pesado');
     pose = 'vuela-moneda';
+    enChinche = false;
     cx = cam.x + mix(POSADO_X - 800, 760, k) + mix(0, PERCHA[0] - (6200 + 760), kb);
-    cy = mix(TAPA, 330, k) + Math.sin(t * 5.2) * 18 + mix(0, PERCHA[1] - 330 - 40, kb);
+    cy = mix(PERCHA_A[1] - 50, 330, k) + Math.sin(t * 5.2) * 18 + mix(0, PERCHA[1] - 330 - 40, kb);
     alturaC = mix(8, 60, k) * (1 - kb * 0.8); giroC = Math.sin(t * 10.4) * 4; zC = 60 + 100 * k * (1 - kb);
   }
   if (t >= ATERRIZA) {
@@ -334,7 +335,7 @@ export const MuestraLineaDeTiempoB: React.FC = () => {
   /** Campos de un acta escritos uno tras otro, a CPS letras por segundo (el siguiente empieza cuando termina el anterior). */
   const enCadena = (t0: number, valores: [string, string][]) => {
     let s = t0;
-    return valores.map(([etiqueta, valor]) => { const c = { etiqueta, valor, en: s }; s += valor.length / CPS + 0.25; return c; });
+    return valores.map(([etiqueta, valor]) => { const c = { etiqueta, valor, en: s }; s += valor.length / CPS + 0.15; return c; });
   };
   const aAmat = enCadena(ACTAS + 0.4, [
     ['NOMBRE', nombreCorto(amat).toUpperCase()],
@@ -360,13 +361,14 @@ export const MuestraLineaDeTiempoB: React.FC = () => {
           {enZonaA ? (
             <>
               <Hilo de={[xDeFecha(linea, '1560') + 232, 215]} a={[CORR.x - CORR.ancho / 2 + 6, CORR.y - 90]} en={EN['h-corregidor-1560'] + 0.5} color="#6b5332" t={t} />
-              <Flecha de={[CORR.x + CORR.ancho / 2 + 30, CORR.y + 20]} a={[FOTO_REP.x - FOTO_REP.ancho / 2 - 22, FOTO_REP.y + 30]} tipo={rReparto.tipo} texto={rReparto.texto} ladoRotulo={-1} en={EN.flecha_reparto} dura={0.8}
+              <Flecha de={[CORR.x + CORR.ancho / 2 + 30, CORR.y + 20]} a={[FOTO_REP.x - FOTO_REP.ancho / 2 - 22, FOTO_REP.y + 30]} tipo={rReparto.tipo} texto={rReparto.texto} ladoRotulo={1} en={EN.flecha_reparto} dura={0.8}
                 curva={0.12} t={t} fps={FPS} opacidad={fReparto.opacidad} opacidadRotulo={fReparto.opacidadRotulo} />
             </>
           ) : null}
           {enZonaB ? (
             <>
-              <Hilo de={[X(1762) + 120, 400]} a={[HOLGADO.x - HOLGADO.ancho / 2 + 10, HOLGADO.y - 130]} en={EN['h-residencia-1762'] + 0.4} color="#6b5332" t={t} />
+              <Hilo de={[xDeFecha(linea, '1758') - 60, 262]} a={[ULLOA.x + 40, ULLOA.y - altoFoto(ULLOA.ancho) / 2 - 16]} en={-1} color="#6b5332" t={t} />
+              <Hilo de={[X(1762) + 120, 412]} a={[HOLGADO.x - HOLGADO.ancho / 2 + 10, HOLGADO.y - 130]} en={EN['h-residencia-1762'] + 0.4} color="#6b5332" t={t} />
               <Flecha de={[HOLGADO.x - HOLGADO.ancho / 2 - 16, HOLGADO.y + 70]} a={[ULLOA.x + ULLOA.ancho / 2 + 26, ULLOA.y + 110]} tipo="denuncia" texto="LE ABRE JUICIO DE RESIDENCIA"
                 en={EN.flecha_juicio} dura={0.85} curva={-0.19} ladoRotulo={-1} t={t} fps={FPS} opacidad={fJuicio.opacidad} opacidadRotulo={fJuicio.opacidadRotulo} />
               <Flecha de={[AMAT.x - AMAT.ancho / 2 - 24, AMAT.y - 40]} a={[ULLOA.x + ULLOA.ancho / 2 + 24, ULLOA.y - 70]} tipo={rInvest.tipo} en={EN.flecha_investigaciones} dura={0.9}
@@ -452,9 +454,9 @@ export const MuestraLineaDeTiempoB: React.FC = () => {
         ) : null}
         {enZonaB ? (
           <>
-            <Mundo id="horno" src={`${REC}horno-azogue.png`} x={5180} y={520} ancho={300} z={90} rot={-2} en={-1} t={t} apaga={apagaFoco} />
-            <Mundo id="bocamina" src={`${REC}bocamina.png`} x={5440} y={800} ancho={290} z={130} rot={2} en={-1} t={t} apaga={apagaFoco} />
-            <Mundo id="frasco" src={`${REC}frasco-azogue.png`} x={5490} y={470} ancho={190} z={190} rot={-5} en={-1} t={t} apaga={apagaFoco} />
+            <Mundo id="horno" src={`${REC}horno-azogue.png`} x={5020} y={540} ancho={290} z={90} rot={-2} en={-1} t={t} apaga={apagaFoco} />
+            <Mundo id="bocamina" src={`${REC}bocamina.png`} x={5290} y={820} ancho={280} z={130} rot={2} en={-1} t={t} apaga={apagaFoco} />
+            <Mundo id="frasco" src={`${REC}frasco-azogue.png`} x={5330} y={470} ancho={190} z={190} rot={-5} en={-1} t={t} apaga={apagaFoco} />
             <Mundo id="pluma62" src={`${REC}pluma-tintero.png`} x={HOLGADO.x + 210} y={HOLGADO.y + 30} ancho={140} z={150} rot={6} en={EN['h-residencia-1762'] + 0.35} t={t} desde={[120, -100]} apaga={apagaFoco} />
             <Mundo id="lacre" src={`${REC}sello-lacre.png`} x={AMAT.x + 255} y={AMAT.y - 150} ancho={140} z={170} rot={-8} en={EN['h-amat-1761'] + 0.5} t={t} desde={[140, -120]} apaga={apagaFoco} />
             <Mundo id="bolsa" src={`${REC}bolsa-monedas.png`} x={ULLOA.x + 330} y={ULLOA.y + 250} ancho={170} z={170} rot={7} en={EN.flecha_soborno + 0.25} t={t} desde={[0, 160]} />
@@ -513,13 +515,13 @@ export const MuestraLineaDeTiempoB: React.FC = () => {
         {/* el cuervo: en su capa, más alta cuando vuela */}
         {enLeyenda || (t >= ENTRA + 0.85 && t < SALE) ? null : (
           <Capa z={zC}>
-            <Cuervo pose={pose} x={cx} y={cy} alto={altoC} giro={giroC} altura={alturaC} opacidad={opC} salto={salto} enChinche={enChinche && pose !== 'aterriza'} />
+            <Cuervo pose={pose} x={cx} y={cy} alto={altoC} giro={giroC} altura={alturaC} opacidad={opC} salto={salto} enChinche={enChinche && pose !== 'aterriza' && !pose.startsWith('vuela')} />
           </Capa>
         )}
       </Mundo3D>
 
       <LuzTablero />
-      <RielCuadro linea={linea} arriba cursor={anoDeX(linea, cam.x)} k={enLeyenda || t >= ACTAS ? 0 : clamp((cam.y - 540 / cam.escala - 30) / 70)} rotulo={cam.x < 1900 ? 'DÉCADA DE 1560' : undefined} />
+      <RielCuadro linea={linea} arriba cursor={anoDeX(linea, cam.x)} k={dentro} rotulo={cam.x < 1900 ? 'DÉCADA DE 1560' : undefined} />
 
       {/* dos expedientes: menos campos, letra grande, a máquina a la velocidad de lectura */}
       {t >= ACTAS && t < LEYENDA ? (
