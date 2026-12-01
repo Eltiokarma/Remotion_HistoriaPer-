@@ -1226,7 +1226,7 @@
    "piezas": [
     "mano-comerciante"
    ],
-   "ancla_voz": "Si el minero se la vendía antes a un comerciante",
+   "ancla_voz": "el minero podía vendérsela antes a un comerciante",
    "fuente": "Q, p. 129, n. 2",
    "bando": null,
    "verificar": null
@@ -1322,6 +1322,20 @@
    "verificar": null
   },
   {
+   "id": "h-prefecto",
+   "escena": "s06",
+   "fecha": "1828",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "tira-prefecto"
+   ],
+   "ancla_voz": "El prefecto era la autoridad del gobierno en su departamento",
+   "fuente": "definición nuestra",
+   "bando": null,
+   "verificar": null
+  },
+  {
    "id": "h-barrere-1831",
    "escena": "s06",
    "fecha": "1831-04-04",
@@ -1357,20 +1371,6 @@
    "verificar": "[VERIFICAR] Quiroz dice «a finales de la década de 1820», sin año: 1828 es una posición aproximada en el riel"
   },
   {
-   "id": "h-prefecto",
-   "escena": "s06",
-   "fecha": "1828",
-   "hasta": null,
-   "carril": "abajo",
-   "piezas": [
-    "tira-prefecto"
-   ],
-   "ancla_voz": "El prefecto era la autoridad del gobierno en su departamento",
-   "fuente": "definición nuestra",
-   "bando": null,
-   "verificar": null
-  },
-  {
    "id": "h-mismo-la-fuente",
    "escena": "s06",
    "fecha": "1828",
@@ -1380,7 +1380,7 @@
     "marco-partido-la-fuente",
     "cita-espantosa-dilapidacion"
    ],
-   "ancla_voz": "era el mismo La Fuente que había acusado a Riva-Agüero",
+   "ancla_voz": "el mismo La Fuente que había acusado a Riva-Agüero",
    "fuente": "Q, p. 138, n. 27; pp. 142-143",
    "bando": "ambos",
    "verificar": null
@@ -2119,7 +2119,7 @@
     "ley-16-marzo-1850",
     "tarjeta-proximo-1850"
    ],
-   "ancla_voz": "una ley mandó pagarlos",
+   "ancla_voz": "una ley abrió el camino para pagarlos",
    "fuente": "Q, p. 170 y n. 111",
    "bando": null,
    "verificar": null

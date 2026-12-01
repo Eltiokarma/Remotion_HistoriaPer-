@@ -325,3 +325,60 @@ Ninguna lleva texto legible ni cara de una persona real.
 
 El mapa es una carta genérica sin nombres: la pantalla no nombra islas ni costas que la carta no muestre (`canal-historia`,
 trampas). La ruta del cabo de Hornos es la de los barcos de la época; el libro no dice por dónde fue el barco de los enviados.
+
+## Añadidos del guion v5 (1 de diciembre de 2026)
+
+De `guion-v5.md` y `revision_manuscrito_v5.md`. Páginas de Quiroz cotejadas en `historia/bibliografia/quiroz-2013-texto/Parte_02_PDF_104-206.md` (página impresa). No se generó ninguna imagen ni voz para el v5: la lista de lo que falta está en `planos_v5.md`.
+
+### Marco de la guerra (ESC 0 y ESC 1)
+
+Lo que **sí** está en Quiroz:
+
+- **p. 120.** «Durante el gobierno de Joaquín de la Pezuela (1816-1821), el penúltimo virrey español, la corrupción militar y el favoritismo alcanzaron nuevos niveles.» Pezuela «dilapidó recursos vitales, dolorosamente exprimidos a los súbditos, en expediciones militares fallidas».
+- **p. 121.** «Por sus claras falencias, defectos militares y venalidad, este virrey fue depuesto mediante el que quizás fuera el primer golpe militar moderno en el Perú. Estuvo liderado por el general liberal español José de la Serna (1821-1824), comandante de la última resistencia contra las invasoras fuerzas emancipadoras». De ahí «lo depuso uno de sus propios generales, José de la Serna, que dirigió la última resistencia del rey». El mes del golpe no está en el libro.
+- **p. 129.** «Los crecientes gastos militares exigían que las autoridades impusieran préstamos públicos voluntarios o forzados a los ricos comerciantes y a la nobleza de Lima […]. Al mismo tiempo, los recursos fiscales colapsaban». De ahí «la caja del Estado, el erario, ya estaba en ruinas» y «las autoridades del rey les habían sacado préstamos a los comerciantes ricos de Lima: unos voluntarios, otros a la fuerza». Quiroz habla del momento «justo antes de la fase final de las guerras de independencia» (hacia 1818), sin fechar los préstamos.
+- **p. 130.** «Al no contar con recursos financieros, los líderes y caudillos militares que apoyaron la causa emancipadora…»; San Martín y Monteagudo, en 1821-1822, «sin conseguir la independencia definitiva del Perú». De ahí «no tiene con qué pagarla» (ESC 0) y «proclamarla no era ganarla» (ESC 1).
+- **p. 132.** Cochrane, «comandante de la flota "libertadora" chilena». De ahí «un ejército que venía de Chile» y «la flota chilena de la expedición».
+- **p. 133.** Bolívar, «cabeza de la campaña final que venció al ejército realista en Perú».
+- **p. 136.** «Los arrasados recursos privados y el arruinado crédito interno llevaron a los estadistas fundadores de la república a contraer una costosa deuda pública externa».
+- **p. 138.** La presidencia de Riva-Agüero llegó «inmediatamente después de que San Martín partiera de Lima y antes del arribo de Bolívar» (1823).
+
+Lo que **no** está en Quiroz y la voz o la pantalla dicen `[VERIFICAR]`:
+
+| Dato | Dónde | Estado |
+|---|---|---|
+| San Martín desembarca en la costa del Perú en 1820 (Paracas, 8 de septiembre) | Voz, ESC 1; marca del riel | `[VERIFICAR]`: falta una fuente con página |
+| San Martín entra en Lima y proclama la independencia el 28 de julio de 1821 | Voz, ESC 1 (solo el año); marca del riel (el día) | `[VERIFICAR]` |
+| La guerra dura hasta fines de 1824 (Ayacucho, 9 de diciembre) | Voz, ESC 1; barra del riel | `[VERIFICAR]` |
+| San Martín deja el Perú en 1822; Bolívar llega en 1823 | Solo pantalla, ESC 3 | `[VERIFICAR]` (Q, p. 138, da el orden, no los años) |
+| El golpe contra Pezuela fue en enero de 1821 | No se usa: la voz dice solo el año, que sí está en Q, p. 121 | — |
+
+Una búsqueda del 1 de diciembre de 2026 devolvió las tres fechas, coincidentes, en la *Encyclopaedia Britannica* («Achievement of independence», en el artículo *Peru*: Junín, 6 de agosto de 1824, y Ayacucho, 9 de diciembre de 1824), en la agencia Andina (el desembarco del 8 de septiembre de 1820 en la bahía de Paracas) y en una «Cronología de la independencia del Perú» del repositorio de la PUCP. **No se abrió ninguna de esas páginas**: son resultados de búsqueda, no un cotejo. Para cerrar el `[VERIFICAR]` hace falta un libro con página (por ejemplo Basadre, *Historia de la República del Perú*, vol. 1, que el propio Quiroz cita en estas páginas, o Contreras y Cueto, *Historia del Perú contemporáneo*); ninguno de los dos está en el repositorio.
+
+### Mecanismos (páginas que el v5 usa por primera vez)
+
+- **p. 129, n. 2** (el contrabando, ESC 6). Edicto de La Serna, Cuzco, 9 de marzo de 1824: «con la mira de precaver fraudulentas extracciones de las platas en pasta que los mineros necesitados venden a los mercaderes y rescatadores de este metal en manifiesta contravención de las leyes que prohiben el comercio de ellos antes de estar quintados». De ahí «debía pagarle al Estado un impuesto de la quinta parte antes de venderse» y «Si el minero se la vendía antes a un comerciante». El edicto es de la autoridad realista; que la misma regla valiera para el Estado republicano sale de la p. 545 («tales tasas perduraron») `[INF]`.
+- **p. 131 y p. 132, n. 7** (el secuestro, ESC 2). «La política de secuestros inaugurada por Monteagudo»; la documentación «del Juzgado de Secuestros, AGN». La definición que va en pantalla es nuestra `[DEF]`.
+- **p. 131** (ESC 2). «Esta política provocó mayores problemas económicos y una caída de la inversión. Bajo estas condiciones, las propiedades confiscadas eran difíciles de vender sin poder así aumentar los débiles ingresos públicos.» De ahí «La idea era venderlas para llenar la caja» y «con la economía por los suelos».
+- **p. 132** (Cochrane, ESC 2). «el almirante Thomas Cochrane, cuyos servicios navales y gastos habían quedado impagos, se apropió de las reservas de plata en barras que habían sido penosa y prepotentemente acumuladas durante el gobierno de San Martín». La voz dice «no le habían pagado, y se cobró por su cuenta», sin comillas.
+- **p. 135 y n. 19; p. 169** (el reclamo y el billete, ESC 3). Los «préstamos obligatorios e impagos»; la lista de 1837 de «las personas acotadas en el empréstito de los 100,000 pesos»; la deuda por expropiaciones y préstamos forzosos que «no había sido reconocida, o había sido garantizada con billetes gubernamentales extremadamente depreciados». De ahí «le quedaba un reclamo contra el Estado» y «A veces le daban un billete del gobierno».
+- **p. 137 y p. 138, n. 25** (el bono, ESC 4). El 6 % anual, los treinta años y las 75 de cada 100. Que la deuda y el interés se contaran sobre las cien es nuestra lectura de la nota `[INF]`.
+- **p. 166** (el consignatario, ESC 8). El Estado «pagaba una comisión a los consignatarios, aparte de los costos de comercialización que eran cargados a la cuenta estatal».
+- **p. 167** (ESC 8). Los adelantos y los préstamos «indujeron a los funcionarios estatales a perpetuar estos defectuosos contratos». De ahí «un gobierno que les debía plata tenía pocos motivos para cambiarlos».
+- **p. 167, n. 105** (la cuenta de Clay, ESC 8). «el gobierno peruano aceptó sus depreciados papeles, que ahora tienen un descuento de alrededor de 80 por ciento del valor nominal, como pago de una cuarta parte de la suma producida por la venta del guano». Cuenta nuestra `[INF]`: de cada 100 pesos, 25 en papeles; con un descuento del 80 %, esos 25 valen 5.
+- **pp. 137 y 166** (ESC 8). 1 % al mes son 12 % al año, sin capitalizar, y 12 es el doble del 6 % del préstamo de Londres `[INF]`.
+- **p. 178 y n. 136** (la comisión pedida a Gibbs, ESC 9). Los agentes «inicialmente se acercaron al consignatario guanero Antony Gibbs & Sons, a quien solicitaron una comisión personal de 0,5 por ciento del monto total del acuerdo de la deuda, a cambio de otorgarle el manejo exclusivo de la conversión de la vieja deuda peruana en bonos nuevos. Gibbs solo habría aceptado pagar si esta comisión estaba claramente justificada y sustentada ante el gobierno peruano». La voz conserva el condicional («solo habría aceptado»). Quiroz une las dos cosas con «Sin embargo […] prefirieron nombrar» a Murrieta; la voz dice «Terminaron eligiendo a otra casa», sin afirmar que una cosa causó la otra.
+- **p. 170 y n. 111** (el puente al Ep. 3, ESC 9). «Reclamos que, antes de 1850 prácticamente carecían de valor»; «la ley del 16 de marzo de 1850», que «oficialmente abrió la consolidación de la deuda interna»; «Los especuladores compraron documentos de reclamo o deuda a muy bajo precio y negociaron luego su reconocimiento a un valor muchas veces mayor» (de ahí la pregunta de la tarjeta final, que va sin voz).
+- **p. 551, cuadro A.7.** Los rótulos de las dos barras son los del cuadro: «Colonia tardía (1810-1820)», 41 %, e «Independencia temprana (1821-1829)», 139 %. El guion del Ep. 1 rotula la primera `1810-19` (el cuadro por décadas, p. 126): son dos cuadros distintos y hay que elegir un rótulo `[VERIFICAR con el Ep. 1]`.
+
+### Definiciones nuestras en la voz o en la pantalla `[DEF]`
+
+*Virreinato* («el gobierno del rey de España en el Perú»), *erario* («la caja del Estado»), *secuestro*, *usura* («cobrar por un préstamo más de lo que la ley permite»), *prefecto* («la autoridad del gobierno en su departamento») y *plata piña* («la plata en bruto»; la definición completa es la del Ep. 1). Son de memoria: por confirmar en el DLE, como *peculado* y *litis*.
+
+### Utilería y expresiones del v5 (base de cada una)
+
+Reloj de oro de La Fuente (pp. 142–143); puros de Paroissien y Kinder (p. 137) y de los comisionados con Murrieta (p. 179); fajo de billetes de Fonseca (p. 165); expresiones de La Fuente (p. 138, n. 27, y pp. 142–143), Paroissien (p. 137), Bolívar (p. 139: «esperaba ansiosamente los fondos del préstamo») y Vidal (p. 165, según su memoria). Sin utilería, y por qué: Riva-Agüero (acusado), Robertson (lo que se le reprocha lo dicen Olmedo y Paredes, p. 140), Kinder (sin cifra), Bolívar (§15), Cochrane (sin monto) y La Fuente en 1843 (p. 158: «se sospechaba»).
+
+### Imágenes de época por comprobar antes de generar `[VERIFICAR]`
+
+Las banderas (británica de guerra y mercante, española de 1785, chilena de 1817, peruanas de 1820, 1822 y 1825, francesa antes y después de 1830, de Estados Unidos en 1825) y el Londres de la década de 1820 (el puente viejo, el edificio de la bolsa, los faroles de gas, cómo se publicaban los precios): tabla en `planos_v5.md`, secciones 3 y 3.1. Lo único que apareció en la búsqueda del 1 de diciembre es que el diseño de la bandera peruana vigente se fijó el 25 de febrero de 1825 (Britannica, «Flag of Peru», resultado de búsqueda, sin abrir).

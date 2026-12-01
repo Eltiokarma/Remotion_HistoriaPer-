@@ -5,7 +5,7 @@
 **Pregunta central:** ¿Cómo nace endeudado un país que acaba de liberarse? Suena hacia los 0:37 y se responde en dos tiempos: en la ESC 3 («lo que se tomó en nombre de la patria no desapareció: se volvió deuda») y en la ESC 5 (la deuda de Londres que quedó sin pagar).
 **Pregunta de la segunda mitad:** «¿Con qué iba a pagar el Perú esa deuda, y quién iba a cobrar por arreglarla?» (cierra la ESC 5; se responde en la ESC 7 y en la ESC 9).
 **Palabra del episodio:** *saqueo patriota* (título de Quiroz, p. 130), a pantalla completa y quieta al final de la ESC 2.
-**Duración estimada:** 2563 palabras de voz (v4: 1912). Con la velocidad de habla medida en este episodio (3,15 palabras por segundo, sin pausas; A1), son ≈ 814 s de habla y 258 s de pausas escritas: **≈ 1072 s de voz (17:51)**, y en pantalla ≈ 18:05 con el segundo de apertura, las colas y la tarjeta. El v4 midió 13:18 en pantalla (A2): el v5 crece unos cinco minutos, entre explicaciones y aire. Es una estimación: se mide con la voz reconstruida. Cabe en el máximo de unos 20 minutos (§14), con poco margen.
+**Duración estimada:** 2566 palabras de voz (v4: 1912). Con la velocidad de habla medida en este episodio (3,15 palabras por segundo, sin pausas; A1), son ≈ 815 s de habla y 260 s de pausas escritas: **≈ 1075 s de voz (17:54)**, y en pantalla ≈ 18:08 con el segundo de apertura, las colas y la tarjeta. El v4 midió 13:18 en pantalla (A2): el v5 crece unos cinco minutos, entre explicaciones y aire. Es una estimación: se mide con la voz reconstruida. Cabe en el máximo de unos 20 minutos (§14), con poco margen.
 **Estado:** versión 5 del 1 de diciembre de 2026 (paso 2c de `../DIRECCION_EXPEDIENTE.md` §18), sobre `guion-v4.md` y el informe del A2 (`revision_A2_2026-12-01.md`). **Es un manuscrito para que Gerson lo lea**: no se generó voz ni imagen. Qué cambió y por qué, la fe del escribano, las dudas y los `[VERIFICAR]`: `revision_manuscrito_v5.md`. Datos que acompañan a este guion, en esta misma carpeta: `linea.json` (la línea de tiempo: tramos, hitos, anclas), `planos_v5.md` (planos, transiciones, cámara y recursos), `tomas_v5.md` (qué voz se conserva y cuál se regraba) y `pendientes_reparto_v5.md` (lo que se le pide al reparto).
 **Excepciones declaradas:** `pregunta-tardia` (la pregunta central suena hacia los 0:37; el bucle se abre en los primeros 10 s: un país en guerra que firma un préstamo). Respiros largos dentro de la voz: manda `DIRECCION_EXPEDIENTE.md` §12 y §17.8.
 
@@ -13,7 +13,7 @@
 
 - `[PAUSA n s]` va a la voz. `[SILENCIO 2s]` quita también la música (una sola vez, ESC 3).
 - Los comentarios HTML no se leen (`narracion_construir.py` los quita): `<!-- NUEVA -->` y `<!-- CAMBIA -->` marcan lo que no está en la voz grabada; `<!-- AIRE: … -->` dice qué pasa en la imagen mientras la voz calla; `<!-- VERIFICAR: … -->` marca un dato de la voz que todavía no tiene página.
-- **Línea** es la tabla de las piezas de cada escena: qué entra, **con qué palabras exactas de la voz** (`ancla_voz`), en qué año del riel y en qué carril, de qué bando es y con qué página. Sale de `linea.json`; si las dos difieren, manda el JSON. **Nada entra antes de su ancla** (§17.3): una pieza entra en la palabra que la nombra o hasta medio segundo después.
+- **Línea** es la tabla de las piezas de cada escena: qué entra, **con qué palabras exactas de la voz** (`ancla_voz`), en qué año del riel y en qué carril, de qué bando es y con qué página. Sale de `linea.json`; si las dos difieren, manda el JSON. Un `[VERIFICAR]` en la columna del riel quiere decir que ese hito tiene algo sin confirmar (no siempre la fecha): el detalle está en el campo `verificar` de `linea.json`, y `python3 linea_comprobar.py` los lista. **Nada entra antes de su ancla** (§17.3): una pieza entra en la palabra que la nombra o hasta medio segundo después.
 - Los textos de las fichas, de las actas, de los sellos y de las citas que este guion no cambia **siguen siendo los de `guion-v4.md`** (bloques «Corcho» e «Imagen» de cada escena), con la fe de `revision_manuscrito_v4_fe.md`. Aquí solo se escribe lo que cambia o lo que es nuevo.
 - Formato para los scripts: igual que el v4 (`## ESC n — Título`, la voz entera bajo `**VO:**`, párrafos separados por una línea en blanco). Ninguna escena cambia de número: `sNN` sigue apuntando a la misma escena.
 
@@ -175,13 +175,13 @@ En Lima mandaba el virrey Joaquín de la Pezuela, el último que vimos en el epi
 
 Y una guerra hay que pagarla.<!-- NUEVA --> [PAUSA 0,4s] La caja del Estado, el erario, ya estaba en ruinas antes de que llegara San Martín.<!-- NUEVA --> [PAUSA 0,4s] Para pelear, las autoridades del rey les habían sacado préstamos a los comerciantes ricos de Lima: unos voluntarios, otros a la fuerza.<!-- NUEVA --> [PAUSA 2s]
 
-De ahí salen las dos deudas de esta historia.<!-- NUEVA --> [PAUSA 0,5s] La deuda de adentro es la que un país tiene con su propia gente; la de afuera, la que tiene con acreedores extranjeros, como el préstamo de Londres.<!-- CAMBIA --> [PAUSA 1s]
+De ahí salen las dos deudas de esta historia.<!-- NUEVA --> [PAUSA 0,5s] La deuda de adentro es la que un país tiene con su propia gente.<!-- CAMBIA --> [PAUSA 0,5s] La de afuera es la que tiene con acreedores extranjeros, como el préstamo de Londres.<!-- CAMBIA --> [PAUSA 1s]
 
 La de adentro venía de lejos.<!-- NUEVA --> [PAUSA 0,4s] En el episodio anterior vimos el crédito público de la colonia: los préstamos con interés que la élite le hacía al tesoro del rey. [PAUSA 0,6s] Según Quiroz, el Perú independiente heredó más de catorce millones de pesos de deuda colonial, y aclara que era legítima: se debía de verdad. [PAUSA 1s]
 
 Los primeros años de la república sumaron otros reclamos sin pagar, por unos siete millones de pesos más. [PAUSA 2s]<!-- AIRE: los cuatro reclamos se leen -->
 
-Entonces, el país nació con dos deudas. [PAUSA 0,4s] La de adentro venía de la colonia y de la guerra; la de afuera empezaba en Londres. [PAUSA 1s] Vamos a seguirlas año por año, hasta mil ochocientos cuarenta y nueve, y a anotar en cada caso quién se llevó qué, y qué le pasó.<!-- NUEVA --> [PAUSA 5s]<!-- AIRE: el riel entero, de 1777 a 1850, vacío hacia la derecha; M2, el cuervo y la galleta -->
+Entonces, el país nació con dos deudas. [PAUSA 0,4s] La de adentro venía de la colonia y de la guerra; la de afuera empezaba en Londres. [PAUSA 1s] Vamos a seguirlas año por año, hasta mil ochocientos cuarenta y nueve.<!-- NUEVA --> [PAUSA 0,4s] En cada caso vamos a anotar quién se llevó qué, y qué le pasó.<!-- NUEVA --> [PAUSA 5s]<!-- AIRE: el riel entero, de 1777 a 1850, vacío hacia la derecha; M2, el cuervo y la galleta -->
 
 **Línea:**
 | Pieza | Entra con (ancla exacta de la voz) | En el riel | Carril | Bando | Fuente |
@@ -205,7 +205,7 @@ Entonces, el país nació con dos deudas. [PAUSA 0,4s] La de adentro venía de l
 - **El marco se dibuja sobre el riel, que aquí se presenta.** Con «dos años antes» la cámara retrocede de 1822 a 1820 (`pesado`). Cada frase clava una sola cosa: el barco de la expedición y la foto de San Martín (1820); la foto de Pezuela, que viene del tablero del Ep. 1, y la de La Serna con la flecha de cargo `LO DEPONE, 1821` (es la misma flecha con que cerró el Ep. 1: aquí cruza la costura); la marca `28 DE JULIO DE 1821 · SE PROCLAMA LA INDEPENDENCIA`; y una barra de duración, `LA GUERRA · 1820–1824`, que se dibuja mientras la voz dice «duró hasta fines de mil ochocientos veinticuatro». Con «virreinato», la tira `VIRREINATO = EL GOBIERNO DEL REY DE ESPAÑA EN EL PERÚ`.
 - «el erario»: en el borde izquierdo del riel se escribe a máquina `EL ERARIO · LA CAJA DEL ESTADO`. Desde ese momento, el riel es la caja. Con «en ruinas», el papel del riel se ve gastado y con remiendos entre 1816 y 1821; no vuelve a verse entero hasta 1840.
 - «unos voluntarios, otros a la fuerza»: flecha de despojo, corta, de la nota `COMERCIANTES Y NOBLEZA DE LIMA` al riel: `PRÉSTAMOS DE GUERRA DEL VIRREINATO`. Es la primera flecha del episodio, y el espectador la vuelve a ver, del otro bando, en la ESC 2.
-- Las dos deudas: los dos carriles reciben su nombre con la voz, `ADENTRO · EL PERÚ` (abajo) y `AFUERA · LONDRES` (arriba). El legajo de los catorce millones y los cuatro reclamos, como en el v4, cuelgan del carril de abajo.
+- Las dos deudas: los dos carriles reciben su nombre con la voz, `ADENTRO · EL PERÚ` (abajo) y `AFUERA · LONDRES` (arriba). Con «acreedores extranjeros», la tira `ACREEDOR = AQUEL A QUIEN SE LE DEBE`. El legajo de los catorce millones y los cuatro reclamos, como en el v4, cuelgan del carril de abajo.
 - «Vamos a seguirlas año por año»: la cámara se abre al riel completo (`solemne`), de 1777 a 1850, casi vacío a la derecha de 1822. **5 s sin voz.** Es la única vez que se ve todo el camino antes de recorrerlo (`CLAUDE.md` §4, el movimiento guía: el destino se anuncia antes de llegar).
 
 **Utilería y expresiones:** Pezuela conserva la cadena grande y los lentes que le puso el Ep. 1 (Q, pp. 121, 123 y 124). La Serna y San Martín, nada.
@@ -231,11 +231,11 @@ El método tenía nombre: secuestro.<!-- NUEVA --> [PAUSA 0,5s] El Estado se que
 
 La idea era venderlas para llenar la caja.<!-- NUEVA --> [PAUSA 0,4s] Pero con la economía por los suelos eran difíciles de vender, así que casi no le dejaron dinero al Estado.<!-- CAMBIA --> [PAUSA 0,8s] Con los años, la mayor parte se entregó a oficiales que pedían recompensa por la guerra. [PAUSA 1s]
 
-La cuenta queda así: el dueño perdió su hacienda, el Estado no cobró casi nada por ella, y la tierra terminó en manos de un oficial.<!-- NUEVA --> [PAUSA 3s]<!-- AIRE: los tres pasos del secuestro, quietos -->
+La cuenta queda así: el dueño perdió su hacienda, el Estado no cobró casi nada, y la tierra terminó en manos de un oficial.<!-- NUEVA --> [PAUSA 3s]<!-- AIRE: los tres pasos del secuestro, quietos -->
 
 En el episodio anterior, el premio era lo que se llevaba el virrey. [PAUSA 0,5s] Ahora el premio era una hacienda. [PAUSA 0,8s] Entre los oficiales premiados estuvo José Rufino Echenique. [PAUSA 2,5s]
 
-Tampoco se salvó la plata que el gobierno de San Martín había juntado.<!-- NUEVA --> [PAUSA 0,4s] Se la llevó el almirante Thomas Cochrane, el jefe de la flota chilena de la expedición: no le habían pagado, y se cobró por su cuenta.<!-- NUEVA --> [PAUSA 3s]<!-- AIRE: la fragata se va con las barras; la marca del riel queda vacía -->
+Tampoco se salvó la plata que el gobierno de San Martín había juntado.<!-- NUEVA --> [PAUSA 0,4s] Se la llevó el almirante Thomas Cochrane, el jefe de la flota chilena de la expedición.<!-- NUEVA --> [PAUSA 0,4s] No le habían pagado, y se cobró por su cuenta.<!-- NUEVA --> [PAUSA 3s]<!-- AIRE: la fragata se va con las barras; la marca del riel queda vacía -->
 
 Quiroz le puso un nombre a todo esto. [PAUSA 1s] Saqueo patriota. [PAUSA 2,5s]
 
@@ -338,7 +338,7 @@ Sin crédito adentro, quedaba pedir afuera.<!-- CAMBIA --> [PAUSA 0,5s] Volvamos
 
 Kinder vendía el préstamo en bonos. [PAUSA 0,4s] Un bono es un papel de deuda que se compra y se vende, y su precio se cuenta sobre cien. [PAUSA 0,8s] Quien lo compraba le prestaba al Perú, y el Perú prometía devolverle cien libras, con un interés del seis por ciento al año.<!-- NUEVA --> [PAUSA 1,5s]
 
-El abuso estaba en la entrada.<!-- NUEVA --> [PAUSA 0,4s] Por cada bono de cien, al Perú le llegaban setenta y cinco; pero debía las cien completas, y pagaba interés sobre las cien.<!-- NUEVA --> [PAUSA 2s]<!-- AIRE: la barra de cien y la de setenta y cinco, una sobre otra --> Por eso aquel abogado habló de usura: cobrar por un préstamo más de lo que la ley permite.<!-- NUEVA --> [PAUSA 2,5s]
+El abuso estaba en lo que se entregaba.<!-- NUEVA --> [PAUSA 0,4s] Por cada bono de cien, al Perú le llegaban setenta y cinco; pero debía las cien completas, y pagaba interés sobre las cien.<!-- NUEVA --> [PAUSA 2s]<!-- AIRE: la barra de cien y la de setenta y cinco, una sobre otra --> Por eso aquel abogado habló de usura: cobrar por un préstamo más de lo que la ley permite.<!-- NUEVA --> [PAUSA 2,5s]
 
 Mientras negociaba con Kinder en nombre del Perú, Paroissien hacía negocios privados con el mismo Kinder. [PAUSA 0,6s] Quiroz llama a esos tratos impropios e incompatibles con su misión. [PAUSA 3,5s]<!-- AIRE: los dos puros; M3, el gato y la pluma -->
 
@@ -436,7 +436,7 @@ Entonces, quedó en Londres una deuda de cerca de un millón ochocientas mil lib
 
 **Fuente:** como en el v4 (Q, pp. 136, 139, 140 y n. 30; pp. 140–141, n. 31 y 32).
 
-**Tomas:** **el texto no cambia.** Cambian cuatro pausas; se resuelven en el montaje con la toma que ya está. Detalle en `tomas_v5.md`.
+**Tomas:** **el texto no cambia.** Cambian cinco pausas; se resuelven en el montaje con la toma que ya está. Detalle en `tomas_v5.md`.
 
 ---
 
@@ -449,11 +449,11 @@ Entonces, quedó en Londres una deuda de cerca de un millón ochocientas mil lib
 **VO:**
 Antes de responder, hay que mirar por dónde se iba la plata que sí había.<!-- NUEVA --> [PAUSA 0,6s] En esos mismos años, la plata y el oro del país salían por mar.<!-- CAMBIA --> [PAUSA 0,6s] El cónsul británico en Lima hizo una cuenta. [PAUSA 0,4s] Entre mil ochocientos diecinueve y mil ochocientos veinticinco, los barcos de guerra británicos sacaron del Perú veintisiete millones de dólares en plata y oro. [PAUSA 0,6s] Según Quiroz, una parte salía de contrabando. [PAUSA 3s]<!-- AIRE: la barra 1819–1825 sobre el riel; M6, el gato en el muelle -->
 
-El contrabando funcionaba así.<!-- NUEVA --> [PAUSA 0,4s] La plata en bruto, la plata piña, debía pagarle al Estado un impuesto de la quinta parte antes de venderse.<!-- NUEVA --> [PAUSA 0,6s] Si el minero se la vendía antes a un comerciante, y el comerciante la subía a un barco de guerra extranjero, salía del país sin pagar nada.<!-- NUEVA --> [PAUSA 2,5s]<!-- AIRE: los tres pasos: mina, comerciante, barco; la quinta parte que no llega al riel -->
+El contrabando funcionaba así.<!-- NUEVA --> [PAUSA 0,4s] La plata en bruto, la plata piña, debía pagarle al Estado un impuesto de la quinta parte antes de venderse.<!-- NUEVA --> [PAUSA 0,6s] Pero el minero podía vendérsela antes a un comerciante.<!-- NUEVA --> [PAUSA 0,4s] Y si el comerciante la subía a un barco de guerra extranjero, salía del país sin pagar nada.<!-- NUEVA --> [PAUSA 2,5s]<!-- AIRE: los tres pasos: mina, comerciante, barco; la quinta parte que no llega al riel -->
 
 Un comerciante alemán, Heinrich Witt, lo dejó escrito en su diario. [PAUSA 0,5s] En julio de mil ochocientos veinticinco supervisó un despacho de sesenta mil dólares para la casa inglesa Antony Gibbs. [PAUSA 0,5s] Habló con el arriero que había traído plata piña desde Arequipa.<!-- CAMBIA --> [PAUSA 0,5s] También conversó con un piloto que se había comprometido a subirla de contrabando a un barco de guerra. [PAUSA 0,4s] Se hizo esa noche, sin contratiempos. [PAUSA 6s]<!-- AIRE: el muelle de noche: el bote va del muelle a la fragata; solo el agua -->
 
-En tierra, el contrabando tenía protectores. [PAUSA 0,5s] Según un diplomático francés, La Fuente, como prefecto de Arequipa, protegía el contrabando y desvió fondos públicos hasta juntar al menos doscientos mil pesos.<!-- CAMBIA --> [PAUSA 0,6s] El prefecto era la autoridad del gobierno en su departamento.<!-- NUEVA --> [PAUSA 0,5s] Y era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos.<!-- CAMBIA --> [PAUSA 4s]<!-- AIRE: el marco de La Fuente completa su mitad almagre; cadena, lentes y reloj -->
+En tierra, el contrabando tenía protectores. [PAUSA 0,5s] El prefecto era la autoridad del gobierno en su departamento.<!-- NUEVA --> [PAUSA 0,5s] Según un diplomático francés, como prefecto de Arequipa, La Fuente protegía el contrabando y desvió fondos públicos hasta juntar al menos doscientos mil pesos. [PAUSA 0,6s] Era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos. [PAUSA 4s]<!-- AIRE: el marco de La Fuente completa su mitad almagre; cadena, lentes y reloj -->
 
 Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar, protegida por las autoridades que debían detenerla. [PAUSA 5s]<!-- AIRE: la ley de la pena de muerte, «rara vez» -->
 
@@ -465,23 +465,23 @@ Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar,
 | `cifra-27-millones`, `barra-1819-1825`, `moneda-peso-dolar` | «veintisiete millones de dólares en plata y oro» | 1819 → 1825 | adentro | — | Q, p. 142, n. 33; p. 546 (1 peso = 1 dólar) |
 | `contrabandistas`, `flecha-denuncia-27-millones` | «una parte salía de contrabando» | 1819 → 1825 | adentro | — | Q, pp. 141-142 |
 | `plata-pina`, `caja-impuesto-quinta-parte`, `hilo-crudo-plata-pina` | «La plata en bruto, la plata piña» | 1824 [VERIFICAR] | adentro | — | Q, p. 129, n. 2; p. 545; Ep. 1 (Q, pp. 84 y 93) |
-| `mano-comerciante` | «Si el minero se la vendía antes a un comerciante» | 1824 | adentro | — | Q, p. 129, n. 2 |
+| `mano-comerciante` | «el minero podía vendérsela antes a un comerciante» | 1824 | adentro | — | Q, p. 129, n. 2 |
 | `quinta-parte-punteada`, `nota-queja-1836` | «salía del país sin pagar nada» | 1824 | adentro | — | Q, p. 141; p. 142, n. 33 |
 | `witt`, `diario-de-witt` | «Heinrich Witt, lo dejó escrito en su diario» | 1825-07-04 [VERIFICAR] | adentro | — | Q, p. 142, n. 33 |
 | `gibbs`, `flecha-flujo-despacho-60000` | «para la casa inglesa Antony Gibbs» | 1825-07-04 | adentro | investigado | Q, p. 142, n. 33 |
 | `arriero-con-mulas`, `mapa-arequipa-callao` | «el arriero que había traído plata piña desde Arequipa» | 1825-07-04 | adentro | — | Q, p. 142, n. 33 |
 | `piloto-de-espaldas` | «un piloto que se había comprometido a subirla de contrabando» | 1825-07-04 | adentro | — | Q, p. 142, n. 33 |
 | `muelle-callao-noche`, `bote-de-remos`, `fragata-de-noche` | «Se hizo esa noche, sin contratiempos» | 1825-07-04 | adentro | — | Q, p. 142, n. 33 |
+| `tira-prefecto` | «El prefecto era la autoridad del gobierno en su departamento» | 1828 | adentro | — | definición nuestra |
 | `barrere`, `informe-de-barrere`, `flecha-denuncia-informe-de-1831` | «Según un diplomático francés» | 1831-04-04 | adentro | denunció o cuidó | Q, pp. 142-143, n. 36 |
 | `la_fuente-mañoso`, `flecha-proteccion-protege-el-contrabando`, `flecha-dinero-fortuna-200000`, `cadena-mediana`, `lentes-oscuros`, `reloj-de-oro` | «protegía el contrabando y desvió fondos públicos» | 1828 [VERIFICAR] | adentro | las dos cosas | Q, pp. 142-143 y n. 36 |
-| `tira-prefecto` | «El prefecto era la autoridad del gobierno en su departamento» | 1828 | adentro | — | definición nuestra |
-| `marco-partido-la-fuente`, `cita-espantosa-dilapidacion` | «era el mismo La Fuente que había acusado a Riva-Agüero» | 1828 | adentro | las dos cosas | Q, p. 138, n. 27; pp. 142-143 |
+| `marco-partido-la-fuente`, `cita-espantosa-dilapidacion` | «el mismo La Fuente que había acusado a Riva-Agüero» | 1828 | adentro | las dos cosas | Q, p. 138, n. 27; pp. 142-143 |
 | `aduaneros`, `ley-pena-de-muerte`, `flecha-castigo-tachada-rara-vez` | «protegida por las autoridades que debían detenerla» | 1828 [VERIFICAR] | adentro | — | Q, p. 144 |
 
 **Imagen y aire:**
 - «En esos mismos años»: es la tercera pasada. La cámara vuelve por el riel a 1819 y baja **por debajo del carril de adentro**, a una franja de mar que corre a lo largo del riel: los barcos navegan sobre los años.
 - **Varios barcos, cada uno el suyo** (§17.5). Sobre la barra `1819–1825`, tres barcos de guerra británicos distintos (una fragata, una corbeta y un bergantín) cargan a la luz del día: la voz no dice que todo fuera contrabando. Más atrás, apagados, un mercante francés y uno de Estados Unidos, sin rótulo. Las banderas se dibujan por programación sobre cada casco y **todas van `[VERIFICAR]`** antes de generar nada (`planos_v5.md`, «Banderas»).
-- **El contrabando, en tres pasos** (el mecanismo de la escena). Paso 1: la barra de plata piña sale de la mina y, antes de venderse, debe pasar por una caja con el rótulo `IMPUESTO: 1/5 PARA EL ESTADO`; una quinta parte de la barra se desprende y baja al riel. Paso 2, «se la vendía antes a un comerciante»: la barra entera esquiva la caja y pasa a la mano del comerciante. Paso 3, «un barco de guerra extranjero»: sube al barco y sale del cuadro; la quinta parte queda dibujada en línea punteada, sin llegar al riel: `NO PAGÓ`. Sin voz: `EN 1836, EL MINISTRO DE RELACIONES EXTERIORES SE QUEJÓ DE QUE LAS NAVES DE GUERRA EXTRANJERAS RECIBÍAN «BARRAS DE PLATA Y ORO» SIN PAGAR LOS DERECHOS` (Q, p. 142, n. 33).
+- **El contrabando, en tres pasos** (el mecanismo de la escena). Paso 1: la barra de plata piña sale de la mina y, antes de venderse, debe pasar por una caja con el rótulo `IMPUESTO: 1/5 PARA EL ESTADO`; una quinta parte de la barra se desprende y baja al riel. Paso 2, «podía vendérsela antes a un comerciante»: la barra entera esquiva la caja y pasa a la mano del comerciante. Paso 3, «un barco de guerra extranjero»: sube al barco y sale del cuadro; la quinta parte queda dibujada en línea punteada, sin llegar al riel: `NO PAGÓ`. Sin voz: `EN 1836, EL MINISTRO DE RELACIONES EXTERIORES SE QUEJÓ DE QUE LAS NAVES DE GUERRA EXTRANJERAS RECIBÍAN «BARRAS DE PLATA Y ORO» SIN PAGAR LOS DERECHOS` (Q, p. 142, n. 33).
 - «Se hizo esa noche»: **6 s sin voz**, los más largos del episodio. El muelle del Callao de noche, en capas con profundidad: adelante, el farol y los cajones; en medio, el bote que cruza; al fondo, la fragata. Una sola cosa se mueve (el bote) y la cámara está quieta. Ningún efecto: solo el agua.
 - «el mismo La Fuente»: su foto estaba clavada desde la ESC 4 con medio marco añil. Ahora se completa la otra mitad, almagre, y la pestaña suma la segunda palabra: `DENUNCIÓ` + `INVESTIGADO`. La cita de su manifiesto, `«espantosa dilapidación»`, brilla a la vez que la flecha `FORTUNA DE ≥ 200 000`. Es la comparación del episodio.
 - Con «El prefecto era», la tira `PREFECTO = LA AUTORIDAD DEL GOBIERNO EN UN DEPARTAMENTO`.
@@ -496,7 +496,7 @@ Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar,
 
 **Fuente:** Q, p. 129, n. 2 (el edicto de La Serna, Cuzco, 9 de marzo de 1824: las «platas en pasta que los mineros necesitados venden a los mercaderes y rescatadores de este metal en manifiesta contravención de las leyes que prohiben el comercio de ellos antes de estar quintados»); p. 141 («la exportación ilegal de plata piña y de monedas del metal, efectuada frecuentemente en naves de guerra británicas y de otras nacionalidades»); p. 142, n. 33 (Witt; Ricketts; la queja de 1836); p. 545 (la tasa del 20 %). «Plata en bruto» por *plata piña* es la definición del Ep. 1 dicha corto `[cotejar con el guion vigente del Ep. 1]`. La definición de prefecto es nuestra `[DEF]`. Lo demás, como en el v4.
 
-**Tomas:** se regraba (ocho frases nuevas o cambiadas). Detalle en `tomas_v5.md`.
+**Tomas:** se regraba (siete frases nuevas o cambiadas). Detalle en `tomas_v5.md`.
 
 ---
 
@@ -569,7 +569,7 @@ Según Quiroz, esos adelantos llegaron a cobrar hasta el uno por ciento de inter
 
 Desde mil ochocientos cuarenta y dos, el consignatario más importante fue la casa Gibbs: la misma para la que Witt despachaba plata. [PAUSA 3s]
 
-El que vendía el guano llevaba las cuentas, y además era el prestamista de su cliente.<!-- NUEVA --> [PAUSA 0,5s] Para Quiroz, así los consignatarios tenían pocos incentivos para ser honestos con esas cuentas; y un gobierno que les debía plata tenía pocos motivos para cambiarlos.<!-- CAMBIA --> [PAUSA 2,5s]
+El que vendía el guano llevaba las cuentas, y además era el prestamista de su cliente.<!-- NUEVA --> [PAUSA 0,5s] Para Quiroz, así los consignatarios tenían pocos incentivos para ser honestos con las cuentas. [PAUSA 0,5s] Y un gobierno que les debía plata tenía pocos motivos para cambiarlos.<!-- NUEVA --> [PAUSA 2,5s]
 
 Un diplomático de Estados Unidos contó cómo fue uno de esos préstamos.<!-- CAMBIA --> [PAUSA 0,4s] El gobierno aceptó que una cuarta parte de lo que dejaba su guano se le pagara con sus propios papeles de deuda.<!-- CAMBIA --> [PAUSA 0,5s] Esos papeles valían en la calle alrededor de la quinta parte de lo que decían.<!-- CAMBIA --> [PAUSA 0,6s] Es decir: de cada cien pesos de guano, veinticinco se le pagaban al Estado con papel que valía unos cinco.<!-- NUEVA --> [PAUSA 4s]<!-- AIRE: la barra de cien: 75 en moneda, 25 en papel que se encoge a 5; M8, el cuervo y su papel -->
 
@@ -634,7 +634,7 @@ A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, a
 
 Hubo una excepción. [PAUSA 0,4s] José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron. [PAUSA 4s]<!-- AIRE: el acta corta de La Mar, en añil; la coda del gato, si Gerson la aprueba -->
 
-Londres quedó arreglado. [PAUSA 0,5s] Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria. [PAUSA 0,5s] Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados. [PAUSA 0,8s] Eran reclamos que casi no valían nada.<!-- NUEVA --> [PAUSA 0,6s] En marzo de mil ochocientos cincuenta, una ley mandó pagarlos.<!-- NUEVA --> [PAUSA 6s]<!-- AIRE: el riel completo, de 1777 a 1850; es también el corte de la toma -->
+Londres quedó arreglado. [PAUSA 0,5s] Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria. [PAUSA 0,5s] Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados. [PAUSA 0,8s] Eran reclamos que casi no valían nada.<!-- NUEVA --> [PAUSA 0,6s] En marzo de mil ochocientos cincuenta, una ley abrió el camino para pagarlos.<!-- NUEVA --> [PAUSA 6s]<!-- AIRE: el riel completo, de 1777 a 1850; es también el corte de la toma -->
 
 Próximo episodio: La deuda defraudada.
 
@@ -664,7 +664,7 @@ Próximo episodio: La deuda defraudada.
 | `la_mar`, `hacienda-ocucaje`, `acta-la-mar`, `sello-devolvio-la-hacienda` | «José de La Mar devolvió a su legítimo dueño la hacienda» | 1827 [VERIFICAR] | adentro | denunció o cuidó | Q, p. 146 y n. 48 |
 | `sello-arreglado-1849` | «Londres quedó arreglado» | 1849 | afuera | — | V, p. 26 |
 | `papeles-reclamo`, `pila-adentro` | «Eran reclamos que casi no valían nada» | 1821 → 1849 | adentro | — | Q, pp. 169-170 |
-| `ley-16-marzo-1850`, `tarjeta-proximo-1850` | «una ley mandó pagarlos» | 1850-03-16 | adentro | — | Q, p. 170 y n. 111 |
+| `ley-16-marzo-1850`, `tarjeta-proximo-1850` | «una ley abrió el camino para pagarlos» | 1850-03-16 | adentro | — | Q, p. 170 y n. 111 |
 
 **Imagen y aire:**
 - **El canje, por pasos** (el mecanismo de la escena). Paso 1, «los bonos viejos»: los bonos de 1822 y de 1825, con el sello `IMPAGO`, se apilan a la izquierda. Paso 2, «se cambiaron por bonos nuevos»: cruzan una mesa y salen del otro lado como bonos nuevos, `BONOS ACTIVOS (EL PRINCIPAL): £1 759 100 · 4 % AL AÑO`. Paso 3, «también se les dio su bono»: de los veintitrés años sin pagar (la barra de la bolsa cerrada, 1826–1849) cae una segunda pila, `BONOS POR LOS INTERESES ATRASADOS: £1 854 700`. Paso 4, «casi el doble»: las dos pilas, una sobre otra, `£3 613 800`, al lado del contorno ocre de lo prestado, `£1 816 000`. Sin voz: `LOS INTERESES ATRASADOS SE RECALCULARON AL 65 % DE SU VALOR` (Q, p. 179).
@@ -674,7 +674,7 @@ Próximo episodio: La deuda defraudada.
 - La voz va en este orden: Kinder (1826), los comisionados (1849), La Fuente (1831 y 1843), La Mar (1827). Sobre el riel eso es un zigzag: 1826 → 1849 → 1831 → 1843 → 1827, con tres cambios de sentido. El guion conserva el orden del v4 porque cambiarlo es decisión de Gerson; la recomendación es ponerlo en orden de años (`revision_manuscrito_v5.md`, D4).
 - En los cuadros de La Fuente (1831 y 1843), la foto de Vidal queda fuera: está en 1840, a más de medio cuadro de distancia en el plano cerrado. `EN EL GOBIERNO DE VIDAL` va escrito en el campo del acta.
 - **La Mar**, en 1827: su foto con marco añil y la pestaña `CUIDÓ`; a su lado, la viña de Ocucaje con una cinta: `DEVUELTA A SU DUEÑO`. Es la única hacienda del episodio que vuelve a ser imagen: las cinco de la ESC 2 tenían lacre.
-- **El puente.** «Eran reclamos que casi no valían nada»: en el carril de adentro, los papeles `RECLAMO` de la ESC 3, grises, de 1821 a 1849; la flecha larga `SE PAGARÁ DESPUÉS, MÁS CARO` llega por fin a su punta, en 1850. «una ley mandó pagarlos»: en 1850, una hoja con lacre, `LEY DEL 16 DE MARZO DE 1850`, y los papeles grises, de derecha a izquierda, recuperan el color. **6 s sin voz**: la cámara se abre al riel completo, de 1777 a 1850.
+- **El puente.** «Eran reclamos que casi no valían nada»: en el carril de adentro, los papeles `RECLAMO` de la ESC 3, grises, de 1821 a 1849; la flecha larga `SE PAGARÁ DESPUÉS, MÁS CARO` llega por fin a su punta, en 1850. «una ley abrió el camino para pagarlos»: en 1850, una hoja con lacre, `LEY DEL 16 DE MARZO DE 1850`, y los papeles grises, de derecha a izquierda, recuperan el color. **6 s sin voz**: la cámara se abre al riel completo, de 1777 a 1850.
 - Cierran las pruebas de imprenta y el índice con el Ep. 2 encendido. Tarjeta: **`PRÓXIMO · 1850 · LA DEUDA DEFRAUDADA`** y, debajo, sin voz: `¿QUIÉN TENÍA ESOS PAPELES EL DÍA QUE EMPEZARON A VALER?`
 - Lo demás (Murrieta, Mendiburu, la cuenta, los CONTINÚA), como en el v4. Las dos barras de la cuenta se dibujan **sobre el riel**, en sus años: `1810–1820: 41 %` a la izquierda de la costura y `1821–1829: 139 %` a la derecha.
 
