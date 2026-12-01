@@ -590,8 +590,8 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Entregable: historia/videos/002-saqueo-patriota/revision_A1_2026-12-01.md + animatic_construir.py, escenas.json, musica_construir.py, narracion_tiempos.json, voz/*.mp3, subtitulos.es.srt
   - Depende de: `e2-saqueo-manuscrito-v3`
   - Prevista: — · Real: 2026-12-01
-  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Pendiente
+  - Tiempo: H ¿? · A ¿? · R 1057 s en contenedor · tokens ¿?
+  - Nota: Animatic A1 de 702,8 s (11:42,8, ffprobe); voz 676,6 s en 10 tomas sin regenerar (las 6 alertas REVISAR eran de transcripción, cotejadas con Scribe); narracion.py 197 s de pared; render a escala 0,5 de 1057 s (el primero, con siluetas, 1265 s). Decisiones de Gerson aplicadas al v3 y una sola vía de conversión (£1 ≈ 575 soles). Pendiente: cotejar 6 medallones y la licencia de Paroissien, pistas de Suno, revisión a mano de subtítulos, visto bueno de Gerson.
   - Evidencia: [002-saqueo-patriota/revision_A1_2026-12-01.md](historia/videos/002-saqueo-patriota/revision_A1_2026-12-01.md) · [002-saqueo-patriota/escenas.json](historia/videos/002-saqueo-patriota/escenas.json) · [002-saqueo-patriota/sustitutos_A1.json](historia/videos/002-saqueo-patriota/sustitutos_A1.json) · [002-saqueo-patriota/subtitulos.es.srt](historia/videos/002-saqueo-patriota/subtitulos.es.srt)
 
 ## Máquinas
