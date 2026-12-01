@@ -170,9 +170,30 @@ Convenciones, como en el expediente: «…» es cita textual; [sic] marca la err
 | Hegan, Iturregui, Huet, Sulivan, Gibbs, Cotes, González, Casós, la junta | Sin retrato de dominio público conocido | — | Etiquetas sin medallón; silueta sin rasgos si se pide cara [DEFINIR] |
 | Mapa (costa) | Natural Earth, mediante world-atlas 2.0.2 | Dominio público | ESC 1–3 (el del animatic 4.3) |
 | Utilería: vale, bono, carta, folio, periódico, hoja de ley, carpetas, saco | Galería ChatGPT del 0·3 (`../003-la-deuda-defraudada/galeria.md`) | Términos de OpenAI para contenido del usuario [VERIFICAR antes de publicar] | Todo el episodio. Ningún papel es facsímil: los textos los escribe Remotion |
-| Informe de la junta, hoja de ley impresa | Por generar (`../003-la-deuda-defraudada/diseno/prompts-chatgpt-s04.md`) | Ídem | ESC 5 |
+| Informe de la junta, hoja de ley impresa | Generados con Higgsfield el 2026-12-01 (ver la sección siguiente) | Términos de Higgsfield [VERIFICAR] | ESC 0, 4, 5, 7 |
 | Gráfico del diferencial | Propio, con los datos de V, pp. 30–31 | Material propio | ESC 3 |
 | Barras del cuadro A.3 | Propio, con los datos de Q, p. 546 | Material propio | ESC 7 |
+
+## Imágenes generadas con Higgsfield (2026-12-01)
+
+Lote aprobado por Gerson el 2026-12-01: los diez items de `../../recursos/generar-ep1-a-ep4.json` cuyo `episodio` incluye el 4. Modelo `gpt_image_2_6` (Higgsfield), `output_format: png`, `resolution: 2k`, `quality: high`, `background: transparent`; relación de aspecto y prompt, tal cual los del JSON (las fichas están en `../../recursos/inventario-ep1-a-ep4.md`, §5). Los archivos están en la galería única del Ep. 3: los papeles en `public/videos/003-la-deuda-defraudada/imagenes/chatgpt/` y los medallones en `imagenes/retratos/` (fuera de git; se suben a R2). **Licencia:** términos de Higgsfield para el contenido generado por el usuario [VERIFICAR antes de publicar], igual que la galería de ChatGPT. Ningún papel es facsímil: los textos los escribe Remotion. Los medallones de Castilla y Mendiburu son redibujos de sus retratos de Commons (licencias en la tabla de arriba y en `../003-la-deuda-defraudada/fuentes.md`); la silueta no tiene rasgos.
+
+Referencias subidas como `image_references` (de `public/videos/003-la-deuda-defraudada/imagenes/`): `chatgpt/obj-09-folio-sencillo.png` y `chatgpt/obj-04-vale.png` (papeles); `retratos/commons-Castilla1.jpg`, `retratos/commons-Manuel_de_Mendiburu_Bonet.jpg` y `retratos/medallon-echenique.png` (medallones); `retratos/medallon-novoa.png` y `chatgpt/intermediario-explica-tramite.png` (silueta).
+
+| Archivo | Id de generación (job) | Referencias | Escenas (todos los episodios) | Revisión |
+|---|---|---|---|---|
+| `obj-25-cuaderno-manuscrito-abierto.png` | `de13db81-20bd-42b3-ae51-06d98c81f616` | folio, vale | 1.1, 1.7, 2.6, 2.8, 4.6, 4.7 | Sin letras legibles; franja libre en la página derecha y su cuarto inferior en blanco; mancha de tinta |
+| `medallon-castilla.png` | `0beb7ebf-63c0-4a50-8902-057a2609f1d0` | óleo de Castilla (1845), medallón de Echenique | 2.6, 2.7, 2.9, 3.1, 4.4, 4.5 | Fiel al óleo (bigote, cuello bordado, charreteras, banda); el pelo sale más rizado que en el óleo; banda en rojo y blanco atenuados, como pide el prompt |
+| `medallon-silueta-civil-1830.png` | `6832ad80-8429-4740-a826-e69625e4a9fd` | medallón de Novoa, intermediario | 2.0, 2.3–2.8, 3.4, 4.2 | Silueta de perfil a la derecha, sin rasgos interiores |
+| `obj-18-hoja-ley.png` | `bf17609e-44a2-4915-8904-8238f5adaccf` | folio, vale | 2.6, 2.9, 4.4, 4.5 | Franja de título vacía, dos columnas de textura gris sin letras, mitad inferior libre |
+| `obj-22-contrato-emprestito.png` | `80de42f5-8ac5-4408-9638-97a18bb4654d` | folio, vale | 2.0, 2.1, 2.5, 2.7, 2.9, 4.2, 4.3 | Cinta verde apagado y lacre marrón; caligrafía ilegible; dos firmas abajo a la derecha |
+| `obj-23-folleto-cerrado.png` | `f25bad79-d9bf-47e3-97ae-6f89220d7df7` | folio, vale | 2.2, 3.6, 4.4 | Portada vacía con doble filete, viñeta central y cartela inferior vacía |
+| `medallon-mendiburu.png` | `daa9eb2e-a807-4ba0-9480-43559f3965c0` | foto de Courret (~1879), medallón de Echenique | 3.4, 3.7, 4.1, 4.2, 4.5, 4.6 | Calvo, canoso, afeitado, levita militar con botones y charreteras; edad de la foto (no rejuvenecido); todo en sepia |
+| `obj-19-carta-echenique-murrieta.png` | `6e5070ff-0eff-42dd-a9c5-237cb7ac8eda` (segundo intento; el primero, `5abc5ce5-1a51-4bcb-b34c-e34b1d9e6a57`, no dejó el margen izquierdo libre) | folio, vale | 3.7, 4.1, 4.7 | Margen izquierdo de ~¼ libre, dobleces en cruz, sin sello ni membrete |
+| `obj-21-vale-reverso.png` | `4381cc0a-e0a3-424a-aec1-07fb3643019f` | vale, folio | 3.4, 4.5 | Cuatro endosos ilegibles a la izquierda, mitad derecha libre; el marco del anverso se transparenta (no sale invertido) y agregó un lacre marrón chico que el prompt no pedía |
+| `obj-17-informe-junta.png` | `79f1e83d-be9e-4d33-878b-6be8382b03c9` | folio, vale | 4.0, 4.5, 4.7 | Tapa gris azulada cosida con cordel, recuadro de título vacío, pliegos visibles |
+
+Revisión del 2026-12-01: las diez tienen canal alfa real (fondo transparente fuera del objeto, ningún borde del lienzo con alfa), nada recortado y ningún texto legible. Los medallones salen casi circulares (el aro no es un círculo perfecto); si se nota en pantalla, se recorta con una máscara circular en Remotion.
 
 ## Pendientes [VERIFICAR]
 

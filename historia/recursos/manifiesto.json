@@ -236,6 +236,41 @@
       "bytes": 1649608,
       "subido": "2026-11-29"
     },
+    "public/videos/001-el-hombre/imagenes/miniaturas/hf-a-monedas-v2.png": {
+      "sha256": "72f4d37d63afe70baa31762acf44f76954f46f602b3076d3343f69aec6522537",
+      "bytes": 1685339,
+      "subido": "2026-12-01"
+    },
+    "public/videos/001-el-hombre/imagenes/miniaturas/hf-a-monedas.png": {
+      "sha256": "8a2b99d873a9cb71ff68fb345519404477b9598aff48b10d1d4c84becd982d94",
+      "bytes": 1808204,
+      "subido": "2026-12-01"
+    },
+    "public/videos/001-el-hombre/imagenes/miniaturas/hf-b-banda-vacia-v2.png": {
+      "sha256": "444d46de7b220b29394ca7028b48e4d0418863cace35f4524bf5ef0c470126a3",
+      "bytes": 2079268,
+      "subido": "2026-12-01"
+    },
+    "public/videos/001-el-hombre/imagenes/miniaturas/hf-b-franja.png": {
+      "sha256": "cb5ed5a292450a9ae715c2535f236857145ef7bf1928140ecad6592240f353e1",
+      "bytes": 2266873,
+      "subido": "2026-12-01"
+    },
+    "public/videos/001-el-hombre/imagenes/miniaturas/miniatura-a-silueta.png": {
+      "sha256": "63735204c97ef1c6e6c71044cebf8d40a2731659b10d5b344d61e7c9be32df81",
+      "bytes": 1358509,
+      "subido": "2026-12-01"
+    },
+    "public/videos/001-el-hombre/imagenes/miniaturas/miniatura-a.png": {
+      "sha256": "ebf6ae44106f531a780297b0f37ac14118747ea5e861cb892b331708e6b76645",
+      "bytes": 1404932,
+      "subido": "2026-12-01"
+    },
+    "public/videos/001-el-hombre/imagenes/miniaturas/miniatura-b.png": {
+      "sha256": "b22c7c024ab0879210e61b047b27502f1f8f409e618d4670aaa342adf6ccdb4e",
+      "bytes": 1627350,
+      "subido": "2026-12-01"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/comprador-a-toma-folio.png": {
       "sha256": "6d6e866b2274994be1768c8114191fd551188c5a3144aa7145025830cfb8e83a",
       "bytes": 2020504,
@@ -360,6 +395,41 @@
       "sha256": "b6348b3dec708ebe6b617b7758cecf10d59402b8fe2bb24311e41166e82f9438",
       "bytes": 605753,
       "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-17-informe-junta.png": {
+      "sha256": "841cbc49bad3814bed57779e8197c78f6ca4341274cf695d1d36c1e36b5acb29",
+      "bytes": 9348913,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-18-hoja-ley.png": {
+      "sha256": "6b08b5c3d5a2d27c96d3971533c511d83b4832bb43b52df673dfb111d4fcd172",
+      "bytes": 7655357,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-19-carta-echenique-murrieta.png": {
+      "sha256": "494b28cc94f080602583340301b062dc95443e0f523b0f6949662d71e8bcab8e",
+      "bytes": 7768173,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-21-vale-reverso.png": {
+      "sha256": "570bbf1f50d2a061a2c60dc9c364e892ef28c544ff3a3eca23eca9e308417f76",
+      "bytes": 5068031,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-22-contrato-emprestito.png": {
+      "sha256": "f5866ce53f5c7f733873dabb50bdaeb4ffa7ad7f7ecba9551d05bfbc79936345",
+      "bytes": 8618118,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-23-folleto-cerrado.png": {
+      "sha256": "e1554a697dbbd1acc5feeb989ed5c2cfb0934f0bcf8a3518339fac1f2263ed27",
+      "bytes": 8512690,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-25-cuaderno-manuscrito-abierto.png": {
+      "sha256": "8cae8526f445a7ba45d40bc59f26d8a639058035ff46bdd38c3f40468498a533",
+      "bytes": 6623210,
+      "subido": "2026-12-01"
     },
     "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-islas.png": {
       "sha256": "400bca0e3fd842fb4b3e67c23d91c568e0213af5b319ff90ac13a8484e072fdd",
@@ -521,6 +591,11 @@
       "bytes": 41950,
       "subido": "2026-11-28"
     },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castilla.png": {
+      "sha256": "a2cb26c3e63e22adaf73186cc83f72f6489047c00cc9e534c47e79e589e474b5",
+      "bytes": 7567141,
+      "subido": "2026-12-01"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png": {
       "sha256": "705beb394d0f6e7d950fa8eb6581ce629ec4193a26f53db13642a0679db26a91",
       "bytes": 1926523,
@@ -531,10 +606,20 @@
       "bytes": 1980653,
       "subido": "2026-11-28"
     },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-mendiburu.png": {
+      "sha256": "03480d90a3252d63774c5f14fa9c9b784bee98953b1a2b834257c09dcead44f0",
+      "bytes": 7828555,
+      "subido": "2026-12-01"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-novoa.png": {
       "sha256": "e27a043eb43b59d5fb1ed21c975160544a835633f058f1b031cdf14d86b0d703",
       "bytes": 1390111,
       "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png": {
+      "sha256": "d8bc40d5de5cd298ecfb47971663bf10615005370ab4c54e119ef33cb5182d04",
+      "bytes": 4975993,
+      "subido": "2026-12-01"
     },
     "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-torrico.png": {
       "sha256": "eb12522254c632d096ca2fe1447d49a68db6d64afd01c45dd1c5d78851cc8a0b",
@@ -680,6 +765,26 @@
       "sha256": "f8af2ca578cfee8b374807ba26c3494930d8b203a20c591d30bd185423ba5ad3",
       "bytes": 6524729,
       "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/miniaturas/hf-a-mina.png": {
+      "sha256": "f5e1217991a4210a63f6fa3cecde96dff652921a5c83d4aa69838819fd5f9e0f",
+      "bytes": 2195385,
+      "subido": "2026-12-01"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/miniaturas/hf-b-ciclo.png": {
+      "sha256": "4ad904c6de3f50361715ced143378f056fda6aa6f15c302594a13ca1246c20b4",
+      "bytes": 2006537,
+      "subido": "2026-12-01"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/miniaturas/miniatura-a.png": {
+      "sha256": "91677346e9155e2d467fd36cc1c0ca21a4aee66a6c4f4462fc12f3cf00b6410c",
+      "bytes": 1719215,
+      "subido": "2026-12-01"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/miniaturas/miniatura-b.png": {
+      "sha256": "10c87c772266939241934527c654c2e4be1950848c10cb20b87d62de46f5e5d9",
+      "bytes": 1669943,
+      "subido": "2026-12-01"
     }
   }
 }
