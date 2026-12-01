@@ -2024,6 +2024,35 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "e2c-saqueo-voz-animatic-a1",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: decisiones de Gerson sobre el v3, voz de ElevenLabs (10 tomas) y animatic A1 con la Mesa",
+      "entregable": "historia/videos/002-saqueo-patriota/revision_A1_2026-12-01.md + animatic_construir.py, escenas.json, musica_construir.py, narracion_tiempos.json, voz/*.mp3, subtitulos.es.srt",
+      "estado": "hecho",
+      "depende_de": [
+        "e2-saqueo-manuscrito-v3"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/revision_A1_2026-12-01.md",
+        "historia/videos/002-saqueo-patriota/escenas.json",
+        "historia/videos/002-saqueo-patriota/sustitutos_A1.json",
+        "historia/videos/002-saqueo-patriota/subtitulos.es.srt"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "Pendiente"
     }
   ]
 }

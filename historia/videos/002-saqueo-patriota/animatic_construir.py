@@ -29,7 +29,7 @@ E3 = "videos/003-la-deuda-defraudada/imagenes/"
 G3, R3, H3 = E3 + "chatgpt/", E3 + "retratos/", E3 + "higgsfield/"
 H1 = "videos/001-el-hombre/imagenes/higgsfield/"
 H5 = "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/"
-CORAL, AMARILLO = "#f3a08c", "#f3d58a"  # sobre la mesa el rojo da 1,8:1 (LECCIONES, 13): coral o amarillo
+CORAL, AMARILLO = "#f6b3a2", "#f3d58a"  # sobre la mesa el rojo da 1,7:1 (LECCIONES, 13); coral medido: 4,6:1 en la veta más clara
 OSCURO = "#2b2018"
 
 SUSTITUTOS = {}
@@ -65,6 +65,10 @@ DIARIO = pieza("obj-25-cuaderno-manuscrito-abierto", FOLIO)
 HOJA_LEY = pieza("obj-18-hoja-ley", FOLIO)
 CARTA_MURRIETA = pieza("obj-19-carta-echenique-murrieta", FOLIO)
 BALANZA = pieza("obj-31-balanza", None, "sin balanza: la equivalencia va escrita")
+LIBRA = pieza("obj-43-moneda-oro-libra", MONEDA, "la libra de oro; mientras, la moneda de plata")
+COFRE = pieza("obj-50-cofre-caudales", None, "sin cofre: la caja del ejército va escrita")
+HUESO = pieza("obj-60-hueso-harina-sangre", None, "sin hueso ni sangre seca: solo el frasco")
+CAJON = pieza("obj-65-cajon-escritorio", None, "sin cajón: la ley se queda en la mesa")
 CALIZ = pieza("obj-49-caliz-candelero", None, "sin cáliz: la plata de las iglesias va escrita")
 FRAGATA = pieza("obj-52-fragata-guerra", G3 + "obj01-07-barco.png", "barco de la galería del Ep. 3, sin bandera")
 BOTE = pieza("obj-53-bote-remos", None, "sin bote: la carga viaja sola al barco")
@@ -107,12 +111,16 @@ def grande(texto, en, sale=None, size=60, y=540, pie=None):
     return out
 
 
-def dato(cifra, soles, x, y, en, w=900, sale=None, size=56):
-    """Una cifra grande en amarillo y, debajo, su equivalente en soles de hoy (con asterisco)."""
+def dato(cifra, soles, x, y, en, w=900, sale=None, size=56, respaldo=False):
+    """Una cifra grande en amarillo y, debajo, su equivalente en soles de hoy (con asterisco). Sobre una ilustración,
+    con placa oscura (`respaldo`, LECCIONES 13)."""
     k = {"sale": sale} if sale else {}
+    if respaldo:
+        k["respaldo"] = True
     out = [txt(cifra, x, y, w, en, size, AMARILLO, "titulo", peso="solemne", dura=0.7, **k)]
     if soles:
-        out.append(txt(soles, x, y + size * 0.62 + 26, w, en + 0.5, 30, "papel", "imprenta", **k))
+        extra = 18 * (len(soles) - 1) if isinstance(soles, list) else 0
+        out.append(txt(soles, x, y + size * 0.62 + (40 if respaldo else 26) + extra, w, en + 0.5, 30, "papel", "imprenta", **k))
     return out
 
 
@@ -129,18 +137,18 @@ def papel(texto, x, y, w, en, size=30, color="tinta", fuente="imprenta", src=FOL
 
 
 def pila(x, y, en, n0, pasos, w=230, src=FOLIO, **kw):
-    return {"tipo": "pila", "src": src, "x": x, "y": y, "w": w, "n": n0, "pasos": pasos, "dy": -11, "en": en, "entra": "corte", **kw}
+    return {"tipo": "pila", "src": src, "x": x, "y": y, "w": w, "n": n0, "pasos": pasos, "dy": -16, "en": en, "entra": "corte", **kw}
 
 
 def tablero(en, adentro, afuera, titulos=True):
     """La mesa de las dos deudas (firma del episodio): ADENTRO a la izquierda, AFUERA a la derecha, siempre."""
     out = [mesa(0.6)]
     if titulos:
-        out += [txt("ADENTRO", 470, 150, 500, en, 44, AMARILLO, "imprenta"), txt("CON SU PROPIA GENTE", 470, 205, 600, en + 0.2, 26, "papel", "mono"),
-                txt("AFUERA", 1450, 150, 500, en, 44, AMARILLO, "imprenta"), txt("CON ACREEDORES EXTRANJEROS", 1450, 205, 600, en + 0.2, 26, "papel", "mono"),
-                {"tipo": "caja", "x": 960, "y": 560, "w": 3, "h": 760, "color": "#6b5442", "en": en, "entra": "aparece", "sombra": False}]
-    out.append(pila(470, 720, en, *adentro))
-    out.append(pila(1450, 720, en, *afuera, src=CONTRATO, w=250))
+        out += [txt("ADENTRO", 470, 205, 500, en, 44, AMARILLO, "imprenta"), txt("CON SU PROPIA GENTE", 470, 258, 600, en + 0.2, 26, "papel", "mono"),
+                txt("AFUERA", 1450, 205, 500, en, 44, AMARILLO, "imprenta"), txt("CON ACREEDORES EXTRANJEROS", 1450, 258, 600, en + 0.2, 26, "papel", "mono"),
+                {"tipo": "caja", "x": 960, "y": 600, "w": 3, "h": 700, "color": "#6b5442", "en": en, "entra": "aparece", "sombra": False}]
+    out.append(pila(470, 800, en, *adentro))
+    out.append(pila(1450, 800, en, *afuera, src=CONTRATO, w=230))
     return out
 
 
@@ -148,7 +156,7 @@ def ruta(en, corte=None, cose=None):
     """La ruta Londres–Lima sobre el mar: Lima a la izquierda, Londres a la derecha (A1: sin el mapa de Natural Earth)."""
     out = [*vivo(MAR, z=-0.5, nivel=0.7), txt("LIMA", 260, 640, 300, en, 40, "papel", "imprenta", respaldo=True),
            txt("LONDRES", 1660, 360, 360, en, 40, "papel", "imprenta", respaldo=True),
-           {"tipo": "flecha", "puntos": [[330, 600], [960, 160], [1560, 380]], "en": en + 0.3, "dura": 1.6, "color": "ocre", "grosor": 4, "punteada": True, "punta": False}]
+           {"tipo": "flecha", "puntos": [[330, 600], [960, 160], [1560, 380]], "en": en + 0.3, "dura": 1.6, "color": "#5b4a3a", "grosor": 4, "punta": False}]
     if corte is not None:
         out.append({"tipo": "caja", "x": 1100, "y": 250, "w": 14, "h": 120, "rot": 30, "color": CORAL, "en": corte, "entra": "crece", "dura": 0.3, "sombra": False})
     if cose is not None:
@@ -165,7 +173,10 @@ g0a = [mesa(0.45),
        img(CONTRATO, 1330, 560, 400, 0.4, entra="cae", piso=True, etiqueta=eti(["PRIMER PRÉSTAMO EXTRANJERO", "6 % ANUAL · 30 AÑOS"], mil + 1.6, "abajo", hasta=abo - 0.3)),
        *dato("£1 200 000*", "≈ 690 MILLONES DE SOLES DE HOY*", 640, 380, mil, w=900, size=84)]
 if BALANZA:
-    g0a.append(img(BALANZA, 640, 760, 360, est + 0.2, entra="cae", piso=True, etiqueta=eti("£1 ≈ 5 PESOS · Q, p. 165", est + 0.6, "abajo")))
+    # la balanza nivelada: una libra de oro a la izquierda, cinco pesos de plata a la derecha (pesado); no se deforman
+    g0a += [img(BALANZA, 640, 740, 380, est + 0.2, entra="cae", piso=True, etiqueta=eti("£1 ≈ 5 PESOS · Q, p. 165", est + 0.8, "abajo")),
+            img(LIBRA, 380, 800, 110, est + 0.5, entra="cae", piso=True, peso="pesado"),
+            *[img(MONEDA, 860 + 34 * (k % 3), 812 - 26 * (k // 3), 80, est + 0.6 + 0.06 * k, entra="cae", piso=True, peso="pesado") for k in range(5)]]
 else:
     g0a += [img(MONEDA, 520, 760, 150, est + 0.2, entra="cae", piso=True), txt("=", 640, 760, 80, est + 0.4, 56, "papel", "titulo"),
             *[img(MONEDA, 720 + 70 * k, 760, 110, est + 0.5 + 0.06 * k, entra="cae", piso=True) for k in range(3)],
@@ -210,10 +221,10 @@ g1a = [pizarra(),
        tiza(["DEUDA DE ADENTRO (INTERNA)", "CON SU PROPIA GENTE"], 480, 420, 860, ade, 40, alinea="centro", foco=[{"en": ade}])]
 RECLAMOS = ["SUELDOS IMPAGOS", "PROVEEDORES", "BIENES EXPROPIADOS", "PAGOS QUE DEBÍAN SALIR DE LONDRES"]
 g1b = tablero(col - 1.4, (0, [{"en": cat, "n": 6, "dura": 1.4}, {"en": rec + 0.6, "n": 10, "dura": 1.6}]), (1, []))
-g1b += [img(LEGAJO, -200, 760, 300, col, entra="izq", piso=True, mueve=[{"en": col + 0.2, "dura": 1.2, "x": 470, "y": 760, "peso": "pesado"}],
+g1b += [img(LEGAJO, -200, 800, 300, col, entra="izq", piso=True, mueve=[{"en": col + 0.2, "dura": 1.2, "x": 470, "y": 800, "peso": "pesado"}],
             sale=cat + 0.2, etiqueta=eti(["CRÉDITO PÚBLICO · 1777", "REESTRUCTURADO EN 1815"], col + 1.2, "arriba", hasta=cat)),
-        *dato("+ 14 000 000 DE PESOS", "≈ 1600 MILLONES DE SOLES DE HOY*", 470, 300, cat, w=760, size=46, sale=rec - 0.3),
-        papel(["«legítimamente debida", "a acreedores locales»", "Q, p. 136"], 960, 930, 300, leg, size=26, fuente="libro", subraya=leg + 0.5, sale=rec - 0.3)]
+        *dato("+ 14 000 000 DE PESOS", "≈ 1600 MILLONES DE SOLES DE HOY*", 470, 360, cat, w=760, size=46, sale=rec - 0.3),
+        papel(["«legítimamente debida", "a acreedores locales»", "Q, p. 136"], 960, 560, 300, leg, size=26, fuente="libro", subraya=leg + 0.5, sale=rec - 0.3)]
 for k, r in enumerate(RECLAMOS):
     en = rec + 0.5 + 0.35 * k
     g1b.append({"tipo": "caja", "x": 960, "y": 380 + k * 92, "w": 520, "h": 70, "color": OSCURO, "en": en, "entra": "cae", "dura": 0.35,
@@ -232,8 +243,8 @@ sm, mon, exp_, ind, igl, expu, rea, dos, vend, ofi, pre1, pre2, ech, nom, saq = 
     W(s, 6, "realistas"), W(s, 6, "dos millones"), W(s, 7, "vender"), W(s, 8, "oficiales"), W(s, 9, "premio"), W(s, 10, "premio"),
     W(s, 11, "echenique"), W(s, 12), W(s, 13))
 g2a = [*vivo(H5 + "lima-plaza-colonial.png", cielo=H1 + "capas/cielo-lima.png", aves=(4, 140, 140, 20, 12), nivel=0.7),
-       medallon(MEDALLON["san-martin"], 330, 380, 250, sm, z=0.05, etiqueta=eti(["JOSÉ DE SAN MARTÍN", "PROTECTOR DEL PERÚ"], sm + 0.3)),
-       medallon(MEDALLON["monteagudo"], 760, 380, 250, mon, z=0.05, etiqueta=eti(["BERNARDO MONTEAGUDO", "SU MINISTRO"], mon + 0.3, hasta=expu),
+       medallon(MEDALLON["san-martin"], 560, 380, 250, sm, z=0.05, etiqueta=eti(["JOSÉ DE SAN MARTÍN", "PROTECTOR DEL PERÚ"], sm + 0.3)),
+       medallon(MEDALLON["monteagudo"], 1060, 380, 250, mon, z=0.05, etiqueta=eti(["BERNARDO MONTEAGUDO", "SU MINISTRO"], mon + 0.3, hasta=expu),
                 mueve=[{"en": expu + 0.1, "dura": 1.0, "y": -400, "peso": "tenso"}])]
 for k in range(3):  # tres casas de comerciantes marcadas con lacre, una por vez
     g2a.append({"tipo": "caja", "x": 1250 + k * 190, "y": 640 + (k % 2) * 60, "w": 46, "h": 46, "color": "#8c2a1e", "en": exp_ + 0.3 * k, "entra": "crece", "dura": 0.25,
@@ -241,29 +252,28 @@ for k in range(3):  # tres casas de comerciantes marcadas con lacre, una por vez
 g2b = [mesa(),
        img(FOLLETO, 640, 560, 380, ind, entra="cae", piso=True, etiqueta=eti(["«LIMA JUSTIFICADA", "EN EL SUCESO DEL 25 DE JULIO»", "MUNICIPALIDAD DE LIMA, 1822"], ind + 0.3, "der", hasta=expu - 0.2)),
        medallon(MEDALLON["monteagudo"], 1450, 420, 220, expu - 1.0, mueve=[{"en": expu + 0.1, "dura": 0.9, "y": -300, "peso": "tenso"}])]
-HAC = [(470, 470, dos), (760, 500, dos + 0.3), (1050, 470, dos + 0.6)]
+HAC = [(470, 470, rea + 0.6), (760, 500, rea + 1.0), (1050, 470, rea + 1.4)]
 g2c = [mesa()]
 for k, (x, y, en) in enumerate(HAC):
     g2c.append(papel(["HACIENDA" if k != 1 else "CASA", "CONFISCADA"], x, y, 230, en, size=30, rot_=(-3, 2, -1)[k],
-                     mueve=[{"en": ofi + 0.3 + 0.25 * k, "dura": 1.0, "x": 1500, "y": 300 + 170 * k, "peso": "natural"}]))
+                     mueve=[{"en": ofi + 0.3 + 0.25 * k, "dura": 1.0, "x": 1420, "y": 230 + 240 * k, "escala": 0.72, "peso": "natural"}]))
 g2c += [*dato("≈ 2 000 000 DE PESOS", "≈ 230 MILLONES DE SOLES DE HOY*", 760, 790, dos + 0.6, w=800, size=46, sale=ofi),
-        (img(SE_VENDE, 1250, 640, 220, vend, entra="cae", piso=True, sale=ofi) if SE_VENDE else
+        (img(SE_VENDE, 1300, 620, 300, vend, entra="cae", piso=True, sale=ofi, hijos=[txt("SE VENDE", 150, 140, 260, vend + 0.2, 44, "tinta", "afiche")]) if SE_VENDE else
          {"tipo": "caja", "x": 1300, "y": 600, "w": 260, "h": 90, "color": "#e9dfc8", "en": vend, "entra": "cae", "dura": 0.4, "sale": ofi,
           "hijos": [txt("SE VENDE", 130, 45, 240, vend + 0.1, 40, "tinta", "afiche")]}),
-        *[medallon(SIL_CORONEL, 1760, 300 + 170 * k, 140, ofi + 0.2 * k) for k in range(3)],
-        txt(["SUCRE · O'HIGGINS · ECHENIQUE", "REYES · CERDEÑA · PLAZA, «ENTRE OTROS»"], 760, 850, 1000, ofi + 1.2, 32, "papel", "imprenta", sale=pre1 - 0.2),
-        txt("PREMIO", 1500, 480, 500, pre1 + 0.2, 64, AMARILLO, "libro", peso="solemne", dura=0.8, foco=[{"en": pre2}]),
-        txt("EP. 1: LO QUE SE LLEVABA EL VIRREY · AHORA: UNA HACIENDA", 760, 850, 1100, pre2, 28, AMARILLO, "imprenta", sale=ech - 0.2),
-        medallon(MEDALLON["echenique"], 760, 600, 240, ech, etiqueta=eti(["JOSÉ RUFINO ECHENIQUE", "OFICIAL PREMIADO"], ech + 0.3)),
-        {"tipo": "flecha", "puntos": [[900, 600], [1000, 520], [1100, 500]], "en": ech + 1.0, "dura": 0.6, "color": "ocre", "grosor": 3, "punteada": True},
-        txt("→ PRESIDENTE EN 1851", 1260, 500, 400, ech + 1.4, 30, "papel", "imprenta")]
+        *[medallon(SIL_CORONEL, 1700, 230 + 240 * k, 140, ofi + 0.2 * k) for k in range(3)],
+        txt(["SUCRE · O'HIGGINS · ECHENIQUE", "REYES · CERDEÑA · PLAZA, «ENTRE OTROS»"], 700, 800, 1000, ofi + 1.2, 32, "papel", "imprenta", sale=pre1 - 0.2),
+        txt("PREMIO", 1100, 470, 400, pre1 + 0.2, 64, AMARILLO, "libro", peso="solemne", dura=0.8, foco=[{"en": pre2}]),
+        txt(["EP. 1: LO QUE SE LLEVABA EL VIRREY", "AHORA: UNA HACIENDA"], 700, 800, 1000, pre2, 30, AMARILLO, "imprenta", sale=ech - 0.2),
+        medallon(MEDALLON["echenique"], 560, 640, 240, ech, etiqueta=eti(["JOSÉ RUFINO ECHENIQUE", "OFICIAL PREMIADO"], ech + 0.3)),
+        txt("→ PRESIDENTE EN 1851", 560, 470, 500, ech + 1.4, 32, AMARILLO, "imprenta")]
 s02 = {"capas": celdas(g2a, g2b, g2c) + grande("Saqueo patriota", saq, size=130, pie="EL NOMBRE DE QUIROZ · Q, p. 130") + [nota_soles(dos + 1.0, ofi)],
        "camara": [cam(0.3, 0, 12.0, 1000, 540, 1.1, "solemne"), cam(ind - 0.5, 1, 1.4), cam(rea - 0.5, 2, 1.4)],
        "sfx": [{"en": exp_ + 0.3 * k, "nombre": "sello", "volumen": 0.25} for k in range(3)] + [{"en": ind + 0.3, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 0), "ficha", ["LIMA", "1821–1822"], 0, 0, hasta=ind - 0.4),
                    rot(exp_ + 0.8, "tira", "CAUDALES → REDES DE ESPÍAS · Q, p. 131", 0, 0, hasta=ind - 0.4),
                    rot(igl, "cita", "«no para salvar a la patria sino para pagar a espías y obras públicas inútiles»", 0, 0, pie="Q, p. 131", hasta=expu - 0.2),
-                   rot(FIN(s, 5), "ficha", ["SAYÁN, OCTUBRE DE 1821 · CAPITÁN JUAN DELGADO", "58 TESTIGOS CONFIRMAN LOS CARGOS · Q, p. 132"], 0, 0, hasta=FIN(s, 5) + 5.6),
+                   rot(FIN(s, 5), "ficha", ["SAYÁN, OCTUBRE DE 1821", "CAPITÁN JUAN DELGADO · 58 TESTIGOS", "CONFIRMAN LOS CARGOS · Q, p. 132"], 0, 0, hasta=FIN(s, 5) + 5.6),
                    rot(rea, "tira", "REALISTAS · ESPAÑOLES Y CRIOLLOS FIELES AL REY", 0, 0, hasta=ofi - 0.2),
                    rot(ofi + 2.2, "tira", ["COMO EN LA VENTA DE LAS HACIENDAS JESUITAS, 1767–1780:", "«IRREGULARIDADES, FAVORITISMO Y PATRONAZGO» · Q, p. 131"], 0, 0, hasta=ofi + 9.0)]}
 
@@ -276,24 +286,26 @@ g3a = [mesa(),
        img(CARTA, 1250, 560, 400, tud + 0.3, entra="der", rot=2,
            hijos=[txt(["«los", "invasores…»"], 200, 260, 340, W(s, 0, "invasores"), 46, "tinta", "libro", subraya=W(s, 0, "invasores") + 0.4)],
            etiqueta=eti("A JOHN QUINCY ADAMS", tud + 1.0, "abajo"))]
-g3b = [*vivo(CALLAO_NOCHE, cielo=H1 + "capas/cielo-lima.png", nivel=0.6),
+g3b = [*vivo(H5 + "callao-puerto.png", cielo=H1 + "capas/cielo-lima.png", nivel=0.6),  # el Callao de día, con el Real Felipe
        medallon(MEDALLON["bolivar"], 420, 380, 280, bol, z=0.05, etiqueta=eti(["SIMÓN BOLÍVAR", "DICTADOR, 1824–1826"], bol + 0.3)),
        txt(["LA FORTALEZA DEL REAL FELIPE", "EL ÚLTIMO BASTIÓN REALISTA"], 1300, 300, 900, cal, 32, "papel", "imprenta", respaldo=True, sale=igl3 - 0.2),
-       (img(CALIZ, 1300, 700, 260, igl3, entra="cae", piso=True) if CALIZ else
+       *([img(CALIZ, 1080, 800, 300, igl3, entra="cae", piso=True, z=0.08, sale=mil3 + 1.0,
+              mueve=[{"en": igl3 + 1.4, "dura": 1.0, "x": 1450, "y": 760, "escala": 0.5, "peso": "natural"}])] if CALIZ else []),
+       (img(COFRE, 1500, 800, 300, igl3 + 0.4, entra="cae", piso=True, z=0.08, etiqueta=eti(["PLATA DE LAS IGLESIAS", "→ CAJA DEL EJÉRCITO"], igl3 + 0.8, "arriba", hasta=mil3 - 0.2)) if COFRE else
         txt(["PLATA DE LAS IGLESIAS", "→ CAJA DEL EJÉRCITO"], 1300, 300, 900, igl3, 32, AMARILLO, "imprenta", respaldo=True, sale=mil3 - 0.2)),
-       *dato("+ 1 000 000 DE PESOS", "≈ 115 MILLONES DE SOLES DE HOY*", 1300, 560, mil3, w=800, size=48),
-       medallon(MEDALLON["sucre"], 720, 380, 240, suc, z=0.05, etiqueta=eti(["ANTONIO JOSÉ DE SUCRE", "MARISCAL"], suc + 0.3))]
+       *dato("+ 1 000 000 DE PESOS", "≈ 115 MILLONES DE SOLES DE HOY*", 1350, 560, mil3, w=760, size=48, respaldo=True),
+       medallon(MEDALLON["sucre"], 900, 300, 200, suc, z=0.05, etiqueta=eti(["ANTONIO JOSÉ DE SUCRE", "MARISCAL"], suc + 0.3))]
 g3c = tablero(ade3 - 1.2, (10, [{"en": ade3 + 0.8, "n": 13, "dura": 1.2}, {"en": tap, "n": 19, "dura": 3.0}]), (1, []))
 g3c += [pila(470, 860, ade3 + 0.6, 0, [{"en": ade3 + 0.8, "n": 3, "dura": 1.0}], w=200, src=VALE),
         img(BILLETES, 760, 820, 240, W(s, 6, "billetes"), entra="cae", piso=True, apaga=[{"en": W(s, 6, "billetes") + 1.0, "nivel": 0.45, "dura": 1.2}],
             etiqueta=eti("BILLETES SIN RESPALDO", W(s, 6, "billetes") + 0.3, "arriba", hasta=tap)),
-        txt("DEUDA PÚBLICA", 470, 300, 500, tap + 1.0, 40, AMARILLO, "titulo")]
+        txt("DEUDA PÚBLICA", 470, 322, 500, tap + 1.0, 40, AMARILLO, "titulo")]
 s03 = {"capas": celdas(g3a, g3b, g3c) + [nota_soles(mil3 + 0.5, suc)],
        "camara": [cam(bol - 0.6, 1, 1.4), cam(ade3 - 1.2, 2, 1.4)],
        "sfx": [{"en": tap + 0.2, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 0, "invasores") + 0.6, "cita", "«crueles, rapaces, carentes de principios e incapaces»", 0, 0, pie="TUDOR, SEGÚN Q, p. 135", hasta=bol + 1.6),
                    rot(mil3, "ficha", ["CONGRESO · 1826", "«UN CONGRESO SERVIL» · Q, p. 133"], 0, 0, hasta=suc - 0.2),
-                   rot(FIN(s, 4) + 0.1, "tira", ["GAMARRA, PREFECTO DEL CUZCO, LE PRESENTA 80 MEDALLAS DE ORO", "Y 500 DE PLATA · 12 DE SEPTIEMBRE DE 1825 · Q, p. 134"], 0, 0, hasta=ade3 - 0.4),
+                   rot(FIN(s, 4) + 0.1, "tira", ["GAMARRA, PREFECTO DEL CUZCO, LE PRESENTA", "80 MEDALLAS DE ORO Y 500 DE PLATA", "12 DE SEPTIEMBRE DE 1825 · Q, p. 134"], 0, 0, hasta=ade3 - 0.4),
                    rot(suc + 1.5, "tira", "LA PRIMERA GENERACIÓN DE CAUDILLOS", 0, 0, hasta=ade3 - 0.4),
                    rot(ade3 + 1.5, "tira", ["PRÉSTAMOS DE EMERGENCIA: ≈ 3 000 000 DE PESOS, 1821–1845", "MUCHOS, IMPAGOS HASTA LOS AÑOS SESENTA · V, p. 20"], 0, 0, hasta=tap - 0.2)]}
 
@@ -304,9 +316,9 @@ afu4, env, par, kin, bon, def_, neg, imp, rag, cie4, acu, lf = (W(s, 0, "afuera"
                                                                W(s, 9), W(s, 10, "la fuente"))
 g4a = [*ruta(0.3),
        img(FRAGATA, 300, 600, 260, 0.3, entra="aparece", flota={"amp": 4, "vel": 0.22, "giro": 0.6}, piso=True,
-           mueve=[{"en": 0.8, "dura": 2.4, "x": 960, "y": 250, "peso": "pesado"}, {"en": 3.2, "dura": 2.4, "x": 1500, "y": 420, "peso": "pesado"}]),
-       medallon(MEDALLON["garcia-del-rio"], 560, 820, 200, env, etiqueta=eti(["JUAN GARCÍA DEL RÍO", "«EL COLOMBIANO»"], env + 0.3, "der", hasta=kin)),
-       medallon(MEDALLON["paroissien"], 1180, 820, 200, par, etiqueta=eti(["JAMES PAROISSIEN", "MÉDICO BRITÁNICO"], par + 0.3, "izq", hasta=kin)),
+           mueve=[{"en": 0.8, "dura": 2.4, "x": 960, "y": 250, "peso": "pesado"}, {"en": 3.2, "dura": 2.4, "x": 1420, "y": 480, "peso": "pesado"}]),
+       medallon(MEDALLON["garcia-del-rio"], 520, 700, 200, env, etiqueta=eti(["JUAN GARCÍA DEL RÍO", "«EL COLOMBIANO»"], env + 0.3, "abajo", hasta=kin)),
+       medallon(MEDALLON["paroissien"], 1060, 700, 200, par, etiqueta=eti(["JAMES PAROISSIEN", "MÉDICO BRITÁNICO"], par + 0.3, "abajo", hasta=kin)),
        medallon(CHISTERA, 1660, 640, 200, kin, etiqueta=eti(["THOMAS KINDER", "BANQUERO · CONTRATISTA DE LA EMISIÓN"], kin + 0.3, "izq"))]
 g4b = [pizarra(), tiza("UN BONO", 960, 140, 800, bon, 54, alinea="centro"),
        img(BONO, 960, 520, 620, bon + 0.2, entra="cae", hijos=[txt("£100", 310, 150, 400, bon + 0.6, 64, "tinta", "titulo")]),
@@ -339,7 +351,7 @@ rob, dosp, kin5, mit5, ofi5, bol5, tre, sue, enr, ent5, abr, pq = (W(s, 1, "robe
                                                                   W(s, 10), W(s, 11))
 g5a = [*ruta(0.0),
        medallon(CHISTERA, 1660, 640, 200, rob, etiqueta=eti(["JOHN PARISH ROBERTSON", "AGENTE DEL PERÚ · COMISIÓN: 2 %"], rob + 0.3, "izq", hasta=kin5)),
-       *dato("£616 000*", "6 % · ≈ 354 MILLONES DE SOLES DE HOY*", 900, 560, W(s, 0, "segundo"), w=900, size=64, sale=kin5),
+       *dato("£616 000*", "6 % · ≈ 354 MILLONES DE SOLES DE HOY*", 760, 820, W(s, 0, "segundo"), w=900, size=64, sale=kin5, respaldo=True),
        img(FRAGATA, 1500, 420, 240, kin5, entra="aparece", flota={"amp": 4, "vel": 0.22, "giro": 0.6}, piso=True,
            mueve=[{"en": kin5 + 0.2, "dura": 2.6, "x": 1000, "y": 200, "peso": "tenso"}])]
 g5b = [mesa(0.5)]
@@ -358,22 +370,22 @@ g5c = [pizarra(), tiza("LA BOLSA DE LONDRES", 960, 120, 1000, bol5 - 0.6, 46, al
 g5d = [mesa(),
        _libro(H5 + "libro-londres-1826.png", 0.5, 0.31, 480, 520, 300, FIN(s, 6) + 0.1, ["NOTICIAS", "SECRETAS", "DE AMÉRICA"], "LONDRES · 1826", entra="cae",
               etiqueta=eti(["JORGE JUAN Y ANTONIO DE ULLOA", "ED. DAVID BARRY · EL «DISCURSO» DE 1749"], FIN(s, 6) + 0.6, "abajo", hasta=sue)),
-       {"tipo": "caja", "x": 760, "y": 520, "w": 2, "h": 420, "color": "#8b7355", "en": FIN(s, 6) + 0.4, "entra": "aparece", "sombra": False},
-       papel("IMPAGO · 1826", 1040, 520, 260, FIN(s, 6) + 0.3, size=36, color="rojo", fuente="titulo", rot_=-4),
-       medallon(SIL_CIVIL, 1350, 440, 200, sue, etiqueta=eti(["JOSÉ J. OLMEDO", "LONDRES, 1826"], sue + 0.3, hasta=enr - 0.2), apaga=[{"en": enr - 0.3, "nivel": 0.35, "dura": 0.6}]),
-       medallon(SIL_CIVIL, 1650, 440, 200, sue + 0.2, etiqueta=eti(["JOSÉ GREGORIO PAREDES", "LONDRES, 1826"], sue + 0.5, hasta=enr - 0.2), apaga=[{"en": enr - 0.3, "nivel": 0.35, "dura": 0.6}]),
+       {"tipo": "caja", "x": 720, "y": 520, "w": 2, "h": 420, "color": "#8b7355", "en": FIN(s, 6) + 0.4, "entra": "aparece", "sombra": False},
+       papel("IMPAGO · 1826", 920, 520, 240, FIN(s, 6) + 0.3, size=36, color="rojo", fuente="titulo", rot_=-4),
+       medallon(SIL_CIVIL, 1250, 440, 200, sue, etiqueta=eti(["JOSÉ J. OLMEDO", "LONDRES, 1826"], sue + 0.3, hasta=enr - 0.2), apaga=[{"en": enr - 0.3, "nivel": 0.35, "dura": 0.6}]),
+       medallon(SIL_CIVIL, 1640, 440, 200, sue + 0.2, etiqueta=eti(["JOSÉ GREGORIO PAREDES", "LONDRES, 1826"], sue + 0.5, hasta=enr - 0.2), apaga=[{"en": enr - 0.3, "nivel": 0.35, "dura": 0.6}]),
        txt("«ACREEDORES» DEL ESTADO", 1500, 220, 800, W(s, 7, "acreedores"), 40, AMARILLO, "imprenta"),
        medallon(SIL_CIVIL, 1500, 800, 200, enr, etiqueta=eti(["JUAN MANUEL ITURREGUI", "LEGACIÓN EN LONDRES, 1827–1838"], enr + 0.3, "izq"))]
 g5e = tablero(ent5 - 1.0, (19, []), (1, [{"en": ent5 + 0.3, "n": 5, "dura": 1.6}])) + [
-       *dato("≈ £1 800 000", "QUEDÓ EN LONDRES, SIN PAGAR", 1450, 330, ent5 + 0.4, w=760, size=50),
-       txt("LONDRES CERRADA HASTA FINES DE LOS AÑOS CUARENTA", 960, 960, 1500, abr, 32, "papel", "imprenta", respaldo=True, sale=pq - 0.4)]
+       *dato("≈ £1 800 000", "QUEDÓ EN LONDRES, SIN PAGAR", 960, 400, ent5 + 0.4, w=640, size=50),
+       txt("LONDRES CERRADA HASTA FINES DE LOS AÑOS CUARENTA", 960, 1010, 1500, abr, 32, "papel", "imprenta", respaldo=True, sale=pq - 0.4)]
 s05 = {"capas": celdas(g5a, g5b, g5c, g5d, g5e)
        + grande(["¿Con qué iba a pagar?", "¿Quién iba a cobrar por arreglarla?"], pq, size=64) + [nota_soles(W(s, 0, "segundo"), bol5 - 0.6)],
        "camara": [cam(mit5 - 1.0, 1, 1.4), cam(bol5 - 0.8, 2, 1.4), cam(FIN(s, 6) - 0.2, 3, 1.4), cam(ent5 - 1.0, 4, 1.4), cam(ent5 + 0.4, 4, 2.0, 960, 560, 0.94, "pesado")],
        "sfx": [{"en": mit5 + 1.4, "nombre": "monedas", "volumen": 0.25}, {"en": bol5 + 0.4, "nombre": "golpe", "volumen": 0.35}],
        "rotulos": [rot(W(s, 0), "ficha", ["LONDRES", "ENERO DE 1825"], 0, 0, hasta=kin5 - 0.3),
-                   rot(FIN(s, 1) + 0.1, "tira", ["BOLÍVAR ESPERABA «ANSIOSAMENTE» LOS FONDOS", "40 000 LIBRAS PARA 25 000 «RIFLES» · ≈ 23 MILLONES DE SOLES DE HOY*"], 0, 0, hasta=FIN(s, 1) + 6.8),
-                   rot(kin5 + 0.4, "tira", ["SEGÚN OLMEDO Y PAREDES, KINDER SE NEGÓ A DEVOLVER LOS BONOS NO VENDIDOS", "15 DE MAYO DE 1826 · Q, p. 140, n. 30"], 0, 0, hasta=kin5 + 7.0),
+                   rot(FIN(s, 1) + 0.1, "tira", ["BOLÍVAR ESPERABA «ANSIOSAMENTE» LOS FONDOS", "40 000 LIBRAS PARA 25 000 «RIFLES»", "≈ 23 MILLONES DE SOLES DE HOY*"], 0, 0, hasta=FIN(s, 1) + 6.8),
+                   rot(kin5 + 0.4, "tira", ["SEGÚN OLMEDO Y PAREDES, KINDER SE NEGÓ", "A DEVOLVER LOS BONOS NO VENDIDOS", "15 DE MAYO DE 1826 · Q, p. 140, n. 30"], 0, 0, hasta=kin5 + 7.0),
                    rot(bol5 + 0.6, "ficha", ["IMPAGO", "1826"], 0, 0, hasta=FIN(s, 6)),
                    rot(tre + 0.8, "cita", "«los fondos del Perú que algún día han descendido a 30»", 0, 0,
                        pie="OLMEDO Y PAREDES, LONDRES, 2 DE MARZO DE 1826 · Q, p. 140, n. 30", hasta=tre + 8.0),
@@ -384,11 +396,12 @@ s = "s06"
 cue, vei, con6, wit, ses, gib, pin, qui6, pil, noc, tie, pre6, mis, ent6 = (W(s, 1, "cónsul"), W(s, 2, "veintisiete"), W(s, 3, "contrabando"), W(s, 4, "witt"),
                                                                            W(s, 5, "sesenta"), W(s, 5, "gibbs"), W(s, 6, "piña"), W(s, 6, "quinta"), W(s, 7, "piloto"),
                                                                            W(s, 8, "noche"), W(s, 9), W(s, 10, "prefecto"), W(s, 11, "mismo"), W(s, 12))
-g6a = [*vivo(CALLAO_NOCHE, cielo=H1 + "capas/cielo-lima.png", nivel=0.42, luces=[(620, 640, 120, "#ffcf7a"), (980, 660, 100, "#ffcf7a")]),
+g6a = [*vivo(CALLAO_NOCHE, nivel=0.85, luces=[(620, 640, 90, "#ffcf7a"), (980, 660, 70, "#ffcf7a")]),
        img(FRAGATA, 1350, 640, 560, 0, entra="corte", flota={"amp": 4, "vel": 0.2, "giro": 0.5}, z=0.1, piso=True, ajuste={"saturacion": 0.4, "brillo": 0.8}),
        medallon(SIL_CIVIL, 380, 330, 220, cue, z=0.05, etiqueta=eti(["CHARLES RICKETTS", "CÓNSUL BRITÁNICO EN LIMA"], cue + 0.3)),
-       img(BARRAS, 820, 760, 260, vei + 0.4, entra="cae", piso=True, z=0.12, mueve=[{"en": vei + 1.4, "dura": 1.6, "x": 1250, "y": 600, "peso": "natural"}]),
-       *dato("27 000 000 DE DÓLARES", "EN PLATA Y ORO · ≈ 3100 MILLONES DE SOLES DE HOY*", 900, 200, vei, w=1300, size=60, sale=wit - 0.3)]
+       img(BARRAS, 700, 800, 200, vei + 0.4, entra="cae", piso=True, z=0.12, sale=vei + 3.6,
+           mueve=[{"en": vei + 1.4, "dura": 1.8, "x": 1180, "y": 740, "escala": 0.6, "peso": "natural"}]),
+       *dato("27 000 000 DE DÓLARES", "EN PLATA Y ORO · ≈ 3100 MILLONES DE SOLES DE HOY*", 1000, 180, vei, w=1300, size=60, sale=wit - 0.3, respaldo=True)]
 g6b = [mesa(),
        medallon(CHISTERA, 400, 380, 230, wit, etiqueta=eti(["HEINRICH WITT", "COMERCIANTE ALEMÁN · SU DIARIO"], wit + 0.3, hasta=pin - 0.2)),
        img(DIARIO, 1000, 420, 520, wit + 0.4, entra="cae", piso=True),
@@ -398,17 +411,22 @@ g6b = [mesa(),
 g6c = [*vivo(MAR, z=-0.5, nivel=0.35),
        img(FRAGATA, 1300, 560, 600, 0, entra="corte", flota={"amp": 4, "vel": 0.2, "giro": 0.5}, piso=True, ajuste={"saturacion": 0.4, "brillo": 0.7}),
        {"tipo": "luz", "id": "fondo", "x": 1220, "y": 470, "w": 110, "color": "#ffcf7a", "en": 0, "entra": "corte", "opacidad": 0.5},
-       img(BARRAS, 400, 780, 220, noc - 0.4, entra="aparece", piso=True, mueve=[{"en": noc, "dura": 1.8, "x": 820, "y": 640, "peso": "tenso"},
-                                                                          {"en": noc + 1.8, "dura": 1.2, "x": 1180, "y": 600, "peso": "pesado"}])]
+       *([img(FAROL, 260, 760, 120, 0, entra="corte", piso=True, z=0.1)] if FAROL else []),
+       *([img(BOTE, 420, 820, 380, noc - 0.6, entra="aparece", piso=True, flota={"amp": 3, "vel": 0.3, "giro": 0.8},
+              mueve=[{"en": noc + 0.2, "dura": 3.0, "x": 1000, "y": 700, "peso": "tenso"}])] if BOTE else []),
+       img(BARRAS, 420, 790, 140, noc - 0.6, entra="aparece", mueve=[{"en": noc + 0.2, "dura": 3.0, "x": 1000, "y": 670, "peso": "tenso"},
+                                                                       {"en": noc + 3.3, "dura": 1.0, "x": 1220, "y": 560, "peso": "pesado"}], sale=noc + 4.4)]
 g6d = [mesa(),
        medallon(MEDALLON["la-fuente"], 450, 420, 280, tie, etiqueta=eti(["ANTONIO GUTIÉRREZ DE LA FUENTE", "PREFECTO DE AREQUIPA · FINES DE LOS AÑOS VEINTE"], tie + 0.6)),
        *dato("≥ 200 000 PESOS", "≈ 23 MILLONES DE SOLES DE HOY*", 1250, 300, W(s, 10, "doscientos"), w=800, size=56),
-       txt("«ESPANTOSA DILAPIDACIÓN» · LA FUENTE CONTRA RIVA-AGÜERO, 1824", 1250, 500, 900, mis, 28, CORAL, "imprenta", foco=[{"en": mis}]),
+       txt(["«ESPANTOSA DILAPIDACIÓN»", "LA FUENTE CONTRA RIVA-AGÜERO, 1824"], 1250, 500, 900, mis, 28, CORAL, "imprenta", foco=[{"en": mis}]),
+       *([img(CAJON, 1650, 880, 300, FIN(s, 11) + 0.1, entra="der", piso=True)] if CAJON else []),
        img(HOJA_LEY, 1250, 800, 300, FIN(s, 11) + 0.1, entra="cae", piso=True,
+           **({"mueve": [{"en": FIN(s, 11) + 3.6, "dura": 0.9, "x": 1650, "y": 860, "escala": 0.4, "peso": "pesado"}], "sale": FIN(s, 11) + 4.4} if CAJON else {}),
            hijos=[txt(["PENA DE MUERTE", "AL ADUANERO", "CÓMPLICE"], 150, 180, 260, FIN(s, 11) + 0.3, 28, "tinta", "imprenta", subraya=FIN(s, 11) + 0.8)])]
 s06 = {"capas": celdas(g6a, g6b, g6c, g6d) + [nota_soles(vei + 0.5, wit), nota_soles(W(s, 10, "doscientos") + 0.5)],
        "camara": [cam(wit - 0.6, 1, 1.4), cam(noc - 0.6, 2, 1.4), cam(tie - 0.4, 3, 1.6)],
-       "sfx": [{"en": noc + 1.8, "nombre": "gota", "volumen": 0.2}, {"en": FIN(s, 11) + 0.3, "nombre": "golpe", "volumen": 0.3}],
+       "sfx": [{"en": FIN(s, 11) + 4.4, "nombre": "golpe", "volumen": 0.3}],  # la carga de contrabando sube sin efecto: solo el agua (guion)
        "rotulos": [rot(0.3, "ficha", ["CALLAO", "1819–1825"], 0, 0, hasta=vei - 0.3),
                    rot(vei + 0.6, "tira", "1 PESO = 1 DÓLAR · QUIROZ, CUADRO A.3, p. 546", 0, 0, hasta=wit - 0.3),
                    rot(gib, "ficha", ["ANTONY GIBBS & SONS", "CASA INGLESA"], 0, 0, hasta=noc - 0.6),
@@ -423,11 +441,13 @@ isl, exc, nit, nov, gam, cas7, nue, fra, soc, nov7, bolv, pic, fue, vid, mil7, e
     W(s, 0, "islas"), W(s, 0, "excremento"), W(s, 1, "nitrógeno"), W(s, 2, "noviembre"), W(s, 2, "gamarra"), W(s, 2, "castilla"), W(s, 3, "nueve"),
     W(s, 4, "franceses"), W(s, 5, "socio"), W(s, 6, "noventa"), W(s, 7, "bolivia"), W(s, 8, "diplomático"), W(s, 9, "fuentes"), W(s, 10, "vidal"),
     W(s, 11, "millonario"), W(s, 12))
-g7a = [*vivo(ISLAS, z=-0.3, nivel=0.85, aves=(6, 200, 180, 16, 16)),
+g7a = [*vivo(ISLAS, cielo=H1 + "capas/cielo-lima.png", z=-0.3, nivel=0.85, aves=(6, 200, 180, 16, 16)),
        img(MAR, 960, 900, 2040, 0, entra="corte", id="fondo", sombra=False, z=-0.6, h=360, encuadre="50% 100%", deriva={"vx": 0.15}),
        txt("¿CON QUÉ IBA A PAGAR?", 500, 160, 800, 0.2, 34, AMARILLO, "imprenta", respaldo=True, mueve=[{"en": isl, "dura": 1.6, "x": 1100, "y": 420, "escala": 0.6, "peso": "natural"}],
            sale=isl + 1.6),
-       (img(FRASCO, 1500, 760, 220, nit, entra="cae", piso=True) if FRASCO else
+       *([img(HUESO, 1180, 860, 260, nit + 0.6, entra="cae", piso=True, apaga=[{"en": nit + 0.6, "nivel": 0.45, "dura": 0.01}])] if HUESO else []),
+       *([txt("N · P", 1500, 560, 300, nit + 0.3, 56, AMARILLO, "titulo", respaldo=True)] if FRASCO else []),
+       (img(FRASCO, 1500, 800, 200, nit, entra="cae", piso=True) if FRASCO else
         {"tipo": "caja", "x": 1500, "y": 780, "w": 320, "h": 120, "color": OSCURO, "en": nit, "entra": "cae", "dura": 0.35,
          "hijos": [txt("N · P", 160, 60, 300, nit + 0.1, 56, AMARILLO, "titulo")]})]
 g7b = [mesa(),
@@ -436,13 +456,13 @@ g7b = [mesa(),
        medallon(MEDALLON["castilla"], 1520, 330, 220, cas7, etiqueta=eti(["RAMÓN CASTILLA", "MINISTRO DE HACIENDA"], cas7 + 0.3, hasta=soc - 0.3)),
        txt(["AQUILES ALLIER · CARLOS BARROILHET", "M. DUTEY → QUIRÓS, ALLIER & CO."], 1520, 880, 760, fra + 0.3, 28, "papel", "imprenta", sale=nov7 - 0.2),
        # la yuxtaposición del episodio: la ficha de Quirós viaja en arco desde Londres (izquierda) al contrato de 1840
-       {"tipo": "caja", "x": -400, "y": 700, "w": 420, "h": 110, "color": "#e9dfc8", "en": fra - 0.4, "entra": "aparece", "dura": 0.3,
+       {"tipo": "caja", "x": -400, "y": 700, "w": 520, "h": 110, "color": "#e9dfc8", "en": fra - 0.4, "entra": "aparece", "dura": 0.3,
         "mueve": [{"en": soc, "dura": 1.2, "x": 300, "y": 520, "peso": "natural"}, {"en": soc + 1.2, "dura": 1.4, "x": 520, "y": 820, "peso": "pesado"}],
         "foco": [{"en": soc + 2.6}],
-        "hijos": [txt("FRANCISCO QUIRÓS (CON S)", 210, 36, 400, fra - 0.3, 28, "tinta", "imprenta"),
-                  txt("LONDRES, 1822–1825", 210, 80, 400, fra - 0.3, 24, "#6b4a2e", "mono")]},
+        "hijos": [txt("FRANCISCO QUIRÓS (CON S)", 260, 36, 500, fra - 0.3, 30, "tinta", "imprenta"),
+                  txt("LONDRES, 1822–1825", 260, 80, 500, fra - 0.3, 24, "#6b4a2e", "mono")]},
        txt("LIMA, 1840", 960, 820, 400, soc + 2.6, 34, AMARILLO, "imprenta", foco=[{"en": soc + 2.6}]),
-       *dato("90 000 PESOS", "(18 000 LIBRAS) · 9 AÑOS · ≈ 10 MILLONES DE SOLES DE HOY*", 960, 190, nov7, w=1300, size=56, sale=pic - 0.4)]
+       *dato("90 000 PESOS", ["(18 000 LIBRAS) · 9 AÑOS", "≈ 10 MILLONES DE SOLES DE HOY*"], 1450, 840, nov7, w=760, size=56, sale=pic - 0.4)]
 g7c = [mesa(),
        medallon(SIL_CIVIL, 420, 400, 240, pic, etiqueta=eti(["J. C. PICKETT", "DIPLOMÁTICO DE EE. UU. · LIMA, 27 DE NOV. DE 1841"], pic + 0.3, hasta=fue - 0.2)),
        *dato("≥ 50 %", "GANANCIA NETA EN INGLATERRA", 1300, 400, W(s, 8, "cincuenta"), w=700, size=90, sale=fue - 0.2),
@@ -450,9 +470,9 @@ g7c = [mesa(),
 g7d = [mesa(0.45),
        medallon(CHISTERA, 420, 420, 240, 0, entra="corte", apaga=[{"en": 0, "nivel": 0.4, "dura": 0.01}]),
        txt(["THOMAS KINDER", "LONDRES, 1822"], 420, 640, 500, 0, 30, "papel", "imprenta"),
-       img(ISLAS, 1450, 420, 700, 0, entra="corte", sombra=False),
-       img(CONTRATO, 1450, 800, 220, 0, entra="corte", piso=True),
-       txt(["EL GUANO", "LIMA, 1840"], 1450, 960, 500, 0, 30, AMARILLO, "imprenta"),
+       img(ISLAS, 1450, 380, 700, 0, entra="corte", sombra=False),
+       img(CONTRATO, 1450, 740, 180, 0, entra="corte", piso=True),
+       txt(["EL GUANO", "LIMA, 1840"], 1450, 930, 500, 0, 30, AMARILLO, "imprenta"),
        {"tipo": "flecha", "puntos": [[620, 520], [960, 360], [1200, 520]], "en": ent7 + 0.6, "dura": 1.4, "color": "ocre", "grosor": 3, "punteada": True}]
 s07 = {"capas": celdas(g7a, g7b, g7c, g7d) + [nota_soles(nov7 + 0.5, pic - 0.4)],
        "camara": [cam(0.3, 0, 9.0, 1060, 520, 1.12, "solemne"), cam(nov - 0.6, 1, 1.4), cam(pic - 0.6, 2, 1.4), cam(ent7 - 0.3, 3, 1.6)],
@@ -474,7 +494,7 @@ due, con8, com, ade8, uno, sob, gib8, inc, cla, qui8, viz, may, ent8 = (W(s, 1, 
                                                                        W(s, 8, "diplomático"), W(s, 9, "quinta"), W(s, 10, "vizcarra"), W(s, 11), W(s, 12))
 CAJA_T = {"tipo": "caja", "color": "#2c3a33", "entra": "aparece", "dura": 0.4, "sombra": False}
 g8a = [pizarra(),
-       tiza(["ESTADO", "(DUEÑO)"], 330, 300, 460, due, 44, alinea="centro", foco=[{"en": due, "hasta": con8}]),
+       tiza(["ESTADO", "(DUEÑO)"], 330, 300, 460, W(s, 0, "estado"), 44, alinea="centro", foco=[{"en": due, "hasta": con8}]),
        {"tipo": "flecha", "puntos": [[560, 360], [740, 360]], "en": con8, "dura": 0.5, "color": "tiza", "grosor": 4},
        tiza(["CONSIGNATARIO", "VENDE Y COBRA COMISIÓN"], 960, 300, 620, con8, 40, alinea="centro", foco=[{"en": con8, "hasta": ade8}]),
        {"tipo": "flecha", "puntos": [[1200, 360], [1380, 360]], "en": com, "dura": 0.5, "color": "tiza", "grosor": 4},
@@ -485,7 +505,7 @@ g8a = [pizarra(),
        {"tipo": "flecha", "puntos": [[1100, 480], [1300, 620], [1500, 660]], "en": sob, "dura": 0.6, "color": CORAL, "grosor": 4},
        tiza("FUNCIONARIOS", 1560, 680, 500, sob + 0.3, 38, alinea="centro")]
 g8b = [mesa(),
-       img(DIARIO, 1500, 380, 360, gib8 + 0.4, entra="der", piso=True, apaga=[{"en": gib8 + 0.4, "nivel": 0.6, "dura": 0.01}],
+       img(DIARIO, 1500, 380, 360, gib8 + 0.4, entra="der", piso=True, sale=cla, apaga=[{"en": gib8 + 0.4, "nivel": 0.6, "dura": 0.01}],
            etiqueta=eti("EL DIARIO DE WITT, 1825", gib8 + 0.8, "abajo", hasta=cla - 0.3)),
        medallon(SIL_CIVIL, 420, 420, 240, cla, etiqueta=eti(["JOHN RANDOLPH CLAY", "DIPLOMÁTICO DE EE. UU. · LIMA, 11 DE ENERO DE 1848"], cla + 0.3, hasta=viz - 0.3)),
        {"tipo": "barra", "x": 1250, "y": 560, "w": 900, "h": 60, "valor": 25, "llena": W(s, 8, "porción"), "en": cla + 0.8, "color": AMARILLO, "fondo": "#5a4636", "sale": viz - 0.3,
@@ -497,11 +517,11 @@ s08 = {"capas": celdas(g8a, g8b),
        "camara": [cam(gib8 - 0.6, 1, 1.4), cam(ent8 - 0.4, 0, 1.6)],
        "sfx": [{"en": e + 0.1, "nombre": "tic", "volumen": 0.25} for e in (due, con8, com, ade8)],
        "rotulos": [rot(gib8, "ficha", ["ANTONY GIBBS & SONS", "CONSIGNATARIO PRINCIPAL · 1842–1861"], 0, 0, hasta=cla - 0.3),
-                   rot(FIN(s, 6) + 0.1, "tira", ["1846: EL GOBIERNO ORDENA INVESTIGAR SUS COMISIONES · Q, p. 168", "MONTANÉ & CO., SOCIO DE GIBBS EN EL GUANO · V, n. 42"], 0, 0, hasta=cla - 0.3),
+                   rot(FIN(s, 6) + 0.1, "tira", ["1846: EL GOBIERNO ORDENA INVESTIGAR", "SUS COMISIONES · Q, p. 168", "MONTANÉ & CO., SOCIO DE GIBBS · V, n. 42"], 0, 0, hasta=cla - 0.3),
                    rot(cla + 1.4, "cita", "«Las condiciones de este contrato son tan extraordinarias…»", 0, 0, pie="CLAY · PRÉSTAMO DE 850 000 DÓLARES DE GIBBS Y MONTANÉ · Q, p. 167", hasta=cla + 9.0),
                    rot(qui8 + 0.6, "tira", "«UN DESCUENTO DE ALREDEDOR DE 80 POR CIENTO DEL VALOR NOMINAL»", 0, 0, hasta=viz - 0.3),
                    rot(viz, "ficha", ["CATALINA VIZCARRA", "INVESTIGADORA · ECONOMÍA (PUCP), 2011"], 0, 0, hasta=ent8 - 0.4),
-                   rot(may + 0.6, "tira", "CUBRIERON «UN DÉCIMO DE LOS REQUERIMIENTOS PRESUPUESTARIOS» · V, p. 23", 0, 0, hasta=may + 4.9)]}
+                   rot(may + 0.6, "tira", ["CUBRIERON «UN DÉCIMO DE LOS", "REQUERIMIENTOS PRESUPUESTARIOS» · V, p. 23"], 0, 0, hasta=may + 4.9)]}
 
 # ───────── s09 · El arreglo de 1849, la cuenta y el balance ─────────
 s = "s09"
@@ -513,23 +533,24 @@ g9a = [*ruta(0.0, corte=0.0, cose=fir + 0.2),
        papel(["DECRETO · ENERO DE 1842", "LA MITAD DEL GUANO", "PARA LOS BONISTAS"], 420, 300, 300, 0.4, size=24, tacha=vie + 0.6),
        medallon(MEDALLON["castilla"], 960, 820, 220, cas9, etiqueta=eti(["RAMÓN CASTILLA", "PRESIDENTE · 1845–1851"], cas9 + 0.3, "der", hasta=mit9))]
 g9b = tablero(mit9 - 1.0, (19, []), (5, [{"en": tre9, "n": 10, "dura": 2.0}])) + [
-       txt("LO PRESTADO: £1 816 000", 1450, 880, 600, tre9 - 0.2, 28, "ocre", "imprenta"),
-       txt(["BONOS ACTIVOS (EL PRINCIPAL): £1 759 100", "BONOS PASIVOS (INTERESES ATRASADOS): £1 854 700"], 960, 300, 1100, tre9 + 0.6, 28, "papel", "imprenta", sale=cas_ - 0.4),
-       *dato("TOTAL: £3 613 800", "CASI EL DOBLE DE LO PRESTADO", 960, 980 - 90, tre9 + 1.6, w=1000, size=46, sale=cas_ - 0.4)]
+       {"tipo": "caja", "x": 960, "y": 560, "w": 660, "h": 330, "color": OSCURO, "en": tre9, "entra": "cae", "dura": 0.4, "sale": cas_ - 0.4,
+        "hijos": [txt(["PRINCIPAL: £1 759 100", "INTERESES ATRASADOS: £1 854 700"], 330, 70, 640, tre9 + 0.4, 28, "papel", "imprenta"),
+                  txt("TOTAL: £3 613 800", 330, 175, 640, tre9 + 1.4, 48, AMARILLO, "titulo"),
+                  txt(["CASI EL DOBLE DE LO PRESTADO", "(£1 816 000)"], 330, 265, 640, tre9 + 2.0, 28, "ocre", "imprenta")]}]
 g9c = [mesa(),
-       img(CARTA_MURRIETA, 1300, 540, 380, cas_, entra="cae", piso=True,
+       img(CARTA_MURRIETA, 1300, 480, 360, cas_, entra="cae", piso=True,
            hijos=[txt("«PREMIO»", 190, 300, 340, pre9, 52, "rojo", "libro", peso="solemne", dura=0.8)],
-           etiqueta=eti(["CRISTÓBAL DE MURRIETA & CO.", "«DE DUDOSO PRESTIGIO» · Q, p. 178"], cas_ + 0.4, "izq", hasta=dup + 0.6)),
+           etiqueta=eti(["CRISTÓBAL DE MURRIETA & CO.", "«DE DUDOSO PRESTIGIO» · Q, p. 178"], cas_ + 0.4, "abajo", hasta=dup + 0.6)),
        txt(["COMISIONADOS:", "JOAQUÍN JOSÉ DE OSMA", "FELIPE BARREDA", "ASISTIDOS POR FRANCISCO DE RIVERO"], 520, 520, 700, cas_ + 0.8, 32, "papel", "imprenta")]
 BASE_X0, ESCALA = 360, 85  # barras de la cuenta: 10 = gasto del Estado (850 px)
 g9d = [pizarra(), tiza("LA CUENTA · CUADRO A.7, p. 551", 960, 110, 1300, cue9, 40, alinea="centro"),
        {"tipo": "caja", "x": BASE_X0 + 10 * ESCALA, "y": 470, "w": 4, "h": 420, "color": "tiza", "en": cue9 + 0.6, "entra": "aparece", "sombra": False},
        txt("GASTO DEL ESTADO = 10", BASE_X0 + 10 * ESCALA, 230, 600, cue9 + 0.8, 30, "papel", "imprenta"),
        {"tipo": "barra", "x": BASE_X0 + 4 * ESCALA / 2, "y": 380, "w": 4 * ESCALA, "h": 70, "valor": 100, "llena": col9 + 0.4, "en": col9, "color": AMARILLO, "fondo": "#2c3a33"},
-       txt("COLONIA TARDÍA, 1810–1820: 4", BASE_X0, 320, 700, col9 + 0.3, 30, "papel", "imprenta", alinea="izquierda"),
+       txt("COLONIA TARDÍA, 1810–1820: 4", BASE_X0 + 350, 320, 700, col9 + 0.3, 30, "papel", "imprenta", alinea="izquierda"),
        {"tipo": "barra", "x": BASE_X0 + 14 * ESCALA / 2, "y": 570, "w": 14 * ESCALA, "h": 70, "valor": 100, "llena": ind9 + 1.2, "en": ind9, "color": CORAL, "fondo": "#2c3a33"},
-       txt("INDEPENDENCIA TEMPRANA, 1821–1829: 14", BASE_X0, 510, 900, ind9 + 0.3, 30, "papel", "imprenta", alinea="izquierda"),
-       tiza("INCLUYE COSTOS INDIRECTOS: CONTRABANDO E INVERSIÓN PERDIDA", 960, 660, 1600, pas, 32, alinea="centro"),
+       txt("INDEPENDENCIA TEMPRANA, 1821–1829: 14", BASE_X0 + 450, 510, 900, ind9 + 0.3, 30, "papel", "imprenta", alinea="izquierda"),
+       tiza("INCLUYE COSTOS INDIRECTOS: CONTRABANDO E INVERSIÓN PERDIDA", 960, 720, 1600, pas, 32, alinea="centro"),
        txt("CUADRO A.3 · MILLONES DE PESOS POR DÉCADA: 1820–1829: 27 · 1830–1839: 22 · 1840–1849: 25", 960, 900, 1700, pas + 2.0, 28, "ocre", "mono")]
 FILAS = [("OFICIALES PREMIADOS", "NINGUNO REGISTRADO", alg + 0.8), ("KINDER", "SIN PLEITO EN 1826 («UN MAL MAYOR»)", alg + 1.6),
          ("LA FUENTE", "DESTITUIDO EN 1831 → MINISTRO DE HACIENDA EN 1843", lf9), ("ADUANEROS", "«RARA VEZ»", FIN(s, 15) + 0.1),
@@ -538,12 +559,12 @@ g9e = [pizarra(), tiza("CASO", 520, 110, 600, alg, 44, alinea="centro"), tiza("C
        {"tipo": "caja", "x": 960, "y": 520, "w": 3, "h": 760, "color": "tiza", "en": alg, "entra": "aparece", "sombra": False}]
 for k, (caso, cast, en) in enumerate(FILAS):
     g9e += [tiza(caso, 520, 210 + k * 105, 760, en, 32, alinea="centro", foco=[{"en": en, "hasta": en + 1.6}]),
-            tiza(cast, 1360, 210 + k * 105, 900, en + 0.4, 28, alinea="centro")]
+            tiza(cast, 1420, 210 + k * 105, 860, en + 0.4, 28, alinea="centro")]
 g9e += [{"tipo": "caja", "x": 960, "y": 770, "w": 1600, "h": 3, "color": "ocre", "en": exc9, "entra": "izq", "dura": 0.5, "sombra": False},
         txt("LA MAR", 520, 840, 600, lam, 40, AMARILLO, "imprenta"),
         txt(["DEVOLVIÓ OCUCAJE · «UNA ACCIÓN CORRECTA", "IGNORADA POR OTROS LÍDERES REPUBLICANOS»"], 1360, 850, 900, lam + 0.5, 28, AMARILLO, "imprenta")]
 g9f = tablero(lon9 - 1.0, (19, []), (10, [])) + [
-       papel("ARREGLADO · 1849", 1450, 300, 300, lon9 + 0.2, size=32, color="#6b4a2e", fuente="titulo", entra="crece", rot_=-5),
+       papel("ARREGLADO · 1849", 1450, 640, 240, lon9 + 0.2, size=30, color="#6b4a2e", fuente="titulo", entra="crece", rot_=-5),
        img(ISLAS, 960, 180, 420, gua9 - 0.6, entra="aparece", sombra=False),
        {"tipo": "flecha", "puntos": [[860, 260], [700, 330], [620, 420]], "en": gua9, "dura": 1.6, "color": "ocre", "grosor": 4, "punteada": True, "punta": False, "peso": "solemne"}]
 s09 = {"capas": celdas(g9a, g9b, g9c, g9d, g9e, g9f)
@@ -553,15 +574,15 @@ s09 = {"capas": celdas(g9a, g9b, g9c, g9d, g9e, g9f)
        "camara": [cam(mit9 - 1.0, 1, 1.4), cam(cas_ - 0.6, 2, 1.4), cam(cue9 - 0.6, 3, 1.4), cam(alg - 0.5, 4, 1.4), cam(lon9 - 1.0, 5, 1.6)],
        "sfx": [{"en": fir + 0.4, "nombre": "pluma", "volumen": 0.3}, {"en": pre9 + 0.2, "nombre": "sello", "volumen": 0.3},
                *[{"en": en + 0.1, "nombre": "lapiz", "volumen": 0.18} for *_, en in FILAS], {"en": lon9 + 0.3, "nombre": "sello", "volumen": 0.35}],
-       "rotulos": [rot(vie + 0.6, "tira", "«EL DECRETO NUNCA FUE CUMPLIDO» · V, p. 22, n. 22", 0, 0, hasta=vie + 3.8),
+       "rotulos": [rot(vie + 0.6, "tira", ["«EL DECRETO NUNCA FUE CUMPLIDO»", "V, p. 22, n. 22"], 0, 0, hasta=vie + 3.8),
                    rot(cas9 + 1.2, "ficha", ["DOS COMISIONADOS", "NOMBRADOS EN DICIEMBRE DE 1848 · Q, p. 178"], 0, 0, hasta=mit9 - 1.0),
                    rot(cas9 + 0.6, "cita", "«revivir el crédito que la República perdió en Europa»", 0, 0,
                        pie="CASTILLA, SEGÚN V, pp. 22–23", hasta=cas9 + 5.6),
                    rot(fir, "ficha", ["LONDRES", "31 DE ENERO DE 1849"], 0, 0, hasta=mit9 - 1.0),
                    rot(mit9, "tira", "LA MITAD DEL GUANO VENDIDO EN GRAN BRETAÑA → BONISTAS", 0, 0, hasta=tre9 + 1.4),
                    rot(dup + 0.8, "tira", ["SEGÚN MENDIBURU, EN 1871: LOS TOMARON «A 33 Y LOS VENDIERON A 108»", "ACUSACIÓN DE UN RIVAL · Q, p. 179, n. 138"], 0, 0, hasta=dup + 7.4),
-                   rot(pec, "tira", "PECULADO = ROBAR FONDOS PÚBLICOS A SU CARGO", 0, 0, hasta=exc9 - 0.2),
-                   rot(FIN(s, 13), "tira", "LA FUENTE: «SE SOSPECHABA» QUE HUYÓ CON 23 000 DÓLARES, 1843 · Q, p. 158", 0, 0, hasta=exc9 - 0.2)]}
+                   rot(pec, "tira", "PECULADO = ROBAR FONDOS PÚBLICOS A SU CARGO", 0, 0, hasta=FIN(s, 14) + 0.5),
+                   rot(FIN(s, 14) + 0.6, "tira", ["LA FUENTE, 1843: «SE SOSPECHABA»", "QUE HUYÓ CON 23 000 DÓLARES · Q, p. 158"], 0, 0, hasta=FIN(s, 14) + 5.0)]}
 
 # ───────── el video ─────────
 ESC = [
@@ -586,6 +607,9 @@ AJ_G3 = {"brillo": 1.0, "contraste": 0.97, "saturacion": 0.86, "tono": -4, "sepi
 escenas = []
 for sid, sec, props, intens, cambio in ESC:
     ajustar_fuentes(props["capas"], G3, AJ_G3)
+    for r in props.get("rotulos", []):
+        if r["forma"] == "cita":
+            r["x"], r["ancho"] = 960, 1500
     a_carriles(props.get("rotulos", []), V.dur(sid) + 5)
     props.setdefault("camara", [])
     props.setdefault("fondo", "#1c1b19")
@@ -600,6 +624,13 @@ def revisar_rotulos(sid, rotulos, fin):
         juntos = [o for o in abajo if o is not r and o["en"] < b and o.get("hasta", fin) > a and o["en"] <= a]
         if len(juntos) >= 2:
             print(f"  ! {sid}: tres rótulos a la vez en {a:.1f} s: {r['texto']}")
+    def ancho(r):
+        lin = r["texto"] if isinstance(r["texto"], list) else [r["texto"]]
+        return max(len(x) for x in lin) * (17.5 if r["forma"] == "tira" else 18.5) + 60
+    for i, r in enumerate(abajo):
+        for o in abajo[i + 1:]:
+            if o["en"] < r.get("hasta", fin) and o.get("hasta", fin) > r["en"] and ancho(r) + ancho(o) > 1700:
+                print(f"  ! {sid}: dos rótulos largos a la vez ({r['en']:.1f} s y {o['en']:.1f} s): {str(r['texto'])[:30]} / {str(o['texto'])[:30]}")
     for r in rotulos:
         n = sum(len(x) for x in (r["texto"] if isinstance(r["texto"], list) else [r["texto"]]))
         if r.get("hasta", fin) - r["en"] < n / 17 - 0.05:

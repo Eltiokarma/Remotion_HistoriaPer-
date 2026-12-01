@@ -1,8 +1,4 @@
 {
- "medallon-silueta-civil-1830-chistera": {
-  "sustituto": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
-  "nota": "silueta de banquero o comerciante británico"
- },
  "medallon-san-martin": {
   "sustituto": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-mariscal.png",
   "nota": "retrato redibujado de dominio público; mientras, silueta sin cara"
@@ -19,16 +15,8 @@
   "sustituto": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
   "nota": "retrato redibujado de dominio público; mientras, silueta sin cara"
  },
- "medallon-garcia-del-rio": {
-  "sustituto": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
-  "nota": "retrato redibujado de dominio público; mientras, silueta sin cara"
- },
  "medallon-paroissien": {
   "sustituto": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
-  "nota": "retrato redibujado de dominio público; mientras, silueta sin cara"
- },
- "medallon-riva-aguero": {
-  "sustituto": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
   "nota": "retrato redibujado de dominio público; mientras, silueta sin cara"
  },
  "medallon-la-fuente": {
@@ -38,57 +26,5 @@
  "medallon-gamarra": {
   "sustituto": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-mariscal.png",
   "nota": "retrato redibujado de dominio público; mientras, silueta sin cara"
- },
- "obj-27-moneda-plata": {
-  "sustituto": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
-  "nota": "la moneda sola; mientras, el puñado"
- },
- "obj-26-legajo-atado": {
-  "sustituto": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-17-informe-junta.png",
-  "nota": ""
- },
- "obj-51-fajo-billetes": {
-  "sustituto": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-21-vale-reverso.png",
-  "nota": ""
- },
- "obj-31-balanza": {
-  "sustituto": null,
-  "nota": "sin balanza: la equivalencia va escrita"
- },
- "obj-49-caliz-candelero": {
-  "sustituto": null,
-  "nota": "sin cáliz: la plata de las iglesias va escrita"
- },
- "obj-52-fragata-guerra": {
-  "sustituto": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png",
-  "nota": "barco de la galería del Ep. 3, sin bandera"
- },
- "obj-53-bote-remos": {
-  "sustituto": null,
-  "nota": "sin bote: la carga viaja sola al barco"
- },
- "obj-54-frasco-laboratorio": {
-  "sustituto": null,
-  "nota": "sin frasco: N y P escritos"
- },
- "obj-61-letrero-se-vende": {
-  "sustituto": null,
-  "nota": "sin letrero: caja de papel con «SE VENDE»"
- },
- "obj-59-farol": {
-  "sustituto": null,
-  "nota": "sin farol: luces que respiran"
- },
- "obj-29-barra-plata": {
-  "sustituto": "videos/001-el-hombre/imagenes/higgsfield/obj-barras-plata.png",
-  "nota": ""
- },
- "obj-30-plata-pina": {
-  "sustituto": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-plata-pina.png",
-  "nota": ""
- },
- "fondo-callao-noche": {
-  "sustituto": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/callao-puerto.png",
-  "nota": "el Callao de día del Ep. 1, apagado como noche"
  }
 }

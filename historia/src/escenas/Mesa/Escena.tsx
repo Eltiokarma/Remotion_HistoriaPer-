@@ -1,5 +1,5 @@
 import { Fragment, type CSSProperties } from 'react';
-import { AbsoluteFill, Img, staticFile, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Img, Loop, OffthreadVideo, Sequence, staticFile, useCurrentFrame } from 'remotion';
 import type { z } from 'zod';
 import { Pizarra } from '../../components/atmosfera/Pizarra';
 import { Sfx } from '../../components/audio/Sfx';
@@ -128,9 +128,9 @@ const AguaViva: React.FC<{ id: string; t: number; w: number; h: number; bandas: 
           x={-d - 40} y={b.y0 - pad} width={w + 80} height={b.y1 - b.y0 + 2 * pad} result="ruido1" />
         <feMerge result="ruido"><feMergeNode in="gris" /><feMergeNode in="ruido1" /></feMerge>
         <feFlood floodColor="#000" result="negro" />
-        <feFlood floodColor="#fff" x={-d - 40} y={b.y0} width={w + 80} height={b.y1 - b.y0} result="blanco" />
+        <feFlood floodColor="#fff" x={b.x0 === undefined ? -d - 40 : b.x0 - d} y={b.y0} width={b.x0 === undefined ? w + 80 : (b.x1 ?? w) - b.x0} height={b.y1 - b.y0} result="blanco" />
         <feMerge result="banda0"><feMergeNode in="negro" /><feMergeNode in="blanco" /></feMerge>
-        <feGaussianBlur in="banda0" stdDeviation={`0 ${b.suave}`} result="banda" />
+        <feGaussianBlur in="banda0" stdDeviation={`${b.x0 === undefined ? 0 : b.suave} ${b.suave}`} result="banda" />
         <feComposite in="ruido" in2="banda" operator="arithmetic" k1={1} k2={0} k3={-0.5} k4={0.5} result="mapa" />
         <feDisplacementMap in="SourceGraphic" in2="mapa" scale={fuerza} xChannelSelector="R" yChannelSelector="G" />
       </filter>
@@ -220,8 +220,25 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   // `compartido/…` es la biblioteca común; `videos/<otro>/…`, el material de otro episodio; lo demás, de este video
   const src = (r: string) => (r.startsWith('compartido/') ? compartido(r.slice('compartido/'.length)) : r.startsWith('videos/') ? staticFile(r) : delVideo(videoId, r));
 
+  // una franja con su propio mundo: los hijos no se salen de la caja (la etiqueta, sí)
+  const adentro = c.recorta ? <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', borderRadius: 'inherit' }}>{hijos}</div> : hijos;
   if (c.tipo === 'velo' || c.tipo === 'caja') {
-    return <div style={{ ...base, ...(c.tipo === 'velo' ? { width: c.w > 1920 ? c.w : 1920 * 1.2, height: 1080 * 1.2 } : { height: c.h ?? 200, borderRadius: 4 }), background: colorDe(c.color, pal) }}>{hijos}{etiqueta}</div>;
+    return <div style={{ ...base, ...(c.tipo === 'velo' ? { width: c.w > 1920 ? c.w : 1920 * 1.2, height: 1080 * 1.2 } : { height: c.h ?? 200, borderRadius: 4 }), background: colorDe(c.color, pal) }}>{adentro}{etiqueta}</div>;
+  }
+  if (c.tipo === 'video') {
+    // el clip arranca en su `en` y se repite cada `bucle` segundos (el archivo ya viene cerrado en bucle, sin salto)
+    const largo = Math.max(1, Math.round((c.bucle ?? 5) * fps));
+    return (
+      <div style={{ ...base, height: c.h, overflow: 'hidden' }}>
+        <Sequence from={Math.round(c.en * fps)} layout="none">
+          <Loop durationInFrames={largo} layout="none">
+            <OffthreadVideo src={src(c.src)} muted style={{ width: c.w, height: c.h, display: 'block', objectFit: 'cover', objectPosition: c.encuadre }} />
+          </Loop>
+        </Sequence>
+        {adentro}
+        {etiqueta}
+      </div>
+    );
   }
   if (c.tipo === 'pizarra') {
     return <div style={{ ...base, width: 1920, height: 1080 }}><Pizarra />{hijos}</div>;

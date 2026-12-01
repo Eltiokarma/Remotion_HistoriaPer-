@@ -191,65 +191,71 @@ s03 = {"capas": g3, "camara": [{"en": W(s, 0), "dura": 14.0, "x": 1040, "y": 560
                    rot(afi, "ficha", "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO", 110, 110, hasta=W(s, 4) - 0.2, size=22)]}
 
 # ───────── s04 · Braudel: tres velocidades, una sobre otra ─────────
-# P7 (Gerson, 1 dic. 2026: «que calce bien, que se vea el movimiento del agua»). Antes eran tres franjas de tres imágenes
-# sin relación (el mar, Lima, los Andes) que solo se corrían de lado. Ahora es la imagen de Braudel: un solo corte del mar
-# (Higgsfield, bg-mar-corte.png). Cada capa despierta con su palabra medida en la toma y se mueve a su velocidad: la
-# superficie rápida y nerviosa (dos ruidos que corren en sentidos contrarios), la corriente media lenta, el fondo casi
-# quieto (solo un sedimento que apenas deriva). La cámara no se mueve: lo que se mueve es el agua.
+# P8 (Gerson, 1 dic. 2026: «Yo nunca dije que lo de Braudel iba a ser un corte del mar. Tiene que mantenerse como lo que
+# estaba. Pero se necesita que cada uno de esos tres segmentos tengan vida y movimiento»). Vuelven las tres franjas del P6
+# (el mar, la calle de Lima, los andenes), con sus rótulos, y cada franja es una ventana a su propio mundo que vive a su
+# velocidad, sin mover la cámara: el mar con olas de verdad (un clip de Higgsfield hecho de la misma pintura, cerrado en
+# bucle), la calle con gente y mulas que cruzan despacio y nubes que pasan, los andenes casi quietos (sombras de nubes que
+# apenas se corren y el brillo del río). Cada franja se enciende y despierta con su palabra, medida en la toma (P7).
 s = "s04"
 c1, c2, c3 = P(s, "arriba"), P(s, "debajo"), P(s, "fondo")
 e1, e2, e3 = P(s, "acontecimientos"), P(s, "economía"), P(s, "tierra")
 vel_en = P(s, "velocidad")
 pal = P(s, "larga", 1)
 gobs = P(s, "hay")
-OSC = "rgba(14,11,8,0.66)"
-OSC2 = "rgba(14,11,8,0.45)"
+BW, BH = 1700, 300  # cada franja, como en el P6
+FIN4 = V.dur(s) + 3.5  # hasta dónde dura un movimiento lento: toda la escena con su cola (3,0 s) y un margen
+M5 = "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/"
 
 
-def sombra_franja(y, h, en, sale=None, color=OSC, entra="corte", dura=0.6):
-    """Velo sobre una franja (no es una máscara: es una tela oscura encima); se retira cuando la voz nombra la capa."""
-    grad = f"linear-gradient(to bottom, transparent 0%, {color} 10%, {color} 90%, transparent 100%)"
-    c = {"tipo": "caja", "x": 960, "y": y, "w": 1960, "h": h, "color": grad, "en": en, "entra": entra, "dura": dura, "sombra": False}
-    if sale is not None:
-        c["sale"] = round(sale, 2)
-    return c
+def franja(y, en, nombre, hijos, extra_apaga=()):
+    """Una franja del P6: una caja que recorta su mundo; apagada desde el comienzo, se enciende cuando la voz la nombra."""
+    ap = [{"en": 0, "nivel": 0.45, "dura": 0.01}, {"en": en, "nivel": 1, "dura": 0.6}, {"en": en + 4.2, "nivel": 0.6, "dura": 0.8}, *extra_apaga]
+    return {"tipo": "caja", "x": 960, "y": y, "w": BW, "h": BH, "color": "#14110e", "en": 0.4, "entra": "aparece", "dura": 0.8, "sombra": True,
+            "recorta": True, "apaga": ap, "hijos": hijos, "etiqueta": eti(nombre, en + 0.0, "der", hasta=pal - 0.4, size=28, margen=-1680)}
 
 
-def rotulo_capa(y, en, texto):
-    return {"tipo": "caja", "x": 1820, "y": y, "w": 4, "h": 4, "color": "#00000000", "en": en, "sombra": False,
-            "etiqueta": eti(texto, en, "izq", hasta=pal - 0.4, size=26, margen=0)}
+def cruza(src, w, y, x0, x1, en, dura, **kw):
+    """Una figura recortada que cruza la franja de lado a lado, despacio (arranca y frena suave: peso `natural`)."""
+    return img(src, x0, y, w, en, entra="corte", sombra=False, mueve=[{"en": en, "dura": dura, "x": x1, "peso": "natural"}], **kw)
 
 
-SUP, COL = (150, 312), (318, 724)  # la superficie y la columna de agua, en px de la imagen (1980 × 1080)
+# 1 · el mar (rápido): la misma pintura del P6, y encima el clip con las olas, que despierta con «Arriba»
+mar = [img(H + "bg-mar-panoramico.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 85%", sombra=False, entra="corte"),
+       {"tipo": "video", "src": H + "mar-olas-bucle.mp4", "x": BW / 2, "y": BH / 2, "w": BW, "h": BH, "encuadre": "50% 85%", "bucle": 5.0,
+        "en": round(c1 - 0.2, 2), "entra": "aparece", "dura": 0.7, "sombra": False}]
+# 2 · la calle de Lima (lento): el cielo y las nubes detrás corren despacio; la gente y las mulas cruzan a paso de calle;
+#     la luz baja y vuelve, apenas, como si pasara una nube
+lima = [{"tipo": "imagen", "src": H + "capas/cielo-lima.png", "x": 1200, "y": 160, "w": 2400, "en": 0, "entra": "corte", "sombra": False,
+         "mueve": [{"en": c2, "dura": FIN4 - c2, "x": 1200 - 9 * (FIN4 - c2), "peso": "natural"}]},  # sus nubes pintadas pasan (las «nubes sueltas» se descartaron por caricatura)
+        {"tipo": "imagen", "src": H + "capas/lima-calles.png", "x": BW / 2, "y": -19, "w": BW, "en": 0, "entra": "corte", "sombra": False,
+         "apaga": [{"en": c2 + 9, "nivel": 0.86, "dura": 5}, {"en": c2 + 17, "nivel": 1, "dura": 6}]},
+        cruza(M5 + "fig-mitayos.png", 271, 207, -160, 1860, c2 + 0.3, 38.0, piso=True),
+        cruza(M5 + "obj-mulas.png", 278, 228, 1880, -180, c2 + 7.0, 42.0, piso=True)]
+# 3 · los andenes (casi no se mueve): la pintura quieta; solo pasan sombras de nubes, muy lento, y brilla el río
+SOMBRA = "radial-gradient(ellipse at center, rgba(22,15,8,0.5) 0%, rgba(22,15,8,0.28) 42%, rgba(22,15,8,0) 70%)"
+andes = [{**img(H + "bg-andes.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 55%", sombra=False, entra="corte"),
+          "agua": [{"y0": 120, "y1": 300, "x0": 950, "x1": 1700, "vx": -6, "fuerza": 3, "frec": [0.03, 0.09], "octavas": 1, "suave": 12, "en": c3, "dura": 2.0, "semilla": 4}]},
+         *[{"tipo": "caja", "x": x, "y": y, "w": 760, "h": 260, "color": SOMBRA, "en": c3, "entra": "aparece", "dura": 2.0, "sombra": False,
+            "mueve": [{"en": c3, "dura": FIN4 - c3, "x": x + 3 * (FIN4 - c3), "peso": "natural"}]} for x, y in [(260, 110), (1180, 210)]]]
+
 g4 = [velo("#1a1612"),
-      {"tipo": "imagen", "src": H + "bg-mar-corte.png", "x": 960, "y": 540, "w": 1980, "h": 1080, "en": 0.4, "entra": "aparece", "dura": 1.0, "sombra": False,
-       "agua": [{"y0": SUP[0], "y1": SUP[1], "vx": 110, "fuerza": 18, "frec": [0.007, 0.022], "octavas": 2, "suave": 10, "en": c1, "dura": 1.0, "semilla": 3},
-                {"y0": SUP[0], "y1": SUP[1], "vx": -75, "fuerza": 12, "frec": [0.012, 0.03], "octavas": 2, "suave": 10, "en": c1, "dura": 1.0, "semilla": 9},
-                {"y0": COL[0], "y1": COL[1], "vx": 18, "fuerza": 44, "frec": [0.0015, 0.005], "octavas": 1, "suave": 40, "en": c2, "dura": 2.0, "semilla": 5}]},
-      # lo que flota: espuma veloz arriba, motas lentas en la corriente, sedimento casi quieto abajo (se lee la rapidez)
-      {"tipo": "particulas", "x": 960, "y": 236, "w": 1930, "h": 120, "n": 40, "vel": 140, "size": 4.5, "estela": 0.2, "color": "#f4efe2", "opacidad": 0.8,
-       "en": c1, "dura": 0.8, "semilla": 21},
-      {"tipo": "particulas", "x": 960, "y": 520, "w": 1930, "h": 380, "n": 60, "vel": 18, "size": 6, "estela": 2.2, "color": "#dbe9df", "opacidad": 0.75,
-       "en": c2, "dura": 1.5, "semilla": 22},
-      {"tipo": "particulas", "x": 960, "y": 800, "w": 1930, "h": 100, "n": 26, "vel": 1.0, "size": 5, "estela": 0, "color": "#efdcb2", "opacidad": 0.7,
-       "en": c3, "dura": 1.5, "semilla": 23},
-      # cada franja está a oscuras hasta que la voz la nombra
-      sombra_franja(160, 340, 0, c1), sombra_franja(522, 440, 0, c2), sombra_franja(915, 390, 0, c3),
-      # con «la larga duración» el foco baja al fondo; con «hay cosas que siguen igual» vuelve la superficie (pasan los gobiernos)
-      sombra_franja(160, 340, pal - 0.2, gobs - 0.6, OSC2, "aparece", 0.8), sombra_franja(522, 440, pal - 0.2, None, OSC2, "aparece", 0.8),
-      txt("LA HISTORIA CORRE A TRES VELOCIDADES", 960, 70, 1600, vel_en, 34, "tinta", "imprenta", sale=pal - 0.4),
-      rotulo_capa(236, e1, ["LOS ACONTECIMIENTOS", "RÁPIDO, COMO LAS OLAS"]),
-      rotulo_capa(470, e2, ["ECONOMÍA Y SOCIEDAD", "MÁS LENTO"]),
-      rotulo_capa(820, e3, ["LA TIERRA, EL CLIMA", "CASI NO SE MUEVE"])]
-# los gobiernos pasan arrastrados por la superficie, rápido, mientras el fondo sigue igual. Van en una sola fila que se
-# mueve entera (cada nombre a 400 px del anterior): así ninguno pisa a otro, sea cual sea la curva del movimiento
+      txt("FERNAND BRAUDEL · LA HISTORIA CORRE A TRES VELOCIDADES", 960, 38, 1700, vel_en, 30, "papel", "imprenta", opacidad=0.9),
+      franja(220, c1, "LOS ACONTECIMIENTOS · RÁPIDO", mar),
+      franja(540, c2, "ECONOMÍA Y SOCIEDAD · LENTO", lima),
+      franja(860, c3, "LA TIERRA, EL CLIMA · CASI NO SE MUEVE", andes, [{"en": pal - 0.2, "nivel": 1.0, "dura": 0.8}])]
+# el rótulo de cada franja entra con su palabra (P7: «acontecimientos», «economía», «tierra»), no con la de la franja
+for cap, e_ in zip(g4[2:5], (e1, e2, e3)):
+    cap["etiqueta"]["en"] = round(e_, 2)
+# los gobiernos pasan sobre el mar, rápido, mientras la tierra sigue igual. Una sola fila que se mueve entera (P7): ningún
+# nombre pisa a otro
 GOB = ["VIRREINATO", "CASTILLA", "PIÉROLA", "LEGUÍA", "ODRÍA", "VELASCO", "GARCÍA", "FUJIMORI"]
 PASO, FILA = 400, 400 * len(GOB)
-g4.append({"tipo": "caja", "x": 1960 + FILA / 2, "y": 236, "w": FILA, "h": 56, "color": "#00000000", "sombra": False, "en": gobs - 0.4,
+g4.append({"tipo": "caja", "x": 1960 + FILA / 2, "y": 220, "w": FILA, "h": 56, "color": "#00000000", "sombra": False, "en": gobs - 0.4,
            "mueve": [{"en": gobs - 0.4, "dura": 9.6, "x": -60 - FILA / 2, "peso": "natural"}],
            "hijos": [txt(g_, PASO / 2 + PASO * k, 28, 340, gobs - 0.4, 30, "papel", "imprenta", respaldo=True) for k, g_ in enumerate(GOB)]})
-g4 += [txt("la larga duración", 760, 920, 900, pal, 84, "papel", "libro", peso="solemne", dura=0.9, respaldo=True)]
-s04 = {"capas": g4, "grado": {"contraste": 1.04, "saturacion": 0.86, "brillo": 0.98, "calidez": 0.14, "negros": 0.05},
+g4 += [txt("la larga duración", 960, 860, 900, pal, 84, "papel", "libro", peso="solemne", dura=0.9, respaldo=True)]
+s04 = {"capas": g4, "grado": {"contraste": 1.04, "saturacion": 0.8, "brillo": 0.95, "calidez": 0.16, "negros": 0.05},
        "rotulos": [rot(W(s, 0, "franklin"), "ficha", ["FRANKLIN PEASE", "PROFESOR DE LA PUCP"], 110, 110, hasta=W(s, 0, "fernand") - 0.1),
                    rot(W(s, 0, "fernand"), "ficha", ["FERNAND BRAUDEL", "HISTORIADOR FRANCÉS · 1902–1985"], 110, 110, hasta=c1 - 0.3),
                    rot(pal + 1.0, "pie", "«LA LONGUE DURÉE» · F. BRAUDEL, ANNALES, 1958", 960, 960, alinea="centro", hasta=W(s, 8) + 2),

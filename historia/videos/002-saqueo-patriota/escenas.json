@@ -150,13 +150,20 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
-      "x": 520,
-      "y": 760,
-      "w": 150,
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-31-balanza.png",
+      "x": 640,
+      "y": 740,
+      "w": 380,
       "en": 11.399999999999999,
       "entra": "cae",
       "piso": true,
+      "etiqueta": {
+       "texto": "£1 ≈ 5 PESOS · Q, p. 165",
+       "en": 12.0,
+       "lado": "abajo",
+       "size": 26,
+       "margen": 14
+      },
       "ajuste": {
        "brillo": 1.0,
        "contraste": 0.97,
@@ -166,25 +173,15 @@
       }
      },
      {
-      "tipo": "texto",
-      "texto": "=",
-      "x": 640,
-      "y": 760,
-      "w": 80,
-      "en": 11.6,
-      "size": 56,
-      "color": "papel",
-      "fuente": "titulo"
-     },
-     {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
-      "x": 720,
-      "y": 760,
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-43-moneda-oro-libra.png",
+      "x": 380,
+      "y": 800,
       "w": 110,
       "en": 11.7,
       "entra": "cae",
       "piso": true,
+      "peso": "pesado",
       "ajuste": {
        "brillo": 1.0,
        "contraste": 0.97,
@@ -195,30 +192,14 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
-      "x": 790,
-      "y": 760,
-      "w": 110,
-      "en": 11.76,
-      "entra": "cae",
-      "piso": true,
-      "ajuste": {
-       "brillo": 1.0,
-       "contraste": 0.97,
-       "saturacion": 0.86,
-       "tono": -4,
-       "sepia": 0.14
-      }
-     },
-     {
-      "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 860,
-      "y": 760,
-      "w": 110,
-      "en": 11.819999999999999,
+      "y": 812,
+      "w": 80,
+      "en": 11.799999999999999,
       "entra": "cae",
       "piso": true,
+      "peso": "pesado",
       "ajuste": {
        "brillo": 1.0,
        "contraste": 0.97,
@@ -228,15 +209,76 @@
       }
      },
      {
-      "tipo": "texto",
-      "texto": "£1 ≈ 5 PESOS · Q, p. 165",
-      "x": 640,
-      "y": 880,
-      "w": 700,
-      "en": 12.1,
-      "size": 32,
-      "color": "#f3d58a",
-      "fuente": "imprenta"
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
+      "x": 894,
+      "y": 812,
+      "w": 80,
+      "en": 11.86,
+      "entra": "cae",
+      "piso": true,
+      "peso": "pesado",
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
+      "x": 928,
+      "y": 812,
+      "w": 80,
+      "en": 11.919999999999998,
+      "entra": "cae",
+      "piso": true,
+      "peso": "pesado",
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
+      "x": 860,
+      "y": 786,
+      "w": 80,
+      "en": 11.979999999999999,
+      "entra": "cae",
+      "piso": true,
+      "peso": "pesado",
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
+      "x": 894,
+      "y": 786,
+      "w": 80,
+      "en": 12.04,
+      "entra": "cae",
+      "piso": true,
+      "peso": "pesado",
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -338,7 +380,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4280,
       "y": 560,
       "w": 70,
@@ -356,7 +398,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4280,
       "y": 440,
       "w": 70,
@@ -382,7 +424,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4352,
       "y": 560,
       "w": 70,
@@ -400,7 +442,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4352,
       "y": 440,
       "w": 70,
@@ -426,7 +468,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4424,
       "y": 560,
       "w": 70,
@@ -444,7 +486,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4424,
       "y": 440,
       "w": 70,
@@ -470,7 +512,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4496,
       "y": 560,
       "w": 70,
@@ -488,7 +530,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4496,
       "y": 440,
       "w": 70,
@@ -514,7 +556,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4568,
       "y": 560,
       "w": 70,
@@ -532,7 +574,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4568,
       "y": 440,
       "w": 70,
@@ -558,7 +600,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4640,
       "y": 560,
       "w": 70,
@@ -576,7 +618,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4640,
       "y": 440,
       "w": 70,
@@ -602,7 +644,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4712,
       "y": 560,
       "w": 70,
@@ -620,7 +662,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4712,
       "y": 440,
       "w": 70,
@@ -646,7 +688,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4784,
       "y": 560,
       "w": 70,
@@ -664,7 +706,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4784,
       "y": 440,
       "w": 70,
@@ -690,7 +732,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4856,
       "y": 560,
       "w": 70,
@@ -708,7 +750,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4856,
       "y": 440,
       "w": 70,
@@ -734,7 +776,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4928,
       "y": 560,
       "w": 70,
@@ -752,7 +794,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 4928,
       "y": 440,
       "w": 70,
@@ -778,7 +820,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 5000,
       "y": 560,
       "w": 70,
@@ -805,7 +847,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 5072,
       "y": 560,
       "w": 70,
@@ -832,7 +874,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 5144,
       "y": 560,
       "w": 70,
@@ -859,7 +901,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 5216,
       "y": 560,
       "w": 70,
@@ -886,7 +928,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 5288,
       "y": 560,
       "w": 70,
@@ -913,7 +955,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 5360,
       "y": 560,
       "w": 70,
@@ -954,7 +996,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 5432,
       "y": 560,
       "w": 70,
@@ -995,7 +1037,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 5504,
       "y": 560,
       "w": 70,
@@ -1036,7 +1078,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 5576,
       "y": 560,
       "w": 70,
@@ -1077,7 +1119,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 5648,
       "y": 560,
       "w": 70,
@@ -1269,13 +1311,13 @@
       "en": 14.62,
       "forma": "cita",
       "texto": "«virtualmente nulo por motivo de usura»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "QUIROZ, p. 138",
       "hasta": 18.75,
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      },
      {
       "en": 20.29,
@@ -1393,7 +1435,7 @@
       "tipo": "texto",
       "texto": "ADENTRO",
       "x": 2470,
-      "y": 150,
+      "y": 205,
       "w": 500,
       "en": 11.51,
       "size": 44,
@@ -1404,7 +1446,7 @@
       "tipo": "texto",
       "texto": "CON SU PROPIA GENTE",
       "x": 2470,
-      "y": 205,
+      "y": 258,
       "w": 600,
       "en": 11.709999999999999,
       "size": 26,
@@ -1415,7 +1457,7 @@
       "tipo": "texto",
       "texto": "AFUERA",
       "x": 3450,
-      "y": 150,
+      "y": 205,
       "w": 500,
       "en": 11.51,
       "size": 44,
@@ -1426,7 +1468,7 @@
       "tipo": "texto",
       "texto": "CON ACREEDORES EXTRANJEROS",
       "x": 3450,
-      "y": 205,
+      "y": 258,
       "w": 600,
       "en": 11.709999999999999,
       "size": 26,
@@ -1436,9 +1478,9 @@
      {
       "tipo": "caja",
       "x": 2960,
-      "y": 560,
+      "y": 600,
       "w": 3,
-      "h": 760,
+      "h": 700,
       "color": "#6b5442",
       "en": 11.51,
       "entra": "aparece",
@@ -1448,7 +1490,7 @@
       "tipo": "pila",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
       "x": 2470,
-      "y": 720,
+      "y": 800,
       "w": 230,
       "n": 0,
       "pasos": [
@@ -1463,7 +1505,7 @@
         "dura": 1.6
        }
       ],
-      "dy": -11,
+      "dy": -16,
       "en": 11.51,
       "entra": "corte",
       "ajuste": {
@@ -1478,11 +1520,11 @@
       "tipo": "pila",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-22-contrato-emprestito.png",
       "x": 3450,
-      "y": 720,
-      "w": 250,
+      "y": 800,
+      "w": 230,
       "n": 1,
       "pasos": [],
-      "dy": -11,
+      "dy": -16,
       "en": 11.51,
       "entra": "corte",
       "ajuste": {
@@ -1495,9 +1537,9 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-17-informe-junta.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-26-legajo-atado.png",
       "x": 1800,
-      "y": 760,
+      "y": 800,
       "w": 300,
       "en": 12.91,
       "entra": "izq",
@@ -1507,7 +1549,7 @@
         "en": 13.11,
         "dura": 1.2,
         "x": 2470,
-        "y": 760,
+        "y": 800,
         "peso": "pesado"
        }
       ],
@@ -1535,7 +1577,7 @@
       "tipo": "texto",
       "texto": "+ 14 000 000 DE PESOS",
       "x": 2470,
-      "y": 300,
+      "y": 360,
       "w": 760,
       "en": 21.22,
       "size": 46,
@@ -1549,7 +1591,7 @@
       "tipo": "texto",
       "texto": "≈ 1600 MILLONES DE SOLES DE HOY*",
       "x": 2470,
-      "y": 354.52,
+      "y": 414.52,
       "w": 760,
       "en": 21.72,
       "size": 30,
@@ -1561,7 +1603,7 @@
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
       "x": 2960,
-      "y": 930,
+      "y": 560,
       "w": 300,
       "en": 24.71,
       "entra": "cae",
@@ -1785,13 +1827,13 @@
       "en": 14.91,
       "forma": "cita",
       "texto": "«un legado prominente para el Perú republicano»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "Q, p. 119",
       "hasta": 20.92,
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      }
     ],
     "fondo": "#1c1b19"
@@ -1882,7 +1924,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-mariscal.png",
-      "x": 330,
+      "x": 560,
       "y": 380,
       "w": 250,
       "en": 14.11,
@@ -1904,7 +1946,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
-      "x": 760,
+      "x": 1060,
       "y": 380,
       "w": 250,
       "en": 15.9,
@@ -2093,7 +2135,7 @@
       "x": 4470,
       "y": 470,
       "w": 230,
-      "en": 39.79,
+      "en": 34.31,
       "entra": "cae",
       "rot": -3,
       "hijos": [
@@ -2106,7 +2148,7 @@
         "x": 115.0,
         "y": 128.8,
         "w": 184.0,
-        "en": 39.94,
+        "en": 34.46,
         "size": 30,
         "color": "tinta",
         "fuente": "imprenta"
@@ -2116,8 +2158,9 @@
        {
         "en": 47.82,
         "dura": 1.0,
-        "x": 5500,
-        "y": 300,
+        "x": 5420,
+        "y": 230,
+        "escala": 0.72,
         "peso": "natural"
        }
       ],
@@ -2135,7 +2178,7 @@
       "x": 4760,
       "y": 500,
       "w": 230,
-      "en": 40.089999999999996,
+      "en": 34.71,
       "entra": "cae",
       "rot": 2,
       "hijos": [
@@ -2148,7 +2191,7 @@
         "x": 115.0,
         "y": 128.8,
         "w": 184.0,
-        "en": 40.239999999999995,
+        "en": 34.86,
         "size": 30,
         "color": "tinta",
         "fuente": "imprenta"
@@ -2158,8 +2201,9 @@
        {
         "en": 48.07,
         "dura": 1.0,
-        "x": 5500,
+        "x": 5420,
         "y": 470,
+        "escala": 0.72,
         "peso": "natural"
        }
       ],
@@ -2177,7 +2221,7 @@
       "x": 5050,
       "y": 470,
       "w": 230,
-      "en": 40.39,
+      "en": 35.11,
       "entra": "cae",
       "rot": -1,
       "hijos": [
@@ -2190,7 +2234,7 @@
         "x": 115.0,
         "y": 128.8,
         "w": 184.0,
-        "en": 40.54,
+        "en": 35.26,
         "size": 30,
         "color": "tinta",
         "fuente": "imprenta"
@@ -2200,8 +2244,9 @@
        {
         "en": 48.32,
         "dura": 1.0,
-        "x": 5500,
-        "y": 640,
+        "x": 5420,
+        "y": 710,
+        "escala": 0.72,
         "peso": "natural"
        }
       ],
@@ -2240,35 +2285,41 @@
       "sale": 47.52
      },
      {
-      "tipo": "caja",
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-61-letrero-se-vende.png",
       "x": 5300,
-      "y": 600,
-      "w": 260,
-      "h": 90,
-      "color": "#e9dfc8",
+      "y": 620,
+      "w": 300,
       "en": 42.3,
       "entra": "cae",
-      "dura": 0.4,
+      "piso": true,
       "sale": 47.52,
       "hijos": [
        {
         "tipo": "texto",
         "texto": "SE VENDE",
-        "x": 130,
-        "y": 45,
-        "w": 240,
-        "en": 42.4,
-        "size": 40,
+        "x": 150,
+        "y": 140,
+        "w": 260,
+        "en": 42.5,
+        "size": 44,
         "color": "tinta",
         "fuente": "afiche"
        }
-      ]
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
-      "x": 5760,
-      "y": 300,
+      "x": 5700,
+      "y": 230,
       "w": 140,
       "en": 47.52,
       "entra": "crece",
@@ -2278,7 +2329,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
-      "x": 5760,
+      "x": 5700,
       "y": 470,
       "w": 140,
       "en": 47.720000000000006,
@@ -2289,8 +2340,8 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
-      "x": 5760,
-      "y": 640,
+      "x": 5700,
+      "y": 710,
       "w": 140,
       "en": 47.92,
       "entra": "crece",
@@ -2303,8 +2354,8 @@
        "SUCRE · O'HIGGINS · ECHENIQUE",
        "REYES · CERDEÑA · PLAZA, «ENTRE OTROS»"
       ],
-      "x": 4760,
-      "y": 850,
+      "x": 4700,
+      "y": 800,
       "w": 1000,
       "en": 48.720000000000006,
       "size": 32,
@@ -2315,9 +2366,9 @@
      {
       "tipo": "texto",
       "texto": "PREMIO",
-      "x": 5500,
-      "y": 480,
-      "w": 500,
+      "x": 5100,
+      "y": 470,
+      "w": 400,
       "en": 52.32,
       "size": 64,
       "color": "#f3d58a",
@@ -2332,12 +2383,15 @@
      },
      {
       "tipo": "texto",
-      "texto": "EP. 1: LO QUE SE LLEVABA EL VIRREY · AHORA: UNA HACIENDA",
-      "x": 4760,
-      "y": 850,
-      "w": 1100,
+      "texto": [
+       "EP. 1: LO QUE SE LLEVABA EL VIRREY",
+       "AHORA: UNA HACIENDA"
+      ],
+      "x": 4700,
+      "y": 800,
+      "w": 1000,
       "en": 54.93,
-      "size": 28,
+      "size": 30,
       "color": "#f3d58a",
       "fuente": "imprenta",
       "sale": 59.199999999999996
@@ -2345,8 +2399,8 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
-      "x": 4760,
-      "y": 600,
+      "x": 4560,
+      "y": 640,
       "w": 240,
       "en": 59.4,
       "entra": "crece",
@@ -2364,38 +2418,14 @@
       }
      },
      {
-      "tipo": "flecha",
-      "puntos": [
-       [
-        4900,
-        600
-       ],
-       [
-        5000,
-        520
-       ],
-       [
-        5100,
-        500
-       ]
-      ],
-      "en": 60.4,
-      "dura": 0.6,
-      "color": "ocre",
-      "grosor": 3,
-      "punteada": true,
-      "x": 960,
-      "y": 540
-     },
-     {
       "tipo": "texto",
       "texto": "→ PRESIDENTE EN 1851",
-      "x": 5260,
-      "y": 500,
-      "w": 400,
+      "x": 4560,
+      "y": 470,
+      "w": 500,
       "en": 60.8,
-      "size": 30,
-      "color": "papel",
+      "size": 32,
+      "color": "#f3d58a",
       "fuente": "imprenta"
      },
      {
@@ -2524,23 +2554,24 @@
       "en": 24.88,
       "forma": "cita",
       "texto": "«no para salvar a la patria sino para pagar a espías y obras públicas inútiles»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "Q, p. 131",
       "hasta": 31.03,
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      },
      {
       "en": 32.3,
       "forma": "ficha",
       "texto": [
-       "SAYÁN, OCTUBRE DE 1821 · CAPITÁN JUAN DELGADO",
-       "58 TESTIGOS CONFIRMAN LOS CARGOS · Q, p. 132"
+       "SAYÁN, OCTUBRE DE 1821",
+       "CAPITÁN JUAN DELGADO · 58 TESTIGOS",
+       "CONFIRMAN LOS CARGOS · Q, p. 132"
       ],
       "x": 110,
-      "y": 952,
+      "y": 908,
       "hasta": 37.9,
       "alinea": "izquierda",
       "caja": true
@@ -2768,51 +2799,95 @@
       "sale": 20.38
      },
      {
-      "tipo": "texto",
-      "texto": [
-       "PLATA DE LAS IGLESIAS",
-       "→ CAJA DEL EJÉRCITO"
-      ],
-      "x": 3300,
-      "y": 300,
-      "w": 900,
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-49-caliz-candelero.png",
+      "x": 3080,
+      "y": 800,
+      "w": 300,
       "en": 20.58,
-      "size": 32,
-      "color": "#f3d58a",
-      "fuente": "imprenta",
-      "respaldo": true,
-      "sale": 29.67
+      "entra": "cae",
+      "piso": true,
+      "z": 0.08,
+      "sale": 30.87,
+      "mueve": [
+       {
+        "en": 21.979999999999997,
+        "dura": 1.0,
+        "x": 3450,
+        "y": 760,
+        "escala": 0.5,
+        "peso": "natural"
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-50-cofre-caudales.png",
+      "x": 3500,
+      "y": 800,
+      "w": 300,
+      "en": 20.979999999999997,
+      "entra": "cae",
+      "piso": true,
+      "z": 0.08,
+      "etiqueta": {
+       "texto": [
+        "PLATA DE LAS IGLESIAS",
+        "→ CAJA DEL EJÉRCITO"
+       ],
+       "en": 21.38,
+       "lado": "arriba",
+       "size": 26,
+       "margen": 14,
+       "hasta": 29.67
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "texto",
       "texto": "+ 1 000 000 DE PESOS",
-      "x": 3300,
+      "x": 3350,
       "y": 560,
-      "w": 800,
+      "w": 760,
       "en": 29.87,
       "size": 48,
       "color": "#f3d58a",
       "fuente": "titulo",
       "peso": "solemne",
-      "dura": 0.7
+      "dura": 0.7,
+      "respaldo": true
      },
      {
       "tipo": "texto",
       "texto": "≈ 115 MILLONES DE SOLES DE HOY*",
-      "x": 3300,
-      "y": 615.76,
-      "w": 800,
+      "x": 3350,
+      "y": 629.76,
+      "w": 760,
       "en": 30.37,
       "size": 30,
       "color": "papel",
-      "fuente": "imprenta"
+      "fuente": "imprenta",
+      "respaldo": true
      },
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
-      "x": 2720,
-      "y": 380,
-      "w": 240,
+      "x": 2900,
+      "y": 300,
+      "w": 200,
       "en": 34.11,
       "entra": "crece",
       "peso": "ligero",
@@ -2858,7 +2933,7 @@
       "tipo": "texto",
       "texto": "ADENTRO",
       "x": 4470,
-      "y": 150,
+      "y": 205,
       "w": 500,
       "en": 39.559999999999995,
       "size": 44,
@@ -2869,7 +2944,7 @@
       "tipo": "texto",
       "texto": "CON SU PROPIA GENTE",
       "x": 4470,
-      "y": 205,
+      "y": 258,
       "w": 600,
       "en": 39.76,
       "size": 26,
@@ -2880,7 +2955,7 @@
       "tipo": "texto",
       "texto": "AFUERA",
       "x": 5450,
-      "y": 150,
+      "y": 205,
       "w": 500,
       "en": 39.559999999999995,
       "size": 44,
@@ -2891,7 +2966,7 @@
       "tipo": "texto",
       "texto": "CON ACREEDORES EXTRANJEROS",
       "x": 5450,
-      "y": 205,
+      "y": 258,
       "w": 600,
       "en": 39.76,
       "size": 26,
@@ -2901,9 +2976,9 @@
      {
       "tipo": "caja",
       "x": 4960,
-      "y": 560,
+      "y": 600,
       "w": 3,
-      "h": 760,
+      "h": 700,
       "color": "#6b5442",
       "en": 39.559999999999995,
       "entra": "aparece",
@@ -2913,7 +2988,7 @@
       "tipo": "pila",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
       "x": 4470,
-      "y": 720,
+      "y": 800,
       "w": 230,
       "n": 10,
       "pasos": [
@@ -2928,7 +3003,7 @@
         "dura": 3.0
        }
       ],
-      "dy": -11,
+      "dy": -16,
       "en": 39.559999999999995,
       "entra": "corte",
       "ajuste": {
@@ -2943,11 +3018,11 @@
       "tipo": "pila",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-22-contrato-emprestito.png",
       "x": 5450,
-      "y": 720,
-      "w": 250,
+      "y": 800,
+      "w": 230,
       "n": 1,
       "pasos": [],
-      "dy": -11,
+      "dy": -16,
       "en": 39.559999999999995,
       "entra": "corte",
       "ajuste": {
@@ -2972,7 +3047,7 @@
         "dura": 1.0
        }
       ],
-      "dy": -11,
+      "dy": -16,
       "en": 41.36,
       "entra": "corte",
       "ajuste": {
@@ -2985,7 +3060,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-21-vale-reverso.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-51-fajo-billetes.png",
       "x": 4760,
       "y": 820,
       "w": 240,
@@ -3019,7 +3094,7 @@
       "tipo": "texto",
       "texto": "DEUDA PÚBLICA",
       "x": 4470,
-      "y": 300,
+      "y": 322,
       "w": 500,
       "en": 53.84,
       "size": 40,
@@ -3071,13 +3146,13 @@
       "en": 4.81,
       "forma": "cita",
       "texto": "«crueles, rapaces, carentes de principios e incapaces»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "TUDOR, SEGÚN Q, p. 135",
       "hasta": 10.88,
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      },
      {
       "en": 29.87,
@@ -3096,11 +3171,12 @@
       "en": 31.18,
       "forma": "tira",
       "texto": [
-       "GAMARRA, PREFECTO DEL CUZCO, LE PRESENTA 80 MEDALLAS DE ORO",
-       "Y 500 DE PLATA · 12 DE SEPTIEMBRE DE 1825 · Q, p. 134"
+       "GAMARRA, PREFECTO DEL CUZCO, LE PRESENTA",
+       "80 MEDALLAS DE ORO Y 500 DE PLATA",
+       "12 DE SEPTIEMBRE DE 1825 · Q, p. 134"
       ],
       "x": 1810,
-      "y": 946,
+      "y": 902,
       "hasta": 40.36,
       "alinea": "derecha",
       "caja": false
@@ -3225,16 +3301,15 @@
       ],
       "en": 0.6,
       "dura": 1.6,
-      "color": "ocre",
+      "color": "#5b4a3a",
       "grosor": 4,
-      "punteada": true,
       "punta": false,
       "x": 960,
       "y": 540
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-52-fragata-guerra.png",
       "x": 300,
       "y": 600,
       "w": 260,
@@ -3257,8 +3332,8 @@
        {
         "en": 3.2,
         "dura": 2.4,
-        "x": 1500,
-        "y": 420,
+        "x": 1420,
+        "y": 480,
         "peso": "pesado"
        }
       ],
@@ -3272,9 +3347,9 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
-      "x": 560,
-      "y": 820,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-garcia-del-rio.png",
+      "x": 520,
+      "y": 700,
       "w": 200,
       "en": 8.36,
       "entra": "crece",
@@ -3286,7 +3361,7 @@
         "«EL COLOMBIANO»"
        ],
        "en": 8.66,
-       "lado": "der",
+       "lado": "abajo",
        "size": 26,
        "margen": 14,
        "hasta": 15.81
@@ -3295,8 +3370,8 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
-      "x": 1180,
-      "y": 820,
+      "x": 1060,
+      "y": 700,
       "w": 200,
       "en": 12.17,
       "entra": "crece",
@@ -3308,7 +3383,7 @@
         "MÉDICO BRITÁNICO"
        ],
        "en": 12.47,
-       "lado": "izq",
+       "lado": "abajo",
        "size": 26,
        "margen": 14,
        "hasta": 15.81
@@ -3316,7 +3391,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830-chistera.png",
       "x": 1660,
       "y": 640,
       "w": 200,
@@ -3444,7 +3519,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830-chistera.png",
       "x": 5500,
       "y": 520,
       "w": 260,
@@ -3501,7 +3576,7 @@
       ],
       "en": 29.14,
       "dura": 0.8,
-      "color": "#f3a08c",
+      "color": "#f6b3a2",
       "grosor": 4,
       "x": 960,
       "y": 540
@@ -3525,7 +3600,7 @@
       "w": 700,
       "en": 29.44,
       "size": 34,
-      "color": "#f3a08c",
+      "color": "#f6b3a2",
       "fuente": "imprenta"
      },
      {
@@ -3555,7 +3630,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
       "x": 6480,
       "y": 420,
       "w": 280,
@@ -3722,24 +3797,24 @@
       "en": 32.8,
       "forma": "cita",
       "texto": "«impropias e incompatibles con su misión»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "Q, p. 137",
       "hasta": 39.71,
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      },
      {
       "en": 49.5,
       "forma": "cita",
       "texto": "«la increíble y espantosa dilapidación de los caudales públicos»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "LA FUENTE, SEGÚN Q, p. 138, n. 27",
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      },
      {
       "en": 53.01,
@@ -3846,16 +3921,15 @@
       ],
       "en": 0.3,
       "dura": 1.6,
-      "color": "ocre",
+      "color": "#5b4a3a",
       "grosor": 4,
-      "punteada": true,
       "punta": false,
       "x": 960,
       "y": 540
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830-chistera.png",
       "x": 1660,
       "y": 640,
       "w": 200,
@@ -3878,8 +3952,8 @@
      {
       "tipo": "texto",
       "texto": "£616 000*",
-      "x": 900,
-      "y": 560,
+      "x": 760,
+      "y": 820,
       "w": 900,
       "en": 3.18,
       "size": 64,
@@ -3887,23 +3961,25 @@
       "fuente": "titulo",
       "peso": "solemne",
       "dura": 0.7,
-      "sale": 13.48
+      "sale": 13.48,
+      "respaldo": true
      },
      {
       "tipo": "texto",
       "texto": "6 % · ≈ 354 MILLONES DE SOLES DE HOY*",
-      "x": 900,
-      "y": 625.68,
+      "x": 760,
+      "y": 899.68,
       "w": 900,
       "en": 3.68,
       "size": 30,
       "color": "papel",
       "fuente": "imprenta",
-      "sale": 13.48
+      "sale": 13.48,
+      "respaldo": true
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-52-fragata-guerra.png",
       "x": 1500,
       "y": 420,
       "w": 240,
@@ -3959,7 +4035,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 2280,
       "y": 440,
       "w": 70,
@@ -3977,7 +4053,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 2352,
       "y": 440,
       "w": 70,
@@ -4004,7 +4080,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 2424,
       "y": 440,
       "w": 70,
@@ -4022,7 +4098,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 2496,
       "y": 440,
       "w": 70,
@@ -4049,7 +4125,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 2568,
       "y": 440,
       "w": 70,
@@ -4067,7 +4143,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 2640,
       "y": 440,
       "w": 70,
@@ -4094,7 +4170,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 2712,
       "y": 440,
       "w": 70,
@@ -4112,7 +4188,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 2784,
       "y": 440,
       "w": 70,
@@ -4139,7 +4215,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 2856,
       "y": 440,
       "w": 70,
@@ -4157,7 +4233,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 2928,
       "y": 440,
       "w": 70,
@@ -4184,7 +4260,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 3000,
       "y": 560,
       "w": 70,
@@ -4202,7 +4278,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 3072,
       "y": 560,
       "w": 70,
@@ -4229,7 +4305,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 3144,
       "y": 560,
       "w": 70,
@@ -4247,7 +4323,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 3216,
       "y": 560,
       "w": 70,
@@ -4274,7 +4350,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 3288,
       "y": 560,
       "w": 70,
@@ -4292,7 +4368,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 3360,
       "y": 560,
       "w": 70,
@@ -4319,7 +4395,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 3432,
       "y": 560,
       "w": 70,
@@ -4337,7 +4413,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 3504,
       "y": 560,
       "w": 70,
@@ -4364,7 +4440,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 3576,
       "y": 560,
       "w": 70,
@@ -4382,7 +4458,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png",
       "x": 3648,
       "y": 560,
       "w": 70,
@@ -4439,7 +4515,7 @@
       "w": 420,
       "en": 21.41,
       "size": 28,
-      "color": "#f3a08c",
+      "color": "#f6b3a2",
       "fuente": "imprenta"
      },
      {
@@ -4450,7 +4526,7 @@
       "w": 420,
       "en": 21.81,
       "size": 28,
-      "color": "#f3a08c",
+      "color": "#f6b3a2",
       "fuente": "imprenta"
      },
      {
@@ -4461,7 +4537,7 @@
       "w": 420,
       "en": 22.21,
       "size": 28,
-      "color": "#f3a08c",
+      "color": "#f6b3a2",
       "fuente": "imprenta"
      },
      {
@@ -4502,7 +4578,7 @@
       ],
       "en": 34.36,
       "dura": 1.0,
-      "color": "#f3a08c",
+      "color": "#f6b3a2",
       "grosor": 6,
       "peso": "tenso",
       "x": 960,
@@ -4602,7 +4678,7 @@
      },
      {
       "tipo": "caja",
-      "x": 6760,
+      "x": 6720,
       "y": 520,
       "w": 2,
       "h": 420,
@@ -4614,9 +4690,9 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
-      "x": 7040,
+      "x": 6920,
       "y": 520,
-      "w": 260,
+      "w": 240,
       "en": 47.12,
       "entra": "cae",
       "rot": -4,
@@ -4624,9 +4700,9 @@
        {
         "tipo": "texto",
         "texto": "IMPAGO · 1826",
-        "x": 130.0,
-        "y": 145.6,
-        "w": 208.0,
+        "x": 120.0,
+        "y": 134.4,
+        "w": 192.0,
         "en": 47.269999999999996,
         "size": 36,
         "color": "rojo",
@@ -4644,7 +4720,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
-      "x": 7350,
+      "x": 7250,
       "y": 440,
       "w": 200,
       "en": 48.12,
@@ -4673,7 +4749,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
-      "x": 7650,
+      "x": 7640,
       "y": 440,
       "w": 200,
       "en": 48.32,
@@ -4760,7 +4836,7 @@
       "tipo": "texto",
       "texto": "ADENTRO",
       "x": 8470,
-      "y": 150,
+      "y": 205,
       "w": 500,
       "en": 58.56,
       "size": 44,
@@ -4771,7 +4847,7 @@
       "tipo": "texto",
       "texto": "CON SU PROPIA GENTE",
       "x": 8470,
-      "y": 205,
+      "y": 258,
       "w": 600,
       "en": 58.760000000000005,
       "size": 26,
@@ -4782,7 +4858,7 @@
       "tipo": "texto",
       "texto": "AFUERA",
       "x": 9450,
-      "y": 150,
+      "y": 205,
       "w": 500,
       "en": 58.56,
       "size": 44,
@@ -4793,7 +4869,7 @@
       "tipo": "texto",
       "texto": "CON ACREEDORES EXTRANJEROS",
       "x": 9450,
-      "y": 205,
+      "y": 258,
       "w": 600,
       "en": 58.760000000000005,
       "size": 26,
@@ -4803,9 +4879,9 @@
      {
       "tipo": "caja",
       "x": 8960,
-      "y": 560,
+      "y": 600,
       "w": 3,
-      "h": 760,
+      "h": 700,
       "color": "#6b5442",
       "en": 58.56,
       "entra": "aparece",
@@ -4815,11 +4891,11 @@
       "tipo": "pila",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
       "x": 8470,
-      "y": 720,
+      "y": 800,
       "w": 230,
       "n": 19,
       "pasos": [],
-      "dy": -11,
+      "dy": -16,
       "en": 58.56,
       "entra": "corte",
       "ajuste": {
@@ -4834,8 +4910,8 @@
       "tipo": "pila",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-22-contrato-emprestito.png",
       "x": 9450,
-      "y": 720,
-      "w": 250,
+      "y": 800,
+      "w": 230,
       "n": 1,
       "pasos": [
        {
@@ -4844,7 +4920,7 @@
         "dura": 1.6
        }
       ],
-      "dy": -11,
+      "dy": -16,
       "en": 58.56,
       "entra": "corte",
       "ajuste": {
@@ -4858,9 +4934,9 @@
      {
       "tipo": "texto",
       "texto": "≈ £1 800 000",
-      "x": 9450,
-      "y": 330,
-      "w": 760,
+      "x": 8960,
+      "y": 400,
+      "w": 640,
       "en": 59.96,
       "size": 50,
       "color": "#f3d58a",
@@ -4871,9 +4947,9 @@
      {
       "tipo": "texto",
       "texto": "QUEDÓ EN LONDRES, SIN PAGAR",
-      "x": 9450,
-      "y": 387.0,
-      "w": 760,
+      "x": 8960,
+      "y": 457.0,
+      "w": 640,
       "en": 60.46,
       "size": 30,
       "color": "papel",
@@ -4883,7 +4959,7 @@
       "tipo": "texto",
       "texto": "LONDRES CERRADA HASTA FINES DE LOS AÑOS CUARENTA",
       "x": 8960,
-      "y": 960,
+      "y": 1010,
       "w": 1500,
       "en": 64.5,
       "size": 32,
@@ -5006,10 +5082,11 @@
       "forma": "tira",
       "texto": [
        "BOLÍVAR ESPERABA «ANSIOSAMENTE» LOS FONDOS",
-       "40 000 LIBRAS PARA 25 000 «RIFLES» · ≈ 23 MILLONES DE SOLES DE HOY*"
+       "40 000 LIBRAS PARA 25 000 «RIFLES»",
+       "≈ 23 MILLONES DE SOLES DE HOY*"
       ],
       "x": 1810,
-      "y": 946,
+      "y": 902,
       "hasta": 19.4,
       "alinea": "derecha",
       "caja": false
@@ -5018,11 +5095,12 @@
       "en": 13.88,
       "forma": "tira",
       "texto": [
-       "SEGÚN OLMEDO Y PAREDES, KINDER SE NEGÓ A DEVOLVER LOS BONOS NO VENDIDOS",
+       "SEGÚN OLMEDO Y PAREDES, KINDER SE NEGÓ",
+       "A DEVOLVER LOS BONOS NO VENDIDOS",
        "15 DE MAYO DE 1826 · Q, p. 140, n. 30"
       ],
       "x": 110,
-      "y": 946,
+      "y": 902,
       "hasta": 20.48,
       "alinea": "izquierda",
       "caja": false
@@ -5044,13 +5122,13 @@
       "en": 44.42,
       "forma": "cita",
       "texto": "«los fondos del Perú que algún día han descendido a 30»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "OLMEDO Y PAREDES, LONDRES, 2 DE MARZO DE 1826 · Q, p. 140, n. 30",
       "hasta": 51.62,
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      },
      {
       "en": 56.0,
@@ -5092,34 +5170,7 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "videos/001-el-hombre/imagenes/higgsfield/capas/cielo-lima.png",
-      "x": 960,
-      "y": 540,
-      "w": 2700,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "z": -1.2,
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.42,
-        "dura": 0.01
-       }
-      ],
-      "mueve": [
-       {
-        "en": 0,
-        "dura": 70,
-        "x": 610,
-        "peso": "natural"
-       }
-      ]
-     },
-     {
-      "tipo": "imagen",
-      "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/callao-puerto.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-callao-noche.png",
       "x": 960,
       "y": 540,
       "w": 2040,
@@ -5130,18 +5181,25 @@
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.42,
+        "nivel": 0.85,
         "dura": 0.01
        }
       ],
-      "z": -0.35
+      "z": -0.35,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "luz",
       "id": "fondo",
       "x": 620,
       "y": 640,
-      "w": 120,
+      "w": 90,
       "color": "#ffcf7a",
       "en": 0,
       "entra": "corte",
@@ -5153,7 +5211,7 @@
       "id": "fondo",
       "x": 980,
       "y": 660,
-      "w": 100,
+      "w": 70,
       "color": "#ffcf7a",
       "en": 0,
       "entra": "corte",
@@ -5162,7 +5220,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-52-fragata-guerra.png",
       "x": 1350,
       "y": 640,
       "w": 560,
@@ -5204,29 +5262,38 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/001-el-hombre/imagenes/higgsfield/obj-barras-plata.png",
-      "x": 820,
-      "y": 760,
-      "w": 260,
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-29-barra-plata.png",
+      "x": 700,
+      "y": 800,
+      "w": 200,
       "en": 14.68,
       "entra": "cae",
       "piso": true,
       "z": 0.12,
+      "sale": 17.88,
       "mueve": [
        {
         "en": 15.68,
-        "dura": 1.6,
-        "x": 1250,
-        "y": 600,
+        "dura": 1.8,
+        "x": 1180,
+        "y": 740,
+        "escala": 0.6,
         "peso": "natural"
        }
-      ]
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "texto",
       "texto": "27 000 000 DE DÓLARES",
-      "x": 900,
-      "y": 200,
+      "x": 1000,
+      "y": 180,
       "w": 1300,
       "en": 14.28,
       "size": 60,
@@ -5234,19 +5301,21 @@
       "fuente": "titulo",
       "peso": "solemne",
       "dura": 0.7,
-      "sale": 22.099999999999998
+      "sale": 22.099999999999998,
+      "respaldo": true
      },
      {
       "tipo": "texto",
       "texto": "EN PLATA Y ORO · ≈ 3100 MILLONES DE SOLES DE HOY*",
-      "x": 900,
-      "y": 263.2,
+      "x": 1000,
+      "y": 257.2,
       "w": 1300,
       "en": 14.78,
       "size": 30,
       "color": "papel",
       "fuente": "imprenta",
-      "sale": 22.099999999999998
+      "sale": 22.099999999999998,
+      "respaldo": true
      },
      {
       "tipo": "imagen",
@@ -5275,7 +5344,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830-chistera.png",
       "x": 2400,
       "y": 380,
       "w": 230,
@@ -5340,7 +5409,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-plata-pina.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-30-plata-pina.png",
       "x": 2520,
       "y": 800,
       "w": 220,
@@ -5356,6 +5425,13 @@
        "lado": "der",
        "size": 26,
        "margen": 14
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
       }
      },
      {
@@ -5404,7 +5480,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-52-fragata-guerra.png",
       "x": 5300,
       "y": 560,
       "w": 600,
@@ -5434,29 +5510,85 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/001-el-hombre/imagenes/higgsfield/obj-barras-plata.png",
-      "x": 4400,
-      "y": 780,
-      "w": 220,
-      "en": 42.96,
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-59-farol.png",
+      "x": 4260,
+      "y": 760,
+      "w": 120,
+      "en": 0,
+      "entra": "corte",
+      "piso": true,
+      "z": 0.1,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-53-bote-remos.png",
+      "x": 4420,
+      "y": 820,
+      "w": 380,
+      "en": 42.76,
       "entra": "aparece",
       "piso": true,
+      "flota": {
+       "amp": 3,
+       "vel": 0.3,
+       "giro": 0.8
+      },
       "mueve": [
        {
-        "en": 43.36,
-        "dura": 1.8,
-        "x": 4820,
-        "y": 640,
+        "en": 43.56,
+        "dura": 3.0,
+        "x": 5000,
+        "y": 700,
+        "peso": "tenso"
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-29-barra-plata.png",
+      "x": 4420,
+      "y": 790,
+      "w": 140,
+      "en": 42.76,
+      "entra": "aparece",
+      "mueve": [
+       {
+        "en": 43.56,
+        "dura": 3.0,
+        "x": 5000,
+        "y": 670,
         "peso": "tenso"
        },
        {
-        "en": 45.16,
-        "dura": 1.2,
-        "x": 5180,
-        "y": 600,
+        "en": 46.66,
+        "dura": 1.0,
+        "x": 5220,
+        "y": 560,
         "peso": "pesado"
        }
-      ]
+      ],
+      "sale": 47.76,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -5530,19 +5662,39 @@
      },
      {
       "tipo": "texto",
-      "texto": "«ESPANTOSA DILAPIDACIÓN» · LA FUENTE CONTRA RIVA-AGÜERO, 1824",
+      "texto": [
+       "«ESPANTOSA DILAPIDACIÓN»",
+       "LA FUENTE CONTRA RIVA-AGÜERO, 1824"
+      ],
       "x": 7250,
       "y": 500,
       "w": 900,
       "en": 57.78,
       "size": 28,
-      "color": "#f3a08c",
+      "color": "#f6b3a2",
       "fuente": "imprenta",
       "foco": [
        {
         "en": 57.78
        }
       ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-65-cajon-escritorio.png",
+      "x": 7650,
+      "y": 880,
+      "w": 300,
+      "en": 61.32,
+      "entra": "der",
+      "piso": true,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -5553,6 +5705,17 @@
       "en": 61.32,
       "entra": "cae",
       "piso": true,
+      "mueve": [
+       {
+        "en": 64.82,
+        "dura": 0.9,
+        "x": 7650,
+        "y": 860,
+        "escala": 0.4,
+        "peso": "pesado"
+       }
+      ],
+      "sale": 65.62,
       "hijos": [
        {
         "tipo": "texto",
@@ -5635,12 +5798,7 @@
     ],
     "sfx": [
      {
-      "en": 45.16,
-      "nombre": "gota",
-      "volumen": 0.2
-     },
-     {
-      "en": 61.519999999999996,
+      "en": 65.62,
       "nombre": "golpe",
       "volumen": 0.3
      }
@@ -5696,13 +5854,13 @@
       "en": 43.36,
       "forma": "cita",
       "texto": "«lo que se llevó a cabo sin contratiempos»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "WITT, 4 DE JULIO DE 1825 · Q, p. 142, n. 33",
       "hasta": 48.76,
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      },
      {
       "en": 56.81,
@@ -5748,6 +5906,33 @@
    "intencion": "yuxtaposición deliberada: la ficha de Quirós viaja de Londres, 1822–1825, al contrato de Lima, 1840, y las dos fechas brillan juntas",
    "props": {
     "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/capas/cielo-lima.png",
+      "x": 960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "z": -1.2,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.85,
+        "dura": 0.01
+       }
+      ],
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
+       }
+      ]
+     },
      {
       "tipo": "aves",
       "id": "fondo",
@@ -5837,28 +6022,57 @@
       "sale": 4.26
      },
      {
-      "tipo": "caja",
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-60-hueso-harina-sangre.png",
+      "x": 1180,
+      "y": 860,
+      "w": 260,
+      "en": 11.389999999999999,
+      "entra": "cae",
+      "piso": true,
+      "apaga": [
+       {
+        "en": 11.389999999999999,
+        "nivel": 0.45,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": "N · P",
       "x": 1500,
-      "y": 780,
-      "w": 320,
-      "h": 120,
-      "color": "#2b2018",
+      "y": 560,
+      "w": 300,
+      "en": 11.09,
+      "size": 56,
+      "color": "#f3d58a",
+      "fuente": "titulo",
+      "respaldo": true
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-54-frasco-laboratorio.png",
+      "x": 1500,
+      "y": 800,
+      "w": 200,
       "en": 10.79,
       "entra": "cae",
-      "dura": 0.35,
-      "hijos": [
-       {
-        "tipo": "texto",
-        "texto": "N · P",
-        "x": 160,
-        "y": 60,
-        "w": 300,
-        "en": 10.889999999999999,
-        "size": 56,
-        "color": "#f3d58a",
-        "fuente": "titulo"
-       }
-      ]
+      "piso": true,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
      },
      {
       "tipo": "imagen",
@@ -5983,7 +6197,7 @@
       "tipo": "caja",
       "x": 1600,
       "y": 700,
-      "w": 420,
+      "w": 520,
       "h": 110,
       "color": "#e9dfc8",
       "en": 29.810000000000002,
@@ -6014,20 +6228,20 @@
        {
         "tipo": "texto",
         "texto": "FRANCISCO QUIRÓS (CON S)",
-        "x": 210,
+        "x": 260,
         "y": 36,
-        "w": 400,
+        "w": 500,
         "en": 29.91,
-        "size": 28,
+        "size": 30,
         "color": "tinta",
         "fuente": "imprenta"
        },
        {
         "tipo": "texto",
         "texto": "LONDRES, 1822–1825",
-        "x": 210,
+        "x": 260,
         "y": 80,
-        "w": 400,
+        "w": 500,
         "en": 29.91,
         "size": 24,
         "color": "#6b4a2e",
@@ -6054,9 +6268,9 @@
      {
       "tipo": "texto",
       "texto": "90 000 PESOS",
-      "x": 2960,
-      "y": 190,
-      "w": 1300,
+      "x": 3450,
+      "y": 840,
+      "w": 760,
       "en": 37.45,
       "size": 56,
       "color": "#f3d58a",
@@ -6067,10 +6281,13 @@
      },
      {
       "tipo": "texto",
-      "texto": "(18 000 LIBRAS) · 9 AÑOS · ≈ 10 MILLONES DE SOLES DE HOY*",
-      "x": 2960,
-      "y": 250.72,
-      "w": 1300,
+      "texto": [
+       "(18 000 LIBRAS) · 9 AÑOS",
+       "≈ 10 MILLONES DE SOLES DE HOY*"
+      ],
+      "x": 3450,
+      "y": 918.72,
+      "w": 760,
       "en": 37.95,
       "size": 30,
       "color": "papel",
@@ -6201,7 +6418,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830-chistera.png",
       "x": 6420,
       "y": 420,
       "w": 240,
@@ -6235,7 +6452,7 @@
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-islas.png",
       "x": 7450,
-      "y": 420,
+      "y": 380,
       "w": 700,
       "en": 0,
       "entra": "corte",
@@ -6252,8 +6469,8 @@
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-22-contrato-emprestito.png",
       "x": 7450,
-      "y": 800,
-      "w": 220,
+      "y": 740,
+      "w": 180,
       "en": 0,
       "entra": "corte",
       "piso": true,
@@ -6272,7 +6489,7 @@
        "LIMA, 1840"
       ],
       "x": 7450,
-      "y": 960,
+      "y": 930,
       "w": 500,
       "en": 0,
       "size": 30,
@@ -6387,13 +6604,13 @@
       "en": 4.95,
       "forma": "cita",
       "texto": "«generalmente se supone que el huano es el excremento de aves marinas»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "PICKETT, 1841, SEGÚN Q, p. 165",
       "hasta": 11.15,
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      },
      {
       "en": 10.79,
@@ -6422,13 +6639,13 @@
       "en": 38.45,
       "forma": "cita",
       "texto": "«extremadamente rentable contrato monopólico»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "Q, p. 165",
       "hasta": 43.96,
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      },
      {
       "en": 44.36,
@@ -6447,13 +6664,13 @@
       "en": 52.92,
       "forma": "cita",
       "texto": "«Fuentes independientes dan fe del pago de sobornos a las más altas autoridades»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "Q, p. 165",
       "hasta": 59.63,
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      },
      {
       "en": 59.83,
@@ -6510,7 +6727,7 @@
       "x": 330,
       "y": 300,
       "w": 460,
-      "en": 4.73,
+      "en": 0.61,
       "size": 44,
       "color": "tiza",
       "fuente": "imprenta",
@@ -6669,7 +6886,7 @@
       ],
       "en": 27.66,
       "dura": 0.6,
-      "color": "#f3a08c",
+      "color": "#f6b3a2",
       "grosor": 4,
       "x": 960,
       "y": 540
@@ -6720,6 +6937,7 @@
       "en": 35.97,
       "entra": "der",
       "piso": true,
+      "sale": 47.27,
       "apaga": [
        {
         "en": 35.97,
@@ -6800,7 +7018,7 @@
       "valor": 20,
       "llena": 54.94,
       "en": 54.54,
-      "color": "#f3a08c",
+      "color": "#f6b3a2",
       "fondo": "#5a4636",
       "sale": 60.150000000000006,
       "hijos": [
@@ -6900,11 +7118,12 @@
       "en": 38.52,
       "forma": "tira",
       "texto": [
-       "1846: EL GOBIERNO ORDENA INVESTIGAR SUS COMISIONES · Q, p. 168",
-       "MONTANÉ & CO., SOCIO DE GIBBS EN EL GUANO · V, n. 42"
+       "1846: EL GOBIERNO ORDENA INVESTIGAR",
+       "SUS COMISIONES · Q, p. 168",
+       "MONTANÉ & CO., SOCIO DE GIBBS · V, n. 42"
       ],
       "x": 1810,
-      "y": 946,
+      "y": 902,
       "hasta": 46.97,
       "alinea": "derecha",
       "caja": false
@@ -6913,13 +7132,13 @@
       "en": 48.67,
       "forma": "cita",
       "texto": "«Las condiciones de este contrato son tan extraordinarias…»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "CLAY · PRÉSTAMO DE 850 000 DÓLARES DE GIBBS Y MONTANÉ · Q, p. 167",
       "hasta": 56.27,
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      },
      {
       "en": 55.54,
@@ -6947,9 +7166,12 @@
      {
       "en": 65.48,
       "forma": "tira",
-      "texto": "CUBRIERON «UN DÉCIMO DE LOS REQUERIMIENTOS PRESUPUESTARIOS» · V, p. 23",
+      "texto": [
+       "CUBRIERON «UN DÉCIMO DE LOS",
+       "REQUERIMIENTOS PRESUPUESTARIOS» · V, p. 23"
+      ],
       "x": 1810,
-      "y": 990,
+      "y": 946,
       "hasta": 69.78,
       "alinea": "derecha",
       "caja": false
@@ -7047,9 +7269,8 @@
       ],
       "en": 0.3,
       "dura": 1.6,
-      "color": "ocre",
+      "color": "#5b4a3a",
       "grosor": 4,
-      "punteada": true,
       "punta": false,
       "x": 960,
       "y": 540
@@ -7061,7 +7282,7 @@
       "w": 14,
       "h": 120,
       "rot": 30,
-      "color": "#f3a08c",
+      "color": "#f6b3a2",
       "en": 0.0,
       "entra": "crece",
       "dura": 0.3,
@@ -7178,7 +7399,7 @@
       "tipo": "texto",
       "texto": "ADENTRO",
       "x": 2470,
-      "y": 150,
+      "y": 205,
       "w": 500,
       "en": 14.01,
       "size": 44,
@@ -7189,7 +7410,7 @@
       "tipo": "texto",
       "texto": "CON SU PROPIA GENTE",
       "x": 2470,
-      "y": 205,
+      "y": 258,
       "w": 600,
       "en": 14.209999999999999,
       "size": 26,
@@ -7200,7 +7421,7 @@
       "tipo": "texto",
       "texto": "AFUERA",
       "x": 3450,
-      "y": 150,
+      "y": 205,
       "w": 500,
       "en": 14.01,
       "size": 44,
@@ -7211,7 +7432,7 @@
       "tipo": "texto",
       "texto": "CON ACREEDORES EXTRANJEROS",
       "x": 3450,
-      "y": 205,
+      "y": 258,
       "w": 600,
       "en": 14.209999999999999,
       "size": 26,
@@ -7221,9 +7442,9 @@
      {
       "tipo": "caja",
       "x": 2960,
-      "y": 560,
+      "y": 600,
       "w": 3,
-      "h": 760,
+      "h": 700,
       "color": "#6b5442",
       "en": 14.01,
       "entra": "aparece",
@@ -7233,11 +7454,11 @@
       "tipo": "pila",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
       "x": 2470,
-      "y": 720,
+      "y": 800,
       "w": 230,
       "n": 19,
       "pasos": [],
-      "dy": -11,
+      "dy": -16,
       "en": 14.01,
       "entra": "corte",
       "ajuste": {
@@ -7252,8 +7473,8 @@
       "tipo": "pila",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-22-contrato-emprestito.png",
       "x": 3450,
-      "y": 720,
-      "w": 250,
+      "y": 800,
+      "w": 230,
       "n": 5,
       "pasos": [
        {
@@ -7262,7 +7483,7 @@
         "dura": 2.0
        }
       ],
-      "dy": -11,
+      "dy": -16,
       "en": 14.01,
       "entra": "corte",
       "ajuste": {
@@ -7274,56 +7495,57 @@
       }
      },
      {
-      "tipo": "texto",
-      "texto": "LO PRESTADO: £1 816 000",
-      "x": 3450,
-      "y": 880,
-      "w": 600,
-      "en": 21.36,
-      "size": 28,
-      "color": "ocre",
-      "fuente": "imprenta"
-     },
-     {
-      "tipo": "texto",
-      "texto": [
-       "BONOS ACTIVOS (EL PRINCIPAL): £1 759 100",
-       "BONOS PASIVOS (INTERESES ATRASADOS): £1 854 700"
-      ],
+      "tipo": "caja",
       "x": 2960,
-      "y": 300,
-      "w": 1100,
-      "en": 22.16,
-      "size": 28,
-      "color": "papel",
-      "fuente": "imprenta",
-      "sale": 29.470000000000002
-     },
-     {
-      "tipo": "texto",
-      "texto": "TOTAL: £3 613 800",
-      "x": 2960,
-      "y": 890,
-      "w": 1000,
-      "en": 23.16,
-      "size": 46,
-      "color": "#f3d58a",
-      "fuente": "titulo",
-      "peso": "solemne",
-      "dura": 0.7,
-      "sale": 29.470000000000002
-     },
-     {
-      "tipo": "texto",
-      "texto": "CASI EL DOBLE DE LO PRESTADO",
-      "x": 2960,
-      "y": 944.52,
-      "w": 1000,
-      "en": 23.66,
-      "size": 30,
-      "color": "papel",
-      "fuente": "imprenta",
-      "sale": 29.470000000000002
+      "y": 560,
+      "w": 660,
+      "h": 330,
+      "color": "#2b2018",
+      "en": 21.56,
+      "entra": "cae",
+      "dura": 0.4,
+      "sale": 29.470000000000002,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "PRINCIPAL: £1 759 100",
+         "INTERESES ATRASADOS: £1 854 700"
+        ],
+        "x": 330,
+        "y": 70,
+        "w": 640,
+        "en": 21.959999999999997,
+        "size": 28,
+        "color": "papel",
+        "fuente": "imprenta"
+       },
+       {
+        "tipo": "texto",
+        "texto": "TOTAL: £3 613 800",
+        "x": 330,
+        "y": 175,
+        "w": 640,
+        "en": 22.959999999999997,
+        "size": 48,
+        "color": "#f3d58a",
+        "fuente": "titulo"
+       },
+       {
+        "tipo": "texto",
+        "texto": [
+         "CASI EL DOBLE DE LO PRESTADO",
+         "(£1 816 000)"
+        ],
+        "x": 330,
+        "y": 265,
+        "w": 640,
+        "en": 23.56,
+        "size": 28,
+        "color": "ocre",
+        "fuente": "imprenta"
+       }
+      ]
      },
      {
       "tipo": "imagen",
@@ -7354,8 +7576,8 @@
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-19-carta-echenique-murrieta.png",
       "x": 5300,
-      "y": 540,
-      "w": 380,
+      "y": 480,
+      "w": 360,
       "en": 29.87,
       "entra": "cae",
       "piso": true,
@@ -7380,7 +7602,7 @@
         "«DE DUDOSO PRESTIGIO» · Q, p. 178"
        ],
        "en": 30.27,
-       "lado": "izq",
+       "lado": "abajo",
        "size": 26,
        "margen": 14,
        "hasta": 41.04
@@ -7466,7 +7688,7 @@
      {
       "tipo": "texto",
       "texto": "COLONIA TARDÍA, 1810–1820: 4",
-      "x": 6360,
+      "x": 6710,
       "y": 320,
       "w": 700,
       "en": 50.059999999999995,
@@ -7484,13 +7706,13 @@
       "valor": 100,
       "llena": 55.690000000000005,
       "en": 54.49,
-      "color": "#f3a08c",
+      "color": "#f6b3a2",
       "fondo": "#2c3a33"
      },
      {
       "tipo": "texto",
       "texto": "INDEPENDENCIA TEMPRANA, 1821–1829: 14",
-      "x": 6360,
+      "x": 6810,
       "y": 510,
       "w": 900,
       "en": 54.79,
@@ -7503,7 +7725,7 @@
       "tipo": "tiza",
       "texto": "INCLUYE COSTOS INDIRECTOS: CONTRABANDO E INVERSIÓN PERDIDA",
       "x": 6960,
-      "y": 660,
+      "y": 720,
       "w": 1600,
       "en": 60.66,
       "size": 32,
@@ -7586,9 +7808,9 @@
      {
       "tipo": "tiza",
       "texto": "NINGUNO REGISTRADO",
-      "x": 9360,
+      "x": 9420,
       "y": 210,
-      "w": 900,
+      "w": 860,
       "en": 68.9,
       "size": 28,
       "color": "tiza",
@@ -7616,9 +7838,9 @@
      {
       "tipo": "tiza",
       "texto": "SIN PLEITO EN 1826 («UN MAL MAYOR»)",
-      "x": 9360,
+      "x": 9420,
       "y": 315,
-      "w": 900,
+      "w": 860,
       "en": 69.7,
       "size": 28,
       "color": "tiza",
@@ -7646,9 +7868,9 @@
      {
       "tipo": "tiza",
       "texto": "DESTITUIDO EN 1831 → MINISTRO DE HACIENDA EN 1843",
-      "x": 9360,
+      "x": 9420,
       "y": 420,
-      "w": 900,
+      "w": 860,
       "en": 72.46000000000001,
       "size": 28,
       "color": "tiza",
@@ -7676,9 +7898,9 @@
      {
       "tipo": "tiza",
       "texto": "«RARA VEZ»",
-      "x": 9360,
+      "x": 9420,
       "y": 525,
-      "w": 900,
+      "w": 860,
       "en": 85.58,
       "size": 28,
       "color": "tiza",
@@ -7706,9 +7928,9 @@
      {
       "tipo": "tiza",
       "texto": "«CRECIENTE SOSPECHA», SIN SANCIÓN",
-      "x": 9360,
+      "x": 9420,
       "y": 630,
-      "w": 900,
+      "w": 860,
       "en": 86.08,
       "size": 28,
       "color": "tiza",
@@ -7781,7 +8003,7 @@
       "tipo": "texto",
       "texto": "ADENTRO",
       "x": 10470,
-      "y": 150,
+      "y": 205,
       "w": 500,
       "en": 95.4,
       "size": 44,
@@ -7792,7 +8014,7 @@
       "tipo": "texto",
       "texto": "CON SU PROPIA GENTE",
       "x": 10470,
-      "y": 205,
+      "y": 258,
       "w": 600,
       "en": 95.60000000000001,
       "size": 26,
@@ -7803,7 +8025,7 @@
       "tipo": "texto",
       "texto": "AFUERA",
       "x": 11450,
-      "y": 150,
+      "y": 205,
       "w": 500,
       "en": 95.4,
       "size": 44,
@@ -7814,7 +8036,7 @@
       "tipo": "texto",
       "texto": "CON ACREEDORES EXTRANJEROS",
       "x": 11450,
-      "y": 205,
+      "y": 258,
       "w": 600,
       "en": 95.60000000000001,
       "size": 26,
@@ -7824,9 +8046,9 @@
      {
       "tipo": "caja",
       "x": 10960,
-      "y": 560,
+      "y": 600,
       "w": 3,
-      "h": 760,
+      "h": 700,
       "color": "#6b5442",
       "en": 95.4,
       "entra": "aparece",
@@ -7836,11 +8058,11 @@
       "tipo": "pila",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
       "x": 10470,
-      "y": 720,
+      "y": 800,
       "w": 230,
       "n": 19,
       "pasos": [],
-      "dy": -11,
+      "dy": -16,
       "en": 95.4,
       "entra": "corte",
       "ajuste": {
@@ -7855,11 +8077,11 @@
       "tipo": "pila",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-22-contrato-emprestito.png",
       "x": 11450,
-      "y": 720,
-      "w": 250,
+      "y": 800,
+      "w": 230,
       "n": 10,
       "pasos": [],
-      "dy": -11,
+      "dy": -16,
       "en": 95.4,
       "entra": "corte",
       "ajuste": {
@@ -7874,8 +8096,8 @@
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png",
       "x": 11450,
-      "y": 300,
-      "w": 300,
+      "y": 640,
+      "w": 240,
       "en": 96.60000000000001,
       "entra": "crece",
       "rot": -5,
@@ -7883,11 +8105,11 @@
        {
         "tipo": "texto",
         "texto": "ARREGLADO · 1849",
-        "x": 150.0,
-        "y": 168.0,
-        "w": 240.0,
+        "x": 120.0,
+        "y": 134.4,
+        "w": 192.0,
         "en": 96.75000000000001,
-        "size": 32,
+        "size": 30,
         "color": "#6b4a2e",
         "fuente": "titulo"
        }
@@ -8079,9 +8301,12 @@
      {
       "en": 3.92,
       "forma": "tira",
-      "texto": "«EL DECRETO NUNCA FUE CUMPLIDO» · V, p. 22, n. 22",
+      "texto": [
+       "«EL DECRETO NUNCA FUE CUMPLIDO»",
+       "V, p. 22, n. 22"
+      ],
       "x": 110,
-      "y": 990,
+      "y": 946,
       "hasta": 7.12,
       "alinea": "izquierda",
       "caja": false
@@ -8103,13 +8328,13 @@
       "en": 5.56,
       "forma": "cita",
       "texto": "«revivir el crédito que la República perdió en Europa»",
-      "x": 0,
+      "x": 960,
       "y": 70,
       "pie": "CASTILLA, SEGÚN V, pp. 22–23",
       "hasta": 10.56,
+      "ancho": 1500,
       "alinea": "centro",
-      "caja": true,
-      "ancho": 1400
+      "caja": true
      },
      {
       "en": 10.14,
@@ -8151,19 +8376,22 @@
       "en": 78.34,
       "forma": "tira",
       "texto": "PECULADO = ROBAR FONDOS PÚBLICOS A SU CARGO",
-      "x": 1810,
+      "x": 110,
       "y": 990,
-      "hasta": 85.88,
-      "alinea": "derecha",
+      "hasta": 82.12,
+      "alinea": "izquierda",
       "caja": false
      },
      {
-      "en": 78.0,
+      "en": 82.22,
       "forma": "tira",
-      "texto": "LA FUENTE: «SE SOSPECHABA» QUE HUYÓ CON 23 000 DÓLARES, 1843 · Q, p. 158",
+      "texto": [
+       "LA FUENTE, 1843: «SE SOSPECHABA»",
+       "QUE HUYÓ CON 23 000 DÓLARES · Q, p. 158"
+      ],
       "x": 110,
-      "y": 990,
-      "hasta": 85.88,
+      "y": 946,
+      "hasta": 86.62,
       "alinea": "izquierda",
       "caja": false
      }

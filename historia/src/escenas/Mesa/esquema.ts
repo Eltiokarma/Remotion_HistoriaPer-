@@ -26,14 +26,14 @@ const mueve = z.object({
 
 type CapaIn = {
   id?: string;
-  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz' | 'regla' | 'dispersion' | 'particulas';
+  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz' | 'regla' | 'dispersion' | 'particulas' | 'video';
   [k: string]: unknown;
 };
 
 export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
   z.object({
     id: z.string().optional(),
-    tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja', 'aves', 'luz', 'regla', 'dispersion', 'particulas']),
+    tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja', 'aves', 'luz', 'regla', 'dispersion', 'particulas', 'video']),
     /** Imagen: ruta en public/videos/<video>/ (o `compartido/...`). */
     src: z.string().optional(),
     x: z.number().default(960),
@@ -46,6 +46,16 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     h: z.number().positive().optional(),
     rot: z.number().default(0),
     escala: z.number().positive().default(1),
+    /**
+     * Recorta a sus hijos a su caja (w × h): una franja que es una ventana a su propio mundo (Prólogo P8, Braudel: el cielo,
+     * las figuras que cruzan o las sombras de nubes no se salen de su franja). La etiqueta queda fuera del recorte.
+     */
+    recorta: z.boolean().default(false),
+    /**
+     * Video: un clip corto que se repite sin salto (preparado en bucle) desde `en`. `bucle` es su largo en segundos;
+     * `w` × `h` con `encuadre` lo recortan como a una imagen. Sin sonido.
+     */
+    bucle: z.number().positive().optional(),
     /** Fija en pantalla: no la mueve la cámara (velos, títulos). */
     fija: z.boolean().default(false),
     en: z.number().default(0),
@@ -124,10 +134,11 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
      * Agua que se mueve de verdad (Prólogo P7, Braudel: «que se vea el movimiento del agua»). Cada franja horizontal de
      * la imagen (en px de la capa, desde arriba) se ondula con su propio ruido y su propia velocidad: un filtro de
      * desplazamiento sobre la imagen entera, sin copias ni máscaras. `vx` en px/s (cuánto corre el ruido), `fuerza` en
-     * px de desplazamiento, `frec` = [horizontal, vertical] del ruido; la franja despierta en `en` (tarda `dura`).
+     * px de desplazamiento, `frec` = [horizontal, vertical] del ruido; la franja despierta en `en` (tarda `dura`). Con
+     * `x0`/`x1` se limita también a lo ancho (un río, una laguna dentro de un paisaje).
      */
     agua: z.array(z.object({
-      y0: z.number(), y1: z.number(), vx: z.number().default(20), fuerza: z.number().default(10),
+      y0: z.number(), y1: z.number(), x0: z.number().optional(), x1: z.number().optional(), vx: z.number().default(20), fuerza: z.number().default(10),
       frec: z.tuple([z.number(), z.number()]).default([0.01, 0.04]), octavas: z.number().int().default(2), suave: z.number().default(14),
       en: z.number().default(0), dura: z.number().positive().default(1.2), semilla: z.number().default(3),
     })).optional(),

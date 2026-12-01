@@ -1965,255 +1965,321 @@
       "entra": "corte"
      },
      {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/bg-mar-corte.png",
+      "tipo": "texto",
+      "texto": "FERNAND BRAUDEL · LA HISTORIA CORRE A TRES VELOCIDADES",
       "x": 960,
-      "y": 540,
-      "w": 1980,
-      "h": 1080,
+      "y": 38,
+      "w": 1700,
+      "en": 11.08,
+      "size": 30,
+      "color": "papel",
+      "fuente": "imprenta",
+      "opacidad": 0.9
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 220,
+      "w": 1700,
+      "h": 300,
+      "color": "#14110e",
       "en": 0.4,
       "entra": "aparece",
-      "dura": 1.0,
-      "sombra": false,
-      "agua": [
+      "dura": 0.8,
+      "sombra": true,
+      "recorta": true,
+      "apaga": [
        {
-        "y0": 150,
-        "y1": 312,
-        "vx": 110,
-        "fuerza": 18,
-        "frec": [
-         0.007,
-         0.022
-        ],
-        "octavas": 2,
-        "suave": 10,
-        "en": 12.16,
-        "dura": 1.0,
-        "semilla": 3
+        "en": 0,
+        "nivel": 0.45,
+        "dura": 0.01
        },
        {
-        "y0": 150,
-        "y1": 312,
-        "vx": -75,
-        "fuerza": 12,
-        "frec": [
-         0.012,
-         0.03
-        ],
-        "octavas": 2,
-        "suave": 10,
         "en": 12.16,
-        "dura": 1.0,
-        "semilla": 9
+        "nivel": 1,
+        "dura": 0.6
        },
        {
-        "y0": 318,
-        "y1": 724,
-        "vx": 18,
-        "fuerza": 44,
-        "frec": [
-         0.0015,
-         0.005
-        ],
-        "octavas": 1,
-        "suave": 40,
-        "en": 20.4,
-        "dura": 2.0,
-        "semilla": 5
+        "en": 16.36,
+        "nivel": 0.6,
+        "dura": 0.8
        }
-      ]
-     },
-     {
-      "tipo": "particulas",
-      "x": 960,
-      "y": 236,
-      "w": 1930,
-      "h": 120,
-      "n": 40,
-      "vel": 140,
-      "size": 4.5,
-      "estela": 0.2,
-      "color": "#f4efe2",
-      "opacidad": 0.8,
-      "en": 12.16,
-      "dura": 0.8,
-      "semilla": 21
-     },
-     {
-      "tipo": "particulas",
-      "x": 960,
-      "y": 520,
-      "w": 1930,
-      "h": 380,
-      "n": 60,
-      "vel": 18,
-      "size": 6,
-      "estela": 2.2,
-      "color": "#dbe9df",
-      "opacidad": 0.75,
-      "en": 20.4,
-      "dura": 1.5,
-      "semilla": 22
-     },
-     {
-      "tipo": "particulas",
-      "x": 960,
-      "y": 800,
-      "w": 1930,
-      "h": 100,
-      "n": 26,
-      "vel": 1.0,
-      "size": 5,
-      "estela": 0,
-      "color": "#efdcb2",
-      "opacidad": 0.7,
-      "en": 25.78,
-      "dura": 1.5,
-      "semilla": 23
-     },
-     {
-      "tipo": "caja",
-      "x": 960,
-      "y": 160,
-      "w": 1960,
-      "h": 340,
-      "color": "linear-gradient(to bottom, transparent 0%, rgba(14,11,8,0.66) 10%, rgba(14,11,8,0.66) 90%, transparent 100%)",
-      "en": 0,
-      "entra": "corte",
-      "dura": 0.6,
-      "sombra": false,
-      "sale": 12.16
-     },
-     {
-      "tipo": "caja",
-      "x": 960,
-      "y": 522,
-      "w": 1960,
-      "h": 440,
-      "color": "linear-gradient(to bottom, transparent 0%, rgba(14,11,8,0.66) 10%, rgba(14,11,8,0.66) 90%, transparent 100%)",
-      "en": 0,
-      "entra": "corte",
-      "dura": 0.6,
-      "sombra": false,
-      "sale": 20.4
-     },
-     {
-      "tipo": "caja",
-      "x": 960,
-      "y": 915,
-      "w": 1960,
-      "h": 390,
-      "color": "linear-gradient(to bottom, transparent 0%, rgba(14,11,8,0.66) 10%, rgba(14,11,8,0.66) 90%, transparent 100%)",
-      "en": 0,
-      "entra": "corte",
-      "dura": 0.6,
-      "sombra": false,
-      "sale": 25.78
-     },
-     {
-      "tipo": "caja",
-      "x": 960,
-      "y": 160,
-      "w": 1960,
-      "h": 340,
-      "color": "linear-gradient(to bottom, transparent 0%, rgba(14,11,8,0.45) 10%, rgba(14,11,8,0.45) 90%, transparent 100%)",
-      "en": 36.04,
-      "entra": "aparece",
-      "dura": 0.8,
-      "sombra": false,
-      "sale": 44.88
-     },
-     {
-      "tipo": "caja",
-      "x": 960,
-      "y": 522,
-      "w": 1960,
-      "h": 440,
-      "color": "linear-gradient(to bottom, transparent 0%, rgba(14,11,8,0.45) 10%, rgba(14,11,8,0.45) 90%, transparent 100%)",
-      "en": 36.04,
-      "entra": "aparece",
-      "dura": 0.8,
-      "sombra": false
-     },
-     {
-      "tipo": "texto",
-      "texto": "LA HISTORIA CORRE A TRES VELOCIDADES",
-      "x": 960,
-      "y": 70,
-      "w": 1600,
-      "en": 11.08,
-      "size": 34,
-      "color": "tinta",
-      "fuente": "imprenta",
-      "sale": 35.84
-     },
-     {
-      "tipo": "caja",
-      "x": 1820,
-      "y": 236,
-      "w": 4,
-      "h": 4,
-      "color": "#00000000",
-      "en": 12.84,
-      "sombra": false,
+      ],
+      "hijos": [
+       {
+        "tipo": "imagen",
+        "src": "imagenes/higgsfield/bg-mar-panoramico.png",
+        "x": 850.0,
+        "y": 150.0,
+        "w": 1700,
+        "en": 0,
+        "h": 300,
+        "encuadre": "50% 85%",
+        "sombra": false,
+        "entra": "corte"
+       },
+       {
+        "tipo": "video",
+        "src": "imagenes/higgsfield/mar-olas-bucle.mp4",
+        "x": 850.0,
+        "y": 150.0,
+        "w": 1700,
+        "h": 300,
+        "encuadre": "50% 85%",
+        "bucle": 5.0,
+        "en": 11.96,
+        "entra": "aparece",
+        "dura": 0.7,
+        "sombra": false
+       }
+      ],
       "etiqueta": {
-       "texto": [
-        "LOS ACONTECIMIENTOS",
-        "RÁPIDO, COMO LAS OLAS"
-       ],
+       "texto": "LOS ACONTECIMIENTOS · RÁPIDO",
        "en": 12.84,
-       "lado": "izq",
-       "size": 26,
-       "margen": 0,
+       "lado": "der",
+       "size": 28,
+       "margen": -1680,
        "hasta": 35.84
       }
      },
      {
       "tipo": "caja",
-      "x": 1820,
-      "y": 470,
-      "w": 4,
-      "h": 4,
-      "color": "#00000000",
-      "en": 21.58,
-      "sombra": false,
+      "x": 960,
+      "y": 540,
+      "w": 1700,
+      "h": 300,
+      "color": "#14110e",
+      "en": 0.4,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sombra": true,
+      "recorta": true,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.45,
+        "dura": 0.01
+       },
+       {
+        "en": 20.4,
+        "nivel": 1,
+        "dura": 0.6
+       },
+       {
+        "en": 24.599999999999998,
+        "nivel": 0.6,
+        "dura": 0.8
+       }
+      ],
+      "hijos": [
+       {
+        "tipo": "imagen",
+        "src": "imagenes/higgsfield/capas/cielo-lima.png",
+        "x": 1200,
+        "y": 160,
+        "w": 2400,
+        "en": 0,
+        "entra": "corte",
+        "sombra": false,
+        "mueve": [
+         {
+          "en": 20.4,
+          "dura": 36.11,
+          "x": 875.01,
+          "peso": "natural"
+         }
+        ]
+       },
+       {
+        "tipo": "imagen",
+        "src": "imagenes/higgsfield/capas/lima-calles.png",
+        "x": 850.0,
+        "y": -19,
+        "w": 1700,
+        "en": 0,
+        "entra": "corte",
+        "sombra": false,
+        "apaga": [
+         {
+          "en": 29.4,
+          "nivel": 0.86,
+          "dura": 5
+         },
+         {
+          "en": 37.4,
+          "nivel": 1,
+          "dura": 6
+         }
+        ]
+       },
+       {
+        "tipo": "imagen",
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/fig-mitayos.png",
+        "x": -160,
+        "y": 207,
+        "w": 271,
+        "en": 20.7,
+        "entra": "corte",
+        "sombra": false,
+        "mueve": [
+         {
+          "en": 20.7,
+          "dura": 38.0,
+          "x": 1860,
+          "peso": "natural"
+         }
+        ],
+        "piso": true
+       },
+       {
+        "tipo": "imagen",
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-mulas.png",
+        "x": 1880,
+        "y": 228,
+        "w": 278,
+        "en": 27.4,
+        "entra": "corte",
+        "sombra": false,
+        "mueve": [
+         {
+          "en": 27.4,
+          "dura": 42.0,
+          "x": -180,
+          "peso": "natural"
+         }
+        ],
+        "piso": true
+       }
+      ],
       "etiqueta": {
-       "texto": [
-        "ECONOMÍA Y SOCIEDAD",
-        "MÁS LENTO"
-       ],
+       "texto": "ECONOMÍA Y SOCIEDAD · LENTO",
        "en": 21.58,
-       "lado": "izq",
-       "size": 26,
-       "margen": 0,
+       "lado": "der",
+       "size": 28,
+       "margen": -1680,
        "hasta": 35.84
       }
      },
      {
       "tipo": "caja",
-      "x": 1820,
-      "y": 820,
-      "w": 4,
-      "h": 4,
-      "color": "#00000000",
-      "en": 28.88,
-      "sombra": false,
+      "x": 960,
+      "y": 860,
+      "w": 1700,
+      "h": 300,
+      "color": "#14110e",
+      "en": 0.4,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sombra": true,
+      "recorta": true,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.45,
+        "dura": 0.01
+       },
+       {
+        "en": 25.78,
+        "nivel": 1,
+        "dura": 0.6
+       },
+       {
+        "en": 29.98,
+        "nivel": 0.6,
+        "dura": 0.8
+       },
+       {
+        "en": 36.04,
+        "nivel": 1.0,
+        "dura": 0.8
+       }
+      ],
+      "hijos": [
+       {
+        "tipo": "imagen",
+        "src": "imagenes/higgsfield/bg-andes.png",
+        "x": 850.0,
+        "y": 150.0,
+        "w": 1700,
+        "en": 0,
+        "h": 300,
+        "encuadre": "50% 55%",
+        "sombra": false,
+        "entra": "corte",
+        "agua": [
+         {
+          "y0": 120,
+          "y1": 300,
+          "x0": 950,
+          "x1": 1700,
+          "vx": -6,
+          "fuerza": 3,
+          "frec": [
+           0.03,
+           0.09
+          ],
+          "octavas": 1,
+          "suave": 12,
+          "en": 25.78,
+          "dura": 2.0,
+          "semilla": 4
+         }
+        ]
+       },
+       {
+        "tipo": "caja",
+        "x": 260,
+        "y": 110,
+        "w": 760,
+        "h": 260,
+        "color": "radial-gradient(ellipse at center, rgba(22,15,8,0.5) 0%, rgba(22,15,8,0.28) 42%, rgba(22,15,8,0) 70%)",
+        "en": 25.78,
+        "entra": "aparece",
+        "dura": 2.0,
+        "sombra": false,
+        "mueve": [
+         {
+          "en": 25.78,
+          "dura": 30.729999999999997,
+          "x": 352.19,
+          "peso": "natural"
+         }
+        ]
+       },
+       {
+        "tipo": "caja",
+        "x": 1180,
+        "y": 210,
+        "w": 760,
+        "h": 260,
+        "color": "radial-gradient(ellipse at center, rgba(22,15,8,0.5) 0%, rgba(22,15,8,0.28) 42%, rgba(22,15,8,0) 70%)",
+        "en": 25.78,
+        "entra": "aparece",
+        "dura": 2.0,
+        "sombra": false,
+        "mueve": [
+         {
+          "en": 25.78,
+          "dura": 30.729999999999997,
+          "x": 1272.19,
+          "peso": "natural"
+         }
+        ]
+       }
+      ],
       "etiqueta": {
-       "texto": [
-        "LA TIERRA, EL CLIMA",
-        "CASI NO SE MUEVE"
-       ],
+       "texto": "LA TIERRA, EL CLIMA · CASI NO SE MUEVE",
        "en": 28.88,
-       "lado": "izq",
-       "size": 26,
-       "margen": 0,
+       "lado": "der",
+       "size": 28,
+       "margen": -1680,
        "hasta": 35.84
       }
      },
      {
       "tipo": "caja",
       "x": 3560.0,
-      "y": 236,
+      "y": 220,
       "w": 3200,
       "h": 56,
       "color": "#00000000",
@@ -2329,8 +2395,8 @@
      {
       "tipo": "texto",
       "texto": "la larga duración",
-      "x": 760,
-      "y": 920,
+      "x": 960,
+      "y": 860,
       "w": 900,
       "en": 36.24,
       "size": 84,
@@ -2343,9 +2409,9 @@
     ],
     "grado": {
      "contraste": 1.04,
-     "saturacion": 0.86,
-     "brillo": 0.98,
-     "calidez": 0.14,
+     "saturacion": 0.8,
+     "brillo": 0.95,
+     "calidez": 0.16,
      "negros": 0.05
     },
     "rotulos": [
