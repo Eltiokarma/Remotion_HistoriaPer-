@@ -44,10 +44,11 @@
       "absuelto",
       "ascendido",
       "impune",
+      "sin_pena_registrada",
       "murio_antes",
       "sin_dato"
     ],
-    "que_le_paso_base": "Q = lo dice Quiroz; Q→X = Quiroz lo atribuye a X; INF = lectura nuestra (por ausencia de pena en el libro o en el guion). Un sello con base INF se escribe en pantalla como en el guion («SIN PENA REGISTRADA EN EL LIBRO», «NINGUNO REGISTRADO»), no como «IMPUNE», hasta que Gerson decida (005 fuentes.md, cotejo n.º 5).",
+    "que_le_paso_base": "Q = lo dice Quiroz; Q→X = Quiroz lo atribuye a X; INF = lectura nuestra (por ausencia de pena en el libro o en el guion). Un sello con base INF se escribe en pantalla como en el guion («SIN PENA REGISTRADA EN EL LIBRO», «NINGUNO REGISTRADO»), no como «IMPUNE», hasta que Gerson decida (005 fuentes.md, cotejo n.º 5). Desde el 2026-12-01 (Gerson): cuando el libro no registra pena, el valor es `sin_pena_registrada` y el sello dice «SIN PENA REGISTRADA»; «impune» queda solo cuando la fuente dice que escapó al castigo.",
     "imagen_tipo": [
       "retrato_dominio_publico",
       "medallon_generado",
@@ -184,7 +185,7 @@
       "denunciado_por": [
         "ulloa"
       ],
-      "que_le_paso": "impune",
+      "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "INF",
       "que_le_paso_nota": "Ulloa logró «una orden para evacuar a Vega de Huancavelica» (p. 87); el libro no registra ninguna pena. En pantalla: «SIN PENA REGISTRADA EN EL LIBRO» (Ep. 1, ESC 8).",
       "fuentes": [
@@ -230,7 +231,7 @@
       "denunciado_por": [
         "ulloa"
       ],
-      "que_le_paso": "impune",
+      "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "INF",
       "que_le_paso_nota": "La visita de Mesía (fines de 1761) los excarceló e interrumpió su proceso (p. 88). En pantalla, columna «SIN PENA REGISTRADA EN EL LIBRO» (Ep. 1, ESC 8).",
       "fuentes": [
@@ -492,7 +493,7 @@
         "ulloa",
         "demandantes_amat"
       ],
-      "que_le_paso": "impune",
+      "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "INF",
       "que_le_paso_nota": "Su residencia de 1777 tiene 121 piezas y el libro no da su sentencia. En pantalla: «SENTENCIA: NO REGISTRADA EN EL LIBRO» (Ep. 1, ESC 8).",
       "fuentes": [
@@ -1658,7 +1659,7 @@
         "estado"
       ],
       "denunciado_por": [],
-      "que_le_paso": "impune",
+      "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "INF",
       "que_le_paso_nota": "Libro mayor del Ep. 2, ESC 9: «OFICIALES PREMIADOS · NINGUNO REGISTRADO».",
       "fuentes": [
@@ -2024,7 +2025,7 @@
       "denunciado_por": [
         "olmedo_paredes"
       ],
-      "que_le_paso": "impune",
+      "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "Q→Olmedo y Paredes",
       "que_le_paso_nota": "Olmedo y Paredes no lo demandaron: un pleito «debe reputarse como un mal mayor» (p. 140, n. 30). Libro mayor del Ep. 2: «SIN PLEITO EN 1826».",
       "fuentes": [
@@ -3062,7 +3063,7 @@
       "denunciado_por": [
         "mendiburu"
       ],
-      "que_le_paso": "impune",
+      "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "Q",
       "que_le_paso_nota": "«creciente sospecha», sin sanción registrada (p. 179). Libro mayor del Ep. 2: «OSMA, BARREDA Y RIVERO · «CRECIENTE SOSPECHA», SIN SANCIÓN».",
       "fuentes": [
@@ -3102,7 +3103,7 @@
       "denunciado_por": [
         "mendiburu"
       ],
-      "que_le_paso": "impune",
+      "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "Q",
       "que_le_paso_nota": "«creciente sospecha», sin sanción registrada (p. 179).",
       "fuentes": [
@@ -3138,7 +3139,7 @@
         "estado"
       ],
       "denunciado_por": [],
-      "que_le_paso": "impune",
+      "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "Q",
       "que_le_paso_nota": "«creciente sospecha», sin sanción registrada (p. 179). En 1869 «adquirió» acciones de Dreyfus por 500 000 francos (p. 208; fuera de los guiones).",
       "fuentes": [
@@ -3666,7 +3667,7 @@
         "estado"
       ],
       "denunciado_por": [],
-      "que_le_paso": "impune",
+      "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "INF",
       "que_le_paso_nota": "Huyó del país antes de los juicios (p. 183); hacia 1860 estaba entre los amigos de Echenique en el Congreso (n. 36, p. 205). «No sabemos de ninguna condena» (Ep. 4, ESC 6). En 1871 acusó a Osma y Barreda (n. 138).",
       "fuentes": [
@@ -4278,7 +4279,7 @@
       "denunciado_por": [
         "junta_examen_fiscal"
       ],
-      "que_le_paso": "impune",
+      "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "INF",
       "que_le_paso_nota": "Sin condena registrada; vuelve en 1869 como accionista (p. 208).",
       "fuentes": [

@@ -24,7 +24,7 @@ TIPOS_BASE = {"dinero", "cargo", "proteccion", "denuncia", "deuda",
               "contrato", "despojo", "favor"}
 PAPELES_BASE = {"investigado", "complice", "denunciante", "perjudicado", "autoridad",
                 "testigo"}  # testigo: aprobado por Gerson el 2026-12-01
-QUE_LE_PASO = {"castigado", "absuelto", "ascendido", "impune", "murio_antes", "sin_dato"}
+QUE_LE_PASO = {"castigado", "absuelto", "ascendido", "impune", "sin_pena_registrada", "murio_antes", "sin_dato"}
 TIPOS_IMAGEN = {None, "retrato_dominio_publico", "medallon_generado", "silueta"}
 MAX_FLECHA = 22
 
