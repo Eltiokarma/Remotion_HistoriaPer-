@@ -1,6 +1,206 @@
 {
   "bucket": "historia-recursos",
   "archivos": {
+    "public/compartido/imagenes/expediente/corcho/chinches/chinche-azul.png": {
+      "sha256": "e14b85d8c1ab5ba213131c2be45e6527835282367e9f53422400ab954f0c3a72",
+      "bytes": 511753,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/corcho/chinches/chinche-crema.png": {
+      "sha256": "fdd2fb366a49238d16975deb62e64f6f24a0b5e0b3346c213560f2ad20061609",
+      "bytes": 531827,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/corcho/chinches/chinche-negra.png": {
+      "sha256": "397658d5c2dbfbd5af94d65436871b2ccf97a71490c208e51def8c556bbadcae",
+      "bytes": 542208,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/corcho/chinches/chinche-ocre.png": {
+      "sha256": "ab5b050087babc1d2c42f50d40537bc3dbf63453f9661f336a38e784abbb598f",
+      "bytes": 510153,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/corcho/chinches/chinche-roja.png": {
+      "sha256": "f1508977f89ef8d0b84d95c96f8dec591abc57f394c0bfbe2e230a6a110e277f",
+      "bytes": 545860,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/corcho/chinches/chinche-verde.png": {
+      "sha256": "69837c392d08d0f33486c24cdcd16c46268dfe96fd7c52f0ccb3089acc02d6f9",
+      "bytes": 504858,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/corcho/corcho-fondo-1920.jpg": {
+      "sha256": "f01c17a5b32b801be5bd996cdc0202ec994bc43ec582b11ea985fc5fd8913bd9",
+      "bytes": 812936,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/corcho/corcho-fondo.jpg": {
+      "sha256": "e0f762b058e256f795e689802be8c11b487017cdfc9ba0dd18f48e8d4c333c92",
+      "bytes": 1717808,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/corcho/corcho-original.png": {
+      "sha256": "25475eee8a16e48f6e82464ee5a31fc4ad5bdce8f03a98a96c20da06fe9c770f",
+      "bytes": 9318979,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/corcho/papeles/cartulina-a.png": {
+      "sha256": "7dcf1a6d3fd4d38fbd0419a568bfd63dad159e0a3c670030e1966bc57107acc0",
+      "bytes": 1133820,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/corcho/papeles/cartulina-b.png": {
+      "sha256": "e980d3808e3674b47d12b855a7f838f135408769f51c0a511a95fb28fa31ee69",
+      "bytes": 863238,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/corcho/papeles/nota-amarilla.png": {
+      "sha256": "afec56f436354530b699fe262b295a9d5f4903aa8577898f03ded70164510683",
+      "bytes": 815565,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/hojas/chinches-hoja.png": {
+      "sha256": "9cba6ce7e31a3a1063cf268e7df418ecff47507b9ca035202ff050845cb4ffd5",
+      "bytes": 4721697,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/hojas/papeles-hoja.png": {
+      "sha256": "21167cf4f3cad21e05105069d487f024b4d12ae4edee6c0a052b7ca2e7feb33f",
+      "bytes": 4555916,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/hojas/recortes-hoja-1.png": {
+      "sha256": "c6c3ba16bed2bf9ef699b222f84d1cc37578c7b875772794ecde3f43b2cdb0a4",
+      "bytes": 8623261,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/hojas/recortes-hoja-2.png": {
+      "sha256": "c6d5158c743eaee39f1429991b50fe23be3e3024c79f9db04d0729a18be0156f",
+      "bytes": 7716945,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo-hoja.png": {
+      "sha256": "a9f0ba2ed1c6ead8f61027bdb7e0d2d77bde94e9fd4b6ba929412f7add223bde",
+      "bytes": 4009238,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-frente.png": {
+      "sha256": "15d124e3d5e5250b27bc98c6d9d15710ea90ceb9d5f5ea38fdc36d1ee4fcf1e2",
+      "bytes": 522044,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-galleta.png": {
+      "sha256": "3358c2e5ab6f02d96dc478d64968c0754e38caec196b5d6df1ef5db5a5865997",
+      "bytes": 745117,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-ladeado.png": {
+      "sha256": "20297f3bc5073c6f5daf1876859c384e7621950f7cf7dc0630a056b5f749a95b",
+      "bytes": 511102,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-perfil.png": {
+      "sha256": "5bde01ad871933e69424cc2ce929d08092be785330cb37b0f96bf8a0449a7178",
+      "bytes": 650146,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-posado.png": {
+      "sha256": "b2ec3a2e6e87011b1ef42fa1d36dafef943c25b63113a75206ae85085e9495ac",
+      "bytes": 707529,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato-hoja.png": {
+      "sha256": "215aee6ef931086468f4e7ceae1a2a2ef441607a37a6d86ed159bcde1c96e8c5",
+      "bytes": 5601667,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato-sorpresa.png": {
+      "sha256": "adcfafd4ff1d503624e84889c2acd540207f2ab99c6baba12205909fd15af1f6",
+      "bytes": 4610957,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-frente.png": {
+      "sha256": "adc99fd4a98b1cf56d01702ebd3e8c0ed6b2a79c9a31eb5a7bb9569c56d0bbd8",
+      "bytes": 900023,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-perfil.png": {
+      "sha256": "9fef65c7478ee20421181af71e491d3d489f5cb35cd32a552f64be119d8c8faf",
+      "bytes": 751938,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-robando.png": {
+      "sha256": "073b04b76b297ef5125f8c59bb524d68b6554e1353417011d3544fc53f33518a",
+      "bytes": 1029134,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-sorprendido.png": {
+      "sha256": "3737a6ffb773f36686e79c96a96891cbe69b1cba9bdd52e1e86f622a6ed44c0c",
+      "bytes": 1070878,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-tranquilo.png": {
+      "sha256": "9be52654f9489c2b87e0f7a4f4cd26a42e0bb1c0c93d7095f6453699f6fc4313",
+      "bytes": 939015,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/apreton-manos.png": {
+      "sha256": "719b886a7a336b1414327c2ab3cdecc86e0f4dd5e2dc76f8ae8502bcaac561f6",
+      "bytes": 1323445,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/barra-plata.png": {
+      "sha256": "96feeb67bfb828fdd3fa6af85a9ffae1f1328d281a61addb3c57e24ff4b6f13d",
+      "bytes": 1780737,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/bolsa-monedas.png": {
+      "sha256": "626ebbb5383a5527299e4837d56cb2fdafe4a61614f0c69c62103887ae33bfcc",
+      "bytes": 1761974,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/cadena-oro.png": {
+      "sha256": "a1af99bf2d8d9961ef8b41eb7dfd7f21d500fcdc1afdef3182f0eb962af60654",
+      "bytes": 992810,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/exclamacion.png": {
+      "sha256": "e02dda3f61ba6d216dfadcad5a113651f69e4ee6ce10c6be9638bb26051d27e7",
+      "bytes": 425320,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/frasco-azogue.png": {
+      "sha256": "ae2f3d79b47745d6084aa9f929dc14133dca539a8b34121afd9f8375397a22f5",
+      "bytes": 1770440,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/lentes-oscuros.png": {
+      "sha256": "d7a02c570c944bf72286c56feeccd93f53e5b14e570f5f819b45aab5fb009d22",
+      "bytes": 795869,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/lupa.png": {
+      "sha256": "0c592c9d80fae58cdd3a2f867686eb1511cab2e119c404e17c73ed8b445f85c7",
+      "bytes": 1369103,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/pluma-tintero.png": {
+      "sha256": "d6029583461cdf951d92b1f6e031d8feab7c40eb9ed21b7d6959e1aeea638263",
+      "bytes": 1662234,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/reloj-bolsillo.png": {
+      "sha256": "39a1d199f96d2b913ae8b1f7620da59aa597e60c1b704992d2fd7eca0db659ca",
+      "bytes": 1533634,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/sello-lacre.png": {
+      "sha256": "75e8237cbcd7fd85be873b594b64fd1ec36a364ae592b1cca0c8fe6defee8b41",
+      "bytes": 1417137,
+      "subido": "2026-12-01"
+    },
     "public/videos/001-el-hombre/imagenes/higgsfield/bg-andes.png": {
       "sha256": "f8390b06d7591805b79ecd2c33404997d635a48e340e514775c3a38d081f186d",
       "bytes": 4551210,

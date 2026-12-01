@@ -1,0 +1,66 @@
+# Muestra 18 · Recursos del expediente (gato, cuervo, corcho, recortes)
+
+Generados el **2026-12-01** con Higgsfield para las piezas de laboratorio de `DIRECCION_EXPEDIENTE.md`
+(§1 corcho, §4 gato y cuervo, §11 recortes). Son recursos de prueba: **ninguno está aprobado por Gerson**.
+
+- **Modelo:** `gpt_image_2_6` (OpenAI GPT Image 2.6 vía Higgsfield), 16:9, resolución `2k` (salida 2688 × 1520),
+  calidad `high` (corcho: `medium`), fondo `transparent` salvo el corcho y la sorpresa.
+- **Licencia:** uso según los términos de Higgsfield para el plan Plus de la cuenta del canal **[VERIFICAR]**
+  (uso comercial y titularidad de las salidas de `gpt_image_2_6`). Antes de publicar, anotar en el `fuentes.md`
+  del episodio que los use.
+- **Referencias:** las de `videos/referencias/direccion-2026-12-01/` se miraron solo como tono. **Ninguna se subió
+  a Higgsfield ni se usó como imagen de referencia** (dos llevan marca de agua de iStock). La única referencia
+  subida fue nuestra propia hoja del gato, para la sorpresa.
+- **Dónde están:** `historia/public/compartido/imagenes/expediente/` (fuera de git por `.gitignore`; van a R2
+  con `npm run recursos:subir`, **todavía no subidos**). Evidencia liviana en git: `contactos.jpg`.
+- **Recorte:** `python3 laboratorio/muestras/18-expediente/recortar_recursos.py` (desde `historia/`) corta cada hoja
+  en PNG separados por componentes conexos del alfa (PIL + scipy). En la hoja de recortes 1 el borde blanco del
+  frasco toca el del reloj: se corta por regiones fijas (y = 773).
+
+## Saldo medido
+
+| Momento | Créditos |
+|---|---|
+| Antes (`balance`, 2026-12-01) | 762,75 |
+| Después de la tanda de 7 hojas | 749,00 |
+| Después de la sorpresa (final) | **747,00** |
+| **Gastado** | **15,75** (tope 20). Sin repeticiones: ninguna salida falló los criterios |
+
+Costo por imagen (cotizado con `estimate_image_cost` y coincidente con el saldo): 2 créditos (`high`, 2k),
+1,75 (`medium`, 2k).
+
+## Archivos
+
+Ruta base: `historia/public/compartido/imagenes/expediente/`.
+
+| Archivo | Id de generación | Prompt resumido | Créditos |
+|---|---|---|---|
+| `mascotas/gato-hoja.png` → `mascotas/gato/gato-{frente,perfil,tranquilo,robando,sorprendido}.png` | `c2238f21-a128-4a2a-a710-18a29f089b81` | Hoja de expresiones de un gato original en linóleo de tres tintas (ultramar, ocre, negro) + líneas blancas talladas; ojos redondos ocre con pupila negra, bigotes blancos largos, orejas en punta, cola larga en curva, de pie; frente, perfil, tranquilo, robando un pescado ocre, sorprendido; sin rojo, sin texto; fondo transparente | 2 |
+| `mascotas/gato-sorpresa.png` | `cca8aef7-ae2a-4983-a0d3-f1a39a4f89f0` | Mismo gato (referencia: la hoja anterior), sorpresa de medio cuerpo sobre fondo rojo plano, ojos al doble, boca abierta con colmillos, pelo erizado; mismo grabado; sin texto | 2 |
+| `mascotas/cuervo-hoja.png` → `mascotas/cuervo/cuervo-{frente,perfil,posado,ladeado,galleta}.png` | `04996868-28e6-4f7a-b0f2-fe61c3085ac8` | Hoja de expresiones de un cuervo original en linóleo (negro y gris oscuro) con plumas marcadas en blanco, ojo blanco con pupila chica, pico gris oscuro, patas finas; frente, perfil, posado en un tablón, mirando a cámara con la cabeza ladeada, llevándose una galleta ocre lisa; sin rojo, sin texto; transparente | 2 |
+| `hojas/recortes-hoja-1.png` → `recortes/{barra-plata,frasco-azogue,sello-lacre,pluma-tintero,reloj-bolsillo}.png` | `40555284-d420-4e03-9703-5774c938d512` | Cinco recortes estilo Vox, semitono de periódico con borde blanco de tijera, objetos de la colonia (s. XVIII): barra de plata sin marcas, frasco de hierro de azogue con saquito de cuero, sello de lacre con escudo sin letras, pluma de ganso en tintero, reloj de bolsillo con esfera sin números; sin texto ni caras | 2 |
+| `hojas/recortes-hoja-2.png` → `recortes/{bolsa-monedas,exclamacion,lupa,apreton-manos,cadena-oro,lentes-oscuros}.png` | `67fd9603-e43f-4bb1-821f-e3861bed1162` | Seis recortes Vox en semitono con acento ocre/oro: bolsa de monedas sin marcas, signo de exclamación de papel ocre, lupa de bronce, apretón de manos con mangas de levita y puños de encaje (c. 1820), cadena de oro gruesa, lentes oscuros de frente; sin texto ni caras | 2 |
+| `corcho/corcho-original.png` → `corcho/corcho-fondo.jpg`, `corcho/corcho-fondo-1920.jpg` | `2a13e416-5fb2-4941-9695-923527dd834f` | Superficie de corcho vista de frente que llena el cuadro, sin marco ni objetos ni texto. El original sale naranja y saturado: se entonó por programación (color 0,62, brillo 0,86, contraste 1,12, grano con semilla 18) | 1,75 |
+| `hojas/chinches-hoja.png` → `corcho/chinches/chinche-{ocre,verde,azul,crema,negra,roja}.png` | `cae8952c-3809-40de-9331-40e0d0d948b0` | Seis chinches vistas desde arriba en ligera perspectiva, grabado coloreado con rayado fino y contorno de tinta, cabeza abovedada y aguja plateada; sombra de contacto corta; transparente | 2 |
+| `hojas/papeles-hoja.png` → `corcho/papeles/{cartulina-a,cartulina-b,nota-amarilla}.png` | `560b63c2-117d-4e87-bf4f-976a7bc113c5` | Dos fichas de cartulina blancas rayadas (líneas celestes, margen rojo fino) y una nota amarilla con la esquina levantada, en blanco, sin texto ni chinches; transparente | 2 |
+
+## Revisión (mirada cada salida a tamaño de hoja y cada pieza recortada)
+
+- **Texto legible:** ninguno. El reloj tiene marcas de hora sin números; el sello, un escudo con corona sin letras.
+- **Caras de personas reales:** ninguna (el apretón es solo manos y mangas).
+- **Época:** barra, pluma, lacre, reloj, bolsa y apretón con levita están bien para la colonia y 1820–1850. El
+  **frasco de hierro de azogue** es el envase de Almadén del siglo XIX; en el XVIII el azogue viajaba sobre todo en
+  badanas (bolsas de cuero) dentro de cajones: por eso va con el saquito al lado. **[VERIFICAR]** qué envase
+  corresponde a cada episodio antes de usarlo. Cadena de oro y lentes oscuros son accesorios de exageración de hoy, como
+  pide §11 (solo sobre responsables con página).
+- **Rojo vivo:** solo en `gato-sorpresa.png`, como manda §4. Hay rojos apagados fuera del gato: el lacre (rojo ladrillo,
+  es el color del material), la chinche roja y el margen fino de las cartulinas. Si chocan con la paleta del corcho
+  (`CLAUDE.md` §1.3, §8 de la dirección), se tiñen por programación o se descarta la chinche roja.
+- **Consistencia del gato:** las cinco figuras de la hoja comparten proporciones, color, rayado blanco, ojos y cola;
+  la sorpresa (hecha con la hoja como referencia) conserva el diseño. Diferencias: el ocre de los ojos sale más
+  amarillo limón que ocre, y en la sorpresa el rayado es más denso y el contorno más «afelpado» que en la hoja.
+- **Consistencia del cuervo:** las cinco figuras coinciden (plumas blancas, ojo blanco, pico y patas grises). El gesto de
+  cabeza ladeada es leve (se lee mejor por el ojo desplazado que por el giro). El ceño le da una mirada más de «malo» que
+  de «vivo»: a decidir con Gerson.
+- **Corcho:** la textura generada tiene grano grande, algo blando y repetitivo; sirve de fondo pero se nota a
+  pantalla completa. Alternativa sin créditos: textura de corcho por programación (ruido) en Remotion.
