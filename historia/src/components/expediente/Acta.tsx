@@ -74,16 +74,25 @@ export const selloDe = (queLePaso: string, base: string): Omit<SelloActa, 'en'> 
  */
 export const selloContinua = (episodio: number | string): Omit<SelloActa, 'en'> => ({ texto: `CONTINÚA EN EL EP. ${episodio}`, tono: 'continua' });
 
-/** Parte el texto de un sello en dos renglones: por el «·» si lo hay (DESTITUIDO · 1831), si no, por la mitad de las palabras. */
-const renglones = (texto: string): string[] => {
-  if (texto.includes(' · ')) {
-    const i = texto.indexOf(' · ');
-    return [texto.slice(0, i), texto.slice(i + 3)];
-  }
+/** Parte en dos por la mitad de las palabras (o deja una línea si son una o dos). */
+const enDos = (texto: string): string[] => {
   const p = texto.split(' ');
   if (p.length <= 2) return [texto];
   const corte = Math.ceil(p.length / 2);
   return [p.slice(0, corte).join(' '), p.slice(corte).join(' ')];
+};
+
+/**
+ * Parte el texto de un sello en renglones: por el «·» si lo hay (DESTITUIDO · 1831), y si lo de antes del «·» es largo,
+ * también eso en dos (MINISTRO DE / HACIENDA / 1843): tres renglones grandes se leen mejor que dos apretados.
+ */
+const renglones = (texto: string): string[] => {
+  if (texto.includes(' · ')) {
+    const i = texto.indexOf(' · ');
+    const antes = texto.slice(0, i);
+    return [...(antes.length > 13 ? enDos(antes) : [antes]), texto.slice(i + 3)];
+  }
+  return enDos(texto);
 };
 
 /**
@@ -95,10 +104,12 @@ const SelloTinta: React.FC<{ id: string; texto: string; tono: TonoSello; ancho: 
   if (tono === 'continua') return <Banderin id={id} texto={texto} ancho={ancho} semilla={semilla} />;
   const tinta = ENTINTADO[tono === 'apagado' ? 'hueco' : 'lleno'];
   const lineas = renglones(texto);
-  const util = 320;
-  const base = lineas.length > 1 ? (tinta.raya ? 46 : 50) : 70;
+  const util = 316;
+  const n = lineas.length;
+  const base = n > 2 ? 42 : n > 1 ? (tinta.raya ? 46 : 50) : 70;
   const largo = Math.max(...lineas.map((l) => l.length));
-  const tam = Math.min(base, util / (largo * 0.5));
+  // Oswald en mayúsculas, 700: ~0,55 em por letra con su espaciado (medido en los cuadros de la muestra 18h)
+  const tam = Math.min(base, util / (largo * 0.55));
   return (
     <svg viewBox="0 0 380 190" width={ancho} height={(ancho * 190) / 380} style={{ overflow: 'visible', mixBlendMode: 'multiply', display: 'block' }}>
       <defs><FiltroDesgaste id={id} semilla={semilla} desgaste={tinta.desgaste} /></defs>
@@ -107,8 +118,9 @@ const SelloTinta: React.FC<{ id: string; texto: string; tono: TonoSello; ancho: 
         <rect x={20} y={20} width={340} height={150} rx={5} fill="none" stroke={color} strokeWidth={tinta.filete} />
         {tinta.raya ? <rect x={27} y={27} width={326} height={136} rx={4} fill="none" stroke={color} strokeWidth={tinta.filete} /> : null}
         {lineas.map((l, i) => {
-          const y = lineas.length > 1 ? 95 - tam * 0.12 + (i - 0.5) * tam * 1.12 + tam * 0.36 : 95 + tam * 0.36;
-          const estimado = l.length * tam * 0.5;
+          // renglones centrados en el sello (alto de renglón 1,12 em; la línea base va 0,36 em debajo del centro)
+          const y = 95 + (i - (n - 1) / 2) * tam * 1.12 + tam * 0.36;
+          const estimado = l.length * tam * 0.55;
           return (
             <text key={i} x={190} y={y} textAnchor="middle" fill={color} fontFamily={fuente.afiche} fontWeight={tinta.peso} fontSize={tam}
               letterSpacing={tinta.raya ? 4 : 2} {...(estimado > util ? { textLength: util, lengthAdjust: 'spacingAndGlyphs' as const } : {})}>{l}</text>
@@ -203,7 +215,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
   const etiqueta = (s: string) => <div style={{ fontFamily: fuente.imprenta, fontSize: 25, color: ETIQUETA, letterSpacing: '0.08em', lineHeight: 1, marginBottom: 4 }}>{s}</div>;
   // dónde cae cada sello: uno solo, como siempre; dos pasos, el primero más arriba y el segundo debajo, girado al revés
   const lugar = (i: number) => (dosPasos
-    ? (i === 0 ? { x: 44, y: 628, ancho: 300, rot: -9 } : { x: 64, y: 762, ancho: 300, rot: 4 })
+    ? (i === 0 ? { x: 46, y: 636, ancho: 280, rot: -7 } : { x: 58, y: 778, ancho: 280, rot: 3 })
     : { x: 50, y: 640, ancho: 330, rot: -10 });
   const segundo = dosPasos ? sellos[1] : undefined;
   const apagaPrimero = segundo ? 0.45 * tramo(t, segundo.en, 0.3, 'natural') : 0;
@@ -270,9 +282,9 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
           })}
           {/* dos pasos: el corrector une el primero con el segundo (lo que vino después) */}
           {kFlecha > 0 ? (
-            <svg width={120} height={200} style={{ position: 'absolute', left: 318, top: 650, overflow: 'visible' }}>
-              <path d="M8 40 C70 50 82 110 40 168" fill="none" stroke={ROJO_CORRECTOR} strokeWidth={6} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - kFlecha} />
-              {kFlecha > 0.92 ? <path d="M24 150 L40 170 L60 154" fill="none" stroke={ROJO_CORRECTOR} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" /> : null}
+            <svg width={80} height={200} style={{ position: 'absolute', left: 320, top: 680, overflow: 'visible' }}>
+              <path d="M4 20 C52 30 62 110 30 160" fill="none" stroke={ROJO_CORRECTOR} strokeWidth={6} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - kFlecha} />
+              {kFlecha > 0.92 ? <path d="M48 154 L30 160 L29 141" fill="none" stroke={ROJO_CORRECTOR} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" /> : null}
             </svg>
           ) : null}
           {/* CONTINÚA chico, al pie de la hoja, a la derecha: el caso sigue en otro episodio */}

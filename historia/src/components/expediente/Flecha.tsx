@@ -297,7 +297,7 @@ export const Flecha: React.FC<FlechaProps> = ({
   // rótulos: tiras de papel apoyadas al lado del trazo, en su punto del recorrido
   const accB = largos(base), LB = accB[accB.length - 1];
   const medioGrosor = cinta ? w * 0.65 : e.cuerpo === 'doble' ? w * 1.9 : Math.max(w * 1.3, 12 * esc);
-  const lugarRotulo = (pos: number, lado: 1 | -1) => {
+  const lugarRotulo = (pos: number, lado: 1 | -1, medida: { w: number; h: number }) => {
     // el rótulo sigue la dirección general (la cuerda de ±15 % alrededor de su punto), no la de una onda o un diente
     const c0 = enLargo(base, accB, LB * clamp(pos - 0.15)).p, c1 = enLargo(base, accB, LB * clamp(pos + 0.15)).p;
     const centro = enLargo(base, accB, LB * pos).p, angM = Math.atan2(c1[1] - c0[1], c1[0] - c0[0]);
@@ -305,19 +305,26 @@ export const Flecha: React.FC<FlechaProps> = ({
     if (ang > 90) ang -= 180;
     if (ang < -90) ang += 180;
     // se apoya AL LADO de la flecha sin taparla: se aleja lo que sobresale el trazo hacia ese lado cerca de su punto (las
-    // puntas de una curva, el lazo), más medio grosor, más medio rótulo
+    // puntas de una curva, el lazo), más medio grosor, más lo que mide el rótulo en esa dirección (en una flecha
+    // empinada, medio ANCHO del rótulo, no medio alto)
     const nx = -Math.sin(angM) * lado, ny = Math.cos(angM) * lado;
     // el del medio mira todo el trazo (como siempre); los demás, solo su vecindad, para no irse lejos por una curva ajena
     const vecinos = pos === 0.5 ? base : base.filter((p) => Math.hypot(p[0] - centro[0], p[1] - centro[1]) < LB * 0.3);
     const sobresale = Math.max(0, ...vecinos.map((p) => (p[0] - centro[0]) * nx + (p[1] - centro[1]) * ny));
-    const sep = sobresale + medioGrosor + 26 * esc;
-    return { x: centro[0] + nx * sep, y: centro[1] + ny * sep, ang: clamp(ang, -14, 14) };
+    // una flecha casi vertical lleva el rótulo derecho (girarlo 14° no lo alinea y solo lo tuerce)
+    const giro = Math.abs(ang) > 60 ? 0 : clamp(ang, -14, 14);
+    const medio = Math.abs(nx) * medida.w / 2 + Math.abs(ny) * medida.h / 2;
+    const sep = sobresale + medioGrosor + 6 * esc + medio;
+    return { x: centro[0] + nx * sep, y: centro[1] + ny * sep, ang: giro };
   };
   const acusada = estado === 'acusada';
   const tira = (r: { texto: string; pos: number; lado: 1 | -1; en: number; segunda?: string }, i: number) => {
     const kr = tramo(t, r.en, 0.32, 'tenso');
     if (kr <= 0) return null;
-    const l = lugarRotulo(r.pos, r.lado);
+    // medida aproximada de la tira (máquina de escribir: 0,6 em por letra; relleno y borde incluidos)
+    const largoLetras = Math.max(r.texto.length * 0.6 * 30, r.segunda ? r.segunda.length * 0.6 * 22 : 0);
+    const medida = { w: (largoLetras + 33) * esc, h: (30 * 1.05 + 13 + (r.segunda ? 22 * 1.05 + 4 : 0)) * esc };
+    const l = lugarRotulo(r.pos, r.lado, medida);
     const estilo: CSSProperties = {
       position: 'absolute', left: l.x, top: l.y, whiteSpace: 'nowrap',
       transform: `translate(-50%, -50%) translateY(${(1 - kr) * -18 * esc}px) rotate(${l.ang * 0.6 + asienta(t, r.en + 0.32, 1.3, 15, 7)}deg)`,
@@ -348,10 +355,10 @@ export const Flecha: React.FC<FlechaProps> = ({
   const pregunta = (() => {
     if (kPreg <= 0) return null;
     const o = fin.p, tam = 64 * esc;
-    // del lado de afuera de la curva, encima de la punta
+    // encima de la punta, un poco antes de llegar (no tapa la pieza a la que apunta) y siempre hacia arriba de la pantalla
     const nx = -Math.sin(fin.ang), ny = Math.cos(fin.ang);
-    const lado = ny > 0 ? -1 : 1; // siempre hacia arriba de la pantalla
-    const cx = o[0] + nx * lado * 46 * esc, cy = o[1] + ny * lado * 46 * esc;
+    const lado = ny > 0 ? -1 : 1;
+    const cx = o[0] - Math.cos(fin.ang) * 34 * esc + nx * lado * 50 * esc, cy = o[1] - Math.sin(fin.ang) * 34 * esc + ny * lado * 50 * esc;
     return (
       <svg width={1} height={1} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
         <g transform={`translate(${cx} ${cy}) rotate(8) scale(${tam / 100})`}>
