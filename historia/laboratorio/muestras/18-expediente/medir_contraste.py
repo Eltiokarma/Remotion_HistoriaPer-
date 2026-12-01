@@ -3,6 +3,7 @@
 Contraste de los textos y de las flechas de la muestra 18 (WCAG 2.x, y ΔE OKLab entre los once colores de flecha).
 
   python3 -I laboratorio/muestras/18-expediente/medir_contraste.py [cuadro_del_corcho.png]   (desde historia/)
+  python3 -I laboratorio/muestras/18-expediente/medir_contraste.py --corcho ANTES.png DESPUES.png   (ajuste del 2026-12-01)
 
 El color del corcho se mide en un cuadro renderizado (la mediana de una zona sin piezas), no se supone.
 Escribe resultados/18-expediente/contraste.json.
@@ -86,5 +87,66 @@ def main():
     print(json.dumps(res, ensure_ascii=False, indent=1))
 
 
+# Zonas de corcho sin piezas en el cuadro final de la galería de flechas (18b, 1920×1080): entre filas.
+ZONAS_LIBRES = [(425, 495, 60, 1880), (745, 800, 60, 1880)]
+
+
+def textura(ruta):
+    """Corcho de un cuadro: mediana, 5 % más claro, contraste RMS de la luminancia y energía de borde (gradiente medio),
+    que es lo que compite con un trazo fino."""
+    from PIL import Image
+    import numpy as np
+    im = np.asarray(Image.open(ruta).convert("RGB")).astype(float)
+    lin_ = np.where(im / 255 <= 0.04045, im / 255 / 12.92, ((im / 255 + 0.055) / 1.055) ** 2.4)
+    Y = 0.2126 * lin_[..., 0] + 0.7152 * lin_[..., 1] + 0.0722 * lin_[..., 2]
+    px, ys, grad = [], [], []
+    for y0, y1, x0, x1 in ZONAS_LIBRES:
+        px.append(im[y0:y1, x0:x1].reshape(-1, 3))
+        z = Y[y0:y1, x0:x1]
+        ys.append(z.ravel())
+        g = np.hypot(np.diff(z, axis=1)[:-1], np.diff(z, axis=0)[:, :-1])
+        grad.append(g.ravel())
+    px, ys, grad = np.concatenate(px), np.concatenate(ys), np.concatenate(grad)
+    hexa = lambda v: "#" + "".join(f"{int(round(c)):02x}" for c in v)
+    mediana = hexa(np.median(px, axis=0))
+    claro = hexa(np.median(px[ys >= np.percentile(ys, 95)], axis=0))
+    oscuro = hexa(np.median(px[ys <= np.percentile(ys, 5)], axis=0))
+    return {"mediana": mediana, "claro_5pct": claro, "oscuro_5pct": oscuro,
+            "contraste_rms": round(float(ys.std() / ys.mean()), 3),
+            "rango_claro_oscuro": cr(claro, oscuro),
+            "gradiente_medio_x1000": round(float(grad.mean() * 1000), 2)}
+
+
+def corcho(antes, despues):
+    rel = (H / "src/components/expediente/relaciones.ts").read_text(encoding="utf-8")
+    colores = dict(re.findall(r"\n  (\w+): \{\n    forma: '[^']*', cuerpo: '\w+', color: '(#[0-9a-f]{6})'", rel))
+    papel, placa = "#ede4d3", "#241a13"
+    res = {}
+    for nombre, ruta in (("antes", antes), ("despues", despues)):
+        t = textura(ruta)
+        res[nombre] = {**t,
+                       "halo_papel_sobre_mediana": cr(papel, t["mediana"]), "halo_papel_sobre_claro": cr(papel, t["claro_5pct"]),
+                       "placa_rotulo_sobre_mediana": cr(placa, t["mediana"]),
+                       "tinta_sin_halo_sobre_mediana": {k: cr(v, t["mediana"]) for k, v in colores.items()}}
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "contraste-corcho.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(res, ensure_ascii=False, indent=1))
+
+
+def sellos():
+    hoja = "#efe7d6"
+    res = {k: cr(v, hoja) for k, v in {"impune_rojo": "#b3261e", "sin_pena_registrada": SIN_PENA}.items()}
+    res["delta_e_oklab_impune_sin_pena"] = round(sum((x - y) ** 2 for x, y in zip(oklab("#b3261e"), oklab(SIN_PENA))) ** 0.5, 3)
+    print(json.dumps(res, ensure_ascii=False, indent=1))
+    return res
+
+
+SIN_PENA = "#8a4b3e"
+
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) == 4 and sys.argv[1] == "--corcho":
+        corcho(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) == 2 and sys.argv[1] == "--sellos":
+        sellos()
+    else:
+        main()

@@ -44,34 +44,66 @@ export const camaraCorcho = (t: number, inicio: { x: number; y: number; escala: 
 
 // --- tablero ------------------------------------------------------------------------------------------------
 
-/** Tablero de corcho con marco de madera y la luz de una lámpara arriba a la izquierda. */
-export const TableroCorcho: React.FC<{ ancho?: number; alto?: number; textura?: string | null; marco?: number; children?: ReactNode }> = ({
-  ancho = 1920, alto = 1080, textura = RUTAS_EXPEDIENTE.corcho, marco = 34, children,
-}) => (
-  <div style={{ position: 'absolute', left: 0, top: 0, width: ancho, height: alto, background: '#5a3d22' }}>
-    {/* marco de madera: dos tonos y una arista de luz */}
-    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(135deg, #7a5530 0%, #5b3b1f 45%, #4a2f18 100%)',
-      boxShadow: 'inset 0 0 0 3px #3a2412, inset 3px 3px 0 5px rgba(255,220,170,.18)' }} />
-    <div style={{ position: 'absolute', left: marco, top: marco, width: ancho - 2 * marco, height: alto - 2 * marco, overflow: 'hidden',
-      boxShadow: 'inset 0 6px 14px rgba(0,0,0,.55), inset 0 0 0 2px rgba(0,0,0,.4)' }}>
-      {textura ? (
-        <Img src={compartido(textura)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: 'contrast(0.72) brightness(0.97) saturate(0.92)' }} />
-      ) : (
-        <svg width="100%" height="100%" style={{ position: 'absolute', inset: 0 }}>
-          <filter id="corcho-ruido" x="0" y="0" width="100%" height="100%" colorInterpolationFilters="sRGB">
-            <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves={3} seed={18} />
-            <feColorMatrix type="matrix" values="0 0 0 0 0.6  0 0 0 0 0.41  0 0 0 0 0.25  0 0 0 -1.4 1.05" />
-          </filter>
-          <rect width="100%" height="100%" fill="#9a6940" />
-          <rect width="100%" height="100%" filter="url(#corcho-ruido)" />
-        </svg>
-      )}
-      {/* luz de lámpara: de arriba a la izquierda; el borde de abajo a la derecha cae en sombra */}
-      <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse 75% 85% at 28% 22%, rgba(255,226,170,.20) 0%, rgba(255,226,170,0) 55%, rgba(20,10,0,.38) 100%)' }} />
+/** Zona de lectura del corcho, en coordenadas del tablero (dentro del marco). */
+export type ZonaLectura = { x: number; y: number; ancho: number; alto: number; /** borde difuminado, px */ borde?: number };
+
+/**
+ * Corcho «liso» detrás de la lectura (Gerson, 2026-12-01, DIRECCION_EXPEDIENTE §13): la misma textura desenfocada,
+ * con menos contraste y un poco más oscura. Sigue leyéndose como corcho, pero las vetas dejan de competir con las flechas
+ * finas y con los rótulos. Medido en laboratorio/muestras/18-expediente/INFORME.md («Ajustes aprobados»).
+ */
+const FILTRO_CORCHO = 'contrast(0.72) brightness(0.97) saturate(0.92)';
+const FILTRO_CORCHO_LISO = 'blur(2px) contrast(0.5) brightness(0.86) saturate(1.3)';
+
+/**
+ * Tablero de corcho con marco de madera y la luz de una lámpara arriba a la izquierda.
+ * `lectura`: dónde baja la textura para leer. `'todo'` (por defecto) alisa el tablero entero, que en el expediente es
+ * casi todo zona de lectura; una zona alisa solo ese rectángulo, con borde difuminado (el resto queda con su veta);
+ * `null` deja la textura original.
+ */
+export const TableroCorcho: React.FC<{ ancho?: number; alto?: number; textura?: string | null; marco?: number; lectura?: 'todo' | ZonaLectura | null; children?: ReactNode }> = ({
+  ancho = 1920, alto = 1080, textura = RUTAS_EXPEDIENTE.corcho, marco = 34, lectura = 'todo', children,
+}) => {
+  const imagen = (filtro: string) => (
+    <Img src={compartido(textura ?? '')} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: filtro }} />
+  );
+  let mascara: CSSProperties | null = null;
+  if (lectura && lectura !== 'todo') {
+    const { x, y, ancho: w, alto: h, borde = 60 } = lectura;
+    const h1 = `linear-gradient(to right, transparent ${x - borde}px, #000 ${x}px, #000 ${x + w}px, transparent ${x + w + borde}px)`;
+    const v1 = `linear-gradient(to bottom, transparent ${y - borde}px, #000 ${y}px, #000 ${y + h}px, transparent ${y + h + borde}px)`;
+    mascara = { maskImage: `${h1}, ${v1}`, maskComposite: 'intersect', WebkitMaskImage: `${h1}, ${v1}`, WebkitMaskComposite: 'source-in' };
+  }
+  return (
+    <div style={{ position: 'absolute', left: 0, top: 0, width: ancho, height: alto, background: '#5a3d22' }}>
+      {/* marco de madera: dos tonos y una arista de luz */}
+      <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(135deg, #7a5530 0%, #5b3b1f 45%, #4a2f18 100%)',
+        boxShadow: 'inset 0 0 0 3px #3a2412, inset 3px 3px 0 5px rgba(255,220,170,.18)' }} />
+      <div style={{ position: 'absolute', left: marco, top: marco, width: ancho - 2 * marco, height: alto - 2 * marco, overflow: 'hidden',
+        boxShadow: 'inset 0 6px 14px rgba(0,0,0,.55), inset 0 0 0 2px rgba(0,0,0,.4)' }}>
+        {textura ? (
+          <>
+            {lectura === 'todo' ? null : imagen(FILTRO_CORCHO)}
+            {/* el desenfoque come el borde de la imagen: se agranda un poco para que no entre el fondo por los lados */}
+            {lectura ? <div style={{ position: 'absolute', inset: 0, ...mascara }}><div style={{ position: 'absolute', inset: -8 }}>{imagen(FILTRO_CORCHO_LISO)}</div></div> : null}
+          </>
+        ) : (
+          <svg width="100%" height="100%" style={{ position: 'absolute', inset: 0 }}>
+            <filter id="corcho-ruido" x="0" y="0" width="100%" height="100%" colorInterpolationFilters="sRGB">
+              <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves={3} seed={18} />
+              <feColorMatrix type="matrix" values="0 0 0 0 0.6  0 0 0 0 0.41  0 0 0 0 0.25  0 0 0 -1.4 1.05" />
+            </filter>
+            <rect width="100%" height="100%" fill="#9a6940" />
+            <rect width="100%" height="100%" filter="url(#corcho-ruido)" />
+          </svg>
+        )}
+        {/* luz de lámpara: de arriba a la izquierda; el borde de abajo a la derecha cae en sombra */}
+        <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse 75% 85% at 28% 22%, rgba(255,226,170,.20) 0%, rgba(255,226,170,0) 55%, rgba(20,10,0,.38) 100%)' }} />
+      </div>
+      <div style={{ position: 'absolute', left: marco, top: marco, width: ancho - 2 * marco, height: alto - 2 * marco }}>{children}</div>
     </div>
-    <div style={{ position: 'absolute', left: marco, top: marco, width: ancho - 2 * marco, height: alto - 2 * marco }}>{children}</div>
-  </div>
-);
+  );
+};
 
 // --- chinche ------------------------------------------------------------------------------------------------
 

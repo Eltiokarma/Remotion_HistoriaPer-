@@ -1,0 +1,50 @@
+{
+ "antes": {
+  "mediana": "#83654b",
+  "claro_5pct": "#a48465",
+  "oscuro_5pct": "#573e2a",
+  "contraste_rms": 0.372,
+  "rango_claro_oscuro": 2.85,
+  "gradiente_medio_x1000": 20.45,
+  "halo_papel_sobre_mediana": 4.24,
+  "halo_papel_sobre_claro": 2.74,
+  "placa_rotulo_sobre_mediana": 3.19,
+  "tinta_sin_halo_sobre_mediana": {
+   "dinero": 1.22,
+   "cargo": 1.68,
+   "proteccion": 1.44,
+   "denuncia": 3.2,
+   "deuda": 1.62,
+   "parentesco_negocio": 1.39,
+   "castigo": 1.74,
+   "flujo": 1.17,
+   "contrato": 1.43,
+   "despojo": 2.33,
+   "favor": 1.16
+  }
+ },
+ "despues": {
+  "mediana": "#785d47",
+  "claro_5pct": "#927659",
+  "oscuro_5pct": "#55402e",
+  "contraste_rms": 0.325,
+  "rango_claro_oscuro": 2.3,
+  "gradiente_medio_x1000": 3.68,
+  "halo_papel_sobre_mediana": 4.82,
+  "halo_papel_sobre_claro": 3.36,
+  "placa_rotulo_sobre_mediana": 2.8,
+  "tinta_sin_halo_sobre_mediana": {
+   "dinero": 1.08,
+   "cargo": 1.48,
+   "proteccion": 1.27,
+   "denuncia": 2.81,
+   "deuda": 1.42,
+   "parentesco_negocio": 1.22,
+   "castigo": 1.53,
+   "flujo": 1.03,
+   "contrato": 1.26,
+   "despojo": 2.05,
+   "favor": 1.02
+  }
+ }
+}

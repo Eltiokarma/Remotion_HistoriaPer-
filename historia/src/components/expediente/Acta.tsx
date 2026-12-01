@@ -17,9 +17,9 @@ import { FotoExpediente, type FotoProps } from './Foto';
 
 export type CampoActa = { etiqueta: string; valor: string; en: number; /** segunda línea, más chica (equivalencia, nota). */ nota?: string };
 
-export type SelloActa = { texto: string; en: number; tono: 'rojo' | 'tinta' | 'azul' | 'ocre' | 'gris' };
+export type SelloActa = { texto: string; en: number; tono: 'rojo' | 'apagado' | 'tinta' | 'azul' | 'ocre' | 'gris' };
 
-const TONOS: Record<SelloActa['tono'], string> = { rojo: '#b3261e', tinta: '#231a12', azul: '#2c4a73', ocre: '#7d5a12', gris: '#4a4d52' };
+const TONOS: Record<SelloActa['tono'], string> = { rojo: '#b3261e', apagado: '#8a4b3e', tinta: '#231a12', azul: '#2c4a73', ocre: '#7d5a12', gris: '#4a4d52' };
 /** Etiquetas de las casillas: ocre oscuro sobre el papel (medido 5,9:1; el ocre del canal, 2,0:1, no alcanza). */
 const ETIQUETA = '#6b5332';
 
@@ -27,8 +27,19 @@ const ETIQUETA = '#6b5332';
  * El sello según `que_le_paso` y su base (reparto.json, convenciones). Con base INF (lectura nuestra porque el libro no
  * registra pena) el sello NO dice «IMPUNE»: dice «SIN PENA REGISTRADA» (Gerson, 2026-12-01, DIRECCION_EXPEDIENTE §3).
  */
+/**
+ * Cómo se entinta cada sello. IMPUNE es rojo lleno: marco grueso y letra gruesa (es una condena del canal, con fuente).
+ * SIN PENA REGISTRADA es otra cosa, un hueco del registro, y no debe leerse igual (Gerson, 2026-12-01,
+ * DIRECCION_EXPEDIENTE §13): marrón rojizo apagado, marco punteado y doble filete fino, letra delgada y la tinta más
+ * floja. Medido sobre la hoja: 5,4:1 (rojo de IMPUNE: 5,3:1); ΔE OKLab entre los dos, 0,09.
+ */
+const ENTINTADO: Record<'lleno' | 'hueco', { marco: number; raya?: string; filete: number; peso: number; opacidad: number; desgaste: number }> = {
+  lleno: { marco: 9, filete: 3, peso: 700, opacidad: 0.92, desgaste: 0.3 },
+  hueco: { marco: 4.5, raya: '16 8', filete: 1.8, peso: 500, opacidad: 0.9, desgaste: 0.26 },
+};
+
 export const selloDe = (queLePaso: string, base: string): Omit<SelloActa, 'en'> => {
-  if (queLePaso === 'impune') return base === 'INF' ? { texto: 'SIN PENA REGISTRADA', tono: 'rojo' } : { texto: 'IMPUNE', tono: 'rojo' };
+  if (queLePaso === 'impune') return base === 'INF' ? { texto: 'SIN PENA REGISTRADA', tono: 'apagado' } : { texto: 'IMPUNE', tono: 'rojo' };
   if (queLePaso === 'castigado') return { texto: 'CASTIGADO', tono: 'tinta' };
   if (queLePaso === 'absuelto') return { texto: 'ABSUELTO', tono: 'azul' };
   if (queLePaso === 'ascendido') return { texto: 'ASCENDIDO', tono: 'ocre' };
@@ -62,6 +73,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
   const golpe = asienta(t, sello.en, 2.2, 38, 16);
   const ks = tramo(t, sello.en - 0.16, 0.16, 'tenso');
   const color = TONOS[sello.tono];
+  const tinta = ENTINTADO[sello.tono === 'apagado' ? 'hueco' : 'lleno'];
   // el texto completo ocupa su lugar desde el principio (invisible) y la máquina escribe encima: nada se corre al escribir
   const reserva = (completo: string, escrito: string, estilo: React.CSSProperties) => (
     <div style={{ position: 'relative', ...estilo }}>
@@ -123,19 +135,20 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
           {ks > 0 ? (
             <div style={{ position: 'absolute', left: 50, top: 640, width: 330, transform: `rotate(-10deg) scale(${mix(1.7, 1, ks) + asienta(t, sello.en, 0.06, 30, 12)})`, transformOrigin: '50% 50%', opacity: clamp(ks * 2.5) }}>
               <svg viewBox="0 0 380 190" width={330} height={165} style={{ overflow: 'visible', mixBlendMode: 'multiply' }}>
-                <defs><FiltroDesgaste id="acta-sello" semilla={11} desgaste={0.3} /></defs>
-                <g filter="url(#acta-sello)" opacity={0.92}>
-                  <rect x={6} y={6} width={368} height={178} rx={10} fill="none" stroke={color} strokeWidth={9} />
-                  <rect x={20} y={20} width={340} height={150} rx={5} fill="none" stroke={color} strokeWidth={3} />
+                <defs><FiltroDesgaste id="acta-sello" semilla={11} desgaste={tinta.desgaste} /></defs>
+                <g filter="url(#acta-sello)" opacity={tinta.opacidad}>
+                  <rect x={6} y={6} width={368} height={178} rx={10} fill="none" stroke={color} strokeWidth={tinta.marco} strokeDasharray={tinta.raya} />
+                  <rect x={20} y={20} width={340} height={150} rx={5} fill="none" stroke={color} strokeWidth={tinta.filete} />
+                  {tinta.raya ? <rect x={27} y={27} width={326} height={136} rx={4} fill="none" stroke={color} strokeWidth={tinta.filete} /> : null}
                   {sello.texto.split(' ').length > 2
                     ? (() => {
                       const p = sello.texto.split(' ');
                       const corte = Math.ceil(p.length / 2);
                       return [p.slice(0, corte).join(' '), p.slice(corte).join(' ')].map((l, i) => (
-                        <text key={i} x={190} y={86 + i * 56} textAnchor="middle" fill={color} fontFamily={fuente.afiche} fontWeight={700} fontSize={50} letterSpacing={2}>{l}</text>
+                        <text key={i} x={190} y={86 + i * 56} textAnchor="middle" fill={color} fontFamily={fuente.afiche} fontWeight={tinta.peso} fontSize={tinta.raya ? 46 : 50} letterSpacing={tinta.raya ? 4 : 2}>{l}</text>
                       ));
                     })()
-                    : <text x={190} y={116} textAnchor="middle" fill={color} fontFamily={fuente.afiche} fontWeight={700} fontSize={70} letterSpacing={3}>{sello.texto}</text>}
+                    : <text x={190} y={116} textAnchor="middle" fill={color} fontFamily={fuente.afiche} fontWeight={tinta.peso} fontSize={70} letterSpacing={3}>{sello.texto}</text>}
                 </g>
               </svg>
             </div>
