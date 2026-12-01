@@ -57,14 +57,14 @@ Los colectivos investigados (`oficiales_premiados`, `diplomaticos_londres`, `con
 | De → a | Tipo | Texto | Estado | Escena | Fuente | Nota |
 |---|---|---|---|---|---|---|
 | `la_serna` → `pezuela` | cargo | `LO DEPONE, 1821` | — | ESC 1 | Q, p. 121 | Ya existe en el Ep. 1: sumar `ep2`; cruza la costura de 1821 |
-| las autoridades del virreinato → `elite_comercial_lima` | despojo | `PRÉSTAMOS DE GUERRA DEL VIRREINATO` | — | ESC 1 | Q, p. 129 | Nueva. El libro dice «las autoridades»; no nombra a Pezuela |
-| `estado` → la caja (no llega) | flujo | `CASI NADA LLEGA A LA CAJA` | `no_paso` | ESC 2 | Q, p. 131 | Nueva: las haciendas secuestradas que no se vendieron |
+| las autoridades del virreinato → `elite_comercial_lima` | despojo | `PRÉSTAMOS DE GUERRA` (y debajo, chico, `DEL VIRREINATO`) | — | ESC 1 | Q, p. 129 | Nueva. El libro dice «las autoridades»; no nombra a Pezuela |
+| `estado` → la caja (no llega) | flujo | `CASI NADA A LA CAJA` | `no_paso` | ESC 2 | Q, p. 131 | Nueva: las haciendas secuestradas que no se vendieron |
 | `cochrane` → `estado` | despojo | `SE COBRA EN PLATA` | — | ESC 2 | Q, p. 132 | Nueva |
-| `gente_comun` → `estado` | dinero | `SE PAGARÁ DESPUÉS, MÁS CARO` (antes `PAGARÁN MÁS CARO`) | — | ESC 3, y llega a 1850 en la ESC 9 | Q, p. 136 | Cambia el texto y se vuelve una flecha larga sobre el riel |
+| `gente_comun` → `estado` | dinero | `SE PAGARÁ MÁS CARO` (antes `PAGARÁN MÁS CARO`) | — | ESC 3, y llega a 1850 en la ESC 9 | Q, p. 136 | Cambia el texto y se vuelve una flecha larga sobre el riel |
 | `olmedo_paredes` → `kinder` | denuncia | `NO DEVUELVE LOS BONOS` | — | **ESC 9** (antes ESC 5) | Q, p. 140, n. 30 | Se muda por la regla del ancla: la voz lo dice en la ESC 9 |
 | `quiros` — `kinder`, `quiros` — `robertson` | parentesco_negocio | `SOCIOS EN LONDRES` | — | **ESC 7** (la pieza ya no se clava en la ESC 4) | Q, p. 154, n. 69 | Igual |
 | `osma`, `barreda`, `rivero` → `gibbs` | dinero | `PIDEN 0,5 % PARA ELLOS` | `no_paso` | ESC 9 | Q, p. 178 y n. 136 | Nueva. El libro dice que la pidieron y que Gibbs solo la habría pagado con justificación; no dice que se pagara |
-| `estado` → `bonistas` | flujo | `MITAD DEL GUANO VENDIDO EN GRAN BRETAÑA` (antes `MITAD DEL GUANO`) | — | ESC 9 | V, p. 26 y n. 40 | El rótulo dice dónde: la mitad no era de todo el guano |
+| `estado` → `bonistas` | flujo | `MITAD DEL GUANO` (y debajo, chico, `VENDIDO EN GRAN BRETAÑA`) (antes `MITAD DEL GUANO`) | — | ESC 9 | V, p. 26 y n. 40 | El rótulo dice dónde: la mitad no era de todo el guano |
 
 ## 4. Campos que el v5 llena
 

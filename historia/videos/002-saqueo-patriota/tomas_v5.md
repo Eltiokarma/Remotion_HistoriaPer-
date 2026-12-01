@@ -7,17 +7,17 @@
 | Escena | Estado | Frases (toma → v5) | Nuevas o cambiadas | Qué se hace |
 |---|---|---|---|---|
 | s00 | **cambia** | 6 → 7 | 3 | Se regenera la toma |
-| s01 | **cambia** | 7 → 19 | 14 | Se regenera la toma (el marco de la guerra es nuevo) |
-| s02 | **cambia** | 14 → 20 | 8 | Se regenera la toma |
+| s01 | **cambia** | 7 → 21 | 16 | Se regenera la toma (el marco de la guerra es nuevo) |
+| s02 | **cambia** | 14 → 21 | 9 | Se regenera la toma |
 | s03 | **cambia** | 10 → 16 | 8 | Se regeneran las dos tomas (antes y después del silencio) |
 | s04 | **cambia** | 11 → 16 | 6 | Se regenera la toma |
 | s05 | **igual** | 12 → 12 | 0 | Se conserva `voz/s05.mp3`; cambian pausas, en el montaje |
-| s06 | **cambia** | 13 → 18 | 7 | Se regenera la toma |
+| s06 | **cambia** | 13 → 19 | 8 | Se regenera la toma |
 | s07 | **igual** | 13 → 13 | 0 | Se conserva `voz/s07.mp3`; cambian pausas, en el montaje |
-| s08 | **cambia** | 13 → 17 | 8 | Se regenera la toma |
+| s08 | **cambia** | 13 → 18 | 8 | Se regenera la toma |
 | s09 | **cambia** | 26 → 32 | 10 | Se regenera la toma 0 (frases 0 a 30); la toma 1, «Próximo episodio: La deuda defraudada.», se conserva |
 
-**Cuánto es.** De las 2567 palabras del v5, 976 están en frases nuevas o cambiadas. Como la voz se graba en una toma por escena (`CLAUDE.md` §1.1), se regeneran ocho escenas enteras: unas 2140 palabras, alrededor de 13 000 caracteres (estimado a seis caracteres por palabra; ElevenLabs cobra por carácter y el costo exacto no se midió).
+**Cuánto es.** De las 2566 palabras del v5, 961 están en frases nuevas o cambiadas. Como la voz se graba en una toma por escena (`CLAUDE.md` §1.1), se regeneran ocho escenas enteras: unas 2140 palabras, alrededor de 13 000 caracteres (estimado a seis caracteres por palabra; ElevenLabs cobra por carácter y el costo exacto no se midió).
 
 **Por qué no se conservan más tomas.** Una frase cambiada en medio de una toma obliga a regenerarla entera: empalmar una frase suelta suena a otra distancia del micrófono (lección del 10 de noviembre de 2026). Las escenas 5 y 7 se dejaron sin tocar a propósito: sus mecanismos ya se entendían, y lo que les faltaba era aire.
 
@@ -25,7 +25,7 @@
 
 - Leer `guion-v5.md`.
 - `REGRABA = {"s00", "s01", "s02", "s03", "s04", "s06", "s08", "s09"}`; s05 y s07 siguen comparándose frase por frase con la toma y mandan sus pausas largas a `respiros_montaje`.
-- `EMOCION`: `s00` 7 frases · `s01` 19 · `s02` 20 · `s03` 16, con la frase 14 en voz baja («Esa deuda la terminaría pagando la gente común, y más cara.») · `s04` 16 · `s05` 12 · `s06` 18 · `s07` 13 · `s08` 17 · `s09` 32, con la frase 30 en voz baja («En marzo de mil ochocientos cincuenta, una ley abrió el camino para pagarlos.») y la 31 cálida.
+- `EMOCION`: `s00` 7 frases · `s01` 21 · `s02` 21 · `s03` 16, con la frase 14 en voz baja («Esa deuda la terminaría pagando la gente común, y más cara.») · `s04` 16 · `s05` 12 · `s06` 19 · `s07` 13 · `s08` 18 · `s09` 32, con la frase 30 en voz baja («En marzo de mil ochocientos cincuenta, una ley abrió el camino para pagarlos.») y la 31 cálida.
 - `CORTES = {"s03": {"14": 2.0}, "s09": {"30": 6.0}}`: el silencio de la ESC 3 pasa de la frase 8 a la 14, y el corte antes de «Próximo episodio», de la 24 a la 30.
 - El script quita los comentarios HTML antes de leer la voz: las marcas `<!-- NUEVA -->`, `<!-- CAMBIA -->`, `<!-- AIRE: … -->` y `<!-- VERIFICAR: … -->` no se leen. Las tres frases con `<!-- VERIFICAR -->` de la ESC 1 (el desembarco, la proclamación y el fin de la guerra) **no deberían grabarse hasta tener su fuente**: si la fecha cambia, cambia la toma.
 
@@ -58,7 +58,7 @@ Frases de la toma vieja que salen o se reescriben:
 
 ### s01 · ESC 1 — Una guerra sin caja
 
-**Cambia.** Frases: 7 en `narracion.json` → 19 en el v5 (5 iguales, 14 nuevas o cambiadas; 2 de la toma vieja salen o se reescriben).
+**Cambia.** Frases: 7 en `narracion.json` → 21 en el v5 (5 iguales, 16 nuevas o cambiadas; 2 de la toma vieja salen o se reescriben).
 
 | # | Frase del v5 | Frente a la toma | Pausa (s) |
 |---|---|---|---|
@@ -73,14 +73,16 @@ Frases de la toma vieja que salen o se reescriben:
 | 8 | La caja del Estado, el erario, ya estaba en ruinas antes de que llegara San Martín. | **nueva o cambiada** | 0,4 |
 | 9 | Para pelear, las autoridades del rey les habían sacado préstamos a los comerciantes ricos de Lima: unos voluntarios, otros a la fuerza. | **nueva o cambiada** | 2 |
 | 10 | De ahí salen las dos deudas de esta historia. | **nueva o cambiada** | 0,5 |
-| 11 | La deuda de adentro es la que un país tiene con su propia gente; la de afuera, la que tiene con acreedores extranjeros, como el préstamo de Londres. | **nueva o cambiada** | 1 |
-| 12 | La de adentro venía de lejos. | **nueva o cambiada** | 0,4 |
-| 13 | En el episodio anterior vimos el crédito público de la colonia: los préstamos con interés que la élite le hacía al tesoro del rey. | igual | 0,6 |
-| 14 | Según Quiroz, el Perú independiente heredó más de catorce millones de pesos de deuda colonial, y aclara que era legítima: se debía de verdad. | igual | 1 |
-| 15 | Los primeros años de la república sumaron otros reclamos sin pagar, por unos siete millones de pesos más. | igual | 2 |
-| 16 | Entonces, el país nació con dos deudas. | igual | 0,4 |
-| 17 | La de adentro venía de la colonia y de la guerra; la de afuera empezaba en Londres. | igual | 4 → 1 |
-| 18 | Vamos a seguirlas año por año, hasta mil ochocientos cuarenta y nueve, y a anotar en cada caso quién se llevó qué, y qué le pasó. | **nueva o cambiada** | 5 |
+| 11 | La deuda de adentro es la que un país tiene con su propia gente. | **nueva o cambiada** | 0,5 |
+| 12 | La de afuera es la que tiene con acreedores extranjeros, como el préstamo de Londres. | **nueva o cambiada** | 1 |
+| 13 | La de adentro venía de lejos. | **nueva o cambiada** | 0,4 |
+| 14 | En el episodio anterior vimos el crédito público de la colonia: los préstamos con interés que la élite le hacía al tesoro del rey. | igual | 0,6 |
+| 15 | Según Quiroz, el Perú independiente heredó más de catorce millones de pesos de deuda colonial, y aclara que era legítima: se debía de verdad. | igual | 1 |
+| 16 | Los primeros años de la república sumaron otros reclamos sin pagar, por unos siete millones de pesos más. | igual | 2 |
+| 17 | Entonces, el país nació con dos deudas. | igual | 0,4 |
+| 18 | La de adentro venía de la colonia y de la guerra; la de afuera empezaba en Londres. | igual | 4 → 1 |
+| 19 | Vamos a seguirlas año por año, hasta mil ochocientos cuarenta y nueve. | **nueva o cambiada** | 0,4 |
+| 20 | En cada caso vamos a anotar quién se llevó qué, y qué le pasó. | **nueva o cambiada** | 5 |
 
 Frases de la toma vieja que salen o se reescriben:
 
@@ -89,7 +91,7 @@ Frases de la toma vieja que salen o se reescriben:
 
 ### s02 · ESC 2 — Saqueo patriota
 
-**Cambia.** Frases: 14 en `narracion.json` → 20 en el v5 (12 iguales, 8 nuevas o cambiadas; 2 de la toma vieja salen o se reescriben).
+**Cambia.** Frases: 14 en `narracion.json` → 21 en el v5 (12 iguales, 9 nuevas o cambiadas; 2 de la toma vieja salen o se reescriben).
 
 | # | Frase del v5 | Frente a la toma | Pausa (s) |
 |---|---|---|---|
@@ -105,14 +107,15 @@ Frases de la toma vieja que salen o se reescriben:
 | 9 | La idea era venderlas para llenar la caja. | **nueva o cambiada** | 0,4 |
 | 10 | Pero con la economía por los suelos eran difíciles de vender, así que casi no le dejaron dinero al Estado. | **nueva o cambiada** | 0,8 |
 | 11 | Con los años, la mayor parte se entregó a oficiales que pedían recompensa por la guerra. | igual | 1 |
-| 12 | La cuenta queda así: el dueño perdió su hacienda, el Estado no cobró casi nada por ella, y la tierra terminó en manos de un oficial. | **nueva o cambiada** | 3 |
+| 12 | La cuenta queda así: el dueño perdió su hacienda, el Estado no cobró casi nada, y la tierra terminó en manos de un oficial. | **nueva o cambiada** | 3 |
 | 13 | En el episodio anterior, el premio era lo que se llevaba el virrey. | igual | 0,5 |
 | 14 | Ahora el premio era una hacienda. | igual | 0,8 |
 | 15 | Entre los oficiales premiados estuvo José Rufino Echenique. | igual | 2,5 |
 | 16 | Tampoco se salvó la plata que el gobierno de San Martín había juntado. | **nueva o cambiada** | 0,4 |
-| 17 | Se la llevó el almirante Thomas Cochrane, el jefe de la flota chilena de la expedición: no le habían pagado, y se cobró por su cuenta. | **nueva o cambiada** | 3 |
-| 18 | Quiroz le puso un nombre a todo esto. | igual | 1 |
-| 19 | Saqueo patriota. | igual | 2,5 |
+| 17 | Se la llevó el almirante Thomas Cochrane, el jefe de la flota chilena de la expedición. | **nueva o cambiada** | 0,4 |
+| 18 | No le habían pagado, y se cobró por su cuenta. | **nueva o cambiada** | 3 |
+| 19 | Quiroz le puso un nombre a todo esto. | igual | 1 |
+| 20 | Saqueo patriota. | igual | 2,5 |
 
 Frases de la toma vieja que salen o se reescriben:
 
@@ -195,7 +198,7 @@ Frases de la toma vieja que salen o se reescriben:
 
 ### s06 · ESC 6 — La plata que se iba por mar
 
-**Cambia.** Frases: 13 en `narracion.json` → 18 en el v5 (11 iguales, 7 nuevas o cambiadas; 2 de la toma vieja salen o se reescriben).
+**Cambia.** Frases: 13 en `narracion.json` → 19 en el v5 (11 iguales, 8 nuevas o cambiadas; 2 de la toma vieja salen o se reescriben).
 
 | # | Frase del v5 | Frente a la toma | Pausa (s) |
 |---|---|---|---|
@@ -206,17 +209,18 @@ Frases de la toma vieja que salen o se reescriben:
 | 4 | Según Quiroz, una parte salía de contrabando. | igual | 2 → 3 |
 | 5 | El contrabando funcionaba así. | **nueva o cambiada** | 0,4 |
 | 6 | La plata en bruto, la plata piña, debía pagarle al Estado un impuesto de la quinta parte antes de venderse. | **nueva o cambiada** | 0,6 |
-| 7 | Si el minero se la vendía antes a un comerciante, y el comerciante la subía a un barco de guerra extranjero, salía del país sin pagar nada. | **nueva o cambiada** | 2,5 |
-| 8 | Un comerciante alemán, Heinrich Witt, lo dejó escrito en su diario. | igual | 0,5 |
-| 9 | En julio de mil ochocientos veinticinco supervisó un despacho de sesenta mil dólares para la casa inglesa Antony Gibbs. | igual | 0,5 |
-| 10 | Habló con el arriero que había traído plata piña desde Arequipa. | **nueva o cambiada** | 0,5 |
-| 11 | También conversó con un piloto que se había comprometido a subirla de contrabando a un barco de guerra. | igual | 0,4 |
-| 12 | Se hizo esa noche, sin contratiempos. | igual | 2,5 → 6 |
-| 13 | En tierra, el contrabando tenía protectores. | igual | 0,5 |
-| 14 | El prefecto era la autoridad del gobierno en su departamento. | **nueva o cambiada** | 0,5 |
-| 15 | Según un diplomático francés, como prefecto de Arequipa, La Fuente protegía el contrabando y desvió fondos públicos hasta juntar al menos doscientos mil pesos. | igual | 0,6 |
-| 16 | Era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos. | igual | 3 → 4 |
-| 17 | Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar, protegida por las autoridades que debían detenerla. | igual | 5 |
+| 7 | Pero el minero podía vendérsela antes a un comerciante. | **nueva o cambiada** | 0,4 |
+| 8 | Y si el comerciante la subía a un barco de guerra extranjero, salía del país sin pagar nada. | **nueva o cambiada** | 2,5 |
+| 9 | Un comerciante alemán, Heinrich Witt, lo dejó escrito en su diario. | igual | 0,5 |
+| 10 | En julio de mil ochocientos veinticinco supervisó un despacho de sesenta mil dólares para la casa inglesa Antony Gibbs. | igual | 0,5 |
+| 11 | Habló con el arriero que había traído plata piña desde Arequipa. | **nueva o cambiada** | 0,5 |
+| 12 | También conversó con un piloto que se había comprometido a subirla de contrabando a un barco de guerra. | igual | 0,4 |
+| 13 | Se hizo esa noche, sin contratiempos. | igual | 2,5 → 6 |
+| 14 | En tierra, el contrabando tenía protectores. | igual | 0,5 |
+| 15 | El prefecto era la autoridad del gobierno en su departamento. | **nueva o cambiada** | 0,5 |
+| 16 | Según un diplomático francés, como prefecto de Arequipa, La Fuente protegía el contrabando y desvió fondos públicos hasta juntar al menos doscientos mil pesos. | igual | 0,6 |
+| 17 | Era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos. | igual | 3 → 4 |
+| 18 | Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar, protegida por las autoridades que debían detenerla. | igual | 5 |
 
 Frases de la toma vieja que salen o se reescriben:
 
@@ -245,7 +249,7 @@ Frases de la toma vieja que salen o se reescriben:
 
 ### s08 · ESC 8 — La década de los adelantos
 
-**Cambia.** Frases: 13 en `narracion.json` → 17 en el v5 (9 iguales, 8 nuevas o cambiadas; 4 de la toma vieja salen o se reescriben).
+**Cambia.** Frases: 13 en `narracion.json` → 18 en el v5 (10 iguales, 8 nuevas o cambiadas; 3 de la toma vieja salen o se reescriben).
 
 | # | Frase del v5 | Frente a la toma | Pausa (s) |
 |---|---|---|---|
@@ -258,19 +262,19 @@ Frases de la toma vieja que salen o se reescriben:
 | 6 | Y las consignaciones iban a casas dispuestas también a sobornar a funcionarios de sucesivos gobiernos. | igual | 1 |
 | 7 | Desde mil ochocientos cuarenta y dos, el consignatario más importante fue la casa Gibbs: la misma para la que Witt despachaba plata. | igual | 3 |
 | 8 | El que vendía el guano llevaba las cuentas, y además era el prestamista de su cliente. | **nueva o cambiada** | 0,5 |
-| 9 | Para Quiroz, así los consignatarios tenían pocos incentivos para ser honestos con esas cuentas; y un gobierno que les debía plata tenía pocos motivos para cambiarlos. | **nueva o cambiada** | 2,5 |
-| 10 | Un diplomático de Estados Unidos contó cómo fue uno de esos préstamos. | **nueva o cambiada** | 0,4 |
-| 11 | El gobierno aceptó que una cuarta parte de lo que dejaba su guano se le pagara con sus propios papeles de deuda. | **nueva o cambiada** | 0,5 |
-| 12 | Esos papeles valían en la calle alrededor de la quinta parte de lo que decían. | **nueva o cambiada** | 0,6 |
-| 13 | Es decir: de cada cien pesos de guano, veinticinco se le pagaban al Estado con papel que valía unos cinco. | **nueva o cambiada** | 4 |
-| 14 | En los años cuarenta, según la investigadora Catalina Vizcarra, el guano le dejó al Estado unos cinco millones y medio de pesos. | igual | 0,4 |
-| 15 | La mayor parte llegó como adelantos. | igual | 1,2 |
-| 16 | Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que le prestaba al Estado. | igual | 6 → 5 |
+| 9 | Para Quiroz, así los consignatarios tenían pocos incentivos para ser honestos con las cuentas. | igual | 1 → 0,5 |
+| 10 | Y un gobierno que les debía plata tenía pocos motivos para cambiarlos. | **nueva o cambiada** | 2,5 |
+| 11 | Un diplomático de Estados Unidos contó cómo fue uno de esos préstamos. | **nueva o cambiada** | 0,4 |
+| 12 | El gobierno aceptó que una cuarta parte de lo que dejaba su guano se le pagara con sus propios papeles de deuda. | **nueva o cambiada** | 0,5 |
+| 13 | Esos papeles valían en la calle alrededor de la quinta parte de lo que decían. | **nueva o cambiada** | 0,6 |
+| 14 | Es decir: de cada cien pesos de guano, veinticinco se le pagaban al Estado con papel que valía unos cinco. | **nueva o cambiada** | 4 |
+| 15 | En los años cuarenta, según la investigadora Catalina Vizcarra, el guano le dejó al Estado unos cinco millones y medio de pesos. | igual | 0,4 |
+| 16 | La mayor parte llegó como adelantos. | igual | 1,2 |
+| 17 | Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que le prestaba al Estado. | igual | 6 → 5 |
 
 Frases de la toma vieja que salen o se reescriben:
 
 - «El consignatario vendía el guano en el extranjero y cobraba una comisión.»
-- «Para Quiroz, así los consignatarios tenían pocos incentivos para ser honestos con las cuentas.»
 - «En uno de esos préstamos, según un diplomático de Estados Unidos, el gobierno aceptó cobrar en papeles de deuda una porción de su guano.»
 - «Esos papeles valían alrededor de la quinta parte de lo que decían.»
 
