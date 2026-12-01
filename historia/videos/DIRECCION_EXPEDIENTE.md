@@ -319,3 +319,19 @@ Gerson aprobó las muestras del laboratorio (`laboratorio/muestras/18-expediente
 - Ep. 4: Elías **ASCENDIDO** (E1); la sorpresa del gato después del pico, sobre fondo de la paleta (E2); la tarjeta
   final anuncia el episodio siguiente, que hay que fijar (E3); «José» o «Joseph» Hegan se investiga, aunque suenan
   igual (E4); ~12:04 (E5).
+
+## 15. Decisiones cerradas (Gerson, 2026-12-01: «sigue tus recomendaciones»)
+
+- **Ep. 1:** se regraba **s00** con el giro y la pregunta al principio (B1); **Amat entra en la voz** de s08 con lo que dice
+  Quiroz, pp. 106–109 (B2). **Vega sin cadena**: su monto es la versión de Ulloa, y la exageración va solo con
+  responsabilidad respaldada por el autor.
+- **Ep. 2:** «un juicio **en Inglaterra**» (C4: la carta dice «en este país», escrita desde Londres). La Fuente con
+  cadena mediana (más de 200 000 pesos, según Quiroz); Bolívar sin cadena; la flecha **acusada** (roja de dinero, «?» en
+  la punta y «SEGÚN LA ACUSACIÓN») entra en la convención; el nombre completo de Quiroz no se agrega en s01 (ya va en
+  s09 y con su medallón; no se regraba s01 por eso).
+- **Ep. 3:** la pregunta nueva del gancho se queda. **Torrico en nivel 2**, no 3: la talla sigue al monto que da la
+  fuente, y su monto oficial es bajo aunque Quiroz diga que su participación fue «mucho mayor» (p. 174).
+- **Ep. 4:** el Ep. 5 se titula **«El contrato Dreyfus»**. Lo de Hegan se dice con cautela: «probablemente el mismo
+  Joseph Hegan del primer canje», porque es una inferencia nuestra.
+- **La sorpresa del gato va sobre fondo ocre** en toda la serie (contrasta con el azul y no compite con el rojo de la
+  culpa ni con los colores de las flechas).
