@@ -171,6 +171,16 @@
       "bytes": 3231283,
       "subido": "2026-11-29"
     },
+    "public/videos/001-el-hombre/imagenes/higgsfield/mar-olas-bucle.mp4": {
+      "sha256": "d5fb0c3e498c5d111f48e37abff5ffe817b8ef4df0d0fbad67f477477c890870",
+      "bytes": 3496700,
+      "subido": "2026-12-01"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/mar-olas-original.mp4": {
+      "sha256": "b87fd67831f75a5a32922a7384a89184aeb6f709cef9e94fd7815c3d999116c7",
+      "bytes": 3050353,
+      "subido": "2026-12-01"
+    },
     "public/videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-a.png": {
       "sha256": "91f846f7d637435647a322f4768868aed4e8b4f68f9bf13efd66b237e6184d87",
       "bytes": 1569295,
@@ -290,6 +300,11 @@
       "sha256": "410a9140ecb97009fab3b296447b8dee098343bd49c6ac18fce08512b685dc75",
       "bytes": 5530462,
       "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-callao-noche.png": {
+      "sha256": "73bdc66f06beb5fbe8ad92e1b60ee2d277d7dcf9789e525fa8e788033d94de85",
+      "bytes": 8015255,
+      "subido": "2026-12-01"
     },
     "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-limpio-chincha.png": {
       "sha256": "ffe189a87753108c61fad548a63c475ba99a4e674db0364dff28f16367010f84",
@@ -436,6 +451,86 @@
       "bytes": 6623210,
       "subido": "2026-12-01"
     },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-26-legajo-atado.png": {
+      "sha256": "f33ec913ff7abd74f16457586b5a18ef2f4bcee87fedcf0537967a1401edc00b",
+      "bytes": 6231959,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-27-moneda-plata.png": {
+      "sha256": "181326194d02cf0b9cf1dd130403668acc35beb27ac7f5a33066b11858691e68",
+      "bytes": 7821001,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-29-barra-plata.png": {
+      "sha256": "91ac49b008ae42a74d7fb13df59acc9e98713f2473c34f10d00b1db92f4718ce",
+      "bytes": 4693900,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-30-plata-pina.png": {
+      "sha256": "e79c67543b10747b605ffec4a47fafdefa8b1e2a79ec500e206b31d084d785f6",
+      "bytes": 7228883,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-31-balanza.png": {
+      "sha256": "1d4148dd1558d12f2865903c545e2201521f81388e778e2b546f115e50dfc276",
+      "bytes": 5163262,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-43-moneda-oro-libra.png": {
+      "sha256": "503a7d17e046be722bc2aa974c9f804e96521fda715f1ba997206f2ee149037f",
+      "bytes": 7043032,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-49-caliz-candelero.png": {
+      "sha256": "e972bbe76171baa1ba46193173f79b7bca10700dfeea413041847bcf89c21a69",
+      "bytes": 3528988,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-50-cofre-caudales.png": {
+      "sha256": "f1c04fdafec8e4518da3f03133d34f00406fd5ac2301ba4aecc1b8f4cfd49159",
+      "bytes": 8049883,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-51-fajo-billetes.png": {
+      "sha256": "03de462face2a7eed80339a2acae18fdf6f3e84684add6adfc2dafd59b8e9acd",
+      "bytes": 5913321,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-52-fragata-guerra.png": {
+      "sha256": "32b1de3c5a0a899fadb2fc29852ad1f635e2d51a2e1fa9148674c6a9291ea69f",
+      "bytes": 4284112,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-53-bote-remos.png": {
+      "sha256": "ef726abf40e38f425d09434e1ded41ecd896ff6cec5776d14229fa72939ac618",
+      "bytes": 3234765,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-54-frasco-laboratorio.png": {
+      "sha256": "ef12c9ceb41d5a8273635b6be5b47e508bf427b203cf2cab8c49437f0431d1cf",
+      "bytes": 4136853,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-59-farol.png": {
+      "sha256": "3f865263490c85d0125f2f9eb15fed84488e3ff76aa5345a7b0db86d5307b802",
+      "bytes": 4682895,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-60-hueso-harina-sangre.png": {
+      "sha256": "f6cacd3748c2f27881b770afc0a4fe7e875a87c4e74853042cf1416fda2b1016",
+      "bytes": 2174635,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-61-letrero-se-vende.png": {
+      "sha256": "3e84119e7d6f25b011b93b5dcf7caa2bff8f60c2c7136163bd8739be9ca22ce9",
+      "bytes": 7242316,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-65-cajon-escritorio.png": {
+      "sha256": "33843a3f213c50d74bf0fe4bf8d1369aed55bdb0333c17d48401e093040516f8",
+      "bytes": 8359762,
+      "subido": "2026-12-01"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-islas.png": {
       "sha256": "400bca0e3fd842fb4b3e67c23d91c568e0213af5b319ff90ac13a8484e072fdd",
       "bytes": 2368851,
@@ -571,6 +666,11 @@
       "bytes": 1855443,
       "subido": "2026-11-29"
     },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Agustin_Gamarra.jpg": {
+      "sha256": "1b22b46b802330a3810ac7fd0e66daae7437afb1f0a224deacff74f41d8069bf",
+      "bytes": 840341,
+      "subido": "2026-12-01"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Castilla1.jpg": {
       "sha256": "7fd6488ba7b2a0d748d7d5bfff7c3575333ec231e4040ba05eb2e6a3f43ae3ed",
       "bytes": 105937,
@@ -580,6 +680,11 @@
       "sha256": "b58c382036ee8aaef860308ca840d57ee48cc3c9b151deb159b1d01c6c04a1d1",
       "bytes": 367673,
       "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Jose_de_la_Riva_Aguero.jpg": {
+      "sha256": "fae3ef5108574f2f06a50b1c2dacdd2d534d0875634efd3cd1da823d1da756e8",
+      "bytes": 1091641,
+      "subido": "2026-12-01"
     },
     "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Jose_Rufino_Echenique.jpg": {
       "sha256": "f940fa68873bde88ab074b6a04a42d334393eefc58436ed33031eddb630f9583",
@@ -591,10 +696,20 @@
       "bytes": 423390,
       "subido": "2026-11-28"
     },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Juan_Garcia_del_Rio.jpg": {
+      "sha256": "1847d66c3311ec6f8211f75985f7e09ccabd729e0bf0d58f327148f0bc497256",
+      "bytes": 14501,
+      "subido": "2026-12-01"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Manuel_de_Mendiburu_Bonet.jpg": {
       "sha256": "b117ab3dbb75015cd3b75a8049de7a49cab788488971c4985f71e3ead3b6211b",
       "bytes": 41950,
       "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png": {
+      "sha256": "f4b540a774aaee874b67d3aacb5b03bc6de16974279337be788d45fda2262a13",
+      "bytes": 7582602,
+      "subido": "2026-12-01"
     },
     "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castilla.png": {
       "sha256": "a2cb26c3e63e22adaf73186cc83f72f6489047c00cc9e534c47e79e589e474b5",
@@ -611,9 +726,29 @@
       "bytes": 1980653,
       "subido": "2026-11-28"
     },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-gamarra.png": {
+      "sha256": "c3708a4079d36a63178e1e77aac3e3e1513a6b9845eed5a05012e5dbbdb1182c",
+      "bytes": 7464124,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-garcia-del-rio.png": {
+      "sha256": "f66c30d7fa57f5db49734e097730b8d45067e9e1cabb3687b9107dd88dde363c",
+      "bytes": 7187648,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-fuente.png": {
+      "sha256": "c9e67929c3fba8d8caecea0f3dfc934e21c6fb40ee5c596a68734133cdff9004",
+      "bytes": 7661807,
+      "subido": "2026-12-01"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-mendiburu.png": {
       "sha256": "03480d90a3252d63774c5f14fa9c9b784bee98953b1a2b834257c09dcead44f0",
       "bytes": 7828555,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-monteagudo.png": {
+      "sha256": "2f9ecf099b38820c49bc905bda46836a73b94a38d48b75442590c0be7ffc86c8",
+      "bytes": 7274107,
       "subido": "2026-12-01"
     },
     "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-novoa.png": {
@@ -621,9 +756,34 @@
       "bytes": 1390111,
       "subido": "2026-11-28"
     },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-paroissien.png": {
+      "sha256": "98366fc3658b969743015e96651d2b273ef517bba74fb47e1f8726c1b87bc6b9",
+      "bytes": 7517764,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png": {
+      "sha256": "6f7ace1da663599265e47c9cc24b6818c49eb397d4594495dbab0ff71f4c7dd3",
+      "bytes": 7646394,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-san-martin.png": {
+      "sha256": "b6eff01c78424300d64ac646bf16aab95987b36c8675d31aa865158e22c205fb",
+      "bytes": 7352574,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830-chistera.png": {
+      "sha256": "c2a6f946c93d50c5fd4f5d6b4c83bd5dcc936a2859987833a9276c32b5e6378b",
+      "bytes": 5125334,
+      "subido": "2026-12-01"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png": {
       "sha256": "d8bc40d5de5cd298ecfb47971663bf10615005370ab4c54e119ef33cb5182d04",
       "bytes": 4975993,
+      "subido": "2026-12-01"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-sucre.png": {
+      "sha256": "70ce8aebb01b3c032fa8b92267ba19382da62c024979e81f6f11f7ec80014c12",
+      "bytes": 7570912,
       "subido": "2026-12-01"
     },
     "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-torrico.png": {

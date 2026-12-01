@@ -81,6 +81,8 @@ esos años.
 
 Medallones para San Martín, Monteagudo, Sucre, O'Higgins, Bolívar, García del Río, Paroissien, Riva-Agüero y Gutiérrez de la Fuente: retratos de época en Wikimedia Commons, con licencia por verificar. Echenique ya tiene medallón (en la galería del 0·3). Kinder y Tudor van en silueta.
 
+**Actualizado el 1 de diciembre de 2026:** los retratos se buscaron en Commons y los medallones se redibujaron con Higgsfield; ver «Retratos de Commons (1 de diciembre de 2026)» e «Imágenes generadas con Higgsfield (2026-12-01)», al final. O'Higgins no está en el storyboard v2 y no se buscó.
+
 ## V · Catalina Vizcarra
 
 «Guano, compromisos creíbles y el pago de la deuda externa peruana del siglo XIX», *Economía* (PUCP), vol. XXXIV, n.º 67, 2011, pp. 9–39. Es la traducción de «Guano, Credible Commitments, and Sovereign Debt Repayment in Nineteenth-Century Peru», *The Journal of Economic History*, 69 (2), 2009. [PDF de la revista](https://revistas.pucp.edu.pe/index.php/economia/article/download/2612/2561/10105). Leído el 21 de noviembre de 2026; página impresa = página del PDF + 8.
@@ -112,3 +114,88 @@ Páginas de Quiroz que el v3 usa por primera vez o que resolvieron un `[VERIFICA
 - **p. 179.** Los intereses impagos «recalculados a 65 por ciento de su valor»; el «premio» no revelado «para los comisionados peruanos».
 - **p. 545.** «Desde la época colonial, el contrabando contribuyó a la pérdida de la renta tributaria debida por el comercio y la plata, a una tasa de 20 por ciento […]. En el temprano periodo republicano, tales tasas perduraron». Es la base de «plata sin quintar, que no había pagado el impuesto de la quinta parte» en 1825 [INF: Quiroz no usa ahí la palabra *quinto*; el quinto real como impuesto del 20 % a la plata está en el Ep. 1, Q, p. 92, `../005-la-plata-y-el-mercurio/fuentes.md`].
 - **pp. 546–551.** Cuadro A.3 (1820–1829: 27 millones, con sus cinco categorías, entre ellas las indirectas); cuadro A.4 (1820–1829: costo de 135 % del gasto y 6,1 % del PBI, con el A.3 como fuente, p. 548); el A.7 se arma «luego de calcular los costos de la corrupción en las décadas» (p. 550) y da para la independencia temprana 139 % del gasto y 6,1 % del PBI (p. 551). Por eso la voz dice que la cifra incluye costos indirectos.
+
+## Retratos de Commons (1 de diciembre de 2026)
+
+Retratos de época para redibujar los medallones del Ep. 2. Datos copiados de la página de cada archivo en Wikimedia Commons
+(consulta del 1 de diciembre de 2026 a la API de Commons: licencia, autor, fecha y procedencia). Commons limitó las
+descargas desde la nube de Claude (error 429), así que solo tres originales quedaron en disco, en
+`public/videos/003-la-deuda-defraudada/imagenes/retratos/` (fuera de git). Los otros seis los importó Higgsfield
+directamente desde la dirección de Commons para usarlos como referencia; **falta bajar su copia local** con el nombre que
+indica la tabla.
+
+| Persona | Archivo en Commons | Autor y fecha según Commons | Licencia según Commons | Copia local |
+|---|---|---|---|---|
+| Simón Bolívar | [File:Simón Bolívar, 1825.jpg](https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar,_1825.jpg) | José Gil de Castro, 1825 (dedicado por Bolívar a Sir Robert Wilson: «Retrato mío hecho en Lima con la más grande exactitud y semejanza») | Dominio público | falta (`commons-Simon_Bolivar_1825.jpg`) |
+| José de San Martín | [File:RETRATO DEL GENERAL JOSÉ DE SAN MARTÍN 1818.jpg](https://commons.wikimedia.org/wiki/File:RETRATO_DEL_GENERAL_JOS%C3%89_DE_SAN_MART%C3%8DN_1818.jpg) | José Gil de Castro, Santiago de Chile, 1818 | Dominio público | falta (`commons-San_Martin_1818.jpg`) |
+| Antonio José de Sucre | [File:Anonimo 006.JPG](https://commons.wikimedia.org/wiki/File:Anonimo_006.JPG) | Anónimo, sin fecha; Museo Bolivariano, Caracas | Dominio público [VERIFICAR fecha: si es posterior a su muerte] | falta (`commons-Sucre_Anonimo_006.jpg`) |
+| Bernardo de Monteagudo | [File:Bernardo de Monteagudo.jpg](https://commons.wikimedia.org/wiki/File:Bernardo_de_Monteagudo.jpg) | V. S. Noroña, 1876 (foto de una copia restaurada). **Póstumo** (Monteagudo murió en 1825) y discutido: la fuente que cita Commons es un artículo de *La Gaceta* sobre qué rostro es el verdadero | Dominio público [VERIFICAR parecido: retrato póstumo] | falta (`commons-Bernardo_de_Monteagudo.jpg`) |
+| Juan García del Río | [File:Juan García del Río.jpg](https://commons.wikimedia.org/wiki/File:Juan_Garc%C3%ADa_del_R%C3%ADo.jpg) | Manuel José Paredes Alvarado, siglo XIX (miniatura); vía Biblioteca Luis Ángel Arango | Dominio público. Solo 221 × 300 px | `commons-Juan_Garcia_del_Rio.jpg` |
+| James (Diego) Paroissien | [File:Diego Paroissien.jpg](https://commons.wikimedia.org/wiki/File:Diego_Paroissien.jpg) | Autor desconocido; tomado del libro *Historia Argentina* de Diego Abad de Santillán (TEA, Buenos Aires, 1971) | Dominio público según Commons [VERIFICAR: la página no da autor ni fecha del retrato original; Paroissien murió en 1827] | falta (`commons-Diego_Paroissien.jpg`) |
+| José de la Riva-Agüero | [File:Jose de la Riva Aguero Sanchez Boquete.JPG](https://commons.wikimedia.org/wiki/File:Jose_de_la_Riva_Aguero_Sanchez_Boquete.JPG) | Pintor no identificado, siglo XIX; Instituto Riva-Agüero (PUCP) | Dominio público | `commons-Jose_de_la_Riva_Aguero.jpg` |
+| Antonio Gutiérrez de la Fuente | [File:Antonio Gutierrez de la Fuente.jpg](https://commons.wikimedia.org/wiki/File:Antonio_Gutierrez_de_la_Fuente.jpg) | Estudio Courret, siglo XIX; Archivo Courret, BNP. Es una foto de vejez (Courret abrió en 1863): en 1823–1831 era mucho más joven. Commons tiene también un retrato de hacia 1825 de Francis Martin Drexel (`File:LaFuente.jpg`, 255 × 359 px), más cercano a la edad del Ep. 2 | Dominio público | falta (`commons-Antonio_Gutierrez_de_la_Fuente.jpg`) |
+| Agustín Gamarra | [File:Agustin Gamarra.jpg](https://commons.wikimedia.org/wiki/File:Agustin_Gamarra.jpg) | Autor desconocido, 1830 | Dominio público | `commons-Agustin_Gamarra.jpg` |
+
+## Imágenes generadas con Higgsfield (2026-12-01)
+
+Lote aprobado por Gerson el 2026-12-01 (~70 créditos): las imágenes que faltaban del Ep. 2 según `revision_manuscrito_v3.md`
+(§8) cruzadas con `storyboard-v2.json` y con `../../recursos/generar-ep1-a-ep4.json`. De las 34 que faltaban, siete ya se
+habían generado ese mismo día en el lote del Ep. 4 (`obj-18`, `obj-19`, `obj-22`, `obj-23`, `obj-25`, `medallon-castilla`,
+`medallon-silueta-civil-1830`; ver `../004-el-lavado/fuentes.md`); aquí van las **27 restantes**, ninguna repetida.
+
+Modelo `gpt_image_2_6` (Higgsfield), `output_format: png`, `resolution: 2k`, `quality: high`; `background` y relación de
+aspecto como en el JSON. Prompt **tal cual el del JSON** (las fichas están en `../../recursos/inventario-ep1-a-ep4.md`, §5).
+En los medallones, el item tenía `bloqueado_por` (faltaba el retrato); se generó al tener el retrato de Commons. Archivos en la galería
+única del Ep. 3: objetos, papeles y fondo en `public/videos/003-la-deuda-defraudada/imagenes/chatgpt/`, medallones en
+`imagenes/retratos/` (fuera de git; **falta subirlos a R2** con `npm run recursos:subir`). **Licencia:** términos de Higgsfield
+para el contenido generado por el usuario [VERIFICAR antes de publicar], igual que en el Ep. 4 y la galería de ChatGPT.
+Ningún papel es facsímil y ningún objeto tiene texto: los textos los escribe Remotion. Los nueve medallones de personas son
+redibujos de los retratos de Commons de la sección anterior; ninguna cara es inventada. La silueta no tiene rasgos.
+
+Referencias subidas como `image_references` (de `public/videos/003-la-deuda-defraudada/imagenes/`):
+`chatgpt/reclamante-a-ofrece-folio.png` y `chatgpt/trabajador-2b-levanta-saco.png` (objetos); `chatgpt/obj-09-folio-sencillo.png`
+y `chatgpt/obj-04-vale.png` (legajo); `chatgpt/obj01-06-mar.png` y `chatgpt/fondo-limpio-chincha.png` (fondo); `chatgpt/obj01-07-barco.png`
+(fragata, además de las dos de objetos); `retratos/medallon-novoa.png` y `chatgpt/intermediario-explica-tramite.png` (silueta);
+`retratos/medallon-echenique.png` más el retrato de Commons de cada persona (medallones).
+
+**Créditos medidos:** saldo 828,75 antes y 762,75 después: **66 créditos**. Las 27 imágenes cotizaban 2 créditos cada una (54;
+`estimate_image_cost` del 1 de diciembre). La diferencia de 12 no se pudo atribuir (la lista de transacciones de Higgsfield
+dio error); puede ser la importación por dirección de los seis retratos o un gasto de otra sesión [VERIFICAR]. No se repitió
+ninguna imagen.
+
+**Revisión del 2026-12-01** (hoja de contactos sobre gris claro y oscuro): todas las de fondo transparente tienen canal alfa
+real (ningún borde del lienzo con alfa mayor que 1); nada recortado, ningún texto legible, ningún escudo ni bandera, ningún
+rojo vivo.
+
+| Archivo | Id | Job | Referencias | Escenas (storyboard v2) | Revisión |
+|---|---|---|---|---|---|
+| `fondo-callao-noche.png` | f-callao | `d38a9357-c88d-4967-92ec-980ff3ee5175` | mar, fondo limpio | 6.1, 6.3, 6.4, 6.8, 6.9, 6.13 | Bahía de noche con luna, costa baja a la izquierda con luces cálidas, dos tercios derechos de agua libres. Más pictórica que la galería (poco contorno de tinta) |
+| `medallon-silueta-civil-1830-chistera.png` | m-sil-civil-chistera | `6ab184b3-31d6-40ff-8e03-ac550459f6c9` | Novoa, intermediario | 4.3, 4.5, 7.13 | Perfil a la derecha con chistera, sin rasgos; se distingue de la silueta civil sin sombrero |
+| `obj-26-legajo-atado.png` | p-legajo | `e02c8662-2853-4ca8-95d3-29fb1e48a650` | folio, vale | 1.3, 1.4, 9.17 | Pliegos irregulares atados en cruz con cinta verde apagado; lados rectos para apilar |
+| `obj-27-moneda-plata.png` | o-moneda-plata | `739f5ffa-df55-43f6-9d50-3ce99e807a72` | objetos | 0.4, 0.6, 0.7, 5.5, 5.6, 6.2 | De frente, canto estriado, corona de laurel genérica sin letras ni escudo |
+| `obj-29-barra-plata.png` | o-barra-plata | `bdc22fcc-99ac-4192-91e6-39dfae1db2fd` | objetos | 6.3, 6.4 | Barra fundida con tres marcas de punzón borrosas, sin números |
+| `obj-30-plata-pina.png` | o-plata-pina | `bbcd495b-0236-458c-ab48-c4d5e58eec2d` | objetos | 6.7 | Cono poroso sin marcas |
+| `obj-31-balanza.png` | o-balanza | `5619c6fb-01d9-4253-8c25-265cb7365053` | objetos | 0.4 | Cruz nivelada, platillos vacíos a la misma altura |
+| `obj-43-moneda-oro-libra.png` | o-moneda-oro | `53526031-26f5-445c-8669-ce4b6b3779b3` | objetos | 0.4 | Igual de grande que la de plata en el lienzo (se escala en Remotion); laurel genérico sin letras |
+| `obj-49-caliz-candelero.png` | o-caliz | `fbbe4024-e240-45e3-91fe-da4a5f8a6529` | objetos | 3.5 | Cáliz y candelero separados; el candelero trae una vela blanca que el prompt no pedía |
+| `obj-50-cofre-caudales.png` | o-cofre | `2ef7c2ef-81d9-4261-8b18-bc6d2f63b00e` | objetos | 3.5 | Cofre cerrado con flejes y bocallave, sin emblema |
+| `obj-51-fajo-billetes.png` | o-fajo | `eabcce30-2cf6-4415-aef1-69e98a54f04a` | objetos | 3.8, 9.18 | Billetes en blanco con filete fino, atados con cordel marrón |
+| `obj-52-fragata-guerra.png` | o-fragata | `712c6c22-6025-4ccd-87ba-11a09c228e07` | barco, objetos | 6.1, 6.3, 6.8 | Tres palos, velas aferradas, fila de portas, proa a la izquierda; sin banderas (la bandera se dibuja en Remotion, `[DEFINIR]` de la revisión) |
+| `obj-53-bote-remos.png` | o-bote | `b93dffdf-1370-41c6-8f61-54728c9bd736` | objetos | 6.8 | Proa a la derecha, remos recogidos, dos cajones; sin personas |
+| `obj-54-frasco-laboratorio.png` | o-frasco | `280ae6d2-37a8-446c-b361-97c24eefc004` | objetos | 7.2 | Matraz con polvo ocre hasta la mitad y corcho |
+| `obj-59-farol.png` | o-farol | `3a07f188-7f59-44c0-a98a-ec06dcae56fd` | objetos | 6.3, 6.4 | Farol de mano apagado (con un candil adentro) |
+| `obj-60-hueso-harina-sangre.png` | o-hueso | `55e8d679-16f1-4433-ac9a-f7f3a2b1b7c1` | objetos | 7.2 | Hueso y cuenco de polvo oscuro, en grises; sin rojo |
+| `obj-61-letrero-se-vende.png` | o-letrero | `fd68301f-4246-4cf3-828d-cad4893d900b` | objetos | 2.8 | Tabla colgada de dos sogas, superficie vacía |
+| `obj-65-cajon-escritorio.png` | o-cajon | `cb65a431-7e85-4074-b07e-ede5a9e4395c` | objetos | 6.12 | Cajón medio abierto y vacío; sale con su mueble pequeño, no solo el cajón |
+| `medallon-riva-aguero.png` | m-riva-aguero | `92504d23-8487-4442-b003-bbb97b4c7bbb` | su retrato (PUCP), Echenique | 4.6, 4.7, 4.8 | Cotejado con el retrato: pelo, patillas, cuello alto, charreteras, banda bicolor apagada; el uniforme rojo pasó a sepia |
+| `medallon-garcia-del-rio.png` | m-garcia-del-rio | `82b7e90e-9370-43d7-ad4a-d1f2a844f796` | su miniatura, Echenique | 4.2 | Cotejado con la miniatura: cara, pelo corto, corbatín blanco y levita oscura |
+| `medallon-gamarra.png` | m-gamarra | `166c30cc-239d-4d6c-b99f-e37b145a05c1` | su retrato (1830), Echenique | 7.3 | Cotejado con el retrato: cara, pelo, cuello bordado, charreteras y banda bicolor apagada |
+| `medallon-bolivar.png` | m-bolivar | `7a922737-ac60-42fc-8840-180b0513cfed` | Gil de Castro 1825, Echenique | 3.3, 3.7, 5.3 | Uniforme de cuello bordado, patillas, pelo revuelto. **No cotejado con el original en pantalla** (sin copia local) |
+| `medallon-san-martin.png` | m-san-martin | `e820f5e2-5c4d-466f-8fa3-29ff59682284` | Gil de Castro 1818, Echenique | 2.3 | Uniforme con charreteras y banda azul apagada. **No cotejado** (sin copia local) |
+| `medallon-sucre.png` | m-sucre | `bb298145-8940-4950-9e2d-580b997d3dc6` | anónimo del Museo Bolivariano, Echenique | 3.7 | Pelo rizado, patillas, uniforme bordado. **No cotejado** (sin copia local) |
+| `medallon-monteagudo.png` | m-monteagudo | `ef13993e-8ae8-4e75-9f03-c0222737fdec` | Noroña 1876, Echenique | 2.3, 2.4, 2.6 | Levita, corbatín, condecoraciones, cinta listada pequeña. **No cotejado** (sin copia local); retrato póstumo |
+| `medallon-paroissien.png` | m-paroissien | `d385061c-fcc7-4c2a-8b7f-9b2f02c4ce7d` | su retrato (libro de 1971), Echenique | 4.2, 4.5 | De perfil a la izquierda, pelo ondulado, cuello alto. **No cotejado** (sin copia local); licencia [VERIFICAR] |
+| `medallon-la-fuente.png` | m-la-fuente | `eef6dfed-b73c-4845-895a-d188f61c1b92` | foto Courret, Echenique | 4.8, 6.10, 9.10 (y Ep. 3, 3.4) | Bigote, pelo canoso, levita militar con charreteras; edad de la foto (mayor que en 1823–1831). **No cotejado** (sin copia local) |
+
+Pendiente: bajar las seis copias locales que faltan y cotejar con ellas sus medallones antes del render final; subir todo a
+R2; el visto bueno de Gerson a los medallones (como en el Ep. 3).
