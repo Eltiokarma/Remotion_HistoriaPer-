@@ -42,7 +42,7 @@ def _escena(n, base, cambios=None):
 # muertes de la mita, la derrota de Ulloa, la locura de Alasta, la ejecución de Túpac Amaru y la frase que responde la pregunta.
 EMOCION = {
     "s00": _escena(10, S, {9: Q}),
-    "s01": _escena(9, B),
+    "s01": _escena(10, B),  # A2 (1 dic. 2026): + la re-promesa al cerrar la escena
     "s02": _escena(12, B),
     "s03": _escena(12, B),
     "s04": _escena(13, S, {7: Q}),

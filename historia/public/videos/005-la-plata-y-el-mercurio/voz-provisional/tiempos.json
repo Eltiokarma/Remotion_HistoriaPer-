@@ -55,7 +55,7 @@
   ]
  },
  "s01": {
-  "duracion": 53.49,
+  "duracion": 60.6,
   "frases": [
    {
     "desde": 0.3,
@@ -101,6 +101,11 @@
     "desde": 47.49,
     "hasta": 52.49,
     "texto": "Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción."
+   },
+   {
+    "desde": 53.49,
+    "hasta": 59.6,
+    "texto": "Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está por qué Ulloa perdió."
    }
   ]
  },

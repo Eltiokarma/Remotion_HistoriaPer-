@@ -95,6 +95,9 @@ En mil setecientos cuarenta y nueve escribieron un informe secreto para los mini
 
 Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí. [PAUSA 0,6s] Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción. [PAUSA 1s]
 
+Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está por qué Ulloa perdió. [PAUSA 1s]
+<!-- re-promesa (revisión A2, 1 de diciembre de 2026): recuerda la pregunta del gancho antes de cuatro escenas de mecanismo; ver revision_A2_2026-12-01.md -->
+
 **Imagen:**
 - «mil setecientos treinta y cinco»: línea de tiempo horizontal, la primera del episodio, que recorre `natural` de 1758 hacia atrás, a 1735; un tic por década. Ficha: `1735 · ENCARGO DEL REY FELIPE V`. Medallones de Ulloa y Jorge Juan [VERIFICAR retratos], con `ULLOA, 19 AÑOS · JUAN, 22 AÑOS`.
 - «medir la forma de la Tierra»: en el mapa, un arco de meridiano cerca de Quito, trazado en tiza.
@@ -103,7 +106,9 @@ Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de
 - Sin voz, después de la ruta (recorte R4: salió de la voz), en un respiro de montaje de unos 5,5 s cortado en la misma pausa: un barco pequeño en el Atlántico; los papeles caen al agua y se hunden despacio (`ligero`, sin bucle visible). Ficha: `OCTUBRE DE 1744 · REGRESAN EN BARCOS SEPARADOS`; después, sola, `CAPTURADO POR LOS BRITÁNICOS, ULLOA ECHA AL MAR SUS PAPELES`. Si el respiro no se corta, la ficha sale y quedan el barco y los papeles.
 - «un informe secreto»: el manuscrito, con su título real abreviado: `«DISCURSO Y REFLEXIONES POLÍTICAS…» · 1749`. Con la cita, la cámara se acerca `solemne` a una sola línea que se escribe a pluma, legible: «Empieza el abuso del Perú desde aquellos que debieran corregirlo». El corrector la subraya en rojo. Quietud de 1,5 s.
 - «Hablaban del virrey»: debajo de la cita, una corona (el rey, lejos, en Madrid) y un sillón con la ficha `VIRREY`, unido por una línea roja a un grupo de siluetas `GRUPOS DE PODER LOCALES`. Es el piso de arriba de la pirámide del botín, que empieza aquí.
+- «Para Quiroz» (A2): su medallón (`medallon-quiroz-b.png`, el del Prólogo) y la ficha `ALFONSO W. QUIROZ · HISTORIADOR` / `HISTORIA DE LA CORRUPCIÓN EN EL PERÚ (2013)` en el carril de abajo: es su primera mención en el episodio, y quien no vio el Prólogo no sabe quién es.
 - «un texto fundador»: la cita de Quiroz en una tarjeta, con su página.
+- «Antes de volver a Huancavelica» (A2): la mesa queda quieta, con todo lo dicho a la vista; la frase recuerda la promesa del gancho.
 - Sin voz, al cerrar la escena (recorte R2: salió de la voz), en un respiro de montaje de unos 7 s: la entrada del *Diccionario de autoridades* en tipografía de época, completa como la transcribe Quiroz (p. 76, n. 39), como textura; se leen solo dos líneas, de a una: la definición, «mala costumbre, o abuso, introducido contra la ley», y la última, «corruptela de algunos Corregidores», que el corrector subraya. Ficha: `DICCIONARIO DE LA REAL ACADEMIA · 1729`. La palabra queda escrita en la pizarra de tiza. Si el respiro no se corta, sale la entrada y queda solo la palabra en la pizarra.
 
 **Sonido:** la pluma en la cita; el agua en los papeles al mar; un tic por cada lugar de la ruta.
