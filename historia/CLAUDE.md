@@ -96,6 +96,10 @@ episodio para inventar. Para *Historia de la corrupción en el Perú*:
   inflada, la flecha hacia el Estado); apagado, para una pérdida (§4). Las dos primeras, decididas
   por Gerson el 2026-11-03. Fuera de eso, no: si el rojo aparece en todo, ya no significa nada.
 - **El tema del canal** (quena sobre bombo y charango) suena solo al final.
+- **El expediente** (dictado por Gerson el 2026-12-01): el corcho de la evidencia, la galería de flechas
+  por tipo de relación, el acta por personaje con su sello (impune o no), los rostros como foto de
+  expediente y los respiros del gato y el cuervo. Todo en [`videos/DIRECCION_EXPEDIENTE.md`](videos/DIRECCION_EXPEDIENTE.md),
+  que manda sobre los animatics.
 
 ## 2. Estructura del repo
 

@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **44** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **45** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -99,6 +99,7 @@ gantt
   Bajar de R2 los recursos gráficos (Ep. 3 y Ep. 4) :done, serierecursosr2ep3ep4, 2026-12-01, 1d
   Ep. 2 Saqueo patriota manuscrito v3 para voz y animatic (auditoría YouTube C1–C9 aplicada, pasadas de escribano, YouTube y animación, [VERIFICAR] cerrados con la bibliografía) :done, e2saqueomanuscritov3, 2026-12-01, 1d
   Ep. 2 Saqueo patriota decisiones de Gerson sobre el v3, voz de ElevenLabs (10 tomas) y animatic A1 con la Mesa :done, e2csaqueovozanimatica1, 2026-12-01, 1d
+  Dirección del expediente corcho, flechas, acta, rostros y respiros :done, seriedireccionexpediente, 2026-12-01, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -593,6 +594,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 1057 s en contenedor · tokens ¿?
   - Nota: Animatic A1 de 702,8 s (11:42,8, ffprobe); voz 676,6 s en 10 tomas sin regenerar (las 6 alertas REVISAR eran de transcripción, cotejadas con Scribe); narracion.py 197 s de pared; render a escala 0,5 de 1057 s (el primero, con siluetas, 1265 s). Decisiones de Gerson aplicadas al v3 y una sola vía de conversión (£1 ≈ 575 soles). Pendiente: cotejar 6 medallones y la licencia de Paroissien, pistas de Suno, revisión a mano de subtítulos, visto bueno de Gerson.
   - Evidencia: [002-saqueo-patriota/revision_A1_2026-12-01.md](historia/videos/002-saqueo-patriota/revision_A1_2026-12-01.md) · [002-saqueo-patriota/escenas.json](historia/videos/002-saqueo-patriota/escenas.json) · [002-saqueo-patriota/sustitutos_A1.json](historia/videos/002-saqueo-patriota/sustitutos_A1.json) · [002-saqueo-patriota/subtitulos.es.srt](historia/videos/002-saqueo-patriota/subtitulos.es.srt)
+- [x] **Dirección del expediente: corcho, flechas, acta, rostros y respiros** `serie-direccion-expediente` — ✅ hecho
+  - Entregable: Documento de dirección con las ideas de Gerson, referencias guardadas y orden de trabajo.
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Cambia la dirección de toda la serie; el Ep. 1 y el Ep. 2 se rehacen con el corcho. Cuatro preguntas abiertas en §9.
+  - Evidencia: [videos/DIRECCION_EXPEDIENTE.md](historia/videos/DIRECCION_EXPEDIENTE.md)
 
 ## Máquinas
 
