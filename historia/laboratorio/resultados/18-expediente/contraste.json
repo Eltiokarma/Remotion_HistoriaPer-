@@ -1,0 +1,109 @@
+{
+ "corcho_medido": "#684e38",
+ "flechas": {
+  "dinero": {
+   "color": "#b3261e",
+   "rotulo_sobre_papel": 5.18,
+   "tinta_sobre_corcho": 1.17,
+   "tinta_sobre_halo": 5.18
+  },
+  "cargo": {
+   "color": "#2c4a73",
+   "rotulo_sobre_papel": 7.13,
+   "tinta_sobre_corcho": 1.17,
+   "tinta_sobre_halo": 7.13
+  },
+  "proteccion": {
+   "color": "#3f5a34",
+   "rotulo_sobre_papel": 6.11,
+   "tinta_sobre_corcho": 1.0,
+   "tinta_sobre_halo": 6.11
+  },
+  "denuncia": {
+   "color": "#231a12",
+   "rotulo_sobre_papel": 13.55,
+   "tinta_sobre_corcho": 2.23,
+   "tinta_sobre_halo": 13.55
+  },
+  "deuda": {
+   "color": "#5b3f78",
+   "rotulo_sobre_papel": 6.86,
+   "tinta_sobre_corcho": 1.13,
+   "tinta_sobre_halo": 6.86
+  },
+  "parentesco_negocio": {
+   "color": "#7a4a1c",
+   "rotulo_sobre_papel": 5.89,
+   "tinta_sobre_corcho": 1.03,
+   "tinta_sobre_halo": 5.89
+  },
+  "castigo": {
+   "color": "#43474f",
+   "rotulo_sobre_papel": 7.39,
+   "tinta_sobre_corcho": 1.21,
+   "tinta_sobre_halo": 7.39
+  },
+  "flujo": {
+   "color": "#7d5a12",
+   "rotulo_sobre_papel": 4.98,
+   "tinta_sobre_corcho": 1.22,
+   "tinta_sobre_halo": 4.98
+  },
+  "contrato": {
+   "color": "#1d5c5c",
+   "rotulo_sobre_papel": 6.08,
+   "tinta_sobre_corcho": 1.0,
+   "tinta_sobre_halo": 6.08
+  },
+  "despojo": {
+   "color": "#5a1f38",
+   "rotulo_sobre_papel": 9.86,
+   "tinta_sobre_corcho": 1.62,
+   "tinta_sobre_halo": 9.86
+  },
+  "favor": {
+   "color": "#4f6470",
+   "rotulo_sobre_papel": 4.91,
+   "tinta_sobre_corcho": 1.24,
+   "tinta_sobre_halo": 4.91
+  }
+ },
+ "halo_papel_sobre_corcho": 6.08,
+ "acta": {
+  "tinta_sobre_hoja": 13.9,
+  "etiqueta_sobre_hoja": 5.87,
+  "sello_rojo_sobre_hoja": 5.31,
+  "ocre_canal_sobre_hoja (descartado)": 1.86
+ },
+ "cartulina": {
+  "tinta_sobre_cartulina": 15.04
+ },
+ "placas_oscuras": {
+  "papel_sobre_placa": 12.88,
+  "ocre_sobre_placa": 7.1,
+  "placa": "#291e16"
+ },
+ "delta_e_oklab_minimos": [
+  {
+   "de": 0.048,
+   "par": "parentesco_negocio / flujo"
+  },
+  {
+   "de": 0.064,
+   "par": "proteccion / contrato"
+  },
+  {
+   "de": 0.065,
+   "par": "cargo / castigo"
+  },
+  {
+   "de": 0.069,
+   "par": "contrato / favor"
+  },
+  {
+   "de": 0.07,
+   "par": "castigo / contrato"
+  }
+ ],
+ "delta_e_dinero_despojo": 0.199
+}
