@@ -4,7 +4,7 @@
 
 Conversión a Markdown de las partes 2 a 6 entregadas por Gerson. Cobertura: páginas 104–616 del PDF original (513 páginas); texto numerado del libro desde la página 105 hasta la 615, más páginas intermedias y finales sin texto extraíble.
 
-Se conserva la paginación impresa y se indica, en comentarios, la equivalencia con cada PDF parcial. Las notas permanecen junto al texto de su página. Esta entrega no incluye la parte 1.
+Se conserva la paginación impresa y se indica, en comentarios, la equivalencia con cada PDF parcial. Las notas permanecen junto al texto de su página. Este archivo no incluye la parte 1 (páginas 2–104), convertida después: está en [Parte_01_PDF_001-103.md](Parte_01_PDF_001-103.md).
 
 Los capítulos 1 y 2 ya tienen investigación previa en el proyecto; este archivo conserva únicamente el texto recibido ahora. No reemplaza los guiones.
 

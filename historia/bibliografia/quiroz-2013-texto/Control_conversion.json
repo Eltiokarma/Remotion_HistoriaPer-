@@ -1,7 +1,14 @@
 {
-  "paginas_pdf": 513,
-  "paginas_con_texto": 505,
+  "paginas_pdf": 616,
+  "paginas_con_texto": 601,
   "posiciones_sin_texto": [
+    2,
+    4,
+    8,
+    14,
+    30,
+    36,
+    58,
     128,
     190,
     240,
@@ -11,12 +18,68 @@
     616,
     617
   ],
-  "cabeceras_numeradas_verificadas": 496,
+  "cabeceras_numeradas_verificadas": 578,
   "desfase_pdf_a_impreso": 1,
-  "paginas_prosa_comprobadas_sin_perdida_alfanumerica": 493,
+  "paginas_prosa_comprobadas_sin_perdida_alfanumerica": 589,
   "cuadros_distintos": 9,
   "filas_A7": 26,
   "imagenes_incrustadas": false,
   "cotejo_visual_integral": false,
-  "notas": "Conversión del texto extraído; no reconstruye imágenes ni relaciones gráficas. Sin revisión paleográfica/editorial palabra por palabra."
+  "notas": "Conversión del texto extraído; no reconstruye imágenes ni relaciones gráficas. Sin revisión paleográfica/editorial palabra por palabra.",
+  "por_entrega": {
+    "partes_2_a_6": {
+      "paginas_pdf": 513,
+      "paginas_con_texto": 505,
+      "posiciones_sin_texto": [
+        128,
+        190,
+        240,
+        442,
+        520,
+        534,
+        616,
+        617
+      ],
+      "cabeceras_numeradas_verificadas": 496,
+      "paginas_prosa_comprobadas_sin_perdida_alfanumerica": 493
+    },
+    "parte_1": {
+      "fecha": "2026-12-01",
+      "archivo": "Parte_01_PDF_001-103.md",
+      "paginas_pdf": 103,
+      "pdf_original": "1-103",
+      "paginas_libro": "2-104",
+      "paginas_con_texto": 96,
+      "posiciones_sin_texto": [
+        2,
+        4,
+        8,
+        14,
+        30,
+        36,
+        58
+      ],
+      "cabeceras_numeradas_verificadas": 82,
+      "cabeceras_discordantes": 0,
+      "primer_folio_impreso": 16,
+      "ultimo_folio_impreso": 104,
+      "paginas_comprobadas_sin_perdida_alfanumerica": 96,
+      "cortes_de_palabra_unidos": 475,
+      "cortes_unidos_por_vocabulario": 408,
+      "cortes_unidos_revisados_a_mano": 67,
+      "cortes_dudosos_con_guion": 0,
+      "notas_al_pie": {
+        "prologo": "1-12",
+        "introduccion": "1-43",
+        "capitulo_1_hasta_p104": "1-102"
+      },
+      "figuras_con_leyenda": [
+        1,
+        2
+      ],
+      "cuadros_estadisticos": 0,
+      "herramienta": "pdftotext (-bbox-layout para geometría, -layout para el respaldo TXT)",
+      "pdf_en_repositorio": false
+    }
+  }
 }
