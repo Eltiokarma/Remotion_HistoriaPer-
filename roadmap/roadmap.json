@@ -2055,6 +2055,36 @@
       "nota": "Animatic A1 de 702,8 s (11:42,8, ffprobe); voz 676,6 s en 10 tomas sin regenerar (las 6 alertas REVISAR eran de transcripción, cotejadas con Scribe); narracion.py 197 s de pared; render a escala 0,5 de 1057 s (el primero, con siluetas, 1265 s). Decisiones de Gerson aplicadas al v3 y una sola vía de conversión (£1 ≈ 575 soles). Pendiente: cotejar 6 medallones y la licencia de Paroissien, pistas de Suno, revisión a mano de subtítulos, visto bueno de Gerson."
     },
     {
+      "id": "e2d-saqueo-animatic-a2",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: animatic A2 con el corcho como eje (guion v4), toma 0 de s09 regrabada y recursos del expediente",
+      "entregable": "historia/videos/002-saqueo-patriota/revision_A2_2026-12-01.md + animatic_construir.py, escenas.json, narracion_construir.py, musica_construir.py, recursos_A2.py, subtitulos.es.srt",
+      "estado": "en_curso",
+      "depende_de": [
+        "e2c-saqueo-voz-animatic-a1",
+        "expediente-manuscritos",
+        "lab-19-mascotas"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/revision_A2_2026-12-01.md",
+        "historia/videos/002-saqueo-patriota/escenas.json",
+        "historia/videos/002-saqueo-patriota/pendientes_compartidos_A2.md",
+        "historia/videos/002-saqueo-patriota/mascotas_A2.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
+    },
+    {
       "id": "serie-direccion-expediente",
       "fase": "e2",
       "titulo": "Dirección del expediente: corcho, flechas, acta, rostros y respiros",
@@ -2271,6 +2301,36 @@
         "maquina": "contenedor"
       },
       "nota": "DIRECCION_EXPEDIENTE §14–15 y las pasadas de fe de los cuatro manuscritos. CONTINÚA en violeta de tampón con forma de banderín (8,63:1 nominal, 6,91:1 en el cuadro). selloDe() ahora reconoce sin_pena_registrada. Gato.tsx no se tocó: la sorpresa en ocre por defecto va en Sorpresa.tsx. Un parpadeo local en 18l (golpe de pegado sobre el semitono), observado y no corregido. Falta el visto bueno de Gerson."
+    },
+    {
+      "id": "e1d-ep1-animatic-a3",
+      "fase": "e1",
+      "titulo": "Ep. 1 · La plata y el mercurio: animatic A3, se abre el expediente (corcho en la Mesa, salidas y vueltas, 4 actas, 47 flechas, mascotas por §16; tomas nuevas de s00, s05 y s08; respiros dentro de una toma)",
+      "entregable": "historia/videos/005-la-plata-y-el-mercurio/animatic_construir.py + escenas.json + revision_A3_2026-12-01.md; historia/src/escenas/Mesa/expediente.tsx; historia/scripts/expediente_lib.py; voz_respiros en el motor; historia/out/ep1-a3.mp4 (fuera de git)",
+      "estado": "hecho",
+      "depende_de": [
+        "e1c-ep1-revision-a2",
+        "lab-18-estados-nuevos"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/revision_A3_2026-12-01.md",
+        "historia/videos/005-la-plata-y-el-mercurio/narracion_tiempos.json",
+        "historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt",
+        "historia/videos/005-la-plata-y-el-mercurio/publicacion.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "914,3 s medidos en el MP4 (A2: 741,7 s). Voz: s00, s05 y s08 en una toma cada una, sin alertas REVISAR (74,8 s de pared). 121,5 s de respiros de montaje. Sin aprobar por Gerson."
     }
   ]
 }

@@ -1,4 +1,4 @@
-# Publicación en YouTube · Ep. 1 «La plata y el mercurio» (A3, 15:15)
+# Publicación en YouTube · Ep. 1 «La plata y el mercurio» (A3, 15:14)
 
 Hoja de subida del Ep. 1, preparada el 1 de diciembre de 2026 a partir de
 `auditoria_youtube_2026-12-01.md`. Todo lo que va al público tiene su fuente en `fuentes.md`; lo que
@@ -12,7 +12,7 @@ del canal. Los `[VERIFICAR]` que no salen en pantalla ni en la voz pasaron a «f
 tiempos de abajo eran los del A2 (741,7 s).
 
 **A3 (1 de diciembre de 2026, `revision_A3_2026-12-01.md`).** Se abre el expediente: el corcho, las flechas, las actas, el gato y
-el cuervo; s00, s05 y s08 con toma nueva. Los capítulos y la pantalla final ya van con los tiempos del A3 (914,8 s).
+el cuervo; s00, s05 y s08 con toma nueva. Los capítulos y la pantalla final ya van con los tiempos del A3 (914,3 s medidos en el MP4).
 
 ## Título
 
@@ -42,14 +42,14 @@ El episodio recorre los cargos que se compraban, los corregidores que exprimían
 0:00 Huancavelica, 1758: se abre el expediente
 1:07 El informe secreto
 2:09 Cargos en venta
-3:21 El virrey que llegó endeudado
+3:20 El virrey que llegó endeudado
 4:37 Lo que se sacaba desde abajo
 6:11 La mina del rey
 7:26 Ulloa contra la red
 9:20 La rebelión y la reforma
 10:50 Juicios que no castigaban
-12:50 La cuenta de la colonia
-13:58 Lo que hereda la república
+12:49 La cuenta de la colonia
+13:57 Lo que hereda la república
 
 FUENTES
 - Alfonso W. Quiroz, «Historia de la corrupción en el Perú», traducción de Javier Flores Espinoza. Lima: IEP / IDL, 2013. Capítulo 1, «El fracaso de las reformas coloniales, 1750-1820», pp. 59–127 (Ulloa en Huancavelica, pp. 59–60 y 83–90; cuadros 1.1 y 1.2, pp. 124–125); introducción, p. 43; apéndice, cuadro A.7, p. 551.
@@ -73,25 +73,26 @@ Animación y montaje: Remotion.
 Cada capítulo empieza donde empieza su escena, tal como la arma Remotion
 (`src/direction/timing.ts`): la escena dura su voz (MP3 medido con ffprobe), más los respiros de montaje intercalados en la
 toma (`voz_respiros`, A3), más `cola_s` de `escenas.json`, redondeada a cuadros enteros de 30 fps. Los tiempos se redondean
-al segundo más cercano, sin pasar la primera palabra de la voz. **A3 (1 de diciembre de 2026):** el video dura 914,8 s
-(15:14,8), lo mismo que da `subtitulos.py` y la suma de Remotion; el MP4 se midió con ffprobe (ver
-`revision_A3_2026-12-01.md`). Antes (A2): 741,7 s.
+al segundo más cercano, sin pasar la primera palabra de la voz. **A3 (1 de diciembre de 2026):** el MP4 tiene 27 429 cuadros,
+914,3 s (15:14,3), medido con ffprobe; los comienzos de escena son los cuadros de cada composición de Remotion. Ojo: Remotion mide
+los MP3 en el navegador y da 15 cuadros menos en total que ffprobe (914,8 s, lo que usan `subtitulos.py` y el validador): los
+subtítulos pueden ir hasta 0,5 s tarde al final (ver `revision_A3_2026-12-01.md`). Antes (A2): 741,7 s.
 
 | Capítulo | Escena | Empieza la escena | Primera frase de la voz |
 |---|---|---|---|
 | Huancavelica, 1758: se abre el expediente | s00 | 0:00,0 | 0:00,3 |
-| El informe secreto | s01 | 1:06,8 | 1:07,1 |
-| Cargos en venta | s02 | 2:09,6 | 2:09,9 |
-| El virrey que llegó endeudado | s03 | 3:20,7 | 3:21,0 |
-| Lo que se sacaba desde abajo | s04 | 4:36,9 | 4:37,2 |
-| La mina del rey | s05 | 6:11,1 | 6:11,4 |
-| Ulloa contra la red | s06 | 7:26,2 | 7:26,5 |
-| La rebelión y la reforma | s07 | 9:20,3 | 9:20,6 |
-| Juicios que no castigaban | s08 | 10:50,3 | 10:50,6 |
-| La cuenta de la colonia | s09 | 12:49,8 | 12:50,1 |
-| Lo que hereda la república | s10 | 13:57,8 | 13:58,1 |
+| El informe secreto | s01 | 1:06,7 | 1:07,0 |
+| Cargos en venta | s02 | 2:09,5 | 2:09,8 |
+| El virrey que llegó endeudado | s03 | 3:20,6 | 3:20,9 |
+| Lo que se sacaba desde abajo | s04 | 4:36,7 | 4:37,0 |
+| La mina del rey | s05 | 6:10,8 | 6:11,1 |
+| Ulloa contra la red | s06 | 7:25,9 | 7:26,2 |
+| La rebelión y la reforma | s07 | 9:20,0 | 9:20,3 |
+| Juicios que no castigaban | s08 | 10:49,9 | 10:50,2 |
+| La cuenta de la colonia | s09 | 12:49,4 | 12:49,7 |
+| Lo que hereda la república | s10 | 13:57,4 | 13:57,7 |
 
-El capítulo más corto es «El informe secreto», de 62,8 s; todos pasan los 10 s que pide YouTube.
+El capítulo más corto es «El informe secreto», de 62,8 s (1884 cuadros); todos pasan los 10 s que pide YouTube.
 
 ### Lo que dice la descripción y dónde está
 
@@ -112,8 +113,8 @@ descripción, para que lo encuentre quien vio el anuncio del Prólogo.
 
 ## Pantalla final
 
-La voz dice «Próximo episodio: Saqueo patriota» a las 15:00,0 y termina a las 15:02,4; el video termina a
-las 15:14,8 (A3). Quedan 12 s sin voz (la cola de s10), con el corcho del episodio y la tarjeta «PRÓXIMO» clavada en su borde, y el tema del canal: los elementos de
+La voz dice «Próximo episodio: Saqueo patriota» a las 14:59,6 y termina a las 15:01,9; el video termina a
+las 15:14,3 (A3). Quedan 12 s sin voz (la cola de s10), con el corcho del episodio y la tarjeta «PRÓXIMO» clavada en su borde, y el tema del canal: los elementos de
 pantalla final caben enteros sin tapar la voz.
 
 - **El Ep. 2 no tiene voz ni animatic, así que no se enlaza.** Va un elemento de **lista de

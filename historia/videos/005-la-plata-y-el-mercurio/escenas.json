@@ -895,7 +895,7 @@
          "tipo": "denuncia",
          "texto": "LO DENUNCIA",
          "dura": 0.9,
-         "lado": -1,
+         "lado": 1,
          "escala": 0.42,
          "escalaRotulo": 0.6,
          "curva": -0.12
@@ -1820,7 +1820,7 @@
          "tipo": "denuncia",
          "texto": "LO DENUNCIA",
          "dura": 0.9,
-         "lado": -1,
+         "lado": 1,
          "escala": 0.42,
          "escalaRotulo": 0.6,
          "curva": -0.12
@@ -2250,8 +2250,8 @@
    "props": {
     "camara": [
      {
-      "en": 0.2,
-      "dura": 1.1,
+      "en": 3.4,
+      "dura": 1.4,
       "x": 4594,
       "y": 926,
       "escala": 6.476545842217483,
@@ -2259,7 +2259,7 @@
       "log": true
      },
      {
-      "en": 1.32,
+      "en": 4.82,
       "dura": 0.034,
       "x": 960,
       "y": 540,
@@ -2971,7 +2971,7 @@
          "tipo": "denuncia",
          "texto": "LO DENUNCIA",
          "dura": 0.9,
-         "lado": -1,
+         "lado": 1,
          "escala": 0.42,
          "escalaRotulo": 0.6,
          "curva": -0.12
@@ -4251,7 +4251,7 @@
          "tipo": "denuncia",
          "texto": "LO DENUNCIA",
          "dura": 0.9,
-         "lado": -1,
+         "lado": 1,
          "escala": 0.42,
          "escalaRotulo": 0.6,
          "curva": -0.12
@@ -6310,7 +6310,7 @@
          "tipo": "denuncia",
          "texto": "LO DENUNCIA",
          "dura": 0.9,
-         "lado": -1,
+         "lado": 1,
          "escala": 0.42,
          "escalaRotulo": 0.6,
          "curva": -0.12
@@ -7811,8 +7811,8 @@
    "props": {
     "camara": [
      {
-      "en": 0.2,
-      "dura": 1.1,
+      "en": 1.8,
+      "dura": 1.3,
       "x": 4960,
       "y": 352,
       "escala": 5.460202229712212,
@@ -7820,7 +7820,7 @@
       "log": true
      },
      {
-      "en": 1.32,
+      "en": 3.12,
       "dura": 0.034,
       "x": 960,
       "y": 540,
@@ -8518,7 +8518,7 @@
          "tipo": "denuncia",
          "texto": "LO DENUNCIA",
          "dura": 0.9,
-         "lado": -1,
+         "lado": 1,
          "escala": 0.42,
          "escalaRotulo": 0.6,
          "curva": -0.12
@@ -11348,7 +11348,7 @@
          "tipo": "denuncia",
          "texto": "LO DENUNCIA",
          "dura": 0.9,
-         "lado": -1,
+         "lado": 1,
          "escala": 0.42,
          "escalaRotulo": 0.6,
          "curva": -0.12
@@ -13680,8 +13680,8 @@
    "props": {
     "camara": [
      {
-      "en": 0.2,
-      "dura": 1.1,
+      "en": 4.92,
+      "dura": 1.5,
       "x": 6594,
       "y": 926,
       "escala": 6.476545842217483,
@@ -13689,7 +13689,7 @@
       "log": true
      },
      {
-      "en": 1.32,
+      "en": 6.44,
       "dura": 0.034,
       "x": 960,
       "y": 540,
@@ -13697,7 +13697,7 @@
       "peso": "natural"
      },
      {
-      "en": 1.37,
+      "en": 6.49,
       "dura": 13.0,
       "x": 960,
       "y": 540,
@@ -14727,7 +14727,7 @@
          "tipo": "denuncia",
          "texto": "LO DENUNCIA",
          "dura": 0.9,
-         "lado": -1,
+         "lado": 1,
          "escala": 0.42,
          "escalaRotulo": 0.6,
          "curva": -0.12
@@ -18084,7 +18084,7 @@
          "tipo": "denuncia",
          "texto": "LO DENUNCIA",
          "dura": 0.9,
-         "lado": -1,
+         "lado": 1,
          "escala": 0.42,
          "escalaRotulo": 0.6,
          "curva": -0.12
@@ -22595,7 +22595,7 @@
          "tipo": "denuncia",
          "texto": "LO DENUNCIA",
          "dura": 0.9,
-         "lado": -1,
+         "lado": 1,
          "escala": 0.42,
          "escalaRotulo": 0.6,
          "curva": -0.12
@@ -25836,8 +25836,8 @@
    "props": {
     "camara": [
      {
-      "en": 0.2,
-      "dura": 1.1,
+      "en": 3.86,
+      "dura": 1.4,
       "x": 2234,
       "y": 926,
       "escala": 8.562098360655737,
@@ -25845,7 +25845,7 @@
       "log": true
      },
      {
-      "en": 1.32,
+      "en": 5.28,
       "dura": 0.034,
       "x": 960,
       "y": 540,
@@ -26515,7 +26515,7 @@
          "tipo": "denuncia",
          "texto": "LO DENUNCIA",
          "dura": 0.9,
-         "lado": -1,
+         "lado": 1,
          "escala": 0.42,
          "escalaRotulo": 0.6,
          "curva": -0.12

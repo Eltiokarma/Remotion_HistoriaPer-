@@ -220,7 +220,7 @@ ex.recorte("RELOJ", RC + "reloj-bolsillo.png", 800, 205, 95, t0 + 2.0, t0 + 2.6,
 ex.foto("VEGA", RT + "medallon-silueta-vega.png", 1170, 300, 105, t0 + 2.4, pie="VEGA", **FOTO)
 ex.cartulina("VEGA_C", "VEGA Y BÁRCENA", "GOBERNADOR INTERINO, 1755-1758", 1170, 432, 165, t0 + 2.8, variante="b")
 ex.hilo("H_VEGA", "VEGA", "HUANCA", t0 + 3.4)
-ex.flecha("F_DEN_VEGA", "ULLOA_C", "VEGA_C", "denuncia", "LO DENUNCIA", W(s, 11, "anotar"), curva=-0.12, lado=-1)
+ex.flecha("F_DEN_VEGA", "ULLOA_C", "VEGA_C", "denuncia", "LO DENUNCIA", W(s, 11, "anotar"), curva=-0.12, lado=1)
 ACTA_VEGA = dict(ENC, foto=foto_acta(RT + "medallon-silueta-vega.png"), nombre=campo("NOMBRE"), cargo=campo("CARGO Y AÑOS"),
                  filas=[campo("QUÉ HIZO"), campo("A QUIÉN PERJUDICÓ"), campo("LO QUE SIGUIÓ")], cps=60, entra=-1)
 ex.acta("ACTA_VEGA", 1160, 590, 220, W(s, 11, "perjudicó") - 0.4, ACTA_VEGA)
@@ -318,7 +318,8 @@ g2b = [mesa(),
        img(H3 + "obj-19-carta-1852.png", 1320, 520, 380, car, entra="der", hijos=[
            txt(["«El que compraba", "un cargo", "también vendía»"], 190, 200, 340, car + 0.4, 30, "tinta", "libro")],
            etiqueta=eti(["UNA CARTA ANÓNIMA", "SEGÚN QUIROZ"], car + 0.3))]
-sal, cut2 = entrar(ex, 0.2, "DISCURSO", (0, 960, 540, 1.0))
+# la salida corta justo antes de que llegue lo de afuera (si no, la mesa se ve vacía 4 s)
+sal, cut2 = entrar(ex, max(0.2, t33 - 0.3 - 1.6), "DISCURSO", (0, 960, 540, 1.0), dura=1.4)
 vu = ent - 0.1
 vue = volver(ex, vu, "DISCURSO", (560, 420, 1.0))
 ex.foto("REY", REY, 66, 232, 95, vu + 1.3, pie="EL REY", **FOTO)
@@ -496,7 +497,7 @@ g5a = [mesa(),
 g5b = [fondo(H + "bg-mina-interior.png", z=-0.3),
        txt("DEUDAS DE LOS MINEROS: AÑOS SIN COBRARSE · SEGÚN ULLOA", 960, 200, 1400, deu_, 34, "papel", "imprenta", respaldo=True),
        txt(["SACABAN MINERAL DE LA ROCA QUE SOSTENÍA LA MINA", "Y TAPABAN EL HUECO CON DESMONTE"], 960, 860, 1500, roc, 32, AMARILLO, "imprenta", respaldo=True)]
-sal, c5 = entrar(ex, 0.2, "HUANCA", (0, 960, 540, 1.0))
+sal, c5 = entrar(ex, max(0.2, W(s, 0, "rey") - 1.5), "HUANCA", (0, 960, 540, 1.0), dura=1.3)
 a, b = V.respiro(s, 7)
 v1 = volver(ex, a + 0.05, "HUANCA", (1420, 800, 1.55), dura=1.0)
 ex.nota("MINEROS", "MINEROS DE AZOGUE", 1320, 912, 120, a + 0.7, rot=-3)
@@ -639,7 +640,7 @@ g7c += [txt("1784: LA CORONA ABOLIÓ DOS DE LAS COSAS QUE PEDÍA", 960, 450, 150
         medallon(VIRREY, 520, 700, 220, int_, etiqueta=eti(["EL INTENDENTE", "MANEJA LAS RENTAS SIN EL VIRREY"], int_ + 0.3)),
         txt("AL PRINCIPIO, LA RECAUDACIÓN CRECIÓ", 1300, 660, 900, rec, 30, "papel", "imprenta"),
         txt(["«LA MISMA AUTORIDAD DESPÓTICA", "QUE LOS CORREGIDORES» · Q, p. 117"], 1300, 780, 900, des, 30, CORAL, "imprenta")]
-sal, c7 = entrar(ex, 0.2, "DISCURSO", (0, 960, 540, 1.0))
+sal, c7 = entrar(ex, max(0.2, are - 1.7), "DISCURSO", (0, 960, 540, 1.0), dura=1.5)
 # en el corcho, con la voz: «en la tradición de Guamán Poma»
 vt = W(s, 8) + 0.3   # con «Para Quiroz, era otro reformador…»: hasta «en la tradición de Guamán Poma» hay ~5 s de voz
 vv = volver(ex, vt, "GUAMAN", (1450, 600, 1.5), dura=0.9)
@@ -838,7 +839,7 @@ g10 = [mesa(),
        medallon(H3 + "medallon-silueta-coronel.png", 1450, 760, 200, cau, etiqueta=eti(["LOS CAUDILLOS", "HEREDAN LA INFLUENCIA MILITAR"], cau + 0.3, hasta=lon - 0.2)),
        nl,
        img(G3 + "obj-10-bono-deuda-externa.png", 960, 860, 300, deb10, entra="cae", etiqueta=eti("EL PERÚ YA DEBÍA A LONDRES · 1822", deb10 + 0.3, "arriba"))]
-sal, c10 = entrar(ex, 0.2, "PEZ_C", (0, 960, 540, 1.0))
+sal, c10 = entrar(ex, max(0.2, pez - 0.3 - 1.6), "PEZ_C", (0, 960, 540, 1.0), dura=1.4)
 a, b = V.respiro(s, 9)
 v10 = volver(ex, ent10 - 0.1, "PEZ_C", (330, 820, 1.5), dura=1.1)
 ex.apaga("PEZ_C", ent10 + 0.4, 1.0, 0.6)

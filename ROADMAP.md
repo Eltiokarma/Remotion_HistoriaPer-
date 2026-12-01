@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **52** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **53** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -90,6 +90,7 @@ gantt
   Prólogo y Ep. 1 lo no visual para publicar en YouTube :done, seriepublicacionprologoep1, 2026-12-01, 1d
   Prólogo P7 los dos porcentajes del gancho con su base y el agua de Braudel a tres velocidades :done, pprologop7ganchobraudel, 2026-12-01, 1d
   Ep. 1 · La plata y el mercurio revisión A2 (ficha de Quiroz, ficha del giro, re-promesa con toma nueva de s01, cola de 12 s con el tema, [VERIFICAR] de 18 a 1) :done, e1cep1revisiona2, 2026-12-01, 1d
+  Ep. 1 · La plata y el mercurio animatic A3, se abre el expediente (corcho en la Mesa, salidas y vueltas, 4 actas, 47 flechas, mascotas por §16 tomas nuevas de s00, s05 y s08 respiros dentro de una toma) :done, e1dep1animatica3, 2026-12-01, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -109,7 +110,7 @@ gantt
   Piezas del expediente con lo que piden los manuscritos CONTINÚA, acta abierta y de dos pasos, flecha acusada, varios rótulos y ramas, hilo crudo, tallas de exageración, sorpresa en ocre y RECREACIÓN :done, lab18estadosnuevos, 2026-12-01, 1d
 ```
 
-Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
+Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2d-saqueo-animatic-a2` (🔄 en curso).
 
 ## Tareas
 
@@ -485,6 +486,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-01
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [005-la-plata-y-el-mercurio/revision_A2_2026-12-01.md](historia/videos/005-la-plata-y-el-mercurio/revision_A2_2026-12-01.md) · [005-la-plata-y-el-mercurio/fuentes.md](historia/videos/005-la-plata-y-el-mercurio/fuentes.md) · [005-la-plata-y-el-mercurio/publicacion.md](historia/videos/005-la-plata-y-el-mercurio/publicacion.md) · [005-la-plata-y-el-mercurio/subtitulos.es.srt](historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt)
+- [x] **Ep. 1 · La plata y el mercurio: animatic A3, se abre el expediente (corcho en la Mesa, salidas y vueltas, 4 actas, 47 flechas, mascotas por §16; tomas nuevas de s00, s05 y s08; respiros dentro de una toma)** `e1d-ep1-animatic-a3` — ✅ hecho
+  - Entregable: historia/videos/005-la-plata-y-el-mercurio/animatic_construir.py + escenas.json + revision_A3_2026-12-01.md; historia/src/escenas/Mesa/expediente.tsx; historia/scripts/expediente_lib.py; voz_respiros en el motor; historia/out/ep1-a3.mp4 (fuera de git)
+  - Depende de: `e1c-ep1-revision-a2`, `lab-18-estados-nuevos`
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 914,3 s medidos en el MP4 (A2: 741,7 s). Voz: s00, s05 y s08 en una toma cada una, sin alertas REVISAR (74,8 s de pared). 121,5 s de respiros de montaje. Sin aprobar por Gerson.
+  - Evidencia: [005-la-plata-y-el-mercurio/revision_A3_2026-12-01.md](historia/videos/005-la-plata-y-el-mercurio/revision_A3_2026-12-01.md) · [005-la-plata-y-el-mercurio/narracion_tiempos.json](historia/videos/005-la-plata-y-el-mercurio/narracion_tiempos.json) · [005-la-plata-y-el-mercurio/subtitulos.es.srt](historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt) · [005-la-plata-y-el-mercurio/publicacion.md](historia/videos/005-la-plata-y-el-mercurio/publicacion.md)
 
 ### Episodio 0·3 · La deuda defraudada
 
@@ -601,6 +609,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 1057 s en contenedor · tokens ¿?
   - Nota: Animatic A1 de 702,8 s (11:42,8, ffprobe); voz 676,6 s en 10 tomas sin regenerar (las 6 alertas REVISAR eran de transcripción, cotejadas con Scribe); narracion.py 197 s de pared; render a escala 0,5 de 1057 s (el primero, con siluetas, 1265 s). Decisiones de Gerson aplicadas al v3 y una sola vía de conversión (£1 ≈ 575 soles). Pendiente: cotejar 6 medallones y la licencia de Paroissien, pistas de Suno, revisión a mano de subtítulos, visto bueno de Gerson.
   - Evidencia: [002-saqueo-patriota/revision_A1_2026-12-01.md](historia/videos/002-saqueo-patriota/revision_A1_2026-12-01.md) · [002-saqueo-patriota/escenas.json](historia/videos/002-saqueo-patriota/escenas.json) · [002-saqueo-patriota/sustitutos_A1.json](historia/videos/002-saqueo-patriota/sustitutos_A1.json) · [002-saqueo-patriota/subtitulos.es.srt](historia/videos/002-saqueo-patriota/subtitulos.es.srt)
+- [ ] **Ep. 2 Saqueo patriota: animatic A2 con el corcho como eje (guion v4), toma 0 de s09 regrabada y recursos del expediente** `e2d-saqueo-animatic-a2` — 🔄 en curso
+  - Entregable: historia/videos/002-saqueo-patriota/revision_A2_2026-12-01.md + animatic_construir.py, escenas.json, narracion_construir.py, musica_construir.py, recursos_A2.py, subtitulos.es.srt
+  - Depende de: `e2c-saqueo-voz-animatic-a1`, `expediente-manuscritos`, `lab-19-mascotas`
+  - Prevista: — · Real: 2026-12-01 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [002-saqueo-patriota/revision_A2_2026-12-01.md](historia/videos/002-saqueo-patriota/revision_A2_2026-12-01.md) · [002-saqueo-patriota/escenas.json](historia/videos/002-saqueo-patriota/escenas.json) · [002-saqueo-patriota/pendientes_compartidos_A2.md](historia/videos/002-saqueo-patriota/pendientes_compartidos_A2.md) · [002-saqueo-patriota/mascotas_A2.json](historia/videos/002-saqueo-patriota/mascotas_A2.json)
 - [x] **Dirección del expediente: corcho, flechas, acta, rostros y respiros** `serie-direccion-expediente` — ✅ hecho
   - Entregable: Documento de dirección con las ideas de Gerson, referencias guardadas y orden de trabajo.
   - Prevista: — · Real: 2026-12-01
