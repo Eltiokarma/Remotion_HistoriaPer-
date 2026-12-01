@@ -99,7 +99,7 @@ const renglones = (texto: string): string[] => {
  * Un sello entintado (380 × 190 de dibujo). La letra se achica si el renglón no cabe (Oswald: ~0,5 em por mayúscula,
  * medido a ojo en los cuadros) y, en último caso, se comprime con `textLength`: nunca se sale del marco.
  */
-const SelloTinta: React.FC<{ id: string; texto: string; tono: TonoSello; ancho: number; semilla: number }> = ({ id, texto, tono, ancho, semilla }) => {
+export const SelloTinta: React.FC<{ id: string; texto: string; tono: TonoSello; ancho: number; semilla: number }> = ({ id, texto, tono, ancho, semilla }) => {
   const color = TONOS[tono];
   if (tono === 'continua') return <Banderin id={id} texto={texto} ancho={ancho} semilla={semilla} />;
   const tinta = ENTINTADO[tono === 'apagado' ? 'hueco' : 'lleno'];
@@ -193,10 +193,15 @@ export type ActaProps = {
   cps?: number;
   /** Segundo en que entra la carpeta (cae sobre la mesa). */
   entra?: number;
+  /**
+   * Sin la mesa de madera de fondo: la carpeta sola, para clavarla en el corcho (Ep. 1 A3). La carpeta no cae: la deja
+   * caer quien la clava.
+   */
+  sinMesa?: boolean;
 };
 
-export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, filas, sello, continua, cps = 40, entra = 0 }) => {
-  const kE = tramo(t, entra, 0.55, 'tenso');
+export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, filas, sello, continua, cps = 40, entra = 0, sinMesa = false }) => {
+  const kE = sinMesa ? 1 : tramo(t, entra, 0.55, 'tenso');
   const sellos = sello === undefined ? [] : Array.isArray(sello) ? sello : [sello];
   const dosPasos = sellos.length > 1;
   // el golpe de cada sello mueve apenas la hoja (papel sobre carpeta: no se deforma, se sacude 2 px)
@@ -222,9 +227,9 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
   const kFlecha = segundo ? tramo(t, segundo.en + 0.25, 0.4, 'ligero') : 0;
   const kTachaC = continua?.tachaEn === undefined ? 0 : tramo(t, continua.tachaEn, 0.4, 'tenso');
   return (
-    <div style={{ position: 'absolute', inset: 0, background: '#241c15', overflow: 'hidden' }}>
+    <div style={{ position: 'absolute', inset: 0, background: sinMesa ? undefined : '#241c15', overflow: sinMesa ? 'visible' : 'hidden' }}>
       {/* la mesa: madera oscura con luz de lámpara */}
-      <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse 70% 80% at 40% 30%, #4a3624 0%, #2a1f16 70%, #17110c 100%)' }} />
+      {sinMesa ? null : <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse 70% 80% at 40% 30%, #4a3624 0%, #2a1f16 70%, #17110c 100%)' }} />}
       <div style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: `translateY(${(1 - kE) * -60}px) scale(${mix(1.06, 1, kE)})`, opacity: clamp(kE * 2) }}>
         {/* carpeta de manila: tapa de atrás con su pestaña */}
         <svg width={1920} height={1080} style={{ position: 'absolute', left: 0, top: 0 }}>

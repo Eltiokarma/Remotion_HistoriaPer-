@@ -1,65 +1,77 @@
 {
  "s00": {
-  "duracion": 52.49,
+  "duracion": 60.11,
   "frases": [
    {
-    "texto": "Huancavelica, noviembre de mil setecientos cincuenta y ocho.",
+    "texto": "Huancavelica, mil setecientos cincuenta y ocho.",
     "desde": 0.3,
-    "hasta": 3.8,
+    "hasta": 3.12,
     "cubre": 1.0
    },
    {
-    "texto": "Antonio de Ulloa, marino y hombre de ciencia, llega a gobernar este pueblo y su mina, la única fuente importante de mercurio en América.",
-    "desde": 4.38,
-    "hasta": 12.32,
+    "texto": "Antonio de Ulloa llega a gobernar este pueblo y su mina, e intenta limpiarla.",
+    "desde": 3.7,
+    "hasta": 7.86,
     "cubre": 1.0
    },
    {
-    "texto": "A ese metal también se le llamaba azogue, y era fundamental para refinar la plata.",
-    "desde": 12.8,
-    "hasta": 17.56,
-    "cubre": 1.0
-   },
-   {
-    "texto": "Hasta entonces mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas.",
-    "desde": 18.76,
-    "hasta": 25.04,
-    "cubre": 1.0
-   },
-   {
-    "texto": "No se las entregó: ni las del tesoro, ni las de los mineros, ni las del mercurio.",
-    "desde": 25.54,
-    "hasta": 29.96,
-    "cubre": 1.0
-   },
-   {
-    "texto": "Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año.",
-    "desde": 30.96,
-    "hasta": 36.06,
-    "cubre": 0.9375
-   },
-   {
-    "texto": "Un trabajador libre de la mina recibía unos doscientos.",
-    "desde": 36.44,
-    "hasta": 39.24,
-    "cubre": 1.0
-   },
-   {
-    "texto": "Ulloa intentó limpiar esa mina.",
-    "desde": 40.74,
-    "hasta": 42.58,
-    "cubre": 1.0
-   },
-   {
-    "texto": "En menos de seis años, el acusado era él.",
-    "desde": 42.98,
-    "hasta": 45.56,
+    "texto": "En menos de seis años, el acusado es él.",
+    "desde": 8.34,
+    "hasta": 10.9,
     "cubre": 1.0
    },
    {
     "texto": "Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién podía pararlo?",
-    "desde": 47.06,
-    "hasta": 52.12,
+    "desde": 12.1,
+    "hasta": 16.66,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Ulloa era marino y hombre de ciencia, y la mina era la única fuente importante de mercurio en América.",
+    "desde": 18.16,
+    "hasta": 23.96,
+    "cubre": 1.0
+   },
+   {
+    "texto": "A ese metal también se le llamaba azogue, y era fundamental para refinar la plata.",
+    "desde": 24.28,
+    "hasta": 28.82,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas.",
+    "desde": 30.02,
+    "hasta": 36.72,
+    "cubre": 1.0
+   },
+   {
+    "texto": "No se las entregó: ni las del tesoro, ni las de los mineros, ni las del mercurio.",
+    "desde": 37.1,
+    "hasta": 41.34,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año.",
+    "desde": 42.34,
+    "hasta": 47.26,
+    "cubre": 0.9375
+   },
+   {
+    "texto": "Un trabajador libre de la mina recibía unos doscientos.",
+    "desde": 47.5,
+    "hasta": 50.22,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Para responder esa pregunta, aquí se abre un expediente.",
+    "desde": 51.72,
+    "hasta": 54.56,
+    "cubre": 1.0
+   },
+   {
+    "texto": "De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó.",
+    "desde": 54.86,
+    "hasta": 59.78,
     "cubre": 1.0
    }
   ]
@@ -367,72 +379,72 @@
   ]
  },
  "s05": {
-  "duracion": 63.45,
+  "duracion": 63.51,
   "frases": [
    {
     "texto": "Pero no solo se exprimía a los indios: también al rey, en su propia mina.",
     "desde": 0.3,
-    "hasta": 4.88,
+    "hasta": 4.86,
     "cubre": 1.0
    },
    {
-    "texto": "El mercurio era un monopolio de la Corona: solo él podía comprarlo y repartirlo.",
+    "texto": "El mercurio era un monopolio de la Corona: solo el rey podía comprarlo y repartirlo.",
     "desde": 5.42,
-    "hasta": 10.1,
+    "hasta": 10.18,
     "cubre": 1.0
    },
    {
     "texto": "Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros.",
-    "desde": 10.48,
-    "hasta": 14.68,
+    "desde": 10.58,
+    "hasta": 14.92,
     "cubre": 1.0
    },
    {
     "texto": "Según Ulloa, los mineros lo vendían por su cuenta a particulares, que lo usaban para refinar a escondidas.",
-    "desde": 15.68,
-    "hasta": 21.36,
+    "desde": 15.92,
+    "hasta": 21.54,
     "cubre": 1.0
    },
    {
-    "texto": "Al fundir el metal en barras selladas, se le pagaba al rey la quinta parte: el quinto real.",
-    "desde": 22.36,
-    "hasta": 27.5,
+    "texto": "Al fundir la plata en barras selladas, se le pagaba al rey la quinta parte: el quinto real.",
+    "desde": 22.54,
+    "hasta": 27.7,
     "cubre": 1.0
    },
    {
     "texto": "La plata que no pasaba por esa fundición quedaba como plata piña: sin sellar y sin quintar.",
-    "desde": 27.9,
-    "hasta": 33.22,
+    "desde": 28.1,
+    "hasta": 33.26,
     "cubre": 1.0
    },
    {
     "texto": "Con ella, los comerciantes de Lima pagaban el contrabando.",
-    "desde": 33.6,
-    "hasta": 36.54,
+    "desde": 33.66,
+    "hasta": 36.62,
     "cubre": 1.0
    },
    {
     "texto": "Así el rey perdía dos veces: el quinto de la plata y el impuesto de la mercancía.",
-    "desde": 36.92,
-    "hasta": 41.74,
+    "desde": 37.04,
+    "hasta": 41.86,
     "cubre": 1.0
    },
    {
     "texto": "Y según Ulloa, las deudas de los mineros pasaron años sin cobrarse, por un descuido fraudulento.",
-    "desde": 43.24,
-    "hasta": 48.62,
+    "desde": 43.36,
+    "hasta": 48.78,
     "cubre": 1.0
    },
    {
     "texto": "Algunos sacaban mineral de la misma roca que sostenía la mina, y tapaban el hueco con desmonte.",
-    "desde": 48.94,
-    "hasta": 53.92,
+    "desde": 49.14,
+    "hasta": 54.08,
     "cubre": 1.0
    },
    {
     "texto": "Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y el mercurio del rey terminaba haciendo plata para otros.",
-    "desde": 55.42,
-    "hasta": 63.12,
+    "desde": 55.58,
+    "hasta": 63.16,
     "cubre": 1.0
    }
   ]
@@ -640,60 +652,108 @@
   ]
  },
  "s08": {
-  "duracion": 51.47,
+  "duracion": 95.39,
   "frases": [
    {
     "texto": "Pero a los que abusaban casi nunca los castigaron.",
     "desde": 0.3,
-    "hasta": 3.16,
+    "hasta": 2.96,
     "cubre": 1.0
    },
    {
     "texto": "Quiroz llama a los juicios de residencia mecanismos «de prominente ineficacia».",
-    "desde": 3.7,
-    "hasta": 8.08,
+    "desde": 3.52,
+    "hasta": 7.82,
     "cubre": 1.0
    },
    {
     "texto": "Escribe que «la mayoría de las veces, los residenciados eran absueltos o reprendidos levemente».",
-    "desde": 8.44,
-    "hasta": 14.2,
+    "desde": 8.24,
+    "hasta": 14.02,
     "cubre": 1.0
    },
    {
     "texto": "Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción.",
-    "desde": 15.4,
-    "hasta": 21.92,
+    "desde": 15.22,
+    "hasta": 21.48,
     "cubre": 1.0
    },
    {
-    "texto": "Los castigos claros que cuenta Quiroz cayeron sobre funcionarios medianos, o sobre los que denunciaban.",
-    "desde": 22.36,
-    "hasta": 27.56,
+    "texto": "Según Quiroz, Amat, el que acusó a Ulloa, se vio envuelto en múltiples corruptelas.",
+    "desde": 21.96,
+    "hasta": 26.66,
     "cubre": 1.0
    },
    {
-    "texto": "Y advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción.",
-    "desde": 28.76,
-    "hasta": 35.1,
+    "texto": "Los cargos contra él iban del fraude de alto vuelo a la apropiación de joyas y propiedades.",
+    "desde": 27.06,
+    "hasta": 31.64,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Antes de irse, a Amat también le exigieron fiadores, por cien mil pesos, para responder a los juicios.",
+    "desde": 32.06,
+    "hasta": 37.52,
+    "cubre": 0.9444444444444444
+   },
+   {
+    "texto": "Nobles y mercaderes de Lima lo demandaron por más de setecientos cincuenta mil.",
+    "desde": 37.92,
+    "hasta": 41.56,
+    "cubre": 0.9230769230769231
+   },
+   {
+    "texto": "El juicio de residencia de Amat es uno de los más largos que se guardan en los archivos, y el libro no dice cómo terminó.",
+    "desde": 42.2,
+    "hasta": 48.18,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Quiroz advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción.",
+    "desde": 49.68,
+    "hasta": 55.46,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Los castigos claros que cuenta el libro cayeron sobre funcionarios medianos, o sobre los que denunciaban.",
+    "desde": 56.66,
+    "hasta": 61.56,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
+    "desde": 61.86,
+    "hasta": 67.04,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mil setecientos ochenta y seis, una parte de la mina de Huancavelica se vino abajo.",
+    "desde": 68.24,
+    "hasta": 72.42,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
+    "desde": 72.8,
+    "hasta": 78.6,
     "cubre": 1.0
    },
    {
     "texto": "Entonces, ¿quién podía pararlo?",
-    "desde": 36.3,
-    "hasta": 38.28,
+    "desde": 80.1,
+    "hasta": 82.0,
     "cubre": 1.0
    },
    {
     "texto": "Ulloa perdió, Túpac Amaru fue ejecutado y los reformadores fueron relevados.",
-    "desde": 38.74,
-    "hasta": 43.34,
+    "desde": 82.46,
+    "hasta": 87.1,
     "cubre": 1.0
    },
    {
-    "texto": "Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció».",
-    "desde": 43.82,
-    "hasta": 51.12,
+    "texto": "Alfonso Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció».",
+    "desde": 87.52,
+    "hasta": 95.0,
     "cubre": 1.0
    }
   ]

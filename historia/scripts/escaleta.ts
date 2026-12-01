@@ -1,3 +1,4 @@
+import { vozAEscena } from '../src/direction/voz';
 /**
  * Escaleta de un video: lo que dice la voz, lo que pasa en pantalla y lo que suena, segundo a
  * segundo, con métricas por escena. Sirve para leer el video sin verlo y encontrar dónde se
@@ -99,7 +100,7 @@ for (const e of v.escenas as Escena[]) {
   const frases = tiempos[e.id]?.frases ?? [];
   const filas: Fila[] = [];
   const retraso = e.voz_retraso_s ?? 0;
-  for (const f of frases) filas.push({ t: inicio + retraso + f.desde, voz: f.texto });
+  for (const f of frases) filas.push({ t: inicio + retraso + vozAEscena(e, f.desde), voz: f.texto });
   for (const [b, s] of Object.entries(e.beats)) {
     if (INTERVALOS.has(b)) continue;
     filas.push({ t: inicio + s * m.k, imagen: `**${b}** — ${descr[b] ?? '(beat propio)'}` });

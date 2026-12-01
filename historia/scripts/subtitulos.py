@@ -203,6 +203,9 @@ def bloques_del_video(video):
             d = tiempos[sid]["duracion"] if sid in tiempos else e["duracion_s"]
             avisos.append(f"{sid}: sin MP3 medible; uso la duración de narracion_tiempos.json")
         t0 = inicio_frames / fps + retraso
+        # respiros de montaje dentro de la toma (voz_respiros): lo que viene después de cada uno se corre su duración
+        respiros = sorted((r["en"], r["dura"]) for r in e.get("voz_respiros", []) or [])
+        corre = lambda x: x + sum(d for en, d in respiros if en <= x)  # noqa: E731
         sil = silencios(mp3)
         for k, f in enumerate(tiempos.get(sid, {}).get("frases", [])):
             texto = aplicar_glosario(f["texto"], glosario, avisos, f"{sid} frase {k + 1}")
@@ -229,8 +232,8 @@ def bloques_del_video(video):
                 limites.append(corte)
             limites.append(b)
             for t, x, y in zip(trozos, limites, limites[1:]):
-                bloques.append({"desde": t0 + x, "hasta": t0 + y, "lineas": envolver(t), "escena": sid})
-        inicio_frames += math.ceil((retraso + d + cola) * fps)
+                bloques.append({"desde": t0 + corre(x), "hasta": t0 + corre(y), "lineas": envolver(t), "escena": sid})
+        inicio_frames += math.ceil((retraso + d + sum(dd for _, dd in respiros) + cola) * fps)
     fin_video = inicio_frames / fps
     # tiempo para leer: se alarga el final hacia el silencio siguiente (sin pisar al vecino ni pasar de 7 s)
     for i, bl in enumerate(bloques):

@@ -26,14 +26,16 @@ const mueve = z.object({
 
 type CapaIn = {
   id?: string;
-  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz' | 'regla' | 'dispersion' | 'particulas' | 'video';
+  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz' | 'regla' | 'dispersion' | 'particulas' | 'video' | 'corcho' | 'pieza' | 'relacion' | 'hilo' | 'acta' | 'mascota' | 'recorte' | 'sorpresa';
   [k: string]: unknown;
 };
 
 export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
   z.object({
     id: z.string().optional(),
-    tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja', 'aves', 'luz', 'regla', 'dispersion', 'particulas', 'video']),
+    tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja', 'aves', 'luz', 'regla', 'dispersion', 'particulas', 'video',
+      // el expediente (DIRECCION_EXPEDIENTE; Ep. 1 A3): ver expediente.tsx
+      'corcho', 'pieza', 'relacion', 'hilo', 'acta', 'mascota', 'recorte', 'sorpresa']),
     /** Imagen: ruta en public/videos/<video>/ (o `compartido/...`). */
     src: z.string().optional(),
     x: z.number().default(960),
@@ -172,6 +174,13 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     /** Aves: velocidad media (px/s, negativa vuela a la izquierda), tamaño y semilla; el área es x, y, w, h. */
     vel: z.number().default(40),
     semilla: z.number().default(7),
+    /**
+     * Datos propios de una capa del expediente (corcho, pieza, relación, hilo, acta, mascota, recorte, sorpresa): los lee
+     * `expediente.tsx`, que documenta cada campo. Van aparte para no mezclarlos con los de las capas de siempre.
+     */
+    datos: z.record(z.string(), z.unknown()).optional(),
+    /** Imagen: documento generado con IA que muestra un texto real encima → rótulo RECREACIÓN en una esquina (§14). */
+    recreacion: z.union([z.boolean(), z.enum(['abajo-der', 'abajo-izq', 'arriba-der', 'arriba-izq'])]).optional(),
     hijos: z.array(esquemaCapa).optional(),
   }),
 );
@@ -181,7 +190,9 @@ export const esquema = z.object({
   fondo: color.default('#1c1b19'),
   capas: z.array(esquemaCapa).min(1),
   /** La cámara: de dónde a dónde mira (centro del mundo y escala), cada movimiento con su beat y su motivo en `camara`. */
-  camara: z.array(z.object({ en: z.number(), dura: z.number().positive().default(1.5), x: z.number(), y: z.number(), escala: z.number().positive().default(1), peso: peso.default('pesado') })).default([]),
+  camara: z.array(z.object({ en: z.number(), dura: z.number().positive().default(1.5), x: z.number(), y: z.number(), escala: z.number().positive().default(1), peso: peso.default('pesado'),
+    /** La escala se interpola en logaritmo: un acercamiento grande (entrar en una foto del corcho) avanza parejo y no se precipita al final. */
+    log: z.boolean().optional() })).default([]),
   /** Encuadre inicial. */
   inicio: z.object({ x: z.number().default(960), y: z.number().default(540), escala: z.number().positive().default(1) }).default({ x: 960, y: 540, escala: 1 }),
   /**

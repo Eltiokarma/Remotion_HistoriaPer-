@@ -1,4 +1,4 @@
-"""Arma narracion.json desde guion-v2.md (Ep. 1, 29 de noviembre de 2026): frases, pausas y etiquetas de emoción.
+"""Arma narracion.json desde guion-v3.md (Ep. 1, A3 del 1 de diciembre de 2026; antes guion.md): frases, pausas y emoción.
 
     python3 historia/videos/005-la-plata-y-el-mercurio/narracion_construir.py
 
@@ -27,21 +27,10 @@ def _escena(n, base, cambios=None):
     return out
 
 
-B, S, Q = "[calm] [warm]", "[calm] [serious]", "[serious] [softly]"
-
-
-def _escena(n, base, cambios=None):
-    """n frases con el tono base de la escena; `cambios` = {índice: etiqueta} para las pocas que bajan."""
-    out = [base] * n
-    for i, tag in (cambios or {}).items():
-        out[i] = tag
-    return out
-
-
 # Ep. 1 (29 de noviembre de 2026). Tono parejo por escena (Gerson: «aplanar la emoción, sin picos»); solo bajan las
 # muertes de la mita, la derrota de Ulloa, la locura de Alasta, la ejecución de Túpac Amaru y la frase que responde la pregunta.
 EMOCION = {
-    "s00": _escena(10, S, {9: Q}),
+    "s00": _escena(12, S, {3: Q}),  # A3 (guion-v3, B1): el giro y la pregunta al principio; baja la pregunta
     "s01": _escena(10, B),  # A2 (1 dic. 2026): + la re-promesa al cerrar la escena
     "s02": _escena(12, B),
     "s03": _escena(12, B),
@@ -49,7 +38,7 @@ EMOCION = {
     "s05": _escena(11, S),
     "s06": _escena(17, S, {13: Q, 16: Q}),
     "s07": _escena(15, S, {9: Q}),
-    "s08": _escena(9, S, {8: Q}),
+    "s08": _escena(17, S, {13: Q, 16: Q}),  # A3 (guion-v3, B2 y B3): Amat con la voz de Quiroz, el derrumbe de 1786
     "s09": _escena(10, B),
     "s10": _escena(11, B),
 }
@@ -58,7 +47,7 @@ CORTES = {"s06": {"13": 2.0}}
 
 
 def frases_del_guion():
-    t = (AQUI / "guion.md").read_text(encoding="utf-8")
+    t = (AQUI / "guion-v3.md").read_text(encoding="utf-8")
     b = re.split(r"^## ESC (\d+) — (.+)$", t, flags=re.M)
     out = {}
     for i in range(1, len(b), 3):
@@ -95,7 +84,7 @@ def main():
         "tipo": "clon de la voz de Gerson",
         "modelo": "eleven_v4",
         "voice_settings": {"stability": 0.65, "similarity_boost": 0.8},
-        "nota": "Generado por narracion_construir.py desde guion.md; no se edita a mano. Una toma por escena "
+        "nota": "Generado por narracion_construir.py desde guion-v3.md; no se edita a mano. Una toma por escena "
                 "(scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. "
                 "Ep. 1, con eleven_v4.",
         "respiro_minimo": 1.0,

@@ -3,6 +3,7 @@ import { useMemo } from 'react';
 import { Audio, Sequence, staticFile } from 'remotion';
 import type { AudioEscena, EscenaResuelta } from '../../esquema';
 import { ambiente, delVideo } from '../../estilo/recursos';
+import { tramosVoz } from '../../direction/voz';
 
 type Ventana = { nivel: number; desde_beat?: string; hasta_beat?: string };
 
@@ -73,13 +74,26 @@ const Mezcla: React.FC<Props & { actividad: number[] | null }> = ({ escena, vide
   const duckAmbiente = Math.pow(10, (cfg.duck_ambiente_db ?? DUCK_AMBIENTE_DB) / 20);
   const sil = cfg.silencio;
   const retraso = Math.round((escena.voz_retraso_s ?? 0) * fps);
+  // respiros de montaje (voz_respiros): la toma se parte en tramos, cada uno corrido por los respiros de antes
+  const tramos = tramosVoz(escena, escena.vozDuracion ?? escena.frames / fps).map((tr) => ({
+    desde: Math.round(tr.desde * fps), hasta: Math.round(tr.hasta * fps), corre: Math.round(tr.corre * fps),
+  }));
+  /** Frame de la escena (desde el comienzo de la voz) → frame del MP3, o −1 dentro de un respiro. */
+  const aVoz = (g: number): number => {
+    for (const tr of tramos) {
+      const v = g - tr.corre;
+      if (v >= tr.desde && v < tr.hasta) return v;
+    }
+    const ult = tramos[tramos.length - 1];
+    return g - ult.corre >= ult.hasta ? g - ult.corre : -1;
+  };
 
   const volumen = (p: Ventana, conDuck: boolean, cuanto = duck) => (f: number): number => {
     const t = (f - j) / fps; // tiempo de la escena
     const bordes = Math.min(1, f / Math.max(FADE_MIN, j), (total - f) / Math.max(FADE_MIN, l));
     const tramo = ventana(t, p.desde_beat ? b[p.desde_beat] : undefined, p.hasta_beat ? b[p.hasta_beat] : undefined);
     const silencio = sil ? 1 - ventana(t, b[sil.desde_beat], b[sil.hasta_beat], 0.35) : 1;
-    const fv = f - j - retraso; // frame de la voz (empieza después del retraso)
+    const fv = aVoz(f - j - retraso); // frame de la voz (empieza después del retraso; en un respiro de montaje, no habla)
     const habla = conDuck && actividad && fv >= 0 ? actividad[Math.min(actividad.length - 1, fv)] ?? 0 : 0;
     return Math.max(0, p.nivel * bordes * tramo * silencio * (1 - (1 - cuanto) * habla));
   };
@@ -98,11 +112,24 @@ const Mezcla: React.FC<Props & { actividad: number[] | null }> = ({ escena, vide
       {(cfg.ambientes ?? []).map((a) => (
         <Audio key={a.nombre} src={ambiente(a.nombre)} loop volume={volumen(a, true, duckAmbiente)} name={`ambiente ${a.nombre}`} />
       ))}
-      {escena.vozSrc ? (
+      {escena.vozSrc && tramos.length <= 1 ? (
         <Sequence from={j + retraso} durationInFrames={escena.frames - retraso} layout="none" name={escena.vozProvisional ? 'voz provisional' : 'voz'}>
           <Audio src={staticFile(escena.vozSrc)} volume={(f) => Math.min(1, f / FADE_MIN, (escena.frames - retraso - f) / FADE_MIN)} />
         </Sequence>
       ) : null}
+      {escena.vozSrc && tramos.length > 1 ? tramos.map((tr, i) => {
+        // cada tramo de la toma suena en su lugar; el corte cae en una pausa de la propia toma, con fundidos cortos (3 frames)
+        const ultimo = i === tramos.length - 1;
+        const largo = ultimo ? escena.frames - retraso - tr.desde - tr.corre : tr.hasta - tr.desde;
+        if (largo <= 0) return null;
+        const borde = 3;
+        return (
+          <Sequence key={i} from={j + retraso + tr.desde + tr.corre} durationInFrames={largo} layout="none" name={`voz · tramo ${i + 1}`}>
+            <Audio src={staticFile(escena.vozSrc!)} trimBefore={tr.desde}
+              volume={(f) => Math.max(0, Math.min(1, i === 0 ? f / FADE_MIN : f / borde, ultimo ? (largo - f) / FADE_MIN : (largo - f) / borde))} />
+          </Sequence>
+        );
+      }) : null}
     </>
   );
 };

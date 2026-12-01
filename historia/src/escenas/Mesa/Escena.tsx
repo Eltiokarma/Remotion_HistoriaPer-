@@ -12,6 +12,8 @@ import type { EscenaProps, Paleta } from '../../esquema';
 import { compartido, delVideo } from '../../estilo/recursos';
 import { fuente } from '../../estilo/fuentes';
 import type { esquema } from './esquema';
+import { CapaExpediente, esExpediente } from './expediente';
+import { MarcaRecreacion } from '../../components/expediente/Recreacion';
 
 type P = z.infer<typeof esquema>;
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -186,6 +188,12 @@ const Aves: React.FC<{ c: C; t: number; color: string }> = ({ c, t, color }) => 
 
 /** Una capa con su movimiento; los hijos van dentro y la siguen. */
 const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: number; ruta: string }> = ({ c, t, pal, videoId, fps, ruta }) => {
+  if (esExpediente(c.tipo)) {
+    return (
+      <CapaExpediente c={c} t={t} fps={fps} ruta={ruta} ocre={pal.ocre} xy={(campo) => recorrido(t, c, campo, c[campo])}
+        hijos={(p: C) => (p.hijos ?? []).map((h: C, i: number) => <Capa key={h.id ?? i} c={h} t={t} pal={pal} videoId={videoId} fps={fps} ruta={`${ruta}-${i}`} />)} />
+    );
+  }
   const { k, s, visible } = presencia(t, c);
   if (!visible) return null;
   const x = recorrido(t, c, 'x', c.x);
@@ -265,6 +273,7 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
           return c.mascara ? <div style={mascaraCss(c.mascara)}>{cuerpo}</div> : cuerpo;
         })()}
         {hijos}
+        {c.recreacion ? <MarcaRecreacion esquina={c.recreacion === true ? 'abajo-der' : c.recreacion} tam={Math.max(14, c.w * 0.045)} margen={c.w * 0.03} /> : null}
         {etiqueta}
       </div>
     );
@@ -490,7 +499,7 @@ export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
   let cx = props.inicio.x, cy = props.inicio.y, ce = props.inicio.escala;
   for (const m of props.camara) {
     const k = tramo(t, m.en, m.dura, m.peso);
-    cx = mix(cx, m.x, k); cy = mix(cy, m.y, k); ce = mix(ce, m.escala, k);
+    cx = mix(cx, m.x, k); cy = mix(cy, m.y, k); ce = m.log ? Math.exp(mix(Math.log(ce), Math.log(m.escala), k)) : mix(ce, m.escala, k);
   }
   const mundo = [...props.capas.filter((c: C) => !c.fija && c.id === 'fondo'), ...props.capas.filter((c: C) => !c.fija && c.id !== 'fondo')];
   const fijas = props.capas.filter((c: C) => c.fija);

@@ -7,7 +7,7 @@
   "stability": 0.65,
   "similarity_boost": 0.8
  },
- "nota": "Generado por narracion_construir.py desde guion.md; no se edita a mano. Una toma por escena (scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. Ep. 1, con eleven_v4.",
+ "nota": "Generado por narracion_construir.py desde guion-v3.md; no se edita a mano. Una toma por escena (scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. Ep. 1, con eleven_v4.",
  "respiro_minimo": 1.0,
  "nota_respiro": "v4 encadena los párrafos (las pausas de 1 a 1,2 s salían de ~0,45 s): desde 1 s se garantizan con el aire de la toma, para que cada párrafo tenga su corte al editar.",
  "cortes": {
@@ -18,11 +18,23 @@
  "frases": {
   "s00": [
    [
-    "[calm] [serious] Huancavelica, noviembre de mil setecientos cincuenta y ocho.",
-    0.8
+    "[calm] [serious] Huancavelica, mil setecientos cincuenta y ocho.",
+    0.6
    ],
    [
-    "[calm] [serious] Antonio de Ulloa, marino y hombre de ciencia, llega a gobernar este pueblo y su mina, la única fuente importante de mercurio en América.",
+    "[calm] [serious] Antonio de Ulloa llega a gobernar este pueblo y su mina, e intenta limpiarla.",
+    0.6
+   ],
+   [
+    "[calm] [serious] En menos de seis años, el acusado es él.",
+    1.2
+   ],
+   [
+    "[serious] [softly] Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién podía pararlo?",
+    1.5
+   ],
+   [
+    "[calm] [serious] Ulloa era marino y hombre de ciencia, y la mina era la única fuente importante de mercurio en América.",
     0.6
    ],
    [
@@ -30,7 +42,7 @@
     1.2
    ],
    [
-    "[calm] [serious] Hasta entonces mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas.",
+    "[calm] [serious] Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas.",
     0.35
    ],
    [
@@ -46,16 +58,12 @@
     1.5
    ],
    [
-    "[calm] [serious] Ulloa intentó limpiar esa mina.",
+    "[calm] [serious] Para responder esa pregunta, aquí se abre un expediente.",
     0.5
    ],
    [
-    "[calm] [serious] En menos de seis años, el acusado era él.",
+    "[calm] [serious] De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó.",
     1.5
-   ],
-   [
-    "[serious] [softly] Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién podía pararlo?",
-    2.0
    ]
   ],
   "s01": [
@@ -260,7 +268,7 @@
     0.5
    ],
    [
-    "[calm] [serious] El mercurio era un monopolio de la Corona: solo él podía comprarlo y repartirlo.",
+    "[calm] [serious] El mercurio era un monopolio de la Corona: solo el rey podía comprarlo y repartirlo.",
     0.4
    ],
    [
@@ -272,7 +280,7 @@
     1.0
    ],
    [
-    "[calm] [serious] Al fundir el metal en barras selladas, se le pagaba al rey la quinta parte: el quinto real.",
+    "[calm] [serious] Al fundir la plata en barras selladas, se le pagaba al rey la quinta parte: el quinto real.",
     0.6
    ],
    [
@@ -447,15 +455,47 @@
    ],
    [
     "[calm] [serious] Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción.",
+    0.8
+   ],
+   [
+    "[calm] [serious] Según Quiroz, Amat, el que acusó a Ulloa, se vio envuelto en múltiples corruptelas.",
     0.5
    ],
    [
-    "[calm] [serious] Los castigos claros que cuenta Quiroz cayeron sobre funcionarios medianos, o sobre los que denunciaban.",
+    "[calm] [serious] Los cargos contra él iban del fraude de alto vuelo a la apropiación de joyas y propiedades.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Antes de irse, a Amat también le exigieron fiadores, por cien mil pesos, para responder a los juicios.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Nobles y mercaderes de Lima lo demandaron por más de setecientos cincuenta mil.",
+    0.6
+   ],
+   [
+    "[calm] [serious] El juicio de residencia de Amat es uno de los más largos que se guardan en los archivos, y el libro no dice cómo terminó.",
+    1.5
+   ],
+   [
+    "[calm] [serious] Quiroz advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción.",
     1.2
    ],
    [
-    "[calm] [serious] Y advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción.",
+    "[calm] [serious] Los castigos claros que cuenta el libro cayeron sobre funcionarios medianos, o sobre los que denunciaban.",
+    0.6
+   ],
+   [
+    "[calm] [serious] En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
     1.2
+   ],
+   [
+    "[calm] [serious] En mil setecientos ochenta y seis, una parte de la mina de Huancavelica se vino abajo.",
+    0.5
+   ],
+   [
+    "[serious] [softly] Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
+    1.5
    ],
    [
     "[calm] [serious] Entonces, ¿quién podía pararlo?",
@@ -466,7 +506,7 @@
     0.5
    ],
    [
-    "[serious] [softly] Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció».",
+    "[serious] [softly] Alfonso Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció».",
     2.5
    ]
   ],

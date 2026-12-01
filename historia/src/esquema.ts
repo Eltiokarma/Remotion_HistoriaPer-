@@ -75,6 +75,13 @@ export const esquemaEscena = z.object({
    */
   voz_retraso_s: z.number().min(0).max(10).optional(),
   /**
+   * Respiros de montaje dentro de una toma ya grabada (DIRECCION_EXPEDIENTE §12, Ep. 1 A3): en el segundo `en` de la voz (medido
+   * en el MP3, dentro de una pausa que la toma ya tiene) la voz se detiene `dura` segundos y la imagen sigue sola; después
+   * retoma donde quedó. No se regraba nada y la toma sigue siendo una sola. La escena dura eso de más; los beats, rótulos y
+   * capas van en segundos de la escena (ya corridos). `narracion_tiempos.json` sigue en segundos del MP3.
+   */
+  voz_respiros: z.array(z.object({ en: z.number().min(0), dura: z.number().positive().max(30) })).optional(),
+  /**
    * Una toma de voz que cuenta varias cosas seguidas (una escena del guion, una sola toma): desde
    * `desde_s`, la imagen pasa a otro componente del catálogo, con sus props y sus beats. Los beats de un
    * tramo van en segundos de la escena (anclados a la voz), igual que los de la escena; el componente los
@@ -143,6 +150,8 @@ export type EscenaResuelta = Escena & {
   /** Ruta (relativa a public/) de la voz que suena, o null si no hay ninguna. */
   vozSrc: string | null;
   vozProvisional: boolean;
+  /** Duración del MP3 de la voz (s), cuando se midió: hace falta para partirla en tramos (`voz_respiros`). */
+  vozDuracion?: number;
 };
 
 /** Lo que recibe cada escena del catálogo. P = sus props ya validadas. */
