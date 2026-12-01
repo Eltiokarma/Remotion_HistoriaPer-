@@ -12,10 +12,19 @@ import { TituloInkscape } from '../muestras/11-titulo-inkscape/Muestra';
 import { TituloEditable } from '../muestras/12-titulo-editable/Muestra';
 import { Efectos } from '../muestras/13-efectos/Muestra';
 import { GrabadoBuril } from '../muestras/14-grabado-buril/Muestra';
+import { MuestraActa } from '../muestras/18-expediente/MuestraActa';
+import { MuestraCorcho } from '../muestras/18-expediente/MuestraCorcho';
+import { MuestraFlechas, MuestraFlechasHervidas } from '../muestras/18-expediente/MuestraFlechas';
+import { MuestraFoto } from '../muestras/18-expediente/MuestraFoto';
+import { MuestraGato, MuestraSorpresa } from '../muestras/18-expediente/MuestraGato';
+import { MuestraRecortes } from '../muestras/18-expediente/MuestraRecortes';
 import { ALTO, ANCHO, DURACION, FPS } from './comun';
 
-/** Las muestras del laboratorio. Todas: 5 s exactos, 1920 × 1080, 30 fps. */
-const MUESTRAS = [
+/**
+ * Las muestras del laboratorio: 5 s exactos, 1920 × 1080, 30 fps. Excepción declarada (con motivo, en su INFORME):
+ * el corcho (8 s) y el acta (10 s) de la muestra 18 necesitan tiempo para ir y volver y para leer (DIRECCION_EXPEDIENTE §12).
+ */
+const MUESTRAS: { id: string; componente: React.FC; frames?: number }[] = [
   { id: 'lab-02-cordillera-tinta', componente: CordilleraTinta },
   { id: 'lab-03-viento-p5', componente: VientoP5 },
   { id: 'lab-04-libro-3d', componente: LibroTres },
@@ -27,7 +36,15 @@ const MUESTRAS = [
   { id: 'lab-12-titulo-editable', componente: TituloEditable },
   { id: 'lab-13-efectos', componente: Efectos },
   { id: 'lab-14-grabado-buril', componente: GrabadoBuril },
-] as const;
+  { id: 'lab-18a-corcho', componente: MuestraCorcho, frames: 240 },
+  { id: 'lab-18b-flechas', componente: MuestraFlechas },
+  { id: 'lab-18b-flechas-hervidas', componente: MuestraFlechasHervidas },
+  { id: 'lab-18c-acta', componente: MuestraActa, frames: 300 },
+  { id: 'lab-18d-foto', componente: MuestraFoto },
+  { id: 'lab-18e-recortes', componente: MuestraRecortes },
+  { id: 'lab-18f-gato', componente: MuestraGato },
+  { id: 'lab-18g-sorpresa', componente: MuestraSorpresa },
+];
 
 /** Cada muestra lleva la misma precarga de texturas que los episodios (VideoLargo). */
 const conPrecarga = (C: React.FC): React.FC => {
@@ -43,7 +60,7 @@ const conPrecarga = (C: React.FC): React.FC => {
 export const LabRoot: React.FC = () => (
   <Folder name="laboratorio">
     {MUESTRAS.map((m) => (
-      <Composition key={m.id} id={m.id} component={conPrecarga(m.componente)} durationInFrames={DURACION} fps={FPS} width={ANCHO} height={ALTO} />
+      <Composition key={m.id} id={m.id} component={conPrecarga(m.componente)} durationInFrames={m.frames ?? DURACION} fps={FPS} width={ANCHO} height={ALTO} />
     ))}
   </Folder>
 );

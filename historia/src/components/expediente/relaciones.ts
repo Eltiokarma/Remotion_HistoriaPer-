@@ -3,29 +3,30 @@
  * siempre los mismos en toda la serie, para que el espectador los aprenda. Fuente única: este archivo.
  *
  * Reglas de la tabla (laboratorio/muestras/18-expediente/INFORME.md, «Flecha»):
- * - La FORMA es la señal principal (el color nunca es la única: diseño y animación, «Acceso»). Ocho formas que se
+ * - La FORMA es la señal principal (el color nunca es la única: diseño y animación, «Acceso»). Once formas que se
  *   distinguen en silueta, a 1/8 del tamaño y en grises.
  * - Punteado y tachado NO son formas de un tipo: son estados que se aplican a cualquiera. Punteado = lo que no pasó
  *   (el soborno que Ulloa se negó a pagar); tachado = lo que se deshizo o el castigo que faltó (expediente/README.md).
+ * - Once tipos aprobados (Gerson, 2026-12-01: los ocho primeros más contrato, despojo y favor).
  * - Paleta de relaciones fija (excepción `paleta` declarada, DIRECCION_EXPEDIENTE §8): tintas de época, oscuras, todas
  *   ≥ 4,5:1 sobre el papel de los rótulos. El rojo vivo es SOLO del dinero (culpa, CLAUDE.md §1.3).
  * - Sobre el corcho las tintas no llegan a 3:1 (medido: 1,1–2,5:1), así que cada flecha lleva un halo de papel
  *   (papel/corcho ≈ 3,0:1) y su rótulo va en una tira de papel.
  */
 
-export const TIPOS_RELACION = ['dinero', 'cargo', 'proteccion', 'denuncia', 'deuda', 'parentesco_negocio', 'castigo', 'flujo'] as const;
+export const TIPOS_RELACION = ['dinero', 'cargo', 'proteccion', 'denuncia', 'deuda', 'parentesco_negocio', 'castigo', 'flujo', 'contrato', 'despojo', 'favor'] as const;
 export type TipoRelacion = (typeof TIPOS_RELACION)[number];
 
-/** Los tipos que el reparto propone y Gerson no aprobó todavía: mientras tanto, se dibujan con la forma del aprobado más cercano. */
-export const TIPO_PROVISIONAL: Record<string, TipoRelacion> = {
-  contrato: 'cargo', // el permiso de sacar: lo da el Estado, como un cargo
-  despojo: 'dinero', // se quita: sigue siendo plata que cambia de mano por la fuerza
-  favor: 'proteccion',
-  golpe: 'castigo',
-  antecedente: 'flujo', // una idea que viaja de un papel a otro
+/**
+ * Relaciones que no se aprobaron como tipo propio (Gerson, 2026-12-01, DIRECCION_EXPEDIENTE §2): se dibujan como el
+ * aprobado que dice la dirección. Deponer es quitar el cargo; el antecedente es el hilo de los denunciantes.
+ */
+export const TIPO_RECLASIFICADO: Record<string, TipoRelacion> = {
+  golpe: 'cargo',
+  antecedente: 'denuncia',
 };
 
-export type Cuerpo = 'lisa' | 'en_l' | 'cuadriculada' | 'rayada' | 'ondulada' | 'doble' | 'cadena' | 'hueca';
+export type Cuerpo = 'lisa' | 'en_l' | 'cuadriculada' | 'rayada' | 'ondulada' | 'doble' | 'cadena' | 'hueca' | 'sello' | 'dentada' | 'lazo';
 
 export type Estilo = {
   /** Cómo se llama la forma en la tabla del informe. */
@@ -75,9 +76,25 @@ export const ESTILO_RELACION: Record<TipoRelacion, Estilo> = {
     forma: 'hueca, en curva', cuerpo: 'hueca', color: '#7d5a12', ancho: 26, curva: 0.3, dosPuntas: false,
     porque: 'un cauce por donde corre algo (plata, azogue, guano): se ve el canal, no la mano',
   },
+  contrato: {
+    forma: 'con sello de lacre', cuerpo: 'sello', color: '#1d5c5c', ancho: 7, curva: 0.1, dosPuntas: false,
+    porque: 'un trazo firme con un sello en medio: el permiso firmado y lacrado de sacar. Cardenillo, la tinta del despacho',
+  },
+  despojo: {
+    forma: 'dentada (en zigzag)', cuerpo: 'dentada', color: '#5a1f38', ancho: 6, curva: 0.08, dosPuntas: false,
+    porque: 'un rasgón: lo que se arranca por la fuerza. Vino oscuro, lejos del rojo del dinero (se mide la diferencia)',
+  },
+  favor: {
+    forma: 'con lazo', cuerpo: 'lazo', color: '#4f6470', ancho: 5, curva: 0.12, dosPuntas: false,
+    porque: 'una línea que da una vuelta para pasar adelante: la puerta que se abre antes, sin pago a la vista',
+  },
 };
 
 /** Papel de los rótulos y del halo de las flechas sobre el corcho. */
 export const PAPEL_ROTULO = '#ede4d3';
 
-export const estiloDe = (tipo: string): Estilo => ESTILO_RELACION[(TIPOS_RELACION as readonly string[]).includes(tipo) ? (tipo as TipoRelacion) : (TIPO_PROVISIONAL[tipo] ?? 'flujo')];
+/** Tipo de flecha de una relación del reparto (golpe y antecedente se reclasifican). */
+export const tipoDe = (tipo: string): TipoRelacion =>
+  (TIPOS_RELACION as readonly string[]).includes(tipo) ? (tipo as TipoRelacion) : (TIPO_RECLASIFICADO[tipo] ?? 'flujo');
+
+export const estiloDe = (tipo: string): Estilo => ESTILO_RELACION[tipoDe(tipo)];
