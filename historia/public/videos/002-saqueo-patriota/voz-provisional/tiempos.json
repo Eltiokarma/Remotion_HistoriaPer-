@@ -1,6 +1,6 @@
 {
  "s00": {
-  "duracion": 44.87,
+  "duracion": 38.79,
   "frases": [
    {
     "desde": 0.3,
@@ -8,389 +8,654 @@
     "texto": "Londres, octubre de mil ochocientos veintidós."
    },
    {
-    "desde": 2.96,
-    "hasta": 11.03,
-    "texto": "Se firma el primer préstamo extranjero del Perú, negociado por dos enviados de su gobierno: un millón doscientas mil libras esterlinas."
+    "desde": 3.11,
+    "hasta": 11.57,
+    "texto": "La guerra de independencia todavía no termina, y el Perú ya firma su primer préstamo extranjero: un millón doscientas mil libras esterlinas."
    },
    {
-    "desde": 11.83,
-    "hasta": 17.99,
-    "texto": "El procurador general de Londres opinó que ese contrato era nulo en la práctica, por usura."
+    "desde": 12.37,
+    "hasta": 18.91,
+    "texto": "Un abogado de la Corona británica opinó que ese contrato era nulo en la práctica, por usura."
    },
    {
-    "desde": 18.59,
-    "hasta": 22.82,
-    "texto": "De cada cien libras contratadas, solo se adelantaban setenta y cinco."
+    "desde": 19.41,
+    "hasta": 23.64,
+    "texto": "De cada cien libras contratadas, solo se entregaban setenta y cinco."
    },
    {
-    "desde": 23.82,
-    "hasta": 29.59,
-    "texto": "Con un segundo préstamo, la deuda llegó a cerca de un millón ochocientas mil libras."
+    "desde": 24.44,
+    "hasta": 32.13,
+    "texto": "Con un segundo préstamo, el Perú recibió la mitad de todo lo prestado, y casi de inmediato dejó de pagar."
    },
    {
-    "desde": 30.19,
-    "hasta": 34.8,
-    "texto": "Descontadas las comisiones y los intereses, el Perú recibió apenas la mitad."
-   },
-   {
-    "desde": 35.6,
-    "hasta": 37.91,
-    "texto": "Casi de inmediato, dejó de pagar."
-   },
-   {
-    "desde": 39.41,
-    "hasta": 42.87,
-    "texto": "¿Cómo nace así un país que acaba de liberarse?"
+    "desde": 33.33,
+    "hasta": 36.79,
+    "texto": "¿Cómo nace endeudado un país que acaba de liberarse?"
    }
   ]
  },
  "s01": {
-  "duracion": 36.34,
+  "duracion": 53.22,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 6.45,
-    "texto": "En el episodio anterior dijimos que la corrupción viene desde la colonia, y la deuda también."
+    "hasta": 6.07,
+    "texto": "Ese préstamo era deuda de afuera: lo que un país les debe a acreedores extranjeros."
    },
    {
-    "desde": 7.25,
-    "hasta": 14.18,
-    "texto": "Según Quiroz, el Perú independiente heredó más de catorce millones de pesos de deuda colonial con acreedores locales."
+    "desde": 6.57,
+    "hasta": 13.11,
+    "texto": "La deuda de adentro es la que tiene con su propia gente, y esa venía de antes."
    },
    {
-    "desde": 15.18,
-    "hasta": 21.33,
-    "texto": "A eso se sumaron las deudas de los primeros gobiernos, que pagaban la guerra como emergencia."
+    "desde": 14.11,
+    "hasta": 23.34,
+    "texto": "En el episodio anterior vimos el crédito público de la colonia: los préstamos con interés que la élite le hacía al tesoro del rey."
    },
    {
-    "desde": 21.93,
-    "hasta": 29.62,
-    "texto": "Entre esos reclamos había sueldos de empleados sin pagar, proveedores y propietarios a los que les habían quitado sus bienes."
+    "desde": 23.94,
+    "hasta": 33.17,
+    "texto": "Según Quiroz, el Perú independiente heredó más de catorce millones de pesos de deuda colonial, y aclara que era legítima: se debía de verdad."
    },
    {
-    "desde": 30.22,
-    "hasta": 34.84,
-    "texto": "Con otros pagos atrasados, sumaban cerca de siete millones de pesos más."
+    "desde": 34.17,
+    "hasta": 41.09,
+    "texto": "Los primeros años de la república sumaron otros reclamos sin pagar, por unos siete millones de pesos más."
+   },
+   {
+    "desde": 42.09,
+    "hasta": 44.78,
+    "texto": "Entonces, el país nació con dos deudas."
+   },
+   {
+    "desde": 45.18,
+    "hasta": 51.72,
+    "texto": "La de adentro venía de la colonia y de la guerra; la de afuera empezaba en Londres."
    }
   ]
  },
  "s02": {
-  "duracion": 54.87,
+  "duracion": 81.09,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 6.45,
-    "texto": "Sin dinero para la guerra, los jefes que pelearon por la independencia abusaron de las expropiaciones."
+    "hasta": 6.84,
+    "texto": "Con una guerra que pagar y sin dinero, los jefes de la independencia tomaron lo que había."
    },
    {
-    "desde": 7.05,
-    "hasta": 15.52,
-    "texto": "Entre mil ochocientos veintiuno y mil ochocientos veintidós, San Martín y su ministro Bernardo Monteagudo expropiaron a los grandes comerciantes de Lima."
+    "desde": 7.34,
+    "hasta": 11.95,
+    "texto": "Según Quiroz, abusaron de la expropiación en nombre de la causa patriota."
    },
    {
-    "desde": 16.32,
-    "hasta": 23.62,
-    "texto": "Algunos limeños, indignados, acusaron a Monteagudo de sacar los tesoros de las iglesias para pagar espías y obras inútiles."
+    "desde": 12.95,
+    "hasta": 21.42,
+    "texto": "Entre mil ochocientos veintiuno y mil ochocientos veintidós, San Martín y su ministro Bernardo Monteagudo expropiaron a la élite comercial de Lima."
    },
    {
-    "desde": 24.62,
-    "hasta": 31.93,
-    "texto": "Las haciendas y casas confiscadas a españoles y criollos realistas se valoraron en cerca de dos millones de pesos."
+    "desde": 22.02,
+    "hasta": 23.55,
+    "texto": "Algunos peruanos indignados protestaron."
    },
    {
-    "desde": 32.53,
-    "hasta": 37.15,
-    "texto": "Como eran difíciles de vender, casi no le dejaron dinero al Estado."
+    "desde": 23.85,
+    "hasta": 32.7,
+    "texto": "Según ellos, Monteagudo mandaba sacar los tesoros de las iglesias, no para salvar a la patria sino para pagar espías y obras inútiles."
    },
    {
-    "desde": 37.95,
-    "hasta": 46.41,
-    "texto": "La mayor parte terminó en manos de oficiales que pedían una recompensa por la guerra, y entre ellos estaba José Rufino Echenique."
+    "desde": 33.5,
+    "hasta": 36.58,
+    "texto": "En mil ochocientos veintidós lo expulsaron de Lima."
    },
    {
-    "desde": 47.91,
-    "hasta": 50.6,
-    "texto": "Quiroz tiene un nombre para todo esto."
+    "desde": 37.78,
+    "hasta": 47.01,
+    "texto": "A los realistas, los españoles y criollos fieles al rey, les confiscaron haciendas y casas que se valoraron en unos dos millones de pesos."
    },
    {
-    "desde": 51.6,
-    "hasta": 52.37,
+    "desde": 47.61,
+    "hasta": 52.61,
+    "texto": "Eran difíciles de vender, así que casi no le dejaron dinero al Estado."
+   },
+   {
+    "desde": 53.41,
+    "hasta": 59.56,
+    "texto": "Con los años, la mayor parte se entregó a oficiales que pedían recompensa por la guerra."
+   },
+   {
+    "desde": 60.56,
+    "hasta": 65.56,
+    "texto": "En el episodio anterior, el premio era lo que se llevaba el virrey."
+   },
+   {
+    "desde": 66.06,
+    "hasta": 68.37,
+    "texto": "Ahora el premio era una hacienda."
+   },
+   {
+    "desde": 69.17,
+    "hasta": 72.25,
+    "texto": "Entre los oficiales premiados estuvo José Rufino Echenique."
+   },
+   {
+    "desde": 73.75,
+    "hasta": 76.82,
+    "texto": "Quiroz le puso un nombre a todo esto."
+   },
+   {
+    "desde": 77.82,
+    "hasta": 78.59,
     "texto": "Saqueo patriota."
    }
   ]
  },
  "s03": {
-  "duracion": 64.08,
+  "duracion": 79.06,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 4.15,
-    "texto": "Cuando Simón Bolívar tomó el mando, siguió el mismo camino."
+    "hasta": 9.53,
+    "texto": "En mayo de mil ochocientos veinticuatro, el cónsul de Estados Unidos llamó invasores a los que vinieron a proclamar la libertad y la independencia."
    },
    {
-    "desde": 4.75,
-    "hasta": 13.59,
-    "texto": "En mil ochocientos veinticuatro y mil ochocientos veinticinco decretó confiscar los bienes de quienes se habían refugiado con los españoles en el Callao."
+    "desde": 10.73,
+    "hasta": 14.96,
+    "texto": "Bolívar llegó para la campaña final y siguió el mismo camino."
    },
    {
-    "desde": 14.39,
-    "hasta": 19.78,
-    "texto": "También ordenó tomar los adornos de plata de las iglesias para mantener al ejército."
+    "desde": 15.46,
+    "hasta": 22.38,
+    "texto": "Confiscó los bienes de los que se habían refugiado en la fortaleza del Callao, el último bastión realista."
    },
    {
-    "desde": 20.78,
-    "hasta": 29.62,
-    "texto": "En mil ochocientos veintiséis, con el Estado sin dinero y endeudado, el Congreso recompensó a Bolívar con más de un millón de pesos."
+    "desde": 22.88,
+    "hasta": 28.27,
+    "texto": "Y ordenó tomar los adornos de plata de las iglesias para mantener al ejército."
    },
    {
-    "desde": 31.12,
-    "hasta": 41.51,
-    "texto": "Ya en mil ochocientos veinticuatro, el cónsul de Estados Unidos había escrito que los que vinieron a proclamar la libertad eran crueles, rapaces, sin principios e incapaces."
+    "desde": 29.07,
+    "hasta": 37.92,
+    "texto": "En mil ochocientos veintiséis, con el Estado en extrema penuria y endeudado, el Congreso lo recompensó con más de un millón de pesos."
    },
    {
-    "desde": 42.51,
-    "hasta": 51.74,
-    "texto": "Adentro, el Estado también obligaba a los comerciantes a prestarle dinero y después no les pagaba, así que perdió su crédito en el país."
+    "desde": 39.12,
+    "hasta": 47.19,
+    "texto": "Para Quiroz, Bolívar y su mariscal Sucre formaron a la primera generación de caudillos andinos en financiar al ejército con abusos."
    },
    {
-    "desde": 53.24,
-    "hasta": 62.08,
-    "texto": "Para Quiroz, ahí empezó una costumbre: tapar el saqueo con más deuda pública, una deuda que la gente común terminaría pagando más cara."
+    "desde": 48.39,
+    "hasta": 58.01,
+    "texto": "Adentro, el Estado obligaba a los comerciantes a prestarle sin pagarles después, y emitía billetes sin respaldo: así perdió el crédito en su propio país."
+   },
+   {
+    "desde": 58.81,
+    "hasta": 64.96,
+    "texto": "Quiroz ve ahí el primer ejemplo de una costumbre: tapar el saqueo con más deuda pública."
+   },
+   {
+    "desde": 65.56,
+    "hasta": 69.79,
+    "texto": "Esa deuda la terminaría pagando la gente común, y más cara."
+   },
+   {
+    "desde": 71.79,
+    "hasta": 77.56,
+    "texto": "Entonces, lo que se tomó en nombre de la patria no desapareció: se volvió deuda."
    }
   ]
  },
  "s04": {
-  "duracion": 99.05,
+  "duracion": 71.02,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 6.45,
-    "texto": "Ya desde mil ochocientos veintidós, sin crédito adentro, el Estado había salido a pedir prestado afuera."
+    "hasta": 5.68,
+    "texto": "Ya desde mil ochocientos veintidós, con el crédito arruinado adentro, se buscaba dinero afuera."
    },
    {
-    "desde": 7.05,
-    "hasta": 12.82,
-    "texto": "En esos años, Londres también les prestaba a Nueva Granada, a Chile y a México."
+    "desde": 6.28,
+    "hasta": 13.59,
+    "texto": "El primer préstamo lo negociaron dos enviados y amigos de San Martín; uno era el médico británico James Paroissien."
    },
    {
-    "desde": 13.82,
-    "hasta": 21.52,
-    "texto": "El primer préstamo lo negociaron dos amigos de San Martín, Juan García del Río y el médico británico James Paroissien."
+    "desde": 14.19,
+    "hasta": 17.65,
+    "texto": "El contratista fue un banquero de Londres, Thomas Kinder."
    },
    {
-    "desde": 22.32,
-    "hasta": 29.62,
-    "texto": "Mientras negociaba con el banquero Thomas Kinder en nombre del Perú, Paroissien hacía negocios privados con el mismo Kinder."
+    "desde": 18.65,
+    "hasta": 20.96,
+    "texto": "Kinder vendía el préstamo en bonos."
    },
    {
-    "desde": 30.62,
-    "hasta": 38.32,
-    "texto": "A Paroissien, San Martín ya lo había premiado con el grado de general y con parte de una hacienda confiscada."
+    "desde": 21.36,
+    "hasta": 29.05,
+    "texto": "Un bono es un papel de deuda que se compra y se vende, y su precio se cuenta sobre cien."
    },
    {
-    "desde": 39.52,
-    "hasta": 45.67,
-    "texto": "El Congreso aprobó el préstamo en mil ochocientos veintitrés, con José de la Riva-Agüero como presidente."
+    "desde": 30.25,
+    "hasta": 36.41,
+    "texto": "Mientras negociaba con Kinder en nombre del Perú, Paroissien hacía negocios privados con el mismo Kinder."
    },
    {
-    "desde": 46.27,
-    "hasta": 53.58,
-    "texto": "A Riva-Agüero lo acusaron de presionar al Congreso para quedarse, con sus socios, con cien mil pesos del préstamo."
+    "desde": 37.01,
+    "hasta": 41.24,
+    "texto": "Quiroz llama a esos tratos impropios e incompatibles con su misión."
    },
    {
-    "desde": 54.58,
-    "hasta": 60.35,
-    "texto": "En enero de mil ochocientos veinticinco se contrató un segundo préstamo, otra vez con Kinder."
+    "desde": 42.44,
+    "hasta": 49.75,
+    "texto": "El Congreso aprobó el préstamo en mil ochocientos veintitrés, con José de la Riva-Agüero como primer presidente del Perú."
    },
    {
-    "desde": 60.95,
-    "hasta": 65.95,
-    "texto": "Bolívar esperaba ese dinero, y una parte era para comprar veinticinco mil fusiles."
+    "desde": 50.35,
+    "hasta": 58.81,
+    "texto": "A Riva-Agüero lo acusaron de presionar por una ley que le diera cien mil pesos del préstamo y valiosas tierras del Estado."
    },
    {
-    "desde": 67.15,
-    "hasta": 75.22,
-    "texto": "De todo lo prestado, al Perú llegó la mitad: el resto se fue en comisiones, gastos e intereses cobrados por adelantado."
+    "desde": 59.31,
+    "hasta": 63.15,
+    "texto": "Según la acusación, eran para él y para sus socios."
    },
    {
-    "desde": 76.22,
-    "hasta": 83.53,
-    "texto": "Según Quiroz, lo poco que llegó se malgastó además en pagos exagerados a los oficiales del ejército de Bolívar."
-   },
-   {
-    "desde": 84.53,
-    "hasta": 89.15,
-    "texto": "A fines de mil ochocientos veinticinco, la bolsa de Londres se desplomó."
-   },
-   {
-    "desde": 89.75,
-    "hasta": 97.05,
-    "texto": "El Perú dejó de pagar, y nadie volvió a prestarle hasta fines de la década de mil ochocientos cuarenta."
+    "desde": 63.75,
+    "hasta": 69.52,
+    "texto": "Uno de sus acusadores fue el general La Fuente, el mismo que lo había depuesto."
    }
   ]
  },
  "s05": {
-  "duracion": 58.54,
+  "duracion": 88.12,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 3.38,
-    "texto": "La riqueza también salía del país por mar."
+    "hasta": 6.07,
+    "texto": "En enero de mil ochocientos veinticinco se firmó un segundo préstamo, otra vez con Kinder."
    },
    {
-    "desde": 3.98,
-    "hasta": 13.21,
-    "texto": "El cónsul británico en Lima reportó lo que sacaron del Perú los barcos de guerra británicos entre mil ochocientos diecinueve y mil ochocientos veinticinco."
+    "desde": 6.57,
+    "hasta": 13.88,
+    "texto": "Lo contrató, como agente del Perú, el comerciante John Parish Robertson, que cobraba una comisión del dos por ciento."
    },
    {
-    "desde": 13.81,
-    "hasta": 17.27,
-    "texto": "Eran veintisiete millones de dólares en plata y oro."
+    "desde": 14.88,
+    "hasta": 20.26,
+    "texto": "Kinder no entregó el dinero convenido, y el Estado no pudo cubrir los intereses."
    },
    {
-    "desde": 18.27,
-    "hasta": 27.12,
-    "texto": "Según Quiroz, la plata salía muchas veces de contrabando, en barcos de guerra británicos y de otros países, sin pagar derechos de aduana."
+    "desde": 20.86,
+    "hasta": 28.94,
+    "texto": "Ahí está la mitad que vimos al principio: la otra mitad se fue en comisiones, gastos e intereses cobrados de entrada."
    },
    {
-    "desde": 27.92,
-    "hasta": 34.07,
-    "texto": "A fines de la década de mil ochocientos veinte, el prefecto de Arequipa protegía el contrabando."
+    "desde": 29.54,
+    "hasta": 36.46,
+    "texto": "Y lo poco que llegó, según Quiroz, se malgastó en pagos exagerados a oficiales del ejército de Bolívar."
    },
    {
-    "desde": 34.67,
-    "hasta": 43.9,
-    "texto": "Era el general Antonio Gutiérrez de la Fuente, y según Quiroz desvió fondos públicos hasta juntar una fortuna de al menos doscientos mil pesos."
+    "desde": 37.66,
+    "hasta": 46.12,
+    "texto": "A fines de mil ochocientos veinticinco se desplomó la bolsa de Londres, y en mil ochocientos veintiséis el Perú dejó de pagar."
    },
    {
-    "desde": 44.9,
-    "hasta": 51.44,
-    "texto": "Había reglas contra la corrupción, y hasta pena de muerte para el aduanero que ayudara al contrabando."
+    "desde": 46.72,
+    "hasta": 54.42,
+    "texto": "Ese año, según los diplomáticos peruanos, sus bonos llegaron a caer a treinta: treinta libras por cada cien que prometían."
    },
    {
-    "desde": 52.04,
-    "hasta": 57.04,
-    "texto": "Casi nunca se aplicaban: los acusados se libraban con sobornos y testigos falsos."
+    "desde": 55.62,
+    "hasta": 60.23,
+    "texto": "Sin sueldo, esos diplomáticos terminaron siendo acreedores del mismo Estado que representaban."
+   },
+   {
+    "desde": 60.73,
+    "hasta": 65.73,
+    "texto": "Y según Quiroz, encontraron la forma de enriquecerse con comisiones y tratos impropios."
+   },
+   {
+    "desde": 66.93,
+    "hasta": 72.32,
+    "texto": "Entonces, quedó en Londres una deuda de cerca de un millón ochocientas mil libras."
+   },
+   {
+    "desde": 72.82,
+    "hasta": 78.97,
+    "texto": "Y esa bolsa no volvió a abrirse para el Perú hasta fines de los años cuarenta."
+   },
+   {
+    "desde": 79.97,
+    "hasta": 86.12,
+    "texto": "¿Con qué iba a pagar el Perú esa deuda, y quién iba a cobrar por arreglarla?"
    }
   ]
  },
  "s06": {
-  "duracion": 106.35,
+  "duracion": 85.37,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 7.22,
-    "texto": "En las islas de la costa peruana había grandes depósitos de guano: el excremento de las aves marinas."
+    "hasta": 6.07,
+    "texto": "Antes y después del impago, la plata y el oro del país salían por mar."
    },
    {
-    "desde": 7.82,
-    "hasta": 12.44,
-    "texto": "El clima muy seco de la costa ayudaba a que se acumulara."
+    "desde": 6.67,
+    "hasta": 9.75,
+    "texto": "El cónsul británico en Lima hizo una cuenta."
    },
    {
-    "desde": 13.04,
-    "hasta": 17.27,
-    "texto": "En el Perú se usaba como abono desde tiempos muy antiguos."
+    "desde": 10.15,
+    "hasta": 19.38,
+    "texto": "Entre mil ochocientos diecinueve y mil ochocientos veinticinco, los barcos de guerra británicos sacaron del Perú veintisiete millones de dólares en plata y oro."
    },
    {
-    "desde": 18.07,
-    "hasta": 24.22,
-    "texto": "En la década de mil ochocientos treinta, unos experimentos encontraron que tenía mucho nitrógeno y fósforo."
+    "desde": 19.98,
+    "hasta": 22.67,
+    "texto": "Según Quiroz, una parte salía de contrabando."
    },
    {
-    "desde": 24.82,
-    "hasta": 30.21,
-    "texto": "Eso le daba ventaja sobre otros abonos, como el hueso o la sangre seca."
+    "desde": 23.67,
+    "hasta": 27.9,
+    "texto": "Un comerciante alemán, Heinrich Witt, lo dejó escrito en su diario."
    },
    {
-    "desde": 31.41,
-    "hasta": 40.64,
-    "texto": "En noviembre de mil ochocientos cuarenta, el gobierno del presidente Gamarra, con Ramón Castilla como ministro de Hacienda, otorgó el primer contrato del guano."
+    "desde": 28.4,
+    "hasta": 35.71,
+    "texto": "En julio de mil ochocientos veinticinco supervisó un despacho de sesenta mil dólares para la casa inglesa Antony Gibbs."
    },
    {
-    "desde": 41.24,
-    "hasta": 46.24,
-    "texto": "El Estado necesitaba dinero en efectivo, porque se acercaba una guerra con Bolivia."
+    "desde": 36.21,
+    "hasta": 45.44,
+    "texto": "Habló con el arriero que había traído plata piña desde Arequipa: plata sin quintar, que no había pagado el impuesto de la quinta parte."
    },
    {
-    "desde": 46.84,
-    "hasta": 53.76,
-    "texto": "Durante nueve años, solo una sociedad podía sacar guano y venderlo en Europa, en la cantidad que quisiera."
+    "desde": 45.94,
+    "hasta": 52.86,
+    "texto": "También conversó con un piloto que se había comprometido a subirla de contrabando a un barco de guerra."
    },
    {
-    "desde": 54.36,
-    "hasta": 57.82,
-    "texto": "La formaban un empresario peruano y tres socios franceses."
+    "desde": 53.26,
+    "hasta": 55.57,
+    "texto": "Se hizo esa noche, sin contratiempos."
    },
    {
-    "desde": 58.42,
-    "hasta": 63.81,
-    "texto": "La sociedad pagó solo noventa mil pesos, en cuotas, en efectivo y en billetes."
+    "desde": 56.77,
+    "hasta": 59.08,
+    "texto": "En tierra, el contrabando tenía protectores."
    },
    {
-    "desde": 65.31,
-    "hasta": 73.38,
-    "texto": "Un año después, un diplomático de Estados Unidos informó que en Inglaterra la tonelada de guano se vendía a diez dólares."
+    "desde": 59.58,
+    "hasta": 68.81,
+    "texto": "Según un diplomático francés, como prefecto de Arequipa, La Fuente protegía el contrabando y desvió fondos públicos hasta juntar al menos doscientos mil pesos."
    },
    {
-    "desde": 73.98,
-    "hasta": 79.37,
-    "texto": "Según su informe, la ganancia neta era de al menos el cincuenta por ciento."
+    "desde": 69.41,
+    "hasta": 74.79,
+    "texto": "Era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos."
    },
    {
-    "desde": 80.17,
-    "hasta": 86.71,
-    "texto": "Ese mismo año, el contrato se canceló y lo reemplazaron otros, con más socios peruanos y extranjeros."
-   },
-   {
-    "desde": 87.31,
-    "hasta": 95.38,
-    "texto": "Varias fuentes de la época cuentan que se pagaron sobornos a las más altas autoridades para conseguir los contratos del guano."
-   },
-   {
-    "desde": 96.38,
-    "hasta": 104.85,
-    "texto": "Desde los años cuarenta, el Perú vendió grandes cantidades de guano a Europa y a Estados Unidos, donde se usaba como fertilizante."
+    "desde": 75.79,
+    "hasta": 83.87,
+    "texto": "Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar, protegida por las autoridades que debían detenerla."
    }
   ]
  },
  "s07": {
-  "duracion": 47.52,
+  "duracion": 95.72,
+  "frases": [
+   {
+    "desde": 0.3,
+    "hasta": 8.76,
+    "texto": "Lo que iba a pagar la deuda estaba en las islas de la costa: el guano, el excremento de las aves marinas."
+   },
+   {
+    "desde": 9.36,
+    "hasta": 17.05,
+    "texto": "Unos experimentos de los años treinta mostraron que era un abono rico en nitrógeno y fósforo, con ventaja sobre otros."
+   },
+   {
+    "desde": 18.25,
+    "hasta": 27.1,
+    "texto": "En noviembre de mil ochocientos cuarenta, el presidente Agustín Gamarra y su ministro de Hacienda, Ramón Castilla, dieron el primer contrato del guano."
+   },
+   {
+    "desde": 27.6,
+    "hasta": 33.37,
+    "texto": "Por nueve años, una sola sociedad podría vender en Europa todo el guano que quisiera."
+   },
+   {
+    "desde": 33.87,
+    "hasta": 36.95,
+    "texto": "La formaban un capitalista peruano y tres franceses."
+   },
+   {
+    "desde": 37.45,
+    "hasta": 42.06,
+    "texto": "El peruano había sido socio de Kinder y de Robertson en Londres."
+   },
+   {
+    "desde": 43.06,
+    "hasta": 47.29,
+    "texto": "A cambio, la sociedad pagó solo noventa mil pesos, en cuotas."
+   },
+   {
+    "desde": 47.89,
+    "hasta": 52.89,
+    "texto": "El Estado necesitaba dinero con urgencia, porque se acercaba una guerra con Bolivia."
+   },
+   {
+    "desde": 54.09,
+    "hasta": 61.78,
+    "texto": "Según un diplomático de Estados Unidos, en Inglaterra el guano dejaba una ganancia neta de al menos cincuenta por ciento."
+   },
+   {
+    "desde": 62.78,
+    "hasta": 69.32,
+    "texto": "Según Quiroz, fuentes independientes dan fe de sobornos a las más altas autoridades para conseguir estos contratos."
+   },
+   {
+    "desde": 69.92,
+    "hasta": 77.23,
+    "texto": "El general Francisco de Vidal recordó en sus memorias el dinero que le ofrecía un agente de esa sociedad."
+   },
+   {
+    "desde": 77.63,
+    "hasta": 83.4,
+    "texto": "Si lo hubiera aceptado, escribió, se habría convertido en el mayor millonario de la república."
+   },
+   {
+    "desde": 84.6,
+    "hasta": 94.22,
+    "texto": "Entonces, el Perú por fin tenía con qué pagar, y el primer contrato fue a parar a un antiguo socio del banquero de los préstamos."
+   }
+  ]
+ },
+ "s08": {
+  "duracion": 89.95,
+  "frases": [
+   {
+    "desde": 0.3,
+    "hasta": 4.53,
+    "texto": "Pero el Estado no esperó a vender el guano para gastarlo."
+   },
+   {
+    "desde": 5.13,
+    "hasta": 10.13,
+    "texto": "Siguió siendo el dueño, y encargó la venta a casas comerciales llamadas consignatarias."
+   },
+   {
+    "desde": 10.63,
+    "hasta": 15.25,
+    "texto": "El consignatario vendía el guano en el extranjero y cobraba una comisión."
+   },
+   {
+    "desde": 15.75,
+    "hasta": 22.28,
+    "texto": "Además le daba adelantos al gobierno: préstamos a cuenta del guano que todavía no se había vendido."
+   },
+   {
+    "desde": 23.28,
+    "hasta": 29.44,
+    "texto": "Según Quiroz, esos adelantos llegaron a cobrar hasta el uno por ciento de interés al mes."
+   },
+   {
+    "desde": 29.94,
+    "hasta": 35.71,
+    "texto": "Y las consignaciones iban a casas dispuestas también a sobornar a funcionarios de sucesivos gobiernos."
+   },
+   {
+    "desde": 36.71,
+    "hasta": 45.17,
+    "texto": "Desde mil ochocientos cuarenta y dos, el consignatario más importante fue la casa Gibbs: la misma para la que Witt despachaba plata."
+   },
+   {
+    "desde": 46.37,
+    "hasta": 51.75,
+    "texto": "Para Quiroz, así los consignatarios tenían pocos incentivos para ser honestos con las cuentas."
+   },
+   {
+    "desde": 52.75,
+    "hasta": 61.98,
+    "texto": "En uno de esos préstamos, según un diplomático de Estados Unidos, el gobierno aceptó cobrar en papeles de deuda una porción de su guano."
+   },
+   {
+    "desde": 62.38,
+    "hasta": 67.0,
+    "texto": "Esos papeles valían alrededor de la quinta parte de lo que decían."
+   },
+   {
+    "desde": 68.0,
+    "hasta": 76.46,
+    "texto": "En los años cuarenta, según la investigadora Catalina Vizcarra, el guano le dejó al Estado unos cinco millones y medio de pesos."
+   },
+   {
+    "desde": 76.86,
+    "hasta": 79.17,
+    "texto": "La mayor parte llegó como adelantos."
+   },
+   {
+    "desde": 80.37,
+    "hasta": 88.45,
+    "texto": "Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que le prestaba al Estado."
+   }
+  ]
+ },
+ "s09": {
+  "duracion": 140.92,
   "frases": [
    {
     "desde": 0.3,
     "hasta": 4.92,
-    "texto": "El guano llegó a un país que había nacido con dos deudas."
+    "texto": "Para que Londres volviera a prestar, había que arreglar la deuda vieja."
    },
    {
-    "desde": 5.52,
-    "hasta": 13.98,
-    "texto": "Una era con su propia gente: lo heredado de la colonia y lo que los primeros gobiernos tomaron o dejaron de pagar."
+    "desde": 5.92,
+    "hasta": 9.76,
+    "texto": "Castilla, ya presidente, se lo encargó a dos comisionados peruanos."
    },
    {
-    "desde": 14.58,
-    "hasta": 17.65,
-    "texto": "La otra era con los acreedores de Londres."
+    "desde": 10.16,
+    "hasta": 14.78,
+    "texto": "El acuerdo se firmó en enero de mil ochocientos cuarenta y nueve."
    },
    {
-    "desde": 18.65,
-    "hasta": 27.5,
-    "texto": "En enero de mil ochocientos cuarenta y dos, un decreto les prometió a esos acreedores la mitad de lo que dejara el guano."
+    "desde": 15.18,
+    "hasta": 22.87,
+    "texto": "A los dueños de los bonos les tocaría la mitad de lo que dejara el guano vendido en Gran Bretaña."
    },
    {
-    "desde": 28.1,
-    "hasta": 36.18,
-    "texto": "El decreto nunca se cumplió: hubo varios cambios de gobierno, y el guano dejó mucho menos de lo que se esperaba."
+    "desde": 23.47,
+    "hasta": 31.55,
+    "texto": "Con los intereses atrasados, la deuda reconocida llegó a unos tres millones seiscientas mil libras: casi el doble de lo prestado."
    },
    {
-    "desde": 37.68,
-    "hasta": 42.29,
-    "texto": "La deuda de adentro también se iba a pagar con el guano."
+    "desde": 32.75,
+    "hasta": 39.67,
+    "texto": "Para canjear los bonos viejos, los comisionados eligieron una casa de Londres que Quiroz llama de dudoso prestigio."
    },
    {
-    "desde": 44.79,
-    "hasta": 46.72,
-    "texto": "Próximo episodio: la deuda defraudada."
+    "desde": 40.17,
+    "hasta": 43.63,
+    "texto": "Ese contrato incluía un premio no revelado para ellos."
+   },
+   {
+    "desde": 44.23,
+    "hasta": 51.15,
+    "texto": "Además recibieron su comisión en bonos nuevos, y según Quiroz más que duplicaron esa ganancia en poco tiempo."
+   },
+   {
+    "desde": 52.65,
+    "hasta": 58.42,
+    "texto": "Falta la cuenta: lo que costó la corrupción, comparado con lo que gastaba el Estado."
+   },
+   {
+    "desde": 59.02,
+    "hasta": 65.56,
+    "texto": "Al final de la colonia, ese costo equivalía a unos cuatro de cada diez pesos del gasto."
+   },
+   {
+    "desde": 66.16,
+    "hasta": 72.32,
+    "texto": "En la independencia temprana, por cada diez pesos que gastaba el Estado, equivalía a casi catorce."
+   },
+   {
+    "desde": 73.32,
+    "hasta": 79.85,
+    "texto": "Pasa de diez porque Quiroz cuenta también costos indirectos: el contrabando y la inversión que no llegó."
+   },
+   {
+    "desde": 81.35,
+    "hasta": 85.2,
+    "texto": "Queda la última pregunta: ¿alguien pagó por todo lo anterior?"
+   },
+   {
+    "desde": 86.2,
+    "hasta": 93.89,
+    "texto": "A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, acusado de conspiración y de peculado."
+   },
+   {
+    "desde": 94.19,
+    "hasta": 98.81,
+    "texto": "Peculado es robar los fondos públicos que uno tiene a su cargo."
+   },
+   {
+    "desde": 99.31,
+    "hasta": 103.54,
+    "texto": "Años después volvió al gobierno, y llegó a ministro de Hacienda."
+   },
+   {
+    "desde": 104.54,
+    "hasta": 105.69,
+    "texto": "Hubo una excepción."
+   },
+   {
+    "desde": 106.09,
+    "hasta": 115.32,
+    "texto": "José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron."
+   },
+   {
+    "desde": 116.82,
+    "hasta": 117.98,
+    "texto": "Londres quedó arreglado."
+   },
+   {
+    "desde": 118.48,
+    "hasta": 124.63,
+    "texto": "Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria."
+   },
+   {
+    "desde": 125.13,
+    "hasta": 132.05,
+    "texto": "Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados."
+   },
+   {
+    "desde": 132.85,
+    "hasta": 136.7,
+    "texto": "Esa deuda también se iba a pagar con el guano."
+   },
+   {
+    "desde": 138.2,
+    "hasta": 140.12,
+    "texto": "Próximo episodio: La deuda defraudada."
    }
   ]
  }

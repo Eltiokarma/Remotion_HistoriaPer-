@@ -68,10 +68,10 @@ Un abogado de la Corona británica opinó que ese contrato era nulo en la práct
 
 **Imagen:**
 - Abren las pruebas de imprenta del libro (gramática de la serie). Corte a la mesa de un despacho londinense, de noche: el contrato, quieto. Ficha a máquina `LONDRES · OCTUBRE DE 1822` (`natural`). Cámara quieta: el espectador tiene que leer.
-- «un millón doscientas mil libras»: la cifra se escribe sobre el contrato, `£1 200 000*`, y debajo, más chica, `≈ 900 MILLONES DE SOLES DE HOY*` (`solemne`). Es la única cifra que brilla.
+- «un millón doscientas mil libras»: la cifra se escribe sobre el contrato, `£1 200 000*`, y debajo, más chica, `≈ 690 MILLONES DE SOLES DE HOY*` (`solemne`). Es la única cifra que brilla.
 - «libras esterlinas»: la voz ya no dice qué es la libra (recorte C1). Lo dicen la tira `£ = LIBRA ESTERLINA, MONEDA BRITÁNICA` y, al lado, una libra y cinco pesos de plata en una balanza que queda nivelada (`pesado`), con `£1 ≈ 5 PESOS`. Entran en la pausa de 0,8 s y se quedan hasta «Un abogado».
 - «Un abogado de la Corona británica»: silueta del abogado y la cita textual en papel de periódico: `SOLICITOR GENERAL · LINCOLN'S SUN, 20 DE FEBRERO DE 1823` y, debajo, en otro papel y con su autor: `«virtualmente nulo por motivo de usura» · QUIROZ, P. 138` (son las palabras de Quiroz, no las del periódico, que estaba en inglés). Lo anterior se atenúa.
-- «De cada cien libras»: una fila de cien monedas. Pausa quieta de medio segundo y, después, veinticinco se apartan hacia el borde y se tiñen de rojo apagado (`tenso`, en cascada de 2 a 4 cuadros). Rótulo: `SE ENTREGABAN 75 DE CADA 100 · 30 AÑOS · 6 % ANUAL`. Ya no dice «adelanto»: el término queda para la ESC 8 (recorte C8). Y `100 LIBRAS ≈ 75 000 SOLES DE HOY*`. Las monedas no se deforman: se trasladan.
+- «De cada cien libras»: una fila de cien monedas. Pausa quieta de medio segundo y, después, veinticinco se apartan hacia el borde y se tiñen de rojo apagado (`tenso`, en cascada de 2 a 4 cuadros). Rótulo: `SE ENTREGABAN 75 DE CADA 100 · 30 AÑOS · 6 % ANUAL`. Ya no dice «adelanto»: el término queda para la ESC 8 (recorte C8). Y `100 LIBRAS ≈ 57 500 SOLES DE HOY*`. Las monedas no se deforman: se trasladan.
 - «Con un segundo préstamo»: la fila se duplica arriba con su ficha `+ 1825`; la mitad de todo se va del cuadro (`pesado`).
 - «dejó de pagar»: un sello en rojo apagado (una pérdida) `IMPAGO · 1826` cae sobre el contrato (sello desde arriba: se pasa apenas de tamaño y vuelve; sin deformarse).
 - La pregunta queda escrita sobre el contrato, sola. Cámara quieta durante la pausa de 2 s.
@@ -236,10 +236,10 @@ Entonces, quedó en Londres una deuda de cerca de un millón ochocientas mil lib
 
 **Imagen:**
 - La misma ruta, de vuelta en Londres. Ficha `LONDRES · ENERO DE 1825`. Silueta de Robertson con `JOHN PARISH ROBERTSON · AGENTE DEL PERÚ · COMISIÓN: 2 %`. Un trazo lo une con la ficha `ROBERT PROCTOR · AGENTE DE KINDER EN LIMA` al otro lado del mapa (`natural`).
-- Rótulo del préstamo: `£616 000* · 6 % · ≈ 340 MILLONES DE SOLES DE HOY*`.
-- Sin voz desde el v3 (salió la frase de Bolívar y los fusiles), en la pausa de 1 s después de Robertson: `BOLÍVAR ESPERABA «ANSIOSAMENTE» LOS FONDOS` y `40 000 LIBRAS PARA 25 000 «RIFLES» · ≈ 22 MILLONES DE SOLES DE HOY*`. Los fusiles no se dibujan en fila heroica: solo el pedido escrito.
+- Rótulo del préstamo: `£616 000* · 6 % · ≈ 354 MILLONES DE SOLES DE HOY*`.
+- Sin voz desde el v3 (salió la frase de Bolívar y los fusiles), en la pausa de 1 s después de Robertson: `BOLÍVAR ESPERABA «ANSIOSAMENTE» LOS FONDOS` y `40 000 LIBRAS PARA 25 000 «RIFLES» · ≈ 23 MILLONES DE SOLES DE HOY*`. Los fusiles no se dibujan en fila heroica: solo el pedido escrito.
 - «Kinder no entregó el dinero convenido»: el barco del dinero sale de Londres y se detiene a mitad del océano (`tenso`). Sin voz: `SEGÚN OLMEDO Y PAREDES, KINDER SE NEGÓ A DEVOLVER LOS BONOS NO VENDIDOS «POR HABER DISPUESTO [DE ELLOS] INDEBIDAMENTE» · 15 DE MAYO DE 1826` (n. 30).
-- «la mitad que vimos al principio»: vuelven las cien monedas del gancho, ahora como suma de los dos préstamos: `£1 816 000* · ≈ 1240 MILLONES DE SOLES DE HOY*`. La mitad se queda en Londres, dividida en tres montones rotulados `COMISIONES`, `GASTOS` e `INTERESES COBRADOS DE ENTRADA` (`pesado`). Cierra el bucle de la ESC 0.
+- «la mitad que vimos al principio»: vuelven las cien monedas del gancho, ahora como suma de los dos préstamos: `£1 816 000* · ≈ 1040 MILLONES DE SOLES DE HOY*`. La mitad se queda en Londres, dividida en tres montones rotulados `COMISIONES`, `GASTOS` e `INTERESES COBRADOS DE ENTRADA` (`pesado`). Cierra el bucle de la ESC 0.
 - «a oficiales»: la mitad que llegó a Lima se reparte hacia fichas de oficiales del ejército de Bolívar, sin nombres.
 - «se desplomó la bolsa»: una línea de precios en el pizarrón de la bolsa cae (`tenso`) y la ruta Londres–Lima se corta en rojo. Ficha `IMPAGO · 1826`.
 - «a treinta»: vuelve la pizarra del bono de la ESC 4 y el espacio en blanco se llena: `PRECIO: 30 DE CADA 100` (`solemne`). Sin voz, la cita: `«el abatido crédito que se hallan los fondos del Perú que algún día han descendido a 30» · OLMEDO Y PAREDES, LONDRES, 2 DE MARZO DE 1826`. Es la única cifra de los bonos en pantalla: el `«FRECUENTEMENTE POR DEBAJO DEL 20 %»` de V pasa a la descripción (recorte de pantalla del acta, M16).
@@ -371,13 +371,13 @@ Para que Londres volviera a prestar, había que arreglar la deuda vieja. [PAUSA 
 
 Para canjear los bonos viejos, los comisionados eligieron una casa de Londres que Quiroz llama de dudoso prestigio. [PAUSA 0,5s] Ese contrato incluía un premio no revelado para ellos. [PAUSA 0,6s] Además recibieron su comisión en bonos nuevos, y según Quiroz más que duplicaron esa ganancia en poco tiempo. [PAUSA 1,5s]
 
+Falta la cuenta: lo que costó la corrupción, comparado con lo que gastaba el Estado. [PAUSA 0,6s] Al final de la colonia, ese costo equivalía a unos cuatro de cada diez pesos del gasto. [PAUSA 0,6s] En la independencia temprana, por cada diez pesos que gastaba el Estado, equivalía a casi catorce. [PAUSA 1s] Pasa de diez porque Quiroz cuenta también costos indirectos: el contrabando y la inversión que no llegó. [PAUSA 1,5s]
+
 Queda la última pregunta: ¿alguien pagó por todo lo anterior? [PAUSA 1s] A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, acusado de conspiración y de peculado. [PAUSA 0,3s] Peculado es robar los fondos públicos que uno tiene a su cargo. [PAUSA 0,5s] Años después volvió al gobierno, y llegó a ministro de Hacienda. [PAUSA 1s]
 
 Hubo una excepción. [PAUSA 0,4s] José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron. [PAUSA 1,5s]
 
-Falta la cuenta: lo que costó la corrupción, comparado con lo que gastaba el Estado. [PAUSA 0,6s] Al final de la colonia, ese costo equivalía a unos cuatro de cada diez pesos del gasto. [PAUSA 0,6s] En la independencia temprana, por cada diez pesos que gastaba el Estado, equivalía a casi catorce. [PAUSA 1s] Pasa de diez porque Quiroz cuenta también costos indirectos: el contrabando y la inversión que no llegó. [PAUSA 1,5s]
-
-Londres quedó arreglado. [PAUSA 0,5s] Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria. [PAUSA 0,5s] Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados. [PAUSA 0,8s] Esa deuda también se iba a pagar con el guano. [PAUSA 2,5s]
+Londres quedó arreglado. [PAUSA 0,5s] Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria. [PAUSA 0,5s] Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados. [PAUSA 0,8s] Esa deuda también se iba a pagar con el guano. [PAUSA 1,5s]
 
 Próximo episodio: La deuda defraudada.
 
@@ -389,10 +389,10 @@ Próximo episodio: La deuda defraudada.
 - «una casa de Londres»: ficha `CRISTÓBAL DE MURRIETA & CO. · «DE DUDOSO PRESTIGIO»`. Ficha de los comisionados (el mismo término que dice la voz): `COMISIONADOS: JOAQUÍN JOSÉ DE OSMA · FELIPE BARREDA · ASISTIDOS POR FRANCISCO DE RIVERO`.
 - «un premio no revelado»: la palabra `«PREMIO»` vuelve en la tipografía del Ep. 1 y de la ESC 2, ahora en rojo, sobre el contrato de Murrieta. Es la tercera y última vez que aparece.
 - «más que duplicaron»: sin voz, la versión de su rival: `SEGÚN MENDIBURU, EN 1871: LOS TOMARON «A 33 Y LOS VENDIERON A 108»` (n. 138). La ficha dice `ACUSACIÓN DE UN RIVAL`.
+- «Falta la cuenta» (antes del balance desde la decisión de Gerson del 1 de diciembre de 2026): la pizarra deja lugar a dos barras sobre la misma base, `GASTO DEL ESTADO = 10`. La primera, `COLONIA TARDÍA, 1810–1820: 4` (41 %); la segunda, `INDEPENDENCIA TEMPRANA, 1821–1829: 14` (139 %), que pasa la línea del gasto (`solemne`; quietud de 1 s antes de que la segunda barra crezca). Las dos del cuadro A.7. La barra entera lleva `INCLUYE COSTOS INDIRECTOS: CONTRABANDO E INVERSIÓN PERDIDA`; la parte que sobresale no se rotula aparte, porque el cuadro no la descompone así.
+- Debajo, en otra caja y con otro color, para que no se mezclen las series: `CUADRO A.3 · MILLONES DE PESOS POR DÉCADA: 1820–1829: 27 · 1830–1839: 22 · 1840–1849: 25`.
 - «alguien pagó»: la pizarra se llena como un libro mayor de dos columnas, `CASO` y `CASTIGO`, que se completa fila por fila y no se borra. Con el recorte R9 el libro mayor va casi sin voz: las filas de los oficiales y de Kinder se escriben solas en la pausa después de la pregunta; la de La Fuente, con su frase; las de los aduaneros y de los negociadores, solas en la pausa siguiente. Esas filas mudas necesitan unos 6,5 s de lectura más que las pausas escritas: van como respiro de montaje. Las filas: `OFICIALES PREMIADOS · NINGUNO REGISTRADO`; `KINDER · SIN PLEITO EN 1826 («UN MAL MAYOR»)`; `LA FUENTE · VICEPRESIDENTE, DESTITUIDO EN 1831 → MINISTRO DE HACIENDA EN 1843 · «SE SOSPECHABA» QUE HUYÓ CON 23 000 DÓLARES (P. 158)`; con «Peculado es…», la tira `PECULADO = ROBAR FONDOS PÚBLICOS A SU CARGO`; `ADUANEROS · «RARA VEZ»`; `OSMA, BARREDA Y RIVERO · «CRECIENTE SOSPECHA», SIN SANCIÓN`. La columna `CASTIGO` queda casi vacía (`natural`, una fila por vez; solo brilla la fila que se escribe).
 - «Hubo una excepción»: abajo, separada por una raya, una fila en ocre: `LA MAR · DEVOLVIÓ OCUCAJE · «UNA ACCIÓN CORRECTA IGNORADA POR OTROS LÍDERES REPUBLICANOS»`.
-- «Falta la cuenta»: el libro mayor se desliza a la izquierda (paneo, DIRECCION §2.11) y deja lugar a dos barras sobre la misma base, `GASTO DEL ESTADO = 10`. La primera, `COLONIA TARDÍA, 1810–1820: 4` (41 %); la segunda, `INDEPENDENCIA TEMPRANA, 1821–1829: 14` (139 %), que pasa la línea del gasto (`solemne`; quietud de 1 s antes de que la segunda barra crezca). Las dos del cuadro A.7. La barra entera lleva `INCLUYE COSTOS INDIRECTOS: CONTRABANDO E INVERSIÓN PERDIDA`; la parte que sobresale no se rotula aparte, porque el cuadro no la descompone así.
-- Debajo, en otra caja y con otro color, para que no se mezclen las series: `CUADRO A.3 · MILLONES DE PESOS POR DÉCADA: 1820–1829: 27 · 1830–1839: 22 · 1840–1849: 25`.
 - «Londres quedó arreglado»: la cámara vuelve a la mesa de las dos deudas (`pesado`). La pila `AFUERA` lleva el sello ocre `ARREGLADO · 1849`. La pila `ADENTRO`, la más alta, queda sin sello, con los papeles de la ESC 1, la 2 y la 3 a la vista.
 - «también se iba a pagar con el guano»: del grabado de las islas, una flecha punteada llega a la pila `ADENTRO` y se detiene sin tocarla. Cámara quieta durante los 2,5 s.
 - Cierran las pruebas de imprenta (gramática de la serie). El índice de la serie, con el Ep. 2 encendido. Tarjeta: **`PRÓXIMO · 1850 · LA DEUDA DEFRAUDADA`** y, debajo, sin voz, la pregunta que deja el episodio: `¿Y QUÉ PASÓ CUANDO SE PAGÓ LA DE ADENTRO?` (auditoría, §2; LECCIONES n.º 1: la pregunta que no se responde aquí va solo en pantalla).
@@ -433,7 +433,6 @@ El detalle, con el antes y el después de cada cambio y la sección de cada skil
 Quedan abiertos (ninguno bloquea la voz: los que tocan la voz están dichos sin la cifra dudosa):
 - **El precio de Pickett** («diez dólares la tonelada», p. 165) contra las 9 libras por tonelada que da V para 1850–1851 (n. 33). La voz dice solo la ganancia; el precio no sale en pantalla. V no está en el repositorio: se coteja con el PDF de la revista.
 - **Las conversiones a soles que faltan en `fuentes.md`:** las 3 613 800 libras de 1849 (índice del Reino Unido de 1849), los 5,5 millones de pesos de los años cuarenta (índice de EE. UU. de esa década) y las 30 libras de 1826 del storyboard (plano 5.8). Bloquean pantalla, no voz.
-- **La libra y el peso dan soles distintos**, y la tasa de 5 pesos por libra (de 1831 y 1840) se aplica a 1822, cuando `fuentes.md` da 4,4. Solo afecta a la balanza de la ESC 0; es decisión de Gerson (duda 4).
 - **La deuda reconocida en 1849.** V da los intereses perdonados en un 25 %; Q, p. 179 (releída el 1 de diciembre de 2026), los da «recalculados a 65 por ciento de su valor». La voz no da porcentaje, pero «casi el doble» sale del total de V (3 613 800 / 1 816 000 = 1,99). Se coteja con Mathew 1970, que no está en el repositorio.
 - **Witt:** si los 60 000 dólares del «Mersey» son la misma plata piña que el piloto subió de contrabando (n. 33). La voz cuenta los hechos uno por uno y no los da por la misma. Se confirma en Witt, *Diario*, vol. 1, pp. 82–83, que no está en el repositorio.
 - **Las licencias de los retratos** de San Martín, Monteagudo, Bolívar, Sucre, García del Río, Paroissien, Riva-Agüero, La Fuente, Gamarra y La Mar. Castilla y Echenique ya están resueltos en `../003-la-deuda-defraudada/fuentes.md` (Commons, dominio público) y sus archivos están en disco.
@@ -446,15 +445,18 @@ Resueltos el 1 de diciembre de 2026, con la bibliografía del repositorio (`bibl
 - **Quién cobraba el 2 %.** La p. 139 dice «el comerciante John Parish Robertson, quien cobraba la considerable comisión del 2 por ciento»: el relativo va con Robertson.
 - **Los 60 000 dólares de Witt en soles.** Con la tasa de 1825 que ya está en `fuentes.md` (1 dólar de 1825 ≈ 115 soles de hoy) dan unos 6,9 millones; quedó anotado allí.
 - **Castilla presidente en 1849.** La p. 178 lo llama «el presidente Castilla» al nombrar a los comisionados en diciembre de 1848.
+- **La libra y el peso en soles** (decisión de Gerson del 1 de diciembre de 2026): una sola vía para todo el episodio, la del peso. La libra pasa a pesos con la tasa de Quiroz (5 pesos por libra, p. 165) y el peso, a soles por el dólar (1 peso = 1 dólar, p. 546; ≈ 115 soles de hoy). Da £1 ≈ 575 soles, igual que la balanza de la ESC 0. Detalle en `fuentes.md`.
 - Del acta del v2, que ya los daba por resueltos y seguían en esta lista: el millón de Bolívar (p. 176), «el último bastión realista» (p. 133) y las memorias de Vidal (n. 6 y n. 102).
 
 ---
 
-## Dudas que necesitan una decisión de Gerson
+## Decisiones de Gerson (2026-12-01)
 
-1. **La pregunta de la segunda mitad** (C4). ¿Va dicha, como está, o solo escrita sobre la ruta cortada? Si va dicha, la escena 5 cierra con dos frases fuertes seguidas («hasta fines de los años cuarenta» y la pregunta).
-2. **El falso final de la ESC 9.** Hay tres cierres en dos minutos (el arreglo, «¿alguien pagó?» y la cuenta). Propuesta, no aplicada: llevar la cuenta antes del balance («Falta la cuenta…» antes de «Queda la última pregunta…»), para que La Mar quede como el último detalle antes de la pila de adentro. Cambia el orden dentro de la escena: lo decides tú.
-3. **La segunda vuelta del «premio»** en la ESC 9 (Murrieta). Sigue en la voz, porque es la palabra de la p. 179.
-4. **La libra y el peso en soles** (≈ 750 frente a ≈ 575 soles). ¿Basta el asterisco, o una sola vía de conversión para todo el episodio?
-5. **La ESC 4 sin «entonces».** Sigue cerrando con La Fuente; la ESC 5 cierra por las dos.
-6. **Lo que salió de la voz en el v3** (los espías, los adjetivos de Tudor, los fusiles, la ley de la pena de muerte, Castilla en Tarapacá) queda en pantalla con respiros de montaje. Si prefieres alguno en la voz, vuelve, y la duración sube unos 5 a 8 s por frase.
+Gerson aceptó las seis propuestas el 1 de diciembre de 2026. Quedan aplicadas en este guion, en la voz y en el animatic A1.
+
+1. **La pregunta de la segunda mitad va dicha**, como está, al cierre de la ESC 5.
+2. **La cuenta va antes del balance** en la ESC 9: «Falta la cuenta…» suena antes de «Queda la última pregunta…», y La Mar queda como el último detalle antes de la pila de adentro.
+3. **El segundo «premio»** de Murrieta queda en la voz (es la palabra de la p. 179).
+4. **La libra y el peso en soles:** `revision_manuscrito_v3.md` no propone una sola vía («es más decisión que verificación»), así que se usa una sola para todo el episodio, la del peso: la libra pasa a pesos con la tasa de Quiroz (5 pesos por libra, p. 165) y el peso, a soles por el dólar (Q, p. 546; ≈ 115 soles de hoy por peso). Resulta £1 ≈ 575 soles, coherente con la balanza `£1 ≈ 5 PESOS` de la ESC 0. Las cifras en libras de este guion se rehicieron con esa vía; el detalle está en `fuentes.md`.
+5. **La ESC 4 sigue sin «entonces»**: cierra con La Fuente y la ESC 5 cierra por las dos.
+6. **Lo que salió de la voz queda en pantalla** (los espías, los adjetivos de Tudor, los fusiles, la ley de la pena de muerte, Castilla en Tarapacá), con respiros de montaje.

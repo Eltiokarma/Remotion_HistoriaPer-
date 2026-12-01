@@ -1,4 +1,4 @@
-"""Arma narracion.json desde guion.md: frases, pausas y etiquetas de emoción.
+"""Arma narracion.json desde guion-v3.md (Ep. 2, 1 de diciembre de 2026): frases, pausas y etiquetas de emoción.
 
     python3 historia/videos/002-saqueo-patriota/narracion_construir.py
 
@@ -13,36 +13,45 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 
 # Etiquetas de audio de ElevenLabs (v3/v4), por escena y frase. Regla del canal: calma, no drama;
-# lo fuerte se dice más bajo, no más alto (direccion-historia §3). Emociones de la tercera acta.
+# lo fuerte se dice más bajo, no más alto (direccion-historia §3). Como el Ep. 1 (29 nov. 2026): un tono base por
+# escena, sin picos (LECCIONES n.º 2); solo tres familias: cálido, serio y bajo.
+B, S, Q = "[calm] [warm]", "[calm] [serious]", "[serious] [softly]"
+
+
+def _escena(n, base, cambios=None):
+    """n frases con el tono base de la escena; `cambios` = {índice: etiqueta} para las pocas que bajan."""
+    out = [base] * n
+    for i, tag in (cambios or {}).items():
+        out[i] = tag
+    return out
+
+
+# Guion v3 con las decisiones de Gerson del 1 de diciembre de 2026 (la cuenta antes del balance en la ESC 9).
+# Solo bajan la frase de la gente común que paga más caro (s03, antes del silencio) y la deuda de adentro que
+# también se pagará con el guano (s09, el cierre). «Próximo episodio» va cálido y en toma aparte.
 EMOCION = {
-    "s00": ["[serious] [calm]", "[serious] [measured]", "[dry] [measured]", "[dry]",
-            "[serious] [measured]", "[serious] [low voice]", "[dry] [restrained]", "[curious] [softly]"],
-    "s01": ["[calm] [storytelling]", "[calm] [teacher]", "[calm]", "[calm] [clear]", "[serious]"],
-    "s02": ["[serious] [measured]", "[calm] [storytelling]", "[dry] [measured]", "[calm] [clear]",
-            "[dry]", "[dry] [ironic]", "[serious] [low voice]", "[serious] [low voice] [slowly]"],
-    "s03": ["[serious]", "[calm] [storytelling]", "[serious] [measured]", "[dry] [ironic]",
-            "[serious] [measured]", "[serious] [clear]", "[serious] [low voice] [slowly]"],
-    "s04": ["[calm] [teacher]", "[calm]", "[calm] [storytelling]", "[dry] [measured]", "[dry] [ironic]",
-            "[measured]", "[dry] [restrained]", "[calm]", "[measured]", "[serious] [clear]",
-            "[serious] [restrained anger]", "[tense]", "[serious] [weary]"],
-    "s05": ["[calm] [storytelling]", "[measured]", "[serious]", "[serious] [measured]",
-            "[dry] [measured]", "[dry] [ironic]", "[measured] [even]", "[serious] [weary]"],
-    "s06": ["[calm] [storytelling]", "[calm]", "[calm] [warm]", "[curious] [teacher]", "[clear]",
-            "[serious] [measured]", "[dry]", "[dry] [measured]", "[dry]", "[dry] [ironic]",
-            "[serious] [measured]", "[serious]", "[dry] [measured]", "[serious] [restrained anger]", "[calm] [teacher]"],
-    "s07": ["[calm] [teacher]", "[calm]", "[calm]", "[measured]", "[dry] [weary]", "[serious] [low voice] [slowly]", "[calm]"],
+    "s00": _escena(6, S),
+    "s01": _escena(7, B),
+    "s02": _escena(14, S),
+    "s03": _escena(10, S, {8: Q}),
+    "s04": _escena(11, S),
+    "s05": _escena(12, S),
+    "s06": _escena(13, S),
+    "s07": _escena(13, S),
+    "s08": _escena(13, S),
+    "s09": _escena(23, S, {21: Q, 22: B}),
 }
 
-# Toma aparte: «Próximo episodio» sola (s06), para que la voz no la pegue a la frase anterior.
-CORTES = {"s07": {"5": 2.5}}
+# El único silencio del episodio (después de «y más cara», s03) y «Próximo episodio» sola (s09), en tomas aparte.
+CORTES = {"s03": {"8": 2.0}, "s09": {"21": 1.5}}   # s09: 1,5 s y no 2,5 (LECCIONES n.º 3)
 
 
 def frases_del_guion():
-    t = (AQUI / "guion.md").read_text(encoding="utf-8")
+    t = (AQUI / "guion-v3.md").read_text(encoding="utf-8")
     b = re.split(r"^## ESC (\d+) — (.+)$", t, flags=re.M)
     out = {}
     for i in range(1, len(b), 3):
-        v = re.search(r"\*\*VO:\*\*\n(.*?)(?:\n\n\*\*|\n---|\Z)", b[i + 2], re.S)
+        v = re.search(r"\*\*VO:\*\*\n(.*?)(?:\n\n\*\*|\n---|\Z)", re.sub(r"<!--.*?-->", "", b[i + 2], flags=re.S), re.S)
         fr = []
         for p in [p.strip() for p in v.group(1).split("\n\n") if p.strip()]:
             trozos = re.split(r"\[(?:PAUSA|SILENCIO) ([\d,]+)s[^\]]*\]", p)
@@ -56,7 +65,7 @@ def frases_del_guion():
                 sents = [s for s in re.split(r"(?<=[.?!])\s+", txt) if s]
                 for n, s in enumerate(sents):
                     ultima = n == len(sents) - 1
-                    fr.append([s, (pausa if pausa is not None else 0.8) if ultima else 0.35])
+                    fr.append([s.replace("*", ""), (pausa if pausa is not None else 0.8) if ultima else 0.35])
         if fr and not fr[0][0].startswith("Sin voz"):
             out[f"s{int(b[i]):02d}"] = fr
     return out
@@ -74,10 +83,10 @@ def main():
         "nombre": "Joder Jolines",
         "tipo": "clon de la voz de Gerson",
         "modelo": "eleven_v4",
-        "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
-        "nota": "Generado por narracion_construir.py desde guion.md; no se edita a mano. Una toma por escena "
+        "voice_settings": {"stability": 0.65, "similarity_boost": 0.8},
+        "nota": "Generado por narracion_construir.py desde guion-v3.md; no se edita a mano. Una toma por escena "
                 "(scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. "
-                "Modelo eleven_v4 por pedido de Gerson el 2026-11-19 (el 0·1 se hizo con eleven_v3).",
+                "Ep. 2, con eleven_v4 (como el Ep. 1).",
         "respiro_minimo": 1.0,
         "nota_respiro": "v4 encadena los párrafos (las pausas de 1 a 1,2 s salían de ~0,45 s): desde 1 s se garantizan con el aire de la toma, para que cada párrafo tenga su corte al editar.",
         "cortes": CORTES,

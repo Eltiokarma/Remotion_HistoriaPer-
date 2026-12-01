@@ -52,6 +52,31 @@ Pedido de Gerson: toda cifra en libras esterlinas, y también las grandes cifras
 - Que 1 peso = 1 dólar valga también para la década de 1820: **resuelto como atribución** el 1 de diciembre de 2026. El cuadro A.3 va «en millones de pesos y soles» desde la fila 1820–1829, con la nota «1 peso = 8 reales = 1 dólar americano» (Q, p. 546): la equivalencia es de Quiroz y la aplica desde 1820. En pantalla va atribuida a él. Si es exacta para la historia monetaria de 1825 no se afirma.
 - [VERIFICAR] Faltan aquí las conversiones de las 3 613 800 libras de 1849, de los 5,5 millones de pesos de los años cuarenta y de las 30 libras de 1826 (storyboard, plano 5.8): necesitan los índices de esos años.
 
+### Una sola vía de conversión (decisión de Gerson, 1 de diciembre de 2026)
+
+Gerson pidió una sola vía para todo el episodio (duda 4 del guion v3). `revision_manuscrito_v3.md` no proponía una, así que
+se elige la del **peso**, porque sus dos pasos salen de Quiroz y coinciden con la balanza de la ESC 0 (`£1 ≈ 5 PESOS`):
+
+1. **Libra → pesos:** 5 pesos por libra (Q, p. 165: 90 000 pesos = 18 000 libras, 1840). Es la única tasa que da el libro.
+2. **Peso → soles de hoy:** 1 peso = 1 dólar (Q, p. 546, nota del cuadro A.3); $1 de 1825 ≈ $33,7 de hoy (índice de EE. UU.,
+   arriba) y 3,41 soles por dólar: **1 peso ≈ 115 soles**.
+3. Por lo tanto, **£1 ≈ 575 soles de hoy**, para 1822, 1825 y 1826.
+
+Esta vía reemplaza en pantalla la de la libra de la tabla anterior (que queda como historial):
+
+| Monto | Año | En soles de hoy (vía del peso) |
+|---|---|---|
+| 1 200 000 libras (primer préstamo) | 1822 | ≈ 690 millones |
+| 100 libras (la fila de la usura) | 1822 | ≈ 57 500 |
+| 616 000 libras (segundo préstamo) | 1825 | ≈ 354 millones |
+| 1 816 000 libras (los dos) | 1822 y 1825 | ≈ 1040 millones |
+| 40 000 libras (los fusiles) | 1825 | ≈ 23 millones |
+| 18 000 libras = 90 000 pesos (guano, 1840) | 1840 | ≈ 10 millones (ahora las dos monedas dan lo mismo) |
+
+Las cifras en pesos de la tabla de arriba no cambian (ya iban por esta vía). Siguen sin conversión, `[VERIFICAR]` y fuera de
+la pantalla, las 3 613 800 libras de 1849 y los 5,5 millones de pesos de los años cuarenta: el índice de 1825 no vale para
+esos años.
+
 ## Retratos (por buscar)
 
 Medallones para San Martín, Monteagudo, Sucre, O'Higgins, Bolívar, García del Río, Paroissien, Riva-Agüero y Gutiérrez de la Fuente: retratos de época en Wikimedia Commons, con licencia por verificar. Echenique ya tiene medallón (en la galería del 0·3). Kinder y Tudor van en silueta.
