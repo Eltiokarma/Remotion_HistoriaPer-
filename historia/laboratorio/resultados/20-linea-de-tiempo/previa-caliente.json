@@ -1,63 +1,63 @@
 {
   "muestra": "20-linea-de-tiempo",
   "etapa": "previa-caliente",
-  "inicio_utc": "2026-12-01T22:51:45+00:00",
+  "inicio_utc": "2026-12-01T22:57:47+00:00",
   "comando": "npx remotion render laboratorio/remotion/index.ts lab-20-linea-de-tiempo laboratorio/out/20-linea-de-tiempo/previa.mp4 --scale 0.5 --jpeg-quality 70",
   "codigo_salida": 0,
-  "segundos_pared": 79.2,
-  "segundos_cpu": 205.8,
+  "segundos_pared": 67.3,
+  "segundos_cpu": 183.7,
   "segundos_cpu_por_tipo": {
-    "chrome": 149.1,
-    "ffmpeg": 37.4,
-    "node": 19.0,
+    "chrome": 128.8,
+    "ffmpeg": 35.8,
+    "node": 18.8,
     "otros": 0.3
   },
-  "segundos_cpu_rusage": 58.3,
+  "segundos_cpu_rusage": 56.6,
   "cpu_metodo": "segundos_cpu: suma de utime+stime de cada proceso del árbol (Chrome incluido), última lectura de /proc/<pid>/stat cada 0,25 s; lo que hace un proceso en su último cuarto de segundo se pierde. segundos_cpu_rusage: getrusage(RUSAGE_CHILDREN), solo hijos esperados; no cuenta a Chrome (registros anteriores al 2026-11-05 solo tienen esta).",
   "condicion": "caliente",
-  "pico_pss_mb": 2502,
-  "pico_rss_mb": 3194,
+  "pico_pss_mb": 2816,
+  "pico_rss_mb": 3482,
   "pico_pss_por_tipo": {
     "otros": {
-      "pss_mb": 44,
-      "rss_mb": 67,
+      "pss_mb": 45,
+      "rss_mb": 68,
       "procesos": 2
     },
     "node": {
-      "pss_mb": 739,
-      "rss_mb": 761,
+      "pss_mb": 723,
+      "rss_mb": 745,
       "procesos": 2
     },
     "ffmpeg": {
-      "pss_mb": 164,
-      "rss_mb": 170,
+      "pss_mb": 171,
+      "rss_mb": 177,
       "procesos": 1
     },
     "chrome": {
-      "pss_mb": 1555,
-      "rss_mb": 2196,
+      "pss_mb": 1877,
+      "rss_mb": 2490,
       "procesos": 8
     }
   },
   "pico_rss_por_tipo": {
     "otros": {
-      "pss_mb": 44,
-      "rss_mb": 67,
+      "pss_mb": 45,
+      "rss_mb": 68,
       "procesos": 2
     },
     "node": {
-      "pss_mb": 739,
-      "rss_mb": 761,
+      "pss_mb": 723,
+      "rss_mb": 745,
       "procesos": 2
     },
     "ffmpeg": {
-      "pss_mb": 164,
-      "rss_mb": 170,
+      "pss_mb": 171,
+      "rss_mb": 177,
       "procesos": 1
     },
     "chrome": {
-      "pss_mb": 1555,
-      "rss_mb": 2196,
+      "pss_mb": 1871,
+      "rss_mb": 2491,
       "procesos": 8
     }
   },
@@ -93,6 +93,6 @@
     "fps": "30/1",
     "codec": "h264",
     "audio": "aac",
-    "mb": 10.82
+    "mb": 11.32
   }
 }

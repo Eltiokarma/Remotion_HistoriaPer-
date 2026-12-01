@@ -291,7 +291,7 @@ export const MuestraLineaDeTiempo: React.FC = () => {
                   <Cartulina nombre={nombreCorto(corr).toUpperCase()} cargo="autoridad del rey en una provincia" ancho={CORR.ancho} />
                 </MarcoBando>
               </Pieza>
-              <Pieza x={FOTO_REP.x} y={FOTO_REP.y} ancho={FOTO_REP.ancho} cae={cae('foto_reparto')} t={t} chinche={{ color: 'crema', dx: 0, dy: -140, tam: 40 }}>
+              <Pieza x={FOTO_REP.x} y={FOTO_REP.y} ancho={FOTO_REP.ancho} caja cae={cae('foto_reparto')} t={t} chinche={{ color: 'crema', dx: 0, dy: -140, tam: 40 }}>
                 <div style={{ background: '#f3eee3', padding: '16px 16px 54px', position: 'relative', boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.12)' }}>
                   <Escenario ancho={VENTANA.ancho} capas={capasDelReparto(t)} mirada={[mix(-130, 130, tramo(t, ZOOM, VUELTA + VUELTA_DURA - ZOOM, 'natural')), 0]}
                     empuje={tramo(t, ZOOM + 0.6, VUELTA - ZOOM, 'natural')}>

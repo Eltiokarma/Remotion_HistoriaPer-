@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **54** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **55** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -109,6 +109,7 @@ gantt
   Manuscritos con el expediente Ep. 1 v3, Ep. 2 v4, Ep. 3 v3, Ep. 4 v2 :done, expedientemanuscritos, 2026-12-01, 1d
   Las mascotas dentro del video respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19) :done, lab19mascotas, 2026-12-01, 1d
   Piezas del expediente con lo que piden los manuscritos CONTINÚA, acta abierta y de dos pasos, flecha acusada, varios rótulos y ramas, hilo crudo, tallas de exageración, sorpresa en ocre y RECREACIÓN :done, lab18estadosnuevos, 2026-12-01, 1d
+  Dirección v2 del expediente en el laboratorio línea de tiempo (riel en el mundo y de cuadro), corcho sin fin, anclas de voz, foco de flechas, dos bandos, cámara con profundidad, sombras con una sola luz, tres transiciones, arco de mascotas, utilería y expresión (muestra 20) :done, lab20lineadetiempo, 2026-12-01, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -670,6 +671,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 109.3 s en contenedor · tokens ¿?
   - Nota: DIRECCION_EXPEDIENTE §14–15 y las pasadas de fe de los cuatro manuscritos. CONTINÚA en violeta de tampón con forma de banderín (8,63:1 nominal, 6,91:1 en el cuadro). selloDe() ahora reconoce sin_pena_registrada. Gato.tsx no se tocó: la sorpresa en ocre por defecto va en Sorpresa.tsx. Un parpadeo local en 18l (golpe de pegado sobre el semitono), observado y no corregido. Falta el visto bueno de Gerson.
   - Evidencia: [18-expediente/INFORME.md](historia/laboratorio/muestras/18-expediente/INFORME.md) · [18-expediente/contraste-nuevos.json](historia/laboratorio/resultados/18-expediente/contraste-nuevos.json) · [18h-acta-dos-pasos/final.json](historia/laboratorio/resultados/18h-acta-dos-pasos/final.json) · [18l-exageracion/final.json](historia/laboratorio/resultados/18l-exageracion/final.json)
+- [x] **Dirección v2 del expediente en el laboratorio: línea de tiempo (riel en el mundo y de cuadro), corcho sin fin, anclas de voz, foco de flechas, dos bandos, cámara con profundidad, sombras con una sola luz, tres transiciones, arco de mascotas, utilería y expresión (muestra 20)** `lab-20-linea-de-tiempo` — ✅ hecho
+  - Entregable: Un clip de 62,5 s con la voz del Ep. 1 (s04 y s06); piezas nuevas en historia/src/components/expediente/ (Linea, CorchoSinFin, Camara3D, sombras, Foco, Bandos, Escenario, Transiciones, Utileria) y cambios en Acta, Flecha y Corcho; leer_linea y resolver_anclas en scripts/expediente_lib.py; linea.json de ejemplo, plan.json, construir.py, INFORME.md con decisiones para Gerson y guía de uso, y RECURSOS.md
+  - Depende de: `lab-19-mascotas`, `e1d-ep1-animatic-a3`
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R 244.7 s en contenedor · tokens ¿?
+  - Nota: DIRECCION_EXPEDIENTE §17 y §18 (paso 2a). render_s: último render completo a escala 0,5 (67,3 s; 1,08 s por segundo de video) más el de 1080p (177,4 s; 2,84 s por segundo); hubo tres renders completos de corrección antes, sin contar. Higgsfield: 11,25 créditos (669 → 657,75). Almagre #7B2D18 y añil #3E5C9E: 0,220 OKLab entre sí, 0,198 en el peor caso de deficiencia cromática simulada; en gris apenas se distinguen, por eso van forma y palabra. El constructor falla si una pieza entra antes de su ancla de voz (probado). Falta el visto bueno de Gerson, la prueba con otra persona y llevar las piezas a la Mesa de los episodios.
+  - Evidencia: [20-linea-de-tiempo/INFORME.md](historia/laboratorio/muestras/20-linea-de-tiempo/INFORME.md) · [20-linea-de-tiempo/RECURSOS.md](historia/laboratorio/muestras/20-linea-de-tiempo/RECURSOS.md) · [20-linea-de-tiempo/bandos.json](historia/laboratorio/muestras/20-linea-de-tiempo/bandos.json) · [20-linea-de-tiempo/tiempos.json](historia/laboratorio/muestras/20-linea-de-tiempo/tiempos.json) · [20-linea-de-tiempo/previa-caliente.json](historia/laboratorio/resultados/20-linea-de-tiempo/previa-caliente.json) · [20-linea-de-tiempo/final-caliente.json](historia/laboratorio/resultados/20-linea-de-tiempo/final-caliente.json) · [20-linea-de-tiempo/revision.json](historia/laboratorio/resultados/20-linea-de-tiempo/revision.json)
 
 ## Máquinas
 

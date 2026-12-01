@@ -10,7 +10,7 @@ Son recursos de laboratorio: **ninguno está aprobado por Gerson**.
 - **Referencias subidas:** una sola, nuestra: `medallon-amat.png` (redibujo del retrato de Pedro Díaz según Cristóbal Lozano,
   1773, dominio público; `expediente/reparto.json`). Media id `8bc5ac10-a00e-415a-a0ee-238c2db66e2d`. Nada de
   `videos/referencias/` se subió.
-- **Dónde están:** `historia/public/compartido/imagenes/expediente/` (fuera de git; van a R2 con `npm run recursos:subir`).
+- **Dónde están:** `historia/public/compartido/imagenes/expediente/` (fuera de git). **Subidos a R2** el 2026-12-01 con `npm run recursos:subir` (16 archivos; `recursos/manifiesto.json` cambió y hay que incluirlo en el commit).
 - **Recorte:** `python3 laboratorio/muestras/20-linea-de-tiempo/recortar.py` (desde `historia/`): corta las hojas por
   componentes conexos del alfa, guarda el fondo en JPG, hace el mosaico del corcho y escribe `medidas.json`.
 

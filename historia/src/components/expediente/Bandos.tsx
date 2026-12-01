@@ -8,7 +8,7 @@ import { fuente } from '../../estilo/fuentes';
  * (una autoridad, un testigo o un perjudicado no llevan marco de bando).
  *
  * El color NO es la única señal (medido en laboratorio/muestras/20-linea-de-tiempo/bandos.json: en gris los dos quedan
- * a 1,45:1, no se distinguen). Tres señales redundantes:
+ * a 1,45:1, apenas se distinguen). Tres señales redundantes:
  *   1. color del marco: almagre / añil;
  *   2. forma y lado de la pestaña: de esquina cortada, a la izquierda / de lomo redondo, a la derecha;
  *   3. palabra: INVESTIGADO / DENUNCIÓ.
@@ -16,7 +16,7 @@ import { fuente } from '../../estilo/fuentes';
  *
  * Colores (sRGB; `medir_bandos.py`): almagre #7B2D18, el rojo teñido de marrón de §14, a 0,115 OKLab del rojo del
  * corrector (no se confunden); añil #3E5C9E, a 0,146 del ultramar del gato y 0,086 del azul de Prusia de la flecha de
- * cargo. Entre sí: 0,220 OKLab; con deficiencia cromática simulada, 0,198 en el peor caso (protanopía). Letra de papel
+ * cargo. Entre sí: 0,220 OKLab; con deficiencia cromática simulada, 0,198 en el peor caso (deuteranopía). Letra de papel
  * sobre la pestaña: 8,3:1 y 5,7:1.
  */
 

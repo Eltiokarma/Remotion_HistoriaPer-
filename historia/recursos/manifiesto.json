@@ -46,6 +46,16 @@
       "bytes": 1717808,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/corcho/corcho-mosaico-liso.jpg": {
+      "sha256": "cd02e0400a6b6f4c528c55198e85f444be832b0f549bdc3fa57907081c734ab8",
+      "bytes": 148629,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/corcho/corcho-mosaico.jpg": {
+      "sha256": "81f6f7c629995ca100763ce8ce495102c90ae016ce7c282ad230f7486dd6bd76",
+      "bytes": 442640,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/corcho/corcho-original.png": {
       "sha256": "25475eee8a16e48f6e82464ee5a31fc4ad5bdce8f03a98a96c20da06fe9c770f",
       "bytes": 9318979,
@@ -76,6 +86,41 @@
       "bytes": 815645,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/escenarios/reparto/fondo-pueblo-4k.png": {
+      "sha256": "c1d18abe595c607d2a849e24fec098a4861711ab781dd10c3e27792ca3beeadc",
+      "bytes": 16225993,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/escenarios/reparto/fondo-pueblo.jpg": {
+      "sha256": "75bd3b9567bc7232d0d0e1beb3ebc75451ee2123b07ad7043f0c3717438f5757",
+      "bytes": 2825702,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/escenarios/reparto/mesa-mercancias.png": {
+      "sha256": "97f64fff812ade92cfdb04bb984eec5e58f1b02543d822bfdfa7e569671aee91",
+      "bytes": 8733518,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/escenarios/reparto/mula-cajones.png": {
+      "sha256": "0f65ef0944acc0fd2e7dccb4983e5746e508ee352f2b48afd55cd91120014133",
+      "bytes": 1444385,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/escenarios/reparto/mula-sacos.png": {
+      "sha256": "c87fb40a6d628cdec760b3a2c37bf5704e95edfbf8dc8edfb48f815d03e06cdf",
+      "bytes": 1550528,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/escenarios/reparto/mula-telas.png": {
+      "sha256": "af62cb12e6f68ea63d14bc0120772604b0869f71badaec22961aa678416e4c28",
+      "bytes": 1442716,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/expresiones/amat-furioso.png": {
+      "sha256": "be7321d3ec58a4340da8b55659d40a4c7206a3ed6b9662444ad9940b4acf747f",
+      "bytes": 8516653,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/hojas/chinches-hoja-v1.png": {
       "sha256": "9cba6ce7e31a3a1063cf268e7df418ecff47507b9ca035202ff050845cb4ffd5",
       "bytes": 4721697,
@@ -94,6 +139,16 @@
     "public/compartido/imagenes/expediente/hojas/cuervo-hoja-moneda.png": {
       "sha256": "249ea96a0b643ee0c28f2d140cec9f69ae0c68f7f348fecc74fcb768b74cedca",
       "bytes": 3890978,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/hojas/mesa-reparto-hoja.png": {
+      "sha256": "50ede1a8a137092fddd8ba9b8c5e5f185a7fbedac7ad1c0c7fbe90c21dcd4517",
+      "bytes": 8757238,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/hojas/mulas-hoja.png": {
+      "sha256": "46564714a93d9c29bb197d591a33ed883ffc9a5e6c81d63fcd1f67fdf3e17d2c",
+      "bytes": 5272995,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/hojas/papeles-hoja-v1.png": {
@@ -129,6 +184,11 @@
     "public/compartido/imagenes/expediente/hojas/recortes-hoja-ep2.png": {
       "sha256": "717e4b6c369cb06eb182a93999ad1190c3e9463ad7ff25b0680d04f975116df9",
       "bytes": 8718519,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/hojas/utileria-hoja-1.png": {
+      "sha256": "78a2bef714349cab41ad86353b4e3cc1980218ed76c1df2039a7fae7d2110801",
+      "bytes": 6796424,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/mascotas/cuervo-hoja-2.png": {
@@ -559,6 +619,26 @@
     "public/compartido/imagenes/expediente/recortes/sobre-apreton.png": {
       "sha256": "e559d66894b7cff27d4805e6300afe8647b51e5465e9a58a698cea25d749c5d5",
       "bytes": 1802686,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/utileria/fajo-billetes.png": {
+      "sha256": "11a0ede1409af8ea7b60b0a556dbb3854b4a27188676d7af9e1c6b0f133f6f7a",
+      "bytes": 1511730,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/utileria/gorra.png": {
+      "sha256": "7eb12cda465737d4e109ec657ef62698ec813a465dc4ba2d9212ac0a80509314",
+      "bytes": 1787891,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/utileria/puro.png": {
+      "sha256": "77809cfdcce881e032390b14da1e5f9b22ae2d2a7a455d06d5d820e43376c103",
+      "bytes": 1036013,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/utileria/reloj-oro.png": {
+      "sha256": "fe1c8d182aaa8f3d85dbe4ad3b3116b4cad44665145ffa0ddb0abfeeaa278ed7",
+      "bytes": 1522708,
       "subido": "2026-12-01"
     },
     "public/videos/001-el-hombre/imagenes/higgsfield/bg-andes.png": {

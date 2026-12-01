@@ -2333,6 +2333,39 @@
         "maquina": "contenedor"
       },
       "nota": "914,3 s (15:14,3) medidos con ffprobe en el MP4 a escala 0,5 (A2: 741,7 s). Voz: s00, s05 y s08 en una toma cada una, sin alertas REVISAR (74,8 s de pared). 121,5 s de respiros de montaje, intercalados en las tomas por el motor (voz_respiros). render_s es el último render completo (43 min 53 s de pared, con otro render en la misma máquina); hubo uno anterior de 2181 s. Sin aprobar por Gerson."
+    },
+    {
+      "id": "lab-20-linea-de-tiempo",
+      "fase": "e2",
+      "titulo": "Dirección v2 del expediente en el laboratorio: línea de tiempo (riel en el mundo y de cuadro), corcho sin fin, anclas de voz, foco de flechas, dos bandos, cámara con profundidad, sombras con una sola luz, tres transiciones, arco de mascotas, utilería y expresión (muestra 20)",
+      "entregable": "Un clip de 62,5 s con la voz del Ep. 1 (s04 y s06); piezas nuevas en historia/src/components/expediente/ (Linea, CorchoSinFin, Camara3D, sombras, Foco, Bandos, Escenario, Transiciones, Utileria) y cambios en Acta, Flecha y Corcho; leer_linea y resolver_anclas en scripts/expediente_lib.py; linea.json de ejemplo, plan.json, construir.py, INFORME.md con decisiones para Gerson y guía de uso, y RECURSOS.md",
+      "estado": "hecho",
+      "depende_de": [
+        "lab-19-mascotas",
+        "e1d-ep1-animatic-a3"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/laboratorio/muestras/20-linea-de-tiempo/INFORME.md",
+        "historia/laboratorio/muestras/20-linea-de-tiempo/RECURSOS.md",
+        "historia/laboratorio/muestras/20-linea-de-tiempo/bandos.json",
+        "historia/laboratorio/muestras/20-linea-de-tiempo/tiempos.json",
+        "historia/laboratorio/resultados/20-linea-de-tiempo/previa-caliente.json",
+        "historia/laboratorio/resultados/20-linea-de-tiempo/final-caliente.json",
+        "historia/laboratorio/resultados/20-linea-de-tiempo/revision.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 244.7,
+        "maquina": "contenedor"
+      },
+      "nota": "DIRECCION_EXPEDIENTE §17 y §18 (paso 2a). render_s: último render completo a escala 0,5 (67,3 s; 1,08 s por segundo de video) más el de 1080p (177,4 s; 2,84 s por segundo); hubo tres renders completos de corrección antes, sin contar. Higgsfield: 11,25 créditos (669 → 657,75). Almagre #7B2D18 y añil #3E5C9E: 0,220 OKLab entre sí, 0,198 en el peor caso de deficiencia cromática simulada; en gris apenas se distinguen, por eso van forma y palabra. El constructor falla si una pieza entra antes de su ancla de voz (probado). Falta el visto bueno de Gerson, la prueba con otra persona y llevar las piezas a la Mesa de los episodios."
     }
   ]
 }

@@ -4,7 +4,7 @@ import { asienta, clamp, mix, tramo } from '../../direction/anim';
 import type { Peso } from '../../direction/easings';
 import { fuente } from '../../estilo/fuentes';
 import { compartido } from '../../estilo/recursos';
-import { ALTURA, sombraSilueta } from './sombras';
+import { ALTURA, sombraCaja, sombraSilueta } from './sombras';
 
 /**
  * El corcho de la evidencia (DIRECCION_EXPEDIENTE §1): tablero, chinches, hilo y piezas clavadas. Todo en coordenadas
@@ -201,21 +201,25 @@ export const HiloCrudo: React.FC<{ de: [number, number]; a: [number, number]; en
  * Una pieza del corcho (foto, cartulina, nota, recorte): centro en (x, y), girada `rot` grados. Si tiene `cae`, llega
  * desde la cámara (más grande y con sombra larga) y se apoya en ese segundo; la chinche la clava un instante después
  * (`clava` = cae + 0,12 s). Sin `cae`, ya estaba en el tablero.
+ *
+ * `caja`: la pieza es un rectángulo sin nada que sobresalga (una foto, una hoja): su sombra va con `box-shadow` y no con
+ * el filtro `drop-shadow`. Hace falta en la pieza a la que la cámara ENTRA: un filtro sobre una pieza que llena el cuadro
+ * a ×4 es lo más caro del tablero (medido en la muestra 20: el tramo del escenario bajó de 12,3 a 3,1 s de render por segundo de video a 1080p).
  */
 export const Pieza: React.FC<{
   x: number; y: number; ancho: number; rot?: number; cae?: number; t: number; chinche?: { color: ColorChinche; dx: number; dy: number; tam?: number } | null;
-  children: ReactNode; style?: CSSProperties;
-}> = ({ x, y, ancho, rot = 0, cae, t, chinche, children, style }) => {
+  children: ReactNode; style?: CSSProperties; caja?: boolean;
+}> = ({ x, y, ancho, rot = 0, cae, t, chinche, children, style, caja = false }) => {
   const k = cae === undefined ? 1 : tramo(t, cae - 0.42, 0.42, 'tenso');
   if (k <= 0) return null;
   const s = mix(1.35, 1, k);
   const giro = rot + (1 - k) * 7 + (cae === undefined ? 0 : asienta(t, cae, 1.4, 16, 8));
   // una sola luz (sombras.ts): al caer, la sombra está lejos y blanda; al apoyarse, corta y con contacto
-  const sombra = sombraSilueta(mix(60, ALTURA.foto, k));
+  const altura = mix(60, ALTURA.foto, k);
   const clava = cae === undefined ? undefined : cae + 0.12;
   return (
     <div style={{ position: 'absolute', left: x, top: y, width: 0, height: 0 }}>
-      <div style={{ position: 'absolute', left: 0, top: 0, width: ancho, transform: `translate(-50%, -50%) rotate(${giro}deg) scale(${s})`, opacity: clamp(k * 3), filter: sombra, ...style }}>
+      <div style={{ position: 'absolute', left: 0, top: 0, width: ancho, transform: `translate(-50%, -50%) rotate(${giro}deg) scale(${s})`, opacity: clamp(k * 3), ...(caja ? { boxShadow: sombraCaja(altura) } : { filter: sombraSilueta(altura) }), ...style }}>
         {children}
       </div>
       {chinche ? <Chinche x={chinche.dx} y={chinche.dy} color={chinche.color} tam={chinche.tam} clava={clava} t={t} /> : null}
