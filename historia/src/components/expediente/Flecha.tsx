@@ -54,6 +54,8 @@ export type FlechaProps = {
   ramas?: RamaFlecha[];
   /** Escala de grosores y rótulo (1 = a 1920 px de ancho). */
   escala?: number;
+  /** Escala del rótulo, si no es la del trazo (un corcho lleno pide trazos finos y rótulos que se sigan leyendo). */
+  escalaRotulo?: number;
   semilla?: string;
   t: number;
   fps: number;
@@ -185,7 +187,7 @@ const rot = (p: Pt, o: Pt, ang: number): Pt => [o[0] + p[0] * Math.cos(ang) - p[
 
 export const Flecha: React.FC<FlechaProps> = ({
   de, a, tipo, texto, en, dura = 0.9, peso = 'pesado', curva, estado = 'normal', tachaEn, hervido = 'al_dibujar',
-  rotuloEn, ladoRotulo = 1, rotulos = [], ramas = [], segunAcusacion = 'SEGÚN LA ACUSACIÓN', escala = 1, semilla, t, fps, opacidad = 1,
+  rotuloEn, ladoRotulo = 1, rotulos = [], ramas = [], segunAcusacion = 'SEGÚN LA ACUSACIÓN', escala = 1, escalaRotulo, semilla, t, fps, opacidad = 1,
 }) => {
   const e = estiloDe(tipo);
   const k = tramo(t, en, dura, peso);
@@ -322,6 +324,7 @@ export const Flecha: React.FC<FlechaProps> = ({
   const tira = (r: { texto: string; pos: number; lado: 1 | -1; en: number; segunda?: string }, i: number) => {
     const kr = tramo(t, r.en, 0.32, 'tenso');
     if (kr <= 0) return null;
+    const esc = escalaRotulo ?? escala;
     // medida aproximada de la tira (máquina de escribir: 0,6 em por letra; relleno y borde incluidos)
     const largoLetras = Math.max(r.texto.length * 0.6 * 30, r.segunda ? r.segunda.length * 0.6 * 22 : 0);
     const medida = { w: (largoLetras + 33) * esc, h: (30 * 1.05 + 13 + (r.segunda ? 22 * 1.05 + 4 : 0)) * esc };
@@ -396,7 +399,7 @@ export const Flecha: React.FC<FlechaProps> = ({
         const p0 = enLargo(base, accB, LB * clamp(r.desde)).p;
         return (
           <Flecha key={`rama${i}`} de={p0} a={r.a} tipo={tipo} texto={r.texto} en={r.en ?? en + dura * clamp(r.desde)} dura={r.dura ?? dura * 0.7} peso={peso}
-            curva={r.curva ?? 0} hervido={hervido} ladoRotulo={r.ladoRotulo ?? ladoRotulo} escala={escala} semilla={`${semilla ?? tipo}-rama${i}`} t={t} fps={fps} />
+            curva={r.curva ?? 0} hervido={hervido} ladoRotulo={r.ladoRotulo ?? ladoRotulo} escala={escala} escalaRotulo={escalaRotulo} semilla={`${semilla ?? tipo}-rama${i}`} t={t} fps={fps} />
         );
       })}
     </div>

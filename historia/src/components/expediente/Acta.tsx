@@ -198,9 +198,11 @@ export type ActaProps = {
    * caer quien la clava.
    */
   sinMesa?: boolean;
+  /** Acta con muchos campos (el acta de un denunciante, B6 del Ep. 1): letra y renglones más chicos para que entren nueve filas. */
+  densa?: boolean;
 };
 
-export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, filas, sello, continua, cps = 40, entra = 0, sinMesa = false }) => {
+export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, filas, sello, continua, cps = 40, entra = 0, sinMesa = false, densa = false }) => {
   const kE = sinMesa ? 1 : tramo(t, entra, 0.55, 'tenso');
   const sellos = sello === undefined ? [] : Array.isArray(sello) ? sello : [sello];
   const dosPasos = sellos.length > 1;
@@ -217,7 +219,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
   const enBlanco = (tam: number) => <div style={{ height: tam * 1.22, width: '62%', borderBottom: `2px dotted ${ETIQUETA}99` }} />;
   const campo = (c: CampoActa, tam: number, fam: string = fuente.maquina) =>
     c.valor === '' ? enBlanco(tam) : reserva(c.valor, aMaquina(c.valor, t, c.en, cps), { fontFamily: fam, fontSize: tam, color: TINTA, lineHeight: 1.22 });
-  const etiqueta = (s: string) => <div style={{ fontFamily: fuente.imprenta, fontSize: 25, color: ETIQUETA, letterSpacing: '0.08em', lineHeight: 1, marginBottom: 4 }}>{s}</div>;
+  const etiqueta = (s: string) => <div style={{ fontFamily: fuente.imprenta, fontSize: densa ? 19 : 25, color: ETIQUETA, letterSpacing: '0.08em', lineHeight: 1, marginBottom: densa ? 2 : 4 }}>{s}</div>;
   // dónde cae cada sello: uno solo, como siempre; dos pasos, el primero más arriba y el segundo debajo, girado al revés
   const lugar = (i: number) => (dosPasos
     ? (i === 0 ? { x: 46, y: 636, ancho: 280, rot: -7 } : { x: 58, y: 778, ancho: 280, rot: 3 })
@@ -257,17 +259,17 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
           {/* nombre y cargo, a la derecha de la foto */}
           <div style={{ position: 'absolute', left: 400, right: 60, top: 140 }}>
             {etiqueta('NOMBRE')}
-            {campo(nombre, 46, fuente.imprenta)}
-            <div style={{ height: 12 }} />
+            {campo(nombre, densa ? 40 : 46, fuente.imprenta)}
+            <div style={{ height: densa ? 6 : 12 }} />
             {etiqueta('CARGO Y AÑOS')}
-            {campo(cargo, 30)}
+            {campo(cargo, densa ? 23 : 30)}
           </div>
           {/* filas */}
-          <div style={{ position: 'absolute', left: 400, right: 60, top: 330 }}>
+          <div style={{ position: 'absolute', left: 400, right: 60, top: densa ? 300 : 330 }}>
             {filas.map((f, i) => (
-              <div key={i} style={{ borderTop: `1.5px solid ${ETIQUETA}55`, paddingTop: 7, paddingBottom: 8 }}>
+              <div key={i} style={{ borderTop: `1.5px solid ${ETIQUETA}55`, paddingTop: densa ? 4 : 7, paddingBottom: densa ? 4 : 8 }}>
                 {etiqueta(f.etiqueta)}
-                {campo(f, f.etiqueta === 'FUENTE' ? 23 : 28, f.etiqueta === 'FUENTE' ? fuente.mono : fuente.maquina)}
+                {campo(f, f.etiqueta === 'FUENTE' ? (densa ? 18 : 23) : densa ? 21 : 28, f.etiqueta === 'FUENTE' ? fuente.mono : fuente.maquina)}
                 {f.nota ? reserva(f.nota, aMaquina(f.nota, t, f.en + f.valor.length / cps, cps), { fontFamily: fuente.maquina, fontSize: 23, color: ETIQUETA, lineHeight: 1.2, marginTop: 4 }) : null}
               </div>
             ))}

@@ -1,0 +1,86 @@
+[
+ {
+  "escena": "s00",
+  "mascota": "cuervo",
+  "desde": 29.5,
+  "hasta": 99,
+  "poses": [
+   "ladeado"
+  ],
+  "funcion": "mantiene: mira el contrato recién sellado y el tablero queda quieto"
+ },
+ {
+  "escena": "s01",
+  "mascota": "cuervo",
+  "desde": 35.0,
+  "hasta": 99,
+  "poses": [
+   "ladeado"
+  ],
+  "funcion": "mantiene: gira hacia la primera flecha, del cofre a los bonistas"
+ },
+ {
+  "escena": "s04",
+  "mascota": "cuervo",
+  "desde": 16.5,
+  "hasta": 99,
+  "poses": [
+   "ladeado"
+  ],
+  "funcion": "potencia: ladea la cabeza ante «negocios privados»"
+ },
+ {
+  "escena": "s05",
+  "mascota": "gato",
+  "desde": 46.9,
+  "hasta": 52.4,
+  "poses": [
+   "orejas-abajo",
+   "reojo"
+  ],
+  "funcion": "relaja: el gato baja las orejas ante los bonos a 30 y mira de reojo el libro de 1826 (sin víctimas en cuadro)"
+ },
+ {
+  "escena": "s06",
+  "mascota": "cuervo",
+  "desde": 59.3,
+  "hasta": 99,
+  "poses": [
+   "ladeado"
+  ],
+  "funcion": "potencia: mira la cadena que se le pega a La Fuente"
+ },
+ {
+  "escena": "s09",
+  "mascota": "cuervo",
+  "desde": 94.0,
+  "hasta": 99,
+  "poses": [
+   "ladeado"
+  ],
+  "funcion": "mantiene: mira caer el sello de los comisionados"
+ },
+ {
+  "escena": "s07",
+  "mascota": "gato",
+  "desde": 56.1,
+  "hasta": 57.5,
+  "poses": [
+   "sorpresa sobre ocre"
+  ],
+  "funcion": "potencia: el robo asombra hasta al ladrón (90 000 pesos por nueve años)"
+ },
+ {
+  "escena": "s08",
+  "mascota": "cuervo",
+  "desde": 73.1,
+  "hasta": 77.9,
+  "poses": [
+   "chinche-frente",
+   "ladeado",
+   "picotea-moneda",
+   "vuela-moneda"
+  ],
+  "funcion": "relaja: respiro después del pico; se lleva una moneda de la bolsa de los adelantos (travesura)"
+ }
+]

@@ -508,6 +508,9 @@ export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
     <AbsoluteFill style={{ backgroundColor: colorDe(props.fondo, pal), overflow: 'hidden' }}>
       <AbsoluteFill style={{ filter: `contrast(${g.contraste}) saturate(${g.saturacion}) brightness(${g.brillo})` }}>
         {mundo.map((c: C, i: number) => {
+          // un lugar que la cámara no ve no se dibuja (el corcho tiene decenas de piezas): mismo resultado, menos trabajo
+          const lugar = 960 + 2000 * Math.round(((c.x ?? 960) - 960) / 2000);
+          if (!c.mueve && Math.abs(lugar - cx) > 1000 + 960 / Math.min(ce, 1 / ((1 - Math.min(c.z ?? 0, 0)) || 1)) + 200) return null;
           const capa = (
             <div style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformOrigin: '0 0', transform: camaraDe(c, cx, cy, ce) }}>
               <Capa c={c} t={t} pal={pal} videoId={video.id} fps={fps} ruta={`m${i}`} />

@@ -2,7 +2,7 @@
 
 Generado con `galeria.py`; no se edita a mano. Una sola carpeta para el 0·1 y el 0·3: `public/videos/003-la-deuda-defraudada/imagenes/chatgpt/` (fuera de git por peso; se comparte en zip). Origen, fecha y prompts de cada lote: `fuentes.md`. Nombres: `obj-NN-` objetos y papeles del 0·3, `obj01-NN-` piezas del 0·1, `fondo-`, `textura-`, y el resto personajes.
 
-67 imágenes.
+68 imágenes.
 
 | Archivo | Tipo | Tamaño | Transparencia | Planos del 0·3 |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Generado con `galeria.py`; no se edita a mano. Una sola carpeta para el 0·1 y e
 | `fondo-archivo.png` | Fondo | 1920 × 1080 | no | 4.1, 4.6 |
 | `fondo-callao-noche.png` | Fondo | 2688 × 1520 | no | — |
 | `fondo-limpio-chincha.png` | Fondo | 1672 × 941 | no | 1.3 |
+| `fondo-mapa-ruta-1825.png` | Fondo | 2688 × 1520 | no | — |
 | `fondo-mesa-expediente.png` | Fondo | 1920 × 1080 | no | 0.1, 0.2, 0.3, 0.4, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 4.4, 4.5, 4.7, 4.9, 5.1 |
 | `fondo-mesa-historiador.png` | Fondo | 1920 × 1080 | no | 5.2, 5.3 |
 | `funcionario-revisa-reclamo.png` | Personaje | 1199 × 1312 | sí | 2.7 |

@@ -184,11 +184,14 @@ export const CapaExpediente: React.FC<{
     let interior: ReactNode;
     if (c.tipo === 'acta') {
       const esc = c.w / 1920;
-      const props = d as ActaProps;
+      const ex = d.foto?.exagera;
+      // la exageración también puede ir sobre la foto del acta (Amat: se pega con el campo «Cuánto»)
+      const foto = ex ? { ...d.foto, children: <Exageracion t={t} en={ex.en} nivel={ex.nivel as NivelExageracion} padre={d.foto.ancho} ojos={ex.ojos} cuello={ex.cuello} lentes={ex.lentes} /> } : d.foto;
+      const props = { ...d, foto } as ActaProps;
       interior = (
         <div style={{ position: 'relative', width: 1920 * esc, height: 1080 * esc }}>
           <div style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: `scale(${esc})`, transformOrigin: '0 0' }}>
-            <Acta {...props} t={t} sinMesa />
+            <Acta {...props} t={t} sinMesa={!d.mesa} />
           </div>
         </div>
       );
@@ -211,7 +214,7 @@ export const CapaExpediente: React.FC<{
     return (
       <div style={{ position: 'absolute', left: 0, top: 0, opacity: 1 - sale, filter: filtroDe({ foco: c.foco }, t, ocre) }}>
         <Flecha de={d.de} a={d.a} tipo={d.tipo} texto={d.texto} en={c.en} dura={d.dura ?? 0.9} curva={d.curva} estado={d.estado} tachaEn={d.tachaEn}
-          ladoRotulo={d.lado ?? 1} rotulos={d.rotulos} escala={d.escala ?? 0.6} segunAcusacion={d.segunAcusacion} t={t} fps={fps} opacidad={opac} semilla={ruta} />
+          ladoRotulo={d.lado ?? 1} rotulos={d.rotulos} escala={d.escala ?? 0.6} escalaRotulo={d.escalaRotulo} segunAcusacion={d.segunAcusacion} t={t} fps={fps} opacidad={opac} semilla={ruta} />
       </div>
     );
   }

@@ -1,11 +1,12 @@
-"""Música continua del Ep. 2 (A1, 1 de diciembre de 2026): una pista por escena que cubre toda la escena (modelo: el Ep. 1).
+"""Música continua del Ep. 2 (A2, 1 de diciembre de 2026; igual que el A1): una pista por escena que cubre toda la escena (modelo: el Ep. 1).
 
     python3 historia/videos/002-saqueo-patriota/musica_construir.py            → todas las escenas
     python3 historia/videos/002-saqueo-patriota/musica_construir.py s01 s09    → solo esas
 
 Como en el Ep. 1 (LECCIONES_ANIMATIC, 21): ninguna escena sin pista y ninguna pista más corta que su escena. Cada pista
 sale de la biblioteca del canal (REGLAS_SUNO, regla 16), se encadena con fundidos cruzados de 3 s si hace falta, y entra y
-sale con fundido. Es provisional hasta que lleguen las pistas de Suno del Ep. 2 (`musica/prompts-suno-ep1-a-ep4.md`, §4). Sin ambientes (LECCIONES, 20).
+sale con fundido. A2: la escena dura la voz más sus respiros de montaje (`voz_respiros`), el segundo de corcho
+antes de la voz (`voz_retraso_s`) y la cola. Es provisional hasta que lleguen las pistas de Suno del Ep. 2 (`musica/prompts-suno-ep1-a-ep4.md`, §4). Sin ambientes (LECCIONES, 20).
 """
 import json
 import subprocess
@@ -32,7 +33,7 @@ PLAN = {  # tensión al abrir, respiro en la exposición, pico en la ESC 7, cier
 
 
 # El tema del canal suena solo al final (CLAUDE §1.3): entra con «Próximo episodio» (s09, frase 22) sobre la cola de 10 s.
-TEMA = {"s09": {"pista": M1 + "s07-tema.mp3", "frase": 22, "antes": 1.5, "db": 2.0}}
+TEMA = {"s09": {"pista": M1 + "s07-tema.mp3", "frase": 25, "antes": 1.5, "db": 2.0}}   # v4: «Próximo episodio» es la frase 25
 
 
 def dur(f):
@@ -42,11 +43,12 @@ def dur(f):
 for s, fuentes in PLAN.items():
     if sys.argv[1:] and s not in sys.argv[1:]:
         continue
-    L = T[s]["duracion"] + (E[s].get("cola_s") or 0) + 1.0
+    extra = (E[s].get("voz_retraso_s") or 0) + sum(r["dura"] for r in E[s].get("voz_respiros", []))
+    L = T[s]["duracion"] + extra + (E[s].get("cola_s") or 0) + 1.0
     tema = TEMA.get(s)
     if tema:
         # la pista de la escena llega hasta donde termina el fundido al tema; el tema llena el resto
-        t_tema = T[s]["frases"][tema["frase"]]["desde"] - tema["antes"]
+        t_tema = T[s]["frases"][tema["frase"]]["desde"] + extra - tema["antes"]   # s09 no tiene respiros: la toma ya trae sus pausas
         L_tema, L = L, t_tema + 3.0
     ins, total = [], 0.0
     while total < L:
@@ -76,7 +78,7 @@ for s, fuentes in PLAN.items():
                f"[{k}]silenceremove=start_periods=1:start_threshold=-45dB,volume={tema['db']}dB,atrim=0:{resto:.2f},"
                f"afade=t=out:st={resto - 2.5:.2f}:d=2.5[tema];[base][tema]acrossfade=d=3:c1=tri:c2=tri,alimiter=limit=0.95")
         L = L_tema
-    out = PUB / "002-saqueo-patriota" / "musica" / f"{s}-a1.mp3"
+    out = PUB / "002-saqueo-patriota" / "musica" / f"{s}-a2.mp3"
     out.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", *args, "-filter_complex", fc, "-b:a", "128k", str(out)], check=True)
     print(s, f"{L:.1f} s", out.name, f"{out.stat().st_size / 1e6:.1f} MB")

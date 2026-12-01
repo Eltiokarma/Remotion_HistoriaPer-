@@ -307,3 +307,21 @@ retrato: el contorno dice el cargo y la época, no la cara.
 hojas de siluetas a 2 créditos cada uno (cotizado con `estimate_image_cost`: 2). Coincide exacto. Las importaciones desde Commons
 no gastaron.
 
+
+## Imágenes generadas con Higgsfield para el A2 (1 de diciembre de 2026)
+
+Modelo `gpt_image_2_6`, `resolution: 2k`, `quality: high`; cuatro generaciones a 2 créditos cada una (**8 créditos**, medido:
+saldo 677 antes y 669 después). **Licencia:** términos de Higgsfield para el plan Plus de la cuenta del canal `[VERIFICAR]`
+(como `../../laboratorio/muestras/18-expediente/RECURSOS.md`). Las hojas originales están en
+`public/compartido/imagenes/expediente/hojas/` y se recortan con `recursos_A2.py` (fuera de git; **falta subirlos a R2**).
+Ninguna lleva texto legible ni cara de una persona real.
+
+| Archivo | Id de generación | Prompt resumido | Uso en el A2 |
+|---|---|---|---|
+| `hojas/recortes-hoja-ep2.png` → `recortes/{saco-guano,sobre-apreton,bono-londres,papeles-deuda}.png` | `53bb0115-cffc-4066-9043-3694abfb045e` | Cuatro recortes Vox en semitono con acento ocre, borde blanco de tijera, objetos de 1820–1850: saco de guano atado, sobre lacrado abierto con un apretón de manos con mangas de levita, bono de Londres con orla y sello (texto en líneas ilegibles), fajo de papeles de deuda atado; transparente | saco (ESC 7), sobre (ESC 7 y 9), papeles de deuda (ESC 8). **El bono no se usa**: su viñeta trae el Big Ben y el Parlamento actual, posteriores a 1834–1859 (anacronismo); para los bonistas va el bono `obj-10` en semitono |
+| `hojas/cuerpo-levita.png` → `recortes/cuerpo-levita.png` | `e77bf67f-d9cd-4340-9a2e-e299e96dc1ab` | Cuerpo de caballero de 1848 sin cabeza, levita oscura, corbatín, chaleco ocre y cadena de reloj, semitono con borde de tijera; transparente | el collage de los comisionados (ESC 9): el bono en lugar de la cabeza |
+| `videos/003-…/imagenes/chatgpt/fondo-mapa-ruta-1825.png` | `2c272f84-a71d-4b37-9ad7-1745c6a57335` | Carta náutica grabada del Atlántico, c. 1825, del Callao por el cabo de Hornos a Londres, con la ruta punteada; sin rótulos | el mapa de la ruta Lima–Londres del corcho (ESC 0, 4, 5, 9) y su salida |
+| `hojas/cuervo-hoja-moneda.png` → `mascotas/cuervo/cuervo-{vuela-moneda,picotea-moneda}.png` | `be139707-7e39-4f2b-b4b1-3167f471a20c` | El mismo cuervo de la hoja v2 (referencia `f50e10e8…`): volando con una moneda de plata en el pico; de perfil, picoteando la moneda; transparente | el cuervo de la ESC 8 (toma la moneda de los adelantos y se va) |
+
+El mapa es una carta genérica sin nombres: la pantalla no nombra islas ni costas que la carta no muestre (`canal-historia`,
+trampas). La ruta del cabo de Hornos es la de los barcos de la época; el libro no dice por dónde fue el barco de los enviados.
