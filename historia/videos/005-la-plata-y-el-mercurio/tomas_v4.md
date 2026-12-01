@@ -10,7 +10,7 @@ Una toma por escena (`CLAUDE.md` §1.1). Una escena con una sola frase nueva se 
 | s03 | igual | 12 | — |
 | s04 | igual | 13 | — |
 | s05 | **cambia** | 11 → 24 | Se reescribe: trece frases nuevas y cuatro que cambian |
-| s06 | igual | 17 | — (se conserva el corte que garantiza el silencio) |
+| s06 | **cambia** | 17 | Una frase (Gerson, 2026-12-01: «no se entiende»): «Si decía la verdad, así se cobraba el premio del virrey.» → «Si Ulloa decía la verdad, el virrey cobraba por entregar el cargo.» Se conserva el corte que garantiza el silencio |
 | s07 | igual | 15 | — |
 | s08 | igual | 17 | — |
 | s09 | igual | 10 | — |

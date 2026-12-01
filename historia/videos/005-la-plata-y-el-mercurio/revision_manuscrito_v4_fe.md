@@ -153,3 +153,8 @@ No se tocaron `narracion.json`, `narracion_construir.py`, `escenas.json`, `publi
 ## Estado de la revisión
 
 Hecha el 1 de diciembre de 2026 por un agente distinto del autor del manuscrito, sin commit. Espera el paso 3 de `../DIRECCION_EXPEDIENTE.md` §18.
+
+
+## Corrección de Gerson (2026-12-01, tras la muestra 20)
+
+«Si decía la verdad, así se cobraba el premio del virrey» no se entiende al oírla («premio» suena a «precio» y el concepto no se había presentado). Queda: «Si Ulloa decía la verdad, el virrey cobraba por entregar el cargo.» Conserva la cautela (es versión de Ulloa; Q, p. 87) y deja de apoyarse en la inferencia del «premio» (p. 122). s06 pasa a regrabarse: son cinco tomas (s00, s02, s05, s06, s10).
