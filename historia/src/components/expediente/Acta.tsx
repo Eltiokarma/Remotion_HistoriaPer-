@@ -4,6 +4,7 @@ import { FiltroDesgaste } from '../graficos/svg';
 import { fuente } from '../../estilo/fuentes';
 import { textura } from '../../estilo/recursos';
 import { TINTA } from './Corcho';
+import { BANDOS, MarcoBando, PestanaBando, type Bando } from './Bandos';
 import { FotoExpediente, type FotoProps } from './Foto';
 
 /**
@@ -200,9 +201,17 @@ export type ActaProps = {
   sinMesa?: boolean;
   /** Acta con muchos campos (el acta de un denunciante, B6 del Ep. 1): letra y renglones más chicos para que entren nueve filas. */
   densa?: boolean;
+  /**
+   * Bando del expediente (DIRECCION_EXPEDIENTE §17.4; `Bandos.tsx`): al abrirlo se ve de inmediato si es de alguien que robó
+   * o de alguien que denunció. Tiñe la franja de la cabecera y el marco de la foto, y pone la pestaña con su forma y su
+   * palabra (INVESTIGADO, de esquina cortada, a la izquierda; DENUNCIÓ, de lomo redondo, a la derecha). `doble`: las dos.
+   * Sale del reparto y solo con respaldo del libro; sin bando, el acta queda como antes.
+   */
+  bando?: Bando | null;
 };
 
-export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, filas, sello, continua, cps = 40, entra = 0, sinMesa = false, densa = false }) => {
+export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, filas, sello, continua, cps = 40, entra = 0, sinMesa = false, densa = false, bando = null }) => {
+  const bandos: ('investigado' | 'denuncio')[] = bando === 'doble' ? ['investigado', 'denuncio'] : bando ? [bando] : [];
   const kE = sinMesa ? 1 : tramo(t, entra, 0.55, 'tenso');
   const sellos = sello === undefined ? [] : Array.isArray(sello) ? sello : [sello];
   const dosPasos = sellos.length > 1;
@@ -247,6 +256,16 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
         {/* la hoja del acta */}
         <div style={{ position: 'absolute', left: 250, top: 112, width: 1420, height: 930, transform: `rotate(-0.8deg) translateY(${golpe}px)`, boxShadow: '0 4px 6px rgba(0,0,0,.3), 0 18px 40px rgba(0,0,0,.35)' }}>
           <Papel color="#efe7d6" envejecido={0.22} />
+          {/* el bando: franja de color en el canto de arriba y la pestaña que sobresale de la hoja */}
+          {bandos.length ? (
+            <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 18,
+              background: bando === 'doble' ? `linear-gradient(90deg, ${BANDOS.investigado.color} 0%, ${BANDOS.investigado.color} 49.7%, #efe7d6 49.7%, #efe7d6 50.3%, ${BANDOS.denuncio.color} 50.3%, ${BANDOS.denuncio.color} 100%)` : BANDOS[bandos[0]].color }} />
+          ) : null}
+          {bandos.map((b) => (
+            <div key={b} style={{ position: 'absolute', bottom: '100%', marginBottom: -1, [BANDOS[b].lado === 'izq' ? 'left' : 'right']: 40 }}>
+              <PestanaBando bando={b} tam={34} />
+            </div>
+          ))}
           {/* encabezado */}
           <div style={{ position: 'absolute', left: 56, right: 56, top: 34, display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', borderBottom: `3px double ${ETIQUETA}`, paddingBottom: 12 }}>
             <div style={{ fontFamily: fuente.imprenta, fontSize: 46, color: TINTA, letterSpacing: '0.06em' }}>{encabezado}</div>
@@ -254,7 +273,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
           </div>
           {/* columna de la foto */}
           <div style={{ position: 'absolute', left: 60, top: 140 }}>
-            <FotoExpediente {...foto} />
+            <MarcoBando bando={bando} ancho={foto.ancho} sinPalabra grosor={9}><FotoExpediente {...foto} /></MarcoBando>
           </div>
           {/* nombre y cargo, a la derecha de la foto */}
           <div style={{ position: 'absolute', left: 400, right: 60, top: 140 }}>

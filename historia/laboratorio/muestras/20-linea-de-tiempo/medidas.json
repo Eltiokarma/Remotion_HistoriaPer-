@@ -1,0 +1,53 @@
+{
+ "utileria/reloj-oro": [
+  649,
+  1134
+ ],
+ "utileria/gorra": [
+  947,
+  839
+ ],
+ "utileria/fajo-billetes": [
+  628,
+  956
+ ],
+ "utileria/puro": [
+  362,
+  1399
+ ],
+ "escenarios/reparto/mula-telas": [
+  893,
+  826
+ ],
+ "escenarios/reparto/mula-cajones": [
+  904,
+  834
+ ],
+ "escenarios/reparto/mula-sacos": [
+  909,
+  878
+ ],
+ "escenarios/reparto/mesa-mercancias": [
+  2688,
+  1520
+ ],
+ "escenarios/reparto/fondo-pueblo": [
+  3840,
+  1648
+ ],
+ "expresiones/amat-furioso": [
+  1775,
+  2227
+ ],
+ "corcho/corcho-mosaico-liso": {
+  "px": 1024,
+  "color_medio": "#7e624c"
+ },
+ "corcho/corcho-mosaico": {
+  "px": 1024,
+  "costura_h": 13.15,
+  "vecinas_h": 12.37,
+  "costura_v": 13.05,
+  "vecinas_v": 13.17
+ }
+}

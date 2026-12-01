@@ -1,5 +1,6 @@
 import { Img } from 'remotion';
 import { compartido } from '../../estilo/recursos';
+import { sombraSilueta } from './sombras';
 
 /**
  * El cuervo de los respiros (DIRECCION_EXPEDIENTE §4 y §14): negro con plumas marcadas en blanco, ojo blanco con pupila
@@ -58,7 +59,8 @@ export const RUTA_GALLETA = 'imagenes/expediente/mascotas/cuervo/galleta.png';
  * para que el cambio no espere una imagen.
  */
 export const Cuervo: React.FC<{ pose: PoseCuervo; x: number; y: number; alto: number; enChinche?: boolean; voltea?: boolean; giro?: number; salto?: number;
-  opacidad?: number; filtro?: string }> = ({ pose, x, y, alto, enChinche = false, voltea = false, giro = 0, salto = 0, opacidad = 1, filtro }) => {
+  opacidad?: number; filtro?: string;
+  /** Altura sobre el corcho para la sombra (sombras.ts): 8 posado; 40–60 en vuelo, y la sombra se separa y se ablanda. */ altura?: number }> = ({ pose, x, y, alto, enChinche = false, voltea = false, giro = 0, salto = 0, opacidad = 1, filtro, altura = 8 }) => {
   const e = alto / 834;
   const propia = pose.startsWith('chinche-');
   const chincheDebajo = enChinche && !propia;
@@ -67,7 +69,7 @@ export const Cuervo: React.FC<{ pose: PoseCuervo; x: number; y: number; alto: nu
     <>
       {chincheDebajo ? (
         <div style={{ position: 'absolute', left: x - CHINCHE.punta[0] * e, top: y - CHINCHE.punta[1] * e, width: CHINCHE.w * e, height: CHINCHE.h * e, opacity: opacidad,
-          filter: `drop-shadow(3px 5px 3px rgba(0,0,0,.4))${filtro ? ` ${filtro}` : ''}` }}>
+          filter: `${sombraSilueta(5)}${filtro ? ` ${filtro}` : ''}` }}>
           <Img src={compartido(CHINCHE.ruta)} style={{ width: '100%', height: '100%', display: 'block' }} />
         </div>
       ) : null}
@@ -78,7 +80,7 @@ export const Cuervo: React.FC<{ pose: PoseCuervo; x: number; y: number; alto: nu
         return (
           <div key={p} style={{ position: 'absolute', left: x - ax, top: yPatas - ay - salto, width: m.w * e, height: m.h * e, opacity: visible ? opacidad : 0,
             transform: `scaleX(${voltea ? -1 : 1}) rotate(${giro}deg)`, transformOrigin: `${(m.apoyo[0] / m.w) * 100}% ${(m.apoyo[1] / m.h) * 100}%`,
-            filter: `drop-shadow(4px 7px 4px rgba(0,0,0,.42))${filtro ? ` ${filtro}` : ''}` }}>
+            filter: `${sombraSilueta(altura)}${filtro ? ` ${filtro}` : ''}` }}>
             <Img src={compartido(rutaCuervo(p))} style={{ width: '100%', height: '100%', display: 'block' }} />
           </div>
         );

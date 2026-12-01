@@ -1,0 +1,2220 @@
+{
+ "episodio": "002-saqueo-patriota",
+ "guion": "guion-v5.md",
+ "version": "v5 · 2026-12-01 · manuscrito, sin aprobar",
+ "esquema": "DIRECCION_EXPEDIENTE.md §17.2. Extensiones propuestas (si el constructor no las lee, puede ignorarlas): tramos[].px_por_ano, hitos[].escena, hitos[].bando, hitos[].verificar, la fecha «fuera» y la lista «mascotas».",
+ "desde": 1777,
+ "hasta": 1850,
+ "px_por_ano": 400,
+ "nota_px": "px_por_ano es el valor único por si el constructor no admite un valor por tramo. Con un valor por tramo, el riel mide unos 10 600 px.",
+ "carriles": {
+  "arriba": "AFUERA · LONDRES",
+  "abajo": "ADENTRO · EL PERÚ",
+  "riel": "EL ERARIO · LA CAJA DEL ESTADO"
+ },
+ "bandos": {
+  "investigado": "almagre · INVESTIGADO",
+  "denuncio": "añil · DENUNCIÓ / CUIDÓ",
+  "ambos": "marco partido",
+  "acusado": "almagre rayado · ACUSADO (propuesta, decide Gerson)",
+  "ninguno": "sin color: testigo, autoridad o perjudicado"
+ },
+ "regla_ancla": "Una pieza entra en la palabra de su ancla_voz o hasta 0,5 s después; el constructor debe fallar si entra antes. Las anclas son subcadenas exactas de la voz de guion-v5.md (sin marcas de pausa ni comentarios).",
+ "fecha": "Año, año-mes o año-mes-día. «fuera» = la pieza no cuelga del riel (medallón de Quiroz, preguntas, la palabra del episodio, vistas).",
+ "tramos": [
+  {
+   "id": "t0",
+   "desde": 1777,
+   "hasta": 1819,
+   "titulo": "Lo que deja la colonia (Ep. 1)",
+   "px_por_ano": 10
+  },
+  {
+   "id": "t1",
+   "desde": 1820,
+   "hasta": 1822,
+   "titulo": "Una guerra sin caja",
+   "px_por_ano": 900
+  },
+  {
+   "id": "t2",
+   "desde": 1823,
+   "hasta": 1826,
+   "titulo": "Bolívar, Londres y el impago",
+   "px_por_ano": 800
+  },
+  {
+   "id": "t3",
+   "desde": 1827,
+   "hasta": 1839,
+   "titulo": "Los caudillos",
+   "px_por_ano": 150
+  },
+  {
+   "id": "t4",
+   "desde": 1840,
+   "hasta": 1848,
+   "titulo": "El guano",
+   "px_por_ano": 380
+  },
+  {
+   "id": "t5",
+   "desde": 1849,
+   "hasta": 1850,
+   "titulo": "El arreglo",
+   "px_por_ano": 900
+  }
+ ],
+ "hitos": [
+  {
+   "id": "h-contrato-1822",
+   "escena": "s00",
+   "fecha": "1822-10",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "contrato-1822"
+   ],
+   "ancla_voz": "Londres, octubre de mil ochocientos veintidós",
+   "fuente": "Q, p. 138",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-cifra-1822",
+   "escena": "s00",
+   "fecha": "1822-10",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "cifra-1200000-libras",
+    "balanza-libra-pesos"
+   ],
+   "ancla_voz": "un millón doscientas mil libras esterlinas",
+   "fuente": "Q, p. 137; p. 165 (5 pesos por libra)",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-abogado-1823",
+   "escena": "s00",
+   "fecha": "1823-02-20",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "silueta-abogado",
+    "recorte-lincolns-sun"
+   ],
+   "ancla_voz": "Un abogado de la Corona británica",
+   "fuente": "Q, p. 138 y n. 25",
+   "bando": null,
+   "verificar": "[VERIFICAR] la traducción del cargo (Solicitor General) es de memoria"
+  },
+  {
+   "id": "h-75-de-100",
+   "escena": "s00",
+   "fecha": "1822-10",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "cien-monedas"
+   ],
+   "ancla_voz": "recibía setenta y cinco",
+   "fuente": "Q, p. 138, n. 25",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-segundo-anuncio",
+   "escena": "s00",
+   "fecha": "1825-01",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "marca-1825"
+   ],
+   "ancla_voz": "Con un segundo préstamo",
+   "fuente": "Q, p. 139",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-impago-anuncio",
+   "escena": "s00",
+   "fecha": "1826",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "sello-impago-1826"
+   ],
+   "ancla_voz": "casi de inmediato dejó de pagar",
+   "fuente": "Q, p. 136; V, p. 11",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-san-martin-1820",
+   "escena": "s01",
+   "fecha": "1820",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "san_martin",
+    "barco-expedicion-1820"
+   ],
+   "ancla_voz": "el general José de San Martín desembarcó en la costa del Perú",
+   "fuente": "fuente externa por fijar (fuentes.md, «Marco de la guerra»); Q, pp. 130 y 132",
+   "bando": "investigado",
+   "verificar": "[VERIFICAR] Quiroz no da el desembarco (Paracas, 8 de septiembre de 1820): falta una segunda fuente con página"
+  },
+  {
+   "id": "h-virreinato",
+   "escena": "s01",
+   "fecha": "1820",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "tira-virreinato"
+   ],
+   "ancla_voz": "Venía a terminar con el virreinato",
+   "fuente": "definición nuestra",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-pezuela-1816",
+   "escena": "s01",
+   "fecha": "1816",
+   "hasta": "1821",
+   "carril": "abajo",
+   "piezas": [
+    "pezuela"
+   ],
+   "ancla_voz": "el virrey Joaquín de la Pezuela",
+   "fuente": "Q, p. 120",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-la-serna-1821",
+   "escena": "s01",
+   "fecha": "1821",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "la_serna",
+    "flecha-cargo-lo-depone-1821"
+   ],
+   "ancla_voz": "lo depuso uno de sus propios generales, José de la Serna",
+   "fuente": "Q, p. 121",
+   "bando": null,
+   "verificar": "[VERIFICAR] el mes (enero de 1821) no está en Quiroz"
+  },
+  {
+   "id": "h-proclamacion-1821",
+   "escena": "s01",
+   "fecha": "1821-07-28",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "marca-proclamacion"
+   ],
+   "ancla_voz": "proclamó la independencia",
+   "fuente": "fuente externa por fijar; Q, p. 130 (San Martín en 1821-1822, «sin conseguir la independencia definitiva»)",
+   "bando": null,
+   "verificar": "[VERIFICAR] el día no está en Quiroz: falta una segunda fuente con página"
+  },
+  {
+   "id": "h-guerra-1820-1824",
+   "escena": "s01",
+   "fecha": "1820",
+   "hasta": "1824",
+   "carril": "abajo",
+   "piezas": [
+    "barra-la-guerra"
+   ],
+   "ancla_voz": "la guerra duró hasta fines de mil ochocientos veinticuatro",
+   "fuente": "fuente externa por fijar; Q, p. 133 (Bolívar, «cabeza de la campaña final que venció al ejército realista»)",
+   "bando": null,
+   "verificar": "[VERIFICAR] el fin de la guerra (Ayacucho, 9 de diciembre de 1824) no está en Quiroz: falta una segunda fuente con página"
+  },
+  {
+   "id": "h-erario",
+   "escena": "s01",
+   "fecha": "1816",
+   "hasta": "1821",
+   "carril": "abajo",
+   "piezas": [
+    "rotulo-erario",
+    "riel-gastado"
+   ],
+   "ancla_voz": "La caja del Estado, el erario",
+   "fuente": "Q, p. 129 («los recursos fiscales colapsaban»)",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-prestamos-del-rey",
+   "escena": "s01",
+   "fecha": "1816",
+   "hasta": "1821",
+   "carril": "abajo",
+   "piezas": [
+    "elite_comercial_lima",
+    "flecha-despojo-prestamos-de-guerra"
+   ],
+   "ancla_voz": "les habían sacado préstamos a los comerciantes ricos de Lima",
+   "fuente": "Q, p. 129",
+   "bando": null,
+   "verificar": "[VERIFICAR] Quiroz no fecha esos préstamos («justo antes de la fase final de las guerras de independencia»): el rango 1816-1821 es el gobierno de Pezuela"
+  },
+  {
+   "id": "h-carriles",
+   "escena": "s01",
+   "fecha": "1822",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "rotulo-adentro",
+    "rotulo-afuera"
+   ],
+   "ancla_voz": "La deuda de adentro es la que un país tiene con su propia gente",
+   "fuente": "definición nuestra; Q, pp. 135-136",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-credito-1777",
+   "escena": "s01",
+   "fecha": "1777",
+   "hasta": "1815",
+   "carril": "abajo",
+   "piezas": [
+    "pagare-credito-publico",
+    "acreedores_credito_publico"
+   ],
+   "ancla_voz": "el crédito público de la colonia",
+   "fuente": "Q, pp. 115 y 119",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-quiroz",
+   "escena": "s01",
+   "fecha": "fuera",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "medallon-quiroz"
+   ],
+   "ancla_voz": "Según Quiroz, el Perú independiente heredó",
+   "fuente": "—",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-deuda-colonial",
+   "escena": "s01",
+   "fecha": "1821",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "legajo-14-millones"
+   ],
+   "ancla_voz": "más de catorce millones de pesos de deuda colonial",
+   "fuente": "Q, p. 136",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-reclamos-7",
+   "escena": "s01",
+   "fecha": "1821",
+   "hasta": "1827",
+   "carril": "abajo",
+   "piezas": [
+    "cuatro-reclamos"
+   ],
+   "ancla_voz": "otros reclamos sin pagar, por unos siete millones de pesos más",
+   "fuente": "Q, p. 135",
+   "bando": null,
+   "verificar": "[VERIFICAR] «los primeros años»: Quiroz no da el año de la cuenta; 1827 es el del debate que cita (p. 135, n. 20)"
+  },
+  {
+   "id": "h-riel-completo",
+   "escena": "s01",
+   "fecha": "fuera",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "vista-riel-completo"
+   ],
+   "ancla_voz": "Vamos a seguirlas año por año",
+   "fuente": "—",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-expropiacion-1821",
+   "escena": "s02",
+   "fecha": "1821",
+   "hasta": "1822",
+   "carril": "abajo",
+   "piezas": [
+    "monteagudo",
+    "flecha-cargo-su-ministro",
+    "flecha-despojo-expropia"
+   ],
+   "ancla_voz": "San Martín y su ministro Bernardo Monteagudo",
+   "fuente": "Q, p. 130",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-folleto-1822",
+   "escena": "s02",
+   "fecha": "1822",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "vecinos_lima",
+    "flecha-denuncia-pagar-a-espias"
+   ],
+   "ancla_voz": "Algunos peruanos indignados protestaron",
+   "fuente": "Q, p. 131 y n. 5",
+   "bando": "denuncio",
+   "verificar": null
+  },
+  {
+   "id": "h-iglesias-1822",
+   "escena": "s02",
+   "fecha": "1822",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "iglesias",
+    "flecha-despojo-tesoros-de-iglesias"
+   ],
+   "ancla_voz": "mandaba sacar los tesoros de las iglesias",
+   "fuente": "Q, p. 131 y n. 5 (según el folleto)",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-monteagudo-fuera",
+   "escena": "s02",
+   "fecha": "1822",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "acta-monteagudo",
+    "sello-expulsado-1822"
+   ],
+   "ancla_voz": "lo expulsaron de Lima",
+   "fuente": "Q, p. 130, n. 4",
+   "bando": "investigado",
+   "verificar": "[VERIFICAR] quién lo expulsó no está en el libro"
+  },
+  {
+   "id": "h-secuestro",
+   "escena": "s02",
+   "fecha": "1821",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "tira-secuestro",
+    "juzgado-de-secuestros"
+   ],
+   "ancla_voz": "El método tenía nombre: secuestro",
+   "fuente": "Q, p. 131; p. 132, n. 7",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-haciendas",
+   "escena": "s02",
+   "fecha": "1821",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "realistas",
+    "hacienda-canaveral",
+    "hacienda-vina",
+    "hacienda-portada",
+    "hacienda-huerta",
+    "casona-lima"
+   ],
+   "ancla_voz": "las haciendas y las casas de los realistas",
+   "fuente": "Q, p. 131",
+   "bando": null,
+   "verificar": "[VERIFICAR] hasta cuándo duró el reparto: Quiroz dice «eventualmente»"
+  },
+  {
+   "id": "h-dos-millones",
+   "escena": "s02",
+   "fecha": "1821",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "cifra-2-millones"
+   ],
+   "ancla_voz": "unos dos millones de pesos",
+   "fuente": "Q, p. 131",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-se-vende",
+   "escena": "s02",
+   "fecha": "1821",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "letrero-se-vende",
+    "flecha-flujo-casi-nada-a-la-caja"
+   ],
+   "ancla_voz": "eran difíciles de vender",
+   "fuente": "Q, p. 131",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-premiados",
+   "escena": "s02",
+   "fecha": "1821",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "oficiales_premiados",
+    "flecha-flujo-haciendas-como-premio"
+   ],
+   "ancla_voz": "se entregó a oficiales que pedían recompensa por la guerra",
+   "fuente": "Q, pp. 131-132",
+   "bando": "investigado",
+   "verificar": "[VERIFICAR] la fecha de los premios no está en el libro («eventualmente»)"
+  },
+  {
+   "id": "h-tres-pasos",
+   "escena": "s02",
+   "fecha": "1821",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "tira-tomar-no-vender-premiar"
+   ],
+   "ancla_voz": "La cuenta queda así",
+   "fuente": "Q, p. 131",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-premio-virrey",
+   "escena": "s02",
+   "fecha": "1821",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "hilo-crudo-premio-del-virrey"
+   ],
+   "ancla_voz": "el premio era lo que se llevaba el virrey",
+   "fuente": "Ep. 1 (Q, p. 122)",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-echenique",
+   "escena": "s02",
+   "fecha": "1821",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "echenique"
+   ],
+   "ancla_voz": "José Rufino Echenique",
+   "fuente": "Q, p. 132; p. 168",
+   "bando": "investigado",
+   "verificar": "[VERIFICAR] el año de su premio no está en el libro"
+  },
+  {
+   "id": "h-cochrane",
+   "escena": "s02",
+   "fecha": "1822",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "cochrane",
+    "fragata-chilena",
+    "barras-de-plata",
+    "flecha-despojo-se-cobra-en-plata"
+   ],
+   "ancla_voz": "el almirante Thomas Cochrane",
+   "fuente": "Q, p. 132",
+   "bando": "investigado",
+   "verificar": "[VERIFICAR] el año: Quiroz dice «durante el gobierno de San Martín» (1821-1822); retrato y licencia por buscar"
+  },
+  {
+   "id": "h-palabra",
+   "escena": "s02",
+   "fecha": "fuera",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "palabra-saqueo-patriota"
+   ],
+   "ancla_voz": "Saqueo patriota.",
+   "fuente": "Q, p. 130",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-tudor-1824",
+   "escena": "s03",
+   "fecha": "1824-05-03",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "tudor",
+    "carta-tudor"
+   ],
+   "ancla_voz": "el cónsul de Estados Unidos llamó invasores",
+   "fuente": "Q, p. 135 y n. 18",
+   "bando": "denuncio",
+   "verificar": null
+  },
+  {
+   "id": "h-bolivar",
+   "escena": "s03",
+   "fecha": "1823",
+   "hasta": "1826",
+   "carril": "abajo",
+   "piezas": [
+    "bolivar",
+    "marca-san-martin-se-va",
+    "marca-llega-bolivar",
+    "flecha-denuncia-invasores"
+   ],
+   "ancla_voz": "Para entonces mandaba Simón Bolívar",
+   "fuente": "Q, pp. 133, 134 y 138",
+   "bando": "investigado",
+   "verificar": "[VERIFICAR] las fechas de la partida de San Martín (1822) y de la llegada de Bolívar (1823) no están en Quiroz"
+  },
+  {
+   "id": "h-callao",
+   "escena": "s03",
+   "fecha": "1824",
+   "hasta": "1825",
+   "carril": "abajo",
+   "piezas": [
+    "real-felipe",
+    "flecha-despojo-confisca-en-el-callao"
+   ],
+   "ancla_voz": "la fortaleza del Callao, el último bastión realista",
+   "fuente": "Q, p. 133",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-plata-iglesias",
+   "escena": "s03",
+   "fecha": "1824",
+   "hasta": "1825",
+   "carril": "abajo",
+   "piezas": [
+    "caliz-candelero",
+    "flecha-despojo-plata-de-las-iglesias"
+   ],
+   "ancla_voz": "los adornos de plata de las iglesias",
+   "fuente": "Q, p. 134",
+   "bando": null,
+   "verificar": "[VERIFICAR] Quiroz no da el año de la orden («al mando del gobierno»)"
+  },
+  {
+   "id": "h-recompensa-1826",
+   "escena": "s03",
+   "fecha": "1826",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "congreso",
+    "flecha-dinero-1-millon",
+    "acta-bolivar",
+    "sello-recompensado-1826"
+   ],
+   "ancla_voz": "el Congreso lo recompensó con más de un millón de pesos",
+   "fuente": "Q, p. 133",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-sucre",
+   "escena": "s03",
+   "fecha": "1824",
+   "hasta": "1826",
+   "carril": "abajo",
+   "piezas": [
+    "sucre",
+    "flecha-negocio-su-fiel-mariscal",
+    "hilo-crudo-la-serna"
+   ],
+   "ancla_voz": "Bolívar y su mariscal Sucre",
+   "fuente": "Q, pp. 134 y 127",
+   "bando": "investigado",
+   "verificar": "[VERIFICAR] los años de Sucre en el riel son los de Bolívar; Quiroz no los separa"
+  },
+  {
+   "id": "h-reclamo",
+   "escena": "s03",
+   "fecha": "1821",
+   "hasta": "1845",
+   "carril": "abajo",
+   "piezas": [
+    "papeles-reclamo",
+    "recibo-prestamo-forzoso"
+   ],
+   "ancla_voz": "le quedaba un reclamo contra el Estado",
+   "fuente": "Q, pp. 135 y 169; V, p. 20",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-billete",
+   "escena": "s03",
+   "fecha": "1821",
+   "hasta": "1845",
+   "carril": "abajo",
+   "piezas": [
+    "billete-del-gobierno"
+   ],
+   "ancla_voz": "un billete del gobierno",
+   "fuente": "Q, pp. 135 y 169",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-sin-respaldo",
+   "escena": "s03",
+   "fecha": "1821",
+   "hasta": "1845",
+   "carril": "abajo",
+   "piezas": [
+    "cascada-de-billetes",
+    "tira-sin-respaldo"
+   ],
+   "ancla_voz": "emitía más billetes sin respaldo",
+   "fuente": "Q, p. 135",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-sin-credito",
+   "escena": "s03",
+   "fecha": "1826",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "mano-cierra-cofre"
+   ],
+   "ancla_voz": "ya nadie quería prestarle",
+   "fuente": "Q, p. 135",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-deuda-publica",
+   "escena": "s03",
+   "fecha": "1826",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "hojas-deuda-publica",
+    "pila-adentro"
+   ],
+   "ancla_voz": "tapar el saqueo con más deuda pública",
+   "fuente": "Q, p. 136",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-gente-comun",
+   "escena": "s03",
+   "fecha": "1826",
+   "hasta": "1850",
+   "carril": "abajo",
+   "piezas": [
+    "gente_comun",
+    "flecha-deuda-se-pagara-despues"
+   ],
+   "ancla_voz": "la terminaría pagando la gente común",
+   "fuente": "Q, p. 136",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-respuesta",
+   "escena": "s03",
+   "fecha": "fuera",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "respuesta-se-volvio-deuda"
+   ],
+   "ancla_voz": "se volvió deuda",
+   "fuente": "—",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-vuelta-1822",
+   "escena": "s04",
+   "fecha": "1822",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "panorama-city-1822"
+   ],
+   "ancla_voz": "Volvamos a mil ochocientos veintidós, a Londres",
+   "fuente": "—",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-enviados-1822",
+   "escena": "s04",
+   "fecha": "1822-09",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "garcia_del_rio",
+    "paroissien",
+    "flecha-cargo-enviado-a-londres"
+   ],
+   "ancla_voz": "dos enviados y amigos de San Martín",
+   "fuente": "Q, p. 137 y n. 23-24",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-kinder-1822",
+   "escena": "s04",
+   "fecha": "1822-10",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "kinder",
+    "acta-kinder"
+   ],
+   "ancla_voz": "un banquero de Londres, Thomas Kinder",
+   "fuente": "Q, p. 137",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-bono",
+   "escena": "s04",
+   "fecha": "1822-10",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "bono-precio-en-blanco"
+   ],
+   "ancla_voz": "Un bono es un papel de deuda",
+   "fuente": "definición nuestra; V, p. 11",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-bono-promesa",
+   "escena": "s04",
+   "fecha": "1822-10",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "rotulo-debe-100",
+    "rotulo-6-por-ciento"
+   ],
+   "ancla_voz": "prometía devolverle cien libras",
+   "fuente": "Q, p. 137; p. 138, n. 25",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-75-y-100",
+   "escena": "s04",
+   "fecha": "1822-10",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "barras-100-y-75",
+    "flecha-dinero-solo-75-de-cada-100"
+   ],
+   "ancla_voz": "al Perú le llegaban setenta y cinco",
+   "fuente": "Q, p. 138, n. 25 [INF: el interés sobre las cien]",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-usura",
+   "escena": "s04",
+   "fecha": "1823-02-20",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "tira-usura",
+    "recorte-lincolns-sun"
+   ],
+   "ancla_voz": "habló de usura",
+   "fuente": "Q, p. 138 y n. 25",
+   "bando": null,
+   "verificar": "[VERIFICAR] la definición de usura, por confirmar en el DLE"
+  },
+  {
+   "id": "h-negocios-privados",
+   "escena": "s04",
+   "fecha": "1822",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "flecha-negocio-negocios-privados",
+    "puros-x2",
+    "apreton-de-manos"
+   ],
+   "ancla_voz": "hacía negocios privados con el mismo Kinder",
+   "fuente": "Q, p. 137",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-riva-aguero-1823",
+   "escena": "s04",
+   "fecha": "1823",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "riva_aguero",
+    "congreso"
+   ],
+   "ancla_voz": "José de la Riva-Agüero como primer presidente del Perú",
+   "fuente": "Q, p. 138",
+   "bando": "acusado",
+   "verificar": null
+  },
+  {
+   "id": "h-acusacion-1823",
+   "escena": "s04",
+   "fecha": "1823",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "flecha-dinero-acusada-100000-tierras"
+   ],
+   "ancla_voz": "cien mil pesos del préstamo y valiosas tierras del Estado",
+   "fuente": "Q, p. 138 y n. 27",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-la-fuente-1823",
+   "escena": "s04",
+   "fecha": "1823",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "la_fuente",
+    "flecha-cargo-lo-depone-1823",
+    "flecha-denuncia-dilapidacion",
+    "acta-la-fuente"
+   ],
+   "ancla_voz": "el general La Fuente, el mismo que lo había depuesto",
+   "fuente": "Q, p. 138, n. 27",
+   "bando": "ambos",
+   "verificar": null
+  },
+  {
+   "id": "h-segundo-1825",
+   "escena": "s05",
+   "fecha": "1825-01",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "contrato-1825",
+    "rotulo-616000-libras"
+   ],
+   "ancla_voz": "se firmó un segundo préstamo, otra vez con Kinder",
+   "fuente": "Q, p. 139",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-robertson-1825",
+   "escena": "s05",
+   "fecha": "1825-01",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "robertson",
+    "flecha-dinero-comision-2",
+    "flecha-negocio-contrata-con-kinder"
+   ],
+   "ancla_voz": "el comerciante John Parish Robertson",
+   "fuente": "Q, p. 139",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-no-entrego",
+   "escena": "s05",
+   "fecha": "1825",
+   "hasta": "1826",
+   "carril": "arriba",
+   "piezas": [
+    "barco-detenido",
+    "acta-kinder-campo-no-entrego"
+   ],
+   "ancla_voz": "Kinder no entregó el dinero convenido",
+   "fuente": "Q, p. 139",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-mitad",
+   "escena": "s05",
+   "fecha": "1825",
+   "hasta": "1826",
+   "carril": "arriba",
+   "piezas": [
+    "cien-monedas",
+    "montones-comisiones-gastos-intereses"
+   ],
+   "ancla_voz": "la otra mitad se fue en comisiones, gastos e intereses cobrados de entrada",
+   "fuente": "Q, p. 139",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-oficiales-bolivar",
+   "escena": "s05",
+   "fecha": "1825",
+   "hasta": "1826",
+   "carril": "abajo",
+   "piezas": [
+    "oficiales_bolivarianos",
+    "flecha-dinero-pagos-exagerados",
+    "bolivar-ansioso"
+   ],
+   "ancla_voz": "pagos exagerados a oficiales del ejército de Bolívar",
+   "fuente": "Q, p. 139",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-bolsa-1825",
+   "escena": "s05",
+   "fecha": "1825-12",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "lista-de-precios-bolsa",
+    "royal-exchange"
+   ],
+   "ancla_voz": "se desplomó la bolsa de Londres",
+   "fuente": "Q, p. 136",
+   "bando": null,
+   "verificar": "[VERIFICAR] cómo se publicaban los precios en 1825 (lista impresa, no pizarrón)"
+  },
+  {
+   "id": "h-impago-1826",
+   "escena": "s05",
+   "fecha": "1826",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "sello-impago-1826",
+    "corte-rojo-carril-afuera"
+   ],
+   "ancla_voz": "el Perú dejó de pagar",
+   "fuente": "Q, pp. 136 y 139; V, p. 11",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-bonos-30",
+   "escena": "s05",
+   "fecha": "1826-03-02",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "bono-precio-30",
+    "olmedo_paredes",
+    "carta-olmedo-paredes"
+   ],
+   "ancla_voz": "sus bonos llegaron a caer a treinta",
+   "fuente": "Q, p. 140, n. 30",
+   "bando": "denuncio",
+   "verificar": null
+  },
+  {
+   "id": "h-noticias-1826",
+   "escena": "s05",
+   "fecha": "1826",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "libro-noticias-secretas-1826",
+    "acta-ulloa"
+   ],
+   "ancla_voz": "treinta libras por cada cien que prometían",
+   "fuente": "Q, p. 61 [INF: la coincidencia del año es nuestra]",
+   "bando": "denuncio",
+   "verificar": null
+  },
+  {
+   "id": "h-diplomaticos",
+   "escena": "s05",
+   "fecha": "1826",
+   "hasta": "1838",
+   "carril": "arriba",
+   "piezas": [
+    "diplomaticos_londres",
+    "flecha-deuda-sueldos-impagos"
+   ],
+   "ancla_voz": "esos diplomáticos terminaron siendo acreedores",
+   "fuente": "Q, p. 140",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-iturregui-1827",
+   "escena": "s05",
+   "fecha": "1827",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "nota-iturregui"
+   ],
+   "ancla_voz": "encontraron la forma de enriquecerse con comisiones y tratos impropios",
+   "fuente": "Q, pp. 140-141, n. 31 y 32",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-deuda-1-8",
+   "escena": "s05",
+   "fecha": "1826",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "pila-afuera-1816000"
+   ],
+   "ancla_voz": "una deuda de cerca de un millón ochocientas mil libras",
+   "fuente": "Q, p. 139",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-bolsa-cerrada",
+   "escena": "s05",
+   "fecha": "1826",
+   "hasta": "1849",
+   "carril": "arriba",
+   "piezas": [
+    "barra-bolsa-cerrada"
+   ],
+   "ancla_voz": "no volvió a abrirse para el Perú hasta fines de los años cuarenta",
+   "fuente": "Q, p. 136",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-pregunta-2",
+   "escena": "s05",
+   "fecha": "fuera",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "pregunta-segunda-mitad"
+   ],
+   "ancla_voz": "¿Con qué iba a pagar el Perú esa deuda, y quién iba a cobrar por arreglarla?",
+   "fuente": "—",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-mar",
+   "escena": "s06",
+   "fecha": "1819",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "franja-de-mar"
+   ],
+   "ancla_voz": "la plata y el oro del país salían por mar",
+   "fuente": "Q, p. 141",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-ricketts",
+   "escena": "s06",
+   "fecha": "1819",
+   "hasta": "1825",
+   "carril": "abajo",
+   "piezas": [
+    "ricketts",
+    "cuenta-de-ricketts",
+    "fragata-britanica",
+    "corbeta-britanica",
+    "bergantin-britanico"
+   ],
+   "ancla_voz": "El cónsul británico en Lima hizo una cuenta",
+   "fuente": "Q, p. 142, n. 33",
+   "bando": null,
+   "verificar": "[VERIFICAR] las banderas de los barcos de guerra británicos de 1819-1825"
+  },
+  {
+   "id": "h-27-millones",
+   "escena": "s06",
+   "fecha": "1819",
+   "hasta": "1825",
+   "carril": "abajo",
+   "piezas": [
+    "cifra-27-millones",
+    "barra-1819-1825",
+    "moneda-peso-dolar"
+   ],
+   "ancla_voz": "veintisiete millones de dólares en plata y oro",
+   "fuente": "Q, p. 142, n. 33; p. 546 (1 peso = 1 dólar)",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-contrabando",
+   "escena": "s06",
+   "fecha": "1819",
+   "hasta": "1825",
+   "carril": "abajo",
+   "piezas": [
+    "contrabandistas",
+    "flecha-denuncia-27-millones"
+   ],
+   "ancla_voz": "una parte salía de contrabando",
+   "fuente": "Q, pp. 141-142",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-plata-pina",
+   "escena": "s06",
+   "fecha": "1824",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "plata-pina",
+    "caja-impuesto-quinta-parte",
+    "hilo-crudo-plata-pina"
+   ],
+   "ancla_voz": "La plata en bruto, la plata piña",
+   "fuente": "Q, p. 129, n. 2; p. 545; Ep. 1 (Q, pp. 84 y 93)",
+   "bando": null,
+   "verificar": "[VERIFICAR] cotejar la definición de plata piña con el guion vigente del Ep. 1"
+  },
+  {
+   "id": "h-mina-comerciante",
+   "escena": "s06",
+   "fecha": "1824",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "mano-comerciante"
+   ],
+   "ancla_voz": "Si el minero se la vendía antes a un comerciante",
+   "fuente": "Q, p. 129, n. 2",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-barco-sin-pagar",
+   "escena": "s06",
+   "fecha": "1824",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "quinta-parte-punteada",
+    "nota-queja-1836"
+   ],
+   "ancla_voz": "salía del país sin pagar nada",
+   "fuente": "Q, p. 141; p. 142, n. 33",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-witt-1825",
+   "escena": "s06",
+   "fecha": "1825-07-04",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "witt",
+    "diario-de-witt"
+   ],
+   "ancla_voz": "Heinrich Witt, lo dejó escrito en su diario",
+   "fuente": "Q, p. 142, n. 33",
+   "bando": null,
+   "verificar": "[VERIFICAR] el barco «Mersey» (heredado del v3)"
+  },
+  {
+   "id": "h-gibbs-1825",
+   "escena": "s06",
+   "fecha": "1825-07-04",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "gibbs",
+    "flecha-flujo-despacho-60000"
+   ],
+   "ancla_voz": "para la casa inglesa Antony Gibbs",
+   "fuente": "Q, p. 142, n. 33",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-arriero",
+   "escena": "s06",
+   "fecha": "1825-07-04",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "arriero-con-mulas",
+    "mapa-arequipa-callao"
+   ],
+   "ancla_voz": "el arriero que había traído plata piña desde Arequipa",
+   "fuente": "Q, p. 142, n. 33",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-piloto",
+   "escena": "s06",
+   "fecha": "1825-07-04",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "piloto-de-espaldas"
+   ],
+   "ancla_voz": "un piloto que se había comprometido a subirla de contrabando",
+   "fuente": "Q, p. 142, n. 33",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-esa-noche",
+   "escena": "s06",
+   "fecha": "1825-07-04",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "muelle-callao-noche",
+    "bote-de-remos",
+    "fragata-de-noche"
+   ],
+   "ancla_voz": "Se hizo esa noche, sin contratiempos",
+   "fuente": "Q, p. 142, n. 33",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-barrere-1831",
+   "escena": "s06",
+   "fecha": "1831-04-04",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "barrere",
+    "informe-de-barrere",
+    "flecha-denuncia-informe-de-1831"
+   ],
+   "ancla_voz": "Según un diplomático francés",
+   "fuente": "Q, pp. 142-143, n. 36",
+   "bando": "denuncio",
+   "verificar": null
+  },
+  {
+   "id": "h-la-fuente-prefecto",
+   "escena": "s06",
+   "fecha": "1828",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "la_fuente-mañoso",
+    "flecha-proteccion-protege-el-contrabando",
+    "flecha-dinero-fortuna-200000",
+    "cadena-mediana",
+    "lentes-oscuros",
+    "reloj-de-oro"
+   ],
+   "ancla_voz": "protegía el contrabando y desvió fondos públicos",
+   "fuente": "Q, pp. 142-143 y n. 36",
+   "bando": "ambos",
+   "verificar": "[VERIFICAR] Quiroz dice «a finales de la década de 1820», sin año: 1828 es una posición aproximada en el riel"
+  },
+  {
+   "id": "h-prefecto",
+   "escena": "s06",
+   "fecha": "1828",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "tira-prefecto"
+   ],
+   "ancla_voz": "El prefecto era la autoridad del gobierno en su departamento",
+   "fuente": "definición nuestra",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-mismo-la-fuente",
+   "escena": "s06",
+   "fecha": "1828",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "marco-partido-la-fuente",
+    "cita-espantosa-dilapidacion"
+   ],
+   "ancla_voz": "era el mismo La Fuente que había acusado a Riva-Agüero",
+   "fuente": "Q, p. 138, n. 27; pp. 142-143",
+   "bando": "ambos",
+   "verificar": null
+  },
+  {
+   "id": "h-aduaneros",
+   "escena": "s06",
+   "fecha": "1828",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "aduaneros",
+    "ley-pena-de-muerte",
+    "flecha-castigo-tachada-rara-vez"
+   ],
+   "ancla_voz": "protegida por las autoridades que debían detenerla",
+   "fuente": "Q, p. 144",
+   "bando": null,
+   "verificar": "[VERIFICAR] la fecha de la norma no está en el libro"
+  },
+  {
+   "id": "h-islas",
+   "escena": "s07",
+   "fecha": "1840",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "islas-guaneras",
+    "aves-guaneras"
+   ],
+   "ancla_voz": "estaba en las islas de la costa: el guano",
+   "fuente": "Q, pp. 164-165",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-experimentos",
+   "escena": "s07",
+   "fecha": "1830",
+   "hasta": "1839",
+   "carril": "abajo",
+   "piezas": [
+    "frasco-n-p",
+    "hueso-y-sangre"
+   ],
+   "ancla_voz": "Unos experimentos de los años treinta",
+   "fuente": "V, p. 18",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-contrato-1840",
+   "escena": "s07",
+   "fecha": "1840-11",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "gamarra",
+    "castilla",
+    "flecha-cargo-ministro-de-hacienda",
+    "contrato-del-guano"
+   ],
+   "ancla_voz": "el presidente Agustín Gamarra y su ministro de Hacienda, Ramón Castilla",
+   "fuente": "Q, p. 165; pp. 134, n. 14, y 160",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-monopolio",
+   "escena": "s07",
+   "fecha": "1840",
+   "hasta": "1849",
+   "carril": "abajo",
+   "piezas": [
+    "barra-monopolio-pactado"
+   ],
+   "ancla_voz": "Por nueve años, una sola sociedad",
+   "fuente": "Q, p. 165",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-socios",
+   "escena": "s07",
+   "fecha": "1840",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "socios_franceses_guano"
+   ],
+   "ancla_voz": "un capitalista peruano y tres franceses",
+   "fuente": "Q, p. 165",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-quiros",
+   "escena": "s07",
+   "fecha": "1822",
+   "hasta": "1825",
+   "carril": "arriba",
+   "piezas": [
+    "quiros",
+    "flecha-negocio-socios-en-londres",
+    "arco-quiros-a-1840",
+    "flecha-contrato-guano-9-anos"
+   ],
+   "ancla_voz": "El peruano había sido socio de Kinder y de Robertson en Londres",
+   "fuente": "Q, p. 154, n. 69; p. 165",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-90000",
+   "escena": "s07",
+   "fecha": "1840-11",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "flecha-dinero-solo-90000",
+    "saco-de-guano"
+   ],
+   "ancla_voz": "la sociedad pagó solo noventa mil pesos",
+   "fuente": "Q, p. 165",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-guerra-bolivia",
+   "escena": "s07",
+   "fecha": "1841",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "marca-guerra-con-bolivia",
+    "corte-rescindido-1841"
+   ],
+   "ancla_voz": "se acercaba una guerra con Bolivia",
+   "fuente": "Q, p. 165; p. 158 [INF: el año]",
+   "bando": null,
+   "verificar": "[VERIFICAR] el año de la guerra no está en la p. 165"
+  },
+  {
+   "id": "h-pickett-1841",
+   "escena": "s07",
+   "fecha": "1841-11-27",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "pickett",
+    "informe-de-pickett",
+    "flecha-ganancia-50"
+   ],
+   "ancla_voz": "Según un diplomático de Estados Unidos, en Inglaterra el guano dejaba",
+   "fuente": "Q, p. 165",
+   "bando": null,
+   "verificar": "[VERIFICAR] el precio por tonelada que cita Pickett (heredado del v3)"
+  },
+  {
+   "id": "h-sobornos",
+   "escena": "s07",
+   "fecha": "1840",
+   "hasta": "1841",
+   "carril": "abajo",
+   "piezas": [
+    "sobre-con-apreton",
+    "cadena-chica",
+    "lentes-oscuros"
+   ],
+   "ancla_voz": "fuentes independientes dan fe de sobornos",
+   "fuente": "Q, p. 165",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-vidal",
+   "escena": "s07",
+   "fecha": "1840",
+   "hasta": "1841",
+   "carril": "abajo",
+   "piezas": [
+    "vidal",
+    "fonseca",
+    "fajo-de-billetes",
+    "flecha-dinero-punteada-soborno-ofrecido"
+   ],
+   "ancla_voz": "El general Francisco de Vidal recordó en sus memorias",
+   "fuente": "Q, p. 165",
+   "bando": "denuncio",
+   "verificar": "[VERIFICAR] el libro no fecha el ofrecimiento; la memoria es de 1855"
+  },
+  {
+   "id": "h-acta-quiros",
+   "escena": "s07",
+   "fecha": "1841",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "acta-quiros",
+    "sello-sin-pena-registrada"
+   ],
+   "ancla_voz": "fue a parar a un antiguo socio del banquero de los préstamos",
+   "fuente": "Q, pp. 154, n. 69; 165; 167",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-consignacion",
+   "escena": "s08",
+   "fecha": "1842",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "esquema-consignatario"
+   ],
+   "ancla_voz": "casas comerciales llamadas consignatarias",
+   "fuente": "Q, p. 166",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-comision-gastos",
+   "escena": "s08",
+   "fecha": "1842",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "papel-comision",
+    "papel-gastos"
+   ],
+   "ancla_voz": "cobraba una comisión y le cargaba al Estado los gastos",
+   "fuente": "Q, p. 166",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-adelanto",
+   "escena": "s08",
+   "fecha": "1842",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "flecha-adelanto"
+   ],
+   "ancla_voz": "préstamos a cuenta del guano que todavía no se había vendido",
+   "fuente": "Q, p. 166",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-uno-por-ciento",
+   "escena": "s08",
+   "fecha": "1842",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "flecha-deuda-adelantos-1-al-mes"
+   ],
+   "ancla_voz": "hasta el uno por ciento de interés al mes",
+   "fuente": "Q, p. 166",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-doce",
+   "escena": "s08",
+   "fecha": "1842",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "barras-12-y-6"
+   ],
+   "ancla_voz": "Son doce al año",
+   "fuente": "Q, pp. 137 y 166 [INF: la cuenta]",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-sobornos-func",
+   "escena": "s08",
+   "fecha": "1842",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "funcionarios",
+    "flecha-dinero-sobornos"
+   ],
+   "ancla_voz": "sobornar a funcionarios de sucesivos gobiernos",
+   "fuente": "Q, p. 166",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-gibbs-1842",
+   "escena": "s08",
+   "fecha": "1842",
+   "hasta": "1861",
+   "carril": "abajo",
+   "piezas": [
+    "gibbs",
+    "flecha-contrato-consignatario-1842-61",
+    "barra-gibbs"
+   ],
+   "ancla_voz": "el consignatario más importante fue la casa Gibbs",
+   "fuente": "Q, p. 167",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-dos-sombreros",
+   "escena": "s08",
+   "fecha": "1846",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "sombreros-vende-y-presta",
+    "nota-investigar-1846"
+   ],
+   "ancla_voz": "llevaba las cuentas, y además era el prestamista de su cliente",
+   "fuente": "Q, pp. 166-168",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-clay-1848",
+   "escena": "s08",
+   "fecha": "1848-01-11",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "clay",
+    "carta-de-clay"
+   ],
+   "ancla_voz": "Un diplomático de Estados Unidos contó cómo fue uno de esos préstamos",
+   "fuente": "Q, p. 167, n. 105",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-cuarta-parte",
+   "escena": "s08",
+   "fecha": "1848-01-11",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "barra-100-pesos-de-guano"
+   ],
+   "ancla_voz": "una cuarta parte de lo que dejaba su guano",
+   "fuente": "Q, p. 167, n. 105",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-quinta-parte",
+   "escena": "s08",
+   "fecha": "1848-01-11",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "papeles-de-deuda",
+    "barra-25-a-5"
+   ],
+   "ancla_voz": "alrededor de la quinta parte de lo que decían",
+   "fuente": "Q, p. 167, n. 105",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-vizcarra",
+   "escena": "s08",
+   "fecha": "1840",
+   "hasta": "1849",
+   "carril": "abajo",
+   "piezas": [
+    "ficha-vizcarra",
+    "cifra-5-5-millones"
+   ],
+   "ancla_voz": "unos cinco millones y medio de pesos",
+   "fuente": "V, p. 23",
+   "bando": null,
+   "verificar": "[VERIFICAR] la conversión a soles de esa cifra (heredado del v3)"
+  },
+  {
+   "id": "h-decreto-1842",
+   "escena": "s09",
+   "fecha": "1842-01",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "decreto-1842-tachado"
+   ],
+   "ancla_voz": "había que arreglar la deuda vieja",
+   "fuente": "V, p. 22, n. 22",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-comisionados-1848",
+   "escena": "s09",
+   "fecha": "1848-12",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "castilla-presidente",
+    "osma",
+    "barreda",
+    "rivero",
+    "flecha-cargo-comisionado-1848"
+   ],
+   "ancla_voz": "se lo encargó a dos comisionados peruanos",
+   "fuente": "Q, p. 178",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-arreglo-1849",
+   "escena": "s09",
+   "fecha": "1849-01-31",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "costura-ocre",
+    "ficha-londres-31-enero-1849"
+   ],
+   "ancla_voz": "El acuerdo se firmó en enero de mil ochocientos cuarenta y nueve",
+   "fuente": "V, p. 26 y n. 40",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-canje",
+   "escena": "s09",
+   "fecha": "1849-01-31",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "bonos-viejos",
+    "bonos-nuevos-activos"
+   ],
+   "ancla_voz": "se cambiaron por bonos nuevos",
+   "fuente": "Q, pp. 178-179; V, p. 11 y tabla 1, p. 13",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-intereses",
+   "escena": "s09",
+   "fecha": "1826",
+   "hasta": "1849",
+   "carril": "arriba",
+   "piezas": [
+    "bonos-intereses-atrasados"
+   ],
+   "ancla_voz": "también se les dio su bono",
+   "fuente": "V, p. 11 y tabla 1, p. 13; Q, p. 179",
+   "bando": null,
+   "verificar": "[VERIFICAR] la deuda reconocida: V dice 25 % de intereses perdonados y Q, p. 179, «recalculados a 65 por ciento» (heredado del v3)"
+  },
+  {
+   "id": "h-doble",
+   "escena": "s09",
+   "fecha": "1849",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "pila-3613800",
+    "contorno-1816000"
+   ],
+   "ancla_voz": "casi el doble de lo prestado",
+   "fuente": "V, tabla 1, p. 13 [INF: 3 613 800 / 1 816 000 = 1,99]",
+   "bando": null,
+   "verificar": "[VERIFICAR] la conversión a soles de 1849 (heredado del v3)"
+  },
+  {
+   "id": "h-mitad-guano",
+   "escena": "s09",
+   "fecha": "1849",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "bonistas",
+    "flecha-flujo-mitad-del-guano"
+   ],
+   "ancla_voz": "la mitad de lo que dejara el guano vendido en Gran Bretaña",
+   "fuente": "V, p. 26 y n. 40",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-gibbs-medio",
+   "escena": "s09",
+   "fecha": "1848-12",
+   "hasta": "1849-01",
+   "carril": "arriba",
+   "piezas": [
+    "mano-tendida",
+    "flecha-dinero-punteada-piden-0-5",
+    "papel-solo-si-se-justifica"
+   ],
+   "ancla_voz": "le pidieron para ellos una comisión de medio por ciento",
+   "fuente": "Q, p. 178 y n. 136",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-murrieta-1849",
+   "escena": "s09",
+   "fecha": "1849-01",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "murrieta",
+    "flecha-contrato-elige-a-murrieta"
+   ],
+   "ancla_voz": "Terminaron eligiendo a otra casa",
+   "fuente": "Q, p. 178",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-premio",
+   "escena": "s09",
+   "fecha": "1849-01",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "flecha-dinero-premio-no-revelado",
+    "puros-x2",
+    "sobre-con-apreton"
+   ],
+   "ancla_voz": "un premio no revelado para ellos",
+   "fuente": "Q, p. 179",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-comision-bonos",
+   "escena": "s09",
+   "fecha": "1849",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "cadena-chica",
+    "lentes-oscuros",
+    "recorte-mendiburu-1871",
+    "acta-osma-barreda"
+   ],
+   "ancla_voz": "más que duplicaron esa ganancia en poco tiempo",
+   "fuente": "Q, p. 179 y n. 138",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-quiroz-cuenta",
+   "escena": "s09",
+   "fecha": "fuera",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "medallon-quiroz"
+   ],
+   "ancla_voz": "la cuenta que sacó Alfonso Quiroz",
+   "fuente": "—",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-cuenta-colonia",
+   "escena": "s09",
+   "fecha": "1810",
+   "hasta": "1820",
+   "carril": "abajo",
+   "piezas": [
+    "barra-41",
+    "hilo-crudo-cuadro-de-quiroz"
+   ],
+   "ancla_voz": "unos cuatro de cada diez pesos del gasto",
+   "fuente": "Q, p. 551, cuadro A.7",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-cuenta-independencia",
+   "escena": "s09",
+   "fecha": "1821",
+   "hasta": "1829",
+   "carril": "abajo",
+   "piezas": [
+    "barra-139"
+   ],
+   "ancla_voz": "equivalía a casi catorce",
+   "fuente": "Q, p. 551, cuadro A.7",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-indirectos",
+   "escena": "s09",
+   "fecha": "1821",
+   "hasta": "1829",
+   "carril": "abajo",
+   "piezas": [
+    "rotulo-costos-indirectos"
+   ],
+   "ancla_voz": "el contrabando y la inversión que no llegó",
+   "fuente": "Q, pp. 545-546",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-kinder-sello",
+   "escena": "s09",
+   "fecha": "1826-05-15",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "flecha-denuncia-no-devuelve-los-bonos",
+    "flecha-castigo-tachada-no-lo-llevan-a-juicio",
+    "sello-kinder-sin-pena-registrada"
+   ],
+   "ancla_voz": "un juicio en Inglaterra",
+   "fuente": "Q, p. 140, n. 30",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-comisionados-sello",
+   "escena": "s09",
+   "fecha": "1849",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "sello-comisionados-sin-pena-registrada"
+   ],
+   "ancla_voz": "por la sospecha de que ellos mismos se habían beneficiado con el canje",
+   "fuente": "Q, p. 179",
+   "bando": "investigado",
+   "verificar": null
+  },
+  {
+   "id": "h-la-fuente-1831",
+   "escena": "s09",
+   "fecha": "1831-04",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "sello-destituido-1831",
+    "flecha-castigo-destituido-1831"
+   ],
+   "ancla_voz": "lo sacaron de la vicepresidencia",
+   "fuente": "Q, p. 153",
+   "bando": "ambos",
+   "verificar": null
+  },
+  {
+   "id": "h-peculado",
+   "escena": "s09",
+   "fecha": "1831-04",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "tira-peculado"
+   ],
+   "ancla_voz": "Peculado es robar los fondos públicos que uno tiene a su cargo",
+   "fuente": "definición nuestra",
+   "bando": null,
+   "verificar": "[VERIFICAR] por confirmar en el DLE (heredado del v3)"
+  },
+  {
+   "id": "h-la-fuente-1843",
+   "escena": "s09",
+   "fecha": "1843",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "sello-ministro-de-hacienda-1843"
+   ],
+   "ancla_voz": "llegó a ministro de Hacienda",
+   "fuente": "Q, p. 158",
+   "bando": "ambos",
+   "verificar": null
+  },
+  {
+   "id": "h-la-mar-1827",
+   "escena": "s09",
+   "fecha": "1827",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "la_mar",
+    "hacienda-ocucaje",
+    "acta-la-mar",
+    "sello-devolvio-la-hacienda"
+   ],
+   "ancla_voz": "José de La Mar devolvió a su legítimo dueño la hacienda",
+   "fuente": "Q, p. 146 y n. 48",
+   "bando": "denuncio",
+   "verificar": "[VERIFICAR] 1827 es el año en que fue elegido presidente; el libro no fecha el premio ni la devolución («pronto la devolvió»)"
+  },
+  {
+   "id": "h-arreglado",
+   "escena": "s09",
+   "fecha": "1849",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "sello-arreglado-1849"
+   ],
+   "ancla_voz": "Londres quedó arreglado",
+   "fuente": "V, p. 26",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-reclamos-grises",
+   "escena": "s09",
+   "fecha": "1821",
+   "hasta": "1849",
+   "carril": "abajo",
+   "piezas": [
+    "papeles-reclamo",
+    "pila-adentro"
+   ],
+   "ancla_voz": "Eran reclamos que casi no valían nada",
+   "fuente": "Q, pp. 169-170",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-ley-1850",
+   "escena": "s09",
+   "fecha": "1850-03-16",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "ley-16-marzo-1850",
+    "tarjeta-proximo-1850"
+   ],
+   "ancla_voz": "una ley mandó pagarlos",
+   "fuente": "Q, p. 170 y n. 111",
+   "bando": null,
+   "verificar": null
+  }
+ ],
+ "mascotas": [
+  {
+   "id": "M1",
+   "escena": "s00",
+   "quien": "gato",
+   "escalon": 1,
+   "despues_de": "¿Cómo nace endeudado un país que acaba de liberarse?",
+   "funcion": "relaja",
+   "que_hace": "roba una moneda de las veinticinco apartadas y la esconde bajo la chistera"
+  },
+  {
+   "id": "M2",
+   "escena": "s01",
+   "quien": "cuervo",
+   "escalon": 1,
+   "despues_de": "quién se llevó qué, y qué le pasó",
+   "funcion": "mantiene",
+   "que_hace": "se posa en la marca de 1821 y se lleva la galleta del plato"
+  },
+  {
+   "id": "M3",
+   "escena": "s04",
+   "quien": "gato y cuervo",
+   "escalon": 1,
+   "despues_de": "impropios e incompatibles con su misión",
+   "funcion": "relaja",
+   "que_hace": "el gato se lleva la pluma del tintero del banquero; el cuervo lo mira"
+  },
+  {
+   "id": "M4",
+   "escena": "s05",
+   "quien": "gato",
+   "escalon": 2,
+   "despues_de": "comisiones, gastos e intereses cobrados de entrada",
+   "funcion": "potencia",
+   "que_hace": "ve irse la mitad de las monedas y esconde la suya detrás de la espalda"
+  },
+  {
+   "id": "M5",
+   "escena": "s05",
+   "quien": "cuervo",
+   "escalon": 2,
+   "despues_de": "sus bonos llegaron a caer a treinta",
+   "funcion": "potencia",
+   "que_hace": "se le cae la galleta del pico"
+  },
+  {
+   "id": "M6",
+   "escena": "s06",
+   "quien": "gato",
+   "escalon": 2,
+   "despues_de": "una parte salía de contrabando",
+   "funcion": "relaja y potencia",
+   "que_hace": "cuenta las barras que suben al barco; la red del bote se lleva su pescado"
+  },
+  {
+   "id": "M7",
+   "escena": "s07",
+   "quien": "gato",
+   "escalon": 2,
+   "despues_de": "al menos cincuenta por ciento",
+   "funcion": "potencia",
+   "que_hace": "la sorpresa sobre fondo ocre, 1,4 s, corte seco"
+  },
+  {
+   "id": "M8",
+   "escena": "s08",
+   "quien": "cuervo",
+   "escalon": 2,
+   "despues_de": "papel que valía unos cinco",
+   "funcion": "potencia",
+   "que_hace": "entrega su moneda en la ventanilla y recibe un papel"
+  },
+  {
+   "id": "M9",
+   "escena": "s09",
+   "quien": "gato y cuervo",
+   "escalon": 3,
+   "despues_de": "más que duplicaron esa ganancia en poco tiempo",
+   "funcion": "potencia",
+   "que_hace": "el gato pisa su chistera; el cuervo se tapa la cara con un ala"
+  },
+  {
+   "id": "M10",
+   "escena": "s09",
+   "quien": "gato y cuervo",
+   "escalon": 3,
+   "despues_de": "llegó a ministro de Hacienda",
+   "funcion": "potencia",
+   "que_hace": "el gato cae tieso hacia atrás; el cuervo le sube la mandíbula con el pico"
+  }
+ ]
+}

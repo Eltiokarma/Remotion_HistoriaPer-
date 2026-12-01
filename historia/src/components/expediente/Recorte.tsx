@@ -3,6 +3,7 @@ import { Img, staticFile } from 'remotion';
 import { asienta, clamp, mix, tramo } from '../../direction/anim';
 import { azar } from '../../direction/azar';
 import { fuente } from '../../estilo/fuentes';
+import { ALTURA, sombraSilueta } from './sombras';
 
 /**
  * Recortes que levitan, estilo Vox (DIRECCION_EXPEDIENTE §11): piezas en semitono con borde blanco de tijera que entran
@@ -197,7 +198,7 @@ export const Pegado: React.FC<{ src: string; t: number; en: number; padre: numbe
   const w = ancho * padre;
   return (
     <div style={{ position: 'absolute', left: x * padre, top: y * padre, width: w, transform: `translate(-50%, -50%) rotate(${rot + (1 - k) * 10}deg) scale(${s})`, opacity: clamp(k * 3),
-      filter: `drop-shadow(${mix(18, 2, k)}px ${mix(26, 4, k)}px ${mix(14, 3, k)}px rgba(0,0,0,.45))` }}>
+      filter: sombraSilueta(mix(40, ALTURA.recorte, k)) }}>
       <Img src={staticFile(src)} style={{ width: '100%', display: 'block' }} />
     </div>
   );

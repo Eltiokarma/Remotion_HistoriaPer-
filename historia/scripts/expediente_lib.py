@@ -334,3 +334,154 @@ def volver(ex, en, id, zona, dura=1.3, cuanto=0.9):
     wx, wy = a_mundo(x, y)
     toma0 = {"en": round(en, 2), "dura": 0.034, "x": round(wx + CELDA * ex.celda, 1), "y": round(wy, 1), "escala": esc, "peso": "natural"}
     return [toma0, cam_corcho(en + 0.08, ex.celda, zona[0], zona[1], zona[2], dura, "solemne")]
+
+
+# ══ Dirección v2 (DIRECCION_EXPEDIENTE §17, 2026-12-01): línea de tiempo y «nada entra antes de ser nombrado» ══════════
+#
+# Estas funciones no dependen del `Expediente` de arriba (el corcho de 1920 × 1080 del A3): sirven a cualquier constructor.
+# La forma de `linea.json` está en `src/components/expediente/Linea.tsx` (esquema zod); aquí va el mismo cálculo de
+# posiciones, para que el constructor de un episodio y el componente pongan cada hito en el mismo px.
+import difflib
+import json
+import re
+import unicodedata
+
+
+class AnclaError(Exception):
+    """Una pieza entra antes de que la voz la nombre, o su ancla no está en la narración."""
+
+
+def leer_linea(ruta):
+    """Lee y comprueba un `linea.json` (§17.2). Devuelve el dict. Falla si la forma no es la del esquema."""
+    with open(ruta, encoding="utf-8") as f:
+        linea = json.load(f)
+    for campo in ("desde", "hasta", "px_por_ano", "tramos", "hitos"):
+        if campo not in linea:
+            raise ValueError(f"{ruta}: falta «{campo}»")
+    ids = set()
+    for h in linea["hitos"]:
+        for campo in ("id", "fecha", "hasta", "carril", "piezas", "ancla_voz", "fuente"):
+            if campo not in h:
+                raise ValueError(f"{ruta}: al hito {h.get('id', '?')} le falta «{campo}»")
+        if h["id"] in ids:
+            raise ValueError(f"{ruta}: hito repetido, {h['id']}")
+        ids.add(h["id"])
+        if not re.fullmatch(r"\d{4}(-\d{2})?(-\d{2})?", h["fecha"]):
+            raise ValueError(f"{ruta}: fecha mal escrita en {h['id']}: {h['fecha']}")
+        if h["carril"] not in ("arriba", "abajo"):
+            raise ValueError(f"{ruta}: carril de {h['id']}: arriba | abajo")
+        a = ano_de(h["fecha"])
+        if not linea["desde"] <= a <= linea["hasta"] or (h["hasta"] is not None and not a <= h["hasta"] <= linea["hasta"]):
+            raise ValueError(f"{ruta}: {h['id']} cae fuera de la línea ({linea['desde']}–{linea['hasta']})")
+    return linea
+
+
+def ano_de(fecha):
+    """«1760-10» → 1760,75; «1758» → 1758."""
+    p = [int(x) for x in fecha.split("-")]
+    return p[0] + ((p[1] - 1) / 12 if len(p) > 1 else 0)
+
+
+def segmentos_de(linea):
+    """La línea partida en segmentos de escala constante: [(desde, hasta, px_por_ano, x0)] (como `segmentosDe` en Linea.tsx)."""
+    cortes = {linea["desde"], linea["hasta"]}
+    for t in linea["tramos"]:
+        cortes.add(min(max(t["desde"], linea["desde"]), linea["hasta"]))
+        cortes.add(min(max(t["hasta"], linea["desde"]), linea["hasta"]))
+    anos = sorted(cortes)
+    segs, x = [], 0.0
+    for a, b in zip(anos, anos[1:]):
+        tr = next((t for t in linea["tramos"] if t["desde"] <= a and t["hasta"] >= b), None)
+        ppa = (tr or {}).get("px_por_ano", linea["px_por_ano"])
+        segs.append((a, b, ppa, x))
+        x += (b - a) * ppa
+    return segs
+
+
+def x_de_ano(linea, ano):
+    """x del mundo (px desde `linea.desde`) de un año."""
+    segs = segmentos_de(linea)
+    a, b, ppa, x0 = next((s for s in segs if ano <= s[1]), segs[-1])
+    return x0 + (ano - a) * ppa
+
+
+def hitos_por_verificar(linea):
+    """Hitos sin fuente o marcados `verificar`: no entran a un render final (§17.2)."""
+    return [h for h in linea["hitos"] if not h.get("fuente", "").strip() or h.get("verificar")]
+
+
+def _norma(s):
+    s = unicodedata.normalize("NFD", s.lower())
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9ñ ]+", " ", s).split()
+
+
+def tiempo_de_ancla(ancla, frases, palabras=None):
+    """Segundo (de la toma) en que la voz empieza a decir `ancla`.
+
+    `frases`: las de `narracion_tiempos.json` de la escena ([{texto, desde, hasta}]): el texto es el del guion.
+    `palabras`: opcional, marcas por palabra de whisper ([{p, d, h}]). Con ellas, el tiempo es el de la primera palabra
+    del ancla (método «palabra»); sin ellas, o si whisper la oyó de otra forma, se reparte la frase por letras (método
+    «proporcional», con un error de unas décimas). Devuelve (segundo, método, texto de la frase). Falla si el ancla no
+    está en ninguna frase: un ancla tiene que ser texto EXACTO de la narración.
+    """
+    na = " ".join(_norma(ancla))
+    for f in frases:
+        nf = " ".join(_norma(f["texto"]))
+        i = (" " + nf + " ").find(" " + na + " ")
+        if i < 0:
+            continue
+        r = i / max(1, len(nf))
+        aprox = f["desde"] + r * (f["hasta"] - f["desde"])
+        if palabras:
+            primera = _norma(ancla)[0]
+            cerca = [w for w in palabras if f["desde"] - 0.4 <= w["d"] <= f["hasta"] + 0.2]
+            buenas = [w for w in cerca if _norma(w["p"]) and difflib.SequenceMatcher(None, _norma(w["p"])[0], primera).ratio() >= 0.8]
+            if buenas:
+                w = min(buenas, key=lambda w: abs(w["d"] - aprox))
+                if abs(w["d"] - aprox) <= 1.5:
+                    return w["d"], "palabra", f["texto"]
+        return round(aprox, 2), "proporcional", f["texto"]
+    raise AnclaError(f"el ancla «{ancla}» no está en la narración de esa escena (tiene que ser texto exacto)")
+
+
+def resolver_anclas(piezas, a_video, tolerancia=0.5, margen=0.04):
+    """La regla «nada entra antes de ser nombrado» (§17.3). Devuelve {id: en} y la lista de avisos; falla con `AnclaError`.
+
+    `piezas`: [{id, ancla: segundo del video en que la voz la nombra (o None si es previa), desfase?, en?, previa?,
+    tarde_motivo?}]. `a_video` no se usa si `ancla` ya viene en segundos del video (se deja por si el constructor pasa
+    segundos de la toma: entonces es la función que los convierte).
+
+    - Sin `en`: entra en `ancla + desfase` (desfase por defecto 0,1 s; tiene que estar entre 0 y `tolerancia`).
+    - Con `en` (puesto a mano): se comprueba. Si cae antes del ancla (con `margen` de un cuadro), ERROR: no se construye.
+      Si cae más de `tolerancia` después, aviso, salvo que declare `tarde_motivo` (una pieza que espera a que termine la frase).
+    - `previa`: la pieza es de una escena anterior (ya fue nombrada): entra en `en` o está desde antes (−1). Tiene que decir
+      en qué escena se nombró.
+    """
+    en, avisos, errores = {}, [], []
+    for p in piezas:
+        pid = p["id"]
+        if p.get("previa"):
+            en[pid] = p.get("en", -1)
+            continue
+        if p.get("ancla") is None:
+            errores.append(f"{pid}: no tiene ancla de voz ni está marcada como previa")
+            continue
+        t0 = a_video(p["ancla"]) if a_video else p["ancla"]
+        if "en" in p and p["en"] is not None:
+            e = p["en"]
+            if e < t0 - margen:
+                errores.append(f"{pid}: entra en {e:.2f} s y la voz la nombra en {t0:.2f} s ({t0 - e:.2f} s antes)")
+            elif e > t0 + tolerancia and not p.get("tarde_motivo"):
+                avisos.append(f"{pid}: entra {e - t0:.2f} s después de ser nombrada (más de {tolerancia} s) y no dice por qué")
+        else:
+            d = p.get("desfase", 0.1)
+            if d < 0:
+                errores.append(f"{pid}: desfase negativo ({d}): entraría antes de ser nombrada")
+            elif d > tolerancia and not p.get("tarde_motivo"):
+                avisos.append(f"{pid}: desfase de {d} s (más de {tolerancia} s) sin motivo")
+            e = t0 + d
+        en[pid] = round(e, 3)
+    if errores:
+        raise AnclaError("Nada entra antes de ser nombrado (DIRECCION_EXPEDIENTE §17.3):\n  - " + "\n  - ".join(errores))
+    return en, avisos

@@ -1,0 +1,133 @@
+{
+ "almagre": "#7B2D18",
+ "anil": "#3E5C9E",
+ "gris": {
+  "almagre": "#464646",
+  "anil": "#5E5E5E"
+ },
+ "entre_bandos": {
+  "contraste": 1.45,
+  "oklab": 0.22
+ },
+ "cvd": {
+  "protan": {
+   "almagre": "#433B15",
+   "anil": "#3F63A1",
+   "oklab": 0.222,
+   "contraste": 1.87
+  },
+  "deutan": {
+   "almagre": "#564D15",
+   "anil": "#325A9D",
+   "oklab": 0.198,
+   "contraste": 1.25
+  },
+  "tritan": {
+   "almagre": "#881A29",
+   "anil": "#006B75",
+   "oklab": 0.237,
+   "contraste": 1.51
+  }
+ },
+ "contra": {
+  "papel de la foto": {
+   "hex": "#f3eee3",
+   "almagre": {
+    "contraste": 8.14,
+    "oklab": 0.553
+   },
+   "anil": {
+    "contraste": 5.62,
+    "oklab": 0.483
+   }
+  },
+  "corcho del mosaico (medio)": {
+   "hex": "#99673f",
+   "almagre": {
+    "contraste": 1.96,
+    "oklab": 0.158
+   },
+   "anil": {
+    "contraste": 1.35,
+    "oklab": 0.206
+   }
+  },
+  "letra de la pestaña (papel)": {
+   "hex": "#f6f0e2",
+   "almagre": {
+    "contraste": 8.28,
+    "oklab": 0.558
+   },
+   "anil": {
+    "contraste": 5.72,
+    "oklab": 0.489
+   }
+  },
+  "rojo del corrector y del dinero": {
+   "hex": "#b3261e",
+   "almagre": {
+    "contraste": 1.44,
+    "oklab": 0.115
+   },
+   "anil": {
+    "contraste": 1.01,
+    "oklab": 0.259
+   }
+  },
+  "ultramar del gato": {
+   "hex": "#1b2a8a",
+   "almagre": {
+    "contraste": 1.28,
+    "oklab": 0.252
+   },
+   "anil": {
+    "contraste": 1.85,
+    "oklab": 0.146
+   }
+  },
+  "azul de Prusia (flecha de cargo)": {
+   "hex": "#2c4a73",
+   "almagre": {
+    "contraste": 1.05,
+    "oklab": 0.18
+   },
+   "anil": {
+    "contraste": 1.38,
+    "oklab": 0.086
+   }
+  },
+  "vino (flecha de despojo)": {
+   "hex": "#5a1f38",
+   "almagre": {
+    "contraste": 1.32,
+    "oklab": 0.1
+   },
+   "anil": {
+    "contraste": 1.91,
+    "oklab": 0.209
+   }
+  },
+  "siena (flecha de parentesco)": {
+   "hex": "#7a4a1c",
+   "almagre": {
+    "contraste": 1.27,
+    "oklab": 0.07
+   },
+   "anil": {
+    "contraste": 1.14,
+    "oklab": 0.199
+   }
+  },
+  "marrón de las piezas (chinche, lacre)": {
+   "hex": "#6e3b22",
+   "almagre": {
+    "contraste": 1.04,
+    "oklab": 0.037
+   },
+   "anil": {
+    "contraste": 1.4,
+    "oklab": 0.197
+   }
+  }
+ }
+}

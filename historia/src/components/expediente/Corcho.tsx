@@ -4,6 +4,7 @@ import { asienta, clamp, mix, tramo } from '../../direction/anim';
 import type { Peso } from '../../direction/easings';
 import { fuente } from '../../estilo/fuentes';
 import { compartido } from '../../estilo/recursos';
+import { ALTURA, sombraSilueta } from './sombras';
 
 /**
  * El corcho de la evidencia (DIRECCION_EXPEDIENTE §1): tablero, chinches, hilo y piezas clavadas. Todo en coordenadas
@@ -120,7 +121,7 @@ export const Chinche: React.FC<{ x: number; y: number; color?: ColorChinche; tam
   const w = tam, h = tam * 1.19;
   return (
     <div style={{ position: 'absolute', left: x - w * 0.18, top: y - h * 0.92, width: w, height: h, opacity: clamp(k * 2.5),
-      transform: `scale(${s})`, transformOrigin: '18% 92%', filter: `drop-shadow(${3 + 8 * (1 - k)}px ${4 + 10 * (1 - k)}px ${2 + 6 * (1 - k)}px rgba(0,0,0,${0.45 - 0.2 * (1 - k)}))` }}>
+      transform: `scale(${s})`, transformOrigin: '18% 92%', filter: sombraSilueta(mix(24, ALTURA.chinche, k)) }}>
       <Img src={compartido(RUTAS_EXPEDIENTE.chinche(color))} style={{ width: '100%', height: '100%', display: 'block' }} />
     </div>
   );
@@ -209,7 +210,8 @@ export const Pieza: React.FC<{
   if (k <= 0) return null;
   const s = mix(1.35, 1, k);
   const giro = rot + (1 - k) * 7 + (cae === undefined ? 0 : asienta(t, cae, 1.4, 16, 8));
-  const sombra = `drop-shadow(${mix(26, 3, k)}px ${mix(40, 6, k)}px ${mix(30, 5, k)}px rgba(0,0,0,${mix(0.25, 0.5, k)}))`;
+  // una sola luz (sombras.ts): al caer, la sombra está lejos y blanda; al apoyarse, corta y con contacto
+  const sombra = sombraSilueta(mix(60, ALTURA.foto, k));
   const clava = cae === undefined ? undefined : cae + 0.12;
   return (
     <div style={{ position: 'absolute', left: x, top: y, width: 0, height: 0 }}>

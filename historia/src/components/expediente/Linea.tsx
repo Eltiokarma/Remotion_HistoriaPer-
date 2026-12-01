@@ -1,0 +1,329 @@
+import { z } from 'zod';
+import { asienta, clamp, mix, tramo } from '../../direction/anim';
+import { fuente } from '../../estilo/fuentes';
+import { BANDOS } from './Bandos';
+import { vistaDe, type Camara } from './Camara3D';
+import { TINTA } from './Corcho';
+import { sombraCaja } from './sombras';
+
+/**
+ * La línea de tiempo del expediente (DIRECCION_EXPEDIENTE §17.2): la columna del video. Fuente única de fechas:
+ * `videos/<ep>/linea.json`, con este esquema. Dos presencias de la misma línea:
+ *
+ *  - `RielMundo`: la cinta dentro del corcho. Décadas y años, hitos que cuelgan arriba y abajo de su fecha, barras de
+ *    duración. La cámara viaja por ella.
+ *  - `RielCuadro`: la tira fina al pie del cuadro cuando la cámara sale a una foto, un mapa o una escena, con el cursor
+ *    en el año del que se habla.
+ *
+ * Las dos leen el mismo `linea.json` con `xDeFecha()`; ninguna fecha se escribe en un componente.
+ */
+
+// --- esquema ------------------------------------------------------------------------------------------------
+
+export const esquemaTramo = z.object({
+  id: z.string(),
+  desde: z.number(),
+  hasta: z.number(),
+  titulo: z.string(),
+  /** Extensión (muestra 20, propuesta): escala propia del tramo. Los siglos quietos se comprimen y los años densos se abren. */
+  px_por_ano: z.number().positive().optional(),
+});
+
+export const esquemaHito = z.object({
+  id: z.string(),
+  /** Año («1758»), año y mes («1760-10») o el primer año de una década («1560» con `precision: "decada"`). */
+  fecha: z.string().regex(/^\d{4}(-\d{2})?(-\d{2})?$/),
+  /** Año en que termina, si es una duración (un cargo de 1761 a 1776): se dibuja como barra, no como punto. */
+  hasta: z.number().nullable(),
+  carril: z.enum(['arriba', 'abajo']),
+  /** Ids de las piezas del corcho que cuelgan de este hito (los del reparto o los de la escena). */
+  piezas: z.array(z.string()),
+  /** Frase EXACTA de la narración que lo nombra: ninguna pieza del hito entra antes (§17.3). */
+  ancla_voz: z.string(),
+  /** Página del libro. Sin fuente, el hito lleva `verificar` y no entra a un render final. */
+  fuente: z.string(),
+  // --- extensiones de la muestra 20 (propuestas; todas opcionales) ---
+  /** Lo que dice la etiqueta, corto (pasa por el escribano). */
+  rotulo: z.string().optional(),
+  precision: z.enum(['ano', 'decada', 'aprox']).optional(),
+  /** Texto de la barra de duración (si `hasta` no es null). */
+  barra: z.string().optional(),
+  /** Bando del hito, del reparto y solo con respaldo del libro (§17.4): tiñe la barra y el filete de la etiqueta. */
+  bando: z.enum(['investigado', 'denuncio', 'doble']).optional(),
+  /** Escena donde la voz ya lo nombró (el hito es de una escena anterior y ya está en el tablero). */
+  previa: z.string().optional(),
+  /** Motivo por el que no puede ir a un render final (fecha dudosa, falta la página). */
+  verificar: z.string().optional(),
+});
+
+export const esquemaLinea = z.object({
+  desde: z.number(),
+  hasta: z.number(),
+  px_por_ano: z.number().positive(),
+  tramos: z.array(esquemaTramo),
+  hitos: z.array(esquemaHito),
+});
+
+export type Linea = z.infer<typeof esquemaLinea>;
+export type Hito = z.infer<typeof esquemaHito>;
+export type Tramo = z.infer<typeof esquemaTramo>;
+
+// --- fechas y posiciones ------------------------------------------------------------------------------------
+
+/** «1760-10» → 1760,75 (el mes cuenta); «1758» → 1758. */
+export const anoDe = (fecha: string): number => {
+  const [a, m] = fecha.split('-').map(Number);
+  return a + (m ? (m - 1) / 12 : 0);
+};
+
+type Segmento = { desde: number; hasta: number; ppa: number; x0: number; tramo?: Tramo };
+
+/** La línea partida en segmentos de escala constante (los tramos con escala propia y los huecos entre ellos). */
+export const segmentosDe = (linea: Linea): Segmento[] => {
+  const cortes = new Set<number>([linea.desde, linea.hasta]);
+  for (const t of linea.tramos) { cortes.add(clamp(t.desde, linea.desde, linea.hasta)); cortes.add(clamp(t.hasta, linea.desde, linea.hasta)); }
+  const años = [...cortes].sort((a, b) => a - b);
+  const segs: Segmento[] = [];
+  let x = 0;
+  for (let i = 0; i < años.length - 1; i++) {
+    const tr = linea.tramos.find((t) => t.desde <= años[i] && t.hasta >= años[i + 1]);
+    const ppa = tr?.px_por_ano ?? linea.px_por_ano;
+    segs.push({ desde: años[i], hasta: años[i + 1], ppa, x0: x, tramo: tr });
+    x += (años[i + 1] - años[i]) * ppa;
+  }
+  return segs;
+};
+
+/** x del mundo (px, desde 0 en `linea.desde`) de un año. Fuera del rango, sigue con la escala del extremo. */
+export const xDeAno = (linea: Linea, ano: number): number => {
+  const segs = segmentosDe(linea);
+  const s = segs.find((g) => ano <= g.hasta) ?? segs[segs.length - 1];
+  return s.x0 + (ano - s.desde) * s.ppa;
+};
+export const xDeFecha = (linea: Linea, fecha: string): number => xDeAno(linea, anoDe(fecha));
+
+/** El año que cae en una x del mundo (la inversa: para el cursor que sigue a la cámara). */
+export const anoDeX = (linea: Linea, x: number): number => {
+  const segs = segmentosDe(linea);
+  const s = segs.find((g) => x <= g.x0 + (g.hasta - g.desde) * g.ppa) ?? segs[segs.length - 1];
+  return clamp(s.desde + (x - s.x0) / s.ppa, linea.desde, linea.hasta);
+};
+
+export const anchoDe = (linea: Linea): number => xDeAno(linea, linea.hasta);
+
+/** Cómo se escribe la fecha de un hito en su etiqueta. */
+export const fechaEscrita = (h: Hito): string => {
+  const a = h.fecha.slice(0, 4);
+  if (h.precision === 'decada') return `DÉCADA DE ${a}`;
+  if (h.precision === 'aprox') return `HACIA ${a}`;
+  return h.hasta ? `${a}-${h.hasta}` : a;
+};
+
+/** Hitos que no pueden ir a un render final: sin fuente o marcados `verificar` (§17.2). */
+export const hitosPorVerificar = (linea: Linea): Hito[] => linea.hitos.filter((h) => !h.fuente.trim() || h.verificar);
+
+// --- riel en el mundo ---------------------------------------------------------------------------------------
+
+const PAPEL = '#ebe2cf';
+const OCRE_OSCURO = '#6b5332';
+/** Alto de la cinta, px del mundo. */
+export const ALTO_RIEL = 62;
+/** A qué distancia del eje cuelga la etiqueta de un hito (centro de la etiqueta). */
+const CUELGA = 118;
+
+export type EstadoHito = {
+  /** Segundo en que entra su etiqueta (undefined: todavía no se nombró y no se dibuja; -1: ya estaba). */
+  en?: number;
+  /** Para una barra: año hasta donde está dibujada en este cuadro (crece con la voz o con el viaje). */
+  barraHasta?: number;
+  /** 0–1: encendido (el hito del que se habla). Los demás quedan a media tinta. */
+  foco?: number;
+};
+
+/**
+ * La cinta de la línea de tiempo, clavada en el corcho con su eje en `y`. Solo dibuja lo que toca la cámara.
+ * `estados`: qué hitos están (por id); un hito sin estado no se ve: nada entra antes de ser nombrado (§17.3).
+ * `cursor`: año donde está el corredor de latón (sigue a la cámara en un viaje, o se queda en el año del que se habla).
+ */
+export const RielMundo: React.FC<{
+  linea: Linea; camara: Camara; t: number; y?: number; estados: Record<string, EstadoHito>; cursor?: number | null;
+  /** 0–1: cuánto de la cinta está tendida (para desenrollarla al abrir). */
+  tendida?: number;
+}> = ({ linea, camara, t, y = 0, estados, cursor = null, tendida = 1 }) => {
+  const v = vistaDe(camara);
+  const total = anchoDe(linea);
+  const izq = Math.max(-40, v.x0), der = Math.min((total + 40) * tendida, v.x1);
+  if (der <= izq) return null;
+  const segs = segmentosDe(linea);
+  // borde izquierdo real del cuadro (sin margen): ahí se pegan los rótulos de las barras que empezaron fuera de cuadro
+  const bordeIzq = camara.x - 960 / camara.escala;
+
+  // marcas: años, lustros y décadas, según la escala del segmento
+  const marcas: React.ReactNode[] = [];
+  const numeros: React.ReactNode[] = [];
+  for (const s of segs) {
+    const x1 = s.x0 + (s.hasta - s.desde) * s.ppa;
+    if (x1 < izq || s.x0 > der) continue;
+    const a0 = Math.max(s.desde, Math.floor(s.desde + (izq - s.x0) / s.ppa)), a1 = Math.min(s.hasta, Math.ceil(s.desde + (der - s.x0) / s.ppa));
+    const cadaNumero = s.ppa >= 15 ? 10 : s.ppa >= 5 ? 50 : 100;
+    for (let a = Math.ceil(a0); a <= a1; a++) {
+      const x = s.x0 + (a - s.desde) * s.ppa;
+      const decada = a % 10 === 0, lustro = a % 5 === 0;
+      if (!decada && !lustro && s.ppa < 30) continue;
+      if (!decada && s.ppa < 8) continue;
+      const largo = decada ? (a % cadaNumero === 0 ? 24 : 15) : lustro ? 12 : 7;
+      marcas.push(<line key={`m${a}`} x1={x} x2={x} y1={ALTO_RIEL / 2 - largo} y2={ALTO_RIEL / 2} stroke={TINTA} strokeWidth={decada ? 2.4 : 1.4} opacity={decada ? 0.85 : 0.55} />);
+      if (a % cadaNumero === 0 && a !== s.hasta) {
+        numeros.push(<div key={`n${a}`} style={{ position: 'absolute', left: x + 7, top: y - ALTO_RIEL / 2 + 3, fontFamily: fuente.imprenta, fontSize: 27, lineHeight: 1,
+          color: TINTA, letterSpacing: '0.04em', whiteSpace: 'nowrap' }}>{a}</div>);
+      }
+    }
+  }
+
+  // pliegues: donde cambia la escala, la cinta hace un doblez (se ve que el tiempo se comprime o se abre)
+  const pliegues = segs.slice(1).map((s) => ({ x: s.x0, s })).filter((p) => p.x >= izq && p.x <= der);
+  const titulos = segs.filter((s) => s.tramo && s.x0 + (s.hasta - s.desde) * s.ppa >= izq && s.x0 <= der);
+
+  return (
+    <>
+      {/* la cinta de papel: una sola tira, con su sombra de papel clavado */}
+      <div style={{ position: 'absolute', left: izq, top: y - ALTO_RIEL / 2, width: der - izq, height: ALTO_RIEL, background: PAPEL, boxShadow: sombraCaja(2),
+        backgroundImage: 'linear-gradient(180deg, rgba(255,255,255,.35) 0%, rgba(255,255,255,0) 30%, rgba(90,60,20,.14) 100%)' }} />
+      <svg width={1} height={1} style={{ position: 'absolute', left: 0, top: y - ALTO_RIEL / 2, overflow: 'visible' }}>
+        {/* el eje: un filete a tinta por el borde de abajo, y el de arriba más fino */}
+        <line x1={izq} x2={der} y1={ALTO_RIEL / 2} y2={ALTO_RIEL / 2} stroke={TINTA} strokeWidth={2.2} opacity={0.8} />
+        {marcas}
+        {pliegues.map((p) => (
+          <g key={`p${p.x}`}>
+            <path d={`M${p.x - 9} 0 L${p.x + 5} ${ALTO_RIEL * 0.33} L${p.x - 5} ${ALTO_RIEL * 0.66} L${p.x + 9} ${ALTO_RIEL}`} fill="none" stroke="#3a2716" strokeWidth={5} opacity={0.5} />
+            <path d={`M${p.x - 7} 0 L${p.x + 7} ${ALTO_RIEL * 0.33} L${p.x - 3} ${ALTO_RIEL * 0.66} L${p.x + 11} ${ALTO_RIEL}`} fill="none" stroke="#fbf6e9" strokeWidth={2} />
+          </g>
+        ))}
+      </svg>
+      {numeros}
+      {/* el título de cada tramo, a máquina, en el borde de abajo de la cinta */}
+      {titulos.map((s) => (
+        <div key={`t${s.x0}`} style={{ position: 'absolute', left: Math.max(s.x0 + 22, Math.min(bordeIzq + 30, s.x0 + (s.hasta - s.desde) * s.ppa - 520)), top: y + ALTO_RIEL / 2 - 25,
+          fontFamily: fuente.maquina, fontSize: 19, lineHeight: 1, color: OCRE_OSCURO, letterSpacing: '0.1em', whiteSpace: 'nowrap' }}>{s.tramo!.titulo.toUpperCase()}</div>
+      ))}
+
+      {/* barras de duración: sobre el borde de la cinta, del lado de su carril */}
+      {linea.hitos.filter((h) => h.hasta !== null && estados[h.id]?.barraHasta !== undefined).map((h) => {
+        const e = estados[h.id];
+        const x0 = xDeFecha(linea, h.fecha), x1 = Math.min(xDeAno(linea, Math.min(h.hasta!, e.barraHasta!)), der);
+        if (x1 <= x0 || x1 < izq || x0 > der) return null;
+        const arriba = h.carril === 'arriba';
+        const color = h.bando && h.bando !== 'doble' ? BANDOS[h.bando].color : OCRE_OSCURO;
+        const xi = Math.max(x0, izq);
+        const alto = 30;
+        const xRotulo = Math.max(x0 + 12, Math.min(bordeIzq + 26, x1 - 40));
+        const texto = h.barra ?? '';
+        // el rótulo solo se escribe cuando la barra ya es más larga que él (nunca un texto fuera de su pieza)
+        const cabe = x1 - xRotulo > texto.length * 13.4 + 24;
+        return (
+          <div key={`b${h.id}`}>
+            <div style={{ position: 'absolute', left: xi, top: arriba ? y - ALTO_RIEL / 2 - alto : y + ALTO_RIEL / 2, width: x1 - xi, height: alto, background: color,
+              opacity: mix(0.72, 1, e.foco ?? 1), boxShadow: sombraCaja(3) }} />
+            {/* el extremo que avanza: un filete claro, para que se vea que la barra crece */}
+            {e.barraHasta! < h.hasta! ? <div style={{ position: 'absolute', left: x1 - 4, top: arriba ? y - ALTO_RIEL / 2 - alto : y + ALTO_RIEL / 2, width: 4, height: alto, background: '#f6f0e2' }} /> : null}
+            {cabe ? (
+              <div style={{ position: 'absolute', left: xRotulo, top: (arriba ? y - ALTO_RIEL / 2 - alto : y + ALTO_RIEL / 2) + 4, fontFamily: fuente.maquina, fontSize: 22, lineHeight: 1,
+                color: '#f6f0e2', letterSpacing: '0.06em', whiteSpace: 'nowrap' }}>{texto}</div>
+            ) : null}
+          </div>
+        );
+      })}
+
+      {/* hitos: remache en su fecha, tallo y etiqueta colgada arriba o abajo */}
+      {linea.hitos.map((h) => {
+        const e = estados[h.id];
+        if (!e || e.en === undefined) return null;
+        const x = xDeFecha(linea, h.fecha);
+        if (x < izq - 400 || x > der + 400) return null;
+        const k = e.en < 0 ? 1 : tramo(t, e.en, 0.3, 'tenso');
+        if (k <= 0) return null;
+        const s = h.carril === 'arriba' ? -1 : 1;
+        const foco = e.foco ?? 1;
+        const rebote = e.en < 0 ? 0 : asienta(t, e.en + 0.3, 5, 22, 9);
+        const yEt = y + s * (CUELGA + (h.hasta !== null ? 30 : 0)) + s * rebote;
+        const color = h.bando && h.bando !== 'doble' ? BANDOS[h.bando].color : OCRE_OSCURO;
+        const dudoso = !!h.verificar || !h.fuente.trim();
+        return (
+          <div key={`h${h.id}`} style={{ opacity: clamp(k * 2) * mix(0.55, 1, foco) }}>
+            <svg width={1} height={1} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
+              <line x1={x} x2={x} y1={y + s * (ALTO_RIEL / 2 - 6)} y2={yEt - s * 26} stroke={TINTA} strokeWidth={2.2} strokeDasharray={dudoso ? '6 6' : undefined} opacity={0.8} />
+              <circle cx={x} cy={y + s * (ALTO_RIEL / 2 - 8)} r={7.5} fill="#b08d3e" stroke="#4a3413" strokeWidth={2} />
+              <circle cx={x - 2} cy={y + s * (ALTO_RIEL / 2 - 8) - 2} r={2.2} fill="#f3e2a8" />
+            </svg>
+            <div style={{ position: 'absolute', left: x, top: yEt, transform: `translate(-50%, -50%) scale(${mix(1.25, 1, k)}) rotate(${s * 0.8}deg)` }}>
+              <div style={{ background: '#f1eadb', boxShadow: sombraCaja(3), borderLeft: `7px solid ${color}`, padding: '6px 14px 5px 12px', whiteSpace: 'nowrap', textAlign: 'left' }}>
+                <div style={{ fontFamily: fuente.imprenta, fontSize: 29, lineHeight: 1.05, color: TINTA, letterSpacing: '0.05em' }}>
+                  {fechaEscrita(h)}{dudoso ? <span style={{ fontFamily: fuente.maquina, fontSize: 19, color: OCRE_OSCURO }}> [VERIFICAR]</span> : null}
+                </div>
+                {h.rotulo ? <div style={{ fontFamily: fuente.maquina, fontSize: 22, lineHeight: 1.15, color: TINTA, marginTop: 2 }}>{h.rotulo}</div> : null}
+                <div style={{ fontFamily: fuente.mono, fontSize: 16, lineHeight: 1.1, color: OCRE_OSCURO, marginTop: 2 }}>{h.fuente}</div>
+              </div>
+            </div>
+          </div>
+        );
+      })}
+
+      {/* el corredor de latón: marca el año donde está la atención */}
+      {cursor !== null ? (() => {
+        const x = xDeAno(linea, cursor);
+        if (x < izq || x > der) return null;
+        return (
+          <div style={{ position: 'absolute', left: x - 44, top: y - ALTO_RIEL / 2 - 7, width: 88, height: ALTO_RIEL + 14, borderRadius: 6, border: '5px solid #a8862f',
+            boxShadow: `inset 0 0 0 1.5px #5a4212, 0 0 0 1.5px #5a4212, ${sombraCaja(5)}`, background: 'rgba(255,236,170,.16)' }}>
+            <div style={{ position: 'absolute', left: -5, right: -5, top: -34, textAlign: 'center' }}>
+              <span style={{ background: '#a8862f', color: '#231a12', fontFamily: fuente.mono, fontSize: 22, lineHeight: 1, padding: '4px 8px 3px', borderRadius: 4, boxShadow: 'inset 0 0 0 1.5px #5a4212' }}>{Math.round(cursor)}</span>
+            </div>
+          </div>
+        );
+      })() : null}
+    </>
+  );
+};
+
+/** Dónde cuelga la etiqueta de un hito (centro), para clavar sus piezas cerca sin pisarla. */
+export const lugarDeHito = (linea: Linea, h: Hito, y = 0): { x: number; y: number; lado: -1 | 1 } => {
+  const lado = h.carril === 'arriba' ? -1 : 1;
+  return { x: xDeFecha(linea, h.fecha), y: y + lado * (CUELGA + (h.hasta !== null ? 30 : 0)), lado };
+};
+
+// --- riel de cuadro -----------------------------------------------------------------------------------------
+
+/**
+ * La tira fina al pie del cuadro (coordenadas de pantalla; va fuera de `Mundo3D`): el tramo entero del episodio y un
+ * cursor en el año del que se habla. Aparece cuando la cámara sale del corcho y se va cuando vuelve (`k`, 0–1): la línea
+ * no desaparece nunca más de un plano (§17.2).
+ */
+export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rotulo?: string; ancho?: number; alto?: number }> = ({ linea, cursor, k, rotulo, ancho = 1920, alto = 1080 }) => {
+  if (k <= 0) return null;
+  const M = 150, H = 34;
+  const total = anchoDe(linea);
+  const px = (a: number) => M + (xDeAno(linea, a) / total) * (ancho - 2 * M);
+  const segs = segmentosDe(linea);
+  const años: number[] = [];
+  for (let a = Math.ceil(linea.desde / 50) * 50; a <= linea.hasta; a += 50) años.push(a);
+  const xc = px(cursor);
+  const texto = rotulo ?? String(Math.round(cursor));
+  const anchoRotulo = texto.length * 14.5 + 26;
+  return (
+    <div style={{ position: 'absolute', left: 0, top: alto - 74 + (1 - k) * 90, width: ancho, height: 74, opacity: clamp(k * 1.5) }}>
+      <div style={{ position: 'absolute', left: M - 26, top: 30, width: ancho - 2 * M + 52, height: H, background: 'rgba(235,226,207,.94)', boxShadow: '0 2px 6px rgba(0,0,0,.5)' }} />
+      <svg width={ancho} height={74} style={{ position: 'absolute', left: 0, top: 0 }}>
+        <line x1={M} x2={ancho - M} y1={30 + H - 8} y2={30 + H - 8} stroke={TINTA} strokeWidth={2} opacity={0.75} />
+        {años.map((a) => <line key={a} x1={px(a)} x2={px(a)} y1={30 + H - 20} y2={30 + H - 8} stroke={TINTA} strokeWidth={2} opacity={0.75} />)}
+        {segs.slice(1).map((s) => <line key={s.x0} x1={px(s.desde)} x2={px(s.desde)} y1={32} y2={30 + H - 2} stroke={OCRE_OSCURO} strokeWidth={1.5} strokeDasharray="3 3" />)}
+        {/* el cursor: una cuña de latón sobre la tira */}
+        <path d={`M${xc} ${30 + H - 6} L${xc - 11} ${26} L${xc + 11} ${26} Z`} fill="#a8862f" stroke="#4a3413" strokeWidth={2} strokeLinejoin="round" />
+      </svg>
+      {años.map((a) => (Math.abs(px(a) - xc) < anchoRotulo / 2 + 40 ? null : (
+        <div key={a} style={{ position: 'absolute', left: px(a) + 5, top: 33, fontFamily: fuente.mono, fontSize: 17, lineHeight: 1, color: TINTA, opacity: 0.8 }}>{a}</div>
+      )))}
+      <div style={{ position: 'absolute', left: clamp(xc - anchoRotulo / 2, M - 20, ancho - M + 20 - anchoRotulo), top: 0, width: anchoRotulo, textAlign: 'center', background: '#a8862f', color: '#231a12',
+        fontFamily: fuente.maquina, fontSize: 23, lineHeight: 1, padding: '5px 0 4px', boxShadow: 'inset 0 0 0 1.5px #4a3413, 0 2px 4px rgba(0,0,0,.45)', whiteSpace: 'nowrap' }}>{texto}</div>
+    </div>
+  );
+};

@@ -61,6 +61,11 @@ export type FlechaProps = {
   fps: number;
   /** Se apaga cuando la cámara mira otra cosa (0–1). */
   opacidad?: number;
+  /**
+   * Opacidad de los rótulos, aparte del trazo (0–1; por defecto, 1). Fuera de la zona encendida el trazo baja y el rótulo se
+   * oculta del todo (DIRECCION_EXPEDIENTE §17.3; pendiente 7 del A2): `enFoco()` de `Foco.ts` da los dos valores.
+   */
+  opacidadRotulo?: number;
 };
 
 export type RotuloFlecha = { texto: string; pos: number; lado?: 1 | -1; en?: number };
@@ -187,7 +192,7 @@ const rot = (p: Pt, o: Pt, ang: number): Pt => [o[0] + p[0] * Math.cos(ang) - p[
 
 export const Flecha: React.FC<FlechaProps> = ({
   de, a, tipo, texto, en, dura = 0.9, peso = 'pesado', curva, estado = 'normal', tachaEn, hervido = 'al_dibujar',
-  rotuloEn, ladoRotulo = 1, rotulos = [], ramas = [], segunAcusacion = 'SEGÚN LA ACUSACIÓN', escala = 1, escalaRotulo, semilla, t, fps, opacidad = 1,
+  rotuloEn, ladoRotulo = 1, rotulos = [], ramas = [], segunAcusacion = 'SEGÚN LA ACUSACIÓN', escala = 1, escalaRotulo, semilla, t, fps, opacidad = 1, opacidadRotulo = 1,
 }) => {
   const e = estiloDe(tipo);
   const k = tramo(t, en, dura, peso);
@@ -394,12 +399,12 @@ export const Flecha: React.FC<FlechaProps> = ({
         ) : null}
       </svg>
       {pregunta}
-      {todas.map(tira)}
+      {opacidadRotulo <= 0 ? null : opacidadRotulo >= 1 ? todas.map(tira) : <div style={{ opacity: opacidadRotulo }}>{todas.map(tira)}</div>}
       {ramas.map((r, i) => {
         const p0 = enLargo(base, accB, LB * clamp(r.desde)).p;
         return (
           <Flecha key={`rama${i}`} de={p0} a={r.a} tipo={tipo} texto={r.texto} en={r.en ?? en + dura * clamp(r.desde)} dura={r.dura ?? dura * 0.7} peso={peso}
-            curva={r.curva ?? 0} hervido={hervido} ladoRotulo={r.ladoRotulo ?? ladoRotulo} escala={escala} escalaRotulo={escalaRotulo} semilla={`${semilla ?? tipo}-rama${i}`} t={t} fps={fps} />
+            curva={r.curva ?? 0} hervido={hervido} ladoRotulo={r.ladoRotulo ?? ladoRotulo} escala={escala} escalaRotulo={escalaRotulo} semilla={`${semilla ?? tipo}-rama${i}`} t={t} fps={fps} opacidadRotulo={opacidadRotulo} />
         );
       })}
     </div>
