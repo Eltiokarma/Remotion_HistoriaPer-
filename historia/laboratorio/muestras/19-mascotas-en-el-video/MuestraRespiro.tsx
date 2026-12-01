@@ -12,13 +12,14 @@ import { FPS } from '../../remotion/comun';
  * de unos papeles en Londres (DIRECCION_EXPEDIENTE §4: nunca encima de una víctima ni de un dato de sufrimiento).
  *
  * El tramo del episodio está renderizado tal cual (`v002-saqueo-patriota-s05`, cuadros 1170–1499 de la escena, con
- * sonido) en `public/laboratorio/19-mascotas-en-el-video/ep2-s05-tramo.mp4`. El respiro se abre en el cuadro 1406
- * (46,87 s de la escena: la voz terminó «que prometían» a los 46,82 y la cámara todavía no salió): la imagen se queda en
- * ese cuadro, la música de la escena sigue sin cortes y el episodio retoma donde estaba. Así se mide lo que costaría en
- * el episodio: el respiro alarga la escena 5,0 s.
+ * sonido) en `public/laboratorio/19-mascotas-en-el-video/ep2-s05-tramo.mp4`. La imagen se queda en el cuadro 1398
+ * (46,60 s de la escena), justo antes de que la cámara arranque hacia la derecha (46,62 s): congelarla con la cámara ya en
+ * marcha la frenaba en seco (medido: a los 46,87 s ya corría 10–20 px por cuadro). El sonido del episodio sigue hasta los
+ * 46,87 s (la voz termina «que prometían» a los 46,82); desde ahí la música de la escena sigue sin cortes y la voz y la
+ * imagen retoman juntas donde estaban. Así se mide lo que costaría en el episodio: el respiro alarga la escena 5,0 s.
  *
- *   A  0,00–7,53   episodio: «Ese año, según los diplomáticos peruanos, sus bonos llegaron a caer a treinta…»
- *   R  7,53–12,53  el respiro (cuadro congelado, música de la escena que sube)
+ *   A  0,00–7,27   episodio: «Ese año, según los diplomáticos peruanos, sus bonos llegaron a caer a treinta…»
+ *   R  7,27–12,27  el respiro (cuadro quieto, música de la escena que sube)
  *        +0,00–0,45  quieto: la frase dura se asienta
  *        +0,45–1,05  el gato asoma por detrás del riel de la pizarra con las orejas abajo (gesto tierno: mantiene el tono)
  *        +1,35–2,10  suspira (se infla y se encoge)
@@ -26,15 +27,17 @@ import { FPS } from '../../remotion/comun';
  *        +3,00       carita de inocente… con el pescado escondido detrás (la travesura chica: relaja)
  *        +3,90–4,50  se lo lleva de puntillas y se hunde detrás del riel
  *        +4,50–5,00  el riel vacío
- *   B 12,53–15,00  episodio: la cámara sigue a la derecha, «Sin sueldo, esos diplomáticos…»
+ *   B 12,27–15,00  episodio: la cámara sale a la derecha, «Sin sueldo, esos diplomáticos…»
  */
 
 const TRAMO = 'laboratorio/19-mascotas-en-el-video/ep2-s05-tramo.mp4';
-const CONGELADO = 'laboratorio/19-mascotas-en-el-video/congelado-ep2-s05.png';
+const CONGELADO = 'laboratorio/19-mascotas-en-el-video/congelado-ep2-s05.png'; // cuadro CONGELA del tramo (ffmpeg)
 const INICIO_TRAMO = 1170; // cuadro de la escena s05 en que empieza el MP4 del tramo
 const DESDE = 10; // cuadro del tramo en que empieza la muestra (39,33 s; la voz entra a los 39,60)
-const CONGELA = 236; // cuadro del tramo que se queda quieto (46,87 s de la escena)
-export const A = CONGELA - DESDE; // 226 cuadros de episodio antes del respiro
+const CONGELA = 228; // cuadro del tramo que se queda quieto (46,60 s de la escena)
+const FIN_SONIDO_A = 236; // hasta dónde suena el tramo original (46,87 s): termina la palabra
+export const A = CONGELA - DESDE; // 218 cuadros de imagen del episodio antes del respiro
+const A_SONIDO = FIN_SONIDO_A - DESDE; // 226 cuadros de sonido original
 export const RESPIRO = 150; // 5,0 s
 export const TOTAL_19A = 450;
 
@@ -75,25 +78,31 @@ export const MuestraRespiro: React.FC = () => {
   const f = useCurrentFrame();
   const enRespiro = f >= A && f < A + RESPIRO;
   const h = (f - A) / FPS;
-  // nivel de la música propia (desde el respiro hasta el final): sale del nivel con voz, sube en el respiro y baja antes
-  // de que vuelva la voz (48,02 s de la escena = 1,15 s después de retomar)
+  // la voz y la imagen retoman juntas: el cuadro CONGELA vuelve en A + RESPIRO; la voz, 8 cuadros después (46,87 s)
+  const RETOMA_VOZ = A + RESPIRO + (FIN_SONIDO_A - CONGELA);
+  // nivel de la música propia (desde que termina el sonido original hasta el final): sale del nivel con voz, sube en el
+  // respiro, baja un poco al retomar la imagen y se aparta cuando vuelve la voz (48,02 s de la escena)
+  const vozEn = (RETOMA_VOZ - A_SONIDO) / FPS + (48.02 - 46.867);
   const volMusica = (g: number) => {
     const s = g / FPS;
-    const sube = tramo(s, 0.2, 1.0, 'natural');
-    const vuelve = tramo(s, 4.2, 0.9, 'natural');
     const base = NIVEL_MUSICA * DUCK;
-    const nivel = mix(base, MUSICA_RESPIRO, sube * (1 - vuelve));
-    const entra = clamp(g / 3); // tres cuadros de fundido con el audio del tramo
-    const sale = clamp((TOTAL_19A - A - g) / 9);
+    const sube = mix(base, MUSICA_RESPIRO, tramo(s, 0.15, 1.0, 'natural'));
+    const baja = mix(sube, 0.14, tramo(s, 4.3, 1.0, 'natural'));
+    const nivel = mix(baja, base, tramo(s, vozEn - 0.15, 0.15, 'natural'));
+    const entra = clamp(g / 3); // tres cuadros de fundido con el sonido del tramo
+    const sale = clamp((TOTAL_19A - A_SONIDO - g) / 9);
     return nivel * entra * sale;
   };
   return (
     <AbsoluteFill style={{ background: '#1c1b19' }}>
-      {/* A: el episodio, con su mezcla original */}
-      <Sequence durationInFrames={A} name="A · episodio (s05, 39,33–46,87 s)">
-        <OffthreadVideo src={staticFile(TRAMO)} startFrom={DESDE} volume={(g) => clamp((A - g) / 3)} />
+      {/* A: el episodio, con su mezcla original (la imagen hasta 46,60 s; el sonido hasta 46,87 s) */}
+      <Sequence durationInFrames={A} name="A · episodio (s05, 39,33–46,60 s)">
+        <OffthreadVideo src={staticFile(TRAMO)} startFrom={DESDE} muted />
       </Sequence>
-      {/* el respiro: el cuadro 1406 quieto, con el grano del episodio vivo encima */}
+      <Sequence durationInFrames={A_SONIDO} name="A · sonido original (39,33–46,87 s)" layout="none">
+        <Audio src={staticFile(TRAMO)} startFrom={DESDE} volume={(g) => clamp((A_SONIDO - g) / 3)} />
+      </Sequence>
+      {/* el respiro: el cuadro 1398 quieto, con el grano del episodio vivo encima */}
       {enRespiro ? (
         <AbsoluteFill>
           <Img src={staticFile(CONGELADO)} style={{ width: 1920, height: 1080 }} />
@@ -102,15 +111,15 @@ export const MuestraRespiro: React.FC = () => {
         </AbsoluteFill>
       ) : null}
       {/* B: el episodio retoma en el mismo cuadro, sin su audio (la música y la voz siguen abajo, corridas 5 s) */}
-      <Sequence from={A + RESPIRO} name="B · episodio (s05, 46,87–49,33 s)">
+      <Sequence from={A + RESPIRO} name="B · episodio (s05, 46,60–49,33 s)">
         <OffthreadVideo src={staticFile(TRAMO)} startFrom={CONGELA} muted />
       </Sequence>
       {/* la música de la escena sigue sin cortes desde 46,87 s; la voz retoma desde el mismo segundo */}
-      <Sequence from={A} name="música de s05 (continúa)" layout="none">
-        <Audio src={delVideo('002-saqueo-patriota', 'musica/s05-a1.mp3')} startFrom={INICIO_TRAMO + CONGELA} volume={volMusica} />
+      <Sequence from={A_SONIDO} name="música de s05 (continúa)" layout="none">
+        <Audio src={delVideo('002-saqueo-patriota', 'musica/s05-a1.mp3')} startFrom={INICIO_TRAMO + FIN_SONIDO_A} volume={volMusica} />
       </Sequence>
-      <Sequence from={A + RESPIRO} name="voz de s05 (retoma)" layout="none">
-        <Audio src={delVideo('002-saqueo-patriota', 'voz/s05.mp3')} startFrom={INICIO_TRAMO + CONGELA} volume={(g) => clamp((TOTAL_19A - A - RESPIRO - g) / 9)} />
+      <Sequence from={RETOMA_VOZ} name="voz de s05 (retoma)" layout="none">
+        <Audio src={delVideo('002-saqueo-patriota', 'voz/s05.mp3')} startFrom={INICIO_TRAMO + FIN_SONIDO_A} volume={(g) => clamp((TOTAL_19A - RETOMA_VOZ - g) / 9)} />
       </Sequence>
       {/* los sonidos del gato: chicos, debajo de la música */}
       <Sequence from={A} layout="none" name="sonidos del gato">

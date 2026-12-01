@@ -25,8 +25,9 @@ import { cargoYAnos, nombreCorto, persona, relacion } from '../18-expediente/dat
  *   7,4–8,3   sobre el hilo tenso se dibuja la flecha del dinero: ESTADO → LA FUENTE, «≥ 200 000 DESVIADOS»
  *   8,4–9,1   la cámara va a la cifra (motivo: es el dato) · quieto
  *   9,5–10,9  corte a la sorpresa del gato sobre verde de la paleta (potencia la emoción: el acusador también)
- *  10,9–12,2  vuelta: el cuervo abre las alas, el gato suelta el hilo y se va; la cámara se abre (solemne)
- *  12,8–15,0  el cuervo ladea la cabeza hacia la cámara · quieto
+ *  10,9–12,2  vuelta: el gato suelta el hilo, se asusta y se va; la cámara se abre (solemne)
+ *  12,2–12,8  el cuervo, con el tablero entero a la vista, abre las alas (salta en su chinche)
+ *  13,4–15,0  el cuervo ladea la cabeza hacia la cámara · quieto
  */
 
 export const TOTAL_19B = 450;
@@ -37,10 +38,10 @@ const ALTO_GATO = 300;
 const ALTO_CUERVO = 170;
 
 // puntos en pantalla (mundo del tablero con el marco)
-const CH_FUENTE: [number, number] = [1204, 574]; // chinche derecha de la cartulina de La Fuente
-const CH_ESTADO: [number, number] = [1560, 482]; // chinche de abajo a la izquierda de la cartulina del Estado
+const CH_FUENTE: [number, number] = [1210, 652]; // chinche de abajo a la derecha de la cartulina de La Fuente (fuera del texto)
+const CH_ESTADO: [number, number] = [1590, 742]; // chinche abajo a la izquierda de la cartulina del Estado (debajo del texto)
 const PUNTA_CUERVO: [number, number] = [684, 362]; // la chinche donde se posa el cuervo
-const SUELO_HILO: [number, number] = [1640, 996]; // donde descansa la punta suelta del hilo, sobre la mesa
+const SUELO_HILO: [number, number] = [1700, 996]; // donde descansa la punta suelta del hilo, sobre la mesa
 
 const TIRONES = [5.4, 6.2, 7.0];
 const COMBAS = [125, 82, 40, 5];
@@ -68,7 +69,7 @@ export const MuestraCorchoMascotas: React.FC = () => {
   const riva = persona('riva_aguero'), fuente = persona('la_fuente'), estado = persona('estado');
   const denuncia = relacion('la_fuente', 'riva_aguero', 'denuncia');
   const desvio = relacion('estado', 'la_fuente', 'dinero');
-  const CIFRA = { x: 1390, y: 520 };
+  const CIFRA = { x: 1258, y: 640 }; // la cámara no pasa del borde del tablero: a ×1,45 ve 1324 px de ancho
   const cam = camaraCorcho(t, { x: 960, y: 540, escala: 1 }, [
     { en: 8.4, dura: 0.7, x: CIFRA.x, y: CIFRA.y, escala: 1.45, peso: 'pesado' },
     { en: 11.0, dura: 1.2, x: 960, y: 540, escala: 1, peso: 'solemne' },
@@ -94,10 +95,10 @@ export const MuestraCorchoMascotas: React.FC = () => {
   const combaSuelta = muerde ? 18 : 60;
 
   // --- el cuervo: posado entre los dos; mira al acusado, gira a La Fuente, abre las alas, mira a cámara
-  const poseCuervo: PoseCuervo = t < 2.4 ? 'chinche-frente' : t < 6.4 ? 'ladeado' : t < 10.9 ? 'chinche-perfil' : t < 11.6 ? 'alas' : t < 12.8 ? 'chinche-frente' : 'ladeado';
+  const poseCuervo: PoseCuervo = t < 2.4 ? 'chinche-frente' : t < 6.4 ? 'ladeado' : t < 12.2 ? 'chinche-perfil' : t < 12.8 ? 'alas' : t < 13.4 ? 'chinche-frente' : 'ladeado';
   const volteaCuervo = t >= 2.4 && t < 6.4; // ladeado mira a la derecha en la hoja: para mirar a Riva-Agüero se voltea
-  const saltoCuervo = t >= 10.9 && t < 11.6 ? Math.max(0, 22 * Math.sin(((t - 10.9) / 0.7) * Math.PI)) : 0;
-  const giroCuervo = asienta(t, 2.4, 4, 14, 8) + asienta(t, 12.8, 3, 14, 8);
+  const saltoCuervo = t >= 12.2 && t < 12.8 ? Math.max(0, 22 * Math.sin(((t - 12.2) / 0.6) * Math.PI)) : 0;
+  const giroCuervo = asienta(t, 2.4, 4, 14, 8) + asienta(t, 13.4, 3, 14, 8);
 
   return (
     <AbsoluteFill style={{ background: '#17110c', overflow: 'hidden' }}>
@@ -117,14 +118,14 @@ export const MuestraCorchoMascotas: React.FC = () => {
           <Pieza x={1020} y={540} ancho={360} rot={-1.5} t={t} chinche={{ color: 'verde', dx: CH_FUENTE[0] - M - 1020, dy: CH_FUENTE[1] - M - 540 }}>
             <Cartulina nombre={nombreCorto(fuente)} cargo={cargoYAnos(fuente, 1)} ancho={360} variante="b" />
           </Pieza>
-          <Pieza x={1656} y={366} ancho={330} rot={1.5} t={t} chinche={{ color: 'crema', dx: CH_ESTADO[0] - M - 1656, dy: CH_ESTADO[1] - M - 366 }}>
+          <Pieza x={1700} y={640} ancho={330} rot={1.5} t={t} chinche={null}>
             <Cartulina nombre={nombreCorto(estado)} cargo="el erario" ancho={330} />
           </Pieza>
           {/* la denuncia (ESC 4, C3: la acusación va con flecha) */}
           <Flecha de={[838, 532]} a={[522, 532]} tipo={denuncia.tipo} texto={denuncia.texto} en={1.0} dura={0.9} t={t} fps={FPS} ladoRotulo={1} curva={0.16} />
           {/* el dinero: se dibuja sobre el hilo ya tenso (ESC 6) */}
           <Flecha de={[CH_ESTADO[0] - M - 26, CH_ESTADO[1] - M + 14]} a={[CH_FUENTE[0] - M + 30, CH_FUENTE[1] - M + 8]} tipo={desvio.tipo} texto={desvio.texto}
-            en={7.4} dura={0.9} t={t} fps={FPS} ladoRotulo={-1} curva={0.06} />
+            en={7.4} dura={0.9} t={t} fps={FPS} ladoRotulo={1} curva={0.06} />
         </TableroCorcho>
         {/* los hilos: el tramo que se tensa y el tramo que cuelga hasta el gato */}
         <HiloTenso de={CH_FUENTE} a={CH_ESTADO} comba={comba} />
@@ -150,8 +151,9 @@ export const MuestraCorchoMascotas: React.FC = () => {
       <Sfx nombre="monedas" en={8.25} fps={FPS} volumen={0.3} />
       <Sfx nombre="golpe" en={9.5} fps={FPS} volumen={0.7} />
       <Sfx nombre="campana" en={9.5} fps={FPS} volumen={0.35} dura={1.3} />
-      <Sfx nombre="soplo" en={10.9} fps={FPS} volumen={0.3} />
-      <Sfx nombre="tic" en={12.8} fps={FPS} volumen={0.25} />
+      <Sfx nombre="soplo" en={10.9} fps={FPS} volumen={0.25} />
+      <Sfx nombre="soplo" en={12.2} fps={FPS} volumen={0.22} />
+      <Sfx nombre="tic" en={13.4} fps={FPS} volumen={0.25} />
     </AbsoluteFill>
   );
 };
