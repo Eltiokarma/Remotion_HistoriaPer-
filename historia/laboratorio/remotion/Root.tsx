@@ -22,7 +22,7 @@ import { ALTO, ANCHO, DURACION, FPS } from './comun';
 
 /**
  * Las muestras del laboratorio: 5 s exactos, 1920 × 1080, 30 fps. Excepción declarada (con motivo, en su INFORME):
- * el corcho (8 s) y el acta (10 s) de la muestra 18 necesitan tiempo para ir y volver y para leer (DIRECCION_EXPEDIENTE §12).
+ * el corcho (8 s) y el acta (12 s) de la muestra 18 necesitan tiempo para ir y volver y para leer (DIRECCION_EXPEDIENTE §12).
  */
 const MUESTRAS: { id: string; componente: React.FC; frames?: number }[] = [
   { id: 'lab-02-cordillera-tinta', componente: CordilleraTinta },
@@ -39,7 +39,7 @@ const MUESTRAS: { id: string; componente: React.FC; frames?: number }[] = [
   { id: 'lab-18a-corcho', componente: MuestraCorcho, frames: 240 },
   { id: 'lab-18b-flechas', componente: MuestraFlechas },
   { id: 'lab-18b-flechas-hervidas', componente: MuestraFlechasHervidas },
-  { id: 'lab-18c-acta', componente: MuestraActa, frames: 300 },
+  { id: 'lab-18c-acta', componente: MuestraActa, frames: 360 },
   { id: 'lab-18d-foto', componente: MuestraFoto },
   { id: 'lab-18e-recortes', componente: MuestraRecortes },
   { id: 'lab-18f-gato', componente: MuestraGato },

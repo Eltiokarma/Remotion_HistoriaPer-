@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **46** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **47** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -101,6 +101,7 @@ gantt
   Ep. 2 Saqueo patriota decisiones de Gerson sobre el v3, voz de ElevenLabs (10 tomas) y animatic A1 con la Mesa :done, e2csaqueovozanimatica1, 2026-12-01, 1d
   Dirección del expediente corcho, flechas, acta, rostros y respiros :done, seriedireccionexpediente, 2026-12-01, 1d
   Reparto del expediente personajes y relaciones de los Ep. 1 a 4, clasificados por tipo de flecha :done, serierepartoexpediente, 2026-12-01, 1d
+  Diseño del expediente en el laboratorio corcho, flechas, acta, foto desde medallón, recortes y cameo del gato (muestra 18) :done, lab18expediente, 2026-12-01, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -608,6 +609,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Paso 2 de DIRECCION_EXPEDIENTE §10. 65 personas y 46 colectivos, 188 relaciones; comprobar.py sin errores. Propone cinco tipos de flecha (contrato, despojo, favor, golpe, antecedente) y el papel «testigo», pendientes de Gerson; 61 [VERIFICAR].
   - Evidencia: [expediente/reparto.json](historia/videos/expediente/reparto.json) · [expediente/README.md](historia/videos/expediente/README.md) · [expediente/comprobar.py](historia/videos/expediente/comprobar.py)
+- [x] **Diseño del expediente en el laboratorio: corcho, flechas, acta, foto desde medallón, recortes y cameo del gato (muestra 18)** `lab-18-expediente` — ✅ hecho
+  - Entregable: Piezas reutilizables en historia/src/components/expediente/ y ocho clips de la muestra 18 con su INFORME.md
+  - Depende de: `serie-reparto-expediente`
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R 151.8 s en contenedor · tokens ¿?
+  - Nota: Paso 3 de DIRECCION_EXPEDIENTE §10. Piezas Corcho, Flecha (once tipos con forma y color fijos), Acta, Foto, Recorte y Gato en src/components/expediente/; ocho clips (corcho 8 s, acta 12 s, el resto 5 s) sin parpadeos ni cuadros vacíos; render 151,8 s de pared los ocho finales (sin contar una primera pasada repetida). 001, 005 y 002 validan. Falta el visto bueno de Gerson: tabla de flechas, hervido al dibujar, sellos, fotos por programación y la exageración sobre Echenique.
+  - Evidencia: [18-expediente/INFORME.md](historia/laboratorio/muestras/18-expediente/INFORME.md) · [expediente/](historia/src/components/expediente/) · [18-expediente/](historia/laboratorio/resultados/18-expediente/) · [18a-corcho/final-caliente.json](historia/laboratorio/resultados/18a-corcho/final-caliente.json)
 
 ## Máquinas
 

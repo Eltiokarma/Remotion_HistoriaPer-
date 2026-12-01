@@ -2105,6 +2105,35 @@
         "maquina": null
       },
       "nota": "Paso 2 de DIRECCION_EXPEDIENTE §10. 65 personas y 46 colectivos, 188 relaciones; comprobar.py sin errores. Propone cinco tipos de flecha (contrato, despojo, favor, golpe, antecedente) y el papel «testigo», pendientes de Gerson; 61 [VERIFICAR]."
+    },
+    {
+      "id": "lab-18-expediente",
+      "fase": "e2",
+      "titulo": "Diseño del expediente en el laboratorio: corcho, flechas, acta, foto desde medallón, recortes y cameo del gato (muestra 18)",
+      "entregable": "Piezas reutilizables en historia/src/components/expediente/ y ocho clips de la muestra 18 con su INFORME.md",
+      "estado": "hecho",
+      "depende_de": [
+        "serie-reparto-expediente"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/laboratorio/muestras/18-expediente/INFORME.md",
+        "historia/src/components/expediente/",
+        "historia/laboratorio/resultados/18-expediente/",
+        "historia/laboratorio/resultados/18a-corcho/final-caliente.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 151.8,
+        "maquina": "contenedor"
+      },
+      "nota": "Paso 3 de DIRECCION_EXPEDIENTE §10. Piezas Corcho, Flecha (once tipos con forma y color fijos), Acta, Foto, Recorte y Gato en src/components/expediente/; ocho clips (corcho 8 s, acta 12 s, el resto 5 s) sin parpadeos ni cuadros vacíos; render 151,8 s de pared los ocho finales (sin contar una primera pasada repetida). 001, 005 y 002 validan. Falta el visto bueno de Gerson: tabla de flechas, hervido al dibujar, sellos, fotos por programación y la exageración sobre Echenique."
     }
   ]
 }

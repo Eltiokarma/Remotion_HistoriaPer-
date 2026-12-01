@@ -1,10 +1,10 @@
 {
   "video": "out/18a-corcho/final.mp4",
   "cuadros": 240,
-  "cambio_medio": 6.978,
+  "cambio_medio": 7.274,
   "cambio_maximo": {
     "cuadro": 101,
-    "valor": 52.94
+    "valor": 58.14
   },
   "parpadeos": [],
   "parpadeos_locales": [],

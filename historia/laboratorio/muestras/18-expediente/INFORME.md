@@ -1,0 +1,223 @@
+# 18 · El expediente en el laboratorio: corcho, flechas, acta, foto, recortes y gato
+
+Paso 3 del orden de trabajo de [`DIRECCION_EXPEDIENTE.md`](../../../videos/DIRECCION_EXPEDIENTE.md) §10 (1 de diciembre
+de 2026). **Estado:** render técnico correcto y revisión visual del agente hechos; **sin aprobar por Gerson**. Nada de
+esto toca un episodio todavía.
+
+**Qué demuestra.** Que las seis piezas del expediente salen por programación en Remotion, como piezas reutilizables y
+alimentadas por datos de [`reparto.json`](../../../videos/expediente/reparto.json), con los recursos de Higgsfield de
+[`RECURSOS.md`](RECURSOS.md) donde ya estaban (corcho, chinches, cartulinas, gato, recortes de época).
+
+## Los clips
+
+Los MP4 no van a git (`laboratorio/out/`). Se rehacen con `./laboratorio/scripts/remotion.sh <muestra> final` desde
+`historia/` (o en el Studio: `npx remotion studio laboratorio/remotion/index.ts`, carpeta «laboratorio»).
+
+| Muestra | MP4 | Cuadros | s | Render (s, pared) | Pico PSS (MB) |
+|---|---|---|---|---|---|
+| Corcho | `historia/laboratorio/out/18a-corcho/final.mp4` | 240 | 8,0 | 29,7 | 2696 |
+| Flechas (hervido al dibujar, el propuesto) | `historia/laboratorio/out/18b-flechas/final.mp4` | 150 | 5,0 | 13,2 | 1970 |
+| Flechas (hervido siempre, para comparar) | `historia/laboratorio/out/18b-flechas-hervidas/final.mp4` | 150 | 5,0 | 14,4 | 1958 |
+| Acta (Vega) | `historia/laboratorio/out/18c-acta/final.mp4` | 360 | 12,0 | 19,3 | 1983 |
+| Foto desde medallón | `historia/laboratorio/out/18d-foto/final.mp4` | 150 | 5,0 | 14,7 | 2284 |
+| Recortes y exageración | `historia/laboratorio/out/18e-recortes/final.mp4` | 150 | 5,0 | 36,3 | 2221 |
+| Cameo del gato | `historia/laboratorio/out/18f-gato/final.mp4` | 150 | 5,0 | 11,7 | 2182 |
+| Sorpresa del gato (corte) | `historia/laboratorio/out/18g-sorpresa/final.mp4` | 150 | 5,0 | 12,5 | 2106 |
+
+**Medido** con `scripts/medir.py` (ffprobe cuenta los cuadros) en el contenedor de la sesión (Xeon 2,1 GHz, 4 hilos,
+sin GPU), en caliente, escala 1, 1920 × 1080, 30 fps, con sonido. Registros en `resultados/18*/final-caliente.json`;
+hoja de contactos y cuentas por cuadro (`scripts/revisar.py`) en `resultados/18*/hoja.jpg` y `revision.json`: **cero
+parpadeos y cero cuadros vacíos** en los ocho. Los tiempos son de escenas distintas: no son un ranking. Hubo una primera
+pasada completa que se repitió porque los recursos de Higgsfield cambiaron mientras renderizaba (ojo ocre del gato,
+márgenes marrones de las cartulinas, chinche marrón); sus registros se sobrescribieron. Corcho (8 s) y acta (12 s) no
+cumplen los 5 s del laboratorio **a propósito**: ir a la pieza y volver, y leer el acta, necesitan tiempo
+(DIRECCION_EXPEDIENTE §12); la excepción está declarada en `laboratorio/remotion/Root.tsx`.
+
+Capturas chicas (≤ 110 KB) en [`resultados/18-expediente/`](../../resultados/18-expediente/):
+
+![corcho](../../resultados/18-expediente/corcho-final.jpg)
+![flechas](../../resultados/18-expediente/flechas.jpg)
+![acta](../../resultados/18-expediente/acta.jpg)
+![recortes](../../resultados/18-expediente/recortes.jpg)
+
+Más: `corcho-dentro.jpg` (la foto vuelta escena), `fotos-clavadas.jpg`, `fotos.jpg` (las ventanas medidas), `gato.jpg`,
+`sorpresa.jpg`, `flechas-hervidas.jpg`.
+
+## Las piezas (para el catálogo)
+
+En [`historia/src/components/expediente/`](../../../src/components/expediente/). Reciben todo por props; ningún dato de
+un video está escrito en ellas. Nada del canal las importa todavía: los episodios no cambian (validados abajo).
+
+| Archivo | Qué es |
+|---|---|
+| `relaciones.ts` | La tabla fija de las once flechas: forma, color, grosor, curva y por qué. Fuente única |
+| `Flecha.tsx` | Una relación de `de` a `a`: el trazo avanza con peso, la punta llega, el rótulo se apoya en una tira de papel; estados `no_paso` (punteada) y `tachada` (el corrector); hervido `no` / `al_dibujar` / `siempre` |
+| `Corcho.tsx` | `TableroCorcho` (marco, corcho de Higgsfield entonado, luz de lámpara), `Chinche`, `Hilo` (se tiende y se tensa), `Pieza` (cae y se clava), `Cartulina`, `Nota`, `camaraCorcho` (entrar a una pieza y volver) |
+| `Foto.tsx` | `FotoExpediente`: recorte del medallón en instantánea o foto con clip; sin archivo, silueta sin rasgos |
+| `Acta.tsx` | El acta sobre carpeta de manila; campos a máquina con su segundo; `selloDe()` decide el sello desde `que_le_paso` y su base |
+| `Recorte.tsx` | `Recorte` (semitono y borde de tijera por filtro SVG, entra con rebote, levita, se pega con golpe), `Pegado` (la exageración encima) |
+| `Gato.tsx` | `Gato` pose a pose desde la hoja de personaje, `Pescado`, `SorpresaGato` (el corte rojo) |
+
+Las muestras están en esta carpeta (`Muestra*.tsx`) y sacan los datos de `datos.ts`, que solo elige y acomoda lo que dice
+`reparto.json`.
+
+## 1 · Corcho (8 s)
+
+Subconjunto del Ep. 1: Amat, Ulloa, la foto de Huancavelica y la pieza nueva, Vega (sin retrato: silueta). Ya estaba la
+flecha del soborno que Ulloa no pagó, **punteada** («SOBORNO NEGADO: 10 000», Q, p. 88 y n. 68). Beats: quieto 0,8 s ·
+cae Vega y la chinche la clava (1,3 / 1,42 s, con sonido) · el hilo rojo se tiende de Vega a Huancavelica (culpa: une al
+implicado con el lugar) · la cámara entra en la foto (`pesado`, 1,2 s, escala logarítmica para que no se precipite) y
+la foto se vuelve la escena (la misma imagen, sin marco ni velo, con un empuje lento y su ficha) · vuelve (`solemne`) ·
+la denuncia de Ulloa contra Vega con su rótulo («+30 000 PESOS AL AÑO», Q, p. 85 y n. 59) · quieto.
+
+- **Por qué la escena aparte es la misma imagen:** el corte no se nota; el espectador entra a la foto, no salta a otro
+  plano. En un episodio, ahí va la Mesa o el mapa.
+- **Cámara quieta ≥ 20 %:** 0–2,8 s y 6,3–8 s (56 %). Las dos tomas tienen motivo (ir a la pieza, volver con lo explicado).
+- **Corregido:** la foto de destino llevaba clip y a ×4 el clip cruzaba la escena como rayas (`resultados/18a-corcho/antes/`);
+  ahora es instantánea con chinche. Los rótulos tapaban sus flechas: ahora se alejan lo que sobresale el trazo hacia su
+  lado (medido sobre la curva, no a ojo).
+
+## 2 · Flechas: las once, con forma y color fijos
+
+Las ocho aprobadas más `contrato`, `despojo` y `favor` (Gerson, 2026-12-01). `golpe` y `antecedente` no son tipos: se
+dibujan como `cargo` y `denuncia` (`TIPO_RECLASIFICADO`). El rótulo de cada una es el de su primera relación en el reparto.
+
+| Tipo | Forma | Color | Por qué | Ejemplo (reparto) |
+|---|---|---|---|---|
+| dinero | lisa y gruesa, punta llena | rojo `#b3261e` | la plata va directo; la única roja (culpa) | 25 % DEL CONTRABANDO (Q, p. 94) |
+| cargo | en L | azul de Prusia `#2c4a73` | baja en escalón, como una orden por la jerarquía | CARGO VENAL, 1678 (Q, p. 70) |
+| protección | cinta cuadriculada | verde `#3f5a34` | una reja o un muro que cubre | ABSUELVE O REPRENDE (Q, p. 69) |
+| denuncia | cinta rayada | tinta negra `#231a12` | el papel escrito a pluma que acusa | DENUNCIA AL CONSEJO (Q, p. 95) |
+| deuda | ondulada | violeta `#5b3f78` | el reclamo que va y vuelve y no se salda | DEMANDAS: +750 000 (Q, p. 109) |
+| parentesco o negocio | doble, en curva, sin dirección (dos puntas) | siena `#7a4a1c` | dos líneas juntas: lazo entre iguales | SOCIOS (Q, p. 94) |
+| castigo | en cadena de puntas | gris hierro `#43474f` | golpes que empujan: la sentencia | SEPARADO EN 1709 (Q, p. 95) |
+| flujo | hueca, en curva | ocre oscuro `#7d5a12` | un cauce por donde corre plata, azogue, guano | REPARTO FORZOSO (Q, p. 68) |
+| contrato | con sello de lacre en medio | cardenillo `#1d5c5c` | el permiso firmado y lacrado de sacar | GUANO: 9 AÑOS, 1840 (Q, p. 165) |
+| despojo | dentada (zigzag) | vino oscuro `#5a1f38` | un rasgón: lo que se arranca | EXPROPIA, 1821-1822 (Q, p. 130) |
+| favor | con lazo (rizo) | gris azulado `#4f6470` | da una vuelta para pasar adelante | RECONOCIMIENTO (Q, p. 170) |
+
+**Estados, para cualquier tipo:** punteada = no pasó (README del reparto); tachada = se deshizo o el castigo faltó, con el
+rojo del corrector. Por eso «punteada» no es la forma de ningún tipo.
+
+**Paleta de relaciones** (excepción `paleta`, DIRECCION_EXPEDIENTE §8): tintas de época, oscuras. **Medido**
+(`medir_contraste.py` → `resultados/18-expediente/contraste.json`, WCAG 2.x): sobre el papel del rótulo, de 4,91:1 (favor)
+a 13,55:1 (denuncia), todas ≥ 4,5:1. Sobre el corcho las tintas dan 1,0–2,2:1 (no alcanzan), así que **cada flecha lleva un
+halo de papel**: halo/corcho 6,1:1 en la zona media y 5,1:1 en el 5 % más claro del corcho (zona de la lámpara). **El color
+no es la señal principal: la forma lo es.** Entre colores hay pares cercanos (ΔE OKLab: parentesco/flujo 0,048,
+protección/contrato 0,064, cargo/castigo 0,065); dinero/despojo, 0,199 (el vino no se confunde con el rojo).
+
+**Hervido: decisión propuesta, «al dibujar».** Tres pasadas de la misma mano alternadas cada dos cuadros mientras el
+trazo avanza; cuando el rótulo se apoya, la flecha queda quieta. Por qué (skills `canal-historia/movimiento.md` §1 y
+`estructura-visual-motion`): un dato que se lee no se mueve por estilo, y en un corcho con veinte flechas que hierven todo
+el tiempo nada es excepción (el clip «hervidas» lo muestra: cambio medio en el último segundo 0,82 contra 0,001 del
+propuesto, medido por `revisar.py`). El hervido permanente queda para los respiros o para la única flecha que la voz está
+diciendo. Aun quieta, la flecha tiene temblor de mano fijo (no es una regla de dibujo técnico).
+
+## 3 · Acta (12 s)
+
+Pablo de la Vega y Bárcena (Ep. 1), con los campos de §3 tal cual el reparto y su fuente: «Quiroz, Historia de la
+corrupción en el Perú (2013): p. 84; p. 85 y n. 59; p. 87». Su `que_le_paso` es «impune» con base **INF**, así que el sello
+dice **SIN PENA REGISTRADA**, no «IMPUNE» (`selloDe()`); con base Q diría «IMPUNE». Sellos: rojo para impune y sin pena
+registrada; tinta para castigado; azul para absuelto; ocre oscuro para ascendido; gris para murió antes o «el libro no
+lo dice».
+
+- Adaptada de `ficha-acta.png`, no copiada: se toma la carpeta, la foto con clip y la grilla; los campos, la hoja de papel
+  y el sello son del canal.
+- **Medido:** tinta/hoja 13,9:1; etiquetas en ocre oscuro `#6b5332`, 5,87:1 (el ocre del canal da 1,86:1 y se descartó);
+  sello rojo/hoja 5,31:1.
+- **Corregido:** a 10 s y 70 letras por segundo el sello no llegaba a entrar, y los campos de varias líneas empujaban a
+  los de abajo mientras se escribían (`resultados/18c-acta/antes/`). Ahora cada campo reserva su lugar desde el principio
+  (texto invisible debajo) y la muestra dura 12 s a 80 l/s. En un episodio, cada campo entra con la palabra de la voz
+  (`en` de cada campo) y el acta necesita del orden de 20–30 s: es un párrafo, no un plano.
+
+## 4 · De medallón a foto (por programación)
+
+Echenique (con clip), Castilla y Elías (instantáneas con chinche): el corrector marca la ventana, lo de afuera se va, el
+marco crece y la foto se clava. Medido con [`medir_fotos.py`](medir_fotos.py) (`resultados/18-expediente/fotos.json`,
+hoja `fotos.jpg`):
+
+| | Medallón | Ventana (px de origen) | Fuera del disco | Origen por px a 300 px (corcho) | A 1080 px de alto (pantalla) |
+|---|---|---|---|---|---|
+| Echenique | 1024 | 471 × 589 | 0,01 % | 1,57 | **0,55** (se ablanda) |
+| Castilla | 2048 | 983 × 1229 | 0,04 % | 3,28 | 1,14 |
+| Elías | 1024 | 481 × 602 | 0,01 % | 1,60 | **0,56** (se ablanda) |
+
+**Veredicto:** para el corcho (fotos de 200–400 px) **la programación alcanza** en los tres: la cara queda entera, nítida y
+sin el aro. Dos límites: el aro corta la coronilla en Echenique y Elías (el medallón pone la cabeza pegada al borde), así
+que no hay busto más abierto que este; y para entrar a una cara a pantalla completa los medallones de 1024 px se
+ablandan (nitidez de laplaciano 118–132 contra 628 de Castilla, de 2048). Ahí conviene el original de Commons (Echenique
+1776 × 2544 está en disco) o regenerar/escalar en Higgsfield. Las siluetas del Ep. 1 (marino, virrey) salen bien igual.
+
+## 5 · Recortes que levitan y la exageración
+
+Retrato de Echenique en **semitono por programación** (filtro SVG: trama a 45°, umbral, dos tintas) con **borde de tijera**
+(dilatación del alfa + desplazamiento con ruido) y contorno cortado en tramos rectos; el vale de consolidación del Ep. 3
+(ChatGPT) con el mismo filtro; y cuatro recortes de Higgsfield que ya traen semitono (bolsa de monedas, apretón de manos con
+levita, signo de exclamación). Entran con rebote corto (el protagonista, el retrato, con el recorrido más largo), levitan
+con sombra larga, y se pegan en cascada con retrasos que se acortan (3,4 · 3,52 · 3,62 · 3,7 · 3,95 s), cada uno con su tic.
+
+**La exageración** (lentes oscuros a los 2,7 s, cadena de oro a los 3,05 s) va **solo sobre Echenique** porque el reparto lo
+da por responsable con fuente: «con la mayoría de sus ministros encabezó los intereses que buscaban beneficios ilícitos
+en la consolidación» (Q, pp. 171, 174) y «impune» con base Q (huyó antes de los juicios, Q, p. 183). Su cautela se
+conserva fuera del recorte: los dos millones que habría recibido son «se sospechaba» (campo `cuanto` del reparto); la cadena no dice una cifra.
+
+**Corregido:** la primera versión del semitono salía negra (la resta del filtro también restaba el alfa); ahora se suma
+el negativo de la luminancia y el alfa queda en 1. La piel clara se perdía en el blanco: la luminancia entra un poco
+oscurecida.
+
+## 6 · Cameo del gato y la sorpresa
+
+Con la hoja de personaje de Higgsfield (`mascotas/gato/`, versión con ojo ocre). El gato entra de perfil (los pasos salen
+de la distancia: no patina), se detiene frente al pescado sobre un papel (quietud antes del golpe), lo agarra (pose
+«robando», un saltito, sonido de papel) y sale de puntillas acelerando (`tenso`); queda el papel vacío. Está en un respiro,
+delante del corcho, sin víctima ni dato de sufrimiento a la vista (§4).
+
+La sorpresa es un **corte seco** de 1,4 s a fondo rojo (la imagen entra pasada de tamaño y vuelve en 0,14 s, con una
+sacudida de dos cuadros que se apaga) y corte seco de vuelta al corcho, justo después del dato («+30 000 PESOS AL AÑO»).
+Golpe y campana en el cuadro del corte. El rojo vivo es solo de este gesto.
+
+## Pase de imagen (procedimiento §3)
+
+- **Profundidad:** corcho con marco y luz de lámpara; piezas con sombra que se acorta al clavarse; recortes con sombra larga
+  en el aire y corta pegados. Cumple. Sin paralaje (el corcho es un plano: así se mira).
+- **Luz con dirección:** de arriba a la izquierda en el corcho; la sombra de las piezas cae abajo a la derecha. Cumple.
+- **Encuadre:** el corcho está compuesto en tercios; el acta y los recortes, al centro (solemnidad del dato). Cumple.
+- **Ritmo:** quietud antes de cada golpe (la pieza, el sello, el robo, el corte). Cumple; con sonido en cada golpe.
+- **Algo que se sienta:** el acta, el peso del sello; los recortes, el descaro; el gato, alivio. Lo nombra el agente; falta
+  la prueba con otra persona (`estructura-visual-motion`, guion de prueba).
+- **Paleta:** fuera de la paleta de tres acentos solo las once tintas de relación (excepción declarada) y el rojo de la
+  sorpresa. El corcho de Higgsfield salía naranja: va entonado por programación (RECURSOS.md) y con contraste 0,72 en la
+  pieza.
+- **No cumple todavía:** el corcho sigue siendo una textura ruidosa detrás de flechas finas; si en un episodio hay muchas,
+  conviene un corcho más liso o más oscuro detrás del área de lectura.
+
+## Movimiento: pesos y papeles
+
+`pesado` para la cámara que entra y para el trazo de las flechas; `solemne` para la vuelta; `tenso` para lo que cae (pieza,
+chinche, sello, recorte que se pega, gato que huye); `ligero` para la entrada de los recortes y la punta de la flecha;
+`natural` para fundidos y el hilo. Las caídas desde arriba no se deforman (se pasan de tamaño y vuelven). Se le quitó el
+movimiento a: los rótulos mientras se leen, las flechas ya dibujadas, las piezas que ya estaban, la cámara durante el
+llenado del acta.
+
+## Verificación
+
+- `npm run typecheck` y `npm run reglas`: sin errores (sin excepciones nuevas).
+- `npm run validar -- 001-el-hombre`, `-- 005-la-plata-y-el-mercurio` y `-- 002-saqueo-patriota`: «Todo en orden» en los tres.
+- Ocho clips con ffprobe (cuadros exactos), `revisar.py` sin parpadeos ni cuadros vacíos, y cuadros mirados a tamaño real
+  en cada tramo de movimiento.
+- Contraste medido (arriba). **No verificado:** la prueba con otra persona, el sonido escuchado con criterio (los efectos
+  están en su cuadro, pero nadie los escuchó), el render en la laptop de Gerson.
+
+## Qué costó
+
+Render: 151,8 s de pared los ocho finales (más una primera pasada repetida, sin registro propio). Agente y humano: no
+medidos. Créditos de Higgsfield: los de `RECURSOS.md` (15,75); esta parte no gastó.
+
+## Para Gerson (pendiente de visto bueno)
+
+1. La tabla de las once flechas (forma y color) y que el rótulo vaya al lado de la flecha, no encima tapándola.
+2. Hervido «al dibujar» por defecto; «siempre» solo en respiros.
+3. Sellos: rojo para IMPUNE y SIN PENA REGISTRADA; los demás colores de arriba.
+4. Fotos por programación para el corcho; original de Commons o Higgsfield cuando se entre a una cara a pantalla completa.
+5. La cadena y los lentes sobre Echenique.
+6. Duraciones: corcho de 8 s y acta de 12 s en la muestra; en un episodio, el acta como párrafo de 20–30 s.

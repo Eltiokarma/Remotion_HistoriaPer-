@@ -1,22 +1,22 @@
 {
   "muestra": "18c-acta",
   "etapa": "final-caliente",
-  "inicio_utc": "2026-12-01T14:38:36+00:00",
+  "inicio_utc": "2026-12-01T14:41:34+00:00",
   "comando": "npx remotion render laboratorio/remotion/index.ts lab-18c-acta laboratorio/out/18c-acta/final.mp4",
   "codigo_salida": 0,
-  "segundos_pared": 20.2,
-  "segundos_cpu": 54.9,
+  "segundos_pared": 19.3,
+  "segundos_cpu": 54.8,
   "segundos_cpu_por_tipo": {
-    "chrome": 27.4,
-    "ffmpeg": 18.5,
-    "node": 8.6,
+    "chrome": 28.5,
+    "ffmpeg": 18.3,
+    "node": 7.7,
     "otros": 0.3
   },
-  "segundos_cpu_rusage": 28.3,
+  "segundos_cpu_rusage": 26.8,
   "cpu_metodo": "segundos_cpu: suma de utime+stime de cada proceso del árbol (Chrome incluido), última lectura de /proc/<pid>/stat cada 0,25 s; lo que hace un proceso en su último cuarto de segundo se pierde. segundos_cpu_rusage: getrusage(RUSAGE_CHILDREN), solo hijos esperados; no cuenta a Chrome (registros anteriores al 2026-11-05 solo tienen esta).",
   "condicion": "caliente",
-  "pico_pss_mb": 1951,
-  "pico_rss_mb": 2617,
+  "pico_pss_mb": 1983,
+  "pico_rss_mb": 2644,
   "pico_pss_por_tipo": {
     "otros": {
       "pss_mb": 44,
@@ -24,18 +24,18 @@
       "procesos": 2
     },
     "node": {
-      "pss_mb": 433,
-      "rss_mb": 455,
+      "pss_mb": 431,
+      "rss_mb": 453,
       "procesos": 2
     },
     "ffmpeg": {
-      "pss_mb": 569,
-      "rss_mb": 587,
+      "pss_mb": 568,
+      "rss_mb": 586,
       "procesos": 1
     },
     "chrome": {
-      "pss_mb": 905,
-      "rss_mb": 1492,
+      "pss_mb": 940,
+      "rss_mb": 1537,
       "procesos": 8
     }
   },
@@ -46,18 +46,18 @@
       "procesos": 2
     },
     "node": {
-      "pss_mb": 433,
-      "rss_mb": 455,
+      "pss_mb": 431,
+      "rss_mb": 453,
       "procesos": 2
     },
     "ffmpeg": {
-      "pss_mb": 569,
-      "rss_mb": 587,
+      "pss_mb": 568,
+      "rss_mb": 586,
       "procesos": 1
     },
     "chrome": {
-      "pss_mb": 905,
-      "rss_mb": 1508,
+      "pss_mb": 940,
+      "rss_mb": 1537,
       "procesos": 8
     }
   },
@@ -86,13 +86,13 @@
   },
   "salida": {
     "archivo": "out/18c-acta/final.mp4",
-    "duracion_s": 10.005,
-    "cuadros": 300,
+    "duracion_s": 12.0,
+    "cuadros": 360,
     "ancho": 1920,
     "alto": 1080,
     "fps": "30/1",
     "codec": "h264",
     "audio": "aac",
-    "mb": 2.23
+    "mb": 2.2
   }
 }

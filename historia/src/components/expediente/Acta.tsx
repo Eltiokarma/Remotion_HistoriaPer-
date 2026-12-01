@@ -62,9 +62,15 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
   const golpe = asienta(t, sello.en, 2.2, 38, 16);
   const ks = tramo(t, sello.en - 0.16, 0.16, 'tenso');
   const color = TONOS[sello.tono];
-  const campo = (c: CampoActa, tam: number, fam: string = fuente.maquina) => (
-    <div style={{ fontFamily: fam, fontSize: tam, color: TINTA, lineHeight: 1.22, minHeight: tam * 1.22 }}>{aMaquina(c.valor, t, c.en, cps)}</div>
+  // el texto completo ocupa su lugar desde el principio (invisible) y la máquina escribe encima: nada se corre al escribir
+  const reserva = (completo: string, escrito: string, estilo: React.CSSProperties) => (
+    <div style={{ position: 'relative', ...estilo }}>
+      <div style={{ visibility: 'hidden' }}>{completo || ' '}</div>
+      <div style={{ position: 'absolute', left: 0, top: 0, right: 0 }}>{escrito}</div>
+    </div>
   );
+  const campo = (c: CampoActa, tam: number, fam: string = fuente.maquina) =>
+    reserva(c.valor, aMaquina(c.valor, t, c.en, cps), { fontFamily: fam, fontSize: tam, color: TINTA, lineHeight: 1.22 });
   const etiqueta = (s: string) => <div style={{ fontFamily: fuente.imprenta, fontSize: 25, color: ETIQUETA, letterSpacing: '0.08em', lineHeight: 1, marginBottom: 4 }}>{s}</div>;
   return (
     <div style={{ position: 'absolute', inset: 0, background: '#241c15', overflow: 'hidden' }}>
@@ -108,7 +114,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
               <div key={i} style={{ borderTop: `1.5px solid ${ETIQUETA}55`, paddingTop: 7, paddingBottom: 8 }}>
                 {etiqueta(f.etiqueta)}
                 {campo(f, f.etiqueta === 'FUENTE' ? 23 : 28, f.etiqueta === 'FUENTE' ? fuente.mono : fuente.maquina)}
-                {f.nota ? <div style={{ fontFamily: fuente.maquina, fontSize: 23, color: ETIQUETA, lineHeight: 1.2, marginTop: 4, minHeight: 28 }}>{aMaquina(f.nota, t, f.en + f.valor.length / cps, cps)}</div> : null}
+                {f.nota ? reserva(f.nota, aMaquina(f.nota, t, f.en + f.valor.length / cps, cps), { fontFamily: fuente.maquina, fontSize: 23, color: ETIQUETA, lineHeight: 1.2, marginTop: 4 }) : null}
               </div>
             ))}
           </div>

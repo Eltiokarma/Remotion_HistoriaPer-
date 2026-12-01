@@ -24,11 +24,11 @@ import { cargoYAnos, FOTOS, nombreCorto, persona, relacion } from './datos';
 // el mundo es el tablero: 1920 × 1080 con un marco de 34 px; las piezas van en coordenadas del corcho (sin el marco)
 const M = 34;
 const HUANCA = { x: 1440, y: 330, ancho: 500, aspecto: 16 / 9 };
-const BORDE = HUANCA.ancho * 0.035; // estilo clip
+const BORDE = HUANCA.ancho * 0.06; // instantánea sin pie (el clip, a ×4, cruzaba la escena como rayas)
 const VW = HUANCA.ancho - 2 * BORDE;
 const VH = VW / HUANCA.aspecto;
 // centro de la ventana de la foto en el mundo (la pieza se centra en x, y con su alto total)
-const ALTO_PIEZA = VH + 2 * BORDE;
+const ALTO_PIEZA = VH + BORDE + HUANCA.ancho * 0.14;
 const VENTANA = { x: M + HUANCA.x, y: M + HUANCA.y - ALTO_PIEZA / 2 + BORDE + VH / 2 };
 const ESC_DENTRO = 1920 / VW;
 
@@ -62,9 +62,9 @@ export const MuestraCorcho: React.FC = () => {
           <Pieza x={880} y={560} ancho={360} rot={-2} t={t} chinche={{ color: 'verde', dx: 150, dy: -95 }}>
             <Cartulina nombre={nombreCorto(ulloa)} cargo={cargoYAnos(ulloa, 1)} ancho={360} variante="b" />
           </Pieza>
-          <Pieza x={HUANCA.x} y={HUANCA.y} ancho={HUANCA.ancho} t={t}>
+          <Pieza x={HUANCA.x} y={HUANCA.y} ancho={HUANCA.ancho} t={t} chinche={{ color: 'crema', dx: 0, dy: -ALTO_PIEZA / 2 + 20 }}>
             <FotoExpediente src="videos/001-el-hombre/imagenes/higgsfield/bg-huancavelica.png" origen={[1920, 1086]} recorte={{ cx: 0.5, cy: 543 / 1920, ancho: 1 }}
-              ancho={HUANCA.ancho} aspecto={HUANCA.aspecto} estilo="clip" sepia={0.35} />
+              ancho={HUANCA.ancho} aspecto={HUANCA.aspecto} estilo="instantanea" sepia={0.35} />
           </Pieza>
           <Flecha de={[765, 225]} a={[410, 225]} tipo={soborno.tipo} texto={soborno.texto} estado="no_paso" en={-1} t={t} fps={FPS} ladoRotulo={-1} curva={0.1} />
           {/* la pieza nueva: Vega (sin retrato conocido: silueta sin rasgos) */}
