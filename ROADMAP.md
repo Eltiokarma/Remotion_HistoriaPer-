@@ -490,9 +490,9 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Entregable: historia/videos/005-la-plata-y-el-mercurio/animatic_construir.py + escenas.json + revision_A3_2026-12-01.md; historia/src/escenas/Mesa/expediente.tsx; historia/scripts/expediente_lib.py; voz_respiros en el motor; historia/out/ep1-a3.mp4 (fuera de git)
   - Depende de: `e1c-ep1-revision-a2`, `lab-18-estados-nuevos`
   - Prevista: — · Real: 2026-12-01
-  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: 914,3 s medidos en el MP4 (A2: 741,7 s). Voz: s00, s05 y s08 en una toma cada una, sin alertas REVISAR (74,8 s de pared). 121,5 s de respiros de montaje. Sin aprobar por Gerson.
-  - Evidencia: [005-la-plata-y-el-mercurio/revision_A3_2026-12-01.md](historia/videos/005-la-plata-y-el-mercurio/revision_A3_2026-12-01.md) · [005-la-plata-y-el-mercurio/narracion_tiempos.json](historia/videos/005-la-plata-y-el-mercurio/narracion_tiempos.json) · [005-la-plata-y-el-mercurio/subtitulos.es.srt](historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt) · [005-la-plata-y-el-mercurio/publicacion.md](historia/videos/005-la-plata-y-el-mercurio/publicacion.md)
+  - Tiempo: H ¿? · A ¿? · R 2632 s en contenedor · tokens ¿?
+  - Nota: 914,3 s (15:14,3) medidos con ffprobe en el MP4 a escala 0,5 (A2: 741,7 s). Voz: s00, s05 y s08 en una toma cada una, sin alertas REVISAR (74,8 s de pared). 121,5 s de respiros de montaje, intercalados en las tomas por el motor (voz_respiros). render_s es el último render completo (43 min 53 s de pared, con otro render en la misma máquina); hubo uno anterior de 2181 s. Sin aprobar por Gerson.
+  - Evidencia: [005-la-plata-y-el-mercurio/revision_A3_2026-12-01.md](historia/videos/005-la-plata-y-el-mercurio/revision_A3_2026-12-01.md) · [005-la-plata-y-el-mercurio/narracion_tiempos.json](historia/videos/005-la-plata-y-el-mercurio/narracion_tiempos.json) · [005-la-plata-y-el-mercurio/subtitulos.es.srt](historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt) · [005-la-plata-y-el-mercurio/publicacion.md](historia/videos/005-la-plata-y-el-mercurio/publicacion.md) · [005-la-plata-y-el-mercurio/recursos_A3.md](historia/videos/005-la-plata-y-el-mercurio/recursos_A3.md)
 
 ### Episodio 0·3 · La deuda defraudada
 

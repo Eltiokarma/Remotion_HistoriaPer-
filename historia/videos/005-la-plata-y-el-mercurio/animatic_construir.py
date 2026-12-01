@@ -541,7 +541,7 @@ g6a = [fondo(H + "bg-carcel.png", z=-0.3),
        txt(["LOS VEEDORES, PRESOS", "OCTUBRE DE 1760"], 760, 470, 600, vee + 0.3, 32, "papel", "imprenta", respaldo=True),
        medallon(RT + "medallon-silueta-mesia.png", 1450, 420, 240, sol, etiqueta=eti(["CRISTÓBAL DE MESÍA", "OIDOR DE LIMA · LOS SUELTA, 1761"], sol + 0.3))]
 g6b = [mesa(),
-       medallon(RT + "medallon-ulloa.png", 960, 520, 300, hol - 0.2),
+       medallon(RT + "medallon-ulloa.png", 960, 520, 300, W(s, 5) + 0.1),  # A3: llega con la frase (después del corte desde el acta la mesa quedaba vacía 2 s)
        medallon(JUEZ, 420, 420, 240, hol, etiqueta=eti(["DIEGO DE HOLGADO", "FISCAL · LE ABRE UN JUICIO"], hol + 0.3)),
        medallon(RT + "medallon-amat.png", 1500, 420, 260, ama, etiqueta=eti(["MANUEL DE AMAT", "EL NUEVO VIRREY, 1761-1776"], ama + 0.3)),
        {"tipo": "flecha", "puntos": [[560, 470], [700, 420], [810, 500]], "en": W(s, 7, "acusaron"), "dura": 0.6, "color": CORAL, "grosor": 4},

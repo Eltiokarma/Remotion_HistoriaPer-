@@ -2322,15 +2322,16 @@
         "historia/videos/005-la-plata-y-el-mercurio/revision_A3_2026-12-01.md",
         "historia/videos/005-la-plata-y-el-mercurio/narracion_tiempos.json",
         "historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt",
-        "historia/videos/005-la-plata-y-el-mercurio/publicacion.md"
+        "historia/videos/005-la-plata-y-el-mercurio/publicacion.md",
+        "historia/videos/005-la-plata-y-el-mercurio/recursos_A3.md"
       ],
       "tiempo": {
         "humano_min": null,
         "agente": null,
-        "render_s": null,
+        "render_s": 2632,
         "maquina": "contenedor"
       },
-      "nota": "914,3 s medidos en el MP4 (A2: 741,7 s). Voz: s00, s05 y s08 en una toma cada una, sin alertas REVISAR (74,8 s de pared). 121,5 s de respiros de montaje. Sin aprobar por Gerson."
+      "nota": "914,3 s (15:14,3) medidos con ffprobe en el MP4 a escala 0,5 (A2: 741,7 s). Voz: s00, s05 y s08 en una toma cada una, sin alertas REVISAR (74,8 s de pared). 121,5 s de respiros de montaje, intercalados en las tomas por el motor (voz_respiros). render_s es el último render completo (43 min 53 s de pared, con otro render en la misma máquina); hubo uno anterior de 2181 s. Sin aprobar por Gerson."
     }
   ]
 }
