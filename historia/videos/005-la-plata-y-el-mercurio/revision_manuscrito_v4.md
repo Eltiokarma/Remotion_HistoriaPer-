@@ -120,3 +120,5 @@ Rótulos nuevos: ninguno repite la frase de la voz. Los largos se parten en dos 
 ## Estado de la revisión
 
 Hecho el 1 de diciembre de 2026 por el agente del paso 2b, sin commit ni push (lo pidió el encargo). Espera el paso 3: Gerson lee los cambios de guion y ve la muestra 20.
+
+**Pasada del Escribano independiente (1 de diciembre de 2026, otro agente).** Está en [`revision_manuscrito_v4_fe.md`](revision_manuscrito_v4_fe.md). Cerró las dos medias abiertas del acta de arriba (la 2 era en realidad una alta: en 1758 el quinto ya era el diezmo, y la voz cambió; la 3 quedó con fuente) y corrigió directamente `guion-v4.md`, `linea.json`, `tomas_v4.md`, `planos_v4.md` y `fuentes.md`. Lo que este archivo dice en §2, §3 (duda 2) y §4 (puntos 1 a 5, 8, 9 y 12) quedó superado por esa pasada; no se reescribió para conservar el historial.

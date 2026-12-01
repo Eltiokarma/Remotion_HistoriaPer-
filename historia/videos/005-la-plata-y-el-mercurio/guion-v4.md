@@ -2,12 +2,12 @@
 
 **Serie:** Historia de la corrupción en el Perú (basada en Alfonso W. Quiroz, *Historia de la corrupción en el Perú*, IEP/IDL, 2013) · episodio 1
 **Formato:** 100 % Remotion · 1920×1080 · 30 fps
-**Estado:** versión 4 del 1 de diciembre de 2026, sobre `guion-v3.md` (el del animatic A3, que no se toca: es el historial). Es el paso 2b de `../DIRECCION_EXPEDIENTE.md` §18 y aplica su §17 (dirección v2). **Pendiente de Gerson: no se genera voz ni imagen hasta su visto bueno (paso 3).** Qué cambió, la fe del Escribano, las dudas y los [VERIFICAR]: [`revision_manuscrito_v4.md`](revision_manuscrito_v4.md).
+**Estado:** versión 4 del 1 de diciembre de 2026, sobre `guion-v3.md` (el del animatic A3, que no se toca: es el historial). Es el paso 2b de `../DIRECCION_EXPEDIENTE.md` §18 y aplica su §17 (dirección v2). **Pendiente de Gerson: no se genera voz ni imagen hasta su visto bueno (paso 3).** Qué cambió, las dudas y los [VERIFICAR]: [`revision_manuscrito_v4.md`](revision_manuscrito_v4.md). **Pasada del Escribano independiente** (otro agente, el mismo 1 de diciembre): [`revision_manuscrito_v4_fe.md`](revision_manuscrito_v4_fe.md); sus correcciones ya están en este archivo.
 **Archivos de esta versión:** [`linea.json`](linea.json) (la línea de tiempo: tramos, hitos, anclas de voz y fuentes) · [`planos_v4.md`](planos_v4.md) (planos, transiciones, cámara y recursos por generar, con créditos) · [`tomas_v4.md`](tomas_v4.md) (qué tomas de voz cambian) · [`pendientes_reparto_v4.md`](pendientes_reparto_v4.md) (lo que se pide cambiar en `../expediente/reparto.json`) · `fuentes.md`, sección «Manuscrito v4».
 **Pregunta central:** si los que debían corregir el abuso eran los que abusaban, ¿quién podía pararlo? (Q, p. 72). Suena hacia los 10 s y se responde en la ESC 8 (Q, p. 126).
 **Palabra del episodio:** *premio* (Q, p. 122). No cambia.
-**Duración estimada:** unos **17 min 25 s** (≈ 1045 s; el A3 midió 914,3 s). Cuenta: A3 914 s; voz nueva de s05 (+61 s: de unas 165 a unas 330 palabras, a 2,65 palabras por segundo), de s00 (+7 s) y de s10 (+9 s); aire nuevo para animar, +53 s (suma de los bloques **Aire**). Dentro del máximo de unos 20 min (§14). Se mide de nuevo con las tomas y la escaleta.
-**Formato para los scripts.** Igual que la v3: cada escena es `## ESC n — Título` y su voz va entera bajo `**VO:**`, sin negritas ni comentarios dentro. `narracion_construir.py` lee hoy `guion-v3.md`: para usar esta versión hay que apuntarlo a `guion-v4.md` y actualizar `EMOCION` (s00: 13 frases; s05: 23; s10: 13). Ese cambio no se hizo aquí: el script es de otra tarea.
+**Duración estimada:** unos **17 min 35 s** (≈ 1055 s; el A3 midió 914,3 s). Cuenta: A3 914 s; voz nueva de s05 (+70 s: de unas 165 a unas 350 palabras, a 2,65 palabras por segundo), de s00 (+7 s) y de s10 (+9 s); la frase que cambia en s02 no mueve la duración; aire nuevo para animar, +53 s (suma de los bloques **Aire**, con su margen). Dentro del máximo de unos 20 min (§14). Se mide de nuevo con las tomas y la escaleta.
+**Formato para los scripts.** Igual que la v3: cada escena es `## ESC n — Título` y su voz va entera bajo `**VO:**`, sin negritas ni comentarios dentro. `narracion_construir.py` lee hoy `guion-v3.md`: para usar esta versión hay que apuntarlo a `guion-v4.md` y actualizar `EMOCION` (s00: 13 frases; s05: 24; s10: 13; s02 sigue en 12, con una frase distinta). Ese cambio no se hizo aquí: el script es de otra tarea.
 
 Las marcas `[PAUSA n s]` y `[SILENCIO 2s]` van a la voz. Cada escena trae, después de la voz, cinco bloques cortos:
 
@@ -27,14 +27,14 @@ Lo que no se menciona vale como en `guion-v3.md` (bloques **Imagen**, **Expedien
 |---|---|---|---|
 | 1 | Explicaciones al aire: quinto real y plata piña | La ESC 5 se reescribe: para qué sirve el mercurio, qué es la piña, qué es quintar y por qué la piña sin quintar es el vehículo del fraude. Se revisaron las demás explicaciones | ESC 5; «Revisión de las explicaciones», abajo |
 | 2 | Aire para animar | Bloque **Aire** en cada escena: +53 s sin voz, casi la mitad en la ESC 5 | cada escena |
-| 3 | Línea de tiempo | `linea.json`: 6 tramos y 50 hitos de 1560 a 1826 (5 con la fecha por verificar), cada uno con su ancla de voz y su página | `linea.json`; bloque **Línea** |
+| 3 | Línea de tiempo | `linea.json`: 6 tramos y 50 hitos de 1560 a 1826 (1 con la fecha por verificar: la prisión de Alasta), cada uno con su ancla de voz y su página | `linea.json`; bloque **Línea** |
 | 4 | Nada entra antes de ser nombrado | Bloque **Piezas y anclas**; se corrigen cinco entradas adelantadas de la v3 | «Entradas adelantadas», abajo |
 | 5 | Dos bandos | Tabla de bandos con página; pedidos al reparto | «Los dos bandos»; `pendientes_reparto_v4.md` |
 | 6 | Mascotas con arco | Diez apariciones en tres escalones, en orden | «El arco de las mascotas» |
 | 7 | Utilería y expresiones | Tabla por personaje, solo con hecho del libro | «Utilería y expresiones» |
 | 8 | Ganchos | El arranque recoge la última frase del Prólogo y nombra el libro; el cierre deja la plata piña en barcos británicos y la pregunta del Ep. 2 | ESC 0 y ESC 10 |
 | 9 | Planos y recursos | Lista escena por escena y lista de Higgsfield con créditos | `planos_v4.md` |
-| 10 | Tomas de voz | Cambian s00, s05 y s10; las otras ocho, iguales | `tomas_v4.md` |
+| 10 | Tomas de voz | Cambian s00, s02 (una frase), s05 y s10; las otras siete, iguales | `tomas_v4.md` |
 
 **No cambian** el orden de las escenas, su número (`sNN` sigue apuntando a la misma toma), la pregunta, la palabra del episodio, el único silencio (ESC 6), la curva de intensidad (`3 · 1 · 3 · 3 · 4 · 3 · 5 · 4 · 3 · 3 · 1`), las actas ni sus sellos.
 
@@ -53,7 +53,7 @@ La columna del video es un riel de 1560 a 1826 (`linea.json`). El episodio **no 
 
 - **Riel en el mundo:** la cinta dentro del corcho, con marcas por década. Las piezas cuelgan de su año: **arriba, las personas y lo que hicieron; abajo, los papeles, las leyes y las cifras**. Las duraciones (un gobierno, un viaje) van como barra.
 - **Riel de cuadro:** cuando la cámara sale a un mapa o a una escena, queda la tira fina de abajo con el cursor en el año del que se habla. Nunca falta más de un plano (las dos excepciones: el fondo ocre del gato y el silencio de «y perdió»).
-- **Los cinco saltos hacia atrás** (1758 → 1735; 1749 → 1633; 1812 → 1707; 1710 → 1560; 1622 → 1758) son viajes largos y se anuncian: el destino se enciende antes de llegar. El de 1633 es el más largo (125 años antes de Ulloa) y por eso lleva tres segundos de viaje sin voz.
+- **Los cinco viajes largos** se anuncian: el destino se enciende antes de llegar. Cuatro van hacia atrás (1758 → 1735; 1749 → 1633; 1812 → 1707; 1710 → 1560) y el quinto es la vuelta (1622 → 1758). El de 1633 es el primero de más de un siglo (116 años de viaje, hasta 125 años antes de Ulloa) y por eso lleva tres segundos sin voz. El más largo hacia atrás es el de la ESC 4 (150 años); la vuelta recorre 136.
 - **Flechas:** salen del hito, no de la persona suelta. Solo está encendida la relación de la que se habla; las demás bajan al 25 % de opacidad y pierden su rótulo (§17.3).
 
 ## Entradas adelantadas que se corrigen (§17.3)
@@ -148,8 +148,8 @@ La pregunta para cada concepto: ¿un espectador nuevo entiende **cómo funciona*
 | Tributo, doble cuenta, reparto, mita, juicio de residencia | 4 | Sí; cada uno tiene su glosa y su ejemplo | Más aire entre conceptos (collage del reparto) |
 | Monopolio y adelantos | 5 | Sí | «a los mineros de Huancavelica», para no confundirlos con los mineros de plata |
 | **Para qué sirve el mercurio** | 5 | **No** | **Nuevo:** se muele el mineral, se mezcla, el mercurio se pega a la plata |
-| **Plata piña** | 5 | **No**: solo «sin sellar y sin quintar» | **Nuevo:** la pasta se exprime y se calienta, el mercurio se va en vapor y una parte se recupera; queda la piña |
-| **Quinto real, quintar** | 5 | **No**: se nombraba de paso | **Nuevo:** fundición oficial, una de cada cinco partes, el sello; la ley prohibía venderla antes |
+| **Plata piña** | 5 | **No**: solo «sin sellar y sin quintar» | **Nuevo:** la pasta se exprime en un paño y se calienta, el mercurio se va en vapor y una parte se recupera; queda la piña |
+| **Quinto real, quintar** | 5 | **No**: se nombraba de paso | **Nuevo:** fundición oficial, la parte del rey (el nombre viene de la quinta parte; en los años de Ulloa ya era la décima), quintar es pagarla, el sello; la ley prohibía venderla antes |
 | **Por qué importa la piña sin quintar** | 5 | **No** | **Nuevo:** no figura en ningún libro, no pagó el quinto y con ella se paga el contrabando |
 | Veedor, fiador, visitador, intendente | 6 y 7 | Sí | — |
 | PBI, «de cada diez pesos del gasto» | 9 | Sí | El bloque IV del gráfico («rentas perdidas por el contrabando») ahora se entiende por la ESC 5 |
@@ -268,15 +268,15 @@ Pero el abuso que denunciaban venía de mucho antes. [PAUSA 0,5s] Según Ulloa y
 
 Según Quiroz, el rey los vendía para pagar sus guerras en Europa sin cobrarles más impuestos a las élites de aquí. [PAUSA 1,2s]
 
-Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos. [PAUSA 0,4s] Murió antes de llegar a Lima. [PAUSA 1s] Según Quiroz, una carta anónima de esos años lo explicaba: el que compraba un cargo también vendía. [PAUSA 1s] Esa práctica se abolió recién en mil ochocientos doce. [PAUSA 1,2s]
+Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos. [PAUSA 0,4s] Murió antes de llegar a Lima. [PAUSA 1s] Según Quiroz, una carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía. [PAUSA 1s] Esa práctica se abolió recién en mil ochocientos doce. [PAUSA 1,2s]
 
 Para lo que el virrey ganaba ilegalmente desde su puesto, Quiroz usa una palabra: su premio. [PAUSA 2,5s]
 
 Entonces, el rey vendía los cargos, y el que pagaba por uno venía a sacar de él lo que había pagado. [PAUSA 2s]
 
-**Voz v4:** **igual** (`voz/s02.mp3`, 12 frases).
+**Voz v4:** **cambia una frase** (12 frases, como la v3). La 9 decía «una carta anónima de esos años»; ahora dice el año, «de mil seiscientos sesenta». Por qué: la frase viene justo después de Cañete (década de 1690) y la carta es treinta años anterior (Q, p. 103 y n. 97): «esos años» ponía la carta en la década equivocada. Corrección del Escribano; las otras once, iguales.
 
-**Línea:** el viaje más largo del episodio: **1749 → 1633** (116 años hacia atrás; 125 antes de Ulloa). Después avanza con la voz: 1687, la década de 1690, 1660 (retrocede un paso, corto) y salta a **1812**. La venta de cargos queda como **barra** de 1633 a 1812: casi dos siglos a la vista. Hitos: `h-venta-1633`, `h-oidor-1687`, `h-canete-1690`, `h-carta-1660`, `h-abolida-1812`.
+**Línea:** el primer viaje de más de un siglo: **1749 → 1633** (116 años hacia atrás; 125 antes de Ulloa). Después avanza con la voz: 1687, la década de 1690, 1660 (retrocede un paso, corto) y salta a **1812**. La venta de cargos queda como **barra** de 1633 a 1812: casi dos siglos a la vista. Hitos: `h-venta-1633`, `h-oidor-1687`, `h-canete-1690`, `h-carta-1660`, `h-abolida-1812`.
 
 **Piezas y anclas:**
 
@@ -290,7 +290,7 @@ Entonces, el rey vendía los cargos, y el que pagaba por uno venía a sacar de �
 | «sus guerras en Europa» | El mapa: una flecha de monedas cruza el Atlántico. La cita, chica | Q, p. 70 |
 | «el conde de Cañete» | El sillón del virrey sube al mostrador: `250 000 PESOS · DÉCADA DE 1690`. Ficha de Cañete, sin color | Q, p. 71 y n. 25 |
 | «Murió antes de llegar a Lima» | El sillón queda vacío. Sello chico `MURIÓ ANTES DE LLEGAR`. **Mascota 4** | Q, p. 71 |
-| «una carta anónima» | La frase en la pizarra, sin comillas: `CARTA ANÓNIMA · LIMA, 12 DE NOVIEMBRE DE 1660` | Q, p. 103 y n. 97 |
+| «una carta anónima de mil seiscientos sesenta» | La frase en la pizarra, sin comillas: `CARTA ANÓNIMA · LIMA, 12 DE NOVIEMBRE DE 1660` | Q, p. 103 y n. 97 |
 | «mil ochocientos doce» | El mostrador se cierra; la barra llega a 1812 | Q, p. 72 |
 | «su premio» | La palabra del episodio, a pantalla completa, quieta 2,5 s | Q, p. 122 |
 | «Entonces, el rey vendía los cargos» | Vuelta al corcho: la Corona, Cañete con `COMPRÓ EL CARGO`, la cartulina de la pirámide con un piso, `PREMIO DEL VIRREY` | Q, pp. 70-72 |
@@ -333,7 +333,7 @@ Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas. Lo 
 | «fuertemente endeudado» | La cita, en rojo de corrector; `TAL VEZ CONTABA CON RECUPERAR SU FORTUNA` | Q, p. 94 |
 | «Se asoció con comerciantes de alto rango» | Nota `SOCIOS COMERCIANTES, NACIDOS EN ESPAÑA`. **Los dos puros** | Q, p. 94 |
 | «mercancía de contrabando» | En la pizarra: `CONTRABANDO = CONTRAVENIR UN BANDO O DECRETO`. Fardos de tres tipos, que se apilan | Q, p. 93 |
-| «en barcos franceses» | La costa de Pisco (imagen grande, paneo de sur a norte). **Tres barcos distintos**, cada uno su recorte, con pabellón blanco [VERIFICAR]. `3 BARCOS FRANCESES · PISCO` | Q, p. 94 |
+| «en barcos franceses» | La costa de Pisco (imagen grande, paneo de sur a norte). **Tres barcos distintos**, cada uno su recorte, con el pabellón mercante francés de la norma de 1661 (azul con cruz blanca; el blanco liso era de los buques del rey: `fuentes.md`, «Banderas»). `3 BARCOS FRANCESES · PISCO` | Q, p. 94 |
 | «unos tres millones de pesos» | Rótulo sobre los fardos: `UNOS 3 MILLONES DE PESOS EN MERCANCÍA` | Q, p. 94 |
 | «el virrey se quedó con la cuarta parte» | Un cuarto de los fardos viaja en arco al sillón: `25 %`. **El fajo de billetes.** Flecha de **dinero**. Cadena, dos lentes y gorra. **Mascota 5 (la sorpresa)** | Q, p. 94; p. 124 |
 | «comerciantes rivales» | Ficha `ESPINOSA DE LOS MONTEROS · FACCIÓN RIVAL`, marco **añil** | Q, p. 95 |
@@ -411,9 +411,9 @@ La escena que más cambia. Es la secuencia propia del episodio (el camino del me
 **VO:**
 Pero no solo se exprimía a los indios: también al rey, en su propia mina. [PAUSA 0,5s] El mercurio era un monopolio de la Corona: solo el rey podía comprarlo y repartirlo. [PAUSA 0,4s] Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros de Huancavelica. [PAUSA 1,5s]
 
-¿Y para qué servía ese mercurio? [PAUSA 0,5s] En las minas de plata, el mineral se molía y se mezclaba con mercurio. [PAUSA 0,4s] El mercurio se pega a la plata y la separa de la piedra. [PAUSA 0,8s] Esa pasta de plata y mercurio se exprimía y después se calentaba. [PAUSA 0,5s] Con el calor, el mercurio se iba en vapor, y una parte se recogía para usarla otra vez. [PAUSA 0,8s] Lo que quedaba era una masa de plata esponjosa, en forma de cono: la piña. [PAUSA 2,5s]
+¿Y para qué servía ese mercurio? [PAUSA 0,5s] Para sacar la plata, el mineral se molía y se mezclaba con mercurio. [PAUSA 0,4s] El mercurio se pega a la plata y la separa de la piedra. [PAUSA 0,8s] Esa pasta de plata y mercurio se exprimía en un paño y después se calentaba. [PAUSA 0,5s] Con el calor, el mercurio se iba en vapor, y una parte se recogía para usarla otra vez. [PAUSA 0,8s] Lo que quedaba era una masa de plata esponjosa, en forma de cono: la piña. [PAUSA 2,5s]
 
-Pero una piña todavía no era plata legal. [PAUSA 0,5s] Había que llevarla a la fundición oficial, donde la fundían en barras. [PAUSA 0,4s] De cada cinco partes, una era para el rey: el quinto real. [PAUSA 0,6s] Pagado el quinto, a la barra le ponían un sello, y a eso se le llamaba quintar. [PAUSA 0,8s] La ley prohibía vender la plata antes de quintarla. [PAUSA 1,5s]
+Pero una piña todavía no era plata legal. [PAUSA 0,5s] Había que llevarla a la fundición oficial, donde la fundían en barras. [PAUSA 0,4s] Allí el rey cobraba su parte: el quinto real. [PAUSA 0,6s] El nombre venía de cuando era la quinta parte; en los años de Ulloa, en el Perú ya se pagaba la décima. [PAUSA 0,8s] Pagar esa parte se llamaba quintar, y la barra ya quintada salía con su sello. [PAUSA 0,8s] La ley prohibía vender la plata antes de quintarla. [PAUSA 1,5s]
 
 Ahí entraba el fraude. [PAUSA 0,5s] Según Ulloa, los mineros de Huancavelica vendían mercurio por su cuenta a particulares, en vez de entregarlo al almacén del rey. [PAUSA 0,8s] Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto. [PAUSA 1s] Y una piña sin quintar servía para comprar: era el medio preferido para pagar la mercancía de contrabando. [PAUSA 0,6s] Según Quiroz, los que más ganaban con ese contrabando eran los comerciantes de Lima. [PAUSA 0,8s] Así el rey perdía dos veces: el quinto de la plata y el impuesto de la mercancía. [PAUSA 2s]
 
@@ -421,23 +421,25 @@ Y según Ulloa, las deudas de los mineros pasaron años sin cobrarse, por un des
 
 Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y el mercurio del rey terminaba haciendo plata para otros. [PAUSA 2s]
 
-**Voz v4:** **cambia** (23 frases; la v3 tenía 11). Toma nueva de s05.
+**Voz v4:** **cambia** (24 frases; la v3 tenía 11). Toma nueva de s05.
 
 | # | Frase | Marca |
 |---|---|---|
 | 1-2 | «Pero no solo se exprimía…», «El mercurio era un monopolio…» | IGUAL |
 | 3 | «…les adelantaba dinero a los mineros de Huancavelica.» | CAMBIA (suma «de Huancavelica»: enseguida aparecen los mineros de plata, que son otros) |
 | 4 | «¿Y para qué servía ese mercurio?» | NUEVA |
-| 5-6 | «En las minas de plata, el mineral se molía…», «El mercurio se pega a la plata…» | NUEVAS (la amalgamación, sin la palabra) |
-| 7-8 | «Esa pasta de plata y mercurio se exprimía…», «Con el calor, el mercurio se iba en vapor…» | NUEVAS (lo que pidió Gerson: el mercurio se recupera al calentar) |
+| 5-6 | «Para sacar la plata, el mineral se molía…», «El mercurio se pega a la plata…» | NUEVAS (la amalgamación, sin la palabra). El Escribano cambió «En las minas de plata» por «Para sacar la plata»: el mineral no se molía en la mina, sino en el ingenio, y así la frase contesta la pregunta |
+| 7-8 | «Esa pasta de plata y mercurio se exprimía en un paño…», «Con el calor, el mercurio se iba en vapor…» | NUEVAS (lo que pidió Gerson: el mercurio se recupera al calentar). Con fuente: Barba, *Arte de los metales*, libro II, caps. XXIII y XXIV; Bakewell (1984), p. 116 |
 | 9 | «Lo que quedaba era una masa de plata esponjosa, en forma de cono: la piña.» | NUEVA (qué es la piña) |
-| 10-13 | «Pero una piña todavía no era plata legal.» … «…y a eso se le llamaba quintar.» | NUEVAS (fundición, quinto, sello, quintar). Reemplazan «Al fundir la plata en barras selladas, se le pagaba al rey la quinta parte: el quinto real.» |
-| 14 | «La ley prohibía vender la plata antes de quintarla.» | NUEVA |
-| 15 | «Ahí entraba el fraude.» | NUEVA (señal de estructura) |
-| 16 | «Según Ulloa, los mineros de Huancavelica vendían mercurio por su cuenta a particulares, en vez de entregarlo al almacén del rey.» | CAMBIA (antes: «…lo vendían por su cuenta a particulares, que lo usaban para refinar a escondidas.») |
-| 17 | «Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.» | CAMBIA (antes: «La plata que no pasaba por esa fundición quedaba como plata piña: sin sellar y sin quintar.») |
-| 18-19 | «Y una piña sin quintar servía para comprar…», «Según Quiroz, los que más ganaban…» | CAMBIAN (antes: «Con ella, los comerciantes de Lima pagaban el contrabando.» El libro dice que la piña era el medio preferido y que los comerciantes de Lima eran los principales beneficiarios; no dice que solo ellos pagaran con ella) |
-| 20-23 | «Así el rey perdía dos veces…», «Y según Ulloa, las deudas…», «Algunos sacaban mineral…», «Entonces…» | IGUALES |
+| 10-11 | «Pero una piña todavía no era plata legal.», «Había que llevarla a la fundición oficial…» | NUEVAS. Con las tres que siguen reemplazan «Al fundir la plata en barras selladas, se le pagaba al rey la quinta parte: el quinto real.» |
+| 12-13 | «Allí el rey cobraba su parte: el quinto real.», «El nombre venía de cuando era la quinta parte; en los años de Ulloa, en el Perú ya se pagaba la décima.» | NUEVAS, **corregidas por el Escribano**. El borrador decía «De cada cinco partes, una era para el rey»: en el Perú el quinto de la plata bajó al diezmo en 1736 (real cédula del 28 de enero de 1735), y Ulloa llega en 1758. El nombre «quinto» siguió; la tasa, no (`fuentes.md`, «Manuscrito v4») |
+| 14 | «Pagar esa parte se llamaba quintar, y la barra ya quintada salía con su sello.» | NUEVA, corregida: quintar es pagar el quinto (DLE), no poner el sello |
+| 15 | «La ley prohibía vender la plata antes de quintarla.» | NUEVA |
+| 16 | «Ahí entraba el fraude.» | NUEVA (señal de estructura) |
+| 17 | «Según Ulloa, los mineros de Huancavelica vendían mercurio por su cuenta a particulares, en vez de entregarlo al almacén del rey.» | CAMBIA (antes: «…lo vendían por su cuenta a particulares, que lo usaban para refinar a escondidas.») |
+| 18 | «Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.» | CAMBIA (antes: «La plata que no pasaba por esa fundición quedaba como plata piña: sin sellar y sin quintar.») |
+| 19-20 | «Y una piña sin quintar servía para comprar…», «Según Quiroz, los que más ganaban…» | CAMBIAN (antes: «Con ella, los comerciantes de Lima pagaban el contrabando.» El libro dice que la piña era el medio preferido y que los comerciantes de Lima eran los principales beneficiarios; no dice que solo ellos pagaran con ella) |
+| 21-24 | «Así el rey perdía dos veces…», «Y según Ulloa, las deudas…», «Algunos sacaban mineral…», «Entonces…» | IGUALES |
 
 **Línea:** vuelta a **1758** (viaje de 1622 a 1758, hacia adelante, por primera vez en mucho rato: se siente como regresar a casa). El riel de cuadro se queda fijo en `1758` durante toda la explicación del proceso: no es un suceso con fecha, es cómo funcionaba. Hitos: `h-monopolio-1758`, `h-pina-fraude-1758`.
 
@@ -449,25 +451,27 @@ Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y e
 | «un monopolio de la Corona» | La línea plateada sale de la mina hacia el `ALMACÉN REAL DE AZOGUE` (edificio con escudo). Rótulo `MONOPOLIO REAL: COMPRA Y DISTRIBUCIÓN` | Q, p. 59; p. 85 |
 | «les adelantaba dinero» | Flecha de **dinero** del almacén a la nota `MINEROS DE AZOGUE`: `ADELANTOS DEL TESORO` | Q, p. 84 |
 | «¿Y para qué servía ese mercurio?» | El camino del mercurio sigue por el mapa hasta un ingenio de plata. Quintales de azogue a lomo de mula | Q, p. 59 |
-| «el mineral se molía» | **Paso 1:** el molino y la harina de mineral, gris | F1 [VERIFICAR página] |
-| «se mezclaba con mercurio» | **Paso 2:** el mercurio cae en gotas sobre el mineral molido. `SE MEZCLA` | Q, p. 59 («el proceso de amalgamación»); F1 |
+| «el mineral se molía» | **Paso 1:** el molino y la harina de mineral, gris | Barba, libro II («Del moler los metales»: «harina»); Bakewell (1984), p. 113 |
+| «se mezclaba con mercurio» | **Paso 2:** el mercurio cae en gotas sobre el mineral molido. `SE MEZCLA` | Q, p. 59 («el proceso de amalgamación»); Barba, libro II |
 | «se pega a la plata y la separa de la piedra» | Las gotas recogen puntos brillantes y se juntan en una pasta; la piedra queda aparte, opaca. `AMALGAMA = MERCURIO + PLATA` | DLE, *amalgama* |
-| «se exprimía» | **Paso 3:** la pasta dentro de un paño que se retuerce; gotea mercurio a una vasija | F1 [VERIFICAR página] |
-| «se calentaba» | **Paso 4:** la pasta en su molde, bajo una campana de barro, sobre el fuego | DLE, *piña* («se destila en los hornos») |
+| «se exprimía en un paño» | **Paso 3:** la pasta dentro de un paño que se retuerce; gotea mercurio a una vasija | Barba, libro II, cap. XXIII («se exprime por dos lienzos fuertes») |
+| «se calentaba» | **Paso 4:** la pasta en su molde, bajo una campana (la «caperuza»), sobre el fuego | DLE, *piña* («se destila en los hornos»); Barba, libro II, caps. XXIII y XXIV |
 | «el mercurio se iba en vapor» | Vapor plateado sube por la campana | DLE, *piña* |
-| «una parte se recogía» | El vapor se enfría y vuelve a caer en gotas a otra vasija; **una parte se escapa por arriba**. `SE RECUPERA EN PARTE` | F1 [VERIFICAR página] |
+| «una parte se recogía» | El vapor se enfría y vuelve a caer en gotas a una vasija con agua; **una parte se escapa**. `SE RECUPERA EN PARTE` | Barba, libro II, cap. XXIV (el vapor «caerá por el pico en el vaso»); cap. XXIII (la pérdida «en la desazogadera»); Bakewell (1984), p. 116 |
 | «la piña» | **Paso 5:** se levanta la campana: el cono de plata, esponjoso, solo, grande, quieto. `PLATA PIÑA` | DLE, *piña*; Q, p. 92 |
 | «no era plata legal» | La piña sobre la mesa, sin ninguna marca. Un signo de pregunta de recorte al lado | Q, p. 92 |
 | «la fundición oficial… en barras» | **Paso 6:** la casa de fundición; la piña entra al crisol y sale una barra | Q, p. 92 |
-| «De cada cinco partes, una era para el rey» | La barra se divide en cinco; una se separa y va al cofre con escudo. `QUINTO REAL = 1 DE CADA 5 (20 %)` | Q, p. 92 |
-| «le ponían un sello» | El punzón cae sobre la barra: la marca. Golpe seco | Q, p. 92 («barras selladas oficialmente») |
-| «quintar» | En la pizarra: `QUINTAR = PAGAR EL QUINTO Y RECIBIR EL SELLO` | DLE, *quintar* [VERIFICAR]; Q, p. 92 |
+| «el rey cobraba su parte: el quinto real» | De la barra se separa una parte, que va al cofre con escudo. `QUINTO REAL = LA PARTE DEL REY` | Q, p. 92 |
+| «cuando era la quinta parte» | La barra aparece marcada en cinco, con una parte encendida | Q, p. 92 (el 20 por ciento); Brown, «Quinto Real» |
+| «ya se pagaba la décima» | El corrector rehace las marcas: ahora son diez, y la parte del rey se achica a la mitad. `EN EL PERÚ, DESDE 1736: LA DÉCIMA PARTE` | Brown, «Quinto Real»; Barragán (2016) |
+| «quintar» | En la pizarra: `QUINTAR = PAGAR AL REY EL QUINTO` | DLE, *quintar*, 3.ª acepción |
+| «salía con su sello» | El punzón cae sobre la barra: la marca. Golpe seco | Q, p. 92 («barras selladas oficialmente») |
 | «La ley prohibía vender la plata antes de quintarla» | Lado a lado, quietas: la barra con sello (`PUEDE VENDERSE`) y la piña sin sello (`PROHIBIDO VENDERLA`), tachada por el corrector | Q, p. 129, n. 2 |
 | «Ahí entraba el fraude» | El camino del mercurio vuelve a la mina; todo lo anterior queda chico, arriba, como esquema de seis pasos | — |
 | «vendían mercurio por su cuenta a particulares» | La línea plateada se parte: la rama oficial va al almacén; la otra, con borde rojo, a la nota `PARTICULARES`. Flecha de **flujo** `AZOGUE DESVIADO` · `SEGÚN ULLOA` | Q, p. 86 |
 | «plata piña que nadie registraba» | Los pasos 2 a 5 se repiten en chico y rápido, de noche; sale una pila de piñas. El libro del rey, abierto, con el renglón en blanco | Q, p. 84 |
 | «no pagaba el quinto» | En el esquema, los pasos 6 (fundición, quinto, sello) se tachan en rojo: la piña se los salta | Q, p. 84; p. 92 |
-| «para pagar la mercancía de contrabando» | Una playa de noche; una lancha sin bandera lleva las piñas al barco y vuelve con fardos. Flecha de **flujo** `PLATA PIÑA`. **Mascota 6** | Q, pp. 92-93 |
+| «para pagar la mercancía de contrabando» | Una playa de noche; una lancha lleva las piñas a un barco y vuelve con fardos. **Ni la lancha ni el barco llevan bandera**: para estos años el libro no dice de qué país eran. Flecha de **flujo** `PLATA PIÑA`. **Mascota 6** | Q, pp. 92-93 |
 | «los comerciantes de Lima» | Nota `COMERCIANTES DE LIMA`, borde almagre, con fajo y puro; `PRINCIPALES BENEFICIARIOS` | Q, p. 93 |
 | «perdía dos veces: el quinto de la plata y el impuesto de la mercancía» | Dos casillas vacías en el libro del rey: `QUINTO REAL` y `ALCABALA (IMPUESTO A LAS VENTAS)`. **Mascota 7** | Q, p. 122 |
 | «las deudas de los mineros» | El libro de deudas, con las fechas que pasan | Q, p. 87 y n. 63 |
@@ -478,7 +482,7 @@ Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y e
 - Después de «la separa de la piedra» (pausa de 0,8 s): **+2,5 s**. Las gotas de mercurio corren por el mineral molido y se juntan solas; el tintineo líquido, sin voz.
 - Después de «para usarla otra vez» (pausa de 0,8 s): **+3 s**. El vapor sube, se enfría y gotea; una parte se va. Es el dato que pidió Gerson y es puro movimiento.
 - Después de «la piña» (pausa de 2,5 s, sin tocar): la campana se levanta y la piña queda sola, quieta, a pantalla. **+0 s** (la pausa ya alcanza).
-- Después de «quintar» (pausa de 0,8 s): **+2,5 s**. El punzón cae, la barra sellada brilla; al lado, la piña sin marca. Las dos quietas.
+- Después de «salía con su sello» (pausa de 0,8 s): **+2,5 s**. El punzón cae, la barra sellada brilla; al lado, la piña sin marca. Las dos quietas.
 - Después de «el medio preferido para pagar la mercancía de contrabando» (pausa de 0,6 s): **+5 s**. La playa de noche, la lancha, el barco, el cuervo que llega tarde.
 - Después de «el impuesto de la mercancía» (pausa de 2 s): **+3 s**. Las dos casillas vacías y la moneda del cuervo.
 - El respiro del corcho completo del A3 (4 s) se conserva; el del cuervo del A3 (5 s) se reemplaza por los de arriba.
@@ -486,7 +490,7 @@ Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y e
 
 **Mascotas:** 6 y 7 (escalón 2). **Utilería:** fajo y puro sobre la nota de los comerciantes de Lima. **Expresiones:** ninguna.
 
-**Fuente** (el detalle, con las citas, en `fuentes.md`, «Manuscrito v4»): Q, p. 59 (mercurio, «insumo fundamental en el proceso de amalgamación para refinar la plata»; monopolio real); p. 84 (adelantos; mercurio desviado «hacia la producción de plata piña, no registrada ni gravada, destinada al contrabando»); p. 86 (ventas ilegales «en lugar de… depositar el mineral en los reales almacenes», según Ulloa); p. 92 («plata piña, es decir, plata sin sellar ni quintar»; el quinto del 20 % «al momento de fundirla en barras selladas oficialmente»; «el medio preferido para la adquisición de artículos de importación de contrabando»); p. 93 (los comerciantes de Lima, «principales beneficiarios del contrabando»); p. 122 (el quinto y la alcabala perdidos); **p. 129, n. 2** (edicto de La Serna, 1824: «las leyes que prohíben el comercio de ellos antes de estar quintados»; cotejado en la parte 2 del libro). Fuera de Quiroz: **DLE**, *piña*, acepción de ingeniería («Masa esponjosa de plata, de forma cónica, que queda en los moldes, donde se destila en los hornos la pella sacada de minerales argentíferos»); *pella* y *amalgama*. **F1** = la descripción del beneficio por amalgamación (exprimir la pella en un paño; recoger el mercurio que se evapora): es conocimiento común de la historia minera, pero **no tiene todavía página en una fuente abierta en esta sesión** [VERIFICAR]; candidatos en `revision_manuscrito_v4.md`.
+**Fuente** (el detalle, con las citas, en `fuentes.md`, «Manuscrito v4»): Q, p. 59 (mercurio, «insumo fundamental en el proceso de amalgamación para refinar la plata»; monopolio real); p. 84 (adelantos; mercurio desviado «hacia la producción de plata piña, no registrada ni gravada, destinada al contrabando»); p. 86 (ventas ilegales «en lugar de… depositar el mineral en los reales almacenes», según Ulloa); p. 92 («plata piña, es decir, plata sin sellar ni quintar»; el quinto del 20 % «al momento de fundirla en barras selladas oficialmente»; «el medio preferido para la adquisición de artículos de importación de contrabando»); p. 93 (los comerciantes de Lima, «principales beneficiarios del contrabando»); p. 122 (el quinto y la alcabala perdidos); **p. 129, n. 2** (edicto de La Serna, 1824: «las leyes que prohíben el comercio de ellos antes de estar quintados»; cotejado en la parte 2 del libro). Fuera de Quiroz: **DLE**, *piña*, acepción de ingeniería («Masa esponjosa de plata, de forma cónica, que queda en los moldes, donde se destila en los hornos la pella sacada de minerales argentíferos»); *pella*, *amalgama* y *quintar* («Pagar al rey el derecho llamado quinto»). **El proceso**: Álvaro Alonso Barba, *Arte de los metales* (1640), libro II, cap. XXIII, «Del hacer las piñas y desazogarlas», y cap. XXIV (el azogue «se exprime por dos lienzos fuertes»; de la pella seca se hacen en moldes «las que llamamos piñas»; con el fuego, el azogue «convertido en vapor» se enfría y cae en un vaso con agua; la pérdida «en la desazogadera»); Peter Bakewell, «Mining in colonial Spanish America» (1984), pp. 113 y 116. **La tasa**: en el Perú el quinto de la plata bajó al diezmo en 1736 (Kendall W. Brown, «Quinto Real»; Rossana Barragán, 2016, que fecha la real cédula el 28 de enero de 1735). Quiroz escribe «20 por ciento» sin fecha (p. 92): vale para el origen del nombre, no para los años de Ulloa.
 
 ---
 
@@ -526,7 +530,7 @@ Le mandó a Amat una última carta, con los delitos que el virrey había dejado 
 | «el nuevo virrey, Manuel de Amat» | Su foto, marco **almagre**, `INVESTIGADO`. Ficha `MANUEL DE AMAT Y JUNYENT · VIRREY 1761-1776`. Arranca su barra | Q, p. 87; p. 106 |
 | «los mismos delitos que él había denunciado» | El texto de la denuncia de Ulloa se copia sobre su propio expediente, en rojo. Dos flechas de **denuncia** hacia Ulloa | Q, p. 88 |
 | «Amat estaba furioso» | **Expresión: Amat furioso**, con la tira `SEGÚN ULLOA` | Q, p. 88 y n. 68 |
-| «el soborno acostumbrado de ese puesto: diez mil pesos» | **Expresión: Amat con la mano extendida.** El sobre cerrado se queda en la mesa de Ulloa. Flecha de **dinero punteada**: `SOBORNO NEGADO: 10 000` · `SEGÚN ULLOA` | Q, p. 88 y n. 68 |
+| «el soborno acostumbrado de ese puesto: diez mil pesos» | **Expresión: Amat con la mano extendida.** El sobre cerrado se queda en la mesa de Ulloa. Flecha de **dinero punteada**: `SOBORNO NEGADO: 10 000 PESOS` · `SEGÚN ULLOA` | Q, p. 88 y n. 68 |
 | «el premio del virrey» | La palabra *premio* baja de la pirámide y se posa sobre el sobre | Q, p. 122 |
 | «un purgatorio de continuos desabrimientos» | **Expresión: Ulloa agobiado.** La cita en tarjeta; `DESABRIMIENTO: DISGUSTO` | Q, p. 83 y n. 54 |
 | «dejó el Perú» | El cursor llega a `1764`; la foto de Ulloa sale del mapa hacia el norte | Q, p. 84; p. 90 |
@@ -623,7 +627,7 @@ Entonces, ¿quién podía pararlo? [PAUSA 0,5s] Ulloa perdió, Túpac Amaru fue 
 | «fraude de alto vuelo» | Campo «cuánto»; **cadena grande y un par de lentes** | Q, p. 106; p. 123; p. 124 |
 | «la apropiación de joyas y propiedades» | **Anillos y cofre de joyas**, con `CARGOS DE SU RESIDENCIA` | Q, p. 106 |
 | «le exigieron fiadores, por cien mil pesos» | Campo «qué le pasó», primera línea; la ficha de Alasta parpadea | Q, p. 108 |
-| «lo demandaron por más de setecientos cincuenta mil» | Flecha de **deuda** `DEMANDAS: +750 000` | Q, pp. 108-109 |
+| «lo demandaron por más de setecientos cincuenta mil» | Flecha de **deuda** `DEMANDAS: MÁS DE 750 000 PESOS` | Q, pp. 108-109 |
 | «el libro no dice cómo terminó» | Flecha de **castigo** tachada, `SENTENCIA: NO CONSTA`. Sello `SIN PENA REGISTRADA`. **Mascota 8** | Q, p. 106, n. 108 |
 | «el historiador no es un juez» | La cita, en tarjeta | Q, p. 43 |
 | «funcionarios medianos, o sobre los que denunciaban» | Se encienden Alasta y el oficial de 1711 | Q, p. 90; p. 96 |
@@ -661,7 +665,7 @@ Entonces, según Quiroz, el abuso que denunció Ulloa costaba el equivalente a e
 
 **Voz v4:** **igual** (`voz/s09.mp3`, 10 frases).
 
-**Línea:** la única escena donde **el gráfico se apoya en el riel**: las siete barras del cuadro 1.2 crecen cada una sobre su década, de 1750 a 1819, en el mismo riel del corcho. Así el espectador ve que la década de Ulloa (`1750-59` y `1760-69`) es la más cara de las siete. Hito con duración: `h-cuadro-1750-1819`.
+**Línea:** la única escena donde **el gráfico se apoya en el riel**: las siete barras del cuadro 1.2 crecen cada una sobre su década, de 1750 a 1819, en el mismo riel del corcho. Así el espectador ve que las dos décadas de Ulloa (`1750-59` y `1760-69`) son las que más pesan sobre el gasto de las siete (59 % y 55 %). Hito con duración: `h-cuadro-1750-1819`.
 
 **Piezas y anclas:**
 
@@ -696,7 +700,7 @@ La colonia dejó también un crédito público: préstamos con interés que la �
 
 El informe secreto de Ulloa y Juan se publicó recién en mil ochocientos veintiséis, en Londres. [PAUSA 0,4s] Un comerciante inglés lo editó para advertir sobre las malas condiciones políticas y de inversión que heredaban las nuevas repúblicas. [PAUSA 0,8s] Para entonces, el Perú ya le debía plata a Londres. [PAUSA 1,5s]
 
-Entonces, la colonia se fue, pero dejó sus militares, sus préstamos y sus redes de favores. [PAUSA 1s] Y la plata piña siguió saliendo a escondidas, ahora en barcos de guerra británicos. [PAUSA 1,5s]
+Entonces, la colonia se fue, pero dejó sus militares, sus préstamos y sus redes de favores. [PAUSA 1s] Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos. [PAUSA 1,5s]
 
 Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar la plata. [PAUSA 1,2s] Próximo episodio: Saqueo patriota. [PAUSA 2s]
 
@@ -705,7 +709,7 @@ Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar l
 | # | Frase | Marca |
 |---|---|---|
 | 1-10 | de «Pero la colonia se acabó…» a «…sus redes de favores.» | IGUALES |
-| 11 | «Y la plata piña siguió saliendo a escondidas, ahora en barcos de guerra británicos.» | NUEVA (Q, p. 141). Cierra el hilo de la ESC 5 y siembra el del Ep. 2 |
+| 11 | «Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.» | NUEVA (Q, p. 141). Cierra el hilo de la ESC 5 y siembra el del Ep. 2. El Escribano sumó «muchas veces»: el libro dice «frecuentemente en naves de guerra británicas y de otras nacionalidades» |
 | 12 | «Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar la plata.» | NUEVA. Es una pregunta, no un dato: la contesta el Ep. 2 |
 | 13 | «Próximo episodio: Saqueo patriota.» | IGUAL |
 
@@ -726,13 +730,13 @@ Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar l
 | «ya le debía plata a Londres» | Línea punteada de Lima a Londres, con `1822` | Q, pp. 136-139 |
 | «sus militares, sus préstamos y sus redes de favores» | Vuelta al corcho: el caudillo, el pagaré y la pirámide, uno por palabra | Q, p. 127 |
 | «la plata piña siguió saliendo a escondidas» | La playa de noche de la ESC 5, la misma lancha con las mismas piñas | Q, p. 141 |
-| «en barcos de guerra británicos» | El barco ya no es el francés de 1707: un buque de guerra británico, con su pabellón [VERIFICAR]. Cruza el cuadro y tapa | Q, p. 141 |
+| «en barcos de guerra británicos» | El barco ya no es el de la ESC 5, que no tenía bandera: es un buque de guerra británico, con la enseña roja y la Unión de 1801 en el cantón (`fuentes.md`, «Banderas»). En el riel, chico: `UN CASO: 4 DE JULIO DE 1825`. Cruza el cuadro y tapa | Q, p. 141 y n. 33 |
 | «quién pagó la guerra de la independencia» | Detrás del barco, el corcho, visto desde lejos; el borde derecho vacío, con la tira `1822 →` | — |
 | «Próximo episodio: Saqueo patriota» | La tarjeta `PRÓXIMO · LONDRES, 1822 · SAQUEO PATRIOTA`, clavada en el borde vacío. Sello `CONTINÚA` sobre el acta de Ulloa. **Mascota 10** | — |
 
 **Aire:**
 - Después de «en Londres» (pausa de 0,4 s): **+2,5 s**. La línea que une 1749 con 1826 se dibuja despacio sobre el riel: el informe tardó 77 años en publicarse, y lo publicó un extranjero. No hace falta decirlo.
-- Después de «barcos de guerra británicos» (pausa de 1,5 s): **+3,5 s**. La lancha llega al buque; el buque zarpa, cruza todo el cuadro y, al pasar, deja ver el corcho.
+- Después de «en barcos de guerra británicos» (pausa de 1,5 s): **+3,5 s**. La lancha llega al buque; el buque zarpa, cruza todo el cuadro y, al pasar, deja ver el corcho.
 - La cola de 12 s se conserva: el corcho del episodio, quieto, con el tema del canal.
 - Total nuevo: **+6 s**.
 
@@ -748,18 +752,18 @@ Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar l
 |---|---|---|---|
 | ESC 0 | +7 s (una frase) | +1,5 s | El riel se dibuja por primera vez |
 | ESC 1 | igual | +2 s | El viaje de 1758 a 1735 |
-| ESC 2 | igual | +4,5 s | El viaje de 125 años; el sillón vacío |
+| ESC 2 | una frase, sin cambio de duración | +4,5 s | El viaje de 116 años; el sillón vacío |
 | ESC 3 | igual | +5,5 s | Los tres barcos en Pisco; la sorpresa |
 | ESC 4 | igual | +4 s | El collage del reparto |
-| ESC 5 | +61 s | +16 s | El proceso: mezcla, vapor, piña, sello, playa, casillas |
+| ESC 5 | +70 s | +16 s | El proceso: mezcla, vapor, piña, sello, playa, casillas |
 | ESC 6 | igual | 0 | — |
 | ESC 7 | igual | +3 s | Tres denunciantes en 165 años |
 | ESC 8 | igual | +3 s | El absurdo del sello |
 | ESC 9 | igual | 0 | — |
 | ESC 10 | +9 s | +6 s | 77 años; el buque que zarpa |
-| **Total** | **+77 s** | **+45,5 s** | |
+| **Total** | **+86 s** | **+45,5 s** | |
 
-A3: 914,3 s. Con la v4: unos **1037 s (17 min 17 s)**; con margen para las colas, unos 17 min 25 s. La cifra de aire del encabezado (+53 s) incluye 7,5 s de margen para que cada viaje del riel frene sin apuro.
+A3: 914,3 s. Con la v4: unos **1046 s (17 min 26 s)**; con margen para las colas, unos 17 min 35 s. La cifra de aire del encabezado (+53 s) incluye 7,5 s de margen para que cada viaje del riel frene sin apuro.
 
 ## Encadenamiento
 
@@ -768,7 +772,7 @@ No cambia el de la v3 (prueba de «pero» y «por eso»), salvo el último paso:
 ```
 ESC 9   Costaba el equivalente a entre tres y seis de cada diez pesos del gasto.
         → PERO la colonia se acaba, y su sistema no:
-ESC 10  La república hereda los préstamos y los caudillos, y la plata piña sigue saliendo, ahora en barcos británicos.
+ESC 10  La república hereda los préstamos y los caudillos, y la plata piña sigue saliendo, ahora muchas veces en barcos británicos.
         → POR ESO el expediente sigue abierto: ¿quién pagó la guerra de la independencia?
 EP. 2   Londres, octubre de 1822. La guerra todavía no termina, y el Perú ya firma su primer préstamo.
 ```

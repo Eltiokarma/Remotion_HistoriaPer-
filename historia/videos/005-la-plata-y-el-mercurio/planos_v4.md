@@ -107,11 +107,11 @@ La secuencia propia del episodio. Va en **dos registros** que se alternan: el **
 | 5.6 | Paso 3: la pasta en el paño que se retuerce | corte | quieta | **N27** pella en el paño (R) |
 | 5.7 | Paso 4: el molde bajo la campana, sobre el fuego; el vapor sube, gotea, una parte se escapa (3 s sin voz) | corte | quieta | **N11** horno con campana (M) [VERIFICAR aspecto] · vapor por programación |
 | 5.8 | Paso 5: se levanta la campana. **La piña**, sola. Se despega del fondo y **sale del marco hacia el espectador**; queda quieta 2,5 s | **F**: la campana y la piña tienen la misma silueta de cono | empuje corto en profundidad, `solemne`; después quieta | `obj-plata-pina.png` (¿resolución? si no, **N28** piña grande, R) |
-| 5.9 | Paso 6: la casa de fundición; la piña entra al crisol y sale la barra; se parte en cinco; el punzón; el sello | corte | quieta | **N12** casa de fundición (M) · **N29** punzón y marca (R) · `EXP/recortes/barra-plata.png`, `sello-lacre.png` |
+| 5.9 | Paso 6: la casa de fundición; la piña entra al crisol y sale la barra; una parte va al cofre del rey; la barra se marca en cinco y el corrector la rehace en diez (`EN EL PERÚ, DESDE 1736: LA DÉCIMA PARTE`); el punzón; el sello | corte | quieta | **N12** casa de fundición (M) · **N29** punzón y marca (R) · `EXP/recortes/barra-plata.png`, `sello-lacre.png` |
 | 5.10 | Barra con sello y piña sin sello, lado a lado | corte | quieta 2,5 s | — |
 | 5.11 | El esquema de seis pasos se achica y sube; el mapa vuelve: la línea de mercurio se parte | **C** | quieta | — |
 | 5.12 | De noche: los pasos 2 a 5 en chico; la pila de piñas; el libro del rey con el renglón en blanco; el paso 6 tachado | corte | quieta | **N13** refinación a escondidas, de noche (M) |
-| 5.13 | La playa de noche: la lancha lleva las piñas al barco y vuelve con fardos; el cuervo llega tarde (5 s sin voz) | **O**: la lancha cruza y tapa | **paneo lento** de la orilla al barco | **N14** playa de noche (G) · **B7** lancha (R) · **B1** barco (R, de noche por programación) · **M2** cuervo con el pico abierto |
+| 5.13 | La playa de noche: la lancha lleva las piñas al barco y vuelve con fardos; el cuervo llega tarde (5 s sin voz) | **O**: la lancha cruza y tapa | **paneo lento** de la orilla al barco | **N14** playa de noche (G) · **B7** lancha (R) · el barco, **sin bandera**: la silueta de **B6** (o B1 con la bandera quitada por programación), de noche. El libro no dice de qué país eran los barcos del contrabando de estos años · **M2** cuervo con el pico abierto |
 | 5.14 | Los comerciantes de Lima, con fajo y puro | corte | quieta | `callao-puerto.png` · **U3**, **U4** |
 | 5.15 | Las dos casillas vacías del libro del rey; el cuervo devuelve su moneda | corte | quieta 5 s | **M3** cuervo deja la moneda · `EXP/mascotas/gato/gato-reojo.png` |
 | 5.16 | El libro de deudas; el corte de la mina con el estribo adelgazado | corte | quieta | `bg-mina-interior.png` |
@@ -211,16 +211,16 @@ Criterio (§17.5): **varias imágenes por mención**, grandes donde hay paneo o 
 
 | Id | Qué es | Bandera | Escena |
 |---|---|---|---|
-| B1 | Fragata mercante francesa, de tres palos | pabellón blanco [VERIFICAR] | 3 y 5 |
-| B2 | Otra fragata francesa, más chica, vista de tres cuartos | pabellón blanco [VERIFICAR] | 3 |
-| B3 | Navío francés grande, visto de costado | pabellón blanco [VERIFICAR] | 3 |
-| B4 | Galeón español de la carrera de Indias | pabellón blanco con las armas reales (antes de 1785) [VERIFICAR] | 2 |
-| B5 | Mercante español del Pacífico | blanco con la cruz de Borgoña [VERIFICAR] | 3 (fondo de Pisco, el comercio legal) |
+| B1 | Fragata mercante francesa, de tres palos | **mercante francés: azul con cruz blanca** (norma de 1661). En la ESC 5 no se usa B1 con bandera: ahí el barco va sin bandera (ver abajo) | 3 |
+| B2 | Otra fragata francesa, más chica, vista de tres cuartos | azul con cruz blanca | 3 |
+| B3 | Navío francés grande, visto de costado | azul con cruz blanca. **No blanco liso**: ese era el de los buques del rey | 3 |
+| B4 | Galeón español de la carrera de Indias | **sin bandera**. El plano es del siglo XVII (la venta de cargos desde 1633), antes de los Borbones: el blanco con las armas reales es de Felipe V en adelante y no vale aquí; para los Austrias no se abrió fuente | 2 |
+| B5 | Mercante español del Pacífico, hacia 1707 | **blanco con la cruz de Borgoña roja** (mercantes bajo los Borbones, antes de 1785) | 3 (fondo de Pisco, el comercio legal) |
 | B6 | El barco del regreso de 1744 | **sin bandera**: el libro no dice de qué país era | 1 |
 | B7 | Una lancha de contrabando, a remo | sin bandera | 3, 5 y 10 |
-| B8 | Un buque de guerra británico de hacia 1820 | pabellón de la Marina Real posterior a 1801 [VERIFICAR] | 10 |
+| B8 | Un buque de guerra británico de hacia 1825 | **enseña roja con la Unión de 1801 en el cantón**. Hasta 1864 la Marina Real usaba enseña roja, blanca o azul según la escuadra; la roja era además la mercante, así que no falla en ningún caso | 10 |
 
-**Banderas: ninguna se genera sin verificar** (§17.5). Lo que se sabe hoy, y con qué respaldo: (a) antes de 1785, la Armada española usaba pabellón blanco con las armas reales y los mercantes, blanco con la cruz de Borgoña; el 28 de mayo de 1785 Carlos III decretó el rojo, amarillo y rojo para la Armada (búsqueda del 1 de diciembre de 2026: Estado Mayor de la Defensa, «El casting que parió la bandera»; falta abrir el decreto). (b) Francia hacia 1707: pabellón blanco de la Marina Real; **de memoria, por confirmar**, y con la duda de si los mercantes debían llevar otro. (c) Gran Bretaña hacia 1820: enseñas roja, blanca o azul con la Unión de 1801 en el cantón; **de memoria, por confirmar**. (d) El pabellón español posterior a 1785 no hace falta en este episodio. Si una bandera no se confirma, el barco va **sin bandera** y el país lo dice la ficha.
+**Banderas: verificadas el 1 de diciembre de 2026 por el Escribano** (§17.5; fuentes y citas en `fuentes.md`, «Banderas de los barcos»). (a) **España, de Felipe V a 1785**: buques de guerra, blanco con el escudo real; mercantes, blanco con la cruz de Borgoña «en su color» (rojo). (b) **España desde 1785** (real decreto del 28 de mayo): buques de guerra, tres listas, roja, amarilla y roja, con la amarilla al doble de ancho y el escudo de Castilla y León con corona; mercantes, cinco listas sin escudo (amarilla, roja, amarilla ancha, roja, amarilla). No hace falta en este episodio. (c) **Francia hacia 1707**: el blanco liso era de los buques del rey (orden del 9 de octubre de 1661); a los mercantes les tocaba el azul con cruz blanca. En la práctica muchos mercantes izaban el blanco, y eso se generalizó hacia 1760: por eso los tres barcos de Pisco, que eran mercantes de contrabando, van con el azul de la norma. Es fuente terciaria: si Gerson prefiere no arriesgar, van sin bandera y el país lo dice la ficha. (d) **Gran Bretaña hacia 1825**: enseña roja, blanca o azul según la escuadra, con la Unión de 1801 en el cantón; la roja era también la de los mercantes. (e) **Sin bandera**: el barco del regreso de 1744 (B6), la lancha (B7), el galeón del siglo XVII (B4) y el barco de la playa de la ESC 5.
 
 ### 3.3 Objetos (12, recorte sin fondo)
 

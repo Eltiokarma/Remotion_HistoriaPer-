@@ -1,8 +1,8 @@
 {
  "episodio": "005-la-plata-y-el-mercurio",
- "version": "v4 (2026-12-01)",
+ "version": "v4 (2026-12-01), con la pasada del Escribano",
  "guion": "guion-v4.md",
- "nota": "Línea de tiempo del Ep. 1 (DIRECCION_EXPEDIENTE.md §17.2). Fuente única del riel: el animatic la lee. Cada hito cuelga de su año; `hasta` no nulo = barra. `ancla_voz` es una frase exacta de la voz de guion-v4.md: la pieza entra en esa frase o hasta 0,5 s después, nunca antes (§17.3). Varias piezas de un hito entran cada una con su palabra: el detalle está en «Piezas y anclas» del guion. Un hito con fecha «[VERIFICAR]» no lleva año en el riel y no entra a un render final. Carril: arriba = personas y lo que hicieron; abajo = papeles, leyes y cifras. Campos añadidos al esquema de §17.2: `escena`, `tramo`, `nota`.",
+ "nota": "Línea de tiempo del Ep. 1 (DIRECCION_EXPEDIENTE.md §17.2). Fuente única del riel: el animatic la lee. La forma es la del esquema de `src/components/expediente/Linea.tsx` y de `leer_linea()` en `scripts/expediente_lib.py`: `fecha` es siempre un año de cuatro cifras (o año y mes), `hasta` es un número o null (no nulo = barra), `precision` dice cómo se escribe la fecha (`decada` → DÉCADA DE…, `aprox` → HACIA…), `rotulo` y `barra` son el texto de la etiqueta, y `verificar` lleva el motivo por el que un hito no puede ir a un render final. `ancla_voz` es una frase exacta de la voz de guion-v4.md: la pieza entra en esa frase o hasta 0,5 s después, nunca antes (§17.3). Varias piezas de un hito entran cada una con su palabra: el detalle está en «Piezas y anclas» del guion. Carril: arriba = personas y lo que hicieron; abajo = papeles, leyes y cifras. Campos propios de este archivo, que el esquema ignora: `escena`, `tramo`, `nota`.",
  "desde": 1560,
  "hasta": 1826,
  "px_por_ano": 60,
@@ -117,7 +117,7 @@
   {
    "id": "h-corregidor-1560",
    "fecha": "1560",
-   "hasta": "1569",
+   "hasta": 1569,
    "carril": "abajo",
    "piezas": [
     "nota-corregidores",
@@ -127,7 +127,8 @@
    "escena": "ESC 4",
    "tramo": "t1",
    "fuente": "Quiroz p. 68",
-   "nota": "Década, no año: se dibuja como barra corta 1560-1569."
+   "nota": "Década, no año: se dibuja como barra corta 1560-1569.",
+   "precision": "decada"
   },
   {
    "id": "h-guaman-poma-1615",
@@ -142,7 +143,8 @@
    "escena": "ESC 4",
    "tramo": "t1",
    "fuente": "Quiroz p. 77 y fig. 1 (p. 79)",
-   "nota": "«Hacia 1615»: fecha aproximada en el libro; el rótulo dice HACIA 1615."
+   "nota": "«Hacia 1615»: fecha aproximada en el libro; el rótulo dice HACIA 1615.",
+   "precision": "aprox"
   },
   {
    "id": "h-aponte-1622",
@@ -162,7 +164,7 @@
   {
    "id": "h-venta-1633",
    "fecha": "1633",
-   "hasta": "1812",
+   "hasta": 1812,
    "carril": "abajo",
    "piezas": [
     "mostrador-remate",
@@ -184,11 +186,11 @@
    "piezas": [
     "pizarra-carta-anonima"
    ],
-   "ancla_voz": "Según Quiroz, una carta anónima de esos años lo explicaba: el que compraba un cargo también vendía.",
+   "ancla_voz": "Según Quiroz, una carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía.",
    "escena": "ESC 2",
    "tramo": "t1",
    "fuente": "Quiroz p. 103 y n. 97",
-   "nota": "La voz dice «de esos años» después de Cañete (década de 1690); la carta es de 1660. [VERIFICAR] el «esos años»: viene así desde el A2."
+   "nota": "La voz decía «de esos años» después de Cañete (década de 1690); la carta es de 1660. Corregido por el Escribano: la voz dice ahora el año. El riel retrocede un paso corto, de la década de 1690 a 1660."
   },
   {
    "id": "h-corregidor-venal-1678",
@@ -221,7 +223,7 @@
   {
    "id": "h-canete-1690",
    "fecha": "1690",
-   "hasta": "1699",
+   "hasta": 1699,
    "carril": "arriba",
    "piezas": [
     "ficha-canete",
@@ -233,7 +235,8 @@
    "escena": "ESC 2",
    "tramo": "t1",
    "fuente": "Quiroz p. 71 y n. 25",
-   "nota": "Década de 1690: barra corta. [VERIFICAR] el año exacto de la compra; el libro da la década."
+   "nota": "Década de 1690: el libro da la década, no el año (p. 71 y n. 25), y el riel dice DÉCADA DE 1690. Cerrado así: no hace falta el año exacto.",
+   "precision": "decada"
   },
   {
    "id": "h-recompensa-1702",
@@ -252,7 +255,7 @@
   {
    "id": "h-castelldosrius-1707",
    "fecha": "1707",
-   "hasta": "1710",
+   "hasta": 1710,
    "carril": "arriba",
    "piezas": [
     "silueta-castelldosrius",
@@ -312,7 +315,7 @@
    "escena": "ESC 8",
    "tramo": "t2",
    "fuente": "Quiroz p. 96",
-   "nota": "Solo en pantalla. [VERIFICAR] contra el libro: la p. 96 no está en el repositorio."
+   "nota": "Solo en pantalla. La p. 96 viene de la ficha del 21 de noviembre (la parte 1 del libro no está en el repositorio): se recoteja con el libro antes del render final, como todas las pp. 59-104."
   },
   {
    "id": "h-residencia-1717",
@@ -362,7 +365,7 @@
   {
    "id": "h-viaje-1736",
    "fecha": "1736",
-   "hasta": "1744",
+   "hasta": 1744,
    "carril": "arriba",
    "piezas": [
     "ruta-mapa",
@@ -408,7 +411,7 @@
   {
    "id": "h-cuadro-1750-1819",
    "fecha": "1750",
-   "hasta": "1819",
+   "hasta": 1819,
    "carril": "abajo",
    "piezas": [
     "siete-barras-cuadro-1-2",
@@ -423,7 +426,7 @@
   {
    "id": "h-vega-1755",
    "fecha": "1755",
-   "hasta": "1758",
+   "hasta": 1758,
    "carril": "arriba",
    "piezas": [
     "silueta-vega",
@@ -486,13 +489,13 @@
    "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
    "escena": "ESC 5",
    "tramo": "t4",
-   "fuente": "Quiroz p. 84; p. 86; pp. 92-93; p. 122",
-   "nota": "Igual que el anterior. El proceso técnico (exprimir, recuperar el mercurio): [VERIFICAR] página fuera de Quiroz."
+   "fuente": "Quiroz p. 84; p. 86; pp. 92-93; p. 122. Proceso: Barba, Arte de los metales (1640), libro II, caps. XXIII-XXIV; Bakewell (1984), pp. 113 y 116. Tasa: Brown, «Quinto Real»; Barragán (2016)",
+   "nota": "No es un suceso: es cómo funcionaba cuando llegó Ulloa. Cuelga de 1758. En esos años la parte del rey ya era el diezmo (desde 1736), aunque se seguía llamando quinto."
   },
   {
    "id": "h-ulloa-llega-1758",
    "fecha": "1758",
-   "hasta": "1764",
+   "hasta": 1764,
    "carril": "arriba",
    "piezas": [
     "foto-ulloa",
@@ -525,7 +528,7 @@
   {
    "id": "h-amat-1761",
    "fecha": "1761",
-   "hasta": "1776",
+   "hasta": 1776,
    "carril": "arriba",
    "piezas": [
     "foto-amat",
@@ -585,7 +588,7 @@
   {
    "id": "h-areche-1777",
    "fecha": "1777",
-   "hasta": "1780",
+   "hasta": 1780,
    "carril": "arriba",
    "piezas": [
     "silueta-areche",
@@ -677,7 +680,7 @@
   {
    "id": "h-recaudacion-1785",
    "fecha": "1785",
-   "hasta": "1795",
+   "hasta": 1795,
    "carril": "abajo",
    "piezas": [
     "barra-recaudacion"
@@ -807,7 +810,7 @@
   },
   {
    "id": "h-alasta-preso",
-   "fecha": "[VERIFICAR]",
+   "fecha": "1765",
    "hasta": null,
    "carril": "arriba",
    "piezas": [
@@ -820,12 +823,15 @@
    "escena": "ESC 6",
    "tramo": "t4",
    "fuente": "Quiroz p. 90",
-   "nota": "[VERIFICAR] año: después de la carta de diciembre de 1764; el guion v3 cita a Amat ante el Consejo en 1765. Cuelga a la derecha de 1764, sin año."
+   "nota": "Único hito que sigue abierto. Cuelga a la derecha de 1764.",
+   "precision": "aprox",
+   "rotulo": "PRESO EN VENGANZA",
+   "verificar": "El libro no da el año (p. 90): la prisión viene después de la carta de Ulloa del 5 de diciembre de 1764, y Amat escribe al Consejo el 3 de marzo de 1765 (n. 74). El año sale del artículo de Kendall W. Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13 (2004), pp. 199-211, que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
   },
   {
    "id": "h-empleados-presos",
-   "fecha": "[VERIFICAR]",
-   "hasta": null,
+   "fecha": "1780",
+   "hasta": 1789,
    "carril": "arriba",
    "piezas": [
     "nota-tres-empleados",
@@ -834,12 +840,14 @@
    "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
    "escena": "ESC 8",
    "tramo": "t5",
-   "fuente": "Quiroz p. 118, n. 142",
-   "nota": "[VERIFICAR] año: la nota cita una demanda de 1791 sobre la gestión del intendente Márquez de la Plata; no da el año de la prisión. Sin marca de año."
+   "fuente": "Quiroz p. 118 («Desde finales del decenio de 1780, los intendentes de Huancavelica… encarcelar a los contratistas y oficiales de minas corruptos») y n. 142",
+   "nota": "Cerrado con la fecha que da el libro: fines de la década de 1780, bajo el intendente Márquez de la Plata. La demanda que lo cuenta es del 9 de marzo de 1791; el derrumbe, del 25 de septiembre de 1786 (Brown, «Huancavelica», Encyclopedia of Latin American History and Culture). El año exacto de la prisión no consta: la etiqueta dice la década.",
+   "precision": "decada",
+   "rotulo": "TRES EMPLEADOS PRESOS · A FINES DE LA DÉCADA"
   },
   {
    "id": "h-pina-britanicos",
-   "fecha": "[VERIFICAR]",
+   "fecha": "1825-07",
    "hasta": null,
    "carril": "arriba",
    "piezas": [
@@ -847,16 +855,17 @@
     "lancha",
     "buque-britanico"
    ],
-   "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora en barcos de guerra británicos.",
+   "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
    "escena": "ESC 10",
    "tramo": "t6",
-   "fuente": "Quiroz p. 141; p. 129, n. 2 (edicto de La Serna, 9 de marzo de 1824)",
-   "nota": "[VERIFICAR] fecha del hito: el libro dice «después de la independencia» y cita un despacho de 1825 (p. 141, n. 33). Propuesta: colgarlo de 1824-1825, con la fecha del edicto, sin año exacto en el rótulo."
+   "fuente": "Quiroz p. 141 y n. 33 (diario de Heinrich Witt, 4 de julio de 1825; informe del cónsul Ricketts, 1819-1825)",
+   "nota": "Cerrado con un caso fechado: el 4 de julio de 1825, Witt anota que un piloto «se había comprometido a contrabandear» plata piña «a bordo del buque de guerra». El libro dice «después de la independencia»; el cónsul Ricketts da el lapso 1819-1825 para la plata y el oro que sacaron las naves de guerra británicas. El rótulo dice UN CASO, no «desde».",
+   "rotulo": "UN CASO: 4 DE JULIO DE 1825"
   },
   {
    "id": "h-residencia-ulloa",
-   "fecha": "[VERIFICAR]",
-   "hasta": null,
+   "fecha": "1761",
+   "hasta": 1764,
    "carril": "abajo",
    "piezas": [
     "ficha-holgado",
@@ -865,13 +874,15 @@
    "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
    "escena": "ESC 6",
    "tramo": "t4",
-   "fuente": "Quiroz p. 88",
-   "nota": "[VERIFICAR] El libro no da el año en las citas que tenemos: va entre 1761 y 1764, sin marca de año en el riel."
+   "fuente": "Quiroz p. 88; Navarro Abrines (1997), «El pleito de Ulloa» y notas 30 y 31",
+   "nota": "Cerrado como duración, no como punto. Quiroz no fecha la apertura (p. 88). Navarro Abrines (Scripta Nova, n.º 4, 1997): Superunda nombró a Holgado y el proceso «se inició ya con Amat», que llegó en 1761; memorial de Holgado del 12 de noviembre de 1763; resolución del Real Acuerdo del 21 de febrero de 1764, a favor de Ulloa. En la etiqueta no va año de apertura: va la barra 1761-1764. Ojo: Navarro lo llama pleito o proceso; «juicio de residencia» es de Quiroz.",
+   "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
+   "barra": "PROCESO DE HOLGADO"
   },
   {
    "id": "h-soborno-negado",
-   "fecha": "[VERIFICAR]",
-   "hasta": null,
+   "fecha": "1761",
+   "hasta": 1764,
    "carril": "abajo",
    "piezas": [
     "sobre-cerrado",
@@ -882,8 +893,10 @@
    "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
    "escena": "ESC 6",
    "tramo": "t4",
-   "fuente": "Quiroz p. 88 y n. 68 (según Ulloa)",
-   "nota": "[VERIFICAR] Sin año en las citas: entre 1761 y 1764, sin marca de año."
+   "fuente": "Quiroz p. 88 y n. 68 (según Ulloa); p. 87 (Amat, virrey desde 1761); p. 84 (Ulloa deja el Perú en 1764)",
+   "nota": "Cerrado como lapso: ni el libro ni la literatura abierta fechan el pedido del soborno. Lo único cierto es que cae en los años en que los dos coincidieron, de 1761 a 1764 [INF sobre dos fechas del libro]. Las piezas cuelgan de esa barra, sin año propio.",
+   "rotulo": "SOBORNO NEGADO · SEGÚN ULLOA",
+   "barra": "AMAT VIRREY Y ULLOA GOBERNADOR"
   }
  ]
 }
