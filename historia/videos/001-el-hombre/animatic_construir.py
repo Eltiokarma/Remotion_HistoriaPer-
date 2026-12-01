@@ -89,7 +89,7 @@ for k in range(10):
     x = BX0 + 70 + k * 140
     roja = k < 4
     monedas.append(img(G3 + "obj-12-monedas.png", x, 500, 140, pres + 0.06 * k, entra="cae", dura=0.35,
-                       apaga=[{"en": fig2, "nivel": 1 if roja else 0.45, "dura": 0.6}]))
+                       apaga=[{"en": fig2, "nivel": 1 if roja else 0.3, "dura": 0.6}]))
     if roja:  # la cuarta va a media tinta: «tres o cuatro»
         monedas.append({"tipo": "caja", "x": x, "y": 572, "w": 120, "h": 8, "color": "rojo", "en": fig2 + 0.1 * k, "entra": "izq", "dura": 0.3,
                         "opacidad": 1 if k < 3 else 0.45})
@@ -125,7 +125,7 @@ g0 += [{"tipo": "regla", "x": RX0 + RW / 2, "y": 760, "w": RW, "h": 120, "anios"
 s00 = {"capas": g0, "sfx": [{"en": pres + 0.06 * k, "nombre": "monedas", "volumen": 0.12} for k in range(0, 10, 3)]
        + [{"en": sis_en + 0.25 * k + 0.3, "nombre": "golpe", "volumen": 0.2} for k in range(4)],
        # la fuente, sin cifra (las cifras ya están con su base): una sola tira para las dos
-       "rotulos": [rot(fig1 + 0.6, "tira", "QUIROZ · APÉNDICE, CUADROS A.4 Y A.6, P. 554", 110, 110, hasta=sis_en - 0.2)]}
+       "rotulos": [rot(fig1 + 0.6, "tira", "QUIROZ · APÉNDICE, PP. 548–554", 110, 110, hasta=sis_en - 0.2)]}
 
 # ───────── s01 · Nueva York: las pruebas, el tiempo que queda, la muerte, el libro ─────────
 s = "s01"
@@ -241,12 +241,13 @@ g4 = [velo("#1a1612"),
       rotulo_capa(236, e1, ["LOS ACONTECIMIENTOS", "RÁPIDO, COMO LAS OLAS"]),
       rotulo_capa(470, e2, ["ECONOMÍA Y SOCIEDAD", "MÁS LENTO"]),
       rotulo_capa(820, e3, ["LA TIERRA, EL CLIMA", "CASI NO SE MUEVE"])]
-# los gobiernos pasan arrastrados por la superficie, rápido, mientras el fondo sigue igual
-GOB = ["VIRREINATO", "SAN MARTÍN", "CASTILLA", "PIÉROLA", "LEGUÍA", "ODRÍA", "BELAÚNDE", "VELASCO", "GARCÍA", "FUJIMORI"]
-for k, gob in enumerate(GOB):
-    t0 = round(gobs - 0.4 + 0.5 * k, 2)
-    g4.append(txt(gob, 2150, 236 + (18 if k % 2 else -18), 360, t0, 30, "papel", "imprenta", respaldo=True, dura=0.3, sale=t0 + 5.6,
-                  mueve=[{"en": t0, "dura": 6.0, "x": -260, "peso": "natural"}]))
+# los gobiernos pasan arrastrados por la superficie, rápido, mientras el fondo sigue igual. Van en una sola fila que se
+# mueve entera (cada nombre a 400 px del anterior): así ninguno pisa a otro, sea cual sea la curva del movimiento
+GOB = ["VIRREINATO", "CASTILLA", "PIÉROLA", "LEGUÍA", "ODRÍA", "VELASCO", "GARCÍA", "FUJIMORI"]
+PASO, FILA = 400, 400 * len(GOB)
+g4.append({"tipo": "caja", "x": 1960 + FILA / 2, "y": 236, "w": FILA, "h": 56, "color": "#00000000", "sombra": False, "en": gobs - 0.4,
+           "mueve": [{"en": gobs - 0.4, "dura": 9.6, "x": -60 - FILA / 2, "peso": "natural"}],
+           "hijos": [txt(g_, PASO / 2 + PASO * k, 28, 340, gobs - 0.4, 30, "papel", "imprenta", respaldo=True) for k, g_ in enumerate(GOB)]})
 g4 += [txt("la larga duración", 760, 920, 900, pal, 84, "papel", "libro", peso="solemne", dura=0.9, respaldo=True)]
 s04 = {"capas": g4, "grado": {"contraste": 1.04, "saturacion": 0.86, "brillo": 0.98, "calidez": 0.14, "negros": 0.05},
        "rotulos": [rot(W(s, 0, "franklin"), "ficha", ["FRANKLIN PEASE", "PROFESOR DE LA PUCP"], 110, 110, hasta=W(s, 0, "fernand") - 0.1),
@@ -404,6 +405,10 @@ esc["s01"]["beats"]["linea"] = round(esc["s01"]["beats"]["fecha"] + 1.5, 2)  # e
 for e in viejo["escenas"]:
     if e["id"] in V.T:
         e["duracion_s"] = V.dur(e["id"])
+# P7: el respiro después de Braudel pasa de 2,3 a 3,0 s. Cierra el párrafo con el agua moviéndose sola (§8, «respiro»:
+# la imagen terminada a la vista) y deja el Prólogo en 8:00,7, con margen sobre el umbral de anuncios intermedios
+# (antes medía 14 400 cuadros justos: 8:00,0). La música de s04 se rehace con `musica_construir.py s04`.
+esc["s04"]["cola_s"] = 3.0
 NUEVO = {"s00": s00, "s01": s01, "s02": s02, "s03": s03, "s04": s04, "s05": s05, "s08": s08, "s09": s09}
 for sid, props in NUEVO.items():
     e = esc[sid]

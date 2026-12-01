@@ -1942,6 +1942,35 @@
       "nota": "validar --final: Prólogo, 1 error (2 [VERIFICAR] de licencias de herramientas: Suno y ElevenLabs); Ep. 1, 1 error (18 [VERIFICAR]: 12 marcas y 6 renglones de «Pendientes»). Medallón de Quiroz: decisión de Gerson del 2026-12-01 (se publica sin permiso del fotógrafo; si hay reclamo, silueta); la URL de la foto no está en el repo. Siguen: «Ni una…» del Prólogo, música definitiva, revisión de subtítulos y capítulos sobre el MP4, ficha de Quiroz y cola de s10 del Ep. 1."
     },
     {
+      "id": "p-prologo-p7-gancho-braudel",
+      "fase": "e1",
+      "titulo": "Prólogo P7: los dos porcentajes del gancho con su base y el agua de Braudel a tres velocidades",
+      "entregable": "animatic_construir.py (s00 y s04), piezas `agua` y `particulas` de la Mesa, bg-mar-corte.png (Higgsfield, 1,25 créditos), revision_P7_2026-12-01.md con capturas antes y después",
+      "estado": "hecho",
+      "depende_de": [
+        "serie-publicacion-prologo-ep1"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/revision_P7_2026-12-01.md",
+        "historia/videos/001-el-hombre/animatic_construir.py",
+        "historia/src/escenas/Mesa/Escena.tsx",
+        "historia/videos/001-el-hombre/diseno/palabras_P7.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 379,
+        "maquina": "contenedor de la nube de Claude (tramo de Braudel, 1661 cuadros a escala 0,5, concurrencia 4)"
+      },
+      "nota": "Duración final: 14 421 cuadros, 8:00,7 según Remotion (la cola de s04 pasó de 2,3 a 3,0 s; el P6 medía 8:00,0 justo). Cifras del gancho: 0 cuadros con las dos a la vez, cada una a +0,2 s de su palabra (medido). Falta subir bg-mar-corte.png a R2 (se negó el permiso en la sesión) y la aprobación de Gerson."
+    },
+    {
       "id": "e2-saqueo-manuscrito-v3",
       "fase": "e2",
       "titulo": "Ep. 2 Saqueo patriota: manuscrito v3 para voz y animatic (auditoría YouTube C1–C9 aplicada, pasadas de escribano, YouTube y animación, [VERIFICAR] cerrados con la bibliografía)",

@@ -8,6 +8,7 @@ sale con fundido. Es provisional hasta que estén las pistas de Suno del Prólog
 """
 import json
 import subprocess
+import sys
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -33,7 +34,11 @@ def dur(f):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)], capture_output=True, text=True).stdout)
 
 
+# con argumentos, solo esas escenas (P7: `musica_construir.py s04`, al alargar la cola de Braudel)
+SOLO = set(sys.argv[1:]) or set(PLAN)
 for s, fuentes in PLAN.items():
+    if s not in SOLO:
+        continue
     L = T[s]["duracion"] + (E[s].get("cola_s") or 0) + 1.0
     ins, total = [], 0.0
     while total < L:

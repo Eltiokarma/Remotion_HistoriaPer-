@@ -392,7 +392,7 @@
       "apaga": [
        {
         "en": 11.26,
-        "nivel": 0.45,
+        "nivel": 0.3,
         "dura": 0.6
        }
       ],
@@ -417,7 +417,7 @@
       "apaga": [
        {
         "en": 11.26,
-        "nivel": 0.45,
+        "nivel": 0.3,
         "dura": 0.6
        }
       ],
@@ -442,7 +442,7 @@
       "apaga": [
        {
         "en": 11.26,
-        "nivel": 0.45,
+        "nivel": 0.3,
         "dura": 0.6
        }
       ],
@@ -467,7 +467,7 @@
       "apaga": [
        {
         "en": 11.26,
-        "nivel": 0.45,
+        "nivel": 0.3,
         "dura": 0.6
        }
       ],
@@ -492,7 +492,7 @@
       "apaga": [
        {
         "en": 11.26,
-        "nivel": 0.45,
+        "nivel": 0.3,
         "dura": 0.6
        }
       ],
@@ -517,7 +517,7 @@
       "apaga": [
        {
         "en": 11.26,
-        "nivel": 0.45,
+        "nivel": 0.3,
         "dura": 0.6
        }
       ],
@@ -862,7 +862,7 @@
      {
       "en": 5.76,
       "forma": "tira",
-      "texto": "QUIROZ · APÉNDICE, CUADROS A.4 Y A.6, P. 554",
+      "texto": "QUIROZ · APÉNDICE, PP. 548–554",
       "x": 110,
       "y": 990,
       "hasta": 17.4,
@@ -1935,7 +1935,7 @@
    "seccion": "larga duración",
    "componente": "Mesa",
    "duracion_s": 53.01,
-   "cola_s": 2.3,
+   "cola_s": 3.0,
    "intensidad": 3,
    "cambio": "de «la historia es lo que pasa» a «la historia corre a tres velocidades, y lo lento es lo que persiste»",
    "intencion": "la clase: Braudel en la pizarra; las capas se dibujan con tiza y brilla solo la que se nombra; la palabra del episodio; la nota y el remate escritos con peso",
@@ -2211,222 +2211,118 @@
       }
      },
      {
-      "tipo": "texto",
-      "texto": "VIRREINATO",
-      "x": 2150,
-      "y": 218,
-      "w": 360,
+      "tipo": "caja",
+      "x": 3560.0,
+      "y": 236,
+      "w": 3200,
+      "h": 56,
+      "color": "#00000000",
+      "sombra": false,
       "en": 45.08,
-      "size": 30,
-      "color": "papel",
-      "fuente": "imprenta",
-      "respaldo": true,
-      "dura": 0.3,
-      "sale": 50.68,
       "mueve": [
        {
         "en": 45.08,
-        "dura": 6.0,
-        "x": -260,
+        "dura": 9.6,
+        "x": -1660.0,
         "peso": "natural"
        }
-      ]
-     },
-     {
-      "tipo": "texto",
-      "texto": "SAN MARTÍN",
-      "x": 2150,
-      "y": 254,
-      "w": 360,
-      "en": 45.58,
-      "size": 30,
-      "color": "papel",
-      "fuente": "imprenta",
-      "respaldo": true,
-      "dura": 0.3,
-      "sale": 51.18,
-      "mueve": [
+      ],
+      "hijos": [
        {
-        "en": 45.58,
-        "dura": 6.0,
-        "x": -260,
-        "peso": "natural"
-       }
-      ]
-     },
-     {
-      "tipo": "texto",
-      "texto": "CASTILLA",
-      "x": 2150,
-      "y": 218,
-      "w": 360,
-      "en": 46.08,
-      "size": 30,
-      "color": "papel",
-      "fuente": "imprenta",
-      "respaldo": true,
-      "dura": 0.3,
-      "sale": 51.68,
-      "mueve": [
+        "tipo": "texto",
+        "texto": "VIRREINATO",
+        "x": 200.0,
+        "y": 28,
+        "w": 340,
+        "en": 45.08,
+        "size": 30,
+        "color": "papel",
+        "fuente": "imprenta",
+        "respaldo": true
+       },
        {
-        "en": 46.08,
-        "dura": 6.0,
-        "x": -260,
-        "peso": "natural"
-       }
-      ]
-     },
-     {
-      "tipo": "texto",
-      "texto": "PIÉROLA",
-      "x": 2150,
-      "y": 254,
-      "w": 360,
-      "en": 46.58,
-      "size": 30,
-      "color": "papel",
-      "fuente": "imprenta",
-      "respaldo": true,
-      "dura": 0.3,
-      "sale": 52.18,
-      "mueve": [
+        "tipo": "texto",
+        "texto": "CASTILLA",
+        "x": 600.0,
+        "y": 28,
+        "w": 340,
+        "en": 45.08,
+        "size": 30,
+        "color": "papel",
+        "fuente": "imprenta",
+        "respaldo": true
+       },
        {
-        "en": 46.58,
-        "dura": 6.0,
-        "x": -260,
-        "peso": "natural"
-       }
-      ]
-     },
-     {
-      "tipo": "texto",
-      "texto": "LEGUÍA",
-      "x": 2150,
-      "y": 218,
-      "w": 360,
-      "en": 47.08,
-      "size": 30,
-      "color": "papel",
-      "fuente": "imprenta",
-      "respaldo": true,
-      "dura": 0.3,
-      "sale": 52.68,
-      "mueve": [
+        "tipo": "texto",
+        "texto": "PIÉROLA",
+        "x": 1000.0,
+        "y": 28,
+        "w": 340,
+        "en": 45.08,
+        "size": 30,
+        "color": "papel",
+        "fuente": "imprenta",
+        "respaldo": true
+       },
        {
-        "en": 47.08,
-        "dura": 6.0,
-        "x": -260,
-        "peso": "natural"
-       }
-      ]
-     },
-     {
-      "tipo": "texto",
-      "texto": "ODRÍA",
-      "x": 2150,
-      "y": 254,
-      "w": 360,
-      "en": 47.58,
-      "size": 30,
-      "color": "papel",
-      "fuente": "imprenta",
-      "respaldo": true,
-      "dura": 0.3,
-      "sale": 53.18,
-      "mueve": [
+        "tipo": "texto",
+        "texto": "LEGUÍA",
+        "x": 1400.0,
+        "y": 28,
+        "w": 340,
+        "en": 45.08,
+        "size": 30,
+        "color": "papel",
+        "fuente": "imprenta",
+        "respaldo": true
+       },
        {
-        "en": 47.58,
-        "dura": 6.0,
-        "x": -260,
-        "peso": "natural"
-       }
-      ]
-     },
-     {
-      "tipo": "texto",
-      "texto": "BELAÚNDE",
-      "x": 2150,
-      "y": 218,
-      "w": 360,
-      "en": 48.08,
-      "size": 30,
-      "color": "papel",
-      "fuente": "imprenta",
-      "respaldo": true,
-      "dura": 0.3,
-      "sale": 53.68,
-      "mueve": [
+        "tipo": "texto",
+        "texto": "ODRÍA",
+        "x": 1800.0,
+        "y": 28,
+        "w": 340,
+        "en": 45.08,
+        "size": 30,
+        "color": "papel",
+        "fuente": "imprenta",
+        "respaldo": true
+       },
        {
-        "en": 48.08,
-        "dura": 6.0,
-        "x": -260,
-        "peso": "natural"
-       }
-      ]
-     },
-     {
-      "tipo": "texto",
-      "texto": "VELASCO",
-      "x": 2150,
-      "y": 254,
-      "w": 360,
-      "en": 48.58,
-      "size": 30,
-      "color": "papel",
-      "fuente": "imprenta",
-      "respaldo": true,
-      "dura": 0.3,
-      "sale": 54.18,
-      "mueve": [
+        "tipo": "texto",
+        "texto": "VELASCO",
+        "x": 2200.0,
+        "y": 28,
+        "w": 340,
+        "en": 45.08,
+        "size": 30,
+        "color": "papel",
+        "fuente": "imprenta",
+        "respaldo": true
+       },
        {
-        "en": 48.58,
-        "dura": 6.0,
-        "x": -260,
-        "peso": "natural"
-       }
-      ]
-     },
-     {
-      "tipo": "texto",
-      "texto": "GARCÍA",
-      "x": 2150,
-      "y": 218,
-      "w": 360,
-      "en": 49.08,
-      "size": 30,
-      "color": "papel",
-      "fuente": "imprenta",
-      "respaldo": true,
-      "dura": 0.3,
-      "sale": 54.68,
-      "mueve": [
+        "tipo": "texto",
+        "texto": "GARCÍA",
+        "x": 2600.0,
+        "y": 28,
+        "w": 340,
+        "en": 45.08,
+        "size": 30,
+        "color": "papel",
+        "fuente": "imprenta",
+        "respaldo": true
+       },
        {
-        "en": 49.08,
-        "dura": 6.0,
-        "x": -260,
-        "peso": "natural"
-       }
-      ]
-     },
-     {
-      "tipo": "texto",
-      "texto": "FUJIMORI",
-      "x": 2150,
-      "y": 254,
-      "w": 360,
-      "en": 49.58,
-      "size": 30,
-      "color": "papel",
-      "fuente": "imprenta",
-      "respaldo": true,
-      "dura": 0.3,
-      "sale": 55.18,
-      "mueve": [
-       {
-        "en": 49.58,
-        "dura": 6.0,
-        "x": -260,
-        "peso": "natural"
+        "tipo": "texto",
+        "texto": "FUJIMORI",
+        "x": 3000.0,
+        "y": 28,
+        "w": 340,
+        "en": 45.08,
+        "size": 30,
+        "color": "papel",
+        "fuente": "imprenta",
+        "respaldo": true
        }
       ]
      },

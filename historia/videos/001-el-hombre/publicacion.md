@@ -42,10 +42,10 @@ Es el comienzo de la serie «Historia de la corrupción en el Perú», que sigue
 1:00 Inagotable
 1:28 En contra del gobierno militar
 2:05 La larga duración
-3:00 El primer caso: el guano
-3:47 Aprender a medir
-4:48 Ninguna época de corrupción baja
-6:30 La serie
+3:01 El primer caso: el guano
+3:48 Aprender a medir
+4:49 Ninguna época de corrupción baja
+6:31 La serie
 7:28 Huancavelica, 1758
 
 FUENTES
@@ -68,7 +68,7 @@ Animación y montaje: Remotion.
 Cada capítulo empieza donde empieza su escena, tal como la arma Remotion
 (`src/direction/timing.ts`): la escena dura su voz (MP3 medido con ffprobe) más `voz_retraso_s` y
 `cola_s` de `escenas.json`, redondeada a cuadros enteros de 30 fps. Los tiempos se redondean al
-segundo más cercano. El video dura 480,4 s (8:00), lo mismo que da el validador.
+segundo más cercano. El video dura 481,1 s según este cálculo y el validador (8:01); Remotion da 14 421 cuadros, 480,7 s. En la P7 (1 dic. 2026) la cola de s04 pasó de 2,3 a 3,0 s: desde s05, todo empieza 0,7 s más tarde.
 
 | Capítulo | Escena | Empieza la escena | Primera frase de la voz |
 |---|---|---|---|
@@ -77,11 +77,11 @@ segundo más cercano. El video dura 480,4 s (8:00), lo mismo que da el validador
 | Inagotable | s02 | 1:00,1 | 1:00,4 |
 | En contra del gobierno militar | s03 | 1:28,0 | 1:28,3 |
 | La larga duración | s04 | 2:04,6 | 2:04,9 |
-| El primer caso: el guano | s05 | 3:00,0 | 3:00,3 |
-| Aprender a medir | s06 | 3:47,2 | 3:47,5 |
-| Ninguna época de corrupción baja | s07 | 4:48,1 | 4:48,4 |
-| La serie | s08 | 6:30,3 | 6:30,6 |
-| Huancavelica, 1758 | s09 y s10 | 7:27,5 | 7:27,8 |
+| El primer caso: el guano | s05 | 3:00,7 | 3:01,0 |
+| Aprender a medir | s06 | 3:47,9 | 3:48,2 |
+| Ninguna época de corrupción baja | s07 | 4:48,8 | 4:49,1 |
+| La serie | s08 | 6:31,0 | 6:31,3 |
+| Huancavelica, 1758 | s09 y s10 | 7:28,2 | 7:28,5 |
 
 YouTube pide que el primer capítulo esté en 0:00, que haya al menos tres y que cada uno dure 10 s o
 más. El más corto es «La cifra», de 27 s.
@@ -97,8 +97,8 @@ Las cinco preguntas de la descripción son las que la voz promete a las 7:07.
 
 ## Pantalla final
 
-La tarjeta «Próximo episodio» del `Cierre` (s10) queda en pantalla desde las 7:50 hasta el final
-(8:00,4), unos 10 s. Los elementos de pantalla final pueden durar de 5 a 20 s.
+La tarjeta «Próximo episodio» del `Cierre` (s10) queda en pantalla desde las 7:51 hasta el final
+(8:01,1; 8:00,7 según Remotion), unos 10 s. Los elementos de pantalla final pueden durar de 5 a 20 s.
 
 - **Mientras el Ep. 1 no esté publicado:** un elemento de **lista de reproducción** con la lista de
   la serie y el botón de suscripción. No se enlaza a un video que todavía no existe.
@@ -135,4 +135,4 @@ por su cuenta.
 5. Pegar la descripción y crear la lista de la serie.
 6. Pantalla final con la lista, y con el Ep. 1 cuando exista.
 7. Cuestionario de IA: voz sintética realista.
-8. Si el canal monetiza y el video queda en 8:00 o más: pausa para anuncio en 3:42–3:46, nunca entre 5:30 y 6:02 (auditoría, §3).
+8. Si el canal monetiza y el video queda en 8:00 o más: pausa para anuncio en 3:43–3:47 (antes de la P7, 3:42–3:46), nunca entre 5:31 y 6:03 (auditoría, §3, corrido 0,7 s).
