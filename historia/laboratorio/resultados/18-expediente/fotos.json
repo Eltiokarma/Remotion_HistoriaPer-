@@ -1,0 +1,95 @@
+{
+ "echenique": {
+  "archivo": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
+  "origen": [
+   1024,
+   1024
+  ],
+  "disco": {
+   "cx": 512,
+   "cy": 512,
+   "r": 473,
+   "r_interior": 440
+  },
+  "recorte": {
+   "cx": 0.475,
+   "cy": 0.44,
+   "ancho": 0.46,
+   "px": [
+    471,
+    589
+   ]
+  },
+  "ventana_fuera_del_disco": 0.0001,
+  "corcho_300": {
+   "px_origen_por_px": 1.57,
+   "nitidez_laplaciano": 1827.5
+  },
+  "pantalla_1080": {
+   "px_origen_por_px": 0.55,
+   "nitidez_laplaciano": 118.5
+  }
+ },
+ "castilla": {
+  "archivo": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castilla.png",
+  "origen": [
+   2048,
+   2048
+  ],
+  "disco": {
+   "cx": 1013,
+   "cy": 1019,
+   "r": 981,
+   "r_interior": 913
+  },
+  "recorte": {
+   "cx": 0.47,
+   "cy": 0.43,
+   "ancho": 0.48,
+   "px": [
+    983,
+    1229
+   ]
+  },
+  "ventana_fuera_del_disco": 0.0004,
+  "corcho_300": {
+   "px_origen_por_px": 3.28,
+   "nitidez_laplaciano": 1345.3
+  },
+  "pantalla_1080": {
+   "px_origen_por_px": 1.14,
+   "nitidez_laplaciano": 628.0
+  }
+ },
+ "elias": {
+  "archivo": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
+  "origen": [
+   1024,
+   1024
+  ],
+  "disco": {
+   "cx": 511,
+   "cy": 510,
+   "r": 474,
+   "r_interior": 440
+  },
+  "recorte": {
+   "cx": 0.5,
+   "cy": 0.43,
+   "ancho": 0.47,
+   "px": [
+    481,
+    602
+   ]
+  },
+  "ventana_fuera_del_disco": 0.0001,
+  "corcho_300": {
+   "px_origen_por_px": 1.6,
+   "nitidez_laplaciano": 1673.9
+  },
+  "pantalla_1080": {
+   "px_origen_por_px": 0.56,
+   "nitidez_laplaciano": 132.4
+  }
+ }
+}
