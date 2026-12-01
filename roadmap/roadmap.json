@@ -2162,6 +2162,57 @@
         "maquina": "contenedor"
       },
       "nota": "DIRECCION_EXPEDIENTE §13. Sello SIN PENA REGISTRADA en marrón rojizo #8a4b3e, punteado y doble filete fino (5,41:1 nominal; 4,20:1 medido en el cuadro). Corcho liso por defecto: veta fina 0,192 → 0,073 y halo de papel 4,24 → 4,91:1. Pupilas al 70 % del radio (0,36–0,39 → 0,25–0,28 del ojo), con -v2 al lado; falta subirlas a R2. Seis clips sin parpadeos; render 130,7 s de pared con otra carga en la máquina. Falta el visto bueno de Gerson."
+    },
+    {
+      "id": "expediente-rostros",
+      "fase": "e2",
+      "titulo": "Rostros del expediente (Ep. 1–4)",
+      "entregable": "22 retratos de dominio público o CC, 18 medallones nuevos y 28 siluetas propias; 63 de 65 personas con imagen.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/expediente/ROSTROS.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "46 créditos de Higgsfield. Quedan por revisar licencias CC BY-SA (Castelldosrius, Guirior, La Mar, Vidal) y la procedencia de Tristán, Pezet y Osma."
+    },
+    {
+      "id": "expediente-manuscritos",
+      "fase": "e2",
+      "titulo": "Manuscritos con el expediente: Ep. 1 v3, Ep. 2 v4, Ep. 3 v3, Ep. 4 v2",
+      "entregable": "Cuatro guiones reorganizados alrededor del corcho, con su revisión y decisiones para Gerson.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/guion-v3.md",
+        "historia/videos/002-saqueo-patriota/guion-v4.md",
+        "historia/videos/003-la-deuda-defraudada/guion-v3.md",
+        "historia/videos/004-el-lavado/guion-v2.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Falta la pasada del escribano (fe) y las decisiones de Gerson."
     }
   ]
 }

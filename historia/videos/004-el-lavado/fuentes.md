@@ -210,3 +210,24 @@ Los mismos de `guion.md`, en una lista. Tachados, los que resolvió el Escribano
 9. La licencia del retrato de Mendiburu fuera de EE. UU. y la etiqueta de EE. UU. del de Elías.
 10. Las condiciones de la BNP para copias de los grabados en alta resolución.
 11. ~~A.3 y A.4~~: la misma serie (el A.4 toma su costo del A.3 entre diez).
+
+## Rostros del expediente (1 de diciembre de 2026)
+
+Paso 4 de `../DIRECCION_EXPEDIENTE.md` §10; resumen en `../expediente/ROSTROS.md`, créditos en `../002-saqueo-patriota/fuentes.md`.
+
+| Persona | Archivo en Commons | Autor y fecha según Commons | Licencia según Commons | Copia local |
+|---|---|---|---|---|
+| Juan Antonio Pezet | [File:President Pezet.jpg](https://commons.wikimedia.org/wiki/File:President_Pezet.jpg) | Sin autor ni fuente en la página (subido en 2005); foto de época | Dominio público (PD-US, marca de dominio público) [VERIFICAR origen] | `commons-Juan_Antonio_Pezet.jpg` |
+
+`medallon-pezet.png`: redibujo con Higgsfield (`gpt_image_2_6`, 2k, mismo prompt base que los medallones; job
+`7e105e02-76d3-4de9-9dd8-c37a2e1a2b9e`; términos de Higgsfield [VERIFICAR]). Cotejado: pelo ondulado, barba y bigote, uniforme
+bordado, banda.
+
+**Juan Martín Echenique** va en silueta: el único retrato de Commons (`File:Juan_Martin_Echenique.jpg`, CC BY-SA 3.0 como «obra
+propia» de una reproducción de una foto de Courret, autoría dudosa) lo muestra viejo, y en 1869 tenía 28 años; no se bajó a la
+galería [VERIFICAR un retrato de época].
+
+Siluetas propias (Higgsfield, hojas de cuatro cortadas por programación): Hegan (sombrero de ala ancha), Cotes (bufanda), Nicanor
+González (calvo, mayor) y Casós (joven, corbatín), hoja `f4f570b0-af37-40da-a0a5-dfb7b97f2c11`; Juan Martín Echenique (joven de
+1869) y Joaquín Torrico (coronel con capa corta), hoja `b72c51ae-6cfb-4a13-a217-4c9e5849f296`. Ninguna es retrato.
+

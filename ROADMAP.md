@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **48** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **50** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -103,6 +103,8 @@ gantt
   Reparto del expediente personajes y relaciones de los Ep. 1 a 4, clasificados por tipo de flecha :done, serierepartoexpediente, 2026-12-01, 1d
   Diseño del expediente en el laboratorio corcho, flechas, acta, foto desde medallón, recortes y cameo del gato (muestra 18) :done, lab18expediente, 2026-12-01, 1d
   Ajustes aprobados de la muestra 18 sello SIN PENA REGISTRADA distinto de IMPUNE, corcho liso detrás de la lectura y pupilas del cuervo más chicas :done, lab18ajustes, 2026-12-01, 1d
+  Rostros del expediente (Ep. 1–4) :done, expedienterostros, 2026-12-01, 1d
+  Manuscritos con el expediente Ep. 1 v3, Ep. 2 v4, Ep. 3 v3, Ep. 4 v2 :done, expedientemanuscritos, 2026-12-01, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -624,6 +626,18 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 130.7 s en contenedor · tokens ¿?
   - Nota: DIRECCION_EXPEDIENTE §13. Sello SIN PENA REGISTRADA en marrón rojizo #8a4b3e, punteado y doble filete fino (5,41:1 nominal; 4,20:1 medido en el cuadro). Corcho liso por defecto: veta fina 0,192 → 0,073 y halo de papel 4,24 → 4,91:1. Pupilas al 70 % del radio (0,36–0,39 → 0,25–0,28 del ojo), con -v2 al lado; falta subirlas a R2. Seis clips sin parpadeos; render 130,7 s de pared con otra carga en la máquina. Falta el visto bueno de Gerson.
   - Evidencia: [18-expediente/INFORME.md](historia/laboratorio/muestras/18-expediente/INFORME.md) · [18-expediente/contraste-corcho.json](historia/laboratorio/resultados/18-expediente/contraste-corcho.json) · [18a-corcho/final-ajustes.json](historia/laboratorio/resultados/18a-corcho/final-ajustes.json)
+- [x] **Rostros del expediente (Ep. 1–4)** `expediente-rostros` — ✅ hecho
+  - Entregable: 22 retratos de dominio público o CC, 18 medallones nuevos y 28 siluetas propias; 63 de 65 personas con imagen.
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 46 créditos de Higgsfield. Quedan por revisar licencias CC BY-SA (Castelldosrius, Guirior, La Mar, Vidal) y la procedencia de Tristán, Pezet y Osma.
+  - Evidencia: [expediente/ROSTROS.md](historia/videos/expediente/ROSTROS.md)
+- [x] **Manuscritos con el expediente: Ep. 1 v3, Ep. 2 v4, Ep. 3 v3, Ep. 4 v2** `expediente-manuscritos` — ✅ hecho
+  - Entregable: Cuatro guiones reorganizados alrededor del corcho, con su revisión y decisiones para Gerson.
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Falta la pasada del escribano (fe) y las decisiones de Gerson.
+  - Evidencia: [005-la-plata-y-el-mercurio/guion-v3.md](historia/videos/005-la-plata-y-el-mercurio/guion-v3.md) · [002-saqueo-patriota/guion-v4.md](historia/videos/002-saqueo-patriota/guion-v4.md) · [003-la-deuda-defraudada/guion-v3.md](historia/videos/003-la-deuda-defraudada/guion-v3.md) · [004-el-lavado/guion-v2.md](historia/videos/004-el-lavado/guion-v2.md)
 
 ## Máquinas
 

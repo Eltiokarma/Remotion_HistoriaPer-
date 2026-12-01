@@ -294,3 +294,20 @@ La resolución alcanza para un plano a media pantalla. Para pantalla completa co
 **Láminas de VectorCraft reutilizadas** (muestra 15 del laboratorio, copiadas a `public/videos/003-la-deuda-defraudada/vectorcraft/`): mapa del Perú, edificio del Estado, mapa de Gran Bretaña y flecha comercial. Geografía con procedencia Natural Earth, como se registró en la revisión de las islas.
 
 **Música provisional.** `musica/s00-animatic.mp3` a `s07-animatic.mp3`: recortes y fundidos de la biblioteca del canal (pistas del 000 y del Prólogo, ya registradas en sus `fuentes.md`), por la regla 16 de `docs/REGLAS_SUNO.md`. Se reemplazan cuando estén las pistas de Suno del episodio.
+
+## Rostros del expediente (1 de diciembre de 2026)
+
+Paso 4 de `../DIRECCION_EXPEDIENTE.md` §10; resumen en `../expediente/ROSTROS.md`, créditos en `../002-saqueo-patriota/fuentes.md`.
+
+| Persona | Archivo en Commons | Autor y fecha según Commons | Licencia según Commons | Copia local |
+|---|---|---|---|---|
+| Pío de Tristán | [File:Retrato-de-Pio-Tristan-Moscoso.jpg](https://commons.wikimedia.org/wiki/File:Retrato-de-Pio-Tristan-Moscoso.jpg) | Autor desconocido, siglo XIX; la procedencia que da Commons es un perfil de Facebook | Dominio público [VERIFICAR procedencia] | `commons-Pio_Tristan.jpg` |
+
+`medallon-tristan.png`: redibujo con Higgsfield (`gpt_image_2_6`, 2k, mismo prompt base que los medallones, sin el escudo del
+cuadro; job `de6ff7b4-d8ff-4818-bc79-74f6e72b98a4`; términos de Higgsfield [VERIFICAR]). Cotejado: pelo peinado hacia adelante,
+cara de edad, cuello alto con corbata negra. Sustituye a la silueta de anciano, que queda libre.
+
+Siluetas de los coroneles, una por persona: Coz se queda con `medallon-silueta-coronel.png` (quepí); Rivas, la misma volteada;
+Saco, la del mariscal (bicornio y banda) volteada (`../expediente/siluetas.py`, por programación). Para La Fuente en 1852 sirve
+`medallon-la-fuente.png` (foto de vejez de Courret); el Ep. 2 usa `medallon-la-fuente-1825.png`.
+

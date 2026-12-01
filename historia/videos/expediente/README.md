@@ -108,6 +108,9 @@ Pickett, Clay). Witt queda como testigo hasta que se coteje si la plata que desp
 
 ## Rostros
 
+**Actualizado el 1 de diciembre de 2026 (paso 4):** ya tienen rostro las 63 personas que lo necesitaban (29 medallones, 34
+siluetas propias); el estado vigente está en [`ROSTROS.md`](ROSTROS.md). Lo que sigue en esta sección es la lista de antes.
+
 **Sin retrato ni medallón propio** (33 personas). Sin ningún archivo: Jorge Juan, Espinosa, el fiscal De los Ríos, Cañete
 (va el sillón vacío), Aponte, Guamán Poma (va su lámina, no un retrato), Escobedo, el oficial del Consulado de 1711, La
 Serna, Delgado, Sánchez Carrión, Proctor, Ricketts, Barrère, Quirós, Fonseca, Vidal, Osma, Barreda, Rivero, La Mar, Hegan,

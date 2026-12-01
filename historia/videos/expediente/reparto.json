@@ -112,10 +112,10 @@
         "Q, p. 90 y n. 74"
       ],
       "imagen": {
-        "ruta": "videos/001-el-hombre/imagenes/higgsfield/medallon-silueta-marino.png",
-        "tipo": "silueta",
-        "retrato_dp": null,
-        "nota": "Silueta de marino del Prólogo (005 fuentes.md, «Imágenes de época»)."
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Antonio_de_Ulloa.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) del óleo de Andrés Cortés y Aguilar, hacia 1856 (póstumo), dominio público (Commons). Cotejado: peluca, cara larga, casaca bordada."
       },
       "pendiente": [
         "[VERIFICAR] retrato o grabado de dominio público (Commons, Museo Naval de Madrid) para pasar de silueta a foto.",
@@ -151,10 +151,10 @@
         "Q, p. 72 y n. 30"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
-        "retrato_dp": null,
-        "nota": "En el A2 va en silueta, sin archivo propio."
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Jorge_Juan_y_Santacilia.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) del óleo de Rafael Tegeo, 1828 (póstumo), dominio público (Commons). Cotejado."
       },
       "pendiente": [
         "[VERIFICAR] retrato de dominio público para su foto."
@@ -194,10 +194,10 @@
         "Q, p. 87"
       ],
       "imagen": {
-        "ruta": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-vega.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": "Silueta sin rasgos, sin archivo propio: no hay retrato conocido."
+        "nota": "Silueta propia (programación, 2026-12-01): el marino de tricornio volteado. Sin retrato conocido."
       },
       "pendiente": [
         "[VERIFICAR] quién lo nombró interino (el libro no lo dice; no se usa)."
@@ -386,10 +386,10 @@
         "Q, p. 87"
       ],
       "imagen": {
-        "ruta": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aguirre.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): clérigo de 1760 con teja. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -420,10 +420,10 @@
         "Q, pp. 87-88"
       ],
       "imagen": {
-        "ruta": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez.png",
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-mesia.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": "Silueta genérica de juez del Ep. 1; la asignación a Mesía es propuesta nuestra."
+        "nota": "Silueta propia (programación): el juez con tricornio de visitador. Sin retrato conocido."
       },
       "pendiente": [
         "[VERIFICAR] la frase confusa de la p. 87 sobre su visita «con misivas deshonestas» (no se usa)."
@@ -459,7 +459,7 @@
         "ruta": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": "Silueta genérica de juez; asignación propuesta."
+        "nota": "La silueta de juez queda solo para él (Mesía tiene la suya). Sin retrato conocido."
       },
       "pendiente": [
         "[VERIFICAR] su sentencia o la de su averiguación: el libro no la da."
@@ -504,10 +504,10 @@
         "Q, p. 109"
       ],
       "imagen": {
-        "ruta": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-virrey.png",
-        "tipo": "silueta",
-        "retrato_dp": null,
-        "nota": "Existe el óleo de Cristóbal Aguilar (1769, Nazarenas, Lima), de dominio público; la foto del libro es de Daniel Giannoni y no se usa."
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Manuel_de_Amat_y_Junyent.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) del retrato de Pedro Díaz según Cristóbal Lozano, 1773 (hecho en vida), dominio público (Commons). No es el óleo de Aguilar que reproduce el libro. Cotejado."
       },
       "pendiente": [
         "[VERIFICAR] una reproducción con licencia clara del retrato de Aguilar (1769).",
@@ -539,10 +539,10 @@
         "Q, p. 90"
       ],
       "imagen": {
-        "ruta": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-alasta.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): hombre de provincia de 1760, pelo propio atado. Sin retrato conocido."
       },
       "pendiente": [
         "[VERIFICAR] la definición de fiador que dice la voz («el que respondía por Ulloa con sus bienes») contra el DLE."
@@ -613,10 +613,10 @@
         "Q, p. 95 y n. 81"
       ],
       "imagen": {
-        "ruta": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-virrey.png",
-        "tipo": "silueta",
-        "retrato_dp": null,
-        "nota": "Silueta genérica de virrey."
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Manuel_de_Oms_y_de_Santa_Pau.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) de un óleo del siglo XVIII de pintor no identificado; la foto de Commons está bajo CC BY-SA 4.0 (atribuir, compartir igual) [VERIFICAR licencia]. Cotejado. El disco toca el borde inferior del lienzo: recortar como foto."
       },
       "pendiente": [
         "[VERIFICAR] retrato de dominio público para su foto."
@@ -684,10 +684,10 @@
         "Q, p. 95"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-espinosa.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): comerciante de hacia 1709 con peluca larga. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -719,10 +719,10 @@
         "Q, p. 95 y n. 81"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-fiscal-rios.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): letrado de 1710 con golilla. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -1018,10 +1018,10 @@
         "Q, p. 80"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aponte.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield, hoja de cuatro): caballero de 1620 con gorguera. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -1088,10 +1088,10 @@
         "Q, p. 114, n. 132"
       ],
       "imagen": {
-        "ruta": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-areche.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (programación): el funcionario de peluca y banda con tricornio. No se halló retrato de dominio público."
       },
       "pendiente": [
         "[VERIFICAR] retrato de dominio público para su foto."
@@ -1122,10 +1122,10 @@
         "Q, p. 116"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-escobedo.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (programación): el funcionario de peluca y banda, volteado. No se halló retrato de dominio público."
       },
       "pendiente": []
     },
@@ -1156,10 +1156,10 @@
         "Q, p. 114"
       ],
       "imagen": {
-        "ruta": null,
+        "ruta": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-cacique.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": "Silueta de pie, sin rostro inventado."
+        "nota": "Silueta de cacique con tricornio y banda, sin rostro: no se conoce retrato hecho en vida."
       },
       "pendiente": [
         "[VERIFICAR] que no exista un retrato suyo hecho en vida (de memoria; por eso va en silueta).",
@@ -1268,10 +1268,10 @@
         "Q, p. 96"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-oficial-consulado-1711.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": "Solo en pantalla."
+        "nota": "Silueta propia (Higgsfield): oficial del Consulado con tricornio y pluma en la oreja. Sin nombre en el guion."
       },
       "pendiente": [
         "[VERIFICAR] su nombre en Q, p. 96 (el guion no lo da)."
@@ -1303,10 +1303,10 @@
         "Q, p. 112"
       ],
       "imagen": {
-        "ruta": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-virrey.png",
-        "tipo": "silueta",
-        "retrato_dp": null,
-        "nota": null
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Manuel_Guirior.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) del óleo de Joaquín Gutiérrez (siglo XVIII, Museo de Antioquia); la foto de Commons es de José Luiz (2024), CC BY-SA 4.0 [VERIFICAR licencia]. Cotejado."
       },
       "pendiente": [
         "[VERIFICAR] su nombre de pila y los años de su gobierno (el guion solo dice «GUIRIOR · REEMPLAZADO EN 1780»)."
@@ -1338,10 +1338,10 @@
         "Q, p. 121"
       ],
       "imagen": {
-        "ruta": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-virrey.png",
-        "tipo": "silueta",
-        "retrato_dp": null,
-        "nota": null
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-pezuela.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Joaquin_de_la_Pezuela.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) de un óleo de hacia 1825, pintor no identificado, dominio público (Commons). Cotejado."
       },
       "pendiente": [
         "[VERIFICAR] retrato de dominio público para su foto."
@@ -1372,10 +1372,10 @@
         "Q, p. 121"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
-        "retrato_dp": null,
-        "nota": null
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-serna.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Jose_de_la_Serna.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) de un óleo de autor y fecha desconocidos (palacio del virrey Laserna, Jerez), dominio público (Commons). Cotejado."
       },
       "pendiente": []
     },
@@ -1449,8 +1449,8 @@
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-san-martin.png",
         "tipo": "medallon_generado",
-        "retrato_dp": "Commons, José Gil de Castro, 1818 (copia local pendiente: commons-San_Martin_1818.jpg)",
-        "nota": "Redibujo con Higgsfield del retrato de Commons, sin cotejar con la copia local."
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-San_Martin_1818.jpg",
+        "nota": "Redibujo con Higgsfield del óleo de José Gil de Castro, 1818. Cotejado con la copia local el 2026-12-01: se parece."
       },
       "pendiente": [
         "[VERIFICAR] cotejar el medallón contra el retrato de Commons (la copia local no se bajó: error 429).",
@@ -1490,8 +1490,8 @@
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-monteagudo.png",
         "tipo": "medallon_generado",
-        "retrato_dp": "Commons, V. S. Noroña, 1876 (póstumo)",
-        "nota": "Redibujo de un retrato póstumo y discutido."
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Bernardo_de_Monteagudo.jpg",
+        "nota": "Redibujo de un retrato póstumo y discutido (V. S. Noroña, 1876). Cotejado con la copia local el 2026-12-01: se parece al retrato."
       },
       "pendiente": [
         "[VERIFICAR] el parecido: el retrato de Commons es póstumo (1876).",
@@ -1699,10 +1699,10 @@
         "Q, p. 132 y n. 8"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-delgado.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): capitán de 1821 con chacó. Sin retrato conocido."
       },
       "pendiente": [
         "[VERIFICAR] de qué lo acusaban y qué pasó con él (Q, p. 132, n. 8)."
@@ -1746,8 +1746,8 @@
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
         "tipo": "medallon_generado",
-        "retrato_dp": "Commons, José Gil de Castro, 1825 (copia local pendiente)",
-        "nota": null
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Simon_Bolivar_1825.jpg",
+        "nota": "Redibujo del óleo de José Gil de Castro, 1825. Cotejado con la copia local el 2026-12-01: se parece."
       },
       "pendiente": [
         "[VERIFICAR] cotejar el medallón con el retrato de Gil de Castro (copia local no bajada)."
@@ -1780,10 +1780,10 @@
         "Q, p. 133"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-sanchez-carrion.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): letrado y ministro de 1824. El único retrato en Commons es la foto (CC BY-SA 4.0, 2014) de una pintura sin autor ni fecha, de factura que parece moderna: no se usó [VERIFICAR un retrato de época]."
       },
       "pendiente": []
     },
@@ -1817,8 +1817,8 @@
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-sucre.png",
         "tipo": "medallon_generado",
-        "retrato_dp": "Commons, anónimo sin fecha, Museo Bolivariano",
-        "nota": null
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Sucre_Anonimo_006.jpg",
+        "nota": "Redibujo de un retrato anónimo sin fecha (Museo Bolivariano). Cotejado con la copia local el 2026-12-01: se parece."
       },
       "pendiente": [
         "[VERIFICAR] la fecha del retrato de Commons (si es póstumo).",
@@ -1850,10 +1850,10 @@
         "Q, p. 135 y n. 18"
       ],
       "imagen": {
-        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
-        "tipo": "silueta",
-        "retrato_dp": null,
-        "nota": null
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tudor.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-William_Tudor.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) del óleo de Thomas Sully según Gilbert Stuart, 1831 (póstumo; Boston Athenaeum), dominio público. Cotejado."
       },
       "pendiente": []
     },
@@ -1952,10 +1952,10 @@
         "Q, p. 137 y n. 23-24"
       ],
       "imagen": {
-        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-garcia-del-rio.png",
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-garcia-del-rio-v2.png",
         "tipo": "medallon_generado",
         "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Juan_Garcia_del_Rio.jpg",
-        "nota": "El retrato de Commons es una miniatura de 221 × 300 px: para la foto conviene Higgsfield."
+        "nota": "Regenerado con Higgsfield el 2026-12-01 desde la miniatura (221 × 300 px); el v1 (medallon-garcia-del-rio.png) queda como alternativa."
       },
       "pendiente": []
     },
@@ -1989,10 +1989,10 @@
         "Q, p. 137 y n. 23-24"
       ],
       "imagen": {
-        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-paroissien.png",
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-paroissien-v2.png",
         "tipo": "medallon_generado",
-        "retrato_dp": "Commons, autor desconocido (Historia Argentina, 1971)",
-        "nota": null
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Diego_Paroissien.jpg",
+        "nota": "El v1 salió más joven y delgado que el retrato (cotejo del 2026-12-01); el v2 conserva la papada y la edad. Licencia del original [VERIFICAR]."
       },
       "pendiente": [
         "[VERIFICAR] la licencia del retrato de Commons (sin autor ni fecha del original).",
@@ -2038,7 +2038,7 @@
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830-chistera.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "La silueta civil con chistera queda solo para él. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -2075,10 +2075,10 @@
         "Q, p. 140"
       ],
       "imagen": {
-        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830-chistera.png",
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-robertson.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): comerciante de 1820 con carrick de esclavinas. Sin retrato de dominio público hallado."
       },
       "pendiente": []
     },
@@ -2107,10 +2107,10 @@
         "Q, p. 139"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-proctor.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (programación): el anciano de 1830 con chistera. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -2248,10 +2248,10 @@
         "Q, n. 121, pp. 174-175"
       ],
       "imagen": {
-        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-fuente.png",
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-fuente-1825.png",
         "tipo": "medallon_generado",
-        "retrato_dp": "Commons, Estudio Courret, foto de vejez (posterior a 1863); hay otro de hacia 1825 de Francis Martin Drexel (File:LaFuente.jpg, 255 × 359 px)",
-        "nota": "También existe medallon-silueta-mariscal.png (Ep. 3)."
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-LaFuente_Drexel_1825.jpg",
+        "nota": "Para el Ep. 2 (1823-1831): redibujo con Higgsfield (2026-12-01) del retrato de Francis Martin Drexel, hacia 1825 (255 × 359 px). Para el Ep. 3 (1852) sirve medallon-la-fuente.png, de la foto de vejez de Courret (commons-Antonio_Gutierrez_de_la_Fuente.jpg)."
       },
       "pendiente": [
         "[VERIFICAR] el medallón tiene la edad de su foto de vejez; para 1823-1831 conviene el retrato de Drexel (hacia 1825).",
@@ -2394,10 +2394,10 @@
         "Q, p. 546"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-ricketts.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (programación): civil de 1830 con bicornio de cónsul. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -2505,7 +2505,7 @@
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "La silueta civil de 1830 queda solo para él. Sin retrato hallado."
       },
       "pendiente": [
         "[VERIFICAR] si el despacho que supervisó y la plata del contrabando son la misma (Witt, Diario, vol. 1, pp. 82-83): de eso depende si su papel es «testigo» o «complice»."
@@ -2536,10 +2536,10 @@
         "Q, pp. 142-143, n. 36"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-barrere.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): diplomático francés de 1831 con cuello bordado. Sin retrato conocido."
       },
       "pendiente": [
         "[VERIFICAR] su nombre completo (el guion solo da el apellido)."
@@ -2684,10 +2684,10 @@
         "Q, p. 167"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
-        "retrato_dp": null,
-        "nota": "Ficha sin medallón."
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-quiros.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Francisco_Quiros.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) de un óleo del siglo XIX, autor desconocido (Museo del Congreso), dominio público. Cotejado."
       },
       "pendiente": [
         "[VERIFICAR] el precio de Pickett («diez dólares la tonelada», p. 165) contra las 9 libras por tonelada de V (n. 33); no sale en pantalla."
@@ -2759,10 +2759,10 @@
         "Q, p. 165"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-fonseca.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): agente de 1840 con capa y sombrero de ala ancha. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -2792,10 +2792,10 @@
         "Q, p. 165"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
-        "retrato_dp": null,
-        "nota": null
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-vidal.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Francisco_Vidal.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) de un óleo del siglo XIX (Real Felipe, Callao); la foto de Commons está bajo CC BY-SA 3.0 [VERIFICAR licencia]. Cotejado."
       },
       "pendiente": [
         "[VERIFICAR] su cargo de presidente en 1843 (Q, p. 158 dice «el gobierno de Vidal»)."
@@ -2826,10 +2826,10 @@
         "Q, p. 165"
       ],
       "imagen": {
-        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-pickett.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): diplomático de 1841 con corbatín alto. Sin retrato hallado."
       },
       "pendiente": []
     },
@@ -3031,10 +3031,10 @@
         "Q, p. 168"
       ],
       "imagen": {
-        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830.png",
-        "tipo": "silueta",
-        "retrato_dp": null,
-        "nota": null
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-clay.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-John_Randolph_Clay.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) de un grabado de 1853 (Library of Congress), dominio público. Cotejado."
       },
       "pendiente": []
     },
@@ -3071,10 +3071,10 @@
         "Q, p. 179 y n. 138"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
-        "retrato_dp": null,
-        "nota": null
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-osma.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Joaquin_Jose_de_Osma.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) de una ilustración anónima del siglo XIX (BNP), dominio público. Lo muestra mayor que en 1848-1849 (tenía unos 36). [VERIFICAR] que sea el mismo Joaquín José de Osma (1812-1896, diplomático) que el comisionado de Q."
       },
       "pendiente": []
     },
@@ -3112,10 +3112,10 @@
         "Q, p. 179 y n. 138"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-barreda.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): comisionado y comerciante de 1848. Sin retrato de dominio público hallado."
       },
       "pendiente": []
     },
@@ -3147,10 +3147,10 @@
         "Q, p. 179"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-rivero.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): empleado de 1849 con anteojos en la frente. El retrato de «Francisco del Rivero» en Commons es de otra persona (Cochabamba, 1757-1813)."
       },
       "pendiente": []
     },
@@ -3220,10 +3220,10 @@
         "Q, p. 146, n. 48"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
-        "retrato_dp": null,
-        "nota": "No se generó medallón."
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-mar.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Jose_de_La_Mar.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) de un óleo del siglo XIX (Real Felipe, Callao); la foto de Commons está bajo CC BY-SA 3.0 [VERIFICAR licencia]. Cotejado."
       },
       "pendiente": [
         "[VERIFICAR] retrato de dominio público y su licencia (002 guion-v3, pendientes)."
@@ -3722,7 +3722,7 @@
         "ruta": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "La silueta de coronel con quepí queda solo para él. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -3758,10 +3758,10 @@
         "Q, n. 122"
       ],
       "imagen": {
-        "ruta": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-rivas.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (programación): el coronel con quepí, volteado. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -3796,10 +3796,10 @@
         "Q, n. 122"
       ],
       "imagen": {
-        "ruta": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-saco.png",
         "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (programación): el oficial de bicornio y banda, volteado. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -3833,10 +3833,10 @@
         "Q, p. 175"
       ],
       "imagen": {
-        "ruta": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png",
-        "tipo": "silueta",
-        "retrato_dp": null,
-        "nota": null
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tristan.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Pio_Tristan.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) de un óleo del siglo XIX, autor desconocido, dominio público según Commons; la procedencia que da Commons es un perfil de Facebook [VERIFICAR]. Sin el escudo del cuadro. Cotejado."
       },
       "pendiente": []
     },
@@ -3965,10 +3965,10 @@
         "Q, n. 150"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-hegan.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": "Sin retrato de dominio público conocido [DEFINIR silueta]."
+        "nota": "Silueta propia (Higgsfield): contratista de 1850 con sombrero de ala ancha. Sin retrato de dominio público conocido."
       },
       "pendiente": [
         "[VERIFICAR] si el «cerca del 46 %» de Quiroz incluye a Hegan (6 + 3 = 9 millones dan 37,5 % de 24; con Hegan, 45,8 %)."
@@ -4089,10 +4089,10 @@
         "Q, p. 176 y n. 128-129"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-cotes.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": "Sin retrato conocido."
+        "nota": "Silueta propia (Higgsfield): comerciante de 1850 con bufanda. Sin retrato conocido."
       },
       "pendiente": [
         "[VERIFICAR] si Cotes aparece en pantalla en el Ep. 4 (la fuente lo da en la ESC 3 y la ESC 6; el guion no lo nombra en la voz)."
@@ -4202,10 +4202,10 @@
         "Q, p. 200"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
-        "retrato_dp": null,
-        "nota": null
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-pezet.png",
+        "tipo": "medallon_generado",
+        "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Juan_Antonio_Pezet.jpg",
+        "nota": "Redibujo con Higgsfield (2026-12-01) de una foto sin autor ni fuente en Commons (PD-US, marca de dominio público) [VERIFICAR origen]. Cotejado."
       },
       "pendiente": []
     },
@@ -4288,10 +4288,10 @@
         "Q, p. 208"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-nicanor-gonzalez.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): tasador mayor, calvo, de 1850. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -4330,10 +4330,10 @@
         "Q, p. 208"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-casos.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): abogado joven de 1860 con corbatín. No se halló retrato en Commons."
       },
       "pendiente": [
         "[VERIFICAR] la página de «el poco confiable Fernando Casós» (cap. 3) antes de usarla en pantalla."
@@ -4367,10 +4367,10 @@
         "Q, p. 208"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-joaquin-torrico.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): coronel de 1869 con charreteras y capa corta. Sin retrato conocido."
       },
       "pendiente": []
     },
@@ -4406,10 +4406,10 @@
         "Q, p. 208"
       ],
       "imagen": {
-        "ruta": null,
-        "tipo": null,
+        "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-juan-martin-echenique.png",
+        "tipo": "silueta",
         "retrato_dp": null,
-        "nota": null
+        "nota": "Silueta propia (Higgsfield): joven de 1869 en París. Commons tiene una foto suya de vejez (CC BY-SA 3.0, reproducción de Courret con autoría dudosa): no se usó, porque en 1869 tenía 28 años [VERIFICAR un retrato de época]."
       },
       "pendiente": []
     }

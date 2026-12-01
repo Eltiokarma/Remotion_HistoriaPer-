@@ -126,14 +126,14 @@ indica la tabla.
 
 | Persona | Archivo en Commons | Autor y fecha según Commons | Licencia según Commons | Copia local |
 |---|---|---|---|---|
-| Simón Bolívar | [File:Simón Bolívar, 1825.jpg](https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar,_1825.jpg) | José Gil de Castro, 1825 (dedicado por Bolívar a Sir Robert Wilson: «Retrato mío hecho en Lima con la más grande exactitud y semejanza») | Dominio público | falta (`commons-Simon_Bolivar_1825.jpg`) |
-| José de San Martín | [File:RETRATO DEL GENERAL JOSÉ DE SAN MARTÍN 1818.jpg](https://commons.wikimedia.org/wiki/File:RETRATO_DEL_GENERAL_JOS%C3%89_DE_SAN_MART%C3%8DN_1818.jpg) | José Gil de Castro, Santiago de Chile, 1818 | Dominio público | falta (`commons-San_Martin_1818.jpg`) |
-| Antonio José de Sucre | [File:Anonimo 006.JPG](https://commons.wikimedia.org/wiki/File:Anonimo_006.JPG) | Anónimo, sin fecha; Museo Bolivariano, Caracas | Dominio público [VERIFICAR fecha: si es posterior a su muerte] | falta (`commons-Sucre_Anonimo_006.jpg`) |
-| Bernardo de Monteagudo | [File:Bernardo de Monteagudo.jpg](https://commons.wikimedia.org/wiki/File:Bernardo_de_Monteagudo.jpg) | V. S. Noroña, 1876 (foto de una copia restaurada). **Póstumo** (Monteagudo murió en 1825) y discutido: la fuente que cita Commons es un artículo de *La Gaceta* sobre qué rostro es el verdadero | Dominio público [VERIFICAR parecido: retrato póstumo] | falta (`commons-Bernardo_de_Monteagudo.jpg`) |
+| Simón Bolívar | [File:Simón Bolívar, 1825.jpg](https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar,_1825.jpg) | José Gil de Castro, 1825 (dedicado por Bolívar a Sir Robert Wilson: «Retrato mío hecho en Lima con la más grande exactitud y semejanza») | Dominio público | `commons-Simon_Bolivar_1825.jpg` (bajada el 2026-12-01) |
+| José de San Martín | [File:RETRATO DEL GENERAL JOSÉ DE SAN MARTÍN 1818.jpg](https://commons.wikimedia.org/wiki/File:RETRATO_DEL_GENERAL_JOS%C3%89_DE_SAN_MART%C3%8DN_1818.jpg) | José Gil de Castro, Santiago de Chile, 1818 | Dominio público | `commons-San_Martin_1818.jpg` (bajada el 2026-12-01) |
+| Antonio José de Sucre | [File:Anonimo 006.JPG](https://commons.wikimedia.org/wiki/File:Anonimo_006.JPG) | Anónimo, sin fecha; Museo Bolivariano, Caracas | Dominio público [VERIFICAR fecha: si es posterior a su muerte] | `commons-Sucre_Anonimo_006.jpg` (bajada el 2026-12-01) |
+| Bernardo de Monteagudo | [File:Bernardo de Monteagudo.jpg](https://commons.wikimedia.org/wiki/File:Bernardo_de_Monteagudo.jpg) | V. S. Noroña, 1876 (foto de una copia restaurada). **Póstumo** (Monteagudo murió en 1825) y discutido: la fuente que cita Commons es un artículo de *La Gaceta* sobre qué rostro es el verdadero | Dominio público [VERIFICAR parecido: retrato póstumo] | `commons-Bernardo_de_Monteagudo.jpg` (bajada el 2026-12-01) |
 | Juan García del Río | [File:Juan García del Río.jpg](https://commons.wikimedia.org/wiki/File:Juan_Garc%C3%ADa_del_R%C3%ADo.jpg) | Manuel José Paredes Alvarado, siglo XIX (miniatura); vía Biblioteca Luis Ángel Arango | Dominio público. Solo 221 × 300 px | `commons-Juan_Garcia_del_Rio.jpg` |
-| James (Diego) Paroissien | [File:Diego Paroissien.jpg](https://commons.wikimedia.org/wiki/File:Diego_Paroissien.jpg) | Autor desconocido; tomado del libro *Historia Argentina* de Diego Abad de Santillán (TEA, Buenos Aires, 1971) | Dominio público según Commons [VERIFICAR: la página no da autor ni fecha del retrato original; Paroissien murió en 1827] | falta (`commons-Diego_Paroissien.jpg`) |
+| James (Diego) Paroissien | [File:Diego Paroissien.jpg](https://commons.wikimedia.org/wiki/File:Diego_Paroissien.jpg) | Autor desconocido; tomado del libro *Historia Argentina* de Diego Abad de Santillán (TEA, Buenos Aires, 1971) | Dominio público según Commons [VERIFICAR: la página no da autor ni fecha del retrato original; Paroissien murió en 1827] | `commons-Diego_Paroissien.jpg` (bajada el 2026-12-01) |
 | José de la Riva-Agüero | [File:Jose de la Riva Aguero Sanchez Boquete.JPG](https://commons.wikimedia.org/wiki/File:Jose_de_la_Riva_Aguero_Sanchez_Boquete.JPG) | Pintor no identificado, siglo XIX; Instituto Riva-Agüero (PUCP) | Dominio público | `commons-Jose_de_la_Riva_Aguero.jpg` |
-| Antonio Gutiérrez de la Fuente | [File:Antonio Gutierrez de la Fuente.jpg](https://commons.wikimedia.org/wiki/File:Antonio_Gutierrez_de_la_Fuente.jpg) | Estudio Courret, siglo XIX; Archivo Courret, BNP. Es una foto de vejez (Courret abrió en 1863): en 1823–1831 era mucho más joven. Commons tiene también un retrato de hacia 1825 de Francis Martin Drexel (`File:LaFuente.jpg`, 255 × 359 px), más cercano a la edad del Ep. 2 | Dominio público | falta (`commons-Antonio_Gutierrez_de_la_Fuente.jpg`) |
+| Antonio Gutiérrez de la Fuente | [File:Antonio Gutierrez de la Fuente.jpg](https://commons.wikimedia.org/wiki/File:Antonio_Gutierrez_de_la_Fuente.jpg) | Estudio Courret, siglo XIX; Archivo Courret, BNP. Es una foto de vejez (Courret abrió en 1863): en 1823–1831 era mucho más joven. Commons tiene también un retrato de hacia 1825 de Francis Martin Drexel (`File:LaFuente.jpg`, 255 × 359 px), más cercano a la edad del Ep. 2 | Dominio público | `commons-Antonio_Gutierrez_de_la_Fuente.jpg` (bajada el 2026-12-01) |
 | Agustín Gamarra | [File:Agustin Gamarra.jpg](https://commons.wikimedia.org/wiki/File:Agustin_Gamarra.jpg) | Autor desconocido, 1830 | Dominio público | `commons-Agustin_Gamarra.jpg` |
 
 ## Imágenes generadas con Higgsfield (2026-12-01)
@@ -197,5 +197,78 @@ rojo vivo.
 | `medallon-paroissien.png` | m-paroissien | `d385061c-fcc7-4c2a-8b7f-9b2f02c4ce7d` | su retrato (libro de 1971), Echenique | 4.2, 4.5 | De perfil a la izquierda, pelo ondulado, cuello alto. **No cotejado** (sin copia local); licencia [VERIFICAR] |
 | `medallon-la-fuente.png` | m-la-fuente | `eef6dfed-b73c-4845-895a-d188f61c1b92` | foto Courret, Echenique | 4.8, 6.10, 9.10 (y Ep. 3, 3.4) | Bigote, pelo canoso, levita militar con charreteras; edad de la foto (mayor que en 1823–1831). **No cotejado** (sin copia local) |
 
-Pendiente: bajar las seis copias locales que faltan y cotejar con ellas sus medallones antes del render final; subir todo a
-R2; el visto bueno de Gerson a los medallones (como en el Ep. 3).
+~~Pendiente: bajar las seis copias locales que faltan y cotejar con ellas sus medallones~~: hecho el 2026-12-01 (ver «Rostros
+del expediente», abajo). Sigue pendiente subir todo a R2 y el visto bueno de Gerson a los medallones (como en el Ep. 3).
+
+## Rostros del expediente (1 de diciembre de 2026)
+
+Paso 4 de `../DIRECCION_EXPEDIENTE.md` §10 (rostros que faltaban para el corcho). Resumen de toda la serie en
+`../expediente/ROSTROS.md`; aquí, las personas que aparecen primero en el Ep. 2. Datos copiados de la página de cada archivo en
+Wikimedia Commons (API de Commons, consulta del 1 de diciembre de 2026). Commons volvió a limitar las descargas desde la nube
+(error 429); los originales se trajeron con la importación por dirección de Higgsfield (no gasta créditos: saldo igual antes y
+después) y se bajaron de ahí **sin recomprimir** (los bytes son el JPEG de Commons). Copias en
+`public/videos/003-la-deuda-defraudada/imagenes/retratos/` (fuera de git; **falta subirlas a R2**).
+
+**Cotejo de los seis medallones generados sin original** (hoja lado a lado, 2026-12-01):
+
+| Medallón | Original | Resultado |
+|---|---|---|
+| `medallon-bolivar.png` | `commons-Simon_Bolivar_1825.jpg` | Se parece: cabeza girada igual, entradas, patillas, cuello bordado, triángulo de camisa |
+| `medallon-san-martin.png` | `commons-San_Martin_1818.jpg` | Se parece: patillas, pelo, charreteras con estrellas, banda azul, placa |
+| `medallon-sucre.png` | `commons-Sucre_Anonimo_006.jpg` | Se parece: pelo rizado, patillas, casaca bordada (el rojo pasó a sepia) |
+| `medallon-monteagudo.png` | `commons-Bernardo_de_Monteagudo.jpg` | Se parece al retrato (que es póstumo y discutido): pelo, corbatín, medallas, cinta listada |
+| `medallon-paroissien.png` | `commons-Diego_Paroissien.jpg` | **Rechazado a medias**: el perfil está, pero lo rejuvenece y adelgaza (sin papada). Regenerado: `medallon-paroissien-v2.png` |
+| `medallon-la-fuente.png` | `commons-Antonio_Gutierrez_de_la_Fuente.jpg` | Se parece a la foto de vejez; sirve para el Ep. 3 (1852). Para el Ep. 2 se hizo `medallon-la-fuente-1825.png` desde Drexel |
+
+**Retratos nuevos bajados de Commons** (personas del Ep. 2):
+
+| Persona | Archivo en Commons | Autor y fecha según Commons | Licencia según Commons | Copia local |
+|---|---|---|---|---|
+| Antonio Gutiérrez de la Fuente (joven) | [File:LaFuente.jpg](https://commons.wikimedia.org/wiki/File:LaFuente.jpg) | Francis Martin Drexel, hacia 1825; Colección Virtual del Museo de Arte de Lima. 255 × 359 px | Dominio público | `commons-LaFuente_Drexel_1825.jpg` |
+| José de La Mar | [File:Jose de La Mar 3.JPG](https://commons.wikimedia.org/wiki/File:Jose_de_La_Mar_3.JPG) | Foto (2012) de un óleo del siglo XIX, Sala del Gobernador, Real Felipe, Callao | CC BY-SA 3.0 de la foto (atribuir, compartir igual) [VERIFICAR si la foto de una obra plana de dominio público lleva derechos] | `commons-Jose_de_La_Mar.jpg` |
+| Juan Francisco de Vidal | [File:Francisco Vidal 1.jpg](https://commons.wikimedia.org/wiki/File:Francisco_Vidal_1.jpg) | Foto (2012) de un óleo del siglo XIX, Real Felipe, Callao | CC BY-SA 3.0 de la foto [VERIFICAR, igual que La Mar] | `commons-Francisco_Vidal.jpg` |
+| Joaquín José de Osma | [File:Joaquin Jose de Osma.JPG](https://commons.wikimedia.org/wiki/File:Joaquin_Jose_de_Osma.JPG) | Ilustración anónima del siglo XIX; Biblioteca Nacional del Perú. Lo muestra de edad (nació en 1812; en 1848 tenía unos 36) | Dominio público | `commons-Joaquin_Jose_de_Osma.jpg` |
+| Francisco Quirós y Ampudia | [File:Francisco Quiros.jpg](https://commons.wikimedia.org/wiki/File:Francisco_Quiros.jpg) | Autor desconocido, siglo XIX; Museo del Congreso y de la Inquisición, Lima | Dominio público | `commons-Francisco_Quiros.jpg` |
+| John Randolph Clay | [File:John Randolph Clay cph.3b20214.jpg](https://commons.wikimedia.org/wiki/File:John_Randolph_Clay_cph.3b20214.jpg) | Autor desconocido, 1853; Library of Congress, cph.3b20214 | Dominio público | `commons-John_Randolph_Clay.jpg` |
+| William Tudor | [File:William Tudor (1779–1830) (cropped).jpg](https://commons.wikimedia.org/wiki/File:William_Tudor_(1779%E2%80%931830)_(cropped).jpg) | Thomas Sully según Gilbert Stuart, 1831 (póstumo); Boston Athenaeum | Dominio público | `commons-William_Tudor.jpg` |
+
+Identidad: Osma y Quirós se identificaron por su artículo de Wikipedia en español (Osma, diplomático, 1812-1896, enviado a
+Inglaterra; Quirós y Ampudia, 1798-1867, «el primer capitalista nacional en negociar una concesión guanera»). [VERIFICAR] que
+el Osma de la ilustración sea el comisionado de Q (el libro no da sus años).
+
+**Sin retrato usable** (van en silueta): José Faustino Sánchez Carrión (el único archivo de Commons,
+`File:José_Faustino_Sánchez_Carrión_Rodríguez.jpg`, es una foto de 2014 bajo CC BY-SA 4.0 de una pintura sin autor ni fecha
+que parece moderna: no se bajó a la galería ni se redibujó [VERIFICAR un retrato de época]); Francisco de Rivero (el «Francisco
+del Rivero» de Commons es otra persona: Cochabamba, 1757-1813); Delgado, Kinder, Robertson, Proctor, Ricketts, Witt, Barrère,
+Fonseca, Pickett, Barreda (no se halló retrato de dominio público).
+
+**Medallones generados con Higgsfield** (modelo `gpt_image_2_6`, `resolution: 2k`, `quality: high`, `background: transparent`,
+1:1; prompt base **igual al de los medallones anteriores** de `../../recursos/generar-ep1-a-ep4.json`, más una frase por persona
+con lo que hay que conservar del retrato; referencias: el retrato recortado al busto y `retratos/medallon-echenique.png` como
+formato). **Licencia:** términos de Higgsfield [VERIFICAR antes de publicar], como los demás. Revisados lado a lado con su
+original: conservan rasgos, edad y ropa; ninguno agrega nada visible.
+
+| Archivo | Persona | Job | Revisión |
+|---|---|---|---|
+| `medallon-la-fuente-1825.png` | La Fuente, hacia 1825 | `cb0d24d0-7de7-4b2f-96cb-76377e75ffcf` | Joven, pelo rizado, patillas, bigote, cuello y charreteras bordados. El original es chico: el detalle del bordado es del modelo |
+| `medallon-la-mar.png` | La Mar | `4021fb4c-9ed4-4ed0-bbd7-d24cb4ce4b41` | Pelo negro, patillas, cuello bordado, charreteras, banda blanca y roja apagada |
+| `medallon-vidal.png` | Vidal | `2e408d68-7dba-4483-85fa-6d92488f41db` | Bigote, cuello bordado, medallas, banda apagada |
+| `medallon-osma.png` | Osma | `7d1c23ed-2b5b-401d-ba82-e7da63f50145` | Calvo, bigote y perilla, cuello alto; la edad de la ilustración |
+| `medallon-quiros.png` | Quirós | `0eeb7d30-c0dd-401d-b32c-8747bf2b31ea` | Pelo peinado, cara llena, levita de cuello alto, cruz al cuello |
+| `medallon-clay.png` | Clay | `9f41a0f5-7e83-4789-86dc-e0811e904a7b` | Entradas, patillas pobladas, bigote, corbatín de lazo |
+| `medallon-tudor.png` | Tudor | `9e6bd3c7-5820-4dac-ad01-275872f221c3` | Pelo rizado, patillas, cuello alto y corbatín |
+| `medallon-paroissien-v2.png` | Paroissien (rehecho) | `1577eb03-f08e-40e9-a752-53e0c7ce9f80` | Perfil a la izquierda, papada y edad del retrato |
+| `medallon-garcia-del-rio-v2.png` | García del Río (rehecho desde la miniatura) | `376a529e-d188-4543-baea-9d36072f9f9c` | Pelo peinado hacia adelante, cuello alto, corbatín; 2048 px en lugar de la miniatura de 221 |
+
+**Siluetas propias** (una por persona, sin rasgos; el motivo de cada una en `../expediente/ROSTROS.md`). Hechas en Higgsfield en
+hojas de cuatro (`gpt_image_2_6`, 2k, transparente, con `medallon-silueta-civil-1830.png` y `medallon-silueta-juez.png` como formato;
+2 créditos por hoja) y cortadas por programación: Delgado y Sánchez Carrión (hoja `6d796440-f231-42a7-bbe3-e93b858bf128`), Pickett,
+Robertson, Rivero y Fonseca (hoja `888bd600-82c7-4d57-8361-2cd64513004b`), Barrère y Barreda (hoja `b72c51ae-6cfb-4a13-a217-4c9e5849f296`).
+Por programación (`../expediente/siluetas.py`, sin créditos): Ricketts (civil de 1830 con bicornio) y Proctor (anciano con chistera).
+Kinder y Witt se quedan con la silueta con chistera y la civil de 1830, que ya no comparten con nadie. Ninguna silueta es
+retrato: el contorno dice el cargo y la época, no la cara.
+
+**Créditos medidos** (todo el paso 4, los cuatro episodios): saldo 743 antes y 697 después, **46 créditos**: 18 medallones y 5
+hojas de siluetas a 2 créditos cada uno (cotizado con `estimate_image_cost`: 2). Coincide exacto. Las importaciones desde Commons
+no gastaron.
+

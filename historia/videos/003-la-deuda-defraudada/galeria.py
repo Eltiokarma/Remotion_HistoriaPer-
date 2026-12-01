@@ -12,6 +12,7 @@ from PIL import Image
 
 AQUI = Path(__file__).resolve().parent
 CARPETA = AQUI.parents[1] / "public" / "videos" / "003-la-deuda-defraudada" / "imagenes" / "chatgpt"
+RETRATOS = CARPETA.parent / "retratos"
 TIPOS = [("obj01-", "Objeto o fondo (lote del 0·1)"), ("obj-", "Objeto o papel"), ("fondo-", "Fondo"),
          ("plano-", "Composición de referencia"), ("textura-", "Textura")]
 
@@ -34,6 +35,22 @@ def usos():
     return out
 
 
+def retratos():
+    """Rostros de la serie: originales de Commons, medallones y siluetas (expediente/ROSTROS.md)."""
+    clase = [("commons-", "Retrato original (Commons)"), ("medallon-silueta-", "Silueta"),
+             ("medallon-", "Medallón redibujado"), ("retrato-", "Recorte de retrato")]
+    filas = []
+    for f in sorted(RETRATOS.glob("*")):
+        if f.suffix.lower() not in (".png", ".jpg", ".jpeg"):
+            continue
+        im = Image.open(f)
+        t = next((c for pre, c in clase if f.name.startswith(pre)), "Otro")
+        filas.append(f"| `{f.name}` | {t} | {im.width} × {im.height} |")
+    return ["## Rostros (`imagenes/retratos/`)", "",
+            "Quién es quién, licencias y motivos: `../expediente/ROSTROS.md` y `../expediente/reparto.json`.", "",
+            f"{len(filas)} archivos.", "", "| Archivo | Tipo | Tamaño |", "|---|---|---|", *filas, ""]
+
+
 def main():
     u = usos()
     filas = []
@@ -49,6 +66,7 @@ def main():
            "`obj01-NN-` piezas del 0·1, `fondo-`, `textura-`, y el resto personajes.", "",
            f"{len(filas)} imágenes.", "",
            "| Archivo | Tipo | Tamaño | Transparencia | Planos del 0·3 |", "|---|---|---|---|---|", *filas, ""]
+    out += retratos()
     if sin_archivo:
         out += ["**Faltan en la carpeta** (el storyboard las pide): " + ", ".join(f"`{n}`" for n in sin_archivo), ""]
     (AQUI / "galeria.md").write_text("\n".join(out), encoding="utf-8")

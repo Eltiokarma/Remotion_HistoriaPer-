@@ -286,3 +286,53 @@ Revisión A2 (1 de diciembre de 2026): lo que no sale en la voz ni en la pantall
 **Imágenes de Higgsfield** (`gpt_image_2_6`, 18 imágenes, 36 créditos, con la galería del canal como referencia de estilo; en `imagenes/higgsfield/` y en R2): el interior de la mina, los mitayos (figuras genéricas, sin rostro identificable), Quito con el volcán, el cuadrante, la plaza de Lima, el puerto del Callao, un pueblo andino y el Cuzco (los lugares sin cielo, para ponerles el suyo detrás), las mulas, las mercancías del reparto, la plata piña, la cárcel, dos portadas (el manuscrito y el libro de Londres de 1826) y cuatro siluetas sin cara (rey, virrey, juez, cacique). Ninguna es retrato de una persona real; los nombres los escribe Remotion. Se reutilizan del Prólogo y del Ep. 3 la mina de Huancavelica, los cielos, el mar, el barco, la mesa, las monedas, el mercurio, las barras y varias siluetas.
 
 **Música provisional** (`musica/sNN-a1.mp3`): `musica_construir.py`, con pistas de la biblioteca del canal (000, 001 y 003), continua y sin silencios internos. Sin ambientes sintetizados.
+
+## Rostros del expediente (1 de diciembre de 2026)
+
+Paso 4 de `../DIRECCION_EXPEDIENTE.md` §10. Resumen de toda la serie en `../expediente/ROSTROS.md`; aquí, las personas que
+aparecen primero en el Ep. 1. Esto actualiza la tabla «Imágenes de época» de arriba: ya hay retratos bajados para Ulloa, Jorge
+Juan, Amat, Castelldosrius, Guirior, Pezuela y La Serna. Datos copiados de la página de cada archivo en Wikimedia Commons
+(API de Commons, 1 de diciembre de 2026). Los originales se trajeron con la importación por dirección de Higgsfield (Commons
+daba error 429; la importación no gasta créditos) y se bajaron de ahí sin recomprimir. Copias en
+`public/videos/003-la-deuda-defraudada/imagenes/retratos/` (fuera de git; **falta subirlas a R2**).
+
+| Persona | Archivo en Commons | Autor y fecha según Commons | Licencia según Commons | Copia local |
+|---|---|---|---|---|
+| Antonio de Ulloa | [File:Almirante Antonio de Ulloa.jpg](https://commons.wikimedia.org/wiki/File:Almirante_Antonio_de_Ulloa.jpg) | Andrés Cortés y Aguilar, hacia 1856 (**póstumo**: Ulloa murió en 1795); vía Patrimonium Hispalense | Dominio público | `commons-Antonio_de_Ulloa.jpg` |
+| Jorge Juan y Santacilia | [File:Jorge Juan y Santacilia.jpg](https://commons.wikimedia.org/wiki/File:Jorge_Juan_y_Santacilia.jpg) | Rafael Tegeo, 1828 (**póstumo**: murió en 1773); vía Cervantes Virtual | Dominio público | `commons-Jorge_Juan_y_Santacilia.jpg` |
+| Manuel de Amat y Junyent | [File:Pedro Díaz - Manuel d'Amat i de Junyent.jpg](https://commons.wikimedia.org/wiki/File:Pedro_D%C3%ADaz_-_Manuel_d%27Amat_i_de_Junyent.jpg) | Pedro Díaz, según Cristóbal Lozano, 1773 (en vida). No es el óleo de Aguilar que reproduce Q, p. 91 (la foto de Giannoni sigue sin usarse) | Dominio público | `commons-Manuel_de_Amat_y_Junyent.jpg` |
+| Manuel de Oms y de Santapau, marqués de Castelldosrius | [File:Manuel de Oms y de Santa Pau.jpg](https://commons.wikimedia.org/wiki/File:Manuel_de_Oms_y_de_Santa_Pau.jpg) | Pintor no identificado, siglo XVIII; vía Dolça Catalunya | CC BY-SA 4.0 (atribuir, compartir igual) [VERIFICAR: es la reproducción de una obra plana del siglo XVIII] | `commons-Manuel_de_Oms_y_de_Santa_Pau.jpg` |
+| Manuel de Guirior | [File:'Viceroy Manuel Guirior' (18th cent.) by Joaquín Gutiérrez - Museo de Antioquia - Medellín - Colombia 2024.jpg](https://commons.wikimedia.org/wiki/File:%27Viceroy_Manuel_Guirior%27_(18th_cent.)_by_Joaqu%C3%ADn_Guti%C3%A9rrez_-_Museo_de_Antioquia_-_Medell%C3%ADn_-_Colombia_2024.jpg) | Óleo de Joaquín Gutiérrez, siglo XVIII (Museo de Antioquia); foto de José Luiz, 2024 | CC BY-SA 4.0 de la foto [VERIFICAR, igual que Castelldosrius] | `commons-Manuel_Guirior.jpg` |
+| Joaquín de la Pezuela | [File:Joaquín de la Pezuela y Sánchez de Aragón.jpg](https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_de_la_Pezuela_y_S%C3%A1nchez_de_Arag%C3%B3n.jpg) | Pintor no identificado, hacia 1825; vía alcalasubastas.es | Dominio público | `commons-Joaquin_de_la_Pezuela.jpg` |
+| José de la Serna | [File:Retrato del conde de los Andes.jpg](https://commons.wikimedia.org/wiki/File:Retrato_del_conde_de_los_Andes.jpg) | Autor y fecha desconocidos; palacio del virrey Laserna, Jerez de la Frontera | Dominio público | `commons-Jose_de_la_Serna.jpg` |
+
+Areche y Escobedo: no se halló retrato en Commons (sus artículos de Wikipedia no tienen imagen). Túpac Amaru II sigue en
+silueta (no hay retrato hecho en vida, de memoria [VERIFICAR]). Guamán Poma va con su lámina; Cañete, con el sillón vacío.
+
+**Medallones generados con Higgsfield** (`gpt_image_2_6`, 2k, alta, fondo transparente, 1:1; el prompt base de los medallones
+de `../../recursos/generar-ep1-a-ep4.json` más una frase por persona; referencias: el retrato recortado al busto y
+`retratos/medallon-echenique.png` como formato; 2 créditos cada uno). **Licencia:** términos de Higgsfield [VERIFICAR antes de
+publicar]. Revisados lado a lado con su original: conservan cara, peluca, edad y ropa; ninguno agrega nada visible.
+
+| Archivo | Persona | Job | Revisión |
+|---|---|---|---|
+| `medallon-ulloa.png` | Ulloa | `0a7a00c8-42ed-4601-9e5d-0fc129038f70` | Peluca empolvada, cara larga, cejas, casaca bordada, corbatín |
+| `medallon-jorge-juan.png` | Jorge Juan | `aaebe066-1f4e-41e4-aed5-d68f4c67a1c3` | Peluca rizada, encaje, casaca azul apagada con bordado |
+| `medallon-amat.png` | Amat | `76f14dcf-1da6-45b5-805d-08bc8b17a3cc` | Peluca, papada, banda naranja apagada, bordado y placas |
+| `medallon-castelldosrius.png` | Castelldosrius | `53e9e767-e5f0-43f5-8bf4-708d279c3d8d` | Peluca larga rubia, cara pesada, cruz de Malta. El disco toca el borde inferior del lienzo (se recorta como foto) |
+| `medallon-guirior.png` | Guirior | `2a6c5b8b-a1b8-410b-bd02-14006e00bd50` | Peluca, casaca azul apagada, bordado, cruz con corona |
+| `medallon-pezuela.png` | Pezuela | `6cc6e532-a83e-4919-b0db-88a140411a08` | Pelo blanco, cara delgada, cuello rojo apagado bordado, placas |
+| `medallon-la-serna.png` | La Serna | `0c41858d-9022-4608-b273-27f71804ae39` | Pelo gris, cara larga, cuello rojo ladrillo, condecoraciones |
+
+**Siluetas propias** (una por persona, sin rasgos; motivo de cada una en `../expediente/ROSTROS.md`):
+
+- Por programación (`../expediente/siluetas.py`, sin créditos; varía las siluetas de la serie): Vega (el marino de tricornio,
+  volteado), Mesía (el juez con tricornio de visitador), Areche (el funcionario de peluca y banda con tricornio), Escobedo (el
+  mismo, volteado y sin sombrero). Holgado se queda con la silueta de juez, Túpac Amaru II con la de cacique.
+- Con Higgsfield, en hojas de cuatro cortadas por programación (2 créditos por hoja; formato de `medallon-silueta-civil-1830.png`
+  y `medallon-silueta-juez.png`): Aponte (gorguera de 1620), Espinosa (peluca larga, hacia 1709), el fiscal De los Ríos
+  (golilla, 1710) y el oficial del Consulado (tricornio y pluma en la oreja, 1711), hoja `e02a69d9-2b23-4187-8464-ebff68081cc1`;
+  Aguirre (clérigo con teja) y Alasta (pelo propio atado, 1760), hoja `6d796440-f231-42a7-bbe3-e93b858bf128`.
+
+Créditos del paso 4 en `../002-saqueo-patriota/fuentes.md`, «Rostros del expediente»: 46 en total, medidos.
+
