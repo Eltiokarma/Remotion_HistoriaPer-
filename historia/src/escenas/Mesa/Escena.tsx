@@ -227,12 +227,12 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   }
   if (c.tipo === 'video') {
     // el clip arranca en su `en` y se repite cada `bucle` segundos (el archivo ya viene cerrado en bucle, sin salto)
-    const largo = Math.max(1, Math.round((c.bucle ?? 5) * fps));
+    const largo = Math.max(1, Math.round(((c.bucle ?? 5) / c.ritmo) * fps));
     return (
       <div style={{ ...base, height: c.h, overflow: 'hidden' }}>
         <Sequence from={Math.round(c.en * fps)} layout="none">
           <Loop durationInFrames={largo} layout="none">
-            <OffthreadVideo src={src(c.src)} muted style={{ width: c.w, height: c.h, display: 'block', objectFit: 'cover', objectPosition: c.encuadre }} />
+            <OffthreadVideo src={src(c.src)} muted playbackRate={c.ritmo} style={{ width: c.w, height: c.h, display: 'block', objectFit: 'cover', objectPosition: c.encuadre }} />
           </Loop>
         </Sequence>
         {adentro}

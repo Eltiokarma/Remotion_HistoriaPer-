@@ -220,23 +220,24 @@ def cruza(src, w, y, x0, x1, en, dura, **kw):
     return img(src, x0, y, w, en, entra="corte", sombra=False, mueve=[{"en": en, "dura": dura, "x": x1, "peso": "natural"}], **kw)
 
 
-# 1 · el mar (rápido): la misma pintura del P6, y encima el clip con las olas, que despierta con «Arriba»
-mar = [img(H + "bg-mar-panoramico.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 85%", sombra=False, entra="corte"),
-       {"tipo": "video", "src": H + "mar-olas-bucle.mp4", "x": BW / 2, "y": BH / 2, "w": BW, "h": BH, "encuadre": "50% 85%", "bucle": 5.0,
+# 1 · el mar (rápido): la misma pintura del P6 (encuadrada abajo, donde las olas son más grandes), y encima el clip con
+#     las olas a 1,5 × su velocidad, que despierta con «Arriba»
+mar = [img(H + "bg-mar-panoramico.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 100%", sombra=False, entra="corte"),
+       {"tipo": "video", "src": H + "mar-olas-bucle.mp4", "x": BW / 2, "y": BH / 2, "w": BW, "h": BH, "encuadre": "50% 100%", "bucle": 5.0, "ritmo": 1.5,
         "en": round(c1 - 0.2, 2), "entra": "aparece", "dura": 0.7, "sombra": False}]
 # 2 · la calle de Lima (lento): el cielo y las nubes detrás corren despacio; la gente y las mulas cruzan a paso de calle;
-#     la luz baja y vuelve, apenas, como si pasara una nube
+#     la luz baja y vuelve, apenas, como si pasara una nube. Las figuras van a unos 18 px/s: a paso de procesión, no de calle
 lima = [{"tipo": "imagen", "src": H + "capas/cielo-lima.png", "x": 1200, "y": 160, "w": 2400, "en": 0, "entra": "corte", "sombra": False,
          "mueve": [{"en": c2, "dura": FIN4 - c2, "x": 1200 - 9 * (FIN4 - c2), "peso": "natural"}]},  # sus nubes pintadas pasan (las «nubes sueltas» se descartaron por caricatura)
         {"tipo": "imagen", "src": H + "capas/lima-calles.png", "x": BW / 2, "y": -19, "w": BW, "en": 0, "entra": "corte", "sombra": False,
-         "apaga": [{"en": c2 + 9, "nivel": 0.86, "dura": 5}, {"en": c2 + 17, "nivel": 1, "dura": 6}]},
-        cruza(M5 + "fig-mitayos.png", 271, 207, -160, 1860, c2 + 0.3, 38.0, piso=True),
-        cruza(M5 + "obj-mulas.png", 278, 228, 1880, -180, c2 + 7.0, 42.0, piso=True)]
+         "apaga": [{"en": c2 + 9, "nivel": 0.92, "dura": 5}, {"en": c2 + 17, "nivel": 1, "dura": 6}]},
+        cruza(M5 + "fig-mitayos.png", 271, 207, 760, 1420, c2 + 0.3, 36.0, piso=True),
+        cruza(M5 + "obj-mulas.png", 278, 228, 1800, 1160, c2 + 4.0, 34.0, piso=True)]
 # 3 · los andenes (casi no se mueve): la pintura quieta; solo pasan sombras de nubes, muy lento, y brilla el río
 SOMBRA = "radial-gradient(ellipse at center, rgba(22,15,8,0.5) 0%, rgba(22,15,8,0.28) 42%, rgba(22,15,8,0) 70%)"
 andes = [{**img(H + "bg-andes.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 55%", sombra=False, entra="corte"),
           "agua": [{"y0": 120, "y1": 300, "x0": 950, "x1": 1700, "vx": -6, "fuerza": 3, "frec": [0.03, 0.09], "octavas": 1, "suave": 12, "en": c3, "dura": 2.0, "semilla": 4}]},
-         *[{"tipo": "caja", "x": x, "y": y, "w": 760, "h": 260, "color": SOMBRA, "en": c3, "entra": "aparece", "dura": 2.0, "sombra": False,
+         *[{"tipo": "caja", "x": x, "y": y, "w": 760, "h": 260, "color": SOMBRA, "en": c3, "entra": "aparece", "dura": 5.0, "sombra": False,
             "mueve": [{"en": c3, "dura": FIN4 - c3, "x": x + 3 * (FIN4 - c3), "peso": "natural"}]} for x, y in [(260, 110), (1180, 210)]]]
 
 g4 = [velo("#1a1612"),

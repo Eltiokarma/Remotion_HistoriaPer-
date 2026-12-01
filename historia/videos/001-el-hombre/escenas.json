@@ -2014,7 +2014,7 @@
         "w": 1700,
         "en": 0,
         "h": 300,
-        "encuadre": "50% 85%",
+        "encuadre": "50% 100%",
         "sombra": false,
         "entra": "corte"
        },
@@ -2025,8 +2025,9 @@
         "y": 150.0,
         "w": 1700,
         "h": 300,
-        "encuadre": "50% 85%",
+        "encuadre": "50% 100%",
         "bucle": 5.0,
+        "ritmo": 1.5,
         "en": 11.96,
         "entra": "aparece",
         "dura": 0.7,
@@ -2102,7 +2103,7 @@
         "apaga": [
          {
           "en": 29.4,
-          "nivel": 0.86,
+          "nivel": 0.92,
           "dura": 5
          },
          {
@@ -2115,7 +2116,7 @@
        {
         "tipo": "imagen",
         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/fig-mitayos.png",
-        "x": -160,
+        "x": 760,
         "y": 207,
         "w": 271,
         "en": 20.7,
@@ -2124,8 +2125,8 @@
         "mueve": [
          {
           "en": 20.7,
-          "dura": 38.0,
-          "x": 1860,
+          "dura": 36.0,
+          "x": 1420,
           "peso": "natural"
          }
         ],
@@ -2134,17 +2135,17 @@
        {
         "tipo": "imagen",
         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-mulas.png",
-        "x": 1880,
+        "x": 1800,
         "y": 228,
         "w": 278,
-        "en": 27.4,
+        "en": 24.4,
         "entra": "corte",
         "sombra": false,
         "mueve": [
          {
-          "en": 27.4,
-          "dura": 42.0,
-          "x": -180,
+          "en": 24.4,
+          "dura": 34.0,
+          "x": 1160,
           "peso": "natural"
          }
         ],
@@ -2235,7 +2236,7 @@
         "color": "radial-gradient(ellipse at center, rgba(22,15,8,0.5) 0%, rgba(22,15,8,0.28) 42%, rgba(22,15,8,0) 70%)",
         "en": 25.78,
         "entra": "aparece",
-        "dura": 2.0,
+        "dura": 5.0,
         "sombra": false,
         "mueve": [
          {
@@ -2255,7 +2256,7 @@
         "color": "radial-gradient(ellipse at center, rgba(22,15,8,0.5) 0%, rgba(22,15,8,0.28) 42%, rgba(22,15,8,0) 70%)",
         "en": 25.78,
         "entra": "aparece",
-        "dura": 2.0,
+        "dura": 5.0,
         "sombra": false,
         "mueve": [
          {
