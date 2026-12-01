@@ -499,3 +499,22 @@ cada episodio lleva su lista de planos y recursos antes de generar nada.
 
 2a, 2b y 2c corren a la vez porque no tocan los mismos archivos: 2a es dueño de `src/` y del laboratorio; 2b y 2c
 solo escriben en la carpeta de su episodio.
+
+## 19. Visto bueno de la muestra 20 B (Gerson, 2026-12-01)
+
+«Me gusta el nuevo video que hemos visto y creo que deberíamos de continuar.» La muestra 20, pasada B
+(`laboratorio/muestras/20-linea-de-tiempo/`, `MuestraB.tsx`), es el modelo de los episodios. Decisiones:
+
+- **Riel arriba** (ya en §17.2): la línea de tiempo va en el borde superior; todo cuelga debajo.
+- **Deriva de cámara en los planos quietos: se permite.** Gerson decide saltarse aquí la regla del canal «toda
+  cámara con motivo» (`CLAUDE.md` §4): el corcho puede tener una deriva lenta de punto de fuga y giro para que se
+  sienta la profundidad. Se declara en `escenas.json` como excepción con este motivo. Sigue valiendo que la deriva
+  sea lenta y que no compita con una pieza que entra.
+- **El gato puede asomarse detrás de una autoridad** (Holgado): aprobado. Sigue vedado sobre víctimas.
+- **Recortes de cultura material** (vara, casa, horno, bocamina y los que vengan): se intenta cotejarlos con una
+  fuente (láminas de Barba, grabados de época), pero **no bloquean**: basta con que no haya anacronismo evidente y
+  que se entienda el contexto. Lo no cotejado se anota en `fuentes.md` como «sin cotejo de detalle», no como
+  `[VERIFICAR]`. Las **banderas** y los **hechos** siguen exigiendo fuente.
+- **Frase de Ulloa y Amat** (Ep. 1, s06): versión detallada, cotejada con Quiroz p. 88.
+- Pendientes de pulido que pasan a los episodios: riel de cuadro cuando la cinta sale de cuadro en un acercamiento;
+  que el cuadro no quede vacío mientras se espera un ancla (encuadrar más cerrado en vez de adelantar piezas).
