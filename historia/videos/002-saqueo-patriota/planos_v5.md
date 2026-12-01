@@ -45,7 +45,7 @@ Ninguna se repite tres veces seguidas (comprobado en las tablas de abajo, sin co
 |---|---|---|---|---|---|
 | 1.1 | «empieza dos años antes» | El riel retrocede de 1822 a 1820. El contrato queda arriba a la derecha, apagado | R | viaje, `pesado` | P |
 | 1.2 | «el general José de San Martín desembarcó» | Una costa desierta con una bahía, en panorama; un transporte de la expedición fondeado. La foto de San Martín se clava en 1820 | Z (la marca de 1820 se abre a la costa) | paneo lento | N22, N09, E `medallon-san-martin` |
-| 1.3 | «Venía a terminar con el virreinato» | Tira `VIRREINATO = EL GOBIERNO DEL REY DE ESPAÑA EN EL PERÚ`; al fondo, un navío de guerra español | C | quieta | N08, P |
+| 1.3 | «Venía a terminar con el virreinato» | Tira `VIRREINATO = TERRITORIO QUE GOBIERNA UN VIRREY EN NOMBRE DEL REY`; al fondo, un navío de guerra español | C | quieta | N08, P |
 | 1.4 | «el virrey Joaquín de la Pezuela» | Del otro lado de la costura, en el tablero del Ep. 1, la foto de Pezuela (con su cadena y sus lentes) se enciende | R corto | viaje | E `medallon-pezuela`, E `cadena-oro`, `lentes-oscuros` |
 | 1.5 | «lo depuso uno de sus propios generales» | La foto de La Serna y la flecha de cargo `LO DEPONE, 1821`, que cruza la costura | = | quieta | E `medallon-la-serna`, P |
 | 1.6 | «proclamó la independencia» | Lima desde el río, en panorama; la marca `28 DE JULIO DE 1821 · SE PROCLAMA LA INDEPENDENCIA` | Z | paneo lento | N23 (o E `lima-plaza-colonial`), P |
@@ -96,7 +96,7 @@ Ninguna se repite tres veces seguidas (comprobado en las tablas de abajo, sin co
 | 4.3 | «dos enviados y amigos de San Martín» | Un paquebote llega al muelle; las fotos de García del Río y de Paroissien bajo un clip; flecha `ENVIADO A LONDRES`, que viene desde 1821 | C | quieta | N12, E `medallon-garcia-del-rio-v2`, `medallon-paroissien-v2` |
 | 4.4 | «un banquero de Londres, Thomas Kinder» | Una calle de la City con faroles de gas; la silueta de Kinder; su acta se abre | O (un coche de caballos cruza) | quieta | N19, E `medallon-silueta-civil-1830-chistera` |
 | 4.5 | «Un bono es un papel de deuda» / «prometía devolverle cien libras» | Pizarra: el bono `£100`; una mano con chistera entrega monedas y recibe el bono; `DEBE: 100 · 6 % AL AÑO · 30 AÑOS` | C | quieta | E `obj-10-bono-deuda-externa`, N21 (figura de espaldas) |
-| 4.6 | «al Perú le llegaban setenta y cinco» / «habló de usura» | Dos barras, `LO QUE DEBE: 100` y `LO QUE RECIBE: 75`; la llave del 6 % sobre la de cien. 2 s sin voz. Tira `USURA = …` y el recorte del periódico | = | quieta | P, E `obj-11` |
+| 4.6 | «al Perú le llegaban setenta y cinco» / «habló de usura» | Dos barras, `LO QUE DEBE: 100` y `LO QUE RECIBE: 75`; el rótulo `6 % AL AÑO` colgado de la de cien. 2 s sin voz. Tira `USURA = …` y el recorte del periódico | = | quieta | P, E `obj-11` |
 | 4.7 | «hacía negocios privados con el mismo Kinder» | Las dos piezas en el riel; flecha doble `NEGOCIOS PRIVADOS`; se pegan los dos puros. M3: el gato y la pluma | O (el bono se dobla) | quieta | N33 (puros), N40 (gato: pluma), N47 (Paroissien) |
 | 4.8 | «José de la Riva-Agüero como primer presidente» | La cámara baja al carril de adentro en 1823: una sala con bancas; la foto de Riva-Agüero | R (vertical: cambia de carril) | viaje | N25, E `medallon-riva-aguero` |
 | 4.9 | «cien mil pesos del préstamo y valiosas tierras» | La flecha acusada, con su «?» y `SEGÚN LA ACUSACIÓN` | = | quieta | P |
@@ -124,8 +124,8 @@ Ninguna se repite tres veces seguidas (comprobado en las tablas de abajo, sin co
 | 6.1 | «la plata y el oro del país salían por mar» | El riel vuelve a 1819 y la cámara baja a la franja de mar | R | viaje, `pesado` | N13 (mar), P |
 | 6.2 | «El cónsul británico en Lima hizo una cuenta» / «veintisiete millones» | La cuenta de Ricketts; sobre la barra `1819–1825`, tres barcos de guerra distintos cargan de día; la cifra | C | paneo lento sobre los tres barcos | N07, N14, N15, E `obj-52-fragata-guerra` |
 | 6.3 | «una parte salía de contrabando» | La barra de plata de los contrabandistas y su flecha; M6: el gato en el muelle. 3 s | = | quieta | E `barra-plata`, N40 (gato: muelle) |
-| 6.4 | «La plata en bruto, la plata piña» | Pizarra: la piña sale de la mina y pasa por la caja `IMPUESTO: 1/5 PARA EL ESTADO`; una quinta parte baja al riel | O (una vela cruza) | quieta | E `obj-30-plata-pina`, `plata-pina-cono`, P |
-| 6.5 | «el minero podía vendérsela antes…» / «sin pagar nada» | La piña esquiva la caja, pasa a la mano del comerciante y sube al barco; la quinta parte queda punteada: `NO PAGÓ`. 2,5 s sin voz | = | quieta | N33 (mano), P |
+| 6.4 | «La plata piña era la plata recién sacada del mineral» / «debía pagarle un impuesto al Estado» | Pizarra: la piña sale de la mina y pasa por la caja `IMPUESTO A LA PLATA` (chico: `PAGARLO ERA «QUINTAR»`); una parte baja al riel, sin dibujarla como un quinto | O (una vela cruza) | quieta | E `obj-30-plata-pina`, `plata-pina-cono`, P |
+| 6.5 | «el minero podía vendérsela antes…» / «sin pagar nada» | La piña esquiva la caja, pasa a la mano del comerciante y sube al barco; la parte del impuesto queda punteada: `NO PAGÓ`. 2,5 s sin voz | = | quieta | N33 (mano), P |
 | 6.6 | «Heinrich Witt, lo dejó escrito en su diario» / «Antony Gibbs» | El diario abierto (`RECREACIÓN`); la ficha ocre de Gibbs | Z | dolly corto | E `obj-25-cuaderno-manuscrito-abierto` |
 | 6.7 | «el arriero que había traído plata piña desde Arequipa» | Arequipa con su volcán y una recua que baja; el arriero de espaldas | C (de la página al paisaje) | paneo | N26, N27 |
 | 6.8 | «Se hizo esa noche, sin contratiempos» | El muelle del Callao de noche, en tres capas: el farol y los cajones; el bote; la fragata. 6 s sin voz, solo el agua | F (el perfil del volcán es la proa en sombra) | quieta | E `fondo-callao-noche`, `obj-53-bote-remos`, `obj-59-farol`, N07 |
@@ -207,10 +207,10 @@ Tamaños: **G** = grande, para paneo y zoom sin pixelar (lado largo de 4096 px o
 | N13 | Franja de mar del Pacífico, apaisada, para repetir sin costura | G | 6.1 | — |
 | N14 | Corbeta de guerra británica | R | 6.2 | — |
 | N15 | Bergantín de guerra británico | R | 6.2 | — |
-| N16 | La City desde el Támesis: barcazas, el puente viejo de Londres, San Pablo | G | 4.2 | **Sin** Parlamento ni torre del reloj (posteriores a 1834), sin Tower Bridge, sin ferrocarril. `[VERIFICAR]` el puente: el viejo se demolió hacia 1831 |
-| N17 | Patio de la bolsa de Londres con comerciantes de espaldas | M | 5.6 | `[VERIFICAR]` el edificio de 1825 (el Royal Exchange anterior al incendio de 1838) |
+| N16 | La City desde el Támesis: barcazas, el puente viejo de Londres, San Pablo | G | 4.2 | **Sin** la torre del reloj del Parlamento (terminada en 1859), sin Tower Bridge (1886–1894), sin ferrocarril. El puente es el viejo, el medieval: sin casas encima desde 1761 y con balaustrada; siguió en uso hasta que se abrió el nuevo, el 1 de agosto de 1831. Para 1822 no se dibuja la obra del puente nuevo (empezó en 1824). Fuente: `fuentes.md`, «Pasada de fe del guion v5» |
+| N17 | Patio de la bolsa de Londres con comerciantes de espaldas | M | 5.6 | El Royal Exchange de 1825 es el segundo edificio (Edward Jarman, abierto en 1669), con patio y arcadas; se quemó el 10 de enero de 1838, y el actual es de 1844. `[VERIFICAR]`: los bonos extranjeros no se negociaban allí sino en la Stock Exchange de Capel Court (abierta en 1801) o en su sala de fondos extranjeros; si el plano quiere ser «la bolsa» donde cayó el bono peruano, falta fuente del interior de esa sala. Mientras tanto, el patio va rotulado `LA CITY DE LONDRES, 1825`, no «la bolsa» |
 | N18 | Interior de una casa bancaria: pupitres altos, libros mayores, ventana con lluvia; y la misma, vacía | M ×2 | 0.3, 5.9 | Velas o lámparas de aceite adentro; sin máquinas de escribir |
-| N19 | Calle de la City con faroles de gas, coches de caballos y lluvia | M | 4.4 | Chisteras, no sombreros hongo (son de 1849 `[VERIFICAR]`); sin buzones ni estampillas (1840) |
+| N19 | Calle de la City con faroles de gas, coches de caballos y lluvia | M | 4.4 | Chisteras, no sombreros hongo (de memoria: 1849, `[VERIFICAR]`); sin buzones ni estampillas (de memoria: 1840) |
 | N20 | Lista impresa de precios de la bolsa, en blanco | R | 5.6 | `[VERIFICAR]` cómo se publicaban los precios |
 | N21 | Caballero de la City de espaldas, con chistera (dos poses) | R | 4.5 | — |
 | N22 | Bahía desierta de la costa sur del Perú, con dunas | G | 1.2 | — |
@@ -236,18 +236,23 @@ Tamaños: **G** = grande, para paneo y zoom sin pixelar (lado largo de 4096 px o
 
 (Los números N28, N36 a N39 y N42 a N45 quedaron libres.)
 
-### 3.1 Banderas (por programación, **todas `[VERIFICAR]` antes de dibujarlas**)
+### 3.1 Banderas (por programación; cotejadas el 1 de diciembre de 2026: lo abierto está en la última columna)
 
-Se dibujan como vector propio sobre cada casco, desaturadas, para que el generador no las invente. Lo de abajo es de memoria y no entra a un render hasta tener fuente:
+Se dibujan como vector propio sobre cada casco, desaturadas, para que el generador no las invente. La pasada de fe abrió una fuente para cada una (`fuentes.md`, «Pasada de fe del guion v5», «Banderas»); lo que sigue de memoria va dicho.
 
-| Bandera | Para | Qué hay que confirmar |
-|---|---|---|
-| Británica de guerra, 1819–1825 | N07, N14, N15 | El pabellón era rojo, blanco o azul según la escuadra; cuál llevaban los barcos de la estación del Pacífico |
-| Británica mercante | N11, N12 | El pabellón rojo con la Unión de 1801 en el cantón |
-| Española de guerra | N08 | La roja y amarilla de 1785; la mercante era distinta |
-| Chilena, 1817 | N10 | La de la estrella solitaria, y si la escuadra de 1820–1822 llevaba esa |
-| Peruana | marcas del riel | Las de 1820, 1822 y febrero de 1825 son distintas |
-| Francesa y de Estados Unidos | los dos mercantes apagados del plano 6.2 | La francesa era blanca hasta 1830; el número de estrellas de la de Estados Unidos en 1825 |
+| Bandera | Para | Diseño cotejado | Queda abierto |
+|---|---|---|---|
+| Británica de guerra, 1819–1825 | N07, N14, N15 | Pabellón liso (rojo, blanco o azul) con la Unión de 1801 en el cantón. Hasta 1864 el color era el de la escuadra del barco; el blanco llevaba además la cruz roja de San Jorge | `[VERIFICAR]` cuál de los tres llevaban los barcos de la estación de Sudamérica y el Pacífico. Sin fuente, no se elige: los tres barcos van con el pabellón recogido o visto de canto |
+| Británica mercante | N11, N12 | Pabellón rojo con la Unión en el cantón (las instrucciones navales de 1808 lo mandan para los mercantes) | — |
+| Española de guerra | N08 | La de 1785: tres franjas, roja, amarilla y roja, la amarilla del doble de ancho, con el escudo reducido a Castilla y León. Desde 1793 ondea también en plazas marítimas y castillos de la costa (vale para el Real Felipe, N24) | — |
+| Española mercante | (si aparece) | La de 1785 para «las demás embarcaciones»: los mismos colores sin escudo, en cinco franjas (amarilla, roja, amarilla ancha, roja, amarilla) | — |
+| Chilena | N10 | La de la estrella solitaria, oficial desde el 18 de octubre de 1817: franja blanca arriba y roja abajo, cantón azul con una estrella blanca | `[VERIFICAR]` si la escuadra de 1820–1821 llevaba esa u otra propia de la expedición; con la nacional no se afirma nada falso |
+| Peruana, 21 de octubre de 1820 | marca de 1820–1821 | Decreto de San Martín: dividida por diagonales en cuatro campos, blancos el de arriba y el de abajo, encarnados los de los lados; al centro, corona de laurel con un sol que sale detrás de sierras, sobre el mar | — |
+| Peruana, 15 de marzo de 1822 | marca de 1822 | Decreto de Torre Tagle: franja blanca horizontal entre dos encarnadas, con un sol al centro. Se confundía con la española | — |
+| Peruana, 31 de mayo de 1822 | marcas de 1822–1824 | Tres franjas verticales, encarnada, blanca y encarnada, con el sol al centro | El día del decreto sale de un artículo sin nota; la *Gaceta* que lo publica es del 12 de junio de 1822 |
+| Peruana, 25 de febrero de 1825 | marcas desde 1825 | Ley del Congreso: tres franjas verticales, las de los extremos encarnadas, con el escudo nuevo al centro; el pabellón de los mercantes, «sencillo, sin escudo ni otra insignia» | — |
+| Francesa | mercante apagado del plano 6.2 | Blanca lisa: es la bandera de la Restauración, de 1815 a 1830; la tricolor vuelve con la revolución de julio de 1830 | — |
+| De Estados Unidos | mercante apagado del plano 6.2 | Trece franjas y 24 estrellas desde el 4 de julio de 1822 (23 entre julio de 1820 y julio de 1822) | La disposición de las estrellas no estaba fijada: se dibujan en filas, chicas, sin contarlas en primer plano |
 
 ### 3.2 Créditos (estimación)
 

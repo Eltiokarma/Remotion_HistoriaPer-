@@ -127,9 +127,9 @@ export const hitosPorVerificar = (linea: Linea): Hito[] => linea.hitos.filter((h
 const PAPEL = '#ebe2cf';
 const OCRE_OSCURO = '#6b5332';
 /** Alto de la cinta, px del mundo. */
-export const ALTO_RIEL = 62;
+export const ALTO_RIEL = 86;
 /** A qué distancia del eje cuelga la etiqueta de un hito (centro de la etiqueta). */
-const CUELGA = 118;
+const CUELGA = 142;
 
 export type EstadoHito = {
   /** Segundo en que entra su etiqueta (undefined: todavía no se nombró y no se dibuja; -1: ya estaba). */
@@ -171,10 +171,10 @@ export const RielMundo: React.FC<{
       const decada = a % 10 === 0, lustro = a % 5 === 0;
       if (!decada && !lustro && s.ppa < 30) continue;
       if (!decada && s.ppa < 8) continue;
-      const largo = decada ? (a % cadaNumero === 0 ? 24 : 15) : lustro ? 12 : 7;
+      const largo = decada ? (a % cadaNumero === 0 ? 34 : 20) : lustro ? 15 : 9;
       marcas.push(<line key={`m${a}`} x1={x} x2={x} y1={ALTO_RIEL / 2 - largo} y2={ALTO_RIEL / 2} stroke={TINTA} strokeWidth={decada ? 2.4 : 1.4} opacity={decada ? 0.85 : 0.55} />);
       if (a % cadaNumero === 0 && a !== s.hasta) {
-        numeros.push(<div key={`n${a}`} style={{ position: 'absolute', left: x + 7, top: y - ALTO_RIEL / 2 + 3, fontFamily: fuente.imprenta, fontSize: 27, lineHeight: 1,
+        numeros.push(<div key={`n${a}`} style={{ position: 'absolute', left: x + 7, top: y - ALTO_RIEL / 2 + 4, fontFamily: fuente.imprenta, fontSize: 35, lineHeight: 1,
           color: TINTA, letterSpacing: '0.04em', whiteSpace: 'nowrap' }}>{a}</div>);
       }
     }
@@ -203,10 +203,23 @@ export const RielMundo: React.FC<{
       {numeros}
       {/* el título de cada tramo, a máquina, en el borde de abajo de la cinta */}
       {titulos.map((s) => (
-        <div key={`t${s.x0}`} style={{ position: 'absolute', left: Math.max(s.x0 + 22, Math.min(bordeIzq + 30, s.x0 + (s.hasta - s.desde) * s.ppa - 520)), top: y + ALTO_RIEL / 2 - 25,
-          fontFamily: fuente.maquina, fontSize: 19, lineHeight: 1, color: OCRE_OSCURO, letterSpacing: '0.1em', whiteSpace: 'nowrap' }}>{s.tramo!.titulo.toUpperCase()}</div>
+        <div key={`t${s.x0}`} style={{ position: 'absolute', left: Math.max(s.x0 + 22, Math.min(bordeIzq + 30, s.x0 + (s.hasta - s.desde) * s.ppa - 520)), top: y + ALTO_RIEL / 2 - 29,
+          fontFamily: fuente.maquina, fontSize: 22, lineHeight: 1, color: OCRE_OSCURO, letterSpacing: '0.1em', whiteSpace: 'nowrap' }}>{s.tramo!.titulo.toUpperCase()}</div>
       ))}
 
+      {/* el corredor de latón: marca el año donde está la atención (debajo de barras y etiquetas: no tapa ningún rótulo) */}
+      {cursor !== null ? (() => {
+        const x = xDeAno(linea, cursor);
+        if (x < izq || x > der) return null;
+        return (
+          <div style={{ position: 'absolute', left: x - 46, top: y - ALTO_RIEL / 2 - 7, width: 92, height: ALTO_RIEL + 14, borderRadius: 6, border: '5px solid #a8862f',
+            boxShadow: `inset 0 0 0 1.5px #5a4212, 0 0 0 1.5px #5a4212, ${sombraCaja(5)}`, background: 'rgba(255,236,170,.16)' }}>
+            <div style={{ position: 'absolute', left: -5, right: -5, top: -38, textAlign: 'center' }}>
+              <span style={{ background: '#a8862f', color: '#231a12', fontFamily: fuente.mono, fontSize: 25, lineHeight: 1, padding: '4px 9px 3px', borderRadius: 4, boxShadow: 'inset 0 0 0 1.5px #5a4212' }}>{Math.round(cursor)}</span>
+            </div>
+          </div>
+        );
+      })() : null}
       {/* barras de duración: sobre el borde de la cinta, del lado de su carril */}
       {linea.hitos.filter((h) => h.hasta !== null && estados[h.id]?.barraHasta !== undefined).map((h) => {
         const e = estados[h.id];
@@ -215,11 +228,12 @@ export const RielMundo: React.FC<{
         const arriba = h.carril === 'arriba';
         const color = h.bando && h.bando !== 'doble' ? BANDOS[h.bando].color : OCRE_OSCURO;
         const xi = Math.max(x0, izq);
-        const alto = 30;
-        const xRotulo = Math.max(x0 + 12, Math.min(bordeIzq + 26, x1 - 40));
+        const alto = 34;
+        // el rótulo empieza después del corredor, que puede estar parado en el inicio de la barra (arriba, además, está su año)
+        const xRotulo = Math.max(x0 + (arriba ? 112 : 62), Math.min(bordeIzq + 26, x1 - 40));
         const texto = h.barra ?? '';
         // el rótulo solo se escribe cuando la barra ya es más larga que él (nunca un texto fuera de su pieza)
-        const cabe = x1 - xRotulo > texto.length * 13.4 + 24;
+        const cabe = x1 - xRotulo > texto.length * 14.6 + 24;
         return (
           <div key={`b${h.id}`}>
             <div style={{ position: 'absolute', left: xi, top: arriba ? y - ALTO_RIEL / 2 - alto : y + ALTO_RIEL / 2, width: x1 - xi, height: alto, background: color,
@@ -227,7 +241,7 @@ export const RielMundo: React.FC<{
             {/* el extremo que avanza: un filete claro, para que se vea que la barra crece */}
             {e.barraHasta! < h.hasta! ? <div style={{ position: 'absolute', left: x1 - 4, top: arriba ? y - ALTO_RIEL / 2 - alto : y + ALTO_RIEL / 2, width: 4, height: alto, background: '#f6f0e2' }} /> : null}
             {cabe ? (
-              <div style={{ position: 'absolute', left: xRotulo, top: (arriba ? y - ALTO_RIEL / 2 - alto : y + ALTO_RIEL / 2) + 4, fontFamily: fuente.maquina, fontSize: 22, lineHeight: 1,
+              <div style={{ position: 'absolute', left: xRotulo, top: (arriba ? y - ALTO_RIEL / 2 - alto : y + ALTO_RIEL / 2) + 5, fontFamily: fuente.maquina, fontSize: 24, lineHeight: 1,
                 color: '#f6f0e2', letterSpacing: '0.06em', whiteSpace: 'nowrap' }}>{texto}</div>
             ) : null}
           </div>
@@ -245,42 +259,29 @@ export const RielMundo: React.FC<{
         const s = h.carril === 'arriba' ? -1 : 1;
         const foco = e.foco ?? 1;
         const rebote = e.en < 0 ? 0 : asienta(t, e.en + 0.3, 5, 22, 9);
-        const yEt = y + s * (CUELGA + (h.hasta !== null ? 30 : 0)) + s * rebote;
+        const yEt = y + s * (CUELGA + (h.hasta !== null ? 34 : 0)) + s * rebote;
         const color = h.bando && h.bando !== 'doble' ? BANDOS[h.bando].color : OCRE_OSCURO;
         const dudoso = !!h.verificar || !h.fuente.trim();
         return (
-          <div key={`h${h.id}`} style={{ opacity: clamp(k * 2) * mix(0.55, 1, foco) }}>
+          <div key={`h${h.id}`} style={{ opacity: clamp(k * 2) * mix(0.82, 1, foco) }}>
             <svg width={1} height={1} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
-              <line x1={x} x2={x} y1={y + s * (ALTO_RIEL / 2 - 6)} y2={yEt - s * 26} stroke={TINTA} strokeWidth={2.2} strokeDasharray={dudoso ? '6 6' : undefined} opacity={0.8} />
+              <line x1={x} x2={x} y1={y + s * (ALTO_RIEL / 2 - 6)} y2={yEt - s * 30} stroke={TINTA} strokeWidth={2.2} strokeDasharray={dudoso ? '6 6' : undefined} opacity={0.8} />
               <circle cx={x} cy={y + s * (ALTO_RIEL / 2 - 8)} r={7.5} fill="#b08d3e" stroke="#4a3413" strokeWidth={2} />
               <circle cx={x - 2} cy={y + s * (ALTO_RIEL / 2 - 8) - 2} r={2.2} fill="#f3e2a8" />
             </svg>
             <div style={{ position: 'absolute', left: x, top: yEt, transform: `translate(-50%, -50%) scale(${mix(1.25, 1, k)}) rotate(${s * 0.8}deg)` }}>
               <div style={{ background: '#f1eadb', boxShadow: sombraCaja(3), borderLeft: `7px solid ${color}`, padding: '6px 14px 5px 12px', whiteSpace: 'nowrap', textAlign: 'left' }}>
-                <div style={{ fontFamily: fuente.imprenta, fontSize: 29, lineHeight: 1.05, color: TINTA, letterSpacing: '0.05em' }}>
+                <div style={{ fontFamily: fuente.imprenta, fontSize: 31, lineHeight: 1.05, color: TINTA, letterSpacing: '0.05em' }}>
                   {fechaEscrita(h)}{dudoso ? <span style={{ fontFamily: fuente.maquina, fontSize: 19, color: OCRE_OSCURO }}> [VERIFICAR]</span> : null}
                 </div>
-                {h.rotulo ? <div style={{ fontFamily: fuente.maquina, fontSize: 22, lineHeight: 1.15, color: TINTA, marginTop: 2 }}>{h.rotulo}</div> : null}
-                <div style={{ fontFamily: fuente.mono, fontSize: 16, lineHeight: 1.1, color: OCRE_OSCURO, marginTop: 2 }}>{h.fuente}</div>
+                {h.rotulo ? <div style={{ fontFamily: fuente.maquina, fontSize: 24, lineHeight: 1.15, color: TINTA, marginTop: 2 }}>{h.rotulo}</div> : null}
+                <div style={{ fontFamily: fuente.mono, fontSize: 18, lineHeight: 1.1, color: OCRE_OSCURO, marginTop: 2 }}>{h.fuente}</div>
               </div>
             </div>
           </div>
         );
       })}
 
-      {/* el corredor de latón: marca el año donde está la atención */}
-      {cursor !== null ? (() => {
-        const x = xDeAno(linea, cursor);
-        if (x < izq || x > der) return null;
-        return (
-          <div style={{ position: 'absolute', left: x - 44, top: y - ALTO_RIEL / 2 - 7, width: 88, height: ALTO_RIEL + 14, borderRadius: 6, border: '5px solid #a8862f',
-            boxShadow: `inset 0 0 0 1.5px #5a4212, 0 0 0 1.5px #5a4212, ${sombraCaja(5)}`, background: 'rgba(255,236,170,.16)' }}>
-            <div style={{ position: 'absolute', left: -5, right: -5, top: -34, textAlign: 'center' }}>
-              <span style={{ background: '#a8862f', color: '#231a12', fontFamily: fuente.mono, fontSize: 22, lineHeight: 1, padding: '4px 8px 3px', borderRadius: 4, boxShadow: 'inset 0 0 0 1.5px #5a4212' }}>{Math.round(cursor)}</span>
-            </div>
-          </div>
-        );
-      })() : null}
     </>
   );
 };
@@ -288,7 +289,7 @@ export const RielMundo: React.FC<{
 /** Dónde cuelga la etiqueta de un hito (centro), para clavar sus piezas cerca sin pisarla. */
 export const lugarDeHito = (linea: Linea, h: Hito, y = 0): { x: number; y: number; lado: -1 | 1 } => {
   const lado = h.carril === 'arriba' ? -1 : 1;
-  return { x: xDeFecha(linea, h.fecha), y: y + lado * (CUELGA + (h.hasta !== null ? 30 : 0)), lado };
+  return { x: xDeFecha(linea, h.fecha), y: y + lado * (CUELGA + (h.hasta !== null ? 34 : 0)), lado };
 };
 
 // --- riel de cuadro -----------------------------------------------------------------------------------------
@@ -300,7 +301,7 @@ export const lugarDeHito = (linea: Linea, h: Hito, y = 0): { x: number; y: numbe
  */
 export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rotulo?: string; ancho?: number; alto?: number }> = ({ linea, cursor, k, rotulo, ancho = 1920, alto = 1080 }) => {
   if (k <= 0) return null;
-  const M = 150, H = 34;
+  const M = 150, H = 44;
   const total = anchoDe(linea);
   const px = (a: number) => M + (xDeAno(linea, a) / total) * (ancho - 2 * M);
   const segs = segmentosDe(linea);
@@ -308,22 +309,22 @@ export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rot
   for (let a = Math.ceil(linea.desde / 50) * 50; a <= linea.hasta; a += 50) años.push(a);
   const xc = px(cursor);
   const texto = rotulo ?? String(Math.round(cursor));
-  const anchoRotulo = texto.length * 14.5 + 26;
+  const anchoRotulo = texto.length * 16.4 + 28;
   return (
-    <div style={{ position: 'absolute', left: 0, top: alto - 74 + (1 - k) * 90, width: ancho, height: 74, opacity: clamp(k * 1.5) }}>
-      <div style={{ position: 'absolute', left: M - 26, top: 30, width: ancho - 2 * M + 52, height: H, background: 'rgba(235,226,207,.94)', boxShadow: '0 2px 6px rgba(0,0,0,.5)' }} />
-      <svg width={ancho} height={74} style={{ position: 'absolute', left: 0, top: 0 }}>
-        <line x1={M} x2={ancho - M} y1={30 + H - 8} y2={30 + H - 8} stroke={TINTA} strokeWidth={2} opacity={0.75} />
-        {años.map((a) => <line key={a} x1={px(a)} x2={px(a)} y1={30 + H - 20} y2={30 + H - 8} stroke={TINTA} strokeWidth={2} opacity={0.75} />)}
-        {segs.slice(1).map((s) => <line key={s.x0} x1={px(s.desde)} x2={px(s.desde)} y1={32} y2={30 + H - 2} stroke={OCRE_OSCURO} strokeWidth={1.5} strokeDasharray="3 3" />)}
+    <div style={{ position: 'absolute', left: 0, top: alto - 88 + (1 - k) * 100, width: ancho, height: 88, opacity: clamp(k * 1.5) }}>
+      <div style={{ position: 'absolute', left: M - 26, top: 34, width: ancho - 2 * M + 52, height: H, background: 'rgba(235,226,207,.94)', boxShadow: '0 2px 6px rgba(0,0,0,.5)' }} />
+      <svg width={ancho} height={88} style={{ position: 'absolute', left: 0, top: 0 }}>
+        <line x1={M} x2={ancho - M} y1={34 + H - 9} y2={34 + H - 9} stroke={TINTA} strokeWidth={2} opacity={0.75} />
+        {años.map((a) => <line key={a} x1={px(a)} x2={px(a)} y1={34 + H - 24} y2={34 + H - 9} stroke={TINTA} strokeWidth={2} opacity={0.75} />)}
+        {segs.slice(1).map((s) => <line key={s.x0} x1={px(s.desde)} x2={px(s.desde)} y1={36} y2={34 + H - 2} stroke={OCRE_OSCURO} strokeWidth={1.5} strokeDasharray="3 3" />)}
         {/* el cursor: una cuña de latón sobre la tira */}
-        <path d={`M${xc} ${30 + H - 6} L${xc - 11} ${26} L${xc + 11} ${26} Z`} fill="#a8862f" stroke="#4a3413" strokeWidth={2} strokeLinejoin="round" />
+        <path d={`M${xc} ${34 + H - 7} L${xc - 13} ${30} L${xc + 13} ${30} Z`} fill="#a8862f" stroke="#4a3413" strokeWidth={2} strokeLinejoin="round" />
       </svg>
       {años.map((a) => (Math.abs(px(a) - xc) < anchoRotulo / 2 + 40 ? null : (
-        <div key={a} style={{ position: 'absolute', left: px(a) + 5, top: 33, fontFamily: fuente.mono, fontSize: 17, lineHeight: 1, color: TINTA, opacity: 0.8 }}>{a}</div>
+        <div key={a} style={{ position: 'absolute', left: px(a) + 5, top: 38, fontFamily: fuente.mono, fontSize: 21, lineHeight: 1, color: TINTA, opacity: 0.8 }}>{a}</div>
       )))}
       <div style={{ position: 'absolute', left: clamp(xc - anchoRotulo / 2, M - 20, ancho - M + 20 - anchoRotulo), top: 0, width: anchoRotulo, textAlign: 'center', background: '#a8862f', color: '#231a12',
-        fontFamily: fuente.maquina, fontSize: 23, lineHeight: 1, padding: '5px 0 4px', boxShadow: 'inset 0 0 0 1.5px #4a3413, 0 2px 4px rgba(0,0,0,.45)', whiteSpace: 'nowrap' }}>{texto}</div>
+        fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1, padding: '5px 0 4px', boxShadow: 'inset 0 0 0 1.5px #4a3413, 0 2px 4px rgba(0,0,0,.45)', whiteSpace: 'nowrap' }}>{texto}</div>
     </div>
   );
 };

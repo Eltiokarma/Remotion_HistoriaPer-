@@ -1,7 +1,7 @@
 {
  "episodio": "002-saqueo-patriota",
  "guion": "guion-v5.md",
- "version": "v5 · 2026-12-01 · manuscrito, sin aprobar",
+ "version": "v5 · 2026-12-01 · manuscrito, sin aprobar · con la pasada de fe (revision_manuscrito_v5_fe.md)",
  "esquema": "DIRECCION_EXPEDIENTE.md §17.2. Extensiones propuestas (si el constructor no las lee, puede ignorarlas): tramos[].px_por_ano, hitos[].escena, hitos[].bando, hitos[].verificar, la fecha «fuera» y la lista «mascotas».",
  "desde": 1777,
  "hasta": 1850,
@@ -155,7 +155,7 @@
   {
    "id": "h-san-martin-1820",
    "escena": "s01",
-   "fecha": "1820",
+   "fecha": "1820-09-08",
    "hasta": null,
    "carril": "abajo",
    "piezas": [
@@ -163,9 +163,9 @@
     "barco-expedicion-1820"
    ],
    "ancla_voz": "el general José de San Martín desembarcó en la costa del Perú",
-   "fuente": "fuente externa por fijar (fuentes.md, «Marco de la guerra»); Q, pp. 130 y 132",
+   "fuente": "Markham 1892, p. 245 (la expedición fondea en Paracas el 7 de septiembre de 1820 y empieza a desembarcar el 8); Q, pp. 130 y 132",
    "bando": "investigado",
-   "verificar": "[VERIFICAR] Quiroz no da el desembarco (Paracas, 8 de septiembre de 1820): falta una segunda fuente con página"
+   "verificar": null
   },
   {
    "id": "h-virreinato",
@@ -177,7 +177,7 @@
     "tira-virreinato"
    ],
    "ancla_voz": "Venía a terminar con el virreinato",
-   "fuente": "definición nuestra",
+   "fuente": "DLE (23.ª ed.), s. v. virreinato, acep. 3",
    "bando": null,
    "verificar": null
   },
@@ -198,7 +198,7 @@
   {
    "id": "h-la-serna-1821",
    "escena": "s01",
-   "fecha": "1821",
+   "fecha": "1821-01-29",
    "hasta": null,
    "carril": "abajo",
    "piezas": [
@@ -206,9 +206,9 @@
     "flecha-cargo-lo-depone-1821"
    ],
    "ancla_voz": "lo depuso uno de sus propios generales, José de la Serna",
-   "fuente": "Q, p. 121",
+   "fuente": "Q, p. 121; Markham 1892, p. 248 (Aznapuquio, 29 de enero de 1821)",
    "bando": null,
-   "verificar": "[VERIFICAR] el mes (enero de 1821) no está en Quiroz"
+   "verificar": null
   },
   {
    "id": "h-proclamacion-1821",
@@ -220,9 +220,9 @@
     "marca-proclamacion"
    ],
    "ancla_voz": "proclamó la independencia",
-   "fuente": "fuente externa por fijar; Q, p. 130 (San Martín en 1821-1822, «sin conseguir la independencia definitiva»)",
+   "fuente": "Markham 1892, p. 250 (San Martín entra en Lima el 9 de julio; la independencia se proclama el 28 de julio de 1821); Q, p. 130 (San Martín en 1821-1822, «sin conseguir la independencia definitiva»)",
    "bando": null,
-   "verificar": "[VERIFICAR] el día no está en Quiroz: falta una segunda fuente con página"
+   "verificar": null
   },
   {
    "id": "h-guerra-1820-1824",
@@ -234,9 +234,9 @@
     "barra-la-guerra"
    ],
    "ancla_voz": "la guerra duró hasta fines de mil ochocientos veinticuatro",
-   "fuente": "fuente externa por fijar; Q, p. 133 (Bolívar, «cabeza de la campaña final que venció al ejército realista»)",
+   "fuente": "Markham 1892, pp. 245 y 278-279 (Ayacucho, 9 de diciembre de 1824: «It ended the war»); Q, p. 133 (Bolívar, «cabeza de la campaña final que venció al ejército realista»)",
    "bando": null,
-   "verificar": "[VERIFICAR] el fin de la guerra (Ayacucho, 9 de diciembre de 1824) no está en Quiroz: falta una segunda fuente con página"
+   "verificar": null
   },
   {
    "id": "h-erario",
@@ -411,9 +411,9 @@
     "sello-expulsado-1822"
    ],
    "ancla_voz": "lo expulsaron de Lima",
-   "fuente": "Q, p. 130, n. 4",
+   "fuente": "Q, p. 130, n. 4; Markham 1892, p. 255 (el pueblo de Lima pidió su destitución, Torre Tagle cedió y salió preso al Callao)",
    "bando": "investigado",
-   "verificar": "[VERIFICAR] quién lo expulsó no está en el libro"
+   "verificar": null
   },
   {
    "id": "h-secuestro",
@@ -538,7 +538,7 @@
   {
    "id": "h-cochrane",
    "escena": "s02",
-   "fecha": "1822",
+   "fecha": "1821",
    "hasta": null,
    "carril": "abajo",
    "piezas": [
@@ -548,9 +548,9 @@
     "flecha-despojo-se-cobra-en-plata"
    ],
    "ancla_voz": "el almirante Thomas Cochrane",
-   "fuente": "Q, p. 132",
+   "fuente": "Q, p. 132; Markham 1892, pp. 250-251 (Ancón, entre agosto y septiembre de 1821)",
    "bando": "investigado",
-   "verificar": "[VERIFICAR] el año: Quiroz dice «durante el gobierno de San Martín» (1821-1822); retrato y licencia por buscar"
+   "verificar": "[VERIFICAR] retrato y licencia por buscar (el año ya tiene fuente)"
   },
   {
    "id": "h-palabra",
@@ -594,9 +594,9 @@
     "flecha-denuncia-invasores"
    ],
    "ancla_voz": "Para entonces mandaba Simón Bolívar",
-   "fuente": "Q, pp. 133, 134 y 138",
+   "fuente": "Q, pp. 133, 134 y 138; Markham 1892, pp. 255-256 (San Martín renuncia el 20 de septiembre de 1822 y zarpa a Valparaíso) y p. 265 (Bolívar desembarca en el Callao el 1 de septiembre de 1823)",
    "bando": "investigado",
-   "verificar": "[VERIFICAR] las fechas de la partida de San Martín (1822) y de la llegada de Bolívar (1823) no están en Quiroz"
+   "verificar": null
   },
   {
    "id": "h-callao",
@@ -848,7 +848,7 @@
     "flecha-dinero-solo-75-de-cada-100"
    ],
    "ancla_voz": "al Perú le llegaban setenta y cinco",
-   "fuente": "Q, p. 138, n. 25 [INF: el interés sobre las cien]",
+   "fuente": "Q, p. 138, n. 25",
    "bando": null,
    "verificar": null
   },
@@ -863,9 +863,9 @@
     "recorte-lincolns-sun"
    ],
    "ancla_voz": "habló de usura",
-   "fuente": "Q, p. 138 y n. 25",
+   "fuente": "Q, p. 138 y n. 25; DLE (23.ª ed.), s. v. usura, aceps. 1 y 3",
    "bando": null,
-   "verificar": "[VERIFICAR] la definición de usura, por confirmar en el DLE"
+   "verificar": null
   },
   {
    "id": "h-negocios-privados",
@@ -1168,7 +1168,7 @@
    "ancla_voz": "El cónsul británico en Lima hizo una cuenta",
    "fuente": "Q, p. 142, n. 33",
    "bando": null,
-   "verificar": "[VERIFICAR] las banderas de los barcos de guerra británicos de 1819-1825"
+   "verificar": "[VERIFICAR] el color del pabellón (rojo, blanco o azul, según la escuadra, hasta 1864) de los barcos de guerra británicos de la estación del Pacífico en 1819-1825"
   },
   {
    "id": "h-27-millones",
@@ -1209,13 +1209,13 @@
    "carril": "abajo",
    "piezas": [
     "plata-pina",
-    "caja-impuesto-quinta-parte",
+    "caja-impuesto-plata",
     "hilo-crudo-plata-pina"
    ],
-   "ancla_voz": "La plata en bruto, la plata piña",
-   "fuente": "Q, p. 129, n. 2; p. 545; Ep. 1 (Q, pp. 84 y 93)",
+   "ancla_voz": "La plata piña era la plata recién sacada del mineral",
+   "fuente": "Q, p. 129, n. 2; DLE (23.ª ed.), s. v. piña, acep. 6; Ep. 1 (Q, pp. 84 y 93)",
    "bando": null,
-   "verificar": "[VERIFICAR] cotejar la definición de plata piña con el guion vigente del Ep. 1"
+   "verificar": null
   },
   {
    "id": "h-mina-comerciante",
@@ -1238,7 +1238,7 @@
    "hasta": null,
    "carril": "abajo",
    "piezas": [
-    "quinta-parte-punteada",
+    "impuesto-punteado",
     "nota-queja-1836"
    ],
    "ancla_voz": "salía del país sin pagar nada",
@@ -1331,7 +1331,7 @@
     "tira-prefecto"
    ],
    "ancla_voz": "El prefecto era la autoridad del gobierno en su departamento",
-   "fuente": "definición nuestra",
+   "fuente": "Diccionario de americanismos (ASALE, 2010), s. v. prefecto",
    "bando": null,
    "verificar": null
   },
@@ -1519,9 +1519,9 @@
     "corte-rescindido-1841"
    ],
    "ancla_voz": "se acercaba una guerra con Bolivia",
-   "fuente": "Q, p. 165; p. 158 [INF: el año]",
+   "fuente": "Q, pp. 158 y 165; Markham 1892, pp. 333-334 (guerra declarada en julio de 1841; Ingavi, noviembre de 1841)",
    "bando": null,
-   "verificar": "[VERIFICAR] el año de la guerra no está en la p. 165"
+   "verificar": null
   },
   {
    "id": "h-pickett-1841",
@@ -2045,9 +2045,9 @@
     "tira-peculado"
    ],
    "ancla_voz": "Peculado es robar los fondos públicos que uno tiene a su cargo",
-   "fuente": "definición nuestra",
+   "fuente": "DLE (23.ª ed.), s. v. peculado",
    "bando": null,
-   "verificar": "[VERIFICAR] por confirmar en el DLE (heredado del v3)"
+   "verificar": null
   },
   {
    "id": "h-la-fuente-1843",

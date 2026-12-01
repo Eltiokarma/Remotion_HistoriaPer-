@@ -1,6 +1,6 @@
 # Ep. 2 «Saqueo patriota» · tomas de voz del guion v5
 
-1 de diciembre de 2026. Compara, frase por frase, la voz de `guion-v5.md` con la que está grabada (`narracion.json`, generado desde `guion-v4.md`; tomas en `public/videos/002-saqueo-patriota/voz/`). **No se generó voz**: esto es la lista para el paso 5 de `../DIRECCION_EXPEDIENTE.md` §18, después del visto bueno de Gerson. La tabla sale de un cotejo automático: una frase es «igual» solo si coincide letra por letra con la de la toma.
+1 de diciembre de 2026. Compara, frase por frase, la voz de `guion-v5.md` con la que está grabada (`narracion.json`, generado desde `guion-v4.md`; tomas en `public/videos/002-saqueo-patriota/voz/`). **No se generó voz**. Puesto al día con la pasada de fe (`revision_manuscrito_v5_fe.md`): cambian seis frases de las ESC 1, 4 y 6, todas en escenas que ya se regrababan, y la ESC 6 pasa de 19 a 20 frases. Esto es la lista para el paso 5 de `../DIRECCION_EXPEDIENTE.md` §18, después del visto bueno de Gerson. La tabla sale de un cotejo automático: una frase es «igual» solo si coincide letra por letra con la de la toma.
 
 ## Resumen
 
@@ -12,12 +12,12 @@
 | s03 | **cambia** | 10 → 16 | 8 | Se regeneran las dos tomas (antes y después del silencio) |
 | s04 | **cambia** | 11 → 16 | 6 | Se regenera la toma |
 | s05 | **igual** | 12 → 12 | 0 | Se conserva `voz/s05.mp3`; cambian pausas, en el montaje |
-| s06 | **cambia** | 13 → 19 | 8 | Se regenera la toma |
+| s06 | **cambia** | 13 → 20 | 9 | Se regenera la toma |
 | s07 | **igual** | 13 → 13 | 0 | Se conserva `voz/s07.mp3`; cambian pausas, en el montaje |
 | s08 | **cambia** | 13 → 18 | 8 | Se regenera la toma |
 | s09 | **cambia** | 26 → 32 | 10 | Se regenera la toma 0 (frases 0 a 30); la toma 1, «Próximo episodio: La deuda defraudada.», se conserva |
 
-**Cuánto es.** De las 2566 palabras del v5, 961 están en frases nuevas o cambiadas. Como la voz se graba en una toma por escena (`CLAUDE.md` §1.1), se regeneran ocho escenas enteras: unas 2140 palabras, alrededor de 13 000 caracteres (estimado a seis caracteres por palabra; ElevenLabs cobra por carácter y el costo exacto no se midió).
+**Cuánto es.** De las 2565 palabras del v5, 960 están en frases nuevas o cambiadas. Como la voz se graba en una toma por escena (`CLAUDE.md` §1.1), se regeneran ocho escenas enteras: unas 2140 palabras, alrededor de 13 000 caracteres (estimado a seis caracteres por palabra; ElevenLabs cobra por carácter y el costo exacto no se midió).
 
 **Por qué no se conservan más tomas.** Una frase cambiada en medio de una toma obliga a regenerarla entera: empalmar una frase suelta suena a otra distancia del micrófono (lección del 10 de noviembre de 2026). Las escenas 5 y 7 se dejaron sin tocar a propósito: sus mecanismos ya se entendían, y lo que les faltaba era aire.
 
@@ -25,9 +25,9 @@
 
 - Leer `guion-v5.md`.
 - `REGRABA = {"s00", "s01", "s02", "s03", "s04", "s06", "s08", "s09"}`; s05 y s07 siguen comparándose frase por frase con la toma y mandan sus pausas largas a `respiros_montaje`.
-- `EMOCION`: `s00` 7 frases · `s01` 21 · `s02` 21 · `s03` 16, con la frase 14 en voz baja («Esa deuda la terminaría pagando la gente común, y más cara.») · `s04` 16 · `s05` 12 · `s06` 19 · `s07` 13 · `s08` 18 · `s09` 32, con la frase 30 en voz baja («En marzo de mil ochocientos cincuenta, una ley abrió el camino para pagarlos.») y la 31 cálida.
+- `EMOCION`: `s00` 7 frases · `s01` 21 · `s02` 21 · `s03` 16, con la frase 14 en voz baja («Esa deuda la terminaría pagando la gente común, y más cara.») · `s04` 16 · `s05` 12 · `s06` 20 · `s07` 13 · `s08` 18 · `s09` 32, con la frase 30 en voz baja («En marzo de mil ochocientos cincuenta, una ley abrió el camino para pagarlos.») y la 31 cálida.
 - `CORTES = {"s03": {"14": 2.0}, "s09": {"30": 6.0}}`: el silencio de la ESC 3 pasa de la frase 8 a la 14, y el corte antes de «Próximo episodio», de la 24 a la 30.
-- El script quita los comentarios HTML antes de leer la voz: las marcas `<!-- NUEVA -->`, `<!-- CAMBIA -->`, `<!-- AIRE: … -->` y `<!-- VERIFICAR: … -->` no se leen. Las tres frases con `<!-- VERIFICAR -->` de la ESC 1 (el desembarco, la proclamación y el fin de la guerra) **no deberían grabarse hasta tener su fuente**: si la fecha cambia, cambia la toma.
+- El script quita los comentarios HTML antes de leer la voz: las marcas `<!-- NUEVA -->`, `<!-- CAMBIA -->`, `<!-- AIRE: … -->` y `<!-- VERIFICAR: … -->` no se leen. Las tres frases de la ESC 1 que llevaban `<!-- VERIFICAR -->` (el desembarco, la proclamación y el fin de la guerra) ya tienen fuente con página (Markham 1892, pp. 245, 250 y 279; `fuentes.md`, «Pasada de fe del guion v5») y se pueden grabar.
 
 ## Pronunciación y cuidado al grabar
 
@@ -64,11 +64,11 @@ Frases de la toma vieja que salen o se reescriben:
 |---|---|---|---|
 | 0 | Ese contrato tiene una historia, y empieza dos años antes. | **nueva o cambiada** | 1 |
 | 1 | En mil ochocientos veinte, el general José de San Martín desembarcó en la costa del Perú con un ejército que venía de Chile. | **nueva o cambiada** | 0,5 |
-| 2 | Venía a terminar con el virreinato: el gobierno del rey de España en el Perú. | **nueva o cambiada** | 1,5 |
-| 3 | En Lima mandaba el virrey Joaquín de la Pezuela, el último que vimos en el episodio anterior. | **nueva o cambiada** | 0,4 |
+| 2 | Venía a terminar con el virreinato: el Perú gobernado por un virrey, en nombre del rey de España. | **nueva o cambiada** | 1,5 |
+| 3 | En Lima mandaba el virrey Joaquín de la Pezuela, con quien cerró el episodio anterior. | **nueva o cambiada** | 0,4 |
 | 4 | En mil ochocientos veintiuno lo depuso uno de sus propios generales, José de la Serna, que dirigió la última resistencia del rey. | **nueva o cambiada** | 0,6 |
 | 5 | Ese mismo año, San Martín entró en Lima y proclamó la independencia. | **nueva o cambiada** | 0,5 |
-| 6 | Pero proclamarla no era ganarla: la guerra duró hasta fines de mil ochocientos veinticuatro. | **nueva o cambiada** | 2 |
+| 6 | Pero faltaba ganarla: la guerra duró hasta fines de mil ochocientos veinticuatro. | **nueva o cambiada** | 2 |
 | 7 | Y una guerra hay que pagarla. | **nueva o cambiada** | 0,4 |
 | 8 | La caja del Estado, el erario, ya estaba en ruinas antes de que llegara San Martín. | **nueva o cambiada** | 0,4 |
 | 9 | Para pelear, las autoridades del rey les habían sacado préstamos a los comerciantes ricos de Lima: unos voluntarios, otros a la fuerza. | **nueva o cambiada** | 2 |
@@ -164,8 +164,8 @@ Frases de la toma vieja que salen o se reescriben:
 | 5 | Un bono es un papel de deuda que se compra y se vende, y su precio se cuenta sobre cien. | igual | 1,2 → 0,8 |
 | 6 | Quien lo compraba le prestaba al Perú, y el Perú prometía devolverle cien libras, con un interés del seis por ciento al año. | **nueva o cambiada** | 1,5 |
 | 7 | El abuso estaba en lo que se entregaba. | **nueva o cambiada** | 0,4 |
-| 8 | Por cada bono de cien, al Perú le llegaban setenta y cinco; pero debía las cien completas, y pagaba interés sobre las cien. | **nueva o cambiada** | 2 |
-| 9 | Por eso aquel abogado habló de usura: cobrar por un préstamo más de lo que la ley permite. | **nueva o cambiada** | 2,5 |
+| 8 | Por cada bono de cien, al Perú le llegaban setenta y cinco; pero quedaba debiendo las cien completas, al seis por ciento. | **nueva o cambiada** | 2 |
+| 9 | Por eso aquel abogado habló de usura: un interés excesivo, mayor que el que la ley permitía. | **nueva o cambiada** | 2,5 |
 | 10 | Mientras negociaba con Kinder en nombre del Perú, Paroissien hacía negocios privados con el mismo Kinder. | igual | 0,6 |
 | 11 | Quiroz llama a esos tratos impropios e incompatibles con su misión. | igual | 2,5 → 3,5 |
 | 12 | El Congreso aprobó el préstamo en mil ochocientos veintitrés, con José de la Riva-Agüero como primer presidente del Perú. | igual | 0,6 |
@@ -208,19 +208,20 @@ Frases de la toma vieja que salen o se reescriben:
 | 3 | Entre mil ochocientos diecinueve y mil ochocientos veinticinco, los barcos de guerra británicos sacaron del Perú veintisiete millones de dólares en plata y oro. | igual | 0,6 |
 | 4 | Según Quiroz, una parte salía de contrabando. | igual | 2 → 3 |
 | 5 | El contrabando funcionaba así. | **nueva o cambiada** | 0,4 |
-| 6 | La plata en bruto, la plata piña, debía pagarle al Estado un impuesto de la quinta parte antes de venderse. | **nueva o cambiada** | 0,6 |
-| 7 | Pero el minero podía vendérsela antes a un comerciante. | **nueva o cambiada** | 0,4 |
-| 8 | Y si el comerciante la subía a un barco de guerra extranjero, salía del país sin pagar nada. | **nueva o cambiada** | 2,5 |
-| 9 | Un comerciante alemán, Heinrich Witt, lo dejó escrito en su diario. | igual | 0,5 |
-| 10 | En julio de mil ochocientos veinticinco supervisó un despacho de sesenta mil dólares para la casa inglesa Antony Gibbs. | igual | 0,5 |
-| 11 | Habló con el arriero que había traído plata piña desde Arequipa. | **nueva o cambiada** | 0,5 |
-| 12 | También conversó con un piloto que se había comprometido a subirla de contrabando a un barco de guerra. | igual | 0,4 |
-| 13 | Se hizo esa noche, sin contratiempos. | igual | 2,5 → 6 |
-| 14 | En tierra, el contrabando tenía protectores. | igual | 0,5 |
-| 15 | El prefecto era la autoridad del gobierno en su departamento. | **nueva o cambiada** | 0,5 |
-| 16 | Según un diplomático francés, como prefecto de Arequipa, La Fuente protegía el contrabando y desvió fondos públicos hasta juntar al menos doscientos mil pesos. | igual | 0,6 |
-| 17 | Era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos. | igual | 3 → 4 |
-| 18 | Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar, protegida por las autoridades que debían detenerla. | igual | 5 |
+| 6 | La plata piña era la plata recién sacada del mineral, todavía sin sellar. | **nueva o cambiada** | 0,4 |
+| 7 | Antes de venderse, debía pagarle un impuesto al Estado. | **nueva o cambiada** | 0,6 |
+| 8 | Pero el minero podía vendérsela antes a un comerciante. | **nueva o cambiada** | 0,4 |
+| 9 | Y si el comerciante la subía a un barco de guerra extranjero, salía del país sin pagar nada. | **nueva o cambiada** | 2,5 |
+| 10 | Un comerciante alemán, Heinrich Witt, lo dejó escrito en su diario. | igual | 0,5 |
+| 11 | En julio de mil ochocientos veinticinco supervisó un despacho de sesenta mil dólares para la casa inglesa Antony Gibbs. | igual | 0,5 |
+| 12 | Habló con el arriero que había traído plata piña desde Arequipa. | **nueva o cambiada** | 0,5 |
+| 13 | También conversó con un piloto que se había comprometido a subirla de contrabando a un barco de guerra. | igual | 0,4 |
+| 14 | Se hizo esa noche, sin contratiempos. | igual | 2,5 → 6 |
+| 15 | En tierra, el contrabando tenía protectores. | igual | 0,5 |
+| 16 | El prefecto era la autoridad del gobierno en su departamento. | **nueva o cambiada** | 0,5 |
+| 17 | Según un diplomático francés, como prefecto de Arequipa, La Fuente protegía el contrabando y desvió fondos públicos hasta juntar al menos doscientos mil pesos. | igual | 0,6 |
+| 18 | Era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos. | igual | 3 → 4 |
+| 19 | Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar, protegida por las autoridades que debían detenerla. | igual | 5 |
 
 Frases de la toma vieja que salen o se reescriben:
 

@@ -343,15 +343,15 @@ Lo que **sí** está en Quiroz:
 - **p. 136.** «Los arrasados recursos privados y el arruinado crédito interno llevaron a los estadistas fundadores de la república a contraer una costosa deuda pública externa».
 - **p. 138.** La presidencia de Riva-Agüero llegó «inmediatamente después de que San Martín partiera de Lima y antes del arribo de Bolívar» (1823).
 
-Lo que **no** está en Quiroz y la voz o la pantalla dicen `[VERIFICAR]`:
+Lo que **no** está en Quiroz y la voz o la pantalla dicen (cerrado en la pasada de fe, más abajo):
 
 | Dato | Dónde | Estado |
 |---|---|---|
-| San Martín desembarca en la costa del Perú en 1820 (Paracas, 8 de septiembre) | Voz, ESC 1; marca del riel | `[VERIFICAR]`: falta una fuente con página |
-| San Martín entra en Lima y proclama la independencia el 28 de julio de 1821 | Voz, ESC 1 (solo el año); marca del riel (el día) | `[VERIFICAR]` |
-| La guerra dura hasta fines de 1824 (Ayacucho, 9 de diciembre) | Voz, ESC 1; barra del riel | `[VERIFICAR]` |
-| San Martín deja el Perú en 1822; Bolívar llega en 1823 | Solo pantalla, ESC 3 | `[VERIFICAR]` (Q, p. 138, da el orden, no los años) |
-| El golpe contra Pezuela fue en enero de 1821 | No se usa: la voz dice solo el año, que sí está en Q, p. 121 | — |
+| San Martín desembarca en la costa del Perú en 1820 (Paracas, 8 de septiembre) | Voz, ESC 1; marca del riel | **Cerrado:** Markham 1892, p. 245 (ver «Pasada de fe del guion v5») |
+| San Martín entra en Lima y proclama la independencia el 28 de julio de 1821 | Voz, ESC 1 (solo el año); marca del riel (el día) | **Cerrado:** Markham 1892, p. 250 |
+| La guerra dura hasta fines de 1824 (Ayacucho, 9 de diciembre) | Voz, ESC 1; barra del riel | **Cerrado:** Markham 1892, pp. 278-279 |
+| San Martín deja el Perú en 1822; Bolívar llega en 1823 | Solo pantalla, ESC 3 | **Cerrado:** Markham 1892, pp. 255-256 y 265 |
+| El golpe contra Pezuela fue en enero de 1821 | La voz dice solo el año (Q, p. 121); el día, 29 de enero, va en `linea.json` | **Cerrado:** Markham 1892, p. 248 |
 
 Una búsqueda del 1 de diciembre de 2026 devolvió las tres fechas, coincidentes, en la *Encyclopaedia Britannica* («Achievement of independence», en el artículo *Peru*: Junín, 6 de agosto de 1824, y Ayacucho, 9 de diciembre de 1824), en la agencia Andina (el desembarco del 8 de septiembre de 1820 en la bahía de Paracas) y en una «Cronología de la independencia del Perú» del repositorio de la PUCP. **No se abrió ninguna de esas páginas**: son resultados de búsqueda, no un cotejo. Para cerrar el `[VERIFICAR]` hace falta un libro con página (por ejemplo Basadre, *Historia de la República del Perú*, vol. 1, que el propio Quiroz cita en estas páginas, o Contreras y Cueto, *Historia del Perú contemporáneo*); ninguno de los dos está en el repositorio.
 
@@ -373,7 +373,7 @@ Una búsqueda del 1 de diciembre de 2026 devolvió las tres fechas, coincidentes
 
 ### Definiciones nuestras en la voz o en la pantalla `[DEF]`
 
-*Virreinato* («el gobierno del rey de España en el Perú»), *erario* («la caja del Estado»), *secuestro*, *usura* («cobrar por un préstamo más de lo que la ley permite»), *prefecto* («la autoridad del gobierno en su departamento») y *plata piña* («la plata en bruto»; la definición completa es la del Ep. 1). Son de memoria: por confirmar en el DLE, como *peculado* y *litis*.
+*Virreinato* («el gobierno del rey de España en el Perú»), *erario* («la caja del Estado»), *secuestro*, *usura* («cobrar por un préstamo más de lo que la ley permite»), *prefecto* («la autoridad del gobierno en su departamento») y *plata piña* («la plata en bruto»; la definición completa es la del Ep. 1). Eran de memoria. **Cotejadas en la pasada de fe** (más abajo, «Definiciones»): tres se reescribieron (*virreinato*, *usura* y *plata piña*) y las demás se sostienen.
 
 ### Utilería y expresiones del v5 (base de cada una)
 
@@ -381,4 +381,76 @@ Reloj de oro de La Fuente (pp. 142–143); puros de Paroissien y Kinder (p. 137)
 
 ### Imágenes de época por comprobar antes de generar `[VERIFICAR]`
 
-Las banderas (británica de guerra y mercante, española de 1785, chilena de 1817, peruanas de 1820, 1822 y 1825, francesa antes y después de 1830, de Estados Unidos en 1825) y el Londres de la década de 1820 (el puente viejo, el edificio de la bolsa, los faroles de gas, cómo se publicaban los precios): tabla en `planos_v5.md`, secciones 3 y 3.1. Lo único que apareció en la búsqueda del 1 de diciembre es que el diseño de la bandera peruana vigente se fijó el 25 de febrero de 1825 (Britannica, «Flag of Peru», resultado de búsqueda, sin abrir).
+Las banderas (británica de guerra y mercante, española de 1785, chilena de 1817, peruanas de 1820, 1822 y 1825, francesa antes y después de 1830, de Estados Unidos en 1825) y el Londres de la década de 1820 (el puente viejo, el edificio de la bolsa, los faroles de gas, cómo se publicaban los precios): tabla en `planos_v5.md`, secciones 3 y 3.1. **Casi todo quedó cotejado en la pasada de fe** (más abajo, «Banderas» y «Londres»); siguen abiertos el color del pabellón de guerra británico en el Pacífico, la sala donde se negociaban los bonos extranjeros y cómo se publicaban los precios. Lo único que apareció en la búsqueda del 1 de diciembre es que el diseño de la bandera peruana vigente se fijó el 25 de febrero de 1825 (Britannica, «Flag of Peru», resultado de búsqueda, sin abrir).
+
+## Pasada de fe del guion v5 (1 de diciembre de 2026)
+
+De `revision_manuscrito_v5_fe.md`. Otra pasada, de otro agente, sobre el guion v5. Aquí va **solo lo que se abrió y se leyó** ese día; lo que sigue de memoria lo dice. Dos sitios no dejaron entrar (el DLE en línea, `dle.rae.es`, y la *Encyclopaedia Britannica* devolvieron error 403), así que el diccionario se leyó en una copia de la edición impresa y las fechas, en un libro.
+
+### Fechas del marco: Markham
+
+**Clements R. Markham, *A History of Peru*, Chicago, Charles H. Sergel & Company, 1892.** Dominio público. Texto completo en Internet Archive, `https://archive.org/details/historyofperu00mark` (se leyó el texto de `historyofperu00mark_djvu.txt`; la página es la del encabezado impreso). Markham fue contemporáneo de varios testigos y es una síntesis del siglo XIX: sirve para fechas, no para juicios.
+
+| Dato | Página | Lo que dice (en inglés, textual) |
+|---|---|---|
+| El desembarco de 1820 | p. 245 | «On August 21st, 1820, San Martin's expedition sailed from Valparaiso, the fleet being under the command of Lord Cochrane. On September 7th the ships anchored in Paraccas Bay, six miles south of Pisco. Colonel Las Heras the chief of the staff, landed on the 8th, and the general with the rest of the force disembarked on the 12th.» |
+| Pezuela depuesto | p. 248 | «On the 29th of January an insubordinate letter was addressed to the viceroy, calling upon him to resign, and to deliver over his command to General Don Jose de la Serna. […] It was in fact a deposition» (en el campamento de «Asnapuquio», enero de 1821) |
+| Entrada en Lima y proclamación | p. 250 | «In the night of the 9th of July, 1821, General San Martin entered the capital of Peru. The Independence of Peru was proclaimed at Lima on the 28th of July, 1821.» |
+| Cochrane y la plata | pp. 250–251 | San Martín mandó a Ancón «the specie found in the Lima treasury»; Cochrane, que se quejaba de que la escuadra chilena estaba impaga, «proceeded to Ancon and forcibly seized the treasure, on the pretext of paying his men». Va contado después del 3 de agosto y antes de la rendición del Callao, el 21 de septiembre de 1821: **el año es 1821**, no 1822 (se corrigió en `linea.json`) |
+| Monteagudo, fuera | p. 255 | Durante el viaje de San Martín a Guayaquil, «the people rose and demanded his dismissal. Torre Tagle yielded, and the unpopular minister was sent to Callao under arrest» (1822; Markham no da el día) |
+| San Martín deja el Perú | pp. 255–256 | Instala el Congreso el 20 de septiembre de 1822, renuncia y «sailed for Valparaiso» |
+| Llega Bolívar | p. 265 | «General Bolivar landed at Callao on the 1st of September, 1823» |
+| Fin de la guerra | pp. 278–279 | «The morning of the 9th of December [1824]…»; «The battle of Ayacucho lasted about an hour. It ended the war.» |
+| El Callao | p. 283 | «General Rodil held out in Callao Castle for thirteen months. He finally capitulated on the 19th of January, 1826». **Ojo:** otras fuentes dan el 22 o el 23 de enero; el guion no dice el día (solo «el último bastión realista», ESC 3), y si alguna vez va a pantalla se escribe «enero de 1826» |
+| La guerra con Bolivia | pp. 333–334 | Guerra declarada en julio de 1841; Gamarra muere en «Yngavi» en noviembre de 1841 (Markham escribe el 20; la fecha corriente es el 18: el guion solo usa el año, que coincide con Q, p. 158) |
+
+Con esto, «En mil ochocientos veinte, el general José de San Martín desembarcó en la costa del Perú», «Ese mismo año [1821], San Martín entró en Lima y proclamó la independencia» y «la guerra duró hasta fines de mil ochocientos veinticuatro» quedan con página. Sobre el desembarco: la expedición empezó a bajar a tierra el 8 de septiembre y San Martín lo hizo el 12; la voz dice solo el año, y la marca del riel, si lleva día, dice `8 DE SEPTIEMBRE DE 1820 · LA EXPEDICIÓN DESEMBARCA EN PARACAS`.
+
+Segunda fuente, **abierta**, solo para el golpe: el artículo «Joaquín de la Pezuela» de Wikipedia en inglés (`https://en.wikipedia.org/wiki/Joaqu%C3%ADn_de_la_Pezuela`) repite el 29 de enero de 1821 en Aznapuquio, sin nota propia. **No abiertas** (resultados de búsqueda): la *Cronología de la Independencia del Perú* del Instituto Riva-Agüero (PUCP, coord. Margarita Guerra) y la *Britannica*; conviene que alguien con acceso las coteje, pero ya no bloquean la grabación.
+
+### Definiciones: el diccionario
+
+**Real Academia Española y ASALE, *Diccionario de la lengua española*, 23.ª edición (Edición del Tricentenario), 2014.** Leído en la copia de texto de Internet Archive (`https://archive.org/details/real-academia-espanola-diccionario-de-la-lengua-espanola`), porque `dle.rae.es` devolvió 403. Es la edición impresa de 2014: si la versión en línea (23.8) cambió alguna de estas entradas, no se vio.
+
+| Palabra | Lo que dice el DLE | Lo que dice el guion | Estado |
+|---|---|---|---|
+| *virreinato* | «1. Dignidad o cargo de virrey. 2. Tiempo que duraba el empleo o cargo de virrey. 3. Distrito gobernado por un virrey.» | Decía «el gobierno del rey de España en el Perú». Ahora: «el Perú gobernado por un virrey, en nombre del rey de España»; tira `VIRREINATO = TERRITORIO QUE GOBIERNA UN VIRREY EN NOMBRE DEL REY` | **Reescrita** (acep. 3) |
+| *erario* | «2. hacienda (conjunto de rentas). 3. Lugar donde se guarda el erario.» | «La caja del Estado, el erario» | Se sostiene (aceps. 2 y 3) |
+| *secuestro*, *secuestrar* | *secuestro*: «3. Der. Depósito judicial por embargo de bienes…»; *secuestrar*: «4. Embargar judicialmente algo.» | La voz no define: cuenta («El Estado se quedaba con las haciendas y las casas de los realistas»; Q, p. 131, «propiedades […] confiscadas»). Tira: `SECUESTRO = EL ESTADO EMBARGA LOS BIENES DE UN ENEMIGO Y SE QUEDA CON ELLOS` | Se sostiene; la tira ganó «embarga» |
+| *usura* | «1. Interés excesivo en un préstamo. […] 3. Interés ilícito que se llevaba por el dinero o el género en el contrato de mutuo o préstamo.» | Decía «cobrar por un préstamo más de lo que la ley permite». Ahora: «un interés excesivo, mayor que el que la ley permitía»; tira `USURA = INTERÉS EXCESIVO EN UN PRÉSTAMO` | **Reescrita** (aceps. 1 y 3) |
+| *prefecto* | El DLE de 2014 **no trae** el sentido peruano (solo «4. En Francia, gobernador de un departamento») | «El prefecto era la autoridad del gobierno en su departamento» | Se sostiene con el ***Diccionario de americanismos*** (ASALE, 2010), abierto en `https://www.asale.org/damer/prefecto`: «prefecto, -a. 1. m. y f. Pe, Bo. Jefe político de un gobierno regional o local, especialmente del orden y la seguridad» |
+| *piña* (plata piña) | «6. Ingen. Masa esponjosa de plata, de forma cónica, que queda en los moldes, donde se destila en los hornos la pella sacada de minerales argentíferos.»; *plata de piña*: remite a esa acepción | Decía «La plata en bruto, la plata piña». Ahora: «La plata piña era la plata recién sacada del mineral, todavía sin sellar» | **Reescrita.** «En bruto» no era exacto: la piña ya pasó por el beneficio; lo que le falta es fundirse en barra y sellarse (Ep. 1, v4) |
+| *quintar* | «3. Pagar al rey el derecho llamado quinto.» | Pantalla, chico: `PAGARLO ERA «QUINTAR»` | Se sostiene |
+| *peculado* | «Der. En el antiguo derecho y hoy en algunos países hispanoamericanos, delito que consiste en el hurto de caudales del erario, cometido por aquel a quien está confiada su administración.» | «Peculado es robar los fondos públicos que uno tiene a su cargo» | Se sostiene (cierra el pendiente heredado del v3) |
+| *litis* | «Der. pleito (litigio judicial).» | Solo pantalla (v4) | Se sostiene |
+| *acreedor* | «2. Que tiene derecho a que se le satisfaga una deuda.» | Tira `ACREEDOR = AQUEL A QUIEN SE LE DEBE` | Se sostiene |
+
+### Las tres inferencias
+
+1. **«pagaba interés sobre las cien» (ESC 4): reescrita.** La nota 25 de Quiroz (p. 138) dice que el préstamo era «pagadero en treinta años, a 6 por ciento de interés anual y que solamente adelantaba 75 de 100 libras contratadas». No dice sobre qué base corría el interés. La voz dice ahora solo eso: «al Perú le llegaban setenta y cinco; pero quedaba debiendo las cien completas, al seis por ciento». La cuenta, que queda aquí y **no va a la voz ni a la pantalla**: si el 6 % corre sobre las 100 contratadas, como en cualquier bono, el Perú paga 6 al año por 75 recibidas: 6 ÷ 75 = 0,08, un 8 % de lo que de verdad llegó. No se abrió ninguna fuente que diga cuál era el tope legal de interés en Inglaterra en 1823 (de memoria, 5 %): no se afirma.
+2. **«en más de veinte años» (ESC 9): se sostiene.** El Perú «se declaró en moratoria en 1826 y siguió sin pagar hasta 1849» (V, p. 11; Q, p. 136); el acuerdo es del 31 de enero de 1849 (V, p. 26). 1849 − 1826 = 23. «Más de veinte» es cierto y redondea hacia abajo.
+3. **La quinta parte en 1825 (ESC 6): reescrita.** El edicto de La Serna (Q, p. 129, n. 2) dice que la ley prohibía vender la plata «antes de estar quintad[a]»: prueba el impuesto y la prohibición, no la tasa. La p. 545 da «una tasa de 20 por ciento» como la renta perdida «por el comercio y la plata» en el cálculo de costos de Quiroz, y dice que «tales tasas perduraron» en la república temprana: es el supuesto de una estimación, no la tasa legal del impuesto a la plata en 1825. Y en contra de la quinta parte: **Kendall W. Brown, «Quinto Real», en *Encyclopedia of Latin American History and Culture*** (Gale; abierto en `https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/quinto-real`): «The Peruvian quinto remained in force until 1736, when Andean silver producers also began to pay the tenth». Es decir, desde 1736 la plata peruana pagaba el diezmo, no el quinto, aunque se siguiera diciendo «quintar». La voz dice ahora «debía pagarle un impuesto al Estado» y la pantalla, `IMPUESTO A LA PLATA`; la parte que se desprende de la barra no se dibuja como un quinto. **Aviso para el Ep. 1** (fuera de este encargo): su guion v4 dice «De cada cinco partes, una era para el rey» y rotula `QUINTO REAL = 1 DE CADA 5 (20 %)` para el siglo XVIII; con Brown, eso vale hasta 1736 y hay que cotejarlo con la p. 92 de Quiroz antes de grabar. Qué tasa pagaba la plata en 1825 queda sin fuente: `[VERIFICAR]` solo si alguna vez se quiere decir la cifra.
+
+Una discrepancia que no cambia la voz, anotada para quien siga: **W. M. Mathew, «The First Anglo-Peruvian Debt and its Settlement, 1822–49», *Journal of Latin American Studies*, 2 (1), 1970** (solo se vio el resumen que devolvió la búsqueda, en cambridge.org; **no abierto**) dice que los bonos salieron al público a 88 % en 1822, 82 % en 1824 y 78 % en 1825, y que del millón doscientas mil libras se colocaron 450 000 en 1822 y 750 000 en 1824. No contradice a Quiroz (las 75 son lo que el contratista adelantaba al Perú; lo otro, el precio al público), pero «llegan 75 de cada 100» es del contrato de 1822, no de lo que pagó el comprador.
+
+### Banderas
+
+Abiertas el 1 de diciembre de 2026. Son artículos de enciclopedia, que citan los decretos; no se abrieron los decretos mismos.
+
+- **Perú.** «Bandera del Perú», Wikipedia en español (`https://es.wikipedia.org/wiki/Bandera_del_Perú`), que cita los textos por la página «Bandera Nacional» del Congreso de la República y la *Gaceta del Gobierno*: decreto de San Martín del 21 de octubre de 1820 («dividida por líneas diagonales en cuatro campos», blancos y encarnados, con corona de laurel y un sol sobre sierras y mar); decreto de Torre Tagle del 15 de marzo de 1822 («una franja blanca transversal entre dos encarnadas de la misma anchura»; *Gaceta del Gobierno*, n.º 22, 16 de marzo de 1822); el cambio a franjas verticales («La Bandera Nacional del Perú, será de tres listas verticales o perpendiculares»; *Gaceta*, n.º 47, 12 de junio de 1822; el artículo da el 31 de mayo para el decreto, sin nota); ley del 25 de febrero de 1825 («tres franjas verticales, las dos extremas encarnadas», con el escudo; «El pabellón de los buques mercantes, será sencillo, sin escudo ni otra insignia»). La versión en inglés (`https://en.wikipedia.org/wiki/Flag_of_Peru`) coincide en los cuatro diseños. *Flags of the World* (`https://www.crwflags.com/fotw/flags/pe_hist.html`) agrega que en 1825 el sol del centro se cambió por el escudo.
+- **España.** «Flag of Spain», Wikipedia (`https://en.wikipedia.org/wiki/Flag_of_Spain`), que cita el Real Decreto del 28 de mayo de 1785: pabellón de guerra de tres franjas con la amarilla del doble de ancho y el escudo reducido a Castilla y León; «las demás embarcaciones», los mismos colores sin escudo, en franjas alternas (cinco); desde las Ordenanzas de la Armada del 8 de marzo de 1793 ondea en plazas marítimas y castillos de la costa; en 1843 pasa a todo el ejército.
+- **Reino Unido.** «Ensign of the United Kingdom», Wikipedia (`https://en.wikipedia.org/wiki/Ensign_of_the_United_Kingdom`): antes de 1864, el rojo, el blanco y el azul eran los colores de las tres escuadras de la Marina Real, y cada escuadra llevaba el suyo. *Flags of the World*, «United Kingdom: naval flags» (`https://www.crwflags.com/fotw/flags/gb-nav.html`), con la cita de las *Regulations and Instructions Relating to His Majesty's Service at Sea* de 1808: «Merchant ships are to carry a Red Ensign with a Union Jack in canton». Que la Unión del cantón sea la de 1801 (con el aspa de San Patricio) es de memoria. **Abierto:** qué color llevaban los barcos de la estación de Sudamérica.
+- **Chile.** «Flag of Chile», Wikipedia (`https://en.wikipedia.org/wiki/Flag_of_Chile`): la estrella solitaria, oficial por decreto del 18 de octubre de 1817. El artículo muestra, sin describirla, una «bandera de la Expedición Libertadora del Perú (1820)»: **abierto** si la escuadra llevaba la nacional.
+- **Francia.** «Flag of France», Wikipedia: «The royal white flag was used during the Bourbon Restoration from 1815 to 1830»; la tricolor vuelve con la revolución de julio de 1830.
+- **Estados Unidos.** «Flag of the United States», Wikipedia: 23 estrellas del 4 de julio de 1820 al 3 de julio de 1822; 24 estrellas del 4 de julio de 1822 al 3 de julio de 1836.
+
+### Londres en la década de 1820
+
+Abiertas el 1 de diciembre de 2026 (Wikipedia en inglés, con las notas que cada artículo trae):
+
+- **El puente.** «London Bridge»: las casas del puente medieval se terminaron de demoler en 1761 (cita a Gerhold, *London Bridge and its Houses*, pp. 100–101); la obra del puente nuevo de Rennie empezó en 1824, la primera piedra es del 15 de junio de 1825 y se abrió el 1 de agosto de 1831; el viejo siguió en uso mientras tanto y se demolió después. Para 1822: el puente viejo, de muchos arcos chicos, sin casas.
+- **Lo que no existía.** «Big Ben»: el palacio viejo de Westminster se quemó el 16 de octubre de 1834 y la torre del reloj se terminó en 1859. «Tower Bridge»: construido entre 1886 y 1894, abierto el 30 de junio de 1894. Ninguno entra en una imagen de 1822–1826. (Westminster, además, no es la City: queda río arriba.)
+- **El Royal Exchange.** «Royal Exchange, London»: el segundo edificio, de Edward Jarman, abrió en 1669 y se quemó el 10 de enero de 1838; el tercero, de William Tite, abrió el 28 de octubre de 1844. El de 1825 es el segundo. El artículo recuerda que a los corredores de bolsa no se los admitía en el Royal Exchange.
+- **La bolsa de valores.** «London Stock Exchange»: el edificio de Capel Court se terminó el 30 de diciembre de 1801; el préstamo a países como «Brazil, Peru and Chile» se negociaba en un mercado de fondos extranjeros. **Abierto** `[VERIFICAR]`: dónde exactamente se negociaban los bonos peruanos en 1825 y cómo se publicaban sus precios (de memoria: en la lista impresa *Course of the Exchange*, dos veces por semana; no se pudo abrir una fuente). Por eso `planos_v5.md` rotula el patio como `LA CITY DE LONDRES, 1825` y deja la lista de precios marcada.
+- De memoria, sin fuente abierta: el alumbrado de gas en las calles (desde la década de 1810), el sombrero hongo (1849) y la estampilla (1840). No afirman nada en pantalla; solo dicen qué no dibujar.
+

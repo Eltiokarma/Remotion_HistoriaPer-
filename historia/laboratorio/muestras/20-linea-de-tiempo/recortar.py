@@ -69,12 +69,12 @@ masc = ndimage.gaussian_filter(masc, 5)[:, :, None]
 mosaico = a * (1 - masc) + b * masc
 Image.fromarray(mosaico.astype(np.uint8)).save(BASE / 'corcho/corcho-mosaico.jpg', quality=90)
 # la versión «lisa» de lectura (DIRECCION_EXPEDIENTE §13), horneada: lo que hacía el filtro CSS de TableroCorcho
-# (blur 2px · contrast .5 · brightness .86 · saturate 1.3) se aplica aquí una vez, con el desenfoque envuelto para no abrir la costura
-liso = np.stack([ndimage.gaussian_filter(mosaico[:, :, c], 2, mode='wrap') for c in range(3)], axis=2) / 255
-liso = (liso - 0.5) * 0.5 + 0.5
-liso = liso * 0.86
+# (blur · contrast · brightness · saturate; aquí 1,2 px · 0,6 · 0,88 · 1,55, algo más vivo que aquel) se aplica aquí una vez, con el desenfoque envuelto para no abrir la costura
+liso = np.stack([ndimage.gaussian_filter(mosaico[:, :, c], 1.2, mode='wrap') for c in range(3)], axis=2) / 255
+liso = (liso - 0.5) * 0.6 + 0.5
+liso = liso * 0.88
 gris_ = (liso * np.array([0.2126, 0.7152, 0.0722])).sum(axis=2, keepdims=True)
-liso = np.clip(gris_ + (liso - gris_) * 1.3, 0, 1)
+liso = np.clip(gris_ + (liso - gris_) * 1.55, 0, 1)
 Image.fromarray((liso * 255).astype(np.uint8)).save(BASE / 'corcho/corcho-mosaico-liso.jpg', quality=90)
 medidas['corcho/corcho-mosaico-liso'] = {'px': N, 'color_medio': '#' + ''.join('%02x' % int(v) for v in (liso.reshape(-1, 3).mean(axis=0) * 255))}
 # medida de la costura: diferencia media entre la columna 0 y la última, comparada con dos columnas vecinas del interior

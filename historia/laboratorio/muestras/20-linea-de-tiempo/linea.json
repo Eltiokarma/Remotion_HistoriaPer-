@@ -4,29 +4,29 @@
   "hasta": 1790,
   "px_por_ano": 16,
   "tramos": [
-    { "id": "t1", "desde": 1555, "hasta": 1580, "titulo": "El cargo de corregidor", "px_por_ano": 60 },
+    { "id": "t1", "desde": 1555, "hasta": 1580, "titulo": "Siglo XVI", "px_por_ano": 60 },
     { "id": "t2", "desde": 1580, "hasta": 1750, "titulo": "Los cargos en venta", "px_por_ano": 16 },
     { "id": "t3", "desde": 1750, "hasta": 1790, "titulo": "Ulloa contra la red", "px_por_ano": 200 }
   ],
   "hitos": [
     { "id": "h-corregidor-1560", "fecha": "1560", "hasta": 1784, "carril": "abajo", "piezas": ["corregidores"],
       "ancla_voz": "década de mil quinientos sesenta", "fuente": "Quiroz, p. 68; p. 114",
-      "precision": "decada", "rotulo": "SE CREA EL CARGO Y EMPIEZAN LAS QUEJAS", "barra": "EL CARGO DE CORREGIDOR", "bando": "investigado" },
+      "precision": "decada", "rotulo": "NACE EL CARGO. YA HAY QUEJAS", "barra": "EL CARGO DE CORREGIDOR", "bando": "investigado" },
     { "id": "h-venta-1633", "fecha": "1633", "hasta": null, "carril": "arriba", "piezas": [],
       "ancla_voz": "desde mil seiscientos treinta y tres el rey vendía en el Perú los puestos de su tesoro", "fuente": "Quiroz, p. 70",
       "rotulo": "EL REY VENDE LOS PUESTOS DE SU TESORO", "previa": "s02" },
     { "id": "h-informe-1749", "fecha": "1749", "hasta": null, "carril": "abajo", "piezas": [],
       "ancla_voz": "En mil setecientos cuarenta y nueve escribieron un informe secreto", "fuente": "Quiroz, p. 60; p. 72",
       "rotulo": "EL INFORME SECRETO DE ULLOA Y JUAN", "bando": "denuncio", "previa": "s01" },
-    { "id": "h-ulloa-1758", "fecha": "1758-11", "hasta": null, "carril": "abajo", "piezas": ["ulloa"],
+    { "id": "h-ulloa-1758", "fecha": "1758", "hasta": null, "carril": "abajo", "piezas": ["ulloa"],
       "ancla_voz": "Antonio de Ulloa llega a gobernar este pueblo y su mina", "fuente": "Quiroz, p. 59 y n. 1",
-      "rotulo": "ULLOA LLEGA A HUANCAVELICA", "bando": "denuncio", "previa": "s00" },
+      "rotulo": "ULLOA, GOBERNADOR", "bando": "denuncio", "previa": "s00" },
     { "id": "h-amat-1761", "fecha": "1761", "hasta": 1776, "carril": "arriba", "piezas": ["amat"],
       "ancla_voz": "Manuel de Amat", "fuente": "Quiroz, p. 87",
-      "rotulo": "MANUEL DE AMAT, VIRREY", "barra": "AMAT, VIRREY DEL PERÚ", "bando": "investigado" },
+      "rotulo": "NUEVO VIRREY: AMAT", "barra": "AMAT, VIRREY", "bando": "investigado" },
     { "id": "h-residencia-1762", "fecha": "1762", "hasta": null, "carril": "abajo", "piezas": ["holgado"],
       "ancla_voz": "juicio de residencia", "fuente": "Quiroz, p. 88",
-      "precision": "aprox", "rotulo": "JUICIO DE RESIDENCIA A ULLOA",
+      "precision": "aprox", "rotulo": "JUICIO A ULLOA",
       "verificar": "El libro no fecha el juicio: la voz lo pone «después» de la visita del juez de Lima, a fines de 1761 (p. 88). El año es una ubicación nuestra." }
   ]
 }
