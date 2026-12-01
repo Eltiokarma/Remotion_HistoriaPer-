@@ -1835,6 +1835,35 @@
       "nota": "513 páginas del PDF original (104–616); texto del libro impreso 105–615. Conversión automática revisada con controles de continuidad y tablas; ilustraciones referenciadas, no incrustadas. La extracción no implica revisión histórica de todo el contenido."
     },
     {
+      "id": "f0-quiroz-markdown-parte-1",
+      "fase": "f0",
+      "titulo": "Convertir la parte 1 de Quiroz 2013 a Markdown y recotejar el Ep. 1 con ella",
+      "entregable": "Parte 1 (PDF 1–103, libro 2–104) por página, con el mismo formato que las partes 2 a 6; índice, respaldo TXT y control actualizados; tabla de recotejo de las pp. 59–104 que usa el guion v4 del Ep. 1.",
+      "estado": "hecho",
+      "depende_de": [
+        "f0-quiroz-markdown-partes-2-6"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/bibliografia/quiroz-2013-texto/Parte_01_PDF_001-103.md",
+        "historia/bibliografia/quiroz-2013-texto/Control_conversion.json",
+        "historia/bibliografia/quiroz-2013-texto/LEEME.md",
+        "historia/videos/005-la-plata-y-el-mercurio/recotejo_parte1_2026-12-01.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "103 páginas: 96 con texto y 7 sin texto extraíble (carátula y blancos). 82 encabezados numerados verificados: página impresa = PDF + 1, sin discordancias. Las 96 páginas conservan los mismos caracteres alfanuméricos que la extracción; 475 cortes de palabra unidos (67 revisados a mano). Sin cuadros estadísticos en este tramo. El PDF no está en git. Sin cotejo visual palabra por palabra. Recotejo del Ep. 1: la voz no cambia; se corrigieron un rótulo, dos citas de tablas y cuatro páginas; se cerraron el bando de Aguirre, Mesía y Holgado y el decreto del contrabando; sigue abierto el año de la prisión de Alasta, que el libro no da."
+    },
+    {
       "id": "serie-auditoria-youtube-publicados",
       "fase": "e1",
       "titulo": "Auditoría YouTube del Prólogo (P6) y del Ep. 1 (A1): títulos y completitud",

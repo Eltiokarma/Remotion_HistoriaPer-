@@ -1,6 +1,6 @@
 {
  "episodio": "005-la-plata-y-el-mercurio",
- "version": "v4 (2026-12-01), con la pasada del Escribano",
+ "version": "v4 (2026-12-01), con la pasada del Escribano y el recotejo de las pp. 59-104 con la parte 1 del libro",
  "guion": "guion-v4.md",
  "nota": "Línea de tiempo del Ep. 1 (DIRECCION_EXPEDIENTE.md §17.2). Fuente única del riel: el animatic la lee. La forma es la del esquema de `src/components/expediente/Linea.tsx` y de `leer_linea()` en `scripts/expediente_lib.py`: `fecha` es siempre un año de cuatro cifras (o año y mes), `hasta` es un número o null (no nulo = barra), `precision` dice cómo se escribe la fecha (`decada` → DÉCADA DE…, `aprox` → HACIA…), `rotulo` y `barra` son el texto de la etiqueta, y `verificar` lleva el motivo por el que un hito no puede ir a un render final. `ancla_voz` es una frase exacta de la voz de guion-v4.md: la pieza entra en esa frase o hasta 0,5 s después, nunca antes (§17.3). Varias piezas de un hito entran cada una con su palabra: el detalle está en «Piezas y anclas» del guion. Carril: arriba = personas y lo que hicieron; abajo = papeles, leyes y cifras. Campos propios de este archivo, que el esquema ignora: `escena`, `tramo`, `nota`.",
  "desde": 1560,
@@ -189,7 +189,7 @@
    "ancla_voz": "Según Quiroz, una carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía.",
    "escena": "ESC 2",
    "tramo": "t1",
-   "fuente": "Quiroz p. 103 y n. 97",
+   "fuente": "Quiroz p. 103 y nn. 97-98",
    "nota": "La voz decía «de esos años» después de Cañete (década de 1690); la carta es de 1660. Corregido por el Escribano: la voz dice ahora el año. El riel retrocede un paso corto, de la década de 1690 a 1660."
   },
   {
@@ -287,7 +287,7 @@
    "escena": "ESC 3",
    "tramo": "t2",
    "fuente": "Quiroz p. 95 y n. 81",
-   "nota": "Fecha solo en pantalla. El cálculo del fiscal es de 1710 según el guion v3."
+   "nota": "Fecha solo en pantalla. Recotejado con la parte 1: las respuestas del fiscal De los Ríos son del 12 de marzo de 1710 (p. 95, n. 81)."
   },
   {
    "id": "h-muere-1710",
@@ -315,7 +315,7 @@
    "escena": "ESC 8",
    "tramo": "t2",
    "fuente": "Quiroz p. 96",
-   "nota": "Solo en pantalla. La p. 96 viene de la ficha del 21 de noviembre (la parte 1 del libro no está en el repositorio): se recoteja con el libro antes del render final, como todas las pp. 59-104."
+   "nota": "Solo en pantalla. Recotejado con la parte 1 del libro (2026-12-01): p. 96 y n. 82. El año sale de la nota: informe de Bartolomé de la Torre, oficial del Consulado de Lima, del 10 de mayo de 1711. Fue bajo el virrey Ladrón de Guevara, no bajo Castelldosrius."
   },
   {
    "id": "h-residencia-1717",
@@ -390,7 +390,7 @@
    "escena": "ESC 1",
    "tramo": "t3",
    "fuente": "Quiroz p. 65",
-   "nota": "Sin voz (recorte R4). El barco va sin bandera: el libro no dice de qué país era."
+   "nota": "Sin voz (recorte R4). Recotejado con la parte 1 (pp. 65-66): 1744 es el año en que los dos partieron de regreso (octubre); el libro no fecha la captura del navío ni el momento en que Ulloa echó los papeles por la borda, y lo da de vuelta en España en julio de 1746. Si el rótulo lleva fecha, que sea la de la partida. El navío de Ulloa era francés y lo capturó la marina británica (p. 65): el barco puede llevar bandera francesa."
   },
   {
    "id": "h-discurso-1749",
@@ -438,7 +438,7 @@
    "ancla_voz": "Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas.",
    "escena": "ESC 0",
    "tramo": "t4",
-   "fuente": "Quiroz p. 85 y n. 59",
+   "fuente": "Quiroz pp. 84-85 y n. 59",
    "nota": "Barra 1755-1758."
   },
   {
@@ -826,7 +826,7 @@
    "nota": "Único hito que sigue abierto. Cuelga a la derecha de 1764.",
    "precision": "aprox",
    "rotulo": "PRESO EN VENGANZA",
-   "verificar": "El libro no da el año (p. 90): la prisión viene después de la carta de Ulloa del 5 de diciembre de 1764, y Amat escribe al Consejo el 3 de marzo de 1765 (n. 74). El año sale del artículo de Kendall W. Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13 (2004), pp. 199-211, que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+   "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
   },
   {
    "id": "h-empleados-presos",
@@ -875,7 +875,7 @@
    "escena": "ESC 6",
    "tramo": "t4",
    "fuente": "Quiroz p. 88; Navarro Abrines (1997), «El pleito de Ulloa» y notas 30 y 31",
-   "nota": "Cerrado como duración, no como punto. Quiroz no fecha la apertura (p. 88). Navarro Abrines (Scripta Nova, n.º 4, 1997): Superunda nombró a Holgado y el proceso «se inició ya con Amat», que llegó en 1761; memorial de Holgado del 12 de noviembre de 1763; resolución del Real Acuerdo del 21 de febrero de 1764, a favor de Ulloa. En la etiqueta no va año de apertura: va la barra 1761-1764. Ojo: Navarro lo llama pleito o proceso; «juicio de residencia» es de Quiroz.",
+   "nota": "Cerrado como duración, no como punto. Quiroz no fecha la apertura (p. 88; recotejado con la parte 1: da el orden —visita de Mesía a fines de 1761, después la segunda averiguación de Holgado con juicio de residencia, decisiones iniciales favorables a Ulloa, nuevas investigaciones de Amat y Holgado—, pero ninguna fecha). Navarro Abrines (Scripta Nova, n.º 4, 1997): Superunda nombró a Holgado y el proceso «se inició ya con Amat», que llegó en 1761; memorial de Holgado del 12 de noviembre de 1763; resolución del Real Acuerdo del 21 de febrero de 1764, a favor de Ulloa. En la etiqueta no va año de apertura: va la barra 1761-1764. Ojo: Navarro lo llama pleito o proceso; «juicio de residencia» es de Quiroz.",
    "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
    "barra": "PROCESO DE HOLGADO"
   },

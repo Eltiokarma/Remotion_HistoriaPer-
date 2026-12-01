@@ -158,3 +158,19 @@ Hecha el 1 de diciembre de 2026 por un agente distinto del autor del manuscrito,
 ## Corrección de Gerson (2026-12-01, tras la muestra 20)
 
 «Si decía la verdad, así se cobraba el premio del virrey» no se entiende al oírla («premio» suena a «precio» y el concepto no se había presentado). Queda: «Si Ulloa decía la verdad, el virrey cobraba por entregar el cargo.» Conserva la cautela (es versión de Ulloa; Q, p. 87) y deja de apoyarse en la inferencia del «premio» (p. 122). s06 pasa a regrabarse: son cinco tomas (s00, s02, s05, s06, s10).
+
+
+## Adenda: recotejo con la parte 1 del libro (2026-12-01)
+
+Gerson entregó la parte 1 (pp. 2-104). Otro agente la convirtió a Markdown (`../../bibliografia/quiroz-2013-texto/Parte_01_PDF_001-103.md`) y recotejó contra ella todo lo que el guion v4 toma de las pp. 59-104. El texto de arriba no se reescribió; esto es lo que cambia de lo que dejé abierto. Tabla completa: `recotejo_parte1_2026-12-01.md`.
+
+| Lo que quedó abierto (§1 y §4) | Cómo queda | Página |
+|---|---|---|
+| §1.1 y §4.1 · La media heredada de s06: el orden Mesía → Holgado | **Cerrada como fidelidad a la fuente.** La p. 88, leída entera, da el mismo orden que la voz: visita de Mesía a fines de 1761; después, una «segunda averiguación oficial» encabezada por Holgado, que le abrió un juicio de residencia; decisiones iniciales favorables a Ulloa; nuevas investigaciones de Amat y Holgado. La voz no se toca. La diferencia con Navarro Abrines (1997) no la resuelve el libro: sigue siendo decisión de Gerson si se suma un «según Quiroz» o se dice en la descripción | Q, pp. 87-88 |
+| §1.2 y §4.2.1 · El recotejo de las pp. 59-104 | **Cerrado.** Las citas entre comillas de la voz son literales y ninguna frase de voz tiene un error de hecho. Se afinaron cuatro páginas, se corrigió un rótulo (los veedores) y una cita de `fuentes.md` | ver la tabla |
+| §4.2.1 · El bando de Aguirre, Mesía y Holgado | **Cerrado.** Aguirre, `INVESTIGADO` · `SEGÚN ULLOA`; Holgado, `INVESTIGADO` · `SEGÚN MENDIOLAZA` (acusación de parte interesada: a decidir por Gerson); Mesía, sin color | Q, p. 87; p. 89 y n. 70; pp. 87-88 |
+| §4.2.1 · Qué prohibía el decreto del contrabando | **Cerrado.** El trato con extranjeros. El libro no cita un decreto único, sino «una serie de órdenes, pesquisas y medidas». Sin cambio de voz; se propone una línea de pantalla | Q, p. 93 y n. 79 |
+| §1.3 y §4.2.2 · El año de la prisión de Alasta | **Sigue abierto.** El libro no lo da: la prisión viene después de la carta del 5 de diciembre de 1764 | Q, p. 90 y nn. 74-75 |
+
+Con esto, de los tres puntos por los que no di fe del episodio entero queda uno: el hito sin año, que ya va sin año en la etiqueta.
+

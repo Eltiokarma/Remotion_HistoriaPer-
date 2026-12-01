@@ -12,11 +12,11 @@ Criterio propuesto, para toda la serie: `investigado` es aquel a quien Quiroz, c
 |---|---|---|---|---|
 | `ulloa` | denunciante | `denuncio` | — | Q, p. 60; p. 72; pp. 83-88 |
 | `jorge_juan` | denunciante | `denuncio` | — | Q, p. 60; p. 72 |
-| `vega` | investigado | `investigado` | Ulloa | Q, p. 85 y n. 59 |
+| `vega` | investigado | `investigado` | Ulloa | Q, pp. 84-85 y n. 59 |
 | `veedores_huancavelica` | investigado | `investigado` | Ulloa | Q, p. 86; p. 87 |
 | `mineros_azogue` | investigado | `investigado` | Ulloa | Q, pp. 85-87 |
 | `compradores_azogue` | cómplice | `investigado` | — | Q, p. 84 |
-| `comerciantes_lima` | cómplice | `investigado` | — | Q, pp. 92-93 |
+| `comerciantes_lima` | cómplice | `investigado` | — | Q, p. 93 |
 | `amat` | investigado | `investigado` | — | Q, p. 106; p. 123 |
 | `castelldosrius` | investigado | `investigado` | — | Q, pp. 94-95; p. 123 |
 | `socios_castelldosrius` | cómplice | `investigado` | — | Q, p. 94 |
@@ -34,8 +34,9 @@ Criterio propuesto, para toda la serie: `investigado` es aquel a quien Quiroz, c
 | `empleados_mina_1780` | investigado | `investigado` | — | Q, p. 118, n. 142 |
 | `guirior` | investigado | `investigado` | — | Q, p. 111; p. 112 (absuelto) |
 | `pezuela` | investigado | `investigado` | — | Q, p. 121; p. 123 |
-| `aguirre`, `mesia` | cómplice | `null` **[VERIFICAR]** | — | Q, pp. 87-88: falta leer en la parte 1 si Quiroz los da por parte de la red; si lo dice, pasan a `investigado` |
-| `holgado` | autoridad | `null` **[VERIFICAR]** | — | Q, p. 88: igual |
+| `aguirre` | cómplice | `investigado` | Ulloa | Q, p. 87; p. 88, n. 67. Recotejado con la parte 1: según Ulloa, se benefició con la administración de Vega (cobraba de más por los entierros); Quiroz le atribuye la campaña contra Ulloa y las quejas «con misivas deshonestas» |
+| `mesia` | cómplice | `null` | — | Q, pp. 87-88. Recotejado: el libro solo cuenta su visita de fines de 1761 y cómo terminó; no le atribuye una corruptela. Conviene revisar su `papel`: «cómplice» dice más que el libro |
+| `holgado` | autoridad | `investigado` | Mendiolaza | Q, p. 88; p. 89 y n. 70. Recotejado: Gaspar de Mendiolaza lo acusó en su juicio de residencia (1769) de abusar del cargo al favorecer a otro postor del transporte del azogue. Acusación de parte interesada: si Gerson no quiere colgársela, queda en `null` |
 | `canete`, `escobedo`, `la_serna`, `corona` | autoridad | `null` | — | — |
 | `alasta`, `indios_tributarios`, `mitayos`, `acreedores_credito_publico` | perjudicado | `null` | — | — |
 | `viejo_minero_1791` | testigo | `null` | — | — |
@@ -67,7 +68,7 @@ Falta una persona colectiva si la relación de la piña cruza al Ep. 2: `barcos_
 
 | `id` | Campo | Hoy | Pedido | Fuente |
 |---|---|---|---|---|
-| `comerciantes_lima` | `que_hizo` | pagaban el contrabando con plata piña | «Principales beneficiarios del contrabando, al sobornar a los oficiales de aduana y a los jueces del Tribunal del Consulado; la plata piña era el medio preferido para pagarlo» | Q, pp. 92-93 [recotejar: la parte 1 no está en el repositorio] |
+| `comerciantes_lima` | `que_hizo` | pagaban el contrabando con plata piña | «Principales beneficiarios del contrabando, al sobornar a los oficiales de aduana y a los jueces del Tribunal del Consulado; la plata piña era el medio preferido para pagarlo» | Q, p. 93 (recotejado con la parte 1: las dos mitades de la frase son del libro, en otro orden) |
 | `comerciantes_lima` | `cuanto.monto` | «quinto real del 20 % sobre la plata, perdido en la plata piña» | añadir «y la alcabala de la mercancía que entraba de contrabando» | Q, p. 122 |
 | `amat` | `utileria` (nuevo) | — | cadena grande, un par de lentes, anillos y cofre de joyas (`CARGOS DE SU RESIDENCIA`) | Q, p. 106; p. 123; p. 124 |
 | `amat` | `expresiones` (nuevo) | — | furioso y mano extendida, las dos `SEGÚN ULLOA` | Q, p. 88 y n. 68 |

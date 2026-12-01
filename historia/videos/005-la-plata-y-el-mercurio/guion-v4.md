@@ -4,6 +4,7 @@
 **Formato:** 100 % Remotion · 1920×1080 · 30 fps
 **Estado:** versión 4 del 1 de diciembre de 2026, sobre `guion-v3.md` (el del animatic A3, que no se toca: es el historial). Es el paso 2b de `../DIRECCION_EXPEDIENTE.md` §18 y aplica su §17 (dirección v2). **Pendiente de Gerson: no se genera voz ni imagen hasta su visto bueno (paso 3).** Qué cambió, las dudas y los [VERIFICAR]: [`revision_manuscrito_v4.md`](revision_manuscrito_v4.md). **Pasada del Escribano independiente** (otro agente, el mismo 1 de diciembre): [`revision_manuscrito_v4_fe.md`](revision_manuscrito_v4_fe.md); sus correcciones ya están en este archivo.
 **Archivos de esta versión:** [`linea.json`](linea.json) (la línea de tiempo: tramos, hitos, anclas de voz y fuentes) · [`planos_v4.md`](planos_v4.md) (planos, transiciones, cámara y recursos por generar, con créditos) · [`tomas_v4.md`](tomas_v4.md) (qué tomas de voz cambian) · [`pendientes_reparto_v4.md`](pendientes_reparto_v4.md) (lo que se pide cambiar en `../expediente/reparto.json`) · `fuentes.md`, sección «Manuscrito v4».
+**Recotejo con el libro (pp. 59-104):** hecho el 1 de diciembre de 2026 contra `../../bibliografia/quiroz-2013-texto/Parte_01_PDF_001-103.md`, cuando Gerson entregó la parte 1. Tabla dato por dato y lo que se corrigió aquí: [`recotejo_parte1_2026-12-01.md`](recotejo_parte1_2026-12-01.md).
 **Pregunta central:** si los que debían corregir el abuso eran los que abusaban, ¿quién podía pararlo? (Q, p. 72). Suena hacia los 10 s y se responde en la ESC 8 (Q, p. 126).
 **Palabra del episodio:** *premio* (Q, p. 122). No cambia.
 **Duración estimada:** unos **17 min 35 s** (≈ 1055 s; el A3 midió 914,3 s). Cuenta: A3 914 s; voz nueva de s05 (+70 s: de unas 165 a unas 350 palabras, a 2,65 palabras por segundo), de s00 (+7 s) y de s10 (+9 s); la frase que cambia en s02 no mueve la duración; aire nuevo para animar, +53 s (suma de los bloques **Aire**, con su margen). Dentro del máximo de unos 20 min (§14). Se mide de nuevo con las tomas y la escaleta.
@@ -34,7 +35,7 @@ Lo que no se menciona vale como en `guion-v3.md` (bloques **Imagen**, **Expedien
 | 7 | Utilería y expresiones | Tabla por personaje, solo con hecho del libro | «Utilería y expresiones» |
 | 8 | Ganchos | El arranque recoge la última frase del Prólogo y nombra el libro; el cierre deja la plata piña en barcos británicos y la pregunta del Ep. 2 | ESC 0 y ESC 10 |
 | 9 | Planos y recursos | Lista escena por escena y lista de Higgsfield con créditos | `planos_v4.md` |
-| 10 | Tomas de voz | Cambian s00, s02 (una frase), s05 y s10; las otras siete, iguales | `tomas_v4.md` |
+| 10 | Tomas de voz | Cambian s00, s02 (una frase), s05, s06 (una frase, pedido de Gerson) y s10; las otras seis, iguales | `tomas_v4.md` |
 
 **No cambian** el orden de las escenas, su número (`sNN` sigue apuntando a la misma toma), la pregunta, la palabra del episodio, el único silencio (ESC 6), la curva de intensidad (`3 · 1 · 3 · 3 · 4 · 3 · 5 · 4 · 3 · 3 · 1`), las actas ni sus sellos.
 
@@ -74,8 +75,8 @@ Dos colores en el marco de la foto, la pestaña y la cabecera del acta, con su p
 |---|---|---|---|---|
 | Castelldosrius | acta | `INVESTIGADO` | p. 94 (se asoció con los contrabandistas y se quedó con el 25 %); p. 95 (separado del cargo); p. 123 | Voz de Quiroz y sanción de la Corona |
 | Amat | acta | `INVESTIGADO` | p. 106 («se vio envuelto en múltiples corruptelas»; elevó «la corrupción sistemática a nuevas alturas»); p. 123 | Acusó a Ulloa (p. 88), pero eso no lo hace denunciante: Quiroz lo cuenta como represalia de un virrey venal. Marco entero almagre |
-| Vega | acta | `INVESTIGADO` · `SEGÚN ULLOA` | p. 85 y n. 59 | La acusación es de Ulloa; Quiroz la recoge sin desmentirla. Sin cadena (§15) |
-| Ulloa | acta | `DENUNCIÓ` | p. 60; p. 72; pp. 83-88 | Lo acusaron «de los mismos delitos» (p. 88) y el libro no da sentencia: lleva el sello `ACUSADO`, **no** marco partido. El marco partido es para quien hizo las dos cosas, y el libro no dice que Ulloa robara (ver dudas) |
+| Vega | acta | `INVESTIGADO` · `SEGÚN ULLOA` | pp. 84-85 y n. 59 | La acusación es de Ulloa; Quiroz la recoge sin desmentirla. Sin cadena (§15) |
+| Ulloa | acta | `DENUNCIÓ` | p. 60; p. 72; pp. 83-88 | Lo acusaron de «los mismos delitos de corrupción que él había denunciado» (p. 88) y el libro no da sentencia: lleva el sello `ACUSADO`, **no** marco partido. El marco partido es para quien hizo las dos cosas, y el libro no dice que Ulloa robara (ver dudas) |
 | Jorge Juan | foto | `DENUNCIÓ` | p. 60; p. 72 | Coautor del «Discurso» |
 | Guamán Poma | ficha | `DENUNCIÓ` | p. 77 | |
 | Juan de Aponte | ficha | `DENUNCIÓ` | p. 78 y n. 43; p. 80 | |
@@ -91,10 +92,12 @@ Dos colores en el marco de la foto, la pestaña y la cabecera del acta, con su p
 | Jueces de residencia | nota | `INVESTIGADO` | p. 68 (sobornados, según el «Discurso»); p. 69 | Colectivo |
 | Mineros de azogue | nota | `INVESTIGADO` · `SEGÚN ULLOA` | pp. 85-87 | Colectivo |
 | Veedores | nota | `INVESTIGADO` · `SEGÚN ULLOA` | p. 86; p. 87 | Colectivo |
-| Comerciantes de Lima | nota | `INVESTIGADO` | pp. 92-93 («principales beneficiarios del contrabando, al sobornar a los oficiales de aduana») | Colectivo |
+| Comerciantes de Lima | nota | `INVESTIGADO` | p. 93 («principales beneficiarios del contrabando, al sobornar a los oficiales de aduana») | Colectivo |
 | Intendentes y subdelegados | nota | `INVESTIGADO` | p. 117 | Colectivo |
 | Tres empleados de la mina | nota | `INVESTIGADO` | p. 118, n. 142 («fraude y mala versación») | Sello `PRESOS Y SIN BIENES` |
-| Aguirre, Mesía, Holgado | fichas | **sin color** [VERIFICAR] | pp. 87-88 | El guion solo tiene de ellos lo que hicieron contra Ulloa. Falta leer en el libro (parte 1, que no está en el repositorio) si Quiroz los da por parte de la red |
+| Aguirre | ficha | `INVESTIGADO` · `SEGÚN ULLOA` | p. 87; p. 88, n. 67 | Recotejado con la parte 1. Según Ulloa, se había beneficiado con la administración de Vega, que le permitía cobrar de más por los entierros. Con su voz, Quiroz le atribuye una campaña «casi subversiva» contra Ulloa, quejas «con misivas deshonestas» y, ya en Lima, la organización de la oposición |
+| Holgado | ficha | `INVESTIGADO` · `SEGÚN MENDIOLAZA` | p. 88; p. 89 y n. 70 | Recotejado con la parte 1. Gaspar de Mendiolaza, antiguo asentista del transporte del azogue, lo acusó en su juicio de residencia (1769) de abusar del cargo al favorecer a otro postor. Es una acusación con nombre y de parte interesada (Alasta, el fiador de Ulloa, estaba ligado a los Mendiolaza, p. 90): la ficha lo dice, como la de Espinosa. Si Gerson prefiere no colgarle una acusación que la voz no cuenta, queda sin color |
+| Mesía | ficha | **sin color** | pp. 87-88 | Recotejado con la parte 1. El libro solo dice que hizo la visita de fines de 1761 y que esa intervención terminó con los presos libres y su proceso interrumpido. No le atribuye ninguna corruptela con su nombre (la parcialidad es de «varios miembros de la Audiencia», sin nombrarlos) |
 | Cañete | ficha | **sin color** | p. 71 | Compró el cargo al rey y murió antes de llegar: no llegó a gobernar |
 | Escobedo, La Serna | fichas | **sin color** | p. 116; p. 121 | Ni denuncia ni corruptela en las páginas que usa este episodio |
 | La Corona | cartulina | **sin color** | — | Vende los cargos y es la perjudicada |
@@ -144,7 +147,7 @@ La pregunta para cada concepto: ¿un espectador nuevo entiende **cómo funciona*
 |---|---|---|---|
 | Azogue / mercurio | 0 | A medias: «fundamental para refinar la plata» no dice cómo | Se deja así en el gancho (no se frena) y se explica en la ESC 5 |
 | Cargo venal, premio | 2 | Sí | — |
-| Contrabando | 3 | A medias: «contra un decreto del rey» no dice qué prohibía el decreto | Sin cambio de voz. El detalle (quién podía comerciar con el Perú) está en la p. 93, que no está en el repositorio: [VERIFICAR] antes de sumar una frase |
+| Contrabando | 3 | A medias: «contra un decreto del rey» no dice qué prohibía el decreto | Recotejado con la parte 1 (p. 93 y n. 79). El libro no cita un decreto único: define el contrabando como «el contravenir un bando o decreto», dice que era ilícito porque «implicaba tratar con los enemigos del rey» y que la Corona dictó «una serie de órdenes, pesquisas y medidas» contra ese tráfico y contra la participación de sus propios súbditos; la n. 79 cita unas «Reales órdenes […] para impedir el trato ilícito con extranjeros en las Indias Occidentales». Lo prohibido era, entonces, el trato con extranjeros. Sin cambio de voz («un decreto» simplifica «una serie de órdenes»; no es un error de hecho). Propuesta solo de pantalla, a decidir por Gerson: una segunda línea en la pizarra de la ESC 3, `PROHIBIDO: EL TRATO CON EXTRANJEROS` |
 | Tributo, doble cuenta, reparto, mita, juicio de residencia | 4 | Sí; cada uno tiene su glosa y su ejemplo | Más aire entre conceptos (collage del reparto) |
 | Monopolio y adelantos | 5 | Sí | «a los mineros de Huancavelica», para no confundirlos con los mineros de plata |
 | **Para qué sirve el mercurio** | 5 | **No** | **Nuevo:** se muele el mineral, se mezcla, el mercurio se pega a la plata |
@@ -185,7 +188,7 @@ Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia 
 | Frase que la nombra | Pieza que entra | Fuente |
 |---|---|---|
 | (antes de la voz, 1 s) | La página del capítulo 1 en las pruebas de imprenta, la última imagen del Prólogo. El corrector subraya `1750-1820` | gramática de la serie |
-| «Huancavelica, mil setecientos cincuenta y ocho» | Mapa: de Sudamérica a los Andes centrales, hasta el punto rojo. Ficha `HUANCAVELICA · 4 DE NOVIEMBRE DE 1758` | Q, p. 59 y n. 1 |
+| «Huancavelica, mil setecientos cincuenta y ocho» | Mapa: de Sudamérica a los Andes centrales, hasta el punto rojo. Ficha `HUANCAVELICA · 4 DE NOVIEMBRE DE 1758` | Q, p. 59 y n. 1 (el día está donde la nota continúa, p. 60) |
 | «Antonio de Ulloa» | Su foto, con marco **añil** y pestaña `DENUNCIÓ`. Ficha `ANTONIO DE ULLOA (1716-1795) · GOBERNADOR Y SUPERINTENDENTE DE LA MINA` | Q, p. 59; p. 60 |
 | «este pueblo y su mina» | La villa de Huancavelica (imagen grande, paneo corto) y, al fondo, la bocamina | Q, p. 59 |
 | «e intenta limpiarla» | La gota de mercurio sobre la bocamina se limpia de polvo | — |
@@ -195,7 +198,7 @@ Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia 
 | «la única fuente importante de mercurio en América» | Ficha `A UNOS 3600 METROS · LA ÚNICA FUENTE IMPORTANTE DE MERCURIO EN AMÉRICA` | Q, p. 59 |
 | «azogue» | La gota cae y se aplasta. Rótulo `AZOGUE = MERCURIO`; recorte de la badana | Q, p. 59 |
 | «refinar la plata» | Flecha fina de la gota a una barra de plata. **Sin explicar todavía**: se paga en la ESC 5 | Q, p. 59 |
-| «un gobernador interino» | Silueta con marco **almagre**, pestaña `INVESTIGADO` y tira `SEGÚN ULLOA`. Ficha `PABLO DE LA VEGA Y BÁRCENA · GOBERNADOR INTERINO · 1755-1758` | Q, p. 85 y n. 59 |
+| «un gobernador interino» | Silueta con marco **almagre**, pestaña `INVESTIGADO` y tira `SEGÚN ULLOA`. Ficha `PABLO DE LA VEGA Y BÁRCENA · GOBERNADOR INTERINO · 1755-1758` | Q, pp. 84-85 y n. 59 (el nombre y los años, al pie de la p. 84) |
 | «las del tesoro», «las de los mineros», «las del mercurio» | Tres libros de cuentas, uno por palabra, que quedan como contornos vacíos: `TESORERÍA`, `GREMIO DE MINEROS`, `AZOGUE` | Q, p. 85 |
 | «más de treinta mil pesos al año» | La columna de monedas sube: `MÁS DE 30 000 PESOS AL AÑO · SEGÚN ULLOA`. **Mascota 1** | Q, p. 85 y n. 59 |
 | «unos doscientos» | La pila mínima, `TRABAJADOR LIBRE DE LA MINA · UNOS 200 PESOS AL AÑO`. La llave roja, `MÁS DE 150 VECES` (`CÁLCULO NUESTRO`) | Q, p. 85 |
@@ -211,7 +214,7 @@ Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia 
 
 **Mascotas:** 1 (cuervo, escalón 1) y 2 (gato, escalón 1). **Utilería:** ninguna. **Expresión:** Ulloa, firme.
 
-**Fuente:** las de la v3, más Q, p. 59 (el capítulo 1 abre con Ulloa en Huancavelica; cotejado en `../../bibliografia/quiroz-2013.md`, §6).
+**Fuente:** las de la v3, más Q, p. 59 (el capítulo 1 abre con Ulloa en Huancavelica; cotejado con el libro, parte 1, el 1 de diciembre de 2026).
 
 ---
 
@@ -274,7 +277,7 @@ Para lo que el virrey ganaba ilegalmente desde su puesto, Quiroz usa una palabra
 
 Entonces, el rey vendía los cargos, y el que pagaba por uno venía a sacar de él lo que había pagado. [PAUSA 2s]
 
-**Voz v4:** **cambia una frase** (12 frases, como la v3). La 9 decía «una carta anónima de esos años»; ahora dice el año, «de mil seiscientos sesenta». Por qué: la frase viene justo después de Cañete (década de 1690) y la carta es treinta años anterior (Q, p. 103 y n. 97): «esos años» ponía la carta en la década equivocada. Corrección del Escribano; las otras once, iguales.
+**Voz v4:** **cambia una frase** (12 frases, como la v3). La 9 decía «una carta anónima de esos años»; ahora dice el año, «de mil seiscientos sesenta». Por qué: la frase viene justo después de Cañete (década de 1690) y la carta es treinta años anterior (Q, p. 103 y nn. 97-98): «esos años» ponía la carta en la década equivocada. Corrección del Escribano; las otras once, iguales.
 
 **Línea:** el primer viaje de más de un siglo: **1749 → 1633** (116 años hacia atrás; 125 antes de Ulloa). Después avanza con la voz: 1687, la década de 1690, 1660 (retrocede un paso, corto) y salta a **1812**. La venta de cargos queda como **barra** de 1633 a 1812: casi dos siglos a la vista. Hitos: `h-venta-1633`, `h-oidor-1687`, `h-canete-1690`, `h-carta-1660`, `h-abolida-1812`.
 
@@ -290,7 +293,7 @@ Entonces, el rey vendía los cargos, y el que pagaba por uno venía a sacar de �
 | «sus guerras en Europa» | El mapa: una flecha de monedas cruza el Atlántico. La cita, chica | Q, p. 70 |
 | «el conde de Cañete» | El sillón del virrey sube al mostrador: `250 000 PESOS · DÉCADA DE 1690`. Ficha de Cañete, sin color | Q, p. 71 y n. 25 |
 | «Murió antes de llegar a Lima» | El sillón queda vacío. Sello chico `MURIÓ ANTES DE LLEGAR`. **Mascota 4** | Q, p. 71 |
-| «una carta anónima de mil seiscientos sesenta» | La frase en la pizarra, sin comillas: `CARTA ANÓNIMA · LIMA, 12 DE NOVIEMBRE DE 1660` | Q, p. 103 y n. 97 |
+| «una carta anónima de mil seiscientos sesenta» | La frase en la pizarra, sin comillas: `CARTA ANÓNIMA · LIMA, 12 DE NOVIEMBRE DE 1660` | Q, p. 103 y nn. 97-98 (la fecha, en la n. 97; la frase lleva la llamada 98) |
 | «mil ochocientos doce» | El mostrador se cierra; la barra llega a 1812 | Q, p. 72 |
 | «su premio» | La palabra del episodio, a pantalla completa, quieta 2,5 s | Q, p. 122 |
 | «Entonces, el rey vendía los cargos» | Vuelta al corcho: la Corona, Cañete con `COMPRÓ EL CARGO`, la cartulina de la pirámide con un piso, `PREMIO DEL VIRREY` | Q, pp. 70-72 |
@@ -332,7 +335,7 @@ Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas. Lo 
 | «como recompensa» | Sello `1702 · RECOMPENSA POR SU EMBAJADA ANTE LUIS XIV` | Q, p. 94 |
 | «fuertemente endeudado» | La cita, en rojo de corrector; `TAL VEZ CONTABA CON RECUPERAR SU FORTUNA` | Q, p. 94 |
 | «Se asoció con comerciantes de alto rango» | Nota `SOCIOS COMERCIANTES, NACIDOS EN ESPAÑA`. **Los dos puros** | Q, p. 94 |
-| «mercancía de contrabando» | En la pizarra: `CONTRABANDO = CONTRAVENIR UN BANDO O DECRETO`. Fardos de tres tipos, que se apilan | Q, p. 93 |
+| «mercancía de contrabando» | En la pizarra: `CONTRABANDO = CONTRAVENIR UN BANDO O DECRETO`. Fardos de tres tipos, que se apilan. Propuesta del recotejo, a decidir por Gerson: debajo, `PROHIBIDO: EL TRATO CON EXTRANJEROS` | Q, p. 93 y n. 79 |
 | «en barcos franceses» | La costa de Pisco (imagen grande, paneo de sur a norte). **Tres barcos distintos**, cada uno su recorte, con el pabellón mercante francés de la norma de 1661 (azul con cruz blanca; el blanco liso era de los buques del rey: `fuentes.md`, «Banderas»). `3 BARCOS FRANCESES · PISCO` | Q, p. 94 |
 | «unos tres millones de pesos» | Rótulo sobre los fardos: `UNOS 3 MILLONES DE PESOS EN MERCANCÍA` | Q, p. 94 |
 | «el virrey se quedó con la cuarta parte» | Un cuarto de los fardos viaja en arco al sillón: `25 %`. **El fajo de billetes.** Flecha de **dinero**. Cadena, dos lentes y gorra. **Mascota 5 (la sorpresa)** | Q, p. 94; p. 124 |
@@ -513,7 +516,7 @@ Pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio d
 
 Le mandó a Amat una última carta, con los delitos que el virrey había dejado sin castigo. [PAUSA 0,5s] En venganza, Amat metió preso a Juan de Alasta, su fiador, el que respondía por Ulloa con sus bienes. [PAUSA 0,6s] En la cárcel, Alasta mostró señales de locura. [PAUSA 2s]
 
-**Voz v4:** **igual** (`voz/s06.mp3`, 17 frases; se conserva el corte que garantiza el silencio).
+**Voz v4:** **cambia una frase** (18 frases; la v3 tenía 17). Toma nueva de s06. Por pedido de Gerson (1 de diciembre de 2026), «Si decía la verdad, así se cobraba el premio del virrey.» pasa a ser dos: «Eso es lo que Ulloa escribió a Madrid.» y «Si es cierto, el cargo de gobernador de Huancavelica tenía un precio que no figuraba en ningún papel: diez mil pesos, y los cobraba el virrey, para su bolsillo.» (Q, p. 88 y n. 68, cotejado con el libro). Las otras dieciséis, iguales; se conserva el corte que garantiza el silencio. **Recotejada con la p. 88 del libro:** el orden de la voz (visita del juez de Lima a fines de 1761; después, Holgado y su juicio de residencia; primeras decisiones a favor de Ulloa; nuevas investigaciones de Amat y Holgado) es el de Quiroz, paso por paso.
 
 **Línea:** el tramo t4 a todo lo ancho; la cámara lo recorre **de 1758 a 1764**, hacia adelante, durante toda la escena, y se detiene en cada marca. El gobierno de Amat arranca como **barra** en 1761 y sale del cuadro por la derecha (llega a 1776). Durante el silencio de «y perdió» no hay riel. Hitos: `h-veedores-1760`, `h-mesia-1761`, `h-amat-1761`, `h-residencia-ulloa`, `h-soborno-negado`, `h-deja-peru-1764`, `h-carta-panama-1764`, `h-alasta-preso`.
 
@@ -521,17 +524,17 @@ Le mandó a Amat una última carta, con los delitos que el virrey había dejado 
 
 | Frase que la nombra | Pieza que entra | Fuente |
 |---|---|---|
-| «metió presos a los veedores, los encargados de vigilar la mina» | **Aquí entra** la nota `LOS VEEDORES DE LA MINA · CAMPUZANO, AFINO, GORDILLO`, borde almagre, `SEGÚN ULLOA`. En la pizarra, `VEEDOR = ENCARGADO DE VIGILAR LA MINA`. La reja cae. Flecha de **castigo** `PRESOS EN 1760` | Q, p. 87 y n. 64 |
+| «metió presos a los veedores, los encargados de vigilar la mina» | **Aquí entra** la nota `LOS VEEDORES DE LA MINA · CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO`, borde almagre, `SEGÚN ULLOA` (corregido en el recotejo: el libro llama veedores a los dos primeros; Gordillo era su asistente). En la pizarra, `VEEDOR = ENCARGADO DE VIGILAR LA MINA`. La reja cae. Flecha de **castigo** `PRESOS EN 1760` | Q, p. 87 y n. 64 |
 | «de forma peligrosa» | El estribo adelgazado de la ESC 5, chico, junto a la nota; `YERNO Y CONCUÑADO DE UN VEEDOR SACABAN DE AHÍ · SEGÚN ULLOA` | Q, p. 86 |
-| «defensores con contactos en la corte del virrey» | Ficha `JUAN JOSÉ DE AGUIRRE · CLÉRIGO`, sin color; flecha de **protección** `CONTACTOS EN LA CORTE` | Q, p. 87 |
+| «defensores con contactos en la corte del virrey» | Ficha `JUAN JOSÉ DE AGUIRRE · CLÉRIGO`, marco **almagre**, `INVESTIGADO` · `SEGÚN ULLOA`; flecha de **protección** `CONTACTOS EN LA CORTE` | Q, p. 87 |
 | «un juez de Lima llegó de visita» | Ficha `CRISTÓBAL DE MESÍA · OIDOR DE LIMA`, sin color; la reja sube; flecha `LOS SUELTA EN 1761`. El corrector tacha `PRESOS EN 1760` | Q, pp. 87-88 |
-| «el fiscal Diego de Holgado» | Ficha `DIEGO DE HOLGADO · FISCAL`, sin color. El expediente `RESIDENCIA DE ULLOA` | Q, p. 88 |
+| «el fiscal Diego de Holgado» | Ficha `DIEGO DE HOLGADO · FISCAL DE LA AUDIENCIA DE LIMA`, marco **almagre**, `INVESTIGADO` · `SEGÚN MENDIOLAZA` (ver «Los dos bandos»). El expediente `RESIDENCIA DE ULLOA` | Q, p. 88; p. 89 y n. 70 |
 | «a su favor» | Dos sellos verdes chicos | Q, p. 88 |
 | «el nuevo virrey, Manuel de Amat» | Su foto, marco **almagre**, `INVESTIGADO`. Ficha `MANUEL DE AMAT Y JUNYENT · VIRREY 1761-1776`. Arranca su barra | Q, p. 87; p. 106 |
 | «los mismos delitos que él había denunciado» | El texto de la denuncia de Ulloa se copia sobre su propio expediente, en rojo. Dos flechas de **denuncia** hacia Ulloa | Q, p. 88 |
 | «Amat estaba furioso» | **Expresión: Amat furioso**, con la tira `SEGÚN ULLOA` | Q, p. 88 y n. 68 |
 | «el soborno acostumbrado de ese puesto: diez mil pesos» | **Expresión: Amat con la mano extendida.** El sobre cerrado se queda en la mesa de Ulloa. Flecha de **dinero punteada**: `SOBORNO NEGADO: 10 000 PESOS` · `SEGÚN ULLOA` | Q, p. 88 y n. 68 |
-| «el premio del virrey» | La palabra *premio* baja de la pirámide y se posa sobre el sobre | Q, p. 122 |
+| «los cobraba el virrey, para su bolsillo» | La palabra *premio* baja de la pirámide y se posa sobre el sobre (el ancla era «el premio del virrey», de la frase que Gerson cambió) | Q, p. 88 («para beneficio privado del virrey»); p. 122 |
 | «un purgatorio de continuos desabrimientos» | **Expresión: Ulloa agobiado.** La cita en tarjeta; `DESABRIMIENTO: DISGUSTO` | Q, p. 83 y n. 54 |
 | «dejó el Perú» | El cursor llega a `1764`; la foto de Ulloa sale del mapa hacia el norte | Q, p. 84; p. 90 |
 | «y perdió» | La frase de Quiroz, sola. Silencio de 2 s: nada se mueve, no hay riel ni corcho | Q, pp. 83-84 |

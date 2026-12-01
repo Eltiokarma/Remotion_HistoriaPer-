@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **55** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **56** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -49,6 +49,7 @@ gantt
   Reglas del canal comprobadas en el código :done, f0reglascodigo, 2026-11-03, 1d
   Texturas que Remotion no espera (Papel y otras) prevención común :done, infrapapel, 2026-11-03, 1d
   Convertir las partes 2 a 6 de Quiroz 2013 a Markdown :done, f0quirozmarkdownpartes26, 2026-11-30, 1d
+  Convertir la parte 1 de Quiroz 2013 a Markdown y recotejar el Ep. 1 con ella :done, f0quirozmarkdownparte1, 2026-12-01, 1d
   section Fase 1 · Tanda 1 de muestras (5 s)
   01 Diez monedas → 30 % (Manim) :done, t1manim, 2026-11-03, 1d
   02 Cordillera, lago y barco en tinta (SVG + Rough.js) :done, t1tinta, 2026-11-03, 1d
@@ -179,6 +180,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: 513 páginas del PDF original (104–616); texto del libro impreso 105–615. Conversión automática revisada con controles de continuidad y tablas; ilustraciones referenciadas, no incrustadas. La extracción no implica revisión histórica de todo el contenido.
   - Evidencia: [quiroz-2013-texto/README.md](historia/bibliografia/quiroz-2013-texto/README.md) · [quiroz-2013-texto/Control_conversion.json](historia/bibliografia/quiroz-2013-texto/Control_conversion.json)
+- [x] **Convertir la parte 1 de Quiroz 2013 a Markdown y recotejar el Ep. 1 con ella** `f0-quiroz-markdown-parte-1` — ✅ hecho
+  - Entregable: Parte 1 (PDF 1–103, libro 2–104) por página, con el mismo formato que las partes 2 a 6; índice, respaldo TXT y control actualizados; tabla de recotejo de las pp. 59–104 que usa el guion v4 del Ep. 1.
+  - Depende de: `f0-quiroz-markdown-partes-2-6`
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 103 páginas: 96 con texto y 7 sin texto extraíble (carátula y blancos). 82 encabezados numerados verificados: página impresa = PDF + 1, sin discordancias. Las 96 páginas conservan los mismos caracteres alfanuméricos que la extracción; 475 cortes de palabra unidos (67 revisados a mano). Sin cuadros estadísticos en este tramo. El PDF no está en git. Sin cotejo visual palabra por palabra. Recotejo del Ep. 1: la voz no cambia; se corrigieron un rótulo, dos citas de tablas y cuatro páginas; se cerraron el bando de Aguirre, Mesía y Holgado y el decreto del contrabando; sigue abierto el año de la prisión de Alasta, que el libro no da.
+  - Evidencia: [quiroz-2013-texto/Parte_01_PDF_001-103.md](historia/bibliografia/quiroz-2013-texto/Parte_01_PDF_001-103.md) · [quiroz-2013-texto/Control_conversion.json](historia/bibliografia/quiroz-2013-texto/Control_conversion.json) · [quiroz-2013-texto/LEEME.md](historia/bibliografia/quiroz-2013-texto/LEEME.md) · [005-la-plata-y-el-mercurio/recotejo_parte1_2026-12-01.md](historia/videos/005-la-plata-y-el-mercurio/recotejo_parte1_2026-12-01.md)
 
 ### Fase 1 · Tanda 1 de muestras (5 s)
 

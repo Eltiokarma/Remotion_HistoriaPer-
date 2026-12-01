@@ -123,8 +123,8 @@ La secuencia propia del episodio. Va en **dos registros** que se alternan: el **
 |---|---|---|---|---|
 | 6.1 | El tramo t4 a todo lo ancho | **R** | recorre de 1758 a 1764 durante toda la escena, con paradas | — |
 | 6.2 | 1760: los veedores (que **entran aquí**) tras la reja | parada del riel | quieta | **N30** reja (R) · `bg-carcel.png` |
-| 6.3 | 1761: Aguirre, la línea de contactos a Lima, Mesía; la reja sube | parada | quieta | `medallon-silueta-juez.png` |
-| 6.4 | Holgado y el expediente; dos sellos verdes | parada | quieta | — |
+| 6.3 | 1761: Aguirre (marco almagre, `SEGÚN ULLOA`), la línea de contactos a Lima, Mesía (sin color); la reja sube | parada | quieta | `medallon-silueta-juez.png` |
+| 6.4 | Holgado (marco almagre, `SEGÚN MENDIOLAZA`: recotejo con la parte 1, Q, p. 89 y n. 70) y el expediente; dos sellos verdes | parada | quieta | — |
 | 6.5 | Amat entra; la denuncia de Ulloa se copia en rojo sobre su propio expediente | **C**: de Ulloa a Amat, en dos capas | quieta | `medallon-amat.png` |
 | 6.6 | Amat furioso; Amat con la mano extendida; el sobre cerrado en la mesa de Ulloa | corte entre las dos expresiones | quieta | **E1** Amat furioso · **E2** Amat con la mano extendida |
 | 6.7 | Ulloa agobiado; la cita del purgatorio | corte | quieta | **E3** Ulloa agobiado |

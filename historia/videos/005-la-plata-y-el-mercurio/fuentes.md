@@ -39,7 +39,7 @@ Las citas van como están en el libro. «Voz» quiere decir que el dato se dice;
 | Ulloa nombrado en 1757; Huancavelica a unos 3 600 m | pantalla | «En 1757, el capitán de navío Antonio de Ulloa fue nombrado para un puesto estratégico en el poblado minero de Huancavelica, a unos 3.600 metros sobre el nivel del mar.» | 59 | [Q] |
 | Marino y hombre de ciencia | voz | «distinguido oficial e ilustrado hombre de ciencia» | 59 | [Q] |
 | La única fuente importante de mercurio de América, «fundamental» para refinar la plata (no «sin él no se refinaba»: corrección del Escribano) | voz | «La mina de Huancavelica, bajo monopolio real, era la única fuente americana importante del metal líquido, un insumo fundamental en el proceso de amalgamación para refinar la plata.» | 59 | [Q] |
-| Llega en noviembre de 1758; toma el mando el 4 de noviembre | voz (mes) y pantalla (día) | «A su arribo a la villa de Huancavelica en noviembre de 1758»; la «Relación de Gobierno» va «desde el día 4 de noviembre de 1758 que tomó el mando» | 59 y n. 1 | [Q] |
+| Llega en noviembre de 1758; toma el mando el 4 de noviembre | voz (mes) y pantalla (día) | «A su arribo a la villa de Huancavelica en noviembre de 1758»; la «Relación de Gobierno» va «desde el día 4 de noviembre de 1758 que tomó el mando» | 59 y n. 1 (el día, donde la nota continúa: p. 60) | [Q] |
 | Azogue es el mercurio | voz | El libro usa «azogue» como sinónimo de mercurio a lo largo del capítulo («ventas ilegales de azogue», «Real Mina de Asogues») | 86; 60, n. 1 | [Q] |
 | Vega, interino 1755-1758 | pantalla | «El interino gobernador anterior, Pablo de la Vega y Bárcena (1755-1758)» | 84 | [Q] |
 | Interino: gobernador provisional, que ocupa el cargo mientras no hay titular | voz | definición agregada. Corregida por el Escribano: «mientras llegaba el nombrado» no vale para Vega, interino desde 1755, dos años antes del nombramiento de Ulloa (1757, p. 59) | — | [DEF] |
@@ -76,11 +76,11 @@ Las citas van como están en el libro. «Voz» quiere decir que el dato se dice;
 | Dato | Dónde va | Cita o paráfrasis | Página | Marca |
 |---|---|---|---|---|
 | Venta desde 1633: cajas reales («los puestos de su tesoro» en la voz); corregidor en 1678; oidor en 1687 | voz (1633) y pantalla | «Según Ulloa y Juan… Con la práctica venal de la venta de oficios y cargos públicos, introducido en el virreinato peruano en 1633, los puestos oficiales de las cajas reales se vendían al mejor postor. La venta de cargos se extendió para incluir al de corregidor en 1678 y al de oidor de la Audiencia en 1687.» | 70 | [Q→Ulloa y Juan] |
-| Compradores: «mayormente criollos acaudalados e interesados» (voz: «sobre todo criollos ricos, nacidos aquí») | voz | «Estos cargos importantes eran vendidos mayormente a criollos acaudalados e interesados.» Responde «¿quiénes?» sin bandos: en la ESC 3 los socios del virrey son peninsulares, y Quiroz cierra con «Los intereses corruptos peninsulares y criollos continuaron sin control» (p. 127) | 70; 127 | [Q→Ulloa y Juan] |
+| Compradores: «mayormente a criollos acaudalados e interesados» (voz: «sobre todo criollos ricos, nacidos aquí») | voz | «Estos cargos importantes eran vendidos mayormente a criollos acaudalados e interesados.» Responde «¿quiénes?» sin bandos: en la ESC 3 los socios del virrey son peninsulares, y Quiroz cierra con «Los intereses corruptos peninsulares y criollos continuaron sin control» (p. 127) | 70; 127 | [Q→Ulloa y Juan] |
 | Para qué: las guerras y no cobrar más impuestos a las élites | voz (paráfrasis) y pantalla | «tuvieron dos metas principales: sufragar el costo apremiante de las guerras en Europa y evitar cobrar mayores impuestos a las élites locales por mediación de funcionarios venales» | 70 | [Q] |
 | El conde de Cañete compra el virreinato por 250 000 pesos y muere antes de llegar | voz (las dos cosas) | «El comerciante Francisco de Villavicencio, conde de Cañete, compró el cargo de virrey del Perú en 250.000 pesos, pero falleció antes de llegar a Lima.» Década de 1690: «hubo por lo menos dos virreyes, uno del Perú y otro de México» | 71 y n. 25 | [Q] |
 | «el que compraba también vendía» | voz, **sin comillas** | Paráfrasis de Quiroz sobre la carta anónima: «reflejaban el daño causado por la venta de oficios, pues aquel que compraba también vendía». En el libro no va entre comillas | 103 | [Q→carta anónima] |
-| La carta anónima, 12 de noviembre de 1660 | pantalla | «Avisos tocantes a los grandes fraudes…» | 103, n. 97 | [Q] |
+| La carta anónima, 12 de noviembre de 1660 | pantalla | «Avisos tocantes a los grandes fraudes…» | 103, n. 97 (título y fecha); la frase «aquel que compraba también vendía» lleva la llamada 98 | [Q] |
 | Abolida en 1812 | voz | «La persistente práctica de la venta de oficios sería abolida solo en 1812.» | 72 | [Q] |
 | *Premio* | voz y palabra del episodio | «las ganancias ilegales e indebidas del virrey (es decir, su premio)». Quiroz **usa** la palabra, no la inventa: viene del título de Moreno Cebrián y Sala i Vila, *El «premio» de ser virrey* (2004), que él cita. Por eso la voz dice «Quiroz usa una palabra», no «le da un nombre» | 122 y n. 152; 94, n. 80 | [Q] |
 | El otro sentido de *premio* | pantalla (ESC 5) | Aponte: «habiéndose retirado sin "premio" alguno»; Ulloa y Juan: «Así quedan los que sirven al rey defraudados de los premios que el mismo monarca les destina» | 78; 71, n. 28 | [Q], [Q→Ulloa y Juan] |
@@ -239,7 +239,7 @@ Altas que pedían `revision_manuscrito_v3.md` («Lo que hay que sumar a `fuentes
 (`../DIRECCION_EXPEDIENTE.md` §15: B1 y B2 aprobadas, Vega sin cadena, sorpresa del gato sobre fondo ocre). Lo que ya estaba
 en «Dato por dato» no se repite: donde un dato pasa de la pantalla a la voz, se dice en su fila. Las páginas 59-104 salen de
 `../000-quiroz/diseno/expediente-ep1-colonia.md` y de este archivo, no del libro (la parte 1 no está hoy en el repositorio):
-recotejar cuando vuelva.
+recotejar cuando vuelva. **Recotejadas con el libro el 1 de diciembre de 2026** (ver «Recotejo con la parte 1 del libro», al final).
 
 ### ESC 0 · Gancho (v3, se regraba: B1)
 
@@ -496,13 +496,13 @@ no son retratos: el libro no da su aspecto. Los recortes y las mascotas nuevos s
 
 ## Manuscrito v4 (1 de diciembre de 2026): la línea de tiempo
 
-Lo nuevo de `guion-v4.md` frente a la v3. Marcas: [Q] lo dice Quiroz · [Q→X] Quiroz lo atribuye a X · [DEF] definición de diccionario · [EXT] fuente fuera de Quiroz · [INF] inferencia nuestra · [VERIFICAR] no entra a un render final hasta resolverse. Las páginas 59 a 104 siguen viniendo del expediente del 21 de noviembre (`../000-quiroz/diseno/expediente-ep1-colonia.md`) y de `../../bibliografia/quiroz-2013.md`, porque la parte 1 del libro no está en el repositorio; las páginas 105 en adelante se cotejaron en `../../bibliografia/quiroz-2013-texto/Parte_02_PDF_104-206.md`.
+Lo nuevo de `guion-v4.md` frente a la v3. Marcas: [Q] lo dice Quiroz · [Q→X] Quiroz lo atribuye a X · [DEF] definición de diccionario · [EXT] fuente fuera de Quiroz · [INF] inferencia nuestra · [VERIFICAR] no entra a un render final hasta resolverse. Las páginas 59 a 104 siguen viniendo del expediente del 21 de noviembre (`../000-quiroz/diseno/expediente-ep1-colonia.md`) y de `../../bibliografia/quiroz-2013.md`, porque la parte 1 del libro no está en el repositorio; las páginas 105 en adelante se cotejaron en `../../bibliografia/quiroz-2013-texto/Parte_02_PDF_104-206.md`. **Desde el 1 de diciembre de 2026 la parte 1 está en `../../bibliografia/quiroz-2013-texto/Parte_01_PDF_001-103.md` y las pp. 59-104 quedaron recotejadas**: ver «Recotejo con la parte 1 del libro», al final.
 
 ### ESC 0 · Gancho (v4, se regenera)
 
 | Dato | Dónde va | Cita o paráfrasis | Página | Marca |
 |---|---|---|---|---|
-| «Con este caso empieza el primer capítulo del libro de Alfonso Quiroz» | voz | El capítulo 1, «El fracaso de las reformas coloniales, 1750-1820», empieza en la p. 59 (índice del libro, en `../../bibliografia/quiroz-2013.md`, §1) y abre: «En 1757, el capitán de navío Antonio de Ulloa fue nombrado para un puesto estratégico en el poblado minero de Huancavelica» (ficha, §6) | 59 | [Q], por la ficha de lectura: el índice y la primera cita coinciden. La parte 1 del libro sigue fuera del repositorio |
+| «Con este caso empieza el primer capítulo del libro de Alfonso Quiroz» | voz | El capítulo 1, «El fracaso de las reformas coloniales, 1750-1820», empieza en la p. 59 (índice del libro, en `../../bibliografia/quiroz-2013.md`, §1) y abre: «En 1757, el capitán de navío Antonio de Ulloa fue nombrado para un puesto estratégico en el poblado minero de Huancavelica» (ficha, §6) | 59 | [Q], recotejado con el libro (parte 1): la p. 59 abre el capítulo con esa oración |
 
 ### ESC 5 · La mina del rey (v4, se regenera)
 
@@ -542,13 +542,15 @@ La tabla de bandos, con su página por persona, está en `guion-v4.md` («Los do
 |---|---|---|---|---|
 | Amat, `INVESTIGADO` | marco y pestaña | «su sucesor Amat y Junyent contribuyó a elevar el patronazgo y la corrupción sistemática a nuevas alturas»; «el virrey Amat se vio envuelto en múltiples corruptelas» | 106 | [Q] |
 | Anillos y cofre de joyas sobre Amat, con `CARGOS DE SU RESIDENCIA` | utilería | «Los muchos cargos presentados contra su gobierno van desde el fraude y la corrupción de alto vuelo a otros de poca monta, como la apropiación de joyas y propiedades» | 106 | [Q]. Son cargos, no sentencia: por eso la etiqueta |
-| Amat furioso; Amat con la mano extendida | expresiones, con `SEGÚN ULLOA` | según Ulloa, Amat estaba furioso porque se negó a pagarle el «soborno acostumbrado de 10.000 pesos» | 88 y n. 68 | [Q→Ulloa] (página de la parte 1: recotejar) |
-| Ulloa agobiado | expresión | «un purgatorio de continuos desabrimientos» | 83 y n. 54 | [Q→Ulloa] (parte 1: recotejar) |
+| Amat furioso; Amat con la mano extendida | expresiones, con `SEGÚN ULLOA` | según Ulloa, Amat estaba furioso porque se negó a pagarle el «soborno acostumbrado de 10.000 pesos» | 88 y n. 68 | [Q→Ulloa], recotejado con el libro: «enfurecido» y «soborno acostumbrado de 10.000 pesos» son literales |
+| Ulloa agobiado | expresión | «un purgatorio de continuos desabrimientos» | 83 y n. 54 | [Q→Ulloa], recotejado con el libro: literal |
 | Guirior, `INVESTIGADO` con sello `ABSUELTO` | marco | el juez Márquez de la Plata, «por ser un cercano amigo de los agentes del virrey saliente. Según Areche, los sesgados procedimientos judiciales del juez Marquez erraron en concluir que Guirior había sido un buen virrey» | 112 | [Q→Areche] |
 | Tres empleados, `INVESTIGADO` | borde de la nota | «el fraude y mala versación en las substracciones en que incurrió el director de labores dn. Francisco Marroquín…» | 118, n. 142 | [Q→demanda de 1791] |
 | Pezuela, `INVESTIGADO` | marco | «Por sus claras falencias, defectos militares y venalidad, este virrey fue depuesto» | 121 | [Q] |
 | Idea sin ejecutar: Pezuela «cerrando un trato» | — | carta de Manuel González a Abascal, 12 de diciembre de 1818: «Por que le diesen 300 mil pesos unos comerciantes… le ha concedido el permiso…» | 121, n. 150 | [Q→González]. No se usa |
-| Aguirre, Mesía y Holgado, sin color | — | el guion solo tiene lo que hicieron contra Ulloa | 87-88 | [VERIFICAR] con la parte 1 |
+| Aguirre, `INVESTIGADO` · `SEGÚN ULLOA` | marco y pestaña | «Según Ulloa, Aguirre se había beneficiado con la anterior administración de Vega que le permitía cobrar en exceso por derecho de entierro»; su campaña «casi subversiva»; quejas «con misivas deshonestas» | 87; 88, n. 67 | [Q→Ulloa] y [Q], recotejado con el libro |
+| Holgado, `INVESTIGADO` · `SEGÚN MENDIOLAZA` | marco y pestaña | Mendiolaza «acusó a Holgado de haber abusado de su cargo […] al favorecer a un nuevo postor del asiento»; la demanda es de 1769, en su juicio de residencia | 89 y n. 70 | [Q→Mendiolaza], recotejado. Parte interesada: a decidir por Gerson si lleva color |
+| Mesía, sin color | — | el libro solo cuenta su visita de fines de 1761 y que «concluyó con la excarcelación de los funcionarios apresados y la interrupción de su proceso legal» | 87-88 | [Q], recotejado: no hay acusación con su nombre |
 
 ### Banderas de los barcos (recursos B1 a B8 de `planos_v4.md`)
 
@@ -593,10 +595,10 @@ No se pudieron abrir (bloqueo del sitio o sin acceso): el *Compendio de historia
 |---|---|---|---|
 | `h-residencia-ulloa` | Barra 1761-1764, sin año de apertura | Q, p. 88. Navarro Abrines (1997): el virrey Superunda nombró a Holgado y «este proceso se inició ya con Amat, que en 1761 había reemplazado a Manso de Velasco»; memorial de Holgado, 12 de noviembre de 1763 (su n. 30); «el dictamen del Real Acuerdo se resolvió, el 21 de febrero de 1764, a favor del gobernador» (su n. 31, AGI, Lima 824) | [Q] + [EXT]. Cerrado como duración. Navarro lo llama pleito o proceso; «juicio de residencia» es el término de Quiroz |
 | `h-soborno-negado` | Barra 1761-1764, sin año propio | Q, p. 88 y n. 68 (según Ulloa); p. 87 (Amat llega en 1761); p. 84 (Ulloa deja el Perú en 1764) | [Q→Ulloa] + [INF]: el pedido no tiene fecha en ninguna fuente abierta; cae en los años en que los dos coincidieron |
-| `h-alasta-preso` | Hacia 1765, **con `verificar`** | Q, p. 90 y n. 74: después de la carta del 5 de diciembre de 1764; Amat al Consejo, 3 de marzo de 1765 | **[VERIFICAR]**. El año saldría del artículo de Brown (2004), que no se pudo abrir. La etiqueta no lleva año |
+| `h-alasta-preso` | Hacia 1765, **con `verificar`** | Q, p. 90 y n. 74: después de la carta del 5 de diciembre de 1764; Amat al Consejo, 3 de marzo de 1765 | **[VERIFICAR]**, sigue abierto después del recotejo: la p. 90 no da el año. El año saldría del artículo de Brown (2004; el libro lo cita en la n. 75, «esp. 204»), que no se pudo abrir. La etiqueta no lleva año |
 | `h-empleados-presos` | Década de 1780 (barra 1780-1789), rótulo «a fines de la década» | Q, p. 118: «Desde finales del decenio de 1780, los intendentes de Huancavelica investigaban los sospechosos derrumbes de la mina […] además de encarcelar a los contratistas y oficiales de minas corruptos»; n. 142 (demanda del 9 de marzo de 1791). El derrumbe: 25 de septiembre de 1786 (Brown, «Huancavelica») | [Q], cotejado en la parte 2. Cerrado con la precisión que da el libro |
 | `h-pina-britanicos` | Julio de 1825, rótulo `UN CASO: 4 DE JULIO DE 1825` | Q, p. 141, n. 33: diario de Witt, 4 de julio de 1825; Ricketts, 1819-1825 | [Q→Witt], cotejado en la parte 2. Cerrado con un caso fechado |
-| `h-carta-1660` | 1660, y la voz dice ahora el año | Q, p. 103 y n. 97 | [Q], por la ficha. La voz decía «de esos años» después de la década de 1690: corregido |
+| `h-carta-1660` | 1660, y la voz dice ahora el año | Q, p. 103 y nn. 97-98 | [Q], recotejado con el libro. La voz decía «de esos años» después de la década de 1690: corregido |
 | `h-canete-1690` | Década de 1690 | Q, p. 71 y n. 25 | [Q]. El libro da la década: no hace falta el año |
 
 Dos desajustes entre Quiroz y Navarro Abrines que el guion no resuelve y conviene saber: (1) la voz, con Quiroz (p. 88), dice que el juez de Lima «soltó a los presos y cortó su proceso» y que **después** Holgado abrió el juicio; según Navarro Abrines, a Holgado lo nombró Superunda, antes de la visita de Mesía, y los informes de Mesía fueron «en conjunto favorables a Ulloa». (2) Según Navarro Abrines, la base de la acusación de Holgado fue que Ulloa mandó quitar estribos y pilares de la mina para la «Minería del Rey»; el guion lo dice como «lo acusaron de los mismos delitos que él había denunciado», que es la frase de Quiroz. La voz sigue a Quiroz, que es la fuente de la serie; se anota para la descripción o para un episodio de correcciones.
@@ -607,10 +609,10 @@ Cerrados en esta pasada: el quinto y el diezmo; exprimir la pella y recuperar el
 
 Siguen abiertos:
 
-1. El año de la prisión de Alasta (`h-alasta-preso`).
-2. Recotejar con el libro las pp. 59-104 que usan la ESC 5, las expresiones y los bandos (parte 1, fuera del repositorio).
-3. El bando de Aguirre, Mesía y Holgado (depende del punto 2).
-4. Qué prohibía el decreto del contrabando de la ESC 3 (p. 93; depende del punto 2).
+1. El año de la prisión de Alasta (`h-alasta-preso`). **Sigue abierto** después del recotejo: el libro no lo da (p. 90).
+2. Recotejar con el libro las pp. 59-104 que usan la ESC 5, las expresiones y los bandos (parte 1, fuera del repositorio). **Cerrado el 1 de diciembre de 2026.**
+3. El bando de Aguirre, Mesía y Holgado (depende del punto 2). **Cerrado**: Aguirre, `INVESTIGADO` · `SEGÚN ULLOA` (p. 87); Holgado, `INVESTIGADO` · `SEGÚN MENDIOLAZA` (p. 89 y n. 70; a decidir por Gerson); Mesía, sin color (pp. 87-88).
+4. Qué prohibía el decreto del contrabando de la ESC 3 (p. 93; depende del punto 2). **Cerrado**: el trato con extranjeros (p. 93 y n. 79); el libro habla de «una serie de órdenes», no de un decreto único.
 5. El aspecto del ingenio y del horno antes de generar N10 y N11: hay descripción escrita (Barba) y falta ver las láminas.
 6. Las glosas *alcabala*, *desabrimiento* y *sentarse*, que vienen de la v3 y no se buscaron en esta pasada.
 7. Siguen abiertos los de la v3: licencia de las salidas de Higgsfield, CC BY-SA de las fotos de Castelldosrius y Guirior, la lámina de Guamán Poma.
@@ -619,3 +621,18 @@ Siguen abiertos:
 ### Soborno de Huancavelica (cotejado con la parte 1 del libro, 2026-12-01)
 
 Quiroz, p. 88 y n. 68: Ulloa «reportó a sus superiores en Madrid que Amat era un virrey venal, enfurecido porque Ulloa se había rehusado a entregarle el soborno acostumbrado de 10.000 pesos con el cual el puesto de gobernador de Huancavelica estaba extraoficialmente gravado para beneficio privado del virrey» (cita a Whitaker, «Antonio de Ulloa», p. 181; cartas de 1761-1765, AGI). La voz conserva que es versión de Ulloa. La misma página da el orden de Holgado: segunda averiguación, juicio de residencia, decisiones iniciales favorables a Ulloa y después nuevas investigaciones de Amat y Holgado.
+
+### Recotejo con la parte 1 del libro (1 de diciembre de 2026)
+
+Gerson entregó la parte 1 del libro (pp. 2-104), que está ahora en `../../bibliografia/quiroz-2013-texto/Parte_01_PDF_001-103.md`. Con ella se recotejaron todas las citas, cifras, fechas, nombres y páginas de las pp. 59-104 que usa el guion v4, en la voz y en la pantalla. La tabla completa está en `recotejo_parte1_2026-12-01.md`. Resumen:
+
+- **La voz no cambia.** Ninguna frase tiene un error de hecho frente al libro.
+- **Las citas entre comillas de la voz son literales**: «Empieza el abuso del Perú desde aquellos que debieran corregirlo» (p. 72), «fuertemente endeudado» (p. 94), «burdel» (p. 95), «un purgatorio de continuos desabrimientos» (p. 83), «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales, y perdió» (pp. 83-84), «de prominente ineficacia» y «la mayoría de las veces, los residenciados eran absueltos o reprendidos levemente» (p. 69).
+- **Las citas de las tablas «Dato por dato» y «Manuscrito v3»** con página entre la 59 y la 104 están en el libro, en la página que se da. Una sola no era literal: «mayormente criollos acaudalados e interesados» (faltaba la preposición: «mayormente a criollos…»); corregida arriba.
+- **Páginas afinadas:** el nombre de Vega y sus años (1755-1758) están al pie de la p. 84, y la cifra, en la p. 85 (antes: «p. 85»); la frase de la carta anónima lleva la llamada 98 y su fecha está en la n. 97 (antes: «n. 97»); el día 4 de noviembre de 1758 está donde la n. 1 continúa, en la p. 60; «principales beneficiarios del contrabando» está en la p. 93 (antes: «pp. 92-93»).
+- **Pantalla corregida:** la nota de los veedores decía `CAMPUZANO, AFINO, GORDILLO`; el libro llama veedores a los dos primeros y «su asistente» a Gordillo (p. 87; p. 86, n. 60).
+- **El oficial del Consulado de 1711** (ESC 8): p. 96 y n. 82. Era Bartolomé de la Torre (informe del 10 de mayo de 1711) y el caso es del gobierno de Ladrón de Guevara.
+- **El orden de s06** es el de la p. 88: visita de Mesía a fines de 1761 (pp. 87-88); después, la «segunda averiguación oficial» de Holgado, con juicio de residencia; decisiones iniciales favorables a Ulloa; nuevas investigaciones de Amat y Holgado. La diferencia con Navarro Abrines (1997) sigue siendo una diferencia entre dos autores, no un error del guion.
+- **Los papeles al mar** (ESC 1, sin voz): el libro fecha la partida de regreso (octubre de 1744, p. 65) y la vuelta de Ulloa a España (julio de 1746, p. 66), no la captura. El navío era francés y lo capturó la marina británica.
+- **Sigue abierto:** el año de la prisión de Alasta (el libro no lo da).
+
