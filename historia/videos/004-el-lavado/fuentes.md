@@ -195,6 +195,61 @@ Referencias subidas como `image_references` (de `public/videos/003-la-deuda-defr
 
 Revisión del 2026-12-01: las diez tienen canal alfa real (fondo transparente fuera del objeto, ningún borde del lienzo con alfa), nada recortado y ningún texto legible. Los medallones salen casi circulares (el aro no es un círculo perfecto); si se nota en pantalla, se recorta con una máscara circular en Remotion.
 
+## Guion v2, pasada de fe y decisiones cerradas (1 de diciembre de 2026)
+
+Altas que pedían `revision_manuscrito_v2.md` §3 y `revision_manuscrito_v2_fe.md` §4, integradas el 1 de diciembre de 2026 con
+las decisiones de Gerson del mismo día (`../DIRECCION_EXPEDIENTE.md` §14, E1–E5, y §15). Las escenas son las de `guion-v2.md`
+(nueve, de la ESC 0 a la ESC 8), no las de `guion.md`. Lo que ya estaba en «Datos por escena» no se repite.
+
+| Escena | Dato | Fuente | Cita o nota |
+|---|---|---|---|
+| ESC 0 | «Menos de tres meses» entre las dos leyes | Q, pp. 183 y 185 | Cálculo nuestro: 29-12-1856 → 11-03-1857, 72 días [INF] |
+| ESC 0, ESC 2 | Cerca de la mitad de la deuda consolidada se volvió deuda externa | Q, pp. 172–173 | «alrededor del 50 por ciento se convirtió en deuda externa mediante unos turbios tratos y contratos de conversión» |
+| ESC 1 | Ley de la consolidación, 16 de marzo de 1850; créditos de la guerra de independencia | Q, p. 170 y n. 111 | «la ley del 16 de marzo de 1850»; «créditos no reconocidos que databan de la guerra de independencia» |
+| ESC 1 | De cinco a veinticuatro millones (1851–1852) | Q, p. 170 | «se infló… de cinco millones de pesos en 1851 a 24 millones en 1852» (ya en el Ep. 3) |
+| ESC 1 | Qué es un vale (promesa de pago con interés, endosable); el crédito «tomaba la forma de bonos» | Q, pp. 169–170, 178 y 180; `../003-la-deuda-defraudada/fuentes.md` | El 6 % de los vales, Q, p. 180; el arreglo de 1849 emitió bonos (p. 178) |
+| ESC 1 | Los consolidados; «en esos años le decían» (no «en Lima») | Q, p. 174 | «un término usado extensamente en ese entonces»; palabra del Ep. 3 |
+| ESC 2 | Canje de Hegan peso por peso: 2 millones en vales por 2 millones en bonos | Q, p. 180 y n. 143 | «Otra conversión de dos millones de pesos en vales»; «le adelantó a Hegan dos millones de pesos en bonos» |
+| ESC 2 | Ejemplo del vale de 1 000 pesos (≈ 400 → casi 1 000) | Q, n. 143 | **Cálculo nuestro** con «alrededor del 40 por ciento» y «casi a la par» |
+| ESC 2, 5 | Grafía «Joseph Hegan» (persona) y «José Hegan» (documentos en castellano) | Q, p. 180 y n. 143 y 150; Rosenblitt, Jaime, «Los circuitos comerciales en el eje Tacna-Arica…», *Revista del Instituto Riva-Agüero*, 3(2), 2018, pp. 203–242, doi 10.18800/revistaira.201802.006; Díaz Araya, Ruz Zagal, Galdames Rosas y Tapia Tosetti, «El Arica peruano de ayer. Siglo XIX», *Atenea* 505, 2012, pp. 159–184 | Consultas del 1 de diciembre de 2026 (`revision_manuscrito_v2_fe.md`, E4). Rosenblitt y el estudio del cobre chileno de la *JLAS*, solo por extracto del buscador [VERIFICAR abriendo el texto] |
+| ESC 2 | Hegan, contratista del ferrocarril Tacna–Arica por decreto del 6 de agosto de 1852 | Díaz Araya y otros 2012, p. 180 y n. 69 | «la firma dirigida por el ingeniero José Hegan» |
+| ESC 2 | «Después llegaron los contratos grandes» (no «al año siguiente») | Q, p. 180 | El libro fecha la firma de Uribarren (1853), no la de Montané [VERIFICAR la fecha] |
+| ESC 2 | `«CERCA DEL 46 POR CIENTO»` (cita sin alterar) | Q, p. 180 | El libro lo atribuye a los dos contratos; 9/24 = 37,5 %, con Hegan 11/24 = 45,8 % [VERIFICAR] |
+| ESC 3 | Echenique le dijo a Elías que el reclamo de Novoa estaba fuera de plazo; días después se aprobó por 948 500 | Q, p. 171 | «Echenique personalmente le comunicó a Elías que el reclamo de Novoa no había cumplido con el plazo oficial para su aprobación. Sin embargo, unos cuantos días más tarde…» |
+| ESC 3 | Las cartas de Elías denuncian la conversión | Q, p. 171 | «el escandaloso manejo de la deuda pública interna y su conversión en deuda externa» (ya en la ESC 3 de arriba; el rótulo es `CARTAS, AGOSTO DE 1853`) |
+| ESC 4 | Los vales de la manumisión, al 6 % | Q, p. 181 | «en vales de manumisión con un interés del 6 por ciento» |
+| ESC 4 | Pagados puntualmente; «ya se pagaban casi por su valor escrito» | Q, p. 182 | «El servicio de la deuda de los vales de manumisión fue pagado puntualmente y, para el periodo 1860-1861, estos papeles se amortizaban casi a la par» |
+| ESC 4 | El nuevo gobierno «repetía, en otra forma» lo que Elías había denunciado | Q, p. 181 | «repetía en diversa forma»: la voz no dice «lo mismo» |
+| ESC 4, 7 | Elías, apresado tras sus cartas; después, ministro de Hacienda (base del sello ASCENDIDO, E1) | Q, pp. 172 y 181 | «Previsiblemente, Elías fue apresado a poco de la publicación de sus cartas»; «su ministro de Hacienda, el mismo Elías». El libro no usa la palabra «ascenso»: el sello es una clasificación nuestra sobre esos dos hechos. Lo que el acta no esconde: dejó el gabinete (p. 186), candidatura fallida de 1858 y muerte en 1867 (p. 187) |
+| ESC 5 | Tres cabezas de la petición de los tenedores, 29 de enero de 1857 | Q, p. 184, n. 150 | «Representación hecha al gobierno por la comisión de "tenedores de bonos de la deuda trasladada" encabezados por José Hegan, Angel Richon y José Vicente Oyague, 29 de enero de 1857, publicada en El Peruano, 19 de febrero de 1857». Que sea el Hegan del primer canje es [INF]: la voz dice «probablemente el mismo del primer cambio» (Gerson, §15) |
+| ESC 5 | «juicios y peticiones» de comerciantes y financistas | Q, pp. 183–184 | «varios juicios y peticiones encabezados por los más poderosos comerciantes y financistas extranjeros y nacionales» |
+| ESC 5 | Sello ABSUELTO sobre los especuladores | Q, p. 185 | «absolvía, en efecto, a los especuladores y funcionarios» (base Q del reparto; la cita ya está arriba) |
+| ESC 5 | La sorpresa del gato, después del pico, sobre **fondo ocre** | `../../laboratorio/muestras/18-expediente/RECURSOS.md` | Variante de la sorpresa: el fondo se cambia por programación, no se genera (E2 y §15) |
+| ESC 6 | Gibbs, el consignatario más importante | Q, p. 167 | «En el periodo 1842-1861, Antony Gibbs & Sons… surgió como el más importante consignatario guanero» |
+| ESC 6 | Pezet nombra a Torrico en 1865 | Q, p. 200 | «En 1865, Pezet lo recompensó escandalosamente nombrándolo ministro plenipotenciario…» (ya arriba; la voz suma el año y quién) |
+| ESC 6 | Witt: lo peor era 1871 | Q, p. 191, n. 1 | «estos delitos nunca acecharon con mayor descaro desvergonzado que en el periodo actual» |
+| ESC 6 | Talla de la cadena y los lentes | Q, pp. 174, 189; n. 120 y 126; cuadro A.7, p. 551 | Echenique, cadena grande y dos pares (gobierno entre los más corruptos, p. 189; 65 % del gasto, A.7; se sospechaba hasta dos millones, n. 126); Torrico, mediana y un par («cuantioso fondo privado», p. 174; n. 120), la misma talla que en el Ep. 3 (nivel 2, §15). Torrico, «cabecilla de los consolidados»: Q, fig. 3 (pie), ya citado en el Ep. 3 |
+| ESC 7 | Mendiburu, «comisión legal» | Q, p. 180 y n. 142 | «siempre justificó sus actos como desinteresados… también se le otorgó una comisión "legal"»; borrador de 1871: «sólo tuvo una comisión legal» |
+| ESC 7 | Osma acusa a Mendiburu y Echenique | Q, n. 141, p. 180 | «el expresidente y Mendiburu habían intentado engañar al público» (Osma, Madrid, 26 de mayo de 1855). La disputa era por el arreglo de 1849 |
+| ESC 7 | Mendiburu, en el cap. 3, solo como precedente (su acta se cierra) | Q, p. 196 | «licencias similares permitidas a los antiguos enviados Osma y Mendiburu» |
+| ESC 7 | Pickett acusa a Elías en 1844 (otro asunto: no entra en el acta) | Q, p. 160, n. 85 | «haber malversado enormemente» |
+| ESC 7 | Prueba histórica, cita corregida | Q, p. 43 (ficha `../../bibliografia/quiroz-2013.md`) | «corresponde más al ámbito de la probabilidad que de la certeza absoluta» |
+| ESC 7 | Sellos: Mendiburu `SIN PENA REGISTRADA` (base INF); Elías `ASCENDIDO` (base Q, E1) | `../expediente/reparto.json`, `que_le_paso_base` | Las dos actas se cierran en el Ep. 4 |
+| ESC 8 | La restitución de 1857 y los sobornos por contratos | Q, p. 186 | Ya arriba (ESC 7 de `guion.md`) |
+| ESC 8 | Nicanor González, facilitador en los años cincuenta (atribuido en la voz); sello CONTINÚA | Q, p. 176; p. 208 | Ya arriba; sigue en el Ep. 5 (Dreyfus, p. 208) |
+| ESC 8 | Tarjeta: el Ep. 5 se titula *El contrato Dreyfus* (Gerson, §15); el guano en una sola mano | Q, pp. 205, 207–208 | «El infame Contrato Dreyfus» (título de la sección, p. 205); Dreyfus «reemplazaría a los consignatarios existentes en toda Europa»; «control cuasimonopólico» |
+| ESC 8 | Tarjeta: los años setenta, la década más cara del siglo | cuadro A.3, p. 546 | 1870–1879: 108 millones |
+| ESC 2, 7 | Medallón de Quiroz | `../001-el-hombre/fuentes.md` | Mismo origen y decisión de Gerson del 1 de diciembre de 2026 |
+| Imágenes | Gato, cuervo, corcho, chinches, cartulinas y recortes (lupa, exclamación, reloj, lacre, bolsa, apretón, cadena, lentes) | `../../laboratorio/muestras/18-expediente/RECURSOS.md` | Ids de generación, modelo `gpt_image_2_6`, licencia de Higgsfield [VERIFICAR]. Llevan `RECREACIÓN` (§14): el recorte de *El Comercio* (ESC 3), el manifiesto de 1855 y el libro de cuentas (ESC 4), el vale endosado (ESC 5), el diario de Witt (ESC 6) y la lista de Dreyfus (ESC 8) |
+
+**Sin uso en la v2** (no se borra: `guion.md` sigue en el historial): la nota al margen y las «Memorias» (n. 139 y 143), el
+rótulo `≈ 2,5 VECES MÁS`, los préstamos de 1822 y 1825 y el decreto de 1842 en el mapa, y el prospecto de Murrieta de febrero de
+1853.
+
+**[VERIFICAR] nuevos de la v2:** la fecha del contrato con Montané; Rosenblitt 2018 y el artículo del cobre de la *JLAS* (abrir
+el texto completo antes de citarlos en pantalla); el barco de guerra de vela y vapor de 1857 (recorte de la ESC 5); la
+pronunciación de «Joseph» en ElevenLabs; el nombre completo de Osma (en el reparto: Joaquín José de Osma, Q, p. 178).
+
 ## Pendientes [VERIFICAR]
 
 Los mismos de `guion.md`, en una lista. Tachados, los que resolvió el Escribano el 21 de noviembre de 2026:

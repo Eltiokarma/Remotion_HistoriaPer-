@@ -90,6 +90,12 @@ export const ESTILO_RELACION: Record<TipoRelacion, Estilo> = {
   },
 };
 
+/*
+ * Fuera de la tabla, a propósito: el **hilo crudo** (lo que viene del episodio anterior, Ep. 2 C1) no es una relación entre
+ * personas sino un enlace entre episodios. Va aparte, en `Corcho.tsx` (`HiloCrudo`), sin rótulo, sin dirección y nunca rojo.
+ * Y el estado `acusada` de `Flecha` (el «?» del corrector) se aplica a la flecha de dinero de una acusación sin probar.
+ */
+
 /** Papel de los rótulos y del halo de las flechas sobre el corcho. */
 export const PAPEL_ROTULO = '#ede4d3';
 

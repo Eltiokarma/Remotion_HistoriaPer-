@@ -128,6 +128,17 @@ export const Chinche: React.FC<{ x: number; y: number; color?: ColorChinche; tam
 
 // --- hilo ---------------------------------------------------------------------------------------------------
 
+/** La curva de un hilo que se tiende de `de` a `a` desde `en` y se tensa (la comba baja hasta casi nada). */
+const curvaHilo = (de: [number, number], a: [number, number], en: number, dura: number, t: number, tension: number): { d: string; k: number } => {
+  const k = tramo(t, en, dura, 'natural');
+  const kt = tramo(t, en + dura * 0.7, 0.45, 'pesado');
+  const ex = mix(de[0], a[0], k), ey = mix(de[1], a[1], k);
+  const L = Math.hypot(a[0] - de[0], a[1] - de[1]);
+  const comba = mix(0.2, tension, kt) * L + asienta(t, en + dura * 0.7 + 0.45, 6, 12, 6);
+  const mx = (de[0] + ex) / 2, my = (de[1] + ey) / 2 + comba * k;
+  return { d: `M${de[0]} ${de[1]} Q${mx} ${my} ${ex} ${ey}`, k };
+};
+
 /**
  * Hilo que se tiende entre dos chinches: sale flojo de `de`, viaja hasta `a` y se tensa (la comba baja hasta casi nada).
  * Rojo = culpa (une a los implicados, DIRECCION_EXPEDIENTE §8). Tiene sombra propia sobre el corcho.
@@ -135,19 +146,50 @@ export const Chinche: React.FC<{ x: number; y: number; color?: ColorChinche; tam
 export const Hilo: React.FC<{ de: [number, number]; a: [number, number]; en: number; dura?: number; color?: string; t: number; tension?: number }> = ({
   de, a, en, dura = 0.9, color = '#a32a20', t, tension = 0.03,
 }) => {
-  const k = tramo(t, en, dura, 'natural');
+  const { d, k } = curvaHilo(de, a, en, dura, t, tension);
   if (k <= 0) return null;
-  const kt = tramo(t, en + dura * 0.7, 0.45, 'pesado');
-  const ex = mix(de[0], a[0], k), ey = mix(de[1], a[1], k);
-  const L = Math.hypot(a[0] - de[0], a[1] - de[1]);
-  const comba = mix(0.2, tension, kt) * L + asienta(t, en + dura * 0.7 + 0.45, 6, 12, 6);
-  const mx = (de[0] + ex) / 2, my = (de[1] + ey) / 2 + comba * k;
-  const d = `M${de[0]} ${de[1]} Q${mx} ${my} ${ex} ${ey}`;
   return (
     <svg width={1} height={1} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
       <path d={d} transform="translate(4 7)" fill="none" stroke="rgba(0,0,0,.35)" strokeWidth={4.5} strokeLinecap="round" />
       <path d={d} fill="none" stroke={color} strokeWidth={4} strokeLinecap="round" />
       <path d={d} fill="none" stroke="rgba(255,255,255,.22)" strokeWidth={1.2} strokeDasharray="3 5" strokeLinecap="round" />
+    </svg>
+  );
+};
+
+/** Hueso del hilo crudo: más claro que el papel de las fichas (`#f3eee3`… medido en INFORME 18) y sin brillo. */
+export const HILO_CRUDO = '#f4eedf';
+
+/**
+ * El hilo crudo (Ep. 2, C1; DIRECCION_EXPEDIENTE §14–15): algodón sin teñir, color hueso, mate. Dice una sola cosa: **esto
+ * viene del episodio anterior**. Es un enlace aparte, no un tipo de flecha: no lleva rótulo ni dirección, no reemplaza a
+ * una flecha y **nunca es rojo** (por eso no recibe color). Se tiende de la pieza vieja a la nueva cuando la voz o la
+ * pantalla hace el enlace y se queda.
+ *
+ * Cómo se distingue del rojo además del color: más grueso y opaco, con la torsión del algodón (rayitas oblicuas en un
+ * tono apenas más oscuro, no el brillo blanco del hilo rojo) y fibras sueltas en los dos extremos.
+ */
+export const HiloCrudo: React.FC<{ de: [number, number]; a: [number, number]; en: number; dura?: number; t: number; tension?: number }> = ({
+  de, a, en, dura = 1.1, t, tension = 0.04,
+}) => {
+  const { d, k } = curvaHilo(de, a, en, dura, t, tension);
+  if (k <= 0) return null;
+  const kf = tramo(t, en + dura, 0.3, 'ligero');
+  const fibras = (o: [number, number], s: number) => (
+    <g stroke="#d9cfb8" strokeWidth={1.3} strokeLinecap="round" opacity={kf}>
+      <path d={`M${o[0]} ${o[1]} q${8 * s} ${-6} ${15 * s} ${-3}`} fill="none" />
+      <path d={`M${o[0]} ${o[1]} q${9 * s} ${4} ${13 * s} ${9}`} fill="none" />
+    </g>
+  );
+  return (
+    <svg width={1} height={1} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
+      <path d={d} transform="translate(4 7)" fill="none" stroke="rgba(0,0,0,.4)" strokeWidth={6.5} strokeLinecap="round" />
+      <path d={d} fill="none" stroke="#c9bda3" strokeWidth={6.5} strokeLinecap="round" />
+      <path d={d} fill="none" stroke={HILO_CRUDO} strokeWidth={5} strokeLinecap="round" />
+      {/* la torsión del algodón: rayitas cortas y oblicuas, mate */}
+      <path d={d} fill="none" stroke="#cfc3a8" strokeWidth={5} strokeDasharray="1.6 5.4" strokeLinecap="butt" opacity={0.85} />
+      {fibras(de, a[0] >= de[0] ? -1 : 1)}
+      {k >= 1 ? fibras(a, a[0] >= de[0] ? 1 : -1) : null}
     </svg>
   );
 };

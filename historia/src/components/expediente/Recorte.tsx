@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { Img, staticFile } from 'remotion';
 import { asienta, clamp, mix, tramo } from '../../direction/anim';
 import { azar } from '../../direction/azar';
+import { fuente } from '../../estilo/fuentes';
 
 /**
  * Recortes que levitan, estilo Vox (DIRECCION_EXPEDIENTE §11): piezas en semitono con borde blanco de tijera que entran
@@ -199,5 +200,80 @@ export const Pegado: React.FC<{ src: string; t: number; en: number; padre: numbe
       filter: `drop-shadow(${mix(18, 2, k)}px ${mix(26, 4, k)}px ${mix(14, 3, k)}px rgba(0,0,0,.45))` }}>
       <Img src={staticFile(src)} style={{ width: '100%', display: 'block' }} />
     </div>
+  );
+};
+
+/** Recortes de la exageración (Higgsfield, muestra 18: `RECURSOS.md`). */
+export const RECORTES_EXAGERACION = {
+  cadena: 'compartido/imagenes/expediente/recortes/cadena-oro.png',
+  lentes: 'compartido/imagenes/expediente/recortes/lentes-oscuros.png',
+} as const;
+
+export type NivelExageracion = 1 | 2 | 3;
+export type TallaCadena = 'chica' | 'mediana' | 'grande';
+
+/**
+ * La escala de la exageración (Gerson, 2026-12-01, DIRECCION_EXPEDIENTE §14): «a más robo, cadenas más grandes y hasta dos
+ * pares de lentes». El nivel sigue al monto que da la fuente, no a la sospecha (§15: Torrico en 2, no en 3).
+ *   1 · cadena chica y un par (Vega, Quirós, los comisionados)
+ *   2 · cadena mediana y un par (La Fuente: más de 200 000 pesos)
+ *   3 · cadena grande, doble vuelta, y dos pares (Castelldosrius, el mayor del Ep. 1)
+ * `lentes` cambia el número de pares cuando el guion lo pide (Amat y Pezuela: grande con un par).
+ */
+export const NIVELES_EXAGERACION: Record<NivelExageracion, { cadena: TallaCadena; lentes: 1 | 2 }> = {
+  1: { cadena: 'chica', lentes: 1 },
+  2: { cadena: 'mediana', lentes: 1 },
+  3: { cadena: 'grande', lentes: 2 },
+};
+
+/**
+ * Las tres tallas de cadena, en fracciones del ancho del retrato. La chica se queda dentro del pecho; la mediana llega a
+ * los hombros; la grande se sale del recorte (es caricatura: se nota pegada) y lleva una segunda vuelta más abajo.
+ */
+const TALLAS: Record<TallaCadena, { ancho: number; y: number; vueltas: number }> = {
+  chica: { ancho: 0.34, y: 1.02, vueltas: 1 },
+  mediana: { ancho: 0.52, y: 1.07, vueltas: 1 },
+  grande: { ancho: 0.74, y: 1.12, vueltas: 2 },
+};
+
+/**
+ * La exageración pegada sobre un retrato (§11, §14): lentes oscuros y cadena de oro según el nivel. Va como `encima` de un
+ * `Recorte` (viaja con él). `ojos` y `cuello`: dónde caen, en fracciones del ancho del retrato (cada retrato tiene su cara).
+ * Orden de pegado: el par de lentes en `en`, la cadena 0,35 s después y, en el nivel 3, el segundo par (subido a la frente)
+ * y la segunda vuelta, cada uno 0,3 s más tarde: crece a la vista. `tira`: una línea de cautela pegada debajo
+ * (`SEGÚN ULLOA`), cuando el monto es la versión de otro.
+ *
+ * Solo sobre quien la fuente da por responsable, con su página (DIRECCION_EXPEDIENTE §11): eso lo decide el guion, no la pieza.
+ */
+export const Exageracion: React.FC<{
+  t: number; en: number; nivel: NivelExageracion; padre: number;
+  ojos?: [number, number];
+  /** Centro del cuello (x) y cuánto subir o bajar la cadena respecto de su talla (y), en fracciones del ancho. */
+  cuello?: [number, number];
+  lentes?: 1 | 2; tira?: string; tiraEn?: number;
+}> = ({ t, en, nivel, padre, ojos = [0.45, 0.34], cuello = [0.48, 0], lentes, tira, tiraEn }) => {
+  const n = NIVELES_EXAGERACION[nivel];
+  const pares = lentes ?? n.lentes;
+  const talla = TALLAS[n.cadena];
+  const yCadena = talla.y + cuello[1];
+  const enCadena = en + 0.35;
+  const kT = tira ? tramo(t, tiraEn ?? enCadena + 0.5, 0.3, 'tenso') : 0;
+  return (
+    <>
+      {talla.vueltas > 1 ? (
+        <Pegado src={RECORTES_EXAGERACION.cadena} t={t} en={enCadena + 0.3} padre={padre} x={cuello[0] + 0.02} y={yCadena + 0.16} ancho={talla.ancho * 1.12} rot={5} />
+      ) : null}
+      <Pegado src={RECORTES_EXAGERACION.cadena} t={t} en={enCadena} padre={padre} x={cuello[0]} y={yCadena} ancho={talla.ancho} rot={-4} />
+      <Pegado src={RECORTES_EXAGERACION.lentes} t={t} en={en} padre={padre} x={ojos[0]} y={ojos[1]} ancho={0.52} rot={-5} />
+      {pares > 1 ? (
+        // el segundo par, subido a la frente: no tapa la cara, se suma
+        <Pegado src={RECORTES_EXAGERACION.lentes} t={t} en={en + (talla.vueltas > 1 ? 0.95 : 0.65)} padre={padre} x={ojos[0] + 0.03} y={ojos[1] - 0.2} ancho={0.46} rot={7} />
+      ) : null}
+      {tira && kT > 0 ? (
+        <div style={{ position: 'absolute', left: padre * 0.5, top: padre * (yCadena + 0.36), transform: `translate(-50%, -50%) rotate(-3deg) scale(${mix(1.3, 1, kT)})`, opacity: clamp(kT * 3),
+          whiteSpace: 'nowrap', background: '#efe8d8', color: '#231a12', fontFamily: fuente.maquina, fontSize: Math.max(22, padre * 0.075), padding: '5px 14px 4px',
+          boxShadow: '0 3px 5px rgba(0,0,0,.4)', borderLeft: '5px solid #231a12' }}>{tira}</div>
+      ) : null}
+    </>
   );
 };

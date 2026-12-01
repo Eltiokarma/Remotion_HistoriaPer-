@@ -232,6 +232,135 @@ Las citas van como están en el libro. «Voz» quiere decir que el dato se dice;
 | El Perú ya le debía a Londres en 1826 | voz | los préstamos de 1822 y 1825, contados en el Ep. 2 (expediente del Ep. 2; Q, pp. 136-139) | 136-139 | [Q] |
 | «sus redes de favores» | voz | paráfrasis de «redes de patronazgo» | 127 | [Q] |
 
+## Manuscrito v3, pasada de fe y decisiones cerradas (1 de diciembre de 2026)
+
+Altas que pedían `revision_manuscrito_v3.md` («Lo que hay que sumar a `fuentes.md`») y `revision_manuscrito_v3_fe.md`
+(«Altas para `fuentes.md`»), integradas el 1 de diciembre de 2026 después de las decisiones de Gerson
+(`../DIRECCION_EXPEDIENTE.md` §15: B1 y B2 aprobadas, Vega sin cadena, sorpresa del gato sobre fondo ocre). Lo que ya estaba
+en «Dato por dato» no se repite: donde un dato pasa de la pantalla a la voz, se dice en su fila. Las páginas 59-104 salen de
+`../000-quiroz/diseno/expediente-ep1-colonia.md` y de este archivo, no del libro (la parte 1 no está hoy en el repositorio):
+recotejar cuando vuelva.
+
+### ESC 0 · Gancho (v3, se regraba: B1)
+
+| Dato | Dónde va | Cita o paráfrasis | Página | Marca |
+|---|---|---|---|---|
+| El giro y la pregunta al principio; «en menos de seis años» | voz | las mismas fuentes del A2: nombrado en 1757, llega en noviembre de 1758, sale en 1764, acusado por Holgado y Amat | 59; 84; 88 | [Q] |
+| «Para responder esa pregunta, aquí se abre un expediente.» | voz | no es dato: presenta el corcho (frase del Escribano, M20, aplicada al aprobarse B1) | — | — |
+| `A UNOS 3600 METROS DE ALTURA` | pantalla | igual que la fila de 1757 («a unos 3.600 metros»); cambia la forma, no el dato | 59 | [Q] |
+| Flecha `LO DENUNCIA` (Ulloa a Vega) | pantalla | sin dato nuevo; la cifra sigue en la fila de los 30 000 | 85 y n. 59 | [Q→Ulloa] |
+| Sorpresa del gato (`mascotas/gato-sorpresa.png`, id `cca8aef7-ae2a-4983-a0d3-f1a39a4f89f0`, `gpt_image_2_6`, 2 créditos) sobre **fondo ocre** | imagen | diseño propio; el fondo se cambia por programación (decisión de Gerson, §15) | — | licencia de las salidas [VERIFICAR] |
+| Recortes: reloj de bolsillo y badana de azogue | imagen | reloj: hoja `40555284-d420-4e03-9703-5774c938d512`; badana: por generar (envase del XVIII [VERIFICAR]) | — | — |
+
+### ESC 1, 2, 4, 6 y 7 · imágenes del corcho
+
+Las flechas no traen datos nuevos: cada rótulo sale de `../expediente/reparto.json` con la página que ya está arriba. Imágenes:
+pluma y tintero y sello de lacre (hoja `40555284-…`), bolsa de monedas (hoja `67fd9603-e43f-4bb1-821f-e3861bed1162`), la mula en
+semitono hecha por programación desde `obj-mulas.png`, la llave de caja real (por generar) y, en la ESC 7, el sello `EJECUTADO`
+(Q, p. 113, «apresado y ejecutado»; ya está).
+
+| Dato | Dónde va | Cita o paráfrasis | Página | Marca |
+|---|---|---|---|---|
+| ESC 1 · echó los papeles **antes** de la captura (corrige la ficha `ANTES DE SER CAPTURADO…`) | pantalla | «Antes de ser aprehendido, Ulloa echó por la borda los papeles confidenciales» (ya en la fila de 1744) | 65 | [Q] |
+| ESC 2 · sello `MURIÓ ANTES DE LLEGAR` (Cañete) | pantalla | sin dato nuevo: el rótulo dice antes de qué | 71, n. 25 | [Q] |
+| ESC 7 · `RECLAMO POR LA VÍA LEGAL` (reemplaza a `APELACIÓN · AUDIENCIA DE LIMA`, sin fuente) | pantalla | «al intentar remediar, por medios legales, los abusos cometidos contra los indios» | 112 | [Q] |
+| ESC 7 · `Y CREAR UNA AUDIENCIA EN EL CUZCO` | pantalla | «Asimismo, exigía el establecimiento de una audiencia en el Cuzco» (ya en la fila de sus pedidos) | 113 | [Q] |
+| ESC 7 · «su sucesor» (Escobedo) | voz (ya estaba) | «Jorge Escobedo (1781-1787), un nuevo visitador y superintendente que reemplazó a Areche» | 114 | [Q] |
+| ESC 7 · la ejecución, sin fecha | pantalla | el libro no da el año; no se escribe `1781` | 113 | — |
+
+### ESC 3 · Castelldosrius (B5)
+
+| Dato | Dónde va | Cita o paráfrasis | Página | Marca |
+|---|---|---|---|---|
+| Premio de Castelldosrius: 0,4 millones de pesos al año | acta | cuadro 1.1, columna I, «en base a la riqueza total documentada del virrey» | 124 | [Q] |
+| Los que más amasaron: Castelldosrius, Amat y Pezuela | justifica la exageración | «los virreyes que amasaron las mayores ganancias privadas, gracias a sus funciones oficiales, fueron Castelldosrius, Amat y Junyent, y Pezuela» | 123 | [Q] |
+| El 25 % de 3 millones = unos 750 000 pesos | acta | cálculo nuestro sobre p. 94 | 94 | [INF] |
+| Cadena grande y dos pares de lentes, sobre la silueta | imagen | exageración (§11 y §14), escalada por el premio; Quiroz lo da por responsable con su voz (se asoció y se quedó con el 25 %) y la Corona lo separó del cargo; B5 de Gerson | 94; 95; 123-124 | — |
+| Acta: los campos | imagen | los del reparto; «murió en Lima esperando su apelación» | 94-95 y n. 81 | [Q] |
+| Recortes de lentes y cadena | imagen | hoja `67fd9603-…` | — | — |
+
+### ESC 5 · La mina del rey
+
+| Dato | Dónde va | Cita o paráfrasis | Página | Marca |
+|---|---|---|---|---|
+| `ALCABALA (IMPUESTO A LAS VENTAS)` | pantalla | glosa nuestra; el libro nombra la alcabala entre las «rentas no recabadas» | 122 | [DEF], de memoria [VERIFICAR DLE] |
+| «solo el rey podía comprarlo y repartirlo»; «al fundir la plata» (voz de s05, se regraba) | voz | sin dato nuevo: las filas del monopolio y de la plata piña de la ESC 5 | 59; 84; 92 | [Q] |
+| Cameo del cuervo | imagen | `mascotas/cuervo/` (hoja v2 `f50e10e8-03cb-45f1-b162-19d1b95f8fe6`); el conito de plata piña en semitono desde `obj-plata-pina.png` | — | — |
+
+### ESC 6 · el acta de Ulloa (B6)
+
+| Dato | Dónde va | Cita o paráfrasis | Página | Marca |
+|---|---|---|---|---|
+| «Marino y hombre de ciencia»; gobernador y superintendente, 1758-1764 | acta | «distinguido oficial e ilustrado hombre de ciencia»; «gobernador provincial y superintendente de minas de Huancavelica en el periodo 1758-1764» | 59; 72 | [Q] |
+| Prohibió los regalos de los mineros al gobernador | acta | «Los mineros usualmente daban regalos al gobernador de Huancavelica, además de beneficiarlo con lo que cobraba de derecho por cobijar juegos de cartas en su morada, costumbres que Ulloa rechazó y prohibió.» | 86 | [Q→Ulloa] |
+| A quién enfrentó: Vega, los veedores, Aguirre, Mesía, Holgado, Amat | acta | las filas de la ESC 0 y la ESC 6 | 85-90 | [Q] |
+| Juan José de Aguirre, clérigo; José Gordillo, teniente de veedor | pantalla (ya estaban) | nombres completos del expediente del 21 de noviembre | 86-87 y n. 60 | [Q] |
+| «minaron por completo la autoridad de Ulloa» | acta | «Amat y Holgado procedieron con nuevas investigaciones que minaron por completo la autoridad de Ulloa» | 88 | [Q] |
+| En julio de 1764, la orden de pasar a Cuba y después a Luisiana | acta | «En julio de 1764…» (la orden de ir a Cuba y gobernar Luisiana) | 90 | [Q] |
+| Sentencia de su residencia: no consta | acta | el libro no la da | 88; pp. 83-127 | [INF] por ausencia |
+| Sello `CONTINÚA` | acta | Ulloa y Jorge Juan vuelven en el Ep. 2, ESC 5 (`../002-saqueo-patriota/guion-v4.md`), donde el corrector lo tacha | — | — |
+| `1765 · AMAT PIDE AL CONSEJO CASTIGO PARA ULLOA` | pantalla | reescritura del rótulo; el dato es el de la fila de 1765 | 90 y n. 74 | [Q] |
+| `FIADOR = … CON SUS BIENES` (pizarra) | pantalla | iguala la pizarra con la voz y con la fila de *fiador* | 90; 108 | [DEF] |
+| Ajuste de fila: la voz grabada dice «Si decía la verdad» (sin «Ulloa») | — | igualar el texto de la fila «Si Ulloa decía la verdad…» con la voz | 88; 122 | [INF] |
+
+### ESC 8 · Residencias que no castigaban (v3, se regraba: B2 y B3)
+
+| Dato | Dónde va | Cita o paráfrasis | Página | Marca |
+|---|---|---|---|---|
+| Amat «se vio envuelto en múltiples corruptelas» | voz y acta | «A pesar de sus distinguidos servicios militares en Europa, el virrey Amat se vio envuelto en múltiples corruptelas.» | 106 | [Q] |
+| Los cargos, del fraude a las joyas | voz y acta | «Los muchos cargos presentados contra su gobierno van desde el fraude y la corrupción de alto vuelo a otros de poca monta, como la apropiación de joyas y propiedades.» | 106 | [Q] |
+| Residencia de las más largas | voz | «Su juicio de residencia es uno de los más largos y complicados que se encuentran en los archivos.» (la de 1777, 121 piezas, ya está arriba) | 106 y n. 108 | [Q] |
+| Fiadores por 100 000 | voz y acta | «Antes de su partida, se le exigió fiadores para garantizar la elevada suma de 100.000 pesos con que responder a los juicios que se le siguieron.» | 108 | [Q] |
+| «Nobles y mercaderes de Lima» lo demandaron por más de 750 000 | **pasa a voz** (la fila de arriba la daba solo en pantalla) | «el acaudalado mercader y exoidor marqués de Torre Tagle… el conde del Valle de Oselle y el marqués de Bellavista. Estos y otros particulares demandaron a Amat por más de 750.000 pesos.» «Nobles y mercaderes» es nuestra paráfrasis de esa lista | 108-109 | [Q] |
+| «el libro no dice cómo terminó» | voz | la n. 108 da la residencia (1777, 121 piezas), no la sentencia | 106, n. 108 | [INF] por ausencia |
+| Premio de Amat, 0,3 millones de pesos al año; entre los que más amasaron | acta y exageración (cadena grande, un par) | cuadro 1.1, columna I; la frase de la p. 123 (ver ESC 3) | 124; 123 | [Q] |
+| A quién perjudicó (Ulloa, Alasta, los demandantes) | acta | reparto | 88; 90; 109 | [Q] |
+| Los tres empleados presos, **en la voz** (la fila de los castigos claros los daba en pantalla) | voz | «El intendente Marquez de la Plata descubrió "el fraude y mala versación…" de Marroquín, Sánchez Tagel y García, "inmediatamente los puso presos, les confiscó sus bienes"». La flecha sale de la ficha `INTENDENTES Y SUBDELEGADOS`, no de la Corona | 118, n. 142 | [Q→Márquez de la Plata] |
+| 1786: se derrumba una parte de la mina de Huancavelica | voz («la mina de Huancavelica») y pantalla (`SANTA BÁRBARA`) | «Con respecto al colapso de la mina de Santa Bárbara en 1786…»; Santa Bárbara es la mina de Huancavelica: «la supervisión de la legendaria mina de mercurio de Santa Bárbara […] La mina de Huancavelica» | 118, n. 142; 59 | [Q] |
+| El viejo minero | voz y tarjeta | «un viejo minero aseveró que "desde la entrega [de la mina] del señor [Antonio de] Ulloa, aseguraban todos debía caerse o sentarse aquella parte de la mina [...]"», en la «Demanda seguida por dn. Gregorio Delgado en la residencia del Señor dn. Fernando Marquez de la Plata en Huancavelica a 9 de marzo de 1791» | 118, n. 142 | [Q→un minero] |
+| El derrumbe se dibuja sin personas; el minero va en silueta sin rasgos | imagen | ilustración propia sobre la galería de la ESC 4; el libro dice «colapso» y no da víctimas; persona real sin nombre: sin rostro | 118, n. 142 | — |
+| `SENTARSE: HUNDIRSE` | pantalla | glosa nuestra de la cita | — | [DEF], de memoria [VERIFICAR DLE] |
+| Guirior: `JUEZ: «BUEN VIRREY»`; según Areche, el juez era amigo de sus agentes | flecha y nota | «los sesgados procedimientos judiciales del juez Marquez erraron en concluir que Guirior había sido un buen virrey» (según Areche) | 111-112 | [Q→Areche] |
+| `ULLOA, COMO VIRREY VENAL` (acta de Amat, sin comillas) | pantalla | «virrey venal» son palabras de Quiroz, no una cita de Ulloa | 88 | [Q] |
+| Vega: más de 150 veces el sueldo de un trabajador | acta | 30 000 ÷ 200 | 85 | [INF] |
+| **Vega, sin cadena ni lentes** | imagen | su monto es [Q→Ulloa]; la exageración va solo con la responsabilidad respaldada por el autor (Gerson, §15) | 85 y n. 59 | — |
+| Sellos `SIN PENA REGISTRADA` de Vega, los veedores y Amat | acta | base INF del reparto; no «impune» | 87; 106, n. 108 | [INF] |
+| «Alfonso Quiroz lo dice así» y su medallón | voz e imagen | §14; la cita de la p. 126 no cambia | 126 | [Q] |
+| Recorte de la lupa | imagen | hoja `67fd9603-…` | — | — |
+
+### ESC 10 · Lo que hereda la república
+
+| Dato | Dónde va | Cita o paráfrasis | Página | Marca |
+|---|---|---|---|---|
+| Flecha `deuda` `CRÉDITO PÚBLICO, 1777`, de la élite que prestaba al tesoro, hacia el Ep. 2 | imagen | las filas de 1777 y 1815 de arriba; en `../expediente/reparto.json` desde el 1 de diciembre de 2026 | 115; 119 | [Q] |
+| Pezuela: cadena grande y un par de lentes; sello `DEPUESTO` | imagen | premio de 0,3 millones al año; «venalidad»; entre los que más amasaron | 124; 121; 123 | [Q] |
+| Recorte del pagaré | imagen | por generar | — | — |
+
+### Imágenes del expediente
+
+Corcho (`2a13e416-5fb2-4941-9695-923527dd834f`), chinches (`cae8952c-3809-40de-9331-40e0d0d948b0`), cartulinas y nota
+(`560b63c2-117d-4e87-bf4f-976a7bc113c5`), recortes (`40555284-…`, `67fd9603-…`), gato (`c2238f21-a128-4a2a-a710-18a29f089b81` y la
+sorpresa), cuervo (`f50e10e8-…`). Todos `gpt_image_2_6` vía Higgsfield, generados el 1 de diciembre de 2026
+(`../../laboratorio/muestras/18-expediente/RECURSOS.md`), licencia [VERIFICAR]. Llevan el rótulo `RECREACIÓN` (§14) el
+«Discurso» (ESC 1, 2 y 7), la copia de Areche (ESC 7), las *Noticias secretas* (ESC 10) y la portada reconstruida de la *Nueva
+corónica* si reemplaza al folio (ESC 4). El derrumbe de 1786, por programación (preferido) o con Higgsfield (si es Higgsfield:
+modelo, job, créditos y licencia [VERIFICAR]); la silueta del viejo minero, por programación o en una hoja nueva de Higgsfield
+(2 créditos).
+
+### Lo que dice la literatura de Ulloa y el guion no usa
+
+Lista de la pasada de fe para decidir si algo entra (todo con página; pp. 59-104 del expediente del 21 de noviembre, no
+recotejadas): p. 62 («el más articulado e informado del grupo de reformadores anticorrupción de su época»); p. 65 (choque con
+el presidente Araujo en Quito, 1737); p. 83 y n. 55 (la «Relación de gobierno» de 1763, peor que el «Discurso»); p. 85 («El no
+participar en tal costumbre de cohecho y soborno le trajo, a Ulloa, muchos problemas»); p. 86, n. 60 (carta del 18 de mayo de
+1760 sobre los derrumbes); p. 87 (el cura Villata y el cura Segura); p. 90 (su sucesor, Beranger, «un dependiente del propio
+Amat»); p. 90, n. 73 (Luisiana: huracán y levantamiento); p. 90, n. 75 (Kendall Brown); p. 92 (los «Informes a Carlos III», 1771);
+p. 106 (testigo del deterioro de Huancavelica bajo Superunda); p. 118, n. 142 (lo que «públicamente dijo el señor visitador
+Areche»); p. 120 (la administración del ejército «había sido denunciada por Ulloa»); p. 126 (los escépticos «han dudado o
+ignorado la preciosa información» de Ulloa); p. 242 y n. 2 (González Prada desciende de Ulloa). Bibliografía citada por el libro
+que no está en el repositorio: Whitaker (1935), Molina Martínez (1995), Solano (1999) y Brown (2004): ahí estaría la sentencia de
+su residencia, si existe.
+
 ## Cotejos y límites que afectan al guion
 
 1. **Casi todo lo de Huancavelica es la versión de Ulloa.** Vega, sus 30 000 pesos, los veedores, los estribos, las ventas de mercurio y el soborno de 10 000 pesos salen de su «Relación de gobierno», sus «Informes» y sus cartas, a través de Whitaker. Quiroz le cree y lo dice, pero en la voz va «según Ulloa».
@@ -277,7 +406,11 @@ Revisión A2 (1 de diciembre de 2026): lo que no sale en la voz ni en la pantall
 - ~~Quién nombró a Vega como interino~~: fuera de este corte (A2, 1 dic. 2026). No se dice.
 - ~~Las entradas de cohecho y prevaricato del *Diccionario de autoridades*~~: fuera de este corte (A2, 1 dic. 2026). No se usan.
 - ~~Las definiciones de interino, corregidor, visitador e intendente ([DEF])~~: resueltas por el Escribano el 21 de noviembre de 2026 (interino «mientras no hay titular», corregidor «la autoridad del rey en una provincia», intendente acotado a lo que dice la p. 114). Son glosas de uso, sin cifra ni fecha.
-- La definición de **fiador** que dice la voz en la ESC 6 («el que respondía por Ulloa con sus bienes»): sale de memoria y falta cotejarla con el DLE. **Sale en la voz**: no se quita de la lista.
+- La definición de **fiador** que dice la voz en la ESC 6 («el que respondía por Ulloa con sus bienes»): sale de memoria y falta cotejarla con el DLE. **Sale en la voz**: no se quita de la lista. El sentido lo respalda el uso del libro: la p. 108 usa *fiadores* «para garantizar la elevada suma de 100.000 pesos con que responder a los juicios» (pasada de fe, 1 de diciembre de 2026); sigue abierto solo el DLE.
+- Glosas de memoria en pantalla (v3): `SENTARSE: HUNDIRSE`, `ALCABALA (IMPUESTO A LAS VENTAS)`, `DESABRIMIENTO: DISGUSTO`. Por confirmar en el DLE.
+- Licencia de las salidas de Higgsfield del expediente (corcho, piezas, gato, cuervo, medallones y, si se usa, el clip del derrumbe) y la CC BY-SA de las fotos de Castelldosrius y Guirior.
+- Recotejar con el libro las pp. 59-104 que usa el acta de Ulloa (hoy vienen del expediente y de este archivo).
+- ~~Que Santa Bárbara es la mina de Huancavelica~~: cerrado en la pasada de fe con Q, p. 59.
 
 ## Animatic A1 (29 de noviembre de 2026)
 

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "fecha": "2026-12-01",
   "que_es": "El reparto del expediente de la serie (DIRECCION_EXPEDIENTE.md §10, paso 2): quién aparece en el corcho de los Ep. 1 a 4, qué hizo, cuánto, a quién perjudicó y qué le pasó, y todas sus relaciones clasificadas por tipo de flecha. Sale de los guiones y de sus fuentes.md; ningún dato va sin página. Lo que falta va en «pendiente».",
   "fuentes_base": {
@@ -12,22 +12,22 @@
     "ep1": {
       "titulo": "La plata y el mercurio",
       "carpeta": "005-la-plata-y-el-mercurio",
-      "guion": "guion.md"
+      "guion": "guion-v3.md"
     },
     "ep2": {
       "titulo": "Saqueo patriota",
       "carpeta": "002-saqueo-patriota",
-      "guion": "guion-v3.md"
+      "guion": "guion-v4.md"
     },
     "ep3": {
       "titulo": "La deuda defraudada",
       "carpeta": "003-la-deuda-defraudada",
-      "guion": "guion-v2.md"
+      "guion": "guion-v3.md"
     },
     "ep4": {
       "titulo": "El lavado",
       "carpeta": "004-el-lavado",
-      "guion": "guion.md"
+      "guion": "guion-v2.md"
     }
   },
   "convenciones": {
@@ -68,6 +68,25 @@
       "favor": "de quien pide o hace el trato preferente a quien lo recibe o lo concede (propuesto)",
       "golpe": "de quien depone o se alza a quien es depuesto (propuesto)",
       "antecedente": "del papel o la persona que se toma como guía a quien la toma (propuesto)"
+    },
+    "estado_flecha": {
+      "no_paso": "se dibuja punteada: algo que no pasó (el soborno que Ulloa se negó a pagar)",
+      "tachada": "se dibuja tachada: algo que se deshizo o el castigo que faltó",
+      "acusada": "trazo entero de su tipo (la de dinero, roja), «?» grande del corrector sobre la punta y la segunda línea «SEGÚN LA ACUSACIÓN»: una acusación que el libro no da por probada. Aprobada por Gerson como convención de la serie (DIRECCION_EXPEDIENTE §15, 2026-12-01)."
+    },
+    "acta": {
+      "cerrada": "el acta se completa en ese episodio y lleva el sello de su «que_le_paso»",
+      "continua": "el acta no se completa en ese episodio y lleva el sello CONTINÚA (§14, D3-D4): su hilo sigue en un episodio posterior de la persona (o después del Ep. 4). No es un valor de «que_le_paso», que es el cierre del hilo; se anota por episodio en «actas»."
+    },
+    "exageracion": {
+      "que_es": "cadena de oro y lentes oscuros (§11 y §14) sobre quien la fuente da por responsable de robar mucho; crece con el monto que da la fuente, y la sospecha no sube de talla. Nunca sobre colectivos ni denunciantes; Vega queda sin cadena porque su monto es la versión de Ulloa (§15).",
+      "cadena": [
+        "chica",
+        "mediana",
+        "grande"
+      ],
+      "lentes": "1 o 2 pares",
+      "vara": "grande: cientos de miles de pesos al año (virreyes del cuadro 1.1) o el monto mayor de un episodio; mediana: una suma total de cientos de miles o un monto intermedio con responsabilidad respaldada (La Fuente, Tristán, Torrico); chica: responsabilidad respaldada sin cifra o con un monto menor (Quirós, los comisionados, Saco, Rivas, Echenique en el Ep. 3)."
     }
   },
   "tipos_propuestos": {},
@@ -91,7 +110,7 @@
         "ep2"
       ],
       "papel": "denunciante",
-      "que_hizo": "Escribió con Jorge Juan el «Discurso» secreto de 1749 («Empieza el abuso del Perú desde aquellos que debieran corregirlo») y en Huancavelica denunció a Vega y encarceló a los veedores en octubre de 1760.",
+      "que_hizo": "Escribió con Jorge Juan el «Discurso» secreto de 1749 («Empieza el abuso del Perú desde aquellos que debieran corregirlo») y en Huancavelica denunció a Vega y encarceló a los veedores en octubre de 1760. Según él mismo, rechazó y prohibió los regalos que los mineros daban al gobernador (p. 86).",
       "cuanto": null,
       "a_quien_perjudico": [],
       "denunciado_por": [
@@ -100,7 +119,7 @@
       ],
       "que_le_paso": "sin_dato",
       "que_le_paso_base": "Q",
-      "que_le_paso_nota": "Lo acusaron «de haber cometido los mismos delitos de corrupción que él había denunciado» y dejó el Perú en 1764; el libro no da la sentencia de su residencia. El guion no lo pone en ninguna columna (Ep. 1, ESC 8).",
+      "que_le_paso_nota": "Lo acusaron «de haber cometido los mismos delitos de corrupción que él había denunciado» y dejó el Perú en 1764; el libro no da la sentencia de su residencia. El guion no lo pone en ninguna columna (Ep. 1, ESC 8). En julio de 1764 lo mandaron a Cuba y después a gobernar Luisiana (p. 90). Su acta lleva el sello CONTINÚA en el Ep. 1 y se cierra en el Ep. 2, con las Noticias secretas.",
       "fuentes": [
         "Q, p. 59",
         "Q, p. 60",
@@ -109,7 +128,8 @@
         "Q, p. 84",
         "Q, p. 87",
         "Q, p. 88",
-        "Q, p. 90 y n. 74"
+        "Q, p. 90 y n. 74",
+        "Q, p. 86"
       ],
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
@@ -118,9 +138,17 @@
         "nota": "Redibujo con Higgsfield (2026-12-01) del óleo de Andrés Cortés y Aguilar, hacia 1856 (póstumo), dominio público (Commons). Cotejado: peluca, cara larga, casaca bordada."
       },
       "pendiente": [
-        "[VERIFICAR] retrato o grabado de dominio público (Commons, Museo Naval de Madrid) para pasar de silueta a foto.",
-        "[VERIFICAR] la sentencia de su residencia: el libro no la da (Whitaker 1935, 1941; Molina Martínez 1995)."
-      ]
+        "[VERIFICAR] la sentencia de su residencia: el libro no la da (Whitaker 1935, 1941; Molina Martínez 1995).",
+        "[VERIFICAR] licencia de las salidas de Higgsfield para su medallón."
+      ],
+      "perjudicados_por_sus_enemigos": [
+        "ulloa",
+        "alasta"
+      ],
+      "actas": {
+        "ep1": "continua",
+        "ep2": "cerrada"
+      }
     },
     {
       "id": "jorge_juan",
@@ -187,7 +215,7 @@
       ],
       "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "INF",
-      "que_le_paso_nota": "Ulloa logró «una orden para evacuar a Vega de Huancavelica» (p. 87); el libro no registra ninguna pena. En pantalla: «SIN PENA REGISTRADA EN EL LIBRO» (Ep. 1, ESC 8).",
+      "que_le_paso_nota": "Ulloa logró «una orden para evacuar a Vega de Huancavelica» (p. 87); el libro no registra ninguna pena. En pantalla: «SIN PENA REGISTRADA EN EL LIBRO» (Ep. 1, ESC 8). Sin cadena ni lentes: su monto es la versión de Ulloa, y la exageración va solo con la responsabilidad respaldada por el autor (Gerson, DIRECCION_EXPEDIENTE §15, 2026-12-01).",
       "fuentes": [
         "Q, p. 84",
         "Q, p. 85 y n. 59",
@@ -201,7 +229,10 @@
       },
       "pendiente": [
         "[VERIFICAR] quién lo nombró interino (el libro no lo dice; no se usa)."
-      ]
+      ],
+      "actas": {
+        "ep1": "cerrada"
+      }
     },
     {
       "id": "veedores_huancavelica",
@@ -479,9 +510,9 @@
         "ep1"
       ],
       "papel": "investigado",
-      "que_hizo": "Según Ulloa, se enfureció porque Ulloa no le pagó el soborno «acostumbrado» de 10 000 pesos del puesto de gobernador; con Holgado lo acusó, y en venganza apresó a su fiador Alasta.",
+      "que_hizo": "Según Quiroz, «se vio envuelto en múltiples corruptelas», del fraude de alto vuelo a la apropiación de joyas y propiedades (p. 106). Según Ulloa, se enfureció porque Ulloa no le pagó el soborno «acostumbrado» de 10 000 pesos del puesto de gobernador; con Holgado lo acusó, y en venganza apresó a su fiador Alasta.",
       "cuanto": {
-        "monto": "10 000 pesos de soborno «acostumbrado» para el virrey, según Ulloa; demandas de particulares por más de 750 000 pesos",
+        "monto": "premio estimado de 0,3 millones de pesos al año (cuadro 1.1, p. 124), entre los tres virreyes que más amasaron (p. 123); 10 000 pesos de soborno «acostumbrado» para el virrey, según Ulloa; demandas de particulares por más de 750 000 pesos",
         "equivalencia": null
       },
       "a_quien_perjudico": [
@@ -495,13 +526,18 @@
       ],
       "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "INF",
-      "que_le_paso_nota": "Su residencia de 1777 tiene 121 piezas y el libro no da su sentencia. En pantalla: «SENTENCIA: NO REGISTRADA EN EL LIBRO» (Ep. 1, ESC 8).",
+      "que_le_paso_nota": "Antes de irse le exigieron fiadores por 100 000 pesos para responder a los juicios (p. 108). Su residencia de 1777, «uno de los más largos y complicados» juicios de los archivos, tiene 121 piezas y el libro no da su sentencia (p. 106 y n. 108). En pantalla: «SENTENCIA: NO CONSTA EN EL LIBRO» (Ep. 1, ESC 8).",
       "fuentes": [
         "Q, p. 87",
         "Q, p. 88 y n. 68",
         "Q, p. 90 y n. 74",
         "Q, p. 106, n. 108",
-        "Q, p. 109"
+        "Q, p. 109",
+        "Q, p. 106",
+        "Q, p. 108",
+        "Q, pp. 108-109",
+        "Q, p. 123",
+        "Q, p. 124"
       ],
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
@@ -512,7 +548,17 @@
       "pendiente": [
         "[VERIFICAR] una reproducción con licencia clara del retrato de Aguilar (1769).",
         "[VERIFICAR] la sentencia de su residencia (el libro no la da)."
-      ]
+      ],
+      "exageracion": {
+        "ep1": {
+          "cadena": "grande",
+          "lentes": 1,
+          "base": "premio de 0,3 millones al año (cuadro 1.1, p. 124); entre los que más amasaron (p. 123); «múltiples corruptelas» (p. 106)."
+        }
+      },
+      "actas": {
+        "ep1": "cerrada"
+      }
     },
     {
       "id": "alasta",
@@ -596,7 +642,7 @@
       "que_hizo": "Llegó «fuertemente endeudado»; se asoció con comerciantes peninsulares que metían contrabando en barcos franceses y se quedó con el 25 %.",
       "cuanto": {
         "monto": "25 % de unos 3 millones de pesos en mercancía de tres barcos franceses",
-        "equivalencia": null
+        "equivalencia": "unos 750 000 pesos (25 % de 3 millones; cálculo nuestro); premio estimado de 0,4 millones de pesos al año (cuadro 1.1, p. 124), el más alto del episodio"
       },
       "a_quien_perjudico": [
         "corona"
@@ -610,7 +656,9 @@
       "que_le_paso_nota": "Separado del cargo en 1709, «una sanción con escasos precedentes»; murió en Lima en 1710 esperando su apelación; su residencia de 1717 «no sancionó pena seria a sus herederos».",
       "fuentes": [
         "Q, p. 94",
-        "Q, p. 95 y n. 81"
+        "Q, p. 95 y n. 81",
+        "Q, p. 123",
+        "Q, p. 124"
       ],
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
@@ -620,7 +668,17 @@
       },
       "pendiente": [
         "[VERIFICAR] retrato de dominio público para su foto."
-      ]
+      ],
+      "exageracion": {
+        "ep1": {
+          "cadena": "grande",
+          "lentes": 2,
+          "base": "premio de 0,4 millones al año (cuadro 1.1, p. 124); entre «los virreyes que amasaron las mayores ganancias privadas» (p. 123); se quedó con el 25 % (p. 94). Sobre su silueta (B5)."
+        }
+      },
+      "actas": {
+        "ep1": "cerrada"
+      }
     },
     {
       "id": "socios_castelldosrius",
@@ -749,7 +807,7 @@
       "denunciado_por": [],
       "que_le_paso": "murio_antes",
       "que_le_paso_base": "Q",
-      "que_le_paso_nota": "«falleció antes de llegar a Lima».",
+      "que_le_paso_nota": "«falleció antes de llegar a Lima». En pantalla, el sello dice «MURIÓ ANTES DE LLEGAR».",
       "fuentes": [
         "Q, p. 71 y n. 25"
       ],
@@ -1297,7 +1355,7 @@
       "denunciado_por": [],
       "que_le_paso": "absuelto",
       "que_le_paso_base": "Q",
-      "que_le_paso_nota": "Solo en pantalla, entre los virreyes que perdieron el cargo sin pena por corrupción (Ep. 1, ESC 8).",
+      "que_le_paso_nota": "Solo en pantalla, entre los virreyes que perdieron el cargo sin pena por corrupción (Ep. 1, ESC 8). Según Areche, los procedimientos del juez fueron «sesgados» y el juez era amigo de los agentes del virrey (pp. 111-112): nota chica en el respiro.",
       "fuentes": [
         "Q, p. 111",
         "Q, p. 112"
@@ -1332,10 +1390,12 @@
       "denunciado_por": [],
       "que_le_paso": "sin_dato",
       "que_le_paso_base": "Q",
-      "que_le_paso_nota": "Depuesto en 1821 por La Serna en «quizás… el primer golpe militar moderno en el Perú»: golpe, no juicio; el libro no registra pena por corrupción (Ep. 1, ESC 8).",
+      "que_le_paso_nota": "Depuesto en 1821 por La Serna en «quizás… el primer golpe militar moderno en el Perú»: golpe, no juicio; el libro no registra pena por corrupción (Ep. 1, ESC 8). En pantalla, el sello dice «DEPUESTO» (golpe, no juicio); el valor sigue «sin_dato».",
       "fuentes": [
         "Q, p. 120",
-        "Q, p. 121"
+        "Q, p. 121",
+        "Q, p. 123",
+        "Q, p. 124"
       ],
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-pezuela.png",
@@ -1345,7 +1405,14 @@
       },
       "pendiente": [
         "[VERIFICAR] retrato de dominio público para su foto."
-      ]
+      ],
+      "exageracion": {
+        "ep1": {
+          "cadena": "grande",
+          "lentes": 1,
+          "base": "premio de 0,3 millones al año (cuadro 1.1, p. 124); «venalidad» (p. 121); entre los que más amasaron (p. 123)."
+        }
+      }
     },
     {
       "id": "la_serna",
@@ -1496,7 +1563,10 @@
       "pendiente": [
         "[VERIFICAR] el parecido: el retrato de Commons es póstumo (1876).",
         "[VERIFICAR] cotejar el medallón con la copia local (falta bajarla)."
-      ]
+      ],
+      "actas": {
+        "ep2": "cerrada"
+      }
     },
     {
       "id": "vecinos_lima",
@@ -1680,7 +1750,7 @@
       "colectivo": false,
       "cargos": [
         {
-          "cargo": "capitán (Sayán)",
+          "cargo": "comandante militar y teniente gobernador de Sayán, en la provincia de Chancay",
           "anos": "octubre de 1821"
         }
       ],
@@ -1696,7 +1766,8 @@
       "que_le_paso_base": "Q",
       "que_le_paso_nota": "Solo en pantalla (Ep. 2, ESC 2).",
       "fuentes": [
-        "Q, p. 132 y n. 8"
+        "Q, p. 132 y n. 8",
+        "Q, p. 132"
       ],
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-delgado.png",
@@ -1705,7 +1776,7 @@
         "nota": "Silueta propia (Higgsfield): capitán de 1821 con chacó. Sin retrato conocido."
       },
       "pendiente": [
-        "[VERIFICAR] de qué lo acusaban y qué pasó con él (Q, p. 132, n. 8)."
+        "[VERIFICAR] de qué lo acusaban y qué pasó con él (Q, p. 132, n. 8). El cargo ya está en Q, p. 132."
       ]
     },
     {
@@ -1738,10 +1809,11 @@
       ],
       "que_le_paso": "ascendido",
       "que_le_paso_base": "Q",
-      "que_le_paso_nota": "No castigado: «un Congreso servil recompensó a Bolívar en 1826 con más de un millón de pesos» «bajo condiciones de extrema penuria fiscal» (p. 133).",
+      "que_le_paso_nota": "No castigado: «un Congreso servil recompensó a Bolívar en 1826 con más de un millón de pesos» «bajo condiciones de extrema penuria fiscal» (p. 133). Sin cadena ni lentes: el millón fue una recompensa del Congreso, no un robo (Gerson, §15). Su acta lleva CONTINÚA EN EL EP. 4: el Perú pagó en 1853 lo que le debía (p. 176).",
       "fuentes": [
         "Q, p. 133",
-        "Q, p. 134"
+        "Q, p. 134",
+        "Q, p. 176"
       ],
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
@@ -1751,7 +1823,10 @@
       },
       "pendiente": [
         "[VERIFICAR] cotejar el medallón con el retrato de Gil de Castro (copia local no bajada)."
-      ]
+      ],
+      "actas": {
+        "ep2": "continua"
+      }
     },
     {
       "id": "sanchez_carrion",
@@ -2040,7 +2115,10 @@
         "retrato_dp": null,
         "nota": "La silueta civil con chistera queda solo para él. Sin retrato conocido."
       },
-      "pendiente": []
+      "pendiente": [],
+      "actas": {
+        "ep2": "cerrada"
+      }
     },
     {
       "id": "robertson",
@@ -2238,7 +2316,7 @@
       ],
       "que_le_paso": "ascendido",
       "que_le_paso_base": "Q",
-      "que_le_paso_nota": "Destituido de la vicepresidencia en 1831, acusado de conspiración y peculado (p. 153); volvió y llegó a ministro de Hacienda en 1843 (p. 158) y a mariscal y ministro de Echenique (p. 174). Sello propuesto: «DESTITUIDO → MINISTRO».",
+      "que_le_paso_nota": "Destituido de la vicepresidencia en 1831, acusado de conspiración y peculado (p. 153); volvió y llegó a ministro de Hacienda en 1843 (p. 158) y a mariscal y ministro de Echenique (p. 174). Sello propuesto: «DESTITUIDO → MINISTRO». Sello CONTINÚA en el Ep. 2 (vuelve en el Ep. 3, p. 174). Sin cadena en el Ep. 2 hasta el 2026-12-01; desde entonces, mediana.",
       "fuentes": [
         "Q, p. 138, n. 27",
         "Q, pp. 142-143 y n. 36",
@@ -2257,7 +2335,23 @@
         "[VERIFICAR] el medallón tiene la edad de su foto de vejez; para 1823-1831 conviene el retrato de Drexel (hacia 1825).",
         "[VERIFICAR] su cargo en enero de 1852 (Q, p. 174: ministro de Guerra «en algún momento»).",
         "[VERIFICAR] la definición de «peculado» que dice la voz del Ep. 2, contra el DLE."
-      ]
+      ],
+      "exageracion": {
+        "ep2": {
+          "cadena": "mediana",
+          "lentes": 1,
+          "base": "«desvió fondos públicos hasta amasar una fortuna de al menos 200.000 pesos» (Q, pp. 142-143, n. 36); decidido por Gerson (§15)."
+        },
+        "ep3": {
+          "cadena": "mediana",
+          "lentes": 1,
+          "base": "82 500 en vales (n. 121) y «una participación probada en lo cobrado ilícitamente con la consolidación» (p. 174). Nivel 2."
+        }
+      },
+      "actas": {
+        "ep2": "continua",
+        "ep3": "cerrada"
+      }
     },
     {
       "id": "olmedo_paredes",
@@ -2675,8 +2769,8 @@
       "denunciado_por": [
         "vidal"
       ],
-      "que_le_paso": "sin_dato",
-      "que_le_paso_base": "Q",
+      "que_le_paso": "sin_pena_registrada",
+      "que_le_paso_base": "INF",
       "que_le_paso_nota": "El contrato se rescindió en 1841, pero Quirós, Allier & Co. siguió en el negocio del guano (pp. 165, 167). La voz no dice su nombre para no confundirlo con Quiroz.",
       "fuentes": [
         "Q, p. 154, n. 69",
@@ -2691,7 +2785,17 @@
       },
       "pendiente": [
         "[VERIFICAR] el precio de Pickett («diez dólares la tonelada», p. 165) contra las 9 libras por tonelada de V (n. 33); no sale en pantalla."
-      ]
+      ],
+      "exageracion": {
+        "ep2": {
+          "cadena": "chica",
+          "lentes": 1,
+          "base": "«extremadamente rentable contrato monopólico» y «Fuentes independientes dan fe del pago de sobornos a las más altas autoridades para así conseguir estos contratos» (Q, p. 165). Sin cifra: sobre su ficha sin foto."
+        }
+      },
+      "actas": {
+        "ep2": "cerrada"
+      }
     },
     {
       "id": "socios_franceses_guano",
@@ -2944,7 +3048,7 @@
       ],
       "que_le_paso": "impune",
       "que_le_paso_base": "Q",
-      "que_le_paso_nota": "Una comisión especial de 1856, del segundo gobierno de Castilla, la investigó y la dejó «sin castigo» (p. 168). En 1846 el gobierno ordenó investigar sus comisiones (p. 168).",
+      "que_le_paso_nota": "Una comisión especial de 1856, del segundo gobierno de Castilla, la investigó y la dejó «sin castigo» (p. 168). En 1846 el gobierno ordenó investigar sus comisiones (p. 168). Su clip dice CONTINÚA EN EL EP. 4 (prórroga de 1853, p. 168): no aparece en el Ep. 3.",
       "fuentes": [
         "Q, p. 142, n. 33",
         "Q, p. 167 y n. 105",
@@ -2956,7 +3060,10 @@
         "retrato_dp": null,
         "nota": "Ficha ocre de la casa, sin cara."
       },
-      "pendiente": []
+      "pendiente": [],
+      "actas": {
+        "ep2": "continua"
+      }
     },
     {
       "id": "montane",
@@ -3049,7 +3156,8 @@
         }
       ],
       "episodios": [
-        "ep2"
+        "ep2",
+        "ep4"
       ],
       "papel": "investigado",
       "que_hizo": "Con Barreda eligió a Murrieta, de «dudoso prestigio», en un contrato que incluía un «premio» no revelado para los comisionados; cobraron la comisión en bonos nuevos y más que duplicaron su ganancia.",
@@ -3068,7 +3176,8 @@
       "que_le_paso_nota": "«creciente sospecha», sin sanción registrada (p. 179). Libro mayor del Ep. 2: «OSMA, BARREDA Y RIVERO · «CRECIENTE SOSPECHA», SIN SANCIÓN».",
       "fuentes": [
         "Q, p. 178",
-        "Q, p. 179 y n. 138"
+        "Q, p. 179 y n. 138",
+        "Q, n. 141"
       ],
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-osma.png",
@@ -3076,7 +3185,17 @@
         "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Joaquin_Jose_de_Osma.jpg",
         "nota": "Redibujo con Higgsfield (2026-12-01) de una ilustración anónima del siglo XIX (BNP), dominio público. Lo muestra mayor que en 1848-1849 (tenía unos 36). [VERIFICAR] que sea el mismo Joaquín José de Osma (1812-1896, diplomático) que el comisionado de Q."
       },
-      "pendiente": []
+      "pendiente": [],
+      "exageracion": {
+        "ep2": {
+          "cadena": "chica",
+          "lentes": 1,
+          "base": "el contrato con Murrieta «incluía un \"premio\" no revelado para los comisionados peruanos» y su comisión en bonos tuvo un beneficio que «más que duplicaron» (Q, p. 179). Sin cifra: sobre el collage de los comisionados."
+        }
+      },
+      "actas": {
+        "ep2": "cerrada"
+      }
     },
     {
       "id": "barreda",
@@ -3117,7 +3236,17 @@
         "retrato_dp": null,
         "nota": "Silueta propia (Higgsfield): comisionado y comerciante de 1848. Sin retrato de dominio público hallado."
       },
-      "pendiente": []
+      "pendiente": [],
+      "exageracion": {
+        "ep2": {
+          "cadena": "chica",
+          "lentes": 1,
+          "base": "el contrato con Murrieta «incluía un \"premio\" no revelado para los comisionados peruanos» y su comisión en bonos tuvo un beneficio que «más que duplicaron» (Q, p. 179). Sin cifra: sobre el collage de los comisionados."
+        }
+      },
+      "actas": {
+        "ep2": "cerrada"
+      }
     },
     {
       "id": "rivero",
@@ -3203,6 +3332,10 @@
         {
           "cargo": "militar de la independencia, recompensado con la hacienda Ocucaje",
           "anos": "década de 1820"
+        },
+        {
+          "cargo": "presidente del Perú (ganó la elección del 9 de junio de 1827)",
+          "anos": "desde 1827"
         }
       ],
       "episodios": [
@@ -3217,7 +3350,8 @@
       "que_le_paso_base": "Q",
       "que_le_paso_nota": "La excepción del Ep. 2: su acta lleva sello ocre, no rojo.",
       "fuentes": [
-        "Q, p. 146, n. 48"
+        "Q, p. 146, n. 48",
+        "Q, p. 146"
       ],
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-mar.png",
@@ -3226,8 +3360,11 @@
         "nota": "Redibujo con Higgsfield (2026-12-01) de un óleo del siglo XIX (Real Felipe, Callao); la foto de Commons está bajo CC BY-SA 3.0 [VERIFICAR licencia]. Cotejado."
       },
       "pendiente": [
-        "[VERIFICAR] retrato de dominio público y su licencia (002 guion-v3, pendientes)."
-      ]
+        "[VERIFICAR] licencia de la foto del óleo (CC BY-SA 3.0) y de las salidas de Higgsfield para su medallón."
+      ],
+      "actas": {
+        "ep2": "cerrada"
+      }
     },
     {
       "id": "echenique",
@@ -3267,7 +3404,7 @@
       ],
       "que_le_paso": "impune",
       "que_le_paso_base": "Q",
-      "que_le_paso_nota": "Huyó del país antes de los juicios (p. 183); conspiró desde el exilio, volvió en 1861, fue elegido diputado en 1862 y logró la restitución de sus propiedades y salarios (p. 205). «No sabemos de ninguna condena» (Ep. 4, ESC 6).",
+      "que_le_paso_nota": "Huyó del país antes de los juicios (p. 183); conspiró desde el exilio, volvió en 1861, fue elegido diputado en 1862 y logró la restitución de sus propiedades y salarios (p. 205). «No sabemos de ninguna condena» (Ep. 4, ESC 6). Su acta lleva CONTINÚA en los Ep. 2, 3 y 4: su hilo sigue en el cap. 3 de Quiroz (pp. 200 y 205).",
       "fuentes": [
         "Q, pp. 131-132",
         "Q, p. 168",
@@ -3288,7 +3425,24 @@
       "pendiente": [
         "[VERIFICAR] la fecha de su caída (comienzos de 1855, de memoria; la voz dice solo el año).",
         "[VERIFICAR] su nombre completo, cotejado solo con Q, pp. 171 y 174."
-      ]
+      ],
+      "actas": {
+        "ep2": "continua",
+        "ep3": "continua",
+        "ep4": "continua"
+      },
+      "exageracion": {
+        "ep3": {
+          "cadena": "chica",
+          "lentes": 1,
+          "base": "13 800 oficiales (n. 126); con sus ministros «encabezaban obscuros intereses» (p. 174). Los «hasta dos millones» son sospecha (n. 126): no suben el nivel."
+        },
+        "ep4": {
+          "cadena": "grande",
+          "lentes": 2,
+          "base": "su gobierno, entre los más corruptos del periodo (p. 189); 65 % del gasto (cuadro A.7, p. 551); se sospechaba que recibió hasta dos millones (n. 126)."
+        }
+      }
     },
     {
       "id": "acreedores_originales",
@@ -3445,7 +3599,7 @@
       ],
       "que_le_paso": "sin_dato",
       "que_le_paso_base": "Q",
-      "que_le_paso_nota": "El libro no dice que la juzgaran. Si el papel debe ser «perjudicada» (cobró una parte mínima) o «investigada», lo decide Gerson.",
+      "que_le_paso_nota": "El libro no dice que la juzgaran. Si el papel debe ser «perjudicada» (cobró una parte mínima) o «investigada», lo decide Gerson. Su acta lleva CONTINÚA en el Ep. 3 (no SIN PENA REGISTRADA): el libro no registra pena y el Ep. 4 vuelve a su caso.",
       "fuentes": [
         "Q, p. 171 y n. 112-113"
       ],
@@ -3455,7 +3609,10 @@
         "retrato_dp": null,
         "nota": "Silueta sin rasgos: no se conoce retrato."
       },
-      "pendiente": []
+      "pendiente": [],
+      "actas": {
+        "ep3": "continua"
+      }
     },
     {
       "id": "personas_esclavizadas",
@@ -3561,7 +3718,7 @@
       "denunciado_por": [],
       "que_le_paso": "ascendido",
       "que_le_paso_base": "Q",
-      "que_le_paso_nota": "El gobierno lo apresó por denunciar (p. 172); encabezó la revolución y llegó a ministro de Hacienda (p. 181). Después perdió: dejó el gabinete bajo presión (p. 186), fracasó como candidato en 1858 y murió en 1867 (p. 187). Sello propuesto: «PRESO → MINISTRO → FUERA».",
+      "que_le_paso_nota": "Sello ASCENDIDO (Gerson, E1, 2026-12-01), con su base chica «DE PRESO A MINISTRO · Q, PP. 172 Y 181», sobre dos hechos con página: «Previsiblemente, Elías fue apresado a poco de la publicación de sus cartas» (p. 172) y «el nuevo gobierno dirigido por Castilla y su ministro de Hacienda, el mismo Elías» (p. 181). El libro no usa la palabra «ascenso»: el sello es una clasificación nuestra. Lo que el acta no esconde: dejó el gabinete bajo presión (p. 186), fracasó como candidato en 1858 y murió en 1867 (p. 187). El acta se cierra en el Ep. 4.",
       "fuentes": [
         "Q, p. 162",
         "Q, p. 170",
@@ -3570,7 +3727,8 @@
         "Q, p. 181",
         "Q, p. 182",
         "Q, p. 186",
-        "Q, p. 187"
+        "Q, p. 187",
+        "Q, p. 172"
       ],
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
@@ -3581,7 +3739,10 @@
       "pendiente": [
         "[VERIFICAR] la etiqueta de EE. UU. del retrato de Commons.",
         "[VERIFICAR] los años de la revolución y la guerra civil (Q no los da)."
-      ]
+      ],
+      "actas": {
+        "ep4": "cerrada"
+      }
     },
     {
       "id": "torrico",
@@ -3589,8 +3750,8 @@
       "colectivo": false,
       "cargos": [
         {
-          "cargo": "ministro de Guerra de Echenique («cabecilla de los consolidados», pie de la fig. 3)",
-          "anos": "1852"
+          "cargo": "premier y luego ministro de Guerra de Echenique («cabecilla de los consolidados», pie de la fig. 3)",
+          "anos": "1851–1854"
         },
         {
           "cargo": "ministro plenipotenciario en París, nombrado por Pezet",
@@ -3622,7 +3783,8 @@
         "Q, p. 175",
         "Q, p. 176",
         "Q, p. 183",
-        "Q, p. 200"
+        "Q, p. 200",
+        "Q, fig. 3 (pie)"
       ],
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-torrico.png",
@@ -3632,7 +3794,23 @@
       },
       "pendiente": [
         "[VERIFICAR] su nombre completo, cotejado solo con Q, pp. 171 y 174."
-      ]
+      ],
+      "exageracion": {
+        "ep3": {
+          "cadena": "mediana",
+          "lentes": 1,
+          "base": "23 100 en vales oficiales y «una participación mucho mayor» (n. 120); «acumuló un cuantioso fondo privado con lo obtenido ilegalmente con la consolidación» (p. 174). Nivel 2, no 3: la talla sigue al monto que da la fuente (Gerson, §15)."
+        },
+        "ep4": {
+          "cadena": "mediana",
+          "lentes": 1,
+          "base": "«un cuantioso fondo privado» (p. 174); «fortuna mal habida» (p. 200); el libro no le da un monto mayor que a Echenique."
+        }
+      },
+      "actas": {
+        "ep3": "continua",
+        "ep4": "continua"
+      }
     },
     {
       "id": "mendiburu",
@@ -3666,16 +3844,20 @@
       "a_quien_perjudico": [
         "estado"
       ],
-      "denunciado_por": [],
+      "denunciado_por": [
+        "osma"
+      ],
       "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "INF",
-      "que_le_paso_nota": "Huyó del país antes de los juicios (p. 183); hacia 1860 estaba entre los amigos de Echenique en el Congreso (n. 36, p. 205). «No sabemos de ninguna condena» (Ep. 4, ESC 6). En 1871 acusó a Osma y Barreda (n. 138).",
+      "que_le_paso_nota": "Huyó del país antes de los juicios (p. 183); hacia 1860 estaba entre los amigos de Echenique en el Congreso (n. 36, p. 205). «No sabemos de ninguna condena» (Ep. 4, ESC 6). En 1871 acusó a Osma y Barreda (n. 138). Su acta se cierra en el Ep. 4: en el cap. 3 solo vuelve como precedente (p. 196).",
       "fuentes": [
         "Q, n. 121",
         "Q, p. 179 y n. 139",
         "Q, p. 180",
         "Q, p. 183",
-        "Q, p. 205, n. 36"
+        "Q, p. 205, n. 36",
+        "Q, n. 141",
+        "Q, p. 196"
       ],
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-mendiburu.png",
@@ -3686,7 +3868,10 @@
       "pendiente": [
         "[VERIFICAR] la licencia del retrato fuera de EE. UU. y si conviene un retrato de 1879 para hechos de 1852.",
         "[VERIFICAR] la fecha exacta de su llegada a Londres (la voz dice «al año siguiente», 1853)."
-      ]
+      ],
+      "actas": {
+        "ep4": "cerrada"
+      }
     },
     {
       "id": "coz",
@@ -3724,7 +3909,14 @@
         "retrato_dp": null,
         "nota": "La silueta de coronel con quepí queda solo para él. Sin retrato conocido."
       },
-      "pendiente": []
+      "pendiente": [],
+      "exageracion": {
+        "ep3": {
+          "cadena": "grande",
+          "lentes": 2,
+          "base": "731 200 en vales, el 5.º monto más grande (n. 122); «figuras satélites» de los tratos (p. 175). Nivel 3."
+        }
+      }
     },
     {
       "id": "rivas",
@@ -3763,7 +3955,14 @@
         "retrato_dp": null,
         "nota": "Silueta propia (programación): el coronel con quepí, volteado. Sin retrato conocido."
       },
-      "pendiente": []
+      "pendiente": [],
+      "exageracion": {
+        "ep3": {
+          "cadena": "chica",
+          "lentes": 1,
+          "base": "77 500 en vales (n. 122); satélite (p. 175); «encargado de recoger o sacar cien de mi parte» (n. 121). Nivel 1."
+        }
+      }
     },
     {
       "id": "saco",
@@ -3801,7 +4000,14 @@
         "retrato_dp": null,
         "nota": "Silueta propia (programación): el oficial de bicornio y banda, volteado. Sin retrato conocido."
       },
-      "pendiente": []
+      "pendiente": [],
+      "exageracion": {
+        "ep3": {
+          "cadena": "chica",
+          "lentes": 1,
+          "base": "78 800 en vales (n. 122); satélite (p. 175). Nivel 1."
+        }
+      }
     },
     {
       "id": "tristan",
@@ -3838,7 +4044,14 @@
         "retrato_dp": "videos/003-la-deuda-defraudada/imagenes/retratos/commons-Pio_Tristan.jpg",
         "nota": "Redibujo con Higgsfield (2026-12-01) de un óleo del siglo XIX, autor desconocido, dominio público según Commons; la procedencia que da Commons es un perfil de Facebook [VERIFICAR]. Sin el escudo del cuadro. Cotejado."
       },
-      "pendiente": []
+      "pendiente": [],
+      "exageracion": {
+        "ep3": {
+          "cadena": "mediana",
+          "lentes": 1,
+          "base": "124 000 en vales; «repentinamente se vio involucrado» (p. 175). Nivel 2."
+        }
+      }
     },
     {
       "id": "ministros_echenique",
@@ -3936,6 +4149,10 @@
       "colectivo": false,
       "cargos": [
         {
+          "cargo": "empresario inglés del comercio del sur peruano y Bolivia [VERIFICAR con el texto completo de Rosenblitt]",
+          "anos": "década de 1840"
+        },
+        {
           "cargo": "contratista del canje de vales y del ferrocarril Tacna-Arica",
           "anos": "1852"
         },
@@ -3959,10 +4176,12 @@
       "denunciado_por": [],
       "que_le_paso": "sin_dato",
       "que_le_paso_base": "Q",
-      "que_le_paso_nota": null,
+      "que_le_paso_nota": "Grafía: «Joseph» para la persona; «José» en las citas de documentos peruanos (decreto de 1852, El Peruano de 1857). Que el Hegan de la petición de 1857 sea el del canje de 1852 es inferencia nuestra: la voz dice «probablemente el mismo del primer cambio» (Gerson, §15).",
       "fuentes": [
         "Q, p. 180 y n. 143",
-        "Q, n. 150"
+        "Q, n. 150",
+        "Díaz Araya, Ruz Zagal, Galdames Rosas y Tapia Tosetti, Atenea 505, 2012, p. 180 y n. 69",
+        "Rosenblitt, Revista del Instituto Riva-Agüero 3(2), 2018, pp. 203-242 [VERIFICAR: solo extracto del buscador]"
       ],
       "imagen": {
         "ruta": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-hegan.png",
@@ -3971,7 +4190,8 @@
         "nota": "Silueta propia (Higgsfield): contratista de 1850 con sombrero de ala ancha. Sin retrato de dominio público conocido."
       },
       "pendiente": [
-        "[VERIFICAR] si el «cerca del 46 %» de Quiroz incluye a Hegan (6 + 3 = 9 millones dan 37,5 % de 24; con Hegan, 45,8 %)."
+        "[VERIFICAR] el «cerca del 46 %»: el libro lo atribuye a Uribarren y Montané; la cuenta da 37,5 % (9 de 24 millones; con Hegan, 45,8 %).",
+        "[VERIFICAR] abrir Rosenblitt 2018 y el artículo del cobre de la JLAS antes de citarlos en pantalla."
       ]
     },
     {
@@ -4281,7 +4501,7 @@
       ],
       "que_le_paso": "sin_pena_registrada",
       "que_le_paso_base": "INF",
-      "que_le_paso_nota": "Sin condena registrada; vuelve en 1869 como accionista (p. 208).",
+      "que_le_paso_nota": "Sin condena registrada; vuelve en 1869 como accionista (p. 208). Al cierre del Ep. 4 cae sobre su cartulina el sello CONTINÚA: sigue en el Ep. 5, «El contrato Dreyfus» (p. 208).",
       "fuentes": [
         "Q, p. 176",
         "Q, n. 127",
@@ -4293,7 +4513,10 @@
         "retrato_dp": null,
         "nota": "Silueta propia (Higgsfield): tasador mayor, calvo, de 1850. Sin retrato conocido."
       },
-      "pendiente": []
+      "pendiente": [],
+      "actas": {
+        "ep4": "continua"
+      }
     },
     {
       "id": "casos",
@@ -4412,6 +4635,111 @@
         "nota": "Silueta propia (Higgsfield): joven de 1869 en París. Commons tiene una foto suya de vejez (CC BY-SA 3.0, reproducción de Courret con autoría dudosa): no se usó, porque en 1869 tenía 28 años [VERIFICAR un retrato de época]."
       },
       "pendiente": []
+    },
+    {
+      "id": "viejo_minero_1791",
+      "nombre": "Un viejo minero de Huancavelica (sin nombre)",
+      "colectivo": false,
+      "cargos": [
+        {
+          "cargo": "minero; declaró en la residencia del intendente Márquez de la Plata",
+          "anos": "1791"
+        }
+      ],
+      "episodios": [
+        "ep1"
+      ],
+      "papel": "testigo",
+      "que_hizo": "Declaró que, «desde la entrega [de la mina] del señor [Antonio de] Ulloa, aseguraban todos debía caerse o sentarse aquella parte de la mina»; en 1786 una parte de la mina de Santa Bárbara se derrumbó.",
+      "cuanto": null,
+      "a_quien_perjudico": [],
+      "denunciado_por": [],
+      "que_le_paso": "sin_dato",
+      "que_le_paso_base": "Q",
+      "que_le_paso_nota": "Testigo: no tiene acta. Va con su cita en una tarjeta (Ep. 1, ESC 8).",
+      "fuentes": [
+        "Q, p. 118, n. 142",
+        "Q, p. 59"
+      ],
+      "imagen": {
+        "ruta": null,
+        "tipo": "silueta",
+        "retrato_dp": null,
+        "nota": "Silueta de pie, sin rasgos: persona real sin nombre (por programación o en una hoja de Higgsfield, 2 créditos)."
+      },
+      "pendiente": []
+    },
+    {
+      "id": "acreedores_credito_publico",
+      "nombre": "La élite que prestaba al tesoro (crédito público colonial)",
+      "colectivo": true,
+      "miembros": [
+        "la élite comercial y terrateniente que apoyaba el crédito público de 1777"
+      ],
+      "cargos": [],
+      "episodios": [
+        "ep1",
+        "ep2"
+      ],
+      "papel": "perjudicado",
+      "que_hizo": "Prestó al tesoro desde 1777 en «un embrionario sistema de crédito público», reestructurado en 1815; la república heredó esa deuda: más de 14 millones de pesos.",
+      "cuanto": {
+        "monto": "más de 14 millones de pesos de deuda colonial heredada por la república",
+        "equivalencia": "≈ 1600 millones de soles de hoy* (002 fuentes.md)"
+      },
+      "a_quien_perjudico": [],
+      "denunciado_por": [],
+      "que_le_paso": "sin_dato",
+      "que_le_paso_base": "Q",
+      "que_le_paso_nota": "Origen de las dos flechas del crédito público (Ep. 1, ESC 10; Ep. 2, ESC 1). C2, Gerson, 2026-12-01.",
+      "fuentes": [
+        "Q, p. 115",
+        "Q, p. 119",
+        "Q, p. 136"
+      ],
+      "imagen": {
+        "ruta": null,
+        "tipo": null,
+        "retrato_dp": null,
+        "nota": "Nota o recorte del pagaré, sin cara."
+      },
+      "pendiente": [
+        "[DEFINIR] el papel (Gerson): va como «perjudicado» porque la república le quedó debiendo, pero es un acreedor, no una víctima del Ep. 1."
+      ]
+    },
+    {
+      "id": "tenedores_1857",
+      "nombre": "Los tenedores de bonos de la deuda trasladada (comisión de 1857)",
+      "colectivo": true,
+      "miembros": [
+        "José Hegan, Angel Richon y José Vicente Oyague (así en El Peruano, 1857)"
+      ],
+      "cargos": [],
+      "episodios": [
+        "ep4"
+      ],
+      "papel": "investigado",
+      "que_hizo": "En enero de 1857 pidieron al gobierno restaurar el pago de los vales y bonos suspendidos: decían que un vale era como un billete y que quien lo compró no tenía por qué perder.",
+      "cuanto": null,
+      "a_quien_perjudico": [
+        "estado"
+      ],
+      "denunciado_por": [],
+      "que_le_paso": "absuelto",
+      "que_le_paso_base": "Q",
+      "que_le_paso_nota": "La ley del 11 de marzo de 1857 restauró los acuerdos suspendidos; la de «tabla rasa» «absolvía, en efecto, a los especuladores y funcionarios» (p. 185).",
+      "fuentes": [
+        "Q, p. 184, n. 150",
+        "Q, pp. 183-184",
+        "Q, p. 185"
+      ],
+      "imagen": {
+        "ruta": null,
+        "tipo": null,
+        "retrato_dp": null,
+        "nota": "La petición clavada con su cartulina; sin caras."
+      },
+      "pendiente": []
     }
   ],
   "relaciones": [
@@ -4474,7 +4802,7 @@
       "de": "fiscal_rios",
       "a": "castelldosrius",
       "tipo": "denuncia",
-      "texto": "«BURDEL»",
+      "texto": "PALACIO: «BURDEL»",
       "episodio": "ep1",
       "escena": "ESC 3",
       "fuente": "Q, p. 95 y n. 81"
@@ -4601,10 +4929,11 @@
       "de": "ulloa",
       "a": "vega",
       "tipo": "denuncia",
-      "texto": "+30 000 PESOS AL AÑO",
+      "texto": "LO DENUNCIA",
       "episodio": "ep1",
       "escena": "ESC 0",
-      "fuente": "Q, p. 85 y n. 59"
+      "fuente": "Q, p. 85 y n. 59",
+      "nota": "La cifra (más de 30 000 pesos al año, según Ulloa) queda en vega.cuanto y en su acta: sobre la flecha se leía como un pago de Ulloa a Vega (fe del Escribano, Ep. 1)."
     },
     {
       "de": "ulloa",
@@ -4820,14 +5149,14 @@
       "nota": "Relevo, no sanción."
     },
     {
-      "de": "corona",
+      "de": "intendentes",
       "a": "empleados_mina_1780",
       "tipo": "castigo",
       "texto": "PRESOS Y SIN BIENES",
       "episodio": "ep1",
       "escena": "ESC 8",
       "fuente": "Q, p. 118, n. 142",
-      "nota": "Por orden del intendente Márquez de la Plata."
+      "nota": "Por orden del intendente Márquez de la Plata: la flecha sale de la ficha de los intendentes, que es quien nombra la voz (fe del Escribano, Ep. 1)."
     },
     {
       "de": "corona",
@@ -4843,7 +5172,7 @@
       "de": "jueces_residencia",
       "a": "guirior",
       "tipo": "castigo",
-      "texto": "«BUEN VIRREY»",
+      "texto": "JUEZ: «BUEN VIRREY»",
       "episodio": "ep1",
       "escena": "ESC 8",
       "fuente": "Q, p. 112"
@@ -4983,8 +5312,9 @@
       "tipo": "dinero",
       "texto": "80 ORO, 500 PLATA",
       "episodio": "ep2",
-      "escena": "ESC 3",
-      "fuente": "Q, p. 134, n. 14"
+      "escena": "ESC 7",
+      "fuente": "Q, p. 134, n. 14",
+      "nota": "En el v4 va escrita en la ficha de Gamarra (ESC 7)."
     },
     {
       "de": "tudor",
@@ -4993,16 +5323,18 @@
       "texto": "«INVASORES»",
       "episodio": "ep2",
       "escena": "ESC 3",
-      "fuente": "Q, p. 135 y n. 18"
+      "fuente": "Q, p. 135 y n. 18",
+      "nota": "Tudor criticó a los libertadores extranjeros en general (Q, p. 135)."
     },
     {
       "de": "bolivar",
       "a": "sucre",
       "tipo": "parentesco_negocio",
-      "texto": "1.ª GENERACIÓN",
+      "texto": "SU FIEL MARISCAL",
       "episodio": "ep2",
       "escena": "ESC 3",
-      "fuente": "Q, p. 134"
+      "fuente": "Q, p. 134",
+      "nota": "«formaron a la primera generación de caudillos» (p. 134) va en la ficha, no en la flecha."
     },
     {
       "de": "estado",
@@ -5073,7 +5405,7 @@
       "tipo": "deuda",
       "texto": "£1 200 000, 1822",
       "episodio": "ep2",
-      "escena": "ESC 0",
+      "escena": "ESC 1",
       "fuente": "Q, p. 137; p. 138 y n. 25"
     },
     {
@@ -5082,7 +5414,7 @@
       "tipo": "dinero",
       "texto": "SOLO 75 DE CADA 100",
       "episodio": "ep2",
-      "escena": "ESC 0",
+      "escena": "ESC 4",
       "fuente": "Q, p. 138, n. 25"
     },
     {
@@ -5092,8 +5424,9 @@
       "texto": "100 000 + TIERRAS",
       "episodio": "ep2",
       "escena": "ESC 4",
-      "fuente": "Q, p. 138",
-      "nota": "Acusación, no hecho: la ficha dice «ACUSACIÓN»."
+      "fuente": "Q, p. 138 y n. 27",
+      "nota": "Acusación, no hecho: trazo entero con «?» y SEGÚN LA ACUSACIÓN (C3, Gerson, 2026-12-01; convención de la serie, §15). Base Q→La Fuente y Márquez (n. 27).",
+      "estado": "acusada"
     },
     {
       "de": "la_fuente",
@@ -5181,11 +5514,12 @@
       "de": "olmedo_paredes",
       "a": "kinder",
       "tipo": "castigo",
-      "texto": "SIN PLEITO: MAL MAYOR",
+      "texto": "NO LO LLEVAN A JUICIO",
       "episodio": "ep2",
       "escena": "ESC 9",
       "fuente": "Q, p. 140, n. 30",
-      "nota": "La falta de castigo: se dibuja tachada."
+      "nota": "La falta de castigo: se dibuja tachada.",
+      "estado": "tachada"
     },
     {
       "de": "diplomaticos_londres",
@@ -5237,11 +5571,11 @@
       "de": "estado",
       "a": "la_fuente",
       "tipo": "dinero",
-      "texto": "≥ 200 000 DESVIADOS",
+      "texto": "FORTUNA DE ≥ 200 000",
       "episodio": "ep2",
       "escena": "ESC 6",
       "fuente": "Q, pp. 142-143 y n. 36",
-      "nota": "Q→Barrère."
+      "nota": "Q lo dice con su voz y cita a Barrère (n. 36): «desvió fondos públicos hasta amasar una fortuna de al menos 200.000 pesos»."
     },
     {
       "de": "barrere",
@@ -5487,7 +5821,7 @@
       "episodio": "ep2",
       "escena": "ESC 9",
       "fuente": "Q, p. 179, n. 138",
-      "nota": "Acusación de un rival, 1871."
+      "nota": "Borrador de una carta a Echenique, 1871 (n. 138); habla de Osma y Rivero."
     },
     {
       "de": "estado",
@@ -5558,7 +5892,7 @@
       "de": "funcionarios",
       "a": "especuladores",
       "tipo": "favor",
-      "texto": "RECONOCIMIENTO",
+      "texto": "APRUEBAN SUS RECLAMOS",
       "episodio": "ep3",
       "escena": "ESC 2",
       "fuente": "Q, p. 170",
@@ -5587,11 +5921,12 @@
       "de": "echenique",
       "a": "novoa",
       "tipo": "castigo",
-      "texto": "«FUERA DE PLAZO»",
+      "texto": "FUERA DE PLAZO",
       "episodio": "ep3",
       "escena": "ESC 3",
       "fuente": "Q, p. 171",
-      "nota": "Rechazo que días después se revierte: se dibuja tachado."
+      "nota": "Rechazo que días después se revierte: se dibuja tachado.",
+      "estado": "tachada"
     },
     {
       "de": "torrico",
@@ -5606,7 +5941,7 @@
       "de": "echenique",
       "a": "torrico",
       "tipo": "cargo",
-      "texto": "MINISTRO DE GUERRA",
+      "texto": "MINISTRO",
       "episodio": "ep3",
       "escena": "ESC 3",
       "fuente": "Q, p. 171; p. 174"
@@ -5651,28 +5986,31 @@
       "de": "torrico",
       "a": "coz",
       "tipo": "parentesco_negocio",
-      "texto": "«SATÉLITE»",
+      "texto": "A SUS ÓRDENES",
       "episodio": "ep3",
       "escena": "ESC 4",
-      "fuente": "Q, p. 175"
+      "fuente": "Q, p. 175",
+      "nota": "Q, p. 175: «figuras satélites», «bajo la influencia y el mando». La cita completa va en la cartulina."
     },
     {
       "de": "torrico",
       "a": "rivas",
       "tipo": "parentesco_negocio",
-      "texto": "«SATÉLITE»",
+      "texto": "A SUS ÓRDENES",
       "episodio": "ep3",
       "escena": "ESC 4",
-      "fuente": "Q, p. 175; n. 122"
+      "fuente": "Q, p. 175; n. 122",
+      "nota": "Q, p. 175: «figuras satélites», «bajo la influencia y el mando». La cita completa va en la cartulina."
     },
     {
       "de": "torrico",
       "a": "saco",
       "tipo": "parentesco_negocio",
-      "texto": "«SATÉLITE»",
+      "texto": "A SUS ÓRDENES",
       "episodio": "ep3",
       "escena": "ESC 4",
-      "fuente": "Q, p. 175"
+      "fuente": "Q, p. 175",
+      "nota": "Q, p. 175: «figuras satélites», «bajo la influencia y el mando». La cita completa va en la cartulina."
     },
     {
       "de": "estado",
@@ -5716,7 +6054,7 @@
       "tipo": "dinero",
       "texto": "13 800 EN VALES",
       "episodio": "ep3",
-      "escena": "ESC 4",
+      "escena": "ESC 6",
       "fuente": "Q, n. 126",
       "nota": "Oficialmente; se sospechaba hasta dos millones indirectos (Casós y Elías)."
     },
@@ -5726,7 +6064,7 @@
       "tipo": "dinero",
       "texto": "23 100 EN VALES",
       "episodio": "ep3",
-      "escena": "ESC 4",
+      "escena": "ESC 5",
       "fuente": "Q, n. 120",
       "nota": "Oficialmente; «una participación mucho mayor»."
     },
@@ -5834,7 +6172,7 @@
       "de": "elias",
       "a": "consolidados",
       "tipo": "denuncia",
-      "texto": "CARTAS, AGOSTO 1853",
+      "texto": "CARTAS, AGOSTO DE 1853",
       "episodio": "ep4",
       "escena": "ESC 3",
       "fuente": "Q, pp. 171-172 y n. 112, 114"
@@ -5894,7 +6232,9 @@
       "texto": "MINISTRO DE HACIENDA",
       "episodio": "ep4",
       "escena": "ESC 4",
-      "fuente": "Q, p. 181"
+      "fuente": "Q, p. 181",
+      "nota": "Se dibuja en la ESC 4 y se tacha en la ESC 7, cuando la voz dice que dejó el gabinete (p. 186).",
+      "estado": "tachada"
     },
     {
       "de": "estado",
@@ -6011,7 +6351,7 @@
       "tipo": "parentesco_negocio",
       "texto": "AMIGO EN EL CONGRESO",
       "episodio": "ep4",
-      "escena": "ESC 6",
+      "escena": "ESC 7",
       "fuente": "Q, p. 205, n. 36"
     },
     {
@@ -6066,7 +6406,7 @@
       "tipo": "contrato",
       "texto": "GUANO, 1869",
       "episodio": "ep4",
-      "escena": "ESC 7",
+      "escena": "ESC 8",
       "fuente": "Q, p. 207"
     },
     {
@@ -6075,7 +6415,7 @@
       "tipo": "dinero",
       "texto": "ACCIONES: 156 750 FR.",
       "episodio": "ep4",
-      "escena": "ESC 7",
+      "escena": "ESC 8",
       "fuente": "Q, p. 208"
     },
     {
@@ -6084,7 +6424,7 @@
       "tipo": "dinero",
       "texto": "ACCIONES: 95 000 FR.",
       "episodio": "ep4",
-      "escena": "ESC 7",
+      "escena": "ESC 8",
       "fuente": "Q, p. 208"
     },
     {
@@ -6093,7 +6433,7 @@
       "tipo": "dinero",
       "texto": "ACCIONES: 47 500 FR.",
       "episodio": "ep4",
-      "escena": "ESC 7",
+      "escena": "ESC 8",
       "fuente": "Q, p. 208"
     },
     {
@@ -6102,7 +6442,7 @@
       "tipo": "dinero",
       "texto": "ACCIONES: 100 000 FR.",
       "episodio": "ep4",
-      "escena": "ESC 7",
+      "escena": "ESC 8",
       "fuente": "Q, p. 208"
     },
     {
@@ -6111,7 +6451,7 @@
       "tipo": "parentesco_negocio",
       "texto": "HERMANO",
       "episodio": "ep4",
-      "escena": "ESC 7",
+      "escena": "ESC 8",
       "fuente": "Q, p. 208"
     },
     {
@@ -6120,7 +6460,7 @@
       "tipo": "parentesco_negocio",
       "texto": "HIJO",
       "episodio": "ep4",
-      "escena": "ESC 7",
+      "escena": "ESC 8",
       "fuente": "Q, p. 205"
     },
     {
@@ -6129,7 +6469,7 @@
       "tipo": "parentesco_negocio",
       "texto": "EL VIEJO CONSOLIDADO",
       "episodio": "ep4",
-      "escena": "ESC 7",
+      "escena": "ESC 8",
       "fuente": "Q, p. 176; p. 208"
     },
     {
@@ -6138,8 +6478,77 @@
       "tipo": "parentesco_negocio",
       "texto": "FACILITADOR",
       "episodio": "ep4",
-      "escena": "ESC 7",
+      "escena": "ESC 8",
       "fuente": "Q, p. 176"
+    },
+    {
+      "de": "acreedores_credito_publico",
+      "a": "corona",
+      "tipo": "deuda",
+      "texto": "CRÉDITO PÚBLICO, 1777",
+      "episodio": "ep1",
+      "escena": "ESC 10",
+      "fuente": "Q, p. 115; p. 119",
+      "nota": "Sale del tablero hacia el Ep. 2: la flecha se alarga hasta el erario (C2)."
+    },
+    {
+      "de": "acreedores_credito_publico",
+      "a": "estado",
+      "tipo": "deuda",
+      "texto": "+14 MILLONES DE PESOS",
+      "episodio": "ep2",
+      "escena": "ESC 1",
+      "fuente": "Q, p. 136",
+      "nota": "Es la flecha del pagaré del Ep. 1 (CRÉDITO PÚBLICO, 1777), que se alarga hasta el erario. C2, Gerson, 2026-12-01."
+    },
+    {
+      "de": "estado",
+      "a": "acreedores_originales",
+      "tipo": "flujo",
+      "texto": "PLATA PARA LA DEUDA",
+      "episodio": "ep3",
+      "escena": "ESC 0",
+      "fuente": "Q, p. 169",
+      "nota": "El guano llega a la pila de la deuda interna «mediante los recursos públicos del guano»: completa la flecha punteada del Ep. 2. En el gancho, todavía no es un pago."
+    },
+    {
+      "de": "elias",
+      "a": "torrico",
+      "tipo": "denuncia",
+      "texto": "CUENTA EL CASO, 1853",
+      "episodio": "ep3",
+      "escena": "ESC 3",
+      "fuente": "Q, p. 171 y n. 112",
+      "nota": "Elías denunció la consolidación en dos cartas de agosto de 1853 y en la segunda contó el caso Novoa, con la intervención de Torrico. La denuncia general sigue en el Ep. 4 (elias → consolidados)."
+    },
+    {
+      "de": "osma",
+      "a": "mendiburu",
+      "tipo": "denuncia",
+      "texto": "«ENGAÑAR AL PÚBLICO»",
+      "episodio": "ep4",
+      "escena": "ESC 7",
+      "fuente": "Q, n. 141, p. 180",
+      "nota": "Osma, Madrid, 26 de mayo de 1855: «el expresidente y Mendiburu habían intentado engañar al público». La disputa era por el arreglo de 1849. Reemplaza en el acta de Mendiburu a «Elías, en sus cartas de 1853», que no lo nombran."
+    },
+    {
+      "de": "junta_examen_fiscal",
+      "a": "especuladores",
+      "tipo": "castigo",
+      "texto": "PAGO SUSPENDIDO, 1856",
+      "episodio": "ep4",
+      "escena": "ESC 5",
+      "fuente": "Q, p. 183",
+      "nota": "Ley del 29 de diciembre de 1856; la restauración de 1857 la deshace."
+    },
+    {
+      "de": "tenedores_1857",
+      "a": "estado",
+      "tipo": "deuda",
+      "texto": "PIDEN RESTAURAR, 1857",
+      "episodio": "ep4",
+      "escena": "ESC 5",
+      "fuente": "Q, p. 184, n. 150"
     }
   ],
   "tipos_aprobados_2026_12_01": {

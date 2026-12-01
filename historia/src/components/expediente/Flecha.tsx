@@ -28,14 +28,30 @@ export type FlechaProps = {
   peso?: Peso;
   /** Curvatura (fracción de la distancia); por defecto, la del tipo. Negativa, hacia el otro lado. */
   curva?: number;
-  /** normal: pasó · no_paso: punteada · tachada: se dibuja y el corrector la tacha en `tachaEn`. */
-  estado?: 'normal' | 'no_paso' | 'tachada';
+  /**
+   * normal: pasó · no_paso: punteada · tachada: se dibuja y el corrector la tacha en `tachaEn` · acusada: el trazo entero
+   * (no es algo que no pasó: es algo que el libro no da por probado), un «?» grande del corrector sobre la punta y una
+   * segunda línea en el rótulo, `SEGÚN LA ACUSACIÓN` (Gerson, 2026-12-01, DIRECCION_EXPEDIENTE §15; Ep. 2, C3).
+   */
+  estado?: 'normal' | 'no_paso' | 'tachada' | 'acusada';
+  /** Segunda línea del rótulo de una flecha acusada (por defecto, SEGÚN LA ACUSACIÓN). */
+  segunAcusacion?: string;
   tachaEn?: number;
   hervido?: 'no' | 'al_dibujar' | 'siempre';
   /** Segundo en que se apoya el rótulo (por defecto, cuando el trazo llega al 85 %). */
   rotuloEn?: number;
   /** Lado del rótulo respecto del sentido de la flecha (1 = a la izquierda del sentido, -1 = a la derecha). */
   ladoRotulo?: 1 | -1;
+  /**
+   * Varios rótulos sobre el mismo trazo (la deuda con los bonistas lleva tres): cada uno en su punto del recorrido
+   * (`pos`, 0–1), con su lado y su segundo. Se suman a `texto`, que va en el medio.
+   */
+  rotulos?: RotuloFlecha[];
+  /**
+   * Ramas: flechas del mismo tipo que salen de un punto del tronco (`desde`, 0–1 del recorrido) hacia otra pieza (Castilla
+   * al contrato de Quirós; Echenique a cada premiado). Se dibujan cuando el tronco ya pasó por ese punto, salvo que digan `en`.
+   */
+  ramas?: RamaFlecha[];
   /** Escala de grosores y rótulo (1 = a 1920 px de ancho). */
   escala?: number;
   semilla?: string;
@@ -44,6 +60,9 @@ export type FlechaProps = {
   /** Se apaga cuando la cámara mira otra cosa (0–1). */
   opacidad?: number;
 };
+
+export type RotuloFlecha = { texto: string; pos: number; lado?: 1 | -1; en?: number };
+export type RamaFlecha = { desde: number; a: Pt; texto?: string; en?: number; dura?: number; curva?: number; ladoRotulo?: 1 | -1 };
 
 const N = 140;
 
@@ -166,7 +185,7 @@ const rot = (p: Pt, o: Pt, ang: number): Pt => [o[0] + p[0] * Math.cos(ang) - p[
 
 export const Flecha: React.FC<FlechaProps> = ({
   de, a, tipo, texto, en, dura = 0.9, peso = 'pesado', curva, estado = 'normal', tachaEn, hervido = 'al_dibujar',
-  rotuloEn, ladoRotulo = 1, escala = 1, semilla, t, fps, opacidad = 1,
+  rotuloEn, ladoRotulo = 1, rotulos = [], ramas = [], segunAcusacion = 'SEGÚN LA ACUSACIÓN', escala = 1, semilla, t, fps, opacidad = 1,
 }) => {
   const e = estiloDe(tipo);
   const k = tramo(t, en, dura, peso);
@@ -275,36 +294,79 @@ export const Flecha: React.FC<FlechaProps> = ({
     return el;
   };
 
-  // rótulo: tira de papel apoyada sobre el medio de la flecha
-  const kr = rotuloEn === undefined ? tramo(t, en + dura * 0.85, 0.32, 'tenso') : tramo(t, rotuloEn, 0.32, 'tenso');
-  // el rótulo sigue la dirección general (la cuerda entre el 35 % y el 65 % del trazo), no la de una onda o un diente
+  // rótulos: tiras de papel apoyadas al lado del trazo, en su punto del recorrido
   const accB = largos(base), LB = accB[accB.length - 1];
-  const c0 = enLargo(base, accB, LB * 0.35).p, c1 = enLargo(base, accB, LB * 0.65).p;
-  const medio = { p: enLargo(base, accB, LB * 0.5).p, ang: Math.atan2(c1[1] - c0[1], c1[0] - c0[0]) };
-  let ang = (medio.ang * 180) / Math.PI;
-  if (ang > 90) ang -= 180;
-  if (ang < -90) ang += 180;
-  const angR = clamp(ang, -14, 14);
-  // normal del lado pedido; el rótulo se apoya ENCIMA de la flecha sin taparla: se aleja del medio lo que sobresale el
-  // trazo hacia ese lado (las puntas de una curva, el lazo), más medio grosor, más medio rótulo
-  const nx = -Math.sin(medio.ang) * ladoRotulo, ny = Math.cos(medio.ang) * ladoRotulo;
-  const sobresale = Math.max(0, ...base.map((p) => (p[0] - medio.p[0]) * nx + (p[1] - medio.p[1]) * ny));
   const medioGrosor = cinta ? w * 0.65 : e.cuerpo === 'doble' ? w * 1.9 : Math.max(w * 1.3, 12 * esc);
-  const sep = sobresale + medioGrosor + 26 * esc;
-  const rx = medio.p[0] + nx * sep, ry = medio.p[1] + ny * sep;
-  const tachaK = estado === 'tachada' && tachaEn !== undefined ? tramo(t, tachaEn, 0.45, 'tenso') : 0;
-  const ROJO_CORRECTOR = '#b3261e';
-
-  const rotulo: CSSProperties = {
-    position: 'absolute', left: rx, top: ry, whiteSpace: 'nowrap',
-    transform: `translate(-50%, -50%) translateY(${(1 - kr) * -18 * esc}px) rotate(${angR * 0.6 + asienta(t, (rotuloEn ?? en + dura * 0.85) + 0.32, 1.3, 15, 7)}deg)`,
-    opacity: clamp(kr * 3),
-    background: papel, color: e.color, fontFamily: fuente.maquina, fontSize: 30 * esc, lineHeight: 1.05, letterSpacing: '0.03em',
-    padding: `${7 * esc}px ${14 * esc}px ${6 * esc}px`,
-    boxShadow: `0 ${2 * esc}px ${3 * esc}px rgba(0,0,0,.35), 0 ${8 * esc}px ${16 * esc}px rgba(0,0,0,.22)`,
-    borderLeft: `${5 * esc}px solid ${e.color}`,
+  const lugarRotulo = (pos: number, lado: 1 | -1) => {
+    // el rótulo sigue la dirección general (la cuerda de ±15 % alrededor de su punto), no la de una onda o un diente
+    const c0 = enLargo(base, accB, LB * clamp(pos - 0.15)).p, c1 = enLargo(base, accB, LB * clamp(pos + 0.15)).p;
+    const centro = enLargo(base, accB, LB * pos).p, angM = Math.atan2(c1[1] - c0[1], c1[0] - c0[0]);
+    let ang = (angM * 180) / Math.PI;
+    if (ang > 90) ang -= 180;
+    if (ang < -90) ang += 180;
+    // se apoya AL LADO de la flecha sin taparla: se aleja lo que sobresale el trazo hacia ese lado cerca de su punto (las
+    // puntas de una curva, el lazo), más medio grosor, más medio rótulo
+    const nx = -Math.sin(angM) * lado, ny = Math.cos(angM) * lado;
+    // el del medio mira todo el trazo (como siempre); los demás, solo su vecindad, para no irse lejos por una curva ajena
+    const vecinos = pos === 0.5 ? base : base.filter((p) => Math.hypot(p[0] - centro[0], p[1] - centro[1]) < LB * 0.3);
+    const sobresale = Math.max(0, ...vecinos.map((p) => (p[0] - centro[0]) * nx + (p[1] - centro[1]) * ny));
+    const sep = sobresale + medioGrosor + 26 * esc;
+    return { x: centro[0] + nx * sep, y: centro[1] + ny * sep, ang: clamp(ang, -14, 14) };
   };
-
+  const acusada = estado === 'acusada';
+  const tira = (r: { texto: string; pos: number; lado: 1 | -1; en: number; segunda?: string }, i: number) => {
+    const kr = tramo(t, r.en, 0.32, 'tenso');
+    if (kr <= 0) return null;
+    const l = lugarRotulo(r.pos, r.lado);
+    const estilo: CSSProperties = {
+      position: 'absolute', left: l.x, top: l.y, whiteSpace: 'nowrap',
+      transform: `translate(-50%, -50%) translateY(${(1 - kr) * -18 * esc}px) rotate(${l.ang * 0.6 + asienta(t, r.en + 0.32, 1.3, 15, 7)}deg)`,
+      opacity: clamp(kr * 3),
+      background: papel, color: e.color, fontFamily: fuente.maquina, fontSize: 30 * esc, lineHeight: 1.05, letterSpacing: '0.03em',
+      padding: `${7 * esc}px ${14 * esc}px ${6 * esc}px`,
+      boxShadow: `0 ${2 * esc}px ${3 * esc}px rgba(0,0,0,.35), 0 ${8 * esc}px ${16 * esc}px rgba(0,0,0,.22)`,
+      borderLeft: `${5 * esc}px solid ${e.color}`,
+    };
+    return (
+      <div key={`r${i}`} style={estilo}>
+        {r.texto}
+        {/* la segunda línea de la acusada: en tinta del escribano, más chica (quién lo dice, no el dato) */}
+        {r.segunda ? <div style={{ fontSize: 22 * esc, color: '#231a12', marginTop: 4 * esc, letterSpacing: '0.06em' }}>{r.segunda}</div> : null}
+      </div>
+    );
+  };
+  const enRotulo = rotuloEn ?? en + dura * 0.85;
+  const todas = [
+    ...(texto ? [{ texto, pos: 0.5, lado: ladoRotulo, en: enRotulo, segunda: acusada ? segunAcusacion : undefined }] : []),
+    ...rotulos.map((r) => ({ texto: r.texto, pos: r.pos, lado: r.lado ?? ladoRotulo, en: r.en ?? en + dura * clamp(r.pos + 0.1) })),
+  ];
+  // la acusada sin rótulo propio igual dice quién acusa
+  if (acusada && !texto) todas.push({ texto: segunAcusacion, pos: 0.5, lado: ladoRotulo, en: enRotulo, segunda: undefined });
+  // el «?» del corrector sobre la punta: se escribe a mano después de que la punta llega
+  const kPreg = acusada ? tramo(t, en + dura + 0.1, 0.35, 'ligero') : 0;
+  const ROJO_CORRECTOR = '#b3261e';
+  const pregunta = (() => {
+    if (kPreg <= 0) return null;
+    const o = fin.p, tam = 64 * esc;
+    // del lado de afuera de la curva, encima de la punta
+    const nx = -Math.sin(fin.ang), ny = Math.cos(fin.ang);
+    const lado = ny > 0 ? -1 : 1; // siempre hacia arriba de la pantalla
+    const cx = o[0] + nx * lado * 46 * esc, cy = o[1] + ny * lado * 46 * esc;
+    return (
+      <svg width={1} height={1} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
+        <g transform={`translate(${cx} ${cy}) rotate(8) scale(${tam / 100})`}>
+          {/* halo de papel y tinta roja: el mismo par que la flecha */}
+          {[[papel, 22], [ROJO_CORRECTOR, 11]].map(([c, sw], j) => (
+            <g key={j} fill="none" stroke={c as string} strokeWidth={sw as number} strokeLinecap="round" strokeLinejoin="round">
+              <path d="M-26 -28 C-26 -58 26 -60 26 -30 C26 -8 0 -6 0 18" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - clamp(kPreg * 1.25)} />
+              {kPreg > 0.85 ? <path d="M0 44 L0.5 45" /> : null}
+            </g>
+          ))}
+        </g>
+      </svg>
+    );
+  })();
+  const tachaK = estado === 'tachada' && tachaEn !== undefined ? tramo(t, tachaEn, 0.45, 'tenso') : 0;
   const tachaA = enLargo(pts, acc, L * 0.42).p, tachaB = enLargo(pts, acc, L * 0.58).p;
   return (
     <div style={{ position: 'absolute', left: 0, top: 0, opacity: opacidad }}>
@@ -320,7 +382,15 @@ export const Flecha: React.FC<FlechaProps> = ({
           </g>
         ) : null}
       </svg>
-      {texto && kr > 0 ? <div style={rotulo}>{texto}</div> : null}
+      {pregunta}
+      {todas.map(tira)}
+      {ramas.map((r, i) => {
+        const p0 = enLargo(base, accB, LB * clamp(r.desde)).p;
+        return (
+          <Flecha key={`rama${i}`} de={p0} a={r.a} tipo={tipo} texto={r.texto} en={r.en ?? en + dura * clamp(r.desde)} dura={r.dura ?? dura * 0.7} peso={peso}
+            curva={r.curva ?? 0} hervido={hervido} ladoRotulo={r.ladoRotulo ?? ladoRotulo} escala={escala} semilla={`${semilla ?? tipo}-rama${i}`} t={t} fps={fps} />
+        );
+      })}
     </div>
   );
 };

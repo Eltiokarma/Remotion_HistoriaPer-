@@ -15,13 +15,32 @@ import { FotoExpediente, type FotoProps } from './Foto';
  * casillas; los campos son los del canal y la hoja es papel de la serie.
  */
 
-export type CampoActa = { etiqueta: string; valor: string; en: number; /** segunda línea, más chica (equivalencia, nota). */ nota?: string };
+export type CampoActa = {
+  etiqueta: string;
+  /** Vacío = campo pendiente: el acta está abierta y ese dato llega en otro episodio (se ve la línea en blanco). */
+  valor: string;
+  en: number;
+  /** segunda línea, más chica (equivalencia, nota). */ nota?: string;
+};
 
-export type SelloActa = { texto: string; en: number; tono: 'rojo' | 'apagado' | 'tinta' | 'azul' | 'ocre' | 'gris' };
+/**
+ * Tintas de los sellos. `continua` es la tinta violeta de tampón (la de copiar, de oficina del siglo XIX): no es ningún
+ * veredicto, dice que el caso sigue. Va además con su forma propia, un banderín que apunta a la derecha, para que no se lea
+ * como un sello de pena aunque se vea chico o en grises (la forma manda, no el color).
+ */
+export type TonoSello = 'rojo' | 'apagado' | 'tinta' | 'azul' | 'ocre' | 'gris' | 'continua';
 
-const TONOS: Record<SelloActa['tono'], string> = { rojo: '#b3261e', apagado: '#8a4b3e', tinta: '#231a12', azul: '#2c4a73', ocre: '#7d5a12', gris: '#4a4d52' };
+export type SelloActa = { texto: string; en: number; tono: TonoSello };
+
+/** El sello chico CONTINÚA en el margen de un acta ya sellada; `tachaEn`: el corrector lo tacha cuando el caso se cierra. */
+export type ContinuaActa = { texto: string; en: number; tachaEn?: number };
+
+const TONOS: Record<TonoSello, string> = {
+  rojo: '#b3261e', apagado: '#8a4b3e', tinta: '#231a12', azul: '#2c4a73', ocre: '#7d5a12', gris: '#4a4d52', continua: '#4a2f7a',
+};
 /** Etiquetas de las casillas: ocre oscuro sobre el papel (medido 5,9:1; el ocre del canal, 2,0:1, no alcanza). */
 const ETIQUETA = '#6b5332';
+const ROJO_CORRECTOR = '#b3261e';
 
 /**
  * El sello según `que_le_paso` y su base (reparto.json, convenciones). Con base INF (lectura nuestra porque el libro no
@@ -40,11 +59,100 @@ const ENTINTADO: Record<'lleno' | 'hueco', { marco: number; raya?: string; filet
 
 export const selloDe = (queLePaso: string, base: string): Omit<SelloActa, 'en'> => {
   if (queLePaso === 'impune') return base === 'INF' ? { texto: 'SIN PENA REGISTRADA', tono: 'apagado' } : { texto: 'IMPUNE', tono: 'rojo' };
+  if (queLePaso === 'sin_pena_registrada') return { texto: 'SIN PENA REGISTRADA', tono: 'apagado' };
   if (queLePaso === 'castigado') return { texto: 'CASTIGADO', tono: 'tinta' };
   if (queLePaso === 'absuelto') return { texto: 'ABSUELTO', tono: 'azul' };
   if (queLePaso === 'ascendido') return { texto: 'ASCENDIDO', tono: 'ocre' };
   if (queLePaso === 'murio_antes') return { texto: 'MURIÓ ANTES DEL JUICIO', tono: 'gris' };
   return { texto: 'EL LIBRO NO LO DICE', tono: 'gris' };
+};
+
+/**
+ * CONTINÚA (DIRECCION_EXPEDIENTE §14): el acta no se cierra en este episodio. `episodio` es el número del episodio donde
+ * sigue el caso («CONTINÚA EN EL EP. 3»). Sirve como sello principal de un acta abierta o, con `continua`, como sello chico
+ * al margen de un acta que ya tiene el suyo.
+ */
+export const selloContinua = (episodio: number | string): Omit<SelloActa, 'en'> => ({ texto: `CONTINÚA EN EL EP. ${episodio}`, tono: 'continua' });
+
+/** Parte el texto de un sello en dos renglones: por el «·» si lo hay (DESTITUIDO · 1831), si no, por la mitad de las palabras. */
+const renglones = (texto: string): string[] => {
+  if (texto.includes(' · ')) {
+    const i = texto.indexOf(' · ');
+    return [texto.slice(0, i), texto.slice(i + 3)];
+  }
+  const p = texto.split(' ');
+  if (p.length <= 2) return [texto];
+  const corte = Math.ceil(p.length / 2);
+  return [p.slice(0, corte).join(' '), p.slice(corte).join(' ')];
+};
+
+/**
+ * Un sello entintado (380 × 190 de dibujo). La letra se achica si el renglón no cabe (Oswald: ~0,5 em por mayúscula,
+ * medido a ojo en los cuadros) y, en último caso, se comprime con `textLength`: nunca se sale del marco.
+ */
+const SelloTinta: React.FC<{ id: string; texto: string; tono: TonoSello; ancho: number; semilla: number }> = ({ id, texto, tono, ancho, semilla }) => {
+  const color = TONOS[tono];
+  if (tono === 'continua') return <Banderin id={id} texto={texto} ancho={ancho} semilla={semilla} />;
+  const tinta = ENTINTADO[tono === 'apagado' ? 'hueco' : 'lleno'];
+  const lineas = renglones(texto);
+  const util = 320;
+  const base = lineas.length > 1 ? (tinta.raya ? 46 : 50) : 70;
+  const largo = Math.max(...lineas.map((l) => l.length));
+  const tam = Math.min(base, util / (largo * 0.5));
+  return (
+    <svg viewBox="0 0 380 190" width={ancho} height={(ancho * 190) / 380} style={{ overflow: 'visible', mixBlendMode: 'multiply', display: 'block' }}>
+      <defs><FiltroDesgaste id={id} semilla={semilla} desgaste={tinta.desgaste} /></defs>
+      <g filter={`url(#${id})`} opacity={tinta.opacidad}>
+        <rect x={6} y={6} width={368} height={178} rx={10} fill="none" stroke={color} strokeWidth={tinta.marco} strokeDasharray={tinta.raya} />
+        <rect x={20} y={20} width={340} height={150} rx={5} fill="none" stroke={color} strokeWidth={tinta.filete} />
+        {tinta.raya ? <rect x={27} y={27} width={326} height={136} rx={4} fill="none" stroke={color} strokeWidth={tinta.filete} /> : null}
+        {lineas.map((l, i) => {
+          const y = lineas.length > 1 ? 95 - tam * 0.12 + (i - 0.5) * tam * 1.12 + tam * 0.36 : 95 + tam * 0.36;
+          const estimado = l.length * tam * 0.5;
+          return (
+            <text key={i} x={190} y={y} textAnchor="middle" fill={color} fontFamily={fuente.afiche} fontWeight={tinta.peso} fontSize={tam}
+              letterSpacing={tinta.raya ? 4 : 2} {...(estimado > util ? { textLength: util, lengthAdjust: 'spacingAndGlyphs' as const } : {})}>{l}</text>
+          );
+        })}
+      </g>
+    </svg>
+  );
+};
+
+/**
+ * El sello CONTINÚA: un banderín que apunta a la derecha (hacia el episodio que viene), en tinta violeta de tampón, con un
+ * filete y una flecha chica antes del texto. Su forma no se parece a ningún sello de pena (todos son rectángulos).
+ */
+const Banderin: React.FC<{ id: string; texto: string; ancho: number; semilla: number }> = ({ id, texto, ancho, semilla }) => {
+  const color = TONOS.continua;
+  const W = 460, H = 120;
+  const util = 330;
+  const tam = Math.min(44, util / (texto.length * 0.47));
+  const estimado = texto.length * tam * 0.47;
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} width={ancho} height={(ancho * H) / W} style={{ overflow: 'visible', mixBlendMode: 'multiply', display: 'block' }}>
+      <defs><FiltroDesgaste id={id} semilla={semilla} desgaste={0.24} /></defs>
+      <g filter={`url(#${id})`} opacity={0.93}>
+        <path d={`M6 6 L${W - 62} 6 L${W - 6} ${H / 2} L${W - 62} ${H - 6} L6 ${H - 6} Z`} fill="none" stroke={color} strokeWidth={7} strokeLinejoin="round" />
+        <path d={`M18 18 L${W - 68} 18 L${W - 22} ${H / 2} L${W - 68} ${H - 18} L18 ${H - 18} Z`} fill="none" stroke={color} strokeWidth={2.2} strokeLinejoin="round" />
+        <path d={`M34 ${H / 2} L64 ${H / 2} M54 ${H / 2 - 11} L66 ${H / 2} L54 ${H / 2 + 11}`} fill="none" stroke={color} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />
+        <text x={80} y={H / 2 + tam * 0.36} fill={color} fontFamily={fuente.afiche} fontWeight={600} fontSize={tam} letterSpacing={2}
+          {...(estimado > util ? { textLength: util, lengthAdjust: 'spacingAndGlyphs' as const } : {})}>{texto}</text>
+      </g>
+    </svg>
+  );
+};
+
+/** El sello cae hacia la cámara (no se deforma: se pasa de tamaño y vuelve); `apaga` lo deja más tenue (un paso anterior). */
+const SelloCae: React.FC<{ t: number; en: number; x: number; y: number; ancho: number; rot: number; apaga?: number; children: React.ReactNode }> = ({ t, en, x, y, ancho, rot, apaga = 0, children }) => {
+  const ks = tramo(t, en - 0.16, 0.16, 'tenso');
+  if (ks <= 0) return null;
+  return (
+    <div style={{ position: 'absolute', left: x, top: y, width: ancho, transform: `rotate(${rot}deg) scale(${mix(1.7, 1, ks) + asienta(t, en, 0.06, 30, 12)})`,
+      transformOrigin: '50% 50%', opacity: clamp(ks * 2.5) * (1 - apaga) }}>
+      {children}
+    </div>
+  );
 };
 
 /** Texto a máquina: aparece letra por letra desde `en` a `cps` letras por segundo. */
@@ -60,20 +168,27 @@ export type ActaProps = {
   nombre: CampoActa;
   cargo: CampoActa;
   filas: CampoActa[];
-  sello: SelloActa;
+  /**
+   * Qué le pasó. Sin sello, el acta queda **abierta**: el lugar del sello se ve vacío (un recuadro punteado) y los campos
+   * con `valor` vacío, en blanco. Un sello con tono `continua` (`selloContinua()`) es el banderín grande de un caso que
+   * sigue sin veredicto. Con dos sellos, el **sello de dos pasos** (DESTITUIDO · 1831 → MINISTRO DE HACIENDA · 1843): el
+   * primero se aclara cuando cae el segundo y el corrector traza una flecha del uno al otro (lo que vino después).
+   */
+  sello?: SelloActa | SelloActa[];
+  /** Sello chico CONTINÚA al margen de un acta que ya tiene su sello (`selloContinua(n).texto`). */
+  continua?: ContinuaActa;
   /** Velocidad de la máquina (letras por segundo). En un episodio la da la voz; 40 deja leer a 17 l/s sin esperar. */
   cps?: number;
   /** Segundo en que entra la carpeta (cae sobre la mesa). */
   entra?: number;
 };
 
-export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, filas, sello, cps = 40, entra = 0 }) => {
+export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, filas, sello, continua, cps = 40, entra = 0 }) => {
   const kE = tramo(t, entra, 0.55, 'tenso');
-  // el golpe del sello mueve apenas la hoja (papel sobre carpeta: no se deforma, se sacude 2 px)
-  const golpe = asienta(t, sello.en, 2.2, 38, 16);
-  const ks = tramo(t, sello.en - 0.16, 0.16, 'tenso');
-  const color = TONOS[sello.tono];
-  const tinta = ENTINTADO[sello.tono === 'apagado' ? 'hueco' : 'lleno'];
+  const sellos = sello === undefined ? [] : Array.isArray(sello) ? sello : [sello];
+  const dosPasos = sellos.length > 1;
+  // el golpe de cada sello mueve apenas la hoja (papel sobre carpeta: no se deforma, se sacude 2 px)
+  const golpe = [...sellos.map((s) => s.en), ...(continua ? [continua.en] : [])].reduce((g, en) => g + asienta(t, en, 2.2, 38, 16), 0);
   // el texto completo ocupa su lugar desde el principio (invisible) y la máquina escribe encima: nada se corre al escribir
   const reserva = (completo: string, escrito: string, estilo: React.CSSProperties) => (
     <div style={{ position: 'relative', ...estilo }}>
@@ -81,9 +196,19 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
       <div style={{ position: 'absolute', left: 0, top: 0, right: 0 }}>{escrito}</div>
     </div>
   );
+  // campo pendiente (acta abierta): una línea en blanco, punteada, del alto de un renglón
+  const enBlanco = (tam: number) => <div style={{ height: tam * 1.22, width: '62%', borderBottom: `2px dotted ${ETIQUETA}99` }} />;
   const campo = (c: CampoActa, tam: number, fam: string = fuente.maquina) =>
-    reserva(c.valor, aMaquina(c.valor, t, c.en, cps), { fontFamily: fam, fontSize: tam, color: TINTA, lineHeight: 1.22 });
+    c.valor === '' ? enBlanco(tam) : reserva(c.valor, aMaquina(c.valor, t, c.en, cps), { fontFamily: fam, fontSize: tam, color: TINTA, lineHeight: 1.22 });
   const etiqueta = (s: string) => <div style={{ fontFamily: fuente.imprenta, fontSize: 25, color: ETIQUETA, letterSpacing: '0.08em', lineHeight: 1, marginBottom: 4 }}>{s}</div>;
+  // dónde cae cada sello: uno solo, como siempre; dos pasos, el primero más arriba y el segundo debajo, girado al revés
+  const lugar = (i: number) => (dosPasos
+    ? (i === 0 ? { x: 44, y: 628, ancho: 300, rot: -9 } : { x: 64, y: 762, ancho: 300, rot: 4 })
+    : { x: 50, y: 640, ancho: 330, rot: -10 });
+  const segundo = dosPasos ? sellos[1] : undefined;
+  const apagaPrimero = segundo ? 0.45 * tramo(t, segundo.en, 0.3, 'natural') : 0;
+  const kFlecha = segundo ? tramo(t, segundo.en + 0.25, 0.4, 'ligero') : 0;
+  const kTachaC = continua?.tachaEn === undefined ? 0 : tramo(t, continua.tachaEn, 0.4, 'tenso');
   return (
     <div style={{ position: 'absolute', inset: 0, background: '#241c15', overflow: 'hidden' }}>
       {/* la mesa: madera oscura con luz de lámpara */}
@@ -131,27 +256,35 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
             ))}
           </div>
           <div style={{ position: 'absolute', left: 60, top: 600 }}>{etiqueta('QUÉ LE PASÓ')}</div>
-          {/* el sello: cae hacia la cámara (no se deforma: se pasa de tamaño y vuelve) sobre la columna de la foto */}
-          {ks > 0 ? (
-            <div style={{ position: 'absolute', left: 50, top: 640, width: 330, transform: `rotate(-10deg) scale(${mix(1.7, 1, ks) + asienta(t, sello.en, 0.06, 30, 12)})`, transformOrigin: '50% 50%', opacity: clamp(ks * 2.5) }}>
-              <svg viewBox="0 0 380 190" width={330} height={165} style={{ overflow: 'visible', mixBlendMode: 'multiply' }}>
-                <defs><FiltroDesgaste id="acta-sello" semilla={11} desgaste={tinta.desgaste} /></defs>
-                <g filter="url(#acta-sello)" opacity={tinta.opacidad}>
-                  <rect x={6} y={6} width={368} height={178} rx={10} fill="none" stroke={color} strokeWidth={tinta.marco} strokeDasharray={tinta.raya} />
-                  <rect x={20} y={20} width={340} height={150} rx={5} fill="none" stroke={color} strokeWidth={tinta.filete} />
-                  {tinta.raya ? <rect x={27} y={27} width={326} height={136} rx={4} fill="none" stroke={color} strokeWidth={tinta.filete} /> : null}
-                  {sello.texto.split(' ').length > 2
-                    ? (() => {
-                      const p = sello.texto.split(' ');
-                      const corte = Math.ceil(p.length / 2);
-                      return [p.slice(0, corte).join(' '), p.slice(corte).join(' ')].map((l, i) => (
-                        <text key={i} x={190} y={86 + i * 56} textAnchor="middle" fill={color} fontFamily={fuente.afiche} fontWeight={tinta.peso} fontSize={tinta.raya ? 46 : 50} letterSpacing={tinta.raya ? 4 : 2}>{l}</text>
-                      ));
-                    })()
-                    : <text x={190} y={116} textAnchor="middle" fill={color} fontFamily={fuente.afiche} fontWeight={tinta.peso} fontSize={70} letterSpacing={3}>{sello.texto}</text>}
-                </g>
-              </svg>
-            </div>
+          {/* acta abierta: el lugar del sello, vacío */}
+          {sellos.length === 0 ? (
+            <div style={{ position: 'absolute', left: 58, top: 646, width: 314, height: 150, border: `2.5px dashed ${ETIQUETA}88`, borderRadius: 8, transform: 'rotate(-2deg)' }} />
+          ) : null}
+          {sellos.map((s, i) => {
+            const l = lugar(i);
+            return (
+              <SelloCae key={i} t={t} en={s.en} x={l.x} y={l.y} ancho={l.ancho} rot={l.rot} apaga={i === 0 ? apagaPrimero : 0}>
+                <SelloTinta id={`acta-sello-${i}`} texto={s.texto} tono={s.tono} ancho={l.ancho} semilla={11 + i * 7} />
+              </SelloCae>
+            );
+          })}
+          {/* dos pasos: el corrector une el primero con el segundo (lo que vino después) */}
+          {kFlecha > 0 ? (
+            <svg width={120} height={200} style={{ position: 'absolute', left: 318, top: 650, overflow: 'visible' }}>
+              <path d="M8 40 C70 50 82 110 40 168" fill="none" stroke={ROJO_CORRECTOR} strokeWidth={6} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - kFlecha} />
+              {kFlecha > 0.92 ? <path d="M24 150 L40 170 L60 154" fill="none" stroke={ROJO_CORRECTOR} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" /> : null}
+            </svg>
+          ) : null}
+          {/* CONTINÚA chico, al pie de la hoja, a la derecha: el caso sigue en otro episodio */}
+          {continua ? (
+            <SelloCae t={t} en={continua.en} x={1000} y={846} ancho={360} rot={-3}>
+              <SelloTinta id="acta-continua" texto={continua.texto} tono="continua" ancho={360} semilla={29} />
+              {kTachaC > 0 ? (
+                <svg width={360} height={94} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
+                  <path d={`M6 70 L${mix(6, 340, kTachaC)} ${mix(70, 22, kTachaC)}`} stroke={ROJO_CORRECTOR} strokeWidth={7} strokeLinecap="round" />
+                </svg>
+              ) : null}
+            </SelloCae>
           ) : null}
         </div>
       </div>

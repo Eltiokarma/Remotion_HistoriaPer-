@@ -125,7 +125,7 @@ Los [recursos separados de la escena 2](diseno/recursos-escena02/README.md) son 
 
 ## Recursos vectoriales de la escena 3 (17 de noviembre de 2026)
 
-Los [recursos separados de la escena 3](diseno/recursos-escena03/README.md) son ilustración propia hecha en VectorCraft mediante MCP. El despacho, la hacienda, el tintero, los folios, las placas y los conectores son nuevos y genéricos: no reproducen el expediente, el despacho ni la hacienda reales. Se reutilizan sin cambios la pizarra, el vale y la carpeta del expediente de la escena 2. Los textos de los folios resumen Q, p. 171 (Novoa, Elías, Echenique, Torrico y los montos en vales) y Q, p. 170 (la serie de 1851 y 1852); cada folio lleva su nota de fuente y se identifica como resumen editorial. La frase del storyboard «Torrico aseguró a Novoa que solo con él podría aprobarse» no se usó porque la ficha bibliográfica solo respalda la «participación directa de Torrico»; queda `[VERIFICAR]` contra la página impresa. No se realizó una nueva lectura independiente de las fuentes.
+Los [recursos separados de la escena 3](diseno/recursos-escena03/README.md) son ilustración propia hecha en VectorCraft mediante MCP. El despacho, la hacienda, el tintero, los folios, las placas y los conectores son nuevos y genéricos: no reproducen el expediente, el despacho ni la hacienda reales. Se reutilizan sin cambios la pizarra, el vale y la carpeta del expediente de la escena 2. Los textos de los folios resumen Q, p. 171 (Novoa, Elías, Echenique, Torrico y los montos en vales) y Q, p. 170 (la serie de 1851 y 1852); cada folio lleva su nota de fuente y se identifica como resumen editorial. La frase del storyboard «Torrico aseguró a Novoa que solo con él podría aprobarse» no se usó porque la ficha bibliográfica solo respalda la «participación directa de Torrico»; se confirmó después contra la página: Q, p. 171, «gracias a la participación directa de Torrico, quien le aseguró a Novoa que el reclamo solamente podría ser aprobado con su intervención» (cotejada el 9 de noviembre y el 1 de diciembre de 2026); la voz la dice desde el guion v2. No se realizó una nueva lectura independiente de las fuentes.
 
 ## Locución completa (19 de noviembre de 2026)
 
@@ -246,6 +246,8 @@ Pedido de Gerson: que en la carta de Elías (escena 3, plano 3.2) se vea lo que 
 | 500 000–600 000 | ≈ 70–85 millones (68–89 con el rango) |
 | 948 500 | ≈ 135 millones |
 | 180 000 | ≈ 26 millones |
+| 5 000 000 | ≈ 715 millones (685–740 con el rango) |
+| 24 000 000 | ≈ 3400 millones (3288–3552 con el rango) |
 
 **Límites.** Es un ajuste por precios al consumidor de EE. UU., no del Perú, porque no hay una serie peruana continua desde 1852. Además, mide poder de compra de bienes corrientes. Medido como parte de la economía de la época, el peso de esas sumas sería mucho mayor. Por eso va con asterisco y la palabra «aproximada». Si se actualiza el tipo de cambio, se rehace la cuenta.
 
@@ -311,3 +313,53 @@ Siluetas de los coroneles, una por persona: Coz se queda con `medallon-silueta-c
 Saco, la del mariscal (bicornio y banda) volteada (`../expediente/siluetas.py`, por programación). Para La Fuente en 1852 sirve
 `medallon-la-fuente.png` (foto de vejez de Courret); el Ep. 2 usa `medallon-la-fuente-1825.png`.
 
+## Guion v3, pasada de fe y decisiones cerradas (1 de diciembre de 2026)
+
+Altas que pedían `revision_manuscrito_v3.md` §7 y `revision_manuscrito_v3_fe.md` §6, integradas el 1 de diciembre de 2026 con
+las decisiones cerradas por Gerson el mismo día (`../DIRECCION_EXPEDIENTE.md` §15). Cotejadas en la transcripción de Q
+(`../../bibliografia/quiroz-2013-texto/Parte_02_PDF_104-206.md` y `Parte_06_PDF_515-616.md`) por la pasada de fe.
+
+**Páginas nuevas de la voz (v3).**
+- Q, p. 169: reclamos no reconocidos o garantizados con billetes depreciados; «mediante los recursos públicos del guano».
+- Q, p. 170: la ley de 1850 y el gobierno de Castilla (p. 169). La voz dice «en el gobierno de Ramón Castilla, se dio una ley»: el libro no dice que Castilla la diera.
+- Q, p. 171: «Echenique personalmente le comunicó a Elías que el reclamo de Novoa no había cumplido con el plazo oficial para su aprobación»: respalda «le dijo en persona a Elías» (ESC 3) y el acta de Echenique. En pantalla, `FUERA DE PLAZO` va sin comillas: no es cita textual.
+- Q, p. 171 y n. 112: «Este flagrante conflicto… llevó a Elías a denunciar la naturaleza corrupta del proceso de consolidación en dos cartas dirigidas a Echenique y publicadas en un periódico local en agosto de 1853»; la segunda carta, del 16 de agosto, es la fuente del caso Novoa. Respalda «Elías denunció la consolidación en dos cartas…, y ahí contó este caso» y «Lo sabemos por el propio Elías» (D2).
+- Q, p. 173: «Algunos historiadores se han hecho eco de la interesada justificación que Echenique hiciera de esta descarada corrupción».
+- Q, p. 174: «confiaba excesivamente en Juan Crisóstomo Torrico»; «primero como premier y luego como jefe del estratégico Ministerio de Guerra»; «El núcleo central lo constituían jefes militares»; «acumuló un cuantioso fondo privado con lo obtenido ilegalmente con la consolidación»; Echenique y la mayoría de sus ministros «encabezaban obscuros intereses»; La Fuente, «nuestro viejo conocido» (la voz dice «un personaje que el libro de Quiroz ya venía siguiendo»), con «una participación probada en lo cobrado ilícitamente con la consolidación».
+- Q, n. 120: Torrico, 23 100 pesos en vales y «una participación mucho mayor».
+- Q, n. 121: La Fuente, 82 500, y las dos cartas («Tiene U. a la firma»: los vales los firmaba el ministro de Hacienda); en pantalla, `U.: USTED`.
+- Q, n. 122: Coz 731 200 (el 5.º monto más grande), Saco 78 800 (puesto 50), Rivas 77 500 (puesto 53); p. 175: «figuras satélites intermediarias en los tratos de la consolidación», «bajo la influencia y el mando» (el rótulo de la flecha es `A SUS ÓRDENES`).
+- Q, p. 175: Tristán, 124 000, que «repentinamente se vio involucrado»; la viuda del ministro de Hacienda Piérola.
+- Q, p. 176: las «mal habidas fortunas» de Cotes y Torrico.
+- Q, n. 126: Echenique «juró… no haberse beneficiado» personalmente; 13 800 oficiales; «se sospechaba» que recibió hasta dos millones.
+- Q, p. 153: La Fuente obligado a dejar la vicepresidencia «en abril de 1831, acusándolo de conspiración y peculado» (cotejado el 1 de diciembre de 2026). Q, p. 158: ministro de Hacienda en 1843.
+- Q, fig. 3 (pie): «Ministro Juan Crisóstomo Torrico, 1851-1854»: los años del acta de Torrico.
+- Q, p. 550 y cuadro A.7, p. 551: el A.7 sale de los costos por década; primer gobierno de Castilla 41 % del gasto y 4,1 % del PBI; Echenique 65 % y 5,0 %. Respalda los dos renglones nuevos de la barra (`EL MISMO COSTO EQUIVALE AL 5 % DEL PBI`). Si el A.7 incluye la inversión perdida sigue [VERIFICAR].
+- Q, p. 179 y n. 139: Mendiburu, Murrieta, 10 de septiembre de 1852.
+- Ficha `../../bibliografia/quiroz-2013.md`, pp. 38, 40, 45, 54, 536 y 537 (la definición; «como usualmente se asume»; el aceite y la grava, p. 40) y n. 117 (la «cínica pretensión» de Echenique): pendientes de registro desde el v2.
+- `MIDAS: EL REY DEL MITO QUE VOLVÍA ORO TODO LO QUE TOCABA` (tiza, ESC 1) y `PECULADO: ROBAR LOS FONDOS PÚBLICOS QUE UNO TIENE A SU CARGO` (ESC 4): [DEF], de memoria; *peculado* por confirmar en el DLE.
+
+**La exageración por niveles (D5, con la decisión de §15).** El nivel lo da el monto en vales que da la fuente, y la
+responsabilidad la da la página; la sospecha no sube de nivel. **Nivel 3** (cadena gruesa y larga, dos pares de lentes): Coz
+(731 200, n. 122; p. 175). **Nivel 2** (cadena mediana, un par): Tristán (124 000, p. 175), La Fuente (82 500, p. 174 y n. 121) y
+**Torrico** (23 100 oficiales, n. 120; «cuantioso fondo privado», p. 174; «fortuna mal habida», p. 176). Torrico va en el 2 y no en
+el 3 por decisión de Gerson (§15): la talla sigue al monto que da la fuente, y su monto oficial es bajo aunque Quiroz diga que su
+participación fue «mucho mayor». **Nivel 1** (cadena fina, un par): Saco (78 800) y Rivas (77 500), satélites (p. 175 y n. 122), y
+Echenique (13 800, n. 126; p. 174; los dos millones son sospecha). Los recortes son los de la muestra 18 (`Pegado`); los tamaños
+nuevos (cadena fina, mediana y gruesa; segundo par de lentes), cuando se hagan, con su origen.
+
+**Medallón de Quiroz en el Ep. 3.** Reutiliza `public/videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png`; origen,
+decisión de Gerson y riesgo en `../001-el-hombre/fuentes.md`. Fechas 1956–2013: Prólogo, p. 15. «Alfonso Quiroz estudió la
+documentación oficial» (ESC 5) es [INF] razonable: Q, p. 172, dice «El estudio independiente de la documentación oficial…» sin
+nombrar al autor, y la n. 116 remite a su libro de 1987.
+
+**`RECREACIÓN`** (§14). Llevan el rótulo, por ser ilustración generada con texto real encima: el vale (`OBLIGACIÓN DEL ESTADO`), los
+vales con nombres (`CARRIÓN`, `ALBERTINI`), el folio del expediente de Novoa, el recorte de periódico de 1853, las cartas de La
+Fuente y la página de la *Vindicación* (`RECREACIÓN · PARÁFRASIS DE Q, p. 173`).
+
+**Recursos.** La sorpresa del gato (ESC 6) va sobre **fondo ocre** (Gerson, §15; el fondo se cambia por programación sobre
+`gato-sorpresa.png`, id `cca8aef7-ae2a-4983-a0d3-f1a39a4f89f0`); el cuervo (ESC 4), hoja v2 `f50e10e8-03cb-45f1-b162-19d1b95f8fe6`;
+recortes de época en semitono y marcos de foto, cuando se hagan, con su origen y licencia (términos de Higgsfield [VERIFICAR],
+como los demás generados). El gallinazo y el cigarro, recortados del grabado de 1855: misma licencia que el grabado (dominio
+público; la copia es la del libro, Q, entre pp. 158–159). Tristán va con `medallon-tristan.png` (no con la silueta de anciano);
+La Fuente, con `medallon-la-fuente.png` (Courret, vejez), y sale el [VERIFICAR] sobre Drexel.
