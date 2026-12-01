@@ -111,9 +111,24 @@
       "bytes": 7716945,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/hojas/recortes-hoja-3.png": {
+      "sha256": "9f0d514be25d1ff2eb95cb8038dcb71b44255fb224d8629763b9645d881b34a1",
+      "bytes": 9042702,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/mascotas/cuervo-hoja-2.png": {
       "sha256": "6e65108f1ccbf4f44aaa363e1939473f3586963a529a70ad0a6523fdd2e7d0fa",
       "bytes": 4218869,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo-hoja-3.png": {
+      "sha256": "69ce773403f676c2f41ac9a2f37bf2503a84a742d00f4ac575d81d77adf34cae",
+      "bytes": 4044114,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo-hoja-4.png": {
+      "sha256": "c0f86ea680ec063639d84d694d64b5d050e4a14d7d375ba1005ef175ab538eb6",
+      "bytes": 3884526,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/mascotas/cuervo-hoja-v1.png": {
@@ -141,6 +156,11 @@
       "bytes": 1094274,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-aterriza.png": {
+      "sha256": "ff62fa01049811b3d40a1f2cf0f43c9264982187320834651a45be5b94cc67a4",
+      "bytes": 829669,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-chinche-frente.png": {
       "sha256": "01d08d9d8bf06f745e9380c26298602969e4cab286a2b799890266441d9159f5",
       "bytes": 671958,
@@ -149,6 +169,11 @@
     "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-chinche-perfil.png": {
       "sha256": "5b01d117bbbacd3caa87c6d336cea3b64d20a3e2d9b4275ef320b23aba751c6a",
       "bytes": 741231,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-cono.png": {
+      "sha256": "aa8d8fa28b869506eea7b997834f4e206d29596a1297f8beff66c1de5e208e31",
+      "bytes": 648606,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-frente-v1.png": {
@@ -196,6 +221,16 @@
       "bytes": 503574,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-llega-chinche.png": {
+      "sha256": "38709e4574d0a2323d713961d9fb258cd575f55314fc5e031827a722f7dd7e0b",
+      "bytes": 597265,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-moneda.png": {
+      "sha256": "0dddf5d5ef7f564c7681787321cfd23ef44f77de383d36ca2cc2c081fd8da171",
+      "bytes": 644990,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-perfil-v1.png": {
       "sha256": "5bde01ad871933e69424cc2ce929d08092be785330cb37b0f96bf8a0449a7178",
       "bytes": 650146,
@@ -231,6 +266,26 @@
       "bytes": 755680,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-vuela-abajo.png": {
+      "sha256": "4a825f50862e14af29a5d906b3897af1004cf5539279d5a8605bdab8aaa3958a",
+      "bytes": 700701,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-vuela-arriba.png": {
+      "sha256": "29db4cd6d60631239866022b7ad73d6fc95fd706d7eb7d3a423506fa034626d7",
+      "bytes": 779565,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-vuela-cono.png": {
+      "sha256": "ecb3ca4c7a3b448bd2ef5562dfb514e15312421d16006dc60ff433784c1e04d6",
+      "bytes": 847869,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/cuervo/cuervo-vuela-moneda.png": {
+      "sha256": "cdd606767a9f83ea9502740d4382531840df8390729fa1fa0d92c77c10e7e708",
+      "bytes": 969139,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/mascotas/cuervo/galleta.png": {
       "sha256": "61793d5fb390b5517077427c7562af90b41d938351e77253a231d235fbf43bf5",
       "bytes": 68481,
@@ -239,6 +294,11 @@
     "public/compartido/imagenes/expediente/mascotas/gato-hoja-2.png": {
       "sha256": "1b63819178ab1a290cce1cc2585e5895205017a80340d1ef03da0d87bfa92751",
       "bytes": 5205531,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato-hoja-3.png": {
+      "sha256": "bcd00f32fa52bc2107bf3abdf3ad77af6b1bca4bd496a770698f7d3d5d0af98b",
+      "bytes": 4499127,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/mascotas/gato-hoja-v1.png": {
@@ -274,6 +334,21 @@
     "public/compartido/imagenes/expediente/mascotas/gato-sorpresa.png": {
       "sha256": "7642676ed954806a8895069bd42d111aa59567b7a999b8c5cfc39cc6cf13602b",
       "bytes": 4220243,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-asomado.png": {
+      "sha256": "c5058e9edbdb3119f00e76dd41dd21ba537fb31bbf13f37502a87451ee36686e",
+      "bytes": 373139,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-comiendo.png": {
+      "sha256": "adf6b53ae18d6c17833546756085c9d1463366d1d3fcfef75d18d290a976104c",
+      "bytes": 993311,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-escondido.png": {
+      "sha256": "4571ceb981ccd52bbf0c0744f52285012511210f8f9365305b7def98ef34fd8c",
+      "bytes": 694135,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/mascotas/gato/gato-frente-v1.png": {
@@ -321,6 +396,11 @@
       "bytes": 1028124,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/mascotas/gato/gato-satisfecho.png": {
+      "sha256": "50751765f000a469f4dc958a4a276b9a7912347111f43227d38673cf05719d25",
+      "bytes": 1138846,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/mascotas/gato/gato-sorprendido-v1.png": {
       "sha256": "3737a6ffb773f36686e79c96a96891cbe69b1cba9bdd52e1e86f622a6ed44c0c",
       "bytes": 1070878,
@@ -349,6 +429,11 @@
     "public/compartido/imagenes/expediente/recortes/apreton-manos.png": {
       "sha256": "719b886a7a336b1414327c2ab3cdecc86e0f4dd5e2dc76f8ae8502bcaac561f6",
       "bytes": 1323445,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/badana-azogue.png": {
+      "sha256": "9ce4d9f5269e830b133ee956905d081cfb1361b5abdb519e5d3f5e62e9bfba4a",
+      "bytes": 1836579,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/recortes/barra-plata.png": {
@@ -381,9 +466,34 @@
       "bytes": 795869,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/recortes/llave-caja-real.png": {
+      "sha256": "b84a523f2a34a63d1c60284e740f54aef632b0caba3596456b9c7d2feac22d6b",
+      "bytes": 1966081,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/recortes/lupa.png": {
       "sha256": "0c592c9d80fae58cdd3a2f867686eb1511cab2e119c404e17c73ed8b445f85c7",
       "bytes": 1369103,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/moneda-plata.png": {
+      "sha256": "027e693541652245bcb99150ddb03ff7a47019cca9781862eb290a519f8f5800",
+      "bytes": 1287498,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/mula.png": {
+      "sha256": "3eb748c22a2a722dd26f6c8d61e1c3a0b955d083d55497d0aae5b2d229ec9bc7",
+      "bytes": 941305,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/pagare.png": {
+      "sha256": "08bcc8f21748ef8958bd826c59e95e1882660aeceb4f273047036042ccb081fa",
+      "bytes": 3147879,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/plata-pina-cono.png": {
+      "sha256": "a1a7594a6d712516a0bd724fa4bc28227df30d72166a69a859998fb95ea7fae1",
+      "bytes": 1943157,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/recortes/pluma-tintero.png": {
@@ -1606,6 +1716,26 @@
       "bytes": 6812263,
       "subido": "2026-11-29"
     },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/derrumbe-1-intacta.png": {
+      "sha256": "c33a542a3858f19c9538a750cb52a7cf363c18e9c4d88eedb777926f1375f0d8",
+      "bytes": 8553560,
+      "subido": "2026-12-01"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/derrumbe-2-cede.png": {
+      "sha256": "e2d409d00885c758cb50b2fc1ceb4f394bda3be71766989603ff8158edafa6c1",
+      "bytes": 9723410,
+      "subido": "2026-12-01"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/derrumbe-3-polvo.png": {
+      "sha256": "2a8c3bdbbbedcdd465db8e91c6206cb32db4340b8c6920cd9210f3a6300bdabf",
+      "bytes": 10738872,
+      "subido": "2026-12-01"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/derrumbe-4-escombro.png": {
+      "sha256": "5e0fc067c1fe34f2bc178271a027c07a429a4fc3c106d8840e5f65f21fe60d6a",
+      "bytes": 9694075,
+      "subido": "2026-12-01"
+    },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/fig-mitayos.png": {
       "sha256": "94dd9d1cf70359bc5a6d97ecb6173d521507077ba0a85279309be4c3ad92a40a",
       "bytes": 3947857,
@@ -1641,6 +1771,11 @@
       "bytes": 4321390,
       "subido": "2026-11-29"
     },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-viejo-minero.png": {
+      "sha256": "4c1eb0eb6b76c0b830d5e23aa7008b862973c8d4f3d2e81bcf968a1fb4f2eed6",
+      "bytes": 375430,
+      "subido": "2026-12-01"
+    },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-virrey.png": {
       "sha256": "a67be57e55fe97b62acceb22fd662690a4897fa46f6a601d8b68739a539ae4c9",
       "bytes": 4865378,
@@ -1675,6 +1810,31 @@
       "sha256": "f8af2ca578cfee8b374807ba26c3494930d8b203a20c591d30bd185423ba5ad3",
       "bytes": 6524729,
       "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-hoja-a3.png": {
+      "sha256": "2ff6beb4fd4c0fa4715429b9b52fc4f4cfdc26dcffb7cd657a7827a03c401ab7",
+      "bytes": 2886309,
+      "subido": "2026-12-01"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-intendente.png": {
+      "sha256": "8bebd691c00d6efeec0c6a16879184c1cabb5e8bc6651ead18108e0a039108ef",
+      "bytes": 663848,
+      "subido": "2026-12-01"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-tres-empleados.png": {
+      "sha256": "6ba1d97b812e657d34c466b55f01411575e34d3647e9b6a6b6bb997767d57a7d",
+      "bytes": 685373,
+      "subido": "2026-12-01"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-tupac-amaru-de-pie.png": {
+      "sha256": "1c0b262092994b330282e251dc2ee9f5feb4b88a5b503efce87abc949f9d67ba",
+      "bytes": 368194,
+      "subido": "2026-12-01"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-viejo-minero.png": {
+      "sha256": "a4263a99d4af130ff39b8faa06ead982c25a072b82e5ed1db0ee9ea4b97b0773",
+      "bytes": 380945,
+      "subido": "2026-12-01"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/miniaturas/hf-a-mina.png": {
       "sha256": "f5e1217991a4210a63f6fa3cecde96dff652921a5c83d4aa69838819fd5f9e0f",

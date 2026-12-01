@@ -159,3 +159,47 @@ después el **ocre para toda la serie** (DIRECCION_EXPEDIENTE §15); negro y ver
 - Primera versión (descartada): solo cambiaba el fondo que toca el borde y dejaba puntitos rojos entre los pelos; una
   segunda, con solo el umbral de exceso de rojo, teñía 125 929 píxeles de los ojos. Ninguna llegó a un clip final salvo
   la primera, en el render del corcho que se rehízo.
+
+## Recursos del A3 del Ep. 1 (2026-12-01)
+
+Recortes y mascotas que pide el A3 del Ep. 1 (`videos/005-la-plata-y-el-mercurio/recursos_A3.md`; los del episodio, derrumbe
+y siluetas, en su `fuentes.md`, «Recursos del A3»). Mismos ajustes (`gpt_image_2_6`, 16:9, `2k`, `high`, transparente); cada
+hoja con **nuestra hoja vigente como referencia** (`image_references`, subidas de nuevo el 2026-12-01). **Sin aprobar por
+Gerson.** Corte: `python3 laboratorio/muestras/18-expediente/recortar_a3.py` (desde `historia/`): un componente del alfa
+opaco (> 200) por pieza; brillos y espinas se pegan a la pieza más cercana; la sombra de papel de los recortes se descarta
+(la pone `Recorte.tsx`).
+
+| Momento | Créditos |
+|---|---|
+| Antes (`balance`) | 693 |
+| Después de 8 imágenes (4 de esta tabla y 4 del episodio) | **677** |
+| **Gastado en total** | **16** (tope 30), sin repeticiones |
+
+| Archivo | Id de generación | Prompt resumido | Créditos |
+|---|---|---|---|
+| `hojas/recortes-hoja-3.png` → `recortes/{llave-caja-real,badana-azogue,pagare,moneda-plata}.png` | `e5b85c9b-4962-4cdd-83ad-93fa7a94c804` | Referencia `recortes-hoja-1.png`. Cuatro recortes de fines del XVIII con borde de tijera: llave de hierro de caja real; badana (bolsa de cuero) atada, redonda como llena de azogue; pagaré doblado con lacre marrón y renglones de garabatos sin letras; moneda macuquina de plata con cruz y escudos, sin letras ni números | 2 |
+| `mascotas/gato-hoja-3.png` → `mascotas/gato/gato-{escondido,asomado,comiendo,satisfecho}.png` | `ab0031b9-103a-4735-b1d4-f64c945370a6` | Referencias `gato-hoja.png` y `gato-hoja-2.png`. El mismo gato: agachado tapándose la cabeza con las patas (se esconde); solo cabeza y patas sobre un borde recto (se asoma, de reojo); sentado comiendo el pescado ocre con los ojos cerrados; de pie lamiéndose la pata, panza llena, espinas a los pies | 2 |
+| `mascotas/cuervo-hoja-3.png` → `mascotas/cuervo/cuervo-{moneda,cono,vuela-cono,vuela-moneda}.png` | `b2709da2-7ff4-4b93-a3a3-e1a43c0e4e3c` | Referencias `cuervo-hoja.png` y `cuervo-hoja-2.png`. El mismo cuervo (pupila chica hacia adelante, sin ceño): posado con una moneda de plata brillante en el pico (destello blanco); posado con el conito de plata piña en el pico; volando a la derecha con el conito; volando con la moneda | 2 |
+| `mascotas/cuervo-hoja-4.png` → `mascotas/cuervo/cuervo-{vuela-arriba,vuela-abajo,aterriza,llega-chinche}.png` | `523ef147-d267-48c9-8fd2-aa0ba21589d9` | Mismas referencias. Vuelo y aterrizaje hacia la derecha: alas arriba; alas abajo; frenando con las alas abiertas y las patas adelante; recién posado en la chinche marrón con las alas a medio plegar | 2 |
+
+**Por programación (0 créditos):** `recortes/mula.png` (la mula de adelante de `005…/obj-mulas.png`) y
+`recortes/plata-pina-cono.png` (desde `005…/obj-plata-pina.png`), con `semitono_recortes.py`: solo lo opaco (> 200, así sale el
+halo rojo que traía la imagen de las mulas), puntos a 45° de tinta `#231a12` sobre papel `#efe8d8` (los colores del filtro de
+`Recorte.tsx`) y borde blanco irregular de tijera. Van con `semitono={false}` y `borde={0}` en `Recorte` (ya lo traen).
+
+**Revisión (mirada cada hoja y cada pieza cortada, en `contactos` del agente):**
+
+- **Texto legible:** ninguno. El pagaré tiene renglones de garabatos; la moneda, cruz y escudos sin letras; la moneda del
+  cuervo, una corona de laurel sin letras.
+- **Caras de personas reales:** ninguna.
+- **Época:** llave, badana, pagaré y macuquina sirven para fines del XVIII. La badana es el envase que este archivo ya proponía
+  para el azogue del XVIII (en lugar del frasco de hierro del XIX); sigue [VERIFICAR] contra una fuente antes de afirmarlo.
+- **Ojo del gato, medido:** mediana del iris (207, 138, 47) en la hoja nueva contra (206, 141, 46) en `gato-hoja-2`: no hizo
+  falta corregir el ocre. Mismo ultramar, rayado, bigotes y cola.
+- **Cuervo:** mismas plumas, pico y patas; pupila chica y hacia adelante (vivo, sin ceño) en las ocho poses. La moneda y el
+  conito los lleva en el pico (el chiste de la ESC 5 sin armarlo por programación). En `cuervo-vuela-abajo` el cuerpo va más
+  inclinado que en `vuela-arriba`: entre las dos hace falta un intermedio de rotación en Remotion.
+- **Rojo:** ninguno.
+- **Escala:** el gato comiendo mide 971 px y de pie 1186 px en la hoja (la de `gato-hoja-2`, 1206): conviene sumar las poses a
+  `POSES_GATO` con su altura relativa, como en la muestra 19. `gato-asomado` termina en un corte recto abajo: va detrás de un
+  borde (una cartulina, el marco del corcho).

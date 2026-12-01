@@ -250,13 +250,13 @@ recotejar cuando vuelva.
 | `A UNOS 3600 METROS DE ALTURA` | pantalla | igual que la fila de 1757 («a unos 3.600 metros»); cambia la forma, no el dato | 59 | [Q] |
 | Flecha `LO DENUNCIA` (Ulloa a Vega) | pantalla | sin dato nuevo; la cifra sigue en la fila de los 30 000 | 85 y n. 59 | [Q→Ulloa] |
 | Sorpresa del gato (`mascotas/gato-sorpresa.png`, id `cca8aef7-ae2a-4983-a0d3-f1a39a4f89f0`, `gpt_image_2_6`, 2 créditos) sobre **fondo ocre** | imagen | diseño propio; el fondo se cambia por programación (decisión de Gerson, §15) | — | licencia de las salidas [VERIFICAR] |
-| Recortes: reloj de bolsillo y badana de azogue | imagen | reloj: hoja `40555284-d420-4e03-9703-5774c938d512`; badana: por generar (envase del XVIII [VERIFICAR]) | — | — |
+| Recortes: reloj de bolsillo y badana de azogue | imagen | reloj: hoja `40555284-d420-4e03-9703-5774c938d512`; badana: `recortes/badana-azogue.png`, hoja `e5b85c9b-4962-4cdd-83ad-93fa7a94c804` (ver «Recursos del A3»; envase del XVIII [VERIFICAR]) | — | — |
 
 ### ESC 1, 2, 4, 6 y 7 · imágenes del corcho
 
 Las flechas no traen datos nuevos: cada rótulo sale de `../expediente/reparto.json` con la página que ya está arriba. Imágenes:
 pluma y tintero y sello de lacre (hoja `40555284-…`), bolsa de monedas (hoja `67fd9603-e43f-4bb1-821f-e3861bed1162`), la mula en
-semitono hecha por programación desde `obj-mulas.png`, la llave de caja real (por generar) y, en la ESC 7, el sello `EJECUTADO`
+semitono hecha por programación desde `obj-mulas.png`, la llave de caja real (`recortes/llave-caja-real.png`, hoja `e5b85c9b-…`; la mula en semitono es `recortes/mula.png`) y, en la ESC 7, el sello `EJECUTADO`
 (Q, p. 113, «apresado y ejecutado»; ya está).
 
 | Dato | Dónde va | Cita o paráfrasis | Página | Marca |
@@ -285,7 +285,7 @@ semitono hecha por programación desde `obj-mulas.png`, la llave de caja real (p
 |---|---|---|---|---|
 | `ALCABALA (IMPUESTO A LAS VENTAS)` | pantalla | glosa nuestra; el libro nombra la alcabala entre las «rentas no recabadas» | 122 | [DEF], de memoria [VERIFICAR DLE] |
 | «solo el rey podía comprarlo y repartirlo»; «al fundir la plata» (voz de s05, se regraba) | voz | sin dato nuevo: las filas del monopolio y de la plata piña de la ESC 5 | 59; 84; 92 | [Q] |
-| Cameo del cuervo | imagen | `mascotas/cuervo/` (hoja v2 `f50e10e8-03cb-45f1-b162-19d1b95f8fe6`); el conito de plata piña en semitono desde `obj-plata-pina.png` | — | — |
+| Cameo del cuervo | imagen | `mascotas/cuervo/` (hoja v2 `f50e10e8-03cb-45f1-b162-19d1b95f8fe6`); el conito de plata piña en semitono desde `obj-plata-pina.png` (`recortes/plata-pina-cono.png`, por programación) y las poses nuevas del cuervo con el conito (`cuervo-cono`, `cuervo-vuela-cono`, hoja `b2709da2-…`) | — | — |
 
 ### ESC 6 · el acta de Ulloa (B6)
 
@@ -334,7 +334,7 @@ semitono hecha por programación desde `obj-mulas.png`, la llave de caja real (p
 |---|---|---|---|---|
 | Flecha `deuda` `CRÉDITO PÚBLICO, 1777`, de la élite que prestaba al tesoro, hacia el Ep. 2 | imagen | las filas de 1777 y 1815 de arriba; en `../expediente/reparto.json` desde el 1 de diciembre de 2026 | 115; 119 | [Q] |
 | Pezuela: cadena grande y un par de lentes; sello `DEPUESTO` | imagen | premio de 0,3 millones al año; «venalidad»; entre los que más amasaron | 124; 121; 123 | [Q] |
-| Recorte del pagaré | imagen | por generar | — | — |
+| Recorte del pagaré | imagen | `recortes/pagare.png`, hoja `e5b85c9b-4962-4cdd-83ad-93fa7a94c804` (garabatos sin letras) | — | — |
 
 ### Imágenes del expediente
 
@@ -468,4 +468,28 @@ publicar]. Revisados lado a lado con su original: conservan cara, peluca, edad y
   Aguirre (clérigo con teja) y Alasta (pelo propio atado, 1760), hoja `6d796440-f231-42a7-bbe3-e93b858bf128`.
 
 Créditos del paso 4 en `../002-saqueo-patriota/fuentes.md`, «Rostros del expediente»: 46 en total, medidos.
+
+## Recursos del A3 (1 de diciembre de 2026)
+
+Lo que faltaba para el A3 según `revision_manuscrito_v3.md` y `revision_manuscrito_v3_fe.md` («Recursos que faltan», «Piezas
+del expediente por escena», B3). Lista de archivos por escena en `recursos_A3.md`. **Modelo:** `gpt_image_2_6` vía Higgsfield,
+16:9, `2k` (2688 × 1520), calidad `high`, 2 créditos por imagen. **Créditos medidos** con `balance`: 693 antes, **677**
+después: **16** (8 imágenes, tope 30), sin repeticiones (ninguna salida falló los criterios). **Licencia:** términos de
+Higgsfield para las salidas de `gpt_image_2_6` [VERIFICAR antes de publicar], como el resto del expediente. Las piezas se
+cortaron con `../../laboratorio/muestras/18-expediente/recortar_a3.py`; el semitono por programación, con
+`../../laboratorio/muestras/18-expediente/semitono_recortes.py`. Imágenes fuera de git (falta `npm run recursos:subir`).
+
+| Archivo (en `public/videos/005…/imagenes/higgsfield/`) | Escena | Job | Cómo se hizo | Revisión |
+|---|---|---|---|---|
+| `derrumbe-1-intacta.png` | 8 | — | `bg-mina-interior.png` (A1) reescalado a 2688 × 1520, para que los cuatro cuadros midan lo mismo | — |
+| `derrumbe-2-cede.png` | 8 | `49f4bd72-63a6-4593-8d6f-ef3cf0ff0151` | Edición de `bg-mina-interior.png` (referencia subida): misma galería y cámara; el travesaño del primer marco se raja y se comba, caen piedritas y un hilo de polvo, la lámpara se mece | Encuadre medido por correlación de fase contra el intacto: desplazamiento 0 × 0 px. Sin personas |
+| `derrumbe-3-polvo.png` | 8 | `bc8eb6cb-5cca-4645-9830-52a4f2bb6083` | Igual; el travesaño partido en dos, bloques del techo cayendo, nube de polvo ocre (punteado de grabado) que tapa el fondo | Desplazamiento 0 × 0 px. Sin personas |
+| `derrumbe-4-escombro.png` | 8 | `30c698e6-b865-4785-a04e-33a9c7d9b76f` | Igual; travesaño en el suelo, postes inclinados, escombro y maderos que tapan la galería, polvo que se asienta, una lámpara apagada sobre el escombro | Desplazamiento 0 × 0 px. Sin personas ni cuerpos. Los postes quedan en «V» invertida (licencia del dibujo, no del libro) |
+| `siluetas-hoja-a3.png` → `siluetas/silueta-{viejo-minero,tupac-amaru-de-pie,tres-empleados,intendente}.png` | 8 (minero, empleados, intendente), 7 (Túpac Amaru II) | `60d9a0a8-758c-4a13-814f-8c2de3c2a3b8` | Cuatro siluetas de pie, marrón plano de la serie (referencia: `medallon-silueta-aguirre.png`), sin rasgos: viejo minero (sombrero de ala, poncho corto, bastón), cacique de tricornio y capa corta, tres empleados con un libro, intendente de peluca, banda y bastón | Sin cara ni barba (solo el contorno de perfil). El intendente trae la banda y el bordado en un marrón claro: es la única de dos tonos. Persona real sin nombre (el minero): sin rostro |
+| `medallon-silueta-viejo-minero.png` | 8 | — | Por programación (0 créditos): el busto de `silueta-viejo-minero.png` dentro del aro de `medallon-silueta-aguirre.png` | Mismo formato que las siluetas de la serie |
+
+Lo que «el libro dice» de cada uno no cambia (filas de la ESC 8 de arriba: el derrumbe se dibuja sin víctimas, p. 118, n. 142;
+los tres empleados presos y el intendente Márquez de la Plata, p. 118, n. 142). Las siluetas de los empleados y del intendente
+no son retratos: el libro no da su aspecto. Los recortes y las mascotas nuevos son compartidos: su registro está en
+`../../laboratorio/muestras/18-expediente/RECURSOS.md` («Recursos del A3 del Ep. 1»).
 
