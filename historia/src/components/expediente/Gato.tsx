@@ -11,27 +11,61 @@ import { compartido } from '../../estilo/recursos';
  * episodio.
  */
 
-export type PoseGato = 'frente' | 'perfil' | 'tranquilo' | 'robando' | 'sorprendido';
+export type PoseGato =
+  | 'frente' | 'perfil' | 'tranquilo' | 'robando' | 'sorprendido'
+  // cuadros clave de la segunda hoja (muestra 19, `mascotas/gato-hoja-2.png`)
+  | 'orejas-abajo' | 'reojo' | 'pescado-escondido' | 'tira-hilo';
 
-/** Tamaño de cada pose en la hoja recortada (px); los pies tocan el borde de abajo. */
-export const POSES_GATO: Record<PoseGato, [number, number]> = {
+/**
+ * Tamaño de cada pose recortada (px); los pies tocan el borde de abajo. El tercer número es la escala de la hoja: las
+ * poses de la primera hoja se muestran todas a `alto`; las de la segunda, a su altura real respecto de un gato de pie de
+ * 1180 px (con las orejas caídas o agachado es más bajo, no más chico).
+ */
+export const POSES_GATO: Record<PoseGato, [number, number, number?]> = {
   frente: [486, 1178],
   perfil: [441, 1189],
   tranquilo: [512, 1181],
   robando: [603, 1152],
   sorprendido: [581, 1191],
+  'orejas-abajo': [544, 1081, 1081 / 1180],
+  reojo: [510, 1206, 1206 / 1180],
+  'pescado-escondido': [549, 1206, 1206 / 1180],
+  'tira-hilo': [703, 1087, 1087 / 1180],
+};
+
+/** Dónde sale el hilo de la boca en la pose «tira-hilo», en px de la pieza (medido en recortar_mascotas.py). */
+export const BOCA_TIRA_HILO: [number, number] = [693, 315];
+
+/** Punto de la boca (fin del hilo) para un gato en (x, y) de alto `alto` con la pose «tira-hilo». */
+export const bocaDelGato = (x: number, y: number, alto: number, voltea = false): [number, number] => {
+  const [w, h, r = 1] = POSES_GATO['tira-hilo'];
+  const e = (alto * r) / h;
+  const dx = (BOCA_TIRA_HILO[0] - w / 2) * e;
+  return [x + (voltea ? -dx : dx), y - (h - BOCA_TIRA_HILO[1]) * e];
 };
 
 export const rutaGato = (p: PoseGato) => `imagenes/expediente/mascotas/gato/gato-${p}.png`;
 export const RUTA_SORPRESA = 'imagenes/expediente/mascotas/gato-sorpresa.png';
 
 /**
+ * Fondos de la sorpresa (Gerson, 2026-12-01, DIRECCION_EXPEDIENTE §14): el rojo de siempre o un fondo plano de la paleta.
+ * Los PNG de la paleta salen de `gato-sorpresa.png` cambiando solo el fondo (muestra 19, `recortar_mascotas.py`).
+ */
+export const FONDOS_SORPRESA = { rojo: '#e30d0d', negro: '#1c1b19', verde: '#5e6b4e', ocre: '#c2a878' } as const;
+export type FondoSorpresa = keyof typeof FONDOS_SORPRESA;
+export const rutaSorpresa = (f: FondoSorpresa) => (f === 'rojo' ? RUTA_SORPRESA : `imagenes/expediente/mascotas/gato-sorpresa-${f}.png`);
+
+/**
  * El gato parado en (x, y): x es el centro de los pies, y el suelo. `paso` (0–1 por paso) lo hace caminar: sube y baja
  * en arco y se mece; con `voltea` mira a la izquierda. Todas las poses se cargan siempre (ocultas) para que el cambio
  * de pose no espere una imagen.
  */
-export const Gato: React.FC<{ pose: PoseGato; x: number; y: number; alto: number; paso?: number; altoPaso?: number; voltea?: boolean; opacidad?: number }> = ({
-  pose, x, y, alto, paso, altoPaso = 14, voltea = false, opacidad = 1,
+export const Gato: React.FC<{ pose: PoseGato; x: number; y: number; alto: number; paso?: number; altoPaso?: number; voltea?: boolean; opacidad?: number;
+  /** Giro extra (grados) alrededor de los pies: inclinarse, tirar, encogerse. */ giro?: number;
+  /** Aplastar y estirar alrededor de los pies (área constante): 1 = nada; 0,96 = se encoge (suspiro). */ aplasta?: number;
+  filtro?: string;
+}> = ({
+  pose, x, y, alto, paso, altoPaso = 14, voltea = false, opacidad = 1, giro = 0, aplasta = 1, filtro,
 }) => {
   const fase = paso === undefined ? 0 : paso * Math.PI;
   const sube = paso === undefined ? 0 : Math.abs(Math.sin(fase)) * altoPaso;
@@ -39,11 +73,12 @@ export const Gato: React.FC<{ pose: PoseGato; x: number; y: number; alto: number
   return (
     <>
       {(Object.keys(POSES_GATO) as PoseGato[]).map((p) => {
-        const [w, h] = POSES_GATO[p];
-        const ancho = (alto * w) / h;
+        const [w, h, r = 1] = POSES_GATO[p];
+        const altoP = alto * r;
+        const ancho = (altoP * w) / h;
         return (
-          <div key={p} style={{ position: 'absolute', left: x - ancho / 2, top: y - alto - sube, width: ancho, height: alto, opacity: p === pose ? opacidad : 0,
-            transform: `scaleX(${voltea ? -1 : 1}) rotate(${mece}deg)`, transformOrigin: '50% 100%' }}>
+          <div key={p} style={{ position: 'absolute', left: x - ancho / 2, top: y - altoP - sube, width: ancho, height: altoP, opacity: p === pose ? opacidad : 0,
+            transform: `scaleX(${voltea ? -1 : 1}) rotate(${mece + giro}deg) scale(${1 / aplasta}, ${aplasta})`, transformOrigin: '50% 100%', filter: filtro }}>
             <Img src={compartido(rutaGato(p))} style={{ width: '100%', height: '100%', display: 'block' }} />
           </div>
         );
@@ -70,19 +105,19 @@ export const Pescado: React.FC<{ x: number; y: number; ancho: number; rot?: numb
 );
 
 /**
- * La sorpresa del gato: un corte de 1–2 s a fondo rojo, con los ojos enormes. Entra en seco (es un corte, no un fundido)
+ * La sorpresa del gato: un corte de 1–2 s a fondo rojo (o de la paleta, `fondo`), con los ojos enormes. Entra en seco (es un corte, no un fundido)
  * y la imagen se pasa apenas de tamaño y vuelve, como un golpe de cámara; sale en seco. El rojo vivo es solo de este
  * gesto (§4): es la excepción reservada.
  */
-export const SorpresaGato: React.FC<{ t: number; en: number; dura: number }> = ({ t, en, dura }) => {
+export const SorpresaGato: React.FC<{ t: number; en: number; dura: number; fondo?: FondoSorpresa }> = ({ t, en, dura, fondo = 'rojo' }) => {
   if (t < en || t >= en + dura) return null;
   const k = tramo(t, en, 0.14, 'tenso');
   const s = mix(1.12, 1, k);
   // el temblor del susto: dos cuadros de sacudida y quieto, sin azar (seno de alta frecuencia que se apaga)
   const sac = 7 * Math.exp(-(t - en) * 16) * Math.sin((t - en) * 90);
   return (
-    <AbsoluteFill style={{ background: '#e30d0d', overflow: 'hidden' }}>
-      <Img src={compartido(RUTA_SORPRESA)} style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, objectFit: 'cover',
+    <AbsoluteFill style={{ background: FONDOS_SORPRESA[fondo], overflow: 'hidden' }}>
+      <Img src={compartido(rutaSorpresa(fondo))} style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, objectFit: 'cover',
         transform: `translate(${sac}px, ${-sac * 0.5}px) scale(${s})` }} />
     </AbsoluteFill>
   );
