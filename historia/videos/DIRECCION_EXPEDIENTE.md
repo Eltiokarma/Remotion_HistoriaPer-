@@ -103,6 +103,8 @@ Campos propuestos, a ajustar:
 - quién lo denunció;
 - **a quién perjudicó** (el Estado, los mitayos, los acreedores, los pueblos del reparto…);
 - **qué le pasó**: castigado · absuelto · ascendido · **impune**, con un sello grande;
+  cuando el libro no registra ninguna pena, el sello dice **SIN PENA REGISTRADA**, no «impune»: la impunidad
+  sería una deducción nuestra (Gerson, 2026-12-01);
 - fuente (Quiroz, p.).
 
 Se llena en pantalla a medida que la voz lo dice, se cierra con el sello y se clava en el corcho.
