@@ -43,7 +43,7 @@ RESP = {
     "s08": [(5, 1.5), (8, 3.0), (11, 10.5), (12, 1.5)],  # «cuánto» de Amat; vuelta del sello; acta de Vega; el polvo del derrumbe
     "s10": [(9, 4.5)],                       # vuelta final: Pezuela, el pagaré, el libro y CONTINÚA
 }
-COLA = {"s00": 5.1, "s01": 11.6, "s02": 7.6, "s03": 1.6, "s04": 5.6, "s05": 5.6, "s06": 12.6, "s07": 10.6, "s08": 7.6, "s09": 5.6, "s10": 12.0}
+COLA = {"s00": 5.1, "s01": 11.6, "s02": 7.6, "s03": 1.6, "s04": 5.6, "s05": 5.6, "s06": 10.6, "s07": 10.6, "s08": 7.6, "s09": 5.6, "s10": 12.0}
 
 V = Voz(AQUI, RESP)
 W, FIN = V.W, V.FIN
@@ -125,6 +125,15 @@ CUERVO_ALTO = 120
 MASCOTAS = []   # (escena, qué hace, función de tono, segundos que agrega)
 
 
+def vuelo(t0, t1, cada=0.13):
+    """Poses de vuelo alternadas cada 4 cuadros (recursos_A3.md: «alternar cada 3–4 cuadros»), sin chinche debajo."""
+    out, t, i = [], t0, 0
+    while t < t1:
+        out.append((t, "vuela-arriba" if i % 2 == 0 else "vuela-abajo", {"enChinche": False}))
+        t, i = round(t + cada, 2), i + 1
+    return out
+
+
 def cuervo(x, y, poses, nota, funcion="mantiene", agrega=0.0, **kw):
     """El cuervo posado en una chinche del tablero (presencia), con sus reacciones."""
     ex.mascota("cuervo", x, y, CUERVO_ALTO, poses, enChinche=True, **kw)
@@ -179,7 +188,7 @@ g0a = [*vivo(H1 + "capas/huancavelica-montes.png", cielo=H1 + "capas/cielo-andin
        medallon(ULLOA, 1500, 400, 300, ul, etiqueta=eti(["ANTONIO DE ULLOA", "GOBERNADOR Y SUPERINTENDENTE DE LA MINA"], ul + 0.3, hasta=preg - 0.4), z=0.05,
                 mueve=[{"en": W(s, 4) - 0.4, "dura": 0.8, "x": 1650, "y": 250, "escala": 0.6}]),
        # el giro: el sello ACUSADO cae sobre Ulloa (la yuxtaposición del episodio) y el reloj de bolsillo levita al lado
-       txt("ACUSADO", 1500, 470, 400, acu, 64, CORAL, "afiche", rot=-9, peso="tenso", dura=0.2, sale=preg - 0.4),
+       txt("ACUSADO", 1500, 470, 300, acu, 60, CORAL, "afiche", rot=-9, peso="tenso", dura=0.2, respaldo=True, sale=preg - 0.4),  # sobre la placa: el coral sobre el medallón daba ~1:1
        {"tipo": "recorte", "x": 1180, "y": 300, "w": 210, "en": acu + 0.2, "datos": {"src": RC + "reloj-bolsillo.png", "flota": 6}, "sale": preg - 0.4},
        txt("EN MENOS DE 6 AÑOS", 1180, 430, 500, acu + 0.5, 30, AMARILLO, "imprenta", respaldo=True, sale=preg - 0.4),
        img(H1 + "obj-mercurio.png", 700, 790, 340, mer, entra="cae", piso=True, z=0.1,
@@ -203,7 +212,7 @@ t0 = abre + 0.8
 ex.cartulina("PREG", "¿QUIÉN PODÍA PARARLO?", "LA PREGUNTA DEL EXPEDIENTE", 926, 88, 220, t0, variante="b", chinche=("roja", None, None))
 ex.foto("HUANCA", P5 + "bg-mina-interior.png", 926, 318, 190, t0 + 0.6, pie="HUANCAVELICA · 1758", origen=2400,
         recorte={"cx": 0.5, "cy": 0.3, "ancho": 0.62}, aspecto=1.3, chinche=("ocre", 0, None))
-ex.recorte("AZOGUE", RC + "frasco-azogue.png", 1112, 160, 95, t0 + 0.9, t0 + 1.6, rot=6)
+ex.recorte("AZOGUE", RC + "badana-azogue.png", 1112, 160, 95, t0 + 0.9, t0 + 1.6, rot=6)
 ex.foto("ULLOA", RT + "medallon-ulloa.png", 685, 300, 110, t0 + 1.3, pie="ULLOA", **FOTO)
 ex.sello("ULLOA", "ACUSADO", "rojo", t0 + 0.9, y=0.55, ancho=104)
 ex.cartulina("ULLOA_C", "ANTONIO DE ULLOA", "GOBERNADOR DE HUANCAVELICA, 1758-1764", 690, 432, 165, t0 + 1.8)
@@ -213,10 +222,12 @@ ex.cartulina("VEGA_C", "VEGA Y BÁRCENA", "GOBERNADOR INTERINO, 1755-1758", 1170
 ex.hilo("H_VEGA", "VEGA", "HUANCA", t0 + 3.4)
 ex.flecha("F_DEN_VEGA", "ULLOA_C", "VEGA_C", "denuncia", "LO DENUNCIA", W(s, 11, "anotar"), curva=-0.12, lado=-1)
 ACTA_VEGA = dict(ENC, foto=foto_acta(RT + "medallon-silueta-vega.png"), nombre=campo("NOMBRE"), cargo=campo("CARGO Y AÑOS"),
-                 filas=[campo("QUÉ HIZO"), campo("A QUIÉN PERJUDICÓ"), campo("QUÉ LE PASÓ")], cps=60, entra=-1)
+                 filas=[campo("QUÉ HIZO"), campo("A QUIÉN PERJUDICÓ"), campo("LO QUE SIGUIÓ")], cps=60, entra=-1)
 ex.acta("ACTA_VEGA", 1160, 590, 220, W(s, 11, "perjudicó") - 0.4, ACTA_VEGA)
-cuervo(1330, 150, [(0, "alas"), (FIN(s, 11) + 1.0, "chinche-frente"), (FIN(s, 11) + 2.6, "ladeado", {"cabecea": 1})], "llega volando y se posa: el corcho es su casa",
-       en=FIN(s, 11) + 0.4)
+lleg = FIN(s, 11) + 0.4
+cuervo(1960, 40, [*vuelo(lleg, lleg + 1.1), (lleg + 1.1, "aterriza", {"enChinche": False}), (lleg + 1.45, "chinche-frente"), (lleg + 3.0, "ladeado", {"cabecea": 1})],
+       "llega volando y se posa en una chinche: el corcho es su casa", en=lleg,
+       mueve=[{"en": lleg, "dura": 1.3, "x": 1330, "y": 150, "peso": "pesado"}])
 s00 = {"camara": [cam(0.3, 0, 12.0, 1040, 560, 1.15, "solemne"), cam(inte - 0.5, 1, 1.4),
                   corte(abre, 2, 960, 540, 1.0), cam_corcho(t0 + 3.6, 2, *ZONA_CENTRO[:2], 1.3, 1.6, "pesado"),
                   cam_corcho(FIN(s, 11) + 0.6, 2, 926, 380, 1.1, 1.8, "solemne")],
@@ -265,11 +276,12 @@ ex.imagen("DISCURSO", H + "libro-manuscrito.png", 560, 892, 112, vu + 2.9, 1.34,
 ACTA_ULLOA = dict(ENC, sub="DENUNCIANTE · EP. 1", foto=foto_acta(RT + "medallon-ulloa.png"), densa=True, cps=55, entra=-1,
                   nombre=campo("NOMBRE"), cargo=campo("CARGO Y AÑOS"),
                   filas=[campo("QUÉ HIZO"), campo("QUÉ HIZO EN HUANCAVELICA"), campo("A QUIÉN ENFRENTÓ"), campo("LO QUE NO PAGÓ"),
-                         campo("LO ACUSARON"), campo("A QUIÉN PERJUDICARON"), campo("QUÉ LE PASÓ"), campo("SENTENCIA"), campo("FUENTE")])
+                         campo("LO ACUSARON"), campo("A QUIÉN PERJUDICARON"), campo("LO QUE SIGUIÓ"), campo("SENTENCIA"), campo("FUENTE")])
 ex.acta("ACTA_ULLOA", 650, 585, 220, vu + 3.7, ACTA_ULLOA)
 sal_a, ca = entrar(ex, vu + 4.5, "ACTA_ULLOA", (3, 960, 540, 1.0), dura=0.9, cuanto=1.0)
 ex.campo("ACTA_ULLOA", "nombre", "ANTONIO DE ULLOA (1716-1795)", ca + 0.2)
 ex.campo("ACTA_ULLOA", "cargo", "MARINO Y HOMBRE DE CIENCIA · GOBERNADOR DE HUANCAVELICA Y SUPERINTENDENTE DE SU MINA, 1758-1764", ca + 0.5)
+ex.sello("ACTA_ULLOA", "ACUSADO", "rojo", ca + 2.6)
 ex.campo("ACTA_ULLOA", 0, "CON JORGE JUAN, ESCRIBIÓ EL «DISCURSO» SECRETO DE 1749", ca + 1.8)
 vue_a = volver(ex, ca + 4.4, "ACTA_ULLOA", (600, 700, 1.4), cuanto=1.0)
 ex.tarjeta("CORRUPTELA", ["«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»", "«CORRUPTELA DE ALGUNOS CORREGIDORES»"], 705, 905, 190, ca + 5.9,
@@ -317,6 +329,7 @@ ex.cartulina("CANETE", "CONDE DE CAÑETE", "VIRREY · COMPRÓ EL CARGO EN LA DÉ
 ex.sello("CANETE", "MURIÓ ANTES DE LLEGAR", "gris", vu + 4.6, y=0.7, ancho=150, rot=-6)
 ex.flecha("F_CANETE", "CANETE", "CORONA", "cargo", "COMPRÓ EL CARGO", vu + 4.2, de_pt=[388, 340], a_pt=[260, 293], lado=1)
 ex.recorte("BOLSA", RC + "bolsa-monedas.png", 450, 488, 80, vu + 4.4, vu + 5.0, rot=5)
+ex.recorte("LLAVE", RC + "llave-caja-real.png", 1262, 352, 90, vu + 3.0, vu + 3.6, rot=-12)
 ex.tarjeta("PIRA1", "PREMIO DEL VIRREY", 905, 846, 120, vu + 5.4, chinche=("roja", 0, None), tam=26, alinea="center", papel="#e6d6b4")
 ex.tarjeta("PREMIO", "premio", 905, 800, 70, vu + 6.0, chinche=None, fuente="libro", tam=40, alinea="center", papel="#f3eee3", rot=-6)
 ex.tarjeta("PAGA", "PAGA → RECUPERA", 1015, 846, 100, vu + 6.6, chinche=None, tam=22, papel="#efe8d8", filete="#b3261e", rot=4)
@@ -357,16 +370,16 @@ ex.foto("CASTELL", VIRREY, 66, 412, 95, vu + 1.2, pie="CASTELLDOSRIUS", **FOTO)
 ex.cartulina("CASTELL_C", "CASTELLDOSRIUS", "VIRREY, 1707-1710", 205, 408, 170, vu + 1.6)
 ex.flecha("F_CAST_CARGO", "REY", "CASTELL", "cargo", "CARGO POR RECOMPENSA", vu + 2.2, de_pt=[66, 302], a_pt=[66, 340], lado=1)
 ex.flecha("F_CAST_CASTIGO", "CORONA", "CASTELL_C", "castigo", "SEPARADO EN 1709", vu + 3.2, de_pt=[205, 292], a_pt=[205, 350], lado=-1)
-ex.nota("SOCIOS", "SOCIOS COMERCIANTES, NACIDOS EN ESPAÑA", 388, 552, 120, r0 + 0.2, rot=3)
+ex.nota("SOCIOS", "SOCIOS COMERCIANTES, NACIDOS EN ESPAÑA", 300, 560, 112, r0 + 0.2, rot=3)
 ex.flecha("F_25", "SOCIOS", "CASTELL_C", "dinero", "25 % DEL CONTRABANDO", r0 + 0.8, lado=1)
 ex.exagera("CASTELL", r0 + 1.9, 3, ojos=[0.5, 0.36], cuello=[0.5, -0.12])
-ex.tarjeta("ESPINOSA", "ESPINOSA DE LOS MONTEROS · FACCIÓN RIVAL", 96, 588, 150, r0 + 3.2, tam=20)
-ex.tarjeta("RIOS", "FISCAL AGUSTÍN JOSEPH DE LOS RÍOS", 250, 590, 140, r0 + 3.6, tam=20)
+ex.tarjeta("ESPINOSA", "ESPINOSA DE LOS MONTEROS · FACCIÓN RIVAL", 100, 585, 140, r0 + 3.2, tam=20)
+ex.tarjeta("RIOS", "FISCAL AGUSTÍN JOSEPH DE LOS RÍOS", 440, 575, 120, r0 + 3.6, tam=20)
 ex.flecha("F_ESPINOSA", "ESPINOSA", "CASTELL", "denuncia", "DENUNCIA AL CONSEJO", r0 + 4.0, lado=-1)
 ex.flecha("F_BURDEL", "RIOS", "CASTELL_C", "denuncia", "PALACIO: «BURDEL»", r0 + 4.8, lado=1)
 ACTA_CAST = dict(ENC, foto=foto_acta(VIRREY), densa=True, cps=70, entra=-1,
                  nombre=campo("NOMBRE"), cargo=campo("CARGO Y AÑOS"),
-                 filas=[campo("QUÉ HIZO"), campo("CUÁNTO"), campo("LO DENUNCIÓ"), campo("A QUIÉN PERJUDICÓ"), campo("QUÉ LE PASÓ"), campo("FUENTE")])
+                 filas=[campo("QUÉ HIZO"), campo("CUÁNTO"), campo("LO DENUNCIÓ"), campo("A QUIÉN PERJUDICÓ"), campo("LO QUE SIGUIÓ"), campo("FUENTE")])
 ex.acta("ACTA_CAST", 170, 735, 220, r0 + 5.6, ACTA_CAST)
 sal_a, ca = entrar(ex, r0 + 6.1, "ACTA_CAST", (4, 960, 540, 1.0), dura=0.8, cuanto=1.0)
 ex.campo("ACTA_CAST", "nombre", "MANUEL DE OMS DE SANTAPAU, MARQUÉS DE CASTELLDOSRIUS", ca + 0.1)
@@ -457,7 +470,7 @@ for pid in ["CANETE", "ULLOA", "ULLOA_C", "VEGA", "VEGA_C", "DISCURSO", "INDIOS"
     ex.levita(pid, cic[0], FIN(s, 12) + 3.2)
 ex.tarjeta("CICLO", "PAGAR → RECUPERAR LO PAGADO → COMPRAR AL JUEZ", 1180, 920, 250, cic[2] + 0.6, tam=18, filete="#b3261e", rot=-2)
 ex.foco("PIRA2", cic[1], FIN(s, 12) + 3.0)
-cuervo(1660, 560, [(0, "chinche-frente")], "posado en el borde de los de abajo, quieto (sin reacciones: personas indígenas en el tablero)")
+cuervo(780, 190, [(0, "chinche-frente")], "posado arriba, junto a la pregunta, lejos de las notas de los indios y de los mitayos; quieto")
 s04 = {"camara": [*sal, cam(c4 + 0.05, 0, 13.0, 1000, 560, 1.12, "solemne"), *v1, *s1, *v2, *s2, cam(cs2 + 1.0, 1, 9.0, 960, 560, 1.15, "solemne"),
                   cam(gua - 0.6, 2, 1.4), *v3, *s3, *v4],
        "rotulos": [rot(W(s, 5, "quejas"), "tira", "QUEJAS DESDE LA DÉCADA DE 1560", 0, 0, hasta=V.respiro(s, 5)[0]),
@@ -497,11 +510,10 @@ ex.foco("AZOGUE", a + 2.3, a + 4.0)
 cono = a + 3.2
 ex.recorte("CONO", RC + "plata-pina-cono.png", 1540, 852, 34, cono - 0.3, cono, rot=8)
 ex.piezas["CONO"]["sale"] = ex.g(cono + 1.7)
-cuervo(1650, 700, [(0, "chinche-frente"), (cono + 0.3, "ladeado", {"cabecea": 1}), (cono + 1.2, "perfil", {"voltea": True}), (cono + 1.7, "galleta", {"voltea": True}),
-                   (cono + 2.4, "alas", {"voltea": True, "salto": 30, "saltoDura": 0.4})],
+cuervo(1650, 700, [(0, "chinche-frente"), (cono + 0.3, "ladeado", {"cabecea": 1}), (cono + 1.2, "perfil", {"voltea": True, "enChinche": False}),
+                   (cono + 1.7, "cono", {"voltea": True, "enChinche": False}), (cono + 2.4, "vuela-cono", {"voltea": True, "enChinche": False})],
        "respiro con acción: ladea la cabeza a cámara, baja, toma el conito de plata piña y se va volando", "relaja", 6.0,
-       mueve=[{"en": cono + 1.2, "dura": 0.45, "x": 1570, "y": 880, "peso": "natural"}, {"en": cono + 2.5, "dura": 1.0, "x": 1960, "y": 420, "peso": "tenso"}],
-       lleva={"src": RC + "plata-pina-cono.png", "desde": cono + 1.7, "ancho": 30, "dx": -46, "dy": -60})
+       mueve=[{"en": cono + 1.2, "dura": 0.45, "x": 1570, "y": 880, "peso": "natural"}, {"en": cono + 2.5, "dura": 1.0, "x": 1960, "y": 420, "peso": "tenso"}])
 s1, cs1 = entrar(ex, b - 1.0, "MINEROS", (1, 960, 540, 1.0), dura=0.9)
 v2 = volver(ex, ent - 0.1, "MINEROS", TODO, dura=1.3)
 ex.tarjeta("VEEDORES", "LOS VEEDORES DE LA MINA · CAMPUZANO, AFINO, GORDILLO", 1310, 612, 150, ent + 1.0, tam=19)
@@ -567,7 +579,7 @@ ex.flecha("F_AMAT_INV", "AMAT", "ULLOA", "denuncia", "NUEVAS INVESTIGACIONES", a
 ex.flecha("F_SOB_NEG", "ULLOA", "AMAT", "dinero", "SOBORNO NEGADO: 10 000", a + 3.1, lado=-1, curva=0.12, estado="no_paso", de_pt=[742, 360])
 ex.flecha("F_VENAL_A", "ULLOA_C", "AMAT", "denuncia", "VIRREY VENAL", a + 3.8, lado=-1, curva=-0.1)
 ACTA_AMAT = dict(ENC, foto=foto_acta(RT + "medallon-amat.png"), densa=True, cps=60, entra=-1, nombre=campo("NOMBRE"), cargo=campo("CARGO Y AÑOS"),
-                 filas=[campo("QUÉ HIZO"), campo("CUÁNTO"), campo("LO DENUNCIÓ"), campo("A QUIÉN PERJUDICÓ"), campo("QUÉ LE PASÓ"), campo("FUENTE")])
+                 filas=[campo("QUÉ HIZO"), campo("CUÁNTO"), campo("LO DENUNCIÓ"), campo("A QUIÉN PERJUDICÓ"), campo("LO QUE SIGUIÓ"), campo("FUENTE")])
 ex.acta("ACTA_AMAT", 905, 715, 220, a + 4.4, ACTA_AMAT)
 sa2, ca2 = entrar(ex, a + 4.9, "ACTA_ULLOA", (4, 960, 540, 1.0), dura=0.8, cuanto=1.0)
 ENF2 = ENF1 + " · AL FISCAL HOLGADO · AL VIRREY AMAT"
@@ -588,9 +600,8 @@ ex.campo("ACTA_ULLOA", 5, "A ÉL: SUS ENEMIGOS «MINARON POR COMPLETO» SU AUTOR
 ex.campo("ACTA_ULLOA", 6, "PIDIÓ UNA Y OTRA VEZ QUE LO RELEVARAN · EN 1764 DEJÓ EL PERÚ: LO MANDARON A CUBA Y DESPUÉS A LUISIANA", ca3 + 2.2)
 ex.campo("ACTA_ULLOA", 8, "Q, PP. 59-62, 72, 84-90", ca3 + 4.0)
 v3b = volver(ex, ca3 + 4.8, "ACTA_ULLOA", (560, 650, 1.35), dura=1.0, cuanto=1.0)
-ex.tarjeta("R1_IZQ", "NO SUPO NEGOCIAR", 395, 470, 140, ca3 + 6.0, pie="MOLINA MARTÍNEZ, 1995; MCFARLANE, 1996", tam=20, rot=-3)
-ex.tarjeta("R1_DER", "PARA ELLOS, LA CORRUPCIÓN FUE «UN FACTOR NECESARIO, Y HASTA POSITIVO»", 400, 640, 150, ca3 + 7.0, pie="ASÍ LOS LEE QUIROZ", tam=17,
-           rot=2, filete="#b3261e")
+# R1 (las dos tarjetas del debate de los historiadores) sale en el A3: no hay un lugar del tablero junto a Ulloa que no tape otra pieza
+# (guion v3, ESC 6: «si el respiro no se corta, salen»). Ver revision_A3_2026-12-01.md.
 cuervo(452, 300, [(0, "chinche-frente")], "posado y quieto: la escena del clímax no tiene cameo (Alasta, la cárcel)")
 s06 = {"camara": [*sal, *v1, *sa1, *s1, *v2, *sa2, *s2, cam(W(s, 14) - 0.4, 2, 1.4), *v3, *sa3, *v3b],
        "sfx": [{"en": vee, "nombre": "golpe", "volumen": 0.25}, {"en": sob6 + 0.3, "nombre": "monedas", "volumen": 0.25}],
@@ -632,7 +643,8 @@ sal, c7 = entrar(ex, 0.2, "DISCURSO", (0, 960, 540, 1.0))
 # en el corcho, con la voz: «en la tradición de Guamán Poma»
 vt = W(s, 8) + 0.3   # con «Para Quiroz, era otro reformador…»: hasta «en la tradición de Guamán Poma» hay ~5 s de voz
 vv = volver(ex, vt, "GUAMAN", (1450, 600, 1.5), dura=0.9)
-ex.foto("TUPAC", CACIQUE, 1590, 612, 82, vt + 1.0, pie="TÚPAC AMARU II", **FOTO)
+ex.imagen("TUPAC", P5 + "siluetas/silueta-tupac-amaru-de-pie.png", 1595, 612, 58, vt + 1.0, 1339 / 437, chinche=("crema", 0, None))
+ex.cartulina("TUPAC_C", "TÚPAC AMARU II", "JOSÉ GABRIEL CONDORCANQUI · CACIQUE DE TINTA, 1780", 1592, 772, 120, vt + 1.2, variante="b")
 ex.flecha("F_TRAD", "GUAMAN", "TUPAC", "denuncia", "LA MISMA TRADICIÓN", vt + 1.4, lado=-1, curva=0.2)
 ex.flecha("F_ABOLIR", "TUPAC", "CORREG", "denuncia", "ABOLIR CORREGIDOR", vt + 2.1, lado=-1, curva=0.15, a_pt=[1495, 318])
 ex.foco("ULLOA", vt + 1.4, vt + 4.5)
@@ -651,8 +663,8 @@ ex.flecha("F_INTEND", "CORONA", "INTEND", "cargo", "INTENDENCIAS, 1784", v0 + 5.
 ex.flecha("F_SIGUIO", "INTEND", "INDIOS", "flujo", "EL REPARTO SIGUIÓ", v0 + 5.9, lado=1, curva=-0.3)
 ex.tarjeta("ESCOBEDO", "JORGE ESCOBEDO · VISITADOR, 1781-1787", 650, 100, 130, v0 + 6.9, tam=19)
 ex.flecha("F_ESCOB", "CORONA", "ESCOBEDO", "cargo", "LLAMADO A MADRID", v0 + 7.4, de_pt=[260, 165], a_pt=[585, 70], lado=-1, escala=0.5)
-ex.sello("TUPAC", "EJECUTADO", "tinta", v0 + 8.4, y=0.55, ancho=86, mudo=True)
-cuervo(1660, 560, [(0, "chinche-frente")], "posado y quieto (rebelión y ejecución: sin reacción)")
+ex.sello("TUPAC_C", "EJECUTADO", "tinta", v0 + 8.4, y=0.6, ancho=100, mudo=True)
+cuervo(780, 190, [(0, "chinche-frente")], "posado junto a la pregunta, lejos de Túpac Amaru II; quieto (rebelión y ejecución: sin reacción)")
 s07 = {"camara": [*sal, cam(c7 + 0.05, 0, 13.0, 960, 540, 1.04, "solemne"), cam(reb - 0.6, 1, 1.4), cam(reb + 1.0, 1, 10.0, 1000, 560, 1.14, "solemne"),
                   *vv, *se, cam(abo7 - 1.2, 2, 1.4), *vf, cam_corcho(v0 + 4.4, 3, 1100, 300, 1.25, 1.2, "pesado"),
                   cam_corcho(v0 + 6.6, 3, 926, 380, 1.1, 1.2, "solemne")],
@@ -669,15 +681,18 @@ ex.escena(k)
 ex.celda = 0
 # celda 1: el derrumbe de 1786 (por programación sobre la galería del A1: 0 créditos; guion v3, ESC 8, camino a)
 der = W(s, 12, "abajo")
-rocas = []
-for i, (x, y, w, h, r, dt) in enumerate([(880, 250, 260, 120, 8, 0.0), (1080, 230, 200, 140, -12, 0.12), (980, 330, 300, 90, 4, 0.22), (1180, 330, 160, 110, 16, 0.3),
-                                          (820, 360, 180, 80, -6, 0.38)]):
-    rocas.append({"tipo": "caja", "x": x, "y": y + 230, "w": w, "h": h, "rot": r, "color": "#3d3127", "en": der + dt, "entra": "cae", "dura": 0.45, "z": 0.05})
-g8d = [fondo(H + "bg-mina-interior.png", z=-0.3),
-       {"tipo": "luz", "id": "fondo", "x": 1010, "y": 330, "w": 220, "color": "#ffcf7a", "en": 0, "entra": "corte", "opacidad": 0.45, "z": -0.3},
-       *rocas,
-       {"tipo": "particulas", "x": 1000, "y": 470, "w": 900, "h": 420, "n": 90, "vel": 6, "size": 5, "estela": 0, "color": "#bfae94", "en": der + 0.35,
-        "dura": 0.6, "peso": "ligero", "opacidad": 0.55, "semilla": 86, "apaga": [{"en": der + 1.8, "nivel": 0.5, "dura": 1.4}]}]
+DER = [P5 + f"derrumbe-{n}.png" for n in ("1-intacta", "2-cede", "3-polvo", "4-escombro")]
+
+
+def cuadro_der(i, en, entra="corte", dura=0.3):
+    return {"tipo": "imagen", "src": DER[i], "x": 960, "y": 540, "w": 2040, "en": en, "id": "fondo", "sombra": False, "entra": entra, "dura": dura,
+            "apaga": [{"en": 0, "nivel": 0.82, "dura": 0.01}]}
+
+
+# recursos_A3.md: 1 → 2 corte seco, 2 → 3 fundido corto, 3 → 4 fundido lento (el polvo se asienta); sin personas
+g8d = [cuadro_der(0, 0), cuadro_der(1, der - 0.25), cuadro_der(2, der + 0.15, "aparece", 0.25), cuadro_der(3, der + 1.0, "aparece", 1.6),
+       {"tipo": "particulas", "x": 1000, "y": 600, "w": 1100, "h": 380, "n": 70, "vel": 5, "size": 4, "estela": 0, "color": "#bfae94", "en": der + 0.4,
+        "dura": 0.6, "peso": "ligero", "opacidad": 0.4, "semilla": 86, "apaga": [{"en": der + 2.0, "nivel": 0.4, "dura": 1.4}]}]
 pro, abs_, vir8, ama8 = W(s, 1, "ineficacia"), W(s, 2), W(s, 3), W(s, 4, "amat")
 ex.flecha("F_ABSUELVE", "JUECES", "CORREG", "proteccion", "ABSUELVE O REPRENDE", pro, lado=-1, curva=0.25, de_pt=[1520, 140], a_pt=[1480, 200])
 ex.tarjeta("INEFICACIA", ["«DE PROMINENTE INEFICACIA»", "«ABSUELTOS O REPRENDIDOS LEVEMENTE»"], 1240, 150, 170, abs_ + 0.4, pie="Q, P. 69", tam=17)
@@ -728,7 +743,7 @@ ex.foco("ALASTA", W(s, 10, "castigos"), FIN(s, 11) + 1.0)
 a, b = V.respiro(s, 11)
 sV, cV = entrar(ex, a + 0.6, "ACTA_VEGA", (3, 960, 540, 1.0), dura=0.8, cuanto=1.0)
 ex.piezas["ACTA_VEGA"]["datos"].update({"densa": True, "cps": 70})
-ex.piezas["ACTA_VEGA"]["datos"]["filas"] = [{"etiqueta": e, "valor": "", "en": 0} for e in ("QUÉ HIZO", "CUÁNTO", "LO DENUNCIÓ", "A QUIÉN PERJUDICÓ", "QUÉ LE PASÓ", "FUENTE")]
+ex.piezas["ACTA_VEGA"]["datos"]["filas"] = [{"etiqueta": e, "valor": "", "en": 0} for e in ("QUÉ HIZO", "CUÁNTO", "LO DENUNCIÓ", "A QUIÉN PERJUDICÓ", "LO QUE SIGUIÓ", "FUENTE")]
 ex.campo("ACTA_VEGA", "nombre", "PABLO DE LA VEGA Y BÁRCENA", cV + 0.1)
 ex.campo("ACTA_VEGA", "cargo", "GOBERNADOR INTERINO DE HUANCAVELICA · 1755-1758", cV + 0.5)
 ex.campo("ACTA_VEGA", 0, "NO ENTREGÓ LAS CUENTAS DEL TESORO, DE LOS MINEROS Y DEL AZOGUE", cV + 1.2)
@@ -745,7 +760,7 @@ ex.sello("VEEDORES", "SIN PENA REGISTRADA", "apagado", cV + 9.4, y=0.75, ancho=1
 sD, cD = entrar(ex, W(s, 12) - 0.9, "HUANCA", (1, 960, 540, 1.0), dura=0.9)
 a, b = V.respiro(s, 12)
 vD = volver(ex, W(s, 13) - 0.15, "HUANCA", (980, 400, 1.5), dura=1.0)
-ex.silueta("MINERO", 1040, 440, 72, W(s, 13, "minero") + 0.4, pie="UN MINERO")
+ex.foto("MINERO", P5 + "medallon-silueta-viejo-minero.png", 1040, 440, 72, W(s, 13, "minero") + 0.4, pie="UN MINERO", origen=1024, recorte={"cx": 0.5, "cy": 0.44, "ancho": 0.52})
 ex.tarjeta("CITA_MINERO", ["«DESDE LA ENTREGA [DE LA MINA] DEL SEÑOR [ANTONIO DE] ULLOA, ASEGURABAN TODOS DEBÍA CAERSE O SENTARSE AQUELLA PARTE DE LA MINA»",
                            "SENTARSE: HUNDIRSE"], 1020, 570, 180, W(s, 13, "entregó"), pie="DEMANDA DE 1791 · Q, P. 118, N. 142", tam=15)
 ex.hilo("H_MIN_H", "MINERO", "HUANCA", FIN(s, 13) + 0.2)
@@ -795,7 +810,7 @@ ent9 = W(s, 9)
 v9 = volver(ex, ent9 - 0.1, "PIRA2", (950, 820, 1.5), dura=1.1)
 ex.tarjeta("PLIEGO", ["1750-59: 59 %  ·  1760-69: 55 %", "1770-79: 43 %  ·  1780-89: 38 %", "1790-99: 28 %  ·  1800-09: 33 %", "1810-19: 41 %"], 1210, 905, 175,
            ent9 + 1.0, titulo="% DEL GASTO DEL VIRREINATO", pie="Q, CUADRO 1.2, P. 125", tam=16, tamTitulo=18, rot=-2)
-ex.recorte("MONEDA1", "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png", 1310, 835, 60, ent9 + 1.8, ent9 + 2.4, rot=8)
+ex.recorte("MONEDA1", RC + "moneda-plata.png", 1310, 835, 54, ent9 + 1.8, ent9 + 2.4, rot=8)
 cuervo(780, 190, [(0, "chinche-frente")], "posado, quieto: los números se leen solos")
 s09 = {"camara": [cam_corcho(0.3, 1, *TODO[:2], 1.0, 0.5, "natural"), *sal, *v9],
        "sfx": [{"en": tres9 + 0.3, "nombre": "monedas", "volumen": 0.2}],
@@ -833,7 +848,7 @@ ex.flecha("F_DEPONE", "LASERNA", "PEZ_C", "cargo", "LO DEPONE, 1821", ent10 + 2.
 ex.sello("PEZUELA", "DEPUESTO", "gris", ent10 + 2.8, y=0.56, ancho=86)
 ex.exagera("PEZUELA", ent10 + 3.1, 3, lentes=1, ojos=[0.5, 0.36], cuello=[0.5, -0.12])
 ex.tarjeta("TIRA1822", "1822 →", 1750, 520, 150, a + 0.6, titulo="SIGUE EN EL EP. 2", tam=34, alinea="center", papel="#efe8d8", chinche=("negra", 0, None))
-ex.imagen("PAGARE", G3 + "obj-10-bono-deuda-externa.png", 1560, 520, 120, a + 0.4, 0.67, rot=-4)
+ex.imagen("PAGARE", RC + "pagare.png", 1560, 520, 120, a + 0.4, 816 / 1596, rot=-4)
 ex.flecha("F_CREDITO", "PAGARE", "TIRA1822", "deuda", "CRÉDITO PÚBLICO, 1777", a + 1.1, lado=1)
 ex.imagen("NOTICIAS", H + "libro-londres-1826.png", 1090, 892, 100, a + 2.0, 1.34, rot=3, recreacion=True,
           textos=[{"x": 0.5, "y": 0.4, "texto": ["NOTICIAS", "SECRETAS"], "size": 0.1, "fuente": "titulo"}])

@@ -3479,9 +3479,9 @@
        {
         "tipo": "recorte",
         "id": "q-cadena",
-        "x": 2980,
-        "y": 1745,
-        "w": 100,
+        "x": 2900,
+        "y": 1775,
+        "w": 90,
         "en": 700064.88,
         "rot": 0.0,
         "datos": {
@@ -3497,9 +3497,9 @@
        {
         "tipo": "recorte",
         "id": "q-lentes",
-        "x": 2930,
-        "y": 1660,
-        "w": 80,
+        "x": 3070,
+        "y": 1628,
+        "w": 70,
         "en": 700064.98,
         "rot": 0.0,
         "datos": {
@@ -4538,6 +4538,7 @@
        "margen": 14,
        "hasta": 13.12
       },
+      "recreacion": "arriba-der",
       "ajuste": {
        "brillo": 1.0,
        "contraste": 0.97,
@@ -4767,6 +4768,7 @@
        "size": 26,
        "margen": 14
       },
+      "recreacion": "arriba-der",
       "ajuste": {
        "brillo": 1.0,
        "contraste": 0.97,
@@ -9269,9 +9271,9 @@
        {
         "tipo": "recorte",
         "id": "q-cadena",
-        "x": 2980,
-        "y": 1745,
-        "w": 100,
+        "x": 2900,
+        "y": 1775,
+        "w": 90,
         "en": 600064.88,
         "rot": 0.0,
         "datos": {
@@ -9287,9 +9289,9 @@
        {
         "tipo": "recorte",
         "id": "q-lentes",
-        "x": 2930,
-        "y": 1660,
-        "w": 80,
+        "x": 3070,
+        "y": 1628,
+        "w": 70,
         "en": 600064.98,
         "rot": 0.0,
         "datos": {
@@ -14354,9 +14356,9 @@
        {
         "tipo": "recorte",
         "id": "q-cadena",
-        "x": 2980,
-        "y": 1745,
-        "w": 100,
+        "x": 2900,
+        "y": 1775,
+        "w": 90,
         "en": 500064.88,
         "rot": 0.0,
         "datos": {
@@ -14372,9 +14374,9 @@
        {
         "tipo": "recorte",
         "id": "q-lentes",
-        "x": 2930,
-        "y": 1660,
-        "w": 80,
+        "x": 3070,
+        "y": 1628,
+        "w": 70,
         "en": 500064.98,
         "rot": 0.0,
         "datos": {
@@ -15626,6 +15628,7 @@
        "margen": 14,
        "hasta": 31.03
       },
+      "recreacion": "arriba-der",
       "ajuste": {
        "brillo": 1.0,
        "contraste": 0.97,
@@ -16369,20 +16372,6 @@
       "hasta": 31.03,
       "ancho": 1500,
       "alinea": "centro",
-      "caja": true
-     },
-     {
-      "en": 32.3,
-      "forma": "ficha",
-      "texto": [
-       "SAYÁN, OCTUBRE DE 1821",
-       "CAPITÁN JUAN DELGADO · 58 TESTIGOS",
-       "CONFIRMAN LOS CARGOS · Q, p. 132"
-      ],
-      "x": 110,
-      "y": 908,
-      "hasta": 37.9,
-      "alinea": "izquierda",
       "caja": true
      },
      {
@@ -19891,9 +19880,9 @@
        {
         "tipo": "recorte",
         "id": "q-cadena",
-        "x": 2980,
-        "y": 1745,
-        "w": 100,
+        "x": 2900,
+        "y": 1775,
+        "w": 90,
         "en": 400064.88,
         "rot": 0.0,
         "datos": {
@@ -19909,9 +19898,9 @@
        {
         "tipo": "recorte",
         "id": "q-lentes",
-        "x": 2930,
-        "y": 1660,
-        "w": 80,
+        "x": 3070,
+        "y": 1628,
+        "w": 70,
         "en": 400064.98,
         "rot": 0.0,
         "datos": {
@@ -21031,6 +21020,7 @@
        "size": 26,
        "margen": 14
       },
+      "recreacion": "arriba-der",
       "ajuste": {
        "brillo": 1.0,
        "contraste": 0.97,
@@ -25269,9 +25259,9 @@
        {
         "tipo": "recorte",
         "id": "q-cadena",
-        "x": 2980,
-        "y": 1745,
-        "w": 100,
+        "x": 2900,
+        "y": 1775,
+        "w": 90,
         "en": 300064.88,
         "rot": 0.0,
         "datos": {
@@ -25287,9 +25277,9 @@
        {
         "tipo": "recorte",
         "id": "q-lentes",
-        "x": 2930,
-        "y": 1660,
-        "w": 80,
+        "x": 3070,
+        "y": 1628,
+        "w": 70,
         "en": 300064.98,
         "rot": 0.0,
         "datos": {
@@ -30586,9 +30576,9 @@
        {
         "tipo": "recorte",
         "id": "q-cadena",
-        "x": 2980,
-        "y": 1745,
-        "w": 100,
+        "x": 2900,
+        "y": 1775,
+        "w": 90,
         "en": 200064.88,
         "rot": 0.0,
         "datos": {
@@ -30604,9 +30594,9 @@
        {
         "tipo": "recorte",
         "id": "q-lentes",
-        "x": 2930,
-        "y": 1660,
-        "w": 80,
+        "x": 3070,
+        "y": 1628,
+        "w": 70,
         "en": 200064.97999999998,
         "rot": 0.0,
         "datos": {
@@ -36642,9 +36632,9 @@
        {
         "tipo": "recorte",
         "id": "q-cadena",
-        "x": 2980,
-        "y": 1745,
-        "w": 100,
+        "x": 2900,
+        "y": 1775,
+        "w": 90,
         "en": 100064.88,
         "rot": 0.0,
         "datos": {
@@ -36660,9 +36650,9 @@
        {
         "tipo": "recorte",
         "id": "q-lentes",
-        "x": 2930,
-        "y": 1660,
-        "w": 80,
+        "x": 3070,
+        "y": 1628,
+        "w": 70,
         "en": 100064.97999999998,
         "rot": 0.0,
         "datos": {
@@ -38211,6 +38201,7 @@
         "subraya": 64.32000000000001
        }
       ],
+      "recreacion": "arriba-der",
       "ajuste": {
        "brillo": 1.0,
        "contraste": 0.97,
@@ -42067,9 +42058,9 @@
        {
         "tipo": "recorte",
         "id": "q-cadena",
-        "x": 2980,
-        "y": 1745,
-        "w": 100,
+        "x": 2900,
+        "y": 1775,
+        "w": 90,
         "en": 64.88000000000466,
         "rot": 0.0,
         "datos": {
@@ -42085,9 +42076,9 @@
        {
         "tipo": "recorte",
         "id": "q-lentes",
-        "x": 2930,
-        "y": 1660,
-        "w": 80,
+        "x": 3070,
+        "y": 1628,
+        "w": 70,
         "en": 64.97999999998137,
         "rot": 0.0,
         "datos": {
@@ -43334,6 +43325,7 @@
         "tacha": 47.76
        }
       ],
+      "recreacion": "arriba-der",
       "ajuste": {
        "brillo": 1.0,
        "contraste": 0.97,
@@ -47641,9 +47633,9 @@
        {
         "tipo": "recorte",
         "id": "q-cadena",
-        "x": 2980,
-        "y": 1745,
-        "w": 100,
+        "x": 2900,
+        "y": 1775,
+        "w": 90,
         "en": -99935.12,
         "rot": 0.0,
         "datos": {
@@ -47659,9 +47651,9 @@
        {
         "tipo": "recorte",
         "id": "q-lentes",
-        "x": 2930,
-        "y": 1660,
-        "w": 80,
+        "x": 3070,
+        "y": 1628,
+        "w": 70,
         "en": -99935.02000000002,
         "rot": 0.0,
         "datos": {
@@ -48860,6 +48852,7 @@
        "margen": 14,
        "hasta": 48.77
       },
+      "recreacion": "arriba-der",
       "ajuste": {
        "brillo": 1.0,
        "contraste": 0.97,
@@ -52776,9 +52769,9 @@
        {
         "tipo": "recorte",
         "id": "q-cadena",
-        "x": 2980,
-        "y": 1745,
-        "w": 100,
+        "x": 2900,
+        "y": 1775,
+        "w": 90,
         "en": -199935.12,
         "rot": 0.0,
         "datos": {
@@ -52794,9 +52787,9 @@
        {
         "tipo": "recorte",
         "id": "q-lentes",
-        "x": 2930,
-        "y": 1660,
-        "w": 80,
+        "x": 3070,
+        "y": 1628,
+        "w": 70,
         "en": -199935.02000000002,
         "rot": 0.0,
         "datos": {
@@ -53991,6 +53984,7 @@
         "tacha": 3.79
        }
       ],
+      "recreacion": "arriba-der",
       "ajuste": {
        "brillo": 1.0,
        "contraste": 0.97,
@@ -54258,6 +54252,7 @@
        "margen": 14,
        "hasta": 42.17
       },
+      "recreacion": "arriba-der",
       "ajuste": {
        "brillo": 1.0,
        "contraste": 0.97,
@@ -54829,21 +54824,66 @@
       "log": true
      },
      {
-      "en": 95.62,
+      "en": 83.61,
       "dura": 1.0,
-      "x": 2611.6,
-      "y": 1289.0,
-      "escala": 0.62,
+      "x": 2334,
+      "y": 1842.4,
+      "escala": 1.7,
       "peso": "natural",
+      "log": true
+     },
+     {
+      "en": 94.01,
+      "dura": 0.9,
+      "x": 3489,
+      "y": 1842.4,
+      "escala": 1.7,
+      "peso": "natural",
+      "log": true
+     },
+     {
+      "en": 96.22,
+      "dura": 0.9,
+      "x": 2719,
+      "y": 1842.4,
+      "escala": 1.7,
+      "peso": "natural",
+      "log": true
+     },
+     {
+      "en": 109.36,
+      "dura": 1.0,
+      "x": 2354,
+      "y": 1284,
+      "escala": 1.1,
+      "peso": "natural",
+      "log": true
+     },
+     {
+      "en": 111.06,
+      "dura": 1.0,
+      "x": 2684,
+      "y": 1440.0,
+      "escala": 0.75,
+      "peso": "solemne",
       "log": true
      },
      {
       "en": 112.56,
       "dura": 1.0,
-      "x": 3093.3,
-      "y": 1560.0,
-      "escala": 0.9,
+      "x": 3560.0,
+      "y": 1822.5,
+      "escala": 1.6,
       "peso": "natural",
+      "log": true
+     },
+     {
+      "en": 122.84,
+      "dura": 1.4,
+      "x": 2611.6,
+      "y": 1289.0,
+      "escala": 0.62,
+      "peso": "solemne",
       "log": true
      },
      {

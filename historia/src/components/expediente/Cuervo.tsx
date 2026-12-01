@@ -16,7 +16,9 @@ import { compartido } from '../../estilo/recursos';
 export type PoseCuervo =
   | 'frente' | 'perfil' | 'posado' | 'ladeado' | 'galleta'
   // segunda hoja (muestra 19, `mascotas/cuervo-hoja-2.png`)
-  | 'chinche-frente' | 'chinche-perfil' | 'suelta-galleta' | 'alas';
+  | 'chinche-frente' | 'chinche-perfil' | 'suelta-galleta' | 'alas'
+  // hojas 3 y 4 (A3 del Ep. 1, recursos_A3.md): vuelo, aterrizaje y el conito de plata piña en el pico
+  | 'vuela-arriba' | 'vuela-abajo' | 'aterriza' | 'cono' | 'vuela-cono';
 
 type Medida = { w: number; h: number; /** punto de apoyo en px de la pieza: patas o punta de la aguja */ apoyo: [number, number] };
 
@@ -31,6 +33,12 @@ export const POSES_CUERVO: Record<PoseCuervo, Medida> = {
   'chinche-perfil': { w: 466, h: 1060, apoyo: [268, 1049] },
   'suelta-galleta': { w: 650, h: 798, apoyo: [328, 787] },
   alas: { w: 944, h: 865, apoyo: [491, 854] },
+  // medido en el alfa de cada PNG (punto más bajo: las patas; en vuelo, la punta de abajo del cuerpo o de las patas)
+  'vuela-arriba': { w: 666, h: 761, apoyo: [172, 751] },
+  'vuela-abajo': { w: 712, h: 660, apoyo: [480, 649] },
+  aterriza: { w: 772, h: 679, apoyo: [410, 669] },
+  cono: { w: 495, h: 829, apoyo: [249, 818] },
+  'vuela-cono': { w: 833, h: 658, apoyo: [502, 647] },
 };
 
 /** La chinche marrón de la segunda hoja, sola: punta de la aguja en (127, 286) de 259 × 291. */

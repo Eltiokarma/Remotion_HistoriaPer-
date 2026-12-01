@@ -300,7 +300,7 @@ s02 = {"capas": celdas(g2a, g2b, g2c) + grande("Saqueo patriota", saq, size=130,
        "rotulos": [rot(W(s, 0), "ficha", ["LIMA", "1821–1822"], 0, 0, hasta=ind - 0.4),
                    rot(exp_ + 0.8, "tira", "CAUDALES → REDES DE ESPÍAS · Q, p. 131", 0, 0, hasta=ind - 0.4),
                    rot(igl, "cita", "«no para salvar a la patria sino para pagar a espías y obras públicas inútiles»", 0, 0, pie="Q, p. 131", hasta=expu - 0.2),
-                   rot(FIN(s, 5), "ficha", ["SAYÁN, OCTUBRE DE 1821", "CAPITÁN JUAN DELGADO · 58 TESTIGOS", "CONFIRMAN LOS CARGOS · Q, p. 132"], 0, 0, hasta=FIN(s, 5) + 5.6),
+                   # Delgado sale de la pantalla y pasa a la descripción (guion v4, «Quién entra y cómo»)
                    rot(rea, "tira", "REALISTAS · ESPAÑOLES Y CRIOLLOS FIELES AL REY", 0, 0, hasta=ofi - 0.2),
                    rot(ofi + 2.2, "tira", ["COMO EN LA VENTA DE LAS HACIENDAS JESUITAS, 1767–1780:", "«IRREGULARIDADES, FAVORITISMO Y PATRONAZGO» · Q, p. 131"], 0, 0, hasta=ofi + 9.0)]}
 
@@ -557,7 +557,7 @@ s = "s09"
     W(s, 8), W(s, 9, "colonia"), W(s, 10, "independencia"), W(s, 11), W(s, 12), W(s, 16, "la fuente"), W(s, 17), W(s, 18), W(s, 19), W(s, 20, "la mar"),
     W(s, 21), W(s, 22), W(s, 23), W(s, 24), W(s, 25))   # v4: tres frases nuevas (13 a 15) corren el resto
 g9a = [*ruta(0.0, corte=0.0, cose=fir + 0.2),
-       papel(["DECRETO · ENERO DE 1842", "LA MITAD DEL GUANO", "PARA LOS BONISTAS"], 420, 300, 300, 0.4, size=24, tacha=vie + 0.6),
+       papel(["DECRETO · ENERO DE 1842", "LA MITAD DEL GUANO", "PARA LOS BONISTAS"], 420, 300, 300, 0.4, size=24, tacha=vie + 0.6, recreacion="arriba-der"),
        medallon(MEDALLON["castilla"], 960, 820, 220, cas9, etiqueta=eti(["RAMÓN CASTILLA", "PRESIDENTE · 1845–1851"], cas9 + 0.3, "der", hasta=mit9))]
 g9b = tablero(mit9 - 1.0, (19, []), (5, [{"en": tre9, "n": 10, "dura": 2.0}])) + [
        {"tipo": "caja", "x": 960, "y": 560, "w": 660, "h": 330, "color": OSCURO, "en": tre9, "entra": "cae", "dura": 0.4, "sale": cas_ - 0.4,
@@ -1046,8 +1046,8 @@ ex.tacha("c-guano", FIN(s, 7) + 0.3)
 documento(ex, "pickett", FOLIO, 3230, 1600, 100, pic7 + 0.2, ["J. C. PICKETT", "LIMA, 27 DE NOV. DE 1841"], recreacion=True)
 fl(ex, "f-pic-qui", "pickett", "quiros", "denuncia", "GANANCIA ≥ 50 %", cin7 + 0.6, escala=0.5)
 recorte(ex, "r-sobre", "sobre-apreton.png", 3120, 1560, 100, fue7 + 0.3, FIN(s, 9) - 0.2, rot=4)
-recorte(ex, "q-cadena", REC + "cadena-oro.png", 2980, 1745, 100, FIN(s, 9) - 0.3, FIN(s, 9) + 0.2)
-recorte(ex, "q-lentes", REC + "lentes-oscuros.png", 2930, 1660, 80, FIN(s, 9) - 0.2, FIN(s, 9) + 0.3)
+recorte(ex, "q-cadena", REC + "cadena-oro.png", 2900, 1775, 90, FIN(s, 9) - 0.3, FIN(s, 9) + 0.2)
+recorte(ex, "q-lentes", REC + "lentes-oscuros.png", 3070, 1628, 70, FIN(s, 9) - 0.2, FIN(s, 9) + 0.3)
 fotop(ex, "vidal", "vidal", 3420, 1680, vid7 + 0.2, ancho=130, pie="VIDAL")
 tarjeta(ex, "vidal-n", ["MEMORIA ESCRITA EN 1855", "EL AGENTE: LUCAS FONSECA"], 3640, 1690, 190, vid7 + 0.8, tam=14, chinche=None)
 fl(ex, "f-fon-vid", "quiros", "vidal", "dinero", "SOBORNO OFRECIDO", FIN(s, 10) + 0.2, estado="no_paso", escala=0.5, curva=-0.2)
@@ -1168,8 +1168,14 @@ CAM[s] = [tc(0, 2750, 330, 1.6, 0.01), *entra(ex, 0.4, "mapa", BASE + 0, 0.8),
           *entra(ex, FIN(s, 7) + 2.4, "a-comis", 3, 0.6),
           *entra(ex, cue9b - 0.4, "e1-cuadro", BASE + 3, 0.6),
           *vuelve(ex, alg9 - 0.5, "cuenta", (2700, 1880, 0.55), 1.2),
-          tc(lf9b - 0.2, 2700, 1880, 0.62, 1.0, "natural"),
-          tc(exc9b - 0.2, 3700, 1860, 0.9, 1.0, "natural"),
+          # la lluvia de sellos: la cámara va de acta en acta (solo brilla el que cae) y al final se abre a la fila entera
+          tc(mal9 - 0.3, ACTAS_X["kinder"], 1880, 1.7, 1.0, "natural"),
+          tc(can9 - 0.4, ACTAS_X["comisionados"], 1880, 1.7, 0.9, "natural"),
+          tc(lf9b + 0.4, ACTAS_X["la_fuente"], 1880, 1.7, 0.9, "natural"),
+          tc(FIN(s, 18) + 0.6, 2320, 1250, 1.1, 1.0, "natural"),
+          tc(FIN(s, 18) + 2.3, 2650, 1830, 0.75, 1.0, "solemne"),
+          tc(exc9b - 0.2, ACTAS_X["la_mar"], 1860, 1.6, 1.0, "natural"),
+          tc(FIN(s, 20) + 1.4, 2700, 1800, 0.62, 1.4, "solemne"),
           *entra(ex, lon9b - 0.3, "erario", BASE + 5, 0.6),
           tc(gua9b + 0.4, *TODO, dura=0.034, peso="natural"), tc(gua9b + 0.5, TODO[0], TODO[1], TODO[2] * 1.02, 3.0, "solemne")]
 
@@ -1233,6 +1239,18 @@ def camara(sid, k):
     return sorted(mias + del_a1, key=lambda c: c["en"])
 
 
+DOCS_RECREACION = {PERIODICO, CARTA, DIARIO, HOJA_LEY, CARTA_MURRIETA, FOLLETO, CONTRATO}
+
+
+def marcar_recreacion(capas):
+    """§14: todo papel generado con IA que lleva encima un texto real (cita, título o fecha de la fuente) lleva RECREACIÓN.
+    En las salidas, los papeles de la galería que llevan escrito un texto de la fuente (o su fecha en la etiqueta)."""
+    for c in capas:
+        if c.get("tipo") == "imagen" and c.get("src") in DOCS_RECREACION and (c.get("hijos") or c.get("etiqueta")):
+            c["recreacion"] = "arriba-der"
+        marcar_recreacion(c.get("hijos", []))
+
+
 def escena_a2(k, sid):
     corcho = ex.capa(k, x_mundo=CW / 2)
     corcho["w"], corcho["h"], corcho["y"] = CW, CH, CH / 2
@@ -1241,6 +1259,7 @@ def escena_a2(k, sid):
         g = ex.acta_grande(GRANDE[sid], 2000 * 3 + 960)
         g["datos"]["chinche"] = None
         capas = mover([mesa(0.5)], 2000 * 3) + capas + [g]
+    marcar_recreacion(A1[sid]["capas"])
     capas += A1[sid]["capas"] + EXTRA.get(sid, [])
     props = {**A1[sid], "capas": capas, "camara": camara(sid, k), "sfx": A1[sid].get("sfx", []) + ex.sonidos(k)}
     corcho_inicio = props["camara"][0]

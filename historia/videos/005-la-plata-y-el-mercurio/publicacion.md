@@ -1,4 +1,4 @@
-# Publicación en YouTube · Ep. 1 «La plata y el mercurio» (A2, 12:22)
+# Publicación en YouTube · Ep. 1 «La plata y el mercurio» (A3, 15:15)
 
 Hoja de subida del Ep. 1, preparada el 1 de diciembre de 2026 a partir de
 `auditoria_youtube_2026-12-01.md`. Todo lo que va al público tiene su fuente en `fuentes.md`; lo que
@@ -9,7 +9,10 @@ el medallón de Quiroz en su primera mención (1:32), la ficha del giro desde el
 que vuelve a prometer al cerrar la ESC 1 (con su toma de voz nueva) y la cola de 12 s en s10 con el tema
 del canal. Los `[VERIFICAR]` que no salen en pantalla ni en la voz pasaron a «fuera de este corte» en
 `fuentes.md`; los que quedan abiertos están en la revisión A2. La música sigue provisional. Los
-tiempos de abajo son los del A2 (741,7 s).
+tiempos de abajo eran los del A2 (741,7 s).
+
+**A3 (1 de diciembre de 2026, `revision_A3_2026-12-01.md`).** Se abre el expediente: el corcho, las flechas, las actas, el gato y
+el cuervo; s00, s05 y s08 con toma nueva. Los capítulos y la pantalla final ya van con los tiempos del A3 (914,8 s).
 
 ## Título
 
@@ -36,17 +39,17 @@ En menos de seis años, el acusado era él. Este episodio explica por qué: cóm
 
 El episodio recorre los cargos que se compraban, los corregidores que exprimían a los indios, los jueces que se dejaban sobornar y el mercurio del rey que los mineros vendían por su cuenta. Al final está la cuenta de Quiroz: según la década, entre 1750 y 1820 la corrupción costó el equivalente a entre 3 y 6 de cada 10 pesos que gastaba el virreinato, una estimación que él mismo llamó provisional y conservadora.
 
-0:00 Huancavelica, 1758
-0:54 El informe secreto
-1:47 Cargos en venta
-2:52 El virrey que llegó endeudado
-3:56 Lo que se sacaba desde abajo
-5:16 La mina del rey
-6:21 Ulloa contra la red
-7:51 La rebelión y la reforma
-9:12 Juicios que no castigaban
-10:05 La cuenta de la colonia
-11:09 Lo que hereda la república
+0:00 Huancavelica, 1758: se abre el expediente
+1:07 El informe secreto
+2:09 Cargos en venta
+3:21 El virrey que llegó endeudado
+4:37 Lo que se sacaba desde abajo
+6:11 La mina del rey
+7:26 Ulloa contra la red
+9:20 La rebelión y la reforma
+10:50 Juicios que no castigaban
+12:50 La cuenta de la colonia
+13:58 Lo que hereda la república
 
 FUENTES
 - Alfonso W. Quiroz, «Historia de la corrupción en el Perú», traducción de Javier Flores Espinoza. Lima: IEP / IDL, 2013. Capítulo 1, «El fracaso de las reformas coloniales, 1750-1820», pp. 59–127 (Ulloa en Huancavelica, pp. 59–60 y 83–90; cuadros 1.1 y 1.2, pp. 124–125); introducción, p. 43; apéndice, cuadro A.7, p. 551.
@@ -68,25 +71,27 @@ Animación y montaje: Remotion.
 ### De dónde salen los capítulos
 
 Cada capítulo empieza donde empieza su escena, tal como la arma Remotion
-(`src/direction/timing.ts`): la escena dura su voz (MP3 medido con ffprobe) más `cola_s` de
-`escenas.json`, redondeada a cuadros enteros de 30 fps. Los tiempos se redondean al segundo más
-cercano, sin pasar la primera palabra de la voz. El video dura 741,7 s (12:22), lo mismo que da el validador.
+(`src/direction/timing.ts`): la escena dura su voz (MP3 medido con ffprobe), más los respiros de montaje intercalados en la
+toma (`voz_respiros`, A3), más `cola_s` de `escenas.json`, redondeada a cuadros enteros de 30 fps. Los tiempos se redondean
+al segundo más cercano, sin pasar la primera palabra de la voz. **A3 (1 de diciembre de 2026):** el video dura 914,8 s
+(15:14,8), lo mismo que da `subtitulos.py` y la suma de Remotion; el MP4 se midió con ffprobe (ver
+`revision_A3_2026-12-01.md`). Antes (A2): 741,7 s.
 
 | Capítulo | Escena | Empieza la escena | Primera frase de la voz |
 |---|---|---|---|
-| Huancavelica, 1758 | s00 | 0:00,0 | 0:00,3 |
-| El informe secreto | s01 | 0:54,1 | 0:54,4 |
-| Cargos en venta | s02 | 1:47,0 | 1:47,3 |
-| El virrey que llegó endeudado | s03 | 2:52,1 | 2:52,4 |
-| Lo que se sacaba desde abajo | s04 | 3:55,7 | 3:56,0 |
-| La mina del rey | s05 | 5:16,4 | 5:16,7 |
-| Ulloa contra la red | s06 | 6:21,5 | 6:21,8 |
-| La rebelión y la reforma | s07 | 7:51,1 | 7:51,4 |
-| Juicios que no castigaban | s08 | 9:12,1 | 9:12,4 |
-| La cuenta de la colonia | s09 | 10:05,2 | 10:05,5 |
-| Lo que hereda la república | s10 | 11:09,2 | 11:09,5 |
+| Huancavelica, 1758: se abre el expediente | s00 | 0:00,0 | 0:00,3 |
+| El informe secreto | s01 | 1:06,8 | 1:07,1 |
+| Cargos en venta | s02 | 2:09,6 | 2:09,9 |
+| El virrey que llegó endeudado | s03 | 3:20,7 | 3:21,0 |
+| Lo que se sacaba desde abajo | s04 | 4:36,9 | 4:37,2 |
+| La mina del rey | s05 | 6:11,1 | 6:11,4 |
+| Ulloa contra la red | s06 | 7:26,2 | 7:26,5 |
+| La rebelión y la reforma | s07 | 9:20,3 | 9:20,6 |
+| Juicios que no castigaban | s08 | 10:50,3 | 10:50,6 |
+| La cuenta de la colonia | s09 | 12:49,8 | 12:50,1 |
+| Lo que hereda la república | s10 | 13:57,8 | 13:58,1 |
 
-El capítulo más corto es «El informe secreto», de 53 s; todos pasan los 10 s que pide YouTube.
+El capítulo más corto es «El informe secreto», de 62,8 s; todos pasan los 10 s que pide YouTube.
 
 ### Lo que dice la descripción y dónde está
 
@@ -107,8 +112,8 @@ descripción, para que lo encuentre quien vio el anuncio del Prólogo.
 
 ## Pantalla final
 
-La voz dice «Próximo episodio: Saqueo patriota» a las 12:06,9 y termina a las 12:09,3; el video termina a
-las 12:21,7. Quedan 12 s sin voz (la cola de s10, A2), con la tarjeta y el tema del canal: los elementos de
+La voz dice «Próximo episodio: Saqueo patriota» a las 15:00,0 y termina a las 15:02,4; el video termina a
+las 15:14,8 (A3). Quedan 12 s sin voz (la cola de s10), con el corcho del episodio y la tarjeta «PRÓXIMO» clavada en su borde, y el tema del canal: los elementos de
 pantalla final caben enteros sin tapar la voz.
 
 - **El Ep. 2 no tiene voz ni animatic, así que no se enlaza.** Va un elemento de **lista de
