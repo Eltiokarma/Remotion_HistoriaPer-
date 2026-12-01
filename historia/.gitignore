@@ -17,3 +17,5 @@ public/videos/*/voz-pruebas/
 # animatic 0·3: recursos copiados por preparar.mjs (imágenes de la galería, voz, fuentes)
 laboratorio/muestras/16-animatic-novoa/public/
 laboratorio/muestras/17-animatic-s04/public/
+# Imágenes compartidas (pesadas): viven en R2, como las de cada video.
+public/compartido/imagenes/
