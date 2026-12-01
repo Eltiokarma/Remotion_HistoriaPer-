@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **45** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **46** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -100,6 +100,7 @@ gantt
   Ep. 2 Saqueo patriota manuscrito v3 para voz y animatic (auditoría YouTube C1–C9 aplicada, pasadas de escribano, YouTube y animación, [VERIFICAR] cerrados con la bibliografía) :done, e2saqueomanuscritov3, 2026-12-01, 1d
   Ep. 2 Saqueo patriota decisiones de Gerson sobre el v3, voz de ElevenLabs (10 tomas) y animatic A1 con la Mesa :done, e2csaqueovozanimatica1, 2026-12-01, 1d
   Dirección del expediente corcho, flechas, acta, rostros y respiros :done, seriedireccionexpediente, 2026-12-01, 1d
+  Reparto del expediente personajes y relaciones de los Ep. 1 a 4, clasificados por tipo de flecha :done, serierepartoexpediente, 2026-12-01, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -600,6 +601,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Cambia la dirección de toda la serie; el Ep. 1 y el Ep. 2 se rehacen con el corcho. Cuatro preguntas abiertas en §9.
   - Evidencia: [videos/DIRECCION_EXPEDIENTE.md](historia/videos/DIRECCION_EXPEDIENTE.md)
+- [x] **Reparto del expediente: personajes y relaciones de los Ep. 1 a 4, clasificados por tipo de flecha** `serie-reparto-expediente` — ✅ hecho
+  - Entregable: historia/videos/expediente/reparto.json, su README con los borradores del acta del Ep. 1 y del Ep. 2, y comprobar.py
+  - Depende de: `serie-direccion-expediente`
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Paso 2 de DIRECCION_EXPEDIENTE §10. 65 personas y 46 colectivos, 188 relaciones; comprobar.py sin errores. Propone cinco tipos de flecha (contrato, despojo, favor, golpe, antecedente) y el papel «testigo», pendientes de Gerson; 61 [VERIFICAR].
+  - Evidencia: [expediente/reparto.json](historia/videos/expediente/reparto.json) · [expediente/README.md](historia/videos/expediente/README.md) · [expediente/comprobar.py](historia/videos/expediente/comprobar.py)
 
 ## Máquinas
 

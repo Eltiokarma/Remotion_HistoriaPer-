@@ -2077,6 +2077,34 @@
         "maquina": null
       },
       "nota": "Cambia la dirección de toda la serie; el Ep. 1 y el Ep. 2 se rehacen con el corcho. Cuatro preguntas abiertas en §9."
+    },
+    {
+      "id": "serie-reparto-expediente",
+      "fase": "e2",
+      "titulo": "Reparto del expediente: personajes y relaciones de los Ep. 1 a 4, clasificados por tipo de flecha",
+      "entregable": "historia/videos/expediente/reparto.json, su README con los borradores del acta del Ep. 1 y del Ep. 2, y comprobar.py",
+      "estado": "hecho",
+      "depende_de": [
+        "serie-direccion-expediente"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/expediente/reparto.json",
+        "historia/videos/expediente/README.md",
+        "historia/videos/expediente/comprobar.py"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Paso 2 de DIRECCION_EXPEDIENTE §10. 65 personas y 46 colectivos, 188 relaciones; comprobar.py sin errores. Propone cinco tipos de flecha (contrato, despojo, favor, golpe, antecedente) y el papel «testigo», pendientes de Gerson; 61 [VERIFICAR]."
     }
   ]
 }
