@@ -236,3 +236,19 @@ flotan apenas (levitar), y se pegan con un golpe. Los dirige el skill `estructur
 **Cómo se consiguen.** Los recortes se generan en Higgsfield en estilo de semitono recortado, sobre fondo
 transparente, con los objetos de la época; el semitono y el borde también pueden hacerse por programación
 sobre imágenes que ya tenemos (más barato). Se decide por costo, como en §5.
+
+## 12. Tiempo para entender y disfrutar
+
+Dictado por Gerson el 2026-12-01. **Los videos y los guiones pueden crecer.** Si algo no queda claro, o un
+segmento no tiene el tiempo que necesita para que el espectador lo entienda y lo disfrute (una idea que
+dura 2 segundos en pantalla), se alarga. Hay dos maneras, y las dos valen:
+
+- **Más guion**: una frase que explique, un ejemplo, una transición. Que sea contenido con sentido y con
+  su fuente, no palabras para llenar.
+- **Espacio sin narrar**: la imagen sigue sola, el corcho se queda a la vista, la música sostiene, el gato
+  reacciona. Es el respiro del párrafo audiovisual (`CLAUDE.md` §8) llevado más lejos.
+
+La duración de un episodio no es una meta: la manda lo que el espectador necesita para seguir el
+expediente. Un video más largo que se entiende vale más que uno corto que se pierde (`CLAUDE.md` §8, «el
+tiempo es del contenido, no del calendario»). Al rehacer los animatics con el corcho, cada pieza nueva
+(acta, flecha, recorte, cameo) se mide con su tiempo de lectura y, si no cabe, se le hace sitio.
