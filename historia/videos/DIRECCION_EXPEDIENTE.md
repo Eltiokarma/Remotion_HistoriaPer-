@@ -268,3 +268,19 @@ La duración de un episodio no es una meta: la manda lo que el espectador necesi
 expediente. Un video más largo que se entiende vale más que uno corto que se pierde (`CLAUDE.md` §8, «el
 tiempo es del contenido, no del calendario»). Al rehacer los animatics con el corcho, cada pieza nueva
 (acta, flecha, recorte, cameo) se mide con su tiempo de lectura y, si no cabe, se le hace sitio.
+
+## 13. Decisiones sobre el laboratorio (2026-12-01)
+
+Gerson aprobó las muestras del laboratorio (`laboratorio/muestras/18-expediente/INFORME.md`), con estos puntos:
+
+- **Las once flechas** con su forma fija (dinero lisa roja, cargo en L, protección cuadriculada, denuncia
+  rayada, deuda ondulada, parentesco doble sin dirección, castigo en cadena de puntas, flujo hueca, contrato
+  con sello de lacre, despojo dentada, favor con lazo), con halo de papel y el rótulo al lado.
+- **Hervido al dibujar**: la flecha hierve mientras se traza y queda quieta con su rótulo; el hervido
+  continuo, solo en los respiros.
+- **El sello SIN PENA REGISTRADA se distingue de IMPUNE**: no son lo mismo y no deben leerse igual.
+- **Foto desde el medallón** por programación para el corcho; para los planos cerrados, retrato original o
+  Higgsfield.
+- **Cadena de oro y lentes** como caricatura, solo con la responsabilidad respaldada por la fuente.
+- **Corcho más liso u oscuro** detrás de la zona de lectura.
+- **Pupilas del cuervo más chicas** (mirada de vivo).
