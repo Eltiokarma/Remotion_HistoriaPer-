@@ -493,3 +493,87 @@ los tres empleados presos y el intendente Márquez de la Plata, p. 118, n. 142).
 no son retratos: el libro no da su aspecto. Los recortes y las mascotas nuevos son compartidos: su registro está en
 `../../laboratorio/muestras/18-expediente/RECURSOS.md` («Recursos del A3 del Ep. 1»).
 
+
+## Manuscrito v4 (1 de diciembre de 2026): la línea de tiempo
+
+Lo nuevo de `guion-v4.md` frente a la v3. Marcas: [Q] lo dice Quiroz · [Q→X] Quiroz lo atribuye a X · [DEF] definición de diccionario · [EXT] fuente fuera de Quiroz · [INF] inferencia nuestra · [VERIFICAR] no entra a un render final hasta resolverse. Las páginas 59 a 104 siguen viniendo del expediente del 21 de noviembre (`../000-quiroz/diseno/expediente-ep1-colonia.md`) y de `../../bibliografia/quiroz-2013.md`, porque la parte 1 del libro no está en el repositorio; las páginas 105 en adelante se cotejaron en `../../bibliografia/quiroz-2013-texto/Parte_02_PDF_104-206.md`.
+
+### ESC 0 · Gancho (v4, se regenera)
+
+| Dato | Dónde va | Cita o paráfrasis | Página | Marca |
+|---|---|---|---|---|
+| «Con este caso empieza el primer capítulo del libro de Alfonso Quiroz» | voz | El capítulo 1 abre: «En 1757, el capitán de navío Antonio de Ulloa fue nombrado para un puesto estratégico en el poblado minero de Huancavelica» (ficha de lectura, §6) | 59 | [Q]. Recotejar que la p. 59 es la primera del capítulo 1 [VERIFICAR con el libro: la ficha dice «Capítulo 1… (pp. 59–82)»] |
+
+### ESC 5 · La mina del rey (v4, se regenera)
+
+| Dato | Dónde va | Cita o paráfrasis | Página | Marca |
+|---|---|---|---|---|
+| El mercurio sirve para refinar la plata | voz | «un insumo fundamental en el proceso de amalgamación para refinar la plata» | 59 | [Q] |
+| «el mineral se molía y se mezclaba con mercurio»; «el mercurio se pega a la plata y la separa de la piedra» | voz y pantalla | Quiroz nombra la amalgamación y no la describe. *Amalgama*: aleación de mercurio con otro metal (Tesoro de la RAE, vía búsqueda del 1 de diciembre de 2026); *amalgamación*: método de extracción de metales nobles de sus minerales poniéndolos en contacto con mercurio | 59; DLE | [Q] + [DEF]. Que el mineral se molía antes: [EXT] [VERIFICAR página] |
+| «Esa pasta de plata y mercurio se exprimía y después se calentaba» | voz y pantalla | *Pella* (DRAE 2001, acepción de ingeniería): «Masa de amalgama de plata que se obtiene al beneficiar con azogue minerales argentíferos». Que se exprimía en un paño antes de calentarla: historia de la minería, sin página abierta en esta sesión | DLE; — | [DEF] para la pasta y el calor; **exprimir: [EXT] [VERIFICAR página]** |
+| «el mercurio se iba en vapor» | voz | *Piña* (DLE, acepción de ingeniería): «Masa esponjosa de plata, de forma cónica, que queda en los moldes, donde **se destila en los hornos** la pella sacada de minerales argentíferos» | DLE | [DEF] |
+| «y una parte se recogía para usarla otra vez» | voz y pantalla | La destilación recupera el mercurio; una parte se pierde. Wikipedia en español («Beneficio de patio») cita a Egleston (1883): «La pérdida de mercurio en los procesos de amalgamación era generalmente de una a dos veces el peso de la plata recuperada» | — | **[EXT] [VERIFICAR página en una fuente seria]**. Candidatos: Peter Bakewell, *Mineros de la montaña roja* (1989); Kendall Brown, *Minería e imperio en Hispanoamérica colonial* (BCRP/IEP, edición en línea del BCRP); Carlos Contreras, sobre Huancavelica. La cifra de la pérdida no se dice en la voz ni en la pantalla |
+| «una masa de plata esponjosa, en forma de cono: la piña» | voz y pantalla | DLE, *piña* (arriba) | DLE | [DEF] |
+| «una piña todavía no era plata legal»; «la fundición oficial, donde la fundían en barras»; «el quinto real»; «le ponían un sello» | voz y pantalla | «plata piña, es decir, plata sin sellar ni quintar (toda plata producida estaba sujeta a un impuesto del 20 por ciento, el quinto real, al momento de fundirla en barras selladas oficialmente)» | 92 | [Q]. «Plata legal» es glosa nuestra de «sin sellar ni quintar» |
+| `QUINTO REAL = 1 DE CADA 5 (20 %)` | pantalla | la misma cita | 92 | [Q]. **Aviso [VERIFICAR]:** de memoria, la literatura dice que en el Perú la Corona rebajó el quinto al diezmo (10 %) en 1736; Quiroz escribe 20 % sin fecha. Si se confirma, en los años de Ulloa el derecho era la décima parte y la voz debería decir «la parte del rey, que se llamaba el quinto real». Hasta resolverlo, la voz sigue a Quiroz y la duda va a Gerson |
+| «a eso se le llamaba quintar» · `QUINTAR = PAGAR EL QUINTO Y RECIBIR EL SELLO` | voz y pantalla | DLE, *quintar*: «Pagar al rey el derecho llamado quinto» (**de memoria: el sitio de la RAE devolvió 403**). El sello: Q, p. 92 («barras selladas oficialmente») | DLE; 92 | [DEF] [VERIFICAR DLE] + [Q] |
+| «La ley prohibía vender la plata antes de quintarla» | voz y pantalla | Edicto de La Serna, Cuzco, 9 de marzo de 1824: «con la mira de precaver fraudulentas extracciones de las platas en pasta que los mineros necesitados venden a los mercaderes y rescatadores de este metal en manifiesta contravención de **las leyes que prohiben el comercio de ellos antes de estar quintados**» | 129, n. 2 | [Q], cotejado en la parte 2. El edicto es de 1824 y habla de «las leyes» ya vigentes: no da la fecha de esas leyes [INF: valían en 1758] |
+| «vendían mercurio por su cuenta a particulares, en vez de entregarlo al almacén del rey» | voz | «los mineros realizaban ventas ilegales de azogue a particulares en lugar de pagar sus deudas al gobierno y depositar el mineral en los reales almacenes» | 86 | [Q→Ulloa] |
+| «se hacía plata piña que nadie registraba y que no pagaba el quinto» | voz | «compradores privados que lo desviaban hacia la producción de plata piña, no registrada ni gravada, destinada al contrabando» | 84 | [Q] |
+| «era el medio preferido para pagar la mercancía de contrabando» | voz | «La plata piña era el medio preferido para la adquisición de artículos de importación de contrabando. De este modo, el erario perdía aún más en derechos dejados de cobrar» | 92-93 | [Q] |
+| «los que más ganaban con ese contrabando eran los comerciantes de Lima» | voz | «Los comerciantes de Lima eran los principales beneficiarios del contrabando, al sobornar a los oficiales de aduana y a los jueces del Tribunal del Consulado» | 93 | [Q]. Corrige la v3 («Con ella, los comerciantes de Lima pagaban el contrabando»): el libro no dice que fueran ellos quienes pagaban con piña, sino que eran los que más ganaban |
+| «a los mineros de Huancavelica» | voz | «adelantos en efectivo del tesoro real a los mineros de azogue» | 84 | [Q] |
+| Los seis pasos en pantalla (moler, mezclar, exprimir, calentar, piña, fundir y sellar) | pantalla | síntesis nuestra de las filas de arriba | — | [INF] sobre [Q], [DEF] y [EXT]; el paso de exprimir, [VERIFICAR] |
+| El aspecto del ingenio y del horno con campana (recursos N10 y N11) | imagen | sin fuente gráfica todavía | — | [VERIFICAR] antes de generar. Candidato: las láminas del *Arte de los metales* de Álvaro Alonso Barba (1640), dominio público |
+
+### ESC 10 · Lo que hereda la república (v4, se regenera)
+
+| Dato | Dónde va | Cita o paráfrasis | Página | Marca |
+|---|---|---|---|---|
+| «la plata piña siguió saliendo a escondidas, ahora en barcos de guerra británicos» | voz | «la exportación ilegal de plata piña y de monedas del metal, efectuada frecuentemente en naves de guerra británicas y de otras nacionalidades, así como el contrabando de bienes importados, prosiguieron e, incluso, aumentaron después de la independencia» | 141 | [Q], cotejado en la parte 2. El libro dice «británicas y de otras nacionalidades»; la voz nombra solo las británicas |
+| El ejemplo de 1825 (solo si se usa en pantalla) | pantalla, opcional | Diario de Witt, 4 de julio de 1825: el piloto «se había comprometido a contrabandearla a bordo del buque de guerra»; el cónsul Ricketts: entre 1819 y 1825 las naves de guerra británicas sacaron 27 millones de dólares en plata y oro | 141, n. 33 | [Q→Witt], [Q→Ricketts]. Es del Ep. 2: aquí no se usa |
+| «quién pagó la guerra de la independencia, y a dónde fue a parar la plata» | voz | pregunta, sin dato | — | — |
+
+### Los dos bandos, la utilería y las expresiones
+
+La tabla de bandos, con su página por persona, está en `guion-v4.md` («Los dos bandos») y en `pendientes_reparto_v4.md`. Páginas nuevas respecto de la v3, cotejadas en la parte 2:
+
+| Dato | Dónde va | Cita | Página | Marca |
+|---|---|---|---|---|
+| Amat, `INVESTIGADO` | marco y pestaña | «su sucesor Amat y Junyent contribuyó a elevar el patronazgo y la corrupción sistemática a nuevas alturas»; «el virrey Amat se vio envuelto en múltiples corruptelas» | 106 | [Q] |
+| Anillos y cofre de joyas sobre Amat, con `CARGOS DE SU RESIDENCIA` | utilería | «Los muchos cargos presentados contra su gobierno van desde el fraude y la corrupción de alto vuelo a otros de poca monta, como la apropiación de joyas y propiedades» | 106 | [Q]. Son cargos, no sentencia: por eso la etiqueta |
+| Amat furioso; Amat con la mano extendida | expresiones, con `SEGÚN ULLOA` | según Ulloa, Amat estaba furioso porque se negó a pagarle el «soborno acostumbrado de 10.000 pesos» | 88 y n. 68 | [Q→Ulloa] (página de la parte 1: recotejar) |
+| Ulloa agobiado | expresión | «un purgatorio de continuos desabrimientos» | 83 y n. 54 | [Q→Ulloa] (parte 1: recotejar) |
+| Guirior, `INVESTIGADO` con sello `ABSUELTO` | marco | el juez Márquez de la Plata, «por ser un cercano amigo de los agentes del virrey saliente. Según Areche, los sesgados procedimientos judiciales del juez Marquez erraron en concluir que Guirior había sido un buen virrey» | 112 | [Q→Areche] |
+| Tres empleados, `INVESTIGADO` | borde de la nota | «el fraude y mala versación en las substracciones en que incurrió el director de labores dn. Francisco Marroquín…» | 118, n. 142 | [Q→demanda de 1791] |
+| Pezuela, `INVESTIGADO` | marco | «Por sus claras falencias, defectos militares y venalidad, este virrey fue depuesto» | 121 | [Q] |
+| Idea sin ejecutar: Pezuela «cerrando un trato» | — | carta de Manuel González a Abascal, 12 de diciembre de 1818: «Por que le diesen 300 mil pesos unos comerciantes… le ha concedido el permiso…» | 121, n. 150 | [Q→González]. No se usa |
+| Aguirre, Mesía y Holgado, sin color | — | el guion solo tiene lo que hicieron contra Ulloa | 87-88 | [VERIFICAR] con la parte 1 |
+
+### Banderas de los barcos (recursos B1 a B8 de `planos_v4.md`)
+
+| Bandera | Lo que se sabe | Respaldo | Marca |
+|---|---|---|---|
+| Armada española antes de 1785: blanca con las armas reales; mercantes: blanca con la cruz de Borgoña | El 28 de mayo de 1785, Carlos III decretó el pabellón rojo, amarillo y rojo para la Armada, porque el blanco se confundía con el de otras marinas borbónicas | Búsqueda del 1 de diciembre de 2026: Estado Mayor de la Defensa (España), «El casting que parió la bandera»; Wikimedia Commons, «Pabellón sencillo de la Armada de España 1701-1785» | [EXT] [VERIFICAR con el decreto o con el Museo Naval] |
+| Francia hacia 1707: pabellón blanco | de memoria | — | [VERIFICAR]; si los mercantes llevaban otro, se decide con la fuente |
+| Marina Real británica hacia 1820: enseña con la Unión de 1801 en el cantón | de memoria | — | [VERIFICAR] |
+| El barco del regreso de Ulloa, 1744 | El libro dice «barcos separados» y que fue capturado (p. 65); no dice de qué país era el barco | Q, p. 65 | Sin bandera |
+
+Ninguna bandera se genera sin verificar; si no se confirma, el barco va sin bandera.
+
+### Créditos de Higgsfield
+
+`gpt_image_2_6` a 2688 × 1520 y calidad `high` costó **2 créditos por imagen** en la tanda del A3 (16 créditos por 8 imágenes, medido con `balance`: «Recursos del A3», arriba), no 1. El costo de una imagen más grande no está medido. La estimación de la v4 (51 imágenes, entre 102 y 134 créditos) está en `planos_v4.md`, §3.7. No se generó nada.
+
+### Pendientes [VERIFICAR] de la v4
+
+1. **El quinto del 20 % en 1758** (posible diezmo desde 1736). Toca la voz de s05.
+2. **Exprimir la pella y recuperar el mercurio**: falta una página de una fuente seria. Toca la voz de s05 (frases 7 y 8).
+3. *Quintar* y *pella* en el DLE vigente (el sitio devolvió 403); *alcabala*, *fiador*, *desabrimiento* y *sentarse*, que vienen de la v3.
+4. Recotejar con el libro las pp. 59-104 que usan la ESC 5, las expresiones y los bandos (parte 1, fuera del repositorio).
+5. Que la p. 59 es donde empieza el capítulo 1 (frase nueva de s00).
+6. El bando de Aguirre, Mesía y Holgado.
+7. Las fechas de cinco hitos de `linea.json` (residencia de Ulloa, soborno negado, prisión de Alasta, prisión de los tres empleados, la piña en barcos británicos) y el «de esos años» de la carta anónima de 1660.
+8. Las banderas (tres de cuatro, de memoria).
+9. El aspecto del ingenio y del horno antes de generar N10 y N11.
+10. Siguen abiertos los de la v3: licencia de las salidas de Higgsfield, CC BY-SA de las fotos de Castelldosrius y Guirior, la lámina de Guamán Poma.

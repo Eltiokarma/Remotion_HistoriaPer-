@@ -1,0 +1,774 @@
+# EPISODIO 1 — La plata y el mercurio (1750–1820) · versión 4: la línea de tiempo
+
+**Serie:** Historia de la corrupción en el Perú (basada en Alfonso W. Quiroz, *Historia de la corrupción en el Perú*, IEP/IDL, 2013) · episodio 1
+**Formato:** 100 % Remotion · 1920×1080 · 30 fps
+**Estado:** versión 4 del 1 de diciembre de 2026, sobre `guion-v3.md` (el del animatic A3, que no se toca: es el historial). Es el paso 2b de `../DIRECCION_EXPEDIENTE.md` §18 y aplica su §17 (dirección v2). **Pendiente de Gerson: no se genera voz ni imagen hasta su visto bueno (paso 3).** Qué cambió, la fe del Escribano, las dudas y los [VERIFICAR]: [`revision_manuscrito_v4.md`](revision_manuscrito_v4.md).
+**Archivos de esta versión:** [`linea.json`](linea.json) (la línea de tiempo: tramos, hitos, anclas de voz y fuentes) · [`planos_v4.md`](planos_v4.md) (planos, transiciones, cámara y recursos por generar, con créditos) · [`tomas_v4.md`](tomas_v4.md) (qué tomas de voz cambian) · [`pendientes_reparto_v4.md`](pendientes_reparto_v4.md) (lo que se pide cambiar en `../expediente/reparto.json`) · `fuentes.md`, sección «Manuscrito v4».
+**Pregunta central:** si los que debían corregir el abuso eran los que abusaban, ¿quién podía pararlo? (Q, p. 72). Suena hacia los 10 s y se responde en la ESC 8 (Q, p. 126).
+**Palabra del episodio:** *premio* (Q, p. 122). No cambia.
+**Duración estimada:** unos **17 min 25 s** (≈ 1045 s; el A3 midió 914,3 s). Cuenta: A3 914 s; voz nueva de s05 (+61 s: de unas 165 a unas 330 palabras, a 2,65 palabras por segundo), de s00 (+7 s) y de s10 (+9 s); aire nuevo para animar, +53 s (suma de los bloques **Aire**). Dentro del máximo de unos 20 min (§14). Se mide de nuevo con las tomas y la escaleta.
+**Formato para los scripts.** Igual que la v3: cada escena es `## ESC n — Título` y su voz va entera bajo `**VO:**`, sin negritas ni comentarios dentro. `narracion_construir.py` lee hoy `guion-v3.md`: para usar esta versión hay que apuntarlo a `guion-v4.md` y actualizar `EMOCION` (s00: 13 frases; s05: 23; s10: 13). Ese cambio no se hizo aquí: el script es de otra tarea.
+
+Las marcas `[PAUSA n s]` y `[SILENCIO 2s]` van a la voz. Cada escena trae, después de la voz, cinco bloques cortos:
+
+- **Voz v4:** igual o cambia frente a `narracion.json`, frase por frase donde cambia.
+- **Línea:** en qué año está el cursor del riel, hacia dónde viaja y qué hitos de `linea.json` se encienden.
+- **Piezas y anclas** (§17.3): cada pieza visual junto a la frase que la nombra. **Una pieza entra en su ancla o hasta medio segundo después, nunca antes.** Lo que solo va en pantalla (una fecha exacta, un nombre que la voz no dice) entra colgado del ancla de la frase que lo trae, no por su cuenta.
+- **Aire** (§12, §17.8): dónde la voz calla o se alarga para que la imagen cuente, cuántos segundos y qué cuenta la imagen. Son respiros de montaje cortados en pausas que la toma ya tiene, como en el A3; los del A3 se conservan y aquí se anota solo lo nuevo.
+- **Mascotas, utilería y expresiones** de la escena, si las hay.
+
+Lo que no se menciona vale como en `guion-v3.md` (bloques **Imagen**, **Expediente**, **Sonido** y **Fuente** de cada escena), con una excepción general: donde la v3 clavaba una pieza antes de que la voz la nombrara, manda el bloque **Piezas y anclas** de esta versión.
+
+---
+
+## Lo que cambia respecto de la v3
+
+| # | Encargo (§17 y §18) | Qué se hizo | Dónde |
+|---|---|---|---|
+| 1 | Explicaciones al aire: quinto real y plata piña | La ESC 5 se reescribe: para qué sirve el mercurio, qué es la piña, qué es quintar y por qué la piña sin quintar es el vehículo del fraude. Se revisaron las demás explicaciones | ESC 5; «Revisión de las explicaciones», abajo |
+| 2 | Aire para animar | Bloque **Aire** en cada escena: +53 s sin voz, casi la mitad en la ESC 5 | cada escena |
+| 3 | Línea de tiempo | `linea.json`: 6 tramos y 50 hitos de 1560 a 1826 (5 con la fecha por verificar), cada uno con su ancla de voz y su página | `linea.json`; bloque **Línea** |
+| 4 | Nada entra antes de ser nombrado | Bloque **Piezas y anclas**; se corrigen cinco entradas adelantadas de la v3 | «Entradas adelantadas», abajo |
+| 5 | Dos bandos | Tabla de bandos con página; pedidos al reparto | «Los dos bandos»; `pendientes_reparto_v4.md` |
+| 6 | Mascotas con arco | Diez apariciones en tres escalones, en orden | «El arco de las mascotas» |
+| 7 | Utilería y expresiones | Tabla por personaje, solo con hecho del libro | «Utilería y expresiones» |
+| 8 | Ganchos | El arranque recoge la última frase del Prólogo y nombra el libro; el cierre deja la plata piña en barcos británicos y la pregunta del Ep. 2 | ESC 0 y ESC 10 |
+| 9 | Planos y recursos | Lista escena por escena y lista de Higgsfield con créditos | `planos_v4.md` |
+| 10 | Tomas de voz | Cambian s00, s05 y s10; las otras ocho, iguales | `tomas_v4.md` |
+
+**No cambian** el orden de las escenas, su número (`sNN` sigue apuntando a la misma toma), la pregunta, la palabra del episodio, el único silencio (ESC 6), la curva de intensidad (`3 · 1 · 3 · 3 · 4 · 3 · 5 · 4 · 3 · 3 · 1`), las actas ni sus sellos.
+
+## La línea de tiempo del Ep. 1
+
+La columna del video es un riel de 1560 a 1826 (`linea.json`). El episodio **no se cuenta en orden de fechas** y no se reordena: abre en 1758 (el gancho), va hacia atrás para explicar de dónde venía el abuso y vuelve a 1758 para el clímax. Lo que cambia es que cada salto **se recorre** sobre el riel (CLAUDE §4, «el movimiento guía»): el espectador ve cuánto retrocede y cuánto vuelve.
+
+| Tramo | Años | Título en el riel | Escenas |
+|---|---|---|---|
+| t1 | 1560–1700 | El sistema se arma | ESC 2 y 4 |
+| t2 | 1700–1720 | El virrey que llegó endeudado | ESC 3 |
+| t3 | 1729–1750 | El informe secreto | ESC 1 |
+| t4 | 1755–1765 | Ulloa en Huancavelica | ESC 0, 5 y 6 |
+| t5 | 1776–1792 | Reforma, rebelión y derrumbe | ESC 7 y 8 |
+| t6 | 1810–1826 | Lo que hereda la república | ESC 9 y 10 |
+
+- **Riel en el mundo:** la cinta dentro del corcho, con marcas por década. Las piezas cuelgan de su año: **arriba, las personas y lo que hicieron; abajo, los papeles, las leyes y las cifras**. Las duraciones (un gobierno, un viaje) van como barra.
+- **Riel de cuadro:** cuando la cámara sale a un mapa o a una escena, queda la tira fina de abajo con el cursor en el año del que se habla. Nunca falta más de un plano (las dos excepciones: el fondo ocre del gato y el silencio de «y perdió»).
+- **Los cinco saltos hacia atrás** (1758 → 1735; 1749 → 1633; 1812 → 1707; 1710 → 1560; 1622 → 1758) son viajes largos y se anuncian: el destino se enciende antes de llegar. El de 1633 es el más largo (125 años antes de Ulloa) y por eso lleva tres segundos de viaje sin voz.
+- **Flechas:** salen del hito, no de la persona suelta. Solo está encendida la relación de la que se habla; las demás bajan al 25 % de opacidad y pierden su rótulo (§17.3).
+
+## Entradas adelantadas que se corrigen (§17.3)
+
+| En la v3 | Por qué fallaba | En la v4 |
+|---|---|---|
+| ESC 2: se clavaban la ficha `CORREGIDORES` y la flecha `CARGO VENAL, 1678` | La voz no nombra al corregidor hasta la ESC 4 (es lo que Gerson vio) | Entran en la ESC 4, con «el corregidor»; en la ESC 2 solo entran lo que la voz dice: los puestos del tesoro y el de juez |
+| ESC 5, vuelta 2: la nota `LOS VEEDORES DE LA MINA` | La voz los nombra en la ESC 6 | Entra en la ESC 6, con «los veedores» |
+| ESC 8: la ficha apagada de Pezuela | La voz lo nombra en la ESC 10 | Entra en la ESC 10, con «el virrey Pezuela» |
+| ESC 0: la silueta de Vega con su nombre antes de «un gobernador interino» | Entraba con el corcho de fondo | Entra con «un gobernador interino» |
+| ESC 1: el medallón de Jorge Juan junto al de Ulloa desde el inicio | La voz lo nombra en la segunda oración | Entra con «Jorge Juan» |
+
+## Los dos bandos (§17.4)
+
+Dos colores en el marco de la foto, la pestaña y la cabecera del acta, con su palabra: **almagre · `INVESTIGADO`** y **azul añil · `DENUNCIÓ`**. El criterio, para que no dependa de una opinión nuestra: es `INVESTIGADO` aquel a quien **Quiroz, con su voz o citando una acusación con nombre**, pone tomando parte en una corruptela; es `DENUNCIÓ` quien la denunció o intentó corregirla. Si la acusación es de un tercero, el acta lo dice debajo de la pestaña (`SEGÚN ULLOA`). Sin respaldo en una página, **sin color**. Los colectivos llevan el color en el borde de su nota, sin cara.
+
+| Persona | Pieza | Bando | Respaldo (Q) | Nota |
+|---|---|---|---|---|
+| Castelldosrius | acta | `INVESTIGADO` | p. 94 (se asoció con los contrabandistas y se quedó con el 25 %); p. 95 (separado del cargo); p. 123 | Voz de Quiroz y sanción de la Corona |
+| Amat | acta | `INVESTIGADO` | p. 106 («se vio envuelto en múltiples corruptelas»; elevó «la corrupción sistemática a nuevas alturas»); p. 123 | Acusó a Ulloa (p. 88), pero eso no lo hace denunciante: Quiroz lo cuenta como represalia de un virrey venal. Marco entero almagre |
+| Vega | acta | `INVESTIGADO` · `SEGÚN ULLOA` | p. 85 y n. 59 | La acusación es de Ulloa; Quiroz la recoge sin desmentirla. Sin cadena (§15) |
+| Ulloa | acta | `DENUNCIÓ` | p. 60; p. 72; pp. 83-88 | Lo acusaron «de los mismos delitos» (p. 88) y el libro no da sentencia: lleva el sello `ACUSADO`, **no** marco partido. El marco partido es para quien hizo las dos cosas, y el libro no dice que Ulloa robara (ver dudas) |
+| Jorge Juan | foto | `DENUNCIÓ` | p. 60; p. 72 | Coautor del «Discurso» |
+| Guamán Poma | ficha | `DENUNCIÓ` | p. 77 | |
+| Juan de Aponte | ficha | `DENUNCIÓ` | p. 78 y n. 43; p. 80 | |
+| Túpac Amaru II | silueta de pie | `DENUNCIÓ` | p. 112 («otro reformador que criticaba la corrupción de los funcionarios coloniales») | Sello `EJECUTADO`, sin golpe |
+| Areche | silueta | `DENUNCIÓ` | p. 110; p. 112 (acusa al juez de la residencia de Guirior) | Visitador reformista |
+| Oficial del Consulado, 1711 | ficha | `DENUNCIÓ` | p. 96 | Destapó un contrabando y perdió su puesto |
+| Espinosa de los Monteros | ficha | `DENUNCIÓ` · `FACCIÓN RIVAL` | p. 95 | Denuncia interesada: la ficha lo dice |
+| Fiscal De los Ríos | ficha | `DENUNCIÓ` | p. 95 y n. 81 | Fiscal del Consejo de Indias |
+| Guirior | foto | `INVESTIGADO` | p. 111; p. 112 | Sello `ABSUELTO`. Su juez concluyó que fue buen virrey; según Areche, el juez era amigo de sus agentes |
+| Pezuela | foto | `INVESTIGADO` | p. 121 («venalidad»); p. 123 | Sello `DEPUESTO` |
+| Corregidores | nota | `INVESTIGADO` | pp. 67-68 (según Ulloa y Juan); p. 68 | Colectivo |
+| Caciques y curas de la doble cuenta | nota | `INVESTIGADO` | p. 68 («con la complicidad de caciques y curas») | Colectivo |
+| Jueces de residencia | nota | `INVESTIGADO` | p. 68 (sobornados, según el «Discurso»); p. 69 | Colectivo |
+| Mineros de azogue | nota | `INVESTIGADO` · `SEGÚN ULLOA` | pp. 85-87 | Colectivo |
+| Veedores | nota | `INVESTIGADO` · `SEGÚN ULLOA` | p. 86; p. 87 | Colectivo |
+| Comerciantes de Lima | nota | `INVESTIGADO` | pp. 92-93 («principales beneficiarios del contrabando, al sobornar a los oficiales de aduana») | Colectivo |
+| Intendentes y subdelegados | nota | `INVESTIGADO` | p. 117 | Colectivo |
+| Tres empleados de la mina | nota | `INVESTIGADO` | p. 118, n. 142 («fraude y mala versación») | Sello `PRESOS Y SIN BIENES` |
+| Aguirre, Mesía, Holgado | fichas | **sin color** [VERIFICAR] | pp. 87-88 | El guion solo tiene de ellos lo que hicieron contra Ulloa. Falta leer en el libro (parte 1, que no está en el repositorio) si Quiroz los da por parte de la red |
+| Cañete | ficha | **sin color** | p. 71 | Compró el cargo al rey y murió antes de llegar: no llegó a gobernar |
+| Escobedo, La Serna | fichas | **sin color** | p. 116; p. 121 | Ni denuncia ni corruptela en las páginas que usa este episodio |
+| La Corona | cartulina | **sin color** | — | Vende los cargos y es la perjudicada |
+| Alasta, los indios del tributo, los mitayos | silueta y notas | **sin color** | p. 90; pp. 67-70; p. 80 | Perjudicados: el color es para quien robó o denunció |
+| El viejo minero | silueta | **sin color** | p. 118, n. 142 | Testigo |
+
+## El arco de las mascotas (§17.6)
+
+Diez apariciones, en orden y sin saltar escalón: **1** roban poquito, **2** se impresionan, **3** exageración total cuando algo no cuadra. Ninguna en las ESC 4, 6, 7 ni 9, ni cerca de la mita, de Alasta, de Túpac Amaru II, del derrumbe o de las notas de los indios. Reemplaza al reparto de §16 (el cuervo en cada vuelta al corcho): ahora cada aparición hace algo. La sorpresa del gato sobre ocre pasa del gancho a la ESC 3 (ver dudas).
+
+| # | Escena y momento | Quién | Escalón | Qué hace | Función de tono | Dura |
+|---|---|---|---|---|---|---|
+| 1 | ESC 0, mientras sube la columna de «treinta mil pesos» | cuervo | 1 | Baja a la base de la columna, ladea la cabeza, mira a cámara y se lleva **una** moneda | Potencia: el ladrón chico al pie del grande | 2 s (dentro de la voz) |
+| 2 | ESC 0, corcho recién abierto, con «qué le pasó» | gato | 1 | Asoma detrás del acta vacía de Vega y la mira de reojo, con la espina del pescado en la boca | Mantiene: presenta a los dos antes de que hagan nada grande | 1,5 s |
+| 3 | ESC 1, respiro de la entrada *corruptela* | gato | 1 | Se come el pescado a escondidas detrás del «Discurso»; queda la espina | Relaja, después de la cita | 4 s |
+| 4 | ESC 2, con «Murió antes de llegar a Lima», en la pausa | cuervo | 1 | Se posa en el respaldo del sillón vacío y se lleva la etiqueta del precio | Relaja; subraya que el cargo tenía precio | 2 s |
+| 5 | ESC 3, después de «el virrey se quedó con la cuarta parte» | gato | 2 | **La sorpresa**: corte seco a fondo ocre, ojos al doble, boca abierta; se le cae la espina | Potencia: hasta el ladrón se sorprende | 1,4 s |
+| 6 | ESC 5, después de «pagar la mercancía de contrabando» | cuervo | 2 | Va por un conito de piña y llega tarde: el barco se lleva la pila entera; queda en la chinche con el pico abierto | Relaja y explica: la piña sin sello desaparece sin rastro | 4 s |
+| 7 | ESC 5, con las dos casillas vacías del rey («perdía dos veces») | cuervo y gato | 2 | Miran las casillas; el cuervo devuelve su moneda de la ESC 0 y la deja en la casilla del quinto. No alcanza: la casilla sigue marcada | Gesto tierno (§14): baja la tensión antes del clímax | 3 s |
+| 8 | ESC 8, después del sello `SIN PENA REGISTRADA` de Amat | gato y cuervo | 3 | El gato, con otro pescado en la pata, mira el sello, se mira, y estira las dos patas para que lo esposen; nadie viene. El cuervo se tapa los ojos con un ala | Potencia el absurdo: al que más amasó no le pasa nada | 3 s |
+| 9 | ESC 10, con «heredaron la influencia de los oficiales militares» | cuervo | 3 | Se pone la banda del oficial colonial y saca pecho | Potencia: el uniforme cambia de dueño y el sistema sigue | 2 s |
+| 10 | ESC 10, cola final, junto a la tira `1822 →` | gato y cuervo | 3 | El gato arma una maleta con el pescado y la espina; el cuervo, encima, lleva una piña en el pico. Se van hacia el borde vacío | Mantiene y engancha: ellos también pasan al Ep. 2 | 4 s (dentro de la cola) |
+
+## Utilería y expresiones (§17.7)
+
+Solo sobre quien el libro da por responsable, con su página. Todo como recorte pegado, que se nota. Las expresiones llevan `RECREACIÓN`.
+
+| Personaje | Utilería | Expresión | Momento | Hecho que lo respalda (Q) |
+|---|---|---|---|---|
+| Castelldosrius (silueta) | Cadena grande, dos pares de lentes (B5) y **gorra**; **fajo de billetes verdes** que llega con el 25 %; **dos puros**, uno para él y otro para la nota de los socios | No lleva: es silueta | ESC 3: los puros con «Se asoció con comerciantes»; el fajo con «se quedó con la cuarta parte»; cadena, lentes y gorra al cerrar la flecha del 25 % | p. 94 (se asoció; 25 % de unos 3 millones); p. 124 (premio de 0,4 millones al año, el más alto del cuadro); p. 123 |
+| Amat | Cadena grande y un par de lentes (v3); **anillos y un cofre de joyas** con la etiqueta `CARGOS DE SU RESIDENCIA` | **Furioso**, con la tira `SEGÚN ULLOA` | ESC 6, con «Amat estaba furioso» | p. 88 y n. 68 (el enojo es versión de Ulloa: por eso la tira) |
+| | | **Mano extendida** (cobrando), con la tira `SEGÚN ULLOA` | ESC 6, con «el soborno acostumbrado» | p. 88 y n. 68 |
+| | | Neutro (el medallón) | ESC 8, mientras se llena su acta; las joyas con «apropiación de joyas» | p. 106 (los cargos son los de su residencia, no una sentencia: por eso la etiqueta) |
+| Pezuela | Cadena grande y un par de lentes (v3) | Neutro | ESC 10, con el sello `DEPUESTO` | p. 121; p. 123; p. 124 |
+| Ulloa | Ninguna: es denunciante | **Firme** (el medallón) | ESC 0 a 5 | — |
+| | | **Agobiado** | ESC 6, con «un purgatorio de continuos desabrimientos» | p. 83 y n. 54 (sus propias palabras) |
+| Vega | Ninguna (§15: su monto es la versión de Ulloa) | Silueta | — | — |
+| Colectivos (corregidores, mineros, veedores, comerciantes) | Ninguna sobre personas. Los **comerciantes de Lima** llevan, sobre su nota, un fajo y un puro al negociar con el capitán del barco | — | ESC 5, con «los que más ganaban» | pp. 92-93 |
+
+**No se usan** en este episodio: el reloj de oro (no hay hecho que lo pida) ni expresiones para Vega, Guirior, Holgado, Mesía o Aguirre (el libro no cuenta su gesto). Idea sin ejecutar: Pezuela «cerrando un trato», con la carta de 1818 que lo acusa de dar un permiso a cambio de 300 000 pesos (p. 121, n. 150); es una carta de un tercero y no está en la voz.
+
+## Revisión de las explicaciones
+
+La pregunta para cada concepto: ¿un espectador nuevo entiende **cómo funciona**, no solo que estaba mal?
+
+| Concepto | Escena | ¿Se entiende el mecanismo? | Qué se hizo |
+|---|---|---|---|
+| Azogue / mercurio | 0 | A medias: «fundamental para refinar la plata» no dice cómo | Se deja así en el gancho (no se frena) y se explica en la ESC 5 |
+| Cargo venal, premio | 2 | Sí | — |
+| Contrabando | 3 | A medias: «contra un decreto del rey» no dice qué prohibía el decreto | Sin cambio de voz. El detalle (quién podía comerciar con el Perú) está en la p. 93, que no está en el repositorio: [VERIFICAR] antes de sumar una frase |
+| Tributo, doble cuenta, reparto, mita, juicio de residencia | 4 | Sí; cada uno tiene su glosa y su ejemplo | Más aire entre conceptos (collage del reparto) |
+| Monopolio y adelantos | 5 | Sí | «a los mineros de Huancavelica», para no confundirlos con los mineros de plata |
+| **Para qué sirve el mercurio** | 5 | **No** | **Nuevo:** se muele el mineral, se mezcla, el mercurio se pega a la plata |
+| **Plata piña** | 5 | **No**: solo «sin sellar y sin quintar» | **Nuevo:** la pasta se exprime y se calienta, el mercurio se va en vapor y una parte se recupera; queda la piña |
+| **Quinto real, quintar** | 5 | **No**: se nombraba de paso | **Nuevo:** fundición oficial, una de cada cinco partes, el sello; la ley prohibía venderla antes |
+| **Por qué importa la piña sin quintar** | 5 | **No** | **Nuevo:** no figura en ningún libro, no pagó el quinto y con ella se paga el contrabando |
+| Veedor, fiador, visitador, intendente | 6 y 7 | Sí | — |
+| PBI, «de cada diez pesos del gasto» | 9 | Sí | El bloque IV del gráfico («rentas perdidas por el contrabando») ahora se entiende por la ESC 5 |
+| Crédito público | 10 | Sí | — |
+
+---
+
+## ESC 0 — Gancho: Huancavelica, 1758
+
+Recoge la última frase del Prólogo («El libro empieza en Huancavelica, en mil setecientos cincuenta y ocho… Intentó limpiarla. Y perdió.») y la cumple en ocho segundos.
+
+**Cambio:** de «llega un gobierno nuevo» a «el que llegó a limpiar es el acusado, y se abre un expediente para saber qué le pasó a cada uno».
+
+**VO:**
+Huancavelica, mil setecientos cincuenta y ocho. [PAUSA 0,6s] Antonio de Ulloa llega a gobernar este pueblo y su mina, e intenta limpiarla. [PAUSA 0,6s] En menos de seis años, el acusado es él. [PAUSA 1,2s]
+
+Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién podía pararlo? [PAUSA 1,5s]
+
+Ulloa era marino y hombre de ciencia, y la mina era la única fuente importante de mercurio en América. [PAUSA 0,6s] A ese metal también se le llamaba azogue, y era fundamental para refinar la plata. [PAUSA 1,2s]
+
+Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas. No se las entregó: ni las del tesoro, ni las de los mineros, ni las del mercurio. [PAUSA 1s]
+
+Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año. [PAUSA 0,8s] Un trabajador libre de la mina recibía unos doscientos. [PAUSA 1,5s]
+
+Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú. [PAUSA 0,8s] Para responder esa pregunta, aquí se abre un expediente. [PAUSA 0,5s] De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó. [PAUSA 1,5s]
+
+**Voz v4:** **cambia** (13 frases; la v3 tenía 12). Una frase nueva, la 11: «Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú.» Las otras doce, iguales. Por qué: quien llega del Prólogo oye que esto es lo que se le prometió, y quien llega de la calle se entera de que hay un libro y un autor antes de que aparezca el corcho. Va **después** del gancho y de la pregunta: los primeros diez segundos no se tocan.
+
+**Línea:** el riel se dibuja por primera vez con la pregunta (ver Aire). Cursor en **1758**. Hitos: `h-ulloa-llega-1758`, `h-acusado-1764`, `h-vega-1755`.
+
+**Piezas y anclas:**
+
+| Frase que la nombra | Pieza que entra | Fuente |
+|---|---|---|
+| (antes de la voz, 1 s) | La página del capítulo 1 en las pruebas de imprenta, la última imagen del Prólogo. El corrector subraya `1750-1820` | gramática de la serie |
+| «Huancavelica, mil setecientos cincuenta y ocho» | Mapa: de Sudamérica a los Andes centrales, hasta el punto rojo. Ficha `HUANCAVELICA · 4 DE NOVIEMBRE DE 1758` | Q, p. 59 y n. 1 |
+| «Antonio de Ulloa» | Su foto, con marco **añil** y pestaña `DENUNCIÓ`. Ficha `ANTONIO DE ULLOA (1716-1795) · GOBERNADOR Y SUPERINTENDENTE DE LA MINA` | Q, p. 59; p. 60 |
+| «este pueblo y su mina» | La villa de Huancavelica (imagen grande, paneo corto) y, al fondo, la bocamina | Q, p. 59 |
+| «e intenta limpiarla» | La gota de mercurio sobre la bocamina se limpia de polvo | — |
+| «el acusado es él» | Sello rojo `ACUSADO` sobre la franja blanca de la foto. Recorte del reloj de bolsillo, `EN MENOS DE 6 AÑOS` | Q, p. 88; p. 84 |
+| «¿quién podía pararlo?» | La pregunta en una ficha a máquina, `¿QUIÉN PODÍA PARARLO?`. Después, en el aire, el riel | Q, p. 72 |
+| «marino y hombre de ciencia» | Recorte del cuadrante (`obj-cuadrante.png`) junto a su foto | Q, p. 59 |
+| «la única fuente importante de mercurio en América» | Ficha `A UNOS 3600 METROS · LA ÚNICA FUENTE IMPORTANTE DE MERCURIO EN AMÉRICA` | Q, p. 59 |
+| «azogue» | La gota cae y se aplasta. Rótulo `AZOGUE = MERCURIO`; recorte de la badana | Q, p. 59 |
+| «refinar la plata» | Flecha fina de la gota a una barra de plata. **Sin explicar todavía**: se paga en la ESC 5 | Q, p. 59 |
+| «un gobernador interino» | Silueta con marco **almagre**, pestaña `INVESTIGADO` y tira `SEGÚN ULLOA`. Ficha `PABLO DE LA VEGA Y BÁRCENA · GOBERNADOR INTERINO · 1755-1758` | Q, p. 85 y n. 59 |
+| «las del tesoro», «las de los mineros», «las del mercurio» | Tres libros de cuentas, uno por palabra, que quedan como contornos vacíos: `TESORERÍA`, `GREMIO DE MINEROS`, `AZOGUE` | Q, p. 85 |
+| «más de treinta mil pesos al año» | La columna de monedas sube: `MÁS DE 30 000 PESOS AL AÑO · SEGÚN ULLOA`. **Mascota 1** | Q, p. 85 y n. 59 |
+| «unos doscientos» | La pila mínima, `TRABAJADOR LIBRE DE LA MINA · UNOS 200 PESOS AL AÑO`. La llave roja, `MÁS DE 150 VECES` (`CÁLCULO NUESTRO`) | Q, p. 85 |
+| «el libro de Alfonso Quiroz» | El libro cerrado y el medallón de Quiroz, en el carril de abajo: `ALFONSO W. QUIROZ · HISTORIADOR` / `HISTORIA DE LA CORRUPCIÓN EN EL PERÚ (2013)` | Q, p. 59 (ahí empieza el capítulo 1) |
+| «aquí se abre un expediente» | El corcho, vacío y quieto 0,8 s; después caen la pregunta, la foto del lugar, Ulloa y Vega, cada uno sobre su año del riel | DIRECCION §1 |
+| «qué hizo» | La flecha de **denuncia** de Ulloa a Vega: `LO DENUNCIA` | Q, p. 85 y n. 59 |
+| «qué hizo, a quién perjudicó y qué le pasó» | El acta vacía de Vega: se enciende un campo por palabra. `QUÉ LE PASÓ: —`. **Mascota 2** | DIRECCION §3 |
+
+**Aire:**
+- Después de «¿quién podía pararlo?» (pausa de 1,5 s, que pasa a 4,5): **+3 s**. La pregunta queda sola y, debajo de ella, se traza el riel de izquierda a derecha, de `1560` a `1826`; se enciende el tramo `1750-1820` y el cursor cae en 1758 con un tic. Es la primera vez que el espectador ve la columna del video: necesita mirarla sin que le hablen.
+- La sorpresa del gato de la v3 (1,5 s) sale de aquí: pasa a la ESC 3. El respiro después de «unos doscientos» se queda en 1,5 s, con la llave roja quieta.
+- Total nuevo: **+1,5 s** (3 − 1,5).
+
+**Mascotas:** 1 (cuervo, escalón 1) y 2 (gato, escalón 1). **Utilería:** ninguna. **Expresión:** Ulloa, firme.
+
+**Fuente:** las de la v3, más Q, p. 59 (el capítulo 1 abre con Ulloa en Huancavelica; cotejado en `../../bibliografia/quiroz-2013.md`, §6).
+
+---
+
+## ESC 1 — El informe secreto
+
+**Cambio:** de «la colonia era un orden» a «dos marinos del rey escribieron que el abuso empezaba en los que debían corregirlo».
+
+**VO:**
+No era la primera vez que Ulloa denunciaba algo así. [PAUSA 0,6s] En mil setecientos treinta y cinco, el rey lo mandó a Quito con otro joven marino, Jorge Juan. [PAUSA 0,5s] Iban a ayudar a unos científicos franceses a medir la forma de la Tierra. [PAUSA 0,4s] Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente. [PAUSA 1,2s]
+
+En mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros de la Corona. Hacia el final, lo dijeron en una línea: [PAUSA 0,5s] «Empieza el abuso del Perú desde aquellos que debieran corregirlo». [PAUSA 1,5s]
+
+Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí. [PAUSA 0,6s] Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción. [PAUSA 1s]
+
+Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está por qué Ulloa perdió. [PAUSA 1s]
+
+**Voz v4:** **igual** (`voz/s01.mp3`, 10 frases).
+
+**Línea:** viaje **1758 → 1735**, hacia atrás (23 años), anunciado: 1735 se enciende antes de que la cámara arranque. Después, la barra `1736-1744` (el viaje), el punto `1744` y el hito `1749`. Al final, vuelta a 1758 sin recorrer (corte a corcho). Hitos: `h-mision-1735`, `h-viaje-1736`, `h-papeles-1744`, `h-discurso-1749`, `h-corruptela-1729`.
+
+**Piezas y anclas:**
+
+| Frase que la nombra | Pieza que entra | Fuente |
+|---|---|---|
+| «No era la primera vez que Ulloa denunciaba algo así» | La cámara entra en la foto de Ulloa y sale al riel | Q, p. 60 |
+| «En mil setecientos treinta y cinco, el rey lo mandó a Quito» | Ficha `1735 · ENCARGO DEL REY FELIPE V`; Quito con su volcán (`quito-volcan.png`, paneo) | Q, pp. 63-64 |
+| «Jorge Juan» | Su foto, marco **añil**; `ULLOA, 19 AÑOS · JUAN, 22 AÑOS` | Q, pp. 63-64 y n. 7 |
+| «medir la forma de la Tierra» | El arco de meridiano en tiza | Q, pp. 63-64 |
+| «una orden aparte» | El segundo sobre, lacrado: `INSTRUCCIONES SEPARADAS · 22 DE ABRIL DE 1735` | Q, p. 64 y n. 7 |
+| (aire, sin voz) | La ruta `1736-1744` y el barco de regreso | Q, p. 60; p. 65 |
+| «un informe secreto» | El manuscrito: `«DISCURSO Y REFLEXIONES POLÍTICAS…» · 1749` · `RECREACIÓN` | Q, p. 60; p. 72 |
+| «Empieza el abuso del Perú…» | La línea se escribe a pluma; el corrector la subraya | Q, p. 72 y n. 30 |
+| «Hablaban del virrey» | El sillón con la ficha `VIRREY`, unido a siluetas `GRUPOS DE PODER LOCALES` | Q, p. 72 |
+| «Para Quiroz» | Su medallón, en el carril de abajo (ya presentado en la ESC 0: aquí sin ficha larga) | Q, p. 62 |
+| «un texto fundador» | La cita de Quiroz en tarjeta, con su página | Q, p. 62 |
+| «Antes de volver a Huancavelica» | Vuelta al corcho: Jorge Juan junto a Ulloa, `COAUTORES, 1749`; el «Discurso» bajo el hito 1749; el acta de Ulloa con sus tres primeros campos | Q, p. 60; p. 72 |
+| (aire, sin voz) | La nota *corruptela*, bajo el hito 1729. **Mascota 3** | Q, p. 76, n. 39 |
+
+**Aire:**
+- El viaje del riel de 1758 a 1735 dura 2,5 s y cae en la pausa de 0,6 s después de «algo así»: **+2 s**.
+- Los respiros R4 (la ruta y los papeles al mar, 5,5 s) y R2 (*corruptela*, 7 s) del A3 se conservan. En el R4, el barco es uno de los recursos nuevos (ver `planos_v4.md`), **sin bandera**: el libro no dice de qué país era.
+- Total nuevo: **+2 s**.
+
+**Mascotas:** 3 (gato, escalón 1). **Utilería y expresiones:** ninguna.
+
+---
+
+## ESC 2 — Cargos en venta
+
+**Cambio:** de «el rey nombraba a sus funcionarios» a «el rey les vendía el cargo para pagar sus guerras».
+
+**VO:**
+Pero el abuso que denunciaban venía de mucho antes. [PAUSA 0,5s] Según Ulloa y Juan, desde mil seiscientos treinta y tres el rey vendía en el Perú los puestos de su tesoro. [PAUSA 0,4s] Después sumó otros más altos, hasta el de juez. [PAUSA 0,4s] Los compradores eran sobre todo criollos ricos, nacidos aquí. [PAUSA 0,6s] A eso se le llamaba un cargo venal: un cargo que se pagaba para obtenerlo. [PAUSA 1,2s]
+
+Según Quiroz, el rey los vendía para pagar sus guerras en Europa sin cobrarles más impuestos a las élites de aquí. [PAUSA 1,2s]
+
+Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos. [PAUSA 0,4s] Murió antes de llegar a Lima. [PAUSA 1s] Según Quiroz, una carta anónima de esos años lo explicaba: el que compraba un cargo también vendía. [PAUSA 1s] Esa práctica se abolió recién en mil ochocientos doce. [PAUSA 1,2s]
+
+Para lo que el virrey ganaba ilegalmente desde su puesto, Quiroz usa una palabra: su premio. [PAUSA 2,5s]
+
+Entonces, el rey vendía los cargos, y el que pagaba por uno venía a sacar de él lo que había pagado. [PAUSA 2s]
+
+**Voz v4:** **igual** (`voz/s02.mp3`, 12 frases).
+
+**Línea:** el viaje más largo del episodio: **1749 → 1633** (116 años hacia atrás; 125 antes de Ulloa). Después avanza con la voz: 1687, la década de 1690, 1660 (retrocede un paso, corto) y salta a **1812**. La venta de cargos queda como **barra** de 1633 a 1812: casi dos siglos a la vista. Hitos: `h-venta-1633`, `h-oidor-1687`, `h-canete-1690`, `h-carta-1660`, `h-abolida-1812`.
+
+**Piezas y anclas:**
+
+| Frase que la nombra | Pieza que entra | Fuente |
+|---|---|---|
+| «venía de mucho antes» | La cámara entra en el «Discurso» y sale al riel; el destino, `1633`, ya brilla | Q, p. 70 |
+| «desde mil seiscientos treinta y tres el rey vendía… los puestos de su tesoro» | El mostrador de remate; la llave de la caja real con su etiqueta. Ficha `1633 · VENTA DE CARGOS DE LAS CAJAS REALES`. Arranca la barra | Q, p. 70 |
+| «hasta el de juez» | Ficha `OIDOR (JUEZ DE LA AUDIENCIA) · 1687`. **El corregidor de 1678 no entra aquí**: la voz no lo nombra hasta la ESC 4 | Q, p. 70 |
+| «criollos ricos, nacidos aquí» | Siluetas de compradores frente al mostrador: `CRIOLLO = NACIDO EN AMÉRICA` | Q, p. 70 |
+| «un cargo venal» | En la pizarra: `CARGO VENAL = CARGO QUE SE COMPRABA` | Q, p. 70 |
+| «sus guerras en Europa» | El mapa: una flecha de monedas cruza el Atlántico. La cita, chica | Q, p. 70 |
+| «el conde de Cañete» | El sillón del virrey sube al mostrador: `250 000 PESOS · DÉCADA DE 1690`. Ficha de Cañete, sin color | Q, p. 71 y n. 25 |
+| «Murió antes de llegar a Lima» | El sillón queda vacío. Sello chico `MURIÓ ANTES DE LLEGAR`. **Mascota 4** | Q, p. 71 |
+| «una carta anónima» | La frase en la pizarra, sin comillas: `CARTA ANÓNIMA · LIMA, 12 DE NOVIEMBRE DE 1660` | Q, p. 103 y n. 97 |
+| «mil ochocientos doce» | El mostrador se cierra; la barra llega a 1812 | Q, p. 72 |
+| «su premio» | La palabra del episodio, a pantalla completa, quieta 2,5 s | Q, p. 122 |
+| «Entonces, el rey vendía los cargos» | Vuelta al corcho: la Corona, Cañete con `COMPRÓ EL CARGO`, la cartulina de la pirámide con un piso, `PREMIO DEL VIRREY` | Q, pp. 70-72 |
+
+**Aire:**
+- El viaje de 1749 a 1633 dura 3,5 s; cae en la pausa de 0,5 s después de «mucho antes»: **+3 s**. Las décadas pasan con un tic cada una; la cámara frena en 1633 y el mostrador ya está ahí.
+- Después de «Murió antes de llegar a Lima» (pausa de 1 s): **+1,5 s** para el sillón vacío y el cuervo.
+- Total nuevo: **+4,5 s**.
+
+**Mascotas:** 4 (cuervo, escalón 1). **Utilería y expresiones:** ninguna (Cañete no llegó a gobernar).
+
+---
+
+## ESC 3 — El virrey que llegó endeudado
+
+**Cambio:** de «el virrey representa al rey» a «el virrey viene a recuperar lo suyo».
+
+**VO:**
+Un ejemplo de antes de Ulloa. [PAUSA 0,4s] En mil setecientos siete llegó a Lima el virrey marqués de Castelldosrius. [PAUSA 0,5s] No compró el cargo: el rey se lo dio como recompensa. [PAUSA 0,5s] Pero llegaba, dice Quiroz, «fuertemente endeudado», y tal vez contaba con recuperar su fortuna en el Perú. [PAUSA 1,2s]
+
+Se asoció con comerciantes de alto rango, nacidos en España, que metían mercancía de contrabando, contra un decreto del rey, en barcos franceses. [PAUSA 0,6s] De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte. [PAUSA 1,2s]
+
+Lo denunciaron comerciantes rivales. [PAUSA 0,4s] En Madrid, el fiscal del caso calculó que, en diez años, los franceses se habían llevado cerca de cien millones de pesos en plata. [PAUSA 0,6s] Y sostuvo que el palacio del virrey se había convertido en un «burdel». [PAUSA 1,2s]
+
+Castelldosrius fue separado del cargo, una sanción con pocos precedentes, y murió en Lima esperando su apelación. [PAUSA 1s]
+
+Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas. Lo grueso se sacaba más abajo. [PAUSA 1,5s]
+
+**Voz v4:** **igual** (`voz/s03.mp3`, 12 frases).
+
+**Línea:** viaje **1812 → 1707** hacia atrás; el gobierno de Castelldosrius es una **barra** de 1707 a 1710, con los puntos 1702, 1709, 1710 y, apagado, 1717. Hitos: `h-recompensa-1702`, `h-castelldosrius-1707`, `h-separado-1709`, `h-muere-1710`, `h-residencia-1717`.
+
+**Piezas y anclas:**
+
+| Frase que la nombra | Pieza que entra | Fuente |
+|---|---|---|
+| «Un ejemplo de antes de Ulloa» | El sillón vacío de Cañete se vuelve, por su misma forma, el sillón de Castelldosrius; el riel viaja a 1707 | — |
+| «el virrey marqués de Castelldosrius» | Su silueta, marco **almagre**, `INVESTIGADO`. Ficha `MARQUÉS DE CASTELLDOSRIUS · VIRREY 1707-1710` | Q, p. 94 |
+| «como recompensa» | Sello `1702 · RECOMPENSA POR SU EMBAJADA ANTE LUIS XIV` | Q, p. 94 |
+| «fuertemente endeudado» | La cita, en rojo de corrector; `TAL VEZ CONTABA CON RECUPERAR SU FORTUNA` | Q, p. 94 |
+| «Se asoció con comerciantes de alto rango» | Nota `SOCIOS COMERCIANTES, NACIDOS EN ESPAÑA`. **Los dos puros** | Q, p. 94 |
+| «mercancía de contrabando» | En la pizarra: `CONTRABANDO = CONTRAVENIR UN BANDO O DECRETO`. Fardos de tres tipos, que se apilan | Q, p. 93 |
+| «en barcos franceses» | La costa de Pisco (imagen grande, paneo de sur a norte). **Tres barcos distintos**, cada uno su recorte, con pabellón blanco [VERIFICAR]. `3 BARCOS FRANCESES · PISCO` | Q, p. 94 |
+| «unos tres millones de pesos» | Rótulo sobre los fardos: `UNOS 3 MILLONES DE PESOS EN MERCANCÍA` | Q, p. 94 |
+| «el virrey se quedó con la cuarta parte» | Un cuarto de los fardos viaja en arco al sillón: `25 %`. **El fajo de billetes.** Flecha de **dinero**. Cadena, dos lentes y gorra. **Mascota 5 (la sorpresa)** | Q, p. 94; p. 124 |
+| «comerciantes rivales» | Ficha `ESPINOSA DE LOS MONTEROS · FACCIÓN RIVAL`, marco **añil** | Q, p. 95 |
+| «En Madrid, el fiscal del caso» | La sala del Consejo de Indias (imagen nueva). Ficha `FISCAL AGUSTÍN JOSEPH DE LOS RÍOS`, marco **añil** | Q, p. 95 y n. 81 |
+| «cerca de cien millones de pesos en plata» | Una sola barra de plata: `CERCA DE 100 MILLONES DE PESOS EN 10 AÑOS · SEGÚN EL FISCAL, 1710`. Los barcos se van cargados | Q, p. 95 |
+| «un "burdel"» | La palabra, con su atribución, sobre la silueta del palacio (`lima-plaza-colonial.png`) | Q, p. 95 y n. 81 |
+| «separado del cargo» | Hito `1709`; flecha de **castigo** de la Corona. Sello `SEPARADO DEL CARGO`. Se llena su acta | Q, p. 95 |
+| «murió en Lima» | Hito `1710`; apagado, `1717` | Q, p. 95 |
+| «Lo grueso se sacaba más abajo» | La cámara baja por la cartulina de la pirámide al piso vacío | Q, p. 124 |
+
+**Aire:**
+- Después de «en barcos franceses» (pausa de 0,6 s): **+4 s** sin voz. El paneo de la costa de Pisco: llegan los tres barcos, uno por uno, y de cada uno baja una lancha con fardos distintos (telas, cajas, toneles). Es la primera vez que el contrabando **se ve** como algo que llega, no como una palabra.
+- Después de «la cuarta parte» (pausa de 1,2 s): **+1,5 s** para la sorpresa del gato sobre ocre (lo que en la v3 estaba en el gancho).
+- Total nuevo: **+5,5 s**.
+
+**Mascotas:** 5 (gato, escalón 2). **Utilería:** puros, fajo, cadena grande, dos lentes y gorra, sobre la silueta. **Expresiones:** ninguna.
+
+---
+
+## ESC 4 — Lo que se sacaba desde abajo
+
+**Cambio:** de «el cargo cuesta» a «el cargo se recupera exprimiendo a los indios, y al final se compra al juez».
+
+**VO:**
+Abajo estaba, por ejemplo, el corregidor, la autoridad del rey en una provincia. [PAUSA 0,4s] Él cobraba el tributo, el pago anual que la ley les imponía a los indios varones adultos. [PAUSA 0,8s] Según Ulloa y Juan, se lo exigía también a los que la ley dejaba fuera. [PAUSA 0,5s] Y con ayuda de caciques y curas llevaba doble cuenta: reportaba menos indios y se quedaba con la diferencia. [PAUSA 1,5s]
+
+Además estaba el reparto: el corregidor obligaba a los indios a comprarle mercancías y mulas a precios exorbitantes. [PAUSA 0,6s] Las quejas contra ese cargo venían desde que se creó, en la década de mil quinientos sesenta. [PAUSA 1,2s]
+
+Y estaba la mita, el trabajo forzado de los indios en las minas. [PAUSA 0,5s] Ya en mil seiscientos veintidós se denunciaba que en Huancavelica los derrumbes mataban a muchos indios. [PAUSA 2s]
+
+Unos años antes, el cronista indígena Guamán Poma había dibujado los abusos de corregidores y curas. [PAUSA 0,5s] Quiroz considera su obra el primer tratado contra la corrupción que causaba el maltrato a los indios. [PAUSA 1,2s]
+
+Al terminar su mandato, cada autoridad pasaba por un juicio de residencia, una revisión de lo que había hecho. [PAUSA 0,5s] Pero, según Ulloa y Juan, corregidores y virreyes simplemente sobornaban al juez para evitar el castigo. [PAUSA 1,2s]
+
+Entonces, el ciclo tenía tres pasos: pagar por el cargo, recuperarlo desde abajo y comprar al juez. [PAUSA 2s]
+
+**Voz v4:** **igual** (`voz/s04.mp3`, 13 frases).
+
+**Línea:** viaje **1710 → década de 1560**, el extremo izquierdo del riel. Después avanza: `1615` (Guamán Poma), `1622` (Aponte) y, colgado de «el corregidor», `1678` (el cargo ya se vende). Hitos: `h-corregidor-1560`, `h-corregidor-venal-1678`, `h-guaman-poma-1615`, `h-aponte-1622`.
+
+**Piezas y anclas:**
+
+| Frase que la nombra | Pieza que entra | Fuente |
+|---|---|---|
+| «el corregidor, la autoridad del rey en una provincia» | **Aquí entra** la nota `CORREGIDORES`, borde **almagre**, y la flecha de **cargo** de la Corona: `CARGO VENAL, 1678` | Q, p. 70 |
+| «el tributo» | En la pizarra: `TRIBUTO = PAGO ANUAL DE LOS INDIOS VARONES ADULTOS · ENTRE 4 Y 9 PESOS` | Q, pp. 67-68 y n. 16 |
+| «a los que la ley dejaba fuera» | Debajo: `EXENTOS: MENORES DE 18, MAYORES DE 55, CACIQUES…` | Q, pp. 67-68 |
+| «caciques y curas» | Nota `CACIQUES Y CURAS`, borde almagre; flecha `COMPLICIDAD` | Q, p. 68 |
+| «doble cuenta» | Dos libros abiertos: `INDIOS COBRADOS` y `INDIOS REPORTADOS AL REY`. El corrector encierra la diferencia | Q, p. 68 |
+| «el reparto» | Ficha `REPARTO = VENTA FORZADA DE MERCANCÍAS Y MULAS`; flecha de **flujo** `REPARTO FORZOSO`. Collage (ver Aire) | Q, p. 68 |
+| «mercancías y mulas a precios exorbitantes» | Fardos y mulas con etiquetas de precio que se inflan | Q, p. 68 |
+| «desde que se creó, en la década de mil quinientos sesenta» | El riel viaja al extremo: `DÉCADA DE 1560 · SE CREA EL CARGO · YA HAY QUEJAS` | Q, p. 68 |
+| «la mita» | El corte de la galería. Ficha `MITA = TRABAJO FORZADO EN LAS MINAS` | Q, p. 70 |
+| «mataban a muchos indios» | La lámpara se apaga. Quietud de 2 s, sin corcho. Ficha chica `JUAN DE APONTE · MEMORIAL AL REY · 1622` | Q, p. 80; p. 78, n. 43 |
+| «el cronista indígena Guamán Poma» | Su ficha, marco **añil**; la lámina o su recreación | Q, p. 77 |
+| «un juicio de residencia» | En la pizarra: `JUICIO DE RESIDENCIA = REVISIÓN AL TERMINAR EL MANDATO` | Q, p. 68 |
+| «sobornaban al juez» | Nota `JUECES DE RESIDENCIA`, borde almagre; flecha de **dinero** `SOBORNO AL JUEZ` | Q, p. 68 |
+| «el ciclo tenía tres pasos» | Se encienden en orden las tres flechas; el corrector las une | síntesis nuestra |
+
+**Aire:**
+- Después de «a precios exorbitantes» (pausa de 0,6 s): **+4 s** sin voz. Collage del reparto: tres lugares distintos pasan en paralaje (un pueblo de puna con su plaza, un tambo en un camino de herradura, un obraje con telares), y en cada uno la misma recua de mulas deja fardos con su etiqueta. Solo objetos, animales y edificios: ninguna persona con precio (respeto, v3).
+- Las cuatro vueltas cortas al corcho del A3 se conservan.
+- Total nuevo: **+4 s**.
+
+**Mascotas:** ninguna (tributo y mita). **Utilería y expresiones:** ninguna.
+
+---
+
+## ESC 5 — La mina del rey
+
+La escena que más cambia. Es la secuencia propia del episodio (el camino del mercurio) y ahora tiene cuatro pasos que se ven: **para qué sirve el mercurio, qué es la piña, qué es quintar y dónde entra el fraude**.
+
+**Cambio:** de «la mina da plata al rey» a «el mercurio del rey hacía plata que no pasaba por el rey».
+
+**VO:**
+Pero no solo se exprimía a los indios: también al rey, en su propia mina. [PAUSA 0,5s] El mercurio era un monopolio de la Corona: solo el rey podía comprarlo y repartirlo. [PAUSA 0,4s] Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros de Huancavelica. [PAUSA 1,5s]
+
+¿Y para qué servía ese mercurio? [PAUSA 0,5s] En las minas de plata, el mineral se molía y se mezclaba con mercurio. [PAUSA 0,4s] El mercurio se pega a la plata y la separa de la piedra. [PAUSA 0,8s] Esa pasta de plata y mercurio se exprimía y después se calentaba. [PAUSA 0,5s] Con el calor, el mercurio se iba en vapor, y una parte se recogía para usarla otra vez. [PAUSA 0,8s] Lo que quedaba era una masa de plata esponjosa, en forma de cono: la piña. [PAUSA 2,5s]
+
+Pero una piña todavía no era plata legal. [PAUSA 0,5s] Había que llevarla a la fundición oficial, donde la fundían en barras. [PAUSA 0,4s] De cada cinco partes, una era para el rey: el quinto real. [PAUSA 0,6s] Pagado el quinto, a la barra le ponían un sello, y a eso se le llamaba quintar. [PAUSA 0,8s] La ley prohibía vender la plata antes de quintarla. [PAUSA 1,5s]
+
+Ahí entraba el fraude. [PAUSA 0,5s] Según Ulloa, los mineros de Huancavelica vendían mercurio por su cuenta a particulares, en vez de entregarlo al almacén del rey. [PAUSA 0,8s] Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto. [PAUSA 1s] Y una piña sin quintar servía para comprar: era el medio preferido para pagar la mercancía de contrabando. [PAUSA 0,6s] Según Quiroz, los que más ganaban con ese contrabando eran los comerciantes de Lima. [PAUSA 0,8s] Así el rey perdía dos veces: el quinto de la plata y el impuesto de la mercancía. [PAUSA 2s]
+
+Y según Ulloa, las deudas de los mineros pasaron años sin cobrarse, por un descuido fraudulento. [PAUSA 0,5s] Algunos sacaban mineral de la misma roca que sostenía la mina, y tapaban el hueco con desmonte. [PAUSA 1,5s]
+
+Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y el mercurio del rey terminaba haciendo plata para otros. [PAUSA 2s]
+
+**Voz v4:** **cambia** (23 frases; la v3 tenía 11). Toma nueva de s05.
+
+| # | Frase | Marca |
+|---|---|---|
+| 1-2 | «Pero no solo se exprimía…», «El mercurio era un monopolio…» | IGUAL |
+| 3 | «…les adelantaba dinero a los mineros de Huancavelica.» | CAMBIA (suma «de Huancavelica»: enseguida aparecen los mineros de plata, que son otros) |
+| 4 | «¿Y para qué servía ese mercurio?» | NUEVA |
+| 5-6 | «En las minas de plata, el mineral se molía…», «El mercurio se pega a la plata…» | NUEVAS (la amalgamación, sin la palabra) |
+| 7-8 | «Esa pasta de plata y mercurio se exprimía…», «Con el calor, el mercurio se iba en vapor…» | NUEVAS (lo que pidió Gerson: el mercurio se recupera al calentar) |
+| 9 | «Lo que quedaba era una masa de plata esponjosa, en forma de cono: la piña.» | NUEVA (qué es la piña) |
+| 10-13 | «Pero una piña todavía no era plata legal.» … «…y a eso se le llamaba quintar.» | NUEVAS (fundición, quinto, sello, quintar). Reemplazan «Al fundir la plata en barras selladas, se le pagaba al rey la quinta parte: el quinto real.» |
+| 14 | «La ley prohibía vender la plata antes de quintarla.» | NUEVA |
+| 15 | «Ahí entraba el fraude.» | NUEVA (señal de estructura) |
+| 16 | «Según Ulloa, los mineros de Huancavelica vendían mercurio por su cuenta a particulares, en vez de entregarlo al almacén del rey.» | CAMBIA (antes: «…lo vendían por su cuenta a particulares, que lo usaban para refinar a escondidas.») |
+| 17 | «Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.» | CAMBIA (antes: «La plata que no pasaba por esa fundición quedaba como plata piña: sin sellar y sin quintar.») |
+| 18-19 | «Y una piña sin quintar servía para comprar…», «Según Quiroz, los que más ganaban…» | CAMBIAN (antes: «Con ella, los comerciantes de Lima pagaban el contrabando.» El libro dice que la piña era el medio preferido y que los comerciantes de Lima eran los principales beneficiarios; no dice que solo ellos pagaran con ella) |
+| 20-23 | «Así el rey perdía dos veces…», «Y según Ulloa, las deudas…», «Algunos sacaban mineral…», «Entonces…» | IGUALES |
+
+**Línea:** vuelta a **1758** (viaje de 1622 a 1758, hacia adelante, por primera vez en mucho rato: se siente como regresar a casa). El riel de cuadro se queda fijo en `1758` durante toda la explicación del proceso: no es un suceso con fecha, es cómo funcionaba. Hitos: `h-monopolio-1758`, `h-pina-fraude-1758`.
+
+**Piezas y anclas:**
+
+| Frase que la nombra | Pieza que entra | Fuente |
+|---|---|---|
+| «en su propia mina» | La cámara entra en la foto de Huancavelica; la bocamina | Q, p. 59 |
+| «un monopolio de la Corona» | La línea plateada sale de la mina hacia el `ALMACÉN REAL DE AZOGUE` (edificio con escudo). Rótulo `MONOPOLIO REAL: COMPRA Y DISTRIBUCIÓN` | Q, p. 59; p. 85 |
+| «les adelantaba dinero» | Flecha de **dinero** del almacén a la nota `MINEROS DE AZOGUE`: `ADELANTOS DEL TESORO` | Q, p. 84 |
+| «¿Y para qué servía ese mercurio?» | El camino del mercurio sigue por el mapa hasta un ingenio de plata. Quintales de azogue a lomo de mula | Q, p. 59 |
+| «el mineral se molía» | **Paso 1:** el molino y la harina de mineral, gris | F1 [VERIFICAR página] |
+| «se mezclaba con mercurio» | **Paso 2:** el mercurio cae en gotas sobre el mineral molido. `SE MEZCLA` | Q, p. 59 («el proceso de amalgamación»); F1 |
+| «se pega a la plata y la separa de la piedra» | Las gotas recogen puntos brillantes y se juntan en una pasta; la piedra queda aparte, opaca. `AMALGAMA = MERCURIO + PLATA` | DLE, *amalgama* |
+| «se exprimía» | **Paso 3:** la pasta dentro de un paño que se retuerce; gotea mercurio a una vasija | F1 [VERIFICAR página] |
+| «se calentaba» | **Paso 4:** la pasta en su molde, bajo una campana de barro, sobre el fuego | DLE, *piña* («se destila en los hornos») |
+| «el mercurio se iba en vapor» | Vapor plateado sube por la campana | DLE, *piña* |
+| «una parte se recogía» | El vapor se enfría y vuelve a caer en gotas a otra vasija; **una parte se escapa por arriba**. `SE RECUPERA EN PARTE` | F1 [VERIFICAR página] |
+| «la piña» | **Paso 5:** se levanta la campana: el cono de plata, esponjoso, solo, grande, quieto. `PLATA PIÑA` | DLE, *piña*; Q, p. 92 |
+| «no era plata legal» | La piña sobre la mesa, sin ninguna marca. Un signo de pregunta de recorte al lado | Q, p. 92 |
+| «la fundición oficial… en barras» | **Paso 6:** la casa de fundición; la piña entra al crisol y sale una barra | Q, p. 92 |
+| «De cada cinco partes, una era para el rey» | La barra se divide en cinco; una se separa y va al cofre con escudo. `QUINTO REAL = 1 DE CADA 5 (20 %)` | Q, p. 92 |
+| «le ponían un sello» | El punzón cae sobre la barra: la marca. Golpe seco | Q, p. 92 («barras selladas oficialmente») |
+| «quintar» | En la pizarra: `QUINTAR = PAGAR EL QUINTO Y RECIBIR EL SELLO` | DLE, *quintar* [VERIFICAR]; Q, p. 92 |
+| «La ley prohibía vender la plata antes de quintarla» | Lado a lado, quietas: la barra con sello (`PUEDE VENDERSE`) y la piña sin sello (`PROHIBIDO VENDERLA`), tachada por el corrector | Q, p. 129, n. 2 |
+| «Ahí entraba el fraude» | El camino del mercurio vuelve a la mina; todo lo anterior queda chico, arriba, como esquema de seis pasos | — |
+| «vendían mercurio por su cuenta a particulares» | La línea plateada se parte: la rama oficial va al almacén; la otra, con borde rojo, a la nota `PARTICULARES`. Flecha de **flujo** `AZOGUE DESVIADO` · `SEGÚN ULLOA` | Q, p. 86 |
+| «plata piña que nadie registraba» | Los pasos 2 a 5 se repiten en chico y rápido, de noche; sale una pila de piñas. El libro del rey, abierto, con el renglón en blanco | Q, p. 84 |
+| «no pagaba el quinto» | En el esquema, los pasos 6 (fundición, quinto, sello) se tachan en rojo: la piña se los salta | Q, p. 84; p. 92 |
+| «para pagar la mercancía de contrabando» | Una playa de noche; una lancha sin bandera lleva las piñas al barco y vuelve con fardos. Flecha de **flujo** `PLATA PIÑA`. **Mascota 6** | Q, pp. 92-93 |
+| «los comerciantes de Lima» | Nota `COMERCIANTES DE LIMA`, borde almagre, con fajo y puro; `PRINCIPALES BENEFICIARIOS` | Q, p. 93 |
+| «perdía dos veces: el quinto de la plata y el impuesto de la mercancía» | Dos casillas vacías en el libro del rey: `QUINTO REAL` y `ALCABALA (IMPUESTO A LAS VENTAS)`. **Mascota 7** | Q, p. 122 |
+| «las deudas de los mineros» | El libro de deudas, con las fechas que pasan | Q, p. 87 y n. 63 |
+| «la misma roca que sostenía la mina» | El corte de la mina: el estribo se adelgaza y el hueco se tapa con desmonte. `PERMISOS FALSIFICADOS · SEGÚN ULLOA` | Q, pp. 85-86 |
+| «Entonces» | La pirámide completa, cuatro pisos | Q, p. 122 |
+
+**Aire** (la escena con más aire nuevo: aquí es donde la imagen tiene que contar):
+- Después de «la separa de la piedra» (pausa de 0,8 s): **+2,5 s**. Las gotas de mercurio corren por el mineral molido y se juntan solas; el tintineo líquido, sin voz.
+- Después de «para usarla otra vez» (pausa de 0,8 s): **+3 s**. El vapor sube, se enfría y gotea; una parte se va. Es el dato que pidió Gerson y es puro movimiento.
+- Después de «la piña» (pausa de 2,5 s, sin tocar): la campana se levanta y la piña queda sola, quieta, a pantalla. **+0 s** (la pausa ya alcanza).
+- Después de «quintar» (pausa de 0,8 s): **+2,5 s**. El punzón cae, la barra sellada brilla; al lado, la piña sin marca. Las dos quietas.
+- Después de «el medio preferido para pagar la mercancía de contrabando» (pausa de 0,6 s): **+5 s**. La playa de noche, la lancha, el barco, el cuervo que llega tarde.
+- Después de «el impuesto de la mercancía» (pausa de 2 s): **+3 s**. Las dos casillas vacías y la moneda del cuervo.
+- El respiro del corcho completo del A3 (4 s) se conserva; el del cuervo del A3 (5 s) se reemplaza por los de arriba.
+- Total nuevo: **+16 s** (21 menos los 5 del A3).
+
+**Mascotas:** 6 y 7 (escalón 2). **Utilería:** fajo y puro sobre la nota de los comerciantes de Lima. **Expresiones:** ninguna.
+
+**Fuente** (el detalle, con las citas, en `fuentes.md`, «Manuscrito v4»): Q, p. 59 (mercurio, «insumo fundamental en el proceso de amalgamación para refinar la plata»; monopolio real); p. 84 (adelantos; mercurio desviado «hacia la producción de plata piña, no registrada ni gravada, destinada al contrabando»); p. 86 (ventas ilegales «en lugar de… depositar el mineral en los reales almacenes», según Ulloa); p. 92 («plata piña, es decir, plata sin sellar ni quintar»; el quinto del 20 % «al momento de fundirla en barras selladas oficialmente»; «el medio preferido para la adquisición de artículos de importación de contrabando»); p. 93 (los comerciantes de Lima, «principales beneficiarios del contrabando»); p. 122 (el quinto y la alcabala perdidos); **p. 129, n. 2** (edicto de La Serna, 1824: «las leyes que prohíben el comercio de ellos antes de estar quintados»; cotejado en la parte 2 del libro). Fuera de Quiroz: **DLE**, *piña*, acepción de ingeniería («Masa esponjosa de plata, de forma cónica, que queda en los moldes, donde se destila en los hornos la pella sacada de minerales argentíferos»); *pella* y *amalgama*. **F1** = la descripción del beneficio por amalgamación (exprimir la pella en un paño; recoger el mercurio que se evapora): es conocimiento común de la historia minera, pero **no tiene todavía página en una fuente abierta en esta sesión** [VERIFICAR]; candidatos en `revision_manuscrito_v4.md`.
+
+---
+
+## ESC 6 — Ulloa contra la red
+
+Es el clímax y lleva el único silencio. No se le suma aire: ya creció 18,5 s en el A3.
+
+**Cambio:** de «llega el honesto y gana el juicio» a «al honesto lo acusan de lo mismo, y pierde».
+
+**VO:**
+Por eso Ulloa llegó a encarcelar. [PAUSA 0,5s] En octubre de mil setecientos sesenta metió presos a los veedores, los encargados de vigilar la mina. [PAUSA 0,3s] Los acusó de permitir que se explotara de forma peligrosa. [PAUSA 1,2s]
+
+Los detenidos tenían defensores con contactos en la corte del virrey. [PAUSA 0,4s] A fines de mil setecientos sesenta y uno, un juez de Lima llegó de visita, soltó a los presos y cortó su proceso. [PAUSA 1,2s]
+
+Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia. [PAUSA 0,4s] Las primeras decisiones fueron a su favor. [PAUSA 0,4s] Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado. [PAUSA 1,5s]
+
+Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos. [PAUSA 0,6s] Si decía la verdad, así se cobraba el premio del virrey. [PAUSA 1,5s]
+
+Pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio de continuos desabrimientos». [PAUSA 0,8s] En mil setecientos sesenta y cuatro dejó el Perú. [PAUSA 1s] Quiroz lo resume así: «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales, [PAUSA 0,6s] y perdió». [SILENCIO 2s]
+
+Le mandó a Amat una última carta, con los delitos que el virrey había dejado sin castigo. [PAUSA 0,5s] En venganza, Amat metió preso a Juan de Alasta, su fiador, el que respondía por Ulloa con sus bienes. [PAUSA 0,6s] En la cárcel, Alasta mostró señales de locura. [PAUSA 2s]
+
+**Voz v4:** **igual** (`voz/s06.mp3`, 17 frases; se conserva el corte que garantiza el silencio).
+
+**Línea:** el tramo t4 a todo lo ancho; la cámara lo recorre **de 1758 a 1764**, hacia adelante, durante toda la escena, y se detiene en cada marca. El gobierno de Amat arranca como **barra** en 1761 y sale del cuadro por la derecha (llega a 1776). Durante el silencio de «y perdió» no hay riel. Hitos: `h-veedores-1760`, `h-mesia-1761`, `h-amat-1761`, `h-residencia-ulloa`, `h-soborno-negado`, `h-deja-peru-1764`, `h-carta-panama-1764`, `h-alasta-preso`.
+
+**Piezas y anclas:**
+
+| Frase que la nombra | Pieza que entra | Fuente |
+|---|---|---|
+| «metió presos a los veedores, los encargados de vigilar la mina» | **Aquí entra** la nota `LOS VEEDORES DE LA MINA · CAMPUZANO, AFINO, GORDILLO`, borde almagre, `SEGÚN ULLOA`. En la pizarra, `VEEDOR = ENCARGADO DE VIGILAR LA MINA`. La reja cae. Flecha de **castigo** `PRESOS EN 1760` | Q, p. 87 y n. 64 |
+| «de forma peligrosa» | El estribo adelgazado de la ESC 5, chico, junto a la nota; `YERNO Y CONCUÑADO DE UN VEEDOR SACABAN DE AHÍ · SEGÚN ULLOA` | Q, p. 86 |
+| «defensores con contactos en la corte del virrey» | Ficha `JUAN JOSÉ DE AGUIRRE · CLÉRIGO`, sin color; flecha de **protección** `CONTACTOS EN LA CORTE` | Q, p. 87 |
+| «un juez de Lima llegó de visita» | Ficha `CRISTÓBAL DE MESÍA · OIDOR DE LIMA`, sin color; la reja sube; flecha `LOS SUELTA EN 1761`. El corrector tacha `PRESOS EN 1760` | Q, pp. 87-88 |
+| «el fiscal Diego de Holgado» | Ficha `DIEGO DE HOLGADO · FISCAL`, sin color. El expediente `RESIDENCIA DE ULLOA` | Q, p. 88 |
+| «a su favor» | Dos sellos verdes chicos | Q, p. 88 |
+| «el nuevo virrey, Manuel de Amat» | Su foto, marco **almagre**, `INVESTIGADO`. Ficha `MANUEL DE AMAT Y JUNYENT · VIRREY 1761-1776`. Arranca su barra | Q, p. 87; p. 106 |
+| «los mismos delitos que él había denunciado» | El texto de la denuncia de Ulloa se copia sobre su propio expediente, en rojo. Dos flechas de **denuncia** hacia Ulloa | Q, p. 88 |
+| «Amat estaba furioso» | **Expresión: Amat furioso**, con la tira `SEGÚN ULLOA` | Q, p. 88 y n. 68 |
+| «el soborno acostumbrado de ese puesto: diez mil pesos» | **Expresión: Amat con la mano extendida.** El sobre cerrado se queda en la mesa de Ulloa. Flecha de **dinero punteada**: `SOBORNO NEGADO: 10 000` · `SEGÚN ULLOA` | Q, p. 88 y n. 68 |
+| «el premio del virrey» | La palabra *premio* baja de la pirámide y se posa sobre el sobre | Q, p. 122 |
+| «un purgatorio de continuos desabrimientos» | **Expresión: Ulloa agobiado.** La cita en tarjeta; `DESABRIMIENTO: DISGUSTO` | Q, p. 83 y n. 54 |
+| «dejó el Perú» | El cursor llega a `1764`; la foto de Ulloa sale del mapa hacia el norte | Q, p. 84; p. 90 |
+| «y perdió» | La frase de Quiroz, sola. Silencio de 2 s: nada se mueve, no hay riel ni corcho | Q, pp. 83-84 |
+| «una última carta» | Ficha `PANAMÁ · 5 DE DICIEMBRE DE 1764`; flecha de **denuncia** `ÚLTIMA CARTA, 1764` | Q, p. 90 y n. 74 |
+| «Juan de Alasta, su fiador» | Su silueta, sin color; `FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES`; flecha `SU FIADOR`; la reja se cierra; flecha de **castigo** `PRESO EN VENGANZA` | Q, p. 90 |
+| «señales de locura» | La imagen quieta. Sello `PRESO (POR AYUDAR A ULLOA)`, sin golpe | Q, p. 90 |
+
+**Aire:** ninguno nuevo. Las tres vueltas al corcho del A3 se conservan.
+
+**Mascotas:** ninguna. **Utilería:** ninguna en esta escena (la cadena de Amat entra en la ESC 8, con lo que dice Quiroz; aquí todo lo de Amat es versión de Ulloa). **Expresiones:** Amat furioso, Amat con la mano extendida, Ulloa agobiado.
+
+---
+
+## ESC 7 — La rebelión y la reforma
+
+**Cambio:** de «la Corona reforma» a «reforma después de una rebelión, y los nuevos funcionarios hacen lo mismo».
+
+**VO:**
+Pero la Corona igual quiso reformar. [PAUSA 0,4s] Desde mil setecientos setenta y siete lo intentó José Antonio de Areche, un visitador: un enviado de Madrid con amplios poderes. [PAUSA 0,4s] Trabajaba con una copia del informe secreto de Ulloa y Juan. [PAUSA 0,6s] Según Quiroz, las reformas buscaban que el Perú produjera más rentas para la Corona. [PAUSA 1,2s]
+
+En mil setecientos ochenta estalló una gran rebelión. [PAUSA 0,4s] La encabezó José Gabriel Condorcanqui, un cacique del Cuzco que tomó el nombre de Túpac Amaru Segundo. [PAUSA 0,6s] Había intentado por la vía legal remediar los abusos contra los indios, y había fracasado. [PAUSA 0,6s] Pedía abolir el corregidor, el reparto, el tributo y la mita. [PAUSA 0,8s]
+
+Para Quiroz, era otro reformador contra la corrupción de los funcionarios, en la tradición de Guamán Poma. [PAUSA 0,5s] Fue apresado y ejecutado. [PAUSA 2s]
+
+En mil setecientos ochenta y cuatro, la Corona abolió dos de las cosas que él pedía: los corregidores y el reparto. [PAUSA 0,5s] Y creó las intendencias: en cada provincia, un intendente manejaba las rentas sin pasar por el virrey. [PAUSA 0,4s] Al principio, la recaudación creció. [PAUSA 1s] Pero, según Quiroz, los intendentes empezaron a asumir «la misma autoridad despótica que los corregidores», y la venta forzada a los indios siguió. [PAUSA 1s]
+
+Los reformadores tampoco duraron: Areche se fue impopular, y unos años después llamaron a Madrid a su sucesor. [PAUSA 1,5s]
+
+**Voz v4:** **igual** (`voz/s07.mp3`, 15 frases).
+
+**Línea:** viaje **1764 → 1777** hacia adelante. Después `1780`, `1784`, la barra `1785-1795` (la recaudación crece) y `1787`. Hitos: `h-areche-1777`, `h-rebelion-1780`, `h-intendencias-1784`, `h-recaudacion-1785`, `h-escobedo-1787`.
+
+**Piezas y anclas:**
+
+| Frase que la nombra | Pieza que entra | Fuente |
+|---|---|---|
+| «Pero la Corona igual quiso reformar» | El manuscrito de 1749 se vuelve, por su misma forma, la copia de Areche; el riel viaja a 1777 | Q, p. 110 |
+| «José Antonio de Areche, un visitador» | Su silueta, marco **añil**. `VISITADOR = ENVIADO DEL REY CON PODERES PARA INVESTIGAR` | Q, p. 110; p. 114, n. 132 |
+| «una copia del informe secreto» | El rótulo de la copia: `«DEL USO DEL SR. DR. D. JOSÉ ANTONIO DE ARECHE»` · `RECREACIÓN` | Q, p. 61, n. 2 |
+| «más rentas para la Corona» | La cita, en pantalla | Q, p. 63 |
+| «una gran rebelión» | El mapa va al sur: Tinta y el Cuzco (`cuzco-1780.png`, paneo; Tinta, imagen nueva) | Q, p. 112 |
+| «José Gabriel Condorcanqui… Túpac Amaru Segundo» | Su silueta de pie, marco **añil**. Ficha con su nombre | Q, p. 112 |
+| «por la vía legal» | El expediente `RECLAMO POR LA VÍA LEGAL`, que vuelve sin respuesta | Q, p. 112 |
+| «el corregidor, el reparto, el tributo y la mita» | Las cuatro palabras, una por una, alrededor de él | Q, p. 113 |
+| «en la tradición de Guamán Poma» | En el riel se encienden a la vez 1615, 1749 y 1780, unidos por una línea fina: los denunciantes, a lo largo de 165 años | Q, p. 112; p. 113 |
+| «Fue apresado y ejecutado» | La silueta sola sobre el negro, sin fecha. Pausa de 2 s con música | Q, p. 113 |
+| «abolió… los corregidores y el reparto» | El corrector tacha `CORREGIDOR` y `REPARTO`; flecha de **castigo** `CARGO ABOLIDO, 1784` | Q, p. 114 |
+| «las intendencias… un intendente» | Nota `INTENDENTES Y SUBDELEGADOS`; flecha de **cargo** `INTENDENCIAS, 1784` | Q, p. 114 |
+| «la recaudación creció» | Una barra sube sobre el riel: `1785-1795` | Q, p. 114 |
+| «la misma autoridad despótica que los corregidores» | La nota de los intendentes tapa a medias la de los corregidores; borde almagre; flecha `EL REPARTO SIGUIÓ` | Q, p. 117 |
+| «Areche se fue impopular» | Su silueta sale del cuadro | Q, p. 113 |
+| «a su sucesor» | Ficha `JORGE ESCOBEDO · VISITADOR 1781-1787 · LLAMADO A MADRID` | Q, p. 116 |
+
+**Aire:**
+- Después de «en la tradición de Guamán Poma» (pausa de 0,5 s): **+3 s**. La cámara se abre sobre el riel y se ven las tres fechas encendidas a la vez, lejos una de otra. La imagen dice lo que la voz no: que la misma denuncia se repitió durante siglo y medio.
+- Total nuevo: **+3 s**.
+
+**Mascotas, utilería y expresiones:** ninguna.
+
+---
+
+## ESC 8 — Residencias que no castigaban
+
+**Cambio:** de «había juicios» a «los juicios no castigaban: el virrey que acusó a Ulloa queda sin pena registrada, los castigos caen abajo y la mina que Ulloa entregó se viene abajo».
+
+**VO:**
+Pero a los que abusaban casi nunca los castigaron. [PAUSA 0,4s] Quiroz llama a los juicios de residencia mecanismos «de prominente ineficacia». [PAUSA 0,4s] Escribe que «la mayoría de las veces, los residenciados eran absueltos o reprendidos levemente». [PAUSA 1,2s]
+
+Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción. [PAUSA 0,8s]
+
+Según Quiroz, Amat, el que acusó a Ulloa, se vio envuelto en múltiples corruptelas. [PAUSA 0,5s] Los cargos contra él iban del fraude de alto vuelo a la apropiación de joyas y propiedades. [PAUSA 0,6s] Antes de irse, a Amat también le exigieron fiadores, por cien mil pesos, para responder a los juicios. [PAUSA 0,5s] Nobles y mercaderes de Lima lo demandaron por más de setecientos cincuenta mil. [PAUSA 0,6s] El juicio de residencia de Amat es uno de los más largos que se guardan en los archivos, y el libro no dice cómo terminó. [PAUSA 1,5s]
+
+Quiroz advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción. [PAUSA 1,2s]
+
+Los castigos claros que cuenta el libro cayeron sobre funcionarios medianos, o sobre los que denunciaban. [PAUSA 0,6s] En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes. [PAUSA 1,2s]
+
+En mil setecientos ochenta y seis, una parte de la mina de Huancavelica se vino abajo. [PAUSA 0,5s] Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer. [PAUSA 1,5s]
+
+Entonces, ¿quién podía pararlo? [PAUSA 0,5s] Ulloa perdió, Túpac Amaru fue ejecutado y los reformadores fueron relevados. [PAUSA 0,5s] Alfonso Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció». [PAUSA 2,5s]
+
+**Voz v4:** **igual** (`voz/s08.mp3`, 17 frases, la toma del A3).
+
+**Línea:** casi toda la escena pasa en el corcho, con el riel en el mundo a la vista. Las residencias se marcan donde caen: `1717` (Castelldosrius), `1777` (Amat), `1780` (Guirior). Salida única: `1786`, el derrumbe, y `1791`, la declaración del minero. Hitos: `h-residencia-amat-1777`, `h-guirior-1780`, `h-empleados-presos`, `h-derrumbe-1786`, `h-minero-1791`.
+
+**Piezas y anclas:**
+
+| Frase que la nombra | Pieza que entra | Fuente |
+|---|---|---|
+| «de prominente ineficacia» | La cita en tarjeta; flecha de **protección** `ABSUELVE O REPRENDE` | Q, p. 69 |
+| «Algunos virreyes perdieron el cargo» | Se enciende Castelldosrius (`1709`) y entra Guirior, marco almagre, sello `ABSUELTO`. **Pezuela no entra aquí.** Tira: `PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO` | Q, p. 95; p. 111; p. 112 |
+| «Amat, el que acusó a Ulloa» | La cámara va a su acta vacía | Q, p. 88 |
+| «múltiples corruptelas» | Campo «qué hizo» | Q, p. 106 |
+| «fraude de alto vuelo» | Campo «cuánto»; **cadena grande y un par de lentes** | Q, p. 106; p. 123; p. 124 |
+| «la apropiación de joyas y propiedades» | **Anillos y cofre de joyas**, con `CARGOS DE SU RESIDENCIA` | Q, p. 106 |
+| «le exigieron fiadores, por cien mil pesos» | Campo «qué le pasó», primera línea; la ficha de Alasta parpadea | Q, p. 108 |
+| «lo demandaron por más de setecientos cincuenta mil» | Flecha de **deuda** `DEMANDAS: +750 000` | Q, pp. 108-109 |
+| «el libro no dice cómo terminó» | Flecha de **castigo** tachada, `SENTENCIA: NO CONSTA`. Sello `SIN PENA REGISTRADA`. **Mascota 8** | Q, p. 106, n. 108 |
+| «el historiador no es un juez» | La cita, en tarjeta | Q, p. 43 |
+| «funcionarios medianos, o sobre los que denunciaban» | Se encienden Alasta y el oficial de 1711 | Q, p. 90; p. 96 |
+| «un intendente metió presos a tres empleados» | Nota `TRES EMPLEADOS DE LA MINA`; flecha de **castigo** desde la nota de los intendentes; sello `PRESOS Y SIN BIENES`. Después, en el respiro, el acta de Vega | Q, p. 118, n. 142 |
+| «una parte de la mina de Huancavelica se vino abajo» | La cámara entra en la foto de Huancavelica: los cuatro cuadros del derrumbe. `1786` | Q, p. 118 y n. 142 |
+| «Un viejo minero» | Su silueta, sin color, y la tarjeta con su cita; `1791` | Q, p. 118, n. 142 |
+| «Ulloa perdió» | Último campo de su acta: `SENTENCIA DE SU RESIDENCIA: NO CONSTA EN EL LIBRO` | [INF] |
+| «Alfonso Quiroz lo dice así» | Su medallón, abajo; la respuesta, bajo la pregunta | Q, p. 126 |
+
+**Aire:**
+- Después de «el libro no dice cómo terminó» (pausa de 1,5 s): **+3 s** para la mascota 8, antes de «Quiroz advierte». Va aquí, lejos de los tres empleados presos, del derrumbe y del minero.
+- Los respiros del A3 (el acta de Vega, el polvo del derrumbe, el corcho completo) se conservan.
+- Total nuevo: **+3 s**.
+
+**Mascotas:** 8 (escalón 3). **Utilería:** cadena, lentes, anillos y cofre de joyas sobre Amat. **Expresiones:** Amat neutro.
+
+---
+
+## ESC 9 — La cuenta de la colonia
+
+**Cambio:** de «se robaba» a «costaba el equivalente a entre tres y seis de cada diez pesos que gastaba el virreinato».
+
+**VO:**
+Por eso Quiroz no buscó condenas: sacó la cuenta. [PAUSA 1s]
+
+Primero suma lo desviado: el premio del virrey, lo que sacaban los cargos, las deudas sin cobrar y los impuestos perdidos por el contrabando. [PAUSA 0,6s] Después compara esa suma con lo que gastaba el virreinato y con el tamaño de toda su economía, el PBI. [PAUSA 0,8s] Para la colonia, estima el PBI a partir de la plata. [PAUSA 0,4s] Y advierte que su cálculo del costo es provisional y conservador. [PAUSA 1,5s]
+
+En los años de este episodio, según la década, la corrupción costó el equivalente a entre tres y seis de cada diez pesos del gasto. [PAUSA 2s]
+
+En la mayoría de esas décadas eran unos dos millones de pesos al año. [PAUSA 0,5s] Por cuenta nuestra, eso alcanzaba para el sueldo de un año de diez mil trabajadores libres de la mina. [PAUSA 1,5s]
+
+Frente a toda la economía, la proporción era mucho menor: entre dos y cinco de cada cien pesos. [PAUSA 1,2s]
+
+Entonces, según Quiroz, el abuso que denunció Ulloa costaba el equivalente a entre tres y seis de cada diez pesos del gasto. [PAUSA 2s]
+
+**Voz v4:** **igual** (`voz/s09.mp3`, 10 frases).
+
+**Línea:** la única escena donde **el gráfico se apoya en el riel**: las siete barras del cuadro 1.2 crecen cada una sobre su década, de 1750 a 1819, en el mismo riel del corcho. Así el espectador ve que la década de Ulloa (`1750-59` y `1760-69`) es la más cara de las siete. Hito con duración: `h-cuadro-1750-1819`.
+
+**Piezas y anclas:**
+
+| Frase que la nombra | Pieza que entra | Fuente |
+|---|---|---|
+| «Por eso Quiroz no buscó condenas» | Su medallón, abajo | — |
+| «el premio del virrey, lo que sacaban los cargos, las deudas sin cobrar y los impuestos perdidos por el contrabando» | Los cuatro pisos de la pirámide se apilan, uno por palabra: `I` · `II` · `III` · `IV`. En el IV, chicas, la piña y las dos casillas vacías de la ESC 5 | Q, p. 122; p. 124 |
+| «lo que gastaba el virreinato» | El recipiente `GASTO DEL VIRREINATO` | Q, p. 123 |
+| «el PBI» | El recipiente `PBI · TODA LA ECONOMÍA` | Q, p. 123 |
+| «a partir de la plata» | Dentro del PBI, una barra de plata con sello: `SUPUESTO: LA PLATA ERA EL 10 % DEL PBI` | Q, p. 125, nota a |
+| «provisional y conservador» | Las palabras del libro, entre comillas | Q, p. 122 |
+| «según la década» | Las siete barras, una por una, sobre su década del riel | Q, p. 125 |
+| «entre tres y seis de cada diez pesos» | La fila de diez monedas | Q, p. 125 |
+| «unos dos millones de pesos al año» | `ENTRE 1,3 Y 2,3 MILLONES DE PESOS AL AÑO` | Q, p. 125 |
+| «diez mil trabajadores libres de la mina» | La pila de la ESC 0, `× 10 000` · `CÁLCULO NUESTRO` | Q, p. 85 |
+| «entre dos y cinco de cada cien pesos» | Las mismas barras, con el porcentaje del PBI | Q, p. 125 |
+
+**Aire:** ninguno nuevo. **Mascotas, utilería y expresiones:** ninguna (los números se leen solos).
+
+---
+
+## ESC 10 — Lo que hereda la república
+
+El cierre enlaza con el Ep. 2 («Saqueo patriota»), que abre en Londres, en octubre de 1822, con el primer préstamo y pregunta cómo nace endeudado un país que acaba de liberarse.
+
+**Cambio:** de «se acaba la colonia» a «el sistema pasa a la república, y la plata sigue saliendo».
+
+**VO:**
+Pero la colonia se acabó, y su sistema no. [PAUSA 0,5s] En mil ochocientos veintiuno, el virrey Pezuela fue depuesto, según Quiroz, «por sus claras falencias, defectos militares y venalidad». [PAUSA 0,5s] Lo depuso el general La Serna, y para Quiroz quizás fue el primer golpe militar moderno del Perú. [PAUSA 1,2s]
+
+La colonia dejó también un crédito público: préstamos con interés que la élite le hacía al tesoro. [PAUSA 0,5s] La república se quedó con él. [PAUSA 0,6s] Y sus caudillos, según Quiroz, «heredaron la influencia de los oficiales militares del tardío sistema colonial». [PAUSA 1,5s]
+
+El informe secreto de Ulloa y Juan se publicó recién en mil ochocientos veintiséis, en Londres. [PAUSA 0,4s] Un comerciante inglés lo editó para advertir sobre las malas condiciones políticas y de inversión que heredaban las nuevas repúblicas. [PAUSA 0,8s] Para entonces, el Perú ya le debía plata a Londres. [PAUSA 1,5s]
+
+Entonces, la colonia se fue, pero dejó sus militares, sus préstamos y sus redes de favores. [PAUSA 1s] Y la plata piña siguió saliendo a escondidas, ahora en barcos de guerra británicos. [PAUSA 1,5s]
+
+Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar la plata. [PAUSA 1,2s] Próximo episodio: Saqueo patriota. [PAUSA 2s]
+
+**Voz v4:** **cambia** (13 frases; la v3 tenía 11). Toma nueva de s10. Dos frases nuevas, la 11 y la 12; la pausa después de «redes de favores» baja de 1,5 a 1 s. Las otras once, iguales.
+
+| # | Frase | Marca |
+|---|---|---|
+| 1-10 | de «Pero la colonia se acabó…» a «…sus redes de favores.» | IGUALES |
+| 11 | «Y la plata piña siguió saliendo a escondidas, ahora en barcos de guerra británicos.» | NUEVA (Q, p. 141). Cierra el hilo de la ESC 5 y siembra el del Ep. 2 |
+| 12 | «Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar la plata.» | NUEVA. Es una pregunta, no un dato: la contesta el Ep. 2 |
+| 13 | «Próximo episodio: Saqueo patriota.» | IGUAL |
+
+**Línea:** viaje **1819 → 1821**, corto, y la cámara sigue hasta el borde derecho del riel: `1822`, `1824`, `1826`. El riel **no termina**: después de 1826 sigue punteado y sale del corcho. Hitos: `h-pezuela-1821`, `h-credito-1777`, `h-credito-1815`, `h-noticias-1826`, `h-prestamo-1822`, `h-pina-britanicos`.
+
+**Piezas y anclas:**
+
+| Frase que la nombra | Pieza que entra | Fuente |
+|---|---|---|
+| «el virrey Pezuela fue depuesto» | **Aquí entra** su foto, marco **almagre**. Ficha `JOAQUÍN DE LA PEZUELA · VIRREY 1816-1821`. La cita, en rojo. Sello `DEPUESTO`; cadena y lentes | Q, p. 121; p. 123; p. 124 |
+| «el general La Serna» | Ficha `GENERAL JOSÉ DE LA SERNA`, sin color; flecha de **cargo** `LO DEPONE, 1821` | Q, p. 121 |
+| «quizás fue el primer golpe militar moderno» | `«QUIZÁS FUERA EL PRIMER GOLPE MILITAR MODERNO EN EL PERÚ»` | Q, p. 121 |
+| «un crédito público» | `CRÉDITO PÚBLICO = PRÉSTAMOS CON INTERÉS AL TESORO`; el riel enciende `1777` y `1815`; el pagaré | Q, p. 115; p. 119 |
+| «La república se quedó con él» | El pagaré viaja por el riel hasta `1822 →`; flecha de **deuda** | Q, p. 119 |
+| «sus caudillos… heredaron la influencia de los oficiales militares» | La silueta del oficial colonial se vuelve la del caudillo, con otra banda. **Mascota 9** | Q, p. 127 |
+| «se publicó recién en mil ochocientos veintiséis, en Londres» | El mapa se abre al Atlántico; Londres (imagen nueva: una imprenta junto al río). El libro: `NOTICIAS SECRETAS DE AMÉRICA · LONDRES, 1826` · `RECREACIÓN`. En el riel se enciende 1749 y una línea lo une con 1826: 77 años | Q, p. 61 y n. 3 |
+| «Un comerciante inglés» | `EDITOR: DAVID BARRY` | Q, p. 61, n. 3 |
+| «ya le debía plata a Londres» | Línea punteada de Lima a Londres, con `1822` | Q, pp. 136-139 |
+| «sus militares, sus préstamos y sus redes de favores» | Vuelta al corcho: el caudillo, el pagaré y la pirámide, uno por palabra | Q, p. 127 |
+| «la plata piña siguió saliendo a escondidas» | La playa de noche de la ESC 5, la misma lancha con las mismas piñas | Q, p. 141 |
+| «en barcos de guerra británicos» | El barco ya no es el francés de 1707: un buque de guerra británico, con su pabellón [VERIFICAR]. Cruza el cuadro y tapa | Q, p. 141 |
+| «quién pagó la guerra de la independencia» | Detrás del barco, el corcho, visto desde lejos; el borde derecho vacío, con la tira `1822 →` | — |
+| «Próximo episodio: Saqueo patriota» | La tarjeta `PRÓXIMO · LONDRES, 1822 · SAQUEO PATRIOTA`, clavada en el borde vacío. Sello `CONTINÚA` sobre el acta de Ulloa. **Mascota 10** | — |
+
+**Aire:**
+- Después de «en Londres» (pausa de 0,4 s): **+2,5 s**. La línea que une 1749 con 1826 se dibuja despacio sobre el riel: el informe tardó 77 años en publicarse, y lo publicó un extranjero. No hace falta decirlo.
+- Después de «barcos de guerra británicos» (pausa de 1,5 s): **+3,5 s**. La lancha llega al buque; el buque zarpa, cruza todo el cuadro y, al pasar, deja ver el corcho.
+- La cola de 12 s se conserva: el corcho del episodio, quieto, con el tema del canal.
+- Total nuevo: **+6 s**.
+
+**Mascotas:** 9 y 10 (escalón 3). **Utilería:** cadena y lentes sobre Pezuela. **Expresiones:** Pezuela neutro.
+
+**Fuente:** las de la v3, más **Q, p. 141** («la exportación ilegal de plata piña y de monedas del metal, efectuada frecuentemente en naves de guerra británicas y de otras nacionalidades, así como el contrabando de bienes importados, prosiguieron e, incluso, aumentaron después de la independencia»; cotejado en la parte 2 del libro).
+
+---
+
+## Cuenta del aire y de la duración
+
+| Escena | Voz | Aire nuevo | Qué cuenta la imagen |
+|---|---|---|---|
+| ESC 0 | +7 s (una frase) | +1,5 s | El riel se dibuja por primera vez |
+| ESC 1 | igual | +2 s | El viaje de 1758 a 1735 |
+| ESC 2 | igual | +4,5 s | El viaje de 125 años; el sillón vacío |
+| ESC 3 | igual | +5,5 s | Los tres barcos en Pisco; la sorpresa |
+| ESC 4 | igual | +4 s | El collage del reparto |
+| ESC 5 | +61 s | +16 s | El proceso: mezcla, vapor, piña, sello, playa, casillas |
+| ESC 6 | igual | 0 | — |
+| ESC 7 | igual | +3 s | Tres denunciantes en 165 años |
+| ESC 8 | igual | +3 s | El absurdo del sello |
+| ESC 9 | igual | 0 | — |
+| ESC 10 | +9 s | +6 s | 77 años; el buque que zarpa |
+| **Total** | **+77 s** | **+45,5 s** | |
+
+A3: 914,3 s. Con la v4: unos **1037 s (17 min 17 s)**; con margen para las colas, unos 17 min 25 s. La cifra de aire del encabezado (+53 s) incluye 7,5 s de margen para que cada viaje del riel frene sin apuro.
+
+## Encadenamiento
+
+No cambia el de la v3 (prueba de «pero» y «por eso»), salvo el último paso:
+
+```
+ESC 9   Costaba el equivalente a entre tres y seis de cada diez pesos del gasto.
+        → PERO la colonia se acaba, y su sistema no:
+ESC 10  La república hereda los préstamos y los caudillos, y la plata piña sigue saliendo, ahora en barcos británicos.
+        → POR ESO el expediente sigue abierto: ¿quién pagó la guerra de la independencia?
+EP. 2   Londres, octubre de 1822. La guerra todavía no termina, y el Perú ya firma su primer préstamo.
+```

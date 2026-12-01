@@ -1,0 +1,889 @@
+{
+ "episodio": "005-la-plata-y-el-mercurio",
+ "version": "v4 (2026-12-01)",
+ "guion": "guion-v4.md",
+ "nota": "Línea de tiempo del Ep. 1 (DIRECCION_EXPEDIENTE.md §17.2). Fuente única del riel: el animatic la lee. Cada hito cuelga de su año; `hasta` no nulo = barra. `ancla_voz` es una frase exacta de la voz de guion-v4.md: la pieza entra en esa frase o hasta 0,5 s después, nunca antes (§17.3). Varias piezas de un hito entran cada una con su palabra: el detalle está en «Piezas y anclas» del guion. Un hito con fecha «[VERIFICAR]» no lleva año en el riel y no entra a un render final. Carril: arriba = personas y lo que hicieron; abajo = papeles, leyes y cifras. Campos añadidos al esquema de §17.2: `escena`, `tramo`, `nota`.",
+ "desde": 1560,
+ "hasta": 1826,
+ "px_por_ano": 60,
+ "nota_escala": "A 60 px por año el riel mide 15 960 px. El tramo t1 (140 años, 9 hitos) queda casi vacío: se propone a la muestra 20 una escala por tramo (t1 a 20 px por año) o un pliegue marcado del riel. No se decide aquí.",
+ "tramos": [
+  {
+   "id": "t1",
+   "desde": 1560,
+   "hasta": 1700,
+   "titulo": "El sistema se arma"
+  },
+  {
+   "id": "t2",
+   "desde": 1700,
+   "hasta": 1720,
+   "titulo": "El virrey que llegó endeudado"
+  },
+  {
+   "id": "t3",
+   "desde": 1729,
+   "hasta": 1750,
+   "titulo": "El informe secreto"
+  },
+  {
+   "id": "t4",
+   "desde": 1755,
+   "hasta": 1765,
+   "titulo": "Ulloa en Huancavelica"
+  },
+  {
+   "id": "t5",
+   "desde": 1776,
+   "hasta": 1792,
+   "titulo": "Reforma, rebelión y derrumbe"
+  },
+  {
+   "id": "t6",
+   "desde": 1810,
+   "hasta": 1826,
+   "titulo": "Lo que hereda la república"
+  }
+ ],
+ "recorrido": [
+  {
+   "escena": "ESC 0",
+   "de": null,
+   "a": 1758,
+   "sentido": "aparece"
+  },
+  {
+   "escena": "ESC 1",
+   "de": 1758,
+   "a": 1735,
+   "sentido": "atrás"
+  },
+  {
+   "escena": "ESC 2",
+   "de": 1749,
+   "a": 1633,
+   "sentido": "atrás"
+  },
+  {
+   "escena": "ESC 3",
+   "de": 1812,
+   "a": 1707,
+   "sentido": "atrás"
+  },
+  {
+   "escena": "ESC 4",
+   "de": 1710,
+   "a": 1560,
+   "sentido": "atrás"
+  },
+  {
+   "escena": "ESC 5",
+   "de": 1622,
+   "a": 1758,
+   "sentido": "adelante"
+  },
+  {
+   "escena": "ESC 6",
+   "de": 1758,
+   "a": 1764,
+   "sentido": "adelante"
+  },
+  {
+   "escena": "ESC 7",
+   "de": 1764,
+   "a": 1777,
+   "sentido": "adelante"
+  },
+  {
+   "escena": "ESC 8",
+   "de": 1787,
+   "a": 1791,
+   "sentido": "adelante"
+  },
+  {
+   "escena": "ESC 9",
+   "de": 1750,
+   "a": 1819,
+   "sentido": "adelante"
+  },
+  {
+   "escena": "ESC 10",
+   "de": 1819,
+   "a": 1826,
+   "sentido": "adelante"
+  }
+ ],
+ "hitos": [
+  {
+   "id": "h-corregidor-1560",
+   "fecha": "1560",
+   "hasta": "1569",
+   "carril": "abajo",
+   "piezas": [
+    "nota-corregidores",
+    "rotulo-ya-hay-quejas"
+   ],
+   "ancla_voz": "Las quejas contra ese cargo venían desde que se creó, en la década de mil quinientos sesenta.",
+   "escena": "ESC 4",
+   "tramo": "t1",
+   "fuente": "Quiroz p. 68",
+   "nota": "Década, no año: se dibuja como barra corta 1560-1569."
+  },
+  {
+   "id": "h-guaman-poma-1615",
+   "fecha": "1615",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "ficha-guaman-poma",
+    "lamina-nueva-coronica"
+   ],
+   "ancla_voz": "Unos años antes, el cronista indígena Guamán Poma había dibujado los abusos de corregidores y curas.",
+   "escena": "ESC 4",
+   "tramo": "t1",
+   "fuente": "Quiroz p. 77 y fig. 1 (p. 79)",
+   "nota": "«Hacia 1615»: fecha aproximada en el libro; el rótulo dice HACIA 1615."
+  },
+  {
+   "id": "h-aponte-1622",
+   "fecha": "1622",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "ficha-aponte",
+    "galeria-mina",
+    "lampara"
+   ],
+   "ancla_voz": "Ya en mil seiscientos veintidós se denunciaba que en Huancavelica los derrumbes mataban a muchos indios.",
+   "escena": "ESC 4",
+   "tramo": "t1",
+   "fuente": "Quiroz p. 80; p. 78, n. 43"
+  },
+  {
+   "id": "h-venta-1633",
+   "fecha": "1633",
+   "hasta": "1812",
+   "carril": "abajo",
+   "piezas": [
+    "mostrador-remate",
+    "llave-caja-real",
+    "ficha-venta-cajas-reales",
+    "barra-venta-de-cargos"
+   ],
+   "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres el rey vendía en el Perú los puestos de su tesoro.",
+   "escena": "ESC 2",
+   "tramo": "t1",
+   "fuente": "Quiroz p. 70 (según Ulloa y Juan); p. 72 (abolida en 1812)",
+   "nota": "Barra de 1633 a 1812: la venta de cargos."
+  },
+  {
+   "id": "h-carta-1660",
+   "fecha": "1660",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "pizarra-carta-anonima"
+   ],
+   "ancla_voz": "Según Quiroz, una carta anónima de esos años lo explicaba: el que compraba un cargo también vendía.",
+   "escena": "ESC 2",
+   "tramo": "t1",
+   "fuente": "Quiroz p. 103 y n. 97",
+   "nota": "La voz dice «de esos años» después de Cañete (década de 1690); la carta es de 1660. [VERIFICAR] el «esos años»: viene así desde el A2."
+  },
+  {
+   "id": "h-corregidor-venal-1678",
+   "fecha": "1678",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "flecha-cargo-venal-1678"
+   ],
+   "ancla_voz": "Abajo estaba, por ejemplo, el corregidor, la autoridad del rey en una provincia.",
+   "escena": "ESC 4",
+   "tramo": "t1",
+   "fuente": "Quiroz p. 70 (según Ulloa y Juan)",
+   "nota": "Fecha solo en pantalla; entra colgada de «el corregidor», no en la ESC 2."
+  },
+  {
+   "id": "h-oidor-1687",
+   "fecha": "1687",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "ficha-oidor"
+   ],
+   "ancla_voz": "Después sumó otros más altos, hasta el de juez.",
+   "escena": "ESC 2",
+   "tramo": "t1",
+   "fuente": "Quiroz p. 70 (según Ulloa y Juan)",
+   "nota": "Fecha solo en pantalla."
+  },
+  {
+   "id": "h-canete-1690",
+   "fecha": "1690",
+   "hasta": "1699",
+   "carril": "arriba",
+   "piezas": [
+    "ficha-canete",
+    "sillon-virrey",
+    "etiqueta-250000",
+    "sello-murio-antes"
+   ],
+   "ancla_voz": "Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos.",
+   "escena": "ESC 2",
+   "tramo": "t1",
+   "fuente": "Quiroz p. 71 y n. 25",
+   "nota": "Década de 1690: barra corta. [VERIFICAR] el año exacto de la compra; el libro da la década."
+  },
+  {
+   "id": "h-recompensa-1702",
+   "fecha": "1702",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "sello-recompensa-1702"
+   ],
+   "ancla_voz": "No compró el cargo: el rey se lo dio como recompensa.",
+   "escena": "ESC 3",
+   "tramo": "t2",
+   "fuente": "Quiroz p. 94",
+   "nota": "Fecha solo en pantalla."
+  },
+  {
+   "id": "h-castelldosrius-1707",
+   "fecha": "1707",
+   "hasta": "1710",
+   "carril": "arriba",
+   "piezas": [
+    "silueta-castelldosrius",
+    "ficha-castelldosrius",
+    "acta-castelldosrius",
+    "nota-socios",
+    "barcos-franceses",
+    "costa-pisco",
+    "flecha-25"
+   ],
+   "ancla_voz": "En mil setecientos siete llegó a Lima el virrey marqués de Castelldosrius.",
+   "escena": "ESC 3",
+   "tramo": "t2",
+   "fuente": "Quiroz pp. 94-95",
+   "nota": "Barra 1707-1710: su gobierno."
+  },
+  {
+   "id": "h-separado-1709",
+   "fecha": "1709",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "flecha-castigo-separado",
+    "sello-separado-del-cargo",
+    "ficha-espinosa",
+    "ficha-fiscal-rios"
+   ],
+   "ancla_voz": "Castelldosrius fue separado del cargo, una sanción con pocos precedentes, y murió en Lima esperando su apelación.",
+   "escena": "ESC 3",
+   "tramo": "t2",
+   "fuente": "Quiroz p. 95 y n. 81",
+   "nota": "Fecha solo en pantalla. El cálculo del fiscal es de 1710 según el guion v3."
+  },
+  {
+   "id": "h-muere-1710",
+   "fecha": "1710",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "marca-muere-en-lima"
+   ],
+   "ancla_voz": "Castelldosrius fue separado del cargo, una sanción con pocos precedentes, y murió en Lima esperando su apelación.",
+   "escena": "ESC 3",
+   "tramo": "t2",
+   "fuente": "Quiroz p. 95",
+   "nota": "Fecha solo en pantalla."
+  },
+  {
+   "id": "h-oficial-1711",
+   "fecha": "1711",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "ficha-oficial-consulado"
+   ],
+   "ancla_voz": "Los castigos claros que cuenta el libro cayeron sobre funcionarios medianos, o sobre los que denunciaban.",
+   "escena": "ESC 8",
+   "tramo": "t2",
+   "fuente": "Quiroz p. 96",
+   "nota": "Solo en pantalla. [VERIFICAR] contra el libro: la p. 96 no está en el repositorio."
+  },
+  {
+   "id": "h-residencia-1717",
+   "fecha": "1717",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "marca-residencia-sin-pena"
+   ],
+   "ancla_voz": "Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción.",
+   "escena": "ESC 8",
+   "tramo": "t2",
+   "fuente": "Quiroz p. 95",
+   "nota": "Aparece apagado en la ESC 3 y se enciende aquí."
+  },
+  {
+   "id": "h-corruptela-1729",
+   "fecha": "1729",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "nota-corruptela"
+   ],
+   "ancla_voz": "Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está por qué Ulloa perdió.",
+   "escena": "ESC 1",
+   "tramo": "t3",
+   "fuente": "Quiroz p. 76, n. 39",
+   "nota": "Sin voz: entra en el respiro que sigue a esta frase."
+  },
+  {
+   "id": "h-mision-1735",
+   "fecha": "1735",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "foto-ulloa",
+    "foto-jorge-juan",
+    "sobre-lacrado",
+    "arco-meridiano",
+    "quito"
+   ],
+   "ancla_voz": "En mil setecientos treinta y cinco, el rey lo mandó a Quito con otro joven marino, Jorge Juan.",
+   "escena": "ESC 1",
+   "tramo": "t3",
+   "fuente": "Quiroz pp. 63-64 y n. 7"
+  },
+  {
+   "id": "h-viaje-1736",
+   "fecha": "1736",
+   "hasta": "1744",
+   "carril": "arriba",
+   "piezas": [
+    "ruta-mapa",
+    "barra-viaje"
+   ],
+   "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
+   "escena": "ESC 1",
+   "tramo": "t3",
+   "fuente": "Quiroz p. 60",
+   "nota": "Barra 1736-1744. Sin voz: se recorre en el respiro."
+  },
+  {
+   "id": "h-papeles-1744",
+   "fecha": "1744",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "barco-regreso",
+    "papeles-al-mar"
+   ],
+   "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
+   "escena": "ESC 1",
+   "tramo": "t3",
+   "fuente": "Quiroz p. 65",
+   "nota": "Sin voz (recorte R4). El barco va sin bandera: el libro no dice de qué país era."
+  },
+  {
+   "id": "h-discurso-1749",
+   "fecha": "1749",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "manuscrito-discurso",
+    "cita-empieza-el-abuso",
+    "acta-ulloa"
+   ],
+   "ancla_voz": "En mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros de la Corona.",
+   "escena": "ESC 1",
+   "tramo": "t3",
+   "fuente": "Quiroz p. 60; p. 72 y n. 30",
+   "nota": "La p. 60 dice «1748-1749»."
+  },
+  {
+   "id": "h-cuadro-1750-1819",
+   "fecha": "1750",
+   "hasta": "1819",
+   "carril": "abajo",
+   "piezas": [
+    "siete-barras-cuadro-1-2",
+    "diez-monedas"
+   ],
+   "ancla_voz": "En los años de este episodio, según la década, la corrupción costó el equivalente a entre tres y seis de cada diez pesos del gasto.",
+   "escena": "ESC 9",
+   "tramo": "t6",
+   "fuente": "Quiroz p. 125, cuadro 1.2",
+   "nota": "Siete barras, una por década, apoyadas en el riel. Cruza los tramos t4 a t6."
+  },
+  {
+   "id": "h-vega-1755",
+   "fecha": "1755",
+   "hasta": "1758",
+   "carril": "arriba",
+   "piezas": [
+    "silueta-vega",
+    "ficha-vega",
+    "acta-vega",
+    "libros-de-cuentas",
+    "columna-30000"
+   ],
+   "ancla_voz": "Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas.",
+   "escena": "ESC 0",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 85 y n. 59",
+   "nota": "Barra 1755-1758."
+  },
+  {
+   "id": "h-nombrado-1757",
+   "fecha": "1757",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "marca-nombrado"
+   ],
+   "ancla_voz": "Antonio de Ulloa llega a gobernar este pueblo y su mina, e intenta limpiarla.",
+   "escena": "ESC 0",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 59",
+   "nota": "Solo en pantalla, chico: NOMBRADO EN 1757."
+  },
+  {
+   "id": "h-monopolio-1758",
+   "fecha": "1758",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "almacen-real",
+    "linea-de-mercurio",
+    "nota-mineros",
+    "flecha-adelantos"
+   ],
+   "ancla_voz": "El mercurio era un monopolio de la Corona: solo el rey podía comprarlo y repartirlo.",
+   "escena": "ESC 5",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 59; p. 84; p. 85",
+   "nota": "No es un suceso: es cómo funcionaba cuando llegó Ulloa. Cuelga de 1758."
+  },
+  {
+   "id": "h-pina-fraude-1758",
+   "fecha": "1758",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "esquema-seis-pasos",
+    "pina",
+    "barra-sellada",
+    "lancha",
+    "nota-particulares",
+    "nota-comerciantes-lima",
+    "casillas-quinto-y-alcabala"
+   ],
+   "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
+   "escena": "ESC 5",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 84; p. 86; pp. 92-93; p. 122",
+   "nota": "Igual que el anterior. El proceso técnico (exprimir, recuperar el mercurio): [VERIFICAR] página fuera de Quiroz."
+  },
+  {
+   "id": "h-ulloa-llega-1758",
+   "fecha": "1758",
+   "hasta": "1764",
+   "carril": "arriba",
+   "piezas": [
+    "foto-ulloa",
+    "ficha-ulloa",
+    "foto-huancavelica",
+    "mapa",
+    "gota-mercurio"
+   ],
+   "ancla_voz": "Huancavelica, mil setecientos cincuenta y ocho.",
+   "escena": "ESC 0",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 59 y n. 1 (4 de noviembre de 1758)",
+   "nota": "Barra 1758-1764: su gobierno."
+  },
+  {
+   "id": "h-veedores-1760",
+   "fecha": "1760",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "nota-veedores",
+    "reja",
+    "flecha-presos-1760"
+   ],
+   "ancla_voz": "En octubre de mil setecientos sesenta metió presos a los veedores, los encargados de vigilar la mina.",
+   "escena": "ESC 6",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 87 y n. 64"
+  },
+  {
+   "id": "h-amat-1761",
+   "fecha": "1761",
+   "hasta": "1776",
+   "carril": "arriba",
+   "piezas": [
+    "foto-amat",
+    "ficha-amat",
+    "acta-amat",
+    "barra-gobierno-amat"
+   ],
+   "ancla_voz": "Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado.",
+   "escena": "ESC 6",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 87; p. 88; p. 106",
+   "nota": "Barra 1761-1776: su gobierno."
+  },
+  {
+   "id": "h-mesia-1761",
+   "fecha": "1761",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "ficha-aguirre",
+    "ficha-mesia",
+    "flecha-los-suelta"
+   ],
+   "ancla_voz": "A fines de mil setecientos sesenta y uno, un juez de Lima llegó de visita, soltó a los presos y cortó su proceso.",
+   "escena": "ESC 6",
+   "tramo": "t4",
+   "fuente": "Quiroz pp. 87-88"
+  },
+  {
+   "id": "h-carta-panama-1764",
+   "fecha": "1764",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "ficha-panama",
+    "flecha-ultima-carta"
+   ],
+   "ancla_voz": "Le mandó a Amat una última carta, con los delitos que el virrey había dejado sin castigo.",
+   "escena": "ESC 6",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 90 y n. 74 (Panamá, 5 de diciembre de 1764)"
+  },
+  {
+   "id": "h-deja-peru-1764",
+   "fecha": "1764",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "foto-ulloa-sale",
+    "cita-purgatorio"
+   ],
+   "ancla_voz": "En mil setecientos sesenta y cuatro dejó el Perú.",
+   "escena": "ESC 6",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 84; p. 90"
+  },
+  {
+   "id": "h-areche-1777",
+   "fecha": "1777",
+   "hasta": "1780",
+   "carril": "arriba",
+   "piezas": [
+    "silueta-areche",
+    "copia-del-discurso",
+    "pizarra-visitador"
+   ],
+   "ancla_voz": "Desde mil setecientos setenta y siete lo intentó José Antonio de Areche, un visitador: un enviado de Madrid con amplios poderes.",
+   "escena": "ESC 7",
+   "tramo": "t5",
+   "fuente": "Quiroz p. 110; p. 114, n. 132",
+   "nota": "Barra 1777-1780."
+  },
+  {
+   "id": "h-credito-1777",
+   "fecha": "1777",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "pizarra-credito-publico",
+    "pagare"
+   ],
+   "ancla_voz": "La colonia dejó también un crédito público: préstamos con interés que la élite le hacía al tesoro.",
+   "escena": "ESC 10",
+   "tramo": "t5",
+   "fuente": "Quiroz p. 115; p. 119",
+   "nota": "Se enciende en la ESC 10, mirando hacia atrás."
+  },
+  {
+   "id": "h-residencia-amat-1777",
+   "fecha": "1777",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "marca-residencia-amat",
+    "flecha-sentencia-no-consta",
+    "sello-sin-pena-registrada"
+   ],
+   "ancla_voz": "El juicio de residencia de Amat es uno de los más largos que se guardan en los archivos, y el libro no dice cómo terminó.",
+   "escena": "ESC 8",
+   "tramo": "t5",
+   "fuente": "Quiroz p. 106 y n. 108"
+  },
+  {
+   "id": "h-guirior-1780",
+   "fecha": "1780",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "foto-guirior",
+    "sello-absuelto"
+   ],
+   "ancla_voz": "Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción.",
+   "escena": "ESC 8",
+   "tramo": "t5",
+   "fuente": "Quiroz p. 111; p. 112",
+   "nota": "Solo en pantalla."
+  },
+  {
+   "id": "h-rebelion-1780",
+   "fecha": "1780",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "silueta-tupac-amaru",
+    "mapa-tinta-cuzco",
+    "cuatro-pedidos"
+   ],
+   "ancla_voz": "En mil setecientos ochenta estalló una gran rebelión.",
+   "escena": "ESC 7",
+   "tramo": "t5",
+   "fuente": "Quiroz pp. 112-113",
+   "nota": "Sin año de la ejecución: el libro no lo da."
+  },
+  {
+   "id": "h-intendencias-1784",
+   "fecha": "1784",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "nota-intendentes",
+    "flecha-cargo-abolido",
+    "tachado-corregidor-y-reparto"
+   ],
+   "ancla_voz": "En mil setecientos ochenta y cuatro, la Corona abolió dos de las cosas que él pedía: los corregidores y el reparto.",
+   "escena": "ESC 7",
+   "tramo": "t5",
+   "fuente": "Quiroz p. 114"
+  },
+  {
+   "id": "h-recaudacion-1785",
+   "fecha": "1785",
+   "hasta": "1795",
+   "carril": "abajo",
+   "piezas": [
+    "barra-recaudacion"
+   ],
+   "ancla_voz": "Al principio, la recaudación creció.",
+   "escena": "ESC 7",
+   "tramo": "t5",
+   "fuente": "Quiroz p. 114",
+   "nota": "Barra 1785-1795."
+  },
+  {
+   "id": "h-derrumbe-1786",
+   "fecha": "1786",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "foto-huancavelica",
+    "derrumbe-cuatro-cuadros"
+   ],
+   "ancla_voz": "En mil setecientos ochenta y seis, una parte de la mina de Huancavelica se vino abajo.",
+   "escena": "ESC 8",
+   "tramo": "t5",
+   "fuente": "Quiroz p. 118 y n. 142"
+  },
+  {
+   "id": "h-escobedo-1787",
+   "fecha": "1787",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "ficha-escobedo"
+   ],
+   "ancla_voz": "Los reformadores tampoco duraron: Areche se fue impopular, y unos años después llamaron a Madrid a su sucesor.",
+   "escena": "ESC 7",
+   "tramo": "t5",
+   "fuente": "Quiroz p. 116",
+   "nota": "Fecha solo en pantalla."
+  },
+  {
+   "id": "h-minero-1791",
+   "fecha": "1791",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "silueta-viejo-minero",
+    "tarjeta-cita-minero"
+   ],
+   "ancla_voz": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
+   "escena": "ESC 8",
+   "tramo": "t5",
+   "fuente": "Quiroz p. 118, n. 142 (demanda del 9 de marzo de 1791)"
+  },
+  {
+   "id": "h-abolida-1812",
+   "fecha": "1812",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "mostrador-cerrado"
+   ],
+   "ancla_voz": "Esa práctica se abolió recién en mil ochocientos doce.",
+   "escena": "ESC 2",
+   "tramo": "t6",
+   "fuente": "Quiroz p. 72",
+   "nota": "Cierra la barra que empieza en 1633."
+  },
+  {
+   "id": "h-credito-1815",
+   "fecha": "1815",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "marca-credito-reestructurado"
+   ],
+   "ancla_voz": "La república se quedó con él.",
+   "escena": "ESC 10",
+   "tramo": "t6",
+   "fuente": "Quiroz p. 119",
+   "nota": "Fecha solo en pantalla."
+  },
+  {
+   "id": "h-pezuela-1821",
+   "fecha": "1821",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "foto-pezuela",
+    "ficha-la-serna",
+    "flecha-lo-depone",
+    "sello-depuesto"
+   ],
+   "ancla_voz": "En mil ochocientos veintiuno, el virrey Pezuela fue depuesto, según Quiroz, «por sus claras falencias, defectos militares y venalidad».",
+   "escena": "ESC 10",
+   "tramo": "t6",
+   "fuente": "Quiroz p. 121; p. 123; p. 124",
+   "nota": "Su gobierno, 1816-1821, va como barra apagada que se enciende aquí."
+  },
+  {
+   "id": "h-prestamo-1822",
+   "fecha": "1822",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "linea-lima-londres",
+    "tira-1822",
+    "tarjeta-proximo"
+   ],
+   "ancla_voz": "Para entonces, el Perú ya le debía plata a Londres.",
+   "escena": "ESC 10",
+   "tramo": "t6",
+   "fuente": "Quiroz pp. 136-139",
+   "nota": "No se explica: es el gancho del Ep. 2."
+  },
+  {
+   "id": "h-noticias-1826",
+   "fecha": "1826",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "libro-noticias-secretas",
+    "linea-1749-1826"
+   ],
+   "ancla_voz": "El informe secreto de Ulloa y Juan se publicó recién en mil ochocientos veintiséis, en Londres.",
+   "escena": "ESC 10",
+   "tramo": "t6",
+   "fuente": "Quiroz p. 61 y n. 3"
+  },
+  {
+   "id": "h-alasta-preso",
+   "fecha": "[VERIFICAR]",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "silueta-alasta",
+    "reja",
+    "flecha-preso-en-venganza",
+    "sello-preso"
+   ],
+   "ancla_voz": "En venganza, Amat metió preso a Juan de Alasta, su fiador, el que respondía por Ulloa con sus bienes.",
+   "escena": "ESC 6",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 90",
+   "nota": "[VERIFICAR] año: después de la carta de diciembre de 1764; el guion v3 cita a Amat ante el Consejo en 1765. Cuelga a la derecha de 1764, sin año."
+  },
+  {
+   "id": "h-empleados-presos",
+   "fecha": "[VERIFICAR]",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "nota-tres-empleados",
+    "sello-presos-y-sin-bienes"
+   ],
+   "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
+   "escena": "ESC 8",
+   "tramo": "t5",
+   "fuente": "Quiroz p. 118, n. 142",
+   "nota": "[VERIFICAR] año: la nota cita una demanda de 1791 sobre la gestión del intendente Márquez de la Plata; no da el año de la prisión. Sin marca de año."
+  },
+  {
+   "id": "h-pina-britanicos",
+   "fecha": "[VERIFICAR]",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "playa-de-noche",
+    "lancha",
+    "buque-britanico"
+   ],
+   "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora en barcos de guerra británicos.",
+   "escena": "ESC 10",
+   "tramo": "t6",
+   "fuente": "Quiroz p. 141; p. 129, n. 2 (edicto de La Serna, 9 de marzo de 1824)",
+   "nota": "[VERIFICAR] fecha del hito: el libro dice «después de la independencia» y cita un despacho de 1825 (p. 141, n. 33). Propuesta: colgarlo de 1824-1825, con la fecha del edicto, sin año exacto en el rótulo."
+  },
+  {
+   "id": "h-residencia-ulloa",
+   "fecha": "[VERIFICAR]",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "ficha-holgado",
+    "expediente-residencia-ulloa"
+   ],
+   "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
+   "escena": "ESC 6",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 88",
+   "nota": "[VERIFICAR] El libro no da el año en las citas que tenemos: va entre 1761 y 1764, sin marca de año en el riel."
+  },
+  {
+   "id": "h-soborno-negado",
+   "fecha": "[VERIFICAR]",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "sobre-cerrado",
+    "flecha-soborno-negado",
+    "amat-furioso",
+    "amat-mano-extendida"
+   ],
+   "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
+   "escena": "ESC 6",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 88 y n. 68 (según Ulloa)",
+   "nota": "[VERIFICAR] Sin año en las citas: entre 1761 y 1764, sin marca de año."
+  }
+ ]
+}
