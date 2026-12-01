@@ -147,6 +147,11 @@ Para mantener la consistencia: primero una **hoja de personaje** de cada uno (fr
 expresiones: tranquilo, robando, sorprendido) en Higgsfield; después, todas las escenas usan esa hoja como
 referencia. Hacen cosas, reaccionan y dan dinamismo: no son decoración.
 
+**Ajustes de Gerson sobre la primera hoja (2026-12-01):** el ojo del gato es **ocre**, no amarillo; el cuervo
+tiene mirada de **vivo**, no de malo (sin ceño); y los rojos apagados de las piezas del corcho (lacre,
+chinche, margen de las cartulinas) van **marrones**, para no competir con el rojo del corrector. El fondo rojo
+de la sorpresa del gato se queda.
+
 **Reglas.**
 
 - Aparecen en los respiros y en las transiciones, nunca encima de una víctima ni de un dato de sufrimiento.
