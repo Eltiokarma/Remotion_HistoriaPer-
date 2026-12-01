@@ -1908,6 +1908,38 @@
         "maquina": null
       },
       "nota": "El Ep. 4 no tiene imágenes en R2: sus 10 imágenes de Higgsfield del inventario (unos 20 créditos) no se han generado y esperan el visto bueno de Gerson."
+    },
+    {
+      "id": "serie-publicacion-prologo-ep1",
+      "fase": "e1",
+      "titulo": "Prólogo y Ep. 1: lo no visual para publicar en YouTube",
+      "entregable": "Subtítulos .srt generados desde la voz (script reutilizable), hoja de publicación por video (títulos A/B, descripción con capítulos y fuentes, lista, pantalla final, cuestionario de IA), validador que cuenta todos los [VERIFICAR] y fuentes.md del Prólogo al día.",
+      "estado": "hecho",
+      "depende_de": [
+        "serie-auditoria-youtube-publicados"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/scripts/subtitulos.py",
+        "historia/scripts/validar.ts",
+        "historia/videos/001-el-hombre/subtitulos.es.srt",
+        "historia/videos/001-el-hombre/publicacion.md",
+        "historia/videos/001-el-hombre/fuentes.md",
+        "historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt",
+        "historia/videos/005-la-plata-y-el-mercurio/publicacion.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "validar --final: Prólogo, 1 error (2 [VERIFICAR] de licencias de herramientas: Suno y ElevenLabs); Ep. 1, 1 error (18 [VERIFICAR]: 12 marcas y 6 renglones de «Pendientes»). Medallón de Quiroz: decisión de Gerson del 2026-12-01 (se publica sin permiso del fotógrafo; si hay reclamo, silueta); la URL de la foto no está en el repo. Siguen: «Ni una…» del Prólogo, música definitiva, revisión de subtítulos y capítulos sobre el MP4, ficha de Quiroz y cola de s10 del Ep. 1."
     }
   ]
 }

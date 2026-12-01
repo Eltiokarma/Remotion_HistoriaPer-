@@ -1,0 +1,148 @@
+# Publicación en YouTube · Ep. 1 «La plata y el mercurio» (A1, 12:05)
+
+Hoja de subida del Ep. 1, preparada el 1 de diciembre de 2026 a partir de
+`auditoria_youtube_2026-12-01.md`. Todo lo que va al público tiene su fuente en `fuentes.md`; lo que
+depende de YouTube se reconfirma en Studio el día de la subida, porque las funciones cambian.
+
+**Antes de subir, siguen abiertos tres frentes.** `validar.ts --final` cuenta 18 `[VERIFICAR]` en
+`fuentes.md`: 12 marcas en las tablas y 6 renglones de la lista «Pendientes». Ninguno sale hoy en
+pantalla, porque las personas van en silueta y los documentos son reconstrucciones propias, pero
+Gerson tiene que resolverlos o declararlos fuera de este corte. Los otros dos frentes son de
+pantalla y no se tocan aquí: la ficha que presenta a Quiroz en su primera mención (1:31) y una cola
+más larga en s10 para la pantalla final (auditoría, §1). La música es provisional.
+
+## Título
+
+| Uso | Título | Por qué |
+|---|---|---|
+| **Recomendado** (variante 1 de la prueba A/B) | Llegó a limpiar la mina del rey y terminó acusado | Promete una historia con giro, que el gancho plantea en 47 s y la ESC 6 resuelve (6:13–7:42) |
+| **Alternativo** (variante 2 de la prueba A/B) | Cómo funcionaba la corrupción en el Virreinato del Perú | Promete el mecanismo, que el video cumple de punta a punta; sirve a quien busca |
+| Si el canal no tiene pruebas A/B o tiene pocas impresiones | Llegó a limpiar la mina del rey y terminó acusado | El gancho ya cumple esa promesa en sus primeros 47 s |
+
+Si cabe, el recomendado puede llevar «(Perú, 1758)» al final. La prueba se gana por tiempo de
+reproducción y puede terminar sin ganador. Predicción anotada en la auditoría: la variante 1 gana en
+Inicio y en Sugeridos, y la 2 en Búsqueda.
+
+## Descripción
+
+Lista para copiar. Los capítulos salen de los tiempos de la voz (ver abajo) y se comprueban sobre el
+MP4 final antes de pegarlos.
+
+```text
+En 1758, Antonio de Ulloa llegó a gobernar Huancavelica, la única mina importante de mercurio de América, e intentó limpiarla.
+En menos de seis años, el acusado era él. Este episodio explica por qué: cómo funcionaba la corrupción en el Virreinato del Perú.
+
+«La plata y el mercurio» es el episodio 1 de la serie «Historia de la corrupción en el Perú», a partir del libro de Alfonso W. Quiroz (IEP / IDL, 2013), un historiador limeño que calculó cuánto le costó la corrupción al país desde la colonia.
+
+El episodio recorre los cargos que se compraban, los corregidores que exprimían a los indios, los jueces que se dejaban sobornar y el mercurio del rey que los mineros vendían por su cuenta. Al final está la cuenta de Quiroz: según la década, entre 1750 y 1820 la corrupción costó el equivalente a entre 3 y 6 de cada 10 pesos que gastaba el virreinato, una estimación que él mismo llamó provisional y conservadora.
+
+0:00 Huancavelica, 1758
+0:54 El informe secreto
+1:39 Cargos en venta
+2:44 El virrey que llegó endeudado
+3:48 Lo que se sacaba desde abajo
+5:08 La mina del rey
+6:13 Ulloa contra la red
+7:43 La rebelión y la reforma
+9:04 Juicios que no castigaban
+9:57 La cuenta de la colonia
+11:01 Lo que hereda la república
+
+FUENTES
+- Alfonso W. Quiroz, «Historia de la corrupción en el Perú», traducción de Javier Flores Espinoza. Lima: IEP / IDL, 2013. Capítulo 1, «El fracaso de las reformas coloniales, 1750-1820», pp. 59–127 (Ulloa en Huancavelica, pp. 59–60 y 83–90; cuadros 1.1 y 1.2, pp. 124–125); introducción, p. 43; apéndice, cuadro A.7, p. 551.
+- Jorge Juan y Antonio de Ulloa, «Discurso» de 1749, publicado en Londres en 1826 como «Noticias secretas de América». Citado según Quiroz, pp. 61–72.
+- Felipe Guamán Poma de Ayala, «Nueva corónica y buen gobierno» (hacia 1615), Biblioteca Real de Copenhague, GkS 2232 4º. Citado según Quiroz, pp. 77–79 y 112.
+
+Lo que va como «según Ulloa» es la versión de Ulloa, recogida por Quiroz. La comparación con el sueldo de los trabajadores de la mina es un cálculo nuestro, y la voz lo dice así: 2 000 000 de pesos entre 200 pesos al año dan 10 000 sueldos (Quiroz, pp. 85 y 125).
+
+Anterior: el Prólogo, sobre Alfonso W. Quiroz [enlace al publicar].
+
+CÓMO ESTÁ HECHO
+Guion e investigación propios, a partir de las fuentes de arriba.
+Narración: voz sintética de ElevenLabs, clonada de la voz de Gerson, autor del canal, con su permiso.
+Imágenes: ilustraciones generadas con IA (Higgsfield y ChatGPT) a partir de referencias. Los personajes históricos van en silueta, sin rostros inventados, y ninguna imagen es un documento de archivo: los títulos y las fechas los escribe el programa de animación.
+Música provisional: pistas de la biblioteca del canal, compuestas en código o generadas por Gerson con Suno.
+Animación y montaje: Remotion.
+```
+
+### De dónde salen los capítulos
+
+Cada capítulo empieza donde empieza su escena, tal como la arma Remotion
+(`src/direction/timing.ts`): la escena dura su voz (MP3 medido con ffprobe) más `cola_s` de
+`escenas.json`, redondeada a cuadros enteros de 30 fps. Los tiempos se redondean al segundo más
+cercano. El video dura 725,5 s (12:05), lo mismo que da el validador.
+
+| Capítulo | Escena | Empieza la escena | Primera frase de la voz |
+|---|---|---|---|
+| Huancavelica, 1758 | s00 | 0:00,0 | 0:00,3 |
+| El informe secreto | s01 | 0:54,1 | 0:54,4 |
+| Cargos en venta | s02 | 1:38,7 | 1:39,0 |
+| El virrey que llegó endeudado | s03 | 2:43,8 | 2:44,1 |
+| Lo que se sacaba desde abajo | s04 | 3:47,5 | 3:47,8 |
+| La mina del rey | s05 | 5:08,2 | 5:08,5 |
+| Ulloa contra la red | s06 | 6:13,3 | 6:13,6 |
+| La rebelión y la reforma | s07 | 7:42,9 | 7:43,2 |
+| Juicios que no castigaban | s08 | 9:03,9 | 9:04,2 |
+| La cuenta de la colonia | s09 | 9:57,0 | 9:57,3 |
+| Lo que hereda la república | s10 | 11:01,0 | 11:01,3 |
+
+El capítulo más corto es «El informe secreto», de 45 s; todos pasan los 10 s que pide YouTube.
+
+### Lo que dice la descripción y dónde está
+
+| Dato | Fuente |
+|---|---|
+| Ulloa llega en noviembre de 1758; Huancavelica, la única mina importante de mercurio de América | `fuentes.md`, ESC 0 (Q, pp. 59–60) |
+| «En menos de seis años, el acusado era él» | `fuentes.md`, ESC 0: lo acusa la averiguación de Holgado, después de fines de 1761, y deja el Perú en 1764 (Q, pp. 84 y 88); el plazo lo calculamos nosotros |
+| Cargos comprados, corregidores, jueces sobornados en las residencias, mercurio vendido por los mineros | `fuentes.md`, ESC 2, 4 y 5 (Q, pp. 67–72, 86 y 92–95) |
+| Entre 3 y 6 de cada 10 pesos del gasto, «provisional» y «conservador» | `fuentes.md`, ESC 9: cuadro 1.2, columna V (28 % a 59 %), p. 125; la cautela, p. 122. El redondeo a «3 y 6 de cada 10» es nuestro y ya lo dice la voz |
+| Quiroz, historiador limeño | `../001-el-hombre/fuentes.md` (Contreras, *Economía*, 2013, p. 212) |
+
+## Lista de reproducción de la serie
+
+La misma lista del Prólogo, «Historia de la corrupción en el Perú» (ver
+`../001-el-hombre/publicacion.md`), con este episodio después del Prólogo. Si el Ep. 1 sale con un
+título distinto de «La plata y el mercurio», ese nombre queda en la primera línea del cuerpo de la
+descripción, para que lo encuentre quien vio el anuncio del Prólogo.
+
+## Pantalla final
+
+La voz dice «Próximo episodio: Saqueo patriota» a las 11:58,7 y el video termina a las 12:05,5: quedan
+unos 7 s con la tarjeta. Alcanza para el mínimo de 5 s de los elementos de pantalla final, aunque justo.
+
+- **El Ep. 2 no tiene voz ni animatic, así que no se enlaza.** Va un elemento de **lista de
+  reproducción** con la lista de la serie, más el botón de suscripción.
+- Un segundo elemento puede ser el **video del Prólogo**, que ya existirá y presenta a Quiroz a quien
+  llegó por búsqueda.
+- Cuando el Ep. 2 esté publicado, el elemento de lista se cambia por el video del Ep. 2.
+
+## Subtítulos
+
+`subtitulos.es.srt`, generado con `python3 -I historia/scripts/subtitulos.py 005-la-plata-y-el-mercurio`:
+199 bloques, el texto idéntico a la narración, líneas de 42 caracteres o menos y bloques de 1 a 4,9 s.
+Los nombres que los subtítulos automáticos estropearían (Castelldosrius, Condorcanqui, Huancavelica,
+Areche, Alasta) salen escritos como en `glosario.txt`. Se sube como pista propia en español y, como
+los cortes dentro de una frase son estimados, se revisa antes contra el MP4 final (CLAUDE.md §10).
+
+## Cuestionario de uso de IA
+
+**Se marca que el video tiene contenido sintético realista, por la voz.** La narración es un clon de
+la voz de Gerson: suena como una persona real que dice frases que no grabó con su boca. YouTube pide
+declarar lo sintético que parece real, y la voz es lo único del video que lo parece. Si el cuestionario
+pregunta el tipo, se elige el de voz o audio generado; la redacción exacta de la casilla se confirma en
+Studio el día de la subida.
+
+Las imágenes no entran en la declaración: son ilustraciones estilizadas, las personas van en silueta
+y ningún papel se presenta como documento de archivo. Declarar no limita la audiencia ni la
+monetización; omitirlo deja que YouTube ponga la etiqueta por su cuenta.
+
+## Lista de la subida
+
+1. Resolver o declarar fuera del corte los 18 `[VERIFICAR]` de `fuentes.md` (decide Gerson).
+2. La ficha de Quiroz a la 1:31 y la cola de s10, si Gerson las aprueba (son cambios de pantalla).
+3. Revisar `subtitulos.es.srt` y los capítulos contra el MP4 final.
+4. Título y miniatura de cada variante; prueba A/B si el canal la tiene.
+5. Pegar la descripción, con el enlace al Prólogo, y sumar el video a la lista de la serie.
+6. Pantalla final con la lista y el Prólogo.
+7. Cuestionario de IA: voz sintética realista.
+8. Si el canal monetiza: pausas para anuncios en 2:42–2:44 y 6:11–6:13, nunca entre 6:13 y 7:42 (auditoría, §3).

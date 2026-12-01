@@ -28,6 +28,46 @@ const pedidos = args.filter((a) => !a.startsWith('--'));
 const tinta = (codigo: number) => (t: string) => (process.stdout.isTTY ? `\x1b[${codigo}m${t}\x1b[0m` : t);
 const [rojo, amarillo, verde, negrita] = [31, 33, 32, 1].map(tinta);
 
+/**
+ * Los [VERIFICAR] abiertos de un fuentes.md, uno por marca: también los que van entre comillas
+ * invertidas dentro de una tabla y los que siguen con texto («[VERIFICAR antes de publicar…]»).
+ * Bajo un título con la marca (`## Pendientes [VERIFICAR]`), cada renglón de la lista cuenta como un
+ * pendiente (salvo los tachados con ~~…~~); el título no. No cuenta la leyenda que explica la marca (una línea
+ * fuera de tabla que dice que la marca «hace fallar» el validador, que es una «duda abierta», «lo que
+ * falta confirmar» o «mientras diga»). Una marca es de licencia de herramienta si su línea habla de
+ * los términos de Suno, ElevenLabs, OpenAI/ChatGPT o Higgsfield (se mira la celda o la oración de la marca).
+ */
+const LEYENDA = /hace fallar|duda abierta|es lo que falta|mientras diga/i;
+const HERRAMIENTA = /\b(suno|elevenlabs|openai|chatgpt|higgsfield)\b|términos vigentes|condiciones de uso/i;
+function verificarPendientes(md: string): { linea: number; texto: string; herramienta: boolean }[] {
+  const out: { linea: number; texto: string; herramienta: boolean }[] = [];
+  let enPendientes = false;
+  md.split('\n').forEach((l, i) => {
+    if (/^\s*#/.test(l)) {
+      enPendientes = l.includes('[VERIFICAR');
+      return;
+    }
+    const tabla = l.trimStart().startsWith('|');
+    if (!tabla && LEYENDA.test(l)) return;
+    const item = /^\s*(?:[-*]|\d+\.)\s+(.*)$/.exec(l);
+    if (enPendientes && item && !l.includes('[VERIFICAR') && !item[1].startsWith('~~')) {
+      const contexto = item[1].trim();
+      out.push({ linea: i + 1, texto: `(lista de pendientes) ${contexto.length > 90 ? `${contexto.slice(0, 87)}…` : contexto}`, herramienta: HERRAMIENTA.test(contexto) });
+      return;
+    }
+    for (const m of l.matchAll(/\[VERIFICAR/g)) {
+      const at = m.index ?? 0;
+      // el contexto: la celda de la tabla donde está la marca, o la oración que la contiene
+      const fin = l.indexOf(tabla ? '|' : '. ', at);
+      const ini = tabla ? l.lastIndexOf('|', at) + 1 : l.lastIndexOf('. ', at) + 1;
+      const contexto = l.slice(ini, fin === -1 ? undefined : fin + (tabla ? 0 : 1)).replace(/\s+/g, ' ').trim();
+      const texto = contexto.length > 110 ? `${contexto.slice(0, 107)}…` : contexto;
+      out.push({ linea: i + 1, texto, herramienta: HERRAMIENTA.test(contexto) });
+    }
+  });
+  return out;
+}
+
 function revisar(carpeta: string): { errores: number; avisos: number } {
   const errores: string[] = [];
   const avisos: string[] = [];
@@ -160,9 +200,14 @@ function revisar(carpeta: string): { errores: number; avisos: number } {
   const fuentes = path.join(VIDEOS, carpeta, 'fuentes.md');
   if (!existsSync(fuentes)) errores.push('falta fuentes.md');
   else {
-    // lo que va entre comillas invertidas es la explicación de la marca, no un dato pendiente
-    const pendientes = (readFileSync(fuentes, 'utf8').replace(/`[^`\n]*`/g, '').match(/\[VERIFICAR\]/g) ?? []).length;
-    if (pendientes) (final ? errores : avisos).push(`fuentes.md tiene ${pendientes} [VERIFICAR] pendiente(s)`);
+    const pendientes = verificarPendientes(readFileSync(fuentes, 'utf8'));
+    if (pendientes.length) {
+      const deHerramienta = pendientes.filter((p) => p.herramienta).length;
+      const detalle = pendientes.map((p) => `\n      l. ${p.linea}${p.herramienta ? ' (licencia de herramienta)' : ''}: ${p.texto}`).join('');
+      (final ? errores : avisos).push(
+        `fuentes.md tiene ${pendientes.length} [VERIFICAR] pendiente(s): ${pendientes.length - deHerramienta} de datos, imágenes o permisos y ${deHerramienta} de licencias de herramientas${detalle}`,
+      );
+    }
   }
   if (!existsSync(path.join(VIDEOS, carpeta, 'glosario.txt'))) avisos.push('falta glosario.txt (nombres propios para los subtítulos)');
 
