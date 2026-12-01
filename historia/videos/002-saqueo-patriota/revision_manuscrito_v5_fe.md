@@ -75,7 +75,7 @@ La tabla completa, con el diseño de cada bandera, está en `planos_v5.md`, secc
 
 - **Perú:** cuatro banderas en cinco años. 21 de octubre de 1820, en cuatro campos por diagonales, blancos y encarnados, con el sol sobre sierras; 15 de marzo de 1822, franja blanca horizontal entre dos encarnadas, con sol; mediados de 1822, tres franjas verticales con sol; 25 de febrero de 1825, verticales con el escudo, y la mercante sin escudo.
 - **España:** la roja y amarilla de 1785 con escudo para la guerra; desde 1793 también en castillos de la costa (vale para el Real Felipe).
-- **Reino Unido:** mercantes, pabellón rojo. De guerra, rojo, blanco o azul según la escuadra, hasta 1864: **cuál llevaban en el Pacífico sigue abierto**, y por eso el plano 6.2 pide el pabellón recogido o de canto.
+- **Reino Unido:** mercantes, pabellón rojo. De guerra, rojo, blanco o azul según la escuadra, hasta 1864: **cuál llevaban en el Pacífico sigue abierto**, y por eso la tabla de banderas pide dibujarlo recogido o de canto.
 - **Chile:** la estrella solitaria, de octubre de 1817. Abierto si la escuadra de la expedición llevaba esa.
 - **Francia:** blanca hasta 1830. **Estados Unidos:** 24 estrellas desde julio de 1822.
 - **La City hacia 1822–1825:** el puente viejo de piedra, sin casas (el nuevo se abre en 1831); San Pablo; el Royal Exchange de 1669 (se quema en 1838). Sin torre del reloj (1859), sin Tower Bridge (1894), sin ferrocarril. **Abierto:** los bonos extranjeros no se negociaban en el Royal Exchange sino en la bolsa de Capel Court; el plano 5.6 queda rotulado `LA CITY DE LONDRES, 1825` hasta tener fuente de esa sala y de la lista de precios.
@@ -107,7 +107,7 @@ Las ESC 5 y 7 no se tocan: conservan su toma, y un recorte ahí obliga a regraba
 
 4. **Ep. 1, el quinto.** Su guion v4 dice «De cada cinco partes, una era para el rey» para el siglo XVIII. Según Brown, en el Perú eso vale hasta 1736; después, la plata pagaba el diezmo. Hay que cotejarlo con Q, p. 92, antes de grabar ese episodio. No se tocó.
 5. **El precio al público.** Un artículo que no se pudo abrir (Mathew, 1970) dice que los bonos de 1822 salieron al público a 88 y que el millón doscientas mil se colocó en dos partes (1822 y 1824). No contradice a Quiroz, pero conviene leerlo antes de afirmar algo más sobre el precio del bono.
-6. `pendientes_reparto_v5.md` (n.º 5) todavía dice «30 hitos»: ahora son 20. `revision_manuscrito_v5.md` no se editó: es el acta del autor.
+6. `pendientes_reparto_v5.md` («Fechas para el riel») todavía dice «30 hitos»: ahora son 20. `revision_manuscrito_v5.md` no se editó: es el acta del autor.
 
 **Para el paso de código** (sin cambio): lo que lista el autor en su sección 6.
 
@@ -115,8 +115,8 @@ Las ESC 5 y 7 no se tocan: conservan su toma, y un recorte ahí obliga a regraba
 
 | Archivo | Qué cambió |
 |---|---|
-| `guion-v5.md` | Siete frases de voz (ESC 1, 4 y 6; la del impuesto se partió en dos), cuatro tiras, los pasos de imagen del bono y del contrabando, el panorama de Londres, once filas de las tablas «Línea», los párrafos «Fuente» de las ESC 1, 4, 6, 7 y 9, y el conteo de palabras (2565). Ya no queda ningún `<!-- VERIFICAR -->` en la voz |
-| `linea.json` | Diez `verificar` cerrados, cuatro fechas afinadas, un ancla nueva, dos piezas renombradas, fuentes con página |
+| `guion-v5.md` | Siete frases de voz (ESC 1, 4 y 6; la del impuesto se partió en dos), cuatro tiras, los pasos de imagen del bono y del contrabando, el panorama de Londres, las filas afectadas de las tablas «Línea», los párrafos «Fuente» de las ESC 1, 4, 6, 7 y 9, y el conteo de palabras (2565). Ya no queda ningún `<!-- VERIFICAR -->` en la voz |
+| `linea.json` | Diez `verificar` cerrados, tres fechas afinadas, un ancla nueva, dos piezas renombradas, fuentes con página |
 | `tomas_v5.md` | Las seis frases cambiadas; la ESC 6 pasa a 20 frases (9 nuevas o cambiadas); 2565 palabras, 960 en frases nuevas; la advertencia sobre las fechas, levantada |
 | `planos_v5.md` | Planos 1.3, 4.6, 6.4 y 6.5; cuidados de N16, N17 y N19; la tabla de banderas, con diseño cotejado y lo que sigue abierto |
 | `fuentes.md` | Sección nueva, «Pasada de fe del guion v5»: Markham con sus páginas, el diccionario entrada por entrada, las tres inferencias con su cuenta, banderas y Londres con URL; y el estado de la tabla del marco |
