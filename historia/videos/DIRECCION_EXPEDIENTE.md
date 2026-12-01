@@ -284,3 +284,38 @@ Gerson aprobó las muestras del laboratorio (`laboratorio/muestras/18-expediente
 - **Cadena de oro y lentes** como caricatura, solo con la responsabilidad respaldada por la fuente.
 - **Corcho más liso u oscuro** detrás de la zona de lectura.
 - **Pupilas del cuervo más chicas** (mirada de vivo).
+
+## 14. Decisiones de Gerson sobre los manuscritos (2026-12-01)
+
+**Para toda la serie**
+
+- **Mascotas, más presentes** (A1–A3): más apariciones por episodio y más reacciones, con más animación cuadro a
+  cuadro del gato y del cuervo. Pueden reaccionar a lo triste con un gesto tierno y también potenciar otras
+  emociones del guion, y aparecen **en el corcho** (posados en una chinche, tirando de un hilo), asociados a todo el
+  documental. **Se cuida el tono**: cada aparición declara si mantiene la coherencia, potencia una emoción o relaja la
+  escena. Antes de fijar cuántas, Gerson ve un ejemplo de unos 15 s recortado de un video ya hecho.
+- **La sorpresa del gato** puede ir sobre un fondo plano de la paleta del proyecto (negro, verde u ocre), no solo rojo.
+- **Todo texto en pantalla pasa por el escribano** (`escribidor-escribano`): preguntas, rótulos, fichas, actas,
+  sellos. Tienen que entenderse.
+- **Cadena de oro y lentes oscuros a todos los que robaron mucho**, con la responsabilidad respaldada por la fuente.
+  La exageración crece con el monto: a más robo, cadenas más grandes y hasta dos pares de lentes.
+- **Actas que no se cierran en un episodio** llevan el sello **CONTINÚA** y siguen en el siguiente.
+- **Duración**: más de 10 minutos está bien; el máximo, unos 20.
+- **Quiroz**: a veces se dice su nombre y apellido completos, y se muestra su foto (el medallón), para que la gente
+  sepa que es el autor y no olvide su cara.
+- **RECREACIÓN**: las cartas y documentos generados con IA que llevan texto real encima llevan ese rótulo.
+
+**Por episodio**
+
+- Ep. 1: entra el derrumbe de 1786 con el viejo minero, con animación o recursos de Higgsfield (B3); la sorpresa del
+  gato en el gancho (B4); cadena y lentes sobre la silueta de Castelldosrius (B5); Ulloa con acta completa, con todo lo
+  que diga la literatura (B6); unos 14:34 (B7). Pendientes de explicación: B1 (regrabar s00) y B2 (Amat en la voz).
+- Ep. 2: hilo crudo para lo que viene del episodio anterior (C1); entra la relación del crédito público (C2); la
+  acusación a Riva-Agüero va **con flecha** (C3); el Ep. 2 se ajusta a lo que cambie en el corcho del Ep. 1 (C5);
+  ~13:15 (C6). Pendiente de explicación: C4.
+- Ep. 3: la escena 1 abre con la paradoja y el episodio queda en cuatro secciones, pasadas por el escribano (D1); entran
+  el párrafo de Torrico y «Lo sabemos por el propio Elías» (D2); las actas de Novoa, Torrico y Echenique, si no se
+  completan, llevan **CONTINÚA** (D3, D4); la frase de los trabajadores se queda (D6); ~12:20 (D7).
+- Ep. 4: Elías **ASCENDIDO** (E1); la sorpresa del gato después del pico, sobre fondo de la paleta (E2); la tarjeta
+  final anuncia el episodio siguiente, que hay que fijar (E3); «José» o «Joseph» Hegan se investiga, aunque suenan
+  igual (E4); ~12:04 (E5).
