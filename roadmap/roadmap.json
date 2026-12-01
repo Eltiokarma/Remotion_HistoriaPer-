@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -1833,6 +1833,81 @@
         "maquina": null
       },
       "nota": "513 páginas del PDF original (104–616); texto del libro impreso 105–615. Conversión automática revisada con controles de continuidad y tablas; ilustraciones referenciadas, no incrustadas. La extracción no implica revisión histórica de todo el contenido."
+    },
+    {
+      "id": "serie-auditoria-youtube-publicados",
+      "fase": "e1",
+      "titulo": "Auditoría YouTube del Prólogo (P6) y del Ep. 1 (A1): títulos y completitud",
+      "entregable": "Una auditoría por video: qué falta para publicar, 10 títulos y 3 finalistas, gancho, caídas predichas, borrador de descripción.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/auditoria_youtube_2026-12-01.md",
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_youtube_2026-12-01.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Skill experto-youtube. Prólogo: validar --final da verde pero quedan 3 [VERIFICAR] que no detecta (Suno, ElevenLabs, permiso de la foto del medallón). Ep. 1: 13 [VERIFICAR] reales; Quiroz nunca se presenta. Ninguno tiene título, miniatura, descripción ni subtítulos."
+    },
+    {
+      "id": "serie-auditoria-youtube-guiones-ep2-4",
+      "fase": "e2",
+      "titulo": "Auditoría YouTube de los guiones del Ep. 2, Ep. 3 y Ep. 4",
+      "entregable": "Una auditoría por guion: idea, gancho, caídas predichas, conceptos sin presentar, duración, títulos y rigor visible.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/auditoria_youtube_guion_2026-12-01.md",
+        "historia/videos/003-la-deuda-defraudada/auditoria_youtube_guion_2026-12-01.md",
+        "historia/videos/004-el-lavado/auditoria_youtube_guion_2026-12-01.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Sin reescribir guiones. Ep. 2: la pregunta queda respondida a las 6:03 y no hay otra para la segunda mitad. Ep. 3: la paradoja del gancho no se responde en voz. Ep. 4: no se sostiene sin el Ep. 3."
+    },
+    {
+      "id": "serie-recursos-r2-ep3-ep4",
+      "fase": "e2",
+      "titulo": "Bajar de R2 los recursos gráficos (Ep. 3 y Ep. 4)",
+      "entregable": "Las 136 imágenes del manifiesto en disco (64 del Ep. 3).",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/recursos/manifiesto.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "El Ep. 4 no tiene imágenes en R2: sus 10 imágenes de Higgsfield del inventario (unos 20 créditos) no se han generado y esperan el visto bueno de Gerson."
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-11-30**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-11-30**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **36** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **39** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -86,11 +86,14 @@ gantt
   Animatic del Prólogo (guion v2) sobre la voz eleven_v4 11 escenas, rótulos de §5, auditoría P1 → P2 :done, e1animaticprologov2, 2026-11-29, 1d
   Prólogo P5 el mundo ilustrado y vivo (Higgsfield por capas, profundidad, regla de tiempo, regresión en tinta, tipografía auditada) :done, e1animaticprologop5, 2026-11-29, 1d
   Ep. 1 · La plata y el mercurio voz eleven_v4 y animatic A1 con la Mesa, siguiendo LECCIONES_ANIMATIC :done, e1banimaticep1a1, 2026-11-29, 2d
+  Auditoría YouTube del Prólogo (P6) y del Ep. 1 (A1) títulos y completitud :done, serieauditoriayoutubepublicados, 2026-12-01, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
   Estructura escena por escena del arco de presentación (final del 0·1, 0·2, 0·3 partido en dos, ¿se puede medir?), con expedientes de fuentes y acta del Escribano :done, e2arcoestructura, 2026-11-21, 1d
   Animatic del Ep. 3 (guion v2) con el material de la galería y VectorCraft voz eleven_v4, pieza Mesa, 7 imágenes de Higgsfield :done, e2animaticep3v2, 2026-11-29, 1d
+  Auditoría YouTube de los guiones del Ep. 2, Ep. 3 y Ep. 4 :done, serieauditoriayoutubeguionesep24, 2026-12-01, 1d
+  Bajar de R2 los recursos gráficos (Ep. 3 y Ep. 4) :done, serierecursosr2ep3ep4, 2026-12-01, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -443,6 +446,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-11-29 → 2026-11-30
   - Tiempo: H ¿? · A ¿? · R 1157 s en contenedor · tokens ¿?
   - Evidencia: [videos/LECCIONES_ANIMATIC.md](historia/videos/LECCIONES_ANIMATIC.md) · [005-la-plata-y-el-mercurio/animatic_construir.py](historia/videos/005-la-plata-y-el-mercurio/animatic_construir.py) · [005-la-plata-y-el-mercurio/fuentes.md](historia/videos/005-la-plata-y-el-mercurio/fuentes.md)
+- [x] **Auditoría YouTube del Prólogo (P6) y del Ep. 1 (A1): títulos y completitud** `serie-auditoria-youtube-publicados` — ✅ hecho
+  - Entregable: Una auditoría por video: qué falta para publicar, 10 títulos y 3 finalistas, gancho, caídas predichas, borrador de descripción.
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Skill experto-youtube. Prólogo: validar --final da verde pero quedan 3 [VERIFICAR] que no detecta (Suno, ElevenLabs, permiso de la foto del medallón). Ep. 1: 13 [VERIFICAR] reales; Quiroz nunca se presenta. Ninguno tiene título, miniatura, descripción ni subtítulos.
+  - Evidencia: [001-el-hombre/auditoria_youtube_2026-12-01.md](historia/videos/001-el-hombre/auditoria_youtube_2026-12-01.md) · [005-la-plata-y-el-mercurio/auditoria_youtube_2026-12-01.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_youtube_2026-12-01.md)
 
 ### Episodio 0·3 · La deuda defraudada
 
@@ -534,6 +543,18 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-11-29
   - Tiempo: H ¿? · A ¿? · R 645 s en contenedor · tokens ¿?
   - Evidencia: [003-la-deuda-defraudada/escenas.json](historia/videos/003-la-deuda-defraudada/escenas.json) · [diseno/animatic-ep3-INFORME.md](historia/videos/003-la-deuda-defraudada/diseno/animatic-ep3-INFORME.md) · [003-la-deuda-defraudada/animatic_construir.py](historia/videos/003-la-deuda-defraudada/animatic_construir.py) · [Mesa/Escena.tsx](historia/src/escenas/Mesa/Escena.tsx)
+- [x] **Auditoría YouTube de los guiones del Ep. 2, Ep. 3 y Ep. 4** `serie-auditoria-youtube-guiones-ep2-4` — ✅ hecho
+  - Entregable: Una auditoría por guion: idea, gancho, caídas predichas, conceptos sin presentar, duración, títulos y rigor visible.
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Sin reescribir guiones. Ep. 2: la pregunta queda respondida a las 6:03 y no hay otra para la segunda mitad. Ep. 3: la paradoja del gancho no se responde en voz. Ep. 4: no se sostiene sin el Ep. 3.
+  - Evidencia: [002-saqueo-patriota/auditoria_youtube_guion_2026-12-01.md](historia/videos/002-saqueo-patriota/auditoria_youtube_guion_2026-12-01.md) · [003-la-deuda-defraudada/auditoria_youtube_guion_2026-12-01.md](historia/videos/003-la-deuda-defraudada/auditoria_youtube_guion_2026-12-01.md) · [004-el-lavado/auditoria_youtube_guion_2026-12-01.md](historia/videos/004-el-lavado/auditoria_youtube_guion_2026-12-01.md)
+- [x] **Bajar de R2 los recursos gráficos (Ep. 3 y Ep. 4)** `serie-recursos-r2-ep3-ep4` — ✅ hecho
+  - Entregable: Las 136 imágenes del manifiesto en disco (64 del Ep. 3).
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: El Ep. 4 no tiene imágenes en R2: sus 10 imágenes de Higgsfield del inventario (unos 20 créditos) no se han generado y esperan el visto bueno de Gerson.
+  - Evidencia: [recursos/manifiesto.json](historia/recursos/manifiesto.json)
 
 ## Máquinas
 
