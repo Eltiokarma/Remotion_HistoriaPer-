@@ -246,3 +246,23 @@ Fuente (`medallon-la-fuente.png`); el sello de Novoa (decidido por D3: `CONTINÚ
 - **Para decidir:** (1) el umbral de «robaron mucho» (¿entran Rivas, Saco y Echenique en el nivel 1?); (2) Torrico en el nivel 3 por
   responsabilidad aunque su monto oficial sea bajo; (3) la pregunta del gancho nueva, que también cambia el finalista A de títulos de la
   auditoría («Cómo se infló la deuda justo cuando había con qué pagarla»); (4) ≈ 12:40 en vez de ≈ 12:20.
+
+## Decisiones cerradas (2026-12-01)
+
+Gerson cerró el mismo día lo que §9 dejaba para decidir («sigue tus recomendaciones», `../DIRECCION_EXPEDIENTE.md` §15):
+
+| Decisión | Qué quedó |
+|---|---|
+| **La pregunta del gancho** | Se queda: «¿Cómo se infló la deuda justo cuando, por fin, había con qué pagarla?» |
+| **Torrico** | **Nivel 2**, no 3: la talla sigue al monto que da la fuente, y su monto oficial es bajo (23 100 en vales) aunque Quiroz diga que su participación fue «mucho mayor» (n. 120; p. 174). Cadena mediana y un par de lentes, como Tristán y La Fuente; el nivel 3 queda solo para Coz. Aplicado en `guion-v3.md` (bloque del corcho, ESC 5 y su sonido) |
+| **El umbral de «robaron mucho»** | Sigue la recomendación de esta pasada: el nivel 1 (Saco, Rivas, Echenique) se queda |
+| **La sorpresa del gato** | Fondo ocre (ESC 6), en toda la serie |
+| **Duración** | ≈ 12:40 queda dentro del máximo de unos 20 min (§14) |
+
+**Integrado el mismo día** (no lo hizo esta pasada): las altas de §6 y de `revision_manuscrito_v3.md` §7 en `fuentes.md`
+(sección «Guion v3, pasada de fe y decisiones cerradas», el `[VERIFICAR]` de Torrico cerrado y las conversiones de 5 y 24
+millones), y los cambios de §7 y de `revision_manuscrito_v3.md` §11 en el reparto (versión 2): las actas de Novoa, Torrico y
+Echenique con `actas: {"ep3": "continua"}`, las exageraciones por nivel, los años de Torrico (1851–1854), los rótulos
+`FUERA DE PLAZO`, `MINISTRO`, `APRUEBAN SUS RECLAMOS` y `A SUS ÓRDENES`, las escenas de las flechas de Torrico y Echenique, la
+flecha de flujo del gancho (`PLATA PARA LA DEUDA`) y la de Elías a Torrico en el Ep. 3 (`CUENTA EL CASO, 1853`). El papel de
+Novoa sigue sin decidir. La voz entera se regenera: `../expediente/TOMAS_A_REGRABAR.md`.

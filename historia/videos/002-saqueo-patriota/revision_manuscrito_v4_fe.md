@@ -231,3 +231,24 @@ Entrada propuesta para `roadmap/roadmap.json`, con `node roadmap/generar.mjs` y 
   "tiempo": {"humano_min": null, "agente": null, "render_s": null, "maquina": null}
 }
 ```
+
+## Decisiones cerradas (2026-12-01)
+
+Gerson cerró el mismo día las cinco decisiones de §6 («sigue tus recomendaciones», `../DIRECCION_EXPEDIENTE.md` §15). Se
+aplicaron en `guion-v4.md` y se quitaron sus marcas de pendiente:
+
+| Decisión | Qué quedó |
+|---|---|
+| **C4** | «un juicio **en Inglaterra**» (ESC 9, frase 13): la carta dice «en este país», escrita desde Londres. Va en la toma 0 de s09, que ya se regeneraba |
+| **Cadena mediana y Bolívar** | La Fuente con cadena mediana (más de 200 000 pesos, según Quiroz); Bolívar sin cadena (recompensa, no robo). Como Vega quedó sin cadena en el Ep. 1, la chica se estrena en el Ep. 2 (Quirós y los comisionados) |
+| **Flecha `acusada`** | Entra en la convención de la serie: roja de dinero, «?» en la punta y `SEGÚN LA ACUSACIÓN`. En el reparto, `estado: "acusada"`, que `comprobar.py` valida |
+| **La sorpresa del gato** | Fondo ocre (ESC 7), en toda la serie |
+| **Quiroz en s01** | No se agrega su nombre completo: ya va en s09, con su medallón, y s01 no se regraba por eso |
+
+C4 era la única baja abierta de la tabla B: con ella aplicada, quedan dos bajas sin cambio, por criterio.
+
+**Integrado el mismo día** (no lo hizo esta pasada): las altas de §3 y de `revision_manuscrito_v4.md` §4 en `fuentes.md`
+(secciones «Añadidos del guion v4» y «Pasada de fe del guion v4»), y los quince cambios de §4 en el reparto (versión 2), con
+los campos nuevos `estado`, `actas` y `exageracion`; la relación del Ep. 1 y su colectivo (`acreedores_credito_publico`)
+llevan las dos flechas del crédito público. La toma que se regenera, con sus frases, está en
+`../expediente/TOMAS_A_REGRABAR.md`.

@@ -290,3 +290,26 @@ Para que Gerson decida si algo entra (todo con página; pp. 59-104 del expedient
 No se tocó `roadmap/roadmap.json` (otros agentes trabajan en paralelo). Entrada sugerida: «Ep. 1 · guion v3: decisiones de
 Gerson y pasada de fe del Escribano», estado *en revisión* (B1 y B2 pendientes de Gerson), 2026-12-01, evidencia
 `guion-v3.md` y este archivo; tiempos humano, agente y render: `null` (no se midieron).
+
+## Decisiones cerradas (2026-12-01)
+
+Gerson cerró el mismo día lo que esta pasada dejó pendiente («sigue tus recomendaciones», `../DIRECCION_EXPEDIENTE.md` §15).
+Se aplicó en `guion-v3.md`, se quitaron sus marcas «pendiente de Gerson» y se integró lo que este archivo pedía:
+
+| Decisión | Qué quedó |
+|---|---|
+| **B1**, regrabar s00 | Aprobada. s00 se regraba con el giro y la pregunta al principio, como la propone la v3, y con la frase 11 de la media abierta **M20** («Para responder esa pregunta, aquí se abre un expediente.»). Con eso el Escribano **da fe también de s00**: quedan 0 altas y 0 medias en la voz y en la pantalla |
+| **B2**, Amat en la voz | Aprobada. Las frases 5 a 9 de s08 (Quiroz, pp. 106-109) entran en la toma; sale la alternativa del respiro de 12 s |
+| **Vega** | Sin cadena ni lentes: su monto es la versión de Ulloa, y la exageración va solo con la responsabilidad respaldada por el autor. Quedan tres exageraciones (Castelldosrius, Amat y Pezuela) |
+| **La sorpresa del gato** | Sobre fondo ocre plano en toda la serie (contrasta con el azul y no compite con el rojo de la culpa ni con las flechas). En la ESC 0 deja el rojo |
+| s05 | Se regraba con s00 y s08 (ya no es opcional) |
+
+Duración: unos **14 min 52 s**, como estimó esta pasada con B1 y B2 aprobadas (Vega sin cadena no cambia los respiros).
+
+**Integrado el mismo día** (no lo hizo esta pasada): las altas de «Altas para `fuentes.md`» y de `revision_manuscrito_v3.md`
+en `fuentes.md` (sección «Manuscrito v3, pasada de fe y decisiones cerradas»); los cambios de «Cambios para
+`../expediente/reparto.json`» en el reparto (versión 2: rótulos `LO DENUNCIA`, `PALACIO: «BURDEL»`, `JUEZ: «BUEN VIRREY»`; la
+flecha de los empleados desde los intendentes; el acta de Ulloa con `CONTINÚA`; las exageraciones con su base; el viejo
+minero como testigo; la relación `CRÉDITO PÚBLICO, 1777` y su colectivo; Amat con pp. 106-109 y 123-124; la nota de Areche
+sobre Guirior). No entró, por opcional, la persona `marquez_de_la_plata`. Las tomas que se regeneran, con su texto, están en
+`../expediente/TOMAS_A_REGRABAR.md`.

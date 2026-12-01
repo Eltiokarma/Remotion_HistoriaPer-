@@ -10,6 +10,13 @@ Revisa:
   - papel, que_le_paso, episodio e imagen.tipo dentro de sus listas;
   - que cada persona y cada relación tenga al menos una fuente o un pendiente;
   - textos de flecha de 22 caracteres o menos y en mayúsculas;
+  - `estado` de una relación (normal, no_paso, tachada, acusada, como en Flecha.tsx; §15: `acusada`);
+  - `actas` por episodio (cerrada o continua): el episodio tiene que ser de la persona, y una
+    acta `continua` tiene que seguir en un episodio posterior de la persona (o ser del último
+    episodio del reparto: el hilo sigue fuera de él);
+  - `exageracion` por episodio: cadena chica, mediana o grande, 1 o 2 pares de lentes, con base;
+    nunca sobre un colectivo;
+  - `perjudicados_por_sus_enemigos` apunta a ids existentes;
   - aviso (no error) si una imagen nombrada no está en disco (las imágenes viven fuera de git, en R2).
 Termina con un resumen por episodio. Sale con 1 si hay errores.
 """
@@ -27,6 +34,9 @@ PAPELES_BASE = {"investigado", "complice", "denunciante", "perjudicado", "autori
 QUE_LE_PASO = {"castigado", "absuelto", "ascendido", "impune", "sin_pena_registrada", "murio_antes", "sin_dato"}
 TIPOS_IMAGEN = {None, "retrato_dominio_publico", "medallon_generado", "silueta"}
 MAX_FLECHA = 22
+ESTADOS_FLECHA = {"normal", "no_paso", "tachada", "acusada"}  # los de Flecha.tsx; acusada: Gerson, 2026-12-01 (DIRECCION_EXPEDIENTE §15)
+ESTADOS_ACTA = {"cerrada", "continua"}  # continua = sello CONTINÚA (§14, D3-D4)
+CADENAS = {"chica", "mediana", "grande"}
 
 
 def main():
@@ -38,6 +48,8 @@ def main():
 
     errores, avisos = [], []
     episodios = set(datos.get("episodios", {}))
+    orden = sorted(episodios, key=lambda e: int(e[2:]) if e[2:].isdigit() else 0)
+    ultimo = orden[-1] if orden else None
     tipos = TIPOS_BASE | set(datos.get("tipos_propuestos", {}))
     papeles = PAPELES_BASE | set(datos.get("papeles_propuestos", {}))
     personas = datos.get("personas", [])
@@ -67,9 +79,41 @@ def main():
             errores.append(f"{pid}: sin fuente ni pendiente")
         if not isinstance(p.get("colectivo"), bool):
             errores.append(f"{pid}: «colectivo» tiene que ser true o false")
-        for ref in p.get("a_quien_perjudico", []) + p.get("denunciado_por", []):
+        for ref in (p.get("a_quien_perjudico", []) + p.get("denunciado_por", [])
+                    + p.get("perjudicados_por_sus_enemigos", [])):
             if ref not in existentes:
-                errores.append(f"{pid}: a_quien_perjudico/denunciado_por apunta a «{ref}», que no existe")
+                errores.append(f"{pid}: a_quien_perjudico/denunciado_por/perjudicados_por_sus_enemigos "
+                               f"apunta a «{ref}», que no existe")
+        suyos = p.get("episodios", [])
+        actas = p.get("actas", {})
+        if not isinstance(actas, dict):
+            errores.append(f"{pid}: «actas» tiene que ser un objeto {{episodio: estado}}")
+            actas = {}
+        for e, estado in actas.items():
+            if estado not in ESTADOS_ACTA:
+                errores.append(f"{pid}: acta de {e} con estado no válido «{estado}»")
+            if e not in suyos:
+                errores.append(f"{pid}: acta de {e}, pero la persona no está en ese episodio")
+            elif estado == "continua" and e != ultimo:
+                despues = [x for x in suyos if x in episodios and orden.index(x) > orden.index(e)]
+                if not despues:
+                    errores.append(f"{pid}: acta CONTINÚA en {e}, pero no aparece en ningún episodio posterior")
+        exa = p.get("exageracion", {})
+        if not isinstance(exa, dict):
+            errores.append(f"{pid}: «exageracion» tiene que ser un objeto {{episodio: {{cadena, lentes, base}}}}")
+            exa = {}
+        if exa and p.get("colectivo"):
+            errores.append(f"{pid}: exageración sobre un colectivo (§14: nunca sobre colectivos)")
+        for e, x in exa.items():
+            if e not in suyos:
+                errores.append(f"{pid}: exageración en {e}, pero la persona no está en ese episodio")
+            if not isinstance(x, dict) or x.get("cadena") not in CADENAS:
+                errores.append(f"{pid}: exageración de {e} con cadena no válida")
+                continue
+            if x.get("lentes") not in (1, 2):
+                errores.append(f"{pid}: exageración de {e}: «lentes» tiene que ser 1 o 2")
+            if not x.get("base"):
+                errores.append(f"{pid}: exageración de {e} sin base (página que respalda la responsabilidad)")
         img = p.get("imagen") or {}
         if img.get("tipo") not in TIPOS_IMAGEN:
             errores.append(f"{pid}: imagen.tipo no válido «{img.get('tipo')}»")
@@ -97,6 +141,10 @@ def main():
             errores.append(f"{etiqueta}: texto de flecha no está en mayúsculas: «{texto}»")
         if not r.get("fuente") and not r.get("pendiente"):
             errores.append(f"{etiqueta}: sin fuente ni pendiente")
+        if "estado" in r and r["estado"] not in ESTADOS_FLECHA:
+            errores.append(f"{etiqueta}: estado no válido «{r['estado']}» (vale: {', '.join(sorted(ESTADOS_FLECHA))})")
+        if r.get("estado") == "acusada" and r.get("tipo") != "dinero":
+            avisos.append(f"{etiqueta}: flecha «acusada» de tipo «{r.get('tipo')}» (la convención la dibuja roja de dinero)")
 
     # Resumen por episodio
     print(f"reparto: {ruta}")
@@ -117,6 +165,18 @@ def main():
     impunes_inf = sum(1 for p in personas if p.get("que_le_paso") == "impune" and p.get("que_le_paso_base") == "INF")
     print(f"  de los impunes, {impunes_inf} con base INF (sello «SIN PENA REGISTRADA»)")
     print("tipos de relación: " + ", ".join(f"{k} {v}" for k, v in sorted(Counter(r.get('tipo') for r in relaciones).items())))
+    print("estado de flechas: " + (", ".join(f"{k} {v}" for k, v in sorted(Counter(
+        r["estado"] for r in relaciones if r.get("estado")).items())) or "ninguno"))
+    continua = defaultdict(list)
+    for p in personas:
+        for e, estado in p.get("actas", {}).items():
+            if estado == "continua":
+                continua[e].append(p.get("id"))
+    for e in sorted(continua):
+        print(f"  actas CONTINÚA en {e}: {', '.join(sorted(continua[e]))}")
+    tallas = Counter(x.get("cadena") for p in personas for x in p.get("exageracion", {}).values()
+                     if isinstance(x, dict))
+    print("exageración (cadenas por episodio y persona): " + (", ".join(f"{k} {v}" for k, v in sorted(tallas.items())) or "ninguna"))
     pend = sum(len(p.get("pendiente", [])) for p in personas) + sum(1 for r in relaciones if r.get("pendiente"))
     print(f"pendientes [VERIFICAR]: {pend}")
 

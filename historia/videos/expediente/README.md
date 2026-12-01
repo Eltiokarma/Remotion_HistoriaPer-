@@ -67,6 +67,22 @@ al final de este archivo.
   el guion, «SIN PENA REGISTRADA EN EL LIBRO» o «NINGUNO REGISTRADO». Lo pide `005…/fuentes.md` (cotejo n.º 5: «nunca
   "salió impune"»). Si Gerson quiere el sello «IMPUNE» también ahí, se cambia en el acta, no en el dato.
 
+## Campos nuevos (1 de diciembre de 2026, decisiones cerradas)
+
+Con las pasadas de fe de los cuatro manuscritos y `../DIRECCION_EXPEDIENTE.md` §15, el reparto pasa a la versión 2 y apunta a
+los guiones nuevos (Ep. 1 `guion-v3.md`, Ep. 2 `guion-v4.md`, Ep. 3 `guion-v3.md`, Ep. 4 `guion-v2.md`; las escenas de las
+relaciones siguen esa numeración). `comprobar.py` valida los tres campos nuevos:
+
+- **`estado`** de una relación: `no_paso` (punteada), `tachada` o **`acusada`** (trazo entero de su tipo, «?» en la punta y
+  `SEGÚN LA ACUSACIÓN`): la acusación a Riva-Agüero, convención de la serie desde el 1 de diciembre de 2026.
+- **`actas`** de una persona, por episodio: `cerrada` o `continua` (el sello `CONTINÚA`). Una acta `continua` tiene que seguir
+  en un episodio posterior de la persona, salvo en el Ep. 4, cuyo hilo sigue en el Ep. 5, «El contrato Dreyfus». No es un valor
+  de `que_le_paso`: ese es el cierre del hilo.
+- **`exageracion`** de una persona, por episodio: `cadena` (`chica`, `mediana` o `grande`), `lentes` (1 o 2 pares) y `base` (la
+  página que respalda la responsabilidad). Nunca sobre un colectivo. Vega va sin cadena (§15); Torrico, en el nivel 2 del Ep. 3.
+
+Las cuentas de la tabla de abajo son las de la versión 1; las de hoy las imprime `comprobar.py`.
+
 ## Cuántos por episodio
 
 Una persona que aparece en varios episodios cuenta en cada uno.

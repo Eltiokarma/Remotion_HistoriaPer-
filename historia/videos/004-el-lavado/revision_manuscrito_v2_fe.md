@@ -280,3 +280,23 @@ No se tocó `roadmap/roadmap.json`. Para quien lo integre: tarea «Ep. 4 · pasa
 estado hecho (texto con fe; datos y licencias con `[VERIFICAR]`), fecha 2026-12-01, evidencia
 `historia/videos/004-el-lavado/guion-v2.md` y `revision_manuscrito_v2_fe.md`. Tiempos humano, agente y render: no
 medidos (`null`).
+
+## Decisiones cerradas (2026-12-01)
+
+Gerson cerró el mismo día lo que §7 dejaba como `[DEFINIR]` («sigue tus recomendaciones», `../DIRECCION_EXPEDIENTE.md` §15):
+
+| Decisión | Qué quedó |
+|---|---|
+| **Título del Ep. 5** | **«El contrato Dreyfus»**, como el de la tarjeta final. La carpeta (`006-el-contrato-dreyfus`) sigue por definir |
+| **Hegan en la voz** | Con cautela, porque es una inferencia nuestra. El Escribano eligió la forma más clara para el oído: «La encabezaban tres tenedores, y el primero de la lista era Hegan, **probablemente el mismo del primer cambio**.» (ESC 5). No repite «Joseph»: al oído, «José» de la lista y «Joseph» de la cartulina sonarían a dos personas, y la cartulina que brilla ya dice `JOSEPH HEGAN`. «Cambio» y no «canje», porque es el término que la voz usa desde la ESC 2. Suma 2 palabras (1876) |
+| **La sorpresa del gato** | Fondo ocre, como ya proponía E2; ahora es la regla de toda la serie |
+| **Torrico** | Cadena mediana y un par, la misma talla que en el Ep. 3 (nivel 2) |
+
+Siguen abiertos los otros `[DEFINIR]` de §7 (el corcho «como lo dejó el Ep. 3», el gancho y la regla de 10 palabras para la voz).
+
+**Integrado el mismo día** (no lo hizo esta pasada): las altas de §4 y de `revision_manuscrito_v2.md` §3 en `fuentes.md`
+(sección «Guion v2, pasada de fe y decisiones cerradas»), y los cambios de §5 y de la v2 en el reparto (versión 2): Elías
+`ASCENDIDO` con sus dos hechos (pp. 172 y 181) y su acta cerrada; Hegan con sus fuentes y la cautela; Osma en el Ep. 4 y la
+relación `«ENGAÑAR AL PÚBLICO»`; `CONTINÚA` para González, Echenique y Torrico; la flecha de Castilla a Elías tachada; las
+relaciones `PAGO SUSPENDIDO, 1856` y `PIDEN RESTAURAR, 1857` (con el colectivo `tenedores_1857`); `CARTAS, AGOSTO DE 1853`; y las
+escenas del reparto renumeradas con las de `guion-v2.md`. La voz entera se regenera: `../expediente/TOMAS_A_REGRABAR.md`.
