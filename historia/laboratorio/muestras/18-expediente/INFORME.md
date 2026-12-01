@@ -189,7 +189,7 @@ Golpe y campana en el cuadro del corte. El rojo vivo es solo de este gesto.
   sorpresa. El corcho de Higgsfield salía naranja: va entonado por programación (RECURSOS.md) y con contraste 0,72 en la
   pieza.
 - **No cumple todavía:** el corcho sigue siendo una textura ruidosa detrás de flechas finas; si en un episodio hay muchas,
-  conviene un corcho más liso o más oscuro detrás del área de lectura.
+  conviene un corcho más liso o más oscuro detrás del área de lectura. *(Hecho: ver «Ajustes aprobados».)*
 
 ## Movimiento: pesos y papeles
 
@@ -217,7 +217,80 @@ medidos. Créditos de Higgsfield: los de `RECURSOS.md` (15,75); esta parte no ga
 
 1. La tabla de las once flechas (forma y color) y que el rótulo vaya al lado de la flecha, no encima tapándola.
 2. Hervido «al dibujar» por defecto; «siempre» solo en respiros.
-3. Sellos: rojo para IMPUNE y SIN PENA REGISTRADA; los demás colores de arriba.
+3. Sellos: rojo para IMPUNE y SIN PENA REGISTRADA; los demás colores de arriba. *(Gerson pidió distinguirlos: ver «Ajustes aprobados».)*
 4. Fotos por programación para el corcho; original de Commons o Higgsfield cuando se entre a una cara a pantalla completa.
 5. La cadena y los lentes sobre Echenique.
 6. Duraciones: corcho de 8 s y acta de 12 s en la muestra; en un episodio, el acta como párrafo de 20–30 s.
+
+## Ajustes aprobados (2026-12-01)
+
+Los tres puntos de DIRECCION_EXPEDIENTE §13 que tocan las piezas. **Estado:** render técnico correcto y revisión visual
+del agente; falta el visto bueno de Gerson sobre el resultado.
+
+**1 · El sello SIN PENA REGISTRADA ya no se lee como IMPUNE** (`Acta.tsx`: tono `apagado` y tabla `ENTINTADO`; `selloDe()`
+lo elige con base INF). IMPUNE sigue en rojo lleno (`#b3261e`, marco de 9 px, filete de 3, letra 700). SIN PENA REGISTRADA
+va en marrón rojizo apagado (`#8a4b3e`), marco **punteado** de 4,5 px con **doble filete fino** (1,8 px) por dentro,
+letra 500 más espaciada y la tinta más floja (opacidad 0,9): un hueco del registro, no una condena.
+[`sello-sin-pena.jpg`](../../resultados/18-expediente/sello-sin-pena.jpg) (antes a la izquierda).
+
+- **Medido** (`medir_contraste.py --sellos`, WCAG 2.x): color nominal sobre la hoja 5,41:1 (IMPUNE: 5,31:1); ΔE OKLab
+  entre los dos 0,092 (se separan por tono y luz, no solo por forma).
+- **Medido en el cuadro renderizado** (11,5 s, mediana del 4 % más oscuro de la caja del sello contra el papel): 4,76:1
+  antes (rojo) y 4,20:1 ahora; cobertura de tinta 23,6 % → 16,9 %. Por debajo de 4,5:1 pero por encima de 3:1, que es lo
+  que pide WCAG para letra grande (46 px): se lee, y a propósito pesa menos que IMPUNE.
+
+**2 · Corcho más liso detrás de la lectura** (`Corcho.tsx`: prop `lectura` de `TableroCorcho`). Encima de la textura va
+la misma imagen desenfocada (2 px), con contraste 0,5, brillo 0,86 y saturación 1,3 (sin esa saturación el corcho se
+volvía fieltro gris: probado y descartado). `lectura: 'todo'` es el valor por defecto, con criterio: en el expediente casi
+todo el tablero es zona de lectura (flechas y rótulos cruzan de lado a lado). Una zona (`{x, y, ancho, alto, borde}`)
+alisa solo ese rectángulo con borde difuminado; `null` devuelve el corcho de antes. La luz de la lámpara queda encima, igual.
+[`corcho-liso.jpg`](../../resultados/18-expediente/corcho-liso.jpg) (antes a la izquierda).
+
+**Medido** (`medir_contraste.py --corcho`, `resultados/18-expediente/contraste-corcho.json`), en dos franjas sin piezas
+de la galería de flechas (cuadro de 4,9 s; «antes» del final anterior, `out/18b-flechas/antes-ajustes.mp4`):
+
+| | Antes | Ahora |
+|---|---|---|
+| Veta fina (contraste RMS local, sin la luz de la lámpara) | 0,192 | **0,073** (−62 %) |
+| Energía de borde (gradiente medio × 1000) | 20,45 | **3,77** (−82 %) |
+| Contraste RMS total (incluye la lámpara) | 0,372 | 0,326 |
+| Corcho: mediana / 5 % más claro | `#83654b` / `#a48465` | `#765c45` / `#917559` |
+| Halo de papel sobre la mediana / sobre el 5 % más claro | 4,24 / 2,74 | **4,91 / 3,40** |
+| Rótulo (tinta sobre su papel) | sin cambio: 4,91–13,55 | sin cambio |
+| Tinta de flecha sin halo sobre el corcho | 1,16–3,20 | 1,00–2,76 |
+| Placa oscura de las etiquetas sobre el corcho | 3,19 | 2,75 |
+
+Lectura: lo que competía con un trazo fino era la veta, y bajó a un tercio; el halo de papel, que es lo que separa la
+flecha del fondo, gana contraste. Las tintas solas quedan aún más cerca del corcho (era 1–3:1 y no alcanzaba): por eso
+el halo sigue siendo obligatorio. **Observado:** el tablero sigue leyéndose como corcho (cálido, con grano), en la toma
+que entra a la foto no aparece borde ni costura, y los once tipos se distinguen a tamaño real.
+
+**3 · Pupilas del cuervo más chicas** ([`pupilas_cuervo.py`](pupilas_cuervo.py), 0 créditos). En `cuervo-hoja.png` y en
+`cuervo/cuervo-{frente,perfil,posado,ladeado,galleta}.png`: la versión anterior queda al lado con sufijo **`-v2`** (la
+`-v1` del ceño sigue igual). El script encuentra los siete ojos de la hoja (manchas blancas redondas; las plumas no pasan
+el filtro), ajusta el círculo de cada ojo, borra la pupila y dibuja otra al **70 % del radio** que conserva el punto donde
+la vieja tocaba el borde: sigue mirando de reojo al mismo lado. Antialias de 8 × 8 por píxel; fuera del círculo del ojo
+no cambia nada. Pupila sobre ojo: 0,36–0,39 → **0,25–0,28**. Píxeles cambiados: 3111 en la hoja, 441–927 por pieza. Una
+primera pasada al 62 % dejaba un aro gris fantasma de la pupila vieja y una mirada algo vacía; se corrigió el borrado y se
+subió a 70 %. Mirado a ×5: borde limpio, sin aro. [`cuervo-pupilas.jpg`](../../resultados/18-expediente/cuervo-pupilas.jpg).
+No hay muestra animada del cuervo todavía, así que no hay clip que rehacer.
+
+**Clips rehechos** (mismo procedimiento, `LAB_CONDICION=ajustes ./laboratorio/scripts/remotion.sh <muestra> final`;
+registros en `resultados/18*/final-ajustes.json`; los finales anteriores quedan en `out/<muestra>/antes-ajustes.mp4`):
+
+| Muestra | MP4 | Cuadros (ffprobe) | Render (s, pared) | Antes | Pico PSS (MB) |
+|---|---|---|---|---|---|
+| Corcho | `historia/laboratorio/out/18a-corcho/final.mp4` | 240 | 47,2 | 29,7 | 2650 |
+| Flechas | `historia/laboratorio/out/18b-flechas/final.mp4` | 150 | 16,6 | 13,2 | 1962 |
+| Flechas hervidas | `historia/laboratorio/out/18b-flechas-hervidas/final.mp4` | 150 | 16,0 | 14,4 | 1941 |
+| Acta | `historia/laboratorio/out/18c-acta/final.mp4` | 360 | 22,9 | 19,3 | 1999 |
+| Gato | `historia/laboratorio/out/18f-gato/final.mp4` | 150 | 13,5 | 11,7 | 2132 |
+| Sorpresa | `historia/laboratorio/out/18g-sorpresa/final.mp4` | 150 | 14,5 | 12,5 | 2155 |
+
+Mismo contenedor (Xeon 2,1 GHz, 4 hilos, sin GPU), 1920 × 1080. `revisar.py`: cero parpadeos y cero cuadros vacíos en los
+seis. Los tiempos subieron entre 11 % y 59 %; **no se atribuye al desenfoque**: otro agente generaba imágenes en la
+misma máquina mientras tanto (carga no controlada). Si importa, medir otra vez en reposo.
+
+**Verificación:** `npm run typecheck` y `npm run reglas` sin errores; `npm run validar` de 001, 005 y 002: «Todo en orden».
+**Pendiente:** los PNG del cuervo (y sus `-v2`) viven en R2 (`recursos/manifiesto.json`): hay que subirlos con
+`npm run recursos:subir` para que otra máquina los tenga; no se subieron en este paso.

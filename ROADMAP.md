@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **47** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **48** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -102,6 +102,7 @@ gantt
   Dirección del expediente corcho, flechas, acta, rostros y respiros :done, seriedireccionexpediente, 2026-12-01, 1d
   Reparto del expediente personajes y relaciones de los Ep. 1 a 4, clasificados por tipo de flecha :done, serierepartoexpediente, 2026-12-01, 1d
   Diseño del expediente en el laboratorio corcho, flechas, acta, foto desde medallón, recortes y cameo del gato (muestra 18) :done, lab18expediente, 2026-12-01, 1d
+  Ajustes aprobados de la muestra 18 sello SIN PENA REGISTRADA distinto de IMPUNE, corcho liso detrás de la lectura y pupilas del cuervo más chicas :done, lab18ajustes, 2026-12-01, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -616,6 +617,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 151.8 s en contenedor · tokens ¿?
   - Nota: Paso 3 de DIRECCION_EXPEDIENTE §10. Piezas Corcho, Flecha (once tipos con forma y color fijos), Acta, Foto, Recorte y Gato en src/components/expediente/; ocho clips (corcho 8 s, acta 12 s, el resto 5 s) sin parpadeos ni cuadros vacíos; render 151,8 s de pared los ocho finales (sin contar una primera pasada repetida). 001, 005 y 002 validan. Falta el visto bueno de Gerson: tabla de flechas, hervido al dibujar, sellos, fotos por programación y la exageración sobre Echenique.
   - Evidencia: [18-expediente/INFORME.md](historia/laboratorio/muestras/18-expediente/INFORME.md) · [expediente/](historia/src/components/expediente/) · [18-expediente/](historia/laboratorio/resultados/18-expediente/) · [18a-corcho/final-caliente.json](historia/laboratorio/resultados/18a-corcho/final-caliente.json)
+- [x] **Ajustes aprobados de la muestra 18: sello SIN PENA REGISTRADA distinto de IMPUNE, corcho liso detrás de la lectura y pupilas del cuervo más chicas** `lab-18-ajustes` — ✅ hecho
+  - Entregable: Acta.tsx y Corcho.tsx ajustados, pupilas_cuervo.py, seis clips rehechos y la sección «Ajustes aprobados (2026-12-01)» del INFORME.md
+  - Depende de: `lab-18-expediente`
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R 130.7 s en contenedor · tokens ¿?
+  - Nota: DIRECCION_EXPEDIENTE §13. Sello SIN PENA REGISTRADA en marrón rojizo #8a4b3e, punteado y doble filete fino (5,41:1 nominal; 4,20:1 medido en el cuadro). Corcho liso por defecto: veta fina 0,192 → 0,073 y halo de papel 4,24 → 4,91:1. Pupilas al 70 % del radio (0,36–0,39 → 0,25–0,28 del ojo), con -v2 al lado; falta subirlas a R2. Seis clips sin parpadeos; render 130,7 s de pared con otra carga en la máquina. Falta el visto bueno de Gerson.
+  - Evidencia: [18-expediente/INFORME.md](historia/laboratorio/muestras/18-expediente/INFORME.md) · [18-expediente/contraste-corcho.json](historia/laboratorio/resultados/18-expediente/contraste-corcho.json) · [18a-corcho/final-ajustes.json](historia/laboratorio/resultados/18a-corcho/final-ajustes.json)
 
 ## Máquinas
 

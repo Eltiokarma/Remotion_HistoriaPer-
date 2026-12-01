@@ -1,10 +1,10 @@
 {
   "video": "out/18g-sorpresa/final.mp4",
   "cuadros": 150,
-  "cambio_medio": 1.235,
+  "cambio_medio": 1.174,
   "cambio_maximo": {
     "cuadro": 57,
-    "valor": 62.27
+    "valor": 57.75
   },
   "parpadeos": [],
   "parpadeos_locales": [],

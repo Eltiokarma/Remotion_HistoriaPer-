@@ -2134,6 +2134,34 @@
         "maquina": "contenedor"
       },
       "nota": "Paso 3 de DIRECCION_EXPEDIENTE §10. Piezas Corcho, Flecha (once tipos con forma y color fijos), Acta, Foto, Recorte y Gato en src/components/expediente/; ocho clips (corcho 8 s, acta 12 s, el resto 5 s) sin parpadeos ni cuadros vacíos; render 151,8 s de pared los ocho finales (sin contar una primera pasada repetida). 001, 005 y 002 validan. Falta el visto bueno de Gerson: tabla de flechas, hervido al dibujar, sellos, fotos por programación y la exageración sobre Echenique."
+    },
+    {
+      "id": "lab-18-ajustes",
+      "fase": "e2",
+      "titulo": "Ajustes aprobados de la muestra 18: sello SIN PENA REGISTRADA distinto de IMPUNE, corcho liso detrás de la lectura y pupilas del cuervo más chicas",
+      "entregable": "Acta.tsx y Corcho.tsx ajustados, pupilas_cuervo.py, seis clips rehechos y la sección «Ajustes aprobados (2026-12-01)» del INFORME.md",
+      "estado": "hecho",
+      "depende_de": [
+        "lab-18-expediente"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/laboratorio/muestras/18-expediente/INFORME.md",
+        "historia/laboratorio/resultados/18-expediente/contraste-corcho.json",
+        "historia/laboratorio/resultados/18a-corcho/final-ajustes.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 130.7,
+        "maquina": "contenedor"
+      },
+      "nota": "DIRECCION_EXPEDIENTE §13. Sello SIN PENA REGISTRADA en marrón rojizo #8a4b3e, punteado y doble filete fino (5,41:1 nominal; 4,20:1 medido en el cuadro). Corcho liso por defecto: veta fina 0,192 → 0,073 y halo de papel 4,24 → 4,91:1. Pupilas al 70 % del radio (0,36–0,39 → 0,25–0,28 del ojo), con -v2 al lado; falta subirlas a R2. Seis clips sin parpadeos; render 130,7 s de pared con otra carga en la máquina. Falta el visto bueno de Gerson."
     }
   ]
 }

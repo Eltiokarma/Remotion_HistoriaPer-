@@ -99,13 +99,15 @@ def textura(ruta):
     im = np.asarray(Image.open(ruta).convert("RGB")).astype(float)
     lin_ = np.where(im / 255 <= 0.04045, im / 255 / 12.92, ((im / 255 + 0.055) / 1.055) ** 2.4)
     Y = 0.2126 * lin_[..., 0] + 0.7152 * lin_[..., 1] + 0.0722 * lin_[..., 2]
-    px, ys, grad = [], [], []
+    from scipy import ndimage as nd
+    px, ys, grad, local = [], [], [], []
     for y0, y1, x0, x1 in ZONAS_LIBRES:
         px.append(im[y0:y1, x0:x1].reshape(-1, 3))
         z = Y[y0:y1, x0:x1]
         ys.append(z.ravel())
         g = np.hypot(np.diff(z, axis=1)[:-1], np.diff(z, axis=0)[:, :-1])
         grad.append(g.ravel())
+        local.append((z - nd.gaussian_filter(z, 8)).std() / z.mean())  # veta fina: sin la luz de la lámpara
     px, ys, grad = np.concatenate(px), np.concatenate(ys), np.concatenate(grad)
     hexa = lambda v: "#" + "".join(f"{int(round(c)):02x}" for c in v)
     mediana = hexa(np.median(px, axis=0))
@@ -114,6 +116,7 @@ def textura(ruta):
     return {"mediana": mediana, "claro_5pct": claro, "oscuro_5pct": oscuro,
             "contraste_rms": round(float(ys.std() / ys.mean()), 3),
             "rango_claro_oscuro": cr(claro, oscuro),
+            "contraste_local_rms": round(float(np.mean(local)), 3),
             "gradiente_medio_x1000": round(float(grad.mean() * 1000), 2)}
 
 

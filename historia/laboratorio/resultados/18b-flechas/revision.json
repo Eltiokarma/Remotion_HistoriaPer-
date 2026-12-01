@@ -1,10 +1,10 @@
 {
   "video": "out/18b-flechas/final.mp4",
   "cuadros": 150,
-  "cambio_medio": 0.278,
+  "cambio_medio": 0.285,
   "cambio_maximo": {
     "cuadro": 88,
-    "valor": 1.09
+    "valor": 1.12
   },
   "parpadeos": [],
   "parpadeos_locales": [],
