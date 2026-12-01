@@ -335,3 +335,11 @@ Gerson aprobó las muestras del laboratorio (`laboratorio/muestras/18-expediente
   Joseph Hegan del primer canje», porque es una inferencia nuestra.
 - **La sorpresa del gato va sobre fondo ocre** en toda la serie (contrasta con el azul y no compite con el rojo de la
   culpa ni con los colores de las flechas).
+
+## 16. Regla de las mascotas y piezas nuevas (Gerson, 2026-12-01)
+
+Aprobados los ejemplos de la muestra 19 (`laboratorio/muestras/19-mascotas-en-el-video/INFORME.md`) y las piezas
+nuevas de la muestra 18 (CONTINÚA, acta abierta, sello de dos pasos, flecha acusada, hilo crudo, RECREACIÓN, tres
+tallas de exageración). **Por episodio**: el cuervo presente en cada vuelta al corcho; de 3 a 5 reacciones cortas;
+1 o 2 respiros (gesto tierno y después travesura, ~5 s); 1 sorpresa del gato sobre ocre. En total, no más de unos
+12 s agregados. Cada aparición declara su función de tono: mantiene, potencia o relaja.
