@@ -15,11 +15,11 @@ AQUI = Path(__file__).parent
 medidas = {}
 
 
-def piezas(hoja, nombres, destino, alfa_min=40, area_min=20000):
+def piezas(hoja, nombres, destino, alfa_min=40, area_min=20000, une=6):
     """Componentes conexos del alfa, de izquierda a derecha."""
     im = Image.open(BASE / hoja).convert('RGBA')
     a = np.array(im)[:, :, 3] > alfa_min
-    etiq, n = ndimage.label(ndimage.binary_dilation(a, iterations=6))
+    etiq, n = ndimage.label(ndimage.binary_dilation(a, iterations=une) if une else a)
     cajas = [c for c in ndimage.find_objects(etiq) if (c[0].stop - c[0].start) * (c[1].stop - c[1].start) > area_min]
     cajas.sort(key=lambda c: c[1].start)
     assert len(cajas) == len(nombres), f'{hoja}: {len(cajas)} piezas, se esperaban {len(nombres)}'
@@ -35,6 +35,8 @@ def piezas(hoja, nombres, destino, alfa_min=40, area_min=20000):
 piezas('hojas/utileria-hoja-1.png', ['reloj-oro', 'gorra', 'fajo-billetes', 'puro'], 'utileria')
 piezas('hojas/mulas-hoja.png', ['mula-telas', 'mula-cajones', 'mula-sacos'], 'escenarios/reparto')
 piezas('hojas/mesa-reparto-hoja.png', ['mesa-mercancias'], 'escenarios/reparto')
+# pasada B: recortes del mundo de cada hito (corregidor: vara y casa; Huancavelica: bocamina y horno de azogue)
+piezas('hojas/recortes-hoja-hitos.png', ['vara-corregidor', 'casa-corregidor', 'bocamina', 'horno-azogue'], 'recortes', alfa_min=90, une=0)
 
 # el fondo grande para paneo: JPG a 3840 de ancho (el PNG de 4k queda como original)
 f = Image.open(BASE / 'escenarios/reparto/fondo-pueblo-4k.png').convert('RGB')
@@ -77,6 +79,19 @@ gris_ = (liso * np.array([0.2126, 0.7152, 0.0722])).sum(axis=2, keepdims=True)
 liso = np.clip(gris_ + (liso - gris_) * 1.55, 0, 1)
 Image.fromarray((liso * 255).astype(np.uint8)).save(BASE / 'corcho/corcho-mosaico-liso.jpg', quality=90)
 medidas['corcho/corcho-mosaico-liso'] = {'px': N, 'color_medio': '#' + ''.join('%02x' % int(v) for v in (liso.reshape(-1, 3).mean(axis=0) * 255))}
+# manchas grandes de baja frecuencia, en otra loseta de OTRO periodo (1536 px): encima del corcho, rompen el motivo repetido
+# (dos periodos sin divisor común cómodo: 1024 y 1536 corridos como ladrillos no coinciden en pantalla). Negro o blanco con alfa.
+NM = 1536
+rm = np.random.default_rng(2020)
+baja1 = ndimage.gaussian_filter(rm.standard_normal((NM, NM)), 110, mode='wrap')
+baja2 = ndimage.gaussian_filter(rm.standard_normal((NM, NM)), 38, mode='wrap')
+man = baja1 / baja1.std() * 0.75 + baja2 / baja2.std() * 0.35
+alfa = np.clip(np.abs(man) * 0.085, 0, 0.2)
+rgba = np.zeros((NM, NM, 4), np.uint8)
+rgba[:, :, :3] = np.where(man[:, :, None] > 0, np.array([255, 226, 180]), np.array([38, 20, 6]))
+rgba[:, :, 3] = (alfa * 255).astype(np.uint8)
+Image.fromarray(rgba, 'RGBA').save(BASE / 'corcho/corcho-manchas.png', optimize=True)
+medidas['corcho/corcho-manchas'] = {'px': NM, 'alfa_max': round(float(alfa.max()), 3)}
 # medida de la costura: diferencia media entre la columna 0 y la última, comparada con dos columnas vecinas del interior
 m = mosaico.mean(axis=2)
 medidas['corcho/corcho-mosaico'] = {

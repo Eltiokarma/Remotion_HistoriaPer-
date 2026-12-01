@@ -31,6 +31,22 @@
   2688,
   1520
  ],
+ "recortes/vara-corregidor": [
+  136,
+  1317
+ ],
+ "recortes/casa-corregidor": [
+  887,
+  1060
+ ],
+ "recortes/bocamina": [
+  799,
+  1101
+ ],
+ "recortes/horno-azogue": [
+  843,
+  1131
+ ],
  "escenarios/reparto/fondo-pueblo": [
   3840,
   1648
@@ -42,6 +58,10 @@
  "corcho/corcho-mosaico-liso": {
   "px": 1024,
   "color_medio": "#896140"
+ },
+ "corcho/corcho-manchas": {
+  "px": 1536,
+  "alfa_max": 0.2
  },
  "corcho/corcho-mosaico": {
   "px": 1024,

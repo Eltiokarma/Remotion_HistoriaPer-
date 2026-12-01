@@ -1,6 +1,7 @@
 import { AbsoluteFill, Img } from 'remotion';
 import { mix, tramo } from '../../direction/anim';
 import { compartido } from '../../estilo/recursos';
+import { sombraSilueta } from './sombras';
 
 /**
  * El gato de los respiros (DIRECCION_EXPEDIENTE §4): azul ultramar con trazos blancos de grabado, ojos ocre, de pie
@@ -64,9 +65,12 @@ export const Gato: React.FC<{ pose: PoseGato; x: number; y: number; alto: number
   /** Giro extra (grados) alrededor de los pies: inclinarse, tirar, encogerse. */ giro?: number;
   /** Aplastar y estirar alrededor de los pies (área constante): 1 = nada; 0,96 = se encoge (suspiro). */ aplasta?: number;
   filtro?: string;
+  /** Sobre el corcho (no parado en una mesa): altura para la sombra arrojada de `sombras.ts`, la misma luz que las piezas. Sin ella, solo la sombra de contacto de los pies. */
+  altura?: number;
 }> = ({
-  pose, x, y, alto, paso, altoPaso = 14, voltea = false, opacidad = 1, giro = 0, aplasta = 1, filtro,
+  pose, x, y, alto, paso, altoPaso = 14, voltea = false, opacidad = 1, giro = 0, aplasta = 1, filtro, altura,
 }) => {
+  const filtros = [altura === undefined ? null : sombraSilueta(altura), filtro].filter(Boolean).join(' ') || undefined;
   const fase = paso === undefined ? 0 : paso * Math.PI;
   const sube = paso === undefined ? 0 : Math.abs(Math.sin(fase)) * altoPaso;
   const mece = paso === undefined ? 0 : Math.sin(fase) * 2.2;
@@ -78,7 +82,7 @@ export const Gato: React.FC<{ pose: PoseGato; x: number; y: number; alto: number
         const ancho = (altoP * w) / h;
         return (
           <div key={p} style={{ position: 'absolute', left: x - ancho / 2, top: y - altoP - sube, width: ancho, height: altoP, opacity: p === pose ? opacidad : 0,
-            transform: `scaleX(${voltea ? -1 : 1}) rotate(${mece + giro}deg) scale(${1 / aplasta}, ${aplasta})`, transformOrigin: '50% 100%', filter: filtro }}>
+            transform: `scaleX(${voltea ? -1 : 1}) rotate(${mece + giro}deg) scale(${1 / aplasta}, ${aplasta})`, transformOrigin: '50% 100%', filter: filtros }}>
             <Img src={compartido(rutaGato(p))} style={{ width: '100%', height: '100%', display: 'block' }} />
           </div>
         );

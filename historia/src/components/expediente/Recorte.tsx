@@ -3,7 +3,7 @@ import { Img, staticFile } from 'remotion';
 import { asienta, clamp, mix, tramo } from '../../direction/anim';
 import { azar } from '../../direction/azar';
 import { fuente } from '../../estilo/fuentes';
-import { ALTURA, sombraSilueta } from './sombras';
+import { ALTURA, sombraCaja, sombraDe, sombraSilueta } from './sombras';
 
 /**
  * Recortes que levitan, estilo Vox (DIRECCION_EXPEDIENTE §11): piezas en semitono con borde blanco de tijera que entran
@@ -86,6 +86,7 @@ const canal = (hex: string, i: number) => parseInt(hex.slice(1 + 2 * i, 3 + 2 * 
 /** El filtro: semitono (opcional) y borde blanco de tijera con su sombra corta de papel. */
 export const FiltroRecorte: React.FC<{ id: string; semitono: boolean; trama: number; tinta: string; papel: string; borde: number; elevado: number }> = ({ id, semitono, trama, tinta, papel, borde, elevado }) => {
   const tm = (c: number) => `${(canal(papel, c) - canal(tinta, c)).toFixed(3)} 0 0 0 ${canal(tinta, c).toFixed(3)}`;
+  const sombra = sombraDe(mix(ALTURA.recorte, 42, elevado));
   return (
     <svg width={0} height={0} style={{ position: 'absolute' }}>
       <defs>
@@ -117,9 +118,10 @@ export const FiltroRecorte: React.FC<{ id: string; semitono: boolean; trama: num
               <feComposite in2="corte" operator="in" result="borde" />
             </>
           ) : <feOffset in="SourceAlpha" dx={0} dy={0} result="borde" />}
-          <feGaussianBlur in="borde" stdDeviation={mix(2.5, 14, elevado)} result="sb" />
-          <feOffset in="sb" dx={mix(3, 16, elevado)} dy={mix(5, 26, elevado)} result="so" />
-          <feColorMatrix in="so" type="matrix" values={`0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 ${mix(0.5, 0.32, elevado).toFixed(3)} 0`} result="sombra" />
+          {/* la sombra sale de sombras.ts (una sola luz): pegado, altura de papel; en el aire, 42 px */}
+          <feGaussianBlur in="borde" stdDeviation={sombra.blur * 0.6} result="sb" />
+          <feOffset in="sb" dx={sombra.x} dy={sombra.y} result="so" />
+          <feColorMatrix in="so" type="matrix" values={`0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 ${(sombra.alfa + sombra.contacto * 0.3).toFixed(3)} 0`} result="sombra" />
           <feMerge>
             <feMergeNode in="sombra" />
             {borde > 0 ? <feMergeNode in="borde" /> : null}
@@ -273,7 +275,7 @@ export const Exageracion: React.FC<{
       {tira && kT > 0 ? (
         <div style={{ position: 'absolute', left: padre * 0.5, top: padre * (yCadena + 0.36), transform: `translate(-50%, -50%) rotate(-3deg) scale(${mix(1.3, 1, kT)})`, opacity: clamp(kT * 3),
           whiteSpace: 'nowrap', background: '#efe8d8', color: '#231a12', fontFamily: fuente.maquina, fontSize: Math.max(22, padre * 0.075), padding: '5px 14px 4px',
-          boxShadow: '0 3px 5px rgba(0,0,0,.4)', borderLeft: '5px solid #231a12' }}>{tira}</div>
+          boxShadow: sombraCaja(ALTURA.papel), borderLeft: '5px solid #231a12' }}>{tira}</div>
       ) : null}
     </>
   );

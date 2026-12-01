@@ -21,13 +21,42 @@ export const RUTAS_MOSAICO = {
   veta: 'imagenes/expediente/corcho/corcho-mosaico.jpg',
   liso: 'imagenes/expediente/corcho/corcho-mosaico-liso.jpg',
 } as const;
+/** Manchas grandes de luz y sombra, en una loseta de otro periodo (1536 px): encima del corcho, tapan el motivo repetido. */
+export const RUTA_MANCHAS = 'imagenes/expediente/corcho/corcho-manchas.png';
+const LOSETA_MANCHAS = 1536;
 
 const LOSETA = 1024;
 /** Cuánto se corre cada fila respecto de la anterior (px): un número sin divisor común con la loseta. */
 const CORRE = 389;
 const mod = (a: number, n: number) => ((a % n) + n) % n;
 
-export const CorchoSinFin: React.FC<{ vista: Vista; variante?: keyof typeof RUTAS_MOSAICO; loseta?: number }> = ({ vista, variante = 'liso', loseta = LOSETA }) => {
+/** Losetas que tocan la vista, en filas corridas como ladrillos. */
+const mosaico = (vista: Vista, src: string, loseta: number, corre0: number, clave: string): React.ReactNode[] => {
+  const out: React.ReactNode[] = [];
+  const j0 = Math.floor(vista.y0 / loseta), j1 = Math.floor(vista.y1 / loseta);
+  for (let j = j0; j <= j1; j++) {
+    const corre = mod(j * corre0, loseta);
+    const i0 = Math.floor((vista.x0 - corre) / loseta), i1 = Math.floor((vista.x1 - corre) / loseta);
+    for (let i = i0; i <= i1; i++) {
+      out.push(<Img key={`${clave}${i}_${j}`} src={src} style={{ position: 'absolute', left: i * loseta + corre - 0.5, top: j * loseta - 0.5, width: loseta + 1, height: loseta + 1 }} />);
+    }
+  }
+  return out;
+};
+
+/**
+ * `manchas` (0–1): opacidad de la capa de manchas de baja frecuencia. Con 0 no se monta (como en la primera versión de la
+ * muestra 20, donde el motivo de la loseta se alcanzaba a ver en los planos vacíos).
+ */
+export const CorchoSinFin: React.FC<{ vista: Vista; variante?: keyof typeof RUTAS_MOSAICO; loseta?: number; manchas?: number }> = ({ vista, variante = 'liso', loseta = LOSETA, manchas = 0 }) => {
+  if (manchas > 0) {
+    return (
+      <>
+        {mosaico(vista, compartido(RUTAS_MOSAICO[variante]), loseta, CORRE, 'c')}
+        <div style={{ position: 'absolute', left: 0, top: 0, opacity: manchas }}>{mosaico(vista, compartido(RUTA_MANCHAS), LOSETA_MANCHAS, 613, 'm')}</div>
+      </>
+    );
+  }
   const j0 = Math.floor(vista.y0 / loseta), j1 = Math.floor(vista.y1 / loseta);
   const src = compartido(RUTAS_MOSAICO[variante]);
   const losetas: React.ReactNode[] = [];

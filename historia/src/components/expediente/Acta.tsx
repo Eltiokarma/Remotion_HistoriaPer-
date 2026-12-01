@@ -5,6 +5,7 @@ import { fuente } from '../../estilo/fuentes';
 import { textura } from '../../estilo/recursos';
 import { TINTA } from './Corcho';
 import { BANDOS, MarcoBando, PestanaBando, type Bando } from './Bandos';
+import { sombraCaja } from './sombras';
 import { FotoExpediente, type FotoProps } from './Foto';
 
 /**
@@ -254,7 +255,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
           </g>
         </svg>
         {/* la hoja del acta */}
-        <div style={{ position: 'absolute', left: 250, top: 112, width: 1420, height: 930, transform: `rotate(-0.8deg) translateY(${golpe}px)`, boxShadow: '0 4px 6px rgba(0,0,0,.3), 0 18px 40px rgba(0,0,0,.35)' }}>
+        <div style={{ position: 'absolute', left: 250, top: 112, width: 1420, height: 930, transform: `rotate(-0.8deg) translateY(${golpe}px)`, boxShadow: `${sombraCaja(3)}, ${sombraCaja(46)}` }}>
           <Papel color="#efe7d6" envejecido={0.22} />
           {/* el bando: franja de color en el canto de arriba y la pestaña que sobresale de la hoja */}
           {bandos.length ? (

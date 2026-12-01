@@ -22,6 +22,7 @@ import { MuestraRecortes } from '../muestras/18-expediente/MuestraRecortes';
 import { MuestraCorchoMascotas, TOTAL_19B } from '../muestras/19-mascotas-en-el-video/MuestraCorchoMascotas';
 import { MuestraRespiro, TOTAL_19A } from '../muestras/19-mascotas-en-el-video/MuestraRespiro';
 import { MuestraLineaDeTiempo, TOTAL_20 } from '../muestras/20-linea-de-tiempo/Muestra';
+import { MuestraLineaDeTiempoB, TOTAL_20B } from '../muestras/20-linea-de-tiempo/MuestraB';
 import { ALTO, ANCHO, DURACION, FPS } from './comun';
 
 /**
@@ -58,6 +59,7 @@ const MUESTRAS: { id: string; componente: React.FC; frames?: number }[] = [
   { id: 'lab-19a-respiro', componente: MuestraRespiro, frames: TOTAL_19A },
   { id: 'lab-19b-corcho-mascotas', componente: MuestraCorchoMascotas, frames: TOTAL_19B },
   { id: 'lab-20-linea-de-tiempo', componente: MuestraLineaDeTiempo, frames: TOTAL_20 },
+  { id: 'lab-20b-linea-de-tiempo', componente: MuestraLineaDeTiempoB, frames: TOTAL_20B },
 ];
 
 /** Cada muestra lleva la misma precarga de texturas que los episodios (VideoLargo). */

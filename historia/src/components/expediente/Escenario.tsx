@@ -19,8 +19,9 @@ import { Img, staticFile } from 'remotion';
  */
 export type CapaEscenario = {
   id: string;
-  /** Ruta desde public/. */
-  src: string;
+  /** Ruta desde public/. Sin ella, la capa dibuja `nodo` (polvo, bruma: algo hecho por programa), centrado en (x, y). */
+  src?: string;
+  nodo?: ReactNode;
   /** Centro y ancho en px de diseño (1920 × 1080); `alto` solo si hay que forzarlo. */
   x: number; y: number; ancho: number; alto?: number;
   profundidad: number;
@@ -54,8 +55,8 @@ export const Escenario: React.FC<{
                 <div style={{ position: 'absolute', left: -c.sombra.ancho / 2, top: c.sombra.dy - c.sombra.ancho * 0.06, width: c.sombra.ancho, height: c.sombra.ancho * 0.12, borderRadius: '50%',
                   opacity: (c.opacidad ?? 1) * (c.sombra.alfa ?? 0.5), background: 'radial-gradient(ellipse at center, rgba(40,22,8,.75) 0%, rgba(40,22,8,.3) 50%, transparent 72%)' }} />
               ) : null}
-              <Img src={staticFile(c.src)} style={{ position: 'absolute', left: -c.ancho / 2, top: 0, width: c.ancho, height: c.alto, maxWidth: 'none', opacity: c.opacidad ?? 1,
-                transform: `translateY(-50%) scaleX(${c.voltea ? -1 : 1}) rotate(${c.giro ?? 0}deg)`, transformOrigin: c.origen ?? '50% 100%' }} />
+              {c.src ? <Img src={staticFile(c.src)} style={{ position: 'absolute', left: -c.ancho / 2, top: 0, width: c.ancho, height: c.alto, maxWidth: 'none', opacity: c.opacidad ?? 1,
+                transform: `translateY(-50%) scaleX(${c.voltea ? -1 : 1}) rotate(${c.giro ?? 0}deg)`, transformOrigin: c.origen ?? '50% 100%' }} /> : <div style={{ position: 'absolute', left: 0, top: 0, opacity: c.opacidad ?? 1 }}>{c.nodo}</div>}
             </div>
           );
         })}

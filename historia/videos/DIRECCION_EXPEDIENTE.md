@@ -382,6 +382,19 @@ marcado *propuesta* es cómo se resuelve y se confirma en la muestra 20.
   ```
   Un hito sin `fuente` o con fecha dudosa lleva `[VERIFICAR]` y no entra a un render final. Duraciones (un cargo de
   1761 a 1776) se dibujan como barra sobre el riel, no como punto.
+- *Extensión, probada en la muestra 20* (2026-12-01; pendiente del visto bueno de Gerson): **escala por tramo**. Cada tramo
+  puede llevar su propio `px_por_ano`, que manda sobre el general dentro de sus años:
+  ```json
+  "tramos": [{ "id": "t1", "desde": 1555, "hasta": 1580, "titulo": "Siglo XVI", "px_por_ano": 60 },
+             { "id": "t2", "desde": 1580, "hasta": 1750, "titulo": "Los cargos en venta", "px_por_ano": 16 },
+             { "id": "t3", "desde": 1750, "hasta": 1790, "titulo": "Ulloa contra la red", "px_por_ano": 200 }]
+  ```
+  Por qué: con una sola escala, de 1560 a 1761 hay o miles de px de corcho vacío o los años densos (1758–1764) apretados
+  sin sitio para sus piezas. Los siglos quietos se comprimen y los años con muchas piezas se abren. Donde cambia la escala
+  la cinta hace un **doblez** a la vista, para que se note que el tiempo se comprime: no se disimula. Un tramo sin
+  `px_por_ano` usa el general; los años que no cubre ningún tramo, también. El cálculo es el mismo en
+  `src/components/expediente/Linea.tsx` (`xDeAno`) y en `scripts/expediente_lib.py` (`x_de_ano`). Regla de uso: de 150 a
+  250 px por año donde haya tres o más piezas en un lustro; de 10 a 20 donde solo pasan uno o dos hitos por siglo.
 - **Corcho más grande o infinito**: se hace por programación (*propuesta*: textura de corcho en mosaico sin costura y
   mundo de ancho libre; solo se dibuja lo que cae cerca de la cámara, que además abarata el render). Higgsfield queda
   para texturas y detalles, no para el tablero entero.

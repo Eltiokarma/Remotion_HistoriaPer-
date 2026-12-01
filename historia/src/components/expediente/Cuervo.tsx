@@ -19,7 +19,9 @@ export type PoseCuervo =
   // segunda hoja (muestra 19, `mascotas/cuervo-hoja-2.png`)
   | 'chinche-frente' | 'chinche-perfil' | 'suelta-galleta' | 'alas'
   // hojas 3 y 4 (A3 del Ep. 1, recursos_A3.md): vuelo, aterrizaje y el conito de plata piña en el pico
-  | 'vuela-arriba' | 'vuela-abajo' | 'aterriza' | 'cono' | 'vuela-cono';
+  | 'vuela-arriba' | 'vuela-abajo' | 'aterriza' | 'cono' | 'vuela-cono'
+  // hoja de la moneda (A2 del Ep. 2; pendiente 3 de pendientes_compartidos_A2.md): parado con la moneda, picoteándola y en vuelo
+  | 'moneda' | 'picotea-moneda' | 'vuela-moneda';
 
 type Medida = { w: number; h: number; /** punto de apoyo en px de la pieza: patas o punta de la aguja */ apoyo: [number, number] };
 
@@ -40,6 +42,10 @@ export const POSES_CUERVO: Record<PoseCuervo, Medida> = {
   aterriza: { w: 772, h: 679, apoyo: [410, 669] },
   cono: { w: 495, h: 829, apoyo: [249, 818] },
   'vuela-cono': { w: 833, h: 658, apoyo: [502, 647] },
+  // a ojo sobre los PNG (muestra 20, pasada B): patas en el borde de abajo
+  moneda: { w: 521, h: 767, apoyo: [215, 757] },
+  'picotea-moneda': { w: 1224, h: 609, apoyo: [470, 600] },
+  'vuela-moneda': { w: 1323, h: 963, apoyo: [560, 900] },
 };
 
 /** La chinche marrón de la segunda hoja, sola: punta de la aguja en (127, 286) de 259 × 291. */
