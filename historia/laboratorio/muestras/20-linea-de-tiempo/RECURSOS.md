@@ -21,6 +21,8 @@ Son recursos de laboratorio: **ninguno está aprobado por Gerson**.
 | Antes (`balance`, 2026-12-01) | 669 |
 | Después de la tanda de 5 imágenes | **657,75** |
 | **Gastado** | **11,25** (tope de la muestra: 40). Sin repeticiones: ninguna salida falló la revisión |
+| Pasada B: después de la hoja de recortes de los hitos | **655,75** |
+| **Gastado en la pasada B** | **2** (tope de la pasada: 40). Total de la muestra: **13,25** |
 
 Costo cotizado con `estimate_image_cost` y coincidente con el saldo: 2 créditos por imagen (`high`, 2k) y 3,25 la de 4k.
 
@@ -35,6 +37,8 @@ Ruta base: `historia/public/compartido/imagenes/expediente/`.
 | `escenarios/reparto/fondo-pueblo-4k.png` (original) → `escenarios/reparto/fondo-pueblo.jpg` | `de159da0-2353-4b92-9b32-27ee60fb57ae` | 3,25 |
 | `hojas/mulas-hoja.png` → `escenarios/reparto/{mula-telas,mula-cajones,mula-sacos}.png` | `ce3f8227-c886-4f4a-bfae-ac755d530d03` | 2 |
 | `hojas/mesa-reparto-hoja.png` → `escenarios/reparto/mesa-mercancias.png` | `b6648fcd-5ce0-4e2a-b675-852290d7e2cf` | 2 |
+| `hojas/recortes-hoja-hitos.png` → `recortes/{vara-corregidor,casa-corregidor,bocamina,horno-azogue}.png` (pasada B) | `7d0412fc-0b11-4894-85d7-785f891f776f` | 2 |
+| `corcho/corcho-manchas.png` (1536 × 1536, manchas de baja frecuencia; pasada B) | por programación | 0 |
 | `corcho/corcho-mosaico.jpg`, `corcho/corcho-mosaico-liso.jpg` (1024 × 1024, sin costura) | por programación, desde `corcho/corcho-fondo.jpg` de la muestra 18 | 0 |
 
 ## Prompts (tal cual se enviaron)
@@ -92,6 +96,27 @@ Ruta base: `historia/public/compartido/imagenes/expediente/`.
 > and a quill in an inkwell, two wooden crates under the table. Only the table and the goods: no people, no hands, no
 > background, no ground, fully transparent background above and around, clean cut edges. No text, no letters, no numbers,
 > no price tags.
+
+**6 · Pasada B · recortes del mundo de cada hito** (16:9, 2k, transparente)
+
+> Sheet of four separate paper cut-out objects in the style of Vox explainer collage: black-and-white newspaper halftone
+> dots with a slight warm sepia tone, every object surrounded by an irregular white scissor-cut paper border, each object
+> clearly separated from the others with wide empty transparent gaps, arranged in a row, no shadows touching each other.
+> Colonial Peru, 18th century. 1) a tall wooden staff of office of a Spanish colonial magistrate (vara de justicia): a long
+> straight dark wooden rod with a small silver knob on top and a short silver ferrule, standing vertically, plain, no
+> cross, no flag. 2) a two-storey Spanish colonial town house of a provincial official seen from the front: whitewashed
+> adobe walls, clay tile roof, a carved wooden balcony on the upper floor, a large wooden door with studs, no people. 3)
+> the timber-framed entrance of a mine adit (bocamina) cut into a rocky Andean hillside, with wooden props and lintel, a
+> dark tunnel mouth, a pile of ore rubble and a pickaxe leaning beside it, no people. 4) an 18th-century mercury smelting
+> furnace: a low adobe-and-brick kiln with a row of clay pipe condensers (aludeles) laid on a sloping bench beside it and a
+> little smoke rising from the chimney, no people. Transparent background. No text anywhere, no letters, no numbers, no
+> people, no faces.
+
+Revisión de la hoja 6: sin texto ni personas. **[VERIFICAR]** con fuente de cultura material antes de un episodio: la
+vara del corregidor (vara de justicia con puño de plata), la casa de dos pisos con balcón como «casa del corregidor» (es
+una casona genérica) y, sobre todo, el **horno de aludeles** de Huancavelica y la forma de la bocamina (Santa Bárbara). En
+la pasada B también se usan recortes que ya existían (muestra 18 y A3): frasco de azogue, llave de la caja real, pluma y
+tintero, sello de lacre, bolsa de monedas, y las poses del cuervo con la moneda.
 
 ## Revisión (cada salida mirada a tamaño de hoja y recortada)
 

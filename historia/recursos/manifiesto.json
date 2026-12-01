@@ -46,6 +46,11 @@
       "bytes": 1717808,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/corcho/corcho-manchas.png": {
+      "sha256": "0452f7dcd13757f2ac8e642cd06ae4858e05c2a10beb453f9a411acb4b72ed40",
+      "bytes": 266102,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/corcho/corcho-mosaico-liso.jpg": {
       "sha256": "cd02e0400a6b6f4c528c55198e85f444be832b0f549bdc3fa57907081c734ab8",
       "bytes": 148629,
@@ -184,6 +189,11 @@
     "public/compartido/imagenes/expediente/hojas/recortes-hoja-ep2.png": {
       "sha256": "717e4b6c369cb06eb182a93999ad1190c3e9463ad7ff25b0680d04f975116df9",
       "bytes": 8718519,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/hojas/recortes-hoja-hitos.png": {
+      "sha256": "14449e0bb937f1b0fdb661c4ca122025e9750c4df84cfd5cbc037dfc1f04d5d4",
+      "bytes": 8056170,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/hojas/utileria-hoja-1.png": {
@@ -521,6 +531,11 @@
       "bytes": 1780737,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/recortes/bocamina.png": {
+      "sha256": "ce8a8bebb3b8a4ef8e12ae8d9ec33c40ebfcd157ebd842086102c8eae9450690",
+      "bytes": 2414590,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/recortes/bolsa-monedas.png": {
       "sha256": "626ebbb5383a5527299e4837d56cb2fdafe4a61614f0c69c62103887ae33bfcc",
       "bytes": 1761974,
@@ -536,6 +551,11 @@
       "bytes": 992810,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/recortes/casa-corregidor.png": {
+      "sha256": "40cb17f56ec4c236296405ad0798e4a516296a96f244329d2ed6d8a89be2514c",
+      "bytes": 2571311,
+      "subido": "2026-12-01"
+    },
     "public/compartido/imagenes/expediente/recortes/cuerpo-levita.png": {
       "sha256": "3b2e0019de13a1b18b68886ac4e5b36411d8777364c4f62b603ced324d51fd3e",
       "bytes": 5585628,
@@ -549,6 +569,11 @@
     "public/compartido/imagenes/expediente/recortes/frasco-azogue.png": {
       "sha256": "ae2f3d79b47745d6084aa9f929dc14133dca539a8b34121afd9f8375397a22f5",
       "bytes": 1770440,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/horno-azogue.png": {
+      "sha256": "5ea5888c96953b7710d0faf0daefa5dd198659aae854441a6e4279806d4bdb07",
+      "bytes": 1926855,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/recortes/lentes-oscuros.png": {
@@ -619,6 +644,11 @@
     "public/compartido/imagenes/expediente/recortes/sobre-apreton.png": {
       "sha256": "e559d66894b7cff27d4805e6300afe8647b51e5465e9a58a698cea25d749c5d5",
       "bytes": 1802686,
+      "subido": "2026-12-01"
+    },
+    "public/compartido/imagenes/expediente/recortes/vara-corregidor.png": {
+      "sha256": "34cf0a8f34b80ca76eec664c73a6b526ea447cb6827c3b91ba62f4687eb5195c",
+      "bytes": 347944,
       "subido": "2026-12-01"
     },
     "public/compartido/imagenes/expediente/utileria/fajo-billetes.png": {

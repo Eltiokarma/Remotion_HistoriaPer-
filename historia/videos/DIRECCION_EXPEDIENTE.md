@@ -382,6 +382,15 @@ marcado *propuesta* es cómo se resuelve y se confirma en la muestra 20.
   ```
   Un hito sin `fuente` o con fecha dudosa lleva `[VERIFICAR]` y no entra a un render final. Duraciones (un cargo de
   1761 a 1776) se dibujan como barra sobre el riel, no como punto.
+- **Riel arriba** (decisión de Gerson del 2026-12-01, después de ver la muestra 20 A): la línea de tiempo va en la **parte
+  superior del cuadro**, no en el medio, para que las flechas de las relaciones no crucen por encima del riel. Todas las
+  piezas cuelgan **debajo**. Los dos carriles dejan de ser «arriba y abajo del riel» y pasan a ser **dos franjas de altura
+  bajo el riel**: en `linea.json`, `carril: "arriba"` es la franja cercana y `"abajo"` la lejana (se alternan para que dos
+  etiquetas de fechas vecinas no se pisen). Las barras de duración se apilan pegadas bajo la cinta, una fila por barra; las
+  fotos y las fichas van más abajo, unidas a su etiqueta por un hilo. El **riel de cuadro** (la tira fina cuando la cámara
+  entra en una foto o una escena) también va arriba. En código: `<RielMundo lado="abajo">` y `<RielCuadro arriba>`
+  (`src/components/expediente/Linea.tsx`); la muestra 20 B (`laboratorio/muestras/20-linea-de-tiempo/MuestraB.tsx`) es el
+  ejemplo. Esto corrige la *propuesta de forma* de arriba donde dice «las piezas cuelgan arriba y abajo de su fecha».
 - *Extensión, probada en la muestra 20* (2026-12-01; pendiente del visto bueno de Gerson): **escala por tramo**. Cada tramo
   puede llevar su propio `px_por_ano`, que manda sobre el general dentro de sus años:
   ```json

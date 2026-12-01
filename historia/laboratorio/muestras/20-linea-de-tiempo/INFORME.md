@@ -7,7 +7,60 @@ episodio: los guiones y los `linea.json` de los episodios los escriben los pasos
 **Qué demuestra.** Que la dirección v2 (§17) sale por programación en Remotion, con piezas reutilizables y datos por
 delante: un tramo real del Ep. 1, con su voz ya grabada, ordenado sobre una línea de tiempo en vez de un corcho único.
 
-## El clip
+## Pasada B (1 de diciembre de 2026): «más detallado y visual», y el riel arriba
+
+Gerson vio la A: le gustó «la mayoría de cosas» (bandos, anclas, viaje, utilería) y pidió dos cambios: el cuadro más
+detallado y visual, y **la línea de tiempo en la parte superior**, para que las flechas no crucen el riel. La A queda como
+estaba (`out/muestra20.mp4`, `Muestra.tsx`); la B es otra composición con los mismos datos y la misma voz.
+
+| | |
+|---|---|
+| Previa de entrega (escala 0,5) | `historia/out/muestra20b.mp4` · 960 × 540, 30 fps, **2310 cuadros = 77,0 s**, con sonido |
+| Vista ligera (crf 30) | `historia/out/muestra20b-vista.mp4` |
+| Composición | `lab-20b-linea-de-tiempo` · `MuestraB.tsx`, `linea-b.json`, `plan-b.json` → `construir.py --b` → `tiempos-b.json` |
+| Render (medido, escala 0,5, en caliente, contenedor de 4 hilos) | 115,7 s de pared = **1,50 s por segundo de video** · pico PSS 2579 MB |
+| Revisor automático | 2310 cuadros, cero parpadeos globales y cero cuadros vacíos; **un parpadeo local** en el cuadro 359 (el cuervo cambia de pose al posarse en la mesa), observado y sin corregir |
+
+A 1080p la B **no se midió**. Dura 77 s: la voz termina en 47,6 s («diez mil pesos») y el resto son la sorpresa, la
+utilería, dos actas con tiempo de lectura (9,5 y 10,3 s) y la leyenda.
+
+| Pedido | Antes (A) | Después (B) | Cómo se comprueba |
+|---|---|---|---|
+| **Riel arriba** (Gerson) | Cinta al medio, hitos a los dos lados; tres flechas cruzaban la cinta | Cinta en el borde de arriba; todo cuelga debajo en dos franjas (etiquetas a 205 y 356 px), barras apiladas bajo la cinta. **Ninguna flecha cruza la cinta.** Riel de cuadro también arriba | `RielMundo lado="abajo"`, `RielCuadro arriba`; cuadros de 28,5 · 37,5 · 46,0 s |
+| Voz | Terminaba en «así se cobraba el premio del virrey» | Termina en «diez mil pesos» (`plan-b.json`); la utilería cae en el silencio después de la sorpresa, con `tarde_motivo` | `construir.py --b` |
+| Encuadre | Planos abiertos a ×0,94–1; piezas de 185–205 px | La cámara va a lo que se nombra: ×1,2 al corregidor, ×1,12 al reparto, ×0,92–1,08 en 1761, ×1,5–1,6 a Amat; piezas de 250–460 px. El plano abierto (×0,8) solo es la llegada del viaje | Cuadros de 5 · 8,6 · 33,2 · 37,5 s |
+| Densidad con sentido | Solo fichas, fotos y etiquetas | Junto a cada hito, recortes de su mundo, entrando con o después de su ancla: la vara y la casa del corregidor; el horno, la bocamina y el frasco de azogue de Huancavelica; la llave de la caja real (1633); pluma y tintero (1749 y el juicio); el lacre del virrey; la bolsa de monedas del soborno | 2 créditos (una hoja de cuatro recortes); el resto ya existía |
+| Profundidad en planos quietos | Todo en z = 0 salvo Amat | Capas reales: corcho 0 · cinta 10 · gato 18 · piezas 26 · cuervo 60 · recortes 90–190. Deriva lenta del punto de fuga (±130 px, 17 s de periodo) y del giro (±1,5°): los recortes se separan del tablero | Se ve en movimiento; en cuadro quieto, por las sombras |
+| El reparto con vida | Fondo, tres mulas, mesa | Paneo del doble sobre el fondo 4k, bruma al ras del suelo, polvo de los cascos y de la mesa al asentarse, y el cuervo | Cuadro de 12,9 s |
+| Salida de marco hacia el corcho | Solo Amat | El cuervo sale de la foto del reparto con la moneda y se posa en su chinche (14,0–15,2 s) | Cuadro de 14,6 s |
+| Mascotas que actúan | El cuervo posado; la sorpresa | **Escalón 1:** el cuervo se mete en la foto, picotea una moneda de la mesa, se la lleva, sale del marco y viaja con ella. **Escalón 2:** el gato se asoma por detrás de la foto de Holgado al aparecer el soborno, salta con la cifra, y después la sorpresa sobre ocre | Cuadros de 12,9 · 14,6 · 46,0 · 47,3 s |
+| Actas | Dos actas densas, 3,4 s cada una: no se leían | Tres filas por acta, letra normal (no densa), a máquina a 28 letras por segundo; 161 y 175 letras en 9,5 y 10,3 s de plano (17 por segundo) | Cuadros de 61,5 y 72,5 s |
+| La cadena tapaba la boca | Sí | Cuelga del cuello hacia abajo: la boca se ve | Cuadro de 52,5 s |
+| Motivo repetido del corcho | Se notaba en planos vacíos | Segunda capa de manchas de baja frecuencia en una loseta de otro periodo (1536 px), corrida 613 px por fila | `CorchoSinFin manchas={1}` |
+| Sombras | `Recorte`, `Gato`, `Acta` con su propio desplazamiento | Los tres usan `sombras.ts`. Los sellos son tinta: no llevan sombra | — |
+| Riel legible | 86 px, décadas a 35 px | 104 px, décadas a 46 px, etiquetas a 36 / 26 / 20 px | — |
+
+**Añadido al repo en esta pasada:** `scripts/marcas_voz.py` (marcas por palabra con faster-whisper; probado con `s04`), las
+poses `moneda`, `picotea-moneda` y `vuela-moneda` en `Cuervo.tsx` (pendiente 3 del A2), `nodo` en las capas de
+`Escenario`, y en `DIRECCION_EXPEDIENTE.md` §17.2 el riel arriba (decisión de Gerson) y la escala por tramo (extensión).
+
+**Queda a la vista en la B, sin corregir:**
+
+1. Los dos primeros segundos son la cinta y corcho vacío (la voz nombra al corregidor en 2,6 s y nada entra antes).
+2. La llegada del viaje (24–25 s) tiene la mitad derecha vacía: Amat y Holgado todavía no fueron nombrados.
+3. En los acercamientos a Amat la cinta sale de cuadro unos 4 s y no hay riel de cuadro (solo aparece dentro de la foto).
+4. La etiqueta del juicio (franja lejana) queda pegada a la de Amat (franja cercana): se leen, pero están apretadas.
+5. El gato se asoma detrás de la foto de Holgado: es una autoridad, no una víctima, pero conviene que Gerson lo vea.
+6. Los recortes nuevos (vara, casa, horno de aludeles, bocamina) llevan `[VERIFICAR]` de cultura material.
+7. La deriva de la cámara es movimiento sin beat de voz: se pidió y es lenta, pero choca con «toda cámara con motivo»
+   (`CLAUDE.md` §4). Si molesta, se baja a la mitad o se deja solo el punto de fuga.
+8. Sin prueba con otra persona. Sin música.
+
+**Decisiones nuevas para Gerson:** (9) deriva de la cámara: así · a la mitad · **solo el punto de fuga**; (10) recortes
+junto a cada hito: **dos o tres por hito, solo de su mundo** · menos; (11) actas: **tres filas con tiempo de lectura**
+· completas en una escena propia de 20–30 s.
+
+## Versión A: el clip
 
 | | |
 |---|---|
@@ -237,6 +290,11 @@ Tres renders completos y unos 60 cuadros mirados (hojas de 6 y cuadros a tamaño
 | 8 | El puro y «cerrando un trato» | forzarlos en el Ep. 1 · **esperar una negociación con página** | Esperar |
 
 ## Cómo usar las piezas (para quien arme un episodio)
+
+**Desde la pasada B el punto de partida es `MuestraB.tsx`** (riel arriba, capas en Z, recortes por hito). Lo de abajo
+vale igual, con estos cambios: `<RielMundo lado="abajo">`, `<RielCuadro arriba>`, la cámara con `y = 540 / escala − 110` para
+que la cinta quede en el borde de arriba, las etiquetas a 205 y 356 px bajo el eje (`FRANJA`), las fotos desde 470 px, y cada
+grupo en su `<Capa z>`: flechas e hilos en 0, cinta en 10, piezas en 26, recortes (`<Recorte>` con `semitono={false}`) entre 90 y 190.
 
 1. **Escribe `videos/<ep>/linea.json`** con el esquema de `Linea.tsx`. Un hito por suceso con fecha. `ancla_voz` es texto
    exacto de la narración. Sin página, `"verificar": "motivo"`.
