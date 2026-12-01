@@ -50,6 +50,7 @@ Las citas van como están en el libro. «Voz» quiere decir que el dato se dice;
 | `MÁS DE 150 VECES` | pantalla | 30 000 ÷ 200 = 150 | — | [INF] |
 | «En menos de seis años, el acusado era él» | voz | lo acusan en la segunda averiguación, la de Holgado (posterior a fines de 1761), y deja el Perú en 1764 | 88; 84 | [Q], con el plazo calculado por nosotros |
 | La pregunta central | voz | «Empieza el abuso del Perú desde aquellos que debieran corregirlo» | 72 | [Q→Ulloa y Juan] |
+| Ficha del giro (A2): `1758 · LLEGA A LIMPIAR LA MINA` / `ANTES DE 1764 · EL ACUSADO ES ÉL` | pantalla | llega en noviembre de 1758 (p. 59); «intentó limpiar» es la voz; lo acusan «de haber cometido los mismos delitos de corrupción que él había denunciado» en la averiguación de Holgado, posterior a fines de 1761 (p. 88), y deja el Perú en 1764 (p. 84). Dice «antes de 1764» porque el libro no fecha la acusación | 59; 84; 88 | [Q] |
 
 ### ESC 1 · El informe secreto
 
@@ -66,6 +67,8 @@ Las citas van como están en el libro. «Voz» quiere decir que el dato se dice;
 | La cita | voz | «Empieza el abuso del Perú desde aquellos que debieran corregirlo» («Discurso», f. 830) | 72 y n. 30 | [Q→Ulloa y Juan] |
 | A quién se referían | voz | «Se referían así a la colusión de la más alta autoridad, el virrey, con los grupos de intereses locales.» | 72 | [Q] |
 | El texto fundador | voz (paráfrasis) y pantalla | «puede considerársele como un texto fundador de la tradición anticorrupción en las letras hispanas y peruanas» | 62 | [Q] |
+| Ficha de Quiroz en su primera mención (A2): `ALFONSO W. QUIROZ · HISTORIADOR` / `HISTORIA DE LA CORRUPCIÓN EN EL PERÚ (2013)` | pantalla | el libro de la serie (ver «Q», arriba: IEP / IDL, 2013); «historiador»: `../001-el-hombre/fuentes.md` (Contreras, *Economía*, 2013, p. 212) | — | [Q] |
+| La re-promesa (A2): «Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está por qué Ulloa perdió.» | voz | adelanta lo que dice la ESC 6 con Quiroz: «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales, y perdió»; «ese abuso» es el de la cita de la p. 72 | 83-84; 72 | [Q] |
 | La entrada de corruptela, 1729 | voz (paráfrasis) y pantalla (entera) | «Por alusión vale mala costumbre, o abuso, introducido contra la ley que no debe alterarse. Lat. Abusus, Corruptela. RECOP. Lib.7 tit.10\|11. Como dicen que se acostumbra en algunos de los lugares: pues es injusta esta extorsión y corruptela. SOLORZ. Polit. lib. 5. cap. 2. Pero no por ello puedo aprobar la costumbre, o mejor decir, corruptela de algunos Corregidores [...]» | 76, n. 39; 43, n. 13 | [Q] |
 
 ### ESC 2 · Cargos en venta
@@ -179,7 +182,7 @@ Las citas van como están en el libro. «Voz» quiere decir que el dato se dice;
 | «la misma autoridad despótica» | voz | «los intendentes y los subdelegados comenzaron a asumir la misma autoridad despótica que los corregidores» | 117 | [Q] |
 | El reparto siguió | voz | «En efecto, la venta forzada de mercaderías a los indios prosiguió.» | 117 | [Q] |
 | Areche, «impopular»; Escobedo llamado a Madrid en 1787 | voz y pantalla | «Fue solo tras la partida del impopular Areche» (p. 113); «En 1787… Escobedo fue llamado a Madrid y tuvo que entregar la autonomía fiscal-administrativa de su superintendencia a Croix» (p. 116) | 113; 116 | [Q] |
-| El año de la ejecución de Túpac Amaru II | pantalla, solo si se confirma | el libro no lo da | — | [VERIFICAR] |
+| El año de la ejecución de Túpac Amaru II | no va: fuera de este corte (A2, 1 dic. 2026) | el libro no lo da; la pantalla dice «FUE APRESADO Y EJECUTADO» sin año y la voz no lo nombra. Si un corte futuro lo pone, se busca fuente antes | — | sin usar |
 
 ### ESC 8 · Residencias que no castigaban
 
@@ -248,16 +251,17 @@ Ninguna se descargó todavía. Las caras de personas reales no se generan con IA
 
 | Imagen | Qué es | Origen | Licencia | Uso |
 |---|---|---|---|---|
-| Guamán Poma, *Nueva corónica y buen gobierno*, f. 495 | «Corregidor y encomendero tienen pendencias sobre los reales quien ha de llevar más» (fig. 1 de Q, p. 79) | Biblioteca Real de Copenhague, ms. GkS 2232 4º, edición digital citada en Q, p. 77, n. 42 | La obra, de hacia 1615, es de dominio público por antigüedad. **[VERIFICAR]** las condiciones de la reproducción digital de la Biblioteca Real antes de usarla | ESC 4 |
-| Retrato de Manuel de Amat y Junyent | Óleo de Cristóbal Aguilar, 1769, Monasterio de Nazarenas Carmelitas, Lima (fig. 2 de Q, p. 91) | — | La pintura es de dominio público; la foto del libro es de Daniel Giannoni y **no se usa**. **[VERIFICAR]** otra reproducción con licencia clara | ESC 6, medallón redibujado |
-| Retrato de Antonio de Ulloa | — | **[VERIFICAR]** un retrato o grabado de dominio público (Commons, Museo Naval de Madrid) | **[VERIFICAR]** | ESC 0 y siguientes, medallón redibujado |
-| Retrato de Jorge Juan | — | **[VERIFICAR]** | **[VERIFICAR]** | ESC 1 |
-| Retratos de Castelldosrius, Areche y Pezuela | — | **[VERIFICAR]**; si no hay, silueta | **[VERIFICAR]** | ESC 3, 7 y 10 |
-| Túpac Amaru II | — | Silueta sin rasgos. De memoria: no hay un retrato suyo hecho en vida; los que circulan son posteriores **[VERIFICAR]** | — | ESC 7 |
+| Guamán Poma, *Nueva corónica y buen gobierno*, f. 495 | «Corregidor y encomendero tienen pendencias sobre los reales quien ha de llevar más» (fig. 1 de Q, p. 79) | Biblioteca Real de Copenhague, ms. GkS 2232 4º, edición digital citada en Q, p. 77, n. 42 | La obra, de hacia 1615, es de dominio público por antigüedad. Las condiciones de la reproducción digital de la Biblioteca Real quedan por ver si se usa: *fuera de este corte (A2, 1 dic. 2026)*, porque el A2 muestra una portada reconstruida («NUEVA CORÓNICA»), no el folio | ESC 4: no se usa |
+| Retrato de Manuel de Amat y Junyent | Óleo de Cristóbal Aguilar, 1769, Monasterio de Nazarenas Carmelitas, Lima (fig. 2 de Q, p. 91) | — | La pintura es de dominio público; la foto del libro es de Daniel Giannoni y **no se usa**. Otra reproducción con licencia clara queda por buscar si se usa: *fuera de este corte (A2, 1 dic. 2026)*, Amat va en silueta | ESC 6: silueta |
+| Retrato de Antonio de Ulloa | — | por buscar un retrato o grabado de dominio público (Commons, Museo Naval de Madrid) si se quiere redibujar: *fuera de este corte (A2, 1 dic. 2026)* | — | ESC 0 y siguientes: silueta (`medallon-silueta-marino.png`) |
+| Retrato de Jorge Juan | — | por buscar si se quiere redibujar: *fuera de este corte (A2, 1 dic. 2026)* | — | ESC 1: silueta |
+| Retratos de Castelldosrius, Areche y Pezuela | — | por buscar si se quiere redibujar: *fuera de este corte (A2, 1 dic. 2026)* | — | ESC 3, 7 y 10: siluetas |
+| Túpac Amaru II | — | Silueta sin rasgos. De memoria: no hay un retrato suyo hecho en vida; los que circulan son posteriores. No se afirma en voz ni en pantalla: *fuera de este corte (A2, 1 dic. 2026)* | — | ESC 7: silueta |
 | Vega, Alasta, Mesía, Holgado, Aguirre, los veedores | — | Siluetas sin rasgos: no hay retratos conocidos | — | ESC 0 y 6 |
+| Medallón de Alfonso W. Quiroz (A2) | `../../public/videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png`, el del Prólogo: redibujo con Higgsfield de una foto pública que entregó Gerson | ver `../001-el-hombre/fuentes.md`, «Medallón de Quiroz»: el fotógrafo y el enlace quedan por anotar | **Decisión de Gerson, 2026-12-01**: se publica como ilustración basada en la foto, sin pedir permiso al fotógrafo; si hay un reclamo, se cambia por la silueta de la serie | ESC 1, primera mención de Quiroz |
 | Entrada de *corruptela* del *Diccionario de autoridades* (1729) | Texto | Transcrito de Q, p. 76, n. 39, y compuesto en tipografía propia; no es un facsímil | Texto de 1729, de dominio público | ESC 1 |
-| El «Discurso» de 1749 y *Noticias secretas* (1826) | Manuscrito e impreso | Reconstrucciones editoriales propias con el título real; no son facsímiles. Para un facsímil: BPR, ms. II/1468 (la copia de Areche), citado en Q, p. 61, n. 2 **[VERIFICAR]** si se busca | — | ESC 1, 7 y 10 |
-| Plano de la mina de Vasconcelos (1645) | Plano | AGI, Gobierno, Lima, leg. 279, citado en Q, p. 81 | **[VERIFICAR]** si existe reproducción digital con licencia | opcional, ESC 5 |
+| El «Discurso» de 1749 y *Noticias secretas* (1826) | Manuscrito e impreso | Reconstrucciones editoriales propias con el título real; no son facsímiles. Para un facsímil: BPR, ms. II/1468 (la copia de Areche), citado en Q, p. 61, n. 2, si se busca: *fuera de este corte (A2, 1 dic. 2026)* | — | ESC 1, 7 y 10 |
+| Plano de la mina de Vasconcelos (1645) | Plano | AGI, Gobierno, Lima, leg. 279, citado en Q, p. 81 | por ver si existe reproducción digital con licencia: *fuera de este corte (A2, 1 dic. 2026)* | no se usa |
 
 **Mapas.** Costas de Natural Earth (dominio público), como en el episodio 003. Huancavelica, Lima, Pisco, Quito, Cartagena, Panamá, Tinta, Cuzco, Madrid y Londres van en posiciones orientativas, sin fronteras de la época.
 
@@ -265,12 +269,15 @@ Ninguna se descargó todavía. Las caras de personas reales no se generan con IA
 
 ## Pendientes [VERIFICAR]
 
-- Las licencias y reproducciones de la tabla de imágenes.
-- El año de la ejecución de Túpac Amaru II (no está en el libro).
-- Las sentencias que el libro no da: Amat, Holgado, la residencia de Ulloa y Mancera. Fuentes posibles: Whitaker (1935, 1941), Molina Martínez (1995), Brown (2004).
-- Quién nombró a Vega como interino.
-- Las entradas de cohecho y prevaricato del *Diccionario de autoridades*: no se usan.
-- Las definiciones agregadas ([DEF]): interino, corregidor, fiador, visitador e intendente. No son del libro. El Escribano las juzgó el 21 de noviembre de 2026: corrigió interino («mientras no hay titular»), corregidor («la autoridad del rey en una provincia») y fiador («con sus bienes»), y acotó intendente; la de fiador queda por verificar en el DLE.
+Revisión A2 (1 de diciembre de 2026): lo que no sale en la voz ni en la pantalla pasó a *fuera de este corte (A2, 1 dic. 2026)*, tachado y con su motivo; vuelve a esta lista si un corte futuro lo usa.
+
+- ~~Las licencias y reproducciones de la tabla de imágenes~~: fuera de este corte (A2, 1 dic. 2026). En el A2 las personas de la colonia van en silueta y los documentos son reconstrucciones propias; ninguna imagen de la tabla se usa. El medallón de Quiroz tiene la decisión de Gerson del 1 de diciembre.
+- ~~El año de la ejecución de Túpac Amaru II~~: fuera de este corte (A2, 1 dic. 2026). No está en el libro, y ni la voz ni la pantalla dan el año.
+- ~~Las sentencias que el libro no da (Amat, Holgado, la residencia de Ulloa y Mancera)~~: fuera de este corte (A2, 1 dic. 2026). La voz y la pantalla dicen solo lo que el libro registra («el libro no registra que alguno recibiera en su residencia una pena por corrupción»; «QUE REGISTRE EL LIBRO»), que es [INF] por ausencia, cotejado con el capítulo 1. Para afirmar más harían falta Whitaker (1935, 1941), Molina Martínez (1995) o Brown (2004).
+- ~~Quién nombró a Vega como interino~~: fuera de este corte (A2, 1 dic. 2026). No se dice.
+- ~~Las entradas de cohecho y prevaricato del *Diccionario de autoridades*~~: fuera de este corte (A2, 1 dic. 2026). No se usan.
+- ~~Las definiciones de interino, corregidor, visitador e intendente ([DEF])~~: resueltas por el Escribano el 21 de noviembre de 2026 (interino «mientras no hay titular», corregidor «la autoridad del rey en una provincia», intendente acotado a lo que dice la p. 114). Son glosas de uso, sin cifra ni fecha.
+- La definición de **fiador** que dice la voz en la ESC 6 («el que respondía por Ulloa con sus bienes»): sale de memoria y falta cotejarla con el DLE. **Sale en la voz**: no se quita de la lista.
 
 ## Animatic A1 (29 de noviembre de 2026)
 

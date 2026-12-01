@@ -65,60 +65,66 @@
   ]
  },
  "s01": {
-  "duracion": 42.97,
+  "duracion": 51.17,
   "frases": [
    {
     "texto": "No era la primera vez que Ulloa denunciaba algo así.",
     "desde": 0.3,
-    "hasta": 2.88,
+    "hasta": 2.94,
     "cubre": 1.0
    },
    {
     "texto": "En mil setecientos treinta y cinco, el rey lo mandó a Quito con otro joven marino, Jorge Juan.",
     "desde": 3.48,
-    "hasta": 8.7,
+    "hasta": 8.82,
     "cubre": 1.0
    },
    {
     "texto": "Iban a ayudar a unos científicos franceses a medir la forma de la Tierra.",
-    "desde": 9.12,
-    "hasta": 12.72,
+    "desde": 9.3,
+    "hasta": 13.04,
     "cubre": 1.0
    },
    {
     "texto": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
-    "desde": 13.16,
-    "hasta": 18.3,
+    "desde": 13.48,
+    "hasta": 18.72,
     "cubre": 1.0
    },
    {
     "texto": "En mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros de la Corona.",
-    "desde": 19.5,
-    "hasta": 24.4,
+    "desde": 19.92,
+    "hasta": 24.86,
     "cubre": 1.0
    },
    {
     "texto": "Hacia el final, lo dijeron en una línea:",
-    "desde": 24.76,
-    "hasta": 26.96,
+    "desde": 25.28,
+    "hasta": 27.42,
     "cubre": 1.0
    },
    {
     "texto": "«Empieza el abuso del Perú desde aquellos que debieran corregirlo».",
-    "desde": 27.4,
-    "hasta": 30.84,
+    "desde": 27.84,
+    "hasta": 31.42,
     "cubre": 1.0
    },
    {
     "texto": "Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí.",
-    "desde": 32.34,
-    "hasta": 37.22,
+    "desde": 32.92,
+    "hasta": 37.84,
     "cubre": 1.0
    },
    {
     "texto": "Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción.",
-    "desde": 37.56,
-    "hasta": 42.68,
+    "desde": 38.26,
+    "hasta": 43.36,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está por qué Ulloa perdió.",
+    "desde": 44.36,
+    "hasta": 50.8,
     "cubre": 1.0
    }
   ]

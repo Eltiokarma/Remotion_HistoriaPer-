@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **41** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **42** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -88,6 +88,7 @@ gantt
   Ep. 1 · La plata y el mercurio voz eleven_v4 y animatic A1 con la Mesa, siguiendo LECCIONES_ANIMATIC :done, e1banimaticep1a1, 2026-11-29, 2d
   Auditoría YouTube del Prólogo (P6) y del Ep. 1 (A1) títulos y completitud :done, serieauditoriayoutubepublicados, 2026-12-01, 1d
   Prólogo y Ep. 1 lo no visual para publicar en YouTube :done, seriepublicacionprologoep1, 2026-12-01, 1d
+  Ep. 1 · La plata y el mercurio revisión A2 (ficha de Quiroz, ficha del giro, re-promesa con toma nueva de s01, cola de 12 s con el tema, [VERIFICAR] de 18 a 1) :done, e1cep1revisiona2, 2026-12-01, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -461,6 +462,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: validar --final: Prólogo, 1 error (2 [VERIFICAR] de licencias de herramientas: Suno y ElevenLabs); Ep. 1, 1 error (18 [VERIFICAR]: 12 marcas y 6 renglones de «Pendientes»). Medallón de Quiroz: decisión de Gerson del 2026-12-01 (se publica sin permiso del fotógrafo; si hay reclamo, silueta); la URL de la foto no está en el repo. Siguen: «Ni una…» del Prólogo, música definitiva, revisión de subtítulos y capítulos sobre el MP4, ficha de Quiroz y cola de s10 del Ep. 1.
   - Evidencia: [scripts/subtitulos.py](historia/scripts/subtitulos.py) · [scripts/validar.ts](historia/scripts/validar.ts) · [001-el-hombre/subtitulos.es.srt](historia/videos/001-el-hombre/subtitulos.es.srt) · [001-el-hombre/publicacion.md](historia/videos/001-el-hombre/publicacion.md) · [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md) · [005-la-plata-y-el-mercurio/subtitulos.es.srt](historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt) · [005-la-plata-y-el-mercurio/publicacion.md](historia/videos/005-la-plata-y-el-mercurio/publicacion.md)
+- [x] **Ep. 1 · La plata y el mercurio: revisión A2 (ficha de Quiroz, ficha del giro, re-promesa con toma nueva de s01, cola de 12 s con el tema, [VERIFICAR] de 18 a 1)** `e1c-ep1-revision-a2` — ✅ hecho
+  - Entregable: historia/videos/005-la-plata-y-el-mercurio/revision_A2_2026-12-01.md + escenas.json + voz/s01.mp3 + musica s01 y s10
+  - Depende de: `e1b-animatic-ep1-a1`
+  - Prevista: — · Real: 2026-12-01
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [005-la-plata-y-el-mercurio/revision_A2_2026-12-01.md](historia/videos/005-la-plata-y-el-mercurio/revision_A2_2026-12-01.md) · [005-la-plata-y-el-mercurio/fuentes.md](historia/videos/005-la-plata-y-el-mercurio/fuentes.md) · [005-la-plata-y-el-mercurio/publicacion.md](historia/videos/005-la-plata-y-el-mercurio/publicacion.md) · [005-la-plata-y-el-mercurio/subtitulos.es.srt](historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt)
 
 ### Episodio 0·3 · La deuda defraudada
 

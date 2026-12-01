@@ -22,6 +22,7 @@ H1 = "videos/001-el-hombre/imagenes/higgsfield/"
 H3 = "videos/003-la-deuda-defraudada/imagenes/higgsfield/"
 G3 = "videos/003-la-deuda-defraudada/imagenes/chatgpt/"
 ULLOA = H1 + "medallon-silueta-marino.png"
+QUIROZ = H1 + "medallon-quiroz-b.png"  # redibujo del Prólogo (fuentes.md de 001, «Medallón de Quiroz»)
 REY, VIRREY, JUEZ, CACIQUE = H + "medallon-silueta-rey.png", H + "medallon-silueta-virrey.png", H + "medallon-silueta-juez.png", H + "medallon-silueta-cacique.png"
 CORAL, AMARILLO = "#f3a08c", "#f3d58a"  # sobre la mesa: el rojo daba 1,8:1 (LECCIONES, 13)
 
@@ -66,9 +67,10 @@ def monedas_fila(y, en, n=10, rojas=(), x0=330, paso=140, cuando_rojas=None):
 
 # ───────── s00 · Huancavelica, 1758: la mina sin cuentas ─────────
 s = "s00"
+GIRO = ["1758 · LLEGA A LIMPIAR LA MINA", "ANTES DE 1764 · EL ACUSADO ES ÉL"]
 ul, az, inte, cue, gan, tra, acu, preg = W(s, 1, "antonio"), W(s, 2, "azogue"), W(s, 3, "interino"), W(s, 4), W(s, 5, "treinta"), W(s, 6, "doscientos"), W(s, 8, "acusado"), W(s, 9)
 g0a = [*vivo(H1 + "capas/huancavelica-montes.png", cielo=H1 + "capas/cielo-andino.png", aves=(2, 160, 160, 14, 22)),
-       medallon(ULLOA, 1500, 400, 300, ul, etiqueta=eti(["ANTONIO DE ULLOA", "MARINO Y HOMBRE DE CIENCIA · GOBERNADOR, 1758"], ul + 0.3), z=0.05,
+       medallon(ULLOA, 1500, 400, 300, ul, etiqueta=eti(["ANTONIO DE ULLOA", "MARINO Y HOMBRE DE CIENCIA · GOBERNADOR, 1758"], ul + 0.3, hasta=W(s, 2, "plata") - 0.1), z=0.05,  # A2: la tapaba «SIRVE PARA REFINAR LA PLATA»
                 mueve=[{"en": inte - 0.4, "dura": 0.8, "x": 1650, "y": 250, "escala": 0.6}]),
        img(H1 + "obj-mercurio.png", 700, 790, 340, W(s, 1, "mercurio"), entra="cae", piso=True, z=0.1,
            etiqueta=eti(["MERCURIO · AZOGUE", "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"], az, "arriba")),
@@ -89,7 +91,12 @@ g0b += [{"tipo": "barra", "x": 1150, "y": 740, "w": 1000, "h": 60, "valor": 100,
 s00 = {"capas": celdas(g0a, g0b) + grande(["Si los que debían corregir el abuso eran los mismos que abusaban,", "¿quién podía pararlo?"], preg, size=50),
        "camara": [cam(0.3, 0, 12.0, 1040, 560, 1.15, "solemne"), cam(inte - 0.5, 1, 1.4)],
        "sfx": [{"en": en + 0.3, "nombre": "hoja", "volumen": 0.3} for _, en in CUENTAS],
-       "rotulos": [rot(W(s, 0, "huancavelica"), "ficha", ["HUANCAVELICA", "NOVIEMBRE DE 1758"], 0, 0, hasta=ul - 0.2)]}
+       # A2 (1 dic. 2026, auditoría de YouTube §3): la ficha del giro adelanta la promesa desde el primer segundo, en el carril
+       # derecho; con su palabra («acusado») la cierra el rótulo coral pegado a Ulloa. «ANTES DE 1764» y no «1764»: el libro no
+       # fecha la acusación (después de fines de 1761, p. 88) y sí la salida del Perú (1764, p. 84). Sale antes de que la mesa
+       # llene el carril de abajo.
+       "rotulos": [rot(W(s, 0, "huancavelica"), "ficha", ["HUANCAVELICA", "NOVIEMBRE DE 1758"], 0, 0, hasta=ul - 0.2),
+                   rot(W(s, 0, "huancavelica") + 0.6, "ficha", GIRO, 0, 0, hasta=inte - 0.7)]}
 
 # ───────── s01 · el informe secreto ─────────
 s = "s01"
@@ -105,10 +112,14 @@ g1b = [mesa(),
        libro("manuscrito", 520, 560, 420, inf, ["INFORME", "SECRETO"], "ULLOA Y JUAN · 1749", entra="cae"),
        txt(["«Empieza el abuso del Perú", "desde aquellos que debieran corregirlo»"], 1250, 420, 1000, cit, 50, "papel", "libro"),
        txt("ULLOA Y JUAN, SEGÚN Q, p. 72", 1250, 560, 800, cit + 0.6, 22, "ocre", "mono"),
-       medallon(VIRREY, 1250, 800, 220, vir, etiqueta=eti(["EL VIRREY", "GOBIERNA EN NOMBRE DEL REY, CON LOS PODEROSOS DE AQUÍ"], vir + 0.3, "der"))]
+       medallon(VIRREY, 1250, 800, 220, vir, etiqueta=eti(["EL VIRREY", "GOBIERNA EN NOMBRE DEL REY,", "CON LOS PODEROSOS DE AQUÍ"], vir + 0.3, "der")),
+       # A2: primera mención de Quiroz en el episodio (1:31 del A1). Quien llega por búsqueda no vio el Prólogo: su medallón
+       # (el del Prólogo, desde Nueva York) sobre su ficha, en el carril de abajo a la izquierda (auditoría de YouTube, §1)
+       medallon(QUIROZ, 200, 770, 210, W(s, 8, "quiroz"))]
 s01 = {"capas": celdas(g1a, g1b), "camara": [cam(0.3, 0, 14.0, 980, 560, 1.12, "solemne"), cam(inf - 0.5, 1, 1.4)],
        "sfx": [{"en": inf + 0.3, "nombre": "carpeta", "volumen": 0.35}],
-       "rotulos": [rot(fun, "tira", ["TEXTO FUNDADOR DE LA TRADICIÓN ANTICORRUPCIÓN", "SEGÚN QUIROZ"], 0, 0)]}
+       "rotulos": [rot(W(s, 8, "quiroz"), "ficha", ["ALFONSO W. QUIROZ · HISTORIADOR", "HISTORIA DE LA CORRUPCIÓN EN EL PERÚ (2013)"], 0, 0),
+                   rot(fun, "tira", ["TEXTO FUNDADOR DE LA TRADICIÓN ANTICORRUPCIÓN", "SEGÚN QUIROZ"], 0, 0)]}
 
 # ───────── s02 · cargos en venta; la palabra del episodio ─────────
 s = "s02"
@@ -235,7 +246,7 @@ g6c = [fondo(H + "bg-carcel.png", z=-0.3, nivel=0.6),
        medallon(H3 + "medallon-silueta-anciano.png", 1350, 480, 280, alas, etiqueta=eti(["JUAN DE ALASTA", "SU FIADOR · PRESO POR VENGANZA"], alas + 0.3),
                 apaga=[{"en": loc, "nivel": 0.35, "dura": 1.5}])]
 s06 = {"capas": celdas(g6a, g6b, g6c)
-       + grande(["«Ulloa se enfrentó a un bastión de intereses corruptos,", "coludidos con las más altas autoridades coloniales,", "y perdió»"], quo, W(s, 14) - 0.3, size=44, pie="Q, p. 78"),
+       + grande(["«Ulloa se enfrentó a un bastión de intereses corruptos,", "coludidos con las más altas autoridades coloniales,", "y perdió»"], quo, W(s, 14) - 0.3, size=44, pie="Q, pp. 83-84"),  # A2: decía p. 78 (fuentes.md, ESC 6)
        "camara": [cam(hol - 0.6, 1, 1.4), cam(W(s, 14) - 0.4, 2, 1.4)],
        "sfx": [{"en": vee, "nombre": "golpe", "volumen": 0.25}, {"en": sob6 + 0.3, "nombre": "monedas", "volumen": 0.25}],
        "rotulos": [rot(dej, "ficha", ["1764", "ULLOA DEJA EL PERÚ"], 0, 0, hasta=quo - 0.4)]}
@@ -349,7 +360,7 @@ for sid, sec, props, intens, cambio in ESC:
     a_carriles(props.get("rotulos", []), V.dur(sid) + 5)
     props.setdefault("camara", [])
     props.setdefault("fondo", "#1c1b19")
-    escenas.append({"id": sid, "seccion": sec, "componente": "Mesa", "duracion_s": V.dur(sid), "cola_s": 1.6 if sid != "s10" else 4.0,
+    escenas.append({"id": sid, "seccion": sec, "componente": "Mesa", "duracion_s": V.dur(sid), "cola_s": 1.6 if sid != "s10" else 12.0,
                     "intensidad": intens, "cambio": cambio, "transicion_salida": "corte", "beats_ajustados": True, "beats": {},
                     "intencion": INTENCION.get(sid, ""), "props": props, "audio": {"musica": {"archivo": f"{sid}-a1.mp3", "nivel": 0.34}, "duck_db": -15}})
 escenas[6]["audio"]["silencio"] = {"desde_beat": "sil_desde", "hasta_beat": "sil_hasta"}

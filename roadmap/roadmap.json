@@ -1967,6 +1967,34 @@
         "render_s": null,
         "maquina": null
       }
+    },
+    {
+      "id": "e1c-ep1-revision-a2",
+      "fase": "e1",
+      "titulo": "Ep. 1 · La plata y el mercurio: revisión A2 (ficha de Quiroz, ficha del giro, re-promesa con toma nueva de s01, cola de 12 s con el tema, [VERIFICAR] de 18 a 1)",
+      "entregable": "historia/videos/005-la-plata-y-el-mercurio/revision_A2_2026-12-01.md + escenas.json + voz/s01.mp3 + musica s01 y s10",
+      "estado": "hecho",
+      "depende_de": [
+        "e1b-animatic-ep1-a1"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-01"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/revision_A2_2026-12-01.md",
+        "historia/videos/005-la-plata-y-el-mercurio/fuentes.md",
+        "historia/videos/005-la-plata-y-el-mercurio/publicacion.md",
+        "historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
     }
   ]
 }

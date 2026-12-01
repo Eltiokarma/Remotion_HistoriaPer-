@@ -1,21 +1,21 @@
-# Publicación en YouTube · Ep. 1 «La plata y el mercurio» (A1, 12:05)
+# Publicación en YouTube · Ep. 1 «La plata y el mercurio» (A2, 12:22)
 
 Hoja de subida del Ep. 1, preparada el 1 de diciembre de 2026 a partir de
 `auditoria_youtube_2026-12-01.md`. Todo lo que va al público tiene su fuente en `fuentes.md`; lo que
 depende de YouTube se reconfirma en Studio el día de la subida, porque las funciones cambian.
 
-**Antes de subir, siguen abiertos tres frentes.** `validar.ts --final` cuenta 18 `[VERIFICAR]` en
-`fuentes.md`: 12 marcas en las tablas y 6 renglones de la lista «Pendientes». Ninguno sale hoy en
-pantalla, porque las personas van en silueta y los documentos son reconstrucciones propias, pero
-Gerson tiene que resolverlos o declararlos fuera de este corte. Los otros dos frentes son de
-pantalla y no se tocan aquí: la ficha que presenta a Quiroz en su primera mención (1:31) y una cola
-más larga en s10 para la pantalla final (auditoría, §1). La música es provisional.
+**Estado al 1 de diciembre de 2026 (revisión A2, `revision_A2_2026-12-01.md`).** Ya están la ficha y
+el medallón de Quiroz en su primera mención (1:32), la ficha del giro desde el primer segundo, la frase
+que vuelve a prometer al cerrar la ESC 1 (con su toma de voz nueva) y la cola de 12 s en s10 con el tema
+del canal. Los `[VERIFICAR]` que no salen en pantalla ni en la voz pasaron a «fuera de este corte» en
+`fuentes.md`; los que quedan abiertos están en la revisión A2. La música sigue provisional. Los
+tiempos de abajo son los del A2 (741,7 s).
 
 ## Título
 
 | Uso | Título | Por qué |
 |---|---|---|
-| **Recomendado** (variante 1 de la prueba A/B) | Llegó a limpiar la mina del rey y terminó acusado | Promete una historia con giro, que el gancho plantea en 47 s y la ESC 6 resuelve (6:13–7:42) |
+| **Recomendado** (variante 1 de la prueba A/B) | Llegó a limpiar la mina del rey y terminó acusado | Promete una historia con giro, que el gancho plantea en 47 s y la ESC 6 resuelve (6:21–7:51) |
 | **Alternativo** (variante 2 de la prueba A/B) | Cómo funcionaba la corrupción en el Virreinato del Perú | Promete el mecanismo, que el video cumple de punta a punta; sirve a quien busca |
 | Si el canal no tiene pruebas A/B o tiene pocas impresiones | Llegó a limpiar la mina del rey y terminó acusado | El gancho ya cumple esa promesa en sus primeros 47 s |
 
@@ -38,15 +38,15 @@ El episodio recorre los cargos que se compraban, los corregidores que exprimían
 
 0:00 Huancavelica, 1758
 0:54 El informe secreto
-1:39 Cargos en venta
-2:44 El virrey que llegó endeudado
-3:48 Lo que se sacaba desde abajo
-5:08 La mina del rey
-6:13 Ulloa contra la red
-7:43 La rebelión y la reforma
-9:04 Juicios que no castigaban
-9:57 La cuenta de la colonia
-11:01 Lo que hereda la república
+1:47 Cargos en venta
+2:52 El virrey que llegó endeudado
+3:56 Lo que se sacaba desde abajo
+5:16 La mina del rey
+6:21 Ulloa contra la red
+7:51 La rebelión y la reforma
+9:12 Juicios que no castigaban
+10:05 La cuenta de la colonia
+11:09 Lo que hereda la república
 
 FUENTES
 - Alfonso W. Quiroz, «Historia de la corrupción en el Perú», traducción de Javier Flores Espinoza. Lima: IEP / IDL, 2013. Capítulo 1, «El fracaso de las reformas coloniales, 1750-1820», pp. 59–127 (Ulloa en Huancavelica, pp. 59–60 y 83–90; cuadros 1.1 y 1.2, pp. 124–125); introducción, p. 43; apéndice, cuadro A.7, p. 551.
@@ -60,7 +60,7 @@ Anterior: el Prólogo, sobre Alfonso W. Quiroz [enlace al publicar].
 CÓMO ESTÁ HECHO
 Guion e investigación propios, a partir de las fuentes de arriba.
 Narración: voz sintética de ElevenLabs, clonada de la voz de Gerson, autor del canal, con su permiso.
-Imágenes: ilustraciones generadas con IA (Higgsfield y ChatGPT) a partir de referencias. Los personajes históricos van en silueta, sin rostros inventados, y ninguna imagen es un documento de archivo: los títulos y las fechas los escribe el programa de animación.
+Imágenes: ilustraciones generadas con IA (Higgsfield y ChatGPT) a partir de referencias. Alfonso W. Quiroz aparece en un medallón dibujado con IA a partir de una fotografía; no es una foto. Los personajes de la colonia van en silueta, sin rostros inventados, y ninguna imagen es un documento de archivo: los títulos y las fechas los escribe el programa de animación.
 Música provisional: pistas de la biblioteca del canal, compuestas en código o generadas por Gerson con Suno.
 Animación y montaje: Remotion.
 ```
@@ -70,23 +70,23 @@ Animación y montaje: Remotion.
 Cada capítulo empieza donde empieza su escena, tal como la arma Remotion
 (`src/direction/timing.ts`): la escena dura su voz (MP3 medido con ffprobe) más `cola_s` de
 `escenas.json`, redondeada a cuadros enteros de 30 fps. Los tiempos se redondean al segundo más
-cercano. El video dura 725,5 s (12:05), lo mismo que da el validador.
+cercano, sin pasar la primera palabra de la voz. El video dura 741,7 s (12:22), lo mismo que da el validador.
 
 | Capítulo | Escena | Empieza la escena | Primera frase de la voz |
 |---|---|---|---|
 | Huancavelica, 1758 | s00 | 0:00,0 | 0:00,3 |
 | El informe secreto | s01 | 0:54,1 | 0:54,4 |
-| Cargos en venta | s02 | 1:38,7 | 1:39,0 |
-| El virrey que llegó endeudado | s03 | 2:43,8 | 2:44,1 |
-| Lo que se sacaba desde abajo | s04 | 3:47,5 | 3:47,8 |
-| La mina del rey | s05 | 5:08,2 | 5:08,5 |
-| Ulloa contra la red | s06 | 6:13,3 | 6:13,6 |
-| La rebelión y la reforma | s07 | 7:42,9 | 7:43,2 |
-| Juicios que no castigaban | s08 | 9:03,9 | 9:04,2 |
-| La cuenta de la colonia | s09 | 9:57,0 | 9:57,3 |
-| Lo que hereda la república | s10 | 11:01,0 | 11:01,3 |
+| Cargos en venta | s02 | 1:47,0 | 1:47,3 |
+| El virrey que llegó endeudado | s03 | 2:52,1 | 2:52,4 |
+| Lo que se sacaba desde abajo | s04 | 3:55,7 | 3:56,0 |
+| La mina del rey | s05 | 5:16,4 | 5:16,7 |
+| Ulloa contra la red | s06 | 6:21,5 | 6:21,8 |
+| La rebelión y la reforma | s07 | 7:51,1 | 7:51,4 |
+| Juicios que no castigaban | s08 | 9:12,1 | 9:12,4 |
+| La cuenta de la colonia | s09 | 10:05,2 | 10:05,5 |
+| Lo que hereda la república | s10 | 11:09,2 | 11:09,5 |
 
-El capítulo más corto es «El informe secreto», de 45 s; todos pasan los 10 s que pide YouTube.
+El capítulo más corto es «El informe secreto», de 53 s; todos pasan los 10 s que pide YouTube.
 
 ### Lo que dice la descripción y dónde está
 
@@ -107,8 +107,9 @@ descripción, para que lo encuentre quien vio el anuncio del Prólogo.
 
 ## Pantalla final
 
-La voz dice «Próximo episodio: Saqueo patriota» a las 11:58,7 y el video termina a las 12:05,5: quedan
-unos 7 s con la tarjeta. Alcanza para el mínimo de 5 s de los elementos de pantalla final, aunque justo.
+La voz dice «Próximo episodio: Saqueo patriota» a las 12:06,9 y termina a las 12:09,3; el video termina a
+las 12:21,7. Quedan 12 s sin voz (la cola de s10, A2), con la tarjeta y el tema del canal: los elementos de
+pantalla final caben enteros sin tapar la voz.
 
 - **El Ep. 2 no tiene voz ni animatic, así que no se enlaza.** Va un elemento de **lista de
   reproducción** con la lista de la serie, más el botón de suscripción.
@@ -119,7 +120,7 @@ unos 7 s con la tarjeta. Alcanza para el mínimo de 5 s de los elementos de pant
 ## Subtítulos
 
 `subtitulos.es.srt`, generado con `python3 -I historia/scripts/subtitulos.py 005-la-plata-y-el-mercurio`:
-199 bloques, el texto idéntico a la narración, líneas de 42 caracteres o menos y bloques de 1 a 4,9 s.
+201 bloques, el texto idéntico a la narración, líneas de 42 caracteres o menos y bloques de 1 a 4,9 s.
 Los nombres que los subtítulos automáticos estropearían (Castelldosrius, Condorcanqui, Huancavelica,
 Areche, Alasta) salen escritos como en `glosario.txt`. Se sube como pista propia en español y, como
 los cortes dentro de una frase son estimados, se revisa antes contra el MP4 final (CLAUDE.md §10).
@@ -138,11 +139,11 @@ monetización; omitirlo deja que YouTube ponga la etiqueta por su cuenta.
 
 ## Lista de la subida
 
-1. Resolver o declarar fuera del corte los 18 `[VERIFICAR]` de `fuentes.md` (decide Gerson).
-2. La ficha de Quiroz a la 1:31 y la cola de s10, si Gerson las aprueba (son cambios de pantalla).
+1. Los `[VERIFICAR]` que siguen abiertos en `fuentes.md` (ver la revisión A2; el resto quedó «fuera de este corte»).
+2. ~~La ficha de Quiroz y la cola de s10~~: hechas en el A2 (1:32 y 12:09,3–12:21,7). Falta que Gerson las vea en el render.
 3. Revisar `subtitulos.es.srt` y los capítulos contra el MP4 final.
 4. Título y miniatura de cada variante; prueba A/B si el canal la tiene.
 5. Pegar la descripción, con el enlace al Prólogo, y sumar el video a la lista de la serie.
 6. Pantalla final con la lista y el Prólogo.
 7. Cuestionario de IA: voz sintética realista.
-8. Si el canal monetiza: pausas para anuncios en 2:42–2:44 y 6:11–6:13, nunca entre 6:13 y 7:42 (auditoría, §3).
+8. Si el canal monetiza: pausas para anuncios en 2:50–2:52 y 6:20–6:21, nunca entre 6:21 y 7:51 (auditoría, §3).

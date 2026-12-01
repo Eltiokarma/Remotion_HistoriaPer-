@@ -131,7 +131,8 @@
        "en": 4.56,
        "lado": "abajo",
        "size": 24,
-       "margen": 14
+       "margen": 14,
+       "hasta": 16.99
       },
       "z": 0.05,
       "mueve": [
@@ -519,6 +520,19 @@
       "hasta": 4.06,
       "alinea": "izquierda",
       "caja": true
+     },
+     {
+      "en": 0.78,
+      "forma": "ficha",
+      "texto": [
+       "1758 · LLEGA A LIMPIAR LA MINA",
+       "ANTES DE 1764 · EL ACUSADO ES ÉL"
+      ],
+      "x": 1810,
+      "y": 952,
+      "hasta": 19.91,
+      "alinea": "derecha",
+      "caja": true
      }
     ],
     "fondo": "#1c1b19"
@@ -535,7 +549,7 @@
    "id": "s01",
    "seccion": "el informe secreto",
    "componente": "Mesa",
-   "duracion_s": 42.97,
+   "duracion_s": 51.17,
    "cola_s": 1.6,
    "intensidad": 1,
    "cambio": "de «un marino de ciencia» a «un informe que dice que el abuso empieza arriba»",
@@ -612,13 +626,13 @@
       "x": 300,
       "y": 300,
       "w": 200,
-      "en": 5.53,
+      "en": 5.58,
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
       "etiqueta": {
        "texto": "EL REY LOS MANDA · 1735",
-       "en": 5.73,
+       "en": 5.78,
        "lado": "abajo",
        "size": 24,
        "margen": 14
@@ -630,7 +644,7 @@
       "x": 1240,
       "y": 420,
       "w": 230,
-      "en": 6.36,
+      "en": 6.43,
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
@@ -639,7 +653,7 @@
         "ANTONIO DE ULLOA",
         "MARINO"
        ],
-       "en": 6.56,
+       "en": 6.63,
        "lado": "abajo",
        "size": 24,
        "margen": 14
@@ -651,7 +665,7 @@
       "x": 1600,
       "y": 420,
       "w": 230,
-      "en": 7.97,
+      "en": 8.08,
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
@@ -660,7 +674,7 @@
         "JORGE JUAN",
         "MARINO"
        ],
-       "en": 8.17,
+       "en": 8.28,
        "lado": "abajo",
        "size": 24,
        "margen": 14
@@ -672,7 +686,7 @@
       "x": 760,
       "y": 760,
       "w": 360,
-      "en": 10.04,
+      "en": 10.26,
       "entra": "abajo",
       "piso": true,
       "z": 0.12,
@@ -681,7 +695,7 @@
         "MEDIR LA FORMA DE LA TIERRA",
         "CON CIENTÍFICOS FRANCESES"
        ],
-       "en": 10.34,
+       "en": 10.56,
        "lado": "der",
        "size": 24,
        "margen": 14
@@ -696,7 +710,7 @@
       "x": 1350,
       "y": 900,
       "w": 860,
-      "en": 14.57,
+      "en": 14.92,
       "size": 30,
       "color": "papel",
       "fuente": "imprenta",
@@ -733,7 +747,7 @@
       "x": 2520,
       "y": 560,
       "w": 420,
-      "en": 21.9,
+      "en": 22.34,
       "hijos": [
        {
         "tipo": "texto",
@@ -744,7 +758,7 @@
         "x": 210.0,
         "y": 143.22000000000003,
         "w": 302.4,
-        "en": 22.099999999999998,
+        "en": 22.54,
         "size": 40,
         "color": "tinta",
         "fuente": "titulo",
@@ -756,7 +770,7 @@
         "x": 210.0,
         "y": 206.661,
         "w": 302.4,
-        "en": 22.299999999999997,
+        "en": 22.74,
         "size": 20,
         "color": "#6b4a2e",
         "fuente": "mono",
@@ -774,7 +788,7 @@
       "x": 3250,
       "y": 420,
       "w": 1000,
-      "en": 27.4,
+      "en": 27.84,
       "size": 50,
       "color": "papel",
       "fuente": "libro"
@@ -785,7 +799,7 @@
       "x": 3250,
       "y": 560,
       "w": 800,
-      "en": 28.0,
+      "en": 28.44,
       "size": 22,
       "color": "ocre",
       "fuente": "mono"
@@ -796,20 +810,32 @@
       "x": 3250,
       "y": 800,
       "w": 220,
-      "en": 32.89,
+      "en": 33.47,
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
       "etiqueta": {
        "texto": [
         "EL VIRREY",
-        "GOBIERNA EN NOMBRE DEL REY, CON LOS PODEROSOS DE AQUÍ"
+        "GOBIERNA EN NOMBRE DEL REY,",
+        "CON LOS PODEROSOS DE AQUÍ"
        ],
-       "en": 33.19,
+       "en": 33.77,
        "lado": "der",
        "size": 24,
        "margen": 14
       }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
+      "x": 2200,
+      "y": 770,
+      "w": 210,
+      "en": 38.41,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
      }
     ],
     "camara": [
@@ -822,7 +848,7 @@
       "peso": "solemne"
      },
      {
-      "en": 21.4,
+      "en": 21.84,
       "dura": 1.4,
       "x": 2960,
       "y": 540,
@@ -832,22 +858,34 @@
     ],
     "sfx": [
      {
-      "en": 22.2,
+      "en": 22.64,
       "nombre": "carpeta",
       "volumen": 0.35
      }
     ],
     "rotulos": [
      {
-      "en": 40.36,
+      "en": 38.41,
+      "forma": "ficha",
+      "texto": [
+       "ALFONSO W. QUIROZ · HISTORIADOR",
+       "HISTORIA DE LA CORRUPCIÓN EN EL PERÚ (2013)"
+      ],
+      "x": 110,
+      "y": 952,
+      "alinea": "izquierda",
+      "caja": true
+     },
+     {
+      "en": 41.05,
       "forma": "tira",
       "texto": [
        "TEXTO FUNDADOR DE LA TRADICIÓN ANTICORRUPCIÓN",
        "SEGÚN QUIROZ"
       ],
-      "x": 110,
+      "x": 1810,
       "y": 946,
-      "alinea": "izquierda",
+      "alinea": "derecha",
       "caja": false
      }
     ],
@@ -2938,7 +2976,7 @@
      },
      {
       "tipo": "texto",
-      "texto": "Q, p. 78",
+      "texto": "Q, pp. 83-84",
       "x": 960,
       "y": 672.4,
       "w": 900,
@@ -4410,7 +4448,7 @@
    "seccion": "lo que hereda la república",
    "componente": "Mesa",
    "duracion_s": 60.41,
-   "cola_s": 4.0,
+   "cola_s": 12.0,
    "intensidad": 1,
    "cambio": "de «la colonia se acaba» a «su sistema sigue»",
    "transicion_salida": "corte",
