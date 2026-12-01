@@ -47,6 +47,13 @@ export const esquema = z.object({
   sigue_barco: z.boolean().default(false),
   /** La pregunta que acusa, escrita fuerte con el beat `pregunta` (§2.14). */
   pregunta: z.string().optional(),
+  /** (con pregunta) Debajo, más chico: dónde se responde. */
+  pregunta_pie: z.string().optional(),
+  /**
+   * Sobre la pila de vales (sin pasar al plano del caudal): el Estado a la derecha, con las ventanas
+   * que se encienden con el beat `funcionarios`; se va antes de la pregunta. Sirve con `hasta`.
+   */
+  complices_en_pila: z.boolean().default(false),
 });
 
 export const beats = {

@@ -23,7 +23,25 @@ export const esquema = z.object({
     umbrales: z.tuple([z.number(), z.number(), z.number()]),
     /** Qué mide el eje y de dónde sale. */
     eje: z.string(),
+    /** (opcional) Décadas anteriores que el autor no clasifica con su escala: se dibujan a la izquierda, sin bandas. */
+    colonia: z.array(z.object({ desde: z.number().int(), valor: z.number().min(0) })).optional(),
+    /** (opcional) Periodos que se encienden en ocre con el beat `picos`, uno tras otro (años). */
+    picos: z.array(z.object({ desde: z.number(), hasta: z.number() })).optional(),
+    /** (opcional) Un corchete bajo las décadas de un periodo (con el beat `corchete`). */
+    corchete: z.object({ desde: z.number(), hasta: z.number(), rotulo: z.string() }).optional(),
   }),
+  /**
+   * true: la escena es solo el gráfico de niveles (empieza en `niveles`), con sus pasos propios: las
+   * bandas que se encienden con su nombre, la banda vacía, la misma vara, el volante, el corchete,
+   * los picos y, al final, la capa de arriba (los gobiernos que pasan) sobre la línea que persiste.
+   */
+  solo_niveles: z.boolean().default(false),
+  /** (solo_niveles) Un papel de otra escena que vuelve y se apoya sobre un año del gráfico (el volante). */
+  volante: z.object({ titulo: z.string(), pie: z.string().optional(), en: z.number() }).optional(),
+  /** (solo_niveles) Los nombres que pasan rápido por arriba con el beat `capa` (la capa de los acontecimientos). */
+  gobiernos: z.array(z.string()).min(3).optional(),
+  /** (solo_niveles) El rótulo de esa capa. */
+  capa_rotulo: z.string().optional(),
   /** La cuenta del desarrollo perdido: lo que hace falta para crecer contra lo que se llevaba la corrupción. */
   cuenta: z.object({ crecer: rango, corrupcion: rango, conclusion: z.string() }),
   /** Nota al pie: de dónde salen las cifras y que son estimados. */
@@ -44,6 +62,15 @@ export const beats = {
   mitad: 'aparece la conclusión',
   nota: 'aparece la nota al pie',
   patron: 'vuelve la línea de niveles entera: el patrón',
+  moderada: '(solo_niveles) se enciende la banda «moderada» con su nombre',
+  alta: '(solo_niveles) se enciende la banda «alta»',
+  muy_alta: '(solo_niveles) se enciende la banda «muy alta»',
+  vacia: '(solo_niveles) aparece abajo la banda vacía («baja»)',
+  volante: '(con volante) el papel entra en arco y se apoya sobre su año; el gráfico se atenúa',
+  vara: '(solo_niveles) los bordes de la escala se encienden de izquierda a derecha: la misma vara',
+  corchete: '(con corchete) el corchete bajo las décadas del periodo',
+  picos: '(con picos) los periodos se encienden en ocre, uno cada 0,7 s',
+  capa: '(con gobiernos) el gráfico baja y se achica; arriba pasan los gobiernos, nerviosos',
 };
 
 /** Como se usa en 000-quiroz (Quiroz, Apéndice: cuadros A.4 y A.6, escala y conclusión de la p. 554). */

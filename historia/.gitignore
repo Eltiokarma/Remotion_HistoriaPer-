@@ -5,6 +5,7 @@ public/videos/*/voz/*
 # La narración de ElevenLabs (MP3, liviana) sí va a git: el render de la CI la necesita.
 !public/videos/*/voz/*.mp3
 public/videos/*/imagenes/
+public/videos/*/bocetos/
 # La música de Suno (WAV originales y stems): pesada, se guarda en Drive. En git queda su registro en fuentes.md.
 public/videos/*/musica/suno/
 __pycache__/
@@ -12,3 +13,7 @@ __pycache__/
 public/compartido/audio/candidatos-elevenlabs/
 # Tomas de voces en prueba (no son la narración del video).
 public/videos/*/voz-pruebas/
+
+# animatic 0·3: recursos copiados por preparar.mjs (imágenes de la galería, voz, fuentes)
+laboratorio/muestras/16-animatic-novoa/public/
+laboratorio/muestras/17-animatic-s04/public/

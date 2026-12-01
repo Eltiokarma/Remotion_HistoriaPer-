@@ -22,7 +22,7 @@ Por escena:
 Después, `python scripts/beats_a_la_voz.py <video>` mueve los beats de escenas.json a esos tiempos.
 La clave de ElevenLabs la pone el proxy de la sesión (o ELEVENLABS_API_KEY en la laptop).
 """
-import json, os, re, subprocess, sys, unicodedata, difflib
+import json, os, re, subprocess, sys, time, unicodedata, difflib
 from pathlib import Path
 import numpy as np
 
@@ -56,12 +56,51 @@ def lufs(f):
     return float([l for l in r.splitlines() if l.strip().startswith("I:")][-1].split()[1])
 
 
+UNIDADES = "cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete dieciocho diecinueve veinte".split()
+DECENAS = {2: "veinti", 3: "treinta", 4: "cuarenta", 5: "cincuenta", 6: "sesenta", 7: "setenta", 8: "ochenta", 9: "noventa"}
+CENTENAS = {1: "ciento", 2: "doscientos", 3: "trescientos", 4: "cuatrocientos", 5: "quinientos", 6: "seiscientos",
+            7: "setecientos", 8: "ochocientos", 9: "novecientos"}
+
+
+def en_letras(n):
+    """Entero en palabras, como lo dice la voz (948500 → novecientos cuarenta y ocho mil quinientos).
+    Solo para emparejar la transcripción con el guion: Scribe escribe las cifras con dígitos."""
+    if n <= 20:
+        return UNIDADES[n]
+    if n < 30:
+        return "veinti" + UNIDADES[n - 20]
+    if n < 100:
+        d, u = divmod(n, 10)
+        return DECENAS[d] + (f" y {UNIDADES[u]}" if u else "")
+    if n < 1000:
+        c, r = divmod(n, 100)
+        return "cien" if n == 100 else CENTENAS[c] + (f" {en_letras(r)}" if r else "")
+    if n < 1_000_000:
+        m, r = divmod(n, 1000)
+        return ("mil" if m == 1 else f"{en_letras(m)} mil") + (f" {en_letras(r)}" if r else "")
+    m, r = divmod(n, 1_000_000)
+    return ("un millón" if m == 1 else f"{en_letras(m)} millones") + (f" {en_letras(r)}" if r else "")
+
+
+def cifras_en_letras(s):
+    """«948.500» o «$948.500» → palabras; «12,2» → «doce coma dos»; «1852» → «mil ochocientos cincuenta y dos»."""
+    def uno(m):
+        entero, dec = m.group(1).replace(".", ""), m.group(2)
+        texto = en_letras(int(entero))
+        return f" {texto}" + (f" coma {en_letras(int(dec))} " if dec else " ")
+    return re.sub(r"(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?", uno, s.replace("$", " "))
+
+
 def tokens(s):
     s = s.lower().replace("a dónde", "adónde")
+    s = s.replace("%", " por ciento ")
+    s = cifras_en_letras(s)
     for k, v in NUM.items():
         s = s.replace(k, f" {v} ")
     s = "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
-    return re.findall(r"[a-zñ]+", s)
+    s = s.replace("a donde", "adonde")
+    # se compara por sonido: Scribe escribe «Quirós» o «Noboa» aunque la voz diga bien el nombre
+    return ["uno" if w == "un" else w.replace("z", "s").replace("v", "b") for w in re.findall(r"[a-zñ]+", s)]
 
 
 def sin_relleno(x):
@@ -70,12 +109,22 @@ def sin_relleno(x):
     return x[nz[0]:nz[-1] + 1] if len(nz) else x
 
 
+AIRE_MAX = 10 ** (-52 / 20)   # el aire no pasa de −52 dBFS: más fuerte ya es voz (una «s», una cola)
+
+
 def aire(muestra, segundos):
-    """El tramo más quieto de la toma, repetido con fundidos: el piso de la misma voz."""
+    """El tramo más quieto de la toma, repetido con fundidos: el piso de la misma voz.
+
+    Gerson (2026-11-21): en s03 del 0·3 la toma corta («Por novecientos cuarenta y ocho mil quinientos
+    pesos en vales») no tenía silencio; el tramo más quieto era la «s» final y se oyó repetida dos
+    segundos. Por eso conviene pasarle todas las tomas de la escena, y si aun así el tramo suena, se
+    baja hasta AIRE_MAX."""
     w = int(0.25 * SR)
     r = [np.sqrt((muestra[i:i + w] ** 2).mean()) for i in range(0, max(1, len(muestra) - w), w // 2)]
     j = int(np.argmin(r)) * (w // 2)
-    p = muestra[j:j + w]
+    p = muestra[j:j + w].copy()
+    if min(r) > AIRE_MAX:
+        p *= AIRE_MAX / min(r)
     k = int(0.05 * SR)
     f = np.linspace(0, 1, k)
     out = p.copy()
@@ -123,8 +172,12 @@ def toma(cfg, texto, destino):
     if destino.exists() and destino.stat().st_size > 3000:
         return
     cuerpo = {"text": texto, "model_id": cfg["modelo"], "voice_settings": cfg["voice_settings"], "language_code": "es"}
-    r = curl("-X", "POST", f"{API}/text-to-speech/{cfg['voz']}?output_format=mp3_44100_128", "-H", "Content-Type: application/json",
-             "-d", json.dumps(cuerpo), "-o", str(destino), "-w", "%{http_code}")
+    for intento in range(5):
+        r = curl("-X", "POST", f"{API}/text-to-speech/{cfg['voz']}?output_format=mp3_44100_128", "-H", "Content-Type: application/json",
+                 "-d", json.dumps(cuerpo), "-o", str(destino), "-w", "%{http_code}")
+        if r.stdout not in ("429", "503") or intento == 4:
+            break
+        time.sleep(10 * (intento + 1))
     if r.stdout != "200":
         msg = destino.read_bytes()[:300] if destino.exists() else b""
         destino.unlink(missing_ok=True)
@@ -135,9 +188,15 @@ EVENTOS = []   # lo que no es palabra ni respiración (carraspeos, risas, golpes
 
 
 def palabras(f):
-    r = curl("-X", "POST", f"{API}/speech-to-text", "-F", "model_id=scribe_v1", "-F", "language_code=spa",
-             "-F", "timestamps_granularity=word", "-F", "tag_audio_events=true", "-F", f"file=@{f}")
-    d = json.loads(r.stdout)
+    for intento in range(5):   # el servicio a veces responde «system_busy»: se reintenta con espera
+        r = curl("-X", "POST", f"{API}/speech-to-text", "-F", "model_id=scribe_v1", "-F", "language_code=spa",
+                 "-F", "timestamps_granularity=word", "-F", "tag_audio_events=true", "-F", f"file=@{f}")
+        d = json.loads(r.stdout)
+        if "words" in d:
+            break
+        if intento == 4:
+            raise SystemExit(f"Scribe no transcribió {f}: {r.stdout[:300]}")
+        time.sleep(10 * (intento + 1))
     EVENTOS.clear()
     EVENTOS.extend((w["text"], w["start"], w["end"]) for w in d["words"] if w.get("type") == "audio_event"
                    and not re.search(r"respir|breath|inhal|exhal|suspir|sigh", w["text"], re.I))
@@ -199,7 +258,7 @@ def escena(video, s, cfg, prov):
     for fin, pausa in [(int(k), v) for k, v in cortes] + [(len(textos) - 1, None)]:
         tramos.append((ini, fin, pausa))
         ini = fin + 1
-    partes = []
+    leidas = []
     for n, (a, b, pausa) in enumerate(tramos):
         f = tomas / f"{s}-toma{n}.mp3"
         toma(cfg, " ".join(textos[a:b + 1]), f)
@@ -209,9 +268,13 @@ def escena(video, s, cfg, prov):
         a_, b_ = int(0.05 * SR), int(0.15 * SR)
         x[:a_] *= np.linspace(0, 1, a_)
         x[-b_:] *= np.linspace(1, 0, b_)
+        leidas.append((x, pausa))
+    todas = np.concatenate([x for x, _ in leidas])   # el aire sale del tramo más quieto de todas las tomas
+    partes = []
+    for x, pausa in leidas:
         partes.append(x)
         if pausa:
-            partes.append(aire(x, pausa))
+            partes.append(aire(todas, pausa))
     x = np.concatenate(partes)
     tmp = Path("/tmp") / f"narracion-{s}.mp3"
     fr_guion = [{"texto": re.sub(r"\[[^\]]*\]\s*", "", tx).strip()} for tx in textos]
@@ -219,12 +282,12 @@ def escena(video, s, cfg, prov):
     x = nivelar(x, pos, cfg.get("ganancia_frases", {}).get(s))
     x, eventos_pisados = limpiar_eventos(x)
     limpiados = len(EVENTOS) - len(eventos_pisados)
-    # respiros: si el guion pide 1,4 s o más y la toma respiró menos, se agrega aire en medio de la pausa
+    # respiros: si el guion pide 1,4 s o más (o el «respiro_minimo» de narracion.json) y la toma respiró menos, se agrega aire en medio de la pausa
     insertos = []
     for i in range(len(fr_prov) - 1):
         quiere = fr_prov[i + 1]["desde"] - fr_prov[i]["hasta"]
         tiene = pos[i + 1]["desde"] - pos[i]["hasta"]
-        if quiere >= RESPIRO and tiene < quiere:
+        if quiere >= cfg.get("respiro_minimo", RESPIRO) - 0.03 and tiene < quiere:   # margen: los tiempos van redondeados
             insertos.append(((pos[i]["hasta"] + pos[i + 1]["desde"]) / 2, quiere - tiene))
     trozos, prev, corrida = [], 0, 0.0
     for t, extra in insertos:

@@ -69,6 +69,8 @@ export const MecanismoDeuda: React.FC<EscenaProps<P>> = ({ escena, props, video 
   // punto fijo del zoom: el que termina en la esquina de la pantalla junto con la ilustración
   const qx = (ILUSTRACION.x * S_FIN) / (S_FIN - 1), qy = (ILUSTRACION.y * S_FIN) / (S_FIN - 1);
   const tPregunta = props.pregunta ? beat(b, 'pregunta', Infinity) : Infinity;
+  // los cómplices sobre la pila (con `hasta`, el paso `funcionarios` no llega: se lee el beat directo)
+  const tCompl = props.complices_en_pila ? beat(b, 'funcionarios', Infinity) : Infinity;
   // el hallazgo, sobre la pila: el monto del vale de arriba se infla (ejemplo ilustrativo)
   const tHallazgo = beat(b, 'hallazgo', Infinity);
   const kHallazgo = tramo(t, tHallazgo + 0.3, DUR_INFLADO, 'tenso');
@@ -226,6 +228,12 @@ export const MecanismoDeuda: React.FC<EscenaProps<P>> = ({ escena, props, video 
               <SelloFecha id={`${escena.id}-sello`} texto={props.sello} color={pal.rojo} width={480} semilla={6} />
             </div>
           ) : null}
+          {props.complices_en_pila && t >= tCompl - 0.8 ? (
+            <div style={{ position: 'absolute', left: 1060, top: 250, opacity: tramo(t, tCompl - 0.8, 0.8, 'natural') * (1 - tramo(t, tPregunta - 1.2, 0.8, 'natural')) }}>
+              <EdificioEstado lamina={lEstado} paleta={pal} id={`${escena.id}-e3`} rotulo={props.estado} etiqueta={props.funcionario} width={720}
+                siluetas={tramo(t, tCompl, 1.6, 'natural')} />
+            </div>
+          ) : null}
           <svg width={1920} height={1080} style={{ position: 'absolute', inset: 0 }}>
             <g opacity={1 - tramo(t, tLujos - 0.6, 0.8, 'natural')}>
               <Punteado id={`${escena.id}-fab`} d={FABRICA} x0={1040} x1={1720} k={tramo(t, tPromesa, 3.5, 'natural')} color={pal.fondo} />
@@ -257,6 +265,10 @@ export const MecanismoDeuda: React.FC<EscenaProps<P>> = ({ escena, props, video 
                 })}
               </div>
             ))}
+            {props.pregunta_pie ? (
+              <div style={{ marginTop: 28, fontFamily: fuente.mono, fontSize: 26, letterSpacing: '0.16em', color: alfa(pal.fondo, 0.75),
+                opacity: tramo(t, tPregunta + 0.3 + n * 0.16, 0.6, 'natural') }}>{props.pregunta_pie}</div>
+            ) : null}
           </div>
         );
       })() : null}

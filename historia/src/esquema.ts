@@ -69,6 +69,25 @@ export const esquemaEscena = z.object({
   camara: z.array(z.object({ beat: z.string(), movimiento: z.string(), motivo: z.string().min(5, 'todo movimiento de cámara necesita su motivo') })).optional(),
   /** Nota para humanos: en qué estado está la música aquí. */
   estado_musica: z.string().optional(),
+  /**
+   * Segundos de imagen antes de que empiece la voz (la pausa escrita al comienzo de una escena, p. ej.
+   * «[PAUSA 2,5s] Próximo episodio…»). La escena dura eso más la voz y la cola; los beats son de la escena.
+   */
+  voz_retraso_s: z.number().min(0).max(10).optional(),
+  /**
+   * Una toma de voz que cuenta varias cosas seguidas (una escena del guion, una sola toma): desde
+   * `desde_s`, la imagen pasa a otro componente del catálogo, con sus props y sus beats. Los beats de un
+   * tramo van en segundos de la escena (anclados a la voz), igual que los de la escena; el componente los
+   * recibe contados desde el comienzo del tramo. El corte entre tramos es seco.
+   */
+  tramos: z.array(z.object({
+    desde_s: z.number().positive(),
+    componente: z.string(),
+    beats: z.record(z.string(), z.number().min(0)),
+    props: z.record(z.string(), z.unknown()),
+    /** Qué cuenta este tramo (para la escaleta). */
+    nota: z.string().optional(),
+  })).optional(),
 });
 
 /**

@@ -1,906 +1,5015 @@
 {
-  "id": "001-el-hombre",
-  "titulo": "El hombre que le sacó la cuenta al Perú",
-  "formato": "largo",
-  "fps": 30,
-  "ancho": 1920,
-  "alto": 1080,
-  "paleta": {
-    "fondo": "#1c1b19",
-    "papel": "#ede4d3",
-    "ocre": "#c2a878",
-    "rojo": "#b3261e",
-    "verde": "#5e6b4e"
+ "id": "001-el-hombre",
+ "titulo": "Prólogo · Alfonso W. Quiroz",
+ "formato": "largo",
+ "fps": 30,
+ "ancho": 1920,
+ "alto": 1080,
+ "paleta": {
+  "fondo": "#1c1b19",
+  "papel": "#ede4d3",
+  "ocre": "#c2a878",
+  "rojo": "#b3261e",
+  "verde": "#5e6b4e"
+ },
+ "pregunta_central": "¿Quién le sacó la cuenta al Perú, y qué pregunta nos dejó?",
+ "atmosfera": {
+  "grano": 0.1,
+  "vineta": 0.45
+ },
+ "excepciones": [
+  {
+   "regla": "paleta",
+   "escenas": [
+    "s02"
+   ],
+   "motivo": "el agua de la piscina es azul (DIRECCION_DE_VIDEO §2.13): con la paleta gris parecía concreto o brea"
   },
-  "pregunta_central": "¿Qué encontró, para que valiera la pena?",
-  "atmosfera": {
-    "grano": 0.1,
-    "vineta": 0.45
+  {
+   "regla": "paleta",
+   "escenas": [
+    "s04",
+    "s06",
+    "s08"
+   ],
+   "motivo": "la pizarra del aula (DIRECCION_DE_VIDEO §2.3) es verde, y la tierra se dibuja con tizas de color (ocre, arcilla, piedra): son los colores de un aula, no de la paleta del papel"
   },
-  "escenas": [
-    {
-      "id": "s00",
-      "seccion": "gancho",
-      "componente": "Gancho",
-      "duracion_s": 31.8,
-      "cola_s": 1.2,
-      "intensidad": 4,
-      "cambio": "de no saber nada a cargar una cifra que duele (3–4 % de todo lo que produce el país, cada año, desde 1820) y una pregunta: ¿quién lo calculó?",
-      "intencion": "primero el golpe, después el hombre (DIRECCION_DE_VIDEO §2.5): cinco cuadros, uno por frase, que acumulan; termina en el libro que no llegó a ver en español, y la escena siguiente abre con sus pruebas de imprenta. Yuxtaposición: la cifra fría contra el libro solo en la penumbra",
-      "transicion_salida": "corte",
-      "beats": {
-        "anio": 0.3,
-        "rojo": 6.79,
-        "soles": 14.43,
-        "caen": 18.58,
-        "cuatro": 19.03,
-        "sueltos": 21.2,
-        "sistema": 23.27,
-        "colonia": 24.53,
-        "calculo": 27.51,
-        "libro": 29.83
-      },
-      "props": {
-        "anios": [
-          1820,
-          2000
-        ],
-        "pbi": {
-          "min": 3,
-          "max": 4,
-          "rotulo": "LO QUE PRODUCE EL PAÍS (PBI), CADA AÑO",
-          "nota": "PROMEDIO 1820–2000 · ESTIMADOS PRELIMINARES"
-        },
-        "monedas": {
-          "total": 10,
-          "min": 3,
-          "max": 4,
-          "rotulo": "PRESUPUESTO DEL ESTADO",
-          "cifra": "30–40 %",
-          "nota": "COSTO ESTIMADO: LO QUE NO LLEGÓ A SU FIN PÚBLICO (DESVÍOS E INVERSIÓN PERDIDA)"
-        },
-        "regla": {
-          "desde": 1680,
-          "hasta": 2000,
-          "corte": 1820,
-          "antes": "COLONIA",
-          "despues": "REPÚBLICA"
-        },
-        "cita": {
-          "texto": "«un fenómeno sistémico, no un acontecimiento anecdótico o periódico»",
-          "pie": "QUIROZ, EPÍLOGO, P. 531"
-        },
-        "ficha": [
-          "3–4 % DEL PBI · CADA AÑO",
-          "30–40 % DEL PRESUPUESTO",
-          "1820–2000 · ESTIMADOS PRELIMINARES"
-        ],
-        "libro": {
-          "titulo": "Historia de la corrupción en el Perú",
-          "autor": "Alfonso W. Quiroz",
-          "anio": "2013"
-        },
-        "laminas": {
-          "monedas": "vectorcraft/tanda03-monedas.json",
-          "libro": "vectorcraft/tanda03-libro.json"
-        }
-      },
-      "audio": {
-        "musica": {
-          "archivo": "s00-tajadas.mp3",
-          "nivel": 0.39
-        },
-        "duck_db": -14
-      },
-      "estado_musica": "presente (pulso) → se apaga sobre el libro",
-      "beats_ajustados": true
-    },
-    {
-      "id": "s01",
-      "seccion": "gancho",
-      "componente": "PruebasDeImprenta",
-      "duracion_s": 45.38,
-      "cola_s": 2.5,
-      "intensidad": 3,
-      "cambio": "de un desconocido a un hombre que corrige su libro contra el tiempo",
-      "intencion": "abrir con la muerte y el libro sin decir quién es: los meses entre una y otro se recorren con la cámara, del punto oscuro a la luz; la muerte no es un dato más: cruz sobre negro, la frase entera, la fecha, y recién después el punto rojo",
-      "transicion_salida": "corte",
-      "beats": {
-        "ficha": 0.34,
-        "correcciones": 3.1,
-        "cita": 14.16,
-        "subrayado": 19.37,
-        "abajo": 24.13,
-        "muerte": 28.59,
-        "fecha": 30.51,
-        "linea": 33.36,
-        "recorre": 34.04,
-        "mayo": 37.9,
-        "final": 38.96,
-        "hombre": 42.61,
-        "encontro": 44.42
-      },
-      "props": {
-        "ficha": "NUEVA YORK · 2012",
-        "ficha_destacada": true,
-        "seccion": "Agradecimientos",
-        "cita": {
-          "texto": "A mis médicos del hospital Memorial Sloan-Kettering les agradezco inmensamente el alargar estos días para poder completar la tarea.",
-          "subrayado": "alargar estos días"
-        },
-        "cruz": {
-          "fecha": "2 DE ENERO DE 2013"
-        },
-        "linea": {
-          "tramos": [
-            "ENE",
-            "FEB",
-            "MAR",
-            "ABR",
-            "MAY"
-          ],
-          "fondo": [
-            "enero",
-            "febrero",
-            "marzo",
-            "abril",
-            "mayo"
-          ],
-          "eventos": [
-            {
-              "en": 0.03,
-              "rotulo": "FALLECE · 2 ENE 2013",
-              "tono": "sombra"
-            },
-            {
-              "en": 1.5,
-              "rotulo": "PRÓLOGO",
-              "detalle": "RÍO DE JANEIRO",
-              "tono": "nota"
-            },
-            {
-              "en": 4.5,
-              "rotulo": "MAYO 2013",
-              "detalle": "PRIMERA EDICIÓN",
-              "tono": "luz"
-            }
-          ]
-        },
-        "laminas": {
-          "pruebas": "vectorcraft/tanda03-pruebas.json",
-          "tiempo": "vectorcraft/tanda05-tiempo-v2.json"
-        }
-      },
-      "camara": [
-        {
-          "beat": "cita",
-          "movimiento": "entra a la hoja y se acerca despacio a la frase (1 → 1,08)",
-          "motivo": "la voz dice «agradecimientos»: vamos a leer lo que él escribió"
-        },
-        {
-          "beat": "abajo",
-          "movimiento": "baja unas líneas por la página",
-          "motivo": "«unas líneas más abajo» celebra el nacimiento de su hijo"
-        },
-        {
-          "beat": "recorre",
-          "movimiento": "recorre la línea de tiempo hacia la derecha, de enero a mayo (arranca y frena despacio)",
-          "motivo": "entre la muerte y el libro hay meses: el espectador los atraviesa; antes, la cruz y la fecha con su tiempo (DIRECCION_DE_VIDEO §2.8)"
-        },
-        {
-          "beat": "final",
-          "movimiento": "se abre hasta ver el camino entero",
-          "motivo": "«ese hombre» y «lo que encontró» son las dos puntas de la línea"
-        }
+  {
+   "regla": "paleta",
+   "escenas": [
+    "s02",
+    "s06"
+   ],
+   "motivo": "Gráficas VectorCraft aprobadas: mapa de nacimiento y método en pizarra verde, ocre para el viaje y los datos."
+  },
+  {
+   "regla": "texto-repite-voz",
+   "escenas": [
+    "s03"
+   ],
+   "motivo": "los afiches son objetos de época que se leen como imagen, no como rótulo (Gerson, 29 de noviembre de 2026: no se recorta)"
+  },
+  {
+   "regla": "ensenar",
+   "motivo": "la voz pasa del 70 % que pide la meta del episodio: Gerson decidió no recortar el Prólogo (29 de noviembre de 2026)"
+  },
+  {
+   "regla": "estados-musica",
+   "motivo": "animatic: las pistas de Suno de las ESC 7 a 9 del Prólogo no existen todavía; esas escenas van sin música hasta que Gerson las genere"
+  },
+  {
+   "regla": "texto-repite-voz",
+   "escenas": [
+    "s03"
+   ],
+   "motivo": "las dos preguntas de 1974 se escriben mientras se dicen: son la pregunta que la serie responde"
+  },
+  {
+   "regla": "texto-repite-voz",
+   "escenas": [
+    "s08"
+   ],
+   "motivo": "las cinco preguntas son la ficha que vuelve en cada episodio; se escriben mientras se dicen (Gerson, 29 de noviembre de 2026)"
+  },
+  {
+   "regla": "paleta",
+   "escenas": [
+    "s00",
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09"
+   ],
+   "motivo": "ilustraciones de Higgsfield y de la galería del Ep. 3, con un mismo grado de color (Mesa)"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "s00",
+   "seccion": "gancho",
+   "componente": "Mesa",
+   "duracion_s": 25.11,
+   "cola_s": 1.4,
+   "intensidad": 4,
+   "cambio": "de «la corrupción son casos sueltos» a «es un sistema con una cifra, y alguien la calculó»",
+   "intencion": "primero el golpe, después el hombre (DIRECCION_DE_VIDEO §2.5): cinco cuadros, uno por frase, que acumulan; termina en el libro que no llegó a ver en español, y la escena siguiente abre con sus pruebas de imprenta. Yuxtaposición: la cifra fría contra el libro solo en la penumbra",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "anio": 0.3,
+    "rojo": 5.12,
+    "soles": 9.48,
+    "caen": 12.62,
+    "cuatro": 13.5,
+    "sueltos": 16.18,
+    "sistema": 17.72,
+    "colonia": 19.04,
+    "calculo": 20.82,
+    "libro": 23.2
+   },
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
       ],
-      "audio": {
-        "musica": {
-          "archivo": "s01-el-hombre.mp3",
-          "nivel": 0.39,
-          "desde_beat": "final"
-        },
-        "ambientes": [
-          {
-            "nombre": "cuarto",
-            "nivel": 0.6
-          }
-        ],
-        "duck_db": -16,
-        "silencio": {
-          "desde_beat": "fecha",
-          "hasta_beat": "linea"
-        }
-      },
-      "estado_musica": "ausente → entra al final y sigue sin corte en s02 (pista B de Suno)",
-      "beats_ajustados": true
-    },
-    {
-      "id": "s02",
-      "seccion": "personaje",
-      "componente": "Presentacion",
-      "duracion_s": 24.34,
-      "cola_s": 1,
-      "intensidad": 1,
-      "cambio": "de un nombre en una página a un nadador terco que llevó su disciplina a los archivos",
-      "intencion": "página → piscina → página: el agua llega con «nadador» y se vuelve a secar en renglones con «archivos»; Cueto, que va a cerrar el arco, se presenta con su ficha",
-      "transicion_salida": "corte",
-      "beats": {
-        "nombre": 0.79,
-        "piscina": 7.66,
-        "ficha": 13.25,
-        "frenar": 17.48,
-        "renglon": 19.97,
-        "palabra": 23.34,
-        "lugar": 3.62
-      },
-      "props": {
-        "fondo": "piscina",
-        "nombre": "ALFONSO W. QUIROZ NORRIS",
-        "anios": "1956 — 2013",
-        "palabra": "INAGOTABLE",
-        "palabra_como": "cita",
-        "ficha": "MARCOS CUETO · PRÓLOGO",
-        "agua": "#2f7fa3",
-        "lugar": {
-          "codigo": 604,
-          "lon": -77.04,
-          "lat": -12.05,
-          "ficha": "LIMA · 1956",
-          "dato": "≈ 1,4 MILLONES DE HABITANTES (ESTIMADO)",
-          "nombre": "LIMA",
-          "mar": "Océano Pacífico",
-          "cordillera": [
-            [
-              -79.6,
-              -5.2
-            ],
-            [
-              -78.4,
-              -7.6
-            ],
-            [
-              -77.4,
-              -9.8
-            ],
-            [
-              -76.2,
-              -11.9
-            ],
-            [
-              -74.8,
-              -13.6
-            ],
-            [
-              -72.6,
-              -15
-            ],
-            [
-              -70.4,
-              -16.4
-            ]
-          ]
-        },
-        "vectorcraft": "vectorcraft/tanda06-lima.json",
-        "laminas": {
-          "piscina": "vectorcraft/tanda04-piscina.json",
-          "lugar": {
-            "archivo": "vectorcraft/tanda06-lima.json",
-            "foco": [
-              1119,
-              688.4
-            ],
-            "marco": [
-              964,
-              240,
-              786,
-              700
-            ],
-            "recuadro": [
-              1490,
-              660,
-              340
-            ],
-            "escala": 1.5
-          }
-        }
-      },
-      "audio": {
-        "musica": {
-          "archivo": "s02-el-hombre.mp3",
-          "nivel": 0.39
-        },
-        "ambientes": [
-          {
-            "nombre": "cuarto",
-            "nivel": 0.5,
-            "hasta_beat": "piscina"
-          },
-          {
-            "nombre": "agua",
-            "nivel": 0.8,
-            "desde_beat": "piscina",
-            "hasta_beat": "renglon"
-          },
-          {
-            "nombre": "cuarto",
-            "nivel": 0.5,
-            "desde_beat": "renglon"
-          }
-        ],
-        "duck_db": -15
-      },
-      "estado_musica": "presente",
-      "beats_ajustados": true
-    },
-    {
-      "id": "s03",
-      "seccion": "su generación",
-      "componente": "TiempoLargo",
-      "duracion_s": 37.07,
-      "cola_s": 1,
-      "intensidad": 3,
-      "cambio": "de un estudiante que entra a la universidad a uno que se hace la pregunta de su generación: ¿el país cambia o se repite?",
-      "intencion": "los afiches gritan cambio; con «¿o repetía lo de siempre?», el afiche nuevo se despega y debajo asoma uno viejo, igual de prometedor; la pregunta queda en el aire",
-      "transicion_salida": "corte",
-      "beats": {
-        "sello": 3.34,
-        "primeros": 4.4,
-        "afiches": 7.53,
-        "afiche1": 10.92,
-        "afiche2": 12.3,
-        "afiche3": 14.26,
-        "volante": 18.6,
-        "despegue": 35.55,
-        "leer": 20.62,
-        "vuelve": 26.01
-      },
-      "props": {
-        "sello": {
-          "centro": "PUCP",
-          "fecha": "1974",
-          "arco": "INGRESO · INGRESO · INGRESO ·"
-        },
-        "titulares": [
-          "REFORMA AGRARIA",
-          "NACIONALIZACIÓN",
-          "UN PAÍS NUEVO"
-        ],
-        "ficha": "F. BRAUDEL · LA LARGA DURACIÓN",
-        "capas": {
-          "rapida": "gobiernos",
-          "media": "economía",
-          "lenta": "estructuras"
-        },
-        "gobiernos": [
-          "VIRREINATO",
-          "SAN MARTÍN",
-          "CASTILLA",
-          "PIÉROLA",
-          "LEGUÍA",
-          "BENAVIDES",
-          "ODRÍA",
-          "PRADO",
-          "BELAÚNDE",
-          "VELASCO",
-          "MORALES BERMÚDEZ",
-          "GARCÍA",
-          "FUJIMORI"
-        ],
-        "lista": "ADMISIÓN · 1974",
-        "parte": "epoca",
-        "volante": {
-          "titulo": "«Nunca apoyó al gobierno militar»",
-          "texto": "«militó por algún tiempo en un pequeño partido trotskista de izquierda que criticaba duramente al régimen castrense»",
-          "pie": "MARCOS CUETO, PRÓLOGO, P. 16"
-        },
-        "laminas": {
-          "emblema": "vectorcraft/tanda05-ingreso-v2.json",
-          "aviso_emblema": "Interpretación vectorial del escudo tradicional",
-          "panfletos": "vectorcraft/panfletos-contenido-v2.json"
-        },
-        "ficha_epoca": "GOBIERNO MILITAR DE VELASCO · 1968–1975"
-      },
-      "audio": {
-        "musica": {
-          "archivo": "s03-pais-nuevo.mp3",
-          "nivel": 0.42
-        },
-        "ambientes": [
-          {
-            "nombre": "ciudad",
-            "nivel": 0.6
-          }
-        ],
-        "duck_db": -15
-      },
-      "estado_musica": "presente → en suspenso",
-      "camara": [
-        {
-          "beat": "leer",
-          "movimiento": "se acerca al volante hasta poder leerlo",
-          "motivo": "«Militó un tiempo en un pequeño partido trotskista que lo criticaba con dureza»: el volante dice eso, con la cita de Cueto; se lee"
-        },
-        {
-          "beat": "vuelve",
-          "movimiento": "vuelve a ver el muro entero",
-          "motivo": "«Para un estudiante de esa época…»: de él a su generación"
-        }
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "regla",
+      "x": 960,
+      "y": 190,
+      "w": 1300,
+      "h": 100,
+      "anios": [
+       1820,
+       2000
       ],
-      "beats_ajustados": true
-    },
-    {
-      "id": "s04",
-      "seccion": "larga duración",
-      "componente": "TiempoLargo",
-      "duracion_s": 51.54,
-      "cola_s": 1,
-      "intensidad": 3,
-      "cambio": "de la pregunta en el aire a una forma de responderla: la historia tiene capas que se mueven a distinta velocidad",
-      "intencion": "la clase: Braudel en la pizarra; las capas se dibujan con tiza y brilla solo la que se nombra; la palabra del episodio; la nota y el remate escritos con peso",
-      "transicion_salida": "corte",
-      "beats": {
-        "braudel": 4.66,
-        "capas": 8.33,
-        "capa1": 11.75,
-        "capa2": 19.72,
-        "capa3": 24.75,
-        "bajar": 31.48,
-        "palabra": 35.1,
-        "subir": 38.47,
-        "realce": 42.34,
-        "remate": 45.34,
-        "clase": 1.89
-      },
-      "props": {
-        "acento_media": "#e8d9a8",
-        "rotulo_media_lineas": [
-          "economía",
-          "y sociedad"
-        ],
-        "sello": {
-          "centro": "PUCP",
-          "fecha": "1974",
-          "arco": "INGRESO · INGRESO · INGRESO ·"
-        },
-        "titulares": [
-          "REFORMA AGRARIA",
-          "NACIONALIZACIÓN",
-          "UN PAÍS NUEVO"
-        ],
-        "ficha": "F. BRAUDEL · LA LARGA DURACIÓN",
-        "capas": {
-          "rapida": "acontecimientos",
-          "media": "economía y sociedad",
-          "lenta": "la tierra"
-        },
-        "gobiernos": [
-          "VIRREINATO",
-          "SAN MARTÍN",
-          "CASTILLA",
-          "PIÉROLA",
-          "LEGUÍA",
-          "BENAVIDES",
-          "ODRÍA",
-          "PRADO",
-          "BELAÚNDE",
-          "VELASCO",
-          "MORALES BERMÚDEZ",
-          "GARCÍA",
-          "FUJIMORI"
-        ],
-        "lista": "ADMISIÓN · 1974",
-        "parte": "capas",
-        "palabra": "la larga duración",
-        "realce": "media",
-        "estilo": "pizarra",
-        "nota": "las estructuras de la economía y la larga duración",
-        "remate": "Hay cosas que no cambian aunque cambien los gobiernos.",
-        "encabezado": "Etnohistoria Andina · F. Pease",
-        "palabra_cita": {
-          "original": "«la longue durée»",
-          "referencia": "F. Braudel, «Histoire et sciences sociales: la longue durée», Annales, 1958"
-        },
-        "laminas": {
-          "pizarra": "vectorcraft/larga-duracion-pizarra.json"
-        }
-      },
-      "audio": {
-        "musica": {
-          "archivo": "s04-tres-velocidades.mp3",
-          "nivel": 0.31
-        },
-        "ambientes": [
-          {
-            "nombre": "cuarto",
-            "nivel": 0.5
-          }
-        ],
-        "duck_db": -15
-      },
-      "estado_musica": "ausente → las capas entran con su frase (arriba, al medio, al fondo) → solo el fondo en la palabra → vuelven todas",
-      "beats_ajustados": true
-    },
-    {
-      "id": "s05",
-      "seccion": "método",
-      "componente": "AprenderAMedir",
-      "duracion_s": 89.0,
-      "cola_s": 1,
-      "intensidad": 2,
-      "cambio": "de un historiador de discursos a uno que mide, y que cambió de ideas",
-      "intencion": "el viaje a Nueva York; la regresión explicada en tres tiempos (ruido, la recta que busca, cuánto pesa); la claridad en una balanza; la carrera se lee en el estante, no se narra",
-      "transicion_salida": "corte",
-      "beats": {
-        "mapa": 0.2,
-        "paris": 3.83,
-        "duda": 12.88,
-        "sale": 13.7,
-        "llega": 16.31,
-        "abre": 16.95,
-        "ficha": 18.48,
-        "puntos": 24.0,
-        "discursos": 27.09,
-        "caen": 32.1,
-        "recta": 39.19,
-        "pendiente": 46.35,
-        "balanza": 58.57,
-        "profundidad": 62.64,
-        "claridad": 63.75,
-        "estante": 66.33,
-        "temas": 68.85,
-        "brujula": 73.25,
-        "giro": 77.0,
-        "regresion": 30.67,
-        "izquierda": 75.5,
-        "tiza": 83.5,
-        "frase": 86.95,
-        "serie": 52.57,
-        "paris_notas": 10.5,
-        "observacion": 34.4,
-        "residuos": 40.53,
-        "tendencia": 43.24,
-        "causalidad": 48.73
-      },
-      "props": {
-        "origen": {
-          "nombre": "Lima",
-          "lon": -77.04,
-          "lat": -12.05
-        },
-        "tentacion": {
-          "nombre": "París",
-          "lon": 2.35,
-          "lat": 48.86
-        },
-        "destino": {
-          "nombre": "Nueva York",
-          "lon": -74,
-          "lat": 40.71
-        },
-        "distancia_km": 5900,
-        "ficha": "COLUMBIA UNIVERSITY · BECA · H. S. KLEIN",
-        "balanza": [
-          "PROFUNDIDAD",
-          "CLARIDAD"
-        ],
-        "temas": [
-          "La deuda defraudada",
-          "Banqueros en conflicto",
-          "Deudas olvidadas",
-          "Domestic and foreign finance"
-        ],
-        "brujula": [
-          "1970s",
-          "1990s–2000s"
-        ],
-        "encuadre": [
-          -105,
-          -28,
-          22,
-          62
-        ],
-        "aula": false,
-        "ficha_estante": "BARUCH COLLEGE · CUNY · NUEVA YORK",
-        "explicar_regresion": true,
-        "titulo_metodo": "Pensar la historia con números, no solo con discursos.",
-        "rotulo_grafico": "Regresión",
-        "brujula_polos": "izquierda-derecha",
-        "brujula_notas": [
-          [
-            "MILITANTE TROTSKISTA",
-            "CONTRA EL GOBIERNO MILITAR"
-          ],
-          [
-            "POSTURA LIBERAL",
-            "IGUALDAD DE OPORTUNIDADES",
-            "«La fragilidad institucional genera, pues, corrupción.»",
-            "Historia de la corrupción en el Perú (p. 531)"
-          ]
-        ],
-        "brujula_frase": "Sus cálculos: provisionales, abiertos a revisión.",
-        "serie": {
-          "rotulo": "Lo que midió: el costo de la corrupción",
-          "unidad": "% DEL PBI",
-          "etiquetas": [
-            "1820",
-            "1830",
-            "1840",
-            "1850",
-            "1860",
-            "1870",
-            "1880",
-            "1890",
-            "1900",
-            "1910",
-            "1920",
-            "1930",
-            "1940",
-            "1950",
-            "1960",
-            "1970",
-            "1980",
-            "1990"
-          ],
-          "valores": [
-            6.1,
-            4.3,
-            4.2,
-            4.3,
-            3.5,
-            4.6,
-            5,
-            2.2,
-            1,
-            1.1,
-            3.8,
-            3.1,
-            3.3,
-            3.6,
-            3.7,
-            4.9,
-            3.9,
-            4.5
-          ],
-          "maximo": 7,
-          "banda": [
-            3,
-            4
-          ],
-          "texto_banda": "PROMEDIO 1820–2000: ENTRE 3 Y 4 %",
-          "fuente": "QUIROZ, APÉNDICE, CUADROS A.4 Y A.6 · ESTIMADOS PRELIMINARES",
-          "cuadro": {
-            "titulo": "CUADROS A.4 Y A.6",
-            "columnas": [
-              "DÉCADA",
-              "% DEL PBI"
-            ]
-          }
-        },
-        "fichero": true,
-        "tentacion_notas": [
-          "SUS PROFESORES EN LA PUCP",
-          "HERACLIO BONILLA",
-          "ALBERTO FLORES GALINDO"
-        ],
-        "vectorcraft": {
-          "viaje": "vectorcraft/tanda06-viaje.json",
-          "regresion": "vectorcraft/tanda06-regresion.json",
-          "costo": "vectorcraft/tanda06-costo.json"
-        },
-        "laminas": {
-          "balanza": "vectorcraft/balanza-video01.json",
-          "estante": "vectorcraft/biblioteca-video01.json",
-          "brujula": "vectorcraft/brujula-video01.json",
-          "fichero": "vectorcraft/tanda04-fichero.json",
-          "viaje": {
-            "archivo": "vectorcraft/tanda06-viaje.json",
-            "mercator": {
-              "ecuador_y": 820.2,
-              "escala": 551.2
-            }
-          }
-        }
-      },
-      "camara": [
-        {
-          "beat": "sale",
-          "movimiento": "La cámara sigue la ruta vectorial de Lima a Nueva York con un acercamiento del 30 %.",
-          "motivo": "El viaje ocurre con la narración; la ruta se dibuja hasta llegar."
-        },
-        {
-          "beat": "abre",
-          "movimiento": "Se abre hasta ver las dos rutas completas.",
-          "motivo": "Comparar el destino elegido con la alternativa de París."
-        }
+      "en": 0.3,
+      "dura": 3.0,
+      "sale": 17.3,
+      "marcas": [
+       {
+        "anio": 1820,
+        "texto": "DESDE",
+        "en": 0.5
+       },
+       {
+        "anio": 2000,
+        "en": 3.0
+       }
+      ]
+     },
+     {
+      "tipo": "barra",
+      "x": 960,
+      "y": 330,
+      "w": 1300,
+      "h": 70,
+      "valor": 3.5,
+      "llena": 5.390000000000001,
+      "en": 0.3,
+      "color": "#f3d58a",
+      "fondo": "#5a4636",
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "TODO LO QUE PRODUCÍA EL PAÍS",
+        "x": 650,
+        "y": -46,
+        "w": 1200,
+        "en": 0.5,
+        "size": 34,
+        "color": "papel",
+        "fuente": "imprenta"
+       }
       ],
-      "audio": {
-        "musica": {
-          "archivo": "s05-aprender-a-medir.mp3",
-          "nivel": 0.29
-        },
-        "ambientes": [
-          {
-            "nombre": "ciudad",
-            "nivel": 0.55
-          }
-        ],
-        "duck_db": -15
+      "sale": 17.3
+     },
+     {
+      "tipo": "texto",
+      "texto": "3–4 %",
+      "x": 330,
+      "y": 430,
+      "w": 300,
+      "en": 5.79,
+      "size": 64,
+      "color": "#f3d58a",
+      "fuente": "titulo",
+      "sale": 17.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 330,
+      "y": 640,
+      "w": 140,
+      "en": 12.45,
+      "entra": "cae",
+      "dura": 0.35,
+      "apaga": [
+       {
+        "en": 11.23,
+        "nivel": 1,
+        "dura": 0.6
+       }
+      ],
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 330,
+      "y": 740,
+      "w": 120,
+      "h": 8,
+      "color": "rojo",
+      "en": 11.62,
+      "entra": "izq",
+      "dura": 0.3,
+      "sale": 17.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 470,
+      "y": 640,
+      "w": 140,
+      "en": 12.51,
+      "entra": "cae",
+      "dura": 0.35,
+      "apaga": [
+       {
+        "en": 11.23,
+        "nivel": 1,
+        "dura": 0.6
+       }
+      ],
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 470,
+      "y": 740,
+      "w": 120,
+      "h": 8,
+      "color": "rojo",
+      "en": 11.719999999999999,
+      "entra": "izq",
+      "dura": 0.3,
+      "sale": 17.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 610,
+      "y": 640,
+      "w": 140,
+      "en": 12.569999999999999,
+      "entra": "cae",
+      "dura": 0.35,
+      "apaga": [
+       {
+        "en": 11.23,
+        "nivel": 1,
+        "dura": 0.6
+       }
+      ],
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 610,
+      "y": 740,
+      "w": 120,
+      "h": 8,
+      "color": "rojo",
+      "en": 11.819999999999999,
+      "entra": "izq",
+      "dura": 0.3,
+      "sale": 17.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 750,
+      "y": 640,
+      "w": 140,
+      "en": 12.629999999999999,
+      "entra": "cae",
+      "dura": 0.35,
+      "apaga": [
+       {
+        "en": 11.23,
+        "nivel": 1,
+        "dura": 0.6
+       }
+      ],
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 750,
+      "y": 740,
+      "w": 120,
+      "h": 8,
+      "color": "rojo",
+      "en": 11.92,
+      "entra": "izq",
+      "dura": 0.3,
+      "sale": 17.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 890,
+      "y": 640,
+      "w": 140,
+      "en": 12.69,
+      "entra": "cae",
+      "dura": 0.35,
+      "apaga": [
+       {
+        "en": 11.23,
+        "nivel": 0.45,
+        "dura": 0.6
+       }
+      ],
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 1030,
+      "y": 640,
+      "w": 140,
+      "en": 12.75,
+      "entra": "cae",
+      "dura": 0.35,
+      "apaga": [
+       {
+        "en": 11.23,
+        "nivel": 0.45,
+        "dura": 0.6
+       }
+      ],
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 1170,
+      "y": 640,
+      "w": 140,
+      "en": 12.809999999999999,
+      "entra": "cae",
+      "dura": 0.35,
+      "apaga": [
+       {
+        "en": 11.23,
+        "nivel": 0.45,
+        "dura": 0.6
+       }
+      ],
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 1310,
+      "y": 640,
+      "w": 140,
+      "en": 12.87,
+      "entra": "cae",
+      "dura": 0.35,
+      "apaga": [
+       {
+        "en": 11.23,
+        "nivel": 0.45,
+        "dura": 0.6
+       }
+      ],
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 1450,
+      "y": 640,
+      "w": 140,
+      "en": 12.93,
+      "entra": "cae",
+      "dura": 0.35,
+      "apaga": [
+       {
+        "en": 11.23,
+        "nivel": 0.45,
+        "dura": 0.6
+       }
+      ],
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png",
+      "x": 1590,
+      "y": 640,
+      "w": 140,
+      "en": 12.989999999999998,
+      "entra": "cae",
+      "dura": 0.35,
+      "apaga": [
+       {
+        "en": 11.23,
+        "nivel": 0.45,
+        "dura": 0.6
+       }
+      ],
+      "sale": 17.3,
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": "DE CADA 10 SOLES QUE GASTABA EL ESTADO",
+      "x": 960,
+      "y": 800,
+      "w": 1400,
+      "en": 12.85,
+      "size": 36,
+      "color": "papel",
+      "fuente": "imprenta",
+      "sale": 17.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-barras-plata.png",
+      "x": 420,
+      "y": 480,
+      "w": 260,
+      "en": 17.6,
+      "entra": "cae",
+      "dura": 0.4,
+      "sale": 21.3,
+      "piso": true,
+      "etiqueta": {
+       "texto": "COLONIA",
+       "en": 17.8,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14,
+       "hasta": 21.2
+      }
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        420,
+        600
+       ],
+       [
+        267.6923076923077,
+        742
+       ]
+      ],
+      "en": 17.900000000000002,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.6,
+      "sale": 21.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-02-saco-guano-cerrado.png",
+      "x": 820,
+      "y": 480,
+      "w": 260,
+      "en": 17.900000000000002,
+      "entra": "cae",
+      "dura": 0.4,
+      "sale": 21.3,
+      "piso": true,
+      "etiqueta": {
+       "texto": "GUANO",
+       "en": 18.1,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14,
+       "hasta": 21.2
       },
-      "estado_musica": "presente (Suno F: piano; el clarinete entra con «cuánto pesa»)",
-      "beats_ajustados": true
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        820,
+        600
+       ],
+       [
+        844.6153846153846,
+        742
+       ]
+      ],
+      "en": 18.200000000000003,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.6,
+      "sale": 21.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-riel.png",
+      "x": 1220,
+      "y": 480,
+      "w": 260,
+      "en": 18.200000000000003,
+      "entra": "cae",
+      "dura": 0.4,
+      "sale": 21.3,
+      "piso": true,
+      "etiqueta": {
+       "texto": "FERROCARRILES",
+       "en": 18.4,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14,
+       "hasta": 21.2
+      }
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        1220,
+        600
+       ],
+       [
+        960.0,
+        742
+       ]
+      ],
+      "en": 18.500000000000004,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.6,
+      "sale": 21.3
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-vhs.png",
+      "x": 1620,
+      "y": 480,
+      "w": 260,
+      "en": 18.5,
+      "entra": "cae",
+      "dura": 0.4,
+      "sale": 21.3,
+      "piso": true,
+      "etiqueta": {
+       "texto": "2000",
+       "en": 18.7,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14,
+       "hasta": 21.2
+      }
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        1620,
+        600
+       ],
+       [
+        1710.0,
+        742
+       ]
+      ],
+      "en": 18.8,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.6,
+      "sale": 21.3
+     },
+     {
+      "tipo": "regla",
+      "x": 960.0,
+      "y": 760,
+      "w": 1500,
+      "h": 120,
+      "anios": [
+       1740,
+       2000
+      ],
+      "en": 17.400000000000002,
+      "dura": 1.6,
+      "sale": 21.3,
+      "marcas": [
+       {
+        "anio": 1750,
+        "en": 17.900000000000002,
+        "arriba": false
+       },
+       {
+        "anio": 1850,
+        "en": 18.200000000000003,
+        "arriba": false
+       },
+       {
+        "anio": 1870,
+        "en": 18.500000000000004,
+        "arriba": false
+       },
+       {
+        "anio": 2000,
+        "en": 18.8,
+        "arriba": false
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-quiroz-a.png",
+      "x": 760,
+      "y": 520,
+      "w": 420,
+      "en": 21.6,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": "UN HISTORIADOR LIMEÑO",
+       "en": 21.9,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
+      "x": 1300,
+      "y": 560,
+      "w": 300,
+      "en": 23.87,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "HISTORIA DE LA",
+         "CORRUPCIÓN",
+         "EN EL PERÚ"
+        ],
+        "x": 150.0,
+        "y": 100.0,
+        "w": 216.0,
+        "en": 24.07,
+        "size": 22,
+        "color": "tinta",
+        "fuente": "titulo",
+        "dura": 0.4
+       }
+      ],
+      "entra": "der",
+      "etiqueta": {
+       "texto": "SU LIBRO EN ESPAÑOL",
+       "en": 24.07,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "en": 12.45,
+      "nombre": "monedas",
+      "volumen": 0.12
+     },
+     {
+      "en": 12.629999999999999,
+      "nombre": "monedas",
+      "volumen": 0.12
+     },
+     {
+      "en": 12.809999999999999,
+      "nombre": "monedas",
+      "volumen": 0.12
+     },
+     {
+      "en": 12.989999999999998,
+      "nombre": "monedas",
+      "volumen": 0.12
+     },
+     {
+      "en": 17.900000000000002,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 18.150000000000002,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 18.400000000000002,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 18.650000000000002,
+      "nombre": "golpe",
+      "volumen": 0.2
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 4.99,
+      "forma": "tira",
+      "texto": [
+       "ENTRE 3 Y 4 % DEL PBI · DESDE 1820",
+       "PROMEDIO · Q, CUADROS A.4 Y A.6"
+      ],
+      "x": 110,
+      "y": 946,
+      "hasta": 11.03,
+      "caja": false,
+      "alinea": "izquierda"
+     },
+     {
+      "en": 11.23,
+      "forma": "tira",
+      "texto": "3 O 4 DE CADA 10 SOLES DEL GASTO",
+      "x": 110,
+      "y": 990,
+      "hasta": 17.4,
+      "caja": false,
+      "alinea": "izquierda"
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s00-p6.mp3",
+     "nivel": 0.39
+    },
+    "duck_db": -14
+   },
+   "estado_musica": "presente (pulso) → se apaga sobre el libro"
+  },
+  {
+   "id": "s01",
+   "seccion": "los días extra",
+   "componente": "Mesa",
+   "duracion_s": 32.29,
+   "cola_s": 1.2,
+   "intensidad": 2,
+   "cambio": "de una cifra sin dueño a un hombre que corrige su libro contra el tiempo",
+   "intencion": "abrir con la muerte y el libro sin decir quién es: los meses entre una y otro se recorren con la cámara, del punto oscuro a la luz; la muerte no es un dato más: cruz sobre negro, la frase entera, la fecha, y recién después el punto rojo",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "ficha": 0.3,
+    "correcciones": 1.62,
+    "cita": 12.36,
+    "subrayado": 14.92,
+    "abajo": 18.74,
+    "muerte": 23.14,
+    "fecha": 24.91,
+    "linea": 26.41,
+    "recorre": 23.27,
+    "mayo": 27.11,
+    "final": 28.62,
+    "hombre": 30.2,
+    "encontro": 31.48
+   },
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/estudio-sala.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.85,
+        "dura": 0.01
+       },
+       {
+        "en": 9.5,
+        "nivel": 0.55,
+        "dura": 4.0
+       }
+      ],
+      "z": -0.4
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1450,
+      "y": 250,
+      "w": 90,
+      "color": "#ffd27a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": -0.4
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1600,
+      "y": 330,
+      "w": 70,
+      "color": "#ffd27a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": -0.4
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1530,
+      "y": 420,
+      "w": 80,
+      "color": "#ffd27a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": -0.4
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/estudio-escritorio.png",
+      "x": 1180,
+      "y": 800,
+      "w": 1250,
+      "en": 0,
+      "sombra": false,
+      "z": 0.12,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.85,
+        "dura": 0.01
+       },
+       {
+        "en": 9.5,
+        "nivel": 0.55,
+        "dura": 4.0
+       }
+      ],
+      "id": "fondo"
+     },
+     {
+      "tipo": "luz",
+      "x": 1095,
+      "y": 510,
+      "w": 300,
+      "color": "#ffe3a0",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": 0.12,
+      "id": "fondo",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-pruebas-imprenta.png",
+      "x": 640,
+      "y": 700,
+      "w": 620,
+      "en": 3.64,
+      "entra": "abajo",
+      "peso": "pesado",
+      "etiqueta": {
+       "texto": [
+        "PRUEBAS DE IMPRENTA",
+        "LA TRADUCCIÓN AL ESPAÑOL"
+       ],
+       "en": 5.41,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14,
+       "hasta": 22.62
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "AGRADECIMIENTOS",
+       "A SUS MÉDICOS"
+      ],
+      "x": 1250,
+      "y": 330,
+      "w": 460,
+      "en": 14.03,
+      "size": 30,
+      "color": "papel",
+      "fuente": "imprenta",
+      "sale": 22.62,
+      "respaldo": true
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-zapatitos.png",
+      "x": 1250,
+      "y": 560,
+      "w": 220,
+      "en": 21.26,
+      "entra": "aparece",
+      "dura": 1.0,
+      "sale": 22.62,
+      "etiqueta": {
+       "texto": "EL NACIMIENTO DE SU HIJO",
+       "en": 21.56,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14,
+       "hasta": 22.62
+      }
+     },
+     {
+      "tipo": "velo",
+      "color": "#000000",
+      "w": 2400,
+      "en": 22.82,
+      "dura": 1.2,
+      "peso": "solemne",
+      "sale": 25.79
+     },
+     {
+      "tipo": "texto",
+      "texto": "ENERO DE 2013",
+      "x": 960,
+      "y": 540,
+      "w": 900,
+      "en": 24.02,
+      "size": 44,
+      "color": "papel",
+      "fuente": "maquina",
+      "sale": 25.79
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
+      "x": 960,
+      "y": 560,
+      "w": 380,
+      "en": 26.39,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "HISTORIA DE LA",
+         "CORRUPCIÓN",
+         "EN EL PERÚ"
+        ],
+        "x": 190.0,
+        "y": 120.96666666666667,
+        "w": 273.59999999999997,
+        "en": 26.59,
+        "size": 28,
+        "color": "tinta",
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "ALFONSO W. QUIROZ",
+        "x": 190.0,
+        "y": 183.95166666666668,
+        "w": 273.59999999999997,
+        "en": 26.79,
+        "size": 14,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
+       }
+      ],
+      "entra": "aparece",
+      "peso": "solemne",
+      "dura": 1.2,
+      "etiqueta": {
+       "texto": [
+        "IEP · IDL · LIMA",
+        "MAYO DE 2013"
+       ],
+       "en": 26.99,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-quiroz-b.png",
+      "x": 1450,
+      "y": 520,
+      "w": 260,
+      "en": 30.01,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": "ESE HOMBRE",
+       "en": 30.21,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     }
+    ],
+    "camara": [
+     {
+      "en": 0.2,
+      "dura": 9.0,
+      "x": 900,
+      "y": 600,
+      "escala": 1.14,
+      "peso": "solemne"
+     },
+     {
+      "en": 25.79,
+      "dura": 0.01,
+      "x": 960,
+      "y": 540,
+      "escala": 1,
+      "peso": "natural"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 3.64,
+      "nombre": "hoja",
+      "volumen": 0.3
+     },
+     {
+      "en": 26.79,
+      "nombre": "golpe",
+      "volumen": 0.2
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0.18,
+      "forma": "ficha",
+      "texto": "NUEVA YORK · 2012",
+      "x": 110,
+      "y": 996,
+      "hasta": 8.34,
+      "caja": true,
+      "alinea": "izquierda"
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s01-p6.mp3",
+     "nivel": 0.39
+    },
+    "duck_db": -16
+   },
+   "camara": [
+    {
+     "beat": "cita",
+     "movimiento": "entra a la hoja y se acerca despacio a la frase (1 → 1,08)",
+     "motivo": "la voz dice «agradecimientos»: vamos a leer lo que él escribió"
     },
     {
-      "id": "s06",
-      "seccion": "puente",
-      "componente": "MecanismoDeuda",
-      "duracion_s": 30.35,
-      "cola_s": 3.5,
-      "intensidad": 5,
-      "cambio": "del hombre que aprendió a medir a su primer caso: una deuda pagada con la plata del guano, y una pregunta abierta",
-      "intencion": "cerrar el retrato volviendo atrás: lo que aprendió en Nueva York lo va a usar en lo que ya había encontrado antes de irse; la pregunta queda en el aire para el próximo episodio",
-      "transicion_salida": "corte",
-      "beats": {
-        "hoja_entra": 0.3,
-        "hojea": 7.2,
-        "hoja_pagina": 13.55,
-        "hoja_zoom": 13.92,
-        "islas": 0.2,
-        "sacos": 16.01,
-        "flecha": 17.46,
-        "vales": 20.22,
-        "consolidacion": 21.79,
-        "pregunta": 28.57,
-        "hallazgo": 23.44
-      },
-      "props": {
-        "ficha": "SIGLO XIX · GUANO",
-        "estado": "ESTADO",
-        "sello": "1850",
-        "vale": {
-          "desde": 1000,
-          "hasta": 3000
-        },
-        "funcionario": "funcionario",
-        "frase": [
-          "No era solo derroche.",
-          "Era un mecanismo."
+     "beat": "abajo",
+     "movimiento": "baja unas líneas por la página",
+     "motivo": "«unas líneas más abajo» celebra el nacimiento de su hijo"
+    },
+    {
+     "beat": "recorre",
+     "movimiento": "recorre la línea de tiempo hacia la derecha, de enero a mayo (arranca y frena despacio)",
+     "motivo": "entre la muerte y el libro hay meses: el espectador los atraviesa; antes, la cruz y la fecha con su tiempo (DIRECCION_DE_VIDEO §2.8)"
+    },
+    {
+     "beat": "final",
+     "movimiento": "se abre hasta ver el camino entero",
+     "motivo": "«ese hombre» y «lo que encontró» son las dos puntas de la línea"
+    }
+   ],
+   "estado_musica": "ausente → entra con «Estos videos…» y sigue sin corte en s02 (pista B de Suno)"
+  },
+  {
+   "id": "s02",
+   "seccion": "inagotable",
+   "componente": "Mesa",
+   "duracion_s": 26.05,
+   "cola_s": 1.8,
+   "intensidad": 2,
+   "cambio": "de un desconocido a alguien con una disciplina que va a llevar a los archivos",
+   "intencion": "página → piscina → página: el agua llega con «nadador» y se vuelve a secar en renglones con «archivos»; Cueto, que va a cerrar el arco, se presenta con su ficha",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "nombre": 0.4,
+    "lugar": 3.46,
+    "piscina": 6.92,
+    "ficha": 14.18,
+    "frenar": 19.32,
+    "renglon": 21.06,
+    "palabra": 24.8
+   },
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/cielo-lima.png",
+      "x": 960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "z": -1.2,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 960,
+      "y": 150,
+      "w": 1920,
+      "h": 160,
+      "n": 5,
+      "vel": 22,
+      "size": 12,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 155,
+      "z": -0.7749999999999999
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/lima-calles.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "aparece",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.35,
+      "dura": 0.8
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/lima-auto.png",
+      "x": 1700,
+      "y": 930,
+      "w": 520,
+      "en": 0,
+      "sombra": false,
+      "z": 0.15,
+      "piso": true,
+      "mueve": [
+       {
+        "en": 0.5,
+        "dura": 22,
+        "x": 1420,
+        "y": 960,
+        "escala": 1.12,
+        "peso": "natural"
+       }
+      ],
+      "id": "fondo",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-quiroz-a.png",
+      "x": 960,
+      "y": 470,
+      "w": 420,
+      "en": 0.2,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "mueve": [
+       {
+        "en": 3.4099999999999997,
+        "dura": 0.8,
+        "x": 1560,
+        "y": 300,
+        "escala": 0.5
+       }
+      ],
+      "etiqueta": {
+       "texto": [
+        "ALFONSO W. QUIROZ NORRIS",
+        "HISTORIADOR · 1956–2013"
+       ],
+       "en": 0.6,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14,
+       "hasta": 3.31
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/cielo-lima.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "z": -1.2,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 70,
+        "x": 2610,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 2960,
+      "y": 120,
+      "w": 1920,
+      "h": 120,
+      "n": 3,
+      "vel": 30,
+      "size": 11,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 123,
+      "z": -0.7749999999999999
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/piscina-recinto.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.35
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "NADADOR DE COMPETENCIA",
+       "PERÚ · INFANTIL Y JUVENIL"
+      ],
+      "x": 3350,
+      "y": 300,
+      "w": 640,
+      "en": 7.26,
+      "size": 30,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-archivo.png",
+      "x": 4960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.5,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
+      "x": 4560,
+      "y": 560,
+      "w": 300,
+      "en": 14.530000000000001,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "HISTORIA DE LA",
+         "CORRUPCIÓN",
+         "EN EL PERÚ"
         ],
-        "tesis": {
-          "etiqueta": "TESIS",
-          "anio": "1980"
-        },
-        "libro": {
-          "titulo": "La deuda defraudada",
-          "anio": "1987",
-          "autor": "Alfonso W. Quiroz"
-        },
-        "hasta": "consolidacion",
-        "hojear": {
-          "encabezado": "Siglo XIX"
-        },
-        "paneo": true,
-        "pregunta": "¿A dónde fue a parar esa plata?",
-        "sigue_barco": true,
-        "laminas": {
-          "islas": "vectorcraft/islas-guaneras-v3.json",
-          "estado": "vectorcraft/edificio-estado-video01.json",
-          "vale": "vectorcraft/vale-video01.json"
-        }
+        "x": 150.0,
+        "y": 95.5,
+        "w": 216.0,
+        "en": 14.73,
+        "size": 22,
+        "color": "tinta",
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "PRÓLOGO DE M. CUETO",
+        "x": 150.0,
+        "y": 145.225,
+        "w": 216.0,
+        "en": 14.930000000000001,
+        "size": 11,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
+       }
+      ],
+      "etiqueta": {
+       "texto": [
+        "MARCOS CUETO",
+        "HISTORIADOR · AMIGO DESDE LOS 15"
+       ],
+       "en": 15.13,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": "inagotable",
+      "x": 5260,
+      "y": 560,
+      "w": 760,
+      "en": 24.78,
+      "size": 110,
+      "color": "papel",
+      "fuente": "libro",
+      "peso": "solemne",
+      "dura": 0.9,
+      "respaldo": true
+     },
+     {
+      "tipo": "texto",
+      "texto": "M. CUETO, PRÓLOGO, P. 15",
+      "x": 5260,
+      "y": 660,
+      "w": 700,
+      "en": 25.48,
+      "size": 20,
+      "color": "papel",
+      "fuente": "mono",
+      "opacidad": 0.7
+     }
+    ],
+    "camara": [
+     {
+      "en": 0.3,
+      "dura": 6.51,
+      "x": 900,
+      "y": 560,
+      "escala": 1.18,
+      "peso": "solemne"
+     },
+     {
+      "en": 6.56,
+      "dura": 1.2,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 7.96,
+      "dura": 4.5,
+      "x": 3000,
+      "y": 600,
+      "escala": 1.15,
+      "peso": "solemne"
+     },
+     {
+      "en": 11.94,
+      "dura": 1.6,
+      "x": 4960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 7.36,
+      "nombre": "soplo",
+      "volumen": 0.2
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 3.51,
+      "forma": "ficha",
+      "texto": "LIMA · 1956",
+      "x": 110,
+      "y": 996,
+      "hasta": 6.56,
+      "caja": true,
+      "alinea": "izquierda"
+     },
+     {
+      "en": 20.45,
+      "forma": "tira",
+      "texto": "LA DISCIPLINA DE LA PISCINA, A LOS ARCHIVOS",
+      "x": 110,
+      "y": 990,
+      "hasta": 23.08,
+      "caja": false,
+      "alinea": "izquierda"
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s02-p6.mp3",
+     "nivel": 0.39
+    },
+    "duck_db": -15
+   },
+   "estado_musica": "presente"
+  },
+  {
+   "id": "s03",
+   "seccion": "y en contra de él",
+   "componente": "Mesa",
+   "duracion_s": 34.23,
+   "cola_s": 2.3,
+   "intensidad": 3,
+   "cambio": "de «un estudiante brillante» a «un estudiante contra el régimen, con una pregunta que no sabe contestar»",
+   "intencion": "los afiches gritan cambio; con «¿o repetía lo de siempre?», el afiche nuevo se despega y debajo asoma uno viejo, igual de prometedor; la pregunta queda en el aire",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "sello": 0.5,
+    "primeros": 4.68,
+    "afiches": 10.36,
+    "afiche3": 12.38,
+    "afiche1": 13.47,
+    "afiche2": 15.52,
+    "afiche4": 17.7,
+    "volante": 18.66,
+    "leer": 20.46,
+    "vuelve": 24.26,
+    "despegue": 32.68
+   },
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/cielo-lima.png",
+      "x": 960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "z": -1.2,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 960,
+      "y": 90,
+      "w": 1920,
+      "h": 120,
+      "n": 4,
+      "vel": 26,
+      "size": 10,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 94,
+      "z": -0.7749999999999999
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/patio-arquitectura.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.35
+     },
+     {
+      "tipo": "caja",
+      "x": 565,
+      "y": 520,
+      "w": 380,
+      "h": 120,
+      "color": "#a3322a",
+      "en": 13.39,
+      "entra": "cae",
+      "dura": 0.35,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "REFORMA AGRARIA",
+        "x": 190,
+        "y": 60,
+        "w": 360,
+        "en": 13.39,
+        "size": 34,
+        "color": "papel",
+        "fuente": "afiche",
+        "negrita": true
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1010,
+      "y": 470,
+      "w": 380,
+      "h": 120,
+      "color": "#a3322a",
+      "en": 14.4,
+      "entra": "cae",
+      "dura": 0.35,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "NACIONALIZACIÓN",
+        "x": 190,
+        "y": 60,
+        "w": 360,
+        "en": 14.4,
+        "size": 34,
+        "color": "papel",
+        "fuente": "afiche",
+        "negrita": true
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 1440,
+      "y": 520,
+      "w": 380,
+      "h": 120,
+      "color": "#a3322a",
+      "en": 12.67,
+      "entra": "cae",
+      "dura": 0.35,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": "UN PAÍS NUEVO",
+        "x": 190,
+        "y": 60,
+        "w": 360,
+        "en": 12.67,
+        "size": 34,
+        "color": "papel",
+        "fuente": "afiche",
+        "negrita": true
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-volantes.png",
+      "x": 1500,
+      "y": 820,
+      "w": 420,
+      "en": 21.06,
+      "entra": "cae",
+      "etiqueta": {
+       "texto": [
+        "MILITANTE",
+        "PARTIDO TROTSKISTA"
+       ],
+       "en": 21.36,
+       "lado": "izq",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "velo",
+      "color": "#0e0c0a",
+      "w": 2400,
+      "en": 30.18,
+      "dura": 0.6,
+      "opacidad": 0.82
+     },
+     {
+      "tipo": "texto",
+      "texto": "¿El país estaba cambiando de verdad?",
+      "x": 960,
+      "y": 470,
+      "w": 1500,
+      "en": 30.48,
+      "size": 56,
+      "color": "papel",
+      "fuente": "libro"
+     },
+     {
+      "tipo": "texto",
+      "texto": "¿O repetía lo de siempre?",
+      "x": 960,
+      "y": 570,
+      "w": 1500,
+      "en": 32.66,
+      "size": 56,
+      "color": "papel",
+      "fuente": "libro"
+     }
+    ],
+    "camara": [
+     {
+      "en": 0.3,
+      "dura": 14.0,
+      "x": 1040,
+      "y": 560,
+      "escala": 1.16,
+      "peso": "solemne"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 13.690000000000001,
+      "nombre": "afiche",
+      "volumen": 0.35
+     },
+     {
+      "en": 14.700000000000001,
+      "nombre": "afiche",
+      "volumen": 0.35
+     },
+     {
+      "en": 12.97,
+      "nombre": "afiche",
+      "volumen": 0.35
+     },
+     {
+      "en": 21.36,
+      "nombre": "hoja",
+      "volumen": 0.3
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 2.82,
+      "forma": "ficha",
+      "texto": [
+       "PUCP · INGRESO 1974",
+       "ENTRE LOS PRIMEROS PUESTOS"
+      ],
+      "x": 110,
+      "y": 952,
+      "hasta": 10.52,
+      "caja": true,
+      "alinea": "izquierda"
+     },
+     {
+      "en": 6.99,
+      "forma": "tira",
+      "texto": "GOBIERNO MILITAR · 1968–1980",
+      "x": 1810,
+      "y": 990,
+      "alinea": "derecha",
+      "hasta": 24.06,
+      "caja": false
+     },
+     {
+      "en": 10.82,
+      "forma": "ficha",
+      "texto": "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO",
+      "x": 110,
+      "y": 996,
+      "size": 22,
+      "hasta": 18.76,
+      "caja": true,
+      "alinea": "izquierda"
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s03-p6.mp3",
+     "nivel": 0.42
+    },
+    "duck_db": -15
+   },
+   "camara": [
+    {
+     "beat": "leer",
+     "movimiento": "se acerca al volante hasta poder leerlo",
+     "motivo": "«Militó un tiempo en un pequeño partido trotskista que lo criticaba con dureza»: el volante dice eso, con la cita de Cueto; se lee"
+    },
+    {
+     "beat": "vuelve",
+     "movimiento": "vuelve a ver el muro entero",
+     "motivo": "«Para un estudiante de esa época…»: de él a su generación"
+    }
+   ],
+   "estado_musica": "presente → en suspenso con el despegue"
+  },
+  {
+   "id": "s04",
+   "seccion": "larga duración",
+   "componente": "Mesa",
+   "duracion_s": 53.01,
+   "cola_s": 2.3,
+   "intensidad": 3,
+   "cambio": "de «la historia es lo que pasa» a «la historia corre a tres velocidades, y lo lento es lo que persiste»",
+   "intencion": "la clase: Braudel en la pizarra; las capas se dibujan con tiza y brilla solo la que se nombra; la palabra del episodio; la nota y el remate escritos con peso",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "clase": 2.2,
+    "braudel": 4.9,
+    "capas": 8.2,
+    "capa1": 12.24,
+    "capa2": 20.44,
+    "capa3": 25.52,
+    "bajar": 30.52,
+    "palabra": 36.26,
+    "subir": 38.96,
+    "realce": 43.1,
+    "remate": 45.52
+   },
+   "props": {
+    "capas": [
+     {
+      "tipo": "velo",
+      "id": "fondo",
+      "w": 2040,
+      "color": "#1a1612",
+      "en": 0,
+      "entra": "corte"
+     },
+     {
+      "tipo": "texto",
+      "texto": "FERNAND BRAUDEL · LA HISTORIA CORRE A TRES VELOCIDADES",
+      "x": 960,
+      "y": 70,
+      "w": 1600,
+      "en": 11.11,
+      "size": 24,
+      "color": "papel",
+      "fuente": "mono",
+      "opacidad": 0.8
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 220,
+      "w": 1700,
+      "h": 284,
+      "color": "#00000000",
+      "en": 12.08,
+      "hijos": []
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-mar-panoramico.png",
+      "x": 960,
+      "y": 220,
+      "w": 1700,
+      "en": 0.4,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sombra": true,
+      "flota": {
+       "amp": 10,
+       "vel": 0.5
       },
-      "audio": {
-        "musica": {
-          "archivo": "s06-la-deuda.mp3",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.45,
+        "dura": 0.01
+       },
+       {
+        "en": 12.08,
+        "nivel": 1,
+        "dura": 0.6
+       },
+       {
+        "en": 16.28,
+        "nivel": 0.6,
+        "dura": 0.8
+       }
+      ],
+      "hijos": [],
+      "etiqueta": {
+       "texto": "LOS ACONTECIMIENTOS · RÁPIDO",
+       "en": 12.38,
+       "lado": "der",
+       "size": 24,
+       "margen": -1680,
+       "hasta": 35.86
+      },
+      "h": 300,
+      "encuadre": "0% 80%",
+      "deriva": {
+       "vx": 1.6
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 540,
+      "w": 1700,
+      "h": 284,
+      "color": "#00000000",
+      "en": 20.3,
+      "hijos": []
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-lima-1950.png",
+      "x": 960,
+      "y": 540,
+      "w": 1700,
+      "en": 0.4,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sombra": true,
+      "flota": {
+       "amp": 3,
+       "vel": 0.12
+      },
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.45,
+        "dura": 0.01
+       },
+       {
+        "en": 20.3,
+        "nivel": 1,
+        "dura": 0.6
+       },
+       {
+        "en": 24.5,
+        "nivel": 0.6,
+        "dura": 0.8
+       }
+      ],
+      "hijos": [],
+      "etiqueta": {
+       "texto": "ECONOMÍA Y SOCIEDAD · LENTO",
+       "en": 20.6,
+       "lado": "der",
+       "size": 24,
+       "margen": -1680,
+       "hasta": 35.86
+      },
+      "h": 300,
+      "encuadre": "0% 55%",
+      "deriva": {
+       "vx": 0.35
+      }
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 860,
+      "w": 1700,
+      "h": 284,
+      "color": "#00000000",
+      "en": 25.88,
+      "hijos": []
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-andes.png",
+      "x": 960,
+      "y": 860,
+      "w": 1700,
+      "en": 0.4,
+      "entra": "aparece",
+      "dura": 0.8,
+      "sombra": true,
+      "flota": {
+       "amp": 0.4,
+       "vel": 0.04
+      },
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.45,
+        "dura": 0.01
+       },
+       {
+        "en": 25.88,
+        "nivel": 1,
+        "dura": 0.6
+       },
+       {
+        "en": 30.08,
+        "nivel": 0.6,
+        "dura": 0.8
+       },
+       {
+        "en": 36.059999999999995,
+        "nivel": 1.0,
+        "dura": 0.8
+       }
+      ],
+      "hijos": [],
+      "etiqueta": {
+       "texto": "LA TIERRA, EL CLIMA · CASI NO SE MUEVE",
+       "en": 26.18,
+       "lado": "der",
+       "size": 24,
+       "margen": -1680,
+       "hasta": 35.86
+      },
+      "h": 300,
+      "encuadre": "0% 55%",
+      "deriva": {
+       "vx": 0.05
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": "VIRREINATO",
+      "x": 300,
+      "y": 220,
+      "w": 300,
+      "en": 45.9,
+      "size": 20,
+      "color": "papel",
+      "fuente": "mono",
+      "entra": "arriba",
+      "dura": 0.3,
+      "sale": 47.3
+     },
+     {
+      "tipo": "texto",
+      "texto": "SAN MARTÍN",
+      "x": 450,
+      "y": 220,
+      "w": 300,
+      "en": 46.22,
+      "size": 20,
+      "color": "papel",
+      "fuente": "mono",
+      "entra": "arriba",
+      "dura": 0.3,
+      "sale": 47.62
+     },
+     {
+      "tipo": "texto",
+      "texto": "CASTILLA",
+      "x": 600,
+      "y": 220,
+      "w": 300,
+      "en": 46.54,
+      "size": 20,
+      "color": "papel",
+      "fuente": "mono",
+      "entra": "arriba",
+      "dura": 0.3,
+      "sale": 47.94
+     },
+     {
+      "tipo": "texto",
+      "texto": "PIÉROLA",
+      "x": 750,
+      "y": 220,
+      "w": 300,
+      "en": 46.86,
+      "size": 20,
+      "color": "papel",
+      "fuente": "mono",
+      "entra": "arriba",
+      "dura": 0.3,
+      "sale": 48.26
+     },
+     {
+      "tipo": "texto",
+      "texto": "LEGUÍA",
+      "x": 900,
+      "y": 220,
+      "w": 300,
+      "en": 47.18,
+      "size": 20,
+      "color": "papel",
+      "fuente": "mono",
+      "entra": "arriba",
+      "dura": 0.3,
+      "sale": 48.58
+     },
+     {
+      "tipo": "texto",
+      "texto": "ODRÍA",
+      "x": 1050,
+      "y": 220,
+      "w": 300,
+      "en": 47.5,
+      "size": 20,
+      "color": "papel",
+      "fuente": "mono",
+      "entra": "arriba",
+      "dura": 0.3,
+      "sale": 48.9
+     },
+     {
+      "tipo": "texto",
+      "texto": "BELAÚNDE",
+      "x": 1200,
+      "y": 220,
+      "w": 300,
+      "en": 47.82,
+      "size": 20,
+      "color": "papel",
+      "fuente": "mono",
+      "entra": "arriba",
+      "dura": 0.3,
+      "sale": 49.22
+     },
+     {
+      "tipo": "texto",
+      "texto": "VELASCO",
+      "x": 1350,
+      "y": 220,
+      "w": 300,
+      "en": 48.14,
+      "size": 20,
+      "color": "papel",
+      "fuente": "mono",
+      "entra": "arriba",
+      "dura": 0.3,
+      "sale": 49.54
+     },
+     {
+      "tipo": "texto",
+      "texto": "GARCÍA",
+      "x": 1500,
+      "y": 220,
+      "w": 300,
+      "en": 48.46,
+      "size": 20,
+      "color": "papel",
+      "fuente": "mono",
+      "entra": "arriba",
+      "dura": 0.3,
+      "sale": 49.86
+     },
+     {
+      "tipo": "texto",
+      "texto": "FUJIMORI",
+      "x": 1650,
+      "y": 220,
+      "w": 300,
+      "en": 48.78,
+      "size": 20,
+      "color": "papel",
+      "fuente": "mono",
+      "entra": "arriba",
+      "dura": 0.3,
+      "sale": 50.18
+     },
+     {
+      "tipo": "texto",
+      "texto": "la larga duración",
+      "x": 960,
+      "y": 860,
+      "w": 900,
+      "en": 36.26,
+      "size": 84,
+      "color": "papel",
+      "fuente": "libro",
+      "peso": "solemne",
+      "dura": 0.9,
+      "respaldo": true
+     }
+    ],
+    "grado": {
+     "contraste": 1.04,
+     "saturacion": 0.8,
+     "brillo": 0.95,
+     "calidez": 0.16,
+     "negros": 0.05
+    },
+    "rotulos": [
+     {
+      "en": 2.33,
+      "forma": "ficha",
+      "texto": [
+       "FRANKLIN PEASE",
+       "PROFESOR DE LA PUCP"
+      ],
+      "x": 110,
+      "y": 952,
+      "hasta": 4.72,
+      "caja": true,
+      "alinea": "izquierda"
+     },
+     {
+      "en": 4.82,
+      "forma": "ficha",
+      "texto": [
+       "FERNAND BRAUDEL",
+       "HISTORIADOR FRANCÉS · 1902–1985"
+      ],
+      "x": 110,
+      "y": 952,
+      "hasta": 11.78,
+      "caja": true,
+      "alinea": "izquierda"
+     },
+     {
+      "en": 37.26,
+      "forma": "pie",
+      "texto": "«LA LONGUE DURÉE» · F. BRAUDEL, ANNALES, 1958",
+      "x": 110,
+      "y": 996,
+      "alinea": "izquierda",
+      "hasta": 41.26,
+      "caja": true
+     },
+     {
+      "en": 42.98,
+      "forma": "tira",
+      "texto": "QUIROZ: MIRAR LO QUE PERSISTE",
+      "x": 110,
+      "y": 990,
+      "hasta": 49.62,
+      "caja": false,
+      "alinea": "izquierda"
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s04-p6.mp3",
+     "nivel": 0.31
+    },
+    "duck_db": -15
+   },
+   "estado_musica": "ausente → las capas entran con su frase (arriba, debajo, al fondo) → solo el fondo en la palabra → vuelven todas"
+  },
+  {
+   "id": "s05",
+   "seccion": "el primer caso",
+   "componente": "Mesa",
+   "duracion_s": 42.37,
+   "cola_s": 4.8,
+   "intensidad": 4,
+   "cambio": "de «la élite derrochó la riqueza del guano» a «la deuda se infló a propósito, con funcionarios cómplices adentro del Estado»",
+   "intencion": "el primer caso, en su año: del libro que se hojea al grabado, de la plata al Estado y a los vales; la versión de entonces, clavada en una tira de cartón, la tacha el corrector con «algo peor»; la pregunta queda escrita sin voz",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "hoja_entra": 0.3,
+    "hojea": 5.96,
+    "hoja_pagina": 10.78,
+    "hoja_zoom": 11.34,
+    "islas": 0.2,
+    "sacos": 13.34,
+    "flecha": 25.06,
+    "vales": 26.32,
+    "consolidacion": 27.92,
+    "hallazgo": 31.52,
+    "funcionarios": 35.6,
+    "pregunta": 42.8
+   },
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/biblioteca-sala.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.35
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1520,
+      "y": 470,
+      "w": 300,
+      "color": "#ffe8b0",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": -0.35
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/biblioteca-mesa.png",
+      "x": 900,
+      "y": 820,
+      "w": 1150,
+      "en": 0,
+      "sombra": false,
+      "z": 0.14,
+      "id": "fondo",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "luz",
+      "x": 940,
+      "y": 520,
+      "w": 260,
+      "color": "#ffd98a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": 0.14,
+      "id": "fondo",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png",
+      "x": 1450,
+      "y": 430,
+      "w": 300,
+      "en": 4.08,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "FÉLIX DENEGRI LUNA",
+        "SU BIBLIOTECA, LIMA"
+       ],
+       "en": 4.38,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": "SIGLO XIX",
+      "x": 560,
+      "y": 300,
+      "w": 420,
+      "en": 10.26,
+      "size": 56,
+      "color": "papel",
+      "fuente": "titulo",
+      "respaldo": true
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 2960,
+      "y": 200,
+      "w": 1920,
+      "h": 240,
+      "n": 7,
+      "vel": -34,
+      "size": 13,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 207,
+      "z": -1.0
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/bg-mar-panoramico.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.8,
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 60,
+        "x": 2760,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/isla-guano-lejana.png",
+      "x": 3580,
+      "y": 440,
+      "w": 620,
+      "en": 0,
+      "sombra": false,
+      "z": -0.55,
+      "mascara": {
+       "y0": 0,
+       "y1": 90,
+       "suave": 2
+      },
+      "ajuste": {
+       "brillo": 1.04,
+       "contraste": 0.9,
+       "saturacion": 0.8,
+       "tono": 0,
+       "sepia": 0.05
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/isla-guano-completa.png",
+      "x": 2980,
+      "y": 420,
+      "w": 1200,
+      "en": 0,
+      "sombra": false,
+      "z": -0.25,
+      "mascara": {
+       "y0": 0,
+       "y1": 99,
+       "suave": 1
+      },
+      "etiqueta": {
+       "texto": [
+        "GUANO",
+        "EXCREMENTO DE AVES MARINAS"
+       ],
+       "en": 13.59,
+       "lado": "arriba",
+       "size": 24,
+       "margen": -260
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png",
+      "x": 2330,
+      "y": 760,
+      "w": 440,
+      "en": 0,
+      "flota": {
+       "amp": 4,
+       "vel": 0.22,
+       "giro": 0.6
+      },
+      "z": 0.12,
+      "piso": true,
+      "etiqueta": {
+       "texto": "ABONO PARA EUROPA",
+       "en": 15.66,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14
+      },
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 14,
+        "x": 2520,
+        "peso": "natural"
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 4960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-lujos.png",
+      "x": 4560,
+      "y": 520,
+      "w": 560,
+      "en": 21.8,
+      "etiqueta": {
+       "texto": "LO QUE SE DECÍA: SE DERROCHÓ EN LUJOS",
+       "en": 22.2,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14,
+       "hasta": 30.77
+      },
+      "apaga": [
+       {
+        "en": 30.17,
+        "nivel": 0.35,
+        "dura": 0.6
+       }
+      ]
+     },
+     {
+      "tipo": "caja",
+      "x": 4560,
+      "y": 520,
+      "w": 560,
+      "h": 8,
+      "color": "rojo",
+      "en": 30.270000000000003,
+      "entra": "izq",
+      "dura": 0.4,
+      "rot": -12
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-08-estado.png",
+      "x": 5380,
+      "y": 420,
+      "w": 560,
+      "en": 24.18,
+      "etiqueta": {
+       "texto": "EL ESTADO PAGA SU DEUDA · 1850",
+       "en": 24.68,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14,
+       "hasta": 35.5
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "pila",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png",
+      "x": 5380,
+      "y": 860,
+      "w": 300,
+      "n": 3,
+      "en": 24.98,
+      "dy": -10,
+      "pasos": [
+       {
+        "en": 31.86,
+        "n": 16,
+        "dura": 2.0
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
+      "x": 5120,
+      "y": 420,
+      "w": 120,
+      "en": 35.5,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png",
+      "x": 5640,
+      "y": 420,
+      "w": 120,
+      "en": 35.7,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/libros/libro-tesis.png",
+      "x": 4760,
+      "y": 720,
+      "w": 300,
+      "en": 39.67,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "LA CONSOLIDACIÓN",
+         "DE LA DEUDA",
+         "INTERNA PERUANA"
+        ],
+        "x": 159.0,
+        "y": 107.50000000000001,
+        "w": 216.0,
+        "en": 39.870000000000005,
+        "size": 22,
+        "color": "tinta",
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "TESIS · PUCP · 1980",
+        "x": 159.0,
+        "y": 157.22500000000002,
+        "w": 216.0,
+        "en": 40.07,
+        "size": 11,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
+       }
+      ],
+      "entra": "cae"
+     }
+    ],
+    "camara": [
+     {
+      "en": 0.3,
+      "dura": 9.0,
+      "x": 1100,
+      "y": 520,
+      "escala": 1.16,
+      "peso": "solemne"
+     },
+     {
+      "en": 12.1,
+      "dura": 1.4,
+      "x": 2960,
+      "y": 540,
+      "escala": 1.0,
+      "peso": "pesado"
+     },
+     {
+      "en": 13.6,
+      "dura": 8.0,
+      "x": 3060,
+      "y": 520,
+      "escala": 1.25,
+      "peso": "solemne"
+     },
+     {
+      "en": 21.5,
+      "dura": 1.4,
+      "x": 4960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     }
+    ],
+    "sfx": [
+     {
+      "en": 30.270000000000003,
+      "nombre": "lapiz",
+      "volumen": 0.35
+     },
+     {
+      "en": 33.86,
+      "nombre": "golpe",
+      "volumen": 0.3
+     },
+     {
+      "en": 39.97,
+      "nombre": "hoja",
+      "volumen": 0.3
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 33.5,
+      "forma": "tira",
+      "texto": "DEUDA INFLADA · PRÓLOGO, P. 18",
+      "x": 110,
+      "y": 990,
+      "hasta": 39.77,
+      "caja": false,
+      "alinea": "izquierda"
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s05-p6.mp3",
+     "nivel": 0.4
+    },
+    "duck_db": -15
+   },
+   "camara": [
+    {
+     "beat": "hoja_zoom",
+     "movimiento": "entra a la ilustración de la página hasta llenar la pantalla",
+     "motivo": "«el siglo diecinueve»: del libro al grabado de las islas, sin bucle (DIRECCION_DE_VIDEO §2.12)"
+    },
+    {
+     "beat": "flecha",
+     "movimiento": "sigue al barco: se acerca y lo lleva a la izquierda mientras aparece el Estado a la derecha",
+     "motivo": "«Y una deuda que el Estado decidió pagar con esa plata»: del guano al Estado sin corte (revisión del director: el salto era brusco)"
+    },
+    {
+     "beat": "vales",
+     "movimiento": "paneo a la izquierda siguiendo la flecha de la plata, del Estado a los vales",
+     "motivo": "«una deuda que el Estado decidió pagar con esa plata»: la plata va a los vales; paneo antes que corte (§2.11)"
+    }
+   ],
+   "estado_musica": "presente (tensión, pista G) → el acorde sin resolver queda solo después de la pregunta"
+  },
+  {
+   "id": "s06",
+   "seccion": "aprender a medir",
+   "componente": "Mesa",
+   "duracion_s": 59.01,
+   "cola_s": 1.8,
+   "intensidad": 2,
+   "cambio": "de «encontró un caso» a «aprendió a contar, y a contrastar cada cifra con los documentos»",
+   "intencion": "el viaje a Nueva York (París se apaga); la regresión explicada en tres tiempos (ruido, la recta que busca, cuánto pesa); la carrera se lee en el estante, no se narra; al final vuelven juntos el fichero y la nube: número y documento",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "mapa": 0.2,
+    "paris": 3.9,
+    "paris_notas": 8.08,
+    "duda": 10.36,
+    "sale": 12.28,
+    "llega": 15.18,
+    "abre": 15.78,
+    "ficha": 15.24,
+    "puntos": 18.84,
+    "discursos": 20.56,
+    "regresion": 26.78,
+    "caen": 28.5,
+    "recta": 34.54,
+    "pendiente": 37.6,
+    "estante": 41.56,
+    "balanza": 41.56,
+    "temas": 42.36,
+    "brujula": 47.84,
+    "izquierda": 50.08,
+    "giro": 51.38
+   },
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/cielo-atardecer.png",
+      "x": 960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "z": -1.2,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 960,
+      "y": 170,
+      "w": 1920,
+      "h": 160,
+      "n": 6,
+      "vel": 20,
+      "size": 11,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 176,
+      "z": -0.7749999999999999
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/paris-techos.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.35
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 380,
+      "y": 640,
+      "w": 70,
+      "color": "#ffcf7a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": -0.35
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 760,
+      "y": 700,
+      "w": 60,
+      "color": "#ffcf7a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": -0.35
+     },
+     {
+      "tipo": "luz",
+      "id": "fondo",
+      "x": 1180,
+      "y": 690,
+      "w": 60,
+      "color": "#ffcf7a",
+      "en": 0,
+      "entra": "corte",
+      "opacidad": 0.5,
+      "z": -0.35
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "SUS PROFESORES",
+       "SE FORMARON EN PARÍS"
+      ],
+      "x": 1500,
+      "y": 260,
+      "w": 600,
+      "en": 8.79,
+      "size": 28,
+      "color": "papel",
+      "fuente": "mono",
+      "respaldo": true
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/cielo-rio-ny.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "z": -1.2,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 70,
+        "x": 2610,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 2960,
+      "y": 140,
+      "w": 1920,
+      "h": 140,
+      "n": 4,
+      "vel": -28,
+      "size": 11,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 144,
+      "z": -0.7749999999999999
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/ny-skyline.png",
+      "x": 2960,
+      "y": 600,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "z": -0.35
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-quiroz-b.png",
+      "x": 2600,
+      "y": 700,
+      "w": 220,
+      "en": 11.700000000000001,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "COLUMBIA UNIVERSITY",
+        "NUEVA YORK"
+       ],
+       "en": 12.1,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png",
+      "x": 3300,
+      "y": 700,
+      "w": 200,
+      "en": 16.41,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "HERBERT S. KLEIN",
+        "HISTORIADOR · LE OFRECE UNA BECA"
+       ],
+       "en": 16.71,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     }
+    ],
+    "camara": [
+     {
+      "en": 0.3,
+      "dura": 9.0,
+      "x": 1000,
+      "y": 500,
+      "escala": 1.14,
+      "peso": "solemne"
+     },
+     {
+      "en": 10.8,
+      "dura": 2.0,
+      "x": 2960,
+      "y": 540,
+      "escala": 1,
+      "peso": "pesado"
+     },
+     {
+      "en": 12.9,
+      "dura": 8.0,
+      "x": 2960,
+      "y": 560,
+      "escala": 1.12,
+      "peso": "solemne"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 0.29,
+      "forma": "ficha",
+      "texto": "COMIENZOS DE LOS AÑOS OCHENTA",
+      "x": 110,
+      "y": 996,
+      "hasta": 10.9,
+      "caja": true,
+      "alinea": "izquierda"
+     },
+     {
+      "en": 19.77,
+      "forma": "tira",
+      "texto": [
+       "HISTORIA CUANTITATIVA",
+       "EL PASADO CON NÚMEROS"
+      ],
+      "x": 110,
+      "y": 946,
+      "hasta": 25.01,
+      "caja": false,
+      "alinea": "izquierda"
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "tramos": [
+    {
+     "desde_s": 25.01,
+     "componente": "Mesa",
+     "beats": {},
+     "props": {
+      "capas": [
+       {
+        "tipo": "imagen",
+        "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+        "x": 960,
+        "y": 540,
+        "w": 2040,
+        "en": 0,
+        "id": "fondo",
+        "sombra": false,
+        "entra": "corte",
+        "apaga": [
+         {
+          "en": 0,
+          "nivel": 0.55,
+          "dura": 0.01
+         }
+        ],
+        "ajuste": {
+         "brillo": 1.0,
+         "contraste": 0.97,
+         "saturacion": 0.86,
+         "tono": -4,
+         "sepia": 0.14
+        }
+       },
+       {
+        "tipo": "caja",
+        "x": 960,
+        "y": 560,
+        "w": 1400,
+        "h": 820,
+        "color": "#e9dfc8",
+        "en": 0.1,
+        "entra": "abajo",
+        "dura": 0.7,
+        "peso": "pesado",
+        "sombra": true,
+        "hijos": [
+         {
+          "tipo": "texto",
+          "texto": "REGRESIÓN",
+          "x": 180,
+          "y": 70,
+          "w": 360,
+          "en": 1.76,
+          "size": 40,
+          "color": "tinta",
+          "fuente": "imprenta",
+          "alinea": "izquierda"
+         },
+         {
+          "tipo": "dispersion",
+          "x": 700,
+          "y": 470,
+          "w": 1080,
+          "h": 560,
+          "n": 30,
+          "semilla": 11,
+          "en": 3.68,
+          "dura": 2.4,
+          "recta": 9.46,
+          "residuos": 12.79
+         },
+         {
+          "tipo": "texto",
+          "texto": "CADA PUNTO, UN DATO",
+          "x": 1050,
+          "y": 80,
+          "w": 560,
+          "en": 5.1,
+          "size": 30,
+          "color": "rojo",
+          "fuente": "mono",
+          "sale": 6.81
+         },
+         {
+          "tipo": "texto",
+          "texto": "A SIMPLE VISTA: RUIDO",
+          "x": 1050,
+          "y": 80,
+          "w": 560,
+          "en": 6.81,
+          "size": 30,
+          "color": "rojo",
+          "fuente": "mono",
+          "sale": 8.87
+         },
+         {
+          "tipo": "texto",
+          "texto": "LA RECTA QUE MEJOR PASA",
+          "x": 1050,
+          "y": 80,
+          "w": 560,
+          "en": 8.87,
+          "size": 30,
+          "color": "rojo",
+          "fuente": "mono",
+          "sale": 12.27
+         },
+         {
+          "tipo": "texto",
+          "texto": "LA TENDENCIA Y SU FUERZA",
+          "x": 1050,
+          "y": 80,
+          "w": 560,
+          "en": 12.79,
+          "size": 30,
+          "color": "rojo",
+          "fuente": "mono"
+         }
+        ]
+       }
+      ],
+      "sfx": [
+       {
+        "en": 9.46,
+        "nombre": "lapiz",
+        "volumen": 0.3
+       }
+      ],
+      "fondo": "#1c1b19"
+     },
+     "nota": "la regresión, dibujada en tinta sobre la mesa"
+    },
+    {
+     "desde_s": 41.54,
+     "componente": "Mesa",
+     "beats": {},
+     "props": {
+      "capas": [
+       {
+        "tipo": "imagen",
+        "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+        "x": 960,
+        "y": 540,
+        "w": 2040,
+        "en": 0,
+        "id": "fondo",
+        "sombra": false,
+        "entra": "corte",
+        "apaga": [
+         {
+          "en": 0,
+          "nivel": 0.55,
+          "dura": 0.01
+         }
+        ],
+        "ajuste": {
+         "brillo": 1.0,
+         "contraste": 0.97,
+         "saturacion": 0.86,
+         "tono": -4,
+         "sepia": 0.14
+        }
+       },
+       {
+        "tipo": "imagen",
+        "src": "imagenes/higgsfield/libros/libro-deuda-defraudada.png",
+        "x": 560,
+        "y": 560,
+        "w": 320,
+        "en": 0.2,
+        "hijos": [
+         {
+          "tipo": "texto",
+          "texto": [
+           "LA DEUDA",
+           "DEFRAUDADA"
+          ],
+          "x": 160.0,
+          "y": 181.65333333333334,
+          "w": 230.39999999999998,
+          "en": 0.4,
+          "size": 30,
+          "color": "tinta",
+          "fuente": "titulo",
+          "dura": 0.4
+         },
+         {
+          "tipo": "texto",
+          "texto": "1987",
+          "x": 160.0,
+          "y": 229.98933333333335,
+          "w": 230.39999999999998,
+          "en": 0.6000000000000001,
+          "size": 15,
+          "color": "#6b4a2e",
+          "fuente": "mono",
+          "dura": 0.4
+         }
+        ]
+       },
+       {
+        "tipo": "imagen",
+        "src": "imagenes/higgsfield/libros/libro-banqueros.png",
+        "x": 900,
+        "y": 580,
+        "w": 300,
+        "en": 0.5,
+        "hijos": [
+         {
+          "tipo": "texto",
+          "texto": [
+           "BANQUEROS",
+           "EN CONFLICTO"
+          ],
+          "x": 150.0,
+          "y": 146.3,
+          "w": 216.0,
+          "en": 0.7,
+          "size": 28,
+          "color": "tinta",
+          "fuente": "titulo",
+          "dura": 0.4
+         },
+         {
+          "tipo": "texto",
+          "texto": "1989",
+          "x": 150.0,
+          "y": 191.615,
+          "w": 216.0,
+          "en": 0.9,
+          "size": 14,
+          "color": "#6b4a2e",
+          "fuente": "mono",
+          "dura": 0.4
+         }
+        ],
+        "rot": 4
+       },
+       {
+        "tipo": "imagen",
+        "src": "imagenes/higgsfield/obj-volantes.png",
+        "x": 1300,
+        "y": 520,
+        "w": 360,
+        "en": 8.619999999999997,
+        "etiqueta": {
+         "texto": "DE TROTSKISTA…",
+         "en": 8.82,
+         "lado": "arriba",
+         "size": 24,
+         "margen": 14
+        },
+        "apaga": [
+         {
+          "en": 10.280000000000001,
           "nivel": 0.4
-        },
-        "ambientes": [
-          {
-            "nombre": "mar",
-            "nivel": 0.7,
-            "hasta_beat": "flecha"
-          },
-          {
-            "nombre": "cuarto",
-            "nivel": 0.5,
-            "desde_beat": "flecha"
-          }
+         }
+        ]
+       },
+       {
+        "tipo": "texto",
+        "texto": "… A LIBERAL",
+        "x": 1300,
+        "y": 780,
+        "w": 500,
+        "en": 10.280000000000001,
+        "size": 30,
+        "color": "papel",
+        "fuente": "mono"
+       },
+       {
+        "tipo": "texto",
+        "texto": [
+         "CONTAR,",
+         "Y CONTRASTAR CADA CIFRA",
+         "CON LOS DOCUMENTOS"
         ],
-        "duck_db": -15
-      },
-      "estado_musica": "presente (tensión) → el acorde sin resolver queda solo después de la pregunta",
-      "camara": [
-        {
-          "beat": "hoja_zoom",
-          "movimiento": "entra a la ilustración de la página hasta llenar la pantalla",
-          "motivo": "«el siglo diecinueve»: del libro al grabado de las islas, sin bucle (DIRECCION_DE_VIDEO §2.12)"
-        },
-        {
-          "beat": "flecha",
-          "movimiento": "sigue al barco: se acerca y lo lleva a la izquierda mientras aparece el Estado a la derecha",
-          "motivo": "«Y una deuda que el Estado decidió pagar con esa plata»: del guano al Estado sin corte (revisión del director: el salto era brusco)"
-        },
-        {
-          "beat": "vales",
-          "movimiento": "paneo a la izquierda siguiendo la flecha de la plata, del Estado a los vales",
-          "motivo": "«una deuda que el Estado decidió pagar con esa plata»: la plata va a los vales; paneo antes que corte (§2.11)"
-        }
+        "x": 960,
+        "y": 220,
+        "w": 1200,
+        "en": 13.57,
+        "size": 40,
+        "color": "papel",
+        "fuente": "libro"
+       }
       ],
-      "beats_ajustados": true
+      "rotulos": [
+       {
+        "en": 0.3,
+        "forma": "cita",
+        "texto": "«la máxima autoridad en la historia financiera peruana»",
+        "x": 110,
+        "y": 880,
+        "pie": "M. CUETO, PRÓLOGO",
+        "hasta": 6.1,
+        "caja": true
+       }
+      ],
+      "fondo": "#1c1b19"
+     },
+     "nota": "la máxima autoridad; de trotskista a liberal; contar y contrastar"
+    }
+   ],
+   "audio": {
+    "musica": {
+     "archivo": "s06-p6.mp3",
+     "nivel": 0.29
+    },
+    "duck_db": -15
+   },
+   "camara": [
+    {
+     "beat": "sale",
+     "movimiento": "La cámara sigue la ruta vectorial de Lima a Nueva York con un acercamiento del 30 %.",
+     "motivo": "El viaje ocurre con la narración; la ruta se dibuja hasta llegar."
     },
     {
-      "id": "s07",
-      "seccion": "cierre",
-      "componente": "Cierre",
-      "duracion_s": 5.65,
-      "cola_s": 11,
-      "intensidad": 1,
-      "cambio": "del caso abierto a la promesa del próximo episodio",
-      "intencion": "las pruebas de imprenta del comienzo se cierran; el tema entra unos segundos antes y se queda después, para que la tristeza se asiente (DIRECCION_DE_VIDEO §2.15)",
-      "transicion_salida": "corte",
-      "beats": {
-        "cerrar": 0.3,
-        "negro": 2.3,
-        "tarjeta": 2.8
-      },
-      "props": {
-        "limpiar": false,
-        "emblema": null,
-        "proximo": {
-          "etiqueta": "Próximo",
-          "anio": "1850",
-          "titulo": "La deuda defraudada"
-        },
-        "laminas": {
-          "carpeta": "vectorcraft/tanda05-carpeta-v2.json"
-        }
-      },
-      "audio": {
-        "musica": {
-          "archivo": "s07-tema.mp3",
-          "nivel": 0.55
-        },
-        "ambientes": [
-          {
-            "nombre": "cuarto",
-            "nivel": 0.5,
-            "hasta_beat": "negro"
-          }
+     "beat": "abre",
+     "movimiento": "Se abre hasta ver las dos rutas completas.",
+     "motivo": "Comparar el destino elegido con la alternativa de París."
+    }
+   ],
+   "estado_musica": "presente (Suno F: piano; el clarinete entra con «mide su fuerza»)"
+  },
+  {
+   "id": "s07",
+   "seccion": "ni una",
+   "componente": "Mesa",
+   "duracion_s": 99.77,
+   "cola_s": 2.4,
+   "intensidad": 5,
+   "cambio": "de «¿el país cambia o repite?» a «cambiaron los gobiernos y la corrupción nunca fue baja; y el régimen contra el que militó salió el más corrupto de su periodo, medido con la misma vara»",
+   "intencion": "el pico del episodio: las pruebas vuelven abiertas en el prefacio; el ensayo de 2000 y el televisor; la cuenta década por década, con la banda vacía y el silencio; el volante de 1974 sobre el escalón de los setenta (la yuxtaposición deliberada del video); los picos en ocre a los dos lados del espectro; y la imagen que junta el episodio: arriba los gobiernos pasan, abajo la línea persiste",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "ficha": 101.81,
+    "correcciones": 0.3,
+    "cita": 3.16,
+    "subrayado": 9.34,
+    "abajo": 11.68,
+    "muerte": 101.81,
+    "sil_desde": 55.45,
+    "sil_hasta": 57.71
+   },
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-periodicos.png",
+      "x": 520,
+      "y": 560,
+      "w": 560,
+      "en": 0.2,
+      "etiqueta": {
+       "texto": "OTROS ESCÁNDALOS",
+       "en": 0.6,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
+      "x": 1300,
+      "y": 560,
+      "w": 360,
+      "en": 3.49,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "HISTORIA DE LA",
+         "CORRUPCIÓN",
+         "EN EL PERÚ"
         ],
-        "duck_db": -12
-      },
-      "estado_musica": "protagonista (el tema del canal entra antes del negro y se queda ~5 s más sobre la tarjeta)",
-      "camara": [
-        {
-          "beat": "tarjeta",
-          "movimiento": "se acerca muy despacio a la tarjeta del próximo episodio (5 % en 13 s)",
-          "motivo": "la música se queda sobre el final (revisión del director): el plano respira mientras se asienta la tristeza, sin congelarse"
+        "x": 180.0,
+        "y": 114.6,
+        "w": 259.2,
+        "en": 3.6900000000000004,
+        "size": 27,
+        "color": "tinta",
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "PREFACIO",
+        "x": 180.0,
+        "y": 174.27,
+        "w": 259.2,
+        "en": 3.89,
+        "size": 14,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
+       }
+      ],
+      "entra": "der",
+      "etiqueta": {
+       "texto": "NO ESPORÁDICA: SISTÉMICA",
+       "en": 9.68,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "LA MAYORÍA DE LOS ESTUDIOSOS:",
+       "«ANECDÓTICO… Y HASTA DE CIERTA UTILIDAD»"
+      ],
+      "x": 960,
+      "y": 190,
+      "w": 1500,
+      "en": 14.86,
+      "size": 30,
+      "color": "papel",
+      "fuente": "mono"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 4.09,
+      "forma": "pie",
+      "texto": "PREFACIO, P. 31",
+      "x": 110,
+      "y": 996,
+      "alinea": "izquierda",
+      "hasta": 18.18,
+      "caja": true
+     },
+     {
+      "en": 18.4,
+      "forma": "ficha",
+      "texto": [
+       "1995",
+       "ESTUDIOS: LA CORRUPCIÓN DAÑA EL CRECIMIENTO"
+      ],
+      "x": 110,
+      "y": 952,
+      "hasta": 25.15,
+      "caja": true,
+      "alinea": "izquierda"
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "tramos": [
+    {
+     "desde_s": 25.05,
+     "componente": "Mesa",
+     "beats": {},
+     "props": {
+      "capas": [
+       {
+        "tipo": "imagen",
+        "src": "imagenes/higgsfield/capas/biblioteca-sala.png",
+        "x": 960,
+        "y": 540,
+        "w": 2040,
+        "en": 0,
+        "id": "fondo",
+        "sombra": false,
+        "entra": "corte",
+        "apaga": [
+         {
+          "en": 0,
+          "nivel": 0.7,
+          "dura": 0.01
+         }
+        ],
+        "z": -0.35
+       },
+       {
+        "tipo": "imagen",
+        "src": "imagenes/higgsfield/capas/biblioteca-mesa.png",
+        "x": 900,
+        "y": 820,
+        "w": 1150,
+        "en": 0,
+        "sombra": false,
+        "z": 0.14,
+        "apaga": [
+         {
+          "en": 0,
+          "nivel": 0.7,
+          "dura": 0.01
+         }
+        ],
+        "id": "fondo"
+       },
+       {
+        "tipo": "imagen",
+        "src": "imagenes/higgsfield/libros/libro-homenaje.png",
+        "x": 700,
+        "y": 600,
+        "w": 360,
+        "en": 0.2,
+        "hijos": [
+         {
+          "tipo": "texto",
+          "texto": [
+           "¿ES FACTIBLE",
+           "SU ESTUDIO?"
+          ],
+          "x": 180.0,
+          "y": 170.76,
+          "w": 259.2,
+          "en": 0.4,
+          "size": 34,
+          "color": "tinta",
+          "fuente": "titulo",
+          "dura": 0.4
+         },
+         {
+          "tipo": "texto",
+          "texto": "ENSAYO · 2000",
+          "x": 180.0,
+          "y": 225.13799999999998,
+          "w": 259.2,
+          "en": 0.6000000000000001,
+          "size": 17,
+          "color": "#6b4a2e",
+          "fuente": "mono",
+          "dura": 0.4
+         }
+        ],
+        "etiqueta": {
+         "texto": [
+          "ENSAYO · 2000",
+          "HOMENAJE A FÉLIX DENEGRI LUNA"
+         ],
+         "en": 5.98,
+         "lado": "abajo",
+         "size": 24,
+         "margen": 14
         }
+       },
+       {
+        "tipo": "imagen",
+        "src": "imagenes/higgsfield/obj-vhs.png",
+        "x": 1350,
+        "y": 640,
+        "w": 460,
+        "en": 11.57,
+        "entra": "cae",
+        "etiqueta": {
+         "texto": [
+          "CAE EL RÉGIMEN · NOV. DE 2000",
+          "ABUNDANTES PRUEBAS"
+         ],
+         "en": 11.97,
+         "lado": "abajo",
+         "size": 24,
+         "margen": 14
+        }
+       }
       ],
-      "beats_ajustados": true
-    }
-  ],
-  "excepciones": [
-    {
-      "regla": "paleta",
-      "escenas": [
-        "s02"
+      "rotulos": [
+       {
+        "en": 11.77,
+        "forma": "ficha",
+        "texto": [
+         "A. FUJIMORI, PRESIDENTE",
+         "V. MONTESINOS, ASESOR"
+        ],
+        "x": 110,
+        "y": 952,
+        "hasta": 16.84,
+        "caja": true,
+        "alinea": "izquierda"
+       }
       ],
-      "motivo": "el agua de la piscina es azul (DIRECCION_DE_VIDEO §2.13): con la paleta gris parecía concreto o brea"
+      "fondo": "#1c1b19"
+     },
+     "nota": "el ensayo de 2000 y la caída del régimen"
     },
     {
-      "regla": "paleta",
-      "escenas": [
-        "s04",
-        "s05"
+     "desde_s": 42.29,
+     "componente": "LaCuenta",
+     "nota": "7.8–7.14: el gráfico de niveles de 000·s08 con el tramo colonial (cuadro 1.2), la banda vacía, la misma vara, el volante, los picos y la capa de arriba",
+     "beats": {
+      "niveles": 42.59,
+      "moderada": 50.56,
+      "alta": 51.56,
+      "muy_alta": 52.34,
+      "vacia": 53.9,
+      "baja": 55.8,
+      "ni": 57.76,
+      "volante": 63.1,
+      "vara": 68.04,
+      "corchete": 72.96,
+      "picos": 76.42,
+      "nota": 85.98,
+      "capa": 89.12
+     },
+     "props": {
+      "regla": [
+       1680,
+       2000
       ],
-      "motivo": "la pizarra del aula (DIRECCION_DE_VIDEO §2.3) es verde, y la tierra se dibuja con tizas de color (ocre, arcilla, piedra): son los colores de un aula, no de la paleta del papel"
-    },
-    {
-      "regla": "paleta",
-      "escenas": [
-        "s02",
-        "s05"
+      "gasto": {
+       "min": 30,
+       "max": 40,
+       "rotulo": "GASTO DEL ESTADO · 100"
+      },
+      "pib": {
+       "min": 3,
+       "max": 4,
+       "rotulo": "PRODUCCIÓN DEL PAÍS"
+      },
+      "niveles": {
+       "serie": [
+        {
+         "desde": 1820,
+         "valor": 6.1
+        },
+        {
+         "desde": 1830,
+         "valor": 4.3
+        },
+        {
+         "desde": 1840,
+         "valor": 4.2
+        },
+        {
+         "desde": 1850,
+         "valor": 4.3
+        },
+        {
+         "desde": 1860,
+         "valor": 3.5
+        },
+        {
+         "desde": 1870,
+         "valor": 4.6
+        },
+        {
+         "desde": 1880,
+         "valor": 5.0
+        },
+        {
+         "desde": 1890,
+         "valor": 2.2
+        },
+        {
+         "desde": 1900,
+         "valor": 1.0
+        },
+        {
+         "desde": 1910,
+         "valor": 1.1
+        },
+        {
+         "desde": 1920,
+         "valor": 3.8
+        },
+        {
+         "desde": 1930,
+         "valor": 3.1
+        },
+        {
+         "desde": 1940,
+         "valor": 3.3
+        },
+        {
+         "desde": 1950,
+         "valor": 3.6
+        },
+        {
+         "desde": 1960,
+         "valor": 3.7
+        },
+        {
+         "desde": 1970,
+         "valor": 4.9
+        },
+        {
+         "desde": 1980,
+         "valor": 3.9
+        },
+        {
+         "desde": 1990,
+         "valor": 4.5
+        }
+       ],
+       "umbrales": [
+        1,
+        2,
+        4
+       ],
+       "eje": "COSTO DE LA CORRUPCIÓN · % DEL PBI · PROMEDIO POR DÉCADA",
+       "colonia": [
+        {
+         "desde": 1680,
+         "valor": 4
+        },
+        {
+         "desde": 1690,
+         "valor": 5
+        },
+        {
+         "desde": 1700,
+         "valor": 9
+        },
+        {
+         "desde": 1710,
+         "valor": 7
+        },
+        {
+         "desde": 1720,
+         "valor": 5
+        },
+        {
+         "desde": 1730,
+         "valor": 5
+        },
+        {
+         "desde": 1740,
+         "valor": 5
+        },
+        {
+         "desde": 1750,
+         "valor": 4
+        },
+        {
+         "desde": 1760,
+         "valor": 4
+        },
+        {
+         "desde": 1770,
+         "valor": 3
+        },
+        {
+         "desde": 1780,
+         "valor": 5
+        },
+        {
+         "desde": 1790,
+         "valor": 2
+        },
+        {
+         "desde": 1800,
+         "valor": 3
+        },
+        {
+         "desde": 1810,
+         "valor": 4
+        }
+       ],
+       "picos": [
+        {
+         "desde": 1800,
+         "hasta": 1820
+        },
+        {
+         "desde": 1822,
+         "hasta": 1840
+        },
+        {
+         "desde": 1850,
+         "hasta": 1860
+        },
+        {
+         "desde": 1869,
+         "hasta": 1873
+        },
+        {
+         "desde": 1885,
+         "hasta": 1896
+        },
+        {
+         "desde": 1920,
+         "hasta": 1930
+        },
+        {
+         "desde": 1968,
+         "hasta": 1981
+        },
+        {
+         "desde": 1990,
+         "hasta": 2000
+        }
+       ],
+       "corchete": {
+        "desde": 1963,
+        "hasta": 1990,
+        "rotulo": "1963–1989"
+       }
+      },
+      "cuenta": {
+       "crecer": {
+        "min": 5,
+        "max": 8,
+        "rotulo": "PARA CRECER · CADA AÑO"
+       },
+       "corrupcion": {
+        "min": 3,
+        "max": 4,
+        "rotulo": "LA CORRUPCIÓN · CADA AÑO"
+       },
+       "conclusion": "40–50 % de sus posibilidades de desarrollo"
+      },
+      "nota": "",
+      "solo_niveles": true,
+      "volante": {
+       "titulo": "«Nunca apoyó al gobierno militar»",
+       "pie": "M. CUETO, PRÓLOGO, P. 16",
+       "en": 1974
+      },
+      "gobiernos": [
+       "VIRREINATO",
+       "SAN MARTÍN",
+       "CASTILLA",
+       "PIÉROLA",
+       "LEGUÍA",
+       "BENAVIDES",
+       "ODRÍA",
+       "PRADO",
+       "BELAÚNDE",
+       "VELASCO",
+       "MORALES BERMÚDEZ",
+       "GARCÍA",
+       "FUJIMORI"
       ],
-      "motivo": "Gráficas VectorCraft aprobadas: mapa de nacimiento y método en pizarra verde, ocre para el viaje y los datos."
+      "capa_rotulo": "ACONTECIMIENTOS · LOS GOBIERNOS PASAN"
+     }
     }
-  ]
+   ],
+   "audio": {
+    "silencio": {
+     "desde_beat": "sil_desde",
+     "hasta_beat": "sil_hasta"
+    },
+    "musica": {
+     "archivo": "s07-p6.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   },
+   "estado_musica": "ausente: no hay pista para esta escena (las de Suno del Prólogo no existen todavía); el silencio deliberado de 2 s va tras «Ninguna de corrupción baja»"
+  },
+  {
+   "id": "s08",
+   "seccion": "la serie",
+   "componente": "Mesa",
+   "duracion_s": 55.19,
+   "cola_s": 2.0,
+   "intensidad": 3,
+   "cambio": "de «un libro» a «una serie con mapa: un tramo por botín, cada uno con su cuenta y su denunciante»",
+   "intencion": "la pizarra acumula: la pregunta arriba toda la escena, la línea de 1750 a 2000 cortada por botín, las casillas vacías que llenará cada episodio, los cuadritos rojos de los que denunciaron y las preguntas de cada video; Cueto vuelve con su ficha; el índice cierra",
+   "transicion_salida": "corte",
+   "beats_ajustados": true,
+   "beats": {
+    "pz_pregunta": 2.8,
+    "pz_sube": 6.16,
+    "pz_linea": 9.14,
+    "pz_marcas": 11.84,
+    "pz_botin": 14.78,
+    "pz_tramo_1": 15.84,
+    "pz_tramo_2": 18.0,
+    "pz_tramo_3": 19.48,
+    "pz_tramo_4": 20.28,
+    "pz_resto": 21.62,
+    "pz_casillas": 24.98,
+    "pz_denuncia": 29.82,
+    "pz_columna": 36.62,
+    "pz_q1": 39.58,
+    "pz_q2": 40.72,
+    "pz_q3": 41.58,
+    "pz_q4": 42.3,
+    "pz_q5": 43.42,
+    "pz_apaga": 45.3,
+    "pz_indice": 54.24
+   },
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ],
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "texto",
+      "texto": [
+       "¿Por qué el Perú nunca",
+       "logró controlarla?"
+      ],
+      "x": 960,
+      "y": 170,
+      "w": 1500,
+      "en": 2.56,
+      "size": 52,
+      "color": "papel",
+      "fuente": "libro",
+      "sale": 29.720000000000002
+     },
+     {
+      "tipo": "regla",
+      "x": 960,
+      "y": 330,
+      "w": 1600,
+      "h": 110,
+      "anios": [
+       1750,
+       2000
+      ],
+      "en": 8.59,
+      "dura": 2.0,
+      "sale": 29.720000000000002,
+      "marcas": [
+       {
+        "anio": 1750,
+        "en": 9.28,
+        "arriba": false
+       },
+       {
+        "anio": 1821,
+        "en": 18.08,
+        "arriba": false
+       },
+       {
+        "anio": 1840,
+        "en": 19.58,
+        "arriba": false
+       },
+       {
+        "anio": 1860,
+        "en": 20.24,
+        "arriba": false
+       },
+       {
+        "anio": 2000,
+        "en": 22.28,
+        "arriba": false
+       }
+      ]
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-barras-plata.png",
+      "x": 290,
+      "y": 600,
+      "w": 230,
+      "en": 15.74,
+      "entra": "cae",
+      "dura": 0.4,
+      "sale": 29.720000000000002,
+      "piso": true,
+      "etiqueta": {
+       "texto": [
+        "PLATA Y MERCURIO",
+        "I · 1750–1820"
+       ],
+       "en": 15.99,
+       "lado": "abajo",
+       "size": 18,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        290,
+        500
+       ],
+       [
+        160.0,
+        372
+       ]
+      ],
+      "en": 15.94,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.55,
+      "sale": 29.720000000000002
+     },
+     {
+      "tipo": "texto",
+      "texto": "+ SU CIFRA",
+      "x": 290,
+      "y": 815,
+      "w": 300,
+      "en": 24.97,
+      "size": 24,
+      "color": "#f3a08c",
+      "fuente": "mono",
+      "sale": 29.720000000000002
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-10-bono-deuda-externa.png",
+      "x": 625,
+      "y": 600,
+      "w": 230,
+      "en": 18.08,
+      "entra": "cae",
+      "dura": 0.4,
+      "sale": 29.720000000000002,
+      "piso": true,
+      "etiqueta": {
+       "texto": [
+        "PRÉSTAMOS DE LONDRES",
+        "II · 1821–1849"
+       ],
+       "en": 18.33,
+       "lado": "abajo",
+       "size": 18,
+       "margen": 96
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        625,
+        500
+       ],
+       [
+        614.4,
+        372
+       ]
+      ],
+      "en": 18.279999999999998,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.55,
+      "sale": 29.720000000000002
+     },
+     {
+      "tipo": "texto",
+      "texto": "+ SU CIFRA",
+      "x": 625,
+      "y": 815,
+      "w": 300,
+      "en": 25.22,
+      "size": 24,
+      "color": "#f3a08c",
+      "fuente": "mono",
+      "sale": 29.720000000000002
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-02-saco-guano-cerrado.png",
+      "x": 960,
+      "y": 600,
+      "w": 230,
+      "en": 19.58,
+      "entra": "cae",
+      "dura": 0.4,
+      "sale": 29.720000000000002,
+      "piso": true,
+      "etiqueta": {
+       "texto": [
+        "GUANO",
+        "III · 1840–1859"
+       ],
+       "en": 19.83,
+       "lado": "abajo",
+       "size": 18,
+       "margen": 14
+      },
+      "ajuste": {
+       "brillo": 1.0,
+       "contraste": 0.97,
+       "saturacion": 0.86,
+       "tono": -4,
+       "sepia": 0.14
+      }
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        960,
+        500
+       ],
+       [
+        736.0,
+        372
+       ]
+      ],
+      "en": 19.779999999999998,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.55,
+      "sale": 29.720000000000002
+     },
+     {
+      "tipo": "texto",
+      "texto": "+ SU CIFRA",
+      "x": 960,
+      "y": 815,
+      "w": 300,
+      "en": 25.47,
+      "size": 24,
+      "color": "#f3a08c",
+      "fuente": "mono",
+      "sale": 29.720000000000002
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-riel.png",
+      "x": 1295,
+      "y": 600,
+      "w": 230,
+      "en": 20.24,
+      "entra": "cae",
+      "dura": 0.4,
+      "sale": 29.720000000000002,
+      "piso": true,
+      "etiqueta": {
+       "texto": [
+        "FERROCARRILES",
+        "IV · 1860–1879"
+       ],
+       "en": 20.49,
+       "lado": "abajo",
+       "size": 18,
+       "margen": 96
+      }
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        1295,
+        500
+       ],
+       [
+        864.0,
+        372
+       ]
+      ],
+      "en": 20.439999999999998,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.55,
+      "sale": 29.720000000000002
+     },
+     {
+      "tipo": "texto",
+      "texto": "+ SU CIFRA",
+      "x": 1295,
+      "y": 815,
+      "w": 300,
+      "en": 25.72,
+      "size": 24,
+      "color": "#f3a08c",
+      "fuente": "mono",
+      "sale": 29.720000000000002
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-vhs.png",
+      "x": 1630,
+      "y": 600,
+      "w": 230,
+      "en": 22.28,
+      "entra": "cae",
+      "dura": 0.4,
+      "sale": 29.720000000000002,
+      "piso": true,
+      "etiqueta": {
+       "texto": [
+        "HASTA 2000",
+        "X · EL ESTADO CAPTURADO"
+       ],
+       "en": 22.53,
+       "lado": "abajo",
+       "size": 18,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "flecha",
+      "puntos": [
+       [
+        1630,
+        500
+       ],
+       [
+        1760.0,
+        372
+       ]
+      ],
+      "en": 22.48,
+      "dura": 0.5,
+      "color": "papel",
+      "grosor": 2,
+      "punteada": true,
+      "punta": false,
+      "opacidad": 0.55,
+      "sale": 29.720000000000002
+     },
+     {
+      "tipo": "texto",
+      "texto": "+ SU CIFRA",
+      "x": 1630,
+      "y": 815,
+      "w": 300,
+      "en": 25.97,
+      "size": 24,
+      "color": "#f3a08c",
+      "fuente": "mono",
+      "sale": 29.720000000000002
+     },
+     {
+      "tipo": "texto",
+      "texto": "EL BOTÍN: LO QUE SE REPARTÍA EN CADA ÉPOCA",
+      "x": 960,
+      "y": 900,
+      "w": 1400,
+      "en": 14.79,
+      "size": 28,
+      "color": "ocre",
+      "fuente": "imprenta",
+      "sale": 29.720000000000002
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
+      "x": 400,
+      "y": 380,
+      "w": 170,
+      "en": 30.12,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "sale": 38.33
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png",
+      "x": 680,
+      "y": 380,
+      "w": 170,
+      "en": 30.32,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "sale": 38.33
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-quiroz-a.png",
+      "x": 960,
+      "y": 380,
+      "w": 170,
+      "en": 30.52,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "sale": 38.33
+     },
+     {
+      "tipo": "imagen",
+      "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-mariscal.png",
+      "x": 1240,
+      "y": 380,
+      "w": 170,
+      "en": 30.720000000000002,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "sale": 38.33
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-marino.png",
+      "x": 1520,
+      "y": 380,
+      "w": 170,
+      "en": 30.92,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "sale": 38.33
+     },
+     {
+      "tipo": "texto",
+      "texto": "EN CADA CAPÍTULO, ALGUIEN QUE DENUNCIÓ",
+      "x": 960,
+      "y": 580,
+      "w": 1500,
+      "en": 30.52,
+      "size": 40,
+      "color": "papel",
+      "fuente": "imprenta",
+      "sale": 38.33
+     },
+     {
+      "tipo": "caja",
+      "x": 240,
+      "y": 540,
+      "w": 340,
+      "h": 150,
+      "color": "#26392f",
+      "en": 40.4,
+      "entra": "cae",
+      "dura": 0.35,
+      "hijos": [
+       {
+        "tipo": "tiza",
+        "texto": "¿DESDE CUÁNDO?",
+        "x": 170,
+        "y": 75,
+        "w": 330,
+        "en": 40.5,
+        "size": 33,
+        "color": "tiza",
+        "fuente": "imprenta",
+        "alinea": "centro"
+       }
+      ],
+      "sale": 44.98
+     },
+     {
+      "tipo": "caja",
+      "x": 600,
+      "y": 540,
+      "w": 340,
+      "h": 150,
+      "color": "#26392f",
+      "en": 40.98,
+      "entra": "cae",
+      "dura": 0.35,
+      "hijos": [
+       {
+        "tipo": "tiza",
+        "texto": "¿QUIÉNES?",
+        "x": 170,
+        "y": 75,
+        "w": 330,
+        "en": 41.08,
+        "size": 33,
+        "color": "tiza",
+        "fuente": "imprenta",
+        "alinea": "centro"
+       }
+      ],
+      "sale": 44.98
+     },
+     {
+      "tipo": "caja",
+      "x": 960,
+      "y": 540,
+      "w": 340,
+      "h": 150,
+      "color": "#26392f",
+      "en": 41.64,
+      "entra": "cae",
+      "dura": 0.35,
+      "hijos": [
+       {
+        "tipo": "tiza",
+        "texto": "¿CÓMO?",
+        "x": 170,
+        "y": 75,
+        "w": 330,
+        "en": 41.74,
+        "size": 33,
+        "color": "tiza",
+        "fuente": "imprenta",
+        "alinea": "centro"
+       }
+      ],
+      "sale": 44.98
+     },
+     {
+      "tipo": "caja",
+      "x": 1320,
+      "y": 540,
+      "w": 340,
+      "h": 150,
+      "color": "#26392f",
+      "en": 42.07,
+      "entra": "cae",
+      "dura": 0.35,
+      "hijos": [
+       {
+        "tipo": "tiza",
+        "texto": "¿CUÁNTO?",
+        "x": 170,
+        "y": 75,
+        "w": 330,
+        "en": 42.17,
+        "size": 33,
+        "color": "tiza",
+        "fuente": "imprenta",
+        "alinea": "centro"
+       }
+      ],
+      "sale": 44.98
+     },
+     {
+      "tipo": "caja",
+      "x": 1680,
+      "y": 540,
+      "w": 340,
+      "h": 150,
+      "color": "#3b1f1a",
+      "en": 43.24,
+      "entra": "cae",
+      "dura": 0.35,
+      "hijos": [
+       {
+        "tipo": "tiza",
+        "texto": "¿IMPUNES?",
+        "x": 170,
+        "y": 75,
+        "w": 330,
+        "en": 43.54,
+        "size": 33,
+        "color": "tiza",
+        "fuente": "imprenta",
+        "alinea": "centro"
+       }
+      ],
+      "sale": 44.98
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
+      "x": 760,
+      "y": 560,
+      "w": 320,
+      "en": 45.48,
+      "hijos": [
+       {
+        "tipo": "texto",
+        "texto": [
+         "HISTORIA DE LA",
+         "CORRUPCIÓN",
+         "EN EL PERÚ"
+        ],
+        "x": 160.0,
+        "y": 101.86666666666667,
+        "w": 230.39999999999998,
+        "en": 45.68,
+        "size": 24,
+        "color": "tinta",
+        "fuente": "titulo",
+        "dura": 0.4
+       },
+       {
+        "tipo": "texto",
+        "texto": "PRÓLOGO DE M. CUETO",
+        "x": 160.0,
+        "y": 154.90666666666667,
+        "w": 230.39999999999998,
+        "en": 45.879999999999995,
+        "size": 12,
+        "color": "#6b4a2e",
+        "fuente": "mono",
+        "dura": 0.4
+       }
+      ],
+      "etiqueta": {
+       "texto": [
+        "MARCOS CUETO",
+        "RÍO DE JANEIRO · FEBRERO DE 2013"
+       ],
+       "en": 45.88,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-quiroz-b.png",
+      "x": 1300,
+      "y": 520,
+      "w": 260,
+      "en": 46.08,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "apaga": [
+       {
+        "en": 46.08,
+        "nivel": 0.55,
+        "dura": 0.01
+       }
+      ]
+     }
+    ],
+    "sfx": [
+     {
+      "en": 16.04,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 18.38,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 19.88,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 20.54,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 22.580000000000002,
+      "nombre": "golpe",
+      "volumen": 0.2
+     },
+     {
+      "en": 40.4,
+      "nombre": "lapiz",
+      "volumen": 0.2
+     },
+     {
+      "en": 40.98,
+      "nombre": "lapiz",
+      "volumen": 0.2
+     },
+     {
+      "en": 41.64,
+      "nombre": "lapiz",
+      "volumen": 0.2
+     },
+     {
+      "en": 42.07,
+      "nombre": "lapiz",
+      "volumen": 0.2
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 49.62,
+      "forma": "cita",
+      "texto": "«Únicamente nos queda leer y estudiar sus publicaciones»",
+      "x": 960,
+      "y": 880,
+      "alinea": "centro",
+      "pie": "M. CUETO, PRÓLOGO, P. 29",
+      "ancho": 1300,
+      "caja": true
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s08-p6.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   },
+   "estado_musica": "ausente: no hay pista para esta escena (la del Prólogo no existe todavía; el storyboard pedía presente sin duelo)"
+  },
+  {
+   "id": "s09",
+   "seccion": "Huancavelica, 1758",
+   "componente": "Mesa",
+   "duracion_s": 19.69,
+   "cola_s": 0.6,
+   "intensidad": 4,
+   "cambio": "de «vamos a leerlo» a «el libro empieza con un honesto que pierde»",
+   "intencion": "el puente al Ep. 1: la cordillera y el punto que baja al lugar; el mercurio que se vuelve plata; un brillo intenta limpiarla; «Y perdió»: negro",
+   "transicion_salida": "duro",
+   "beats_ajustados": true,
+   "beats": {
+    "lista": 0.0,
+    "tacha": 0.0,
+    "cordillera": 0.0,
+    "huanca": 1.06,
+    "altura": 2.8,
+    "mercurio": 4.72,
+    "plata": 9.44,
+    "limpiar": 16.98,
+    "perdio": 18.84
+   },
+   "props": {
+    "capas": [
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/cielo-andino.png",
+      "x": 960,
+      "y": 540,
+      "w": 2700,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "z": -1.2,
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.8,
+        "dura": 0.01
+       }
+      ],
+      "mueve": [
+       {
+        "en": 0,
+        "dura": 70,
+        "x": 610,
+        "peso": "natural"
+       }
+      ]
+     },
+     {
+      "tipo": "aves",
+      "id": "fondo",
+      "x": 960,
+      "y": 160,
+      "w": 1920,
+      "h": 160,
+      "n": 2,
+      "vel": 14,
+      "size": 22,
+      "en": 0,
+      "entra": "corte",
+      "semilla": 162,
+      "z": -0.7749999999999999
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/capas/huancavelica-montes.png",
+      "x": 960,
+      "y": 540,
+      "w": 2040,
+      "en": 0,
+      "id": "fondo",
+      "sombra": false,
+      "entra": "corte",
+      "apaga": [
+       {
+        "en": 0,
+        "nivel": 0.85,
+        "dura": 0.01
+       },
+       {
+        "en": 18.71,
+        "nivel": 0.55,
+        "dura": 1.0
+       }
+      ],
+      "z": -0.35
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-mercurio.png",
+      "x": 640,
+      "y": 780,
+      "w": 360,
+      "en": 6.84,
+      "entra": "cae",
+      "piso": true,
+      "z": 0.1,
+      "etiqueta": {
+       "texto": [
+        "MERCURIO",
+        "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"
+       ],
+       "en": 7.14,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/obj-barras-plata.png",
+      "x": 1000,
+      "y": 820,
+      "w": 300,
+      "en": 10.14,
+      "entra": "cae",
+      "piso": true,
+      "z": 0.1,
+      "etiqueta": {
+       "texto": "SIRVE PARA REFINAR LA PLATA",
+       "en": 10.34,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/medallon-silueta-marino.png",
+      "x": 1480,
+      "y": 420,
+      "w": 320,
+      "en": 14.85,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "ANTONIO DE ULLOA",
+        "MARINO · GOBERNADOR, 1758–1764"
+       ],
+       "en": 15.15,
+       "lado": "abajo",
+       "size": 24,
+       "margen": 14
+      }
+     }
+    ],
+    "camara": [
+     {
+      "en": 0.3,
+      "dura": 16.0,
+      "x": 1060,
+      "y": 540,
+      "escala": 1.2,
+      "peso": "solemne"
+     }
+    ],
+    "rotulos": [
+     {
+      "en": 1.29,
+      "forma": "ficha",
+      "texto": "HUANCAVELICA · 1758",
+      "x": 110,
+      "y": 996,
+      "hasta": 14.55,
+      "caja": true,
+      "alinea": "izquierda"
+     }
+    ],
+    "fondo": "#1c1b19"
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s09-p6.mp3",
+     "nivel": 0.34
+    },
+    "duck_db": -15
+   },
+   "estado_musica": "ausente: viento de altura; con «Y perdió», todo se corta con el negro"
+  },
+  {
+   "id": "s10",
+   "seccion": "cierre",
+   "componente": "Cierre",
+   "duracion_s": 3.77,
+   "cola_s": 6.5,
+   "voz_retraso_s": 2.2,
+   "intensidad": 1,
+   "cambio": "del honesto que pierde a la promesa del próximo episodio",
+   "intencion": "las pruebas de imprenta del comienzo se cierran; el tema entra unos segundos antes y se queda después, para que la tristeza se asiente (DIRECCION_DE_VIDEO §2.15)",
+   "beats_ajustados": true,
+   "beats": {
+    "cerrar": 0.3,
+    "negro": 2.0,
+    "tarjeta": 2.5
+   },
+   "props": {
+    "limpiar": false,
+    "emblema": "mercurio",
+    "proximo": {
+     "etiqueta": "Próximo",
+     "anio": "1758",
+     "titulo": "Huancavelica · La plata y el mercurio"
+    },
+    "laminas": {
+     "carpeta": "vectorcraft/tanda05-carpeta-v2.json"
+    }
+   },
+   "audio": {
+    "musica": {
+     "archivo": "s07-tema.mp3",
+     "nivel": 0.55
+    },
+    "duck_db": -12
+   },
+   "camara": [
+    {
+     "beat": "tarjeta",
+     "movimiento": "se acerca muy despacio a la tarjeta del próximo episodio (5 % en 13 s)",
+     "motivo": "la música se queda sobre el final (revisión del director): el plano respira mientras se asienta la tristeza, sin congelarse"
+    }
+   ],
+   "estado_musica": "protagonista (el tema del canal entra con el negro y se queda ~5 s sobre la tarjeta)"
+  }
+ ]
 }

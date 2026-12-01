@@ -1,0 +1,3249 @@
+{
+ "titulo": "Prólogo · Alfonso W. Quiroz · Storyboard v2",
+ "episodio": "001-el-hombre",
+ "fecha": "2026-11-29",
+ "estado": "Propuesta del agente para revisión de Gerson, sobre guion-v2.md cerrado (decisiones del 29 de noviembre: sin recortes). Duraciones estimadas a 3,2 palabras por segundo; se rehacen con la voz real.",
+ "guion": "guion-v2.md",
+ "criterio": "estructura-visual-motion (Block: constantes, progresión, excepción reservada; contraste creciente hacia la ESC 7), diseno-y-animacion (cada movimiento con oficio), direccion-historia (§2, §4, §5) e historia/CLAUDE.md §3–§8. Modelo: 003-la-deuda-defraudada/storyboard.json.",
+ "convenciones": {
+  "existe": "El plano ya está animado en Remotion: se nombra la escena y sus beats. No lleva boceto salvo que cambie su composición.",
+  "cambios": "Cambios de datos o de texto que no cambian el cuadro (no piden boceto).",
+  "mismo_boceto": "El plano usa el boceto de otro plano nuevo (mismo encuadre).",
+  "pantalla.en_s": "Segundo dentro del plano en que entra el rótulo, contado a 3,2 palabras por segundo desde la palabra `cue`.",
+  "dur_s": "Palabras / 3,2 + pausas escritas que caen en el plano."
+ },
+ "sistema": {
+  "constantes": [
+   "Cinco espacios con función fija: el libro (las pruebas de imprenta sobre la mesa del historiador, en cenital: ESC 1, 7 y 10), el muro (los afiches de los setenta: ESC 3), el aula (la pizarra verde de tiza: ESC 4, la regresión de la ESC 6 y la serie de la ESC 8), el lugar (mapas y grabados: Lima, las islas, el viaje, la cordillera) y el gráfico (las cifras sobre papel oscuro: ESC 0 y ESC 7).",
+   "La mesa es la de siempre de la serie (`fondo-mesa-historiador.png`, galería del 0·3): sobre ella entran y salen papeles (pruebas, fichas, volante, vales, fichero). Lo que entra baja y asienta con el peso de su material; lo que sale, sale rápido.",
+   "Papel, tinta y fichas a máquina con cuadrito rojo (gramática de la serie). Una ficha nueva por vez; los rótulos que no son ficha van en tiras de cartón o en tiza, sobre caja negra al 50 % cuando caen sobre una imagen.",
+   "Las personas reales del Prólogo (Quiroz, Cueto, Denegri, Klein) van solo con ficha, nunca con cara (acta: «No se muestran caras de Quiroz ni de Cueto»). El único medallón es el de Ulloa (ESC 9), redibujado desde un retrato de dominio público o, si no aparece, una silueta. Nunca una cara generada.",
+   "Cámara quieta mientras se lee o se escucha un dato. Si la cámara se mueve, los objetos están quietos; si los objetos se mueven, la cámara está quieta.",
+   "Las fichas vuelven: la de Cueto (2.3 → 8.10), la de Denegri (5.1 → 7.6), el volante (3.5 → 7.10) y las capas de Braudel (4.9 → 7.14). Vuelven deslizándose como entra cualquier papel, y solo se teclea la línea nueva."
+  ],
+  "progresion": "Las pruebas de imprenta: abiertas y con correcciones rojas en la ESC 1, vuelven abiertas en el prefacio en la ESC 7 (con la misma entrada de cámara que 1.3) y se cierran sin limpiar en la ESC 10. Junto con ellas progresa la pregunta de 1974: se abre en el muro (3.7), encuentra su herramienta en la pizarra (4.9), su prueba en el gráfico (7.9) y su respuesta cuando las dos imágenes se juntan (7.14).",
+  "excepciones": [
+   "La palabra del episodio (4.6): «la larga duración» a pantalla completa, quieta, con 2 s sin voz. Es la única palabra a pantalla completa (CLAUDE §1.3).",
+   "La banda vacía (7.9): el único SILENCIO del video (2 s sin música ni ambiente), con la banda BAJA que parpadea una vez. Es la exageración reservada del episodio (CLAUDE §4, principio 10): nada más se mueve.",
+   "El corte a negro de 10 cuadros con «Y perdió» (9.4): la única transición dura, con todo el sonido cortado."
+  ],
+  "recorridos": "La cámara viaja con peso solo cuando la voz pasa por un tiempo o un espacio: los meses de enero a mayo (1.6), del país a Lima (2.1), al fondo de las capas (4.5), del barco al Estado y a los vales (5.5), de Lima a Nueva York (6.3) y hasta el año 2000 en la línea de la serie (8.4). Siempre arranca despacio, viaja y frena (pesado o solemne). Los acercamientos son para leer (1.3, 3.5, 7.2) y las aperturas, para juntar (1.7, 3.6, 7.14).",
+  "rojo": "Culpa: la tajada y los puntos del gancho, la flecha de la plata y el sello 1850, el monto inflado, los funcionarios cómplices, la última línea de «¿Adónde fue a parar esa plata?» y el subrayado de ¿IMPUNES?. Corrector: las correcciones de las pruebas, los subrayados de las citas, la tacha de «LA ÉLITE LO DERROCHÓ EN LUJOS», los siete cuadritos de los denunciantes y el cuadrito de cada ficha. Apagado: el punto de la muerte. La banda vacía no lleva rojo: la ausencia no tiene color. Los signos del ensayo de 2000 van en ocre.",
+  "texto": "Cada dato clave que dice la voz se escribe corto en pantalla cuando se dice: persona con su cargo, fecha, cifra, lugar y concepto nuevo, sin transcribir la frase (CLAUDE §5, Gerson, 2026-11-29). Además va lo que la voz no dice: fecha exacta, cifra exacta, nombre completo con cargo y cita con su página. Nunca más de dos rótulos plenos a la vez, a 17 caracteres por segundo.",
+  "respiros": "No hay respiros de montaje añadidos: las duraciones son la voz a 3,2 palabras por segundo más las pausas escritas del guion. Donde una pausa se reparte entre dos planos, el plano lo dice en `reparto`. Gerson decidió no recortar: la voz ocupa cerca del 77 % del episodio y se declara la excepción `ensenar`.",
+  "duracion": "Estimada a 3,2 palabras por segundo (eleven_v4) más las pausas del guion; se rehace con la toma real (`narracion_tiempos.json`) cuando se regenere la voz."
+ },
+ "metricas": {
+  "rotulos_de_mas_de_17_cps": [
+   {
+    "plano": "6.9",
+    "rotulo": "La deuda defraudada · Banqueros en conflicto · Deudas olvidadas · Domestic and foreign finance in modern Peru",
+    "caracteres": 109,
+    "segundos": 6.3,
+    "cps": 17.3
+   },
+   {
+    "plano": "6.10",
+    "rotulo": "1990s–2000s · POSTURA LIBERAL · IGUALDAD DE OPORTUNIDADES",
+    "caracteres": 57,
+    "segundos": 2.8,
+    "cps": 20.4
+   }
+  ],
+  "planos": 84,
+  "palabras": 1205,
+  "duracion_s": 485.7,
+  "duracion": "8:05.7",
+  "cola_tema_s": 5.0,
+  "duracion_en_pantalla": "8:10.7",
+  "camara_quieta_pct": 80.6,
+  "curva_intensidad": [
+   4,
+   2,
+   2,
+   3,
+   3,
+   4,
+   2,
+   5,
+   3,
+   4,
+   1
+  ],
+  "silencio": [
+   {
+    "plano": "7.9",
+    "empieza": "5:50.1",
+    "dura_s": 2.0
+   }
+  ],
+  "bocetos_a_generar": 22,
+  "bocetos": [
+   "5.4",
+   "5.5",
+   "5.6",
+   "6.1",
+   "6.11",
+   "7.3",
+   "7.8",
+   "7.9",
+   "7.10",
+   "7.11",
+   "7.12",
+   "7.14",
+   "8.1",
+   "8.2",
+   "8.3",
+   "8.4",
+   "8.6",
+   "8.7",
+   "8.8",
+   "8.9",
+   "8.10",
+   "9.3"
+  ],
+  "planos_que_existen": 60,
+  "planos_con_boceto_de_otro": [
+   "7.13",
+   "8.5"
+  ],
+  "trios_de_duracion_pareja": [],
+  "planos_fuera_de_2_a_12_s": [],
+  "plano_mas_largo_por_escena": {
+   "ESC 0": "0.1",
+   "ESC 1": "1.5",
+   "ESC 2": "2.3",
+   "ESC 3": "3.6",
+   "ESC 4": "4.1",
+   "ESC 5": "5.9",
+   "ESC 6": "6.2",
+   "ESC 7": "7.9",
+   "ESC 8": "8.10",
+   "ESC 9": "9.2",
+   "ESC 10": "10.1"
+  }
+ },
+ "escenas": [
+  {
+   "s": "ESC 0",
+   "titulo": "El gancho",
+   "inicio": "0:00.0",
+   "dur_s": 27.6,
+   "espacio": "El gráfico: papel oscuro, cifras y tajadas, sin mesa (la mesa aparece con el libro)",
+   "cambia": "De «la corrupción son casos sueltos» a «es un sistema con una cifra, y alguien la calculó».",
+   "intensidad": 4,
+   "entrada": "Negro; con «Desde mil ochocientos veinte» aparece la barra de la producción (Gancho · beat anio).",
+   "salida": "La música se apaga sobre el libro; corte L: el papel de la ESC 1 suena 12 cuadros antes de su imagen.",
+   "musica": "A · Tajadas (`s00-tajadas.mp3`, Suno, generada por Gerson el 2026-11-10) · presente (pulso) → se apaga sobre el libro. Hay que recortarla de nuevo a los beats de la voz v4.",
+   "planos": [
+    {
+     "id": "0.1",
+     "inicio": "0:00.0",
+     "voz": "Desde mil ochocientos veinte, la corrupción le costó al Perú, en promedio, entre el tres y el cuatro por ciento de todo lo que producía. [PAUSA 1s]",
+     "palabras": 25,
+     "pausa_s": 1.0,
+     "dur_s": 8.81,
+     "verbo": "presentar",
+     "idea": "Cada año, la producción del país pierde una tajada de 3 a 4 %.",
+     "composicion": "Centro: la barra de la producción en cien partes, ancha, en el tercio medio. El contador de años arriba a la derecha, chico. La tajada roja es el foco; el resto de la barra, papel apagado.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Desde",
+       "t": "1820 → 2000",
+       "soporte": "contador",
+       "lectura_cps": 1.2
+      },
+      {
+       "en_s": 4.4,
+       "cue": "tres y el cuatro",
+       "t": "PROMEDIO 1820–2000 · ESTIMADOS PRELIMINARES",
+       "soporte": "tira de cartón",
+       "lectura_cps": 9.8
+      },
+      {
+       "en_s": 4.4,
+       "cue": "tres y el cuatro",
+       "t": "3–4 % · LO QUE PRODUCE EL PAÍS (PBI), CADA AÑO",
+       "soporte": "cifra y rótulo de la barra",
+       "lectura_cps": 10.4,
+       "ya_en_remotion": true,
+       "lineas": [
+        "3–4 %",
+        "LO QUE PRODUCE EL PAÍS (PBI), CADA AÑO"
+       ],
+       "nota": "Ya lo dibuja Gancho (props.pbi en escenas.json); faltaba en el storyboard. Al entrar, el contador 1820 → 2000 se atenúa."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El contador corre natural. La tajada se tiñe (3 % lleno, el cuarto rayado) y desde ahí cae una por década, tenso, y se apila abajo: lo que cae acelera.",
+     "efecto": "Rojo de culpa en la tajada. Nada más se mueve.",
+     "sonido": "Pista A: un pulso grave por cada tajada que cae.",
+     "piezas": [
+      "Gancho (anios, pbi)",
+      "Barra",
+      "Odometro"
+     ],
+     "existe": "Gancho · beats anio, rojo"
+    },
+    {
+     "id": "0.2",
+     "inicio": "0:08.8",
+     "voz": "Y le costó, en promedio, el equivalente a tres o cuatro de cada diez soles que gastaba el Estado. [PAUSA 1,2s]",
+     "palabras": 19,
+     "pausa_s": 1.2,
+     "dur_s": 7.14,
+     "verbo": "comparar",
+     "idea": "Del gasto del Estado, se iban tres o cuatro de cada diez soles.",
+     "composicion": "La pila de tajadas baja al tercio inferior y queda atenuada. En el tercio medio, diez monedas en fila: foco en las tres que caen y en la cuarta, inclinada.",
+     "pantalla": [
+      {
+       "en_s": 4.1,
+       "cue": "diez soles",
+       "t": "30–40 %",
+       "soporte": "cifra",
+       "lectura_cps": 2.3
+      },
+      {
+       "en_s": 0.0,
+       "cue": "Y le costó",
+       "t": "COSTO ESTIMADO: LO QUE NO LLEGÓ A SU FIN PÚBLICO (DESVÍOS E INVERSIÓN PERDIDA)",
+       "soporte": "tira de cartón",
+       "lectura_cps": 10.9
+      },
+      {
+       "en_s": 4.1,
+       "cue": "diez soles",
+       "t": "PRESUPUESTO DEL ESTADO",
+       "soporte": "rótulo de las monedas",
+       "lectura_cps": 7.2,
+       "ya_en_remotion": true,
+       "nota": "Ya lo dibuja Gancho (props.monedas.rotulo); va con la cifra 30–40 %. Dice de qué es el porcentaje."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Caen tres monedas (tenso, con impacto de metal: rebotan sin deformarse); la cuarta se inclina y queda punteada, porque es la duda del rango.",
+     "efecto": "La cuarta moneda, punteada: el rango se ve como duda.",
+     "sonido": "Pista A: notas que bajan con cada moneda.",
+     "piezas": [
+      "Gancho (monedas)"
+     ],
+     "existe": "Gancho · beats soles, caen, cuatro"
+    },
+    {
+     "id": "0.3",
+     "inicio": "0:15.9",
+     "voz": "No son casos sueltos: es el sistema, y viene desde la colonia. [PAUSA 1,2s]",
+     "palabras": 12,
+     "pausa_s": 1.2,
+     "dur_s": 4.95,
+     "verbo": "revelar",
+     "idea": "Los casos sueltos son una sola franja que viene de la colonia.",
+     "composicion": "Una regla de 1680 a 2000 cruza el cuadro en el tercio medio. Puntos rojos sueltos encima. Con «el sistema» se vuelven una franja; la cita textual abajo, chica.",
+     "pantalla": [
+      {
+       "en_s": 0.9,
+       "cue": "sueltos",
+       "t": "1680 · 2000",
+       "soporte": "regla",
+       "lectura_cps": 2.7
+      },
+      {
+       "en_s": 0.0,
+       "cue": "No son",
+       "t": "«un fenómeno sistémico, no un acontecimiento anecdótico o periódico» · p. 531",
+       "soporte": "cita",
+       "lectura_cps": 15.6
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los puntos se unen en una franja, pesado; con «desde la colonia» la franja se alarga hacia la izquierda.",
+     "efecto": "Rojo de culpa en los puntos y la franja.",
+     "sonido": "Pista A: entra el acorde grave con «el sistema» y crece hacia la colonia.",
+     "piezas": [
+      "Gancho (regla, cita)",
+      "LineaDeTiempo"
+     ],
+     "existe": "Gancho · beats sueltos, sistema, colonia"
+    },
+    {
+     "id": "0.4",
+     "inicio": "0:20.9",
+     "voz": "Lo calculó un historiador limeño. [PAUSA 0,8s]",
+     "palabras": 5,
+     "pausa_s": 0.8,
+     "dur_s": 2.36,
+     "verbo": "presentar",
+     "idea": "Las dos cifras tienen un autor.",
+     "composicion": "Centro: una ficha a máquina con las dos cifras. Lo anterior se apaga detrás.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Lo calculó",
+       "t": "3–4 % DEL PBI · 30–40 % DEL GASTO",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 14.0
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha se escribe letra por letra (ligero).",
+     "efecto": "Cuadrito rojo de la ficha (gramática de la serie).",
+     "sonido": "Una nota sola en «lo calculó»; tecleo.",
+     "piezas": [
+      "Gancho (ficha)",
+      "Ficha",
+      "MaquinaDeEscribir"
+     ],
+     "existe": "Gancho · beat calculo"
+    },
+    {
+     "id": "0.5",
+     "inicio": "0:23.3",
+     "voz": "Y no llegó a ver su libro en español. [PAUSA 1,5s]",
+     "palabras": 9,
+     "pausa_s": 1.5,
+     "dur_s": 4.31,
+     "verbo": "respirar",
+     "idea": "El libro quedó solo: el hombre no lo vio salir.",
+     "composicion": "Centro: el libro cerrado, de frente, con su portada tipográfica. Penumbra alrededor; un solo foco de luz sobre la portada.",
+     "pantalla": [
+      {
+       "en_s": 1.6,
+       "cue": "su libro",
+       "t": "HISTORIA DE LA CORRUPCIÓN EN EL PERÚ · 2013",
+       "soporte": "portada",
+       "lectura_cps": 15.9
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha sale rápido; el libro entra lento (solemne). La luz baja.",
+     "efecto": "Viñeta que se cierra sobre el libro.",
+     "sonido": "El acorde de A se apaga hasta quedar sin música; la ESC 1 entra solo con papel.",
+     "piezas": [
+      "Gancho (libro)",
+      "PortadaLibro",
+      "Luz"
+     ],
+     "existe": "Gancho · beat libro"
+    }
+   ]
+  },
+  {
+   "s": "ESC 1",
+   "titulo": "Los días extra",
+   "inicio": "0:27.6",
+   "dur_s": 38.5,
+   "espacio": "El libro: las pruebas de imprenta sobre la mesa del historiador",
+   "cambia": "De una cifra sin dueño a un hombre que corrige su libro contra el tiempo.",
+   "intensidad": 2,
+   "entrada": "Corte L: papel antes que imagen; las pruebas ya están sobre la mesa cuando entra la ficha.",
+   "salida": "Con «ese hombre» entra la pista B, que sigue sin corte en la ESC 2.",
+   "musica": "Sin música (ausente) hasta 1.7. B · El hombre (`s01-el-hombre.mp3`, Suno, generada) entra en «Estos videos…» y cruza a la ESC 2.",
+   "planos": [
+    {
+     "id": "1.1",
+     "inicio": "0:27.6",
+     "voz": "Nueva York. Ese historiador revisa con minuciosidad las pruebas de imprenta. Es la traducción al español de su último libro. [PAUSA 1s]",
+     "palabras": 20,
+     "pausa_s": 1.0,
+     "dur_s": 7.25,
+     "verbo": "situar",
+     "idea": "Dónde y qué: Nueva York, las pruebas de su último libro.",
+     "composicion": "Cenital de la mesa. Las pruebas ocupan el centro y el tercio derecho; la ficha NUEVA YORK · 2012 arriba a la izquierda, grande y encendida, a la vista mientras el papel se mueve.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Nueva York",
+       "t": "NUEVA YORK · 2012",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 2.3
+      },
+      {
+       "en_s": 2.5,
+       "cue": "pruebas de imprenta",
+       "t": "PRUEBAS DE IMPRENTA · VERSIÓN EN ESPAÑOL",
+       "soporte": "tira de cartón",
+       "lectura_cps": 8.4,
+       "nuevo": true,
+       "agregar_en": "PruebasDeImprenta · beats ficha, correcciones",
+       "nota": "Concepto nuevo (pruebas de imprenta) y qué libro es. La ficha NUEVA YORK · 2012 ya se leyó y se queda encendida, como pide el guion."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha entra solemne. Sobre la prueba de arriba se dibujan correcciones rojas (tachón, flecha, «ok»), ligero.",
+     "efecto": "Rojo de corrector en las correcciones.",
+     "sonido": "Sin música. Papel, un lápiz; ambiente de cuarto.",
+     "piezas": [
+      "PruebasDeImprenta (ficha, ficha_destacada)",
+      "TrazoRojo",
+      "fondo-mesa-historiador.png (galería del 0·3)"
+     ],
+     "existe": "PruebasDeImprenta · beats ficha, correcciones"
+    },
+    {
+     "id": "1.2",
+     "inicio": "0:34.8",
+     "voz": "No le queda mucho tiempo, y lo sabe. [PAUSA 1,5s]",
+     "palabras": 8,
+     "pausa_s": 1.5,
+     "dur_s": 4.0,
+     "verbo": "respirar",
+     "idea": "El tiempo se acaba, y él lo sabe.",
+     "composicion": "El mismo cuadro: las correcciones ya están. Nada nuevo entra; el lápiz se detiene en el borde derecho.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Nada se mueve: la quietud es la frase.",
+     "efecto": "Ninguno.",
+     "sonido": "Solo el cuarto; el lápiz se detiene.",
+     "piezas": [
+      "PruebasDeImprenta"
+     ],
+     "existe": "PruebasDeImprenta · entre correcciones y cita"
+    },
+    {
+     "id": "1.3",
+     "inicio": "0:38.8",
+     "voz": "En los agradecimientos, les da las gracias a sus médicos por alargar estos días, para poder completar la tarea. [PAUSA 1s]",
+     "palabras": 19,
+     "pausa_s": 1.0,
+     "dur_s": 6.94,
+     "verbo": "probar",
+     "idea": "Él mismo lo escribió: pidió días para terminar.",
+     "composicion": "La hoja de agradecimientos llena dos tercios del cuadro; la frase textual en el tercio medio, compuesta como texto de libro. Foco: «alargar estos días».",
+     "pantalla": [
+      {
+       "en_s": 0.6,
+       "cue": "agradecimientos",
+       "t": "«A mis médicos del hospital Memorial Sloan-Kettering les agradezco inmensamente el alargar estos días para poder completar la tarea.»",
+       "soporte": "cita de libro",
+       "sigue": 1,
+       "lectura_cps": 12.1
+      }
+     ],
+     "camara": {
+      "tipo": "acercamiento",
+      "motivo": "La voz dice «agradecimientos»: vamos a leer lo que él escribió (1 → 1,08, solemne)."
+     },
+     "movimiento": "La cámara entra despacio; la página quieta. El subrayado rojo corre bajo «alargar estos días», ligero, cuando la cámara ya frenó.",
+     "efecto": "Rojo de corrector en el subrayado.",
+     "sonido": "Papel; el trazo del lápiz rojo.",
+     "piezas": [
+      "PruebasDeImprenta (cita)",
+      "TrazoRojo"
+     ],
+     "existe": "PruebasDeImprenta · beats cita, subrayado"
+    },
+    {
+     "id": "1.4",
+     "inicio": "0:45.8",
+     "voz": "Unas líneas más abajo celebra el nacimiento de su hijo. [PAUSA 1,5s]",
+     "palabras": 10,
+     "pausa_s": 1.5,
+     "dur_s": 4.62,
+     "verbo": "respirar",
+     "idea": "En la misma página, una vida que empieza.",
+     "composicion": "Unas líneas más abajo de la cita; la página llena el cuadro. Sin nombre ni cita del hijo (revisión del 30 de octubre).",
+     "pantalla": [],
+     "camara": {
+      "tipo": "paneo",
+      "motivo": "«Unas líneas más abajo»: la cámara baja por la página, natural."
+     },
+     "movimiento": "Solo la cámara baja; la página no se mueve.",
+     "efecto": "Ninguno.",
+     "sonido": "Cuarto.",
+     "piezas": [
+      "PruebasDeImprenta"
+     ],
+     "existe": "PruebasDeImprenta · beat abajo"
+    },
+    {
+     "id": "1.5",
+     "inicio": "0:50.4",
+     "voz": "Murió en enero de dos mil trece. [PAUSA 6s: una cruz sobre negro; la fecha; 2,5 s quietos; recién después el punto rojo y la cámara recorre los meses]",
+     "palabras": 7,
+     "pausa_s": 5.2,
+     "reparto": "De la pausa de 6 s, 5,2 s van aquí (la cruz, la fecha y 2,5 s quietos: es el plano de más peso de la escena) y 0,8 s en 1.6, donde el punto rojo aparece y la cámara recorre los meses mientras la voz dice «El libro salió en mayo».",
+     "dur_s": 7.39,
+     "verbo": "revelar",
+     "idea": "La muerte, con su tiempo.",
+     "composicion": "Negro. Centro: una cruz pequeña; debajo, la fecha. Nada más en el cuadro.",
+     "pantalla": [
+      {
+       "en_s": 0.6,
+       "cue": "enero",
+       "t": "2 DE ENERO DE 2013",
+       "soporte": "fecha",
+       "lectura_cps": 2.7
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La frase se completa; la cruz aparece natural; 2,5 s donde nada se mueve.",
+     "efecto": "Ninguno: la muerte no es un efecto (DIRECCION §2.8).",
+     "sonido": "Silencio deliberado de música entre la fecha y la línea (audio.silencio de hoy); queda el cuarto, muy bajo.",
+     "piezas": [
+      "PruebasDeImprenta (cruz)"
+     ],
+     "existe": "PruebasDeImprenta · beats muerte, fecha"
+    },
+    {
+     "id": "1.6",
+     "inicio": "0:57.8",
+     "voz": "El libro salió en mayo. [PAUSA 1s]",
+     "palabras": 5,
+     "pausa_s": 1.8,
+     "reparto": "Lleva 0,8 s de la pausa de 6 s de 1.5 (aparece el punto rojo y arranca el viaje) más su propia pausa de 1 s; la cámara llega a MAYO con la palabra.",
+     "dur_s": 3.36,
+     "verbo": "recorrer",
+     "idea": "Entre la muerte y el libro hay cinco meses.",
+     "composicion": "La línea de enero a mayo cruza el tercio medio. Punto rojo a la izquierda; MAYO 2013 a la derecha, como destino que brilla. En febrero, una marca chica.",
+     "pantalla": [
+      {
+       "en_s": 0.8,
+       "cue": "El libro",
+       "t": "PRÓLOGO · RÍO DE JANEIRO (febrero)",
+       "soporte": "marca de línea",
+       "lectura_cps": 13.3
+      },
+      {
+       "en_s": 2.0,
+       "cue": "mayo",
+       "t": "MAYO 2013 · PRIMERA EDICIÓN",
+       "soporte": "ficha a máquina",
+       "sigue": 1,
+       "lectura_cps": 4.3
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "El paso de los meses: de enero a mayo, arranca despacio, viaja y frena (pesado)."
+     },
+     "movimiento": "Solo la cámara; los meses se encienden al pasar con un tic.",
+     "efecto": "Rojo del punto: la pérdida, apagado.",
+     "sonido": "Un tic por mes; papel al llegar.",
+     "piezas": [
+      "PruebasDeImprenta (linea)",
+      "LineaDeTiempo"
+     ],
+     "existe": "PruebasDeImprenta · beats linea, recorre, mayo"
+    },
+    {
+     "id": "1.7",
+     "inicio": "1:01.1",
+     "voz": "Estos videos son sobre ese hombre, y sobre lo que encontró. [PAUSA 1,5s]",
+     "palabras": 11,
+     "pausa_s": 1.5,
+     "dur_s": 4.94,
+     "verbo": "juntar",
+     "idea": "Las dos puntas de la línea son el tema de la serie.",
+     "composicion": "Línea entera a la vista: el punto a la izquierda, el libro a la derecha, los dos en los tercios.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "apertura",
+      "motivo": "«Ese hombre» y «lo que encontró» son las dos puntas de la línea: se abre hasta verla entera (solemne)."
+     },
+     "movimiento": "La cámara se abre; después, el punto late con «ese hombre» y el libro brilla con «lo que encontró» (cámara ya quieta).",
+     "efecto": "Brillo ocre en el libro.",
+     "sonido": "Entra la pista B, baja, con «ese hombre».",
+     "piezas": [
+      "PruebasDeImprenta (final)"
+     ],
+     "existe": "PruebasDeImprenta · beats final, hombre, encontro"
+    }
+   ]
+  },
+  {
+   "s": "ESC 2",
+   "titulo": "Inagotable",
+   "inicio": "1:06.1",
+   "dur_s": 26.6,
+   "espacio": "Papel → piscina → papel (la excepción de color azul ya declarada)",
+   "cambia": "De un desconocido a alguien con una disciplina que va a llevar a los archivos.",
+   "intensidad": 2,
+   "entrada": "La pista B sigue de la ESC 1; el nombre se escribe sobre papel.",
+   "salida": "«Inagotable» queda bajo la ficha de Cueto; corte J al sello de la ESC 3.",
+   "musica": "B · El hombre (`s02-el-hombre.mp3`, Suno, generada) · presente; sola en la pausa de «inagotable».",
+   "planos": [
+    {
+     "id": "2.1",
+     "inicio": "1:06.1",
+     "voz": "Se llamaba Alfonso Quiroz Norris. Nació en Lima, en mil novecientos cincuenta y seis. [PAUSA 0,8s]",
+     "palabras": 14,
+     "pausa_s": 0.8,
+     "dur_s": 5.17,
+     "verbo": "presentar",
+     "idea": "Un nombre, una ciudad, un año.",
+     "composicion": "Nombre y años al centro, sobre papel. Con «Lima», el mapa del Perú ocupa el cuadro y Lima queda en el tercio izquierdo con su ficha a la derecha. Sin cara de Quiroz.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Se llamaba",
+       "t": "ALFONSO W. QUIROZ NORRIS · 1956 — 2013",
+       "soporte": "rótulo de papel",
+       "lectura_cps": 7.4
+      },
+      {
+       "en_s": 1.6,
+       "cue": "Nació",
+       "t": "LIMA · 1956 · ≈ 1,4 MILLONES DE HABITANTES (ESTIMADO)",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 14.8
+      }
+     ],
+     "camara": {
+      "tipo": "acercamiento",
+      "motivo": "La fecha necesita un lugar: del país a la ciudad (EN OBSERVACIÓN, opción del director)."
+     },
+     "movimiento": "El nombre entra solemne; la cámara baja de país a ciudad, pesado, con el nombre ya quieto.",
+     "efecto": "Ninguno.",
+     "sonido": "La pista B entra baja con el nombre; cuarto.",
+     "piezas": [
+      "Presentacion (nombre, anios, lugar)",
+      "MapaLugar",
+      "tanda06-lima.json (VectorCraft)"
+     ],
+     "existe": "Presentacion · beats nombre, lugar"
+    },
+    {
+     "id": "2.2",
+     "inicio": "1:11.2",
+     "voz": "De chico fue nadador de competencia: representó al Perú en las categorías infantil y juvenil. [PAUSA 1s]",
+     "palabras": 15,
+     "pausa_s": 1.0,
+     "dur_s": 5.69,
+     "verbo": "presentar",
+     "idea": "Antes del archivo, la piscina.",
+     "composicion": "El agua azul cubre la página entera; los carriles corren en horizontal, de izquierda a derecha, con aire a la derecha.",
+     "pantalla": [
+      {
+       "en_s": 0.9,
+       "cue": "nadador",
+       "t": "NATACIÓN · PERÚ · INFANTIL Y JUVENIL",
+       "soporte": "tira de cartón",
+       "lectura_cps": 7.5,
+       "nuevo": true,
+       "agregar_en": "Presentacion · beat piscina",
+       "nota": "Sobre el agua azul, en caja negra al 50 %. Prólogo, p. 15."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los carriles avanzan, natural; el agua tiembla (procedural, con semilla).",
+     "efecto": "Azul de piscina (excepción de paleta declarada).",
+     "sonido": "Ambiente de agua; B en arpegios que corren.",
+     "piezas": [
+      "Presentacion (agua)",
+      "Piscina",
+      "tanda04-piscina.json"
+     ],
+     "existe": "Presentacion · beat piscina"
+    },
+    {
+     "id": "2.3",
+     "inicio": "1:16.9",
+     "voz": "El prólogo de su último libro lo escribió Marcos Cueto, historiador y amigo suyo desde los quince años. [PAUSA 0,5s]",
+     "palabras": 18,
+     "pausa_s": 0.5,
+     "dur_s": 6.12,
+     "verbo": "presentar",
+     "idea": "Quien lo cuenta: su amigo, en el prólogo.",
+     "composicion": "La piscina sigue de fondo, atenuada. La ficha de Cueto en el tercio superior izquierdo. Sin cara ni medallón con rostro.",
+     "pantalla": [
+      {
+       "en_s": 2.5,
+       "cue": "Marcos Cueto",
+       "t": "MARCOS CUETO · PRÓLOGO, PP. 15–29",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 9.1
+      },
+      {
+       "en_s": 3.1,
+       "cue": "historiador",
+       "t": "HISTORIADOR · AMIGO DESDE LOS 15 AÑOS",
+       "soporte": "ficha a máquina (segunda línea de la de Cueto)",
+       "sigue_en": "2.4",
+       "lectura_cps": 4.8,
+       "nuevo": true,
+       "agregar_en": "Presentacion · beat ficha",
+       "nota": "Se teclea bajo MARCOS CUETO · PRÓLOGO, PP. 15–29; es el cargo que la voz dice. La p. 15 dice «desde poco antes que cumpliéramos 16 años»: la voz redondea a quince. Las dos líneas suman 70 caracteres: la ficha sigue en 2.4, que no tiene rótulos. Vuelve con la ficha en 8.10."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha se escribe (ligero); el agua sigue debajo, más lenta.",
+     "efecto": "Cuadrito rojo de la ficha.",
+     "sonido": "Tecleo breve sobre B.",
+     "piezas": [
+      "Presentacion (ficha)",
+      "Ficha"
+     ],
+     "existe": "Presentacion · beat ficha"
+    },
+    {
+     "id": "2.4",
+     "inicio": "1:23.0",
+     "voz": "Cuenta que esa disciplina de la piscina la llevó después a los archivos. [PAUSA 0,6s]",
+     "palabras": 13,
+     "pausa_s": 0.6,
+     "dur_s": 4.66,
+     "verbo": "transformar",
+     "idea": "Los carriles se vuelven renglones contables.",
+     "composicion": "Los carriles, al centro, se frenan y se secan en renglones de un libro de contabilidad; la ficha de Cueto queda arriba.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los carriles se frenan (pesado: lo que se detiene tiene masa) y se vuelven renglones.",
+     "efecto": "El azul se seca a papel.",
+     "sonido": "El agua se va; vuelve el cuarto. B hace su break.",
+     "piezas": [
+      "Presentacion (frenar, renglon)",
+      "Renglones"
+     ],
+     "existe": "Presentacion · beats frenar, renglon"
+    },
+    {
+     "id": "2.5",
+     "inicio": "1:27.7",
+     "voz": "Y lo resume en una sola palabra: [PAUSA 0,5s] inagotable. [PAUSA 2s]",
+     "palabras": 8,
+     "pausa_s": 2.5,
+     "dur_s": 5.0,
+     "verbo": "respirar",
+     "idea": "Una sola palabra para un hombre.",
+     "composicion": "Bajo la ficha de Cueto, en el tercio medio izquierdo, la cita en cursiva. Los renglones, quietos, a la derecha.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Y lo resume",
+       "t": "«encarnó como nadie un adjetivo: inagotable» · p. 15",
+       "soporte": "cita bajo la ficha",
+       "lectura_cps": 10.4,
+       "nota": "«encarnó como nadie un adjetivo:» entra con «Y lo resume»; «inagotable» se completa con la voz."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La cita aparece natural y todo se queda quieto los 2 s.",
+     "efecto": "Ninguno (no es la palabra del episodio: no va a pantalla completa).",
+     "sonido": "B sola en la pausa.",
+     "piezas": [
+      "Presentacion (palabra, palabra_como)"
+     ],
+     "existe": "Presentacion · beat palabra"
+    }
+   ]
+  },
+  {
+   "s": "ESC 3",
+   "titulo": "Y en contra de él",
+   "inicio": "1:32.7",
+   "dur_s": 36.8,
+   "espacio": "El muro: afiches de los setenta sobre una pared de la ciudad",
+   "cambia": "De «un estudiante brillante» a «un estudiante contra el régimen, con una pregunta que no sabe contestar».",
+   "intensidad": 3,
+   "entrada": "Corte J: el golpe del sello suena antes que su imagen.",
+   "salida": "La nota que no resuelve queda sobre el afiche despegado; corte a la clase de la ESC 4.",
+   "musica": "D · Un país nuevo (`s03-pais-nuevo.mp3`, Suno, generada) · presente → en suspenso con el despegue. Recortar a la voz v4.",
+   "planos": [
+    {
+     "id": "3.1",
+     "inicio": "1:32.7",
+     "voz": "En mil novecientos setenta y cuatro entra a la Universidad Católica, entre los primeros puestos del examen de admisión. [PAUSA 0,6s]",
+     "palabras": 19,
+     "pausa_s": 0.6,
+     "dur_s": 6.54,
+     "verbo": "situar",
+     "idea": "1974: entra a la Católica, entre los primeros.",
+     "composicion": "El muro vacío llena el cuadro. El sello cae en el tercio superior izquierdo.",
+     "pantalla": [
+      {
+       "en_s": 0.9,
+       "cue": "setenta y cuatro",
+       "t": "PUCP · 1974",
+       "soporte": "sello",
+       "lectura_cps": 2.0
+      },
+      {
+       "en_s": 5.0,
+       "cue": "examen de admisión",
+       "t": "ADMISIÓN · 1974",
+       "soporte": "sello",
+       "lectura_cps": 9.7,
+       "ya_en_remotion": true,
+       "nota": "Ya está en TiempoLargo (escenas.json), junto al sello PUCP · 1974."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El sello cae (tenso), golpea y rebota una vez; visto de frente: se pasa apenas de tamaño y vuelve.",
+     "efecto": "Polvo del sello (acción secundaria).",
+     "sonido": "Golpe de sello; ambiente de ciudad; entra D.",
+     "piezas": [
+      "TiempoLargo parte 1 (sello)",
+      "Sello"
+     ],
+     "existe": "TiempoLargo · beats sello, primeros"
+    },
+    {
+     "id": "3.2",
+     "inicio": "1:39.2",
+     "voz": "Entra en pleno gobierno militar. [PAUSA 0,8s]",
+     "palabras": 5,
+     "pausa_s": 0.8,
+     "dur_s": 2.36,
+     "verbo": "situar",
+     "idea": "El país que lo recibe: un gobierno militar.",
+     "composicion": "El sello queda arriba a la izquierda; la ficha de época entra en el tercio inferior derecho.",
+     "pantalla": [
+      {
+       "en_s": 0.9,
+       "cue": "gobierno militar",
+       "t": "GOBIERNO MILITAR DE VELASCO · 1968–1975",
+       "soporte": "ficha a máquina",
+       "sigue": 1,
+       "lectura_cps": 9.2
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha se escribe, ligero.",
+     "efecto": "Cuadrito rojo de la ficha.",
+     "sonido": "Tecleo corto sobre D.",
+     "piezas": [
+      "TiempoLargo (ficha_epoca)",
+      "Ficha"
+     ],
+     "existe": "TiempoLargo · ficha_epoca"
+    },
+    {
+     "id": "3.3",
+     "inicio": "1:41.6",
+     "voz": "Y en contra de él. [PAUSA 1,2s]",
+     "palabras": 5,
+     "pausa_s": 1.2,
+     "dur_s": 2.76,
+     "verbo": "respirar",
+     "idea": "Su postura, dicha en cinco palabras.",
+     "composicion": "Nada nuevo: el sello y la ficha, quietos. El muro vacío alrededor es el hueco.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Nada entra; el sello se queda quieto un segundo. La frase corta necesita el hueco.",
+     "efecto": "Ninguno.",
+     "sonido": "D baja un instante.",
+     "piezas": [
+      "TiempoLargo"
+     ],
+     "existe": "TiempoLargo · entre primeros y afiches"
+    },
+    {
+     "id": "3.4",
+     "inicio": "1:44.4",
+     "voz": "El régimen de Velasco anunciaba un país nuevo: reforma agraria, empresas extranjeras nacionalizadas, el fin del pasado oligárquico. [PAUSA 0,8s]",
+     "palabras": 18,
+     "pausa_s": 0.8,
+     "dur_s": 6.42,
+     "verbo": "presentar",
+     "idea": "Lo que el régimen prometía, pegado en la pared.",
+     "composicion": "Tres afiches se pegan de izquierda a derecha en el tercio medio, cada uno con su palabra. Tipografía genérica, no afiches reales.",
+     "pantalla": [
+      {
+       "en_s": 2.5,
+       "cue": "reforma agraria",
+       "t": "REFORMA AGRARIA",
+       "soporte": "afiche",
+       "lectura_cps": 3.8
+      },
+      {
+       "en_s": 3.8,
+       "cue": "nacionalizadas",
+       "t": "NACIONALIZACIÓN",
+       "soporte": "afiche",
+       "lectura_cps": 5.7
+      },
+      {
+       "en_s": 1.9,
+       "cue": "país nuevo",
+       "t": "UN PAÍS NUEVO",
+       "soporte": "afiche",
+       "lectura_cps": 2.9
+      },
+      {
+       "en_s": 5.3,
+       "cue": "oligárquico",
+       "t": "FIN DEL PASADO OLIGÁRQUICO",
+       "soporte": "afiche",
+       "sigue_en": "3.5",
+       "lectura_cps": 3.7,
+       "nuevo": true,
+       "agregar_en": "TiempoLargo · beats afiches, afiche1–3",
+       "nota": "Cuarto afiche, con su palabra, como los otros tres (excepción texto-repite-voz). Entra a 1,1 s del final: pide que el acercamiento de 3.5 empiece 0,5 s después del corte, con el afiche todavía en cuadro. Prólogo, p. 16 («pasado oligárquico»)."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Cada afiche se pega con su palabra, natural, con un asentamiento de papel (0,025).",
+     "efecto": "Excepción declarada `texto-repite-voz` (decisión de Gerson del 29 de noviembre): los afiches son objetos de época que se leen como imagen.",
+     "sonido": "El engrudo de cada afiche; D sube.",
+     "piezas": [
+      "TiempoLargo (titulares)",
+      "Afiche",
+      "panfletos-contenido-v2.json"
+     ],
+     "existe": "TiempoLargo · beats afiches, afiche1–3"
+    },
+    {
+     "id": "3.5",
+     "inicio": "1:50.8",
+     "voz": "Quiroz militó un tiempo en un pequeño partido trotskista que criticaba con dureza al régimen. [PAUSA 1,2s]",
+     "palabras": 15,
+     "pausa_s": 1.2,
+     "dur_s": 5.89,
+     "verbo": "probar",
+     "idea": "El volante dice de qué lado estaba.",
+     "composicion": "Sobre los afiches, en el tercio derecho, un volante chico. La cámara llega a él hasta que se lee; los afiches quedan fuera de foco.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Quiroz militó",
+       "t": "«Nunca apoyó al gobierno militar» · MARCOS CUETO, PRÓLOGO, P. 16",
+       "soporte": "volante",
+       "lectura_cps": 10.9,
+       "nota": "Propuesta: el cuerpo del volante (la cita textual de la p. 16, 129 caracteres) se ve en letra de volante pero no hace falta leerlo entero, porque la voz lo dice; legibles, el título y el pie. A 17 caracteres por segundo, el volante entero pide 10,8 s y el plano dura 5,9."
+      },
+      {
+       "en_s": 2.5,
+       "cue": "trotskista",
+       "t": "MILITANTE · PARTIDO TROTSKISTA",
+       "soporte": "tira de cartón",
+       "lectura_cps": 8.8,
+       "nuevo": true,
+       "agregar_en": "TiempoLargo · beats volante, leer",
+       "nota": "El cuerpo del volante no se lee entero (ver la nota del volante); el concepto queda escrito. Entra con la cámara ya quieta, sobre el volante. Es la misma forma del polo de 6.10 (MILITANTE TROTSKISTA)."
+      }
+     ],
+     "camara": {
+      "tipo": "acercamiento",
+      "motivo": "El papel dice algo y hay que leerlo (§2.9): se acerca al volante, natural."
+     },
+     "movimiento": "El volante entra antes; la cámara se mueve con el volante ya quieto.",
+     "efecto": "Ninguno.",
+     "sonido": "Papel; D en su segunda estrofa.",
+     "piezas": [
+      "TiempoLargo (volante)"
+     ],
+     "existe": "TiempoLargo · beats volante, leer"
+    },
+    {
+     "id": "3.6",
+     "inicio": "1:56.7",
+     "voz": "Para un estudiante de esa época, la historia no era un curso más: era la manera de responder una pregunta. [PAUSA 0,6s]",
+     "palabras": 20,
+     "pausa_s": 0.6,
+     "dur_s": 6.85,
+     "verbo": "situar",
+     "idea": "De él a su generación.",
+     "composicion": "El muro entero otra vez: afiches y volante. El afiche nuevo, al centro, es el foco.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "apertura",
+      "motivo": "«Para un estudiante de esa época»: de él a su generación, vuelve a ver el muro entero."
+     },
+     "movimiento": "Solo la cámara, natural.",
+     "efecto": "Ninguno.",
+     "sonido": "D llega a su estribillo.",
+     "piezas": [
+      "TiempoLargo"
+     ],
+     "existe": "TiempoLargo · beat vuelve"
+    },
+    {
+     "id": "3.7",
+     "inicio": "2:03.5",
+     "voz": "¿El país estaba cambiando de verdad? ¿O repetía lo de siempre? [PAUSA 2,5s]",
+     "palabras": 11,
+     "pausa_s": 2.5,
+     "dur_s": 5.94,
+     "verbo": "preguntar",
+     "idea": "Debajo de la promesa nueva asoma otra vieja, igual de prometedora.",
+     "composicion": "Centro: la esquina del afiche nuevo se despega y debajo asoma uno más viejo. El resto del muro, quieto.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La esquina se despega, pesado, con «¿O repetía…?». Después, 2,5 s quietos: la pregunta queda en la pausa.",
+     "efecto": "Nadie lo dice: se ve.",
+     "sonido": "D se corta a un acorde suspendido que no resuelve.",
+     "piezas": [
+      "TiempoLargo (parte)",
+      "Afiche"
+     ],
+     "existe": "TiempoLargo · beat despegue"
+    }
+   ]
+  },
+  {
+   "s": "ESC 4",
+   "titulo": "Larga duración",
+   "inicio": "2:09.5",
+   "dur_s": 48.7,
+   "espacio": "El aula: la pizarra verde de tiza",
+   "cambia": "De «la historia es lo que pasa» a «la historia corre a tres velocidades, y lo lento es lo que persiste».",
+   "intensidad": 3,
+   "entrada": "Corte: de la pregunta en el muro a la pizarra; el sonido de la tiza entra antes.",
+   "salida": "Las tres capas a la vista, la de arriba todavía nerviosa; corte al libro de Denegri.",
+   "musica": "E · Tres velocidades por capas (`s04-tres-velocidades.mp3`, montada desde E1–E3, Suno, generada) · una capa por frase; solo el fondo en la palabra.",
+   "planos": [
+    {
+     "id": "4.1",
+     "inicio": "2:09.5",
+     "voz": "Casi con seguridad fue en un curso de Franklin Pease donde leyó por primera vez a Fernand Braudel, un historiador francés. [PAUSA 1s]",
+     "palabras": 21,
+     "pausa_s": 1.0,
+     "dur_s": 7.56,
+     "verbo": "situar",
+     "idea": "La clase donde conoce a Braudel.",
+     "composicion": "Pizarra verde de frente. El encabezado en tiza arriba a la izquierda; la ficha de Braudel abajo a la derecha. El centro, vacío: ahí van las capas.",
+     "pantalla": [
+      {
+       "en_s": 2.5,
+       "cue": "Franklin Pease",
+       "t": "Etnohistoria Andina · F. Pease",
+       "soporte": "tiza",
+       "lectura_cps": 5.9
+      },
+      {
+       "en_s": 5.3,
+       "cue": "Braudel",
+       "t": "F. BRAUDEL · LA LARGA DURACIÓN",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 13.3
+      },
+      {
+       "en_s": 2.5,
+       "cue": "Franklin Pease",
+       "t": "FRANKLIN PEASE · PROFESOR DE LA PUCP",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 7.1,
+       "nuevo": true,
+       "agregar_en": "TiempoLargo · beats clase, braudel",
+       "nota": "Nombre completo y papel: la tiza solo dice «F. Pease». Prólogo, p. 16: «en el curso de Etnohistoria Andina de Pease», en la PUCP. Con la ficha de Braudel (5,3 s) se atenúa."
+      },
+      {
+       "en_s": 5.9,
+       "cue": "historiador francés",
+       "t": "HISTORIADOR FRANCÉS · 1902–1985",
+       "soporte": "ficha a máquina (segunda línea de la de Braudel)",
+       "sigue_en": "4.2",
+       "lectura_cps": 5.4,
+       "nuevo": true,
+       "agregar_en": "TiempoLargo · beats clase, braudel",
+       "nota": "Cargo que dice la voz y los años, que no dice. Los años son de memoria, por confirmar (sin fuente en fuentes.md)."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tiza escribe, ligero.",
+     "efecto": "Excepción de paleta ya declarada (pizarra verde).",
+     "sonido": "Tiza; cuarto. E en su intro.",
+     "piezas": [
+      "TiempoLargo parte 2 (encabezado, ficha)",
+      "Pizarra",
+      "Tiza",
+      "larga-duracion-pizarra.json"
+     ],
+     "existe": "TiempoLargo · beats clase, braudel"
+    },
+    {
+     "id": "4.2",
+     "inicio": "2:17.0",
+     "voz": "Braudel decía que la historia no corre a una sola velocidad. [PAUSA 0,6s]",
+     "palabras": 11,
+     "pausa_s": 0.6,
+     "dur_s": 4.04,
+     "verbo": "plantear",
+     "idea": "La historia no tiene una sola velocidad.",
+     "composicion": "Tres marcos de capa vacíos, apilados en el centro de la pizarra.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los marcos se dibujan en tiza, natural.",
+     "efecto": "Ninguno.",
+     "sonido": "Tiza.",
+     "piezas": [
+      "CapasTiza"
+     ],
+     "existe": "TiempoLargo · beat capas"
+    },
+    {
+     "id": "4.3",
+     "inicio": "2:21.1",
+     "voz": "Arriba están los acontecimientos: los gobiernos, las guerras, las noticias. Cambian rápido, como las olas. [PAUSA 1s]",
+     "palabras": 15,
+     "pausa_s": 1.0,
+     "dur_s": 5.69,
+     "verbo": "presentar",
+     "idea": "Arriba, lo rápido.",
+     "composicion": "Solo brilla la capa de arriba (tercio superior): nombres de gobiernos que pasan rápido. Las otras dos, apagadas.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Arriba",
+       "t": "los acontecimientos",
+       "soporte": "tiza",
+       "lectura_cps": 3.3
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los nombres pasan nerviosos, ligero.",
+     "efecto": "Brillo de lo que se nombra (§2.2).",
+     "sonido": "E1: la capa rápida.",
+     "piezas": [
+      "CapasTiza (capa1)"
+     ],
+     "existe": "TiempoLargo · beat capa1"
+    },
+    {
+     "id": "4.4",
+     "inicio": "2:26.8",
+     "voz": "Más abajo están la economía y la sociedad, que cambian despacio. [PAUSA 1s]",
+     "palabras": 11,
+     "pausa_s": 1.0,
+     "dur_s": 4.44,
+     "verbo": "presentar",
+     "idea": "Al medio, lo lento.",
+     "composicion": "Brilla la capa del medio (tercio medio); la de arriba sigue moviéndose, atenuada.",
+     "pantalla": [
+      {
+       "en_s": 1.2,
+       "cue": "economía",
+       "t": "economía y sociedad",
+       "soporte": "tiza",
+       "lectura_cps": 5.9
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La capa se mueve despacio, natural.",
+     "efecto": "Brillo de lo que se nombra.",
+     "sonido": "E2: la capa lenta entra.",
+     "piezas": [
+      "CapasTiza (capa2)"
+     ],
+     "existe": "TiempoLargo · beat capa2"
+    },
+    {
+     "id": "4.5",
+     "inicio": "2:31.2",
+     "voz": "Y al fondo, la relación del hombre con su medio: la tierra, el clima. Casi no se mueve. [PAUSA 1,5s]",
+     "palabras": 18,
+     "pausa_s": 1.5,
+     "dur_s": 7.12,
+     "verbo": "presentar",
+     "idea": "Al fondo, lo que casi no se mueve.",
+     "composicion": "Brilla la capa del fondo (tercio inferior), en tizas de color: la tierra. En la pausa, la cámara baja hasta llenarse de esa capa.",
+     "pantalla": [
+      {
+       "en_s": 3.1,
+       "cue": "la tierra",
+       "t": "la tierra",
+       "soporte": "tiza",
+       "lectura_cps": 2.2
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "Ir a lo que dura: en la pausa de 1,5 s baja hasta el fondo y se queda (pesado)."
+     },
+     "movimiento": "La capa casi inmóvil, pesado; la cámara baja después, con la capa quieta.",
+     "efecto": "Tizas de color (excepción declarada).",
+     "sonido": "E3: el dron del fondo.",
+     "piezas": [
+      "CapasTiza (capa3)"
+     ],
+     "existe": "TiempoLargo · beats capa3, bajar"
+    },
+    {
+     "id": "4.6",
+     "inicio": "2:38.3",
+     "voz": "A esa historia lenta la llamó larga duración. [PAUSA 2s]",
+     "palabras": 8,
+     "pausa_s": 2.0,
+     "dur_s": 4.5,
+     "verbo": "nombrar",
+     "idea": "La palabra del episodio.",
+     "composicion": "Pantalla completa: «la larga duración» al centro, quieta. Debajo, más chico, la referencia.",
+     "pantalla": [
+      {
+       "en_s": 1.9,
+       "cue": "larga duración",
+       "t": "la larga duración",
+       "soporte": "palabra del episodio",
+       "lectura_cps": 6.5
+      },
+      {
+       "en_s": 1.9,
+       "cue": "larga duración",
+       "t": "la longue durée · F. Braudel, Annales, 1958",
+       "soporte": "nota",
+       "lectura_cps": 16.5,
+       "nota": "Propuesta: la referencia completa («Histoire et sciences sociales: la longue durée») queda en fuentes.md; entera, son 93 caracteres en 2,6 s."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La palabra entra solemne y se queda quieta los 2 s.",
+     "efecto": "Excepción reservada del episodio: la única palabra a pantalla completa (CLAUDE §1.3).",
+     "sonido": "Solo el dron del fondo.",
+     "piezas": [
+      "TiempoLargo (palabra, palabra_cita)"
+     ],
+     "existe": "TiempoLargo · beat palabra"
+    },
+    {
+     "id": "4.7",
+     "inicio": "2:42.8",
+     "voz": "Quiroz se quedó con eso: aprendió a apreciar lo que persiste, las estructuras de la economía. [PAUSA 1s]",
+     "palabras": 16,
+     "pausa_s": 1.0,
+     "dur_s": 6.0,
+     "verbo": "aplicar",
+     "idea": "La capa que va a estudiar es la del medio.",
+     "composicion": "Vuelven las tres capas; se enciende la del medio en ocre. En tiza, a la derecha, la nota.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Quiroz se quedó",
+       "t": "las estructuras de la economía y la larga duración",
+       "soporte": "tiza",
+       "sigue": 1,
+       "lectura_cps": 4.8
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La cámara ya subió en el corte; la capa del medio se enciende, natural.",
+     "efecto": "Ocre de lo que se logró.",
+     "sonido": "Vuelven las tres capas de E.",
+     "piezas": [
+      "TiempoLargo (realce, nota)"
+     ],
+     "existe": "TiempoLargo · beats subir, realce"
+    },
+    {
+     "id": "4.8",
+     "inicio": "2:48.8",
+     "voz": "Hay cosas que no cambian aunque cambien los gobiernos. [PAUSA 1,5s]",
+     "palabras": 9,
+     "pausa_s": 1.5,
+     "dur_s": 4.31,
+     "verbo": "concluir",
+     "idea": "El remate: lo que no cambia aunque cambien los gobiernos.",
+     "composicion": "El remate escrito y subrayado en el tercio inferior; las capas arriba.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Hay cosas",
+       "t": "Hay cosas que no cambian aunque cambien los gobiernos.",
+       "soporte": "tiza subrayada",
+       "lectura_cps": 12.5
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tiza escribe con peso (solemne) y subraya.",
+     "efecto": "Subrayado en tiza, no en rojo: no es culpa ni corrección.",
+     "sonido": "Tiza.",
+     "piezas": [
+      "TiempoLargo (remate)"
+     ],
+     "existe": "TiempoLargo · beat remate"
+    },
+    {
+     "id": "4.9",
+     "inicio": "2:53.1",
+     "voz": "Esa mirada larga es la de esta serie. [PAUSA 2,5s]",
+     "palabras": 8,
+     "pausa_s": 2.5,
+     "dur_s": 5.0,
+     "verbo": "respirar",
+     "idea": "Esta mirada es la de la serie: la imagen que vuelve en la ESC 7.",
+     "composicion": "La pizarra entera: las tres capas, la de arriba todavía nerviosa, y el remate. Nada nuevo.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Solo la capa de arriba sigue nerviosa: es lo que persiste contra lo que cambia.",
+     "efecto": "Ninguno.",
+     "sonido": "E en su outro; respiro.",
+     "piezas": [
+      "TiempoLargo"
+     ],
+     "existe": "TiempoLargo · después de remate"
+    }
+   ]
+  },
+  {
+   "s": "ESC 5",
+   "titulo": "El primer caso",
+   "inicio": "2:58.1",
+   "dur_s": 49.5,
+   "espacio": "El libro de Denegri → el lugar (las islas) → el mecanismo (el Estado y los vales)",
+   "cambia": "De «la élite derrochó la riqueza del guano» a «la deuda se infló a propósito, con funcionarios cómplices adentro del Estado».",
+   "intensidad": 4,
+   "entrada": "Sobre la mesa entra un libro cerrado; la ficha de Denegri.",
+   "salida": "La pregunta queda sobre la pila sellada; la pila se queda para el primer plano de la ESC 6 (sin corte).",
+   "musica": "G · La deuda (`s06-la-deuda.mp3`, Suno, generada) · tensión → el acorde sin resolver ~0,5 s después de la pregunta. La pista dura 36 s y la escena unos 51 s: hay que alargarla en el montaje (repetir la intro) [DEFINIR].",
+   "planos": [
+    {
+     "id": "5.1",
+     "inicio": "2:58.1",
+     "voz": "Fuera de la universidad lo marcó Félix Denegri Luna, un estudioso de la historia, dueño de una gran biblioteca en Lima. [PAUSA 0,8s]",
+     "palabras": 21,
+     "pausa_s": 0.8,
+     "dur_s": 7.36,
+     "verbo": "presentar",
+     "idea": "El hombre de la biblioteca que le cambió la mirada.",
+     "composicion": "Mesa del historiador. Un libro cerrado entra al centro; la ficha de Denegri arriba a la izquierda. Sin cara de Denegri.",
+     "pantalla": [
+      {
+       "en_s": 1.9,
+       "cue": "Félix Denegri Luna",
+       "t": "FÉLIX DENEGRI LUNA · SU BIBLIOTECA, LIMA",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 7.3
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El libro entra pesado (lo que baja a la mesa asienta: cartón 0,05); la ficha se escribe.",
+     "efecto": "Cuadrito rojo de la ficha.",
+     "sonido": "El libro sobre la mesa; entra G.",
+     "piezas": [
+      "MecanismoDeuda (hojear: hoja_entra)",
+      "LibroHojeable",
+      "Ficha",
+      "fondo-mesa-historiador.png (galería del 0·3)"
+     ],
+     "existe": "MecanismoDeuda · beat hoja_entra",
+     "cambios": "La ficha es nueva en texto (la Ficha de siempre); vuelve en 7.6."
+    },
+    {
+     "id": "5.2",
+     "inicio": "3:05.5",
+     "voz": "Le sugirió mirar con más cuidado el siglo diecinueve. [PAUSA 1,5s]",
+     "palabras": 9,
+     "pausa_s": 1.5,
+     "dur_s": 4.31,
+     "verbo": "entrar",
+     "idea": "Del libro al siglo que le señalaron.",
+     "composicion": "El libro abierto llena el cuadro; se hojea hasta la página del grabado de las islas. En la pausa, la cámara entra al grabado.",
+     "pantalla": [
+      {
+       "en_s": 2.2,
+       "cue": "siglo diecinueve",
+       "t": "SIGLO XIX",
+       "soporte": "encabezado de página",
+       "lectura_cps": 4.3
+      }
+     ],
+     "camara": {
+      "tipo": "acercamiento",
+      "motivo": "Entrar al siglo que le señalaron: del libro a la ilustración hasta llenar la pantalla (pesado)."
+     },
+     "movimiento": "Las hojas pasan (ligero); cae la última; después entra la cámara con la página quieta.",
+     "efecto": "Ninguno.",
+     "sonido": "Hojas; el mar entra antes de la imagen (corte J dentro de la escena).",
+     "piezas": [
+      "MecanismoDeuda (hojea, hoja_pagina, hoja_zoom)",
+      "LibroHojeable",
+      "islas-guaneras-v3.json"
+     ],
+     "existe": "MecanismoDeuda · beats hojea, hoja_pagina, hoja_zoom"
+    },
+    {
+     "id": "5.3",
+     "inicio": "3:09.8",
+     "voz": "Ahí estaba el guano: el excremento de aves marinas que Europa compraba como abono. [PAUSA 0,6s]",
+     "palabras": 14,
+     "pausa_s": 0.6,
+     "dur_s": 4.97,
+     "verbo": "situar",
+     "idea": "El guano: lo que Europa compraba.",
+     "composicion": "El grabado de las islas llena el cuadro; el barco en el tercio derecho, los sacos subiendo a la izquierda.",
+     "pantalla": [
+      {
+       "en_s": 0.6,
+       "cue": "el guano",
+       "t": "SIGLO XIX · GUANO",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 3.9
+      },
+      {
+       "en_s": 1.6,
+       "cue": "excremento",
+       "t": "GUANO = EXCREMENTO DE AVES MARINAS · ABONO PARA EUROPA",
+       "soporte": "tira de cartón",
+       "lectura_cps": 16.0,
+       "nuevo": true,
+       "agregar_en": "MecanismoDeuda · beats islas, sacos",
+       "lineas": [
+        "GUANO = EXCREMENTO DE AVES MARINAS",
+        "ABONO PARA EUROPA"
+       ],
+       "nota": "Concepto nuevo de la serie. Q, pp. 164–165; prólogo, p. 18."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los sacos suben al barco una sola vez, sin bucle (§2.12), pesado.",
+     "efecto": "Ninguno.",
+     "sonido": "Mar; los sacos.",
+     "piezas": [
+      "MecanismoDeuda (islas, sacos)",
+      "GrabadoGuanero",
+      "islas-guaneras-v3.json"
+     ],
+     "existe": "MecanismoDeuda · beats islas, sacos"
+    },
+    {
+     "id": "5.4",
+     "inicio": "3:14.8",
+     "voz": "Cuando él estudiaba, los historiadores decían que esa riqueza se había derrochado en lujos. [PAUSA 1,2s]",
+     "palabras": 14,
+     "pausa_s": 1.2,
+     "dur_s": 5.58,
+     "verbo": "plantear",
+     "idea": "La versión que se enseñaba: el guano se derrochó.",
+     "composicion": "Sobre el grabado, en el tercio superior izquierdo, una tira de cartón clavada con la versión de entonces. El barco sigue a la derecha, atenuado.",
+     "pantalla": [
+      {
+       "en_s": 1.2,
+       "cue": "historiadores decían",
+       "t": "LA ÉLITE LO DERROCHÓ EN LUJOS",
+       "soporte": "tira de cartón",
+       "lectura_cps": 6.6
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tira cae y se clava (tenso, con aplastamiento de cartón 0,05 desde el borde de arriba).",
+     "efecto": "Ninguno todavía: la tira es la versión que se va a corregir.",
+     "sonido": "Golpe seco de cartón; G sigue.",
+     "piezas": [
+      "tira de cartón (pieza nueva del guion: «la tarjeta tachada»)",
+      "Tarjeta",
+      "islas-guaneras-v3.json"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium-wide shot of an engraved-style seascape of guano islands filling the frame, a 19th-century sailing ship on the right third, sacks stacked on the left. In the upper-left third, a blank cardboard label strip has just been pinned at a slight angle over the engraving, casting a small shadow; the ship and island are lightly smudged to stay behind it. Static camera."
+    },
+    {
+     "id": "5.5",
+     "inicio": "3:20.4",
+     "voz": "Quiroz siguió una deuda que el Estado decidió pagar con esa plata, en mil ochocientos cincuenta. [PAUSA 0,6s]",
+     "palabras": 16,
+     "pausa_s": 0.6,
+     "dur_s": 5.6,
+     "verbo": "seguir",
+     "idea": "La plata del guano va al Estado, y del Estado a los vales.",
+     "composicion": "La cámara sigue al barco hacia la izquierda; aparece el Estado a la derecha; después paneo a la izquierda hasta la pila de vales. La tira de cartón queda clavada en la esquina superior izquierda del cuadro todo el recorrido.",
+     "pantalla": [
+      {
+       "en_s": 4.1,
+       "cue": "mil ochocientos cincuenta",
+       "t": "1850",
+       "soporte": "sello rojo",
+       "lectura_cps": 2.7
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "Seguir la plata (§2.11): del barco al Estado y, con la flecha, del Estado a los vales; paneo antes que corte (pesado)."
+     },
+     "movimiento": "Mientras la cámara viaja, los objetos quietos; al frenar sobre los vales, cae el sello 1850 (tenso, desde arriba: no se deforma).",
+     "efecto": "Rojo de culpa en la flecha de la plata y en el sello.",
+     "sonido": "El mar se va al pasar al Estado; cuarto; golpe del sello.",
+     "piezas": [
+      "MecanismoDeuda (sigue_barco, flecha, paneo, vales, consolidacion)",
+      "EdificioEstado",
+      "Vale",
+      "Sello",
+      "edificio-estado-video01.json",
+      "vale-video01.json"
+     ],
+     "existe": "MecanismoDeuda · beats flecha, vales, consolidacion",
+     "cambios": "Cambia una cosa: la tira de cartón de 5.4 viaja fijada al cuadro durante el paneo.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Wide panning shot, arrow from right to left across the frame: on the right an outline of a colonial government building, a curved ochre arrow of money flowing left to a stack of blank paper vouchers on the left third, a rubber stamp hovering above the stack. A blank cardboard label strip stays pinned in the upper-left corner of the frame. Camera pan arrow drawn along the bottom. One small red mark on the stamp."
+    },
+    {
+     "id": "5.6",
+     "inicio": "3:26.0",
+     "voz": "Y encontró algo peor. [PAUSA 0,6s] Se había inflado el valor de la deuda para enriquecerse a costa del Estado.",
+     "palabras": 18,
+     "pausa_s": 0.6,
+     "dur_s": 6.22,
+     "verbo": "revelar",
+     "idea": "No se derrochó: la deuda se infló.",
+     "composicion": "Pila de vales al centro, con el sello. Arriba a la izquierda, la tira de cartón; el corrector la tacha. El monto del vale de arriba sube, con su rótulo de ejemplo.",
+     "pantalla": [
+      {
+       "en_s": 1.9,
+       "cue": "Se había inflado",
+       "t": "EJEMPLO ILUSTRATIVO",
+       "soporte": "rótulo chico",
+       "lectura_cps": 4.4
+      },
+      {
+       "en_s": 1.9,
+       "cue": "Se había inflado",
+       "t": "DEUDA INFLADA · PRÓLOGO, P. 18",
+       "soporte": "tira de cartón",
+       "lectura_cps": 6.9,
+       "nuevo": true,
+       "nota": "El concepto del Ep. 3 («cómo se infla la deuda»). La tira LA ÉLITE LO DERROCHÓ EN LUJOS ya está tachada y cuenta como atenuada; quedan dos plenos con EJEMPLO ILUSTRATIVO."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Con «algo peor», la tacha roja cruza la tira de una vez (tenso). Con «inflado», el monto sube (natural, entre dos valores del ejemplo, sin cifras intermedias como dato).",
+     "efecto": "Rojo de corrector en la tacha; rojo de culpa en el monto inflado.",
+     "sonido": "Trazo de pluma; G entra a su estribillo.",
+     "piezas": [
+      "MecanismoDeuda (hallazgo, inflado)",
+      "TrazoRojo",
+      "Vale"
+     ],
+     "cambios": "La tacha cae sobre la tira nueva, no sobre la frase de dos líneas del componente.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Medium shot: a stack of blank paper vouchers in the centre with a stamped mark, the top voucher slightly raised as if growing. In the upper-left third the blank cardboard label strip, now crossed out with one diagonal stroke. Everything else quiet and dim. Static camera. One small red mark on the cross-out stroke, another on the top voucher."
+    },
+    {
+     "id": "5.7",
+     "inicio": "3:32.2",
+     "voz": "Y adentro del mismo Estado había funcionarios cómplices. [PAUSA 1,2s]",
+     "palabras": 8,
+     "pausa_s": 1.2,
+     "dur_s": 3.7,
+     "verbo": "señalar",
+     "idea": "El fraude estaba adentro del Estado.",
+     "composicion": "El edificio del Estado en el tercio derecho; en sus ventanas se encienden siluetas rotuladas. La pila, a la izquierda, atenuada.",
+     "pantalla": [
+      {
+       "en_s": 1.9,
+       "cue": "funcionarios",
+       "t": "funcionario",
+       "soporte": "rótulo de silueta",
+       "lectura_cps": 6.1
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Las siluetas se encienden en cascada (2–6 cuadros de desfase), natural.",
+     "efecto": "Rojo de culpa en las siluetas.",
+     "sonido": "G sostiene.",
+     "piezas": [
+      "MecanismoDeuda (funcionarios)",
+      "EdificioEstado"
+     ],
+     "existe": "MecanismoDeuda · beat funcionarios"
+    },
+    {
+     "id": "5.8",
+     "inicio": "3:35.9",
+     "voz": "Fue su tesis, en mil novecientos ochenta: su primer caso. [PAUSA 0,8s]",
+     "palabras": 10,
+     "pausa_s": 0.8,
+     "dur_s": 3.92,
+     "verbo": "nombrar",
+     "idea": "Ese hallazgo fue su tesis de 1980.",
+     "composicion": "La ficha de la tesis en el tercio inferior, sobre la pila sellada que queda al centro.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Fue su tesis",
+       "t": "TESIS DE BACHILLER · 1980 · «LA CONSOLIDACIÓN DE LA DEUDA INTERNA PERUANA, 1850-1858»",
+       "soporte": "ficha a máquina",
+       "sigue": 1,
+       "lectura_cps": 7.2
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha se escribe, ligero.",
+     "efecto": "Cuadrito rojo de la ficha.",
+     "sonido": "Tecleo.",
+     "piezas": [
+      "MecanismoDeuda (tesis)",
+      "Ficha"
+     ],
+     "existe": "MecanismoDeuda · beat tesis"
+    },
+    {
+     "id": "5.9",
+     "inicio": "3:39.8",
+     "voz": "¿Adónde fue a parar esa plata? [PAUSA 1s] La respuesta vendrá cuando la serie llegue a mil ochocientos cincuenta. [PAUSA 1,5s]",
+     "palabras": 17,
+     "pausa_s": 2.5,
+     "dur_s": 7.81,
+     "verbo": "preguntar",
+     "idea": "La pregunta queda abierta para el episodio de 1850.",
+     "composicion": "La pregunta, fuerte, ocupa el tercio superior; la última línea en rojo. Abajo, la pila sellada. Es el plano más largo de la escena: su pico.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "¿Adónde",
+       "t": "¿Adónde fue a parar esa plata?",
+       "soporte": "pregunta escrita (§2.14)",
+       "lectura_cps": 3.8
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La pregunta se escribe palabra por palabra (solemne) y se queda; con «La respuesta vendrá…» nada nuevo entra.",
+     "efecto": "Rojo de culpa en la última línea de la pregunta. Excepción ya aprobada (§2.14): la pregunta en pantalla repite la voz.",
+     "sonido": "El acorde de G ~0,5 s después de la pregunta, cuando la voz ya la soltó (tercera escucha del 10 de noviembre).",
+     "piezas": [
+      "MecanismoDeuda (pregunta)"
+     ],
+     "existe": "MecanismoDeuda · beat pregunta"
+    }
+   ]
+  },
+  {
+   "s": "ESC 6",
+   "titulo": "Aprender a medir",
+   "inicio": "3:47.6",
+   "dur_s": 66.4,
+   "espacio": "La mesa (pila y fichero) → el lugar (mapa del viaje) → la pizarra del método",
+   "cambia": "De «encontró un caso» a «aprendió a contar, y a contrastar cada cifra con los documentos».",
+   "intensidad": 2,
+   "entrada": "Sin corte: la pila sellada de la ESC 5 se queda y a su lado aparece el fichero.",
+   "salida": "El fichero y la nube de puntos, juntos; corte a las pruebas de imprenta de la ESC 7.",
+   "musica": "F · Aprender a medir (`s05-aprender-a-medir.mp3`, Suno, generada, con stems) · presente; el clarinete con «cuánto pesa». La escena perdió la balanza: recortar el bridge.",
+   "planos": [
+    {
+     "id": "6.1",
+     "inicio": "3:47.6",
+     "voz": "Un caso muestra cómo funciona. Para saber cuánto pesa, y si se repite, hay que contar. [PAUSA 1,5s]",
+     "palabras": 16,
+     "pausa_s": 1.5,
+     "dur_s": 6.5,
+     "verbo": "plantear",
+     "idea": "Un caso no alcanza: hay que contar.",
+     "composicion": "Mesa en cenital. La pila sellada de la ESC 5 en el tercio izquierdo, quieta; en el tercio derecho aparece un fichero vacío con su tira de cartón. Foco: el fichero.",
+     "pantalla": [
+      {
+       "en_s": 4.1,
+       "cue": "hay que contar",
+       "t": "ARCHIVO",
+       "soporte": "tira de cartón",
+       "lectura_cps": 2.9
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El fichero entra natural y asienta (madera 0,035). La pila no se mueve.",
+     "efecto": "Ninguno.",
+     "sonido": "La madera del fichero sobre la mesa; F en su intro.",
+     "piezas": [
+      "AprenderAMedir (fichero)",
+      "tanda04-fichero.json",
+      "vale-video01.json",
+      "fondo-mesa-historiador.png (galería del 0·3)"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Overhead shot of a wooden historian's desk. On the left third, a short stack of blank paper vouchers with a stamped mark, still. On the right third, an empty wooden card-index drawer just placed, with a blank cardboard label strip on its front. Empty space between them. Static camera. One small red mark on the stamp of the voucher stack."
+    },
+    {
+     "id": "6.2",
+     "inicio": "3:54.1",
+     "voz": "A comienzos de los ochenta, buena parte de los historiadores peruanos miraba a París. [PAUSA 0,5s] Era la ciudad de Braudel, y ahí se habían formado sus propios profesores. [PAUSA 0,9s]",
+     "palabras": 27,
+     "pausa_s": 1.4,
+     "dur_s": 9.84,
+     "verbo": "situar",
+     "idea": "La ruta esperada era París.",
+     "composicion": "Mapa del Atlántico: Lima abajo a la izquierda, París arriba a la derecha con la ruta entera; junto a la ruta, la nota de sus profesores. Nueva York todavía apagada.",
+     "pantalla": [
+      {
+       "en_s": 4.9,
+       "cue": "Era la ciudad",
+       "t": "SUS PROFESORES EN LA PUCP · HERACLIO BONILLA · ALBERTO FLORES GALINDO",
+       "soporte": "nota de ruta",
+       "lectura_cps": 14.0
+      },
+      {
+       "en_s": 0.0,
+       "cue": "A comienzos",
+       "t": "COMIENZOS DE LOS AÑOS OCHENTA",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 2.9,
+       "nuevo": true,
+       "agregar_en": "AprenderAMedir · beats mapa, paris, paris_notas, duda",
+       "nota": "La fecha que dice la voz. París ya lleva su nombre en el mapa (AprenderAMedir, esquema). Década en letras."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ruta a París se dibuja, natural; con «sus propios profesores» París se apaga y la ruta se borra.",
+     "efecto": "Ocre de la ruta.",
+     "sonido": "F; ciudad a lo lejos.",
+     "piezas": [
+      "AprenderAMedir (origen, tentacion, tentacion_notas)",
+      "Mapa",
+      "tanda06-viaje.json"
+     ],
+     "existe": "AprenderAMedir · beats mapa, paris, paris_notas, duda"
+    },
+    {
+     "id": "6.3",
+     "inicio": "4:03.9",
+     "voz": "Él se va a Nueva York, a la Universidad de Columbia. [PAUSA 1,8s]",
+     "palabras": 11,
+     "pausa_s": 1.8,
+     "dur_s": 5.24,
+     "verbo": "recorrer",
+     "idea": "Él toma la otra ruta: Nueva York.",
+     "composicion": "La ruta Lima → Nueva York sale del tercio inferior izquierdo hacia el superior derecho; los paralelos se encienden; el contador abajo.",
+     "pantalla": [
+      {
+       "en_s": 1.2,
+       "cue": "Nueva York",
+       "t": "≈ 5900 KM",
+       "soporte": "contador",
+       "lectura_cps": 2.2
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "El trayecto: la cámara hace el viaje en la pausa de 1,8 s, arranca despacio y frena en Nueva York (pesado)."
+     },
+     "movimiento": "La cámara sigue la ruta; al llegar, se abre hasta ver las dos rutas (comparar el destino elegido con París).",
+     "efecto": "Los paralelos se iluminan al pasar.",
+     "sonido": "Un tic por paralelo; campana al llegar a Nueva York.",
+     "piezas": [
+      "AprenderAMedir (destino, distancia_km)",
+      "Mapa",
+      "Odometro"
+     ],
+     "existe": "AprenderAMedir · beats sale, llega, abre"
+    },
+    {
+     "id": "6.4",
+     "inicio": "4:09.2",
+     "voz": "Allí, el historiador Herbert Klein se fija en él y le ofrece una beca. [PAUSA 0,8s]",
+     "palabras": 14,
+     "pausa_s": 0.8,
+     "dur_s": 5.17,
+     "verbo": "presentar",
+     "idea": "En Columbia, alguien lo elige.",
+     "composicion": "Nueva York en el tercio derecho; la ficha de Columbia a la izquierda, sobre el mapa atenuado.",
+     "pantalla": [
+      {
+       "en_s": 0.9,
+       "cue": "Herbert Klein",
+       "t": "COLUMBIA UNIVERSITY · BECA · H. S. KLEIN",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 9.4
+      },
+      {
+       "en_s": 3.3,
+       "cue": "Herbert Klein",
+       "t": "HERBERT S. KLEIN · HISTORIADOR",
+       "soporte": "ficha a máquina (segunda línea de la de Columbia)",
+       "lectura_cps": 16.0,
+       "nuevo": true,
+       "agregar_en": "AprenderAMedir · beat ficha",
+       "nota": "Nombre completo y cargo (el acta del Escribano, R4, ya contaba con que «la ficha da el cargo»). Se teclea al terminar la primera línea. Prólogo, p. 18."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha se escribe, ligero.",
+     "efecto": "Cuadrito rojo de la ficha.",
+     "sonido": "Tecleo.",
+     "piezas": [
+      "AprenderAMedir (ficha)",
+      "Ficha"
+     ],
+     "existe": "AprenderAMedir · beat ficha"
+    },
+    {
+     "id": "6.5",
+     "inicio": "4:14.3",
+     "voz": "Y Quiroz aprende historia cuantitativa: pensar el pasado con números, no solo con discursos. [PAUSA 1,5s]",
+     "palabras": 14,
+     "pausa_s": 1.5,
+     "dur_s": 5.88,
+     "verbo": "nombrar",
+     "idea": "Historia con números.",
+     "composicion": "Corte a la pizarra del método. El título arriba, al centro; el resto de la pizarra vacía.",
+     "pantalla": [
+      {
+       "en_s": 2.5,
+       "cue": "con números",
+       "t": "Pensar la historia con números, no solo con discursos.",
+       "soporte": "título",
+       "lectura_cps": 16.0
+      },
+      {
+       "en_s": 0.9,
+       "cue": "historia cuantitativa",
+       "t": "HISTORIA CUANTITATIVA",
+       "soporte": "tira de cartón",
+       "lectura_cps": 4.2,
+       "nuevo": true,
+       "agregar_en": "AprenderAMedir · beat discursos",
+       "nota": "El nombre del concepto; el título «Pensar la historia con números…» dice qué es. Prólogo, p. 18."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El título entra solemne y queda.",
+     "efecto": "Ninguno.",
+     "sonido": "F pasa a 99 BPM.",
+     "piezas": [
+      "AprenderAMedir (titulo_metodo)",
+      "Pizarra",
+      "tanda06-regresion.json"
+     ],
+     "existe": "AprenderAMedir · beat discursos"
+    },
+    {
+     "id": "6.6",
+     "inicio": "4:20.2",
+     "voz": "Una de sus herramientas se llama regresión. Imagina muchos puntos desordenados: cada uno, un dato. A simple vista, solo ruido. [PAUSA 0,6s]",
+     "palabras": 20,
+     "pausa_s": 0.6,
+     "dur_s": 6.85,
+     "verbo": "mostrar",
+     "idea": "Los datos solos son ruido.",
+     "composicion": "Una nube de puntos sin ejes ni números ocupa el centro; el rótulo Regresión abajo a la izquierda.",
+     "pantalla": [
+      {
+       "en_s": 1.9,
+       "cue": "regresión",
+       "t": "Regresión",
+       "soporte": "tiza",
+       "lectura_cps": 1.8
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los puntos caen en la pizarra, ligero, con semilla; después, quietos un momento.",
+     "efecto": "Ilustración sin datos ni ejes: en el libro no hay regresión (ficha §11).",
+     "sonido": "Un tic por punto; notas de F al azar.",
+     "piezas": [
+      "AprenderAMedir (explicar_regresion)",
+      "Dispersion"
+     ],
+     "existe": "AprenderAMedir · beats regresion, puntos, caen"
+    },
+    {
+     "id": "6.7",
+     "inicio": "4:27.1",
+     "voz": "La regresión busca la línea que mejor pasa entre todos.",
+     "palabras": 10,
+     "pausa_s": 0,
+     "dur_s": 3.12,
+     "verbo": "mostrar",
+     "idea": "Una línea busca su lugar entre los puntos.",
+     "composicion": "La misma nube; una recta cruza el centro buscando su lugar.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La recta se desliza y gira hasta su lugar, natural.",
+     "efecto": "Ninguno.",
+     "sonido": "Las notas de F se ordenan en un ostinato.",
+     "piezas": [
+      "Dispersion (recta)"
+     ],
+     "existe": "AprenderAMedir · beats recta, residuos"
+    },
+    {
+     "id": "6.8",
+     "inicio": "4:30.2",
+     "voz": "Si hay una tendencia, ayuda a verla, y dice cuánto pesa. [PAUSA 1,5s]",
+     "palabras": 11,
+     "pausa_s": 1.5,
+     "dur_s": 4.94,
+     "verbo": "concluir",
+     "idea": "La pendiente dice cuánto pesa.",
+     "composicion": "La recta inclinada en su pendiente, al centro; los puntos atenuados.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La recta se inclina hasta su pendiente (solemne) y se queda en la pausa.",
+     "efecto": "Ocre en la recta.",
+     "sonido": "Entra el clarinete de F con «cuánto pesa».",
+     "piezas": [
+      "Dispersion (pendiente)"
+     ],
+     "existe": "AprenderAMedir · beats tendencia, pendiente"
+    },
+    {
+     "id": "6.9",
+     "inicio": "4:35.1",
+     "voz": "Con los años se vuelve, en palabras de Cueto, la máxima autoridad en la historia financiera peruana. [PAUSA 1s]",
+     "palabras": 17,
+     "pausa_s": 1.0,
+     "dur_s": 6.31,
+     "verbo": "mostrar",
+     "idea": "La carrera se lee en el estante.",
+     "composicion": "Estante de frente con los lomos de sus libros en el tercio medio; la ficha de Baruch abajo a la derecha.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Con los años",
+       "t": "La deuda defraudada · Banqueros en conflicto · Deudas olvidadas · Domestic and foreign finance in modern Peru",
+       "soporte": "lomos",
+       "lectura_cps": 17.3,
+       "nota": "Son lomos de libro: se leen como imagen, no como rótulo."
+      },
+      {
+       "en_s": 0.9,
+       "cue": "se vuelve",
+       "t": "BARUCH COLLEGE · CUNY · NUEVA YORK",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 6.3
+      },
+      {
+       "en_s": 1.6,
+       "cue": "en palabras de Cueto",
+       "t": "«la máxima autoridad en la historia · financiera peruana» · M. CUETO, P. 20",
+       "soporte": "cita",
+       "lectura_cps": 15.9,
+       "nuevo": true,
+       "agregar_en": "AprenderAMedir · beats estante, temas",
+       "lineas": [
+        "«la máxima autoridad en la historia",
+        "financiera peruana» · M. CUETO, P. 20"
+       ],
+       "nota": "La voz cita a Cueto: va la cita con su página. Los lomos se leen como imagen; con la ficha de Baruch son dos rótulos."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los libros bajan a la repisa en cascada (cartón 0,05, estiran apenas al caer).",
+     "efecto": "Ninguno.",
+     "sonido": "Lomos que asientan en la madera.",
+     "piezas": [
+      "AprenderAMedir (temas, ficha_estante)",
+      "Estante",
+      "LomosDeLibro",
+      "biblioteca-video01.json"
+     ],
+     "existe": "AprenderAMedir · beats estante, temas"
+    },
+    {
+     "id": "6.10",
+     "inicio": "4:41.5",
+     "voz": "Y sus ideas también se mueven: de aquel joven trotskista pasa a una postura liberal. [PAUSA 1,2s]",
+     "palabras": 15,
+     "pausa_s": 1.2,
+     "dur_s": 5.89,
+     "verbo": "comparar",
+     "idea": "Sus ideas cambiaron de un polo al otro.",
+     "composicion": "Brújula al centro; los dos polos con sus rótulos a izquierda y derecha. Sin «izquierda» ni «derecha».",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Y sus ideas",
+       "t": "1970s · MILITANTE TROTSKISTA · CONTRA EL GOBIERNO MILITAR",
+       "soporte": "polo",
+       "lectura_cps": 9.7
+      },
+      {
+       "en_s": 3.1,
+       "cue": "pasa a una",
+       "t": "1990s–2000s · POSTURA LIBERAL · IGUALDAD DE OPORTUNIDADES",
+       "soporte": "polo",
+       "lectura_cps": 20.4,
+       "nota": "Entra con su palabra y queda 1,5 s: alarga la pausa de 1,2 s con un respiro de montaje de 1,8 s, o los dos polos entran juntos con «Y sus ideas» (114 caracteres en 5,9 s). Para Gerson."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La aguja llega a cada tope con golpe y rebote (spring con config explícito).",
+     "efecto": "Ninguno.",
+     "sonido": "Golpe seco de la aguja en cada tope.",
+     "piezas": [
+      "AprenderAMedir (brujula, brujula_polos, brujula_notas)",
+      "Brujula",
+      "brujula-video01.json"
+     ],
+     "existe": "AprenderAMedir · beats brujula, giro, izquierda",
+     "cambios": "Sale la cita «La fragilidad institucional genera, pues, corrupción» del polo liberal (decisión 11)."
+    },
+    {
+     "id": "6.11",
+     "inicio": "4:47.3",
+     "voz": "Entonces ya sabía hacer las dos cosas: contar, y contrastar cada cifra con los documentos. [PAUSA 2s]",
+     "palabras": 15,
+     "pausa_s": 2.0,
+     "dur_s": 6.69,
+     "verbo": "juntar",
+     "idea": "Número y documento, juntos.",
+     "composicion": "Mesa en cenital: el fichero en el tercio izquierdo, la hoja de la nube de puntos en el derecho. Una ficha se levanta del fichero y un punto vuela en arco al papel. Es la imagen que junta la sección.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha se levanta (pesado); el punto viaja en arco (ligero) y se posa. Después, 2 s quietos.",
+     "efecto": "Ocre en el punto que viaja.",
+     "sonido": "Un tic al posarse el punto; F en su outro.",
+     "piezas": [
+      "AprenderAMedir (fichero, serie)",
+      "Dispersion",
+      "tanda04-fichero.json",
+      "fondo-mesa-historiador.png (galería del 0·3)"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead shot of the wooden desk. Left third: the open card-index drawer with one index card lifting out of it. Right third: a sheet of paper with a loose cloud of dots and a slanted line through them. A single dot travels from the card to the sheet along a dotted curved arc. Static camera; the arc is the only motion."
+    }
+   ]
+  },
+  {
+   "s": "ESC 7",
+   "titulo": "Ni una",
+   "inicio": "4:54.0",
+   "dur_s": 101.1,
+   "espacio": "El libro (pruebas en el prefacio) → la mesa (ensayo, televisor) → el gráfico de niveles → el gráfico con las capas",
+   "cambia": "De «¿el país cambia o repite?» a «cambiaron los gobiernos y la corrupción nunca fue baja, y el régimen contra el que militó salió el más corrupto de su periodo».",
+   "intensidad": 5,
+   "entrada": "Corte: las pruebas de imprenta vuelven a la mesa, abiertas.",
+   "salida": "Las dos capas a la vista (gobiernos arriba, corrupción abajo); la pizarra de la ESC 8 entra con la pregunta en tiza.",
+   "musica": "Sin pista de Suno para el Prólogo: `prompts-suno-ep1-a-ep4.md` cubre los Ep. 1 a 4 y el tema, no este video. Provisional: `000-quiroz/musica/s08-cuenta.mp3` (sintetizada con generar_audio.py) · tensión → una nota grave con el gráfico → SILENCIO 2 s → acorde con «Ni una». [DEFINIR: prompt nuevo, pista I · Ni una].",
+   "planos": [
+    {
+     "id": "7.1",
+     "inicio": "4:54.0",
+     "voz": "Después del guano siguió encontrando escándalos. [PAUSA 0,5s]",
+     "palabras": 6,
+     "pausa_s": 0.5,
+     "dur_s": 2.38,
+     "verbo": "situar",
+     "idea": "Volvemos al libro: después del guano, más casos.",
+     "composicion": "Mesa en cenital. Las pruebas de imprenta de la ESC 1 vuelven al centro, cerradas, y empiezan a abrirse. La pila sellada se fue.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Las pruebas entran pesado y se abren, natural.",
+     "efecto": "Ninguno.",
+     "sonido": "Papel; la pista provisional en tensión baja.",
+     "piezas": [
+      "PruebasDeImprenta",
+      "fondo-mesa-historiador.png (galería del 0·3)"
+     ],
+     "existe": "PruebasDeImprenta · entrada (ficha) sin ficha",
+     "cambios": "Abre en el prefacio y sin la ficha de Nueva York."
+    },
+    {
+     "id": "7.2",
+     "inicio": "4:56.4",
+     "voz": "Y notó algo que escribió en el prefacio de su último libro: en el Perú, la corrupción no era algo esporádico, sino sistémico. [PAUSA 1,5s]",
+     "palabras": 23,
+     "pausa_s": 1.5,
+     "dur_s": 8.69,
+     "verbo": "probar",
+     "idea": "Él mismo lo escribió: sistémico, no esporádico.",
+     "composicion": "La página del prefacio llena dos tercios del cuadro; la frase textual en el tercio medio. Foco: «sistémico».",
+     "pantalla": [
+      {
+       "en_s": 2.2,
+       "cue": "prefacio",
+       "t": "«en el Perú, la corrupción no era algo esporádico sino, más bien, un elemento sistémico, enraizado en estructuras centrales de la sociedad» · p. 31",
+       "soporte": "cita de libro",
+       "sigue": 1,
+       "lectura_cps": 11.2
+      }
+     ],
+     "camara": {
+      "tipo": "acercamiento",
+      "motivo": "Vamos a leer lo que él escribió, como en 1.3 (1 → 1,08, solemne): la rima de cámara une las dos páginas del mismo libro."
+     },
+     "movimiento": "La cámara entra despacio; cuando frena, el subrayado rojo corre bajo la frase (ligero).",
+     "efecto": "Rojo de corrector en el subrayado.",
+     "sonido": "El trazo del lápiz rojo.",
+     "piezas": [
+      "PruebasDeImprenta (cita)",
+      "TrazoRojo"
+     ],
+     "existe": "PruebasDeImprenta · beats cita, subrayado",
+     "cambios": "Otra página y otra cita; el mismo movimiento que 1.3."
+    },
+    {
+     "id": "7.3",
+     "inicio": "5:05.1",
+     "voz": "La mayoría de los estudiosos la veía de otro modo: como algo anecdótico, y hasta de cierta utilidad. [PAUSA 1s]",
+     "palabras": 18,
+     "pausa_s": 1.0,
+     "dur_s": 6.62,
+     "verbo": "comparar",
+     "idea": "Los demás la veían anecdótica, y hasta útil.",
+     "composicion": "La misma página. Debajo de la frase subrayada, en el tercio inferior, la cita completa en mono chico, sin subrayar: el contraste de las dos lecturas en una sola hoja.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "La mayoría",
+       "t": "«un difundido fenómeno que la mayoría de estudiosos consideraba anecdótico, intratable por lo espinoso y hasta de cierta utilidad práctica» · p. 31",
+       "soporte": "cita en mono chico",
+       "sigue": 1,
+       "lectura_cps": 11.9
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La cita aparece natural; la frase subrayada de arriba se queda.",
+     "efecto": "Sin rojo: la opinión de los otros no es culpa.",
+     "sonido": "Papel.",
+     "piezas": [
+      "PruebasDeImprenta",
+      "Tarjeta (mono)"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close shot of an open book page filling two thirds of the frame. In the middle third, a line of printed text underlined; in the lower third, a smaller block of monospace text, not underlined, set apart. The rest of the page in soft grey. Static camera. One small red mark under the upper line only."
+    },
+    {
+     "id": "7.4",
+     "inicio": "5:11.7",
+     "voz": "En mil novecientos noventa y cinco encontró estudios nuevos sobre cuánto daña la corrupción al crecimiento. [PAUSA 1,2s]",
+     "palabras": 16,
+     "pausa_s": 0.7,
+     "reparto": "De la pausa de 1,2 s, 0,7 s quedan aquí y 0,5 s pasan a 7.5: la máquina empieza a teclear un instante antes de la voz.",
+     "dur_s": 5.7,
+     "verbo": "situar",
+     "idea": "1995: aparecen estudios sobre el daño al crecimiento.",
+     "composicion": "Las pruebas se corren al tercio izquierdo, atenuadas; la ficha de 1995 entra a la derecha.",
+     "pantalla": [
+      {
+       "en_s": 0.9,
+       "cue": "noventa y cinco",
+       "t": "1995 · ESTUDIOS SOBRE CORRUPCIÓN Y CRECIMIENTO",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 9.6
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Las pruebas se deslizan a un lado (natural); la ficha se escribe (ligero).",
+     "efecto": "Cuadrito rojo de la ficha.",
+     "sonido": "Tecleo.",
+     "piezas": [
+      "Ficha",
+      "PruebasDeImprenta"
+     ],
+     "existe": "Ficha (gramática de la serie)"
+    },
+    {
+     "id": "7.5",
+     "inicio": "5:17.4",
+     "voz": "En el año dos mil publicó un ensayo con una pregunta en el título: ¿es factible su estudio? [PAUSA 0,5s]",
+     "palabras": 18,
+     "pausa_s": 1.0,
+     "reparto": "Recibe 0,5 s de la pausa de 7.4.",
+     "dur_s": 6.62,
+     "verbo": "preguntar",
+     "idea": "Su pregunta de 2000: ¿se puede estudiar?",
+     "composicion": "Centro: una hoja en blanco en la máquina; el título se escribe en una línea, con los signos grandes. La ficha de 1995 sale.",
+     "pantalla": [
+      {
+       "en_s": 2.4,
+       "cue": "un ensayo",
+       "t": "Historia de la corrupción en el Perú: ¿es factible su estudio?",
+       "soporte": "título a máquina",
+       "lectura_cps": 14.7
+      },
+      {
+       "en_s": 0.9,
+       "cue": "dos mil",
+       "t": "ENSAYO · 2000",
+       "soporte": "pie a máquina",
+       "lectura_cps": 2.3,
+       "nuevo": true,
+       "agregar_en": "LaPregunta (000·s06) · beat titulo",
+       "nota": "El año que dice la voz, bajo el título. La ficha 1995 de 7.4 se atenúa."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Ligero al teclear; los signos de interrogación entran solemnes, más grandes.",
+     "efecto": "Los signos en ocre, no en rojo: la pregunta no es culpa ni corrección (acta, hallazgo 15).",
+     "sonido": "Teclas; la campanita al final de la línea.",
+     "piezas": [
+      "LaPregunta (titulo)",
+      "MaquinaDeEscribir"
+     ],
+     "existe": "LaPregunta (000·s06) · beat titulo",
+     "cambios": "Los signos en ocre."
+    },
+    {
+     "id": "7.6",
+     "inicio": "5:24.0",
+     "voz": "Salió en un libro de homenaje a Félix Denegri Luna, el que le había dicho que mirara el siglo diecinueve. [PAUSA 1s]",
+     "palabras": 20,
+     "pausa_s": 1.0,
+     "dur_s": 7.25,
+     "verbo": "volver",
+     "idea": "El que abrió el primer caso le da lugar a la pregunta.",
+     "composicion": "El título queda en el tercio superior; la ficha de Denegri de 5.1 vuelve abajo a la izquierda, con una línea más que se escribe.",
+     "pantalla": [
+      {
+       "en_s": 2.2,
+       "cue": "Félix Denegri Luna",
+       "t": "FÉLIX DENEGRI LUNA · SU BIBLIOTECA, LIMA · HOMENAJE · PUCP, 2000",
+       "soporte": "ficha a máquina (la de 5.1)",
+       "lectura_cps": 12.7
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha vuelve deslizándose como entra cualquier papel (natural); solo la línea nueva se teclea.",
+     "efecto": "El retorno: la misma ficha, una línea más.",
+     "sonido": "Tecleo corto.",
+     "piezas": [
+      "Ficha",
+      "LaPregunta"
+     ],
+     "existe": "Ficha (la misma de 5.1)"
+    },
+    {
+     "id": "7.7",
+     "inicio": "5:31.3",
+     "voz": "Ese mismo año cayó el régimen de Fujimori y Montesinos, y su caída dejó abundantes pruebas. [PAUSA 1,5s]",
+     "palabras": 16,
+     "pausa_s": 1.5,
+     "dur_s": 6.5,
+     "verbo": "mostrar",
+     "idea": "La caída de 2000 deja pruebas.",
+     "composicion": "Un televisor de tubo al centro, con estática, REC y 2000 en las esquinas; la ficha abajo a la derecha. Ninguna imagen de los vladivideos.",
+     "pantalla": [
+      {
+       "en_s": 0.9,
+       "cue": "cayó el régimen",
+       "t": "CAÍDA DEL RÉGIMEN · NOVIEMBRE DE 2000",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 6.6
+      },
+      {
+       "en_s": 2.2,
+       "cue": "Fujimori",
+       "t": "ALBERTO FUJIMORI, PRESIDENTE · VLADIMIRO MONTESINOS, ASESOR",
+       "soporte": "ficha a máquina (líneas 2 y 3 de CAÍDA DEL RÉGIMEN)",
+       "lectura_cps": 13.7,
+       "nuevo": true,
+       "agregar_en": "LaPregunta (000·s06) · beat tv",
+       "lineas": [
+        "ALBERTO FUJIMORI, PRESIDENTE",
+        "VLADIMIRO MONTESINOS, ASESOR"
+       ],
+       "nota": "Personas con su cargo, sin cara. Con la primera línea son 95 caracteres en 5,6 s (17,0 c/s): justo en el tope. Los años del gobierno ya van en 7.12 (FUJIMORATO · 1990–2000). El cargo de Montesinos es de memoria: [VERIFICAR] con el prefacio (p. 32) o el cap. 7."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La estática vibra (procedural, con semilla); la ficha se escribe.",
+     "efecto": "La estática sugiere sin mostrar (000·s06).",
+     "sonido": "Estática del tubo; la música cae a una nota grave.",
+     "piezas": [
+      "LaPregunta (tv)",
+      "TelevisorCRT",
+      "Ficha"
+     ],
+     "existe": "LaPregunta (000·s06) · beat tv"
+    },
+    {
+     "id": "7.8",
+     "inicio": "5:37.8",
+     "voz": "Con todo eso le sacó la cuenta al Perú, década por década, desde la colonia hasta el año dos mil. [PAUSA 1s]",
+     "palabras": 20,
+     "pausa_s": 1.0,
+     "dur_s": 7.25,
+     "verbo": "recorrer",
+     "idea": "La cuenta, década por década, de la colonia al 2000.",
+     "composicion": "El gráfico ocupa el cuadro: eje de tiempo abajo, de 1680 a 2000. El tramo colonial (1680–1819) en el tercio izquierdo, sin bandas, con su nota; la línea escalonada republicana (1820–1999) se dibuja de izquierda a derecha sobre las bandas todavía apagadas.",
+     "pantalla": [
+      {
+       "en_s": 2.8,
+       "cue": "década por década",
+       "t": "NIVEL SEGÚN EL % DEL PBI",
+       "soporte": "pie mono",
+       "lectura_cps": 5.4
+      },
+      {
+       "en_s": 3.8,
+       "cue": "desde la colonia",
+       "t": "VIRREINATO TARDÍO · SE ASUME MUY ALTA (P. 554)",
+       "soporte": "tira de cartón",
+       "lectura_cps": 13.3
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La línea se dibuja de izquierda a derecha, pesado: el tiempo pasa en el trazo, no en la cámara.",
+     "efecto": "Ninguno: los datos no se deforman.",
+     "sonido": "La nota grave de la pista; un tic por década muy bajo.",
+     "piezas": [
+      "LaCuenta (niveles)",
+      "GraficoNiveles",
+      "tramo colonial del gráfico (pieza nueva del guion, cuadro 1.2)"
+     ],
+     "cambios": "El tramo colonial 1680–1819 es nuevo; la serie republicana ya está (cuadros A.4 y A.6).",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot of a hand-drawn data chart filling the frame on dark paper: a horizontal time axis along the bottom; on the left third a separate block with a pale unbanded stepped line and a blank cardboard label strip above it; from there a stepped line is being drawn left to right across the middle and right thirds, over three faint horizontal bands. A pencil arrow shows the drawing direction. Static camera."
+    },
+    {
+     "id": "7.9",
+     "inicio": "5:45.0",
+     "voz": "Encontró épocas de corrupción moderada, alta y muy alta. [PAUSA 1s] Ninguna de corrupción baja. [SILENCIO 2s] Ni una, en toda la historia que estudió. [PAUSA 1,5s]",
+     "palabras": 21,
+     "pausa_s": 4.5,
+     "dur_s": 11.06,
+     "verbo": "revelar",
+     "idea": "Tres niveles llenos y el cuarto vacío: nunca fue baja.",
+     "composicion": "El mismo gráfico. Las tres bandas se encienden de arriba abajo con su nombre; con «Ninguna», aparece abajo de todo la cuarta banda, BAJA, vacía, que es el foco. El punto de 1900–1909 toca el piso de moderada sin cruzarlo. Es el plano más largo de la escena: su peso.",
+     "pantalla": [
+      {
+       "en_s": 1.2,
+       "cue": "moderada",
+       "t": "MODERADA · ALTA · MUY ALTA",
+       "soporte": "nombre de banda",
+       "lectura_cps": 2.6
+      },
+      {
+       "en_s": 3.8,
+       "cue": "Ninguna",
+       "t": "BAJA · NO SE DETECTÓ (P. 554)",
+       "soporte": "tira de cartón",
+       "lectura_cps": 4.0
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Las bandas se encienden, natural. Con «Ninguna», la banda vacía entra y en el silencio parpadea una vez y se queda; nada más se mueve (quietud antes y durante el golpe).",
+     "efecto": "Exageración reservada del video (CLAUDE §4, principio 10): la banda vacía. Sin rojo: la ausencia no tiene color.",
+     "sonido": "SILENCIO 2 s: sin música ni ambiente, solo el parpadeo, sin efecto. Con «Ni una», la música vuelve en un acorde.",
+     "piezas": [
+      "LaCuenta (niveles, baja, ni)",
+      "GraficoNiveles"
+     ],
+     "existe": "LaCuenta (000·s08) · beats niveles, baja, ni",
+     "cambios": "El rótulo de la banda vacía y el tramo colonial a la izquierda.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot of the same hand-drawn chart: a stepped line crossing three horizontal bands now shaded in three grey values; below them a fourth band, empty, outlined only, with a blank cardboard label strip at its left end. The lowest point of the line just touches the top edge of the empty band without entering it. Large empty negative space in the bottom band. Static camera, absolute stillness."
+    },
+    {
+     "id": "7.10",
+     "inicio": "5:56.1",
+     "voz": "Y en esa cuenta está el régimen contra el que militó de estudiante. [PAUSA 1s] Décadas después, lo midió con la misma vara que a los demás. [PAUSA 0,6s]",
+     "palabras": 25,
+     "pausa_s": 1.6,
+     "dur_s": 9.41,
+     "verbo": "yuxtaponer",
+     "idea": "El volante de 1974 cae sobre el escalón de los años setenta.",
+     "composicion": "El gráfico atenuado. El volante trotskista de la ESC 3 entra y se apoya sobre el escalón de los setenta, en el tercio derecho; la ficha del docenio debajo. Con «la misma vara», una regla horizontal fina cruza todo el gráfico a la misma altura.",
+     "pantalla": [
+      {
+       "en_s": 1.6,
+       "cue": "el régimen",
+       "t": "DOCENIO MILITAR · 1968–1980",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 3.5
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El volante entra en arco y se apoya (papel 0,025); la regla cruza de izquierda a derecha, ligero.",
+     "efecto": "La yuxtaposición deliberada del video (CLAUDE §3).",
+     "sonido": "El papel que se apoya.",
+     "piezas": [
+      "TiempoLargo (volante)",
+      "GraficoNiveles",
+      "Ficha"
+     ],
+     "boceto": null,
+     "boceto_de": "7.9",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of the dimmed stepped-line chart. A small worn political leaflet, blank, rests on top of one high step in the right third, slightly tilted, with a short typed index card under the step. A thin straight horizontal rule runs across the whole chart at one height, drawn with a ruler. Curved pencil arrow showing the leaflet's arc as it landed. Static camera. One small red mark on the corner square of the typed index card."
+    },
+    {
+     "id": "7.11",
+     "inicio": "6:05.5",
+     "voz": "Lo consideró el más corrupto entre los gobiernos de los años sesenta a los ochenta. [PAUSA 1,2s]",
+     "palabras": 15,
+     "pausa_s": 1.2,
+     "dur_s": 5.89,
+     "verbo": "probar",
+     "idea": "Su juicio textual sobre ese régimen.",
+     "composicion": "La cita sobre el gráfico en el tercio superior, en caja negra al 50 %; el volante y su escalón abajo a la derecha.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Lo consideró",
+       "t": "«podemos considerar al régimen militar \"revolucionario\" como el más corrupto del periodo» · P. 441",
+       "soporte": "cita",
+       "lectura_cps": 16.6,
+       "nota": "Propuesta: «CAP. 6 · 1963–1989» pasa a la tira de cartón del docenio o a fuentes.md; con él son 119 caracteres en 5,9 s."
+      },
+      {
+       "en_s": 3.4,
+       "cue": "sesenta",
+       "t": "1963–1989",
+       "soporte": "corchete sobre el eje del gráfico",
+       "sigue_en": "7.12",
+       "lectura_cps": 0.8,
+       "nuevo": true,
+       "nota": "El periodo que dice la voz, como marca sobre las décadas del gráfico, no como otro rótulo de lectura: la cita ya lleva 16,6 c/s. Es el «CAP. 6 · 1963–1989» que la nota de la cita mandaba fuera. Q, cap. 6."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La cita aparece natural; nada más se mueve.",
+     "efecto": "Rojo de corrector: un subrayado corto bajo «el más corrupto».",
+     "sonido": "Lápiz rojo.",
+     "piezas": [
+      "Tarjeta",
+      "TrazoRojo",
+      "GraficoNiveles"
+     ],
+     "boceto": null,
+     "boceto_de": "7.9",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot: the stepped-line chart dim in the lower two thirds with the small leaflet resting on a high step at right. In the upper third, a dark rectangular quote box with grey scribble lines for text, one short phrase underlined. Static camera. One small red mark as the short underline."
+    },
+    {
+     "id": "7.12",
+     "inicio": "6:11.4",
+     "voz": "Y no es el único pico: los niveles más altos coinciden con los gobiernos más autoritarios, del virreinato tardío al gobierno de Fujimori. [PAUSA 1,2s]",
+     "palabras": 23,
+     "pausa_s": 1.2,
+     "dur_s": 8.39,
+     "verbo": "comparar",
+     "idea": "La misma vara a los dos lados: los picos son los autoritarios.",
+     "composicion": "El gráfico entero. Ocho escalones se encienden en ocre de izquierda a derecha; el último, el fujimorato, lleva su ficha a la misma altura que la del docenio. La nota de la p. 532 al pie.",
+     "pantalla": [
+      {
+       "en_s": 6.9,
+       "cue": "Fujimori",
+       "t": "FUJIMORATO · 1990–2000",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 14.8
+      },
+      {
+       "en_s": 4.7,
+       "cue": "autoritarios",
+       "t": "COINCIDEN CON LOS REGÍMENES MÁS AUTORITARIOS · EPÍLOGO, P. 532",
+       "soporte": "tira de cartón",
+       "lectura_cps": 16.8
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El volante se queda quieto; los escalones se encienden en cascada, natural; la ficha del fujimorato entra al final.",
+     "efecto": "Ocre en los picos.",
+     "sonido": "Un tic por pico.",
+     "piezas": [
+      "GraficoNiveles",
+      "Ficha"
+     ],
+     "boceto": null,
+     "boceto_de": "7.9",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of the full stepped-line chart. Eight separate high steps along the line, from left to right, are marked with small ochre highlights. Two typed index cards sit at the same height: one under a step in the right-middle area next to a small leaflet, the other under the last step at the far right. A blank cardboard label strip along the bottom. Static camera. One small red mark on the corner square of the typed index card."
+    },
+    {
+     "id": "7.13",
+     "inicio": "6:19.8",
+     "voz": "Él mismo llamó a sus cálculos estimados preliminares, sujetos a revisión. [PAUSA 1,2s]",
+     "palabras": 11,
+     "pausa_s": 1.2,
+     "dur_s": 4.64,
+     "verbo": "matizar",
+     "idea": "Él mismo puso la cautela.",
+     "composicion": "El mismo encuadre de 7.12; solo entra al pie la fuente.",
+     "pantalla": [
+      {
+       "en_s": 1.9,
+       "cue": "estimados preliminares",
+       "t": "ESTIMADOS PRELIMINARES · P. 57",
+       "soporte": "pie mono",
+       "lectura_cps": 10.9
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Nada se mueve salvo el pie, que aparece natural.",
+     "efecto": "La pantalla no repite la cautela: solo da la fuente.",
+     "sonido": "La pista se sostiene.",
+     "piezas": [
+      "GraficoNiveles"
+     ],
+     "mismo_boceto": "7.12"
+    },
+    {
+     "id": "7.14",
+     "inicio": "6:24.4",
+     "voz": "Entonces, la pregunta de mil novecientos setenta y cuatro tenía respuesta. [PAUSA 0,6s] Los gobiernos cambiaban, y la corrupción subía y bajaba, pero nunca llegó a ser baja. [PAUSA 2s]",
+     "palabras": 26,
+     "pausa_s": 2.6,
+     "dur_s": 10.72,
+     "verbo": "juntar",
+     "idea": "Lo de arriba cambia, lo de abajo persiste: la respuesta de 1974.",
+     "composicion": "Arriba del gráfico vuelve la capa nerviosa de la ESC 4, con los nombres de gobiernos pasando rápido (tercio superior). Abajo, la línea de la corrupción sube y baja despacio y no toca la banda vacía. Es la imagen que junta el episodio.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "apertura",
+      "motivo": "«Entonces»: se abre hasta ver las dos capas a la vez, la que cambia y la que persiste (solemne)."
+     },
+     "movimiento": "La capa de arriba nerviosa (ligero); la de abajo quieta. Mientras la cámara se abre, el gráfico no cambia.",
+     "efecto": "La rima con la ESC 4 (4.9).",
+     "sonido": "La música vuelve presente; respiro de 2 s.",
+     "piezas": [
+      "CapasTiza (capa1)",
+      "GraficoNiveles",
+      "TiempoLargo (gobiernos)"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide shot, slow pull-back arrows at the four corners. Top third: a band of chalk-like scribbles of short names streaming quickly left to right with motion lines. Lower two thirds: the stepped line chart, gently rising and falling, never touching an empty outlined band at the very bottom. Clear horizontal division between the restless top band and the calm chart."
+    }
+   ]
+  },
+  {
+   "s": "ESC 8",
+   "titulo": "La serie",
+   "inicio": "6:35.2",
+   "dur_s": 63.9,
+   "espacio": "El aula: la pizarra con la línea de la serie",
+   "cambia": "De «un libro» a «una serie con mapa: un tramo por botín, cada uno con su cuenta y su denunciante».",
+   "intensidad": 3,
+   "entrada": "Corte de las dos capas a la pizarra: la pregunta se escribe en tiza.",
+   "salida": "La línea baja y aparece el índice con el Prólogo encendido; corte a la cordillera.",
+   "musica": "Sin pista de Suno para el Prólogo. Provisional: `000-quiroz/musica/s10-serie.mp3` (sintetizada) · presente por primera vez sin duelo; baja a casi nada con la ficha de Cueto. [DEFINIR: prompt nuevo, pista J · La serie].",
+   "planos": [
+    {
+     "id": "8.1",
+     "inicio": "6:35.2",
+     "voz": "La pregunta de esta serie es esa: por qué, si cambian los gobiernos, la corrupción nunca llega a ser baja. [PAUSA 1,5s]",
+     "palabras": 20,
+     "pausa_s": 1.5,
+     "dur_s": 7.75,
+     "verbo": "plantear",
+     "idea": "La pregunta de la serie, escrita para anotar.",
+     "composicion": "Pizarra verde de frente. La pregunta en tiza en dos líneas, centrada en el tercio medio. Nada más.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "La pregunta",
+       "t": "¿Por qué, si cambian los gobiernos, la corrupción nunca llega a ser baja?",
+       "soporte": "tiza",
+       "lectura_cps": 9.4
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tiza escribe con la voz (ligero) y la pregunta se queda en la pausa.",
+     "efecto": "Excepción declarada `texto-repite-voz` (decisión de Gerson): es la frase que la gente anota.",
+     "sonido": "Tiza; entra la música presente.",
+     "piezas": [
+      "Pizarra",
+      "Tiza"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Front view of a green chalkboard filling the frame (rendered in grey values). Two centred lines of chalk scribble suggesting a handwritten question, in the middle third, large; the rest of the board empty and dusty. Static camera."
+    },
+    {
+     "id": "8.2",
+     "inicio": "6:42.9",
+     "voz": "Para responderla, la serie sigue su libro en orden, desde mil setecientos cincuenta. [PAUSA 0,6s]",
+     "palabras": 13,
+     "pausa_s": 0.6,
+     "dur_s": 4.66,
+     "verbo": "situar",
+     "idea": "La serie sigue el libro desde 1750.",
+     "composicion": "La pregunta sube y se achica al tercio superior, donde se queda toda la escena. Una línea de tiempo sale de 1750 a la izquierda hacia la derecha, en el tercio medio, con el largo real de sus años.",
+     "pantalla": [
+      {
+       "en_s": 3.1,
+       "cue": "mil setecientos cincuenta",
+       "t": "1750",
+       "soporte": "marca de línea",
+       "lectura_cps": 2.6
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La pregunta sube (natural); la línea sale de 1750, pesado: lo que tiene siglos pesa.",
+     "efecto": "Ninguno.",
+     "sonido": "Un trazo de tiza largo.",
+     "piezas": [
+      "LineaDeTiempo",
+      "Denunciantes (capitulos: la línea)",
+      "Tiza"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Front view of the chalkboard. Upper third: small chalk scribble lines of a question. Middle third: a long horizontal chalk timeline being drawn from a tick at the far left towards the right, the right half still unfinished and dotted. Arrow showing the line growing to the right. Static camera."
+    },
+    {
+     "id": "8.3",
+     "inicio": "6:47.6",
+     "voz": "Y lo corta en tramos según lo que se repartía en cada época: el botín. [PAUSA 0,8s]",
+     "palabras": 15,
+     "pausa_s": 0.8,
+     "dur_s": 5.49,
+     "verbo": "nombrar",
+     "idea": "La línea se corta en tramos: el botín.",
+     "composicion": "Sobre la línea, marcas verticales la dividen en tramos de largo desigual. En el tercio inferior izquierdo, la palabra botín en tiza.",
+     "pantalla": [
+      {
+       "en_s": 4.1,
+       "cue": "el botín",
+       "t": "el botín",
+       "soporte": "tiza",
+       "lectura_cps": 5.8
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Las marcas caen en cascada de izquierda a derecha (ligero); la palabra se escribe al final.",
+     "efecto": "Ninguno.",
+     "sonido": "Golpecitos de tiza.",
+     "piezas": [
+      "LineaDeTiempo",
+      "Tiza",
+      "línea de tiempo por tramos (pieza nueva del guion)"
+     ],
+     "boceto": null,
+     "boceto_de": "8.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Front view of the chalkboard: the long horizontal chalk timeline now divided by short vertical tick marks into segments of unequal length. In the lower-left third, one short chalk word scribble. Small question scribble at the top. Static camera."
+    },
+    {
+     "id": "8.4",
+     "inicio": "6:53.1",
+     "voz": "La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil. [PAUSA 1,2s]",
+     "palabras": 23,
+     "pausa_s": 1.2,
+     "dur_s": 8.39,
+     "verbo": "recorrer",
+     "idea": "Cada tramo tiene su botín, y siguen hasta el 2000.",
+     "composicion": "Los cuatro primeros tramos (tercio izquierdo) se encienden con su objeto encima: una gota de mercurio, un bono, un saco, un riel. Con «y así hasta el año dos mil», la cámara recorre el resto, que se enciende sin nombre, y frena en 2000 a la derecha.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "La plata",
+       "t": "1750–1820",
+       "soporte": "años de tramo",
+       "lectura_cps": 1.1
+      },
+      {
+       "en_s": 2.8,
+       "cue": "préstamos de Londres",
+       "t": "1821–1849",
+       "soporte": "años de tramo",
+       "lectura_cps": 1.6
+      },
+      {
+       "en_s": 3.8,
+       "cue": "el guano",
+       "t": "1840–1859",
+       "soporte": "años de tramo",
+       "lectura_cps": 2.0
+      },
+      {
+       "en_s": 4.7,
+       "cue": "ferrocarriles",
+       "t": "1860–1879",
+       "soporte": "años de tramo",
+       "lectura_cps": 2.4
+      },
+      {
+       "en_s": 6.2,
+       "cue": "año dos mil",
+       "t": "2000",
+       "soporte": "marca de línea",
+       "lectura_cps": 1.8
+      },
+      {
+       "en_s": 0.0,
+       "cue": "La plata",
+       "t": "PLATA Y MERCURIO",
+       "soporte": "nombre de tramo (bajo sus años)",
+       "lectura_cps": 1.9,
+       "nuevo": true,
+       "nota": "Cada tramo lleva su botín escrito bajo sus años: el objeto solo (gota, bono, saco, riel) no nombra el concepto. Cuenta como un solo rótulo con sus años."
+      },
+      {
+       "en_s": 2.8,
+       "cue": "préstamos de Londres",
+       "t": "PRÉSTAMOS DE LONDRES",
+       "soporte": "nombre de tramo (bajo sus años)",
+       "lectura_cps": 3.6,
+       "nuevo": true,
+       "nota": "Tiene 1,0 s antes del tramo siguiente; se queda visible (atenuado) en el tablero que acumula."
+      },
+      {
+       "en_s": 3.8,
+       "cue": "el guano",
+       "t": "GUANO",
+       "soporte": "nombre de tramo (bajo sus años)",
+       "lectura_cps": 1.1,
+       "nuevo": true
+      },
+      {
+       "en_s": 4.7,
+       "cue": "ferrocarriles",
+       "t": "FERROCARRILES",
+       "soporte": "nombre de tramo (bajo sus años)",
+       "lectura_cps": 3.5,
+       "nuevo": true
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "El tiempo que falta: con «y así hasta el año dos mil», recorre hacia la derecha y frena en 2000 (pesado). Mientras los objetos entran, quieta."
+     },
+     "movimiento": "Los objetos entran de a uno con su palabra (natural; la gota con temblor de líquido 0,12); después viaja la cámara con todo quieto.",
+     "efecto": "Los tramos recorridos se encienden; lo que falta, punteado. [DEFINIR: los tramos V en adelante, sin nombre hasta leer los cap. 3 a 7].",
+     "sonido": "Un tic por tramo que se enciende (CLAUDE §4, el movimiento guía).",
+     "piezas": [
+      "LineaDeTiempo",
+      "GotaMercurio",
+      "obj-10-bono-deuda-externa.png",
+      "obj-02-saco-guano-cerrado.png",
+      "riel (pieza nueva, SVG en código)"
+     ],
+     "boceto": null,
+     "boceto_de": "8.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Front view of the chalkboard timeline. Over the first four segments on the left half, four small objects sit on the line: a liquid droplet, a folded bond certificate, a tied sack, a short rail section. The remaining segments to the right are lit only with tick marks, then fade to dots. A long camera-move arrow runs along the line from left to right and stops at the far-right end."
+    },
+    {
+     "id": "8.5",
+     "inicio": "7:01.4",
+     "voz": "Un tramo por botín. [PAUSA 1,2s]",
+     "palabras": 4,
+     "pausa_s": 1.2,
+     "dur_s": 2.45,
+     "verbo": "concluir",
+     "idea": "La regla de la serie, en cuatro palabras.",
+     "composicion": "La línea entera a la vista, de 1750 a 2000, centrada; la pregunta chica arriba. Nada nuevo.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Nada se mueve: el remate necesita quietud.",
+     "efecto": "Ninguno.",
+     "sonido": "La música respira.",
+     "piezas": [
+      "LineaDeTiempo"
+     ],
+     "mismo_boceto": "8.4"
+    },
+    {
+     "id": "8.6",
+     "inicio": "7:03.9",
+     "voz": "Cada tramo trae su cuenta: la cifra que Quiroz calculó para esa época. [PAUSA 0,8s] Cómo la sacó, lo vemos en el primer episodio. [PAUSA 1s]",
+     "palabras": 22,
+     "pausa_s": 1.8,
+     "dur_s": 8.68,
+     "verbo": "prometer",
+     "idea": "Cada tramo tendrá su cifra; todavía está vacía.",
+     "composicion": "Debajo de cada uno de los cuatro tramos encendidos, una casilla de cifra vacía con su cuadro debajo, en el tercio inferior izquierdo. Las casillas no se llenan.",
+     "pantalla": [
+      {
+       "en_s": 0.9,
+       "cue": "su cuenta",
+       "t": "¿?",
+       "soporte": "casilla de cifra ×4",
+       "lectura_cps": 0.3
+      },
+      {
+       "en_s": 1.6,
+       "cue": "la cifra",
+       "t": "CUADROS 1.1 Y 1.2 · A.3 · A.3 · A.3 Y A.4",
+       "soporte": "pie de casilla",
+       "lectura_cps": 5.8
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Las casillas aparecen en cascada (ligero) y se quedan vacías.",
+     "efecto": "Ninguno.",
+     "sonido": "Un tic por casilla.",
+     "piezas": [
+      "LineaDeTiempo",
+      "casillas de cifra (pieza nueva del guion)",
+      "Tiza"
+     ],
+     "boceto": null,
+     "boceto_de": "8.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Front view of the chalkboard timeline with small objects on the first four segments. Under each of those four segments hangs an empty square box with a question-mark-like scribble inside and a tiny line of chalk scribble beneath. The boxes are clearly empty. Static camera."
+    },
+    {
+     "id": "8.7",
+     "inicio": "7:12.6",
+     "voz": "Y en cada capítulo de su libro hay alguien que denunció. [PAUSA 0,5s] Quiroz lo contó desde ellos, y nosotros también. [PAUSA 1s]",
+     "palabras": 19,
+     "pausa_s": 1.5,
+     "dur_s": 7.44,
+     "verbo": "presentar",
+     "idea": "Cada capítulo tiene un denunciante.",
+     "composicion": "Sobre la línea, siete cuadritos de corrector, uno por capítulo, a lo largo de la línea. Solo el primero, a la izquierda, lleva nombre legible.",
+     "pantalla": [
+      {
+       "en_s": 2.5,
+       "cue": "alguien que denunció",
+       "t": "ANTONIO DE ULLOA · 1758",
+       "soporte": "tira de cartón",
+       "lectura_cps": 4.7
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Los cuadritos se encienden de izquierda a derecha con un tic cada uno (ligero).",
+     "efecto": "Rojo de corrector en los siete cuadritos: señalan a quienes señalaron. Los otros seis nombres entran en su episodio (acta, hallazgo 14).",
+     "sonido": "Siete tics.",
+     "piezas": [
+      "LineaDeTiempo",
+      "Denunciantes (denunciantes)",
+      "TrazoRojo"
+     ],
+     "boceto": null,
+     "boceto_de": "8.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Front view of the chalkboard timeline. Seven tiny square marks are placed above the line at irregular intervals from left to right; only the first, far left, has a blank cardboard label strip next to it. Static camera. One small red mark: the seven tiny squares are drawn as small red ticks."
+    },
+    {
+     "id": "8.8",
+     "inicio": "7:20.0",
+     "voz": "En cada tramo, las preguntas son las mismas: desde cuándo, quiénes, cómo, cuánto. [PAUSA 0,5s]",
+     "palabras": 13,
+     "pausa_s": 0.5,
+     "dur_s": 4.56,
+     "verbo": "ordenar",
+     "idea": "Las preguntas fijas de cada episodio.",
+     "composicion": "La línea se corre a la izquierda y se atenúa; en el tercio derecho, cuatro preguntas en columna, en tiza, una por línea.",
+     "pantalla": [
+      {
+       "en_s": 2.5,
+       "cue": "desde cuándo",
+       "t": "¿DESDE CUÁNDO?",
+       "soporte": "tiza",
+       "lectura_cps": 6.8
+      },
+      {
+       "en_s": 3.1,
+       "cue": "quiénes",
+       "t": "¿QUIÉNES?",
+       "soporte": "tiza",
+       "lectura_cps": 6.2
+      },
+      {
+       "en_s": 3.4,
+       "cue": "cómo",
+       "t": "¿CÓMO?",
+       "soporte": "tiza",
+       "lectura_cps": 5.2
+      },
+      {
+       "en_s": 3.8,
+       "cue": "cuánto",
+       "t": "¿CUÁNTO?",
+       "soporte": "tiza",
+       "lectura_cps": 10.5
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Cada pregunta se escribe con su palabra (ligero).",
+     "efecto": "Excepción declarada `texto-repite-voz`: las cinco preguntas son la ficha que vuelve en cada episodio.",
+     "sonido": "Tiza en cada pregunta.",
+     "piezas": [
+      "Pizarra",
+      "Tiza"
+     ],
+     "boceto": null,
+     "boceto_de": "8.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Front view of the chalkboard. Left two thirds: the timeline, dimmed. Right third: a vertical column of four short chalk scribble lines, evenly spaced, with space for a fifth below. Static camera."
+    },
+    {
+     "id": "8.9",
+     "inicio": "7:24.6",
+     "voz": "Y si castigaron a alguien. [PAUSA 1,5s]",
+     "palabras": 5,
+     "pausa_s": 1.5,
+     "dur_s": 3.06,
+     "verbo": "señalar",
+     "idea": "La quinta pregunta, la que acusa: ¿impunes?",
+     "composicion": "La quinta pregunta se escribe abajo de la columna y se subraya en rojo; es el único foco.",
+     "pantalla": [
+      {
+       "en_s": 0.6,
+       "cue": "castigaron",
+       "t": "¿IMPUNES?",
+       "soporte": "tiza",
+       "lectura_cps": 3.7
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La tiza escribe; el subrayado rojo corre de una vez (tenso).",
+     "efecto": "Rojo de culpa: la impunidad.",
+     "sonido": "Tiza y el trazo del corrector.",
+     "piezas": [
+      "Tiza",
+      "TrazoRojo"
+     ],
+     "boceto": null,
+     "boceto_de": "8.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Front view of the chalkboard, right third: a column of five short chalk scribble lines; the fifth, at the bottom, slightly larger and underlined. Timeline dim on the left. Static camera. One small red mark as the underline of the fifth line."
+    },
+    {
+     "id": "8.10",
+     "inicio": "7:27.6",
+     "voz": "Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo. [PAUSA 0,5s] Escribió que únicamente nos quedaba leer y estudiar sus publicaciones. [PAUSA 1s]",
+     "palabras": 23,
+     "pausa_s": 1.5,
+     "dur_s": 8.69,
+     "verbo": "volver",
+     "idea": "El amigo deja la tarea: leerlo.",
+     "composicion": "La pizarra se atenúa; al centro vuelve la ficha de Cueto de la ESC 2, con una línea más. Debajo, la cita textual. Es el plano más largo de la escena: su peso.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Marcos Cueto",
+       "t": "MARCOS CUETO · PRÓLOGO, PP. 15–29 · RÍO DE JANEIRO · FEBRERO DE 2013",
+       "soporte": "ficha a máquina (la de 2.3)",
+       "lectura_cps": 7.8
+      },
+      {
+       "en_s": 4.6,
+       "cue": "Escribió",
+       "t": "«Únicamente nos queda leer y estudiar sus publicaciones» · p. 29",
+       "soporte": "cita",
+       "lectura_cps": 15.6
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La ficha vuelve deslizándose (natural); solo la línea nueva se teclea; la cita aparece solemne.",
+     "efecto": "El retorno de Cueto (ESC 2 → ESC 8).",
+     "sonido": "La música baja a casi nada.",
+     "piezas": [
+      "Ficha",
+      "Tarjeta"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: the chalkboard behind, dimmed and out of focus. Centre: a typed index card with a tiny square mark in its corner, and below it a short quote block of grey scribble lines. Lots of quiet space around. Static camera. One small red mark on the corner square of the typed index card."
+    },
+    {
+     "id": "8.11",
+     "inicio": "7:36.3",
+     "voz": "Eso vamos a hacer. [PAUSA 1,5s]",
+     "palabras": 4,
+     "pausa_s": 1.5,
+     "dur_s": 2.75,
+     "verbo": "cerrar",
+     "idea": "La línea se vuelve el índice de la serie.",
+     "composicion": "La línea baja y sale; arriba aparece el índice de la serie, con el Prólogo encendido.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Eso",
+       "t": "ÍNDICE · PRÓLOGO",
+       "soporte": "IndiceSerie",
+       "lectura_cps": 5.8
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La línea baja (pesado); el índice entra (solemne) y el Prólogo se enciende.",
+     "efecto": "Gramática de la serie (§1.3).",
+     "sonido": "La música resuelve; respiro.",
+     "piezas": [
+      "IndiceSerie",
+      "Denunciantes (serie)"
+     ],
+     "existe": "Denunciantes (000·s10) · beat serie + IndiceSerie"
+    }
+   ]
+  },
+  {
+   "s": "ESC 9",
+   "titulo": "Huancavelica, 1758",
+   "inicio": "7:39.1",
+   "dur_s": 22.0,
+   "espacio": "El lugar: la cordillera y la mina",
+   "cambia": "De «vamos a leerlo» a «el libro empieza con un honesto que pierde».",
+   "intensidad": 4,
+   "entrada": "Corte J: el viento de altura entra antes que la cordillera.",
+   "salida": "Corte a negro de 10 cuadros con «Y perdió»: todo el sonido se corta con el negro (transición dura declarada).",
+   "musica": "Propuesta: el violone solo de `ep1-tension.wav` (Ep. 1, prompt escrito en `prompts-suno-ep1-a-ep4.md`, sin generar): el puente suena ya al color del Ep. 1. Hoy no hay pista. Viento de altura (000·s10).",
+   "planos": [
+    {
+     "id": "9.1",
+     "inicio": "7:39.1",
+     "voz": "El libro empieza con un marino español que llega a Huancavelica en mil setecientos cincuenta y ocho. [PAUSA 0,6s]",
+     "palabras": 17,
+     "pausa_s": 0.6,
+     "dur_s": 5.91,
+     "verbo": "situar",
+     "idea": "Dónde empieza el libro: Huancavelica, 1758.",
+     "composicion": "Perfil de cordillera de lado a lado en el tercio inferior; un punto rojo baja por la ladera hasta el pueblo, en el tercio derecho. La ficha arriba a la izquierda.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "El libro empieza",
+       "t": "HUANCAVELICA · NOVIEMBRE DE 1758 · ≈ 3600 M S. N. M.",
+       "soporte": "ficha a máquina",
+       "sigue": 1,
+       "lectura_cps": 4.2,
+       "nota": "Entra con la primera palabra y queda arriba a la izquierda durante 9.2."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El punto baja por la ladera, pesado: llegar al lugar es descender.",
+     "efecto": "El punto en rojo: marca del corrector sobre el lugar del episodio siguiente.",
+     "sonido": "Viento de altura.",
+     "piezas": [
+      "Denunciantes (cordillera, huanca, altura)",
+      "Cordillera"
+     ],
+     "existe": "Denunciantes (000·s10) · beats cordillera, huanca, altura"
+    },
+    {
+     "id": "9.2",
+     "inicio": "7:45.0",
+     "voz": "Ahí estaba la única mina importante de mercurio de América, y ese mercurio servía para refinar la plata. [PAUSA 1s]",
+     "palabras": 18,
+     "pausa_s": 1.0,
+     "dur_s": 6.62,
+     "verbo": "transformar",
+     "idea": "El mercurio era la llave de la plata.",
+     "composicion": "Una gota de mercurio al centro, grande; se vuelve una barra de plata en el mismo lugar.",
+     "pantalla": [
+      {
+       "en_s": 2.2,
+       "cue": "mercurio",
+       "t": "MERCURIO · LA ÚNICA MINA IMPORTANTE DE AMÉRICA",
+       "soporte": "tira de cartón",
+       "lectura_cps": 10.4,
+       "nuevo": true,
+       "agregar_en": "Denunciantes (000·s10) · beats mercurio, plata",
+       "lineas": [
+        "MERCURIO",
+        "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"
+       ],
+       "nota": "La ficha de Huancavelica (sigue desde 9.1) se atenúa. Q, cap. 1, p. 59."
+      },
+      {
+       "en_s": 4.7,
+       "cue": "refinar",
+       "t": "SIRVE PARA REFINAR LA PLATA",
+       "soporte": "etiqueta junto a la barra",
+       "lectura_cps": 14.1,
+       "nuevo": true,
+       "agregar_en": "Denunciantes (000·s10) · beats mercurio, plata",
+       "nota": "Junto a la barra. Ojo: la gota que «se vuelve» barra puede leerse como que el mercurio se convierte en plata (ver dudas)."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "La gota tiembla (líquido 0,12) y se transforma en barra, natural.",
+     "efecto": "Ninguno.",
+     "sonido": "La gota; un golpe de metal apagado al ser barra.",
+     "piezas": [
+      "Denunciantes (mercurio, plata)",
+      "GotaMercurio",
+      "obj-29-barra-plata.png (por generar; hoy, la plata dibujada del 000)"
+     ],
+     "existe": "Denunciantes (000·s10) · beats mercurio, plata"
+    },
+    {
+     "id": "9.3",
+     "inicio": "7:51.6",
+     "voz": "El marino, Antonio de Ulloa, venía a gobernar la provincia y a vigilar la mina. [PAUSA 1s]",
+     "palabras": 15,
+     "pausa_s": 1.0,
+     "dur_s": 5.69,
+     "verbo": "presentar",
+     "idea": "Quién llega: Ulloa, a vigilar la mina.",
+     "composicion": "Presentación de personaje: el medallón de Ulloa y su ficha en primer plano, al centro; la cordillera detrás, desenfocada y oscura.",
+     "pantalla": [
+      {
+       "en_s": 0.6,
+       "cue": "Antonio de Ulloa",
+       "t": "ANTONIO DE ULLOA · CAPITÁN DE NAVÍO · GOBERNADOR DE HUANCAVELICA, 1758–1764",
+       "soporte": "ficha a máquina",
+       "lectura_cps": 14.7
+      }
+     ],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "El medallón entra solemne al centro; a los 1,3 s viaja en arco hasta el lado de la ficha (la presentación de personaje del 0·3).",
+     "efecto": "Medallón redibujado a mano desde un retrato de dominio público; si no hay, silueta [VERIFICAR]. Nunca una cara generada.",
+     "sonido": "Viento; un acorde grave del violone.",
+     "piezas": [
+      "medallon-ulloa.png (por generar; espera el retrato)",
+      "sustituto: medallón de silueta",
+      "Ficha",
+      "Cordillera"
+     ],
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: a mountain ridge silhouette blurred and darkened in the background. Centre foreground: an oval portrait medallion with a blank face and a naval coat collar suggested, next to a typed index card with a tiny square mark. Curved arrow showing the medallion moving from centre to the left side of the card. Static camera. One small red mark on the corner square of the typed index card."
+    },
+    {
+     "id": "9.4",
+     "inicio": "7:57.3",
+     "voz": "Intentó limpiarla. [PAUSA 0,5s] Y perdió. [PAUSA 2s]",
+     "palabras": 4,
+     "pausa_s": 2.5,
+     "dur_s": 3.75,
+     "verbo": "cortar",
+     "idea": "Lo intentó y perdió: el corte es su derrota.",
+     "composicion": "La mina en grabado, quieta, de frente, llenando el cuadro. Con «Y perdió», negro.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Nada se mueve en la mina. Corte a negro de 10 cuadros con «Y perdió».",
+     "efecto": "Transición dura declarada (diagnóstico §8).",
+     "sonido": "En «Y perdió», todo se corta con el negro; después, silencio hasta el cierre.",
+     "piezas": [
+      "Denunciantes (limpiar, perdio)"
+     ],
+     "existe": "Denunciantes (000·s10) · beats limpiar, perdio"
+    }
+   ]
+  },
+  {
+   "s": "ESC 10",
+   "titulo": "Cierre",
+   "inicio": "8:01.0",
+   "dur_s": 9.7,
+   "espacio": "El libro: las pruebas de imprenta que se cierran",
+   "cambia": "De la derrota de Ulloa al libro cerrado y la promesa del episodio siguiente.",
+   "intensidad": 1,
+   "entrada": "Del negro vuelven las pruebas de imprenta.",
+   "salida": "Tarjeta con la gota que late; el tema sigue unos 5 s y se apaga.",
+   "musica": "Tema del canal: `tema-canal.wav` (prompt escrito, sin generar; si Gerson lo aprueba, reemplaza al sintetizado). Hoy suena `s07-tema.mp3`, sintetizado · protagonista: entra con el negro ~3 s antes de la tarjeta y sigue ~5 s después.",
+   "planos": [
+    {
+     "id": "10.1",
+     "inicio": "8:01.0",
+     "voz": "[PAUSA 2,5s]",
+     "palabras": 0,
+     "pausa_s": 2.5,
+     "dur_s": 2.5,
+     "verbo": "cerrar",
+     "idea": "El libro se cierra; no se limpia todavía.",
+     "composicion": "Mesa en cenital; las pruebas de la ESC 1 al centro se cierran como libro.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta"
+     },
+     "movimiento": "Las pruebas se cierran (solemne) y quedan quietas 2 s.",
+     "efecto": "Sin limpieza: queda para el final de la serie [DEFINIR, duda 5 de Gerson].",
+     "sonido": "Entra el tema del canal con el negro anterior.",
+     "piezas": [
+      "Cierre (cerrar)",
+      "PruebasDeImprenta",
+      "fondo-mesa-historiador.png (galería del 0·3)"
+     ],
+     "existe": "Cierre · beat cerrar",
+     "cambios": "limpiar: false."
+    },
+    {
+     "id": "10.2",
+     "inicio": "8:03.5",
+     "voz": "Próximo episodio: La plata y el mercurio.",
+     "palabras": 7,
+     "pausa_s": 0,
+     "dur_s": 2.19,
+     "cola_s": 5.0,
+     "dur_pantalla_s": 7.19,
+     "verbo": "prometer",
+     "idea": "Lo que viene: Huancavelica, la plata y el mercurio.",
+     "composicion": "Negro; la tarjeta al centro, con la gota de mercurio que late encima.",
+     "pantalla": [
+      {
+       "en_s": 0.0,
+       "cue": "Próximo",
+       "t": "PRÓXIMO · HUANCAVELICA, 1758 · LA PLATA Y EL MERCURIO",
+       "soporte": "tarjeta PRÓXIMO",
+       "lectura_cps": 7.4
+      }
+     ],
+     "camara": {
+      "tipo": "acercamiento",
+      "motivo": "La música se queda sobre el final: el plano respira mientras se asienta la tristeza (5 % en todo el plano, muy despacio)."
+     },
+     "movimiento": "La gota late (ligero); la cámara se acerca muy despacio.",
+     "efecto": "Fundido a negro al final.",
+     "sonido": "El tema, protagonista, ~5 s después de la voz.",
+     "piezas": [
+      "Cierre (proximo, emblema)",
+      "GotaMercurio"
+     ],
+     "existe": "Cierre · beats negro, tarjeta",
+     "cambios": "Texto de la tarjeta y la gota en lugar del emblema anterior."
+    }
+   ]
+  }
+ ]
+}

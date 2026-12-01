@@ -15,7 +15,7 @@ export async function resolverEscenas(videoId: string, escenas: Escena[], fps: n
       for (const [src, provisional] of candidatosVoz(videoId, e.id)) {
         try {
           const d = await getAudioDurationInSeconds(staticFile(src));
-          const frames = Math.ceil((d + (e.cola_s ?? COLA_S)) * fps);
+          const frames = Math.ceil(((e.voz_retraso_s ?? 0) + d + (e.cola_s ?? COLA_S)) * fps);
           const k = d / e.duracion_s;
           const beats = e.beats_ajustados
             ? e.beats

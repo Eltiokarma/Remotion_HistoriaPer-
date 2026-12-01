@@ -3,9 +3,11 @@ import { AbsoluteFill, Sequence } from 'remotion';
 import { Atmosfera } from '../components/atmosfera/Atmosfera';
 import { PrecargaTexturas } from '../components/atmosfera/PrecargaTexturas';
 import { MezclaEscena } from '../components/audio/MezclaEscena';
+import { Rotulos } from '../components/texto/Rotulos';
 import { framesSinVoz } from '../direction/voz';
 import { COMPONENTES } from '../escenas';
 import type { EscenaResuelta, VideoData } from '../esquema';
+import type { Rotulo } from '../esquemaRotulos';
 import { fuente } from '../estilo/fuentes';
 
 const J_FRAMES = 12; // el sonido de la escena siguiente entra antes que su imagen
@@ -25,6 +27,37 @@ const EscenaFaltante: React.FC<{ nombre: string; color: string }> = ({ nombre, c
   </AbsoluteFill>
 );
 
+/**
+ * La imagen de una escena: su componente y, si la toma de voz cuenta varias cosas, los tramos que
+ * siguen (cada uno con su componente, desde su segundo, con los beats contados desde su comienzo).
+ * Encima, la capa de rótulos de la escena (los datos clave que dice la voz, CLAUDE.md §5).
+ */
+const Imagen: React.FC<{ escena: EscenaResuelta; video: VideoData }> = ({ escena: e, video }) => {
+  const fps = video.fps;
+  const partes = [
+    { desde: 0, componente: e.componente, props: e.props, beats: e.beats },
+    ...(e.tramos ?? []).map((tr) => ({ desde: Math.round(tr.desde_s * fps), componente: tr.componente, props: tr.props, beats: tr.beats })),
+  ];
+  const rotulos = (e.props as { rotulos?: Rotulo[] }).rotulos ?? [];
+  return (
+    <>
+      {partes.map((p, i) => {
+        const Comp = COMPONENTES[p.componente as keyof typeof COMPONENTES];
+        const hasta = i + 1 < partes.length ? partes[i + 1].desde : e.frames;
+        const s0 = p.desde / fps;
+        const beats = i === 0 ? p.beats : Object.fromEntries(Object.entries(p.beats).map(([n, v]) => [n, Math.max(0, v - s0)]));
+        const sub: EscenaResuelta = i === 0 ? e : { ...e, id: `${e.id}t${i}`, componente: p.componente, beats, props: p.props, frames: hasta - p.desde };
+        return (
+          <Sequence key={i} from={p.desde} durationInFrames={Math.max(1, hasta - p.desde)} name={i === 0 ? p.componente : `tramo ${i} · ${p.componente}`}>
+            {Comp ? <Comp escena={sub} props={p.props} video={video} /> : <EscenaFaltante nombre={p.componente} color={video.paleta.papel} />}
+          </Sequence>
+        );
+      })}
+      {rotulos.length ? <Rotulos rotulos={rotulos} paleta={video.paleta} fps={fps} escenaId={e.id} /> : null}
+    </>
+  );
+};
+
 /** Formato largo (16:9): arma las escenas del JSON, su audio con cortes J/L y la capa de película. */
 export const VideoLargo: React.FC<PropsVideo> = ({ video, resueltas, soloEscena }) => {
   const todas: EscenaResuelta[] = resueltas ?? video.escenas.map((e) => ({ ...e, frames: framesSinVoz(e, video.fps), vozSrc: null, vozProvisional: false }));
@@ -33,7 +66,6 @@ export const VideoLargo: React.FC<PropsVideo> = ({ video, resueltas, soloEscena 
   return (
     <AbsoluteFill style={{ backgroundColor: video.paleta.fondo }}>
       {escenas.map((e, i) => {
-        const Comp = COMPONENTES[e.componente as keyof typeof COMPONENTES];
         const inicio = desde;
         desde += e.frames;
         // Cortes J/L por defecto; un corte duro se declara con "transicion_salida": "duro".
@@ -43,7 +75,7 @@ export const VideoLargo: React.FC<PropsVideo> = ({ video, resueltas, soloEscena 
         return (
           <Fragment key={e.id}>
             <Sequence from={inicio} durationInFrames={e.frames} name={`${e.id} · ${e.componente}`}>
-              {Comp ? <Comp escena={e} props={e.props} video={video} /> : <EscenaFaltante nombre={e.componente} color={video.paleta.papel} />}
+              <Imagen escena={e} video={video} />
             </Sequence>
             <Sequence from={inicio - j} durationInFrames={e.frames + j + l} name={`${e.id} · audio`} layout="none">
               <MezclaEscena escena={e} videoId={video.id} fps={video.fps} j={j} l={l} />

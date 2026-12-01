@@ -99,6 +99,23 @@ function revisar(carpeta: string): { errores: number; avisos: number } {
       if (v > tope) errores.push(`${e.id}: el beat "${b}" (${v} s) cae después del final de la escena (${tope.toFixed(1)} s)`);
     }
 
+    // los tramos (otra imagen sobre la misma toma): sus beats son de la escena, y su componente los usa
+    for (const [i, tr] of (e.tramos ?? []).entries()) {
+      const de = CATALOGO[tr.componente as keyof typeof CATALOGO];
+      const suyos = new Set(Object.keys(de?.beats ?? {}));
+      for (const [b, v] of Object.entries(tr.beats)) {
+        if (v > tope) errores.push(`${e.id} · tramo ${i + 1}: el beat "${b}" (${v} s) cae después del final de la escena (${tope.toFixed(1)} s)`);
+        if (de && !suyos.has(b)) avisos.push(`${e.id} · tramo ${i + 1}: ${tr.componente} no usa el beat "${b}"`);
+      }
+    }
+    // los rótulos: dentro de la escena, y con tiempo para leerlos (17 caracteres por segundo, CLAUDE.md §5)
+    for (const r of ((e.props as { rotulos?: { en: number; hasta?: number; texto: string | string[]; pie?: string; forma: string }[] }).rotulos ?? [])) {
+      const texto = [...(Array.isArray(r.texto) ? r.texto : [r.texto]), r.pie ?? ''].join(' ').trim();
+      if (r.en > tope) errores.push(`${e.id}: el rótulo «${texto.slice(0, 40)}» entra después del final de la escena`);
+      const dura = (r.hasta ?? tope) - r.en;
+      if (r.forma !== 'tiza' && dura < texto.length / 17) avisos.push(`${e.id}: el rótulo «${texto.slice(0, 40)}» dura ${dura.toFixed(1)} s y pide ${(texto.length / 17).toFixed(1)} s para leerse (17 c/s)`);
+    }
+
     if (audio?.musica && !existsSync(path.join(PUBLIC, 'videos', video.id, 'musica', audio.musica.archivo))) {
       errores.push(`${e.id}: no existe la música public/videos/${video.id}/musica/${audio.musica.archivo}`);
     }

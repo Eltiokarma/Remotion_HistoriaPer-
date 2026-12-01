@@ -1,0 +1,434 @@
+import { Fragment, type CSSProperties } from 'react';
+import { AbsoluteFill, Img, staticFile, useCurrentFrame } from 'remotion';
+import type { z } from 'zod';
+import { Pizarra } from '../../components/atmosfera/Pizarra';
+import { Sfx } from '../../components/audio/Sfx';
+import { Engranaje } from '../../components/graficos/Engranaje';
+import { TextoTiza, TIZA } from '../../components/texto/Tiza';
+import { TrazoRojo } from '../../components/texto/TrazoRojo';
+import { asienta, clamp, mix, tramo } from '../../direction/anim';
+import { azar } from '../../direction/azar';
+import type { EscenaProps, Paleta } from '../../esquema';
+import { compartido, delVideo } from '../../estilo/recursos';
+import { fuente } from '../../estilo/fuentes';
+import type { esquema } from './esquema';
+
+type P = z.infer<typeof esquema>;
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type C = any; // una capa ya validada (el esquema es recursivo: zod no da un tipo cómodo)
+
+const SALIDA = 0.45;
+
+const colorDe = (c: string | undefined, pal: Paleta): string => {
+  if (!c) return pal.fondo;
+  if (c.startsWith('#') || c.startsWith('rgb')) return c;
+  const m: Record<string, string> = { papel: pal.papel, tinta: '#33251a', ocre: pal.ocre, rojo: pal.rojo, verde: pal.verde, tiza: TIZA, fondo: pal.fondo };
+  return m[c] ?? c;
+};
+
+/** Valor de una propiedad a lo largo de los movimientos (`mueve`): cada uno parte de donde dejó el anterior. */
+const recorrido = (t: number, c: C, campo: 'x' | 'y' | 'escala' | 'rot', base: number): number => {
+  let v = base;
+  for (const m of c.mueve ?? []) {
+    if (m[campo] === undefined) continue;
+    v = mix(v, m[campo], tramo(t, m.en, m.dura, m.peso));
+  }
+  return v;
+};
+
+/** Cuánto está la capa: entrada (0→1) por su modo, menos la salida. */
+const presencia = (t: number, c: C) => {
+  const k = c.entra === 'corte' ? (t >= c.en ? 1 : 0) : tramo(t, c.en, c.dura, c.entra === 'cae' ? 'tenso' : c.peso);
+  const s = c.sale === undefined ? 0 : tramo(t, c.sale, SALIDA, 'natural');
+  return { k, s, visible: t >= c.en - 0.001 && s < 1 };
+};
+
+const Silueta: React.FC<{ color: string }> = ({ color }) => (
+  <svg viewBox="0 0 40 100" width="100%" height="100%" style={{ display: 'block' }}>
+    <g fill={color}>
+      <ellipse cx="20" cy="14" rx="8" ry="9.5" />
+      <path d="M6 100 L7 44 C7 32 12 27 20 27 C28 27 33 32 33 44 L34 100 Z" />
+    </g>
+  </svg>
+);
+
+/** Tira de cartón pegada al objeto (como las de la muestra 16, versión E6): cae y se clava, sin deformar el texto. */
+const Etiqueta: React.FC<{ e: C; t: number; pal: Paleta }> = ({ e, t, pal }) => {
+  if (t < e.en) return null;
+  const k = tramo(t, e.en, 0.32, 'tenso');
+  const sale = e.hasta === undefined ? 0 : tramo(t, e.hasta, 0.4, 'natural');
+  if (sale >= 1) return null;
+  const lineas: string[] = Array.isArray(e.texto) ? e.texto : [e.texto];
+  const pos: CSSProperties =
+    e.lado === 'abajo' ? { left: '50%', top: `calc(100% + ${e.margen}px)`, transform: 'translateX(-50%)' }
+    : e.lado === 'arriba' ? { left: '50%', bottom: `calc(100% + ${e.margen}px)`, transform: 'translateX(-50%)' }
+    : e.lado === 'izq' ? { right: `calc(100% + ${e.margen}px)`, top: '50%', transform: 'translateY(-50%)' }
+    : { left: `calc(100% + ${e.margen}px)`, top: '50%', transform: 'translateY(-50%)' };
+  // jerarquía tipográfica (diseño y animación, «Carácter»): el nombre o la cifra mandan; el cargo o la unidad acompañan
+  const estilo = e.estilo ?? (lineas.length > 1 ? 'persona' : 'nota');
+  const l1: CSSProperties = estilo === 'dato'
+    ? { fontFamily: fuente.titulo, fontSize: e.size * 1.7, color: pal.papel, lineHeight: 1.0, letterSpacing: '0.01em' }
+    : estilo === 'persona'
+      ? { fontFamily: fuente.imprenta, fontSize: e.size * 1.3, color: pal.papel, lineHeight: 1.1, letterSpacing: '0.04em' }
+      : { fontFamily: fuente.imprenta, fontSize: e.size * 1.1, color: pal.papel, lineHeight: 1.15, letterSpacing: '0.04em' };
+  const l2: CSSProperties = { fontFamily: fuente.mono, fontSize: Math.max(15, e.size * 0.7), color: pal.ocre, letterSpacing: '0.14em', lineHeight: 1.35, marginTop: 4 };
+  return (
+    <div style={{ position: 'absolute', ...pos, opacity: clamp(k * 3) * (1 - sale) }}>
+      <div style={{ background: 'rgba(36,26,19,.94)', boxShadow: '0 2px 3px rgba(0,0,0,.5), 0 10px 22px rgba(0,0,0,.35)',
+        padding: '10px 20px 11px 16px', borderLeft: `4px solid ${pal.rojo}`, whiteSpace: 'nowrap',
+        transform: `translateY(${(1 - k) * -22}px) rotate(${-0.6 + asienta(t, e.en + 0.32, 1.0, 16, 7)}deg)` }}>
+        {lineas.map((l, i) => <div key={i} style={i ? l2 : l1}>{l}</div>)}
+      </div>
+    </div>
+  );
+};
+
+/** Máscara de borde suave en % de la caja (CSS mask, dos degradados que se intersecan). */
+const mascaraCss = (m: C): CSSProperties => {
+  const v = `linear-gradient(to bottom, transparent ${m.y0 - m.suave}%, #000 ${m.y0}%, #000 ${m.y1}%, transparent ${m.y1 + m.suave}%)`;
+  const h = `linear-gradient(to right, transparent ${m.x0 - m.suave}%, #000 ${m.x0}%, #000 ${m.x1}%, transparent ${m.x1 + m.suave}%)`;
+  return { maskImage: `${v}, ${h}`, WebkitMaskImage: `${v}, ${h}`, maskComposite: 'intersect', WebkitMaskComposite: 'source-in' } as CSSProperties;
+};
+
+/**
+ * La imagen. Con `deriva` y recorte (`h`), lo que se ve dentro del recorte se corre despacio (una franja de mar, un
+ * cielo ancho): se mueve el encuadre de una sola imagen completa, sin copias ni máscaras que deformen.
+ */
+const Teselas: React.FC<{ src: string; w: number; h?: number; encuadre: string; corrido: number }> = ({ src, w, h, encuadre, corrido }) => {
+  const [ex, ey] = encuadre.split(' ');
+  const pos = h && corrido ? `${clamp(parseFloat(ex) + corrido, 0, 100)}% ${ey ?? '50%'}` : encuadre;
+  return <Img src={src} style={{ width: w, display: 'block', ...(h ? { height: h, objectFit: 'cover', objectPosition: pos } : {}) }} />;
+};
+
+/** Bandada: cada ave cruza el área a su velocidad y aletea; todo sale de la semilla (el mismo vuelo en cada render). */
+const Aves: React.FC<{ c: C; t: number; color: string }> = ({ c, t, color }) => {
+  const r = azar(c.semilla);
+  const W = c.w, H = c.h ?? 300;
+  const aves = Array.from({ length: c.n }, () => ({ x: r.n() * (W + 200), y: r.rango(0.1, 0.9) * H, v: c.vel * r.rango(0.75, 1.25), f: r.rango(2.2, 3.6), s: c.size * r.rango(0.7, 1.2), fase: r.n() * 6.28 }));
+  return (
+    <svg width={W} height={H} style={{ overflow: 'visible', display: 'block' }}>
+      {aves.map((a, i) => {
+        const x = ((((a.x + a.v * t) % (W + 200)) + (W + 200)) % (W + 200)) - 100;
+        const y = a.y + 8 * Math.sin(t * 0.6 + a.fase);
+        const ala = a.s * (0.15 + 0.55 * (0.5 + 0.5 * Math.sin(t * a.f * 6.28 + a.fase)));
+        const d = `M${-a.s} ${-ala} Q${-a.s / 2} ${-ala * 0.2} 0 0 Q${a.s / 2} ${-ala * 0.2} ${a.s} ${-ala}`;
+        return <path key={i} d={d} transform={`translate(${x} ${y})`} fill="none" stroke={color} strokeWidth={Math.max(1.5, a.s / 7)} strokeLinecap="round" strokeLinejoin="round" />;
+      })}
+    </svg>
+  );
+};
+
+/** Una capa con su movimiento; los hijos van dentro y la siguen. */
+const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: number; ruta: string }> = ({ c, t, pal, videoId, fps, ruta }) => {
+  const { k, s, visible } = presencia(t, c);
+  if (!visible) return null;
+  const x = recorrido(t, c, 'x', c.x);
+  const y = recorrido(t, c, 'y', c.y);
+  const esc = recorrido(t, c, 'escala', c.escala);
+  let rot = recorrido(t, c, 'rot', c.rot);
+  let dx = 0, dy = 0, kEsc = 1;
+  const lejos = 140;
+  if (c.entra === 'cae') { dy = -lejos * 1.6 * (1 - k); rot += asienta(t, c.en + c.dura, 2.2, 9, 5); }
+  if (c.entra === 'izq') dx = -lejos * 2 * (1 - k);
+  if (c.entra === 'der') dx = lejos * 2 * (1 - k);
+  if (c.entra === 'abajo') dy = lejos * (1 - k);
+  if (c.entra === 'arriba') dy = -lejos * (1 - k);
+  if (c.entra === 'crece') kEsc = mix(0.6, 1, k);
+  if (c.flota) { dx += c.flota.amp * Math.sin(t * c.flota.vel * 2 * Math.PI + c.x * 0.01); dy += 0.4 * c.flota.amp * Math.sin(t * c.flota.vel * 1.3 * 2 * Math.PI); rot += c.flota.giro * Math.sin(t * c.flota.vel * 2 * Math.PI); }
+  const opac = c.opacidad * (c.entra === 'corte' ? k : clamp(k * 1.6)) * (1 - s);
+  const fo = (c.foco ?? []).reduce((a: number, f: C) => Math.max(a, tramo(t, f.en, 0.35, 'natural') * (f.hasta === undefined ? 1 : 1 - tramo(t, f.hasta, 0.5, 'natural'))), 0);
+  let nivel = 1;
+  for (const a of c.apaga ?? []) nivel = mix(nivel, a.nivel, tramo(t, a.en, a.dura, 'natural'));
+  const filtros: string[] = [];
+  if (c.sombra && (c.tipo === 'imagen' || c.tipo === 'pila' || c.tipo === 'caja')) filtros.push('drop-shadow(4px 10px 9px rgba(0,0,0,.5))');
+  if (fo > 0) filtros.push(`drop-shadow(0 0 ${14 * fo}px ${pal.ocre})`);
+  if (nivel < 1) filtros.push(`grayscale(${(1 - nivel) * 0.8}) brightness(${mix(0.45, 1, nivel)})`);
+  if (c.ajuste) filtros.push(`brightness(${c.ajuste.brillo}) contrast(${c.ajuste.contraste}) saturate(${c.ajuste.saturacion}) hue-rotate(${c.ajuste.tono}deg) sepia(${c.ajuste.sepia})`);
+  const base: CSSProperties = {
+    position: 'absolute', left: x + dx, top: y + dy, width: c.w, height: c.h,
+    transform: `translate(-50%, -50%)${c.plano ? ` perspective(${c.plano.persp}px) rotateX(${c.plano.rx}deg) rotateY(${c.plano.ry}deg)` : ''} rotate(${rot}deg) scale(${esc * kEsc})`, opacity: opac,
+    filter: filtros.length ? filtros.join(' ') : undefined,
+  };
+  const hijos = (c.hijos ?? []).map((h: C, i: number) => <Capa key={h.id ?? i} c={h} t={t} pal={pal} videoId={videoId} fps={fps} ruta={`${ruta}-${i}`} />);
+  const etiqueta = c.etiqueta ? <Etiqueta e={c.etiqueta} t={t} pal={pal} /> : null;
+  // `compartido/…` es la biblioteca común; `videos/<otro>/…`, el material de otro episodio; lo demás, de este video
+  const src = (r: string) => (r.startsWith('compartido/') ? compartido(r.slice('compartido/'.length)) : r.startsWith('videos/') ? staticFile(r) : delVideo(videoId, r));
+
+  if (c.tipo === 'velo' || c.tipo === 'caja') {
+    return <div style={{ ...base, ...(c.tipo === 'velo' ? { width: c.w > 1920 ? c.w : 1920 * 1.2, height: 1080 * 1.2 } : { height: c.h ?? 200, borderRadius: 4 }), background: colorDe(c.color, pal) }}>{hijos}</div>;
+  }
+  if (c.tipo === 'pizarra') {
+    return <div style={{ ...base, width: 1920, height: 1080 }}><Pizarra />{hijos}</div>;
+  }
+  if (c.tipo === 'imagen') {
+    return (
+      <div style={base}>
+        {c.piso ? <div style={{ position: 'absolute', left: '8%', width: '84%', bottom: -c.w * 0.025, height: c.w * 0.07, borderRadius: '50%',
+          background: 'radial-gradient(ellipse at center, rgba(0,0,0,.55) 0%, rgba(0,0,0,.25) 45%, transparent 72%)', filter: 'blur(4px)' }} /> : null}
+        {(() => {
+          const corrido = c.deriva ? t * c.deriva.vx : 0;
+          const tes = <Teselas src={src(c.src)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} />;
+          const cuerpo = c.ondula ? (
+            <div style={{ position: 'relative' }}>
+              <div style={{ visibility: 'hidden' }}>{tes}</div>
+              {Array.from({ length: c.ondula.bandas }, (_, i) => {
+                const a0 = (i / c.ondula.bandas) * 100, a1 = ((i + 1) / c.ondula.bandas) * 100;
+                const dx = c.ondula.amp * Math.sin(2 * Math.PI * c.ondula.vel * t + i * c.ondula.fase);
+                return <div key={i} style={{ position: 'absolute', inset: 0, clipPath: `inset(${a0}% 0 ${100 - a1 - 0.4}% 0)`, transform: `translateX(${dx}px)` }}>{tes}</div>;
+              })}
+            </div>
+          ) : tes;
+          return c.mascara ? <div style={mascaraCss(c.mascara)}>{cuerpo}</div> : cuerpo;
+        })()}
+        {hijos}
+        {etiqueta}
+      </div>
+    );
+  }
+  if (c.tipo === 'texto') {
+    const lineas: string[] = Array.isArray(c.texto) ? c.texto : [c.texto ?? ''];
+    const sub = c.subraya === undefined ? -1 : tramo(t, c.subraya, 0.6, 'natural');
+    const tac = c.tacha === undefined ? -1 : tramo(t, c.tacha, 0.55, 'tenso');
+    return (
+      <div style={{ ...base, width: c.w, textAlign: c.alinea === 'izquierda' ? 'left' : c.alinea === 'derecha' ? 'right' : 'center',
+        fontFamily: fuente[c.fuente as keyof typeof fuente], fontSize: c.size, lineHeight: 1.15, color: colorDe(c.color, pal), fontWeight: c.negrita ? 700 : 400,
+        letterSpacing: c.fuente === 'mono' || c.fuente === 'maquina' ? '0.06em' : undefined,
+        ...(c.respaldo ? { background: 'rgba(20,16,12,.78)', padding: '10px 18px 12px', boxShadow: '0 6px 18px rgba(0,0,0,.35)' } : {}) }}>
+        {lineas.map((l, i) => (
+          <div key={i}>
+            {sub >= 0 ? <TrazoRojo k={sub} color={pal.rojo} tipo="subrayar" grosor={5} semilla={`${ruta}-s${i}`}>{l}</TrazoRojo>
+              : tac >= 0 ? <TrazoRojo k={tac} color={pal.rojo} tipo="tachar" grosor={6} semilla={`${ruta}-t${i}`}>{l}</TrazoRojo> : l}
+          </div>
+        ))}
+        {hijos}
+      </div>
+    );
+  }
+  if (c.tipo === 'tiza') {
+    const lineas: string[] = Array.isArray(c.texto) ? c.texto : [c.texto ?? ''];
+    const w = c.w, h = (c.h ?? c.size * 1.35 * lineas.length + c.size * 0.6);
+    const total = lineas.reduce((a, l) => a + l.length, 0) || 1;
+    const durEsc = Math.max(0.6, total / 16); // la tiza se escribe a unas 16 letras por segundo
+    let hecho = 0;
+    return (
+      <div style={{ ...base, opacity: (1 - s) * c.opacidad, width: w, height: h }}>
+        <svg width={w} height={h} style={{ overflow: 'visible' }}>
+          {lineas.map((l, i) => {
+            const k0 = hecho / total, k1 = (hecho + l.length) / total;
+            hecho += l.length;
+            const kk = clamp((tramo(t, c.en, durEsc, 'natural') - k0) / Math.max(0.0001, k1 - k0));
+            const xx = c.alinea === 'centro' ? w / 2 : c.alinea === 'derecha' ? w : 0;
+            return <TextoTiza key={i} id={`${ruta}-l${i}`} texto={l} x={xx} y={c.size * (1.05 + 1.35 * i)} k={kk} size={c.size} anchor={c.alinea === 'centro' ? 'middle' : 'start'}
+              color={colorDe(c.color === 'tinta' ? 'tiza' : c.color, pal)} fontFamily={fuente[c.fuente as keyof typeof fuente]} brillo={fo} ancho={0.68} />;
+          })}
+        </svg>
+        {hijos}
+      </div>
+    );
+  }
+  if (c.tipo === 'pila') {
+    let n = c.n as number;
+    let frac = 1;
+    for (const p of c.pasos ?? []) {
+      const kk = tramo(t, p.en, p.dura, 'natural');
+      if (kk <= 0) break;
+      const val = mix(n, p.n, kk);
+      n = Math.floor(val + 1e-6);
+      frac = val - n;
+      if (kk >= 1) { n = p.n; frac = 1; }
+    }
+    const cuantos = Math.max(0, n + (frac < 1 && frac > 0 ? 1 : 0));
+    return (
+      <div style={{ ...base, width: c.w }}>
+        {Array.from({ length: cuantos }, (_, i) => {
+          const ultimo = i === cuantos - 1 && frac < 1 && frac > 0;
+          return <Img key={i} src={src(c.src)} style={{ position: i === 0 ? 'relative' : 'absolute', left: c.dx * i + (i % 2 ? 3 : -2), top: c.dy * i - (ultimo ? 40 * (1 - frac) : 0),
+            width: c.w, display: 'block', opacity: ultimo ? frac : 1, transform: `rotate(${((i * 37) % 7) - 3}deg)` }} />;
+        })}
+        {hijos}
+      </div>
+    );
+  }
+  if (c.tipo === 'barra') {
+    const lleno = (c.valor ?? 0) * tramo(t, c.llena ?? c.en + 0.5, 1.6, 'natural');
+    return (
+      <div style={{ ...base, width: c.w, height: c.h ?? 60, background: colorDe(c.fondo ?? '#3b3027', pal), border: `2px solid ${colorDe('papel', pal)}55` }}>
+        <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: `${lleno}%`, background: colorDe(c.color === 'tinta' ? 'rojo' : c.color, pal) }} />
+        {hijos}
+      </div>
+    );
+  }
+  if (c.tipo === 'flecha') {
+    const pts: [number, number][] = c.puntos ?? [];
+    if (pts.length < 2) return null;
+    const d = pts.length === 2 ? `M${pts[0][0]} ${pts[0][1]} L${pts[1][0]} ${pts[1][1]}`
+      : `M${pts[0][0]} ${pts[0][1]} Q${pts[1][0]} ${pts[1][1]} ${pts[2][0]} ${pts[2][1]}`;
+    const dib = tramo(t, c.en, c.dura, c.peso);
+    const [a, b] = [pts[pts.length - 2], pts[pts.length - 1]];
+    const ang = Math.atan2(b[1] - a[1], b[0] - a[0]);
+    const col = colorDe(c.color === 'tinta' ? 'ocre' : c.color, pal);
+    return (
+      <svg width={1920} height={1080} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible', opacity: (1 - s) * c.opacidad }}>
+        <path d={d} fill="none" stroke={col} strokeWidth={c.grosor} pathLength={1} strokeDasharray={c.punteada ? '0.02 0.015' : '1'} strokeDashoffset={c.punteada ? 0 : 1 - dib}
+          style={c.punteada ? { clipPath: `inset(0 ${100 - dib * 100}% 0 0)` } : undefined} strokeLinecap="round" />
+        {c.punta && dib > 0.95 ? (
+          <path d={`M${b[0] - 22 * Math.cos(ang - 0.45)} ${b[1] - 22 * Math.sin(ang - 0.45)} L${b[0]} ${b[1]} L${b[0] - 22 * Math.cos(ang + 0.45)} ${b[1] - 22 * Math.sin(ang + 0.45)}`}
+            fill="none" stroke={col} strokeWidth={c.grosor} strokeLinecap="round" strokeLinejoin="round" />
+        ) : null}
+      </svg>
+    );
+  }
+  if (c.tipo === 'engranaje') {
+    const fin = c.traba ?? Infinity;
+    const tg = Math.min(t, fin);
+    const ang = (tg - c.en) * 40 + (t >= fin ? asienta(t, fin, 4, 14, 6) : 0);
+    return (
+      <svg width={c.radio * 2.6} height={c.radio * 2.6} style={{ ...base, width: c.radio * 2.6, height: c.radio * 2.6, overflow: 'visible' }}>
+        <Engranaje paleta={pal} id={ruta} x={c.radio * 1.3} y={c.radio * 1.3} radio={c.radio} dientes={c.dientes} angulo={ang} />
+      </svg>
+    );
+  }
+  if (c.tipo === 'aves') {
+    return <div style={{ ...base, width: c.w, height: c.h ?? 300, filter: undefined }}><Aves c={c} t={t} color={colorDe(c.color === 'tinta' ? '#3a3026' : c.color, pal)} /></div>;
+  }
+  if (c.tipo === 'luz') {
+    // una luz que respira: suma de senos lentos, sin azar por cuadro
+    const resp = 0.82 + 0.1 * Math.sin(t * 1.7 + c.x * 0.013) + 0.08 * Math.sin(t * 4.3 + c.y * 0.021);
+    const col = colorDe(c.color === 'tinta' ? '#ffd98a' : c.color, pal);
+    return <div style={{ ...base, width: c.w, height: c.h ?? c.w, borderRadius: '50%', opacity: opac * resp, filter: undefined,
+      background: `radial-gradient(circle, ${col} 0%, ${col}66 30%, transparent 70%)`, mixBlendMode: 'screen' }} />;
+  }
+  if (c.tipo === 'regla') {
+    const [a0, a1] = c.anios ?? [0, 1];
+    const W = c.w, H = c.h ?? 160, y0 = H / 2;
+    const xa = (an: number) => ((an - a0) / (a1 - a0)) * W;
+    const dib = tramo(t, c.en, c.dura, 'pesado');
+    const papel = colorDe('papel', pal), ocre = colorDe('ocre', pal);
+    const dec = [] as number[];
+    for (let an = Math.ceil(a0 / 10) * 10; an <= a1; an += 10) dec.push(an);
+    return (
+      <div style={{ ...base, width: W, height: H }}>
+        <svg width={W} height={H} style={{ overflow: 'visible', display: 'block' }}>
+          <line x1={0} y1={y0} x2={W * dib} y2={y0} stroke={papel} strokeOpacity={0.75} strokeWidth={2.5} strokeLinecap="round" />
+          {dec.map((an) => {
+            const x = xa(an), vis = clamp((dib * W - x) / 40 + 1);
+            const mayor = an % 50 === 0;
+            return vis > 0 ? <line key={an} x1={x} y1={y0 - (mayor ? 9 : 4)} x2={x} y2={y0 + (mayor ? 9 : 4)} stroke={papel} strokeOpacity={0.6 * vis} strokeWidth={mayor ? 2 : 1.2} /> : null;
+          })}
+          {dib > 0.98 ? <path d={`M${W - 2} ${y0 - 7} L${W + 8} ${y0} L${W - 2} ${y0 + 7}`} fill="none" stroke={papel} strokeOpacity={0.75} strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round" /> : null}
+        </svg>
+        {(c.marcas ?? []).map((m: C, i: number) => {
+          const x = xa(m.anio);
+          const en = m.en ?? c.en + c.dura * ((m.anio - a0) / (a1 - a0));
+          const k = tramo(t, en, 0.4, 'natural');
+          if (k <= 0) return null;
+          const arriba = m.arriba !== false;
+          return (
+            <div key={i} style={{ position: 'absolute', left: x, top: y0, opacity: k }}>
+              <div style={{ position: 'absolute', left: -7, top: -7, width: 14, height: 14, borderRadius: '50%', background: ocre, boxShadow: `0 0 0 4px rgba(194,168,120,.25)`, transform: `scale(${0.6 + 0.4 * k})` }} />
+              <div style={{ position: 'absolute', left: 0, transform: 'translateX(-50%)', ...(arriba ? { bottom: 18 } : { top: 18 }), textAlign: 'center', whiteSpace: 'nowrap' }}>
+                {arriba && m.texto ? <div style={{ fontFamily: fuente.imprenta, fontSize: 30, color: papel, letterSpacing: '0.04em' }}>{m.texto}</div> : null}
+                <div style={{ fontFamily: fuente.mono, fontSize: 24, color: ocre, letterSpacing: '0.12em' }}>{m.anio}</div>
+                {!arriba && m.texto ? <div style={{ fontFamily: fuente.imprenta, fontSize: 30, color: papel, letterSpacing: '0.04em' }}>{m.texto}</div> : null}
+              </div>
+            </div>
+          );
+        })}
+        {hijos}
+      </div>
+    );
+  }
+  if (c.tipo === 'dispersion') {
+    const W = c.w, H = c.h ?? 400, r = azar(c.semilla);
+    const tinta = colorDe('tinta', pal);
+    const pts = Array.from({ length: c.n }, () => { const u = r.rango(0.06, 0.94); return { u, v: clamp(0.12 + c.pendiente * u + r.rango(-c.ruido, c.ruido), 0.04, 0.96) }; });
+    const X = (u: number) => u * W, Y = (v: number) => H - v * H;
+    const kr = c.recta === undefined ? 0 : tramo(t, c.recta, 1.4, 'pesado');
+    const kres = c.residuos === undefined ? 0 : tramo(t, c.residuos, 0.8, 'natural');
+    const linea = (u: number) => 0.12 + c.pendiente * u;
+    return (
+      <div style={{ ...base, width: W, height: H }}>
+        <svg width={W} height={H} style={{ overflow: 'visible', display: 'block' }}>
+          <line x1={0} y1={H} x2={W} y2={H} stroke={tinta} strokeOpacity={0.55} strokeWidth={2} />
+          <line x1={0} y1={H} x2={0} y2={0} stroke={tinta} strokeOpacity={0.55} strokeWidth={2} />
+          {kres > 0 ? pts.map((p, i) => <line key={`r${i}`} x1={X(p.u)} y1={Y(p.v)} x2={X(p.u)} y2={Y(linea(p.u))} stroke={colorDe('ocre', pal)} strokeWidth={2} strokeDasharray="5 5" opacity={kres} />) : null}
+          {pts.map((p, i) => {
+            const k = tramo(t, c.en + (i / c.n) * c.dura, 0.35, 'tenso');
+            return k > 0 ? <circle key={i} cx={X(p.u)} cy={Y(p.v) - (1 - k) * 30} r={7} fill={tinta} opacity={clamp(k * 2)} /> : null;
+          })}
+          {kr > 0 ? <line x1={X(0.02)} y1={Y(linea(0.02))} x2={X(0.02 + 0.96 * kr)} y2={Y(linea(0.02 + 0.96 * kr))} stroke={pal.rojo} strokeWidth={5} strokeLinecap="round" /> : null}
+        </svg>
+        {hijos}
+      </div>
+    );
+  }
+  if (c.tipo === 'siluetas') {
+    const n = c.n as number;
+    const h = c.h ?? 120;
+    return (
+      <div style={{ ...base, width: c.w, height: h, display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+        {Array.from({ length: n }, (_, i) => (
+          <div key={i} style={{ width: h * 0.4, height: h * (0.9 + 0.1 * (((i * 53) % 5) / 4)), opacity: clamp(tramo(t, c.en + i * 0.04, 0.4, 'natural') * 1.5) }}>
+            <Silueta color={colorDe(c.color === 'tinta' ? '#5b4a3a' : c.color, pal)} />
+          </div>
+        ))}
+        {hijos}
+      </div>
+    );
+  }
+  return null;
+};
+
+/**
+ * La cámara para una capa según su profundidad z (modelo de cámara estenopeica con la mesa en z = 0). La escala de la
+ * cámara es un acercamiento (dolly): una capa crece (1 − z) / (1/ce − z), así que a ce = 1 todo se ve como se compuso y
+ * al entrar lo cercano crece más que lo lejano. En un paneo, una capa se corre 1/(1 − z) veces lo que se corre la mesa,
+ * medido desde el centro de su lugar (cada lugar está a 2000 px): al llegar a un lugar, todo queda alineado.
+ */
+const camaraDe = (c: C, cx: number, cy: number, ce: number): string => {
+  const z = Math.min(c.z ?? 0, 1 / ce - 0.08);
+  const sc = (1 - z) / (1 / ce - z);
+  const pf = 1 / (1 - z);
+  const lx = 960 + 2000 * Math.round(((c.x ?? 960) - 960) / 2000), ly = 540;
+  const ax = 960 - lx * sc + (lx - cx) * sc * pf;
+  const ay = 540 - ly * sc + (ly - cy) * sc * pf;
+  return `translate(${ax}px, ${ay}px) scale(${sc})`;
+};
+
+/** La mesa de capas (ver esquema.ts). */
+export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
+  const fps = video.fps;
+  const t = useCurrentFrame() / fps;
+  const pal = video.paleta;
+  let cx = props.inicio.x, cy = props.inicio.y, ce = props.inicio.escala;
+  for (const m of props.camara) {
+    const k = tramo(t, m.en, m.dura, m.peso);
+    cx = mix(cx, m.x, k); cy = mix(cy, m.y, k); ce = mix(ce, m.escala, k);
+  }
+  const mundo = [...props.capas.filter((c: C) => !c.fija && c.id === 'fondo'), ...props.capas.filter((c: C) => !c.fija && c.id !== 'fondo')];
+  const fijas = props.capas.filter((c: C) => c.fija);
+  const g = props.grado;
+  return (
+    <AbsoluteFill style={{ backgroundColor: colorDe(props.fondo, pal), overflow: 'hidden' }}>
+      <AbsoluteFill style={{ filter: `contrast(${g.contraste}) saturate(${g.saturacion}) brightness(${g.brillo})` }}>
+        {mundo.map((c: C, i: number) => {
+          const capa = (
+            <div style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformOrigin: '0 0', transform: camaraDe(c, cx, cy, ce) }}>
+              <Capa c={c} t={t} pal={pal} videoId={video.id} fps={fps} ruta={`m${i}`} />
+            </div>
+          );
+          if (!c.z) return <Fragment key={c.id ?? i}>{capa}</Fragment>;
+          // una capa con profundidad se recorta a los bordes de su lugar: en el paneo, lo lejano no asoma en el lugar vecino
+          const lx = 960 + 2000 * Math.round(((c.x ?? 960) - 960) / 2000);
+          const x0 = 960 + (lx - 1000 - cx) * ce, x1 = x0 + 2000 * ce;
+          return <AbsoluteFill key={c.id ?? i} style={{ clipPath: `inset(0 ${Math.max(0, 1920 - x1)}px 0 ${Math.max(0, x0)}px)` }}>{capa}</AbsoluteFill>;
+        })}
+      </AbsoluteFill>
+      {/* el baño de color y las sombras levantadas: una sola luz para todas las fuentes */}
+      <AbsoluteFill style={{ background: pal.ocre, mixBlendMode: 'soft-light', opacity: g.calidez, pointerEvents: 'none' }} />
+      <AbsoluteFill style={{ background: '#2a2018', mixBlendMode: 'lighten', opacity: g.negros, pointerEvents: 'none' }} />
+      {fijas.map((c: C, i: number) => <Capa key={c.id ?? `f${i}`} c={c} t={t} pal={pal} videoId={video.id} fps={fps} ruta={`f${i}`} />)}
+      {props.sfx.map((s, i) => <Sfx key={i} nombre={s.nombre} en={s.en} fps={fps} volumen={s.volumen} dura={s.dura} />)}
+    </AbsoluteFill>
+  );
+};

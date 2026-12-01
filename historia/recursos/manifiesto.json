@@ -1,0 +1,685 @@
+{
+  "bucket": "historia-recursos",
+  "archivos": {
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-andes.png": {
+      "sha256": "f8390b06d7591805b79ecd2c33404997d635a48e340e514775c3a38d081f186d",
+      "bytes": 4551210,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-biblioteca-lima.png": {
+      "sha256": "b304e9433db7383157410e088abd850d7d101b3e01b8e766296b1dfcff7fc4b4",
+      "bytes": 4475828,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-huancavelica.png": {
+      "sha256": "ee0d8293a197bad3e3823f64e028cc242458d40382c3f7c1a8ac0c8e30ed5218",
+      "bytes": 4274793,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-lima-1950.png": {
+      "sha256": "f21a88331b62397c707c73b31c2c4be07ecd5aab23ce95afedc8e70cb8edebb0",
+      "bytes": 4236611,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-mar-panoramico.png": {
+      "sha256": "b99fbe5a9a05fca2bd09f001a50a8e11d7961e1e4a132abd70dd7d167bec3685",
+      "bytes": 3604810,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-nueva-york-1980.png": {
+      "sha256": "67cc5d4d3e7019d706943feae733a0fe1c2e6618dfac390094ce7b08eae5cae5",
+      "bytes": 3672754,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-nueva-york-estudio.png": {
+      "sha256": "9e41a77328a962e5d011b33eb323bcc565294af0a4e0d79bf71f278534892f38",
+      "bytes": 3989569,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-paris.png": {
+      "sha256": "23bec16b12529e2cb8eaaad0252af2bab401e4db61008bc159321b20fd1044bd",
+      "bytes": 3997930,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-patio-1974.png": {
+      "sha256": "2d3b9f319cf001243a495233741ff97826e6aeb19c1f68e4d135e57476634916",
+      "bytes": 4320691,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/bg-piscina-lima.png": {
+      "sha256": "10dde89e4cc60f3956eb634f8e0a382b96f7a405481cdf46e8d70be0c609bf8a",
+      "bytes": 3802467,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/biblioteca-mesa.png": {
+      "sha256": "fb10413c76236fa37c115b474ed3a90ee5a150355fa937cf40c0906d9a392961",
+      "bytes": 4665237,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/biblioteca-sala.png": {
+      "sha256": "858e1f43fadf2b8803f836c34ffc277e5de8928115d64412089c7e838135a9b9",
+      "bytes": 7707828,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/cielo-andino.png": {
+      "sha256": "38368fef2461ccc349892c73f89cdd7879a307b36b364ccab1dbc1e30b0e6f0f",
+      "bytes": 4079549,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/cielo-atardecer.png": {
+      "sha256": "6b9c325d22df3aa6cdcaf39509c8b4e78a72f7014935efec23b909134201ea89",
+      "bytes": 3913131,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/cielo-lima.png": {
+      "sha256": "417a726376712d13f165a3627ab4f43209654067b9b2a1b5ee083954c0383953",
+      "bytes": 3789058,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/cielo-rio-ny.png": {
+      "sha256": "f6993640aea6a4f8e4c32182707d019084dcedb2cbb3479a524ad7df089f8122",
+      "bytes": 3922248,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/estudio-escritorio.png": {
+      "sha256": "ded80a2498482122fa4ffe54baf15033780243a265957831ae2b6d9124960225",
+      "bytes": 4123091,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/estudio-sala.png": {
+      "sha256": "e3dd567b04d6bbeb4cd1eb68df94b1fe4c20388bac4468c52d2b32b8bb8fcb20",
+      "bytes": 6860020,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/huancavelica-montes.png": {
+      "sha256": "634fad32a2e297a9013f655ddcf379efa8ca0108e05824baa016e597050b904e",
+      "bytes": 6551913,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/lima-auto.png": {
+      "sha256": "0cf273e38de79ca621d0d638c63f7be7e7c635794277eb451648c31e67756be8",
+      "bytes": 4865395,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/lima-calles.png": {
+      "sha256": "f50fb50870a48dac9509eab160df9cf0407a477058a8391edd04bf5705147ff5",
+      "bytes": 5901187,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/nubes-sueltas.png": {
+      "sha256": "6177d296cba7244ddff33713b73292e7a27837f1dbc8739bb7bb43f1b25f83c2",
+      "bytes": 925328,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/ny-skyline.png": {
+      "sha256": "b92d82b2fde7fa79c88343a9e8c18816e0013daf16b35922ab4260dacd986154",
+      "bytes": 2346964,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/paris-techos.png": {
+      "sha256": "1ff5bba0f32ec5801f49b2a2fb03e4dd8e1d70e131c4932264ad24fe59a75e09",
+      "bytes": 4820161,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/patio-arquitectura.png": {
+      "sha256": "1d7f05cabd79fcff3a6093fa1494aef38489bcb7998a82027a70164b684d4404",
+      "bytes": 6964551,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/capas/piscina-recinto.png": {
+      "sha256": "6c59e1fab221c05c5dfe8c9762399b04ed95fb1be7659aec2432d6c4340bcd92",
+      "bytes": 5096576,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/isla-guano-completa.png": {
+      "sha256": "36140a430963f813058d348eca5af676f46f854c99a352caba6e4b4e5384fbd0",
+      "bytes": 3665078,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/isla-guano-lejana.png": {
+      "sha256": "3c520a72696588ef666ae47277ee5c981d3b17c03d989a75163cd47aeffa6618",
+      "bytes": 1027848,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/libros/libro-banqueros.png": {
+      "sha256": "77a034bbc836447db29ad82fa89851fd44353576bde2840d4c4bb32ee142feac",
+      "bytes": 3030888,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/libros/libro-deuda-defraudada.png": {
+      "sha256": "a12c62a2516a07641ced51e39538a15ffbf57277a7ea503757f879efde3b131f",
+      "bytes": 2863430,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/libros/libro-historia-corrupcion.png": {
+      "sha256": "e3cf6cac78a7663a2670bd3816db00af2f186fd0299671f090366c0d21cb5867",
+      "bytes": 3036098,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/libros/libro-homenaje.png": {
+      "sha256": "21e56b0b3c2d3dd0ee83b4f606eb2499544646940ecfa03e59880a140de52a2f",
+      "bytes": 3557700,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/libros/libro-tesis.png": {
+      "sha256": "c1708c900b2c723d79e8445878e074f533a620af46470cdc8092b0c623155bf4",
+      "bytes": 3231283,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-a.png": {
+      "sha256": "91f846f7d637435647a322f4768868aed4e8b4f68f9bf13efd66b237e6184d87",
+      "bytes": 1569295,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png": {
+      "sha256": "83082113d3cdafb3b3a92b977b863dde5b812a80776317102f1e0b375cdf5437",
+      "bytes": 1683093,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/medallon-silueta-historiador.png": {
+      "sha256": "fb7fb0698ae1e5a44ad90a6242da6bb13163316279fb1ab39299018e7318b65e",
+      "bytes": 1056546,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/medallon-silueta-marino.png": {
+      "sha256": "994f08a5bd05ee3576e7887fef622c388112b3f07c44b95737f6fd4a48b8cc89",
+      "bytes": 1100079,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-barras-plata.png": {
+      "sha256": "833e01724f299d51aae1075d34990058e29f66ef6e2aa8f4e026abf8b32a6181",
+      "bytes": 1318750,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-libro-moderno.png": {
+      "sha256": "6ea2efdedab0132e02d48aaff69c95fb6b1985126deafe39d7a56df3634fdae9",
+      "bytes": 1725017,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-lujos.png": {
+      "sha256": "410fe42a9177ea2712178eda19f171f21f819330876511195ee0188f7eb70c5c",
+      "bytes": 1763271,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png": {
+      "sha256": "dd86be7da4321bcef5c2ae2ccd278c01257fefa1e36faf2730f73b37e9bab8e5",
+      "bytes": 1399879,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-periodicos.png": {
+      "sha256": "8c4dfb23ee5398898d8b48f798fa6bafbc92fd48c3e5739c7f8db144139b3228",
+      "bytes": 1976148,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-pruebas-imprenta.png": {
+      "sha256": "0021dcce553f1a5475bb38c684838235b61319aec526fc6dcd5448f106afbd2d",
+      "bytes": 1233419,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-riel.png": {
+      "sha256": "752debe91e49b9c7546e0c25259992c07b17e3a72ff1b145a6351bd92588a117",
+      "bytes": 966095,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-vhs.png": {
+      "sha256": "323c09109fe53fb6bd2929c7dd1fb892e134b0f69ab6848e72aa4b52ede5a0f6",
+      "bytes": 1552476,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-volantes.png": {
+      "sha256": "f353da6ee1ab34e73065f0b6bb764765062c2979922ab346c145461cee218920",
+      "bytes": 1579402,
+      "subido": "2026-11-29"
+    },
+    "public/videos/001-el-hombre/imagenes/higgsfield/obj-zapatitos.png": {
+      "sha256": "e0e4669e989dfffd4cfd698d4406823d50b4361d81d35e9ad4ded7582eebfc5d",
+      "bytes": 1649608,
+      "subido": "2026-11-29"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/comprador-a-toma-folio.png": {
+      "sha256": "6d6e866b2274994be1768c8114191fd551188c5a3144aa7145025830cfb8e83a",
+      "bytes": 2020504,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/comprador-b-entrega-sobre.png": {
+      "sha256": "7c77fab052c768216af72053424561d8879e12336249b0d1d3ff67067caad698",
+      "bytes": 1990258,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-archivo.png": {
+      "sha256": "410a9140ecb97009fab3b296447b8dee098343bd49c6ac18fce08512b685dc75",
+      "bytes": 5530462,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-limpio-chincha.png": {
+      "sha256": "ffe189a87753108c61fad548a63c475ba99a4e674db0364dff28f16367010f84",
+      "bytes": 3159583,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png": {
+      "sha256": "8a0c0536df0bc969fc7ab5e32424b7754bb36048ecb0a2d9494a08a95600a0c7",
+      "bytes": 4829162,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-historiador.png": {
+      "sha256": "15b06f58751166c6b446f27efeeb321065f77aa6f6731ae1ae05f7b1b3dee457",
+      "bytes": 4208522,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/funcionario-revisa-reclamo.png": {
+      "sha256": "c5da4ce403753b1f3609d32a93477c5bb0b17fbfeff3fc020510c8e9ab53d16e",
+      "bytes": 2242341,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/intermediario-explica-tramite.png": {
+      "sha256": "38d75e3f40bd58c62aca71c70b6f73fcc2d82f779d9120861691e7a006170781",
+      "bytes": 2105538,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-01-saco-guano-abierto.png": {
+      "sha256": "5a3f57ceb50a56e08c26d2376ee8eddaab675924be8a99e2462a600292cc7ca5",
+      "bytes": 2418789,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-02-saco-guano-cerrado.png": {
+      "sha256": "8376eb5e4ea73859aa793450151bbba7191dcde86947d6521c0fbc2e77cbfada",
+      "bytes": 2358836,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-03-folio-reclamo-pestana-roja.png": {
+      "sha256": "3c2018f5558d2f1c86095829c7e7a530a35dda0d7e3976693004bc3228c8cbe6",
+      "bytes": 3205183,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png": {
+      "sha256": "97725867c0dbab49a57ede6ca5f90e1479462b65b9116e8bb74d212dfe0c93ac",
+      "bytes": 3334638,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-05-pila-vales.png": {
+      "sha256": "f588dfbd2a34ca02704d2f587ef4bd9dba814ba8cb04e35dda9598b44af14772",
+      "bytes": 3552300,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-06-sobre-pago.png": {
+      "sha256": "b4ea7ec2df5e9f197e1afe794b84f7e5b1d4a3deb159141ed8f603c19fa46b3c",
+      "bytes": 2884137,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-07-carpeta-abierta.png": {
+      "sha256": "5a469d5cc23c07a39afbd09f5974804f8ddb398c1d93e22590587e7b42e44546",
+      "bytes": 3239336,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-07-carpeta-cerrada.png": {
+      "sha256": "a57e0b07391a174e8294bfce8274da746ceb350b460bbf61644271d412fa94a1",
+      "bytes": 3541036,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-08-libro-ley-abierto.png": {
+      "sha256": "bca92bd58ba6334008f27cb47c75d843005e89d090d4b33b279e104cb076415f",
+      "bytes": 2832305,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-09-folio-sencillo.png": {
+      "sha256": "17e40ea236b3a3aaa6521e111ca564edc2e6c9523b8d6bc13476deb66fbcc4d3",
+      "bytes": 2773494,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-10-bono-deuda-externa.png": {
+      "sha256": "4eef9f435652ffdd67c086ec65c6a7bc4b61699392ad125d3915151abadee039",
+      "bytes": 3303787,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-11-pagina-periodico.png": {
+      "sha256": "ea811c6a63b65586046a059242bae48374eecd77e2544c4c693996fe87582702",
+      "bytes": 3779649,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-12-monedas.png": {
+      "sha256": "ad86a2929fc5bc0a53c6b3a0c3c21c71b44268f1d5c6feda5809fe89c059a8ef",
+      "bytes": 3123464,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-13-carta-elias.png": {
+      "sha256": "823d6d39afece33c2ccdf165bb78c7985654adfca59dd5c13d5d07cb56130d7f",
+      "bytes": 2527477,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-14-oficio-echenique.png": {
+      "sha256": "3c8bcb1994c5e2c60caf923b9d99ee34e96beb7143ba5a8e796f0fe9db7db591",
+      "bytes": 2850245,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-15-recibo-novoa.png": {
+      "sha256": "89eaa46c103ddc6dfbc185672716a1717f0e5bd0f3a036e9d1d9e8171e81f125",
+      "bytes": 1441454,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-16-sello-papel-sellado.png": {
+      "sha256": "b6348b3dec708ebe6b617b7758cecf10d59402b8fe2bb24311e41166e82f9438",
+      "bytes": 605753,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-islas.png": {
+      "sha256": "400bca0e3fd842fb4b3e67c23d91c568e0213af5b319ff90ac13a8484e072fdd",
+      "bytes": 2368851,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-06-mar.png": {
+      "sha256": "27a7fff25b984e8ba07abe1dae3c5a4e2756ffe1ce34db936d5b29371966f23d",
+      "bytes": 4134144,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png": {
+      "sha256": "db8cb031d3f1ef82d8aa89ac3872660983362d1b810069f93329f65300f33b9f",
+      "bytes": 2837431,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-08-estado.png": {
+      "sha256": "07741d6829498a87d284e1d0aa9eb8ef16390237e3c6046ba99d0757bf0ea1c3",
+      "bytes": 3285685,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/plano-completo-chincha.png": {
+      "sha256": "e6c6aba05615eb6bd255e58285eac849752305209ec6f79c83d4c60082945747",
+      "bytes": 3803441,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/reclamante-a-ofrece-folio.png": {
+      "sha256": "434f45f2b33f8b0e37055e5c67009a66e1c64d0341f6fa8e1a500bf2a6ffecab",
+      "bytes": 2152484,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/reclamante-b-recibe-pago.png": {
+      "sha256": "104e2c15d21e2471bc0b5d9929f15b8644717a9280c968022848ad5167c7d049",
+      "bytes": 2047072,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/reclamante-recibe-vale.png": {
+      "sha256": "b3db5f4a36a4c8d4dacee196f05b362ee029f58aa3c28e13cbcdac39e48046f9",
+      "bytes": 2103686,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/textura-papel-grabado.png": {
+      "sha256": "ca423975faadd220ca922f66a0407f566d5f3115992ab511aa81ea2d583af20a",
+      "bytes": 2635474,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-1b-vierte-guano.png": {
+      "sha256": "06d8321305e5fe77fbb7d8401c02ce9bb9956214e1f1ef5d0eaacb14c3b1f411",
+      "bytes": 1456856,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-2a-sujeta-saco.png": {
+      "sha256": "a919bc2c51b444636f946d0b9ac4f345935229acd7f06d28f9e1702ea0d175aa",
+      "bytes": 2005367,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-2b-levanta-saco.png": {
+      "sha256": "c931382fa7e1f19e80b378b722a7f421672d31efe391414dd70547da7bf73529",
+      "bytes": 1619353,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-2c-transporta-saco.png": {
+      "sha256": "ce95b5d624825f2f7c735fedf798a26860678ee02606d2dd95f9dcc968093468",
+      "bytes": 1740616,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-grupo-1-pala.png": {
+      "sha256": "211797e144a137cd1c3967a213ce20117ac652f72973678ed0de4018fbe2e0aa",
+      "bytes": 194253,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-grupo-2-saco-sombrero.png": {
+      "sha256": "9a4184ae0ff5c408357f5c7ca2da7e2ab9c1d4edc226bc63defd71cd51c58e4c",
+      "bytes": 191627,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-grupo-3-saco-chullo.png": {
+      "sha256": "955a9737a75ba6d7408925d6511bc8991b2bc8f61cd30fa21fe353ee89dd7d40",
+      "bytes": 197376,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajador-grupo-4-carretilla.png": {
+      "sha256": "aa090b205bb3c5383eb0610b150cd0d22601a07eee09ef3ba699a8f98962921f",
+      "bytes": 273725,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt/trabajadores-grupo-fondo.png": {
+      "sha256": "9e2e89212458d1e8dcc0f91364f3cdc1346634c435d50bf5a0929cf4ef849bae",
+      "bytes": 879349,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/grabado-1855-gratitud-de-los-gallinazos.png": {
+      "sha256": "7abcb98929814df928571fff3ef09fba8ed0007f0cb707f78c205cb74057f79d",
+      "bytes": 127724,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/grabado-1859-zamacueca-politica-44.png": {
+      "sha256": "bce9608ff0a240929108270982467267ef48c592928fbc447e962bcbeaabaa0e",
+      "bytes": 162632,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/hacendado-reclama.png": {
+      "sha256": "78534eecc4024e96bf9e70fa6146003759a2cee6c1a5c34af51f2bb6688811ef",
+      "bytes": 1274258,
+      "subido": "2026-11-29"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png": {
+      "sha256": "3705b0cfafd8f021fb89af325e698d0f8f1987df1ff6119af597a626e82d311a",
+      "bytes": 1297191,
+      "subido": "2026-11-29"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png": {
+      "sha256": "c9c5e0cdfb0bfb047219a40edc0d7c26ecca8797d4ad9daa6f592bd98be9b09b",
+      "bytes": 1130182,
+      "subido": "2026-11-29"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-mariscal.png": {
+      "sha256": "9e18045d853c166779c5a5aa4413e428af52fbce118b89218099f09e78702326",
+      "bytes": 1239157,
+      "subido": "2026-11-29"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/obj-17-reclamos-viejos.png": {
+      "sha256": "3d57b9afb60e7ef4c857547b5505371edbbed0e09964fcae7b791ed0235cb34f",
+      "bytes": 2465276,
+      "subido": "2026-11-29"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/obj-18-libro-1855.png": {
+      "sha256": "ee9ee1e7e503110966aa03fe4e03dbd01d9f1e3e4a5ca10e488d61cff8b8f71b",
+      "bytes": 1566479,
+      "subido": "2026-11-29"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/obj-19-carta-1852.png": {
+      "sha256": "24f06bb53e3d50776f5a90b080b9dbf3f04f86c8b7cff9c1c635847aaf20b4a1",
+      "bytes": 1855443,
+      "subido": "2026-11-29"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Castilla1.jpg": {
+      "sha256": "7fd6488ba7b2a0d748d7d5bfff7c3575333ec231e4040ba05eb2e6a3f43ae3ed",
+      "bytes": 105937,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Domingo_Elias.jpg": {
+      "sha256": "b58c382036ee8aaef860308ca840d57ee48cc3c9b151deb159b1d01c6c04a1d1",
+      "bytes": 367673,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Jose_Rufino_Echenique.jpg": {
+      "sha256": "f940fa68873bde88ab074b6a04a42d334393eefc58436ed33031eddb630f9583",
+      "bytes": 374617,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Juan_Crisostomo_Torrico.jpg": {
+      "sha256": "89da2cfe1621d7be79ed8007d748541cc21279f5f931464ffb3355c2950a637d",
+      "bytes": 423390,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/commons-Manuel_de_Mendiburu_Bonet.jpg": {
+      "sha256": "b117ab3dbb75015cd3b75a8049de7a49cab788488971c4985f71e3ead3b6211b",
+      "bytes": 41950,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png": {
+      "sha256": "705beb394d0f6e7d950fa8eb6581ce629ec4193a26f53db13642a0679db26a91",
+      "bytes": 1926523,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png": {
+      "sha256": "aa9146c69a1c6b173641193abdd3aa06930e607979b4684c9b2214f15d6b66fc",
+      "bytes": 1980653,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-novoa.png": {
+      "sha256": "e27a043eb43b59d5fb1ed21c975160544a835633f058f1b031cdf14d86b0d703",
+      "bytes": 1390111,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/medallon-torrico.png": {
+      "sha256": "eb12522254c632d096ca2fe1447d49a68db6d64afd01c45dd1c5d78851cc8a0b",
+      "bytes": 1891724,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/retrato-echenique.png": {
+      "sha256": "141ac1993e44f104a8b47ee73ce74571b9ef5b40ba4f6229d16bb854f39ed0be",
+      "bytes": 200221,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/retrato-elias.png": {
+      "sha256": "910fce3be728305ee58666c44bc4536c06e10f5e104e9bf3ca7a2c665d89ce57",
+      "bytes": 250040,
+      "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/retratos/retrato-torrico.png": {
+      "sha256": "dedf20965f5d8f8fe51c309e1bbe809e02d79b4b30b33fc40c0f396192128710",
+      "bytes": 136601,
+      "subido": "2026-11-28"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-1.png": {
+      "sha256": "99adbaf7ecf5e96f2a28562362676025fbc78aa4ade89fcb4080c29661bb4912",
+      "bytes": 2139658,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-11.png": {
+      "sha256": "b14d0c4d0c832020f600aac6dec479ac1d7e4d2d793afaa32bbe38fc45dd7cfb",
+      "bytes": 2063829,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-2.png": {
+      "sha256": "3d846ead591d20d6e8a5a079bfd7fe93343ddb29c5e9fdc7581d272f71be45d0",
+      "bytes": 2006659,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-3.png": {
+      "sha256": "feb72009bc837e233d1474d2a8cc975a8d200422bbd8c409bd8dff8423638931",
+      "bytes": 1896930,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-4.png": {
+      "sha256": "1b76a069e680831f03c88899c2bdf2612bcaa5606e7ce158619b1e4029855e0f",
+      "bytes": 2183341,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-5.png": {
+      "sha256": "851b2b4475a7eee5b607aa7ee2dd066217176d4c4a29fb7380fbbb5b133f9154",
+      "bytes": 2295661,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/bocetos/0-9.png": {
+      "sha256": "f47c4e538934ebc9ef12f2cba4f0dbf54a38f0e0b623ed0bddde93e9e0c57141",
+      "bytes": 2086351,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/bg-carcel.png": {
+      "sha256": "54c3d35ed29d229e5d52eaf6f0bf2e4752b48ac6dcd5e221b374138a94047655",
+      "bytes": 7575580,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/bg-mina-interior.png": {
+      "sha256": "c25eb8d475632d18ffc93706fcebdb31fcd2be2c5ac37f86739f620001571cb5",
+      "bytes": 8081414,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/callao-puerto.png": {
+      "sha256": "dfb39c721f09099fd7c15e521701c3864d24904ead84bc160a5138f6a5d40cfe",
+      "bytes": 5622331,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/cuzco-1780.png": {
+      "sha256": "9ef67617e2f92894c9b7cd8e9a1eea43c9847f20f2bd683cac8d558ed6979b66",
+      "bytes": 6812263,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/fig-mitayos.png": {
+      "sha256": "94dd9d1cf70359bc5a6d97ecb6173d521507077ba0a85279309be4c3ad92a40a",
+      "bytes": 3947857,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-londres-1826.png": {
+      "sha256": "7f402248c98e14a7191aa14f16abad6e4d1d0dfba21d957780cea01a87a6e257",
+      "bytes": 9014963,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png": {
+      "sha256": "21f4ec608b97fab3169b1235b9e471b9262796e8204e8175ec1e3f706fc90aaf",
+      "bytes": 8011542,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/lima-plaza-colonial.png": {
+      "sha256": "e6f4e077f40dd3183fd820ecc4a7ef49837f8c670be8903eac8bb1c34bb3968d",
+      "bytes": 4764934,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-cacique.png": {
+      "sha256": "c913f87bb31a03d528119e7022ada631483cb7c8462dca23d693f122072a47f1",
+      "bytes": 4549191,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez.png": {
+      "sha256": "855ec2838466efbcc63023e4d5141678db39b02416df8b220a5375aa5b79da3f",
+      "bytes": 4142662,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-rey.png": {
+      "sha256": "f24bbfe58367c8fcfdbff1bef209cdb2361d477bab4bfd05ed9853fdb09a8062",
+      "bytes": 4321390,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-virrey.png": {
+      "sha256": "a67be57e55fe97b62acceb22fd662690a4897fa46f6a601d8b68739a539ae4c9",
+      "bytes": 4865378,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-cuadrante.png": {
+      "sha256": "25e55b39b85bcff2ae83ba4fad4060cdf489d7bb6a250df16d1ab5d4067083f2",
+      "bytes": 3960107,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-mulas.png": {
+      "sha256": "6131ab18877cf0ebcc70c6af7eec14eec712acd86e7736b072b2c5638ee0bad1",
+      "bytes": 4002812,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-plata-pina.png": {
+      "sha256": "0772ad8123928a9e2b4a8642748cef4b50c27a4962e660ea2e2f5424130c56f1",
+      "bytes": 5965849,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-reparto.png": {
+      "sha256": "f801ecc2459c2779881fee03e233205b236813f17f9fce0eb48d1ec85f0de029",
+      "bytes": 7660599,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/pueblo-andino.png": {
+      "sha256": "b81131d35b7fe6450b003ad1e2b2acb4984dba1c9248ef086299a7edfb56255c",
+      "bytes": 6928819,
+      "subido": "2026-11-29"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/quito-volcan.png": {
+      "sha256": "f8af2ca578cfee8b374807ba26c3494930d8b203a20c591d30bd185423ba5ad3",
+      "bytes": 6524729,
+      "subido": "2026-11-29"
+    }
+  }
+}

@@ -1,0 +1,195 @@
+import { z } from 'zod';
+import type { Ejemplo } from '../ejemplo';
+
+/**
+ * La mesa de capas: una escena que se arma solo con datos. Sirve para los episodios que cuentan con papeles,
+ * láminas y personajes ya dibujados (la galería y las láminas de VectorCraft del Ep. 3): cada capa entra con
+ * su palabra, con su peso, y la cámara se mueve solo cuando el `camara` de escenas.json dice por qué.
+ *
+ * Coordenadas del «mundo» en px de 1920 × 1080 (se puede salir del cuadro: la cámara viaja). `x`, `y` son el
+ * centro de la capa. Los hijos se ubican dentro de su padre, desde su esquina de arriba a la izquierda, y
+ * heredan su movimiento: el texto que va escrito sobre un vale viaja con el vale.
+ */
+
+const peso = z.enum(['solemne', 'pesado', 'natural', 'ligero', 'tenso']);
+const color = z.string(); // 'papel' | 'tinta' | 'ocre' | 'rojo' | 'verde' | 'tiza' | '#rrggbb'
+
+const mueve = z.object({
+  en: z.number(),
+  dura: z.number().positive().default(0.8),
+  x: z.number().optional(),
+  y: z.number().optional(),
+  escala: z.number().positive().optional(),
+  rot: z.number().optional(),
+  peso: peso.default('natural'),
+});
+
+type CapaIn = {
+  id?: string;
+  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz' | 'regla' | 'dispersion';
+  [k: string]: unknown;
+};
+
+export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
+  z.object({
+    id: z.string().optional(),
+    tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja', 'aves', 'luz', 'regla', 'dispersion']),
+    /** Imagen: ruta en public/videos/<video>/ (o `compartido/...`). */
+    src: z.string().optional(),
+    x: z.number().default(960),
+    y: z.number().default(540),
+    /** Ancho (la imagen conserva su proporción). */
+    w: z.number().positive().default(400),
+    /** Imagen con `h`: qué parte se ve al recortarla (object-position, p. ej. «50% 80%»). */
+    encuadre: z.string().default('50% 50%'),
+    /** Alto: caja, barra y siluetas; en una imagen, la recorta a ese alto. */
+    h: z.number().positive().optional(),
+    rot: z.number().default(0),
+    escala: z.number().positive().default(1),
+    /** Fija en pantalla: no la mueve la cámara (velos, títulos). */
+    fija: z.boolean().default(false),
+    en: z.number().default(0),
+    sale: z.number().optional(),
+    /** Cómo llega: aparece, cae (desde arriba, se asienta), entra de un lado, crece, o se escribe (tiza). */
+    entra: z.enum(['aparece', 'cae', 'izq', 'der', 'abajo', 'arriba', 'crece', 'corte']).default('aparece'),
+    dura: z.number().positive().default(0.6),
+    peso: peso.default('natural'),
+    opacidad: z.number().min(0).max(1).default(1),
+    sombra: z.boolean().default(true),
+    /** Oscila apenas (el mar, un barco que se mece): amplitud en px y velocidad. */
+    flota: z.object({ amp: z.number().default(3), vel: z.number().default(0.35), giro: z.number().default(0) }).optional(),
+    /** Brillo de foco: la capa que nombra la voz (DIRECCION_DE_VIDEO §2.2). */
+    foco: z.array(z.object({ en: z.number(), hasta: z.number().optional() })).optional(),
+    /** Se apaga (gris y oscura) cuando el foco pasa a otra cosa; `nivel` 0 = apagada del todo, 1 = normal. */
+    apaga: z.array(z.object({ en: z.number(), nivel: z.number().min(0).max(1), dura: z.number().default(0.5) })).optional(),
+    /** Movimientos después de entrar. */
+    mueve: z.array(mueve).optional(),
+    /** Texto (texto, tiza): una línea o varias. */
+    texto: z.union([z.string(), z.array(z.string())]).optional(),
+    size: z.number().positive().default(40),
+    color: color.default('tinta'),
+    fuente: z.enum(['libro', 'maquina', 'titulo', 'mono', 'caligrafia', 'imprenta', 'imprentaItalica', 'afiche']).default('libro'),
+    alinea: z.enum(['izquierda', 'centro', 'derecha']).default('centro'),
+    negrita: z.boolean().default(false),
+    /** Texto sobre una ilustración: placa oscura detrás para llegar a 4,5:1 (diseño y animación, «Acceso»). */
+    respaldo: z.boolean().default(false),
+    /** El corrector: subraya o tacha en rojo en ese segundo. */
+    subraya: z.number().optional(),
+    tacha: z.number().optional(),
+    /** Pila: cuántos papeles hay y cómo crece (cada paso agrega papeles de a uno, hasta `n`). */
+    n: z.number().int().min(0).default(1),
+    pasos: z.array(z.object({ en: z.number(), n: z.number().int().min(0), dura: z.number().positive().default(1.2) })).optional(),
+    dx: z.number().default(0),
+    dy: z.number().default(-14),
+    /** Barra: valor de 0 a 100 al que llega, con su segundo de llenado. */
+    valor: z.number().min(0).max(100).optional(),
+    llena: z.number().optional(),
+    /** Flecha: puntos del mundo (o del padre), punteada o llena, y cuánto tarda en dibujarse. */
+    puntos: z.array(z.tuple([z.number(), z.number()])).optional(),
+    punteada: z.boolean().default(false),
+    grosor: z.number().default(5),
+    punta: z.boolean().default(true),
+    /** Engranaje: gira desde `en` y se traba en `traba` (con su golpe). */
+    radio: z.number().default(120),
+    dientes: z.number().int().default(14),
+    traba: z.number().optional(),
+    /** Siluetas: una fila de figuras iguales, sin cara. */
+    fondo: color.optional(),
+    /**
+     * Etiqueta pegada al objeto que nombra (tira de cartón con su cuadrito rojo, sistema de la escena 3 del Ep. 3):
+     * entra con la palabra, se queda mientras el objeto esté y no se va a una esquina del cuadro.
+     */
+    etiqueta: z.object({
+      texto: z.union([z.string(), z.array(z.string()).max(3)]),
+      en: z.number(),
+      hasta: z.number().optional(),
+      lado: z.enum(['abajo', 'arriba', 'izq', 'der']).default('abajo'),
+      size: z.number().default(24),
+      /** Corrimiento extra desde el borde del objeto (px). */
+      margen: z.number().default(14),
+      /** persona: nombre grande y cargo; dato: cifra grande y su unidad; nota: una línea sobria. */
+      estilo: z.enum(['persona', 'dato', 'nota']).optional(),
+    }).optional(),
+    /**
+     * El mundo vivo (Gerson, 29 de noviembre de 2026: «collage animado, que el mundo esté vivo»). Una ilustración se
+     * recorta con una máscara de borde suave (en % de la imagen) y lo de adentro se mueve: el cielo que deriva, el mar
+     * que ondula. Se usan juntas sobre copias de la misma imagen: la base quieta y encima la parte que vive.
+     */
+    mascara: z.object({ x0: z.number().default(0), x1: z.number().default(100), y0: z.number().default(0), y1: z.number().default(100), suave: z.number().default(6) }).optional(),
+    /** Deriva continua dentro de la máscara (px/s): nubes, corriente. Se repite en espejo, sin costura. */
+    deriva: z.object({ vx: z.number().default(8) }).optional(),
+    /** Oleaje: franjas horizontales que se mecen desfasadas (amplitud en px, cuántas franjas, ciclos por segundo). */
+    ondula: z.object({ amp: z.number().default(4), bandas: z.number().int().default(12), vel: z.number().default(0.25), fase: z.number().default(0.9) }).optional(),
+    /** Plano en 3D, como en Photoshop: la capa se inclina en perspectiva (grados). */
+    plano: z.object({ rx: z.number().default(0), ry: z.number().default(0), persp: z.number().default(1400) }).optional(),
+    /**
+     * Profundidad (Gerson: «que se vea que estás entrando al mundo»). 0 es el plano de la mesa; negativo, más lejos
+     * (el cielo, el fondo); positivo, más cerca de la cámara (un recorte de escenografía en primer plano). Al acercarse
+     * o al panear, lo cercano crece y se corre más que lo lejano: paralaje. A escala 1 todo se ve como se compuso.
+     */
+    z: z.number().min(-4).max(0.6).default(0),
+    /** Corrección de color de la capa, para que un recorte de otra fuente no se vea mal pegado. */
+    ajuste: z.object({ brillo: z.number().default(1), contraste: z.number().default(1), saturacion: z.number().default(1), tono: z.number().default(0), sepia: z.number().default(0) }).optional(),
+    /** Sombra de contacto debajo del objeto (lo que se apoya en el suelo, el agua o la mesa no flota). */
+    piso: z.boolean().default(false),
+    /**
+     * Regla de tiempo (reemplaza a la flecha suelta: diseño y animación, «orientación»): una línea fina que se dibuja de
+     * `anios[0]` a `anios[1]`, con marcas de década y las fechas que importan, cada una con su rótulo y su segundo.
+     */
+    anios: z.tuple([z.number(), z.number()]).optional(),
+    marcas: z.array(z.object({ anio: z.number(), texto: z.string().optional(), en: z.number().optional(), arriba: z.boolean().default(true) })).optional(),
+    /** Dispersión (la regresión dibujada en tinta): puntos que caen, la recta que mejor pasa y los residuos. */
+    recta: z.number().optional(),
+    residuos: z.number().optional(),
+    pendiente: z.number().default(0.55),
+    ruido: z.number().default(0.16),
+    /** Aves: velocidad media (px/s, negativa vuela a la izquierda), tamaño y semilla; el área es x, y, w, h. */
+    vel: z.number().default(40),
+    semilla: z.number().default(7),
+    hijos: z.array(esquemaCapa).optional(),
+  }),
+);
+
+export const esquema = z.object({
+  /** Color del fondo detrás de todo (antes de las capas). */
+  fondo: color.default('#1c1b19'),
+  capas: z.array(esquemaCapa).min(1),
+  /** La cámara: de dónde a dónde mira (centro del mundo y escala), cada movimiento con su beat y su motivo en `camara`. */
+  camara: z.array(z.object({ en: z.number(), dura: z.number().positive().default(1.5), x: z.number(), y: z.number(), escala: z.number().positive().default(1), peso: peso.default('pesado') })).default([]),
+  /** Encuadre inicial. */
+  inicio: z.object({ x: z.number().default(960), y: z.number().default(540), escala: z.number().positive().default(1) }).default({ x: 960, y: 540, escala: 1 }),
+  /**
+   * Corrección de color de la escena, igual para todo lo que está en la mesa: las imágenes vienen de fuentes
+   * distintas (galería, Higgsfield, VectorCraft, grabados) y así se ven de un solo mundo. `calidez` es un
+   * baño ocre (0–1) y `negros` levanta o hunde las sombras.
+   */
+  grado: z.object({
+    contraste: z.number().default(1.06),
+    saturacion: z.number().default(0.86),
+    brillo: z.number().default(0.97),
+    calidez: z.number().min(0).max(1).default(0.14),
+    negros: z.number().min(0).max(1).default(0.06),
+  }).default({ contraste: 1.06, saturacion: 0.86, brillo: 0.97, calidez: 0.14, negros: 0.06 }),
+  /** Efectos de sonido, cada uno en su segundo. */
+  sfx: z.array(z.object({ en: z.number(), nombre: z.string(), volumen: z.number().default(0.5), dura: z.number().optional() })).default([]),
+  /** Rótulos comunes (los dibuja VideoLargo encima). */
+  rotulos: z.array(z.unknown()).optional(),
+});
+
+export type Capa = z.infer<typeof esquemaCapa> & Record<string, never>;
+
+export const beats = {};
+
+export const ejemplo: Ejemplo<typeof esquema> = {
+  duracion_s: 6,
+  cola_s: 0,
+  beats: {},
+  props: {
+    fondo: '#2a2420',
+    capas: [
+      { tipo: 'velo', color: '#3b3027', opacidad: 1 },
+      { tipo: 'pila', src: 'imagenes/chatgpt/obj-04-vale.png', x: 960, y: 640, w: 420, n: 5, pasos: [{ en: 1.5, n: 24, dura: 2.5 }], dy: -9 },
+      { tipo: 'texto', texto: 'EJEMPLO', x: 960, y: 200, size: 60, color: 'papel', en: 0.5 },
+    ],
+  },
+};

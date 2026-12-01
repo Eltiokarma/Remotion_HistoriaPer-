@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { esquemaVideo, type VideoData } from './esquema';
 import { CATALOGO } from './escenas/esquemas';
+import { esquemaRotulos } from './esquemaRotulos';
 
 type Issue = z.core.$ZodIssue;
 
@@ -36,12 +37,43 @@ export function validarVideo(datos: unknown, soloEscena?: string): { video: Vide
       errores.push(`${e.id}: no existe la escena "${e.componente}". Las que hay: ${Object.keys(CATALOGO).join(', ')}`);
       return e;
     }
-    const props = entrada.esquema.safeParse(e.props);
+    // los rótulos son de la capa común (components/texto/Rotulos), no del componente: se validan aparte
+    const { rotulos, ...propias } = e.props as Record<string, unknown>;
+    const props = entrada.esquema.safeParse(propias);
     if (!props.success) {
       errores.push(...describir(`${e.id} · props.`, props.error.issues));
       return e;
     }
-    return { ...e, props: props.data as Record<string, unknown> };
+    let rotulosOk: unknown;
+    if (rotulos !== undefined) {
+      const r = esquemaRotulos.safeParse(rotulos);
+      if (!r.success) errores.push(...describir(`${e.id} · props.rotulos`, r.error.issues));
+      else rotulosOk = r.data;
+    }
+    // cada tramo (otra imagen sobre la misma toma de voz) se valida con su componente
+    let desdeAntes = 0;
+    const tramos = (e.tramos ?? []).map((tr, i) => {
+      const nombre = `${e.id} · tramos[${i}]`;
+      if (tr.desde_s <= desdeAntes) errores.push(`${nombre}: desde_s (${tr.desde_s}) tiene que ir después del tramo anterior (${desdeAntes})`);
+      desdeAntes = tr.desde_s;
+      const de = CATALOGO[tr.componente as keyof typeof CATALOGO];
+      if (!de) {
+        errores.push(`${nombre}: no existe la escena "${tr.componente}"`);
+        return tr;
+      }
+      const p = de.esquema.safeParse(tr.props);
+      if (!p.success) {
+        errores.push(...describir(`${nombre} · props.`, p.error.issues));
+        return tr;
+      }
+      for (const [b, v] of Object.entries(tr.beats)) if (v < tr.desde_s) errores.push(`${nombre}: el beat "${b}" (${v} s) cae antes de que empiece el tramo (${tr.desde_s} s)`);
+      return { ...tr, props: p.data as Record<string, unknown> };
+    });
+    return {
+      ...e,
+      props: rotulosOk === undefined ? (props.data as Record<string, unknown>) : { ...(props.data as Record<string, unknown>), rotulos: rotulosOk },
+      ...(e.tramos ? { tramos } : {}),
+    };
   });
   const ids = base.data.escenas.map((e) => e.id);
   ids.forEach((id, i) => { if (ids.indexOf(id) !== i) errores.push(`${id}: id de escena repetido`); });

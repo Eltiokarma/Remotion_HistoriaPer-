@@ -81,7 +81,8 @@ if (!v) throw new Error(errores.join('\n'));
 const tiemposNarracion = path.join(VIDEOS, video, 'narracion_tiempos.json');
 const archivoTiempos = existsSync(tiemposNarracion) ? tiemposNarracion : path.join(PUBLIC, 'videos', video, 'voz-provisional', 'tiempos.json');
 const tiempos: Record<string, { duracion: number; frases: Frase[] }> = existsSync(archivoTiempos) ? JSON.parse(readFileSync(archivoTiempos, 'utf8')) : {};
-const archivoGuion = path.join(VIDEOS, video, 'guion.md');
+// el guion vigente: guion-v2.md si existe (la reescritura que manda sobre la voz), si no guion.md
+const archivoGuion = [path.join(VIDEOS, video, 'guion-v2.md'), path.join(VIDEOS, video, 'guion.md')].find((f) => existsSync(f)) ?? path.join(VIDEOS, video, 'guion.md');
 const guion = existsSync(archivoGuion) ? vozDelGuion(readFileSync(archivoGuion, 'utf8')) : new Map<string, string>();
 
 const md: string[] = [];
@@ -97,10 +98,21 @@ for (const e of v.escenas as Escena[]) {
   const descr = (entrada?.beats ?? {}) as Record<string, string>;
   const frases = tiempos[e.id]?.frases ?? [];
   const filas: Fila[] = [];
-  for (const f of frases) filas.push({ t: inicio + f.desde, voz: f.texto });
+  const retraso = e.voz_retraso_s ?? 0;
+  for (const f of frases) filas.push({ t: inicio + retraso + f.desde, voz: f.texto });
   for (const [b, s] of Object.entries(e.beats)) {
     if (INTERVALOS.has(b)) continue;
     filas.push({ t: inicio + s * m.k, imagen: `**${b}** — ${descr[b] ?? '(beat propio)'}` });
+  }
+  // los tramos: otra imagen sobre la misma toma
+  for (const tr of e.tramos ?? []) {
+    const d = (CATALOGO[tr.componente as keyof typeof CATALOGO]?.beats ?? {}) as Record<string, string>;
+    filas.push({ t: inicio + tr.desde_s, imagen: `**tramo · \`${tr.componente}\`**${tr.nota ? ` — ${tr.nota}` : ''}` });
+    for (const [b, s] of Object.entries(tr.beats)) if (!INTERVALOS.has(b)) filas.push({ t: inicio + s, imagen: `**${b}** — ${d[b] ?? '(beat propio)'}` });
+  }
+  // los rótulos (lo que se lee en pantalla)
+  for (const r of ((e.props as { rotulos?: { en: number; texto: string | string[]; forma: string; pie?: string }[] }).rotulos ?? [])) {
+    filas.push({ t: inicio + r.en, imagen: `_${r.forma}:_ ${(Array.isArray(r.texto) ? r.texto : [r.texto]).join(' · ')}${r.pie ? ` · ${r.pie}` : ''}` });
   }
   const a = e.audio ?? {};
   const enBeat = (b?: string) => (b && e.beats[b] !== undefined ? inicio + e.beats[b] * m.k : undefined);

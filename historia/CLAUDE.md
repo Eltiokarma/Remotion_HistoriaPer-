@@ -38,7 +38,8 @@ Una serie se hace en el tiempo y necesita libertad para decidir. Por eso las reg
 No tienen excepción.
 
 1. **Narración: la voz «Joder Jolines» de ElevenLabs**: el clon de la voz de Gerson
-   (`sku3dGbfu1taqEDqvHsQ`, modelo v3). **Decidido por Gerson el 2026-11-10**, en lugar de grabar.
+   (`sku3dGbfu1taqEDqvHsQ`; modelo v3 en el 0·1 y `eleven_v4` desde el episodio de la deuda, por pedido de Gerson el
+   2026-11-19; ese episodio pasó de 0·2 a 0·3 al renumerar el 2026-11-21, y el nuevo 0·2 también va con `eleven_v4`). **Decidido por Gerson el 2026-11-10**, en lugar de grabar.
    Se genera con `scripts/narracion.py`: **una toma por escena** (no frase por frase: suena cortada y a
    distancias distintas del micrófono; ver `videos/001-el-hombre/revision_gerson_2026-11-10.md`), los
    respiros del guion garantizados con el aire de la propia toma, carraspeos limpiados, y después
@@ -56,7 +57,7 @@ No tienen excepción.
    propio. Origen y licencia de cada asset en `fuentes.md`.
 4. **Nada de plantillas clonadas.** Cada video tiene al menos una secuencia visual pensada para su
    tema. La plantilla es gramática, no molde.
-5. **Archivos pesados fuera de git.** La voz grabada (WAV), las imágenes pesadas y `out/` están en
+5. **Archivos pesados fuera de git, en Cloudflare R2** (bucket `historia-recursos`, decidido por Gerson el 2026-11-28; `npm run recursos:subir` / `recursos:bajar`, con el manifiesto `recursos/manifiesto.json` en git). La voz grabada (WAV), las imágenes pesadas y `out/` están en
    `.gitignore` (excepción: SVG, JSON, fuentes tipográficas y el audio chico: el sintetizado, la
    música ya recortada a la escena en MP3, a 128–192 kb/s y 2 MB o menos por escena, y la narración
    de ElevenLabs en MP3 en `voz/`. Los WAV originales de Suno y sus stems quedan fuera, en
@@ -250,8 +251,7 @@ hacia el clímax y no es plana (desviación ≥ 1).
 **Reglas de cuadro.**
 
 - Una idea por cuadro. Si hay que leer, escuchar y mirar algo distinto al mismo tiempo, sobra algo.
-- El texto en pantalla no transcribe la narración: aporta lo que la voz no dice (fecha, nombre,
-  cifra, lugar). Excepción de la serie: la palabra clave (§1.3).
+- El texto en pantalla no transcribe la narración: no se escribe la frase. Pero **cada dato clave que dice la voz se escribe en pantalla, corto, cuando se dice**: la persona con su cargo, la fecha, la cifra, el lugar y el concepto nuevo. Así lo pidió Gerson el 2026-11-29, para que el espectador retenga la información, como al comienzo del proyecto con las fichas y las tiras de cartón. Además, la pantalla aporta lo que la voz no dice: la fecha exacta, el nombre completo, la cifra exacta y la cita con su página. No van más de dos rótulos a la vez, y cada uno dura lo que se tarda en leerlo (17 caracteres por segundo). Excepción de la serie: la palabra clave (§1.3).
 - El centro con intención (poder, solemnidad); los tercios para tensión y dirección.
 - Aire en la dirección de la mirada o del movimiento.
 - **Paleta por video** en `escenas.json`: tinta (`fondo`), `papel` y tres acentos (`ocre`, `rojo`,
@@ -436,6 +436,7 @@ con sus palabras la idea central? Si no, el video expuso pero no enseñó.
 - Si un pedido produciría un resultado robótico según este archivo (todo animado, música
   constante, planos iguales, voz sin pausas), dilo y propone la alternativa.
 - No inventes datos históricos. Si falta un dato, márcalo `[VERIFICAR]` y sigue.
+- **Auditar cada entrega visual con los skills.** Antes de entregar un animatic, una escena o un storyboard, se revisa con `estructura-visual-motion` (y con `direccion-historia` si toca guion o sonido). Se entrega la versión mejorada junto a la anterior, con la auditoría escrita: qué falló, qué se cambió y cómo se midió. Pedido de Gerson el 2026-11-21.
 - Lecturas de referencia detrás de estas reglas: Murch (*En el momento del parpadeo*), Block (*The
   Visual Story*), Chion (*La audiovisión*), McKee (*El guion*), Thomas & Johnston (*The Illusion of
   Life*), Williams (*The Animator's Survival Kit*), Nichols (*Introducción al documental*), Mayer

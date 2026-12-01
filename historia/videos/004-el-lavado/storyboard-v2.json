@@ -1,0 +1,3581 @@
+{
+ "titulo": "El lavado · Storyboard (versión 2)",
+ "episodio": "004-el-lavado",
+ "fecha": "2026-11-29",
+ "estado": "Propuesta del agente para revisión de Gerson, sobre el guion con los recortes del Escribano aplicados (29 de noviembre de 2026). Duraciones estimadas a 3,2 palabras por segundo más las pausas del guion y los respiros de montaje; se rehacen con la voz.",
+ "criterio": "Un solo cambio de idea por plano, de 2 a 12 s; nunca tres planos seguidos de duración pareja (±10 %); cámara quieta salvo motivo; un rótulo nuevo por vez.",
+ "sistema": {
+  "heredado_de": "videos/003-la-deuda-defraudada/storyboard.json (sistema) y el animatic de la escena 4 del 0·3 (laboratorio 17, versión A8), adaptados al Ep. 4.",
+  "constantes": [
+   "Cuatro espacios con función fija: el expediente (la mesa de madera en cenital, desaturada: saturate .5, brightness .8), el lugar (el mapa de Natural Earth del animatic 17, con Lima, París y Londres, y el mapa del Perú del 0·3), el tiempo (la línea de tiempo de la serie, escenas 4, 6 y 7) y el concepto (la pizarra verde de tiza, escenas 3 y 6). Un espacio nuevo entra siempre con un corte, nunca con un fundido largo.",
+   "Papel, tinta y fichas a máquina con cuadrito rojo (gramática de la serie). Los objetos y papeles son PNG en el estilo de grabado de la galería del 0·3, sin texto: las cifras, nombres y fechas los escribe Remotion encima, en tinta o en tiras de cartón.",
+   "Los papeles son opacos y entran y salen con trayecto y sombra; nunca aparecen por fundido en su lugar.",
+   "Un papel por dueño, con su etiqueta corta («ELÍAS · LO QUE PEDÍA», «CONTRATO CON URIBARREN»). La etiqueta acompaña al papel cuando se mueve (decidido por Gerson el 20 de noviembre de 2026).",
+   "Todo texto sobre el fondo va sobre una caja negra sólida al 50 %, sin degradado (decidido por Gerson el 20 de noviembre de 2026).",
+   "Personas reales: medallón redibujado de un retrato de época de dominio público (Elías, Echenique, Torrico, Castilla, Mendiburu). Sin retrato, etiqueta sin cara (Hegan, Iturregui, Huet, Sulivan, Gibbs, Casós, González). Nunca una cara generada.",
+   "Presentación en primer plano solo para quien aparece por primera vez en el episodio y no viene presentado de la serie: en el Ep. 4, solo Mendiburu (plano 1.2). Dura 1,8 s y a los 1,3 s el medallón viaja en arco a su papel.",
+   "Cámara quieta mientras se lee o se escucha un dato. Si la cámara se mueve, los objetos están quietos, y al revés; la excepción son los recorridos, donde la cámara sigue a lo único que viaja (la ruta, la línea de tiempo).",
+   "Respeto en lo humano: las personas esclavizadas y los trabajadores del carguío no se dibujan nunca. La manumisión es un libro de cuentas, sin figuras, cadenas ni cuerpos."
+  ],
+  "progresion": "La pila de 24 vales del 0·3: entra en el gancho con su marca roja de culpa (más de la mitad), la ley de 1857 la borra a medias (0.3), vuelve con la marca entera cuando la junta investiga (5.1) y la ley de tabla rasa la borra del todo (5.11). Al lado progresa el vale: se vuelve bono en el Atlántico (ESC 1 y 2), se mancha y queda debajo del bono (2.15). El rojo hace el camino inverso al del 0·3: allí se acumulaba; aquí se lava.",
+  "excepciones": [
+   "La palabra del episodio, *lavar* (2.16), a pantalla completa sobre papel, quieta durante los 2,5 s de pausa más 1 s de montaje. Es la única excepción tipográfica (CLAUDE §1.3).",
+   "El silencio del episodio (5.12): después de «se beneficiaron», 2 s sin música ni ambiente sobre la pila sin marca, más 1 s de respiro de montaje. Es el único.",
+   "La yuxtaposición deliberada (4.9): la página de *El Comercio* de 1853 y el renglón de Elías del libro de 1855, del mismo tamaño y quietos."
+  ],
+  "recorridos": "La cámara viaja con camino visible en seis momentos, todos con motivo de lugar o de tiempo que dice la voz: la ruta de los préstamos y los pagos (1.6–1.7), la línea de los gobiernos (4.2), la línea de los que volvieron (6.1, 6.3, 6.4) y el salto a 1869 (7.5). Arranca despacio, viaja y frena (solemne o pesado). Al llegar, se abre: 1.10, 5.15 y 6.10.",
+  "rojo": "Culpa: la marca de la pila (0.2, 5.1), la ✕ del impago (1.7), la mancha del vale lavado (2.15) y su borrado (0.3, 5.11). Corrector: el subrayado de *El Comercio* (3.6), el renglón de Elías (4.6), las marcas «?» del libro (4.7) y el renglón de González (7.8). Nada más: la flecha de los bonistas (1.8b) es ocre, y la tinta de la guerra civil (4.1), negra.",
+  "texto": "Cada dato clave que dice la voz se escribe corto en pantalla cuando se dice: persona con su cargo, fecha, cifra, lugar y concepto nuevo, sin transcribir la frase (CLAUDE §5, Gerson, 2026-11-29). Además va lo que la voz no dice: fecha exacta, cifra exacta, nombre completo con cargo y cita con su página. Nunca más de dos rótulos plenos a la vez, a 17 caracteres por segundo.",
+  "respiros": "La columna «+ s» son respiros de montaje: alargan el video sin tocar la voz. Se usan para leer lo que el guion pone «sin voz» (Hegan, Iturregui, Londres, el manifiesto, Casós, Elías en 1857), para el silencio y para el cierre.",
+  "animatic": "Los planos con `\"animatic\": \"17 A8\"` ya existen en `historia/laboratorio/muestras/17-animatic-s04/Animatic4A.tsx` (la parte 4.3 del 0·3). Se reusan: su `cambio_animatic` dice qué cambia. Solo llevan boceto si cambia la composición; si cambian solo rótulos, no, porque los bocetos no llevan texto.",
+  "musica": "Las cinco pistas del Ep. 4 (`ep4-respiro`, `ep4-lavado`, `ep4-tension`, `ep4-golpe`, `ep4-cierre`) y el tema del canal tienen su prompt escrito en `historia/musica/prompts-suno-ep1-a-ep4.md` (borrador del 28 de noviembre de 2026) y todavía no se generaron en Suno. El estado de cada plano (ausente, presente, tensión, protagonista, silencio) sigue la tabla de uso de ese archivo y la sección Sonido del guion; el corte final se decide con la voz.",
+  "bocetos": "Un prompt en inglés por plano nuevo o con composición nueva. Todos empiezan con la frase fija del encargo; sin caras reconocibles (medallón «with a blank face»), sin texto legible (los rótulos son «blank cardboard label strip») y con «one small red mark» solo donde el plano usa el rojo de culpa o de corrector."
+ },
+ "metricas": {
+  "planos": 91,
+  "duracion_s": 618.8,
+  "voz_s": 493.8,
+  "camara_quieta_pct": 74,
+  "curva_intensidad": [
+   3,
+   2,
+   4,
+   3,
+   4,
+   5,
+   3,
+   2
+  ],
+  "silencio": "5.12, después de «se beneficiaron» (2 s + 1 s de montaje)",
+  "bocetos_a_generar": 76,
+  "planos_del_animatic": 16,
+  "planos_del_animatic_sin_boceto": 13
+ },
+ "escenas": [
+  {
+   "s": "s00",
+   "titulo": "El gancho",
+   "cambia": "De «la deuda se infló» a «se infló, se investigó y se volvió a pagar».",
+   "intensidad": 3,
+   "entrada": "Las pruebas de imprenta del capítulo 2 de Quiroz abren el episodio sobre la mesa (gramática de la serie).",
+   "salida": "El vale de encima se levanta y la cámara sube: corte J a la carta de 1852 (ESC 1).",
+   "dur_s": 38.2,
+   "planos": [
+    {
+     "id": "0.1",
+     "voz": "Lima, mil ochocientos cincuenta y cinco. Una junta del Estado empieza a revisar la deuda de la consolidación. [PAUSA 0,6s]",
+     "dur_s": 6.2,
+     "verbo": "situar",
+     "idea": "Una junta del Estado se pone a revisar la deuda.",
+     "composicion": "Centro: las pruebas de imprenta abiertas, foco. Tercio inferior izquierdo: la ficha a máquina. La mesa, desaturada y oscura en los bordes.",
+     "pantalla": [
+      {
+       "en": "«Lima»",
+       "t": "LIMA · FEBRERO DE 1855 · JUNTA DE EXAMEN FISCAL",
+       "ficha": true
+      },
+      {
+       "nuevo": true,
+       "en": "«consolidación»",
+       "t": "DEUDA DE LA CONSOLIDACIÓN",
+       "sigue_en": "0.2",
+       "nota": "tira de cartón; concepto de la serie. 25 caracteres, 1,5 s: cae al final de la voz y sigue al comienzo de 0.2"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Solo la ficha, que se escribe letra por letra (tecleo). Nada más se mueve: el gancho empieza quieto para que el golpe de la pila se sienta.",
+     "efecto": "Ficha a máquina con su cuadrito rojo (gramática).",
+     "sonido": {
+      "pista": null,
+      "estado": "ausente",
+      "efectos": "Mesa y papel; tecleo de la ficha (tecla-1, tecla-2).",
+      "pista_estado": null
+     },
+     "piezas": [
+      "fondo-mesa-expediente.png",
+      "PruebasDeImprenta",
+      "Ficha",
+      "MaquinaDeEscribir"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead view of a dark wooden desk, wide shot. Centre: an open stack of galley proofs with blank columns. Lower left third: a small typed index card with one tiny red square. Static camera, edges of the desk falling into shadow.",
+     "respiro_s": 0
+    },
+    {
+     "id": "0.2",
+     "voz": "Va a encontrar millones de pesos en expedientes irregulares o ilegales: más de la mitad de toda esa deuda. [PAUSA 1,2s]",
+     "dur_s": 7.1,
+     "verbo": "marcar",
+     "idea": "Lo que va a encontrar: más de la mitad de la deuda, irregular.",
+     "composicion": "Centro: la pila de 24 vales (un vale por millón) sobre las pruebas, foco. El corrector marca poco más de la mitad de su altura. Rótulo en el tercio inferior.",
+     "pantalla": [
+      {
+       "en": "«millones de pesos»",
+       "t": "12,2 MILLONES DE PESOS · 141 EXPEDIENTES IRREGULARES O ILEGALES"
+      },
+      {
+       "nuevo": true,
+       "en": "«más de la mitad»",
+       "t": "MÁS DE LA MITAD DE LA DEUDA CONSOLIDADA",
+       "nota": "tira de cartón junto al trazo rojo (Q, p. 183). 39 caracteres, 2,3 s; la ficha de 0.1 ya está atenuada"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La pila entra pesado y asienta (aplastamiento de papel 0,025). Con «más de la mitad», un trazo rojo ligero de una vez. La cifra exacta va en el rótulo: la voz ya no la dice (recorte 4).",
+     "efecto": "Rojo de culpa: la mitad marcada.",
+     "sonido": {
+      "pista": null,
+      "estado": "ausente",
+      "efectos": "Hoja al asentar la pila; pluma con el trazo.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "obj-05-pila-vales.png",
+      "TrazoRojo",
+      "fondo-mesa-expediente.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Overhead medium shot of a tall neat stack of paper vouchers standing on galley proofs, centred. A loose bracket drawn along a little more than half of the stack height. A blank cardboard label strip below. Static camera. One small red mark on the bracket.",
+     "respiro_s": 0
+    },
+    {
+     "id": "0.3",
+     "voz": "Dos años después, una ley restaura todos los acuerdos sobre bonos y cambios de vales que se habían suspendido. [PAUSA 1,2s]",
+     "dur_s": 7.1,
+     "verbo": "borrar",
+     "idea": "Dos años después, una ley lo devuelve todo a su lugar.",
+     "composicion": "Centro: la pila con su marca. El sello cae desde arriba sobre la pila; la marca roja queda a medio borrar, como fantasma.",
+     "pantalla": [
+      {
+       "en": "«una ley»",
+       "t": "LEY DEL 11 DE MARZO DE 1857"
+      },
+      {
+       "nuevo": true,
+       "en": "«restaura»",
+       "t": "RESTAURA LOS ACUERDOS SUSPENDIDOS",
+       "nota": "tira bajo el sello (Q, p. 185). 33 caracteres, 1,9 s"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Sello tenso en la caída: se pasa apenas de tamaño y vuelve (cenital: no se deforma); el papel de abajo se aplasta 0,025. La marca se borra natural, a medias.",
+     "efecto": "El rojo se apaga a medias: la culpa no desaparece del todo.",
+     "sonido": {
+      "pista": null,
+      "estado": "ausente",
+      "efectos": "Golpe grave con el sello (sello, golpe).",
+      "pista_estado": null
+     },
+     "piezas": [
+      "Sello",
+      "obj-05-pila-vales.png",
+      "TrazoRojo",
+      "obj-18-hoja-ley.png (si el sello va sobre la hoja)"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "0.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot: a round rubber stamp seen from above landing on top of the same paper stack, small speed lines around it. The bracket on the stack half rubbed out, ghostly. Static camera. One small red mark half erased on the stack.",
+     "respiro_s": 0
+    },
+    {
+     "id": "0.4",
+     "voz": "Y en esos años, el ministro de Hacienda es el hombre que había denunciado el fraude: Domingo Elías. También él cobra ciento once mil pesos en vales, por otra indemnización. [PAUSA 1,5s]",
+     "dur_s": 10.9,
+     "verbo": "yuxtaponer",
+     "idea": "El que denunció el fraude también cobró.",
+     "composicion": "Tercio izquierdo: la pila con su marca fantasma, atenuada. Tercio derecho: el medallón de Elías con su etiqueta y, a su lado, un vale suyo. Foco: medallón y vale, juntos.",
+     "pantalla": [
+      {
+       "en": "«Domingo Elías»",
+       "t": "DOMINGO ELÍAS · MINISTRO DE HACIENDA · 1855",
+       "etiqueta": true
+      },
+      {
+       "en": "«ciento once mil»",
+       "t": "111 000 PESOS EN VALES"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El medallón entra natural y se queda; el vale entra pesado con «ciento once mil». Después, quietos los dos durante la pausa: la yuxtaposición hace el juicio, sin rótulo que lo diga.",
+     "efecto": "Ninguno: la cercanía del medallón y el vale es el efecto.",
+     "sonido": {
+      "pista": null,
+      "estado": "ausente",
+      "efectos": "Hoja al entrar el vale.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "medallon-elias.png",
+      "obj-04-vale.png",
+      "fondo-mesa-expediente.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "0.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot. Left third, dim: the paper stack. Right third: an oval portrait medallion with a blank face resting on the desk, a blank cardboard label strip under it, and right beside it a single paper voucher. Static camera, both objects still.",
+     "respiro_s": 0
+    },
+    {
+     "id": "0.5",
+     "voz": "¿Cómo se le quita la mancha a una deuda? [PAUSA 1s]",
+     "dur_s": 3.8,
+     "verbo": "preguntar",
+     "idea": "La pregunta del episodio.",
+     "composicion": "Centro: la pila; la pregunta se escribe en tinta sobre ella, en una línea. Todo lo demás, oscuro.",
+     "pantalla": [
+      {
+       "en": "«¿Cómo…»",
+       "t": "¿Cómo se le quita la mancha a una deuda? (en tinta)",
+       "nota": "Excepción declarada: es la pregunta central, escrita una vez."
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Solo la tinta que escribe (Pluma). Nada más se mueve.",
+     "efecto": "La tinta aparece por trazo, no por fundido.",
+     "sonido": {
+      "pista": null,
+      "estado": "ausente",
+      "efectos": "Pluma.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "Pluma",
+      "obj-05-pila-vales.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Close shot of the top of the voucher stack, one handwritten line of loose scribbles (unreadable) being drawn across it, a nib at the end of the line. Everything else in dark grey. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "0.6",
+     "voz": "La respuesta empezó en Londres. [PAUSA 1,5s]",
+     "dur_s": 3.1,
+     "verbo": "anunciar",
+     "idea": "La respuesta está en otro lugar.",
+     "composicion": "Centro: el vale de encima se levanta apenas; la cámara empieza a subir y deja la mesa abajo.",
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«Londres»",
+       "t": "LONDRES",
+       "nota": "tira chica en el borde por donde sube la cámara; anuncia el lugar de la ESC 1"
+      }
+     ],
+     "camara": {
+      "tipo": "sube",
+      "motivo": "La voz anuncia otro lugar: la cámara sube para salir de la mesa hacia Londres. Arranca despacio y no llega: el corte la recoge en la ESC 1."
+     },
+     "movimiento": "Vale ligero, cámara solemne. Es el único movimiento de cámara del gancho.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, entra baja con «Londres» (arpa sola)",
+      "efectos": "Soplo leve del papel que se levanta.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-04-vale.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Overhead shot pulling up: the top voucher of the stack lifting slightly off the pile, a faint shadow under it. Large curved arrow at the frame edge showing the camera rising away from the desk.",
+     "respiro_s": 0
+    }
+   ]
+  },
+  {
+   "s": "s01",
+   "titulo": "De vuelta a Londres",
+   "cambia": "De «Londres ya estaba arreglado» a «el crédito recuperado servía para otra cosa».",
+   "intensidad": 2,
+   "entrada": "Desde arriba, la cámara baja a otra mesa: la carta de Echenique entra doblada.",
+   "salida": "El mapa abierto, quieto, con Lima y Londres a la vista; el canje de la ESC 2 empieza en ese mismo Atlántico.",
+   "dur_s": 63.3,
+   "planos": [
+    {
+     "id": "1.1",
+     "voz": "Lima, septiembre de mil ochocientos cincuenta y dos. El presidente Echenique le escribe a la casa Murrieta, de Londres,",
+     "dur_s": 5.9,
+     "verbo": "situar",
+     "idea": "Una carta del presidente a una casa de Londres.",
+     "composicion": "Centro izquierda: la carta doblada, foco, con su etiqueta. Tercio derecho: el medallón de Echenique, con etiqueta, sin presentación. Margen derecho de la carta libre (ahí va la nota).",
+     "pantalla": [
+      {
+       "en": "«septiembre»",
+       "t": "ECHENIQUE A MURRIETA · LIMA, 10 DE SEPTIEMBRE DE 1852",
+       "etiqueta": true
+      },
+      {
+       "nuevo": true,
+       "en": "«el presidente Echenique»",
+       "t": "JOSÉ RUFINO ECHENIQUE · PRESIDENTE · 1851–1855",
+       "ficha": true,
+       "nota": "bajo su medallón, en dos líneas (JOSÉ RUFINO ECHENIQUE / PRESIDENTE · 1851–1855). 46 caracteres, 2,7 s. Años: cuadro A.7, p. 551"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La carta entra pesado, con trayecto y sombra, y se abre a medias. El medallón de Echenique llega natural a su etiqueta.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "Carta (carta.mp3).",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-19-carta-echenique-murrieta.png",
+      "medallon-echenique.png",
+      "fondo-mesa-expediente.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead medium shot of a desk. Left of centre: a folded letter landing with a soft shadow, a wide empty right margin. Right third: an oval portrait medallion with a blank face on a blank cardboard label strip. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "1.2",
+     "voz": "para recomendarle a Manuel de Mendiburu. [PAUSA 0,6s]",
+     "dur_s": 2.5,
+     "verbo": "presentar",
+     "idea": "Mendiburu entra en la historia.",
+     "composicion": "Presentación en primer plano, al centro: medallón grande y nombre; la mesa se desenfoca y oscurece. A los 1,3 s, el medallón viaja en arco a la etiqueta de la carta.",
+     "pantalla": [
+      {
+       "en": "«Manuel de Mendiburu»",
+       "t": "MANUEL DE MENDIBURU · MINISTRO DE HACIENDA EN 1852",
+       "ficha": true
+      },
+      {
+       "en": "con el nombre",
+       "t": "RETRATO DE HACIA 1879",
+       "nota": "chico, bajo el medallón"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La pieza EnPrimerPlano de las muestras 16 y 17 (1,8 s; arco pesado a su lugar). Es la única presentación nueva del episodio.",
+     "efecto": "Desenfoque y oscurecimiento de la mesa durante la presentación.",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "Soplo corto con el arco del medallón.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "medallon-mendiburu.png (prioridad 1; mientras tanto, la silueta del animatic)",
+      "EnPrimerPlano (muestra 16)",
+      "obj-19-carta-echenique-murrieta.png"
+     ],
+     "animatic": "17 A8",
+     "cambio_animatic": "En A8 la presentación caía sobre el contrato con Uribarren; aquí cae sobre la carta de 1852, y el cargo de Londres pasa al plano 1.4 (la ficha de 1,8 s no alcanza a leerse entera).",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close-up, centre of frame: a large oval portrait medallion with a blank face, a blank cardboard label strip beneath it. Behind, the desk blurred and darkened, the letter barely visible. A curved arrow from the medallion down to the letter at lower left.",
+     "respiro_s": 0
+    },
+    {
+     "id": "1.3",
+     "voz": "Al margen de esa carta hay una nota a mano, al parecer del propio Mendiburu: dice que esa recomendación no figura en las memorias. [PAUSA 1s]",
+     "dur_s": 8.5,
+     "verbo": "revelar",
+     "idea": "Una nota al margen dice que eso no va en las memorias.",
+     "composicion": "Detalle: el margen derecho de la carta ocupa dos tercios del cuadro; la nota se escribe en tinta, foco. Debajo, chico, la página; abajo, la tira de las «Memorias».",
+     "pantalla": [
+      {
+       "en": "«una nota a mano»",
+       "t": "«Echenique me recomienda a los Murrieta—no resa [sic] esto en las memorias»",
+       "nota": "en tinta, textual, 66 caracteres: 4 s quietos como mínimo"
+      },
+      {
+       "en": "«memorias»",
+       "t": "Q, N. 139 · MENDIBURU DEJÓ UNAS «MEMORIAS» INÉDITAS (Q, N. 143)"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La nota se escribe ligero, trazo por trazo. Después, el papel queda quieto mientras se lee.",
+     "efecto": "No se rotula «nota de Mendiburu»: Quiroz no dice quién la escribió.",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "Pluma.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-19-carta-echenique-murrieta.png",
+      "Pluma"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Detail shot: the right margin of an old letter fills two thirds of the frame, a slanted handwritten note in loose scribbles (unreadable) running down the margin, a nib at its end. A blank cardboard label strip at the bottom. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "1.4",
+     "voz": "En mil ochocientos cincuenta y tres, Mendiburu viajó a Londres como ministro plenipotenciario, el enviado con poder para negociar. [PAUSA 0,6s]",
+     "dur_s": 6.5,
+     "verbo": "situar",
+     "idea": "Mendiburu va a Londres con poder para negociar.",
+     "composicion": "La carta se aparta al tercio izquierdo, atenuada. Centro: el medallón de Mendiburu con su etiqueta; debajo entra la tira del cargo.",
+     "pantalla": [
+      {
+       "en": "«ministro plenipotenciario»",
+       "t": "MINISTRO PLENIPOTENCIARIO EN LONDRES · 1853",
+       "nota": "sale de la ficha del guion: en la presentación no alcanza a leerse"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La carta se aparta natural; la tira entra en bloque y se queda.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "Hoja.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "medallon-mendiburu.png",
+      "obj-19-carta-echenique-murrieta.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "1.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot. Left third: the letter pushed aside, dimmed. Centre: an oval portrait medallion with a blank face and a blank cardboard label strip below it, a second blank strip sliding in underneath. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "1.5",
+     "voz": "Según Quiroz, llevaba dos tareas: renegociar el arreglo de mil ochocientos cuarenta y nueve, y cambiar parte de la deuda consolidada por deuda externa nueva. [PAUSA 1,2s]",
+     "dur_s": 9.0,
+     "verbo": "enumerar",
+     "idea": "Dos tareas: rehacer el arreglo de 1849 y mandar afuera deuda de adentro.",
+     "composicion": "Centro: el medallón. Debajo, dos tiras de cartón apiladas; brilla la que la voz nombra. Tercio inferior, más chico: el prospecto de Murrieta.",
+     "pantalla": [
+      {
+       "en": "«renegociar»",
+       "t": "1 · RENEGOCIAR EL ARREGLO DE 1849"
+      },
+      {
+       "en": "«renegociar» (+0,8 s)",
+       "t": "MURRIETA · PROSPECTO DE BONOS NUEVOS · 26 DE FEBRERO DE 1853 (VIZCARRA, P. 24)",
+       "nota": "más chico"
+      },
+      {
+       "en": "«cambiar»",
+       "t": "2 · CAMBIAR DEUDA INTERNA POR EXTERNA"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Las tiras entran de a una y brillan con su palabra; la otra se apaga a medias.",
+     "efecto": "Brillo de lo que se nombra (DIRECCION §2).",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "Hoja por tira.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "medallon-mendiburu.png",
+      "tiras de cartón (código)"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "1.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot. Centre top: an oval portrait medallion with a blank face. Below it two blank cardboard label strips stacked, the upper one brighter. A smaller blank strip near the bottom edge. Static camera.",
+     "nota": "Baja abierta del acta (Imagen n.º 6): las dos tiras repiten la voz. Propuesta del Escribano, para Gerson: `1 · 1849` y `2 · VALES → BONOS`.",
+     "respiro_s": 0
+    },
+    {
+     "id": "1.6",
+     "voz": "Ese arreglo lo vimos en el episodio dos. La deuda externa había empezado en Londres,",
+     "dur_s": 4.7,
+     "verbo": "recordar",
+     "idea": "La deuda externa vino de Londres.",
+     "composicion": "El mapa del animatic: Lima abajo a la izquierda, Londres y París arriba a la derecha. La ruta ocre de los préstamos va de Londres a Lima; los dos rótulos a la izquierda de Londres.",
+     "pantalla": [
+      {
+       "en": "«Londres»",
+       "t": "PRÉSTAMO DE 1822 · 1,2 MILLONES DE LIBRAS"
+      },
+      {
+       "en": "«Londres» (+0,9 s)",
+       "t": "PRÉSTAMO DE 1825 · 616 000 LIBRAS"
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "La plata viaja, como dice la voz: la cámara arranca en Londres a escala 1,16 y sigue la punta de la ruta hasta Lima (A7)."
+     },
+     "movimiento": "Ruta solemne, cámara solemne; los rótulos quietos.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "Un tic por tramo de la ruta.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)",
+      "arco() de la ruta (Animatic4A.tsx)"
+     ],
+     "animatic": "17 A8",
+     "boceto": null,
+     "respiro_s": 0
+    },
+    {
+     "id": "1.7",
+     "voz": "y el Perú dejó de pagarla casi enseguida. [PAUSA 0,6s]",
+     "dur_s": 3.1,
+     "verbo": "cortar",
+     "idea": "Y se dejó de pagar.",
+     "composicion": "El mismo mapa. La ruta de los pagos de vuelta, por el sur del Atlántico, se corta con una ✕ roja a 42 % del camino.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "La misma cámara sigue ahora la ruta de los pagos de vuelta, hasta el corte."
+     },
+     "movimiento": "Ruta natural; la ✕ entra ligero, de un golpe.",
+     "efecto": "Rojo de culpa (el impago es del Estado deudor).",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "Traba seca con la ✕ (traba.mp3).",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)"
+     ],
+     "animatic": "17 A8",
+     "boceto": null,
+     "respiro_s": 0
+    },
+    {
+     "id": "1.8a",
+     "voz": "En mil ochocientos cuarenta y nueve la arregló con el guano:",
+     "dur_s": 3.4,
+     "verbo": "fechar",
+     "idea": "En 1849 se arregla, con el guano.",
+     "composicion": "El mapa; el pago vuelve a correr y la ✕ se apaga. Arriba a la izquierda, fuera de la cámara del mapa, los rótulos de 1849 y, más chico, el de 1842.",
+     "pantalla": [
+      {
+       "en": "«mil ochocientos cuarenta y nueve»",
+       "t": "31 DE ENERO DE 1849 · ARREGLO CON LOS BONISTAS · BONOS NUEVOS AL 4 %"
+      },
+      {
+       "en": "+0,8 s",
+       "t": "YA EN 1842, UN DECRETO LES HABÍA PROMETIDO LA MITAD DEL GUANO: NUNCA SE CUMPLIÓ",
+       "nota": "más chico"
+      }
+     ],
+     "camara": {
+      "tipo": "abre",
+      "motivo": "Antes del recorrido del guano, la cámara se abre para que se vean las islas y Gran Bretaña a la vez (A7)."
+     },
+     "movimiento": "Pago solemne; la cámara se abre solemne; los rótulos de arriba no se mueven con ella.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)"
+     ],
+     "animatic": "17 A8",
+     "cambio_animatic": "Sale la cita de Castilla (es del Ep. 2 y la voz ya no la sostiene).",
+     "boceto": null,
+     "respiro_s": 0
+    },
+    {
+     "id": "1.8b",
+     "voz": "la mitad de lo que dejaba en Gran Bretaña iría a pagar los bonos. [PAUSA 0,8s]",
+     "dur_s": 5.2,
+     "verbo": "mostrar",
+     "idea": "La mitad del guano vendido en Gran Bretaña paga los bonos.",
+     "composicion": "El saco viaja de las islas a Gran Bretaña por el sur del Atlántico (diagonal ascendente, de abajo a la izquierda a arriba a la derecha). En Londres, la flecha ocre a un bono. Los rótulos de 1849 quedan atenuados al 50 %: nunca más de dos rótulos plenos.",
+     "pantalla": [
+      {
+       "en": "llegada del saco",
+       "t": "VENTA EN GRAN BRETAÑA · LIBRAS"
+      },
+      {
+       "en": "«la mitad»",
+       "t": "50 % → BONISTAS DE LONDRES (VIZCARRA, P. 26)"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El saco solemne; la flecha natural. Cámara quieta: se mueven los objetos.",
+     "efecto": "La flecha es ocre, no roja: pagar a los bonistas no es la culpa de este episodio (acta, Imagen n.º 1).",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "Saco al llegar (saco.mp3).",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)",
+      "obj-02-saco-guano-cerrado.png",
+      "obj-10-bono-deuda-externa.png"
+     ],
+     "animatic": "17 A8",
+     "cambio_animatic": "La flecha del 50 % pasa de rojo a ocre, y los rótulos de 1849 se atenúan cuando entran los de la venta. La composición no cambia: no hace falta boceto.",
+     "boceto": null,
+     "respiro_s": 0
+    },
+    {
+     "id": "1.9",
+     "voz": "Y un bono es eso: una promesa de pago, como el vale, pero de la deuda externa. [PAUSA 1s]",
+     "dur_s": 6.3,
+     "verbo": "definir",
+     "idea": "Qué es un bono: el vale de la deuda de afuera.",
+     "composicion": "El Atlántico vacío del mapa, al centro: el vale a la izquierda y el bono a la derecha, a la misma altura y del mismo tamaño, quietos. Las rutas, atenuadas al fondo.",
+     "pantalla": [
+      {
+       "en": "«el vale»",
+       "t": "VALE · DEUDA INTERNA"
+      },
+      {
+       "en": "«deuda externa»",
+       "t": "BONO · DEUDA EXTERNA"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Los dos papeles entran pesado, uno por vez, y se quedan quietos: es una comparación, y lo que se compara no se mueve.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "Hoja por papel.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-04-vale.png",
+      "obj-10-bono-deuda-externa.png",
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)"
+     ],
+     "animatic": "17 A8",
+     "cambio_animatic": "En A8 la comparación del vale y el bono iba en la mesa, antes del mapa; aquí va en el Atlántico, después del arreglo de 1849, y prepara el canje de la ESC 2.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Wide shot of a sparse map, coastlines in light pencil, an empty ocean in the middle. Centre of the ocean: two rectangular papers side by side at the same height, a voucher on the left and a bond certificate on the right, each with a blank cardboard label strip below. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "1.10",
+     "voz": "Entonces, el Perú volvía a tener crédito afuera, y con ese crédito la deuda de adentro se podía mandar afuera. [PAUSA 2s]",
+     "dur_s": 8.2,
+     "verbo": "juntar",
+     "idea": "Con crédito afuera, la deuda de adentro podía salir.",
+     "composicion": "Plano general del mapa: Lima abajo a la izquierda y Londres arriba a la derecha, juntos por primera vez; el vale y el bono en el medio, chicos. Es la imagen que junta la escena.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "abre",
+      "motivo": "«Entonces» recapitula: la cámara se abre hasta que se ven juntos Lima y Londres, y queda quieta en la pausa de 2 s."
+     },
+     "movimiento": "Cámara pesado; los objetos quietos. En la pausa, nada se mueve.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente; sostiene la pausa final",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)"
+     ],
+     "animatic": "17 A8",
+     "boceto": null,
+     "respiro_s": 0
+    }
+   ]
+  },
+  {
+   "s": "s02",
+   "titulo": "El lavado",
+   "cambia": "De «un vale manchado» a «un bono limpio que el Estado debe pagar entero».",
+   "intensidad": 4,
+   "entrada": "Sobre el mismo Atlántico, el vale de la ESC 1 empieza su canje.",
+   "salida": "La palabra *lavar* a pantalla completa y quieta; corte a la mesa de *El Comercio* (ESC 3).",
+   "dur_s": 106.6,
+   "planos": [
+    {
+     "id": "2.1",
+     "voz": "En agosto de mil ochocientos cincuenta y dos, el Estado ya había contratado un cambio de vales por bonos con el contratista Joseph Hegan.",
+     "dur_s": 7.5,
+     "verbo": "mostrar",
+     "idea": "El primer canje: Hegan cambia vales por bonos.",
+     "composicion": "Centro del Atlántico: el vale se vuelve bono por un arco ocre. Tercio inferior izquierdo, cerca de Lima: la tira de Hegan, sin medallón.",
+     "pantalla": [
+      {
+       "en": "«Joseph Hegan»",
+       "t": "JOSEPH HEGAN · CONTRATISTA · AGOSTO DE 1852 · 2 MILLONES DE PESOS EN VALES",
+       "etiqueta": true
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El canje del animatic (A8): el vale pesado, el arco solemne, el bono que aparece; después, quieto mientras la voz nombra a Hegan.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "protagonista en los viajes del vale",
+      "efectos": "Tic con el arco.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)",
+      "obj-04-vale.png",
+      "obj-10-bono-deuda-externa.png",
+      "tira de cartón (código)"
+     ],
+     "animatic": "17 A8",
+     "cambio_animatic": "Se agrega la tira de Hegan, sin cara [DEFINIR si Gerson pide silueta: medallon-silueta-civil-1830.png]. La composición del canje no cambia: no hace falta boceto.",
+     "boceto": null,
+     "respiro_s": 0
+    },
+    {
+     "id": "2.2",
+     "voz": "Era por dos millones de pesos en vales, y el gobierno le adelantó los bonos en Londres. [PAUSA 0,6s]",
+     "dur_s": 5.9,
+     "verbo": "probar",
+     "idea": "El Estado adelantó los bonos; los vales llegaban de a poco.",
+     "composicion": "El mapa entero. Un bono viaja de Londres a Lima (diagonal descendente); en sentido contrario, un vale sale de Lima y se detiene a un cuarto del camino. Lo desigual de los dos viajes es el foco.",
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«adelantó»",
+       "t": "BONOS ADELANTADOS EN LONDRES",
+       "nota": "tira junto al bono que viaja de Londres a Lima (Q, p. 180). 28 caracteres, 1,6 s. No es el rótulo de los 500 000 que quitó el Escribano"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El bono pesado, todo el camino; el vale natural, y frena en seco a un cuarto. Sin rótulo: el viaje desigual dice lo que la voz no dice (acta, Imagen n.º 4).",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "protagonista",
+      "efectos": "Tic por tramo del bono; ningún tic cuando el vale se detiene.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)",
+      "obj-10-bono-deuda-externa.png",
+      "obj-04-vale.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Wide shot of the sparse map. A bond certificate travelling along a long curved dotted path from upper right down to lower left, with a long arrow. From the lower left a small voucher travels the opposite way and stops only a quarter of the distance, with a short arrow. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "2.3",
+     "voz": "Quiroz llama a ese negocio una especulación muy rentable. [PAUSA 2s]",
+     "dur_s": 6.3,
+     "respiro_s": 1.5,
+     "verbo": "señalar",
+     "idea": "Un negocio muy rentable, que financió un ferrocarril.",
+     "composicion": "Detalle del sur del Perú en el mapa: un trazo corto de Tacna a Arica, foco. Debajo, la primera tira; en el respiro, la segunda, más chica.",
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«especulación»",
+       "t": "«ESPECULACIÓN ALTAMENTE RENTABLE» · Q, P. 180",
+       "nota": "cita textual de Q (la voz dice «muy rentable»), en dos líneas. 45 caracteres, 2,6 s: se atenúa cuando entra la tira del ferrocarril"
+      },
+      {
+       "en": "pausa de 2 s, sin voz",
+       "t": "CON ELLA FINANCIÓ EL PROYECTO DEL FERROCARRIL TACNA–ARICA (Q, P. 180)"
+      },
+      {
+       "en": "respiro de montaje de 1,5 s",
+       "t": "HEGAN QUISO VENDER SUS DERECHOS DE CONSTRUCCIÓN ANTES DE EMPEZAR LA OBRA (Q, N. 143)",
+       "nota": "más chico; se queda hasta «dos casas»"
+      }
+     ],
+     "camara": {
+      "tipo": "acerca",
+      "motivo": "La voz deja Londres y mira un punto del sur: la cámara baja a Tacna antes de que el trazo empiece, y frena."
+     },
+     "movimiento": "Cámara pesado, y después quieta; el trazo ligero. Un rótulo por vez, los dos en pausas.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "protagonista, baja",
+      "efectos": "Lápiz con el trazo (lapiz.mp3).",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)",
+      "trazo Tacna–Arica (pieza nueva, código)"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot, camera pushed in on the southern tip of a coastline map. A short straight pencil line between two dots along the coast. Two blank cardboard label strips below, the second one smaller. Small arrow showing the camera moving down onto this spot."
+    },
+    {
+     "id": "2.4",
+     "voz": "Los contratos grandes llegaron en mil ochocientos cincuenta y tres, con dos casas que vendían el guano del Estado. Una era Uribarren, de París; la otra, Montané, el antiguo socio de Gibbs. [PAUSA 0,6s]",
+     "dur_s": 10.6,
+     "verbo": "presentar",
+     "idea": "Dos casas del guano, en París.",
+     "composicion": "El mapa con París arriba a la derecha y el Estado en Lima abajo a la izquierda. Los rótulos de las casas junto a París; la línea de Gibbs arriba a la izquierda.",
+     "pantalla": [
+      {
+       "en": "«dos casas»",
+       "t": "CASAS A LAS QUE EL ESTADO ENCARGABA LA VENTA DEL GUANO"
+      },
+      {
+       "en": "«Uribarren»",
+       "t": "URIBARREN ET CIE. · PARÍS"
+      },
+      {
+       "en": "«Montané»",
+       "t": "MONTANÉ ET CIE. · PARÍS"
+      },
+      {
+       "en": "«Gibbs»",
+       "t": "SOCIO PRINCIPAL DE GIBBS EN EL GUANO EN LOS AÑOS CUARENTA (VIZCARRA, N. 42)"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Los rótulos entran natural, de a uno, con su palabra; el edificio del Estado entra pesado en Lima.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "protagonista",
+      "efectos": "Hoja por casa.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)",
+      "obj01-08-estado.png"
+     ],
+     "animatic": "17 A8",
+     "cambio_animatic": "Montané pasa a tener sede (PARÍS, Vizcarra, Tabla 1) y se suma la línea de Gibbs. Cambian solo rótulos: no hace falta boceto.",
+     "boceto": null,
+     "nota": "Cuatro rótulos en 10,6 s: entran de a uno y el de «CASAS…» se atenúa al entrar el de Gibbs, para que nunca haya más de dos plenos.",
+     "respiro_s": 0
+    },
+    {
+     "id": "2.5",
+     "voz": "Cada casa le entregaba vales al Estado, y el Estado le daba bonos nuevos de deuda externa por ellos. [PAUSA 0,6s]",
+     "dur_s": 8.0,
+     "respiro_s": 1.5,
+     "verbo": "mostrar",
+     "idea": "Vales hacia Lima, bonos hacia París.",
+     "composicion": "El mapa: el vale viaja de París a Lima por un arco; el bono vuelve por el arco de abajo. En el respiro, los dos contratos caen sobre el mapa (arriba a la derecha y arriba a la izquierda) y el medallón de Mendiburu cae sobre el de Uribarren.",
+     "pantalla": [
+      {
+       "en": "respiro, al caer el contrato",
+       "t": "CONTRATO CON URIBARREN · «hasta 6 millones de pesos en vales» (en tinta) · FIRMADO POR MENDIBURU EN LONDRES",
+       "etiqueta": true
+      },
+      {
+       "en": "respiro (+0,6 s)",
+       "t": "CONTRATO CON MONTANÉ · «3 millones de pesos en vales» (en tinta) · FIRMADO EN LIMA",
+       "etiqueta": true
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Vale y bono solemnes, con un tic cada uno. Los contratos pesados; el medallón natural, sin presentación (ya se presentó en 1.2).",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "protagonista",
+      "efectos": "Un tic por viaje; hoja por contrato.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)",
+      "obj-04-vale.png",
+      "obj-10-bono-deuda-externa.png",
+      "obj-22-contrato-emprestito.png ×2 (en A8, obj-09-folio-sencillo.png)",
+      "medallon-mendiburu.png"
+     ],
+     "animatic": "17 A8",
+     "cambio_animatic": "El medallón de Mendiburu cae sobre el contrato en un respiro sin voz, sin presentación, y cada contrato lleva su tira de firma. La composición de los viajes y de los contratos no cambia: no hace falta boceto.",
+     "boceto": null
+    },
+    {
+     "id": "2.6",
+     "voz": "Según Quiroz, con esos dos contratos se cambió, en silencio, cerca de la mitad de toda la deuda consolidada.",
+     "dur_s": 5.9,
+     "verbo": "sumar",
+     "idea": "Con los dos contratos, cerca de la mitad de la deuda.",
+     "composicion": "Los dos contratos arriba, el canje en el centro del Atlántico. Con «la mitad», el rótulo grande arriba al centro.",
+     "pantalla": [
+      {
+       "en": "«la mitad»",
+       "t": "CON LOS DOS CONTRATOS: ≈ 46 % DE TODA LA DEUDA CONSOLIDADA",
+       "nota": "[VERIFICAR] si incluye a Hegan"
+      }
+     ],
+     "camara": {
+      "tipo": "acerca",
+      "motivo": "La voz suma los dos contratos: un acercamiento lento (1 → 1,05) los junta hasta «la mitad»."
+     },
+     "movimiento": "Cámara solemne. Con «en silencio», el canje se repite en el mapa sin tic: el canje mudo es el énfasis.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "protagonista",
+      "efectos": "«En silencio» sin tic.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)",
+      "obj-22-contrato-emprestito.png ×2"
+     ],
+     "animatic": "17 A8",
+     "boceto": null,
+     "respiro_s": 0
+    },
+    {
+     "id": "2.7",
+     "voz": "[PAUSA 1,2s]",
+     "dur_s": 6.2,
+     "respiro_s": 5,
+     "verbo": "respirar",
+     "idea": "Ya en 1827 alguien quiso operar en secreto con deuda barata.",
+     "composicion": "El mapa quieto con el 46 % arriba. En Londres, chica, la ficha de Iturregui. El canje mudo sigue a la vista: el espectador hace la relación.",
+     "pantalla": [
+      {
+       "en": "pausa, sin voz",
+       "t": "JUAN MANUEL ITURREGUI · LONDRES, 1827 · PROPONE COMPRAR EN SECRETO LOS BONOS PERUANOS DEPRECIADOS (Q, P. 141)",
+       "ficha": true,
+       "nota": "recorte 1: sale de la voz; 109 caracteres, 6 s a 17 por segundo"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Solo la ficha, que se escribe. Sin medallón (es del Ep. 2: va con etiqueta).",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "protagonista, sostiene el respiro",
+      "efectos": "Tecleo de la ficha.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)",
+      "Ficha",
+      "MaquinaDeEscribir"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "2.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Wide shot of the sparse map, everything still. Upper right near the British coast: a small typed index card with one tiny red square. The voucher and bond in the middle of the ocean, small and dim. Static camera."
+    },
+    {
+     "id": "2.8",
+     "voz": "En el mercado, un vale se vendía por alrededor del cuarenta por ciento de lo que tenía escrito.",
+     "dur_s": 5.6,
+     "verbo": "medir",
+     "idea": "En el mercado, un vale valía unos 40 %.",
+     "composicion": "Vuelta a la mesa. Izquierda: el vale con su barra punteada debajo; la barra se llena hasta el 40 %. Derecha: el bono, todavía sin barra.",
+     "pantalla": [
+      {
+       "en": "«cuarenta»",
+       "t": "PRECIO EN PLAZA ≈ 40 % DE LO QUE DICE"
+      }
+     ],
+     "camara": {
+      "tipo": "acerca",
+      "motivo": "La ganancia de cambiar: acercamiento lento a las barras (1 → 1,05), desde «cuarenta» hasta el final del arco (A3)."
+     },
+     "movimiento": "La barra pesado; cámara solemne. El 46 % ya salió: nunca dos porcentajes de bases distintas a la vez.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "baja desde «En el mercado»",
+      "efectos": "Hoja al volver a la mesa.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-04-vale.png",
+      "obj-10-bono-deuda-externa.png",
+      "Barra",
+      "fondo-mesa-expediente.png"
+     ],
+     "animatic": "17 A8",
+     "boceto": null,
+     "respiro_s": 0
+    },
+    {
+     "id": "2.9",
+     "voz": "El bono nuevo, en cambio, pronto llegó a valer casi todo lo que tenía escrito. [PAUSA 0,6s]",
+     "dur_s": 5.3,
+     "verbo": "medir",
+     "idea": "El bono, casi el 100 %.",
+     "composicion": "La misma mesa: a la derecha, la barra del bono se llena casi entera. Las dos barras a la vista, a la misma altura.",
+     "pantalla": [
+      {
+       "en": "«casi»",
+       "t": "PRECIO: PRONTO, CASI EL 100 %"
+      }
+     ],
+     "camara": {
+      "tipo": "acerca",
+      "motivo": "Sigue el mismo acercamiento lento a las barras."
+     },
+     "movimiento": "La barra pesado.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "baja",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Barra",
+      "obj-10-bono-deuda-externa.png"
+     ],
+     "animatic": "17 A8",
+     "boceto": null,
+     "respiro_s": 0
+    },
+    {
+     "id": "2.10",
+     "voz": "Las dos casas habían juntado vales antes de firmar. Al cambiarlos, ganaron con la subida: por cada peso escrito, un bono valía en el mercado más del doble que un vale. [PAUSA 1,2s]",
+     "dur_s": 10.9,
+     "verbo": "revelar",
+     "idea": "Las casas juntaron vales antes de firmar, y ganaron.",
+     "composicion": "En la mesa, una línea vertical al centro rotulada «firma del contrato». A su izquierda, el vale chico se multiplica en una pila; las barras siguen abajo. Con «más del doble», el arco de abajo va de la barra del vale a la del bono.",
+     "pantalla": [
+      {
+       "en": "«juntado vales»",
+       "t": "FIRMA DEL CONTRATO",
+       "nota": "rótulo de la línea"
+      },
+      {
+       "en": "«más del doble»",
+       "t": "QUIEN TENÍA VALES, AL CAMBIARLOS: ≈ 2,5 VECES MÁS",
+       "nota": "[VERIFICAR] el canje de uno a uno; si no se confirma: UN VALE ≈ 40 % · UN BONO, CASI EL 100 %"
+      }
+     ],
+     "camara": {
+      "tipo": "acerca",
+      "motivo": "El acercamiento de las barras termina con el arco."
+     },
+     "movimiento": "Los vales se apilan natural, con desfase de cascada (2–6 cuadros), todos **antes** de la línea; el arco natural.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "baja",
+      "efectos": "Un roce de papel por vale que se apila.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-04-vale.png",
+      "obj-05-pila-vales.png",
+      "Barra",
+      "línea FIRMA DEL CONTRATO (pieza nueva, código)"
+     ],
+     "animatic": "17 A8",
+     "cambio_animatic": "Nuevos: la línea de la firma y los vales que se juntan antes de ella. El arco del 2,5 se conserva.",
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Overhead medium shot of the desk. A vertical dashed line in the centre with a blank cardboard label strip on top. Left of the line, small vouchers piling up into a little stack. Lower third: two horizontal bars, the left one short, the right one almost full, joined by a curved arrow underneath. Small arrow showing a slow push in.",
+     "respiro_s": 0
+    },
+    {
+     "id": "2.11",
+     "voz": "En el papel, el Estado pagaba menos interés, porque el bono rendía menos que el vale. [PAUSA 0,6s]",
+     "dur_s": 5.6,
+     "verbo": "comparar",
+     "idea": "En el papel, el Estado pagaba menos interés.",
+     "composicion": "Las barras salen. Izquierda: el vale con su 6 % debajo; derecha: el bono con su 4,5 %. Los dos números, a la vista juntos.",
+     "pantalla": [
+      {
+       "en": "«menos interés»",
+       "t": "6 %",
+       "nota": "bajo el vale"
+      },
+      {
+       "en": "«rendía menos»",
+       "t": "4,5 %",
+       "nota": "bajo el bono; es el único par de porcentajes de la escena"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Las barras se van ligero; las cifras entran en bloque y se quedan.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "baja",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-04-vale.png",
+      "obj-10-bono-deuda-externa.png",
+      "fondo-mesa-expediente.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Overhead medium shot. Left: a paper voucher; right: a bond certificate, same size, same height. Under each a small blank cardboard label strip. Empty space between them. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "2.12",
+     "voz": "Pero, según Quiroz, comprometía su crédito afuera para pagar una deuda creada en gran parte con deshonestidad en su propia administración.",
+     "dur_s": 6.6,
+     "verbo": "atar",
+     "idea": "Pero el Estado comprometía su crédito afuera.",
+     "composicion": "Al fondo, atenuada, la ruta del guano de la ESC 1. Centro: el bono, atado con un cordel que se tensa hacia la ruta, arriba a la derecha.",
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«comprometía»",
+       "t": "COMPROMETÍA SU CRÉDITO AFUERA (Q, P. 181)",
+       "nota": "tira sobre el cordel que ata el bono a la ruta del guano; paráfrasis, sin comillas. 41 caracteres, 2,4 s"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El cordel se tensa pesado; nada más se mueve.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "baja",
+      "efectos": "Un roce de cuerda (provisional: soplo).",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-10-bono-deuda-externa.png",
+      "cordel (código)",
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "2.11",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot. Centre: a bond certificate with a taut string tied to it, the string running up to the upper right where a faint dotted shipping route is drawn over a dim map in the background. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "2.13",
+     "voz": "Y esos cambios hacían más difícil investigarla y anularla después. [PAUSA 1,2s]",
+     "dur_s": 4.3,
+     "verbo": "cerrar",
+     "idea": "Y el cambio tapaba la investigación.",
+     "composicion": "Izquierda: el vale. Una carpeta con su tira se cierra encima y lo tapa.",
+     "pantalla": [
+      {
+       "en": "«investigarla»",
+       "t": "INVESTIGACIÓN",
+       "etiqueta": true
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La carpeta se cierra pesado y asienta (cartón 0,05).",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "baja",
+      "efectos": "Carpeta (carpeta.mp3).",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-07-carpeta-cerrada.png",
+      "obj-04-vale.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "2.11",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot. Left of centre: a cardboard folder closing over a paper voucher, half shut, its shadow falling on the voucher. A blank cardboard label strip on the folder. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "2.14",
+     "voz": "Entonces, por un lado entraban vales que valían poco, y por el otro salían bonos que el Estado debía pagar enteros. [PAUSA 0,6s]",
+     "dur_s": 7.2,
+     "verbo": "juntar",
+     "idea": "Entraban vales baratos; salían bonos que se pagaban enteros.",
+     "composicion": "El tablero que junta la escena: vales que entran por la izquierda, chicos, hacia el centro; bonos que salen por la derecha, grandes. En el centro, el edificio del Estado.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Los dos flujos se arman natural y quedan quietos.",
+     "efecto": "Es la imagen que junta lo dicho (CLAUDE §8).",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "baja",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-04-vale.png",
+      "obj-10-bono-deuda-externa.png",
+      "obj01-08-estado.png",
+      "fondo-mesa-expediente.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Wide shot, flat diagram-like layout on the desk. Left: a row of small vouchers pointing toward the centre. Centre: a small government building drawing. Right: a row of larger bond certificates leaving toward the right edge. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "2.15",
+     "voz": "Quiroz llama a esos cambios un lavado: se diseñaron para que los vales manchados por su origen salieran limpios, en forma de bonos.",
+     "dur_s": 7.2,
+     "verbo": "lavar",
+     "idea": "El vale manchado sale limpio, convertido en bono.",
+     "composicion": "Centro: el vale, que se mancha de rojo; con «limpios», queda debajo del bono y desaparece bajo él.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La mancha natural, por absorción, sin chorreo; el vale pesado debajo del bono.",
+     "efecto": "Rojo de culpa: la mancha del vale lavado.",
+     "sonido": {
+      "pista": "ep4-lavado",
+      "estado": "se retira antes de la palabra",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-04-vale.png (mancha en código)",
+      "obj-10-bono-deuda-externa.png"
+     ],
+     "animatic": "17 A8",
+     "boceto": null,
+     "respiro_s": 0
+    },
+    {
+     "id": "2.16",
+     "voz": "[PAUSA 2,5s]",
+     "dur_s": 3.5,
+     "respiro_s": 1,
+     "verbo": "nombrar",
+     "idea": "La palabra del episodio: lavar.",
+     "composicion": "Pantalla completa de papel: «lavar» al centro, grande; debajo, chico, la página.",
+     "pantalla": [
+      {
+       "en": "pausa",
+       "t": "lavar",
+       "nota": "la única excepción tipográfica del episodio"
+      },
+      {
+       "en": "pausa",
+       "t": "Q, P. 181"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Nada se mueve. Excepción reservada.",
+     "efecto": "Palabra del episodio (gramática de la serie).",
+     "sonido": {
+      "pista": null,
+      "estado": "sin música: solo papel",
+      "efectos": "—",
+      "pista_estado": null
+     },
+     "piezas": [
+      "palabra a pantalla completa (Animatic4A.tsx)"
+     ],
+     "animatic": "17 A8",
+     "cambio_animatic": "Cambia la palabra («los consolidados» → «lavar») y la página (p. 174 → p. 181). La composición es la misma.",
+     "boceto": null
+    }
+   ]
+  },
+  {
+   "s": "s03",
+   "titulo": "La denuncia",
+   "cambia": "De «nadie dice nada» a «uno habla, va preso y hay guerra».",
+   "intensidad": 3,
+   "entrada": "Desde el papel de *lavar*, corte a la mesa: entra la página de *El Comercio*.",
+   "salida": "La pizarra quieta con la flecha de tiza; corte al mapa del Perú (ESC 4).",
+   "dur_s": 91.9,
+   "planos": [
+    {
+     "id": "3.1",
+     "voz": "Pero alguien habló. En agosto de mil ochocientos cincuenta y tres, Domingo Elías publicó dos cartas en El Comercio contra la consolidación.",
+     "dur_s": 6.9,
+     "verbo": "presentar",
+     "idea": "Elías denuncia en el periódico.",
+     "composicion": "Dos papeles de Elías lado a lado: tercio izquierdo, su carta del 0·3; tercio derecho, la página de *El Comercio*. El medallón de Elías en la etiqueta de cada uno.",
+     "pantalla": [
+      {
+       "en": "«dos cartas»",
+       "t": "ELÍAS · LO QUE PEDÍA",
+       "etiqueta": true
+      },
+      {
+       "en": "«El Comercio»",
+       "t": "EL COMERCIO · 12 Y 16 DE AGOSTO DE 1853",
+       "etiqueta": true
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Entran uno tras otro, pesado, y quedan quietos: la relación entre los dos papeles hace el juicio.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "presente, baja",
+      "efectos": "Hoja por papel.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-13-carta-elias.png",
+      "obj-11-pagina-periodico.png",
+      "medallon-elias.png",
+      "fondo-mesa-expediente.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead medium shot of the desk. Left third: a handwritten letter. Right third: a newspaper page with blank columns. A small oval portrait medallion with a blank face on a blank cardboard label strip above each paper. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "3.2",
+     "voz": "Según Quiroz, lo empujó su pelea con Echenique y con Torrico por el caso Novoa. [PAUSA 0,8s]",
+     "dur_s": 5.5,
+     "verbo": "relacionar",
+     "idea": "Lo empujaba una pelea con el gobierno.",
+     "composicion": "Al otro lado de la mesa (arriba a la derecha), los medallones de Echenique y Torrico. Un hilo de tinta los une con la carta del caso Novoa, a la izquierda.",
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«Torrico»",
+       "t": "JUAN CRISÓSTOMO TORRICO · MINISTRO DE GUERRA",
+       "ficha": true,
+       "sigue_en": "3.3",
+       "nota": "bajo su medallón, en dos líneas; primera vez en el episodio. Cargo: Q, p. 171 (el del caso Novoa, Ep. 3). 44 caracteres, 2,6 s"
+      },
+      {
+       "nuevo": true,
+       "en": "«caso Novoa»",
+       "t": "CASO NOVOA",
+       "nota": "etiqueta en el hilo de tinta que une los medallones con la carta"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Los medallones entran natural; el hilo se traza ligero, de una vez.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "presente, baja",
+      "efectos": "Pluma con el hilo.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "medallon-echenique.png",
+      "medallon-torrico.png",
+      "Pluma"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead wide shot. Upper right: two oval portrait medallions with blank faces. A thin ink line runs from them diagonally to a letter at the lower left. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "3.3",
+     "voz": "Elías sostenía que la consolidación no beneficiaba a los reclamantes originales, sino a los agiotistas: los que especulaban con los vales. [PAUSA 1s]",
+     "dur_s": 7.6,
+     "verbo": "explicar",
+     "idea": "La consolidación no beneficiaba a quien debía, sino a los especuladores.",
+     "composicion": "Detalle de la página de *El Comercio*, dos tercios del cuadro: dos renglones en tinta, foco; abajo, chico, la página.",
+     "pantalla": [
+      {
+       "en": "«no beneficiaba»",
+       "t": "DEPÓSITOS DE GUANO: FINITOS",
+       "nota": "en tinta, resumen editorial, no facsímil"
+      },
+      {
+       "en": "«agiotistas»",
+       "t": "DEUDA INTERNA CONVERTIDA EN EXTERNA"
+      },
+      {
+       "nuevo": true,
+       "en": "«los que especulaban»",
+       "t": "AGIOTISTAS = LOS QUE ESPECULABAN CON VALES",
+       "sigue_en": "3.4",
+       "nota": "tira de cartón; concepto nuevo. 42 caracteres, 2,5 s. Al entrar, el renglón «DEPÓSITOS DE GUANO: FINITOS» se atenúa"
+      },
+      {
+       "en": "pausa",
+       "t": "RESUMEN DE QUIROZ, PP. 171–172",
+       "nota": "chico"
+      }
+     ],
+     "camara": {
+      "tipo": "acerca",
+      "motivo": "La voz lee lo que sostenía la carta: la cámara se acerca a la página antes de que se escriban los renglones, y queda quieta mientras se escriben."
+     },
+     "movimiento": "Cámara pesado; los renglones ligero, por trazo.",
+     "efecto": "Los renglones se mudan aquí desde «contra la consolidación» (3.1): en 3.1 entran los dos papeles, y no caben tres focos.",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "presente, baja",
+      "efectos": "Pluma.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-11-pagina-periodico.png",
+      "Pluma"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close shot of a newspaper page filling two thirds of the frame, two handwritten lines of loose scribbles (unreadable) across its blank column, a nib at the end. A small blank strip at the bottom. Small arrow at the edge showing the camera pushing in.",
+     "respiro_s": 0
+    },
+    {
+     "id": "3.4",
+     "voz": "Denunció también expedientes con nombre, como la donación de un millón de pesos a los herederos de Bolívar, que según él se tramitó con sobornos. [PAUSA 0,8s]",
+     "dur_s": 11.6,
+     "respiro_s": 3,
+     "verbo": "probar",
+     "idea": "Un expediente con nombre: el millón de los herederos de Bolívar.",
+     "composicion": "Centro: la carpeta de Bolívar, foco. A su lado, chicas y atenuadas, las de Montemar y Aparicio. En la pausa y el respiro, dos tiras bajo la carpeta, de a una y sin hilo que las una.",
+     "pantalla": [
+      {
+       "en": "«herederos de Bolívar»",
+       "t": "HEREDEROS DE BOLÍVAR · 1 000 000 DE PESOS",
+       "etiqueta": true
+      },
+      {
+       "en": "«sobornos»",
+       "t": "TRAMITADO CON SOBORNOS, SEGÚN ELÍAS (Q, P. 172)",
+       "nota": "más chico"
+      },
+      {
+       "en": "pausa",
+       "t": "1826 · UN CONGRESO «SERVIL» RECOMPENSÓ A BOLÍVAR CON MÁS DE UN MILLÓN (Q, P. 133)"
+      },
+      {
+       "en": "respiro",
+       "t": "1853 · COTES COBRÓ COMO AGENTE DE VENEZUELA «EL CUANTIOSO PAGO QUE EL PERÚ LE DEBÍA A BOLÍVAR»: 555 000 PESOS (Q, P. 176 Y N. 128)"
+      },
+      {
+       "en": "respiro",
+       "t": "CONDE DE MONTEMAR · MANUEL APARICIO",
+       "nota": "solo los nombres, en las carpetas"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La carpeta pesado; las tiras de a una; las otras dos carpetas ligero.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "presente",
+      "efectos": "Carpeta.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-07-carpeta-cerrada.png ×3"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead medium shot. Centre: a closed cardboard folder with a blank cardboard label strip. Beside it, smaller and dimmer, two more closed folders. Under the central folder, two blank strips placed one after the other, not connected. Static camera.",
+     "nota": "Las dos tiras de 1826 y 1853 suman unos 200 caracteres (12 s a 17 por segundo) y tienen 3,8 s sin voz. Propuesta para Gerson: acortar la de 1853 a `1853 · COTES COBRÓ 555 000 PESOS «QUE EL PERÚ LE DEBÍA A BOLÍVAR» (Q, N. 128)` o dejar solo la de 1826."
+    },
+    {
+     "id": "3.5",
+     "voz": "El gobierno no procesó a ninguno de los acusados. A quien apresó fue a Elías, que al salir encabezó una revolución contra Echenique. [PAUSA 1s]",
+     "dur_s": 8.2,
+     "verbo": "castigar",
+     "idea": "El preso fue el denunciante, y salió a hacer la revolución.",
+     "composicion": "La mesa: la carta de Elías sale por el borde izquierdo. Después, su medallón cruza la mesa hacia el de Echenique, a la derecha, y se detiene a un palmo.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Las dos acciones tenso: la carta se aparta de golpe; el medallón cruza en arco y frena en seco.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "entra en tensión con «una revolución»",
+      "efectos": "Golpe seco al apartar la carta.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-13-carta-elias.png",
+      "medallon-elias.png",
+      "medallon-echenique.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "3.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead wide shot. A letter being swept off the left edge with speed lines. A small oval portrait medallion with a blank face moving in an arc across the desk toward another medallion on the right, stopping a hand-width short of it. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "3.6",
+     "voz": "Según Quiroz, la documentación oficial confirma hoy el grueso de esas denuncias. [PAUSA 1,2s]",
+     "dur_s": 8.9,
+     "respiro_s": 4,
+     "verbo": "confirmar",
+     "idea": "Hoy los documentos le dan la razón.",
+     "composicion": "Vuelve la página de *El Comercio* al centro; el corrector la subraya. Debajo, la cita. En el respiro, la tira de Casós y Elías.",
+     "pantalla": [
+      {
+       "en": "«confirma»",
+       "t": "«CONFIRMAN EL GRUESO DE LAS DENUNCIAS HECHAS POR ELÍAS» · Q, P. 172"
+      },
+      {
+       "en": "respiro",
+       "t": "SEGÚN CASÓS Y ELÍAS, ECHENIQUE HABRÍA RECIBIDO, POR VÍAS INDIRECTAS, HASTA 2 MILLONES DE PESOS (Q, N. 126)"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El subrayado ligero, de un trazo; después, quieto.",
+     "efecto": "Rojo de corrector: el subrayado.",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "baja",
+      "efectos": "Pluma con el subrayado.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-11-pagina-periodico.png",
+      "TrazoRojo"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead medium shot. Centre: the newspaper page, a single underline stroke across one blank column. Two blank cardboard label strips below it, stacked. Static camera. One small red mark as the underline.",
+     "nota": "La cita repite casi palabra por palabra la voz (texto-repite-voz) y la tira de Casós (unos 100 caracteres, 6 s) tiene 5,2 s sin voz. Propuesta para Gerson: quitar la cita y dar la tira de Casós desde «confirma»."
+    },
+    {
+     "id": "3.7",
+     "voz": "Elías no denunciaba desde afuera. Él mismo movía expedientes por comisión, y Echenique le había quitado el contrato para cargar el guano. [PAUSA 0,6s]",
+     "dur_s": 7.5,
+     "verbo": "matizar",
+     "idea": "Elías también tenía negocios con el Estado.",
+     "composicion": "La mesa: el medallón de Elías arriba al centro; debajo, dos papeles: el de las comisiones (izquierda) y el contrato del carguío (derecha). Sobre el contrato, quieta, la línea de los trabajadores. Sin figuras.",
+     "pantalla": [
+      {
+       "en": "«por comisión»",
+       "t": "COMISIONES POR EXPEDIENTES (Q, P. 170)",
+       "etiqueta": true
+      },
+      {
+       "en": "«cargar el guano»",
+       "t": "CONTRATO DEL CARGUÍO DEL GUANO · 1849 · REVOCADO POR ECHENIQUE (Q, P. 162)",
+       "etiqueta": true
+      },
+      {
+       "en": "pausa",
+       "t": "CON TRABAJADORES CHINOS ENDEUDADOS, PERSONAS ESCLAVIZADAS Y PRESOS",
+       "nota": "sobre el contrato; no se dibujan los trabajadores"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Los dos papeles pesado, uno por vez.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "baja con «Elías no denunciaba»",
+      "efectos": "Hoja por papel.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "medallon-elias.png",
+      "obj-09-folio-sencillo.png",
+      "obj-22-contrato-emprestito.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "3.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot. Top centre: an oval portrait medallion with a blank face. Below it, two documents side by side, each with a blank cardboard label strip; on the right document, one extra blank strip lying across it. No human figures. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "3.8",
+     "voz": "Su denuncia traía información y también defendía sus intereses. [PAUSA 1,2s]",
+     "dur_s": 4.0,
+     "verbo": "sentido",
+     "idea": "La denuncia informaba y también le convenía.",
+     "composicion": "Plano de conjunto: a la izquierda *El Comercio*; a la derecha, los dos papeles de sus negocios; el medallón de Elías en el medio. Las dos caras del mismo hombre, en una sola imagen.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Nada entra. Los papeles se reacomodan natural para que entren los tres en cuadro, y quedan quietos.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "baja",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-11-pagina-periodico.png",
+      "obj-09-folio-sencillo.png",
+      "obj-22-contrato-emprestito.png",
+      "medallon-elias.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead wide shot of the desk. Left: a newspaper page. Right: two documents. Centre between them: one oval portrait medallion with a blank face. Balanced, symmetrical, static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "3.9",
+     "voz": "",
+     "dur_s": 9.0,
+     "respiro_s": 9,
+     "verbo": "mostrar",
+     "idea": "En Londres también subió la alarma, y bajó.",
+     "composicion": "El mapa con la cámara en Londres; delante, el gráfico del diferencial: eje de años abajo, cinco puntos que se encienden uno por uno. La marca de Moresby junto al pico.",
+     "pantalla": [
+      {
+       "en": "respiro, 0 s",
+       "t": "DIFERENCIA DE RENDIMIENTO DE LOS BONOS PERUANOS FRENTE A LOS BRITÁNICOS"
+      },
+      {
+       "en": "+1 s, de a uno",
+       "t": "1853 · ≈ 1,5 % · ABRIL DE 1854 · 5,1 % · JULIO DE 1854 · 3,3 % · HASTA AGOSTO DE 1855 · ≈ 3 % · DESPUÉS · 2,3 %"
+      },
+      {
+       "en": "+4 s, junto al pico",
+       "t": "MORESBY · TIMES, 25 DE MARZO DE 1854 · 7 MILLONES DE TONELADAS, MENOS DE UN TERCIO DE LO ESTIMADO"
+      },
+      {
+       "en": "+5 s",
+       "t": "VIZCARRA: «COINCIDE» CON EL PICO (PP. 30–31)",
+       "nota": "chico"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Los puntos se encienden ligero, de a uno; la línea que los une se dibuja natural detrás del último encendido.",
+     "efecto": "Recorte 2: el párrafo de Londres sale de la voz y vive solo aquí. El gráfico no se une con las cartas de Elías: Vizcarra no lo hace.",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "protagonista baja: la voz calla",
+      "efectos": "Un tic por punto.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "gráfico del diferencial de Vizcarra (pieza nueva, §3 del inventario)",
+      "Mapa (Natural Earth, encuadre del animatic 17: Lima, París, Londres)"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: a faint map of the British Isles in the background. In front, a simple line chart drawn in pencil: horizontal axis at the bottom, five dots, the second one much higher (a peak), a thin line joining them. A blank cardboard label strip next to the peak. Static camera.",
+     "nota": "Es el plano más largo sin voz fuera de los respiros de cierre. Son 9 s: el título (4 s) mientras se encienden los puntos y la marca de Moresby (5,5 s). Si Gerson lo quiere más corto (5 s), sale la marca de Moresby y quedan los puntos."
+    },
+    {
+     "id": "3.10",
+     "voz": "Quiroz distingue dos cosas que no siempre suben y bajan juntas. La corrupción percibida depende de los escándalos que se destapan, y cambia rápido.",
+     "dur_s": 7.5,
+     "verbo": "definir",
+     "idea": "La corrupción percibida sube y baja con los escándalos.",
+     "composicion": "Pizarra verde de tiza a pantalla completa. Izquierda: la columna de la percibida, que se escribe y brilla. Derecha, vacía todavía.",
+     "pantalla": [
+      {
+       "en": "«percibida»",
+       "t": "PERCIBIDA · SUBE Y BAJA CON LOS ESCÁNDALOS",
+       "nota": "en tiza"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La tiza ligero, por trazo.",
+     "efecto": "Pizarra: es un concepto (DIRECCION).",
+     "sonido": {
+      "pista": null,
+      "estado": "sin música: solo la tiza",
+      "efectos": "Tiza (lapiz.mp3, provisional).",
+      "pista_estado": null
+     },
+     "piezas": [
+      "Pizarra",
+      "Tiza",
+      "CapasTiza"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Frontal shot of a dark green chalkboard filling the frame. Left half: a column heading and two lines of loose chalk scribbles (unreadable), brighter. Right half empty. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "3.11",
+     "voz": "La corrupción sistémica está metida en las instituciones y en las redes, y cambia más despacio. [PAUSA 1s]",
+     "dur_s": 6.0,
+     "verbo": "definir",
+     "idea": "La sistémica está en las instituciones y cambia despacio.",
+     "composicion": "La misma pizarra: la columna derecha se escribe y brilla; la izquierda se apaga. Debajo, chico, la página.",
+     "pantalla": [
+      {
+       "en": "«sistémica»",
+       "t": "SISTÉMICA · LIGADA A LAS INSTITUCIONES Y A LAS REDES",
+       "nota": "en tiza"
+      },
+      {
+       "en": "pausa",
+       "t": "Q, P. 48"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La tiza ligero.",
+     "efecto": "—",
+     "sonido": {
+      "pista": null,
+      "estado": "sin música",
+      "efectos": "Tiza.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "Pizarra",
+      "Tiza"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "3.10",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Frontal shot of the same green chalkboard. Both columns now written in loose chalk scribbles (unreadable); the right column brighter, the left one dimmed. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "3.12",
+     "voz": "Entonces, con las cartas de Elías, lo que se percibía subió de golpe. Pero el fraude venía de antes, y nadie fue castigado. [PAUSA 2s]",
+     "dur_s": 9.2,
+     "verbo": "aplicar",
+     "idea": "Subió lo percibido; lo sistémico no se movió.",
+     "composicion": "La pizarra: en la columna de la percibida, una flecha de tiza sube de golpe. La columna de la sistémica no cambia. Las dos a la vista.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La flecha tenso, de abajo arriba, de una vez; después, quieta en la pausa de 2 s.",
+     "efecto": "Es la imagen que junta la escena.",
+     "sonido": {
+      "pista": null,
+      "estado": "sin música: la tiza y la pausa",
+      "efectos": "Tiza con la flecha.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "Pizarra",
+      "Tiza"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "3.10",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Frontal shot of the green chalkboard with both columns. In the left column a bold chalk arrow shooting straight up. The right column untouched. Static camera.",
+     "respiro_s": 0
+    }
+   ]
+  },
+  {
+   "s": "s04",
+   "titulo": "Los que denunciaron, cobran",
+   "cambia": "De «llegaron los reformadores» a «repitieron el favor con su gente».",
+   "intensidad": 4,
+   "entrada": "Desde la pizarra, corte al mapa del Perú: la tinta empieza a extenderse.",
+   "salida": "La página de *El Comercio* y el renglón de Elías, quietos lado a lado; corte al informe de la junta (ESC 5).",
+   "dur_s": 71.6,
+   "planos": [
+    {
+     "id": "4.1",
+     "voz": "Pero el que denunció llegó al poder. La revolución se volvió una guerra civil en casi todo el país.",
+     "dur_s": 5.9,
+     "verbo": "extender",
+     "idea": "La revolución se vuelve guerra en casi todo el país.",
+     "composicion": "El mapa del Perú del 0·3 (sin fronteras de 1850), centrado. Manchas de tinta que se extienden desde varias regiones.",
+     "pantalla": [
+      {
+       "en": "«guerra civil»",
+       "t": "GUERRA CIVIL",
+       "nota": "[VERIFICAR] los años antes de rotularlos"
+      }
+     ],
+     "camara": {
+      "tipo": "aleja",
+      "motivo": "La voz dice «casi todo el país»: la cámara se aleja con la mancha hasta que se ve el país entero."
+     },
+     "movimiento": "Manchas pesado; cámara pesado.",
+     "efecto": "La tinta es negra, no roja: la guerra no es la culpa que marca la serie.",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "primer bloque, presente",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Mapa (Perú, ESC 1 del 0·3)",
+      "manchas de tinta (código)"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide map of Peru drawn in light pencil, centred. Several dark ink blots spreading from different points of the country. Arrows at the frame corners showing the camera pulling back.",
+     "respiro_s": 0
+    },
+    {
+     "id": "4.2",
+     "voz": "En mil ochocientos cincuenta y cinco cayó Echenique, volvió Castilla y Elías fue su ministro de Hacienda. [PAUSA 1s]",
+     "dur_s": 6.3,
+     "verbo": "recorrer",
+     "idea": "Cae Echenique, vuelve Castilla, y Elías es su ministro.",
+     "composicion": "La mesa con la línea de tiempo de la serie a lo ancho del tercio inferior. El tramo de Echenique se apaga y el de Castilla se enciende; arriba, el medallón de Castilla y, a su lado, el de Elías.",
+     "pantalla": [
+      {
+       "en": "«cayó Echenique»",
+       "t": "CASTILLA 1845–1851 · ECHENIQUE 1851–1855 · CASTILLA 1855–",
+       "nota": "en la línea"
+      },
+      {
+       "en": "«ministro de Hacienda»",
+       "t": "MINISTRO DE HACIENDA · 1855",
+       "etiqueta": true
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "La voz pasa de un gobierno a otro: la cámara recorre la línea de izquierda a derecha y frena en 1855."
+     },
+     "movimiento": "Cámara solemne; los medallones natural cuando la cámara ya frenó.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "presente",
+      "efectos": "Tic por tramo de la línea.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "LineaDeTiempo",
+      "medallon-castilla.png",
+      "medallon-elias.png",
+      "fondo-mesa-expediente.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead wide shot: a long horizontal timeline across the lower third of the desk, divided into three segments, the middle one dimmed and the right one bright. Above the bright segment, two oval portrait medallions with blank faces. Arrow along the timeline from left to right showing the camera travelling.",
+     "respiro_s": 0
+    },
+    {
+     "id": "4.3",
+     "voz": "",
+     "dur_s": 5.0,
+     "respiro_s": 5,
+     "verbo": "citar",
+     "idea": "El manifiesto del ministro: los otros eran la pandilla.",
+     "composicion": "Centro: el folleto del Manifiesto con su etiqueta; en tinta, la frase textual. Debajo, más chica, la segunda cita.",
+     "pantalla": [
+      {
+       "en": "respiro, 0 s",
+       "t": "ELÍAS · MANIFIESTO DE 1855",
+       "etiqueta": true
+      },
+      {
+       "en": "+0,4 s",
+       "t": "«pandilla de falsos patriotas y negociantes desalmados»",
+       "nota": "en tinta, textual"
+      },
+      {
+       "en": "+2 s",
+       "t": "«La corrupción como una lava abrazadora [sic] extendiéndose por todos los ángulos de nuestro inmenso territorio…» (Q, p. 181)",
+       "nota": "chica"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El folleto pesado; la tinta ligero.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "presente, baja",
+      "efectos": "Hoja.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-23-folleto-cerrado.png",
+      "Pluma"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead medium shot. Centre: a closed printed pamphlet with a blank cardboard label strip, one handwritten line of loose scribbles (unreadable) on its cover, a smaller blank strip below. Static camera.",
+     "nota": "Baja abierta del acta (Imagen n.º 7): dos citas a la vez. Aquí van en un respiro sin voz y de a una, con 5 s alcanza para la etiqueta y la primera; la segunda (unos 125 caracteres, 7 s) no cabe. Para Gerson: una sola cita (recomendado), o 7 s más de respiro."
+    },
+    {
+     "id": "4.4",
+     "voz": "En plena guerra, Castilla había decretado la libertad de las personas esclavizadas. Según Quiroz, lo hizo para ganar respaldo popular y para reclutar soldados. [PAUSA 1s]",
+     "dur_s": 8.5,
+     "verbo": "decretar",
+     "idea": "La libertad, decretada en plena guerra y por cálculo.",
+     "composicion": "Centro: la hoja de ley impresa con su etiqueta. El medallón de Castilla a su lado, chico. Nada más en la mesa.",
+     "pantalla": [
+      {
+       "en": "«decretado la libertad»",
+       "t": "DECRETO DE HUANCAYO · 3 DE DICIEMBRE DE 1854",
+       "etiqueta": true
+      },
+      {
+       "nuevo": true,
+       "en": "«personas esclavizadas»",
+       "t": "ABOLICIÓN DE LA ESCLAVITUD",
+       "nota": "tira sobre la hoja del decreto, como en el 0·3 (3A). 26 caracteres, 1,5 s"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La hoja entra pesado y se queda: es el fondo de lo que sigue.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "baja",
+      "efectos": "Hoja.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-18-hoja-ley.png",
+      "medallon-castilla.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "4.3",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot. Centre: a single printed decree sheet with a blank cardboard label strip. A small oval portrait medallion with a blank face beside it. Empty desk around. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "4.5",
+     "voz": "Ya en el poder, el nuevo gobierno indemnizó a los antiguos dueños con trescientos pesos por cada persona liberada. En total les entregó casi ocho millones de pesos, la mayor parte en vales. [PAUSA 0,8s]",
+     "dur_s": 11.1,
+     "verbo": "contar",
+     "idea": "Se pagó a los antiguos dueños: casi ocho millones.",
+     "composicion": "Un libro de cuentas abierto, centrado, con tres columnas. Arriba, la tasa; al pie, el total. La hoja del decreto queda atrás, atenuada. Sin figuras, cadenas ni cuerpos.",
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«indemnizó»",
+       "t": "INDEMNIZACIÓN A LOS ANTIGUOS DUEÑOS",
+       "nota": "tira sobre el libro (Q, p. 182); responde al «otra indemnización» del gancho (0.4). 35 caracteres, 2,1 s; se atenúa con el total"
+      },
+      {
+       "en": "«trescientos pesos»",
+       "t": "300 PESOS POR PERSONA LIBERADA"
+      },
+      {
+       "en": "columnas",
+       "t": "ANTIGUO DUEÑO · PERSONAS · PESOS",
+       "nota": "encabezados del libro"
+      },
+      {
+       "en": "«En total»",
+       "t": "≈ 2,8 MILLONES EN EFECTIVO + 5,2 MILLONES EN VALES = CASI 8 MILLONES"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El libro se abre pesado; los renglones se escriben natural, sin nombres legibles salvo los que nombra el guion.",
+     "efecto": "Respeto: solo listas y montos (DIRECCION, respeto en lo humano).",
+     "sonido": {
+      "pista": null,
+      "estado": "se retira en «indemnizó»: solo papel",
+      "efectos": "Ninguno sobre el libro de cuentas.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "LibroContable",
+      "obj-18-hoja-ley.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead medium shot: an open ledger book centred on the desk, three ruled columns of tiny unreadable scribbles. A blank cardboard label strip above it and one at the bottom. Behind, a dim printed sheet. No people, no figures. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "4.6",
+     "voz": "Elías, el propio ministro de Hacienda, era el tercer antiguo dueño de esclavos más importante. Recibió ciento once mil pesos en vales por trescientas setenta personas. [PAUSA 1,5s]",
+     "dur_s": 9.6,
+     "verbo": "señalar",
+     "idea": "El ministro también cobró.",
+     "composicion": "Detalle del libro: un renglón encerrado en rojo, foco; el medallón de Elías pegado a ese renglón. El resto del libro atenuado.",
+     "pantalla": [
+      {
+       "en": "«Elías»",
+       "t": "DOMINGO ELÍAS · 370 · 111 000 PESOS EN VALES",
+       "nota": "el renglón"
+      },
+      {
+       "nuevo": true,
+       "en": "«el tercer antiguo dueño»",
+       "t": "EL TERCER ANTIGUO DUEÑO MÁS IMPORTANTE (Q, P. 182)",
+       "nota": "tira junto al renglón, en dos líneas (… MÁS IMPORTANTE / (Q, P. 182)). 50 caracteres, 2,9 s"
+      }
+     ],
+     "camara": {
+      "tipo": "acerca",
+      "motivo": "La voz va de todos los dueños a uno: la cámara baja al renglón de Elías antes de que el corrector lo encierre, y queda quieta en la pausa de 1,5 s."
+     },
+     "movimiento": "Cámara pesado; el encierro ligero, de un trazo; el medallón natural.",
+     "efecto": "Rojo de corrector: el encierro.",
+     "sonido": {
+      "pista": null,
+      "estado": "sin música",
+      "efectos": "Pluma del corrector.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "LibroContable",
+      "TrazoRojo",
+      "medallon-elias.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close shot of a ledger page, one row of scribbles circled by a loose oval line, a small oval portrait medallion with a blank face touching the end of that row. Other rows faded. Small arrow showing a push in. One small red mark as the oval around the row.",
+     "respiro_s": 0
+    },
+    {
+     "id": "4.7",
+     "voz": "Algunos antiguos dueños incluyeron en sus reclamos a esclavos que ya habían muerto, o inflaron cuántos habían tenido. [PAUSA 0,6s]",
+     "dur_s": 6.2,
+     "verbo": "dudar",
+     "idea": "Hubo reclamos inflados.",
+     "composicion": "El libro entero otra vez: en el margen de algunos renglones, marcas de corrector «?», sin nombres. Rótulo abajo.",
+     "pantalla": [
+      {
+       "en": "«ya habían muerto»",
+       "t": "RECLAMOS INFLADOS O CON PERSONAS YA FALLECIDAS (Q, P. 182)"
+      }
+     ],
+     "camara": {
+      "tipo": "aleja",
+      "motivo": "De un renglón a muchos: la cámara vuelve a abrir el libro mientras aparecen las marcas."
+     },
+     "movimiento": "Cámara natural; las marcas ligero, de a una, con desfase.",
+     "efecto": "Rojo de corrector: las marcas al margen.",
+     "sonido": {
+      "pista": null,
+      "estado": "sin música",
+      "efectos": "Pluma por marca.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "LibroContable",
+      "TrazoRojo"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "4.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot of the open ledger, several small question-mark ticks in the margin next to a few rows (shapes only, no letters), a blank cardboard label strip at the bottom. Arrow showing the camera pulling back. One small red mark as one of the margin ticks.",
+     "respiro_s": 0
+    },
+    {
+     "id": "4.8",
+     "voz": "Según Quiroz, Castilla y Elías pagaban así favores políticos, para asegurar el respaldo de la élite al nuevo gobierno, a costa del Estado. [PAUSA 1s]",
+     "dur_s": 8.2,
+     "verbo": "enlazar",
+     "idea": "Era pago de favores: el mismo nombre que Elías había denunciado.",
+     "composicion": "Vuelve la carpeta de Montemar de la ESC 3 al tercio izquierdo; un renglón del libro, a la derecha. Un hilo de tinta los une.",
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«favores políticos»",
+       "t": "FAVORES POLÍTICOS (Q, P. 182)",
+       "nota": "tira sobre el hilo que une las dos carpetas. 29 caracteres, 1,7 s"
+      },
+      {
+       "en": "«favores políticos»",
+       "t": "CONDE DE MONTEMAR",
+       "etiqueta": true
+      },
+      {
+       "en": "con el hilo",
+       "t": "FERNANDO CARRILLO DE ALBORNOZ",
+       "nota": "el renglón"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La carpeta pesado; el hilo ligero, de una vez.",
+     "efecto": "—",
+     "sonido": {
+      "pista": null,
+      "estado": "sin música",
+      "efectos": "Carpeta; pluma con el hilo.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "obj-07-carpeta-cerrada.png",
+      "LibroContable",
+      "Pluma"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "4.5",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot. Left third: a closed cardboard folder with a blank cardboard label strip. Right: the open ledger with one row highlighted. A thin ink line joining the folder to that row. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "4.9",
+     "voz": "Entonces, para Quiroz, el nuevo gobierno repetía en otra forma los favores del Estado a un grupo pequeño. Era lo mismo que Elías había denunciado en sus cartas. [PAUSA 2s]",
+     "dur_s": 10.8,
+     "verbo": "yuxtaponer",
+     "idea": "El denunciante repetía lo que denunció.",
+     "composicion": "Yuxtaposición deliberada del episodio: a la izquierda, la página de *El Comercio* de 1853; a la derecha, el renglón de Elías del libro de 1855. Mismo tamaño, misma altura, al centro del cuadro. Nada más.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Los dos papeles llegan natural y quedan quietos durante la pausa de 2 s.",
+     "efecto": "La yuxtaposición deliberada del video (CLAUDE §3).",
+     "sonido": {
+      "pista": "ep4-tension",
+      "estado": "vuelve baja con «Entonces»",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-11-pagina-periodico.png",
+      "LibroContable"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead medium shot, perfectly balanced: on the left a newspaper page, on the right a torn-out ledger row on a strip of paper, same size, same height, side by side in the centre of an empty desk. Static camera.",
+     "respiro_s": 0
+    }
+   ]
+  },
+  {
+   "s": "s05",
+   "titulo": "La junta y la tabla rasa",
+   "cambia": "De «por fin los investigan» a «una ley los perdona en la práctica».",
+   "intensidad": 5,
+   "entrada": "Desde la yuxtaposición, corte al informe de la junta, cosido, sobre la mesa.",
+   "salida": "La mesa entera, quieta: pila sin marca, informe, dos leyes, tiras del billete e islas al fondo; corte a la línea de tiempo (ESC 6).",
+   "dur_s": 104.7,
+   "planos": [
+    {
+     "id": "5.1",
+     "voz": "Aun así, se investigó. Según Quiroz, la junta de mil ochocientos cincuenta y cinco hizo una investigación exhaustiva, y al principio la respaldaron el gobierno y el Congreso.",
+     "dur_s": 8.8,
+     "verbo": "investigar",
+     "idea": "La junta investiga a fondo.",
+     "composicion": "Tercio izquierdo: el informe de la junta, cosido, con su etiqueta. Centro derecha: la pila del gancho vuelve con la marca roja entera, foco.",
+     "pantalla": [
+      {
+       "en": "«la junta»",
+       "t": "JUNTA DE EXAMEN FISCAL · FEBRERO DE 1855",
+       "etiqueta": true
+      },
+      {
+       "en": "«exhaustiva»",
+       "t": "12,2 MILLONES DE PESOS · 141 EXPEDIENTES IRREGULARES O ILEGALES"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El informe pesado; la pila vuelve natural con su marca entera.",
+     "efecto": "Rojo de culpa: la marca entera de la junta.",
+     "sonido": {
+      "pista": null,
+      "estado": "ausente: papel",
+      "efectos": "Hoja.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "obj-17-informe-junta.png",
+      "obj-05-pila-vales.png",
+      "TrazoRojo"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Overhead medium shot. Left third: a thick hand-stitched report with a blank cardboard label strip. Centre right: the tall voucher stack, a bracket along a little more than half its height. A blank strip below. Static camera. One small red mark on the bracket.",
+     "respiro_s": 0
+    },
+    {
+     "id": "5.2",
+     "voz": "[PAUSA 0,8s]",
+     "dur_s": 2.8,
+     "respiro_s": 2,
+     "verbo": "respirar",
+     "idea": "Faltan cuatro expedientes.",
+     "composicion": "El estante del archivo: cuatro huecos punteados entre las carpetas de la balda del medio, foco. Sin monto.",
+     "pantalla": [
+      {
+       "en": "pausa, sin voz",
+       "t": "4 EXPEDIENTES ROBADOS"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Los huecos se puntean ligero, de a uno.",
+     "efecto": "Entran en la pausa, sin palabra que los llame (la voz ya no dice «robados»).",
+     "sonido": {
+      "pista": null,
+      "estado": "ausente",
+      "efectos": "—",
+      "pista_estado": null
+     },
+     "piezas": [
+      "fondo-archivo.png (ya tiene los cuatro huecos)"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Frontal shot of archive shelves full of folders; on the middle shelf four empty gaps outlined with dashed lines. A blank cardboard label strip below. Static camera."
+    },
+    {
+     "id": "5.3",
+     "voz": "A fines de mil ochocientos cincuenta y seis, una ley suspendió el pago de los vales fraudulentos. También detuvo, por un tiempo, los cambios por bonos. [PAUSA 0,6s]",
+     "dur_s": 8.7,
+     "verbo": "suspender",
+     "idea": "Una ley suspende el pago y los canjes.",
+     "composicion": "Vuelta a la mesa: la hoja de ley impresa cae junto a la pila; la pila queda quieta.",
+     "pantalla": [
+      {
+       "en": "«una ley»",
+       "t": "CONGRESO · LEY DEL 29 DE DICIEMBRE DE 1856 · SUSPENSIÓN",
+       "etiqueta": true
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La hoja pesado y asienta (papel 0,025).",
+     "efecto": "—",
+     "sonido": {
+      "pista": null,
+      "estado": "ausente",
+      "efectos": "Hoja.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "obj-18-hoja-ley.png",
+      "obj-05-pila-vales.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "5.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot. A printed law sheet landing next to the voucher stack, with a blank cardboard label strip. The stack still. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "5.4",
+     "voz": "Algunas personas fueron llevadas a juicio, pero muchas ya habían huido del país, entre ellas Torrico, Echenique y Mendiburu. [PAUSA 1,2s]",
+     "dur_s": 7.1,
+     "verbo": "huir",
+     "idea": "Los acusados se fueron.",
+     "composicion": "Tres medallones en fila en el centro de la mesa; salen por la derecha, uno por vez, opacos.",
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«Torrico»",
+       "t": "HUYERON: TORRICO · ECHENIQUE · MENDIBURU",
+       "nota": "tira que se escribe nombre por nombre mientras sale cada medallón; queda cuando ya salieron (Q, p. 183). 40 caracteres, 2,4 s"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Tenso y rápido, cada uno con su roce. Salen por la derecha: por ahí vuelven en la ESC 6.",
+     "efecto": "—",
+     "sonido": {
+      "pista": null,
+      "estado": "ausente",
+      "efectos": "Un roce (soplo) por medallón.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "medallon-torrico.png",
+      "medallon-echenique.png",
+      "medallon-mendiburu.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead wide shot. Three oval portrait medallions with blank faces in a row, the first already sliding off the right edge with speed lines, the other two waiting. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "5.5",
+     "voz": "Los que tenían los vales protestaron: decían que un vale era como un billete, y que quien lo había comprado no tenía por qué perder.",
+     "dur_s": 7.8,
+     "verbo": "alegar",
+     "idea": "Los tenedores: un vale es como un billete.",
+     "composicion": "Un vale endosado pasa de mano en mano por la mesa, de izquierda a derecha. Tercio izquierdo: la tira de los tenedores.",
+     "pantalla": [
+      {
+       "en": "«como un billete»",
+       "t": "LOS TENEDORES: COMO UN BILLETE"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El vale natural, con dos o tres paradas: cada endoso.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-golpe",
+      "estado": "tensión desde «Los que tenían los vales»",
+      "efectos": "Hoja por endoso.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-21-vale-reverso.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "5.4",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead wide shot. A voucher shown from the back, sliding across the desk from left to right in three positions (motion ghosts). A blank cardboard label strip on the left third. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "5.6",
+     "voz": "La junta respondía que un vale seguía siendo una deuda del Estado, y que el fraude podía anularlo. [PAUSA 1s]",
+     "dur_s": 6.6,
+     "verbo": "responder",
+     "idea": "La junta: es una deuda, y el fraude la anula.",
+     "composicion": "El vale quieto al centro. Tercio derecho: la tira de la junta. Las dos tiras a la vista, una a cada lado: es una comparación.",
+     "pantalla": [
+      {
+       "en": "«seguía siendo una deuda»",
+       "t": "LA JUNTA: UNA OBLIGACIÓN DEL ESTADO"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La tira entra en bloque y se queda.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-golpe",
+      "estado": "tensión",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-21-vale-reverso.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Overhead medium shot, symmetrical: a voucher in the centre, a blank cardboard label strip on the left and another on the right. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "5.7",
+     "voz": "Los diplomáticos de Gran Bretaña y de Francia respaldaron a los que tenían vales y bonos.",
+     "dur_s": 5.0,
+     "verbo": "presionar",
+     "idea": "Dos diplomáticos se ponen del lado de los tenedores.",
+     "composicion": "Arriba a la derecha, dos etiquetas sin medallón. Debajo, el rótulo de la condición.",
+     "pantalla": [
+      {
+       "en": "«diplomáticos»",
+       "t": "ALBERT HUET · FRANCIA · STEPHEN HENRY SULIVAN · GRAN BRETAÑA",
+       "etiqueta": true
+      },
+      {
+       "en": "«respaldaron»",
+       "t": "NO APOYARÍAN A CASTILLA SI NO SE RECONOCÍAN TODOS LOS VALES CONVERTIDOS (Q, PP. 184–185)"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Las etiquetas entran natural.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-golpe",
+      "estado": "tensión",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "tiras de cartón (código)"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "5.6",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot. Upper right: two blank cardboard label strips, no portraits. Below them, a longer blank strip. The voucher dim in the centre. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "5.8",
+     "voz": "El general Vivanco se había alzado en armas, y sus barcos amenazaban las islas del guano. Barcos de guerra ingleses y franceses estaban listos para intervenir. [PAUSA 0,8s]",
+     "dur_s": 8.9,
+     "verbo": "amenazar",
+     "idea": "La presión llega por mar.",
+     "composicion": "Las islas v3 en el tercio inferior; barcos en el horizonte, arriba. Rótulo de Vivanco a la izquierda.",
+     "pantalla": [
+      {
+       "en": "«Vivanco»",
+       "t": "VIVANCO · ALZADO EN ARMAS"
+      },
+      {
+       "nuevo": true,
+       "en": "«las islas del guano»",
+       "t": "ISLAS DEL GUANO",
+       "nota": "tira chica sobre las islas. 15 caracteres, 0,9 s; el rótulo de Vivanco ya se atenuó"
+      },
+      {
+       "nuevo": true,
+       "en": "«Barcos de guerra»",
+       "t": "BARCOS DE GUERRA INGLESES Y FRANCESES",
+       "nota": "tira junto a los barcos del horizonte (Q, p. 184). 37 caracteres, 2,2 s"
+      }
+     ],
+     "camara": {
+      "tipo": "acerca",
+      "motivo": "La presión llega por mar: la cámara se acerca despacio a los barcos."
+     },
+     "movimiento": "Cámara pesado; los barcos casi quietos (balanceo ligero).",
+     "efecto": "Sin banderas rojas: los barcos van en gris.",
+     "sonido": {
+      "pista": "ep4-golpe",
+      "estado": "tensión, tambor grave con los barcos",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj01-06-mar.png",
+      "obj01-06-islas.png",
+      "obj01-07-barco.png ×2–3"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Wide seascape: low rocky islands in the lower third, several small sailing warships on the horizon line. A blank cardboard label strip on the left. Arrow showing a slow push in toward the ships.",
+     "respiro_s": 0
+    },
+    {
+     "id": "5.9",
+     "voz": "Según Quiroz, aceptar lo que pedían los extranjeros era probablemente lo único que Castilla podía hacer para seguir en el poder. [PAUSA 1,2s]",
+     "dur_s": 7.8,
+     "verbo": "matizar",
+     "idea": "Castilla, probablemente, no tenía otra salida.",
+     "composicion": "El medallón de Castilla solo, al centro; el rótulo debajo. Fondo oscuro.",
+     "pantalla": [
+      {
+       "en": "«probablemente»",
+       "t": "«PROBABLEMENTE EL ÚNICO» ARREGLO PARA MANTENERSE EN EL PODER (Q, P. 185)",
+       "nota": "PROBABLEMENTE al mismo tamaño que el resto"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El medallón natural; quieto.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-golpe",
+      "estado": "tensión",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "medallon-castilla.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: a single oval portrait medallion with a blank face centred on a dark desk, a blank cardboard label strip beneath it. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "5.10",
+     "voz": "En marzo de mil ochocientos cincuenta y siete, Castilla y el Congreso dieron otra ley. Restauró todos los acuerdos sobre bonos y cambios que se habían suspendido.",
+     "dur_s": 8.4,
+     "verbo": "restaurar",
+     "idea": "Otra ley lo restaura todo.",
+     "composicion": "La misma hoja de ley con otra etiqueta cae sobre la pila con su marca roja, al centro.",
+     "pantalla": [
+      {
+       "en": "«otra ley»",
+       "t": "CASTILLA Y EL CONGRESO · LEY DEL 11 DE MARZO DE 1857",
+       "etiqueta": true
+      },
+      {
+       "nuevo": true,
+       "en": "«Restauró»",
+       "t": "RESTAURA LOS ACUERDOS SUSPENDIDOS",
+       "nota": "la misma tira del gancho (0.3), con las mismas palabras: el espectador reconoce la ley. 33 caracteres, 1,9 s; la etiqueta de la ley ya se leyó"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La hoja tenso en la caída y asienta.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-golpe",
+      "estado": "tensión, sube al pico",
+      "efectos": "Golpe al caer la ley.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-18-hoja-ley.png",
+      "obj-05-pila-vales.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "5.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot. A printed law sheet landing on top of the voucher stack, with a blank cardboard label strip. The bracket on the stack still visible. Static camera. One small red mark on the stack.",
+     "respiro_s": 0
+    },
+    {
+     "id": "5.11",
+     "voz": "Quiroz la llama una ley de tabla rasa, porque en los hechos absolvía a los especuladores y funcionarios que se beneficiaron.",
+     "dur_s": 6.6,
+     "verbo": "absolver",
+     "idea": "Tabla rasa: en los hechos, una absolución.",
+     "composicion": "Detalle de la pila con la ley encima. El corrector intenta tachar y la marca roja se borra.",
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«tabla rasa»",
+       "t": "LEY DE «TABLA RASA» · Q, P. 185",
+       "sigue_en": "5.12",
+       "nota": "tira sobre la hoja de ley; concepto del episodio. 31 caracteres, 1,8 s. Queda quieta durante el silencio (no se mueve nada)"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El tachón ligero; el borrado natural, de abajo arriba.",
+     "efecto": "El rojo de culpa se borra: es el dato más fuerte del episodio.",
+     "sonido": {
+      "pista": "ep4-golpe",
+      "estado": "pico; se corta en seco con «se beneficiaron»",
+      "efectos": "Borrar (borrar.mp3).",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-05-pila-vales.png",
+      "TrazoRojo",
+      "obj-18-hoja-ley.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Close shot of the voucher stack under the law sheet: a pen stroke trying to cross it out, and the bracket along the stack fading away as if rubbed. Static camera. One small red mark fading.",
+     "respiro_s": 0
+    },
+    {
+     "id": "5.12",
+     "voz": "[SILENCIO 2s]",
+     "dur_s": 3.0,
+     "respiro_s": 1,
+     "verbo": "callar",
+     "idea": "El silencio del episodio.",
+     "composicion": "La pila sin marca, la ley encima, al centro. Nada más.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Nada se mueve.",
+     "efecto": "Silencio deliberado: 2 s sin música ni ambiente, más 1 s de respiro de montaje.",
+     "sonido": {
+      "pista": null,
+      "estado": "SILENCIO",
+      "efectos": "Ninguno.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "obj-05-pila-vales.png",
+      "obj-18-hoja-ley.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Medium shot: a clean voucher stack with a printed law sheet on top, alone in the centre of a dark desk, no marks. Absolutely still, static camera.",
+     "excepcion": true
+    },
+    {
+     "id": "5.13",
+     "voz": "En el papel, en cambio, dejaba en pie la responsabilidad penal, como anota el historiador César Antonio Ugarte. [PAUSA 1,2s]",
+     "dur_s": 6.8,
+     "verbo": "matizar",
+     "idea": "En la letra, la responsabilidad penal seguía.",
+     "composicion": "El margen de la ley ocupa el cuadro: la nota se escribe en tinta, no como ficha.",
+     "pantalla": [
+      {
+       "nuevo": true,
+       "en": "«el historiador»",
+       "t": "CÉSAR ANTONIO UGARTE · HISTORIADOR",
+       "ficha": true,
+       "nota": "ficha chica; la nota del margen pone el año (1926). 34 caracteres, 2 s"
+      },
+      {
+       "en": "«Ugarte»",
+       "t": "UGARTE (1926): SE MANTUVO LA RESPONSABILIDAD PENAL",
+       "nota": "en tinta, en el margen"
+      }
+     ],
+     "camara": {
+      "tipo": "acerca",
+      "motivo": "La voz pasa de la ley a una nota sobre ella: la cámara baja al margen."
+     },
+     "movimiento": "Cámara natural; la tinta ligero.",
+     "efecto": "—",
+     "sonido": {
+      "pista": null,
+      "estado": "papel; la música todavía no vuelve",
+      "efectos": "Pluma.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "obj-18-hoja-ley.png",
+      "Pluma"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close shot of the margin of a printed law sheet, a short handwritten note of loose scribbles (unreadable) being written there, a nib at the end. Small arrow showing a push in.",
+     "respiro_s": 0
+    },
+    {
+     "id": "5.14",
+     "voz": "",
+     "dur_s": 4.5,
+     "respiro_s": 4.5,
+     "verbo": "respirar",
+     "idea": "Elías se opuso, y tuvo que irse.",
+     "composicion": "El medallón de Elías entra al tercio derecho; la tira debajo.",
+     "pantalla": [
+      {
+       "en": "respiro, sin voz",
+       "t": "ELÍAS SE OPUSO A RESTITUIR LOS VALES Y TUVO QUE DEJAR EL GABINETE · ENCARGADO DE NEGOCIOS EN FRANCIA (Q, P. 186)"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El medallón natural.",
+     "efecto": "—",
+     "sonido": {
+      "pista": null,
+      "estado": "papel",
+      "efectos": "—",
+      "pista_estado": null
+     },
+     "piezas": [
+      "medallon-elias.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "5.9",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot. Right third: an oval portrait medallion with a blank face and a long blank cardboard label strip below. The law sheet dim on the left. Static camera.",
+     "nota": "El guion pone este rótulo «sin voz» y no le da pausa: aquí va un respiro de 4,5 s. Son 110 caracteres (6,5 s). Para Gerson: acortarlo a `ELÍAS SE OPUSO Y DEJÓ EL GABINETE (Q, P. 186)` o sumar 2 s."
+    },
+    {
+     "id": "5.15",
+     "voz": "Entonces, la junta encontró expedientes irregulares o ilegales, pero los vales ya habían cambiado de manos y tenían barcos y diplomáticos detrás. Y una ley volvió a ponerlos en circulación. [PAUSA 2,5s]",
+     "dur_s": 11.9,
+     "verbo": "juntar",
+     "idea": "Se encontró el fraude, y la ley lo devolvió a circular.",
+     "composicion": "La mesa entera: la pila sin marca al centro, el informe de la junta a la izquierda, las dos leyes encima, las tiras del billete a los lados y las islas al fondo, atenuadas.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "aleja",
+      "motivo": "«Entonces» recapitula: la cámara se abre hasta la mesa entera y queda quieta en la pausa de 2,5 s."
+     },
+     "movimiento": "Cámara pesado; después, nada se mueve.",
+     "efecto": "Es la imagen que junta la escena.",
+     "sonido": {
+      "pista": "ep4-golpe",
+      "estado": "vuelve baja con «Entonces» (último bloque)",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-05-pila-vales.png",
+      "obj-17-informe-junta.png",
+      "obj-18-hoja-ley.png ×2",
+      "obj01-06-islas.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Any vouchers, bonds or papers are plain rectangular paper notes with blank faces. Overhead wide shot of the whole desk: the clean voucher stack in the centre, a stitched report on the left, two law sheets on the stack, two label strips at the sides and a faint seascape with islands at the top. Arrows at the corners showing the camera pulling back.",
+     "respiro_s": 0
+    }
+   ]
+  },
+  {
+   "s": "s06",
+   "titulo": "Los que volvieron",
+   "cambia": "De «huyeron» a «volvieron, y algunos con cargo».",
+   "intensidad": 3,
+   "entrada": "La línea de tiempo de la ESC 4 vuelve a la mesa y empieza a alargarse hacia la derecha.",
+   "salida": "La página del diario de Witt, quieta; corte a las barras del cuadro A.3 (ESC 7).",
+   "dur_s": 75.6,
+   "planos": [
+    {
+     "id": "6.1",
+     "voz": "Y la fuga no fue el final. Echenique conspiró desde el exilio y regresó a Lima en mil ochocientos sesenta y uno.",
+     "dur_s": 6.9,
+     "verbo": "recorrer",
+     "idea": "Echenique vuelve.",
+     "composicion": "La línea de tiempo a lo ancho del tercio inferior, de 1855 a 1871. Los medallones que salieron por la derecha en 5.4 vuelven a entrar por ahí; el de Echenique se para en 1861.",
+     "pantalla": [
+      {
+       "en": "«mil ochocientos sesenta y uno»",
+       "t": "1861 · VUELVE A LIMA"
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "La voz avanza en el tiempo: la cámara recorre la línea año por año de 1855 a 1861, y el espectador atraviesa los años en vez de saltarlos."
+     },
+     "movimiento": "La línea se alarga solemne; la cámara la sigue solemne; el medallón natural cuando la cámara frena.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, menos tensa",
+      "efectos": "Tic por año; tic con el medallón.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "LineaDeTiempo",
+      "medallon-echenique.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead wide shot: a long horizontal timeline stretching to the right across the lower third, tick marks for years. An oval portrait medallion with a blank face entering from the right edge and settling above one tick. Long arrow along the timeline showing the camera travelling right.",
+     "respiro_s": 0
+    },
+    {
+     "id": "6.2",
+     "voz": "Lo eligieron diputado, y le devolvieron sus propiedades y los sueldos que reclamaba. [PAUSA 1s]",
+     "dur_s": 5.1,
+     "verbo": "premiar",
+     "idea": "Y lo premian: diputado, con lo suyo devuelto.",
+     "composicion": "La cámara quieta en 1861–1862: el medallón de Echenique con su rótulo encima y otro más chico debajo.",
+     "pantalla": [
+      {
+       "en": "«diputado»",
+       "t": "1862 · DIPUTADO"
+      },
+      {
+       "en": "«propiedades»",
+       "t": "RESTITUCIÓN DE SUS PROPIEDADES Y SALARIOS (Q, P. 205)",
+       "nota": "más chico"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Los rótulos en bloque.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "LineaDeTiempo",
+      "medallon-echenique.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot of a section of the timeline: one oval portrait medallion with a blank face above a tick mark, one blank cardboard label strip above it and a smaller one below. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "6.3",
+     "voz": "Torrico pasó esos años en París, gastando lo que Quiroz llama su fortuna mal habida. Después, el gobierno lo nombró ministro plenipotenciario en esa misma ciudad. [PAUSA 0,8s]",
+     "dur_s": 8.9,
+     "verbo": "premiar",
+     "idea": "Torrico gasta en París, y lo nombran allí ministro.",
+     "composicion": "El medallón de Torrico entra por la derecha y se para en el tramo de París, más adelante en la línea. Rótulos arriba y abajo.",
+     "pantalla": [
+      {
+       "en": "«París»",
+       "t": "PARÍS · SU FORTUNA PASÓ A SU VIUDA, SEGÚN WITT (Q, P. 176)"
+      },
+      {
+       "nuevo": true,
+       "en": "«fortuna mal habida»",
+       "t": "«FORTUNA MAL HABIDA» · Q, P. 200",
+       "nota": "cita textual en tinta. 32 caracteres, 1,9 s; la tira de PARÍS ya se atenúa"
+      },
+      {
+       "en": "«ministro plenipotenciario»",
+       "t": "1865 · MINISTRO PLENIPOTENCIARIO EN PARÍS · NOMBRADO POR EL PRESIDENTE PEZET (Q, P. 200)"
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "La línea avanza a 1865: la cámara sigue al medallón hasta su año."
+     },
+     "movimiento": "Cámara solemne; los rótulos cuando frena.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente",
+      "efectos": "Tic con el medallón.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "LineaDeTiempo",
+      "medallon-torrico.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "6.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead wide shot of the timeline further to the right: a second oval portrait medallion with a blank face settling above a later tick, a blank cardboard label strip above and below it. Arrow along the timeline.",
+     "respiro_s": 0
+    },
+    {
+     "id": "6.4",
+     "voz": "Y hacia mil ochocientos sesenta, Mendiburu estaba entre los amigos de Echenique en el Congreso. [PAUSA 1s]",
+     "dur_s": 5.7,
+     "verbo": "ubicar",
+     "idea": "Mendiburu, en el Congreso, entre los suyos.",
+     "composicion": "La cámara vuelve un poco atrás, a 1860: el medallón de Mendiburu se para junto al de Echenique.",
+     "pantalla": [
+      {
+       "en": "«mil ochocientos sesenta»",
+       "t": "HACIA 1860 · ENTRE LOS AMIGOS DE ECHENIQUE EN EL CONGRESO (Q, N. 36)"
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "La voz vuelve a 1860: la cámara mira hacia atrás en la línea, hasta el año de Mendiburu."
+     },
+     "movimiento": "Cámara pesado, corta; el medallón natural.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente",
+      "efectos": "Tic con el medallón.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "LineaDeTiempo",
+      "medallon-mendiburu.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "6.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot of the timeline: a third oval portrait medallion with a blank face settling next to the first one, a blank cardboard label strip above. A short arrow pointing back to the left along the timeline.",
+     "respiro_s": 0
+    },
+    {
+     "id": "6.5",
+     "voz": "La casa Gibbs había prorrogado en secreto su contrato del guano, con un gran adelanto y, probablemente, sobornos.",
+     "dur_s": 5.6,
+     "verbo": "señalar",
+     "idea": "Gibbs prorrogó en secreto.",
+     "composicion": "Una etiqueta sin medallón entra en 1853, a la izquierda de la línea; debajo, la tira de la prórroga.",
+     "pantalla": [
+      {
+       "en": "«Gibbs»",
+       "t": "ANTONY GIBBS & SONS",
+       "etiqueta": true
+      },
+      {
+       "en": "«en secreto»",
+       "t": "1853 · PRÓRROGA SECRETA DEL CONTRATO"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La etiqueta natural.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente",
+      "efectos": "Hoja.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "LineaDeTiempo",
+      "tira de cartón (código)"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "6.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead wide shot of the whole timeline, a single blank cardboard label strip (no portrait) placed near its left end, a second strip beneath. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "6.6",
+     "voz": "Una comisión del segundo gobierno de Castilla la investigó y la dejó sin castigo. [PAUSA 1s]",
+     "dur_s": 6.9,
+     "respiro_s": 1.5,
+     "verbo": "mostrar",
+     "idea": "La investigaron y no pasó nada: y siguió adelantando plata.",
+     "composicion": "Con «sin castigo», la tira de 1856. Después, a media pantalla (mitad derecha), el grabado de *La Zamacueca Política* con su año grande; el pie abajo.",
+     "pantalla": [
+      {
+       "en": "«sin castigo»",
+       "t": "1856 · COMISIÓN ESPECIAL · «SIN CASTIGO»"
+      },
+      {
+       "en": "pausa",
+       "t": "1859",
+       "nota": "grande, junto al grabado"
+      },
+      {
+       "en": "respiro",
+       "t": "ADELANTOS DE GIBBS Y MONTANÉ AL SEGUNDO GOBIERNO DE CASTILLA · LA ZAMACUECA POLÍTICA, N.º 44, 1859 · BNP",
+       "nota": "pie, chico"
+      }
+     ],
+     "camara": {
+      "tipo": "acerca",
+      "motivo": "Es donde está el nombre de las casas: la cámara se acerca despacio al cartel de la casa del grabado."
+     },
+     "movimiento": "El grabado entra pesado y queda quieto; cámara solemne. No se anima ni se recorta su texto.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente",
+      "efectos": "Hoja con el grabado.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "grabado-1859-zamacueca-politica-44.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Medium shot: the right half of the frame filled by an old engraving with figures drawn as rough shapes (no faces detailed), a house sign area in it. Left half: the timeline dim, a blank cardboard label strip. Small arrow showing a slow push in on the engraving sign."
+    },
+    {
+     "id": "6.7",
+     "voz": "Elías, en cambio, perdió. Intentó ser candidato a la presidencia, no lo logró y se retiró de la política hasta su muerte. [PAUSA 1,2s]",
+     "dur_s": 8.1,
+     "verbo": "perder",
+     "idea": "Elías, el único que pierde.",
+     "composicion": "El medallón de Elías en la línea, en 1858; se apaga a gris. Rótulos en 1858 y 1867.",
+     "pantalla": [
+      {
+       "en": "«candidato»",
+       "t": "1858 · INTENTO FALLIDO DE POSTULAR A LA PRESIDENCIA"
+      },
+      {
+       "en": "«su muerte»",
+       "t": "1867 · MUERE"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El medallón se apaga natural, lento.",
+     "efecto": "Gris, no rojo apagado: no es una pérdida del país.",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "LineaDeTiempo",
+      "medallon-elias.png"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "6.2",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead medium shot of the timeline: one oval portrait medallion with a blank face drawn fainter than the others, a blank cardboard label strip at two different years. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "6.8",
+     "voz": "No sabemos de ninguna condena. [PAUSA 0,8s]",
+     "dur_s": 2.4,
+     "verbo": "constatar",
+     "idea": "Ninguna condena.",
+     "composicion": "La línea entera, quieta, con todos los medallones en su año. Ningún sello.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Nada se mueve.",
+     "efecto": "La falta de sello es la imagen.",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "LineaDeTiempo"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "6.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead wide shot of the full timeline with several oval portrait medallions with blank faces sitting at their years, nothing else on the desk. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "6.9",
+     "voz": "Para Quiroz, eso no cierra el caso: la prueba del historiador no es la del juez. Trabaja con probabilidades, y la falta de una sentencia no quiere decir que no hubo corrupción. [PAUSA 1,2s]",
+     "dur_s": 11.2,
+     "verbo": "explicar",
+     "idea": "La prueba del historiador no es la del juez.",
+     "composicion": "Pizarra de tiza: una sola frase, textual, al centro; debajo, en tiza más chica, la cita de la prueba histórica.",
+     "pantalla": [
+      {
+       "en": "«la prueba del historiador»",
+       "t": "«La falta de sentencias condenatorias no implica que no haya habido corrupción» (Q, p. 43)",
+       "nota": "en tiza, textual"
+      },
+      {
+       "en": "«probabilidades»",
+       "t": "LA PRUEBA HISTÓRICA: «MÁS DEL ÁMBITO DE LA PROBABILIDAD QUE DE LA CERTEZA ABSOLUTA»",
+       "nota": "tiza más chica"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La tiza ligero.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "baja en la pizarra",
+      "efectos": "Tiza.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "Pizarra",
+      "Tiza"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Frontal shot of a dark green chalkboard: one long line of loose chalk scribbles (unreadable) centred, a smaller line below it. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "6.10",
+     "voz": "Entonces, los que huyeron volvieron, y algunos con cargo.",
+     "dur_s": 2.8,
+     "verbo": "juntar",
+     "idea": "Volvieron, y con cargo.",
+     "composicion": "Vuelve la línea: plano general, todos los medallones en su año.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "aleja",
+      "motivo": "«Entonces» recapitula: la cámara se abre para que se vea el camino entero, de 1855 a 1871."
+     },
+     "movimiento": "Cámara pesado.",
+     "efecto": "Es la imagen que junta la escena.",
+     "sonido": {
+      "pista": "ep4-respiro",
+      "estado": "presente, baja",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "LineaDeTiempo"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "6.1",
+     "boceto_original": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Overhead wide shot of the whole timeline from far, medallions small at their years. Arrows at the corners showing the camera pulling back.",
+     "respiro_s": 0
+    },
+    {
+     "id": "6.11",
+     "voz": "En mil ochocientos setenta y uno, el comerciante Heinrich Witt volvió sobre esos años en su diario.",
+     "dur_s": 5.3,
+     "verbo": "presentar",
+     "idea": "Un testigo de la época, en 1871.",
+     "composicion": "Al final de la línea, en 1871, entra el diario abierto al centro, foco; la línea queda abajo, atenuada.",
+     "pantalla": [
+      {
+       "en": "«Heinrich Witt»",
+       "t": "HEINRICH WITT · DIARIO · 20 DE NOVIEMBRE DE 1871",
+       "etiqueta": true
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El diario entra pesado y se abre.",
+     "efecto": "—",
+     "sonido": {
+      "pista": null,
+      "estado": "solo papel",
+      "efectos": "Hoja.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "obj-25-cuaderno-manuscrito-abierto.png (recomendado por el inventario; el guion pide obj-09-folio-sencillo.png)"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead medium shot: an open handwritten notebook in the centre, a blank cardboard label strip above it, the timeline faint at the bottom edge. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "6.12",
+     "voz": "Se engañaban enormemente, escribió, quienes creían que la corrupción había tocado techo con la consolidación. [PAUSA 2s]",
+     "dur_s": 6.7,
+     "verbo": "citar",
+     "idea": "Lo peor no había pasado.",
+     "composicion": "Detalle de la página del diario: la frase en tinta, textual, al centro del cuadro.",
+     "pantalla": [
+      {
+       "en": "«Se engañaban»",
+       "t": "«se engañaban enormemente quienes así lo pensaron» (Q, p. 191)",
+       "nota": "en tinta, textual"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La tinta ligero; después, quieto en la pausa de 2 s.",
+     "efecto": "—",
+     "sonido": {
+      "pista": null,
+      "estado": "solo papel",
+      "efectos": "Pluma.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "obj-25-cuaderno-manuscrito-abierto.png",
+      "Pluma"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close shot of a notebook page, one handwritten line of loose scribbles (unreadable) across the middle, a nib lifting at its end. Static camera.",
+     "respiro_s": 0
+    }
+   ]
+  },
+  {
+   "s": "s07",
+   "titulo": "Los papeles y el viejo consolidado",
+   "cambia": "De «este caso dejó papeles» a «y esos papeles muestran que los mismos seguían ahí».",
+   "intensidad": 2,
+   "entrada": "Desde el diario, corte a dos barras sobre papel.",
+   "salida": "Las pruebas de imprenta se cierran; el índice de la serie; la tarjeta.",
+   "dur_s": 66.9,
+   "planos": [
+    {
+     "id": "7.1",
+     "voz": "¿Cuánto costó la corrupción de esos años? Según la estimación de Quiroz, en la década de mil ochocientos cincuenta costó el doble que en la de mil ochocientos cuarenta:",
+     "dur_s": 9.1,
+     "verbo": "medir",
+     "idea": "La década costó el doble.",
+     "composicion": "Dos barras verticales sobre papel, centradas: la de 1840–1849 a la izquierda, la de 1850–1859 a la derecha, del doble de alto. Nota chica abajo.",
+     "pantalla": [
+      {
+       "en": "«mil ochocientos cuarenta»",
+       "t": "1840–1849 · 25 MILLONES DE PESOS"
+      },
+      {
+       "en": "«cincuenta»",
+       "t": "1850–1859 · 50 MILLONES DE PESOS"
+      },
+      {
+       "en": "con las barras",
+       "t": "ESTIMADO · INCLUYE LA INVERSIÓN QUE NO LLEGÓ · CUADRO A.3, P. 546",
+       "nota": "chico"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Las barras crecen pesado, de a una, en el orden en que la voz nombra las décadas.",
+     "efecto": "Dato: motion graphics propio, no pizarra. La altura respeta la proporción (50 = 2 × 25).",
+     "sonido": {
+      "pista": null,
+      "estado": "se retira con «¿Cuánto costó?»",
+      "efectos": "—",
+      "pista_estado": null
+     },
+     "piezas": [
+      "Barra"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Frontal shot on plain paper: two vertical bars side by side in the centre, the right one exactly twice as tall as the left. A blank cardboard label strip under each, a small one at the bottom. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "7.2",
+     "voz": "más de la mitad de lo que gastaba el Estado cada año. [PAUSA 1,5s]",
+     "dur_s": 5.2,
+     "verbo": "traducir",
+     "idea": "Más de la mitad del gasto del Estado, cada año.",
+     "composicion": "Las barras quietas. Un rótulo aparte, a la derecha.",
+     "pantalla": [
+      {
+       "en": "«más de la mitad»",
+       "t": "≈ 5 MILLONES AL AÑO · 63 % DEL GASTO DEL ESTADO (Q, P. 189)",
+       "nota": "recorte 3: los 5 millones salen de la voz"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Solo el rótulo, en bloque, cuando las barras ya están quietas.",
+     "efecto": "—",
+     "sonido": {
+      "pista": null,
+      "estado": "ausente",
+      "efectos": "—",
+      "pista_estado": null
+     },
+     "piezas": [
+      "Barra"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "7.1",
+     "nota": "Misma composición que 7.1 con un rótulo más: comparte su boceto.",
+     "respiro_s": 0
+    },
+    {
+     "id": "7.3",
+     "voz": "Esa cuenta se puede sacar, en parte, porque este caso dejó papeles: informes, cartas, notas y diarios. [PAUSA 0,6s]",
+     "dur_s": 8.4,
+     "respiro_s": 2.5,
+     "verbo": "acumular",
+     "idea": "Este caso dejó papeles.",
+     "composicion": "El tablero que acumula: los papeles del episodio vuelven a la mesa uno por uno y se quedan. Izquierda a derecha: informe de la junta, cartas de Elías, carta con la nota al margen, diario de Witt; encima, los dos grabados. Brilla el que se nombra.",
+     "pantalla": [
+      {
+       "en": "cada papel",
+       "t": "las etiquetas de cada papel, cortas (JUNTA · 1855, ELÍAS · 1853, ECHENIQUE A MURRIETA · 1852, WITT · 1871)",
+       "etiqueta": true
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Cada papel natural, con desfase de cascada; los grabados pesado, al final. En el respiro, la música sostiene.",
+     "efecto": "Tablero que acumula (CLAUDE §8).",
+     "sonido": {
+      "pista": "ep4-cierre",
+      "estado": "vuelve, protagonista y baja, con el tablero",
+      "efectos": "Hoja por papel.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-17-informe-junta.png",
+      "obj-13-carta-elias.png",
+      "obj-11-pagina-periodico.png",
+      "obj-19-carta-echenique-murrieta.png",
+      "obj-25-cuaderno-manuscrito-abierto.png",
+      "grabado-1855-gratitud-gallinazos.png",
+      "grabado-1859-zamacueca-politica-44.png"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead wide shot of the desk covered by a neat arrangement of documents: a stitched report, two letters, a newspaper page, an open notebook, and two small engravings laid on top, each with a short blank cardboard label strip. Static camera."
+    },
+    {
+     "id": "7.4",
+     "voz": "Mucha corrupción se hace, justamente, para no dejar huellas en los papeles oficiales. Pero Quiroz encontró que igual quedan rastros. [PAUSA 1,5s]",
+     "dur_s": 9.2,
+     "respiro_s": 1.5,
+     "verbo": "citar",
+     "idea": "Se hace para no dejar huellas; igual quedan.",
+     "composicion": "Sobre el tablero, una tira con la cita al centro. Con «rastros», la tira se aparta y entra la lista de fuentes en tinta.",
+     "pantalla": [
+      {
+       "en": "«huellas»",
+       "t": "«SE EJECUTAN PRECISAMENTE PARA EVITAR DEJAR HUELLAS EN LA DOCUMENTACIÓN OFICIAL» · Q, P. 538"
+      },
+      {
+       "en": "«rastros»",
+       "t": "JUICIOS · INVESTIGACIONES PARLAMENTARIAS · CORRESPONDENCIA · MEMORIAS · DIARIOS · PANFLETOS (Q, P. 41)",
+       "nota": "en tinta"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "La tira natural; la lista ligero, palabra por palabra.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-cierre",
+      "estado": "protagonista, baja",
+      "efectos": "Pluma.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "tira de cartón (código)",
+      "Pluma"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead medium shot of the document arrangement, dimmed. Centre: one long blank cardboard label strip sliding away to the side, and a handwritten list of six short scribbled lines (unreadable) appearing below. Static camera."
+    },
+    {
+     "id": "7.5",
+     "voz": "Y esos papeles muestran algo más. En mil ochocientos sesenta y nueve, el Perú firmó un contrato del guano con la casa Dreyfus.",
+     "dur_s": 7.2,
+     "verbo": "saltar",
+     "idea": "En 1869, el contrato Dreyfus.",
+     "composicion": "La línea de tiempo de la ESC 6 se alarga hasta 1869; ficha a máquina abajo a la izquierda.",
+     "pantalla": [
+      {
+       "en": "«mil ochocientos sesenta y nueve»",
+       "t": "PARÍS · 5 DE JULIO DE 1869 · CONTRATO DREYFUS · RATIFICADO EN LIMA EL 17 DE AGOSTO",
+       "ficha": true
+      }
+     ],
+     "camara": {
+      "tipo": "recorrido",
+      "motivo": "La voz salta al año del contrato: la cámara recorre la línea hasta 1869."
+     },
+     "movimiento": "La línea solemne; la ficha se escribe cuando la cámara frena.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-cierre",
+      "estado": "protagonista, baja",
+      "efectos": "Tic por año; tecleo de la ficha.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "LineaDeTiempo",
+      "Ficha",
+      "MaquinaDeEscribir"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead wide shot: the timeline extending further right to a new end mark. Lower left: a small typed index card with one tiny red square. Long arrow along the timeline.",
+     "respiro_s": 0
+    },
+    {
+     "id": "7.6",
+     "voz": "Para que se ratificara, Dreyfus hizo entrar como accionistas a peruanos interesados en defenderlo. [PAUSA 1s]",
+     "dur_s": 5.4,
+     "verbo": "listar",
+     "idea": "Dreyfus reparte acciones entre peruanos.",
+     "composicion": "Una lista de suscriptores sobre un folio, centrada; arriba, su título. Se escriben los dos renglones que la voz no nombra.",
+     "pantalla": [
+      {
+       "en": "«accionistas»",
+       "t": "ACCIONES DEL NEGOCIO DREYFUS · Q, PP. 207–208"
+      },
+      {
+       "en": "+1 s",
+       "t": "FERNANDO CASÓS · 95 000 FRANCOS · EN LOS AÑOS CINCUENTA, FACILITÓ EL DESVÍO DE FONDOS (Q, P. 176)"
+      },
+      {
+       "en": "pausa",
+       "t": "JUAN MARTÍN ECHENIQUE, HIJO DEL EXPRESIDENTE Y COMISIONADO QUE FIRMÓ EN PARÍS · 100 000"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Los renglones se escriben ligero, uno por uno.",
+     "efecto": "Resumen editorial, no facsímil.",
+     "sonido": {
+      "pista": "ep4-cierre",
+      "estado": "protagonista, baja",
+      "efectos": "Pluma.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-09-folio-sencillo.png",
+      "Renglones"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead medium shot: a single sheet with a short list of handwritten rows of scribbles (unreadable), the first two rows written, the rest empty lines. A blank cardboard label strip above. Static camera.",
+     "respiro_s": 0
+    },
+    {
+     "id": "7.7",
+     "voz": "Entre ellos estaba un hermano de Torrico. Y estaba Nicanor González, que en los años cincuenta había facilitado el desvío de fondos públicos. [PAUSA 0,8s]",
+     "dur_s": 8.0,
+     "verbo": "nombrar",
+     "idea": "Entre ellos, un Torrico y un consolidado de los cincuenta.",
+     "composicion": "La misma lista: se escriben los renglones de Torrico y de González, este último abajo, foco.",
+     "pantalla": [
+      {
+       "en": "«hermano de Torrico»",
+       "t": "CORONEL JOAQUÍN TORRICO, HERMANO DE JUAN CRISÓSTOMO · 47 500"
+      },
+      {
+       "en": "«Nicanor González»",
+       "t": "NICANOR GONZÁLEZ · 156 750"
+      },
+      {
+       "nuevo": true,
+       "en": "«desvío de fondos»",
+       "t": "TASADOR JUDICIAL EN LOS AÑOS CINCUENTA (Q, P. 176)",
+       "sigue_en": "7.8",
+       "nota": "junto al renglón de González, en dos líneas. 50 caracteres, 2,9 s; sigue en la pausa de 7.8 junto a «el viejo consolidado»"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Renglones ligero.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "ep4-cierre",
+      "estado": "sale antes de «el viejo consolidado»",
+      "efectos": "Pluma.",
+      "pista_estado": "prompt escrito (musica/prompts-suno-ep1-a-ep4.md, 2026-11-28); sin generar en Suno"
+     },
+     "piezas": [
+      "obj-09-folio-sencillo.png",
+      "Renglones"
+     ],
+     "animatic": null,
+     "boceto": null,
+     "boceto_de": "7.6",
+     "nota": "Misma composición que 7.6 con dos renglones más: comparte su boceto.",
+     "respiro_s": 0
+    },
+    {
+     "id": "7.8",
+     "voz": "Quiroz lo llama el viejo consolidado. [PAUSA 2,5s]",
+     "dur_s": 4.4,
+     "verbo": "rematar",
+     "idea": "El viejo consolidado.",
+     "composicion": "Detalle del renglón de González: el corrector lo subraya; al lado, en tinta, la frase.",
+     "pantalla": [
+      {
+       "en": "«el viejo consolidado»",
+       "t": "«el viejo consolidado»",
+       "nota": "en tinta, junto al renglón"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El subrayado ligero, una sola vez; después, nada se mueve en la pausa de 2,5 s.",
+     "efecto": "Rojo de corrector: el subrayado.",
+     "sonido": {
+      "pista": null,
+      "estado": "solo la pluma del corrector",
+      "efectos": "Pluma.",
+      "pista_estado": null
+     },
+     "piezas": [
+      "obj-09-folio-sencillo.png",
+      "TrazoRojo"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Close shot of one handwritten row on a sheet, a single underline stroke beneath it, a short handwritten note of scribbles (unreadable) beside it. Static camera. One small red mark as the underline.",
+     "respiro_s": 0
+    },
+    {
+     "id": "7.9",
+     "voz": "",
+     "dur_s": 4.0,
+     "respiro_s": 4,
+     "verbo": "cerrar",
+     "idea": "El libro se cierra.",
+     "composicion": "Las pruebas de imprenta del capítulo, al centro; se cierran.",
+     "pantalla": [],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "Las pruebas se cierran pesado.",
+     "efecto": "Gramática de la serie. IDEA para Gerson (no se ejecuta sin aprobación): antes de cerrarse, una aguada pasa sobre la página y las marcas rojas no se van.",
+     "sonido": {
+      "pista": "tema del canal",
+      "estado": "entra 2–4 s antes de la tarjeta",
+      "efectos": "Hoja al cerrarse.",
+      "pista_estado": "prompt escrito (§2 del mismo archivo); sin generar; en 000 y 001 suena el sintetizado"
+     },
+     "piezas": [
+      "PruebasDeImprenta"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Overhead medium shot: a stack of galley proofs closing like a book, the upper half mid-motion, a curved arrow showing the fold. Static camera."
+    },
+    {
+     "id": "7.10",
+     "voz": "",
+     "dur_s": 6.0,
+     "respiro_s": 6,
+     "verbo": "anunciar",
+     "idea": "Dónde estamos en la serie, y qué viene.",
+     "composicion": "El índice de la serie con el tramo III encendido y el IV asomando; después, la tarjeta.",
+     "pantalla": [
+      {
+       "en": "respiro",
+       "t": "PRÓXIMO · DREYFUS",
+       "nota": "provisional"
+      }
+     ],
+     "camara": {
+      "tipo": "quieta",
+      "motivo": null
+     },
+     "movimiento": "El tramo se enciende natural.",
+     "efecto": "—",
+     "sonido": {
+      "pista": "tema del canal",
+      "estado": "protagonista, 4–6 s después de la tarjeta",
+      "efectos": "—",
+      "pista_estado": "prompt escrito (§2 del mismo archivo); sin generar; en 000 y 001 suena el sintetizado"
+     },
+     "piezas": [
+      "IndiceSerie",
+      "Tarjeta"
+     ],
+     "animatic": null,
+     "boceto": "Rough storyboard sketch, loose pencil and charcoal on off-white paper, quick gestural lines, grey values only with small ochre accents, 16:9 frame, no text, no lettering, no logos. Storyboard panel with a thin black frame border, simple shapes, minimal background, draw only the elements described, no extra objects or symbols. Frontal shot: a horizontal index of seven segments, the third brighter, the fourth faintly lit. Below it, a blank card. Static camera."
+    }
+   ]
+  }
+ ]
+}
