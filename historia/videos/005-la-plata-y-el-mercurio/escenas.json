@@ -1742,7 +1742,7 @@
       ],
       "x": 110,
       "y": 952,
-      "hasta": 3.36,
+      "hasta": 3.54,
       "alinea": "izquierda",
       "caja": true
      },
@@ -3520,7 +3520,7 @@
       ],
       "x": 1810,
       "y": 946,
-      "hasta": 50.16,
+      "hasta": 51.76,
       "alinea": "derecha",
       "caja": false
      }
@@ -10656,7 +10656,7 @@
       ],
       "x": 110,
       "y": 952,
-      "hasta": 54.76,
+      "hasta": 56.62,
       "alinea": "izquierda",
       "caja": true
      }
@@ -24726,7 +24726,7 @@
       ],
       "x": 110,
       "y": 952,
-      "hasta": 96.36,
+      "hasta": 97.03,
       "alinea": "izquierda",
       "caja": true
      },

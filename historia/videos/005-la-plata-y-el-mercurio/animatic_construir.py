@@ -300,6 +300,10 @@ class Esc:
             sys.exit(1)
         EP.avisos += [f"{self.s}: {a}" for a in avisos]
         EP.n_anclas += len(self.chequeo)
+        for r in self.rotulos:     # un rótulo dura lo que se tarda en leerlo (17 caracteres por segundo)
+            if "hasta" in r:
+                tx = r["texto"] if isinstance(r["texto"], str) else " ".join(r["texto"])
+                r["hasta"] = round(max(r["hasta"], r["en"] + len(tx) / 17 + 1.3), 2)
         inicio = {k: EP.cam[k] for k in ("x", "y", "escala")}
         cursor0 = EP.cursor
         tomas, cur = self._camara()
