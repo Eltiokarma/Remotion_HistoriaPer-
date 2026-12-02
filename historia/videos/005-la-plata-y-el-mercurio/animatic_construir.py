@@ -27,15 +27,15 @@ RESP = {
     "s00": [(3, 3.0)],                                   # la pregunta sola; debajo se traza el riel
     "s01": [(0, 2.0), (3, 4.0)],                         # viaje 1758 → 1735; la ruta y los papeles al mar
     "s02": [(0, 3.0), (7, 1.5)],                         # viaje 1749 → 1633; el sillón vacío y el cuervo
-    "s03": [(4, 4.0), (5, 1.5), (9, 9.5)],               # los tres barcos; la sorpresa; el acta de Castelldosrius
+    "s03": [(4, 4.0), (5, 1.5), (9, 14.0)],               # los tres barcos; la sorpresa; el acta de Castelldosrius
     "s04": [(3, 2.0), (4, 4.0), (5, 2.0), (9, 2.0)],     # doble cuenta; collage del reparto; 1560; Guamán Poma
     "s05": [(5, 2.5), (7, 3.0), (13, 2.5), (18, 5.0), (20, 3.0)],
     "s06": [(4, 3.0), (10, 5.0)],                        # los sueltan; el premio sobre el sobre
     "s07": [(8, 3.0)],                                   # tres denunciantes en 165 años
-    "s08": [(5, 1.5), (8, 13.0), (11, 2.0), (12, 1.5)],  # cuánto; el acta de Amat, el sello y la mascota 8; el polvo
+    "s08": [(5, 1.5), (8, 19.5), (11, 2.0), (12, 1.5)],  # cuánto; el acta de Amat, el sello y la mascota 8; el polvo
     "s10": [(6, 2.5), (9, 2.0), (10, 3.5)],              # 77 años; el buque que zarpa
 }
-COLA = {"s00": 5.1, "s01": 9.0, "s02": 6.0, "s03": 2.0, "s04": 5.0, "s05": 5.6, "s06": 9.0, "s07": 6.0, "s08": 7.6, "s09": 5.6, "s10": 12.0}
+COLA = {"s00": 5.1, "s01": 9.0, "s02": 6.0, "s03": 2.0, "s04": 5.0, "s05": 5.6, "s06": 20.0, "s07": 6.0, "s08": 7.6, "s09": 5.6, "s10": 12.0}
 # escala por tramo (§17.2): px por año. `resto` vale para los años entre tramos.
 ESCALAS = {"t1": 40, "t2": 110, "t3": 110, "t4": 400, "t5": 150, "t6": 150, "resto": 20}
 # rótulos cortos, franja y fila de cada hito (lo que `linea.json` deja a la puesta en cuadro). carril: arriba = franja cercana.
@@ -152,8 +152,9 @@ class Esc:
         """Algo que le pasa después a una pieza ya clavada (un sello, la utilería): `kw` lleva el campo con `en` = None."""
         e = self._reg(f"{pid}+{'+'.join(kw)}", ancla, en, desfase, motivo, None)
         for v in kw.values():
-            if isinstance(v, dict) and v.get("en") is None:
-                v["en"] = e
+            for d in (v if isinstance(v, list) else [v]):
+                if isinstance(d, dict) and d.get("en", 0) is None:
+                    d["en"] = e
         EP.piezas[pid][2].append((self.k, kw))
         return e
 
@@ -396,11 +397,7 @@ for S, props in ESC:
     sec, intens, cambio, intencion = S.meta
     e = {"id": S.s, "seccion": sec, "componente": "Riel", "duracion_s": V.dur(S.s), "cola_s": COLA[S.s], "intensidad": intens, "cambio": cambio, "transicion_salida": "corte",
          "beats_ajustados": True, "beats": S.beats, "intencion": intencion, "props": props,
-         "camara": [{"beat": f"cam{i:02d}", "movimiento": ("viaje por el riel" if t.get("viaje") else "encuadre") + f" a ×{t['escala']}", "motivo": t["motivo"]} for i, t in enumerate(props["tomas"])],
          "audio": {"musica": {"archivo": f"{S.s}-a4.mp3", "nivel": 0.34}, "duck_db": -15}}
-    e["beats"] = {**S.beats, **{f"cam{i:02d}": t["en"] for i, t in enumerate(props["tomas"])}}
-    for t in props["tomas"]:
-        t.pop("motivo", None)
     if V.voz_respiros(S.s):
         e["voz_respiros"] = V.voz_respiros(S.s)
     if "sil_desde" in S.beats:

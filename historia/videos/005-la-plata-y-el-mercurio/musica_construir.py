@@ -8,7 +8,7 @@ sale de la biblioteca del canal (REGLAS_SUNO, regla 16), se encadena con fundido
 sale con fundido. Es provisional hasta que estén las pistas de Suno del Prólogo.
 
 A3: la escena dura la voz, más los respiros de montaje intercalados en la toma (`voz_respiros` de escenas.json), más la cola. Las
-pistas del A3 se escriben como `sNN-a3.mp3` (las `-a1` quedan para reconstruir el A2 desde git). Sin ambientes (LECCIONES 20).
+pistas del A4 se escriben como `sNN-a4.mp3` (las `-a3` y `-a1` quedan para reconstruir los animatics anteriores desde git). Sin ambientes (LECCIONES 20).
 """
 import json
 import subprocess
@@ -39,7 +39,7 @@ PLAN = {
 # «suena solo al final»), como en el Prólogo. Es el tema provisional sintetizado del Prólogo (`001/musica/s07-tema.mp3`, material
 # propio). Entra con un fundido cruzado de 3 s que termina en «Próximo episodio» y sube TEMA_DB sobre el nivel de la escena,
 # porque sobre la tarjeta ya no hay voz que lo tape (el Prólogo lo pone a 0,55 en vez de 0,34).
-TEMA = {"s10": {"pista": M1 + "s07-tema.mp3", "frase": 10, "antes": 1.5, "db": 2.0}}
+TEMA = {"s10": {"pista": M1 + "s07-tema.mp3", "frase": 12, "antes": 1.5, "db": 2.0}}
 
 
 def dur(f):
@@ -85,6 +85,6 @@ for s, fuentes in PLAN.items():
                f"[{k}]silenceremove=start_periods=1:start_threshold=-45dB,volume={tema['db']}dB,atrim=0:{resto:.2f},"
                f"afade=t=out:st={resto - 2.5:.2f}:d=2.5[tema];[base][tema]acrossfade=d=3:c1=tri:c2=tri,alimiter=limit=0.95")
         L = L_tema
-    out = PUB / "005-la-plata-y-el-mercurio" / "musica" / f"{s}-a3.mp3"
+    out = PUB / "005-la-plata-y-el-mercurio" / "musica" / f"{s}-a4.mp3"
     subprocess.run(["ffmpeg", "-v", "error", "-y", *args, "-filter_complex", fc, "-b:a", "128k", str(out)], check=True)
     print(s, f"{L:.1f} s", out.name, f"{out.stat().st_size / 1e6:.1f} MB")

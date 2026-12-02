@@ -53,18 +53,7 @@
    "cambio": "de «llega un gobierno nuevo» a «el que llegó a limpiar es el acusado, y se abre un expediente para saber qué le pasó a cada uno»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {
-    "cam00": 11.78,
-    "cam01": 13.08,
-    "cam02": 20.88,
-    "cam03": 34.22,
-    "cam04": 34.87,
-    "cam05": 54.54,
-    "cam06": 56.93,
-    "cam07": 61.82,
-    "cam08": 65.73,
-    "cam09": 70.95
-   },
+   "beats": {},
    "intencion": "yuxtaposición: 30 000 pesos del interino junto a los 200 del trabajador libre; y el que llegó a limpiar, con el sello ACUSADO. La línea de tiempo se traza sola, sin voz, bajo la pregunta",
    "props": {
     "linea": {
@@ -845,7 +834,8 @@
       "x": 12050,
       "y": 911,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_HUANCA"
      },
      {
       "en": 13.08,
@@ -853,7 +843,8 @@
       "x": 12050,
       "y": 525,
       "escala": 0.85,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "la pregunta queda sola y debajo se traza la línea de tiempo: se abre para verla"
      },
      {
       "en": 20.88,
@@ -861,7 +852,8 @@
       "x": 12050,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «HUANCAVELICA · 1758», que cobra vida (transición 1)"
      },
      {
       "en": 34.22,
@@ -869,7 +861,8 @@
       "x": 12050,
       "y": 911,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_HUANCA"
      },
      {
       "en": 34.87,
@@ -877,7 +870,8 @@
       "x": 10910,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «LAS CUENTAS DEL INTERINO», que cobra vida (transición 1)"
      },
      {
       "en": 54.54,
@@ -885,7 +879,8 @@
       "x": 10910,
       "y": 911,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTAS"
      },
      {
       "en": 56.93,
@@ -893,7 +888,8 @@
       "x": 12088,
       "y": 470,
       "escala": 0.931,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: QUIROZ, LIBRO, PREG"
      },
      {
       "en": 61.82,
@@ -901,7 +897,8 @@
       "x": 10962,
       "y": 761,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: VEGA, PREG"
      },
      {
       "en": 65.73,
@@ -909,7 +906,8 @@
       "x": 10258,
       "y": 460,
       "escala": 0.948,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: ACTA_VEGA, VEGA"
      },
      {
       "en": 70.95,
@@ -917,7 +915,8 @@
       "x": 11391,
       "y": 771,
       "escala": 0.613,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "cierra la escena: el expediente recién abierto, con su tramo del riel a la vista"
      }
     ],
     "cursor": {
@@ -1794,58 +1793,6 @@
      }
     }
    },
-   "camara": [
-    {
-     "beat": "cam00",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_HUANCA"
-    },
-    {
-     "beat": "cam01",
-     "movimiento": "encuadre a ×0.85",
-     "motivo": "la pregunta queda sola y debajo se traza la línea de tiempo: se abre para verla"
-    },
-    {
-     "beat": "cam02",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «HUANCAVELICA · 1758», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam03",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_HUANCA"
-    },
-    {
-     "beat": "cam04",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «LAS CUENTAS DEL INTERINO», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam05",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTAS"
-    },
-    {
-     "beat": "cam06",
-     "movimiento": "encuadre a ×0.931",
-     "motivo": "va a lo que nombra la voz: QUIROZ, LIBRO, PREG"
-    },
-    {
-     "beat": "cam07",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: VEGA, PREG"
-    },
-    {
-     "beat": "cam08",
-     "movimiento": "encuadre a ×0.948",
-     "motivo": "va a lo que nombra la voz: ACTA_VEGA, VEGA"
-    },
-    {
-     "beat": "cam09",
-     "movimiento": "encuadre a ×0.613",
-     "motivo": "cierra la escena: el expediente recién abierto, con su tramo del riel a la vista"
-    }
-   ],
    "audio": {
     "musica": {
      "archivo": "s00-a4.mp3",
@@ -1870,15 +1817,7 @@
    "cambio": "de «la colonia era un orden» a «dos marinos del rey escribieron que el abuso empezaba en los que debían corregirlo»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {
-    "cam00": 0.4,
-    "cam01": 5.73,
-    "cam02": 8.13,
-    "cam03": 21.02,
-    "cam04": 28.75,
-    "cam05": 50.16,
-    "cam06": 57.25
-   },
+   "beats": {},
    "intencion": "",
    "props": {
     "linea": {
@@ -2659,7 +2598,8 @@
       "x": 11650,
       "y": 344,
       "escala": 1.19,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "«no era la primera vez que Ulloa…»: a su foto, antes de retroceder por el riel"
      },
      {
       "en": 5.73,
@@ -2667,6 +2607,7 @@
       "peso": "solemne",
       "viaje": -14,
       "anticipa": 0.012,
+      "motivo": "viaje por el riel de 1758 a 1735: el salto se recorre",
       "x": 9060,
       "y": 565.0,
       "escala": 0.8
@@ -2677,7 +2618,8 @@
       "x": 9060,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «QUITO · 1735», que cobra vida (transición 1)"
      },
      {
       "en": 21.02,
@@ -2685,7 +2627,8 @@
       "x": 9100,
       "y": 506,
       "escala": 0.877,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_QUITO, JJ, EDADES"
      },
      {
       "en": 28.75,
@@ -2693,7 +2636,8 @@
       "x": 9760,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «EL INFORME SECRETO · 1749», que cobra vida (transición 1)"
      },
      {
       "en": 50.16,
@@ -2701,7 +2645,8 @@
       "x": 10076,
       "y": 870,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_DISCURSO, COAUTORES"
      },
      {
       "en": 57.25,
@@ -2709,7 +2654,8 @@
       "x": 8280,
       "y": 318,
       "escala": 1.261,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: CORRUPTELA"
      }
     ],
     "cursor": {
@@ -3580,43 +3526,6 @@
      }
     ]
    },
-   "camara": [
-    {
-     "beat": "cam00",
-     "movimiento": "encuadre a ×1.19",
-     "motivo": "«no era la primera vez que Ulloa…»: a su foto, antes de retroceder por el riel"
-    },
-    {
-     "beat": "cam01",
-     "movimiento": "viaje por el riel a ×0.8",
-     "motivo": "viaje por el riel de 1758 a 1735: el salto se recorre"
-    },
-    {
-     "beat": "cam02",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «QUITO · 1735», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam03",
-     "movimiento": "encuadre a ×0.877",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_QUITO, JJ, EDADES"
-    },
-    {
-     "beat": "cam04",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «EL INFORME SECRETO · 1749», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam05",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_DISCURSO, COAUTORES"
-    },
-    {
-     "beat": "cam06",
-     "movimiento": "encuadre a ×1.261",
-     "motivo": "va a lo que nombra la voz: CORRUPTELA"
-    }
-   ],
    "audio": {
     "musica": {
      "archivo": "s01-a4.mp3",
@@ -3645,16 +3554,7 @@
    "cambio": "de «el rey nombraba a sus funcionarios» a «el rey les vendía el cargo para pagar sus guerras»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {
-    "cam00": 6.55,
-    "cam01": 8.95,
-    "cam02": 32.58,
-    "cam03": 34.03,
-    "cam04": 48.6,
-    "cam05": 52.8,
-    "cam06": 62.13,
-    "cam07": 65.17
-   },
+   "beats": {},
    "intencion": "",
    "props": {
     "linea": {
@@ -4435,6 +4335,7 @@
       "peso": "solemne",
       "viaje": -14,
       "anticipa": 0.012,
+      "motivo": "viaje por el riel de 1729 a 1633: el salto se recorre",
       "x": 3350,
       "y": 565.0,
       "escala": 0.8
@@ -4445,7 +4346,8 @@
       "x": 3350,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «SE VENDEN CARGOS · DESDE 1633», que cobra vida (transición 1)"
      },
      {
       "en": 32.58,
@@ -4453,7 +4355,8 @@
       "x": 3350,
       "y": 911,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_REMATE"
      },
      {
       "en": 34.03,
@@ -4461,7 +4364,8 @@
       "x": 5630,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «EL CARGO DE VIRREY, EN VENTA», que cobra vida (transición 1)"
      },
      {
       "en": 48.6,
@@ -4470,6 +4374,7 @@
       "y": 305,
       "escala": 1.3,
       "peso": "solemne",
+      "motivo": "viaje por el riel de 1690 a 1812: el salto se recorre",
       "viaje": 14,
       "anticipa": 0.012
      },
@@ -4479,7 +4384,8 @@
       "x": 5630,
       "y": 911,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CANETE"
      },
      {
       "en": 62.13,
@@ -4487,7 +4393,8 @@
       "x": 17250,
       "y": 433,
       "escala": 0.994,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: CORONA"
      },
      {
       "en": 65.17,
@@ -4495,7 +4402,8 @@
       "x": 17530,
       "y": 450,
       "escala": 0.965,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: PISO1, CORONA"
      }
     ],
     "cursor": {
@@ -5663,48 +5571,6 @@
      }
     }
    },
-   "camara": [
-    {
-     "beat": "cam00",
-     "movimiento": "viaje por el riel a ×0.8",
-     "motivo": "viaje por el riel de 1729 a 1633: el salto se recorre"
-    },
-    {
-     "beat": "cam01",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «SE VENDEN CARGOS · DESDE 1633», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam02",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_REMATE"
-    },
-    {
-     "beat": "cam03",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «EL CARGO DE VIRREY, EN VENTA», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam04",
-     "movimiento": "viaje por el riel a ×1.3",
-     "motivo": "viaje por el riel de 1690 a 1812: el salto se recorre"
-    },
-    {
-     "beat": "cam05",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CANETE"
-    },
-    {
-     "beat": "cam06",
-     "movimiento": "encuadre a ×0.994",
-     "motivo": "va a lo que nombra la voz: CORONA"
-    },
-    {
-     "beat": "cam07",
-     "movimiento": "encuadre a ×0.965",
-     "motivo": "va a lo que nombra la voz: PISO1, CORONA"
-    }
-   ],
    "audio": {
     "musica": {
      "archivo": "s02-a4.mp3",
@@ -5733,18 +5599,7 @@
    "cambio": "de «el virrey representa al rey» a «el virrey viene a recuperar lo suyo»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {
-    "cam00": 0.09,
-    "cam01": 4.21,
-    "cam02": 17.64,
-    "cam03": 21.37,
-    "cam04": 25.57,
-    "cam05": 38.18,
-    "cam06": 41.27,
-    "cam07": 53.32,
-    "cam08": 53.52,
-    "cam09": 53.82
-   },
+   "beats": {},
    "intencion": "",
    "props": {
     "linea": {
@@ -6525,6 +6380,7 @@
       "peso": "solemne",
       "viaje": -14,
       "anticipa": 0.012,
+      "motivo": "viaje por el riel de 1812 a 1707: el salto se recorre",
       "x": 6830,
       "y": 565.0,
       "escala": 0.8
@@ -6535,7 +6391,8 @@
       "x": 6830,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «LIMA · 1707», que cobra vida (transición 1)"
      },
      {
       "en": 17.64,
@@ -6543,7 +6400,8 @@
       "x": 6410,
       "y": 506,
       "escala": 0.877,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_LIMA, SOCIOS, CASTELL"
      },
      {
       "en": 21.37,
@@ -6551,7 +6409,8 @@
       "x": 6042,
       "y": 439,
       "escala": 0.983,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: CONTRABANDO, CASTELL, SOCIOS"
      },
      {
       "en": 25.57,
@@ -6559,7 +6418,8 @@
       "x": 7550,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «LA COSTA DE PISCO», que cobra vida (transición 1)"
      },
      {
       "en": 38.18,
@@ -6567,7 +6427,8 @@
       "x": 7237,
       "y": 800,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PISCO, ESPINOSA"
      },
      {
       "en": 41.27,
@@ -6575,7 +6436,8 @@
       "x": 7210,
       "y": 884.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «MADRID · EL CONSEJO DE INDIAS», que cobra vida (transición 1)"
      },
      {
       "en": 53.32,
@@ -6583,7 +6445,8 @@
       "x": 7210,
       "y": 931,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MADRID"
      },
      {
       "en": 53.52,
@@ -6591,7 +6454,8 @@
       "x": 6970,
       "y": 332,
       "escala": 1.221,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: FISCAL"
      },
      {
       "en": 53.82,
@@ -6599,7 +6463,8 @@
       "x": 6243,
       "y": 381,
       "escala": 1.1,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "«fue separado del cargo»: vuelve a él; cae el sello"
      }
     ],
     "cursor": {
@@ -8081,7 +7946,7 @@
        "tipo": "velo",
        "color": "#0e0c0a",
        "w": 2400,
-       "en": 74.32,
+       "en": 78.82,
        "dura": 0.6,
        "opacidad": 0.85,
        "fija": true
@@ -8092,7 +7957,7 @@
        "x": 960,
        "y": 540,
        "w": 1500,
-       "en": 74.62,
+       "en": 79.12,
        "size": 56,
        "color": "papel",
        "fuente": "libro",
@@ -8110,58 +7975,6 @@
      }
     }
    },
-   "camara": [
-    {
-     "beat": "cam00",
-     "movimiento": "viaje por el riel a ×0.8",
-     "motivo": "viaje por el riel de 1812 a 1707: el salto se recorre"
-    },
-    {
-     "beat": "cam01",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «LIMA · 1707», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam02",
-     "movimiento": "encuadre a ×0.877",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_LIMA, SOCIOS, CASTELL"
-    },
-    {
-     "beat": "cam03",
-     "movimiento": "encuadre a ×0.983",
-     "motivo": "va a lo que nombra la voz: CONTRABANDO, CASTELL, SOCIOS"
-    },
-    {
-     "beat": "cam04",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «LA COSTA DE PISCO», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam05",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PISCO, ESPINOSA"
-    },
-    {
-     "beat": "cam06",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «MADRID · EL CONSEJO DE INDIAS», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam07",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MADRID"
-    },
-    {
-     "beat": "cam08",
-     "movimiento": "encuadre a ×1.221",
-     "motivo": "va a lo que nombra la voz: FISCAL"
-    },
-    {
-     "beat": "cam09",
-     "movimiento": "encuadre a ×1.1",
-     "motivo": "«fue separado del cargo»: vuelve a él; cae el sello"
-    }
-   ],
    "audio": {
     "musica": {
      "archivo": "s03-a4.mp3",
@@ -8180,7 +7993,7 @@
     },
     {
      "en": 54.2,
-     "dura": 9.5
+     "dura": 14.0
     }
    ]
   },
@@ -8194,20 +8007,7 @@
    "cambio": "de «el cargo cuesta» a «el cargo se recupera exprimiendo a los indios, y al final se compra al juez»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {
-    "cam00": 0.05,
-    "cam01": 6.07,
-    "cam02": 24.46,
-    "cam03": 25.21,
-    "cam04": 35.38,
-    "cam05": 38.18,
-    "cam06": 41.71,
-    "cam07": 44.11,
-    "cam08": 54.86,
-    "cam09": 71.17,
-    "cam10": 77.97,
-    "cam11": 84.35
-   },
+   "beats": {},
    "intencion": "cada concepto llega con su imagen; al «Entonces», los tres pasos quedan juntos en el extremo izquierdo del riel",
    "props": {
     "linea": {
@@ -8989,6 +8789,7 @@
       "y": 305,
       "escala": 1.3,
       "peso": "solemne",
+      "motivo": "viaje por el riel de 1707 a 1575: el salto se recorre",
       "viaje": -14,
       "anticipa": 0.012
      },
@@ -8998,7 +8799,8 @@
       "x": 1240,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «EL TRIBUTO Y LA DOBLE CUENTA», que cobra vida (transición 1)"
      },
      {
       "en": 24.46,
@@ -9006,7 +8808,8 @@
       "x": 755,
       "y": 506,
       "escala": 0.877,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PUEBLO, CACIQUES"
      },
      {
       "en": 25.21,
@@ -9014,7 +8817,8 @@
       "x": 1940,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «EL REPARTO», que cobra vida (transición 1)"
      },
      {
       "en": 35.38,
@@ -9022,7 +8826,8 @@
       "x": 1940,
       "y": 911,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_REPARTO"
      },
      {
       "en": 38.18,
@@ -9030,7 +8835,8 @@
       "x": 375,
       "y": 454,
       "escala": 0.958,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "«desde que se creó, en la década de 1560»: el extremo izquierdo del riel"
      },
      {
       "en": 41.71,
@@ -9038,6 +8844,7 @@
       "peso": "solemne",
       "viaje": 14,
       "anticipa": 0.012,
+      "motivo": "viaje por el riel de 1575 a 1622: el salto se recorre",
       "x": 2780,
       "y": 565.0,
       "escala": 0.8
@@ -9048,7 +8855,8 @@
       "x": 2780,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «LA MITA · HUANCAVELICA», que cobra vida (transición 1)"
      },
      {
       "en": 54.86,
@@ -9056,7 +8864,8 @@
       "x": 2435,
       "y": 803,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MINA, APONTE, GUAMAN"
      },
      {
       "en": 71.17,
@@ -9064,7 +8873,8 @@
       "x": 440,
       "y": 1111,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: RESIDENCIA"
      },
      {
       "en": 77.97,
@@ -9072,7 +8882,8 @@
       "x": 421,
       "y": 850,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: JUECES, RESIDENCIA"
      },
      {
       "en": 84.35,
@@ -9080,7 +8891,8 @@
       "x": 422,
       "y": 440,
       "escala": 0.982,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: CICLO, JUECES"
      }
     ],
     "cursor": {
@@ -10850,68 +10662,6 @@
      }
     ]
    },
-   "camara": [
-    {
-     "beat": "cam00",
-     "movimiento": "viaje por el riel a ×1.3",
-     "motivo": "viaje por el riel de 1707 a 1575: el salto se recorre"
-    },
-    {
-     "beat": "cam01",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «EL TRIBUTO Y LA DOBLE CUENTA», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam02",
-     "movimiento": "encuadre a ×0.877",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PUEBLO, CACIQUES"
-    },
-    {
-     "beat": "cam03",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «EL REPARTO», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam04",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_REPARTO"
-    },
-    {
-     "beat": "cam05",
-     "movimiento": "encuadre a ×0.958",
-     "motivo": "«desde que se creó, en la década de 1560»: el extremo izquierdo del riel"
-    },
-    {
-     "beat": "cam06",
-     "movimiento": "viaje por el riel a ×0.8",
-     "motivo": "viaje por el riel de 1575 a 1622: el salto se recorre"
-    },
-    {
-     "beat": "cam07",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «LA MITA · HUANCAVELICA», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam08",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MINA, APONTE, GUAMAN"
-    },
-    {
-     "beat": "cam09",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: RESIDENCIA"
-    },
-    {
-     "beat": "cam10",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: JUECES, RESIDENCIA"
-    },
-    {
-     "beat": "cam11",
-     "movimiento": "encuadre a ×0.982",
-     "motivo": "va a lo que nombra la voz: CICLO, JUECES"
-    }
-   ],
    "audio": {
     "musica": {
      "archivo": "s04-a4.mp3",
@@ -10948,28 +10698,7 @@
    "cambio": "de «la mina da plata al rey» a «el mercurio del rey hacía plata que no pasaba por el rey»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {
-    "cam00": 0.05,
-    "cam01": 4.1,
-    "cam02": 5.06,
-    "cam03": 5.81,
-    "cam04": 16.8,
-    "cam05": 17.55,
-    "cam06": 28.84,
-    "cam07": 29.59,
-    "cam08": 51.26,
-    "cam09": 52.01,
-    "cam10": 75.8,
-    "cam11": 75.9,
-    "cam12": 77.83,
-    "cam13": 80.59,
-    "cam14": 87.57,
-    "cam15": 91.46,
-    "cam16": 95.99,
-    "cam17": 105.54,
-    "cam18": 118.73,
-    "cam19": 129.18
-   },
+   "beats": {},
    "intencion": "la secuencia propia del episodio: seis fotos bajo 1758, una por paso; al «ahí entraba el fraude» se ven todas juntas, como esquema, y el fraude se cuelga al lado",
    "props": {
     "linea": {
@@ -11750,6 +11479,7 @@
       "peso": "solemne",
       "viaje": 14,
       "anticipa": 0.012,
+      "motivo": "viaje por el riel de 1575 a 1756: el salto se recorre",
       "x": 10950,
       "y": 565.0,
       "escala": 0.8
@@ -11760,7 +11490,8 @@
       "x": 10950,
       "y": 1324.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «LA MINA DEL REY», que cobra vida (transición 1)"
      },
      {
       "en": 5.06,
@@ -11768,7 +11499,8 @@
       "x": 10950,
       "y": 1371,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_BOCA"
      },
      {
       "en": 5.81,
@@ -11776,7 +11508,8 @@
       "x": 11670,
       "y": 1324.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «EL ALMACÉN REAL DE AZOGUE», que cobra vida (transición 1)"
      },
      {
       "en": 16.8,
@@ -11784,7 +11517,8 @@
       "x": 11670,
       "y": 1371,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_ALMACEN"
      },
      {
       "en": 17.55,
@@ -11792,7 +11526,8 @@
       "x": 12390,
       "y": 1324.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «PASOS 1 Y 2 · MOLER Y MEZCLAR», que cobra vida (transición 1)"
      },
      {
       "en": 28.84,
@@ -11800,7 +11535,8 @@
       "x": 12390,
       "y": 1371,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_INGENIO"
      },
      {
       "en": 29.59,
@@ -11808,7 +11544,8 @@
       "x": 13110,
       "y": 1324.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «PASOS 3 Y 4 · EXPRIMIR Y CALENTAR», que cobra vida (transición 1)"
      },
      {
       "en": 51.26,
@@ -11816,7 +11553,8 @@
       "x": 13110,
       "y": 1371,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_HORNO"
      },
      {
       "en": 52.01,
@@ -11824,7 +11562,8 @@
       "x": 10950,
       "y": 1794.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR», que cobra vida (transición 1)"
      },
      {
       "en": 75.8,
@@ -11832,7 +11571,8 @@
       "x": 10950,
       "y": 1841,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_FUNDICION"
      },
      {
       "en": 75.9,
@@ -11840,7 +11580,8 @@
       "x": 12030,
       "y": 1640,
       "escala": 0.62,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "«ahí entraba el fraude»: todo lo anterior queda chico, como esquema de pasos"
      },
      {
       "en": 77.83,
@@ -11848,7 +11589,8 @@
       "x": 11700,
       "y": 1781,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: MINEROS"
      },
      {
       "en": 80.59,
@@ -11856,7 +11598,8 @@
       "x": 11970,
       "y": 1781,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: PARTICULARES, MINEROS"
      },
      {
       "en": 87.57,
@@ -11864,7 +11607,8 @@
       "x": 11970,
       "y": 2204.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «A ESCONDIDAS, DE NOCHE», que cobra vida (transición 1)"
      },
      {
       "en": 91.46,
@@ -11872,7 +11616,8 @@
       "x": 11970,
       "y": 2251,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_NOCHE"
      },
      {
       "en": 95.99,
@@ -11880,7 +11625,8 @@
       "x": 12690,
       "y": 2204.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «UNA PLAYA, DE NOCHE», que cobra vida (transición 1)"
      },
      {
       "en": 105.54,
@@ -11888,7 +11634,8 @@
       "x": 12955,
       "y": 2081,
       "escala": 1.2,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA, COMERCIANTES, CASILLAS"
      },
      {
       "en": 118.73,
@@ -11896,7 +11643,8 @@
       "x": 12690,
       "y": 2204.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «LA ROCA QUE SOSTIENE LA MINA», que cobra vida (transición 1)"
      },
      {
       "en": 129.18,
@@ -11904,7 +11652,8 @@
       "x": 12880,
       "y": 2086,
       "escala": 1.219,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_ROCA, PISOS"
      }
     ],
     "cursor": {
@@ -14215,7 +13964,7 @@
       "x": 13140,
       "y": 1670,
       "ancho": 50,
-      "en": 106.29,
+      "en": 106.24,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
       "rot": 55,
       "z": 70
@@ -14671,108 +14420,6 @@
     ],
     "rotulos": []
    },
-   "camara": [
-    {
-     "beat": "cam00",
-     "movimiento": "viaje por el riel a ×0.8",
-     "motivo": "viaje por el riel de 1575 a 1756: el salto se recorre"
-    },
-    {
-     "beat": "cam01",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «LA MINA DEL REY», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam02",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_BOCA"
-    },
-    {
-     "beat": "cam03",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «EL ALMACÉN REAL DE AZOGUE», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam04",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_ALMACEN"
-    },
-    {
-     "beat": "cam05",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «PASOS 1 Y 2 · MOLER Y MEZCLAR», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam06",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_INGENIO"
-    },
-    {
-     "beat": "cam07",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «PASOS 3 Y 4 · EXPRIMIR Y CALENTAR», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam08",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_HORNO"
-    },
-    {
-     "beat": "cam09",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam10",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_FUNDICION"
-    },
-    {
-     "beat": "cam11",
-     "movimiento": "encuadre a ×0.62",
-     "motivo": "«ahí entraba el fraude»: todo lo anterior queda chico, como esquema de pasos"
-    },
-    {
-     "beat": "cam12",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: MINEROS"
-    },
-    {
-     "beat": "cam13",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: PARTICULARES, MINEROS"
-    },
-    {
-     "beat": "cam14",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «A ESCONDIDAS, DE NOCHE», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam15",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_NOCHE"
-    },
-    {
-     "beat": "cam16",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «UNA PLAYA, DE NOCHE», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam17",
-     "movimiento": "encuadre a ×1.2",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA, COMERCIANTES, CASILLAS"
-    },
-    {
-     "beat": "cam18",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «LA ROCA QUE SOSTIENE LA MINA», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam19",
-     "movimiento": "encuadre a ×1.219",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_ROCA, PISOS"
-    }
-   ],
    "audio": {
     "musica": {
      "archivo": "s05-a4.mp3",
@@ -14808,28 +14455,14 @@
    "seccion": "Ulloa contra la red",
    "componente": "Riel",
    "duracion_s": 94.01,
-   "cola_s": 9.0,
+   "cola_s": 20.0,
    "intensidad": 5,
    "cambio": "de «llega el honesto y gana el juicio» a «al honesto lo acusan de lo mismo, y pierde»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
     "sil_desde": 84.06,
-    "sil_hasta": 86.17,
-    "cam00": 0.13,
-    "cam01": 4.59,
-    "cam02": 9.49,
-    "cam03": 12.61,
-    "cam04": 17.77,
-    "cam05": 26.63,
-    "cam06": 31.37,
-    "cam07": 42.92,
-    "cam08": 49.07,
-    "cam09": 57.91,
-    "cam10": 68.77,
-    "cam11": 73.13,
-    "cam12": 86.71,
-    "cam13": 93.57
+    "sil_hasta": 86.17
    },
    "intencion": "el único silencio del episodio, después de «y perdió»: nada se mueve, no hay riel ni corcho. Las flechas entre Ulloa y Amat se encienden solo cuando la voz las dice",
    "props": {
@@ -15611,7 +15244,8 @@
       "x": 12950,
       "y": 951,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: ULLOA2"
      },
      {
       "en": 4.59,
@@ -15619,7 +15253,8 @@
       "x": 12654,
       "y": 818,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: VEEDORES, ULLOA2"
      },
      {
       "en": 9.49,
@@ -15627,7 +15262,8 @@
       "x": 12384,
       "y": 782,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: PELIGRO, VEEDORES"
      },
      {
       "en": 12.61,
@@ -15635,7 +15271,8 @@
       "x": 12581,
       "y": 763,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: AGUIRRE, VEEDORES, PELIGRO"
      },
      {
       "en": 17.77,
@@ -15643,7 +15280,8 @@
       "x": 12856,
       "y": 468,
       "escala": 0.935,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: MESIA, SUELTA, PELIGRO"
      },
      {
       "en": 26.63,
@@ -15651,7 +15289,8 @@
       "x": 13350,
       "y": 796,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: HOLGADO, MESIA, SUELTA"
      },
      {
       "en": 31.37,
@@ -15659,7 +15298,8 @@
       "x": 13412,
       "y": 838,
       "escala": 1.258,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: FAVOR, AMAT, HOLGADO"
      },
      {
       "en": 42.92,
@@ -15667,7 +15307,8 @@
       "x": 13810,
       "y": 361,
       "escala": 1.147,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "«Amat estaba furioso»: a su foto; sale de su marco (la expresión es versión de Ulloa)"
      },
      {
       "en": 49.07,
@@ -15675,7 +15316,8 @@
       "x": 13386,
       "y": 504,
       "escala": 0.88,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "vuelve a los dos: el soborno que no pasó"
      },
      {
       "en": 57.91,
@@ -15683,7 +15325,8 @@
       "x": 13720,
       "y": 1011,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: PREMIO6"
      },
      {
       "en": 68.77,
@@ -15691,7 +15334,8 @@
       "x": 12622,
       "y": 1052,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: PURGATORIO, ULLOA_AGOBIADO"
      },
      {
       "en": 73.13,
@@ -15699,7 +15343,8 @@
       "x": 13541,
       "y": 894,
       "escala": 1.222,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: RELEVO, ULLOA_AGOBIADO"
      },
      {
       "en": 86.71,
@@ -15707,7 +15352,8 @@
       "x": 14370,
       "y": 315,
       "escala": 1.272,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: PANAMA"
      },
      {
       "en": 93.57,
@@ -15715,7 +15361,8 @@
       "x": 14055,
       "y": 842,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: ALASTA, FIADOR, PANAMA"
      }
     ],
     "cursor": {
@@ -17325,7 +16972,7 @@
       "x": 12450,
       "y": 610,
       "ancho": 440,
-      "en": 5.79,
+      "en": 5.74,
       "src": "compartido/imagenes/expediente/escenarios/carcel/reja.png",
       "z": 40,
       "desde": [
@@ -18060,78 +17707,6 @@
      }
     }
    },
-   "camara": [
-    {
-     "beat": "cam00",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: ULLOA2"
-    },
-    {
-     "beat": "cam01",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: VEEDORES, ULLOA2"
-    },
-    {
-     "beat": "cam02",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: PELIGRO, VEEDORES"
-    },
-    {
-     "beat": "cam03",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: AGUIRRE, VEEDORES, PELIGRO"
-    },
-    {
-     "beat": "cam04",
-     "movimiento": "encuadre a ×0.935",
-     "motivo": "va a lo que nombra la voz: MESIA, SUELTA, PELIGRO"
-    },
-    {
-     "beat": "cam05",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: HOLGADO, MESIA, SUELTA"
-    },
-    {
-     "beat": "cam06",
-     "movimiento": "encuadre a ×1.258",
-     "motivo": "va a lo que nombra la voz: FAVOR, AMAT, HOLGADO"
-    },
-    {
-     "beat": "cam07",
-     "movimiento": "encuadre a ×1.147",
-     "motivo": "«Amat estaba furioso»: a su foto; sale de su marco (la expresión es versión de Ulloa)"
-    },
-    {
-     "beat": "cam08",
-     "movimiento": "encuadre a ×0.88",
-     "motivo": "vuelve a los dos: el soborno que no pasó"
-    },
-    {
-     "beat": "cam09",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: PREMIO6"
-    },
-    {
-     "beat": "cam10",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: PURGATORIO, ULLOA_AGOBIADO"
-    },
-    {
-     "beat": "cam11",
-     "movimiento": "encuadre a ×1.222",
-     "motivo": "va a lo que nombra la voz: RELEVO, ULLOA_AGOBIADO"
-    },
-    {
-     "beat": "cam12",
-     "movimiento": "encuadre a ×1.272",
-     "motivo": "va a lo que nombra la voz: PANAMA"
-    },
-    {
-     "beat": "cam13",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: ALASTA, FIADOR, PANAMA"
-    }
-   ],
    "audio": {
     "musica": {
      "archivo": "s06-a4.mp3",
@@ -18164,18 +17739,7 @@
    "cambio": "de «la Corona reforma» a «reforma después de una rebelión, y los nuevos funcionarios hacen lo mismo»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {
-    "cam00": 4.71,
-    "cam01": 10.69,
-    "cam02": 16.61,
-    "cam03": 22.43,
-    "cam04": 38.78,
-    "cam05": 41.69,
-    "cam06": 52.79,
-    "cam07": 59.95,
-    "cam08": 69.27,
-    "cam09": 80.79
-   },
+   "beats": {},
    "intencion": "",
    "props": {
     "linea": {
@@ -18956,7 +18520,8 @@
       "x": 14357,
       "y": 340,
       "escala": 1.199,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: ARECHE, VISITADOR"
      },
      {
       "en": 10.69,
@@ -18964,7 +18529,8 @@
       "x": 14357,
       "y": 777,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: COPIA, ARECHE, VISITADOR"
      },
      {
       "en": 16.61,
@@ -18972,7 +18538,8 @@
       "x": 14632,
       "y": 911,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: RENTAS, COPIA"
      },
      {
       "en": 22.43,
@@ -18980,7 +18547,8 @@
       "x": 15540,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «EL CUZCO · 1780», que cobra vida (transición 1)"
      },
      {
       "en": 38.78,
@@ -18988,7 +18556,8 @@
       "x": 15414,
       "y": 796,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUZCO, TUPAC"
      },
      {
       "en": 41.69,
@@ -18996,7 +18565,8 @@
       "x": 14913,
       "y": 868,
       "escala": 1.168,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: TRADICION, TUPAC"
      },
      {
       "en": 52.79,
@@ -19004,7 +18574,8 @@
       "x": 15870,
       "y": 305,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: ABOLIDOS"
      },
      {
       "en": 59.95,
@@ -19012,7 +18583,8 @@
       "x": 15870,
       "y": 462,
       "escala": 0.945,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: INTEND, ABOLIDOS"
      },
      {
       "en": 69.27,
@@ -19020,7 +18592,8 @@
       "x": 15930,
       "y": 1151,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: DESPOTICA"
      },
      {
       "en": 80.79,
@@ -19028,7 +18601,8 @@
       "x": 16410,
       "y": 355,
       "escala": 1.16,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: ESCOBEDO"
      }
     ],
     "cursor": {
@@ -21422,58 +20996,6 @@
     ],
     "rotulos": []
    },
-   "camara": [
-    {
-     "beat": "cam00",
-     "movimiento": "encuadre a ×1.199",
-     "motivo": "va a lo que nombra la voz: ARECHE, VISITADOR"
-    },
-    {
-     "beat": "cam01",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: COPIA, ARECHE, VISITADOR"
-    },
-    {
-     "beat": "cam02",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: RENTAS, COPIA"
-    },
-    {
-     "beat": "cam03",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «EL CUZCO · 1780», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam04",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUZCO, TUPAC"
-    },
-    {
-     "beat": "cam05",
-     "movimiento": "encuadre a ×1.168",
-     "motivo": "va a lo que nombra la voz: TRADICION, TUPAC"
-    },
-    {
-     "beat": "cam06",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: ABOLIDOS"
-    },
-    {
-     "beat": "cam07",
-     "movimiento": "encuadre a ×0.945",
-     "motivo": "va a lo que nombra la voz: INTEND, ABOLIDOS"
-    },
-    {
-     "beat": "cam08",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: DESPOTICA"
-    },
-    {
-     "beat": "cam09",
-     "movimiento": "encuadre a ×1.16",
-     "motivo": "va a lo que nombra la voz: ESCOBEDO"
-    }
-   ],
    "audio": {
     "musica": {
      "archivo": "s07-a4.mp3",
@@ -21498,23 +21020,7 @@
    "cambio": "de «había juicios» a «los juicios no castigaban: el virrey que acusó a Ulloa queda sin pena registrada, los castigos caen abajo y la mina que Ulloa entregó se viene abajo»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {
-    "cam00": 5.35,
-    "cam01": 11.09,
-    "cam02": 14.57,
-    "cam03": 22.21,
-    "cam04": 24.77,
-    "cam05": 30.13,
-    "cam06": 34.55,
-    "cam07": 40.01,
-    "cam08": 64.33,
-    "cam09": 65.7,
-    "cam10": 73.08,
-    "cam11": 78.51,
-    "cam12": 87.03,
-    "cam13": 90.5,
-    "cam14": 94.19
-   },
+   "beats": {},
    "intencion": "la escena del sello: casi todo en el tablero; la única salida es el derrumbe de 1786, sin personas",
    "props": {
     "linea": {
@@ -22295,7 +21801,8 @@
       "x": 14560,
       "y": 1531,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: INEFICACIA"
      },
      {
       "en": 11.09,
@@ -22303,7 +21810,8 @@
       "x": 14560,
       "y": 1624,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: ABSUELTOS, INEFICACIA"
      },
      {
       "en": 14.57,
@@ -22311,7 +21819,8 @@
       "x": 14936,
       "y": 1665,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: GUIRIOR, NINGUNA, ABSUELTOS"
      },
      {
       "en": 22.21,
@@ -22319,7 +21828,8 @@
       "x": 15259,
       "y": 1655,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: AMAT_R, GUIRIOR, NINGUNA"
      },
      {
       "en": 24.77,
@@ -22327,7 +21837,8 @@
       "x": 15313,
       "y": 1598,
       "escala": 1.288,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: CORRUPTELAS, NINGUNA, AMAT_R"
      },
      {
       "en": 30.13,
@@ -22335,7 +21846,8 @@
       "x": 15760,
       "y": 1583,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: CARGOS_R, AMAT_R, CORRUPTELAS"
      },
      {
       "en": 34.55,
@@ -22343,7 +21855,8 @@
       "x": 16065,
       "y": 1665,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: FIADORES, CARGOS_R"
      },
      {
       "en": 40.01,
@@ -22351,15 +21864,8 @@
       "x": 16260,
       "y": 1581,
       "escala": 1.3,
-      "peso": "pesado"
-     },
-     {
-      "en": 64.33,
-      "dura": 0.95,
-      "x": 15380,
-      "y": 1931,
-      "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: DEMANDAS, FIADORES"
      },
      {
       "en": 65.7,
@@ -22367,47 +21873,62 @@
       "x": 15770,
       "y": 1641,
       "escala": 1.25,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "vuelve del acta al sello: al que más cargos tuvo no le pasa nada (mascota 8, escalón 3)"
      },
      {
-      "en": 73.08,
+      "en": 70.83,
+      "dura": 0.95,
+      "x": 15380,
+      "y": 1931,
+      "escala": 1.3,
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: HISTORIADOR"
+     },
+     {
+      "en": 79.58,
       "dura": 0.95,
       "x": 15829,
       "y": 1938,
       "escala": 1.051,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: MEDIANOS, HISTORIADOR"
      },
      {
-      "en": 78.51,
+      "en": 85.01,
       "dura": 0.95,
       "x": 16472,
       "y": 1746,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: EMPLEADOS, MEDIANOS"
      },
      {
-      "en": 87.03,
+      "en": 93.53,
       "dura": 1.25,
       "x": 16670,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «HUANCAVELICA · 1786», que cobra vida (transición 1)"
      },
      {
-      "en": 90.5,
+      "en": 97.0,
       "dura": 1.3,
       "x": 16818,
       "y": 800,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_DERRUMBE, MINERO"
      },
      {
-      "en": 94.19,
+      "en": 100.69,
       "dura": 0.95,
       "x": 17137,
       "y": 506,
       "escala": 0.877,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: CITA_MINERO, V_DERRUMBE, MINERO"
      }
     ],
     "cursor": {
@@ -22462,43 +21983,43 @@
        "peso": "pesado"
       },
       {
-       "en": 64.33,
-       "dura": 0.95,
-       "ano": 1777,
-       "peso": "pesado"
-      },
-      {
        "en": 65.7,
        "dura": 1.0,
        "ano": 1777,
        "peso": "pesado"
       },
       {
-       "en": 73.08,
+       "en": 70.83,
        "dura": 0.95,
        "ano": 1777,
        "peso": "pesado"
       },
       {
-       "en": 78.51,
+       "en": 79.58,
        "dura": 0.95,
        "ano": 1777,
        "peso": "pesado"
       },
       {
-       "en": 87.03,
+       "en": 85.01,
+       "dura": 0.95,
+       "ano": 1777,
+       "peso": "pesado"
+      },
+      {
+       "en": 93.53,
        "dura": 1.25,
        "ano": 1786,
        "peso": "pesado"
       },
       {
-       "en": 90.5,
+       "en": 97.0,
        "dura": 1.3,
        "ano": 1786,
        "peso": "pesado"
       },
       {
-       "en": 94.19,
+       "en": 100.69,
        "dura": 0.95,
        "ano": 1791,
        "peso": "pesado"
@@ -22727,42 +22248,42 @@
       ]
      },
      "h-oficial-1711": {
-      "en": 74.9,
+      "en": 81.4,
       "etiqueta": true,
       "foco": [
        [
-        74.9,
-        83.9
+        81.4,
+        90.4
        ]
       ]
      },
      "h-empleados-presos": {
-      "en": 78.06,
+      "en": 84.56,
       "etiqueta": false,
       "foco": [
        [
-        78.06,
-        87.06
+        84.56,
+        93.56
        ]
       ]
      },
      "h-derrumbe-1786": {
-      "en": 85.04,
+      "en": 91.54,
       "etiqueta": true,
       "foco": [
        [
-        85.04,
-        94.04
+        91.54,
+        100.54
        ]
       ]
      },
      "h-minero-1791": {
-      "en": 90.9,
+      "en": 97.4,
       "etiqueta": true,
       "foco": [
        [
-        90.9,
-        99.9
+        97.4,
+        106.4
        ]
       ]
      }
@@ -24523,7 +24044,7 @@
         "y": 0.86,
         "ancho": 0.34,
         "rot": -10,
-        "en": null
+        "en": 29.84
        },
        {
         "src": "compartido/imagenes/expediente/utileria/cofre-joyas.png",
@@ -24591,7 +24112,7 @@
       "x": 15380,
       "y": 1900,
       "ancho": 640,
-      "en": 65.08,
+      "en": 71.58,
       "texto": [
        "EL HISTORIADOR NO ES UN JUEZ:",
        "SIN SENTENCIA NO QUIERE DECIR SIN CORRUPCIÓN"
@@ -24605,7 +24126,7 @@
       "x": 16260,
       "y": 1900,
       "ancho": 600,
-      "en": 73.83,
+      "en": 80.33,
       "texto": [
        "LOS CASTIGOS CLAROS: FUNCIONARIOS MEDIANOS",
        "Y LOS QUE DENUNCIABAN (ALASTA; EL OFICIAL DE 1711)"
@@ -24619,7 +24140,7 @@
       "x": 16890,
       "y": 1580,
       "ancho": 400,
-      "en": 79.26,
+      "en": 85.76,
       "titulo": "TRES EMPLEADOS DE LA MINA",
       "texto": "PRESOS POR UN INTENDENTE, A FINES DE LA DÉCADA DE 1780",
       "sub": "Q, P. 118, N. 142",
@@ -24629,7 +24150,7 @@
       "sello": {
        "texto": "PRESOS Y SIN BIENES",
        "tono": "gris",
-       "en": 80.62
+       "en": 87.12
       },
       "alto": 187
      },
@@ -24639,7 +24160,7 @@
       "x": 16670,
       "y": 880,
       "ancho": 640,
-      "en": 86.53,
+      "en": 93.03,
       "pie": "HUANCAVELICA · 1786",
       "mesa": {
        "fondo": "#1c1b19",
@@ -24669,7 +24190,7 @@
          "x": 960,
          "y": 540,
          "w": 2040,
-         "en": 88.26,
+         "en": 94.76,
          "id": "fondo",
          "sombra": false,
          "entra": "corte",
@@ -24688,7 +24209,7 @@
          "x": 960,
          "y": 540,
          "w": 2040,
-         "en": 88.66,
+         "en": 95.16,
          "id": "fondo",
          "sombra": false,
          "entra": "aparece",
@@ -24707,7 +24228,7 @@
          "x": 960,
          "y": 540,
          "w": 2040,
-         "en": 89.86,
+         "en": 96.36,
          "id": "fondo",
          "sombra": false,
          "entra": "aparece",
@@ -24731,14 +24252,14 @@
          "size": 4,
          "estela": 0,
          "color": "#bfae94",
-         "en": 88.91,
+         "en": 95.41,
          "dura": 0.6,
          "peso": "ligero",
          "opacidad": 0.4,
          "semilla": 86,
          "apaga": [
           {
-           "en": 89.86,
+           "en": 96.36,
            "nivel": 0.4,
            "dura": 1.4
           }
@@ -24752,7 +24273,7 @@
        },
        "camara": [
         {
-         "en": 87.03,
+         "en": 93.53,
          "dura": 4.0,
          "x": 975,
          "y": 545,
@@ -24768,7 +24289,7 @@
       "x": 17180,
       "y": 600,
       "ancho": 190,
-      "en": 90.9,
+      "en": 97.4,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-viejo-minero.png",
       "pie": "UN VIEJO MINERO",
       "rot": 2
@@ -24779,7 +24300,7 @@
       "x": 17620,
       "y": 620,
       "ancho": 560,
-      "en": 94.94,
+      "en": 101.44,
       "texto": [
        "DESDE QUE ULLOA LA ENTREGÓ,",
        "TODOS ASEGURABAN QUE SE IBA A CAER"
@@ -25116,14 +24637,14 @@
     "rielCuadro": {
      "oculto": [
       [
-       105.32,
-       120.99
+       111.82,
+       127.49
       ]
      ],
      "rotulos": [
       {
-       "desde": 87.03,
-       "hasta": 91.1,
+       "desde": 93.53,
+       "hasta": 97.6,
        "texto": "1786 · EL DERRUMBE"
       }
      ]
@@ -25165,22 +24686,22 @@
       "volumen": 0.4
      },
      {
-      "en": 75.15,
+      "en": 81.65,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 78.31,
+      "en": 84.81,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 85.29,
+      "en": 91.79,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 91.15,
+      "en": 97.65,
       "nombre": "hoja",
       "volumen": 0.25
      }
@@ -25197,7 +24718,7 @@
       "caja": false
      },
      {
-      "en": 84.94,
+      "en": 91.44,
       "forma": "ficha",
       "texto": [
        "1786 · SE DERRUMBA UNA PARTE DE LA MINA",
@@ -25205,12 +24726,12 @@
       ],
       "x": 110,
       "y": 952,
-      "hasta": 89.86,
+      "hasta": 96.36,
       "alinea": "izquierda",
       "caja": true
      },
      {
-      "en": 105.4,
+      "en": 111.9,
       "forma": "ficha",
       "texto": [
        "ALFONSO W. QUIROZ · HISTORIADOR",
@@ -25218,7 +24739,7 @@
       ],
       "x": 110,
       "y": 952,
-      "hasta": 114.0,
+      "hasta": 120.5,
       "alinea": "izquierda",
       "caja": true
      }
@@ -25230,11 +24751,11 @@
        "tipo": "velo",
        "color": "#0e0c0a",
        "w": 2400,
-       "en": 106.96,
+       "en": 113.46,
        "dura": 0.6,
        "opacidad": 0.85,
        "fija": true,
-       "sale": 114.0
+       "sale": 120.5
       },
       {
        "tipo": "texto",
@@ -25245,14 +24766,14 @@
        "x": 960,
        "y": 540,
        "w": 1500,
-       "en": 107.26,
+       "en": 113.76,
        "size": 48,
        "color": "papel",
        "fuente": "libro",
        "fija": true,
        "peso": "solemne",
        "dura": 0.8,
-       "sale": 114.0
+       "sale": 120.5
       },
       {
        "tipo": "texto",
@@ -25260,12 +24781,12 @@
        "x": 960,
        "y": 647.2,
        "w": 900,
-       "en": 107.86,
+       "en": 114.36,
        "size": 22,
        "color": "ocre",
        "fuente": "mono",
        "fija": true,
-       "sale": 114.0
+       "sale": 120.5
       },
       {
        "tipo": "imagen",
@@ -25273,12 +24794,12 @@
        "x": 190,
        "y": 852,
        "w": 170,
-       "en": 105.4,
+       "en": 111.9,
        "entra": "crece",
        "peso": "ligero",
        "dura": 0.45,
        "fija": true,
-       "sale": 114.0
+       "sale": 120.5
       }
      ],
      "grado": {
@@ -25290,83 +24811,6 @@
      }
     }
    },
-   "camara": [
-    {
-     "beat": "cam00",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: INEFICACIA"
-    },
-    {
-     "beat": "cam01",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: ABSUELTOS, INEFICACIA"
-    },
-    {
-     "beat": "cam02",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: GUIRIOR, NINGUNA, ABSUELTOS"
-    },
-    {
-     "beat": "cam03",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: AMAT_R, GUIRIOR, NINGUNA"
-    },
-    {
-     "beat": "cam04",
-     "movimiento": "encuadre a ×1.288",
-     "motivo": "va a lo que nombra la voz: CORRUPTELAS, NINGUNA, AMAT_R"
-    },
-    {
-     "beat": "cam05",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: CARGOS_R, AMAT_R, CORRUPTELAS"
-    },
-    {
-     "beat": "cam06",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: FIADORES, CARGOS_R"
-    },
-    {
-     "beat": "cam07",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: DEMANDAS, FIADORES"
-    },
-    {
-     "beat": "cam08",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: HISTORIADOR"
-    },
-    {
-     "beat": "cam09",
-     "movimiento": "encuadre a ×1.25",
-     "motivo": "vuelve del acta al sello: al que más cargos tuvo no le pasa nada (mascota 8, escalón 3)"
-    },
-    {
-     "beat": "cam10",
-     "movimiento": "encuadre a ×1.051",
-     "motivo": "va a lo que nombra la voz: MEDIANOS, HISTORIADOR"
-    },
-    {
-     "beat": "cam11",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: EMPLEADOS, MEDIANOS"
-    },
-    {
-     "beat": "cam12",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «HUANCAVELICA · 1786», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam13",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_DERRUMBE, MINERO"
-    },
-    {
-     "beat": "cam14",
-     "movimiento": "encuadre a ×0.877",
-     "motivo": "va a lo que nombra la voz: CITA_MINERO, V_DERRUMBE, MINERO"
-    }
-   ],
    "audio": {
     "musica": {
      "archivo": "s08-a4.mp3",
@@ -25381,7 +24825,7 @@
     },
     {
      "en": 48.93,
-     "dura": 13.0
+     "dura": 19.5
     },
     {
      "en": 67.64,
@@ -25403,11 +24847,7 @@
    "cambio": "de «se robaba» a «costaba el equivalente a entre tres y seis de cada diez pesos que gastaba el virreinato»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {
-    "cam00": 0.05,
-    "cam01": 5.05,
-    "cam02": 54.32
-   },
+   "beats": {},
    "intencion": "",
    "props": {
     "linea": {
@@ -26188,7 +25628,8 @@
       "x": 16730,
       "y": 1471,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: CUENTA"
      },
      {
       "en": 5.05,
@@ -26196,7 +25637,8 @@
       "x": 17290,
       "y": 1604.0,
       "escala": 2.623,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «LA CUENTA · 1750-1819», que cobra vida (transición 1)"
      },
      {
       "en": 54.32,
@@ -26204,7 +25646,8 @@
       "x": 17260,
       "y": 1737,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTA, RESUMEN9"
      }
     ],
     "cursor": {
@@ -28213,7 +27656,7 @@
         "y": 0.86,
         "ancho": 0.34,
         "rot": -10,
-        "en": null
+        "en": -1
        },
        {
         "src": "compartido/imagenes/expediente/utileria/cofre-joyas.png",
@@ -29274,23 +28717,6 @@
      }
     ]
    },
-   "camara": [
-    {
-     "beat": "cam00",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: CUENTA"
-    },
-    {
-     "beat": "cam01",
-     "movimiento": "encuadre a ×2.623",
-     "motivo": "entra en la foto «LA CUENTA · 1750-1819», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam02",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTA, RESUMEN9"
-    }
-   ],
    "audio": {
     "musica": {
      "archivo": "s09-a4.mp3",
@@ -29309,21 +28735,7 @@
    "cambio": "de «se acaba la colonia» a «el sistema pasa a la república, y la plata sigue saliendo»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {
-    "cam00": 4.33,
-    "cam01": 7.57,
-    "cam02": 11.81,
-    "cam03": 14.39,
-    "cam04": 18.77,
-    "cam05": 25.37,
-    "cam06": 35.73,
-    "cam07": 48.28,
-    "cam08": 54.49,
-    "cam09": 61.95,
-    "cam10": 70.94,
-    "cam11": 76.51,
-    "cam12": 83.17
-   },
+   "beats": {},
    "intencion": "",
    "props": {
     "linea": {
@@ -30104,7 +29516,8 @@
       "x": 18960,
       "y": 349,
       "escala": 1.177,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: PEZUELA"
      },
      {
       "en": 7.57,
@@ -30112,7 +29525,8 @@
       "x": 18629,
       "y": 349,
       "escala": 1.177,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: CITA_PEZ, PEZUELA"
      },
      {
       "en": 11.81,
@@ -30120,7 +29534,8 @@
       "x": 18642,
       "y": 807,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: LASERNA, PEZUELA, CITA_PEZ"
      },
      {
       "en": 14.39,
@@ -30128,7 +29543,8 @@
       "x": 18642,
       "y": 863,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: GOLPE, CITA_PEZ, LASERNA"
      },
      {
       "en": 18.77,
@@ -30136,7 +29552,8 @@
       "x": 18405,
       "y": 867,
       "escala": 1.259,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: CREDITO, PAGARE, LASERNA"
      },
      {
       "en": 25.37,
@@ -30144,7 +29561,8 @@
       "x": 18317,
       "y": 938,
       "escala": 1.3,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: OFICIAL, CAUDILLO, HEREDAN"
      },
      {
       "en": 35.73,
@@ -30152,7 +29570,8 @@
       "x": 20190,
       "y": 864.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «LONDRES · 1826», que cobra vida (transición 1)"
      },
      {
       "en": 48.28,
@@ -30160,7 +29579,8 @@
       "x": 19905,
       "y": 837,
       "escala": 1.3,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_LONDRES, BONO"
      },
      {
       "en": 54.49,
@@ -30168,7 +29588,8 @@
       "x": 19410,
       "y": 460,
       "escala": 0.948,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: HERENCIA"
      },
      {
       "en": 61.95,
@@ -30176,7 +29597,8 @@
       "x": 19695,
       "y": 1484.0,
       "escala": 3.137,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "entra en la foto «LA MISMA PLAYA · 1825», que cobra vida (transición 1)"
      },
      {
       "en": 70.94,
@@ -30184,7 +29606,8 @@
       "x": 20218,
       "y": 1171,
       "escala": 0.772,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA2, SIGUE"
      },
      {
       "en": 76.51,
@@ -30192,7 +29615,8 @@
       "x": 20920,
       "y": 457,
       "escala": 0.952,
-      "peso": "pesado"
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: PROXIMO, SIGUE"
      },
      {
       "en": 83.17,
@@ -30200,7 +29624,8 @@
       "x": 20215,
       "y": 565,
       "escala": 0.8,
-      "peso": "solemne"
+      "peso": "solemne",
+      "motivo": "cola: el borde derecho del riel, vacío, donde sigue el Ep. 2; suena el tema del canal"
      }
     ],
     "cursor": {
@@ -32319,7 +31744,7 @@
         "y": 0.86,
         "ancho": 0.34,
         "rot": -10,
-        "en": null
+        "en": -1
        },
        {
         "src": "compartido/imagenes/expediente/utileria/cofre-joyas.png",
@@ -33439,73 +32864,6 @@
      }
     ]
    },
-   "camara": [
-    {
-     "beat": "cam00",
-     "movimiento": "encuadre a ×1.177",
-     "motivo": "va a lo que nombra la voz: PEZUELA"
-    },
-    {
-     "beat": "cam01",
-     "movimiento": "encuadre a ×1.177",
-     "motivo": "va a lo que nombra la voz: CITA_PEZ, PEZUELA"
-    },
-    {
-     "beat": "cam02",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: LASERNA, PEZUELA, CITA_PEZ"
-    },
-    {
-     "beat": "cam03",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: GOLPE, CITA_PEZ, LASERNA"
-    },
-    {
-     "beat": "cam04",
-     "movimiento": "encuadre a ×1.259",
-     "motivo": "va a lo que nombra la voz: CREDITO, PAGARE, LASERNA"
-    },
-    {
-     "beat": "cam05",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "va a lo que nombra la voz: OFICIAL, CAUDILLO, HEREDAN"
-    },
-    {
-     "beat": "cam06",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «LONDRES · 1826», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam07",
-     "movimiento": "encuadre a ×1.3",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_LONDRES, BONO"
-    },
-    {
-     "beat": "cam08",
-     "movimiento": "encuadre a ×0.948",
-     "motivo": "va a lo que nombra la voz: HERENCIA"
-    },
-    {
-     "beat": "cam09",
-     "movimiento": "encuadre a ×3.137",
-     "motivo": "entra en la foto «LA MISMA PLAYA · 1825», que cobra vida (transición 1)"
-    },
-    {
-     "beat": "cam10",
-     "movimiento": "encuadre a ×0.772",
-     "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA2, SIGUE"
-    },
-    {
-     "beat": "cam11",
-     "movimiento": "encuadre a ×0.952",
-     "motivo": "va a lo que nombra la voz: PROXIMO, SIGUE"
-    },
-    {
-     "beat": "cam12",
-     "movimiento": "encuadre a ×0.8",
-     "motivo": "cola: el borde derecho del riel, vacío, donde sigue el Ep. 2; suena el tema del canal"
-    }
-   ],
    "audio": {
     "musica": {
      "archivo": "s10-a4.mp3",

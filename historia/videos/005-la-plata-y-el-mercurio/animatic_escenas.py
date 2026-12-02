@@ -260,7 +260,7 @@ S.mascota(6, 2, "el cuervo va por un conito de piña y llega tarde: la lancha se
     {"en": fcon + 2.35, "x": cx, "y": cy, "pose": "ladeado"}, {"en": fcon + 3.3, "x": cx, "y": cy, "pose": "pico-abierto"}], alto=62, z=40, sale=lima - 0.2)
 S.pz("COMERCIANTES", "ficha", X0, PASO + 1650, Y3 - 60, 400, "los comerciantes de Lima", titulo="COMERCIANTES DE LIMA", texto="LOS QUE MÁS GANAN CON EL CONTRABANDO", sub="Q, P. 93", tam=27, bando="investigado", rot=1)
 S.pz("FAJO5", "recorte", X0, PASO + 1880, Y3 - 130, 110, tras="COMERCIANTES", desfase=0.3, src=EXP + "utileria/fajo-billetes.png", rot=14, z=70, cam=False)
-S.pz("PURO5", "recorte", X0, PASO + 1470, Y3 - 140, 50, tras="COMERCIANTES", desfase=0.45, src=EXP + "utileria/puro.png", rot=55, z=70, cam=False)
+S.pz("PURO5", "recorte", X0, PASO + 1470, Y3 - 140, 50, tras="COMERCIANTES", desfase=0.4, src=EXP + "utileria/puro.png", rot=55, z=70, cam=False)
 S.pz("CASILLAS", "ficha", X0, PASO + 1650, Y3 + 300, 440, "Así el rey perdía dos veces", titulo="EL LIBRO DEL REY", texto=["QUINTO REAL: —", "ALCABALA (IMPUESTO A LAS VENTAS): —"], sub="EL REY PIERDE DOS VECES · Q, P. 122", tam=28, filete="#b3261e", rot=-1)
 # mascota 7 (escalón 2): miran las casillas vacías; el cuervo devuelve su moneda de la ESC 0. No alcanza
 fdos = S.F("Así el rey perdía dos veces")
@@ -286,7 +286,7 @@ S.hito("h-veedores-1760", "En octubre de mil setecientos sesenta")
 S.pz("VEEDORES", "ficha", 1760, 60, YP, 420, "a los veedores", titulo="LOS VEEDORES DE LA MINA", texto=["CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO", "VEEDOR = ENCARGADO DE VIGILAR LA MINA"], sub="Q, P. 87 Y N. 64", tam=27,
      bando="investigado", segun="SEGÚN ULLOA", rot=-1)
 suel = A("soltó a los presos")
-S.pz("REJA", "recorte", 1760, 60, YP + 10, 440, tras="VEEDORES", desfase=0.45, src=rec(ESCN + "carcel/reja.png", RC + "legajo-secuestro.png"), z=40, desde=[0, -300], cam=False, sale=round(suel + 0.3, 2))
+S.pz("REJA", "recorte", 1760, 60, YP + 10, 440, tras="VEEDORES", desfase=0.4, src=rec(ESCN + "carcel/reja.png", RC + "legajo-secuestro.png"), z=40, desde=[0, -300], cam=False, sale=round(suel + 0.3, 2))
 S.fl("ULLOA2", "VEEDORES", "castigo", "PRESOS EN 1760", "metió presos", desfase=0.5, foco=14, tachaEn=round(suel + 0.5, 2))
 S.pz("PELIGRO", "tira", 1760, -20, YB + 40, 560, "de forma peligrosa", texto=["YERNO Y CONCUÑADO DE UN VEEDOR", "SACABAN MINERAL DEL ESTRIBO"], sub="SEGÚN ULLOA · Q, P. 86", tam=26)
 silueta(S, "AGUIRRE", "aguirre", 1760, 560, YP, "defensores con contactos", "AGUIRRE · CLÉRIGO", "investigado", segun="SEGÚN ULLOA", w=185, rot=2)
