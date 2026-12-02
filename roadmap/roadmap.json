@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -2362,6 +2362,37 @@
         "maquina": "contenedor"
       },
       "nota": "914,3 s (15:14,3) medidos con ffprobe en el MP4 a escala 0,5 (A2: 741,7 s). Voz: s00, s05 y s08 en una toma cada una, sin alertas REVISAR (74,8 s de pared). 121,5 s de respiros de montaje, intercalados en las tomas por el motor (voz_respiros). render_s es el último render completo (43 min 53 s de pared, con otro render en la misma máquina); hubo uno anterior de 2181 s. Sin aprobar por Gerson."
+    },
+    {
+      "id": "e1e-ep1-animatic-a4",
+      "fase": "e1",
+      "titulo": "Ep. 1 · La plata y el mercurio: animatic A4 sobre la línea de tiempo (dirección v2: riel arriba y de cuadro, corcho sin fin, anclas de voz comprobadas, dos bandos, ventanas de collage, 10 mascotas; tomas nuevas de s00, s02, s05, s06 y s10)",
+      "entregable": "historia/videos/005-la-plata-y-el-mercurio/animatic_construir.py + animatic_escenas.py + riel_lib.py + escenas.json + revision_A4_2026-12-01.md; historia/src/escenas/Riel/; historia/out/ep1-a4.mp4 y ep1-a4-vista.mp4 (fuera de git)",
+      "estado": "hecho",
+      "depende_de": [
+        "e1d-ep1-animatic-a3",
+        "lab-20-linea-de-tiempo"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-01",
+        "fin": "2026-12-02"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/revision_A4_2026-12-01.md",
+        "historia/videos/005-la-plata-y-el-mercurio/narracion_tiempos.json",
+        "historia/videos/005-la-plata-y-el-mercurio/voz_palabras.json",
+        "historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt",
+        "historia/videos/005-la-plata-y-el-mercurio/publicacion.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 1568,
+        "maquina": "contenedor"
+      },
+      "nota": "1033,15 s (17:13,2), 30 994 cuadros, medidos con ffprobe en el MP4 a escala 0,5 (A3: 914,3 s); −16,4 LUFS. render_s es el render completo, de pared (1,52 s por segundo de video); los cuadros de revisión no se cronometraron. 187 anclas de voz comprobadas; el constructor falla si algo entra antes (--probar-falla). Render técnico correcto y revisión visual del agente; sin ver por Gerson. Abierto: corte por coincidencia de forma, tres solapes de posición vistos en la hoja final y lo demás de la revisión, §6."
     },
     {
       "id": "lab-20-linea-de-tiempo",

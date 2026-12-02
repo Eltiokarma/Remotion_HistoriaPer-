@@ -234,7 +234,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
         </Capa>
         {p.mascotas.filter((m) => m.detras).map((m, i) => <Mascota key={`d${i}`} m={m} t={t} frame={frame} />)}
         {[...porZ.entries()].sort((a, b) => a[0] - b[0]).map(([zz, qs]) => (
-          <Capa key={zz} z={zz} filtro={zz <= 26 ? filtro : undefined} opacidad={zz > 26 && kFoco > 0 ? 1 - 0.55 * kFoco : undefined}>
+          <Capa key={zz} z={zz} filtro={zz <= 26 ? filtro : undefined} opacidad={zz > 26 && kFoco > 0 && qs.every((q) => q.tipo === 'recorte') ? 1 - 0.55 * kFoco : undefined}>
             {qs.map((q) => <Dibuja key={q.id} p={q} t={t} fps={fps} mesa={mesa} />)}
           </Capa>
         ))}

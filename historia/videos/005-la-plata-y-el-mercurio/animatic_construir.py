@@ -37,7 +37,7 @@ RESP = {
 }
 COLA = {"s00": 5.1, "s01": 9.0, "s02": 6.0, "s03": 2.0, "s04": 5.0, "s05": 5.6, "s06": 20.0, "s07": 6.0, "s08": 7.6, "s09": 5.6, "s10": 12.0}
 # escala por tramo (§17.2): px por año. `resto` vale para los años entre tramos.
-ESCALAS = {"t1": 40, "t2": 110, "t3": 110, "t4": 400, "t5": 150, "t6": 150, "resto": 20}
+ESCALAS = {"t1": 40, "t2": 110, "t3": 110, "t4": 400, "t5": 150, "t6": 150, "resto": 120}
 # rótulos cortos, franja y fila de cada hito (lo que `linea.json` deja a la puesta en cuadro). carril: arriba = franja cercana.
 RIEL = {
     "h-corregidor-1560": {"rotulo": "SE CREA EL CARGO · YA HAY QUEJAS", "barra": "CORREGIDOR", "fila": 1, "bando": "investigado", "carril": "arriba"},
@@ -61,7 +61,7 @@ RIEL = {
     "h-deja-peru-1764": {"rotulo": "ULLOA DEJA EL PERÚ"}, "h-alasta-preso": {"rotulo": "ALASTA, PRESO"},
     "h-areche-1777": {"rotulo": "ARECHE, VISITADOR", "barra": "ARECHE", "fila": 1, "bando": "denuncio"},
     "h-residencia-amat-1777": {"rotulo": "RESIDENCIA DE AMAT"}, "h-guirior-1780": {"rotulo": "GUIRIOR, RELEVADO", "carril": "abajo"},
-    "h-rebelion-1780": {"rotulo": "REBELIÓN DE TÚPAC AMARU II", "bando": "denuncio"}, "h-intendencias-1784": {"rotulo": "INTENDENCIAS · FIN DEL CORREGIDOR"},
+    "h-rebelion-1780": {"rotulo": "REBELIÓN DE TÚPAC AMARU II", "bando": "denuncio"}, "h-intendencias-1784": {"rotulo": "INTENDENCIAS"},
     "h-recaudacion-1785": {"barra": "LA RECAUDACIÓN CRECE · 1785-1795", "fila": 1}, "h-derrumbe-1786": {"rotulo": "SE DERRUMBA LA MINA"},
     "h-escobedo-1787": {"rotulo": "LLAMAN A MADRID A ESCOBEDO", "carril": "abajo"}, "h-minero-1791": {"rotulo": "DECLARA UN VIEJO MINERO"},
     "h-abolida-1812": {"rotulo": "SE ABOLIÓ LA VENTA DE CARGOS"}, "h-credito-1815": {"rotulo": "EL CRÉDITO PÚBLICO SIGUE"},
@@ -271,6 +271,9 @@ class Esc:
                 llegada = t["en"] + (0 if t.get("ventana") else t["dura"])
                 via = {"en": round(max(0.05, llegada - D), 2), "dura": D, "peso": "solemne", "viaje": 14 if dx > 0 else -14, "anticipa": 0.012, "ano": t["ano"],
                        "motivo": f"viaje por el riel de {round(prev['ano'] or 0)} a {round(t['ano'])}: el salto se recorre"}
+                if prev["escala"] > 1.6:     # sale de una foto: primero sube a la cinta, después viaja
+                    out.append({"en": round(max(0.05, via["en"] - 0.9), 2), "dura": 0.9, "x": prev["x"], "y": 540 / 0.8 - 110, "escala": 0.8, "peso": "pesado", "ano": prev["ano"],
+                                "motivo": "sale de la foto y sube a la cinta antes de viajar"})
                 if t.get("ventana"):
                     via.update({"x": t["x"], "y": 540 / 0.8 - 110, "escala": 0.8})
                     out.append(via)
@@ -389,7 +392,7 @@ def adentro(vid):
 
 
 FOTO = {"origen": 2048}
-YP, YV, WV = 600, 880, 640   # fila de retratos y fichas; fila de ventanas y su ancho
+YP, YV, WV = 630, 900, 640   # fila de retratos y fichas; fila de ventanas y su ancho
 exec((AQUI / "animatic_escenas.py").read_text(encoding="utf-8"))
 
 # ───────── el video ─────────

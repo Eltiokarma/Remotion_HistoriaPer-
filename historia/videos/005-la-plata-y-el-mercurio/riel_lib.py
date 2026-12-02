@@ -43,6 +43,8 @@ class Episodio:
         self.linea["px_por_ano"] = escalas["resto"]
         for h in self.linea["hitos"]:
             h.update(riel.get(h["id"], {}))
+            if len(h["fuente"]) > 34:      # en la etiqueta va la página; la cita completa queda en linea.json
+                h["fuente"] = h["fuente"].split(" (")[0].split(". ")[0].split(";")[0][:40]
             for k in ("escena", "tramo", "nota"):
                 h.pop(k, None)
         self.linea = {k: self.linea[k] for k in ("desde", "hasta", "px_por_ano", "tramos", "hitos")}

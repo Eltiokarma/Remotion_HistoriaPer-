@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-02**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-12-01**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **56** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **57** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -92,6 +92,7 @@ gantt
   Prólogo P7 los dos porcentajes del gancho con su base y el agua de Braudel a tres velocidades :done, pprologop7ganchobraudel, 2026-12-01, 1d
   Ep. 1 · La plata y el mercurio revisión A2 (ficha de Quiroz, ficha del giro, re-promesa con toma nueva de s01, cola de 12 s con el tema, [VERIFICAR] de 18 a 1) :done, e1cep1revisiona2, 2026-12-01, 1d
   Ep. 1 · La plata y el mercurio animatic A3, se abre el expediente (corcho en la Mesa, salidas y vueltas, 4 actas, 47 flechas, mascotas por §16 tomas nuevas de s00, s05 y s08 respiros dentro de una toma) :done, e1dep1animatica3, 2026-12-01, 1d
+  Ep. 1 · La plata y el mercurio animatic A4 sobre la línea de tiempo (dirección v2 riel arriba y de cuadro, corcho sin fin, anclas de voz comprobadas, dos bandos, ventanas de collage, 10 mascotas tomas nuevas de s00, s02, s05, s06 y s10) :done, e1eep1animatica4, 2026-12-01, 2d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -503,6 +504,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 2632 s en contenedor · tokens ¿?
   - Nota: 914,3 s (15:14,3) medidos con ffprobe en el MP4 a escala 0,5 (A2: 741,7 s). Voz: s00, s05 y s08 en una toma cada una, sin alertas REVISAR (74,8 s de pared). 121,5 s de respiros de montaje, intercalados en las tomas por el motor (voz_respiros). render_s es el último render completo (43 min 53 s de pared, con otro render en la misma máquina); hubo uno anterior de 2181 s. Sin aprobar por Gerson.
   - Evidencia: [005-la-plata-y-el-mercurio/revision_A3_2026-12-01.md](historia/videos/005-la-plata-y-el-mercurio/revision_A3_2026-12-01.md) · [005-la-plata-y-el-mercurio/narracion_tiempos.json](historia/videos/005-la-plata-y-el-mercurio/narracion_tiempos.json) · [005-la-plata-y-el-mercurio/subtitulos.es.srt](historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt) · [005-la-plata-y-el-mercurio/publicacion.md](historia/videos/005-la-plata-y-el-mercurio/publicacion.md) · [005-la-plata-y-el-mercurio/recursos_A3.md](historia/videos/005-la-plata-y-el-mercurio/recursos_A3.md)
+- [x] **Ep. 1 · La plata y el mercurio: animatic A4 sobre la línea de tiempo (dirección v2: riel arriba y de cuadro, corcho sin fin, anclas de voz comprobadas, dos bandos, ventanas de collage, 10 mascotas; tomas nuevas de s00, s02, s05, s06 y s10)** `e1e-ep1-animatic-a4` — ✅ hecho
+  - Entregable: historia/videos/005-la-plata-y-el-mercurio/animatic_construir.py + animatic_escenas.py + riel_lib.py + escenas.json + revision_A4_2026-12-01.md; historia/src/escenas/Riel/; historia/out/ep1-a4.mp4 y ep1-a4-vista.mp4 (fuera de git)
+  - Depende de: `e1d-ep1-animatic-a3`, `lab-20-linea-de-tiempo`
+  - Prevista: — · Real: 2026-12-01 → 2026-12-02
+  - Tiempo: H ¿? · A ¿? · R 1568 s en contenedor · tokens ¿?
+  - Nota: 1033,15 s (17:13,2), 30 994 cuadros, medidos con ffprobe en el MP4 a escala 0,5 (A3: 914,3 s); −16,4 LUFS. render_s es el render completo, de pared (1,52 s por segundo de video); los cuadros de revisión no se cronometraron. 187 anclas de voz comprobadas; el constructor falla si algo entra antes (--probar-falla). Render técnico correcto y revisión visual del agente; sin ver por Gerson. Abierto: corte por coincidencia de forma, tres solapes de posición vistos en la hoja final y lo demás de la revisión, §6.
+  - Evidencia: [005-la-plata-y-el-mercurio/revision_A4_2026-12-01.md](historia/videos/005-la-plata-y-el-mercurio/revision_A4_2026-12-01.md) · [005-la-plata-y-el-mercurio/narracion_tiempos.json](historia/videos/005-la-plata-y-el-mercurio/narracion_tiempos.json) · [005-la-plata-y-el-mercurio/voz_palabras.json](historia/videos/005-la-plata-y-el-mercurio/voz_palabras.json) · [005-la-plata-y-el-mercurio/subtitulos.es.srt](historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt) · [005-la-plata-y-el-mercurio/publicacion.md](historia/videos/005-la-plata-y-el-mercurio/publicacion.md)
 
 ### Episodio 0·3 · La deuda defraudada
 
