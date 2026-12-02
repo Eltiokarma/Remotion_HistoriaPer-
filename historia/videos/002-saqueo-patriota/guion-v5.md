@@ -9,6 +9,8 @@
 **Estado:** versión 5 del 1 de diciembre de 2026 (paso 2c de `../DIRECCION_EXPEDIENTE.md` §18), sobre `guion-v4.md` y el informe del A2 (`revision_A2_2026-12-01.md`). **Es un manuscrito para que Gerson lo lea**: no se generó voz ni imagen. Qué cambió y por qué, la fe del escribano, las dudas y los `[VERIFICAR]`: `revision_manuscrito_v5.md`. Datos que acompañan a este guion, en esta misma carpeta: `linea.json` (la línea de tiempo: tramos, hitos, anclas), `planos_v5.md` (planos, transiciones, cámara y recursos), `tomas_v5.md` (qué voz se conserva y cuál se regraba) y `pendientes_reparto_v5.md` (lo que se le pide al reparto).
 **Excepciones declaradas:** `pregunta-tardia` (la pregunta central suena hacia los 0:37; el bucle se abre en los primeros 10 s: un país en guerra que firma un préstamo). Respiros largos dentro de la voz: manda `DIRECCION_EXPEDIENTE.md` §12 y §17.8.
 
+**Recortes del A3 (2 de diciembre de 2026).** Se aplicaron los seis recortes que señaló la fe del escribano (`revision_manuscrito_v5_fe.md`, §6): pausas de acta y de vista de tramo a 4–4,5 s (se conservan los 6 s del muelle y los 5 s del arco de Quirós), fuera la frase de Sucre (ESC 3), el párrafo de Vizcarra (ESC 8), «Lo llamaron un mal mayor…» y «Los contratos de los comisionados se criticaron después…» (ESC 9) y «La de adentro venía de lejos.» (ESC 1). Los sellos de la ESC 9 van en orden de años (D4): Kinder (1826), La Fuente (1831 y 1843), los comisionados (1849, sin voz, en el respiro que sigue a «llegó a ministro de Hacienda») y La Mar al final, como excepción. Las menciones a Sucre, a Vizcarra y a esas frases en los bloques «Imagen» de abajo quedan sin efecto. Medido en el A3: `revision_A3_2026-12-02.md`.
+
 ## Cómo se lee este guion
 
 - `[PAUSA n s]` va a la voz. `[SILENCIO 2s]` quita también la música (una sola vez, ESC 3).
@@ -177,11 +179,11 @@ Y una guerra hay que pagarla.<!-- NUEVA --> [PAUSA 0,4s] La caja del Estado, el 
 
 De ahí salen las dos deudas de esta historia.<!-- NUEVA --> [PAUSA 0,5s] La deuda de adentro es la que un país tiene con su propia gente.<!-- CAMBIA --> [PAUSA 0,5s] La de afuera es la que tiene con acreedores extranjeros, como el préstamo de Londres.<!-- CAMBIA --> [PAUSA 1s]
 
-La de adentro venía de lejos.<!-- NUEVA --> [PAUSA 0,4s] En el episodio anterior vimos el crédito público de la colonia: los préstamos con interés que la élite le hacía al tesoro del rey. [PAUSA 0,6s] Según Quiroz, el Perú independiente heredó más de catorce millones de pesos de deuda colonial, y aclara que era legítima: se debía de verdad. [PAUSA 1s]
+En el episodio anterior vimos el crédito público de la colonia: los préstamos con interés que la élite le hacía al tesoro del rey. [PAUSA 0,6s] Según Quiroz, el Perú independiente heredó más de catorce millones de pesos de deuda colonial, y aclara que era legítima: se debía de verdad. [PAUSA 1s]
 
 Los primeros años de la república sumaron otros reclamos sin pagar, por unos siete millones de pesos más. [PAUSA 2s]<!-- AIRE: los cuatro reclamos se leen -->
 
-Entonces, el país nació con dos deudas. [PAUSA 0,4s] La de adentro venía de la colonia y de la guerra; la de afuera empezaba en Londres. [PAUSA 1s] Vamos a seguirlas año por año, hasta mil ochocientos cuarenta y nueve.<!-- NUEVA --> [PAUSA 0,4s] En cada caso vamos a anotar quién se llevó qué, y qué le pasó.<!-- NUEVA --> [PAUSA 5s]<!-- AIRE: el riel entero, de 1777 a 1850, vacío hacia la derecha; M2, el cuervo y la galleta -->
+Entonces, el país nació con dos deudas. [PAUSA 0,4s] La de adentro venía de la colonia y de la guerra; la de afuera empezaba en Londres. [PAUSA 1s] Vamos a seguirlas año por año, hasta mil ochocientos cuarenta y nueve.<!-- NUEVA --> [PAUSA 0,4s] En cada caso vamos a anotar quién se llevó qué, y qué le pasó. [PAUSA 4s]<!-- AIRE: el riel entero, de 1777 a 1850, vacío hacia la derecha; M2, el cuervo y la galleta -->
 
 **Línea:**
 | Pieza | Entra con (ancla exacta de la voz) | En el riel | Carril | Bando | Fuente |
@@ -225,7 +227,7 @@ Entonces, el país nació con dos deudas. [PAUSA 0,4s] La de adentro venía de l
 **VO:**
 Con una guerra que pagar y sin dinero, los jefes de la independencia tomaron lo que había. [PAUSA 0,5s] Según Quiroz, abusaron de la expropiación en nombre de la causa patriota. [PAUSA 1s]
 
-Entre mil ochocientos veintiuno y mil ochocientos veintidós, San Martín y su ministro Bernardo Monteagudo expropiaron a la élite comercial de Lima. [PAUSA 0,6s] Algunos peruanos indignados protestaron. [PAUSA 0,3s] Según ellos, Monteagudo mandaba sacar los tesoros de las iglesias, no para salvar a la patria sino para pagar espías y obras inútiles. [PAUSA 0,8s] En mil ochocientos veintidós lo expulsaron de Lima. [PAUSA 6s]<!-- AIRE: acta de Monteagudo y su sello -->
+Entre mil ochocientos veintiuno y mil ochocientos veintidós, San Martín y su ministro Bernardo Monteagudo expropiaron a la élite comercial de Lima. [PAUSA 0,6s] Algunos peruanos indignados protestaron. [PAUSA 0,3s] Según ellos, Monteagudo mandaba sacar los tesoros de las iglesias, no para salvar a la patria sino para pagar espías y obras inútiles. [PAUSA 0,8s] En mil ochocientos veintidós lo expulsaron de Lima. [PAUSA 4,5s]<!-- AIRE: acta de Monteagudo y su sello -->
 
 El método tenía nombre: secuestro.<!-- NUEVA --> [PAUSA 0,5s] El Estado se quedaba con las haciendas y las casas de los realistas, los españoles y criollos fieles al rey.<!-- CAMBIA --> [PAUSA 0,6s] Se valoraron en unos dos millones de pesos.<!-- CAMBIA --> [PAUSA 3s]<!-- AIRE: cinco haciendas distintas, una por una, reciben su lacre -->
 
@@ -233,7 +235,7 @@ La idea era venderlas para llenar la caja.<!-- NUEVA --> [PAUSA 0,4s] Pero con l
 
 La cuenta queda así: el dueño perdió su hacienda, el Estado no cobró casi nada, y la tierra terminó en manos de un oficial.<!-- NUEVA --> [PAUSA 3s]<!-- AIRE: los tres pasos del secuestro, quietos -->
 
-En el episodio anterior, el premio era lo que se llevaba el virrey. [PAUSA 0,5s] Ahora el premio era una hacienda. [PAUSA 0,8s] Entre los oficiales premiados estuvo José Rufino Echenique. [PAUSA 2,5s]
+En el episodio anterior, el premio era lo que se llevaba el virrey. [PAUSA 0,5s] Ahora el premio era una hacienda. [PAUSA 0,8s] Entre los oficiales premiados estuvo José Rufino Echenique. [PAUSA 2s]
 
 Tampoco se salvó la plata que el gobierno de San Martín había juntado.<!-- NUEVA --> [PAUSA 0,4s] Se la llevó el almirante Thomas Cochrane, el jefe de la flota chilena de la expedición.<!-- NUEVA --> [PAUSA 0,4s] No le habían pagado, y se cobró por su cuenta.<!-- NUEVA --> [PAUSA 3s]<!-- AIRE: la fragata se va con las barras; la marca del riel queda vacía -->
 
@@ -282,15 +284,13 @@ Quiroz le puso un nombre a todo esto. [PAUSA 1s] Saqueo patriota. [PAUSA 2,5s]
 **VO:**
 En mayo de mil ochocientos veinticuatro, el cónsul de Estados Unidos llamó invasores a los que vinieron a proclamar la libertad y la independencia. [PAUSA 3s]<!-- AIRE: los adjetivos de Tudor -->
 
-Para entonces mandaba Simón Bolívar.<!-- NUEVA --> [PAUSA 0,4s] San Martín ya se había ido del Perú, y Bolívar llegó para la campaña final: la que venció al ejército del rey.<!-- CAMBIA --> [PAUSA 0,6s] Siguió el mismo camino.<!-- CAMBIA --> [PAUSA 0,5s] Confiscó los bienes de los que se habían refugiado en la fortaleza del Callao, el último bastión realista. [PAUSA 0,5s] Y ordenó tomar los adornos de plata de las iglesias para mantener al ejército. [PAUSA 0,8s] En mil ochocientos veintiséis, con el Estado en extrema penuria y endeudado, el Congreso lo recompensó con más de un millón de pesos. [PAUSA 6s]<!-- AIRE: acta de Bolívar y su sello -->
-
-Para Quiroz, Bolívar y su mariscal Sucre formaron a la primera generación de caudillos andinos en financiar al ejército con abusos. [PAUSA 2,5s]
+Para entonces mandaba Simón Bolívar.<!-- NUEVA --> [PAUSA 0,4s] San Martín ya se había ido del Perú, y Bolívar llegó para la campaña final: la que venció al ejército del rey.<!-- CAMBIA --> [PAUSA 0,6s] Siguió el mismo camino.<!-- CAMBIA --> [PAUSA 0,5s] Confiscó los bienes de los que se habían refugiado en la fortaleza del Callao, el último bastión realista. [PAUSA 0,5s] Y ordenó tomar los adornos de plata de las iglesias para mantener al ejército. [PAUSA 0,8s] En mil ochocientos veintiséis, con el Estado en extrema penuria y endeudado, el Congreso lo recompensó con más de un millón de pesos. [PAUSA 4,5s]<!-- AIRE: acta de Bolívar y su sello -->
 
 Falta ver qué pasó con los que perdieron algo.<!-- NUEVA --> [PAUSA 0,5s] Al dueño de una casa secuestrada, o al comerciante obligado a prestar, le quedaba un reclamo contra el Estado.<!-- NUEVA --> [PAUSA 0,5s] A veces le daban un billete del gobierno: un papel que prometía pagar después.<!-- NUEVA --> [PAUSA 0,6s] El Estado no pagaba, y emitía más billetes sin respaldo.<!-- CAMBIA --> [PAUSA 0,5s] Así perdió el crédito en su propio país: ya nadie quería prestarle.<!-- CAMBIA --> [PAUSA 2s]<!-- AIRE: el billete pierde color; la pila de adentro crece -->
 
 Quiroz ve ahí el primer ejemplo de una costumbre: tapar el saqueo con más deuda pública. [PAUSA 0,6s] Esa deuda la terminaría pagando la gente común, y más cara. [SILENCIO 2s]
 
-Entonces, lo que se tomó en nombre de la patria no desapareció: se volvió deuda. [PAUSA 5s]<!-- AIRE: vista del tramo 1820–1826, carril de adentro -->
+Entonces, lo que se tomó en nombre de la patria no desapareció: se volvió deuda. [PAUSA 4s]<!-- AIRE: vista del tramo 1820–1826, carril de adentro -->
 
 **Línea:**
 | Pieza | Entra con (ancla exacta de la voz) | En el riel | Carril | Bando | Fuente |
@@ -300,7 +300,6 @@ Entonces, lo que se tomó en nombre de la patria no desapareció: se volvió deu
 | `real-felipe`, `flecha-despojo-confisca-en-el-callao` | «la fortaleza del Callao, el último bastión realista» | 1824 → 1825 | adentro | — | Q, p. 133 |
 | `caliz-candelero`, `flecha-despojo-plata-de-las-iglesias` | «los adornos de plata de las iglesias» | 1824 → 1825 [VERIFICAR] | adentro | — | Q, p. 134 |
 | `congreso`, `flecha-dinero-1-millon`, `acta-bolivar`, `sello-recompensado-1826` | «el Congreso lo recompensó con más de un millón de pesos» | 1826 | adentro | investigado | Q, p. 133 |
-| `sucre`, `flecha-negocio-su-fiel-mariscal`, `hilo-crudo-la-serna` | «Bolívar y su mariscal Sucre» | 1824 → 1826 [VERIFICAR] | adentro | investigado | Q, pp. 134 y 127 |
 | `papeles-reclamo`, `recibo-prestamo-forzoso` | «le quedaba un reclamo contra el Estado» | 1821 → 1845 | adentro | — | Q, pp. 135 y 169; V, p. 20 |
 | `billete-del-gobierno` | «un billete del gobierno» | 1821 → 1845 | adentro | — | Q, pp. 135 y 169 |
 | `cascada-de-billetes`, `tira-sin-respaldo` | «emitía más billetes sin respaldo» | 1821 → 1845 | adentro | — | Q, p. 135 |
@@ -455,7 +454,7 @@ Un comerciante alemán, Heinrich Witt, lo dejó escrito en su diario. [PAUSA 0,5
 
 En tierra, el contrabando tenía protectores. [PAUSA 0,5s] El prefecto era la autoridad del gobierno en su departamento.<!-- NUEVA --> [PAUSA 0,5s] Según un diplomático francés, como prefecto de Arequipa, La Fuente protegía el contrabando y desvió fondos públicos hasta juntar al menos doscientos mil pesos. [PAUSA 0,6s] Era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos. [PAUSA 4s]<!-- AIRE: el marco de La Fuente completa su mitad almagre; cadena, lentes y reloj -->
 
-Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar, protegida por las autoridades que debían detenerla. [PAUSA 5s]<!-- AIRE: la ley de la pena de muerte, «rara vez» -->
+Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar, protegida por las autoridades que debían detenerla. [PAUSA 4s]<!-- AIRE: la ley de la pena de muerte, «rara vez» -->
 
 **Línea:**
 | Pieza | Entra con (ancla exacta de la voz) | En el riel | Carril | Bando | Fuente |
@@ -515,7 +514,7 @@ Según un diplomático de Estados Unidos, en Inglaterra el guano dejaba una gana
 
 Según Quiroz, fuentes independientes dan fe de sobornos a las más altas autoridades para conseguir estos contratos. [PAUSA 0,6s] El general Francisco de Vidal recordó en sus memorias el dinero que le ofrecía un agente de esa sociedad. [PAUSA 0,4s] Si lo hubiera aceptado, escribió, se habría convertido en el mayor millonario de la república. [PAUSA 2s]
 
-Entonces, el Perú por fin tenía con qué pagar, y el primer contrato fue a parar a un antiguo socio del banquero de los préstamos. [PAUSA 6s]<!-- AIRE: acta de Quirós y su sello -->
+Entonces, el Perú por fin tenía con qué pagar, y el primer contrato fue a parar a un antiguo socio del banquero de los préstamos. [PAUSA 4,5s]<!-- AIRE: acta de Quirós y su sello -->
 
 **Línea:**
 | Pieza | Entra con (ancla exacta de la voz) | En el riel | Carril | Bando | Fuente |
@@ -573,9 +572,7 @@ El que vendía el guano llevaba las cuentas, y además era el prestamista de su 
 
 Un diplomático de Estados Unidos contó cómo fue uno de esos préstamos.<!-- CAMBIA --> [PAUSA 0,4s] El gobierno aceptó que una cuarta parte de lo que dejaba su guano se le pagara con sus propios papeles de deuda.<!-- CAMBIA --> [PAUSA 0,5s] Esos papeles valían en la calle alrededor de la quinta parte de lo que decían.<!-- CAMBIA --> [PAUSA 0,6s] Es decir: de cada cien pesos de guano, veinticinco se le pagaban al Estado con papel que valía unos cinco.<!-- NUEVA --> [PAUSA 4s]<!-- AIRE: la barra de cien: 75 en moneda, 25 en papel que se encoge a 5; M8, el cuervo y su papel -->
 
-En los años cuarenta, según la investigadora Catalina Vizcarra, el guano le dejó al Estado unos cinco millones y medio de pesos. [PAUSA 0,4s] La mayor parte llegó como adelantos. [PAUSA 1,2s]
-
-Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que le prestaba al Estado. [PAUSA 5s]<!-- AIRE: vista del tramo 1840–1848 -->
+Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que le prestaba al Estado. [PAUSA 4s]<!-- AIRE: vista del tramo 1840–1848 -->
 
 **Línea:**
 | Pieza | Entra con (ancla exacta de la voz) | En el riel | Carril | Bando | Fuente |
@@ -591,7 +588,6 @@ Entonces, el guano se gastaba antes de venderse, y el que lo vendía era tambié
 | `clay`, `carta-de-clay` | «Un diplomático de Estados Unidos contó cómo fue uno de esos préstamos» | 1848-01-11 | adentro | — | Q, p. 167, n. 105 |
 | `barra-100-pesos-de-guano` | «una cuarta parte de lo que dejaba su guano» | 1848-01-11 | adentro | — | Q, p. 167, n. 105 |
 | `papeles-de-deuda`, `barra-25-a-5` | «alrededor de la quinta parte de lo que decían» | 1848-01-11 | adentro | — | Q, p. 167, n. 105 |
-| `ficha-vizcarra`, `cifra-5-5-millones` | «unos cinco millones y medio de pesos» | 1840 → 1849 [VERIFICAR] | adentro | — | V, p. 23 |
 
 **Imagen y aire:**
 - **El esquema del consignatario** (el mecanismo de la escena), en la pizarra, que acumula: `ESTADO (DUEÑO)` → `CONSIGNATARIO` → `COMPRADORES EN EL EXTRANJERO`. Con «cobraba una comisión y le cargaba al Estado los gastos», del consignatario salen dos papeles hacia el Estado: `COMISIÓN` y `GASTOS A CUENTA DEL ESTADO`. Con «adelantos», la flecha de vuelta por debajo: `ADELANTO = PRÉSTAMO A CUENTA DEL GUANO QUE AÚN NO SE VENDE`. **2 s sin voz** con el esquema completo.
@@ -622,19 +618,17 @@ Para que Londres volviera a prestar, había que arreglar la deuda vieja. [PAUSA 
 
 El arreglo fue un canje: los bonos viejos, que ya nadie pagaba, se cambiaron por bonos nuevos.<!-- NUEVA --> [PAUSA 0,5s] A los intereses que el Perú no había pagado en más de veinte años también se les dio su bono.<!-- NUEVA --> [PAUSA 0,6s] Así, la deuda reconocida llegó a unos tres millones seiscientas mil libras: casi el doble de lo prestado.<!-- CAMBIA --> [PAUSA 0,8s] Y para pagarla se comprometió la mitad de lo que dejara el guano vendido en Gran Bretaña.<!-- CAMBIA --> [PAUSA 3s]<!-- AIRE: las dos capas de bonos; la flecha de la mitad del guano cruza el riel -->
 
-Los comisionados tenían que elegir una casa de Londres que hiciera el canje.<!-- NUEVA --> [PAUSA 0,5s] Primero fueron a la casa Gibbs, y le pidieron para ellos una comisión de medio por ciento de todo el arreglo.<!-- NUEVA --> [PAUSA 0,6s] Gibbs, según Quiroz, solo habría aceptado pagarla si quedaba justificada ante el gobierno peruano.<!-- NUEVA --> [PAUSA 1s] Terminaron eligiendo a otra casa, que Quiroz llama de dudoso prestigio.<!-- CAMBIA --> [PAUSA 0,5s] Ese contrato incluía un premio no revelado para ellos. [PAUSA 0,6s] Además recibieron su comisión en bonos nuevos, y según Quiroz más que duplicaron esa ganancia en poco tiempo. [PAUSA 6s]<!-- AIRE: cadena y lentes; M9; el acta de los comisionados -->
+Los comisionados tenían que elegir una casa de Londres que hiciera el canje.<!-- NUEVA --> [PAUSA 0,5s] Primero fueron a la casa Gibbs, y le pidieron para ellos una comisión de medio por ciento de todo el arreglo.<!-- NUEVA --> [PAUSA 0,6s] Gibbs, según Quiroz, solo habría aceptado pagarla si quedaba justificada ante el gobierno peruano.<!-- NUEVA --> [PAUSA 1s] Terminaron eligiendo a otra casa, que Quiroz llama de dudoso prestigio.<!-- CAMBIA --> [PAUSA 0,5s] Ese contrato incluía un premio no revelado para ellos. [PAUSA 0,6s] Además recibieron su comisión en bonos nuevos, y según Quiroz más que duplicaron esa ganancia en poco tiempo. [PAUSA 4,5s]<!-- AIRE: cadena y lentes; M9; el acta de los comisionados -->
 
 Falta la cuenta que sacó Alfonso Quiroz: lo que costó la corrupción, comparado con lo que gastaba el Estado. [PAUSA 0,6s] Al final de la colonia, ese costo equivalía a unos cuatro de cada diez pesos del gasto. [PAUSA 0,6s] En la independencia temprana, por cada diez pesos que gastaba el Estado, equivalía a casi catorce. [PAUSA 1s] Pasa de diez porque Quiroz cuenta también costos indirectos: el contrabando y la inversión que no llegó. [PAUSA 3s]<!-- AIRE: las dos barras sobre el riel, 1810–1820 y 1821–1829 -->
 
-Queda la última pregunta: ¿alguien pagó por todo lo anterior? [PAUSA 1,5s]<!-- AIRE: la cámara baja de la barra 1821–1829 al acta de Kinder, en 1826 --> Contra Kinder, los diplomáticos peruanos vieron un solo remedio: un juicio en Inglaterra. [PAUSA 0,4s] Lo llamaron un mal mayor, porque allí los pleitos eran lentos y muy caros. [PAUSA 2s]
+Queda la última pregunta: ¿alguien pagó por todo lo anterior? [PAUSA 1,5s]<!-- AIRE: la cámara baja de la barra 1821–1829 al acta de Kinder, en 1826 --> Contra Kinder, los diplomáticos peruanos vieron un solo remedio: un juicio en Inglaterra. [PAUSA 2s]
 
-Los contratos de los comisionados se criticaron después, por la sospecha de que ellos mismos se habían beneficiado con el canje. [PAUSA 2s]
-
-A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, acusado de conspiración y de peculado. [PAUSA 0,3s] Peculado es robar los fondos públicos que uno tiene a su cargo. [PAUSA 0,5s] Años después volvió al gobierno, y llegó a ministro de Hacienda. [PAUSA 5s]<!-- AIRE: el segundo sello; M10 -->
+A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, acusado de conspiración y de peculado. [PAUSA 0,3s] Peculado es robar los fondos públicos que uno tiene a su cargo. [PAUSA 0,5s] Años después volvió al gobierno, y llegó a ministro de Hacienda. [PAUSA 6s]<!-- AIRE: el segundo sello de La Fuente; M10; sin voz, la cámara sigue por el riel hasta 1849 y cae el sello de los comisionados (orden de años: 1826, 1831, 1843, 1849) -->
 
 Hubo una excepción. [PAUSA 0,4s] José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron. [PAUSA 4s]<!-- AIRE: el acta corta de La Mar, en añil; la coda del gato, si Gerson la aprueba -->
 
-Londres quedó arreglado. [PAUSA 0,5s] Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria. [PAUSA 0,5s] Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados. [PAUSA 0,8s] Eran reclamos que casi no valían nada.<!-- NUEVA --> [PAUSA 0,6s] En marzo de mil ochocientos cincuenta, una ley abrió el camino para pagarlos.<!-- NUEVA --> [PAUSA 6s]<!-- AIRE: el riel completo, de 1777 a 1850; es también el corte de la toma -->
+Londres quedó arreglado. [PAUSA 0,5s] Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria. [PAUSA 0,5s] Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados. [PAUSA 0,8s] Eran reclamos que casi no valían nada.<!-- NUEVA --> [PAUSA 0,6s] En marzo de mil ochocientos cincuenta, una ley abrió el camino para pagarlos. [PAUSA 5s]<!-- AIRE: el riel completo, de 1777 a 1850; es también el corte de la toma -->
 
 Próximo episodio: La deuda defraudada.
 
@@ -657,7 +651,7 @@ Próximo episodio: La deuda defraudada.
 | `barra-139` | «equivalía a casi catorce» | 1821 → 1829 | adentro | — | Q, p. 551, cuadro A.7 |
 | `rotulo-costos-indirectos` | «el contrabando y la inversión que no llegó» | 1821 → 1829 | adentro | — | Q, pp. 545-546 |
 | `flecha-denuncia-no-devuelve-los-bonos`, `flecha-castigo-tachada-no-lo-llevan-a-juicio`, `sello-kinder-sin-pena-registrada` | «un juicio en Inglaterra» | 1826-05-15 | afuera | investigado | Q, p. 140, n. 30 |
-| `sello-comisionados-sin-pena-registrada` | «por la sospecha de que ellos mismos se habían beneficiado con el canje» | 1849 | afuera | investigado | Q, p. 179 |
+| `sello-comisionados-sin-pena-registrada` | «llegó a ministro de Hacienda» (sin voz propia: cae en el respiro, al llegar la cámara a 1849; va después de los dos sellos de La Fuente) | 1849 | afuera | investigado | Q, p. 179 |
 | `sello-destituido-1831`, `flecha-castigo-destituido-1831` | «lo sacaron de la vicepresidencia» | 1831-04 | adentro | las dos cosas | Q, p. 153 |
 | `tira-peculado` | «Peculado es robar los fondos públicos que uno tiene a su cargo» | 1831-04 | adentro | — | DLE, s. v. *peculado* |
 | `sello-ministro-de-hacienda-1843` | «llegó a ministro de Hacienda» | 1843 | adentro | las dos cosas | Q, p. 158 |

@@ -51,11 +51,12 @@ const camaraEn = (t: number, p: P): Camara => {
 
 const Cabecera: React.FC<{ bando: Pz['bando']; segun?: string; tam: number }> = ({ bando, segun, tam }) => {
   if (!bando && !segun) return null;
-  const b = bando && bando !== 'doble' ? BANDOS[bando] : null;
+  const b = bando && bando !== 'doble' ? BANDOS[bando === 'acusado' ? 'investigado' : bando] : null;
+  const rayado = bando === 'acusado' ? `repeating-linear-gradient(135deg, ${BANDOS.investigado.color} 0px, ${BANDOS.investigado.color} 9px, #a2543e 9px, #a2543e 14px)` : undefined;
   return (
-    <div style={{ background: b ? b.color : '#8a7a62', color: '#f6f0e2', fontFamily: fuente.maquina, fontSize: tam * 0.6, lineHeight: 1.15, letterSpacing: '0.1em', padding: `${tam * 0.2}px ${tam * 0.45}px ${tam * 0.14}px`,
+    <div style={{ background: rayado ?? (b ? b.color : '#8a7a62'), color: '#f6f0e2', fontFamily: fuente.maquina, fontSize: tam * 0.6, lineHeight: 1.15, letterSpacing: '0.1em', padding: `${tam * 0.2}px ${tam * 0.45}px ${tam * 0.14}px`,
       borderRadius: b?.forma === 'redonda' ? `${tam * 0.4}px ${tam * 0.4}px 0 0` : 0, clipPath: b?.forma === 'cortada' ? `polygon(${tam * 0.5}px 0, 100% 0, 100% 100%, 0 100%, 0 ${tam * 0.5}px)` : undefined }}>
-      {b ? b.palabra : 'SIN BANDO'}{segun ? ` · ${segun}` : ''}
+      {bando === 'acusado' ? 'ACUSADO' : b ? b.palabra : 'SIN BANDO'}{segun ? ` · ${segun}` : ''}
     </div>
   );
 };
@@ -90,7 +91,7 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
   let cuerpo: ReactNode = null;
   if (p.tipo === 'foto') {
     cuerpo = (
-      <MarcoBando bando={p.bando} ancho={p.ancho} tam={Math.max(20, p.ancho * 0.1)}>
+      <MarcoBando bando={p.bando} ancho={p.ancho} tam={Math.max(20, p.ancho * 0.1)} falta={p.completa === undefined ? 0 : 1 - tramo(t, p.completa, 0.9, 'pesado')}>
         <FotoExpediente src={p.src} origen={[p.origen, p.origen]} recorte={p.recorte ?? { cx: 0.5, cy: 0.42, ancho: 0.5 }} ancho={p.ancho} aspecto={p.aspecto} pie={p.pie}>
           {p.exagera ? <Exageracion t={t} en={p.exagera.en} nivel={p.exagera.nivel} lentes={p.exagera.lentes} padre={p.ancho} ojos={[0.5, 0.36]} cuello={[0.5, 0.2]} /> : null}
           {p.utileria ? <Utileria t={t} en={p.utileria.en} paso={0.22} padre={p.ancho} piezas={p.utileria.piezas} /> : null}
@@ -142,7 +143,7 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
   return (
     <div style={{ opacity: op }}>
       <Pieza x={p.x} y={p.y} ancho={p.ancho} rot={p.rot} cae={cae} t={t} caja={p.tipo !== 'foto'}
-        chinche={{ color: p.tipo === 'foto' ? (p.bando === 'investigado' ? 'negra' : 'crema') : 'ocre', dx: p.tipo === 'foto' ? p.ancho * 0.3 : 0, dy: chincheY ?? -alto / 2 + 6, tam: 40 }}>
+        chinche={{ color: p.tipo === 'foto' ? (p.bando === 'investigado' || p.bando === 'acusado' ? 'negra' : 'crema') : 'ocre', dx: p.tipo === 'foto' ? p.ancho * 0.3 : 0, dy: chincheY ?? -alto / 2 + 6, tam: 40 }}>
         {cuerpo}
       </Pieza>
     </div>

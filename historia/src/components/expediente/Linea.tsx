@@ -45,7 +45,8 @@ export const esquemaHito = z.object({
   // --- extensiones de la muestra 20 (propuestas; todas opcionales) ---
   /** Lo que dice la etiqueta, corto (pasa por el escribano). */
   rotulo: z.string().optional(),
-  precision: z.enum(['ano', 'decada', 'aprox']).optional(),
+  /** `incierta` (Ep. 2 A3): el libro no da la fecha; la etiqueta dice «POR ESOS AÑOS» y su barra va punteada. */
+  precision: z.enum(['ano', 'decada', 'aprox', 'incierta']).optional(),
   /** Texto de la barra de duración (si `hasta` no es null). */
   barra: z.string().optional(),
   /** Bando del hito, del reparto y solo con respaldo del libro (§17.4): tiñe la barra y el filete de la etiqueta. */
@@ -118,6 +119,7 @@ export const fechaEscrita = (h: Hito): string => {
   const a = h.fecha.slice(0, 4);
   if (h.precision === 'decada') return `DÉCADA DE ${a}`;
   if (h.precision === 'aprox') return `HACIA ${a}`;
+  if (h.precision === 'incierta') return 'POR ESOS AÑOS';
   return h.hasta ? `${a}-${h.hasta}` : a;
 };
 
@@ -253,8 +255,8 @@ export const RielMundo: React.FC<{
         const cabe = x1 - xRotulo > texto.length * 16.4 + 24;
         return (
           <div key={`b${h.id}`}>
-            <div style={{ position: 'absolute', left: xi, top: yBarra, width: x1 - xi, height: alto, background: color,
-              opacity: mix(0.72, 1, e.foco ?? 1), boxShadow: sombraCaja(3) }} />
+            <div style={{ position: 'absolute', left: xi, top: yBarra, width: x1 - xi, height: alto, background: h.precision === 'incierta' ? `repeating-linear-gradient(90deg, ${color} 0px, ${color} 22px, ${color}55 22px, ${color}55 34px)` : color,
+              outline: h.precision === 'incierta' ? `2px dashed ${color}` : undefined, opacity: mix(0.72, 1, e.foco ?? 1), boxShadow: h.precision === 'incierta' ? undefined : sombraCaja(3) }} />
             {/* el extremo que avanza: un filete claro, para que se vea que la barra crece */}
             {e.barraHasta! < h.hasta! ? <div style={{ position: 'absolute', left: x1 - 4, top: yBarra, width: 4, height: alto, background: '#f6f0e2' }} /> : null}
             {cabe ? (

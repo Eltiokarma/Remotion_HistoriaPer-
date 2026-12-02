@@ -40,7 +40,9 @@ const pieza = z.object({
   en: z.number().default(-1), sale: z.number().optional(),
   src: z.string().optional(), origen: z.number().default(2048), recorte: z.object({ cx: z.number(), cy: z.number(), ancho: z.number() }).optional(),
   aspecto: z.number().optional(), pie: z.string().optional(),
-  bando: z.enum(['investigado', 'denuncio', 'doble']).nullable().default(null),
+  bando: z.enum(['investigado', 'denuncio', 'doble', 'acusado']).nullable().default(null),
+  /** Marco partido (`doble`) que se completa en pantalla: hasta ese segundo solo se ve la mitad añil (Ep. 2: La Fuente). Sin él, completo. */
+  completa: z.number().optional(),
   /** Debajo de la pestaña: de quién es la acusación («SEGÚN ULLOA»). */
   segun: z.string().optional(),
   sello: z.object({ texto: z.string(), tono: z.enum(['rojo', 'apagado', 'tinta', 'azul', 'ocre', 'gris', 'continua']), en: z.number() }).optional(),

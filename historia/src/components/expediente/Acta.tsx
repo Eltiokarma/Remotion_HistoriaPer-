@@ -212,7 +212,7 @@ export type ActaProps = {
 };
 
 export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, filas, sello, continua, cps = 40, entra = 0, sinMesa = false, densa = false, bando = null }) => {
-  const bandos: ('investigado' | 'denuncio')[] = bando === 'doble' ? ['investigado', 'denuncio'] : bando ? [bando] : [];
+  const bandos: ('investigado' | 'denuncio')[] = bando === 'doble' ? ['investigado', 'denuncio'] : bando === 'acusado' ? ['investigado'] : bando ? [bando] : [];
   const kE = sinMesa ? 1 : tramo(t, entra, 0.55, 'tenso');
   const sellos = sello === undefined ? [] : Array.isArray(sello) ? sello : [sello];
   const dosPasos = sellos.length > 1;

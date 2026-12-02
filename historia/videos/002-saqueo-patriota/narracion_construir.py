@@ -1,16 +1,17 @@
-"""Arma narracion.json desde guion-v4.md (Ep. 2, A2, 1 de diciembre de 2026): frases, pausas y etiquetas de emoción.
+"""Arma narracion.json desde guion-v5.md (Ep. 2, A3, 2 de diciembre de 2026): frases, pausas y etiquetas de emoción.
 
     python3 historia/videos/002-saqueo-patriota/narracion_construir.py
+    python3 historia/scripts/tiempos_desde_narracion.py 002-saqueo-patriota
+    python3 historia/scripts/narracion.py 002-saqueo-patriota s00 s01 s02 s03 s04 s06 s08 s09
 
 La voz y las pausas salen del guion (ESC n → sNN; una frase por oración o por marca de pausa). La
 emoción de cada frase está aquí, en EMOCION, porque es dirección de locución y no texto del guion.
 Si el guion cambia y una frase ya no coincide, el script avisa en vez de etiquetar a ciegas.
 
-v4 (A2): el texto de s00 a s08 es el del v3 y sus tomas no se regraban; las 33 pausas que el v4 alarga para dar tiempo
-al corcho (`<!-- RESPIRO -->`, DIRECCION_EXPEDIENTE §12) se resuelven en el montaje: en narracion.json esas escenas
-conservan la pausa de la toma (la del v3) y lo que falta va en `respiros_montaje` ({escena: {frase: segundos de más}}),
-que `animatic_construir.py` pasa a `voz_respiros` de escenas.json. s09 cambia de texto (tres frases nuevas y dos
-corregidas): se regenera solo su toma 0 y lleva las pausas del v4 tal cual.
+v5 (A3): se regeneran ocho escenas (`tomas_v5.md`), ya con los recortes de la fe del escribano. s05 y s07 conservan su toma
+(el texto es el del v3): en narracion.json llevan la pausa de la toma y lo que el v5 alarga va a `respiros_montaje`
+({escena: {frase: segundos de más}}), que `animatic_construir.py` pasa a `voz_respiros` de escenas.json. En las escenas
+regrabadas las pausas largas van dentro de la toma (narracion.py las garantiza con el aire de la propia toma).
 """
 import json
 import re
@@ -35,25 +36,25 @@ def _escena(n, base, cambios=None):
 # Guion v3 con las decisiones de Gerson del 1 de diciembre de 2026 (la cuenta antes del balance en la ESC 9).
 # Solo bajan la frase de la gente común que paga más caro (s03, antes del silencio) y la deuda de adentro que
 # también se pagará con el guano (s09, el cierre). «Próximo episodio» va cálido y en toma aparte.
-EMOCION = {  # v4: s09 pasa de 23 a 26 frases (TOMAS_A_REGRABAR.md); baja la 24 (la deuda de adentro) y la 25 va cálida
-    "s00": _escena(6, S),
-    "s01": _escena(7, B),
-    "s02": _escena(14, S),
-    "s03": _escena(10, S, {8: Q}),
-    "s04": _escena(11, S),
+EMOCION = {  # v5 (A3, con recortes): frases por escena; baja la gente común (s03, antes del silencio) y la ley de 1850 (s09)
+    "s00": _escena(7, S),
+    "s01": _escena(20, B),
+    "s02": _escena(21, S),
+    "s03": _escena(15, S, {13: Q}),
+    "s04": _escena(16, S),
     "s05": _escena(12, S),
-    "s06": _escena(13, S),
+    "s06": _escena(20, S),
     "s07": _escena(13, S),
-    "s08": _escena(13, S),
-    "s09": _escena(26, S, {24: Q, 25: B}),
+    "s08": _escena(16, S),
+    "s09": _escena(30, S, {28: Q, 29: B}),
 }
 
 # El único silencio del episodio (después de «y más cara», s03) y «Próximo episodio» sola (s09), en tomas aparte.
-CORTES = {"s03": {"8": 2.0}, "s09": {"24": 5.0}}   # s09: el corte antes de «Próximo episodio» es el corcho completo (v4, 5 s)
-REGRABA = {"s09"}   # las demás escenas conservan sus tomas: el texto es el del v3
+CORTES = {"s03": {"13": 2.0}, "s09": {"28": 5.0}}   # s09: el corte antes de «Próximo episodio» es el riel completo (5 s)
+REGRABA = {"s00", "s01", "s02", "s03", "s04", "s06", "s08", "s09"}   # s05 y s07 conservan su toma: el texto es el del v3
 
 
-def frases_del_guion(archivo="guion-v4.md"):
+def frases_del_guion(archivo="guion-v5.md"):
     t = (AQUI / archivo).read_text(encoding="utf-8")
     b = re.split(r"^## ESC (\d+) — (.+)$", t, flags=re.M)
     out = {}
@@ -87,7 +88,7 @@ def main():
             continue
         v3 = viejas[s]
         if [f[0] for f in fr] != [f[0] for f in v3]:
-            raise SystemExit(f"{s}: el texto del v4 no es el del v3, y esta escena no se regraba: revisar")
+            raise SystemExit(f"{s}: el texto del v5 no es el del v3, y esta escena no se regraba: revisar")
         extra = {str(i): round(a[1] - b[1], 2) for i, (a, b) in enumerate(zip(fr, v3)) if a[1] - b[1] > 0.05}
         if extra:
             respiros[s] = extra
@@ -104,13 +105,13 @@ def main():
         "tipo": "clon de la voz de Gerson",
         "modelo": "eleven_v4",
         "voice_settings": {"stability": 0.65, "similarity_boost": 0.8},
-        "nota": "Generado por narracion_construir.py desde guion-v4.md; no se edita a mano. Una toma por escena "
+        "nota": "Generado por narracion_construir.py desde guion-v5.md; no se edita a mano. Una toma por escena "
                 "(scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. "
                 "Ep. 2, con eleven_v4 (como el Ep. 1).",
         "respiro_minimo": 1.0,
         "nota_respiro": "v4 encadena los párrafos (las pausas de 1 a 1,2 s salían de ~0,45 s): desde 1 s se garantizan con el aire de la toma, para que cada párrafo tenga su corte al editar.",
         "cortes": CORTES,
-        "nota_respiros_montaje": "Pausas que el v4 alarga sin regrabar (s00 a s08): segundos de más después de cada frase; se resuelven en el montaje (voz_respiros).",
+        "nota_respiros_montaje": "Pausas que el v5 alarga sin regrabar (s05 y s07): segundos de más después de cada frase; se resuelven en el montaje (voz_respiros).",
         "respiros_montaje": respiros,
         "frases": frases,
     }

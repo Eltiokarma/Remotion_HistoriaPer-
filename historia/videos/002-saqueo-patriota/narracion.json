@@ -7,64 +7,36 @@
   "stability": 0.65,
   "similarity_boost": 0.8
  },
- "nota": "Generado por narracion_construir.py desde guion-v4.md; no se edita a mano. Una toma por escena (scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. Ep. 2, con eleven_v4 (como el Ep. 1).",
+ "nota": "Generado por narracion_construir.py desde guion-v5.md; no se edita a mano. Una toma por escena (scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. Ep. 2, con eleven_v4 (como el Ep. 1).",
  "respiro_minimo": 1.0,
  "nota_respiro": "v4 encadena los párrafos (las pausas de 1 a 1,2 s salían de ~0,45 s): desde 1 s se garantizan con el aire de la toma, para que cada párrafo tenga su corte al editar.",
  "cortes": {
   "s03": {
-   "8": 2.0
+   "13": 2.0
   },
   "s09": {
-   "24": 5.0
+   "28": 5.0
   }
  },
- "nota_respiros_montaje": "Pausas que el v4 alarga sin regrabar (s00 a s08): segundos de más después de cada frase; se resuelven en el montaje (voz_respiros).",
+ "nota_respiros_montaje": "Pausas que el v5 alarga sin regrabar (s05 y s07): segundos de más después de cada frase; se resuelven en el montaje (voz_respiros).",
  "respiros_montaje": {
-  "s00": {
-   "5": 1.0
-  },
-  "s01": {
-   "4": 1.0,
-   "6": 2.5
-  },
-  "s02": {
-   "5": 4.8,
-   "11": 1.0
-  },
-  "s03": {
-   "0": 1.8,
-   "4": 4.8,
-   "5": 1.3,
-   "9": 2.5
-  },
-  "s04": {
-   "2": 1.5,
-   "6": 1.3,
-   "10": 2.5
-  },
   "s05": {
    "1": 2.5,
-   "6": 2.3,
-   "8": 2.8,
+   "3": 2.4,
+   "4": 0.8,
+   "6": 2.8,
+   "8": 1.8,
+   "10": 1.0,
    "11": 2.0
   },
-  "s06": {
-   "3": 1.0,
-   "8": 1.3,
-   "11": 2.0,
-   "12": 3.5
-  },
   "s07": {
+   "1": 1.8,
    "2": 2.0,
-   "5": 1.5,
+   "5": 4.0,
    "7": 1.3,
    "8": 2.0,
-   "12": 4.5
-  },
-  "s08": {
-   "6": 1.8,
-   "9": 1.0,
-   "12": 4.5
+   "11": 0.8,
+   "12": 3.0
   }
  },
  "frases": {
@@ -74,16 +46,20 @@
     0.5
    ],
    [
-    "[calm] [serious] La guerra de independencia todavía no termina, y el Perú ya firma su primer préstamo extranjero: un millón doscientas mil libras esterlinas.",
-    0.8
+    "[calm] [serious] Al otro lado del mar, el Perú todavía pelea su guerra de independencia contra España, y no tiene con qué pagarla.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Ese mes firma su primer préstamo extranjero: un millón doscientas mil libras esterlinas.",
+    1.5
    ],
    [
     "[calm] [serious] Un abogado de la Corona británica opinó que ese contrato era nulo en la práctica, por usura.",
     0.5
    ],
    [
-    "[calm] [serious] De cada cien libras contratadas, solo se entregaban setenta y cinco.",
-    0.8
+    "[calm] [serious] Por cada cien libras que el Perú se comprometía a devolver, recibía setenta y cinco.",
+    1.5
    ],
    [
     "[calm] [serious] Con un segundo préstamo, el Perú recibió la mitad de todo lo prestado, y casi de inmediato dejó de pagar.",
@@ -91,16 +67,60 @@
    ],
    [
     "[calm] [serious] ¿Cómo nace endeudado un país que acaba de liberarse?",
-    2.0
+    4.0
    ]
   ],
   "s01": [
    [
-    "[calm] [warm] Ese préstamo era deuda de afuera: lo que un país les debe a acreedores extranjeros.",
+    "[calm] [warm] Ese contrato tiene una historia, y empieza dos años antes.",
+    1.0
+   ],
+   [
+    "[calm] [warm] En mil ochocientos veinte, el general José de San Martín desembarcó en la costa del Perú con un ejército que venía de Chile.",
     0.5
    ],
    [
-    "[calm] [warm] La deuda de adentro es la que tiene con su propia gente, y esa venía de antes.",
+    "[calm] [warm] Venía a terminar con el virreinato: el Perú gobernado por un virrey, en nombre del rey de España.",
+    1.5
+   ],
+   [
+    "[calm] [warm] En Lima mandaba el virrey Joaquín de la Pezuela, con quien cerró el episodio anterior.",
+    0.4
+   ],
+   [
+    "[calm] [warm] En mil ochocientos veintiuno lo depuso uno de sus propios generales, José de la Serna, que dirigió la última resistencia del rey.",
+    0.6
+   ],
+   [
+    "[calm] [warm] Ese mismo año, San Martín entró en Lima y proclamó la independencia.",
+    0.5
+   ],
+   [
+    "[calm] [warm] Pero faltaba ganarla: la guerra duró hasta fines de mil ochocientos veinticuatro.",
+    2.0
+   ],
+   [
+    "[calm] [warm] Y una guerra hay que pagarla.",
+    0.4
+   ],
+   [
+    "[calm] [warm] La caja del Estado, el erario, ya estaba en ruinas antes de que llegara San Martín.",
+    0.4
+   ],
+   [
+    "[calm] [warm] Para pelear, las autoridades del rey les habían sacado préstamos a los comerciantes ricos de Lima: unos voluntarios, otros a la fuerza.",
+    2.0
+   ],
+   [
+    "[calm] [warm] De ahí salen las dos deudas de esta historia.",
+    0.5
+   ],
+   [
+    "[calm] [warm] La deuda de adentro es la que un país tiene con su propia gente.",
+    0.5
+   ],
+   [
+    "[calm] [warm] La de afuera es la que tiene con acreedores extranjeros, como el préstamo de Londres.",
     1.0
    ],
    [
@@ -113,7 +133,7 @@
    ],
    [
     "[calm] [warm] Los primeros años de la república sumaron otros reclamos sin pagar, por unos siete millones de pesos más.",
-    1.0
+    2.0
    ],
    [
     "[calm] [warm] Entonces, el país nació con dos deudas.",
@@ -121,7 +141,15 @@
    ],
    [
     "[calm] [warm] La de adentro venía de la colonia y de la guerra; la de afuera empezaba en Londres.",
-    1.5
+    1.0
+   ],
+   [
+    "[calm] [warm] Vamos a seguirlas año por año, hasta mil ochocientos cuarenta y nueve.",
+    0.4
+   ],
+   [
+    "[calm] [warm] En cada caso vamos a anotar quién se llevó qué, y qué le pasó.",
+    4.0
    ]
   ],
   "s02": [
@@ -147,19 +175,35 @@
    ],
    [
     "[calm] [serious] En mil ochocientos veintidós lo expulsaron de Lima.",
-    1.2
+    4.5
    ],
    [
-    "[calm] [serious] A los realistas, los españoles y criollos fieles al rey, les confiscaron haciendas y casas que se valoraron en unos dos millones de pesos.",
+    "[calm] [serious] El método tenía nombre: secuestro.",
+    0.5
+   ],
+   [
+    "[calm] [serious] El Estado se quedaba con las haciendas y las casas de los realistas, los españoles y criollos fieles al rey.",
     0.6
    ],
    [
-    "[calm] [serious] Eran difíciles de vender, así que casi no le dejaron dinero al Estado.",
+    "[calm] [serious] Se valoraron en unos dos millones de pesos.",
+    3.0
+   ],
+   [
+    "[calm] [serious] La idea era venderlas para llenar la caja.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Pero con la economía por los suelos eran difíciles de vender, así que casi no le dejaron dinero al Estado.",
     0.8
    ],
    [
     "[calm] [serious] Con los años, la mayor parte se entregó a oficiales que pedían recompensa por la guerra.",
     1.0
+   ],
+   [
+    "[calm] [serious] La cuenta queda así: el dueño perdió su hacienda, el Estado no cobró casi nada, y la tierra terminó en manos de un oficial.",
+    3.0
    ],
    [
     "[calm] [serious] En el episodio anterior, el premio era lo que se llevaba el virrey.",
@@ -171,7 +215,19 @@
    ],
    [
     "[calm] [serious] Entre los oficiales premiados estuvo José Rufino Echenique.",
-    1.5
+    2.0
+   ],
+   [
+    "[calm] [serious] Tampoco se salvó la plata que el gobierno de San Martín había juntado.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Se la llevó el almirante Thomas Cochrane, el jefe de la flota chilena de la expedición.",
+    0.4
+   ],
+   [
+    "[calm] [serious] No le habían pagado, y se cobró por su cuenta.",
+    3.0
    ],
    [
     "[calm] [serious] Quiroz le puso un nombre a todo esto.",
@@ -185,10 +241,18 @@
   "s03": [
    [
     "[calm] [serious] En mayo de mil ochocientos veinticuatro, el cónsul de Estados Unidos llamó invasores a los que vinieron a proclamar la libertad y la independencia.",
-    1.2
+    3.0
    ],
    [
-    "[calm] [serious] Bolívar llegó para la campaña final y siguió el mismo camino.",
+    "[calm] [serious] Para entonces mandaba Simón Bolívar.",
+    0.4
+   ],
+   [
+    "[calm] [serious] San Martín ya se había ido del Perú, y Bolívar llegó para la campaña final: la que venció al ejército del rey.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Siguió el mismo camino.",
     0.5
    ],
    [
@@ -201,15 +265,27 @@
    ],
    [
     "[calm] [serious] En mil ochocientos veintiséis, con el Estado en extrema penuria y endeudado, el Congreso lo recompensó con más de un millón de pesos.",
-    1.2
+    4.5
    ],
    [
-    "[calm] [serious] Para Quiroz, Bolívar y su mariscal Sucre formaron a la primera generación de caudillos andinos en financiar al ejército con abusos.",
-    1.2
+    "[calm] [serious] Falta ver qué pasó con los que perdieron algo.",
+    0.5
    ],
    [
-    "[calm] [serious] Adentro, el Estado obligaba a los comerciantes a prestarle sin pagarles después, y emitía billetes sin respaldo: así perdió el crédito en su propio país.",
-    0.8
+    "[calm] [serious] Al dueño de una casa secuestrada, o al comerciante obligado a prestar, le quedaba un reclamo contra el Estado.",
+    0.5
+   ],
+   [
+    "[calm] [serious] A veces le daban un billete del gobierno: un papel que prometía pagar después.",
+    0.6
+   ],
+   [
+    "[calm] [serious] El Estado no pagaba, y emitía más billetes sin respaldo.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Así perdió el crédito en su propio país: ya nadie quería prestarle.",
+    2.0
    ],
    [
     "[calm] [serious] Quiroz ve ahí el primer ejemplo de una costumbre: tapar el saqueo con más deuda pública.",
@@ -221,13 +297,17 @@
    ],
    [
     "[calm] [serious] Entonces, lo que se tomó en nombre de la patria no desapareció: se volvió deuda.",
-    1.5
+    4.0
    ]
   ],
   "s04": [
    [
-    "[calm] [serious] Ya desde mil ochocientos veintidós, con el crédito arruinado adentro, se buscaba dinero afuera.",
-    0.6
+    "[calm] [serious] Sin crédito adentro, quedaba pedir afuera.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Volvamos a mil ochocientos veintidós, a Londres.",
+    1.5
    ],
    [
     "[calm] [serious] El primer préstamo lo negociaron dos enviados y amigos de San Martín; uno era el médico británico James Paroissien.",
@@ -235,7 +315,7 @@
    ],
    [
     "[calm] [serious] El contratista fue un banquero de Londres, Thomas Kinder.",
-    1.0
+    2.5
    ],
    [
     "[calm] [serious] Kinder vendía el préstamo en bonos.",
@@ -243,7 +323,23 @@
    ],
    [
     "[calm] [serious] Un bono es un papel de deuda que se compra y se vende, y su precio se cuenta sobre cien.",
-    1.2
+    0.8
+   ],
+   [
+    "[calm] [serious] Quien lo compraba le prestaba al Perú, y el Perú prometía devolverle cien libras, con un interés del seis por ciento al año.",
+    1.5
+   ],
+   [
+    "[calm] [serious] El abuso estaba en lo que se entregaba.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Por cada bono de cien, al Perú le llegaban setenta y cinco; pero quedaba debiendo las cien completas, al seis por ciento.",
+    2.0
+   ],
+   [
+    "[calm] [serious] Por eso aquel abogado habló de usura: un interés excesivo, mayor que el que la ley permitía.",
+    2.5
    ],
    [
     "[calm] [serious] Mientras negociaba con Kinder en nombre del Perú, Paroissien hacía negocios privados con el mismo Kinder.",
@@ -251,7 +347,7 @@
    ],
    [
     "[calm] [serious] Quiroz llama a esos tratos impropios e incompatibles con su misión.",
-    1.2
+    3.5
    ],
    [
     "[calm] [serious] El Congreso aprobó el préstamo en mil ochocientos veintitrés, con José de la Riva-Agüero como primer presidente del Perú.",
@@ -267,7 +363,7 @@
    ],
    [
     "[calm] [serious] Uno de sus acusadores fue el general La Fuente, el mismo que lo había depuesto.",
-    1.5
+    4.0
    ]
   ],
   "s05": [
@@ -322,7 +418,11 @@
   ],
   "s06": [
    [
-    "[calm] [serious] Antes y después del impago, la plata y el oro del país salían por mar.",
+    "[calm] [serious] Antes de responder, hay que mirar por dónde se iba la plata que sí había.",
+    0.6
+   ],
+   [
+    "[calm] [serious] En esos mismos años, la plata y el oro del país salían por mar.",
     0.6
    ],
    [
@@ -335,7 +435,27 @@
    ],
    [
     "[calm] [serious] Según Quiroz, una parte salía de contrabando.",
-    1.0
+    3.0
+   ],
+   [
+    "[calm] [serious] El contrabando funcionaba así.",
+    0.4
+   ],
+   [
+    "[calm] [serious] La plata piña era la plata recién sacada del mineral, todavía sin sellar.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Antes de venderse, debía pagarle un impuesto al Estado.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Pero el minero podía vendérsela antes a un comerciante.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Y si el comerciante la subía a un barco de guerra extranjero, salía del país sin pagar nada.",
+    2.5
    ],
    [
     "[calm] [serious] Un comerciante alemán, Heinrich Witt, lo dejó escrito en su diario.",
@@ -346,7 +466,7 @@
     0.5
    ],
    [
-    "[calm] [serious] Habló con el arriero que había traído plata piña desde Arequipa: plata sin quintar, que no había pagado el impuesto de la quinta parte.",
+    "[calm] [serious] Habló con el arriero que había traído plata piña desde Arequipa.",
     0.5
    ],
    [
@@ -355,10 +475,14 @@
    ],
    [
     "[calm] [serious] Se hizo esa noche, sin contratiempos.",
-    1.2
+    6.0
    ],
    [
     "[calm] [serious] En tierra, el contrabando tenía protectores.",
+    0.5
+   ],
+   [
+    "[calm] [serious] El prefecto era la autoridad del gobierno en su departamento.",
     0.5
    ],
    [
@@ -367,11 +491,11 @@
    ],
    [
     "[calm] [serious] Era el mismo La Fuente que había acusado a Riva-Agüero de dilapidar los fondos.",
-    1.0
+    4.0
    ],
    [
     "[calm] [serious] Entonces, mientras el Perú dejaba de pagar en Londres, la plata salía por mar, protegida por las autoridades que debían detenerla.",
-    1.5
+    4.0
    ]
   ],
   "s07": [
@@ -438,16 +562,20 @@
     0.5
    ],
    [
-    "[calm] [serious] El consignatario vendía el guano en el extranjero y cobraba una comisión.",
+    "[calm] [serious] El consignatario vendía el guano en el extranjero, cobraba una comisión y le cargaba al Estado los gastos.",
     0.5
    ],
    [
     "[calm] [serious] Además le daba adelantos al gobierno: préstamos a cuenta del guano que todavía no se había vendido.",
-    1.0
+    2.0
    ],
    [
     "[calm] [serious] Según Quiroz, esos adelantos llegaron a cobrar hasta el uno por ciento de interés al mes.",
-    0.5
+    0.4
+   ],
+   [
+    "[calm] [serious] Son doce al año: el doble de lo que cobraba el préstamo de Londres.",
+    1.5
    ],
    [
     "[calm] [serious] Y las consignaciones iban a casas dispuestas también a sobornar a funcionarios de sucesivos gobiernos.",
@@ -455,31 +583,39 @@
    ],
    [
     "[calm] [serious] Desde mil ochocientos cuarenta y dos, el consignatario más importante fue la casa Gibbs: la misma para la que Witt despachaba plata.",
-    1.2
+    3.0
+   ],
+   [
+    "[calm] [serious] El que vendía el guano llevaba las cuentas, y además era el prestamista de su cliente.",
+    0.5
    ],
    [
     "[calm] [serious] Para Quiroz, así los consignatarios tenían pocos incentivos para ser honestos con las cuentas.",
-    1.0
+    0.5
    ],
    [
-    "[calm] [serious] En uno de esos préstamos, según un diplomático de Estados Unidos, el gobierno aceptó cobrar en papeles de deuda una porción de su guano.",
+    "[calm] [serious] Y un gobierno que les debía plata tenía pocos motivos para cambiarlos.",
+    2.5
+   ],
+   [
+    "[calm] [serious] Un diplomático de Estados Unidos contó cómo fue uno de esos préstamos.",
     0.4
    ],
    [
-    "[calm] [serious] Esos papeles valían alrededor de la quinta parte de lo que decían.",
-    1.0
+    "[calm] [serious] El gobierno aceptó que una cuarta parte de lo que dejaba su guano se le pagara con sus propios papeles de deuda.",
+    0.5
    ],
    [
-    "[calm] [serious] En los años cuarenta, según la investigadora Catalina Vizcarra, el guano le dejó al Estado unos cinco millones y medio de pesos.",
-    0.4
+    "[calm] [serious] Esos papeles valían en la calle alrededor de la quinta parte de lo que decían.",
+    0.6
    ],
    [
-    "[calm] [serious] La mayor parte llegó como adelantos.",
-    1.2
+    "[calm] [serious] Es decir: de cada cien pesos de guano, veinticinco se le pagaban al Estado con papel que valía unos cinco.",
+    4.0
    ],
    [
     "[calm] [serious] Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que le prestaba al Estado.",
-    1.5
+    4.0
    ]
   ],
   "s09": [
@@ -493,18 +629,38 @@
    ],
    [
     "[calm] [serious] El acuerdo se firmó en enero de mil ochocientos cuarenta y nueve.",
-    0.4
+    1.0
    ],
    [
-    "[calm] [serious] A los dueños de los bonos les tocaría la mitad de lo que dejara el guano vendido en Gran Bretaña.",
+    "[calm] [serious] El arreglo fue un canje: los bonos viejos, que ya nadie pagaba, se cambiaron por bonos nuevos.",
+    0.5
+   ],
+   [
+    "[calm] [serious] A los intereses que el Perú no había pagado en más de veinte años también se les dio su bono.",
     0.6
    ],
    [
-    "[calm] [serious] Con los intereses atrasados, la deuda reconocida llegó a unos tres millones seiscientas mil libras: casi el doble de lo prestado.",
-    2.5
+    "[calm] [serious] Así, la deuda reconocida llegó a unos tres millones seiscientas mil libras: casi el doble de lo prestado.",
+    0.8
    ],
    [
-    "[calm] [serious] Para canjear los bonos viejos, los comisionados eligieron una casa de Londres que Quiroz llama de dudoso prestigio.",
+    "[calm] [serious] Y para pagarla se comprometió la mitad de lo que dejara el guano vendido en Gran Bretaña.",
+    3.0
+   ],
+   [
+    "[calm] [serious] Los comisionados tenían que elegir una casa de Londres que hiciera el canje.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Primero fueron a la casa Gibbs, y le pidieron para ellos una comisión de medio por ciento de todo el arreglo.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Gibbs, según Quiroz, solo habría aceptado pagarla si quedaba justificada ante el gobierno peruano.",
+    1.0
+   ],
+   [
+    "[calm] [serious] Terminaron eligiendo a otra casa, que Quiroz llama de dudoso prestigio.",
     0.5
    ],
    [
@@ -513,7 +669,7 @@
    ],
    [
     "[calm] [serious] Además recibieron su comisión en bonos nuevos, y según Quiroz más que duplicaron esa ganancia en poco tiempo.",
-    5.0
+    4.5
    ],
    [
     "[calm] [serious] Falta la cuenta que sacó Alfonso Quiroz: lo que costó la corrupción, comparado con lo que gastaba el Estado.",
@@ -529,23 +685,15 @@
    ],
    [
     "[calm] [serious] Pasa de diez porque Quiroz cuenta también costos indirectos: el contrabando y la inversión que no llegó.",
-    1.5
+    3.0
    ],
    [
     "[calm] [serious] Queda la última pregunta: ¿alguien pagó por todo lo anterior?",
-    1.0
+    1.5
    ],
    [
     "[calm] [serious] Contra Kinder, los diplomáticos peruanos vieron un solo remedio: un juicio en Inglaterra.",
-    0.4
-   ],
-   [
-    "[calm] [serious] Lo llamaron un mal mayor, porque allí los pleitos eran lentos y muy caros.",
-    1.0
-   ],
-   [
-    "[calm] [serious] Los contratos de los comisionados se criticaron después, por la sospecha de que ellos mismos se habían beneficiado con el canje.",
-    1.0
+    2.0
    ],
    [
     "[calm] [serious] A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, acusado de conspiración y de peculado.",
@@ -557,7 +705,7 @@
    ],
    [
     "[calm] [serious] Años después volvió al gobierno, y llegó a ministro de Hacienda.",
-    4.0
+    6.0
    ],
    [
     "[calm] [serious] Hubo una excepción.",
@@ -565,7 +713,7 @@
    ],
    [
     "[calm] [serious] José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron.",
-    3.0
+    4.0
    ],
    [
     "[calm] [serious] Londres quedó arreglado.",
@@ -580,7 +728,11 @@
     0.8
    ],
    [
-    "[serious] [softly] Esa deuda también se iba a pagar con el guano.",
+    "[calm] [serious] Eran reclamos que casi no valían nada.",
+    0.6
+   ],
+   [
+    "[serious] [softly] En marzo de mil ochocientos cincuenta, una ley abrió el camino para pagarlos.",
     5.0
    ],
    [

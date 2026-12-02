@@ -1,7 +1,7 @@
 {
  "episodio": "002-saqueo-patriota",
  "guion": "guion-v5.md",
- "version": "v5 · 2026-12-01 · manuscrito, sin aprobar · con la pasada de fe (revision_manuscrito_v5_fe.md)",
+ "version": "v5 · 2026-12-01 · manuscrito, sin aprobar · con la pasada de fe (revision_manuscrito_v5_fe.md) · A3 (2026-12-02): recortes de la fe aplicados; sin h-sucre ni h-vizcarra; el sello de los comisionados, sin voz propia, después de La Fuente 1843 (orden de años)",
  "esquema": "DIRECCION_EXPEDIENTE.md §17.2. Extensiones propuestas (si el constructor no las lee, puede ignorarlas): tramos[].px_por_ano, hitos[].escena, hitos[].bando, hitos[].verificar, la fecha «fuera» y la lista «mascotas».",
  "desde": 1777,
  "hasta": 1850,
@@ -644,22 +644,6 @@
    "fuente": "Q, p. 133",
    "bando": "investigado",
    "verificar": null
-  },
-  {
-   "id": "h-sucre",
-   "escena": "s03",
-   "fecha": "1824",
-   "hasta": "1826",
-   "carril": "abajo",
-   "piezas": [
-    "sucre",
-    "flecha-negocio-su-fiel-mariscal",
-    "hilo-crudo-la-serna"
-   ],
-   "ancla_voz": "Bolívar y su mariscal Sucre",
-   "fuente": "Q, pp. 134 y 127",
-   "bando": "investigado",
-   "verificar": "[VERIFICAR] los años de Sucre en el riel son los de Bolívar; Quiroz no los separa"
   },
   {
    "id": "h-reclamo",
@@ -1749,21 +1733,6 @@
    "verificar": null
   },
   {
-   "id": "h-vizcarra",
-   "escena": "s08",
-   "fecha": "1840",
-   "hasta": "1849",
-   "carril": "abajo",
-   "piezas": [
-    "ficha-vizcarra",
-    "cifra-5-5-millones"
-   ],
-   "ancla_voz": "unos cinco millones y medio de pesos",
-   "fuente": "V, p. 23",
-   "bando": null,
-   "verificar": "[VERIFICAR] la conversión a soles de esa cifra (heredado del v3)"
-  },
-  {
    "id": "h-decreto-1842",
    "escena": "s09",
    "fecha": "1842-01",
@@ -2007,20 +1976,6 @@
    "verificar": null
   },
   {
-   "id": "h-comisionados-sello",
-   "escena": "s09",
-   "fecha": "1849",
-   "hasta": null,
-   "carril": "arriba",
-   "piezas": [
-    "sello-comisionados-sin-pena-registrada"
-   ],
-   "ancla_voz": "por la sospecha de que ellos mismos se habían beneficiado con el canje",
-   "fuente": "Q, p. 179",
-   "bando": "investigado",
-   "verificar": null
-  },
-  {
    "id": "h-la-fuente-1831",
    "escena": "s09",
    "fecha": "1831-04",
@@ -2061,6 +2016,20 @@
    "ancla_voz": "llegó a ministro de Hacienda",
    "fuente": "Q, p. 158",
    "bando": "ambos",
+   "verificar": null
+  },
+  {
+   "id": "h-comisionados-sello",
+   "escena": "s09",
+   "fecha": "1849",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "sello-comisionados-sin-pena-registrada"
+   ],
+   "ancla_voz": "llegó a ministro de Hacienda",
+   "fuente": "Q, p. 179",
+   "bando": "investigado",
    "verificar": null
   },
   {

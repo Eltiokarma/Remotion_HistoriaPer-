@@ -24,8 +24,9 @@ export const ALMAGRE = '#7B2D18';
 export const ANIL = '#3E5C9E';
 const LETRA = '#f6f0e2';
 
-export type Bando = 'investigado' | 'denuncio' | 'doble';
-type BandoSimple = Exclude<Bando, 'doble'>;
+/** `acusado` (Ep. 2 A3; propuesta D3, decide Gerson): alguien a quien acusaron y el libro no respalda la acusación: almagre RAYADO y la palabra ACUSADO. */
+export type Bando = 'investigado' | 'denuncio' | 'doble' | 'acusado';
+type BandoSimple = Exclude<Bando, 'doble' | 'acusado'>;
 
 export const BANDOS: Record<BandoSimple, { color: string; palabra: string; forma: 'cortada' | 'redonda'; lado: 'izq' | 'der' }> = {
   investigado: { color: ALMAGRE, palabra: 'INVESTIGADO', forma: 'cortada', lado: 'izq' },
@@ -65,21 +66,27 @@ export const PestanaBando: React.FC<{ bando: BandoSimple; tam: number; palabra?:
  * Envuelve a la pieza (`children`, normalmente `FotoExpediente` o `Cartulina`). `grosor`: ancho del marco (por defecto, 5,5 %).
  * `sinPalabra` deja solo el color y la forma (para piezas muy chicas, donde la palabra no llegaría a 18 px en pantalla).
  */
-export const MarcoBando: React.FC<{ bando: Bando | null; ancho: number; grosor?: number; tam?: number; sinPalabra?: boolean; children: ReactNode }> = ({ bando, ancho, grosor, tam, sinPalabra = false, children }) => {
+export const MarcoBando: React.FC<{ bando: Bando | null; ancho: number; grosor?: number; tam?: number; sinPalabra?: boolean;
+  /** Marco partido que todavía no se completó (0–1): cuánto le falta a la mitad almagre. Con 1 solo se ve la mitad añil y su pestaña; la otra mitad es papel con borde punteado. */
+  falta?: number; children: ReactNode }> = ({ bando, ancho, grosor, tam, sinPalabra = false, falta = 0, children }) => {
   if (!bando) return <div style={{ position: 'relative', width: ancho }}>{children}</div>;
   const g = grosor ?? Math.max(7, ancho * 0.055);
   const fs = tam ?? Math.max(18, ancho * 0.082);
-  const fondo = bando === 'doble' ? `linear-gradient(135deg, ${ALMAGRE} 0%, ${ALMAGRE} 49.4%, ${LETRA} 49.4%, ${LETRA} 50.6%, ${ANIL} 50.6%, ${ANIL} 100%)` : BANDOS[bando].color;
+  const VACIO = '#cfc4ab';
+  const fondo = bando === 'doble' ? `linear-gradient(135deg, ${ALMAGRE} 0%, ${ALMAGRE} 49.4%, ${LETRA} 49.4%, ${LETRA} 50.6%, ${ANIL} 50.6%, ${ANIL} 100%)`
+    : bando === 'acusado' ? `repeating-linear-gradient(135deg, ${ALMAGRE} 0px, ${ALMAGRE} ${g * 0.55}px, ${LETRA} ${g * 0.55}px, ${LETRA} ${g * 0.95}px)` : BANDOS[bando].color;
+  const medio = `linear-gradient(135deg, ${VACIO} 0%, ${VACIO} 49.4%, ${LETRA} 49.4%, ${LETRA} 50.6%, ${ANIL} 50.6%, ${ANIL} 100%)`;
   // en el marco partido las dos pestañas no caben arriba: la del denunciante cuelga por debajo, a la derecha
-  const pestana = (b: BandoSimple, abajo = false) => (
-    <div key={b} style={{ position: 'absolute', ...(abajo ? { top: '100%', marginTop: g - 1 } : { bottom: '100%', marginBottom: g - 1 }), [BANDOS[b].lado === 'izq' ? 'left' : 'right']: -g }}>
-      <PestanaBando bando={b} tam={fs} palabra={sinPalabra ? ' ' : undefined} abajo={abajo} />
+  const pestana = (b: BandoSimple, abajo = false, palabra?: string, opacidad = 1) => (
+    <div key={b} style={{ position: 'absolute', opacity: opacidad, ...(abajo ? { top: '100%', marginTop: g - 1 } : { bottom: '100%', marginBottom: g - 1 }), [BANDOS[b].lado === 'izq' ? 'left' : 'right']: -g }}>
+      <PestanaBando bando={b} tam={fs} palabra={sinPalabra ? ' ' : palabra} abajo={abajo} />
     </div>
   );
   return (
     <div style={{ position: 'relative', width: ancho }}>
       <div style={{ position: 'absolute', left: -g, right: -g, top: -g, bottom: -g, background: fondo }} />
-      {bando === 'doble' ? [pestana('investigado'), pestana('denuncio', true)] : pestana(bando)}
+      {bando === 'doble' && falta > 0 ? <div style={{ position: 'absolute', left: -g, right: -g, top: -g, bottom: -g, background: medio, opacity: falta, outline: `2px dashed ${ALMAGRE}`, outlineOffset: -2 }} /> : null}
+      {bando === 'doble' ? [pestana('investigado', false, undefined, 1 - falta), pestana('denuncio', true)] : bando === 'acusado' ? pestana('investigado', false, 'ACUSADO') : pestana(bando)}
       <div style={{ position: 'relative' }}>{children}</div>
     </div>
   );
