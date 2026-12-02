@@ -2115,6 +2115,39 @@
       "nota": "Animatic A2 de 798,3 s (13:18,3, ffprobe) a escala 0,5 (historia/out/ep2-a2.mp4, fuera de git). Render medido: 4708 s el completo (concurrency 4) + 1325 s para rehacer la ESC 9 tras corregir dos tramos en negro (+93 s de unión con ffmpeg). Voz: solo la toma 0 de s09 regenerada (eleven_v4); s00–s08 sin cambios y 28 pausas alargadas resueltas en el montaje (voz_respiros, 62,0 s). Higgsfield: 8 créditos medidos (677 → 669). Corcho de 87 piezas, 54 flechas, 8 actas, 4 hilos crudos. Falta: visto bueno de Gerson; subir recursos a R2; pendientes_compartidos_A2.md."
     },
     {
+      "id": "e2e-saqueo-animatic-a3",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: animatic A3 sobre la línea de tiempo (guion v5 con los recortes de la fe; ocho tomas nuevas; motor compartido con el Ep. 1; dos carriles, dos bandos, 17 ventanas, 10 mascotas y coda)",
+      "entregable": "historia/videos/002-saqueo-patriota/revision_A3_2026-12-02.md + animatic_construir.py + animatic_escenas.py + escenas.json + voz_palabras.json; historia/scripts/riel_motor.py; historia/out/ep2-a3.mp4 y ep2-a3-vista.mp4 (fuera de git)",
+      "estado": "hecho",
+      "depende_de": [
+        "e2d-saqueo-animatic-a2",
+        "e1e-ep1-animatic-a4"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-02",
+        "fin": "2026-12-02"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/revision_A3_2026-12-02.md",
+        "historia/videos/002-saqueo-patriota/escenas.json",
+        "historia/videos/002-saqueo-patriota/narracion_tiempos.json",
+        "historia/videos/002-saqueo-patriota/voz_palabras.json",
+        "historia/videos/002-saqueo-patriota/subtitulos.es.srt",
+        "historia/videos/002-saqueo-patriota/publicacion.md",
+        "historia/scripts/riel_motor.py"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 2784,
+        "maquina": "contenedor"
+      },
+      "nota": "1008,37 s (16:48,4), 30 251 cuadros, medidos con ffprobe en el MP4 a escala 0,5 (A2: 798,3 s); −16,2 LUFS. render_s es la suma de los trece tramos de 2500 cuadros (concurrency 3; 2,76 s por segundo de video): el contenedor se reinició a mitad del primer render completo, que no se midió. Voz: ocho tomas regeneradas (eleven_v4), s05 y s07 conservadas; sin palabra equivocada confirmada por dos transcriptores. 314 anclas de voz comprobadas; el escenas.json del Ep. 1 sale idéntico con el motor compartido. Revisión visual del agente; sin ver por Gerson. 0 créditos de Higgsfield."
+    },
+    {
       "id": "serie-direccion-expediente",
       "fase": "e2",
       "titulo": "Dirección del expediente: corcho, flechas, acta, rostros y respiros",

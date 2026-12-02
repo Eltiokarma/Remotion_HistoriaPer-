@@ -12,7 +12,7 @@ Actualizado: **2026-12-02**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **57** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **58** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -103,6 +103,7 @@ gantt
   Ep. 2 Saqueo patriota manuscrito v3 para voz y animatic (auditoría YouTube C1–C9 aplicada, pasadas de escribano, YouTube y animación, [VERIFICAR] cerrados con la bibliografía) :done, e2saqueomanuscritov3, 2026-12-01, 1d
   Ep. 2 Saqueo patriota decisiones de Gerson sobre el v3, voz de ElevenLabs (10 tomas) y animatic A1 con la Mesa :done, e2csaqueovozanimatica1, 2026-12-01, 1d
   Ep. 2 Saqueo patriota animatic A2 con el corcho como eje (guion v4), toma 0 de s09 regrabada y recursos del expediente :done, e2dsaqueoanimatica2, 2026-12-01, 1d
+  Ep. 2 Saqueo patriota animatic A3 sobre la línea de tiempo (guion v5 con los recortes de la fe ocho tomas nuevas motor compartido con el Ep. 1 dos carriles, dos bandos, 17 ventanas, 10 mascotas y coda) :done, e2esaqueoanimatica3, 2026-12-02, 1d
   Dirección del expediente corcho, flechas, acta, rostros y respiros :done, seriedireccionexpediente, 2026-12-01, 1d
   Reparto del expediente personajes y relaciones de los Ep. 1 a 4, clasificados por tipo de flecha :done, serierepartoexpediente, 2026-12-01, 1d
   Diseño del expediente en el laboratorio corcho, flechas, acta, foto desde medallón, recortes y cameo del gato (muestra 18) :done, lab18expediente, 2026-12-01, 1d
@@ -634,6 +635,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 6033 s en contenedor · tokens ¿?
   - Nota: Animatic A2 de 798,3 s (13:18,3, ffprobe) a escala 0,5 (historia/out/ep2-a2.mp4, fuera de git). Render medido: 4708 s el completo (concurrency 4) + 1325 s para rehacer la ESC 9 tras corregir dos tramos en negro (+93 s de unión con ffmpeg). Voz: solo la toma 0 de s09 regenerada (eleven_v4); s00–s08 sin cambios y 28 pausas alargadas resueltas en el montaje (voz_respiros, 62,0 s). Higgsfield: 8 créditos medidos (677 → 669). Corcho de 87 piezas, 54 flechas, 8 actas, 4 hilos crudos. Falta: visto bueno de Gerson; subir recursos a R2; pendientes_compartidos_A2.md.
   - Evidencia: [002-saqueo-patriota/revision_A2_2026-12-01.md](historia/videos/002-saqueo-patriota/revision_A2_2026-12-01.md) · [002-saqueo-patriota/escenas.json](historia/videos/002-saqueo-patriota/escenas.json) · [002-saqueo-patriota/pendientes_compartidos_A2.md](historia/videos/002-saqueo-patriota/pendientes_compartidos_A2.md) · [002-saqueo-patriota/mascotas_A2.json](historia/videos/002-saqueo-patriota/mascotas_A2.json)
+- [x] **Ep. 2 Saqueo patriota: animatic A3 sobre la línea de tiempo (guion v5 con los recortes de la fe; ocho tomas nuevas; motor compartido con el Ep. 1; dos carriles, dos bandos, 17 ventanas, 10 mascotas y coda)** `e2e-saqueo-animatic-a3` — ✅ hecho
+  - Entregable: historia/videos/002-saqueo-patriota/revision_A3_2026-12-02.md + animatic_construir.py + animatic_escenas.py + escenas.json + voz_palabras.json; historia/scripts/riel_motor.py; historia/out/ep2-a3.mp4 y ep2-a3-vista.mp4 (fuera de git)
+  - Depende de: `e2d-saqueo-animatic-a2`, `e1e-ep1-animatic-a4`
+  - Prevista: — · Real: 2026-12-02
+  - Tiempo: H ¿? · A ¿? · R 2784 s en contenedor · tokens ¿?
+  - Nota: 1008,37 s (16:48,4), 30 251 cuadros, medidos con ffprobe en el MP4 a escala 0,5 (A2: 798,3 s); −16,2 LUFS. render_s es la suma de los trece tramos de 2500 cuadros (concurrency 3; 2,76 s por segundo de video): el contenedor se reinició a mitad del primer render completo, que no se midió. Voz: ocho tomas regeneradas (eleven_v4), s05 y s07 conservadas; sin palabra equivocada confirmada por dos transcriptores. 314 anclas de voz comprobadas; el escenas.json del Ep. 1 sale idéntico con el motor compartido. Revisión visual del agente; sin ver por Gerson. 0 créditos de Higgsfield.
+  - Evidencia: [002-saqueo-patriota/revision_A3_2026-12-02.md](historia/videos/002-saqueo-patriota/revision_A3_2026-12-02.md) · [002-saqueo-patriota/escenas.json](historia/videos/002-saqueo-patriota/escenas.json) · [002-saqueo-patriota/narracion_tiempos.json](historia/videos/002-saqueo-patriota/narracion_tiempos.json) · [002-saqueo-patriota/voz_palabras.json](historia/videos/002-saqueo-patriota/voz_palabras.json) · [002-saqueo-patriota/subtitulos.es.srt](historia/videos/002-saqueo-patriota/subtitulos.es.srt) · [002-saqueo-patriota/publicacion.md](historia/videos/002-saqueo-patriota/publicacion.md) · [scripts/riel_motor.py](historia/scripts/riel_motor.py)
 - [x] **Dirección del expediente: corcho, flechas, acta, rostros y respiros** `serie-direccion-expediente` — ✅ hecho
   - Entregable: Documento de dirección con las ideas de Gerson, referencias guardadas y orden de trabajo.
   - Prevista: — · Real: 2026-12-01

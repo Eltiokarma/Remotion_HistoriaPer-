@@ -946,6 +946,11 @@
       "bytes": 937424,
       "subido": "2026-12-01"
     },
+    "public/compartido/imagenes/expediente/mascotas/gato/red-pescado-sin-nudo.png": {
+      "sha256": "7b5720c43e5e1c2d117324d5beaa5c47c1f9cadeb873c361fb7ebbc282212880",
+      "bytes": 378605,
+      "subido": "2026-12-02"
+    },
     "public/compartido/imagenes/expediente/mascotas/gato/red-pescado.png": {
       "sha256": "b58e38a03ad5df8796c7e9e99de309f5fc2f67b79317c65797202936b6cf2281",
       "bytes": 446005,
@@ -1490,6 +1495,36 @@
       "sha256": "b22c7c024ab0879210e61b047b27502f1f8f409e618d4670aaa342adf6ccdb4e",
       "bytes": 1627350,
       "subido": "2026-12-01"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/banderas/britanica-mercante.png": {
+      "sha256": "a117f0911aebc3e4265c8e26f96f5e92411b8dbc58ab97960e846c663d9105fd",
+      "bytes": 2666,
+      "subido": "2026-12-02"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/banderas/chilena-1817.png": {
+      "sha256": "469d9f7f5ba212c1888a0cc6162183ace8ba72dd154f9abce3e020b791d281fd",
+      "bytes": 1663,
+      "subido": "2026-12-02"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/banderas/espanola-guerra-1785.png": {
+      "sha256": "fa0b6c6a83120544b0277da2522f6b297e235623740def793c7f205216433970",
+      "bytes": 1882,
+      "subido": "2026-12-02"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/banderas/estados-unidos.png": {
+      "sha256": "03bd0c56a3fa8cf25268b2c158e0486cd13b72bca85a01e9b929a3ffad688219",
+      "bytes": 2944,
+      "subido": "2026-12-02"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/banderas/francesa-blanca.png": {
+      "sha256": "df32cf85203bea94464104835543366f6cc55862738308be6ff73582d3943869",
+      "bytes": 1065,
+      "subido": "2026-12-02"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/banderas/peru-1820.png": {
+      "sha256": "eb8c5fa25db41a3cc3be82a691bf9c8eb87cb535f25af82f47277370d0e82c5e",
+      "bytes": 2866,
+      "subido": "2026-12-02"
     },
     "public/videos/002-saqueo-patriota/imagenes/higgsfield/fondos/arequipa-volcan-camino-4k.png": {
       "sha256": "2c02dd895ab7607d7219e474908b3442bf1d72ded7c835b5b45239c18bced0b7",
