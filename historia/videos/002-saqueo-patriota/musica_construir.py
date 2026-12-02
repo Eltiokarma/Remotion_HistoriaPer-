@@ -1,4 +1,4 @@
-"""Música continua del Ep. 2 (A2, 1 de diciembre de 2026; igual que el A1): una pista por escena que cubre toda la escena (modelo: el Ep. 1).
+"""Música continua del Ep. 2 (A3, 2 de diciembre de 2026; igual que el A1 y el A2): una pista por escena que cubre toda la escena (modelo: el Ep. 1).
 
     python3 historia/videos/002-saqueo-patriota/musica_construir.py            → todas las escenas
     python3 historia/videos/002-saqueo-patriota/musica_construir.py s01 s09    → solo esas
@@ -33,7 +33,7 @@ PLAN = {  # tensión al abrir, respiro en la exposición, pico en la ESC 7, cier
 
 
 # El tema del canal suena solo al final (CLAUDE §1.3): entra con «Próximo episodio» (s09, frase 22) sobre la cola de 10 s.
-TEMA = {"s09": {"pista": M1 + "s07-tema.mp3", "frase": 25, "antes": 1.5, "db": 2.0}}   # v4: «Próximo episodio» es la frase 25
+TEMA = {"s09": {"pista": M1 + "s07-tema.mp3", "frase": 29, "antes": 1.5, "db": 2.0}}   # v5 con recortes (A3): «Próximo episodio» es la frase 29
 
 
 def dur(f):
@@ -78,7 +78,7 @@ for s, fuentes in PLAN.items():
                f"[{k}]silenceremove=start_periods=1:start_threshold=-45dB,volume={tema['db']}dB,atrim=0:{resto:.2f},"
                f"afade=t=out:st={resto - 2.5:.2f}:d=2.5[tema];[base][tema]acrossfade=d=3:c1=tri:c2=tri,alimiter=limit=0.95")
         L = L_tema
-    out = PUB / "002-saqueo-patriota" / "musica" / f"{s}-a2.mp3"
+    out = PUB / "002-saqueo-patriota" / "musica" / f"{s}-a3.mp3"
     out.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", *args, "-filter_complex", fc, "-b:a", "128k", str(out)], check=True)
     print(s, f"{L:.1f} s", out.name, f"{out.stat().st_size / 1e6:.1f} MB")

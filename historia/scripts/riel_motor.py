@@ -388,8 +388,8 @@ class Esc:
         for v in self.vent:
             if v["a"] > 0:
                 p = P[v["id"]]
-                tomas.append({"en": v["a"], "dura": 1.25, "x": p["x"], "y": p["y"] - (MARCO["pie"] - MARCO["lado"]) / 2, "escala": round(1920 / (p["ancho"] - 2 * MARCO["lado"]), 3), "peso": "pesado",
-                              "motivo": f"entra en la foto «{p['pie']}», que cobra vida (transición 1)", "ano": EP.piezas[v["id"]][3], "ventana": True})
+                tomas.append({"en": v["a"], "dura": 0.04 if v.get("corte") else 1.25, "x": p["x"], "y": p["y"] - (MARCO["pie"] - MARCO["lado"]) / 2, "escala": round(1920 / (p["ancho"] - 2 * MARCO["lado"]), 3), "peso": "pesado",
+                              "motivo": (f"corte por coincidencia de forma a la foto «{p['pie']}» (transición 5)" if v.get("corte") else f"entra en la foto «{p['pie']}», que cobra vida (transición 1)"), "ano": EP.piezas[v["id"]][3], "ventana": True})
         for g in grupos:
             ids = list(dict.fromkeys(g["ids"]))
             if not g.get("fijo"):   # lo que se nombró hace poco y está cerca sigue en cuadro
@@ -409,7 +409,7 @@ class Esc:
         for t in tomas:
             t["en"] = max(0.05, t["en"])
             dx = t["x"] - prev["x"]
-            if abs(dx) > 2400:      # un salto largo se recorre: viaje por el riel (transición 2)
+            if abs(dx) > 2400 and not t.get("abre"):      # un salto largo se recorre: viaje por el riel (transición 2). `abre`: una vista que se abre (Ep. 2 A3) no inclina el tablero
                 D = round(min(4.2, max(2.4, abs(dx) / 2600)), 2)
                 llegada = t["en"] + (0 if t.get("ventana") else t["dura"])
                 via = {"en": round(max(0.05, llegada - D), 2), "dura": D, "peso": "solemne", "viaje": 14 if dx > 0 else -14, "anticipa": 0.012, "ano": t["ano"],
@@ -436,6 +436,7 @@ class Esc:
         for t in out:
             cur.append({"en": t["en"], "dura": t["dura"], "ano": round(t.pop("ano"), 2), "peso": "solemne" if t.get("viaje") else "pesado"})
             t.pop("ventana", None)
+            t.pop("abre", None)
         return out, cur
 
     def cierra(self):

@@ -68,7 +68,9 @@ export const PestanaBando: React.FC<{ bando: BandoSimple; tam: number; palabra?:
  */
 export const MarcoBando: React.FC<{ bando: Bando | null; ancho: number; grosor?: number; tam?: number; sinPalabra?: boolean;
   /** Marco partido que todavía no se completó (0–1): cuánto le falta a la mitad almagre. Con 1 solo se ve la mitad añil y su pestaña; la otra mitad es papel con borde punteado. */
-  falta?: number; children: ReactNode }> = ({ bando, ancho, grosor, tam, sinPalabra = false, falta = 0, children }) => {
+  falta?: number;
+  /** Otra palabra para la pestaña de un bando simple (CUIDÓ en vez de DENUNCIÓ). */
+  palabra?: string; children: ReactNode }> = ({ bando, ancho, grosor, tam, sinPalabra = false, falta = 0, palabra: otra, children }) => {
   if (!bando) return <div style={{ position: 'relative', width: ancho }}>{children}</div>;
   const g = grosor ?? Math.max(7, ancho * 0.055);
   const fs = tam ?? Math.max(18, ancho * 0.082);
@@ -86,7 +88,7 @@ export const MarcoBando: React.FC<{ bando: Bando | null; ancho: number; grosor?:
     <div style={{ position: 'relative', width: ancho }}>
       <div style={{ position: 'absolute', left: -g, right: -g, top: -g, bottom: -g, background: fondo }} />
       {bando === 'doble' && falta > 0 ? <div style={{ position: 'absolute', left: -g, right: -g, top: -g, bottom: -g, background: medio, opacity: falta, outline: `2px dashed ${ALMAGRE}`, outlineOffset: -2 }} /> : null}
-      {bando === 'doble' ? [pestana('investigado', false, undefined, 1 - falta), pestana('denuncio', true)] : bando === 'acusado' ? pestana('investigado', false, 'ACUSADO') : pestana(bando)}
+      {bando === 'doble' ? [pestana('investigado', false, undefined, 1 - falta), pestana('denuncio', true)] : bando === 'acusado' ? pestana('investigado', false, 'ACUSADO') : pestana(bando, false, otra)}
       <div style={{ position: 'relative' }}>{children}</div>
     </div>
   );

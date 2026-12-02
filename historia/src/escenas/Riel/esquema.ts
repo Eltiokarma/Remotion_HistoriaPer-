@@ -43,6 +43,8 @@ const pieza = z.object({
   bando: z.enum(['investigado', 'denuncio', 'doble', 'acusado']).nullable().default(null),
   /** Marco partido (`doble`) que se completa en pantalla: hasta ese segundo solo se ve la mitad añil (Ep. 2: La Fuente). Sin él, completo. */
   completa: z.number().optional(),
+  /** Palabra de la pestaña si no es la del bando (p. ej. CUIDÓ en vez de DENUNCIÓ). No vale para el marco partido. */
+  palabra: z.string().optional(),
   /** Debajo de la pestaña: de quién es la acusación («SEGÚN ULLOA»). */
   segun: z.string().optional(),
   sello: z.object({ texto: z.string(), tono: z.enum(['rojo', 'apagado', 'tinta', 'azul', 'ocre', 'gris', 'continua']), en: z.number() }).optional(),

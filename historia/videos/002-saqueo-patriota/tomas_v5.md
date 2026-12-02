@@ -325,3 +325,7 @@ Frases de la toma vieja que salen o se reescriben:
 - «Para canjear los bonos viejos, los comisionados eligieron una casa de Londres que Quiroz llama de dudoso prestigio.»
 - «Esa deuda también se iba a pagar con el guano.»
 
+
+## Estado después del A3 (2 de diciembre de 2026)
+
+Las ocho escenas se regeneraron (`eleven_v4`, voz `sku3dGbfu1taqEDqvHsQ`, una toma por escena; s03 en dos tramos por el silencio y s09 con «Próximo episodio» conservada), **ya con los recortes de la fe** (`revision_manuscrito_v5_fe.md`, §6), así que la cuenta de frases de arriba cambia: s01 20 (sale «La de adentro venía de lejos.»), s03 15 (sale la frase de Sucre; el silencio pasa a la frase 13), s08 16 (sale el párrafo de Vizcarra) y s09 30 (salen «Lo llamaron un mal mayor…» y «Los contratos de los comisionados se criticaron después…»; el corte antes de «Próximo episodio» es la frase 28). Total: 2475 palabras. s05 y s07 conservan su toma; sus pausas nuevas van en `respiros_montaje`. Medidas, cotejo con dos transcriptores y lo que queda para el oído de Gerson: `revision_A3_2026-12-02.md`, §1.

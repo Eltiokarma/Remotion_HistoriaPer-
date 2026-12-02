@@ -68,7 +68,7 @@ Los colectivos investigados (`oficiales_premiados`, `diplomaticos_londres`, `con
 
 ## 4. Campos que el v5 llena
 
-- **Fechas para el riel.** `linea.json` da la fecha de cada hito. Las que el libro no da van marcadas `[VERIFICAR]` allí (30 hitos); conviene un campo `fecha_riel` por persona cuando se resuelvan.
+- **Fechas para el riel.** `linea.json` da la fecha de cada hito. Las que el libro no da van marcadas `[VERIFICAR]` allí (18 hitos después de la pasada de fe y de los recortes del A3; ocho de ellos se dibujan como barra punteada «por esos años»); conviene un campo `fecha_riel` por persona cuando se resuelvan.
 - **`exageracion`** de `la_fuente`: suma un **reloj de oro** a la cadena mediana y los lentes (misma base: Q, pp. 142–143). `quiros`: lentes en la esquina de arriba de la cartulina (pendiente 6 del A2). `osma` y `barreda`: suman **dos puros**, con Murrieta (Q, p. 179).
 - **`expresiones`** (campo nuevo, §17.7), cada una con su hecho: `la_fuente`: `acusador` (p. 138, n. 27) y `mañoso` (pp. 142–143); `paroissien`: `cerrando_un_trato` (p. 137); `bolivar`: `ansioso` (p. 139: «esperaba ansiosamente los fondos del préstamo»); `vidal`: `firme` (p. 165, según su propia memoria).
 - **Puros** (utilería de negociación, §17.7): `paroissien` y `kinder` (p. 137).
