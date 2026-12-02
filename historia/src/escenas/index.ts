@@ -17,6 +17,7 @@ import { Denunciantes } from './Denunciantes/Escena';
 import { Marcador } from './Marcador/Escena';
 import { Gancho } from './Gancho/Escena';
 import { Mesa } from './Mesa/Escena';
+import { Riel } from './Riel/Escena';
 import type { NombreEscena } from './esquemas';
 
 /** Componente de cada escena del catálogo (ver ./esquemas.ts). */
@@ -40,4 +41,5 @@ export const COMPONENTES: Record<NombreEscena, React.FC<EscenaProps<any>>> = {
   Marcador,
   Gancho,
   Mesa,
+  Riel,
 };

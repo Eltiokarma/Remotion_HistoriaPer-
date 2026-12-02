@@ -54,6 +54,8 @@ export const esquemaHito = z.object({
   previa: z.string().optional(),
   /** Motivo por el que no puede ir a un render final (fecha dudosa, falta la página). */
   verificar: z.string().optional(),
+  /** Fila de su barra bajo la cinta (riel arriba). Sin ella, el orden entre los hitos con barra (muestra 20). Ep. 1 A4: con muchas barras, el constructor reparte filas solo entre las que se pisan. */
+  fila: z.number().int().min(0).optional(),
 });
 
 export const esquemaLinea = z.object({
@@ -158,10 +160,12 @@ export const RielMundo: React.FC<{
    * la cinta, una fila por barra, en el orden de `linea.hitos`. `ambos` es la forma de la muestra A (hitos a los dos lados).
    */
   lado?: 'ambos' | 'abajo';
-}> = ({ linea, camara, t, y = 0, estados, cursor = null, tendida = 1, lado = 'ambos' }) => {
+  /** Riel arriba: a qué distancia del eje cuelgan las etiquetas (por defecto `FRANJA`; con tres filas de barras hace falta más). */
+  franja?: { cerca: number; lejos: number };
+}> = ({ linea, camara, t, y = 0, estados, cursor = null, tendida = 1, lado = 'ambos', franja = FRANJA }) => {
   const soloAbajo = lado === 'abajo';
   const conBarra = linea.hitos.filter((h) => h.hasta !== null);
-  const filaDe = (id: string) => Math.max(0, conBarra.findIndex((h) => h.id === id));
+  const filaDe = (id: string) => conBarra.find((h) => h.id === id)?.fila ?? Math.max(0, conBarra.findIndex((h) => h.id === id));
   const v = vistaDe(camara);
   const total = anchoDe(linea);
   const izq = Math.max(-40, v.x0), der = Math.min((total + 40) * tendida, v.x1);
@@ -272,7 +276,7 @@ export const RielMundo: React.FC<{
         const s = soloAbajo ? 1 : h.carril === 'arriba' ? -1 : 1;
         const foco = e.foco ?? 1;
         const rebote = e.en < 0 ? 0 : asienta(t, e.en + 0.3, 5, 22, 9);
-        const yEt = (soloAbajo ? y + (h.carril === 'arriba' ? FRANJA.cerca : FRANJA.lejos) : y + s * (CUELGA + (h.hasta !== null ? 38 : 0))) + s * rebote;
+        const yEt = (soloAbajo ? y + (h.carril === 'arriba' ? franja.cerca : franja.lejos) : y + s * (CUELGA + (h.hasta !== null ? 38 : 0))) + s * rebote;
         const color = h.bando && h.bando !== 'doble' ? BANDOS[h.bando].color : OCRE_OSCURO;
         const dudoso = !!h.verificar || !h.fuente.trim();
         return (

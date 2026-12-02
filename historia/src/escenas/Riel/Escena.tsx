@@ -1,0 +1,271 @@
+import type { ReactNode } from 'react';
+import { AbsoluteFill, Img, staticFile, useCurrentFrame } from 'remotion';
+import type { z } from 'zod';
+import { Sfx } from '../../components/audio/Sfx';
+import { Acta, SelloTinta } from '../../components/expediente/Acta';
+import { BANDOS, MarcoBando } from '../../components/expediente/Bandos';
+import { camara3D, Capa, enVista, LuzTablero, Mundo3D, vaYVuelve, vistaDe, type Camara } from '../../components/expediente/Camara3D';
+import { Hilo, Pieza, TINTA } from '../../components/expediente/Corcho';
+import { CorchoSinFin } from '../../components/expediente/CorchoSinFin';
+import { Cuervo, POSES_CUERVO, type PoseCuervo } from '../../components/expediente/Cuervo';
+import { Flecha } from '../../components/expediente/Flecha';
+import { encendido, enFoco } from '../../components/expediente/Foco';
+import { FotoExpediente } from '../../components/expediente/Foto';
+import { anoDe, anoDeX, RielCuadro, RielMundo, type EstadoHito } from '../../components/expediente/Linea';
+import { Exageracion, Recorte } from '../../components/expediente/Recorte';
+import { Sorpresa } from '../../components/expediente/Sorpresa';
+import { sombraCaja, sombraSilueta } from '../../components/expediente/sombras';
+import { CarpetaQueCruza, CruzaYTapa } from '../../components/expediente/Transiciones';
+import { FueraDeMarco, salida, Utileria } from '../../components/expediente/Utileria';
+import { clamp, mix, tramo } from '../../direction/anim';
+import type { EscenaProps } from '../../esquema';
+import { fuente } from '../../estilo/fuentes';
+import { Mesa } from '../Mesa/Escena';
+import type { esquema } from './esquema';
+
+type P = z.infer<typeof esquema>;
+type Pz = P['piezas'][number];
+
+const PAPEL = '#f1eadb';
+const OCRE_OSCURO = '#6b5332';
+/** Marco de papel de una ventana (px del mundo): lados y arriba, y abajo (donde va el pie). El constructor usa los mismos. */
+export const MARCO_VENTANA = { lado: 14, pie: 46 };
+const lineas = (x?: string | string[]): string[] => (x === undefined ? [] : Array.isArray(x) ? x : [x]);
+const altoFoto = (ancho: number, aspecto = 0.8) => (ancho * 0.88) / aspecto + ancho * 0.26;
+
+/** La cámara de la escena: las tomas, la inclinación de los viajes por el riel y la deriva lenta de los planos quietos (§19). */
+const camaraEn = (t: number, p: P): Camara => {
+  const c = camara3D(t, p.inicio, p.tomas);
+  for (const m of p.tomas) {
+    if (!m.viaje) continue;
+    const k = vaYVuelve(t, m.en, m.dura, 0.3, 0.45);
+    c.giroY += m.viaje * k; c.fugaX += m.viaje * 24 * k; c.giroX += 2 * k;
+  }
+  const d = clamp((2.4 - c.escala) / 0.9) * p.deriva; // dentro de una ventana manda el paneo de su escenario
+  c.fugaX += d * 130 * Math.sin((2 * Math.PI * t) / 17);
+  c.fugaY += d * 70 * Math.sin((2 * Math.PI * t) / 11 + 1);
+  c.giroY += d * 1.5 * Math.sin((2 * Math.PI * t) / 23 + 2);
+  c.giroX += d * 0.8 * Math.sin((2 * Math.PI * t) / 19 + 0.5);
+  return c;
+};
+
+const Cabecera: React.FC<{ bando: Pz['bando']; segun?: string; tam: number }> = ({ bando, segun, tam }) => {
+  if (!bando && !segun) return null;
+  const b = bando && bando !== 'doble' ? BANDOS[bando] : null;
+  return (
+    <div style={{ background: b ? b.color : '#8a7a62', color: '#f6f0e2', fontFamily: fuente.maquina, fontSize: tam * 0.6, lineHeight: 1.15, letterSpacing: '0.1em', padding: `${tam * 0.2}px ${tam * 0.45}px ${tam * 0.14}px`,
+      borderRadius: b?.forma === 'redonda' ? `${tam * 0.4}px ${tam * 0.4}px 0 0` : 0, clipPath: b?.forma === 'cortada' ? `polygon(${tam * 0.5}px 0, 100% 0, 100% 100%, 0 100%, 0 ${tam * 0.5}px)` : undefined }}>
+      {b ? b.palabra : 'SIN BANDO'}{segun ? ` · ${segun}` : ''}
+    </div>
+  );
+};
+
+/** Una pieza del tablero, según su tipo. `video`/`escena` solo los usa la ventana (lleva una Mesa adentro). */
+const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz['mesa']>) => ReactNode }> = ({ p, t, mesa }) => {
+  const cae = p.en < 0 ? undefined : p.en + 0.42;
+  const ap = p.apaga ? 1 - 0.55 * encendido(t, p.apaga) : 1;
+  if (p.sale !== undefined && t >= p.sale + 0.4) return null;
+  const op = (p.sale !== undefined ? 1 - tramo(t, p.sale, 0.4, 'natural') : 1) * ap;
+  if (p.tipo === 'tira') {
+    const k = p.en < 0 ? 1 : tramo(t, p.en, 0.3, 'tenso');
+    if (k <= 0) return null;
+    return (
+      <div style={{ position: 'absolute', left: p.x, top: p.y, transform: `translate(-50%, -50%) rotate(${p.rot}deg) scale(${mix(1.18, 1, k)})`, opacity: clamp(k * 3) * op, background: PAPEL, color: TINTA,
+        padding: `${p.tam * 0.32}px ${p.tam * 0.6}px ${p.tam * 0.26}px`, borderLeft: `${Math.max(4, p.tam * 0.2)}px solid ${p.filete ?? TINTA}`, boxShadow: sombraCaja(3, p.tam / 26), whiteSpace: 'nowrap' }}>
+        {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam, lineHeight: 1.14, letterSpacing: '0.03em' }}>{l}</div>)}
+        {p.sub ? <div style={{ fontFamily: fuente.mono, fontSize: p.tam * 0.62, lineHeight: 1.2, color: OCRE_OSCURO, marginTop: p.tam * 0.1 }}>{p.sub}</div> : null}
+      </div>
+    );
+  }
+  if (p.tipo === 'recorte') {
+    if (!p.src) return null;
+    return <div style={{ opacity: op }}><Recorte id={p.id} t={t} x={p.x} y={p.y} ancho={p.ancho} rot={p.rot} src={p.src} semitono={false} borde={0} entra={p.en} desde={p.desde ?? [0, -180]} flota={5} /></div>;
+  }
+  if (p.tipo === 'fuera') {
+    if (!p.src || !p.px || t < p.en) return null;
+    const k = salida(t, p.en) * (p.sale !== undefined ? 1 - tramo(t, p.sale, 0.3, 'natural') : 1);
+    return <FueraDeMarco src={p.src} px={p.px} x={p.x} y={p.y} ancho={p.ancho} k={k} t={t} en={p.en} giro={2} altura={70} />;
+  }
+  const chincheY = p.tipo === 'foto' ? -altoFoto(p.ancho, p.aspecto) / 2 + 12 : undefined;
+  let cuerpo: ReactNode = null;
+  if (p.tipo === 'foto') {
+    cuerpo = (
+      <MarcoBando bando={p.bando} ancho={p.ancho} tam={Math.max(20, p.ancho * 0.1)}>
+        <FotoExpediente src={p.src} origen={[p.origen, p.origen]} recorte={p.recorte ?? { cx: 0.5, cy: 0.42, ancho: 0.5 }} ancho={p.ancho} aspecto={p.aspecto} pie={p.pie}>
+          {p.exagera ? <Exageracion t={t} en={p.exagera.en} nivel={p.exagera.nivel} lentes={p.exagera.lentes} padre={p.ancho} ojos={[0.5, 0.36]} cuello={[0.5, 0.2]} /> : null}
+          {p.utileria ? <Utileria t={t} en={p.utileria.en} paso={0.22} padre={p.ancho} piezas={p.utileria.piezas} /> : null}
+          {(p.pegados ?? []).map((g, i) => { const k = tramo(t, g.en, 0.2, 'tenso'); return k <= 0 ? null : (
+            <Img key={i} src={staticFile(g.src)} style={{ position: 'absolute', left: g.x * p.ancho, top: g.y * p.ancho, width: g.ancho * p.ancho, transform: `translate(-50%, -50%) rotate(${g.rot}deg) scale(${mix(1.4, 1, k)})`, opacity: clamp(k * 3), filter: sombraSilueta(3) }} />); })}
+          {p.sello && t >= p.sello.en ? (
+            <div style={{ position: 'absolute', left: '50%', top: '58%', transform: `translate(-50%, -50%) rotate(-9deg) scale(${mix(1.6, 1, tramo(t, p.sello.en, 0.16, 'tenso'))})` }}>
+              <SelloTinta id={`sello-${p.id}`} texto={p.sello.texto} tono={p.sello.tono} ancho={p.ancho * 0.92} semilla={p.id.length * 7} />
+            </div>) : null}
+        </FotoExpediente>
+        {p.segun ? <div style={{ position: 'absolute', left: '50%', bottom: -p.ancho * 0.1, transform: 'translateX(-50%) rotate(-1.5deg)', background: PAPEL, color: TINTA, fontFamily: fuente.maquina, fontSize: Math.max(17, p.ancho * 0.085), letterSpacing: '0.08em', padding: '4px 10px 2px', whiteSpace: 'nowrap', boxShadow: `inset 0 0 0 1px ${TINTA}55, ${sombraCaja(2)}` }}>{p.segun}</div> : null}
+      </MarcoBando>
+    );
+  } else if (p.tipo === 'ficha') {
+    cuerpo = (
+      <div style={{ width: p.ancho }}>
+        <Cabecera bando={p.bando} segun={p.segun} tam={p.tam} />
+        <div style={{ background: PAPEL, color: TINTA, padding: `${p.tam * 0.4}px ${p.tam * 0.5}px ${p.tam * 0.34}px`, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.14)', borderLeft: p.filete ? `${p.tam * 0.24}px solid ${p.filete}` : undefined }}>
+          {p.titulo ? <div style={{ fontFamily: fuente.imprenta, fontSize: p.tam * 1.12, lineHeight: 1.04, letterSpacing: '0.03em' }}>{p.titulo}</div> : null}
+          {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam * 0.78, lineHeight: 1.2, marginTop: i === 0 && p.titulo ? p.tam * 0.2 : 0 }}>{l}</div>)}
+          {p.sub ? <div style={{ fontFamily: fuente.mono, fontSize: p.tam * 0.56, lineHeight: 1.2, color: OCRE_OSCURO, marginTop: p.tam * 0.16 }}>{p.sub}</div> : null}
+        </div>
+        {p.sello && t >= p.sello.en ? (
+          <div style={{ position: 'absolute', right: -p.ancho * 0.08, bottom: -p.ancho * 0.1, transform: `rotate(-8deg) scale(${mix(1.6, 1, tramo(t, p.sello.en, 0.16, 'tenso'))})`, transformOrigin: '70% 70%' }}>
+            <SelloTinta id={`sello-${p.id}`} texto={p.sello.texto} tono={p.sello.tono} ancho={p.ancho * 0.62} semilla={p.id.length * 7} />
+          </div>) : null}
+      </div>
+    );
+  } else if (p.tipo === 'imagen') {
+    cuerpo = (
+      <div style={{ background: '#f3eee3', padding: `${p.ancho * 0.04}px ${p.ancho * 0.04}px ${p.pie ? p.ancho * 0.15 : p.ancho * 0.04}px`, position: 'relative', boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.12)' }}>
+        {p.src ? <Img src={staticFile(p.src)} style={{ width: '100%', display: 'block', aspectRatio: p.aspecto ? String(p.aspecto) : undefined, objectFit: 'cover' }} /> : null}
+        {p.pie ? <div style={{ position: 'absolute', left: 0, right: 0, bottom: p.ancho * 0.03, textAlign: 'center', fontFamily: fuente.maquina, fontSize: Math.max(18, p.ancho * 0.075), color: TINTA, lineHeight: 1, whiteSpace: 'nowrap' }}>{p.pie}</div> : null}
+        {p.recreacion ? <div style={{ position: 'absolute', right: p.ancho * 0.05, top: p.ancho * 0.05, background: 'rgba(35,26,18,.82)', color: '#f1eadb', fontFamily: fuente.mono, fontSize: Math.max(13, p.ancho * 0.05), padding: '2px 6px', letterSpacing: '0.1em' }}>RECREACIÓN</div> : null}
+      </div>
+    );
+  } else if (p.tipo === 'ventana') {
+    const w = p.ancho - 2 * MARCO_VENTANA.lado;
+    cuerpo = (
+      <div style={{ background: '#f3eee3', padding: `${MARCO_VENTANA.lado}px ${MARCO_VENTANA.lado}px ${MARCO_VENTANA.pie}px`, position: 'relative', boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.12)' }}>
+        <div style={{ position: 'relative', width: w, height: (w * 9) / 16, overflow: 'hidden', background: '#2a2420' }}>
+          <div style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: `scale(${w / 1920})`, transformOrigin: '0 0' }}>{p.mesa ? mesa(p.mesa) : null}</div>
+        </div>
+        {p.pie ? <div style={{ position: 'absolute', left: 0, right: 0, bottom: 9, textAlign: 'center', fontFamily: fuente.maquina, fontSize: 27, color: TINTA, lineHeight: 1, whiteSpace: 'nowrap' }}>{p.pie}</div> : null}
+      </div>
+    );
+  }
+  const alto = p.alto ?? (p.tipo === 'foto' ? altoFoto(p.ancho, p.aspecto) : p.tipo === 'ventana' ? ((p.ancho - 28) * 9) / 16 + 60 : p.ancho * 0.5);
+  return (
+    <div style={{ opacity: op }}>
+      <Pieza x={p.x} y={p.y} ancho={p.ancho} rot={p.rot} cae={cae} t={t} caja={p.tipo !== 'foto'}
+        chinche={{ color: p.tipo === 'foto' ? (p.bando === 'investigado' ? 'negra' : 'crema') : 'ocre', dx: p.tipo === 'foto' ? p.ancho * 0.3 : 0, dy: chincheY ?? -alto / 2 + 6, tam: 40 }}>
+        {cuerpo}
+      </Pieza>
+    </div>
+  );
+};
+
+type Clave = P['mascotas'][number]['claves'][number];
+const Mascota: React.FC<{ m: P['mascotas'][number]; t: number; frame: number }> = ({ m, t, frame }) => {
+  const c0 = m.claves[0];
+  if (t < c0.en || (m.sale !== undefined && t >= m.sale)) return null;
+  let x = c0.x, y = c0.y, alto = c0.alto ?? m.alto, zc = c0.z ?? m.z, op = c0.opacidad ?? 1, arco = 0;
+  let ult: Clave = c0;
+  for (const c of m.claves.slice(1)) {
+    const k = tramo(t, c.en, c.dura, 'natural');
+    if (k <= 0) break;
+    if (k < 1 && c.dura > 0.3) arco = Math.sin(k * Math.PI) * Math.min(120, Math.hypot(c.x - x, c.y - y) * 0.14);
+    x = mix(x, c.x, k); y = mix(y, c.y, k); alto = mix(alto, c.alto ?? alto, k); zc = mix(zc, c.z ?? zc, k); op = mix(op, c.opacidad ?? op, k);
+    ult = c;
+  }
+  let pose = ult.pose ?? 'frente';
+  if (pose === 'vuela') pose = Math.floor(frame / 4) % 2 === 0 ? 'vuela-arriba' : 'vuela-abajo';
+  const volando = pose.startsWith('vuela');
+  return (
+    <Capa z={zc + (volando ? 60 : 0)}>
+      {m.especie === 'cuervo' && pose in POSES_CUERVO ? (
+        <Cuervo pose={pose as PoseCuervo} x={x} y={y - arco} alto={alto} giro={ult.giro ?? 0} voltea={ult.voltea} opacidad={op} enChinche={(ult.enChinche ?? false) && !volando} />
+      ) : (
+        <Img src={staticFile(`compartido/imagenes/expediente/mascotas/${m.especie}/${m.especie}-${pose}.png`)} style={{ position: 'absolute', left: x, top: y - arco, height: alto, opacity: op,
+          transform: `translate(-50%, -100%) scaleX(${ult.voltea ? -1 : 1}) rotate(${ult.giro ?? 0}deg)`, transformOrigin: '50% 100%', filter: m.detras ? undefined : sombraSilueta(5) }} />
+      )}
+    </Capa>
+  );
+};
+
+/** El expediente sobre la línea de tiempo (ver esquema.ts). */
+export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
+  const fps = video.fps;
+  const frame = useCurrentFrame();
+  const t = frame / fps;
+  const cam = camaraEn(t, p);
+  const vista = vistaDe(cam);
+  const linea = p.linea;
+
+  const estados: Record<string, EstadoHito> = {};
+  for (const [id, h] of Object.entries(p.hitos)) {
+    if ((h.en >= 0 && t < h.en) || (h.sale !== undefined && t >= h.sale)) continue;
+    const e: EstadoHito = { en: h.etiqueta ? h.en : undefined, foco: h.foco ? mix(0.3, 1, encendido(t, h.foco)) : 1 };
+    const hito = linea.hitos.find((x) => x.id === id);
+    if (h.barra && hito && hito.hasta !== null && (h.barra.en < 0 || t >= h.barra.en)) {
+      const a0 = anoDe(hito.fecha), a1 = h.barra.hasta ?? hito.hasta;
+      e.barraHasta = h.barra.en < 0 ? a1 : mix(a0, a1, tramo(t, h.barra.en, h.barra.dura, 'pesado'));
+    }
+    estados[id] = e;
+  }
+  let cursor = p.cursor.ano;
+  for (const m of p.cursor.mueve) cursor = mix(cursor ?? m.ano, m.ano, tramo(t, m.en, m.dura, m.peso));
+
+  // cambio de foco entre capas: la pieza que se levanta, y el tablero que se desenfoca
+  const enfocada = p.piezas.find((q) => q.foco && t >= q.foco[0] - 0.1 && t < q.foco[1] + 1);
+  const kFoco = enfocada?.foco ? tramo(t, enfocada.foco[0], 0.8, 'pesado') * (1 - tramo(t, enfocada.foco[1], 0.8, 'pesado')) : 0;
+  const filtro = kFoco > 0.01 ? `blur(${(3.2 * kFoco).toFixed(2)}px) brightness(${(1 - 0.3 * kFoco).toFixed(3)})` : undefined;
+
+  const mesa = (m: NonNullable<Pz['mesa']>) => <Mesa escena={escena} props={m} video={video} />;
+  const visibles = p.piezas.filter((q) => (q.en < 0 || t >= q.en - 0.45) && enVista(vista, q.x, q.y, q.ancho * 1.3, q.ancho * 1.5, 260));
+  const porZ = new Map<number, Pz[]>();
+  for (const q of visibles) { if (q === enfocada) continue; porZ.set(q.z, [...(porZ.get(q.z) ?? []), q]); }
+  const sx = (x: number) => x >= vista.x0 - 400 && x <= vista.x1 + 400;
+
+  // el riel de cuadro sale solo cuando la cinta queda fuera de cuadro (también en un acercamiento)
+  const bordeCinta = 540 + (52 - cam.y) * cam.escala;
+  const oculto = p.rielCuadro.oculto.some(([a, b]) => t >= a && t < b) || p.sorpresas.some((s) => t >= s.en && t < s.en + s.dura) || p.actas.some((a) => t >= a.en && t < a.hasta);
+  const kCuadro = oculto ? 0 : clamp((70 - bordeCinta) / 90);
+  const rotulo = p.rielCuadro.rotulos.find((r) => t >= r.desde && t < r.hasta)?.texto;
+
+  return (
+    <AbsoluteFill style={{ background: '#2a1c10' }}>
+      <Mundo3D camara={cam}>
+        <Capa z={0} filtro={filtro}>
+          <CorchoSinFin vista={vista} manchas={1} />
+          {p.hilos.filter((h) => sx(h.de[0]) || sx(h.a[0])).map((h, i) => <Hilo key={i} de={h.de} a={h.a} en={h.en} color={OCRE_OSCURO} t={t} />)}
+          {p.flechas.filter((f) => t >= f.en - 0.05 && (sx(f.de[0]) || sx(f.a[0]))).map((f, i) => {
+            const fo = enFoco(t, f.foco);
+            return <Flecha key={i} de={f.de} a={f.a} tipo={f.tipo} texto={f.texto} en={f.en} dura={f.dura} curva={f.curva} ladoRotulo={f.lado} estado={f.estado} tachaEn={f.tachaEn} escala={f.escala}
+              t={t} fps={fps} opacidad={fo.opacidad} opacidadRotulo={fo.opacidadRotulo} />;
+          })}
+        </Capa>
+        <Capa z={10} filtro={filtro}>
+          <RielMundo linea={linea} camara={cam} t={t} estados={estados} cursor={cursor} tendida={p.tiende === undefined ? 1 : tramo(t, p.tiende, 2.4, 'pesado')} lado="abajo" franja={p.franja} />
+        </Capa>
+        {p.mascotas.filter((m) => m.detras).map((m, i) => <Mascota key={`d${i}`} m={m} t={t} frame={frame} />)}
+        {[...porZ.entries()].sort((a, b) => a[0] - b[0]).map(([zz, qs]) => (
+          <Capa key={zz} z={zz} filtro={zz <= 26 ? filtro : undefined} opacidad={zz > 26 && kFoco > 0 ? 1 - 0.55 * kFoco : undefined}>
+            {qs.map((q) => <Dibuja key={q.id} p={q} t={t} fps={fps} mesa={mesa} />)}
+          </Capa>
+        ))}
+        {enfocada && visibles.includes(enfocada) ? (
+          <>
+            <Capa z={0}>
+              <div style={{ position: 'absolute', left: enfocada.x - enfocada.ancho / 2 + 40 * kFoco, top: enfocada.y - altoFoto(enfocada.ancho) / 2 + 70 * kFoco, width: enfocada.ancho, height: altoFoto(enfocada.ancho),
+                background: 'rgba(0,0,0,.5)', filter: `blur(${6 + 20 * kFoco}px)`, opacity: 0.75 * kFoco }} />
+            </Capa>
+            <Capa z={enfocada.z + 120 * kFoco}><Dibuja p={enfocada} t={t} fps={fps} mesa={mesa} /></Capa>
+          </>
+        ) : null}
+        {p.mascotas.filter((m) => !m.detras).map((m, i) => <Mascota key={`m${i}`} m={m} t={t} frame={frame} />)}
+      </Mundo3D>
+      <LuzTablero />
+      <RielCuadro linea={linea} arriba cursor={cursor ?? anoDeX(linea, cam.x)} k={kCuadro} rotulo={rotulo} />
+      {p.encima ? <AbsoluteFill><Mesa escena={escena} props={p.encima} video={video} /></AbsoluteFill> : null}
+      {p.actas.filter((a) => t >= a.en - 0.2 && t < a.hasta).map((a, i) => (
+        <AbsoluteFill key={i}>
+          <Acta t={t} entra={a.en - 1} cps={a.cps} bando={a.bando} encabezado="ACTA DEL EXPEDIENTE" sub={a.sub}
+            foto={{ src: a.foto.src, origen: [a.foto.origen, a.foto.origen], recorte: { cx: 0.5, cy: 0.42, ancho: 0.5 }, ancho: 300, estilo: 'clip' }}
+            nombre={a.campos[0]} cargo={a.campos[1]} filas={a.campos.slice(2)} sello={a.sello} />
+        </AbsoluteFill>
+      ))}
+      {p.sorpresas.map((s, i) => <Sorpresa key={i} t={t} en={s.en} dura={s.dura} />)}
+      {p.cruces.map((c, i) => (
+        <CruzaYTapa key={i} t={t} en={c.en} dura={c.dura} desde={c.desde} ancho={c.ancho} alto={c.alto} giro={c.src ? 0 : -4}>
+          {c.src ? <Img src={staticFile(c.src)} style={{ width: c.ancho, height: c.alto, objectFit: 'contain', background: '#16120e' }} /> : <CarpetaQueCruza />}
+        </CruzaYTapa>
+      ))}
+      {p.sfx.map((s, i) => <Sfx key={i} nombre={s.nombre} en={s.en} fps={fps} volumen={s.volumen} dura={s.dura} />)}
+    </AbsoluteFill>
+  );
+};

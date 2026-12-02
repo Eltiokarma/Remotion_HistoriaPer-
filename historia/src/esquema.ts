@@ -113,6 +113,7 @@ export const REGLAS_DE_OFICIO = {
   'texto-repite-voz': 'texto en pantalla que dice lo mismo que la voz',
   'pregunta-tardia': 'la pregunta central no se abre en los primeros 15 s',
   ensenar: 'una escena fuera del semáforo para enseñar (escaleta)',
+  'camara-con-motivo': 'un movimiento de cámara sin beat ni motivo propio (la deriva lenta del corcho, DIRECCION_EXPEDIENTE §19)',
 } as const;
 export type ReglaDeOficio = keyof typeof REGLAS_DE_OFICIO;
 

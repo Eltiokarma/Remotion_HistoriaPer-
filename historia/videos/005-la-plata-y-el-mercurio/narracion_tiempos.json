@@ -1,77 +1,83 @@
 {
  "s00": {
-  "duracion": 60.11,
+  "duracion": 66.25,
   "frases": [
    {
     "texto": "Huancavelica, mil setecientos cincuenta y ocho.",
     "desde": 0.3,
-    "hasta": 3.12,
+    "hasta": 3.1,
     "cubre": 1.0
    },
    {
     "texto": "Antonio de Ulloa llega a gobernar este pueblo y su mina, e intenta limpiarla.",
-    "desde": 3.7,
-    "hasta": 7.86,
+    "desde": 3.68,
+    "hasta": 7.84,
     "cubre": 1.0
    },
    {
     "texto": "En menos de seis años, el acusado es él.",
-    "desde": 8.34,
-    "hasta": 10.9,
+    "desde": 8.279,
+    "hasta": 10.88,
     "cubre": 1.0
    },
    {
     "texto": "Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién podía pararlo?",
-    "desde": 12.1,
-    "hasta": 16.66,
+    "desde": 12.08,
+    "hasta": 16.78,
     "cubre": 1.0
    },
    {
     "texto": "Ulloa era marino y hombre de ciencia, y la mina era la única fuente importante de mercurio en América.",
-    "desde": 18.16,
-    "hasta": 23.96,
+    "desde": 18.28,
+    "hasta": 23.98,
     "cubre": 1.0
    },
    {
     "texto": "A ese metal también se le llamaba azogue, y era fundamental para refinar la plata.",
-    "desde": 24.28,
-    "hasta": 28.82,
+    "desde": 24.34,
+    "hasta": 28.86,
     "cubre": 1.0
    },
    {
     "texto": "Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas.",
-    "desde": 30.02,
-    "hasta": 36.72,
+    "desde": 30.06,
+    "hasta": 36.76,
     "cubre": 1.0
    },
    {
     "texto": "No se las entregó: ni las del tesoro, ni las de los mineros, ni las del mercurio.",
-    "desde": 37.1,
-    "hasta": 41.34,
+    "desde": 37.16,
+    "hasta": 41.56,
     "cubre": 1.0
    },
    {
     "texto": "Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año.",
-    "desde": 42.34,
-    "hasta": 47.26,
+    "desde": 42.56,
+    "hasta": 47.52,
     "cubre": 0.9375
    },
    {
     "texto": "Un trabajador libre de la mina recibía unos doscientos.",
-    "desde": 47.5,
-    "hasta": 50.22,
+    "desde": 47.82,
+    "hasta": 50.54,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú.",
+    "desde": 52.04,
+    "hasta": 57.3,
     "cubre": 1.0
    },
    {
     "texto": "Para responder esa pregunta, aquí se abre un expediente.",
-    "desde": 51.72,
-    "hasta": 54.56,
+    "desde": 57.58,
+    "hasta": 60.46,
     "cubre": 1.0
    },
    {
     "texto": "De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó.",
-    "desde": 54.86,
-    "hasta": 59.78,
+    "desde": 60.8,
+    "hasta": 65.96,
     "cubre": 1.0
    }
   ]
@@ -142,7 +148,7 @@
   ]
  },
  "s02": {
-  "duracion": 63.43,
+  "duracion": 63.87,
   "frases": [
    {
     "texto": "Pero el abuso que denunciaban venía de mucho antes.",
@@ -153,67 +159,67 @@
    {
     "texto": "Según Ulloa y Juan, desde mil seiscientos treinta y tres el rey vendía en el Perú los puestos de su tesoro.",
     "desde": 3.98,
-    "hasta": 9.9,
+    "hasta": 9.8,
     "cubre": 1.0
    },
    {
     "texto": "Después sumó otros más altos, hasta el de juez.",
-    "desde": 10.26,
-    "hasta": 12.96,
+    "desde": 10.18,
+    "hasta": 12.88,
     "cubre": 1.0
    },
    {
     "texto": "Los compradores eran sobre todo criollos ricos, nacidos aquí.",
-    "desde": 13.34,
-    "hasta": 16.74,
+    "desde": 13.28,
+    "hasta": 16.64,
     "cubre": 1.0
    },
    {
     "texto": "A eso se le llamaba un cargo venal: un cargo que se pagaba para obtenerlo.",
-    "desde": 17.14,
-    "hasta": 21.62,
+    "desde": 17.08,
+    "hasta": 21.44,
     "cubre": 1.0
    },
    {
     "texto": "Según Quiroz, el rey los vendía para pagar sus guerras en Europa sin cobrarles más impuestos a las élites de aquí.",
-    "desde": 22.82,
-    "hasta": 28.92,
+    "desde": 22.64,
+    "hasta": 28.68,
     "cubre": 1.0
    },
    {
     "texto": "Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos.",
-    "desde": 30.12,
-    "hasta": 35.92,
+    "desde": 29.88,
+    "hasta": 35.8,
     "cubre": 0.95
    },
    {
     "texto": "Murió antes de llegar a Lima.",
-    "desde": 36.3,
-    "hasta": 37.54,
+    "desde": 36.2,
+    "hasta": 37.48,
     "cubre": 1.0
    },
    {
-    "texto": "Según Quiroz, una carta anónima de esos años lo explicaba: el que compraba un cargo también vendía.",
-    "desde": 38.54,
-    "hasta": 44.42,
+    "texto": "Según Quiroz, una carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía.",
+    "desde": 38.48,
+    "hasta": 45.02,
     "cubre": 1.0
    },
    {
     "texto": "Esa práctica se abolió recién en mil ochocientos doce.",
-    "desde": 45.42,
-    "hasta": 48.34,
+    "desde": 46.02,
+    "hasta": 48.88,
     "cubre": 1.0
    },
    {
     "texto": "Para lo que el virrey ganaba ilegalmente desde su puesto, Quiroz usa una palabra: su premio.",
-    "desde": 49.54,
-    "hasta": 54.9,
+    "desde": 50.08,
+    "hasta": 55.36,
     "cubre": 1.0
    },
    {
     "texto": "Entonces, el rey vendía los cargos, y el que pagaba por uno venía a sacar de él lo que había pagado.",
-    "desde": 57.4,
-    "hasta": 63.14,
+    "desde": 57.86,
+    "hasta": 63.54,
     "cubre": 1.0
    }
   ]
@@ -379,179 +385,263 @@
   ]
  },
  "s05": {
-  "duracion": 63.51,
+  "duracion": 121.29,
   "frases": [
    {
     "texto": "Pero no solo se exprimía a los indios: también al rey, en su propia mina.",
     "desde": 0.3,
-    "hasta": 4.86,
+    "hasta": 4.76,
     "cubre": 1.0
    },
    {
     "texto": "El mercurio era un monopolio de la Corona: solo el rey podía comprarlo y repartirlo.",
-    "desde": 5.42,
+    "desde": 5.26,
     "hasta": 10.18,
     "cubre": 1.0
    },
    {
-    "texto": "Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros.",
+    "texto": "Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros de Huancavelica.",
     "desde": 10.58,
-    "hasta": 14.92,
+    "hasta": 15.5,
     "cubre": 1.0
    },
    {
-    "texto": "Según Ulloa, los mineros lo vendían por su cuenta a particulares, que lo usaban para refinar a escondidas.",
-    "desde": 15.92,
-    "hasta": 21.54,
+    "texto": "¿Y para qué servía ese mercurio?",
+    "desde": 17.0,
+    "hasta": 18.54,
     "cubre": 1.0
    },
    {
-    "texto": "Al fundir la plata en barras selladas, se le pagaba al rey la quinta parte: el quinto real.",
-    "desde": 22.54,
-    "hasta": 27.7,
+    "texto": "Para sacar la plata, el mineral se molía y se mezclaba con mercurio.",
+    "desde": 19.0,
+    "hasta": 22.72,
     "cubre": 1.0
    },
    {
-    "texto": "La plata que no pasaba por esa fundición quedaba como plata piña: sin sellar y sin quintar.",
-    "desde": 28.1,
-    "hasta": 33.26,
+    "texto": "El mercurio se pega a la plata y la separa de la piedra.",
+    "desde": 23.12,
+    "hasta": 26.14,
     "cubre": 1.0
    },
    {
-    "texto": "Con ella, los comerciantes de Lima pagaban el contrabando.",
-    "desde": 33.66,
-    "hasta": 36.62,
+    "texto": "Esa pasta de plata y mercurio se exprimía en un paño y después se calentaba.",
+    "desde": 26.54,
+    "hasta": 30.64,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Con el calor, el mercurio se iba en vapor, y una parte se recogía para usarla otra vez.",
+    "desde": 31.0,
+    "hasta": 35.84,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Lo que quedaba era una masa de plata esponjosa, en forma de cono: la piña.",
+    "desde": 36.24,
+    "hasta": 40.74,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Pero una piña todavía no era plata legal.",
+    "desde": 43.24,
+    "hasta": 45.56,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Había que llevarla a la fundición oficial, donde la fundían en barras.",
+    "desde": 45.96,
+    "hasta": 49.5,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Allí el rey cobraba su parte: el quinto real.",
+    "desde": 49.94,
+    "hasta": 52.8,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El nombre venía de cuando era la quinta parte; en los años de Ulloa, en el Perú ya se pagaba la décima.",
+    "desde": 53.2,
+    "hasta": 58.64,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Pagar esa parte se llamaba quintar, y la barra ya quintada salía con su sello.",
+    "desde": 59.02,
+    "hasta": 63.38,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La ley prohibía vender la plata antes de quintarla.",
+    "desde": 63.76,
+    "hasta": 66.5,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Ahí entraba el fraude.",
+    "desde": 68.0,
+    "hasta": 69.12,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Ulloa, los mineros de Huancavelica vendían mercurio por su cuenta a particulares, en vez de entregarlo al almacén del rey.",
+    "desde": 69.54,
+    "hasta": 76.2,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
+    "desde": 76.56,
+    "hasta": 82.66,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y una piña sin quintar servía para comprar: era el medio preferido para pagar la mercancía de contrabando.",
+    "desde": 83.66,
+    "hasta": 89.36,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Según Quiroz, los que más ganaban con ese contrabando eran los comerciantes de Lima.",
+    "desde": 89.76,
+    "hasta": 93.96,
     "cubre": 1.0
    },
    {
     "texto": "Así el rey perdía dos veces: el quinto de la plata y el impuesto de la mercancía.",
-    "desde": 37.04,
-    "hasta": 41.86,
+    "desde": 94.4,
+    "hasta": 99.1,
     "cubre": 1.0
    },
    {
     "texto": "Y según Ulloa, las deudas de los mineros pasaron años sin cobrarse, por un descuido fraudulento.",
-    "desde": 43.36,
-    "hasta": 48.78,
+    "desde": 101.1,
+    "hasta": 106.52,
     "cubre": 1.0
    },
    {
     "texto": "Algunos sacaban mineral de la misma roca que sostenía la mina, y tapaban el hueco con desmonte.",
-    "desde": 49.14,
-    "hasta": 54.08,
+    "desde": 106.88,
+    "hasta": 111.88,
     "cubre": 1.0
    },
    {
     "texto": "Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y el mercurio del rey terminaba haciendo plata para otros.",
-    "desde": 55.58,
-    "hasta": 63.16,
-    "cubre": 1.0
+    "desde": 113.38,
+    "hasta": 120.96,
+    "cubre": 0.9545454545454546
    }
   ]
  },
  "s06": {
-  "duracion": 87.91,
+  "duracion": 94.01,
   "frases": [
    {
     "texto": "Por eso Ulloa llegó a encarcelar.",
     "desde": 0.3,
-    "hasta": 2.12,
+    "hasta": 2.06,
     "cubre": 1.0
    },
    {
     "texto": "En octubre de mil setecientos sesenta metió presos a los veedores, los encargados de vigilar la mina.",
-    "desde": 2.68,
-    "hasta": 8.1,
+    "desde": 2.58,
+    "hasta": 8.0,
     "cubre": 1.0
    },
    {
     "texto": "Los acusó de permitir que se explotara de forma peligrosa.",
-    "desde": 8.5,
-    "hasta": 11.5,
+    "desde": 8.34,
+    "hasta": 11.22,
     "cubre": 1.0
    },
    {
     "texto": "Los detenidos tenían defensores con contactos en la corte del virrey.",
-    "desde": 12.7,
-    "hasta": 16.06,
+    "desde": 12.42,
+    "hasta": 15.72,
     "cubre": 1.0
    },
    {
     "texto": "A fines de mil setecientos sesenta y uno, un juez de Lima llegó de visita, soltó a los presos y cortó su proceso.",
-    "desde": 16.46,
-    "hasta": 22.8,
+    "desde": 16.1,
+    "hasta": 22.3,
     "cubre": 1.0
    },
    {
     "texto": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
-    "desde": 24.0,
-    "hasta": 28.16,
+    "desde": 23.5,
+    "hasta": 27.48,
     "cubre": 1.0
    },
    {
     "texto": "Las primeras decisiones fueron a su favor.",
-    "desde": 28.52,
-    "hasta": 30.46,
+    "desde": 27.82,
+    "hasta": 29.64,
     "cubre": 1.0
    },
    {
     "texto": "Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado.",
-    "desde": 30.84,
-    "hasta": 38.58,
+    "desde": 29.98,
+    "hasta": 37.36,
     "cubre": 1.0
    },
    {
     "texto": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-    "desde": 40.08,
-    "hasta": 46.86,
+    "desde": 38.86,
+    "hasta": 45.38,
     "cubre": 0.95
    },
    {
-    "texto": "Si decía la verdad, así se cobraba el premio del virrey.",
-    "desde": 47.24,
-    "hasta": 50.24,
+    "texto": "Eso es lo que Ulloa escribió a Madrid.",
+    "desde": 45.76,
+    "hasta": 47.54,
     "cubre": 1.0
    },
    {
+    "texto": "Si es cierto, el cargo de gobernador de Huancavelica tenía un precio que no figuraba en ningún papel: diez mil pesos, y los cobraba el virrey, para su bolsillo.",
+    "desde": 47.92,
+    "hasta": 56.64,
+    "cubre": 0.9655172413793104
+   },
+   {
     "texto": "Pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio de continuos desabrimientos».",
-    "desde": 51.74,
-    "hasta": 57.82,
+    "desde": 58.14,
+    "hasta": 63.98,
     "cubre": 1.0
    },
    {
     "texto": "En mil setecientos sesenta y cuatro dejó el Perú.",
-    "desde": 58.2,
-    "hasta": 60.6,
+    "desde": 64.36,
+    "hasta": 66.64,
     "cubre": 1.0
    },
    {
     "texto": "Quiroz lo resume así: «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales,",
-    "desde": 61.6,
-    "hasta": 68.98,
+    "desde": 67.64,
+    "hasta": 74.96,
     "cubre": 1.0
    },
    {
     "texto": "y perdió».",
-    "desde": 69.56,
-    "hasta": 70.02,
+    "desde": 75.52,
+    "hasta": 75.96,
     "cubre": 1.0
    },
    {
     "texto": "Le mandó a Amat una última carta, con los delitos que el virrey había dejado sin castigo.",
-    "desde": 72.3,
-    "hasta": 77.38,
+    "desde": 78.32,
+    "hasta": 83.48,
     "cubre": 1.0
    },
    {
     "texto": "En venganza, Amat metió preso a Juan de Alasta, su fiador, el que respondía por Ulloa con sus bienes.",
-    "desde": 77.88,
-    "hasta": 84.08,
+    "desde": 84.1,
+    "hasta": 90.26,
     "cubre": 1.0
    },
    {
     "texto": "En la cárcel, Alasta mostró señales de locura.",
-    "desde": 84.56,
-    "hasta": 87.4,
+    "desde": 90.74,
+    "hasta": 93.62,
     "cubre": 1.0
    }
   ]
@@ -824,72 +914,84 @@
   ]
  },
  "s10": {
-  "duracion": 60.41,
+  "duracion": 71.87,
   "frases": [
    {
     "texto": "Pero la colonia se acabó, y su sistema no.",
     "desde": 0.3,
-    "hasta": 2.94,
+    "hasta": 3.26,
     "cubre": 1.0
    },
    {
     "texto": "En mil ochocientos veintiuno, el virrey Pezuela fue depuesto, según Quiroz, «por sus claras falencias, defectos militares y venalidad».",
-    "desde": 3.52,
-    "hasta": 11.48,
+    "desde": 3.8,
+    "hasta": 11.62,
     "cubre": 1.0
    },
    {
     "texto": "Lo depuso el general La Serna, y para Quiroz quizás fue el primer golpe militar moderno del Perú.",
-    "desde": 11.9,
-    "hasta": 17.12,
-    "cubre": 0.8888888888888888
+    "desde": 12.06,
+    "hasta": 17.22,
+    "cubre": 1.0
    },
    {
     "texto": "La colonia dejó también un crédito público: préstamos con interés que la élite le hacía al tesoro.",
-    "desde": 18.32,
-    "hasta": 23.6,
+    "desde": 18.42,
+    "hasta": 23.7,
     "cubre": 1.0
    },
    {
     "texto": "La república se quedó con él.",
-    "desde": 24.02,
-    "hasta": 25.48,
+    "desde": 24.1,
+    "hasta": 25.6,
     "cubre": 1.0
    },
    {
     "texto": "Y sus caudillos, según Quiroz, «heredaron la influencia de los oficiales militares del tardío sistema colonial».",
-    "desde": 25.92,
-    "hasta": 32.02,
+    "desde": 25.98,
+    "hasta": 32.04,
     "cubre": 1.0
    },
    {
     "texto": "El informe secreto de Ulloa y Juan se publicó recién en mil ochocientos veintiséis, en Londres.",
-    "desde": 33.52,
-    "hasta": 38.64,
+    "desde": 33.54,
+    "hasta": 38.66,
     "cubre": 1.0
    },
    {
     "texto": "Un comerciante inglés lo editó para advertir sobre las malas condiciones políticas y de inversión que heredaban las nuevas repúblicas.",
-    "desde": 39.04,
-    "hasta": 45.68,
+    "desde": 39.0,
+    "hasta": 45.62,
     "cubre": 1.0
    },
    {
     "texto": "Para entonces, el Perú ya le debía plata a Londres.",
-    "desde": 46.08,
-    "hasta": 48.96,
+    "desde": 45.98,
+    "hasta": 48.86,
     "cubre": 1.0
    },
    {
     "texto": "Entonces, la colonia se fue, pero dejó sus militares, sus préstamos y sus redes de favores.",
-    "desde": 50.46,
-    "hasta": 56.18,
+    "desde": 50.36,
+    "hasta": 55.84,
     "cubre": 1.0
    },
    {
+    "texto": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
+    "desde": 56.84,
+    "hasta": 62.04,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar la plata.",
+    "desde": 63.54,
+    "hasta": 67.96,
+    "cubre": 0.9375
+   },
+   {
     "texto": "Próximo episodio: Saqueo patriota.",
-    "desde": 57.68,
-    "hasta": 60.02,
+    "desde": 69.16,
+    "hasta": 71.52,
     "cubre": 1.0
    }
   ]

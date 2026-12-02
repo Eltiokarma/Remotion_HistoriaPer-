@@ -7,12 +7,12 @@
   "stability": 0.65,
   "similarity_boost": 0.8
  },
- "nota": "Generado por narracion_construir.py desde guion-v3.md; no se edita a mano. Una toma por escena (scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. Ep. 1, con eleven_v4.",
+ "nota": "Generado por narracion_construir.py desde guion-v4.md; no se edita a mano. Una toma por escena (scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. Ep. 1, con eleven_v4.",
  "respiro_minimo": 1.0,
  "nota_respiro": "v4 encadena los párrafos (las pausas de 1 a 1,2 s salían de ~0,45 s): desde 1 s se garantizan con el aire de la toma, para que cada párrafo tenga su corte al editar.",
  "cortes": {
   "s06": {
-   "13": 2.0
+   "14": 2.0
   }
  },
  "frases": {
@@ -56,6 +56,10 @@
    [
     "[calm] [serious] Un trabajador libre de la mina recibía unos doscientos.",
     1.5
+   ],
+   [
+    "[calm] [serious] Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú.",
+    0.8
    ],
    [
     "[calm] [serious] Para responder esa pregunta, aquí se abre un expediente.",
@@ -142,7 +146,7 @@
     1.0
    ],
    [
-    "[calm] [warm] Según Quiroz, una carta anónima de esos años lo explicaba: el que compraba un cargo también vendía.",
+    "[calm] [warm] Según Quiroz, una carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía.",
     1.0
    ],
    [
@@ -272,28 +276,80 @@
     0.4
    ],
    [
-    "[calm] [serious] Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros.",
-    1.0
+    "[calm] [serious] Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros de Huancavelica.",
+    1.5
    ],
    [
-    "[calm] [serious] Según Ulloa, los mineros lo vendían por su cuenta a particulares, que lo usaban para refinar a escondidas.",
-    1.0
+    "[calm] [serious] ¿Y para qué servía ese mercurio?",
+    0.5
    ],
    [
-    "[calm] [serious] Al fundir la plata en barras selladas, se le pagaba al rey la quinta parte: el quinto real.",
-    0.6
-   ],
-   [
-    "[calm] [serious] La plata que no pasaba por esa fundición quedaba como plata piña: sin sellar y sin quintar.",
-    0.6
-   ],
-   [
-    "[calm] [serious] Con ella, los comerciantes de Lima pagaban el contrabando.",
+    "[calm] [serious] Para sacar la plata, el mineral se molía y se mezclaba con mercurio.",
     0.4
    ],
    [
-    "[calm] [serious] Así el rey perdía dos veces: el quinto de la plata y el impuesto de la mercancía.",
+    "[calm] [serious] El mercurio se pega a la plata y la separa de la piedra.",
+    0.8
+   ],
+   [
+    "[calm] [serious] Esa pasta de plata y mercurio se exprimía en un paño y después se calentaba.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Con el calor, el mercurio se iba en vapor, y una parte se recogía para usarla otra vez.",
+    0.8
+   ],
+   [
+    "[calm] [serious] Lo que quedaba era una masa de plata esponjosa, en forma de cono: la piña.",
+    2.5
+   ],
+   [
+    "[calm] [serious] Pero una piña todavía no era plata legal.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Había que llevarla a la fundición oficial, donde la fundían en barras.",
+    0.4
+   ],
+   [
+    "[calm] [serious] Allí el rey cobraba su parte: el quinto real.",
+    0.6
+   ],
+   [
+    "[calm] [serious] El nombre venía de cuando era la quinta parte; en los años de Ulloa, en el Perú ya se pagaba la décima.",
+    0.8
+   ],
+   [
+    "[calm] [serious] Pagar esa parte se llamaba quintar, y la barra ya quintada salía con su sello.",
+    0.8
+   ],
+   [
+    "[calm] [serious] La ley prohibía vender la plata antes de quintarla.",
     1.5
+   ],
+   [
+    "[calm] [serious] Ahí entraba el fraude.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Según Ulloa, los mineros de Huancavelica vendían mercurio por su cuenta a particulares, en vez de entregarlo al almacén del rey.",
+    0.8
+   ],
+   [
+    "[calm] [serious] Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
+    1.0
+   ],
+   [
+    "[calm] [serious] Y una piña sin quintar servía para comprar: era el medio preferido para pagar la mercancía de contrabando.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Según Quiroz, los que más ganaban con ese contrabando eran los comerciantes de Lima.",
+    0.8
+   ],
+   [
+    "[calm] [serious] Así el rey perdía dos veces: el quinto de la plata y el impuesto de la mercancía.",
+    2.0
    ],
    [
     "[calm] [serious] Y según Ulloa, las deudas de los mineros pasaron años sin cobrarse, por un descuido fraudulento.",
@@ -346,7 +402,11 @@
     0.6
    ],
    [
-    "[calm] [serious] Si decía la verdad, así se cobraba el premio del virrey.",
+    "[calm] [serious] Eso es lo que Ulloa escribió a Madrid.",
+    0.5
+   ],
+   [
+    "[calm] [serious] Si es cierto, el cargo de gobernador de Huancavelica tenía un precio que no figuraba en ningún papel: diez mil pesos, y los cobraba el virrey, para su bolsillo.",
     1.5
    ],
    [
@@ -591,7 +651,15 @@
    ],
    [
     "[calm] [warm] Entonces, la colonia se fue, pero dejó sus militares, sus préstamos y sus redes de favores.",
+    1.0
+   ],
+   [
+    "[calm] [warm] Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
     1.5
+   ],
+   [
+    "[serious] [softly] Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar la plata.",
+    1.2
    ],
    [
     "[calm] [warm] Próximo episodio: Saqueo patriota.",
