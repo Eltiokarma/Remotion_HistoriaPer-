@@ -29,6 +29,8 @@ export type FotoProps = {
   estilo?: 'instantanea' | 'clip';
   /** Pie escrito en el borde (solo instantánea): nombre corto. */
   pie?: string;
+  /** Tamaño del pie si el de costumbre (10 % del ancho) no entra en el borde. */
+  pieTam?: number;
   /** Tinta de la silueta y tono de la foto. */
   sepia?: number;
   children?: ReactNode;
@@ -53,7 +55,7 @@ const Clip: React.FC<{ alto: number }> = ({ alto }) => (
   </svg>
 );
 
-export const FotoExpediente: React.FC<FotoProps> = ({ src, origen = [1024, 1024], recorte = { cx: 0.5, cy: 0.45, ancho: 0.5 }, ancho, aspecto = 0.8, estilo = 'instantanea', pie, sepia = 0.25, children }) => {
+export const FotoExpediente: React.FC<FotoProps> = ({ src, origen = [1024, 1024], recorte = { cx: 0.5, cy: 0.45, ancho: 0.5 }, ancho, aspecto = 0.8, estilo = 'instantanea', pie, pieTam, sepia = 0.25, children }) => {
   const borde = estilo === 'instantanea' ? ancho * 0.06 : ancho * 0.035;
   const vw = ancho - 2 * borde;
   const vh = vw / aspecto;
@@ -76,7 +78,7 @@ export const FotoExpediente: React.FC<FotoProps> = ({ src, origen = [1024, 1024]
       </div>
       {pie && estilo === 'instantanea' ? (
         <div style={{ position: 'absolute', left: borde, right: borde, top: borde + vh + abajo * 0.18, textAlign: 'center',
-          fontFamily: fuente.maquina, fontSize: Math.max(18, ancho * 0.1), color: TINTA, whiteSpace: 'nowrap', lineHeight: 1.3 }}>{pie}</div>
+          fontFamily: fuente.maquina, fontSize: pieTam ?? Math.max(18, ancho * 0.1), color: TINTA, whiteSpace: 'nowrap', lineHeight: 1.3 }}>{pie}</div>
       ) : null}
       {estilo === 'clip' ? <div style={{ position: 'absolute', left: ancho * 0.12, top: -ancho * 0.09 }}><Clip alto={ancho * 0.3} /></div> : null}
       {children}

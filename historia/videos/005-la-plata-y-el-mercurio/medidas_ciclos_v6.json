@@ -1,0 +1,2098 @@
+{
+ "cuervo-vuelo": {
+  "accion": "vuelo",
+  "mascota": "cuervo",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/cuervo-vuelo.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6",
+  "cuadros": 16,
+  "lados": [
+   "izq",
+   "der"
+  ],
+  "tam": [
+   513,
+   687
+  ],
+  "bucle": true,
+  "fps": 12,
+  "ancla": {
+   "x": "pico_izq",
+   "y": "pico_izq",
+   "px": [
+    10,
+    366
+   ],
+   "relativa": [
+    0.0195,
+    0.5328
+   ]
+  },
+  "escala": "ojo",
+  "factor_por_cuadro": [
+   1.0,
+   0.975,
+   0.978,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.018
+  ],
+  "factor_global": 1.12,
+  "aire": [],
+  "nota": null,
+  "alto_px": [
+   513,
+   454,
+   401,
+   347,
+   293,
+   248,
+   332,
+   362,
+   385,
+   347,
+   302,
+   260,
+   339,
+   395,
+   452,
+   494
+  ],
+  "ancho_px": [
+   489,
+   470,
+   478,
+   479,
+   478,
+   482,
+   482,
+   482,
+   491,
+   482,
+   484,
+   479,
+   486,
+   487,
+   487,
+   493
+  ],
+  "ojo_px": [
+   1091,
+   1041,
+   1047,
+   1045,
+   1046,
+   1052,
+   1068,
+   1059,
+   1060,
+   1053,
+   1064,
+   1069,
+   1042,
+   1079,
+   1049,
+   1062
+  ],
+  "ojo_cv": 0.013,
+  "paso_1_menos_iou": [
+   0.164,
+   0.142,
+   0.202,
+   0.241,
+   0.271,
+   0.357,
+   0.195,
+   0.142,
+   0.203,
+   0.207,
+   0.393,
+   0.323,
+   0.192,
+   0.169,
+   0.155,
+   0.218
+  ],
+  "paso_mediana": 0.203,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-09.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-10.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-11.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-12.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-13.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-14.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-15.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-izq-16.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-09.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-10.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-11.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-12.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-13.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-14.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-15.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-der-16.png"
+  ],
+  "job": "176a3455-9832-4f48-814b-3f55cb99fdeb",
+  "creditos": 3.25
+ },
+ "cuervo-camina": {
+  "accion": "camina",
+  "mascota": "cuervo",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/cuervo-camina.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6",
+  "cuadros": 12,
+  "lados": [
+   "der",
+   "izq"
+  ],
+  "tam": [
+   448,
+   521
+  ],
+  "bucle": true,
+  "fps": 12,
+  "ancla": {
+   "x": "masa",
+   "y": "abajo",
+   "px": [
+    232,
+    511
+   ],
+   "relativa": [
+    0.5179,
+    0.9808
+   ]
+  },
+  "escala": "ojo",
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.016,
+   1.0,
+   0.98,
+   0.985,
+   0.981,
+   1.0
+  ],
+  "factor_global": 0.81,
+  "aire": [],
+  "nota": null,
+  "alto_px": [
+   478,
+   464,
+   457,
+   463,
+   485,
+   501,
+   499,
+   463,
+   438,
+   460,
+   474,
+   492
+  ],
+  "ancho_px": [
+   424,
+   420,
+   423,
+   415,
+   412,
+   400,
+   401,
+   423,
+   417,
+   415,
+   408,
+   419
+  ],
+  "ojo_px": [
+   1033,
+   1027,
+   1029,
+   1034,
+   1031,
+   1044,
+   1039,
+   1020,
+   1034,
+   1035,
+   1035,
+   1049
+  ],
+  "ojo_cv": 0.007,
+  "paso_1_menos_iou": [
+   0.165,
+   0.139,
+   0.126,
+   0.208,
+   0.237,
+   0.113,
+   0.322,
+   0.218,
+   0.227,
+   0.206,
+   0.201,
+   0.144
+  ],
+  "paso_mediana": 0.204,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-der-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-der-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-der-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-der-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-der-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-der-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-der-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-der-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-der-09.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-der-10.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-der-11.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-der-12.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-izq-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-izq-09.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-izq-10.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-izq-11.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-camina-izq-12.png"
+  ],
+  "job": "9ed80934-2591-4c98-9e4e-f5e15f765745",
+  "creditos": 3.25
+ },
+ "cuervo-aterriza": {
+  "accion": "aterriza",
+  "mascota": "cuervo",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/cuervo-aterriza.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6",
+  "cuadros": 8,
+  "lados": [
+   "izq",
+   "der"
+  ],
+  "tam": [
+   754,
+   731
+  ],
+  "bucle": false,
+  "fps": 12,
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    330,
+    557
+   ],
+   "relativa": [
+    0.4377,
+    0.762
+   ]
+  },
+  "escala": "ojo",
+  "factor_por_cuadro": [
+   1.073,
+   1.044,
+   1.063,
+   1.092,
+   0.95,
+   0.961,
+   0.951,
+   0.933
+  ],
+  "factor_global": 1.17,
+  "aire": [
+   [
+    1,
+    3
+   ]
+  ],
+  "nota": "de vuelo a posado: sigue a vuelo (cuadro 9, alas abajo) y termina en la pose de pie",
+  "alto_px": [
+   374,
+   535,
+   711,
+   632,
+   438,
+   409,
+   416,
+   416
+  ],
+  "ancho_px": [
+   727,
+   702,
+   587,
+   657,
+   592,
+   548,
+   559,
+   508
+  ],
+  "ojo_px": [
+   1063,
+   1055,
+   1080,
+   1075,
+   1058,
+   1055,
+   1055,
+   1063
+  ],
+  "ojo_cv": 0.008,
+  "paso_1_menos_iou": [
+   0.474,
+   0.507,
+   0.293,
+   0.547,
+   0.245,
+   0.261,
+   0.288
+  ],
+  "paso_mediana": 0.293,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-izq-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-der-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-der-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-der-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-der-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-der-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-der-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-der-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-aterriza-der-08.png"
+  ],
+  "job": "cf3349df-c439-4d24-96b6-3fe5ae3efbed",
+  "creditos": 2
+ },
+ "cuervo-despega": {
+  "accion": "despega",
+  "mascota": "cuervo",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/cuervo-despega.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6",
+  "cuadros": 8,
+  "lados": [
+   "izq",
+   "der"
+  ],
+  "tam": [
+   732,
+   750
+  ],
+  "bucle": false,
+  "fps": 12,
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    312,
+    740
+   ],
+   "relativa": [
+    0.4262,
+    0.9867
+   ]
+  },
+  "escala": "ojo",
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.982,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "factor_global": 1.21,
+  "aire": [
+   [
+    5,
+    8
+   ]
+  ],
+  "nota": "de posado a vuelo: empieza en la pose de pie y sigue con vuelo",
+  "alto_px": [
+   444,
+   409,
+   381,
+   549,
+   624,
+   382,
+   405,
+   455
+  ],
+  "ancho_px": [
+   471,
+   530,
+   569,
+   561,
+   542,
+   598,
+   614,
+   599
+  ],
+  "ojo_px": [
+   1024,
+   1037,
+   1071,
+   1063,
+   1060,
+   1034,
+   1044,
+   1046
+  ],
+  "ojo_cv": 0.014,
+  "paso_1_menos_iou": [
+   0.271,
+   0.507,
+   0.561,
+   0.727,
+   0.57,
+   0.473,
+   0.525
+  ],
+  "paso_mediana": 0.525,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-izq-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-der-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-der-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-der-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-der-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-der-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-der-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-der-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-despega-der-08.png"
+  ],
+  "job": "de707447-5e7e-4bcd-9160-af52b7b64f72",
+  "creditos": 2
+ },
+ "cuervo-espia": {
+  "accion": "espia",
+  "mascota": "cuervo",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/cuervo-espia.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6",
+  "cuadros": 8,
+  "lados": [
+   "der",
+   "izq"
+  ],
+  "tam": [
+   483,
+   691
+  ],
+  "bucle": true,
+  "fps": 12,
+  "ancla": {
+   "x": "cuerpo",
+   "y": "abajo",
+   "px": [
+    181,
+    681
+   ],
+   "relativa": [
+    0.3747,
+    0.9855
+   ]
+  },
+  "escala": null,
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "factor_global": 1.0,
+  "aire": [],
+  "nota": "primer plano, a la talla de su hoja: para igualarlo con las demás acciones del cuervo, × 0.73",
+  "alto_px": [
+   619,
+   641,
+   671,
+   649,
+   647,
+   645,
+   643,
+   637
+  ],
+  "ancho_px": [
+   463,
+   438,
+   413,
+   369,
+   385,
+   384,
+   365,
+   421
+  ],
+  "ojo_px": [
+   1861,
+   1900,
+   2022,
+   2105,
+   2242,
+   94,
+   2088,
+   1947
+  ],
+  "ojo_cv": 0.364,
+  "paso_1_menos_iou": [
+   0.107,
+   0.13,
+   0.113,
+   0.088,
+   0.014,
+   0.054,
+   0.07,
+   0.122
+  ],
+  "paso_mediana": 0.098,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-der-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-der-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-der-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-der-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-der-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-der-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-der-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-der-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espia-izq-08.png"
+  ],
+  "job": "3f69735c-206a-4fbe-80df-1099a6913366",
+  "creditos": 2
+ },
+ "cuervo-espaldas": {
+  "accion": "espaldas",
+  "mascota": "cuervo",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/cuervo-espaldas.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6",
+  "cuadros": 8,
+  "lados": [],
+  "tam": [
+   379,
+   663
+  ],
+  "bucle": true,
+  "fps": 12,
+  "ancla": {
+   "x": "masa",
+   "y": "abajo",
+   "px": [
+    196,
+    653
+   ],
+   "relativa": [
+    0.5172,
+    0.9849
+   ]
+  },
+  "escala": null,
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "factor_global": 1.05,
+  "aire": [],
+  "nota": null,
+  "alto_px": [
+   637,
+   643,
+   628,
+   631,
+   638,
+   641,
+   631,
+   638
+  ],
+  "ancho_px": [
+   277,
+   284,
+   359,
+   289,
+   274,
+   296,
+   316,
+   294
+  ],
+  "ojo_px": [
+   0,
+   0,
+   1074,
+   0,
+   0,
+   0,
+   1018,
+   0
+  ],
+  "ojo_cv": 0.027,
+  "paso_1_menos_iou": [
+   0.185,
+   0.215,
+   0.222,
+   0.176,
+   0.193,
+   0.141,
+   0.175,
+   0.179
+  ],
+  "paso_mediana": 0.182,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espaldas-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espaldas-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espaldas-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espaldas-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espaldas-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espaldas-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espaldas-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-espaldas-08.png"
+  ],
+  "job": "b225adea-3685-47d0-8489-db734fb4f92a",
+  "creditos": 2
+ },
+ "cuervo-gira": {
+  "accion": "gira",
+  "mascota": "cuervo",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/cuervo-gira.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6",
+  "cuadros": 12,
+  "lados": [
+   "izq-a-der",
+   "der-a-izq"
+  ],
+  "tam": [
+   683,
+   561
+  ],
+  "bucle": false,
+  "fps": 12,
+  "ancla": {
+   "x": "masa",
+   "y": "masa",
+   "px": [
+    343,
+    295
+   ],
+   "relativa": [
+    0.5022,
+    0.5258
+   ]
+  },
+  "escala": null,
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "factor_global": 1.0,
+  "aire": [],
+  "nota": "cambia de dirección en vuelo: entra desde vuelo-izq y sale a vuelo-der (el espejo, al revés)",
+  "alto_px": [
+   529,
+   388,
+   380,
+   461,
+   481,
+   471,
+   455,
+   480,
+   393,
+   382,
+   398,
+   501
+  ],
+  "ancho_px": [
+   504,
+   516,
+   590,
+   541,
+   582,
+   644,
+   625,
+   593,
+   565,
+   554,
+   551,
+   505
+  ],
+  "ojo_px": [
+   1167,
+   1179,
+   1076,
+   881,
+   762,
+   671,
+   844,
+   1002,
+   1122,
+   1213,
+   1094,
+   1065
+  ],
+  "ojo_cv": 0.168,
+  "paso_1_menos_iou": [
+   0.449,
+   0.471,
+   0.332,
+   0.297,
+   0.235,
+   0.201,
+   0.292,
+   0.483,
+   0.283,
+   0.546,
+   0.487
+  ],
+  "paso_mediana": 0.332,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-izq-a-der-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-izq-a-der-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-izq-a-der-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-izq-a-der-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-izq-a-der-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-izq-a-der-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-izq-a-der-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-izq-a-der-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-izq-a-der-09.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-izq-a-der-10.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-izq-a-der-11.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-izq-a-der-12.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-der-a-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-der-a-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-der-a-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-der-a-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-der-a-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-der-a-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-der-a-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-der-a-izq-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-der-a-izq-09.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-der-a-izq-10.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-der-a-izq-11.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-gira-der-a-izq-12.png"
+  ],
+  "job": "02f9fa9e-cbd2-49cf-9c62-8a34ac9407b0",
+  "creditos": 3.25
+ },
+ "cuervo-roba": {
+  "accion": "roba",
+  "mascota": "cuervo",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/cuervo-roba.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6",
+  "cuadros": 16,
+  "lados": [
+   "der",
+   "izq"
+  ],
+  "tam": [
+   601,
+   663
+  ],
+  "bucle": false,
+  "fps": 12,
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    336,
+    640
+   ],
+   "relativa": [
+    0.5591,
+    0.9653
+   ]
+  },
+  "escala": "ojo",
+  "factor_por_cuadro": [
+   0.969,
+   0.969,
+   1.0,
+   0.951,
+   0.889,
+   0.972,
+   0.946,
+   0.943,
+   1.0,
+   1.0,
+   1.065,
+   1.03,
+   1.077,
+   1.081,
+   1.076,
+   1.099
+  ],
+  "factor_global": 1.0,
+  "aire": [
+   [
+    12,
+    16
+   ]
+  ],
+  "nota": "mira la moneda, picotea, la agarra (cuadro 7) y despega con ella (12); 15-16 se pueden alternar como vuelo con moneda",
+  "alto_px": [
+   467,
+   428,
+   497,
+   394,
+   266,
+   425,
+   306,
+   443,
+   464,
+   358,
+   536,
+   538,
+   379,
+   292,
+   438,
+   344
+  ],
+  "ancho_px": [
+   348,
+   347,
+   358,
+   375,
+   366,
+   385,
+   361,
+   362,
+   379,
+   450,
+   442,
+   444,
+   503,
+   501,
+   472,
+   509
+  ],
+  "ojo_px": [
+   1085,
+   1080,
+   1068,
+   1072,
+   1072,
+   1083,
+   1081,
+   1077,
+   1107,
+   1061,
+   1087,
+   1100,
+   1093,
+   1082,
+   1103,
+   1088
+  ],
+  "ojo_cv": 0.011,
+  "paso_1_menos_iou": [
+   0.192,
+   0.313,
+   0.451,
+   0.72,
+   0.735,
+   0.521,
+   0.574,
+   0.167,
+   0.586,
+   0.503,
+   0.454,
+   0.558,
+   0.805,
+   0.593,
+   0.647
+  ],
+  "paso_mediana": 0.558,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-09.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-10.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-11.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-12.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-13.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-14.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-15.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-der-16.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-09.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-10.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-11.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-12.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-13.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-14.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-15.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-roba-izq-16.png"
+  ],
+  "job": "4d091ea1-bda7-4615-a01b-3242021f00ea",
+  "creditos": 3.25
+ },
+ "gato-camina": {
+  "accion": "camina",
+  "mascota": "gato",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/gato-camina.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/gato/ciclos/v6",
+  "cuadros": 16,
+  "lados": [
+   "der",
+   "izq"
+  ],
+  "tam": [
+   468,
+   801
+  ],
+  "bucle": true,
+  "fps": 12,
+  "ancla": {
+   "x": "cabeza",
+   "y": "abajo",
+   "px": [
+    235,
+    791
+   ],
+   "relativa": [
+    0.5021,
+    0.9875
+   ]
+  },
+  "escala": "alto",
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.984,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "factor_global": 1.0,
+  "aire": [],
+  "nota": null,
+  "alto_px": [
+   776,
+   775,
+   775,
+   776,
+   780,
+   781,
+   774,
+   781,
+   774,
+   771,
+   770,
+   769,
+   769,
+   765,
+   769,
+   771
+  ],
+  "ancho_px": [
+   425,
+   410,
+   402,
+   389,
+   396,
+   385,
+   410,
+   376,
+   369,
+   372,
+   389,
+   385,
+   396,
+   400,
+   422,
+   425
+  ],
+  "ojo_px": [
+   2367,
+   2337,
+   2361,
+   2343,
+   2294,
+   2375,
+   2182,
+   2302,
+   2310,
+   2319,
+   2276,
+   2284,
+   2279,
+   2316,
+   2304,
+   2314
+  ],
+  "ojo_cv": 0.019,
+  "paso_1_menos_iou": [
+   0.2,
+   0.184,
+   0.163,
+   0.172,
+   0.254,
+   0.244,
+   0.251,
+   0.133,
+   0.206,
+   0.201,
+   0.093,
+   0.092,
+   0.262,
+   0.147,
+   0.123,
+   0.08
+  ],
+  "paso_mediana": 0.178,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-08.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-09.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-10.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-11.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-12.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-13.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-14.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-15.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-der-16.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-08.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-09.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-10.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-11.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-12.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-13.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-14.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-15.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-camina-izq-16.png"
+  ],
+  "job": "867115a4-bb71-4916-8c78-a9f44aeb7c4f",
+  "creditos": 3.25
+ },
+ "gato-asoma": {
+  "accion": "asoma",
+  "mascota": "gato",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/gato-asoma.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/gato/ciclos/v6",
+  "cuadros": 8,
+  "lados": [
+   "der",
+   "izq"
+  ],
+  "tam": [
+   419,
+   763
+  ],
+  "bucle": false,
+  "fps": 12,
+  "ancla": {
+   "x": "izq",
+   "y": "arriba",
+   "px": [
+    10,
+    10
+   ],
+   "relativa": [
+    0.0239,
+    0.0131
+   ]
+  },
+  "escala": null,
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "factor_global": 1.0,
+  "aire": [],
+  "nota": "el borde recto es el del cuadro: se pega a un canto. Primer plano, a la talla de su hoja",
+  "alto_px": [
+   231,
+   409,
+   441,
+   539,
+   578,
+   707,
+   724,
+   743
+  ],
+  "ancho_px": [
+   80,
+   150,
+   184,
+   324,
+   354,
+   371,
+   376,
+   399
+  ],
+  "ojo_px": [
+   0,
+   4716,
+   5571,
+   5721,
+   6018,
+   5796,
+   5268,
+   5423
+  ],
+  "ojo_cv": 0.072,
+  "paso_1_menos_iou": [
+   0.669,
+   0.198,
+   0.558,
+   0.262,
+   0.21,
+   0.133,
+   0.204
+  ],
+  "paso_mediana": 0.21,
+  "saltos_tras_cuadro": [
+   1,
+   3
+  ],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-der-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-der-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-der-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-der-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-der-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-der-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-der-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-der-08.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-asoma-izq-08.png"
+  ],
+  "job": "22b6e414-4475-41a2-819a-1c521bfde4f8",
+  "creditos": 4
+ },
+ "gato-cola": {
+  "accion": "cola",
+  "mascota": "gato",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/gato-cola.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/gato/ciclos/v6",
+  "cuadros": 8,
+  "lados": [],
+  "tam": [
+   452,
+   657
+  ],
+  "bucle": true,
+  "fps": 12,
+  "ancla": {
+   "x": "cabeza",
+   "y": "abajo",
+   "px": [
+    282,
+    647
+   ],
+   "relativa": [
+    0.6239,
+    0.9848
+   ]
+  },
+  "escala": null,
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "factor_global": 0.94,
+  "aire": [],
+  "nota": "sentado, mueve la cola: sigue a sienta (cuadro 8)",
+  "alto_px": [
+   635,
+   635,
+   635,
+   635,
+   637,
+   636,
+   637,
+   637
+  ],
+  "ancho_px": [
+   412,
+   415,
+   414,
+   397,
+   401,
+   421,
+   423,
+   404
+  ],
+  "ojo_px": [
+   2646,
+   2639,
+   2639,
+   2657,
+   0,
+   2685,
+   2696,
+   2673
+  ],
+  "ojo_cv": 0.008,
+  "paso_1_menos_iou": [
+   0.032,
+   0.098,
+   0.105,
+   0.186,
+   0.181,
+   0.11,
+   0.099,
+   0.025
+  ],
+  "paso_mediana": 0.102,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-cola-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-cola-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-cola-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-cola-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-cola-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-cola-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-cola-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-cola-08.png"
+  ],
+  "job": "2161aa7e-01b6-4268-af89-714b7d67a5a3",
+  "creditos": 4
+ },
+ "gato-espaldas": {
+  "accion": "espaldas",
+  "mascota": "gato",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/gato-espaldas.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/gato/ciclos/v6",
+  "cuadros": 8,
+  "lados": [],
+  "tam": [
+   414,
+   794
+  ],
+  "bucle": true,
+  "fps": 12,
+  "ancla": {
+   "x": "cabeza",
+   "y": "abajo",
+   "px": [
+    232,
+    784
+   ],
+   "relativa": [
+    0.5604,
+    0.9874
+   ]
+  },
+  "escala": "alto",
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "factor_global": 1.13,
+  "aire": [],
+  "nota": null,
+  "alto_px": [
+   774,
+   772,
+   773,
+   773,
+   770,
+   771,
+   770,
+   770
+  ],
+  "ancho_px": [
+   379,
+   388,
+   367,
+   316,
+   319,
+   346,
+   373,
+   386
+  ],
+  "ojo_px": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ojo_cv": null,
+  "paso_1_menos_iou": [
+   0.11,
+   0.211,
+   0.131,
+   0.09,
+   0.091,
+   0.161,
+   0.102,
+   0.192
+  ],
+  "paso_mediana": 0.12,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-espaldas-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-espaldas-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-espaldas-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-espaldas-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-espaldas-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-espaldas-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-espaldas-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-espaldas-08.png"
+  ],
+  "job": "cb9aa17c-ea8a-4688-b989-91304414cb2c",
+  "creditos": 2
+ },
+ "gato-salta": {
+  "accion": "salta",
+  "mascota": "gato",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/gato-salta.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/gato/ciclos/v6",
+  "cuadros": 12,
+  "lados": [],
+  "tam": [
+   660,
+   996
+  ],
+  "bucle": false,
+  "fps": 12,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    301,
+    986
+   ],
+   "relativa": [
+    0.4561,
+    0.99
+   ]
+  },
+  "escala": null,
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "factor_global": 1.0,
+  "aire": [
+   [
+    5,
+    9
+   ]
+  ],
+  "nota": "susto: anticipación (3-4), salto (5-9), caída y recuperación (10-12)",
+  "alto_px": [
+   768,
+   786,
+   705,
+   651,
+   840,
+   738,
+   697,
+   731,
+   758,
+   607,
+   737,
+   784
+  ],
+  "ancho_px": [
+   440,
+   442,
+   481,
+   521,
+   461,
+   523,
+   542,
+   525,
+   511,
+   556,
+   459,
+   441
+  ],
+  "ojo_px": [
+   3496,
+   4170,
+   4891,
+   5703,
+   4989,
+   5130,
+   5175,
+   5155,
+   5321,
+   5495,
+   4710,
+   3632
+  ],
+  "ojo_cv": 0.14,
+  "paso_1_menos_iou": [
+   0.157,
+   0.401,
+   0.358,
+   0.702,
+   0.483,
+   0.56,
+   0.548,
+   0.596,
+   0.66,
+   0.432,
+   0.325
+  ],
+  "paso_mediana": 0.483,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-salta-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-salta-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-salta-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-salta-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-salta-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-salta-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-salta-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-salta-08.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-salta-09.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-salta-10.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-salta-11.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-salta-12.png"
+  ],
+  "job": "45e6bdb6-7278-4d5f-a4b3-693e707a2927",
+  "creditos": 3.25
+ },
+ "gato-roba-pescado": {
+  "accion": "roba-pescado",
+  "mascota": "gato",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/gato-pescado.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/gato/ciclos/v6",
+  "cuadros": 8,
+  "lados": [
+   "der",
+   "izq"
+  ],
+  "tam": [
+   560,
+   753
+  ],
+  "bucle": false,
+  "fps": 12,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    201,
+    743
+   ],
+   "relativa": [
+    0.3589,
+    0.9867
+   ]
+  },
+  "escala": null,
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "factor_global": 1.0,
+  "aire": [],
+  "nota": "mira, voltea a ver si lo ven, agarra (5), abraza (7) y arranca (8): sigue con huye-pescado",
+  "alto_px": [
+   717,
+   733,
+   716,
+   715,
+   712,
+   705,
+   631,
+   657
+  ],
+  "ancho_px": [
+   471,
+   446,
+   491,
+   494,
+   425,
+   357,
+   370,
+   431
+  ],
+  "ojo_px": [
+   2252,
+   2158,
+   2305,
+   2337,
+   2330,
+   2404,
+   2382,
+   2396
+  ],
+  "ojo_cv": 0.033,
+  "paso_1_menos_iou": [
+   0.302,
+   0.312,
+   0.126,
+   0.218,
+   0.285,
+   0.375,
+   0.483
+  ],
+  "paso_mediana": 0.302,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-der-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-der-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-der-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-der-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-der-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-der-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-der-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-der-08.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-roba-pescado-izq-08.png"
+  ],
+  "job": "7ad95f14-ab28-404e-9f80-8d462b9d446a",
+  "creditos": 3.25
+ },
+ "gato-huye-pescado": {
+  "accion": "huye-pescado",
+  "mascota": "gato",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/gato-pescado.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/gato/ciclos/v6",
+  "cuadros": 8,
+  "lados": [
+   "der",
+   "izq"
+  ],
+  "tam": [
+   532,
+   688
+  ],
+  "bucle": true,
+  "fps": 12,
+  "ancla": {
+   "x": "cabeza",
+   "y": "celda",
+   "px": [
+    356,
+    333
+   ],
+   "relativa": [
+    0.6692,
+    0.484
+   ]
+  },
+  "escala": null,
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "factor_global": 1.0,
+  "aire": [],
+  "nota": "carrera en bucle con el pescado abrazado",
+  "alto_px": [
+   644,
+   646,
+   653,
+   583,
+   645,
+   646,
+   645,
+   581
+  ],
+  "ancho_px": [
+   441,
+   412,
+   407,
+   495,
+   422,
+   393,
+   415,
+   482
+  ],
+  "ojo_px": [
+   2267,
+   2540,
+   2348,
+   2274,
+   2338,
+   2454,
+   2267,
+   2374
+  ],
+  "ojo_cv": 0.039,
+  "paso_1_menos_iou": [
+   0.295,
+   0.29,
+   0.385,
+   0.453,
+   0.326,
+   0.355,
+   0.34,
+   0.371
+  ],
+  "paso_mediana": 0.348,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-der-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-der-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-der-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-der-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-der-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-der-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-der-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-der-08.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-huye-pescado-izq-08.png"
+  ],
+  "job": "7ad95f14-ab28-404e-9f80-8d462b9d446a",
+  "creditos": 0
+ },
+ "gato-sienta": {
+  "accion": "sienta",
+  "mascota": "gato",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/gato-sienta.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/gato/ciclos/v6",
+  "cuadros": 8,
+  "lados": [
+   "der",
+   "izq"
+  ],
+  "tam": [
+   506,
+   727
+  ],
+  "bucle": false,
+  "fps": 12,
+  "ancla": {
+   "x": "cabeza",
+   "y": "abajo",
+   "px": [
+    286,
+    717
+   ],
+   "relativa": [
+    0.5652,
+    0.9862
+   ]
+  },
+  "escala": null,
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "factor_global": 1.0,
+  "aire": [],
+  "nota": "de caminar a sentado: sigue a camina y empalma con cola",
+  "alto_px": [
+   707,
+   692,
+   699,
+   678,
+   620,
+   602,
+   600,
+   638
+  ],
+  "ancho_px": [
+   415,
+   382,
+   359,
+   383,
+   415,
+   421,
+   407,
+   423
+  ],
+  "ojo_px": [
+   2132,
+   2137,
+   2264,
+   2177,
+   2380,
+   2412,
+   2437,
+   2471
+  ],
+  "ojo_cv": 0.057,
+  "paso_1_menos_iou": [
+   0.377,
+   0.27,
+   0.375,
+   0.424,
+   0.219,
+   0.175,
+   0.286
+  ],
+  "paso_mediana": 0.286,
+  "saltos_tras_cuadro": [],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-der-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-der-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-der-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-der-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-der-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-der-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-der-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-der-08.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/gato/ciclos/v6/gato-sienta-izq-08.png"
+  ],
+  "job": "baa39ee9-336d-44d1-992b-66504f0600c0",
+  "creditos": 2
+ },
+ "cuervo-vuelo-moneda": {
+  "accion": "vuelo-moneda",
+  "mascota": "cuervo",
+  "hoja": "compartido/imagenes/expediente/mascotas/hojas-v6/cuervo-vuelo-moneda.png",
+  "carpeta": "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6",
+  "cuadros": 16,
+  "lados": [
+   "izq",
+   "der"
+  ],
+  "tam": [
+   529,
+   677
+  ],
+  "bucle": true,
+  "fps": 12,
+  "ancla": {
+   "x": "pico_izq",
+   "y": "pico_izq",
+   "px": [
+    10,
+    386
+   ],
+   "relativa": [
+    0.0189,
+    0.5702
+   ]
+  },
+  "escala": "ojo",
+  "factor_por_cuadro": [
+   1.0,
+   1.0,
+   0.983,
+   1.022,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.976,
+   1.0,
+   1.0,
+   1.017
+  ],
+  "factor_global": 1.12,
+  "aire": [],
+  "nota": "el mismo ciclo de vuelo con la moneda en el pico: sigue a roba",
+  "alto_px": [
+   506,
+   459,
+   401,
+   354,
+   291,
+   249,
+   329,
+   361,
+   383,
+   347,
+   300,
+   258,
+   332,
+   393,
+   449,
+   489
+  ],
+  "ancho_px": [
+   504,
+   499,
+   490,
+   507,
+   494,
+   500,
+   495,
+   494,
+   493,
+   498,
+   500,
+   497,
+   487,
+   500,
+   498,
+   509
+  ],
+  "ojo_px": [
+   1093,
+   1105,
+   1089,
+   1106,
+   1104,
+   1086,
+   1089,
+   1094,
+   1068,
+   1069,
+   1085,
+   1105,
+   1077,
+   1085,
+   1118,
+   1097
+  ],
+  "ojo_cv": 0.012,
+  "paso_1_menos_iou": [
+   0.114,
+   0.139,
+   0.192,
+   0.234,
+   0.237,
+   0.345,
+   0.188,
+   0.111,
+   0.177,
+   0.177,
+   0.389,
+   0.291,
+   0.178,
+   0.169,
+   0.138,
+   0.202
+  ],
+  "paso_mediana": 0.183,
+  "saltos_tras_cuadro": [
+   11
+  ],
+  "descartados": [],
+  "archivos": [
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-09.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-10.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-11.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-12.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-13.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-14.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-15.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-izq-16.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-01.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-02.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-03.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-04.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-05.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-06.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-07.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-08.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-09.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-10.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-11.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-12.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-13.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-14.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-15.png",
+   "compartido/imagenes/expediente/mascotas/cuervo/ciclos/v6/cuervo-vuelo-moneda-der-16.png"
+  ],
+  "job": "580a2c9a-97cd-4329-8fa3-9b609d9c83e1",
+  "creditos": 3.25
+ }
+}

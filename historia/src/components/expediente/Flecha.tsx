@@ -42,6 +42,9 @@ export type FlechaProps = {
   rotuloEn?: number;
   /** Lado del rótulo respecto del sentido de la flecha (1 = a la izquierda del sentido, -1 = a la derecha). */
   ladoRotulo?: 1 | -1;
+  /** Dónde va el rótulo principal a lo largo del trazo (0–1; por defecto al medio) y cuánto más se separa de él (px). */
+  posRotulo?: number;
+  alejaRotulo?: number;
   /**
    * Varios rótulos sobre el mismo trazo (la deuda con los bonistas lleva tres): cada uno en su punto del recorrido
    * (`pos`, 0–1), con su lado y su segundo. Se suman a `texto`, que va en el medio.
@@ -192,7 +195,7 @@ const rot = (p: Pt, o: Pt, ang: number): Pt => [o[0] + p[0] * Math.cos(ang) - p[
 
 export const Flecha: React.FC<FlechaProps> = ({
   de, a, tipo, texto, en, dura = 0.9, peso = 'pesado', curva, estado = 'normal', tachaEn, hervido = 'al_dibujar',
-  rotuloEn, ladoRotulo = 1, rotulos = [], ramas = [], segunAcusacion = 'SEGÚN LA ACUSACIÓN', escala = 1, escalaRotulo, semilla, t, fps, opacidad = 1, opacidadRotulo = 1,
+  rotuloEn, ladoRotulo = 1, posRotulo = 0.5, alejaRotulo = 0, rotulos = [], ramas = [], segunAcusacion = 'SEGÚN LA ACUSACIÓN', escala = 1, escalaRotulo, semilla, t, fps, opacidad = 1, opacidadRotulo = 1,
 }) => {
   const e = estiloDe(tipo);
   const k = tramo(t, en, dura, peso);
@@ -322,7 +325,7 @@ export const Flecha: React.FC<FlechaProps> = ({
     // una flecha casi vertical lleva el rótulo derecho (girarlo 14° no lo alinea y solo lo tuerce)
     const giro = Math.abs(ang) > 60 ? 0 : clamp(ang, -14, 14);
     const medio = Math.abs(nx) * medida.w / 2 + Math.abs(ny) * medida.h / 2;
-    const sep = sobresale + medioGrosor + 6 * esc + medio;
+    const sep = sobresale + medioGrosor + 6 * esc + medio + alejaRotulo;
     return { x: centro[0] + nx * sep, y: centro[1] + ny * sep, ang: giro };
   };
   const acusada = estado === 'acusada';
@@ -353,7 +356,7 @@ export const Flecha: React.FC<FlechaProps> = ({
   };
   const enRotulo = rotuloEn ?? en + dura * 0.85;
   const todas = [
-    ...(texto ? [{ texto, pos: 0.5, lado: ladoRotulo, en: enRotulo, segunda: acusada ? segunAcusacion : undefined }] : []),
+    ...(texto ? [{ texto, pos: posRotulo, lado: ladoRotulo, en: enRotulo, segunda: acusada ? segunAcusacion : undefined }] : []),
     ...rotulos.map((r) => ({ texto: r.texto, pos: r.pos, lado: r.lado ?? ladoRotulo, en: r.en ?? en + dura * clamp(r.pos + 0.1) })),
   ];
   // la acusada sin rótulo propio igual dice quién acusa

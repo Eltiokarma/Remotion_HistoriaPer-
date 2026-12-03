@@ -127,9 +127,15 @@ video = {
     "escenas": escenas,
 }
 (AQUI / "escenas.json").write_text(json.dumps(video, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+faltan_aplanar = riel_motor.escribe_aplanar(EP)
+(AQUI.parent.parent / "out" / "ep1-a6").mkdir(parents=True, exist_ok=True)
+(AQUI.parent.parent / "out" / "ep1-a6" / "constructor.json").write_text(json.dumps({"cuenta": EP.cuenta, "arreglos": EP.arreglos, "avisos": EP.avisos, "errores": EP.errores}, ensure_ascii=False, indent=1), encoding="utf-8")
 total = sum(S.fin for S, _ in ESC)
 print(f"escenas.json del Ep. 1 (A5): {len(EP.piezas)} piezas, {len(EP.flechas)} flechas, {len(EP.hitos)} hitos en el riel; {EP.n_anclas} anclas comprobadas, ninguna entra antes de ser nombrada; ≈ {total:.1f} s")
-for a in EP.arreglos:
+print("composición (§22):", ", ".join(f"{k.replace('_', ' ')} {v}" for k, v in EP.cuenta.items()), f"· {len(EP.arreglos)} arreglos en out/ep1-a6/constructor.json")
+if faltan_aplanar:
+    print(f"faltan {len(faltan_aplanar)} imágenes aplanadas: node scripts/aplanar.mjs 005-la-plata-y-el-mercurio, y volver a correr este script")
+for a in (EP.arreglos if "--arreglos" in sys.argv else []):
     print("ARREGLO ·", a)
 for a in EP.avisos:
     print("AVISO ·", a)

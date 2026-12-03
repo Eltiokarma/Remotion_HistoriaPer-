@@ -16,10 +16,13 @@ Qué mira:
 5. **Lo de atrás, atrás** (§20.8): una pieza del corcho tapada en más de un cuarto por otra posterior recibe `atras` en ese tramo
    (20 % menos de opacidad y desenfoque leve): arreglo automático, con aviso.
 
-Las cajas son aproximadas (el texto se mide por su número de letras): por eso los umbrales dejan margen, y lo que el programa
-no puede medir (un texto dentro de una imagen, lo que tapa una mascota) se sigue mirando en las hojas de cuadros.
+Desde el A6 del Ep. 1 (§22) las cajas se miden con la fuente real (`riel_compone`) y dos cajas de texto encimadas, o una pieza
+sobre una etiqueta del riel, son ERROR (antes, aviso): el motor las coloca solo, y esto comprueba que lo haya logrado. Lo que el
+programa no puede medir (un texto dentro de una imagen, lo que tapa una mascota) se sigue mirando en las hojas de cuadros.
 """
 import unicodedata
+
+import riel_compone as C
 
 FRANJA_CUADRO = (124, 1796, 104)        # x0, x1 y borde de abajo del riel de cuadro, en px de pantalla
 CPS = 17.0
@@ -92,9 +95,10 @@ def comprobar(S, props, EP, caja, alto_img=None):
             if t1 - t0 <= 0.05:
                 continue
             if c["tipo"] == "texto":
-                bx = caja_texto(c)
+                bx = C.caja_capa_texto(c)          # medida con la fuente real (§22.1)
                 tx = " ".join(_lineas(c.get("texto")))
-                cajas.append((bx, t0, t1, tx, "texto"))
+                if len(tx) > 1 and not c.get("mueve"):
+                    cajas.append((bx, t0, t1, tx, "texto"))
                 if bx[1] < FRANJA_CUADRO[2] and bx[2] > FRANJA_CUADRO[0] and bx[0] < FRANJA_CUADRO[1] and riel_visto(t0, t1):
                     err.append(f"{S.s}/{v['id']}: el texto «{tx[:44]}» toca la franja del riel de cuadro (su borde de arriba queda en y = {bx[1]:.0f}; el riel llega a {FRANJA_CUADRO[2]}): bajarlo {FRANJA_CUADRO[2] - bx[1] + 6:.0f} px")
                 dura = c.get("sale", b) - max(c.get("en", 0), a if c.get("en", 0) < a - 0.5 else c.get("en", 0))
@@ -124,7 +128,7 @@ def comprobar(S, props, EP, caja, alto_img=None):
                     continue
                 chico = min(_area(b1), _area(b2)) if k1 == k2 else _area(b1 if k1 == "texto" else b2)
                 if it[0] * it[1] > (0.04 if k1 == k2 else 0.3) * chico and it[0] > 14 and it[1] > 8:
-                    av.append(f"{S.s}/{v['id']}: se solapan {it[0]:.0f} × {it[1]:.0f} px «{n1[:30]}» y «{n2[:30]}» ({max(a0, c0):.1f}–{min(a1, c1):.1f} s)")
+                    (err if k1 == k2 else av).append(f"{S.s}/{v['id']}: se solapan {it[0]:.0f} × {it[1]:.0f} px «{n1[:30]}» y «{n2[:30]}» ({max(a0, c0):.1f}–{min(a1, c1):.1f} s)")
     if tenue:
         props["rielCuadro"].setdefault("tenue", [])
         props["rielCuadro"]["tenue"] += tenue
@@ -195,7 +199,7 @@ def comprobar(S, props, EP, caja, alto_img=None):
                 it = _inter(bx, be)
                 if it and it[0] > 12 and it[1] > 10 and (p["id"], hid) not in vistos_riel:
                     vistos_riel.add((p["id"], hid))
-                    av.append(f"{S.s}: la pieza {p['id']} toca la etiqueta del riel «{h.get('rotulo') or hid}» ({it[0]:.0f} × {it[1]:.0f} px): bajarla {it[1] + 8:.0f} px")
+                    err.append(f"{S.s}: la pieza {p['id']} toca la etiqueta del riel «{h.get('rotulo') or hid}» ({it[0]:.0f} × {it[1]:.0f} px): bajarla {it[1] + 8:.0f} px")
         # solapes y lo de atrás
         for i, (p1, b1, a0, a1) in enumerate(vis):
             for p2, b2, c0, c1 in vis[i + 1:]:
@@ -211,7 +215,7 @@ def comprobar(S, props, EP, caja, alto_img=None):
                 clave = tuple(sorted((p1["id"], p2["id"])))
                 if texto2 and ar > 0.02 * min(_area(b1), _area(b2)) and it[0] > 12 and it[1] > 8 and clave not in vistos_solape:
                     vistos_solape.add(clave)
-                    av.append(f"{S.s}: se solapan las cajas de texto {p1['id']} y {p2['id']} ({it[0]:.0f} × {it[1]:.0f} px)")
+                    err.append(f"{S.s}: se solapan las cajas de texto {p1['id']} y {p2['id']} ({it[0]:.0f} × {it[1]:.0f} px)")
                 elif "recorte" not in (p1["tipo"], p2["tipo"]) and delante["tipo"] != "tira" and ar > 0.25 * _area(b1 if detras is p1 else b2) and detras["tipo"] in ("ventana", "imagen", "foto", "ficha"):
                     atras.setdefault(detras["id"], []).append([round(t0, 2), round(min(t1, fin), 2)])
         # doble presentación

@@ -1,0 +1,660 @@
+"""El sistema de composición del expediente (DIRECCION_EXPEDIENTE §22; Ep. 1 A6, 3 de diciembre de 2026).
+
+Nace de la auditoría del A5 (`videos/005-la-plata-y-el-mercurio/auditoria_composicion_A5_2026-12-03.md`): 7 de cada 10 cuadros
+tenían cajas encimadas, piezas cortadas por el borde o carteles pegados al riel, porque cada posición se escribía a mano y el
+motor solo avisaba. Aquí están las reglas que `riel_motor` hace cumplir **al armar** (no después):
+
+1. **Medidas de verdad.** Cada caja se mide con la fuente real (PIL sobre `public/compartido/fuentes`), no por número de letras.
+2. **Retícula y zonas.** Módulo de 20 px; en una ventana (1920 × 1080): riel de cuadro 0–104, aire hasta 140, zona de título
+   140–260, zona de sujeto 260–850, zona de datos 850–1040, márgenes de 70 px a los lados. En el corcho: la cinta y sus
+   etiquetas arriba; ninguna pieza sube de y = 190 ni toca una etiqueta de hito.
+3. **Colocación con resolución de choques.** `ubicar` (corcho) y `componer_mesa` (ventana) mueven lo que choca al sitio libre
+   más cercano de la retícula, con aire mínimo entre cajas; `enrutar` elige la curva y el lado del rótulo de una flecha que no
+   cruzan ninguna caja. Lo que no tiene sitio es un ERROR: el constructor falla.
+4. **Presupuesto de atención.** `atencion` deja encendidas como mucho PRESUPUESTO piezas a la vez; el resto se atenúa (valor
+   y saturación bajos, desenfoque leve). En una ventana, más de TEXTOS_VENTANA carteles a la vez apagan al más viejo.
+5. **Tres niveles tipográficos** y un acento de color por cuadro; contraste WCAG calculado por programa (`contraste`).
+"""
+import math
+from functools import lru_cache
+from pathlib import Path
+
+from PIL import Image, ImageFont
+
+HIST = Path(__file__).resolve().parent.parent
+PUB = HIST / "public"
+FUENTES = PUB / "compartido" / "fuentes"
+ARCHIVO = {"maquina": "SpecialElite-Regular.ttf", "mono": "IBMPlexMono-Regular.ttf", "imprenta": "IMFeENsc28P.ttf", "imprentaItalica": "IMFeENit28P.ttf", "libro": "EBGaramond-VF.ttf",
+           "titulo": "PlayfairDisplay-VF.ttf", "afiche": "Oswald-VF.ttf", "caligrafia": "PinyonScript-Regular.ttf"}
+
+# ───────── los números del sistema (§22) ─────────
+MOD = 20                         # módulo de la retícula (px del mundo y de la ventana)
+RIEL_CUADRO = 104                # borde de abajo del riel de cuadro, px de pantalla
+TOPE = 140                       # ningún cartel de una ventana sube de aquí (riel + 36 px de aire)
+ZONAS = {"titulo": (140, 260), "sujeto": (260, 850), "datos": (850, 1040)}
+MARGEN = {"lado": 70, "abajo": 40, "abajo_con_rotulo": 70, "etiqueta": 30}
+AIRE = 24                        # entre cajas de una ventana (px de pantalla)
+AIRE_CORCHO = 26                 # entre piezas con texto del corcho (px del mundo)
+AIRE_OBJETO = 10                 # un recorte junto a una caja
+AIRE_HITO = 14                   # una pieza junto a la etiqueta de un hito del riel
+Y_MIN_CORCHO = 190               # borde de arriba más alto que puede tener una pieza (debajo de la cinta y sus barras)
+TIPO_VENTANA = {1: 46, 2: 34, 3: 24}     # título · dato · fuente o nota
+TIPO_CORCHO = {1: 34, 2: 28, 3: 24}      # `tam` de fichas y tiras
+ETIQUETA = 26                    # tamaño base de la etiqueta pegada a un objeto (nombre: × 1,3 = 34)
+PRESUPUESTO = 5                  # piezas encendidas a la vez en el corcho: 1 sujeto + 2 datos + 1 relación + 1 lugar
+TEXTOS_VENTANA = 4               # carteles encendidos a la vez en una ventana: 1 título + 2 datos + 1 fuente
+ATENUA = {"saturacion": 0.4, "brillo": 0.74, "desenfoque": 1.0}     # lo que no está encendido (Escena.tsx usa los mismos)
+CUADRO = {"lado": 110, "abajo": 80, "arriba": 150, "cinta": 110}    # márgenes de seguridad del encuadre, px de pantalla
+CONTRASTE = {"chico": 4.5, "grande": 3.0}
+PLACA = (20, 16, 12, 0.86)       # la cartela de un texto de ventana (Mesa: `respaldo`)
+
+
+# ───────── medir texto ─────────
+@lru_cache(maxsize=None)
+def _fuente(nombre):
+    return ImageFont.truetype(str(FUENTES / ARCHIVO.get(nombre, ARCHIVO["libro"])), 100)
+
+
+def ancho_texto(texto, fuente, size, espaciado=0.0):
+    """Ancho en px de una línea (`espaciado`: letter-spacing en em)."""
+    return _fuente(fuente).getlength(texto) * size / 100 + espaciado * size * len(texto)
+
+
+def envuelve(texto, fuente, size, ancho, espaciado=0.0):
+    """Las líneas en que el navegador parte `texto` en una caja de `ancho` px (por palabras)."""
+    out, linea = [], ""
+    for pal in texto.split(" "):
+        prueba = pal if not linea else linea + " " + pal
+        if linea and ancho_texto(prueba, fuente, size, espaciado) > ancho:
+            out.append(linea)
+            linea = pal
+        else:
+            linea = prueba
+    out.append(linea)
+    return out
+
+
+def _lineas(x):
+    return list(x) if isinstance(x, (list, tuple)) else [x or ""]
+
+
+# ───────── cajas ─────────
+def inter(a, b, aire=0.0):
+    """(ancho, alto) del solape de dos cajas (x0, y0, x1, y1), o None."""
+    w, h = min(a[2], b[2]) - max(a[0], b[0]) + aire, min(a[3], b[3]) - max(a[1], b[1]) + aire
+    return (w, h) if w > 0 and h > 0 else None
+
+
+def area(a):
+    return max(1.0, (a[2] - a[0]) * (a[3] - a[1]))
+
+
+def mueve(b, dx, dy):
+    return (b[0] + dx, b[1] + dy, b[2] + dx, b[3] + dy)
+
+
+@lru_cache(maxsize=None)
+def medida_img(src, carpeta=None):
+    for base in ([PUB] + ([Path(carpeta)] if carpeta else [])):
+        try:
+            with Image.open(base / src) as im:
+                return im.size
+        except OSError:
+            continue
+    return None
+
+
+def nivel_corcho(tam):
+    return TIPO_CORCHO[1] if tam >= 31 else TIPO_CORCHO[2] if tam >= 26 else TIPO_CORCHO[3]
+
+
+def nivel_ventana(size):
+    return TIPO_VENTANA[1] if size >= 42 else TIPO_VENTANA[2] if size >= 28 else TIPO_VENTANA[3]
+
+
+def alto_ficha(p):
+    tam, w = p.get("tam", 28), p["ancho"]
+    disp = w - tam * (1.0 + (0.24 if p.get("filete") else 0))
+    h = tam * 0.74
+    if p.get("bando") or p.get("segun"):
+        h += tam * 0.6 * 1.15 + tam * 0.34
+    if p.get("titulo"):
+        h += len(envuelve(p["titulo"], "imprenta", tam * 1.12, disp, 0.03)) * tam * 1.12 * 1.04 + tam * 0.2
+    for l in _lineas(p.get("texto")):
+        if l:
+            h += len(envuelve(l, "maquina", tam * 0.78, disp)) * tam * 0.78 * 1.2
+    if p.get("sub"):
+        h += len(envuelve(p["sub"], "mono", tam * 0.56, disp)) * tam * 0.56 * 1.2 + tam * 0.16
+    return h
+
+
+PIE_MIN = 17                     # el pie de una foto no baja de aquí (px del mundo)
+
+
+def tam_pie(p):
+    """(tamaño de letra, ancho de la foto) con que el pie entra en su borde. Primero se achica la letra (hasta PIE_MIN); si ni así
+    entra, la foto se ensancha lo justo (hasta un 45 %). (None, None): no hay nada que cambiar. (-1, None): no entra."""
+    a = p["ancho"]
+    base = p.get("pieTam") or max(18, a * 0.1)
+    w = ancho_texto(p["pie"], "maquina", base)
+    if w <= a * 0.86:
+        return None, None
+    t = math.floor(base * a * 0.86 / w * 10) / 10
+    if t >= PIE_MIN:
+        return t, None
+    a2 = math.ceil(ancho_texto(p["pie"], "maquina", PIE_MIN) / 0.86 / 10) * 10
+    return (PIE_MIN, a2) if a2 <= a * 1.45 else (-1, None)
+
+
+def caja_pieza(p, marco):
+    """La caja visible de una pieza del corcho: (x0, y0, x1, y1), con pestaña de bando, rótulo «según» y reserva de utilería."""
+    x, y, a, t = p["x"], p["y"], p["ancho"], p["tipo"]
+    if t == "foto":
+        g = max(7, a * 0.055) if p.get("bando") else 0
+        fs = max(20, a * 0.1)
+        H = a * 0.88 / p.get("aspecto", 0.8) + a * 0.06 + a * (0.2 if p.get("pie") else 0.14)
+        x0, x1, y0, y1 = x - a / 2 - g, x + a / 2 + g, y - H / 2 - g, y + H / 2 + g
+        if p.get("bando"):
+            y0 -= fs * 1.62 + g - 1
+        if p.get("segun"):
+            y1 += a * 0.1 + 4 - g
+            ws = ancho_texto(p["segun"], "maquina", max(17, a * 0.085), 0.08) + 22
+            x0, x1 = min(x0, x - ws / 2), max(x1, x + ws / 2)
+        r = p.get("reserva")         # (izq, arriba, der, abajo) en fracción del ancho: sitio para la utilería que llegará
+        if r:
+            x0, y0, x1, y1 = x0 - r[0] * a, y0 - r[1] * a, x1 + r[2] * a, y1 + r[3] * a
+        return (x0, y0, x1, y1)
+    if t == "ficha":
+        h = p.get("alto") or alto_ficha(p)
+        return (x - a / 2, y - h / 2, x + a / 2, y + h / 2)
+    if t == "tira":
+        tam = p.get("tam", 28)
+        w = max(ancho_texto(l, "maquina", tam, 0.03) for l in _lineas(p.get("texto")))
+        if p.get("sub"):
+            w = max(w, ancho_texto(p["sub"], "mono", tam * 0.62))
+        w += tam * 1.2 + max(4, tam * 0.2)
+        h = len(_lineas(p.get("texto"))) * tam * 1.14 + tam * 0.58 + (tam * 0.62 * 1.2 + tam * 0.1 if p.get("sub") else 0)
+        return (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
+    if t == "ventana":
+        h = (a - 2 * marco["lado"]) * 9 / 16 + marco["lado"] + marco["pie"]
+        return (x - a / 2, y - h / 2, x + a / 2, y + h / 2)
+    if t == "imagen":
+        h = a / p.get("aspecto", 1.0) + (a * 0.15 if p.get("pie") else 0)
+        return (x - a / 2, y - h / 2, x + a / 2, y + h / 2)
+    h = a * p.get("prop", 1.0)       # recorte, fuera
+    rot = math.radians(abs(p.get("rot", 0)))
+    if rot > 0.09:
+        a, h = a * math.cos(rot) + h * math.sin(rot), a * math.sin(rot) + h * math.cos(rot)
+    return (x - a / 2, y - h / 2, x + a / 2, y + h / 2)
+
+
+def cara_de(p):
+    """La ventana de la foto (lo que no puede tapar ni un texto ni un objeto)."""
+    if p["tipo"] != "foto":
+        return None
+    a = p["ancho"]
+    H = a * 0.88 / p.get("aspecto", 0.8) + a * 0.06 + a * (0.2 if p.get("pie") else 0.14)
+    top = p["y"] - H / 2 + a * 0.06
+    return (p["x"] - a * 0.44, top, p["x"] + a * 0.44, top + a * 0.88 / p.get("aspecto", 0.8))
+
+
+CON_TEXTO = ("foto", "ficha", "tira", "ventana", "imagen")
+
+
+def cajas_hitos(linea, x_de_ano, ano_de, franja=None):
+    """Las etiquetas de los hitos del riel, como obstáculos fijos: {id: caja}."""
+    franja = franja or {"cerca": 262, "lejos": 404}
+    out = {}
+    for h in linea["hitos"]:
+        x = x_de_ano(linea, ano_de(h["fecha"]))
+        w = max(ancho_texto(h.get("rotulo") or "", "maquina", 26), ancho_texto(h.get("fuente") or "", "mono", 20), 150) + 40
+        y = franja["cerca"] if h.get("carril", "arriba") == "arriba" else franja["lejos"]
+        out[h["id"]] = (x - w / 2, y - 58, x + w / 2, y + 58)
+    return out
+
+
+# ───────── colocación en el corcho ─────────
+def _aire(tn, te):
+    if te == "hito":
+        return AIRE_HITO
+    if tn == "recorte" or te == "recorte":
+        return AIRE_OBJETO
+    return AIRE_CORCHO
+
+
+def _choca(tn, te):
+    """¿Una pieza nueva de tipo `tn` no puede pisar a una de tipo `te`?"""
+    if "fuera" in (tn, te):
+        return False
+    if tn == "recorte":
+        return te in ("foto", "ficha", "tira", "hito", "rotulo")
+    if te == "recorte":
+        return tn in ("foto", "ficha", "tira")
+    return True
+
+
+CORREDOR = 240                   # sitio entre dos piezas que va a unir una flecha con rótulo (px del mundo)
+
+
+def ubicar(caja, tipo, en, obst, libre_de=(), alcance=45, corredor=()):
+    """Corrimiento (dx, dy) más corto, en la retícula, que deja `caja` sin tocar ningún obstáculo. `obst`: [(id, tipo, caja, en, sale)].
+    Devuelve (dx, dy, con_quien) o None si no hay sitio a `alcance` módulos."""
+    vivos = [(i, t, c) for i, t, c, e0, s0 in obst if i not in libre_de and _choca(tipo, t) and (s0 is None or s0 > en + 0.3)]
+
+    # el corredor de una flecha: lo que mide su rótulo (30 px a máquina) más 35 px de aire a cada lado
+    corr = {i: max(CORREDOR, len(tx) * 18 + 33 + 70) for i, tx in (corredor.items() if isinstance(corredor, dict) else ((i, "") for i in corredor))}
+
+    def pega(dx, dy):
+        b = mueve(caja, dx, dy)
+        if b[1] < Y_MIN_CORCHO:
+            return "la cinta"
+        for i, t, c in vivos:
+            if inter(b, c, corr.get(i) or _aire(tipo, t)):
+                return i
+        return None
+
+    primero = pega(0, 0)
+    if primero is None:
+        return 0, 0, None
+    for r in range(1, alcance + 1):
+        d = r * MOD
+        mejor = None
+        for k in range(-r, r + 1):
+            for dx, dy in ((k * MOD, -d), (k * MOD, d), (-d, k * MOD), (d, k * MOD)):
+                if pega(dx, dy) is None:
+                    costo = math.hypot(dx, dy * 1.15)
+                    if mejor is None or costo < mejor[0]:
+                        mejor = (costo, dx, dy)
+        if mejor:
+            return mejor[1], mejor[2], primero
+    return None
+
+
+# ───────── flechas ─────────
+CINTA = {"proteccion": 30, "denuncia": 28, "castigo": 26, "flujo": 26}
+CURVA_TIPO = {"dinero": 0.12, "cargo": 0, "proteccion": 0.1, "denuncia": 0.08, "deuda": 0, "parentesco_negocio": 0.22, "castigo": 0.06, "flujo": 0.3, "contrato": 0.1, "despojo": 0.08, "favor": 0.12}
+ANCHO_TIPO = {"dinero": 9, "cargo": 6, "deuda": 6, "parentesco_negocio": 5, "contrato": 7, "despojo": 6, "favor": 5}
+
+
+def _trazo(de, a, tipo, curva, n=28):
+    (x0, y0), (x1, y1) = de, a
+    dx, dy = x1 - x0, y1 - y0
+    L = math.hypot(dx, dy) or 1
+    if tipo == "cargo":          # en L: primero por el eje largo, después al destino
+        hor = abs(dx) >= abs(dy)
+        c = (x0 + dx * 0.62, y0) if hor else (x0, y0 + dy * 0.62)
+        q = (c[0], y1) if hor else (x1, c[1])
+        pts = []
+        for p, r in (((x0, y0), c), (c, q), (q, (x1, y1))):
+            pts += [(p[0] + (r[0] - p[0]) * i / 9, p[1] + (r[1] - p[1]) * i / 9) for i in range(10)]
+        return pts
+    nx, ny = -dy / L, dx / L
+    cx, cy = (x0 + x1) / 2 + nx * curva * L, (y0 + y1) / 2 + ny * curva * L
+    return [((1 - u) ** 2 * x0 + 2 * (1 - u) * u * cx + u * u * x1, (1 - u) ** 2 * y0 + 2 * (1 - u) * u * cy + u * u * y1) for u in (i / n for i in range(n + 1))]
+
+
+def _rotulo(pts, tipo, texto, lado, pos=0.5, aleja=0):
+    """La caja del rótulo de una flecha, como la pone `Flecha.tsx` (`lugarRotulo`)."""
+    acc = [0.0]
+    for p, q in zip(pts, pts[1:]):
+        acc.append(acc[-1] + math.hypot(q[0] - p[0], q[1] - p[1]))
+    LB = acc[-1] or 1
+
+    def en(s):
+        s = max(0, min(LB, s))
+        for i in range(1, len(acc)):
+            if acc[i] >= s:
+                k = (s - acc[i - 1]) / max(1e-6, acc[i] - acc[i - 1])
+                return (pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * k, pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * k)
+        return pts[-1]
+    c0, c1, centro = en(LB * max(0, pos - 0.15)), en(LB * min(1, pos + 0.15)), en(LB * pos)
+    ang = math.atan2(c1[1] - c0[1], c1[0] - c0[0])
+    nx, ny = -math.sin(ang) * lado, math.cos(ang) * lado
+    w, h = len(texto) * 0.6 * 30 + 33, 30 * 1.05 + 13
+    vec = [] if tipo == "cargo" else (pts if pos == 0.5 else [p for p in pts if math.hypot(p[0] - centro[0], p[1] - centro[1]) < LB * 0.3])
+    sobresale = max([0.0] + [(p[0] - centro[0]) * nx + (p[1] - centro[1]) * ny for p in vec])
+    anc = CINTA.get(tipo)
+    medio_g = anc * 0.65 if anc else (ANCHO_TIPO.get(tipo, 6) * 1.9 if tipo == "parentesco_negocio" else max(ANCHO_TIPO.get(tipo, 6) * 1.3, 12))
+    sep = sobresale + medio_g + 6 + abs(nx) * w / 2 + abs(ny) * h / 2 + aleja
+    x, y = centro[0] + nx * sep, centro[1] + ny * sep
+    giro = abs(math.degrees(ang))
+    giro = min(giro, 180 - giro)
+    extra = 0 if giro > 60 else w / 2 * math.sin(math.radians(min(14, giro) * 0.6))      # la tira va girada hasta 8°
+    return (x - w / 2, y - h / 2 - extra, x + w / 2, y + h / 2 + extra)
+
+
+def enrutar(ca, cb, borde, tipo, texto, en, hasta, obst, de_id, a_id, curva=None, lado=1):
+    """Elige la curva, el lado y el punto del rótulo de una flecha para que el trazo no cruce ninguna caja y el rótulo quede
+    sobre un tramo libre. Devuelve (dict con de, a, curva, lado, pos, caja del rótulo) o (None, motivo)."""
+    base = CURVA_TIPO.get(tipo, 0.1) if curva is None else curva
+    cx_a, cy_a = (ca[0] + ca[2]) / 2, (ca[1] + ca[3]) / 2
+    cx_b, cy_b = (cb[0] + cb[2]) / 2, (cb[1] + cb[3]) / 2
+    vivos = [(i, t, c) for i, t, c, e0, s0 in obst if (s0 is None or s0 > en + 0.3) and (e0 is None or e0 < hasta)]
+    cuerpo = [(i, t, c) for i, t, c in vivos if i not in (de_id, a_id) and t in CON_TEXTO + ("hito", "rotulo")]
+    medio = (CINTA.get(tipo) or ANCHO_TIPO.get(tipo, 6)) / 2 + 6
+    curvas = [base] + [c for c in (0.0, 0.08, -0.08, 0.16, -0.16, 0.26, -0.26, 0.38, -0.38, 0.5, -0.5, 0.7, -0.7) if abs(c - base) > 0.02]
+    if tipo == "cargo":
+        curvas = [0]
+    motivo = "sin ruta"
+    for cv in curvas:
+        de = borde((cx_a, cy_a, ca[2] - ca[0], ca[3] - ca[1]), (cx_b, cy_b))
+        a = borde((cx_b, cy_b, cb[2] - cb[0], cb[3] - cb[1]), (cx_a, cy_a), 24)
+        pts = _trazo(de, a, tipo, cv)
+        cruza = next((i for i, t, c in cuerpo for p in pts[2:-2] if c[0] - medio < p[0] < c[2] + medio and c[1] - medio < p[1] < c[3] + medio), None)
+        if cruza:
+            motivo = f"el trazo cruza {cruza}"
+            continue
+        if not texto:
+            return {"de": de, "a": a, "curva": cv, "lado": lado, "pos": 0.5, "aleja": 0, "caja": None}, None
+        for aleja in (0, 30, 60, 100, 150):          # el rótulo se separa del trazo si pegado a él no cabe (lo une su filete de color)
+            for ld in (lado, -lado):
+                for pos in (0.5, 0.4, 0.6, 0.32, 0.68):
+                    r = _rotulo(pts, tipo, texto, ld, pos, aleja)
+                    pisa = next((i for i, t, c in vivos if t != "recorte" and inter(r, c, 8)), None)
+                    if r[1] < Y_MIN_CORCHO:
+                        pisa = "la cinta"
+                    if pisa is None:
+                        return {"de": de, "a": a, "curva": cv, "lado": ld, "pos": pos, "aleja": aleja, "caja": r}, None
+                    motivo = f"el rótulo «{texto}» pisa {pisa}"
+    return None, motivo
+
+
+# ───────── la ventana (una Mesa adentro) ─────────
+FONDOS = ("nubes", "fuego", "viento", "caida", "reflejo", "particulas", "luz", "velo", "aves", "monedas", "flecha", "regla", "animal", "equis")
+ACENTOS_NEUTROS = ("papel", "ocre", "tinta", "tiza", "#ede4d3", "#c2a878")
+
+
+def es_cara(src):
+    return "medallon" in (src or "") or "retrato" in (src or "")
+
+
+def caja_capa_img(c, carpeta=None):
+    w = c.get("w", 400) * c.get("escala", 1)
+    m = medida_img(c["src"], carpeta) if c.get("src") else None
+    h = c.get("h") or (w * m[1] / m[0] if m else w)
+    x, y = c.get("x", 960), c.get("y", 540)
+    return (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
+
+
+def medir_texto(c):
+    """(ancho, alto, líneas) del texto de una capa `texto` de la Mesa, sin su cartela."""
+    f, size = c.get("fuente", "libro"), c.get("size", 40)
+    esp = 0.06 if f in ("mono", "maquina") else 0.0
+    ls = []
+    for l in _lineas(c.get("texto")):
+        ls += envuelve(l, f, size, c.get("w", 400) - (36 if c.get("respaldo") else 0), esp)      # la caja es border-box: el relleno de la cartela resta
+    return max(ancho_texto(l, f, size, esp) for l in ls), len(ls) * size * 1.15, len(ls)
+
+
+def caja_capa_texto(c):
+    w, h, _ = medir_texto(c)
+    x, y = c.get("x", 960), c.get("y", 540)
+    al = c.get("alinea", "centro")
+    if c.get("respaldo"):
+        w, h = c.get("w", 400), h + 22             # la cartela mide lo que la caja del texto (`w`, border-box), no lo que el texto
+        return (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
+    cw = c.get("w", 400)
+    x0 = x - w / 2 if al == "centro" else x - cw / 2 if al == "izquierda" else x + cw / 2 - w
+    return (x0, y - h / 2, x0 + w, y + h / 2)
+
+
+def caja_etiqueta(c, lado=None, carpeta=None):
+    e = c["etiqueta"]
+    ls = _lineas(e["texto"])
+    size = e.get("size", 24)
+    estilo = e.get("estilo") or ("persona" if len(ls) > 1 else "nota")
+    k1, lh1, f1 = (1.7, 1.0, "titulo") if estilo == "dato" else (1.3, 1.1, "imprenta") if estilo == "persona" else (1.1, 1.15, "imprenta")
+    s2 = max(15, size * 0.7)
+    w = max([ancho_texto(ls[0], f1, size * k1, 0.04 if f1 == "imprenta" else 0.01)] + [ancho_texto(l, "mono", s2, 0.14) for l in ls[1:]]) + 40
+    h = size * k1 * lh1 + sum(s2 * 1.35 for _ in ls[1:]) + (4 if len(ls) > 1 else 0) + 21
+    b = caja_capa_img(c, carpeta)
+    m = e.get("margen", 14)
+    lado = lado or e.get("lado", "abajo")
+    cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+    if lado == "abajo":
+        return (cx - w / 2, b[3] + m, cx + w / 2, b[3] + m + h)
+    if lado == "arriba":
+        return (cx - w / 2, b[1] - m - h, cx + w / 2, b[1] - m)
+    if lado == "izq":
+        return (b[0] - m - w, cy - h / 2, b[0] - m, cy + h / 2)
+    return (b[2] + m, cy - h / 2, b[2] + m + w, cy + h / 2)
+
+
+def _lin(c):
+    c /= 255
+    return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+
+
+def _rgb(h):
+    h = h.lstrip("#")
+    return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def luminancia(rgb):
+    r, g, b = (_lin(v) for v in rgb[:3])
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b
+
+
+def contraste(a, b):
+    """Razón de contraste WCAG entre dos colores (#rrggbb o tuplas RGB)."""
+    ya, yb = sorted((luminancia(_rgb(a) if isinstance(a, str) else a), luminancia(_rgb(b) if isinstance(b, str) else b)))
+    return (yb + 0.05) / (ya + 0.05)
+
+
+def sobre(placa, fondo):
+    """El color que resulta de una cartela translúcida (r, g, b, alfa) sobre un fondo."""
+    return tuple(placa[i] * placa[3] + fondo[i] * (1 - placa[3]) for i in range(3))
+
+
+COLOR = {"papel": "#ede4d3", "ocre": "#c2a878", "rojo": "#b3261e", "verde": "#5e6b4e", "tinta": "#33251a", "tiza": "#e8e4d8"}
+
+
+def color_de(c):
+    return COLOR.get(c, c) if isinstance(c, str) else c
+
+
+def _fondo_bajo(capas, caja, carpeta):
+    """Luminancias extremas (p10, p90) del fondo de la ventana debajo de `caja`, o None si no se puede medir."""
+    for c in capas:
+        if c.get("id") == "fondo" and c.get("tipo") == "imagen" and c.get("src") and not c.get("mascara"):
+            b = caja_capa_img(c, carpeta)
+            for base in ([PUB] + ([Path(carpeta)] if carpeta else [])):
+                try:
+                    with Image.open(base / c["src"]) as im:
+                        kx, ky = im.size[0] / (b[2] - b[0]), im.size[1] / (b[3] - b[1])
+                        rec = (max(0, (caja[0] - b[0]) * kx), max(0, (caja[1] - b[1]) * ky), min(im.size[0], (caja[2] - b[0]) * kx), min(im.size[1], (caja[3] - b[1]) * ky))
+                        if rec[2] - rec[0] < 4 or rec[3] - rec[1] < 4:
+                            return None
+                        px = sorted(im.convert("L").crop(tuple(int(v) for v in rec)).resize((24, 8)).getdata())
+                        nv = next((a["nivel"] for a in c.get("apaga", [])), 1.0)
+                        k = 0.45 + 0.55 * nv
+                        return px[len(px) // 10] * k, px[-len(px) // 10] * k
+                except OSError:
+                    continue
+    return None
+
+
+def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, paneo=False):
+    """Compone el escenario de una ventana, en su sitio (modifica `capas`). Devuelve (errores, arreglos, cuenta).
+
+    Tipografía a tres niveles; cada cartela se ciñe a su texto; etiquetas al lado libre de su objeto; textos al sitio libre más
+    cercano (sin pisar otro texto, un objeto, una cara ni el riel de cuadro); más de TEXTOS_VENTANA carteles a la vez apagan al
+    más viejo; un solo acento de color encendido; el fondo baja contraste y saturación si hay carteles encima; contraste medido."""
+    err, arr = [], []
+    n = {"movidos": 0, "apagados": 0, "respaldos": 0, "tamanos": 0, "lados": 0}
+    abajo = 1080 - (MARGEN["abajo_con_rotulo"] if hay_rotulo_abajo else MARGEN["abajo"])
+    vive = lambda c: (max(a, c.get("en", 0)), min(b, c.get("sale", 9e9)))     # noqa: E731
+    juntos = lambda u, v: min(u[1], v[1]) - max(u[0], v[0]) >= 0.4              # noqa: E731
+    cuenta = [c for c in capas if not (paneo and not c.get("fija"))]
+    # 1 · tres niveles
+    for c in cuenta:
+        if c.get("tipo") == "texto" and not c.get("clave") and len("".join(_lineas(c.get("texto")))) > 1:
+            nv = nivel_ventana(c.get("size", 40))
+            if nv != c.get("size"):
+                c["size"] = nv
+                n["tamanos"] += 1
+        if c.get("etiqueta") and c["etiqueta"].get("size") != ETIQUETA:
+            c["etiqueta"]["size"] = ETIQUETA
+            n["tamanos"] += 1
+    # 2 · objetos (lo que no se mueve): [(nombre, caja, vida, es_cara, capa)]
+    obj = []
+    for c in cuenta:
+        t = c.get("tipo")
+        if c.get("id") == "fondo" or t in FONDOS or t == "texto" or c.get("mueve") or vive(c)[1] - vive(c)[0] <= 0.05:
+            continue
+        if t == "imagen" and c.get("src"):
+            bx = caja_capa_img(c, carpeta)
+            if bx[2] - bx[0] >= 1700:
+                continue
+            obj.append((c["src"].split("/")[-1], bx, vive(c), es_cara(c["src"]), c))
+        elif t == "caja":
+            w, h = c.get("w", 400), c.get("h", 200)
+            obj.append(("caja", (c["x"] - w / 2, c["y"] - h / 2, c["x"] + w / 2, c["y"] + h / 2), vive(c), False, c))
+        elif t == "muro":
+            d = c.get("datos", {})
+            w = c.get("w", 400)
+            h = w / d.get("cols", 16) / d.get("aspecto", 2.0) * d.get("filas", 9)
+            obj.append(("muro", (c["x"] - w / 2, c["y"] - h, c["x"] + w / 2, c["y"]), vive(c), False, c))
+    # un objeto no tapa una cara
+    for nom, bx, v, cara, c in obj:
+        if cara:
+            for nom2, b2, v2, cara2, c2 in obj:
+                it = inter(bx, b2)
+                if c2 is not c and not cara2 and juntos(v, v2) and it and it[0] * it[1] > 0.12 * area(bx) and (c2.get("z", 0) >= c.get("z", 0)):
+                    err.append(f"{quien}: el objeto {nom2} tapa la cara {nom} ({it[0]:.0f} × {it[1]:.0f} px, {max(v[0], v2[0]):.1f}–{min(v[1], v2[1]):.1f} s)")
+    puestos = []        # textos y etiquetas ya ubicados: (nombre, caja, vida, capa, clase)
+
+    def choque(bx, v, propio=None, aire=AIRE, lado=MARGEN["lado"]):
+        if bx[1] < TOPE:
+            return "el riel de cuadro"
+        if bx[0] < lado or bx[2] > 1920 - lado or bx[3] > abajo:
+            return "el margen"
+        for nom, b2, v2, cara, c2 in obj:
+            if c2 is not propio and juntos(v, v2):
+                it = inter(bx, b2, aire if cara else 6)
+                if it and (cara or it[0] * it[1] > 0.1 * min(area(bx), area(b2))):
+                    return nom
+        for nom, b2, v2, c2, _ in puestos:
+            if c2 is not propio and juntos(v, v2) and inter(bx, b2, aire):
+                return f"«{nom[:28]}»"
+        return None
+
+    # 3 · etiquetas: al lado libre de su objeto
+    for c in sorted((c for c in cuenta if c.get("etiqueta") and c.get("tipo") == "imagen" and not c.get("mueve")), key=lambda c: c["etiqueta"]["en"]):
+        e = c["etiqueta"]
+        v = (max(a, e["en"]), min(b, e.get("hasta", c.get("sale", 9e9))))
+        if v[1] - v[0] <= 0.05:
+            continue
+        nom = " ".join(_lineas(e["texto"]))
+        orden = [e.get("lado", "abajo")] + [l for l in ("abajo", "der", "izq", "arriba") if l != e.get("lado", "abajo")]
+        elegido = None
+        for lado in orden:
+            for margen in (14, 34):
+                e2 = dict(e, margen=margen)
+                bx = caja_etiqueta(dict(c, etiqueta=e2), lado, carpeta)
+                if choque(bx, v, propio=c, aire=12, lado=MARGEN["etiqueta"]) is None:
+                    elegido = (lado, margen, bx)
+                    break
+            if elegido:
+                break
+        if not elegido:
+            bx = caja_etiqueta(c, None, carpeta)
+            err.append(f"{quien}: la etiqueta «{nom[:40]}» no tiene lado libre junto a su objeto (choca con {choque(bx, v, propio=c, aire=12)})")
+            elegido = (e.get("lado", "abajo"), e.get("margen", 14), bx)
+        if elegido[0] != e.get("lado", "abajo"):
+            arr.append(f"{quien}: la etiqueta «{nom[:40]}» pasa de {e.get('lado', 'abajo')} a {elegido[0]}: su lado estaba ocupado")
+            n["lados"] += 1
+        e["lado"], e["margen"] = elegido[0], elegido[1]
+        e.setdefault("filete", "ocre")               # el rojo queda para el corrector y la culpa
+        puestos.append((nom, elegido[2], v, c, "etiqueta"))
+    # 4 · textos: cartela ceñida y sitio libre
+    textos = sorted((c for c in cuenta if c.get("tipo") == "texto" and len("".join(_lineas(c.get("texto")))) > 1), key=lambda c: c.get("en", 0))
+    for c in textos:
+        v = vive(c)
+        if v[1] - v[0] <= 0.05:
+            continue
+        nom = " ".join(_lineas(c.get("texto")))
+        if not c.get("respaldo"):                    # ¿se lee sobre su fondo? si no, lleva cartela
+            lum = _fondo_bajo(capas, caja_capa_texto(c), carpeta)
+            col = color_de(c.get("color", "tinta"))
+            minimo = CONTRASTE["grande"] if c.get("size", 40) >= TIPO_VENTANA[1] else CONTRASTE["chico"]
+            if lum is None or not col.startswith("#") or min(contraste(col, (lum[0],) * 3), contraste(col, (lum[1],) * 3)) < minimo:
+                c["respaldo"] = True
+                n["respaldos"] += 1
+                arr.append(f"{quien}: «{nom[:40]}» no llega a {minimo}:1 sobre su fondo: lleva cartela")
+        if c.get("respaldo"):
+            c["respaldoAlfa"] = PLACA[3]
+        if c.get("respaldo") and c.get("alinea", "centro") == "centro":
+            w, _, _ = medir_texto(c)
+            c["w"] = min(c.get("w", 400), math.ceil(w * 1.02) + 36 + 12)       # la cartela se ciñe a su texto (2 % y 12 px de holgura)
+        bx = caja_capa_texto(c)
+        if c.get("mueve") or c.get("hijos"):
+            puestos.append((nom, bx, v, c, "texto"))
+            continue
+        con = choque(bx, v, propio=c)
+        if con is not None:
+            mejor = None
+            for r in range(1, 36):
+                d = r * MOD
+                for k in range(-r, r + 1):
+                    for dx, dy in ((k * MOD, -d), (k * MOD, d), (-d, k * MOD), (d, k * MOD)):
+                        if choque(mueve(bx, dx, dy), v, propio=c) is None:
+                            costo = math.hypot(dx * 1.3, dy)
+                            if mejor is None or costo < mejor[0]:
+                                mejor = (costo, dx, dy)
+                if mejor:
+                    break
+            if mejor is None:
+                err.append(f"{quien}: «{nom[:44]}» no tiene sitio libre (choca con {con}, {v[0]:.1f}–{v[1]:.1f} s): sobra un cartel o hay que escalonarlos")
+            else:
+                c["x"], c["y"] = c.get("x", 960) + mejor[1], c.get("y", 540) + mejor[2]
+                bx = mueve(bx, mejor[1], mejor[2])
+                n["movidos"] += 1
+                arr.append(f"{quien}: «{nom[:40]}» se corre ({mejor[1]:+d}, {mejor[2]:+d}) px: chocaba con {con}")
+        puestos.append((nom, bx, v, c, "texto"))
+    # 5 · presupuesto de carteles y un solo acento
+    ev = sorted(puestos, key=lambda p: p[2][0])
+    for i, (nom, bx, v, c, clase) in enumerate(ev):
+        vivos_ = [p for p in ev[:i] if p[2][1] > v[0] + 0.4 and not any(ap.get("_presupuesto") for ap in p[3].get("apaga", []))]
+        datos = [p for p in vivos_ if not (p[4] == "texto" and p[1][1] < ZONAS["titulo"][1] and p[3].get("size") == TIPO_VENTANA[1]) and not (p[4] == "texto" and p[3].get("size") == TIPO_VENTANA[3])]
+        while len(datos) >= TEXTOS_VENTANA:
+            viejo = datos.pop(0)
+            viejo[3].setdefault("apaga", []).append({"en": round(v[0], 2), "nivel": 0.3, "dura": 0.5, "_presupuesto": True})
+            n["apagados"] += 1
+            arr.append(f"{quien}: al entrar «{nom[:30]}» se apaga «{viejo[0][:30]}» (más de {TEXTOS_VENTANA} carteles a la vez)")
+        col = c.get("color", "papel") if clase == "texto" else "papel"
+        if clase == "texto" and col not in ACENTOS_NEUTROS:
+            for p in vivos_:
+                c2 = p[3]
+                if p[4] == "texto" and c2.get("color", "papel") not in ACENTOS_NEUTROS and c2.get("color") != col and not any(ap.get("_acento") for ap in c2.get("apaga", [])):
+                    c2.setdefault("apaga", []).append({"en": round(v[0], 2), "nivel": 0.3, "dura": 0.5, "_acento": True})
+                    n["apagados"] += 1
+                    arr.append(f"{quien}: al entrar el acento de «{nom[:30]}» se apaga el de «{p[0][:30]}» (un acento por cuadro)")
+    for c in capas:
+        for ap in c.get("apaga", []):
+            ap.pop("_presupuesto", None)
+            ap.pop("_acento", None)
+    # 6 · figura y fondo: con carteles encima, el escenario baja contraste y saturación
+    if puestos:
+        for c in capas:
+            if c.get("id") == "fondo" and c.get("tipo") == "imagen" and "ajuste" not in c:
+                c["ajuste"] = {"brillo": 1.0, "contraste": 0.92, "saturacion": 0.85, "tono": 0, "sepia": 0}
+    # 7 · contraste de cada cartel (la cartela, en el peor caso: sobre blanco)
+    for nom, bx, v, c, clase in puestos:
+        if clase != "texto" or not c.get("respaldo"):
+            continue
+        col = color_de(c.get("color", "tinta"))
+        if not col.startswith("#"):
+            continue
+        k = contraste(col, sobre(PLACA, (255, 255, 255)))
+        minimo = CONTRASTE["grande"] if c.get("size", 40) >= TIPO_VENTANA[1] else CONTRASTE["chico"]
+        if k < minimo:
+            err.append(f"{quien}: «{nom[:40]}» ({col}) tiene {k:.2f}:1 sobre su cartela; mínimo {minimo}:1")
+    return err, arr, n
+
+
+# ───────── presupuesto de atención en el corcho ─────────
+def encendidas(ids, en_de, presupuesto=PRESUPUESTO):
+    """De las piezas que pide un plano, las `presupuesto` más recientes (las demás se atenúan)."""
+    orden = sorted(dict.fromkeys(ids), key=en_de, reverse=True)
+    return set(orden[:presupuesto])

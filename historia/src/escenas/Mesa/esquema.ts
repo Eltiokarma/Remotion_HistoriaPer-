@@ -97,6 +97,8 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     negrita: z.boolean().default(false),
     /** Texto sobre una ilustración: placa oscura detrás para llegar a 4,5:1 (diseño y animación, «Acceso»). */
     respaldo: z.boolean().default(false),
+    /** Opacidad de la cartela (por defecto 0,78). El sistema de composición del expediente la sube a 0,86 para garantizar el contraste (§22.5). */
+    respaldoAlfa: z.number().min(0).max(1).optional(),
     /** El corrector: subraya o tacha en rojo en ese segundo. */
     subraya: z.number().optional(),
     tacha: z.number().optional(),
@@ -131,6 +133,8 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
       size: z.number().default(24),
       /** Corrimiento extra desde el borde del objeto (px). */
       margen: z.number().default(14),
+      /** Color del filete de la etiqueta (por defecto el rojo de la paleta). El expediente lo pasa a ocre: el rojo queda para el corrector y la culpa (§22.5). */
+      filete: z.string().optional(),
       /** persona: nombre grande y cargo; dato: cifra grande y su unidad; nota: una línea sobria. */
       estilo: z.enum(['persona', 'dato', 'nota']).optional(),
     }).optional(),

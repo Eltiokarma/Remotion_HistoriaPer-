@@ -43,10 +43,11 @@ const camaraEn = (t: number, p: P): Camara => {
     c.giroY += m.viaje * k; c.fugaX += m.viaje * 24 * k; c.giroX += 2 * k;
   }
   const d = clamp((2.4 - c.escala) / 0.9) * p.deriva; // dentro de una ventana manda el paneo de su escenario
-  c.fugaX += d * 130 * Math.sin((2 * Math.PI * t) / 17);
-  c.fugaY += d * 70 * Math.sin((2 * Math.PI * t) / 11 + 1);
-  c.giroY += d * 1.5 * Math.sin((2 * Math.PI * t) / 23 + 2);
-  c.giroX += d * 0.8 * Math.sin((2 * Math.PI * t) / 19 + 0.5);
+  const td = t + p.derivaFase; // el reloj del episodio: la onda no vuelve a empezar en cada escena (§22.6)
+  c.fugaX += d * 130 * Math.sin((2 * Math.PI * td) / 17);
+  c.fugaY += d * 70 * Math.sin((2 * Math.PI * td) / 11 + 1);
+  c.giroY += d * 1.5 * Math.sin((2 * Math.PI * td) / 23 + 2);
+  c.giroX += d * 0.8 * Math.sin((2 * Math.PI * td) / 19 + 0.5);
   return c;
 };
 
@@ -63,8 +64,14 @@ const Cabecera: React.FC<{ bando: Pz['bando']; segun?: string; tam: number }> = 
 };
 
 /** Una pieza del tablero, según su tipo. `video`/`escena` solo los usa la ventana (lleva una Mesa adentro). */
+/** Lo que queda fuera del presupuesto de atención (§22.4; los números son los de `ATENUA` en scripts/riel_compone.py). */
+const ATENUA = { saturacion: 0.4, brillo: 0.74, desenfoque: 1 };
+const filtroAtenua = (k: number, desenfoca = true): string | undefined => (k <= 0.01 ? undefined
+  : `saturate(${mix(1, ATENUA.saturacion, k).toFixed(3)}) brightness(${mix(1, ATENUA.brillo, k).toFixed(3)})${desenfoca ? ` blur(${(ATENUA.desenfoque * k).toFixed(2)}px)` : ''}`);
+
 const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz['mesa']>) => ReactNode }> = ({ p, t, mesa }) => {
   const cae = p.en < 0 ? undefined : p.en + 0.42;
+  const kAten = p.atenua ? encendido(t, p.atenua) : 0;
   const ap = p.apaga ? 1 - 0.55 * encendido(t, p.apaga) : 1;
   if (p.sale !== undefined && t >= p.sale + 0.4) return null;
   const op = (p.sale !== undefined ? 1 - tramo(t, p.sale, 0.4, 'natural') : 1) * ap;
@@ -72,7 +79,7 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
     const k = p.en < 0 ? 1 : tramo(t, p.en, 0.3, 'tenso');
     if (k <= 0) return null;
     return (
-      <div style={{ position: 'absolute', left: p.x, top: p.y, transform: `translate(-50%, -50%) rotate(${p.rot}deg) scale(${mix(1.18, 1, k)})`, opacity: clamp(k * 3) * op, background: PAPEL, color: TINTA,
+      <div style={{ position: 'absolute', left: p.x, top: p.y, transform: `translate(-50%, -50%) rotate(${p.rot}deg) scale(${mix(1.18, 1, k)})`, opacity: clamp(k * 3) * op, background: PAPEL, color: TINTA, filter: filtroAtenua(kAten),
         padding: `${p.tam * 0.32}px ${p.tam * 0.6}px ${p.tam * 0.26}px`, borderLeft: `${Math.max(4, p.tam * 0.2)}px solid ${p.filete ?? TINTA}`, boxShadow: sombraCaja(3, p.tam / 26), whiteSpace: 'nowrap' }}>
         {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam, lineHeight: 1.14, letterSpacing: '0.03em' }}>{l}</div>)}
         {p.sub ? <div style={{ fontFamily: fuente.mono, fontSize: p.tam * 0.62, lineHeight: 1.2, color: OCRE_OSCURO, marginTop: p.tam * 0.1 }}>{p.sub}</div> : null}
@@ -84,7 +91,7 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
     let nv = 1;
     for (const g of p.gris ?? []) nv = mix(nv, g.nivel, tramo(t, g.en, g.dura, 'natural'));
     const hr = p.ancho * (p.prop ?? 1);
-    return <div style={{ opacity: op, filter: nv < 1 ? `grayscale(${(1 - nv).toFixed(3)}) brightness(${mix(0.6, 1, nv).toFixed(3)})` : undefined }}>
+    return <div style={{ opacity: op, filter: nv < 1 ? `grayscale(${(1 - nv).toFixed(3)}) brightness(${mix(0.6, 1, nv).toFixed(3)})` : filtroAtenua(kAten, false) }}>
       {p.equis ? <div style={{ position: 'absolute', left: p.x - p.ancho / 2, top: p.y - hr / 2, width: 0, height: 0, zIndex: 5 }}><Equis t={t} en={p.equis.en} quita={p.equis.quita} w={p.ancho} h={hr} semilla={p.id.length * 13 + 5} /></div> : null}
       <Recorte id={p.id} t={t} x={p.x} y={p.y} ancho={p.ancho} rot={p.rot} src={p.src} semitono={false} borde={0} entra={p.en} desde={p.desde ?? [0, -180]} flota={5} /></div>;
   }
@@ -98,7 +105,7 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
   if (p.tipo === 'foto') {
     cuerpo = (
       <MarcoBando bando={p.bando} ancho={p.ancho} tam={Math.max(20, p.ancho * 0.1)} falta={p.completa === undefined ? 0 : 1 - tramo(t, p.completa, 0.9, 'pesado')} palabra={p.palabra}>
-        <FotoExpediente src={p.src} origen={[p.origen, p.origen]} recorte={p.recorte ?? { cx: 0.5, cy: 0.42, ancho: 0.5 }} ancho={p.ancho} aspecto={p.aspecto} pie={p.pie}>
+        <FotoExpediente src={p.src} origen={[p.origen, p.origen]} recorte={p.recorte ?? { cx: 0.5, cy: 0.42, ancho: 0.5 }} ancho={p.ancho} aspecto={p.aspecto} pie={p.pie} pieTam={p.pieTam}>
           {p.exagera ? <Exageracion t={t} en={p.exagera.en} nivel={p.exagera.nivel} lentes={p.exagera.lentes} padre={p.ancho} ojos={[0.5, 0.36]} cuello={[0.5, 0.2]} /> : null}
           {p.utileria ? <Utileria t={t} en={p.utileria.en} paso={0.22} padre={p.ancho} piezas={p.utileria.piezas} /> : null}
           {(p.pegados ?? []).map((g, i) => { const k = tramo(t, g.en, 0.2, 'tenso'); return k <= 0 ? null : (
@@ -153,6 +160,8 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
   const fl: string[] = [];
   if (nivel < 1) fl.push(`grayscale(${(1 - nivel).toFixed(3)}) brightness(${mix(0.6, 1, nivel).toFixed(3)})`);
   if (kAtras > 0.01) fl.push(`blur(${(1.4 * kAtras).toFixed(2)}px) brightness(${(1 - 0.12 * kAtras).toFixed(3)})`);
+  const fa = filtroAtenua(kAten, kAtras <= 0.01);
+  if (fa) fl.push(fa);
   return (
     <div style={{ opacity: op * (1 - 0.2 * kAtras), filter: fl.length ? fl.join(' ') : undefined }}>
       {p.equis ? <div style={{ position: 'absolute', left: p.x - p.ancho / 2, top: p.y - alto / 2, width: 0, height: 0, zIndex: 5, transform: `rotate(${p.rot}deg)`, transformOrigin: `${p.ancho / 2}px ${alto / 2}px` }}>
@@ -223,7 +232,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
             const fo = enFoco(t, f.foco);
             const fuera = f.sale === undefined ? 1 : 1 - tramo(t, f.sale, 0.7, 'natural');   // una flecha que se retira se desvanece, nunca de golpe (§20.3)
             if (fuera <= 0) return null;
-            return <Flecha key={i} de={f.de} a={f.a} tipo={f.tipo} texto={f.texto} en={f.en} dura={f.dura} curva={f.curva} ladoRotulo={f.lado} estado={f.estado} tachaEn={f.tachaEn} escala={f.escala}
+            return <Flecha key={i} de={f.de} a={f.a} tipo={f.tipo} texto={f.texto} en={f.en} dura={f.dura} curva={f.curva} ladoRotulo={f.lado} posRotulo={f.pos} alejaRotulo={f.aleja} estado={f.estado} tachaEn={f.tachaEn} escala={f.escala}
               t={t} fps={fps} opacidad={fo.opacidad * fuera} opacidadRotulo={fo.opacidadRotulo * fuera} />;
           })}
         </Capa>

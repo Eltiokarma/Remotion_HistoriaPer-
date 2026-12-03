@@ -26,6 +26,7 @@ from pathlib import Path
 HIST = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HIST / "scripts"))
 import expediente_lib as X  # noqa: E402
+import riel_compone as C  # noqa: E402
 import riel_comprueba  # noqa: E402
 import riel_piezas as PZ  # noqa: E402
 from mesa_lib import Voz  # noqa: E402
@@ -72,6 +73,13 @@ class Episodio:
         self.A3 = json.loads((carpeta / a3).read_text(encoding="utf-8")) if a3 and (carpeta / a3).exists() else None
         self.avisos, self.n_anclas = [], 0
         self.errores, self.arreglos, self.estricto, self.fines = [], [], False, {}   # las comprobaciones de §20 (riel_comprueba); `estricto`: los errores detienen al constructor
+        # el sistema de composición (§22, riel_compone)
+        self.rot_fl, self.fl_ids = [], []          # rótulos de flecha ya puestos (obstáculos) y qué piezas une cada flecha
+        self.lit, self.atenuadas = set(), set()    # lo encendido y lo atenuado al terminar la escena anterior
+        self.t0 = 0.0                              # segundo del episodio en que empieza la escena que se arma (fase de la deriva)
+        self.aplanar = []                          # ventanas que hay que aplanar a una imagen (scripts/aplanar.mjs)
+        self.cuenta = {"piezas_movidas": 0, "flechas_enrutadas": 0, "textos_movidos": 0, "carteles_apagados": 0, "cartelas": 0, "tamanos": 0, "etiquetas_de_lado": 0, "pies": 0, "atenuaciones": 0, "encuadres_abiertos": 0, "tomas_fundidas": 0}
+        self.hitos_caja = C.cajas_hitos(self.linea, X.x_de_ano, X.ano_de)
 
     def x(self, ano):
         return round(X.x_de_ano(self.linea, ano))
@@ -163,26 +171,9 @@ class Episodio:
 
 
 def caja(p):
-    """(x, y, ancho, alto) aproximados de una pieza, para flechas y encuadres."""
-    w, t = p["ancho"], p["tipo"]
-    if t == "foto":
-        return p["x"], p["y"], w * 1.12, w * 0.88 / p.get("aspecto", 0.8) + w * 0.26 + 30
-    if t == "ventana":
-        return p["x"], p["y"], w, (w - 2 * MARCO["lado"]) * 9 / 16 + MARCO["lado"] + MARCO["pie"]
-    if t == "tira":
-        ls = p["texto"] if isinstance(p["texto"], list) else [p["texto"]]
-        tam = p.get("tam", 28)
-        return p["x"], p["y"], max(len(l) for l in ls) * tam * 0.62 + tam * 1.5, len(ls) * tam * 1.14 + tam * (1.2 if p.get("sub") else 0.6)
-    if t == "ficha":
-        tam = p.get("tam", 28)
-        ls = p.get("texto", [])
-        ls = ls if isinstance(ls, list) else [ls]
-        n = sum(max(1, -(-len(l) * tam * 0.5 // (w - tam))) for l in ls)
-        nt = max(1, -(-len(p.get("titulo", "")) * tam * 0.6 // (w - tam))) if p.get("titulo") else 0
-        return p["x"], p["y"], w, tam * (0.8 + (1.0 if p.get("bando") or p.get("segun") else 0) + nt * 1.17 + n * 0.94 + (0.9 if p.get("sub") else 0))
-    if t == "imagen":
-        return p["x"], p["y"], w, w / p.get("aspecto", 1.0) + (w * 0.15 if p.get("pie") else 0)
-    return p["x"], p["y"], w, w * p.get("prop", 1.0)
+    """(x, y, ancho, alto) de la caja visible de una pieza, medida con la fuente real (`riel_compone.caja_pieza`, §22)."""
+    b = C.caja_pieza(p, MARCO)
+    return (b[0] + b[2]) / 2, (b[1] + b[3]) / 2, b[2] - b[0], b[3] - b[1]
 
 
 def borde(c, hacia, margen=16):
@@ -196,19 +187,17 @@ def borde(c, hacia, margen=16):
 
 
 def encuadre(cajas, emax=1.3, emin=0.6):
-    """Cámara que mira un grupo de cajas: lo más cerca posible, con la cinta arriba si entra (y = 540/e − 110)."""
+    """Cámara que mira un grupo de cajas, con los márgenes de seguridad de §22 (C.CUADRO, px de pantalla): 110 a los lados, 80
+    abajo; arriba la cinta (su eje a 110 px del borde) si entra sin alejarse más de un 28 %; si no, el riel de cuadro y 150 px."""
+    m = C.CUADRO
     x0 = min(c[0] - c[2] / 2 for c in cajas); x1 = max(c[0] + c[2] / 2 for c in cajas)
     y0 = min(c[1] - c[3] / 2 for c in cajas); y1 = max(c[1] + c[3] / 2 for c in cajas)
-    e = max(emin, min(emax, 1760 / max(1, x1 - x0)))
-    con_riel = 540 / e - 110
-    if y1 > 1080 / e - 150:                       # no entra con la cinta: ¿entra alejándose un poco?
-        e2 = 1080 / (y1 + 150)
-        if e2 >= max(emin, e * 0.72):
-            e, con_riel = e2, 540 / e2 - 110
-        else:                                      # la cinta sale de cuadro: queda el riel de cuadro
-            e = max(emin, min(e, 900 / max(1, y1 - y0)))
-            return {"x": round((x0 + x1) / 2), "y": round(max(con_riel, (y0 + y1) / 2 + 40 / e)), "escala": round(e, 3)}
-    return {"x": round((x0 + x1) / 2), "y": round(con_riel), "escala": round(e, 3)}
+    e = max(emin, min(emax, (1920 - 2 * m["lado"]) / max(1, x1 - x0)))
+    e2 = min(e, (1080 - m["abajo"]) / (y1 + m["cinta"]))            # con la cinta arriba y lo de abajo dentro del margen
+    if e2 >= max(emin, e * 0.72):
+        return {"x": round((x0 + x1) / 2), "y": round(540 / e2 - m["cinta"]), "escala": round(e2, 3)}
+    e = max(emin, min(e, (1080 - m["arriba"] - m["abajo"]) / max(1, y1 - y0)))     # la cinta sale de cuadro: queda el riel de cuadro
+    return {"x": round((x0 + x1) / 2), "y": round(max(540 / e - m["cinta"], y0 + (540 - m["arriba"]) / e)), "escala": round(e, 3)}
 
 
 # ───────── el estado del episodio que se está armando (uno por proceso) ─────────
@@ -283,13 +272,55 @@ class Esc:
         self.chequeo.append(it)
         return e
 
-    def pz(self, pid, tipo, ano, dx, y, ancho, ancla=None, en=None, desfase=0.1, motivo=None, tras=None, cam=True, **kw):
+    def _obst(self):
+        """Lo que ya ocupa sitio en el corcho: [(id, tipo, caja, en, sale)] (tiempos de esta escena; None = desde siempre / no sale)."""
+        out = []
+        for pid, (k, p, mods, _) in EP.piezas.items():
+            if p["tipo"] == "fuera":
+                continue
+            sale = next((kw["sale"] if km == self.k else -1 for km, kw in mods if "sale" in kw), p.get("sale") if k == self.k else (-1 if "sale" in p else None))
+            if sale == -1:
+                continue
+            out.append((pid, p["tipo"], C.caja_pieza(p, MARCO), p["en"] if k == self.k else None, sale))
+        out += [(hid, "hito", c, None, None) for hid, c in EP.hitos_caja.items() if EP.H[hid].get("rotulo")]
+        return out
+
+    def pz(self, pid, tipo, ano, dx, y, ancho, ancla=None, en=None, desfase=0.1, motivo=None, tras=None, cam=True, libre=False, sobre=(), reserva=None, corredor=(), **kw):
+        """Clava una pieza. El motor la mide y, si su caja choca con otra (o con una etiqueta del riel), la corre al sitio libre más
+        cercano de la retícula (§22.3). `libre`: se encima a propósito (se declara). `sobre`: ids que sí puede pisar.
+        `reserva` = (izq, arriba, der, abajo) en fracción del ancho: sitio para la utilería que le llegará a una foto.
+        `corredor`: {id: rótulo} de las piezas a las que la unirá una flecha: queda separada de ellas lo que mide ese rótulo."""
         if "--probar-falla" in sys.argv and pid == PROBAR_FALLA:    # la prueba de la regla: los corregidores, 0,7 s antes de que la voz los nombre (el defecto del A3)
             en = round(self.A(ancla) - 0.7, 2)
         e = self._reg(pid, ancla, en, desfase, motivo, tras)
         p = {"id": pid, "tipo": tipo, "x": EP.x(ano) + dx, "y": y, "ancho": ancho, "en": e, **kw}
+        if tipo in ("ficha", "tira"):                     # tres niveles tipográficos (§22.5)
+            nv = C.nivel_corcho(p.get("tam", 28))
+            if nv != p.get("tam", 28):
+                EP.cuenta["tamanos"] += 1
+            p["tam"] = nv
+        if tipo == "foto" and p.get("pie"):               # el pie entra en el borde de su foto, o no va
+            tp, a2 = C.tam_pie(p)
+            if tp == -1:
+                EP.errores.append(f"{self.s}: el pie «{p['pie']}» no entra en la foto {pid} ni a {C.PIE_MIN} px con la foto un 45 % más ancha: acortarlo")
+            elif tp:
+                p["pieTam"] = tp
+                if a2:
+                    EP.arreglos.append(f"{self.s}: la foto {pid} pasa de {p['ancho']} a {a2} px de ancho para que entre su pie «{p['pie']}»")
+                    p["ancho"] = a2
+                EP.cuenta["pies"] += 1
         if tipo in ("ficha", "imagen"):
             p["alto"] = round(caja(p)[3])
+        if reserva:
+            p["reserva"] = list(reserva)
+        if tipo != "fuera" and not libre:
+            r = C.ubicar(C.caja_pieza(p, MARCO), tipo, e, self._obst(), libre_de=(pid,) + tuple(sobre), corredor=corredor)
+            if r is None:
+                EP.errores.append(f"{self.s}: la pieza {pid} no tiene sitio libre en el corcho a {45 * C.MOD} px de donde se pidió: espera o sobra")
+            elif r[2] is not None:
+                p["x"], p["y"] = p["x"] + r[0], p["y"] + r[1]
+                EP.cuenta["piezas_movidas"] += 1
+                EP.arreglos.append(f"{self.s}: {pid} se corre ({r[0]:+d}, {r[1]:+d}) px: chocaba con {r[2]}")
         EP.piezas[pid] = (self.k, p, [], ano)
         if cam:
             self.ev.append({"t": e, "ids": [pid], "ano": ano})
@@ -302,6 +333,19 @@ class Esc:
             for d in (v if isinstance(v, list) else [v]):
                 if isinstance(d, dict) and d.get("en", 0) is None:
                     d["en"] = e
+        p = EP.piezas[pid][1]
+        if p["tipo"] == "foto":                            # lo que se le pega a una foto no puede salirse sobre un vecino (§22.3)
+            a, x0, y0 = p["ancho"], p["x"] - p["ancho"] / 2, p["y"] - (p["ancho"] * 0.88 / p.get("aspecto", 0.8) + p["ancho"] * 0.26) / 2
+            extra = [(x0 + u["x"] * a - u["ancho"] * a / 2, y0 + u["y"] * a - u["ancho"] * a / 2, x0 + u["x"] * a + u["ancho"] * a / 2, y0 + u["y"] * a + u["ancho"] * a / 2)
+                     for u in (kw.get("utileria") or {}).get("piezas", []) + list(kw.get("pegados") or [])]
+            if kw.get("exagera"):
+                n = kw["exagera"]["nivel"]
+                extra.append((p["x"] - a * (0.5 + 0.05 * n), y0 - a * 0.08 * n, p["x"] + a * (0.5 + 0.05 * n), y0 + a * 0.5))
+            for bx in extra:
+                for oid, ot, oc, oe, osale in self._obst():
+                    if oid != pid and ot in C.CON_TEXTO + ("hito",) and (osale is None or osale > e) and C.inter(bx, oc):
+                        EP.errores.append(f"{self.s}: lo que se le pega a {pid} ({'+'.join(kw)}) se sale sobre {oid}: pedir `reserva` al clavar la foto")
+                        break
         EP.piezas[pid][2].append((self.k, kw))
         return e
 
@@ -325,21 +369,38 @@ class Esc:
         self.luces.setdefault(hid, []).append([round(a, 2), round(b, 2)])
 
     def fl(self, de, a, tipo, texto, ancla=None, en=None, foco=8.0, desfase=0.1, motivo=None, tras=None, curva=None, lado=1, **kw):
+        """Una flecha de borde a borde. El motor elige la curva, el lado y el punto del rótulo para que el trazo no cruce ninguna caja
+        y el rótulo quede sobre un tramo libre (§22.3); si no hay ruta, es un error."""
         e = self._reg(f"fl:{de}>{a}:{texto}", ancla, en, desfase, motivo, tras)
-        ca, cb = caja(EP.piezas[de][1]), caja(EP.piezas[a][1])
-        f = {"de": borde(ca, cb[:2]), "a": borde(cb, ca[:2], 24), "tipo": tipo, "texto": texto, "en": e, "lado": lado, "foco": [[e, round(e + foco, 2)]], **kw}
-        if curva is not None:
-            f["curva"] = curva
+        ca, cb = C.caja_pieza(EP.piezas[de][1], MARCO), C.caja_pieza(EP.piezas[a][1], MARCO)
+        obst = self._obst() + [(i, "rotulo", c, (e0 if k == self.k else None), (s0 if k == self.k else None)) for k, i, c, e0, s0 in EP.rot_fl if k >= self.k - 1]
+        r, por = C.enrutar(ca, cb, borde, tipo, texto, e, e + foco, obst, de, a, curva, lado)
+        if r is None:
+            EP.errores.append(f"{self.s}: la flecha {de} → {a} «{texto}» no tiene ruta libre ({por})")
+            c0, c1 = caja(EP.piezas[de][1]), caja(EP.piezas[a][1])
+            r = {"de": borde(c0, c1[:2]), "a": borde(c1, c0[:2], 24), "curva": curva, "lado": lado, "pos": 0.5, "aleja": 0, "caja": None}
+        elif r["lado"] != lado or r["pos"] != 0.5 or r["aleja"] or (r["curva"] != (C.CURVA_TIPO.get(tipo, 0.1) if curva is None else curva)):
+            EP.cuenta["flechas_enrutadas"] += 1
+            EP.arreglos.append(f"{self.s}: la flecha {de} → {a} «{texto}» se enruta (curva {r['curva']}, lado {r['lado']}, rótulo al {round(r['pos'] * 100)} %)")
+        f = {"de": r["de"], "a": r["a"], "tipo": tipo, "texto": texto, "en": e, "lado": r["lado"], "foco": [[e, round(e + foco, 2)]], **kw}
+        if r["curva"] is not None and (curva is not None or r["curva"] != C.CURVA_TIPO.get(tipo, 0.1)):
+            f["curva"] = r["curva"]
+        if r["pos"] != 0.5:
+            f["pos"] = r["pos"]
+        if r["aleja"]:
+            f["aleja"] = r["aleja"]
+        if r["caja"]:
+            EP.rot_fl.append((self.k, f"rótulo «{texto}»", r["caja"], e, round(e + foco, 2)))
+        EP.fl_ids.append((self.k, e, round(e + foco, 2), de, a))
         EP.flechas.append((self.k, f))
         self.sfx.append({"en": e, "nombre": "pluma", "volumen": 0.25, "dura": 0.9})
         return e
 
     def hilo(self, hid, pid):
         h, p = EP.H[hid], EP.piezas[pid][1]
-        c = caja(p)
-        fr = EP.linea
+        c = C.caja_pieza({k: v for k, v in p.items() if k != "reserva"}, MARCO)
         yh = (262 if h["carril"] == "arriba" else 404) + 52
-        EP.hilos.append((self.k, {"de": [EP.x(X.ano_de(h["fecha"])), yh], "a": [round(c[0]), round(c[1] - c[3] / 2 + 8)], "en": round(max(p["en"], EP.hitos[hid]["en"] if EP.hitos[hid]["k"] == self.k else 0) + 0.5, 2)}))
+        EP.hilos.append((self.k, {"de": [EP.x(X.ano_de(h["fecha"])), yh], "a": [round((c[0] + c[2]) / 2), round(c[1] + 8)], "en": round(max(p["en"], EP.hitos[hid]["en"] if EP.hitos[hid]["k"] == self.k else 0) + 0.5, 2)}))
 
     def ventana(self, vid, ano, dx, pie, capas, ancla=None, hasta=None, ya=False, y=None, w=None, empuje=(975, 545, 1.04), rot=None, fondo="#1c1b19", camara=None):
         """Una foto que es un escenario. La cámara entra apenas se clava (`ancla`) y vuelve en `hasta`. `ya`: la escena empieza adentro."""
@@ -400,20 +461,21 @@ class Esc:
             if v["a"] > 0:
                 p = P[v["id"]]
                 tomas.append({"en": v["a"], "dura": 0.04 if v.get("corte") else 1.25, "x": p["x"], "y": p["y"] - (MARCO["pie"] - MARCO["lado"]) / 2, "escala": round(1920 / (p["ancho"] - 2 * MARCO["lado"]), 3), "peso": "pesado",
-                              "motivo": (f"corte por coincidencia de forma a la foto «{p['pie']}» (transición 5)" if v.get("corte") else f"entra en la foto «{p['pie']}», que cobra vida (transición 1)"), "ano": EP.piezas[v["id"]][3], "ventana": True})
+                              "motivo": (f"corte por coincidencia de forma a la foto «{p['pie']}» (transición 5)" if v.get("corte") else f"entra en la foto «{p['pie']}», que cobra vida (transición 1)"), "ano": EP.piezas[v["id"]][3], "ventana": True, "_ids": None})
         for g in grupos:
             ids = list(dict.fromkeys(g["ids"]))
             if not g.get("fijo"):   # lo que se nombró hace poco y está cerca sigue en cuadro
                 for pid, (k, p, _, _) in EP.piezas.items():
                     if k == self.k and pid not in ids and 0 <= g["t"] - p["en"] < 9 and abs(p["x"] - g["cx"]) < 1200 and p["tipo"] != "recorte":
                         ids.append(pid)
-            enc = encuadre([caja(P[i]) for i in ids], g.get("emax", 1.3))
+            ids = [i for i in ids if P[i]["tipo"] != "fuera"] or ids
+            enc, ids = self._abre(ids, g["t"], g.get("emax", 1.3), P)
             if g.get("sale"):
-                tomas.append({"en": g["t"], "dura": 1.3, **enc, "peso": "solemne", "motivo": f"vuelve de la foto al corcho, a lo que se clava: {', '.join(ids[:3])}", "ano": g["ano"]})
+                tomas.append({"en": g["t"], "dura": 1.3, **enc, "peso": "solemne", "motivo": f"vuelve de la foto al corcho, a lo que se clava: {', '.join(ids[:3])}", "ano": g["ano"], "_ids": ids})
             else:
                 d = g.get("dura", 0.95)
                 tomas.append({"en": round(g["t"] - (0.2 if g.get("fijo") else 0.75), 2), "dura": d, **enc, "peso": g.get("peso", "pesado"),
-                              "motivo": g.get("motivo") or f"va a lo que nombra la voz: {', '.join(ids[:3])}", "ano": g["ano"]})
+                              "motivo": g.get("motivo") or f"va a lo que nombra la voz: {', '.join(ids[:3])}", "ano": g["ano"], "_ids": ids})
         tomas += self.tomas_extra
         tomas.sort(key=lambda t: t["en"])
         out, prev, cur = [], dict(EP.cam, ano=EP.cursor), []
@@ -438,17 +500,67 @@ class Esc:
             out.append(t)
             prev = {"x": t["x"], "y": t["y"], "escala": t["escala"], "ano": t["ano"]}
         out.sort(key=lambda t: t["en"])
+        # empalmes dentro de la escena (§22.6): una toma que la siguiente interrumpe antes de 0,6 s no se hace (era un tirón de pocos
+        # cuadros): la cámara va directo a la siguiente. Las entradas a una foto y los viajes no se tocan.
+        i = 0
+        while i < len(out) - 1:
+            a, b = out[i], out[i + 1]
+            if b["en"] < a["en"] + a["dura"] and b["en"] - a["en"] < 0.6 and not a.get("viaje") and not a.get("ventana") and a["dura"] > 0.1 and "x" in b:
+                b["en"] = a["en"]
+                if a.get("_ids") and b.get("_ids") is not None and not b.get("ventana"):
+                    b["_ids"] = list(dict.fromkeys(b["_ids"] + a["_ids"]))
+                out.pop(i)
+                EP.cuenta["tomas_fundidas"] += 1
+                continue
+            i += 1
         for a, b in zip(out, out[1:]):
             if b["en"] < a["en"] + a["dura"]:
                 if a.get("viaje") and b["en"] > a["en"] + 1.0:
                     b["en"] = round(a["en"] + a["dura"], 2)
                 else:
                     a["dura"] = round(max(0.35, b["en"] - a["en"]), 2)
+        if out and out[-1]["en"] + out[-1]["dura"] > self.fin - 0.1:      # la última toma termina antes del corte: la escena siguiente empieza donde esta quedó
+            u = out[-1]
+            u["dura"] = round(max(0.5, self.fin - 0.12 - u["en"]), 2)
+            if u["en"] + u["dura"] > self.fin - 0.1:
+                u["en"] = round(max(0.05, self.fin - 0.12 - u["dura"]), 2)
+        self.lit_tomas = [(t["en"], t.get("_ids"), bool(t.get("ventana"))) for t in out]
         for t in out:
             cur.append({"en": t["en"], "dura": t["dura"], "ano": round(t.pop("ano"), 2), "peso": "solemne" if t.get("viaje") else "pesado"})
             t.pop("ventana", None)
             t.pop("abre", None)
+            t.pop("_ids", None)
         return out, cur
+
+    def _abre(self, ids, t, emax, P):
+        """El encuadre de un grupo, abierto hasta dejar ENTERA cualquier pieza con texto que el borde iba a cortar (si alejarse cuesta
+        menos de un 18 %). Devuelve (encuadre, ids). §22.2."""
+        def vivas():
+            for pid, (k, p, mods, _) in EP.piezas.items():
+                if k > self.k or p["tipo"] not in C.CON_TEXTO or pid in ids or (k == self.k and p["en"] > t + 1.0):
+                    continue
+                if any("sale" in kw and (km < self.k or kw["sale"] < t + 1.5) for km, kw in mods):
+                    continue
+                yield pid, C.caja_pieza(p, MARCO)
+        ids = list(ids)
+        enc = encuadre([caja(P[i]) for i in ids], emax)
+        for _ in range(3):
+            e = enc["escala"]
+            m = 40 / e
+            vista = (enc["x"] - 960 / e + m, enc["y"] - 540 / e, enc["x"] + 960 / e - m, enc["y"] + 540 / e - m)
+            cortadas = []
+            for pid, c in vivas():
+                it = C.inter(c, vista)
+                if it and 0.1 < it[0] * it[1] / C.area(c) < 0.985:
+                    cortadas.append(pid)
+            if not cortadas:
+                break
+            enc2 = encuadre([caja(P[i]) for i in ids + cortadas], emax)
+            if enc2["escala"] < enc["escala"] * 0.82:
+                break
+            ids, enc = ids + cortadas, enc2
+            EP.cuenta["encuadres_abiertos"] += 1
+        return enc, ids
 
     def cierra(self):
         try:
@@ -479,19 +591,22 @@ class Esc:
                 q = _ya(q)
                 for campo in ("apaga", "foco"):
                     q.pop(campo, None)
-                if q["tipo"] == "ventana":   # una foto de otra escena queda quieta: solo su fondo
-                    q["mesa"] = _quieta(q["mesa"])
+                if q["tipo"] == "ventana":   # una foto de otra escena queda quieta: la imagen aplanada de su escenario (§22.7)
+                    q["mesa"] = _quieta(q["mesa"], pid)
             for km, kw in mods:
                 if km <= self.k:
                     kw = copy.deepcopy(kw)
                     if km < self.k:
                         kw = _ya(kw)
                         if "mesa" in kw:
-                            kw["mesa"] = _quieta(kw["mesa"])
+                            kw["mesa"] = _quieta(kw["mesa"], pid)
                     q.update(kw)
             if q.get("sale") == -1:
                 continue
+            q.pop("reserva", None)
             piezas.append(q)
+        self._compone_ventanas(piezas)
+        self._atenua(piezas)
         hitos = {}
         for hid, h in EP.hitos.items():
             if h["k"] > self.k:
@@ -511,6 +626,8 @@ class Esc:
                  "mascotas": self.masc, "actas": self.actas, "cruces": self.cruces, "sorpresas": self.sorp,
                  "rielCuadro": {"oculto": self.oculto, "rotulos": self.rot_cuadro},
                  "sfx": sorted(self.sfx, key=lambda x: x["en"]), "rotulos": self.rotulos}
+        props["derivaFase"] = round(EP.t0, 3)      # la deriva sigue de una escena a la otra: sin salto en el empalme (§22.6)
+        EP.t0 += -(-round(self.fin * 30, 3) // 1) / 30
         if self.tiende is not None:
             props["tiende"] = self.tiende
         if self.encima:
@@ -524,6 +641,88 @@ class Esc:
         EP.avisos += av
         EP.arreglos += arr
         ESC.append((self, props))
+
+
+def _esc_compone_ventanas(self, piezas):
+    """Compone el escenario de cada foto en la que entra la cámara en esta escena (riel_compone.componer_mesa, §22) y la anota
+    para aplanarla: cuando la cámara ya no esté, la foto del corcho muestra esa imagen."""
+    P = {p["id"]: p for p in piezas}
+    for v in self.vent:
+        p = P.get(v["id"])
+        if not p or "mesa" not in p:
+            continue
+        paneo = any(abs(m.get("x", 960) - 960) > 300 for m in p["mesa"].get("camara", []))
+        rot = any(isinstance(r, dict) and r.get("en", 0) < v["b"] and r.get("hasta", 9e9) > v["a"] for r in self.rotulos)
+        err, arr, n = C.componer_mesa(p["mesa"]["capas"], v["a"], v["b"], f"{self.s}/{v['id']}", carpeta=EP.carpeta, hay_rotulo_abajo=rot, paneo=paneo)
+        EP.errores += err
+        EP.arreglos += arr
+        for a, b in (("textos_movidos", "movidos"), ("carteles_apagados", "apagados"), ("cartelas", "respaldos"), ("tamanos", "tamanos"), ("etiquetas_de_lado", "lados")):
+            EP.cuenta[a] += n[b]
+        src = f"videos/{EP.carpeta.name}/imagenes/aplanadas/{v['id']}.jpg"
+        EP.aplanar = [j for j in EP.aplanar if j["id"] != v["id"]] + [{"escena": self.s, "id": v["id"], "t": round(v["b"] - 0.12, 2), "src": src}]
+
+
+def _esc_atenua(self, piezas):
+    """Presupuesto de atención del corcho (§22.4): en cada plano quedan encendidas las piezas que nombra la voz (como mucho
+    C.PRESUPUESTO, las más recientes), las dos puntas de una flecha encendida y los recortes que las acompañan; el resto baja de
+    valor y saturación y se desenfoca apenas (`atenua`). Lo que se apaga no desaparece: el tablero acumula."""
+    P = {p["id"]: p for p in piezas}
+    orden = {pid: (k, p["en"]) for pid, (k, p, _, _) in EP.piezas.items()}
+    tramos, lit, t_prev = [], (set(EP.lit) if EP.lit else None), 0.0
+    for en, ids, vent in self.lit_tomas:
+        if ids is None:
+            continue
+        tramos.append([t_prev, en, lit])
+        lit, t_prev = C.encendidas([i for i in ids if i in orden], lambda i: orden[i]), en
+    tramos.append([t_prev, self.fin + 1, lit])
+    texto = [p for p in piezas if p["tipo"] in C.CON_TEXTO]
+    vent = {}
+    for t0, t1, lit in tramos:
+        if lit is None or t1 - t0 < 0.3:
+            continue
+        lit = set(lit)
+        for k, e0, e1, de, a in EP.fl_ids:
+            if k == self.k and e0 < t1 and e1 > t0:
+                lit |= {de, a}
+        for p in piezas:
+            if p["tipo"] in ("fuera",) or p.get("en", -1) > t1 or p["id"] in lit:
+                continue
+            if EP.piezas[p["id"]][0] == self.k and p["en"] > t0 - 9 and p["tipo"] != "ventana":      # recién clavada: sigue encendida
+                continue
+            if p["tipo"] == "recorte" and texto:              # un recorte acompaña a su pieza más cercana
+                d = min(texto, key=lambda q: (q["x"] - p["x"]) ** 2 + (q["y"] - p["y"]) ** 2)
+                if d["id"] in lit and abs(d["x"] - p["x"]) < 520:
+                    continue
+            vent.setdefault(p["id"], []).append([round(max(t0, p.get("en", -1)), 2), round(t1, 2)])
+    ultimo = tramos[-1]
+    fin_at = set()
+    for pid, vs in vent.items():
+        junt = [vs[0]]
+        for a, b in vs[1:]:
+            if a <= junt[-1][1] + 0.05:
+                junt[-1][1] = b
+            else:
+                junt.append([a, b])
+        if junt[0][0] <= 0.01 and pid in EP.atenuadas:
+            junt[0][0] = -1
+        P[pid]["atenua"] = junt
+        EP.cuenta["atenuaciones"] += len(junt)
+        if junt[-1][1] >= self.fin:
+            fin_at.add(pid)
+    EP.lit = set(ultimo[2]) if ultimo[2] is not None else set()
+    EP.atenuadas = fin_at
+
+
+Esc._compone_ventanas = _esc_compone_ventanas
+Esc._atenua = _esc_atenua
+
+
+def escribe_aplanar(ep=None):
+    """Deja en `out/aplanar-<video>.json` las ventanas que `node scripts/aplanar.mjs <video>` tiene que aplanar a una imagen."""
+    ep = ep or EP
+    (HIST / "out").mkdir(exist_ok=True)
+    (HIST / "out" / f"aplanar-{ep.carpeta.name}.json").write_text(json.dumps(ep.aplanar, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return [j for j in ep.aplanar if not (PUB / j["src"]).exists()]
 
 
 def _arrastra(foco, k, ahora):
@@ -544,7 +743,14 @@ def _ya(x):
     return x
 
 
-def _quieta(mesa):
+def _quieta(mesa, vid=None):
+    """Una foto de otra escena: su escenario aplanado a una sola imagen (lo que se veía al salir la cámara). §22.7: antes
+    quedaba solo el fondo, y la foto se veía vacía."""
+    j = next((j for j in EP.aplanar if j["id"] == vid), None) if vid else None
+    if j and (PUB / j["src"]).exists():
+        return {"fondo": mesa["fondo"], "capas": [{"tipo": "imagen", "src": j["src"], "x": 960, "y": 540, "w": 1920, "en": 0, "id": "fondo", "sombra": False, "entra": "corte", "z": 0}]}
+    if j and "--aplanar" not in sys.argv:
+        EP.errores.append(f"falta la imagen aplanada de la ventana {vid} ({j['src']}): correr el constructor con --aplanar y después `node scripts/aplanar.mjs`")
     f = [c for c in mesa["capas"] if c.get("id") == "fondo" and c["tipo"] == "imagen"] or mesa["capas"][:1]
     return {"fondo": mesa["fondo"], "capas": [{**{kk: vv for kk, vv in c.items() if kk not in ("mueve", "etiqueta", "hijos")}, "en": 0} for c in f]}
 

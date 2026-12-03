@@ -80,7 +80,7 @@ const Etiqueta: React.FC<{ e: C; t: number; pal: Paleta }> = ({ e, t, pal }) => 
   return (
     <div style={{ position: 'absolute', ...pos, opacity: clamp(k * 3) * (1 - sale) }}>
       <div style={{ background: 'rgba(36,26,19,.94)', boxShadow: '0 2px 3px rgba(0,0,0,.5), 0 10px 22px rgba(0,0,0,.35)',
-        padding: '10px 20px 11px 16px', borderLeft: `4px solid ${pal.rojo}`, whiteSpace: 'nowrap',
+        padding: '10px 20px 11px 16px', borderLeft: `4px solid ${e.filete ? colorDe(e.filete, pal) : pal.rojo}`, whiteSpace: 'nowrap',
         transform: `translateY(${(1 - k) * -22}px) rotate(${-0.6 + asienta(t, e.en + 0.32, 1.0, 16, 7)}deg)` }}>
         {lineas.map((l, i) => <div key={i} style={i ? l2 : l1}>{l}</div>)}
       </div>
@@ -298,7 +298,7 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
       <div style={{ ...base, width: c.w, textAlign: c.alinea === 'izquierda' ? 'left' : c.alinea === 'derecha' ? 'right' : 'center',
         fontFamily: fuente[c.fuente as keyof typeof fuente], fontSize: c.size, lineHeight: 1.15, color: colorDe(c.color, pal), fontWeight: c.negrita ? 700 : 400,
         letterSpacing: c.fuente === 'mono' || c.fuente === 'maquina' ? '0.06em' : undefined,
-        ...(c.respaldo ? { background: 'rgba(20,16,12,.78)', padding: '10px 18px 12px', boxShadow: '0 6px 18px rgba(0,0,0,.35)' } : {}) }}>
+        ...(c.respaldo ? { background: `rgba(20,16,12,${c.respaldoAlfa ?? 0.78})`, padding: '10px 18px 12px', boxShadow: '0 6px 18px rgba(0,0,0,.35)' } : {}) }}>
         {lineas.map((l, i) => (
           <div key={i}>
             {sub >= 0 ? <TrazoRojo k={sub} color={pal.rojo} tipo="subrayar" grosor={5} semilla={`${ruta}-s${i}`}>{l}</TrazoRojo>

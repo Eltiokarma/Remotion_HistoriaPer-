@@ -70,6 +70,10 @@ const pieza = z.object({
   equis: z.object({ en: z.number(), quita: z.number().optional() }).optional(),
   /** Queda detrás de otra pieza en esas ventanas: 20 % menos de opacidad y un desenfoque leve (§20.8). Lo calcula el constructor. */
   atras: z.array(ventana).optional(),
+  /** Fuera del presupuesto de atención en esas ventanas (§22.4): baja de valor y de saturación y se desenfoca apenas. Lo calcula el constructor. */
+  atenua: z.array(ventana).optional(),
+  /** Tamaño del pie de una foto si el de costumbre no entra en su borde (§22.3). Lo calcula el constructor. */
+  pieTam: z.number().positive().optional(),
 });
 
 const clave = z.object({ en: z.number(), x: z.number(), y: z.number(), dura: z.number().default(0.01), pose: z.string().optional(), alto: z.number().optional(),
@@ -82,6 +86,8 @@ export const esquema = z.object({
   tomas: z.array(toma).default([]),
   /** Deriva lenta del punto de fuga y del giro en los planos quietos (excepción declarada, §19). 0 la quita. */
   deriva: z.number().min(0).max(1).default(1),
+  /** Segundo del episodio en que empieza esta escena: la deriva sigue su onda de una escena a la otra y no salta en el empalme (§22.6). */
+  derivaFase: z.number().default(0),
   /** Estado de cada hito: cuándo entra su etiqueta (−1: ya estaba), su barra y cuándo está encendido. */
   hitos: z.record(z.string(), z.object({ en: z.number(), /** false: solo la barra (su etiqueta pisaría a otra). */ etiqueta: z.boolean().default(true), sale: z.number().optional(), barra: z.object({ en: z.number(), dura: z.number().default(1.4), hasta: z.number().optional() }).optional(), foco: z.array(ventana).optional() })).default({}),
   /** El corredor de latón: año inicial y sus movimientos. */
@@ -91,6 +97,7 @@ export const esquema = z.object({
   piezas: z.array(pieza).default([]),
   flechas: z.array(z.object({ de: pt, a: pt, tipo: z.string(), texto: z.string().optional(), en: z.number(), dura: z.number().default(0.9), curva: z.number().optional(), lado: z.union([z.literal(1), z.literal(-1)]).default(1),
     estado: z.enum(['normal', 'no_paso', 'tachada', 'acusada']).optional(), tachaEn: z.number().optional(), foco: z.array(ventana), escala: z.number().default(1),
+    /** Dónde va el rótulo a lo largo del trazo (0–1) y cuánto se separa de él (px): los elige el constructor para que no pise nada (§22.3). */ pos: z.number().min(0).max(1).optional(), aleja: z.number().optional(),
     /** Se retira: se desvanece desde ese segundo (§20.3: ninguna flecha desaparece de golpe). */ sale: z.number().optional() })).default([]),
   hilos: z.array(z.object({ de: pt, a: pt, en: z.number() })).default([]),
   mascotas: z.array(z.object({ especie: z.enum(['cuervo', 'gato']), z: z.number().default(60), alto: z.number().default(170), claves: z.array(clave).min(1), sale: z.number().optional(),
