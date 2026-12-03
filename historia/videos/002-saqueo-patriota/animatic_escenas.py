@@ -596,7 +596,7 @@ S.expresion("BARRERE", "escribe"); S.expresion("BARRERE", "informa", "La Fuente 
 S.h("h-la-fuente-prefecto")
 S.p("LF_MANOSO", "imagen", "h-la-fuente-prefecto", 40, YB + 10, 290, ancla="La Fuente protegía el contrabando", src=XP + "la-fuente-manoso.png", aspecto=0.8, pie="LA FUENTE, PREFECTO", recreacion=True, rot=-1.5)
 S.fl("BARRERE", "LF_MANOSO", "denuncia", "INFORME DE 1831", "La Fuente protegía el contrabando", desfase=0.5, foco=9, curva=0.12)
-S.p("FORTUNA", "ficha", "h-la-fuente-prefecto", 60, YB + 330, 400, ancla="hasta juntar al menos doscientos mil pesos", titulo="FORTUNA DE ≥ 200 000 PESOS", texto="PROTEGE EL CONTRABANDO Y DESVÍA FONDOS PÚBLICOS", sub="SEGÚN BARRÈRE · Q, PP. 142-143, N. 36", tam=26, filete="#b3261e", rot=1)
+S.p("FORTUNA", "ficha", "h-la-fuente-prefecto", 60, YB + 330, 400, ancla="hasta juntar al menos doscientos mil pesos", titulo="FORTUNA: AL MENOS 200 000 PESOS", texto="PROTEGE EL CONTRABANDO Y DESVÍA FONDOS PÚBLICOS", sub="SEGÚN BARRÈRE · Q, PP. 142-143, N. 36", tam=26, filete="#b3261e", rot=1)
 # el mismo La Fuente: vuelve a su foto de 1823 y el marco completa su mitad almagre (cambio de foco entre capas)
 S.h("h-mismo-la-fuente", etiqueta=False)
 fmis = S.F("de dilapidar los fondos")
@@ -701,9 +701,9 @@ vent(S, "V_CONSIG", "h-consignacion", 0, "LA CONSIGNACIÓN DEL GUANO", [
     FL([[900, 800], [640, 860], [380, 800]], adl + 0.5, color="rojo"),
     Tx("ADELANTO = PRÉSTAMO A CUENTA DEL GUANO QUE AÚN NO SE VENDE", 640, 910, adl + 0.8, 30, fuente="maquina", w=1150),
     Tx("HASTA 1 % DE INTERÉS AL MES · SEGÚN QUIROZ", 640, 975, uno, 30, fuente="maquina", w=900, color="rojo", enfasis="1 %"),
-    rect(1500, 760, 560, 64, "#b3261e", doc), Tx("ADELANTOS: 12 % AL AÑO", 1500, 760, doc + 0.2, 28, fuente="maquina", w=540, respaldo=False),
+    rect(1500, 760, 560, 64, "#b3261e", doc), Tx("ADELANTOS: HASTA 12 % AL AÑO", 1500, 760, doc + 0.2, 28, fuente="maquina", w=540, respaldo=False),
     rect(1360, 850, 280, 64, "#6b5332", doc + 1.6), Tx("LONDRES: 6 %", 1360, 850, doc + 1.8, 28, fuente="maquina", w=270, respaldo=False),
-    Tx("EL DOBLE", 1640, 930, doc + 2.6, 40, fuente="imprenta", w=400),
+    Tx("HASTA EL DOBLE", 1640, 930, doc + 2.6, 40, fuente="imprenta", w=400),
 ], "casas comerciales llamadas consignatarias", sbn - 0.3, rot="DESDE 1842 · CONSIGNACIÓN", empuje=(1000, 600, 1.06), tarde=0.3)
 for hh in ("h-comision-gastos", "h-adelanto", "h-uno-por-ciento", "h-doce", "h-sobornos-func"):
     S.h(hh, etiqueta=False)
@@ -725,7 +725,7 @@ vent(S, "V_CLAY", "h-clay-1848", 300, "LA CUENTA DE CLAY · 1848", [
     dict(fondo_img(G3 + "fondo-mesa-expediente.png", w=2040, z=-0.25, nivel=0.5)),
     Tx("DE CADA 100 PESOS DE GUANO", 960, 180, cua - 0.6, 50, fuente="imprenta", w=1300),
     rect(960, 400, 1200, 110, "#6b5332", cua - 0.4, sale=round(cua + 0.9, 2)),
-    rect(810, 400, 900, 110, "#5e6b4e", cua + 0.9), Tx("75 EN MONEDA", 810, 400, cua + 1.1, 40, fuente="maquina", w=800, respaldo=False),
+    rect(810, 400, 900, 110, "#5e6b4e", cua + 0.9), Tx("75 · EL RESTO", 810, 400, cua + 1.1, 40, fuente="maquina", w=800, respaldo=False),
     rect(1410, 400, 300, 110, "#b3261e", cua + 0.9, sale=round(qui + 1.2, 2)), Tx("25 EN PAPELES", 1410, 400, cua + 1.3, 30, fuente="maquina", w=290, respaldo=False, sale=round(qui + 1.2, 2)),
     Tx("UNA CUARTA PARTE, EN SUS PROPIOS PAPELES DE DEUDA", 960, 520, cua + 2.0, 28, fuente="mono", w=1300),
     {"tipo": "caja", "x": 1410, "y": 400, "w": 300, "h": 110, "color": "#3a2a1a", "en": round(qui + 1.2, 2), "opacidad": 0.45, "sombra": False},
@@ -819,7 +819,7 @@ vent(S, "V_CUENTA", "h-cuenta-independencia", 2300, "LA CUENTA · CUÁNTO COSTÓ
 # ¿alguien pagó? Los sellos, viajando por el riel en orden de años
 S.encima += [Tx("¿ALGUIEN PAGÓ POR TODO LO ANTERIOR?", 960, 940, S.A("¿alguien pagó por todo lo anterior?"), 46, fuente="imprenta", w=1500, sale=round(kin + 2.5, 2))]
 S.h("h-kinder-sello")
-S.pz("ACTA_KINDER", "ficha", 1826.37, 380, YA + 300, 420, "Contra Kinder", titulo="ACTA · THOMAS KINDER", texto=["NO ENTREGÓ EL DINERO CONVENIDO", "REMEDIO: UN JUICIO EN INGLATERRA"], sub="BANQUERO · LONDRES, 1822-1826", bando="investigado", tam=27, rot=-1,
+S.pz("ACTA_KINDER", "ficha", 1826.37, 380, YA + 300, 420, "Contra Kinder", titulo="ACTA · THOMAS KINDER", texto=["NO ENTREGÓ EL DINERO CONVENIDO", "REMEDIO: UN JUICIO, «UN MAL MAYOR»"], sub="BANQUERO · LONDRES, 1822-1826", bando="investigado", tam=27, rot=-1,
      sello={"texto": "SIN PENA REGISTRADA", "en": round(S.F("un juicio en Inglaterra") + 0.5, 2)})
 S.sfx.append({"en": round(S.F("un juicio en Inglaterra") + 0.5, 2), "nombre": "sello", "volumen": 0.45})
 S.fl("OLMEDO", "ACTA_KINDER", "denuncia", "NO DEVUELVE LOS BONOS", "los diplomáticos peruanos vieron", foco=7, curva=0.15)
