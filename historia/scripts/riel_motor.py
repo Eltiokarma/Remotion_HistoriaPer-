@@ -80,6 +80,7 @@ class Episodio:
         self.aplanar = []                          # ventanas que hay que aplanar a una imagen (scripts/aplanar.mjs)
         self.cuenta = {"piezas_movidas": 0, "flechas_enrutadas": 0, "textos_movidos": 0, "carteles_apagados": 0, "cartelas": 0, "tamanos": 0, "etiquetas_de_lado": 0, "pies": 0, "atenuaciones": 0, "encuadres_abiertos": 0, "encuadres_corridos": 0, "tomas_fundidas": 0}
         self.hitos_caja = C.cajas_hitos(self.linea, X.x_de_ano, X.ano_de)
+        self.sello_ancho = {}      # ancho de cada sello que el motor tuvo que ensanchar (§24.1), para las escenas que siguen
         self.dichas = []           # el riel con memoria (§24.6): [(año, texto)] de las fechas que la voz ya dijo, la más reciente al final
         self.ano_de_hito = {h["id"]: int(h["fecha"][:4]) for h in self.linea["hitos"]}
         if "--familias" in sys.argv:          # §6.8 de la auditoría: tres familias por nivel, SOLO para la muestra (no para el episodio)
@@ -685,6 +686,7 @@ class Esc:
         inicio = {k: EP.cam[k] for k in ("x", "y", "escala")}
         cursor0 = EP.cursor
         tomas, cur = self._camara()
+        self.cur, self.cursor0 = cur, cursor0
         if tomas:
             EP.cam = {k: tomas[-1][k] for k in ("x", "y", "escala")}
             EP.cursor = cur[-1]["ano"]
@@ -712,7 +714,10 @@ class Esc:
             if q.get("sale") == -1:
                 continue
             q.pop("reserva", None)
+            if q.get("sello") and pid in EP.sello_ancho:
+                q["selloAncho"] = EP.sello_ancho[pid]
             piezas.append(q)
+        self._sellos_legibles(piezas, inicio, tomas)
         self._compone_ventanas(piezas)
         self._atenua(piezas)
         hitos = {}
@@ -728,7 +733,8 @@ class Esc:
                     continue
                 e["sale"] = h["sale"][1]
             hitos[hid] = e
-        props = {"linea": EP.linea, "inicio": inicio, "tomas": tomas, "cursor": {"ano": cursor0, "mueve": cur}, "hitos": hitos, "piezas": piezas,
+        memoria = self._memoria()
+        props = {"linea": EP.linea, "inicio": inicio, "tomas": tomas, "cursor": {"ano": cursor0, "mueve": cur}, "hitos": hitos, "piezas": piezas, "memoria": memoria,
                  "flechas": [(_ya(copy.deepcopy(f)) | {"foco": _arrastra(f["foco"], k, self.k)}) if k < self.k else f for k, f in EP.flechas if k <= self.k and f.get("sale", 0) != -1],
                  "hilos": [_ya(copy.deepcopy(h)) if k < self.k else h for k, h in EP.hilos if k <= self.k],
                  "mascotas": self.masc, "actas": self.actas, "cruces": self.cruces, "sorpresas": self.sorp,
@@ -751,6 +757,121 @@ class Esc:
         ESC.append((self, props))
 
 
+def camara_en(inicio, tomas, t):
+    """La cámara (x, y, escala) en el segundo `t`, con avance lineal en cada toma (para medir, no para dibujar)."""
+    c = dict(inicio)
+    for m in sorted(tomas, key=lambda m: m["en"]):
+        if m["en"] > t:
+            break
+        k = min(1.0, (t - m["en"]) / max(0.01, m["dura"]))
+        for kk in ("x", "y", "escala"):
+            if kk in m:
+                c[kk] = c[kk] + (m[kk] - c[kk]) * k
+    return c
+
+
+def _esc_sellos_legibles(self, piezas, inicio, tomas):
+    """La letra de un sello mide al menos C.LETRA_SELLO px de pantalla al caer y mientras se lee (1,5 s): si no llega, el sello se
+    ensancha (hasta 1,1 × la foto, o 0,92 × la ficha); si ni así llega, es un error: hay que acercar la cámara (§24.1)."""
+    for q in piezas:
+        sl = q.get("sello")
+        if not sl or sl.get("en") is None or sl["en"] < 0 or q["tipo"] not in ("foto", "ficha"):
+            continue
+        tam = C.sello_letra(sl["texto"], sl["clase"])
+        esc = min(camara_en(inicio, tomas, sl["en"] + d)["escala"] for d in (0.3, 0.6, 1.0, 1.5))
+        persp = 1600 / (1600 - q.get("z", 26))
+        base, tope = (0.92, 1.1) if q["tipo"] == "foto" else (0.62, 0.92)
+        frac = q.get("selloAncho", base)
+        hace = C.LETRA_SELLO * 380 / (tam * q["ancho"] * esc * persp)
+        if hace <= frac:
+            continue
+        if hace > tope:
+            EP.errores.append(f"{self.s}: el sello «{sl['texto']}» de {q['id']} mide {tam * frac * q['ancho'] / 380 * esc * persp:.1f} px en pantalla al caer (cámara a {esc:.2f}); "
+                              f"ni a {tope} × el ancho llega a {C.LETRA_SELLO} px: acercar la cámara cuando cae")
+            continue
+        q["selloAncho"] = EP.sello_ancho[q["id"]] = round(hace + 0.005, 3)
+        EP.arreglos.append(f"{self.s}: el sello «{sl['texto']}» de {q['id']} se ensancha a {q['selloAncho']} × la pieza para que su letra mida {C.LETRA_SELLO} px (cámara a {esc:.2f})")
+
+
+def _esc_memoria(self):
+    """El riel con memoria (§24.6). Marcas: las dos fechas dichas antes de la más reciente (la del cursor), con el segundo en que
+    entran y salen; las que ya estaban al empezar la escena, con −1. Cuentas: las que pidió la escena (`S.cuenta`)."""
+    def memoria_de(lista):
+        vistos, out = set(), []
+        for ano, tx in reversed(lista):
+            if ano not in vistos:
+                vistos.add(ano)
+                out.append((ano, tx))
+        return out[1:3]
+    estado = list(EP.dichas)
+    abiertas = {a: [-1, tx] for a, tx in memoria_de(estado)}
+    marcas, historia = [], [(-1, list(estado))]
+    for t, ano, tx, hid in sorted(self.dichas):
+        estado = [d for d in estado if d[0] != ano] + [(ano, tx)]
+        historia.append((t, list(estado)))
+        nueva = dict(memoria_de(estado))
+        for a in list(abiertas):
+            if a not in nueva:
+                en0, tx0 = abiertas.pop(a)
+                marcas.append({"ano": a, "texto": tx0, "en": en0, "sale": round(t, 2)})
+        for a, tx2 in nueva.items():
+            if a not in abiertas:
+                abiertas[a] = [round(t, 2), tx2]
+    marcas += [{"ano": a, "texto": tx, "en": en0} for a, (en0, tx) in abiertas.items()]
+    EP.dichas = estado
+    cuentas = []
+    for c in self.cuentas:
+        t0 = c["en"] if c["en"] is not None else self.A(c["ancla"]) if c["ancla"] else None
+        if t0 is None:
+            raise SystemExit(f"{self.s}: la cuenta desde {c['desde']} no tiene ancla ni `en`")
+        dicho = [st for tt, st in historia if tt <= t0 + 0.01][-1]
+        anos = [a for a, _ in dicho]
+        de = EP.ano_de_hito[c["desde"]]
+        a = EP.ano_de_hito[c["hasta"]] if c["hasta"] else (anos[-1] if anos else None)
+        if a is None or de not in anos or a not in anos:
+            EP.errores.append(f"{self.s}: la cuenta {c['desde']} → {c['hasta'] or 'la última fecha'} pide una fecha que la voz todavía no dijo a los {t0:.1f} s (dichas: {anos[-4:]})")
+            continue
+        # entra cuando el cursor llega a una de sus dos fechas (si llega después del ancla, y no mucho después)
+        llegadas = [m["en"] + m["dura"] for m in self.cur if min(abs(m["ano"] - de), abs(m["ano"] - a)) < 0.6 and t0 - 0.01 <= m["en"] + m["dura"] <= t0 + 4]
+        en = round(max([t0] + llegadas[:1]), 2)
+        sig = [tt for tt, _, _, _ in sorted(self.dichas) if tt > en + 0.05]
+        sale = c["sale"] if c["sale"] is not None else (round(sig[0], 2) if sig else None)
+        n = abs(a - de)
+        cu = {"de": de, "a": a, "texto": f"{n} AÑO{'S' if n != 1 else ''}", "en": en}
+        if sale is not None:
+            cu["sale"] = sale
+        cuentas.append(cu)
+        nuevo = anos[-1]            # el extremo que no es la fecha del cursor queda marcado mientras dure la cuenta («o el hito del que parte»)
+        for extremo in (de, a):
+            if extremo != nuevo and not any(m["ano"] == extremo and m["en"] <= en and m.get("sale", 9e9) >= (sale or 9e9) for m in marcas):
+                marcas.append({"ano": extremo, "texto": str(extremo), "en": en, **({"sale": sale} if sale is not None else {})})
+    return {"marcas": marcas, "cuentas": cuentas}
+
+
+def _esc_fechas_al_cursor(self, capas, a, b):
+    """Una fecha en una ventana entra cuando el cursor del riel ya se detuvo, y desde el lado por donde vino el tiempo (§24.4)."""
+    prev, movs = self.cursor0, []
+    for m in self.cur:
+        movs.append((m["en"], m["en"] + m["dura"], prev, m["ano"]))
+        prev = m["ano"]
+    for c in capas:
+        if c.get("tipo") != "texto" or c.get("clase") != "fecha" or not (a - 0.05 <= c.get("en", 0) <= b):
+            continue
+        en = c["en"]
+        andando = [mv for mv in movs if mv[0] <= en < mv[1]]
+        if andando:
+            c["en"] = round(andando[-1][1] + 0.05, 2)
+            EP.arreglos.append(f"{self.s}: la fecha «{' '.join(C._lineas(c['texto']))[:30]}» espera al cursor: entra a los {c['en']} s, no a los {en}")
+        previo = [mv for mv in movs if mv[0] <= c["en"]]
+        if previo and previo[-1][2] is not None:
+            c["desde"] = "izq" if previo[-1][3] >= previo[-1][2] else "der"
+
+
+Esc._sellos_legibles = _esc_sellos_legibles
+Esc._memoria = _esc_memoria
+Esc._fechas_al_cursor = _esc_fechas_al_cursor
+
+
 def _esc_compone_ventanas(self, piezas):
     """Compone el escenario de cada foto en la que entra la cámara en esta escena (riel_compone.componer_mesa, §22) y la anota
     para aplanarla: cuando la cámara ya no esté, la foto del corcho muestra esa imagen."""
@@ -762,6 +883,7 @@ def _esc_compone_ventanas(self, piezas):
         paneo = any(abs(m.get("x", 960) - 960) > 300 for m in p["mesa"].get("camara", []))
         rot = any(isinstance(r, dict) and r.get("en", 0) < v["b"] and r.get("hasta", 9e9) > v["a"] for r in self.rotulos)
         err, arr, n = C.componer_mesa(p["mesa"]["capas"], v["a"], v["b"], f"{self.s}/{v['id']}", carpeta=EP.carpeta, hay_rotulo_abajo=rot, paneo=paneo)
+        self._fechas_al_cursor(p["mesa"]["capas"], v["a"], v["b"])
         EP.errores += err
         EP.arreglos += arr
         for a, b in (("textos_movidos", "movidos"), ("carteles_apagados", "apagados"), ("cartelas", "respaldos"), ("tamanos", "tamanos"), ("etiquetas_de_lado", "lados")):

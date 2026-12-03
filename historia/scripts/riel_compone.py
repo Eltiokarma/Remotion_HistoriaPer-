@@ -521,7 +521,7 @@ def entrada_dura(c):
     """Cuánto tarda en terminar de entrar una capa de texto: el tiempo de lectura se cuenta desde ahí (§24.4)."""
     k = c.get("clase")
     if not k or c.get("entra", "aparece") != "aparece":
-        return 0.0 if c.get("entra") == "corte" else c.get("dura", 0.6)
+        return 0.0 if c.get("entra") == "corte" else c.get("dura", 0.6) * 0.6      # «aparece» llega a opacidad plena al 60 % de su tramo
     if k == "cita":
         return 0.55 + 0.25 * (len(_lineas(c.get("texto"))) - 1)
     return ENTRADA[k]
@@ -548,6 +548,31 @@ def contraste_apagado(color, nivel, placa=PLACA, fondo=(255, 255, 255)):
     col = _rgb(color_de(color)) if isinstance(color, str) else color
     pl = sobre(placa, fondo)
     return contraste(filtro_apagado(col, nivel), filtro_apagado(pl, nivel))
+
+
+def filtro_atenua(rgb, k=1.0):
+    """El color de una pieza del corcho atenuada (Riel/Escena.tsx, `filtroAtenua`: saturate y brightness de ATENUA)."""
+    sat = 1 + (ATENUA["saturacion"] - 1) * k
+    br = 1 + (ATENUA["brillo"] - 1) * k
+    r, g, b = rgb
+    m = [[0.213 + 0.787 * sat, 0.715 - 0.715 * sat, 0.072 - 0.072 * sat],
+         [0.213 - 0.213 * sat, 0.715 + 0.285 * sat, 0.072 - 0.072 * sat],
+         [0.213 - 0.213 * sat, 0.715 - 0.715 * sat, 0.072 + 0.928 * sat]]
+    return tuple(min(255, max(0, br * sum(m[i][j] * (r, g, b)[j] for j in range(3)))) for i in range(3))
+
+
+# Los pares de letra y fondo de las piezas del corcho (Riel/Escena.tsx, Linea.tsx): se miden enteros y atenuados (§24.2)
+PARES_PIEZA = {
+    "tira": [("texto", "#231a12", "#f1eadb"), ("sub", "#4f3c22", "#f1eadb")],
+    "ficha": [("texto", "#231a12", "#f1eadb"), ("sub", "#4f3c22", "#f1eadb"), ("SIN BANDO", "#f6f0e2", "#5e4f3c"), ("INVESTIGADO", "#f6f0e2", "#7b2d18"), ("DENUNCIÓ", "#f6f0e2", "#3e5c9e")],
+    "foto": [("pie", "#231a12", "#f3eee3")],
+}
+
+
+def contraste_pieza(tipo, atenuada=False):
+    """[(qué, contraste)] de la letra de una pieza del corcho, entera o atenuada."""
+    f = (lambda c: filtro_atenua(_rgb(c))) if atenuada else _rgb
+    return [(q, contraste(f(a), f(b))) for q, a, b in PARES_PIEZA.get(tipo, [])]
 
 
 # ───────── la letra de un sello en pantalla (§24.1) ─────────

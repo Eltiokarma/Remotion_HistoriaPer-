@@ -101,7 +101,8 @@ def comprobar(S, props, EP, caja, alto_img=None):
                     cajas.append((bx, t0, t1, tx, "texto"))
                 if bx[1] < FRANJA_CUADRO[2] and bx[2] > FRANJA_CUADRO[0] and bx[0] < FRANJA_CUADRO[1] and riel_visto(t0, t1):
                     err.append(f"{S.s}/{v['id']}: el texto «{tx[:44]}» toca la franja del riel de cuadro (su borde de arriba queda en y = {bx[1]:.0f}; el riel llega a {FRANJA_CUADRO[2]}): bajarlo {FRANJA_CUADRO[2] - bx[1] + 6:.0f} px")
-                dura = c.get("sale", b) - max(c.get("en", 0), a if c.get("en", 0) < a - 0.5 else c.get("en", 0))
+                # se lee desde que la entrada termina (§24.4), no desde que empieza
+                dura = c.get("sale", b) - max(c.get("en", 0), a if c.get("en", 0) < a - 0.5 else c.get("en", 0)) - C.entrada_dura(c)
                 lee = max(MIN_ROTULO, len(tx) / CPS)
                 if len(tx) > 3 and dura < lee - 0.05:
                     (err if dura < MIN_ROTULO - 0.05 else av).append(f"{S.s}/{v['id']}: «{tx[:44]}» está {dura:.1f} s en pantalla y leerlo pide {lee:.1f} s")
@@ -248,6 +249,15 @@ def comprobar(S, props, EP, caja, alto_img=None):
                 junt.append([a, b])
         piezas[pid]["atras"] = junt
         arr.append(f"{S.s}: {pid} queda detrás de otra pieza: 20 % menos de opacidad y desenfoque leve en {junt}")
+
+    # ── la letra de las piezas, también atenuada (§24.2): ninguna baja de 4,5:1 ──
+    for p in props["piezas"]:
+        if not p.get("atenua"):
+            continue
+        for que, k in C.contraste_pieza(p["tipo"], atenuada=True):
+            if k < C.CONTRASTE["chico"] and (p["tipo"], que) not in getattr(EP, "_vistos_contraste", set()):
+                EP._vistos_contraste = getattr(EP, "_vistos_contraste", set()) | {(p["tipo"], que)}
+                err.append(f"{S.s}: la letra «{que}» de una {p['tipo']} atenuada queda en {k:.2f}:1 (mínimo {C.CONTRASTE['chico']}:1)")
 
     # ── rótulos de franja inferior ──
     for r in rot:
