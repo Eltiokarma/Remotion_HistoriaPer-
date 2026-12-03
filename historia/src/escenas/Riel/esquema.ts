@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { esquemaCiclo } from '../Mesa/ciclo';
 import { esquemaLinea } from '../../components/expediente/Linea';
 import type { Ejemplo } from '../ejemplo';
 import { esquema as esquemaMesa } from '../Mesa/esquema';
@@ -88,6 +89,14 @@ const pieza = z.object({
   atenua: z.array(ventana).optional(),
   /** Tamaño del pie de una foto si el de costumbre no entra en su borde (§22.3). Lo calcula el constructor. */
   pieTam: z.number().positive().optional(),
+  /**
+   * foto: la cara (o la postura de la silueta) cambia con la frase de la voz (§25.1). Cada una tapa a la anterior con un fundido
+   * corto, sin deformar; trae su propio encuadre (`recorte` en fracciones de su ancho) y, si es un busto sin fondo, el papel de
+   * `fondo`. La valida el constructor: existe y es de la persona de la foto.
+   */
+  expresiones: z.array(z.object({ en: z.number(), src: z.string(), origen: z.number(), recorte: z.object({ cx: z.number(), cy: z.number(), ancho: z.number() }), fondo: z.string().optional() })).optional(),
+  /** recorte: un grupo de figuras que actúan (§25.3) en lugar de la imagen: cada una con su ciclo, su lugar (px desde el centro) y su alto. */
+  figuras: z.array(esquemaCiclo.extend({ dx: z.number(), dy: z.number(), w: z.number().positive(), voltea: z.boolean().default(false) })).optional(),
 });
 
 const clave = z.object({ en: z.number(), x: z.number(), y: z.number(), dura: z.number().default(0.01), pose: z.string().optional(), alto: z.number().optional(),
@@ -118,6 +127,11 @@ export const esquema = z.object({
   /** La cinta se tiende en ese segundo (la primera vez que se ve). */
   tiende: z.number().optional(),
   piezas: z.array(pieza).default([]),
+  /**
+   * Luz de foco en el corcho (§25.2): mientras dura cada tramo, esa pieza queda a plena luz y el resto baja un poco a sombra
+   * (sigue legible: lo mide el constructor). Uno a la vez; se apaga mientras la cámara entra en una foto.
+   */
+  luz: z.array(z.object({ id: z.string(), en: z.number(), sale: z.number() })).default([]),
   flechas: z.array(z.object({ de: pt, a: pt, tipo: z.string(), texto: z.string().optional(), en: z.number(), dura: z.number().default(0.9), curva: z.number().optional(), lado: z.union([z.literal(1), z.literal(-1)]).default(1),
     estado: z.enum(['normal', 'no_paso', 'tachada', 'acusada']).optional(), tachaEn: z.number().optional(), foco: z.array(ventana), escala: z.number().default(1),
     /** Dónde va el rótulo a lo largo del trazo (0–1) y cuánto se separa de él (px): los elige el constructor para que no pise nada (§22.3). */ pos: z.number().min(0).max(1).optional(), aleja: z.number().optional(),
