@@ -212,15 +212,14 @@ Es heroica sin triunfo. F es la mejor alternativa si se prefiere sin sombrero.
 
 ## Lo flojo (avisos)
 
-- **Viejo minero, medallón `testifica`:** tiene el sombrero puesto y otro en las manos. Usar `advierte` o
-  regenerar.
-- **Corregidor `frota-manos`:** se lee como rezar. Para el reparto conviene `cobra` o `exige`.
-- **Escobedo `retirado`:** sostiene un objeto redondo que puede ser sombrero o escudo: ambiguo.
-- **Felipe IV, cuadro 02 (agobiado):** la cara se corre un poco del retrato.
-- **Castelldosrius, cuadro 04 (trato):** cara algo más delgada y joven; cuadro 05 lleva un puro (utilería ya
-  aceptada en v4, pero es una invención de la imagen).
-- **Comprador de 1633:** el modelo le puso sombrero con plumas y cadena de oro; son de la época (década de 1630),
-  pero no se pidieron.
+- ~~**Viejo minero, medallón `testifica`:** tiene el sombrero puesto y otro en las manos.~~ Regenerado (ver
+  «Regeneradas el 3 de diciembre»).
+- ~~**Corregidor `frota-manos`:** se lee como rezar.~~ Regenerado: cuenta monedas.
+- ~~**Escobedo `retirado`:** sostiene un objeto redondo ambiguo.~~ Regenerado: se va con las manos vacías.
+- ~~**Felipe IV, cuadro 02 (agobiado):** la cara se corre un poco del retrato.~~ Regenerado.
+- ~~**Castelldosrius, cuadro 04 (trato):** cara más delgada; cuadro 05 con puro.~~ Regenerados (el 05 conserva el
+  nombre `-puro` para no romper rutas, pero ya no lleva puro).
+- ~~**Comprador de 1633:** sombrero con plumas y cadena de oro no pedidos.~~ Hoja regenerada entera.
 - **Mitayo de carga:** lleva capacho (canasta) en vez del saco del grupo de referencia; la gorra es un chullo.
   Plausibles, sin fuente: no se rotulan.
 - **Ciclos con salto alto entre vecinos** (1−IoU mediano ≈ 0,2: mula y trabajador): es la amplitud del gesto, no
@@ -230,13 +229,73 @@ Es heroica sin triunfo. F es la mejor alternativa si se prefiere sin sombrero.
 
 ## Lo que decide Gerson
 
-1. **Túpac Amaru:** E (propuesta) o F; y si la ropa (casaca y poncho, tricornio) queda como recreación rotulada.
+1. ~~**Túpac Amaru:** E (propuesta) o F.~~ **Decidido: E** (`tupac-amaru-de-pie.png`). Queda pendiente si la ropa
+   (casaca y poncho, tricornio) va como recreación rotulada.
 2. **Créditos:** el saldo subió de 327 a 3000 (plan Ultra) durante la sesión; confirmar que fue él.
 3. **Qué gestos se montan** en cada momento (la tabla B es una propuesta) y si las transiciones de Amat y Ulloa
    van completas (8 cuadros) o solo los extremos.
 4. **La mula terca** en s07: ¿remate con humor o no? Es la mula, no las víctimas, pero está cerca de Túpac.
-5. **Regenerar o no** los flojos (viejo minero `testifica`, corregidor `frota-manos`, Escobedo).
+5. ~~**Regenerar o no** los flojos.~~ Regenerados el 3 de diciembre (sección siguiente).
 6. **Licencia comercial de Higgsfield** antes de publicar: sigue `[VERIFICAR antes de publicar]`.
+
+## Regeneradas el 3 de diciembre
+
+Pedido de Gerson: «regenera las flojas» (las seis de «Lo flojo»). Mismo modelo (`gpt_image_2_6`, calidad `high`,
+fondo transparente) y mismas referencias de identidad y estilo que la v7. Se regeneró **solo lo necesario**: el
+cuadro suelto cuando el resto de la hoja estaba bien, la hoja entera cuando el error estaba en todos los cuadros
+(el comprador). Todo salió bien al **primer intento**; no hizo falta repetir ninguno.
+
+**Cómo entra en el corte.** `recortar_v7.py` tiene un diccionario `REGEN` (hoja, número de cuadro → imagen nueva
+en `hojas/v7/*-regen.png`): al cortar la hoja original, ese cuadro se cambia por la imagen nueva antes de
+registrar. El busto se escala al **alto** del cuadro 01 (de la peluca al corte) y se ancla igual que los demás
+(suelo/abajo); el medallón, al tamaño del medallón que reemplaza. (Escalar por el ancho del corte agrandaba la
+cabeza de Castelldosrius 04 un 30 %: el óvalo del corte no sale igual en una imagen suelta; se cambió por el alto.)
+Los archivos conservan su nombre; los anteriores quedan en `out/cuadros/a7-flojas-v7a/*-v7a.png` (fuera de
+`public/`, fuera de R2), con la hoja de contactos y `medidas_v7.json` de antes.
+
+| Pieza | Qué se hizo | Referencias | Job · costo | Resultado |
+|---|---|---|---|---|
+| `medallon-silueta-viejo-minero-testifica.png` | Un medallón suelto | `medallon-silueta-viejo-minero.png` + hoja v5 de siluetas | `95beb229-991c-4f28-a305-bb1f0d99b58a` · 2 cr | Sin sombrero en la cabeza, el único sombrero en las manos contra el pecho. Bien. |
+| `medallon-silueta-corregidor-frota-manos.png` | Un medallón suelto | `medallon-silueta-corregidor-cobra.png` (v7) + hoja v5 | `71b934e0-f5d1-4bb3-877b-2bb52c0dd7e5` · 2 cr | Encorvado, cuenta monedas de una mano a la otra; las manos separadas, no reza. Bien. |
+| `medallon-silueta-escobedo-retirado.png` | Un medallón suelto | `medallon-silueta-escobedo.png` + hoja v5 | `feee029f-bbd0-4fc8-9554-bddad0c1977c` · 2 cr | De espaldas, se va, mira atrás; manos vacías a la espalda. Bien. |
+| `felipe-iv-02-agobiado.png` | Un busto suelto | `felipe-iv-01-neutral.png` (v7) + `medallon-felipe-iv.png` | `28b5a553-1c1d-403d-93be-813bde31a177` · 2 cr | Cara larga, párpados pesados, bigote y perilla del retrato. Más fiel que el anterior; algo más hinchado de cara que el 01. Aceptable. |
+| `castelldosrius-04-trato.png` | Un busto suelto | `castelldosrius-01-neutral.png` (v7) + `medallon-castelldosrius.png` | `dea6c5ff-f8b9-435c-acbe-4128b3e66199` · 2 cr | Cara llena y de la misma edad; mano tendida. Bien. |
+| `castelldosrius-05-puro.png` | Un busto suelto | las mismas | `9342c5d8-c2b1-4899-84eb-e8cc4faa4495` · 2 cr | Sonrisa satisfecha, mano en el pecho, **sin puro**. Bien. El nombre del archivo se conserva. |
+| `comprador-1633/*.png` (6) | La hoja entera (`comprador-1633-hoja.png`, reemplazada) | `fig-acreedores-lima.png` | `263a9916-a26d-4625-96be-ca04d615162e` · 3,25 cr | Sombrero negro liso, sin plumas, sin cadena ni joyas, golilla blanca. Pies quietos; salto mediano 1−IoU 0,23 (antes 0,18): en 3 y 4 el cuerpo se inclina al ofrecer la bolsa. |
+
+Prompts (el resto de cada prompt es el de la v7 de esa hoja):
+
+- **Medallones:** «ONE single round silhouette medallion […] in exactly the style of the reference medallions […]».
+  Minero: «he has TAKEN OFF his wide-brimmed hat: his head is BARE […] holds his one and only hat in both hands
+  against his chest […] Exactly ONE hat in the whole image». Corregidor: «GREEDY, counting money: hunched forward
+  […] a small pile of round coins […] in his open left palm […] the fingers of his right hand pick one coin up. The
+  hands are apart […] NOT joined, NOT pressed together, nothing like praying». Escobedo: «recalled, leaving: body
+  turned away […] head bowed and turned back over his shoulder, both hands EMPTY and clasped behind his back. He
+  holds NOTHING: no hat, no shield, no round object, no papers».
+- **Bustos:** «The SAME man as in the first reference image, drawn ONCE […] the same bust cut-out […] at the SAME
+  size, SAME scale and SAME framing as the first reference». Felipe IV: «worried, frowning, eyes looking down and
+  aside, burdened […] Keep his face EXACTLY as in both references (it is King Philip IV): the same long pale face,
+  the same heavy-lidded eyes, the same long jaw and protruding lower lip […] Do not make him look younger, thinner
+  or different». Castelldosrius 04: «leans in slightly with a sly smile, his right hand held out […] for a
+  handshake […] the same PLUMP, round, heavy face with full cheeks and double chin, the same age […] Do not make
+  his face thinner or younger». Castelldosrius 05: «smug, self-satisfied grin, eyes half closed, chin slightly
+  raised, one hand resting flat on his chest […] He holds NOTHING: no cigar, no pipe, no smoke».
+- **Comprador:** el de la v7 con «sober and plain […] a PLAIN black wide-brimmed hat with NO feathers, NO plume, NO
+  hat band ornament […] NO chain, NO necklace, NO medal, NO jewellery at all on his chest […] The hat is the same
+  plain featherless hat in all six frames».
+
+Medallones y bustos a 2k (1:1; Castelldosrius 8:9), comprador a 4k 16:9. **Créditos cotizados: 15,25** (6 × 2 +
+3,25) en 7 generaciones; cotización de `estimate_image_cost` (2 cr a 2k, 3,25 a 4k). Saldo por diferencia: sin
+medir (otros agentes generaban en paralelo).
+
+**Hojas de control:** `out/cuadros/a7-flojas-antes-despues.jpg` (solo los reemplazos, antes y después, con el
+cuadro 01 al lado de los bustos para comparar la cara) y `out/cuadros/a7-expresiones.jpg` y `a7-ciclos.jpg`
+rehechas. **R2:** `npm run recursos:subir` subió las piezas y hojas nuevas; `recursos:estado` en «Sin subir: 0».
+
+**Túpac Amaru II:** no se regeneró. La elegida (E) es `public/videos/003-la-deuda-defraudada/imagenes/retratos/
+tupac-amaru-de-pie.png`, que ya está en el manifiesto y en R2. Se deja ahí: es la convención de los retratos
+compartidos de la serie (los `escenas.json` del Ep. 1 cargan todos los retratos, también `medallon-tupac-amaru.png`,
+desde esa carpeta del 0·3); no se duplica.
 
 ## Anexo A · Generaciones: prompt, job, costo, archivos y estado
 
@@ -416,7 +475,7 @@ Prompt:
 
 - Job: `ce29cef2-1b90-4c1e-85cb-2fc0eb3f40ca` · prefijo `hf_20261203_143009` · 4k 16:9 · 3,25 cr
 - 8 archivos en `compartido/imagenes/expediente/expresiones/v7/castelldosrius/`: `castelldosrius-01-neutral.png`, `castelldosrius-02-endeudado.png`, `castelldosrius-03-trama.png`, `castelldosrius-04-trato.png`, `castelldosrius-05-puro.png`, `castelldosrius-06-contento.png`, `castelldosrius-07-ofendido.png`, `castelldosrius-08-abatido.png`
-- Lienzo común 925×1011, ancla suelo/abajo en px [462, 999]
+- Lienzo común 926×1011 (925×1011 antes de regenerar 04 y 05), ancla suelo/abajo en px [462, 999]
 
 Prompt:
 
@@ -456,7 +515,7 @@ Prompt:
 
 - Job: `588fde81-4f92-456e-973b-8383732340bf` · prefijo `hf_20261203_143001` · 2k · 2 cr
 - 4 archivos en `compartido/imagenes/expediente/expresiones/v7/felipe-iv/`: `felipe-iv-01-neutral.png`, `felipe-iv-02-agobiado.png`, `felipe-iv-03-recibe.png`, `felipe-iv-04-calcula.png`
-- Lienzo común 950×955, ancla suelo/abajo en px [510, 943]
+- Lienzo común 956×955 (950×955 antes de regenerar el 02), ancla suelo/abajo en px [510, 943]
 
 Prompt:
 
@@ -534,9 +593,10 @@ Prompt:
 
 ### comprador-1633-hoja (lote 3)
 
-- Job: `425ed5af-285c-4e6b-9633-cef53f7bb3f6` · prefijo `hf_20261203_143148` · 4k 16:9 · 3,25 cr
+- Job: `425ed5af-285c-4e6b-9633-cef53f7bb3f6` · prefijo `hf_20261203_143148` · 4k 16:9 · 3,25 cr · **reemplazada** el
+  3 de diciembre por `263a9916-a26d-4625-96be-ca04d615162e` (prefijo `hf_20261203_170228`; sin plumas ni cadena)
 - 6 archivos en `compartido/imagenes/expediente/figuras/v7/comprador-1633/`: `comprador-1633-01.png`, `comprador-1633-02.png`, `comprador-1633-03.png`, `comprador-1633-04.png`, `comprador-1633-05.png`, `comprador-1633-06.png`
-- Lienzo común 883×1040, ancla pies/abajo en px [403, 1028]
+- Lienzo común 773×1057, ancla pies/abajo en px [352, 1045] (con la hoja regenerada; antes 883×1040, [403, 1028])
 
 Prompt:
 

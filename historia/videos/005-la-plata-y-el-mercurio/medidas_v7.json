@@ -365,7 +365,7 @@
   "hoja": "compartido/imagenes/expediente/hojas/v7/castelldosrius-hoja.png",
   "cuadros": 8,
   "tam": [
-   925,
+   926,
    1011
   ],
   "ancla": {
@@ -376,7 +376,7 @@
     999
    ],
    "relativa": [
-    0.4995,
+    0.4989,
     0.9881
    ]
   },
@@ -394,8 +394,8 @@
    970,
    972,
    971,
-   980,
-   986,
+   970,
+   970,
    987,
    987,
    971
@@ -404,8 +404,8 @@
    887,
    897,
    887,
-   887,
-   893,
+   873,
+   863,
    890,
    892,
    894
@@ -413,13 +413,13 @@
   "paso_1_menos_iou": [
    0.11,
    0.108,
-   0.095,
-   0.114,
-   0.043,
+   0.054,
+   0.053,
+   0.088,
    0.02,
    0.125
   ],
-  "paso_mediana": 0.108,
+  "paso_mediana": 0.088,
   "archivos": [
    "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-01-neutral.png",
    "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-02-endeudado.png",
@@ -593,7 +593,7 @@
   "hoja": "compartido/imagenes/expediente/hojas/v7/felipe-iv-hoja.png",
   "cuadros": 4,
   "tam": [
-   950,
+   956,
    955
   ],
   "ancla": {
@@ -604,7 +604,7 @@
     943
    ],
    "relativa": [
-    0.5368,
+    0.5335,
     0.9874
    ]
   },
@@ -616,19 +616,19 @@
   ],
   "alto_px": [
    882,
-   878,
+   882,
    931,
    923
   ],
   "ancho_px": [
    832,
-   834,
+   861,
    902,
    916
   ],
   "paso_1_menos_iou": [
-   0.104,
-   0.226,
+   0.052,
+   0.158,
    0.141
   ],
   "paso_mediana": 0.141,
@@ -1819,8 +1819,8 @@
   "hoja": "compartido/imagenes/expediente/hojas/v7/comprador-1633-hoja.png",
   "cuadros": 6,
   "tam": [
-   883,
-   1040
+   773,
+   1057
   ],
   "fps": 12,
   "bucle": false,
@@ -1828,39 +1828,39 @@
    "x": "pies",
    "y": "abajo",
    "px": [
-    403,
-    1028
+    352,
+    1045
    ],
    "relativa": [
-    0.4564,
-    0.9885
+    0.4554,
+    0.9886
    ]
   },
   "espejo": "por programa",
   "alto_px": [
-   1012,
-   1010,
-   1012,
-   1016,
-   1003,
-   1016
+   1031,
+   1022,
+   1022,
+   1023,
+   980,
+   1033
   ],
   "ancho_px": [
-   606,
-   695,
-   816,
-   831,
-   740,
-   608
+   545,
+   537,
+   689,
+   686,
+   550,
+   551
   ],
   "paso_1_menos_iou": [
-   0.135,
-   0.18,
-   0.154,
-   0.336,
-   0.23
+   0.079,
+   0.227,
+   0.148,
+   0.32,
+   0.286
   ],
-  "paso_mediana": 0.18,
+  "paso_mediana": 0.227,
   "archivos": [
    "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-01.png",
    "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-02.png",

@@ -16,6 +16,17 @@ const peso = z.enum(['solemne', 'pesado', 'natural', 'ligero', 'tenso']);
 const ventana = z.tuple([z.number(), z.number()]);
 const pt = z.tuple([z.number(), z.number()]);
 
+/**
+ * Un sello (DIRECCION_EXPEDIENTE §24.1): `clase` dice la forma (estado, represalia, hueco, impune, sigue). `tono` es del
+ * sistema viejo y solo se acepta para que los episodios ya armados sigan validando (el Ep. 2 A3): `claseDe()` lo traduce.
+ * El constructor nuevo (`riel_motor`) ya no lo escribe.
+ */
+const sello = z.object({
+  texto: z.string(), en: z.number(),
+  clase: z.enum(['estado', 'represalia', 'hueco', 'impune', 'sigue']).optional(),
+  tono: z.enum(['rojo', 'apagado', 'tinta', 'azul', 'ocre', 'gris', 'continua']).optional(),
+}).refine((s) => s.clase !== undefined || s.tono !== undefined, { message: 'un sello lleva `clase` (o, en datos viejos, `tono`)' });
+
 const toma = z.object({
   en: z.number(), dura: z.number().positive(), peso: peso.optional(),
   x: z.number().optional(), y: z.number().optional(), escala: z.number().positive().optional(),
@@ -47,7 +58,10 @@ const pieza = z.object({
   palabra: z.string().optional(),
   /** Debajo de la pestaña: de quién es la acusación («SEGÚN ULLOA»). */
   segun: z.string().optional(),
-  sello: z.object({ texto: z.string(), tono: z.enum(['rojo', 'apagado', 'tinta', 'azul', 'ocre', 'gris', 'continua']), en: z.number() }).optional(),
+  /** El veredicto (§24.1): cae con su parche de papel en la franja del pie de una foto, o en la franja de abajo de una ficha. */
+  sello: sello.optional(),
+  /** Ancho del sello en fracción del ancho de la pieza: lo sube el constructor hasta que la letra mida 28 px en pantalla al caer (§24.1). */
+  selloAncho: z.number().positive().optional(),
   exagera: z.object({ en: z.number(), nivel: z.union([z.literal(1), z.literal(2), z.literal(3)]), lentes: z.union([z.literal(1), z.literal(2)]).optional() }).optional(),
   utileria: z.object({ en: z.number(), piezas: z.array(z.object({ cual: z.enum(['reloj-oro', 'gorra', 'fajo-billetes', 'puro']), x: z.number(), y: z.number(), ancho: z.number(), rot: z.number().optional(), en: z.number().optional() })) }).optional(),
   /** Recortes pegados sobre la pieza (anillos, cofre): posición y ancho en fracción del ancho. */
@@ -92,6 +106,15 @@ export const esquema = z.object({
   hitos: z.record(z.string(), z.object({ en: z.number(), /** false: solo la barra (su etiqueta pisaría a otra). */ etiqueta: z.boolean().default(true), sale: z.number().optional(), barra: z.object({ en: z.number(), dura: z.number().default(1.4), hasta: z.number().optional() }).optional(), foco: z.array(ventana).optional() })).default({}),
   /** El corredor de latón: año inicial y sus movimientos. */
   cursor: z.object({ ano: z.number().nullable(), mueve: z.array(z.object({ en: z.number(), dura: z.number().positive(), ano: z.number(), peso: peso.default('solemne') })).default([]) }).default({ ano: null, mueve: [] }),
+  /**
+   * El riel con memoria (DIRECCION_EXPEDIENTE §24.6): además del cursor, las fechas que la voz ya nombró hace poco quedan
+   * marcadas, más apagadas, y una cuenta («23 AÑOS») une dos marcas cuando la escena la declara. Lo arma el constructor
+   * con las fechas de `linea.json`; nunca entra una fecha antes de que la voz la diga. Tiempos en segundos (−1: ya estaba).
+   */
+  memoria: z.object({
+    marcas: z.array(z.object({ ano: z.number(), texto: z.string(), en: z.number(), sale: z.number().optional() })).default([]),
+    cuentas: z.array(z.object({ de: z.number(), a: z.number(), texto: z.string(), en: z.number(), sale: z.number().optional() })).default([]),
+  }).default({ marcas: [], cuentas: [] }),
   /** La cinta se tiende en ese segundo (la primera vez que se ve). */
   tiende: z.number().optional(),
   piezas: z.array(pieza).default([]),
@@ -109,7 +132,7 @@ export const esquema = z.object({
   encima: esquemaMesa.optional(),
   actas: z.array(z.object({ en: z.number(), hasta: z.number(), bando: z.enum(['investigado', 'denuncio', 'doble']).nullable().default(null), sub: z.string().default(''),
     foto: z.object({ src: z.string(), origen: z.number().default(2048) }), campos: z.array(z.object({ etiqueta: z.string(), valor: z.string(), en: z.number() })).min(3),
-    sello: z.object({ texto: z.string(), tono: z.enum(['rojo', 'apagado', 'tinta', 'azul', 'ocre', 'gris', 'continua']), en: z.number() }).optional(), cps: z.number().default(28) })).default([]),
+    sello: sello.optional(), cps: z.number().default(28) })).default([]),
   /** Un objeto que cruza y tapa (transición 3): la carpeta, o un recorte (`src`, con su ancho en px de pantalla). */
   cruces: z.array(z.object({ en: z.number(), dura: z.number().default(1), src: z.string().optional(), ancho: z.number().default(2500), alto: z.number().default(1500), desde: z.enum(['izq', 'der']).default('izq') })).default([]),
   /** La sorpresa del gato (escalón 3). Con `src`: otro primer plano a cuadro completo (el gato «thug life» del negocio redondo, §20.5), sobre `fondo`, con brillo que recorre el oro. */

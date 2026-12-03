@@ -1,6 +1,6 @@
 import type { CSSProperties, ReactNode } from 'react';
 import { Img, staticFile } from 'remotion';
-import { Acta, SelloTinta, type ActaProps } from '../../components/expediente/Acta';
+import { Acta, SelloCae, type ActaProps } from '../../components/expediente/Acta';
 import { Cartulina, Chinche, Hilo, HiloCrudo, Nota, Pieza, TableroCorcho, TINTA, type ColorChinche } from '../../components/expediente/Corcho';
 import { Cuervo, type PoseCuervo } from '../../components/expediente/Cuervo';
 import { Flecha } from '../../components/expediente/Flecha';
@@ -65,16 +65,15 @@ const levita = (c: C, t: number) => {
   return { dy, s };
 };
 
-/** Un sello chico sobre una pieza: cae hacia la cámara (no se deforma), se pasa de tamaño y vuelve. */
+/**
+ * Un sello sobre una pieza (§24.1): con su parche de papel, por clase (`clase`; un `tono` viejo se traduce con `claseDe`),
+ * y cae como todos (`SelloCae`: el parche llega antes y la tinta se asienta).
+ */
 const SelloPieza: React.FC<{ s: C; t: number; ancho: number; id: string }> = ({ s, t, ancho, id }) => {
-  const k = tramo(t, s.en - 0.16, 0.16, 'tenso');
-  if (k <= 0) return null;
-  const escala = mix(1.7, 1, k) + asienta(t, s.en, 0.06, 30, 12);
   const w = s.ancho ?? ancho * 0.9;
   return (
-    <div style={{ position: 'absolute', left: `${(s.x ?? 0.5) * 100}%`, top: `${(s.y ?? 0.62) * 100}%`, width: w, transform: `translate(-50%, -50%) rotate(${s.rot ?? -8}deg) scale(${escala})`,
-      opacity: clamp(k * 2.5) * (s.opacidad ?? 1), pointerEvents: 'none' }}>
-      <SelloTinta id={id} texto={s.texto} tono={s.tono ?? 'tinta'} ancho={w} semilla={(id.length * 7) % 53} />
+    <div style={{ position: 'absolute', left: `${(s.x ?? 0.5) * 100}%`, top: `${(s.y ?? 0.82) * 100}%`, width: 0, height: 0, opacity: s.opacidad ?? 1, pointerEvents: 'none' }}>
+      <SelloCae t={t} en={s.en} x={0} y={0} centrado ancho={w} rot={s.rot ?? -6} texto={s.texto} clase={s.clase} tono={s.tono} id={id} semilla={(id.length * 7) % 53} soporte="papel" />
     </div>
   );
 };

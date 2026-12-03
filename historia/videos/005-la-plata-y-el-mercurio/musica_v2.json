@@ -1,0 +1,598 @@
+{
+ "s00": {
+  "piezas": [
+   {
+    "archivo": "s00-m2.mp3",
+    "desde_s": 17.2333,
+    "dura_s": 54.28,
+    "mb": 0.87
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep1-tension_v2 [Keyboard]",
+    "pista_desde": 19.0,
+    "pista_hasta": 75.08,
+    "escena_desde": 15.38,
+    "escena_hasta": 71.46,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "el pedal de mi entra solo con la pregunta central y se apaga en 2 s antes del corte",
+    "lufs_fragmento": -16.5
+   },
+   {
+    "pista": "ep1-tension_v2 [Bass+Guitar+Strings+Synth+Woodwinds]",
+    "pista_desde": 23.55,
+    "pista_hasta": 73.78,
+    "escena_desde": 19.93,
+    "escena_hasta": 70.16,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "después del respiro de la pregunta, la tensión completa y contenida bajo las cuentas",
+    "lufs_fragmento": -16.5
+   }
+  ],
+  "motivo": "La pregunta cae en un espacio limpio; la primera nota es un hecho. La música termina antes del corte: s01 abre página nueva.",
+  "estado": "ausente hasta la pregunta → presente (pedal, luego tensión) → sale antes del corte",
+  "voz_lufs": -16.1,
+  "dur": 74.4
+ },
+ "s01": {
+  "piezas": [
+   {
+    "archivo": "s01-m2a.mp3",
+    "desde_s": 3.1667,
+    "dura_s": 54.66,
+    "mb": 0.88
+   },
+   {
+    "archivo": "s01-m2b.mp3",
+    "desde_s": 58.7,
+    "dura_s": 5.98,
+    "mb": 0.1
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep1-tension_v2 [Keyboard]",
+    "pista_desde": 72.0,
+    "pista_hasta": 127.12,
+    "escena_desde": 3.16,
+    "escena_hasta": 58.28,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "pedal desde el viaje a 1735",
+    "lufs_fragmento": -15.7
+   },
+   {
+    "pista": "ep1-tension_v2 [Bass+Guitar+Strings+Synth+Woodwinds]",
+    "pista_desde": 72.0,
+    "pista_hasta": 126.62,
+    "escena_desde": 3.16,
+    "escena_hasta": 57.78,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "la tensión completa; se retira en la cita (queda el pedal) y vuelve después",
+    "lufs_fragmento": -15.7
+   },
+   {
+    "pista": "serie-mascotas_v1",
+    "pista_desde": 0.0,
+    "pista_hasta": 5.9,
+    "escena_desde": 58.73,
+    "escena_hasta": 64.63,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "el gato roba y come el pescado: el motivo pícaro de las mascotas, una vez, en su aire propio",
+    "lufs_fragmento": -16.8
+   }
+  ],
+  "motivo": "Página nueva sin música; la tensión entra con el viaje a 1735; en la cita, la palabra-texto manda y queda el pedal.",
+  "estado": "ausente al abrir → presente → pedal en la cita → presente → sale; mascotas presente en la cola",
+  "voz_lufs": -15.9,
+  "dur": 66.23
+ },
+ "s02": {
+  "piezas": [
+   {
+    "archivo": "s02-m2.mp3",
+    "desde_s": 61.9667,
+    "dura_s": 5.24,
+    "mb": 0.08
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep1-golpe_v1",
+    "pista_desde": 140.0,
+    "pista_hasta": 145.3,
+    "escena_desde": 61.98,
+    "escena_hasta": 67.28,
+    "estados": [
+     "nota"
+    ],
+    "motivo": "la palabra del episodio se oye sobre un sonido solo",
+    "lufs_fragmento": -23.3
+   }
+  ],
+  "motivo": "Escena de mecanismo, de mesa: ausencia larga para que «premio» pese.",
+  "estado": "ausente → una nota en «premio» → ausente",
+  "voz_lufs": -16.0,
+  "dur": 76.47
+ },
+ "s03": {
+  "piezas": [
+   {
+    "archivo": "s03-m2a.mp3",
+    "desde_s": 2.2333,
+    "dura_s": 36.66,
+    "mb": 0.59
+   },
+   {
+    "archivo": "s03-m2b.mp3",
+    "desde_s": 41.1333,
+    "dura_s": 44.14,
+    "mb": 0.71
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep1-tension_v2",
+    "pista_desde": 0.2,
+    "pista_hasta": 27.37,
+    "escena_desde": 2.26,
+    "escena_hasta": 29.43,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "la tensión vuelve con el primer virrey (el comienzo quieto de la pista)",
+    "lufs_fragmento": -17.1
+   },
+   {
+    "pista": "ep1-recorrido_v1",
+    "pista_desde": 0.0,
+    "pista_hasta": 10.61,
+    "escena_desde": 28.23,
+    "escena_hasta": 38.84,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "la chacona entra con los barcos de Pisco (primera aparición del tema del episodio); se corta en seco en el gato «thug»",
+    "lufs_fragmento": -15.4
+   },
+   {
+    "pista": "ep1-tension_v2",
+    "pista_desde": 29.9,
+    "pista_hasta": 52.72,
+    "escena_desde": 41.14,
+    "escena_hasta": 63.96,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "Madrid: la tensión vuelve con la denuncia",
+    "lufs_fragmento": -16.6
+   },
+   {
+    "pista": "ep1-recorrido_v1",
+    "pista_desde": 24.0,
+    "pista_hasta": 46.97,
+    "escena_desde": 62.26,
+    "escena_hasta": 85.23,
+    "estados": [
+     "bajo",
+     "presente",
+     "protagonista"
+    ],
+    "motivo": "protagonista en el respiro de 14 s: la chacona cuenta el tablero sin la voz; cae con «Lo grueso…» y se apaga antes del corte",
+    "lufs_fragmento": -14.5
+   }
+  ],
+  "motivo": "La chacona se planta en Pisco; el gag del gato lo sostiene la suspensión, no la música; el respiro largo es de la música.",
+  "estado": "ausente → presente (tensión) → chacona → suspensión en el gato → presente → protagonista (14 s) → se apaga",
+  "voz_lufs": -16.0,
+  "dur": 86.43
+ },
+ "s04": {
+  "piezas": [
+   {
+    "archivo": "s04-m2a.mp3",
+    "desde_s": -0.1667,
+    "dura_s": 43.48,
+    "mb": 0.7
+   },
+   {
+    "archivo": "s04-m2b.mp3",
+    "desde_s": 55.2667,
+    "dura_s": 37.91,
+    "mb": 0.61
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep1-respiro_v1",
+    "pista_desde": 0.3,
+    "pista_hasta": 43.86,
+    "escena_desde": -0.3,
+    "escena_hasta": 43.26,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "el arpa sola, un hilo bajo la voz; se despide en el respiro de 1560, antes de la mita",
+    "lufs_fragmento": -15.9
+   },
+   {
+    "pista": "ep1-respiro_v1",
+    "pista_desde": 100.06,
+    "pista_hasta": 138.0,
+    "escena_desde": 55.26,
+    "escena_hasta": 93.2,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "vuelve muy baja con Guamán Poma y termina en su propio acorde final antes del corte",
+    "lufs_fragmento": -15.6
+   }
+  ],
+  "motivo": "En la mita, solo el mundo de la mina (cuando llegue): la música sale antes, nunca dentro. Final que se oye como final.",
+  "estado": "presente (arpa) → ausente en la mita y la lámpara → bajo → presente → termina antes del corte",
+  "voz_lufs": -16.1,
+  "dur": 94.6
+ },
+ "s05": {
+  "piezas": [
+   {
+    "archivo": "s05-m2a.mp3",
+    "desde_s": 4.7,
+    "dura_s": 75.85,
+    "mb": 1.21
+   },
+   {
+    "archivo": "s05-m2b.mp3",
+    "desde_s": 83.9667,
+    "dura_s": 37.58,
+    "mb": 0.6
+   },
+   {
+    "archivo": "s05-m2c.mp3",
+    "desde_s": 133.3,
+    "dura_s": 14.67,
+    "mb": 0.24
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep1-recorrido_v1",
+    "pista_desde": 40.0,
+    "pista_hasta": 115.79,
+    "escena_desde": 4.71,
+    "escena_hasta": 80.5,
+    "estados": [
+     "presente",
+     "protagonista"
+    ],
+    "motivo": "el camino del mercurio: la chacona protagonista en los respiros (boca de mina, la piña, el horno, la barra) y presente bajo la voz",
+    "lufs_fragmento": -15.9
+   },
+   {
+    "pista": "ep1-tension_v2 [Bass+Guitar+Strings+Synth+Woodwinds]",
+    "pista_desde": 50.0,
+    "pista_hasta": 84.62,
+    "escena_desde": 83.98,
+    "escena_hasta": 118.6,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "la tensión desde el desvío del mercurio; muy baja en la playa; se retira y deja el pedal",
+    "lufs_fragmento": -15.8
+   },
+   {
+    "pista": "ep1-tension_v2 [Keyboard]",
+    "pista_desde": 50.0,
+    "pista_hasta": 87.52,
+    "escena_desde": 83.98,
+    "escena_hasta": 121.5,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "el pedal solo en el respiro de «el rey perdía dos veces»; sale antes de la roca",
+    "lufs_fragmento": -15.8
+   },
+   {
+    "pista": "ep1-tension_v2 [Keyboard]",
+    "pista_desde": 100.0,
+    "pista_hasta": 114.69,
+    "escena_desde": 133.28,
+    "escena_hasta": 147.97,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "el pedal vuelve con «Entonces…» y sigue de largo por el corte (s06 empieza con «Por eso»: es continuación)",
+    "lufs_fragmento": -15.1
+   }
+  ],
+  "motivo": "La secuencia propia del episodio: el tema del sistema con el camino del mercurio; la rama que se desvía corta la música.",
+  "estado": "ausente → protagonista (chacona) → presente/protagonista en los respiros → se corta → presente (tensión) → bajo → pedal → ausente en la roca → pedal que pasa el corte",
+  "voz_lufs": -16.0,
+  "dur": 147.47
+ },
+ "s06": {
+  "piezas": [
+   {
+    "archivo": "s06-m2a.mp3",
+    "desde_s": 0.0,
+    "dura_s": 88.81,
+    "mb": 1.42
+   },
+   {
+    "archivo": "s06-m2b.mp3",
+    "desde_s": 102.1667,
+    "dura_s": 46.26,
+    "mb": 0.74
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep1-tension_v2 [Keyboard]",
+    "pista_desde": 113.79,
+    "pista_hasta": 137.59,
+    "escena_desde": -0.4,
+    "escena_hasta": 23.4,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "el pedal de s05 sigue por el corte",
+    "lufs_fragmento": -16.1
+   },
+   {
+    "pista": "ep1-tension_v2 [Bass+Guitar+Strings+Synth+Woodwinds]",
+    "pista_desde": 114.19,
+    "pista_hasta": 137.09,
+    "escena_desde": 0.0,
+    "escena_hasta": 22.9,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "la tensión completa debajo del arresto de los veedores",
+    "lufs_fragmento": -16.1
+   },
+   {
+    "pista": "ep1-golpe_v1",
+    "pista_desde": 19.79,
+    "pista_hasta": 88.66,
+    "escena_desde": 19.9,
+    "escena_hasta": 88.77,
+    "estados": [
+     "pico",
+     "presente",
+     "protagonista"
+    ],
+    "motivo": "el veredicto acumula peso desde la reja; golpe del tambor con «lo acusaron»; sube en el respiro del soborno; pico bajo la cita y corte en seco",
+    "lufs_fragmento": -12.9
+   },
+   {
+    "pista": "ep1-respiro_v1",
+    "pista_desde": 0.6,
+    "pista_hasta": 46.84,
+    "escena_desde": 102.14,
+    "escena_hasta": 148.38,
+    "estados": [
+     "bajo"
+    ],
+    "motivo": "después del silencio, nada; el arpa muy baja con la última carta; sostiene 4 s en la cola de Alasta y sale",
+    "lufs_fragmento": -15.9
+   }
+  ],
+  "motivo": "Para que el silencio de «y perdió» se sienta, la música tiene que estar presente justo antes; lo que se corta tiene que oírse.",
+  "estado": "presente (tensión) → golpe → protagonista en el respiro → pico → silencio → ausente → bajo (arpa) → ausente",
+  "voz_lufs": -16.1,
+  "dur": 164.17
+ },
+ "s07": {
+  "piezas": [
+   {
+    "archivo": "s07-m2.mp3",
+    "desde_s": 19.7,
+    "dura_s": 63.87,
+    "mb": 1.02
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep1-rebelion_v1",
+    "pista_desde": 108.23,
+    "pista_hasta": 142.05,
+    "escena_desde": 19.7,
+    "escena_hasta": 53.52,
+    "estados": [
+     "presente",
+     "protagonista"
+    ],
+    "motivo": "sube con la rebelión; protagonista en el respiro; el tutti se derrumba en el golpe final, en la pausa de «ejecutado»",
+    "lufs_fragmento": -15.7
+   },
+   {
+    "pista": "ep1-rebelion_v1",
+    "pista_desde": 1.5,
+    "pista_hasta": 34.2,
+    "escena_desde": 50.82,
+    "escena_hasta": 83.52,
+    "estados": [
+     "bajo"
+    ],
+    "motivo": "lo abolido: el comienzo quieto de la pista, muy bajo; sale antes de la cola",
+    "lufs_fragmento": -19.2
+   }
+  ],
+  "motivo": "No es un triunfo: la vía legal terminó en una ejecución. El protagonismo es un derrumbe, no una fanfarria.",
+  "estado": "ausente → presente → protagonista → derrumbe (protagonista) → bajo → sale",
+  "voz_lufs": -16.1,
+  "dur": 88.4
+ },
+ "s08": {
+  "piezas": [
+   {
+    "archivo": "s08-m2a.mp3",
+    "desde_s": 50.9,
+    "dura_s": 18.77,
+    "mb": 0.3
+   },
+   {
+    "archivo": "s08-m2b.mp3",
+    "desde_s": 111.8,
+    "dura_s": 16.23,
+    "mb": 0.26
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep1-tension_v2 [Keyboard]",
+    "pista_desde": 102.0,
+    "pista_hasta": 120.7,
+    "escena_desde": 50.93,
+    "escena_hasta": 69.63,
+    "estados": [
+     "nota"
+    ],
+    "motivo": "una nota grave y seria mientras el gato estira las patas y el cuervo se tapa los ojos",
+    "lufs_fragmento": -17.8
+   },
+   {
+    "pista": "ep1-cierre_v1",
+    "pista_desde": 138.0,
+    "pista_hasta": 147.28,
+    "escena_desde": 111.82,
+    "escena_hasta": 121.1,
+    "estados": [
+     "nota"
+    ],
+    "motivo": "la nota grave de ep1-cierre bajo la cita final, que se apaga en la pausa",
+    "lufs_fragmento": -18.8
+   },
+   {
+    "pista": "ep1-respiro_v1",
+    "pista_desde": 21.33,
+    "pista_hasta": 29.37,
+    "escena_desde": 120.0,
+    "escena_hasta": 128.03,
+    "estados": [
+     "bajo"
+    ],
+    "motivo": "en la cola, ep1-respiro muy bajo, que pasa el corte (tapa el hueco del corte s08 → s09)",
+    "lufs_fragmento": -15.9
+   }
+  ],
+  "motivo": "Casi sin música: los sellos secos son la anempatía de la máquina. Dos notas graves y la entrada del remanso en la cola.",
+  "estado": "ausente → nota (respiro del gato) → ausente → nota en la cita → bajo en la cola, que pasa el corte",
+  "voz_lufs": -15.9,
+  "dur": 127.53
+ },
+ "s09": {
+  "piezas": [
+   {
+    "archivo": "s09-m2.mp3",
+    "desde_s": 0.0,
+    "dura_s": 109.48,
+    "mb": 1.75
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep1-respiro_v1",
+    "pista_desde": 28.47,
+    "pista_hasta": 138.9,
+    "escena_desde": -0.4,
+    "escena_hasta": 110.03,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "remanso bajo la cuenta; termina el bloque al final de la escena",
+    "lufs_fragmento": -16.1
+   }
+  ],
+  "motivo": "Remanso: la cifra la dice la voz; la música no comenta.",
+  "estado": "presente",
+  "voz_lufs": -16.0,
+  "dur": 109.63
+ },
+ "s10": {
+  "piezas": [
+   {
+    "archivo": "s10-m2a.mp3",
+    "desde_s": -0.2667,
+    "dura_s": 115.67,
+    "mb": 1.85
+   },
+   {
+    "archivo": "s10-m2b.mp3",
+    "desde_s": 114.9,
+    "dura_s": 20.37,
+    "mb": 0.33
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep1-cierre_v1",
+    "pista_desde": 0.4,
+    "pista_hasta": 92.38,
+    "escena_desde": -0.4,
+    "escena_hasta": 91.58,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "la chacona cansada: el sistema sigue",
+    "lufs_fragmento": -15.4
+   },
+   {
+    "pista": "ep1-cierre_v1",
+    "pista_desde": 121.39,
+    "pista_hasta": 148.0,
+    "escena_desde": 89.08,
+    "escena_hasta": 115.69,
+    "estados": [
+     "bajo"
+    ],
+    "motivo": "con «Para ese año» se apaga y queda su último bloque, muy bajo (la pista termina de sonar con el negro)",
+    "lufs_fragmento": -17.2
+   },
+   {
+    "pista": "serie-mascotas_v1",
+    "pista_desde": 81.0,
+    "pista_hasta": 86.15,
+    "escena_desde": 115.39,
+    "escena_hasta": 120.54,
+    "estados": [
+     "presente",
+     "protagonista"
+    ],
+    "motivo": "el gato cruza en negro: el final del motivo de las mascotas (la grave), que se funde con la entrada del tema",
+    "lufs_fragmento": -17.6
+   },
+   {
+    "pista": "tema-provisional",
+    "pista_desde": 0.0,
+    "pista_hasta": 18.03,
+    "escena_desde": 117.24,
+    "escena_hasta": 135.27,
+    "estados": [
+     "presente",
+     "protagonista"
+    ],
+    "motivo": "el tema del canal (provisional) entra con el gato y la última pregunta; protagonista en la tarjeta final hasta el último cuadro",
+    "lufs_fragmento": -15.0
+   }
+  ],
+  "motivo": "El tema llega como respuesta, anclado por texto a «Falta saber…» y «Próximo episodio», y cubre la tarjeta hasta el final.",
+  "estado": "presente → bajo → mascotas protagonista (breve) → tema protagonista hasta el final",
+  "voz_lufs": -15.9,
+  "dur": 135.27
+ }
+}

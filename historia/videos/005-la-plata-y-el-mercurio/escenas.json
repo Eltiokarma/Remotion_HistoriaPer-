@@ -34,10 +34,6 @@
    "motivo": "la pregunta central, las citas textuales y la palabra del episodio se escriben mientras se dicen"
   },
   {
-   "regla": "estados-musica",
-   "motivo": "animatic: música provisional de la biblioteca del canal, continua (LECCIONES_ANIMATIC, 21)"
-  },
-  {
    "regla": "camara-con-motivo",
    "motivo": "deriva lenta del punto de fuga y del giro en los planos quietos del corcho, para que se sienta la profundidad: decisión de Gerson al aprobar la muestra 20 B (DIRECCION_EXPEDIENTE §19). Es lenta y no compite con la pieza que entra"
   }
@@ -2744,18 +2740,22 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s00-a5.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s00-m2.mp3",
+      "nivel": 1.0,
+      "desde_s": 17.2333,
+      "mezcla": "pista"
+     }
+    ]
    },
    "voz_respiros": [
     {
      "en": 17.53,
      "dura": 3.0
     }
-   ]
+   ],
+   "estado_musica": "ausente hasta la pregunta → presente (pedal, luego tensión) → sale antes del corte"
   },
   {
    "id": "s01",
@@ -5040,11 +5040,20 @@
     "derivaFase": 74.367
    },
    "audio": {
-    "musica": {
-     "archivo": "s01-a5.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s01-m2a.mp3",
+      "nivel": 1.0,
+      "desde_s": 3.1667,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s01-m2b.mp3",
+      "nivel": 1.0,
+      "desde_s": 58.7,
+      "mezcla": "pista"
+     }
+    ]
    },
    "voz_respiros": [
     {
@@ -5055,7 +5064,8 @@
      "en": 19.68,
      "dura": 4.0
     }
-   ]
+   ],
+   "estado_musica": "ausente al abrir → presente → pedal en la cita → presente → sale; mascotas presente en la cola"
   },
   {
    "id": "s02",
@@ -7624,11 +7634,14 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s02-a5.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s02-m2.mp3",
+      "nivel": 1.0,
+      "desde_s": 61.9667,
+      "mezcla": "pista"
+     }
+    ]
    },
    "voz_respiros": [
     {
@@ -7639,7 +7652,8 @@
      "en": 39.96,
      "dura": 1.5
     }
-   ]
+   ],
+   "estado_musica": "ausente → una nota en «premio» → ausente"
   },
   {
    "id": "s03",
@@ -10474,11 +10488,20 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s03-a5.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s03-m2a.mp3",
+      "nivel": 1.0,
+      "desde_s": 2.2333,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s03-m2b.mp3",
+      "nivel": 1.0,
+      "desde_s": 41.1333,
+      "mezcla": "pista"
+     }
+    ]
    },
    "voz_respiros": [
     {
@@ -10493,7 +10516,8 @@
      "en": 55.66,
      "dura": 14.0
     }
-   ]
+   ],
+   "estado_musica": "ausente → presente (tensión) → chacona → suspensión en el gato → presente → protagonista (14 s) → se apaga"
   },
   {
    "id": "s04",
@@ -13670,11 +13694,20 @@
     "derivaFase": 303.4
    },
    "audio": {
-    "musica": {
-     "archivo": "s04-a5.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s04-m2a.mp3",
+      "nivel": 1.0,
+      "desde_s": -0.1667,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s04-m2b.mp3",
+      "nivel": 1.0,
+      "desde_s": 55.2667,
+      "mezcla": "pista"
+     }
+    ]
    },
    "voz_respiros": [
     {
@@ -13693,7 +13726,8 @@
      "en": 58.6,
      "dura": 2.0
     }
-   ]
+   ],
+   "estado_musica": "presente (arpa) → ausente en la mita y la lámpara → bajo → presente → termina antes del corte"
   },
   {
    "id": "s05",
@@ -19433,11 +19467,26 @@
     "derivaFase": 397.933
    },
    "audio": {
-    "musica": {
-     "archivo": "s05-a5.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s05-m2a.mp3",
+      "nivel": 1.0,
+      "desde_s": 4.7,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s05-m2b.mp3",
+      "nivel": 1.0,
+      "desde_s": 83.9667,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s05-m2c.mp3",
+      "nivel": 1.0,
+      "desde_s": 133.3,
+      "mezcla": "pista"
+     }
+    ]
    },
    "voz_respiros": [
     {
@@ -19464,7 +19513,8 @@
      "en": 100.1,
      "dura": 3.0
     }
-   ]
+   ],
+   "estado_musica": "ausente → protagonista (chacona) → presente/protagonista en los respiros → se corta → presente (tensión) → bajo → pedal → ausente en la roca → pedal que pasa el corte"
   },
   {
    "id": "s06",
@@ -23472,11 +23522,20 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s06-a5.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15,
+    "musica": [
+     {
+      "archivo": "s06-m2a.mp3",
+      "nivel": 1.0,
+      "desde_s": 0.0,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s06-m2b.mp3",
+      "nivel": 1.0,
+      "desde_s": 102.1667,
+      "mezcla": "pista"
+     }
+    ],
     "silencio": {
      "desde_beat": "sil_desde",
      "hasta_beat": "sil_hasta"
@@ -23491,7 +23550,8 @@
      "en": 60.93,
      "dura": 5.0
     }
-   ]
+   ],
+   "estado_musica": "presente (tensión) → golpe → protagonista en el respiro → pico → silencio → ausente → bajo (arpa) → ausente"
   },
   {
    "id": "s07",
@@ -27601,18 +27661,22 @@
     "derivaFase": 709.433
    },
    "audio": {
-    "musica": {
-     "archivo": "s07-a5.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s07-m2.mp3",
+      "nivel": 1.0,
+      "desde_s": 19.7,
+      "mezcla": "pista"
+     }
+    ]
    },
    "voz_respiros": [
     {
      "en": 44.35,
      "dura": 3.0
     }
-   ]
+   ],
+   "estado_musica": "ausente → presente → protagonista → derrumbe (protagonista) → bajo → sale"
   },
   {
    "id": "s08",
@@ -33049,11 +33113,20 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s08-a5.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s08-m2a.mp3",
+      "nivel": 1.0,
+      "desde_s": 50.9,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s08-m2b.mp3",
+      "nivel": 1.0,
+      "desde_s": 111.8,
+      "mezcla": "pista"
+     }
+    ]
    },
    "voz_respiros": [
     {
@@ -33072,7 +33145,8 @@
      "en": 72.61,
      "dura": 1.5
     }
-   ]
+   ],
+   "estado_musica": "ausente → nota (respiro del gato) → ausente → nota en la cita → bajo en la cola, que pasa el corte"
   },
   {
    "id": "s09",
@@ -38126,18 +38200,22 @@
     "derivaFase": 925.3
    },
    "audio": {
-    "musica": {
-     "archivo": "s09-a5.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s09-m2.mp3",
+      "nivel": 1.0,
+      "desde_s": 0.0,
+      "mezcla": "pista"
+     }
+    ]
    },
    "voz_respiros": [
     {
      "en": 86.78,
      "dura": 2.0
     }
-   ]
+   ],
+   "estado_musica": "presente"
   },
   {
    "id": "s10",
@@ -44813,11 +44891,20 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s10-a5.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s10-m2a.mp3",
+      "nivel": 1.0,
+      "desde_s": -0.2667,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s10-m2b.mp3",
+      "nivel": 1.0,
+      "desde_s": 114.9,
+      "mezcla": "pista"
+     }
+    ]
    },
    "voz_respiros": [
     {
@@ -44832,7 +44919,8 @@
      "en": 108.79,
      "dura": 3.5
     }
-   ]
+   ],
+   "estado_musica": "presente → bajo → mascotas protagonista (breve) → tema protagonista hasta el final"
   }
  ]
 }

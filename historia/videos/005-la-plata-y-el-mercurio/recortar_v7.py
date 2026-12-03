@@ -88,8 +88,8 @@ TUPAC = {'tupac-e': 'tupac-amaru-de-pie', 'tupac-f': 'tupac-amaru-de-pie-alt-f',
 # tupac-b se descarta (mancha roja en la frente): su hoja queda en hojas/v7 solo como registro.
 
 # Regeneradas el 3 de diciembre (ver recursos_v7.md): un cuadro suelto reemplaza al de la hoja original.
-# (hoja, índice de 1) → imagen de un solo cuadro en hojas/v7. El busto se escala al ancho del pie del cuadro 01
-# (el corte del busto) y se registra igual que los demás; el medallón, al tamaño del medallón que reemplaza.
+# (hoja, índice de 1) → imagen de un solo cuadro en hojas/v7. El busto se escala al alto del cuadro 01 (de la
+# peluca al corte) y se registra igual que los demás; el medallón, al tamaño del medallón que reemplaza.
 REGEN = {
     ('felipe-iv', 2): 'felipe-iv-02-regen.png',
     ('castelldosrius', 4): 'castelldosrius-04-regen.png',
@@ -100,12 +100,12 @@ REGEN = {
 }
 
 
-def ancho_pie(solo):
-    """Ancho del 3 % inferior de la máscara: el corte del busto, que es igual en todos los cuadros de una hoja."""
-    ys, xs = np.where(solo)
-    h = ys.max() - ys.min() + 1
-    sel = ys > ys.max() - max(8, 0.03 * h)
-    return float(xs[sel].max() - xs[sel].min() + 1)
+def alto(solo):
+    """Alto de la máscara, de lo alto de la peluca al corte del busto: igual en todos los cuadros de una hoja
+    (las manos no pasan por encima de la cabeza). Escalar por el ancho del corte agrandaba la cabeza: el óvalo
+    del corte no sale igual en una imagen suelta."""
+    ys = np.where(solo.any(1))[0]
+    return float(ys.max() - ys.min() + 1)
 
 
 def regenera(clave, piezas, modo):
@@ -116,7 +116,7 @@ def regenera(clave, piezas, modo):
         (b, caja, solo), = componentes(HOJAS / archivo, 1, 1)[0]
         im = Image.fromarray(b)
         if modo == 'busto':
-            e = ancho_pie(piezas[0][2]) / ancho_pie(solo)
+            e = alto(piezas[0][2]) / alto(solo)
         else:   # medallón: el disco nuevo mide lo mismo que el viejo
             vieja = piezas[i - 1][0]
             e = max(vieja.shape[:2]) / max(b.shape[:2])

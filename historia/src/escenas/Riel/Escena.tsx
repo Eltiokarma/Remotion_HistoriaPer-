@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { AbsoluteFill, Img, staticFile, useCurrentFrame } from 'remotion';
 import type { z } from 'zod';
 import { Sfx } from '../../components/audio/Sfx';
-import { Acta, SelloTinta } from '../../components/expediente/Acta';
+import { Acta, SelloCae } from '../../components/expediente/Acta';
 import { BANDOS, MarcoBando } from '../../components/expediente/Bandos';
 import { camara3D, Capa, enVista, LuzTablero, Mundo3D, vaYVuelve, vistaDe, type Camara } from '../../components/expediente/Camara3D';
 import { Hilo, Pieza, TINTA } from '../../components/expediente/Corcho';
@@ -21,6 +21,7 @@ import { FueraDeMarco, salida, Utileria } from '../../components/expediente/Util
 import { clamp, mix, tramo } from '../../direction/anim';
 import type { EscenaProps } from '../../esquema';
 import { fuente } from '../../estilo/fuentes';
+import { ConCifras } from '../../components/texto/Cifras';
 import { Mesa } from '../Mesa/Escena';
 import type { esquema } from './esquema';
 
@@ -28,11 +29,17 @@ type P = z.infer<typeof esquema>;
 type Pz = P['piezas'][number];
 
 const PAPEL = '#f1eadb';
-const OCRE_OSCURO = '#6b5332';
+/** La letra chica sobre papel (fuentes, `sub`): ocre más oscuro que el de antes (`#6b5332`, 6,0:1) para que se lea en el cuadro (§24.2: 8,8:1). */
+const OCRE_OSCURO = '#4f3c22';
+/** Nivel 3 (§22.5, §24.2): nada con texto baja de 26 px del mundo; la letra chica va en Plex Mono SemiBold. */
+const NIVEL3 = 26;
+const subDe = (tam: number, k: number) => Math.max(NIVEL3, tam * k);
 /** Marco de papel de una ventana (px del mundo): lados y arriba, y abajo (donde va el pie). El constructor usa los mismos. */
 export const MARCO_VENTANA = { lado: 14, pie: 46 };
 const lineas = (x?: string | string[]): string[] => (x === undefined ? [] : Array.isArray(x) ? x : [x]);
 const altoFoto = (ancho: number, aspecto = 0.8) => (ancho * 0.88) / aspecto + ancho * 0.26;
+/** Alto de la franja que una ficha guarda abajo para su sello (px del mundo; `riel_compone.franja_sello` usa lo mismo). */
+const franjaSello = (ancho: number) => ancho * 0.62 * 0.5 + ancho * 0.06;
 
 /** La cámara de la escena: las tomas, la inclinación de los viajes por el riel y la deriva lenta de los planos quietos (§19). */
 const camaraEn = (t: number, p: P): Camara => {
@@ -54,9 +61,9 @@ const camaraEn = (t: number, p: P): Camara => {
 const Cabecera: React.FC<{ bando: Pz['bando']; segun?: string; tam: number }> = ({ bando, segun, tam }) => {
   if (!bando && !segun) return null;
   const b = bando && bando !== 'doble' ? BANDOS[bando === 'acusado' ? 'investigado' : bando] : null;
-  const rayado = bando === 'acusado' ? `repeating-linear-gradient(135deg, ${BANDOS.investigado.color} 0px, ${BANDOS.investigado.color} 9px, #a2543e 9px, #a2543e 14px)` : undefined;
+  // ACUSADO: la raya va solo en el marco de la foto; bajo la letra, almagre liso (§24.5: la raya vibraba bajo la palabra)
   return (
-    <div style={{ background: rayado ?? (b ? b.color : '#8a7a62'), color: '#f6f0e2', fontFamily: fuente.maquina, fontSize: tam * 0.6, lineHeight: 1.15, letterSpacing: '0.1em', padding: `${tam * 0.2}px ${tam * 0.45}px ${tam * 0.14}px`,
+    <div style={{ background: b ? b.color : '#5e4f3c', color: '#f6f0e2', fontFamily: fuente.maquina, fontSize: tam * 0.6, lineHeight: 1.15, letterSpacing: '0.1em', padding: `${tam * 0.2}px ${tam * 0.45}px ${tam * 0.14}px`,
       borderRadius: b?.forma === 'redonda' ? `${tam * 0.4}px ${tam * 0.4}px 0 0` : 0, clipPath: b?.forma === 'cortada' ? `polygon(${tam * 0.5}px 0, 100% 0, 100% 100%, 0 100%, 0 ${tam * 0.5}px)` : undefined }}>
       {bando === 'acusado' ? 'ACUSADO' : b ? b.palabra : 'SIN BANDO'}{segun ? ` · ${segun}` : ''}
     </div>
@@ -82,7 +89,7 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
       <div style={{ position: 'absolute', left: p.x, top: p.y, transform: `translate(-50%, -50%) rotate(${p.rot}deg) scale(${mix(1.18, 1, k)})`, opacity: clamp(k * 3) * op, background: PAPEL, color: TINTA, filter: filtroAtenua(kAten),
         padding: `${p.tam * 0.32}px ${p.tam * 0.6}px ${p.tam * 0.26}px`, borderLeft: `${Math.max(4, p.tam * 0.2)}px solid ${p.filete ?? TINTA}`, boxShadow: sombraCaja(3, p.tam / 26), whiteSpace: 'nowrap' }}>
         {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam, lineHeight: 1.14, letterSpacing: '0.03em' }}>{l}</div>)}
-        {p.sub ? <div style={{ fontFamily: fuente.mono, fontSize: p.tam * 0.62, lineHeight: 1.2, color: OCRE_OSCURO, marginTop: p.tam * 0.1 }}>{p.sub}</div> : null}
+        {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 0.62), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: '0.02em', marginTop: p.tam * 0.1 }}>{p.sub}</div> : null}
       </div>
     );
   }
@@ -110,10 +117,6 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
           {p.utileria ? <Utileria t={t} en={p.utileria.en} paso={0.22} padre={p.ancho} piezas={p.utileria.piezas} /> : null}
           {(p.pegados ?? []).map((g, i) => { const k = tramo(t, g.en, 0.2, 'tenso'); return k <= 0 ? null : (
             <Img key={i} src={staticFile(g.src)} style={{ position: 'absolute', left: g.x * p.ancho, top: g.y * p.ancho, width: g.ancho * p.ancho, transform: `translate(-50%, -50%) rotate(${g.rot}deg) scale(${mix(1.4, 1, k)})`, opacity: clamp(k * 3), filter: sombraSilueta(3) }} />); })}
-          {p.sello && t >= p.sello.en ? (
-            <div style={{ position: 'absolute', left: '50%', top: '58%', transform: `translate(-50%, -50%) rotate(-9deg) scale(${mix(1.6, 1, tramo(t, p.sello.en, 0.16, 'tenso'))})` }}>
-              <SelloTinta id={`sello-${p.id}`} texto={p.sello.texto} tono={p.sello.tono} ancho={p.ancho * 0.92} semilla={p.id.length * 7} />
-            </div>) : null}
         </FotoExpediente>
         {p.segun ? <div style={{ position: 'absolute', left: '50%', bottom: -p.ancho * 0.1, transform: 'translateX(-50%) rotate(-1.5deg)', background: PAPEL, color: TINTA, fontFamily: fuente.maquina, fontSize: Math.max(17, p.ancho * 0.085), letterSpacing: '0.08em', padding: '4px 10px 2px', whiteSpace: 'nowrap', boxShadow: `inset 0 0 0 1px ${TINTA}55, ${sombraCaja(2)}` }}>{p.segun}</div> : null}
       </MarcoBando>
@@ -123,14 +126,12 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
       <div style={{ width: p.ancho }}>
         <Cabecera bando={p.bando} segun={p.segun} tam={p.tam} />
         <div style={{ background: PAPEL, color: TINTA, padding: `${p.tam * 0.4}px ${p.tam * 0.5}px ${p.tam * 0.34}px`, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.14)', borderLeft: p.filete ? `${p.tam * 0.24}px solid ${p.filete}` : undefined }}>
-          {p.titulo ? <div style={{ fontFamily: fuente.imprenta, fontSize: p.tam * 1.12, lineHeight: 1.04, letterSpacing: '0.03em' }}>{p.titulo}</div> : null}
+          {p.titulo ? <div style={{ fontFamily: fuente.imprenta, fontSize: p.tam * 1.12, lineHeight: 1.04, letterSpacing: '0.03em' }}><ConCifras texto={p.titulo} /></div> : null}
           {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam * 0.78, lineHeight: 1.2, marginTop: i === 0 && p.titulo ? p.tam * 0.2 : 0 }}>{l}</div>)}
-          {p.sub ? <div style={{ fontFamily: fuente.mono, fontSize: p.tam * 0.56, lineHeight: 1.2, color: OCRE_OSCURO, marginTop: p.tam * 0.16 }}>{p.sub}</div> : null}
+          {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 0.56), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: '0.02em', marginTop: p.tam * 0.16 }}>{p.sub}</div> : null}
         </div>
-        {p.sello && t >= p.sello.en ? (
-          <div style={{ position: 'absolute', right: -p.ancho * 0.08, bottom: -p.ancho * 0.1, transform: `rotate(-8deg) scale(${mix(1.6, 1, tramo(t, p.sello.en, 0.16, 'tenso'))})`, transformOrigin: '70% 70%' }}>
-            <SelloTinta id={`sello-${p.id}`} texto={p.sello.texto} tono={p.sello.tono} ancho={p.ancho * 0.62} semilla={p.id.length * 7} />
-          </div>) : null}
+        {/* con sello, la ficha guarda abajo su franja (la reserva el constructor, `riel_compone.franja_sello`): el sello no tapa el texto */}
+        {p.sello ? <div style={{ height: franjaSello(p.ancho), background: PAPEL, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.14)' }} /> : null}
       </div>
     );
   } else if (p.tipo === 'imagen') {
@@ -162,7 +163,23 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
   if (kAtras > 0.01) fl.push(`blur(${(1.4 * kAtras).toFixed(2)}px) brightness(${(1 - 0.12 * kAtras).toFixed(3)})`);
   const fa = filtroAtenua(kAten, kAtras <= 0.01);
   if (fa) fl.push(fa);
+  // el sello va en una capa hermana, fuera de los filtros de la pieza: el veredicto no se atenúa con ella (§24.1); como
+  // mucho baja a brightness(.9). Cae en la franja del pie (no sobre la cara), por encima de la utilería y los pegados.
+  const sello = p.sello && (p.tipo === 'foto' || p.tipo === 'ficha') ? p.sello : undefined;
+  const altoCuerpo = p.tipo === 'foto' ? (p.ancho * 0.88) / (p.aspecto ?? 0.8) + p.ancho * (p.pie ? 0.26 : 0.2) : alto;
+  const anchoSello = p.ancho * (p.selloAncho ?? (p.tipo === 'foto' ? 0.92 : 0.62));
+  const capaSello = sello ? (
+    <div style={{ opacity: op, filter: kAten > 0.01 ? `brightness(${mix(1, 0.9, kAten).toFixed(3)})` : undefined }}>
+      <Pieza x={p.x} y={p.y} ancho={p.ancho} rot={p.rot} cae={cae} t={t} style={{ filter: undefined }}>
+        <div style={{ position: 'relative', width: p.ancho, height: altoCuerpo }}>
+          <SelloCae t={t} en={sello.en} centrado soporte="papel" texto={sello.texto} clase={sello.clase} tono={sello.tono} id={`sello-${p.id}`} semilla={p.id.length * 7} ancho={anchoSello}
+            {...(p.tipo === 'foto' ? { x: '50%', y: '82%', rot: -6 } : { x: p.ancho - anchoSello / 2 - p.ancho * 0.04, y: altoCuerpo - franjaSello(p.ancho) / 2 - p.ancho * 0.01, rot: -3 })} />
+        </div>
+      </Pieza>
+    </div>
+  ) : null;
   return (
+    <>
     <div style={{ opacity: op * (1 - 0.2 * kAtras), filter: fl.length ? fl.join(' ') : undefined }}>
       {p.equis ? <div style={{ position: 'absolute', left: p.x - p.ancho / 2, top: p.y - alto / 2, width: 0, height: 0, zIndex: 5, transform: `rotate(${p.rot}deg)`, transformOrigin: `${p.ancho / 2}px ${alto / 2}px` }}>
         <Equis t={t} en={p.equis.en} quita={p.equis.quita} w={p.ancho} h={alto} semilla={p.id.length * 13 + 5} /></div> : null}
@@ -171,6 +188,8 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
         {cuerpo}
       </Pieza>
     </div>
+    {capaSello}
+    </>
   );
 };
 
