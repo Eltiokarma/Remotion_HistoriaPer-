@@ -455,7 +455,7 @@
   ]
  },
  "s06": {
-  "duracion": 119.73,
+  "duracion": 163.09,
   "frases": [
    {
     "desde": 0.3,
@@ -524,17 +524,52 @@
    },
    {
     "desde": 95.48,
-    "hasta": 105.48,
-    "texto": "Desde Panamá, Ulloa le escribió una última carta al propio Amat, y en ella le enumeró los delitos que Amat, como virrey, había dejado sin castigo."
+    "hasta": 102.78,
+    "texto": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa."
    },
    {
-    "desde": 105.98,
-    "hasta": 114.05,
-    "texto": "En venganza, Amat metió preso a Juan de Alasta, el fiador de Ulloa: el que respondía por él con sus bienes."
+    "desde": 103.58,
+    "hasta": 108.2,
+    "texto": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta."
    },
    {
-    "desde": 114.65,
-    "hasta": 117.73,
+    "desde": 108.6,
+    "hasta": 114.75,
+    "texto": "La carta no iba dirigida a un juez ni al rey: iba dirigida al propio Amat."
+   },
+   {
+    "desde": 115.25,
+    "hasta": 121.02,
+    "texto": "En ella le enumeraba los delitos que Amat, siendo virrey, había dejado pasar sin castigo."
+   },
+   {
+    "desde": 122.22,
+    "hasta": 127.99,
+    "texto": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid."
+   },
+   {
+    "desde": 128.39,
+    "hasta": 136.47,
+    "texto": "Junto con la copia, Amat subrayaba «la mala conducta de Ulloa» y pedía que un hecho así no quedara sin castigo."
+   },
+   {
+    "desde": 136.97,
+    "hasta": 143.12,
+    "texto": "Así, el virrey al que Ulloa acusaba de dejar delitos sin castigo pedía castigo para Ulloa."
+   },
+   {
+    "desde": 144.32,
+    "hasta": 151.25,
+    "texto": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta."
+   },
+   {
+    "desde": 151.65,
+    "hasta": 157.42,
+    "texto": "Alasta era también el fiador de Ulloa: el que respondía por él con sus bienes."
+   },
+   {
+    "desde": 158.02,
+    "hasta": 161.09,
     "texto": "En la cárcel, Alasta mostró señales de locura."
    }
   ]
@@ -710,7 +745,7 @@
   ]
  },
  "s09": {
-  "duracion": 81.8,
+  "duracion": 120.69,
   "frases": [
    {
     "desde": 0.3,
@@ -724,43 +759,78 @@
    },
    {
     "desde": 14.59,
-    "hasta": 22.28,
-    "texto": "Después compara esa suma con lo que gastaba el virreinato y con el tamaño de toda su economía, el PBI."
+    "hasta": 19.59,
+    "texto": "Y advierte que su cálculo es provisional y conservador: hecho por lo bajo."
    },
    {
-    "desde": 23.08,
-    "hasta": 27.32,
-    "texto": "Para la colonia, estima el PBI a partir de la plata."
+    "desde": 21.09,
+    "hasta": 26.48,
+    "texto": "Tomemos una sola década: la de mil setecientos cincuenta, cuando Ulloa llegó a Huancavelica."
    },
    {
-    "desde": 27.72,
-    "hasta": 31.95,
-    "texto": "Y advierte que su cálculo del costo es provisional y conservador."
+    "desde": 26.98,
+    "hasta": 32.75,
+    "texto": "En esa década, lo desviado sumó, en promedio, unos dos millones de pesos al año."
    },
    {
-    "desde": 33.45,
-    "hasta": 43.06,
-    "texto": "En los años de este episodio, según la década, la corrupción costó el equivalente a entre tres y seis de cada diez pesos del gasto."
-   },
-   {
-    "desde": 45.06,
-    "hasta": 50.45,
-    "texto": "En la mayoría de esas décadas eran unos dos millones de pesos al año."
-   },
-   {
-    "desde": 50.95,
-    "hasta": 58.25,
+    "desde": 33.35,
+    "hasta": 40.65,
     "texto": "Por cuenta nuestra, eso alcanzaba para el sueldo de un año de diez mil trabajadores libres de la mina."
    },
    {
-    "desde": 59.75,
-    "hasta": 66.68,
-    "texto": "Frente a toda la economía, la proporción era mucho menor: entre dos y cinco de cada cien pesos."
+    "desde": 42.15,
+    "hasta": 44.08,
+    "texto": "¿Eso es mucho o poco?"
    },
    {
-    "desde": 67.88,
-    "hasta": 79.8,
-    "texto": "Entonces, según la cuenta de Quiroz, en los años en que Ulloa denunciaba el abuso, ese abuso costaba el equivalente a más de la mitad de lo que gastaba el virreinato."
+    "desde": 44.58,
+    "hasta": 49.58,
+    "texto": "Depende de contra qué se mida, y Quiroz lo mide contra dos cosas."
+   },
+   {
+    "desde": 50.58,
+    "hasta": 56.73,
+    "texto": "La primera es el gasto: todo lo que gastaba en un año el gobierno del virreinato."
+   },
+   {
+    "desde": 57.13,
+    "hasta": 60.98,
+    "texto": "Eran unos tres millones y medio de pesos al año."
+   },
+   {
+    "desde": 61.58,
+    "hasta": 69.27,
+    "texto": "Es decir: por cada diez pesos que gastaba el gobierno, lo desviado equivalía a casi seis, aparte de esos diez."
+   },
+   {
+    "desde": 71.27,
+    "hasta": 77.81,
+    "texto": "La segunda es mucho más grande: el PBI, todo lo que producía el virreinato en un año."
+   },
+   {
+    "desde": 78.21,
+    "hasta": 85.9,
+    "texto": "Quiroz lo estima a partir de la plata que salía de las minas: unos cuarenta y ocho millones de pesos."
+   },
+   {
+    "desde": 86.5,
+    "hasta": 91.88,
+    "texto": "Contra esa medida, los mismos dos millones equivalían a cuatro de cada cien pesos."
+   },
+   {
+    "desde": 93.38,
+    "hasta": 101.08,
+    "texto": "No son dos resultados que se contradicen: son los mismos dos millones, medidos contra dos cosas de tamaño muy distinto."
+   },
+   {
+    "desde": 103.08,
+    "hasta": 108.08,
+    "texto": "Las otras décadas del episodio se calculan igual, con las mismas dos medidas."
+   },
+   {
+    "desde": 109.08,
+    "hasta": 118.69,
+    "texto": "Entonces, según la cuenta de Quiroz, mientras Ulloa denunciaba el abuso, lo desviado en todo el virreinato equivalía a más de la mitad del gasto."
    }
   ]
  },
