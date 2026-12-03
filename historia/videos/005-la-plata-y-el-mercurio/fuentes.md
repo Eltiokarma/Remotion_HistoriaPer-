@@ -730,3 +730,28 @@ Lo nuevo de `guion-v5.md` frente a la v4 (notas 30, 33, 39, 40, 41, 42 y 44, y l
 ### Voz de la v5
 
 Seis tomas nuevas, generadas el 3 de diciembre de 2026 con ElevenLabs (plan Creator, voz «Joder Jolines», `sku3dGbfu1taqEDqvHsQ`, `eleven_v4`, estabilidad 0,65 y similitud 0,8; una toma por escena con `scripts/narracion.py`): `voz/s01.mp3`, `s02`, `s03`, `s06` (dos tramos, por el corte del silencio), `s09` y `s10`. Unos 6400 caracteres en total, con las tomas descartadas. Las otras cinco (`s00`, `s04`, `s05`, `s07` y `s08`) son las del A4. El detalle y el cotejo palabra por palabra, en `tomas_v5.md`.
+
+## Recursos de la v5 y del animatic A5
+
+Procedencia de las imágenes nuevas, pasada desde `recursos_v5.md` (ahí están las medidas, los avisos y lo descartado). En el A5 las monedas de la mula del reparto van de plata (dibujadas por programa), no con los recortes de oro; el mapa no lleva fronteras y solo rotula Lima y Huancavelica.
+
+### Recursos de la v5 (3 de diciembre de 2026)
+
+**Modelo:** `gpt_image_2_6` vía Higgsfield, calidad `high`, `2k` (2 créditos) y `4k` (3,25). **Créditos:** 107,25 por diferencia de saldos (43 generaciones, 4 descartadas; tope 160). **Licencia:** términos de Higgsfield para las salidas de `gpt_image_2_6` en el plan Plus de la cuenta del canal [VERIFICAR antes de publicar], como el resto del expediente. **Procedencia:** generadas por nosotros a partir de texto y de nuestras propias hojas; tres medallones son redibujos de retratos de dominio público (abajo); el mapa calca la costa de Natural Earth (dominio público). Piezas cortadas con `recortar_v5.py`. Imágenes fuera de git, en R2.
+
+| Archivo | Nota A4 | Job | Cómo se hizo | Procedencia, licencia y revisión |
+|---|---|---|---|---|
+| `H5/mapas/mapa-virreinato-peru.jpg` | 1 | `e60e537b-c88b-4072-88b1-3045768f92be` | Imagen a imagen sobre una base nuestra | Base: costa de Natural Earth 1:50m vía el paquete `world-atlas`, dominio público. Coincidencia con la costa real 0,965. Sin texto ni fronteras |
+| `RET/medallon-felipe-iv.png` | 9 | `f3b78e20-0d40-4009-b92c-fd425709941e` | Redibujo de retrato | Diego Velázquez, «Felipe IV en Fraga», 1644, Frick Collection. Wikimedia Commons, «File:Philip IV of Spain - Velázquez 1644.jpg», dominio público |
+| `RET/medallon-felipe-v.png` | 7, 9 | `58856302-0b83-494a-ba3d-1e0f5d61c57b` | Redibujo de retrato | Jean Ranc, «Felipe V», 1723, Museo del Prado. Wikimedia Commons, «File:Felipe V de España.jpg», dominio público |
+| `RET/medallon-tupac-amaru.png` | 34 | `65409818-63eb-4479-8759-565ecdc87f17` | Redibujo de acuarela | Anónimo, acuarela de c. 1784–1806, póstuma. Wikimedia Commons, «File:Acuarela de Túpac Amaru II crop.jpg», dominio público. En pantalla: RECREACIÓN, «sin retrato de época» |
+| `H5/medallon-silueta-*.png` (6) | 20, 23, 31, 36 | `78f81a29-f723-4716-9e23-f36147f1a7ac` | Texto a imagen con nuestra hoja de siluetas | Siluetas sin rostro. sin cotejo de detalle |
+| `EXP/mascotas/gato/gato-thug-*.png` (3) | 16 | `f06d92d3-…` · `2edc8bd9-…` · `582b7c06-…` | Texto a imagen con la hoja del gato | Mascota del canal |
+| `EXP/mascotas/{cuervo,gato}/ciclos/*.png` (76) | 2, 4, 8, 11, 29, 38 | `9063ed14-…` · `a4cc5953-…` · `fa71c198-…` · `bc4c68f1-…` · `1ac4154b-…` · `eea0d7bb-…` · `a2f66476-…` · `1f519a3c-…` | Texto a imagen con las hojas de las mascotas; espejos por programación | Mascotas del canal |
+| `EXP/recortes/contrabando-*.png`, `corona-real.png`, `bolsa-monedas-cargo.png`, `nombramiento-sello.png`, `silla-cargo.png`, `guerra-europa.png`, `barras-plata-*`, `barra-plata-suelta-*`, `monedas-oro-*`, `moneda-oro-*` | 12, 14, 17, 19, 35 | `25a41f7d-…` · `96feba9f-…` · `1c493f38-…` · `eb35bf6c-…` | Texto a imagen con nuestra hoja de recortes | sin cotejo de detalle |
+| `H5/capas/**` | 15, 19, 29, 43, 45 | ver tabla de arriba | Texto a imagen; repetibles y versiones de noche por programación | sin cotejo de detalle |
+| `EXP/barcos/lancha-fardos-remada-*.png`, `EXP/escenarios/reparto/mula-ciclo-*.png`, `EXP/escenarios/mineria/{mineral-molido, gota-mercurio, pella-amalgama, amalgama-en-cuenco, pina-esponjosa}.png` | 15, 19, 26, 29, 35 | `29343541-…` · `0c761d74-…` · `0862b8d2-…` | Texto a imagen | sin cotejo de detalle |
+| `H5/locaciones/recorrido-mina-almacen.jpg` | 24 | `6d2d2059-…` · `fe401292-…` · `b35f82e2-…` | Tres paneles empalmados por programación | sin cotejo de detalle |
+| `H5/locaciones/juicio-residencia.jpg`, `H5/fig-acreedores-lima.png` | 23, 37 | `ef488b8d-…` · `5775b324-…` | Texto a imagen | Figuras genéricas, no personas reales. sin cotejo de detalle |
+
+Los ids completos de cada job están en la tabla principal de este archivo.

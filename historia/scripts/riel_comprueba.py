@@ -103,7 +103,10 @@ def comprobar(S, props, EP, caja, alto_img=None):
                     (err if dura < MIN_ROTULO - 0.05 else av).append(f"{S.s}/{v['id']}: «{tx[:44]}» está {dura:.1f} s en pantalla y leerlo pide {lee:.1f} s")
             elif c["tipo"] == "imagen" and c.get("src") and alto_img:
                 w = c.get("w", 400) * c.get("escala", 1)
-                h = c.get("h") or alto_img(c["src"], w)
+                try:
+                    h = c.get("h") or alto_img(c["src"], w)
+                except OSError:          # una ruta relativa al video (lugares del A3): no se mide
+                    continue
                 if c.get("mueve"):
                     continue
                 bx = (c.get("x", 960) - w / 2, c.get("y", 540) - h / 2, c.get("x", 960) + w / 2, c.get("y", 540) + h / 2)

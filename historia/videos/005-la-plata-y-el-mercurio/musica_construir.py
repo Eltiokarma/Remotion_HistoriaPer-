@@ -85,6 +85,6 @@ for s, fuentes in PLAN.items():
                f"[{k}]silenceremove=start_periods=1:start_threshold=-45dB,volume={tema['db']}dB,atrim=0:{resto:.2f},"
                f"afade=t=out:st={resto - 2.5:.2f}:d=2.5[tema];[base][tema]acrossfade=d=3:c1=tri:c2=tri,alimiter=limit=0.95")
         L = L_tema
-    out = PUB / "005-la-plata-y-el-mercurio" / "musica" / f"{s}-a4.mp3"
+    out = PUB / "005-la-plata-y-el-mercurio" / "musica" / f"{s}-a5.mp3"
     subprocess.run(["ffmpeg", "-v", "error", "-y", *args, "-filter_complex", fc, "-b:a", "128k", str(out)], check=True)
     print(s, f"{L:.1f} s", out.name, f"{out.stat().st_size / 1e6:.1f} MB")

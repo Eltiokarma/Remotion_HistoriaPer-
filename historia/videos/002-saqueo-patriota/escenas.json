@@ -1976,7 +1976,7 @@
      {
       "id": "EP1/PEZUELA",
       "tipo": "foto",
-      "x": 1010,
+      "x": 510,
       "y": 640,
       "ancho": 210,
       "en": -1,
@@ -2004,7 +2004,7 @@
      {
       "id": "EP1/CITA_PEZ",
       "tipo": "tira",
-      "x": 510,
+      "x": 10,
       "y": 640,
       "ancho": 520,
       "en": -1,
@@ -2023,10 +2023,126 @@
       ]
      },
      {
+      "id": "EP1/COMERC10",
+      "tipo": "ficha",
+      "x": 1210,
+      "y": 600,
+      "ancho": 380,
+      "en": -1,
+      "titulo": "LIMA, 1818 · UNA CARTA",
+      "texto": "UNOS COMERCIANTES",
+      "sub": "Q, P. 121, N. 150",
+      "tam": 27,
+      "rot": 1.5,
+      "alto": 134,
+      "apaga": [
+       [
+        0,
+        52.21
+       ]
+      ]
+     },
+     {
+      "id": "EP1/BOLSA300",
+      "tipo": "recorte",
+      "x": 900,
+      "y": 820,
+      "ancho": 160,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png",
+      "z": 120,
+      "rot": -6,
+      "desde": [
+       240,
+       -60
+      ],
+      "apaga": [
+       [
+        0,
+        52.21
+       ]
+      ]
+     },
+     {
+      "id": "EP1/T300",
+      "tipo": "ficha",
+      "x": 1230,
+      "y": 870,
+      "ancho": 400,
+      "en": -1,
+      "titulo": "300 000 PESOS",
+      "texto": "A CAMBIO: AZÚCAR Y TABACO SIN IMPUESTOS, EN LOS BARCOS DE UNA EXPEDICIÓN MILITAR",
+      "sub": "SEGÚN UNA CARTA DE 1818 · Q, P. 121, N. 150",
+      "tam": 26,
+      "filete": "#b3261e",
+      "rot": -1,
+      "alto": 148,
+      "apaga": [
+       [
+        0,
+        52.21
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CASTELL10",
+      "tipo": "foto",
+      "x": 820,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
+      "pie": "CASTELLDOSRIUS",
+      "bando": "investigado",
+      "rot": -2,
+      "apaga": [
+       [
+        0,
+        52.21
+       ]
+      ]
+     },
+     {
+      "id": "EP1/AMAT10",
+      "tipo": "foto",
+      "x": 1010,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
+      "pie": "AMAT",
+      "bando": "investigado",
+      "rot": 1.5,
+      "apaga": [
+       [
+        0,
+        52.21
+       ]
+      ]
+     },
+     {
+      "id": "EP1/TRES10",
+      "tipo": "tira",
+      "x": 915,
+      "y": 1540,
+      "ancho": 520,
+      "en": -1,
+      "texto": "LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON",
+      "sub": "DE LOS QUE QUIROZ COMPARA · P. 123",
+      "tam": 25,
+      "filete": "#7B2D18",
+      "apaga": [
+       [
+        0,
+        52.21
+       ]
+      ]
+     },
+     {
       "id": "EP1/LASERNA",
       "tipo": "foto",
-      "x": 1050,
-      "y": 1000,
+      "x": 550,
+      "y": 1010,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-serna.png",
@@ -2042,9 +2158,9 @@
      {
       "id": "EP1/GOLPE",
       "tipo": "tira",
-      "x": 550,
-      "y": 1040,
-      "ancho": 600,
+      "x": 990,
+      "y": 1060,
+      "ancho": 560,
       "en": -1,
       "texto": [
        "«QUIZÁS FUERA EL PRIMER GOLPE",
@@ -2060,15 +2176,36 @@
       ]
      },
      {
-      "id": "EP1/CREDITO",
+      "id": "EP1/CAUSA",
       "tipo": "tira",
-      "x": 420,
-      "y": 850,
+      "x": -130,
+      "y": 820,
       "ancho": 600,
       "en": -1,
-      "texto": "CRÉDITO PÚBLICO = PRÉSTAMOS CON INTERÉS AL TESORO",
-      "sub": "DESDE 1777 · Q, P. 115; P. 119",
+      "texto": [
+       "LOS GASTOS MILITARES VACÍAN EL TESORO",
+       "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"
+      ],
+      "sub": "Q, P. 115; P. 119; P. 129",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        52.21
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CREDITO",
+      "tipo": "tira",
+      "x": -130,
+      "y": 1040,
+      "ancho": 600,
+      "en": -1,
+      "texto": "PRÉSTAMOS CON INTERÉS AL TESORO · DESDE 1777",
+      "sub": "Q, P. 115; P. 119",
       "tam": 26,
+      "filete": "#b3261e",
       "apaga": [
        [
         0,
@@ -2079,8 +2216,8 @@
      {
       "id": "EP1/PAGARE",
       "tipo": "recorte",
-      "x": 320,
-      "y": 1230,
+      "x": -210,
+      "y": 1290,
       "ancho": 240,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/pagare.png",
@@ -2096,8 +2233,8 @@
      {
       "id": "EP1/OFICIAL",
       "tipo": "recorte",
-      "x": 730,
-      "y": 1400,
+      "x": 230,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-oficial-colonial.png",
@@ -2113,8 +2250,8 @@
      {
       "id": "EP1/CAUDILLO",
       "tipo": "recorte",
-      "x": 990,
-      "y": 1400,
+      "x": 490,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-caudillo.png",
@@ -2130,8 +2267,8 @@
      {
       "id": "EP1/HEREDAN",
       "tipo": "tira",
-      "x": 860,
-      "y": 1690,
+      "x": 360,
+      "y": 1710,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -2150,7 +2287,7 @@
      {
       "id": "EP1/V_LONDRES",
       "tipo": "ventana",
-      "x": 2240,
+      "x": 2220,
       "y": 900,
       "ancho": 640,
       "en": -1,
@@ -2189,7 +2326,7 @@
      {
       "id": "EP1/BONO",
       "tipo": "recorte",
-      "x": 1480,
+      "x": 1670,
       "y": 690,
       "ancho": 260,
       "en": -1,
@@ -2204,10 +2341,27 @@
       ]
      },
      {
+      "id": "EP1/DOSVECES",
+      "tipo": "tira",
+      "x": 1670,
+      "y": 920,
+      "ancho": 380,
+      "en": -1,
+      "texto": "DOS PRÉSTAMOS EN LONDRES",
+      "sub": "1822 Y ENERO DE 1825 · Q, PP. 138-139",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        52.21
+       ]
+      ]
+     },
+     {
       "id": "EP1/HERENCIA",
       "tipo": "tira",
-      "x": 1460,
-      "y": 920,
+      "x": 1670,
+      "y": 1140,
       "ancho": 380,
       "en": -1,
       "texto": [
@@ -2228,7 +2382,7 @@
      {
       "id": "EP1/V_PLAYA2",
       "tipo": "ventana",
-      "x": 1745,
+      "x": 1645,
       "y": 1500,
       "ancho": 640,
       "en": -1,
@@ -2597,11 +2751,26 @@
     "flechas": [
      {
       "de": [
-       1033,
-       843
+       1004,
+       612
       ],
       "a": [
-       1030,
+       652,
+       632
+      ],
+      "tipo": "dinero",
+      "texto": "SEGÚN UNA CARTA DE 1818",
+      "en": -1,
+      "lado": 1,
+      "foco": []
+     },
+     {
+      "de": [
+       533,
+       853
+      ],
+      "a": [
+       530,
        822
       ],
       "tipo": "cargo",
@@ -2642,7 +2811,72 @@
         "pose": "chistera-moneda",
         "alto": 220
        }
-      ]
+      ],
+      "ciclos": {
+       "camina": {
+        "cuadros": [
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6",
+         "ciclos/camina-der-7",
+         "ciclos/camina-der-8"
+        ],
+        "cps": 9
+       },
+       "asoma": {
+        "cuadros": [
+         "ciclos/asoma-der-1",
+         "ciclos/asoma-der-2",
+         "ciclos/asoma-der-3",
+         "ciclos/asoma-der-4"
+        ],
+        "cps": 3.2
+       },
+       "sentado": {
+        "cuadros": [
+         "ciclos/sentado-1",
+         "ciclos/sentado-2",
+         "ciclos/sentado-3",
+         "ciclos/sentado-4"
+        ],
+        "cps": 1.1,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
+       }
+      },
+      "medidas": {
+       "ciclos/camina-der-1": 1.03,
+       "ciclos/camina-der-2": 1.03,
+       "ciclos/camina-der-3": 1.03,
+       "ciclos/camina-der-4": 1.03,
+       "ciclos/camina-der-5": 1.03,
+       "ciclos/camina-der-6": 1.03,
+       "ciclos/camina-der-7": 1.03,
+       "ciclos/camina-der-8": 1.03,
+       "ciclos/asoma-der-1": 1.0,
+       "ciclos/asoma-der-2": 1.0,
+       "ciclos/asoma-der-3": 1.0,
+       "ciclos/asoma-der-4": 1.0,
+       "ciclos/sentado-1": 0.76,
+       "ciclos/sentado-2": 0.76,
+       "ciclos/sentado-3": 0.76,
+       "ciclos/sentado-4": 0.76,
+       "ciclos/espaldas-1": 1.03,
+       "ciclos/espaldas-2": 1.03,
+       "ciclos/espaldas-3": 1.03,
+       "ciclos/espaldas-4": 1.03
+      }
      }
     ],
     "actas": [],
@@ -4531,8 +4765,8 @@
      {
       "en": 18.6,
       "dura": 2.4,
-      "x": 692,
-      "y": 814,
+      "x": 192,
+      "y": 819,
       "escala": 1.1,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1821 a 1819: el salto se recorre",
@@ -4540,8 +4774,8 @@
       "anticipa": 0.012
      },
      {
-      "en": 31.14,
-      "dura": 2.44,
+      "en": 30.95,
+      "dura": 2.63,
       "x": 7040,
       "y": 1619,
       "escala": 1.3,
@@ -4589,10 +4823,10 @@
       "anticipa": 0.012
      },
      {
-      "en": 67.66,
-      "dura": 3.2,
-      "x": 420,
-      "y": 1090,
+      "en": 67.45,
+      "dura": 3.41,
+      "x": -130,
+      "y": 1215,
       "escala": 1.0,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1822 a 1815: el salto se recorre",
@@ -4677,8 +4911,8 @@
        "peso": "solemne"
       },
       {
-       "en": 31.14,
-       "dura": 2.44,
+       "en": 30.95,
+       "dura": 2.63,
        "ano": 1821.5,
        "peso": "solemne"
       },
@@ -4707,8 +4941,8 @@
        "peso": "solemne"
       },
       {
-       "en": 67.66,
-       "dura": 3.2,
+       "en": 67.45,
+       "dura": 3.41,
        "ano": 1815,
        "peso": "solemne"
       },
@@ -4949,7 +5183,7 @@
      {
       "id": "EP1/PEZUELA",
       "tipo": "foto",
-      "x": 1010,
+      "x": 510,
       "y": 640,
       "ancho": 210,
       "en": -1,
@@ -4981,7 +5215,7 @@
      {
       "id": "EP1/CITA_PEZ",
       "tipo": "tira",
-      "x": 510,
+      "x": 10,
       "y": 640,
       "ancho": 520,
       "en": -1,
@@ -5004,10 +5238,126 @@
       ]
      },
      {
+      "id": "EP1/COMERC10",
+      "tipo": "ficha",
+      "x": 1210,
+      "y": 600,
+      "ancho": 380,
+      "en": -1,
+      "titulo": "LIMA, 1818 · UNA CARTA",
+      "texto": "UNOS COMERCIANTES",
+      "sub": "Q, P. 121, N. 150",
+      "tam": 27,
+      "rot": 1.5,
+      "alto": 134,
+      "apaga": [
+       [
+        0,
+        121.37
+       ]
+      ]
+     },
+     {
+      "id": "EP1/BOLSA300",
+      "tipo": "recorte",
+      "x": 900,
+      "y": 820,
+      "ancho": 160,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png",
+      "z": 120,
+      "rot": -6,
+      "desde": [
+       240,
+       -60
+      ],
+      "apaga": [
+       [
+        0,
+        121.37
+       ]
+      ]
+     },
+     {
+      "id": "EP1/T300",
+      "tipo": "ficha",
+      "x": 1230,
+      "y": 870,
+      "ancho": 400,
+      "en": -1,
+      "titulo": "300 000 PESOS",
+      "texto": "A CAMBIO: AZÚCAR Y TABACO SIN IMPUESTOS, EN LOS BARCOS DE UNA EXPEDICIÓN MILITAR",
+      "sub": "SEGÚN UNA CARTA DE 1818 · Q, P. 121, N. 150",
+      "tam": 26,
+      "filete": "#b3261e",
+      "rot": -1,
+      "alto": 148,
+      "apaga": [
+       [
+        0,
+        121.37
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CASTELL10",
+      "tipo": "foto",
+      "x": 820,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
+      "pie": "CASTELLDOSRIUS",
+      "bando": "investigado",
+      "rot": -2,
+      "apaga": [
+       [
+        0,
+        121.37
+       ]
+      ]
+     },
+     {
+      "id": "EP1/AMAT10",
+      "tipo": "foto",
+      "x": 1010,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
+      "pie": "AMAT",
+      "bando": "investigado",
+      "rot": 1.5,
+      "apaga": [
+       [
+        0,
+        121.37
+       ]
+      ]
+     },
+     {
+      "id": "EP1/TRES10",
+      "tipo": "tira",
+      "x": 915,
+      "y": 1540,
+      "ancho": 520,
+      "en": -1,
+      "texto": "LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON",
+      "sub": "DE LOS QUE QUIROZ COMPARA · P. 123",
+      "tam": 25,
+      "filete": "#7B2D18",
+      "apaga": [
+       [
+        0,
+        121.37
+       ]
+      ]
+     },
+     {
       "id": "EP1/LASERNA",
       "tipo": "foto",
-      "x": 1050,
-      "y": 1000,
+      "x": 550,
+      "y": 1010,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-serna.png",
@@ -5027,9 +5377,9 @@
      {
       "id": "EP1/GOLPE",
       "tipo": "tira",
-      "x": 550,
-      "y": 1040,
-      "ancho": 600,
+      "x": 990,
+      "y": 1060,
+      "ancho": 560,
       "en": -1,
       "texto": [
        "«QUIZÁS FUERA EL PRIMER GOLPE",
@@ -5049,15 +5399,36 @@
       ]
      },
      {
-      "id": "EP1/CREDITO",
+      "id": "EP1/CAUSA",
       "tipo": "tira",
-      "x": 420,
-      "y": 850,
+      "x": -130,
+      "y": 820,
       "ancho": 600,
       "en": -1,
-      "texto": "CRÉDITO PÚBLICO = PRÉSTAMOS CON INTERÉS AL TESORO",
-      "sub": "DESDE 1777 · Q, P. 115; P. 119",
+      "texto": [
+       "LOS GASTOS MILITARES VACÍAN EL TESORO",
+       "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"
+      ],
+      "sub": "Q, P. 115; P. 119; P. 129",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        121.37
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CREDITO",
+      "tipo": "tira",
+      "x": -130,
+      "y": 1040,
+      "ancho": 600,
+      "en": -1,
+      "texto": "PRÉSTAMOS CON INTERÉS AL TESORO · DESDE 1777",
+      "sub": "Q, P. 115; P. 119",
       "tam": 26,
+      "filete": "#b3261e",
       "apaga": [
        [
         0,
@@ -5072,8 +5443,8 @@
      {
       "id": "EP1/PAGARE",
       "tipo": "recorte",
-      "x": 320,
-      "y": 1230,
+      "x": -210,
+      "y": 1290,
       "ancho": 240,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/pagare.png",
@@ -5093,8 +5464,8 @@
      {
       "id": "EP1/OFICIAL",
       "tipo": "recorte",
-      "x": 730,
-      "y": 1400,
+      "x": 230,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-oficial-colonial.png",
@@ -5110,8 +5481,8 @@
      {
       "id": "EP1/CAUDILLO",
       "tipo": "recorte",
-      "x": 990,
-      "y": 1400,
+      "x": 490,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-caudillo.png",
@@ -5127,8 +5498,8 @@
      {
       "id": "EP1/HEREDAN",
       "tipo": "tira",
-      "x": 860,
-      "y": 1690,
+      "x": 360,
+      "y": 1710,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -5147,7 +5518,7 @@
      {
       "id": "EP1/V_LONDRES",
       "tipo": "ventana",
-      "x": 2240,
+      "x": 2220,
       "y": 900,
       "ancho": 640,
       "en": -1,
@@ -5186,7 +5557,7 @@
      {
       "id": "EP1/BONO",
       "tipo": "recorte",
-      "x": 1480,
+      "x": 1670,
       "y": 690,
       "ancho": 260,
       "en": -1,
@@ -5201,10 +5572,27 @@
       ]
      },
      {
+      "id": "EP1/DOSVECES",
+      "tipo": "tira",
+      "x": 1670,
+      "y": 920,
+      "ancho": 380,
+      "en": -1,
+      "texto": "DOS PRÉSTAMOS EN LONDRES",
+      "sub": "1822 Y ENERO DE 1825 · Q, PP. 138-139",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        121.37
+       ]
+      ]
+     },
+     {
       "id": "EP1/HERENCIA",
       "tipo": "tira",
-      "x": 1460,
-      "y": 920,
+      "x": 1670,
+      "y": 1140,
       "ancho": 380,
       "en": -1,
       "texto": [
@@ -5225,7 +5613,7 @@
      {
       "id": "EP1/V_PLAYA2",
       "tipo": "ventana",
-      "x": 1745,
+      "x": 1645,
       "y": 1500,
       "ancho": 640,
       "en": -1,
@@ -5632,11 +6020,26 @@
     "flechas": [
      {
       "de": [
-       1033,
-       843
+       1004,
+       612
       ],
       "a": [
-       1030,
+       652,
+       632
+      ],
+      "tipo": "dinero",
+      "texto": "SEGÚN UNA CARTA DE 1818",
+      "en": -1,
+      "lado": 1,
+      "foco": []
+     },
+     {
+      "de": [
+       533,
+       853
+      ],
+      "a": [
+       530,
        822
       ],
       "tipo": "cargo",
@@ -5647,11 +6050,11 @@
      },
      {
       "de": [
-       1033,
-       843
+       533,
+       853
       ],
       "a": [
-       1030,
+       530,
        822
       ],
       "tipo": "cargo",
@@ -5733,27 +6136,84 @@
       "ciclos": {
        "vuela": {
         "cuadros": [
-         "vuela-arriba",
-         "vuela-abajo"
+         "ciclos/vuelo-der-1",
+         "ciclos/vuelo-der-2",
+         "ciclos/vuelo-der-3",
+         "ciclos/vuelo-der-4",
+         "ciclos/vuelo-der-5",
+         "ciclos/vuelo-der-6",
+         "ciclos/vuelo-der-7",
+         "ciclos/vuelo-der-8"
         ],
-        "cps": 10,
-        "vaiven": true
+        "cps": 12
        },
        "aterriza": {
         "cuadros": [
-         "aterriza"
+         "ciclos/aterriza-der-1",
+         "ciclos/aterriza-der-2",
+         "ciclos/aterriza-der-3",
+         "ciclos/aterriza-der-4"
         ],
         "cps": 1
        },
-       "mira": {
+       "camina": {
         "cuadros": [
-         "ladeado",
-         "frente",
-         "ladeado",
-         "perfil"
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6"
         ],
-        "cps": 0.8
+        "cps": 8
+       },
+       "espia": {
+        "cuadros": [
+         "ciclos/espia-1",
+         "ciclos/espia-2",
+         "ciclos/espia-3",
+         "ciclos/espia-4"
+        ],
+        "cps": 1.6,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
        }
+      },
+      "medidas": {
+       "ciclos/vuelo-der-1": 0.9,
+       "ciclos/vuelo-der-2": 0.9,
+       "ciclos/vuelo-der-3": 0.9,
+       "ciclos/vuelo-der-4": 0.9,
+       "ciclos/vuelo-der-5": 0.9,
+       "ciclos/vuelo-der-6": 0.9,
+       "ciclos/vuelo-der-7": 0.9,
+       "ciclos/vuelo-der-8": 0.9,
+       "ciclos/aterriza-der-1": 0.95,
+       "ciclos/aterriza-der-2": 0.95,
+       "ciclos/aterriza-der-3": 0.95,
+       "ciclos/aterriza-der-4": 0.95,
+       "ciclos/camina-der-1": 0.85,
+       "ciclos/camina-der-2": 0.85,
+       "ciclos/camina-der-3": 0.85,
+       "ciclos/camina-der-4": 0.85,
+       "ciclos/camina-der-5": 0.85,
+       "ciclos/camina-der-6": 0.85,
+       "ciclos/espia-1": 1.0,
+       "ciclos/espia-2": 1.0,
+       "ciclos/espia-3": 1.0,
+       "ciclos/espia-4": 1.0,
+       "ciclos/espaldas-1": 0.85,
+       "ciclos/espaldas-2": 0.85,
+       "ciclos/espaldas-3": 0.85,
+       "ciclos/espaldas-4": 0.85
       },
       "sale": 112.28
      }
@@ -8154,7 +8614,7 @@
      {
       "id": "EP1/PEZUELA",
       "tipo": "foto",
-      "x": 1010,
+      "x": 510,
       "y": 640,
       "ancho": 210,
       "en": -1,
@@ -8182,7 +8642,7 @@
      {
       "id": "EP1/CITA_PEZ",
       "tipo": "tira",
-      "x": 510,
+      "x": 10,
       "y": 640,
       "ancho": 520,
       "en": -1,
@@ -8201,10 +8661,126 @@
       ]
      },
      {
+      "id": "EP1/COMERC10",
+      "tipo": "ficha",
+      "x": 1210,
+      "y": 600,
+      "ancho": 380,
+      "en": -1,
+      "titulo": "LIMA, 1818 · UNA CARTA",
+      "texto": "UNOS COMERCIANTES",
+      "sub": "Q, P. 121, N. 150",
+      "tam": 27,
+      "rot": 1.5,
+      "alto": 134,
+      "apaga": [
+       [
+        0,
+        114.21
+       ]
+      ]
+     },
+     {
+      "id": "EP1/BOLSA300",
+      "tipo": "recorte",
+      "x": 900,
+      "y": 820,
+      "ancho": 160,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png",
+      "z": 120,
+      "rot": -6,
+      "desde": [
+       240,
+       -60
+      ],
+      "apaga": [
+       [
+        0,
+        114.21
+       ]
+      ]
+     },
+     {
+      "id": "EP1/T300",
+      "tipo": "ficha",
+      "x": 1230,
+      "y": 870,
+      "ancho": 400,
+      "en": -1,
+      "titulo": "300 000 PESOS",
+      "texto": "A CAMBIO: AZÚCAR Y TABACO SIN IMPUESTOS, EN LOS BARCOS DE UNA EXPEDICIÓN MILITAR",
+      "sub": "SEGÚN UNA CARTA DE 1818 · Q, P. 121, N. 150",
+      "tam": 26,
+      "filete": "#b3261e",
+      "rot": -1,
+      "alto": 148,
+      "apaga": [
+       [
+        0,
+        114.21
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CASTELL10",
+      "tipo": "foto",
+      "x": 820,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
+      "pie": "CASTELLDOSRIUS",
+      "bando": "investigado",
+      "rot": -2,
+      "apaga": [
+       [
+        0,
+        114.21
+       ]
+      ]
+     },
+     {
+      "id": "EP1/AMAT10",
+      "tipo": "foto",
+      "x": 1010,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
+      "pie": "AMAT",
+      "bando": "investigado",
+      "rot": 1.5,
+      "apaga": [
+       [
+        0,
+        114.21
+       ]
+      ]
+     },
+     {
+      "id": "EP1/TRES10",
+      "tipo": "tira",
+      "x": 915,
+      "y": 1540,
+      "ancho": 520,
+      "en": -1,
+      "texto": "LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON",
+      "sub": "DE LOS QUE QUIROZ COMPARA · P. 123",
+      "tam": 25,
+      "filete": "#7B2D18",
+      "apaga": [
+       [
+        0,
+        114.21
+       ]
+      ]
+     },
+     {
       "id": "EP1/LASERNA",
       "tipo": "foto",
-      "x": 1050,
-      "y": 1000,
+      "x": 550,
+      "y": 1010,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-serna.png",
@@ -8220,9 +8796,9 @@
      {
       "id": "EP1/GOLPE",
       "tipo": "tira",
-      "x": 550,
-      "y": 1040,
-      "ancho": 600,
+      "x": 990,
+      "y": 1060,
+      "ancho": 560,
       "en": -1,
       "texto": [
        "«QUIZÁS FUERA EL PRIMER GOLPE",
@@ -8238,15 +8814,36 @@
       ]
      },
      {
-      "id": "EP1/CREDITO",
+      "id": "EP1/CAUSA",
       "tipo": "tira",
-      "x": 420,
-      "y": 850,
+      "x": -130,
+      "y": 820,
       "ancho": 600,
       "en": -1,
-      "texto": "CRÉDITO PÚBLICO = PRÉSTAMOS CON INTERÉS AL TESORO",
-      "sub": "DESDE 1777 · Q, P. 115; P. 119",
+      "texto": [
+       "LOS GASTOS MILITARES VACÍAN EL TESORO",
+       "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"
+      ],
+      "sub": "Q, P. 115; P. 119; P. 129",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        114.21
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CREDITO",
+      "tipo": "tira",
+      "x": -130,
+      "y": 1040,
+      "ancho": 600,
+      "en": -1,
+      "texto": "PRÉSTAMOS CON INTERÉS AL TESORO · DESDE 1777",
+      "sub": "Q, P. 115; P. 119",
       "tam": 26,
+      "filete": "#b3261e",
       "apaga": [
        [
         0,
@@ -8257,8 +8854,8 @@
      {
       "id": "EP1/PAGARE",
       "tipo": "recorte",
-      "x": 320,
-      "y": 1230,
+      "x": -210,
+      "y": 1290,
       "ancho": 240,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/pagare.png",
@@ -8274,8 +8871,8 @@
      {
       "id": "EP1/OFICIAL",
       "tipo": "recorte",
-      "x": 730,
-      "y": 1400,
+      "x": 230,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-oficial-colonial.png",
@@ -8291,8 +8888,8 @@
      {
       "id": "EP1/CAUDILLO",
       "tipo": "recorte",
-      "x": 990,
-      "y": 1400,
+      "x": 490,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-caudillo.png",
@@ -8308,8 +8905,8 @@
      {
       "id": "EP1/HEREDAN",
       "tipo": "tira",
-      "x": 860,
-      "y": 1690,
+      "x": 360,
+      "y": 1710,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -8328,7 +8925,7 @@
      {
       "id": "EP1/V_LONDRES",
       "tipo": "ventana",
-      "x": 2240,
+      "x": 2220,
       "y": 900,
       "ancho": 640,
       "en": -1,
@@ -8367,7 +8964,7 @@
      {
       "id": "EP1/BONO",
       "tipo": "recorte",
-      "x": 1480,
+      "x": 1670,
       "y": 690,
       "ancho": 260,
       "en": -1,
@@ -8382,10 +8979,27 @@
       ]
      },
      {
+      "id": "EP1/DOSVECES",
+      "tipo": "tira",
+      "x": 1670,
+      "y": 920,
+      "ancho": 380,
+      "en": -1,
+      "texto": "DOS PRÉSTAMOS EN LONDRES",
+      "sub": "1822 Y ENERO DE 1825 · Q, PP. 138-139",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        114.21
+       ]
+      ]
+     },
+     {
       "id": "EP1/HERENCIA",
       "tipo": "tira",
-      "x": 1460,
-      "y": 920,
+      "x": 1670,
+      "y": 1140,
       "ancho": 380,
       "en": -1,
       "texto": [
@@ -8406,7 +9020,7 @@
      {
       "id": "EP1/V_PLAYA2",
       "tipo": "ventana",
-      "x": 1745,
+      "x": 1645,
       "y": 1500,
       "ancho": 640,
       "en": -1,
@@ -9364,11 +9978,26 @@
     "flechas": [
      {
       "de": [
-       1033,
-       843
+       1004,
+       612
       ],
       "a": [
-       1030,
+       652,
+       632
+      ],
+      "tipo": "dinero",
+      "texto": "SEGÚN UNA CARTA DE 1818",
+      "en": -1,
+      "lado": 1,
+      "foco": []
+     },
+     {
+      "de": [
+       533,
+       853
+      ],
+      "a": [
+       530,
        822
       ],
       "tipo": "cargo",
@@ -9379,11 +10008,11 @@
      },
      {
       "de": [
-       1033,
-       843
+       533,
+       853
       ],
       "a": [
-       1030,
+       530,
        822
       ],
       "tipo": "cargo",
@@ -12091,7 +12720,7 @@
      {
       "id": "EP1/PEZUELA",
       "tipo": "foto",
-      "x": 1010,
+      "x": 510,
       "y": 640,
       "ancho": 210,
       "en": -1,
@@ -12119,7 +12748,7 @@
      {
       "id": "EP1/CITA_PEZ",
       "tipo": "tira",
-      "x": 510,
+      "x": 10,
       "y": 640,
       "ancho": 520,
       "en": -1,
@@ -12138,10 +12767,126 @@
       ]
      },
      {
+      "id": "EP1/COMERC10",
+      "tipo": "ficha",
+      "x": 1210,
+      "y": 600,
+      "ancho": 380,
+      "en": -1,
+      "titulo": "LIMA, 1818 · UNA CARTA",
+      "texto": "UNOS COMERCIANTES",
+      "sub": "Q, P. 121, N. 150",
+      "tam": 27,
+      "rot": 1.5,
+      "alto": 134,
+      "apaga": [
+       [
+        0,
+        96.05
+       ]
+      ]
+     },
+     {
+      "id": "EP1/BOLSA300",
+      "tipo": "recorte",
+      "x": 900,
+      "y": 820,
+      "ancho": 160,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png",
+      "z": 120,
+      "rot": -6,
+      "desde": [
+       240,
+       -60
+      ],
+      "apaga": [
+       [
+        0,
+        96.05
+       ]
+      ]
+     },
+     {
+      "id": "EP1/T300",
+      "tipo": "ficha",
+      "x": 1230,
+      "y": 870,
+      "ancho": 400,
+      "en": -1,
+      "titulo": "300 000 PESOS",
+      "texto": "A CAMBIO: AZÚCAR Y TABACO SIN IMPUESTOS, EN LOS BARCOS DE UNA EXPEDICIÓN MILITAR",
+      "sub": "SEGÚN UNA CARTA DE 1818 · Q, P. 121, N. 150",
+      "tam": 26,
+      "filete": "#b3261e",
+      "rot": -1,
+      "alto": 148,
+      "apaga": [
+       [
+        0,
+        96.05
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CASTELL10",
+      "tipo": "foto",
+      "x": 820,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
+      "pie": "CASTELLDOSRIUS",
+      "bando": "investigado",
+      "rot": -2,
+      "apaga": [
+       [
+        0,
+        96.05
+       ]
+      ]
+     },
+     {
+      "id": "EP1/AMAT10",
+      "tipo": "foto",
+      "x": 1010,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
+      "pie": "AMAT",
+      "bando": "investigado",
+      "rot": 1.5,
+      "apaga": [
+       [
+        0,
+        96.05
+       ]
+      ]
+     },
+     {
+      "id": "EP1/TRES10",
+      "tipo": "tira",
+      "x": 915,
+      "y": 1540,
+      "ancho": 520,
+      "en": -1,
+      "texto": "LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON",
+      "sub": "DE LOS QUE QUIROZ COMPARA · P. 123",
+      "tam": 25,
+      "filete": "#7B2D18",
+      "apaga": [
+       [
+        0,
+        96.05
+       ]
+      ]
+     },
+     {
       "id": "EP1/LASERNA",
       "tipo": "foto",
-      "x": 1050,
-      "y": 1000,
+      "x": 550,
+      "y": 1010,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-serna.png",
@@ -12157,9 +12902,9 @@
      {
       "id": "EP1/GOLPE",
       "tipo": "tira",
-      "x": 550,
-      "y": 1040,
-      "ancho": 600,
+      "x": 990,
+      "y": 1060,
+      "ancho": 560,
       "en": -1,
       "texto": [
        "«QUIZÁS FUERA EL PRIMER GOLPE",
@@ -12175,15 +12920,36 @@
       ]
      },
      {
-      "id": "EP1/CREDITO",
+      "id": "EP1/CAUSA",
       "tipo": "tira",
-      "x": 420,
-      "y": 850,
+      "x": -130,
+      "y": 820,
       "ancho": 600,
       "en": -1,
-      "texto": "CRÉDITO PÚBLICO = PRÉSTAMOS CON INTERÉS AL TESORO",
-      "sub": "DESDE 1777 · Q, P. 115; P. 119",
+      "texto": [
+       "LOS GASTOS MILITARES VACÍAN EL TESORO",
+       "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"
+      ],
+      "sub": "Q, P. 115; P. 119; P. 129",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        96.05
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CREDITO",
+      "tipo": "tira",
+      "x": -130,
+      "y": 1040,
+      "ancho": 600,
+      "en": -1,
+      "texto": "PRÉSTAMOS CON INTERÉS AL TESORO · DESDE 1777",
+      "sub": "Q, P. 115; P. 119",
       "tam": 26,
+      "filete": "#b3261e",
       "apaga": [
        [
         0,
@@ -12194,8 +12960,8 @@
      {
       "id": "EP1/PAGARE",
       "tipo": "recorte",
-      "x": 320,
-      "y": 1230,
+      "x": -210,
+      "y": 1290,
       "ancho": 240,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/pagare.png",
@@ -12211,8 +12977,8 @@
      {
       "id": "EP1/OFICIAL",
       "tipo": "recorte",
-      "x": 730,
-      "y": 1400,
+      "x": 230,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-oficial-colonial.png",
@@ -12228,8 +12994,8 @@
      {
       "id": "EP1/CAUDILLO",
       "tipo": "recorte",
-      "x": 990,
-      "y": 1400,
+      "x": 490,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-caudillo.png",
@@ -12245,8 +13011,8 @@
      {
       "id": "EP1/HEREDAN",
       "tipo": "tira",
-      "x": 860,
-      "y": 1690,
+      "x": 360,
+      "y": 1710,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -12265,7 +13031,7 @@
      {
       "id": "EP1/V_LONDRES",
       "tipo": "ventana",
-      "x": 2240,
+      "x": 2220,
       "y": 900,
       "ancho": 640,
       "en": -1,
@@ -12304,7 +13070,7 @@
      {
       "id": "EP1/BONO",
       "tipo": "recorte",
-      "x": 1480,
+      "x": 1670,
       "y": 690,
       "ancho": 260,
       "en": -1,
@@ -12319,10 +13085,27 @@
       ]
      },
      {
+      "id": "EP1/DOSVECES",
+      "tipo": "tira",
+      "x": 1670,
+      "y": 920,
+      "ancho": 380,
+      "en": -1,
+      "texto": "DOS PRÉSTAMOS EN LONDRES",
+      "sub": "1822 Y ENERO DE 1825 · Q, PP. 138-139",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        96.05
+       ]
+      ]
+     },
+     {
       "id": "EP1/HERENCIA",
       "tipo": "tira",
-      "x": 1460,
-      "y": 920,
+      "x": 1670,
+      "y": 1140,
       "ancho": 380,
       "en": -1,
       "texto": [
@@ -12343,7 +13126,7 @@
      {
       "id": "EP1/V_PLAYA2",
       "tipo": "ventana",
-      "x": 1745,
+      "x": 1645,
       "y": 1500,
       "ancho": 640,
       "en": -1,
@@ -13248,11 +14031,26 @@
     "flechas": [
      {
       "de": [
-       1033,
-       843
+       1004,
+       612
       ],
       "a": [
-       1030,
+       652,
+       632
+      ],
+      "tipo": "dinero",
+      "texto": "SEGÚN UNA CARTA DE 1818",
+      "en": -1,
+      "lado": 1,
+      "foco": []
+     },
+     {
+      "de": [
+       533,
+       853
+      ],
+      "a": [
+       530,
        822
       ],
       "tipo": "cargo",
@@ -13263,11 +14061,11 @@
      },
      {
       "de": [
-       1033,
-       843
+       533,
+       853
       ],
       "a": [
-       1030,
+       530,
        822
       ],
       "tipo": "cargo",
@@ -16037,7 +16835,7 @@
      {
       "id": "EP1/PEZUELA",
       "tipo": "foto",
-      "x": 1010,
+      "x": 510,
       "y": 640,
       "ancho": 210,
       "en": -1,
@@ -16065,7 +16863,7 @@
      {
       "id": "EP1/CITA_PEZ",
       "tipo": "tira",
-      "x": 510,
+      "x": 10,
       "y": 640,
       "ancho": 520,
       "en": -1,
@@ -16084,10 +16882,126 @@
       ]
      },
      {
+      "id": "EP1/COMERC10",
+      "tipo": "ficha",
+      "x": 1210,
+      "y": 600,
+      "ancho": 380,
+      "en": -1,
+      "titulo": "LIMA, 1818 · UNA CARTA",
+      "texto": "UNOS COMERCIANTES",
+      "sub": "Q, P. 121, N. 150",
+      "tam": 27,
+      "rot": 1.5,
+      "alto": 134,
+      "apaga": [
+       [
+        0,
+        99.65
+       ]
+      ]
+     },
+     {
+      "id": "EP1/BOLSA300",
+      "tipo": "recorte",
+      "x": 900,
+      "y": 820,
+      "ancho": 160,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png",
+      "z": 120,
+      "rot": -6,
+      "desde": [
+       240,
+       -60
+      ],
+      "apaga": [
+       [
+        0,
+        99.65
+       ]
+      ]
+     },
+     {
+      "id": "EP1/T300",
+      "tipo": "ficha",
+      "x": 1230,
+      "y": 870,
+      "ancho": 400,
+      "en": -1,
+      "titulo": "300 000 PESOS",
+      "texto": "A CAMBIO: AZÚCAR Y TABACO SIN IMPUESTOS, EN LOS BARCOS DE UNA EXPEDICIÓN MILITAR",
+      "sub": "SEGÚN UNA CARTA DE 1818 · Q, P. 121, N. 150",
+      "tam": 26,
+      "filete": "#b3261e",
+      "rot": -1,
+      "alto": 148,
+      "apaga": [
+       [
+        0,
+        99.65
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CASTELL10",
+      "tipo": "foto",
+      "x": 820,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
+      "pie": "CASTELLDOSRIUS",
+      "bando": "investigado",
+      "rot": -2,
+      "apaga": [
+       [
+        0,
+        99.65
+       ]
+      ]
+     },
+     {
+      "id": "EP1/AMAT10",
+      "tipo": "foto",
+      "x": 1010,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
+      "pie": "AMAT",
+      "bando": "investigado",
+      "rot": 1.5,
+      "apaga": [
+       [
+        0,
+        99.65
+       ]
+      ]
+     },
+     {
+      "id": "EP1/TRES10",
+      "tipo": "tira",
+      "x": 915,
+      "y": 1540,
+      "ancho": 520,
+      "en": -1,
+      "texto": "LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON",
+      "sub": "DE LOS QUE QUIROZ COMPARA · P. 123",
+      "tam": 25,
+      "filete": "#7B2D18",
+      "apaga": [
+       [
+        0,
+        99.65
+       ]
+      ]
+     },
+     {
       "id": "EP1/LASERNA",
       "tipo": "foto",
-      "x": 1050,
-      "y": 1000,
+      "x": 550,
+      "y": 1010,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-serna.png",
@@ -16103,9 +17017,9 @@
      {
       "id": "EP1/GOLPE",
       "tipo": "tira",
-      "x": 550,
-      "y": 1040,
-      "ancho": 600,
+      "x": 990,
+      "y": 1060,
+      "ancho": 560,
       "en": -1,
       "texto": [
        "«QUIZÁS FUERA EL PRIMER GOLPE",
@@ -16121,15 +17035,36 @@
       ]
      },
      {
-      "id": "EP1/CREDITO",
+      "id": "EP1/CAUSA",
       "tipo": "tira",
-      "x": 420,
-      "y": 850,
+      "x": -130,
+      "y": 820,
       "ancho": 600,
       "en": -1,
-      "texto": "CRÉDITO PÚBLICO = PRÉSTAMOS CON INTERÉS AL TESORO",
-      "sub": "DESDE 1777 · Q, P. 115; P. 119",
+      "texto": [
+       "LOS GASTOS MILITARES VACÍAN EL TESORO",
+       "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"
+      ],
+      "sub": "Q, P. 115; P. 119; P. 129",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        99.65
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CREDITO",
+      "tipo": "tira",
+      "x": -130,
+      "y": 1040,
+      "ancho": 600,
+      "en": -1,
+      "texto": "PRÉSTAMOS CON INTERÉS AL TESORO · DESDE 1777",
+      "sub": "Q, P. 115; P. 119",
       "tam": 26,
+      "filete": "#b3261e",
       "apaga": [
        [
         0,
@@ -16140,8 +17075,8 @@
      {
       "id": "EP1/PAGARE",
       "tipo": "recorte",
-      "x": 320,
-      "y": 1230,
+      "x": -210,
+      "y": 1290,
       "ancho": 240,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/pagare.png",
@@ -16157,8 +17092,8 @@
      {
       "id": "EP1/OFICIAL",
       "tipo": "recorte",
-      "x": 730,
-      "y": 1400,
+      "x": 230,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-oficial-colonial.png",
@@ -16174,8 +17109,8 @@
      {
       "id": "EP1/CAUDILLO",
       "tipo": "recorte",
-      "x": 990,
-      "y": 1400,
+      "x": 490,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-caudillo.png",
@@ -16191,8 +17126,8 @@
      {
       "id": "EP1/HEREDAN",
       "tipo": "tira",
-      "x": 860,
-      "y": 1690,
+      "x": 360,
+      "y": 1710,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -16211,7 +17146,7 @@
      {
       "id": "EP1/V_LONDRES",
       "tipo": "ventana",
-      "x": 2240,
+      "x": 2220,
       "y": 900,
       "ancho": 640,
       "en": -1,
@@ -16250,7 +17185,7 @@
      {
       "id": "EP1/BONO",
       "tipo": "recorte",
-      "x": 1480,
+      "x": 1670,
       "y": 690,
       "ancho": 260,
       "en": -1,
@@ -16265,10 +17200,27 @@
       ]
      },
      {
+      "id": "EP1/DOSVECES",
+      "tipo": "tira",
+      "x": 1670,
+      "y": 920,
+      "ancho": 380,
+      "en": -1,
+      "texto": "DOS PRÉSTAMOS EN LONDRES",
+      "sub": "1822 Y ENERO DE 1825 · Q, PP. 138-139",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        99.65
+       ]
+      ]
+     },
+     {
       "id": "EP1/HERENCIA",
       "tipo": "tira",
-      "x": 1460,
-      "y": 920,
+      "x": 1670,
+      "y": 1140,
       "ancho": 380,
       "en": -1,
       "texto": [
@@ -16289,7 +17241,7 @@
      {
       "id": "EP1/V_PLAYA2",
       "tipo": "ventana",
-      "x": 1745,
+      "x": 1645,
       "y": 1500,
       "ancho": 640,
       "en": -1,
@@ -17618,11 +18570,26 @@
     "flechas": [
      {
       "de": [
-       1033,
-       843
+       1004,
+       612
       ],
       "a": [
-       1030,
+       652,
+       632
+      ],
+      "tipo": "dinero",
+      "texto": "SEGÚN UNA CARTA DE 1818",
+      "en": -1,
+      "lado": 1,
+      "foco": []
+     },
+     {
+      "de": [
+       533,
+       853
+      ],
+      "a": [
+       530,
        822
       ],
       "tipo": "cargo",
@@ -17633,11 +18600,11 @@
      },
      {
       "de": [
-       1033,
-       843
+       533,
+       853
       ],
       "a": [
-       1030,
+       530,
        822
       ],
       "tipo": "cargo",
@@ -17915,6 +18882,71 @@
         "pose": "pluma"
        }
       ],
+      "ciclos": {
+       "camina": {
+        "cuadros": [
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6",
+         "ciclos/camina-der-7",
+         "ciclos/camina-der-8"
+        ],
+        "cps": 9
+       },
+       "asoma": {
+        "cuadros": [
+         "ciclos/asoma-der-1",
+         "ciclos/asoma-der-2",
+         "ciclos/asoma-der-3",
+         "ciclos/asoma-der-4"
+        ],
+        "cps": 3.2
+       },
+       "sentado": {
+        "cuadros": [
+         "ciclos/sentado-1",
+         "ciclos/sentado-2",
+         "ciclos/sentado-3",
+         "ciclos/sentado-4"
+        ],
+        "cps": 1.1,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
+       }
+      },
+      "medidas": {
+       "ciclos/camina-der-1": 1.03,
+       "ciclos/camina-der-2": 1.03,
+       "ciclos/camina-der-3": 1.03,
+       "ciclos/camina-der-4": 1.03,
+       "ciclos/camina-der-5": 1.03,
+       "ciclos/camina-der-6": 1.03,
+       "ciclos/camina-der-7": 1.03,
+       "ciclos/camina-der-8": 1.03,
+       "ciclos/asoma-der-1": 1.0,
+       "ciclos/asoma-der-2": 1.0,
+       "ciclos/asoma-der-3": 1.0,
+       "ciclos/asoma-der-4": 1.0,
+       "ciclos/sentado-1": 0.76,
+       "ciclos/sentado-2": 0.76,
+       "ciclos/sentado-3": 0.76,
+       "ciclos/sentado-4": 0.76,
+       "ciclos/espaldas-1": 1.03,
+       "ciclos/espaldas-2": 1.03,
+       "ciclos/espaldas-3": 1.03,
+       "ciclos/espaldas-4": 1.03
+      },
       "sale": 66.44
      },
      {
@@ -17952,27 +18984,84 @@
       "ciclos": {
        "vuela": {
         "cuadros": [
-         "vuela-arriba",
-         "vuela-abajo"
+         "ciclos/vuelo-der-1",
+         "ciclos/vuelo-der-2",
+         "ciclos/vuelo-der-3",
+         "ciclos/vuelo-der-4",
+         "ciclos/vuelo-der-5",
+         "ciclos/vuelo-der-6",
+         "ciclos/vuelo-der-7",
+         "ciclos/vuelo-der-8"
         ],
-        "cps": 10,
-        "vaiven": true
+        "cps": 12
        },
        "aterriza": {
         "cuadros": [
-         "aterriza"
+         "ciclos/aterriza-der-1",
+         "ciclos/aterriza-der-2",
+         "ciclos/aterriza-der-3",
+         "ciclos/aterriza-der-4"
         ],
         "cps": 1
        },
-       "mira": {
+       "camina": {
         "cuadros": [
-         "ladeado",
-         "frente",
-         "ladeado",
-         "perfil"
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6"
         ],
-        "cps": 0.8
+        "cps": 8
+       },
+       "espia": {
+        "cuadros": [
+         "ciclos/espia-1",
+         "ciclos/espia-2",
+         "ciclos/espia-3",
+         "ciclos/espia-4"
+        ],
+        "cps": 1.6,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
        }
+      },
+      "medidas": {
+       "ciclos/vuelo-der-1": 0.9,
+       "ciclos/vuelo-der-2": 0.9,
+       "ciclos/vuelo-der-3": 0.9,
+       "ciclos/vuelo-der-4": 0.9,
+       "ciclos/vuelo-der-5": 0.9,
+       "ciclos/vuelo-der-6": 0.9,
+       "ciclos/vuelo-der-7": 0.9,
+       "ciclos/vuelo-der-8": 0.9,
+       "ciclos/aterriza-der-1": 0.95,
+       "ciclos/aterriza-der-2": 0.95,
+       "ciclos/aterriza-der-3": 0.95,
+       "ciclos/aterriza-der-4": 0.95,
+       "ciclos/camina-der-1": 0.85,
+       "ciclos/camina-der-2": 0.85,
+       "ciclos/camina-der-3": 0.85,
+       "ciclos/camina-der-4": 0.85,
+       "ciclos/camina-der-5": 0.85,
+       "ciclos/camina-der-6": 0.85,
+       "ciclos/espia-1": 1.0,
+       "ciclos/espia-2": 1.0,
+       "ciclos/espia-3": 1.0,
+       "ciclos/espia-4": 1.0,
+       "ciclos/espaldas-1": 0.85,
+       "ciclos/espaldas-2": 0.85,
+       "ciclos/espaldas-3": 0.85,
+       "ciclos/espaldas-4": 0.85
       },
       "sale": 66.44
      }
@@ -20562,7 +21651,7 @@
      {
       "id": "EP1/PEZUELA",
       "tipo": "foto",
-      "x": 1010,
+      "x": 510,
       "y": 640,
       "ancho": 210,
       "en": -1,
@@ -20590,7 +21679,7 @@
      {
       "id": "EP1/CITA_PEZ",
       "tipo": "tira",
-      "x": 510,
+      "x": 10,
       "y": 640,
       "ancho": 520,
       "en": -1,
@@ -20609,10 +21698,126 @@
       ]
      },
      {
+      "id": "EP1/COMERC10",
+      "tipo": "ficha",
+      "x": 1210,
+      "y": 600,
+      "ancho": 380,
+      "en": -1,
+      "titulo": "LIMA, 1818 · UNA CARTA",
+      "texto": "UNOS COMERCIANTES",
+      "sub": "Q, P. 121, N. 150",
+      "tam": 27,
+      "rot": 1.5,
+      "alto": 134,
+      "apaga": [
+       [
+        0,
+        99.45
+       ]
+      ]
+     },
+     {
+      "id": "EP1/BOLSA300",
+      "tipo": "recorte",
+      "x": 900,
+      "y": 820,
+      "ancho": 160,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png",
+      "z": 120,
+      "rot": -6,
+      "desde": [
+       240,
+       -60
+      ],
+      "apaga": [
+       [
+        0,
+        99.45
+       ]
+      ]
+     },
+     {
+      "id": "EP1/T300",
+      "tipo": "ficha",
+      "x": 1230,
+      "y": 870,
+      "ancho": 400,
+      "en": -1,
+      "titulo": "300 000 PESOS",
+      "texto": "A CAMBIO: AZÚCAR Y TABACO SIN IMPUESTOS, EN LOS BARCOS DE UNA EXPEDICIÓN MILITAR",
+      "sub": "SEGÚN UNA CARTA DE 1818 · Q, P. 121, N. 150",
+      "tam": 26,
+      "filete": "#b3261e",
+      "rot": -1,
+      "alto": 148,
+      "apaga": [
+       [
+        0,
+        99.45
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CASTELL10",
+      "tipo": "foto",
+      "x": 820,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
+      "pie": "CASTELLDOSRIUS",
+      "bando": "investigado",
+      "rot": -2,
+      "apaga": [
+       [
+        0,
+        99.45
+       ]
+      ]
+     },
+     {
+      "id": "EP1/AMAT10",
+      "tipo": "foto",
+      "x": 1010,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
+      "pie": "AMAT",
+      "bando": "investigado",
+      "rot": 1.5,
+      "apaga": [
+       [
+        0,
+        99.45
+       ]
+      ]
+     },
+     {
+      "id": "EP1/TRES10",
+      "tipo": "tira",
+      "x": 915,
+      "y": 1540,
+      "ancho": 520,
+      "en": -1,
+      "texto": "LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON",
+      "sub": "DE LOS QUE QUIROZ COMPARA · P. 123",
+      "tam": 25,
+      "filete": "#7B2D18",
+      "apaga": [
+       [
+        0,
+        99.45
+       ]
+      ]
+     },
+     {
       "id": "EP1/LASERNA",
       "tipo": "foto",
-      "x": 1050,
-      "y": 1000,
+      "x": 550,
+      "y": 1010,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-serna.png",
@@ -20628,9 +21833,9 @@
      {
       "id": "EP1/GOLPE",
       "tipo": "tira",
-      "x": 550,
-      "y": 1040,
-      "ancho": 600,
+      "x": 990,
+      "y": 1060,
+      "ancho": 560,
       "en": -1,
       "texto": [
        "«QUIZÁS FUERA EL PRIMER GOLPE",
@@ -20646,15 +21851,36 @@
       ]
      },
      {
-      "id": "EP1/CREDITO",
+      "id": "EP1/CAUSA",
       "tipo": "tira",
-      "x": 420,
-      "y": 850,
+      "x": -130,
+      "y": 820,
       "ancho": 600,
       "en": -1,
-      "texto": "CRÉDITO PÚBLICO = PRÉSTAMOS CON INTERÉS AL TESORO",
-      "sub": "DESDE 1777 · Q, P. 115; P. 119",
+      "texto": [
+       "LOS GASTOS MILITARES VACÍAN EL TESORO",
+       "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"
+      ],
+      "sub": "Q, P. 115; P. 119; P. 129",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        99.45
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CREDITO",
+      "tipo": "tira",
+      "x": -130,
+      "y": 1040,
+      "ancho": 600,
+      "en": -1,
+      "texto": "PRÉSTAMOS CON INTERÉS AL TESORO · DESDE 1777",
+      "sub": "Q, P. 115; P. 119",
       "tam": 26,
+      "filete": "#b3261e",
       "apaga": [
        [
         0,
@@ -20665,8 +21891,8 @@
      {
       "id": "EP1/PAGARE",
       "tipo": "recorte",
-      "x": 320,
-      "y": 1230,
+      "x": -210,
+      "y": 1290,
       "ancho": 240,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/pagare.png",
@@ -20682,8 +21908,8 @@
      {
       "id": "EP1/OFICIAL",
       "tipo": "recorte",
-      "x": 730,
-      "y": 1400,
+      "x": 230,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-oficial-colonial.png",
@@ -20699,8 +21925,8 @@
      {
       "id": "EP1/CAUDILLO",
       "tipo": "recorte",
-      "x": 990,
-      "y": 1400,
+      "x": 490,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-caudillo.png",
@@ -20716,8 +21942,8 @@
      {
       "id": "EP1/HEREDAN",
       "tipo": "tira",
-      "x": 860,
-      "y": 1690,
+      "x": 360,
+      "y": 1710,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -20736,7 +21962,7 @@
      {
       "id": "EP1/V_LONDRES",
       "tipo": "ventana",
-      "x": 2240,
+      "x": 2220,
       "y": 900,
       "ancho": 640,
       "en": -1,
@@ -20775,7 +22001,7 @@
      {
       "id": "EP1/BONO",
       "tipo": "recorte",
-      "x": 1480,
+      "x": 1670,
       "y": 690,
       "ancho": 260,
       "en": -1,
@@ -20790,10 +22016,27 @@
       ]
      },
      {
+      "id": "EP1/DOSVECES",
+      "tipo": "tira",
+      "x": 1670,
+      "y": 920,
+      "ancho": 380,
+      "en": -1,
+      "texto": "DOS PRÉSTAMOS EN LONDRES",
+      "sub": "1822 Y ENERO DE 1825 · Q, PP. 138-139",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        99.45
+       ]
+      ]
+     },
+     {
       "id": "EP1/HERENCIA",
       "tipo": "tira",
-      "x": 1460,
-      "y": 920,
+      "x": 1670,
+      "y": 1140,
       "ancho": 380,
       "en": -1,
       "texto": [
@@ -20814,7 +22057,7 @@
      {
       "id": "EP1/V_PLAYA2",
       "tipo": "ventana",
-      "x": 1745,
+      "x": 1645,
       "y": 1500,
       "ancho": 640,
       "en": -1,
@@ -22347,11 +23590,26 @@
     "flechas": [
      {
       "de": [
-       1033,
-       843
+       1004,
+       612
       ],
       "a": [
-       1030,
+       652,
+       632
+      ],
+      "tipo": "dinero",
+      "texto": "SEGÚN UNA CARTA DE 1818",
+      "en": -1,
+      "lado": 1,
+      "foco": []
+     },
+     {
+      "de": [
+       533,
+       853
+      ],
+      "a": [
+       530,
        822
       ],
       "tipo": "cargo",
@@ -22362,11 +23620,11 @@
      },
      {
       "de": [
-       1033,
-       843
+       533,
+       853
       ],
       "a": [
-       1030,
+       530,
        822
       ],
       "tipo": "cargo",
@@ -22671,6 +23929,71 @@
         "alto": 86
        }
       ],
+      "ciclos": {
+       "camina": {
+        "cuadros": [
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6",
+         "ciclos/camina-der-7",
+         "ciclos/camina-der-8"
+        ],
+        "cps": 9
+       },
+       "asoma": {
+        "cuadros": [
+         "ciclos/asoma-der-1",
+         "ciclos/asoma-der-2",
+         "ciclos/asoma-der-3",
+         "ciclos/asoma-der-4"
+        ],
+        "cps": 3.2
+       },
+       "sentado": {
+        "cuadros": [
+         "ciclos/sentado-1",
+         "ciclos/sentado-2",
+         "ciclos/sentado-3",
+         "ciclos/sentado-4"
+        ],
+        "cps": 1.1,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
+       }
+      },
+      "medidas": {
+       "ciclos/camina-der-1": 1.03,
+       "ciclos/camina-der-2": 1.03,
+       "ciclos/camina-der-3": 1.03,
+       "ciclos/camina-der-4": 1.03,
+       "ciclos/camina-der-5": 1.03,
+       "ciclos/camina-der-6": 1.03,
+       "ciclos/camina-der-7": 1.03,
+       "ciclos/camina-der-8": 1.03,
+       "ciclos/asoma-der-1": 1.0,
+       "ciclos/asoma-der-2": 1.0,
+       "ciclos/asoma-der-3": 1.0,
+       "ciclos/asoma-der-4": 1.0,
+       "ciclos/sentado-1": 0.76,
+       "ciclos/sentado-2": 0.76,
+       "ciclos/sentado-3": 0.76,
+       "ciclos/sentado-4": 0.76,
+       "ciclos/espaldas-1": 1.03,
+       "ciclos/espaldas-2": 1.03,
+       "ciclos/espaldas-3": 1.03,
+       "ciclos/espaldas-4": 1.03
+      },
       "sale": 32.72
      },
      {
@@ -22712,27 +24035,84 @@
       "ciclos": {
        "vuela": {
         "cuadros": [
-         "vuela-arriba",
-         "vuela-abajo"
+         "ciclos/vuelo-der-1",
+         "ciclos/vuelo-der-2",
+         "ciclos/vuelo-der-3",
+         "ciclos/vuelo-der-4",
+         "ciclos/vuelo-der-5",
+         "ciclos/vuelo-der-6",
+         "ciclos/vuelo-der-7",
+         "ciclos/vuelo-der-8"
         ],
-        "cps": 10,
-        "vaiven": true
+        "cps": 12
        },
        "aterriza": {
         "cuadros": [
-         "aterriza"
+         "ciclos/aterriza-der-1",
+         "ciclos/aterriza-der-2",
+         "ciclos/aterriza-der-3",
+         "ciclos/aterriza-der-4"
         ],
         "cps": 1
        },
-       "mira": {
+       "camina": {
         "cuadros": [
-         "ladeado",
-         "frente",
-         "ladeado",
-         "perfil"
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6"
         ],
-        "cps": 0.8
+        "cps": 8
+       },
+       "espia": {
+        "cuadros": [
+         "ciclos/espia-1",
+         "ciclos/espia-2",
+         "ciclos/espia-3",
+         "ciclos/espia-4"
+        ],
+        "cps": 1.6,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
        }
+      },
+      "medidas": {
+       "ciclos/vuelo-der-1": 0.9,
+       "ciclos/vuelo-der-2": 0.9,
+       "ciclos/vuelo-der-3": 0.9,
+       "ciclos/vuelo-der-4": 0.9,
+       "ciclos/vuelo-der-5": 0.9,
+       "ciclos/vuelo-der-6": 0.9,
+       "ciclos/vuelo-der-7": 0.9,
+       "ciclos/vuelo-der-8": 0.9,
+       "ciclos/aterriza-der-1": 0.95,
+       "ciclos/aterriza-der-2": 0.95,
+       "ciclos/aterriza-der-3": 0.95,
+       "ciclos/aterriza-der-4": 0.95,
+       "ciclos/camina-der-1": 0.85,
+       "ciclos/camina-der-2": 0.85,
+       "ciclos/camina-der-3": 0.85,
+       "ciclos/camina-der-4": 0.85,
+       "ciclos/camina-der-5": 0.85,
+       "ciclos/camina-der-6": 0.85,
+       "ciclos/espia-1": 1.0,
+       "ciclos/espia-2": 1.0,
+       "ciclos/espia-3": 1.0,
+       "ciclos/espia-4": 1.0,
+       "ciclos/espaldas-1": 0.85,
+       "ciclos/espaldas-2": 0.85,
+       "ciclos/espaldas-3": 0.85,
+       "ciclos/espaldas-4": 0.85
       },
       "sale": 58.88
      }
@@ -25665,7 +27045,7 @@
      {
       "id": "EP1/PEZUELA",
       "tipo": "foto",
-      "x": 1010,
+      "x": 510,
       "y": 640,
       "ancho": 210,
       "en": -1,
@@ -25693,7 +27073,7 @@
      {
       "id": "EP1/CITA_PEZ",
       "tipo": "tira",
-      "x": 510,
+      "x": 10,
       "y": 640,
       "ancho": 520,
       "en": -1,
@@ -25712,10 +27092,126 @@
       ]
      },
      {
+      "id": "EP1/COMERC10",
+      "tipo": "ficha",
+      "x": 1210,
+      "y": 600,
+      "ancho": 380,
+      "en": -1,
+      "titulo": "LIMA, 1818 · UNA CARTA",
+      "texto": "UNOS COMERCIANTES",
+      "sub": "Q, P. 121, N. 150",
+      "tam": 27,
+      "rot": 1.5,
+      "alto": 134,
+      "apaga": [
+       [
+        0,
+        116.19
+       ]
+      ]
+     },
+     {
+      "id": "EP1/BOLSA300",
+      "tipo": "recorte",
+      "x": 900,
+      "y": 820,
+      "ancho": 160,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png",
+      "z": 120,
+      "rot": -6,
+      "desde": [
+       240,
+       -60
+      ],
+      "apaga": [
+       [
+        0,
+        116.19
+       ]
+      ]
+     },
+     {
+      "id": "EP1/T300",
+      "tipo": "ficha",
+      "x": 1230,
+      "y": 870,
+      "ancho": 400,
+      "en": -1,
+      "titulo": "300 000 PESOS",
+      "texto": "A CAMBIO: AZÚCAR Y TABACO SIN IMPUESTOS, EN LOS BARCOS DE UNA EXPEDICIÓN MILITAR",
+      "sub": "SEGÚN UNA CARTA DE 1818 · Q, P. 121, N. 150",
+      "tam": 26,
+      "filete": "#b3261e",
+      "rot": -1,
+      "alto": 148,
+      "apaga": [
+       [
+        0,
+        116.19
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CASTELL10",
+      "tipo": "foto",
+      "x": 820,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
+      "pie": "CASTELLDOSRIUS",
+      "bando": "investigado",
+      "rot": -2,
+      "apaga": [
+       [
+        0,
+        116.19
+       ]
+      ]
+     },
+     {
+      "id": "EP1/AMAT10",
+      "tipo": "foto",
+      "x": 1010,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
+      "pie": "AMAT",
+      "bando": "investigado",
+      "rot": 1.5,
+      "apaga": [
+       [
+        0,
+        116.19
+       ]
+      ]
+     },
+     {
+      "id": "EP1/TRES10",
+      "tipo": "tira",
+      "x": 915,
+      "y": 1540,
+      "ancho": 520,
+      "en": -1,
+      "texto": "LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON",
+      "sub": "DE LOS QUE QUIROZ COMPARA · P. 123",
+      "tam": 25,
+      "filete": "#7B2D18",
+      "apaga": [
+       [
+        0,
+        116.19
+       ]
+      ]
+     },
+     {
       "id": "EP1/LASERNA",
       "tipo": "foto",
-      "x": 1050,
-      "y": 1000,
+      "x": 550,
+      "y": 1010,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-serna.png",
@@ -25731,9 +27227,9 @@
      {
       "id": "EP1/GOLPE",
       "tipo": "tira",
-      "x": 550,
-      "y": 1040,
-      "ancho": 600,
+      "x": 990,
+      "y": 1060,
+      "ancho": 560,
       "en": -1,
       "texto": [
        "«QUIZÁS FUERA EL PRIMER GOLPE",
@@ -25749,15 +27245,36 @@
       ]
      },
      {
-      "id": "EP1/CREDITO",
+      "id": "EP1/CAUSA",
       "tipo": "tira",
-      "x": 420,
-      "y": 850,
+      "x": -130,
+      "y": 820,
       "ancho": 600,
       "en": -1,
-      "texto": "CRÉDITO PÚBLICO = PRÉSTAMOS CON INTERÉS AL TESORO",
-      "sub": "DESDE 1777 · Q, P. 115; P. 119",
+      "texto": [
+       "LOS GASTOS MILITARES VACÍAN EL TESORO",
+       "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"
+      ],
+      "sub": "Q, P. 115; P. 119; P. 129",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        116.19
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CREDITO",
+      "tipo": "tira",
+      "x": -130,
+      "y": 1040,
+      "ancho": 600,
+      "en": -1,
+      "texto": "PRÉSTAMOS CON INTERÉS AL TESORO · DESDE 1777",
+      "sub": "Q, P. 115; P. 119",
       "tam": 26,
+      "filete": "#b3261e",
       "apaga": [
        [
         0,
@@ -25768,8 +27285,8 @@
      {
       "id": "EP1/PAGARE",
       "tipo": "recorte",
-      "x": 320,
-      "y": 1230,
+      "x": -210,
+      "y": 1290,
       "ancho": 240,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/pagare.png",
@@ -25785,8 +27302,8 @@
      {
       "id": "EP1/OFICIAL",
       "tipo": "recorte",
-      "x": 730,
-      "y": 1400,
+      "x": 230,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-oficial-colonial.png",
@@ -25802,8 +27319,8 @@
      {
       "id": "EP1/CAUDILLO",
       "tipo": "recorte",
-      "x": 990,
-      "y": 1400,
+      "x": 490,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-caudillo.png",
@@ -25819,8 +27336,8 @@
      {
       "id": "EP1/HEREDAN",
       "tipo": "tira",
-      "x": 860,
-      "y": 1690,
+      "x": 360,
+      "y": 1710,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -25839,7 +27356,7 @@
      {
       "id": "EP1/V_LONDRES",
       "tipo": "ventana",
-      "x": 2240,
+      "x": 2220,
       "y": 900,
       "ancho": 640,
       "en": -1,
@@ -25878,7 +27395,7 @@
      {
       "id": "EP1/BONO",
       "tipo": "recorte",
-      "x": 1480,
+      "x": 1670,
       "y": 690,
       "ancho": 260,
       "en": -1,
@@ -25893,10 +27410,27 @@
       ]
      },
      {
+      "id": "EP1/DOSVECES",
+      "tipo": "tira",
+      "x": 1670,
+      "y": 920,
+      "ancho": 380,
+      "en": -1,
+      "texto": "DOS PRÉSTAMOS EN LONDRES",
+      "sub": "1822 Y ENERO DE 1825 · Q, PP. 138-139",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        116.19
+       ]
+      ]
+     },
+     {
       "id": "EP1/HERENCIA",
       "tipo": "tira",
-      "x": 1460,
-      "y": 920,
+      "x": 1670,
+      "y": 1140,
       "ancho": 380,
       "en": -1,
       "texto": [
@@ -25917,7 +27451,7 @@
      {
       "id": "EP1/V_PLAYA2",
       "tipo": "ventana",
-      "x": 1745,
+      "x": 1645,
       "y": 1500,
       "ancho": 640,
       "en": -1,
@@ -27908,11 +29442,26 @@
     "flechas": [
      {
       "de": [
-       1033,
-       843
+       1004,
+       612
       ],
       "a": [
-       1030,
+       652,
+       632
+      ],
+      "tipo": "dinero",
+      "texto": "SEGÚN UNA CARTA DE 1818",
+      "en": -1,
+      "lado": 1,
+      "foco": []
+     },
+     {
+      "de": [
+       533,
+       853
+      ],
+      "a": [
+       530,
        822
       ],
       "tipo": "cargo",
@@ -27923,11 +29472,11 @@
      },
      {
       "de": [
-       1033,
-       843
+       533,
+       853
       ],
       "a": [
-       1030,
+       530,
        822
       ],
       "tipo": "cargo",
@@ -28318,6 +29867,71 @@
         "alto": 110
        }
       ],
+      "ciclos": {
+       "camina": {
+        "cuadros": [
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6",
+         "ciclos/camina-der-7",
+         "ciclos/camina-der-8"
+        ],
+        "cps": 9
+       },
+       "asoma": {
+        "cuadros": [
+         "ciclos/asoma-der-1",
+         "ciclos/asoma-der-2",
+         "ciclos/asoma-der-3",
+         "ciclos/asoma-der-4"
+        ],
+        "cps": 3.2
+       },
+       "sentado": {
+        "cuadros": [
+         "ciclos/sentado-1",
+         "ciclos/sentado-2",
+         "ciclos/sentado-3",
+         "ciclos/sentado-4"
+        ],
+        "cps": 1.1,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
+       }
+      },
+      "medidas": {
+       "ciclos/camina-der-1": 1.03,
+       "ciclos/camina-der-2": 1.03,
+       "ciclos/camina-der-3": 1.03,
+       "ciclos/camina-der-4": 1.03,
+       "ciclos/camina-der-5": 1.03,
+       "ciclos/camina-der-6": 1.03,
+       "ciclos/camina-der-7": 1.03,
+       "ciclos/camina-der-8": 1.03,
+       "ciclos/asoma-der-1": 1.0,
+       "ciclos/asoma-der-2": 1.0,
+       "ciclos/asoma-der-3": 1.0,
+       "ciclos/asoma-der-4": 1.0,
+       "ciclos/sentado-1": 0.76,
+       "ciclos/sentado-2": 0.76,
+       "ciclos/sentado-3": 0.76,
+       "ciclos/sentado-4": 0.76,
+       "ciclos/espaldas-1": 1.03,
+       "ciclos/espaldas-2": 1.03,
+       "ciclos/espaldas-3": 1.03,
+       "ciclos/espaldas-4": 1.03
+      },
       "sale": 26.3
      }
     ],
@@ -31178,7 +32792,7 @@
      {
       "id": "EP1/PEZUELA",
       "tipo": "foto",
-      "x": 1010,
+      "x": 510,
       "y": 640,
       "ancho": 210,
       "en": -1,
@@ -31206,7 +32820,7 @@
      {
       "id": "EP1/CITA_PEZ",
       "tipo": "tira",
-      "x": 510,
+      "x": 10,
       "y": 640,
       "ancho": 520,
       "en": -1,
@@ -31225,10 +32839,126 @@
       ]
      },
      {
+      "id": "EP1/COMERC10",
+      "tipo": "ficha",
+      "x": 1210,
+      "y": 600,
+      "ancho": 380,
+      "en": -1,
+      "titulo": "LIMA, 1818 · UNA CARTA",
+      "texto": "UNOS COMERCIANTES",
+      "sub": "Q, P. 121, N. 150",
+      "tam": 27,
+      "rot": 1.5,
+      "alto": 134,
+      "apaga": [
+       [
+        0,
+        102.89
+       ]
+      ]
+     },
+     {
+      "id": "EP1/BOLSA300",
+      "tipo": "recorte",
+      "x": 900,
+      "y": 820,
+      "ancho": 160,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png",
+      "z": 120,
+      "rot": -6,
+      "desde": [
+       240,
+       -60
+      ],
+      "apaga": [
+       [
+        0,
+        102.89
+       ]
+      ]
+     },
+     {
+      "id": "EP1/T300",
+      "tipo": "ficha",
+      "x": 1230,
+      "y": 870,
+      "ancho": 400,
+      "en": -1,
+      "titulo": "300 000 PESOS",
+      "texto": "A CAMBIO: AZÚCAR Y TABACO SIN IMPUESTOS, EN LOS BARCOS DE UNA EXPEDICIÓN MILITAR",
+      "sub": "SEGÚN UNA CARTA DE 1818 · Q, P. 121, N. 150",
+      "tam": 26,
+      "filete": "#b3261e",
+      "rot": -1,
+      "alto": 148,
+      "apaga": [
+       [
+        0,
+        102.89
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CASTELL10",
+      "tipo": "foto",
+      "x": 820,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
+      "pie": "CASTELLDOSRIUS",
+      "bando": "investigado",
+      "rot": -2,
+      "apaga": [
+       [
+        0,
+        102.89
+       ]
+      ]
+     },
+     {
+      "id": "EP1/AMAT10",
+      "tipo": "foto",
+      "x": 1010,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
+      "pie": "AMAT",
+      "bando": "investigado",
+      "rot": 1.5,
+      "apaga": [
+       [
+        0,
+        102.89
+       ]
+      ]
+     },
+     {
+      "id": "EP1/TRES10",
+      "tipo": "tira",
+      "x": 915,
+      "y": 1540,
+      "ancho": 520,
+      "en": -1,
+      "texto": "LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON",
+      "sub": "DE LOS QUE QUIROZ COMPARA · P. 123",
+      "tam": 25,
+      "filete": "#7B2D18",
+      "apaga": [
+       [
+        0,
+        102.89
+       ]
+      ]
+     },
+     {
       "id": "EP1/LASERNA",
       "tipo": "foto",
-      "x": 1050,
-      "y": 1000,
+      "x": 550,
+      "y": 1010,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-serna.png",
@@ -31244,9 +32974,9 @@
      {
       "id": "EP1/GOLPE",
       "tipo": "tira",
-      "x": 550,
-      "y": 1040,
-      "ancho": 600,
+      "x": 990,
+      "y": 1060,
+      "ancho": 560,
       "en": -1,
       "texto": [
        "«QUIZÁS FUERA EL PRIMER GOLPE",
@@ -31262,15 +32992,36 @@
       ]
      },
      {
-      "id": "EP1/CREDITO",
+      "id": "EP1/CAUSA",
       "tipo": "tira",
-      "x": 420,
-      "y": 850,
+      "x": -130,
+      "y": 820,
       "ancho": 600,
       "en": -1,
-      "texto": "CRÉDITO PÚBLICO = PRÉSTAMOS CON INTERÉS AL TESORO",
-      "sub": "DESDE 1777 · Q, P. 115; P. 119",
+      "texto": [
+       "LOS GASTOS MILITARES VACÍAN EL TESORO",
+       "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"
+      ],
+      "sub": "Q, P. 115; P. 119; P. 129",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        102.89
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CREDITO",
+      "tipo": "tira",
+      "x": -130,
+      "y": 1040,
+      "ancho": 600,
+      "en": -1,
+      "texto": "PRÉSTAMOS CON INTERÉS AL TESORO · DESDE 1777",
+      "sub": "Q, P. 115; P. 119",
       "tam": 26,
+      "filete": "#b3261e",
       "apaga": [
        [
         0,
@@ -31281,8 +33032,8 @@
      {
       "id": "EP1/PAGARE",
       "tipo": "recorte",
-      "x": 320,
-      "y": 1230,
+      "x": -210,
+      "y": 1290,
       "ancho": 240,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/pagare.png",
@@ -31298,8 +33049,8 @@
      {
       "id": "EP1/OFICIAL",
       "tipo": "recorte",
-      "x": 730,
-      "y": 1400,
+      "x": 230,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-oficial-colonial.png",
@@ -31315,8 +33066,8 @@
      {
       "id": "EP1/CAUDILLO",
       "tipo": "recorte",
-      "x": 990,
-      "y": 1400,
+      "x": 490,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-caudillo.png",
@@ -31332,8 +33083,8 @@
      {
       "id": "EP1/HEREDAN",
       "tipo": "tira",
-      "x": 860,
-      "y": 1690,
+      "x": 360,
+      "y": 1710,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -31352,7 +33103,7 @@
      {
       "id": "EP1/V_LONDRES",
       "tipo": "ventana",
-      "x": 2240,
+      "x": 2220,
       "y": 900,
       "ancho": 640,
       "en": -1,
@@ -31391,7 +33142,7 @@
      {
       "id": "EP1/BONO",
       "tipo": "recorte",
-      "x": 1480,
+      "x": 1670,
       "y": 690,
       "ancho": 260,
       "en": -1,
@@ -31406,10 +33157,27 @@
       ]
      },
      {
+      "id": "EP1/DOSVECES",
+      "tipo": "tira",
+      "x": 1670,
+      "y": 920,
+      "ancho": 380,
+      "en": -1,
+      "texto": "DOS PRÉSTAMOS EN LONDRES",
+      "sub": "1822 Y ENERO DE 1825 · Q, PP. 138-139",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        102.89
+       ]
+      ]
+     },
+     {
       "id": "EP1/HERENCIA",
       "tipo": "tira",
-      "x": 1460,
-      "y": 920,
+      "x": 1670,
+      "y": 1140,
       "ancho": 380,
       "en": -1,
       "texto": [
@@ -31430,7 +33198,7 @@
      {
       "id": "EP1/V_PLAYA2",
       "tipo": "ventana",
-      "x": 1745,
+      "x": 1645,
       "y": 1500,
       "ancho": 640,
       "en": -1,
@@ -33501,11 +35269,26 @@
     "flechas": [
      {
       "de": [
-       1033,
-       843
+       1004,
+       612
       ],
       "a": [
-       1030,
+       652,
+       632
+      ],
+      "tipo": "dinero",
+      "texto": "SEGÚN UNA CARTA DE 1818",
+      "en": -1,
+      "lado": 1,
+      "foco": []
+     },
+     {
+      "de": [
+       533,
+       853
+      ],
+      "a": [
+       530,
        822
       ],
       "tipo": "cargo",
@@ -33516,11 +35299,11 @@
      },
      {
       "de": [
-       1033,
-       843
+       533,
+       853
       ],
       "a": [
-       1030,
+       530,
        822
       ],
       "tipo": "cargo",
@@ -36841,7 +38624,7 @@
      {
       "id": "EP1/PEZUELA",
       "tipo": "foto",
-      "x": 1010,
+      "x": 510,
       "y": 640,
       "ancho": 210,
       "en": -1,
@@ -36869,7 +38652,7 @@
      {
       "id": "EP1/CITA_PEZ",
       "tipo": "tira",
-      "x": 510,
+      "x": 10,
       "y": 640,
       "ancho": 520,
       "en": -1,
@@ -36888,10 +38671,126 @@
       ]
      },
      {
+      "id": "EP1/COMERC10",
+      "tipo": "ficha",
+      "x": 1210,
+      "y": 600,
+      "ancho": 380,
+      "en": -1,
+      "titulo": "LIMA, 1818 · UNA CARTA",
+      "texto": "UNOS COMERCIANTES",
+      "sub": "Q, P. 121, N. 150",
+      "tam": 27,
+      "rot": 1.5,
+      "alto": 134,
+      "apaga": [
+       [
+        0,
+        107.97
+       ]
+      ]
+     },
+     {
+      "id": "EP1/BOLSA300",
+      "tipo": "recorte",
+      "x": 900,
+      "y": 820,
+      "ancho": 160,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png",
+      "z": 120,
+      "rot": -6,
+      "desde": [
+       240,
+       -60
+      ],
+      "apaga": [
+       [
+        0,
+        107.97
+       ]
+      ]
+     },
+     {
+      "id": "EP1/T300",
+      "tipo": "ficha",
+      "x": 1230,
+      "y": 870,
+      "ancho": 400,
+      "en": -1,
+      "titulo": "300 000 PESOS",
+      "texto": "A CAMBIO: AZÚCAR Y TABACO SIN IMPUESTOS, EN LOS BARCOS DE UNA EXPEDICIÓN MILITAR",
+      "sub": "SEGÚN UNA CARTA DE 1818 · Q, P. 121, N. 150",
+      "tam": 26,
+      "filete": "#b3261e",
+      "rot": -1,
+      "alto": 148,
+      "apaga": [
+       [
+        0,
+        107.97
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CASTELL10",
+      "tipo": "foto",
+      "x": 820,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
+      "pie": "CASTELLDOSRIUS",
+      "bando": "investigado",
+      "rot": -2,
+      "apaga": [
+       [
+        0,
+        107.97
+       ]
+      ]
+     },
+     {
+      "id": "EP1/AMAT10",
+      "tipo": "foto",
+      "x": 1010,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
+      "pie": "AMAT",
+      "bando": "investigado",
+      "rot": 1.5,
+      "apaga": [
+       [
+        0,
+        107.97
+       ]
+      ]
+     },
+     {
+      "id": "EP1/TRES10",
+      "tipo": "tira",
+      "x": 915,
+      "y": 1540,
+      "ancho": 520,
+      "en": -1,
+      "texto": "LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON",
+      "sub": "DE LOS QUE QUIROZ COMPARA · P. 123",
+      "tam": 25,
+      "filete": "#7B2D18",
+      "apaga": [
+       [
+        0,
+        107.97
+       ]
+      ]
+     },
+     {
       "id": "EP1/LASERNA",
       "tipo": "foto",
-      "x": 1050,
-      "y": 1000,
+      "x": 550,
+      "y": 1010,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-serna.png",
@@ -36907,9 +38806,9 @@
      {
       "id": "EP1/GOLPE",
       "tipo": "tira",
-      "x": 550,
-      "y": 1040,
-      "ancho": 600,
+      "x": 990,
+      "y": 1060,
+      "ancho": 560,
       "en": -1,
       "texto": [
        "«QUIZÁS FUERA EL PRIMER GOLPE",
@@ -36925,15 +38824,36 @@
       ]
      },
      {
-      "id": "EP1/CREDITO",
+      "id": "EP1/CAUSA",
       "tipo": "tira",
-      "x": 420,
-      "y": 850,
+      "x": -130,
+      "y": 820,
       "ancho": 600,
       "en": -1,
-      "texto": "CRÉDITO PÚBLICO = PRÉSTAMOS CON INTERÉS AL TESORO",
-      "sub": "DESDE 1777 · Q, P. 115; P. 119",
+      "texto": [
+       "LOS GASTOS MILITARES VACÍAN EL TESORO",
+       "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"
+      ],
+      "sub": "Q, P. 115; P. 119; P. 129",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        107.97
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CREDITO",
+      "tipo": "tira",
+      "x": -130,
+      "y": 1040,
+      "ancho": 600,
+      "en": -1,
+      "texto": "PRÉSTAMOS CON INTERÉS AL TESORO · DESDE 1777",
+      "sub": "Q, P. 115; P. 119",
       "tam": 26,
+      "filete": "#b3261e",
       "apaga": [
        [
         0,
@@ -36944,8 +38864,8 @@
      {
       "id": "EP1/PAGARE",
       "tipo": "recorte",
-      "x": 320,
-      "y": 1230,
+      "x": -210,
+      "y": 1290,
       "ancho": 240,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/pagare.png",
@@ -36961,8 +38881,8 @@
      {
       "id": "EP1/OFICIAL",
       "tipo": "recorte",
-      "x": 730,
-      "y": 1400,
+      "x": 230,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-oficial-colonial.png",
@@ -36978,8 +38898,8 @@
      {
       "id": "EP1/CAUDILLO",
       "tipo": "recorte",
-      "x": 990,
-      "y": 1400,
+      "x": 490,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-caudillo.png",
@@ -36995,8 +38915,8 @@
      {
       "id": "EP1/HEREDAN",
       "tipo": "tira",
-      "x": 860,
-      "y": 1690,
+      "x": 360,
+      "y": 1710,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -37015,7 +38935,7 @@
      {
       "id": "EP1/V_LONDRES",
       "tipo": "ventana",
-      "x": 2240,
+      "x": 2220,
       "y": 900,
       "ancho": 640,
       "en": -1,
@@ -37054,7 +38974,7 @@
      {
       "id": "EP1/BONO",
       "tipo": "recorte",
-      "x": 1480,
+      "x": 1670,
       "y": 690,
       "ancho": 260,
       "en": -1,
@@ -37069,10 +38989,27 @@
       ]
      },
      {
+      "id": "EP1/DOSVECES",
+      "tipo": "tira",
+      "x": 1670,
+      "y": 920,
+      "ancho": 380,
+      "en": -1,
+      "texto": "DOS PRÉSTAMOS EN LONDRES",
+      "sub": "1822 Y ENERO DE 1825 · Q, PP. 138-139",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        107.97
+       ]
+      ]
+     },
+     {
       "id": "EP1/HERENCIA",
       "tipo": "tira",
-      "x": 1460,
-      "y": 920,
+      "x": 1670,
+      "y": 1140,
       "ancho": 380,
       "en": -1,
       "texto": [
@@ -37093,7 +39030,7 @@
      {
       "id": "EP1/V_PLAYA2",
       "tipo": "ventana",
-      "x": 1745,
+      "x": 1645,
       "y": 1500,
       "ancho": 640,
       "en": -1,
@@ -39610,11 +41547,26 @@
     "flechas": [
      {
       "de": [
-       1033,
-       843
+       1004,
+       612
       ],
       "a": [
-       1030,
+       652,
+       632
+      ],
+      "tipo": "dinero",
+      "texto": "SEGÚN UNA CARTA DE 1818",
+      "en": -1,
+      "lado": 1,
+      "foco": []
+     },
+     {
+      "de": [
+       533,
+       853
+      ],
+      "a": [
+       530,
        822
       ],
       "tipo": "cargo",
@@ -39625,11 +41577,11 @@
      },
      {
       "de": [
-       1033,
-       843
+       533,
+       853
       ],
       "a": [
-       1030,
+       530,
        822
       ],
       "tipo": "cargo",
@@ -40075,27 +42027,84 @@
       "ciclos": {
        "vuela": {
         "cuadros": [
-         "vuela-arriba",
-         "vuela-abajo"
+         "ciclos/vuelo-der-1",
+         "ciclos/vuelo-der-2",
+         "ciclos/vuelo-der-3",
+         "ciclos/vuelo-der-4",
+         "ciclos/vuelo-der-5",
+         "ciclos/vuelo-der-6",
+         "ciclos/vuelo-der-7",
+         "ciclos/vuelo-der-8"
         ],
-        "cps": 10,
-        "vaiven": true
+        "cps": 12
        },
        "aterriza": {
         "cuadros": [
-         "aterriza"
+         "ciclos/aterriza-der-1",
+         "ciclos/aterriza-der-2",
+         "ciclos/aterriza-der-3",
+         "ciclos/aterriza-der-4"
         ],
         "cps": 1
        },
-       "mira": {
+       "camina": {
         "cuadros": [
-         "ladeado",
-         "frente",
-         "ladeado",
-         "perfil"
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6"
         ],
-        "cps": 0.8
+        "cps": 8
+       },
+       "espia": {
+        "cuadros": [
+         "ciclos/espia-1",
+         "ciclos/espia-2",
+         "ciclos/espia-3",
+         "ciclos/espia-4"
+        ],
+        "cps": 1.6,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
        }
+      },
+      "medidas": {
+       "ciclos/vuelo-der-1": 0.9,
+       "ciclos/vuelo-der-2": 0.9,
+       "ciclos/vuelo-der-3": 0.9,
+       "ciclos/vuelo-der-4": 0.9,
+       "ciclos/vuelo-der-5": 0.9,
+       "ciclos/vuelo-der-6": 0.9,
+       "ciclos/vuelo-der-7": 0.9,
+       "ciclos/vuelo-der-8": 0.9,
+       "ciclos/aterriza-der-1": 0.95,
+       "ciclos/aterriza-der-2": 0.95,
+       "ciclos/aterriza-der-3": 0.95,
+       "ciclos/aterriza-der-4": 0.95,
+       "ciclos/camina-der-1": 0.85,
+       "ciclos/camina-der-2": 0.85,
+       "ciclos/camina-der-3": 0.85,
+       "ciclos/camina-der-4": 0.85,
+       "ciclos/camina-der-5": 0.85,
+       "ciclos/camina-der-6": 0.85,
+       "ciclos/espia-1": 1.0,
+       "ciclos/espia-2": 1.0,
+       "ciclos/espia-3": 1.0,
+       "ciclos/espia-4": 1.0,
+       "ciclos/espaldas-1": 0.85,
+       "ciclos/espaldas-2": 0.85,
+       "ciclos/espaldas-3": 0.85,
+       "ciclos/espaldas-4": 0.85
       },
       "sale": 88.52
      }
@@ -43331,7 +45340,7 @@
      {
       "id": "EP1/PEZUELA",
       "tipo": "foto",
-      "x": 1010,
+      "x": 510,
       "y": 640,
       "ancho": 210,
       "en": -1,
@@ -43359,7 +45368,7 @@
      {
       "id": "EP1/CITA_PEZ",
       "tipo": "tira",
-      "x": 510,
+      "x": 10,
       "y": 640,
       "ancho": 520,
       "en": -1,
@@ -43378,10 +45387,126 @@
       ]
      },
      {
+      "id": "EP1/COMERC10",
+      "tipo": "ficha",
+      "x": 1210,
+      "y": 600,
+      "ancho": 380,
+      "en": -1,
+      "titulo": "LIMA, 1818 · UNA CARTA",
+      "texto": "UNOS COMERCIANTES",
+      "sub": "Q, P. 121, N. 150",
+      "tam": 27,
+      "rot": 1.5,
+      "alto": 134,
+      "apaga": [
+       [
+        0,
+        188.17
+       ]
+      ]
+     },
+     {
+      "id": "EP1/BOLSA300",
+      "tipo": "recorte",
+      "x": 900,
+      "y": 820,
+      "ancho": 160,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png",
+      "z": 120,
+      "rot": -6,
+      "desde": [
+       240,
+       -60
+      ],
+      "apaga": [
+       [
+        0,
+        188.17
+       ]
+      ]
+     },
+     {
+      "id": "EP1/T300",
+      "tipo": "ficha",
+      "x": 1230,
+      "y": 870,
+      "ancho": 400,
+      "en": -1,
+      "titulo": "300 000 PESOS",
+      "texto": "A CAMBIO: AZÚCAR Y TABACO SIN IMPUESTOS, EN LOS BARCOS DE UNA EXPEDICIÓN MILITAR",
+      "sub": "SEGÚN UNA CARTA DE 1818 · Q, P. 121, N. 150",
+      "tam": 26,
+      "filete": "#b3261e",
+      "rot": -1,
+      "alto": 148,
+      "apaga": [
+       [
+        0,
+        188.17
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CASTELL10",
+      "tipo": "foto",
+      "x": 820,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
+      "pie": "CASTELLDOSRIUS",
+      "bando": "investigado",
+      "rot": -2,
+      "apaga": [
+       [
+        0,
+        188.17
+       ]
+      ]
+     },
+     {
+      "id": "EP1/AMAT10",
+      "tipo": "foto",
+      "x": 1010,
+      "y": 1330,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
+      "pie": "AMAT",
+      "bando": "investigado",
+      "rot": 1.5,
+      "apaga": [
+       [
+        0,
+        188.17
+       ]
+      ]
+     },
+     {
+      "id": "EP1/TRES10",
+      "tipo": "tira",
+      "x": 915,
+      "y": 1540,
+      "ancho": 520,
+      "en": -1,
+      "texto": "LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON",
+      "sub": "DE LOS QUE QUIROZ COMPARA · P. 123",
+      "tam": 25,
+      "filete": "#7B2D18",
+      "apaga": [
+       [
+        0,
+        188.17
+       ]
+      ]
+     },
+     {
       "id": "EP1/LASERNA",
       "tipo": "foto",
-      "x": 1050,
-      "y": 1000,
+      "x": 550,
+      "y": 1010,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-serna.png",
@@ -43397,9 +45522,9 @@
      {
       "id": "EP1/GOLPE",
       "tipo": "tira",
-      "x": 550,
-      "y": 1040,
-      "ancho": 600,
+      "x": 990,
+      "y": 1060,
+      "ancho": 560,
       "en": -1,
       "texto": [
        "«QUIZÁS FUERA EL PRIMER GOLPE",
@@ -43415,15 +45540,36 @@
       ]
      },
      {
-      "id": "EP1/CREDITO",
+      "id": "EP1/CAUSA",
       "tipo": "tira",
-      "x": 420,
-      "y": 850,
+      "x": -130,
+      "y": 820,
       "ancho": 600,
       "en": -1,
-      "texto": "CRÉDITO PÚBLICO = PRÉSTAMOS CON INTERÉS AL TESORO",
-      "sub": "DESDE 1777 · Q, P. 115; P. 119",
+      "texto": [
+       "LOS GASTOS MILITARES VACÍAN EL TESORO",
+       "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"
+      ],
+      "sub": "Q, P. 115; P. 119; P. 129",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        188.17
+       ]
+      ]
+     },
+     {
+      "id": "EP1/CREDITO",
+      "tipo": "tira",
+      "x": -130,
+      "y": 1040,
+      "ancho": 600,
+      "en": -1,
+      "texto": "PRÉSTAMOS CON INTERÉS AL TESORO · DESDE 1777",
+      "sub": "Q, P. 115; P. 119",
       "tam": 26,
+      "filete": "#b3261e",
       "apaga": [
        [
         0,
@@ -43434,8 +45580,8 @@
      {
       "id": "EP1/PAGARE",
       "tipo": "recorte",
-      "x": 320,
-      "y": 1230,
+      "x": -210,
+      "y": 1290,
       "ancho": 240,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/pagare.png",
@@ -43451,8 +45597,8 @@
      {
       "id": "EP1/OFICIAL",
       "tipo": "recorte",
-      "x": 730,
-      "y": 1400,
+      "x": 230,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-oficial-colonial.png",
@@ -43468,8 +45614,8 @@
      {
       "id": "EP1/CAUDILLO",
       "tipo": "recorte",
-      "x": 990,
-      "y": 1400,
+      "x": 490,
+      "y": 1420,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-caudillo.png",
@@ -43485,8 +45631,8 @@
      {
       "id": "EP1/HEREDAN",
       "tipo": "tira",
-      "x": 860,
-      "y": 1690,
+      "x": 360,
+      "y": 1710,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -43505,7 +45651,7 @@
      {
       "id": "EP1/V_LONDRES",
       "tipo": "ventana",
-      "x": 2240,
+      "x": 2220,
       "y": 900,
       "ancho": 640,
       "en": -1,
@@ -43544,7 +45690,7 @@
      {
       "id": "EP1/BONO",
       "tipo": "recorte",
-      "x": 1480,
+      "x": 1670,
       "y": 690,
       "ancho": 260,
       "en": -1,
@@ -43559,10 +45705,27 @@
       ]
      },
      {
+      "id": "EP1/DOSVECES",
+      "tipo": "tira",
+      "x": 1670,
+      "y": 920,
+      "ancho": 380,
+      "en": -1,
+      "texto": "DOS PRÉSTAMOS EN LONDRES",
+      "sub": "1822 Y ENERO DE 1825 · Q, PP. 138-139",
+      "tam": 25,
+      "apaga": [
+       [
+        0,
+        188.17
+       ]
+      ]
+     },
+     {
       "id": "EP1/HERENCIA",
       "tipo": "tira",
-      "x": 1460,
-      "y": 920,
+      "x": 1670,
+      "y": 1140,
       "ancho": 380,
       "en": -1,
       "texto": [
@@ -43583,7 +45746,7 @@
      {
       "id": "EP1/V_PLAYA2",
       "tipo": "ventana",
-      "x": 1745,
+      "x": 1645,
       "y": 1500,
       "ancho": 640,
       "en": -1,
@@ -46431,11 +48594,26 @@
     "flechas": [
      {
       "de": [
-       1033,
-       843
+       1004,
+       612
       ],
       "a": [
-       1030,
+       652,
+       632
+      ],
+      "tipo": "dinero",
+      "texto": "SEGÚN UNA CARTA DE 1818",
+      "en": -1,
+      "lado": 1,
+      "foco": []
+     },
+     {
+      "de": [
+       533,
+       853
+      ],
+      "a": [
+       530,
        822
       ],
       "tipo": "cargo",
@@ -46446,11 +48624,11 @@
      },
      {
       "de": [
-       1033,
-       843
+       533,
+       853
       ],
       "a": [
-       1030,
+       530,
        822
       ],
       "tipo": "cargo",
@@ -46973,6 +49151,71 @@
         "alto": 205
        }
       ],
+      "ciclos": {
+       "camina": {
+        "cuadros": [
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6",
+         "ciclos/camina-der-7",
+         "ciclos/camina-der-8"
+        ],
+        "cps": 9
+       },
+       "asoma": {
+        "cuadros": [
+         "ciclos/asoma-der-1",
+         "ciclos/asoma-der-2",
+         "ciclos/asoma-der-3",
+         "ciclos/asoma-der-4"
+        ],
+        "cps": 3.2
+       },
+       "sentado": {
+        "cuadros": [
+         "ciclos/sentado-1",
+         "ciclos/sentado-2",
+         "ciclos/sentado-3",
+         "ciclos/sentado-4"
+        ],
+        "cps": 1.1,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
+       }
+      },
+      "medidas": {
+       "ciclos/camina-der-1": 1.03,
+       "ciclos/camina-der-2": 1.03,
+       "ciclos/camina-der-3": 1.03,
+       "ciclos/camina-der-4": 1.03,
+       "ciclos/camina-der-5": 1.03,
+       "ciclos/camina-der-6": 1.03,
+       "ciclos/camina-der-7": 1.03,
+       "ciclos/camina-der-8": 1.03,
+       "ciclos/asoma-der-1": 1.0,
+       "ciclos/asoma-der-2": 1.0,
+       "ciclos/asoma-der-3": 1.0,
+       "ciclos/asoma-der-4": 1.0,
+       "ciclos/sentado-1": 0.76,
+       "ciclos/sentado-2": 0.76,
+       "ciclos/sentado-3": 0.76,
+       "ciclos/sentado-4": 0.76,
+       "ciclos/espaldas-1": 1.03,
+       "ciclos/espaldas-2": 1.03,
+       "ciclos/espaldas-3": 1.03,
+       "ciclos/espaldas-4": 1.03
+      },
       "sale": 71.78
      },
      {
@@ -47010,27 +49253,84 @@
       "ciclos": {
        "vuela": {
         "cuadros": [
-         "vuela-arriba",
-         "vuela-abajo"
+         "ciclos/vuelo-der-1",
+         "ciclos/vuelo-der-2",
+         "ciclos/vuelo-der-3",
+         "ciclos/vuelo-der-4",
+         "ciclos/vuelo-der-5",
+         "ciclos/vuelo-der-6",
+         "ciclos/vuelo-der-7",
+         "ciclos/vuelo-der-8"
         ],
-        "cps": 10,
-        "vaiven": true
+        "cps": 12
        },
        "aterriza": {
         "cuadros": [
-         "aterriza"
+         "ciclos/aterriza-der-1",
+         "ciclos/aterriza-der-2",
+         "ciclos/aterriza-der-3",
+         "ciclos/aterriza-der-4"
         ],
         "cps": 1
        },
-       "mira": {
+       "camina": {
         "cuadros": [
-         "ladeado",
-         "frente",
-         "ladeado",
-         "perfil"
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6"
         ],
-        "cps": 0.8
+        "cps": 8
+       },
+       "espia": {
+        "cuadros": [
+         "ciclos/espia-1",
+         "ciclos/espia-2",
+         "ciclos/espia-3",
+         "ciclos/espia-4"
+        ],
+        "cps": 1.6,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
        }
+      },
+      "medidas": {
+       "ciclos/vuelo-der-1": 0.9,
+       "ciclos/vuelo-der-2": 0.9,
+       "ciclos/vuelo-der-3": 0.9,
+       "ciclos/vuelo-der-4": 0.9,
+       "ciclos/vuelo-der-5": 0.9,
+       "ciclos/vuelo-der-6": 0.9,
+       "ciclos/vuelo-der-7": 0.9,
+       "ciclos/vuelo-der-8": 0.9,
+       "ciclos/aterriza-der-1": 0.95,
+       "ciclos/aterriza-der-2": 0.95,
+       "ciclos/aterriza-der-3": 0.95,
+       "ciclos/aterriza-der-4": 0.95,
+       "ciclos/camina-der-1": 0.85,
+       "ciclos/camina-der-2": 0.85,
+       "ciclos/camina-der-3": 0.85,
+       "ciclos/camina-der-4": 0.85,
+       "ciclos/camina-der-5": 0.85,
+       "ciclos/camina-der-6": 0.85,
+       "ciclos/espia-1": 1.0,
+       "ciclos/espia-2": 1.0,
+       "ciclos/espia-3": 1.0,
+       "ciclos/espia-4": 1.0,
+       "ciclos/espaldas-1": 0.85,
+       "ciclos/espaldas-2": 0.85,
+       "ciclos/espaldas-3": 0.85,
+       "ciclos/espaldas-4": 0.85
       },
       "sale": 71.78
      },
@@ -47064,6 +49364,71 @@
         "alto": 100
        }
       ],
+      "ciclos": {
+       "camina": {
+        "cuadros": [
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6",
+         "ciclos/camina-der-7",
+         "ciclos/camina-der-8"
+        ],
+        "cps": 9
+       },
+       "asoma": {
+        "cuadros": [
+         "ciclos/asoma-der-1",
+         "ciclos/asoma-der-2",
+         "ciclos/asoma-der-3",
+         "ciclos/asoma-der-4"
+        ],
+        "cps": 3.2
+       },
+       "sentado": {
+        "cuadros": [
+         "ciclos/sentado-1",
+         "ciclos/sentado-2",
+         "ciclos/sentado-3",
+         "ciclos/sentado-4"
+        ],
+        "cps": 1.1,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
+       }
+      },
+      "medidas": {
+       "ciclos/camina-der-1": 1.03,
+       "ciclos/camina-der-2": 1.03,
+       "ciclos/camina-der-3": 1.03,
+       "ciclos/camina-der-4": 1.03,
+       "ciclos/camina-der-5": 1.03,
+       "ciclos/camina-der-6": 1.03,
+       "ciclos/camina-der-7": 1.03,
+       "ciclos/camina-der-8": 1.03,
+       "ciclos/asoma-der-1": 1.0,
+       "ciclos/asoma-der-2": 1.0,
+       "ciclos/asoma-der-3": 1.0,
+       "ciclos/asoma-der-4": 1.0,
+       "ciclos/sentado-1": 0.76,
+       "ciclos/sentado-2": 0.76,
+       "ciclos/sentado-3": 0.76,
+       "ciclos/sentado-4": 0.76,
+       "ciclos/espaldas-1": 1.03,
+       "ciclos/espaldas-2": 1.03,
+       "ciclos/espaldas-3": 1.03,
+       "ciclos/espaldas-4": 1.03
+      },
       "sale": 125.3
      },
      {
@@ -47097,27 +49462,84 @@
       "ciclos": {
        "vuela": {
         "cuadros": [
-         "vuela-arriba",
-         "vuela-abajo"
+         "ciclos/vuelo-der-1",
+         "ciclos/vuelo-der-2",
+         "ciclos/vuelo-der-3",
+         "ciclos/vuelo-der-4",
+         "ciclos/vuelo-der-5",
+         "ciclos/vuelo-der-6",
+         "ciclos/vuelo-der-7",
+         "ciclos/vuelo-der-8"
         ],
-        "cps": 10,
-        "vaiven": true
+        "cps": 12
        },
        "aterriza": {
         "cuadros": [
-         "aterriza"
+         "ciclos/aterriza-der-1",
+         "ciclos/aterriza-der-2",
+         "ciclos/aterriza-der-3",
+         "ciclos/aterriza-der-4"
         ],
         "cps": 1
        },
-       "mira": {
+       "camina": {
         "cuadros": [
-         "ladeado",
-         "frente",
-         "ladeado",
-         "perfil"
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6"
         ],
-        "cps": 0.8
+        "cps": 8
+       },
+       "espia": {
+        "cuadros": [
+         "ciclos/espia-1",
+         "ciclos/espia-2",
+         "ciclos/espia-3",
+         "ciclos/espia-4"
+        ],
+        "cps": 1.6,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
        }
+      },
+      "medidas": {
+       "ciclos/vuelo-der-1": 0.9,
+       "ciclos/vuelo-der-2": 0.9,
+       "ciclos/vuelo-der-3": 0.9,
+       "ciclos/vuelo-der-4": 0.9,
+       "ciclos/vuelo-der-5": 0.9,
+       "ciclos/vuelo-der-6": 0.9,
+       "ciclos/vuelo-der-7": 0.9,
+       "ciclos/vuelo-der-8": 0.9,
+       "ciclos/aterriza-der-1": 0.95,
+       "ciclos/aterriza-der-2": 0.95,
+       "ciclos/aterriza-der-3": 0.95,
+       "ciclos/aterriza-der-4": 0.95,
+       "ciclos/camina-der-1": 0.85,
+       "ciclos/camina-der-2": 0.85,
+       "ciclos/camina-der-3": 0.85,
+       "ciclos/camina-der-4": 0.85,
+       "ciclos/camina-der-5": 0.85,
+       "ciclos/camina-der-6": 0.85,
+       "ciclos/espia-1": 1.0,
+       "ciclos/espia-2": 1.0,
+       "ciclos/espia-3": 1.0,
+       "ciclos/espia-4": 1.0,
+       "ciclos/espaldas-1": 0.85,
+       "ciclos/espaldas-2": 0.85,
+       "ciclos/espaldas-3": 0.85,
+       "ciclos/espaldas-4": 0.85
       },
       "sale": 125.3
      },
@@ -47151,6 +49573,71 @@
         "alto": 200
        }
       ],
+      "ciclos": {
+       "camina": {
+        "cuadros": [
+         "ciclos/camina-der-1",
+         "ciclos/camina-der-2",
+         "ciclos/camina-der-3",
+         "ciclos/camina-der-4",
+         "ciclos/camina-der-5",
+         "ciclos/camina-der-6",
+         "ciclos/camina-der-7",
+         "ciclos/camina-der-8"
+        ],
+        "cps": 9
+       },
+       "asoma": {
+        "cuadros": [
+         "ciclos/asoma-der-1",
+         "ciclos/asoma-der-2",
+         "ciclos/asoma-der-3",
+         "ciclos/asoma-der-4"
+        ],
+        "cps": 3.2
+       },
+       "sentado": {
+        "cuadros": [
+         "ciclos/sentado-1",
+         "ciclos/sentado-2",
+         "ciclos/sentado-3",
+         "ciclos/sentado-4"
+        ],
+        "cps": 1.1,
+        "vaiven": true
+       },
+       "espaldas": {
+        "cuadros": [
+         "ciclos/espaldas-1",
+         "ciclos/espaldas-2",
+         "ciclos/espaldas-3",
+         "ciclos/espaldas-4"
+        ],
+        "cps": 6
+       }
+      },
+      "medidas": {
+       "ciclos/camina-der-1": 1.03,
+       "ciclos/camina-der-2": 1.03,
+       "ciclos/camina-der-3": 1.03,
+       "ciclos/camina-der-4": 1.03,
+       "ciclos/camina-der-5": 1.03,
+       "ciclos/camina-der-6": 1.03,
+       "ciclos/camina-der-7": 1.03,
+       "ciclos/camina-der-8": 1.03,
+       "ciclos/asoma-der-1": 1.0,
+       "ciclos/asoma-der-2": 1.0,
+       "ciclos/asoma-der-3": 1.0,
+       "ciclos/asoma-der-4": 1.0,
+       "ciclos/sentado-1": 0.76,
+       "ciclos/sentado-2": 0.76,
+       "ciclos/sentado-3": 0.76,
+       "ciclos/sentado-4": 0.76,
+       "ciclos/espaldas-1": 1.03,
+       "ciclos/espaldas-2": 1.03,
+       "ciclos/espaldas-3": 1.03,
+       "ciclos/espaldas-4": 1.03
+      },
       "sale": 140.46
      }
     ],

@@ -93,1048 +93,1106 @@ No era la primera vez
 que Ulloa denunciaba algo así.
 
 21
-00:01:19,880 --> 00:01:21,796
+00:01:19,820 --> 00:01:21,684
 En mil setecientos treinta y cinco,
 
 22
-00:01:21,796 --> 00:01:25,220
-el rey lo mandó a Quito
+00:01:21,684 --> 00:01:25,860
+el rey Felipe Quinto lo mandó a Quito
 con otro joven marino, Jorge Juan.
 
 23
-00:01:25,700 --> 00:01:29,840
+00:01:26,140 --> 00:01:30,260
 Iban a ayudar a unos científicos
 franceses a medir la forma de la Tierra.
 
 24
-00:01:29,880 --> 00:01:32,186
+00:01:30,300 --> 00:01:32,593
 Pero llevaban además una orden aparte:
 
 25
-00:01:32,186 --> 00:01:35,120
+00:01:32,593 --> 00:01:35,480
 informar al rey
 sobre los lugares y su gente.
 
 26
-00:01:40,320 --> 00:01:41,731
+00:01:40,680 --> 00:01:42,069
 En mil setecientos cuarenta
 
 27
-00:01:41,731 --> 00:01:45,640
+00:01:42,069 --> 00:01:45,880
 y nueve escribieron un informe secreto
 para los ministros de la Corona.
 
 28
-00:01:45,680 --> 00:01:48,033
+00:01:45,920 --> 00:01:48,273
 Hacia el final, lo dijeron en una línea:
 
 29
-00:01:48,240 --> 00:01:52,122
+00:01:48,480 --> 00:01:52,362
 «Empieza el abuso del Perú desde aquellos
 que debieran corregirlo».
 
 30
-00:01:53,320 --> 00:01:56,154
+00:01:53,560 --> 00:01:56,509
 Hablaban del virrey,
 que gobernaba en nombre del rey,
 
 31
-00:01:56,154 --> 00:01:58,566
+00:01:56,509 --> 00:01:58,760
 coludido con los grupos de poder de aquí.
 
 32
-00:01:58,660 --> 00:02:02,080
+00:01:58,800 --> 00:02:02,274
 Para Quiroz, ese informe puede
 considerarse un texto fundador
 
 33
-00:02:02,080 --> 00:02:03,904
+00:02:02,274 --> 00:02:04,097
 de la tradición anticorrupción.
 
 34
-00:02:04,760 --> 00:02:06,278
+00:02:04,980 --> 00:02:06,485
 Antes de volver a Huancavelica,
 
 35
-00:02:06,278 --> 00:02:11,200
+00:02:06,485 --> 00:02:11,180
 hay que ver cómo funcionaba ese abuso
 por dentro: ahí está por qué Ulloa perdió.
 
 36
-00:02:20,900 --> 00:02:24,060
+00:02:20,933 --> 00:02:24,113
 Pero el abuso que denunciaban
 venía de mucho antes.
 
 37
-00:02:27,580 --> 00:02:30,522
-Según Ulloa y Juan,
-desde mil seiscientos treinta
+00:02:27,613 --> 00:02:32,230
+Según Ulloa y Juan, desde mil seiscientos
+treinta y tres, en el reinado de Felipe
 
 38
-00:02:30,522 --> 00:02:33,740
-y tres el rey vendía en el Perú
+00:02:32,230 --> 00:02:35,759
+Cuarto, la Corona vendía en el Perú
 los puestos de su tesoro.
 
 39
-00:02:33,780 --> 00:02:36,486
+00:02:35,973 --> 00:02:38,679
 Después sumó otros más altos,
 hasta el de juez.
 
 40
-00:02:36,880 --> 00:02:40,409
+00:02:38,973 --> 00:02:42,503
 Los compradores eran sobre todo
 criollos ricos, nacidos aquí.
 
 41
-00:02:40,680 --> 00:02:45,040
+00:02:42,733 --> 00:02:47,133
 A eso se le llamaba un cargo venal:
 un cargo que se pagaba para obtenerlo.
 
 42
-00:02:46,240 --> 00:02:48,644
-Según Quiroz, el rey los vendía para pagar
+00:02:48,333 --> 00:02:50,895
+Según Quiroz, la Corona
+los vendía para pagar
 
 43
-00:02:48,644 --> 00:02:52,761
+00:02:50,895 --> 00:02:55,013
 sus guerras en Europa sin cobrarles
 más impuestos a las élites de aquí.
 
 44
-00:02:53,480 --> 00:02:55,686
+00:02:55,693 --> 00:02:57,857
 Se llegó a vender
 hasta el cargo de virrey:
 
 45
-00:02:55,686 --> 00:02:59,400
+00:02:57,857 --> 00:03:01,563
 el conde de Cañete lo compró
 por doscientos cincuenta mil pesos.
 
 46
-00:02:59,800 --> 00:03:01,506
+00:03:01,833 --> 00:03:03,539
 Murió antes de llegar a Lima.
 
 47
-00:03:03,580 --> 00:03:07,667
+00:03:05,593 --> 00:03:09,611
 Según Quiroz, una carta anónima
 de mil seiscientos sesenta lo explicaba:
 
 48
-00:03:07,667 --> 00:03:10,120
+00:03:09,611 --> 00:03:12,093
 el que compraba un cargo también vendía.
 
 49
-00:03:11,120 --> 00:03:14,238
+00:03:13,093 --> 00:03:16,211
 Esa práctica se abolió recién
 en mil ochocientos doce.
 
 50
-00:03:15,180 --> 00:03:17,995
+00:03:17,153 --> 00:03:19,967
 Para lo que el virrey ganaba
 ilegalmente desde su puesto,
 
 51
-00:03:17,995 --> 00:03:20,460
+00:03:19,967 --> 00:03:22,513
 Quiroz usa una palabra: su premio.
 
 52
-00:03:22,960 --> 00:03:25,253
-Entonces, el rey vendía los cargos,
+00:03:25,013 --> 00:03:29,064
+Entonces, la Corona vendía los cargos,
+y el que pagaba por uno venía
 
 53
-00:03:25,253 --> 00:03:28,959
-y el que pagaba por uno venía
+00:03:29,064 --> 00:03:31,064
 a sacar de él lo que había pagado.
 
 54
-00:03:35,333 --> 00:03:37,039
+00:03:37,400 --> 00:03:39,106
 Un ejemplo de antes de Ulloa.
 
 55
-00:03:37,593 --> 00:03:41,887
+00:03:39,660 --> 00:03:43,954
 En mil setecientos siete llegó a Lima
 el virrey marqués de Castelldosrius.
 
 56
-00:03:42,233 --> 00:03:45,293
-No compró el cargo: el rey
-se lo dio como recompensa.
+00:03:44,200 --> 00:03:46,393
+No compró el cargo: Felipe Quinto,
 
 57
-00:03:45,713 --> 00:03:47,309
-Pero llegaba, dice Quiroz,
+00:03:46,393 --> 00:03:49,158
+el primer rey Borbón,
+se lo dio como recompensa.
 
 58
-00:03:47,309 --> 00:03:51,897
+00:03:49,520 --> 00:03:51,098
+Pero llegaba, dice Quiroz,
+
+59
+00:03:51,098 --> 00:03:55,686
 «fuertemente endeudado», y tal vez contaba
 con recuperar su fortuna en el Perú.
 
-59
-00:03:52,973 --> 00:03:57,615
-Se asoció con comerciantes de alto rango,
-nacidos en España, que metían mercancía
-
 60
-00:03:57,615 --> 00:04:01,353
-de contrabando, contra un decreto
-del rey, en barcos franceses.
+00:03:56,840 --> 00:04:00,311
+Se asoció con comerciantes
+de alto rango, nacidos en España.
 
 61
-00:04:05,753 --> 00:04:08,686
+00:04:00,600 --> 00:04:02,184
+Contra las órdenes de la Corona,
+
+62
+00:04:02,184 --> 00:04:05,537
+ellos metían mercancía
+de contrabando en barcos franceses.
+
+63
+00:04:10,240 --> 00:04:13,066
 De ese negocio,
 de unos tres millones de pesos,
 
-62
-00:04:08,686 --> 00:04:10,980
+64
+00:04:13,066 --> 00:04:15,360
 el virrey se quedó con la cuarta parte.
 
-63
-00:04:13,513 --> 00:04:15,631
+65
+00:04:18,940 --> 00:04:21,058
 Lo denunciaron comerciantes rivales.
 
-64
-00:04:15,753 --> 00:04:19,417
+66
+00:04:21,260 --> 00:04:24,873
 En Madrid, el fiscal del caso
 calculó que, en diez años,
 
-65
-00:04:19,417 --> 00:04:23,633
+67
+00:04:24,873 --> 00:04:29,040
 los franceses se habían llevado cerca
 de cien millones de pesos en plata.
 
-66
-00:04:23,673 --> 00:04:27,791
+68
+00:04:29,080 --> 00:04:33,198
 Y sostuvo que el palacio del virrey
 se había convertido en un «burdel».
 
-67
-00:04:28,653 --> 00:04:30,673
+69
+00:04:33,960 --> 00:04:35,914
 Castelldosrius fue separado del cargo,
 
-68
-00:04:30,673 --> 00:04:34,967
+70
+00:04:35,914 --> 00:04:40,208
 una sanción con pocos precedentes,
 y murió en Lima esperando su apelación.
 
-69
-00:04:49,233 --> 00:04:53,733
+71
+00:04:54,360 --> 00:04:58,720
 Pero, en las cuentas de Quiroz, lo del
 virrey era de las partes más chicas.
 
-70
-00:04:54,153 --> 00:04:56,193
+72
+00:04:59,180 --> 00:05:01,160
 Lo grueso se sacaba más abajo.
 
-71
-00:04:58,900 --> 00:05:03,700
+73
+00:05:03,833 --> 00:05:08,633
 Abajo estaba, por ejemplo, el corregidor,
 la autoridad del rey en una provincia.
 
-72
-00:05:04,120 --> 00:05:05,385
+74
+00:05:09,053 --> 00:05:10,318
 Él cobraba el tributo,
 
-73
-00:05:05,385 --> 00:05:09,208
+75
+00:05:10,318 --> 00:05:14,141
 el pago anual que la ley les imponía
 a los indios varones adultos.
 
-74
-00:05:09,400 --> 00:05:13,518
+76
+00:05:14,333 --> 00:05:18,451
 Según Ulloa y Juan, se lo exigía
 también a los que la ley dejaba fuera.
 
-75
-00:05:13,640 --> 00:05:16,707
+77
+00:05:18,573 --> 00:05:21,640
 Y con ayuda de caciques
 y curas llevaba doble cuenta:
 
-76
-00:05:16,707 --> 00:05:19,825
+78
+00:05:21,640 --> 00:05:24,758
 reportaba menos indios
 y se quedaba con la diferencia.
 
-77
-00:05:23,260 --> 00:05:26,243
+79
+00:05:28,193 --> 00:05:31,177
 Además estaba el reparto:
 el corregidor obligaba
 
-78
-00:05:26,243 --> 00:05:30,126
+80
+00:05:31,177 --> 00:05:35,059
 a los indios a comprarle mercancías
 y mulas a precios exorbitantes.
 
-79
-00:05:34,280 --> 00:05:37,631
+81
+00:05:39,713 --> 00:05:43,064
 Las quejas contra ese cargo venían
 desde que se creó, en la década
 
-80
-00:05:37,631 --> 00:05:39,161
+82
+00:05:43,064 --> 00:05:44,594
 de mil quinientos sesenta.
 
-81
-00:05:42,160 --> 00:05:45,866
+83
+00:05:47,593 --> 00:05:51,299
 Y estaba la mita, el trabajo
 forzado de los indios en las minas.
 
-82
-00:05:46,140 --> 00:05:49,613
+84
+00:05:51,573 --> 00:05:55,047
 Ya en mil seiscientos veintidós
 se denunciaba que en Huancavelica
 
-83
-00:05:49,613 --> 00:05:51,849
+85
+00:05:55,047 --> 00:05:57,282
 los derrumbes mataban a muchos indios.
 
-84
-00:05:53,660 --> 00:05:55,434
+86
+00:05:59,093 --> 00:06:00,868
 Unos años antes, el cronista
 
-85
-00:05:55,434 --> 00:05:59,552
+87
+00:06:00,868 --> 00:06:04,985
 indígena Guamán Poma había dibujado
 los abusos de corregidores y curas.
 
-86
-00:05:59,600 --> 00:06:02,776
+88
+00:06:05,033 --> 00:06:08,210
 Quiroz considera su obra el primer
 tratado contra la corrupción
 
-87
-00:06:02,776 --> 00:06:04,953
+89
+00:06:08,210 --> 00:06:10,386
 que causaba el maltrato a los indios.
 
-88
-00:06:07,800 --> 00:06:09,894
+90
+00:06:13,233 --> 00:06:15,328
 Al terminar su mandato, cada autoridad
 
-89
-00:06:09,894 --> 00:06:13,720
+91
+00:06:15,328 --> 00:06:19,153
 pasaba por un juicio de residencia,
 una revisión de lo que había hecho.
 
-90
-00:06:13,760 --> 00:06:15,527
+92
+00:06:19,193 --> 00:06:20,960
 Pero, según Ulloa y Juan,
 
-91
-00:06:15,527 --> 00:06:20,056
+93
+00:06:20,960 --> 00:06:25,489
 corregidores y virreyes simplemente
 sobornaban al juez para evitar el castigo.
 
-92
-00:06:20,900 --> 00:06:23,437
+94
+00:06:26,333 --> 00:06:28,870
 Entonces, el ciclo tenía tres pasos:
 
-93
-00:06:23,437 --> 00:06:27,320
+95
+00:06:28,870 --> 00:06:32,753
 pagar por el cargo, recuperarlo
 desde abajo y comprar al juez.
 
-94
-00:06:33,000 --> 00:06:37,460
+96
+00:06:38,433 --> 00:06:42,893
 Pero no solo se exprimía a los indios:
 también al rey, en su propia mina.
 
-95
-00:06:37,960 --> 00:06:42,880
+97
+00:06:47,893 --> 00:06:52,813
 El mercurio era un monopolio de la Corona:
 solo el rey podía comprarlo y repartirlo.
 
-96
-00:06:43,280 --> 00:06:46,348
+98
+00:06:53,213 --> 00:06:56,281
 Para asegurarse esa compra,
 el tesoro real les adelantaba
 
-97
-00:06:46,348 --> 00:06:48,524
+99
+00:06:56,281 --> 00:06:58,458
 dinero a los mineros de Huancavelica.
 
-98
-00:06:49,700 --> 00:06:51,582
+100
+00:06:59,633 --> 00:07:01,516
 ¿Y para qué servía ese mercurio?
 
-99
-00:06:51,700 --> 00:06:55,641
+101
+00:07:01,633 --> 00:07:05,575
 Para sacar la plata, el mineral
 se molía y se mezclaba con mercurio.
 
-100
-00:06:55,820 --> 00:06:59,055
+102
+00:07:05,753 --> 00:07:08,989
 El mercurio se pega a la plata
 y la separa de la piedra.
 
-101
-00:07:01,740 --> 00:07:06,152
+103
+00:07:11,673 --> 00:07:16,085
 Esa pasta de plata y mercurio se exprimía
 en un paño y después se calentaba.
 
-102
-00:07:06,200 --> 00:07:08,609
+104
+00:07:16,133 --> 00:07:18,542
 Con el calor, el mercurio se iba en vapor,
 
-103
-00:07:08,609 --> 00:07:11,138
+105
+00:07:18,542 --> 00:07:21,071
 y una parte se recogía
 para usarla otra vez.
 
-104
-00:07:14,440 --> 00:07:18,940
+106
+00:07:24,373 --> 00:07:28,873
 Lo que quedaba era una masa de plata
 esponjosa, en forma de cono: la piña.
 
-105
-00:07:21,440 --> 00:07:23,852
+107
+00:07:31,373 --> 00:07:33,785
 Pero una piña todavía no era plata legal.
 
-106
-00:07:24,160 --> 00:07:28,100
+108
+00:07:34,093 --> 00:07:38,033
 Había que llevarla a la fundición
 oficial, donde la fundían en barras.
 
-107
-00:07:28,140 --> 00:07:31,000
+109
+00:07:38,073 --> 00:07:40,933
 Allí el rey cobraba su parte:
 el quinto real.
 
-108
-00:07:31,400 --> 00:07:33,796
+110
+00:07:41,333 --> 00:07:43,730
 El nombre venía de cuando era
 la quinta parte;
 
-109
-00:07:33,796 --> 00:07:37,031
+111
+00:07:43,730 --> 00:07:46,965
 en los años de Ulloa,
 en el Perú ya se pagaba la décima.
 
-110
-00:07:37,220 --> 00:07:41,749
+112
+00:07:47,153 --> 00:07:51,683
 Pagar esa parte se llamaba quintar,
 y la barra ya quintada salía con su sello.
 
-111
-00:07:44,460 --> 00:07:47,401
+113
+00:07:54,393 --> 00:07:57,335
 La ley prohibía vender
 la plata antes de quintarla.
 
-112
-00:07:48,700 --> 00:07:49,994
+114
+00:07:58,633 --> 00:07:59,927
 Ahí entraba el fraude.
 
-113
-00:07:50,240 --> 00:07:52,881
+115
+00:08:00,173 --> 00:08:02,814
 Según Ulloa, los mineros
 de Huancavelica vendían
 
-114
-00:07:52,881 --> 00:07:57,220
+116
+00:08:02,814 --> 00:08:07,153
 mercurio por su cuenta a particulares,
 en vez de entregarlo al almacén del rey.
 
-115
-00:07:57,260 --> 00:07:58,697
+117
+00:08:07,193 --> 00:08:08,631
 Con ese mercurio desviado,
 
-116
-00:07:58,697 --> 00:08:03,360
+118
+00:08:08,631 --> 00:08:13,293
 dice Quiroz, se hacía plata piña que nadie
 registraba y que no pagaba el quinto.
 
-117
-00:08:04,360 --> 00:08:06,818
+119
+00:08:14,293 --> 00:08:16,751
 Y una piña sin quintar
 servía para comprar:
 
-118
-00:08:06,818 --> 00:08:10,406
+120
+00:08:16,751 --> 00:08:20,339
 era el medio preferido para pagar
 la mercancía de contrabando.
 
-119
-00:08:15,460 --> 00:08:20,060
+121
+00:08:25,393 --> 00:08:29,993
 Según Quiroz, los que más ganaban con ese
 contrabando eran los comerciantes de Lima.
 
-120
-00:08:20,100 --> 00:08:24,806
+122
+00:08:30,033 --> 00:08:34,739
 Así el rey perdía dos veces: el quinto
 de la plata y el impuesto de la mercancía.
 
-121
-00:08:29,800 --> 00:08:33,734
+123
+00:08:39,733 --> 00:08:43,668
 Y según Ulloa, las deudas de los mineros
 pasaron años sin cobrarse,
 
-122
-00:08:33,734 --> 00:08:35,382
+124
+00:08:43,668 --> 00:08:45,315
 por un descuido fraudulento.
 
-123
-00:08:35,580 --> 00:08:38,853
+125
+00:08:45,513 --> 00:08:48,786
 Algunos sacaban mineral de la misma
 roca que sostenía la mina,
 
-124
-00:08:38,853 --> 00:08:40,735
+126
+00:08:48,786 --> 00:08:50,669
 y tapaban el hueco con desmonte.
 
-125
-00:08:42,080 --> 00:08:46,689
+127
+00:08:52,013 --> 00:08:56,622
 Entonces, el virrey cobraba su premio,
 el corregidor exprimía a los indios,
 
-126
-00:08:46,689 --> 00:08:50,042
+128
+00:08:56,622 --> 00:08:59,975
 y el mercurio del rey terminaba
 haciendo plata para otros.
 
-127
-00:08:55,967 --> 00:08:57,908
-Por eso Ulloa llegó a encarcelar.
-
-128
-00:08:58,247 --> 00:09:01,945
-En octubre de mil setecientos sesenta
-metió presos a los veedores,
-
 129
-00:09:01,945 --> 00:09:03,945
-los encargados de vigilar la mina.
+00:09:05,900 --> 00:09:08,933
+Por eso, en octubre
+de mil setecientos sesenta,
 
 130
-00:09:04,007 --> 00:09:07,360
-Los acusó de permitir
-que se explotara de forma peligrosa.
+00:09:08,933 --> 00:09:13,076
+Ulloa metió presos a los veedores,
+los encargados de vigilar la mina,
 
 131
-00:09:08,087 --> 00:09:11,727
+00:09:13,076 --> 00:09:16,546
+y los acusó de permitir
+que se explotara de forma peligrosa.
+
+132
+00:09:17,660 --> 00:09:21,660
 Los detenidos tenían defensores
 con contactos en la corte del virrey.
 
-132
-00:09:11,767 --> 00:09:13,945
+133
+00:09:21,740 --> 00:09:23,981
 A fines de mil setecientos sesenta y uno,
 
-133
-00:09:13,945 --> 00:09:18,063
+134
+00:09:23,981 --> 00:09:28,340
 un juez de Lima llegó de visita,
 soltó a los presos y cortó su proceso.
 
-134
-00:09:22,167 --> 00:09:26,447
+135
+00:09:32,540 --> 00:09:37,011
 Después, el fiscal Diego de Holgado
 le abrió a Ulloa un juicio de residencia.
 
-135
-00:09:26,487 --> 00:09:28,607
+136
+00:09:37,480 --> 00:09:39,840
 Las primeras decisiones fueron a su favor.
 
-136
-00:09:28,647 --> 00:09:33,121
+137
+00:09:39,880 --> 00:09:44,803
 Pero el nuevo virrey, Manuel de Amat,
 y Holgado iniciaron nuevas investigaciones
 
-137
-00:09:33,121 --> 00:09:36,592
+138
+00:09:44,803 --> 00:09:48,274
 y lo acusaron de los mismos
 delitos que él había denunciado.
 
-138
-00:09:37,527 --> 00:09:41,476
+139
+00:09:49,500 --> 00:09:53,728
 Según Ulloa, Amat estaba furioso
 porque él se negó a pagarle el soborno
 
-139
-00:09:41,476 --> 00:09:44,047
+140
+00:09:53,728 --> 00:09:56,480
 acostumbrado de ese puesto:
 diez mil pesos.
 
-140
-00:09:44,427 --> 00:09:46,547
+141
+00:09:56,960 --> 00:09:59,195
 Eso es lo que Ulloa escribió a Madrid.
 
-141
-00:09:46,587 --> 00:09:50,181
+142
+00:09:59,420 --> 00:10:03,270
 Si es cierto, el cargo de gobernador
 de Huancavelica tenía un precio
 
-142
-00:09:50,181 --> 00:09:51,884
+143
+00:10:03,270 --> 00:10:05,027
 que no figuraba en ningún papel:
 
-143
-00:09:51,884 --> 00:09:55,307
+144
+00:10:05,027 --> 00:10:08,760
 diez mil pesos, y los cobraba
 el virrey, para su bolsillo.
 
-144
-00:10:01,807 --> 00:10:03,960
-Pidió una y otra vez que lo relevaran,
-
 145
-00:10:03,960 --> 00:10:07,784
+00:10:15,260 --> 00:10:17,898
+Ulloa pidió una y otra vez
+que lo relevaran,
+
+146
+00:10:17,898 --> 00:10:21,722
 y llamó a su gobierno «un purgatorio
 de continuos desabrimientos».
 
-146
-00:10:08,027 --> 00:10:10,850
+147
+00:10:22,140 --> 00:10:24,964
 En mil setecientos sesenta
 y cuatro dejó el Perú.
 
-147
-00:10:11,307 --> 00:10:15,773
+148
+00:10:25,520 --> 00:10:30,080
 Quiroz lo resume así: «Ulloa se enfrentó
 a un bastión de intereses corruptos,
 
-148
-00:10:15,773 --> 00:10:18,714
+149
+00:10:30,080 --> 00:10:33,040
 coludidos con las más altas
 autoridades coloniales,
 
-149
-00:10:19,187 --> 00:10:20,187
+150
+00:10:33,700 --> 00:10:34,700
 y perdió».
 
-150
-00:10:21,987 --> 00:10:24,263
-Le mandó a Amat una última carta,
-
 151
-00:10:24,263 --> 00:10:27,439
-con los delitos que el virrey
-había dejado sin castigo.
+00:10:36,520 --> 00:10:40,550
+Desde Panamá, Ulloa le escribió
+una última carta al propio Amat,
 
 152
-00:10:27,767 --> 00:10:31,581
-En venganza, Amat metió preso
-a Juan de Alasta, su fiador,
+00:10:40,550 --> 00:10:45,260
+y en ella le enumeró los delitos que Amat,
+como virrey, había dejado sin castigo.
 
 153
-00:10:31,581 --> 00:10:34,051
-el que respondía por Ulloa con sus bienes.
+00:10:45,820 --> 00:10:49,966
+En venganza, Amat metió preso a Juan
+de Alasta, el fiador de Ulloa:
 
 154
-00:10:34,407 --> 00:10:37,287
+00:10:49,966 --> 00:10:52,260
+el que respondía por él con sus bienes.
+
+155
+00:10:52,720 --> 00:10:55,580
 En la cárcel, Alasta
 mostró señales de locura.
 
-155
-00:10:58,033 --> 00:11:00,233
+156
+00:11:16,400 --> 00:11:18,600
 Pero la Corona igual quiso reformar.
 
-156
-00:11:00,753 --> 00:11:04,472
+157
+00:11:19,120 --> 00:11:22,839
 Desde mil setecientos setenta
 y siete lo intentó José Antonio de Areche,
 
-157
-00:11:04,472 --> 00:11:08,073
+158
+00:11:22,839 --> 00:11:26,440
 un visitador: un enviado
 de Madrid con amplios poderes.
 
-158
-00:11:08,433 --> 00:11:11,904
+159
+00:11:26,800 --> 00:11:30,271
 Trabajaba con una copia del informe
 secreto de Ulloa y Juan.
 
-159
-00:11:12,013 --> 00:11:16,896
+160
+00:11:30,380 --> 00:11:35,262
 Según Quiroz, las reformas buscaban que el
 Perú produjera más rentas para la Corona.
 
-160
-00:11:17,733 --> 00:11:20,792
+161
+00:11:36,100 --> 00:11:39,159
 En mil setecientos ochenta
 estalló una gran rebelión.
 
-161
-00:11:21,113 --> 00:11:23,224
+162
+00:11:39,480 --> 00:11:41,591
 La encabezó José Gabriel Condorcanqui,
 
-162
-00:11:23,224 --> 00:11:26,872
+163
+00:11:41,591 --> 00:11:45,238
 un cacique del Cuzco que tomó
 el nombre de Túpac Amaru Segundo.
 
-163
-00:11:26,993 --> 00:11:29,050
+164
+00:11:45,360 --> 00:11:47,416
 Había intentado por la vía legal remediar
 
-164
-00:11:29,050 --> 00:11:31,814
+165
+00:11:47,416 --> 00:11:50,181
 los abusos contra los indios,
 y había fracasado.
 
-165
-00:11:32,013 --> 00:11:36,113
+166
+00:11:50,380 --> 00:11:54,480
 Pedía abolir el corregidor,
 el reparto, el tributo y la mita.
 
-166
-00:11:36,413 --> 00:11:38,190
+167
+00:11:54,780 --> 00:11:56,556
 Para Quiroz, era otro reformador
 
-167
-00:11:38,190 --> 00:11:42,425
+168
+00:11:56,556 --> 00:12:00,792
 contra la corrupción de los funcionarios,
 en la tradición de Guamán Poma.
 
-168
-00:11:45,313 --> 00:11:47,053
+169
+00:12:03,680 --> 00:12:05,420
 Fue apresado y ejecutado.
 
-169
-00:11:49,053 --> 00:11:51,235
+170
+00:12:07,420 --> 00:12:09,602
 En mil setecientos ochenta y cuatro,
 
-170
-00:11:51,235 --> 00:11:55,713
+171
+00:12:09,602 --> 00:12:14,080
 la Corona abolió dos de las cosas que él
 pedía: los corregidores y el reparto.
 
-171
-00:11:55,753 --> 00:11:57,284
+172
+00:12:14,120 --> 00:12:15,651
 Y creó las intendencias:
 
-172
-00:11:57,284 --> 00:12:01,713
+173
+00:12:15,651 --> 00:12:20,080
 en cada provincia, un intendente manejaba
 las rentas sin pasar por el virrey.
 
-173
-00:12:01,753 --> 00:12:03,871
+174
+00:12:20,120 --> 00:12:22,238
 Al principio, la recaudación creció.
 
-174
-00:12:04,593 --> 00:12:08,945
+175
+00:12:22,960 --> 00:12:27,312
 Pero, según Quiroz, los intendentes
 empezaron a asumir «la misma autoridad
 
-175
-00:12:08,945 --> 00:12:13,121
+176
+00:12:27,312 --> 00:12:31,488
 despótica que los corregidores»,
 y la venta forzada a los indios siguió.
 
-176
-00:12:13,873 --> 00:12:15,691
+177
+00:12:32,240 --> 00:12:34,058
 Los reformadores tampoco duraron:
 
-177
-00:12:15,691 --> 00:12:20,103
+178
+00:12:34,058 --> 00:12:38,470
 Areche se fue impopular, y unos años
 después llamaron a Madrid a su sucesor.
 
-178
-00:12:26,433 --> 00:12:29,316
+179
+00:12:44,800 --> 00:12:47,682
 Pero a los que abusaban
 casi nunca los castigaron.
 
-179
-00:12:29,653 --> 00:12:34,242
+180
+00:12:48,020 --> 00:12:52,608
 Quiroz llama a los juicios de residencia
 mecanismos «de prominente ineficacia».
 
-180
-00:12:34,373 --> 00:12:36,699
+181
+00:12:52,740 --> 00:12:55,065
 Escribe que «la mayoría de las veces,
 
-181
-00:12:36,699 --> 00:12:40,153
+182
+00:12:55,065 --> 00:12:58,520
 los residenciados eran absueltos
 o reprendidos levemente».
 
-182
-00:12:41,353 --> 00:12:44,597
+183
+00:12:59,720 --> 00:13:02,964
 Algunos virreyes perdieron el cargo,
 pero el libro no registra
 
-183
-00:12:44,597 --> 00:12:48,053
+184
+00:13:02,964 --> 00:13:06,420
 que alguno recibiera en su residencia
 una pena por corrupción.
 
-184
-00:12:48,093 --> 00:12:52,917
+185
+00:13:06,460 --> 00:13:11,284
 Según Quiroz, Amat, el que acusó a Ulloa,
 se vio envuelto en múltiples corruptelas.
 
-185
-00:12:53,193 --> 00:12:55,697
+186
+00:13:11,560 --> 00:13:14,064
 Los cargos contra él iban
 del fraude de alto vuelo
 
-186
-00:12:55,697 --> 00:12:58,050
+187
+00:13:14,064 --> 00:13:16,417
 a la apropiación de joyas y propiedades.
 
-187
-00:12:59,693 --> 00:13:02,624
+188
+00:13:18,060 --> 00:13:20,991
 Antes de irse, a Amat también
 le exigieron fiadores,
 
-188
-00:13:02,624 --> 00:13:05,448
+189
+00:13:20,991 --> 00:13:23,814
 por cien mil pesos,
 para responder a los juicios.
 
-189
-00:13:05,553 --> 00:13:09,793
+190
+00:13:23,920 --> 00:13:28,160
 Nobles y mercaderes de Lima lo demandaron
 por más de setecientos cincuenta mil.
 
-190
-00:13:09,833 --> 00:13:12,498
+191
+00:13:28,200 --> 00:13:30,864
 El juicio de residencia de Amat
 es uno de los más largos
 
-191
-00:13:12,498 --> 00:13:16,204
+192
+00:13:30,864 --> 00:13:34,570
 que se guardan en los archivos,
 y el libro no dice cómo terminó.
 
-192
-00:13:36,813 --> 00:13:39,278
+193
+00:13:55,180 --> 00:13:57,644
 Quiroz advierte
 que el historiador no es un juez:
 
-193
-00:13:39,278 --> 00:13:43,278
+194
+00:13:57,644 --> 00:14:01,644
 que no haya sentencias no quiere decir
 que no haya habido corrupción.
 
-194
-00:13:43,793 --> 00:13:46,765
+195
+00:14:02,160 --> 00:14:05,131
 Los castigos claros que cuenta
 el libro cayeron sobre funcionarios
 
-195
-00:13:46,765 --> 00:13:48,953
+196
+00:14:05,131 --> 00:14:07,320
 medianos, o sobre los que denunciaban.
 
-196
-00:13:48,993 --> 00:13:51,555
+197
+00:14:07,360 --> 00:14:09,922
 En Huancavelica,
 por ejemplo, un intendente
 
-197
-00:13:51,555 --> 00:13:54,791
+198
+00:14:09,922 --> 00:14:13,157
 metió presos a tres empleados
 y les confiscó sus bienes.
 
-198
-00:13:57,373 --> 00:13:59,213
+199
+00:14:15,740 --> 00:14:17,579
 En mil setecientos ochenta y seis,
 
-199
-00:13:59,213 --> 00:14:02,154
+200
+00:14:17,579 --> 00:14:20,520
 una parte de la mina
 de Huancavelica se vino abajo.
 
-200
-00:14:03,433 --> 00:14:05,606
+201
+00:14:21,800 --> 00:14:23,973
 Un viejo minero declaró después que,
 
-201
-00:14:05,606 --> 00:14:09,253
+202
+00:14:23,973 --> 00:14:27,620
 desde que Ulloa la entregó,
 todos aseguraban que se iba a caer.
 
-202
-00:14:10,733 --> 00:14:12,633
+203
+00:14:29,100 --> 00:14:31,000
 Entonces, ¿quién podía pararlo?
 
-203
-00:14:13,093 --> 00:14:17,733
+204
+00:14:31,460 --> 00:14:36,100
 Ulloa perdió, Túpac Amaru fue ejecutado
 y los reformadores fueron relevados.
 
-204
-00:14:18,153 --> 00:14:22,815
+205
+00:14:36,520 --> 00:14:41,182
 Alfonso Quiroz lo dice así: «A pesar
 de serios intentos por efectuar reformas,
 
-205
-00:14:22,815 --> 00:14:25,633
+206
+00:14:41,182 --> 00:14:44,000
 la corrupción profundamente
 arraigada venció».
 
-206
-00:14:33,967 --> 00:14:37,167
+207
+00:14:52,333 --> 00:14:55,533
 Por eso Quiroz no buscó
 condenas: sacó la cuenta.
 
-207
-00:14:38,167 --> 00:14:42,721
+208
+00:14:56,533 --> 00:15:01,121
 Primero suma lo desviado: el premio
 del virrey, lo que sacaban los cargos,
 
-208
-00:14:42,721 --> 00:14:46,544
+209
+00:15:01,121 --> 00:15:04,945
 las deudas sin cobrar y los impuestos
 perdidos por el contrabando.
 
-209
-00:14:46,667 --> 00:14:49,823
+210
+00:15:05,033 --> 00:15:08,211
 Después compara esa suma
 con lo que gastaba el virreinato
 
-210
-00:14:49,823 --> 00:14:52,387
+211
+00:15:08,211 --> 00:15:10,793
 y con el tamaño de toda
 su economía, el PBI.
 
-211
-00:14:52,787 --> 00:14:55,847
+212
+00:15:11,193 --> 00:15:14,273
 Para la colonia, estima
 el PBI a partir de la plata.
 
-212
-00:14:56,247 --> 00:15:00,011
+213
+00:15:14,633 --> 00:15:18,398
 Y advierte que su cálculo del costo
 es provisional y conservador.
 
-213
-00:15:01,267 --> 00:15:03,819
+214
+00:15:19,553 --> 00:15:22,529
 En los años de este episodio,
 según la década,
 
-214
-00:15:03,819 --> 00:15:08,701
+215
+00:15:22,529 --> 00:15:27,412
 la corrupción costó el equivalente a entre
 tres y seis de cada diez pesos del gasto.
 
-215
-00:15:10,667 --> 00:15:14,667
+216
+00:15:28,993 --> 00:15:32,793
 En la mayoría de esas décadas eran
 unos dos millones de pesos al año.
 
-216
-00:15:14,727 --> 00:15:17,776
+217
+00:15:32,833 --> 00:15:35,906
 Por cuenta nuestra, eso alcanzaba
 para el sueldo de un año
 
-217
-00:15:17,776 --> 00:15:20,246
+218
+00:15:35,906 --> 00:15:38,377
 de diez mil trabajadores
 libres de la mina.
 
-218
-00:15:21,387 --> 00:15:23,110
+219
+00:15:39,533 --> 00:15:41,257
 Frente a toda la economía,
 
-219
-00:15:23,110 --> 00:15:27,087
+220
+00:15:41,257 --> 00:15:45,233
 la proporción era mucho menor:
 entre dos y cinco de cada cien pesos.
 
-220
-00:15:28,287 --> 00:15:33,087
-Entonces, según Quiroz, el abuso
-que denunció Ulloa costaba el equivalente
-
 221
-00:15:33,087 --> 00:15:35,910
-a entre tres y seis de cada diez pesos
-del gasto.
+00:15:46,433 --> 00:15:51,341
+Entonces, según la cuenta de Quiroz, en
+los años en que Ulloa denunciaba el abuso,
 
 222
-00:15:41,967 --> 00:15:44,927
-Pero la colonia se acabó, y su sistema no.
+00:15:51,341 --> 00:15:56,165
+ese abuso costaba el equivalente a más de
+la mitad de lo que gastaba el virreinato.
 
 223
-00:15:45,467 --> 00:15:48,802
+00:16:01,733 --> 00:16:05,733
+Pero cuando la colonia se acabó,
+su manera de gobernar siguió en pie.
+
+224
+00:16:06,073 --> 00:16:09,608
 En mil ochocientos veintiuno,
 el virrey Pezuela fue depuesto,
 
-224
-00:15:48,802 --> 00:15:53,287
+225
+00:16:09,608 --> 00:16:14,633
 según Quiroz, «por sus claras falencias,
 defectos militares y venalidad».
 
-225
-00:15:53,727 --> 00:15:55,365
-Lo depuso el general La Serna,
-
 226
-00:15:55,365 --> 00:15:59,188
+00:16:15,093 --> 00:16:18,094
+De esa venalidad hay un caso
+en una carta enviada de Lima
+
+227
+00:16:18,094 --> 00:16:21,877
+en mil ochocientos dieciocho:
+a cambio de trescientos mil pesos
+
+228
+00:16:21,877 --> 00:16:26,171
+de unos comerciantes, Pezuela
+permitió cargar azúcar y tabaco,
+
+229
+00:16:26,171 --> 00:16:29,700
+libres de impuestos,
+en los barcos de una expedición militar.
+
+230
+00:16:30,073 --> 00:16:34,105
+De los virreyes que Quiroz compara,
+los que más ganancias privadas
+
+231
+00:16:34,105 --> 00:16:38,473
+amasaron con el cargo fueron tres:
+Castelldosrius, Amat y Pezuela.
+
+232
+00:16:39,473 --> 00:16:41,730
+A Pezuela lo depuso el general La Serna,
+
+233
+00:16:41,730 --> 00:16:45,553
 y para Quiroz quizás fue el primer
 golpe militar moderno del Perú.
 
-227
-00:16:00,087 --> 00:16:02,458
-La colonia dejó también
-un crédito público:
+234
+00:16:46,753 --> 00:16:48,628
+La colonia dejó también deudas:
 
-228
-00:16:02,458 --> 00:16:05,575
-préstamos con interés
-que la élite le hacía al tesoro.
+235
+00:16:48,628 --> 00:16:51,793
+los gastos militares vaciaban
+el tesoro del virreinato,
 
-229
-00:16:05,767 --> 00:16:07,473
-La república se quedó con él.
+236
+00:16:51,793 --> 00:16:56,573
+y la élite de Lima prefería prestarle
+dinero antes que pagar impuestos directos.
 
-230
-00:16:07,647 --> 00:16:09,609
+237
+00:16:57,013 --> 00:16:59,870
+En mil setecientos setenta
+y siete se establecieron
+
+238
+00:16:59,870 --> 00:17:04,673
+préstamos con interés: Quiroz lo llama
+un embrionario sistema de crédito público.
+
+239
+00:17:05,073 --> 00:17:08,073
+La república se quedó
+con el sistema y con la deuda.
+
+240
+00:17:08,292 --> 00:17:10,161
 Y sus caudillos, según Quiroz,
 
-231
-00:16:09,609 --> 00:16:14,315
+241
+00:17:10,161 --> 00:17:14,867
 «heredaron la influencia de los oficiales
 militares del tardío sistema colonial».
 
-232
-00:16:15,207 --> 00:16:16,609
+242
+00:17:16,173 --> 00:17:17,701
 El informe secreto de Ulloa
 
-233
-00:16:16,609 --> 00:16:20,491
+243
+00:17:17,701 --> 00:17:21,753
 y Juan se publicó recién
 en mil ochocientos veintiséis, en Londres.
 
-234
-00:16:23,167 --> 00:16:26,102
+244
+00:17:24,673 --> 00:17:27,769
 Un comerciante inglés lo editó
 para advertir sobre las malas
 
-235
-00:16:26,102 --> 00:16:30,107
+245
+00:17:27,769 --> 00:17:31,973
 condiciones políticas y de inversión
 que heredaban las nuevas repúblicas.
 
-236
-00:16:30,147 --> 00:16:33,088
-Para entonces, el Perú
-ya le debía plata a Londres.
+246
+00:17:32,013 --> 00:17:36,544
+Para ese año, el Perú ya se había
+prestado dinero en Londres, dos veces,
 
-237
-00:16:34,527 --> 00:16:38,076
+247
+00:17:36,544 --> 00:17:38,309
+en nombre de su independencia.
+
+248
+00:17:39,653 --> 00:17:43,190
 Entonces, la colonia se fue,
 pero dejó sus militares,
 
-238
-00:16:38,076 --> 00:16:40,253
+249
+00:17:43,190 --> 00:17:45,573
 sus préstamos y sus redes de favores.
 
-239
-00:16:43,007 --> 00:16:45,402
+250
+00:17:48,573 --> 00:17:51,041
 Y la plata piña siguió
 saliendo a escondidas,
 
-240
-00:16:45,402 --> 00:16:48,284
+251
+00:17:51,041 --> 00:17:53,973
 ahora muchas veces en barcos
 de guerra británicos.
 
-241
-00:16:53,207 --> 00:16:54,841
-Falta saber quién pagó la guerra
+252
+00:17:58,973 --> 00:18:01,950
+Falta saber quién pagó
+la guerra de la independencia,
 
-242
-00:16:54,841 --> 00:16:57,841
-de la independencia,
+253
+00:18:01,950 --> 00:18:03,774
 y a dónde fue a parar la plata.
 
-243
-00:16:58,827 --> 00:17:01,187
+254
+00:18:04,893 --> 00:18:07,333
 Próximo episodio: Saqueo patriota.

@@ -513,7 +513,7 @@ const camaraDe = (c: C, cx: number, cy: number, ce: number): string => {
   const z = Math.min(c.z ?? 0, 1 / ce - 0.08);
   const sc = (1 - z) / (1 / ce - z);
   const pf = 1 / (1 - z);
-  const lx = 960 + 2000 * Math.round(((c.x ?? 960) - 960) / 2000), ly = 540;
+  const lx = 960 + 2000 * Math.round(((c.lugarX ?? c.x ?? 960) - 960) / 2000), ly = 540;
   const ax = 960 - lx * sc + (lx - cx) * sc * pf;
   const ay = 540 - ly * sc + (ly - cy) * sc * pf;
   return `translate(${ax}px, ${ay}px) scale(${sc})`;
@@ -537,8 +537,8 @@ export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
       <AbsoluteFill style={{ filter: `contrast(${g.contraste}) saturate(${g.saturacion}) brightness(${g.brillo})` }}>
         {mundo.map((c: C, i: number) => {
           // un lugar que la cámara no ve no se dibuja (el corcho tiene decenas de piezas): mismo resultado, menos trabajo
-          const lugar = 960 + 2000 * Math.round(((c.x ?? 960) - 960) / 2000);
-          if (!c.mueve && Math.abs(lugar - cx) > 1000 + 960 / Math.min(ce, 1 / ((1 - Math.min(c.z ?? 0, 0)) || 1)) + 200) return null;
+          const lugar = 960 + 2000 * Math.round(((c.lugarX ?? c.x ?? 960) - 960) / 2000);
+          if (!c.mueve && (c.w ?? 0) < 3000 && Math.abs(lugar - cx) > 1000 + 960 / Math.min(ce, 1 / ((1 - Math.min(c.z ?? 0, 0)) || 1)) + 200) return null;
           const capa = (
             <div style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformOrigin: '0 0', transform: camaraDe(c, cx, cy, ce) }}>
               <Capa c={c} t={t} pal={pal} videoId={video.id} fps={fps} ruta={`m${i}`} />
@@ -546,7 +546,7 @@ export const Mesa: React.FC<EscenaProps<P>> = ({ props, video }) => {
           );
           if (!c.z) return <Fragment key={c.id ?? i}>{capa}</Fragment>;
           // una capa con profundidad se recorta a los bordes de su lugar: en el paneo, lo lejano no asoma en el lugar vecino
-          const lx = 960 + 2000 * Math.round(((c.x ?? 960) - 960) / 2000);
+          const lx = 960 + 2000 * Math.round(((c.lugarX ?? c.x ?? 960) - 960) / 2000);
           const x0 = 960 + (lx - 1000 - cx) * ce, x1 = x0 + 2000 * ce;
           return <AbsoluteFill key={c.id ?? i} style={{ clipPath: `inset(0 ${Math.max(0, 1920 - x1)}px 0 ${Math.max(0, x0)}px)` }}>{capa}</AbsoluteFill>;
         })}

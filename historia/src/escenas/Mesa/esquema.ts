@@ -173,6 +173,8 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     desenfoque: z.number().min(0).max(12).optional(),
     /** Imagen: se voltea en horizontal (el barco que tiene que ir hacia el otro lado; el lado que falta en la hoja). */
     voltea: z.boolean().optional(),
+    /** A qué lugar pertenece la capa (cada lugar mide 2000 px) cuando su `x` de partida está fuera de él: lo que entra caminando desde fuera del cuadro. */
+    lugarX: z.number().optional(),
     /** Sombra de contacto debajo del objeto (lo que se apoya en el suelo, el agua o la mesa no flota). */
     piso: z.boolean().default(false),
     /**

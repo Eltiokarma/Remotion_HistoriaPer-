@@ -300,7 +300,8 @@ def apertura_mapa(lugares, principal, t_zoom, dura_zoom=2.6, encuadre=(-86.5, -2
             "datos": {"encuadre": list(encuadre), "lugares": lugares, "apaga": round(t_zoom - 0.1, 2)}}
     if imagen:
         mapa["src"] = imagen["src"]
-    capas = [{"tipo": "velo", "color": "#d9cfb4", "x": 960, "y": 540, "en": 0, "entra": "corte", "sale": round(t_fin - funde, 2), "fija": True, "opacidad": 1}, mapa]
+    # el papel de debajo va en el mundo (no fijo: lo fijo se dibuja encima de todo y taparía el mapa), y sobra por los cuatro lados
+    capas = [{"tipo": "velo", "color": "#d9cfb4", "x": 960, "y": 540, "en": 0, "entra": "corte", "sale": round(t_fin - funde, 2), "opacidad": 1, "id": "fondo"}, mapa]
     if titulo:
         capas.append({"tipo": "texto", "texto": titulo, "x": 400, "y": 150, "w": 640, "size": 40, "color": "papel", "fuente": "imprenta", "respaldo": True, "en": 0.3, "sale": round(t_zoom - 0.2, 2), "fija": True})
     capas += list(extra)

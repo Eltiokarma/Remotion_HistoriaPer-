@@ -11,6 +11,8 @@ del canal. Los `[VERIFICAR]` que no salen en pantalla ni en la voz pasaron a «f
 `fuentes.md`; los que quedan abiertos están en la revisión A2. La música sigue provisional. Los
 tiempos de abajo eran los del A2 (741,7 s).
 
+**A5 (3 de diciembre de 2026, `revision_A5_2026-12-03.md`).** Las 45 notas de Gerson al A4: guion v5 (seis tomas nuevas; s10 creció por Pezuela y el crédito público), imágenes nuevas y motor de fondos vivos y mascotas en ciclo. Los capítulos de abajo ya van con los tiempos del A5: 32 888 cuadros, 1096,3 s (18:16,3), por la cuenta de las composiciones de Remotion; cada capítulo empieza en el cuadro donde empieza su escena (0, 2231, 4217, 6510, 9102, 11938, 16360, 20274, 22925, 26750 y 28831).
+
 **A4 (1 de diciembre de 2026, `revision_A4_2026-12-01.md`).** El episodio se ordena sobre la línea de tiempo (dirección v2); tomas nuevas de s00, s02, s05, s06 y s10 (guion v4). Los capítulos de abajo ya van con los tiempos del A4 (30994 cuadros, 1033.1 s, por la cuenta de `escenas.json`; el MP4 se midió con ffprobe: ver la revisión).
 
 **A3 (1 de diciembre de 2026, `revision_A3_2026-12-01.md`).** Se abre el expediente: el corcho, las flechas, las actas, el gato y
@@ -44,14 +46,14 @@ El episodio recorre los cargos que se compraban, los corregidores que exprimían
 0:00 Huancavelica, 1758: se abre el expediente
 1:15 El informe secreto
 2:21 Cargos en venta
-3:35 El virrey que llegó endeudado
-4:59 Lo que se sacaba desde abajo
-6:33 La mina del rey
-8:56 Ulloa contra la red
-10:58 La rebelión y la reforma
-12:26 Juicios que no castigaban
-14:34 La cuenta de la colonia
-15:42 Lo que hereda la república
+3:37 El virrey que llegó endeudado
+5:04 Lo que se sacaba desde abajo
+6:38 La mina del rey
+9:06 Ulloa contra la red
+11:16 La rebelión y la reforma
+12:45 Juicios que no castigaban
+14:52 La cuenta de la colonia
+16:01 Lo que hereda la república
 
 FUENTES
 - Alfonso W. Quiroz, «Historia de la corrupción en el Perú», traducción de Javier Flores Espinoza. Lima: IEP / IDL, 2013. Capítulo 1, «El fracaso de las reformas coloniales, 1750-1820», pp. 59–127 (Ulloa en Huancavelica, pp. 59–60 y 83–90; cuadros 1.1 y 1.2, pp. 124–125); introducción, p. 43; apéndice, cuadro A.7, p. 551.
@@ -85,14 +87,14 @@ subtítulos pueden ir hasta 0,5 s tarde al final (ver `revision_A3_2026-12-01.md
 | Huancavelica, 1758: se abre el expediente | s00 | 0:00,0 | 0:00,3 |
 | El informe secreto | s01 | 1:14,4 | 1:14,7 |
 | Cargos en venta | s02 | 2:20,6 | 2:20,9 |
-| El virrey que llegó endeudado | s03 | 3:35,0 | 3:35,3 |
-| Lo que se sacaba desde abajo | s04 | 4:58,5 | 4:58,8 |
-| La mina del rey | s05 | 6:32,5 | 6:32,8 |
-| Ulloa contra la red | s06 | 8:55,4 | 8:55,7 |
-| La rebelión y la reforma | s07 | 10:57,4 | 10:57,7 |
-| Juicios que no castigaban | s08 | 12:25,8 | 12:26,1 |
-| La cuenta de la colonia | s09 | 14:33,3 | 14:33,6 |
-| Lo que hereda la república | s10 | 15:41,2 | 15:41,5 |
+| El virrey que llegó endeudado | s03 | 3:37,0 | 3:37,3 |
+| Lo que se sacaba desde abajo | s04 | 5:03,4 | 5:03,7 |
+| La mina del rey | s05 | 6:37,9 | 6:38,2 |
+| Ulloa contra la red | s06 | 9:05,3 | 9:05,6 |
+| La rebelión y la reforma | s07 | 11:15,8 | 11:16,1 |
+| Juicios que no castigaban | s08 | 12:44,2 | 12:44,5 |
+| La cuenta de la colonia | s09 | 14:51,7 | 14:52,0 |
+| Lo que hereda la república | s10 | 16:01,0 | 16:01,3 |
 
 El capítulo más corto es «El informe secreto», de 66.2 s (1986 cuadros); todos pasan los 10 s que pide YouTube. (A4; en el A3 medía 62,8 s.)
 
