@@ -1,6 +1,8 @@
 # Ep. 2 · Prueba de voz en Higgsfield: el cierre de la ESC 1 y el salto de tono a s02 (3 de diciembre de 2026)
 
-**Es una prueba, no la narración.** La voz final sigue en ElevenLabs con la voz «Joder Jolines» (`CLAUDE.md` §1.1·1). Gerson pidió
+**Actualización del mismo día:** Gerson nombró este clon el nuevo «Joder Jolines» de Higgsfield (voz de los Ep. 3 y 4 y voz provisional del Ep. 2).
+
+**Empezó como una prueba, no como la narración.** La voz final sigue en ElevenLabs con la voz «Joder Jolines» (`CLAUDE.md` §1.1·1). Gerson pidió
 el 3 de diciembre hacer las pruebas en Higgsfield para ahorrar los créditos de ElevenLabs, con un modelo de precio medio.
 
 ## Cómo se hizo
