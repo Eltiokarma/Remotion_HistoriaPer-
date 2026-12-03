@@ -503,3 +503,38 @@ Los diez hitos de `linea.json` que llevan `[VERIFICAR]` a la vista en el riel (`
 ### Imágenes sin cotejo (las tres de la fe)
 
 Ninguna se resolvió: Cochrane (sin licencia comprobada; sigue la silueta), la lista de precios de la bolsa (no se generó; ver arriba) y el pabellón británico (no se dibuja). Las imágenes generadas con Higgsfield siguen con su licencia `[VERIFICAR antes de publicar]`, sin cambios.
+
+## Recursos v7 (3 de diciembre de 2026)
+
+Expresiones, siluetas expresivas y figuras en movimiento (pedido de Gerson: de 3 a 5 expresiones por personaje con rostro). **Toda pieza es RECREACIÓN**: imágenes nuevas, sin fuente gráfica de terceros. Las únicas referencias son generaciones propias ya registradas en este archivo y en «Rostros del expediente» (medallones, expresiones v5, hojas de formato v7 del Ep. 1). Echenique y Ricketts no tenían job: sus PNG (`medallon-echenique.png`, `medallon-silueta-ricketts.png`) se subieron a Higgsfield como referencia (media `6000b57f-a601-4aa5-8858-e9dfb5799a82` y `f60ff51f-b332-4a1f-bf13-ccb62f9660b1`).
+
+- **Modelo:** `gpt_image_2_6` (OpenAI GPT Image 2.6 vía Higgsfield), `quality: high`, fondo transparente. **22 generaciones, 56,5 créditos** (10 a 4k × 3,25 + 12 a 2k × 2; saldo 2936,18 antes y 2879,68 después). Ninguna regenerada.
+- **Licencia:** términos de Higgsfield del plan de la cuenta del canal `[VERIFICAR antes de publicar]`.
+- **Dónde están** (fuera de git, en R2): bustos en `public/compartido/imagenes/expediente/expresiones/v7/<personaje>/`; medallones en `public/videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/`; ciclos en `public/compartido/imagenes/expediente/figuras/v7/<acción>/`; hojas originales en `public/compartido/imagenes/expediente/hojas/v7/ep2-*` y `public/videos/002-saqueo-patriota/imagenes/higgsfield/hojas/sil-ep2-*`. Corte: `recortar_v7.py`; medidas: `medidas_v7.json`; evidencia liviana: `contactos_v7_expresiones.jpg`, `contactos_v7_ciclos.jpg`. Momento de cada cuadro y lo flojo: [`recursos_v7.md`](recursos_v7.md).
+
+| Hoja | Job | Piezas | Tipo |
+|---|---|---|---|
+| `ep2-la-fuente-hoja.png` | `18866f90-d16f-4b87-914c-76aee0a17888` | 8 bustos | RECREACIÓN |
+| `ep2-bolivar-hoja.png` | `ce91da01-05d1-4870-aa3d-14c0ff411618` | 8 bustos | RECREACIÓN |
+| `ep2-paroissien-hoja.png` | `9d67c620-f635-42c4-946d-47ddccfddbfd` | 4 bustos | RECREACIÓN |
+| `ep2-vidal-hoja.png` | `54df33e7-6b23-494e-b175-fb8a430b0650` | 4 bustos | RECREACIÓN |
+| `ep2-san-martin-hoja.png` | `76e7d207-0a67-4679-8202-6bcea9fd4ea9` | 4 bustos | RECREACIÓN |
+| `ep2-monteagudo-hoja.png` | `9d86f754-2dbe-457f-8b47-2bcea150c615` | 4 bustos | RECREACIÓN (parecido del retrato `[VERIFICAR]`) |
+| `ep2-quiros-hoja.png` | `833bc68d-49d6-40ed-bbc9-461923615b6c` | 4 bustos | RECREACIÓN |
+| `ep2-castilla-hoja.png` | `0b59fbea-a49e-42a2-8168-28b4b545eb9e` | 4 bustos | RECREACIÓN |
+| `ep2-gamarra-hoja.png` | `334bdf41-da9a-482f-a9cc-2a2e79dc7e0f` | 4 bustos | RECREACIÓN |
+| `ep2-tudor-hoja.png` | `ac576aa2-6a03-438b-a6ee-fff54ae78b8a` | 4 bustos | RECREACIÓN |
+| `ep2-clay-hoja.png` | `e2a32b1c-46fb-47fa-b8d8-e69d1848ab8d` | 4 bustos | RECREACIÓN |
+| `ep2-echenique-hoja.png` | `acd883a6-7a24-4f2b-87ef-3d2973c28e76` | 4 bustos | RECREACIÓN (cara del Echenique maduro) |
+| `sil-ep2-cochrane-hoja.png` | `c7a398c1-b0c8-4857-950b-247eadade8b8` | 4 medallones | RECREACIÓN, silueta sin rasgos (retrato y licencia de Cochrane siguen `[VERIFICAR]`) |
+| `sil-ep2-londres-hoja.png` | `05e97d9c-9f0b-4afe-9dd3-9516231a61a7` | 8 medallones (Kinder, Robertson, Witt) | RECREACIÓN |
+| `sil-ep2-guano-comisionados-hoja.png` | `9e76a8ce-1ca3-4d52-80b5-65482e962f37` | 8 medallones (Fonseca, Barreda) | RECREACIÓN |
+| `sil-ep2-testigos-hoja.png` | `7cc60a5b-fa1e-4939-87d1-e7e7c9814057` | 6 medallones (Ricketts, Barrère, Pickett) | RECREACIÓN |
+| `ep2-recua-plata-pina-hoja.png` | `565be150-0b43-4fd7-8fbe-76dd2e54f492` | 12 cuadros | RECREACIÓN (cómo se cargaba la plata piña: sin cotejo) |
+| `ep2-arriero-camina-hoja.png` | `dc540e53-04e3-4011-892d-eda515954904` | 8 cuadros | RECREACIÓN |
+| `ep2-caballero-compra-bono-hoja.png` | `35b202df-a2a2-4d0f-9fb8-5c66cc6b8ce3` | 6 cuadros | RECREACIÓN |
+| `ep2-corredor-desplome-hoja.png` | `dc9600a7-65b5-4d60-a65d-98b9088452ff` | 6 cuadros | RECREACIÓN |
+| `ep2-oficial-reclama-hoja.png` | `0f6000f3-7b90-4a61-b014-b24d74b49c2a` | 6 cuadros | RECREACIÓN (uniforme sin cotejo) |
+| `ep2-vecino-protesta-1822-hoja.png` | `703792ee-9a5b-477e-b625-0d75af80f278` | 6 cuadros | RECREACIÓN (ropa sin cotejo) |
+
+Sin banderas, enseñas, texto, letras ni números en ninguna hoja (revisado a ojo). El piloto que rema reusa la lancha del Ep. 1 (sin generación nueva); Osma sigue como collage sin cara.

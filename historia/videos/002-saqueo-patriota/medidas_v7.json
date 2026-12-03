@@ -1,0 +1,1282 @@
+{
+ "la-fuente": {
+  "tipo": "expresiones",
+  "personaje": "la-fuente",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-la-fuente-hoja.png",
+  "cuadros": 8,
+  "tam": [
+   927,
+   1029
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    441,
+    1017
+   ],
+   "relativa": [
+    0.4757,
+    0.9883
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "ceno",
+   "acusa",
+   "senala",
+   "de-reojo",
+   "manoso",
+   "satisfecho",
+   "sobresalto"
+  ],
+  "alto_px": [
+   1001,
+   1005,
+   1004,
+   1004,
+   1003,
+   1002,
+   994,
+   997
+  ],
+  "ancho_px": [
+   850,
+   850,
+   850,
+   850,
+   851,
+   850,
+   852,
+   850
+  ],
+  "paso_1_menos_iou": [
+   0.029,
+   0.078,
+   0.019,
+   0.084,
+   0.022,
+   0.151,
+   0.156
+  ],
+  "paso_mediana": 0.078,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
+   "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-03-acusa.png",
+   "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-04-senala.png",
+   "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-05-de-reojo.png",
+   "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-06-manoso.png",
+   "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-07-satisfecho.png",
+   "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-08-sobresalto.png"
+  ]
+ },
+ "bolivar": {
+  "tipo": "expresiones",
+  "personaje": "bolivar",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-bolivar-hoja.png",
+  "cuadros": 8,
+  "tam": [
+   884,
+   1036
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    451,
+    1024
+   ],
+   "relativa": [
+    0.5102,
+    0.9884
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "resuelto",
+   "ordena",
+   "firme",
+   "mira-reloj",
+   "ansioso",
+   "impaciente",
+   "recibe"
+  ],
+  "alto_px": [
+   1012,
+   1011,
+   1011,
+   1010,
+   1011,
+   1008,
+   1010,
+   1007
+  ],
+  "ancho_px": [
+   854,
+   851,
+   851,
+   852,
+   855,
+   852,
+   851,
+   852
+  ],
+  "paso_1_menos_iou": [
+   0.023,
+   0.055,
+   0.063,
+   0.08,
+   0.032,
+   0.031,
+   0.065
+  ],
+  "paso_mediana": 0.055,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-02-resuelto.png",
+   "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-03-ordena.png",
+   "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-04-firme.png",
+   "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-05-mira-reloj.png",
+   "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-06-ansioso.png",
+   "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-07-impaciente.png",
+   "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png"
+  ]
+ },
+ "paroissien": {
+  "tipo": "expresiones",
+  "personaje": "paroissien",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-paroissien-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   977,
+   1013
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    485,
+    1001
+   ],
+   "relativa": [
+    0.4964,
+    0.9882
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "negocia",
+   "trato",
+   "discreto"
+  ],
+  "alto_px": [
+   977,
+   970,
+   989,
+   978
+  ],
+  "ancho_px": [
+   707,
+   896,
+   889,
+   803
+  ],
+  "paso_1_menos_iou": [
+   0.27,
+   0.256,
+   0.194
+  ],
+  "paso_mediana": 0.256,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
+   "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-03-trato.png",
+   "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-04-discreto.png"
+  ]
+ },
+ "vidal": {
+  "tipo": "expresiones",
+  "personaje": "vidal",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-vidal-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   951,
+   983
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    459,
+    971
+   ],
+   "relativa": [
+    0.4826,
+    0.9878
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "escribe",
+   "desconfia",
+   "rechaza"
+  ],
+  "alto_px": [
+   935,
+   936,
+   956,
+   959
+  ],
+  "ancho_px": [
+   891,
+   914,
+   890,
+   923
+  ],
+  "paso_1_menos_iou": [
+   0.074,
+   0.11,
+   0.118
+  ],
+  "paso_mediana": 0.11,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/vidal/vidal-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/vidal/vidal-02-escribe.png",
+   "compartido/imagenes/expediente/expresiones/v7/vidal/vidal-03-desconfia.png",
+   "compartido/imagenes/expediente/expresiones/v7/vidal/vidal-04-rechaza.png"
+  ]
+ },
+ "san-martin": {
+  "tipo": "expresiones",
+  "personaje": "san-martin",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-san-martin-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   1094,
+   923
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    420,
+    911
+   ],
+   "relativa": [
+    0.3839,
+    0.987
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "resuelto",
+   "proclama",
+   "ordena"
+  ],
+  "alto_px": [
+   887,
+   889,
+   899,
+   887
+  ],
+  "ancho_px": [
+   800,
+   803,
+   886,
+   1053
+  ],
+  "paso_1_menos_iou": [
+   0.017,
+   0.261,
+   0.333
+  ],
+  "paso_mediana": 0.261,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
+   "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-03-proclama.png",
+   "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-04-ordena.png"
+  ]
+ },
+ "monteagudo": {
+  "tipo": "expresiones",
+  "personaje": "monteagudo",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-monteagudo-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   932,
+   995
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    458,
+    983
+   ],
+   "relativa": [
+    0.4914,
+    0.9879
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "firma",
+   "ordena",
+   "se-va"
+  ],
+  "alto_px": [
+   930,
+   920,
+   971,
+   956
+  ],
+  "ancho_px": [
+   875,
+   905,
+   903,
+   713
+  ],
+  "paso_1_menos_iou": [
+   0.098,
+   0.096,
+   0.226
+  ],
+  "paso_mediana": 0.098,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
+   "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-03-ordena.png",
+   "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-04-se-va.png"
+  ]
+ },
+ "quiros": {
+  "tipo": "expresiones",
+  "personaje": "quiros",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-quiros-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   966,
+   990
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    473,
+    978
+   ],
+   "relativa": [
+    0.4896,
+    0.9879
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "firma",
+   "cuenta",
+   "satisfecho"
+  ],
+  "alto_px": [
+   924,
+   913,
+   966,
+   966
+  ],
+  "ancho_px": [
+   888,
+   894,
+   922,
+   926
+  ],
+  "paso_1_menos_iou": [
+   0.105,
+   0.149,
+   0.059
+  ],
+  "paso_mediana": 0.105,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/quiros/quiros-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/quiros/quiros-02-firma.png",
+   "compartido/imagenes/expediente/expresiones/v7/quiros/quiros-03-cuenta.png",
+   "compartido/imagenes/expediente/expresiones/v7/quiros/quiros-04-satisfecho.png"
+  ]
+ },
+ "castilla": {
+  "tipo": "expresiones",
+  "personaje": "castilla",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-castilla-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   945,
+   989
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    435,
+    977
+   ],
+   "relativa": [
+    0.4603,
+    0.9879
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "firma",
+   "encarga",
+   "escucha"
+  ],
+  "alto_px": [
+   925,
+   917,
+   965,
+   965
+  ],
+  "ancho_px": [
+   860,
+   921,
+   828,
+   852
+  ],
+  "paso_1_menos_iou": [
+   0.189,
+   0.29,
+   0.083
+  ],
+  "paso_mediana": 0.189,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/castilla/castilla-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/castilla/castilla-02-firma.png",
+   "compartido/imagenes/expediente/expresiones/v7/castilla/castilla-03-encarga.png",
+   "compartido/imagenes/expediente/expresiones/v7/castilla/castilla-04-escucha.png"
+  ]
+ },
+ "gamarra": {
+  "tipo": "expresiones",
+  "personaje": "gamarra",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-gamarra-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   984,
+   950
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    491,
+    938
+   ],
+   "relativa": [
+    0.499,
+    0.9874
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "firma",
+   "apurado",
+   "ordena"
+  ],
+  "alto_px": [
+   883,
+   885,
+   918,
+   926
+  ],
+  "ancho_px": [
+   849,
+   883,
+   879,
+   926
+  ],
+  "paso_1_menos_iou": [
+   0.119,
+   0.114,
+   0.147
+  ],
+  "paso_mediana": 0.119,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/gamarra/gamarra-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/gamarra/gamarra-02-firma.png",
+   "compartido/imagenes/expediente/expresiones/v7/gamarra/gamarra-03-apurado.png",
+   "compartido/imagenes/expediente/expresiones/v7/gamarra/gamarra-04-ordena.png"
+  ]
+ },
+ "tudor": {
+  "tipo": "expresiones",
+  "personaje": "tudor",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-tudor-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   952,
+   992
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    448,
+    980
+   ],
+   "relativa": [
+    0.4706,
+    0.9879
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "escribe",
+   "indignado",
+   "denuncia"
+  ],
+  "alto_px": [
+   956,
+   954,
+   960,
+   968
+  ],
+  "ancho_px": [
+   814,
+   888,
+   824,
+   917
+  ],
+  "paso_1_menos_iou": [
+   0.134,
+   0.134,
+   0.135
+  ],
+  "paso_mediana": 0.134,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-02-escribe.png",
+   "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-03-indignado.png",
+   "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-04-denuncia.png"
+  ]
+ },
+ "clay": {
+  "tipo": "expresiones",
+  "personaje": "clay",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-clay-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   906,
+   932
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    436,
+    920
+   ],
+   "relativa": [
+    0.4812,
+    0.9871
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "escribe",
+   "explica",
+   "esceptico"
+  ],
+  "alto_px": [
+   869,
+   868,
+   908,
+   898
+  ],
+  "ancho_px": [
+   849,
+   852,
+   865,
+   860
+  ],
+  "paso_1_menos_iou": [
+   0.211,
+   0.171,
+   0.076
+  ],
+  "paso_mediana": 0.171,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/clay/clay-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/clay/clay-02-escribe.png",
+   "compartido/imagenes/expediente/expresiones/v7/clay/clay-03-explica.png",
+   "compartido/imagenes/expediente/expresiones/v7/clay/clay-04-esceptico.png"
+  ]
+ },
+ "echenique": {
+  "tipo": "expresiones",
+  "personaje": "echenique",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-echenique-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   973,
+   979
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    432,
+    967
+   ],
+   "relativa": [
+    0.444,
+    0.9877
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "recibe",
+   "titulo",
+   "serio"
+  ],
+  "alto_px": [
+   925,
+   927,
+   955,
+   933
+  ],
+  "ancho_px": [
+   821,
+   890,
+   867,
+   827
+  ],
+  "paso_1_menos_iou": [
+   0.312,
+   0.3,
+   0.073
+  ],
+  "paso_mediana": 0.3,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
+   "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-03-titulo.png",
+   "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-04-serio.png"
+  ]
+ },
+ "sil-cochrane": {
+  "tipo": "siluetas",
+  "hoja": "videos/002-saqueo-patriota/imagenes/higgsfield/hojas/sil-ep2-cochrane-hoja.png",
+  "cuadros": 4,
+  "etiquetas": [
+   "cochrane-erguido",
+   "cochrane-brazos-cruzados",
+   "cochrane-ordena",
+   "cochrane-se-va"
+  ],
+  "archivos": [
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-erguido.png",
+    "tam": [
+     966,
+     966
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-brazos-cruzados.png",
+    "tam": [
+     966,
+     966
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-ordena.png",
+    "tam": [
+     966,
+     966
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-se-va.png",
+    "tam": [
+     966,
+     966
+    ]
+   }
+  ]
+ },
+ "sil-londres": {
+  "tipo": "siluetas",
+  "hoja": "videos/002-saqueo-patriota/imagenes/higgsfield/hojas/sil-ep2-londres-hoja.png",
+  "cuadros": 8,
+  "etiquetas": [
+   "kinder-vende-bono",
+   "kinder-trato",
+   "kinder-retiene",
+   "kinder-encoge",
+   "robertson-firma",
+   "robertson-presenta",
+   "witt-escribe",
+   "witt-conversa"
+  ],
+  "archivos": [
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-kinder-vende-bono.png",
+    "tam": [
+     968,
+     968
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-kinder-trato.png",
+    "tam": [
+     968,
+     968
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-kinder-retiene.png",
+    "tam": [
+     968,
+     968
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-kinder-encoge.png",
+    "tam": [
+     968,
+     968
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-robertson-firma.png",
+    "tam": [
+     974,
+     974
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-robertson-presenta.png",
+    "tam": [
+     974,
+     974
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-witt-escribe.png",
+    "tam": [
+     974,
+     974
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-witt-conversa.png",
+    "tam": [
+     974,
+     974
+    ]
+   }
+  ]
+ },
+ "sil-guano-comisionados": {
+  "tipo": "siluetas",
+  "hoja": "videos/002-saqueo-patriota/imagenes/higgsfield/hojas/sil-ep2-guano-comisionados-hoja.png",
+  "cuadros": 8,
+  "etiquetas": [
+   "fonseca-ofrece",
+   "fonseca-susurra",
+   "fonseca-insiste",
+   "fonseca-rechazado",
+   "barreda-erguido",
+   "barreda-pide",
+   "barreda-frota-manos",
+   "barreda-guarda"
+  ],
+  "archivos": [
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-fonseca-ofrece.png",
+    "tam": [
+     989,
+     989
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-fonseca-susurra.png",
+    "tam": [
+     989,
+     989
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-fonseca-insiste.png",
+    "tam": [
+     989,
+     989
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-fonseca-rechazado.png",
+    "tam": [
+     989,
+     989
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-barreda-erguido.png",
+    "tam": [
+     988,
+     988
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-barreda-pide.png",
+    "tam": [
+     986,
+     986
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-barreda-frota-manos.png",
+    "tam": [
+     989,
+     989
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-barreda-guarda.png",
+    "tam": [
+     987,
+     987
+    ]
+   }
+  ]
+ },
+ "sil-testigos": {
+  "tipo": "siluetas",
+  "hoja": "videos/002-saqueo-patriota/imagenes/higgsfield/hojas/sil-ep2-testigos-hoja.png",
+  "cuadros": 6,
+  "etiquetas": [
+   "ricketts-cuenta",
+   "ricketts-senala",
+   "barrere-escribe",
+   "barrere-informa",
+   "pickett-escribe",
+   "pickett-afirma"
+  ],
+  "archivos": [
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-ricketts-cuenta.png",
+    "tam": [
+     751,
+     751
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-ricketts-senala.png",
+    "tam": [
+     751,
+     751
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-barrere-escribe.png",
+    "tam": [
+     752,
+     752
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-barrere-informa.png",
+    "tam": [
+     751,
+     751
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-pickett-escribe.png",
+    "tam": [
+     754,
+     754
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-pickett-afirma.png",
+    "tam": [
+     754,
+     754
+    ]
+   }
+  ]
+ },
+ "recua-plata-pina": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-recua-plata-pina-hoja.png",
+  "cuadros": 12,
+  "tam": [
+   663,
+   559
+  ],
+  "fps": 12,
+  "bucle": true,
+  "ancla": {
+   "x": "masa",
+   "y": "abajo",
+   "px": [
+    337,
+    547
+   ],
+   "relativa": [
+    0.5083,
+    0.9785
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   535,
+   527,
+   521,
+   503,
+   497,
+   517,
+   521,
+   528,
+   533,
+   521,
+   515,
+   522
+  ],
+  "ancho_px": [
+   597,
+   610,
+   614,
+   638,
+   611,
+   603,
+   602,
+   600,
+   616,
+   624,
+   612,
+   597
+  ],
+  "paso_1_menos_iou": [
+   0.123,
+   0.104,
+   0.224,
+   0.148,
+   0.234,
+   0.179,
+   0.197,
+   0.142,
+   0.192,
+   0.107,
+   0.179,
+   0.174
+  ],
+  "paso_mediana": 0.176,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-01.png",
+   "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-02.png",
+   "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-03.png",
+   "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-04.png",
+   "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-05.png",
+   "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-06.png",
+   "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-07.png",
+   "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-08.png",
+   "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-09.png",
+   "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-10.png",
+   "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-11.png",
+   "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-12.png"
+  ]
+ },
+ "arriero-camina": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-arriero-camina-hoja.png",
+  "cuadros": 8,
+  "tam": [
+   621,
+   988
+  ],
+  "fps": 12,
+  "bucle": true,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    277,
+    976
+   ],
+   "relativa": [
+    0.4461,
+    0.9879
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   963,
+   950,
+   957,
+   956,
+   959,
+   955,
+   961,
+   964
+  ],
+  "ancho_px": [
+   438,
+   477,
+   566,
+   585,
+   566,
+   465,
+   429,
+   429
+  ],
+  "paso_1_menos_iou": [
+   0.179,
+   0.254,
+   0.134,
+   0.156,
+   0.21,
+   0.163,
+   0.068,
+   0.066
+  ],
+  "paso_mediana": 0.16,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-01.png",
+   "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-02.png",
+   "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-03.png",
+   "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-04.png",
+   "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-05.png",
+   "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-06.png",
+   "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-07.png",
+   "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-08.png"
+  ]
+ },
+ "caballero-compra-bono": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-caballero-compra-bono-hoja.png",
+  "cuadros": 6,
+  "tam": [
+   702,
+   1057
+  ],
+  "fps": 12,
+  "bucle": false,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    173,
+    1045
+   ],
+   "relativa": [
+    0.2464,
+    0.9886
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   1026,
+   1024,
+   1029,
+   1033,
+   1030,
+   1030
+  ],
+  "ancho_px": [
+   393,
+   496,
+   527,
+   678,
+   497,
+   343
+  ],
+  "paso_1_menos_iou": [
+   0.168,
+   0.147,
+   0.209,
+   0.318,
+   0.287
+  ],
+  "paso_mediana": 0.209,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-01.png",
+   "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-02.png",
+   "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-03.png",
+   "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-04.png",
+   "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-05.png",
+   "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-06.png"
+  ]
+ },
+ "corredor-desplome": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-corredor-desplome-hoja.png",
+  "cuadros": 6,
+  "tam": [
+   579,
+   1041
+  ],
+  "fps": 12,
+  "bucle": false,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    215,
+    1029
+   ],
+   "relativa": [
+    0.3713,
+    0.9885
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   1017,
+   995,
+   982,
+   1000,
+   945,
+   927
+  ],
+  "ancho_px": [
+   510,
+   513,
+   504,
+   418,
+   387,
+   337
+  ],
+  "paso_1_menos_iou": [
+   0.247,
+   0.237,
+   0.359,
+   0.176,
+   0.213
+  ],
+  "paso_mediana": 0.237,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-01.png",
+   "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-02.png",
+   "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-03.png",
+   "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-04.png",
+   "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-05.png",
+   "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-06.png"
+  ]
+ },
+ "oficial-reclama": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-oficial-reclama-hoja.png",
+  "cuadros": 6,
+  "tam": [
+   854,
+   1039
+  ],
+  "fps": 12,
+  "bucle": true,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    444,
+    1027
+   ],
+   "relativa": [
+    0.5199,
+    0.9885
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   1008,
+   997,
+   1015,
+   997,
+   990,
+   1005
+  ],
+  "ancho_px": [
+   497,
+   564,
+   624,
+   659,
+   777,
+   498
+  ],
+  "paso_1_menos_iou": [
+   0.265,
+   0.162,
+   0.295,
+   0.278,
+   0.288,
+   0.121
+  ],
+  "paso_mediana": 0.272,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-01.png",
+   "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-02.png",
+   "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-03.png",
+   "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-04.png",
+   "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-05.png",
+   "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-06.png"
+  ]
+ },
+ "vecino-protesta-1822": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ep2-vecino-protesta-1822-hoja.png",
+  "cuadros": 6,
+  "tam": [
+   744,
+   1043
+  ],
+  "fps": 12,
+  "bucle": true,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    375,
+    1031
+   ],
+   "relativa": [
+    0.504,
+    0.9885
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   1012,
+   1019,
+   1012,
+   1005,
+   1006,
+   1011
+  ],
+  "ancho_px": [
+   457,
+   487,
+   528,
+   645,
+   645,
+   464
+  ],
+  "paso_1_menos_iou": [
+   0.249,
+   0.094,
+   0.303,
+   0.232,
+   0.255,
+   0.108
+  ],
+  "paso_mediana": 0.24,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+   "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+   "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+   "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+   "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+   "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+  ]
+ }
+}

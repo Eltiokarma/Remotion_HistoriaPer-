@@ -2718,23 +2718,32 @@
       "fase": "e2",
       "titulo": "Ep. 2 Saqueo patriota: recursos v7 (expresiones por personaje, siluetas con postura y ciclos de figuras) con el método del Ep. 1",
       "entregable": "historia/videos/002-saqueo-patriota/recursos_v7.md, recortar_v7.py y fuentes.md; imágenes en R2",
-      "estado": "en_curso",
+      "estado": "hecho",
       "depende_de": [
         "e2e-saqueo-animatic-a3"
       ],
       "prevista": null,
       "real": {
         "inicio": "2026-12-03",
-        "fin": null
+        "fin": "2026-12-03"
       },
       "bloqueo": null,
-      "evidencia": [],
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/recursos_v7.md",
+        "historia/videos/002-saqueo-patriota/recortar_v7.py",
+        "historia/videos/002-saqueo-patriota/medidas_v7.json",
+        "historia/videos/002-saqueo-patriota/contactos_v7_expresiones.jpg",
+        "historia/videos/002-saqueo-patriota/contactos_v7_ciclos.jpg",
+        "historia/videos/002-saqueo-patriota/fuentes.md",
+        "historia/recursos/manifiesto.json"
+      ],
       "tiempo": {
         "humano_min": null,
         "agente": null,
         "render_s": null,
         "maquina": null
-      }
+      },
+      "nota": "22 hojas de Higgsfield (gpt_image_2_6) → 126 piezas: 56 bustos de 12 personajes, 26 medallones de silueta y 44 cuadros de 6 ciclos; 56,5 créditos (por tarifa y por saldo: 2936,18 → 2879,68). Subidas a R2 (Sin subir: 0). Sin aprobar por Gerson ni montadas; licencia de Higgsfield [VERIFICAR antes de publicar]."
     },
     {
       "id": "e2h-saqueo-voz-s01-s02",
