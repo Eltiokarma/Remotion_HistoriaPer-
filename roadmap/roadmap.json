@@ -3058,6 +3058,32 @@
         "maquina": "contenedor"
       },
       "nota": "Huecos de silencio digital: 34 → 1 (el silencio deliberado de «y perdió», intacto). Sin render de video: falta oír en render si el tono de sala hace clic al dar la vuelta en s06, s08 y s09. Faltan en la biblioteca: destello del oro, quintales de azogue, murmullo del juicio, rebuzno de la mula, lentes que caen, gorra, barreta, la pella, la muela, el ala del cuervo y el oleaje de la ESC 1. Licencias [VERIFICAR]."
+    },
+    {
+      "id": "e2l-saqueo-rigor",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes",
+      "entregable": "historia/videos/002-saqueo-patriota/rigor_2026-12-03.md, correcciones_pantalla_2026-12-03.md; linea.json y fuentes.md",
+      "estado": "en_curso",
+      "depende_de": [
+        "e2i-saqueo-revision-guion-v5"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/correcciones_pantalla_2026-12-03.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "Primera entrega: las correcciones de pantalla del escribano (n.º 3, 23, 24, 25, 27) con su cita de Quiroz, para la sesión «pantalla». Sigue el cotejo de los [VERIFICAR]."
     }
   ]
 }
