@@ -2518,6 +2518,30 @@
         "maquina": "contenedor"
       },
       "nota": "1096,27 s (18:16,3), 32 888 cuadros, medidos con ffprobe en el MP4 a escala 0,5 (A4: 1033,15 s); −16,4 LUFS. render_s es la suma de los 14 tramos de 2500 cuadros (2,16 s por segundo de video); los cuadros de revisión, la unión y la vista ligera no se cronometraron. 40 notas de imagen, animación y posición marcadas en la columna Estado; la 36 (retrato de Escobedo) no se pudo como se pidió. Render técnico correcto y revisión visual del agente sobre hojas de cuadros; sin ver por Gerson. Abierto: revision_A5, §4 (fotos del corcho vacías, corregidor sin medallón, salto de tono s04→s05, licencia de Higgsfield por verificar)."
+    },
+    {
+      "id": "serie-auditoria-sonido-ep1-ep2",
+      "fase": "e1",
+      "titulo": "Auditoría de sonido del Ep. 1 (A5/A6) y del Ep. 2 (A3): Higgsfield, guion y Suno",
+      "entregable": "Diagnóstico con Chion y Davis, medidas de la mezcla, plan de spotting del Ep. 1 y tres listas: pedidos a Higgsfield, cambios de guion por sonido y pistas de Suno.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_sonido_2026-12-03.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Medido sobre una reconstrucción de la mezcla validada contra el MP4 (−16,2 frente a −16,4 LUFS). Hallazgos: música que bombea en cada pausa (4,8 subidas por minuto), todas las pistas en re menor, tema del canal mal anclado y tarjeta final muda (10 s), 10,9 s sin música en la ESC 4 del Ep. 2 (el constructor mide antes de quitar silencios), saltos de −3,0 st (s00→s01, s04→s05) y −3,9 st (Ep. 2, s01→s02), fondos vivos y mascotas sin sonido. No se generó nada."
     }
   ]
 }
