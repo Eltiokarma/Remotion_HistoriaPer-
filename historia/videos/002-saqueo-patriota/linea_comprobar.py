@@ -1,4 +1,4 @@
-"""Comprueba linea.json contra la voz de guion-v5.md (DIRECCION_EXPEDIENTE §17.2 y §17.3).
+"""Comprueba linea.json contra la voz de guion-v6.md (o el que diga `linea.json`) (DIRECCION_EXPEDIENTE §17.2 y §17.3).
 
     python3 historia/videos/002-saqueo-patriota/linea_comprobar.py
 
@@ -14,7 +14,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 
 
-def voz_por_escena(archivo="guion-v5.md"):
+def voz_por_escena(archivo="guion-v6.md"):
     t = (AQUI / archivo).read_text(encoding="utf-8")
     b = re.split(r"^## ESC (\d+) — (.+)$", t, flags=re.M)
     out = {}
@@ -28,7 +28,7 @@ def voz_por_escena(archivo="guion-v5.md"):
 
 def main():
     linea = json.loads((AQUI / "linea.json").read_text(encoding="utf-8"))
-    voz = voz_por_escena(linea.get("guion", "guion-v5.md"))
+    voz = voz_por_escena(linea.get("guion", "guion-v6.md"))
     errores, pendientes, pos = [], [], {}
     desde, hasta = linea["desde"], linea["hasta"]
     for h in linea["hitos"]:

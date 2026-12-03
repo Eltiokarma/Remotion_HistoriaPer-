@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **74** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **75** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -30,7 +30,6 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `e2-storyboard-adaptado` Storyboard del 0·3 rehecho sobre la voz real (versión 2), revisado con dirección y estructura visual: Propuesta del agente: falta la revisión de Gerson, el animatic de la escena 3 para comparar versiones A/B/C, y dibujar las piezas que el storyboard marca como faltantes (pila de vales, línea de 1852, página con huecos, flecha de adelantos, ficha de la abolición, bono y mancha del lavado, barcos en el horizonte).
 - `e2-narracion` Narración del 0·3 con ElevenLabs (Joder Jolines, eleven_v4), con emoción por frase y tiempos reales: Falta que Gerson la escuche (pronunciación de nombres, emoción, ritmo) antes de cuadrar los beats.
 - `e2-arco-guiones` Guiones del Prólogo (puente) y de los episodios 1 a 4, escritos con escribidor-escribano y diseno-y-animacion y revisados por el Escribano: Espera las decisiones de Gerson: recortes propuestos por el Escribano en cada episodio (el Ep. 3 tiene fe; los Ep. 1, 2 y 4 la tienen al aplicar los recortes) y las frases que son inferencia nuestra. Después: adaptar narracion_construir.py y storyboard a los guiones v2 y regenerar la voz.
-- `e2h-saqueo-voz-s01-s02` Ep. 2 Saqueo patriota: corregir el salto de tono entre las tomas s01 y s02 (−3,9 st) con una toma por escena (eleven_v4): ElevenLabs ya está conectado (la síntesis responde), pero Gerson pidió el 2026-12-03 no usarlo por los pocos créditos. La narración no puede pasar a Higgsfield (CLAUDE.md §1.1·1). Espera a que Gerson recargue créditos o lo autorice.
 
 ## Vista temporal
 
@@ -129,10 +128,11 @@ gantt
   Fondos vivos, cifras hechas cantidad y mascotas con ciclo en el laboratorio (muestra 21) 15 variantes de 5 s con el costo de render de cada una :done, lab21fondosvivos, 2026-12-02, 2d
   Ep. 2 Saqueo patriota plan de música por escena (guion v5) según la auditoría de sonido §9 y REGLAS_SUNO :done, e2fsaqueomusicaplan, 2026-12-03, 1d
   Ep. 2 Saqueo patriota recursos v7 (expresiones por personaje, siluetas con postura y ciclos de figuras) con el método del Ep. 1 :done, e2gsaqueorecursosv7, 2026-12-03, 1d
+  Ep. 2 Saqueo patriota voz completa del guion v6 con «Joder Jolines» de Higgsfield (cierre A de s01 contra el salto de tono s01→s02) :done, e2hsaqueovozs01s02, 2026-12-03, 1d
   Ep. 2 Saqueo patriota revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR] :done, e2isaqueorevisionguionv5, 2026-12-03, 1d
 ```
 
-Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2h-saqueo-voz-s01-s02` (⛔ bloqueado).
+Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2j-saqueo-vista-higgsfield` (🔄 en curso).
 
 ## Tareas
 
@@ -823,14 +823,20 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: 22 hojas de Higgsfield (gpt_image_2_6) → 126 piezas: 56 bustos de 12 personajes, 26 medallones de silueta y 44 cuadros de 6 ciclos; 56,5 créditos (por tarifa y por saldo: 2936,18 → 2879,68). Subidas a R2 (Sin subir: 0). Sin aprobar por Gerson ni montadas; licencia de Higgsfield [VERIFICAR antes de publicar].
   - Evidencia: [002-saqueo-patriota/recursos_v7.md](historia/videos/002-saqueo-patriota/recursos_v7.md) · [002-saqueo-patriota/recortar_v7.py](historia/videos/002-saqueo-patriota/recortar_v7.py) · [002-saqueo-patriota/medidas_v7.json](historia/videos/002-saqueo-patriota/medidas_v7.json) · [002-saqueo-patriota/contactos_v7_expresiones.jpg](historia/videos/002-saqueo-patriota/contactos_v7_expresiones.jpg) · [002-saqueo-patriota/contactos_v7_ciclos.jpg](historia/videos/002-saqueo-patriota/contactos_v7_ciclos.jpg) · [002-saqueo-patriota/fuentes.md](historia/videos/002-saqueo-patriota/fuentes.md) · [recursos/manifiesto.json](historia/recursos/manifiesto.json)
-- [ ] **Ep. 2 Saqueo patriota: corregir el salto de tono entre las tomas s01 y s02 (−3,9 st) con una toma por escena (eleven_v4)** `e2h-saqueo-voz-s01-s02` — ⛔ bloqueado
-  - Entregable: historia/public/videos/002-saqueo-patriota/voz/s01*.mp3 y narracion_tiempos.json
+- [x] **Ep. 2 Saqueo patriota: voz completa del guion v6 con «Joder Jolines» de Higgsfield (cierre A de s01 contra el salto de tono s01→s02)** `e2h-saqueo-voz-s01-s02` — ✅ hecho
+  - Entregable: historia/public/videos/002-saqueo-patriota/voz/*.mp3, narracion_tiempos.json, voz_palabras.json y voz_higgsfield_v6_2026-12-03.md
   - Depende de: `serie-auditoria-sonido-ep1-ep2`
-  - Prevista: — · Real: —
+  - Prevista: — · Real: 2026-12-03
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Bloqueo: ElevenLabs ya está conectado (la síntesis responde), pero Gerson pidió el 2026-12-03 no usarlo por los pocos créditos. La narración no puede pasar a Higgsfield (CLAUDE.md §1.1·1). Espera a que Gerson recargue créditos o lo autorice.
-  - Nota: Prueba en Higgsfield del 2026-12-03 (elevenlabs_v4 con un clon de prueba): la candidata A («…lo que se llevó cada uno y lo que le pasó después.») es la única que cae al tono de s02 (+0,3 st); la D sube como pregunta (−7,6 st). El clon habla ~6 st más agudo que la voz final: vale la comparación, no la cifra. Gerson eligió A el 2026-12-03. Falta la toma final de s01 en ElevenLabs (con guion-v6). El guion-v6.md (3 de diciembre) ya tiene A, V2, V4, V6 y «el rey» corregido: hay que regrabar las ESC 1, 2, 3 y 9.
-  - Evidencia: [002-saqueo-patriota/prueba_voz_higgsfield_2026-12-03.md](historia/videos/002-saqueo-patriota/prueba_voz_higgsfield_2026-12-03.md) · [002-saqueo-patriota/medir_tono.py](historia/videos/002-saqueo-patriota/medir_tono.py) · [002-saqueo-patriota/guion-v6.md](historia/videos/002-saqueo-patriota/guion-v6.md)
+  - Nota: Por decisión de Gerson (2026-12-03), la voz va con el clon «Joder Jolines» de Higgsfield hasta ver el render. 12 tramos, 80,96 créditos (transacciones de Higgsfield), 978,96 s. El salto s01→s02 baja de −3,7 a −2,5 st; el mayor queda en s08→s09 (−3,1 st). Las tomas de ElevenLabs v5 quedan en el historial de git.
+  - Evidencia: [002-saqueo-patriota/voz_higgsfield_v6_2026-12-03.md](historia/videos/002-saqueo-patriota/voz_higgsfield_v6_2026-12-03.md) · [002-saqueo-patriota/prueba_voz_higgsfield_2026-12-03.md](historia/videos/002-saqueo-patriota/prueba_voz_higgsfield_2026-12-03.md) · [002-saqueo-patriota/narracion_higgsfield.py](historia/videos/002-saqueo-patriota/narracion_higgsfield.py) · [002-saqueo-patriota/medir_tono.py](historia/videos/002-saqueo-patriota/medir_tono.py) · [002-saqueo-patriota/guion-v6.md](historia/videos/002-saqueo-patriota/guion-v6.md) · [002-saqueo-patriota/narracion_tiempos.json](historia/videos/002-saqueo-patriota/narracion_tiempos.json)
+- [ ] **Ep. 2 Saqueo patriota: animatic A3 reconstruido sobre la voz de Higgsfield (guion v6, anclas al día, sellos por clase del §24) y vista previa a 720p** `e2j-saqueo-vista-higgsfield` — 🔄 en curso
+  - Entregable: historia/videos/002-saqueo-patriota/escenas.json, animatic_escenas.py, linea.json, música a3; historia/out/002-saqueo-patriota-hf-720p.mp4 (fuera de git)
+  - Depende de: `e2h-saqueo-voz-s01-s02`, `e2i-saqueo-revision-guion-v5`
+  - Prevista: — · Real: 2026-12-03 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Quedan 73 avisos del motor A7 (§24: referencias chicas, solapes de billetes, una mascota corta en s09) para la siguiente pasada.
+  - Evidencia: [002-saqueo-patriota/escenas.json](historia/videos/002-saqueo-patriota/escenas.json) · [002-saqueo-patriota/animatic_escenas.py](historia/videos/002-saqueo-patriota/animatic_escenas.py) · [002-saqueo-patriota/linea_comprobar.py](historia/videos/002-saqueo-patriota/linea_comprobar.py)
 - [x] **Ep. 2 Saqueo patriota: revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR]** `e2i-saqueo-revision-guion-v5` — ✅ hecho
   - Entregable: historia/videos/002-saqueo-patriota/revision_A_guion_2026-12-03.md, revision_escribano_v5_2026-12-03.md, revision_cotejo_v5_2026-12-03.md, verificar_riel_2026-12-03.md; linea.json y fuentes.md
   - Depende de: `e2e-saqueo-animatic-a3`
