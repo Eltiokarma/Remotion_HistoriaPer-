@@ -114,3 +114,14 @@ mecanismo y no tiene página en el Quiroz del repositorio.
 3. Tomas nuevas: solo las escenas que cambian (bloque D; ninguna de las ESC 5 y 7 tiene cambios altos o medios de voz).
 4. Anclas en `linea.json` y `tomas_v5.md` (incluido el `despues_de` de M2); `linea_comprobar.py` sin errores.
 5. Con el aviso de Gerson sobre el motor: V1, V3, V5, C1, C2 y §2.5 en `animatic_escenas.py`.
+
+## Estado de la revisión (3 de diciembre de 2026)
+
+Gerson confirmó todo lo recomendado: V2, V4, V6, «el rey» por la opción sin dato nuevo y el cierre A. Están aplicados en
+[`guion-v6.md`](guion-v6.md), con las frases marcadas `<!-- CAMBIA v6 -->`. Faltan:
+
+- las tomas nuevas de las ESC 1, 2, 3 y 9, en ElevenLabs cuando haya créditos (bloque D);
+- las anclas;
+- V1, V3, V5, C1, C2 y §2.5, en el animatic, cuando Gerson avise que el motor está libre.
+
+Los cambios de redacción de §2.4 (n.º 4 a 21 del escribano) no entraron: no se confirmaron uno por uno.
