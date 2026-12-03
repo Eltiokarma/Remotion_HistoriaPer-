@@ -103,8 +103,8 @@ export const esquema = z.object({
   mascotas: z.array(z.object({ especie: z.enum(['cuervo', 'gato']), z: z.number().default(60), alto: z.number().default(170), claves: z.array(clave).min(1), sale: z.number().optional(),
     /** Debajo de las piezas (el gato que asoma detrás de una foto). */ detras: z.boolean().default(false),
     /** Ciclos por hoja de cuadros, hacia dónde mira cada cuadro, escala de cada cuadro, fundido de entrada y salida, y vida al esperar (ver `Mascota.tsx`). */
-    ciclos: z.record(z.string(), z.object({ cuadros: z.array(z.string()).min(1), cps: z.number().positive().optional(), vaiven: z.boolean().optional() })).optional(),
-    mira: z.record(z.string(), z.enum(['izq', 'der'])).optional(), medidas: z.record(z.string(), z.number()).optional(), funde: z.number().optional(), vida: z.number().optional() })).default([]),
+    ciclos: z.record(z.string(), z.object({ cuadros: z.array(z.string()).min(1), cps: z.number().positive().optional(), vaiven: z.boolean().optional(), bucle: z.boolean().optional() })).optional(),
+    mira: z.record(z.string(), z.enum(['izq', 'der'])).optional(), medidas: z.record(z.string(), z.number()).optional(), apoyo: z.record(z.string(), z.tuple([z.number(), z.number()])).optional(), funde: z.number().optional(), vida: z.number().optional() })).default([]),
   /** Lo que va fijo en pantalla, encima del tablero: capas de `Mesa` (velos, la pregunta, la palabra del episodio). */
   encima: esquemaMesa.optional(),
   actas: z.array(z.object({ en: z.number(), hasta: z.number(), bando: z.enum(['investigado', 'denuncio', 'doble']).nullable().default(null), sub: z.string().default(''),

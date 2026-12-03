@@ -220,20 +220,87 @@ MIRA = {}       # cuadro → "izq" si en la hoja mira a la izquierda (por defect
 MEDIDAS = {}    # cuadro → tamaño respecto de la mascota de pie
 
 
+# ── ciclos v6 (3 de diciembre de 2026; `videos/005-la-plata-y-el-mercurio/ciclos_v6.md`): más cuadros por acción, pensados para 12 por
+# segundo. Son DATOS: pose → (acción de la hoja, lado, cuadros por segundo, ¿en bucle?). Los cuadros se descubren en el disco
+# (`<especie>/ciclos/v6/<especie>-<acción>[-lado]-NN.png`, los que haya: una hoja con más cuadros entra sola) y, si una acción no
+# está en v6, queda la de v5. Para cambiar la velocidad de una acción basta tocar su número aquí.
+CICLOS_V6 = {
+    "cuervo": {"vuela": ("vuelo", "der", 12, True), "vuela-moneda": ("vuelo-moneda", "der", 12, True), "aterriza": ("aterriza", "der", 12, False), "despega": ("despega", "der", 12, False),
+               "gira": ("gira", "izq-a-der", 12, False), "camina": ("camina", "der", 12, True), "espia": ("espia", "der", 6, True), "espaldas": ("espaldas", None, 12, True), "roba": ("roba", "der", 12, False)},
+    "gato": {"camina": ("camina", "der", 12, True), "asoma": ("asoma", "der", 6.4, False), "sienta": ("sienta", "der", 12, False), "sentado": ("cola", None, 6, True), "espaldas": ("espaldas", None, 12, True),
+             "salta": ("salta", None, 12, False), "roba-pescado": ("roba-pescado", "der", 8, False), "huye-pescado": ("huye-pescado", "der", 12, True)},
+}
+# talla: alto del lienzo de cada acción respecto de la mascota de pie = px del lienzo × UNIDAD (una sola por mascota: dentro de v6
+# todas las acciones están a la misma talla y se encadenan sin saltar). La unidad sale de igualar el vuelo y el paso del gato con
+# los de v5 (factores de ciclos_v6.md). El espía del cuervo es de primer plano: × 0,73.
+UNIDAD_V6 = {"cuervo": 0.00128, "gato": 0.00129}
+FACTOR_V6 = {"cuervo:espia": 0.73}
+try:
+    _MED6 = __import__("json").loads((PUB.parent / "videos/005-la-plata-y-el-mercurio/medidas_ciclos_v6.json").read_text(encoding="utf-8"))
+except OSError:
+    _MED6 = {}
+
+
+def _v6(especie, accion, lado):
+    base = PUB / MASC / especie / "ciclos" / "v6"
+    pref = f"{especie}-{accion}" + (f"-{lado}" if lado else "")
+    return [f"ciclos/v6/{p.stem[len(especie) + 1:]}" for p in sorted(base.glob(f"{pref}-[0-9][0-9].png"))]
+
+
 def ciclos_de(especie):
-    """Los ciclos de una especie con los cuadros que de verdad existen (los que faltan se saltan; un ciclo vacío no entra)."""
+    """Los ciclos de una especie con los cuadros que de verdad existen: los de v6 si están, y si no los de v5."""
     out = {}
     for nombre, (cuadros, cps, vaiven) in CICLOS.get(especie, {}).items():
         hay = [c for c in cuadros if (PUB / MASC / especie / (f"{c.rsplit('/', 1)[0]}/{especie}-{c.rsplit('/', 1)[1]}.png" if "/" in c else f"{especie}-{c}.png")).exists()]
         if hay and (len(hay) > 1 or nombre == "aterriza"):
             out[nombre] = {"cuadros": hay, "cps": cps, **({"vaiven": True} if vaiven else {})}
+    for nombre, (accion, lado, cps, bucle) in CICLOS_V6.get(especie, {}).items():
+        hay = _v6(especie, accion, lado)
+        if len(hay) > 1:
+            out[nombre] = {"cuadros": hay, "cps": cps, **({} if bucle else {"bucle": False})}
+    return out
+
+
+def _medidas_v6(especie):
+    """(talla, apoyo) de cada cuadro v6: alto del lienzo respecto de la mascota de pie, y el punto de apoyo en fracción del lienzo."""
+    med, apoyo = {}, {}
+    for nombre, (accion, lado, _, _) in CICLOS_V6.get(especie, {}).items():
+        m = _MED6.get(f"{especie}-{accion}")
+        if not m:
+            continue
+        k = round(m["tam"][1] * UNIDAD_V6[especie] * FACTOR_V6.get(f"{especie}:{nombre}", 1), 3)
+        ax, ay = m["ancla"]["px"][0] / m["tam"][0], m["ancla"]["px"][1] / m["tam"][1]
+        if lado and m.get("lados") and lado != m["lados"][0]:      # el apoyo está medido en el lado de la hoja; el otro es su espejo
+            ax = 1 - ax
+        for c in _v6(especie, accion, lado):
+            med[c] = k
+            if ay > 0.8 and nombre not in ("asoma",):             # apoyo en el suelo (garras, pies): se dibuja clavado ahí
+                apoyo[c] = [round(ax, 4), round(ay, 4)]
+    return med, apoyo
+
+
+def _empalmes_v6(especie, claves, c):
+    """Empalmes entre acciones (ciclos_v6.md): el gato que deja de caminar se sienta (`sienta`) antes de mover la cola; el cuervo
+    que roba la moneda la picotea y la agarra (`roba`); el gato que esconde el pescado lo agarra (`roba-pescado`)."""
+    out = []
+    for i, k in enumerate(claves):
+        ant = next((q.get("pose") for q in reversed(claves[:i]) if q.get("pose")), None)
+        sig = claves[i + 1]["en"] if i + 1 < len(claves) else 9e9
+        if especie == "gato" and k.get("pose") == "sentado" and ant == "camina" and "sienta" in c and sig - k["en"] > 1.2:
+            out += [{**k, "pose": "sienta"}, {**k, "en": round(k["en"] + 0.67, 2)}]
+        elif especie == "cuervo" and k.get("pose") == "picotea-moneda" and "roba" in c:
+            out.append({**k, "pose": "roba"})
+        elif especie == "gato" and k.get("pose") == "pescado-escondido" and "roba-pescado" in c:
+            out.append({**k, "pose": "roba-pescado"})
+        else:
+            out.append(k)
     return out
 
 
 def mascota(especie, claves, alto=150, z=60, detras=False, sale=None, **kw):
     """Los datos de una mascota para la escena Riel (`S.masc`) o para una capa `animal` de la Mesa, con sus ciclos."""
-    m = {"especie": especie, "alto": alto, "z": z, "detras": detras, "claves": claves, **kw}
     c = ciclos_de(especie)
+    m = {"especie": especie, "alto": alto, "z": z, "detras": detras, "claves": _empalmes_v6(especie, claves, c), **kw}
     if c:
         m["ciclos"] = c
     mira = {k: v for k, v in MIRA.items() if k.startswith(especie + ":")}
@@ -243,8 +310,12 @@ def mascota(especie, claves, alto=150, z=60, detras=False, sale=None, **kw):
     for nombre, k in ESCALA_CICLO.get(especie, {}).items():
         for cuadro in c.get(nombre, {}).get("cuadros", []):
             med.setdefault(cuadro, k)
+    med6, apoyo = _medidas_v6(especie)
+    med.update(med6)
     if med:
         m["medidas"] = med
+    if apoyo:
+        m["apoyo"] = apoyo
     if sale is not None:
         m["sale"] = round(sale, 2)
     return m
@@ -263,6 +334,9 @@ def vuelo(x0, y0, x1, y1, en, dura=1.1, pose_final="ladeado", alto=None):
 
 def se_va(x1, y1, x2, y2, en, dura=1.2, pose="vuela"):
     """Claves de salida: vuela (o camina) hasta (x2, y2) y se desvanece al final: nunca desaparece de golpe."""
+    if pose == "vuela" and len(_v6("cuervo", "despega", "der")) > 1:      # de posado a vuelo: primero despega en el sitio (8 cuadros, 0,5 s), después viaja
+        return [{"en": round(en, 2), "x": x1, "y": y1, "pose": "despega"}, {"en": round(en + 0.5, 2), "dura": dura, "x": x2, "y": y2, "pose": pose},
+                {"en": round(en + 0.5 + dura * 0.6, 2), "dura": dura * 0.4, "x": x2, "y": y2, "pose": pose, "opacidad": 0}]
     return [{"en": round(en, 2), "dura": dura, "x": x2, "y": y2, "pose": pose}, {"en": round(en + dura * 0.6, 2), "dura": dura * 0.4, "x": x2, "y": y2, "pose": pose, "opacidad": 0}]
 
 

@@ -22,7 +22,8 @@ import { sombraSilueta } from './sombras';
  * - **Vida**: quieta no es congelada: respira y ladea apenas la cabeza (`vida`, 0 la apaga).
  */
 export type ClaveMascota = { en: number; x: number; y: number; dura?: number; pose?: string; alto?: number; z?: number; voltea?: boolean; giro?: number; enChinche?: boolean; opacidad?: number };
-export type CicloMascota = { cuadros: string[]; cps?: number; vaiven?: boolean };
+/** `bucle: false`: la acción se toca una vez y queda en su último cuadro (aterrizar, despegar, sentarse, robar). */
+export type CicloMascota = { cuadros: string[]; cps?: number; vaiven?: boolean; bucle?: boolean };
 export type DatosMascota = {
   especie: 'cuervo' | 'gato'; alto?: number; z?: number; claves: ClaveMascota[]; sale?: number; detras?: boolean;
   ciclos?: Record<string, CicloMascota>;
@@ -30,6 +31,8 @@ export type DatosMascota = {
   mira?: Record<string, 'izq' | 'der'>;
   /** Tamaño de un cuadro respecto de la mascota de pie (1 = igual), para hojas con cuadros de otra escala. */
   medidas?: Record<string, number>;
+  /** Punto de apoyo de un cuadro (garras, pies), en fracción de su lienzo: se dibuja clavado ahí. Sin él, abajo al centro. */
+  apoyo?: Record<string, [number, number]>;
   funde?: number; vida?: number;
 };
 
@@ -82,7 +85,7 @@ export const estadoMascota = (m: DatosMascota, t: number, fps: number): EstadoMa
     const n = ciclo.cuadros.length, cps = ciclo.cps ?? 8;
     const paso = Math.floor((t - c.en) * cps + 1e-6);
     const orden = ciclo.vaiven && n > 2 ? [...ciclo.cuadros, ...ciclo.cuadros.slice(1, -1).reverse()] : ciclo.cuadros;
-    pose = orden[((paso % orden.length) + orden.length) % orden.length];
+    pose = ciclo.bucle === false ? orden[Math.max(0, Math.min(orden.length - 1, paso))] : orden[((paso % orden.length) + orden.length) % orden.length];
     fase = (((t - c.en) * cps) / orden.length) % 1;
     volando = volando || esVuelo(pose);
     // al final de un vuelo que termina posado, el cuadro de aterrizaje
@@ -129,11 +132,12 @@ export const estadoMascota = (m: DatosMascota, t: number, fps: number): EstadoMa
 /** La mascota dibujada con los pies (o el punto más bajo) en (x, y) del mundo donde esté. */
 export const DibujoMascota: React.FC<{ m: DatosMascota; e: EstadoMascota }> = ({ m, e }) => {
   const k = m.medidas?.[e.pose] ?? 1;
+  const ap = m.apoyo?.[e.pose] ?? [0.5, 1];
   const cuerpo = m.especie === 'cuervo' && e.pose in POSES_CUERVO ? (
     <Cuervo pose={e.pose as PoseCuervo} x={e.x} y={e.y} alto={e.alto * k} giro={e.giro} voltea={e.voltea} opacidad={e.op} enChinche={e.enChinche} altura={e.volando ? 40 : 8} />
   ) : (
     <Img src={staticFile(`compartido/imagenes/expediente/mascotas/${m.especie}/${archivo(m.especie, e.pose)}.png`)} style={{ position: 'absolute', left: e.x, top: e.y, height: e.alto * k, opacity: e.op,
-      transform: `translate(-50%, -100%) scaleX(${e.voltea ? -1 : 1}) rotate(${e.giro}deg)`, transformOrigin: '50% 100%', filter: m.detras ? undefined : sombraSilueta(e.volando ? 40 : 5) }} />
+      transform: `translate(${-ap[0] * 100}%, ${-ap[1] * 100}%) scaleX(${e.voltea ? -1 : 1}) rotate(${e.giro}deg)`, transformOrigin: `${ap[0] * 100}% ${ap[1] * 100}%`, filter: m.detras ? undefined : sombraSilueta(e.volando ? 40 : 5) }} />
   );
   if (e.sx === 1 && e.sy === 1) return cuerpo;
   return <div style={{ position: 'absolute', left: 0, top: 0, width: 0, height: 0, transformOrigin: `${e.x}px ${e.y}px`, transform: `scale(${e.sx.toFixed(4)}, ${e.sy.toFixed(4)})` }}>{cuerpo}</div>;

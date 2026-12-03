@@ -78,7 +78,7 @@ class Episodio:
         self.lit, self.atenuadas = set(), set()    # lo encendido y lo atenuado al terminar la escena anterior
         self.t0 = 0.0                              # segundo del episodio en que empieza la escena que se arma (fase de la deriva)
         self.aplanar = []                          # ventanas que hay que aplanar a una imagen (scripts/aplanar.mjs)
-        self.cuenta = {"piezas_movidas": 0, "flechas_enrutadas": 0, "textos_movidos": 0, "carteles_apagados": 0, "cartelas": 0, "tamanos": 0, "etiquetas_de_lado": 0, "pies": 0, "atenuaciones": 0, "encuadres_abiertos": 0, "tomas_fundidas": 0}
+        self.cuenta = {"piezas_movidas": 0, "flechas_enrutadas": 0, "textos_movidos": 0, "carteles_apagados": 0, "cartelas": 0, "tamanos": 0, "etiquetas_de_lado": 0, "pies": 0, "atenuaciones": 0, "encuadres_abiertos": 0, "encuadres_corridos": 0, "tomas_fundidas": 0}
         self.hitos_caja = C.cajas_hitos(self.linea, X.x_de_ano, X.ano_de)
 
     def x(self, ano):
@@ -409,7 +409,15 @@ class Esc:
         a = 0 if ya else round(e + 0.5, 2)
         mesa = {"fondo": fondo, "capas": capas, "inicio": {"x": 960, "y": 540, "escala": 1.0},
                 "camara": camara if camara is not None else [{"en": a, "dura": max(4.0, hasta - a), "x": empuje[0], "y": empuje[1], "escala": empuje[2], "peso": "natural"}]}   # `camara`: un recorrido propio (panorámica)
-        EP.piezas[vid] = (self.k, {"id": vid, "tipo": "ventana", "x": EP.x(ano) + dx, "y": y, "ancho": w, "en": e, "pie": pie, "mesa": mesa}, [], ano)
+        p = {"id": vid, "tipo": "ventana", "x": EP.x(ano) + dx, "y": y, "ancho": w, "en": e, "pie": pie, "mesa": mesa}
+        r = C.ubicar(C.caja_pieza(p, MARCO), "ventana", e, self._obst(), libre_de=(vid,))    # la ventana también busca sitio libre (§22.3)
+        if r is None:
+            EP.errores.append(f"{self.s}: la ventana {vid} no tiene sitio libre en el corcho: espera o sobra")
+        elif r[2] is not None:
+            p["x"], p["y"] = p["x"] + r[0], p["y"] + r[1]
+            EP.cuenta["piezas_movidas"] += 1
+            EP.arreglos.append(f"{self.s}: la ventana {vid} se corre ({r[0]:+d}, {r[1]:+d}) px: chocaba con {r[2]}")
+        EP.piezas[vid] = (self.k, p, [], ano)
         self.entra(vid, a, hasta, rot)
 
     def entra(self, vid, a, hasta, rot=None):
@@ -556,10 +564,37 @@ class Esc:
             if not cortadas:
                 break
             enc2 = encuadre([caja(P[i]) for i in ids + cortadas], emax)
-            if enc2["escala"] < enc["escala"] * 0.82:
+            if enc2["escala"] < enc["escala"] * 0.78:
                 break
             ids, enc = ids + cortadas, enc2
             EP.cuenta["encuadres_abiertos"] += 1
+        # lo que ni así entra: la cámara se corre (sin sacar de sus márgenes a lo nombrado) hasta cortar lo menos posible; a los
+        # lados siempre, y hacia arriba o abajo solo si la cinta ya no está en cuadro (con la cinta, la altura la fija ella)
+        e = enc["escala"]
+        cj = [C.caja_pieza(P[i], MARCO) for i in ids]
+        x0, x1, y0, y1 = min(c[0] for c in cj), max(c[2] for c in cj), min(c[1] for c in cj), max(c[3] for c in cj)
+        libx = (1920 - 2 * C.CUADRO["lado"]) / e - (x1 - x0)
+        sin_cinta = enc["y"] > 540 / e - C.CUADRO["cinta"] + 5
+        dys = [0]
+        if sin_cinta:
+            ya, yb = y1 - (540 - C.CUADRO["abajo"]) / e - enc["y"], y0 + (540 - C.CUADRO["arriba"]) / e - enc["y"]
+            dys = sorted({0} | {d for d in range(int(ya) // 40 * 40, int(yb) + 1, 40) if ya <= d <= yb and enc["y"] + d >= 540 / e - C.CUADRO["cinta"]})
+        if libx > 40 or len(dys) > 1:
+            otras = list(vivas())
+
+            def corte(dx, dy):
+                v = (enc["x"] + dx - 960 / e, enc["y"] + dy - 540 / e + (C.RIEL_CUADRO / e if sin_cinta else 0), enc["x"] + dx + 960 / e, enc["y"] + dy + 540 / e)
+                tot = 0.0
+                for _, c in otras:
+                    it = C.inter(c, v)
+                    f = it[0] * it[1] / C.area(c) if it else 0
+                    if 0.03 < f < 0.97:
+                        tot += min(f, 1 - f) * C.area(c)
+                return tot
+            mejor = min((round(corte(dx, dy)), abs(dx) + abs(dy), dx, dy) for dx in range(-int(max(0, libx) / 2) // 20 * 20, int(max(0, libx) / 2) + 1, 20) for dy in dys)
+            if (mejor[2] or mejor[3]) and mejor[0] < corte(0, 0) - 400:
+                enc = dict(enc, x=enc["x"] + mejor[2], y=round(enc["y"] + mejor[3]))
+                EP.cuenta["encuadres_corridos"] += 1
         return enc, ids
 
     def cierra(self):
@@ -703,6 +738,17 @@ def _esc_atenua(self, piezas):
                 junt[-1][1] = b
             else:
                 junt.append([a, b])
+        for v in self.vent:                 # la foto en la que está la cámara nunca se atenúa
+            if v["id"] == pid:
+                a, b, nuevo = v["a"] - 1.6, v["b"] + 0.4, []
+                for x0, x1 in junt:
+                    if x1 <= a or x0 >= b:
+                        nuevo.append([x0, x1])
+                    else:
+                        nuevo += [[x0, round(a, 2)]] * (x0 < a - 0.3) + [[round(b, 2), x1]] * (x1 > b + 0.3)
+                junt = nuevo
+        if not junt:
+            continue
         if junt[0][0] <= 0.01 and pid in EP.atenuadas:
             junt[0][0] = -1
         P[pid]["atenua"] = junt

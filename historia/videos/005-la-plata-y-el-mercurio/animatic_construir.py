@@ -1,4 +1,13 @@
-"""Arma escenas.json del Ep. 1, La plata y el mercurio: **animatic A5** (3 de diciembre de 2026), sobre la línea de tiempo.
+"""Arma escenas.json del Ep. 1, La plata y el mercurio: **animatic A6** (3 de diciembre de 2026), sobre la línea de tiempo.
+
+El A6 responde a §21 de `../DIRECCION_EXPEDIENTE.md` con el **sistema de composición** de §22 (`scripts/riel_compone.py`): este
+archivo y `animatic_escenas.py` dicen qué va y cuándo; dónde cabe lo resuelve el motor (colocación con resolución de choques,
+flechas enrutadas, presupuesto de atención, tres niveles tipográficos, contraste medido). Si algo no tiene sitio, este script
+falla. Las ventanas ya visitadas se aplanan a una imagen: la primera vez (o si cambió una ventana) se corre así:
+
+    python3 animatic_construir.py --aplanar && (cd ../.. && node scripts/aplanar.mjs 005-la-plata-y-el-mercurio) && python3 animatic_construir.py
+
+Qué falló en el A5 y qué cambió: `auditoria_composicion_A5_2026-12-03.md` y `revision_A6_2026-12-03.md`. Lo que sigue es del A5:
 
 El A5 aplica las 45 notas de Gerson al A4 (`revision_gerson_A4_2026-12-02.md`; qué se hizo con cada una, en
 `revision_A5_2026-12-03.md`) con la voz de `guion-v5.md`. Las comprobaciones de §20 (`scripts/riel_comprueba.py`) corren al
@@ -131,7 +140,7 @@ faltan_aplanar = riel_motor.escribe_aplanar(EP)
 (AQUI.parent.parent / "out" / "ep1-a6").mkdir(parents=True, exist_ok=True)
 (AQUI.parent.parent / "out" / "ep1-a6" / "constructor.json").write_text(json.dumps({"cuenta": EP.cuenta, "arreglos": EP.arreglos, "avisos": EP.avisos, "errores": EP.errores}, ensure_ascii=False, indent=1), encoding="utf-8")
 total = sum(S.fin for S, _ in ESC)
-print(f"escenas.json del Ep. 1 (A5): {len(EP.piezas)} piezas, {len(EP.flechas)} flechas, {len(EP.hitos)} hitos en el riel; {EP.n_anclas} anclas comprobadas, ninguna entra antes de ser nombrada; ≈ {total:.1f} s")
+print(f"escenas.json del Ep. 1 (A6): {len(EP.piezas)} piezas, {len(EP.flechas)} flechas, {len(EP.hitos)} hitos en el riel; {EP.n_anclas} anclas comprobadas, ninguna entra antes de ser nombrada; ≈ {total:.1f} s")
 print("composición (§22):", ", ".join(f"{k.replace('_', ' ')} {v}" for k, v in EP.cuenta.items()), f"· {len(EP.arreglos)} arreglos en out/ep1-a6/constructor.json")
 if faltan_aplanar:
     print(f"faltan {len(faltan_aplanar)} imágenes aplanadas: node scripts/aplanar.mjs 005-la-plata-y-el-mercurio, y volver a correr este script")

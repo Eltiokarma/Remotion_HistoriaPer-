@@ -350,7 +350,7 @@ def enrutar(ca, cb, borde, tipo, texto, en, hasta, obst, de_id, a_id, curva=None
             for ld in (lado, -lado):
                 for pos in (0.5, 0.4, 0.6, 0.32, 0.68):
                     r = _rotulo(pts, tipo, texto, ld, pos, aleja)
-                    pisa = next((i for i, t, c in vivos if t != "recorte" and inter(r, c, 8)), None)
+                    pisa = next((i for i, t, c in vivos if inter(r, c, 8 if t != "recorte" else 0)), None)
                     if r[1] < Y_MIN_CORCHO:
                         pisa = "la cinta"
                     if pisa is None:

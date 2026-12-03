@@ -30,6 +30,8 @@ for (const t of tareas) {
   esc.props.inicio = { x: pz.x, y: pz.y - 16, escala: 1920 / (pz.ancho - 28) };
   esc.props.tomas = [];
   pz.rot = 0;
+  delete pz.atenua;
+  delete pz.atras;
   const inputProps = { video: JSON.parse(JSON.stringify(video)), soloEscena: t.escena };
   comps[t.escena] ??= await selectComposition({ serveUrl, id: `v${id}-${t.escena}`, inputProps, puppeteerInstance: navegador });
   const output = path.resolve('public', t.src);

@@ -550,3 +550,49 @@ los episodios:
    composición que el motor haga cumplir.
 2. **Empalmes**: hay pequeños errores al pegar escenas, saltos breves de cámara.
 3. **Mascotas**: su movimiento necesita más cuadros todavía. Se pueden gastar créditos de Higgsfield en lo que falte.
+
+## 22. El sistema de composición que el motor hace cumplir (2026-12-03, respuesta a §21)
+
+La auditoría del Ep. 1 A5 (`005-la-plata-y-el-mercurio/auditoria_composicion_A5_2026-12-03.md`) contó fallas en 257 de 365
+cuadros. La causa no estaba en los cuadros: cada posición se escribía a mano, las cajas se estimaban por número de letras y el
+motor solo avisaba. Desde el A6 las reglas viven en `scripts/riel_compone.py` y las aplica `scripts/riel_motor.py` **al armar**.
+Quien escribe una escena dice **qué** va y **cuándo**; **dónde** cabe lo resuelve el motor. Los números (px de pantalla a
+1920 × 1080, o px del mundo en el corcho):
+
+1. **Se mide con la fuente real.** Cada caja (ficha, tira, foto con su pestaña y su pie, cartela, etiqueta, rótulo de flecha,
+   etiqueta de hito) se mide con los TTF de `public/compartido/fuentes`. La cartela de un texto de ventana se ciñe a su texto.
+2. **Retícula y zonas.** Módulo de 20 px.
+   - *Ventana*: riel de cuadro 0–104; ningún cartel sube de **140**; título 140–260; sujeto 260–850; datos 850–1040 (hasta
+     1010 si hay rótulo de franja inferior); margen lateral 70 (30 para la etiqueta pegada a un objeto); **24 px** entre carteles.
+   - *Corcho*: ninguna pieza sube de y = 190 ni toca la etiqueta de un hito (14 px); **26 px** entre piezas con texto; 10 px
+     entre un recorte y una caja.
+   - *Encuadre*: 110 px a los lados y 80 abajo; arriba, la cinta (eje a 110 px) o, si no entra, 150 px para el riel de cuadro.
+     Si el borde iba a **cortar** una pieza con texto o cara, la cámara se abre hasta dejarla entera (si cuesta menos de un 22 % de escala).
+3. **Colocación con resolución de choques.** Una pieza (o una ventana) que choca se corre al sitio libre más cercano de la retícula (hasta
+   900 px). Una etiqueta va al lado libre de su objeto. Una flecha elige curva, lado y punto del rótulo para no cruzar ninguna
+   caja; las dos piezas que une se separan lo que mide su rótulo (`corredor`). A una foto que recibirá utilería se le guarda
+   sitio (`reserva`). Un pie que no entra achica su letra (hasta 17 px) o ensancha la foto (hasta 45 %). **Si no hay sitio, el
+   constructor FALLA**: caja de texto sobre caja de texto, texto u objeto sobre una cara, cartel bajo el riel, pieza sobre una
+   etiqueta del riel, flecha sin ruta, pie que no entra. Encimar a propósito se declara (`libre`, `sobre`).
+4. **Presupuesto de atención.** En el corcho, **5 piezas encendidas** como mucho (1 sujeto + 2 datos + 1 relación + 1 lugar:
+   las más recientes que nombra la voz, más las dos puntas de una flecha encendida y los recortes que las acompañan). El resto
+   se **atenúa**: saturación × 0,4, brillo × 0,74, desenfoque 1 px. No desaparece: el tablero acumula. En una ventana, **4
+   carteles** a la vez (sin contar el título ni la línea de fuente); el quinto apaga al más viejo. Entra uno, sale uno.
+5. **Jerarquía y color.**
+   - Tres niveles tipográficos: ventana **46 / 34 / 24** (título, dato, fuente); corcho `tam` **34 / 28 / 24**; etiqueta 26.
+   - Con carteles encima, el escenario baja a contraste × 0,92 y saturación × 0,85 (figura y fondo en planos de valor distintos).
+   - Contraste medido (WCAG): texto chico ≥ 4,5:1, grande (46) ≥ 3:1. La cartela sube de 78 % a **86 %** de opacidad (el ocre
+     pasaba de 4,18:1 a 5,60:1 en el peor fondo). Un texto sin cartela que no llega al mínimo sobre su fondo recibe cartela.
+   - **Un acento por cuadro**: el segundo color de acento apaga al primero. El rojo sigue reservado (§17.4, CLAUDE.md §1.3):
+     el filete de las etiquetas pasa de rojo a ocre. Rojo nunca como color de texto sobre la cartela (1,5–2,6:1).
+6. **Empalmes** (`scripts/empalmes.py`). La deriva de §19 usa el reloj del **episodio** (`derivaFase`), no el de la escena:
+   antes volvía a empezar en cada corte (saltos de hasta 2,85° de giro). La última toma de una escena termina antes del corte.
+   Una toma que la siguiente interrumpe antes de 0,6 s no se hace. Un corte de 3 cuadros o menos tiene que ser una transición
+   declarada del catálogo (§17.5).
+7. **Una foto visitada no queda vacía.** Al salir de una ventana, su escenario se aplana a una imagen (`node
+   scripts/aplanar.mjs <video>`) y esa es la foto que queda en el corcho. Si falta, el constructor falla.
+8. **Mascotas: los ciclos son datos** (`CICLOS_V6` en `scripts/riel_piezas.py`): acción, cuadros por segundo y si va en bucle.
+   Los cuadros se descubren en el disco, así que una hoja con más cuadros entra sola.
+
+Lo que el programa no mide se sigue mirando en hojas de cuadros (`node scripts/cuadros_episodio.mjs <video> <carpeta> 3`): una
+mascota sobre un cartel, un texto dentro de una imagen, el equilibrio de masas.
