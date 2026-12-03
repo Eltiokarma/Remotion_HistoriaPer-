@@ -80,6 +80,7 @@ class Episodio:
         self.t0 = 0.0                              # segundo del episodio en que empieza la escena que se arma (fase de la deriva)
         self.aplanar = []                          # ventanas que hay que aplanar a una imagen (scripts/aplanar.mjs)
         self.cuenta = {"piezas_movidas": 0, "flechas_enrutadas": 0, "textos_movidos": 0, "carteles_apagados": 0, "cartelas": 0, "tamanos": 0, "etiquetas_de_lado": 0, "pies": 0, "atenuaciones": 0, "encuadres_abiertos": 0, "encuadres_corridos": 0, "tomas_fundidas": 0}
+        self.lentes_puestos = []     # (escena, pieza, cara, pose, variante, espejo, segundo): para el informe de la tanda 4 (§25.7)
         self.hitos_caja = C.cajas_hitos(self.linea, X.x_de_ano, X.ano_de)
         self.sello_ancho = {}      # ancho de cada sello que el motor tuvo que ensanchar (§24.1), para las escenas que siguen
         self.dichas = []           # el riel con memoria (§24.6): [(año, texto)] de las fechas que la voz ya dijo, la más reciente al final
@@ -340,6 +341,20 @@ class Esc:
         p = {"id": pid, "tipo": tipo, "x": EP.x(ano) + dx, "y": y, "ancho": ancho, "en": e, **kw}
         if p.get("sello"):
             p["sello"] = self._sello(pid, p["sello"], p.get("bando"))
+        if tipo in ("ficha", "tira"):                     # la referencia al libro, aparte y chica en la esquina (§24.8)
+            if p.get("sub"):
+                resto, ref = C.separa_ref(p["sub"])
+                if ref:
+                    p["ref"] = "; ".join(x for x in (p.get("ref"), ref) if x)
+                    if resto:
+                        p["sub"] = resto
+                    else:
+                        p.pop("sub")
+                    EP.cuenta["referencias"] = EP.cuenta.get("referencias", 0) + 1
+            for campo in ("titulo", "texto", "sub"):
+                r = C.ref_dentro(p.get(campo))
+                if r:
+                    EP.errores.append(f"{self.s}: la pieza {pid} lleva la referencia «{r}» dentro de su {campo}: va en `ref=` (§24.8)")
         if tipo in ("ficha", "tira"):                     # tres niveles tipográficos (§22.5)
             nv = C.nivel_corcho(p.get("tam", 28))
             if nv != p.get("tam", 28):
@@ -432,6 +447,23 @@ class Esc:
                         EP.errores.append(f"{self.s}: lo que se le pega a {pid} ({'+'.join(kw)}) se sale sobre {oid}: pedir `reserva` al clavar la foto")
                         break
         EP.piezas[pid][2].append((self.k, kw))
+        return e
+
+    def lentes(self, pid, ancla=None, en=None, desfase=0.1, motivo=None, con=()):
+        """Los lentes de la exageración caen DESPUÉS de los gestos (§25.7): mueve el par (o los dos) de la `exagera` ya puesta a su
+        propio segundo, anclado a la voz, y con él la utilería de `con` («gorra»: lo que también tapa la cara). La cadena se queda
+        donde estaba. El constructor pone cada par sobre los ojos de la cara que se ve entonces (`_esc_utileria`)."""
+        e = self._reg(f"{pid}+lentes", ancla, en, desfase, motivo, None)
+        hay = False
+        for _, kw in EP.piezas[pid][2]:
+            if kw.get("exagera"):
+                kw["exagera"]["lentesEn"] = e
+                hay = True
+            for u in (kw.get("utileria") or {}).get("piezas", []):
+                if u["cual"] in con:
+                    u["en"] = e if u["cual"] == con[0] else round(e + 0.3 * con.index(u["cual"]), 2)
+        if not hay:
+            raise SystemExit(f"{self.s}/{pid}: `lentes` mueve los de una `exagera` ya puesta, y esta foto no tiene")
         return e
 
     def quita(self, pid, t):
@@ -585,12 +617,23 @@ class Esc:
     def acta(self, en, bando, sub, foto, campos, sello=None, cps=28, lee=17.0):
         """Un acta a cuadro: entra y sale detrás de la carpeta que cruza. Se escribe a `cps` y se queda lo que tarda en leerse (17 por s)."""
         s, cs, n = en + 0.4, [], 0
+        ref = None
+        for etq, val in campos:            # la fuente no es un campo: va chica en la esquina de la hoja (§24.8)
+            if etq == "FUENTE":
+                ref = C.separa_ref(val)[1] or val
         for etq, val in campos:
-            cs.append({"etiqueta": etq, "valor": val, "en": round(s, 2)})
+            if etq != "FUENTE" and C.ref_dentro(val):
+                EP.errores.append(f"{self.s}: el acta lleva la referencia «{C.ref_dentro(val)}» dentro del campo {etq}: va en FUENTE (§24.8)")
+        # el tiempo del acta no cambia (la cola de la ESC 6 va con la música): el renglón de la fuente queda como pausa
+        for etq, val in campos:
+            if etq != "FUENTE":
+                cs.append({"etiqueta": etq, "valor": val, "en": round(s, 2)})
             s += len(val) / cps + 0.15
             n += len(val) + len(etq)
         hasta = round(max(s + 1.2, en + 0.4 + n / lee + 0.8), 2)
         a = {"en": round(en, 2), "hasta": hasta, "bando": bando, "sub": sub, "foto": {"src": foto}, "campos": cs, "cps": cps}
+        if ref:
+            a["ref"] = ref
         if sello:
             # la clase sale de la palabra y del bando (§24.1); un tono viejo en la tupla se ignora (la cola de s06 del Ep. 1 todavía lo trae)
             tx, cl = (sello, None) if isinstance(sello, str) else (sello[0], sello[1] if len(sello) > 1 and sello[1] in C.CLASES_SELLO else None)
@@ -799,6 +842,7 @@ class Esc:
             piezas.append(q)
         self._sellos_legibles(piezas, inicio, tomas)
         self._caras(piezas)
+        self._utileria(piezas)
         # la fuente del hito va una sola vez (§25.6): si `fuente_en` la manda a una pieza, la pieza tiene que existir en el corcho
         for hid in EP.hitos:
             fe = EP.H[hid].get("fuente_en")
@@ -862,6 +906,87 @@ def _esc_caras(self, piezas):
             du = PZ.dueno(src, conocidas)
             if du is not None and du != per:
                 EP.errores.append(f"{self.s}: la foto {q['id']} es de «{per}» y mostraría la imagen de «{du}» ({src.rsplit('/', 1)[-1]})")
+
+
+TAPA_CARA = 0.3       # s: una utilería que tapa la cara cae al menos esto después del último gesto de la foto (§25.7)
+
+
+def _caja_cara(img, aspecto):
+    """La caja de la cara (frente a boca) en fracciones del ancho de la foto, a partir de los ojos del catálogo; sin catálogo, la
+    de un busto de frente (Escena.tsx: ojos en [0,5, 0,36])."""
+    c = PZ.cara(img.get("src")) if img else None
+    if c:
+        (x1, y1), (x2, y2) = [PZ.a_foto(x, y, img["origen"], img["recorte"], aspecto=aspecto) for x, y in c["ojos"]]
+    else:
+        x1, y1, x2, y2 = 0.4, 0.36, 0.6, 0.36
+    d = max(0.12, abs(x2 - x1))
+    mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+    return (mx - 1.3 * d, my - 1.1 * d, mx + 1.3 * d, my + 1.6 * d)
+
+
+def _caja_puesta(u):
+    """Caja de una pieza de utilería o pegado (centro y ancho en fracciones; el alto, por la proporción de su archivo)."""
+    from riel_compone import medida_img
+    try:
+        if "cual" in u:
+            w, h = {"reloj-oro": (649, 1134), "gorra": (947, 839), "fajo-billetes": (628, 956), "puro": (362, 1399)}[u["cual"]]
+        else:
+            w, h = medida_img(u["src"])
+    except (KeyError, OSError):
+        w, h = 1, 1
+    a, b = u["ancho"] / 2, u["ancho"] * h / w / 2
+    return (u["x"] - a, u["y"] - b, u["x"] + a, u["y"] + b)
+
+
+def _esc_utileria(self, piezas):
+    """La utilería y los gestos (§25.7, tanda 4): (1) lo que tapa la cara (los lentes, y la utilería o el pegado cuya caja pisa la de
+    la cara) cae después del último gesto de la foto: si un S.expresion lo sigue o coincide, es ERROR; (2) cada par de lentes se
+    pone sobre los ojos de la cara activa, con la variante de su pose: si esa cara no tiene ancla de ojos, es ERROR."""
+    for q in piezas:
+        if q["tipo"] != "foto":
+            continue
+        ex = q.get("expresiones", [])
+        asp = q.get("aspecto", 0.8)
+        base = {"src": q.get("src"), "origen": q.get("origen", 2048), "recorte": q.get("recorte") or {"cx": 0.5, "cy": 0.42, "ancho": 0.5}}
+
+        def activa(t):
+            vis = [d for d in ex if d["en"] < 0 or d["en"] <= t]
+            return vis[-1] if vis else base
+
+        tapan = []
+        exa = q.get("exagera")
+        if exa:
+            tapan.append(("los lentes", exa.get("lentesEn", exa["en"])))
+        ut = q.get("utileria") or {}
+        for i, u in enumerate(ut.get("piezas", [])):
+            tu = u.get("en", ut["en"] + i * 0.22)
+            if C.inter(_caja_puesta(u), _caja_cara(activa(tu), asp)):
+                tapan.append((u["cual"], tu))
+        for g in q.get("pegados", []):
+            if C.inter(_caja_puesta(g), _caja_cara(activa(g["en"]), asp)):
+                tapan.append((g["src"].rsplit("/", 1)[-1], g["en"]))
+        for que, tu in tapan:
+            for d in ex:
+                if d["en"] >= 0 and d["en"] > tu - TAPA_CARA and not (tu < 0):
+                    EP.errores.append(f"{self.s}: {que} de {q['id']} tapan la cara en {tu:.2f} s y después cambia el gesto "
+                                      f"({d['src'].rsplit('/', 1)[-1]}, {d['en']:.2f} s): la utilería que tapa la cara cae después del último gesto (§25.7; `S.lentes`)")
+        if exa:
+            tl = exa.get("lentesEn", exa["en"])
+            img = activa(tl if tl >= 0 else 9e9)
+            pu = PZ.puesta_lentes(img, asp)
+            if isinstance(pu, str):
+                if ex:      # una foto con expresiones necesita el ancla de ojos de la cara que queda bajo los lentes
+                    EP.errores.append(f"{self.s}: {q['id']} lleva lentes sobre una expresión sin ancla de ojos: {pu} (§25.7)")
+                continue
+            pares = exa.get("lentes") or {1: 1, 2: 1, 3: 2}[exa["nivel"]]
+            ojos = pu.pop("ojos")
+            pose = pu.pop("pose")
+            puestas = [pu]
+            if pares > 1:       # el segundo par, subido a la frente: no tapa los ojos, se suma (Recorte.tsx)
+                de = abs(ojos[1][0] - ojos[0][0])
+                puestas.append({**pu, "x": round(pu["x"] + 0.02, 4), "y": round(pu["y"] - 1.45 * de, 4), "ancho": round(pu["ancho"] * 0.92, 4), "rot": round(pu["rot"] + 9, 2)})
+            exa["puesta"] = puestas
+            EP.lentes_puestos.append((self.s, q["id"], img.get("src"), pose, puestas[0]["src"].rsplit("/", 1)[-1], puestas[0]["espejo"], tl))
 
 
 def _no_llega(f0, f1):
@@ -1043,6 +1168,7 @@ def _esc_fechas_al_cursor(self, capas, a, b):
 
 Esc._sellos_legibles = _esc_sellos_legibles
 Esc._caras = _esc_caras
+Esc._utileria = _esc_utileria
 Esc._pausas_ciclos = _esc_pausas_ciclos
 Esc._memoria = _esc_memoria
 Esc._fechas_al_cursor = _esc_fechas_al_cursor
@@ -1189,7 +1315,7 @@ def _arrastra(foco, k, ahora):
 def _ya(x):
     """Lo de una escena anterior ya está: sus tiempos pasan a −1."""
     if isinstance(x, dict):
-        return {k: (-1 if k in ("en", "sale", "tachaEn") and isinstance(v, (int, float)) else _ya(v)) for k, v in x.items()}
+        return {k: (-1 if k in ("en", "sale", "tachaEn", "lentesEn") and isinstance(v, (int, float)) else _ya(v)) for k, v in x.items()}
     if isinstance(x, list):
         return [_ya(v) for v in x]
     return x

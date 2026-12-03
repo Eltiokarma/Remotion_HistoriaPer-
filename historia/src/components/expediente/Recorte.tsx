@@ -193,7 +193,8 @@ export const Recorte: React.FC<Props> = ({
  * de tamaño, golpea y queda con la sombra corta de un papel pegado. Posición y ancho en fracciones del recorte de abajo.
  * Solo sobre quien la fuente da por responsable, con su página (DIRECCION_EXPEDIENTE §11).
  */
-export const Pegado: React.FC<{ src: string; t: number; en: number; padre: number; x: number; y: number; ancho: number; rot?: number }> = ({ src, t, en, padre, x, y, ancho, rot = 0 }) => {
+export const Pegado: React.FC<{ src: string; t: number; en: number; padre: number; x: number; y: number; ancho: number; rot?: number;
+  /** El recorte en espejo (la variante tres cuartos de los lentes, para una cara que mira al otro lado). */ espejo?: boolean }> = ({ src, t, en, padre, x, y, ancho, rot = 0, espejo = false }) => {
   const k = tramo(t, en - 0.18, 0.18, 'tenso');
   if (k <= 0) return null;
   const s = mix(1.6, 1, k) + asienta(t, en, 0.05, 30, 12);
@@ -201,10 +202,13 @@ export const Pegado: React.FC<{ src: string; t: number; en: number; padre: numbe
   return (
     <div style={{ position: 'absolute', left: x * padre, top: y * padre, width: w, transform: `translate(-50%, -50%) rotate(${rot + (1 - k) * 10}deg) scale(${s})`, opacity: clamp(k * 3),
       filter: sombraSilueta(mix(40, ALTURA.recorte, k)) }}>
-      <Img src={staticFile(src)} style={{ width: '100%', display: 'block' }} />
+      <Img src={staticFile(src)} style={{ width: '100%', display: 'block', transform: espejo ? 'scaleX(-1)' : undefined }} />
     </div>
   );
 };
+
+/** Un par de lentes ya puesto sobre los ojos de la cara activa (§25.7): lo calcula el constructor (`riel_piezas.puesta_lentes`). */
+export type PuestaLentes = { src: string; x: number; y: number; ancho: number; rot: number; espejo?: boolean };
 
 /** Recortes de la exageración (Higgsfield, muestra 18: `RECURSOS.md`). */
 export const RECORTES_EXAGERACION = {
@@ -254,7 +258,13 @@ export const Exageracion: React.FC<{
   /** Centro del cuello (x) y cuánto subir o bajar la cadena respecto de su talla (y), en fracciones del ancho. */
   cuello?: [number, number];
   lentes?: 1 | 2; tira?: string; tiraEn?: number;
-}> = ({ t, en, nivel, padre, ojos = [0.45, 0.34], cuello = [0.48, 0], lentes, tira, tiraEn }) => {
+  /**
+   * Los lentes caen DESPUÉS de los gestos (§25.7): `lentesEn` separa su segundo del de la cadena (por defecto, `en`), y `puesta`
+   * trae cada par ya puesto sobre los ojos de la cara que se ve entonces, con la variante de su pose (frente o tres cuartos, en
+   * espejo si mira al otro lado). Sin `puesta`, el par va a `ojos` con el tamaño de siempre (los episodios ya armados).
+   */
+  lentesEn?: number; puesta?: PuestaLentes[];
+}> = ({ t, en, nivel, padre, ojos = [0.45, 0.34], cuello = [0.48, 0], lentes, tira, tiraEn, lentesEn, puesta }) => {
   const n = NIVELES_EXAGERACION[nivel];
   const pares = lentes ?? n.lentes;
   const talla = TALLAS[n.cadena];
@@ -267,10 +277,12 @@ export const Exageracion: React.FC<{
         <Pegado src={RECORTES_EXAGERACION.cadena} t={t} en={enCadena + 0.3} padre={padre} x={cuello[0] + 0.02} y={yCadena + 0.16} ancho={talla.ancho * 1.12} rot={5} />
       ) : null}
       <Pegado src={RECORTES_EXAGERACION.cadena} t={t} en={enCadena} padre={padre} x={cuello[0]} y={yCadena} ancho={talla.ancho} rot={-4} />
-      <Pegado src={RECORTES_EXAGERACION.lentes} t={t} en={en} padre={padre} x={ojos[0]} y={ojos[1]} ancho={0.52} rot={-5} />
-      {pares > 1 ? (
+      {puesta?.length ? puesta.slice(0, pares).map((q, i) => (
+        <Pegado key={`l${i}`} src={q.src} t={t} en={(lentesEn ?? en) + i * (talla.vueltas > 1 ? 0.95 : 0.65)} padre={padre} x={q.x} y={q.y} ancho={q.ancho} rot={q.rot} espejo={q.espejo} />
+      )) : <Pegado src={RECORTES_EXAGERACION.lentes} t={t} en={lentesEn ?? en} padre={padre} x={ojos[0]} y={ojos[1]} ancho={0.52} rot={-5} />}
+      {pares > 1 && !puesta?.length ? (
         // el segundo par, subido a la frente: no tapa la cara, se suma
-        <Pegado src={RECORTES_EXAGERACION.lentes} t={t} en={en + (talla.vueltas > 1 ? 0.95 : 0.65)} padre={padre} x={ojos[0] + 0.03} y={ojos[1] - 0.2} ancho={0.46} rot={7} />
+        <Pegado src={RECORTES_EXAGERACION.lentes} t={t} en={(lentesEn ?? en) + (talla.vueltas > 1 ? 0.95 : 0.65)} padre={padre} x={ojos[0] + 0.03} y={ojos[1] - 0.2} ancho={0.46} rot={7} />
       ) : null}
       {tira && kT > 0 ? (
         <div style={{ position: 'absolute', left: padre * 0.5, top: padre * (yCadena + 0.36), transform: `translate(-50%, -50%) rotate(-3deg) scale(${mix(1.3, 1, kT)})`, opacity: clamp(kT * 3),

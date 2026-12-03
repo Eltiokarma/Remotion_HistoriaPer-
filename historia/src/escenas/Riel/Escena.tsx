@@ -35,6 +35,16 @@ const OCRE_OSCURO = '#4f3c22';
 /** Nivel 3 (§22.5, §24.2): nada con texto baja de 26 px del mundo; la letra chica va en Plex Mono SemiBold. */
 const NIVEL3 = 26;
 const subDe = (tam: number, k: number) => Math.max(NIVEL3, tam * k);
+/**
+ * La referencia al libro (§24.8; decisión de Gerson del 3 dic de 2026): en la esquina inferior derecha de su caja, a la mitad
+ * de la letra del cuerpo (nunca bajo 13 px del mundo) y en el ocre de las etiquetas del acta (6,0:1; 4,7:1 atenuada). Los
+ * números son los de `REF` en scripts/riel_compone.py.
+ */
+const REF = { k: 0.5, min: 13, color: '#6b5332', renglon: 1.1 };
+const refTam = (tam: number) => Math.round(Math.max(REF.min, REF.k * tam) * 10) / 10;
+const Referencia: React.FC<{ texto: string; tam: number; derecha: number; abajo: number }> = ({ texto, tam, derecha, abajo }) => (
+  <div style={{ position: 'absolute', right: derecha, bottom: abajo, fontFamily: fuente.mono, fontWeight: 600, fontSize: refTam(tam), lineHeight: 1, color: REF.color, letterSpacing: '0.02em', whiteSpace: 'nowrap' }}>{texto}</div>
+);
 /** Marco de papel de una ventana (px del mundo): lados y arriba, y abajo (donde va el pie). El constructor usa los mismos. */
 export const MARCO_VENTANA = { lado: 14, pie: 46 };
 const lineas = (x?: string | string[]): string[] => (x === undefined ? [] : Array.isArray(x) ? x : [x]);
@@ -117,9 +127,10 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
     if (k <= 0) return null;
     return (
       <div style={{ position: 'absolute', left: p.x, top: p.y, transform: `translate(-50%, -50%) rotate(${p.rot}deg) scale(${mix(1.18, 1, k)})`, opacity: clamp(k * 3) * op, background: PAPEL, color: TINTA, filter: [filtroAtenua(kAten), fs].filter(Boolean).join(' ') || undefined,
-        padding: `${p.tam * 0.32}px ${p.tam * 0.6}px ${p.tam * 0.26}px`, borderLeft: `${Math.max(4, p.tam * 0.2)}px solid ${p.filete ?? TINTA}`, boxShadow: sombraCaja(3, p.tam / 26), whiteSpace: 'nowrap' }}>
+        padding: `${p.tam * 0.32}px ${p.tam * 0.6}px ${p.tam * 0.26 + (p.ref ? refTam(p.tam) * REF.renglon : 0)}px`, borderLeft: `${Math.max(4, p.tam * 0.2)}px solid ${p.filete ?? TINTA}`, boxShadow: sombraCaja(3, p.tam / 26), whiteSpace: 'nowrap' }}>
         {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam, lineHeight: 1.14, letterSpacing: '0.03em' }}>{l}</div>)}
         {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 0.62), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: '0.02em', marginTop: p.tam * 0.1 }}>{p.sub}</div> : null}
+        {p.ref ? <Referencia texto={p.ref} tam={p.tam} derecha={p.tam * 0.6} abajo={p.tam * 0.16} /> : null}
       </div>
     );
   }
@@ -160,7 +171,7 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
     cuerpo = (
       <MarcoBando bando={p.bando} ancho={p.ancho} tam={Math.max(20, p.ancho * 0.1)} falta={p.completa === undefined ? 0 : 1 - tramo(t, p.completa, 0.9, 'pesado')} palabra={p.palabra}>
         <FotoExpediente src={p.src} origen={[p.origen, p.origen]} recorte={p.recorte ?? { cx: 0.5, cy: 0.42, ancho: 0.5 }} ancho={p.ancho} aspecto={p.aspecto} pie={p.pie} pieTam={p.pieTam} capas={carasEn(p, t)}>
-          {p.exagera ? <Exageracion t={t} en={p.exagera.en} nivel={p.exagera.nivel} lentes={p.exagera.lentes} padre={p.ancho} ojos={[0.5, 0.36]} cuello={[0.5, 0.2]} /> : null}
+          {p.exagera ? <Exageracion t={t} en={p.exagera.en} nivel={p.exagera.nivel} lentes={p.exagera.lentes} padre={p.ancho} ojos={[0.5, 0.36]} cuello={[0.5, 0.2]} lentesEn={p.exagera.lentesEn} puesta={p.exagera.puesta} /> : null}
           {p.utileria ? <Utileria t={t} en={p.utileria.en} paso={0.22} padre={p.ancho} piezas={p.utileria.piezas} /> : null}
           {(p.pegados ?? []).map((g, i) => { const k = tramo(t, g.en, 0.2, 'tenso'); return k <= 0 ? null : (
             <Img key={i} src={staticFile(g.src)} style={{ position: 'absolute', left: g.x * p.ancho, top: g.y * p.ancho, width: g.ancho * p.ancho, transform: `translate(-50%, -50%) rotate(${g.rot}deg) scale(${mix(1.4, 1, k)})`, opacity: clamp(k * 3), filter: sombraSilueta(3) }} />); })}
@@ -172,10 +183,11 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
     cuerpo = (
       <div style={{ width: p.ancho }}>
         <Cabecera bando={p.bando} segun={p.segun} tam={p.tam} />
-        <div style={{ background: PAPEL, color: TINTA, padding: `${p.tam * 0.4}px ${p.tam * 0.5}px ${p.tam * 0.34}px`, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.14)', borderLeft: p.filete ? `${p.tam * 0.24}px solid ${p.filete}` : undefined }}>
+        <div style={{ position: 'relative', background: PAPEL, color: TINTA, padding: `${p.tam * 0.4}px ${p.tam * 0.5}px ${p.tam * 0.34 + (p.ref ? refTam(p.tam) * REF.renglon : 0)}px`, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.14)', borderLeft: p.filete ? `${p.tam * 0.24}px solid ${p.filete}` : undefined }}>
           {p.titulo ? <div style={{ fontFamily: fuente.imprenta, fontSize: p.tam * 1.12, lineHeight: 1.04, letterSpacing: '0.03em' }}><ConCifras texto={p.titulo} /></div> : null}
           {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam * 0.78, lineHeight: 1.2, marginTop: i === 0 && p.titulo ? p.tam * 0.2 : 0 }}>{l}</div>)}
           {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 0.56), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: '0.02em', marginTop: p.tam * 0.16 }}>{p.sub}</div> : null}
+          {p.ref ? <Referencia texto={p.ref} tam={p.tam} derecha={p.tam * 0.5} abajo={p.tam * 0.2} /> : null}
         </div>
         {/* con sello, la ficha guarda abajo su franja (la reserva el constructor, `riel_compone.franja_sello`): el sello no tapa el texto */}
         {p.sello ? <div style={{ height: franjaSello(p.ancho), background: PAPEL, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.14)' }} /> : null}
@@ -360,7 +372,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
         <AbsoluteFill key={i}>
           <Acta t={t} entra={a.en - 1} cps={a.cps} bando={a.bando} encabezado="ACTA DEL EXPEDIENTE" sub={a.sub}
             foto={{ src: a.foto.src, origen: [a.foto.origen, a.foto.origen], recorte: { cx: 0.5, cy: 0.42, ancho: 0.5 }, ancho: 300, estilo: 'clip' }}
-            nombre={a.campos[0]} cargo={a.campos[1]} filas={a.campos.slice(2)} sello={a.sello} />
+            nombre={a.campos[0]} cargo={a.campos[1]} filas={a.campos.slice(2)} sello={a.sello} referencia={a.ref} />
         </AbsoluteFill>
       ))}
       {p.sorpresas.map((s, i) => (s.src ? <PrimerPlano key={i} t={t} en={s.en} dura={s.dura} src={s.src} fondo={s.fondo} brillo={s.brillo} cuadros={s.cuadros} /> : <Sorpresa key={i} t={t} en={s.en} dura={s.dura} />))}

@@ -65,6 +65,12 @@ CONTRASTE = {"chico": 4.5, "grande": 3.0}
 PLACA = (20, 16, 12, 0.86)       # la cartela de un texto de ventana (Mesa: `respaldo`)
 VENTANA_PANTALLA = 0.83          # una ventana del corcho llega a la pantalla al 83 % de su brillo (medido en el A7: el papel #ede4d3 se lee #c4bdb0)
 OCRE_CHICO = "#cbb488"           # el ocre de la letra chica (nivel 3) sobre cartela en una ventana: 4,98:1 al 83 % (el #c2a878 quedaba en 4,42)
+# La referencia bibliográfica (§24.8; decisión de Gerson del 3 dic de 2026, tanda 4): «Q, P. 94» deja de ser un renglón del
+# texto y pasa a ser un elemento propio en la esquina inferior derecha de su caja, a la mitad de la letra del cuerpo (`k`), en
+# un tono más apagado que sigue en 4,5:1 sobre su papel (en el corcho `color`; en la cartela oscura de una ventana, OCRE_CHICO).
+# No cuenta para el tiempo de lectura ni como rótulo nuevo, y está exenta del nivel 3 (26 px): su piso es `pantalla` px de
+# pantalla (`min` px del mundo), y `riel_comprueba` avisa donde la cámara no lo deja llegar.
+REF = {"k": 0.5, "min": 13, "pantalla": 13, "color": "#6b5332", "renglon": 1.1}
 
 
 # ───────── medir texto ─────────
@@ -108,6 +114,55 @@ def envuelve(texto, fuente, size, ancho, espaciado=0.0):
 
 def _lineas(x):
     return list(x) if isinstance(x, (list, tuple)) else [x or ""]
+
+
+# ───────── la referencia bibliográfica, aparte del texto (§24.8) ─────────
+_REF_Q = re.compile(r"^Q, ?PP?\. ?\d")                  # «Q, P. 94», «Q, PP. 112-113», «Q, P. 93 Y N. 79»
+_REF_PAG = re.compile(r"^PP?\. ?\d")                     # «P. 106» suelto, después de «SEGÚN QUIROZ»
+_REF_QUIROZ = re.compile(r"^(SEGÚN )?QUIROZ(, ?(PP?\. ?\d.*))?$")
+_REF_DENTRO = re.compile(r"(\bQ, ?PP?\. ?\d|\bQUIROZ\s*[,·]\s*PP?\. ?\d)")
+
+
+def separa_ref(texto):
+    """(resto, referencia) de un texto con segmentos « · »: los segmentos que son una referencia al libro («Q, P. 94»,
+    «SEGÚN QUIROZ · P. 106», «QUIROZ, PP. 94-95») salen del texto; lo demás («LA MISMA DENUNCIA…») queda como texto propio."""
+    if not texto:
+        return texto, None
+    segs = [x.strip() for x in texto.split(" · ")]
+    resto, refs, i = [], [], 0
+    while i < len(segs):
+        g = segs[i].upper()
+        m = _REF_QUIROZ.match(g)
+        if _REF_Q.match(g):
+            refs.append(segs[i])
+        elif m and m.group(3):
+            refs.append("QUIROZ, " + segs[i].split(",", 1)[1].strip())
+        elif m and i + 1 < len(segs) and _REF_PAG.match(segs[i + 1].upper()):
+            refs.append("QUIROZ, " + segs[i + 1])
+            i += 1
+        elif _REF_PAG.match(g) and (refs or resto):
+            refs.append("Q, " + segs[i])
+        else:
+            resto.append(segs[i])
+        i += 1
+    if not refs:
+        return texto, None
+    return (" · ".join(resto) or None), "; ".join(refs)
+
+
+def ref_dentro(texto):
+    """La referencia que quedó dentro de un cuerpo de texto (para el error del constructor), o None."""
+    for l in _lineas(texto):
+        m = _REF_DENTRO.search((l or "").upper())
+        if m:
+            return m.group(0)
+    return None
+
+
+def ref_tam(p):
+    """La letra de la referencia de una tira o ficha (px del mundo): la mitad del cuerpo, nunca bajo REF['min']."""
+    tam = p.get("tam", 28)
+    return round(max(REF["min"], REF["k"] * tam), 1)
 
 
 # ───────── cajas ─────────
@@ -172,6 +227,8 @@ def alto_ficha(p):
     if p.get("sub"):
         ss = sub_de(tam, 0.56)
         h += len(envuelve(p["sub"], "mono", ss, disp, 0.02)) * ss * 1.2 + tam * 0.16
+    if p.get("ref"):
+        h += ref_tam(p) * REF["renglon"]
     if p.get("sello"):
         h += franja_sello(w)
     return h
@@ -221,8 +278,10 @@ def caja_pieza(p, marco):
         w = max(ancho_texto(l, "maquina", tam, 0.03) for l in _lineas(p.get("texto")))
         if p.get("sub"):
             w = max(w, ancho_texto(p["sub"], "mono", sub_de(tam, 0.62), 0.02))
+        if p.get("ref"):
+            w = max(w, ancho_texto(p["ref"], "mono", ref_tam(p), 0.02))
         w += tam * 1.2 + max(4, tam * 0.2)
-        h = len(_lineas(p.get("texto"))) * tam * 1.14 + tam * 0.58 + (sub_de(tam, 0.62) * 1.2 + tam * 0.1 if p.get("sub") else 0)
+        h = len(_lineas(p.get("texto"))) * tam * 1.14 + tam * 0.58 + (sub_de(tam, 0.62) * 1.2 + tam * 0.1 if p.get("sub") else 0) + (ref_tam(p) * REF["renglon"] if p.get("ref") else 0)
         return (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
     if t == "ventana":
         h = (a - 2 * marco["lado"]) * 9 / 16 + marco["lado"] + marco["pie"]
@@ -432,7 +491,57 @@ def medir_texto(c):
     ls = []
     for l in _lineas(c.get("texto")):
         ls += envuelve(l, f, size, c.get("w", 400) - (36 if c.get("respaldo") else 0), esp)      # la caja es border-box: el relleno de la cartela resta
-    return max(ancho_texto(l, f, size, esp) for l in ls), len(ls) * size * 1.15, len(ls)
+    w, h = max(ancho_texto(l, f, size, esp) for l in ls), len(ls) * size * 1.15
+    if c.get("ref"):                          # la referencia, en su renglón chico abajo a la derecha (§24.8)
+        rt = c.get("refTam") or ref_tam_capa(c)
+        w, h = max(w, ancho_texto(c["ref"], "mono", rt, 0.04)), h + rt * REF["renglon"]
+    return w, h, len(ls)
+
+
+def ref_tam_capa(c):
+    """La letra de la referencia de un cartel de ventana: la mitad de su letra, nunca bajo REF['min']."""
+    return round(max(REF["min"], REF["k"] * c.get("size", 40)), 1)
+
+
+def une_referencias(capas, quien):
+    """La referencia sale del cuerpo de cada cartel (§24.8). Un cartel que solo era la referencia («Q, P. 94» suelto, debajo
+    de su dato) se une al cartel de texto al que sirve (el más cercano por encima, a la vista a la vez) y deja de ser un
+    cartel. Devuelve (errores, arreglos)."""
+    err, arr = [], []
+    textos = [c for c in capas if c.get("tipo") == "texto" and not c.get("clave")]
+    quitar = []
+    for c in textos:
+        if c.get("ref") or not isinstance(c.get("texto"), (str, list)):
+            continue
+        ls = _lineas(c["texto"])
+        if len(ls) != 1:
+            if any(ref_dentro(l) for l in ls):
+                err.append(f"{quien}: una referencia quedó dentro del cuerpo de «{' '.join(ls)[:44]}»: sepárala con un « · »")
+            continue
+        resto, ref = separa_ref(ls[0])
+        if not ref:
+            continue
+        if resto:
+            c["texto"], c["ref"] = resto, ref
+            arr.append(f"{quien}: «{ref}» sale del cuerpo de «{resto[:36]}» y va a su esquina")
+            continue
+        # un cartel que era solo la referencia: su dueño es el texto más cercano por encima que está a la vista a la vez
+        cands = [d for d in textos if d is not c and not d.get("ref") and d.get("y", 540) < c.get("y", 540) and d.get("en", 0) <= c.get("en", 0) + 0.05
+                 and d.get("sale", 9e9) > c.get("en", 0) and abs(d.get("x", 960) - c.get("x", 960)) < 400 and separa_ref(" ".join(_lineas(d.get("texto"))))[0] is not None]
+        if not cands:
+            err.append(f"{quien}: la referencia «{ref}» no tiene un cartel de texto al que servir: va con `ref=` en su dato")
+            continue
+        d = min(cands, key=lambda d: (c.get("y", 540) - d.get("y", 540)) + abs(d.get("x", 960) - c.get("x", 960)))
+        d["ref"] = ref
+        quitar.append(c)
+        arr.append(f"{quien}: «{ref}» deja de ser un cartel y va a la esquina de «{' '.join(_lineas(d.get('texto')))[:36]}»")
+    for c in quitar:
+        capas.remove(c)
+    for c in capas:
+        if c.get("tipo") == "texto" and c.get("ref"):
+            if ref_dentro(c.get("texto")):
+                err.append(f"{quien}: una referencia quedó dentro del cuerpo de «{' '.join(_lineas(c.get('texto')))[:44]}»")
+    return err, arr
 
 
 def caja_capa_texto(c):
@@ -578,8 +687,8 @@ def filtro_atenua(rgb, k=1.0):
 
 # Los pares de letra y fondo de las piezas del corcho (Riel/Escena.tsx, Linea.tsx): se miden enteros y atenuados (§24.2)
 PARES_PIEZA = {
-    "tira": [("texto", "#231a12", "#f1eadb"), ("sub", "#4f3c22", "#f1eadb")],
-    "ficha": [("texto", "#231a12", "#f1eadb"), ("sub", "#4f3c22", "#f1eadb"), ("SIN BANDO", "#f6f0e2", "#5e4f3c"), ("INVESTIGADO", "#f6f0e2", "#7b2d18"), ("DENUNCIÓ", "#f6f0e2", "#3e5c9e")],
+    "tira": [("texto", "#231a12", "#f1eadb"), ("sub", "#4f3c22", "#f1eadb"), ("referencia", REF["color"], "#f1eadb")],
+    "ficha": [("texto", "#231a12", "#f1eadb"), ("sub", "#4f3c22", "#f1eadb"), ("referencia", REF["color"], "#f1eadb"), ("SIN BANDO", "#f6f0e2", "#5e4f3c"), ("INVESTIGADO", "#f6f0e2", "#7b2d18"), ("DENUNCIÓ", "#f6f0e2", "#3e5c9e")],
     "foto": [("pie", "#231a12", "#f3eee3")],
 }
 
@@ -697,7 +806,7 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
     Tipografía a tres niveles; cada cartela se ciñe a su texto; etiquetas al lado libre de su objeto; textos al sitio libre más
     cercano (sin pisar otro texto, un objeto, una cara ni el riel de cuadro); más de TEXTOS_VENTANA carteles a la vez apagan al
     más viejo; un solo acento de color encendido; el fondo baja contraste y saturación si hay carteles encima; contraste medido."""
-    err, arr = [], []
+    err, arr = une_referencias(capas, quien)
     n = {"movidos": 0, "apagados": 0, "respaldos": 0, "tamanos": 0, "lados": 0}
     abajo = 1080 - (MARGEN["abajo_con_rotulo"] if hay_rotulo_abajo else MARGEN["abajo"])
     vive = lambda c: (max(a, c.get("en", 0)), min(b, c.get("sale", 9e9)))     # noqa: E731
@@ -719,6 +828,8 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
         if c.get("etiqueta") and c["etiqueta"].get("size") != ETIQUETA:
             c["etiqueta"]["size"] = ETIQUETA
             n["tamanos"] += 1
+        if c.get("tipo") == "texto" and c.get("ref"):
+            c["refTam"] = ref_tam_capa(c)            # con la letra del cuerpo ya en su nivel
     # 2 · objetos (lo que no se mueve): [(nombre, caja, vida, es_cara, capa)]
     obj = []
     for c in cuenta:

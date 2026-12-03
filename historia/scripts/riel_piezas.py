@@ -559,3 +559,70 @@ def grupo(miembros, alto, cps=8, bucle=True):
         out.append({"lista": list(lista), "cps": cps, "desfase": (semilla * 5) % n if bucle else 0, "bucle": bucle, "semilla": semilla,
                     "arranca_tras": round(((semilla * 37) % 9) / 30, 2), "dx": dx, "dy": round((1 - pie) * alto), "w": round(alto * W / H), "voltea": voltea})
     return out
+
+
+# ───────── los lentes según la pose de la cara (§25.7; tanda 4 del A7) ─────────
+# Las variantes del recorte de los lentes: su archivo, su tamaño en px y el centro de cada cristal (el de la izquierda primero).
+# `frente` es el de la muestra 18; `tres-cuartos` (Higgsfield gpt_image_2_6, 3 dic 2026, recursos_v7.md §tanda 4) tiene el cristal
+# lejano, más angosto, a la izquierda: va tal cual en una cara tres-cuartos-izq y en espejo en una tres-cuartos-der. No hay
+# variante de perfil: en el Ep. 1 ninguna cara con lentes está de perfil (si hace falta, el motor falla y se genera).
+LENTES = {
+    "frente": {"src": "compartido/imagenes/expediente/recortes/lentes-oscuros.png", "px": (940, 410), "centros": ((250, 190), (704, 187))},
+    "tres-cuartos": {"src": "compartido/imagenes/expediente/recortes/lentes-oscuros-34.png", "px": (1275, 696), "centros": ((385, 325), (885, 320))},
+}
+POSE_LENTES = {"frente": ("frente", False), "tres-cuartos-izq": ("tres-cuartos", False), "tres-cuartos-der": ("tres-cuartos", True)}
+
+
+@lru_cache(maxsize=None)
+def _caras():
+    import json
+    d = json.loads((Path(__file__).resolve().parent / "caras_v7.json").read_text())
+    return {k: v for k, v in d.items() if not k.startswith("_")}
+
+
+def cara(src):
+    """{pose, ojos} de una imagen del catálogo de caras (scripts/caras_v7.json), o None si no está medida."""
+    if not src:
+        return None
+    clave = src[len(EXPR_V7):] if src.startswith(EXPR_V7) else src
+    return _caras().get(clave)
+
+
+def a_foto(px, py, origen, recorte, ancho_foto=1.0, aspecto=0.8, borde=0.06):
+    """Un punto de la imagen de origen (px) en fracciones del ancho de la foto de expediente (Foto.tsx: la ventana empieza en el
+    borde de la instantánea, 6 % del ancho, y la imagen se escala para que `recorte.ancho` del origen llene la ventana)."""
+    vw = 1 - 2 * borde
+    cw = recorte["ancho"] * origen
+    e = vw / cw
+    left = -(recorte["cx"] * origen - cw / 2) * e
+    top = -(recorte["cy"] * origen - cw / aspecto / 2) * e
+    return borde + left + px * e, borde + top + py * e
+
+
+def puesta_lentes(img, aspecto=0.8):
+    """Dónde va el par de lentes sobre la cara `img` ({src, origen, recorte}): la variante que pide su pose, con los cristales sobre
+    los ojos (escala por la distancia entre los ojos, giro por la línea de los ojos). Devuelve {src, x, y, ancho, rot, espejo} en
+    fracciones del ancho de la foto, o un texto con el error."""
+    import math
+    c = cara(img.get("src"))
+    if not c:
+        return f"la cara {str(img.get('src')).rsplit('/', 1)[-1]} no tiene ancla de ojos en scripts/caras_v7.json"
+    if c["pose"] not in POSE_LENTES:
+        return f"no hay lentes para la pose «{c['pose']}» ({str(img.get('src')).rsplit('/', 1)[-1]}): generar la variante"
+    var, espejo = POSE_LENTES[c["pose"]]
+    L = LENTES[var]
+    (e1, e2) = [a_foto(x, y, img["origen"], img["recorte"], aspecto=aspecto) for x, y in c["ojos"]]
+    (l1, l2) = L["centros"]
+    W, H = L["px"]
+    if espejo:
+        l1, l2 = (W - l2[0], l2[1]), (W - l1[0], l1[1])
+    de = math.hypot(e2[0] - e1[0], e2[1] - e1[1])
+    dl = math.hypot(l2[0] - l1[0], l2[1] - l1[1])
+    ancho = de * W / dl
+    giro = math.atan2(e2[1] - e1[1], e2[0] - e1[0]) - math.atan2(l2[1] - l1[1], l2[0] - l1[0])
+    k = ancho / W
+    ox, oy = (W / 2 - (l1[0] + l2[0]) / 2) * k, (H / 2 - (l1[1] + l2[1]) / 2) * k
+    cx = (e1[0] + e2[0]) / 2 + ox * math.cos(giro) - oy * math.sin(giro)
+    cy = (e1[1] + e2[1]) / 2 + ox * math.sin(giro) + oy * math.cos(giro)
+    return {"src": L["src"], "x": round(cx, 4), "y": round(cy, 4), "ancho": round(ancho, 4), "rot": round(math.degrees(giro), 2), "espejo": espejo, "pose": c["pose"],
+            "ojos": [[round(e1[0], 4), round(e1[1], 4)], [round(e2[0], 4), round(e2[1], 4)]]}
