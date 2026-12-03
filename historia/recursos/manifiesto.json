@@ -6237,8 +6237,8 @@
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_CUENTA.jpg": {
-      "sha256": "f575808b732e49be95be9f992e0538a3e6df2f27fc98cf7e242986b6e6d40e0c",
-      "bytes": 287994,
+      "sha256": "acb3ca0bef1c111d71ec32dc1de3ab805de7152dbe0c9e7b2d88d1509e5f6bbf",
+      "bytes": 250717,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_CUENTAS.jpg": {
@@ -7165,6 +7165,86 @@
       "sha256": "a4263a99d4af130ff39b8faa06ead982c25a072b82e5ed1db0ee9ea4b97b0773",
       "bytes": 380945,
       "subido": "2026-12-01"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/alforjas-arriero.png": {
+      "sha256": "81aa6ad97ce4669530a1af531cf8862e9a40d4b933e3802f61c27d01e4a23a67",
+      "bytes": 1797352,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/arca-caja-real.png": {
+      "sha256": "638f912befa60d85fb682951bcf45eb06bfaa9411a7708b6d41f36a1baf5984e",
+      "bytes": 1853980,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/botija-vino.png": {
+      "sha256": "897ee2ab2350028b574effee46d88168fd724254f4fde912d52c604e1479eb93",
+      "bytes": 1096821,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/carta-lacrada.png": {
+      "sha256": "90122b7c79204899a82b929895c697cdad3cb65cbd2be9b8fe25d4fb848dd927",
+      "bytes": 763516,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/carta-lista-abierta.png": {
+      "sha256": "73030cf181e8bd7f37fd443625afcf75558f8576ce42e873b76b5c8ce34a91de",
+      "bytes": 1581218,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/copia-con-nota.png": {
+      "sha256": "45acaa0c91394626073f66b7a9f61d9bbd8e481884a6019063e8dac286b3ade4",
+      "bytes": 800291,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/fardo-tela-obraje.png": {
+      "sha256": "8d3de496d9bfa031c9f5a02b5cff258e1d4efafb55a4f7ce00736761770cc25b",
+      "bytes": 1522465,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/hojas/hoja-cartas.png": {
+      "sha256": "471f1ab4f0c790b1db8e3e24409d44824c2fc42d150052c2cf90b59d69ad0d0b",
+      "bytes": 6477243,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/hojas/hoja-economia.png": {
+      "sha256": "ee15faf6c81c26a78f2c08cfd05e6b7a577c7672aa6f4b089cb87617e7969e97",
+      "bytes": 9365449,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/hojas/hoja-siluetas.png": {
+      "sha256": "101719f1b20a9b278d52353ba43b19533cf4905c32a3ffde94b58d466fc8a9f6",
+      "bytes": 3783986,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-libre.png": {
+      "sha256": "c5cf504cb1f1e2b05f693be86595a8e8395b0b72d9366aefc0865c70115b642b",
+      "bytes": 886910,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-preso.png": {
+      "sha256": "b82e3f5ace57cb5a82e06446773d7ec16bf4d8dfd9c16f666db95a4f53138680",
+      "bytes": 901253,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-beranger.png": {
+      "sha256": "f68c6e5d9bea3c2d3a920668aa7af969997e53a7be26a4680ed22c7acffb7b79",
+      "bytes": 952527,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/orden-real-sello.png": {
+      "sha256": "de64b96da106a61c1923267e292caf518782123be7d7627a27d0b06f23ab7be5",
+      "bytes": 2190622,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/pila-pesos-plata.png": {
+      "sha256": "0189ea42c8ba277e99f3ecd7e2b7583edfaf784f354f1e492213e002605fdadd",
+      "bytes": 938347,
+      "subido": "2026-12-03"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/saco-maiz-papas.png": {
+      "sha256": "3242efe99253f4379391b55e5a6d582ae98532a90e9199237ed8dfce766ba272",
+      "bytes": 1486628,
+      "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/miniaturas/hf-a-mina.png": {
       "sha256": "f5e1217991a4210a63f6fa3cecde96dff652921a5c83d4aa69838819fd5f9e0f",

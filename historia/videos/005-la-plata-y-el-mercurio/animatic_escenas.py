@@ -3,6 +3,7 @@
 # la voz. Las notas de Gerson al A4 van citadas por número (revision_gerson_A4_2026-12-02.md).
 SOLO = [a.split("=")[1] for a in sys.argv if a.startswith("--solo=")]
 CAP, MASC, MIN, E_R = P5 + "capas/", EXP + "mascotas/", ESCN + "mineria/", ESCN + "reparto/"
+H8 = P5 + "v8/"        # recursos de la v8 (carta de Panamá y cuenta: recursos_v8.md)
 DOR, ROJ = "#f3d58a", "#f3a08c"
 YT = 165          # un rótulo dentro de una foto nunca sube de aquí: arriba va el riel de cuadro (nota 25; §20.2)
 
@@ -474,18 +475,47 @@ S.quita("PELIGRO", pur - 0.2)
 S.hito("h-deja-peru-1764", "En mil setecientos sesenta y cuatro")
 S.pz("RELEVO", "tira", 1764, 330, YP - 70, 420, "dejó el Perú", texto="PIDIÓ EL RELEVO UNA Y OTRA VEZ", sub="DEJA EL PERÚ EN 1764 · Q, P. 84; P. 90", tam=27)
 S.encima += EP.fijas("s06")
-qr, fper, carta = A("Quiroz lo resume así"), S.F("y perdió"), A("Ulloa le escribió una última carta")
-S.oculto.append([round(qr - 0.2, 2), round(carta - 0.1, 2)])
-S.beats.update({"sil_desde": round(fper + 0.1, 2), "sil_hasta": round(carta - 0.15, 2)})
-S.hito("h-carta-panama-1764", "una última carta")
-# nota 33: la carta va de Ulloa «al propio Amat», y los delitos son los que Amat, como virrey, dejó sin castigo: el rótulo lo dice con los dos nombres
-S.pz("PANAMA", "ficha", 1764, 810, YP + 70, 440, "una última carta", desfase=0.3, titulo="PANAMÁ · 5 DE DICIEMBRE DE 1764", texto="ÚLTIMA CARTA DE ULLOA A AMAT: LOS DELITOS QUE AMAT, COMO VIRREY, DEJÓ SIN CASTIGO", sub="Q, P. 90 Y N. 74", tam=26, filete="#3E5C9E", rot=1, cam=False)
-S.plano(carta + 0.3, ["PANAMA", "AMAT", "RELEVO"], emax=1.05, dura=1.2, motivo="la carta sale de Panamá y va a Amat: los dos en el mismo cuadro")
+qr, fper, madrid = A("Quiroz lo resume así"), S.F("y perdió"), A("Madrid ya había aceptado relevarlo")
+S.quita("RELEVO", madrid - 0.3)      # ya dijo lo suyo: deja sitio a la orden de Madrid y a las flechas de la cola (v6)
+S.oculto.append([round(qr - 0.2, 2), round(madrid - 0.1, 2)])
+S.beats.update({"sil_desde": round(fper + 0.1, 2), "sil_hasta": round(madrid - 0.15, 2)})
+# ── v6 (guion-v6.md; nota de Gerson al A6, 10:45): después del silencio, cuatro tiempos, cada uno anclado a su frase ──
+# 1. la orden de Madrid: a Amat le ordenan no interferir con la partida de Ulloa (Q, p. 90)
+S.hito("h-orden-madrid-1764", "Madrid ya había aceptado relevarlo")
+S.pz("ORDEN", "recorte", 1764, 150, YB + 40, 150, "Madrid ya había aceptado relevarlo", desfase=0.3, src=H8 + "orden-real-sello.png", z=120, rot=-3)
+S.pz("ORDEN_T", "tira", 1764, 470, YB + 60, 500, "no interferir con la partida de Ulloa", texto=["MADRID, JULIO DE 1764: ULLOA PASA A CUBA", "AL VIRREY: NO INTERFERIR CON SU PARTIDA"], sub="Q, P. 90", tam=26)
+S.plano(madrid + 0.2, ["AMAT", "ORDEN", "ORDEN_T"], emax=1.1, dura=1.2, motivo="«Madrid ya había aceptado relevarlo»: la orden llega a Amat")
+# 2. la carta: de Panamá al propio Amat, a la cara (no a un juez ni al rey)
+S.hito("h-carta-panama-1764", "Ya fuera del Perú, desde Panamá")
+S.pz("PANAMA", "ficha", 1764, 860, YP + 60, 420, "una última carta", desfase=0.3, titulo="PANAMÁ · 5 DE DICIEMBRE DE 1764", texto="ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ", sub="Q, P. 90 Y N. 74", tam=26, filete="#3E5C9E", rot=1)
+S.pz("CARTA", "recorte", 1764, 1110, YP - 40, 150, tras="PANAMA", desfase=0.2, src=H8 + "carta-lacrada.png", z=120, rot=6, cam=False)
+S.fl("PANAMA", "AMAT", "denuncia", "A LA CARA: CARTA A AMAT", "iba dirigida al propio Amat", foco=12, curva=0.12, lado=-1,
+     motivo="no es una denuncia ante un juez: la flecha va de Panamá a Amat, y su rótulo lo dice")
+S.plano(A("iba dirigida al propio Amat") + 0.2, ["PANAMA", "AMAT"], emax=1.0, dura=1.2, motivo="la carta sale de Panamá y va a Amat: los dos en el mismo cuadro")
+S.pz("LISTA", "recorte", 1764, 1000, YB + 80, 200, "le enumeraba los delitos", desfase=0.2, src=H8 + "carta-lista-abierta.png", z=120, rot=-2)
+S.pz("DELITOS", "tira", 1764, 1000, YB + 330, 560, "había dejado pasar sin castigo", texto=["LOS DELITOS QUE AMAT DEJÓ PASAR SIN CASTIGO", "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"],
+     sub="LA LISTA COMPLETA NO ESTÁ EN EL LIBRO · Q, P. 90", tam=25)
+S.pz("BERANGER", "foto", 1764, 1350, YB + 90, 170, "había dejado pasar sin castigo", desfase=0.8, src=H8 + "medallon-silueta-beranger.png", pie="BERANGER", rot=2,
+     motivo="un nombre que la voz no dice: entra con la frase de los delitos, después de la tira que lo explica")
+S.plano(A("le enumeraba los delitos") + 0.3, ["LISTA", "DELITOS", "BERANGER"], emax=1.05, dura=1.1, motivo="la lista: de quién son los delitos (de los que Amat dejó pasar)")
+# 3. la copia a Madrid: el acusado de dejar delitos sin castigo pide castigo (Q, n. 74)
+S.hito("h-copia-consejo-1765", "una copia que el propio Amat mandó a Madrid")
+S.pz("CONSEJO", "ficha", 1765, 420, YP + 40, 420, "una copia que el propio Amat mandó a Madrid", desfase=0.3, titulo="AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765", texto="COPIA DE LA CARTA DE ULLOA", sub="Q, N. 74", tam=26, rot=-1)
+S.pz("COPIA", "recorte", 1765, 700, YP - 60, 150, tras="CONSEJO", desfase=0.2, src=H8 + "copia-con-nota.png", z=120, rot=-5, cam=False)
+S.fl("AMAT", "CONSEJO", "flujo", "COPIA A MADRID", "una copia que el propio Amat mandó a Madrid", desfase=0.4, foco=10)
+S.pz("CITA74", "tira", 1765, 420, YB + 70, 560, "la mala conducta de Ulloa", texto=["«LA MALA CONDUCTA DE ULLOA Y LA NECESIDAD QUE HAY", "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"], sub="AMAT AL CONSEJO · Q, N. 74", tam=25, filete="#7B2D18")
+S.plano(A("una copia que el propio Amat") + 0.3, ["AMAT", "CONSEJO", "CITA74"], emax=1.0, dura=1.2, motivo="de Amat a Madrid: la copia y lo que pide")
+pide = A("pedía castigo para Ulloa")
+S.pz("AMAT_FURIOSO2", "fuera", 1760, 1903, bajo, 290, "pedía castigo para Ulloa", desfase=0.0, src=EXP + "expresiones/amat-furioso.png", px=[1775, 2227], z=150, sale=round(pide + 3.2, 2), cam=False)
+S.pz("RECREA6B", "tira", 1760, 2170, YP + 130, 260, "pedía castigo para Ulloa", desfase=0.35, texto=["RECREACIÓN", "SEGÚN LA COPIA"], tam=22, z=215, sale=round(pide + 3.2, 2), cam=False)
+# sin flecha de castigo: en el tablero no hay ruta libre que no cruce otra pieza (auditoría A7); lo dicen la cita de la n. 74 y la expresión de Amat
+S.plano(pide - 0.2, ["AMAT", "CONSEJO", "CITA74"], emax=1.05, dura=1.0, motivo="«pedía castigo para Ulloa»: el acusado acusa")
+# 4. la venganza: Alasta, partidario y fiador de Ulloa, que seguía en el Perú (Q, p. 90)
 S.hito("h-alasta-preso", "Juan de Alasta")
-silueta(S, "ALASTA", "alasta", 1764, 760, YB + 110, "Juan de Alasta", "ALASTA", None, w=200, rot=-2, cam=False)
-S.pz("FIADOR", "tira", 1764, 640, YB + 340, 520, "el fiador de Ulloa", texto="FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES", sub="Q, P. 90", tam=25, cam=False)
-S.fl("AMAT", "ALASTA", "castigo", "PRESO EN VENGANZA", "Amat metió preso", en=round(A("Juan de Alasta") + 0.6, 2), foco=12, curva=-0.1, motivo="espera a que la foto de Alasta esté clavada")
-S.plano(A("Juan de Alasta") + 0.2, ["AMAT", "ALASTA", "FIADOR", "PANAMA"], emax=0.95, dura=1.0, motivo="la venganza: de Amat al fiador de Ulloa")
+S.pz("ALASTA", "foto", 1764, 560, YB + 110, 200, "Juan de Alasta", src=H8 + "medallon-silueta-alasta-preso.png", pie="ALASTA", rot=-2, cam=False)
+S.pz("FIADOR", "tira", 1764, 470, YB + 340, 520, "el fiador de Ulloa", texto="FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES", sub="Q, P. 90", tam=25, cam=False)
+S.fl("AMAT", "ALASTA", "castigo", "PRESO EN VENGANZA", "metió preso a un partidario", en=round(A("Juan de Alasta") + 0.6, 2), foco=12, curva=-0.1, motivo="espera a que la foto de Alasta esté clavada")
+S.plano(A("Juan de Alasta") + 0.2, ["AMAT", "ALASTA", "FIADOR"], emax=0.95, dura=1.0, motivo="la venganza: de Amat al partidario y fiador de Ulloa")
 S.mod("ALASTA", "señales de locura", desfase=0.5, sello={"texto": "PRESO", "tono": "gris", "en": None})
 fin6 = S.F("señales de locura")
 S.acta(fin6 + 2.4, "denuncio", "DENUNCIANTE · EP. 1", RT + "medallon-ulloa.png", [("NOMBRE", "ANTONIO DE ULLOA (1716-1795)"), ("CARGO Y AÑOS", "GOBERNADOR DE HUANCAVELICA · 1758-1764"),
@@ -606,20 +636,94 @@ S.oculto.append([round(A("Alfonso Quiroz lo dice así") - 0.2, 2), S.fin])
 S.rotulos = [r for r in EP.rotulos("s08") if "PENA POR" not in json.dumps(r, ensure_ascii=False)]       # ya está en su tira (§20.7)
 S.cierra()
 
-# ══════════ s09 · la cuenta de la colonia ══════════
-S = Esc("s09", "la cuenta de la colonia", 3, "de «se robaba» a «costaba el equivalente a más de la mitad de lo que gastaba el virreinato en los años de Ulloa»")
+# ══════════ s09 · la cuenta de la colonia (v6: una sola década, dos varas de medir; nota de Gerson al A6) ══════════
+S = Esc("s09", "la cuenta de la colonia", 3, "de «se robaba» a «lo desviado era casi seis de cada diez pesos del gasto y cuatro de cada cien de la economía: "
+        "los mismos dos millones, dos varas de medir; en los años de Ulloa, más de la mitad del gasto»",
+        "una sola pila que no cambia de tamaño, puesta al lado de dos cosas de tamaño muy distinto: la cámara se abre cuando cambia la vara de medir")
 A = S.A
 ent9 = A("Entonces, según la cuenta de Quiroz")
 S.pz("CUENTA", "tira", 1806, -560, YC - 120, 520, "Quiroz no buscó condenas", texto="QUIROZ NO BUSCÓ CONDENAS: SACÓ LA CUENTA", sub="Q, PP. 122-125", tam=28)
-cta = EP.lugar("s09", 0)
-for c in cta:
-    if "10 000 TRABAJADORES" in json.dumps(c, ensure_ascii=False):
-        c["en"] = round(A("Por cuenta nuestra") + 1.2, 2)
-S.ventana("V_CUENTA", 1806, 0, "LA CUENTA · 1750-1819", cta, "Primero suma lo desviado", ent9 - 0.3, y=YC + 60, w=760, empuje=(960, 540, 1.0), rot="1750-1819 · LA CUENTA")
+# Cuadro 1.2 (Q, p. 125), promedios anuales por década, en millones de pesos: costo de la corrupción, gasto fiscal y PBI estimado (plata / 0,1).
+# Las ÁREAS son proporcionales a los números: lado = L_PBI · √(valor / 48). Con el PBI de 820 px, el gasto mide 218 px y lo desviado 167 px;
+# en el primer tiempo (gasto y desviado solos) todo va K veces más grande, y al entrar el PBI se achica a la escala común: la cámara «se abre».
+COSTO, GASTO, PBI, PLATA = 2.0, 3.4, 48.0, 4.8
+L_P = 700
+LADO = {k: round(L_P * (v / PBI) ** 0.5) for k, v in {"d": COSTO, "g": GASTO, "p": PBI, "plata": PLATA}.items()}   # d 143 · g 186 · p 700 · plata 221
+K = 2.7            # primer tiempo: gasto y desviado solos, K veces más grandes (502 y 386 px); al entrar el PBI vuelven a la escala común
+DEC = [("1750-59", 59, 4), ("1760-69", 55, 4), ("1770-79", 43, 3), ("1780-89", 38, 5), ("1790-99", 28, 2), ("1800-09", 33, 3), ("1810-19", 41, 4)]   # % del gasto, % del PBI
+suma, adv, dec, dosm, cuen = A("Primero suma lo desviado"), A("Y advierte que su cálculo"), A("Tomemos una sola década"), A("unos dos millones de pesos al año"), A("Por cuenta nuestra")
+mucho, gasto, seis, segunda, plata, cuatro = A("¿Eso es mucho o poco?"), A("La primera es el gasto"), A("lo desviado equivalía a casi seis"), A("La segunda es mucho más grande"), A("a partir de la plata"), A("los mismos dos millones equivalían")
+mismos, otras, abre = A("son los mismos dos millones"), A("Las otras décadas del episodio"), A("La segunda es mucho más grande") + 0.2
+FONDO9 = {"tipo": "imagen", "src": G3 + "fondo-mesa-expediente.png", "x": 960, "y": 540, "w": 2040, "en": 0, "id": "fondo", "sombra": False, "entra": "corte",
+          "apaga": [{"en": 0, "nivel": 0.5, "dura": 0.01}], "ajuste": {"brillo": 1.0, "contraste": 0.97, "saturacion": 0.86, "tono": -4, "sepia": 0.14}}
+B1, B2 = 760, 880                  # piso de los cuadrados en el primer tiempo y al abrir
+X1 = {"g": 640, "d": 1180}         # primer tiempo: el arca a la izquierda, lo desviado aparte, a la derecha
+X2 = {"g": 250, "d": 470}          # al abrir: los dos chicos a la izquierda; el PBI a la derecha
+XP = 1320
+def cuadro(k, color, en, img, sale):
+    """Cuadrado de área proporcional a su número; el rótulo va aparte (no crece con él: auditoría A7). Al abrir, se achica a la escala común."""
+    l = LADO[k]
+    return {"tipo": "caja", "x": X1[k], "y": B1 - l * K / 2, "w": l, "h": l, "escala": K, "color": color, "en": en, "entra": "crece", "dura": 0.7, "peso": "pesado", "sombra": True, "sale": sale,
+            "mueve": [{"en": abre, "dura": 1.8, "x": X2[k], "y": B2 - l / 2, "escala": 1.0, "peso": "solemne"}],
+            "hijos": [{"tipo": "imagen", "src": img, "x": l / 2, "y": l / 2, "w": round(l * 0.62), "en": round(en + 0.3, 2), "entra": "cae", "dura": 0.4, "sombra": False}]}
+cap9 = [FONDO9,
+        Tx("LO DESVIADO, EN CUATRO PISOS", 960, 200, suma + 0.2, 34, color="papel", fuente="imprenta", w=1400, sale=dec - 0.3),
+        Tx(["I · EL PREMIO DEL VIRREY", "II · LO QUE SACABAN LOS CARGOS", "III · LAS DEUDAS SIN COBRAR", "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"], 960, 400, suma + 1.0, 32, color="papel", fuente="imprenta", w=1400, sale=dec - 0.3),
+        Tx("«PROVISIONALMENTE», «DE MODO CONSERVADOR»: CALCULADO POR LO BAJO · Q, P. 122", 960, 640, adv + 0.6, 26, color="#f3d58a", fuente="mono", w=1500, sale=dec - 0.3),
+        Tx("1750-1759 · LA DÉCADA EN QUE LLEGA ULLOA", 520, YT + 20, dec + 0.4, 30, color="papel", fuente="imprenta", w=820, sale=otras - 0.4),
+        cuadro("d", "#7B2D18", dosm, H8 + "pila-pesos-plata.png", otras - 0.4),
+        Tx("LO DESVIADO · 2,0 MILLONES AL AÑO", X1["d"], B1 + 40, dosm + 0.5, 30, color="papel", fuente="imprenta", w=560, sale=abre - 0.1),
+        {"tipo": "siluetas", "x": 960, "y": 905, "w": 1300, "h": 80, "n": 20, "en": cuen + 1.0, "color": "#cdb58a", "sale": mucho - 0.1},
+        Tx("SUELDO DE UN AÑO DE 10 000 TRABAJADORES LIBRES DE LA MINA · CUENTA NUESTRA · Q, P. 85", 960, 990, cuen + 1.4, 22, color="papel", fuente="mono", w=1700, sale=mucho - 0.1),
+        Tx("¿MUCHO O POCO? DEPENDE DE CONTRA QUÉ SE MIDA", 960, 950, mucho + 0.3, 30, color="#f3d58a", fuente="imprenta", w=1500, sale=gasto + 0.4),
+        cuadro("g", "#8a6a3e", gasto, H8 + "arca-caja-real.png", otras - 0.4),
+        Tx("GASTO DEL GOBIERNO DEL VIRREINATO · 3,4 MILLONES AL AÑO", X1["g"], B1 + 40, gasto + 0.5, 30, color="papel", fuente="imprenta", w=620, sale=abre - 0.1),
+        ]
+# diez monedas bajo el gasto y, aparte, casi seis bajo lo desviado (la sexta, a medias): 59 %
+yM = B1 + 130
+for i in range(10):
+    cap9.append({"tipo": "imagen", "src": RC + "moneda-plata.png", "x": round(X1["g"] - 225 + i * 50), "y": yM, "w": 44, "en": round(seis + 0.2 + 0.05 * i, 2), "entra": "cae", "dura": 0.3, "sombra": False, "sale": round(abre - 0.1, 2)})
+for i in range(6):
+    cap9.append({"tipo": "imagen", "src": RC + "moneda-plata.png", "x": round(X1["d"] - 125 + i * 50), "y": yM, "w": 44, "en": round(seis + 1.0 + 0.08 * i, 2), "entra": "cae", "dura": 0.3,
+                 "sombra": False, "opacidad": 0.5 if i == 5 else 1, "sale": round(abre - 0.1, 2)})
+cap9 += [Tx("POR CADA 10 PESOS DE GASTO", X1["g"], yM + 55, seis + 0.6, 24, color="papel", fuente="mono", w=560, sale=abre - 0.1),
+         Tx("APARTE, CASI 6 DESVIADOS · 59 %", X1["d"], yM + 55, seis + 1.5, 24, color="#f3d58a", fuente="mono", w=560, sale=abre - 0.1),
+         # contra el PBI: entra a la escala común, catorce veces el gasto; adentro, la plata (el 10 %, supuesto de Quiroz) y lo que no era plata
+         {"tipo": "caja", "x": XP, "y": B2 - L_P / 2, "w": L_P, "h": L_P, "color": "#4f5a42", "en": abre + 0.6, "entra": "crece", "dura": 1.4, "peso": "solemne", "sombra": True, "sale": otras - 0.4,
+          "hijos": [{"tipo": "imagen", "src": H8 + "saco-maiz-papas.png", "x": 160, "y": 160, "w": 210, "en": abre + 1.6, "entra": "cae", "dura": 0.4, "sombra": False},
+                    {"tipo": "imagen", "src": H8 + "fardo-tela-obraje.png", "x": 450, "y": 170, "w": 220, "en": abre + 1.8, "entra": "cae", "dura": 0.4, "sombra": False},
+                    {"tipo": "imagen", "src": H8 + "botija-vino.png", "x": 140, "y": 450, "w": 140, "en": abre + 2.0, "entra": "cae", "dura": 0.4, "sombra": False},
+                    {"tipo": "imagen", "src": H8 + "alforjas-arriero.png", "x": 330, "y": 470, "w": 200, "en": abre + 2.2, "entra": "cae", "dura": 0.4, "sombra": False},
+                    {"tipo": "caja", "x": L_P - LADO["plata"] / 2, "y": L_P - LADO["plata"] / 2, "w": LADO["plata"], "h": LADO["plata"], "color": "#9aa0a6", "en": plata + 0.3, "entra": "crece", "dura": 0.6, "sombra": False,
+                     "etiqueta": {"texto": ["LA PLATA: EL 10 % DEL PBI", "SUPUESTO DE QUIROZ · Q, P. 125, NOTA A"], "en": round(plata + 0.8, 2), "lado": "izq", "size": 20, "estilo": "nota", "filete": "#c2a878"},
+                     "hijos": [{"tipo": "imagen", "src": ESCN + "mineria/barra-marcada.png", "x": LADO["plata"] / 2, "y": LADO["plata"] / 2, "w": round(LADO["plata"] * 0.7), "en": plata + 0.6, "entra": "cae", "dura": 0.4, "sombra": False}]}]},
+         Tx("PBI · TODO LO QUE PRODUCÍA EL VIRREINATO · 48 MILLONES AL AÑO", XP, B2 + 40, segunda + 2.2, 24, color="papel", fuente="imprenta", w=1000, sale=otras - 0.4),
+         # la plata (10 % del PBI) lleva su rótulo pegado al cuadro gris (etiqueta), para que el motor no lo saque del PBI (auditoría A7)
+         Tx("GASTO · 3,4", X2["g"], B2 + 40, abre + 1.9, 24, color="papel", fuente="mono", w=200, sale=otras - 0.4),
+         Tx("DESVIADO · 2,0", X2["d"], B2 + 40, abre + 2.0, 24, color="papel", fuente="mono", w=220, sale=otras - 0.4),
+         Tx(["4 %", "DEL PBI"], X2["d"], B2 - LADO["d"] - 90, cuatro + 1.6, 44, color="#f3d58a", fuente="titulo", w=240, sale=otras - 0.4),
+         Tx(["59 %", "DEL GASTO"], X2["g"], B2 - LADO["g"] - 220, cuatro + 2.0, 34, color="papel", fuente="titulo", w=240, sale=otras - 0.4),
+         Tx(["LOS MISMOS 2 MILLONES", "DOS VARAS DE MEDIR"], 400, 330, mismos + 0.4, 40, color="#f3d58a", fuente="imprenta", w=640, sale=otras - 0.4),
+         ]
+# las siete décadas del episodio: la barra es el % del gasto; abajo, el % del PBI; las dos de Ulloa, en ocre claro (el rojo es del corrector y la culpa)
+X0, PASO9, BASEB = 330, 210, 690
+for i, (d, g, pbi) in enumerate(DEC):
+    x, en = X0 + i * PASO9, round(otras + 0.4 + 0.25 * i, 2)
+    ulloa = i < 2
+    cap9 += [{"tipo": "caja", "x": x, "y": BASEB - g * 3, "w": 110, "h": g * 6, "color": "#d9b56a" if ulloa else "#7d6646", "en": en, "entra": "abajo", "dura": 0.6, "peso": "pesado", "sombra": False,
+              "apaga": [{"en": round(ent9 + 2.0, 2), "nivel": 1 if ulloa else 0.45, "dura": 0.6}]},
+             Tx(f"{g} %", x, BASEB - g * 6 - 30, en + 0.3, 30, color="papel", fuente="titulo", w=170),
+             Tx(d, x, BASEB + 35, en, 24, color="#f3d58a" if ulloa else "papel", fuente="mono", w=190),
+             Tx(f"{pbi} %", x, BASEB + 80, en + 0.5, 24, color="#b9c6a3", fuente="mono", w=150)]
+cap9 += [Tx("LAS SIETE DÉCADAS DEL EPISODIO · Q, CUADRO 1.2, P. 125", 960, YT + 20, otras + 0.2, 30, color="papel", fuente="imprenta", w=1500),
+         Tx("BARRA: % DEL GASTO · DEBAJO, EN VERDE: % DEL PBI", 960, BASEB + 150, otras + 2.2, 24, color="papel", fuente="mono", w=1200)]
+fin9 = S.F("más de la mitad del gasto")
+S.ventana("V_CUENTA", 1806, 0, "LA CUENTA · 1750-1819", cap9, "Primero suma lo desviado", fin9 + 0.3, y=YC + 60, w=760, empuje=(960, 540, 1.0), rot="1750-1819 · LA CUENTA",
+          camara=[])
 # nota 39: el cierre ya no repite «entre tres y seis»: dice «más de la mitad», y se escriben las dos décadas de Ulloa
-S.pz("RESUMEN9", "tira", 1806, -30, YC + 420, 760, "Entonces, según la cuenta de Quiroz", desfase=0.4, texto=["EN LOS AÑOS DE ULLOA: MÁS DE LA MITAD DEL GASTO", "1750-59 · 59 %     1760-69 · 55 %"],
+S.pz("RESUMEN9", "tira", 1806, -30, YC + 420, 760, "más de la mitad del gasto", en=round(fin9 + 0.9, 2), motivo="sin voz: al volver al corcho, en la cola, la imagen que junta lo dicho", texto=["EN LOS AÑOS DE ULLOA: MÁS DE LA MITAD DEL GASTO", "1750-59 · 59 %     1760-69 · 55 %"],
      sub="CÁLCULO «PROVISIONAL» Y «CONSERVADOR» · Q, CUADRO 1.2, P. 125", tam=28, filete="#b3261e")
-S.rotulos = EP.rotulos("s09")
+S.rotulos = []
 S.cierra()
 
 # ══════════ s10 · lo que hereda la república ══════════

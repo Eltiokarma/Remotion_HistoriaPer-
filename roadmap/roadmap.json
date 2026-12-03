@@ -2570,6 +2570,37 @@
         "maquina": null
       },
       "nota": "Medido sobre una reconstrucción de la mezcla validada contra el MP4 (−16,2 frente a −16,4 LUFS). Hallazgos: música que bombea en cada pausa (4,8 subidas por minuto), todas las pistas en re menor, tema del canal mal anclado y tarjeta final muda (10 s), 10,9 s sin música en la ESC 4 del Ep. 2 (el constructor mide antes de quitar silencios), saltos de −3,0 st (s00→s01, s04→s05) y −3,9 st (Ep. 2, s01→s02), fondos vivos y mascotas sin sonido. No se generó nada."
+    },
+    {
+      "id": "e1h-ep1-revision-s06-s09",
+      "fase": "e1",
+      "titulo": "Ep. 1: la carta de Panamá (ESC 6) y la cuenta de la colonia (ESC 9), notas 15 y 16 de Gerson al A6",
+      "entregable": "Guion v6 de las dos escenas con cotejo independiente y prueba de comprensión; hitos nuevos en linea.json; recursos v8 en Higgsfield y R2; tomas nuevas de s06 (cola) y s09; datos de escena; cuadros sueltos auditados (sin video); subtítulos, fuentes e informe.",
+      "estado": "hecho",
+      "depende_de": [
+        "e1g-ep1-animatic-a6"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/revision_s06_s09_2026-12-03.md",
+        "historia/videos/005-la-plata-y-el-mercurio/guion-v6.md",
+        "historia/videos/005-la-plata-y-el-mercurio/revision_manuscrito_v6.md",
+        "historia/videos/005-la-plata-y-el-mercurio/tomas_v6.md",
+        "historia/videos/005-la-plata-y-el-mercurio/recursos_v8.md",
+        "historia/videos/005-la-plata-y-el-mercurio/cuadros_a7_s06_s09.jpg"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": "≈ 14:30–15:25 UTC",
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "Sin render de video: cuadros sueltos en varias tandas (renderStill), más la imagen aplanada de la ventana de la cuenta. s06 pasa de 102,5 a 139,2 s de voz (+36,7) y s09 de 63,8 a 102,0 s (+38,2); el episodio, a 19:33,5 según la escaleta (con un respiro de 2 s en s09). Higgsfield: 6 créditos (3 hojas). ElevenLabs: unos 12 300 caracteres (9 candidatas; no se midió el saldo). La hora de inicio del agente es aproximada (primer archivo de la sesión)."
     }
   ]
 }

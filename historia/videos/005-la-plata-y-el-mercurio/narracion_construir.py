@@ -1,4 +1,4 @@
-"""Arma narracion.json desde guion-v5.md (Ep. 1, notas de Gerson al A4, 3 de diciembre de 2026; el A4 leía guion-v4.md): frases, pausas y emoción.
+"""Arma narracion.json desde guion-v6.md (Ep. 1: la carta de Panamá y la cuenta, notas de Gerson al A6, 3 de diciembre de 2026; el A6 leía guion-v5.md): frases, pausas y emoción.
 
     python3 historia/videos/005-la-plata-y-el-mercurio/narracion_construir.py
 
@@ -36,10 +36,10 @@ EMOCION = {
     "s03": _escena(13, B),  # v5: la frase del contrabando se parte en dos (5 y 6); Felipe V en la 3
     "s04": _escena(13, S, {7: Q}),
     "s05": _escena(24, S),  # A4: se reescribe (el proceso del mercurio, la piña y el quinto)
-    "s06": _escena(16, S, {12: Q, 15: Q}),  # v5 (nota 30): las tres primeras frases son una; lo de después baja dos
+    "s06": _escena(23, S, {12: Q, 22: Q}),  # v6: la cola después del silencio pasa de 3 frases a 10; bajan «y perdió» y la locura de Alasta
     "s07": _escena(15, S, {9: Q}),
     "s08": _escena(17, S, {13: Q, 16: Q}),  # A3 (guion-v3, B2 y B3): Amat con la voz de Quiroz, el derrumbe de 1786
-    "s09": _escena(10, B),
+    "s09": _escena(17, B),  # v6: la cuenta, sobre una sola década y dos medidas
     "s10": _escena(16, B, {14: Q}),  # v5 (notas 40, 41, 42 y 44): tres frases más; baja la pregunta que queda («Falta saber…»)
 }
 # El único silencio del episodio: después de «y perdió» (s06). Toma aparte para garantizarlo.
@@ -47,7 +47,7 @@ CORTES = {"s06": {"12": 2.0}}
 
 
 def frases_del_guion():
-    t = (AQUI / "guion-v5.md").read_text(encoding="utf-8")
+    t = (AQUI / "guion-v6.md").read_text(encoding="utf-8")
     b = re.split(r"^## ESC (\d+) — (.+)$", t, flags=re.M)
     out = {}
     for i in range(1, len(b), 3):
@@ -84,7 +84,7 @@ def main():
         "tipo": "clon de la voz de Gerson",
         "modelo": "eleven_v4",
         "voice_settings": {"stability": 0.65, "similarity_boost": 0.8},
-        "nota": "Generado por narracion_construir.py desde guion-v5.md; no se edita a mano. Una toma por escena "
+        "nota": "Generado por narracion_construir.py desde guion-v6.md; no se edita a mano. Una toma por escena "
                 "(scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. "
                 "Ep. 1, con eleven_v4.",
         "respiro_minimo": 1.0,

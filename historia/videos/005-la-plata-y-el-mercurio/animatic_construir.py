@@ -46,6 +46,7 @@ RESP = {
     "s06": [(2, 3.0), (8, 5.0)],                        # los sueltan; el premio sobre el sobre
     "s07": [(8, 3.0)],                                   # tres denunciantes en 165 años
     "s08": [(5, 1.5), (8, 19.5), (11, 2.0), (12, 1.5)],  # cuánto; el acta de Amat, el sello y la mascota 8; el polvo
+    "s09": [(14, 2.0)],                                  # v6: «los mismos dos millones… de tamaño muy distinto»: las dos medidas quietas, sin voz (voz ≤ 80 %)
     "s10": [(9, 2.5), (12, 2.0), (13, 3.5)],              # 77 años; el buque que zarpa
 }
 COLA = {"s00": 5.1, "s01": 9.0, "s02": 6.0, "s03": 2.0, "s04": 5.0, "s05": 5.6, "s06": 20.0, "s07": 6.0, "s08": 7.6, "s09": 5.6, "s10": 9.0}

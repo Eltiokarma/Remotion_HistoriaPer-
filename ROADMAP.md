@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **62** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **63** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -96,6 +96,7 @@ gantt
   Ep. 1 · La plata y el mercurio animatic A5 con las 45 notas de Gerson al A4 (apertura en el mapa, fondos vivos, cifras hechas cantidad, mascotas con ciclo, recortes en vez de cajas, reyes con cara, cierre en negro) :done, e1fep1animatica5, 2026-12-02, 2d
   Ep. 1 · La plata y el mercurio animatic A6 con sistema de composición que hace cumplir el motor (auditoría del A5, retícula y zonas, colocación con choques, rutas de flecha, presupuesto de atención, color), empalmes sin salto y mascotas con ciclos v6 :done, e1gep1animatica6, 2026-12-03, 1d
   Auditoría de sonido del Ep. 1 (A5/A6) y del Ep. 2 (A3) Higgsfield, guion y Suno :done, serieauditoriasonidoep1ep2, 2026-12-03, 1d
+  Ep. 1 la carta de Panamá (ESC 6) y la cuenta de la colonia (ESC 9), notas 15 y 16 de Gerson al A6 :done, e1hep1revisions06s09, 2026-12-03, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -536,6 +537,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Medido sobre una reconstrucción de la mezcla validada contra el MP4 (−16,2 frente a −16,4 LUFS). Hallazgos: música que bombea en cada pausa (4,8 subidas por minuto), todas las pistas en re menor, tema del canal mal anclado y tarjeta final muda (10 s), 10,9 s sin música en la ESC 4 del Ep. 2 (el constructor mide antes de quitar silencios), saltos de −3,0 st (s00→s01, s04→s05) y −3,9 st (Ep. 2, s01→s02), fondos vivos y mascotas sin sonido. No se generó nada.
   - Evidencia: [005-la-plata-y-el-mercurio/auditoria_sonido_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_sonido_2026-12-03.md)
+- [x] **Ep. 1: la carta de Panamá (ESC 6) y la cuenta de la colonia (ESC 9), notas 15 y 16 de Gerson al A6** `e1h-ep1-revision-s06-s09` — ✅ hecho
+  - Entregable: Guion v6 de las dos escenas con cotejo independiente y prueba de comprensión; hitos nuevos en linea.json; recursos v8 en Higgsfield y R2; tomas nuevas de s06 (cola) y s09; datos de escena; cuadros sueltos auditados (sin video); subtítulos, fuentes e informe.
+  - Depende de: `e1g-ep1-animatic-a6`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ≈ 14:30–15:25 UTC · R ¿? · tokens ¿?
+  - Nota: Sin render de video: cuadros sueltos en varias tandas (renderStill), más la imagen aplanada de la ventana de la cuenta. s06 pasa de 102,5 a 139,2 s de voz (+36,7) y s09 de 63,8 a 102,0 s (+38,2); el episodio, a 19:33,5 según la escaleta (con un respiro de 2 s en s09). Higgsfield: 6 créditos (3 hojas). ElevenLabs: unos 12 300 caracteres (9 candidatas; no se midió el saldo). La hora de inicio del agente es aproximada (primer archivo de la sesión).
+  - Evidencia: [005-la-plata-y-el-mercurio/revision_s06_s09_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/revision_s06_s09_2026-12-03.md) · [005-la-plata-y-el-mercurio/guion-v6.md](historia/videos/005-la-plata-y-el-mercurio/guion-v6.md) · [005-la-plata-y-el-mercurio/revision_manuscrito_v6.md](historia/videos/005-la-plata-y-el-mercurio/revision_manuscrito_v6.md) · [005-la-plata-y-el-mercurio/tomas_v6.md](historia/videos/005-la-plata-y-el-mercurio/tomas_v6.md) · [005-la-plata-y-el-mercurio/recursos_v8.md](historia/videos/005-la-plata-y-el-mercurio/recursos_v8.md) · [005-la-plata-y-el-mercurio/cuadros_a7_s06_s09.jpg](historia/videos/005-la-plata-y-el-mercurio/cuadros_a7_s06_s09.jpg)
 
 ### Episodio 0·3 · La deuda defraudada
 
