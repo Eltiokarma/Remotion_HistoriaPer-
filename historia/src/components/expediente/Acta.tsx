@@ -314,9 +314,11 @@ export type ActaProps = {
    * Sale del reparto y solo con respaldo del libro; sin bando, el acta queda como antes.
    */
   bando?: Bando | null;
+  /** La fuente del acta (DIRECCION_EXPEDIENTE §24.8): chica, en la esquina de abajo a la derecha de la hoja, no como campo. */
+  referencia?: string;
 };
 
-export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, filas, sello, continua, cps = 40, entra = 0, sinMesa = false, densa = false, bando = null }) => {
+export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, filas, sello, continua, cps = 40, entra = 0, sinMesa = false, densa = false, bando = null, referencia }) => {
   const bandos: ('investigado' | 'denuncio')[] = bando === 'doble' ? ['investigado', 'denuncio'] : bando === 'acusado' ? ['investigado'] : bando ? [bando] : [];
   const kE = sinMesa ? 1 : tramo(t, entra, 0.55, 'tenso');
   const sellos = sello === undefined ? [] : Array.isArray(sello) ? sello : [sello];
@@ -417,6 +419,9 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
               <path d="M4 20 C52 30 62 110 30 160" fill="none" stroke={ROJO_CORRECTOR} strokeWidth={6} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - kFlecha} />
               {kFlecha > 0.92 ? <path d="M48 154 L30 160 L29 141" fill="none" stroke={ROJO_CORRECTOR} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" /> : null}
             </svg>
+          ) : null}
+          {referencia ? (
+            <div style={{ position: 'absolute', right: 60, bottom: 26, fontFamily: fuente.mono, fontWeight: 600, fontSize: densa ? 12 : 14, color: ETIQUETA, letterSpacing: '0.04em', whiteSpace: 'nowrap' }}>{referencia}</div>
           ) : null}
           {/* CONTINÚA chico, al pie de la hoja, a la derecha: el caso sigue en otro episodio */}
           {continua ? (

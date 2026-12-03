@@ -63,11 +63,16 @@ const pieza = z.object({
   sello: sello.optional(),
   /** Ancho del sello en fracción del ancho de la pieza: lo sube el constructor hasta que la letra mida 28 px en pantalla al caer (§24.1). */
   selloAncho: z.number().positive().optional(),
-  exagera: z.object({ en: z.number(), nivel: z.union([z.literal(1), z.literal(2), z.literal(3)]), lentes: z.union([z.literal(1), z.literal(2)]).optional() }).optional(),
+  exagera: z.object({ en: z.number(), nivel: z.union([z.literal(1), z.literal(2), z.literal(3)]), lentes: z.union([z.literal(1), z.literal(2)]).optional(),
+    /** Los lentes caen después del último gesto (§25.7): su segundo, si no es el de la cadena. */ lentesEn: z.number().optional(),
+    /** Cada par, ya puesto sobre los ojos de la cara de ese momento (variante por pose): lo calcula el constructor. */
+    puesta: z.array(z.object({ src: z.string(), x: z.number(), y: z.number(), ancho: z.number().positive(), rot: z.number(), espejo: z.boolean().default(false) })).optional() }).optional(),
   utileria: z.object({ en: z.number(), piezas: z.array(z.object({ cual: z.enum(['reloj-oro', 'gorra', 'fajo-billetes', 'puro']), x: z.number(), y: z.number(), ancho: z.number(), rot: z.number().optional(), en: z.number().optional() })) }).optional(),
   /** Recortes pegados sobre la pieza (anillos, cofre): posición y ancho en fracción del ancho. */
   pegados: z.array(z.object({ src: z.string(), x: z.number(), y: z.number(), ancho: z.number(), rot: z.number().default(0), en: z.number() })).optional(),
   titulo: z.string().optional(), texto: z.union([z.string(), z.array(z.string())]).optional(), sub: z.string().optional(),
+  /** tira y ficha: la referencia al libro («Q, P. 94», §24.8), chica en la esquina inferior derecha de la caja; la separa el constructor. */
+  ref: z.string().optional(),
   tam: z.number().default(28), filete: z.string().optional(),
   /** recorte: desde dónde llega (px). fuera: px del PNG. */
   desde: pt.optional(), px: pt.optional(),
@@ -146,7 +151,8 @@ export const esquema = z.object({
   encima: esquemaMesa.optional(),
   actas: z.array(z.object({ en: z.number(), hasta: z.number(), bando: z.enum(['investigado', 'denuncio', 'doble']).nullable().default(null), sub: z.string().default(''),
     foto: z.object({ src: z.string(), origen: z.number().default(2048) }), campos: z.array(z.object({ etiqueta: z.string(), valor: z.string(), en: z.number() })).min(3),
-    sello: sello.optional(), cps: z.number().default(28) })).default([]),
+    sello: sello.optional(), cps: z.number().default(28),
+    /** La fuente del acta (§24.8): chica, en la esquina de abajo de la hoja; ya no es un campo. */ ref: z.string().optional() })).default([]),
   /** Un objeto que cruza y tapa (transición 3): la carpeta, o un recorte (`src`, con su ancho en px de pantalla). */
   cruces: z.array(z.object({ en: z.number(), dura: z.number().default(1), src: z.string().optional(), ancho: z.number().default(2500), alto: z.number().default(1500), desde: z.enum(['izq', 'der']).default('izq') })).default([]),
   /** La sorpresa del gato (escalón 3). Con `src`: otro primer plano a cuadro completo (el gato «thug life» del negocio redondo, §20.5), sobre `fondo`, con brillo que recorre el oro. */

@@ -13,6 +13,10 @@ Qué mira:
 3. **Los rótulos se leen** (§20.10): menos de 2 s en pantalla, o menos de lo que se tarda en leerlo a 17 caracteres por segundo.
 4. **Sin doble presentación** (§20.1): el mismo nombre propio visible a la vez en dos sitios (el pie de una foto y un rótulo de
    franja inferior, o dos piezas del mismo cuadro).
+6. **La referencia al libro se alcanza a leer** (§24.8): la referencia de una tira o ficha (`ref`) está EXENTA del nivel 3
+   (26 px): es decisión de Gerson del 3 de diciembre de 2026 que vaya a la mitad de la letra del cuerpo, en la esquina, para
+   que no le quite protagonismo al texto. Su piso propio es REF['pantalla'] px de pantalla con la cámara más cerca que la
+   mira mientras está clavada; donde no llega, aviso (no error: la referencia completa está en fuentes.md).
 5. **Lo de atrás, atrás** (§20.8): una pieza del corcho tapada en más de un cuarto por otra posterior recibe `atras` en ese tramo
    (20 % menos de opacidad y desenfoque leve): arreglo automático, con aviso.
 
@@ -163,6 +167,7 @@ def comprobar(S, props, EP, caja, alto_img=None):
     vistos_doble, vistos_solape, vistos_riel = set(), set(), set()
     atras = {}
     rot = [r for r in (props.get("rotulos") or []) if isinstance(r, dict)]
+    cerca_ref = {}          # id → la escala de cámara más cercana con que se ve su referencia (§24.8)
     for d0, d1, c in estados:
         e = c["escala"]
         if e > 1.6:          # dentro de una foto
@@ -180,6 +185,8 @@ def comprobar(S, props, EP, caja, alto_img=None):
             if bx[2] < vx0 or bx[0] > vx1 or bx[3] < vy0 or bx[1] > vy1:
                 continue
             vis.append((p, bx, a0, a1))
+            if p.get("ref") and a1 - a0 >= 1.0:
+                cerca_ref[p["id"]] = max(cerca_ref.get(p["id"], 0), e)
         # etiquetas de hitos a la vista
         etq = []
         for hid, st in props["hitos"].items():
@@ -239,6 +246,10 @@ def comprobar(S, props, EP, caja, alto_img=None):
                 if comun and (p["id"], tx) not in vistos_doble:
                     vistos_doble.add((p["id"], tx))
                     av.append(f"{S.s}: doble presentación de {'/'.join(sorted(comun))}: en la foto {p['id']} y en el rótulo de abajo «{tx[:40]}»")
+    for pid, e in cerca_ref.items():
+        px = C.ref_tam(piezas[pid]) * e
+        if px < C.REF["pantalla"] - 0.05:
+            av.append(f"{S.s}: la referencia «{piezas[pid]['ref']}» de {pid} mide {px:.1f} px en pantalla con la cámara más cercana (piso {C.REF['pantalla']} px, §24.8)")
     for pid, vs in atras.items():
         vs.sort()
         junt = [vs[0]]

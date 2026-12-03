@@ -1,0 +1,12 @@
+{
+  "_doc": "Catálogo de caras de los bustos v7 (DIRECCION_EXPEDIENTE §25.7; tanda 4 del A7, 3 dic 2026). Por imagen: `pose` de la cara (frente; tres-cuartos-izq = la nariz apunta a la izquierda del espectador y el ojo lejano es el de la izquierda; tres-cuartos-der, al revés; perfil-izq, perfil-der) y `ojos`: centro de cada ojo [x, y] en px de la imagen, primero el de la izquierda del espectador. Medidos a mano sobre una rejilla ampliada (out/a7/mide_ojos.py); el catálogo vive en git (public/compartido/imagenes va a R2). El motor los usa para elegir la variante de los lentes y ponerlos sobre los ojos del gesto activo; una expresión que lleva utilería encima sin entrada aquí es error del constructor.",
+  "castelldosrius/castelldosrius-03-trama.png": {"pose": "frente", "ojos": [[447, 262], [570, 250]]},
+  "castelldosrius/castelldosrius-08-abatido.png": {"pose": "frente", "ojos": [[470, 335], [600, 340]]},
+  "amat/amat-venganza-04-inquieto.png": {"pose": "frente", "ojos": [[390, 232], [495, 230]]},
+  "amat/amat-venganza-06-desden.png": {"pose": "tres-cuartos-der", "ojos": [[420, 207], [527, 193]]},
+  "amat/amat-venganza-07-ofendido.png": {"pose": "tres-cuartos-der", "ojos": [[425, 184], [515, 181]]},
+  "pezuela/pezuela-01-neutral.png": {"pose": "tres-cuartos-izq", "ojos": [[300, 255], [408, 253]]},
+  "pezuela/pezuela-02-trato.png": {"pose": "tres-cuartos-izq", "ojos": [[315, 268], [432, 270]]},
+  "pezuela/pezuela-03-ofendido.png": {"pose": "tres-cuartos-izq", "ojos": [[300, 240], [412, 240]]},
+  "pezuela/pezuela-04-humillado.png": {"pose": "tres-cuartos-izq", "ojos": [[277, 368], [375, 368]]}
+}

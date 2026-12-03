@@ -289,6 +289,9 @@ S.expresion("FISCAL", "senala")
 S.hito("h-separado-1709", "fue separado del cargo")
 S.mod("CASTELL", "fue separado del cargo", desfase=0.4, sello={"texto": "SEPARADO DEL CARGO", "en": None})
 S.expresion("CASTELL", "abatido", "Castelldosrius fue separado", desfase=0.3); S.foco("CASTELL", "Castelldosrius fue separado")
+# tanda 4 (§25.7): lo que tapa la cara (los dos pares de lentes, la gorra y el puro en la boca) cae DESPUÉS del último gesto, cuando la
+# escena lo cierra: primero «abatido» a cara descubierta y el sello; después, la caricatura. La cadena y el fajo se quedan en «la cuarta parte».
+S.lentes("CASTELL", "Castelldosrius fue separado", desfase=1.4, con=("gorra", "puro"), motivo="después del gesto abatido y del sello SEPARADO DEL CARGO")
 fsep = S.F("Castelldosrius fue separado")
 S.plano(sep + 0.4, ["CASTELL"], emax=1.2, motivo="«fue separado del cargo»: vuelve a él; cae el sello (más cerca: la letra del sello mide 28 px, §24.1)")
 S.acta(fsep + 0.9, "investigado", "EP. 1 · LA PLATA Y EL MERCURIO", CAST, [("NOMBRE", "MARQUÉS DE CASTELLDOSRIUS"), ("CARGO Y AÑOS", "VIRREY DEL PERÚ · 1707-1710"),
@@ -617,9 +620,9 @@ S.sfx.append({"en": round(A("Fue apresado y ejecutado") + 0.5, 2), "nombre": "se
 S.hito("h-ejecucion-1781")
 S.cuenta("h-amat-deja-1776", "h-ejecucion-1781", ancla="La ejecución fue en mayo", casi=True)
 # (TUPAC queda en y 1350: el motor la baja 720 px bajo V_CUZCO; la tira va a su derecha, a su altura)
-S.pz("FUENTE_1781", "tira", 1780, 240, 1330, 430, "mayo de mil setecientos ochenta y uno", texto=["FECHA: REAL ACADEMIA DE LA HISTORIA", "· CH. WALKER (2014) ·"], sub="NO ESTÁ EN QUIROZ", tam=26)
+S.pz("FUENTE_1781", "tira", 1780, 240, 1330, 430, "mayo de mil setecientos ochenta y uno", texto="FECHA DE LA EJECUCIÓN", sub="NO ESTÁ EN QUIROZ", ref="REAL ACADEMIA DE LA HISTORIA · CH. WALKER (2014)", tam=26)   # tanda 4 (§24.8): la fuente, chica en la esquina
 S.plano(A("mayo de mil setecientos ochenta y uno"), ["TUPAC", "FUENTE_1781"], emax=1.1, dura=0.9, ano=1781,
-        motivo="la fecha de la ejecución y su fuente, junto a su foto, el tiempo de leerla (75 letras a 17 por s)")
+        motivo="la fecha de la ejecución y su fuente, junto a su foto, el tiempo de leerla")
 S.quita("FUENTE_1781", A("abolió dos de las cosas"))   # ya leída, se descuelga mientras la cámara está dentro de V_ABOLIDO: no le quita sitio a s08
 S.hito("h-intendencias-1784", "En mil setecientos ochenta y cuatro")
 S.cuenta("h-rebelion-1780", "h-intendencias-1784", ancla="En mil setecientos ochenta y cuatro")   # riel con memoria (§24.6): de la rebelión a las intendencias
@@ -630,7 +633,12 @@ sigue = A("la venta forzada a los indios siguió")
 # tanda 3: el corregidor, erguido, queda derrotado cuando la X lo tacha (silueta v7 con postura, corte con fundido corto)
 corr7 = PZ.gris(Im(sil7("corregidor", "erguido"), 380, 560, 300, ab + 0.3, etiqueta=etq("EL CORREGIDOR", ab + 0.5, size=30),
                    expresiones=[{"en": round(dos_ + 0.25, 2), "src": sil7("corregidor", "derrotado")}]), dos_ + 0.25)
-mula7 = PZ.gris(Im(E_R + "mula-sacos.png", 1500, 540, 430, ab + 0.6, piso=True, z=0.3, etiqueta=etq("EL REPARTO", ab + 0.8, size=30)), dos_ + 0.95, vuelve=sigue)
+# tanda 4: la mula terca (recursos_v7.md, «remate con humor: es la mula, no las víctimas»). Es la mula del reparto, con sus sacos: la tachan
+# con los corregidores y, con «la venta forzada a los indios siguió», se le cae la X, vuelve el color y se planta y rebuzna (8 cuadros, una vez,
+# anclada a esa frase). Aquí y no en V_CUZCO: lejos de la foto de Túpac Amaru (la duda de recursos_v7.md, punto 4). Lo quieto lo pone el motor
+mula7 = PZ.gris(PZ.figura("mula-terca", 1500, 711, 352, ab + 0.6, semilla=1, cps=8, bucle=False, z=0.3, entra="cae", piso=True,
+                          etiqueta=etq("EL REPARTO", ab + 0.8, size=30)), dos_ + 0.95, vuelve=sigue)
+mula7["cuadros"]["arranca"] = round(sigue + 0.4, 2)      # el color vuelve en 0,8 s desde «siguió»; a media vuelta, se planta
 cobro7 = PZ.gris(Im(RC + "monedas-plata-monton.png", 1730, 690, 190, ab + 0.9, piso=True, z=0.35), dos_ + 0.95, vuelve=sigue)
 abol = [L("pueblo-puna.jpg", nivel=0.5), nubes(190, 340, op=0.2), Tx("LA CORONA ABOLIÓ, EN 1784:", 960, YT, ab, 44), Tx("Q, P. 114", 960, YT + 60, ab + 0.5, 22, fuente="mono", color="ocre", w=260),
         corr7, mula7, cobro7, *PZ.equis(380, 560, 340, 340, dos_ + 0.2), *PZ.equis(1560, 560, 620, 400, dos_ + 0.9, quita=sigue - 0.1),
@@ -688,6 +696,8 @@ nod = A("el libro no dice cómo terminó")
 S.mod("AMAT_R", "el libro no dice cómo terminó", desfase=0.45, sello={"texto": "SIN PENA REGISTRADA", "en": None})
 S.expresion("AMAT_R", "venganza-ofendido", "el libro no dice cómo terminó"); S.foco("AMAT_R", "el libro no dice cómo terminó", hasta=round(S.F("el libro no dice cómo terminó") + 0.6, 2))
 S.sfx.append({"en": round(nod + 0.45, 2), "nombre": "sello", "volumen": 0.45})
+# tanda 4 (§25.7): los lentes caen al final, con el sello SIN PENA REGISTRADA y después del último gesto (ofendido): los gestos se ven a cara descubierta
+S.lentes("AMAT_R", "el libro no dice cómo terminó", desfase=0.9, motivo="después del gesto ofendido y del sello SIN PENA REGISTRADA")
 f8 = S.F("el libro no dice cómo terminó")
 h8 = S.acta(f8 + 0.9, "investigado", "EP. 1 · LA PLATA Y EL MERCURIO", RT + "medallon-amat.png", [("NOMBRE", "MANUEL DE AMAT Y JUNYENT"), ("CARGO Y AÑOS", "VIRREY DEL PERÚ · 1761-1776"),
             ("QUÉ HIZO", "«MÚLTIPLES CORRUPTELAS», SEGÚN QUIROZ"), ("LO QUE SIGUIÓ", "FIADORES POR 100 000 PESOS; DEMANDAS POR MÁS DE 750 000"), ("SENTENCIA", "NO CONSTA EN EL LIBRO"),
@@ -835,6 +845,7 @@ S.pz("TRES10", "tira", 1821, 345, 1540, 520, "los que más ganancias privadas", 
 S.mod("PEZUELA", "Castelldosrius, Amat y Pezuela", desfase=1.0, motivo="la cadena cae cuando termina la lista de los tres", exagera={"en": None, "nivel": 3, "lentes": 1})
 S.pz("LASERNA", "foto", 1821, -20, 1010, 185, "el general La Serna", src=RT + "medallon-la-serna.png", pie="LA SERNA · GENERAL", rot=2, corredor={"PEZUELA": "LO DEPONE, 1821"})
 S.expresion("LASERNA", "brazos-cruzados"); S.expresion("PEZUELA", "humillado", "lo depuso", desfase=0.6, motivo="cuando llega la flecha de La Serna")
+S.lentes("PEZUELA", "lo depuso", desfase=1.5, motivo="tanda 4 (§25.7): después del último gesto (humillado); la cadena ya cayó con «Castelldosrius, Amat y Pezuela»")
 S.fl("LASERNA", "PEZUELA", "cargo", "LO DEPONE, 1821", "lo depuso", desfase=0.6, motivo="espera a la foto de La Serna")
 S.pz("GOLPE", "tira", 1821, 420, 1060, 560, "el primer golpe militar moderno", texto=["«QUIZÁS FUERA EL PRIMER GOLPE", "MILITAR MODERNO EN EL PERÚ»"], sub="Q, P. 121", tam=27)
 # nota 42: por qué había deuda (lo dice la voz; aquí, la causa en dos líneas) y un solo rótulo para los préstamos, sin repetirlo arriba ni abajo
