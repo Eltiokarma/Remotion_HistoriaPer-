@@ -566,6 +566,17 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -636,6 +647,17 @@
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
        "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
       },
       {
        "id": "h-intendencias-1784",
@@ -3289,6 +3311,17 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -3359,6 +3392,17 @@
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
        "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
       },
       {
        "id": "h-intendencias-1784",
@@ -5608,6 +5652,17 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -5678,6 +5733,17 @@
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
        "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
       },
       {
        "id": "h-intendencias-1784",
@@ -8229,6 +8295,17 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -8299,6 +8376,17 @@
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
        "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
       },
       {
        "id": "h-intendencias-1784",
@@ -11139,6 +11227,17 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -11209,6 +11308,17 @@
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
        "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
       },
       {
        "id": "h-intendencias-1784",
@@ -14389,6 +14499,17 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -14459,6 +14580,17 @@
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
        "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
       },
       {
        "id": "h-intendencias-1784",
@@ -20213,6 +20345,17 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -20283,6 +20426,17 @@
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
        "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
       },
       {
        "id": "h-intendencias-1784",
@@ -23752,7 +23906,7 @@
    "id": "s07",
    "seccion": "la rebelión y la reforma",
    "componente": "Riel",
-   "duracion_s": 79.35,
+   "duracion_s": 92.83,
    "cola_s": 6.0,
    "intensidad": 4,
    "cambio": "de «la Corona reforma» a «reforma después de una rebelión, y los nuevos funcionarios hacen lo mismo»",
@@ -24271,6 +24425,17 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -24341,6 +24506,17 @@
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
        "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
       },
       {
        "id": "h-intendencias-1784",
@@ -24558,7 +24734,7 @@
     },
     "tomas": [
      {
-      "en": 4.71,
+      "en": 8.63,
       "dura": 0.95,
       "x": 17060,
       "y": 623,
@@ -24567,7 +24743,7 @@
       "motivo": "va a lo que nombra la voz: ARECHE, VISITADOR, PANAMA"
      },
      {
-      "en": 10.69,
+      "en": 15.13,
       "dura": 0.95,
       "x": 17060,
       "y": 623,
@@ -24576,7 +24752,7 @@
       "motivo": "va a lo que nombra la voz: COPIA, ARECHE, VISITADOR"
      },
      {
-      "en": 16.61,
+      "en": 21.51,
       "dura": 0.95,
       "x": 18064,
       "y": 777,
@@ -24585,7 +24761,7 @@
       "motivo": "va a lo que nombra la voz: RENTAS, COPIA"
      },
      {
-      "en": 22.43,
+      "en": 27.51,
       "dura": 1.25,
       "x": 18840,
       "y": 884.0,
@@ -24594,7 +24770,7 @@
       "motivo": "entra en la foto «EL CUZCO · 1780», que cobra vida (transición 1)"
      },
      {
-      "en": 41.94,
+      "en": 48.08,
       "dura": 1.3,
       "x": 17558,
       "y": 1087,
@@ -24603,7 +24779,7 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUZCO, TRADICION, TUPAC"
      },
      {
-      "en": 47.48,
+      "en": 53.84,
       "dura": 1.0,
       "x": 18460,
       "y": 1429,
@@ -24612,7 +24788,7 @@
       "motivo": "«fue apresado y ejecutado»: a su foto, para que el sello se lea (28 px, §24.1)"
      },
      {
-      "en": 53.99,
+      "en": 65.49,
       "dura": 1.25,
       "x": 19510,
       "y": 884.0,
@@ -24621,7 +24797,7 @@
       "motivo": "entra en la foto «1784 · LO QUE SE ABOLIÓ», que cobra vida (transición 1)"
      },
      {
-      "en": 75.94,
+      "en": 88.74,
       "dura": 1.3,
       "x": 19318,
       "y": 864,
@@ -24630,7 +24806,7 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_ABOLIDO, INTEND, DESPOTICA"
      },
      {
-      "en": 80.79,
+      "en": 93.91,
       "dura": 0.95,
       "x": 19318,
       "y": 850,
@@ -24643,55 +24819,55 @@
      "ano": 1764,
      "mueve": [
       {
-       "en": 4.71,
+       "en": 8.63,
        "dura": 0.95,
        "ano": 1777,
        "peso": "pesado"
       },
       {
-       "en": 10.69,
+       "en": 15.13,
        "dura": 0.95,
        "ano": 1777,
        "peso": "pesado"
       },
       {
-       "en": 16.61,
+       "en": 21.51,
        "dura": 0.95,
        "ano": 1777,
        "peso": "pesado"
       },
       {
-       "en": 22.43,
+       "en": 27.51,
        "dura": 1.25,
        "ano": 1780,
        "peso": "pesado"
       },
       {
-       "en": 41.94,
+       "en": 48.08,
        "dura": 1.3,
        "ano": 1780,
        "peso": "pesado"
       },
       {
-       "en": 47.48,
+       "en": 53.84,
        "dura": 1.0,
        "ano": 1780,
        "peso": "pesado"
       },
       {
-       "en": 53.99,
+       "en": 65.49,
        "dura": 1.25,
        "ano": 1784,
        "peso": "pesado"
       },
       {
-       "en": 75.94,
+       "en": 88.74,
        "dura": 1.3,
        "ano": 1784,
        "peso": "pesado"
       },
       {
-       "en": 80.79,
+       "en": 93.91,
        "dura": 0.95,
        "ano": 1787,
        "peso": "pesado"
@@ -24867,64 +25043,64 @@
       "foco": []
      },
      "h-areche-1777": {
-      "en": 3.12,
+      "en": 6.8,
       "etiqueta": true,
       "foco": [
        [
-        3.12,
-        12.12
+        6.8,
+        15.8
        ]
       ],
       "barra": {
-       "en": 3.52,
+       "en": 7.2,
        "dura": 1.0
       }
      },
      "h-rebelion-1780": {
-      "en": 20.1,
+      "en": 25.02,
       "etiqueta": true,
       "foco": [
        [
-        42.34,
-        51.32
+        48.48,
+        62.86
        ],
        [
-        20.1,
-        29.1
+        25.02,
+        34.02
        ]
       ]
      },
      "h-intendencias-1784": {
-      "en": 51.42,
+      "en": 62.96,
       "etiqueta": true,
       "foco": [
        [
-        51.42,
-        60.42
+        62.96,
+        71.96
        ]
       ]
      },
      "h-recaudacion-1785": {
-      "en": 77.29,
+      "en": 90.09,
       "etiqueta": false,
       "foco": [
        [
-        77.29,
-        86.29
+        90.09,
+        99.09
        ]
       ],
       "barra": {
-       "en": 77.69,
+       "en": 90.49,
        "dura": 1.8
       }
      },
      "h-escobedo-1787": {
-      "en": 81.34,
+      "en": 94.46,
       "etiqueta": true,
       "foco": [
        [
-        81.34,
-        90.34
+        94.46,
+        103.46
        ]
       ]
      }
@@ -24958,7 +25134,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -24990,7 +25166,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25008,7 +25184,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25028,7 +25204,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25049,7 +25225,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25067,7 +25243,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25086,7 +25262,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25110,7 +25286,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25142,7 +25318,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25160,7 +25336,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25179,7 +25355,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25211,7 +25387,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25228,7 +25404,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25251,7 +25427,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25283,7 +25459,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25300,7 +25476,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25332,7 +25508,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25350,7 +25526,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25368,7 +25544,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25386,7 +25562,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25404,7 +25580,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25436,7 +25612,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25491,7 +25667,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25512,7 +25688,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25533,7 +25709,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25555,7 +25731,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25577,7 +25753,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25599,7 +25775,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25621,7 +25797,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25642,7 +25818,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25674,7 +25850,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25693,7 +25869,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25725,7 +25901,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25744,7 +25920,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25766,7 +25942,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25798,7 +25974,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25817,7 +25993,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25836,7 +26012,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25868,7 +26044,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25900,7 +26076,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25918,7 +26094,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25942,7 +26118,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25974,7 +26150,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25995,7 +26171,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26016,7 +26192,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26038,7 +26214,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26070,7 +26246,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26102,7 +26278,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26134,7 +26310,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26166,7 +26342,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26188,7 +26364,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26207,7 +26383,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26239,7 +26415,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26271,7 +26447,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26292,7 +26468,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26309,7 +26485,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26326,7 +26502,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26350,7 +26526,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26382,7 +26558,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26408,7 +26584,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26432,7 +26608,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26457,7 +26633,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26477,7 +26653,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26496,7 +26672,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26513,7 +26689,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26531,7 +26707,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26548,8 +26724,8 @@
       "rot": 1.5,
       "atenua": [
        [
-        4.71,
-        89.35
+        8.63,
+        102.83
        ]
       ]
      },
@@ -26568,7 +26744,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26585,7 +26761,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26606,7 +26782,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26623,7 +26799,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26643,7 +26819,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26664,7 +26840,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26681,7 +26857,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26698,11 +26874,11 @@
       "atenua": [
        [
         -1,
-        4.71
+        8.63
        ],
        [
-        16.61,
-        89.35
+        21.51,
+        102.83
        ]
       ]
      },
@@ -26722,7 +26898,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26739,7 +26915,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26759,7 +26935,7 @@
       "atenua": [
        [
         0.0,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26769,7 +26945,7 @@
       "x": 17630,
       "y": 640,
       "ancho": 220,
-      "en": 11.44,
+      "en": 15.88,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png",
       "aspecto": 0.75,
       "pie": "LA COPIA DE ARECHE",
@@ -26778,8 +26954,8 @@
       "alto": 326,
       "atenua": [
        [
-        47.48,
-        89.35
+        53.84,
+        102.83
        ]
       ]
      },
@@ -26800,11 +26976,11 @@
       "atenua": [
        [
         0.0,
-        4.71
+        8.63
        ],
        [
-        16.61,
-        89.35
+        21.51,
+        102.83
        ]
       ]
      },
@@ -26823,8 +26999,8 @@
       "tam": 26,
       "atenua": [
        [
-        4.71,
-        89.35
+        8.63,
+        102.83
        ]
       ]
      },
@@ -26846,11 +27022,11 @@
       "atenua": [
        [
         0.0,
-        4.71
+        8.63
        ],
        [
-        16.61,
-        89.35
+        21.51,
+        102.83
        ]
       ]
      },
@@ -26860,7 +27036,7 @@
       "x": 18020,
       "y": 670,
       "ancho": 200,
-      "en": 5.46,
+      "en": 9.38,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-areche.png",
       "pie": "ARECHE · VISITADOR",
       "bando": "denuncio",
@@ -26868,12 +27044,12 @@
       "pieTam": 17.7,
       "atenua": [
        [
-        16.61,
-        41.94
+        21.51,
+        48.08
        ],
        [
-        47.48,
-        89.35
+        53.84,
+        102.83
        ]
       ]
      },
@@ -26883,14 +27059,14 @@
       "x": 17760,
       "y": 890,
       "ancho": 560,
-      "en": 6.96,
+      "en": 10.98,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
       "sub": "Q, P. 110",
       "tam": 28,
       "atenua": [
        [
-        16.61,
-        89.35
+        21.51,
+        102.83
        ]
       ]
      },
@@ -26900,14 +27076,14 @@
       "x": 18040,
       "y": 1000,
       "ancho": 460,
-      "en": 17.36,
+      "en": 22.26,
       "texto": "LA META: MÁS RENTAS PARA LA CORONA",
       "sub": "SEGÚN QUIROZ · P. 63",
       "tam": 28,
       "atenua": [
        [
-        41.94,
-        89.35
+        48.08,
+        102.83
        ]
       ]
      },
@@ -26917,7 +27093,7 @@
       "x": 18840,
       "y": 900,
       "ancho": 640,
-      "en": 21.93,
+      "en": 27.01,
       "pie": "EL CUZCO · 1780",
       "mesa": {
        "fondo": "#1c1b19",
@@ -27003,7 +27179,7 @@
          "x": 1560,
          "y": 520,
          "w": 300,
-         "en": 24.49,
+         "en": 29.63,
          "entra": "crece",
          "peso": "ligero",
          "dura": 0.45,
@@ -27012,7 +27188,7 @@
            "JOSÉ GABRIEL CONDORCANQUI",
            "TÚPAC AMARU II · CACIQUE DE TINTA, CUZCO"
           ],
-          "en": 24.79,
+          "en": 29.95,
           "lado": "izq",
           "size": 26,
           "margen": 14,
@@ -27021,12 +27197,12 @@
          "z": 0.05,
          "apaga": [
           {
-           "en": 47.58,
+           "en": 53.94,
            "nivel": 0.3,
            "dura": 1.2
           },
           {
-           "en": 37.06,
+           "en": 42.98,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -27040,7 +27216,7 @@
          "x": 480,
          "y": 560,
          "w": 315,
-         "en": 34.28,
+         "en": 40.16,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -27048,7 +27224,7 @@
          "respaldoAlfa": 0.86,
          "apaga": [
           {
-           "en": 37.9,
+           "en": 43.8,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -27060,12 +27236,12 @@
          "x": 250,
          "y": 790,
          "w": 220,
-         "en": 34.58,
+         "en": 40.46,
          "entra": "cae",
          "z": 0.1,
          "etiqueta": {
           "texto": "EL CORREGIDOR",
-          "en": 34.78,
+          "en": 40.66,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -27078,13 +27254,13 @@
          "x": 620,
          "y": 800,
          "w": 300,
-         "en": 36.16,
+         "en": 42.06,
          "entra": "cae",
          "z": 0.3,
          "piso": true,
          "etiqueta": {
           "texto": "EL REPARTO",
-          "en": 36.36,
+          "en": 42.26,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -27097,7 +27273,7 @@
          "x": 770,
          "y": 880,
          "w": 64,
-         "en": 36.46,
+         "en": 42.36,
          "entra": "cae",
          "z": 0.35,
          "piso": true
@@ -27108,7 +27284,7 @@
          "x": 1010,
          "y": 800,
          "w": 277,
-         "en": 37.06,
+         "en": 42.98,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -27121,7 +27297,7 @@
          "x": 1330,
          "y": 860,
          "w": 199,
-         "en": 37.9,
+         "en": 43.8,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -27134,7 +27310,7 @@
          "x": 880,
          "y": 1010,
          "w": 206,
-         "en": 35.28,
+         "en": 41.16,
          "size": 26,
          "color": "ocre",
          "fuente": "mono",
@@ -27150,8 +27326,8 @@
        },
        "camara": [
         {
-         "en": 22.43,
-         "dura": 19.510000000000005,
+         "en": 27.51,
+         "dura": 20.569999999999997,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -27161,8 +27337,8 @@
       },
       "atenua": [
        [
-        47.48,
-        75.94
+        53.84,
+        88.74
        ]
       ]
      },
@@ -27172,7 +27348,7 @@
       "x": 18320,
       "y": 1350,
       "ancho": 290,
-      "en": 42.89,
+      "en": 49.03,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
       "origen": 1135,
       "recorte": {
@@ -27187,12 +27363,12 @@
       "sello": {
        "texto": "APRESADO Y EJECUTADO",
        "clase": "represalia",
-       "en": 48.08
+       "en": 54.44
       },
       "atenua": [
        [
-        75.94,
-        89.35
+        88.74,
+        102.83
        ]
       ]
      },
@@ -27202,7 +27378,7 @@
       "x": 18180,
       "y": 1670,
       "ancho": 560,
-      "en": 42.44,
+      "en": 48.58,
       "texto": [
        "HACIA 1615 · GUAMÁN POMA",
        "1749 · ULLOA Y JUAN",
@@ -27213,8 +27389,8 @@
       "filete": "#3E5C9E",
       "atenua": [
        [
-        75.94,
-        89.35
+        88.74,
+        102.83
        ]
       ]
      },
@@ -27224,7 +27400,7 @@
       "x": 19510,
       "y": 900,
       "ancho": 640,
-      "en": 53.49,
+      "en": 64.99,
       "pie": "1784 · LO QUE SE ABOLIÓ",
       "mesa": {
        "fondo": "#1c1b19",
@@ -27275,7 +27451,7 @@
          "x": 960,
          "y": 185,
          "w": 749,
-         "en": 53.44,
+         "en": 64.94,
          "size": 46,
          "color": "papel",
          "fuente": "imprenta",
@@ -27289,7 +27465,7 @@
          "x": 960,
          "y": 285,
          "w": 206,
-         "en": 53.94,
+         "en": 65.44,
          "size": 26,
          "color": "ocre",
          "fuente": "mono",
@@ -27303,12 +27479,12 @@
          "x": 380,
          "y": 560,
          "w": 300,
-         "en": 53.74,
+         "en": 65.24,
          "entra": "cae",
          "z": 0.1,
          "etiqueta": {
           "texto": "EL CORREGIDOR",
-          "en": 53.94,
+          "en": 65.44,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -27316,12 +27492,12 @@
          },
          "apaga": [
           {
-           "en": 56.37,
+           "en": 67.91,
            "nivel": 0.15,
            "dura": 0.6
           },
           {
-           "en": 69.92,
+           "en": 82.38,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -27333,13 +27509,13 @@
          "x": 1500,
          "y": 540,
          "w": 430,
-         "en": 54.04,
+         "en": 65.54,
          "entra": "cae",
          "z": 0.3,
          "piso": true,
          "etiqueta": {
           "texto": "EL REPARTO",
-          "en": 54.24,
+          "en": 65.74,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -27347,17 +27523,17 @@
          },
          "apaga": [
           {
-           "en": 57.07,
+           "en": 68.61,
            "nivel": 0.15,
            "dura": 0.6
           },
           {
-           "en": 73.3,
+           "en": 85.88,
            "nivel": 1,
            "dura": 0.8
           },
           {
-           "en": 70.42,
+           "en": 82.88,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -27369,18 +27545,18 @@
          "x": 1730,
          "y": 690,
          "w": 190,
-         "en": 54.34,
+         "en": 65.84,
          "entra": "cae",
          "z": 0.35,
          "piso": true,
          "apaga": [
           {
-           "en": 57.07,
+           "en": 68.61,
            "nivel": 0.15,
            "dura": 0.6
           },
           {
-           "en": 73.3,
+           "en": 85.88,
            "nivel": 1,
            "dura": 0.8
           }
@@ -27392,7 +27568,7 @@
          "y": 560,
          "w": 340,
          "h": 340,
-         "en": 56.32,
+         "en": 67.86,
          "entra": "corte",
          "z": 0.3,
          "semilla": 17,
@@ -27404,12 +27580,12 @@
          "y": 560,
          "w": 620,
          "h": 400,
-         "en": 57.02,
+         "en": 68.56,
          "entra": "corte",
          "z": 0.3,
          "semilla": 17,
          "datos": {
-          "quita": 73.2
+          "quita": 85.78
          }
         },
         {
@@ -27418,12 +27594,12 @@
          "x": 960,
          "y": 560,
          "w": 300,
-         "en": 60.6,
+         "en": 72.36,
          "entra": "cae",
          "z": 0.1,
          "etiqueta": {
           "texto": "EL INTENDENTE",
-          "en": 60.8,
+          "en": 72.56,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -27436,7 +27612,7 @@
          "x": 960,
          "y": 870,
          "w": 608,
-         "en": 61.4,
+         "en": 73.16,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -27452,7 +27628,7 @@
          "x": 480,
          "y": 320,
          "w": 686,
-         "en": 69.92,
+         "en": 82.38,
          "size": 34,
          "color": "#f3a08c",
          "fuente": "imprenta",
@@ -27462,7 +27638,7 @@
          "respaldoAlfa": 0.86,
          "apaga": [
           {
-           "en": 73.5,
+           "en": 86.08,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -27474,7 +27650,7 @@
          "x": 960,
          "y": 1005,
          "w": 206,
-         "en": 70.42,
+         "en": 82.88,
          "size": 26,
          "color": "ocre",
          "fuente": "mono",
@@ -27488,7 +27664,7 @@
          "x": 1560,
          "y": 990,
          "w": 550,
-         "en": 73.5,
+         "en": 86.08,
          "size": 34,
          "color": "#f3d58a",
          "fuente": "imprenta",
@@ -27504,8 +27680,8 @@
        },
        "camara": [
         {
-         "en": 53.99,
-         "dura": 21.949999999999996,
+         "en": 65.49,
+         "dura": 23.25,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -27515,8 +27691,8 @@
       },
       "atenua": [
        [
-        80.79,
-        89.35
+        93.91,
+        102.83
        ]
       ]
      },
@@ -27526,7 +27702,7 @@
       "x": 20010,
       "y": 1010,
       "ancho": 190,
-      "en": 76.89,
+      "en": 89.69,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-intendente.png",
       "origen": 648,
       "pie": "INTENDENTES",
@@ -27539,7 +27715,7 @@
       "x": 19530,
       "y": 1220,
       "ancho": 560,
-      "en": 77.69,
+      "en": 90.49,
       "texto": [
        "«LA MISMA AUTORIDAD DESPÓTICA",
        "QUE LOS CORREGIDORES»"
@@ -27554,7 +27730,7 @@
       "x": 19980,
       "y": 650,
       "ancho": 185,
-      "en": 81.54,
+      "en": 94.66,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
       "origen": 648,
       "pie": "ESCOBEDO",
@@ -27567,29 +27743,29 @@
        "ano": 1760,
        "texto": "1760",
        "en": -1,
-       "sale": 3.37
+       "sale": 7.08
       },
       {
        "ano": 1761,
        "texto": "1761",
        "en": -1,
-       "sale": 20.17
+       "sale": 25.1
       },
       {
        "ano": 1764,
        "texto": "1764",
-       "en": 3.37,
-       "sale": 51.49
+       "en": 7.08,
+       "sale": 62.96
       },
       {
        "ano": 1777,
        "texto": "1777",
-       "en": 20.17
+       "en": 25.1
       },
       {
        "ano": 1780,
        "texto": "1780",
-       "en": 51.49
+       "en": 62.96
       }
      ],
      "cuentas": [
@@ -27597,7 +27773,7 @@
        "de": 1780,
        "a": 1784,
        "texto": "4 AÑOS",
-       "en": 55.24
+       "en": 66.74
       }
      ]
     },
@@ -27880,55 +28056,55 @@
      "oculto": [],
      "rotulos": [
       {
-       "desde": 22.43,
-       "hasta": 42.54,
+       "desde": 27.51,
+       "hasta": 48.68,
        "texto": "1780 · EL CUZCO"
       },
       {
-       "desde": 53.99,
-       "hasta": 76.54,
+       "desde": 65.49,
+       "hasta": 89.34,
        "texto": "1784 · LAS INTENDENCIAS"
       }
      ]
     },
     "sfx": [
      {
-      "en": 3.37,
+      "en": 7.05,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 20.35,
+      "en": 25.27,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 48.08,
+      "en": 54.44,
       "nombre": "sello",
       "volumen": 0.45
      },
      {
-      "en": 51.67,
+      "en": 63.21,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 56.32,
+      "en": 67.86,
       "nombre": "golpe",
       "volumen": 0.4
      },
      {
-      "en": 57.02,
+      "en": 68.56,
       "nombre": "golpe",
       "volumen": 0.4
      },
      {
-      "en": 77.54,
+      "en": 90.34,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 81.59,
+      "en": 94.71,
       "nombre": "hoja",
       "volumen": 0.25
      }
@@ -27948,7 +28124,7 @@
    },
    "voz_respiros": [
     {
-     "en": 44.35,
+     "en": 50.66,
      "dura": 3.0
     }
    ],
@@ -28477,6 +28653,17 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -28547,6 +28734,17 @@
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
        "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
       },
       {
        "id": "h-intendencias-1784",
@@ -29196,7 +29394,7 @@
       "foco": [
        [
         -1,
-        1.99
+        1.63
        ]
       ]
      },
@@ -33338,7 +33536,7 @@
       "caja": true
      }
     ],
-    "derivaFase": 797.8,
+    "derivaFase": 811.267,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -33965,6 +34163,17 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -34035,6 +34244,17 @@
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
        "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
       },
       {
        "id": "h-intendencias-1784",
@@ -38552,7 +38772,7 @@
     },
     "sfx": [],
     "rotulos": [],
-    "derivaFase": 925.3
+    "derivaFase": 938.767
    },
    "audio": {
     "musica": [
@@ -39095,6 +39315,17 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -39165,6 +39396,17 @@
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
        "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
       },
       {
        "id": "h-intendencias-1784",
@@ -44231,7 +44473,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 1034.9,
+    "derivaFase": 1048.367,
     "encima": {
      "fondo": "transparent",
      "capas": [

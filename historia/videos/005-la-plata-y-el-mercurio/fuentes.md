@@ -182,7 +182,7 @@ Las citas van como están en el libro. «Voz» quiere decir que el dato se dice;
 | «la misma autoridad despótica» | voz | «los intendentes y los subdelegados comenzaron a asumir la misma autoridad despótica que los corregidores» | 117 | [Q] |
 | El reparto siguió | voz | «En efecto, la venta forzada de mercaderías a los indios prosiguió.» | 117 | [Q] |
 | Areche, «impopular»; Escobedo llamado a Madrid en 1787 | voz y pantalla | «Fue solo tras la partida del impopular Areche» (p. 113); «En 1787… Escobedo fue llamado a Madrid y tuvo que entregar la autonomía fiscal-administrativa de su superintendencia a Croix» (p. 116) | 113; 116 | [Q] |
-| El año de la ejecución de Túpac Amaru II | no va: fuera de este corte (A2, 1 dic. 2026) | el libro no lo da; la pantalla dice «FUE APRESADO Y EJECUTADO» sin año y la voz no lo nombra. Si un corte futuro lo pone, se busca fuente antes | — | sin usar |
+| ~~El año de la ejecución de Túpac Amaru II~~ (**superada el 3 dic. 2026: ver «Fuentes complementarias (Amat y Túpac Amaru)»**) | no va: fuera de este corte (A2, 1 dic. 2026) | el libro no lo da; la pantalla dice «FUE APRESADO Y EJECUTADO» sin año y la voz no lo nombra. Si un corte futuro lo pone, se busca fuente antes | — | sin usar |
 
 ### ESC 8 · Residencias que no castigaban
 
@@ -266,7 +266,7 @@ semitono hecha por programación desde `obj-mulas.png`, la llave de caja real (`
 | ESC 7 · `RECLAMO POR LA VÍA LEGAL` (reemplaza a `APELACIÓN · AUDIENCIA DE LIMA`, sin fuente) | pantalla | «al intentar remediar, por medios legales, los abusos cometidos contra los indios» | 112 | [Q] |
 | ESC 7 · `Y CREAR UNA AUDIENCIA EN EL CUZCO` | pantalla | «Asimismo, exigía el establecimiento de una audiencia en el Cuzco» (ya en la fila de sus pedidos) | 113 | [Q] |
 | ESC 7 · «su sucesor» (Escobedo) | voz (ya estaba) | «Jorge Escobedo (1781-1787), un nuevo visitador y superintendente que reemplazó a Areche» | 114 | [Q] |
-| ESC 7 · la ejecución, sin fecha | pantalla | el libro no da el año; no se escribe `1781` | 113 | — |
+| ~~ESC 7 · la ejecución, sin fecha~~ (**superada el 3 dic. 2026**: la voz dice «mayo de mil setecientos ochenta y uno, en la plaza del Cuzco» [EXT]) | pantalla | el libro no da el año; no se escribe `1781` | 113 | — |
 
 ### ESC 3 · Castelldosrius (B5)
 
@@ -859,7 +859,7 @@ No se usaron `ep2-recorrido_v1` (es del Ep. 2) ni las candidatas `-c1` de Eleven
 
 ## Fuentes complementarias (Amat y Túpac Amaru)
 
-**Propuesta pendiente del visto bueno de Gerson** (3 de diciembre de 2026). Detalle, citas y frases propuestas: [`fuentes_amat_tupac_2026-12-03.md`](fuentes_amat_tupac_2026-12-03.md). Nada de esto está aplicado al guion, a `linea.json` ni a las escenas.
+**Aprobada por Gerson el 3 de diciembre de 2026** («confirmo lo de Amat y Túpac Amaru»), antes era propuesta. Detalle, citas y frases: [`fuentes_amat_tupac_2026-12-03.md`](fuentes_amat_tupac_2026-12-03.md). **Aplicada en la v6.3** (`guion-v6.md`, ESC 7): la voz dice «Amat dejó el cargo en mil setecientos setenta y seis» [Q] y «La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco» [EXT]; en `linea.json`, los hitos `h-amat-deja-1776` y `h-ejecucion-1781`.
 
 | Dato | Fuente | Marca |
 |---|---|---|
@@ -869,4 +869,4 @@ No se usaron `ep2-recorrido_v1` (es del Ep. 2) ni las candidatas `-c1` de Eleven
 | Ejecutado en la Plaza Mayor del Cuzco el 18 de mayo de 1781 | Laviana Cuetos, DB~e, RAH; Ch. Walker, «Reflections of Tupac Amaru», *Berkeley Review of Latin American Studies*, otoño de 2014, p. 57 | [EXT] |
 | De julio de 1776 a mayo de 1781: casi 5 años (4 años y 10 meses) | Cálculo con las dos fechas de arriba | [INF] |
 
-Las filas «El año de la ejecución de Túpac Amaru II» y «ESC 7 · la ejecución, sin fecha» (no se escribe `1781`) **siguen vigentes**. Quedarán superadas solo si Gerson aprueba la propuesta; entonces se anota aquí la fecha de su visto bueno.
+Las filas «El año de la ejecución de Túpac Amaru II» y «ESC 7 · la ejecución, sin fecha» (no se escribe `1781`) **quedan superadas desde el 3 de diciembre de 2026**, por el visto bueno de Gerson: la fecha (mayo de 1781, la plaza del Cuzco) viene de fuera de Quiroz y se declara así [EXT]. Las filas se conservan, tachadas, como rastro.

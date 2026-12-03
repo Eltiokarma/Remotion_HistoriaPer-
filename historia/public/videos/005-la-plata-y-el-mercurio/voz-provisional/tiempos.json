@@ -585,81 +585,91 @@
   ]
  },
  "s07": {
-  "duracion": 92.2,
+  "duracion": 103.6,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 2.61,
+    "hasta": 4.15,
+    "texto": "Amat dejó el cargo en mil setecientos setenta y seis."
+   },
+   {
+    "desde": 4.75,
+    "hasta": 7.05,
     "texto": "Pero la Corona igual quiso reformar."
    },
    {
-    "desde": 3.01,
-    "hasta": 11.08,
+    "desde": 7.45,
+    "hasta": 15.53,
     "texto": "Desde mil setecientos setenta y siete lo intentó José Antonio de Areche, un visitador: un enviado de Madrid con amplios poderes."
    },
    {
-    "desde": 11.48,
-    "hasta": 15.72,
+    "desde": 15.93,
+    "hasta": 20.16,
     "texto": "Trabajaba con una copia del informe secreto de Ulloa y Juan."
    },
    {
-    "desde": 16.32,
-    "hasta": 21.7,
+    "desde": 20.76,
+    "hasta": 26.15,
     "texto": "Según Quiroz, las reformas buscaban que el Perú produjera más rentas para la Corona."
    },
    {
-    "desde": 22.9,
-    "hasta": 25.98,
+    "desde": 27.35,
+    "hasta": 30.42,
     "texto": "En mil setecientos ochenta estalló una gran rebelión."
    },
    {
-    "desde": 26.38,
-    "hasta": 32.92,
+    "desde": 30.82,
+    "hasta": 37.36,
     "texto": "La encabezó José Gabriel Condorcanqui, un cacique del Cuzco que tomó el nombre de Túpac Amaru Segundo."
    },
    {
-    "desde": 33.52,
-    "hasta": 39.28,
+    "desde": 37.96,
+    "hasta": 43.73,
     "texto": "Había intentado por la vía legal remediar los abusos contra los indios, y había fracasado."
    },
    {
-    "desde": 39.88,
-    "hasta": 44.12,
+    "desde": 44.33,
+    "hasta": 48.56,
     "texto": "Pedía abolir el corregidor, el reparto, el tributo y la mita."
    },
    {
-    "desde": 44.92,
-    "hasta": 51.45,
+    "desde": 49.36,
+    "hasta": 55.9,
     "texto": "Para Quiroz, era otro reformador contra la corrupción de los funcionarios, en la tradición de Guamán Poma."
    },
    {
-    "desde": 51.95,
-    "hasta": 53.49,
+    "desde": 56.4,
+    "hasta": 57.94,
     "texto": "Fue apresado y ejecutado."
    },
    {
-    "desde": 55.49,
-    "hasta": 63.57,
+    "desde": 58.74,
+    "hasta": 64.89,
+    "texto": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco."
+   },
+   {
+    "desde": 66.89,
+    "hasta": 74.97,
     "texto": "En mil setecientos ochenta y cuatro, la Corona abolió dos de las cosas que él pedía: los corregidores y el reparto."
    },
    {
-    "desde": 64.07,
-    "hasta": 70.61,
+    "desde": 75.47,
+    "hasta": 82.01,
     "texto": "Y creó las intendencias: en cada provincia, un intendente manejaba las rentas sin pasar por el virrey."
    },
    {
-    "desde": 71.01,
-    "hasta": 72.93,
+    "desde": 82.41,
+    "hasta": 84.33,
     "texto": "Al principio, la recaudación creció."
    },
    {
-    "desde": 73.93,
-    "hasta": 82.78,
+    "desde": 85.33,
+    "hasta": 94.18,
     "texto": "Pero, según Quiroz, los intendentes empezaron a asumir «la misma autoridad despótica que los corregidores», y la venta forzada a los indios siguió."
    },
    {
-    "desde": 83.78,
-    "hasta": 90.7,
+    "desde": 95.18,
+    "hasta": 102.1,
     "texto": "Los reformadores tampoco duraron: Areche se fue impopular, y unos años después llamaron a Madrid a su sucesor."
    }
   ]

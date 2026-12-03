@@ -85,3 +85,22 @@ Cotejo: Scribe 99 % (dentro de `narracion.py`); faster-whisper `small`, el texto
 ## v6.2 (3 de diciembre de 2026, noche): una frase de la cola de s06
 
 Gerson cambió una frase porque «los delitos que, siendo virrey, había dejado pasar sin castigo» le seguía dejando la duda de si eran delitos de Amat: ahora dice «En ella, Ulloa le reclamaba que, siendo virrey, había dejado delitos sin castigar.» (cuarta pasada de cotejo: respaldada, da fe). Se regrabó el tramo 1 con el mismo procedimiento: 5 candidatas (`r0`–`r4`, primera frase en `[serious] [softly]`, contexto: la cita de Quiroz); **r4 elegida**: arranca a 104 Hz (+0,5 st sobre «y perdió», 101 Hz) y termina a 105 Hz (s06 → s07: +2,2 st). r2 arrancaba a 106 Hz pero juntaba «al virrey» con «No era una denuncia». Texto completo en faster-whisper `small`; Scribe 99 %. Nivel: −16,0 LUFS el tramo viejo y −16,1 la cola (mismas `ganancia_frases`). La pausa de 1,2 s después de la orden de Madrid se conserva. **s06: 136,1 s de voz; episodio: 1170,0 s (19:30).** Unos 4100 caracteres más (sin medir el saldo).
+
+## v6.3 (3 de diciembre de 2026, noche): toma nueva de s07
+
+Dos frases nuevas en la ESC 7, aprobadas por Gerson (`guion-v6.md`; fuentes en `fuentes_amat_tupac_2026-12-03.md`): «Amat dejó el cargo en mil setecientos setenta y seis.» al abrir, y «La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.» después de «Fue apresado y ejecutado.» (la quinta pasada de cotejo cambió «Era mayo…» por «La ejecución fue en mayo…», para que no se oiga como fecha de la captura). Toma entera nueva (s07 no tiene cortes), con el final de s06 como `previous_text` y el arranque de s08 como `next_text`.
+
+| Candidata | Arranque · final | Nota |
+|---|---|---|
+| c0 | 113 · 117 Hz | Limpia |
+| **c1 (elegida)** | 113 · 120 Hz | Limpia (whisper `small`: texto completo, «Túpac Amaru Segundo»). Final más cerca del arranque de s08 |
+| c2 | 114 · 124 Hz | Whisper oyó «birrey» |
+
+| | v5 / v6.2 | v6.3 |
+|---|---|---|
+| s07 (voz) | 79,35 s (toma de la v4) | **92,83 s** (+13,5: las dos frases, unos 9 s con sus pausas, y una lectura algo más lenta) |
+| Episodio (constructor) | 1170,0 s | **1183,5 s**; la escaleta da 19:43,9 (con su propia cuenta de colas), bajo el máximo de unos 20 min |
+| s06 → s07 | 104 → 119 Hz (+2,3 st) | 104 → 113 Hz (**+1,4 st**) |
+| s07 → s08 | 121 → 121 Hz (0 st) | 119 → 121 Hz (**+0,3 st**, medido en la toma montada) |
+
+−15,9 LUFS; Scribe 100 %; 4 respiros alargados por el script. El respiro de montaje de s07 (3 s tras «Guamán Poma») sube un puesto en `animatic_construir.py` (`RESP`: de la frase 8 a la 9). Unos 4400 caracteres (3 candidatas; sin medir el saldo). La toma vieja queda en `voz-pruebas/v5/s07.mp3` y en git.

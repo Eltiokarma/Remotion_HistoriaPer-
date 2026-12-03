@@ -616,6 +616,20 @@
    "fuente": "Quiroz p. 84; p. 90"
   },
   {
+   "id": "h-amat-deja-1776",
+   "fecha": "1776",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "marca-fin-amat"
+   ],
+   "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+   "escena": "ESC 7",
+   "tramo": "t5",
+   "fuente": "Quiroz pp. 87, 91 y 109 («El sucesor de Amat, el virrey Manuel Guirior (1776-1780)»); el mes (julio, el 17) solo en De la Puente Brunke, «Manuel de Amat y Junyent», DB~e, RAH",
+   "nota": "v6.3 (aprobado por Gerson el 3 dic. 2026). Cierra la barra de h-amat-1761. El año es [Q]; la voz y el riel dicen solo 1776."
+  },
+  {
    "id": "h-areche-1777",
    "fecha": "1777",
    "hasta": 1780,
@@ -690,7 +704,21 @@
    "escena": "ESC 7",
    "tramo": "t5",
    "fuente": "Quiroz pp. 112-113",
-   "nota": "Sin año de la ejecución: el libro no lo da."
+   "nota": "Sin año de la ejecución: el libro no lo da. (v6.3: la fecha de la ejecución va ahora en h-ejecucion-1781.)"
+  },
+  {
+   "id": "h-ejecucion-1781",
+   "fecha": "1781-05",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "silueta-tupac-amaru"
+   ],
+   "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+   "escena": "ESC 7",
+   "tramo": "t5",
+   "fuente": "[EXT] Laviana Cuetos, «José Gabriel Condorcanqui», DB~e, RAH (Plaza Mayor del Cuzco, 18 de mayo de 1781); Walker, «Reflections of Tupac Amaru», BRLAS, otoño de 2014, p. 57; Markham (1892), p. 206. Quiroz, p. 113, solo dice «apresado y ejecutado»",
+   "nota": "v6.3 (aprobado por Gerson el 3 dic. 2026). No está en Quiroz: se declara en pantalla (lo hace el motor). De julio de 1776 a mayo de 1781: casi 5 años [INF]."
   },
   {
    "id": "h-intendencias-1784",

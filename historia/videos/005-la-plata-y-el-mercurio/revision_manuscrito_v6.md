@@ -215,3 +215,16 @@ Frase: «En ella, Ulloa le reclamaba que, siendo virrey, había dejado delitos s
 **Veredicto: RESPALDADA.** **Doy fe.**
 
 Aplicada sin cambios y grabada (`tomas_v6.md`, v6.2).
+
+## Quinta pasada: dos frases de la ESC 7 (v6.3, 3 de diciembre de 2026)
+
+Pasada independiente. Fuentes: Quiroz (2013), pp. 87, 91, 109 y 113 (cotejadas en `Texto_extraido_por_pagina.txt`), y `fuentes_amat_tupac_2026-12-03.md`. La cita de Walker se abrió en el PDF de Berkeley y se confirmó en la p. 57.
+
+| # | Frase | Respaldo | Comentario | Veredicto |
+|---|---|---|---|---|
+| 1 | «Amat dejó el cargo en mil setecientos setenta y seis.» + «Pero la Corona igual quiso reformar.» | Q, p. 87: «Manuel Amat y Junyent (1761-1776)»; p. 91 (pie de la fig. 2); p. 109: «El sucesor de Amat, el virrey Manuel Guirior (1776-1780)» | No dice de más: solo el año, que es de Quiroz. Al oído, el «pero… igual» ya no se apoya en el final de la ESC 6, sino en la salida de Amat, y puede sonar a «Amat se fue, y aun así hubo que reformar», como si su salida hubiera podido bastar. El libro no lo dice, pero tampoco lo contradice: la reforma de Gálvez venía de Madrid (pp. 109-110), con Amat o sin él. Se entiende y no engaña. Opcional, si en la toma suena a dos arranques: «Para entonces, la Corona ya quería reformar.» (p. 109: «En Madrid ganaba fuerza la idea…»; p. 110: la campaña de Gálvez empieza en 1776). | LECTURA NUESTRA (aceptable) |
+| 2 | «Fue apresado y ejecutado. Era mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.» | Q, p. 113: «Luego que Condorcanqui fuera apresado y ejecutado» (sin fecha). [EXT] Laviana Cuetos, RAH: «La sentencia se ejecutó en la Plaza Mayor del Cuzco el viernes 18 de mayo de 1781»; Walker (2014), p. 57: «On May 18, 1781, they were dragged […] to Cuzco's main plaza» (confirmado en el PDF) | El dato es correcto y no dice de más. El problema es el oído: «Era mayo…» cuelga de «apresado y ejecutado», que se oye como un solo hecho, y puede entenderse que la captura también fue en mayo y en el Cuzco. No lo fue: fue el 6 de abril, en Tinta o Langui (RAH; Brown). «En la plaza» ayuda, pero no basta. | CORREGIR → «Fue apresado y ejecutado. [PAUSA 0,8s] La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco. [PAUSA 2s]» (4 y 13 palabras; conserva la frase seca de Quiroz) |
+
+**Doy fe** de la frase 1 tal como está. **No doy fe** de la frase 2 tal como está; **con la corrección, doy fe.**
+
+Aplicada: la frase 2 quedó «La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.» La frase 1 no cambia (la alternativa opcional queda para Gerson si la toma suena a dos arranques).
