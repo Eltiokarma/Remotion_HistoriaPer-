@@ -1,0 +1,1737 @@
+{
+ "a-playa-quieta": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/playa-noche.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "id": "fondo",
+    "sombra": false,
+    "entra": "corte",
+    "z": -0.25,
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 1.0,
+      "dura": 0.01
+     }
+    ]
+   },
+   {
+    "tipo": "texto",
+    "texto": "A · QUIETA (REFERENCIA DE COSTO)",
+    "x": 960,
+    "y": 980,
+    "w": 1700,
+    "size": 30,
+    "color": "papel",
+    "fuente": "mono",
+    "respaldo": true,
+    "fija": true,
+    "en": 0.3
+   }
+  ],
+  "camara": [
+   {
+    "en": 0.2,
+    "dura": 4.6,
+    "x": 975,
+    "y": 545,
+    "escala": 1.04,
+    "peso": "natural"
+   }
+  ]
+ },
+ "b-playa-ondula": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/playa-noche.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "id": "fondo",
+    "sombra": false,
+    "entra": "corte",
+    "z": -0.25,
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 1.0,
+      "dura": 0.01
+     }
+    ]
+   },
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/playa-noche.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "entra": "corte",
+    "sombra": false,
+    "z": -0.25,
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 1.0,
+      "dura": 0.01
+     }
+    ],
+    "mascara": {
+     "y0": 56.0,
+     "y1": 88.0,
+     "suave": 3
+    },
+    "ondula": {
+     "amp": 5,
+     "bandas": 14,
+     "vel": 0.22,
+     "fase": 1.7
+    }
+   },
+   {
+    "tipo": "nubes",
+    "x": 960,
+    "y": 257,
+    "w": 2640,
+    "h": 566,
+    "n": 7,
+    "vel": 9,
+    "semilla": 3,
+    "opacidad": 0.2,
+    "z": -0.25,
+    "en": 0,
+    "entra": "corte"
+   },
+   {
+    "tipo": "reflejo",
+    "x": 934,
+    "y": 778,
+    "w": 238,
+    "h": 431,
+    "n": 18,
+    "semilla": 6,
+    "opacidad": 0.75,
+    "z": -0.25,
+    "en": 0,
+    "entra": "corte"
+   },
+   {
+    "tipo": "texto",
+    "texto": "B · NUBES + MAR POR FRANJAS + REFLEJO DE LUNA",
+    "x": 960,
+    "y": 980,
+    "w": 1700,
+    "size": 30,
+    "color": "papel",
+    "fuente": "mono",
+    "respaldo": true,
+    "fija": true,
+    "en": 0.3
+   }
+  ],
+  "camara": [
+   {
+    "en": 0.2,
+    "dura": 4.6,
+    "x": 975,
+    "y": 545,
+    "escala": 1.04,
+    "peso": "natural"
+   }
+  ]
+ },
+ "c-playa-filtro": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/playa-noche.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "id": "fondo",
+    "sombra": false,
+    "entra": "corte",
+    "z": -0.25,
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 1.0,
+      "dura": 0.01
+     }
+    ],
+    "agua": [
+     {
+      "y0": 634,
+      "y1": 997,
+      "vx": 16,
+      "fuerza": 9,
+      "frec": [
+       0.006,
+       0.05
+      ],
+      "suave": 18,
+      "en": 0
+     }
+    ]
+   },
+   {
+    "tipo": "nubes",
+    "x": 960,
+    "y": 257,
+    "w": 2640,
+    "h": 566,
+    "n": 7,
+    "vel": 9,
+    "semilla": 3,
+    "opacidad": 0.2,
+    "z": -0.25,
+    "en": 0,
+    "entra": "corte"
+   },
+   {
+    "tipo": "reflejo",
+    "x": 934,
+    "y": 778,
+    "w": 238,
+    "h": 431,
+    "n": 18,
+    "semilla": 6,
+    "opacidad": 0.75,
+    "z": -0.25,
+    "en": 0,
+    "entra": "corte"
+   },
+   {
+    "tipo": "texto",
+    "texto": "C · NUBES + MAR CON FILTRO DE DESPLAZAMIENTO + REFLEJO",
+    "x": 960,
+    "y": 980,
+    "w": 1700,
+    "size": 30,
+    "color": "papel",
+    "fuente": "mono",
+    "respaldo": true,
+    "fija": true,
+    "en": 0.3
+   }
+  ],
+  "camara": [
+   {
+    "en": 0.2,
+    "dura": 4.6,
+    "x": 975,
+    "y": 545,
+    "escala": 1.04,
+    "peso": "natural"
+   }
+  ]
+ },
+ "d-londres": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/londres-imprenta.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "id": "fondo",
+    "sombra": false,
+    "entra": "corte",
+    "z": -0.25,
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 0.9,
+      "dura": 0.01
+     }
+    ]
+   },
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/londres-imprenta.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "entra": "corte",
+    "sombra": false,
+    "z": -0.25,
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 0.9,
+      "dura": 0.01
+     }
+    ],
+    "mascara": {
+     "y0": 50.0,
+     "y1": 72.0,
+     "suave": 3
+    },
+    "ondula": {
+     "amp": 5,
+     "bandas": 14,
+     "vel": 0.22,
+     "fase": 1.7
+    }
+   },
+   {
+    "tipo": "nubes",
+    "x": 960,
+    "y": 62,
+    "w": 2640,
+    "h": 537,
+    "n": 7,
+    "vel": 14,
+    "semilla": 3,
+    "opacidad": 0.32,
+    "z": -0.25,
+    "en": 0,
+    "entra": "corte"
+   },
+   {
+    "tipo": "texto",
+    "texto": "D · LONDRES: CIELO Y AGUA SOBRE UNA IMAGEN PLANA",
+    "x": 960,
+    "y": 980,
+    "w": 1700,
+    "size": 30,
+    "color": "papel",
+    "fuente": "mono",
+    "respaldo": true,
+    "fija": true,
+    "en": 0.3
+   }
+  ],
+  "camara": [
+   {
+    "en": 0.2,
+    "dura": 4.6,
+    "x": 975,
+    "y": 545,
+    "escala": 1.04,
+    "peso": "natural"
+   }
+  ]
+ },
+ "e-fuego": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/casa-fundicion.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "id": "fondo",
+    "sombra": false,
+    "entra": "corte",
+    "z": -0.25,
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 0.9,
+      "dura": 0.01
+     }
+    ]
+   },
+   {
+    "tipo": "fuego",
+    "x": 445,
+    "y": 495,
+    "w": 860,
+    "h": 731,
+    "en": 0,
+    "entra": "aparece",
+    "dura": 0.8,
+    "z": -0.25,
+    "semilla": 5,
+    "color": "#ffb347",
+    "datos": {
+     "chispas": 7,
+     "fuerza": 1.0
+    }
+   },
+   {
+    "tipo": "texto",
+    "texto": "E · LUZ DE FUEGO QUE VIBRA (AZAR CON SEMILLA)",
+    "x": 960,
+    "y": 980,
+    "w": 1700,
+    "size": 30,
+    "color": "papel",
+    "fuente": "mono",
+    "respaldo": true,
+    "fija": true,
+    "en": 0.3
+   }
+  ],
+  "camara": [
+   {
+    "en": 0.2,
+    "dura": 4.6,
+    "x": 975,
+    "y": 545,
+    "escala": 1.04,
+    "peso": "natural"
+   }
+  ]
+ },
+ "f-fuego-noche": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/refinacion-noche.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "id": "fondo",
+    "sombra": false,
+    "entra": "corte",
+    "z": -0.25,
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 1.0,
+      "dura": 0.01
+     }
+    ]
+   },
+   {
+    "tipo": "nubes",
+    "x": 960,
+    "y": 17,
+    "w": 2640,
+    "h": 448,
+    "n": 7,
+    "vel": 9,
+    "semilla": 3,
+    "opacidad": 0.12,
+    "z": -0.25,
+    "en": 0,
+    "entra": "corte"
+   },
+   {
+    "tipo": "fuego",
+    "x": 551,
+    "y": 824,
+    "w": 1240,
+    "h": 1054,
+    "en": 0,
+    "entra": "aparece",
+    "dura": 0.8,
+    "z": -0.25,
+    "semilla": 5,
+    "color": "#ffb347",
+    "datos": {
+     "chispas": 9,
+     "fuerza": 1.15
+    }
+   },
+   {
+    "tipo": "texto",
+    "texto": "F · HORNO DE NOCHE",
+    "x": 960,
+    "y": 980,
+    "w": 1700,
+    "size": 30,
+    "color": "papel",
+    "fuente": "mono",
+    "respaldo": true,
+    "fija": true,
+    "en": 0.3
+   }
+  ],
+  "camara": [
+   {
+    "en": 0.2,
+    "dura": 4.6,
+    "x": 975,
+    "y": 545,
+    "escala": 1.04,
+    "peso": "natural"
+   }
+  ]
+ },
+ "g-viento": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/pueblo-puna.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "id": "fondo",
+    "sombra": false,
+    "entra": "corte",
+    "z": -0.25,
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 0.9,
+      "dura": 0.01
+     }
+    ]
+   },
+   {
+    "tipo": "nubes",
+    "x": 960,
+    "y": 795,
+    "w": 2640,
+    "h": 623,
+    "n": 4,
+    "vel": 14.4,
+    "semilla": 23,
+    "opacidad": 0.22,
+    "z": -0.25,
+    "en": 0,
+    "entra": "corte",
+    "datos": {
+     "sombra": true
+    }
+   },
+   {
+    "tipo": "nubes",
+    "x": 960,
+    "y": 143,
+    "w": 2640,
+    "h": 340,
+    "n": 7,
+    "vel": 9,
+    "semilla": 3,
+    "opacidad": 0.3,
+    "z": -0.25,
+    "en": 0,
+    "entra": "corte"
+   },
+   {
+    "tipo": "viento",
+    "x": 960,
+    "y": 700,
+    "w": 2300,
+    "h": 560,
+    "n": 42,
+    "vel": 280,
+    "semilla": 8,
+    "opacidad": 0.6,
+    "en": 0.2,
+    "entra": "aparece",
+    "dura": 1.2,
+    "z": 0.2,
+    "datos": {
+     "briznas": 9
+    }
+   },
+   {
+    "tipo": "texto",
+    "texto": "G · VIENTO: POLVO Y BRIZNAS POR RACHAS; SOMBRAS DE NUBE",
+    "x": 960,
+    "y": 980,
+    "w": 1700,
+    "size": 30,
+    "color": "papel",
+    "fuente": "mono",
+    "respaldo": true,
+    "fija": true,
+    "en": 0.3
+   }
+  ],
+  "camara": [
+   {
+    "en": 0.2,
+    "dura": 4.6,
+    "x": 975,
+    "y": 545,
+    "escala": 1.04,
+    "peso": "natural"
+   }
+  ]
+ },
+ "h-caida": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/bocamina-santa-barbara.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "id": "fondo",
+    "sombra": false,
+    "entra": "corte",
+    "z": -0.25,
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 0.9,
+      "dura": 0.01
+     }
+    ]
+   },
+   {
+    "tipo": "caida",
+    "x": 1010,
+    "y": 565,
+    "w": 520,
+    "h": 470,
+    "n": 18,
+    "semilla": 4,
+    "color": "#8a7458",
+    "en": 0,
+    "entra": "aparece",
+    "dura": 0.5,
+    "z": 0.1,
+    "datos": {
+     "hilos": 3,
+     "rachas": [
+      2.6
+     ]
+    }
+   },
+   {
+    "tipo": "caida",
+    "x": 1010,
+    "y": 555,
+    "w": 900,
+    "h": 610,
+    "n": 8,
+    "semilla": 9,
+    "color": "#8a7458",
+    "en": 0,
+    "entra": "aparece",
+    "dura": 0.5,
+    "z": 0.3,
+    "datos": {
+     "hilos": 1,
+     "rachas": []
+    }
+   },
+   {
+    "tipo": "texto",
+    "texto": "H · PIEDRITAS Y TIERRA QUE CAEN; UNA RACHA EN 2,6 s",
+    "x": 960,
+    "y": 980,
+    "w": 1700,
+    "size": 30,
+    "color": "papel",
+    "fuente": "mono",
+    "respaldo": true,
+    "fija": true,
+    "en": 0.3
+   }
+  ],
+  "camara": [
+   {
+    "en": 0.2,
+    "dura": 4.6,
+    "x": 975,
+    "y": 545,
+    "escala": 1.04,
+    "peso": "natural"
+   }
+  ]
+ },
+ "i-muro": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "velo",
+    "color": "#231a12",
+    "opacidad": 1
+   },
+   {
+    "tipo": "muro",
+    "src": "compartido/imagenes/expediente/recortes/barra-plata.png",
+    "x": 960,
+    "y": 1010,
+    "w": 1500,
+    "en": 0.4,
+    "dura": 3.6,
+    "entra": "corte",
+    "sombra": false,
+    "z": 0.2,
+    "datos": {
+     "cols": 14,
+     "filas": 10,
+     "aleja": 2.6,
+     "aspecto": 1.672
+    }
+   },
+   {
+    "tipo": "texto",
+    "texto": "I · «CERCA DE CIEN MILLONES»: EL MURO NO DEJA DE CRECER",
+    "x": 960,
+    "y": 90,
+    "w": 1700,
+    "size": 30,
+    "color": "papel",
+    "fuente": "mono",
+    "respaldo": true,
+    "fija": true,
+    "en": 0.3
+   }
+  ],
+  "camara": []
+ },
+ "j-monedas": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/pueblo-puna.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "id": "fondo",
+    "sombra": false,
+    "entra": "corte",
+    "z": -0.25,
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 0.9,
+      "dura": 0.01
+     }
+    ]
+   },
+   {
+    "tipo": "nubes",
+    "x": 960,
+    "y": 143,
+    "w": 2640,
+    "h": 340,
+    "n": 7,
+    "vel": 9,
+    "semilla": 3,
+    "opacidad": 0.3,
+    "z": -0.25,
+    "en": 0,
+    "entra": "corte"
+   },
+   {
+    "tipo": "imagen",
+    "src": "compartido/imagenes/expediente/escenarios/reparto/mula-telas.png",
+    "x": 620,
+    "y": 700,
+    "w": 560,
+    "piso": true,
+    "en": 0
+   },
+   {
+    "tipo": "monedas",
+    "x": 960,
+    "y": 540,
+    "w": 1920,
+    "h": 1080,
+    "en": 0.6,
+    "dura": 3.0,
+    "n": 80,
+    "size": 34,
+    "semilla": 12,
+    "entra": "corte",
+    "z": 0.3,
+    "datos": {
+     "de": [
+      1560,
+      420
+     ],
+     "a": [
+      1280,
+      880
+     ],
+     "abre": 70,
+     "plata": false,
+     "vuelo": 0.75
+    }
+   },
+   {
+    "tipo": "texto",
+    "texto": "J · MUCHAS MONEDITAS POR UNA MULA",
+    "x": 960,
+    "y": 90,
+    "w": 1700,
+    "size": 30,
+    "color": "papel",
+    "fuente": "mono",
+    "respaldo": true,
+    "fija": true,
+    "en": 0.3
+   }
+  ],
+  "camara": [
+   {
+    "en": 0.2,
+    "dura": 4.6,
+    "x": 975,
+    "y": 545,
+    "escala": 1.04,
+    "peso": "natural"
+   }
+  ]
+ },
+ "k-equis": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "velo",
+    "color": "#3b2c1c",
+    "opacidad": 1
+   },
+   {
+    "tipo": "imagen",
+    "src": "compartido/imagenes/expediente/escenarios/reparto/mula-telas.png",
+    "x": 560,
+    "y": 560,
+    "w": 420,
+    "piso": true,
+    "en": 0,
+    "apaga": [
+     {
+      "en": 1.2,
+      "nivel": 0.15,
+      "dura": 0.6
+     },
+     {
+      "en": 3.6,
+      "nivel": 1,
+      "dura": 0.8
+     }
+    ]
+   },
+   {
+    "tipo": "equis",
+    "x": 560,
+    "y": 560,
+    "w": 420,
+    "h": 330,
+    "en": 1.2,
+    "entra": "corte",
+    "z": 0.3,
+    "semilla": 17,
+    "datos": {
+     "quita": 3.4
+    }
+   },
+   {
+    "tipo": "imagen",
+    "src": "compartido/imagenes/expediente/recortes/frasco-azogue.png",
+    "x": 1060,
+    "y": 540,
+    "w": 180,
+    "en": 0.5,
+    "entra": "crece",
+    "dura": 0.45,
+    "peso": "pesado",
+    "z": 0.3,
+    "piso": true,
+    "etiqueta": {
+     "texto": "MERCURIO",
+     "en": 0.65,
+     "lado": "abajo",
+     "size": 30,
+     "estilo": "nota"
+    }
+   },
+   {
+    "tipo": "imagen",
+    "src": "compartido/imagenes/expediente/recortes/moneda-plata.png",
+    "x": 1330,
+    "y": 540,
+    "w": 180,
+    "en": 1.3,
+    "entra": "crece",
+    "dura": 0.45,
+    "peso": "pesado",
+    "z": 0.3,
+    "piso": true,
+    "etiqueta": {
+     "texto": "PLATA",
+     "en": 1.45,
+     "lado": "abajo",
+     "size": 30,
+     "estilo": "nota"
+    }
+   },
+   {
+    "tipo": "texto",
+    "texto": "+",
+    "x": 1195,
+    "y": 540,
+    "w": 120,
+    "size": 105.6,
+    "color": "#f3d58a",
+    "fuente": "titulo",
+    "en": 1.2,
+    "entra": "crece",
+    "dura": 0.3,
+    "peso": "tenso",
+    "z": 0.3
+   },
+   {
+    "tipo": "imagen",
+    "src": "compartido/imagenes/expediente/recortes/plata-pina-cono.png",
+    "x": 1600,
+    "y": 540,
+    "w": 207,
+    "en": 2.3,
+    "entra": "crece",
+    "dura": 0.45,
+    "peso": "pesado",
+    "z": 0.3,
+    "piso": true,
+    "etiqueta": {
+     "texto": "AMALGAMA",
+     "en": 2.45,
+     "lado": "abajo",
+     "size": 30,
+     "estilo": "nota"
+    }
+   },
+   {
+    "tipo": "texto",
+    "texto": "=",
+    "x": 1465,
+    "y": 540,
+    "w": 120,
+    "size": 105.6,
+    "color": "#f3d58a",
+    "fuente": "titulo",
+    "en": 2.2,
+    "entra": "crece",
+    "dura": 0.3,
+    "peso": "tenso",
+    "z": 0.3
+   },
+   {
+    "tipo": "texto",
+    "texto": "K · X DE RECORTE (COLOR → GRIS → COLOR) · SUMA GRÁFICA",
+    "x": 960,
+    "y": 960,
+    "w": 1700,
+    "size": 30,
+    "color": "papel",
+    "fuente": "mono",
+    "respaldo": true,
+    "fija": true,
+    "en": 0.3
+   }
+  ],
+  "camara": []
+ },
+ "l-panoramica": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/bocamina-santa-barbara.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "entra": "corte",
+    "sombra": false,
+    "mueve": [],
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 0.92,
+      "dura": 0.01
+     }
+    ],
+    "id": "fondo",
+    "mascara": {
+     "x0": 0,
+     "x1": 85.6,
+     "y0": -10,
+     "y1": 110,
+     "suave": 14.4
+    }
+   },
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/villa-huancavelica.jpg",
+    "x": 3220,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "entra": "corte",
+    "sombra": false,
+    "mueve": [],
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 0.92,
+      "dura": 0.01
+     }
+    ],
+    "mascara": {
+     "x0": 14.4,
+     "x1": 85.6,
+     "y0": -10,
+     "y1": 110,
+     "suave": 14.4
+    }
+   },
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/almacen-azogue.jpg",
+    "x": 5480,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "entra": "corte",
+    "sombra": false,
+    "mueve": [],
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 0.92,
+      "dura": 0.01
+     }
+    ],
+    "mascara": {
+     "x0": 14.4,
+     "x1": 100,
+     "y0": -10,
+     "y1": 110,
+     "suave": 14.4
+    }
+   },
+   {
+    "tipo": "texto",
+    "texto": "LA MINA DEL REY",
+    "x": 960,
+    "y": 170,
+    "w": 1500,
+    "en": 0.3,
+    "sale": 2.3,
+    "size": 44,
+    "color": "papel",
+    "fuente": "imprenta",
+    "respaldo": true,
+    "fija": true
+   },
+   {
+    "tipo": "texto",
+    "texto": "EL ALMACÉN REAL DE AZOGUE",
+    "x": 960,
+    "y": 170,
+    "w": 1500,
+    "en": 3.9,
+    "size": 44,
+    "color": "papel",
+    "fuente": "imprenta",
+    "respaldo": true,
+    "fija": true
+   }
+  ],
+  "camara": [
+   {
+    "en": 0.3,
+    "dura": 4.2,
+    "x": 5480,
+    "y": 540,
+    "escala": 1.0,
+    "peso": "solemne"
+   }
+  ]
+ },
+ "m-mascotas": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "velo",
+    "color": "#3b2c1c",
+    "opacidad": 1
+   },
+   {
+    "tipo": "animal",
+    "x": 960,
+    "y": 540,
+    "en": 0.3,
+    "entra": "corte",
+    "fija": false,
+    "datos": {
+     "especie": "cuervo",
+     "alto": 230,
+     "z": 60,
+     "detras": false,
+     "claves": [
+      {
+       "en": 0.3,
+       "x": 1800,
+       "y": 250,
+       "pose": "vuela",
+       "opacidad": 0
+      },
+      {
+       "en": 0.32,
+       "dura": 1.5,
+       "x": 700,
+       "y": 760,
+       "pose": "vuela",
+       "opacidad": 1
+      },
+      {
+       "en": 1.85,
+       "x": 700,
+       "y": 760,
+       "pose": "ladeado"
+      },
+      {
+       "en": 2.6,
+       "x": 700,
+       "y": 760,
+       "pose": "ladeado"
+      },
+      {
+       "en": 3.4,
+       "dura": 1.4,
+       "x": -150,
+       "y": 300,
+       "pose": "vuela"
+      },
+      {
+       "en": 4.24,
+       "dura": 0.5599999999999999,
+       "x": -150,
+       "y": 300,
+       "pose": "vuela",
+       "opacidad": 0
+      }
+     ],
+     "ciclos": {
+      "vuela": {
+       "cuadros": [
+        "ciclos/vuelo-der-1",
+        "ciclos/vuelo-der-2",
+        "ciclos/vuelo-der-3",
+        "ciclos/vuelo-der-4",
+        "ciclos/vuelo-der-5",
+        "ciclos/vuelo-der-6",
+        "ciclos/vuelo-der-7",
+        "ciclos/vuelo-der-8"
+       ],
+       "cps": 12
+      },
+      "aterriza": {
+       "cuadros": [
+        "ciclos/aterriza-der-1",
+        "ciclos/aterriza-der-2",
+        "ciclos/aterriza-der-3",
+        "ciclos/aterriza-der-4"
+       ],
+       "cps": 1
+      },
+      "camina": {
+       "cuadros": [
+        "ciclos/camina-der-1",
+        "ciclos/camina-der-2",
+        "ciclos/camina-der-3",
+        "ciclos/camina-der-4",
+        "ciclos/camina-der-5",
+        "ciclos/camina-der-6"
+       ],
+       "cps": 8
+      },
+      "espia": {
+       "cuadros": [
+        "ciclos/espia-1",
+        "ciclos/espia-2",
+        "ciclos/espia-3",
+        "ciclos/espia-4"
+       ],
+       "cps": 1.6,
+       "vaiven": true
+      },
+      "espaldas": {
+       "cuadros": [
+        "ciclos/espaldas-1",
+        "ciclos/espaldas-2",
+        "ciclos/espaldas-3",
+        "ciclos/espaldas-4"
+       ],
+       "cps": 6
+      }
+     },
+     "medidas": {
+      "ciclos/vuelo-der-1": 0.9,
+      "ciclos/vuelo-der-2": 0.9,
+      "ciclos/vuelo-der-3": 0.9,
+      "ciclos/vuelo-der-4": 0.9,
+      "ciclos/vuelo-der-5": 0.9,
+      "ciclos/vuelo-der-6": 0.9,
+      "ciclos/vuelo-der-7": 0.9,
+      "ciclos/vuelo-der-8": 0.9,
+      "ciclos/aterriza-der-1": 0.95,
+      "ciclos/aterriza-der-2": 0.95,
+      "ciclos/aterriza-der-3": 0.95,
+      "ciclos/aterriza-der-4": 0.95,
+      "ciclos/camina-der-1": 0.85,
+      "ciclos/camina-der-2": 0.85,
+      "ciclos/camina-der-3": 0.85,
+      "ciclos/camina-der-4": 0.85,
+      "ciclos/camina-der-5": 0.85,
+      "ciclos/camina-der-6": 0.85,
+      "ciclos/espia-1": 1.0,
+      "ciclos/espia-2": 1.0,
+      "ciclos/espia-3": 1.0,
+      "ciclos/espia-4": 1.0,
+      "ciclos/espaldas-1": 0.85,
+      "ciclos/espaldas-2": 0.85,
+      "ciclos/espaldas-3": 0.85,
+      "ciclos/espaldas-4": 0.85
+     }
+    }
+   },
+   {
+    "tipo": "animal",
+    "x": 960,
+    "y": 540,
+    "en": 0.2,
+    "entra": "corte",
+    "fija": false,
+    "datos": {
+     "especie": "gato",
+     "alto": 330,
+     "z": 60,
+     "detras": false,
+     "claves": [
+      {
+       "en": 0.2,
+       "x": 2050,
+       "y": 1000,
+       "pose": "maleta"
+      },
+      {
+       "en": 0.25,
+       "dura": 4.6,
+       "x": 900,
+       "y": 1000,
+       "pose": "maleta"
+      }
+     ],
+     "ciclos": {
+      "camina": {
+       "cuadros": [
+        "ciclos/camina-der-1",
+        "ciclos/camina-der-2",
+        "ciclos/camina-der-3",
+        "ciclos/camina-der-4",
+        "ciclos/camina-der-5",
+        "ciclos/camina-der-6",
+        "ciclos/camina-der-7",
+        "ciclos/camina-der-8"
+       ],
+       "cps": 9
+      },
+      "asoma": {
+       "cuadros": [
+        "ciclos/asoma-der-1",
+        "ciclos/asoma-der-2",
+        "ciclos/asoma-der-3",
+        "ciclos/asoma-der-4"
+       ],
+       "cps": 3.2
+      },
+      "sentado": {
+       "cuadros": [
+        "ciclos/sentado-1",
+        "ciclos/sentado-2",
+        "ciclos/sentado-3",
+        "ciclos/sentado-4"
+       ],
+       "cps": 1.1,
+       "vaiven": true
+      },
+      "espaldas": {
+       "cuadros": [
+        "ciclos/espaldas-1",
+        "ciclos/espaldas-2",
+        "ciclos/espaldas-3",
+        "ciclos/espaldas-4"
+       ],
+       "cps": 6
+      }
+     },
+     "medidas": {
+      "ciclos/camina-der-1": 1.03,
+      "ciclos/camina-der-2": 1.03,
+      "ciclos/camina-der-3": 1.03,
+      "ciclos/camina-der-4": 1.03,
+      "ciclos/camina-der-5": 1.03,
+      "ciclos/camina-der-6": 1.03,
+      "ciclos/camina-der-7": 1.03,
+      "ciclos/camina-der-8": 1.03,
+      "ciclos/asoma-der-1": 1.0,
+      "ciclos/asoma-der-2": 1.0,
+      "ciclos/asoma-der-3": 1.0,
+      "ciclos/asoma-der-4": 1.0,
+      "ciclos/sentado-1": 0.76,
+      "ciclos/sentado-2": 0.76,
+      "ciclos/sentado-3": 0.76,
+      "ciclos/sentado-4": 0.76,
+      "ciclos/espaldas-1": 1.03,
+      "ciclos/espaldas-2": 1.03,
+      "ciclos/espaldas-3": 1.03,
+      "ciclos/espaldas-4": 1.03
+     }
+    }
+   },
+   {
+    "tipo": "texto",
+    "texto": "M · CICLOS: VUELO CON DIRECCIÓN, ATERRIZAJE, SALIDA; CAMINAR",
+    "x": 960,
+    "y": 90,
+    "w": 1700,
+    "size": 30,
+    "color": "papel",
+    "fuente": "mono",
+    "respaldo": true,
+    "fija": true,
+    "en": 0.3
+   }
+  ],
+  "camara": []
+ },
+ "n-mapa": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/villa-huancavelica.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2040,
+    "id": "fondo",
+    "sombra": false
+   },
+   {
+    "tipo": "velo",
+    "color": "#d9cfb4",
+    "x": 960,
+    "y": 540,
+    "en": 0,
+    "entra": "corte",
+    "sale": 3.7,
+    "fija": true,
+    "opacidad": 1
+   },
+   {
+    "tipo": "mapa",
+    "x": 1202.0,
+    "y": 411.6,
+    "w": 2400,
+    "h": 1797.1,
+    "en": 0,
+    "entra": "corte",
+    "sale": 3.7,
+    "sombra": false,
+    "datos": {
+     "encuadre": [
+      -92.0,
+      -25.0,
+      -53.0,
+      4.25
+     ],
+     "lugares": [
+      {
+       "nombre": "LIMA",
+       "lon": -77.04,
+       "lat": -12.05,
+       "en": 0.5,
+       "lado": "izq",
+       "sub": "CAPITAL DEL VIRREINATO"
+      },
+      {
+       "nombre": "CUZCO",
+       "lon": -71.97,
+       "lat": -13.52,
+       "en": 0.8
+      },
+      {
+       "nombre": "POTOSÍ",
+       "lon": -65.75,
+       "lat": -19.58,
+       "en": 1.0,
+       "sub": "LA PLATA"
+      },
+      {
+       "nombre": "HUANCAVELICA",
+       "lon": -74.97,
+       "lat": -12.79,
+       "en": 1.4,
+       "principal": true,
+       "lado": "abajo",
+       "sub": "LA MINA DE MERCURIO"
+      }
+     ],
+     "apaga": 2.5
+    },
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/mapas/mapa-virreinato-peru.jpg"
+   },
+   {
+    "tipo": "texto",
+    "texto": "VIRREINATO DEL PERÚ · 1758",
+    "x": 400,
+    "y": 150,
+    "w": 640,
+    "size": 40,
+    "color": "papel",
+    "fuente": "imprenta",
+    "respaldo": true,
+    "en": 0.3,
+    "sale": 2.4,
+    "fija": true
+   },
+   {
+    "tipo": "imagen",
+    "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
+    "x": 1240,
+    "y": 410,
+    "w": 170,
+    "en": 1.9,
+    "entra": "cae",
+    "dura": 0.5,
+    "z": 0,
+    "sale": 2.95,
+    "etiqueta": {
+     "texto": [
+      "ANTONIO DE ULLOA",
+      "GOBERNADOR"
+     ],
+     "en": 2.3,
+     "lado": "der",
+     "size": 28,
+     "hasta": 2.8
+    }
+   }
+  ],
+  "camara": [
+   {
+    "en": 2.6,
+    "dura": 2.0,
+    "x": 1050,
+    "y": 560,
+    "escala": 14,
+    "peso": "solemne",
+    "log": true
+   }
+  ]
+ },
+ "o-cierre": {
+  "fondo": "#1c1b19",
+  "capas": [
+   {
+    "tipo": "imagen",
+    "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/playa-noche.jpg",
+    "x": 960,
+    "y": 540,
+    "w": 2640,
+    "en": 0,
+    "id": "fondo",
+    "sombra": false,
+    "entra": "corte",
+    "z": -0.25,
+    "apaga": [
+     {
+      "en": 0,
+      "nivel": 1.0,
+      "dura": 0.01
+     }
+    ]
+   },
+   {
+    "tipo": "velo",
+    "color": "#0b0a09",
+    "x": 960,
+    "y": 540,
+    "en": 0.3,
+    "entra": "aparece",
+    "dura": 0.8,
+    "peso": "solemne",
+    "fija": true,
+    "opacidad": 1
+   },
+   {
+    "tipo": "texto",
+    "texto": "PRÓXIMO EPISODIO",
+    "x": 960,
+    "y": 400,
+    "w": 1700,
+    "size": 46,
+    "color": "ocre",
+    "fuente": "mono",
+    "en": 1.7,
+    "entra": "aparece",
+    "dura": 0.8,
+    "fija": true
+   },
+   {
+    "tipo": "texto",
+    "texto": "SAQUEO PATRIOTA",
+    "x": 960,
+    "y": 520,
+    "w": 1800,
+    "size": 150,
+    "color": "papel",
+    "fuente": "titulo",
+    "en": 2.2,
+    "entra": "crece",
+    "dura": 0.9,
+    "peso": "solemne",
+    "fija": true
+   },
+   {
+    "tipo": "texto",
+    "texto": "LONDRES, 1822 · ¿QUIÉN PAGÓ LA GUERRA DE LA INDEPENDENCIA?",
+    "x": 960,
+    "y": 660,
+    "w": 1700,
+    "size": 34,
+    "color": "papel",
+    "fuente": "imprenta",
+    "en": 3.3,
+    "entra": "aparece",
+    "dura": 0.8,
+    "fija": true,
+    "opacidad": 0.85
+   },
+   {
+    "tipo": "animal",
+    "x": 960,
+    "y": 540,
+    "en": 0.6,
+    "entra": "corte",
+    "fija": true,
+    "datos": {
+     "especie": "gato",
+     "alto": 250,
+     "z": 60,
+     "detras": false,
+     "claves": [
+      {
+       "en": 0.6,
+       "x": -200,
+       "y": 960,
+       "pose": "maleta"
+      },
+      {
+       "en": 0.65,
+       "dura": 4.6,
+       "x": 2150,
+       "y": 960,
+       "pose": "maleta"
+      }
+     ],
+     "ciclos": {
+      "camina": {
+       "cuadros": [
+        "ciclos/camina-der-1",
+        "ciclos/camina-der-2",
+        "ciclos/camina-der-3",
+        "ciclos/camina-der-4",
+        "ciclos/camina-der-5",
+        "ciclos/camina-der-6",
+        "ciclos/camina-der-7",
+        "ciclos/camina-der-8"
+       ],
+       "cps": 9
+      },
+      "asoma": {
+       "cuadros": [
+        "ciclos/asoma-der-1",
+        "ciclos/asoma-der-2",
+        "ciclos/asoma-der-3",
+        "ciclos/asoma-der-4"
+       ],
+       "cps": 3.2
+      },
+      "sentado": {
+       "cuadros": [
+        "ciclos/sentado-1",
+        "ciclos/sentado-2",
+        "ciclos/sentado-3",
+        "ciclos/sentado-4"
+       ],
+       "cps": 1.1,
+       "vaiven": true
+      },
+      "espaldas": {
+       "cuadros": [
+        "ciclos/espaldas-1",
+        "ciclos/espaldas-2",
+        "ciclos/espaldas-3",
+        "ciclos/espaldas-4"
+       ],
+       "cps": 6
+      }
+     },
+     "medidas": {
+      "ciclos/camina-der-1": 1.03,
+      "ciclos/camina-der-2": 1.03,
+      "ciclos/camina-der-3": 1.03,
+      "ciclos/camina-der-4": 1.03,
+      "ciclos/camina-der-5": 1.03,
+      "ciclos/camina-der-6": 1.03,
+      "ciclos/camina-der-7": 1.03,
+      "ciclos/camina-der-8": 1.03,
+      "ciclos/asoma-der-1": 1.0,
+      "ciclos/asoma-der-2": 1.0,
+      "ciclos/asoma-der-3": 1.0,
+      "ciclos/asoma-der-4": 1.0,
+      "ciclos/sentado-1": 0.76,
+      "ciclos/sentado-2": 0.76,
+      "ciclos/sentado-3": 0.76,
+      "ciclos/sentado-4": 0.76,
+      "ciclos/espaldas-1": 1.03,
+      "ciclos/espaldas-2": 1.03,
+      "ciclos/espaldas-3": 1.03,
+      "ciclos/espaldas-4": 1.03
+     }
+    }
+   },
+   {
+    "tipo": "animal",
+    "x": 960,
+    "y": 540,
+    "en": 0.9,
+    "entra": "corte",
+    "fija": true,
+    "datos": {
+     "especie": "cuervo",
+     "alto": 150,
+     "z": 60,
+     "detras": false,
+     "claves": [
+      {
+       "en": 0.9,
+       "x": -260,
+       "y": 700,
+       "pose": "vuela-cono"
+      },
+      {
+       "en": 0.95,
+       "dura": 4.2,
+       "x": 2200,
+       "y": 640,
+       "pose": "vuela-cono"
+      }
+     ],
+     "ciclos": {
+      "vuela": {
+       "cuadros": [
+        "ciclos/vuelo-der-1",
+        "ciclos/vuelo-der-2",
+        "ciclos/vuelo-der-3",
+        "ciclos/vuelo-der-4",
+        "ciclos/vuelo-der-5",
+        "ciclos/vuelo-der-6",
+        "ciclos/vuelo-der-7",
+        "ciclos/vuelo-der-8"
+       ],
+       "cps": 12
+      },
+      "aterriza": {
+       "cuadros": [
+        "ciclos/aterriza-der-1",
+        "ciclos/aterriza-der-2",
+        "ciclos/aterriza-der-3",
+        "ciclos/aterriza-der-4"
+       ],
+       "cps": 1
+      },
+      "camina": {
+       "cuadros": [
+        "ciclos/camina-der-1",
+        "ciclos/camina-der-2",
+        "ciclos/camina-der-3",
+        "ciclos/camina-der-4",
+        "ciclos/camina-der-5",
+        "ciclos/camina-der-6"
+       ],
+       "cps": 8
+      },
+      "espia": {
+       "cuadros": [
+        "ciclos/espia-1",
+        "ciclos/espia-2",
+        "ciclos/espia-3",
+        "ciclos/espia-4"
+       ],
+       "cps": 1.6,
+       "vaiven": true
+      },
+      "espaldas": {
+       "cuadros": [
+        "ciclos/espaldas-1",
+        "ciclos/espaldas-2",
+        "ciclos/espaldas-3",
+        "ciclos/espaldas-4"
+       ],
+       "cps": 6
+      }
+     },
+     "medidas": {
+      "ciclos/vuelo-der-1": 0.9,
+      "ciclos/vuelo-der-2": 0.9,
+      "ciclos/vuelo-der-3": 0.9,
+      "ciclos/vuelo-der-4": 0.9,
+      "ciclos/vuelo-der-5": 0.9,
+      "ciclos/vuelo-der-6": 0.9,
+      "ciclos/vuelo-der-7": 0.9,
+      "ciclos/vuelo-der-8": 0.9,
+      "ciclos/aterriza-der-1": 0.95,
+      "ciclos/aterriza-der-2": 0.95,
+      "ciclos/aterriza-der-3": 0.95,
+      "ciclos/aterriza-der-4": 0.95,
+      "ciclos/camina-der-1": 0.85,
+      "ciclos/camina-der-2": 0.85,
+      "ciclos/camina-der-3": 0.85,
+      "ciclos/camina-der-4": 0.85,
+      "ciclos/camina-der-5": 0.85,
+      "ciclos/camina-der-6": 0.85,
+      "ciclos/espia-1": 1.0,
+      "ciclos/espia-2": 1.0,
+      "ciclos/espia-3": 1.0,
+      "ciclos/espia-4": 1.0,
+      "ciclos/espaldas-1": 0.85,
+      "ciclos/espaldas-2": 0.85,
+      "ciclos/espaldas-3": 0.85,
+      "ciclos/espaldas-4": 0.85
+     }
+    }
+   }
+  ],
+  "camara": [
+   {
+    "en": 0.2,
+    "dura": 4.6,
+    "x": 975,
+    "y": 545,
+    "escala": 1.04,
+    "peso": "natural"
+   }
+  ]
+ }
+}

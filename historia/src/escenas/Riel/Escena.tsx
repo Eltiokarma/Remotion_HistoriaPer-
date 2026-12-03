@@ -7,13 +7,14 @@ import { BANDOS, MarcoBando } from '../../components/expediente/Bandos';
 import { camara3D, Capa, enVista, LuzTablero, Mundo3D, vaYVuelve, vistaDe, type Camara } from '../../components/expediente/Camara3D';
 import { Hilo, Pieza, TINTA } from '../../components/expediente/Corcho';
 import { CorchoSinFin } from '../../components/expediente/CorchoSinFin';
-import { Cuervo, POSES_CUERVO, type PoseCuervo } from '../../components/expediente/Cuervo';
+import { DibujoMascota, estadoMascota } from '../../components/expediente/Mascota';
+import { Equis } from '../../components/expediente/Vivo';
 import { Flecha } from '../../components/expediente/Flecha';
 import { encendido, enFoco } from '../../components/expediente/Foco';
 import { FotoExpediente } from '../../components/expediente/Foto';
 import { anoDe, anoDeX, RielCuadro, RielMundo, type EstadoHito } from '../../components/expediente/Linea';
 import { Exageracion, Recorte } from '../../components/expediente/Recorte';
-import { Sorpresa } from '../../components/expediente/Sorpresa';
+import { PrimerPlano, Sorpresa } from '../../components/expediente/Sorpresa';
 import { sombraCaja, sombraSilueta } from '../../components/expediente/sombras';
 import { CarpetaQueCruza, CruzaYTapa } from '../../components/expediente/Transiciones';
 import { FueraDeMarco, salida, Utileria } from '../../components/expediente/Utileria';
@@ -80,7 +81,12 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
   }
   if (p.tipo === 'recorte') {
     if (!p.src) return null;
-    return <div style={{ opacity: op }}><Recorte id={p.id} t={t} x={p.x} y={p.y} ancho={p.ancho} rot={p.rot} src={p.src} semitono={false} borde={0} entra={p.en} desde={p.desde ?? [0, -180]} flota={5} /></div>;
+    let nv = 1;
+    for (const g of p.gris ?? []) nv = mix(nv, g.nivel, tramo(t, g.en, g.dura, 'natural'));
+    const hr = p.ancho * (p.prop ?? 1);
+    return <div style={{ opacity: op, filter: nv < 1 ? `grayscale(${(1 - nv).toFixed(3)}) brightness(${mix(0.6, 1, nv).toFixed(3)})` : undefined }}>
+      {p.equis ? <div style={{ position: 'absolute', left: p.x - p.ancho / 2, top: p.y - hr / 2, width: 0, height: 0, zIndex: 5 }}><Equis t={t} en={p.equis.en} quita={p.equis.quita} w={p.ancho} h={hr} semilla={p.id.length * 13 + 5} /></div> : null}
+      <Recorte id={p.id} t={t} x={p.x} y={p.y} ancho={p.ancho} rot={p.rot} src={p.src} semitono={false} borde={0} entra={p.en} desde={p.desde ?? [0, -180]} flota={5} /></div>;
   }
   if (p.tipo === 'fuera') {
     if (!p.src || !p.px || t < p.en) return null;
@@ -140,8 +146,17 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
     );
   }
   const alto = p.alto ?? (p.tipo === 'foto' ? altoFoto(p.ancho, p.aspecto) : p.tipo === 'ventana' ? ((p.ancho - 28) * 9) / 16 + 60 : p.ancho * 0.5);
+  // lo tachado pasa de color a gris (y vuelve si se le quita la X); lo que queda detrás de otra pieza baja un 20 % y se desenfoca apenas (§20.8)
+  let nivel = 1;
+  for (const g of p.gris ?? []) nivel = mix(nivel, g.nivel, tramo(t, g.en, g.dura, 'natural'));
+  const kAtras = p.atras ? encendido(t, p.atras) : 0;
+  const fl: string[] = [];
+  if (nivel < 1) fl.push(`grayscale(${(1 - nivel).toFixed(3)}) brightness(${mix(0.6, 1, nivel).toFixed(3)})`);
+  if (kAtras > 0.01) fl.push(`blur(${(1.4 * kAtras).toFixed(2)}px) brightness(${(1 - 0.12 * kAtras).toFixed(3)})`);
   return (
-    <div style={{ opacity: op }}>
+    <div style={{ opacity: op * (1 - 0.2 * kAtras), filter: fl.length ? fl.join(' ') : undefined }}>
+      {p.equis ? <div style={{ position: 'absolute', left: p.x - p.ancho / 2, top: p.y - alto / 2, width: 0, height: 0, zIndex: 5, transform: `rotate(${p.rot}deg)`, transformOrigin: `${p.ancho / 2}px ${alto / 2}px` }}>
+        <Equis t={t} en={p.equis.en} quita={p.equis.quita} w={p.ancho} h={alto} semilla={p.id.length * 13 + 5} /></div> : null}
       <Pieza x={p.x} y={p.y} ancho={p.ancho} rot={p.rot} cae={cae} t={t} caja={p.tipo !== 'foto'}
         chinche={{ color: p.tipo === 'foto' ? (p.bando === 'investigado' || p.bando === 'acusado' ? 'negra' : 'crema') : 'ocre', dx: p.tipo === 'foto' ? p.ancho * 0.3 : 0, dy: chincheY ?? -alto / 2 + 6, tam: 40 }}>
         {cuerpo}
@@ -150,39 +165,17 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
   );
 };
 
-type Clave = P['mascotas'][number]['claves'][number];
-const Mascota: React.FC<{ m: P['mascotas'][number]; t: number; frame: number }> = ({ m, t, frame }) => {
-  const c0 = m.claves[0];
-  if (t < c0.en || (m.sale !== undefined && t >= m.sale)) return null;
-  let x = c0.x, y = c0.y, alto = c0.alto ?? m.alto, zc = c0.z ?? m.z, op = c0.opacidad ?? 1, arco = 0;
-  let ult: Clave = c0;
-  for (const c of m.claves.slice(1)) {
-    const k = tramo(t, c.en, c.dura, 'natural');
-    if (k <= 0) break;
-    if (k < 1 && c.dura > 0.3) arco = Math.sin(k * Math.PI) * Math.min(120, Math.hypot(c.x - x, c.y - y) * 0.14);
-    x = mix(x, c.x, k); y = mix(y, c.y, k); alto = mix(alto, c.alto ?? alto, k); zc = mix(zc, c.z ?? zc, k); op = mix(op, c.opacidad ?? op, k);
-    ult = c;
-  }
-  let pose = ult.pose ?? 'frente';
-  if (pose === 'vuela') pose = Math.floor(frame / 4) % 2 === 0 ? 'vuela-arriba' : 'vuela-abajo';
-  const volando = pose.startsWith('vuela');
-  return (
-    <Capa z={zc + (volando ? 60 : 0)}>
-      {m.especie === 'cuervo' && pose in POSES_CUERVO ? (
-        <Cuervo pose={pose as PoseCuervo} x={x} y={y - arco} alto={alto} giro={ult.giro ?? 0} voltea={ult.voltea} opacidad={op} enChinche={(ult.enChinche ?? false) && !volando} />
-      ) : (
-        <Img src={staticFile(`compartido/imagenes/expediente/mascotas/${m.especie}/${m.especie}-${pose}.png`)} style={{ position: 'absolute', left: x, top: y - arco, height: alto, opacity: op,
-          transform: `translate(-50%, -100%) scaleX(${ult.voltea ? -1 : 1}) rotate(${ult.giro ?? 0}deg)`, transformOrigin: '50% 100%', filter: m.detras ? undefined : sombraSilueta(5) }} />
-      )}
-    </Capa>
-  );
+/** Una mascota en el corcho: el estado sale de `Mascota.tsx` (ciclos, dirección, entrada y salida); aquí solo se le da su profundidad. */
+const Mascota: React.FC<{ m: P['mascotas'][number]; t: number; fps: number }> = ({ m, t, fps }) => {
+  const e = estadoMascota(m, t, fps);
+  if (!e) return null;
+  return <Capa z={e.z + (e.volando ? 60 : 0)}><DibujoMascota m={m} e={e} /></Capa>;
 };
 
 /** El expediente sobre la línea de tiempo (ver esquema.ts). */
 export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
   const fps = video.fps;
-  const frame = useCurrentFrame();
-  const t = frame / fps;
+  const t = useCurrentFrame() / fps;
   const cam = camaraEn(t, p);
   const vista = vistaDe(cam);
   const linea = p.linea;
@@ -216,6 +209,8 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
   const bordeCinta = 540 + (52 - cam.y) * cam.escala;
   const oculto = p.rielCuadro.oculto.some(([a, b]) => t >= a && t < b) || p.sorpresas.some((s) => t >= s.en && t < s.en + s.dura) || p.actas.some((a) => t >= a.en && t < a.hasta);
   const kCuadro = oculto ? 0 : clamp((70 - bordeCinta) / 90);
+  // el riel de cuadro sobre una imagen que le llega al borde baja a 75 % (§20.2); entre ventanas, vuelve
+  const tenue = 1 - 0.25 * encendido(t, p.rielCuadro.tenue);
   const rotulo = p.rielCuadro.rotulos.find((r) => t >= r.desde && t < r.hasta)?.texto;
 
   return (
@@ -226,14 +221,16 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
           {p.hilos.filter((h) => sx(h.de[0]) || sx(h.a[0])).map((h, i) => <Hilo key={i} de={h.de} a={h.a} en={h.en} color={OCRE_OSCURO} t={t} />)}
           {p.flechas.filter((f) => t >= f.en - 0.05 && (sx(f.de[0]) || sx(f.a[0]))).map((f, i) => {
             const fo = enFoco(t, f.foco);
+            const fuera = f.sale === undefined ? 1 : 1 - tramo(t, f.sale, 0.7, 'natural');   // una flecha que se retira se desvanece, nunca de golpe (§20.3)
+            if (fuera <= 0) return null;
             return <Flecha key={i} de={f.de} a={f.a} tipo={f.tipo} texto={f.texto} en={f.en} dura={f.dura} curva={f.curva} ladoRotulo={f.lado} estado={f.estado} tachaEn={f.tachaEn} escala={f.escala}
-              t={t} fps={fps} opacidad={fo.opacidad} opacidadRotulo={fo.opacidadRotulo} />;
+              t={t} fps={fps} opacidad={fo.opacidad * fuera} opacidadRotulo={fo.opacidadRotulo * fuera} />;
           })}
         </Capa>
         <Capa z={10} filtro={filtro}>
           <RielMundo linea={linea} camara={cam} t={t} estados={estados} cursor={cursor} tendida={p.tiende === undefined ? 1 : tramo(t, p.tiende, 2.4, 'pesado')} lado="abajo" franja={p.franja} />
         </Capa>
-        {p.mascotas.filter((m) => m.detras).map((m, i) => <Mascota key={`d${i}`} m={m} t={t} frame={frame} />)}
+        {p.mascotas.filter((m) => m.detras).map((m, i) => <Mascota key={`d${i}`} m={m} t={t} fps={fps} />)}
         {[...porZ.entries()].sort((a, b) => a[0] - b[0]).map(([zz, qs]) => (
           <Capa key={zz} z={zz} filtro={zz <= 26 ? filtro : undefined} opacidad={zz > 26 && kFoco > 0 && qs.every((q) => q.tipo === 'recorte') ? 1 - 0.55 * kFoco : undefined}>
             {qs.map((q) => <Dibuja key={q.id} p={q} t={t} fps={fps} mesa={mesa} />)}
@@ -248,10 +245,10 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
             <Capa z={enfocada.z + 120 * kFoco}><Dibuja p={enfocada} t={t} fps={fps} mesa={mesa} /></Capa>
           </>
         ) : null}
-        {p.mascotas.filter((m) => !m.detras).map((m, i) => <Mascota key={`m${i}`} m={m} t={t} frame={frame} />)}
+        {p.mascotas.filter((m) => !m.detras).map((m, i) => <Mascota key={`m${i}`} m={m} t={t} fps={fps} />)}
       </Mundo3D>
       <LuzTablero />
-      <RielCuadro linea={linea} arriba cursor={cursor ?? anoDeX(linea, cam.x)} k={kCuadro} rotulo={rotulo} />
+      <div style={{ position: 'absolute', inset: 0, opacity: tenue, pointerEvents: 'none' }}><RielCuadro linea={linea} arriba cursor={cursor ?? anoDeX(linea, cam.x)} k={kCuadro} rotulo={rotulo} /></div>
       {p.encima ? <AbsoluteFill><Mesa escena={escena} props={p.encima} video={video} /></AbsoluteFill> : null}
       {p.actas.filter((a) => t >= a.en - 0.2 && t < a.hasta).map((a, i) => (
         <AbsoluteFill key={i}>
@@ -260,7 +257,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
             nombre={a.campos[0]} cargo={a.campos[1]} filas={a.campos.slice(2)} sello={a.sello} />
         </AbsoluteFill>
       ))}
-      {p.sorpresas.map((s, i) => <Sorpresa key={i} t={t} en={s.en} dura={s.dura} />)}
+      {p.sorpresas.map((s, i) => (s.src ? <PrimerPlano key={i} t={t} en={s.en} dura={s.dura} src={s.src} fondo={s.fondo} brillo={s.brillo} /> : <Sorpresa key={i} t={t} en={s.en} dura={s.dura} />))}
       {p.cruces.map((c, i) => (
         <CruzaYTapa key={i} t={t} en={c.en} dura={c.dura} desde={c.desde} ancho={c.ancho} alto={c.alto} giro={c.src ? 0 : -4}>
           {c.src ? <Img src={staticFile(c.src)} style={{ width: c.ancho, height: c.alto, objectFit: 'contain', background: '#16120e' }} /> : <CarpetaQueCruza />}

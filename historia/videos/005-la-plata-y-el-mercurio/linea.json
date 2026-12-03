@@ -172,7 +172,7 @@
     "ficha-venta-cajas-reales",
     "barra-venta-de-cargos"
    ],
-   "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres el rey vendía en el Perú los puestos de su tesoro.",
+   "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
    "escena": "ESC 2",
    "tramo": "t1",
    "fuente": "Quiroz p. 70 (según Ulloa y Juan); p. 72 (abolida en 1812)",
@@ -246,7 +246,7 @@
    "piezas": [
     "sello-recompensa-1702"
    ],
-   "ancla_voz": "No compró el cargo: el rey se lo dio como recompensa.",
+   "ancla_voz": "No compró el cargo: Felipe Quinto, el primer rey Borbón, se lo dio como recompensa.",
    "escena": "ESC 3",
    "tramo": "t2",
    "fuente": "Quiroz p. 94",
@@ -357,7 +357,7 @@
     "arco-meridiano",
     "quito"
    ],
-   "ancla_voz": "En mil setecientos treinta y cinco, el rey lo mandó a Quito con otro joven marino, Jorge Juan.",
+   "ancla_voz": "En mil setecientos treinta y cinco, el rey Felipe Quinto lo mandó a Quito con otro joven marino, Jorge Juan.",
    "escena": "ESC 1",
    "tramo": "t3",
    "fuente": "Quiroz pp. 63-64 y n. 7"
@@ -520,7 +520,7 @@
     "reja",
     "flecha-presos-1760"
    ],
-   "ancla_voz": "En octubre de mil setecientos sesenta metió presos a los veedores, los encargados de vigilar la mina.",
+   "ancla_voz": "Por eso, en octubre de mil setecientos sesenta, Ulloa metió presos a los veedores, los encargados de vigilar la mina, y los acusó de permitir que se explotara de forma peligrosa.",
    "escena": "ESC 6",
    "tramo": "t4",
    "fuente": "Quiroz p. 87 y n. 64"
@@ -566,7 +566,7 @@
     "ficha-panama",
     "flecha-ultima-carta"
    ],
-   "ancla_voz": "Le mandó a Amat una última carta, con los delitos que el virrey había dejado sin castigo.",
+   "ancla_voz": "Desde Panamá, Ulloa le escribió una última carta al propio Amat, y en ella le enumeró los delitos que Amat, como virrey, había dejado sin castigo.",
    "escena": "ESC 6",
    "tramo": "t4",
    "fuente": "Quiroz p. 90 y n. 74 (Panamá, 5 de diciembre de 1764)"
@@ -610,7 +610,7 @@
     "pizarra-credito-publico",
     "pagare"
    ],
-   "ancla_voz": "La colonia dejó también un crédito público: préstamos con interés que la élite le hacía al tesoro.",
+   "ancla_voz": "En mil setecientos setenta y siete se establecieron préstamos con interés: Quiroz lo llama un embrionario sistema de crédito público.",
    "escena": "ESC 10",
    "tramo": "t5",
    "fuente": "Quiroz p. 115; p. 119",
@@ -755,7 +755,7 @@
    "piezas": [
     "marca-credito-reestructurado"
    ],
-   "ancla_voz": "La república se quedó con él.",
+   "ancla_voz": "La república se quedó con el sistema y con la deuda.",
    "escena": "ESC 10",
    "tramo": "t6",
    "fuente": "Quiroz p. 119",
@@ -788,7 +788,7 @@
     "tira-1822",
     "tarjeta-proximo"
    ],
-   "ancla_voz": "Para entonces, el Perú ya le debía plata a Londres.",
+   "ancla_voz": "Para ese año, el Perú ya se había prestado dinero en Londres, dos veces, en nombre de su independencia.",
    "escena": "ESC 10",
    "tramo": "t6",
    "fuente": "Quiroz pp. 136-139",
@@ -819,7 +819,7 @@
     "flecha-preso-en-venganza",
     "sello-preso"
    ],
-   "ancla_voz": "En venganza, Amat metió preso a Juan de Alasta, su fiador, el que respondía por Ulloa con sus bienes.",
+   "ancla_voz": "En venganza, Amat metió preso a Juan de Alasta, el fiador de Ulloa: el que respondía por él con sus bienes.",
    "escena": "ESC 6",
    "tramo": "t4",
    "fuente": "Quiroz p. 90",

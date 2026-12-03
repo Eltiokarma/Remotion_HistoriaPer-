@@ -1,0 +1,262 @@
+"""Comprobaciones por programa de un animatic sobre la línea de tiempo (DIRECCION_EXPEDIENTE §20; Ep. 1 A5, 3 de diciembre de 2026).
+
+Las llama `riel_motor.Esc.cierra()` con la escena ya armada. Devuelve (errores, avisos, arreglos): los errores hacen fallar al
+constructor si el episodio es estricto (`EP.estricto = True`); los avisos se imprimen; los arreglos ya quedaron aplicados en
+los datos (y se cuentan en el informe).
+
+Qué mira:
+1. **El riel nunca tapa** (§20.2). Dentro de una foto (cámara en una ventana) el riel de cuadro ocupa la franja de arriba
+   (`FRANJA_CUADRO`): un texto cuya caja la toca es un ERROR (hay que bajarlo); si la toca una imagen, el riel baja a 75 % en
+   ese tramo (arreglo: `rielCuadro.tenue`). En el corcho, una pieza cuya caja sube hasta la etiqueta de un hito visible es un aviso.
+2. **Cajas que se solapan** (§20.10): dos textos visibles a la vez dentro de una foto, o un texto sobre una imagen que no es el
+   fondo; en el corcho, dos piezas de texto (tira, ficha) que se pisan.
+3. **Los rótulos se leen** (§20.10): menos de 2 s en pantalla, o menos de lo que se tarda en leerlo a 17 caracteres por segundo.
+4. **Sin doble presentación** (§20.1): el mismo nombre propio visible a la vez en dos sitios (el pie de una foto y un rótulo de
+   franja inferior, o dos piezas del mismo cuadro).
+5. **Lo de atrás, atrás** (§20.8): una pieza del corcho tapada en más de un cuarto por otra posterior recibe `atras` en ese tramo
+   (20 % menos de opacidad y desenfoque leve): arreglo automático, con aviso.
+
+Las cajas son aproximadas (el texto se mide por su número de letras): por eso los umbrales dejan margen, y lo que el programa
+no puede medir (un texto dentro de una imagen, lo que tapa una mascota) se sigue mirando en las hojas de cuadros.
+"""
+import unicodedata
+
+FRANJA_CUADRO = (124, 1796, 104)        # x0, x1 y borde de abajo del riel de cuadro, en px de pantalla
+CPS = 17.0
+MIN_ROTULO = 2.0
+GENERICAS = {"VIRREY", "VIRREYES", "FISCAL", "JUEZ", "JUECES", "GOBERNADOR", "LIMA", "MADRID", "PERÚ", "PERU", "CORONA", "MINA", "PLATA", "CARGO", "CARGOS", "SEGÚN", "SEGUN", "QUIROZ", "MINERO", "MINEROS",
+             "PRESOS", "PRESO", "CLÉRIGO", "CLERIGO", "OIDOR", "VISITADOR", "GENERAL", "INTERINO", "LLAMADO", "MEMORIAL", "RESIDENCIA", "PREMIO", "PESOS", "HUANCAVELICA", "LONDRES", "CUZCO", "ACTA"}
+
+
+def _n(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s.upper()) if unicodedata.category(c) != "Mn")
+
+
+def _lineas(x):
+    return x if isinstance(x, list) else [x or ""]
+
+
+def caja_texto(c):
+    """(x0, y0, x1, y1) aproximados de una capa `texto` de la Mesa, centrada en x, y."""
+    ls = _lineas(c.get("texto"))
+    size = c.get("size", 40)
+    f = {"mono": 0.62, "maquina": 0.62, "titulo": 0.5}.get(c.get("fuente", "libro"), 0.56)
+    ancho = min(c.get("w", 400), max(len(l) for l in ls) * size * f) + (36 if c.get("respaldo") else 0)
+    alto = len(ls) * size * 1.15 + (22 if c.get("respaldo") else 0)
+    x, y = c.get("x", 960), c.get("y", 540)
+    al = c.get("alinea", "centro")
+    x0 = x - ancho / 2 if al == "centro" else x - c.get("w", 400) / 2 if al == "izquierda" else x + c.get("w", 400) / 2 - ancho
+    return x0, y - alto / 2, x0 + ancho, y + alto / 2
+
+
+def _inter(a, b):
+    w, h = min(a[2], b[2]) - max(a[0], b[0]), min(a[3], b[3]) - max(a[1], b[1])
+    return (w, h) if w > 0 and h > 0 else None
+
+
+def _area(a):
+    return max(1, (a[2] - a[0]) * (a[3] - a[1]))
+
+
+def _nombres(texto):
+    """Palabras que pueden ser un nombre propio: mayúsculas, 5 letras o más, no genéricas."""
+    return {w for w in "".join(ch if ch.isalpha() else " " for ch in _n(texto)).split() if len(w) >= 5 and w not in {_n(g) for g in GENERICAS}}
+
+
+def _texto_pieza(p):
+    return " ".join([p.get("pie") or "", p.get("titulo") or "", " ".join(_lineas(p.get("texto")))])
+
+
+def comprobar(S, props, EP, caja, alto_img=None):
+    """`S`: la escena (riel_motor.Esc) ya cerrada; `props`: lo que va a escenas.json; `caja`: riel_motor.caja."""
+    err, av, arr = [], [], []
+    fin = S.fin
+    oculto = [tuple(o) for o in S.oculto] + [(a["en"], a["hasta"]) for a in S.actas] + [(x["en"], x["en"] + x.get("dura", 1.3)) for x in S.sorp]
+    riel_visto = lambda a, b: not any(o0 <= a + 0.05 and b - 0.05 <= o1 for o0, o1 in oculto)   # noqa: E731
+    piezas = {p["id"]: p for p in props["piezas"]}
+
+    # ── 1–3 dentro de las fotos ──
+    tenue = []
+    for v in S.vent:
+        p = piezas.get(v["id"])
+        if not p or "mesa" not in p:
+            continue
+        a, b = v["a"], v["b"]
+        capas = p["mesa"]["capas"]
+        paneo = any(abs(m.get("x", 960) - 960) > 300 for m in p["mesa"].get("camara", []))
+        cajas = []
+        for c in capas:
+            if c.get("id") == "fondo" or (paneo and not c.get("fija")):
+                continue
+            t0, t1 = max(a, c.get("en", 0)), min(b, c.get("sale", 9e9))
+            if t1 - t0 <= 0.05:
+                continue
+            if c["tipo"] == "texto":
+                bx = caja_texto(c)
+                tx = " ".join(_lineas(c.get("texto")))
+                cajas.append((bx, t0, t1, tx, "texto"))
+                if bx[1] < FRANJA_CUADRO[2] and bx[2] > FRANJA_CUADRO[0] and bx[0] < FRANJA_CUADRO[1] and riel_visto(t0, t1):
+                    err.append(f"{S.s}/{v['id']}: el texto «{tx[:44]}» toca la franja del riel de cuadro (su borde de arriba queda en y = {bx[1]:.0f}; el riel llega a {FRANJA_CUADRO[2]}): bajarlo {FRANJA_CUADRO[2] - bx[1] + 6:.0f} px")
+                dura = c.get("sale", b) - max(c.get("en", 0), a if c.get("en", 0) < a - 0.5 else c.get("en", 0))
+                lee = max(MIN_ROTULO, len(tx) / CPS)
+                if len(tx) > 3 and dura < lee - 0.05:
+                    (err if dura < MIN_ROTULO - 0.05 else av).append(f"{S.s}/{v['id']}: «{tx[:44]}» está {dura:.1f} s en pantalla y leerlo pide {lee:.1f} s")
+            elif c["tipo"] == "imagen" and c.get("src") and alto_img:
+                w = c.get("w", 400) * c.get("escala", 1)
+                h = c.get("h") or alto_img(c["src"], w)
+                if c.get("mueve"):
+                    continue
+                bx = (c.get("x", 960) - w / 2, c.get("y", 540) - h / 2, c.get("x", 960) + w / 2, c.get("y", 540) + h / 2)
+                if w < 1700:
+                    cajas.append((bx, t0, t1, c["src"].split("/")[-1], "imagen"))
+                if bx[1] < FRANJA_CUADRO[2] - 14 and w < 1700 and riel_visto(t0, t1):
+                    tenue.append([round(t0, 2), round(t1, 2)])
+                    arr.append(f"{S.s}/{v['id']}: la imagen {c['src'].split('/')[-1]} llega al riel de cuadro: el riel baja a 75 % de {t0:.1f} a {t1:.1f} s")
+        for i, (b1, a0, a1, n1, k1) in enumerate(cajas):
+            for b2, c0, c1, n2, k2 in cajas[i + 1:]:
+                if min(a1, c1) - max(a0, c0) < 0.4 or (k1 == "imagen" and k2 == "imagen"):
+                    continue
+                it = _inter(b1, b2)
+                if not it:
+                    continue
+                chico = min(_area(b1), _area(b2)) if k1 == k2 else _area(b1 if k1 == "texto" else b2)
+                if it[0] * it[1] > (0.04 if k1 == k2 else 0.3) * chico and it[0] > 14 and it[1] > 8:
+                    av.append(f"{S.s}/{v['id']}: se solapan {it[0]:.0f} × {it[1]:.0f} px «{n1[:30]}» y «{n2[:30]}» ({max(a0, c0):.1f}–{min(a1, c1):.1f} s)")
+    if tenue:
+        props["rielCuadro"].setdefault("tenue", [])
+        props["rielCuadro"]["tenue"] += tenue
+
+    # ── lo fijo encima del cuadro ──
+    for c in (props.get("encima") or {}).get("capas", []):
+        if c["tipo"] == "texto" and c.get("fija"):
+            bx = caja_texto(c)
+            t0, t1 = c.get("en", 0), c.get("sale", fin)
+            tx = " ".join(_lineas(c.get("texto")))
+            lee = max(MIN_ROTULO, len(tx) / CPS)
+            if t1 - t0 < lee - 0.05 and len(tx) > 3:
+                (err if t1 - t0 < MIN_ROTULO - 0.05 else av).append(f"{S.s}/encima: «{tx[:44]}» está {t1 - t0:.1f} s en pantalla y leerlo pide {lee:.1f} s")
+
+    # ── el corcho: cámara asentada después de cada toma ──
+    cam = dict(props["inicio"])
+    tomas = sorted(props["tomas"], key=lambda t: t["en"])
+    estados = []          # (desde, hasta, cam)
+    t_prev = 0.0
+    for i, t in enumerate(tomas):
+        if t["en"] > t_prev + 0.3:
+            estados.append((t_prev, t["en"], dict(cam)))
+        for k in ("x", "y", "escala"):
+            if k in t:
+                cam[k] = t[k]
+        t_prev = t["en"] + t["dura"]
+    if fin > t_prev + 0.3:
+        estados.append((t_prev, fin, dict(cam)))
+    hitos = {h["id"]: h for h in props["linea"]["hitos"]}
+    franja = props.get("franja", {"cerca": 262, "lejos": 404})
+    vistos_doble, vistos_solape, vistos_riel = set(), set(), set()
+    atras = {}
+    rot = [r for r in (props.get("rotulos") or []) if isinstance(r, dict)]
+    for d0, d1, c in estados:
+        e = c["escala"]
+        if e > 1.6:          # dentro de una foto
+            continue
+        vx0, vx1, vy0, vy1 = c["x"] - 960 / e, c["x"] + 960 / e, c["y"] - 540 / e, c["y"] + 540 / e
+        vis = []
+        for p in props["piezas"]:
+            if p["tipo"] in ("fuera",):
+                continue
+            a0, a1 = max(d0, p.get("en", -1)), min(d1, p.get("sale", 9e9))
+            if a1 - a0 < 0.4:
+                continue
+            x, y, w, h = caja(p)
+            bx = (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
+            if bx[2] < vx0 or bx[0] > vx1 or bx[3] < vy0 or bx[1] > vy1:
+                continue
+            vis.append((p, bx, a0, a1))
+        # etiquetas de hitos a la vista
+        etq = []
+        for hid, st in props["hitos"].items():
+            h = hitos.get(hid)
+            if not h or not st.get("etiqueta", True) or st.get("en", -1) > d1:
+                continue
+            from expediente_lib import ano_de, x_de_ano
+            x = x_de_ano(props["linea"], ano_de(h["fecha"]))
+            if not (vx0 <= x <= vx1):
+                continue
+            y = franja["cerca"] if h["carril"] == "arriba" else franja["lejos"]
+            ancho = max(len(h.get("rotulo") or ""), len(h.get("fuente") or "") * 0.8, 8) * 26 * 0.62 + 34
+            etq.append((hid, h, (x - ancho / 2, y - 52, x + ancho / 2, y + 52), max(d0, st.get("en", -1))))
+        for p, bx, a0, a1 in vis:
+            for hid, h, be, e0 in etq:
+                if min(a1, d1) - max(a0, e0) < 0.4:
+                    continue
+                it = _inter(bx, be)
+                if it and it[0] > 12 and it[1] > 10 and (p["id"], hid) not in vistos_riel:
+                    vistos_riel.add((p["id"], hid))
+                    av.append(f"{S.s}: la pieza {p['id']} toca la etiqueta del riel «{h.get('rotulo') or hid}» ({it[0]:.0f} × {it[1]:.0f} px): bajarla {it[1] + 8:.0f} px")
+        # solapes y lo de atrás
+        for i, (p1, b1, a0, a1) in enumerate(vis):
+            for p2, b2, c0, c1 in vis[i + 1:]:
+                t0, t1 = max(a0, c0), min(a1, c1)
+                if t1 - t0 < 0.4:
+                    continue
+                it = _inter(b1, b2)
+                if not it:
+                    continue
+                ar = it[0] * it[1]
+                detras, delante = (p1, p2) if (p1.get("z", 26), p1.get("en", -1)) <= (p2.get("z", 26), p2.get("en", -1)) else (p2, p1)
+                texto2 = {p1["tipo"], p2["tipo"]} <= {"tira", "ficha"}
+                clave = tuple(sorted((p1["id"], p2["id"])))
+                if texto2 and ar > 0.02 * min(_area(b1), _area(b2)) and it[0] > 12 and it[1] > 8 and clave not in vistos_solape:
+                    vistos_solape.add(clave)
+                    av.append(f"{S.s}: se solapan las cajas de texto {p1['id']} y {p2['id']} ({it[0]:.0f} × {it[1]:.0f} px)")
+                elif "recorte" not in (p1["tipo"], p2["tipo"]) and delante["tipo"] != "tira" and ar > 0.25 * _area(b1 if detras is p1 else b2) and detras["tipo"] in ("ventana", "imagen", "foto", "ficha"):
+                    atras.setdefault(detras["id"], []).append([round(t0, 2), round(min(t1, fin), 2)])
+        # doble presentación
+        for p, bx, a0, a1 in vis:
+            if p["tipo"] != "foto" or not p.get("pie"):
+                continue
+            nom = _nombres(p["pie"].split("·")[0])
+            for q, bq, c0, c1 in vis:
+                if q is p or min(a1, c1) - max(a0, c0) < 0.8:
+                    continue
+                comun = nom & _nombres(_texto_pieza(q).split("·")[0] if q["tipo"] == "foto" else (q.get("titulo") or ""))
+                if comun and q["tipo"] in ("foto", "ficha") and (p["id"], q["id"]) not in vistos_doble and (q["id"], p["id"]) not in vistos_doble:
+                    vistos_doble.add((p["id"], q["id"]))
+                    av.append(f"{S.s}: doble presentación de {'/'.join(sorted(comun))}: en {p['id']} y en {q['id']}, visibles a la vez")
+            for r in rot:
+                tx = " ".join(_lineas(r.get("texto")))
+                if min(a1, r.get("hasta", fin)) - max(a0, r.get("en", 0)) < 0.8:
+                    continue
+                comun = nom & _nombres(tx)
+                if comun and (p["id"], tx) not in vistos_doble:
+                    vistos_doble.add((p["id"], tx))
+                    av.append(f"{S.s}: doble presentación de {'/'.join(sorted(comun))}: en la foto {p['id']} y en el rótulo de abajo «{tx[:40]}»")
+    for pid, vs in atras.items():
+        vs.sort()
+        junt = [vs[0]]
+        for a, b in vs[1:]:
+            if a <= junt[-1][1] + 0.5:
+                junt[-1][1] = max(junt[-1][1], b)
+            else:
+                junt.append([a, b])
+        piezas[pid]["atras"] = junt
+        arr.append(f"{S.s}: {pid} queda detrás de otra pieza: 20 % menos de opacidad y desenfoque leve en {junt}")
+
+    # ── rótulos de franja inferior ──
+    for r in rot:
+        tx = " ".join(_lineas(r.get("texto")))
+        if "hasta" in r and r["hasta"] - r.get("en", 0) < MIN_ROTULO - 0.05:
+            err.append(f"{S.s}: el rótulo «{tx[:40]}» dura {r['hasta'] - r.get('en', 0):.1f} s (mínimo {MIN_ROTULO:.0f} s)")
+    # piezas de texto que salen antes de poder leerse
+    for p in props["piezas"]:
+        if p["tipo"] in ("tira", "ficha") and "sale" in p and p.get("en", -1) >= 0:
+            tx = _texto_pieza(p)
+            lee = max(MIN_ROTULO, len(tx) / CPS)
+            if p["sale"] - p["en"] < lee - 0.05:
+                (err if p["sale"] - p["en"] < MIN_ROTULO - 0.05 else av).append(f"{S.s}: la pieza {p['id']} está {p['sale'] - p['en']:.1f} s en el tablero y leerla pide {lee:.1f} s")
+    # mascotas: ninguna aparece ni desaparece de golpe (lo garantiza Mascota.tsx con su fundido); se avisa de las que duran menos de 2 s
+    for m in props.get("mascotas", []):
+        t0, t1 = m["claves"][0]["en"], m.get("sale", fin)
+        if t1 - t0 < 2.0:
+            av.append(f"{S.s}: una mascota ({m['especie']}) está solo {t1 - t0:.1f} s: que persista (§20.4)")
+    return err, av, arr

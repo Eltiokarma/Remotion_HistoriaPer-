@@ -62,6 +62,14 @@ const pieza = z.object({
   foco: ventana.optional(),
   mesa: esquemaMesa.optional(),
   recreacion: z.boolean().optional(),
+  /** recorte: alto / ancho de la imagen (para la X y las cajas). */
+  prop: z.number().optional(),
+  /** Paso de color a gris y de vuelta (nota 35): `nivel` 1 = color, 0 = gris y oscuro. Cada paso parte del anterior. */
+  gris: z.array(z.object({ en: z.number(), nivel: z.number().min(0).max(1), dura: z.number().positive().default(0.6) })).optional(),
+  /** La X de recorte que tacha la pieza (dos tiras de papel rasgado); `quita`: cuándo se despega. */
+  equis: z.object({ en: z.number(), quita: z.number().optional() }).optional(),
+  /** Queda detrás de otra pieza en esas ventanas: 20 % menos de opacidad y un desenfoque leve (§20.8). Lo calcula el constructor. */
+  atras: z.array(ventana).optional(),
 });
 
 const clave = z.object({ en: z.number(), x: z.number(), y: z.number(), dura: z.number().default(0.01), pose: z.string().optional(), alto: z.number().optional(),
@@ -82,10 +90,14 @@ export const esquema = z.object({
   tiende: z.number().optional(),
   piezas: z.array(pieza).default([]),
   flechas: z.array(z.object({ de: pt, a: pt, tipo: z.string(), texto: z.string().optional(), en: z.number(), dura: z.number().default(0.9), curva: z.number().optional(), lado: z.union([z.literal(1), z.literal(-1)]).default(1),
-    estado: z.enum(['normal', 'no_paso', 'tachada', 'acusada']).optional(), tachaEn: z.number().optional(), foco: z.array(ventana), escala: z.number().default(1) })).default([]),
+    estado: z.enum(['normal', 'no_paso', 'tachada', 'acusada']).optional(), tachaEn: z.number().optional(), foco: z.array(ventana), escala: z.number().default(1),
+    /** Se retira: se desvanece desde ese segundo (§20.3: ninguna flecha desaparece de golpe). */ sale: z.number().optional() })).default([]),
   hilos: z.array(z.object({ de: pt, a: pt, en: z.number() })).default([]),
   mascotas: z.array(z.object({ especie: z.enum(['cuervo', 'gato']), z: z.number().default(60), alto: z.number().default(170), claves: z.array(clave).min(1), sale: z.number().optional(),
-    /** Debajo de las piezas (el gato que asoma detrás de una foto). */ detras: z.boolean().default(false) })).default([]),
+    /** Debajo de las piezas (el gato que asoma detrás de una foto). */ detras: z.boolean().default(false),
+    /** Ciclos por hoja de cuadros, hacia dónde mira cada cuadro, escala de cada cuadro, fundido de entrada y salida, y vida al esperar (ver `Mascota.tsx`). */
+    ciclos: z.record(z.string(), z.object({ cuadros: z.array(z.string()).min(1), cps: z.number().positive().optional(), vaiven: z.boolean().optional() })).optional(),
+    mira: z.record(z.string(), z.enum(['izq', 'der'])).optional(), medidas: z.record(z.string(), z.number()).optional(), funde: z.number().optional(), vida: z.number().optional() })).default([]),
   /** Lo que va fijo en pantalla, encima del tablero: capas de `Mesa` (velos, la pregunta, la palabra del episodio). */
   encima: esquemaMesa.optional(),
   actas: z.array(z.object({ en: z.number(), hasta: z.number(), bando: z.enum(['investigado', 'denuncio', 'doble']).nullable().default(null), sub: z.string().default(''),
@@ -93,9 +105,11 @@ export const esquema = z.object({
     sello: z.object({ texto: z.string(), tono: z.enum(['rojo', 'apagado', 'tinta', 'azul', 'ocre', 'gris', 'continua']), en: z.number() }).optional(), cps: z.number().default(28) })).default([]),
   /** Un objeto que cruza y tapa (transición 3): la carpeta, o un recorte (`src`, con su ancho en px de pantalla). */
   cruces: z.array(z.object({ en: z.number(), dura: z.number().default(1), src: z.string().optional(), ancho: z.number().default(2500), alto: z.number().default(1500), desde: z.enum(['izq', 'der']).default('izq') })).default([]),
-  sorpresas: z.array(z.object({ en: z.number(), dura: z.number().default(1.3) })).default([]),
+  /** La sorpresa del gato (escalón 3). Con `src`: otro primer plano a cuadro completo (el gato «thug life» del negocio redondo, §20.5), sobre `fondo`, con brillo que recorre el oro. */
+  sorpresas: z.array(z.object({ en: z.number(), dura: z.number().default(1.3), src: z.string().optional(), fondo: z.string().optional(), brillo: z.boolean().optional(), cuadros: z.array(z.object({ src: z.string(), en: z.number() })).optional() })).default([]),
   /** Riel de cuadro: sale solo cuando la cinta queda fuera de cuadro; aquí, cuándo NO va y qué rótulo lleva. */
-  rielCuadro: z.object({ oculto: z.array(ventana).default([]), rotulos: z.array(z.object({ desde: z.number(), hasta: z.number(), texto: z.string() })).default([]) }).default({ oculto: [], rotulos: [] }),
+  rielCuadro: z.object({ oculto: z.array(ventana).default([]), /** Baja a 75 % en esas ventanas: una imagen le llega al borde (§20.2). */ tenue: z.array(ventana).default([]),
+    rotulos: z.array(z.object({ desde: z.number(), hasta: z.number(), texto: z.string() })).default([]) }).default({ oculto: [], tenue: [], rotulos: [] }),
   sfx: z.array(z.object({ en: z.number(), nombre: z.string(), volumen: z.number().default(0.5), dura: z.number().optional() })).default([]),
   rotulos: z.array(z.unknown()).optional(),
 });

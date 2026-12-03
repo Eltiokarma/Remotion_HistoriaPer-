@@ -14,6 +14,9 @@ import { fuente } from '../../estilo/fuentes';
 import type { esquema } from './esquema';
 import { CapaExpediente, esExpediente } from './expediente';
 import { MarcaRecreacion } from '../../components/expediente/Recreacion';
+import { MascotaCiclo } from '../../components/expediente/Mascota';
+import { MapaPapel } from '../../components/expediente/MapaPapel';
+import { Caida, Equis, Fuego, LluviaMonedas, Muro, Nubes, Reflejo, Viento } from '../../components/expediente/Vivo';
 
 type P = z.infer<typeof esquema>;
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -217,6 +220,7 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   if (c.sombra && (c.tipo === 'imagen' || c.tipo === 'pila' || c.tipo === 'caja')) filtros.push('drop-shadow(4px 10px 9px rgba(0,0,0,.5))');
   if (fo > 0) filtros.push(`drop-shadow(0 0 ${14 * fo}px ${pal.ocre})`);
   if (nivel < 1) filtros.push(`grayscale(${(1 - nivel) * 0.8}) brightness(${mix(0.45, 1, nivel)})`);
+  if (c.desenfoque) filtros.push(`blur(${c.desenfoque}px)`);
   if (c.ajuste) filtros.push(`brightness(${c.ajuste.brillo}) contrast(${c.ajuste.contraste}) saturate(${c.ajuste.saturacion}) hue-rotate(${c.ajuste.tono}deg) sepia(${c.ajuste.sepia})`);
   const base: CSSProperties = {
     position: 'absolute', left: x + dx, top: y + dy, width: c.w, height: c.h,
@@ -258,7 +262,8 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
           background: 'radial-gradient(ellipse at center, rgba(0,0,0,.55) 0%, rgba(0,0,0,.25) 45%, transparent 72%)', filter: 'blur(4px)' }} /> : null}
         {(() => {
           const corrido = c.deriva ? t * c.deriva.vx : 0;
-          const tes0 = <Teselas src={src(c.src)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} />;
+          const tes00 = <Teselas src={src(c.src)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} />;
+          const tes0 = c.voltea ? <div style={{ transform: 'scaleX(-1)' }}>{tes00}</div> : tes00;
           const tes = c.agua?.length ? <AguaViva id={ruta} t={t} w={c.w} h={c.h ?? c.w * 9 / 16} bandas={c.agua}>{tes0}</AguaViva> : tes0;
           const cuerpo = c.ondula ? (
             <div style={{ position: 'relative' }}>
@@ -387,6 +392,22 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   if (c.tipo === 'particulas') {
     return <div style={{ ...base, width: c.w, height: c.h ?? 200, filter: undefined }}><Particulas c={c} t={t} color={colorDe(c.color === 'tinta' ? 'papel' : c.color, pal)} /></div>;
   }
+  // ── fondos vivos y cifras hechas cantidad (§20): la caja w × h con centro en (x, y); sin sombra ni filtro propios ──
+  const vivo: CSSProperties = { ...base, width: c.w, height: c.h ?? c.w, filter: c.desenfoque ? `blur(${c.desenfoque}px)` : undefined };
+  const d = c.datos ?? {};
+  const H = c.h ?? c.w;
+  if (c.tipo === 'nubes') return <div style={vivo}><Nubes t={t} w={c.w} h={H} n={c.n > 1 ? c.n : 7} vx={c.vel === 40 ? 9 : c.vel} semilla={c.semilla} sombra={d.sombra} color={c.color === 'tinta' ? undefined : colorDe(c.color, pal)} opacidad={1} /></div>;
+  if (c.tipo === 'fuego') return <div style={vivo}><Fuego t={t} w={c.w} h={H} semilla={c.semilla} color={c.color === 'tinta' ? undefined : colorDe(c.color, pal)} fuerza={d.fuerza ?? 1} chispas={d.chispas ?? 0} /></div>;
+  if (c.tipo === 'viento') return <div style={vivo}><Viento t={t} w={c.w} h={H} n={c.n > 1 ? c.n : 40} vel={c.vel === 40 ? 260 : c.vel} semilla={c.semilla} briznas={d.briznas ?? 8} color={c.color === 'tinta' ? undefined : colorDe(c.color, pal)} opacidad={1} /></div>;
+  if (c.tipo === 'caida') return <div style={vivo}><Caida t={t} w={c.w} h={H} n={c.n > 1 ? c.n : 14} semilla={c.semilla} hilos={d.hilos ?? 3} rachas={d.rachas ?? []} color={c.color === 'tinta' ? undefined : colorDe(c.color, pal)} /></div>;
+  if (c.tipo === 'reflejo') return <div style={vivo}><Reflejo t={t} w={c.w} h={H} n={c.n > 1 ? c.n : 16} semilla={c.semilla} color={c.color === 'tinta' ? undefined : colorDe(c.color, pal)} opacidad={1} /></div>;
+  if (c.tipo === 'monedas') return <div style={{ ...vivo, opacity: c.opacidad * (1 - s) }}><LluviaMonedas t={t} en={c.en} w={c.w} h={H} de={d.de ?? [0, 0]} a={d.a ?? [c.w / 2, H / 2]} n={c.n > 1 ? c.n : 60} dura={c.dura === 0.6 ? 3 : c.dura}
+    vuelo={d.vuelo} tam={c.size === 40 ? 34 : c.size} abre={d.abre} semilla={c.semilla} plata={d.plata} monton={d.monton ?? true} /></div>;
+  if (c.tipo === 'muro') return <div style={{ ...vivo, height: undefined, opacity: c.opacidad * (1 - s), transform: `translate(-50%, -100%)` }}><Muro t={t} en={c.en} dura={c.dura === 0.6 ? 3 : c.dura} w={c.w} src={src(c.src)} cols={d.cols ?? 12} filas={d.filas ?? 8}
+    aspecto={d.aspecto} aleja={d.aleja} semilla={c.semilla} /></div>;
+  if (c.tipo === 'equis') return <div style={{ ...vivo, opacity: c.opacidad }}><Equis t={t} en={c.en} w={c.w} h={H} quita={d.quita} semilla={c.semilla} color={c.color === 'tinta' ? undefined : colorDe(c.color, pal)} /></div>;
+  if (c.tipo === 'animal') return <div style={{ position: 'absolute', left: 0, top: 0, opacity: c.opacidad }}><MascotaCiclo m={d} t={t} fps={fps} /></div>;
+  if (c.tipo === 'mapa') return <div style={vivo}><MapaPapel w={c.w} h={H} t={t} encuadre={d.encuadre} lugares={d.lugares ?? []} titulo={d.titulo} mar={d.mar} tierra={d.tierra} apaga={d.apaga} src={c.src} />{hijos}</div>;
   if (c.tipo === 'luz') {
     // una luz que respira: suma de senos lentos, sin azar por cuadro
     const resp = 0.82 + 0.1 * Math.sin(t * 1.7 + c.x * 0.013) + 0.08 * Math.sin(t * 4.3 + c.y * 0.021);

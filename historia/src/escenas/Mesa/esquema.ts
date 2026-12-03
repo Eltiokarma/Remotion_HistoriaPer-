@@ -26,7 +26,8 @@ const mueve = z.object({
 
 type CapaIn = {
   id?: string;
-  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz' | 'regla' | 'dispersion' | 'particulas' | 'video' | 'corcho' | 'pieza' | 'relacion' | 'hilo' | 'acta' | 'mascota' | 'recorte' | 'sorpresa';
+  tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz' | 'regla' | 'dispersion' | 'particulas' | 'video' | 'corcho' | 'pieza' | 'relacion' | 'hilo' | 'acta' | 'mascota' | 'recorte' | 'sorpresa'
+    | 'nubes' | 'fuego' | 'viento' | 'caida' | 'reflejo' | 'monedas' | 'muro' | 'equis' | 'animal' | 'mapa';
   [k: string]: unknown;
 };
 
@@ -35,7 +36,14 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     id: z.string().optional(),
     tipo: z.enum(['imagen', 'texto', 'tiza', 'pila', 'barra', 'flecha', 'engranaje', 'siluetas', 'pizarra', 'velo', 'caja', 'aves', 'luz', 'regla', 'dispersion', 'particulas', 'video',
       // el expediente (DIRECCION_EXPEDIENTE; Ep. 1 A3): ver expediente.tsx
-      'corcho', 'pieza', 'relacion', 'hilo', 'acta', 'mascota', 'recorte', 'sorpresa']),
+      'corcho', 'pieza', 'relacion', 'hilo', 'acta', 'mascota', 'recorte', 'sorpresa',
+      // fondos vivos y cifras hechas cantidad (DIRECCION_EXPEDIENTE §20; Ep. 1 A5): ver components/expediente/Vivo.tsx y Mascota.tsx.
+      // nubes (w × h: la franja del cielo; `vel` px/s, `n`, `datos.sombra`) · fuego (w × h: el alcance del resplandor; `datos.chispas`, `datos.fuerza`)
+      // · viento (w × h; `vel`, `n`, `datos.briznas`) · caida (w × h: de dónde caen y hasta dónde; `n`, `datos.hilos`, `datos.rachas`)
+      // · reflejo (w × h: la columna de luz sobre el agua; `n`) · monedas (w × h; `datos.de`, `datos.a`, `n`, `dura`, `datos.plata`)
+      // · muro (w; `src`, `datos.cols`, `datos.filas`, `dura`, `datos.aleja`) · equis (w × h: la caja que tacha; `datos.quita`)
+      // · animal (una mascota con ciclos: `datos` = la mascota de la escena Riel) · mapa (w × h; `datos.encuadre`, `datos.lugares`)
+      'nubes', 'fuego', 'viento', 'caida', 'reflejo', 'monedas', 'muro', 'equis', 'animal', 'mapa']),
     /** Imagen: ruta en public/videos/<video>/ (o `compartido/...`). */
     src: z.string().optional(),
     x: z.number().default(960),
@@ -156,6 +164,13 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     z: z.number().min(-4).max(0.6).default(0),
     /** Corrección de color de la capa, para que un recorte de otra fuente no se vea mal pegado. */
     ajuste: z.object({ brillo: z.number().default(1), contraste: z.number().default(1), saturacion: z.number().default(1), tono: z.number().default(0), sepia: z.number().default(0) }).optional(),
+    /**
+     * Lo de atrás, atrás (§20.8): desenfoque en px para una capa que queda detrás de lo que se nombra. Encarece el render
+     * según el tamaño de la capa: en un fondo a cuadro completo, no pasar de 2–3 px.
+     */
+    desenfoque: z.number().min(0).max(12).optional(),
+    /** Imagen: se voltea en horizontal (el barco que tiene que ir hacia el otro lado; el lado que falta en la hoja). */
+    voltea: z.boolean().optional(),
     /** Sombra de contacto debajo del objeto (lo que se apoya en el suelo, el agua o la mesa no flota). */
     piso: z.boolean().default(false),
     /**

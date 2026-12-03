@@ -1,4 +1,4 @@
-"""Arma narracion.json desde guion-v4.md (Ep. 1, A4 del 1 de diciembre de 2026; el A3 leía guion-v3.md): frases, pausas y emoción.
+"""Arma narracion.json desde guion-v5.md (Ep. 1, notas de Gerson al A4, 3 de diciembre de 2026; el A4 leía guion-v4.md): frases, pausas y emoción.
 
     python3 historia/videos/005-la-plata-y-el-mercurio/narracion_construir.py
 
@@ -31,23 +31,23 @@ def _escena(n, base, cambios=None):
 # muertes de la mita, la derrota de Ulloa, la locura de Alasta, la ejecución de Túpac Amaru y la frase que responde la pregunta.
 EMOCION = {
     "s00": _escena(13, S, {3: Q}),  # A4 (guion-v4): una frase nueva, la 11 (el libro de Quiroz); baja la pregunta
-    "s01": _escena(10, B),  # A2 (1 dic. 2026): + la re-promesa al cerrar la escena
-    "s02": _escena(12, B),
-    "s03": _escena(12, B),
+    "s01": _escena(10, B),  # v5: la frase 2 nombra al rey (Felipe V); mismo número de frases
+    "s02": _escena(12, B),  # v5: Felipe IV y «la Corona» en tres frases; mismo número
+    "s03": _escena(13, B),  # v5: la frase del contrabando se parte en dos (5 y 6); Felipe V en la 3
     "s04": _escena(13, S, {7: Q}),
     "s05": _escena(24, S),  # A4: se reescribe (el proceso del mercurio, la piña y el quinto)
-    "s06": _escena(18, S, {14: Q, 17: Q}),  # A4: la frase del soborno ahora son dos (10 y 11): lo de después sube uno
+    "s06": _escena(16, S, {12: Q, 15: Q}),  # v5 (nota 30): las tres primeras frases son una; lo de después baja dos
     "s07": _escena(15, S, {9: Q}),
     "s08": _escena(17, S, {13: Q, 16: Q}),  # A3 (guion-v3, B2 y B3): Amat con la voz de Quiroz, el derrumbe de 1786
     "s09": _escena(10, B),
-    "s10": _escena(13, B, {11: Q}),  # A4: dos frases nuevas; baja la pregunta que queda («Falta saber…»)
+    "s10": _escena(16, B, {14: Q}),  # v5 (notas 40, 41, 42 y 44): tres frases más; baja la pregunta que queda («Falta saber…»)
 }
 # El único silencio del episodio: después de «y perdió» (s06). Toma aparte para garantizarlo.
-CORTES = {"s06": {"14": 2.0}}
+CORTES = {"s06": {"12": 2.0}}
 
 
 def frases_del_guion():
-    t = (AQUI / "guion-v4.md").read_text(encoding="utf-8")
+    t = (AQUI / "guion-v5.md").read_text(encoding="utf-8")
     b = re.split(r"^## ESC (\d+) — (.+)$", t, flags=re.M)
     out = {}
     for i in range(1, len(b), 3):
@@ -84,7 +84,7 @@ def main():
         "tipo": "clon de la voz de Gerson",
         "modelo": "eleven_v4",
         "voice_settings": {"stability": 0.65, "similarity_boost": 0.8},
-        "nota": "Generado por narracion_construir.py desde guion-v4.md; no se edita a mano. Una toma por escena "
+        "nota": "Generado por narracion_construir.py desde guion-v5.md; no se edita a mano. Una toma por escena "
                 "(scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. "
                 "Ep. 1, con eleven_v4.",
         "respiro_minimo": 1.0,

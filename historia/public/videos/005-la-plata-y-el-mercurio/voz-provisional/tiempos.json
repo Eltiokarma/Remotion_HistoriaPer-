@@ -70,7 +70,7 @@
   ]
  },
  "s01": {
-  "duracion": 62.18,
+  "duracion": 62.95,
   "frases": [
    {
     "desde": 0.3,
@@ -79,53 +79,53 @@
    },
    {
     "desde": 4.75,
-    "hasta": 11.67,
-    "texto": "En mil setecientos treinta y cinco, el rey lo mandó a Quito con otro joven marino, Jorge Juan."
+    "hasta": 12.44,
+    "texto": "En mil setecientos treinta y cinco, el rey Felipe Quinto lo mandó a Quito con otro joven marino, Jorge Juan."
    },
    {
-    "desde": 12.17,
-    "hasta": 17.55,
+    "desde": 12.94,
+    "hasta": 18.32,
     "texto": "Iban a ayudar a unos científicos franceses a medir la forma de la Tierra."
    },
    {
-    "desde": 17.95,
-    "hasta": 23.72,
+    "desde": 18.72,
+    "hasta": 24.49,
     "texto": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente."
    },
    {
-    "desde": 24.92,
-    "hasta": 31.08,
+    "desde": 25.69,
+    "hasta": 31.85,
     "texto": "En mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros de la Corona."
    },
    {
-    "desde": 31.43,
-    "hasta": 34.5,
+    "desde": 32.2,
+    "hasta": 35.27,
     "texto": "Hacia el final, lo dijeron en una línea:"
    },
    {
-    "desde": 35.0,
-    "hasta": 38.85,
+    "desde": 35.77,
+    "hasta": 39.62,
     "texto": "«Empieza el abuso del Perú desde aquellos que debieran corregirlo»."
    },
    {
-    "desde": 40.35,
-    "hasta": 46.89,
+    "desde": 41.12,
+    "hasta": 47.66,
     "texto": "Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí."
    },
    {
-    "desde": 47.49,
-    "hasta": 52.49,
+    "desde": 48.26,
+    "hasta": 53.26,
     "texto": "Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción."
    },
    {
-    "desde": 53.49,
-    "hasta": 61.18,
+    "desde": 54.26,
+    "hasta": 61.95,
     "texto": "Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está por qué Ulloa perdió."
    }
   ]
  },
  "s02": {
-  "duracion": 79.62,
+  "duracion": 81.93,
   "frases": [
    {
     "desde": 0.3,
@@ -134,63 +134,63 @@
    },
    {
     "desde": 4.26,
-    "hasta": 12.34,
-    "texto": "Según Ulloa y Juan, desde mil seiscientos treinta y tres el rey vendía en el Perú los puestos de su tesoro."
+    "hasta": 14.65,
+    "texto": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro."
    },
    {
-    "desde": 12.74,
-    "hasta": 16.2,
+    "desde": 15.05,
+    "hasta": 18.51,
     "texto": "Después sumó otros más altos, hasta el de juez."
    },
    {
-    "desde": 16.6,
-    "hasta": 20.06,
+    "desde": 18.91,
+    "hasta": 22.37,
     "texto": "Los compradores eran sobre todo criollos ricos, nacidos aquí."
    },
    {
-    "desde": 20.66,
-    "hasta": 26.43,
+    "desde": 22.97,
+    "hasta": 28.74,
     "texto": "A eso se le llamaba un cargo venal: un cargo que se pagaba para obtenerlo."
    },
    {
-    "desde": 27.63,
-    "hasta": 35.71,
-    "texto": "Según Quiroz, el rey los vendía para pagar sus guerras en Europa sin cobrarles más impuestos a las élites de aquí."
+    "desde": 29.94,
+    "hasta": 38.02,
+    "texto": "Según Quiroz, la Corona los vendía para pagar sus guerras en Europa sin cobrarles más impuestos a las élites de aquí."
    },
    {
-    "desde": 36.91,
-    "hasta": 44.6,
+    "desde": 39.22,
+    "hasta": 46.91,
     "texto": "Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos."
    },
    {
-    "desde": 45.0,
-    "hasta": 47.31,
+    "desde": 47.31,
+    "hasta": 49.62,
     "texto": "Murió antes de llegar a Lima."
    },
    {
-    "desde": 48.31,
-    "hasta": 55.23,
+    "desde": 50.62,
+    "hasta": 57.54,
     "texto": "Según Quiroz, una carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía."
    },
    {
-    "desde": 56.23,
-    "hasta": 59.69,
+    "desde": 58.54,
+    "hasta": 62.0,
     "texto": "Esa práctica se abolió recién en mil ochocientos doce."
    },
    {
-    "desde": 60.89,
-    "hasta": 67.05,
+    "desde": 63.2,
+    "hasta": 69.35,
     "texto": "Para lo que el virrey ganaba ilegalmente desde su puesto, Quiroz usa una palabra: su premio."
    },
    {
-    "desde": 69.55,
-    "hasta": 77.62,
-    "texto": "Entonces, el rey vendía los cargos, y el que pagaba por uno venía a sacar de él lo que había pagado."
+    "desde": 71.85,
+    "hasta": 79.93,
+    "texto": "Entonces, la Corona vendía los cargos, y el que pagaba por uno venía a sacar de él lo que había pagado."
    }
   ]
  },
  "s03": {
-  "duracion": 73.21,
+  "duracion": 75.53,
   "frases": [
    {
     "desde": 0.3,
@@ -204,52 +204,57 @@
    },
    {
     "desde": 8.12,
-    "hasta": 12.35,
-    "texto": "No compró el cargo: el rey se lo dio como recompensa."
+    "hasta": 13.89,
+    "texto": "No compró el cargo: Felipe Quinto, el primer rey Borbón, se lo dio como recompensa."
    },
    {
-    "desde": 12.85,
-    "hasta": 19.39,
+    "desde": 14.39,
+    "hasta": 20.93,
     "texto": "Pero llegaba, dice Quiroz, «fuertemente endeudado», y tal vez contaba con recuperar su fortuna en el Perú."
    },
    {
-    "desde": 20.59,
-    "hasta": 29.44,
-    "texto": "Se asoció con comerciantes de alto rango, nacidos en España, que metían mercancía de contrabando, contra un decreto del rey, en barcos franceses."
+    "desde": 22.13,
+    "hasta": 25.98,
+    "texto": "Se asoció con comerciantes de alto rango, nacidos en España."
    },
    {
-    "desde": 30.04,
-    "hasta": 36.58,
+    "desde": 26.38,
+    "hasta": 31.76,
+    "texto": "Contra las órdenes de la Corona, ellos metían mercancía de contrabando en barcos franceses."
+   },
+   {
+    "desde": 32.36,
+    "hasta": 38.9,
     "texto": "De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte."
    },
    {
-    "desde": 37.78,
-    "hasta": 39.32,
+    "desde": 40.1,
+    "hasta": 41.64,
     "texto": "Lo denunciaron comerciantes rivales."
    },
    {
-    "desde": 39.72,
-    "hasta": 48.95,
+    "desde": 42.04,
+    "hasta": 51.27,
     "texto": "En Madrid, el fiscal del caso calculó que, en diez años, los franceses se habían llevado cerca de cien millones de pesos en plata."
    },
    {
-    "desde": 49.55,
-    "hasta": 54.55,
+    "desde": 51.87,
+    "hasta": 56.87,
     "texto": "Y sostuvo que el palacio del virrey se había convertido en un «burdel»."
    },
    {
-    "desde": 55.75,
-    "hasta": 62.28,
+    "desde": 58.07,
+    "hasta": 64.61,
     "texto": "Castelldosrius fue separado del cargo, una sanción con pocos precedentes, y murió en Lima esperando su apelación."
    },
    {
-    "desde": 63.28,
-    "hasta": 69.05,
+    "desde": 65.61,
+    "hasta": 71.38,
     "texto": "Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas."
    },
    {
-    "desde": 69.4,
-    "hasta": 71.71,
+    "desde": 71.73,
+    "hasta": 74.03,
     "texto": "Lo grueso se sacaba más abajo."
    }
   ]
@@ -450,96 +455,86 @@
   ]
  },
  "s06": {
-  "duracion": 116.68,
+  "duracion": 119.73,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 2.61,
-    "texto": "Por eso Ulloa llegó a encarcelar."
+    "hasta": 12.22,
+    "texto": "Por eso, en octubre de mil setecientos sesenta, Ulloa metió presos a los veedores, los encargados de vigilar la mina, y los acusó de permitir que se explotara de forma peligrosa."
    },
    {
-    "desde": 3.11,
-    "hasta": 9.65,
-    "texto": "En octubre de mil setecientos sesenta metió presos a los veedores, los encargados de vigilar la mina."
-   },
-   {
-    "desde": 9.95,
-    "hasta": 13.79,
-    "texto": "Los acusó de permitir que se explotara de forma peligrosa."
-   },
-   {
-    "desde": 14.99,
-    "hasta": 19.22,
+    "desde": 13.42,
+    "hasta": 17.65,
     "texto": "Los detenidos tenían defensores con contactos en la corte del virrey."
    },
    {
-    "desde": 19.62,
-    "hasta": 28.47,
+    "desde": 18.05,
+    "hasta": 26.9,
     "texto": "A fines de mil setecientos sesenta y uno, un juez de Lima llegó de visita, soltó a los presos y cortó su proceso."
    },
    {
-    "desde": 29.67,
-    "hasta": 35.05,
+    "desde": 28.1,
+    "hasta": 33.48,
     "texto": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia."
    },
    {
-    "desde": 35.45,
-    "hasta": 38.15,
+    "desde": 33.88,
+    "hasta": 36.58,
     "texto": "Las primeras decisiones fueron a su favor."
    },
    {
-    "desde": 38.55,
-    "hasta": 47.39,
+    "desde": 36.98,
+    "hasta": 45.82,
     "texto": "Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado."
    },
    {
-    "desde": 48.89,
-    "hasta": 56.58,
+    "desde": 47.32,
+    "hasta": 55.02,
     "texto": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos."
    },
    {
-    "desde": 57.18,
-    "hasta": 60.26,
+    "desde": 55.62,
+    "hasta": 58.69,
     "texto": "Eso es lo que Ulloa escribió a Madrid."
    },
    {
-    "desde": 60.76,
-    "hasta": 71.92,
+    "desde": 59.19,
+    "hasta": 70.35,
     "texto": "Si es cierto, el cargo de gobernador de Huancavelica tenía un precio que no figuraba en ningún papel: diez mil pesos, y los cobraba el virrey, para su bolsillo."
    },
    {
-    "desde": 73.42,
-    "hasta": 80.34,
-    "texto": "Pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio de continuos desabrimientos»."
+    "desde": 71.85,
+    "hasta": 79.15,
+    "texto": "Ulloa pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio de continuos desabrimientos»."
    },
    {
-    "desde": 81.14,
-    "hasta": 84.6,
+    "desde": 79.95,
+    "hasta": 83.42,
     "texto": "En mil setecientos sesenta y cuatro dejó el Perú."
    },
    {
-    "desde": 85.6,
-    "hasta": 93.29,
+    "desde": 84.42,
+    "hasta": 92.11,
     "texto": "Quiroz lo resume así: «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales,"
    },
    {
-    "desde": 93.89,
-    "hasta": 94.66,
+    "desde": 92.71,
+    "hasta": 93.48,
     "texto": "y perdió»."
    },
    {
-    "desde": 96.66,
-    "hasta": 103.2,
-    "texto": "Le mandó a Amat una última carta, con los delitos que el virrey había dejado sin castigo."
+    "desde": 95.48,
+    "hasta": 105.48,
+    "texto": "Desde Panamá, Ulloa le escribió una última carta al propio Amat, y en ella le enumeró los delitos que Amat, como virrey, había dejado sin castigo."
    },
    {
-    "desde": 103.7,
-    "hasta": 111.01,
-    "texto": "En venganza, Amat metió preso a Juan de Alasta, su fiador, el que respondía por Ulloa con sus bienes."
+    "desde": 105.98,
+    "hasta": 114.05,
+    "texto": "En venganza, Amat metió preso a Juan de Alasta, el fiador de Ulloa: el que respondía por él con sus bienes."
    },
    {
-    "desde": 111.61,
-    "hasta": 114.68,
+    "desde": 114.65,
+    "hasta": 117.73,
     "texto": "En la cárcel, Alasta mostró señales de locura."
    }
   ]
@@ -715,7 +710,7 @@
   ]
  },
  "s09": {
-  "duracion": 78.34,
+  "duracion": 81.8,
   "frases": [
    {
     "desde": 0.3,
@@ -764,77 +759,92 @@
    },
    {
     "desde": 67.88,
-    "hasta": 76.34,
-    "texto": "Entonces, según Quiroz, el abuso que denunció Ulloa costaba el equivalente a entre tres y seis de cada diez pesos del gasto."
+    "hasta": 79.8,
+    "texto": "Entonces, según la cuenta de Quiroz, en los años en que Ulloa denunciaba el abuso, ese abuso costaba el equivalente a más de la mitad de lo que gastaba el virreinato."
    }
   ]
  },
  "s10": {
-  "duracion": 84.27,
+  "duracion": 129.36,
   "frases": [
    {
     "desde": 0.3,
-    "hasta": 3.76,
-    "texto": "Pero la colonia se acabó, y su sistema no."
+    "hasta": 5.3,
+    "texto": "Pero cuando la colonia se acabó, su manera de gobernar siguió en pie."
    },
    {
-    "desde": 4.26,
-    "hasta": 11.57,
+    "desde": 5.8,
+    "hasta": 13.11,
     "texto": "En mil ochocientos veintiuno, el virrey Pezuela fue depuesto, según Quiroz, «por sus claras falencias, defectos militares y venalidad»."
    },
    {
-    "desde": 12.07,
-    "hasta": 18.99,
-    "texto": "Lo depuso el general La Serna, y para Quiroz quizás fue el primer golpe militar moderno del Perú."
+    "desde": 13.71,
+    "hasta": 29.48,
+    "texto": "De esa venalidad hay un caso en una carta enviada de Lima en mil ochocientos dieciocho: a cambio de trescientos mil pesos de unos comerciantes, Pezuela permitió cargar azúcar y tabaco, libres de impuestos, en los barcos de una expedición militar."
    },
    {
-    "desde": 20.19,
-    "hasta": 26.73,
-    "texto": "La colonia dejó también un crédito público: préstamos con interés que la élite le hacía al tesoro."
+    "desde": 30.08,
+    "hasta": 38.15,
+    "texto": "De los virreyes que Quiroz compara, los que más ganancias privadas amasaron con el cargo fueron tres: Castelldosrius, Amat y Pezuela."
    },
    {
-    "desde": 27.23,
-    "hasta": 29.54,
-    "texto": "La república se quedó con él."
+    "desde": 39.15,
+    "hasta": 46.85,
+    "texto": "A Pezuela lo depuso el general La Serna, y para Quiroz quizás fue el primer golpe militar moderno del Perú."
    },
    {
-    "desde": 30.14,
-    "hasta": 36.29,
+    "desde": 48.05,
+    "hasta": 58.05,
+    "texto": "La colonia dejó también deudas: los gastos militares vaciaban el tesoro del virreinato, y la élite de Lima prefería prestarle dinero antes que pagar impuestos directos."
+   },
+   {
+    "desde": 58.65,
+    "hasta": 66.34,
+    "texto": "En mil setecientos setenta y siete se establecieron préstamos con interés: Quiroz lo llama un embrionario sistema de crédito público."
+   },
+   {
+    "desde": 66.94,
+    "hasta": 71.17,
+    "texto": "La república se quedó con el sistema y con la deuda."
+   },
+   {
+    "desde": 71.77,
+    "hasta": 77.92,
     "texto": "Y sus caudillos, según Quiroz, «heredaron la influencia de los oficiales militares del tardío sistema colonial»."
    },
    {
-    "desde": 37.79,
-    "hasta": 43.95,
+    "desde": 79.42,
+    "hasta": 85.58,
     "texto": "El informe secreto de Ulloa y Juan se publicó recién en mil ochocientos veintiséis, en Londres."
    },
    {
-    "desde": 44.35,
-    "hasta": 52.04,
+    "desde": 85.98,
+    "hasta": 93.67,
     "texto": "Un comerciante inglés lo editó para advertir sobre las malas condiciones políticas y de inversión que heredaban las nuevas repúblicas."
    },
    {
-    "desde": 52.84,
-    "hasta": 56.68,
-    "texto": "Para entonces, el Perú ya le debía plata a Londres."
+    "desde": 94.47,
+    "hasta": 101.78,
+    "texto": "Para ese año, el Perú ya se había prestado dinero en Londres, dos veces, en nombre de su independencia."
    },
    {
-    "desde": 58.18,
-    "hasta": 64.34,
+    "desde": 103.28,
+    "hasta": 109.43,
     "texto": "Entonces, la colonia se fue, pero dejó sus militares, sus préstamos y sus redes de favores."
    },
    {
-    "desde": 65.34,
-    "hasta": 71.49,
+    "desde": 110.43,
+    "hasta": 116.58,
     "texto": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos."
    },
    {
-    "desde": 72.99,
-    "hasta": 79.53,
+    "desde": 118.08,
+    "hasta": 124.62,
     "texto": "Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar la plata."
    },
    {
-    "desde": 80.73,
-    "hasta": 82.27,
+    "desde": 125.82,
+    "hasta": 127.36,
     "texto": "Próximo episodio: Saqueo patriota."
    }
   ]

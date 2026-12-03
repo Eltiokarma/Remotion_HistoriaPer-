@@ -26,6 +26,8 @@ from pathlib import Path
 HIST = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HIST / "scripts"))
 import expediente_lib as X  # noqa: E402
+import riel_comprueba  # noqa: E402
+import riel_piezas as PZ  # noqa: E402
 from mesa_lib import Voz  # noqa: E402
 
 PUB = HIST / "public"
@@ -69,6 +71,7 @@ class Episodio:
         self.cursor = None
         self.A3 = json.loads((carpeta / a3).read_text(encoding="utf-8")) if a3 and (carpeta / a3).exists() else None
         self.avisos, self.n_anclas = [], 0
+        self.errores, self.arreglos, self.estricto, self.fines = [], [], False, {}   # las comprobaciones de §20 (riel_comprueba); `estricto`: los errores detienen al constructor
 
     def x(self, ano):
         return round(X.x_de_ano(self.linea, ano))
@@ -246,6 +249,7 @@ class Esc:
         self.vent, self.ev, self.anc, self.chequeo = [], [], {}, []
         self.luces, self.masc, self.actas, self.cruces, self.sorp, self.sfx, self.oculto, self.rot_cuadro = {}, [], [], [], [], [], [], []
         self.encima, self.rotulos, self.tomas_extra, self.tiende, self.beats = [], [], [], None, {}
+        self.encima_camara = []     # la Mesa de encima puede tener su cámara (la apertura con mapa: un solo zoom)
         self.fin = round(V.total(s) + COLA[s], 2)
 
     def A(self, texto):
@@ -304,6 +308,12 @@ class Esc:
     def quita(self, pid, t):
         EP.piezas[pid][2].append((self.k, {"sale": round(t, 2)}))
 
+    def quita_flecha(self, texto, t):
+        """Una flecha que ya no hace falta se retira desvaneciéndose (nunca de golpe, §20.3)."""
+        for k, f in EP.flechas:
+            if f.get("texto") == texto:
+                f["sale"] = round(t, 2)
+
     def hito(self, hid, ancla=None, barra=None, etiqueta=True, desfase=0.1, en=None, foco=9.0, motivo=None):
         h = EP.H[hid]
         e = self._reg(hid, ancla or h["ancla_voz"], en, desfase, motivo or ("sin voz: se recorre en el respiro que sigue a su frase (linea.json)" if en is not None else None), None)
@@ -331,13 +341,13 @@ class Esc:
         yh = (262 if h["carril"] == "arriba" else 404) + 52
         EP.hilos.append((self.k, {"de": [EP.x(X.ano_de(h["fecha"])), yh], "a": [round(c[0]), round(c[1] - c[3] / 2 + 8)], "en": round(max(p["en"], EP.hitos[hid]["en"] if EP.hitos[hid]["k"] == self.k else 0) + 0.5, 2)}))
 
-    def ventana(self, vid, ano, dx, pie, capas, ancla=None, hasta=None, ya=False, y=None, w=None, empuje=(975, 545, 1.04), rot=None, fondo="#1c1b19"):
+    def ventana(self, vid, ano, dx, pie, capas, ancla=None, hasta=None, ya=False, y=None, w=None, empuje=(975, 545, 1.04), rot=None, fondo="#1c1b19", camara=None):
         """Una foto que es un escenario. La cámara entra apenas se clava (`ancla`) y vuelve en `hasta`. `ya`: la escena empieza adentro."""
         y, w = YV if y is None else y, WV if w is None else w
         e = -1 if ya else self._reg(vid, ancla, None, 0.05, None, None, difiere=False)
         a = 0 if ya else round(e + 0.5, 2)
         mesa = {"fondo": fondo, "capas": capas, "inicio": {"x": 960, "y": 540, "escala": 1.0},
-                "camara": [{"en": a, "dura": max(4.0, hasta - a), "x": empuje[0], "y": empuje[1], "escala": empuje[2], "peso": "natural"}]}
+                "camara": camara if camara is not None else [{"en": a, "dura": max(4.0, hasta - a), "x": empuje[0], "y": empuje[1], "escala": empuje[2], "peso": "natural"}]}   # `camara`: un recorrido propio (panorámica)
         EP.piezas[vid] = (self.k, {"id": vid, "tipo": "ventana", "x": EP.x(ano) + dx, "y": y, "ancho": w, "en": e, "pie": pie, "mesa": mesa}, [], ano)
         self.entra(vid, a, hasta, rot)
 
@@ -352,7 +362,8 @@ class Esc:
         self.ev.append({"t": round(t, 2), "ids": ids, "ano": ano if ano is not None else EP.piezas[ids[0]][3], "fijo": True, "emax": emax, "dura": dura, "peso": peso, "motivo": motivo})
 
     def mascota(self, n, escalon, que, especie, claves, alto=150, z=60, detras=False, sale=None):
-        self.masc.append({"especie": especie, "alto": alto, "z": z, "detras": detras, "claves": claves, **({"sale": round(sale, 2)} if sale else {})})
+        # con sus ciclos de la hoja de cuadros; entra y sale con fundido y mira hacia donde va (Mascota.tsx, §20.3 y §20.4)
+        self.masc.append(PZ.mascota(especie, claves, alto, z, detras, sale if sale else None))
         MASCOTAS.append((n, self.s, escalon, que))
 
     def acta(self, en, bando, sub, foto, campos, sello=None, cps=28, lee=17.0):
@@ -486,7 +497,7 @@ class Esc:
             if h["k"] > self.k:
                 continue
             ya = h["k"] < self.k
-            e = {"en": -1 if ya else h["en"], "etiqueta": h["etiqueta"], "foco": self.luces.get(hid, []) + ([] if ya else h["foco"])}
+            e = {"en": -1 if ya else h["en"], "etiqueta": h["etiqueta"], "foco": self.luces.get(hid, []) + (_arrastra(h["foco"], h["k"], self.k) if ya else h["foco"])}
             if h["barra"]:
                 e["barra"] = {"en": -1, "dura": 1} if ya else h["barra"]
             if h.get("sale") and h["sale"][0] <= self.k:
@@ -495,7 +506,7 @@ class Esc:
                 e["sale"] = h["sale"][1]
             hitos[hid] = e
         props = {"linea": EP.linea, "inicio": inicio, "tomas": tomas, "cursor": {"ano": cursor0, "mueve": cur}, "hitos": hitos, "piezas": piezas,
-                 "flechas": [(_ya(copy.deepcopy(f)) | {"foco": []}) if k < self.k else f for k, f in EP.flechas if k <= self.k],
+                 "flechas": [(_ya(copy.deepcopy(f)) | {"foco": _arrastra(f["foco"], k, self.k)}) if k < self.k else f for k, f in EP.flechas if k <= self.k and f.get("sale", 0) != -1],
                  "hilos": [_ya(copy.deepcopy(h)) if k < self.k else h for k, h in EP.hilos if k <= self.k],
                  "mascotas": self.masc, "actas": self.actas, "cruces": self.cruces, "sorpresas": self.sorp,
                  "rielCuadro": {"oculto": self.oculto, "rotulos": self.rot_cuadro},
@@ -504,7 +515,24 @@ class Esc:
             props["tiende"] = self.tiende
         if self.encima:
             props["encima"] = {"fondo": "transparent", "capas": self.encima, "grado": {"contraste": 1, "saturacion": 1, "brillo": 1, "calidez": 0, "negros": 0}}
+            if self.encima_camara:
+                props["encima"]["camara"] = self.encima_camara
+        EP.fines[self.k] = self.fin
+        # las comprobaciones de §20: el riel no tapa, las cajas no se pisan, los rótulos se leen, nadie se presenta dos veces, lo de atrás va atrás
+        err, av, arr = riel_comprueba.comprobar(self, props, EP, caja, PZ.alto_de)
+        EP.errores += err
+        EP.avisos += av
+        EP.arreglos += arr
         ESC.append((self, props))
+
+
+def _arrastra(foco, k, ahora):
+    """El foco de una flecha o un hito que seguía encendido al terminar su escena: en la siguiente se apaga despacio, no de golpe
+    (nota 5 de Gerson al Ep. 1 A4; §20.3). Lo de escenas más viejas ya estaba apagado."""
+    if k != ahora - 1 or not foco or k not in EP.fines:
+        return []
+    resto = max(b for _, b in foco) - EP.fines[k]
+    return [[-1, round(max(0.7, resto), 2)]] if resto > -0.6 else []
 
 
 def _ya(x):

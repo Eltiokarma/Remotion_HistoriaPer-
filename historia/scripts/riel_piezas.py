@@ -1,0 +1,330 @@
+"""Piezas hechas de datos para los animatics sobre la línea de tiempo (DIRECCION_EXPEDIENTE §20; nacen en el Ep. 1 A5, 3 de
+diciembre de 2026, de las 45 notas de Gerson). Cada función devuelve capas de la `Mesa` (o las agrega a una escena del motor):
+no hay código de episodio aquí, y sirven igual dentro de una foto del corcho (ventana) o encima del cuadro (`S.encima`).
+
+    import riel_piezas as P
+    capas = P.fondo_vivo("…/playa-noche.jpg", cielo=(0, .42), mar=(.45, .82), luna=(.47, .44, .8, .09))
+    capas += P.fuego(1180, 720, 520)                      # toda fogata lleva luz que vibra
+    capas += P.viento(en=3.2)                             # polvo y pasto que cruzan
+    capas += P.caida(700, 180, 900, 620, rachas=[4.0])    # piedritas y tierra en la mina
+    capas += P.muro(barra, 960, 1000, 1500, t, cols=16, filas=9)        # una cifra hecha cantidad
+    capas += P.monedas((1500, 300), (700, 760), t, n=70)                # lluvia de monedas por una mula
+    capas += P.suma([(a, "MERCURIO"), (b, "PLATA")], (c, "AMALGAMA"), 960, 560, [t1, t2, t3])
+    capas, camara = P.panoramica([img1, img2, img3], t0, 6.0, rotulos=[("LA MINA DEL REY", 0), …])
+    P.cierre_negro(S, t0, "SAQUEO PATRIOTA", …);  P.apertura_mapa(S, …)
+
+Costo medido (laboratorio, muestra 21): ver `laboratorio/muestras/21-fondos-vivos/INFORME.md`.
+"""
+import math
+from functools import lru_cache
+from pathlib import Path
+
+from PIL import Image
+
+HIST = Path(__file__).resolve().parent.parent
+PUB = HIST / "public"
+DORADO = "#f3d58a"
+
+
+@lru_cache(maxsize=None)
+def medida(src):
+    """(ancho, alto) en px de una imagen de public/."""
+    with Image.open(PUB / src) as im:
+        return im.size
+
+
+def alto_de(src, w):
+    a, b = medida(src)
+    return w * b / a
+
+
+def y_de(src, w, fy, y=540):
+    """Y del mundo de la fracción `fy` (0 arriba, 1 abajo) de una imagen de ancho `w` centrada en `y`."""
+    return y + (fy - 0.5) * alto_de(src, w)
+
+
+# ───────── fondos vivos (§20.6) ─────────
+def fondo_vivo(src, w=2640, nivel=0.9, z=-0.25, x=960, y=540, cielo=None, mar=None, luna=None, nubes=7, vx=9, opacidad_nubes=0.3, agua="ondula", sombras=None, en=0):
+    """Una imagen plana que vive, con una máscara de horizonte: `cielo` y `mar` son franjas (fy0, fy1) de la imagen.
+
+    - cielo: nubes blandas que derivan sobre el cielo pintado (capa `nubes`, sin filtros).
+    - mar: `agua="ondula"` mece franjas de una copia de la imagen dentro de la máscara (barato: solo transformaciones);
+      `agua="filtro"` usa el desplazamiento por ruido de la Mesa (`agua`), más fino y más caro.
+    - luna: (fx, fy0, fy1, ancho en fracción del ancho): la columna del reflejo, que vibra con el agua.
+    - sombras: (fy0, fy1): sombras de nube que cruzan la tierra o el mar.
+    """
+    h = alto_de(src, w)
+    base = {"tipo": "imagen", "src": src, "x": x, "y": y, "w": w, "en": 0, "id": "fondo", "sombra": False, "entra": "corte", "z": z, "apaga": [{"en": 0, "nivel": nivel, "dura": 0.01}]}
+    capas = [base]
+    Y = lambda f: y + (f - 0.5) * h   # noqa: E731
+    if mar:
+        if agua == "filtro":
+            base["agua"] = [{"y0": round(mar[0] * h), "y1": round(mar[1] * h), "vx": 16, "fuerza": 9, "frec": [0.006, 0.05], "suave": 18, "en": en}]
+        else:
+            capas.append({"tipo": "imagen", "src": src, "x": x, "y": y, "w": w, "en": en, "entra": "corte", "sombra": False, "z": z, "apaga": [{"en": 0, "nivel": nivel, "dura": 0.01}],
+                          "mascara": {"y0": round(mar[0] * 100, 1), "y1": round(mar[1] * 100, 1), "suave": 3}, "ondula": {"amp": 5, "bandas": 14, "vel": 0.22, "fase": 1.7}})
+    if sombras:
+        capas.append({"tipo": "nubes", "x": x, "y": round((Y(sombras[0]) + Y(sombras[1])) / 2), "w": w, "h": round((sombras[1] - sombras[0]) * h), "n": 4, "vel": vx * 1.6, "semilla": 23, "opacidad": 0.22, "z": z,
+                      "en": en, "entra": "corte", "datos": {"sombra": True}})
+    if cielo:
+        capas.append({"tipo": "nubes", "x": x, "y": round((Y(cielo[0]) + Y(cielo[1])) / 2), "w": w, "h": round((cielo[1] - cielo[0]) * h), "n": nubes, "vel": vx, "semilla": 3, "opacidad": opacidad_nubes, "z": z,
+                      "en": en, "entra": "corte"})
+    if luna:
+        fx, fy0, fy1, ancho = luna
+        capas.append({"tipo": "reflejo", "x": round(x + (fx - 0.5) * w), "y": round((Y(fy0) + Y(fy1)) / 2), "w": round(ancho * w), "h": round((fy1 - fy0) * h), "n": 18, "semilla": 6, "opacidad": 0.75, "z": z, "en": en, "entra": "corte"})
+    return capas
+
+
+def cielo_capa(src, w=3400, y=300, h=None, vx=1.2, z=-1.2, en=0):
+    """Un cielo en su propia capa (fondo por capas): una imagen ancha que deriva detrás de todo. `vx`: % del encuadre por segundo."""
+    c = {"tipo": "imagen", "src": src, "x": 960, "y": y, "w": w, "en": en, "entra": "corte", "sombra": False, "z": z, "deriva": {"vx": vx}, "encuadre": "0% 50%"}
+    if h:
+        c["h"] = h
+    return [c]
+
+
+def fuego(x, y, radio=480, en=0, sale=None, chispas=6, fuerza=1.0, z=-0.25, semilla=5, color="#ffb347"):
+    """Luz de fuego que vibra, con centro en la boca del horno o la fogata (px del mundo de la Mesa)."""
+    c = {"tipo": "fuego", "x": x, "y": y, "w": radio * 2, "h": round(radio * 1.7), "en": round(en, 2), "entra": "aparece", "dura": 0.8, "z": z, "semilla": semilla, "color": color, "datos": {"chispas": chispas, "fuerza": fuerza}}
+    if sale is not None:
+        c["sale"] = round(sale, 2)
+    return [c]
+
+
+def viento(en=0, sale=None, y=700, h=560, n=42, vel=280, briznas=9, opacidad=0.6, z=0.2, semilla=8, x=960, w=2300):
+    """Viento en la pampa: polvo con estela y briznas que cruzan por rachas (franja `h` centrada en `y`)."""
+    c = {"tipo": "viento", "x": x, "y": y, "w": w, "h": h, "n": n, "vel": vel, "semilla": semilla, "opacidad": opacidad, "en": round(en, 2), "entra": "aparece", "dura": 1.2, "z": z, "datos": {"briznas": briznas}}
+    if sale is not None:
+        c["sale"] = round(sale, 2)
+    return [c]
+
+
+def caida(x, y0, w, y1, en=0, sale=None, n=16, hilos=3, rachas=(), z=0.1, semilla=4, color="#8a7458"):
+    """Piedritas y tierra que caen desde la franja de arriba (`y0`) hasta el piso (`y1`), en un ancho `w` centrado en `x`."""
+    c = {"tipo": "caida", "x": x, "y": round((y0 + y1) / 2), "w": w, "h": round(y1 - y0), "n": n, "semilla": semilla, "color": color, "en": round(en, 2), "entra": "aparece", "dura": 0.5, "z": z,
+         "datos": {"hilos": hilos, "rachas": [round(r, 2) for r in rachas]}}
+    if sale is not None:
+        c["sale"] = round(sale, 2)
+    return [c]
+
+
+# ───────── cifras hechas cantidad (§20.12) ─────────
+def muro(src, x, y_base, w, en, dura=3.2, cols=16, filas=9, aleja=2.6, sale=None, z=0.2, aspecto=None):
+    """Muro de barras que se levanta desde `y_base` (centro abajo en `x`), mientras el encuadre se aleja. `cols × filas` copias de `src`."""
+    a, b = medida(src)
+    c = {"tipo": "muro", "src": src, "x": x, "y": y_base, "w": w, "en": round(en, 2), "dura": dura, "entra": "corte", "sombra": False, "z": z, "datos": {"cols": cols, "filas": filas, "aleja": aleja, "aspecto": aspecto or round(a / b, 3)}}
+    if sale is not None:
+        c["sale"] = round(sale, 2)
+    return [c]
+
+
+def monedas(de, a, en, n=70, dura=3.2, tam=34, abre=70, plata=False, sale=None, z=0.3, semilla=12, vuelo=0.75):
+    """Lluvia de monedas del punto `de` al punto `a` (px del mundo de la Mesa), en arco; se apilan en un montón que crece."""
+    c = {"tipo": "monedas", "x": 960, "y": 540, "w": 1920, "h": 1080, "en": round(en, 2), "dura": dura, "n": n, "size": tam, "semilla": semilla, "entra": "corte", "z": z,
+         "datos": {"de": list(de), "a": list(a), "abre": abre, "plata": plata, "vuelo": vuelo}}
+    if sale is not None:
+        c["sale"] = round(sale, 2)
+    return [c]
+
+
+def equis(x, y, w, h, en, quita=None, z=0.3, semilla=17):
+    """La X de recorte sobre una caja de la Mesa (centro x, y). El paso a gris de lo tachado: `gris()` sobre su capa."""
+    return [{"tipo": "equis", "x": x, "y": y, "w": w, "h": h, "en": round(en, 2), "entra": "corte", "z": z, "semilla": semilla, "datos": ({"quita": round(quita, 2)} if quita is not None else {})}]
+
+
+def gris(capa, en, vuelve=None, nivel=0.15):
+    """La capa pasa de color a gris en `en` (y de gris a color en `vuelve`): el tachado de la nota 35."""
+    capa.setdefault("apaga", []).append({"en": round(en, 2), "nivel": nivel, "dura": 0.6})
+    if vuelve is not None:
+        capa["apaga"].append({"en": round(vuelve, 2), "nivel": 1, "dura": 0.8})
+    return capa
+
+
+# ───────── suma gráfica (nota 26) ─────────
+def suma(sumandos, total, x, y, tiempos, w=300, paso=None, pie=44, z=0.3, sale=None, color=DORADO, piso=True):
+    """A + B = C con imágenes: `sumandos` y `total` son (src, rótulo). `tiempos`: un segundo por imagen (el signo entra con la
+    imagen que sigue). Todo centrado en (x, y); cada rótulo va pegado bajo su imagen."""
+    paso = paso or w * 1.5
+    n = len(sumandos) + 1
+    x0 = x - paso * (n - 1) / 2
+    capas = []
+    for i, (src, rot) in enumerate(list(sumandos) + [total]):
+        cx, t = x0 + paso * i, tiempos[i]
+        ult = i == n - 1
+        c = {"tipo": "imagen", "src": src, "x": round(cx), "y": y, "w": round(w * (1.15 if ult else 1)), "en": round(t, 2), "entra": "crece", "dura": 0.45, "peso": "pesado", "z": z, "piso": piso,
+             "etiqueta": {"texto": rot, "en": round(t + 0.15, 2), "lado": "abajo", "size": 30, "estilo": "nota"}}
+        if sale is not None:
+            c["sale"] = round(sale, 2)
+            c["etiqueta"]["hasta"] = round(sale, 2)
+        capas.append(c)
+        if i:
+            s = {"tipo": "texto", "texto": "=" if ult else "+", "x": round(cx - paso / 2), "y": y, "w": 120, "size": pie * 2.4, "color": color, "fuente": "titulo", "en": round(t - 0.1, 2), "entra": "crece", "dura": 0.3, "peso": "tenso", "z": z}
+            if sale is not None:
+                s["sale"] = round(sale, 2)
+            capas.append(s)
+    return capas
+
+
+# ───────── recorrido panorámico (nota 24) ─────────
+def panoramica(imagenes, en, dura, w=2640, solape=380, rotulos=(), nivel=0.92, peso="solemne", y=540, espera=0.0):
+    """Travelling lateral por varias imágenes que empalman (o una sola muy ancha): devuelve (capas, camara).
+
+    Las imágenes van una al lado de la otra con `solape` px de fundido entre vecinas (máscara de borde suave). La cámara de la
+    Mesa parte en la primera y llega al centro de la última en `dura` s desde `en`. `rotulos`: (texto, índice de imagen[, tamaño]):
+    cada uno entra cuando su imagen llega a medio cuadro y dura al menos 2 s (§20.10).
+    """
+    n = len(imagenes)
+    paso = w - solape
+    capas, xs = [], [960 + paso * i for i in range(n)]
+    destino = xs[-1]
+    if n == 1 and w > 1920:        # una sola imagen muy ancha: empieza por su borde izquierdo y termina en el derecho
+        xs, destino = [w / 2], w - 960
+    suave = round(solape / w * 100 / 2, 1)
+    for i, src in enumerate(imagenes):
+        c = {"tipo": "imagen", "src": src, "x": xs[i], "y": y, "w": w, "en": 0, "entra": "corte", "sombra": False, "mueve": [], "apaga": [{"en": 0, "nivel": nivel, "dura": 0.01}]}
+        if i == 0:
+            c["id"] = "fondo"
+        if n > 1:
+            c["mascara"] = {"x0": 0 if i == 0 else suave * 2, "x1": 100 if i == n - 1 else 100 - suave * 2, "y0": -10, "y1": 110, "suave": suave * 2}
+        capas.append(c)
+    cam = [{"en": round(en + espera, 2), "dura": dura, "x": destino, "y": 540, "escala": 1.0, "peso": peso}]
+    # cuándo pasa el centro de cada imagen por el centro del cuadro (aprox.: el peso solemne va de 0 a 1 con forma de S)
+    for r in rotulos:
+        texto, i = r[0], r[1]
+        size = r[2] if len(r) > 2 else 44
+        f = i if n == 1 else i / max(1, n - 1)       # con una sola imagen, `i` es la fracción del recorrido (0 a 1)
+        i = 0 if f <= 0 else (n - 1 if f >= 1 else 1)
+        u = 0.5 - math.asin(max(-1, min(1, 1 - 2 * f))) / math.pi     # inversa de una S de coseno
+        t = en + espera + dura * u
+        lee = max(2.0, len(texto if isinstance(texto, str) else " ".join(texto)) / 17 + 1.0)
+        a = max(en + 0.3, t - lee / 2) if 0 < f < 1 else (en if f <= 0 else t - 0.6)
+        capas.append({"tipo": "texto", "texto": texto, "x": 960, "y": 170, "w": 1500, "en": round(a, 2), **({"sale": round(max(a + lee, en + espera + 0.6 if f <= 0 else 0), 2)} if f < 1 else {}), "size": size, "color": "papel", "fuente": "imprenta", "respaldo": True, "fija": True})
+    return capas, cam
+
+
+# ───────── mascotas (§20.3 y §20.4) ─────────
+MASC = "compartido/imagenes/expediente/mascotas/"
+# ciclos por especie: nombre → (cuadros de la hoja, cuadros por segundo, ida y vuelta). Solo entran los cuadros que existen en public/.
+def _c(nombre, n):
+    return [f"ciclos/{nombre}-{i}" for i in range(1, n + 1)]
+
+
+CICLOS = {
+    "cuervo": {"vuela": (_c("vuelo-der", 8), 12, False), "aterriza": (_c("aterriza-der", 4), 1, False), "camina": (_c("camina-der", 6), 8, False), "espia": (_c("espia", 4), 1.6, True),
+               "espaldas": (_c("espaldas", 4), 6, False), "vuela-cono": (["vuela-cono", "vuela-cono-2"], 8, False), "vuela-moneda": (["vuela-moneda", "vuela-moneda-2"], 8, False)},
+    "gato": {"camina": (_c("camina-der", 8), 9, False), "asoma": (_c("asoma-der", 4), 3.2, False), "sentado": (_c("sentado", 4), 1.1, True), "espaldas": (_c("espaldas", 4), 6, False)},
+}
+# tamaño del lienzo de cada ciclo respecto de la mascota de pie (alto del lienzo / alto de la mascota parada)
+ESCALA_CICLO = {"cuervo": {"vuela": 0.9, "aterriza": 0.95, "camina": 0.85, "espia": 1.0, "espaldas": 0.85}, "gato": {"camina": 1.03, "asoma": 1.0, "sentado": 0.76, "espaldas": 1.03}}
+MIRA = {}       # cuadro → "izq" si en la hoja mira a la izquierda (por defecto, a la derecha)
+MEDIDAS = {}    # cuadro → tamaño respecto de la mascota de pie
+
+
+def ciclos_de(especie):
+    """Los ciclos de una especie con los cuadros que de verdad existen (los que faltan se saltan; un ciclo vacío no entra)."""
+    out = {}
+    for nombre, (cuadros, cps, vaiven) in CICLOS.get(especie, {}).items():
+        hay = [c for c in cuadros if (PUB / MASC / especie / (f"{c.rsplit('/', 1)[0]}/{especie}-{c.rsplit('/', 1)[1]}.png" if "/" in c else f"{especie}-{c}.png")).exists()]
+        if hay and (len(hay) > 1 or nombre == "aterriza"):
+            out[nombre] = {"cuadros": hay, "cps": cps, **({"vaiven": True} if vaiven else {})}
+    return out
+
+
+def mascota(especie, claves, alto=150, z=60, detras=False, sale=None, **kw):
+    """Los datos de una mascota para la escena Riel (`S.masc`) o para una capa `animal` de la Mesa, con sus ciclos."""
+    m = {"especie": especie, "alto": alto, "z": z, "detras": detras, "claves": claves, **kw}
+    c = ciclos_de(especie)
+    if c:
+        m["ciclos"] = c
+    mira = {k: v for k, v in MIRA.items() if k.startswith(especie + ":")}
+    if mira:
+        m["mira"] = {k.split(":", 1)[1]: v for k, v in mira.items()}
+    med = {k.split(":", 1)[1]: v for k, v in MEDIDAS.items() if k.startswith(especie + ":")}
+    for nombre, k in ESCALA_CICLO.get(especie, {}).items():
+        for cuadro in c.get(nombre, {}).get("cuadros", []):
+            med.setdefault(cuadro, k)
+    if med:
+        m["medidas"] = med
+    if sale is not None:
+        m["sale"] = round(sale, 2)
+    return m
+
+
+def animal(especie, claves, alto=150, fija=False, sale=None, **kw):
+    """Una mascota como capa de la Mesa (dentro de una foto, o fija encima del cuadro)."""
+    return {"tipo": "animal", "x": 960, "y": 540, "en": round(claves[0]["en"], 2), "entra": "corte", "fija": fija, "datos": mascota(especie, claves, alto, sale=sale, **kw)}
+
+
+def vuelo(x0, y0, x1, y1, en, dura=1.1, pose_final="ladeado", alto=None):
+    """Claves de un cuervo que llega volando de (x0, y0) y se posa en (x1, y1): entra desvaneciéndose, mira hacia donde va, aterriza."""
+    a = {"en": round(en, 2), "x": x0, "y": y0, "pose": "vuela", "opacidad": 0, **({"alto": alto} if alto else {})}
+    return [a, {"en": round(en + 0.02, 2), "dura": dura, "x": x1, "y": y1, "pose": "vuela", "opacidad": 1}, {"en": round(en + dura + 0.05, 2), "x": x1, "y": y1, "pose": pose_final}]
+
+
+def se_va(x1, y1, x2, y2, en, dura=1.2, pose="vuela"):
+    """Claves de salida: vuela (o camina) hasta (x2, y2) y se desvanece al final: nunca desaparece de golpe."""
+    return [{"en": round(en, 2), "dura": dura, "x": x2, "y": y2, "pose": pose}, {"en": round(en + dura * 0.6, 2), "dura": dura * 0.4, "x": x2, "y": y2, "pose": pose, "opacidad": 0}]
+
+
+# ───────── mapa de apertura (nota 1) ─────────
+def xy_mapa(encuadre, w, lon, lat):
+    """El mismo punto que `xyMapa()` de MapaPapel.tsx: px dentro de la caja del mapa (ancho `w`)."""
+    o, _, e, n = encuadre
+    k = w / math.radians(e - o)
+    m = lambda la: math.log(math.tan(math.pi / 4 + math.radians(la) / 2))   # noqa: E731
+    return math.radians(lon - o) * k, (m(n) - m(lat)) * k
+
+
+def apertura_mapa(lugares, principal, t_zoom, dura_zoom=2.6, encuadre=(-86.5, -24.5, -58.5, -4.2), titulo=None, medallon=None, t_medallon=None, acerca=14, fuente_mapa=None, extra=(),
+                  imagen=None, w_mapa=1920, en_pantalla=(1050, 560), funde=0.9):
+    """El episodio abre en un mapa; se ubica el lugar (`principal`: nombre de uno de `lugares`), cae el medallón a su lado y la
+    cámara entra de una sola vez en ese punto: el mapa se funde y debajo ya está la foto del lugar (la escena de debajo).
+
+    `imagen`: {"src", "tam": [a, b]} de un mapa ilustrado equirrectangular cuyo borde es `encuadre` = (oeste, sur, este, norte);
+    sin ella, el mapa de costas dibujado (`MapaPapel`, Mercator). `w_mapa`: ancho del mapa en px del cuadro; `en_pantalla`:
+    dónde cae el lugar principal. Devuelve (capas, camara, t_fin) para `S.encima` y `S.encima_camara`.
+    """
+    W, Hh = 1920, 1080
+    lp = next(l for l in lugares if l["nombre"] == principal)
+    if imagen:
+        h_mapa = w_mapa * imagen["tam"][1] / imagen["tam"][0]
+        o, s_, e, n = encuadre
+        px, py = (lp["lon"] - o) / (e - o) * w_mapa, (n - lp["lat"]) / (n - s_) * h_mapa
+    else:
+        h_mapa = Hh * w_mapa / W
+        px, py = xy_mapa(encuadre, w_mapa, lp["lon"], lp["lat"])
+    hx, hy = en_pantalla
+    x0, y0 = hx - px, hy - py                       # esquina del mapa en el cuadro
+    t_fin = round(t_zoom + dura_zoom, 2)
+    mapa = {"tipo": "mapa", "x": round(x0 + w_mapa / 2, 1), "y": round(y0 + h_mapa / 2, 1), "w": w_mapa, "h": round(h_mapa, 1), "en": 0, "entra": "corte", "sale": round(t_fin - funde, 2), "sombra": False,
+            "datos": {"encuadre": list(encuadre), "lugares": lugares, "apaga": round(t_zoom - 0.1, 2)}}
+    if imagen:
+        mapa["src"] = imagen["src"]
+    capas = [{"tipo": "velo", "color": "#d9cfb4", "x": 960, "y": 540, "en": 0, "entra": "corte", "sale": round(t_fin - funde, 2), "fija": True, "opacidad": 1}, mapa]
+    if titulo:
+        capas.append({"tipo": "texto", "texto": titulo, "x": 400, "y": 150, "w": 640, "size": 40, "color": "papel", "fuente": "imprenta", "respaldo": True, "en": 0.3, "sale": round(t_zoom - 0.2, 2), "fija": True})
+    capas += list(extra)
+    if medallon:
+        tm = t_medallon if t_medallon is not None else t_zoom - 2.5
+        capas.append({"tipo": "imagen", "src": medallon["src"], "x": round(hx + medallon.get("dx", 190), 1), "y": round(hy + medallon.get("dy", -150), 1), "w": medallon.get("w", 230), "en": round(tm, 2), "entra": "cae", "dura": 0.5, "z": 0,
+                      "sale": round(t_zoom + 0.35, 2), **({"etiqueta": {"texto": medallon["rotulo"], "en": round(tm + 0.4, 2), "lado": medallon.get("lado", "der"), "size": 28, "hasta": round(t_zoom + 0.2, 2)}} if medallon.get("rotulo") else {})})
+    if fuente_mapa:
+        capas.append({"tipo": "texto", "texto": fuente_mapa, "x": 1500, "y": 1040, "w": 800, "size": 20, "color": "#6b5332", "fuente": "mono", "en": 0.4, "sale": round(t_zoom, 2), "fija": True})
+    camara = [{"en": round(t_zoom, 2), "dura": dura_zoom, "x": round(hx, 1), "y": round(hy, 1), "escala": acerca, "peso": "solemne", "log": True}]
+    return capas, camara, t_fin
+
+
+# ───────── cierre en negro (nota 45, §20.13) ─────────
+def cierre_negro(en, fin, titulo, sobre="PRÓXIMO EPISODIO", sub=None, mascotas=(), t_titulo=None, funde=1.4):
+    """Todo queda en negro, las mascotas cruzan y salen, y al centro, grande, el título del próximo episodio.
+
+    Devuelve capas fijas para `S.encima`. `mascotas`: capas `animal` (con `fija=True`) que caminan o vuelan y salen del cuadro.
+    """
+    tt = t_titulo if t_titulo is not None else en + funde + 0.6
+    capas = [{"tipo": "velo", "color": "#0b0a09", "x": 960, "y": 540, "en": round(en, 2), "entra": "aparece", "dura": funde, "peso": "solemne", "fija": True, "opacidad": 1}]
+    capas += [{"tipo": "texto", "texto": sobre, "x": 960, "y": 400, "w": 1700, "size": 46, "color": "ocre", "fuente": "mono", "en": round(tt, 2), "entra": "aparece", "dura": 0.8, "fija": True},
+              {"tipo": "texto", "texto": titulo, "x": 960, "y": 520, "w": 1800, "size": 150, "color": "papel", "fuente": "titulo", "en": round(tt + 0.5, 2), "entra": "crece", "dura": 0.9, "peso": "solemne", "fija": True}]
+    if sub:
+        capas.append({"tipo": "texto", "texto": sub, "x": 960, "y": 660, "w": 1700, "size": 34, "color": "papel", "fuente": "imprenta", "en": round(tt + 1.6, 2), "entra": "aparece", "dura": 0.8, "fija": True, "opacidad": 0.85})
+    capas += list(mascotas)
+    return capas

@@ -1,0 +1,749 @@
+{
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/mapas/mapa-virreinato-peru.jpg": {
+  "tam": [
+   3312,
+   2480
+  ],
+  "proyeccion": "equirrectangular (lineal en longitud y latitud)",
+  "encuadre": {
+   "lon_izquierda": -92.0,
+   "lon_derecha": -53.0,
+   "lat_arriba": 4.25,
+   "lat_abajo": -25.0
+  },
+  "formula": "x = (lon − lon_izquierda) / (lon_derecha − lon_izquierda) × ancho ;  y = (lat_arriba − lat) / (lat_arriba − lat_abajo) × alto",
+  "ciudades_px": {
+   "Lima": [
+    1270,
+    1382
+   ],
+   "Huancavelica": [
+    1446,
+    1445
+   ],
+   "Potosí": [
+    2229,
+    2020
+   ],
+   "Cusco": [
+    1701,
+    1507
+   ],
+   "Quito": [
+    1146,
+    379
+   ],
+   "Pisco": [
+    1342,
+    1523
+   ],
+   "Callao": [
+    1261,
+    1383
+   ],
+   "Tinta": [
+    1749,
+    1559
+   ],
+   "Arica": [
+    1842,
+    1927
+   ],
+   "Guayaquil": [
+    1028,
+    546
+   ],
+   "Lago Titicaca (centro)": [
+    1924,
+    1704
+   ]
+  },
+  "cotejo_costa": {
+   "contra": "Natural Earth 1:50m (world-atlas, dominio público)",
+   "iou_tierra": 0.9648,
+   "nota": "la costa generada calca la real; el lago Titicaca es un polígono aproximado nuestro"
+  }
+ },
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/mapas/mapa-virreinato-peru-original.png": [
+  3312,
+  2480
+ ],
+ "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-felipe-iv.png": [
+  2048,
+  2048
+ ],
+ "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-felipe-v.png": [
+  2048,
+  2048
+ ],
+ "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tupac-amaru.png": [
+  2048,
+  2048
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-curaca.png": [
+  648,
+  648
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-cura-doctrinero.png": [
+  648,
+  648
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-clerigo.png": [
+  648,
+  648
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-intendente.png": [
+  648,
+  648
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez-residencia.png": [
+  648,
+  648
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png": [
+  648,
+  648
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/gato-thug-base.png": [
+  2554,
+  2160
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/gato-thug-brillo.png": [
+  2554,
+  2160
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/gato-thug-guino.png": [
+  2554,
+  2160
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-izq-1.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-der-1.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-izq-2.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-der-2.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-izq-3.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-der-3.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-izq-4.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-der-4.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-izq-5.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-der-5.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-izq-6.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-der-6.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-izq-7.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-der-7.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-izq-8.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-vuelo-der-8.png": [
+  612,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-aterriza-izq-1.png": [
+  785,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-aterriza-der-1.png": [
+  785,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-aterriza-izq-2.png": [
+  785,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-aterriza-der-2.png": [
+  785,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-aterriza-izq-3.png": [
+  785,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-aterriza-der-3.png": [
+  785,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-aterriza-izq-4.png": [
+  785,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-aterriza-der-4.png": [
+  785,
+  706
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-espia-1.png": [
+  632,
+  815
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-espia-2.png": [
+  632,
+  815
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-espia-3.png": [
+  632,
+  815
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-espia-4.png": [
+  632,
+  815
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-camina-der-1.png": [
+  620,
+  667
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-camina-izq-1.png": [
+  620,
+  667
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-camina-der-2.png": [
+  620,
+  667
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-camina-izq-2.png": [
+  620,
+  667
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-camina-der-3.png": [
+  620,
+  667
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-camina-izq-3.png": [
+  620,
+  667
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-camina-der-4.png": [
+  620,
+  667
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-camina-izq-4.png": [
+  620,
+  667
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-camina-der-5.png": [
+  620,
+  667
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-camina-izq-5.png": [
+  620,
+  667
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-camina-der-6.png": [
+  620,
+  667
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-camina-izq-6.png": [
+  620,
+  667
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-der-1.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-izq-1.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-der-2.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-izq-2.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-der-3.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-izq-3.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-der-4.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-izq-4.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-der-5.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-izq-5.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-der-6.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-izq-6.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-der-7.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-izq-7.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-der-8.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-camina-izq-8.png": [
+  515,
+  733
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-asoma-der-1.png": [
+  519,
+  965
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-asoma-izq-1.png": [
+  519,
+  965
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-asoma-der-2.png": [
+  519,
+  965
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-asoma-izq-2.png": [
+  519,
+  965
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-asoma-der-3.png": [
+  519,
+  965
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-asoma-izq-3.png": [
+  519,
+  965
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-asoma-der-4.png": [
+  519,
+  965
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-asoma-izq-4.png": [
+  519,
+  965
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-sentado-1.png": [
+  586,
+  885
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-sentado-2.png": [
+  586,
+  885
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-sentado-3.png": [
+  586,
+  885
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-sentado-4.png": [
+  586,
+  885
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-espaldas-1.png": [
+  441,
+  725
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-espaldas-2.png": [
+  441,
+  725
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-espaldas-3.png": [
+  441,
+  725
+ ],
+ "compartido/imagenes/expediente/mascotas/gato/ciclos/gato-espaldas-4.png": [
+  441,
+  725
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-espaldas-1.png": [
+  325,
+  639
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-espaldas-2.png": [
+  325,
+  639
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-espaldas-3.png": [
+  325,
+  639
+ ],
+ "compartido/imagenes/expediente/mascotas/cuervo/ciclos/cuervo-espaldas-4.png": [
+  325,
+  639
+ ],
+ "compartido/imagenes/expediente/recortes/contrabando-telas.png": [
+  860,
+  665
+ ],
+ "compartido/imagenes/expediente/recortes/contrabando-loza.png": [
+  890,
+  777
+ ],
+ "compartido/imagenes/expediente/recortes/contrabando-barriles.png": [
+  828,
+  692
+ ],
+ "compartido/imagenes/expediente/recortes/contrabando-botellas.png": [
+  881,
+  716
+ ],
+ "compartido/imagenes/expediente/recortes/contrabando-encajes.png": [
+  924,
+  697
+ ],
+ "compartido/imagenes/expediente/recortes/contrabando-cuchilleria.png": [
+  840,
+  732
+ ],
+ "compartido/imagenes/expediente/recortes/corona-real.png": [
+  725,
+  736
+ ],
+ "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png": [
+  777,
+  703
+ ],
+ "compartido/imagenes/expediente/recortes/nombramiento-sello.png": [
+  776,
+  829
+ ],
+ "compartido/imagenes/expediente/recortes/silla-cargo.png": [
+  563,
+  755
+ ],
+ "compartido/imagenes/expediente/recortes/guerra-europa.png": [
+  1282,
+  738
+ ],
+ "compartido/imagenes/expediente/recortes/barras-plata-muro.png": [
+  980,
+  649
+ ],
+ "compartido/imagenes/expediente/recortes/barras-plata-pila-grande.png": [
+  1324,
+  965
+ ],
+ "compartido/imagenes/expediente/recortes/barra-plata-suelta-1.png": [
+  491,
+  357
+ ],
+ "compartido/imagenes/expediente/recortes/barra-plata-suelta-2.png": [
+  499,
+  296
+ ],
+ "compartido/imagenes/expediente/recortes/barra-plata-suelta-3.png": [
+  402,
+  434
+ ],
+ "compartido/imagenes/expediente/recortes/barras-plata-muro-mosaico.jpg": {
+  "tam": [
+   916,
+   580
+  ],
+  "repetible_en_x": true,
+  "repetible_en_y": true
+ },
+ "compartido/imagenes/expediente/recortes/monedas-oro-monton.png": [
+  1164,
+  983
+ ],
+ "compartido/imagenes/expediente/recortes/monedas-oro-pilas.png": [
+  722,
+  973
+ ],
+ "compartido/imagenes/expediente/recortes/moneda-oro-1.png": [
+  348,
+  345
+ ],
+ "compartido/imagenes/expediente/recortes/moneda-oro-2.png": [
+  205,
+  349
+ ],
+ "compartido/imagenes/expediente/recortes/moneda-oro-3.png": [
+  328,
+  319
+ ],
+ "compartido/imagenes/expediente/recortes/moneda-oro-4.png": [
+  322,
+  322
+ ],
+ "compartido/imagenes/expediente/recortes/moneda-oro-5.png": [
+  307,
+  318
+ ],
+ "compartido/imagenes/expediente/recortes/moneda-oro-6.png": [
+  365,
+  208
+ ],
+ "compartido/imagenes/expediente/recortes/moneda-oro-7.png": [
+  295,
+  359
+ ],
+ "compartido/imagenes/expediente/recortes/moneda-oro-8.png": [
+  353,
+  352
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/costa-dia/cielo.jpg": {
+  "tam": [
+   3456,
+   1648
+  ],
+  "repetible_en_x": true
+ },
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/costa-dia/mar.jpg": {
+  "tam": [
+   3456,
+   1648
+  ],
+  "repetible_en_x": true
+ },
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/costa-dia/costa.png": [
+  3840,
+  1648
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/nubes/nube-1.png": [
+  1217,
+  180
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/nubes/nube-2.png": [
+  882,
+  310
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/nubes/nube-3.png": [
+  351,
+  241
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/nubes/nube-4.png": [
+  1199,
+  562
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/nubes/nube-5.png": [
+  850,
+  121
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/nubes/nube-6.png": [
+  632,
+  247
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/nubes/nube-1-noche.png": [
+  1217,
+  180
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/nubes/nube-2-noche.png": [
+  882,
+  310
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/nubes/nube-3-noche.png": [
+  351,
+  241
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/nubes/nube-4-noche.png": [
+  1199,
+  562
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/nubes/nube-5-noche.png": [
+  850,
+  121
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/nubes/nube-6-noche.png": [
+  632,
+  247
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/playa-noche/cielo.jpg": {
+  "tam": [
+   3456,
+   1648
+  ],
+  "repetible_en_x": true
+ },
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/playa-noche/mar.jpg": {
+  "tam": [
+   3456,
+   1648
+  ],
+  "repetible_en_x": true
+ },
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/playa-noche/costa.png": [
+  3840,
+  1648
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/playa-noche/luna.png": [
+  469,
+  468
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/playa-noche/reflejo-luna-1.png": [
+  408,
+  1073
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/playa-noche/reflejo-luna-2.png": [
+  401,
+  1074
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/playa-noche/nube-noche-larga.png": [
+  1310,
+  371
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/londres/cielo.jpg": {
+  "tam": [
+   3456,
+   1648
+  ],
+  "repetible_en_x": true
+ },
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/londres/londres-sin-cielo.png": [
+  2688,
+  1520
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/capas/obraje/obraje-patio-sin-cielo.png": [
+  2688,
+  1520
+ ],
+ "compartido/imagenes/expediente/barcos/lancha-fardos-remada-1.png": [
+  1286,
+  529
+ ],
+ "compartido/imagenes/expediente/barcos/lancha-fardos-remada-2.png": [
+  1286,
+  529
+ ],
+ "compartido/imagenes/expediente/barcos/lancha-fardos-remada-3.png": [
+  1286,
+  529
+ ],
+ "compartido/imagenes/expediente/barcos/lancha-fardos-remada-4.png": [
+  1286,
+  529
+ ],
+ "compartido/imagenes/expediente/barcos/lancha-fardos-remada-1-noche.png": [
+  1286,
+  529
+ ],
+ "compartido/imagenes/expediente/barcos/lancha-fardos-remada-2-noche.png": [
+  1286,
+  529
+ ],
+ "compartido/imagenes/expediente/barcos/lancha-fardos-remada-3-noche.png": [
+  1286,
+  529
+ ],
+ "compartido/imagenes/expediente/barcos/lancha-fardos-remada-4-noche.png": [
+  1286,
+  529
+ ],
+ "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-1.png": [
+  885,
+  681
+ ],
+ "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-2.png": [
+  885,
+  681
+ ],
+ "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-3.png": [
+  885,
+  681
+ ],
+ "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-4.png": [
+  885,
+  681
+ ],
+ "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-5.png": [
+  885,
+  681
+ ],
+ "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-6.png": [
+  885,
+  681
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/recorrido-mina-almacen.jpg": {
+  "tam": [
+   10640,
+   1648
+  ],
+  "costuras_x": [
+   3428,
+   7101
+  ],
+  "desfase_vertical_px": [
+   0,
+   -16,
+   -48
+  ]
+ },
+ "compartido/imagenes/expediente/escenarios/mineria/mineral-molido.png": [
+  624,
+  419
+ ],
+ "compartido/imagenes/expediente/escenarios/mineria/gota-mercurio.png": [
+  390,
+  286
+ ],
+ "compartido/imagenes/expediente/escenarios/mineria/pella-amalgama.png": [
+  454,
+  411
+ ],
+ "compartido/imagenes/expediente/escenarios/mineria/amalgama-en-cuenco.png": [
+  677,
+  630
+ ],
+ "compartido/imagenes/expediente/escenarios/mineria/pina-esponjosa.png": [
+  396,
+  433
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/juicio-residencia.jpg": [
+  2688,
+  1520
+ ],
+ "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/fig-acreedores-lima.png": [
+  2688,
+  1512
+ ]
+}

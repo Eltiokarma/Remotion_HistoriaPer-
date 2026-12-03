@@ -4753,27 +4753,52 @@
      "h-cifra-1822": {
       "en": -1,
       "etiqueta": false,
-      "foco": []
+      "foco": [
+       [
+        -1,
+        2.78
+       ]
+      ]
      },
      "h-abogado-1823": {
       "en": -1,
       "etiqueta": true,
-      "foco": []
+      "foco": [
+       [
+        -1,
+        3.18
+       ]
+      ]
      },
      "h-75-de-100": {
       "en": -1,
       "etiqueta": false,
-      "foco": []
+      "foco": [
+       [
+        -1,
+        3.58
+       ]
+      ]
      },
      "h-segundo-anuncio": {
       "en": -1,
       "etiqueta": true,
-      "foco": []
+      "foco": [
+       [
+        -1,
+        3.98
+       ]
+      ]
      },
      "h-impago-anuncio": {
       "en": -1,
       "etiqueta": true,
-      "foco": []
+      "foco": [
+       [
+        -1,
+        4.38
+       ]
+      ]
      },
      "h-san-martin-1820": {
       "en": 6.88,
@@ -5705,6 +5730,31 @@
         "pose": "vuela"
        }
       ],
+      "ciclos": {
+       "vuela": {
+        "cuadros": [
+         "vuela-arriba",
+         "vuela-abajo"
+        ],
+        "cps": 10,
+        "vaiven": true
+       },
+       "aterriza": {
+        "cuadros": [
+         "aterriza"
+        ],
+        "cps": 1
+       },
+       "mira": {
+        "cuadros": [
+         "ladeado",
+         "frente",
+         "ladeado",
+         "perfil"
+        ],
+        "cps": 0.8
+       }
+      },
       "sale": 112.28
      }
     ],
@@ -17899,6 +17949,31 @@
         "voltea": true
        }
       ],
+      "ciclos": {
+       "vuela": {
+        "cuadros": [
+         "vuela-arriba",
+         "vuela-abajo"
+        ],
+        "cps": 10,
+        "vaiven": true
+       },
+       "aterriza": {
+        "cuadros": [
+         "aterriza"
+        ],
+        "cps": 1
+       },
+       "mira": {
+        "cuadros": [
+         "ladeado",
+         "frente",
+         "ladeado",
+         "perfil"
+        ],
+        "cps": 0.8
+       }
+      },
       "sale": 66.44
      }
     ],
@@ -20325,7 +20400,12 @@
      "h-la-fuente-1823": {
       "en": -1,
       "etiqueta": false,
-      "foco": []
+      "foco": [
+       [
+        -1,
+        2.15
+       ]
+      ]
      },
      "h-segundo-1825": {
       "en": 2.12,
@@ -22487,7 +22567,12 @@
       "texto": "LO DEPONE, 1823",
       "en": -1,
       "lado": 1,
-      "foco": [],
+      "foco": [
+       [
+        -1,
+        2.35
+       ]
+      ],
       "curva": 0.2
      },
      {
@@ -22503,7 +22588,12 @@
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
       "en": -1,
       "lado": -1,
-      "foco": [],
+      "foco": [
+       [
+        -1,
+        0.7
+       ]
+      ],
       "curva": -0.2
      },
      {
@@ -22619,6 +22709,31 @@
         "alto": 170
        }
       ],
+      "ciclos": {
+       "vuela": {
+        "cuadros": [
+         "vuela-arriba",
+         "vuela-abajo"
+        ],
+        "cps": 10,
+        "vaiven": true
+       },
+       "aterriza": {
+        "cuadros": [
+         "aterriza"
+        ],
+        "cps": 1
+       },
+       "mira": {
+        "cuadros": [
+         "ladeado",
+         "frente",
+         "ladeado",
+         "perfil"
+        ],
+        "cps": 0.8
+       }
+      },
       "sale": 58.88
      }
     ],
@@ -30911,7 +31026,12 @@
      "h-aduaneros": {
       "en": -1,
       "etiqueta": false,
-      "foco": []
+      "foco": [
+       [
+        -1,
+        2.53
+       ]
+      ]
      },
      "h-islas": {
       "en": 1.62,
@@ -36595,7 +36715,12 @@
      "h-acta-quiros": {
       "en": -1,
       "etiqueta": false,
-      "foco": []
+      "foco": [
+       [
+        -1,
+        1.53
+       ]
+      ]
      },
      "h-consignacion": {
       "en": 6.14,
@@ -39947,6 +40072,31 @@
         "pose": "papel-frente"
        }
       ],
+      "ciclos": {
+       "vuela": {
+        "cuadros": [
+         "vuela-arriba",
+         "vuela-abajo"
+        ],
+        "cps": 10,
+        "vaiven": true
+       },
+       "aterriza": {
+        "cuadros": [
+         "aterriza"
+        ],
+        "cps": 1
+       },
+       "mira": {
+        "cuadros": [
+         "ladeado",
+         "frente",
+         "ladeado",
+         "perfil"
+        ],
+        "cps": 0.8
+       }
+      },
       "sale": 88.52
      }
     ],
@@ -42905,12 +43055,22 @@
      "h-cuarta-parte": {
       "en": -1,
       "etiqueta": false,
-      "foco": []
+      "foco": [
+       [
+        -1,
+        0.7
+       ]
+      ]
      },
      "h-quinta-parte": {
       "en": -1,
       "etiqueta": false,
-      "foco": []
+      "foco": [
+       [
+        -1,
+        0.7
+       ]
+      ]
      },
      "h-decreto-1842": {
       "en": 2.5,
@@ -46847,6 +47007,31 @@
         "alto": 120
        }
       ],
+      "ciclos": {
+       "vuela": {
+        "cuadros": [
+         "vuela-arriba",
+         "vuela-abajo"
+        ],
+        "cps": 10,
+        "vaiven": true
+       },
+       "aterriza": {
+        "cuadros": [
+         "aterriza"
+        ],
+        "cps": 1
+       },
+       "mira": {
+        "cuadros": [
+         "ladeado",
+         "frente",
+         "ladeado",
+         "perfil"
+        ],
+        "cps": 0.8
+       }
+      },
       "sale": 71.78
      },
      {
@@ -46909,6 +47094,31 @@
         "alto": 100
        }
       ],
+      "ciclos": {
+       "vuela": {
+        "cuadros": [
+         "vuela-arriba",
+         "vuela-abajo"
+        ],
+        "cps": 10,
+        "vaiven": true
+       },
+       "aterriza": {
+        "cuadros": [
+         "aterriza"
+        ],
+        "cps": 1
+       },
+       "mira": {
+        "cuadros": [
+         "ladeado",
+         "frente",
+         "ladeado",
+         "perfil"
+        ],
+        "cps": 0.8
+       }
+      },
       "sale": 125.3
      },
      {
