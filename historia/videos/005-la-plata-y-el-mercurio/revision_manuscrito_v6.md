@@ -172,3 +172,7 @@ Solo queda una observación de oído, opcional y que no condiciona la fe: la fra
 **Sigue pendiente, sin cambiar la voz:** reasignar en la tabla de piezas de la ESC 9 la pieza `ENTRE 1,3 Y 2,3 MILLONES` (pasa a `2,0 MILLONES · 1750-1759`) y las anclas que ya no existen. La prisión de Alasta queda [VERIFICAR] en Brown (2004), aunque la voz no da su fecha.
 
 **Doy fe** del texto final de la ESC 6 (desde «Madrid ya había aceptado relevarlo») y de la ESC 9: 0 altas y 0 medias. Queda una baja («hecho por lo bajo») que recomiendo corregir antes de grabar.
+
+### Lo que se hizo con la segunda pasada
+
+La baja de 9.3 se aplicó antes de grabar: «…provisional y conservador: **calculado** por lo bajo.» (la toma de s09 se grabó con esa frase). La sugerencia opcional de 9.11 no se aplicó: la prueba de comprensión mostró que el oyente necesitaba oír que los seis van «aparte»; queda como decisión de Gerson al oír.
