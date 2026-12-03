@@ -596,3 +596,47 @@ Quien escribe una escena dice **qué** va y **cuándo**; **dónde** cabe lo resu
 
 Lo que el programa no mide se sigue mirando en hojas de cuadros (`node scripts/cuadros_episodio.mjs <video> <carpeta> 3`): una
 mascota sobre un cartel, un texto dentro de una imagen, el equilibrio de masas.
+
+## 23. Notas de Gerson al Ep. 1 A6 (2026-12-03): texto, expresiones, foco de luz y riel con memoria
+
+Gerson vio el A6 y pidió **anotar y estudiar antes de renderizar**: estos cambios valen para todos los episodios, para no
+rehacer cada uno varias veces. Sus notas literales están en `005-la-plata-y-el-mercurio/revision_gerson_A6_2026-12-03.md`.
+Lo que sigue son las reglas que salen de ahí. Las marcadas *(por construir)* todavía no están en el motor.
+
+1. **El texto puede ser más expresivo.** La tipografía y su color se auditan con `teoria-del-color` y `diseno-y-animacion`,
+   aplicadas solo al texto. La auditoría y sus propuestas están en `005-…/auditoria_texto_sellos_2026-12-03.md`; lo que de ahí
+   se apruebe pasa a esta sección como regla. Siguen valiendo: no se deforma el texto que se lee, tres niveles de letra
+   (§22) y el rojo reservado.
+2. **Los sellos se tienen que notar.** Hoy varios no se distinguen de su fondo por falta de contraste. Se corrigen con
+   medida (misma auditoría), sin chocar con los dos colores de los bandos.
+3. **Más expresiones por personaje, según el contexto** *(por construir en el motor)*. Cada personaje con rostro tiene de
+   tres a cinco expresiones o poses, y cada una se ata a un momento del guion, como ya se hizo con Amat. Los grupos y figuras
+   que actúan (los criollos que denuncian a Amat, la mula del reparto, los trabajadores de la mina) llevan **ciclos de varios
+   cuadros**, como las mascotas. Una expresión interpreta el contexto que narra el guion; no afirma un hecho nuevo.
+4. **Las siluetas también actúan.** Un medallón sin rostro expresa con la postura: hombros, cabeza, manos, sombrero. Sigue
+   siendo silueta: no se le inventa cara.
+5. **Túpac Amaru II se muestra digno y firme.** Es un símbolo nacional: de pie, heroico sin triunfalismo. No como santo ni
+   vulnerable. No hay retrato del natural confirmado, y eso se dice en `fuentes.md`.
+6. **El riel muestra de dónde venimos** *(por construir)*. Además del cursor principal, el riel deja a la vista las **dos
+   fechas recientes** de la historia (las dos últimas que la voz nombró, o el hito del que parte la cuenta), más apagadas que
+   el cursor: menos brillo, menos opacidad, sin color vivo. Sirven para anclarse y para leer distancias: cuántos años pasaron
+   entre la salida de Amat y la ejecución de Túpac Amaru, o entre la llegada de Ulloa a Quito y su llegada a Huancavelica.
+   Cuando la distancia importa, se escribe entre las dos marcas («19 años»). Vale la regla de §17: ninguna fecha aparece en
+   el riel antes de que la voz la nombre, y toda fecha tiene fuente en `linea.json`.
+7. **Luz de foco en el corcho** *(por construir)*. Cuando el corcho muestra varias piezas (una cuenta breve, un travelling,
+   un cambio de foco), la pieza de la que habla la voz se ilumina y el resto queda un poco en sombra. Si un tramo explica a
+   tres actores, la luz pasa de uno a otro con la voz. La luz se mueve con peso (entra y sale despacio, nunca de golpe) y se
+   suma al desenfoque de 20 % de §20; no lo reemplaza. Lo que queda en sombra sigue legible.
+8. **Una foto nunca muestra la imagen de otra.** En 1:14 del A6, al oscurecerse las fotos, dos piezas muestran la de
+   Huancavelica; el mismo fallo aparece en otras transiciones. Causa y corrección en
+   `005-…/bug_fotos_transicion_2026-12-03.md`. El constructor tiene que fallar si vuelve a pasar.
+9. **La música y los efectos se generan desde Higgsfield** (decisión de Gerson, 2026-12-03). Cambia la costumbre anterior,
+   en la que Gerson generaba la música en Suno a mano; los prompts siguen cumpliendo `docs/REGLAS_SUNO.md`. Qué se generó y
+   qué falta: `005-…/recursos_sonido_2026-12-03.md`. El plan de dónde entra y sale cada pista es el §4 de
+   `005-…/auditoria_sonido_2026-12-03.md`.
+10. **Quién hace qué.** La orquestación va con Fable 5.2; las tareas secundarias (auditorías, generación de recursos,
+    correcciones acotadas), con Opus 5.5.
+
+**Orden para el A7 del Ep. 1 y para los demás episodios.** Primero se cierran en datos y motor los puntos 1 a 8, con cuadros
+sueltos; después se integra el sonido; al final, un solo render. El Ep. 2 no se renderiza de nuevo hasta que su constructor
+pase con el motor nuevo (21 errores pendientes, `revision_A6_2026-12-03.md` §7) y tenga aplicadas §20 a §23.
