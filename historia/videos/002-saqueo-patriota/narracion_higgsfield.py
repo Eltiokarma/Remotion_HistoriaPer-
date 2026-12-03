@@ -17,7 +17,7 @@ sin modificarlo, con tres cambios hechos aquí:
    `voz/` ni la caché de tomas de ElevenLabs (`voz-pruebas/tomas/`). Los tiempos van a
    `narracion_tiempos_higgsfield_v6.json`, no a `narracion_tiempos.json`.
 """
-import json, shutil, sys, tempfile
+import json, re, shutil, sys, tempfile
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -67,7 +67,8 @@ def palabras_whisper(f):
     ws = [w for sg in segs for w in (sg.words or [])]
     nar.EVENTOS.clear()
     nar.PALABRAS[:] = [(w.start, w.end) for w in ws]
-    return [(tk, w.start, w.end) for w in ws for tk in nar.tokens(w.word)]
+    # whisper escribe «1,200,000» con comas de miles; tokens() espera puntos («1.200.000»)
+    return [(tk, w.start, w.end) for w in ws for tk in nar.tokens(re.sub(r"(?<=\d),(?=\d{3}(?!\d))", ".", w.word))]
 
 
 def main(escenas):

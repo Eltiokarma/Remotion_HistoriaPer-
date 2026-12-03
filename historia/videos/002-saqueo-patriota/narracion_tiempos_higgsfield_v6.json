@@ -1,0 +1,49 @@
+{
+ "s00": {
+  "duracion": 39.631,
+  "frases": [
+   {
+    "texto": "Londres, octubre de mil ochocientos veintidós.",
+    "desde": 0.3,
+    "hasta": 3.18,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Al otro lado del mar, el Perú todavía pelea su guerra de independencia contra España, y no tiene con qué pagarla.",
+    "desde": 3.84,
+    "hasta": 10.48,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Ese mes firma su primer préstamo extranjero: un millón doscientas mil libras esterlinas.",
+    "desde": 10.94,
+    "hasta": 16.44,
+    "cubre": 0.7692307692307693
+   },
+   {
+    "texto": "Un abogado de la Corona británica opinó que ese contrato era nulo en la práctica, por usura.",
+    "desde": 17.94,
+    "hasta": 23.08,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Por cada cien libras que el Perú se comprometía a devolver, recibía setenta y cinco.",
+    "desde": 23.46,
+    "hasta": 27.54,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Con un segundo préstamo, el Perú recibió la mitad de todo lo prestado, y casi de inmediato dejó de pagar.",
+    "desde": 29.04,
+    "hasta": 35.14,
+    "cubre": 1.0
+   },
+   {
+    "texto": "¿Cómo nace endeudado un país que acaba de liberarse?",
+    "desde": 36.34,
+    "hasta": 39.14,
+    "cubre": 1.0
+   }
+  ]
+ }
+}
