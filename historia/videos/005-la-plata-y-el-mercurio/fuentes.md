@@ -870,3 +870,26 @@ No se usaron `ep2-recorrido_v1` (es del Ep. 2) ni las candidatas `-c1` de Eleven
 | De julio de 1776 a mayo de 1781: casi 5 años (4 años y 10 meses) | Cálculo con las dos fechas de arriba | [INF] |
 
 Las filas «El año de la ejecución de Túpac Amaru II» y «ESC 7 · la ejecución, sin fecha» (no se escribe `1781`) **quedan superadas desde el 3 de diciembre de 2026**, por el visto bueno de Gerson: la fecha (mayo de 1781, la plaza del Cuzco) viene de fuera de Quiroz y se declara así [EXT]. Las filas se conservan, tachadas, como rastro.
+
+## Conversión aproximada a soles de hoy (tanda 4 del A7, 3 de diciembre de 2026)
+
+**Cálculo nuestro, no está en Quiroz.** Método por sueldos, aprobado por Gerson el 3 de diciembre de 2026; el estudio completo, con los otros tres métodos y sus fuentes, está en [`equivalencia_pesos_soles_2026-12-03.md`](equivalencia_pesos_soles_2026-12-03.md). Va solo en pantalla, nunca en la voz (DIRECCION_EXPEDIENTE.md §26).
+
+| Dato | Dónde va | Cálculo y fuente | Marca |
+|---|---|---|---|
+| Método: 1 peso ≈ S/ 100 | nota larga (ESC 2) y nota corta (ESC 4, 6 y 8), como referencia en la esquina | Entonces: un trabajador minero libre, 4 pesos a la semana, unos 200 al año (Q, p. 85). Hoy: remuneración mínima minera S/ 1537,50 al mes desde el 1 de octubre de 2026 (DS 015-2026-TR; El Peruano, 1 de octubre de 2026): 18 450 a 21 525 soles al año, con o sin gratificaciones. 200 pesos ≈ 18 450-21 525 soles: 1 peso ≈ 92-108, unos 100 soles. Datos consultados el 3 de diciembre de 2026 | [INF] sobre [Q] y la norma; **[VERIFICAR]** la cifra minera en el texto del decreto o el portal del MTPE (solo la nota de El Peruano) |
+| `≈ 25 MILLONES DE SOLES DE HOY*` | pantalla, ESC 2, en el respiro de «Murió antes de llegar a Lima» | 250 000 pesos (Q, p. 71) × 100. El sueldo de la p. 85 es de los años de Ulloa: llevarlo a la década de 1690 es estirarlo (por precios de EE. UU. daría 79 millones) | [INF]; riesgo declarado en el estudio, §4 |
+| `≈ DE UNA A DOS SEMANAS DE TRABAJO EN LA MINA*` (sin soles) | pantalla, ESC 4, junto al tributo | Tributo de 4 a 9 pesos al año (Q, pp. 67-68 y n. 16) ÷ 4 pesos a la semana (Q, p. 85) = 1 a 2,25 semanas | [INF]; **[VERIFICAR]** que el tributo y el sueldo sean de la misma época |
+| `≈ 1 MILLÓN DE SOLES DE HOY*` | pantalla, ESC 6, debajo del premio | 10 000 pesos (Q, p. 88) × 100 | [INF] |
+| `≈ 75 MILLONES DE SOLES DE HOY*` | pantalla, ESC 8, debajo de las demandas | más de 750 000 pesos (Q, pp. 108-109) × 100 | [INF] |
+| No se montaron | ESC 0 (`≈ 3 MILLONES … AL AÑO`) y ESC 3 (`≈ 10 000 MILLONES`) | sin respiro ni tiempo de lectura (revisión del A7, «Tanda 4») | — |
+
+**Pendientes del estudio (§7), que siguen `[VERIFICAR]`:** la remuneración mínima minera (una sola fuente); el sueldo del siglo XIX para los Ep. 2 y 3; el jornal del mitayo (no está en Quiroz); la misma época del tributo y del sueldo. La cuenta se rehace si el sueldo mínimo sube antes de publicar (el segundo tramo del decreto lo lleva a S/ 1300 en el primer semestre de 2027: la minera, a S/ 1625, un 6 % más).
+
+## Lentes de tres cuartos (tanda 4 del A7, 3 de diciembre de 2026)
+
+| Archivo | Uso | Job de Higgsfield | Modelo y costo | Licencia |
+|---|---|---|---|---|
+| `public/compartido/imagenes/expediente/recortes/lentes-oscuros-34.png` (1275 × 696, en R2) | exageración de Amat (s08, en espejo) y Pezuela (s10): la variante de tres cuartos; la de frente es la de siempre (`lentes-oscuros.png`) | `a9b11675-5a15-43c3-b8fa-0ad42917d9da`, con `lentes-oscuros.png` como referencia (media `2eff93c9-10f4-493c-a40a-0b3048865596`) | `gpt_image_2_6`, 16:9; 0,75 créditos | salida de Higgsfield: **[VERIFICAR antes de publicar]**, como el resto de las salidas del expediente |
+
+Prompt y anclas de ojos: `recursos_v7.md`, «Tanda 4: lentes por ángulo». Objeto genérico, sin persona.

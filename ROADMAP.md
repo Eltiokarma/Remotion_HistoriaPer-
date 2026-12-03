@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **71** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **73** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -103,6 +103,7 @@ gantt
   Motor A7 sellos, texto y riel con memoria :done, e1kep1motora7sellostextoriel, 2026-12-03, 1d
   Motor A7, tanda 2 luz de foco en el corcho, expresiones y ciclos de figuras como datos :done, e1lep1motora7focoexpresionesciclos, 2026-12-03, 1d
   Ep. 1 v6.3 año de salida de Amat y fecha de la ejecución de Túpac Amaru, con fuentes complementarias :done, e1mep1v63amattupac, 2026-12-03, 1d
+  Motor A7, tandas 3 y 4 cuenta 1776–1781, foco más visible, lentes por ángulo, mula terca, soles de hoy y referencias chicas :done, e1nep1motora7tandas34, 2026-12-03, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -120,6 +121,7 @@ gantt
   Ajustes aprobados de la muestra 18 sello SIN PENA REGISTRADA distinto de IMPUNE, corcho liso detrás de la lectura y pupilas del cuervo más chicas :done, lab18ajustes, 2026-12-01, 1d
   Rostros del expediente (Ep. 1–4) :done, expedienterostros, 2026-12-01, 1d
   Manuscritos con el expediente Ep. 1 v3, Ep. 2 v4, Ep. 3 v3, Ep. 4 v2 :done, expedientemanuscritos, 2026-12-01, 1d
+  Ep. 3 · La deuda defraudada · Bloque A de guion y cotejo independiente :done, ep3bloqueaguionv4, 2026-12-03, 1d
   Las mascotas dentro del video respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19) :done, lab19mascotas, 2026-12-01, 1d
   Piezas del expediente con lo que piden los manuscritos CONTINÚA, acta abierta y de dos pasos, flecha acusada, varios rótulos y ramas, hilo crudo, tallas de exageración, sorpresa en ocre y RECREACIÓN :done, lab18estadosnuevos, 2026-12-01, 1d
   Dirección v2 del expediente en el laboratorio línea de tiempo (riel en el mundo y de cuadro), corcho sin fin, anclas de voz, foco de flechas, dos bandos, cámara con profundidad, sombras con una sola luz, tres transiciones, arco de mascotas, utilería y expresión (muestra 20) :done, lab20lineadetiempo, 2026-12-01, 1d
@@ -588,6 +590,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Aprobado por Gerson el 3 dic. El episodio queda en 19:44. Falta dibujar la cuenta y la tira de fuente en el riel.
   - Evidencia: [005-la-plata-y-el-mercurio/fuentes_amat_tupac_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/fuentes_amat_tupac_2026-12-03.md) · [005-la-plata-y-el-mercurio/guion-v6.md](historia/videos/005-la-plata-y-el-mercurio/guion-v6.md) · [005-la-plata-y-el-mercurio/revision_manuscrito_v6.md](historia/videos/005-la-plata-y-el-mercurio/revision_manuscrito_v6.md)
+- [x] **Motor A7, tandas 3 y 4: cuenta 1776–1781, foco más visible, lentes por ángulo, mula terca, soles de hoy y referencias chicas** `e1n-ep1-motor-a7-tandas-3-4` — ✅ hecho
+  - Entregable: Cuenta y tira de fuente en la ESC 7; expresiones de la ESC 7; luz de foco reforzada; utilería después de los gestos y lentes por pose; equivalencias en soles con nota al pie (ESC 2, 4, 6 y 8); referencia bibliográfica al 50 % en la esquina. Dirección §24.8, §25.7 y §26.
+  - Depende de: `e1l-ep1-motor-a7-foco-expresiones-ciclos`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R 146 s en contenedor · tokens ¿?
+  - Nota: render_s: dos fragmentos de 30 s a media escala (61 s el de s08 y 85 s el de s07). Abierto: 16 referencias por debajo de 13 px con la cámara lejos; soles sin montar en ESC 0 y ESC 3 por falta de respiro; plano nuevo en s10 para Pezuela.
+  - Evidencia: [005-la-plata-y-el-mercurio/revision_A7_motor2_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/revision_A7_motor2_2026-12-03.md) · [005-la-plata-y-el-mercurio/equivalencia_pesos_soles_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/equivalencia_pesos_soles_2026-12-03.md) · [videos/DIRECCION_EXPEDIENTE.md](historia/videos/DIRECCION_EXPEDIENTE.md)
 
 ### Episodio 0·3 · La deuda defraudada
 
@@ -757,6 +766,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Falta la pasada del escribano (fe) y las decisiones de Gerson.
   - Evidencia: [005-la-plata-y-el-mercurio/guion-v3.md](historia/videos/005-la-plata-y-el-mercurio/guion-v3.md) · [002-saqueo-patriota/guion-v4.md](historia/videos/002-saqueo-patriota/guion-v4.md) · [003-la-deuda-defraudada/guion-v3.md](historia/videos/003-la-deuda-defraudada/guion-v3.md) · [004-el-lavado/guion-v2.md](historia/videos/004-el-lavado/guion-v2.md)
+- [x] **Ep. 3 · La deuda defraudada · Bloque A de guion y cotejo independiente** `ep3-bloque-a-guion-v4` — ✅ hecho
+  - Entregable: Guion v4 de ocho escenas, fuentes por dato de voz y pantalla, acta de cotejo y lectura en frío.
+  - Depende de: `expediente-manuscritos`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Pregunta en la primera frase. 212 frases de voz de hasta 21 palabras y 40 anclas de imagen cotejadas. El bloque B partirá de esta versión. Licencias comerciales pendientes de verificación antes de publicar.
+  - Evidencia: [003-la-deuda-defraudada/guion-v4.md](historia/videos/003-la-deuda-defraudada/guion-v4.md) · [003-la-deuda-defraudada/fuentes.md](historia/videos/003-la-deuda-defraudada/fuentes.md) · [003-la-deuda-defraudada/revision_manuscrito_v4.md](historia/videos/003-la-deuda-defraudada/revision_manuscrito_v4.md)
 - [x] **Las mascotas dentro del video: respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19)** `lab-19-mascotas` — ✅ hecho
   - Entregable: Dos clips de 15 s con sonido (19a respiro, 19b corcho), ocho cuadros clave nuevos del gato y el cuervo, la sorpresa en negro, verde y ocre, Cuervo.tsx y Gato.tsx ampliado, e INFORME.md con la función de tono de cada aparición y la recomendación de cuántas por episodio
   - Depende de: `lab-18-ajustes`

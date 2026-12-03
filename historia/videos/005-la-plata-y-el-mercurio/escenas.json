@@ -4624,7 +4624,7 @@
      {
       "id": "COAUTORES",
       "tipo": "tira",
-      "x": 11590,
+      "x": 11510,
       "y": 380,
       "ancho": 300,
       "en": 50.68,
@@ -6662,7 +6662,7 @@
      {
       "id": "COAUTORES",
       "tipo": "tira",
-      "x": 11590,
+      "x": 11510,
       "y": 380,
       "ancho": 300,
       "en": -1,
@@ -7094,6 +7094,25 @@
           "margen": 14,
           "filete": "ocre"
          }
+        },
+        {
+         "tipo": "texto",
+         "texto": "≈ 25 MILLONES DE SOLES DE HOY*",
+         "x": 1040,
+         "y": 980,
+         "w": 676,
+         "en": 42.61,
+         "size": 26,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "ref": [
+          "* EQUIVALENCIA APROXIMADA, CÁLCULO NUESTRO: NO ESTÁ EN QUIROZ",
+          "UN AÑO DE TRABAJO EN LA MINA: 200 PESOS EN 1758, UNOS 20 000 SOLES EN 2026"
+         ],
+         "clase": "cifra",
+         "refTam": 13,
+         "respaldoAlfa": 0.86
         }
        ],
        "inicio": {
@@ -9427,7 +9446,7 @@
      {
       "id": "COAUTORES",
       "tipo": "tira",
-      "x": 11590,
+      "x": 11510,
       "y": 380,
       "ancho": 300,
       "en": -1,
@@ -11963,7 +11982,7 @@
      {
       "en": 55.36,
       "dura": 1.3,
-      "x": 2389,
+      "x": 2390,
       "y": 756,
       "escala": 1.134,
       "peso": "solemne",
@@ -12534,7 +12553,7 @@
      {
       "id": "COAUTORES",
       "tipo": "tira",
-      "x": 11590,
+      "x": 11510,
       "y": 380,
       "ancho": 300,
       "en": -1,
@@ -12617,6 +12636,10 @@
       "atenua": [
        [
         0.05,
+        55.36
+       ],
+       [
+        82.5,
         95.53
        ]
       ]
@@ -13285,6 +13308,13 @@
            "en": 16.7,
            "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-frota-manos.png"
           }
+         ],
+         "apaga": [
+          {
+           "en": 16.7,
+           "nivel": 0.3,
+           "dura": 0.5
+          }
          ]
         },
         {
@@ -13436,6 +13466,37 @@
          "respaldo": true,
          "ref": "Q, P. 68",
          "clase": "fuente",
+         "refTam": 13,
+         "respaldoAlfa": 0.86
+        },
+        {
+         "tipo": "texto",
+         "texto": "TRIBUTO: ENTRE 4 Y 9 PESOS AL AÑO",
+         "x": 470,
+         "y": 950,
+         "w": 710,
+         "en": 6.94,
+         "size": 34,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "ref": "Q, PP. 67-68 Y N. 16",
+         "clase": "cifra",
+         "refTam": 17.0,
+         "respaldoAlfa": 0.86
+        },
+        {
+         "tipo": "texto",
+         "texto": "≈ DE UNA A DOS SEMANAS DE TRABAJO EN LA MINA*",
+         "x": 1240,
+         "y": 960,
+         "w": 760,
+         "en": 10.53,
+         "size": 26,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
          "refTam": 13,
          "respaldoAlfa": 0.86
         }
@@ -14037,7 +14098,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 1810,
+      "x": 2550,
       "y": 590,
       "ancho": 185,
       "en": 56.71,
@@ -14067,7 +14128,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 2150,
+      "x": 1910,
       "y": 610,
       "ancho": 400,
       "en": 57.72,
@@ -16168,7 +16229,7 @@
      {
       "id": "COAUTORES",
       "tipo": "tira",
-      "x": 11590,
+      "x": 11510,
       "y": 380,
       "ancho": 300,
       "en": -1,
@@ -16941,7 +17002,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 1810,
+      "x": 2550,
       "y": 590,
       "ancho": 185,
       "en": -1,
@@ -16971,7 +17032,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 2150,
+      "x": 1910,
       "y": 610,
       "ancho": 400,
       "en": -1,
@@ -21564,18 +21625,18 @@
      {
       "en": 95.25,
       "dura": 0.95,
-      "x": 16484,
+      "x": 16459,
       "y": 1312,
       "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ORDEN_T, PREMIO6"
+      "motivo": "va a lo que nombra la voz: ORDEN_T, PREMIO6, PREMIO6_SOLES"
      },
      {
       "en": 101.99,
       "dura": 0.95,
-      "x": 16568,
-      "y": 838,
-      "escala": 1.127,
+      "x": 16479,
+      "y": 923,
+      "escala": 0.863,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PANAMA, ORDEN_T, AMAT"
      },
@@ -21591,16 +21652,16 @@
      {
       "en": 111.51,
       "dura": 0.65,
-      "x": 16593,
-      "y": 1280,
-      "escala": 1.3,
+      "x": 16569,
+      "y": 1283,
+      "escala": 1.285,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: LISTA, ORDEN_T, PREMIO6"
      },
      {
       "en": 112.16,
       "dura": 1.1,
-      "x": 16779,
+      "x": 16755,
       "y": 905,
       "escala": 0.945,
       "peso": "pesado",
@@ -21609,9 +21670,9 @@
      {
       "en": 113.75,
       "dura": 0.95,
-      "x": 16779,
-      "y": 905,
-      "escala": 0.945,
+      "x": 16995,
+      "y": 1274,
+      "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: DELITOS, BERANGER, ORDEN_T"
      },
@@ -21627,7 +21688,7 @@
      {
       "en": 124.4,
       "dura": 0.95,
-      "x": 16839,
+      "x": 16855,
       "y": 853,
       "escala": 0.855,
       "peso": "pesado",
@@ -22312,7 +22373,7 @@
      {
       "id": "COAUTORES",
       "tipo": "tira",
-      "x": 11590,
+      "x": 11510,
       "y": 380,
       "ancho": 300,
       "en": -1,
@@ -23085,7 +23146,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 1810,
+      "x": 2550,
       "y": 590,
       "ancho": 185,
       "en": -1,
@@ -23115,7 +23176,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 2150,
+      "x": 1910,
       "y": 610,
       "ancho": 400,
       "en": -1,
@@ -23934,10 +23995,6 @@
       "atenua": [
        [
         72.91,
-        90.81
-       ],
-       [
-        95.25,
         101.99
        ]
       ]
@@ -24015,7 +24072,7 @@
         111.51
        ],
        [
-        124.4,
+        113.75,
         165.1
        ]
       ]
@@ -24045,6 +24102,37 @@
        ],
        [
         121.67,
+        165.1
+       ]
+      ]
+     },
+     {
+      "id": "PREMIO6_SOLES",
+      "tipo": "tira",
+      "x": 16170.0,
+      "y": 1286,
+      "ancho": 400,
+      "en": 63.33,
+      "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
+      "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
+      "tam": 28,
+      "rot": -1.0,
+      "filete": "#b3261e",
+      "atenua": [
+       [
+        72.91,
+        90.81
+       ],
+       [
+        106.28,
+        111.51
+       ],
+       [
+        113.75,
+        121.67
+       ],
+       [
+        124.4,
         165.1
        ]
       ]
@@ -24121,7 +24209,7 @@
         111.51
        ],
        [
-        124.4,
+        113.75,
         165.1
        ]
       ]
@@ -26547,7 +26635,7 @@
      {
       "id": "COAUTORES",
       "tipo": "tira",
-      "x": 11590,
+      "x": 11510,
       "y": 380,
       "ancho": 300,
       "en": -1,
@@ -27320,7 +27408,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 1810,
+      "x": 2550,
       "y": 590,
       "ancho": 185,
       "en": -1,
@@ -27350,7 +27438,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 2150,
+      "x": 1910,
       "y": 610,
       "ancho": 400,
       "en": -1,
@@ -28082,6 +28170,25 @@
       "src": "compartido/imagenes/expediente/recortes/bolsa-monedas.png",
       "z": 150,
       "rot": 7,
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "PREMIO6_SOLES",
+      "tipo": "tira",
+      "x": 16170.0,
+      "y": 1286,
+      "ancho": 400,
+      "en": -1,
+      "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
+      "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
+      "tam": 28,
+      "rot": -1.0,
+      "filete": "#b3261e",
       "atenua": [
        [
         -1,
@@ -30460,11 +30567,11 @@
      {
       "en": 79.58,
       "dura": 0.95,
-      "x": 19119,
-      "y": 2388,
-      "escala": 1.039,
+      "x": 18780,
+      "y": 1713,
+      "escala": 0.735,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: MEDIANOS, HISTORIADOR"
+      "motivo": "va a lo que nombra la voz: MEDIANOS, HISTORIADOR, DEMANDAS_SOLES"
      },
      {
       "en": 85.01,
@@ -31214,7 +31321,7 @@
      {
       "id": "COAUTORES",
       "tipo": "tira",
-      "x": 11590,
+      "x": 11510,
       "y": 380,
       "ancho": 300,
       "en": -1,
@@ -31987,7 +32094,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 1810,
+      "x": 2550,
       "y": 590,
       "ancho": 185,
       "en": -1,
@@ -32017,7 +32124,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 2150,
+      "x": 1910,
       "y": 610,
       "ancho": 400,
       "en": -1,
@@ -32757,6 +32864,25 @@
       ]
      },
      {
+      "id": "PREMIO6_SOLES",
+      "tipo": "tira",
+      "x": 16170.0,
+      "y": 1286,
+      "ancho": 400,
+      "en": -1,
+      "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
+      "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
+      "tam": 28,
+      "rot": -1.0,
+      "filete": "#b3261e",
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
       "id": "PURGATORIO",
       "tipo": "tira",
       "x": 14470,
@@ -33385,6 +33511,10 @@
       "atenua": [
        [
         30.13,
+        79.58
+       ],
+       [
+        85.01,
         128.49
        ]
       ]
@@ -33482,7 +33612,7 @@
        ],
        [
         70.83,
-        85.01
+        79.58
        ],
        [
         97.0,
@@ -33780,6 +33910,28 @@
       "atenua": [
        [
         65.82,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "DEMANDAS_SOLES",
+      "tipo": "tira",
+      "x": 19620.0,
+      "y": 1878,
+      "ancho": 400,
+      "en": 43.21,
+      "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
+      "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
+      "tam": 28,
+      "rot": 0.0,
+      "atenua": [
+       [
+        65.82,
+        79.58
+       ],
+       [
+        85.01,
         128.49
        ]
       ]
@@ -37081,7 +37233,7 @@
      {
       "id": "COAUTORES",
       "tipo": "tira",
-      "x": 11590,
+      "x": 11510,
       "y": 380,
       "ancho": 300,
       "en": -1,
@@ -37848,7 +38000,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 1810,
+      "x": 2550,
       "y": 590,
       "ancho": 185,
       "en": -1,
@@ -37878,7 +38030,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 2150,
+      "x": 1910,
       "y": 610,
       "ancho": 400,
       "en": -1,
@@ -38610,6 +38762,25 @@
       "src": "compartido/imagenes/expediente/recortes/bolsa-monedas.png",
       "z": 150,
       "rot": 7,
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "PREMIO6_SOLES",
+      "tipo": "tira",
+      "x": 16170.0,
+      "y": 1286,
+      "ancho": 400,
+      "en": -1,
+      "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
+      "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
+      "tam": 28,
+      "rot": -1.0,
+      "filete": "#b3261e",
       "atenua": [
        [
         0.05,
@@ -39461,6 +39632,24 @@
       "sub": "NOBLES Y MERCADERES DE LIMA",
       "tam": 28,
       "ref": "Q, PP. 108-109",
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "DEMANDAS_SOLES",
+      "tipo": "tira",
+      "x": 19620.0,
+      "y": 1878,
+      "ancho": 400,
+      "en": -1,
+      "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
+      "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
+      "tam": 28,
+      "rot": 0.0,
       "atenua": [
        [
         0.05,
@@ -42058,12 +42247,12 @@
      },
      {
       "en": 38.35,
-      "dura": 0.95,
+      "dura": 0.9,
       "x": 24343,
-      "y": 1464,
-      "escala": 1.3,
+      "y": 988,
+      "escala": 0.769,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: LASERNA, CASTELL10, AMAT10"
+      "motivo": "tanda 4 (§25.7): «lo depuso»: La Serna y Pezuela en cuadro; el gesto humillado y después los lentes se ven (antes caían fuera de cuadro)"
      },
      {
       "en": 41.15,
@@ -42188,7 +42377,7 @@
       },
       {
        "en": 38.35,
-       "dura": 0.95,
+       "dura": 0.9,
        "ano": 1821,
        "peso": "pesado"
       },
@@ -42884,7 +43073,7 @@
      {
       "id": "COAUTORES",
       "tipo": "tira",
-      "x": 11590,
+      "x": 11510,
       "y": 380,
       "ancho": 300,
       "en": -1,
@@ -43657,7 +43846,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 1810,
+      "x": 2550,
       "y": 590,
       "ancho": 185,
       "en": -1,
@@ -43687,7 +43876,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 2150,
+      "x": 1910,
       "y": 610,
       "ancho": 400,
       "en": -1,
@@ -44419,6 +44608,25 @@
       "src": "compartido/imagenes/expediente/recortes/bolsa-monedas.png",
       "z": 150,
       "rot": 7,
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "PREMIO6_SOLES",
+      "tipo": "tira",
+      "x": 16170.0,
+      "y": 1286,
+      "ancho": 400,
+      "en": -1,
+      "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
+      "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
+      "tam": 28,
+      "rot": -1.0,
+      "filete": "#b3261e",
       "atenua": [
        [
         -1,
@@ -45270,6 +45478,24 @@
       "sub": "NOBLES Y MERCADERES DE LIMA",
       "tam": 28,
       "ref": "Q, PP. 108-109",
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "DEMANDAS_SOLES",
+      "tipo": "tira",
+      "x": 19620.0,
+      "y": 1878,
+      "ancho": 400,
+      "en": -1,
+      "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
+      "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
+      "tam": 28,
+      "rot": 0.0,
       "atenua": [
        [
         -1,

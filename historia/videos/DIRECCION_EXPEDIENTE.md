@@ -715,6 +715,36 @@ debajo de 4,5:1 (el constructor lo mide).
 bandera `--familias` y `riel_compone.FAMILIAS_POR_NIVEL` se quitaron del motor; la muestra
 `out/cuadros/a7-familias-muestra.jpg` queda solo como registro.
 
+**24.8 La referencia, chica y en la esquina** (decisión de Gerson del 3 dic: «la fuente bibliográfica debe ir más pequeña,
+en una esquina inferior derecha de cada cuadro de texto»). (`riel_compone.py`: `REF`, `separa_ref`, `une_referencias`,
+`ref_tam`; `riel_motor.py`: `pz`, `acta`; `riel_comprueba.py`; `Riel/Escena.tsx`: `Referencia`, `AnchoRef`;
+`Mesa/Escena.tsx`: la cartela; `Acta.tsx`: `referencia`; `Linea.tsx`: la fuente del hito. Hoja: `out/cuadros/a7-referencias.jpg`)
+
+1. **Qué es una referencia.** «Q, P. 94», «QUIROZ, P. 106», «Q, PP. 67-68 Y N. 16», «REAL ACADEMIA DE LA HISTORIA · CH. WALKER
+   (2014)»: de dónde sale el dato, no el dato. Vale para todas las piezas de texto: tiras, fichas, cartelas de ventana, citas,
+   actas y las tarjetas de los hitos de la cinta.
+2. **Es un elemento propio.** Va en la esquina inferior derecha de su caja, al 50 % de la letra del cuerpo (`REF.k`), en
+   `#6b5332` sobre el papel (6,0:1 normal; 4,7:1 atenuada; 5,0:1 en sombra) y en `#cbb488` en la cartela oscura de una
+   ventana. La caja se calcula con el cuerpo y un renglón chico debajo; si la referencia es más ancha que el cuerpo, la caja
+   se ensancha (`caja_pieza` y `AnchoRef` miden lo mismo).
+3. **No cuenta.** No suma al tiempo de lectura ni es un rótulo nuevo (§5 de CLAUDE.md). Queda fuera del mínimo de letra
+   chica (§24.2); `riel_comprueba` lo declara con el motivo «decisión de Gerson del 3 dic».
+4. **Su propio piso: 13 px de pantalla.** El motor mide la referencia con la cámara más cercana mientras la pieza se ve y da
+   AVISO si no llega (no error: con la letra al 50 %, una tira de 26 px a escala 0,65 da 8,4 px). En el Ep. 1 quedan 18
+   avisos, de 8,4 a 12,3 px; decide Gerson si se acepta o si el piso sube la letra de la referencia (`REF.min`).
+5. **Se separa como dato o por patrón.** Se escribe en `ref=` (una línea o varias) o se deja al final del `sub` tras « · »:
+   `separa_ref` la reconoce y la saca. Lo que estaba pegado a ella («· LA VENTA FORZADA SIGUIÓ») queda como texto propio.
+   En un acta, el campo `FUENTE` deja de ser campo y pasa a la esquina de la hoja (su tiempo de escritura se conserva como
+   pausa: el acta dura lo mismo). **El constructor falla** si una referencia queda dentro de `titulo`, `texto` o `sub`, o de
+   otro campo del acta.
+6. **Una pieza cuyo contenido era la fuente se reduce a lo que afirma.** «FECHA: REAL ACADEMIA DE LA HISTORIA · CH. WALKER
+   (2014) · NO ESTÁ EN QUIROZ» pasa a «FECHA DE LA EJECUCIÓN», con «NO ESTÁ EN QUIROZ» como marca breve y la fuente en la
+   esquina. Las notas de las equivalencias en soles (§26) también van como referencia.
+7. **Para el Ep. 2.** Al rehacer su animatic, las piezas toman la regla sin cambios en su código (el motor es el mismo), pero
+   sus `sub` con « · Q, P. N» se separan solos y los que traen la página en otra forma («SEGÚN QUIROZ, P. N») hay que
+   revisarlos con el constructor; la fuente de sus hitos ya sale chica en la cinta (`Linea.tsx` es compartido). El Ep. 2
+   no se regeneró en la tanda 4: hasta que se rehaga, su `escenas.json` sigue con las referencias en el cuerpo, que validan.
+
 ## 25. Personajes que actúan, luz de foco y ciclos (construido el 3 de diciembre de 2026, tanda 2 del motor)
 
 Construye lo que §23 dejaba *por construir* (puntos 3, 4 y 7). Son reglas del motor para todos los episodios; los datos los
@@ -798,3 +828,55 @@ termine de entrar (1,25 s), si todavía queda tiempo para leerlo.
    mueve la pieza ni la cámara para mostrarlo. Así se quitaron el «contento» y el «ofendido» de Castelldosrius (s03) y el
    «se va» de Areche (s07).
 
+
+**25.7 La utilería cae después de los gestos; los lentes, por ángulo de la cara (tanda 4, 3 de diciembre de 2026).**
+(`riel_motor.py`: `S.lentes`, `_esc_utileria`, `_cara_en_cuadro`, `TAPA_CARA`; `riel_piezas.py`: `LENTES`, `POSE_LENTES`,
+`puesta_lentes`; `scripts/caras_v7.json`; `Recorte.tsx`: `Exageracion`, `PuestaLentes`, `Pegado.espejo`. Hoja:
+`out/cuadros/a7-lentes-angulos.jpg`)
+
+1. **Primero la cara, después lo que la tapa.** Lo que tapa la cara (los lentes de la exageración, y la utilería o el pegado
+   cuya caja pisa la caja de la cara) cae después del último gesto de la foto, con 0,3 s de aire (`TAPA_CARA`). **El
+   constructor falla** si un `S.expresion` lo sigue o coincide.
+2. `S.lentes(pid, ancla, desfase, con=("gorra", …))` mueve los lentes de una exageración ya puesta a su propio segundo,
+   anclado a la voz (el sello va antes), y con ellos la utilería de `con` que también tapa la cara. La cadena queda donde
+   estaba. En el Ep. 1: Castelldosrius (s03, abatido → sello → lentes, gorra y puro), Amat (s08, ofendido → SIN PENA
+   REGISTRADA → lentes) y Pezuela (s10, humillado → lentes).
+3. **Lentes por ángulo.** Cada expresión v7 con lentes tiene en `scripts/caras_v7.json` su **pose** (`frente`,
+   `tres-cuartos-izq`, `tres-cuartos-der`) y su **ancla de ojos** (centro de cada ojo en px de la imagen). El constructor
+   elige la variante por la pose de la cara que se ve cuando caen (`lentes-oscuros.png` de frente; `lentes-oscuros-34.png`
+   de tres cuartos, en espejo para el otro lado) y la pone con los centros de los cristales sobre los ojos: la escala sale de
+   la distancia entre los ojos y el giro, de la línea que los une. El segundo par (nivel 3) sube a la frente. **El
+   constructor falla** si una foto con expresiones lleva lentes sobre una cara sin ancla.
+4. **Lo que cambia la cara se ve.** El constructor mide con la cámara si la cara está en cuadro 0,3 s u 0,8 s después del
+   cambio: los lentes fuera de cuadro son ERROR; un gesto, AVISO (la medida es por caja y no sabe si la cámara está dentro de
+   una ventana). Pezuela (s10) caía fuera: se agregó un plano a La Serna y Pezuela en «lo depuso», con motivo de la voz.
+   Quedan 5 avisos de gestos anteriores a la tanda 4 para revisar (s00 ULLOA, s03 CASTELL, s04 CACIQUE y CURA, s06 ULLOA2).
+5. **Para el Ep. 2.** Antes de poner lentes a una foto con expresiones: (a) medir pose y ojos de cada expresión que pueda
+   quedar debajo y agregarlas a `scripts/caras_v7.json` (herramienta: `out/a7/mide_ojos.py`, cuadrícula ampliada); (b) usar
+   `S.lentes` con su ancla después del último `S.expresion` y del sello; (c) si una cara es de perfil, falta la variante de
+   perfil (no se generó: el Ep. 1 no la usa).
+
+## 26. Equivalencias en moneda de hoy (construido el 3 de diciembre de 2026, tanda 4)
+
+Fuente del método: `005-…/equivalencia_pesos_soles_2026-12-03.md` (Gerson aprobó el método por sueldos). Hoja:
+`out/cuadros/a7-soles.jpg`. (`riel_motor.py`: `S.equivale`, `EP.respiro`; `riel_compone.py`: `NOTA_EQUIV`)
+
+1. **Solo en pantalla, nunca en la voz.** Una cifra en pesos puede llevar debajo o al lado su equivalente en soles de hoy,
+   subordinado a ella: más chico, en su misma caja o pegado a la cifra.
+2. **Por sueldos.** La suma se mide en años de sueldo de un trabajador de su época según la bibliografía (Q, p. 85: un
+   trabajador libre de la mina, 4 pesos a la semana, unos 200 al año) y esos años se pasan a la remuneración mínima minera
+   de hoy: **1 peso ≈ S/ 100**. Se redondea a una o dos cifras, con «≈» y el asterisco. «Soles», nunca «nuevos soles».
+3. **La nota.** La primera vez en el episodio, la nota larga dice el método entero; después, la corta
+   (`* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO`). Las dos van como referencia (§24.8): chicas, en la esquina,
+   y no cuentan como rótulo ni para el tiempo de lectura.
+4. **Cuándo entra.** En el respiro que sigue a la frase de la cifra (`EP.respiro`), nunca junto con ella, y no más de dos
+   rótulos nuevos a la vez. **El constructor falla** si el respiro es menor que el mínimo (0,5 s; se puede bajar declarando
+   el motivo), si falta «≈» o el asterisco, si una nota corta sale antes que la larga o si la larga sale dos veces.
+5. **Si no cabe, no se fuerza.** En el Ep. 1 no se montaron la ESC 0 (la llave `MÁS DE 150 VECES` ya no alcanza su tiempo
+   de lectura y serían tres rótulos nuevos; la nota larga pasó a la ESC 2) ni la ESC 3 («cien millones»: 0,36 s de respiro).
+   La ESC 4 lleva el tributo en semanas de trabajo, sin soles; la ESC 9, nada.
+6. No se convierten porcentajes ni sumas de varios años. El cálculo, con su fecha, va en `fuentes.md`, y se rehace si cambia
+   el sueldo mínimo antes de publicar.
+7. **Para el Ep. 2 y el 3.** Siguen con su método aprobado (precios de EE. UU.) hasta que Gerson decida; al rehacerlos con el
+   motor, sus equivalencias pasan por `S.equivale` (con su nota propia en `NOTA_EQUIV`, que habrá que agregar) para que
+   rijan las mismas comprobaciones.

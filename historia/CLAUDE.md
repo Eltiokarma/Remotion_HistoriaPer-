@@ -48,6 +48,9 @@ No tienen excepción.
    desmonetizar voz sintética sobre material producido en serie; se declara en YouTube que el
    contenido usa voz generada y cada episodio tiene que sostenerse por su guion y su dirección
    propia (§1.1·4), no por volumen. Nunca un clon de una persona real sin su permiso.
+   **Desde el 2026-12-03, por decisión de Gerson:** los episodios que produce ChatGPT (Ep. 3 y Ep. 4 de la serie de la
+   corrupción) llevan la misma voz clonada en Higgsfield («Joder Jolines» de Higgsfield), aprobada por él al oírla. Valen las
+   mismas reglas: una toma por escena, −16 LUFS y cotejo de la toma contra el guion.
 2. **Rigor histórico.** Todo dato (fecha, cifra, nombre) tiene su fuente en `fuentes.md` del video.
    Si no la tiene, se marca `[VERIFICAR]` y no se renderiza el final hasta resolverlo. No se
    inventan datos: si falta uno, se marca y se sigue. Una frase entre comillas o compuesta como cita

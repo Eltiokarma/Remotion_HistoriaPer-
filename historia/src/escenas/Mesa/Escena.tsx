@@ -361,10 +361,11 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
         fontFamily: fuente[c.fuente as keyof typeof fuente], fontSize: c.size, lineHeight: 1.15, color: enfasis ? pal.papel : color, fontWeight: c.negrita ? 700 : c.fuente === 'mono' ? 600 : 400,
         letterSpacing: c.fuente === 'mono' || c.fuente === 'maquina' ? '0.06em' : undefined, fontVariantNumeric: c.fuente === 'titulo' ? 'lining-nums' : undefined,
         ...(c.respaldo ? { background: `rgba(20,16,12,${c.respaldoAlfa ?? 0.78})`, padding: '10px 18px 12px', boxShadow: '0 6px 18px rgba(0,0,0,.35)' } : {}),
-        ...(c.ref ? { paddingBottom: (c.respaldo ? 12 : 0) + (c.refTam ?? c.size * 0.5) * 1.1 } : {}) }}>
+        ...(c.ref ? { paddingBottom: (c.respaldo ? 12 : 0) + (c.refTam ?? c.size * 0.5) * 1.1 * (Array.isArray(c.ref) ? c.ref.length : 1) } : {}) }}>
         {/* la referencia al libro (§24.8): chica, en la esquina de abajo a la derecha; no es un renglón del texto */}
         {c.ref ? <div style={{ position: 'absolute', right: c.respaldo ? 18 : 0, bottom: c.respaldo ? 8 : 0, fontFamily: fuente.mono, fontWeight: 600, fontSize: c.refTam ?? c.size * 0.5,
-          lineHeight: 1, letterSpacing: '0.04em', color: c.respaldo ? REF_CARTELA : color, opacity: c.respaldo ? 1 : 0.85, whiteSpace: 'nowrap' }}>{c.ref}</div> : null}
+          lineHeight: 1.1, letterSpacing: '0.04em', color: c.respaldo ? REF_CARTELA : color, opacity: c.respaldo ? 1 : 0.85, whiteSpace: 'nowrap', textAlign: 'right' }}>
+          {(Array.isArray(c.ref) ? c.ref : [c.ref]).map((l: string, i: number) => <div key={i}>{l}</div>)}</div> : null}
         {lineas.map((l, i) => (
           <div key={i}>
             {sub >= 0 ? <TrazoRojo k={sub} color={pal.rojo} tipo="subrayar" grosor={5} semilla={`${ruta}-s${i}`}>{parte(l, i)}</TrazoRojo>

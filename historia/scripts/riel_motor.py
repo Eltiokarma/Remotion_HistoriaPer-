@@ -80,6 +80,7 @@ class Episodio:
         self.t0 = 0.0                              # segundo del episodio en que empieza la escena que se arma (fase de la deriva)
         self.aplanar = []                          # ventanas que hay que aplanar a una imagen (scripts/aplanar.mjs)
         self.cuenta = {"piezas_movidas": 0, "flechas_enrutadas": 0, "textos_movidos": 0, "carteles_apagados": 0, "cartelas": 0, "tamanos": 0, "etiquetas_de_lado": 0, "pies": 0, "atenuaciones": 0, "encuadres_abiertos": 0, "encuadres_corridos": 0, "tomas_fundidas": 0}
+        self.equivalencias = []      # (escena, segundo, texto, nota): las líneas en soles de hoy (§26), en el orden del episodio
         self.lentes_puestos = []     # (escena, pieza, cara, pose, variante, espejo, segundo): para el informe de la tanda 4 (§25.7)
         self.hitos_caja = C.cajas_hitos(self.linea, X.x_de_ano, X.ano_de)
         self.sello_ancho = {}      # ancho de cada sello que el motor tuvo que ensanchar (§24.1), para las escenas que siguen
@@ -98,6 +99,15 @@ class Episodio:
         i = next(k for k, f in enumerate(fr) if f["texto"] == frase)
         t = min(max(t, fr[i]["desde"]), fr[i]["hasta"])
         return round(t + self.V.corre(s, i), 2)
+
+    def respiro(self, s, texto):
+        """(fin, siguiente): el segundo en que termina la frase que contiene `texto` y el segundo en que empieza la siguiente (o
+        termina la voz de la escena). Lo que hay entre los dos es el respiro que sigue a esa frase."""
+        fr = self.T[s]["frases"]
+        _, _, frase = X.tiempo_de_ancla(texto, fr, None)
+        i = next(k for k, f in enumerate(fr) if f["texto"] == frase)
+        sig = round(fr[i + 1]["desde"] + self.V.corre(s, i + 1), 2) if i + 1 < len(fr) else round(self.V.total(s), 2)
+        return self.V.FIN(s, i), sig
 
     def fin(self, s, texto):
         """Segundo en que termina la frase que contiene `texto`."""
@@ -448,6 +458,44 @@ class Esc:
                         break
         EP.piezas[pid][2].append((self.k, kw))
         return e
+
+    def equivale(self, de, texto, tras, nota="corta", x=None, y=None, dy=0, size=26, pausa=0.15, respiro_min=0.5, ancla=None):
+        """Una equivalencia en moneda de hoy (§26), declarada como dato: una línea subordinada a la cifra en pesos que entra en el
+        respiro que sigue a la frase `tras` (donde la voz dice la cifra), con su asterisco y su nota al pie (`larga`: el método
+        entero, una sola vez y antes que ninguna corta; `corta`: las demás). La nota va chica en la esquina de su caja (§24.8).
+        `de`: el id de una tira o ficha del corcho (la línea va en una tira pegada debajo) o None para una ventana (devuelve la
+        capa de texto, en (x, y), para sumarla a sus capas). Comprueba: «≈» y «*» en el texto, la nota larga antes que las cortas,
+        un respiro de al menos `respiro_min` s después de la cifra y que no entre antes de que la cifra se diga."""
+        fin, sig = EP.respiro(self.s, tras)
+        en = round(fin + pausa, 2)
+        if ancla:      # una frase más adelante cuyo respiro es el bueno (se declara)
+            fin, sig = EP.respiro(self.s, ancla)
+            en = round(fin + pausa, 2)
+        if sig - fin < respiro_min:
+            EP.errores.append(f"{self.s}: la equivalencia «{texto}» no tiene respiro después de la cifra ({sig - fin:.2f} s entre «…{tras[-30:]}» y la frase "
+                              f"que sigue; mínimo {respiro_min} s): no se monta (§26)")
+        if "≈" not in texto or "*" not in texto:
+            EP.errores.append(f"{self.s}: la equivalencia «{texto}» lleva «≈» y el asterisco (§26)")
+        if nota not in C.NOTA_EQUIV:
+            raise SystemExit(f"{self.s}: la nota de una equivalencia es «larga» o «corta», no «{nota}»")
+        hay_larga = any(e[3] == "larga" for e in EP.equivalencias)
+        if nota == "corta" and not hay_larga:
+            EP.errores.append(f"{self.s}: la equivalencia «{texto}» lleva la nota corta y todavía no salió la larga (§26: el método entero va primero)")
+        if nota == "larga" and hay_larga:
+            EP.errores.append(f"{self.s}: la nota larga de las equivalencias va una sola vez en el episodio (§26)")
+        EP.equivalencias.append((self.s, en, texto, nota))
+        ref = C.NOTA_EQUIV[nota]
+        if de is None:
+            return capa_txt(texto, x, y, en, size, w=1100, ref=ref)
+        p = EP.piezas[de][1]
+        x0, y0, x1, y1 = C.caja_pieza(p, MARCO)
+        pid = de + "_SOLES"
+        q = {"tam": 26, "texto": texto, "ref": ref}
+        h = C.caja_pieza({**q, "tipo": "tira", "x": 0, "y": 0, "ancho": 0}, MARCO)[3] * 2
+        self.pz(pid, "tira", EP.piezas[de][3], (x if x is not None else (x0 + x1) / 2) - EP.x(EP.piezas[de][3]), round(y1 + 10 + h / 2 + dy), 400,
+                en=en, ancla=tras, cam=False, sobre=(de,), texto=texto, ref=ref, tam=26, rot=p.get("rot", 0) * 0.5, **({"filete": p["filete"]} if p.get("filete") else {}),
+                motivo=f"§26: la equivalencia en soles entra en el respiro que sigue a la cifra ({sig - fin:.1f} s)")
+        return en
 
     def lentes(self, pid, ancla=None, en=None, desfase=0.1, motivo=None, con=()):
         """Los lentes de la exageración caen DESPUÉS de los gestos (§25.7): mueve el par (o los dos) de la `exagera` ya puesta a su
@@ -842,7 +890,7 @@ class Esc:
             piezas.append(q)
         self._sellos_legibles(piezas, inicio, tomas)
         self._caras(piezas)
-        self._utileria(piezas)
+        self._utileria(piezas, inicio, tomas)
         # la fuente del hito va una sola vez (§25.6): si `fuente_en` la manda a una pieza, la pieza tiene que existir en el corcho
         for hid in EP.hitos:
             fe = EP.H[hid].get("fuente_en")
@@ -938,7 +986,14 @@ def _caja_puesta(u):
     return (u["x"] - a, u["y"] - b, u["x"] + a, u["y"] + b)
 
 
-def _esc_utileria(self, piezas):
+def _cara_en_cuadro(q, cam):
+    """True si la cara de la foto `q` (su centro y el ancho de la cara) cae dentro del cuadro de 1920 × 1080 con la cámara `cam`."""
+    e = cam["escala"]
+    dx, dy = abs(q["x"] - cam["x"]) * e, abs(q["y"] - q["ancho"] * 0.2 - cam["y"]) * e
+    return dx + q["ancho"] * 0.25 * e < 960 and dy + q["ancho"] * 0.25 * e < 540
+
+
+def _esc_utileria(self, piezas, inicio=None, tomas=None):
     """La utilería y los gestos (§25.7, tanda 4): (1) lo que tapa la cara (los lentes, y la utilería o el pegado cuya caja pisa la de
     la cara) cae después del último gesto de la foto: si un S.expresion lo sigue o coincide, es ERROR; (2) cada par de lentes se
     pone sobre los ojos de la cara activa, con la variante de su pose: si esa cara no tiene ancla de ojos, es ERROR."""
@@ -970,6 +1025,17 @@ def _esc_utileria(self, piezas):
                 if d["en"] >= 0 and d["en"] > tu - TAPA_CARA and not (tu < 0):
                     EP.errores.append(f"{self.s}: {que} de {q['id']} tapan la cara en {tu:.2f} s y después cambia el gesto "
                                       f"({d['src'].rsplit('/', 1)[-1]}, {d['en']:.2f} s): la utilería que tapa la cara cae después del último gesto (§25.7; `S.lentes`)")
+        if inicio is not None:      # lo que cambia la cara se ve (§25.6.3 y §25.7): el gesto y los lentes caen con la cara en cuadro
+            cambios = [(d["src"].rsplit("/", 1)[-1], d["en"]) for d in ex if d["en"] >= 0]
+            if exa and exa.get("lentesEn", exa["en"]) >= 0:
+                cambios.append(("los lentes", exa.get("lentesEn", exa["en"])))
+            for que, t in cambios:
+                if not any(_cara_en_cuadro(q, camara_en(inicio, tomas, t + d)) for d in (0.3, 0.8)):
+                    # los lentes fuera de cuadro son ERROR (el chiste no existe si no se ve); un gesto, AVISO: la medida es por caja
+                    # y no sabe si la cámara está dentro de una ventana (ahí el corcho no se ve de todos modos)
+                    (EP.errores if que == "los lentes" else EP.avisos).append(
+                        f"{self.s}: {que} de {q['id']} cambia la cara en {t:.2f} s con la cara fuera de cuadro: no se cambia una cara "
+                        f"que no se ve (§25.6.3); para los lentes, un plano a la foto con motivo de la voz (§25.7)")
         if exa:
             tl = exa.get("lentesEn", exa["en"])
             img = activa(tl if tl >= 0 else 9e9)

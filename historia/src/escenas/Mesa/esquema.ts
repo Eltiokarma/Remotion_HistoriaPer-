@@ -117,7 +117,7 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
      * La referencia al libro («Q, P. 94», §24.8): no es un renglón del texto sino un elemento propio en la esquina inferior
      * derecha de la cartela, a la mitad de la letra (`refTam`, px) y en un tono más apagado. La separa el constructor.
      */
-    ref: z.string().optional(),
+    ref: z.union([z.string(), z.array(z.string())]).optional(),
     refTam: z.number().positive().optional(),
     /** Opacidad de la cartela (por defecto 0,78). El sistema de composición del expediente la sube a 0,86 para garantizar el contraste (§22.5). */
     respaldoAlfa: z.number().min(0).max(1).optional(),
