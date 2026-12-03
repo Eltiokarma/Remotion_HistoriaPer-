@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **76** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **77** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -123,6 +123,7 @@ gantt
   Ep. 3 · La deuda defraudada · Bloque A de guion y cotejo independiente :done, ep3bloqueaguionv4, 2026-12-03, 1d
   Ep. 3 · La deuda defraudada · Bloque B de línea de tiempo :done, ep3bloqueblineav4, 2026-12-03, 1d
   Ep. 3 · La deuda defraudada · Retratos, siluetas y ciclos del guion v4 :done, ep3bloquecimagenesv4, 2026-12-03, 1d
+  Ep. 3 · La deuda defraudada · Voz de Joder Jolines y cotejo del guion v4 :done, ep3bloquedvozv4, 2026-12-03, 1d
   Las mascotas dentro del video respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19) :done, lab19mascotas, 2026-12-01, 1d
   Piezas del expediente con lo que piden los manuscritos CONTINÚA, acta abierta y de dos pasos, flecha acusada, varios rótulos y ramas, hilo crudo, tallas de exageración, sorpresa en ocre y RECREACIÓN :done, lab18estadosnuevos, 2026-12-01, 1d
   Dirección v2 del expediente en el laboratorio línea de tiempo (riel en el mundo y de cuadro), corcho sin fin, anclas de voz, foco de flechas, dos bandos, cámara con profundidad, sombras con una sola luz, tres transiciones, arco de mascotas, utilería y expresión (muestra 20) :done, lab20lineadetiempo, 2026-12-01, 1d
@@ -789,6 +790,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Los 187 PNG se recuperaron de R2 y se compararon con su huella y el original local. Cada serie documenta los archivos, el prompt literal, las referencias, la fecha y las frases de voz de cada gesto. Sigue pendiente la verificación del uso comercial.
   - Evidencia: [003-la-deuda-defraudada/recursos_v4.md](historia/videos/003-la-deuda-defraudada/recursos_v4.md) · [003-la-deuda-defraudada/fuentes.md](historia/videos/003-la-deuda-defraudada/fuentes.md) · [recursos/manifiesto.json](historia/recursos/manifiesto.json)
+- [x] **Ep. 3 · La deuda defraudada · Voz de Joder Jolines y cotejo del guion v4** `ep3-bloque-d-voz-v4` — ✅ hecho
+  - Entregable: Ocho MP3 de Higgsfield, una toma continua por escena, con 15 min 22 s en total. Transcripción de las 2.283 palabras, tiempos de 212 frases y medición de los siete empalmes.
+  - Depende de: `ep3-bloque-c-imagenes-v4`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Se usó Gerson prueba en Higgsfield con MiniMax. Los ocho archivos miden −16,0 LUFS a una décima. El mayor salto fue de 2,00 semitonos. La repetición de la escena 5 dejó su entrada en +1,70. El uso comercial de la voz queda pendiente de verificación.
+  - Evidencia: [003-la-deuda-defraudada/voz_higgsfield_v4.md](historia/videos/003-la-deuda-defraudada/voz_higgsfield_v4.md) · [003-la-deuda-defraudada/cotejo_voz_v4.json](historia/videos/003-la-deuda-defraudada/cotejo_voz_v4.json) · [003-la-deuda-defraudada/narracion_tiempos.json](historia/videos/003-la-deuda-defraudada/narracion_tiempos.json) · [voz/s00.mp3](historia/public/videos/003-la-deuda-defraudada/voz/s00.mp3)
 - [x] **Las mascotas dentro del video: respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19)** `lab-19-mascotas` — ✅ hecho
   - Entregable: Dos clips de 15 s con sonido (19a respiro, 19b corcho), ocho cuadros clave nuevos del gato y el cuervo, la sorpresa en negro, verde y ocre, Cuervo.tsx y Gato.tsx ampliado, e INFORME.md con la función de tono de cada aparición y la recomendación de cuántas por episodio
   - Depende de: `lab-18-ajustes`

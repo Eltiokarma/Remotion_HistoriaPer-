@@ -287,6 +287,18 @@ Lámina de producción recortable para la serie peruana de historia económica. 
 
 ---
 
+<a id="bloque-d-v4"></a>
+
+## Bloque D · Voz del guion v4
+
+3 de diciembre de 2026. Narración generada en Higgsfield con Text to Speech V2, variante MiniMax, y el clon de Gerson «Gerson prueba (de la toma s02 del Ep. 2)», aprobado por él como Joder Jolines para los episodios 3 y 4. Las ocho pistas de esta versión están en `public/videos/003-la-deuda-defraudada/voz/s00.mp3` a `s07.mp3`. Los nombres de las pistas se mantienen para el montaje y el historial de Git conserva las versiones previas.
+
+Las 2.283 palabras se cotejaron en las ocho pistas. El informe identifica la toma elegida, las repeticiones, la frecuencia de entrada y salida, la sonoridad y los pasajes revisados con una segunda lectura. [Informe de voz](voz_higgsfield_v4.md) · [Transcripciones y medidas](cotejo_voz_v4.json) · [Tiempos de cada frase](narracion_tiempos.json)
+
+**[VERIFICAR] Licencia de uso comercial del audio generado en Higgsfield con el motor MiniMax.** La autorización personal de Gerson para usar este clon en la serie consta en el guion v4. El canal declara el uso de voz generada antes de la publicación en YouTube.
+
+---
+
 ## Historial de fuentes del borrador que se numeró 002
 
 Consulta: 9 de noviembre de 2026. Base narrativa: fichas de lectura existentes y contraste con publicaciones académicas o institucionales en internet. No se descargaron libros, imágenes ni videos.
