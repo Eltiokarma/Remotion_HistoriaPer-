@@ -87,3 +87,8 @@ Cotejo de datos de `guion-v1.md` (la voz bajo **VO:** de las nueve escenas, los 
 3. **ESC 8, rótulo, y expediente §5.4 (n.º 10 y B1):** «el más alto del siglo XIX salvo los años 1820» es textual de Q, p. 238, pero su cuadro A.4 da 5,0 % a los años 1880 (2,9 / 58). Recomiendo dejar solo `4,6 % (CUADRO A.4)`.
 
 Medias que tocan la voz: la cautela movida de la ley de 1860 (n.º 3), «las primeras líneas de tren» (n.º 4), Pardo «revisando las cuentas» (n.º 5), «el contratista no recibía plata» (n.º 6), «no pudo probar» sin «convincentemente» (n.º 7) y «el Perú dejó de pagar» en 1879, cuando fue la Peruvian Guano Co. y «de facto» (n.º 8). En el expediente, la inferencia de las propuestas: llegaron las tres, no dos, después de la firma en París (n.º 9).
+
+## Estado de la revisión (aplicada el 3 de diciembre de 2026)
+
+- **Sección 2: todas las correcciones, n.º 1 a 30.** Las del expediente (n.º 9, 10, 16 y 23 a 30) en `diseno/expediente.md`; las del guion (n.º 1 a 8, 11 a 15, 17 a 22) en `guion-v1.md` (v1.1), marcadas `<!-- CAMBIA v1.1 -->`. El n.º 11 quedó en «celebra con el gobierno la primera piedra» (Q, p. 217: «Meiggs y el gobierno»), dentro del gancho reordenado por el escribano.
+- **Sección 3:** B1, opción (b) (`4,6 % (CUADRO A.4, P. 548)`, sin «el más alto»); B3, las dos opciones (diccionario `2.ª ED., 1879` y la definición completa en la voz); B4 (p. 215 en el bloque «Fuente» de la ESC 8); B7, reemplazado por la redacción del escribano («ganó con los votos del Congreso»); B8, resuelto con «Recién ratificado el contrato» (n. 48, 19 de agosto de 1869). B2 queda aplicado en su opción (b) (sin «Para juntar plata»), y la opción (a) pasa a Gerson. B5 y B6 se mantienen como estaban.

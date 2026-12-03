@@ -5,8 +5,8 @@
 **Pregunta central:** ¿Quién pagó las coimas de los ferrocarriles? Suena al final del gancho (hacia los 0:45) y se responde en dos tiempos: en la ESC 5 (la coima iba dentro del precio de la obra, y el precio lo pagaba el Estado) y en la ESC 8 (lo pagó el público, con bonos y con un guano vendido por adelantado).
 **Pregunta de la primera mitad:** ¿Por qué no se podía romper un contrato mal hecho? (se abre en la ESC 3, con la licitación; se responde al final de esa misma escena: el adelanto era un candado).
 **Palabra del episodio:** *«abierta»*, con las comillas de Quiroz (p. 206: «Mientras la licitación «abierta» se llevaba a cabo…»), a pantalla completa y quieta al final del primer párrafo de la ESC 3. Alternativa para Gerson: *«a la luna»* (p. 221).
-**Duración estimada:** 2187 palabras de voz. A 3,15 palabras por segundo (la velocidad medida en el Ep. 2) son ≈ 694 s de habla y 154 s de pausas escritas: **≈ 848 s de voz (14:08)**, y en pantalla unos 14:30 con colas y tarjeta. Es una estimación: se mide con la voz.
-**Estado:** manuscrito v1 del 3 de diciembre de 2026, **para que Gerson lo lea**. No hay voz, imágenes ni animatic. Hechos y páginas: `diseno/expediente.md`. Revisiones independientes: `revision_escribano_v1_2026-12-03.md` y `revision_cotejo_v1_2026-12-03.md` (lo aplicado se marca `<!-- CAMBIA v1.1 -->`). Fuentes: `fuentes.md`.
+**Duración estimada (v1.1):** 2229 palabras de voz. A 3,15 palabras por segundo (la velocidad medida en el Ep. 2) son ≈ 708 s de habla y 153 s de pausas escritas: **≈ 861 s de voz (14:21)**, y en pantalla unos 14:45 con colas y tarjeta. Ninguna frase pasa de 25 palabras. Es una estimación: se mide con la voz.
+**Estado:** manuscrito v1 del 3 de diciembre de 2026, **para que Gerson lo lea**. No hay voz, imágenes ni animatic. Hechos y páginas: `diseno/expediente.md`. Revisiones independientes: `revision_escribano_v1_2026-12-03.md` y `revision_cotejo_v1_2026-12-03.md`. **v1.1 (mismo día):** aplicado todo lo que no pide decisión de Gerson; las frases cambiadas llevan `<!-- CAMBIA v1.1 -->`, y el «Estado de la revisión» está al final de cada acta. Lo que sí pide decisión, en «Decisiones para Gerson», al final. Fuentes: `fuentes.md`.
 **Excepciones previstas:** `pregunta-tardia` si la pregunta suena después de los 15 s (el bucle se abre antes: un banquete y un secreto).
 
 ## Cómo se lee este guion
@@ -21,7 +21,7 @@
 1. **Ángulo.** La coima de los ferrocarriles no la pagó el que la dio. Iba dentro del precio de la obra (p. 216; p. 545), y el precio lo pagó el Estado con bonos y con un guano que ya había vendido por adelantado.
 2. **Escena.** Lima, 1 de enero de 1870: el banquete de la primera piedra del ferrocarril a La Oroya, para 800 invitados (p. 217). Abre el episodio y vuelve en la ESC 5, cuando se explica el secreto.
 3. **El dato que se pesa.** Casi uno de cada diez soles del precio de los ferrocarriles de Meiggs era coima (8 a 10 %, p. 217; 10 %, p. 545).
-4. **El giro.** La década que más costó en corrupción (108 millones, la mayor del siglo) es la que menos parece, si se cuenta como parte del gasto: 20 de cada 100, el porcentaje más bajo del siglo (A.3 y A.4; p. 547). El Estado gastaba tanto que la coima grande se veía chica.
+4. **El giro.** La década que más costó en corrupción (108 millones, la mayor del siglo) es la que menos parece, si se compara con el gasto: un costo de 20 por cada 100 soles de gasto, el porcentaje más bajo del siglo (A.3 y A.4; p. 547). El Estado gastaba tanto que la coima grande se veía chica.
 5. **El cierre.** La respuesta a la pregunta del gancho, la frase de Quimper y el puente a la guerra: el que más ganó con Dreyfus llega al poder en 1879.
 
 ## La línea del Ep. 5
@@ -73,24 +73,24 @@ ESC 8  108 millones que parecen poco; la coima la pagó el público; Quimper; Pi
 <!-- bucle: ¿quién pagó esas coimas? -->
 
 **VO:**
-Lima, primero de enero de mil ochocientos setenta. [PAUSA 0,5s] Un contratista estadounidense, Henry Meiggs, pone la primera piedra de un ferrocarril que va a cruzar los Andes, de Lima a La Oroya. [PAUSA 0,6s] Para celebrarlo, él y el gobierno ofrecen un banquete para ochocientos invitados. [PAUSA 1,5s]<!-- AIRE: la mesa larga del banquete, vista desde arriba, se llena de platos; la cifra 800 -->
+Lima, primero de enero de mil ochocientos setenta. [PAUSA 0,5s] Un contratista estadounidense, Henry Meiggs, celebra con el gobierno la primera piedra del ferrocarril de Lima a La Oroya: un banquete para ochocientos invitados.<!-- CAMBIA v1.1 --> [PAUSA 1,2s]<!-- AIRE: la mesa larga del banquete, vista desde arriba, se llena de platos; la cifra 800 -->
 
 Meiggs tenía un secreto, y se lo contó a un representante de los acreedores británicos. [PAUSA 0,5s] Con cada gobierno, dejaba que las autoridades más altas se vendieran y pusieran su propio precio. [PAUSA 0,8s] Después, ese precio lo sumaba al costo de la obra. [PAUSA 1,2s]
 
-Según Quiroz, se calcula que Meiggs repartió más de once millones de soles en sobornos. [PAUSA 1,5s]
+Quiroz recoge un cálculo: Meiggs repartió más de once millones de soles en coimas.<!-- CAMBIA v1.1 --> [PAUSA 1,5s]
 
 ¿Quién pagó esas coimas? [PAUSA 1s] Para responder, hay que volver diez años. [PAUSA 3s]<!-- AIRE: la pregunta se clava en el riel en 1870; la cámara empieza a retroceder por el riel hacia 1860 -->
 
 **Línea:**
 | Pieza | Entra con (ancla exacta) | En el riel | Carril | Bando | Fuente |
 |---|---|---|---|---|---|
-| `ficha-lima-1870` | «Lima, primero de enero de mil ochocientos setenta» | 1870-01-01 | adentro | — | Q, p. 217 |
+| `ficha-lima-1870` | «Lima, primero de enero de mil ochocientos setenta» | 1870-01-01 | adentro | — | Q, p. 217 (fecha); el lugar de la ceremonia [VERIFICAR] |
 | `meiggs` (foto de expediente) | «Henry Meiggs» | 1870 | adentro | investigado | Q, pp. 203, 215–218 |
 | `riel-lima-oroya` | «de Lima a La Oroya» | 1870 | adentro | — | Q, pp. 216–217 |
 | `banquete-800` | «un banquete para ochocientos invitados» | 1870-01-01 | adentro | — | Q, p. 217 |
 | `silueta-acreedor-britanico` | «un representante de los acreedores británicos» | 1870 | afuera | — | Q, p. 216, n. 58 |
 | `etiqueta-precio` | «pusieran su propio precio» | 1870 | adentro | — | Q, p. 216 |
-| `cifra-11-millones` | «más de once millones de soles» | 1868 → 1871 | adentro | — | Q, pp. 216–217 |
+| `cifra-11-millones` | «más de once millones de soles» | fuera del riel (Q no acota los años) | adentro | — | Q, pp. 216–217 |
 
 **Imagen y aire:**
 - Abre con la tarjeta que dejó el Ep. 4 (`PRÓXIMO · DREYFUS`), clavada en el borde del riel. La cámara viaja por el riel hasta 1870, `pesado`.
@@ -112,19 +112,19 @@ Según Quiroz, se calcula que Meiggs repartió más de once millones de soles en
 **Carga en la voz:** 1860, Congreso, 1862, 1864, Chincha, 30 %, Huancané, 1866, Manuel Pardo, 200 000 (10 en unos 2 min; tres párrafos con respiro).
 
 **VO:**
-Hacia mil ochocientos sesenta, Lima vive del guano. [PAUSA 0,5s] Se abren bancos, las compañías construyen las primeras líneas de tren y los ricos lucen joyas en los bailes. [PAUSA 0,6s] Un panfletista de esos años preguntaba, con ironía: «¿no hay esta noche baile en palacio?». [PAUSA 2s]<!-- AIRE: el panfleto de 1861, abierto en su página -->
+Hacia mil ochocientos sesenta, Lima vive del guano. [PAUSA 0,5s] Se abren bancos, las compañías construyen ferrocarriles<!-- CAMBIA v1.1 --> y los ricos lucen joyas en los bailes. [PAUSA 0,6s] Un panfletista de esos años preguntaba, con ironía: «¿no hay esta noche baile en palacio?». [PAUSA 2s]<!-- AIRE: el panfleto de 1861, abierto en su página -->
 
 El guano seguía siendo del Estado. [PAUSA 0,4s] Y casi todo lo que daba plata pasaba por las manos del Estado. [PAUSA 0,5s] Quiroz ve ahí el defecto de fondo: para hacer negocio, había que cortejar a los que mandaban. [PAUSA 1,5s]
 
-En mil ochocientos sesenta se dio una ley que parecía un remedio: todo contrato público importante tenía que aprobarlo el Congreso. [PAUSA 0,6s] Quiroz advierte el efecto contrario: con más firmas que conseguir, pudo haber más funcionarios que sobornar. [PAUSA 0,6s] Y la ley no se cumplió ni la primera vez. [PAUSA 0,4s] En mil ochocientos sesenta y dos, el nuevo contrato del guano para Gran Bretaña lo aprobó el ministro de Hacienda, sin pasar por el Congreso. [PAUSA 2s]<!-- AIRE: el contrato de 1862 rodea al Congreso por fuera -->
+En mil ochocientos sesenta se dio una ley que parecía un remedio: todo contrato público importante tenía que aprobarlo el Congreso. [PAUSA 0,6s] Quiroz advierte el efecto contrario: había más funcionarios que sobornar, y eso pudo aumentar las coimas.<!-- CAMBIA v1.1 --> [PAUSA 0,6s] Y dos años después, el gobierno ya se la saltó. [PAUSA 0,4s] El nuevo contrato del guano para Gran Bretaña lo aprobó el ministro de Hacienda, sin pasar por el Congreso.<!-- CAMBIA v1.1 --> [PAUSA 2s]<!-- AIRE: el contrato de 1862 rodea al Congreso por fuera -->
 
-Fueron años de deuda cara. [PAUSA 0,4s] En mil ochocientos sesenta y cuatro, una flota española tomó las islas de Chincha, las del guano. [PAUSA 0,5s] Las casas que vendían el guano le prestaban al gobierno a corto plazo, a veces a más del treinta por ciento. [PAUSA 1,5s]
+Fueron años de deuda cara. [PAUSA 0,4s] En mil ochocientos sesenta y cuatro, una flota española tomó las islas de Chincha, las del guano. [PAUSA 0,5s] Las casas que vendían el guano le prestaban al gobierno a corto plazo, con intereses que a veces pasaban del treinta por ciento.<!-- CAMBIA v1.1 --> [PAUSA 1,5s]
 
-Para juntar plata, volvió también la contribución indígena. [PAUSA 0,4s] En mil ochocientos sesenta y seis, Huancané, aquí en Puno, se levantó contra ella. [PAUSA 1,5s]
+Volvió también la contribución indígena.<!-- CAMBIA v1.1 --> [PAUSA 0,4s] En mil ochocientos sesenta y seis, Huancané, aquí en Puno, se levantó contra ella. [PAUSA 1,5s]
 
-El ministro de Hacienda de entonces era un comerciante y banquero, Manuel Pardo. [PAUSA 0,5s] Revisando las cuentas, encontró que el ministro anterior se habría quedado con doscientos mil pesos, con ayuda del tesorero y del cajero. Pardo lo denunció. [PAUSA 0,6s] Guarden ese nombre: Pardo va a volver. [PAUSA 1,5s]
+El ministro de Hacienda de entonces era un comerciante y banquero, Manuel Pardo. [PAUSA 0,5s] Durante su gestión salió a la luz un caso grave. [PAUSA 0,4s] Un ministro de Hacienda del gobierno anterior se habría quedado con doscientos mil pesos, con ayuda del tesorero y del cajero. [PAUSA 0,4s] Pardo denunció a los tres.<!-- CAMBIA v1.1 --> [PAUSA 0,6s] Guarden ese nombre: Pardo va a volver. [PAUSA 1,5s]
 
-Entonces, a fines de los sesenta, el Estado tenía guano, deudas caras y una ley que pedía más firmas. [PAUSA 3s]<!-- AIRE: el tramo 1860–1867 completo en el riel; el gato -->
+Entonces, hacia mil ochocientos sesenta y ocho, el Estado tenía guano, deudas caras y una ley que pedía más firmas. [PAUSA 3s]<!-- AIRE: el tramo 1860–1867 completo en el riel; el gato -->
 
 **Línea:**
 | Pieza | Entra con (ancla exacta) | En el riel | Carril | Bando | Fuente |
@@ -134,9 +134,9 @@ Entonces, a fines de los sesenta, el Estado tenía guano, deudas caras y una ley
 | `ley-1860` | «En mil ochocientos sesenta se dio una ley» | 1860-08-27 | adentro | — | Q, p. 195, n. 8 |
 | `contrato-1862` | «el nuevo contrato del guano para Gran Bretaña» | 1862-01 | afuera → adentro | — | Q, pp. 196–197 |
 | `flota-espanola`, `islas-chincha` | «tomó las islas de Chincha» | 1864-04 | adentro | — | Q, p. 199 |
-| `tira-30-por-ciento` | «a más del treinta por ciento» | 1864 | adentro | — | Q, p. 199 |
+| `tira-30-por-ciento` | «pasaban del treinta por ciento» | 1864 | adentro | — | Q, p. 199 |
 | `huancane-1866` | «Huancané, aquí en Puno» | 1866 | adentro | — | Q, p. 200 |
-| `pardo` | «Manuel Pardo» | 1866 | adentro | denunciante | Q, pp. 200–202 |
+| `pardo` | «Manuel Pardo» | 1866 [VERIFICAR años del cargo] | adentro | denunciante | Q, pp. 200–202 |
 | `garcia_urrutia`, `cifra-200000` | «se habría quedado con doscientos mil pesos» | 1866-04-03 | adentro | investigado | Q, p. 201, n. 22 |
 
 **Imagen y aire:**
@@ -147,7 +147,7 @@ Entonces, a fines de los sesenta, el Estado tenía guano, deudas caras y una ley
 - El contrato de 1862: la flecha que debía pasar por el Congreso lo rodea por fuera, `ligero`, y llega a la firma `MINISTRO DE HACIENDA JOSÉ FABIO MELGAR`. El corrector tacha en rojo la casilla `APROBADO POR EL CONGRESO`.
 - Chincha: mapa chico de la costa con las islas; la flota entra, `pesado`. Rótulo `ABRIL DE 1864`.
 - Huancané: el mapa sube hasta el altiplano, el único momento del episodio con el lago a la vista. Rótulo `HUANCANÉ, PUNO · 1866 · CONTRA LA CONTRIBUCIÓN INDÍGENA`.
-- Pardo entra con su foto y la etiqueta `MANUEL PARDO · MINISTRO DE HACIENDA · 1865–1866`. García Urrutia, con la suya: `JOSÉ GARCÍA URRUTIA · MINISTRO DE HACIENDA DE PEZET · «SE HABRÍA APROPIADO» DE 200 000 PESOS`.
+- Pardo entra con su foto y la etiqueta `MANUEL PARDO · MINISTRO DE HACIENDA DE PRADO · 1866`. García Urrutia, con la suya: `JOSÉ GARCÍA URRUTIA · MINISTRO DE PEZET · 200 000 PESOS` (la cautela la dice la voz).
 
 **Fuente:** Q, p. 191 (prosperidad y «corrupción sin tapujos» hacia 1860; bancos, ferrocarriles, joyas en los bailes; la cita del panfletista, Q→Maso, n. 2); p. 194 (Estado patrimonial; «Los hombres de negocios locales y extranjeros debían pues cortejar a los administradores políticos para obtener favores y monopolios oficiales»); pp. 195–196 (ley de 1860 y «pudo haber incrementado el uso y monto de los sobornos»); pp. 196–197 (contrato de 1862 con la Compañía Nacional, aprobado por Melgar sin el Congreso); p. 199 (Chincha, abril de 1864; «en ocasiones hasta más del 30 por ciento»); p. 200 (reformas de Pardo; Huancané, 1866, «contra la reintroducción de la contribución indígena»); pp. 200–201 y n. 22 (García Urrutia, 200 000 pesos, con el tesorero y el cajero; Pardo lo denuncia). Pardo comerciante y banquero: p. 201, n. 24 (comercio al por mayor; «financista y banquero (Banco del Perú, 1863)»).
 
@@ -160,11 +160,11 @@ Entonces, a fines de los sesenta, el Estado tenía guano, deudas caras y una ley
 **Carga en la voz:** 1868, José Balta, Francisco García Calderón, 22 de diciembre, Echenique, Nicolás de Piérola (6 en algo más de 1 min).
 
 **VO:**
-En agosto de mil ochocientos sesenta y ocho asumió la presidencia el coronel José Balta. [PAUSA 0,5s] Su ministro de Hacienda fue Francisco García Calderón, un jurista arequipeño que había escrito un diccionario de las leyes del Perú. [PAUSA 0,6s] En ese diccionario, la corrupción era el delito de quien tiene autoridad y sucumbe a la seducción. [PAUSA 1,5s]
+En agosto de mil ochocientos sesenta y ocho asumió la presidencia el coronel José Balta. [PAUSA 0,5s] Su ministro de Hacienda fue Francisco García Calderón, un jurista arequipeño que había escrito un diccionario de las leyes del Perú. [PAUSA 0,6s] En ese diccionario, la corrupción era el delito de quien tiene autoridad y sucumbe a la seducción, y también de quien lo corrompe.<!-- CAMBIA v1.1 --> [PAUSA 1,5s]
 
-García Calderón quería ordenar las aduanas, controlar el gasto y bajar el déficit. [PAUSA 0,4s] Y se oponía a pedir más prestado afuera: la deuda externa venía alcanzando niveles peligrosos. [PAUSA 1s] En la Cámara de Diputados ganaba la idea contraria: darle al gobierno poderes amplios para contratar grandes préstamos en el extranjero. [PAUSA 0,5s] El veintidós de diciembre, García Calderón renunció. [PAUSA 2s]
+García Calderón quería ordenar las aduanas, controlar el gasto y bajar el déficit. [PAUSA 0,4s] Y se oponía a pedir más prestado afuera: la deuda externa venía alcanzando niveles peligrosos. [PAUSA 1s] En la Cámara de Diputados ganaba la idea contraria: darle al gobierno poderes amplios para contratar grandes préstamos en el extranjero. [PAUSA 0,5s] Esa presión lo llevó a renunciar el veintidós de diciembre.<!-- CAMBIA v1.1 --> [PAUSA 2s]
 
-¿Quién lo reemplazó? [PAUSA 0,6s] Lo recomendó un viejo conocido de esta serie: el general Echenique, el presidente de la consolidación. [PAUSA 0,5s] Había vuelto del exilio y había vuelto a ser diputado. [PAUSA 0,5s] Su recomendado era un pariente lejano, joven, Nicolás de Piérola. [PAUSA 0,5s] El padre de Piérola había sido ministro de Hacienda de Echenique en los años de la consolidación. [PAUSA 1,5s]
+Al que lo reemplazó lo recomendó un viejo conocido de esta serie:<!-- CAMBIA v1.1 --> el general Echenique, el presidente de la consolidación. [PAUSA 0,5s] Había vuelto del exilio, y ya lo habían elegido diputado.<!-- CAMBIA v1.1 --> [PAUSA 0,5s] Su recomendado era Nicolás de Piérola, joven y pariente lejano suyo.<!-- CAMBIA v1.1 --> [PAUSA 0,5s] El padre de Piérola había sido ministro de Hacienda de Echenique en los años de la consolidación. [PAUSA 1,5s]
 
 En sus memorias, Echenique dice que lo recomendó a través de otra persona. [PAUSA 0,4s] Para Quiroz no hay duda: Piérola era su asociado muy cercano. [PAUSA 1,5s]
 
@@ -175,9 +175,9 @@ Entonces, el ministro que frenaba la deuda se fue, y entró el protegido de Eche
 |---|---|---|---|---|---|
 | `balta` | «el coronel José Balta» | 1868-08 | adentro | investigado | Q, p. 204 |
 | `garcia_calderon` | «Francisco García Calderón» | 1868-08 | adentro | partido | Q, pp. 192–193, 204 |
-| `diccionario-1860` | «un diccionario de las leyes del Perú» | 1860 → 1862 | adentro | — | Q, pp. 192–193 |
+| `diccionario-1879` | «un diccionario de las leyes del Perú» | fuera del riel | adentro | — | Q, pp. 192–193 |
 | `tira-niveles-peligrosos` | «niveles peligrosos» | 1868 | afuera | — | Q, p. 204 |
-| `renuncia-1868` | «El veintidós de diciembre» | 1868-12-22 | adentro | — | Q, p. 205 |
+| `renuncia-1868` | «renunciar el veintidós de diciembre» | 1868-12-22 | adentro | — | Q, p. 205 |
 | `echenique` (del Ep. 3 y 4) | «el general Echenique» | 1868 | adentro | investigado | Q, pp. 205–206 |
 | `pierola` | «Nicolás de Piérola» | 1868-12 | adentro | investigado | Q, pp. 205–206 |
 | `flecha-recomienda` | «Su recomendado» | 1868-12 | adentro | — | Q, p. 206 |
@@ -185,12 +185,12 @@ Entonces, el ministro que frenaba la deuda se fue, y entró el protegido de Eche
 **Imagen y aire:**
 - Balta, foto de expediente, `JOSÉ BALTA · PRESIDENTE · AGOSTO DE 1868`.
 - García Calderón entra con el marco partido (reformador y, después, abogado de Meiggs: la otra mitad del marco se llena en la ESC 5). Etiqueta `FRANCISCO GARCÍA CALDERÓN · MINISTRO DE HACIENDA · 1868`.
-- El diccionario: dos tomos, `DICCIONARIO DE LA LEGISLACIÓN PERUANA · 1860–1862`. Se abre en la entrada `CORRUPCIÓN`, con la cita: «sucumben a la seducción» (Q, p. 193). El corrector la subraya.
+- El diccionario: dos tomos, `DICCIONARIO DE LA LEGISLACIÓN PERUANA · 2.ª ED., 1879` (la entrada que cita Q es de esa edición, n. 5). Se abre en la entrada `CORRUPCIÓN`, con la cita: «sucumben a la seducción» (Q, p. 193). El corrector la subraya.
 - «niveles peligrosos»: en el carril de arriba, una pila de bonos que crece y una línea roja de corrector a su altura. García Calderón la señala.
 - La renuncia: la foto de García Calderón se retira del centro hacia el borde, `natural`, y queda tenue. Fecha `22 DE DICIEMBRE DE 1868`.
 - Echenique vuelve con su acta del Ep. 3 y 4 (sello IMPUNE ya puesto) y una tira nueva: `VOLVIÓ EN 1861 · DIPUTADO EN 1862` (Q, p. 205).
 - La flecha de cargo `LO RECOMIENDA` va de Echenique a Piérola, punteada: la cautela de las memorias (se completa con «Para Quiroz no hay duda»).
-- Piérola, foto de expediente, `NICOLÁS DE PIÉROLA · MINISTRO DE HACIENDA · DESDE DICIEMBRE DE 1868`. Tira: `HIJO DE UN MINISTRO DE HACIENDA DE ECHENIQUE (1852–1853)`.
+- Piérola, foto de expediente, `NICOLÁS DE PIÉROLA · MINISTRO DE HACIENDA · DESDE DICIEMBRE DE 1868`. Tira: `PADRE: MINISTRO DE HACIENDA DE ECHENIQUE, 1852–1853`.
 
 **Fuente:** Q, p. 204 (Balta asume en agosto de 1868; García Calderón ministro; aduanas, gasto, déficit; «García Calderón se oponía a un mayor endeudamiento externo, porque este venía alcanzando niveles peligrosos»); p. 205 (renuncia el 22 de diciembre de 1868; la Cámara de diputados y los «amplios poderes al ejecutivo que le permitieran contratar grandes préstamos en el extranjero»; Echenique recomienda a Piérola; regresó en 1861, diputado en 1862; «Piérola era un pariente distante y aliado político de Echenique»); pp. 205–206 («hijo de un controvertido ministro de Hacienda (1852-1853) durante el corrupto gobierno de Echenique»; las memorias: «señalando que su recomendación la hizo a través de una tercera persona»; «No cabe duda, sin embargo, de que Piérola era un muy cercano asociado de Echenique»); pp. 192–193 (el diccionario de García Calderón, 1860–1862; la entrada de corrupción: «sucumben a la seducción»). «había vuelto a ser diputado»: p. 205 («logró ser elegido diputado en 1862»).
 
@@ -205,15 +205,15 @@ Entonces, el ministro que frenaba la deuda se fue, y entró el protegido de Eche
 <!-- bucle: ¿por qué no se podía romper un contrato mal hecho? -->
 
 **VO:**
-Piérola necesitaba plata para el déficit, y la buscó afuera, contra el guano. [PAUSA 0,5s] En enero de mil ochocientos sesenta y nueve, el Congreso le dio al gobierno una autorización amplia. [PAUSA 0,5s] Se abrió una licitación: varias casas podían ofrecer, y debía ganar la mejor oferta. [PAUSA 0,5s] Hubo por lo menos cuatro propuestas. [PAUSA 1,5s]
+Piérola necesitaba plata para el déficit, y la buscó afuera, con el guano como garantía.<!-- CAMBIA v1.1 --> [PAUSA 0,5s] En enero de mil ochocientos sesenta y nueve, el Congreso le dio al gobierno una autorización amplia. [PAUSA 0,5s] Se abrió una licitación: varias casas podían ofrecer, y debía ganar la mejor oferta. [PAUSA 0,5s] Hubo por lo menos cuatro propuestas. [PAUSA 1,5s]
 
-Pero el gobierno ya hablaba con una casa de París, Dreyfus Hermanos, desde diciembre del año anterior. [PAUSA 0,6s] Y desde mayo, Dreyfus ya le adelantaba dinero al gobierno. [PAUSA 0,4s] Las otras tres propuestas todavía no se habían presentado. [PAUSA 1s] Quiroz escribe la palabra abierta entre comillas. [PAUSA 3s]<!-- AIRE: la palabra clave, «abierta», a pantalla completa y quieta -->
+Pero el gobierno ya hablaba con una casa de París, Dreyfus Hermanos, desde diciembre del año anterior. [PAUSA 0,6s] Y desde mayo, Dreyfus ya le adelantaba dinero al gobierno. [PAUSA 0,4s] Las otras tres propuestas todavía no se habían presentado. [PAUSA 1s] Por eso Quiroz escribe entre comillas la palabra abierta.<!-- CAMBIA v1.1 --> [PAUSA 3s]<!-- AIRE: la palabra clave, «abierta», a pantalla completa y quieta -->
 
-La oferta de Dreyfus era así: le compraba al Estado dos millones de toneladas de guano a un precio fijo, y le adelantaba dinero a cuenta. [PAUSA 0,8s] El cinco de julio, en París, el contrato lo firmó como comisionado del gobierno Juan Martín Echenique, el hijo del general. [PAUSA 0,6s] Con el contrato iba un acuerdo secreto. [PAUSA 0,4s] El banco que manejaba las finanzas del Perú en Londres sería reemplazado por otro, y a ese otro lo iba a elegir Dreyfus. [PAUSA 1,5s]
+Dreyfus ofrecía comprarle al Estado dos millones de toneladas de guano a un precio fijo, y adelantarle dinero a cuenta.<!-- CAMBIA v1.1 --> [PAUSA 0,8s] El cinco de julio, en París, el comisionado del gobierno firmó el contrato: era Juan Martín Echenique, el hijo del general.<!-- CAMBIA v1.1 --> [PAUSA 0,6s] Con el contrato iba un acuerdo secreto: la casa que manejaba las finanzas del Perú en Londres se cambiaría por otra que eligiera Dreyfus.<!-- CAMBIA v1.1 --> [PAUSA 1,5s]
 
-En el episodio anterior vimos a qué peruanos les repartió Dreyfus acciones del negocio. [PAUSA 0,5s] El diecisiete de agosto, en Lima, el gobierno ratificó el contrato. [PAUSA 0,4s] Dreyfus iba a reemplazar, en toda Europa, a las casas que vendían el guano. [PAUSA 0,5s] Quedó como el que vendía el guano, el que prestaba y el que manejaba las cuentas del Perú afuera. [PAUSA 2s]
+En el episodio anterior vimos a los peruanos que Dreyfus hizo accionistas para que el contrato se ratificara. [PAUSA 0,5s] Se ratificó el diecisiete de agosto, en Lima.<!-- CAMBIA v1.1 --> [PAUSA 0,4s] Dreyfus iba a reemplazar a las casas que vendían el guano en toda Europa.<!-- CAMBIA v1.1 --> [PAUSA 0,5s] Quedó como el que vendía el guano, el que prestaba y el que manejaba las cuentas del Perú afuera. [PAUSA 2s]
 
-Hubo pedidos para anularlo. [PAUSA 0,4s] Pero anular el contrato obligaba a devolverle a Dreyfus todo lo que ya había adelantado, y la caja no tenía con qué. [PAUSA 0,8s] El adelanto, que ya vimos en los años del primer guano, aquí funcionó como un candado. [PAUSA 3s]<!-- AIRE: el candado se cierra sobre el contrato; el riel, en 1869 -->
+Hubo pedidos para anular el contrato. [PAUSA 0,4s] Pero eso obligaba a devolverle a Dreyfus todo lo que ya había adelantado, y la caja no tenía con qué. [PAUSA 0,8s] Entonces, el adelanto que ya vimos en los años del primer guano funcionó aquí como un candado.<!-- CAMBIA v1.1 --> [PAUSA 3s]<!-- AIRE: el candado se cierra sobre el contrato; el riel, en 1869 -->
 
 **Línea:**
 | Pieza | Entra con (ancla exacta) | En el riel | Carril | Bando | Fuente |
@@ -222,18 +222,18 @@ Hubo pedidos para anularlo. [PAUSA 0,4s] Pero anular el contrato obligaba a devo
 | `sobres-cuatro-propuestas` | «Hubo por lo menos cuatro propuestas» | 1869 | adentro | — | Q, p. 206, n. 38 |
 | `dreyfus` (foto de expediente) | «Dreyfus Hermanos» | 1868-12 | afuera | investigado | Q, p. 206 |
 | `flecha-adelantos` | «desde mayo, Dreyfus ya le adelantaba dinero» | 1869-05 | afuera → adentro | — | Q, p. 207, n. 39 |
-| `palabra-abierta` | «la palabra abierta entre comillas» | fuera del riel | — | — | Q, p. 206 |
+| `palabra-abierta` | «entre comillas la palabra abierta» | fuera del riel | — | — | Q, p. 206 |
 | `toneladas-guano` | «dos millones de toneladas de guano a un precio fijo» | 1869 | afuera | — | Q, p. 206 |
 | `contrato-paris` | «El cinco de julio, en París» | 1869-07-05 | afuera | — | Q, p. 207 |
 | `juan_martin_echenique` | «Juan Martín Echenique, el hijo del general» | 1869-07-05 | afuera | investigado | Q, pp. 205, 207 |
 | `sobre-secreto` | «un acuerdo secreto» | 1869-07-05 | afuera | — | Q, p. 207 |
 | `lista-acciones` (del Ep. 4, cerrada) | «En el episodio anterior» | 1869 | afuera | — | Q, p. 208 |
-| `ratificacion-lima` | «El diecisiete de agosto, en Lima» | 1869-08-17 | adentro | — | Q, p. 208 |
-| `candado` | «funcionó como un candado» | 1869 | adentro | — | Q, p. 208 |
+| `ratificacion-lima` | «Se ratificó el diecisiete de agosto» | 1869-08-17 | adentro | — | Q, p. 208 |
+| `candado` | «funcionó aquí como un candado» | 1869 | adentro | — | Q, p. 208 |
 
 **Imagen y aire:**
 - La autorización: ficha a máquina `LIMA · 25 DE ENERO DE 1869 · AUTORIZACIÓN DEL CONGRESO`.
-- Las cuatro propuestas son cuatro sobres cerrados en la mesa del carril de abajo, en fila. Cada uno lleva su fecha de entrega (n. 38): `DREYFUS · 26 MAY. 1869`, `CASÓS · 20 JUL.`, `CÍA. DE GUANO DE GRAN BRETAÑA · 10 AGO.`, `CANDAMO Y CHÁVEZ · 17 AGO.`. Entran en ese orden, con la voz de «cuatro propuestas».
+- Las cuatro propuestas son cuatro sobres cerrados en la mesa del carril de abajo. Con «cuatro propuestas» entran el de Dreyfus con su fecha, `DREYFUS · 26 MAY. 1869`, y tres sobres sin rótulo; las otras tres fechas (n. 38: `CASÓS · 20 JUL.`, `CÍA. DE GUANO DE GRAN BRETAÑA · 10 AGO.`, `CANDAMO Y CHÁVEZ · 17 AGO.`) aparecen cuando el riel pasa por ellas, **las tres después de la firma en París** (escribano P2; dos rótulos a la vez como máximo).
 - «desde diciembre del año anterior»: el riel retrocede un poco a diciembre de 1868 y se marca un hilo entre `GOBIERNO` y `DREYFUS` (arriba). «desde mayo»: monedas que bajan cada mes del carril de arriba al de abajo, una por mes, `ligero`, mientras los otros tres sobres siguen sin llegar. **La yuxtaposición hace el juicio:** el ojo ve que el dinero ya corre antes de los sobres.
 - **La palabra clave:** `«ABIERTA»` a pantalla completa, con las comillas, quieta (gramática de la serie). Pie: `Q, P. 206`.
 - El contrato: ficha `PARÍS · 5 DE JULIO DE 1869 · CONTRATO DREYFUS`. Juan Martín Echenique, foto con la tira `HIJO DEL GENERAL ECHENIQUE · COMISIONADO OFICIAL` (y, chico, `CON TORIBIO SANZ`). El sobre del acuerdo secreto se cierra con lacre. Dentro, cuando la voz lo dice: `THOMSON, BONAR & CO. → UNA CASA QUE ELIJA DREYFUS` (y, después, `HENRY SCHRODER & CO.`).
@@ -252,15 +252,15 @@ Hubo pedidos para anularlo. [PAUSA 0,4s] Pero anular el contrato obligaba a devo
 **Carga en la voz:** Banco del Perú, octubre y noviembre de 1869, ocho contra seis, noviembre de 1870, 63 contra 33, Heinrich Witt (6 en algo más de 1 min).
 
 **VO:**
-Los que perdían eran los consignatarios peruanos, los que vendían el guano hasta entonces. [PAUSA 0,4s] Ofrecieron igualar la oferta de Dreyfus, con el respaldo de un banco limeño, el Banco del Perú. [PAUSA 0,5s] El gobierno respondió con un decreto: los billetes de ese banco ya no se aceptaban en las oficinas del Estado. [PAUSA 0,4s] Y a varios de los que se oponían al contrato los arrestaron. Entre ellos, al gerente del banco. [PAUSA 1,5s]
+Los que perdían eran los consignatarios peruanos, los que vendían el guano hasta entonces. [PAUSA 0,4s] Ofrecieron igualar la oferta de Dreyfus, con el respaldo de un banco de capitalistas peruanos, el Banco del Perú.<!-- CAMBIA v1.1 --> [PAUSA 0,5s] El gobierno respondió con un decreto: los billetes de ese banco ya no se aceptaban en las oficinas del Estado. [PAUSA 0,4s] Y arrestaron a varios de los que se oponían al contrato, entre ellos al gerente del banco.<!-- CAMBIA v1.1 --> [PAUSA 1,5s]
 
-Entre octubre y noviembre de mil ochocientos sesenta y nueve, la Corte Suprema declaró que el contrato debía rescindirse. [PAUSA 0,5s] Casi al mismo tiempo, una comisión del Congreso lo declaró inconstitucional, por ocho votos contra seis. [PAUSA 1s]
+Entre octubre y noviembre de mil ochocientos sesenta y nueve, la Corte Suprema declaró que el contrato debía anularse.<!-- CAMBIA v1.1 --> [PAUSA 0,5s] Casi al mismo tiempo, una comisión del Congreso lo declaró inconstitucional, por ocho votos contra seis. [PAUSA 1s]
 
 El gobierno no acató a la Corte: le pasó la decisión final al Congreso. [PAUSA 0,6s] En noviembre de mil ochocientos setenta, la Cámara de Diputados aprobó el contrato: sesenta y tres votos contra treinta y tres. [PAUSA 0,5s] Según Quiroz, la campaña de Dreyfus y el soborno de parlamentarios habían inclinado la balanza. [PAUSA 2s]
 
-Un comerciante alemán de Lima, Heinrich Witt, que también vendía guano, anotó en su diario una conversación con un ministro de Balta. [PAUSA 0,5s] Los dos coincidieron en por qué habían perdido los nacionales: «fundamentalmente porque ellos no habían presentado sobornos lo suficientemente grandes». [PAUSA 2s]
+Heinrich Witt era un comerciante alemán de Lima que también vendía guano. [PAUSA 0,4s] Recién ratificado el contrato, anotó en su diario una conversación con un ministro de Balta. [PAUSA 0,5s] Los dos coincidieron en la razón por la que habían perdido los consignatarios peruanos:<!-- CAMBIA v1.1 --> «fundamentalmente porque ellos no habían presentado sobornos lo suficientemente grandes». [PAUSA 2s]
 
-Nadie salió limpio de la pelea. [PAUSA 0,4s] El diplomático francés en Lima creía que los jueces de la Corte Suprema habían aceptado sobornos, de Dreyfus o de sus rivales. [PAUSA 1s] Entonces, el contrato no ganó por ser la mejor oferta: ganó votando. [PAUSA 3s]<!-- AIRE: la balanza con 63 y 33; el gato -->
+Nadie salió limpio de la pelea. [PAUSA 0,4s] El diplomático francés en Lima creía que los jueces de la Corte Suprema habían aceptado sobornos, de Dreyfus o de sus rivales. [PAUSA 1s] Entonces, el contrato no ganó por ser la mejor oferta: ganó con los votos del Congreso.<!-- CAMBIA v1.1 --> [PAUSA 3s]<!-- AIRE: la balanza con 63 y 33; el gato -->
 
 **Línea:**
 | Pieza | Entra con (ancla exacta) | En el riel | Carril | Bando | Fuente |
@@ -299,17 +299,15 @@ Nadie salió limpio de la pelea. [PAUSA 0,4s] El diplomático francés en Lima c
 **VO:**
 Mientras se peleaba el guano, empezaba la otra mitad del negocio. [PAUSA 0,5s] Volvamos a mil ochocientos sesenta y ocho, ahora por los rieles. [PAUSA 1,5s]<!-- AIRE: la cámara regresa por el carril de abajo a 1868 -->
 
-Ese año, el presidente Pedro Diez Canseco, arequipeño, le dio a Henry Meiggs el ferrocarril de Arequipa al puerto de Mollendo. [PAUSA 0,5s] Meiggs venía de construir en Chile la línea de Valparaíso a Santiago. [PAUSA 0,5s] No se le pidió ninguna garantía, y se le pagaría en efectivo por cada milla construida. [PAUSA 0,6s] Hay indicios de que Meiggs les regaló al presidente y a su primer ministro una letra de cambio por cien mil pesos a cada uno. [PAUSA 0,4s] Después, supuestamente, se las devolvieron. [PAUSA 2s]
+Ese año, antes de que asumiera Balta, el presidente Pedro Diez Canseco le dio a Henry Meiggs el ferrocarril de Arequipa al puerto de Mollendo.<!-- CAMBIA v1.1 --> [PAUSA 0,5s] Meiggs venía de construir en Chile la línea de Valparaíso a Santiago. [PAUSA 0,5s] Con esa fama bastó: no se le pidió otra garantía, y se le pagaría en efectivo por cada milla construida.<!-- CAMBIA v1.1 --> [PAUSA 0,6s] Hay indicios de que Meiggs les regaló al presidente y a su primer ministro una letra de cambio por cien mil pesos a cada uno. [PAUSA 0,4s] Después, supuestamente, se las devolvieron. [PAUSA 2s]
 
-En enero de mil ochocientos sesenta y nueve, el Congreso autorizó contratar ferrocarriles pagados con bonos del Estado, al seis por ciento. [PAUSA 0,5s] El contratista no recibía plata: recibía papeles de deuda, y después los colocaba en Europa. [PAUSA 1,5s]
+En enero de mil ochocientos sesenta y nueve, el Congreso autorizó pagar los ferrocarriles con bonos del Estado, que rendían un seis por ciento de interés.<!-- CAMBIA v1.1 --> [PAUSA 0,5s] Desde entonces, al contratista se le pagaba sobre todo con papeles de deuda, y él buscaba venderlos afuera.<!-- CAMBIA v1.1 --> [PAUSA 1,5s]
 
 Un empresario peruano, Manuel Argumaniz, compitió con Meiggs por un ferrocarril a Jauja, y perdió. [PAUSA 0,5s] En sus memorias escribió que Meiggs se llevó el contrato «derramando el oro hasta a los porteros del Ministerio». [PAUSA 2s]
 
-Ese era el secreto del banquete. [PAUSA 0,6s] Las autoridades ponían su precio, y Meiggs lo sumaba al costo de la obra. [PAUSA 0,6s] Entre abril de mil ochocientos sesenta y ocho y diciembre de mil ochocientos setenta y uno, le dieron siete líneas: unas setecientas millas, por ciento veinte millones de soles. [PAUSA 0,6s] De cada diez soles de ese precio, casi uno era coima. [PAUSA 0,6s] Y ese precio lo pagaba el Estado. [SILENCIO 2s]
+Meiggs llevaba la cuenta de sus coimas en unos cuadernos que se volvieron leyenda: verdes o rojos, dice Quiroz. [PAUSA 0,6s] Lo conocían como el hombre más generoso del Perú. [PAUSA 2s]<!-- CAMBIA v1.1: este párrafo sube antes del secreto, para que la escena cierre en su «entonces» y en el silencio --><!-- AIRE: el cuaderno cerrado; el marco de García Calderón se completa -->
 
-La línea de Arequipa a Puno, la que sube hasta esta meseta, se consiguió con ese mismo procedimiento. [PAUSA 1,5s]
-
-Meiggs llevaba la cuenta de sus sobornos en unos cuadernos que se volvieron leyenda: verdes o rojos, según quién lo cuente. [PAUSA 0,6s] Lo conocían como el hombre más generoso del Perú. [PAUSA 3s]<!-- AIRE: el cuaderno cerrado sobre el mapa de las siete líneas -->
+Ese era el secreto de Meiggs, el mismo con el que consiguió la línea de Arequipa a Puno, la que sube hasta esta meseta.<!-- CAMBIA v1.1 --> [PAUSA 0,6s] Las autoridades ponían su precio, y Meiggs lo sumaba al costo de la obra. [PAUSA 0,6s] Entre mil ochocientos sesenta y ocho y mil ochocientos setenta y uno, el Estado le dio siete líneas por ciento veinte millones de soles.<!-- CAMBIA v1.1 --> [PAUSA 0,6s] De cada diez soles de ese precio, casi uno era coima. [PAUSA 0,6s] Entonces, ese precio lo pagaba el Estado.<!-- CAMBIA v1.1 --> [SILENCIO 2s]
 
 **Línea:**
 | Pieza | Entra con (ancla exacta) | En el riel | Carril | Bando | Fuente |
@@ -319,16 +317,16 @@ Meiggs llevaba la cuenta de sus sobornos en unos cuadernos que se volvieron leye
 | `tira-valparaiso` | «la línea de Valparaíso a Santiago» | fuera del riel | — | — | Q, p. 203 |
 | `tira-por-milla` | «en efectivo por cada milla construida» | 1868 | adentro | — | Q, p. 203 |
 | `letras-100000` | «una letra de cambio por cien mil pesos» | 1868 | adentro | — | Q, p. 203 |
-| `ley-15-enero-1869`, `bono-6` | «ferrocarriles pagados con bonos del Estado» | 1869-01-15 | adentro → afuera | — | Q, p. 215 |
-| `argumaniz` | «Manuel Argumaniz» | 1868 → 1870 | adentro | — | Q, p. 216 |
+| `ley-15-enero-1869`, `bono-6` | «pagar los ferrocarriles con bonos del Estado» | 1869-01-15 | adentro → afuera | — | Q, p. 215 |
+| `argumaniz` | «Manuel Argumaniz» | [VERIFICAR] (Q no da el año) | adentro | — | Q, p. 216 |
 | `cita-porteros` | «derramando el oro» | — | adentro | — | Q, p. 216 |
 | `presupuesto-obra` (del gancho) | «Meiggs lo sumaba al costo de la obra» | 1870 | adentro | — | Q, p. 216; p. 545 |
-| `mapa-siete-lineas` | «le dieron siete líneas» | 1868-04 → 1871-12 | adentro | — | Q, p. 218 |
+| `mapa-siete-lineas` | «el Estado le dio siete líneas» | 1868-04 → 1871-12 | adentro | — | Q, p. 218 |
 | `cifra-120-millones` | «ciento veinte millones de soles» | 1871 | adentro | — | Q, p. 218 |
 | `diez-monedas` | «De cada diez soles de ese precio» | 1871 | adentro | — | Q, p. 217 |
-| `riel-arequipa-puno` | «La línea de Arequipa a Puno» | 1870 [VERIFICAR] | adentro | — | Q, p. 216 |
+| `riel-arequipa-puno` | «la línea de Arequipa a Puno» | 1870 [VERIFICAR] | adentro | — | Q, p. 216 |
 | `cuaderno-meiggs` | «unos cuadernos que se volvieron leyenda» | 1868 → 1871 | adentro | — | Q, p. 217, n. 59 |
-| `garcia_calderon` (marco partido) | (sin voz, en el respiro final) | 1874 | adentro | partido | Q, pp. 215, 218 |
+| `garcia_calderon` (marco partido) | (sin voz, en el respiro después de «el hombre más generoso del Perú») | 1874 | adentro | partido | Q, pp. 215, 218 |
 
 **Imagen y aire:**
 - «ahora por los rieles»: la cámara vuelve por el carril de abajo de 1870 a 1868 (`pesado`). El carril de arriba conserva lo de la ESC 3 y 4, tenue. Es el segundo recorrido de los mismos años.
@@ -339,12 +337,12 @@ Meiggs llevaba la cuenta de sus sobornos en unos cuadernos que se volvieron leye
 - Argumaniz entra con foto o silueta; la cita, en su caja, con `Q→ARGUMANIZ, «MEMORIAS», 1876 · Q, P. 216`.
 - **La respuesta del gancho.** Vuelve el presupuesto de obra de la ESC 0, ahora con las etiquetas ya escritas. Con «siete líneas», el mapa del Perú muestra las siete líneas de Meiggs en tinta, una tras otra, cada una con su sonido de tramo. `700 MILLAS · 120 MILLONES DE SOLES · ABRIL DE 1868 A DICIEMBRE DE 1871`.
 - «De cada diez soles»: diez monedas en fila; una se pone roja (culpa). Rótulo `ENTRE 8 Y 10 DE CADA 100 (Q, PP. 217 Y 545)`.
-- «Y ese precio lo pagaba el Estado»: la columna de monedas viaja en arco hasta el riel (el erario). **SILENCIO 2 s**, sin música: solo la moneda roja que se asienta. Es el dato más fuerte del episodio.
+- «Entonces, ese precio lo pagaba el Estado» (es el final de la escena desde el v1.1): la columna de monedas viaja en arco hasta el riel (el erario). **SILENCIO 2 s**, sin música: solo la moneda roja que se asienta. Es el dato más fuerte del episodio.
 - Arequipa–Puno: el mapa sube al altiplano y la línea llega a Puno. [IDEA, decisión de Gerson: en lugar del mapa, una grabación de campo de Gerson junto a la vía, en Juliaca o en Puno (CLAUDE §7, punto de vista participativo). Que la línea pase por Juliaca no está en Q: si la voz lo dice, va con fuente externa (`fuentes.md`).]
 - El cuaderno: RECREACIÓN de un cuaderno cerrado, con la tapa mitad verde y mitad roja (Q dice «verdes o rojos»). No se abre: no sabemos qué decía página por página.
-- En el respiro final, sin voz, el marco partido de García Calderón se completa: `ABOGADO DE MEIGGS · VICEPRESIDENTE DE SU COMPAÑÍA DE OBRAS PÚBLICAS, 1874` (Q, pp. 215 y 218).
+- En el respiro después de «el hombre más generoso del Perú» (2 s), sin voz, el marco partido de García Calderón se completa: `ABOGADO DE MEIGGS · VICEPRESIDENTE DE SU COMPAÑÍA DE OBRAS PÚBLICAS, 1874` (Q, pp. 215 y 218).
 
-**Fuente:** Q, p. 203 (Diez Canseco y Polar, arequipeños; Meiggs y el Valparaíso–Santiago; «No se exigió ninguna garantía al contratista, a quien se le pagaría en efectivo por cada milla de ferrovía construida»; «Hay también indicios de que Meiggs les otorgó a Diez Canseco y Polar letras de cambio por 100.000 pesos de regalo a cada uno, aunque luego estas letras le fueron supuestamente devueltas»); p. 215 (ley del 15 de enero de 1869, bonos al 6 %; «los contratistas pagados con bonos buscaban, luego, colocarlos en mercados extranjeros»); p. 216 (Argumaniz y el Lima–Jauja; «derramando el oro hasta a los porteros del Ministerio […] conociendo perfectamente la índole del país»; el procedimiento para el Lima–La Oroya y el Arequipa–Puno); p. 217 (los cuadernos «verdes o rojos»; «alrededor del 8 y 10 por ciento del costo total de sus ferrocarriles que fluctuó entre 120 y 140 millones de soles»; «hombre más generoso del Perú»); p. 218 (abril de 1868 a diciembre de 1871, siete líneas, 700 millas, 120 millones de soles); p. 545 (los contratistas sumaban los sobornos al costo final, «con lo que desplazaban su costo real al público»). «casi uno de cada diez» es la traducción de 8 a 10 de cada cien.
+**Fuente:** Q, p. 203 (Diez Canseco y Polar, arequipeños; Meiggs y el Valparaíso–Santiago; «No se exigió ninguna otra garantía al contratista, a quien se le pagaría en efectivo por cada milla de ferrovía construida»; «Hay también indicios de que Meiggs les otorgó a Diez Canseco y Polar letras de cambio por 100.000 pesos de regalo a cada uno, aunque luego estas letras le fueron supuestamente devueltas»); p. 215 (ley del 15 de enero de 1869, bonos al 6 %; «los contratistas pagados con bonos buscaban, luego, colocarlos en mercados extranjeros»); p. 216 (Argumaniz y el Lima–Jauja; «derramando el oro hasta a los porteros del Ministerio […] conociendo perfectamente la índole del país»; el procedimiento para el Lima–La Oroya y el Arequipa–Puno); p. 217 (los cuadernos «verdes o rojos»; «alrededor del 8 y 10 por ciento del costo total de sus ferrocarriles que fluctuó entre 120 y 140 millones de soles»; «hombre más generoso del Perú»); p. 218 (abril de 1868 a diciembre de 1871, siete líneas, 700 millas, 120 millones de soles); p. 545 (los contratistas sumaban los sobornos al costo final, «con lo que desplazaban su costo real al público»). «casi uno de cada diez» es la traducción de 8 a 10 de cada cien.
 
 ---
 
@@ -355,13 +353,13 @@ Meiggs llevaba la cuenta de sus sobornos en unos cuadernos que se volvieron leye
 **Carga en la voz:** Chimbote–Huaraz, 21 y 24 millones, Bergman, La Constructora, 12 millones de libras, 1871, 36,8 millones (7 en algo más de 2 min).
 
 **VO:**
-Detrás de Meiggs vinieron otros. [PAUSA 0,4s] El ferrocarril de Chimbote a Huaraz se propuso por veintiún millones de soles. [PAUSA 0,4s] Meiggs entró al negocio comprando la parte de algunos socios, y pagó sobornos a parientes de las principales autoridades. [PAUSA 0,4s] El precio aprobado subió a veinticuatro millones. [PAUSA 1,5s]
+Detrás de Meiggs vinieron otros. [PAUSA 0,4s] El ferrocarril de Chimbote a Huaraz se propuso por veintiún millones de soles. [PAUSA 0,4s] Meiggs entró al negocio comprando la parte de algunos socios, y pagó coimas a parientes de las principales autoridades.<!-- CAMBIA v1.1 --> [PAUSA 0,4s] El precio aprobado subió a veinticuatro millones. [PAUSA 1,5s]
 
-El muelle del Callao fue para los hermanos Bergman, cuñados de Dreyfus. [PAUSA 0,4s] Según Quiroz, habrían sobornado a un ministro para conseguirlo, y en mil ochocientos setenta y cuatro le vendieron la concesión a una casa financiera de París. [PAUSA 1s] Y en Lima, los hijos de Echenique y un hermano de Piérola dirigían una empresa constructora favorecida con obras públicas. [PAUSA 1,5s]
+El muelle del Callao fue para los hermanos Bergman, cuñados de Dreyfus. [PAUSA 0,4s] Según Quiroz, habrían sobornado a un ministro para conseguirlo. [PAUSA 0,4s] En mil ochocientos setenta y cuatro le vendieron la concesión a una casa financiera de París.<!-- CAMBIA v1.1 --> [PAUSA 1s] Y en Lima, los hijos de Echenique y un hermano de Piérola dirigían una empresa constructora favorecida con obras públicas. [PAUSA 1,5s]
 
 Quiroz dice que la mayoría de estas obras no se terminaban, o ni siquiera comenzaban. [PAUSA 0,5s] Pero se anunciaban como la varita mágica que iba a traer la riqueza. [PAUSA 2s]
 
-¿Y con qué se pagaba todo esto? [PAUSA 0,4s] Con más deuda. [PAUSA 0,5s] En mayo de mil ochocientos setenta, el gobierno le encargó a Dreyfus un préstamo de doce millones de libras esterlinas. [PAUSA 0,5s] A fines de mil ochocientos setenta y uno vino otro, para refinanciar, también con Dreyfus: treinta y seis millones ochocientas mil libras. [PAUSA 1,5s]
+Todo esto se pagaba con más deuda.<!-- CAMBIA v1.1 --> [PAUSA 0,5s] En mayo de mil ochocientos setenta, el gobierno le encargó a Dreyfus un préstamo de doce millones de libras esterlinas. [PAUSA 0,5s] A fines de mil ochocientos setenta y uno vino otro, también con Dreyfus, tres veces más grande.<!-- CAMBIA v1.1 --> [PAUSA 1s] Entonces, las obras se pagaban con deuda, y la deuda vieja, con deuda nueva.<!-- CAMBIA v1.1 --> [PAUSA 1,5s]
 
 El primero de enero de mil ochocientos setenta y uno, Witt escribió en su diario cómo iba a terminar esto. [PAUSA 0,4s] Se iba a seguir pidiendo prestado hasta que ningún capitalista de Europa quisiera bonos peruanos. [PAUSA 0,5s] ¿Y entonces qué se iba a hacer? [PAUSA 0,6s] «No pagarle a nadie». [PAUSA 3s]<!-- AIRE: los dos carriles llenos sobre 1868–1871: el guano arriba, los rieles abajo -->
 
@@ -374,7 +372,7 @@ El primero de enero de mil ochocientos setenta y uno, Witt escribió en su diari
 | `la-constructora` | «una empresa constructora favorecida» | 1871 | adentro | investigado | Q, p. 213 |
 | `obras-sin-terminar` | «no se terminaban, o ni siquiera comenzaban» | 1869 → 1871 | adentro | — | Q, p. 215 |
 | `prestamo-1870` | «doce millones de libras esterlinas» | 1870-05-19 | afuera | — | Q, p. 211 |
-| `prestamo-1871` | «treinta y seis millones ochocientas mil libras» | 1871-12-31 | afuera | — | Q, p. 211 |
+| `prestamo-1871` | «tres veces más grande» | 1871-12-31 | afuera | — | Q, p. 211 |
 | `diario-witt` | «Witt escribió en su diario» | 1871-01-01 | adentro | — | Q, n. 50 (p. 212) |
 | `vista-dos-carriles` | (en el respiro final) | 1868 → 1871 | ambos | — | — |
 
@@ -398,48 +396,48 @@ El primero de enero de mil ochocientos setenta y uno, Witt escribió en su diari
 **Carga en la voz:** 1872, Partido Civil, Gutiérrez, Balta, Basadre, Talismán, 1875, 20 000, 1876, enero de 1879 (10 en unos 2 min 30 s; tres respiros).
 
 **VO:**
-En mil ochocientos setenta y dos ganó las elecciones Manuel Pardo, el de la denuncia de los sesenta, con un partido nuevo: el Partido Civil. [PAUSA 0,5s] Antes de que asumiera, unos coroneles, los hermanos Gutiérrez, dieron un golpe y mataron al presidente Balta. [PAUSA 0,4s] El pueblo de Lima linchó en las calles a tres de los jefes del golpe. [PAUSA 1,5s]
+En mil ochocientos setenta y dos volvió Manuel Pardo: ganó las elecciones con un partido nuevo, el Partido Civil.<!-- CAMBIA v1.1 --> [PAUSA 0,5s] Antes de que asumiera, unos coroneles, los hermanos Gutiérrez, dieron un golpe y mataron al presidente Balta. [PAUSA 0,4s] El pueblo linchó en las calles a tres de los jefes del golpe. [PAUSA 1,5s]
 
-Pardo asumió en agosto. [PAUSA 0,4s] En su primer mensaje al Congreso dijo lo que había encontrado: todo lo que entraba por el guano ya estaba comprometido para pagar la deuda de afuera. [PAUSA 1s] Un periódico lo resumió así: los dreyfuistas habían comprometido el crédito del país para toda una generación, y habían construido ferrocarriles «a la luna». [PAUSA 2s]
+Pardo asumió en agosto, y en su primer mensaje al Congreso dijo lo que había encontrado. [PAUSA 0,4s] Todo lo que entraba por el guano ya estaba comprometido para pagar la deuda externa.<!-- CAMBIA v1.1 --> [PAUSA 1s] Dos años después, un periódico lo dijo así: los partidarios de Dreyfus habían comprometido el crédito del país para toda una generación. [PAUSA 0,4s] Y habían construido ferrocarriles «a la luna».<!-- CAMBIA v1.1 --> [PAUSA 2s]
 
-¿Y los responsables? [PAUSA 0,5s] El Congreso discutió acusaciones contra varios ministros de Balta, pero no juntó una mayoría para castigar a nadie. [PAUSA 0,5s] Piérola se defendió ante un Congreso que no pudo probar su corrupción. [PAUSA 0,6s] Hay que decirlo: el historiador Jorge Basadre lo defendió. Para él, el contrato Dreyfus liberó a las finanzas del país de los capitalistas de Lima. [PAUSA 0,4s] Quiroz no está de acuerdo. [PAUSA 1,5s]
+El Congreso discutió acusaciones contra varios ministros de Balta, pero no juntó una mayoría para castigar a nadie. [PAUSA 0,5s] Piérola se defendió ante un Congreso que no logró probar de manera convincente su corrupción.<!-- CAMBIA v1.1 --> [PAUSA 0,6s] El historiador Jorge Basadre lo defendió: para él, el contrato Dreyfus liberó las finanzas del país de los capitalistas de Lima.<!-- CAMBIA v1.1 --> [PAUSA 0,4s] Quiroz no está de acuerdo. [PAUSA 1,5s]
 
 Piérola pasó a conspirar. [PAUSA 0,4s] En mil ochocientos setenta y cinco encabezó una expedición armada en un vapor comprado en Liverpool, el Talismán. [PAUSA 0,5s] Según Quiroz, Dreyfus esperaba una excelente retribución si Piérola llegaba al poder. [PAUSA 1,5s]
 
-Pardo no pudo soltarse de Dreyfus de golpe. [PAUSA 0,4s] Había que pagar la deuda, y unos veinte mil trabajadores seguían en las obras de los ferrocarriles. [PAUSA 0,5s] En mil ochocientos setenta y seis, el guano pasó a otra compañía. [PAUSA 0,4s] Dreyfus le declaró la guerra al gobierno en los tribunales de Londres y de París, y en la práctica el Perú dejó de pagar su deuda de afuera. [PAUSA 1,5s]
+Pardo no pudo soltarse de Dreyfus de golpe. [PAUSA 0,4s] Había que pagar la deuda, y unos veinte mil trabajadores seguían en las obras de los ferrocarriles. [PAUSA 0,5s] En mil ochocientos setenta y seis, el guano pasó a otra compañía. [PAUSA 0,4s] Dreyfus llevó su pelea con el gobierno a los tribunales de Londres y de París. [PAUSA 0,4s] En la práctica, el Perú dejó de pagar su deuda externa.<!-- CAMBIA v1.1 --> [PAUSA 1,5s]
 
-A Pardo lo asesinaron en los años siguientes, a la entrada del Congreso. [PAUSA 0,6s] Y en enero de mil ochocientos setenta y nueve el Perú dejó de pagar otra vez: la segunda en tres años. [PAUSA 0,5s] Ese mismo año empezó la guerra con Chile. [PAUSA 3s]<!-- AIRE: el riel llega a 1879; el tramo 1872–1879 se ve entero; el cuervo -->
+A Pardo lo asesinaron en los años siguientes, a la entrada del Congreso. [PAUSA 0,6s] Y en enero de mil ochocientos setenta y nueve, la compañía del guano dejó de pagar la deuda externa: en la práctica, la segunda vez en tres años.<!-- CAMBIA v1.1 --> [PAUSA 1s] Entonces, nadie fue castigado, y en tres años la deuda externa dejó de pagarse dos veces.<!-- CAMBIA v1.1 --> [PAUSA 0,8s] Ese mismo año empezó la guerra con Chile. [PAUSA 3s]<!-- AIRE: el riel llega a 1879; el tramo 1872–1879 se ve entero; el cuervo -->
 
 **Línea:**
 | Pieza | Entra con (ancla exacta) | En el riel | Carril | Bando | Fuente |
 |---|---|---|---|---|---|
-| `pardo` (vuelve) | «Manuel Pardo, el de la denuncia de los sesenta» | 1872 | adentro | denunciante | Q, pp. 213, 220 |
+| `pardo` (vuelve) | «volvió Manuel Pardo» | 1872 | adentro | denunciante | Q, pp. 213, 220 |
 | `golpe-gutierrez` | «los hermanos Gutiérrez» | 1872 [VERIFICAR día] | adentro | — | Q, p. 220 |
-| `mensaje-pardo` | «En su primer mensaje al Congreso» | 1872-08 | adentro | — | Q, p. 220 |
-| `periodico-1874` | «Un periódico lo resumió así» | 1874 | adentro | — | Q, p. 221, n. 72 |
+| `mensaje-pardo` | «en su primer mensaje al Congreso» | 1872-08 | adentro | — | Q, p. 220 |
+| `periodico-1874` | «un periódico lo dijo así» | 1874 | adentro | — | Q, p. 221, n. 72 |
 | `audiencias-congreso` | «no juntó una mayoría para castigar a nadie» | 1872 → 1876 | adentro | — | Q, p. 222 |
 | `pierola` (acta) | «Piérola se defendió» | 1872 | adentro | investigado | Q, p. 223 |
 | `basadre` | «el historiador Jorge Basadre» | fuera del riel | — | — | Q, n. 49 |
 | `talisman` | «el Talismán» | 1875 | afuera → adentro | — | Q, p. 223 |
 | `cifra-20000` | «unos veinte mil trabajadores» | 1872 → 1874 | adentro | — | Q, p. 223 |
 | `peruvian-guano-co` | «el guano pasó a otra compañía» | 1876-03 | afuera | — | Q, p. 224 |
-| `sello-cese-1876` | «dejó de pagar su deuda de afuera» | 1876 | afuera | — | Q, p. 224 |
+| `sello-cese-1876` | «dejó de pagar su deuda externa» | 1876 | afuera | — | Q, p. 224 |
 | `pardo` (sello) | «A Pardo lo asesinaron» | 1876 → 1879 [VERIFICAR fecha] | adentro | denunciante | Q, p. 226 |
-| `sello-cese-1879` | «la segunda en tres años» | 1879-01 | afuera | — | Q, p. 226 |
+| `sello-cese-1879` | «la segunda vez en tres años» | 1879-01 | afuera | — | Q, p. 226 |
 | `marca-guerra-1879` | «Ese mismo año empezó la guerra con Chile» | 1879 | adentro | — | Q, p. 192 («Guerra del Pacífico (1879-1883)») |
 
 **Imagen y aire:**
 - El riel entra en su último tramo, `LA CUENTA`. Pardo vuelve con su foto de la ESC 1 y una tira nueva, `PRESIDENTE · AGOSTO DE 1872 · PARTIDO CIVIL`.
-- El golpe y el linchamiento: no se muestran cuerpos (respeto en lo humano, `DIRECCION_DE_VIDEO.md`). La foto de Balta recibe una cinta negra; tres siluetas de los Gutiérrez se apagan.
+- El golpe y el linchamiento: no se muestran cuerpos (respeto en lo humano, `DIRECCION_DE_VIDEO.md`). La foto de Balta recibe una cinta negra; tres siluetas de los jefes del golpe se apagan.
 - El mensaje: una hoja impresa, `MENSAJE AL CONGRESO · 1872`. Una flecha gruesa va de `GUANO` (arriba) a `DEUDA EXTERNA`, y el corrector escribe al margen `TODO`.
 - «a la luna»: un riel que sale del mapa hacia arriba y se pierde en el cielo del papel, quieto. Cita con la referencia `Q→ARAMBURÚ, «LA OPINIÓN NACIONAL», 1874 · Q, P. 221`.
 - Las actas: las de Diez Canseco, Balta y Piérola reciben su sello. Diez Canseco y Piérola: IMPUNE (Q, pp. 204 y 223). Balta: sin sello de castigo (lo asesinaron; no fue sanción). Dreyfus y Meiggs: IMPUNE (expediente §6).
 - Basadre: medallón chico, sin bando, con la tira `OTRA LECTURA: EL CONTRATO LIBERÓ LAS FINANZAS DE LA «OLIGARQUÍA FINANCIERA LOCAL» (Q, N. 49)`. Quiroz, a su lado, con `QUIROZ DISCREPA (P. 211)`.
-- El Talismán: un vapor que cruza del carril de arriba al de abajo en arco largo, `pesado`. Rótulo `TALISMÁN · ≈ 60 000 SOLES · COMPRADO POR BOGARDUS` (Q, p. 223). La foto de Bogardus completa su marco partido.
+- El Talismán: un vapor que cruza del carril de arriba al de abajo en arco largo, `pesado`. Rótulo `TALISMÁN · ≈ 60 000 SOLES` (Q, p. 223). Bogardus no entra en este plano: no se presentó antes (escribano P6; decisión abierta).
 - 20 000 trabajadores: una fila de siluetas con picos, que no se detiene.
 - 1876: el sello `CESE DE PAGOS DE FACTO · 1876` cae sobre la pila de bonos de arriba, `tenso`.
 - Pardo: su foto recibe la cinta negra. Rótulo `ASESINADO A LA ENTRADA DEL CONGRESO · DURANTE EL GOBIERNO DE PRADO (1876–1879)`. Si se da la fecha exacta, va con su fuente externa.
-- Enero de 1879: segundo sello, `CESE DE PAGOS · ENERO DE 1879 · EL SEGUNDO EN TRES AÑOS`. El riel llega a 1879 con una marca `GUERRA DEL PACÍFICO · 1879–1883`.
+- Enero de 1879: segundo sello, `CESE DE PAGOS DE FACTO · ENERO DE 1879 · EL SEGUNDO EN TRES AÑOS (Q, P. 226)`. El riel llega a 1879 con una marca `GUERRA DEL PACÍFICO · 1879–1883`.
 
 **Fuente:** Q, p. 213 (Partido Civil, 1871; Pardo, «popular alcalde de Lima»); p. 220 (elecciones de 1872; el golpe de los Gutiérrez «depuso y asesinó al presidente Balta»; «el pueblo linchó en las calles a tres de los jefes del golpe»; Pardo asume en agosto de 1872; «La renta procedente de la venta del guano estaba íntegramente comprometida al servicio de la deuda externa»); p. 221 (los dreyfuistas «habían comprometido el crédito nacional para toda una generación»; ferrocarriles «a la luna», Q→Aramburú, n. 72); p. 222 («este impulso anticorrupción parlamentario no logró reunir una mayoría que pudiera imponer medidas punitivas»); p. 223 (Piérola, 1872, ante «una legislatura incapaz de probar convincentemente su corrupción administrativa»; el Talismán, 1874–1875; Dreyfus «esperaba recibir una excelente retribución una vez que Piérola lograra capturar el poder»; «alrededor de 20.000 trabajadores»); n. 49 (Basadre: el contrato «consiguió liberar las finanzas nacionales de las garras de la oligarquía financiera local»; Q discrepa en p. 211); p. 224 (marzo de 1876, Peruvian Guano Company; Dreyfus «le declaró la guerra abierta al gobierno peruano»; litigios en Londres y París; «un cese de pagos de facto»); p. 226 (Pardo asesinado a la entrada del Congreso durante el gobierno de Prado, 1876–1879; enero de 1879, «el segundo cese de pagos de facto en tres años»); p. 192 (Guerra del Pacífico, 1879–1883).
 
@@ -452,15 +450,13 @@ A Pardo lo asesinaron en los años siguientes, a la entrada del Congreso. [PAUSA
 **Carga en la voz:** 108 millones, cincuenta millones, veinte de cada cien, sesenta y tres, casi siete veces, un tercio, Quimper (7 en unos 2 min; la cuenta en dos párrafos).
 
 **VO:**
-Quiroz le sacó la cuenta a esta época. [PAUSA 0,5s] En la década de mil ochocientos setenta, la corrupción le costó al Perú unos ciento ocho millones de soles. [PAUSA 0,4s] Es un estimado, y es el más alto de todo el siglo diecinueve. [PAUSA 0,5s] En la década de la consolidación, la de mil ochocientos cincuenta, habían sido cincuenta millones. [PAUSA 2s]
+Quiroz le sacó la cuenta a esta época. [PAUSA 0,5s] En la década de mil ochocientos setenta, la corrupción le costó al Perú unos ciento ocho millones de soles. [PAUSA 0,4s] Es un estimado, y es el más alto de todo el siglo diecinueve. [PAUSA 0,5s] En esa cuenta, Quiroz suma también la inversión que se dejó de hacer por la corrupción: casi un tercio de los ciento ocho millones.<!-- CAMBIA v1.1 --> [PAUSA 1s] En la década de la consolidación, la de mil ochocientos cincuenta, habían sido cincuenta millones. [PAUSA 2s]
 
-Pero si esa cifra se cuenta como parte de lo que gastaba el Estado, la década de mil ochocientos setenta parece la menos corrupta del siglo. [PAUSA 0,5s] De cada cien soles que gastaba el Estado, se perdían unos veinte. [PAUSA 0,4s] En los años cincuenta eran sesenta y tres. [PAUSA 1s] ¿Cómo puede ser? [PAUSA 0,5s] El Estado gastaba casi siete veces más que entonces, con la plata del guano y de los préstamos. [PAUSA 0,5s] Y una coima grande, en un gasto enorme, se ve chica. [PAUSA 2s]
+Pero si se la compara con lo que gastaba el Estado, la década de mil ochocientos setenta parece la menos corrupta del siglo. [PAUSA 0,5s] Por cada cien soles que gastaba el Estado, la corrupción costaba unos veinte. [PAUSA 0,4s] En la década de la consolidación, costaba sesenta y tres.<!-- CAMBIA v1.1 --> [PAUSA 1s] Es que el Estado gastaba casi siete veces más que entonces, con la plata del guano y de los préstamos. [PAUSA 0,5s] Y un costo grande, al lado de un gasto enorme, se ve chico.<!-- CAMBIA v1.1 --> [PAUSA 2s]
 
-En esa cuenta, Quiroz suma también la inversión que no llegó al país por la corrupción: casi un tercio de los ciento ocho millones. [PAUSA 1,5s]
+Entonces, ¿quién pagó las coimas de los ferrocarriles? [PAUSA 0,6s] Las pagó el público, con la plata de todos.<!-- CAMBIA v1.1 --> [PAUSA 0,4s] Iban dentro del precio de cada obra, y ese precio se pagó con bonos y con un guano que ya estaba vendido por adelantado. [PAUSA 2,5s]
 
-Entonces, ¿quién pagó las coimas de los ferrocarriles? [PAUSA 0,6s] Las pagó el público. [PAUSA 0,4s] Iban dentro del precio de cada obra, y ese precio se pagó con bonos y con un guano que ya estaba vendido por adelantado. [PAUSA 2,5s]
-
-Años después, un parlamentario liberal, José María Quimper, escribió el epitafio de esa época: [PAUSA 0,5s] «el Perú dejó de ser una nación de ciudadanos y se convirtió en una sociedad de mercaderes». [PAUSA 3s]<!-- AIRE: la cita quieta; nada más se mueve -->
+Años después, un parlamentario liberal, José María Quimper, escribió el epitafio de esa época. [PAUSA 0,5s] «El Perú dejó de ser una nación de ciudadanos y se convirtió en una sociedad de mercaderes». [PAUSA 3s]<!-- AIRE: la cita quieta; nada más se mueve -->
 
 Cuando empezó la guerra, el guano estaba comprometido y el crédito, roto. [PAUSA 0,5s] Y uno de los hombres que más había hecho por el contrato Dreyfus estaba por llegar al poder. [PAUSA 0,5s] Nicolás de Piérola. [PAUSA 4s]<!-- AIRE: las pruebas de imprenta se cierran; tarjeta PRÓXIMO · LA GUERRA; tema del canal -->
 
@@ -470,22 +466,22 @@ Cuando empezó la guerra, el guano estaba comprometido y el crédito, roto. [PAU
 | `cuenta-decadas` | «Quiroz le sacó la cuenta a esta época» | 1850 → 1879 | fuera del riel | — | Q, pp. 238, 546 |
 | `pila-108` | «unos ciento ocho millones de soles» | 1870–1879 | — | — | Q, A.3, p. 546; p. 238 |
 | `pila-50` (del Ep. 4) | «habían sido cincuenta millones» | 1850–1859 | — | — | Q, A.3, p. 546 |
-| `cien-monedas-gasto` | «De cada cien soles que gastaba el Estado» | 1870–1879 | — | — | Q, A.4, p. 548 |
+| `cien-monedas-gasto` | «Por cada cien soles que gastaba el Estado» | 1870–1879 | — | — | Q, A.4, p. 548 |
 | `barras-gasto` | «casi siete veces más que entonces» | 1850 → 1879 | — | — | Q, A.4, p. 548 |
-| `tajada-inversion` | «la inversión que no llegó» | 1870–1879 | — | — | Q, A.3, p. 546; p. 545 |
-| `cita-quimper` | «el Perú dejó de ser una nación de ciudadanos» | fuera del riel | — | — | Q, p. 220 |
+| `tajada-inversion` | «la inversión que se dejó de hacer» | 1870–1879 | — | — | Q, A.3, p. 546; p. 545 |
+| `cita-quimper` | «El Perú dejó de ser una nación de ciudadanos» | fuera del riel | — | — | Q, p. 220 |
 | `pierola` (foto final) | «Nicolás de Piérola» | 1879 | adentro | investigado | Q, p. 238 |
 
 **Imagen y aire:**
 - **La cuenta, una sola serie (décadas, A.3 y A.4).** Dos pilas de monedas a la misma escala: `AÑOS 1850 · 50 MILLONES` y `AÑOS 1870 · 108 MILLONES`. Rótulo: `COSTO ESTIMADO DE LA CORRUPCIÓN POR DÉCADA · MILLONES DE PESOS Y SOLES · CUADRO A.3, P. 546`.
-- «como parte de lo que gastaba el Estado»: debajo de cada pila aparece la caja del gasto anual del Estado, a escala: `8 MILLONES AL AÑO` (1850s) y `53 MILLONES AL AÑO` (1870s). La pila de los setenta, que era la más alta, se ve chica contra su caja. Rótulos: `63 DE CADA 100` y `20 DE CADA 100 · CUADRO A.4, P. 548`. Es el giro del episodio y se ve sin que la voz lo explique dos veces.
-- Nota al pie en pantalla, sin voz: `MEDIDO CONTRA EL PBI: 4,6 %, EL MÁS ALTO DEL SIGLO XIX SALVO LOS AÑOS 1820 (Q, P. 238)`. **No va en la voz:** son bases distintas.
-- «la inversión que no llegó»: de la pila de 108 se separa una tajada punteada (35 millones), en rojo apagado (pérdida). Rótulo `INVERSIÓN PERDIDA: 35 DE 108 · «ESTIMADO»`.
+- «como parte de lo que gastaba el Estado»: debajo de cada pila aparece la caja del gasto anual del Estado, a escala: `8 MILLONES AL AÑO` (1850s) y `53 MILLONES AL AÑO` (1870s). La pila de los setenta, que era la más alta, se ve chica contra su caja. Rótulos: `63 POR CADA 100 DE GASTO` y `20 POR CADA 100 DE GASTO · CUADRO A.4, P. 548`. **Escalonados** (escribano P7): el título del A.3 se va cuando entran las cajas, y cada porcentaje entra con la voz que lo dice; nunca más de dos rótulos a la vez. Es el giro del episodio y se ve sin que la voz lo explique dos veces.
+- Nota al pie en pantalla, sin voz y al final, sola: `MEDIDO CONTRA EL PBI: 4,6 % (CUADRO A.4, P. 548)`. Sin el «más alto del siglo»: la p. 238 lo dice, pero el propio A.4 da 5,0 % a los años 1880 (cotejo B1; expediente §9.13). **No va en la voz:** son bases distintas.
+- «la inversión que se dejó de hacer» (sube al primer párrafo desde el v1.1): de la pila de 108 se separa una tajada punteada (35 millones), en rojo apagado (pérdida). Rótulo `INVERSIÓN PERDIDA: 35 DE 108 · «ESTIMADO»`.
 - La respuesta: vuelve el presupuesto de obra del gancho, con la moneda roja de la ESC 5, y una flecha va de él al riel y del riel a la palabra `EL PÚBLICO`. Cita en la caja: «desplazaban su costo real al público» (Q, p. 545).
 - Quimper: la cita, sola, en el centro (solemne), quieta 3 s. Referencia `Q→QUIMPER, «MANIFIESTO», 1881 · Q, P. 220`.
 - Piérola: su foto vuelve al riel en 1879 y queda sola, de frente. La tarjeta `PRÓXIMO · LA GUERRA` se clava en el borde del riel. Las pruebas de imprenta se cierran sobre el capítulo 3. Tema del canal.
 
-**Fuente:** Q, p. 238 («costos de corrupción más altos del siglo, que sumaron un estimado de 108 millones de soles para la década de 1870, es decir, el promedio anual más alto de todo el periodo republicano de 1820-1899»; «un asombroso estimado de 4,6 por ciento del PBI»; Balta-Piérola y la dictadura de Piérola, «los más corruptos de esta época»); cuadro A.3, p. 546 (1850–1859: 50 millones; 1870–1879: 108, de los cuales 35 de inversión perdida); cuadro A.4, p. 548 (gasto de 8,0 y 53,0 millones al año; 63 % y 20 % del gasto); p. 547 («el mayor gasto gubernamental y la producción en estas décadas contribuyeron a que se dieran unos niveles relativamente más bajos de corrupción»); p. 545 (los contratistas «desplazaban su costo real al público»); p. 220 (Quimper, n. 67). Recálculos: 53 / 8 = 6,6 («casi siete veces»); 35 / 108 = 32 % («casi un tercio»); 20 es el porcentaje más bajo de las ocho décadas del A.4.
+**Fuente:** Q, p. 238 («costos de corrupción más altos del siglo, que sumaron un estimado de 108 millones de soles para la década de 1870, es decir, el promedio anual más alto de todo el periodo republicano de 1820-1899»; «un asombroso estimado de 4,6 por ciento del PBI»; Balta-Piérola y la dictadura de Piérola, «los más corruptos de esta época»); cuadro A.3, p. 546 (1850–1859: 50 millones; 1870–1879: 108, de los cuales 35 de inversión perdida); cuadro A.4, p. 548 (gasto de 8,0 y 53,0 millones al año; 63 % y 20 % del gasto); p. 547 («el mayor gasto gubernamental y la producción en estas décadas contribuyeron a que se dieran unos niveles relativamente más bajos de corrupción»); p. 545 (los contratistas «desplazaban su costo real al público»); p. 215 («Los acuerdos financieros con Dreyfus cobijaron los gastos exagerados e ilegales de inmensos proyectos de obras públicas»: apoyo de «con un guano que ya estaba vendido por adelantado»); p. 544 (la inversión perdida es «extranjera y nacional»); p. 220 (Quimper, n. 67). Recálculos: 53 / 8 = 6,6 («casi siete veces»); 35 / 108 = 32 % («casi un tercio»); 20 es el porcentaje más bajo de las ocho décadas del A.4.
 
 ---
 
@@ -521,7 +517,7 @@ Cuando empezó la guerra, el guano estaba comprometido y el crédito, roto. [PAU
 - **Desde cuándo:** desde el Estado dueño del guano (ESC 1) y la vuelta de Echenique (ESC 2); el adelanto viene del Ep. 2.
 - **Quiénes:** Piérola, Juan Martín Echenique, Dreyfus, Meiggs, Diez Canseco, Balta, los Bergman (ESC 2 a 6).
 - **Cómo:** la licitación decidida antes, el adelanto como candado, el voto en el Congreso, la coima sumada al precio, el pago con bonos (ESC 3 a 5).
-- **Cuánto:** más de once millones en sobornos de Meiggs; 108 millones en la década de 1870, el mayor del siglo; 20 de cada 100 soles del gasto (ESC 5 y 8).
+- **Cuánto:** más de once millones en coimas de Meiggs; 108 millones en la década de 1870, el mayor del siglo; un costo de 20 por cada 100 soles de gasto (ESC 5 y 8).
 - **Impunes:** nadie castigado; Piérola llega al poder en 1879 (ESC 7 y 8).
 
 ## Pendientes `[VERIFICAR]` y decisiones abiertas
@@ -532,17 +528,33 @@ Cuando empezó la guerra, el guano estaba comprometido y el crédito, roto. [PAU
 
 ## Medidas
 
-Palabras de la voz sin marcas ni comentarios, a 3,15 palabras por segundo, más las pausas escritas (v1, antes de las revisiones):
+Palabras de la voz sin marcas ni comentarios, a 3,15 palabras por segundo, más las pausas escritas:
 
-| ESC | Palabras | Habla | Pausas |
-|---|---|---|---|
-| 0 | 110 | 35 s | 11 s |
-| 1 | 279 | 89 s | 19 s |
-| 2 | 204 | 65 s | 15 s |
-| 3 | 270 | 86 s | 19 s |
-| 4 | 236 | 75 s | 14 s |
-| 5 | 287 | 91 s | 20 s |
-| 6 | 228 | 72 s | 16 s |
-| 7 | 316 | 100 s | 19 s |
-| 8 | 257 | 82 s | 22 s |
-| **Total** | **2187** | **694 s** | **154 s** |
+| ESC | v1 | v1.1 | Habla (v1.1) | Pausas (v1.1) |
+|---|---|---|---|---|
+| 0 | 110 | 98 | 31 s | 10 s |
+| 1 | 279 | 280 | 89 s | 20 s |
+| 2 | 204 | 215 | 68 s | 14 s |
+| 3 | 270 | 264 | 84 s | 19 s |
+| 4 | 236 | 250 | 79 s | 15 s |
+| 5 | 287 | 295 | 94 s | 18 s |
+| 6 | 228 | 233 | 74 s | 17 s |
+| 7 | 316 | 330 | 105 s | 20 s |
+| 8 | 257 | 263 | 83 s | 21 s |
+| **Total** | **2187** | **2228** | **707 s** | **153 s** |
+
+La ESC 7 es la más cargada (330 palabras, unos 2 min): ver la decisión n.º 4.
+
+## Decisiones para Gerson
+
+Lo que las dos pasadas dejaron para ti (detalle en las actas). El guion v1.1 ya trae una opción aplicada donde la hubo sin riesgo; aquí va la otra.
+
+1. **Pardo y Huancané (ESC 1).** Quiroz (p. 200) dice que la contribución indígena volvió con las reformas de Pardo como ministro de Hacienda, y que Huancané se levantó contra esa reforma. El v1.1 la dice sin agente («Volvió también la contribución indígena»), lo que es fiel pero deja a Pardo limpio dos frases después. Opción del escribano: «El ministro de Hacienda de esos años era un comerciante y banquero, Manuel Pardo. Entre sus reformas volvió la contribución indígena, y en mil ochocientos sesenta y seis Huancané, aquí en Puno, se levantó contra ella.» Le da a Pardo su otra cara, como a García Calderón. **Recomiendo aceptarla.**
+2. **El gancho.** Ya se aplicó el orden que propuso el escribano (el banquete en una frase): el secreto llega hacia los 12 s de voz y la pregunta hacia los 34 s. Si prefieres que la pregunta suene antes de los 15 s, hay que adelantarla al segundo párrafo; si no, se declara `pregunta-tardia`.
+3. **La palabra del episodio:** «abierta» (ESC 3) o «a la luna» (ESC 7).
+4. **ESC 7, la carga.** Candidatos a salir: el linchamiento de los jefes del golpe y la expedición del Talismán (con Bogardus, que no se presenta antes). La ESC 8 ya cierra el episodio.
+5. **ESC 4, «ocho votos contra seis».** Dos votaciones con cifras en la misma escena; la primera podría quedar solo en pantalla.
+6. **Pesos y soles.** La voz dice «pesos» (1866, 1868) y «soles» (desde 1869). O un rótulo una vez («EN 1863 EL PERÚ PASÓ DEL PESO AL SOL», Q, p. 546), o se acepta el salto.
+7. **Rótulos de dirección:** doña Melchora de Balta (ESC 6, nota 60 de Witt: decir qué recibió o quitarla) y el marco de García Calderón en la ESC 5 (70 caracteres en 2 s: partirlo).
+8. **Juliaca.** ¿Una grabación tuya junto a la vía en Juliaca o en Puno para la línea de Arequipa a Puno (ESC 5)? Que pase por Juliaca y cuándo llegó no está en Quiroz: va con fuente externa.
+9. **Lima como lugar del banquete (ESC 0).** Quiroz da la fecha, no el lugar. Se confirma fuera de Q o la ficha queda sin ciudad.
