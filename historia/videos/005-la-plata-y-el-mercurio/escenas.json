@@ -524,7 +524,7 @@
         "orden-real-sello",
         "tira-orden-madrid"
        ],
-       "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+       "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
        "fuente": "Quiroz p"
       },
       {
@@ -536,7 +536,7 @@
         "ficha-panama",
         "flecha-ultima-carta"
        ],
-       "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+       "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
        "fuente": "Quiroz p",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
@@ -549,7 +549,7 @@
         "copia-con-nota",
         "ficha-amat-al-consejo"
        ],
-       "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+       "ancla_voz": "Quiroz la cita de una copia.",
        "fuente": "Quiroz n"
       },
       {
@@ -780,7 +780,7 @@
         "flecha-preso-en-venganza",
         "sello-preso"
        ],
-       "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+       "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
        "rotulo": "ALASTA, PRESO",
@@ -3238,7 +3238,7 @@
         "orden-real-sello",
         "tira-orden-madrid"
        ],
-       "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+       "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
        "fuente": "Quiroz p"
       },
       {
@@ -3250,7 +3250,7 @@
         "ficha-panama",
         "flecha-ultima-carta"
        ],
-       "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+       "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
        "fuente": "Quiroz p",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
@@ -3263,7 +3263,7 @@
         "copia-con-nota",
         "ficha-amat-al-consejo"
        ],
-       "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+       "ancla_voz": "Quiroz la cita de una copia.",
        "fuente": "Quiroz n"
       },
       {
@@ -3494,7 +3494,7 @@
         "flecha-preso-en-venganza",
         "sello-preso"
        ],
-       "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+       "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
        "rotulo": "ALASTA, PRESO",
@@ -5538,7 +5538,7 @@
         "orden-real-sello",
         "tira-orden-madrid"
        ],
-       "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+       "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
        "fuente": "Quiroz p"
       },
       {
@@ -5550,7 +5550,7 @@
         "ficha-panama",
         "flecha-ultima-carta"
        ],
-       "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+       "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
        "fuente": "Quiroz p",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
@@ -5563,7 +5563,7 @@
         "copia-con-nota",
         "ficha-amat-al-consejo"
        ],
-       "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+       "ancla_voz": "Quiroz la cita de una copia.",
        "fuente": "Quiroz n"
       },
       {
@@ -5794,7 +5794,7 @@
         "flecha-preso-en-venganza",
         "sello-preso"
        ],
-       "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+       "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
        "rotulo": "ALASTA, PRESO",
@@ -8122,7 +8122,7 @@
         "orden-real-sello",
         "tira-orden-madrid"
        ],
-       "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+       "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
        "fuente": "Quiroz p"
       },
       {
@@ -8134,7 +8134,7 @@
         "ficha-panama",
         "flecha-ultima-carta"
        ],
-       "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+       "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
        "fuente": "Quiroz p",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
@@ -8147,7 +8147,7 @@
         "copia-con-nota",
         "ficha-amat-al-consejo"
        ],
-       "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+       "ancla_voz": "Quiroz la cita de una copia.",
        "fuente": "Quiroz n"
       },
       {
@@ -8378,7 +8378,7 @@
         "flecha-preso-en-venganza",
         "sello-preso"
        ],
-       "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+       "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
        "rotulo": "ALASTA, PRESO",
@@ -10976,7 +10976,7 @@
         "orden-real-sello",
         "tira-orden-madrid"
        ],
-       "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+       "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
        "fuente": "Quiroz p"
       },
       {
@@ -10988,7 +10988,7 @@
         "ficha-panama",
         "flecha-ultima-carta"
        ],
-       "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+       "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
        "fuente": "Quiroz p",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
@@ -11001,7 +11001,7 @@
         "copia-con-nota",
         "ficha-amat-al-consejo"
        ],
-       "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+       "ancla_voz": "Quiroz la cita de una copia.",
        "fuente": "Quiroz n"
       },
       {
@@ -11232,7 +11232,7 @@
         "flecha-preso-en-venganza",
         "sello-preso"
        ],
-       "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+       "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
        "rotulo": "ALASTA, PRESO",
@@ -14176,7 +14176,7 @@
         "orden-real-sello",
         "tira-orden-madrid"
        ],
-       "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+       "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
        "fuente": "Quiroz p"
       },
       {
@@ -14188,7 +14188,7 @@
         "ficha-panama",
         "flecha-ultima-carta"
        ],
-       "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+       "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
        "fuente": "Quiroz p",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
@@ -14201,7 +14201,7 @@
         "copia-con-nota",
         "ficha-amat-al-consejo"
        ],
-       "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+       "ancla_voz": "Quiroz la cita de una copia.",
        "fuente": "Quiroz n"
       },
       {
@@ -14432,7 +14432,7 @@
         "flecha-preso-en-venganza",
         "sello-preso"
        ],
-       "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+       "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
        "rotulo": "ALASTA, PRESO",
@@ -19470,7 +19470,7 @@
    "id": "s06",
    "seccion": "Ulloa contra la red",
    "componente": "Riel",
-   "duracion_s": 139.165,
+   "duracion_s": 135.165,
    "cola_s": 20.0,
    "intensidad": 5,
    "cambio": "de «llega el honesto y gana el juicio» a «al honesto lo acusan de lo mismo, y pierde»",
@@ -19478,7 +19478,7 @@
    "beats_ajustados": true,
    "beats": {
     "sil_desde": 88.76,
-    "sil_hasta": 91.07
+    "sil_hasta": 91.11
    },
    "intencion": "el único silencio del episodio, después de «y perdió»: nada se mueve, no hay riel ni corcho. Las flechas entre Ulloa y Amat se encienden solo cuando la voz las dice",
    "props": {
@@ -19950,7 +19950,7 @@
         "orden-real-sello",
         "tira-orden-madrid"
        ],
-       "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+       "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
        "fuente": "Quiroz p"
       },
       {
@@ -19962,7 +19962,7 @@
         "ficha-panama",
         "flecha-ultima-carta"
        ],
-       "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+       "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
        "fuente": "Quiroz p",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
@@ -19975,7 +19975,7 @@
         "copia-con-nota",
         "ficha-amat-al-consejo"
        ],
-       "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+       "ancla_voz": "Quiroz la cita de una copia.",
        "fuente": "Quiroz n"
       },
       {
@@ -20206,7 +20206,7 @@
         "flecha-preso-en-venganza",
         "sello-preso"
        ],
-       "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+       "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
        "rotulo": "ALASTA, PRESO",
@@ -20378,16 +20378,16 @@
       "motivo": "va a lo que nombra la voz: RELEVO"
      },
      {
-      "en": 90.77,
+      "en": 90.81,
       "dura": 1.2,
       "x": 16104,
       "y": 552,
       "escala": 0.816,
       "peso": "pesado",
-      "motivo": "«Madrid ya había aceptado relevarlo»: la orden llega a Amat"
+      "motivo": "«Madrid ya había aceptado relevar a Ulloa»: la orden llega a Amat"
      },
      {
-      "en": 94.85,
+      "en": 95.15,
       "dura": 0.95,
       "x": 16680,
       "y": 1308,
@@ -20396,7 +20396,7 @@
       "motivo": "va a lo que nombra la voz: ORDEN_T"
      },
      {
-      "en": 101.21,
+      "en": 101.75,
       "dura": 0.95,
       "x": 16571,
       "y": 837,
@@ -20405,7 +20405,7 @@
       "motivo": "va a lo que nombra la voz: PANAMA, ORDEN_T, AMAT"
      },
      {
-      "en": 106.1,
+      "en": 106.0,
       "dura": 1.2,
       "x": 16340,
       "y": 430,
@@ -20414,16 +20414,16 @@
       "motivo": "la carta sale de Panamá y va a Amat: los dos en el mismo cuadro"
      },
      {
-      "en": 108.37,
+      "en": 110.99,
       "dura": 0.65,
       "x": 16616,
-      "y": 906,
+      "y": 1280,
       "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: LISTA, PANAMA, RECREA6"
+      "motivo": "va a lo que nombra la voz: LISTA, ORDEN_T, PREMIO6"
      },
      {
-      "en": 109.02,
+      "en": 111.64,
       "dura": 1.1,
       "x": 16763,
       "y": 897,
@@ -20432,7 +20432,7 @@
       "motivo": "la lista: de quién son los delitos (de los que Amat dejó pasar)"
      },
      {
-      "en": 111.39,
+      "en": 113.93,
       "dura": 0.95,
       "x": 16763,
       "y": 897,
@@ -20441,7 +20441,7 @@
       "motivo": "va a lo que nombra la voz: DELITOS, BERANGER, ORDEN_T"
      },
      {
-      "en": 115.91,
+      "en": 121.55,
       "dura": 1.2,
       "x": 16420,
       "y": 475,
@@ -20450,31 +20450,22 @@
       "motivo": "de Amat a Madrid: la copia y lo que pide"
      },
      {
-      "en": 120.43,
+      "en": 124.22,
       "dura": 0.95,
-      "x": 16773,
-      "y": 789,
-      "escala": 1.011,
+      "x": 16434,
+      "y": 465,
+      "escala": 0.939,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CITA74, BERANGER, CONSEJO"
+      "motivo": "va a lo que nombra la voz: CITA74, CONSEJO, RECREA6B"
      },
      {
-      "en": 129.84,
+      "en": 131.0,
       "dura": 1.0,
-      "x": 16420,
-      "y": 475,
-      "escala": 0.923,
+      "x": 16546,
+      "y": 957,
+      "escala": 0.84,
       "peso": "pesado",
-      "motivo": "«pedía castigo para Ulloa»: el acusado acusa"
-     },
-     {
-      "en": 137.7,
-      "dura": 1.0,
-      "x": 16823,
-      "y": 941,
-      "escala": 0.868,
-      "peso": "pesado",
-      "motivo": "la venganza: de Amat al partidario y fiador de Ulloa"
+      "motivo": "Alasta, que seguía en el Perú: se presenta antes de la venganza"
      }
     ],
     "cursor": {
@@ -20547,69 +20538,63 @@
        "peso": "pesado"
       },
       {
-       "en": 90.77,
+       "en": 90.81,
        "dura": 1.2,
        "ano": 1760,
        "peso": "pesado"
       },
       {
-       "en": 94.85,
+       "en": 95.15,
        "dura": 0.95,
        "ano": 1764,
        "peso": "pesado"
       },
       {
-       "en": 101.21,
+       "en": 101.75,
        "dura": 0.95,
        "ano": 1764,
        "peso": "pesado"
       },
       {
-       "en": 106.1,
+       "en": 106.0,
        "dura": 1.2,
        "ano": 1764,
        "peso": "pesado"
       },
       {
-       "en": 108.37,
+       "en": 110.99,
        "dura": 0.65,
        "ano": 1764,
        "peso": "pesado"
       },
       {
-       "en": 109.02,
+       "en": 111.64,
        "dura": 1.1,
        "ano": 1764,
        "peso": "pesado"
       },
       {
-       "en": 111.39,
+       "en": 113.93,
        "dura": 0.95,
        "ano": 1764,
        "peso": "pesado"
       },
       {
-       "en": 115.91,
+       "en": 121.55,
        "dura": 1.2,
        "ano": 1760,
        "peso": "pesado"
       },
       {
-       "en": 120.43,
+       "en": 124.22,
        "dura": 0.95,
        "ano": 1765,
        "peso": "pesado"
       },
       {
-       "en": 129.84,
+       "en": 131.0,
        "dura": 1.0,
-       "ano": 1760,
-       "peso": "pesado"
-      },
-      {
-       "en": 137.7,
-       "dura": 1.0,
-       "ano": 1760,
+       "ano": 1764,
        "peso": "pesado"
       }
      ]
@@ -20783,42 +20768,42 @@
       ]
      },
      "h-orden-madrid-1764": {
-      "en": 91.32,
+      "en": 91.36,
       "etiqueta": true,
       "foco": [
        [
-        91.32,
-        100.32
+        91.36,
+        100.36
        ]
       ]
      },
      "h-carta-panama-1764": {
-      "en": 98.34,
+      "en": 100.66,
       "etiqueta": true,
       "foco": [
        [
-        98.34,
-        107.34
+        100.66,
+        109.66
        ]
       ]
      },
      "h-copia-consejo-1765": {
-      "en": 116.46,
+      "en": 120.24,
       "etiqueta": true,
       "foco": [
        [
-        116.46,
-        125.46
+        120.24,
+        129.24
        ]
       ]
      },
      "h-alasta-preso": {
-      "en": 137.8,
+      "en": 131.1,
       "etiqueta": true,
       "foco": [
        [
-        137.8,
-        146.8
+        131.1,
+        140.1
        ]
       ]
      }
@@ -20852,7 +20837,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -20884,7 +20869,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -20902,7 +20887,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -20922,7 +20907,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -20943,7 +20928,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -20961,7 +20946,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -20980,7 +20965,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21004,7 +20989,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21036,7 +21021,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21054,7 +21039,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21073,7 +21058,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21105,7 +21090,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21122,7 +21107,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21145,7 +21130,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21177,7 +21162,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21194,7 +21179,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21226,7 +21211,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21244,7 +21229,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21262,7 +21247,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21280,7 +21265,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21298,7 +21283,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21330,7 +21315,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21384,7 +21369,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21405,7 +21390,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21426,7 +21411,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21448,7 +21433,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21470,7 +21455,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21492,7 +21477,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21514,7 +21499,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21535,7 +21520,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21567,7 +21552,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21586,7 +21571,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21618,7 +21603,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21637,7 +21622,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21659,7 +21644,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21691,7 +21676,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21710,7 +21695,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21729,7 +21714,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21761,7 +21746,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21793,7 +21778,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21811,7 +21796,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21835,7 +21820,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21867,7 +21852,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21888,7 +21873,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21909,7 +21894,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21931,7 +21916,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21963,7 +21948,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -21995,7 +21980,7 @@
       "atenua": [
        [
         2.91,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22027,7 +22012,7 @@
       "atenua": [
        [
         2.91,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22059,7 +22044,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22081,7 +22066,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22100,7 +22085,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22132,7 +22117,7 @@
       "atenua": [
        [
         2.91,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22164,7 +22149,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22185,7 +22170,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22202,7 +22187,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22219,7 +22204,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22243,7 +22228,7 @@
       "atenua": [
        [
         -1,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22275,7 +22260,7 @@
       "atenua": [
        [
         2.91,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22301,7 +22286,7 @@
       "atenua": [
        [
         2.91,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22325,7 +22310,7 @@
       "atenua": [
        [
         72.91,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22350,7 +22335,7 @@
       "atenua": [
        [
         27.13,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22372,7 +22357,7 @@
       "atenua": [
        [
         27.13,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22393,7 +22378,7 @@
       "atenua": [
        [
         27.13,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22413,7 +22398,7 @@
       "atenua": [
        [
         27.13,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22432,15 +22417,15 @@
       "atenua": [
        [
         32.57,
-        106.1
+        106.0
        ],
        [
-        108.37,
-        129.84
+        110.99,
+        124.22
        ],
        [
-        137.7,
-        168.16
+        131.0,
+        164.16
        ]
       ]
      },
@@ -22461,11 +22446,11 @@
        ],
        [
         61.39,
-        90.77
+        90.81
        ],
        [
-        94.85,
-        168.16
+        95.15,
+        164.16
        ]
       ]
      },
@@ -22483,11 +22468,11 @@
       "atenua": [
        [
         45.02,
-        90.77
+        90.81
        ],
        [
-        94.85,
-        168.16
+        95.15,
+        164.16
        ]
       ]
      },
@@ -22509,11 +22494,11 @@
       "atenua": [
        [
         72.91,
-        90.77
+        90.81
        ],
        [
-        94.85,
-        101.21
+        95.15,
+        101.75
        ]
       ]
      },
@@ -22564,11 +22549,7 @@
       "atenua": [
        [
         61.39,
-        108.37
-       ],
-       [
-        109.02,
-        168.16
+        164.16
        ]
       ]
      },
@@ -22587,15 +22568,15 @@
       "atenua": [
        [
         72.91,
-        101.21
+        101.75
        ],
        [
-        106.1,
-        108.37
+        106.0,
+        110.99
        ],
        [
-        129.84,
-        168.16
+        124.22,
+        164.16
        ]
       ]
      },
@@ -22612,15 +22593,19 @@
       "atenua": [
        [
         72.91,
-        90.77
+        90.81
        ],
        [
-        106.1,
-        111.39
+        106.0,
+        110.99
        ],
        [
-        115.91,
-        168.16
+        111.64,
+        113.93
+       ],
+       [
+        121.55,
+        164.16
        ]
       ]
      },
@@ -22655,8 +22640,8 @@
       "filete": "#3E5C9E",
       "atenua": [
        [
-        90.77,
-        168.16
+        90.81,
+        164.16
        ]
       ]
      },
@@ -22670,11 +22655,11 @@
       "texto": "PIDIÓ EL RELEVO UNA Y OTRA VEZ",
       "sub": "DEJA EL PERÚ EN 1764 · Q, P. 84; P. 90",
       "tam": 28,
-      "sale": 90.92,
+      "sale": 90.96,
       "atenua": [
        [
-        90.77,
-        168.16
+        90.81,
+        164.16
        ]
       ]
      },
@@ -22684,18 +22669,18 @@
       "x": 16260,
       "y": 1040,
       "ancho": 150,
-      "en": 91.52,
+      "en": 91.56,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/orden-real-sello.png",
       "z": 120,
       "rot": -3,
       "atenua": [
        [
-        106.1,
-        108.37
+        106.0,
+        110.99
        ],
        [
-        129.84,
-        168.16
+        124.22,
+        164.16
        ]
       ]
      },
@@ -22705,7 +22690,7 @@
       "x": 16680,
       "y": 1060,
       "ancho": 500,
-      "en": 95.6,
+      "en": 95.9,
       "texto": [
        "MADRID, JULIO DE 1764: ULLOA PASA A CUBA",
        "AL VIRREY: NO INTERFERIR CON SU PARTIDA"
@@ -22714,12 +22699,16 @@
       "tam": 28,
       "atenua": [
        [
-        106.1,
-        111.39
+        106.0,
+        110.99
        ],
        [
-        115.91,
-        168.16
+        111.64,
+        113.93
+       ],
+       [
+        121.55,
+        164.16
        ]
       ]
      },
@@ -22729,7 +22718,7 @@
       "x": 16970,
       "y": 690,
       "ancho": 420,
-      "en": 101.96,
+      "en": 102.5,
       "titulo": "PANAMÁ · 5 DE DICIEMBRE DE 1764",
       "texto": "ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ",
       "sub": "Q, P. 90 Y N. 74",
@@ -22739,8 +22728,8 @@
       "alto": 167,
       "atenua": [
        [
-        120.43,
-        168.16
+        121.55,
+        164.16
        ]
       ]
      },
@@ -22750,14 +22739,14 @@
       "x": 17280,
       "y": 590,
       "ancho": 150,
-      "en": 102.16,
+      "en": 102.7,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/carta-lacrada.png",
       "z": 120,
       "rot": 6,
       "atenua": [
        [
-        120.43,
-        168.16
+        121.55,
+        164.16
        ]
       ]
      },
@@ -22767,14 +22756,14 @@
       "x": 17130,
       "y": 1080,
       "ancho": 200,
-      "en": 109.12,
+      "en": 111.74,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/carta-lista-abierta.png",
       "z": 120,
       "rot": -2,
       "atenua": [
        [
-        137.7,
-        168.16
+        131.0,
+        164.16
        ]
       ]
      },
@@ -22784,7 +22773,7 @@
       "x": 17110,
       "y": 1330,
       "ancho": 560,
-      "en": 112.14,
+      "en": 114.68,
       "texto": [
        "LOS DELITOS QUE AMAT DEJÓ PASAR SIN CASTIGO",
        "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"
@@ -22793,8 +22782,8 @@
       "tam": 24,
       "atenua": [
        [
-        129.84,
-        137.7
+        124.22,
+        164.16
        ]
       ]
      },
@@ -22804,14 +22793,14 @@
       "x": 17460,
       "y": 1090,
       "ancho": 170,
-      "en": 112.84,
+      "en": 115.38,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-beranger.png",
       "pie": "BERANGER",
       "rot": 2,
       "atenua": [
        [
-        129.84,
-        137.7
+        131.0,
+        164.16
        ]
       ]
      },
@@ -22821,19 +22810,13 @@
       "x": 16970,
       "y": 490,
       "ancho": 420,
-      "en": 116.66,
+      "en": 122.3,
       "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
       "texto": "COPIA DE LA CARTA DE ULLOA",
       "sub": "Q, N. 74",
       "tam": 28,
       "rot": -1,
-      "alto": 174,
-      "atenua": [
-       [
-        137.7,
-        168.16
-       ]
-      ]
+      "alto": 174
      },
      {
       "id": "COPIA",
@@ -22841,16 +22824,10 @@
       "x": 17290,
       "y": 570,
       "ancho": 150,
-      "en": 116.86,
+      "en": 122.5,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/copia-con-nota.png",
       "z": 120,
-      "rot": -5,
-      "atenua": [
-       [
-        137.7,
-        168.16
-       ]
-      ]
+      "rot": -5
      },
      {
       "id": "CITA74",
@@ -22858,20 +22835,14 @@
       "x": 16990,
       "y": 910,
       "ancho": 560,
-      "en": 121.18,
+      "en": 125.14,
       "texto": [
        "«LA MALA CONDUCTA DE ULLOA Y LA NECESIDAD QUE HAY",
        "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"
       ],
       "sub": "AMAT AL CONSEJO · Q, N. 74",
       "tam": 24,
-      "filete": "#7B2D18",
-      "atenua": [
-       [
-        137.7,
-        168.16
-       ]
-      ]
+      "filete": "#7B2D18"
      },
      {
       "id": "AMAT_FURIOSO2",
@@ -22879,14 +22850,14 @@
       "x": 16093,
       "y": 820.4,
       "ancho": 290,
-      "en": 130.24,
+      "en": 124.62,
       "src": "compartido/imagenes/expediente/expresiones/amat-furioso.png",
       "px": [
        1775,
        2227
       ],
       "z": 150,
-      "sale": 133.44
+      "sale": 127.82
      },
      {
       "id": "RECREA6B",
@@ -22894,14 +22865,14 @@
       "x": 16360,
       "y": 760,
       "ancho": 260,
-      "en": 130.59,
+      "en": 124.97,
       "texto": [
        "RECREACIÓN",
        "SEGÚN LA COPIA"
       ],
       "tam": 24,
       "z": 215,
-      "sale": 133.44
+      "sale": 127.82
      },
      {
       "id": "ALASTA",
@@ -22909,26 +22880,41 @@
       "x": 16510,
       "y": 830,
       "ancho": 200,
-      "en": 137.8,
+      "en": 131.1,
+      "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-libre.png",
+      "pie": "ALASTA",
+      "rot": -2,
+      "sale": 138.28
+     },
+     {
+      "id": "FIADOR",
+      "tipo": "tira",
+      "x": 16580,
+      "y": 1460,
+      "ancho": 520,
+      "en": 132.84,
+      "texto": [
+       "PARTIDARIO Y FIADOR DE ULLOA",
+       "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES"
+      ],
+      "sub": "Q, P. 90",
+      "tam": 24
+     },
+     {
+      "id": "ALASTA_PRESO",
+      "tipo": "foto",
+      "x": 16510,
+      "y": 830,
+      "ancho": 200,
+      "en": 138.18,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-preso.png",
       "pie": "ALASTA",
       "rot": -2,
       "sello": {
        "texto": "PRESO",
        "tono": "gris",
-       "en": 146.04
+       "en": 142.08
       }
-     },
-     {
-      "id": "FIADOR",
-      "tipo": "tira",
-      "x": 16580,
-      "y": 1440,
-      "ancho": 520,
-      "en": 140.0,
-      "texto": "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES",
-      "sub": "Q, P. 90",
-      "tam": 24
      }
     ],
     "flechas": [
@@ -23110,12 +23096,12 @@
       ],
       "tipo": "denuncia",
       "texto": "LE ABRE JUICIO DE RESIDENCIA",
-      "en": 29.18,
+      "en": 29.16,
       "lado": -1,
       "foco": [
        [
-        29.18,
-        35.18
+        29.16,
+        35.16
        ]
       ],
       "curva": 0.08,
@@ -23175,12 +23161,12 @@
       ],
       "tipo": "denuncia",
       "texto": "A LA CARA: CARTA A AMAT",
-      "en": 106.2,
+      "en": 106.1,
       "lado": -1,
       "foco": [
        [
-        106.2,
-        118.2
+        106.1,
+        118.1
        ]
       ],
       "curva": 0.12
@@ -23196,12 +23182,12 @@
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
-      "en": 116.76,
-      "lado": -1,
+      "en": 122.4,
+      "lado": 1,
       "foco": [
        [
-        116.76,
-        126.76
+        122.4,
+        132.4
        ]
       ]
      },
@@ -23216,12 +23202,12 @@
       ],
       "tipo": "castigo",
       "texto": "PRESO EN VENGANZA",
-      "en": 138.3,
+      "en": 138.38,
       "lado": -1,
       "foco": [
        [
-        138.3,
-        150.3
+        138.38,
+        150.38
        ]
       ],
       "curva": -0.1,
@@ -23245,8 +23231,8 @@
     "mascotas": [],
     "actas": [
      {
-      "en": 148.94,
-      "hasta": 165.67,
+      "en": 145.0,
+      "hasta": 161.73,
       "bando": "denuncio",
       "sub": "DENUNCIANTE · EP. 1",
       "foto": {
@@ -23256,49 +23242,49 @@
        {
         "etiqueta": "NOMBRE",
         "valor": "ANTONIO DE ULLOA (1716-1795)",
-        "en": 149.34
+        "en": 145.4
        },
        {
         "etiqueta": "CARGO Y AÑOS",
         "valor": "GOBERNADOR DE HUANCAVELICA · 1758-1764",
-        "en": 150.49
+        "en": 146.55
        },
        {
         "etiqueta": "QUÉ HIZO",
         "valor": "DENUNCIÓ EL FRAUDE Y ENCARCELÓ A LOS VEEDORES",
-        "en": 152.0
+        "en": 148.06
        },
        {
         "etiqueta": "LO QUE NO PAGÓ",
         "valor": "EL SOBORNO DE 10 000 PESOS, SEGÚN ÉL",
-        "en": 153.75
+        "en": 149.81
        },
        {
         "etiqueta": "LO ACUSARON",
         "valor": "HOLGADO Y AMAT, DE LO MISMO QUE ÉL DENUNCIÓ",
-        "en": 155.19
+        "en": 151.25
        },
        {
         "etiqueta": "FUENTE",
         "valor": "QUIROZ, PP. 83-90",
-        "en": 156.88
+        "en": 152.94
        }
       ],
       "cps": 28,
       "sello": {
        "texto": "ACUSADO",
        "tono": "rojo",
-       "en": 157.93
+       "en": 153.99
       }
      }
     ],
     "cruces": [
      {
-      "en": 148.44,
+      "en": 144.5,
       "dura": 1.0
      },
      {
-      "en": 165.17,
+      "en": 161.23,
       "dura": 1.0,
       "desde": "der"
      }
@@ -23308,7 +23294,7 @@
      "oculto": [
       [
        79.76,
-       91.12
+       91.16
       ]
      ],
      "rotulos": []
@@ -23337,7 +23323,7 @@
       "volumen": 0.25
      },
      {
-      "en": 29.18,
+      "en": 29.16,
       "nombre": "pluma",
       "volumen": 0.25,
       "dura": 0.9
@@ -23375,55 +23361,55 @@
       "volumen": 0.25
      },
      {
-      "en": 91.57,
+      "en": 91.61,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 98.59,
+      "en": 100.91,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 106.2,
+      "en": 106.1,
       "nombre": "pluma",
       "volumen": 0.25,
       "dura": 0.9
      },
      {
-      "en": 116.71,
+      "en": 120.49,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 116.76,
+      "en": 122.4,
       "nombre": "pluma",
       "volumen": 0.25,
       "dura": 0.9
      },
      {
-      "en": 138.05,
+      "en": 131.35,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 138.3,
+      "en": 138.38,
       "nombre": "pluma",
       "volumen": 0.25,
       "dura": 0.9
      },
      {
-      "en": 148.69,
+      "en": 144.75,
       "nombre": "carpeta",
       "volumen": 0.45
      },
      {
-      "en": 157.93,
+      "en": 153.99,
       "nombre": "sello",
       "volumen": 0.45
      },
      {
-      "en": 165.42,
+      "en": 161.48,
       "nombre": "carpeta",
       "volumen": 0.4
      }
@@ -23988,7 +23974,7 @@
         "orden-real-sello",
         "tira-orden-madrid"
        ],
-       "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+       "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
        "fuente": "Quiroz p"
       },
       {
@@ -24000,7 +23986,7 @@
         "ficha-panama",
         "flecha-ultima-carta"
        ],
-       "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+       "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
        "fuente": "Quiroz p",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
@@ -24013,7 +23999,7 @@
         "copia-con-nota",
         "ficha-amat-al-consejo"
        ],
-       "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+       "ancla_voz": "Quiroz la cita de una copia.",
        "fuente": "Quiroz n"
       },
       {
@@ -24244,7 +24230,7 @@
         "flecha-preso-en-venganza",
         "sello-preso"
        ],
-       "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+       "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
        "rotulo": "ALASTA, PRESO",
@@ -24311,9 +24297,9 @@
      ]
     },
     "inicio": {
-     "x": 16823,
-     "y": 941,
-     "escala": 0.868
+     "x": 16546,
+     "y": 957,
+     "escala": 0.84
     },
     "tomas": [
      {
@@ -24390,7 +24376,7 @@
      }
     ],
     "cursor": {
-     "ano": 1760,
+     "ano": 1764,
      "mueve": [
       {
        "en": 4.71,
@@ -26464,7 +26450,7 @@
       "tam": 24,
       "atenua": [
        [
-        4.71,
+        -1,
         89.35
        ]
       ]
@@ -26481,7 +26467,7 @@
       "rot": 2,
       "atenua": [
        [
-        4.71,
+        -1,
         89.35
        ]
       ]
@@ -26501,7 +26487,7 @@
       "alto": 174,
       "atenua": [
        [
-        -1,
+        0.0,
         89.35
        ]
       ]
@@ -26542,13 +26528,33 @@
       "filete": "#7B2D18",
       "atenua": [
        [
-        -1,
+        0.0,
         89.35
        ]
       ]
      },
      {
-      "id": "ALASTA",
+      "id": "FIADOR",
+      "tipo": "tira",
+      "x": 16580,
+      "y": 1460,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "PARTIDARIO Y FIADOR DE ULLOA",
+       "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES"
+      ],
+      "sub": "Q, P. 90",
+      "tam": 24,
+      "atenua": [
+       [
+        4.71,
+        89.35
+       ]
+      ]
+     },
+     {
+      "id": "ALASTA_PRESO",
       "tipo": "foto",
       "x": 16510,
       "y": 830,
@@ -26564,24 +26570,7 @@
       },
       "atenua": [
        [
-        4.71,
-        89.35
-       ]
-      ]
-     },
-     {
-      "id": "FIADOR",
-      "tipo": "tira",
-      "x": 16580,
-      "y": 1440,
-      "ancho": 520,
-      "en": -1,
-      "texto": "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES",
-      "sub": "Q, P. 90",
-      "tam": 24,
-      "atenua": [
-       [
-        4.71,
+        0.0,
         89.35
        ]
       ]
@@ -26727,10 +26716,10 @@
         },
         {
          "tipo": "imagen",
-         "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tupac-amaru.png",
-         "x": 1500,
-         "y": 360,
-         "w": 290,
+         "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
+         "x": 1560,
+         "y": 520,
+         "w": 300,
          "en": 24.49,
          "entra": "crece",
          "peso": "ligero",
@@ -26759,7 +26748,8 @@
            "dura": 0.5
           }
          ],
-         "recreacion": true
+         "recreacion": true,
+         "piso": true
         },
         {
          "tipo": "texto",
@@ -26846,7 +26836,7 @@
          "tipo": "texto",
          "texto": "LA MITA",
          "x": 1330,
-         "y": 800,
+         "y": 960,
          "w": 199,
          "en": 37.9,
          "size": 34,
@@ -26893,7 +26883,13 @@
       "y": 1250,
       "ancho": 290,
       "en": 42.89,
-      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tupac-amaru.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
+      "origen": 1135,
+      "recorte": {
+       "cx": 0.5,
+       "cy": 0.4,
+       "ancho": 0.56
+      },
       "pie": "TÚPAC AMARU II · RECREACIÓN",
       "bando": "denuncio",
       "rot": 1.5,
@@ -27505,7 +27501,7 @@
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
       "en": -1,
-      "lado": -1,
+      "lado": 1,
       "foco": []
      },
      {
@@ -27602,7 +27598,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 712.5
+    "derivaFase": 708.5
    },
    "audio": {
     "musica": {
@@ -28099,7 +28095,7 @@
         "orden-real-sello",
         "tira-orden-madrid"
        ],
-       "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+       "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
        "fuente": "Quiroz p"
       },
       {
@@ -28111,7 +28107,7 @@
         "ficha-panama",
         "flecha-ultima-carta"
        ],
-       "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+       "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
        "fuente": "Quiroz p",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
@@ -28124,7 +28120,7 @@
         "copia-con-nota",
         "ficha-amat-al-consejo"
        ],
-       "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+       "ancla_voz": "Quiroz la cita de una copia.",
        "fuente": "Quiroz n"
       },
       {
@@ -28355,7 +28351,7 @@
         "flecha-preso-en-venganza",
         "sello-preso"
        ],
-       "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+       "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
        "rotulo": "ALASTA, PRESO",
@@ -30806,7 +30802,27 @@
       ]
      },
      {
-      "id": "ALASTA",
+      "id": "FIADOR",
+      "tipo": "tira",
+      "x": 16580,
+      "y": 1460,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "PARTIDARIO Y FIADOR DE ULLOA",
+       "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES"
+      ],
+      "sub": "Q, P. 90",
+      "tam": 24,
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "ALASTA_PRESO",
       "tipo": "foto",
       "x": 16510,
       "y": 830,
@@ -30820,23 +30836,6 @@
        "tono": "gris",
        "en": -1
       },
-      "atenua": [
-       [
-        -1,
-        128.49
-       ]
-      ]
-     },
-     {
-      "id": "FIADOR",
-      "tipo": "tira",
-      "x": 16580,
-      "y": 1440,
-      "ancho": 520,
-      "en": -1,
-      "texto": "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES",
-      "sub": "Q, P. 90",
-      "tam": 24,
       "atenua": [
        [
         -1,
@@ -30936,7 +30935,13 @@
       "y": 1250,
       "ancho": 290,
       "en": -1,
-      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tupac-amaru.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
+      "origen": 1135,
+      "recorte": {
+       "cx": 0.5,
+       "cy": 0.4,
+       "ancho": 0.56
+      },
       "pie": "TÚPAC AMARU II · RECREACIÓN",
       "bando": "denuncio",
       "rot": 1.5,
@@ -31768,7 +31773,7 @@
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
       "en": -1,
-      "lado": -1,
+      "lado": 1,
       "foco": []
      },
      {
@@ -32975,7 +32980,7 @@
       "caja": true
      }
     ],
-    "derivaFase": 800.867,
+    "derivaFase": 796.867,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -33550,7 +33555,7 @@
         "orden-real-sello",
         "tira-orden-madrid"
        ],
-       "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+       "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
        "fuente": "Quiroz p"
       },
       {
@@ -33562,7 +33567,7 @@
         "ficha-panama",
         "flecha-ultima-carta"
        ],
-       "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+       "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
        "fuente": "Quiroz p",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
@@ -33575,7 +33580,7 @@
         "copia-con-nota",
         "ficha-amat-al-consejo"
        ],
-       "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+       "ancla_voz": "Quiroz la cita de una copia.",
        "fuente": "Quiroz n"
       },
       {
@@ -33806,7 +33811,7 @@
         "flecha-preso-en-venganza",
         "sello-preso"
        ],
-       "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+       "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
        "rotulo": "ALASTA, PRESO",
@@ -36031,7 +36036,27 @@
       ]
      },
      {
-      "id": "ALASTA",
+      "id": "FIADOR",
+      "tipo": "tira",
+      "x": 16580,
+      "y": 1460,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "PARTIDARIO Y FIADOR DE ULLOA",
+       "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES"
+      ],
+      "sub": "Q, P. 90",
+      "tam": 24,
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "ALASTA_PRESO",
       "tipo": "foto",
       "x": 16510,
       "y": 830,
@@ -36045,23 +36070,6 @@
        "tono": "gris",
        "en": -1
       },
-      "atenua": [
-       [
-        0.05,
-        110.57
-       ]
-      ]
-     },
-     {
-      "id": "FIADOR",
-      "tipo": "tira",
-      "x": 16580,
-      "y": 1440,
-      "ancho": 520,
-      "en": -1,
-      "texto": "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES",
-      "sub": "Q, P. 90",
-      "tam": 24,
       "atenua": [
        [
         0.05,
@@ -36161,7 +36169,13 @@
       "y": 1250,
       "ancho": 290,
       "en": -1,
-      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tupac-amaru.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
+      "origen": 1135,
+      "recorte": {
+       "cx": 0.5,
+       "cy": 0.4,
+       "ancho": 0.56
+      },
       "pie": "TÚPAC AMARU II · RECREACIÓN",
       "bando": "denuncio",
       "rot": 1.5,
@@ -38058,7 +38072,7 @@
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
       "en": -1,
-      "lado": -1,
+      "lado": 1,
       "foco": []
      },
      {
@@ -38109,7 +38123,7 @@
     },
     "sfx": [],
     "rotulos": [],
-    "derivaFase": 928.367
+    "derivaFase": 924.367
    },
    "audio": {
     "musica": {
@@ -38606,7 +38620,7 @@
         "orden-real-sello",
         "tira-orden-madrid"
        ],
-       "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+       "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
        "fuente": "Quiroz p"
       },
       {
@@ -38618,7 +38632,7 @@
         "ficha-panama",
         "flecha-ultima-carta"
        ],
-       "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+       "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
        "fuente": "Quiroz p",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
@@ -38631,7 +38645,7 @@
         "copia-con-nota",
         "ficha-amat-al-consejo"
        ],
-       "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+       "ancla_voz": "Quiroz la cita de una copia.",
        "fuente": "Quiroz n"
       },
       {
@@ -38862,7 +38876,7 @@
         "flecha-preso-en-venganza",
         "sello-preso"
        ],
-       "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+       "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
        "rotulo": "ALASTA, PRESO",
@@ -41348,7 +41362,27 @@
       ]
      },
      {
-      "id": "ALASTA",
+      "id": "FIADOR",
+      "tipo": "tira",
+      "x": 16580,
+      "y": 1460,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "PARTIDARIO Y FIADOR DE ULLOA",
+       "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES"
+      ],
+      "sub": "Q, P. 90",
+      "tam": 24,
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "ALASTA_PRESO",
       "tipo": "foto",
       "x": 16510,
       "y": 830,
@@ -41362,23 +41396,6 @@
        "tono": "gris",
        "en": -1
       },
-      "atenua": [
-       [
-        -1,
-        136.23
-       ]
-      ]
-     },
-     {
-      "id": "FIADOR",
-      "tipo": "tira",
-      "x": 16580,
-      "y": 1440,
-      "ancho": 520,
-      "en": -1,
-      "texto": "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES",
-      "sub": "Q, P. 90",
-      "tam": 24,
       "atenua": [
        [
         -1,
@@ -41478,7 +41495,13 @@
       "y": 1250,
       "ancho": 290,
       "en": -1,
-      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tupac-amaru.png",
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
+      "origen": 1135,
+      "recorte": {
+       "cx": 0.5,
+       "cy": 0.4,
+       "ancho": 0.56
+      },
       "pie": "TÚPAC AMARU II · RECREACIÓN",
       "bando": "denuncio",
       "rot": 1.5,
@@ -43049,7 +43072,7 @@
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
       "en": -1,
-      "lado": -1,
+      "lado": 1,
       "foco": []
      },
      {
@@ -43728,7 +43751,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 1037.967,
+    "derivaFase": 1033.967,
     "encima": {
      "fondo": "transparent",
      "capas": [

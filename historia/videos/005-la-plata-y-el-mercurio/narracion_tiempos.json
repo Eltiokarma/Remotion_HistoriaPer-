@@ -540,7 +540,7 @@
   ]
  },
  "s06": {
-  "duracion": 139.165,
+  "duracion": 135.165,
   "frases": [
    {
     "texto": "Por eso, en octubre de mil setecientos sesenta, Ulloa metió presos a los veedores, los encargados de vigilar la mina, y los acusó de permitir que se explotara de forma peligrosa.",
@@ -621,63 +621,75 @@
     "cubre": 1.0
    },
    {
-    "texto": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
-    "desde": 83.22,
-    "hasta": 89.68,
+    "texto": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
+    "desde": 83.26,
+    "hasta": 89.48,
     "cubre": 1.0
    },
    {
-    "texto": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
-    "desde": 90.24,
-    "hasta": 94.84,
+    "texto": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
+    "desde": 90.68,
+    "hasta": 95.74,
     "cubre": 1.0
    },
    {
-    "texto": "La carta no iba dirigida a un juez ni al rey: iba dirigida al propio Amat.",
-    "desde": 95.32,
-    "hasta": 100.1,
+    "texto": "No era una denuncia.",
+    "desde": 96.42,
+    "hasta": 97.5,
     "cubre": 1.0
    },
    {
-    "texto": "En ella le enumeraba los delitos que Amat, siendo virrey, había dejado pasar sin castigo.",
-    "desde": 100.58,
-    "hasta": 105.8,
+    "texto": "Iba dirigida al propio Amat: era un reproche, dicho a la cara.",
+    "desde": 98.0,
+    "hasta": 101.88,
     "cubre": 1.0
    },
    {
-    "texto": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
-    "desde": 107.0,
-    "hasta": 110.64,
+    "texto": "En ella, Ulloa le reclamaba por los delitos que, siendo virrey, había dejado pasar sin castigo.",
+    "desde": 102.44,
+    "hasta": 108.3,
     "cubre": 1.0
    },
    {
-    "texto": "Junto con la copia, Amat subrayaba «la mala conducta de Ulloa» y pedía que un hecho así no quedara sin castigo.",
-    "desde": 111.02,
-    "hasta": 118.02,
+    "texto": "Y se los enumeró, uno por uno.",
+    "desde": 108.8,
+    "hasta": 110.94,
     "cubre": 1.0
    },
    {
-    "texto": "Así, el virrey al que Ulloa acusaba de dejar delitos sin castigo pedía castigo para Ulloa.",
-    "desde": 118.46,
-    "hasta": 124.06,
+    "texto": "Quiroz la cita de una copia.",
+    "desde": 112.14,
+    "hasta": 113.54,
     "cubre": 1.0
    },
    {
-    "texto": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
-    "desde": 125.26,
-    "hasta": 130.6,
+    "texto": "Esa copia la mandó el propio Amat a Madrid, y pidió que la conducta de Ulloa no quedara sin castigo.",
+    "desde": 114.0,
+    "hasta": 119.5,
     "cubre": 1.0
    },
    {
-    "texto": "Alasta era también el fiador de Ulloa: el que respondía por él con sus bienes.",
-    "desde": 130.98,
-    "hasta": 135.32,
+    "texto": "Ulloa ya estaba fuera del Perú.",
+    "desde": 120.7,
+    "hasta": 122.58,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
+    "desde": 123.0,
+    "hasta": 128.88,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En venganza, Amat lo metió preso.",
+    "desde": 129.28,
+    "hasta": 131.48,
     "cubre": 1.0
    },
    {
     "texto": "En la cárcel, Alasta mostró señales de locura.",
-    "desde": 135.72,
-    "hasta": 138.54,
+    "desde": 131.9,
+    "hasta": 134.6,
     "cubre": 1.0
    }
   ]

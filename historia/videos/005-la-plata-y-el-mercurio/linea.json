@@ -565,7 +565,7 @@
     "orden-real-sello",
     "tira-orden-madrid"
    ],
-   "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+   "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
    "escena": "ESC 6",
    "tramo": "t4",
    "fuente": "Quiroz p. 90 («En julio de 1764, Ulloa recibió la orden de viajar a Cuba… Al virrey Amat se le ordenó no interferir con la partida de Ulloa») y n. 73",
@@ -580,11 +580,11 @@
     "ficha-panama",
     "flecha-ultima-carta"
    ],
-   "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+   "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
    "escena": "ESC 6",
    "tramo": "t4",
    "fuente": "Quiroz p. 90 y n. 74 (Panamá, 5 de diciembre de 1764)",
-   "nota": "v6: la carta va dirigida al propio Amat, no a un juez ni al rey; enumera los delitos que Amat había dejado pasar sin castigo (Q, p. 90)."
+   "nota": "v6.1: la carta va dirigida al propio Amat: no era una denuncia, era un reproche; le reclamaba por los delitos que, siendo virrey, había dejado pasar sin castigo (Q, p. 90)."
   },
   {
    "id": "h-copia-consejo-1765",
@@ -595,7 +595,7 @@
     "copia-con-nota",
     "ficha-amat-al-consejo"
    ],
-   "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+   "ancla_voz": "Quiroz la cita de una copia.",
    "escena": "ESC 6",
    "tramo": "t4",
    "fuente": "Quiroz n. 74 («Copia de Ulloa a Amat, Panamá, 5 de diciembre de 1764, incluido en Amat a Consejo, Lima, 3 de marzo de 1765, subrayando «la mala conducta de Ulloa y la necesidad que hay de que un hecho igual no quede sin castigo»», Gobierno, Lima, leg. 775, AGI)",
@@ -849,7 +849,7 @@
     "flecha-preso-en-venganza",
     "sello-preso"
    ],
-   "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+   "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
    "escena": "ESC 6",
    "tramo": "t4",
    "fuente": "Quiroz p. 90",

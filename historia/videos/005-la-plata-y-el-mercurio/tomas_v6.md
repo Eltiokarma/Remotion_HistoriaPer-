@@ -55,3 +55,29 @@ Después de las tomas: `scripts/marcas_voz.py … s06 s09` (faster-whisper `smal
 - `public/videos/005-la-plata-y-el-mercurio/voz/s06.mp3` y `s09.mp3` (en git: es la narración en MP3).
 - Las tomas de la v5 quedan en `voz-pruebas/v5/` (fuera de git) y en el historial de git.
 - `narracion.json`, `narracion_tiempos.json` y `voz_palabras.json`, regenerados.
+
+## v6.1 (3 de diciembre de 2026, tarde): la cola de s06 con el texto aprobado por Gerson
+
+Gerson aprobó un texto nuevo para la cola de la ESC 6 (`guion-v6.md`, «Voz v6.1»), con tres correcciones mínimas del cotejo (`revision_manuscrito_v6.md`, tercera pasada). Se rehízo solo el tramo 1 de s06; el tramo 0 (hasta «y perdió») sigue siendo la toma de la v5.
+
+**Pedido de Gerson:** la cola anterior arrancaba unos 3 semitonos sobre «y perdió». Se buscó una que arranque más cerca.
+
+| Tanda | Candidatas | Arranque · final | Nota |
+|---|---|---|---|
+| `d0`–`d4`, como antes (contexto: las cuatro frases anteriores; primera frase en tono `[calm] [serious]`) | 5 | 115–117 Hz · 97–106 Hz | Todas entre 2,2 y 2,5 st sobre «y perdió» (101 Hz) |
+| `q0`–`q2` (contexto: solo la cita de Quiroz; primera frase en `[serious] [softly]`, el tono de «y perdió») | 3 | 102–103 Hz · 94–106 Hz | **q2 elegida**: arranca a 102 Hz (+0,2 st sobre «y perdió»), termina a 103 Hz; texto limpio en whisper `small`. q1 juntaba «al virrey» con «No era una denuncia» sin pausa |
+
+La etiqueta de la primera frase de la cola pasó a `[serious] [softly]` en `narracion_construir.py` (`EMOCION`, frase 13), para que el guion diga lo que se grabó.
+
+**Nivel.** La cola nueva es más suave; la nivelación por escena subía el tramo viejo a −14,2 LUFS (un escalón de 2,4 dB en el silencio). Se corrigió con `ganancia_frases` en `narracion.json` (−1,8 dB en las frases 1-13, +0,6 dB en la cola): las dos partes quedan a **−16,0 LUFS**.
+
+**Pausa.** La pausa después de la orden de Madrid pasó de 0,8 a 1,2 s (en la toma, con su aire): sin ella, la cola tenía 27 s de voz seguida (§8 pide ≤ 25).
+
+| | v6 | v6.1 |
+|---|---|---|
+| s06 (voz) | 139,17 s | **135,17 s** (−4,0) |
+| Episodio (constructor) | 1173,1 s | **1169,1 s** (19:29) |
+| Arranque de la cola frente a «y perdió» | +3,1 st | **+0,2 st** (medido en las tomas: 101 → 102 Hz) |
+| s06 → s07 | +2,3 st | **+2,7 st** (102 → 119 Hz; en la v5, +2,5) |
+
+Cotejo: Scribe 99 % (dentro de `narracion.py`); faster-whisper `small`, el texto completo. Caracteres: 8 candidatas de unos 830 = unos 6600 más (sin medir el saldo).

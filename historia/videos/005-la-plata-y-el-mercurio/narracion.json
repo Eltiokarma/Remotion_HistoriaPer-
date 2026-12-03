@@ -15,6 +15,35 @@
    "12": 2.0
   }
  },
+ "ganancia_frases": {
+  "s06": {
+   "0": -1.8,
+   "1": -1.8,
+   "2": -1.8,
+   "3": -1.8,
+   "4": -1.8,
+   "5": -1.8,
+   "6": -1.8,
+   "7": -1.8,
+   "8": -1.8,
+   "9": -1.8,
+   "10": -1.8,
+   "11": -1.8,
+   "12": -1.8,
+   "13": 0.6,
+   "14": 0.6,
+   "15": 0.6,
+   "16": 0.6,
+   "17": 0.6,
+   "18": 0.6,
+   "19": 0.6,
+   "20": 0.6,
+   "21": 0.6,
+   "22": 0.6,
+   "23": 0.6,
+   "24": 0.6
+  }
+ },
  "frases": {
   "s00": [
    [
@@ -422,39 +451,47 @@
     2.0
    ],
    [
-    "[calm] [serious] Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
-    0.8
-   ],
-   [
-    "[calm] [serious] Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
-    0.4
-   ],
-   [
-    "[calm] [serious] La carta no iba dirigida a un juez ni al rey: iba dirigida al propio Amat.",
-    0.5
-   ],
-   [
-    "[calm] [serious] En ella le enumeraba los delitos que Amat, siendo virrey, había dejado pasar sin castigo.",
+    "[serious] [softly] Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
     1.2
    ],
    [
-    "[calm] [serious] Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+    "[calm] [serious] Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
+    0.6
+   ],
+   [
+    "[calm] [serious] No era una denuncia.",
+    0.3
+   ],
+   [
+    "[calm] [serious] Iba dirigida al propio Amat: era un reproche, dicho a la cara.",
+    0.6
+   ],
+   [
+    "[calm] [serious] En ella, Ulloa le reclamaba por los delitos que, siendo virrey, había dejado pasar sin castigo.",
     0.4
    ],
    [
-    "[calm] [serious] Junto con la copia, Amat subrayaba «la mala conducta de Ulloa» y pedía que un hecho así no quedara sin castigo.",
-    0.5
-   ],
-   [
-    "[calm] [serious] Así, el virrey al que Ulloa acusaba de dejar delitos sin castigo pedía castigo para Ulloa.",
+    "[calm] [serious] Y se los enumeró, uno por uno.",
     1.2
    ],
    [
-    "[calm] [serious] En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
-    0.4
+    "[calm] [serious] Quiroz la cita de una copia.",
+    0.3
    ],
    [
-    "[calm] [serious] Alasta era también el fiador de Ulloa: el que respondía por él con sus bienes.",
+    "[calm] [serious] Esa copia la mandó el propio Amat a Madrid, y pidió que la conducta de Ulloa no quedara sin castigo.",
+    1.2
+   ],
+   [
+    "[calm] [serious] Ulloa ya estaba fuera del Perú.",
+    0.3
+   ],
+   [
+    "[calm] [serious] Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
+    0.5
+   ],
+   [
+    "[calm] [serious] En venganza, Amat lo metió preso.",
     0.6
    ],
    [

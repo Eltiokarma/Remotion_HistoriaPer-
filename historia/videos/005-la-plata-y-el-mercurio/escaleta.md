@@ -14,13 +14,13 @@ Columnas: **t** = minuto del video · **Voz** = cada frase cuando empieza · **I
 | s03 | Riel | 3:37.1 | 86 s | 63 % | 18 s | 161 | 13.1 | 24 | 4 | 12 (11.4/min) | 0 (0.0/min) | 🟡 11.4 datos/min |
 | s04 | Riel | 5:03.5 | 95 s | 73 % | 21 s | 162 | 16.4 | 19 | 5 | 7 (5.3/min) | 0 (0.0/min) | 🟢 |
 | s05 | Riel | 6:38.1 | 147 s | 70 % | 24 s | 172 | 14.5 | 22 | 6 | 5 (2.5/min) | 0 (0.0/min) | 🟢 |
-| s06 | Riel | 9:05.5 | 167 s | 72 % | 23 s | 160 | 16.1 | 31 | 8 | 14 (6.0/min) | 2 (0.9/min) | 🟡 frase de 31 palabras · 6.0 datos/min |
-| s07 | Riel | 11:52.7 | 88 s | 78 % | 26 s | 157 | 13.9 | 23 | 4 | 17 (12.9/min) | 0 (0.0/min) | 🟡 voz seguida 26 s · 12.9 datos/min |
-| s08 | Riel | 13:21.1 | 128 s | 65 % | 33 s | 164 | 15.4 | 25 | 5 | 3 (1.9/min) | 0 (0.0/min) | 🟡 voz seguida 33 s |
-| s09 | Riel | 15:28.6 | 110 s | 79 % | 17 s | 157 | 15.7 | 25 | 8 | 9 (5.3/min) | 0 (0.0/min) | 🟢 |
-| s10 | Riel | 17:18.2 | 135 s | 78 % | 37 s | 150 | 18.4 | 41 | 7 | 8 (4.1/min) | 0 (0.0/min) | 🟡 voz seguida 37 s · frase de 41 palabras |
+| s06 | Riel | 9:05.5 | 163 s | 70 % | 20 s | 157 | 14.1 | 31 | 9 | 14 (6.2/min) | 2 (0.9/min) | 🟡 frase de 31 palabras · 6.2 datos/min |
+| s07 | Riel | 11:48.7 | 88 s | 78 % | 26 s | 157 | 13.9 | 23 | 4 | 17 (12.9/min) | 0 (0.0/min) | 🟡 voz seguida 26 s · 12.9 datos/min |
+| s08 | Riel | 13:17.1 | 128 s | 65 % | 33 s | 164 | 15.4 | 25 | 5 | 3 (1.9/min) | 0 (0.0/min) | 🟡 voz seguida 33 s |
+| s09 | Riel | 15:24.6 | 110 s | 79 % | 17 s | 157 | 15.7 | 25 | 8 | 9 (5.3/min) | 0 (0.0/min) | 🟢 |
+| s10 | Riel | 17:14.2 | 135 s | 78 % | 37 s | 150 | 18.4 | 41 | 7 | 8 (4.1/min) | 0 (0.0/min) | 🟡 voz seguida 37 s · frase de 41 palabras |
 
-Total: 19:33.5. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 25 s, frases ≤ 25 palabras, ≤ 6 nombres y cifras por minuto, voz ≤ 80 % de la escena. 🟢 cumple · 🟡 una o dos alertas · 🔴 tres o más · ⚪ fuera del semáforo a propósito (excepción declarada).
+Total: 19:29.5. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 25 s, frases ≤ 25 palabras, ≤ 6 nombres y cifras por minuto, voz ≤ 80 % de la escena. 🟢 cumple · 🟡 una o dos alertas · 🔴 tres o más · ⚪ fuera del semáforo a propósito (excepción declarada).
 
 
 ## s00 · gancho: Huancavelica, 1758; se abre el expediente — `Riel` · 0:00.0–1:14.4 (74.4 s)
@@ -184,13 +184,13 @@ Total: 19:33.5. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 | 8:45.5 | Algunos sacaban mineral de la misma roca que sostenía la mina, y tapaban el hueco con desmonte. |  |  |
 | 8:52.0 | Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y el mercurio del rey terminaba haciendo plata para otros. |  |  |
 
-## s06 · Ulloa contra la red — `Riel` · 9:05.5–11:52.7 (167.2 s)
+## s06 · Ulloa contra la red — `Riel` · 9:05.5–11:48.7 (163.2 s)
 
 - **Cambio:** de «llega el honesto y gana el juicio» a «al honesto lo acusan de lo mismo, y pierde»
 - **Intención:** el único silencio del episodio, después de «y perdió»: nada se mueve, no hay riel ni corcho. Las flechas entre Ulloa y Amat se encienden solo cuando la voz las dice
 - **Intensidad:** 5 · **Música:** —
-- **Semáforo para enseñar:** 🟡 frase de 31 palabras · 6.0 datos/min
-- **Métricas:** voz el 72 % del tiempo · tramo más largo sin pausa de párrafo: 22.6 s · 371 palabras · 160 por minuto · 23 frases de 16.1 palabras en promedio (la más larga: 31) · 8 pausa(s) de párrafo (≥ 1 s) · 2 cambios de imagen
+- **Semáforo para enseñar:** 🟡 frase de 31 palabras · 6.2 datos/min
+- **Métricas:** voz el 70 % del tiempo · tramo más largo sin pausa de párrafo: 20.3 s · 353 palabras · 157 por minuto · 25 frases de 14.1 palabras en promedio (la más larga: 31) · 9 pausa(s) de párrafo (≥ 1 s) · 2 cambios de imagen
 - **Nombres y cifras que se dicen (14):** Ulloa · Lima · Diego de Holgado · Manuel de Amat · Holgado · Según Ulloa · Amat · Perú · Juan de Alasta · Alasta · mil · sesenta · diez mil · sesenta y cuatro
 
 | t | Voz | Imagen | Sonido |
@@ -213,18 +213,20 @@ Total: 19:33.5. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 | 10:34.3 |  |  | **silencio deliberado** |
 | 10:36.6 |  | **sil_hasta** — (beat propio) |  |
 | 10:36.6 |  |  | vuelve el sonido |
-| 10:36.7 | Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa. |  |  |
-| 10:43.8 | Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta. |  |  |
-| 10:48.8 | La carta no iba dirigida a un juez ni al rey: iba dirigida al propio Amat. |  |  |
-| 10:54.1 | En ella le enumeraba los delitos que Amat, siendo virrey, había dejado pasar sin castigo. |  |  |
-| 11:00.5 | Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid. |  |  |
-| 11:04.5 | Junto con la copia, Amat subrayaba «la mala conducta de Ulloa» y pedía que un hecho así no quedara sin castigo. |  |  |
-| 11:12.0 | Así, el virrey al que Ulloa acusaba de dejar delitos sin castigo pedía castigo para Ulloa. |  |  |
-| 11:18.8 | En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta. |  |  |
-| 11:24.5 | Alasta era también el fiador de Ulloa: el que respondía por él con sus bienes. |  |  |
-| 11:29.2 | En la cárcel, Alasta mostró señales de locura. |  |  |
+| 10:36.8 | Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida. |  |  |
+| 10:44.2 | Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey. |  |  |
+| 10:49.9 | No era una denuncia. |  |  |
+| 10:51.5 | Iba dirigida al propio Amat: era un reproche, dicho a la cara. |  |  |
+| 10:56.0 | En ella, Ulloa le reclamaba por los delitos que, siendo virrey, había dejado pasar sin castigo. |  |  |
+| 11:02.3 | Y se los enumeró, uno por uno. |  |  |
+| 11:05.7 | Quiroz la cita de una copia. |  |  |
+| 11:07.5 | Esa copia la mandó el propio Amat a Madrid, y pidió que la conducta de Ulloa no quedara sin castigo. |  |  |
+| 11:14.2 | Ulloa ya estaba fuera del Perú. |  |  |
+| 11:16.5 | Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes. |  |  |
+| 11:22.8 | En venganza, Amat lo metió preso. |  |  |
+| 11:25.4 | En la cárcel, Alasta mostró señales de locura. |  |  |
 
-## s07 · la rebelión y la reforma — `Riel` · 11:52.7–13:21.1 (88.4 s)
+## s07 · la rebelión y la reforma — `Riel` · 11:48.7–13:17.1 (88.4 s)
 
 - **Cambio:** de «la Corona reforma» a «reforma después de una rebelión, y los nuevos funcionarios hacen lo mismo»
 - **Intensidad:** 4 · **Música:** —
@@ -234,24 +236,24 @@ Total: 19:33.5. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 
 | t | Voz | Imagen | Sonido |
 |---|---|---|---|
-| 11:52.7 |  |  | música s07-a5.mp3 (nivel 0.34) |
-| 11:53.0 | Pero la Corona igual quiso reformar. |  |  |
-| 11:55.7 | Desde mil setecientos setenta y siete lo intentó José Antonio de Areche, un visitador: un enviado de Madrid con amplios poderes. |  |  |
-| 12:03.4 | Trabajaba con una copia del informe secreto de Ulloa y Juan. |  |  |
-| 12:07.0 | Según Quiroz, las reformas buscaban que el Perú produjera más rentas para la Corona. |  |  |
-| 12:12.7 | En mil setecientos ochenta estalló una gran rebelión. |  |  |
-| 12:16.1 | La encabezó José Gabriel Condorcanqui, un cacique del Cuzco que tomó el nombre de Túpac Amaru Segundo. |  |  |
-| 12:22.0 | Había intentado por la vía legal remediar los abusos contra los indios, y había fracasado. |  |  |
-| 12:27.0 | Pedía abolir el corregidor, el reparto, el tributo y la mita. |  |  |
-| 12:31.4 | Para Quiroz, era otro reformador contra la corrupción de los funcionarios, en la tradición de Guamán Poma. |  |  |
-| 12:40.3 | Fue apresado y ejecutado. |  |  |
-| 12:44.0 | En mil setecientos ochenta y cuatro, la Corona abolió dos de las cosas que él pedía: los corregidores y el reparto. |  |  |
-| 12:50.7 | Y creó las intendencias: en cada provincia, un intendente manejaba las rentas sin pasar por el virrey. |  |  |
-| 12:56.7 | Al principio, la recaudación creció. |  |  |
-| 12:59.6 | Pero, según Quiroz, los intendentes empezaron a asumir «la misma autoridad despótica que los corregidores», y la venta forzada a los indios siguió. |  |  |
-| 13:08.9 | Los reformadores tampoco duraron: Areche se fue impopular, y unos años después llamaron a Madrid a su sucesor. |  |  |
+| 11:48.7 |  |  | música s07-a5.mp3 (nivel 0.34) |
+| 11:49.0 | Pero la Corona igual quiso reformar. |  |  |
+| 11:51.7 | Desde mil setecientos setenta y siete lo intentó José Antonio de Areche, un visitador: un enviado de Madrid con amplios poderes. |  |  |
+| 11:59.4 | Trabajaba con una copia del informe secreto de Ulloa y Juan. |  |  |
+| 12:03.0 | Según Quiroz, las reformas buscaban que el Perú produjera más rentas para la Corona. |  |  |
+| 12:08.7 | En mil setecientos ochenta estalló una gran rebelión. |  |  |
+| 12:12.1 | La encabezó José Gabriel Condorcanqui, un cacique del Cuzco que tomó el nombre de Túpac Amaru Segundo. |  |  |
+| 12:18.0 | Había intentado por la vía legal remediar los abusos contra los indios, y había fracasado. |  |  |
+| 12:23.0 | Pedía abolir el corregidor, el reparto, el tributo y la mita. |  |  |
+| 12:27.4 | Para Quiroz, era otro reformador contra la corrupción de los funcionarios, en la tradición de Guamán Poma. |  |  |
+| 12:36.3 | Fue apresado y ejecutado. |  |  |
+| 12:40.0 | En mil setecientos ochenta y cuatro, la Corona abolió dos de las cosas que él pedía: los corregidores y el reparto. |  |  |
+| 12:46.7 | Y creó las intendencias: en cada provincia, un intendente manejaba las rentas sin pasar por el virrey. |  |  |
+| 12:52.7 | Al principio, la recaudación creció. |  |  |
+| 12:55.6 | Pero, según Quiroz, los intendentes empezaron a asumir «la misma autoridad despótica que los corregidores», y la venta forzada a los indios siguió. |  |  |
+| 13:04.9 | Los reformadores tampoco duraron: Areche se fue impopular, y unos años después llamaron a Madrid a su sucesor. |  |  |
 
-## s08 · residencias que no castigaban — `Riel` · 13:21.1–15:28.6 (127.5 s)
+## s08 · residencias que no castigaban — `Riel` · 13:17.1–15:24.6 (127.5 s)
 
 - **Cambio:** de «había juicios» a «los juicios no castigaban: el virrey que acusó a Ulloa queda sin pena registrada, los castigos caen abajo y la mina que Ulloa entregó se viene abajo»
 - **Intención:** la escena del sello: casi todo en el tablero; la única salida es el derrumbe de 1786, sin personas
@@ -262,28 +264,28 @@ Total: 19:33.5. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 
 | t | Voz | Imagen | Sonido |
 |---|---|---|---|
-| 13:21.1 |  |  | música s08-a5.mp3 (nivel 0.34) |
-| 13:21.4 | Pero a los que abusaban casi nunca los castigaron. |  |  |
-| 13:24.6 | Quiroz llama a los juicios de residencia mecanismos «de prominente ineficacia». |  |  |
-| 13:29.3 | Escribe que «la mayoría de las veces, los residenciados eran absueltos o reprendidos levemente». |  |  |
-| 13:36.3 | Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción. |  |  |
-| 13:43.1 | Según Quiroz, Amat, el que acusó a Ulloa, se vio envuelto en múltiples corruptelas. |  |  |
-| 13:48.2 | Los cargos contra él iban del fraude de alto vuelo a la apropiación de joyas y propiedades. |  |  |
-| 13:54.7 | Antes de irse, a Amat también le exigieron fiadores, por cien mil pesos, para responder a los juicios. |  |  |
-| 14:00.5 | Nobles y mercaderes de Lima lo demandaron por más de setecientos cincuenta mil. |  |  |
-| 14:04.8 | El juicio de residencia de Amat es uno de los más largos que se guardan en los archivos, y el libro no dice cómo terminó. |  |  |
-| 14:31.8 | Quiroz advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción. |  |  |
-| 14:38.8 | Los castigos claros que cuenta el libro cayeron sobre funcionarios medianos, o sobre los que denunciaban. |  |  |
-| 14:44.0 | En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes. |  |  |
-| 14:52.3 | En mil setecientos ochenta y seis, una parte de la mina de Huancavelica se vino abajo. |  |  |
-| 14:52.5 |  | _ficha:_ 1786 · SE DERRUMBA UNA PARTE DE LA MINA · DE SANTA BÁRBARA, EN HUANCAVELICA |  |
-| 14:58.4 | Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer. |  |  |
-| 15:05.7 | Entonces, ¿quién podía pararlo? |  |  |
-| 15:08.1 | Ulloa perdió, Túpac Amaru fue ejecutado y los reformadores fueron relevados. |  |  |
-| 15:13.0 |  | _ficha:_ ALFONSO W. QUIROZ · HISTORIADOR · HISTORIA DE LA CORRUPCIÓN EN EL PERÚ (2013) |  |
-| 15:13.1 | Alfonso Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció». |  |  |
+| 13:17.1 |  |  | música s08-a5.mp3 (nivel 0.34) |
+| 13:17.4 | Pero a los que abusaban casi nunca los castigaron. |  |  |
+| 13:20.6 | Quiroz llama a los juicios de residencia mecanismos «de prominente ineficacia». |  |  |
+| 13:25.4 | Escribe que «la mayoría de las veces, los residenciados eran absueltos o reprendidos levemente». |  |  |
+| 13:32.3 | Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción. |  |  |
+| 13:39.1 | Según Quiroz, Amat, el que acusó a Ulloa, se vio envuelto en múltiples corruptelas. |  |  |
+| 13:44.2 | Los cargos contra él iban del fraude de alto vuelo a la apropiación de joyas y propiedades. |  |  |
+| 13:50.7 | Antes de irse, a Amat también le exigieron fiadores, por cien mil pesos, para responder a los juicios. |  |  |
+| 13:56.5 | Nobles y mercaderes de Lima lo demandaron por más de setecientos cincuenta mil. |  |  |
+| 14:00.8 | El juicio de residencia de Amat es uno de los más largos que se guardan en los archivos, y el libro no dice cómo terminó. |  |  |
+| 14:27.8 | Quiroz advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción. |  |  |
+| 14:34.8 | Los castigos claros que cuenta el libro cayeron sobre funcionarios medianos, o sobre los que denunciaban. |  |  |
+| 14:40.0 | En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes. |  |  |
+| 14:48.4 | En mil setecientos ochenta y seis, una parte de la mina de Huancavelica se vino abajo. |  |  |
+| 14:48.6 |  | _ficha:_ 1786 · SE DERRUMBA UNA PARTE DE LA MINA · DE SANTA BÁRBARA, EN HUANCAVELICA |  |
+| 14:54.4 | Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer. |  |  |
+| 15:01.7 | Entonces, ¿quién podía pararlo? |  |  |
+| 15:04.1 | Ulloa perdió, Túpac Amaru fue ejecutado y los reformadores fueron relevados. |  |  |
+| 15:09.0 |  | _ficha:_ ALFONSO W. QUIROZ · HISTORIADOR · HISTORIA DE LA CORRUPCIÓN EN EL PERÚ (2013) |  |
+| 15:09.1 | Alfonso Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció». |  |  |
 
-## s09 · la cuenta de la colonia — `Riel` · 15:28.6–17:18.2 (109.6 s)
+## s09 · la cuenta de la colonia — `Riel` · 15:24.6–17:14.2 (109.6 s)
 
 - **Cambio:** de «se robaba» a «lo desviado era casi seis de cada diez pesos del gasto y cuatro de cada cien de la economía: los mismos dos millones, dos varas de medir; en los años de Ulloa, más de la mitad del gasto»
 - **Intención:** una sola pila que no cambia de tamaño, puesta al lado de dos cosas de tamaño muy distinto: la cámara se abre cuando cambia la vara de medir
@@ -294,26 +296,26 @@ Total: 19:33.5. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 
 | t | Voz | Imagen | Sonido |
 |---|---|---|---|
-| 15:28.6 |  |  | música s09-a5.mp3 (nivel 0.34) |
-| 15:28.9 | Por eso Quiroz no buscó condenas: sacó la cuenta. |  |  |
-| 15:33.1 | Primero suma lo desviado: el premio del virrey, lo que sacaban los cargos, las deudas sin cobrar y los impuestos perdidos por el contrabando. |  |  |
-| 15:41.8 | Y advierte que su cálculo es provisional y conservador: calculado por lo bajo. |  |  |
-| 15:47.7 | Tomemos una sola década: la de mil setecientos cincuenta, cuando Ulloa llegó a Huancavelica. |  |  |
-| 15:53.5 | En esa década, lo desviado sumó, en promedio, unos dos millones de pesos al año. |  |  |
-| 15:58.9 | Por cuenta nuestra, eso alcanzaba para el sueldo de un año de diez mil trabajadores libres de la mina. |  |  |
-| 16:05.8 | ¿Eso es mucho o poco? |  |  |
-| 16:07.8 | Depende de contra qué se mida, y Quiroz lo mide contra dos cosas. |  |  |
-| 16:12.4 | La primera es el gasto: todo lo que gastaba en un año el gobierno del virreinato. |  |  |
-| 16:17.2 | Eran unos tres millones y medio de pesos al año. |  |  |
-| 16:20.2 | Es decir: por cada diez pesos que gastaba el gobierno, lo desviado equivalía a casi seis, aparte de esos diez. |  |  |
-| 16:29.0 | La segunda es mucho más grande: el PBI, todo lo que producía el virreinato en un año. |  |  |
-| 16:35.0 | Quiroz lo estima a partir de la plata que salía de las minas: unos cuarenta y ocho millones de pesos. |  |  |
-| 16:40.8 | Contra esa medida, los mismos dos millones equivalían a cuatro de cada cien pesos. |  |  |
-| 16:47.4 | No son dos resultados que se contradicen: son los mismos dos millones, medidos contra dos cosas de tamaño muy distinto. |  |  |
-| 16:58.4 | Las otras décadas del episodio se calculan igual, con las mismas dos medidas. |  |  |
-| 17:03.7 | Entonces, según la cuenta de Quiroz, mientras Ulloa denunciaba el abuso, lo desviado en todo el virreinato equivalía a más de la mitad del gasto. |  |  |
+| 15:24.6 |  |  | música s09-a5.mp3 (nivel 0.34) |
+| 15:24.9 | Por eso Quiroz no buscó condenas: sacó la cuenta. |  |  |
+| 15:29.1 | Primero suma lo desviado: el premio del virrey, lo que sacaban los cargos, las deudas sin cobrar y los impuestos perdidos por el contrabando. |  |  |
+| 15:37.8 | Y advierte que su cálculo es provisional y conservador: calculado por lo bajo. |  |  |
+| 15:43.7 | Tomemos una sola década: la de mil setecientos cincuenta, cuando Ulloa llegó a Huancavelica. |  |  |
+| 15:49.5 | En esa década, lo desviado sumó, en promedio, unos dos millones de pesos al año. |  |  |
+| 15:54.9 | Por cuenta nuestra, eso alcanzaba para el sueldo de un año de diez mil trabajadores libres de la mina. |  |  |
+| 16:01.8 | ¿Eso es mucho o poco? |  |  |
+| 16:03.8 | Depende de contra qué se mida, y Quiroz lo mide contra dos cosas. |  |  |
+| 16:08.4 | La primera es el gasto: todo lo que gastaba en un año el gobierno del virreinato. |  |  |
+| 16:13.2 | Eran unos tres millones y medio de pesos al año. |  |  |
+| 16:16.2 | Es decir: por cada diez pesos que gastaba el gobierno, lo desviado equivalía a casi seis, aparte de esos diez. |  |  |
+| 16:25.0 | La segunda es mucho más grande: el PBI, todo lo que producía el virreinato en un año. |  |  |
+| 16:31.0 | Quiroz lo estima a partir de la plata que salía de las minas: unos cuarenta y ocho millones de pesos. |  |  |
+| 16:36.8 | Contra esa medida, los mismos dos millones equivalían a cuatro de cada cien pesos. |  |  |
+| 16:43.4 | No son dos resultados que se contradicen: son los mismos dos millones, medidos contra dos cosas de tamaño muy distinto. |  |  |
+| 16:54.4 | Las otras décadas del episodio se calculan igual, con las mismas dos medidas. |  |  |
+| 16:59.7 | Entonces, según la cuenta de Quiroz, mientras Ulloa denunciaba el abuso, lo desviado en todo el virreinato equivalía a más de la mitad del gasto. |  |  |
 
-## s10 · lo que hereda la república — `Riel` · 17:18.2–19:33.5 (135.3 s)
+## s10 · lo que hereda la república — `Riel` · 17:14.2–19:29.5 (135.3 s)
 
 - **Cambio:** de «se acaba la colonia» a «el sistema pasa a la república, y la plata sigue saliendo»
 - **Intensidad:** 1 · **Música:** —
@@ -323,21 +325,21 @@ Total: 19:33.5. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 
 | t | Voz | Imagen | Sonido |
 |---|---|---|---|
-| 17:18.2 |  |  | música s10-a5.mp3 (nivel 0.34) |
-| 17:18.5 | Pero cuando la colonia se acabó, su manera de gobernar siguió en pie. |  |  |
-| 17:22.9 | En mil ochocientos veintiuno, el virrey Pezuela fue depuesto, según Quiroz, «por sus claras falencias, defectos militares y venalidad». |  |  |
-| 17:31.9 | De esa venalidad hay un caso en una carta enviada de Lima en mil ochocientos dieciocho: a cambio de trescientos mil pesos de unos comerciantes, Pezuela permitió cargar azúcar y tabaco, libres de impuestos, en los barcos de una expedición militar. |  |  |
-| 17:46.9 | De los virreyes que Quiroz compara, los que más ganancias privadas amasaron con el cargo fueron tres: Castelldosrius, Amat y Pezuela. |  |  |
-| 17:56.3 | A Pezuela lo depuso el general La Serna, y para Quiroz quizás fue el primer golpe militar moderno del Perú. |  |  |
-| 18:03.6 | La colonia dejó también deudas: los gastos militares vaciaban el tesoro del virreinato, y la élite de Lima prefería prestarle dinero antes que pagar impuestos directos. |  |  |
-| 18:13.8 | En mil setecientos setenta y siete se establecieron préstamos con interés: Quiroz lo llama un embrionario sistema de crédito público. |  |  |
-| 18:21.9 | La república se quedó con el sistema y con la deuda. |  |  |
-| 18:25.1 | Y sus caudillos, según Quiroz, «heredaron la influencia de los oficiales militares del tardío sistema colonial». |  |  |
-| 18:33.0 | El informe secreto de Ulloa y Juan se publicó recién en mil ochocientos veintiséis, en Londres. |  |  |
-| 18:41.5 | Un comerciante inglés lo editó para advertir sobre las malas condiciones políticas y de inversión que heredaban las nuevas repúblicas. |  |  |
-| 18:48.8 | Para ese año, el Perú ya se había prestado dinero en Londres, dos veces, en nombre de su independencia. |  |  |
-| 18:56.5 | Entonces, la colonia se fue, pero dejó sus militares, sus préstamos y sus redes de favores. |  |  |
-| 19:05.4 | Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos. |  |  |
-| 19:15.8 | Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar la plata. |  |  |
-| 19:21.7 | Próximo episodio: Saqueo patriota. |  |  |
+| 17:14.2 |  |  | música s10-a5.mp3 (nivel 0.34) |
+| 17:14.5 | Pero cuando la colonia se acabó, su manera de gobernar siguió en pie. |  |  |
+| 17:18.9 | En mil ochocientos veintiuno, el virrey Pezuela fue depuesto, según Quiroz, «por sus claras falencias, defectos militares y venalidad». |  |  |
+| 17:27.9 | De esa venalidad hay un caso en una carta enviada de Lima en mil ochocientos dieciocho: a cambio de trescientos mil pesos de unos comerciantes, Pezuela permitió cargar azúcar y tabaco, libres de impuestos, en los barcos de una expedición militar. |  |  |
+| 17:42.9 | De los virreyes que Quiroz compara, los que más ganancias privadas amasaron con el cargo fueron tres: Castelldosrius, Amat y Pezuela. |  |  |
+| 17:52.3 | A Pezuela lo depuso el general La Serna, y para Quiroz quizás fue el primer golpe militar moderno del Perú. |  |  |
+| 17:59.6 | La colonia dejó también deudas: los gastos militares vaciaban el tesoro del virreinato, y la élite de Lima prefería prestarle dinero antes que pagar impuestos directos. |  |  |
+| 18:09.8 | En mil setecientos setenta y siete se establecieron préstamos con interés: Quiroz lo llama un embrionario sistema de crédito público. |  |  |
+| 18:17.9 | La república se quedó con el sistema y con la deuda. |  |  |
+| 18:21.1 | Y sus caudillos, según Quiroz, «heredaron la influencia de los oficiales militares del tardío sistema colonial». |  |  |
+| 18:29.0 | El informe secreto de Ulloa y Juan se publicó recién en mil ochocientos veintiséis, en Londres. |  |  |
+| 18:37.5 | Un comerciante inglés lo editó para advertir sobre las malas condiciones políticas y de inversión que heredaban las nuevas repúblicas. |  |  |
+| 18:44.8 | Para ese año, el Perú ya se había prestado dinero en Londres, dos veces, en nombre de su independencia. |  |  |
+| 18:52.5 | Entonces, la colonia se fue, pero dejó sus militares, sus préstamos y sus redes de favores. |  |  |
+| 19:01.4 | Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos. |  |  |
+| 19:11.8 | Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar la plata. |  |  |
+| 19:17.7 | Próximo episodio: Saqueo patriota. |  |  |
 

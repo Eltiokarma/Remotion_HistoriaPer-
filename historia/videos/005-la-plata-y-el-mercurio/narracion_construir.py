@@ -36,7 +36,7 @@ EMOCION = {
     "s03": _escena(13, B),  # v5: la frase del contrabando se parte en dos (5 y 6); Felipe V en la 3
     "s04": _escena(13, S, {7: Q}),
     "s05": _escena(24, S),  # A4: se reescribe (el proceso del mercurio, la piña y el quinto)
-    "s06": _escena(23, S, {12: Q, 22: Q}),  # v6: la cola después del silencio pasa de 3 frases a 10; bajan «y perdió» y la locura de Alasta
+    "s06": _escena(25, S, {12: Q, 13: Q, 24: Q}),  # v6.1: la cola aprobada por Gerson, 12 frases; bajan «y perdió», la frase que sigue al silencio (para no saltar de tono) y la locura de Alasta
     "s07": _escena(15, S, {9: Q}),
     "s08": _escena(17, S, {13: Q, 16: Q}),  # A3 (guion-v3, B2 y B3): Amat con la voz de Quiroz, el derrumbe de 1786
     "s09": _escena(17, B),  # v6: la cuenta, sobre una sola década y dos medidas
@@ -44,6 +44,9 @@ EMOCION = {
 }
 # El único silencio del episodio: después de «y perdió» (s06). Toma aparte para garantizarlo.
 CORTES = {"s06": {"12": 2.0}}
+# v6.1 (3 de diciembre de 2026): la cola de s06 es más suave que el tramo de la v5 que se conserva, y la nivelación por escena subía
+# ese tramo 1,8 dB (de −16,0 a −14,2 LUFS). Se devuelve el tramo viejo a su nivel y la cola se sube lo justo: sin escalón en el silencio.
+GANANCIA = {"s06": {**{str(i): -1.8 for i in range(13)}, **{str(i): 0.6 for i in range(13, 25)}}}
 
 
 def frases_del_guion():
@@ -90,6 +93,7 @@ def main():
         "respiro_minimo": 1.0,
         "nota_respiro": "v4 encadena los párrafos (las pausas de 1 a 1,2 s salían de ~0,45 s): desde 1 s se garantizan con el aire de la toma, para que cada párrafo tenga su corte al editar.",
         "cortes": CORTES,
+        "ganancia_frases": GANANCIA,
         "frases": frases,
     }
     (AQUI / "narracion.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
