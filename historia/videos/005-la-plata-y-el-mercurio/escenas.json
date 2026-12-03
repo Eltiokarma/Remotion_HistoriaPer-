@@ -25713,15 +25713,6 @@
       "motivo": "«fue apresado y ejecutado»: a su foto, para que el sello se lea (28 px, §24.1)"
      },
      {
-      "en": 58.43,
-      "dura": 0.95,
-      "x": 18630,
-      "y": 732,
-      "escala": 1.178,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: FUENTE_1781, ARECHE, V_CUZCO"
-     },
-     {
       "en": 65.49,
       "dura": 1.25,
       "x": 19510,
@@ -25733,18 +25724,18 @@
      {
       "en": 88.74,
       "dura": 1.3,
-      "x": 19833,
-      "y": 998,
-      "escala": 1.3,
+      "x": 19318,
+      "y": 864,
+      "escala": 1.066,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_ABOLIDO, INTEND, DESPOTICA"
      },
      {
       "en": 93.91,
       "dura": 0.95,
-      "x": 19352,
-      "y": 870,
-      "escala": 1.129,
+      "x": 19318,
+      "y": 850,
+      "escala": 1.066,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ESCOBEDO, INTEND, DESPOTICA"
      }
@@ -25786,12 +25777,6 @@
        "en": 53.84,
        "dura": 1.0,
        "ano": 1780,
-       "peso": "pesado"
-      },
-      {
-       "en": 58.43,
-       "dura": 0.95,
-       "ano": 1781,
        "peso": "pesado"
       },
       {
@@ -25982,16 +25967,6 @@
       "etiqueta": true,
       "foco": []
      },
-     "h-amat-deja-1776": {
-      "en": 0.4,
-      "etiqueta": true,
-      "foco": [
-       [
-        0.4,
-        9.4
-       ]
-      ]
-     },
      "h-areche-1777": {
       "en": 6.8,
       "etiqueta": true,
@@ -26017,16 +25992,6 @@
        [
         25.02,
         34.02
-       ]
-      ]
-     },
-     "h-ejecucion-1781": {
-      "en": 56.7,
-      "etiqueta": true,
-      "foco": [
-       [
-        56.7,
-        65.7
        ]
       ]
      },
@@ -28194,10 +28159,6 @@
        ],
        [
         53.84,
-        58.43
-       ],
-       [
-        88.74,
         102.83
        ]
       ]
@@ -28487,11 +28448,7 @@
       "atenua": [
        [
         53.84,
-        58.43
-       ],
-       [
-        88.74,
-        102.83
+        88.74
        ]
       ]
      },
@@ -28520,7 +28477,7 @@
       },
       "atenua": [
        [
-        58.43,
+        88.74,
         102.83
        ]
       ]
@@ -28540,22 +28497,6 @@
       "sub": "LA MISMA DENUNCIA, A LO LARGO DE 165 AÑOS · Q, PP. 112-113",
       "tam": 28,
       "filete": "#3E5C9E",
-      "atenua": [
-       [
-        58.43,
-        102.83
-       ]
-      ]
-     },
-     {
-      "id": "FUENTE_1781",
-      "tipo": "tira",
-      "x": 18760,
-      "y": 630,
-      "ancho": 620,
-      "en": 59.18,
-      "texto": "FECHA: REAL ACADEMIA DE LA HISTORIA · CH. WALKER (2014) · NO ESTÁ EN QUIROZ",
-      "tam": 28,
       "atenua": [
        [
         88.74,
@@ -28912,57 +28853,32 @@
        "ano": 1760,
        "texto": "1760",
        "en": -1,
-       "sale": 1.61
+       "sale": 7.08
       },
       {
        "ano": 1761,
        "texto": "1761",
        "en": -1,
-       "sale": 7.08
+       "sale": 25.1
       },
       {
        "ano": 1764,
        "texto": "1764",
-       "en": 1.61,
-       "sale": 25.1
-      },
-      {
-       "ano": 1776,
-       "texto": "1776",
        "en": 7.08,
-       "sale": 57.77
+       "sale": 62.96
       },
       {
        "ano": 1777,
        "texto": "1777",
-       "en": 25.1,
-       "sale": 62.96
+       "en": 25.1
       },
       {
        "ano": 1780,
        "texto": "1780",
-       "en": 57.77
-      },
-      {
-       "ano": 1781,
-       "texto": "1781",
        "en": 62.96
-      },
-      {
-       "ano": 1776,
-       "texto": "1776",
-       "en": 59.38,
-       "sale": 62.96
       }
      ],
      "cuentas": [
-      {
-       "de": 1776,
-       "a": 1781,
-       "texto": "CASI 5 AÑOS",
-       "en": 59.38,
-       "sale": 62.96
-      },
       {
        "de": 1780,
        "a": 1784,
@@ -29264,11 +29180,6 @@
     },
     "sfx": [
      {
-      "en": 0.65,
-      "nombre": "hoja",
-      "volumen": 0.25
-     },
-     {
       "en": 7.05,
       "nombre": "hoja",
       "volumen": 0.25
@@ -29282,11 +29193,6 @@
       "en": 54.44,
       "nombre": "sello",
       "volumen": 0.45
-     },
-     {
-      "en": 56.95,
-      "nombre": "hoja",
-      "volumen": 0.25
      },
      {
       "en": 63.21,
@@ -30161,9 +30067,9 @@
      ]
     },
     "inicio": {
-     "x": 19352,
-     "y": 870,
-     "escala": 1.129
+     "x": 19318,
+     "y": 850,
+     "escala": 1.066
     },
     "tomas": [
      {
@@ -30565,11 +30471,6 @@
       "etiqueta": true,
       "foco": []
      },
-     "h-amat-deja-1776": {
-      "en": -1,
-      "etiqueta": true,
-      "foco": []
-     },
      "h-areche-1777": {
       "en": -1,
       "etiqueta": true,
@@ -30580,11 +30481,6 @@
       }
      },
      "h-rebelion-1780": {
-      "en": -1,
-      "etiqueta": true,
-      "foco": []
-     },
-     "h-ejecucion-1781": {
       "en": -1,
       "etiqueta": true,
       "foco": []
@@ -32862,7 +32758,7 @@
       },
       "atenua": [
        [
-        -1,
+        5.35,
         128.49
        ]
       ]
@@ -32912,22 +32808,6 @@
       "sub": "LA MISMA DENUNCIA, A LO LARGO DE 165 AÑOS · Q, PP. 112-113",
       "tam": 28,
       "filete": "#3E5C9E",
-      "atenua": [
-       [
-        -1,
-        128.49
-       ]
-      ]
-     },
-     {
-      "id": "FUENTE_1781",
-      "tipo": "tira",
-      "x": 18760,
-      "y": 630,
-      "ancho": 620,
-      "en": -1,
-      "texto": "FECHA: REAL ACADEMIA DE LA HISTORIA · CH. WALKER (2014) · NO ESTÁ EN QUIROZ",
-      "tam": 28,
       "atenua": [
        [
         -1,
@@ -33770,14 +33650,14 @@
     "memoria": {
      "marcas": [
       {
-       "ano": 1780,
-       "texto": "1780",
+       "ano": 1777,
+       "texto": "1777",
        "en": -1,
        "sale": 91.54
       },
       {
-       "ano": 1781,
-       "texto": "1781",
+       "ano": 1780,
+       "texto": "1780",
        "en": -1
       },
       {
@@ -36412,11 +36292,6 @@
       "etiqueta": true,
       "foco": []
      },
-     "h-amat-deja-1776": {
-      "en": -1,
-      "etiqueta": true,
-      "foco": []
-     },
      "h-areche-1777": {
       "en": -1,
       "etiqueta": true,
@@ -36427,11 +36302,6 @@
       }
      },
      "h-rebelion-1780": {
-      "en": -1,
-      "etiqueta": true,
-      "foco": []
-     },
-     "h-ejecucion-1781": {
       "en": -1,
       "etiqueta": true,
       "foco": []
@@ -38721,22 +38591,6 @@
       ]
      },
      {
-      "id": "FUENTE_1781",
-      "tipo": "tira",
-      "x": 18760,
-      "y": 630,
-      "ancho": 620,
-      "en": -1,
-      "texto": "FECHA: REAL ACADEMIA DE LA HISTORIA · CH. WALKER (2014) · NO ESTÁ EN QUIROZ",
-      "tam": 28,
-      "atenua": [
-       [
-        0.05,
-        110.57
-       ]
-      ]
-     },
-     {
       "id": "V_ABOLIDO",
       "tipo": "ventana",
       "x": 19510,
@@ -40523,8 +40377,8 @@
        "en": -1
       },
       {
-       "ano": 1781,
-       "texto": "1781",
+       "ano": 1780,
+       "texto": "1780",
        "en": -1
       }
      ],
@@ -42083,11 +41937,6 @@
       "etiqueta": true,
       "foco": []
      },
-     "h-amat-deja-1776": {
-      "en": -1,
-      "etiqueta": true,
-      "foco": []
-     },
      "h-areche-1777": {
       "en": -1,
       "etiqueta": true,
@@ -42098,11 +41947,6 @@
       }
      },
      "h-rebelion-1780": {
-      "en": -1,
-      "etiqueta": true,
-      "foco": []
-     },
-     "h-ejecucion-1781": {
       "en": -1,
       "etiqueta": true,
       "foco": []
@@ -44458,22 +44302,6 @@
       ]
      },
      {
-      "id": "FUENTE_1781",
-      "tipo": "tira",
-      "x": 18760,
-      "y": 630,
-      "ancho": 620,
-      "en": -1,
-      "texto": "FECHA: REAL ACADEMIA DE LA HISTORIA · CH. WALKER (2014) · NO ESTÁ EN QUIROZ",
-      "tam": 28,
-      "atenua": [
-       [
-        -1,
-        136.23
-       ]
-      ]
-     },
-     {
       "id": "V_ABOLIDO",
       "tipo": "ventana",
       "x": 19510,
@@ -45982,8 +45810,8 @@
     "memoria": {
      "marcas": [
       {
-       "ano": 1781,
-       "texto": "1781",
+       "ano": 1780,
+       "texto": "1780",
        "en": -1,
        "sale": 4.84
       },

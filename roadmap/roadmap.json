@@ -2781,6 +2781,61 @@
         "maquina": null
       },
       "nota": "Escribano: 34 hallazgos (3 altos). Cotejo: ninguna cifra, fecha ni nombre de la voz contradice el libro; 17 problemas (5 medios). Riel: 3 de 10 [VERIFICAR] cerrados con página (Witt, Pickett, procurador general); 7 siguen, y las tres imágenes (Cochrane, bolsa, pabellón) siguen sin cotejo: desde la sesión no se abrieron Commons ni otras fuentes web. guion-v5.md no se tocó: los cambios de voz esperan a Gerson y a ElevenLabs, y los de pantalla, a que se libere animatic_escenas.py."
+    },
+    {
+      "id": "e1l-ep1-motor-a7-foco-expresiones-ciclos",
+      "fase": "e1",
+      "titulo": "Motor A7, tanda 2: luz de foco en el corcho, expresiones y ciclos de figuras como datos",
+      "entregable": "S.foco, S.expresion y ciclos con cadencia y semilla en el motor; aplicados al Ep. 1 (recursos v7 integrados); familias por nivel descartadas por Gerson. Dirección §25.",
+      "estado": "hecho",
+      "depende_de": [
+        "e1k-ep1-motor-a7-sellos-texto-riel"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/revision_A7_motor2_2026-12-03.md",
+        "historia/videos/DIRECCION_EXPEDIENTE.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "Solo cuadros sueltos. Abierto: expresiones de s07, cuenta 1776→1781 y tira de fuente en s07, dos gestos de Castelldosrius fuera de cuadro, la sombra del foco se nota poco en cuadro fijo."
+    },
+    {
+      "id": "e1m-ep1-v63-amat-tupac",
+      "fase": "e1",
+      "titulo": "Ep. 1 v6.3: año de salida de Amat y fecha de la ejecución de Túpac Amaru, con fuentes complementarias",
+      "entregable": "Dos frases nuevas en la ESC 7, cotejadas y regrabadas; hitos h-amat-deja-1776 y h-ejecucion-1781; fuentes fuera de Quiroz documentadas; música de s07 reajustada.",
+      "estado": "hecho",
+      "depende_de": [
+        "e1h-ep1-revision-s06-s09"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/fuentes_amat_tupac_2026-12-03.md",
+        "historia/videos/005-la-plata-y-el-mercurio/guion-v6.md",
+        "historia/videos/005-la-plata-y-el-mercurio/revision_manuscrito_v6.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "Aprobado por Gerson el 3 dic. El episodio queda en 19:44. Falta dibujar la cuenta y la tira de fuente en el riel."
     }
   ]
 }

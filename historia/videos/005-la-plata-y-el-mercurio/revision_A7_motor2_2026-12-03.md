@@ -103,7 +103,18 @@ V_CUZCO y en TUPAC (s07); no se tocó s07.
 - Una ventana con figuras pierde el empuje largo (queda quieta tras 1,6 s): revisar los planos donde se contaba con él.
 - Lo pendiente de la tanda 1 (quitar `tono` de los sellos, dar `clase` a MINISTRO DE HACIENDA y RARA VEZ) sigue igual.
 
-## 6. Preparado para s07 (sin aplicar: los hitos `h-amat-deja-1776` y `h-ejecucion-1781` no están en este árbol)
+## 6. Preparado para s07 (sin aplicar)
+
+**Actualización al cierre.** Los hitos ya llegaron (commit c7ebc48). Su `fecha` es «1776» (solo el año) y «1781-05», así que la
+cuenta lleva `casi=True` y el ancla es «La ejecución fue en mayo». Se probó en tres cuadros (56, 60 y 62 s) y se deshizo, por
+tres razones:
+
+- el motor ya pone sobre el riel la fuente [EXT] del hito («Laviana Cuetos…») y se monta sobre el chip «1776 · CASI 5 AÑOS»;
+- la tira en `YP + 300` cae sobre la foto de V_CUZCO, lejos de Túpac, cuando la cámara ya se fue de su foto;
+- la cuenta entra en 59,4 s, después de la frase.
+
+Antes de aplicarlo hay que decidir tres cosas: si la tira repite la fuente del riel (o la reemplaza); ponerla bajo TUPAC
+(`1780, -130, YP + 330`), con un `S.plano` que la sostenga; y separar la fuente del riel del chip de la cuenta.
 
 Cuando estén en `linea.json` (con `fecha` «1776-07» y «1781-05», como propone `fuentes_amat_tupac_2026-12-03.md`), van dos
 líneas en s07, cada una debajo de la que pone su hito:

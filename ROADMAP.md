@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **68** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
+✅ hecho: **70** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -102,6 +102,8 @@ gantt
   Ep. 1 música v2 montada por escena con las pistas de Suno :done, e1iep1musicav2, 2026-12-03, 1d
   Ep. 1 seis piezas flojas de recursos v7 regeneradas :done, e1jep1expresionesregeneradas, 2026-12-03, 1d
   Motor A7 sellos, texto y riel con memoria :done, e1kep1motora7sellostextoriel, 2026-12-03, 1d
+  Motor A7, tanda 2 luz de foco en el corcho, expresiones y ciclos de figuras como datos :done, e1lep1motora7focoexpresionesciclos, 2026-12-03, 1d
+  Ep. 1 v6.3 año de salida de Amat y fecha de la ejecución de Túpac Amaru, con fuentes complementarias :done, e1mep1v63amattupac, 2026-12-03, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -572,6 +574,20 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ≈ 44 min (agente Opus 5.5) · R ¿? · tokens ¿?
   - Nota: Solo cuadros sueltos (renderStill). Familias por nivel: solo muestra tras la bandera --familias, a la espera de Gerson. Abierto: letra chica ocre en ventana a 4,46:1; la entrada de REPARTO no se ve; el Ep. 2 necesita quitar el tono de sus sellos al regenerarse.
   - Evidencia: [005-la-plata-y-el-mercurio/revision_A7_motor_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/revision_A7_motor_2026-12-03.md) · [videos/DIRECCION_EXPEDIENTE.md](historia/videos/DIRECCION_EXPEDIENTE.md)
+- [x] **Motor A7, tanda 2: luz de foco en el corcho, expresiones y ciclos de figuras como datos** `e1l-ep1-motor-a7-foco-expresiones-ciclos` — ✅ hecho
+  - Entregable: S.foco, S.expresion y ciclos con cadencia y semilla en el motor; aplicados al Ep. 1 (recursos v7 integrados); familias por nivel descartadas por Gerson. Dirección §25.
+  - Depende de: `e1k-ep1-motor-a7-sellos-texto-riel`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Solo cuadros sueltos. Abierto: expresiones de s07, cuenta 1776→1781 y tira de fuente en s07, dos gestos de Castelldosrius fuera de cuadro, la sombra del foco se nota poco en cuadro fijo.
+  - Evidencia: [005-la-plata-y-el-mercurio/revision_A7_motor2_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/revision_A7_motor2_2026-12-03.md) · [videos/DIRECCION_EXPEDIENTE.md](historia/videos/DIRECCION_EXPEDIENTE.md)
+- [x] **Ep. 1 v6.3: año de salida de Amat y fecha de la ejecución de Túpac Amaru, con fuentes complementarias** `e1m-ep1-v63-amat-tupac` — ✅ hecho
+  - Entregable: Dos frases nuevas en la ESC 7, cotejadas y regrabadas; hitos h-amat-deja-1776 y h-ejecucion-1781; fuentes fuera de Quiroz documentadas; música de s07 reajustada.
+  - Depende de: `e1h-ep1-revision-s06-s09`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Aprobado por Gerson el 3 dic. El episodio queda en 19:44. Falta dibujar la cuenta y la tira de fuente en el riel.
+  - Evidencia: [005-la-plata-y-el-mercurio/fuentes_amat_tupac_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/fuentes_amat_tupac_2026-12-03.md) · [005-la-plata-y-el-mercurio/guion-v6.md](historia/videos/005-la-plata-y-el-mercurio/guion-v6.md) · [005-la-plata-y-el-mercurio/revision_manuscrito_v6.md](historia/videos/005-la-plata-y-el-mercurio/revision_manuscrito_v6.md)
 
 ### Episodio 0·3 · La deuda defraudada
 
