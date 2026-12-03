@@ -22,7 +22,6 @@ for (const e of video.escenas) {
 }
 const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts'), publicDir: path.resolve('public'), outDir: path.resolve('out/.paquete-cuadros'), enableCaching: true });
 const navegador = await openBrowser('chrome');
-const comps = {};
 for (const t of tareas) {
   // la cámara, quieta y dentro de la ventana (aunque en la escena no llegue a entrar): marco de 14 px a los lados y 46 abajo
   const esc = video.escenas.find((e) => e.id === t.escena);
@@ -33,10 +32,17 @@ for (const t of tareas) {
   delete pz.atenua;
   delete pz.atras;
   const inputProps = { video: JSON.parse(JSON.stringify(video)), soloEscena: t.escena };
-  comps[t.escena] ??= await selectComposition({ serveUrl, id: `v${id}-${t.escena}`, inputProps, puppeteerInstance: navegador });
+  // Una composición por ventana, nunca guardada por escena: renderStill dibuja con `composition.props` (los props que resolvió
+  // selectComposition), no con `inputProps`. Al guardarla por escena, toda ventana que no era la primera de su escena salía con la
+  // cámara de la primera: 16 de 26 fotos del Ep. 1 A6 mostraban otra ventana (bug_fotos_transicion_2026-12-03.md).
+  const composition = await selectComposition({ serveUrl, id: `v${id}-${t.escena}`, inputProps, puppeteerInstance: navegador });
+  const ini = composition.props?.video?.escenas?.find((e) => e.id === t.escena)?.props?.inicio;
+  if (!ini || ini.x !== pz.x || Math.abs(ini.y - (pz.y - 16)) > 0.01) {
+    throw new Error(`${t.id}: la composición no trae la cámara dentro de la ventana (${JSON.stringify(ini)}); no se aplana`);
+  }
   const output = path.resolve('public', t.src);
   fs.mkdirSync(path.dirname(output), { recursive: true });
-  await renderStill({ composition: comps[t.escena], serveUrl, output, frame: Math.round(t.t * video.fps), inputProps, imageFormat: 'jpeg', jpegQuality: 86, puppeteerInstance: navegador });
+  await renderStill({ composition, serveUrl, output, frame: Math.round(t.t * video.fps), inputProps, imageFormat: 'jpeg', jpegQuality: 86, puppeteerInstance: navegador });
   console.log(t.id, t.escena, t.t, '→', t.src);
 }
 await navegador.close({ silent: true });

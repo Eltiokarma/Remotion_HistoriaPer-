@@ -694,7 +694,8 @@ def _esc_compone_ventanas(self, piezas):
         for a, b in (("textos_movidos", "movidos"), ("carteles_apagados", "apagados"), ("cartelas", "respaldos"), ("tamanos", "tamanos"), ("etiquetas_de_lado", "lados")):
             EP.cuenta[a] += n[b]
         src = f"videos/{EP.carpeta.name}/imagenes/aplanadas/{v['id']}.jpg"
-        EP.aplanar = [j for j in EP.aplanar if j["id"] != v["id"]] + [{"escena": self.s, "id": v["id"], "t": round(v["b"] - 0.12, 2), "src": src}]
+        fondo = next((c.get("src") for c in p["mesa"]["capas"] if c.get("id") == "fondo" and c["tipo"] == "imagen"), None)
+        EP.aplanar = [j for j in EP.aplanar if j["id"] != v["id"]] + [{"escena": self.s, "id": v["id"], "t": round(v["b"] - 0.12, 2), "src": src, "fondo": fondo}]
 
 
 def _esc_atenua(self, piezas):
@@ -768,7 +769,31 @@ def escribe_aplanar(ep=None):
     ep = ep or EP
     (HIST / "out").mkdir(exist_ok=True)
     (HIST / "out" / f"aplanar-{ep.carpeta.name}.json").write_text(json.dumps(ep.aplanar, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    ep.errores += aplanadas_repetidas(ep.aplanar)
     return [j for j in ep.aplanar if not (PUB / j["src"]).exists()]
+
+
+def aplanadas_repetidas(tareas):
+    """Dos ventanas distintas no pueden quedar con la misma imagen aplanada. En el Ep. 1 A6, `aplanar.mjs` reusaba la composición
+    de la primera ventana de cada escena y 16 de 26 fotos del corcho mostraron otra ventana (bug_fotos_transicion_2026-12-03.md).
+    Se comparan en gris a 64 × 36: con fondos distintos, una diferencia media menor de 8 (de 255) es la misma imagen (las copias
+    del fallo daban 0,01–3,7; las ventanas sanas, 10 o más); con el mismo fondo (una playa que vuelve) solo se exige que no sean
+    casi idénticas (< 1)."""
+    from PIL import Image
+    hay = [j for j in tareas if (PUB / j["src"]).exists()]
+    peq = {}
+    for j in hay:
+        with Image.open(PUB / j["src"]) as im:
+            peq[j["id"]] = list(im.convert("L").resize((64, 36)).getdata())
+    err = []
+    for i, a in enumerate(hay):
+        for b in hay[i + 1:]:
+            d = sum(abs(x - y) for x, y in zip(peq[a["id"]], peq[b["id"]])) / len(peq[a["id"]])
+            mismo = a.get("fondo") and a.get("fondo") == b.get("fondo")
+            if d < (1 if mismo else 8):
+                err.append(f"aplanadas iguales: {a['id']} ({a['escena']}) y {b['id']} ({b['escena']}) difieren {d:.2f}/255; una foto del corcho "
+                           f"mostraría la ventana equivocada: `node scripts/aplanar.mjs {a["src"].split("/")[1]} --solo {a['id']},{b['id']}`")
+    return err
 
 
 def _arrastra(foco, k, ahora):
