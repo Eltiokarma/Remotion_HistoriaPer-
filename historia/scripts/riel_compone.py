@@ -71,6 +71,12 @@ OCRE_CHICO = "#cbb488"           # el ocre de la letra chica (nivel 3) sobre car
 # No cuenta para el tiempo de lectura ni como rótulo nuevo, y está exenta del nivel 3 (26 px): su piso es `pantalla` px de
 # pantalla (`min` px del mundo), y `riel_comprueba` avisa donde la cámara no lo deja llegar.
 REF = {"k": 0.5, "min": 13, "pantalla": 13, "color": "#6b5332", "renglon": 1.1}
+# Las notas al pie de las equivalencias en soles de hoy (§26; equivalencia_pesos_soles_2026-12-03.md): la larga, una sola vez y
+# antes que ninguna corta; van chicas en la esquina, como una referencia (§24.8: «que no compitan»).
+NOTA_EQUIV = {
+    "larga": ["* EQUIVALENCIA APROXIMADA, CÁLCULO NUESTRO: NO ESTÁ EN QUIROZ", "UN AÑO DE TRABAJO EN LA MINA: 200 PESOS EN 1758, UNOS 20 000 SOLES EN 2026"],
+    "corta": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
+}
 
 
 # ───────── medir texto ─────────
@@ -228,7 +234,7 @@ def alto_ficha(p):
         ss = sub_de(tam, 0.56)
         h += len(envuelve(p["sub"], "mono", ss, disp, 0.02)) * ss * 1.2 + tam * 0.16
     if p.get("ref"):
-        h += ref_tam(p) * REF["renglon"]
+        h += ref_tam(p) * REF["renglon"] * len(_lineas(p["ref"]))
     if p.get("sello"):
         h += franja_sello(w)
     return h
@@ -279,9 +285,9 @@ def caja_pieza(p, marco):
         if p.get("sub"):
             w = max(w, ancho_texto(p["sub"], "mono", sub_de(tam, 0.62), 0.02))
         if p.get("ref"):
-            w = max(w, ancho_texto(p["ref"], "mono", ref_tam(p), 0.02))
+            w = max([w] + [ancho_texto(l, "mono", ref_tam(p), 0.02) for l in _lineas(p["ref"])])
         w += tam * 1.2 + max(4, tam * 0.2)
-        h = len(_lineas(p.get("texto"))) * tam * 1.14 + tam * 0.58 + (sub_de(tam, 0.62) * 1.2 + tam * 0.1 if p.get("sub") else 0) + (ref_tam(p) * REF["renglon"] if p.get("ref") else 0)
+        h = len(_lineas(p.get("texto"))) * tam * 1.14 + tam * 0.58 + (sub_de(tam, 0.62) * 1.2 + tam * 0.1 if p.get("sub") else 0) + (ref_tam(p) * REF["renglon"] * len(_lineas(p["ref"])) if p.get("ref") else 0)
         return (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
     if t == "ventana":
         h = (a - 2 * marco["lado"]) * 9 / 16 + marco["lado"] + marco["pie"]
@@ -315,7 +321,7 @@ def cajas_hitos(linea, x_de_ano, ano_de, franja=None):
     out = {}
     for h in linea["hitos"]:
         x = x_de_ano(linea, ano_de(h["fecha"]))
-        w = max(ancho_texto(h.get("rotulo") or "", "maquina", 26), ancho_texto("" if h.get("fuente_en") else (h.get("fuente") or ""), "mono", NIVEL3, 0.02), 150) + 40
+        w = max(ancho_texto(h.get("rotulo") or "", "maquina", 26), ancho_texto("" if h.get("fuente_en") else (h.get("fuente") or ""), "mono", REF["min"], 0.02), 150) + 40     # la fuente del hito va chica (§24.8)
         y = franja["cerca"] if h.get("carril", "arriba") == "arriba" else franja["lejos"]
         out[h["id"]] = (x - w / 2, y - 58, x + w / 2, y + 58)
     return out
@@ -494,7 +500,7 @@ def medir_texto(c):
     w, h = max(ancho_texto(l, f, size, esp) for l in ls), len(ls) * size * 1.15
     if c.get("ref"):                          # la referencia, en su renglón chico abajo a la derecha (§24.8)
         rt = c.get("refTam") or ref_tam_capa(c)
-        w, h = max(w, ancho_texto(c["ref"], "mono", rt, 0.04)), h + rt * REF["renglon"]
+        w, h = max([w] + [ancho_texto(l, "mono", rt, 0.04) for l in _lineas(c["ref"])]), h + rt * REF["renglon"] * len(_lineas(c["ref"]))
     return w, h, len(ls)
 
 

@@ -234,7 +234,9 @@ Es heroica sin triunfo. F es la mejor alternativa si se prefiere sin sombrero.
 2. **Créditos:** el saldo subió de 327 a 3000 (plan Ultra) durante la sesión; confirmar que fue él.
 3. **Qué gestos se montan** en cada momento (la tabla B es una propuesta) y si las transiciones de Amat y Ulloa
    van completas (8 cuadros) o solo los extremos.
-4. **La mula terca** en s07: ¿remate con humor o no? Es la mula, no las víctimas, pero está cerca de Túpac.
+4. ~~**La mula terca** en s07: ¿remate con humor o no?~~ **Decidido: sí** (Gerson, tanda 4 del A7, 3 de diciembre). Va en
+   V_ABOLIDO (s07), sobre la mula del reparto, una sola vez (8 c/s), cuando la voz dice que la venta forzada siguió; la
+   cámara está quieta mientras se planta y rebuzna. Hoja: `out/cuadros/a7-mula-terca.jpg`.
 5. ~~**Regenerar o no** los flojos.~~ Regenerados el 3 de diciembre (sección siguiente).
 6. **Licencia comercial de Higgsfield** antes de publicar: sigue `[VERIFICAR antes de publicar]`.
 
@@ -641,3 +643,39 @@ Prompt:
 > Animation sheet: the SAME man as in the reference image drawn 4 times in a 2 x 2 grid on a fully transparent background, with wide transparent gaps between the cells, nothing touching. In every cell the same bust cut-out (head, hair or wig, shoulders and chest down to mid-torso), at the SAME size and SAME scale, in the SAME position in its cell, head at the same height. Only the face, the head tilt and the hands change, in this order (top left, top right, bottom left, bottom right): 1) composed, neutral, as in the reference; 2) stern, pointing forward with his index finger, giving an order; 3) resolute, arms crossed; 4) cold, slight satisfied look, chin up. Keep his face recognisable: same face, same grey hair, same uniform with red collar and decorations as the reference. Hand-coloured copperplate engraving style exactly like the reference image: fine hatching, sepia ink line, flat muted colours, cream skin tone, aged-paper palette. No medallion ring, no frame, no background, no ground, no shadow, no text, no letters, no numbers. Hands, when visible, have five fingers.
 
 **Total cotizado: 98,75 créditos en 35 generaciones.**
+
+## Tanda 4: lentes por ángulo (3 de diciembre de 2026)
+
+Los lentes de la exageración caían con la misma imagen de frente sobre caras de tres cuartos. Se midió la pose y el
+centro de cada ojo de las expresiones que quedan bajo lentes (`scripts/caras_v7.json`; herramienta `out/a7/mide_ojos.py`):
+
+| Expresión | Pose | Ojo izq. (px) | Ojo der. (px) | Variante |
+|---|---|---|---|---|
+| castelldosrius-03-trama | frente | 447, 262 | 570, 250 | `lentes-oscuros.png` |
+| castelldosrius-08-abatido | frente | 470, 335 | 600, 340 | `lentes-oscuros.png` |
+| amat-venganza-04-inquieto | frente | 390, 232 | 495, 230 | `lentes-oscuros.png` |
+| amat-venganza-06-desden | tres cuartos, a la derecha | 420, 207 | 527, 193 | `lentes-oscuros-34.png` en espejo |
+| amat-venganza-07-ofendido | tres cuartos, a la derecha | 425, 184 | 515, 181 | `lentes-oscuros-34.png` en espejo |
+| pezuela-01-neutral | tres cuartos, a la izquierda | 300, 255 | 408, 253 | `lentes-oscuros-34.png` |
+| pezuela-02-trato | tres cuartos, a la izquierda | 315, 268 | 432, 270 | `lentes-oscuros-34.png` |
+| pezuela-03-ofendido | tres cuartos, a la izquierda | 300, 240 | 412, 240 | `lentes-oscuros-34.png` |
+| pezuela-04-humillado | tres cuartos, a la izquierda | 277, 368 | 375, 368 | `lentes-oscuros-34.png` |
+
+Faltaba la variante de tres cuartos; la otra mano sale en espejo (los lentes son simétricos). De perfil no se generó: el
+Ep. 1 no la usa.
+
+### lentes-oscuros-34
+
+- Modelo `gpt_image_2_6`, 16:9, referencia `lentes-oscuros.png` (media `2eff93c9-10f4-493c-a40a-0b3048865596`).
+- Job `a9b11675-5a15-43c3-b8fa-0ad42917d9da`, **0,75 créditos**. Un solo intento; no se descartó nada.
+- Prompt: «The SAME black wayfarer sunglasses as the reference image, same printed halftone dot texture, same thick
+  off-white paper sticker border around the whole outline, same two light diagonal reflections on the lenses, same little
+  silver rivets. NEW ANGLE: three-quarter view, turned about 35 degrees so the glasses face toward the right of the image:
+  the right lens is seen almost frontal and full size, the left lens is foreshortened (narrower, about 70% of the width of
+  the right one), the bridge is shifted left of center, and only the LEFT temple arm is visible, going back toward the left
+  edge, short. No face, no person, no head. Single isolated object, centered, on a plain flat light beige background
+  (#e6dcc8), nothing else, no shadow on the background, no text.»
+- Recortada del fondo beige a PNG con transparencia, 1275 × 696; centros de los cristales en (385, 325) y (885, 320).
+- Archivo: `public/compartido/imagenes/expediente/recortes/lentes-oscuros-34.png` (en R2). Licencia: `[VERIFICAR antes de
+  publicar]`, como las demás salidas de Higgsfield.
+- Hoja: `out/cuadros/a7-lentes-angulos.jpg`. Regla: DIRECCION_EXPEDIENTE.md §25.7.

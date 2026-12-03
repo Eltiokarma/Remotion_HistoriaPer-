@@ -4391,6 +4391,11 @@
       "bytes": 3079456,
       "subido": "2026-12-02"
     },
+    "public/compartido/imagenes/expediente/recortes/lentes-oscuros-34.png": {
+      "sha256": "fb23e0178a6967ce21347fb47970019e96dcbe7282881f5e459a07d1ca250ef7",
+      "bytes": 1617109,
+      "subido": "2026-12-03"
+    },
     "public/compartido/imagenes/expediente/recortes/lentes-oscuros.png": {
       "sha256": "d7a02c570c944bf72286c56feeccd93f53e5b14e570f5f819b45aab5fb009d22",
       "bytes": 795869,
@@ -6252,23 +6257,23 @@
       "subido": "2026-11-29"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_ABOLIDO.jpg": {
-      "sha256": "c198609470fbdf5b3f1771953680eb52c009881a25a9a8ccd242efd7d6ca6bf3",
-      "bytes": 479941,
+      "sha256": "7f6dd541a8eb3768ec768e69e6505fb74739b3f83b9d767272f069a421dabb3d",
+      "bytes": 475571,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_BOCA.jpg": {
-      "sha256": "c9556745b571db294c75554c53b601a3477eeefe57ae557db2bcb0019970c6f2",
-      "bytes": 450738,
+      "sha256": "c4db2872b227728737825f41a269d346aa5e12056703ed28df6a9d5d2a923483",
+      "bytes": 450090,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_CANETE.jpg": {
-      "sha256": "7bf03a3137ffae72d4ef45f34273776114a863fba48833d600a36cd72ce971da",
-      "bytes": 278624,
+      "sha256": "0968d992b04b089769dfb9e9937b0076de6987a43b8e85e88d4547646e1f19e9",
+      "bytes": 284518,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_CUENTA.jpg": {
-      "sha256": "560a7bc47b822d3b4f609298ca899847bd2e21f10ac4c02e4efbabbaf981205f",
-      "bytes": 257305,
+      "sha256": "1ae87af0f3997574d7258044ad024dc4d9119b0cf3daffd416b460a0479b9b91",
+      "bytes": 255548,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_CUENTAS.jpg": {
@@ -6277,8 +6282,8 @@
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_CUZCO.jpg": {
-      "sha256": "635aeef2f15769fd40e001be7ce4fc776501a3ca7ec2583563a68b6645bcbf61",
-      "bytes": 430307,
+      "sha256": "6d311ad79107e0c5f3704c3d8f99789b5faaccd165b8e2023ae4e7d081379816",
+      "bytes": 429785,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_DERRUMBE.jpg": {
@@ -6292,8 +6297,8 @@
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_FUNDICION.jpg": {
-      "sha256": "6036499a04cc4bbf6bcc0fdc210a420a4fbee3bda2f615cca3bc387b9dba295e",
-      "bytes": 470792,
+      "sha256": "cac3a9262a3c08857104f6cf13099eb03586eaab180de0a255ef9dffcf518ae7",
+      "bytes": 470631,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_HORNO.jpg": {
@@ -6312,23 +6317,23 @@
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_JUICIO.jpg": {
-      "sha256": "754e8426ae2102dcc1f670f3fd3780b487bd6545d09fd84f54c380870e8692cb",
-      "bytes": 445952,
+      "sha256": "3345b36f14b9bd8c521ec994a67b55ce60edb194c61e99c8ea692dbd15310cc0",
+      "bytes": 444705,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_LIMA.jpg": {
-      "sha256": "829b0f332adc2c38b1c7937eee4f1515d986087942d17ded003697626ff1b947",
-      "bytes": 343722,
+      "sha256": "82b7186192556ca1ee86aab7f7d563bf433147aafb241b50b40f3d863eae46b0",
+      "bytes": 346279,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_LONDRES.jpg": {
-      "sha256": "5f0d4001c3a486e49c702b8808235a419f794ffdfdd8fea6b2e7977178593f4d",
-      "bytes": 412426,
+      "sha256": "fdfa89eb564b61aac634712386176b304809ee2b56b3f63c6dc1508e25a6aa3c",
+      "bytes": 411366,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_MADRID.jpg": {
-      "sha256": "6f0b4fdd68c0383f915362400b84062495241657571ffd9050c143821b473c86",
-      "bytes": 476764,
+      "sha256": "473cfbcf901024253634bcd9cd1551442a2c03980d9c1ef9d7d1987a6b16c2b0",
+      "bytes": 494299,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_MINA.jpg": {
@@ -6337,28 +6342,28 @@
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_NOCHE.jpg": {
-      "sha256": "aeae0c107ec1428721bcd1969304cf02b7eb490c6dea6f2ec186303da6cb42d8",
-      "bytes": 446538,
+      "sha256": "aa7e31cc998c34ae3f35f20219d6fe471121a386c5df99aa23f87925769fcfef",
+      "bytes": 446231,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_PISCO.jpg": {
-      "sha256": "a2058d51d908649ca8b6ec989b13eccdbd7b1d7c21628c62af11fe638acf41e1",
-      "bytes": 385246,
+      "sha256": "ab953b3712207206ecd7ce29c0841d660e8455beacb396ea756313a2d4719699",
+      "bytes": 384174,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_PLAYA.jpg": {
-      "sha256": "1c65385e510d58233b85fbcaf056080e660ba1e2d7c465c314d0c500cb41b3f1",
-      "bytes": 410278,
+      "sha256": "1b6202cfe62c92be5081d06854a78327c030eb724c9a9122b12afccb13ea7c90",
+      "bytes": 410720,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_PLAYA2.jpg": {
-      "sha256": "8c4f7c4a337c2eafebc56cb4eb7ca8a2ba9c187e671cebb5cfa35e7d7af58bc9",
-      "bytes": 460132,
+      "sha256": "7923c8e089b55acc5f3be2c9d0676a3fa5604f01f08809c5b8c227774f04b78c",
+      "bytes": 421504,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_PUEBLO.jpg": {
-      "sha256": "23be686d1c89df783e4a642bbedb42171870d03295a9ae008a4206f5b093a99c",
-      "bytes": 402803,
+      "sha256": "1c28834ecdea0abc99724592dc16fd81630381df711e602c112c88e4c1f9e993",
+      "bytes": 400941,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_QUITO.jpg": {
@@ -6372,8 +6377,8 @@
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REPARTO.jpg": {
-      "sha256": "4c223972a39d8996bbcde5c3a715fb02ee7d710d589fe84339ad4954b8458006",
-      "bytes": 438429,
+      "sha256": "cb89f01b0fe638647a46576b4c1f19d06754c74390abe955850d4d4f4f2e3ae5",
+      "bytes": 438342,
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_ROCA.jpg": {

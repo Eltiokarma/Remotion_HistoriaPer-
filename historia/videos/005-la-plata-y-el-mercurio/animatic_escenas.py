@@ -192,7 +192,10 @@ S.ventana("V_REMATE", 1633, 430, "SE VENDEN CARGOS · DESDE 1633", rem, "desde m
 S.pz("LLAVE", "recorte", 1633, 70, YP - 10, 190, tras="h-venta-1633", desfase=0.5, src=RC + "llave-caja-real.png", z=120, rot=-8, cam=False)
 S.hito("h-oidor-1687", "hasta el de juez")
 S.hito("h-canete-1690", "el conde de Cañete", barra=1.0)
-S.ventana("V_CANETE", 1690, 430, "EL CARGO DE VIRREY, EN VENTA", EP.lugar("s02", 1), "hasta el cargo de virrey", S.A("mil ochocientos doce") - 5.9, rot="DÉCADA DE 1690")
+# tanda 4 (§26): la equivalencia en soles de hoy, solo en pantalla, subordinada a «250 000 PESOS» y en el respiro de «Murió antes de llegar a
+# Lima» (la frase de la cifra no deja respiro). Es la primera del episodio: lleva la nota larga (la ESC 0 no tiene sitio: revision, tanda 4)
+can2 = EP.lugar("s02", 1) + [S.equivale(None, "≈ 25 MILLONES DE SOLES DE HOY*", "el conde de Cañete lo compró", nota="larga", x=500, y=1000, ancla="Murió antes de llegar a Lima")]
+S.ventana("V_CANETE", 1690, 430, "EL CARGO DE VIRREY, EN VENTA", can2, "hasta el cargo de virrey", S.A("mil ochocientos doce") - 5.9, rot="DÉCADA DE 1690")
 # mascota 4 (escalón 1; nota 11): el cuervo llega volando con su ciclo completo, aterriza junto al comprador que no llegó, se lleva la etiqueta del precio y sale volando
 mur = S.F("Murió antes de llegar a Lima")
 cx, cy = dentro("V_CANETE", 760, 640)
@@ -314,6 +317,11 @@ cambia(pue, "medallon-silueta-virrey", src=sil7("corregidor", "erguido"), expres
 pue += PZ.viento(en=0, y=800, h=460, n=38, vel=300, briznas=10, opacidad=0.55)
 pue += [Im(CURACA, 400, 330, 210, cac, etiqueta=etq("EL CACIQUE", cac + 0.3, size=24)), Im(CURA, 670, 330, 210, cac + 0.45, etiqueta=etq("EL CURA", cac + 0.75, size=24)),
         Tx("CÓMPLICES DE LA DOBLE CUENTA · Q, P. 68", 535, 530, A("llevaba doble cuenta"), 26, w=620, fuente="mono", color="ocre")]
+# tanda 4 (§26): el tributo, que la voz no cifra, en pesos (Q, pp. 67-68 y n. 16) y en lo que costaba en trabajo, sin soles: con 4 pesos a la
+# semana (Q, p. 85), de 4 a 9 pesos son de una a dos semanas en la mina. Cálculo nuestro, con la nota corta. [VERIFICAR] que el tributo y el sueldo
+# sean de la misma época (fuentes.md). Entra con «el pago anual»; la equivalencia, en la pausa que sigue (0,42 s: la frase no deja más)
+pue += [Tx("TRIBUTO: ENTRE 4 Y 9 PESOS AL AÑO · Q, PP. 67-68 Y N. 16", 470, 950, A("el pago anual"), 34, w=900),
+        S.equivale(None, "≈ DE UNA A DOS SEMANAS DE TRABAJO EN LA MINA*", "Él cobraba el tributo", nota="corta", x=1220, y=960, respiro_min=0.4)]
 S.ventana("V_PUEBLO", 1575, 640, "EL TRIBUTO Y LA DOBLE CUENTA", pue, "Él cobraba el tributo", rep - 0.2, rot="LO QUE SE SACABA DESDE ABAJO")
 S.pz("CACIQUE", "foto", 1575, -460, 990, 165, "caciques y curas", src=CURACA, origen=648, pie="CACIQUES", bando="investigado", rot=1.5)
 S.pz("CURA", "foto", 1575, -670, 1000, 165, "caciques y curas", desfase=0.3, src=CURA, origen=648, pie="CURAS", bando="investigado", rot=-2, persona="cura")
@@ -517,6 +525,7 @@ S.fl("ULLOA2", "AMAT", "dinero", "SOBORNO NEGADO: 10 000 PESOS", "se negó a pag
 S.plano(diez + 1.7, ["AMAT", "ULLOA2", "HOLGADO"], emax=1.05, motivo="vuelve a los dos: el soborno que no pasó")
 S.pz("PREMIO6", "tira", 1760, 2000, YB + 200, 300, "para su bolsillo", texto="PREMIO", sub="10 000 PESOS · SEGÚN ULLOA", tam=50, filete="#b3261e", rot=-2)
 S.pz("BOLSA6", "recorte", 1760, 2230, YB + 200, 130, tras="PREMIO6", desfase=0.4, src=RC + "bolsa-monedas.png", z=150, rot=7, cam=False)
+S.equivale("PREMIO6", "≈ 1 MILLÓN DE SOLES DE HOY*", "para su bolsillo")      # tanda 4 (§26): en el respiro de 5 s que sigue a la cifra
 pur = A("un purgatorio de continuos desabrimientos")
 ul = EP.piezas["ULLOA2"][1]
 bajo_u = ul["y"] - (ul["ancho"] * 0.88 / 0.8 + ul["ancho"] * 0.26) / 2 + ul["ancho"] * 0.06 + ul["ancho"] * 0.88 / 0.8
@@ -691,6 +700,7 @@ S.pz("ACREEDORES", "recorte", 1777, 1560, YC + 10, 500, "Nobles y mercaderes de 
      figuras=[dict(f, dy=f["dy"] + 140) for f in PZ.grupo([("criollo-senala", -175, 1, False), ("criollo-papel", -55, 2, False), ("criollo-baston", 65, 3, False), ("criollo-libro", 180, 4, False)], 270)])
 S.foco("ACREEDORES")
 S.pz("DEMANDAS", "tira", 1777, 1560, YC + 230, 480, "lo demandaron", texto="DEMANDAS: MÁS DE 750 000 PESOS", sub="NOBLES Y MERCADERES DE LIMA · Q, PP. 108-109", tam=27)
+S.equivale("DEMANDAS", "≈ 75 MILLONES DE SOLES DE HOY*", "lo demandaron por más de setecientos cincuenta mil")      # tanda 4 (§26)
 S.hito("h-residencia-amat-1777", "El juicio de residencia de Amat")
 nod = A("el libro no dice cómo terminó")
 S.mod("AMAT_R", "el libro no dice cómo terminó", desfase=0.45, sello={"texto": "SIN PENA REGISTRADA", "en": None})
@@ -847,6 +857,7 @@ S.pz("LASERNA", "foto", 1821, -20, 1010, 185, "el general La Serna", src=RT + "m
 S.expresion("LASERNA", "brazos-cruzados"); S.expresion("PEZUELA", "humillado", "lo depuso", desfase=0.6, motivo="cuando llega la flecha de La Serna")
 S.lentes("PEZUELA", "lo depuso", desfase=1.5, motivo="tanda 4 (§25.7): después del último gesto (humillado); la cadena ya cayó con «Castelldosrius, Amat y Pezuela»")
 S.fl("LASERNA", "PEZUELA", "cargo", "LO DEPONE, 1821", "lo depuso", desfase=0.6, motivo="espera a la foto de La Serna")
+S.plano(A("lo depuso") + 0.4, ["LASERNA", "PEZUELA"], emax=1.1, dura=0.9, motivo="tanda 4 (§25.7): «lo depuso»: La Serna y Pezuela en cuadro; el gesto humillado y después los lentes se ven (antes caían fuera de cuadro)")
 S.pz("GOLPE", "tira", 1821, 420, 1060, 560, "el primer golpe militar moderno", texto=["«QUIZÁS FUERA EL PRIMER GOLPE", "MILITAR MODERNO EN EL PERÚ»"], sub="Q, P. 121", tam=27)
 # nota 42: por qué había deuda (lo dice la voz; aquí, la causa en dos líneas) y un solo rótulo para los préstamos, sin repetirlo arriba ni abajo
 S.pz("CAUSA", "tira", 1815, 200, 820, 600, "los gastos militares", texto=["LOS GASTOS MILITARES VACÍAN EL TESORO", "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"], sub="Q, P. 115; P. 119; P. 129", tam=25)

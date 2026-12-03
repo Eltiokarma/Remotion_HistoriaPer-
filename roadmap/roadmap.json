@@ -2843,6 +2843,34 @@
         "maquina": "contenedor"
       },
       "nota": "Aprobado por Gerson el 3 dic. El episodio queda en 19:44. Falta dibujar la cuenta y la tira de fuente en el riel."
+    },
+    {
+      "id": "e1n-ep1-motor-a7-tandas-3-4",
+      "fase": "e1",
+      "titulo": "Motor A7, tandas 3 y 4: cuenta 1776–1781, foco más visible, lentes por ángulo, mula terca, soles de hoy y referencias chicas",
+      "entregable": "Cuenta y tira de fuente en la ESC 7; expresiones de la ESC 7; luz de foco reforzada; utilería después de los gestos y lentes por pose; equivalencias en soles con nota al pie (ESC 2, 4, 6 y 8); referencia bibliográfica al 50 % en la esquina. Dirección §24.8, §25.7 y §26.",
+      "estado": "hecho",
+      "depende_de": [
+        "e1l-ep1-motor-a7-foco-expresiones-ciclos"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/revision_A7_motor2_2026-12-03.md",
+        "historia/videos/005-la-plata-y-el-mercurio/equivalencia_pesos_soles_2026-12-03.md",
+        "historia/videos/DIRECCION_EXPEDIENTE.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 146,
+        "maquina": "contenedor"
+      },
+      "nota": "render_s: dos fragmentos de 30 s a media escala (61 s el de s08 y 85 s el de s07). Abierto: 16 referencias por debajo de 13 px con la cámara lejos; soles sin montar en ESC 0 y ESC 3 por falta de respiro; plano nuevo en s10 para Pezuela."
     }
   ]
 }

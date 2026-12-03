@@ -72,7 +72,7 @@ const pieza = z.object({
   pegados: z.array(z.object({ src: z.string(), x: z.number(), y: z.number(), ancho: z.number(), rot: z.number().default(0), en: z.number() })).optional(),
   titulo: z.string().optional(), texto: z.union([z.string(), z.array(z.string())]).optional(), sub: z.string().optional(),
   /** tira y ficha: la referencia al libro («Q, P. 94», §24.8), chica en la esquina inferior derecha de la caja; la separa el constructor. */
-  ref: z.string().optional(),
+  ref: z.union([z.string(), z.array(z.string())]).optional(),
   tam: z.number().default(28), filete: z.string().optional(),
   /** recorte: desde dónde llega (px). fuera: px del PNG. */
   desde: pt.optional(), px: pt.optional(),

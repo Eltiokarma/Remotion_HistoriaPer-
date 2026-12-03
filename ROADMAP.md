@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **70** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **71** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -103,6 +103,7 @@ gantt
   Motor A7 sellos, texto y riel con memoria :done, e1kep1motora7sellostextoriel, 2026-12-03, 1d
   Motor A7, tanda 2 luz de foco en el corcho, expresiones y ciclos de figuras como datos :done, e1lep1motora7focoexpresionesciclos, 2026-12-03, 1d
   Ep. 1 v6.3 año de salida de Amat y fecha de la ejecución de Túpac Amaru, con fuentes complementarias :done, e1mep1v63amattupac, 2026-12-03, 1d
+  Motor A7, tandas 3 y 4 cuenta 1776–1781, foco más visible, lentes por ángulo, mula terca, soles de hoy y referencias chicas :done, e1nep1motora7tandas34, 2026-12-03, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -587,6 +588,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Aprobado por Gerson el 3 dic. El episodio queda en 19:44. Falta dibujar la cuenta y la tira de fuente en el riel.
   - Evidencia: [005-la-plata-y-el-mercurio/fuentes_amat_tupac_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/fuentes_amat_tupac_2026-12-03.md) · [005-la-plata-y-el-mercurio/guion-v6.md](historia/videos/005-la-plata-y-el-mercurio/guion-v6.md) · [005-la-plata-y-el-mercurio/revision_manuscrito_v6.md](historia/videos/005-la-plata-y-el-mercurio/revision_manuscrito_v6.md)
+- [x] **Motor A7, tandas 3 y 4: cuenta 1776–1781, foco más visible, lentes por ángulo, mula terca, soles de hoy y referencias chicas** `e1n-ep1-motor-a7-tandas-3-4` — ✅ hecho
+  - Entregable: Cuenta y tira de fuente en la ESC 7; expresiones de la ESC 7; luz de foco reforzada; utilería después de los gestos y lentes por pose; equivalencias en soles con nota al pie (ESC 2, 4, 6 y 8); referencia bibliográfica al 50 % en la esquina. Dirección §24.8, §25.7 y §26.
+  - Depende de: `e1l-ep1-motor-a7-foco-expresiones-ciclos`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R 146 s en contenedor · tokens ¿?
+  - Nota: render_s: dos fragmentos de 30 s a media escala (61 s el de s08 y 85 s el de s07). Abierto: 16 referencias por debajo de 13 px con la cámara lejos; soles sin montar en ESC 0 y ESC 3 por falta de respiro; plano nuevo en s10 para Pezuela.
+  - Evidencia: [005-la-plata-y-el-mercurio/revision_A7_motor2_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/revision_A7_motor2_2026-12-03.md) · [005-la-plata-y-el-mercurio/equivalencia_pesos_soles_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/equivalencia_pesos_soles_2026-12-03.md) · [videos/DIRECCION_EXPEDIENTE.md](historia/videos/DIRECCION_EXPEDIENTE.md)
 
 ### Episodio 0·3 · La deuda defraudada
 

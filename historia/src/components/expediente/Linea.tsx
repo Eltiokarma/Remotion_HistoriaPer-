@@ -136,6 +136,8 @@ const PAPEL = '#ebe2cf';
 const OCRE_OSCURO = '#6b5332';
 /** Letra chica sobre papel (título de tramo, fuente del hito): §24.2, de `#6b5332` (6,0:1; cuadro 2,3–3,8) a `#4f3c22` (8,2:1 sobre la cinta). */
 const LETRA_CHICA = '#4f3c22';
+/** La referencia, como en las tiras y fichas del riel (`REF` de scripts/riel_compone.py): 6,0:1 sobre el papel. */
+const REF_HITO = '#6b5332';
 /** Tinta de la memoria del riel (§24.6): las fechas ya nombradas, sin color vivo. */
 const TINTA_MEMORIA = '#3a2c1e';
 
@@ -313,7 +315,8 @@ export const RielMundo: React.FC<{
                   <ConCifras texto={fechaEscrita(h)} />{dudoso ? <span style={{ fontFamily: fuente.maquina, fontSize: 26, color: LETRA_CHICA }}> [VERIFICAR]</span> : null}
                 </div>
                 {h.rotulo ? <div style={{ fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1.15, color: TINTA, marginTop: 2 }}>{h.rotulo}</div> : null}
-                {h.fuente_en ? null : <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: 26, lineHeight: 1.1, color: LETRA_CHICA, letterSpacing: '0.02em', marginTop: 2 }}>{h.fuente}</div>}
+                {/* la fuente del hito es referencia (§24.8, decisión de Gerson del 3 dic): chica, a la derecha, abajo; la cinta va a escala 1 de pantalla, así que 13 px es el piso */}
+                {h.fuente_en ? null : <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: 13, lineHeight: 1.1, color: REF_HITO, letterSpacing: '0.02em', marginTop: 3, textAlign: 'right' }}>{h.fuente}</div>}
               </div>
             </div>
           </div>

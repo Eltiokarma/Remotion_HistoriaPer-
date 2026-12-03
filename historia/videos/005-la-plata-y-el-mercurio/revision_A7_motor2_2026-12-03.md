@@ -243,3 +243,95 @@ Los dos están en recursos v7 y tienen su frase; se montaron.
 ### 7. Verificación
 
 Está en el informe final (constructor, aplanadas, `recursos:subir`, typecheck, reglas, validar 005 y 002).
+
+## Tanda 4 (3 de diciembre de 2026)
+
+Pedido de Gerson por el coordinador: la mula terca, los lentes después de los gestos y por ángulo de la cara, los soles de hoy
+y, a mitad de la tanda, las referencias chicas en la esquina. Reglas nuevas: DIRECCION_EXPEDIENTE.md §24.8, §25.7 y §26.
+Solo `renderStill`; el Ep. 2 no se regeneró.
+
+### 1. Referencias chicas en la esquina (§24.8)
+
+- 47 referencias salieron del cuerpo de su pieza (cuenta del constructor). El constructor falla si una queda dentro de
+  `titulo`, `texto`, `sub` o de un campo del acta.
+- FUENTE_1781 pasó a «FECHA DE LA EJECUCIÓN» / «NO ESTÁ EN QUIROZ», con «REAL ACADEMIA DE LA HISTORIA · CH. WALKER (2014)» en la
+  esquina. En el acta, FUENTE dejó de ser campo; el acta dura lo mismo (los sellos y la cola no se movieron).
+- Las tarjetas de los hitos de la cinta también llevan su fuente chica (13 px, a la derecha): `Linea.tsx` es compartido, así que
+  el Ep. 2 la verá igual cuando se renderice.
+- Una referencia más ancha que el cuerpo ensancha la caja (`AnchoRef`); en el primer render se salía por la izquierda en
+  FUENTE_1781 y PREMIO6_SOLES.
+- **Piso de 13 px:** quedan 16 avisos, de 8,4 a 11,5 px con la cámara más cercana (fichas y tiras de 25-27 px vistas a ×0,65).
+  Decide Gerson: aceptarlo o subir `REF.min` (con 20 px del mundo, por ejemplo, llegarían a 13 px).
+- La nota larga de los soles (118 caracteres) no suma tiempo de lectura, por la misma regla. Está en pantalla desde 42,61 s
+  hasta el final de V_CANETE; no se midió si alcanza para leerla entera.
+
+Hoja: `out/cuadros/a7-referencias.jpg` (10 piezas, 1:1, antes y después; la 1 es la tira de la captura).
+
+### 2. Lentes después de los gestos (§25.7)
+
+| Foto | Último gesto | Sello | Lentes | Acta |
+|---|---|---|---|---|
+| Castelldosrius (s03) | abatido, 57,16 s | 57,26 s | 58,26 s (y la gorra y el puro) | 63,16 s |
+| Amat (s08) | ofendido, 48,22 s | 48,57 s | 49,02 s | 50,58 s |
+| Pezuela (s10) | humillado, 39,06 s | (desde 7,56 s) | 39,96 s | — |
+
+- La regla encontró 6 errores en el orden anterior: los lentes caían antes de gestos posteriores, y la gorra y el puro de
+  Castelldosrius también tapan la cara. Se arreglaron con `S.lentes(…, con=("gorra", "puro"))`.
+- **Pezuela:** el gesto y los lentes caían fuera de cuadro (la cámara estaba en los tres virreyes, a y = 1464). Se agregó un
+  plano en «lo depuso» a La Serna y Pezuela (38,35 s, ×0,77, motivo de la voz). Ahora el constructor mide si la cara está en
+  cuadro: los lentes fuera de cuadro son error; un gesto, aviso.
+- **Cinco gestos anteriores a esta tanda dan ese aviso** y no se tocaron: s00 ULLOA (66,18 s), s03 CASTELL «trama» (20,79 s),
+  s04 CACIQUE y CURA (25,41 y 25,81 s), s06 ULLOA2 (78,16 s). Puede que alguno sea falso (la medida no sabe si la cámara está
+  dentro de una ventana). Hay que mirarlos.
+
+### 3. Lentes por ángulo (§25.7)
+
+- Poses y anclas de ojos de 9 expresiones en `scripts/caras_v7.json` (tabla en `recursos_v7.md`, «Tanda 4»).
+- Castelldosrius queda de frente; Amat (ofendido), de tres cuartos a la derecha (variante en espejo); Pezuela, de tres cuartos
+  a la izquierda.
+- Variante nueva: `lentes-oscuros-34.png` (Higgsfield `gpt_image_2_6`, job `a9b11675-…`, 0,75 créditos). En R2.
+
+Hoja: `out/cuadros/a7-lentes-angulos.jpg`.
+
+### 4. La mula terca
+
+En V_ABOLIDO (s07), sobre la mula del reparto, cuando la voz dice que la venta forzada siguió. Arranca a 86,28 s, 8 cuadros a
+8 c/s, una vez. La cámara siguiente se mueve a 88,74 s. Hoja: `out/cuadros/a7-mula-terca.jpg` (12 cuadros cada 4).
+
+### 5. Soles de hoy (§26)
+
+| Escena | Cifra | Línea | Entra | Respiro |
+|---|---|---|---|---|
+| ESC 2 | 250 000 PESOS | ≈ 25 MILLONES DE SOLES DE HOY* (nota larga) | 42,61 s | el de «Murió antes de llegar a Lima» (el de la cifra mide 0,44 s) |
+| ESC 4 | TRIBUTO: ENTRE 4 Y 9 PESOS AL AÑO | ≈ DE UNA A DOS SEMANAS DE TRABAJO EN LA MINA* (sin soles) | — | 0,42 s, declarado (`respiro_min=0.4`) |
+| ESC 6 | PREMIO 10 000 PESOS | ≈ 1 MILLÓN DE SOLES DE HOY* | 63,33 s | 63,18 → 69,68 s |
+| ESC 8 | DEMANDAS: MÁS DE 750 000 PESOS | ≈ 75 MILLONES DE SOLES DE HOY* | 43,21 s | 43,06 → 43,70 s |
+
+- **No se montaron:**
+  - **ESC 0.** La llave `MÁS DE 150 VECES` entra a 53,88 s y la foto sale a 56,68 s. Ya le falta tiempo de lectura (2,5 s
+    de 2,7) y con los soles y la nota serían tres rótulos nuevos. Por eso la nota larga pasó a la ESC 2.
+  - **ESC 3.** «cien millones» tiene 0,36 s de respiro (51,62 → 51,98 s).
+- **ESC 9:** nada, como se pidió.
+- **Cifras que se podrían convertir (propuesta, sin montar):**
+  - ESC 3, «tres millones» de mercancía: ≈ 300 millones, y la cuarta parte del virrey ≈ 75 millones. Tiene 3,8 s de respiro
+    (38,04 → 41,84 s), pero ahí va el gato «thug life» y el estudio desaconseja una línea más en esa escena.
+  - Las demás no cumplen:
+    - s10, 300 000 pesos: es de 1818 y el sueldo de la p. 85 es de los años de Ulloa;
+    - los fiadores de s08: son dos cifras seguidas y el respiro es de 0,4 s;
+    - los dos millones de s09: el respiro es de 0,44 s y la escena ya los traduce en sueldos.
+
+Hoja: `out/cuadros/a7-soles.jpg`.
+
+### 6. Para el Ep. 2
+
+Está en DIRECCION_EXPEDIENTE.md: §24.8 punto 7, §25.7 punto 5 y §26 punto 7. Su `escenas.json` no se regeneró y valida; la
+tarjeta de hito con la fuente chica le llega por el componente compartido.
+
+### 7. Verificación
+
+- Constructor sin errores.
+- Aplanadas regeneradas.
+- `recursos:subir`: 17 archivos, entre ellos `lentes-oscuros-34.png` y las aplanadas; el manifiesto cambió.
+- `typecheck` y `reglas` limpios.
+- `validar` 005 y 002 sin errores.
+- No se midieron los tiempos de la tanda (humano, agente, render): quedan en `null`.
