@@ -147,7 +147,7 @@
     "sello-impago-1826"
    ],
    "ancla_voz": "casi de inmediato dejó de pagar",
-   "fuente": "Q, p. 136; V, p. 11",
+   "fuente": "Q, pp. 136 y 140; V, p. 11",
    "bando": null,
    "verificar": null
   },
@@ -265,7 +265,7 @@
    "ancla_voz": "les habían sacado préstamos a los comerciantes ricos de Lima",
    "fuente": "Q, p. 129",
    "bando": null,
-   "verificar": "[VERIFICAR] Quiroz no fecha esos préstamos («justo antes de la fase final de las guerras de independencia»): el rango 1816-1821 es el gobierno de Pezuela"
+   "verificar": "[VERIFICAR] Quiroz no fecha esos préstamos («justo antes de la fase final de las guerras de independencia»): el rango 1816-1821 es el gobierno de Pezuela. Cotejo del 3-12-2026 (rigor): Q, p. 129, ubica el párrafo en 1818 («Al momento de su partida [1818], justo antes de la fase final de las guerras de independencia […] Los crecientes gastos militares exigían que las autoridades impusieran préstamos públicos voluntarios o forzados a los ricos comerciantes y a la nobleza de Lima»), sin fechar los préstamos. Buscador (sin abrir): pedidos de Pezuela al Consulado en febrero y julio de 1820. Haría falta: Mazzeo, Revista Complutense de Historia de América (2006), o Anna, The Fall of the Royal Government in Peru (1979)"
   },
   {
    "id": "h-carriles",
@@ -321,7 +321,7 @@
     "legajo-14-millones"
    ],
    "ancla_voz": "más de catorce millones de pesos de deuda colonial",
-   "fuente": "Q, p. 136",
+   "fuente": "Q, pp. 135-136",
    "bando": null,
    "verificar": null
   },
@@ -337,7 +337,7 @@
    "ancla_voz": "otros reclamos sin pagar, por unos siete millones de pesos más",
    "fuente": "Q, p. 135",
    "bando": null,
-   "verificar": "[VERIFICAR] «los primeros años»: Quiroz no da el año de la cuenta; 1827 es el del debate que cita (p. 135, n. 20)"
+   "verificar": "[VERIFICAR] «los primeros años»: Quiroz no da el año de la cuenta; 1827 es el del debate que cita (p. 135, n. 20). Cotejo del 3-12-2026 (rigor): Q, p. 135, tras el diputado de 1827 (n. 20, 4-8-1827): «La deuda interna de ese entonces incluía los salarios impagos […] todo lo cual sumaba aproximadamente siete millones de pesos». «De ese entonces» es la década de 1820, sin año. Haría falta: Quiroz, La deuda defraudada (1987), pp. 30-36, que el propio Q cita (n. 7)"
   },
   {
    "id": "h-riel-completo",
@@ -446,7 +446,7 @@
    "ancla_voz": "las haciendas y las casas de los realistas",
    "fuente": "Q, p. 131",
    "bando": null,
-   "verificar": "[VERIFICAR] hasta cuándo duró el reparto: Quiroz dice «eventualmente»"
+   "verificar": "[VERIFICAR] hasta cuándo duró el reparto: Quiroz dice «eventualmente». Cotejo del 3-12-2026 (rigor): Q, p. 131, solo «el prolongado proceso de vender y reasignar las propiedades confiscadas»; n. 7 remite a Flores-Galindo 1984, pp. 222-224 y 256-257 (Juzgado de Secuestros, AGN) y a Quiroz 1987, pp. 30-36, que no están en el repositorio"
   },
   {
    "id": "h-dos-millones",
@@ -490,7 +490,7 @@
    "ancla_voz": "se entregó a oficiales que pedían recompensa por la guerra",
    "fuente": "Q, pp. 131-132",
    "bando": "investigado",
-   "verificar": "[VERIFICAR] la fecha de los premios no está en el libro («eventualmente»)"
+   "verificar": "[VERIFICAR] la fecha de los premios no está en el libro («eventualmente»). Cotejo del 3-12-2026 (rigor): Q, pp. 131-132, «Eventualmente», sin año; misma n. 7 (Flores-Galindo 1984; Quiroz 1987) como fuente que haría falta"
   },
   {
    "id": "h-tres-pasos",
@@ -530,9 +530,9 @@
     "echenique"
    ],
    "ancla_voz": "José Rufino Echenique",
-   "fuente": "Q, p. 132; p. 168",
+   "fuente": "Q, p. 132",
    "bando": "investigado",
-   "verificar": "[VERIFICAR] el año de su premio no está en el libro"
+   "verificar": "[VERIFICAR] el año de su premio no está en el libro. Cotejo del 3-12-2026 (rigor): solo Q, p. 132 (entre los premiados, n. 7). La fuente que haría falta son sus Memorias para la historia del Perú (1808-1878), 1952, t. 1 (el PDF del Archivo Histórico de Marina no se pudo abrir desde la sesión)"
   },
   {
    "id": "h-cochrane",
@@ -625,7 +625,7 @@
    "ancla_voz": "los adornos de plata de las iglesias",
    "fuente": "Q, p. 134",
    "bando": null,
-   "verificar": "[VERIFICAR] Quiroz no da el año de la orden («al mando del gobierno»)"
+   "verificar": "[VERIFICAR] Quiroz no da el año de la orden («al mando del gobierno»). Cotejo del 3-12-2026 (rigor): Q, p. 133, los decretos de Bolívar son «en el periodo 1824-1825», y p. 134 dice que dejó el poder en 1826; n. 14: Gamarra informa el 12-9-1825 haber cumplido «sus decretos de expropiar y gravar las propiedades eclesiásticas». La orden cae entre 1824 y 1826, sin día; la fuente de Q es Marichal 1989, pp. 30-31 (n. 13), que haría falta"
   },
   {
    "id": "h-recompensa-1826",
@@ -1015,7 +1015,7 @@
     "corte-rojo-carril-afuera"
    ],
    "ancla_voz": "el Perú dejó de pagar",
-   "fuente": "Q, pp. 136 y 139; V, p. 11",
+   "fuente": "Q, pp. 136, 139 y 140; V, p. 11",
    "bando": null,
    "verificar": null
   },
@@ -1350,7 +1350,7 @@
    "ancla_voz": "protegía el contrabando y desvió fondos públicos",
    "fuente": "Q, pp. 142-143 y n. 36",
    "bando": "ambos",
-   "verificar": "[VERIFICAR] Quiroz dice «a finales de la década de 1820», sin año: 1828 es una posición aproximada en el riel"
+   "verificar": "[VERIFICAR] Quiroz dice «a finales de la década de 1820», sin año: 1828 es una posición aproximada en el riel. Cotejo del 3-12-2026 (rigor): Q, p. 145: al irse Bolívar en 1826, «El Libertador les había dejado como prefectos de los departamentos sureños de Cuzco y Arequipa» (Gamarra y La Fuente): ya era prefecto en 1826. Buscador (sin abrir): 1825 o 1826 a 1828. El rango 1826-1828 tiene apoyo; el año exacto del contrabando, no"
   },
   {
    "id": "h-mismo-la-fuente",
@@ -1381,7 +1381,7 @@
    "ancla_voz": "protegida por las autoridades que debían detenerla",
    "fuente": "Q, p. 144",
    "bando": null,
-   "verificar": "[VERIFICAR] la fecha de la norma no está en el libro"
+   "verificar": "[VERIFICAR] la fecha de la norma no está en el libro. Cotejo del 3-12-2026 (rigor): Q, p. 144, n. 40-41 solo remite a juicios de residencia y pesquisa (CSJL, legs. 430-432, AGN), sin la norma. Haría falta la ley o el reglamento de comercio que fijó la pena (colección de leyes de Oviedo o Quirós)"
   },
   {
    "id": "h-islas",

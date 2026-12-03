@@ -3064,18 +3064,21 @@
       "fase": "e2",
       "titulo": "Ep. 2 Saqueo patriota: rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes",
       "entregable": "historia/videos/002-saqueo-patriota/rigor_2026-12-03.md, correcciones_pantalla_2026-12-03.md; linea.json y fuentes.md",
-      "estado": "en_curso",
+      "estado": "hecho",
       "depende_de": [
         "e2i-saqueo-revision-guion-v5"
       ],
       "prevista": null,
       "real": {
         "inicio": "2026-12-03",
-        "fin": null
+        "fin": "2026-12-03"
       },
       "bloqueo": null,
       "evidencia": [
-        "historia/videos/002-saqueo-patriota/correcciones_pantalla_2026-12-03.md"
+        "historia/videos/002-saqueo-patriota/rigor_2026-12-03.md",
+        "historia/videos/002-saqueo-patriota/correcciones_pantalla_2026-12-03.md",
+        "historia/videos/002-saqueo-patriota/linea.json",
+        "historia/videos/002-saqueo-patriota/fuentes.md"
       ],
       "tiempo": {
         "humano_min": null,
@@ -3083,7 +3086,7 @@
         "render_s": null,
         "maquina": "contenedor"
       },
-      "nota": "Primera entrega: las correcciones de pantalla del escribano (n.º 3, 23, 24, 25, 27) con su cita de Quiroz, para la sesión «pantalla». Sigue el cotejo de los [VERIFICAR]."
+      "nota": "15 [VERIFICAR] siguen abiertos: Quiroz no da esos años y la red de la sesión bloqueó todas las fuentes web (Commons, Fénix, Cambridge, archive.org), así que cada uno lleva la cita nueva y la fuente que haría falta. Corregidas 4 páginas de fuente y quitada la flecha del juicio. Correcciones de pantalla entregadas a la sesión «pantalla». Las tres imágenes siguen sin cotejo (la candidata para Cochrane es la mezzotinta de Turner de 1809, sin licencia leída)."
     }
   ]
 }

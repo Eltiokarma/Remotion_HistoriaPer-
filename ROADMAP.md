@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **78** · 🔄 en curso: **15** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **79** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -133,9 +133,10 @@ gantt
   Ep. 2 Saqueo patriota recursos v7 (expresiones por personaje, siluetas con postura y ciclos de figuras) con el método del Ep. 1 :done, e2gsaqueorecursosv7, 2026-12-03, 1d
   Ep. 2 Saqueo patriota voz completa del guion v6 con «Joder Jolines» de Higgsfield (cierre A de s01 contra el salto de tono s01→s02) :done, e2hsaqueovozs01s02, 2026-12-03, 1d
   Ep. 2 Saqueo patriota revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR] :done, e2isaqueorevisionguionv5, 2026-12-03, 1d
+  Ep. 2 Saqueo patriota rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes :done, e2lsaqueorigor, 2026-12-03, 1d
 ```
 
-Sin fecha (29): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2j-saqueo-vista-higgsfield` (🔄 en curso), `e2l-saqueo-rigor` (🔄 en curso).
+Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2j-saqueo-vista-higgsfield` (🔄 en curso).
 
 ## Tareas
 
@@ -868,13 +869,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Escribano: 34 hallazgos (3 altos). Cotejo: ninguna cifra, fecha ni nombre de la voz contradice el libro; 17 problemas (5 medios). Riel: 3 de 10 [VERIFICAR] cerrados con página (Witt, Pickett, procurador general); 7 siguen, y las tres imágenes (Cochrane, bolsa, pabellón) siguen sin cotejo: desde la sesión no se abrieron Commons ni otras fuentes web. guion-v5.md no se tocó: los cambios de voz esperan a Gerson y a ElevenLabs, y los de pantalla, a que se libere animatic_escenas.py.
   - Evidencia: [002-saqueo-patriota/revision_A_guion_2026-12-03.md](historia/videos/002-saqueo-patriota/revision_A_guion_2026-12-03.md) · [002-saqueo-patriota/revision_escribano_v5_2026-12-03.md](historia/videos/002-saqueo-patriota/revision_escribano_v5_2026-12-03.md) · [002-saqueo-patriota/revision_cotejo_v5_2026-12-03.md](historia/videos/002-saqueo-patriota/revision_cotejo_v5_2026-12-03.md) · [002-saqueo-patriota/verificar_riel_2026-12-03.md](historia/videos/002-saqueo-patriota/verificar_riel_2026-12-03.md)
-- [ ] **Ep. 2 Saqueo patriota: rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes** `e2l-saqueo-rigor` — 🔄 en curso
+- [x] **Ep. 2 Saqueo patriota: rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes** `e2l-saqueo-rigor` — ✅ hecho
   - Entregable: historia/videos/002-saqueo-patriota/rigor_2026-12-03.md, correcciones_pantalla_2026-12-03.md; linea.json y fuentes.md
   - Depende de: `e2i-saqueo-revision-guion-v5`
-  - Prevista: — · Real: 2026-12-03 → …
+  - Prevista: — · Real: 2026-12-03
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Primera entrega: las correcciones de pantalla del escribano (n.º 3, 23, 24, 25, 27) con su cita de Quiroz, para la sesión «pantalla». Sigue el cotejo de los [VERIFICAR].
-  - Evidencia: [002-saqueo-patriota/correcciones_pantalla_2026-12-03.md](historia/videos/002-saqueo-patriota/correcciones_pantalla_2026-12-03.md)
+  - Nota: 15 [VERIFICAR] siguen abiertos: Quiroz no da esos años y la red de la sesión bloqueó todas las fuentes web (Commons, Fénix, Cambridge, archive.org), así que cada uno lleva la cita nueva y la fuente que haría falta. Corregidas 4 páginas de fuente y quitada la flecha del juicio. Correcciones de pantalla entregadas a la sesión «pantalla». Las tres imágenes siguen sin cotejo (la candidata para Cochrane es la mezzotinta de Turner de 1809, sin licencia leída).
+  - Evidencia: [002-saqueo-patriota/rigor_2026-12-03.md](historia/videos/002-saqueo-patriota/rigor_2026-12-03.md) · [002-saqueo-patriota/correcciones_pantalla_2026-12-03.md](historia/videos/002-saqueo-patriota/correcciones_pantalla_2026-12-03.md) · [002-saqueo-patriota/linea.json](historia/videos/002-saqueo-patriota/linea.json) · [002-saqueo-patriota/fuentes.md](historia/videos/002-saqueo-patriota/fuentes.md)
 
 ## Máquinas
 
