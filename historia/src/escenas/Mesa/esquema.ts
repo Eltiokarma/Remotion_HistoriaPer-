@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { esquemaCiclo } from './ciclo';
 import type { Ejemplo } from '../ejemplo';
 
 /**
@@ -65,8 +66,12 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
      * Video: un clip corto que se repite sin salto (preparado en bucle) desde `en`. `bucle` es su largo en segundos;
      * `w` × `h` con `encuadre` lo recortan como a una imagen. Sin sonido; `ritmo` cambia su velocidad.
      */
-    /** Imagen: ciclo de cuadros del mismo tamaño (rutas como `src`), a `cps` por segundo desde `en`; se detiene en `hasta`. `src` es el primer cuadro. */
-    cuadros: z.object({ lista: z.array(z.string()).min(2), cps: z.number().positive().default(8), hasta: z.number().optional() }).optional(),
+    /** Imagen: ciclo de cuadros del mismo tamaño (rutas como `src`), a `cps` por segundo; desfase, bucle y pausas en `ciclo.ts` (§25.3). */
+    cuadros: esquemaCiclo.optional(),
+    /** Imagen: la figura que actúa (nombre del ciclo v7), solo para las comprobaciones del constructor. */
+    figura: z.string().optional(),
+    /** Imagen: cambia a otra imagen del mismo encuadre en ese segundo (una silueta que cambia de postura, §25.1), con fundido corto. */
+    expresiones: z.array(z.object({ en: z.number(), src: z.string() })).optional(),
     bucle: z.number().positive().optional(),
     /** Video: velocidad de reproducción (1 = normal; 1,5 = el mismo oleaje, más nervioso). */
     ritmo: z.number().positive().default(1),

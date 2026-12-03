@@ -1532,6 +1532,7 @@
      "marcas": [],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -4518,6 +4519,7 @@
       }
      ]
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -6970,6 +6972,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -9586,7 +9589,7 @@
          "w": 189,
          "en": 17.21,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -10036,7 +10039,13 @@
            "compartido/imagenes/expediente/barcos/lancha-fardos-remada-4.png"
           ],
           "cps": 5,
-          "hasta": 32.42
+          "hasta": 32.42,
+          "pausas": [
+           [
+            28.82,
+            32.42
+           ]
+          ]
          },
          "voltea": true
         },
@@ -10095,7 +10104,7 @@
          "w": 696,
          "en": 28.71,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -10272,7 +10281,7 @@
          "w": 819,
          "en": 49.8,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -10344,6 +10353,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -12965,7 +12975,7 @@
          "w": 620,
          "en": 16.7,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -13177,7 +13187,13 @@
            "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-6.png"
           ],
           "cps": 9,
-          "hasta": 27.91
+          "hasta": 27.91,
+          "pausas": [
+           [
+            25.16,
+            27.91
+           ]
+          ]
          }
         },
         {
@@ -13186,7 +13202,7 @@
          "x": 960,
          "y": 185,
          "w": 1031,
-         "en": 25.56,
+         "en": 26.56,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -13523,7 +13539,7 @@
          "w": 189,
          "en": 72.82,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -13674,6 +13690,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -16468,7 +16485,7 @@
          "w": 311,
          "en": 17.9,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "fija": true,
@@ -17316,7 +17333,7 @@
          "w": 420,
          "en": 77.16,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -17523,7 +17540,7 @@
          "w": 520,
          "en": 94.48,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -17703,9 +17720,9 @@
          "x": 960,
          "y": 267,
          "w": 591,
-         "en": 100.84,
+         "en": 101.84,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "cita",
@@ -17969,6 +17986,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -23316,6 +23334,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -27312,7 +27331,7 @@
          "w": 206,
          "en": 41.16,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -27467,7 +27486,7 @@
          "w": 206,
          "en": 65.44,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -27652,7 +27671,7 @@
          "w": 206,
          "en": 82.88,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -27777,6 +27796,7 @@
       }
      ]
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -32093,6 +32113,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -38485,6 +38506,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -43169,7 +43191,7 @@
          "x": 1330,
          "y": 300,
          "w": 684,
-         "en": 77.38,
+         "en": 78.38,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -43226,7 +43248,7 @@
          "w": 311,
          "en": 83.64,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -43558,6 +43580,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [

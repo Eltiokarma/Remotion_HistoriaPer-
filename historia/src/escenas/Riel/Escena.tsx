@@ -23,6 +23,7 @@ import type { EscenaProps } from '../../esquema';
 import { fuente } from '../../estilo/fuentes';
 import { ConCifras } from '../../components/texto/Cifras';
 import { Mesa } from '../Mesa/Escena';
+import { FUNDE_EXPRESION, pasoCiclo } from '../Mesa/ciclo';
 import type { esquema } from './esquema';
 
 type P = z.infer<typeof esquema>;
@@ -76,9 +77,30 @@ const ATENUA = { saturacion: 0.4, brillo: 0.74, desenfoque: 1 };
 const filtroAtenua = (k: number, desenfoca = true): string | undefined => (k <= 0.01 ? undefined
   : `saturate(${mix(1, ATENUA.saturacion, k).toFixed(3)}) brightness(${mix(1, ATENUA.brillo, k).toFixed(3)})${desenfoca ? ` blur(${(ATENUA.desenfoque * k).toFixed(2)}px)` : ''}`);
 
-const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz['mesa']>) => ReactNode }> = ({ p, t, mesa }) => {
+/**
+ * La luz de foco del corcho (§25.2; los números son los de `LUZ` en scripts/riel_compone.py): lo que no está en foco baja a
+ * `sombra` de brillo, el corcho a `corcho`; entra en `entra` s y sale en `sale` s.
+ */
+const LUZ = { sombra: 0.86, corcho: 0.88, entra: 0.7, sale: 0.9 };
+
+/** La sombra de la luz de foco sobre una pieza que ya está atenuada: solo lo que falta para llegar a la sombra (no se suman). */
+const filtroSombra = (kSombra: number, kAten: number): string | undefined => {
+  const extra = mix(1, LUZ.sombra, kSombra) / mix(1, ATENUA.brillo, kAten);
+  return extra < 0.999 ? `brightness(${extra.toFixed(3)})` : undefined;
+};
+
+/** Las expresiones de una foto que se ven en `t` (§25.1): la última ya asentada y las que entran encima con su fundido. */
+const carasEn = (p: Pz, t: number) => {
+  const caras = (p.expresiones ?? []).filter((e) => e.en < 0 || t >= e.en);
+  let u = -1;
+  caras.forEach((e, i) => { if (e.en < 0 || t >= e.en + FUNDE_EXPRESION) u = i; });
+  return caras.flatMap((e, i) => (i < u ? [] : [{ ...e, op: i === u ? 1 : tramo(t, e.en, FUNDE_EXPRESION, 'natural') }]));
+};
+
+const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz['mesa']>) => ReactNode; sombra?: number }> = ({ p, t, mesa, sombra = 0 }) => {
   const cae = p.en < 0 ? undefined : p.en + 0.42;
   const kAten = p.atenua ? encendido(t, p.atenua) : 0;
+  const fs = sombra > 0.001 ? filtroSombra(sombra, kAten) : undefined;
   const ap = p.apaga ? 1 - 0.55 * encendido(t, p.apaga) : 1;
   if (p.sale !== undefined && t >= p.sale + 0.4) return null;
   const op = (p.sale !== undefined ? 1 - tramo(t, p.sale, 0.4, 'natural') : 1) * ap;
@@ -86,7 +108,7 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
     const k = p.en < 0 ? 1 : tramo(t, p.en, 0.3, 'tenso');
     if (k <= 0) return null;
     return (
-      <div style={{ position: 'absolute', left: p.x, top: p.y, transform: `translate(-50%, -50%) rotate(${p.rot}deg) scale(${mix(1.18, 1, k)})`, opacity: clamp(k * 3) * op, background: PAPEL, color: TINTA, filter: filtroAtenua(kAten),
+      <div style={{ position: 'absolute', left: p.x, top: p.y, transform: `translate(-50%, -50%) rotate(${p.rot}deg) scale(${mix(1.18, 1, k)})`, opacity: clamp(k * 3) * op, background: PAPEL, color: TINTA, filter: [filtroAtenua(kAten), fs].filter(Boolean).join(' ') || undefined,
         padding: `${p.tam * 0.32}px ${p.tam * 0.6}px ${p.tam * 0.26}px`, borderLeft: `${Math.max(4, p.tam * 0.2)}px solid ${p.filete ?? TINTA}`, boxShadow: sombraCaja(3, p.tam / 26), whiteSpace: 'nowrap' }}>
         {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam, lineHeight: 1.14, letterSpacing: '0.03em' }}>{l}</div>)}
         {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 0.62), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: '0.02em', marginTop: p.tam * 0.1 }}>{p.sub}</div> : null}
@@ -98,7 +120,24 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
     let nv = 1;
     for (const g of p.gris ?? []) nv = mix(nv, g.nivel, tramo(t, g.en, g.dura, 'natural'));
     const hr = p.ancho * (p.prop ?? 1);
-    return <div style={{ opacity: op, filter: nv < 1 ? `grayscale(${(1 - nv).toFixed(3)}) brightness(${mix(0.6, 1, nv).toFixed(3)})` : filtroAtenua(kAten, false) }}>
+    const filtroRecorte = [nv < 1 ? `grayscale(${(1 - nv).toFixed(3)}) brightness(${mix(0.6, 1, nv).toFixed(3)})` : filtroAtenua(kAten, false), fs].filter(Boolean).join(' ') || undefined;
+    if (p.figuras?.length) {
+      // un grupo de figuras que actúan (§25.3): llega como un recorte (desde `desde`, con peso) y cada una corre su ciclo
+      const k = p.en < 0 ? 1 : tramo(t, p.en, 0.7, 'pesado');
+      if (k <= 0) return null;
+      const [ddx, ddy] = p.desde ?? [0, -180];
+      return (
+        <div style={{ position: 'absolute', left: p.x + ddx * (1 - k), top: p.y + ddy * (1 - k), opacity: clamp(k * 2.5) * op, filter: filtroRecorte }}>
+          {p.figuras.map((f, i) => {
+            const paso = pasoCiclo(t, f, p.en);
+            return f.lista.map((src, j) => (
+              <Img key={`${i}-${j}`} src={staticFile(src)} style={{ position: 'absolute', left: f.dx - f.w / 2, top: f.dy, width: f.w, transform: `translateY(-100%)${f.voltea ? ' scaleX(-1)' : ''}`, opacity: j === paso ? 1 : 0, filter: sombraSilueta(3) }} />
+            ));
+          })}
+        </div>
+      );
+    }
+    return <div style={{ opacity: op, filter: filtroRecorte }}>
       {p.equis ? <div style={{ position: 'absolute', left: p.x - p.ancho / 2, top: p.y - hr / 2, width: 0, height: 0, zIndex: 5 }}><Equis t={t} en={p.equis.en} quita={p.equis.quita} w={p.ancho} h={hr} semilla={p.id.length * 13 + 5} /></div> : null}
       <Recorte id={p.id} t={t} x={p.x} y={p.y} ancho={p.ancho} rot={p.rot} src={p.src} semitono={false} borde={0} entra={p.en} desde={p.desde ?? [0, -180]} flota={5} /></div>;
   }
@@ -112,7 +151,7 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
   if (p.tipo === 'foto') {
     cuerpo = (
       <MarcoBando bando={p.bando} ancho={p.ancho} tam={Math.max(20, p.ancho * 0.1)} falta={p.completa === undefined ? 0 : 1 - tramo(t, p.completa, 0.9, 'pesado')} palabra={p.palabra}>
-        <FotoExpediente src={p.src} origen={[p.origen, p.origen]} recorte={p.recorte ?? { cx: 0.5, cy: 0.42, ancho: 0.5 }} ancho={p.ancho} aspecto={p.aspecto} pie={p.pie} pieTam={p.pieTam}>
+        <FotoExpediente src={p.src} origen={[p.origen, p.origen]} recorte={p.recorte ?? { cx: 0.5, cy: 0.42, ancho: 0.5 }} ancho={p.ancho} aspecto={p.aspecto} pie={p.pie} pieTam={p.pieTam} capas={carasEn(p, t)}>
           {p.exagera ? <Exageracion t={t} en={p.exagera.en} nivel={p.exagera.nivel} lentes={p.exagera.lentes} padre={p.ancho} ojos={[0.5, 0.36]} cuello={[0.5, 0.2]} /> : null}
           {p.utileria ? <Utileria t={t} en={p.utileria.en} paso={0.22} padre={p.ancho} piezas={p.utileria.piezas} /> : null}
           {(p.pegados ?? []).map((g, i) => { const k = tramo(t, g.en, 0.2, 'tenso'); return k <= 0 ? null : (
@@ -163,13 +202,14 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
   if (kAtras > 0.01) fl.push(`blur(${(1.4 * kAtras).toFixed(2)}px) brightness(${(1 - 0.12 * kAtras).toFixed(3)})`);
   const fa = filtroAtenua(kAten, kAtras <= 0.01);
   if (fa) fl.push(fa);
+  if (fs) fl.push(fs);
   // el sello va en una capa hermana, fuera de los filtros de la pieza: el veredicto no se atenúa con ella (§24.1); como
   // mucho baja a brightness(.9). Cae en la franja del pie (no sobre la cara), por encima de la utilería y los pegados.
   const sello = p.sello && (p.tipo === 'foto' || p.tipo === 'ficha') ? p.sello : undefined;
   const altoCuerpo = p.tipo === 'foto' ? (p.ancho * 0.88) / (p.aspecto ?? 0.8) + p.ancho * (p.pie ? 0.26 : 0.2) : alto;
   const anchoSello = p.ancho * (p.selloAncho ?? (p.tipo === 'foto' ? 0.92 : 0.62));
   const capaSello = sello ? (
-    <div style={{ opacity: op, filter: kAten > 0.01 ? `brightness(${mix(1, 0.9, kAten).toFixed(3)})` : undefined }}>
+    <div style={{ opacity: op, filter: kAten > 0.01 || sombra > 0.01 ? `brightness(${Math.min(mix(1, 0.9, kAten), mix(1, 0.93, sombra)).toFixed(3)})` : undefined }}>
       <Pieza x={p.x} y={p.y} ancho={p.ancho} rot={p.rot} cae={cae} t={t} style={{ filter: undefined }}>
         <div style={{ position: 'relative', width: p.ancho, height: altoCuerpo }}>
           <SelloCae t={t} en={sello.en} centrado soporte="papel" texto={sello.texto} clase={sello.clase} tono={sello.tono} id={`sello-${p.id}`} semilla={p.id.length * 7} ancho={anchoSello}
@@ -233,6 +273,17 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
   const kFoco = enfocada?.foco ? tramo(t, enfocada.foco[0], 0.8, 'pesado') * (1 - tramo(t, enfocada.foco[1], 0.8, 'pesado')) : 0;
   const filtro = kFoco > 0.01 ? `blur(${(3.2 * kFoco).toFixed(2)}px) brightness(${(1 - 0.3 * kFoco).toFixed(3)})` : undefined;
 
+  // la luz de foco (§25.2): cuánto está encendido cada tramo; se apaga al entrar en una foto y mientras una pieza se levanta
+  const kVentana = clamp((2.4 - cam.escala) / 0.9) * (1 - kFoco);
+  const luces = p.luz.map((l) => ({ id: l.id, k: tramo(t, l.en, LUZ.entra, 'pesado') * (1 - tramo(t, l.sale, LUZ.sale, 'solemne')) * kVentana })).filter((l) => l.k > 0.001);
+  const sombraDe = (id: string) => {
+    let fuera = 1, dentro = 0;
+    for (const l of luces) { if (l.id === id) dentro = Math.max(dentro, l.k); else fuera *= 1 - l.k; }
+    return (1 - fuera) * (1 - dentro);
+  };
+  const kLuz = luces.length ? 1 - luces.reduce((a, l) => a * (1 - l.k), 1) : 0;
+  const filtroCorcho = [filtro, kLuz > 0.001 ? `brightness(${mix(1, LUZ.corcho, kLuz).toFixed(3)})` : undefined].filter(Boolean).join(' ') || undefined;
+
   const mesa = (m: NonNullable<Pz['mesa']>) => <Mesa escena={escena} props={m} video={video} />;
   const visibles = p.piezas.filter((q) => (q.en < 0 || t >= q.en - 0.45) && enVista(vista, q.x, q.y, q.ancho * 1.3, q.ancho * 1.5, 260));
   const porZ = new Map<number, Pz[]>();
@@ -250,8 +301,15 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
   return (
     <AbsoluteFill style={{ background: '#2a1c10' }}>
       <Mundo3D camara={cam}>
-        <Capa z={0} filtro={filtro}>
+        <Capa z={0} filtro={filtroCorcho}>
           <CorchoSinFin vista={vista} manchas={1} />
+          {luces.map((l) => {
+            const q = p.piezas.find((x) => x.id === l.id);
+            if (!q) return null;
+            const r = q.ancho * 1.25;
+            return <div key={`luz-${l.id}`} style={{ position: 'absolute', left: q.x - r, top: q.y - r, width: 2 * r, height: 2 * r, borderRadius: '50%', opacity: l.k,
+              background: 'radial-gradient(circle, rgba(255,236,204,.22) 0%, rgba(255,236,204,.10) 45%, rgba(255,236,204,0) 70%)' }} />;
+          })}
           {p.hilos.filter((h) => sx(h.de[0]) || sx(h.a[0])).map((h, i) => <Hilo key={i} de={h.de} a={h.a} en={h.en} color="#6b5332" t={t} />)}
           {p.flechas.filter((f) => t >= f.en - 0.05 && (sx(f.de[0]) || sx(f.a[0]))).map((f, i) => {
             const fo = enFoco(t, f.foco);
@@ -267,7 +325,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
         {p.mascotas.filter((m) => m.detras).map((m, i) => <Mascota key={`d${i}`} m={m} t={t} fps={fps} />)}
         {[...porZ.entries()].sort((a, b) => a[0] - b[0]).map(([zz, qs]) => (
           <Capa key={zz} z={zz} filtro={zz <= 26 ? filtro : undefined} opacidad={zz > 26 && kFoco > 0 && qs.every((q) => q.tipo === 'recorte') ? 1 - 0.55 * kFoco : undefined}>
-            {qs.map((q) => <Dibuja key={q.id} p={q} t={t} fps={fps} mesa={mesa} />)}
+            {qs.map((q) => <Dibuja key={q.id} p={q} t={t} fps={fps} mesa={mesa} sombra={luces.length ? sombraDe(q.id) : 0} />)}
           </Capa>
         ))}
         {enfocada && visibles.includes(enfocada) ? (

@@ -13,6 +13,7 @@ import type { EscenaProps, Paleta } from '../../esquema';
 import { compartido, delVideo } from '../../estilo/recursos';
 import { fuente } from '../../estilo/fuentes';
 import type { esquema } from './esquema';
+import { FUNDE_EXPRESION, pasoCiclo } from './ciclo';
 import { CapaExpediente, esExpediente } from './expediente';
 import { MarcaRecreacion } from '../../components/expediente/Recreacion';
 import { MascotaCiclo } from '../../components/expediente/Mascota';
@@ -278,11 +279,21 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
         {(() => {
           const corrido = c.deriva ? t * c.deriva.vx : 0;
           // ciclo de cuadros (una mula que camina, una lancha que rema): todos montados, se ve el que toca; se detiene en `hasta`
+          // con desfase, bucle y pausas mientras la cámara se mueve (§25.3, ciclo.ts)
           const cu = c.cuadros;
-          const paso = cu ? Math.floor(Math.max(0, Math.min(t, cu.hasta ?? t) - c.en) * cu.cps + 1e-6) % cu.lista.length : 0;
+          const paso = cu ? pasoCiclo(t, cu, c.en) : 0;
+          // una silueta que cambia de postura (§25.1): las imágenes del mismo encuadre se encadenan con un fundido corto
+          const caras = c.expresiones?.length ? [{ en: -1, src: c.src as string }, ...c.expresiones] : null;
+          const ultima = caras ? caras.reduce((u: number, e: { en: number }, i: number) => (t >= e.en + FUNDE_EXPRESION ? i : u), 0) : 0;
           const tes00 = cu ? (
             <div style={{ position: 'relative' }}>
               {cu.lista.map((f: string, i: number) => <div key={i} style={{ position: i ? 'absolute' : 'relative', left: 0, top: 0, opacity: i === paso ? 1 : 0 }}><Teselas src={src(f)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} /></div>)}
+            </div>
+          ) : caras ? (
+            <div style={{ position: 'relative' }}>
+              {caras.map((e: { en: number; src: string }, i: number) => (i < ultima || (i > 0 && t < e.en) ? null : (
+                <div key={i} style={{ position: i > ultima ? 'absolute' : 'relative', left: 0, top: 0, opacity: i > ultima ? tramo(t, e.en, FUNDE_EXPRESION, 'natural') : 1 }}>
+                  <Teselas src={src(e.src)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} /></div>)))}
             </div>
           ) : <Teselas src={src(c.src)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} />;
           const tes0 = c.voltea ? <div style={{ transform: 'scaleX(-1)' }}>{tes00}</div> : tes00;

@@ -53,9 +53,14 @@ ETIQUETA = 26                    # tamaño base de la etiqueta pegada a un objet
 PRESUPUESTO = 5                  # piezas encendidas a la vez en el corcho: 1 sujeto + 2 datos + 1 relación + 1 lugar
 TEXTOS_VENTANA = 4               # carteles encendidos a la vez en una ventana: 1 título + 2 datos + 1 fuente
 ATENUA = {"saturacion": 0.4, "brillo": 0.74, "desenfoque": 1.0}     # lo que no está encendido (Escena.tsx usa los mismos)
+# la luz de foco del corcho (§25.2; Riel/Escena.tsx, `LUZ`): lo que no está en foco baja a `sombra` de brillo (el corcho, a
+# `corcho`); entra en `entra` s (pesado), sale en `sale` s (solemne); un tramo más corto que `minimo` no se hace
+LUZ = {"sombra": 0.86, "corcho": 0.88, "entra": 0.7, "sale": 0.9, "minimo": 1.2}
 CUADRO = {"lado": 110, "abajo": 80, "arriba": 150, "cinta": 110}    # márgenes de seguridad del encuadre, px de pantalla
 CONTRASTE = {"chico": 4.5, "grande": 3.0}
 PLACA = (20, 16, 12, 0.86)       # la cartela de un texto de ventana (Mesa: `respaldo`)
+VENTANA_PANTALLA = 0.83          # una ventana del corcho llega a la pantalla al 83 % de su brillo (medido en el A7: el papel #ede4d3 se lee #c4bdb0)
+OCRE_CHICO = "#cbb488"           # el ocre de la letra chica (nivel 3) sobre cartela en una ventana: 4,98:1 al 83 % (el #c2a878 quedaba en 4,42)
 
 
 # ───────── medir texto ─────────
@@ -542,11 +547,18 @@ def filtro_apagado(rgb, nivel):
     return tuple(min(255, max(0, v * br)) for v in out)
 
 
-def contraste_apagado(color, nivel, placa=PLACA, fondo=(255, 255, 255)):
-    """Contraste de un texto apagado (con su cartela también apagada) en el peor caso (cartela sobre blanco)."""
+def contraste_apagado(color, nivel, placa=PLACA, fondo=(255, 255, 255), brillo=1.0):
+    """Contraste de un texto apagado (con su cartela también apagada) en el peor caso (cartela sobre blanco). `brillo`: el de la
+    pantalla (una ventana del corcho, `VENTANA_PANTALLA`)."""
     col = _rgb(color_de(color)) if isinstance(color, str) else color
     pl = sobre(placa, fondo)
-    return contraste(filtro_apagado(col, nivel), filtro_apagado(pl, nivel))
+    return contraste(tuple(v * brillo for v in filtro_apagado(col, nivel)), tuple(v * brillo for v in filtro_apagado(pl, nivel)))
+
+
+def contraste_cartela(color, brillo=1.0):
+    """Contraste de un texto sobre su cartela (peor caso: sobre blanco), con el brillo de la pantalla."""
+    pl = sobre(PLACA, (255, 255, 255))
+    return contraste(tuple(v * brillo for v in _rgb(color)), tuple(v * brillo for v in pl))
 
 
 def filtro_atenua(rgb, k=1.0):
@@ -568,9 +580,10 @@ PARES_PIEZA = {
 }
 
 
-def contraste_pieza(tipo, atenuada=False):
-    """[(qué, contraste)] de la letra de una pieza del corcho, entera o atenuada."""
-    f = (lambda c: filtro_atenua(_rgb(c))) if atenuada else _rgb
+def contraste_pieza(tipo, atenuada=False, sombra=False):
+    """[(qué, contraste)] de la letra de una pieza del corcho, entera, atenuada o en la sombra de la luz de foco (§25.2)."""
+    oscura = lambda c: tuple(v * LUZ["sombra"] for v in _rgb(c))     # noqa: E731
+    f = (lambda c: filtro_atenua(_rgb(c))) if atenuada else (oscura if sombra else _rgb)
     return [(q, contraste(f(a), f(b))) for q, a, b in PARES_PIEZA.get(tipo, [])]
 
 
@@ -651,7 +664,7 @@ def _fondo_bajo(capas, caja, carpeta):
     return None
 
 
-def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, paneo=False):
+def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, paneo=False, en_ventana=True):
     """Compone el escenario de una ventana, en su sitio (modifica `capas`). Devuelve (errores, arreglos, cuenta).
 
     Tipografía a tres niveles; cada cartela se ciñe a su texto; etiquetas al lado libre de su objeto; textos al sitio libre más
@@ -829,14 +842,21 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
         col = color_de(c.get("color", "tinta"))
         if not col.startswith("#"):
             continue
-        k = contraste(col, sobre(PLACA, (255, 255, 255)))
+        # dentro de una ventana del corcho la pantalla llega al 83 % (medido, §25.4): se mide con ese brillo; la letra chica en ocre
+        # que no llega pasa al ocre de letra chica
+        br = VENTANA_PANTALLA if en_ventana else 1.0
         minimo = CONTRASTE["grande"] if c.get("size", 40) >= TIPO_VENTANA[1] else CONTRASTE["chico"]
+        k = contraste_cartela(col, br)
+        if k < minimo and c.get("color") == "ocre" and contraste_cartela(OCRE_CHICO, br) >= minimo:
+            c["color"] = col = OCRE_CHICO
+            arr.append(f"{quien}: «{nom[:40]}» pasa al ocre de letra chica ({OCRE_CHICO}): el ocre quedaba en {k:.2f}:1 con la ventana al {round(br * 100)} %")
+            k = contraste_cartela(col, br)
         if k < minimo:
             err.append(f"{quien}: «{nom[:40]}» ({col}) tiene {k:.2f}:1 sobre su cartela; mínimo {minimo}:1")
         # apagado, se sigue leyendo (§24.5): el énfasis vuelve a papel; lo demás, con la curva suave
         nv = min((ap["nivel"] for ap in c.get("apaga", [])), default=1.0)
         if nv < 1:
-            ka = contraste_apagado("papel" if c.get("enfasis") else col, nv)
+            ka = contraste_apagado("papel" if c.get("enfasis") else col, nv, brillo=br)
             if ka < minimo:
                 err.append(f"{quien}: «{nom[:40]}» apagado a {nv} queda en {ka:.2f}:1 sobre su cartela; mínimo {minimo}:1")
     return err, arr, n

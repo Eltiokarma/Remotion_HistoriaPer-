@@ -259,6 +259,12 @@ def comprobar(S, props, EP, caja, alto_img=None):
                 EP._vistos_contraste = getattr(EP, "_vistos_contraste", set()) | {(p["tipo"], que)}
                 err.append(f"{S.s}: la letra «{que}» de una {p['tipo']} atenuada queda en {k:.2f}:1 (mínimo {C.CONTRASTE['chico']}:1)")
 
+    # la sombra de la luz de foco (§25.2): lo que queda fuera de la luz sigue legible
+    if props.get("luz"):
+        for tipo in {p["tipo"] for p in props["piezas"]}:
+            for que, k in C.contraste_pieza(tipo, sombra=True):
+                if k < C.CONTRASTE["chico"]:
+                    err.append(f"{S.s}: con la luz de foco, la letra «{que}» de una {tipo} en sombra queda en {k:.2f}:1 (mínimo {C.CONTRASTE['chico']}:1)")
     # ── rótulos de franja inferior ──
     for r in rot:
         tx = " ".join(_lineas(r.get("texto")))
