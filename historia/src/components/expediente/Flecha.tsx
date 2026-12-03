@@ -341,7 +341,7 @@ export const Flecha: React.FC<FlechaProps> = ({
       position: 'absolute', left: l.x, top: l.y, whiteSpace: 'nowrap',
       transform: `translate(-50%, -50%) translateY(${(1 - kr) * -18 * esc}px) rotate(${l.ang * 0.6 + asienta(t, r.en + 0.32, 1.3, 15, 7)}deg)`,
       opacity: clamp(kr * 3),
-      background: papel, color: e.color, fontFamily: fuente.maquina, fontSize: 30 * esc, lineHeight: 1.05, letterSpacing: '0.03em',
+      background: papel, color: e.letra ?? e.color, fontFamily: fuente.maquina, fontSize: 30 * esc, lineHeight: 1.05, letterSpacing: '0.03em',
       padding: `${7 * esc}px ${14 * esc}px ${6 * esc}px`,
       boxShadow: `0 ${2 * esc}px ${3 * esc}px rgba(0,0,0,.35), 0 ${8 * esc}px ${16 * esc}px rgba(0,0,0,.22)`,
       borderLeft: `${5 * esc}px solid ${e.color}`,

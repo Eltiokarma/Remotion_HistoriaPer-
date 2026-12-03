@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **63** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **66** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -97,6 +97,9 @@ gantt
   Ep. 1 · La plata y el mercurio animatic A6 con sistema de composición que hace cumplir el motor (auditoría del A5, retícula y zonas, colocación con choques, rutas de flecha, presupuesto de atención, color), empalmes sin salto y mascotas con ciclos v6 :done, e1gep1animatica6, 2026-12-03, 1d
   Auditoría de sonido del Ep. 1 (A5/A6) y del Ep. 2 (A3) Higgsfield, guion y Suno :done, serieauditoriasonidoep1ep2, 2026-12-03, 1d
   Ep. 1 la carta de Panamá (ESC 6) y la cuenta de la colonia (ESC 9), notas 15 y 16 de Gerson al A6 :done, e1hep1revisions06s09, 2026-12-03, 1d
+  Ep. 1 música v2 montada por escena con las pistas de Suno :done, e1iep1musicav2, 2026-12-03, 1d
+  Ep. 1 seis piezas flojas de recursos v7 regeneradas :done, e1jep1expresionesregeneradas, 2026-12-03, 1d
+  Motor A7 sellos, texto y riel con memoria :done, e1kep1motora7sellostextoriel, 2026-12-03, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -544,6 +547,27 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ≈ 14:30–15:25 UTC · R ¿? · tokens ¿?
   - Nota: Sin render de video: cuadros sueltos en varias tandas (renderStill), más la imagen aplanada de la ventana de la cuenta. s06 pasa de 102,5 a 139,2 s de voz (+36,7) y s09 de 63,8 a 102,0 s (+38,2); el episodio, a 19:33,5 según la escaleta (con un respiro de 2 s en s09). Higgsfield: 6 créditos (3 hojas). ElevenLabs: unos 12 300 caracteres (9 candidatas; no se midió el saldo). La hora de inicio del agente es aproximada (primer archivo de la sesión). v6.1 (tarde): cola de s06 con el texto aprobado por Gerson (tercera pasada de cotejo con 3 correcciones mínimas), toma nueva de la cola que arranca a +0,2 st de «y perdió», s06 en 135,2 s y el episodio en 19:29; Túpac Amaru de pie (candidata E) en la ESC 7.
   - Evidencia: [005-la-plata-y-el-mercurio/revision_s06_s09_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/revision_s06_s09_2026-12-03.md) · [005-la-plata-y-el-mercurio/guion-v6.md](historia/videos/005-la-plata-y-el-mercurio/guion-v6.md) · [005-la-plata-y-el-mercurio/revision_manuscrito_v6.md](historia/videos/005-la-plata-y-el-mercurio/revision_manuscrito_v6.md) · [005-la-plata-y-el-mercurio/tomas_v6.md](historia/videos/005-la-plata-y-el-mercurio/tomas_v6.md) · [005-la-plata-y-el-mercurio/recursos_v8.md](historia/videos/005-la-plata-y-el-mercurio/recursos_v8.md) · [005-la-plata-y-el-mercurio/cuadros_a7_s06_s09.jpg](historia/videos/005-la-plata-y-el-mercurio/cuadros_a7_s06_s09.jpg) · [005-la-plata-y-el-mercurio/cuadros_a7b_s06_s07.jpg](historia/videos/005-la-plata-y-el-mercurio/cuadros_a7b_s06_s07.jpg)
+- [x] **Ep. 1: música v2 montada por escena con las pistas de Suno** `e1i-ep1-musica-v2` — ✅ hecho
+  - Entregable: Música por escena con entradas y salidas, ducking por frase calculado sobre la voz, silencio de «y perdió» limpio y tema anclado al negro final; mezcla de audio y tres extractos para revisar.
+  - Depende de: `e1h-ep1-revision-s06-s09`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ≈ 33 min (agente Opus 5.5) · R ¿? · tokens ¿?
+  - Nota: Subidas de 8 dB o más: 98 → 45 (26 sin clasificar, falta oído). Tema del canal provisional. La música queda 21–23 dB bajo la voz: falta declarar la excepción de ducking. Licencia de Suno [VERIFICAR]. Sin render de video.
+  - Evidencia: [005-la-plata-y-el-mercurio/musica_v2_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/musica_v2_2026-12-03.md) · [005-la-plata-y-el-mercurio/musica_v2.json](historia/videos/005-la-plata-y-el-mercurio/musica_v2.json) · [scripts/mezcla_audio.py](historia/scripts/mezcla_audio.py)
+- [x] **Ep. 1: seis piezas flojas de recursos v7 regeneradas** `e1j-ep1-expresiones-regeneradas` — ✅ hecho
+  - Entregable: Viejo minero, corregidor, Escobedo retirado, Felipe IV 02, Castelldosrius 04 y 05 y el comprador de 1633, recortadas, en R2 y documentadas.
+  - Depende de: `e1h-ep1-revision-s06-s09`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ≈ 26 min (agente Opus 5.5) · R ¿? · tokens ¿?
+  - Nota: 7 generaciones. Siguen sin integrar en las escenas (tanda 2 del motor).
+  - Evidencia: [005-la-plata-y-el-mercurio/recursos_v7.md](historia/videos/005-la-plata-y-el-mercurio/recursos_v7.md) · [005-la-plata-y-el-mercurio/recortar_v7.py](historia/videos/005-la-plata-y-el-mercurio/recortar_v7.py) · [005-la-plata-y-el-mercurio/medidas_v7.json](historia/videos/005-la-plata-y-el-mercurio/medidas_v7.json)
+- [x] **Motor A7: sellos, texto y riel con memoria** `e1k-ep1-motor-a7-sellos-texto-riel` — ✅ hecho
+  - Entregable: Sellos con parche de papel y cuatro clases por forma (rojo solo para IMPUNE); cifras alineadas, letra chica mayor y más oscura, entrada por tipo de dato y un énfasis por cartel; el riel muestra las dos fechas anteriores y los años entre ellas. Dirección §24.
+  - Depende de: `e1h-ep1-revision-s06-s09`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ≈ 44 min (agente Opus 5.5) · R ¿? · tokens ¿?
+  - Nota: Solo cuadros sueltos (renderStill). Familias por nivel: solo muestra tras la bandera --familias, a la espera de Gerson. Abierto: letra chica ocre en ventana a 4,46:1; la entrada de REPARTO no se ve; el Ep. 2 necesita quitar el tono de sus sellos al regenerarse.
+  - Evidencia: [005-la-plata-y-el-mercurio/revision_A7_motor_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/revision_A7_motor_2026-12-03.md) · [videos/DIRECCION_EXPEDIENTE.md](historia/videos/DIRECCION_EXPEDIENTE.md)
 
 ### Episodio 0·3 · La deuda defraudada
 

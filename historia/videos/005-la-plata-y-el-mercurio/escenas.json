@@ -871,7 +871,7 @@
       "dura": 1.3,
       "x": 11798,
       "y": 545,
-      "escala": 0.825,
+      "escala": 0.824,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTAS, QUIROZ, LIBRO"
      },
@@ -879,7 +879,7 @@
       "en": 59.83,
       "dura": 0.9,
       "x": 12640,
-      "y": 1022,
+      "y": 1043,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "«para responder esa pregunta»: la pregunta, sola y en foco (nota 3)"
@@ -1378,7 +1378,8 @@
          "en": 53.88,
          "size": 34,
          "color": "#f3d58a",
-         "fuente": "imprenta"
+         "fuente": "imprenta",
+         "clase": "cifra"
         }
        ],
        "inicio": {
@@ -1426,7 +1427,7 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 910,
+      "y": 950,
       "ancho": 350,
       "en": 58.74,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
@@ -1434,7 +1435,7 @@
       "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA · P. 59",
       "tam": 28,
       "rot": -1,
-      "alto": 219,
+      "alto": 306,
       "atenua": [
        [
         70.95,
@@ -1455,7 +1456,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 235
+      "alto": 274
      },
      {
       "id": "ULLOA",
@@ -1486,7 +1487,7 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 940,
+      "y": 960,
       "ancho": 340,
       "en": 65.58,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
@@ -1498,9 +1499,13 @@
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 226
+      "alto": 270
      }
     ],
+    "memoria": {
+     "marcas": [],
+     "cuentas": []
+    },
     "flechas": [
      {
       "de": [
@@ -2050,7 +2055,7 @@
        {
         "en": 66.38,
         "x": 11140.0,
-        "y": 1083.0,
+        "y": 1125.0,
         "pose": "camina",
         "alto": 240,
         "opacidad": 0
@@ -2059,20 +2064,20 @@
         "en": 66.42999999999999,
         "dura": 2.0,
         "x": 11470.0,
-        "y": 1083.0,
+        "y": 1125.0,
         "pose": "camina",
         "opacidad": 1
        },
        {
         "en": 68.47999999999999,
         "x": 11470.0,
-        "y": 1083.0,
+        "y": 1125.0,
         "pose": "sienta"
        },
        {
         "en": 69.15,
         "x": 11470.0,
-        "y": 1083.0,
+        "y": 1125.0,
         "pose": "sentado"
        }
       ],
@@ -3617,7 +3622,7 @@
       "en": 29.07,
       "dura": 1.25,
       "x": 10660,
-      "y": 1244.0,
+      "y": 1324.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «EL INFORME SECRETO · 1749», que cobra vida (transición 1)"
@@ -3625,22 +3630,20 @@
      {
       "en": 50.38,
       "dura": 1.3,
-      "x": 11405,
+      "x": 11000,
       "y": 790,
       "escala": 0.6,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_DISCURSO, COAUTORES, V_CUENTAS"
      },
      {
-      "en": 55.78,
-      "dura": 2.4,
-      "x": 8880,
-      "y": 353,
-      "escala": 1.168,
-      "peso": "solemne",
-      "motivo": "viaje por el riel de 1749 a 1729: el salto se recorre",
-      "viaje": -14,
-      "anticipa": 0.012
+      "en": 57.23,
+      "dura": 0.95,
+      "x": 9562,
+      "y": 815,
+      "escala": 1.185,
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: CORRUPTELA, V_QUITO"
      }
     ],
     "cursor": {
@@ -3689,10 +3692,10 @@
        "peso": "pesado"
       },
       {
-       "en": 55.78,
-       "dura": 2.4,
+       "en": 57.23,
+       "dura": 0.95,
        "ano": 1729,
-       "peso": "solemne"
+       "peso": "pesado"
       }
      ]
     },
@@ -3834,7 +3837,7 @@
         50.38
        ],
        [
-        55.78,
+        57.23,
         67.19
        ]
       ]
@@ -3861,7 +3864,7 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 910,
+      "y": 950,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
@@ -3869,7 +3872,7 @@
       "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA · P. 59",
       "tam": 28,
       "rot": -1,
-      "alto": 219,
+      "alto": 306,
       "atenua": [
        [
         -1,
@@ -3890,14 +3893,10 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 235,
+      "alto": 274,
       "atenua": [
        [
         0.4,
-        50.38
-       ],
-       [
-        55.78,
         67.19
        ]
       ]
@@ -3943,7 +3942,7 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 940,
+      "y": 960,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
@@ -3955,7 +3954,7 @@
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 226,
+      "alto": 270,
       "atenua": [
        [
         0.4,
@@ -4165,7 +4164,7 @@
           "INFORMAR AL REY SOBRE LOS LUGARES Y SU GENTE"
          ],
          "x": 1350,
-         "y": 900,
+         "y": 920,
          "w": 857,
          "en": 17.32,
          "size": 34,
@@ -4193,8 +4192,8 @@
       },
       "atenua": [
        [
-        55.78,
-        67.19
+        50.38,
+        57.23
        ]
       ]
      },
@@ -4211,7 +4210,7 @@
       "rot": -2,
       "atenua": [
        [
-        50.38,
+        57.23,
         67.19
        ]
       ]
@@ -4230,7 +4229,7 @@
       ],
       "atenua": [
        [
-        55.78,
+        50.38,
         67.19
        ]
       ]
@@ -4239,7 +4238,7 @@
       "id": "V_DISCURSO",
       "tipo": "ventana",
       "x": 10660,
-      "y": 1260,
+      "y": 1340,
       "ancho": 640,
       "en": 28.57,
       "pie": "EL INFORME SECRETO · 1749",
@@ -4346,7 +4345,8 @@
          "size": 46,
          "color": "papel",
          "fuente": "libro",
-         "subraya": 36.68
+         "subraya": 36.68,
+         "clase": "cita"
         },
         {
          "tipo": "texto",
@@ -4355,9 +4355,10 @@
          "y": 560,
          "w": 800,
          "en": 34.68,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
-         "fuente": "mono"
+         "fuente": "mono",
+         "clase": "fuente"
         },
         {
          "tipo": "imagen",
@@ -4412,7 +4413,7 @@
       },
       "atenua": [
        [
-        55.78,
+        57.23,
         67.19
        ]
       ]
@@ -4443,9 +4444,32 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1.5,
-      "alto": 153
+      "alto": 209
      }
     ],
+    "memoria": {
+     "marcas": [
+      {
+       "ano": 1758,
+       "texto": "1758",
+       "en": 5.59
+      },
+      {
+       "ano": 1735,
+       "texto": "1735",
+       "en": 26.7
+      }
+     ],
+     "cuentas": [
+      {
+       "de": 1735,
+       "a": 1758,
+       "texto": "23 AÑOS",
+       "en": 8.01,
+       "sale": 26.7
+      }
+     ]
+    },
     "flechas": [
      {
       "de": [
@@ -5005,16 +5029,6 @@
       "en": 26.95,
       "nombre": "hoja",
       "volumen": 0.25
-     },
-     {
-      "en": 56.31,
-      "nombre": "tic",
-      "volumen": 0.35
-     },
-     {
-      "en": 57.7,
-      "nombre": "tic",
-      "volumen": 0.35
      },
      {
       "en": 57.83,
@@ -5871,9 +5885,9 @@
      ]
     },
     "inicio": {
-     "x": 8880,
-     "y": 353,
-     "escala": 1.168
+     "x": 9562,
+     "y": 815,
+     "escala": 1.185
     },
     "tomas": [
      {
@@ -6175,7 +6189,7 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 910,
+      "y": 950,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
@@ -6183,7 +6197,7 @@
       "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA · P. 59",
       "tam": 28,
       "rot": -1,
-      "alto": 219,
+      "alto": 306,
       "atenua": [
        [
         -1,
@@ -6204,7 +6218,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 235,
+      "alto": 274,
       "atenua": [
        [
         -1,
@@ -6253,7 +6267,7 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 940,
+      "y": 960,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
@@ -6265,7 +6279,7 @@
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 226,
+      "alto": 270,
       "atenua": [
        [
         -1,
@@ -6300,7 +6314,7 @@
       },
       "atenua": [
        [
-        -1,
+        34.76,
         77.41
        ]
       ]
@@ -6346,7 +6360,7 @@
       "id": "V_DISCURSO",
       "tipo": "ventana",
       "x": 10660,
-      "y": 1260,
+      "y": 1340,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -6406,7 +6420,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1.5,
-      "alto": 153,
+      "alto": 209,
       "atenua": [
        [
         34.76,
@@ -6853,6 +6867,39 @@
       "rot": 3
      }
     ],
+    "memoria": {
+     "marcas": [
+      {
+       "ano": 1758,
+       "texto": "1758",
+       "en": -1,
+       "sale": 8.48
+      },
+      {
+       "ano": 1735,
+       "texto": "1735",
+       "en": -1,
+       "sale": 49.29
+      },
+      {
+       "ano": 1749,
+       "texto": "1749",
+       "en": 8.48,
+       "sale": 54.34
+      },
+      {
+       "ano": 1633,
+       "texto": "1633",
+       "en": 49.29
+      },
+      {
+       "ano": 1660,
+       "texto": "1660",
+       "en": 54.34
+      }
+     ],
+     "cuentas": []
+    },
     "flechas": [
      {
       "de": [
@@ -8497,8 +8544,8 @@
       "en": 25.09,
       "dura": 0.65,
       "x": 5888,
-      "y": 831,
-      "escala": 1.147,
+      "y": 843,
+      "escala": 1.11,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CONTRABANDO, CASTELL, SOCIOS"
      },
@@ -8506,8 +8553,8 @@
       "en": 25.74,
       "dura": 1.0,
       "x": 6420,
-      "y": 615,
-      "escala": 0.745,
+      "y": 628,
+      "escala": 0.732,
       "peso": "pesado",
       "motivo": "«metían mercancía de contrabando»: la mercancía entra pieza por pieza bajo los socios (nota 14)"
      },
@@ -8533,7 +8580,7 @@
       "en": 44.71,
       "dura": 1.25,
       "x": 8590,
-      "y": 964.0,
+      "y": 1004.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «MADRID · EL CONSEJO DE INDIAS», que cobra vida (transición 1)"
@@ -8541,11 +8588,11 @@
      {
       "en": 56.56,
       "dura": 1.0,
-      "x": 6293,
-      "y": 937,
-      "escala": 0.875,
+      "x": 5970,
+      "y": 405,
+      "escala": 1.048,
       "peso": "pesado",
-      "motivo": "«fue separado del cargo»: vuelve a él; cae el sello"
+      "motivo": "«fue separado del cargo»: vuelve a él; cae el sello (más cerca: la letra del sello mide 28 px, §24.1)"
      }
     ],
     "cursor": {
@@ -8810,7 +8857,7 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 910,
+      "y": 950,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
@@ -8818,7 +8865,7 @@
       "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA · P. 59",
       "tam": 28,
       "rot": -1,
-      "alto": 219,
+      "alto": 306,
       "atenua": [
        [
         -1,
@@ -8839,7 +8886,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 235,
+      "alto": 274,
       "atenua": [
        [
         -1,
@@ -8888,7 +8935,7 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 940,
+      "y": 960,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
@@ -8900,7 +8947,7 @@
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 226,
+      "alto": 270,
       "atenua": [
        [
         -1,
@@ -8981,7 +9028,7 @@
       "id": "V_DISCURSO",
       "tipo": "ventana",
       "x": 10660,
-      "y": 1260,
+      "y": 1340,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -9041,7 +9088,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1.5,
-      "alto": 153,
+      "alto": 209,
       "atenua": [
        [
         -1,
@@ -9357,7 +9404,7 @@
          },
          "apaga": [
           {
-           "en": 17.36,
+           "en": 17.21,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -9391,13 +9438,15 @@
          "texto": "1702 · EL CARGO, EN RECOMPENSA",
          "x": 1330,
          "y": 560,
-         "w": 647,
+         "w": 654,
          "en": 11.04,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
-         "respaldoAlfa": 0.86
+         "clase": "fecha",
+         "respaldoAlfa": 0.86,
+         "desde": "izq"
         },
         {
          "tipo": "texto",
@@ -9410,6 +9459,8 @@
          "color": "#f3a08c",
          "fuente": "imprenta",
          "respaldo": true,
+         "enfasis": "ENDEUDADO",
+         "clase": "cita",
          "respaldoAlfa": 0.86
         },
         {
@@ -9440,12 +9491,13 @@
          "texto": "Q, P. 94",
          "x": 1330,
          "y": 902,
-         "w": 178,
-         "en": 17.36,
-         "size": 24,
+         "w": 189,
+         "en": 17.21,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         }
        ],
@@ -9468,7 +9520,7 @@
       "atenua": [
        [
         25.09,
-        87.39
+        56.56
        ]
       ]
      },
@@ -9516,9 +9568,10 @@
       },
       "sello": {
        "texto": "SEPARADO DEL CARGO",
-       "tono": "gris",
+       "clase": "estado",
        "en": 57.26
-      }
+      },
+      "selloAncho": 1.1
      },
      {
       "id": "SOCIOS",
@@ -9533,13 +9586,19 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 163
+      "alto": 176,
+      "atenua": [
+       [
+        56.56,
+        87.39
+       ]
+      ]
      },
      {
       "id": "CONTRABANDO",
       "tipo": "tira",
       "x": 6040,
-      "y": 1180,
+      "y": 1200,
       "ancho": 600,
       "en": 25.84,
       "texto": [
@@ -9560,7 +9619,7 @@
       "id": "C_TELAS",
       "tipo": "recorte",
       "x": 5770,
-      "y": 1045,
+      "y": 1065,
       "ancho": 170,
       "en": 26.09,
       "src": "compartido/imagenes/expediente/recortes/contrabando-telas.png",
@@ -9582,7 +9641,7 @@
       "id": "C_LOZA",
       "tipo": "recorte",
       "x": 5955,
-      "y": 1037,
+      "y": 1057,
       "ancho": 170,
       "en": 26.31,
       "src": "compartido/imagenes/expediente/recortes/contrabando-loza.png",
@@ -9604,7 +9663,7 @@
       "id": "C_BOTELLAS",
       "tipo": "recorte",
       "x": 6140,
-      "y": 1045,
+      "y": 1065,
       "ancho": 160,
       "en": 26.53,
       "src": "compartido/imagenes/expediente/recortes/contrabando-botellas.png",
@@ -9626,7 +9685,7 @@
       "id": "C_BARRILES",
       "tipo": "recorte",
       "x": 6325,
-      "y": 1037,
+      "y": 1057,
       "ancho": 160,
       "en": 26.75,
       "src": "compartido/imagenes/expediente/recortes/contrabando-barriles.png",
@@ -9927,25 +9986,27 @@
          "texto": "3 BARCOS FRANCESES · PISCO",
          "x": 780,
          "y": 185,
-         "w": 738,
+         "w": 743,
          "en": 28.21,
          "size": 46,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
          "tipo": "texto",
          "texto": "Q, P. 94 · LOS BARCOS VAN SIN BANDERA",
-         "x": 600,
+         "x": 580,
          "y": 287,
-         "w": 646,
+         "w": 696,
          "en": 28.71,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -9953,12 +10014,13 @@
          "texto": "UNOS 3 MILLONES DE PESOS EN MERCANCÍA",
          "x": 1330,
          "y": 880,
-         "w": 845,
+         "w": 848,
          "en": 34.26,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -9966,12 +10028,14 @@
          "texto": "25 %: LA CUARTA PARTE, PARA EL VIRREY",
          "x": 1330,
          "y": 985,
-         "w": 766,
+         "w": 772,
          "en": 36.48,
          "size": 34,
          "color": "#f3d58a",
          "fuente": "imprenta",
          "respaldo": true,
+         "enfasis": "25 %",
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         }
        ],
@@ -10009,13 +10073,19 @@
       "pie": "ESPINOSA",
       "bando": "denuncio",
       "segun": "FACCIÓN RIVAL",
-      "rot": 2
+      "rot": 2,
+      "atenua": [
+       [
+        56.56,
+        87.39
+       ]
+      ]
      },
      {
       "id": "V_MADRID",
       "tipo": "ventana",
       "x": 8590,
-      "y": 980,
+      "y": 1020,
       "ancho": 640,
       "en": 44.21,
       "pie": "MADRID · EL CONSEJO DE INDIAS",
@@ -10093,12 +10163,13 @@
          "texto": "CERCA DE 100 MILLONES DE PESOS EN 10 AÑOS",
          "x": 1260,
          "y": 215,
-         "w": 1013,
+         "w": 1036,
          "en": 49.2,
          "size": 46,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -10106,12 +10177,13 @@
          "texto": "SEGÚN EL FISCAL DEL CONSEJO, 1710 · Q, P. 95",
          "x": 1260,
          "y": 340,
-         "w": 759,
+         "w": 819,
          "en": 49.8,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -10159,6 +10231,27 @@
       "pieTam": 17
      }
     ],
+    "memoria": {
+     "marcas": [
+      {
+       "ano": 1633,
+       "texto": "1633",
+       "en": -1,
+       "sale": 2.73
+      },
+      {
+       "ano": 1660,
+       "texto": "1660",
+       "en": -1
+      },
+      {
+       "ano": 1812,
+       "texto": "1812",
+       "en": 2.73
+      }
+     ],
+     "cuentas": []
+    },
     "flechas": [
      {
       "de": [
@@ -10300,7 +10393,7 @@
       "cps": 28,
       "sello": {
        "texto": "SEPARADO DEL CARGO",
-       "tono": "gris",
+       "clase": "estado",
        "en": 70.4
       }
      }
@@ -11323,17 +11416,17 @@
      ]
     },
     "inicio": {
-     "x": 6293,
-     "y": 937,
-     "escala": 0.875
+     "x": 5970,
+     "y": 405,
+     "escala": 1.048
     },
     "tomas": [
      {
       "en": 0.05,
       "dura": 2.4,
       "x": 600,
-      "y": 334,
-      "escala": 1.217,
+      "y": 345,
+      "escala": 1.186,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1707 a 1575: el salto se recorre",
       "viaje": -14,
@@ -11396,9 +11489,9 @@
      {
       "en": 55.36,
       "dura": 1.3,
-      "x": 2190,
-      "y": 753,
-      "escala": 1.123,
+      "x": 2295,
+      "y": 764,
+      "escala": 0.618,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MINA, APONTE, GUAMAN"
      },
@@ -11425,9 +11518,9 @@
      {
       "en": 82.5,
       "dura": 1.3,
-      "x": 630,
-      "y": 790,
-      "escala": 0.6,
+      "x": 280,
+      "y": 703,
+      "escala": 0.664,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_JUICIO, JUECES, CICLO"
      }
@@ -11725,7 +11818,7 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 910,
+      "y": 950,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
@@ -11733,7 +11826,7 @@
       "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA · P. 59",
       "tam": 28,
       "rot": -1,
-      "alto": 219,
+      "alto": 306,
       "atenua": [
        [
         0.05,
@@ -11754,7 +11847,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 235,
+      "alto": 274,
       "atenua": [
        [
         0.05,
@@ -11803,7 +11896,7 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 940,
+      "y": 960,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
@@ -11815,7 +11908,7 @@
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 226,
+      "alto": 270,
       "atenua": [
        [
         0.05,
@@ -11896,7 +11989,7 @@
       "id": "V_DISCURSO",
       "tipo": "ventana",
       "x": 10660,
-      "y": 1260,
+      "y": 1340,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -11956,7 +12049,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1.5,
-      "alto": 153,
+      "alto": 209,
       "atenua": [
        [
         0.05,
@@ -11992,6 +12085,10 @@
       "atenua": [
        [
         0.05,
+        55.36
+       ],
+       [
+        82.5,
         95.53
        ]
       ]
@@ -12197,9 +12294,10 @@
       },
       "sello": {
        "texto": "SEPARADO DEL CARGO",
-       "tono": "gris",
+       "clase": "estado",
        "en": -1
       },
+      "selloAncho": 1.1,
       "atenua": [
        [
         0.05,
@@ -12220,7 +12318,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 163,
+      "alto": 176,
       "atenua": [
        [
         0.05,
@@ -12232,7 +12330,7 @@
       "id": "CONTRABANDO",
       "tipo": "tira",
       "x": 6040,
-      "y": 1180,
+      "y": 1200,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -12253,7 +12351,7 @@
       "id": "C_TELAS",
       "tipo": "recorte",
       "x": 5770,
-      "y": 1045,
+      "y": 1065,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-telas.png",
@@ -12275,7 +12373,7 @@
       "id": "C_LOZA",
       "tipo": "recorte",
       "x": 5955,
-      "y": 1037,
+      "y": 1057,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-loza.png",
@@ -12297,7 +12395,7 @@
       "id": "C_BOTELLAS",
       "tipo": "recorte",
       "x": 6140,
-      "y": 1045,
+      "y": 1065,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-botellas.png",
@@ -12319,7 +12417,7 @@
       "id": "C_BARRILES",
       "tipo": "recorte",
       "x": 6325,
-      "y": 1037,
+      "y": 1057,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-barriles.png",
@@ -12413,7 +12511,7 @@
       "id": "V_MADRID",
       "tipo": "ventana",
       "x": 8590,
-      "y": 980,
+      "y": 1020,
       "ancho": 640,
       "en": -1,
       "pie": "MADRID · EL CONSEJO DE INDIAS",
@@ -12474,7 +12572,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
-      "alto": 163,
+      "alto": 207,
       "atenua": [
        [
         35.88,
@@ -12752,10 +12850,11 @@
          "y": 570,
          "w": 620,
          "en": 16.7,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         }
        ],
@@ -12774,13 +12873,7 @@
          "peso": "natural"
         }
        ]
-      },
-      "atenua": [
-       [
-        55.36,
-        95.53
-       ]
-      ]
+      }
      },
      {
       "id": "CACIQUE",
@@ -12984,6 +13077,7 @@
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
+         "clase": "concepto",
          "respaldoAlfa": 0.86
         },
         {
@@ -13018,12 +13112,14 @@
          "texto": "«A PRECIOS EXORBITANTES» · Q, P. 68",
          "x": 1250,
          "y": 990,
-         "w": 691,
+         "w": 702,
          "en": 29.7,
          "size": 34,
          "color": "#f3d58a",
          "fuente": "imprenta",
          "respaldo": true,
+         "enfasis": "EXORBITANTES",
+         "clase": "cita",
          "respaldoAlfa": 0.86
         },
         {
@@ -13059,7 +13155,7 @@
       "atenua": [
        [
         55.36,
-        82.5
+        95.53
        ]
       ]
      },
@@ -13156,13 +13252,15 @@
          ],
          "x": 1420,
          "y": 300,
-         "w": 790,
+         "w": 799,
          "en": 52.17,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
-         "respaldoAlfa": 0.86
+         "clase": "fecha",
+         "respaldoAlfa": 0.86,
+         "desde": "izq"
         },
         {
          "tipo": "caida",
@@ -13214,7 +13312,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 2550,
+      "x": 1810,
       "y": 590,
       "ancho": 185,
       "en": 56.71,
@@ -13232,7 +13330,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1750,
+      "x": 1470,
       "y": 530,
       "ancho": 400,
       "en": 57.72,
@@ -13245,7 +13343,13 @@
       "tam": 28,
       "bando": "denuncio",
       "rot": -1.5,
-      "alto": 249
+      "alto": 261,
+      "atenua": [
+       [
+        82.5,
+        95.53
+       ]
+      ]
      },
      {
       "id": "V_JUICIO",
@@ -13302,12 +13406,13 @@
          "texto": "Q, P. 68",
          "x": 960,
          "y": 287,
-         "w": 178,
+         "w": 189,
          "en": 72.82,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -13360,6 +13465,7 @@
          "color": "#f3a08c",
          "fuente": "imprenta",
          "respaldo": true,
+         "enfasis": "SOBORNO",
          "respaldoAlfa": 0.86
         }
        ],
@@ -13427,6 +13533,33 @@
       "filete": "#b3261e"
      }
     ],
+    "memoria": {
+     "marcas": [
+      {
+       "ano": 1660,
+       "texto": "1660",
+       "en": -1,
+       "sale": 39.73
+      },
+      {
+       "ano": 1812,
+       "texto": "1812",
+       "en": -1,
+       "sale": 56.31
+      },
+      {
+       "ano": 1707,
+       "texto": "1707",
+       "en": 39.73
+      },
+      {
+       "ano": 1560,
+       "texto": "1560",
+       "en": 56.31
+      }
+     ],
+     "cuentas": []
+    },
     "flechas": [
      {
       "de": [
@@ -13512,8 +13645,8 @@
        890
       ],
       "a": [
-       457,
-       736
+       427,
+       758
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -13556,7 +13689,7 @@
       ],
       "a": [
        600,
-       556
+       534
       ],
       "en": 39.28
      }
@@ -14533,9 +14666,9 @@
      ]
     },
     "inicio": {
-     "x": 630,
-     "y": 790,
-     "escala": 0.6
+     "x": 280,
+     "y": 703,
+     "escala": 0.664
     },
     "tomas": [
      {
@@ -14634,7 +14767,7 @@
       "en": 85.09,
       "dura": 0.95,
       "x": 13502,
-      "y": 2159,
+      "y": 2152,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PARTICULARES, MINEROS"
@@ -14670,7 +14803,7 @@
       "en": 110.04,
       "dura": 1.3,
       "x": 14107,
-      "y": 2306,
+      "y": 2300,
       "escala": 0.899,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA, COMERCIANTES, CASILLAS"
@@ -15029,7 +15162,7 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 910,
+      "y": 950,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
@@ -15037,7 +15170,7 @@
       "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA · P. 59",
       "tam": 28,
       "rot": -1,
-      "alto": 219,
+      "alto": 306,
       "atenua": [
        [
         -1,
@@ -15058,7 +15191,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 235,
+      "alto": 274,
       "atenua": [
        [
         -1,
@@ -15107,7 +15240,7 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 940,
+      "y": 960,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
@@ -15119,7 +15252,7 @@
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 226,
+      "alto": 270,
       "atenua": [
        [
         -1,
@@ -15200,7 +15333,7 @@
       "id": "V_DISCURSO",
       "tipo": "ventana",
       "x": 10660,
-      "y": 1260,
+      "y": 1340,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -15260,7 +15393,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1.5,
-      "alto": 153,
+      "alto": 209,
       "atenua": [
        [
         -1,
@@ -15497,9 +15630,10 @@
       },
       "sello": {
        "texto": "SEPARADO DEL CARGO",
-       "tono": "gris",
+       "clase": "estado",
        "en": -1
       },
+      "selloAncho": 1.1,
       "atenua": [
        [
         -1,
@@ -15520,7 +15654,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 163,
+      "alto": 176,
       "atenua": [
        [
         -1,
@@ -15532,7 +15666,7 @@
       "id": "CONTRABANDO",
       "tipo": "tira",
       "x": 6040,
-      "y": 1180,
+      "y": 1200,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -15553,7 +15687,7 @@
       "id": "C_TELAS",
       "tipo": "recorte",
       "x": 5770,
-      "y": 1045,
+      "y": 1065,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-telas.png",
@@ -15575,7 +15709,7 @@
       "id": "C_LOZA",
       "tipo": "recorte",
       "x": 5955,
-      "y": 1037,
+      "y": 1057,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-loza.png",
@@ -15597,7 +15731,7 @@
       "id": "C_BOTELLAS",
       "tipo": "recorte",
       "x": 6140,
-      "y": 1045,
+      "y": 1065,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-botellas.png",
@@ -15619,7 +15753,7 @@
       "id": "C_BARRILES",
       "tipo": "recorte",
       "x": 6325,
-      "y": 1037,
+      "y": 1057,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-barriles.png",
@@ -15713,7 +15847,7 @@
       "id": "V_MADRID",
       "tipo": "ventana",
       "x": 8590,
-      "y": 980,
+      "y": 1020,
       "ancho": 640,
       "en": -1,
       "pie": "MADRID · EL CONSEJO DE INDIAS",
@@ -15774,7 +15908,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
-      "alto": 163,
+      "alto": 207,
       "atenua": [
        [
         0.0,
@@ -15809,7 +15943,7 @@
       },
       "atenua": [
        [
-        -1,
+        21.3,
         148.39
        ]
       ]
@@ -15879,7 +16013,7 @@
       },
       "atenua": [
        [
-        21.3,
+        -1,
         148.39
        ]
       ]
@@ -15919,7 +16053,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 2550,
+      "x": 1810,
       "y": 590,
       "ancho": 185,
       "en": -1,
@@ -15937,7 +16071,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1750,
+      "x": 1470,
       "y": 530,
       "ancho": 400,
       "en": -1,
@@ -15950,10 +16084,10 @@
       "tam": 28,
       "bando": "denuncio",
       "rot": -1.5,
-      "alto": 249,
+      "alto": 261,
       "atenua": [
        [
-        21.3,
+        -1,
         148.39
        ]
       ]
@@ -16195,13 +16329,14 @@
          "texto": "Q, P. 59; P. 84",
          "x": 960,
          "y": 1010,
-         "w": 291,
+         "w": 311,
          "en": 17.9,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
          "fija": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         }
        ],
@@ -16288,12 +16423,13 @@
          "texto": "1 · EL MINERAL SE MUELE",
          "x": 520,
          "y": 185,
-         "w": 507,
+         "w": 508,
          "en": 24.78,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -16320,12 +16456,13 @@
          "texto": "2 · SE MEZCLA CON MERCURIO",
          "x": 1400,
          "y": 185,
-         "w": 594,
+         "w": 596,
          "en": 25.96,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -16519,13 +16656,14 @@
          "texto": "3 · LA PASTA SE EXPRIME EN UN PAÑO",
          "x": 560,
          "y": 185,
-         "w": 710,
+         "w": 714,
          "en": 35.08,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
          "sale": 49.88,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -16544,13 +16682,14 @@
          "texto": "4 · SE CALIENTA BAJO UNA CAMPANA",
          "x": 1400,
          "y": 185,
-         "w": 694,
+         "w": 696,
          "en": 36.56,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
          "sale": 49.88,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -16591,6 +16730,7 @@
          "fuente": "imprenta",
          "respaldo": true,
          "sale": 49.88,
+         "enfasis": "RECUPERA",
          "respaldoAlfa": 0.86
         },
         {
@@ -16657,6 +16797,7 @@
          "color": "#f3a08c",
          "fuente": "imprenta",
          "respaldo": true,
+         "enfasis": "NO",
          "respaldoAlfa": 0.86
         }
        ],
@@ -16761,6 +16902,8 @@
          "fuente": "imprenta",
          "respaldo": true,
          "sale": 72.1,
+         "enfasis": "QUINTO REAL",
+         "clase": "concepto",
          "respaldoAlfa": 0.86
         },
         {
@@ -16931,14 +17074,15 @@
          "tipo": "texto",
          "texto": "EN EL PERÚ, DESDE 1736: LA DÉCIMA",
          "x": 1230,
-         "y": 660,
-         "w": 660,
+         "y": 680,
+         "w": 537,
          "en": 67.68,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
          "sale": 72.1,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -16952,6 +17096,8 @@
          "color": "#f3d58a",
          "fuente": "imprenta",
          "respaldo": true,
+         "enfasis": "QUINTAR",
+         "clase": "concepto",
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -17022,6 +17168,7 @@
          "color": "#f3a08c",
          "fuente": "imprenta",
          "respaldo": true,
+         "enfasis": "PROHIBIDO",
          "tacha": 77.86,
          "respaldoAlfa": 0.86
         },
@@ -17030,12 +17177,13 @@
          "texto": "Q, P. 92; P. 129, N. 2",
          "x": 1040,
          "y": 490,
-         "w": 404,
+         "w": 420,
          "en": 77.16,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         }
        ],
@@ -17076,7 +17224,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": -1,
-      "alto": 222,
+      "alto": 235,
       "atenua": [
        [
         99.79,
@@ -17228,6 +17376,7 @@
          "color": "#f3a08c",
          "fuente": "imprenta",
          "respaldo": true,
+         "enfasis": "SIN QUINTO",
          "respaldoAlfa": 0.86
         },
         {
@@ -17235,12 +17384,13 @@
          "texto": "SEGÚN QUIROZ · P. 84; P. 92",
          "x": 780,
          "y": 878,
-         "w": 485,
+         "w": 520,
          "en": 94.48,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         }
        ],
@@ -17416,12 +17566,13 @@
          "texto": "«EL MEDIO PREFERIDO» · Q, P. 92",
          "x": 960,
          "y": 267,
-         "w": 549,
+         "w": 591,
          "en": 100.84,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "cita",
          "respaldoAlfa": 0.86
         },
         {
@@ -17429,12 +17580,13 @@
          "texto": "NI LA LANCHA NI EL BARCO LLEVAN BANDERA: EL LIBRO NO DICE DE QUÉ PAÍS ERAN",
          "x": 960,
          "y": 1000,
-         "w": 1244,
+         "w": 1344,
          "en": 103.06,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         }
        ],
@@ -17474,7 +17626,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 196,
+      "alto": 208,
       "atenua": [
        [
         133.68,
@@ -17532,7 +17684,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 161,
+      "alto": 204,
       "atenua": [
        [
         133.68,
@@ -17663,9 +17815,24 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 213
+      "alto": 226
      }
     ],
+    "memoria": {
+     "marcas": [
+      {
+       "ano": 1560,
+       "texto": "1560",
+       "en": -1
+      },
+      {
+       "ano": 1707,
+       "texto": "1707",
+       "en": -1
+      }
+     ],
+     "cuentas": []
+    },
     "flechas": [
      {
       "de": [
@@ -17751,8 +17918,8 @@
        890
       ],
       "a": [
-       457,
-       736
+       427,
+       758
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -17807,7 +17974,7 @@
       ],
       "a": [
        600,
-       556
+       534
       ],
       "en": -1
      }
@@ -20332,8 +20499,8 @@
       "en": 2.91,
       "dura": 0.95,
       "x": 14743,
-      "y": 806,
-      "escala": 1.3,
+      "y": 800,
+      "escala": 1.298,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ULLOA2, VEEDORES"
      },
@@ -20341,17 +20508,17 @@
       "en": 9.07,
       "dura": 0.95,
       "x": 14744,
-      "y": 806,
-      "escala": 1.3,
+      "y": 800,
+      "escala": 1.298,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PELIGRO, ULLOA2, VEEDORES"
      },
      {
       "en": 12.31,
       "dura": 0.95,
-      "x": 14782,
-      "y": 763,
-      "escala": 1.215,
+      "x": 14802,
+      "y": 766,
+      "escala": 1.206,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: AGUIRRE, VEEDORES, PELIGRO"
      },
@@ -20376,7 +20543,7 @@
      {
       "en": 32.57,
       "dura": 0.95,
-      "x": 15777,
+      "x": 15786,
       "y": 934,
       "escala": 0.882,
       "peso": "pesado",
@@ -20404,7 +20571,7 @@
       "en": 61.39,
       "dura": 0.95,
       "x": 16190,
-      "y": 1456,
+      "y": 1453,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PREMIO6"
@@ -20412,45 +20579,47 @@
      {
       "en": 72.91,
       "dura": 0.95,
-      "x": 14690,
-      "y": 807,
+      "x": 14230,
+      "y": 1444,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PURGATORIO"
      },
      {
-      "en": 77.41,
-      "dura": 0.95,
+      "en": 75.96,
+      "dura": 2.4,
       "x": 16900,
       "y": 305,
       "escala": 1.3,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: RELEVO"
+      "peso": "solemne",
+      "motivo": "viaje por el riel de 1760 a 1764: el salto se recorre",
+      "viaje": 14,
+      "anticipa": 0.012
      },
      {
       "en": 90.81,
       "dura": 1.2,
-      "x": 16104,
-      "y": 552,
-      "escala": 0.816,
+      "x": 15375,
+      "y": 790,
+      "escala": 0.6,
       "peso": "pesado",
       "motivo": "«Madrid ya había aceptado relevar a Ulloa»: la orden llega a Amat"
      },
      {
       "en": 95.25,
       "dura": 0.95,
-      "x": 16680,
-      "y": 1308,
+      "x": 16484,
+      "y": 1303,
       "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ORDEN_T"
+      "motivo": "va a lo que nombra la voz: ORDEN_T, PREMIO6"
      },
      {
       "en": 101.99,
       "dura": 0.95,
-      "x": 16571,
-      "y": 837,
-      "escala": 1.131,
+      "x": 16568,
+      "y": 838,
+      "escala": 1.127,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PANAMA, ORDEN_T, AMAT"
      },
@@ -20466,7 +20635,7 @@
      {
       "en": 111.51,
       "dura": 0.65,
-      "x": 16616,
+      "x": 16593,
       "y": 1280,
       "escala": 1.3,
       "peso": "pesado",
@@ -20475,45 +20644,45 @@
      {
       "en": 112.16,
       "dura": 1.1,
-      "x": 16763,
-      "y": 897,
-      "escala": 0.963,
+      "x": 16779,
+      "y": 901,
+      "escala": 0.953,
       "peso": "pesado",
       "motivo": "la lista: de quién son los delitos (de los que Amat dejó pasar)"
      },
      {
       "en": 113.75,
       "dura": 0.95,
-      "x": 16763,
-      "y": 897,
-      "escala": 0.963,
+      "x": 16779,
+      "y": 901,
+      "escala": 0.953,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: DELITOS, BERANGER, ORDEN_T"
      },
      {
       "en": 121.67,
       "dura": 1.2,
-      "x": 16420,
-      "y": 475,
-      "escala": 0.923,
+      "x": 16190,
+      "y": 751,
+      "escala": 0.627,
       "peso": "pesado",
       "motivo": "de Amat a Madrid: la copia y lo que pide"
      },
      {
       "en": 124.4,
       "dura": 0.95,
-      "x": 16434,
-      "y": 465,
-      "escala": 0.939,
+      "x": 16859,
+      "y": 839,
+      "escala": 0.844,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CITA74, CONSEJO, RECREA6B"
      },
      {
       "en": 131.26,
       "dura": 1.0,
-      "x": 16546,
-      "y": 957,
-      "escala": 0.84,
+      "x": 16601,
+      "y": 970,
+      "escala": 0.816,
       "peso": "pesado",
       "motivo": "Alasta, que seguía en el Perú: se presenta antes de la venganza"
      }
@@ -20582,10 +20751,10 @@
        "peso": "pesado"
       },
       {
-       "en": 77.41,
-       "dura": 0.95,
+       "en": 75.96,
+       "dura": 2.4,
        "ano": 1764,
-       "peso": "pesado"
+       "peso": "solemne"
       },
       {
        "en": 90.81,
@@ -20945,7 +21114,7 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 910,
+      "y": 950,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
@@ -20953,7 +21122,7 @@
       "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA · P. 59",
       "tam": 28,
       "rot": -1,
-      "alto": 219,
+      "alto": 306,
       "atenua": [
        [
         -1,
@@ -20974,7 +21143,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 235,
+      "alto": 274,
       "atenua": [
        [
         -1,
@@ -21023,7 +21192,7 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 940,
+      "y": 960,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
@@ -21035,7 +21204,7 @@
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 226,
+      "alto": 270,
       "atenua": [
        [
         -1,
@@ -21116,7 +21285,7 @@
       "id": "V_DISCURSO",
       "tipo": "ventana",
       "x": 10660,
-      "y": 1260,
+      "y": 1340,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -21176,7 +21345,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1.5,
-      "alto": 153,
+      "alto": 209,
       "atenua": [
        [
         -1,
@@ -21413,9 +21582,10 @@
       },
       "sello": {
        "texto": "SEPARADO DEL CARGO",
-       "tono": "gris",
+       "clase": "estado",
        "en": -1
       },
+      "selloAncho": 1.1,
       "atenua": [
        [
         -1,
@@ -21436,7 +21606,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 163,
+      "alto": 176,
       "atenua": [
        [
         -1,
@@ -21448,7 +21618,7 @@
       "id": "CONTRABANDO",
       "tipo": "tira",
       "x": 6040,
-      "y": 1180,
+      "y": 1200,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -21469,7 +21639,7 @@
       "id": "C_TELAS",
       "tipo": "recorte",
       "x": 5770,
-      "y": 1045,
+      "y": 1065,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-telas.png",
@@ -21491,7 +21661,7 @@
       "id": "C_LOZA",
       "tipo": "recorte",
       "x": 5955,
-      "y": 1037,
+      "y": 1057,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-loza.png",
@@ -21513,7 +21683,7 @@
       "id": "C_BOTELLAS",
       "tipo": "recorte",
       "x": 6140,
-      "y": 1045,
+      "y": 1065,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-botellas.png",
@@ -21535,7 +21705,7 @@
       "id": "C_BARRILES",
       "tipo": "recorte",
       "x": 6325,
-      "y": 1037,
+      "y": 1057,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-barriles.png",
@@ -21629,7 +21799,7 @@
       "id": "V_MADRID",
       "tipo": "ventana",
       "x": 8590,
-      "y": 980,
+      "y": 1020,
       "ancho": 640,
       "en": -1,
       "pie": "MADRID · EL CONSEJO DE INDIAS",
@@ -21690,7 +21860,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
-      "alto": 163,
+      "alto": 207,
       "atenua": [
        [
         -1,
@@ -21835,7 +22005,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 2550,
+      "x": 1810,
       "y": 590,
       "ancho": 185,
       "en": -1,
@@ -21853,7 +22023,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1750,
+      "x": 1470,
       "y": 530,
       "ancho": 400,
       "en": -1,
@@ -21866,7 +22036,7 @@
       "tam": 28,
       "bando": "denuncio",
       "rot": -1.5,
-      "alto": 249,
+      "alto": 261,
       "atenua": [
        [
         -1,
@@ -22112,7 +22282,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": -1,
-      "alto": 222,
+      "alto": 235,
       "atenua": [
        [
         -1,
@@ -22216,7 +22386,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 196,
+      "alto": 208,
       "atenua": [
        [
         -1,
@@ -22274,7 +22444,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 161,
+      "alto": 204,
       "atenua": [
        [
         -1,
@@ -22332,7 +22502,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 213,
+      "alto": 226,
       "atenua": [
        [
         2.91,
@@ -22354,7 +22524,7 @@
       "pieTam": 18.1,
       "sello": {
        "texto": "ACUSADO",
-       "tono": "rojo",
+       "clase": "represalia",
        "en": 39.62
       },
       "atenua": [
@@ -22381,7 +22551,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": -1,
-      "alto": 249,
+      "alto": 261,
       "atenua": [
        [
         27.15,
@@ -22471,10 +22641,6 @@
        ],
        [
         111.51,
-        124.4
-       ],
-       [
-        131.26,
         165.1
        ]
       ]
@@ -22496,10 +22662,6 @@
        ],
        [
         61.39,
-        90.81
-       ],
-       [
-        95.25,
         165.1
        ]
       ]
@@ -22513,15 +22675,11 @@
       "en": 33.32,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
       "sub": "Q, P. 88",
-      "tam": 24,
+      "tam": 26,
       "filete": "#5e6b4e",
       "atenua": [
        [
         45.02,
-        90.81
-       ],
-       [
-        95.25,
         165.1
        ]
       ]
@@ -22593,7 +22751,7 @@
        "RECREACIÓN",
        "SEGÚN ULLOA"
       ],
-      "tam": 24,
+      "tam": 26,
       "z": 215,
       "sale": 51.63,
       "atenua": [
@@ -22618,7 +22776,7 @@
       "atenua": [
        [
         72.91,
-        101.99
+        90.81
        ],
        [
         106.28,
@@ -22633,7 +22791,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16480,
+      "x": 16520,
       "y": 1200,
       "ancho": 130,
       "en": 62.54,
@@ -22677,8 +22835,8 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14470,
-      "y": 1090,
+      "x": 14270,
+      "y": 1210,
       "ancho": 600,
       "en": 73.66,
       "texto": [
@@ -22690,7 +22848,7 @@
       "filete": "#3E5C9E",
       "atenua": [
        [
-        90.81,
+        95.25,
         165.1
        ]
       ]
@@ -22698,7 +22856,7 @@
      {
       "id": "RELEVO",
       "tipo": "tira",
-      "x": 16520,
+      "x": 16580,
       "y": 560,
       "ancho": 420,
       "en": 78.16,
@@ -22775,7 +22933,7 @@
       "tam": 28,
       "filete": "#3E5C9E",
       "rot": 1,
-      "alto": 167,
+      "alto": 180,
       "atenua": [
        [
         121.67,
@@ -22829,10 +22987,10 @@
        "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"
       ],
       "sub": "LA LISTA COMPLETA NO ESTÁ EN EL LIBRO · Q, P. 90",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
-        124.4,
+        131.26,
         165.1
        ]
       ]
@@ -22849,7 +23007,7 @@
       "rot": 2,
       "atenua": [
        [
-        124.4,
+        131.26,
         165.1
        ]
       ]
@@ -22858,7 +23016,7 @@
       "id": "CONSEJO",
       "tipo": "ficha",
       "x": 16970,
-      "y": 490,
+      "y": 470,
       "ancho": 420,
       "en": 122.42,
       "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
@@ -22866,7 +23024,7 @@
       "sub": "Q, N. 74",
       "tam": 28,
       "rot": -1,
-      "alto": 174
+      "alto": 186
      },
      {
       "id": "COPIA",
@@ -22882,7 +23040,7 @@
      {
       "id": "CITA74",
       "tipo": "tira",
-      "x": 16990,
+      "x": 16950,
       "y": 910,
       "ancho": 560,
       "en": 125.32,
@@ -22891,7 +23049,7 @@
        "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"
       ],
       "sub": "AMAT AL CONSEJO · Q, N. 74",
-      "tam": 24,
+      "tam": 26,
       "filete": "#7B2D18"
      },
      {
@@ -22912,7 +23070,7 @@
      {
       "id": "RECREA6B",
       "tipo": "tira",
-      "x": 16360,
+      "x": 16380,
       "y": 760,
       "ancho": 260,
       "en": 125.15,
@@ -22920,15 +23078,15 @@
        "RECREACIÓN",
        "SEGÚN LA COPIA"
       ],
-      "tam": 24,
+      "tam": 26,
       "z": 215,
       "sale": 128.0
      },
      {
       "id": "ALASTA",
       "tipo": "foto",
-      "x": 16510,
-      "y": 830,
+      "x": 16430,
+      "y": 810,
       "ancho": 200,
       "en": 131.36,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-libre.png",
@@ -22940,7 +23098,7 @@
       "id": "FIADOR",
       "tipo": "tira",
       "x": 16580,
-      "y": 1460,
+      "y": 1480,
       "ancho": 520,
       "en": 133.12,
       "texto": [
@@ -22948,13 +23106,13 @@
        "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES"
       ],
       "sub": "Q, P. 90",
-      "tam": 24
+      "tam": 26
      },
      {
       "id": "ALASTA_PRESO",
       "tipo": "foto",
-      "x": 16510,
-      "y": 830,
+      "x": 16430,
+      "y": 810,
       "ancho": 200,
       "en": 138.58,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-preso.png",
@@ -22962,11 +23120,44 @@
       "rot": -2,
       "sello": {
        "texto": "PRESO",
-       "tono": "gris",
+       "clase": "represalia",
        "en": 142.82
       }
      }
     ],
+    "memoria": {
+     "marcas": [
+      {
+       "ano": 1707,
+       "texto": "1707",
+       "en": -1,
+       "sale": 1.64
+      },
+      {
+       "ano": 1560,
+       "texto": "1560",
+       "en": -1,
+       "sale": 16.78
+      },
+      {
+       "ano": 1622,
+       "texto": "1622",
+       "en": 1.64,
+       "sale": 76.73
+      },
+      {
+       "ano": 1760,
+       "texto": "1760",
+       "en": 16.78
+      },
+      {
+       "ano": 1761,
+       "texto": "1761",
+       "en": 76.73
+      }
+     ],
+     "cuentas": []
+    },
     "flechas": [
      {
       "de": [
@@ -23052,8 +23243,8 @@
        890
       ],
       "a": [
-       457,
-       736
+       427,
+       758
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -23224,11 +23415,11 @@
      {
       "de": [
        16234,
-       654
+       650
       ],
       "a": [
        16736,
-       542
+       527
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -23244,11 +23435,11 @@
      {
       "de": [
        16234,
-       735
+       738
       ],
       "a": [
-       16386,
-       787
+       16306,
+       765
       ],
       "tipo": "castigo",
       "texto": "PRESO EN VENGANZA",
@@ -23260,9 +23451,9 @@
         150.78
        ]
       ],
-      "curva": -0.1,
+      "curva": -0.26,
       "pos": 0.68,
-      "aleja": 60
+      "aleja": 100
      }
     ],
     "hilos": [
@@ -23273,7 +23464,7 @@
       ],
       "a": [
        600,
-       556
+       534
       ],
       "en": -1
      }
@@ -23323,7 +23514,7 @@
       "cps": 28,
       "sello": {
        "texto": "ACUSADO",
-       "tono": "rojo",
+       "clase": "represalia",
        "en": 154.77
       }
      }
@@ -24357,34 +24548,34 @@
      ]
     },
     "inicio": {
-     "x": 16546,
-     "y": 957,
-     "escala": 0.84
+     "x": 16601,
+     "y": 970,
+     "escala": 0.816
     },
     "tomas": [
      {
       "en": 4.71,
       "dura": 0.95,
-      "x": 17654,
-      "y": 391,
-      "escala": 1.079,
+      "x": 17060,
+      "y": 623,
+      "escala": 0.737,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ARECHE, VISITADOR"
+      "motivo": "va a lo que nombra la voz: ARECHE, VISITADOR, PANAMA"
      },
      {
       "en": 10.69,
       "dura": 0.95,
-      "x": 17454,
-      "y": 638,
-      "escala": 1.135,
+      "x": 17060,
+      "y": 623,
+      "escala": 0.737,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: COPIA, ARECHE, VISITADOR"
      },
      {
       "en": 16.61,
       "dura": 0.95,
-      "x": 18074,
-      "y": 817,
+      "x": 18064,
+      "y": 777,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: RENTAS, COPIA"
@@ -24401,11 +24592,20 @@
      {
       "en": 41.94,
       "dura": 1.3,
-      "x": 18319,
-      "y": 1084,
-      "escala": 1.011,
+      "x": 17558,
+      "y": 1087,
+      "escala": 0.6,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUZCO, TRADICION, TUPAC"
+     },
+     {
+      "en": 47.48,
+      "dura": 1.0,
+      "x": 18460,
+      "y": 1429,
+      "escala": 1.1,
+      "peso": "pesado",
+      "motivo": "«fue apresado y ejecutado»: a su foto, para que el sello se lea (28 px, §24.1)"
      },
      {
       "en": 53.99,
@@ -24465,6 +24665,12 @@
       {
        "en": 41.94,
        "dura": 1.3,
+       "ano": 1780,
+       "peso": "pesado"
+      },
+      {
+       "en": 47.48,
+       "dura": 1.0,
        "ano": 1780,
        "peso": "pesado"
       },
@@ -24806,7 +25012,7 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 910,
+      "y": 950,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
@@ -24814,7 +25020,7 @@
       "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA · P. 59",
       "tam": 28,
       "rot": -1,
-      "alto": 219,
+      "alto": 306,
       "atenua": [
        [
         -1,
@@ -24835,7 +25041,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 235,
+      "alto": 274,
       "atenua": [
        [
         -1,
@@ -24884,7 +25090,7 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 940,
+      "y": 960,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
@@ -24896,7 +25102,7 @@
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 226,
+      "alto": 270,
       "atenua": [
        [
         -1,
@@ -24977,7 +25183,7 @@
       "id": "V_DISCURSO",
       "tipo": "ventana",
       "x": 10660,
-      "y": 1260,
+      "y": 1340,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -25037,7 +25243,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1.5,
-      "alto": 153,
+      "alto": 209,
       "atenua": [
        [
         -1,
@@ -25274,9 +25480,10 @@
       },
       "sello": {
        "texto": "SEPARADO DEL CARGO",
-       "tono": "gris",
+       "clase": "estado",
        "en": -1
       },
+      "selloAncho": 1.1,
       "atenua": [
        [
         -1,
@@ -25297,7 +25504,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 163,
+      "alto": 176,
       "atenua": [
        [
         -1,
@@ -25309,7 +25516,7 @@
       "id": "CONTRABANDO",
       "tipo": "tira",
       "x": 6040,
-      "y": 1180,
+      "y": 1200,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -25330,7 +25537,7 @@
       "id": "C_TELAS",
       "tipo": "recorte",
       "x": 5770,
-      "y": 1045,
+      "y": 1065,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-telas.png",
@@ -25352,7 +25559,7 @@
       "id": "C_LOZA",
       "tipo": "recorte",
       "x": 5955,
-      "y": 1037,
+      "y": 1057,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-loza.png",
@@ -25374,7 +25581,7 @@
       "id": "C_BOTELLAS",
       "tipo": "recorte",
       "x": 6140,
-      "y": 1045,
+      "y": 1065,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-botellas.png",
@@ -25396,7 +25603,7 @@
       "id": "C_BARRILES",
       "tipo": "recorte",
       "x": 6325,
-      "y": 1037,
+      "y": 1057,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-barriles.png",
@@ -25490,7 +25697,7 @@
       "id": "V_MADRID",
       "tipo": "ventana",
       "x": 8590,
-      "y": 980,
+      "y": 1020,
       "ancho": 640,
       "en": -1,
       "pie": "MADRID · EL CONSEJO DE INDIAS",
@@ -25551,7 +25758,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
-      "alto": 163,
+      "alto": 207,
       "atenua": [
        [
         -1,
@@ -25696,7 +25903,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 2550,
+      "x": 1810,
       "y": 590,
       "ancho": 185,
       "en": -1,
@@ -25714,7 +25921,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1750,
+      "x": 1470,
       "y": 530,
       "ancho": 400,
       "en": -1,
@@ -25727,7 +25934,7 @@
       "tam": 28,
       "bando": "denuncio",
       "rot": -1.5,
-      "alto": 249,
+      "alto": 261,
       "atenua": [
        [
         -1,
@@ -25973,7 +26180,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": -1,
-      "alto": 222,
+      "alto": 235,
       "atenua": [
        [
         -1,
@@ -26077,7 +26284,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 196,
+      "alto": 208,
       "atenua": [
        [
         -1,
@@ -26135,7 +26342,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 161,
+      "alto": 204,
       "atenua": [
        [
         -1,
@@ -26193,7 +26400,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 213,
+      "alto": 226,
       "atenua": [
        [
         -1,
@@ -26215,7 +26422,7 @@
       "pieTam": 18.1,
       "sello": {
        "texto": "ACUSADO",
-       "tono": "rojo",
+       "clase": "represalia",
        "en": -1
       },
       "atenua": [
@@ -26242,7 +26449,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": -1,
-      "alto": 249,
+      "alto": 261,
       "atenua": [
        [
         -1,
@@ -26315,7 +26522,7 @@
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
       "sub": "Q, P. 88",
-      "tam": 24,
+      "tam": 26,
       "filete": "#5e6b4e",
       "atenua": [
        [
@@ -26364,7 +26571,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16480,
+      "x": 16520,
       "y": 1200,
       "ancho": 130,
       "en": -1,
@@ -26381,8 +26588,8 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14470,
-      "y": 1090,
+      "x": 14270,
+      "y": 1210,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -26449,7 +26656,7 @@
       "tam": 28,
       "filete": "#3E5C9E",
       "rot": 1,
-      "alto": 167,
+      "alto": 180,
       "atenua": [
        [
         -1,
@@ -26470,10 +26677,6 @@
       "atenua": [
        [
         -1,
-        4.71
-       ],
-       [
-        16.61,
         89.35
        ]
       ]
@@ -26491,6 +26694,10 @@
       "atenua": [
        [
         -1,
+        4.71
+       ],
+       [
+        16.61,
         89.35
        ]
       ]
@@ -26507,7 +26714,7 @@
        "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"
       ],
       "sub": "LA LISTA COMPLETA NO ESTÁ EN EL LIBRO · Q, P. 90",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         -1,
@@ -26536,7 +26743,7 @@
       "id": "CONSEJO",
       "tipo": "ficha",
       "x": 16970,
-      "y": 490,
+      "y": 470,
       "ancho": 420,
       "en": -1,
       "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
@@ -26544,7 +26751,7 @@
       "sub": "Q, N. 74",
       "tam": 28,
       "rot": -1,
-      "alto": 174,
+      "alto": 186,
       "atenua": [
        [
         0.0,
@@ -26555,8 +26762,8 @@
      {
       "id": "COPIA",
       "tipo": "imagen",
-      "x": 17690,
-      "y": 880,
+      "x": 17630,
+      "y": 640,
       "ancho": 220,
       "en": 11.44,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png",
@@ -26567,7 +26774,7 @@
       "alto": 326,
       "atenua": [
        [
-        41.94,
+        47.48,
         89.35
        ]
       ]
@@ -26575,7 +26782,7 @@
      {
       "id": "CITA74",
       "tipo": "tira",
-      "x": 16990,
+      "x": 16950,
       "y": 910,
       "ancho": 560,
       "en": -1,
@@ -26584,11 +26791,15 @@
        "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"
       ],
       "sub": "AMAT AL CONSEJO · Q, N. 74",
-      "tam": 24,
+      "tam": 26,
       "filete": "#7B2D18",
       "atenua": [
        [
         0.0,
+        4.71
+       ],
+       [
+        16.61,
         89.35
        ]
       ]
@@ -26597,7 +26808,7 @@
       "id": "FIADOR",
       "tipo": "tira",
       "x": 16580,
-      "y": 1460,
+      "y": 1480,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -26605,7 +26816,7 @@
        "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES"
       ],
       "sub": "Q, P. 90",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         4.71,
@@ -26616,8 +26827,8 @@
      {
       "id": "ALASTA_PRESO",
       "tipo": "foto",
-      "x": 16510,
-      "y": 830,
+      "x": 16430,
+      "y": 810,
       "ancho": 200,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-preso.png",
@@ -26625,12 +26836,16 @@
       "rot": -2,
       "sello": {
        "texto": "PRESO",
-       "tono": "gris",
+       "clase": "represalia",
        "en": -1
       },
       "atenua": [
        [
         0.0,
+        4.71
+       ],
+       [
+        16.61,
         89.35
        ]
       ]
@@ -26650,6 +26865,10 @@
       "atenua": [
        [
         16.61,
+        41.94
+       ],
+       [
+        47.48,
         89.35
        ]
       ]
@@ -26657,8 +26876,8 @@
      {
       "id": "VISITADOR",
       "tipo": "tira",
-      "x": 17380,
-      "y": 330,
+      "x": 17760,
+      "y": 890,
       "ancho": 560,
       "en": 6.96,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
@@ -26674,8 +26893,8 @@
      {
       "id": "RENTAS",
       "tipo": "tira",
-      "x": 18120,
-      "y": 900,
+      "x": 18040,
+      "y": 1000,
       "ancho": 460,
       "en": 17.36,
       "texto": "LA META: MÁS RENTAS PARA LA CORONA",
@@ -26790,7 +27009,7 @@
            "TÚPAC AMARU II · CACIQUE DE TINTA, CUZCO"
           ],
           "en": 24.79,
-          "lado": "abajo",
+          "lado": "izq",
           "size": 26,
           "margen": 14,
           "filete": "ocre"
@@ -26814,7 +27033,7 @@
         {
          "tipo": "texto",
          "texto": "PEDÍA ABOLIR:",
-         "x": 560,
+         "x": 480,
          "y": 560,
          "w": 315,
          "en": 34.28,
@@ -26883,7 +27102,7 @@
          "tipo": "texto",
          "texto": "EL TRIBUTO",
          "x": 1010,
-         "y": 720,
+         "y": 800,
          "w": 277,
          "en": 37.06,
          "size": 34,
@@ -26896,7 +27115,7 @@
          "tipo": "texto",
          "texto": "LA MITA",
          "x": 1330,
-         "y": 960,
+         "y": 860,
          "w": 199,
          "en": 37.9,
          "size": 34,
@@ -26908,14 +27127,15 @@
         {
          "tipo": "texto",
          "texto": "Q, P. 112",
-         "x": 860,
-         "y": 810,
-         "w": 194,
+         "x": 880,
+         "y": 1010,
+         "w": 206,
          "en": 35.28,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         }
        ],
@@ -26934,13 +27154,19 @@
          "peso": "natural"
         }
        ]
-      }
+      },
+      "atenua": [
+       [
+        47.48,
+        75.94
+       ]
+      ]
      },
      {
       "id": "TUPAC",
       "tipo": "foto",
       "x": 18320,
-      "y": 1250,
+      "y": 1350,
       "ancho": 290,
       "en": 42.89,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
@@ -26956,7 +27182,7 @@
       "pieTam": 17,
       "sello": {
        "texto": "APRESADO Y EJECUTADO",
-       "tono": "rojo",
+       "clase": "represalia",
        "en": 48.08
       },
       "atenua": [
@@ -26969,8 +27195,8 @@
      {
       "id": "TRADICION",
       "tipo": "tira",
-      "x": 17800,
-      "y": 1470,
+      "x": 18180,
+      "y": 1670,
       "ancho": 560,
       "en": 42.44,
       "texto": [
@@ -27044,12 +27270,13 @@
          "texto": "LA CORONA ABOLIÓ, EN 1784:",
          "x": 960,
          "y": 185,
-         "w": 739,
+         "w": 749,
          "en": 53.44,
          "size": 46,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -27057,12 +27284,13 @@
          "texto": "Q, P. 114",
          "x": 960,
          "y": 285,
-         "w": 194,
+         "w": 206,
          "en": 53.94,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -27225,6 +27453,8 @@
          "color": "#f3a08c",
          "fuente": "imprenta",
          "respaldo": true,
+         "enfasis": "DESPÓTICA",
+         "clase": "cita",
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -27239,12 +27469,13 @@
          "texto": "Q, P. 117",
          "x": 960,
          "y": 1005,
-         "w": 194,
+         "w": 206,
          "en": 70.42,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -27258,6 +27489,7 @@
          "color": "#f3d58a",
          "fuente": "imprenta",
          "respaldo": true,
+         "enfasis": "SIGUIÓ",
          "respaldoAlfa": 0.86
         }
        ],
@@ -27325,6 +27557,46 @@
       "rot": 2
      }
     ],
+    "memoria": {
+     "marcas": [
+      {
+       "ano": 1760,
+       "texto": "1760",
+       "en": -1,
+       "sale": 3.37
+      },
+      {
+       "ano": 1761,
+       "texto": "1761",
+       "en": -1,
+       "sale": 20.17
+      },
+      {
+       "ano": 1764,
+       "texto": "1764",
+       "en": 3.37,
+       "sale": 51.49
+      },
+      {
+       "ano": 1777,
+       "texto": "1777",
+       "en": 20.17
+      },
+      {
+       "ano": 1780,
+       "texto": "1780",
+       "en": 51.49
+      }
+     ],
+     "cuentas": [
+      {
+       "de": 1780,
+       "a": 1784,
+       "texto": "4 AÑOS",
+       "en": 55.24
+      }
+     ]
+    },
     "flechas": [
      {
       "de": [
@@ -27410,8 +27682,8 @@
        890
       ],
       "a": [
-       457,
-       736
+       427,
+       758
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -27552,11 +27824,11 @@
      {
       "de": [
        16234,
-       654
+       650
       ],
       "a": [
        16736,
-       542
+       527
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -27567,20 +27839,20 @@
      {
       "de": [
        16234,
-       735
+       738
       ],
       "a": [
-       16386,
-       787
+       16306,
+       765
       ],
       "tipo": "castigo",
       "texto": "PRESO EN VENGANZA",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.1,
+      "curva": -0.26,
       "pos": 0.68,
-      "aleja": 60
+      "aleja": 100
      }
     ],
     "hilos": [
@@ -27591,7 +27863,7 @@
       ],
       "a": [
        600,
-       556
+       534
       ],
       "en": -1
      }
@@ -28490,53 +28762,53 @@
      {
       "en": 5.35,
       "dura": 0.95,
-      "x": 17460,
-      "y": 1702,
+      "x": 18280,
+      "y": 1423,
       "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: INEFICACIA, TRADICION"
+      "motivo": "va a lo que nombra la voz: INEFICACIA"
      },
      {
       "en": 11.09,
       "dura": 0.95,
-      "x": 17460,
-      "y": 1702,
+      "x": 17900,
+      "y": 1743,
       "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ABSUELTOS, INEFICACIA, TRADICION"
+      "motivo": "va a lo que nombra la voz: ABSUELTOS, INEFICACIA"
      },
      {
       "en": 14.57,
       "dura": 0.95,
-      "x": 18212,
-      "y": 1751,
-      "escala": 1.3,
+      "x": 18369,
+      "y": 1588,
+      "escala": 1.092,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: GUIRIOR, NINGUNA, ABSUELTOS"
      },
      {
       "en": 22.21,
       "dura": 0.95,
-      "x": 18524,
-      "y": 1642,
-      "escala": 1.3,
+      "x": 18466,
+      "y": 1588,
+      "escala": 1.092,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: AMAT_R, GUIRIOR, NINGUNA"
      },
      {
       "en": 24.77,
       "dura": 0.95,
-      "x": 18527,
-      "y": 1546,
-      "escala": 1.229,
+      "x": 18470,
+      "y": 1584,
+      "escala": 1.082,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CORRUPTELAS, NINGUNA, AMAT_R"
      },
      {
       "en": 30.13,
       "dura": 0.95,
-      "x": 19447,
-      "y": 1489,
+      "x": 19412,
+      "y": 1524,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CARGOS_R, AMAT_R, CORRUPTELAS"
@@ -28544,8 +28816,8 @@
      {
       "en": 34.55,
       "dura": 0.95,
-      "x": 19518,
-      "y": 1494,
+      "x": 19454,
+      "y": 1489,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: FIADORES, CARGOS_R"
@@ -28553,17 +28825,17 @@
      {
       "en": 38.77,
       "dura": 0.95,
-      "x": 19518,
-      "y": 1494,
-      "escala": 1.3,
+      "x": 19478,
+      "y": 1473,
+      "escala": 1.257,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ACREEDORES, DEMANDAS, CARGOS_R"
      },
      {
       "en": 65.82,
       "dura": 1.0,
-      "x": 19550,
-      "y": 1654,
+      "x": 19470,
+      "y": 1494,
       "escala": 1.25,
       "peso": "pesado",
       "motivo": "vuelve del acta al sello: al que más cargos tuvo no le pasa nada (mascota 8, escalón 3)"
@@ -28571,27 +28843,27 @@
      {
       "en": 70.83,
       "dura": 0.95,
-      "x": 18436,
-      "y": 1784,
-      "escala": 1.046,
+      "x": 18502,
+      "y": 2231,
+      "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: HISTORIADOR, NINGUNA, ABSUELTOS"
+      "motivo": "va a lo que nombra la voz: HISTORIADOR, NINGUNA"
      },
      {
       "en": 79.58,
       "dura": 0.95,
-      "x": 18693,
-      "y": 1492,
-      "escala": 0.7,
+      "x": 18869,
+      "y": 1762,
+      "escala": 0.682,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: MEDIANOS, HISTORIADOR, NINGUNA"
      },
      {
       "en": 85.01,
       "dura": 0.95,
-      "x": 19691,
-      "y": 1709,
-      "escala": 1.063,
+      "x": 19676,
+      "y": 1743,
+      "escala": 0.973,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: EMPLEADOS, MEDIANOS, AMAT_R"
      },
@@ -28616,7 +28888,7 @@
      {
       "en": 100.69,
       "dura": 0.95,
-      "x": 20620,
+      "x": 20625,
       "y": 744,
       "escala": 1.135,
       "peso": "pesado",
@@ -29082,7 +29354,7 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 910,
+      "y": 950,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
@@ -29090,7 +29362,7 @@
       "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA · P. 59",
       "tam": 28,
       "rot": -1,
-      "alto": 219,
+      "alto": 306,
       "atenua": [
        [
         -1,
@@ -29111,7 +29383,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 235,
+      "alto": 274,
       "atenua": [
        [
         -1,
@@ -29160,7 +29432,7 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 940,
+      "y": 960,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
@@ -29172,7 +29444,7 @@
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 226,
+      "alto": 270,
       "atenua": [
        [
         -1,
@@ -29253,7 +29525,7 @@
       "id": "V_DISCURSO",
       "tipo": "ventana",
       "x": 10660,
-      "y": 1260,
+      "y": 1340,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -29313,7 +29585,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1.5,
-      "alto": 153,
+      "alto": 209,
       "atenua": [
        [
         -1,
@@ -29550,9 +29822,10 @@
       },
       "sello": {
        "texto": "SEPARADO DEL CARGO",
-       "tono": "gris",
+       "clase": "estado",
        "en": -1
       },
+      "selloAncho": 1.1,
       "atenua": [
        [
         -1,
@@ -29573,7 +29846,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 163,
+      "alto": 176,
       "atenua": [
        [
         -1,
@@ -29585,7 +29858,7 @@
       "id": "CONTRABANDO",
       "tipo": "tira",
       "x": 6040,
-      "y": 1180,
+      "y": 1200,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -29606,7 +29879,7 @@
       "id": "C_TELAS",
       "tipo": "recorte",
       "x": 5770,
-      "y": 1045,
+      "y": 1065,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-telas.png",
@@ -29628,7 +29901,7 @@
       "id": "C_LOZA",
       "tipo": "recorte",
       "x": 5955,
-      "y": 1037,
+      "y": 1057,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-loza.png",
@@ -29650,7 +29923,7 @@
       "id": "C_BOTELLAS",
       "tipo": "recorte",
       "x": 6140,
-      "y": 1045,
+      "y": 1065,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-botellas.png",
@@ -29672,7 +29945,7 @@
       "id": "C_BARRILES",
       "tipo": "recorte",
       "x": 6325,
-      "y": 1037,
+      "y": 1057,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-barriles.png",
@@ -29766,7 +30039,7 @@
       "id": "V_MADRID",
       "tipo": "ventana",
       "x": 8590,
-      "y": 980,
+      "y": 1020,
       "ancho": 640,
       "en": -1,
       "pie": "MADRID · EL CONSEJO DE INDIAS",
@@ -29827,7 +30100,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
-      "alto": 163,
+      "alto": 207,
       "atenua": [
        [
         -1,
@@ -29972,7 +30245,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 2550,
+      "x": 1810,
       "y": 590,
       "ancho": 185,
       "en": -1,
@@ -29990,7 +30263,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1750,
+      "x": 1470,
       "y": 530,
       "ancho": 400,
       "en": -1,
@@ -30003,7 +30276,7 @@
       "tam": 28,
       "bando": "denuncio",
       "rot": -1.5,
-      "alto": 249,
+      "alto": 261,
       "atenua": [
        [
         -1,
@@ -30249,7 +30522,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": -1,
-      "alto": 222,
+      "alto": 235,
       "atenua": [
        [
         -1,
@@ -30353,7 +30626,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 196,
+      "alto": 208,
       "atenua": [
        [
         -1,
@@ -30411,7 +30684,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 161,
+      "alto": 204,
       "atenua": [
        [
         -1,
@@ -30469,7 +30742,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 213,
+      "alto": 226,
       "atenua": [
        [
         -1,
@@ -30491,7 +30764,7 @@
       "pieTam": 18.1,
       "sello": {
        "texto": "ACUSADO",
-       "tono": "rojo",
+       "clase": "represalia",
        "en": -1
       },
       "atenua": [
@@ -30518,7 +30791,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": -1,
-      "alto": 249,
+      "alto": 261,
       "atenua": [
        [
         -1,
@@ -30591,7 +30864,7 @@
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
       "sub": "Q, P. 88",
-      "tam": 24,
+      "tam": 26,
       "filete": "#5e6b4e",
       "atenua": [
        [
@@ -30640,7 +30913,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16480,
+      "x": 16520,
       "y": 1200,
       "ancho": 130,
       "en": -1,
@@ -30657,8 +30930,8 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14470,
-      "y": 1090,
+      "x": 14270,
+      "y": 1210,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -30725,7 +30998,7 @@
       "tam": 28,
       "filete": "#3E5C9E",
       "rot": 1,
-      "alto": 167,
+      "alto": 180,
       "atenua": [
        [
         -1,
@@ -30779,7 +31052,7 @@
        "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"
       ],
       "sub": "LA LISTA COMPLETA NO ESTÁ EN EL LIBRO · Q, P. 90",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         -1,
@@ -30808,7 +31081,7 @@
       "id": "CONSEJO",
       "tipo": "ficha",
       "x": 16970,
-      "y": 490,
+      "y": 470,
       "ancho": 420,
       "en": -1,
       "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
@@ -30816,7 +31089,7 @@
       "sub": "Q, N. 74",
       "tam": 28,
       "rot": -1,
-      "alto": 174,
+      "alto": 186,
       "atenua": [
        [
         -1,
@@ -30827,8 +31100,8 @@
      {
       "id": "COPIA",
       "tipo": "imagen",
-      "x": 17690,
-      "y": 880,
+      "x": 17630,
+      "y": 640,
       "ancho": 220,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png",
@@ -30847,7 +31120,7 @@
      {
       "id": "CITA74",
       "tipo": "tira",
-      "x": 16990,
+      "x": 16950,
       "y": 910,
       "ancho": 560,
       "en": -1,
@@ -30856,7 +31129,7 @@
        "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"
       ],
       "sub": "AMAT AL CONSEJO · Q, N. 74",
-      "tam": 24,
+      "tam": 26,
       "filete": "#7B2D18",
       "atenua": [
        [
@@ -30869,7 +31142,7 @@
       "id": "FIADOR",
       "tipo": "tira",
       "x": 16580,
-      "y": 1460,
+      "y": 1480,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -30877,7 +31150,7 @@
        "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES"
       ],
       "sub": "Q, P. 90",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         -1,
@@ -30888,8 +31161,8 @@
      {
       "id": "ALASTA_PRESO",
       "tipo": "foto",
-      "x": 16510,
-      "y": 830,
+      "x": 16430,
+      "y": 810,
       "ancho": 200,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-preso.png",
@@ -30897,7 +31170,7 @@
       "rot": -2,
       "sello": {
        "texto": "PRESO",
-       "tono": "gris",
+       "clase": "represalia",
        "en": -1
       },
       "atenua": [
@@ -30929,8 +31202,8 @@
      {
       "id": "VISITADOR",
       "tipo": "tira",
-      "x": 17380,
-      "y": 330,
+      "x": 17760,
+      "y": 890,
       "ancho": 560,
       "en": -1,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
@@ -30946,8 +31219,8 @@
      {
       "id": "RENTAS",
       "tipo": "tira",
-      "x": 18120,
-      "y": 900,
+      "x": 18040,
+      "y": 1000,
       "ancho": 460,
       "en": -1,
       "texto": "LA META: MÁS RENTAS PARA LA CORONA",
@@ -30996,7 +31269,7 @@
       "id": "TUPAC",
       "tipo": "foto",
       "x": 18320,
-      "y": 1250,
+      "y": 1350,
       "ancho": 290,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
@@ -31012,7 +31285,7 @@
       "pieTam": 17,
       "sello": {
        "texto": "APRESADO Y EJECUTADO",
-       "tono": "rojo",
+       "clase": "represalia",
        "en": -1
       },
       "atenua": [
@@ -31025,8 +31298,8 @@
      {
       "id": "TRADICION",
       "tipo": "tira",
-      "x": 17800,
-      "y": 1470,
+      "x": 18180,
+      "y": 1670,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -31040,10 +31313,6 @@
       "atenua": [
        [
         -1,
-        5.35
-       ],
-       [
-        14.57,
         128.49
        ]
       ]
@@ -31116,6 +31385,10 @@
       "atenua": [
        [
         5.35,
+        38.77
+       ],
+       [
+        65.82,
         128.49
        ]
       ]
@@ -31142,7 +31415,7 @@
       "id": "INEFICACIA",
       "tipo": "tira",
       "x": 17860,
-      "y": 1620,
+      "y": 1500,
       "ancho": 480,
       "en": 6.1,
       "texto": [
@@ -31163,7 +31436,7 @@
       "id": "ABSUELTOS",
       "tipo": "tira",
       "x": 17860,
-      "y": 1750,
+      "y": 1830,
       "ancho": 520,
       "en": 11.84,
       "texto": [
@@ -31175,10 +31448,6 @@
       "atenua": [
        [
         22.21,
-        70.83
-       ],
-       [
-        79.58,
         128.49
        ]
       ]
@@ -31186,8 +31455,8 @@
      {
       "id": "GUIRIOR",
       "tipo": "foto",
-      "x": 18440,
-      "y": 1680,
+      "x": 18620,
+      "y": 1420,
       "ancho": 200,
       "en": 15.32,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
@@ -31196,16 +31465,12 @@
       "rot": -2,
       "sello": {
        "texto": "ABSUELTO",
-       "tono": "azul",
+       "clase": "estado",
        "en": 16.52
       },
       "atenua": [
        [
         24.77,
-        70.83
-       ],
-       [
-        85.01,
         128.49
        ]
       ]
@@ -31214,12 +31479,12 @@
       "id": "NINGUNA",
       "tipo": "tira",
       "x": 18390,
-      "y": 1890,
+      "y": 1970,
       "ancho": 620,
       "en": 17.48,
       "texto": "PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO",
       "sub": "Q, P. 95; PP. 111-112",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         30.13,
@@ -31268,7 +31533,7 @@
       ],
       "sello": {
        "texto": "SIN PENA REGISTRADA",
-       "tono": "gris",
+       "clase": "hueco",
        "en": 48.57
       },
       "atenua": [
@@ -31289,7 +31554,7 @@
      {
       "id": "CORRUPTELAS",
       "tipo": "tira",
-      "x": 19020,
+      "x": 18980,
       "y": 1265,
       "ancho": 480,
       "en": 25.52,
@@ -31313,10 +31578,10 @@
       "en": 30.88,
       "texto": "CARGOS DE SU RESIDENCIA",
       "sub": "NO ES UNA SENTENCIA · Q, P. 106",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
-        79.58,
+        70.83,
         85.01
        ],
        [
@@ -31366,7 +31631,7 @@
      {
       "id": "DEMANDAS",
       "tipo": "tira",
-      "x": 19620,
+      "x": 19740,
       "y": 1790,
       "ancho": 480,
       "en": 40.76,
@@ -31376,6 +31641,10 @@
       "atenua": [
        [
         65.82,
+        79.58
+       ],
+       [
+        85.01,
         128.49
        ]
       ]
@@ -31384,7 +31653,7 @@
       "id": "HISTORIADOR",
       "tipo": "tira",
       "x": 18680,
-      "y": 2060,
+      "y": 2100,
       "ancho": 640,
       "en": 71.58,
       "texto": [
@@ -31412,7 +31681,7 @@
        "Y LOS QUE DENUNCIABAN (ALASTA; EL OFICIAL DE 1711)"
       ],
       "sub": "Q, P. 90; P. 96",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         97.0,
@@ -31423,7 +31692,7 @@
      {
       "id": "EMPLEADOS",
       "tipo": "ficha",
-      "x": 20290,
+      "x": 20350,
       "y": 1600,
       "ancho": 400,
       "en": 85.76,
@@ -31435,10 +31704,10 @@
       "rot": -1,
       "sello": {
        "texto": "PRESOS Y SIN BIENES",
-       "tono": "gris",
+       "clase": "estado",
        "en": 87.12
       },
-      "alto": 196,
+      "alto": 356,
       "atenua": [
        [
         97.0,
@@ -31601,6 +31870,27 @@
       "tam": 28
      }
     ],
+    "memoria": {
+     "marcas": [
+      {
+       "ano": 1777,
+       "texto": "1777",
+       "en": -1,
+       "sale": 91.54
+      },
+      {
+       "ano": 1780,
+       "texto": "1780",
+       "en": -1
+      },
+      {
+       "ano": 1784,
+       "texto": "1784",
+       "en": 91.54
+      }
+     ],
+     "cuentas": []
+    },
     "flechas": [
      {
       "de": [
@@ -31686,8 +31976,8 @@
        890
       ],
       "a": [
-       457,
-       736
+       427,
+       758
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -31828,11 +32118,11 @@
      {
       "de": [
        16234,
-       654
+       650
       ],
       "a": [
        16736,
-       542
+       527
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -31843,20 +32133,20 @@
      {
       "de": [
        16234,
-       735
+       738
       ],
       "a": [
-       16386,
-       787
+       16306,
+       765
       ],
       "tipo": "castigo",
       "texto": "PRESO EN VENGANZA",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.1,
+      "curva": -0.26,
       "pos": 0.68,
-      "aleja": 60
+      "aleja": 100
      }
     ],
     "hilos": [
@@ -31867,7 +32157,7 @@
       ],
       "a": [
        600,
-       556
+       534
       ],
       "en": -1
      }
@@ -32927,7 +33217,7 @@
       "cps": 28,
       "sello": {
        "texto": "SIN PENA REGISTRADA",
-       "tono": "gris",
+       "clase": "hueco",
        "en": 58.72
       }
      }
@@ -33952,7 +34242,7 @@
      ]
     },
     "inicio": {
-     "x": 20620,
+     "x": 20625,
      "y": 744,
      "escala": 1.135
     },
@@ -33961,7 +34251,7 @@
       "en": 0.05,
       "dura": 0.95,
       "x": 21430,
-      "y": 1704,
+      "y": 1699,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CUENTA"
@@ -33970,7 +34260,7 @@
       "en": 5.03,
       "dura": 1.25,
       "x": 21990,
-      "y": 1724.0,
+      "y": 1744.0,
       "escala": 2.623,
       "peso": "pesado",
       "motivo": "entra en la foto «LA CUENTA · 1750-1819», que cobra vida (transición 1)"
@@ -33978,9 +34268,9 @@
      {
       "en": 103.84,
       "dura": 1.3,
-      "x": 21729,
-      "y": 1729,
-      "escala": 1.201,
+      "x": 21780,
+      "y": 1738,
+      "escala": 1.152,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTA, RESUMEN9, CUENTA"
      }
@@ -34332,7 +34622,7 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 910,
+      "y": 950,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
@@ -34340,7 +34630,7 @@
       "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA · P. 59",
       "tam": 28,
       "rot": -1,
-      "alto": 219,
+      "alto": 306,
       "atenua": [
        [
         0.05,
@@ -34361,7 +34651,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 235,
+      "alto": 274,
       "atenua": [
        [
         0.05,
@@ -34410,7 +34700,7 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 940,
+      "y": 960,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
@@ -34422,7 +34712,7 @@
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 226,
+      "alto": 270,
       "atenua": [
        [
         0.05,
@@ -34503,7 +34793,7 @@
       "id": "V_DISCURSO",
       "tipo": "ventana",
       "x": 10660,
-      "y": 1260,
+      "y": 1340,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -34563,7 +34853,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1.5,
-      "alto": 153,
+      "alto": 209,
       "atenua": [
        [
         0.05,
@@ -34794,9 +35084,10 @@
       },
       "sello": {
        "texto": "SEPARADO DEL CARGO",
-       "tono": "gris",
+       "clase": "estado",
        "en": -1
       },
+      "selloAncho": 1.1,
       "atenua": [
        [
         0.05,
@@ -34817,7 +35108,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 163,
+      "alto": 176,
       "atenua": [
        [
         0.05,
@@ -34829,7 +35120,7 @@
       "id": "CONTRABANDO",
       "tipo": "tira",
       "x": 6040,
-      "y": 1180,
+      "y": 1200,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -34850,7 +35141,7 @@
       "id": "C_TELAS",
       "tipo": "recorte",
       "x": 5770,
-      "y": 1045,
+      "y": 1065,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-telas.png",
@@ -34872,7 +35163,7 @@
       "id": "C_LOZA",
       "tipo": "recorte",
       "x": 5955,
-      "y": 1037,
+      "y": 1057,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-loza.png",
@@ -34894,7 +35185,7 @@
       "id": "C_BOTELLAS",
       "tipo": "recorte",
       "x": 6140,
-      "y": 1045,
+      "y": 1065,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-botellas.png",
@@ -34916,7 +35207,7 @@
       "id": "C_BARRILES",
       "tipo": "recorte",
       "x": 6325,
-      "y": 1037,
+      "y": 1057,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-barriles.png",
@@ -35010,7 +35301,7 @@
       "id": "V_MADRID",
       "tipo": "ventana",
       "x": 8590,
-      "y": 980,
+      "y": 1020,
       "ancho": 640,
       "en": -1,
       "pie": "MADRID · EL CONSEJO DE INDIAS",
@@ -35071,7 +35362,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
-      "alto": 163,
+      "alto": 207,
       "atenua": [
        [
         0.05,
@@ -35216,7 +35507,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 2550,
+      "x": 1810,
       "y": 590,
       "ancho": 185,
       "en": -1,
@@ -35234,7 +35525,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1750,
+      "x": 1470,
       "y": 530,
       "ancho": 400,
       "en": -1,
@@ -35247,7 +35538,7 @@
       "tam": 28,
       "bando": "denuncio",
       "rot": -1.5,
-      "alto": 249,
+      "alto": 261,
       "atenua": [
        [
         0.05,
@@ -35493,7 +35784,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": -1,
-      "alto": 222,
+      "alto": 235,
       "atenua": [
        [
         0.05,
@@ -35597,7 +35888,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 196,
+      "alto": 208,
       "atenua": [
        [
         0.05,
@@ -35655,7 +35946,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 161,
+      "alto": 204,
       "atenua": [
        [
         0.05,
@@ -35713,7 +36004,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 213,
+      "alto": 226,
       "atenua": [
        [
         0.05,
@@ -35735,7 +36026,7 @@
       "pieTam": 18.1,
       "sello": {
        "texto": "ACUSADO",
-       "tono": "rojo",
+       "clase": "represalia",
        "en": -1
       },
       "atenua": [
@@ -35762,7 +36053,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": -1,
-      "alto": 249,
+      "alto": 261,
       "atenua": [
        [
         0.05,
@@ -35835,7 +36126,7 @@
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
       "sub": "Q, P. 88",
-      "tam": 24,
+      "tam": 26,
       "filete": "#5e6b4e",
       "atenua": [
        [
@@ -35884,7 +36175,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16480,
+      "x": 16520,
       "y": 1200,
       "ancho": 130,
       "en": -1,
@@ -35901,8 +36192,8 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14470,
-      "y": 1090,
+      "x": 14270,
+      "y": 1210,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -35969,7 +36260,7 @@
       "tam": 28,
       "filete": "#3E5C9E",
       "rot": 1,
-      "alto": 167,
+      "alto": 180,
       "atenua": [
        [
         0.05,
@@ -36023,7 +36314,7 @@
        "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"
       ],
       "sub": "LA LISTA COMPLETA NO ESTÁ EN EL LIBRO · Q, P. 90",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         0.05,
@@ -36052,7 +36343,7 @@
       "id": "CONSEJO",
       "tipo": "ficha",
       "x": 16970,
-      "y": 490,
+      "y": 470,
       "ancho": 420,
       "en": -1,
       "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
@@ -36060,7 +36351,7 @@
       "sub": "Q, N. 74",
       "tam": 28,
       "rot": -1,
-      "alto": 174,
+      "alto": 186,
       "atenua": [
        [
         0.05,
@@ -36071,8 +36362,8 @@
      {
       "id": "COPIA",
       "tipo": "imagen",
-      "x": 17690,
-      "y": 880,
+      "x": 17630,
+      "y": 640,
       "ancho": 220,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png",
@@ -36091,7 +36382,7 @@
      {
       "id": "CITA74",
       "tipo": "tira",
-      "x": 16990,
+      "x": 16950,
       "y": 910,
       "ancho": 560,
       "en": -1,
@@ -36100,7 +36391,7 @@
        "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"
       ],
       "sub": "AMAT AL CONSEJO · Q, N. 74",
-      "tam": 24,
+      "tam": 26,
       "filete": "#7B2D18",
       "atenua": [
        [
@@ -36113,7 +36404,7 @@
       "id": "FIADOR",
       "tipo": "tira",
       "x": 16580,
-      "y": 1460,
+      "y": 1480,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -36121,7 +36412,7 @@
        "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES"
       ],
       "sub": "Q, P. 90",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         0.05,
@@ -36132,8 +36423,8 @@
      {
       "id": "ALASTA_PRESO",
       "tipo": "foto",
-      "x": 16510,
-      "y": 830,
+      "x": 16430,
+      "y": 810,
       "ancho": 200,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-preso.png",
@@ -36141,7 +36432,7 @@
       "rot": -2,
       "sello": {
        "texto": "PRESO",
-       "tono": "gris",
+       "clase": "represalia",
        "en": -1
       },
       "atenua": [
@@ -36173,8 +36464,8 @@
      {
       "id": "VISITADOR",
       "tipo": "tira",
-      "x": 17380,
-      "y": 330,
+      "x": 17760,
+      "y": 890,
       "ancho": 560,
       "en": -1,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
@@ -36190,8 +36481,8 @@
      {
       "id": "RENTAS",
       "tipo": "tira",
-      "x": 18120,
-      "y": 900,
+      "x": 18040,
+      "y": 1000,
       "ancho": 460,
       "en": -1,
       "texto": "LA META: MÁS RENTAS PARA LA CORONA",
@@ -36240,7 +36531,7 @@
       "id": "TUPAC",
       "tipo": "foto",
       "x": 18320,
-      "y": 1250,
+      "y": 1350,
       "ancho": 290,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
@@ -36256,7 +36547,7 @@
       "pieTam": 17,
       "sello": {
        "texto": "APRESADO Y EJECUTADO",
-       "tono": "rojo",
+       "clase": "represalia",
        "en": -1
       },
       "atenua": [
@@ -36269,8 +36560,8 @@
      {
       "id": "TRADICION",
       "tipo": "tira",
-      "x": 17800,
-      "y": 1470,
+      "x": 18180,
+      "y": 1670,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -36382,7 +36673,7 @@
       "id": "INEFICACIA",
       "tipo": "tira",
       "x": 17860,
-      "y": 1620,
+      "y": 1500,
       "ancho": 480,
       "en": -1,
       "texto": [
@@ -36403,7 +36694,7 @@
       "id": "ABSUELTOS",
       "tipo": "tira",
       "x": 17860,
-      "y": 1750,
+      "y": 1830,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -36422,8 +36713,8 @@
      {
       "id": "GUIRIOR",
       "tipo": "foto",
-      "x": 18440,
-      "y": 1680,
+      "x": 18620,
+      "y": 1420,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
@@ -36432,7 +36723,7 @@
       "rot": -2,
       "sello": {
        "texto": "ABSUELTO",
-       "tono": "azul",
+       "clase": "estado",
        "en": -1
       },
       "atenua": [
@@ -36446,12 +36737,12 @@
       "id": "NINGUNA",
       "tipo": "tira",
       "x": 18390,
-      "y": 1890,
+      "y": 1970,
       "ancho": 620,
       "en": -1,
       "texto": "PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO",
       "sub": "Q, P. 95; PP. 111-112",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         0.05,
@@ -36496,7 +36787,7 @@
       ],
       "sello": {
        "texto": "SIN PENA REGISTRADA",
-       "tono": "gris",
+       "clase": "hueco",
        "en": -1
       },
       "atenua": [
@@ -36509,7 +36800,7 @@
      {
       "id": "CORRUPTELAS",
       "tipo": "tira",
-      "x": 19020,
+      "x": 18980,
       "y": 1265,
       "ancho": 480,
       "en": -1,
@@ -36533,7 +36824,7 @@
       "en": -1,
       "texto": "CARGOS DE SU RESIDENCIA",
       "sub": "NO ES UNA SENTENCIA · Q, P. 106",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         0.05,
@@ -36582,7 +36873,7 @@
      {
       "id": "DEMANDAS",
       "tipo": "tira",
-      "x": 19620,
+      "x": 19740,
       "y": 1790,
       "ancho": 480,
       "en": -1,
@@ -36600,7 +36891,7 @@
       "id": "HISTORIADOR",
       "tipo": "tira",
       "x": 18680,
-      "y": 2060,
+      "y": 2100,
       "ancho": 640,
       "en": -1,
       "texto": [
@@ -36628,7 +36919,7 @@
        "Y LOS QUE DENUNCIABAN (ALASTA; EL OFICIAL DE 1711)"
       ],
       "sub": "Q, P. 90; P. 96",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         0.05,
@@ -36639,7 +36930,7 @@
      {
       "id": "EMPLEADOS",
       "tipo": "ficha",
-      "x": 20290,
+      "x": 20350,
       "y": 1600,
       "ancho": 400,
       "en": -1,
@@ -36651,10 +36942,10 @@
       "rot": -1,
       "sello": {
        "texto": "PRESOS Y SIN BIENES",
-       "tono": "gris",
+       "clase": "estado",
        "en": -1
       },
-      "alto": 196,
+      "alto": 356,
       "atenua": [
        [
         0.05,
@@ -36746,7 +37037,7 @@
       "id": "V_CUENTA",
       "tipo": "ventana",
       "x": 21990,
-      "y": 1740,
+      "y": 1760,
       "ancho": 760,
       "en": 4.53,
       "pie": "LA CUENTA · 1750-1819",
@@ -36816,13 +37107,14 @@
          "texto": "«PROVISIONALMENTE», «DE MODO CONSERVADOR»: CALCULADO POR LO BAJO · Q, P. 122",
          "x": 960,
          "y": 640,
-         "w": 1276,
+         "w": 1379,
          "en": 13.8,
-         "size": 24,
+         "size": 26,
          "color": "#f3d58a",
          "fuente": "mono",
          "respaldo": true,
          "sale": 18.779999999999998,
+         "clase": "cita",
          "respaldoAlfa": 0.86
         },
         {
@@ -36837,7 +37129,9 @@
          "fuente": "imprenta",
          "respaldo": true,
          "sale": 89.38,
-         "respaldoAlfa": 0.86
+         "clase": "fecha",
+         "respaldoAlfa": 0.86,
+         "desde": "izq"
         },
         {
          "tipo": "caja",
@@ -36889,6 +37183,7 @@
          "fuente": "imprenta",
          "respaldo": true,
          "sale": 60.46,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -36907,13 +37202,14 @@
          "texto": "SUELDO DE UN AÑO DE 10 000 TRABAJADORES LIBRES DE LA MINA · CUENTA NUESTRA · Q, P. 85",
          "x": 960,
          "y": 990,
-         "w": 1422,
+         "w": 1536,
          "en": 31.64,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
          "sale": 37.24,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -36973,13 +37269,14 @@
          "texto": "GASTO DEL GOBIERNO DEL VIRREINATO · 3,4 MILLONES AL AÑO",
          "x": 560,
          "y": 780,
-         "w": 605,
+         "w": 610,
          "en": 44.28,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
          "sale": 60.46,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -37185,27 +37482,30 @@
          "texto": "POR CADA 10 PESOS DE GASTO",
          "x": 640,
          "y": 945,
-         "w": 469,
+         "w": 504,
          "en": 55.12,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
          "sale": 60.46,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
          "tipo": "texto",
          "texto": "APARTE, CASI 6 DESVIADOS · 59 %",
-         "x": 1180,
-         "y": 945,
-         "w": 549,
+         "x": 1200,
+         "y": 965,
+         "w": 556,
          "en": 56.02,
-         "size": 24,
+         "size": 26,
          "color": "#f3d58a",
          "fuente": "mono",
          "respaldo": true,
          "sale": 60.46,
+         "enfasis": "59 %",
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -37309,13 +37609,14 @@
          "texto": "PBI · TODO LO QUE PRODUCÍA EL VIRREINATO · 48 MILLONES AL AÑO",
          "x": 1320,
          "y": 920,
-         "w": 925,
+         "w": 1000,
          "en": 62.56,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
          "sale": 89.38,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -37323,13 +37624,14 @@
          "texto": "GASTO · 3,4",
          "x": 250,
          "y": 920,
-         "w": 162,
+         "w": 171,
          "en": 62.46,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
          "sale": 89.38,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -37337,13 +37639,14 @@
          "texto": "DESVIADO · 2,0",
          "x": 470,
          "y": 920,
-         "w": 210,
+         "w": 220,
          "en": 62.56,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
          "sale": 89.38,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -37361,6 +37664,7 @@
          "fuente": "titulo",
          "respaldo": true,
          "sale": 89.38,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -37378,6 +37682,7 @@
          "fuente": "titulo",
          "respaldo": true,
          "sale": 89.38,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -37388,13 +37693,14 @@
          ],
          "x": 400,
          "y": 330,
-         "w": 499,
+         "w": 501,
          "en": 81.18,
          "size": 34,
          "color": "#f3d58a",
          "fuente": "imprenta",
          "respaldo": true,
          "sale": 89.38,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -37428,6 +37734,7 @@
          "color": "papel",
          "fuente": "titulo",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -37442,12 +37749,13 @@
          "texto": "1750-59",
          "x": 330,
          "y": 725,
-         "w": 162,
+         "w": 171,
          "en": 90.18,
-         "size": 24,
+         "size": 26,
          "color": "#f3d58a",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fecha",
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -37455,19 +37763,21 @@
            "nivel": 0.3,
            "dura": 0.5
           }
-         ]
+         ],
+         "desde": "izq"
         },
         {
          "tipo": "texto",
          "texto": "4 %",
          "x": 330,
          "y": 810,
-         "w": 97,
+         "w": 101,
          "en": 90.68,
-         "size": 24,
+         "size": 26,
          "color": "#b9c6a3",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -37501,6 +37811,7 @@
          "color": "papel",
          "fuente": "titulo",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -37515,12 +37826,13 @@
          "texto": "1760-69",
          "x": 540,
          "y": 725,
-         "w": 162,
+         "w": 171,
          "en": 90.43,
-         "size": 24,
+         "size": 26,
          "color": "#f3d58a",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fecha",
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -37528,19 +37840,21 @@
            "nivel": 0.3,
            "dura": 0.5
           }
-         ]
+         ],
+         "desde": "izq"
         },
         {
          "tipo": "texto",
          "texto": "4 %",
          "x": 540,
          "y": 810,
-         "w": 97,
+         "w": 101,
          "en": 90.93,
-         "size": 24,
+         "size": 26,
          "color": "#b9c6a3",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -37574,6 +37888,7 @@
          "color": "papel",
          "fuente": "titulo",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -37588,25 +37903,28 @@
          "texto": "1770-79",
          "x": 750,
          "y": 725,
-         "w": 162,
+         "w": 171,
          "en": 90.68,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
-         "respaldoAlfa": 0.86
+         "clase": "fecha",
+         "respaldoAlfa": 0.86,
+         "desde": "izq"
         },
         {
          "tipo": "texto",
          "texto": "3 %",
          "x": 750,
          "y": 810,
-         "w": 97,
+         "w": 101,
          "en": 91.18,
-         "size": 24,
+         "size": 26,
          "color": "#b9c6a3",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -37640,6 +37958,7 @@
          "color": "papel",
          "fuente": "titulo",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -37654,25 +37973,28 @@
          "texto": "1780-89",
          "x": 960,
          "y": 725,
-         "w": 162,
+         "w": 171,
          "en": 90.93,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
-         "respaldoAlfa": 0.86
+         "clase": "fecha",
+         "respaldoAlfa": 0.86,
+         "desde": "izq"
         },
         {
          "tipo": "texto",
          "texto": "5 %",
          "x": 960,
          "y": 810,
-         "w": 97,
+         "w": 101,
          "en": 91.43,
-         "size": 24,
+         "size": 26,
          "color": "#b9c6a3",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -37706,6 +38028,7 @@
          "color": "papel",
          "fuente": "titulo",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -37713,25 +38036,28 @@
          "texto": "1790-99",
          "x": 1170,
          "y": 725,
-         "w": 162,
+         "w": 171,
          "en": 91.18,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
-         "respaldoAlfa": 0.86
+         "clase": "fecha",
+         "respaldoAlfa": 0.86,
+         "desde": "izq"
         },
         {
          "tipo": "texto",
          "texto": "2 %",
          "x": 1170,
          "y": 810,
-         "w": 97,
+         "w": 101,
          "en": 91.68,
-         "size": 24,
+         "size": 26,
          "color": "#b9c6a3",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -37765,6 +38091,7 @@
          "color": "papel",
          "fuente": "titulo",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -37772,25 +38099,28 @@
          "texto": "1800-09",
          "x": 1380,
          "y": 725,
-         "w": 162,
+         "w": 171,
          "en": 91.43,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
-         "respaldoAlfa": 0.86
+         "clase": "fecha",
+         "respaldoAlfa": 0.86,
+         "desde": "izq"
         },
         {
          "tipo": "texto",
          "texto": "3 %",
          "x": 1380,
          "y": 810,
-         "w": 97,
+         "w": 101,
          "en": 91.93,
-         "size": 24,
+         "size": 26,
          "color": "#b9c6a3",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -37824,6 +38154,7 @@
          "color": "papel",
          "fuente": "titulo",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -37831,25 +38162,28 @@
          "texto": "1810-19",
          "x": 1590,
          "y": 725,
-         "w": 162,
+         "w": 171,
          "en": 91.68,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
-         "respaldoAlfa": 0.86
+         "clase": "fecha",
+         "respaldoAlfa": 0.86,
+         "desde": "izq"
         },
         {
          "tipo": "texto",
          "texto": "4 %",
          "x": 1590,
          "y": 810,
-         "w": 97,
+         "w": 101,
          "en": 92.18,
-         "size": 24,
+         "size": 26,
          "color": "#b9c6a3",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -37857,12 +38191,13 @@
          "texto": "LAS SIETE DÉCADAS DEL EPISODIO · Q, CUADRO 1.2, P. 125",
          "x": 960,
          "y": 185,
-         "w": 1029,
+         "w": 1040,
          "en": 89.98,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -37877,12 +38212,13 @@
          "texto": "BARRA: % DEL GASTO · DEBAJO, EN VERDE: % DEL PBI",
          "x": 960,
          "y": 900,
-         "w": 824,
+         "w": 889,
          "en": 91.98,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         }
        ],
@@ -37898,7 +38234,7 @@
       "id": "RESUMEN9",
       "tipo": "tira",
       "x": 21960,
-      "y": 2060,
+      "y": 2080,
       "ancho": 760,
       "en": 104.44,
       "texto": [
@@ -37910,6 +38246,21 @@
       "filete": "#b3261e"
      }
     ],
+    "memoria": {
+     "marcas": [
+      {
+       "ano": 1784,
+       "texto": "1784",
+       "en": -1
+      },
+      {
+       "ano": 1780,
+       "texto": "1780",
+       "en": -1
+      }
+     ],
+     "cuentas": []
+    },
     "flechas": [
      {
       "de": [
@@ -37995,8 +38346,8 @@
        890
       ],
       "a": [
-       457,
-       736
+       427,
+       758
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -38137,11 +38488,11 @@
      {
       "de": [
        16234,
-       654
+       650
       ],
       "a": [
        16736,
-       542
+       527
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -38152,20 +38503,20 @@
      {
       "de": [
        16234,
-       735
+       738
       ],
       "a": [
-       16386,
-       787
+       16306,
+       765
       ],
       "tipo": "castigo",
       "texto": "PRESO EN VENGANZA",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.1,
+      "curva": -0.26,
       "pos": 0.68,
-      "aleja": 60
+      "aleja": 100
      }
     ],
     "hilos": [
@@ -38176,7 +38527,7 @@
       ],
       "a": [
        600,
-       556
+       534
       ],
       "en": -1
      }
@@ -39021,9 +39372,9 @@
      ]
     },
     "inicio": {
-     "x": 21729,
-     "y": 1729,
-     "escala": 1.201
+     "x": 21780,
+     "y": 1738,
+     "escala": 1.152
     },
     "tomas": [
      {
@@ -39066,7 +39417,7 @@
       "en": 29.95,
       "dura": 0.95,
       "x": 24465,
-      "y": 1809,
+      "y": 1801,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: TRES10"
@@ -39083,7 +39434,7 @@
      {
       "en": 38.35,
       "dura": 0.95,
-      "x": 24347,
+      "x": 24343,
       "y": 1464,
       "escala": 1.3,
       "peso": "pesado",
@@ -39092,26 +39443,26 @@
      {
       "en": 41.15,
       "dura": 0.95,
-      "x": 24410,
-      "y": 1104,
-      "escala": 1.204,
+      "x": 24390,
+      "y": 1089,
+      "escala": 1.158,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: GOLPE, CASTELL10, AMAT10"
      },
      {
       "en": 46.55,
       "dura": 0.95,
-      "x": 24015,
-      "y": 981,
-      "escala": 0.78,
+      "x": 24000,
+      "y": 985,
+      "escala": 0.774,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CAUSA, LASERNA, GOLPE"
      },
      {
       "en": 57.35,
       "dura": 0.95,
-      "x": 23360,
-      "y": 1304,
+      "x": 23320,
+      "y": 1299,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CREDITO, PAGARE"
@@ -39119,9 +39470,9 @@
      {
       "en": 66.27,
       "dura": 0.95,
-      "x": 24013,
-      "y": 1228,
-      "escala": 0.862,
+      "x": 23431,
+      "y": 1351,
+      "escala": 1.107,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: OFICIAL, CAUDILLO, HEREDAN"
      },
@@ -39137,17 +39488,17 @@
      {
       "en": 90.38,
       "dura": 1.3,
-      "x": 25680,
-      "y": 860,
-      "escala": 1.3,
+      "x": 25187,
+      "y": 944,
+      "escala": 0.927,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_LONDRES, BONO, DOSVECES"
      },
      {
       "en": 100.13,
       "dura": 0.95,
-      "x": 25660,
-      "y": 1029,
+      "x": 25540,
+      "y": 1441,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: HERENCIA, DOSVECES"
@@ -39155,8 +39506,8 @@
      {
       "en": 107.73,
       "dura": 1.25,
-      "x": 25215,
-      "y": 1484.0,
+      "x": 25235,
+      "y": 1624.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «LA MISMA PLAYA · 1825», que cobra vida (transición 1)"
@@ -39164,9 +39515,9 @@
      {
       "en": 134.61,
       "dura": 0.5,
-      "x": 24806,
-      "y": 1367,
-      "escala": 1.166,
+      "x": 24595,
+      "y": 1463,
+      "escala": 0.885,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA2, AMAT10, TRES10"
      }
@@ -39656,7 +40007,7 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 910,
+      "y": 950,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
@@ -39664,7 +40015,7 @@
       "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA · P. 59",
       "tam": 28,
       "rot": -1,
-      "alto": 219,
+      "alto": 306,
       "atenua": [
        [
         -1,
@@ -39685,7 +40036,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 235,
+      "alto": 274,
       "atenua": [
        [
         -1,
@@ -39734,7 +40085,7 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 940,
+      "y": 960,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
@@ -39746,7 +40097,7 @@
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 226,
+      "alto": 270,
       "atenua": [
        [
         -1,
@@ -39827,7 +40178,7 @@
       "id": "V_DISCURSO",
       "tipo": "ventana",
       "x": 10660,
-      "y": 1260,
+      "y": 1340,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -39887,7 +40238,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1.5,
-      "alto": 153,
+      "alto": 209,
       "atenua": [
        [
         -1,
@@ -40124,9 +40475,10 @@
       },
       "sello": {
        "texto": "SEPARADO DEL CARGO",
-       "tono": "gris",
+       "clase": "estado",
        "en": -1
       },
+      "selloAncho": 1.1,
       "atenua": [
        [
         -1,
@@ -40147,7 +40499,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 163,
+      "alto": 176,
       "atenua": [
        [
         -1,
@@ -40159,7 +40511,7 @@
       "id": "CONTRABANDO",
       "tipo": "tira",
       "x": 6040,
-      "y": 1180,
+      "y": 1200,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -40180,7 +40532,7 @@
       "id": "C_TELAS",
       "tipo": "recorte",
       "x": 5770,
-      "y": 1045,
+      "y": 1065,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-telas.png",
@@ -40202,7 +40554,7 @@
       "id": "C_LOZA",
       "tipo": "recorte",
       "x": 5955,
-      "y": 1037,
+      "y": 1057,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-loza.png",
@@ -40224,7 +40576,7 @@
       "id": "C_BOTELLAS",
       "tipo": "recorte",
       "x": 6140,
-      "y": 1045,
+      "y": 1065,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-botellas.png",
@@ -40246,7 +40598,7 @@
       "id": "C_BARRILES",
       "tipo": "recorte",
       "x": 6325,
-      "y": 1037,
+      "y": 1057,
       "ancho": 160,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/contrabando-barriles.png",
@@ -40340,7 +40692,7 @@
       "id": "V_MADRID",
       "tipo": "ventana",
       "x": 8590,
-      "y": 980,
+      "y": 1020,
       "ancho": 640,
       "en": -1,
       "pie": "MADRID · EL CONSEJO DE INDIAS",
@@ -40401,7 +40753,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
-      "alto": 163,
+      "alto": 207,
       "atenua": [
        [
         -1,
@@ -40546,7 +40898,7 @@
      {
       "id": "APONTE",
       "tipo": "foto",
-      "x": 2550,
+      "x": 1810,
       "y": 590,
       "ancho": 185,
       "en": -1,
@@ -40564,7 +40916,7 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1750,
+      "x": 1470,
       "y": 530,
       "ancho": 400,
       "en": -1,
@@ -40577,7 +40929,7 @@
       "tam": 28,
       "bando": "denuncio",
       "rot": -1.5,
-      "alto": 249,
+      "alto": 261,
       "atenua": [
        [
         -1,
@@ -40823,7 +41175,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": -1,
-      "alto": 222,
+      "alto": 235,
       "atenua": [
        [
         -1,
@@ -40927,7 +41279,7 @@
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
-      "alto": 196,
+      "alto": 208,
       "atenua": [
        [
         -1,
@@ -40985,7 +41337,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 161,
+      "alto": 204,
       "atenua": [
        [
         -1,
@@ -41043,7 +41395,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 213,
+      "alto": 226,
       "atenua": [
        [
         -1,
@@ -41065,7 +41417,7 @@
       "pieTam": 18.1,
       "sello": {
        "texto": "ACUSADO",
-       "tono": "rojo",
+       "clase": "represalia",
        "en": -1
       },
       "atenua": [
@@ -41092,7 +41444,7 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": -1,
-      "alto": 249,
+      "alto": 261,
       "atenua": [
        [
         -1,
@@ -41165,7 +41517,7 @@
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
       "sub": "Q, P. 88",
-      "tam": 24,
+      "tam": 26,
       "filete": "#5e6b4e",
       "atenua": [
        [
@@ -41214,7 +41566,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16480,
+      "x": 16520,
       "y": 1200,
       "ancho": 130,
       "en": -1,
@@ -41231,8 +41583,8 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14470,
-      "y": 1090,
+      "x": 14270,
+      "y": 1210,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -41299,7 +41651,7 @@
       "tam": 28,
       "filete": "#3E5C9E",
       "rot": 1,
-      "alto": 167,
+      "alto": 180,
       "atenua": [
        [
         -1,
@@ -41353,7 +41705,7 @@
        "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"
       ],
       "sub": "LA LISTA COMPLETA NO ESTÁ EN EL LIBRO · Q, P. 90",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         -1,
@@ -41382,7 +41734,7 @@
       "id": "CONSEJO",
       "tipo": "ficha",
       "x": 16970,
-      "y": 490,
+      "y": 470,
       "ancho": 420,
       "en": -1,
       "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
@@ -41390,7 +41742,7 @@
       "sub": "Q, N. 74",
       "tam": 28,
       "rot": -1,
-      "alto": 174,
+      "alto": 186,
       "atenua": [
        [
         -1,
@@ -41401,8 +41753,8 @@
      {
       "id": "COPIA",
       "tipo": "imagen",
-      "x": 17690,
-      "y": 880,
+      "x": 17630,
+      "y": 640,
       "ancho": 220,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png",
@@ -41421,7 +41773,7 @@
      {
       "id": "CITA74",
       "tipo": "tira",
-      "x": 16990,
+      "x": 16950,
       "y": 910,
       "ancho": 560,
       "en": -1,
@@ -41430,7 +41782,7 @@
        "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"
       ],
       "sub": "AMAT AL CONSEJO · Q, N. 74",
-      "tam": 24,
+      "tam": 26,
       "filete": "#7B2D18",
       "atenua": [
        [
@@ -41443,7 +41795,7 @@
       "id": "FIADOR",
       "tipo": "tira",
       "x": 16580,
-      "y": 1460,
+      "y": 1480,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -41451,7 +41803,7 @@
        "FIADOR = EL QUE RESPONDE POR OTRO CON SUS BIENES"
       ],
       "sub": "Q, P. 90",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         -1,
@@ -41462,8 +41814,8 @@
      {
       "id": "ALASTA_PRESO",
       "tipo": "foto",
-      "x": 16510,
-      "y": 830,
+      "x": 16430,
+      "y": 810,
       "ancho": 200,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-preso.png",
@@ -41471,7 +41823,7 @@
       "rot": -2,
       "sello": {
        "texto": "PRESO",
-       "tono": "gris",
+       "clase": "represalia",
        "en": -1
       },
       "atenua": [
@@ -41503,8 +41855,8 @@
      {
       "id": "VISITADOR",
       "tipo": "tira",
-      "x": 17380,
-      "y": 330,
+      "x": 17760,
+      "y": 890,
       "ancho": 560,
       "en": -1,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
@@ -41520,8 +41872,8 @@
      {
       "id": "RENTAS",
       "tipo": "tira",
-      "x": 18120,
-      "y": 900,
+      "x": 18040,
+      "y": 1000,
       "ancho": 460,
       "en": -1,
       "texto": "LA META: MÁS RENTAS PARA LA CORONA",
@@ -41570,7 +41922,7 @@
       "id": "TUPAC",
       "tipo": "foto",
       "x": 18320,
-      "y": 1250,
+      "y": 1350,
       "ancho": 290,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
@@ -41586,7 +41938,7 @@
       "pieTam": 17,
       "sello": {
        "texto": "APRESADO Y EJECUTADO",
-       "tono": "rojo",
+       "clase": "represalia",
        "en": -1
       },
       "atenua": [
@@ -41599,8 +41951,8 @@
      {
       "id": "TRADICION",
       "tipo": "tira",
-      "x": 17800,
-      "y": 1470,
+      "x": 18180,
+      "y": 1670,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -41712,7 +42064,7 @@
       "id": "INEFICACIA",
       "tipo": "tira",
       "x": 17860,
-      "y": 1620,
+      "y": 1500,
       "ancho": 480,
       "en": -1,
       "texto": [
@@ -41733,7 +42085,7 @@
       "id": "ABSUELTOS",
       "tipo": "tira",
       "x": 17860,
-      "y": 1750,
+      "y": 1830,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -41752,8 +42104,8 @@
      {
       "id": "GUIRIOR",
       "tipo": "foto",
-      "x": 18440,
-      "y": 1680,
+      "x": 18620,
+      "y": 1420,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
@@ -41762,7 +42114,7 @@
       "rot": -2,
       "sello": {
        "texto": "ABSUELTO",
-       "tono": "azul",
+       "clase": "estado",
        "en": -1
       },
       "atenua": [
@@ -41776,12 +42128,12 @@
       "id": "NINGUNA",
       "tipo": "tira",
       "x": 18390,
-      "y": 1890,
+      "y": 1970,
       "ancho": 620,
       "en": -1,
       "texto": "PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO",
       "sub": "Q, P. 95; PP. 111-112",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         -1,
@@ -41826,7 +42178,7 @@
       ],
       "sello": {
        "texto": "SIN PENA REGISTRADA",
-       "tono": "gris",
+       "clase": "hueco",
        "en": -1
       },
       "atenua": [
@@ -41839,7 +42191,7 @@
      {
       "id": "CORRUPTELAS",
       "tipo": "tira",
-      "x": 19020,
+      "x": 18980,
       "y": 1265,
       "ancho": 480,
       "en": -1,
@@ -41863,7 +42215,7 @@
       "en": -1,
       "texto": "CARGOS DE SU RESIDENCIA",
       "sub": "NO ES UNA SENTENCIA · Q, P. 106",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         -1,
@@ -41912,7 +42264,7 @@
      {
       "id": "DEMANDAS",
       "tipo": "tira",
-      "x": 19620,
+      "x": 19740,
       "y": 1790,
       "ancho": 480,
       "en": -1,
@@ -41930,7 +42282,7 @@
       "id": "HISTORIADOR",
       "tipo": "tira",
       "x": 18680,
-      "y": 2060,
+      "y": 2100,
       "ancho": 640,
       "en": -1,
       "texto": [
@@ -41958,7 +42310,7 @@
        "Y LOS QUE DENUNCIABAN (ALASTA; EL OFICIAL DE 1711)"
       ],
       "sub": "Q, P. 90; P. 96",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         -1,
@@ -41969,7 +42321,7 @@
      {
       "id": "EMPLEADOS",
       "tipo": "ficha",
-      "x": 20290,
+      "x": 20350,
       "y": 1600,
       "ancho": 400,
       "en": -1,
@@ -41981,10 +42333,10 @@
       "rot": -1,
       "sello": {
        "texto": "PRESOS Y SIN BIENES",
-       "tono": "gris",
+       "clase": "estado",
        "en": -1
       },
-      "alto": 196,
+      "alto": 356,
       "atenua": [
        [
         -1,
@@ -42082,7 +42434,7 @@
       "id": "V_CUENTA",
       "tipo": "ventana",
       "x": 21990,
-      "y": 1740,
+      "y": 1760,
       "ancho": 760,
       "en": -1,
       "pie": "LA CUENTA · 1750-1819",
@@ -42114,7 +42466,7 @@
       "id": "RESUMEN9",
       "tipo": "tira",
       "x": 21960,
-      "y": 2060,
+      "y": 2080,
       "ancho": 760,
       "en": -1,
       "texto": [
@@ -42144,7 +42496,7 @@
       "rot": -1.5,
       "sello": {
        "texto": "DEPUESTO",
-       "tono": "gris",
+       "clase": "estado",
        "en": 7.56
       },
       "exagera": {
@@ -42196,7 +42548,7 @@
       "sub": "Q, P. 121, N. 150",
       "tam": 28,
       "rot": 1.5,
-      "alto": 141,
+      "alto": 153,
       "atenua": [
        [
         29.95,
@@ -42225,7 +42577,11 @@
        ],
        [
         57.35,
-        136.23
+        90.38
+       ],
+       [
+        100.13,
+        134.61
        ]
       ]
      },
@@ -42242,7 +42598,7 @@
       "tam": 28,
       "filete": "#b3261e",
       "rot": -1,
-      "alto": 180,
+      "alto": 236,
       "atenua": [
        [
         29.95,
@@ -42287,6 +42643,10 @@
       "atenua": [
        [
         46.55,
+        90.38
+       ],
+       [
+        100.13,
         134.61
        ]
       ]
@@ -42300,7 +42660,7 @@
       "en": 30.7,
       "texto": "LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON",
       "sub": "DE LOS QUE QUIROZ COMPARA · P. 123",
-      "tam": 24,
+      "tam": 26,
       "filete": "#7B2D18",
       "atenua": [
        [
@@ -42309,14 +42669,14 @@
        ],
        [
         57.35,
-        134.61
+        136.23
        ]
       ]
      },
      {
       "id": "LASERNA",
       "tipo": "foto",
-      "x": 23940,
+      "x": 23900,
       "y": 1350,
       "ancho": 200,
       "en": 39.1,
@@ -42335,7 +42695,7 @@
       "id": "GOLPE",
       "tipo": "tira",
       "x": 24540,
-      "y": 1060,
+      "y": 1080,
       "ancho": 560,
       "en": 41.9,
       "texto": [
@@ -42347,7 +42707,11 @@
       "atenua": [
        [
         57.35,
-        136.23
+        90.38
+       ],
+       [
+        100.13,
+        134.61
        ]
       ]
      },
@@ -42363,14 +42727,10 @@
        "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"
       ],
       "sub": "Q, P. 115; P. 119; P. 129",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         57.35,
-        66.27
-       ],
-       [
-        90.38,
         136.23
        ]
       ]
@@ -42413,7 +42773,7 @@
      {
       "id": "OFICIAL",
       "tipo": "recorte",
-      "x": 23720,
+      "x": 23680,
       "y": 1420,
       "ancho": 190,
       "en": 67.02,
@@ -42430,7 +42790,7 @@
      {
       "id": "CAUDILLO",
       "tipo": "recorte",
-      "x": 24160,
+      "x": 24120,
       "y": 1280,
       "ancho": 190,
       "en": 69.1,
@@ -42460,7 +42820,7 @@
       "atenua": [
        [
         90.38,
-        136.23
+        134.61
        ]
       ]
      },
@@ -42568,6 +42928,7 @@
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
+         "clase": "cita",
          "respaldoAlfa": 0.86
         },
         {
@@ -42575,12 +42936,13 @@
          "texto": "RECREACIÓN",
          "x": 620,
          "y": 950,
-         "w": 210,
+         "w": 224,
          "en": 77.48,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         },
         {
@@ -42588,12 +42950,13 @@
          "texto": "77 AÑOS DESPUÉS DEL INFORME DE 1749",
          "x": 1330,
          "y": 460,
-         "w": 751,
+         "w": 754,
          "en": 80.82,
          "size": 34,
          "color": "#f3d58a",
          "fuente": "imprenta",
          "respaldo": true,
+         "clase": "cifra",
          "respaldoAlfa": 0.86
         },
         {
@@ -42614,12 +42977,13 @@
          "texto": "Q, P. 61 Y N. 3",
          "x": 1330,
          "y": 710,
-         "w": 291,
+         "w": 311,
          "en": 83.64,
-         "size": 24,
+         "size": 26,
          "color": "ocre",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         }
        ],
@@ -42667,12 +43031,12 @@
       "id": "DOSVECES",
       "tipo": "tira",
       "x": 25220,
-      "y": 920,
+      "y": 1180,
       "ancho": 380,
       "en": 94.16,
       "texto": "DOS PRÉSTAMOS EN LONDRES",
       "sub": "1822 Y ENERO DE 1825 · Q, PP. 138-139",
-      "tam": 24,
+      "tam": 26,
       "atenua": [
        [
         134.61,
@@ -42684,7 +43048,7 @@
       "id": "HERENCIA",
       "tipo": "tira",
       "x": 25220,
-      "y": 1140,
+      "y": 1320,
       "ancho": 380,
       "en": 100.88,
       "texto": [
@@ -42699,8 +43063,8 @@
      {
       "id": "V_PLAYA2",
       "tipo": "ventana",
-      "x": 25215,
-      "y": 1500,
+      "x": 25235,
+      "y": 1640,
       "ancho": 640,
       "en": 107.23,
       "pie": "LA MISMA PLAYA · 1825",
@@ -42860,12 +43224,13 @@
          "texto": "ENSEÑA BRITÁNICA · Q, P. 141 Y N. 33",
          "x": 960,
          "y": 1000,
-         "w": 630,
+         "w": 679,
          "en": 111.86,
-         "size": 24,
+         "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "fuente",
          "respaldoAlfa": 0.86
         }
        ],
@@ -42911,9 +43276,42 @@
       "tam": 34,
       "filete": "#c2a878",
       "rot": -1,
-      "alto": 171
+      "alto": 211
      }
     ],
+    "memoria": {
+     "marcas": [
+      {
+       "ano": 1780,
+       "texto": "1780",
+       "en": -1,
+       "sale": 4.84
+      },
+      {
+       "ano": 1784,
+       "texto": "1784",
+       "en": -1,
+       "sale": 55.76
+      },
+      {
+       "ano": 1786,
+       "texto": "1786",
+       "en": 4.84,
+       "sale": 78.2
+      },
+      {
+       "ano": 1821,
+       "texto": "1821",
+       "en": 55.76
+      },
+      {
+       "ano": 1777,
+       "texto": "1777",
+       "en": 78.2
+      }
+     ],
+     "cuentas": []
+    },
     "flechas": [
      {
       "de": [
@@ -42999,8 +43397,8 @@
        890
       ],
       "a": [
-       457,
-       736
+       427,
+       758
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -43141,11 +43539,11 @@
      {
       "de": [
        16234,
-       654
+       650
       ],
       "a": [
        16736,
-       542
+       527
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -43156,20 +43554,20 @@
      {
       "de": [
        16234,
-       735
+       738
       ],
       "a": [
-       16386,
-       787
+       16306,
+       765
       ],
       "tipo": "castigo",
       "texto": "PRESO EN VENGANZA",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.1,
+      "curva": -0.26,
       "pos": 0.68,
-      "aleja": 60
+      "aleja": 100
      },
      {
       "de": [
@@ -43195,11 +43593,11 @@
      },
      {
       "de": [
-       23966,
+       23935,
        1198
       ],
       "a": [
-       24025,
+       24014,
        858
       ],
       "tipo": "cargo",
@@ -43222,7 +43620,7 @@
       ],
       "a": [
        600,
-       556
+       534
       ],
       "en": -1
      }

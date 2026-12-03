@@ -423,20 +423,36 @@ export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rot
   const TAM = 26;
   const ocupado: [number, number][] = [[xc - anchoRotulo / 2 - 10, xc + anchoRotulo / 2 + 10]];
   const libre = (a: number, b: number) => ocupado.every(([c, d]) => b < c || a > d);
+  // la cuenta nombra el extremo que no es el cursor («1758 · 23 AÑOS»): así se lee de dónde a dónde aunque las cuñas estén juntas
   const cuentas = (memoria?.cuentas ?? []).filter((c) => c.k > 0).map((c) => {
     const x0 = px(Math.min(c.de, c.a)), x1 = px(Math.max(c.de, c.a));
-    const w = anchoMono(c.texto, TAM) + TAM * 0.8;
-    let xm = clamp((x0 + x1) / 2, M + w / 2, ancho - M - w / 2);
-    if (!libre(xm - w / 2, xm + w / 2)) xm = xc + Math.sign(xm - xc || 1) * (anchoRotulo / 2 + w / 2 + 16);
+    const otro = Math.abs(px(c.de) - xc) > Math.abs(px(c.a) - xc) ? c.de : c.a;
+    const rotuloCuenta = `${otro} · ${c.texto}`;
+    const w = anchoMono(rotuloCuenta, TAM) + TAM * 0.8;
+    const lado = Math.sign(px(otro) - xc) || 1;
+    let xm = clamp(px(otro), M + w / 2, ancho - M - w / 2);
+    if (!libre(xm - w / 2, xm + w / 2)) xm = xc + lado * (anchoRotulo / 2 + w / 2 + 16);
     ocupado.push([xm - w / 2 - 8, xm + w / 2 + 8]);
-    return { ...c, x0, x1, xm, w };
+    return { ...c, x0, x1, xm, w, otro, rotuloCuenta };
   });
-  const marcas = (memoria?.marcas ?? []).filter((m) => m.k > 0 && Math.abs(px(m.ano) - xc) > 14).map((m) => {
+  const nombradas = new Set(cuentas.map((c) => c.otro));
+  // una marca sin lugar justo encima de su cuña se corre hacia afuera (lejos del cursor) hasta 360 px, con un guion hasta la cuña
+  // la más cercana al cursor elige primero, para que las pestañas corridas conserven el orden de sus años; una marca que no
+  // encuentra lugar no se dibuja (una cuña sin su fecha no se lee) salvo que sea el extremo de una cuenta
+  const marcas = (memoria?.marcas ?? []).filter((m) => m.k > 0 && Math.abs(px(m.ano) - xc) > 14)
+    .sort((a, b) => Math.abs(px(a.ano) - xc) - Math.abs(px(b.ano) - xc)).map((m) => {
     const x = px(m.ano), w = anchoMono(m.texto, TAM) + TAM * 0.6;
-    const ve = libre(x - w / 2, x + w / 2);
-    if (ve) ocupado.push([x - w / 2 - 6, x + w / 2 + 6]);
-    return { ...m, x, w, ve };
-  });
+    const lado = Math.sign(x - xc) || 1;
+    let xt: number | null = null;
+    if (!nombradas.has(m.ano)) {
+      for (let d = 0; d <= 360 && xt === null; d += 10) {
+        const c = clamp(x + lado * d, M + w / 2, ancho - M - w / 2);
+        if (libre(c - w / 2, c + w / 2)) xt = c;
+      }
+    }
+    if (xt !== null) ocupado.push([xt - w / 2 - 6, xt + w / 2 + 6]);
+    return { ...m, x, w, ve: xt !== null, xt: xt ?? x };
+  }).filter((m) => m.ve || nombradas.has(m.ano));
   return (
     <div style={{ position: 'absolute', left: 0, top: arriba ? 10 - (1 - k) * 110 : alto - 88 + (1 - k) * 100, width: ancho, height: 88, opacity: clamp(k * 1.5) }}>
       <div style={{ position: 'absolute', left: M - 26, top: 34, width: ancho - 2 * M + 52, height: H, background: 'rgba(235,226,207,.94)', boxShadow: '0 2px 6px rgba(0,0,0,.5)' }} />
@@ -451,6 +467,7 @@ export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rot
             {c.xm < c.x0 || c.xm > c.x1 ? <line x1={c.xm} x2={clamp(c.xm, c.x0, c.x1)} y1={30} y2={29} strokeDasharray="3 3" /> : null}
           </g>
         ))}
+        {marcas.filter((m) => m.ve && Math.abs(m.xt - m.x) > 4).map((m) => <line key={`ml${m.ano}`} x1={m.xt} y1={27} x2={m.x} y2={31} stroke={TINTA_MEMORIA} strokeWidth={2} strokeDasharray="3 3" opacity={OPACIDAD_MEMORIA * m.k} />)}
         {/* el cursor: una cuña de latón sobre la tira */}
         <path d={`M${xc} ${34 + H - 7} L${xc - 13} ${30} L${xc + 13} ${30} Z`} fill="#a8862f" stroke="#4a3413" strokeWidth={2} strokeLinejoin="round" />
       </svg>
@@ -458,10 +475,10 @@ export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rot
         <div key={a} style={{ position: 'absolute', left: px(a) + 5, top: 38, fontFamily: fuente.mono, fontSize: 21, lineHeight: 1, color: TINTA, opacity: 0.8 }}>{a}</div>
       )))}
       {marcas.filter((m) => m.ve).map((m) => (
-        <div key={`mt${m.ano}`} style={{ position: 'absolute', left: m.x - m.w / 2, top: -2, width: m.w, textAlign: 'center', opacity: OPACIDAD_MEMORIA * m.k }}><PestanaMemoria texto={m.texto} tam={TAM} /></div>
+        <div key={`mt${m.ano}`} style={{ position: 'absolute', left: m.xt - m.w / 2, top: -2, width: m.w, textAlign: 'center', opacity: OPACIDAD_MEMORIA * m.k }}><PestanaMemoria texto={m.texto} tam={TAM} /></div>
       ))}
       {cuentas.map((c) => (
-        <div key={`ct${c.de}-${c.a}`} style={{ position: 'absolute', left: c.xm - c.w / 2, top: -2, width: c.w, textAlign: 'center', opacity: OPACIDAD_MEMORIA * c.k }}><PestanaMemoria texto={c.texto} tam={TAM} fuerte /></div>
+        <div key={`ct${c.de}-${c.a}`} style={{ position: 'absolute', left: c.xm - c.w / 2, top: -2, width: c.w, textAlign: 'center', opacity: OPACIDAD_MEMORIA * c.k }}><PestanaMemoria texto={c.rotuloCuenta} tam={TAM} fuerte /></div>
       ))}
       <div style={{ position: 'absolute', left: clamp(xc - anchoRotulo / 2, M - 20, ancho - M + 20 - anchoRotulo), top: 0, width: anchoRotulo, textAlign: 'center', background: '#a8862f', color: '#231a12',
         fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1, padding: '5px 0 4px', boxShadow: 'inset 0 0 0 1.5px #4a3413, 0 2px 4px rgba(0,0,0,.45)', whiteSpace: 'nowrap' }}>{texto}</div>

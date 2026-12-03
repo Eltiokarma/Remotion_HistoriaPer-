@@ -33,6 +33,12 @@ export type Estilo = {
   forma: string;
   cuerpo: Cuerpo;
   color: string;
+  /**
+   * Letra del rótulo, si no es `color` (DIRECCION_EXPEDIENTE §24.2): el rótulo atenuado tiene que seguir en 4,5:1. Se oscurece
+   * solo la letra; el trazo conserva su tono, que es lo que lo separa de los vecinos de la galería (medido el 3 de diciembre de
+   * 2026: oscurecer también el trazo acercaba «favor» a «castigo» a 0,037 en OKLab y a 0,012 con tritanopía simulada).
+   */
+  letra?: string;
   /** Grosor de la línea o ancho de la cinta (px a escala 1). */
   ancho: number;
   /** Curvatura por defecto (fracción de la distancia, + a la izquierda del sentido). */
@@ -73,7 +79,7 @@ export const ESTILO_RELACION: Record<TipoRelacion, Estilo> = {
     porque: 'golpes repetidos que empujan: la sentencia. Gris de hierro',
   },
   flujo: {
-    forma: 'hueca, en curva', cuerpo: 'hueca', color: '#7d5a12', ancho: 26, curva: 0.3, dosPuntas: false,
+    forma: 'hueca, en curva', cuerpo: 'hueca', color: '#7d5a12', letra: '#6a4c0f', ancho: 26, curva: 0.3, dosPuntas: false,
     porque: 'un cauce por donde corre algo (plata, azogue, guano): se ve el canal, no la mano',
   },
   contrato: {
@@ -85,7 +91,7 @@ export const ESTILO_RELACION: Record<TipoRelacion, Estilo> = {
     porque: 'un rasgón: lo que se arranca por la fuerza. Vino oscuro, lejos del rojo del dinero (se mide la diferencia)',
   },
   favor: {
-    forma: 'con lazo', cuerpo: 'lazo', color: '#4f6470', ancho: 5, curva: 0.12, dosPuntas: false,
+    forma: 'con lazo', cuerpo: 'lazo', color: '#4f6470', letra: '#3f5260', ancho: 5, curva: 0.12, dosPuntas: false,
     porque: 'una línea que da una vuelta para pasar adelante: la puerta que se abre antes, sin pago a la vista',
   },
 };

@@ -640,3 +640,76 @@ Lo que sigue son las reglas que salen de ahí. Las marcadas *(por construir)* to
 **Orden para el A7 del Ep. 1 y para los demás episodios.** Primero se cierran en datos y motor los puntos 1 a 8, con cuadros
 sueltos; después se integra el sonido; al final, un solo render. El Ep. 2 no se renderiza de nuevo hasta que su constructor
 pase con el motor nuevo (21 errores pendientes, `revision_A6_2026-12-03.md` §7) y tenga aplicadas §20 a §23.
+
+## 24. Texto, sellos y riel con memoria (construido el 3 de diciembre de 2026)
+
+Responde a §23 y a la auditoría `005-…/auditoria_texto_sellos_2026-12-03.md`. Son reglas del motor: valen para todos los
+episodios, y el constructor falla si no se cumplen. Revisión con los cuadros: `005-…/revision_A7_motor_2026-12-03.md`.
+
+**24.1 El sello.** (`components/expediente/Acta.tsx`: `SelloCae`, `SelloTinta`, `selloDe`; `escenas/Riel/Escena.tsx`:
+`capaSello`; `scripts/riel_motor.py`: `_sello`, `_sellos_legibles`; `scripts/riel_compone.py`: `clase_sello`, `sello_letra`)
+
+1. Fuera del acta, todo sello lleva su parche de papel (`#efe7d6` al 88 %), cae en la franja del pie de la pieza (82 % de
+   la foto; en la ficha, una franja que el constructor le reserva) y va por encima de la utilería.
+2. No se atenúa con la pieza: sigue su opacidad de entrada y salida, y solo baja el brillo a 0,9 cuando la pieza se apaga.
+3. Su letra mide al menos **28 px de pantalla** desde que cae hasta 1,5 s después. Si no llega, el constructor ensancha el
+   sello (hasta 1,1 × la foto, 0,92 × la ficha); si ni así llega, es error: hay que acercar la cámara.
+4. Cuatro clases, por forma, todas en tinta negra `#1e1712`:
+
+   | Clase | Forma | Cuándo |
+   |---|---|---|
+   | `estado` | rectángulo de marco grueso | pena o decisión del Estado (SEPARADO, DEPUESTO, ABSUELTO) |
+   | `represalia` | óvalo de doble filete | castigo a quien denunció (el bando `denuncio` lo da solo) |
+   | `hueco` | marco punteado, letra más fina | el registro calla (SIN PENA REGISTRADA, NO CONSTA) |
+   | `sigue` | banderín | el caso sigue (CONTINÚA) |
+
+   El rojo `#b3261e` es solo para IMPUNE. Ningún sello va en azul ni en almagre: son los colores de los bandos.
+5. Los datos dan la clase (`clase`) o la deja deducir el motor por la palabra y el bando (solo reconoce IMPUNE,
+   CONTINÚA y las frases de hueco de `riel_compone.HUECOS`; lo demás es `estado`, o `represalia` si el bando es `denuncio`). Un sello con `tono` en los datos
+   del constructor es error; en `escenas.json` viejos, `tono` se sigue leyendo y se traduce a clase.
+
+**24.2 La letra.** (`components/texto/Cifras.tsx`; `escenas/Riel/Escena.tsx`; `escenas/Mesa/Escena.tsx`;
+`components/expediente/Linea.tsx`; `scripts/riel_compone.py`)
+
+1. Las cifras van en cifras alineadas: Playfair Display 600 con `lining-nums`, al mismo cuerpo que el texto (IM Fell no
+   las tiene). `riel_compone.ancho_texto` las mide con esa fuente.
+2. El nivel 3 (fuentes, segunda línea de etiqueta, `sub` de las piezas, título de tramo) mide **26 px** y va en Plex Mono
+   SemiBold; sobre papel, en `#4f3c22`.
+3. Cabecera SIN BANDO en `#5e4f3c`; ACUSADO, palabra sobre almagre liso, sin raya debajo. Rótulos de flecha «favor» y
+   «flujo»: solo la letra se oscurece (`letra` en `relaciones.ts`); el trazo queda igual.
+4. `riel_comprueba` mide la letra de las piezas también **atenuadas** y falla si alguna baja de 4,5:1.
+
+**24.3 La caída del sello.** (`Acta.tsx`: `caidaSello`) El parche llega 2 cuadros antes que la tinta. La tinta toca y su
+opacidad sube del 70 % al 100 % en 0,25 s después del contacto: se asienta. Sin deformar la letra.
+
+**24.4 La entrada por tipo de dato.** (`Mesa/Escena.tsx`: `ENTRADA`; `riel_compone.py`: `clase_texto`, `entrada_dura`;
+`riel_motor.py`: `_fechas_al_cursor`)
+
+| Dato | Entrada |
+|---|---|
+| fecha | 0,2 s, ligera, desde el lado de donde viene el cursor; si el cursor del riel está andando, espera a que se detenga |
+| cifra | 0,3 s, asienta 2 px; nunca cuenta desde cero |
+| cita | primero «, después cada renglón con 0,25 s de desfase, solemne |
+| concepto | el término; 0,3 s después, « = definición» desde la derecha |
+| fuente | 0,2 s, fundido |
+
+El constructor deduce la clase del texto; los datos pueden fijarla con `clase`. El nombre de una persona escrito a máquina
+va solo en las actas. **El tiempo de lectura se cuenta desde que la entrada termina.**
+
+**24.5 Énfasis y apagado.** (`Mesa/Escena.tsx`; `riel_compone.py`: `contraste_apagado`) Un cartel lleva a lo más **una**
+palabra o cifra en color (`enfasis`); el resto, en papel. Un texto que se apaga pierde color y brillo hasta 0,85, nunca por
+debajo de 4,5:1 (el constructor lo mide).
+
+**24.6 El riel con memoria.** (`Linea.tsx`: `MemoriaMundo`, `RielCuadro`; `riel_motor.py`: `hito`, `cuenta`, `_memoria`)
+
+1. Además del cursor, el riel muestra las **dos fechas anteriores ya nombradas por la voz**: cuña hueca y pestaña de papel,
+   al 75 % de opacidad. Una fecha deja memoria solo si la voz dice su año (en palabras, dentro de la frase del ancla) y
+   desde ese segundo. Todo sale de `linea.json`.
+2. `S.cuenta(desde, hasta, ancla=…)` agrega la distancia («23 AÑOS»), calculada de `linea.json`. Si alguna de las dos
+   fechas no se dijo todavía, es error. En el riel de cuadro, la pestaña de la cuenta nombra el otro extremo
+   («1758 · 23 AÑOS»).
+3. Las pestañas no pisan el cursor ni el rótulo del tramo: se corren hacia afuera; una marca que no encuentra lugar no se
+   dibuja.
+
+**24.7 Familias por nivel (solo muestra).** `riel_compone.FAMILIAS_POR_NIVEL` (imprenta, máquina, mono) se aplica solo con
+`--familias`. La bandera queda apagada hasta que Gerson vea `out/cuadros/a7-familias-muestra.jpg`.

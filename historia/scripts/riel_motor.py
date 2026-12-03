@@ -824,9 +824,14 @@ def _esc_memoria(self):
         t0 = c["en"] if c["en"] is not None else self.A(c["ancla"]) if c["ancla"] else None
         if t0 is None:
             raise SystemExit(f"{self.s}: la cuenta desde {c['desde']} no tiene ancla ni `en`")
+        de = EP.ano_de_hito[c["desde"]]
+        # el ancla es la frase que dice la fecha: la cuenta espera a que la voz termine de decirla (hasta 2 s después del ancla)
+        listo = [(tt, st) for tt, st in historia if tt <= t0 + 2.0 and de in [x for x, _ in st]
+                 and (not c["hasta"] or EP.ano_de_hito[c["hasta"]] in [x for x, _ in st])]
+        if listo:
+            t0 = max(t0, listo[0][0])
         dicho = [st for tt, st in historia if tt <= t0 + 0.01][-1]
         anos = [a for a, _ in dicho]
-        de = EP.ano_de_hito[c["desde"]]
         a = EP.ano_de_hito[c["hasta"]] if c["hasta"] else (anos[-1] if anos else None)
         if a is None or de not in anos or a not in anos:
             EP.errores.append(f"{self.s}: la cuenta {c['desde']} → {c['hasta'] or 'la última fecha'} pide una fecha que la voz todavía no dijo a los {t0:.1f} s (dichas: {anos[-4:]})")

@@ -2602,6 +2602,89 @@
         "maquina": "contenedor"
       },
       "nota": "Sin render de video: cuadros sueltos en varias tandas (renderStill), más la imagen aplanada de la ventana de la cuenta. s06 pasa de 102,5 a 139,2 s de voz (+36,7) y s09 de 63,8 a 102,0 s (+38,2); el episodio, a 19:33,5 según la escaleta (con un respiro de 2 s en s09). Higgsfield: 6 créditos (3 hojas). ElevenLabs: unos 12 300 caracteres (9 candidatas; no se midió el saldo). La hora de inicio del agente es aproximada (primer archivo de la sesión). v6.1 (tarde): cola de s06 con el texto aprobado por Gerson (tercera pasada de cotejo con 3 correcciones mínimas), toma nueva de la cola que arranca a +0,2 st de «y perdió», s06 en 135,2 s y el episodio en 19:29; Túpac Amaru de pie (candidata E) en la ESC 7."
+    },
+    {
+      "id": "e1i-ep1-musica-v2",
+      "fase": "e1",
+      "titulo": "Ep. 1: música v2 montada por escena con las pistas de Suno",
+      "entregable": "Música por escena con entradas y salidas, ducking por frase calculado sobre la voz, silencio de «y perdió» limpio y tema anclado al negro final; mezcla de audio y tres extractos para revisar.",
+      "estado": "hecho",
+      "depende_de": [
+        "e1h-ep1-revision-s06-s09"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/musica_v2_2026-12-03.md",
+        "historia/videos/005-la-plata-y-el-mercurio/musica_v2.json",
+        "historia/scripts/mezcla_audio.py"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": "≈ 33 min (agente Opus 5.5)",
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "Subidas de 8 dB o más: 98 → 45 (26 sin clasificar, falta oído). Tema del canal provisional. La música queda 21–23 dB bajo la voz: falta declarar la excepción de ducking. Licencia de Suno [VERIFICAR]. Sin render de video."
+    },
+    {
+      "id": "e1j-ep1-expresiones-regeneradas",
+      "fase": "e1",
+      "titulo": "Ep. 1: seis piezas flojas de recursos v7 regeneradas",
+      "entregable": "Viejo minero, corregidor, Escobedo retirado, Felipe IV 02, Castelldosrius 04 y 05 y el comprador de 1633, recortadas, en R2 y documentadas.",
+      "estado": "hecho",
+      "depende_de": [
+        "e1h-ep1-revision-s06-s09"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/recursos_v7.md",
+        "historia/videos/005-la-plata-y-el-mercurio/recortar_v7.py",
+        "historia/videos/005-la-plata-y-el-mercurio/medidas_v7.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": "≈ 26 min (agente Opus 5.5)",
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "7 generaciones. Siguen sin integrar en las escenas (tanda 2 del motor)."
+    },
+    {
+      "id": "e1k-ep1-motor-a7-sellos-texto-riel",
+      "fase": "e1",
+      "titulo": "Motor A7: sellos, texto y riel con memoria",
+      "entregable": "Sellos con parche de papel y cuatro clases por forma (rojo solo para IMPUNE); cifras alineadas, letra chica mayor y más oscura, entrada por tipo de dato y un énfasis por cartel; el riel muestra las dos fechas anteriores y los años entre ellas. Dirección §24.",
+      "estado": "hecho",
+      "depende_de": [
+        "e1h-ep1-revision-s06-s09"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/revision_A7_motor_2026-12-03.md",
+        "historia/videos/DIRECCION_EXPEDIENTE.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": "≈ 44 min (agente Opus 5.5)",
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "Solo cuadros sueltos (renderStill). Familias por nivel: solo muestra tras la bandera --familias, a la espera de Gerson. Abierto: letra chica ocre en ventana a 4,46:1; la entrada de REPARTO no se ve; el Ep. 2 necesita quitar el tono de sus sellos al regenerarse."
     }
   ]
 }
