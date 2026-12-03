@@ -299,6 +299,18 @@ Las 2.283 palabras se cotejaron en las ocho pistas. El informe identifica la tom
 
 ---
 
+<a id="bloque-e-v4"></a>
+
+## Bloque E · Música, efectos y ambientes del guion v4
+
+3 de diciembre de 2026. El plan usa las ocho tomas verificadas del bloque D. Cada entrada remite a una frase y al segundo en el MP3 original, o a una acción de montaje como el negro final. Las decisiones de nivel, las pausas y las transiciones aplican la auditoría del episodio 1. [Plan por escena](sonido_v4.md) · [Auditoría de sonido del episodio 1](../005-la-plata-y-el-mercurio/auditoria_sonido_2026-12-03.md)
+
+**Música de Suno.** Se conservaron las cinco composiciones del episodio 3 y el tema común escritos para la biblioteca del canal. El documento del episodio recoge los campos STYLE y LYRICS, la función musical y la duración deseada. La generación y elección de los WAV corresponden a Gerson. **[VERIFICAR] Uso comercial de cada toma seleccionada.** Al recibirla, registrar aquí el nombre del archivo, enlace de Suno, fecha de generación y plan de la cuenta en esa fecha. [Prompts de Suno](musica_suno_v4.md) · [Biblioteca de la serie](../../musica/prompts-suno-ep1-a-ep4.md)
+
+**Efectos y ambientes de Higgsfield.** Se generaron expresamente para este episodio con Mirelo. La mesa, las islas de Chincha, el trabajo con pala, los roces de los expedientes, la pluma, el reloj, el sello, la grava y las mascotas son recreaciones sonoras. Los 18 efectos proceden de 18 tomas. Cada uno de los dos ambientes combina dos tomas de 30 s. Para cada fuente, el banco guarda el prompt literal, el identificador de generación, la fecha y la huella del archivo. Los 20 MP3 de montaje son archivos de audio pequeños del episodio. **[VERIFICAR] Licencia comercial de los efectos y ambientes de Higgsfield/Mirelo para su publicación en YouTube.** [Archivos, prompts y procedencia](sonido_v4.json)
+
+---
+
 ## Historial de fuentes del borrador que se numeró 002
 
 Consulta: 9 de noviembre de 2026. Base narrativa: fichas de lectura existentes y contraste con publicaciones académicas o institucionales en internet. No se descargaron libros, imágenes ni videos.

@@ -2421,6 +2421,35 @@
       "nota": "Se usó Gerson prueba en Higgsfield con MiniMax. Los ocho archivos miden −16,0 LUFS a una décima. El mayor salto fue de 2,00 semitonos. La repetición de la escena 5 dejó su entrada en +1,70. El uso comercial de la voz queda pendiente de verificación."
     },
     {
+      "id": "ep3-bloque-e-sonido-v4",
+      "fase": "e2",
+      "titulo": "Ep. 3 · La deuda defraudada · Música por escena, efectos y ambientes",
+      "entregable": "Plan de sonido anclado a las ocho tomas del guion v4, cinco prompts de Suno y el tema del canal, 18 efectos y dos ambientes de Higgsfield.",
+      "estado": "hecho",
+      "depende_de": [
+        "ep3-bloque-d-voz-v4"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/musica_suno_v4.md",
+        "historia/videos/003-la-deuda-defraudada/sonido_v4.md",
+        "historia/videos/003-la-deuda-defraudada/sonido_v4.json",
+        "historia/public/videos/003-la-deuda-defraudada/sonido/higgsfield/amb-chincha.mp3"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Los dos ambientes forman bucles de 62,5 s a −30 LUFS. El vale de Novoa queda en silencio durante 2 s y el tema del canal entra en el negro. Gerson genera la música en Suno. Las licencias de uso comercial siguen pendientes."
+    },
+    {
       "id": "lab-19-mascotas",
       "fase": "e2",
       "titulo": "Las mascotas dentro del video: respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19)",
@@ -2859,6 +2888,37 @@
       "nota": "22 hojas de Higgsfield (gpt_image_2_6) → 126 piezas: 56 bustos de 12 personajes, 26 medallones de silueta y 44 cuadros de 6 ciclos; 56,5 créditos (por tarifa y por saldo: 2936,18 → 2879,68). Subidas a R2 (Sin subir: 0). Sin aprobar por Gerson ni montadas; licencia de Higgsfield [VERIFICAR antes de publicar]."
     },
     {
+      "id": "e2m-saqueo-recursos-v8",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: recursos v8 (las imágenes que seguían con sustituto: abogado de la Corona, Olmedo y Paredes, recorte de 1823, sombreros del consignatario)",
+      "entregable": "historia/videos/002-saqueo-patriota/recursos_v8.md, recortar_v8.py y fuentes.md (Recursos v8); imágenes en R2",
+      "estado": "hecho",
+      "depende_de": [
+        "e2g-saqueo-recursos-v7"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/recursos_v8.md",
+        "historia/videos/002-saqueo-patriota/recortar_v8.py",
+        "historia/videos/002-saqueo-patriota/medidas_v8.json",
+        "historia/videos/002-saqueo-patriota/contactos_v8.jpg",
+        "historia/videos/002-saqueo-patriota/fuentes.md",
+        "historia/recursos/manifiesto.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Inventario: el A3 ya tenía en R2 todo lo que nombra y el guion v6 no pide imágenes nuevas; faltaban 4 piezas con sustituto o ficha sin foto. 3 hojas de Higgsfield (gpt_image_2_6, 2k) → 11 piezas (6 medallones de silueta, 2 recortes de periódico, 3 sombreros de papel); 6 créditos de un tope de 120, medidos por transacciones (3 × GPT Image 2.6 a −2) y por saldo (2654,17 → 2648,17). Un recorte con anacronismo (torre tipo Big Ben) se descartó y se regeneró. Subidas a R2 (Sin subir: 0). Sin montar (sesión «pantalla») ni aprobar por Gerson; licencia de Higgsfield [VERIFICAR antes de publicar]."
+    },
+    {
       "id": "e2h-saqueo-voz-s01-s02",
       "fase": "e2",
       "titulo": "Ep. 2 Saqueo patriota: voz completa del guion v6 con «Joder Jolines» de Higgsfield (cierre A de s01 contra el salto de tono s01→s02)",
@@ -3058,6 +3118,60 @@
         "maquina": "contenedor"
       },
       "nota": "Huecos de silencio digital: 34 → 1 (el silencio deliberado de «y perdió», intacto). Sin render de video: falta oír en render si el tono de sala hace clic al dar la vuelta en s06, s08 y s09. Faltan en la biblioteca: destello del oro, quintales de azogue, murmullo del juicio, rebuzno de la mula, lentes que caen, gorra, barreta, la pella, la muela, el ala del cuervo y el oleaje de la ESC 1. Licencias [VERIFICAR]."
+    },
+    {
+      "id": "e2l-saqueo-rigor",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes",
+      "entregable": "historia/videos/002-saqueo-patriota/rigor_2026-12-03.md, correcciones_pantalla_2026-12-03.md; linea.json y fuentes.md",
+      "estado": "hecho",
+      "depende_de": [
+        "e2i-saqueo-revision-guion-v5"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/rigor_2026-12-03.md",
+        "historia/videos/002-saqueo-patriota/correcciones_pantalla_2026-12-03.md",
+        "historia/videos/002-saqueo-patriota/linea.json",
+        "historia/videos/002-saqueo-patriota/fuentes.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "15 [VERIFICAR] siguen abiertos: Quiroz no da esos años y la red de la sesión bloqueó todas las fuentes web (Commons, Fénix, Cambridge, archive.org), así que cada uno lleva la cita nueva y la fuente que haría falta. Corregidas 4 páginas de fuente y quitada la flecha del juicio. Correcciones de pantalla entregadas a la sesión «pantalla». Las tres imágenes siguen sin cotejo (la candidata para Cochrane es la mezzotinta de Turner de 1809, sin licencia leída)."
+    },
+    {
+      "id": "e2k-saqueo-pantalla-a7",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: animatic al día con el motor A7 (avisos de §24, gestos y ciclos v7, sellos por clase, referencias en la esquina)",
+      "entregable": "historia/videos/002-saqueo-patriota/animatic_escenas.py, animatic_construir.py, escenas.json, música a3 y revision_A4_pantalla_2026-12-03.md",
+      "estado": "en_curso",
+      "depende_de": [
+        "e2g-saqueo-recursos-v7",
+        "e2i-saqueo-revision-guion-v5"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "En curso."
     },
     {
       "id": "e5-manuscrito-tramo-iv",

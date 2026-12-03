@@ -3002,6 +3002,7 @@
          "fuente": "imprenta",
          "respaldo": true,
          "rot": -4,
+         "enfasis": "IMPAGO",
          "clase": "cifra",
          "respaldoAlfa": 0.86
         }
@@ -6767,6 +6768,19 @@
       "bando": "investigado",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": 6.84,
+        "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
+        "origen": 1094,
+        "recorte": {
+         "cx": 0.4159,
+         "cy": 0.3507,
+         "ancho": 0.5232
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         19.0,
@@ -6852,7 +6866,7 @@
          "x": 960,
          "y": 930,
          "w": 1097,
-         "en": 9.34,
+         "en": 8.54,
          "size": 34,
          "color": "papel",
          "fuente": "maquina",
@@ -6862,16 +6876,18 @@
         },
         {
          "tipo": "texto",
-         "texto": "UN EJÉRCITO QUE VIENE DE CHILE · MARKHAM 1892, P. 245",
-         "x": 960,
+         "texto": "UN EJÉRCITO QUE VIENE DE CHILE",
+         "x": 780,
          "y": 830,
-         "w": 976,
-         "en": 10.14,
+         "w": 574,
+         "en": 9.34,
          "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
+         "ref": "MARKHAM 1892, P. 245",
          "clase": "fuente",
+         "refTam": 13,
          "respaldoAlfa": 0.86
         }
        ],
@@ -9691,11 +9707,11 @@
      {
       "en": 19.13,
       "dura": 0.95,
-      "x": 7320,
-      "y": 1508,
-      "escala": 1.3,
+      "x": 7732,
+      "y": 1647,
+      "escala": 0.842,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: VECINOS"
+      "motivo": "va a lo que nombra la voz: VECINOS, VECINOS_FIG, LIMA21"
      },
      {
       "en": 23.23,
@@ -9718,7 +9734,7 @@
      {
       "en": 42.55,
       "dura": 1.25,
-      "x": 8300,
+      "x": 8780,
       "y": 1804.0,
       "escala": 2.857,
       "peso": "pesado",
@@ -9727,25 +9743,25 @@
      {
       "en": 80.44,
       "dura": 1.3,
-      "x": 8121,
-      "y": 1700,
-      "escala": 1.24,
+      "x": 8340,
+      "y": 1605,
+      "escala": 0.968,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_VALLE, CARRIL_B, VECINOS"
      },
      {
       "en": 82.24,
       "dura": 0.95,
-      "x": 7916,
-      "y": 1932,
-      "escala": 0.737,
+      "x": 8899,
+      "y": 1605,
+      "escala": 0.968,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: REALISTAS, PREMIO, OFICIALES"
+      "motivo": "va a lo que nombra la voz: OFICIALES, V_VALLE, CARRIL_B"
      },
      {
       "en": 86.99,
       "dura": 0.95,
-      "x": 7072,
+      "x": 7292,
       "y": 1765,
       "escala": 1.1,
       "peso": "pesado",
@@ -9754,7 +9770,7 @@
      {
       "en": 94.63,
       "dura": 0.95,
-      "x": 8690,
+      "x": 8810,
       "y": 1647,
       "escala": 1.3,
       "peso": "pesado",
@@ -9763,7 +9779,7 @@
      {
       "en": 97.67,
       "dura": 1.25,
-      "x": 9440,
+      "x": 9920,
       "y": 1824.0,
       "escala": 3.243,
       "peso": "pesado",
@@ -9772,7 +9788,7 @@
      {
       "en": 104.42,
       "dura": 1.3,
-      "x": 9360,
+      "x": 9840,
       "y": 1701,
       "escala": 1.253,
       "peso": "solemne",
@@ -10954,6 +10970,19 @@
       "bando": "investigado",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
+        "origen": 1094,
+        "recorte": {
+         "cx": 0.4159,
+         "cy": 0.3507,
+         "ancho": 0.5232
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -11059,7 +11088,7 @@
         14.68
        ],
        [
-        19.13,
+        23.23,
         112.44
        ]
       ]
@@ -11138,6 +11167,10 @@
       "atenua": [
        [
         0.05,
+        19.13
+       ],
+       [
+        23.23,
         80.44
        ],
        [
@@ -11160,6 +11193,14 @@
       "atenua": [
        [
         0.05,
+        19.13
+       ],
+       [
+        23.23,
+        80.44
+       ],
+       [
+        86.99,
         112.44
        ]
       ]
@@ -11242,6 +11283,30 @@
        "clase": "estado",
        "en": 38.26
       },
+      "expresiones": [
+       {
+        "en": 15.43,
+        "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-01-neutral.png",
+        "origen": 932,
+        "recorte": {
+         "cx": 0.4973,
+         "cy": 0.4502,
+         "ancho": 0.6259
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 17.44,
+        "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
+        "origen": 932,
+        "recorte": {
+         "cx": 0.4973,
+         "cy": 0.4502,
+         "ancho": 0.6259
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         37.56,
@@ -11282,6 +11347,147 @@
       "rot": -1,
       "ref": "Q, P. 131 Y N. 5",
       "alto": 162,
+      "atenua": [
+       [
+        37.56,
+        80.44
+       ],
+       [
+        82.24,
+        112.44
+       ]
+      ]
+     },
+     {
+      "id": "VECINOS_FIG",
+      "tipo": "recorte",
+      "x": 8160,
+      "y": 1820,
+      "ancho": 420,
+      "en": 20.18,
+      "src": "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+      "prop": 1.402,
+      "z": 45,
+      "desde": [
+       -260,
+       0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "dx": -95,
+        "dy": 143,
+        "w": 193,
+        "voltea": false,
+        "arranca": 20.91,
+        "pausas": [
+         [
+          23.23,
+          24.18
+         ],
+         [
+          37.56,
+          38.51
+         ],
+         [
+          42.55,
+          43.8
+         ],
+         [
+          80.44,
+          81.74
+         ],
+         [
+          82.24,
+          83.19
+         ],
+         [
+          86.99,
+          87.94
+         ],
+         [
+          94.63,
+          95.58
+         ],
+         [
+          97.67,
+          98.92
+         ],
+         [
+          104.42,
+          105.72
+         ]
+        ]
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 4,
+        "bucle": true,
+        "semilla": 2,
+        "dx": 95,
+        "dy": 143,
+        "w": 193,
+        "voltea": true,
+        "arranca": 20.95,
+        "pausas": [
+         [
+          23.23,
+          24.18
+         ],
+         [
+          37.56,
+          38.51
+         ],
+         [
+          42.55,
+          43.8
+         ],
+         [
+          80.44,
+          81.74
+         ],
+         [
+          82.24,
+          83.19
+         ],
+         [
+          86.99,
+          87.94
+         ],
+         [
+          94.63,
+          95.58
+         ],
+         [
+          97.67,
+          98.92
+         ],
+         [
+          104.42,
+          105.72
+         ]
+        ]
+       }
+      ],
       "atenua": [
        [
         37.56,
@@ -11343,7 +11549,7 @@
      {
       "id": "V_VALLE",
       "tipo": "ventana",
-      "x": 8300,
+      "x": 8780,
       "y": 1820,
       "ancho": 700,
       "en": 42.05,
@@ -11651,13 +11857,122 @@
          "x": 960,
          "y": 990,
          "w": 1676,
-         "en": 75.16,
+         "en": 74.16,
          "size": 26,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
          "respaldoAlfa": 0.86
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-06.png",
+         "x": 1730,
+         "y": 923,
+         "w": 247,
+         "en": 65.3,
+         "entra": "aparece",
+         "z": 0.15,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-01.png",
+           "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-02.png",
+           "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-03.png",
+           "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-04.png",
+           "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-05.png",
+           "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-06.png"
+          ],
+          "cps": 8,
+          "desfase": 5,
+          "bucle": true,
+          "semilla": 1,
+          "arranca": 65.33,
+          "pausas": [
+           [
+            80.44,
+            81.74
+           ],
+           [
+            82.24,
+            83.19
+           ],
+           [
+            86.99,
+            87.94
+           ],
+           [
+            94.63,
+            95.58
+           ],
+           [
+            97.67,
+            98.92
+           ],
+           [
+            104.42,
+            105.72
+           ]
+          ]
+         },
+         "figura": "oficial-reclama",
+         "sombra": false,
+         "sale": 68.66
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-03.png",
+         "x": 1850,
+         "y": 938,
+         "w": 230,
+         "en": 65.7,
+         "entra": "aparece",
+         "z": 0.14,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-01.png",
+           "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-02.png",
+           "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-03.png",
+           "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-04.png",
+           "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-05.png",
+           "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-06.png"
+          ],
+          "cps": 8,
+          "desfase": 2,
+          "bucle": true,
+          "semilla": 4,
+          "arranca": 65.83,
+          "pausas": [
+           [
+            80.44,
+            81.74
+           ],
+           [
+            82.24,
+            83.19
+           ],
+           [
+            86.99,
+            87.94
+           ],
+           [
+            94.63,
+            95.58
+           ],
+           [
+            97.67,
+            98.92
+           ],
+           [
+            104.42,
+            105.72
+           ]
+          ]
+         },
+         "figura": "oficial-reclama",
+         "sombra": false,
+         "voltea": true,
+         "sale": 68.66
         }
        ],
        "inicio": {
@@ -11668,7 +11983,7 @@
        "camara": [
         {
          "en": 42.55,
-         "dura": 37.89,
+         "dura": 1.6,
          "x": 990,
          "y": 520,
          "escala": 1.04,
@@ -11678,7 +11993,7 @@
       },
       "atenua": [
        [
-        82.24,
+        86.99,
         112.44
        ]
       ]
@@ -11707,7 +12022,7 @@
      {
       "id": "OFICIALES",
       "tipo": "ficha",
-      "x": 8880,
+      "x": 9360,
       "y": 1860,
       "ancho": 380,
       "en": 83.39,
@@ -11757,6 +12072,30 @@
       "bando": "investigado",
       "rot": 2,
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": 87.74,
+        "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-01-neutral.png",
+        "origen": 973,
+        "recorte": {
+         "cx": 0.4671,
+         "cy": 0.4029,
+         "ancho": 0.5756
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 88.54,
+        "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
+        "origen": 973,
+        "recorte": {
+         "cx": 0.4671,
+         "cy": 0.4029,
+         "ancho": 0.5756
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         104.42,
@@ -11767,7 +12106,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 8930,
+      "x": 9290,
       "y": 1550,
       "ancho": 190,
       "en": 95.38,
@@ -11780,12 +12119,34 @@
        "cy": 0.5,
        "ancho": 0.9
       },
-      "origen": 2003
+      "origen": 2003,
+      "expresiones": [
+       {
+        "en": 95.38,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-erguido.png",
+        "origen": 2003,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       },
+       {
+        "en": 105.02,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-se-va.png",
+        "origen": 2003,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ]
      },
      {
       "id": "V_COCHRANE",
       "tipo": "ventana",
-      "x": 9440,
+      "x": 9920,
       "y": 1840,
       "ancho": 620,
       "en": 97.17,
@@ -11974,7 +12335,38 @@
      ],
      "cuentas": []
     },
-    "luz": [],
+    "luz": [
+     {
+      "id": "SANMARTIN",
+      "en": 17.04,
+      "sale": 19.78
+     },
+     {
+      "id": "VECINOS",
+      "en": 19.78,
+      "sale": 23.46
+     },
+     {
+      "id": "MONTEAGUDO",
+      "en": 23.46,
+      "sale": 41.65
+     },
+     {
+      "id": "MONTEAGUDO",
+      "en": 81.44,
+      "sale": 87.64
+     },
+     {
+      "id": "ECHENIQUE",
+      "en": 87.64,
+      "sale": 96.77
+     },
+     {
+      "id": "ECHENIQUE",
+      "en": 105.42,
+      "sale": 111.24
+     }
+    ],
     "flechas": [
      {
       "de": [
@@ -12108,12 +12500,12 @@
      },
      {
       "de": [
-       8674,
-       1830
+       9154,
+       1836
       ],
       "a": [
        6769,
-       1558
+       1554
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
@@ -12380,7 +12772,7 @@
       },
       {
        "tipo": "texto",
-       "texto": "ASÍ LO LLAMÓ ALFONSO W. QUIROZ · P. 130",
+       "texto": "ASÍ LO LLAMÓ ALFONSO W. QUIROZ",
        "x": 960,
        "y": 640,
        "w": 1400,
@@ -12389,7 +12781,8 @@
        "color": "ocre",
        "fuente": "maquina",
        "respaldo": false,
-       "fija": true
+       "fija": true,
+       "ref": "Q, P. 130"
       }
      ],
      "grado": {
@@ -14196,7 +14589,7 @@
      ]
     },
     "inicio": {
-     "x": 9360,
+     "x": 9840,
      "y": 1701,
      "escala": 1.253
     },
@@ -15564,6 +15957,19 @@
       "bando": "investigado",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
+        "origen": 1094,
+        "recorte": {
+         "cx": 0.4159,
+         "cy": 0.3507,
+         "ancho": 0.5232
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -15840,6 +16246,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
+        "origen": 932,
+        "recorte": {
+         "cx": 0.4973,
+         "cy": 0.4502,
+         "ancho": 0.6259
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -15880,6 +16299,65 @@
       "rot": -1,
       "ref": "Q, P. 131 Y N. 5",
       "alto": 162,
+      "atenua": [
+       [
+        -1,
+        90.46
+       ]
+      ]
+     },
+     {
+      "id": "VECINOS_FIG",
+      "tipo": "recorte",
+      "x": 8160,
+      "y": 1820,
+      "ancho": 420,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+      "prop": 1.402,
+      "z": 45,
+      "desde": [
+       -260,
+       0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "dx": -95,
+        "dy": 143,
+        "w": 193,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 4,
+        "bucle": true,
+        "semilla": 2,
+        "dx": 95,
+        "dy": 143,
+        "w": 193,
+        "voltea": true
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -15933,7 +16411,7 @@
      {
       "id": "V_VALLE",
       "tipo": "ventana",
-      "x": 8300,
+      "x": 8780,
       "y": 1820,
       "ancho": 700,
       "en": -1,
@@ -15993,7 +16471,7 @@
      {
       "id": "OFICIALES",
       "tipo": "ficha",
-      "x": 8880,
+      "x": 9360,
       "y": 1860,
       "ancho": 380,
       "en": -1,
@@ -16043,6 +16521,19 @@
       "bando": "investigado",
       "rot": 2,
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
+        "origen": 973,
+        "recorte": {
+         "cx": 0.4671,
+         "cy": 0.4029,
+         "ancho": 0.5756
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -16053,7 +16544,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 8930,
+      "x": 9290,
       "y": 1550,
       "ancho": 190,
       "en": -1,
@@ -16067,6 +16558,18 @@
        "ancho": 0.9
       },
       "origen": 2003,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-se-va.png",
+        "origen": 2003,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         0.64,
@@ -16077,7 +16580,7 @@
      {
       "id": "V_COCHRANE",
       "tipo": "ventana",
-      "x": 9440,
+      "x": 9920,
       "y": 1840,
       "ancho": 620,
       "en": -1,
@@ -16134,6 +16637,41 @@
       "segun": "CÓNSUL DE EE. UU.",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": 2.84,
+        "src": "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-02-escribe.png",
+        "origen": 952,
+        "recorte": {
+         "cx": 0.52,
+         "cy": 0.4039,
+         "ancho": 0.6026
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 4.18,
+        "src": "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-03-indignado.png",
+        "origen": 952,
+        "recorte": {
+         "cx": 0.52,
+         "cy": 0.4039,
+         "ancho": 0.6026
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 12.2,
+        "src": "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-04-denuncia.png",
+        "origen": 952,
+        "recorte": {
+         "cx": 0.52,
+         "cy": 0.4039,
+         "ancho": 0.6026
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         32.58,
@@ -16186,6 +16724,41 @@
        "clase": "estado",
        "en": 45.94
       },
+      "expresiones": [
+       {
+        "en": 12.84,
+        "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-01-neutral.png",
+        "origen": 884,
+        "recorte": {
+         "cx": 0.4989,
+         "cy": 0.4071,
+         "ancho": 0.6226
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 20.96,
+        "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-02-resuelto.png",
+        "origen": 884,
+        "recorte": {
+         "cx": 0.4989,
+         "cy": 0.4071,
+         "ancho": 0.6226
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 37.8,
+        "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
+        "origen": 884,
+        "recorte": {
+         "cx": 0.4989,
+         "cy": 0.4071,
+         "ancho": 0.6226
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         32.58,
@@ -16731,12 +17304,12 @@
      },
      {
       "de": [
-       8674,
-       1830
+       9154,
+       1836
       ],
       "a": [
        6769,
-       1558
+       1554
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
@@ -18877,8 +19450,8 @@
      {
       "en": 62.59,
       "dura": 0.95,
-      "x": 10093,
-      "y": 1373,
+      "x": 9913,
+      "y": 1333,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: IMPROPIOS, CONGRESO23"
@@ -18896,35 +19469,35 @@
       "en": 70.46,
       "dura": 0.95,
       "x": 10095,
-      "y": 1347,
-      "escala": 1.3,
+      "y": 1493,
+      "escala": 1.04,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: RIVA, IMPROPIOS, CONGRESO23"
      },
      {
       "en": 81.91,
       "dura": 0.95,
-      "x": 9954,
-      "y": 1703,
-      "escala": 1.031,
+      "x": 10384,
+      "y": 1807,
+      "escala": 1.098,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: SEGUN_AC, T_RIVA, V_COCHRANE"
      },
      {
       "en": 85.99,
       "dura": 0.95,
-      "x": 12157,
+      "x": 12167,
       "y": 1778,
-      "escala": 0.873,
+      "escala": 0.882,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: LF_ACUSA, LAFUENTE, TUDOR"
      },
      {
       "en": 90.06,
       "dura": 1.4,
-      "x": 10438,
-      "y": 1530,
-      "escala": 0.869,
+      "x": 10448,
+      "y": 1569,
+      "escala": 0.86,
       "peso": "solemne",
       "motivo": "respiro: La Fuente con medio marco, solo la mitad añil; la otra mitad queda por llenar"
      }
@@ -20232,6 +20805,19 @@
       "bando": "investigado",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
+        "origen": 1094,
+        "recorte": {
+         "cx": 0.4159,
+         "cy": 0.3507,
+         "ancho": 0.5232
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -20512,6 +21098,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
+        "origen": 932,
+        "recorte": {
+         "cx": 0.4973,
+         "cy": 0.4502,
+         "ancho": 0.6259
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -20552,6 +21151,65 @@
       "rot": -1,
       "ref": "Q, P. 131 Y N. 5",
       "alto": 162,
+      "atenua": [
+       [
+        -1,
+        95.1
+       ]
+      ]
+     },
+     {
+      "id": "VECINOS_FIG",
+      "tipo": "recorte",
+      "x": 8160,
+      "y": 1820,
+      "ancho": 420,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+      "prop": 1.402,
+      "z": 45,
+      "desde": [
+       -260,
+       0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "dx": -95,
+        "dy": 143,
+        "w": 193,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 4,
+        "bucle": true,
+        "semilla": 2,
+        "dx": 95,
+        "dy": 143,
+        "w": 193,
+        "voltea": true
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -20605,7 +21263,7 @@
      {
       "id": "V_VALLE",
       "tipo": "ventana",
-      "x": 8300,
+      "x": 8780,
       "y": 1820,
       "ancho": 700,
       "en": -1,
@@ -20665,7 +21323,7 @@
      {
       "id": "OFICIALES",
       "tipo": "ficha",
-      "x": 8880,
+      "x": 9360,
       "y": 1860,
       "ancho": 380,
       "en": -1,
@@ -20715,6 +21373,19 @@
       "bando": "investigado",
       "rot": 2,
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
+        "origen": 973,
+        "recorte": {
+         "cx": 0.4671,
+         "cy": 0.4029,
+         "ancho": 0.5756
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -20725,7 +21396,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 8930,
+      "x": 9290,
       "y": 1550,
       "ancho": 190,
       "en": -1,
@@ -20739,6 +21410,18 @@
        "ancho": 0.9
       },
       "origen": 2003,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-se-va.png",
+        "origen": 2003,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -20749,7 +21432,7 @@
      {
       "id": "V_COCHRANE",
       "tipo": "ventana",
-      "x": 9440,
+      "x": 9920,
       "y": 1840,
       "ancho": 620,
       "en": -1,
@@ -20810,6 +21493,19 @@
       "segun": "CÓNSUL DE EE. UU.",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-04-denuncia.png",
+        "origen": 952,
+        "recorte": {
+         "cx": 0.52,
+         "cy": 0.4039,
+         "ancho": 0.6026
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -20833,10 +21529,6 @@
       "atenua": [
        [
         -1,
-        85.99
-       ],
-       [
-        90.06,
         95.1
        ]
       ]
@@ -20858,6 +21550,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
+        "origen": 884,
+        "recorte": {
+         "cx": 0.4989,
+         "cy": 0.4071,
+         "ancho": 0.6226
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -21279,10 +21984,10 @@
         },
         {
          "tipo": "texto",
-         "texto": "SEGUNDA PASADA: LOS MISMOS AÑOS, POR EL CARRIL DE AFUERA",
+         "texto": "SEGUNDA PASADA, POR EL CARRIL DE AFUERA",
          "x": 960,
          "y": 990,
-         "w": 1214,
+         "w": 863,
          "en": 4.88,
          "size": 34,
          "color": "papel",
@@ -21358,6 +22063,19 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": 12.6,
+        "src": "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
+        "origen": 977,
+        "recorte": {
+         "cx": 0.5768,
+         "cy": 0.394,
+         "ancho": 0.5878
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         81.91,
@@ -21413,6 +22131,28 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": 20.68,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-kinder-vende-bono.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       },
+       {
+        "en": 59.4,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-kinder-trato.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         81.91,
@@ -21489,7 +22229,7 @@
         {
          "tipo": "texto",
          "texto": "£100",
-         "x": 500,
+         "x": 520,
          "y": 220,
          "w": 159,
          "en": 24.5,
@@ -21502,28 +22242,75 @@
         },
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/recortes/figuras/caballero-city-monedas.png",
+         "src": "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-01.png",
          "x": 950,
          "y": 640,
          "w": 330,
          "en": 28.24,
          "entra": "der",
          "z": 0.06,
-         "sale": 39.62,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-01.png",
+           "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-02.png",
+           "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-03.png",
+           "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-04.png",
+           "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-05.png",
+           "compartido/imagenes/expediente/figuras/v7/caballero-compra-bono/caballero-compra-bono-06.png"
+          ],
+          "cps": 6,
+          "desfase": 0,
+          "bucle": false,
+          "semilla": 1,
+          "arranca": 28.84,
+          "pausas": [
+           [
+            58.8,
+            60.1
+           ],
+           [
+            62.59,
+            63.54
+           ],
+           [
+            65.74,
+            66.74
+           ],
+           [
+            70.46,
+            71.41
+           ],
+           [
+            81.91,
+            82.86
+           ],
+           [
+            85.99,
+            86.94
+           ],
+           [
+            90.06,
+            91.46
+           ]
+          ]
+         },
+         "figura": "caballero-compra-bono",
+         "sombra": false,
          "etiqueta": {
           "texto": "QUIEN LO COMPRA LE PRESTA AL PERÚ",
           "en": 28.74,
-          "lado": "arriba",
+          "lado": "der",
           "size": 26,
           "margen": 14,
           "filete": "ocre"
-         }
+         },
+         "sale": 39.62
         },
         {
          "tipo": "texto",
          "texto": "EL PERÚ DEBE: 100 LIBRAS",
          "x": 1420,
-         "y": 190,
+         "y": 330,
          "w": 520,
          "en": 30.8,
          "size": 34,
@@ -21563,8 +22350,8 @@
         {
          "tipo": "texto",
          "texto": "LO QUE DEBE: 100",
-         "x": 1510,
-         "y": 340,
+         "x": 1350,
+         "y": 240,
          "w": 380,
          "en": 38.52,
          "size": 34,
@@ -21603,7 +22390,7 @@
          "tipo": "texto",
          "texto": "6 % AL AÑO, SOBRE LA DEUDA CONTRATADA",
          "x": 1350,
-         "y": 250,
+         "y": 330,
          "w": 696,
          "en": 42.48,
          "size": 26,
@@ -21653,7 +22440,7 @@
        "camara": [
         {
          "en": 23.45,
-         "dura": 35.35000000000001,
+         "dura": 1.6,
          "x": 1000,
          "y": 545,
          "escala": 1.04,
@@ -21707,7 +22494,7 @@
       "atenua": [
        [
         81.91,
-        95.1
+        90.06
        ]
       ]
      },
@@ -21728,8 +22515,8 @@
      {
       "id": "RIVA",
       "tipo": "foto",
-      "x": 10340,
-      "y": 1550,
+      "x": 10540,
+      "y": 1750,
       "ancho": 200,
       "en": 71.21,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
@@ -21741,16 +22528,16 @@
      {
       "id": "T_RIVA",
       "tipo": "tira",
-      "x": 10540,
-      "y": 1800,
+      "x": 10920,
+      "y": 1750,
       "ancho": 300,
       "en": 74.22,
       "texto": "PRIMER PRESIDENTE DEL PERÚ",
       "tam": 28,
       "atenua": [
        [
-        85.99,
-        90.06
+        90.06,
+        95.1
        ]
       ]
      },
@@ -21758,7 +22545,7 @@
       "id": "SEGUN_AC",
       "tipo": "tira",
       "x": 10190,
-      "y": 1910,
+      "y": 2130,
       "ancho": 300,
       "en": 82.66,
       "texto": "SEGÚN LA ACUSACIÓN: PARA ÉL Y PARA SUS SOCIOS",
@@ -21769,7 +22556,7 @@
      {
       "id": "LAFUENTE",
       "tipo": "foto",
-      "x": 11300,
+      "x": 11320,
       "y": 1550,
       "ancho": 210,
       "en": 87.2,
@@ -21778,7 +22565,20 @@
       "bando": "doble",
       "rot": -1.5,
       "completa": 99999,
-      "origen": 2048
+      "origen": 2048,
+      "expresiones": [
+       {
+        "en": 87.2,
+        "src": "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
+        "origen": 927,
+        "recorte": {
+         "cx": 0.4773,
+         "cy": 0.3885,
+         "ancho": 0.5923
+        },
+        "fondo": "#e3d2b4"
+       }
+      ]
      },
      {
       "id": "LF_ACUSA",
@@ -21941,12 +22741,12 @@
      },
      {
       "de": [
-       8674,
-       1830
+       9154,
+       1836
       ],
       "a": [
        6769,
-       1558
+       1554
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
@@ -22050,11 +22850,11 @@
      {
       "de": [
        10106,
-       1518
+       1576
       ],
       "a": [
-       10205,
-       1523
+       10405,
+       1681
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -22068,16 +22868,16 @@
       ],
       "estado": "acusada",
       "curva": -0.3,
-      "aleja": 150
+      "pos": 0.6
      },
      {
       "de": [
-       11167,
-       1528
+       11187,
+       1562
       ],
       "a": [
-       10475,
-       1529
+       10675,
+       1694
       ],
       "tipo": "cargo",
       "texto": "LO DEPONE, 1823",
@@ -22093,12 +22893,12 @@
      },
      {
       "de": [
-       11167,
-       1528
+       11187,
+       1562
       ],
       "a": [
-       10475,
-       1529
+       10675,
+       1694
       ],
       "tipo": "denuncia",
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
@@ -22110,7 +22910,9 @@
         94.34
        ]
       ],
-      "curva": -0.2
+      "curva": -0.2,
+      "pos": 0.6,
+      "aleja": 60
      }
     ],
     "hilos": [],
@@ -24995,9 +25797,9 @@
      ]
     },
     "inicio": {
-     "x": 10438,
-     "y": 1530,
-     "escala": 0.869
+     "x": 10448,
+     "y": 1569,
+     "escala": 0.86
     },
     "tomas": [
      {
@@ -25046,6 +25848,15 @@
       "escala": 0.784,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MITAD, OFI_BOL, BOL_ANSIOSO"
+     },
+     {
+      "en": 37.3,
+      "dura": 1.0,
+      "x": 14068,
+      "y": 1812,
+      "escala": 1.048,
+      "peso": "pesado",
+      "motivo": "respiro: la ficha de los oficiales y Bolívar ansioso, quietos y legibles (la referencia llega a 13 px, §24.8)"
      },
      {
       "en": 41.39,
@@ -25145,6 +25956,12 @@
       {
        "en": 33.92,
        "dura": 1.3,
+       "ano": 1825,
+       "peso": "pesado"
+      },
+      {
+       "en": 37.3,
+       "dura": 1.0,
        "ano": 1825,
        "peso": "pesado"
       },
@@ -26518,6 +27335,19 @@
       "bando": "investigado",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
+        "origen": 1094,
+        "recorte": {
+         "cx": 0.4159,
+         "cy": 0.3507,
+         "ancho": 0.5232
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.06,
@@ -26794,6 +27624,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
+        "origen": 932,
+        "recorte": {
+         "cx": 0.4973,
+         "cy": 0.4502,
+         "ancho": 0.6259
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.06,
@@ -26834,6 +27677,65 @@
       "rot": -1,
       "ref": "Q, P. 131 Y N. 5",
       "alto": 162,
+      "atenua": [
+       [
+        0.06,
+        93.3
+       ]
+      ]
+     },
+     {
+      "id": "VECINOS_FIG",
+      "tipo": "recorte",
+      "x": 8160,
+      "y": 1820,
+      "ancho": 420,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+      "prop": 1.402,
+      "z": 45,
+      "desde": [
+       -260,
+       0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "dx": -95,
+        "dy": 143,
+        "w": 193,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 4,
+        "bucle": true,
+        "semilla": 2,
+        "dx": 95,
+        "dy": 143,
+        "w": 193,
+        "voltea": true
+       }
+      ],
       "atenua": [
        [
         0.06,
@@ -26887,7 +27789,7 @@
      {
       "id": "V_VALLE",
       "tipo": "ventana",
-      "x": 8300,
+      "x": 8780,
       "y": 1820,
       "ancho": 700,
       "en": -1,
@@ -26947,7 +27849,7 @@
      {
       "id": "OFICIALES",
       "tipo": "ficha",
-      "x": 8880,
+      "x": 9360,
       "y": 1860,
       "ancho": 380,
       "en": -1,
@@ -26997,6 +27899,19 @@
       "bando": "investigado",
       "rot": 2,
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
+        "origen": 973,
+        "recorte": {
+         "cx": 0.4671,
+         "cy": 0.4029,
+         "ancho": 0.5756
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.06,
@@ -27007,7 +27922,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 8930,
+      "x": 9290,
       "y": 1550,
       "ancho": 190,
       "en": -1,
@@ -27021,6 +27936,18 @@
        "ancho": 0.9
       },
       "origen": 2003,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-se-va.png",
+        "origen": 2003,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         0.06,
@@ -27031,7 +27958,7 @@
      {
       "id": "V_COCHRANE",
       "tipo": "ventana",
-      "x": 9440,
+      "x": 9920,
       "y": 1840,
       "ancho": 620,
       "en": -1,
@@ -27088,6 +28015,19 @@
       "segun": "CÓNSUL DE EE. UU.",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-04-denuncia.png",
+        "origen": 952,
+        "recorte": {
+         "cx": 0.52,
+         "cy": 0.4039,
+         "ancho": 0.6026
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.06,
@@ -27132,6 +28072,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
+        "origen": 884,
+        "recorte": {
+         "cx": 0.4989,
+         "cy": 0.4071,
+         "ancho": 0.6226
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.06,
@@ -27568,6 +28521,19 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
+        "origen": 977,
+        "recorte": {
+         "cx": 0.5768,
+         "cy": 0.394,
+         "ancho": 0.5878
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.06,
@@ -27623,6 +28589,18 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-kinder-trato.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         0.06,
@@ -27731,8 +28709,8 @@
      {
       "id": "RIVA",
       "tipo": "foto",
-      "x": 10340,
-      "y": 1550,
+      "x": 10540,
+      "y": 1750,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
@@ -27750,8 +28728,8 @@
      {
       "id": "T_RIVA",
       "tipo": "tira",
-      "x": 10540,
-      "y": 1800,
+      "x": 10920,
+      "y": 1750,
       "ancho": 300,
       "en": -1,
       "texto": "PRIMER PRESIDENTE DEL PERÚ",
@@ -27767,7 +28745,7 @@
       "id": "SEGUN_AC",
       "tipo": "tira",
       "x": 10190,
-      "y": 1910,
+      "y": 2130,
       "ancho": 300,
       "en": -1,
       "texto": "SEGÚN LA ACUSACIÓN: PARA ÉL Y PARA SUS SOCIOS",
@@ -27784,7 +28762,7 @@
      {
       "id": "LAFUENTE",
       "tipo": "foto",
-      "x": 11300,
+      "x": 11320,
       "y": 1550,
       "ancho": 210,
       "en": -1,
@@ -27794,6 +28772,19 @@
       "rot": -1.5,
       "completa": 99999,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
+        "origen": 927,
+        "recorte": {
+         "cx": 0.4773,
+         "cy": 0.3885,
+         "ancho": 0.5923
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.06,
@@ -27859,6 +28850,28 @@
        "ancho": 0.9
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": 8.94,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-robertson-firma.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       },
+       {
+        "en": 11.24,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-robertson-presenta.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         33.92,
@@ -28243,6 +29256,7 @@
          "fuente": "imprenta",
          "respaldo": true,
          "rot": -5,
+         "enfasis": "IMPAGO",
          "clase": "cifra",
          "respaldoAlfa": 0.86
         },
@@ -28259,6 +29273,59 @@
          "respaldo": true,
          "clase": "fuente",
          "respaldoAlfa": 0.86
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-01.png",
+         "x": 1560,
+         "y": 760,
+         "w": 300,
+         "en": 41.84,
+         "entra": "aparece",
+         "z": 0.06,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-01.png",
+           "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-02.png",
+           "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-03.png",
+           "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-04.png",
+           "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-05.png",
+           "compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-06.png"
+          ],
+          "cps": 6,
+          "desfase": 0,
+          "bucle": false,
+          "semilla": 1,
+          "arranca": 41.87,
+          "pausas": [
+           [
+            41.87,
+            42.99
+           ],
+           [
+            48.86,
+            50.16
+           ],
+           [
+            58.13,
+            59.08
+           ],
+           [
+            65.67,
+            66.62
+           ],
+           [
+            72.07,
+            73.02
+           ],
+           [
+            76.14,
+            84.32
+           ]
+          ]
+         },
+         "figura": "corredor-desplome",
+         "sombra": false
         }
        ],
        "inicio": {
@@ -28269,7 +29336,7 @@
        "camara": [
         {
          "en": 41.39,
-         "dura": 7.469999999999999,
+         "dura": 1.6,
          "x": 1000,
          "y": 560,
          "escala": 1.05,
@@ -28506,12 +29573,12 @@
      },
      {
       "de": [
-       8674,
-       1830
+       9154,
+       1836
       ],
       "a": [
        6769,
-       1558
+       1554
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
@@ -28605,11 +29672,11 @@
      {
       "de": [
        10106,
-       1518
+       1576
       ],
       "a": [
-       10205,
-       1523
+       10405,
+       1681
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -28618,16 +29685,16 @@
       "foco": [],
       "estado": "acusada",
       "curva": -0.3,
-      "aleja": 150
+      "pos": 0.6
      },
      {
       "de": [
-       11167,
-       1528
+       11187,
+       1562
       ],
       "a": [
-       10475,
-       1529
+       10675,
+       1694
       ],
       "tipo": "cargo",
       "texto": "LO DEPONE, 1823",
@@ -28643,12 +29710,12 @@
      },
      {
       "de": [
-       11167,
-       1528
+       11187,
+       1562
       ],
       "a": [
-       10475,
-       1529
+       10675,
+       1694
       ],
       "tipo": "denuncia",
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
@@ -28660,7 +29727,9 @@
         0.7
        ]
       ],
-      "curva": -0.2
+      "curva": -0.2,
+      "pos": 0.6,
+      "aleja": 60
      },
      {
       "de": [
@@ -31876,9 +32945,9 @@
      {
       "en": 90.68,
       "dura": 2.4,
-      "x": 11406,
-      "y": 1295,
-      "escala": 0.675,
+      "x": 11506,
+      "y": 1284,
+      "escala": 0.685,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1828 a 1823: el salto se recorre",
       "viaje": -14,
@@ -33445,6 +34514,19 @@
       "bando": "investigado",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
+        "origen": 1094,
+        "recorte": {
+         "cx": 0.4159,
+         "cy": 0.3507,
+         "ancho": 0.5232
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -33721,6 +34803,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
+        "origen": 932,
+        "recorte": {
+         "cx": 0.4973,
+         "cy": 0.4502,
+         "ancho": 0.6259
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -33761,6 +34856,65 @@
       "rot": -1,
       "ref": "Q, P. 131 Y N. 5",
       "alto": 162,
+      "atenua": [
+       [
+        -1,
+        112.6
+       ]
+      ]
+     },
+     {
+      "id": "VECINOS_FIG",
+      "tipo": "recorte",
+      "x": 8160,
+      "y": 1820,
+      "ancho": 420,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+      "prop": 1.402,
+      "z": 45,
+      "desde": [
+       -260,
+       0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "dx": -95,
+        "dy": 143,
+        "w": 193,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 4,
+        "bucle": true,
+        "semilla": 2,
+        "dx": 95,
+        "dy": 143,
+        "w": 193,
+        "voltea": true
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -33814,7 +34968,7 @@
      {
       "id": "V_VALLE",
       "tipo": "ventana",
-      "x": 8300,
+      "x": 8780,
       "y": 1820,
       "ancho": 700,
       "en": -1,
@@ -33874,7 +35028,7 @@
      {
       "id": "OFICIALES",
       "tipo": "ficha",
-      "x": 8880,
+      "x": 9360,
       "y": 1860,
       "ancho": 380,
       "en": -1,
@@ -33924,6 +35078,19 @@
       "bando": "investigado",
       "rot": 2,
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
+        "origen": 973,
+        "recorte": {
+         "cx": 0.4671,
+         "cy": 0.4029,
+         "ancho": 0.5756
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -33934,7 +35101,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 8930,
+      "x": 9290,
       "y": 1550,
       "ancho": 190,
       "en": -1,
@@ -33948,6 +35115,18 @@
        "ancho": 0.9
       },
       "origen": 2003,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-se-va.png",
+        "origen": 2003,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -33958,7 +35137,7 @@
      {
       "id": "V_COCHRANE",
       "tipo": "ventana",
-      "x": 9440,
+      "x": 9920,
       "y": 1840,
       "ancho": 620,
       "en": -1,
@@ -34015,6 +35194,19 @@
       "segun": "CÓNSUL DE EE. UU.",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-04-denuncia.png",
+        "origen": 952,
+        "recorte": {
+         "cx": 0.52,
+         "cy": 0.4039,
+         "ancho": 0.6026
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -34059,6 +35251,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
+        "origen": 884,
+        "recorte": {
+         "cx": 0.4989,
+         "cy": 0.4071,
+         "ancho": 0.6226
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -34471,6 +35676,19 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
+        "origen": 977,
+        "recorte": {
+         "cx": 0.5768,
+         "cy": 0.394,
+         "ancho": 0.5878
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -34526,6 +35744,18 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-kinder-trato.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -34607,6 +35837,10 @@
       "atenua": [
        [
         -1,
+        90.68
+       ],
+       [
+        102.88,
         112.6
        ]
       ]
@@ -34627,10 +35861,6 @@
       "atenua": [
        [
         -1,
-        90.68
-       ],
-       [
-        102.88,
         112.6
        ]
       ]
@@ -34638,8 +35868,8 @@
      {
       "id": "RIVA",
       "tipo": "foto",
-      "x": 10340,
-      "y": 1550,
+      "x": 10540,
+      "y": 1750,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
@@ -34661,8 +35891,8 @@
      {
       "id": "T_RIVA",
       "tipo": "tira",
-      "x": 10540,
-      "y": 1800,
+      "x": 10920,
+      "y": 1750,
       "ancho": 300,
       "en": -1,
       "texto": "PRIMER PRESIDENTE DEL PERÚ",
@@ -34678,7 +35908,7 @@
       "id": "SEGUN_AC",
       "tipo": "tira",
       "x": 10190,
-      "y": 1910,
+      "y": 2130,
       "ancho": 300,
       "en": -1,
       "texto": "SEGÚN LA ACUSACIÓN: PARA ÉL Y PARA SUS SOCIOS",
@@ -34699,7 +35929,7 @@
      {
       "id": "LAFUENTE",
       "tipo": "foto",
-      "x": 11300,
+      "x": 11320,
       "y": 1550,
       "ancho": 210,
       "en": -1,
@@ -34730,6 +35960,19 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
+        "origen": 927,
+        "recorte": {
+         "cx": 0.4773,
+         "cy": 0.3885,
+         "ancho": 0.5923
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -34803,6 +36046,18 @@
        "ancho": 0.9
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-robertson-presenta.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -35063,6 +36318,18 @@
        "cy": 0.5,
        "ancho": 0.9
       },
+      "expresiones": [
+       {
+        "en": 9.52,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-ricketts-cuenta.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         27.14,
@@ -35532,13 +36799,43 @@
         },
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/recortes/figuras/recua-mulas-plata-pina.png",
+         "src": "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-06.png",
          "x": 520,
          "y": 800,
          "w": 420,
          "en": 0,
          "entra": "aparece",
          "z": 0.1,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-01.png",
+           "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-02.png",
+           "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-03.png",
+           "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-04.png",
+           "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-05.png",
+           "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-06.png",
+           "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-07.png",
+           "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-08.png",
+           "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-09.png",
+           "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-10.png",
+           "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-11.png",
+           "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-12.png"
+          ],
+          "cps": 10,
+          "desfase": 5,
+          "bucle": true,
+          "semilla": 1,
+          "hasta": 66.16,
+          "arranca": 60.16,
+          "pausas": [
+           [
+            60.31,
+            61.91
+           ]
+          ]
+         },
+         "figura": "recua-plata-pina",
+         "sombra": false,
          "mueve": [
           {
            "en": 60.16,
@@ -35551,13 +36848,39 @@
         },
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/recortes/figuras/arriero-espaldas.png",
+         "src": "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-03.png",
          "x": 250,
          "y": 790,
          "w": 170,
          "en": 0,
          "entra": "aparece",
          "z": 0.12,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-01.png",
+           "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-02.png",
+           "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-03.png",
+           "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-04.png",
+           "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-05.png",
+           "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-06.png",
+           "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-07.png",
+           "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-08.png"
+          ],
+          "cps": 10,
+          "desfase": 2,
+          "bucle": true,
+          "semilla": 2,
+          "hasta": 66.16,
+          "arranca": 60.16,
+          "pausas": [
+           [
+            60.31,
+            61.91
+           ]
+          ]
+         },
+         "figura": "arriero-camina",
+         "sombra": false,
          "mueve": [
           {
            "en": 60.16,
@@ -35606,7 +36929,7 @@
        "camara": [
         {
          "en": 60.31,
-         "dura": 7.969999999999999,
+         "dura": 1.6,
          "x": 1681,
          "y": 345,
          "escala": 1.15,
@@ -35795,7 +37118,29 @@
        "cy": 0.5,
        "ancho": 0.9
       },
-      "origen": 1024
+      "origen": 1024,
+      "expresiones": [
+       {
+        "en": 82.6,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-barrere-escribe.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       },
+       {
+        "en": 86.36,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-barrere-informa.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ]
      },
      {
       "id": "LF_MANOSO",
@@ -36006,12 +37351,12 @@
      },
      {
       "de": [
-       8674,
-       1830
+       9154,
+       1836
       ],
       "a": [
        6769,
-       1558
+       1554
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
@@ -36105,11 +37450,11 @@
      {
       "de": [
        10106,
-       1518
+       1576
       ],
       "a": [
-       10205,
-       1523
+       10405,
+       1681
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -36118,16 +37463,16 @@
       "foco": [],
       "estado": "acusada",
       "curva": -0.3,
-      "aleja": 150
+      "pos": 0.6
      },
      {
       "de": [
-       11167,
-       1528
+       11187,
+       1562
       ],
       "a": [
-       10475,
-       1529
+       10675,
+       1694
       ],
       "tipo": "cargo",
       "texto": "LO DEPONE, 1823",
@@ -36138,19 +37483,21 @@
      },
      {
       "de": [
-       11167,
-       1528
+       11187,
+       1562
       ],
       "a": [
-       10475,
-       1529
+       10675,
+       1694
       ],
       "tipo": "denuncia",
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.2
+      "curva": -0.2,
+      "pos": 0.6,
+      "aleja": 60
      },
      {
       "de": [
@@ -40468,6 +41815,19 @@
       "bando": "investigado",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
+        "origen": 1094,
+        "recorte": {
+         "cx": 0.4159,
+         "cy": 0.3507,
+         "ancho": 0.5232
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40744,6 +42104,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
+        "origen": 932,
+        "recorte": {
+         "cx": 0.4973,
+         "cy": 0.4502,
+         "ancho": 0.6259
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40784,6 +42157,65 @@
       "rot": -1,
       "ref": "Q, P. 131 Y N. 5",
       "alto": 162,
+      "atenua": [
+       [
+        -1,
+        97.89
+       ]
+      ]
+     },
+     {
+      "id": "VECINOS_FIG",
+      "tipo": "recorte",
+      "x": 8160,
+      "y": 1820,
+      "ancho": 420,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+      "prop": 1.402,
+      "z": 45,
+      "desde": [
+       -260,
+       0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "dx": -95,
+        "dy": 143,
+        "w": 193,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 4,
+        "bucle": true,
+        "semilla": 2,
+        "dx": 95,
+        "dy": 143,
+        "w": 193,
+        "voltea": true
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40837,7 +42269,7 @@
      {
       "id": "V_VALLE",
       "tipo": "ventana",
-      "x": 8300,
+      "x": 8780,
       "y": 1820,
       "ancho": 700,
       "en": -1,
@@ -40897,7 +42329,7 @@
      {
       "id": "OFICIALES",
       "tipo": "ficha",
-      "x": 8880,
+      "x": 9360,
       "y": 1860,
       "ancho": 380,
       "en": -1,
@@ -40947,6 +42379,19 @@
       "bando": "investigado",
       "rot": 2,
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
+        "origen": 973,
+        "recorte": {
+         "cx": 0.4671,
+         "cy": 0.4029,
+         "ancho": 0.5756
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40957,7 +42402,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 8930,
+      "x": 9290,
       "y": 1550,
       "ancho": 190,
       "en": -1,
@@ -40971,6 +42416,18 @@
        "ancho": 0.9
       },
       "origen": 2003,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-se-va.png",
+        "origen": 2003,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40981,7 +42438,7 @@
      {
       "id": "V_COCHRANE",
       "tipo": "ventana",
-      "x": 9440,
+      "x": 9920,
       "y": 1840,
       "ancho": 620,
       "en": -1,
@@ -41038,6 +42495,19 @@
       "segun": "CÓNSUL DE EE. UU.",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-04-denuncia.png",
+        "origen": 952,
+        "recorte": {
+         "cx": 0.52,
+         "cy": 0.4039,
+         "ancho": 0.6026
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -41082,6 +42552,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
+        "origen": 884,
+        "recorte": {
+         "cx": 0.4989,
+         "cy": 0.4071,
+         "ancho": 0.6226
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -41494,6 +42977,19 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
+        "origen": 977,
+        "recorte": {
+         "cx": 0.5768,
+         "cy": 0.394,
+         "ancho": 0.5878
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -41549,6 +43045,18 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-kinder-trato.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -41661,8 +43169,8 @@
      {
       "id": "RIVA",
       "tipo": "foto",
-      "x": 10340,
-      "y": 1550,
+      "x": 10540,
+      "y": 1750,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
@@ -41680,8 +43188,8 @@
      {
       "id": "T_RIVA",
       "tipo": "tira",
-      "x": 10540,
-      "y": 1800,
+      "x": 10920,
+      "y": 1750,
       "ancho": 300,
       "en": -1,
       "texto": "PRIMER PRESIDENTE DEL PERÚ",
@@ -41697,7 +43205,7 @@
       "id": "SEGUN_AC",
       "tipo": "tira",
       "x": 10190,
-      "y": 1910,
+      "y": 2130,
       "ancho": 300,
       "en": -1,
       "texto": "SEGÚN LA ACUSACIÓN: PARA ÉL Y PARA SUS SOCIOS",
@@ -41714,7 +43222,7 @@
      {
       "id": "LAFUENTE",
       "tipo": "foto",
-      "x": 11300,
+      "x": 11320,
       "y": 1550,
       "ancho": 210,
       "en": -1,
@@ -41744,6 +43252,19 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
+        "origen": 927,
+        "recorte": {
+         "cx": 0.4773,
+         "cy": 0.3885,
+         "ancho": 0.5923
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -41809,6 +43330,18 @@
        "ancho": 0.9
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-robertson-presenta.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -42069,6 +43602,18 @@
        "cy": 0.5,
        "ancho": 0.9
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-ricketts-cuenta.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -42437,6 +43982,18 @@
        "ancho": 0.9
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-barrere-informa.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         18.42,
@@ -42726,6 +44283,30 @@
       "segun": "PRESIDENTE",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": 18.92,
+        "src": "compartido/imagenes/expediente/expresiones/v7/gamarra/gamarra-01-neutral.png",
+        "origen": 984,
+        "recorte": {
+         "cx": 0.533,
+         "cy": 0.4182,
+         "ancho": 0.5797
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 22.68,
+        "src": "compartido/imagenes/expediente/expresiones/v7/gamarra/gamarra-02-firma.png",
+        "origen": 984,
+        "recorte": {
+         "cx": 0.533,
+         "cy": 0.4182,
+         "ancho": 0.5797
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         32.55,
@@ -42749,6 +44330,30 @@
       "bando": "investigado",
       "rot": 1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": 21.64,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castilla/castilla-01-neutral.png",
+        "origen": 945,
+        "recorte": {
+         "cx": 0.4804,
+         "cy": 0.4245,
+         "ancho": 0.5879
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 22.98,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castilla/castilla-02-firma.png",
+        "origen": 945,
+        "recorte": {
+         "cx": 0.4804,
+         "cy": 0.4245,
+         "ancho": 0.5879
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         36.41,
@@ -42912,6 +44517,28 @@
        "ancho": 0.9
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": 55.74,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-pickett-escribe.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       },
+       {
+        "en": 59.48,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-pickett-afirma.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         67.61,
@@ -42984,7 +44611,31 @@
       "bando": "denuncio",
       "segun": "GENERAL",
       "rot": 1.5,
-      "origen": 2048
+      "origen": 2048,
+      "expresiones": [
+       {
+        "en": 72.4,
+        "src": "compartido/imagenes/expediente/expresiones/v7/vidal/vidal-02-escribe.png",
+        "origen": 951,
+        "recorte": {
+         "cx": 0.4984,
+         "cy": 0.427,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 75.48,
+        "src": "compartido/imagenes/expediente/expresiones/v7/vidal/vidal-03-desconfia.png",
+        "origen": 951,
+        "recorte": {
+         "cx": 0.4984,
+         "cy": 0.427,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       }
+      ]
      },
      {
       "id": "FONSECA",
@@ -43015,7 +44666,29 @@
         }
        ]
       },
-      "origen": 1024
+      "origen": 1024,
+      "expresiones": [
+       {
+        "en": 76.44,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-fonseca-ofrece.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       },
+       {
+        "en": 77.96,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-fonseca-rechazado.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ]
      },
      {
       "id": "VIDAL_FIRME",
@@ -43172,12 +44845,12 @@
      },
      {
       "de": [
-       8674,
-       1830
+       9154,
+       1836
       ],
       "a": [
        6769,
-       1558
+       1554
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
@@ -43271,11 +44944,11 @@
      {
       "de": [
        10106,
-       1518
+       1576
       ],
       "a": [
-       10205,
-       1523
+       10405,
+       1681
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -43284,16 +44957,16 @@
       "foco": [],
       "estado": "acusada",
       "curva": -0.3,
-      "aleja": 150
+      "pos": 0.6
      },
      {
       "de": [
-       11167,
-       1528
+       11187,
+       1562
       ],
       "a": [
-       10475,
-       1529
+       10675,
+       1694
       ],
       "tipo": "cargo",
       "texto": "LO DEPONE, 1823",
@@ -43304,19 +44977,21 @@
      },
      {
       "de": [
-       11167,
-       1528
+       11187,
+       1562
       ],
       "a": [
-       10475,
-       1529
+       10675,
+       1694
       ],
       "tipo": "denuncia",
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.2
+      "curva": -0.2,
+      "pos": 0.6,
+      "aleja": 60
      },
      {
       "de": [
@@ -45625,12 +47300,12 @@
      },
      {
       "en": 63.89,
-      "dura": 0.95,
-      "x": 24983,
-      "y": 1701,
-      "escala": 0.893,
+      "dura": 1.0,
+      "x": 24960,
+      "y": 1821,
+      "escala": 1.15,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: INV1846, CLAY, INCENT"
+      "motivo": "sin voz: la orden de 1846 se lee en el respiro, de cerca (su referencia, a 13 px, §24.8)"
      },
      {
       "en": 71.49,
@@ -45642,7 +47317,7 @@
       "motivo": "entra en la foto «LA CUENTA DE CLAY · 1848», que cobra vida (transición 1)"
      },
      {
-      "en": 87.38,
+      "en": 90.58,
       "dura": 1.3,
       "x": 26108,
       "y": 1598,
@@ -45651,7 +47326,7 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CLAY, CLAY"
      },
      {
-      "en": 98.3,
+      "en": 101.5,
       "dura": 2.2,
       "x": 23922,
       "y": 1560,
@@ -45701,7 +47376,7 @@
       },
       {
        "en": 63.89,
-       "dura": 0.95,
+       "dura": 1.0,
        "ano": 1846,
        "peso": "pesado"
       },
@@ -45712,13 +47387,13 @@
        "peso": "pesado"
       },
       {
-       "en": 87.38,
+       "en": 90.58,
        "dura": 1.3,
        "ano": 1848.0,
        "peso": "pesado"
       },
       {
-       "en": 98.3,
+       "en": 101.5,
        "dura": 2.2,
        "ano": 1844,
        "peso": "pesado"
@@ -46417,22 +48092,22 @@
       ]
      },
      "h-cuarta-parte": {
-      "en": 88.33,
+      "en": 91.53,
       "etiqueta": false,
       "foco": [
        [
-        88.33,
-        97.33
+        91.53,
+        100.53
        ]
       ]
      },
      "h-quinta-parte": {
-      "en": 88.73,
+      "en": 91.93,
       "etiqueta": false,
       "foco": [
        [
-        88.73,
-        97.73
+        91.93,
+        100.93
        ]
       ]
      }
@@ -46519,13 +48194,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46546,13 +48221,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46572,13 +48247,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46599,13 +48274,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46627,13 +48302,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46665,13 +48340,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46702,13 +48377,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46727,13 +48402,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46764,13 +48439,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46790,13 +48465,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46816,13 +48491,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46840,13 +48515,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46863,13 +48538,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46886,13 +48561,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46909,13 +48584,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46935,13 +48610,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -46987,13 +48662,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -47010,13 +48685,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -47034,13 +48709,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -47063,13 +48738,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -47115,13 +48790,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -47139,13 +48814,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -47166,13 +48841,13 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ],
       "apaga": [
        [
         0,
-        111.35
+        114.55
        ]
       ]
      },
@@ -47189,7 +48864,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47206,7 +48881,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47245,7 +48920,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47265,7 +48940,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47281,10 +48956,23 @@
       "bando": "investigado",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
+        "origen": 1094,
+        "recorte": {
+         "cx": 0.4159,
+         "cy": 0.3507,
+         "ancho": 0.5232
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47323,7 +49011,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47344,7 +49032,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47362,7 +49050,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47379,7 +49067,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47400,7 +49088,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47421,7 +49109,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47439,7 +49127,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47457,7 +49145,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47475,7 +49163,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47494,7 +49182,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47515,7 +49203,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47536,7 +49224,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47557,10 +49245,23 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
+        "origen": 932,
+        "recorte": {
+         "cx": 0.4973,
+         "cy": 0.4502,
+         "ancho": 0.6259
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47579,7 +49280,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47600,7 +49301,66 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
+       ]
+      ]
+     },
+     {
+      "id": "VECINOS_FIG",
+      "tipo": "recorte",
+      "x": 8160,
+      "y": 1820,
+      "ancho": 420,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+      "prop": 1.402,
+      "z": 45,
+      "desde": [
+       -260,
+       0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "dx": -95,
+        "dy": 143,
+        "w": 193,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 4,
+        "bucle": true,
+        "semilla": 2,
+        "dx": 95,
+        "dy": 143,
+        "w": 193,
+        "voltea": true
+       }
+      ],
+      "atenua": [
+       [
+        -1,
+        106.55
        ]
       ]
      },
@@ -47621,7 +49381,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47643,14 +49403,14 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
      {
       "id": "V_VALLE",
       "tipo": "ventana",
-      "x": 8300,
+      "x": 8780,
       "y": 1820,
       "ancho": 700,
       "en": -1,
@@ -47682,7 +49442,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47703,14 +49463,14 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
      {
       "id": "OFICIALES",
       "tipo": "ficha",
-      "x": 8880,
+      "x": 9360,
       "y": 1860,
       "ancho": 380,
       "en": -1,
@@ -47724,7 +49484,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47744,7 +49504,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47760,17 +49520,30 @@
       "bando": "investigado",
       "rot": 2,
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
+        "origen": 973,
+        "recorte": {
+         "cx": 0.4671,
+         "cy": 0.4029,
+         "ancho": 0.5756
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 8930,
+      "x": 9290,
       "y": 1550,
       "ancho": 190,
       "en": -1,
@@ -47784,17 +49557,29 @@
        "ancho": 0.9
       },
       "origen": 2003,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-se-va.png",
+        "origen": 2003,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
      {
       "id": "V_COCHRANE",
       "tipo": "ventana",
-      "x": 9440,
+      "x": 9920,
       "y": 1840,
       "ancho": 620,
       "en": -1,
@@ -47834,7 +49619,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47851,10 +49636,23 @@
       "segun": "CÓNSUL DE EE. UU.",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-04-denuncia.png",
+        "origen": 952,
+        "recorte": {
+         "cx": 0.52,
+         "cy": 0.4039,
+         "ancho": 0.6026
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47874,7 +49672,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47895,10 +49693,23 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
+        "origen": 884,
+        "recorte": {
+         "cx": 0.4989,
+         "cy": 0.4071,
+         "ancho": 0.6226
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47918,7 +49729,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47957,7 +49768,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47977,7 +49788,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -47997,7 +49808,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48014,7 +49825,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48034,7 +49845,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48051,7 +49862,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48071,7 +49882,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48091,7 +49902,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48111,7 +49922,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48128,7 +49939,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48147,7 +49958,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48163,7 +49974,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48182,7 +49993,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48200,7 +50011,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48220,7 +50031,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48259,7 +50070,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48278,7 +50089,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48307,10 +50118,23 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
+        "origen": 977,
+        "recorte": {
+         "cx": 0.5768,
+         "cy": 0.394,
+         "ancho": 0.5878
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48328,7 +50152,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48362,10 +50186,22 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-kinder-trato.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48404,7 +50240,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48424,7 +50260,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48443,7 +50279,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48463,15 +50299,15 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
      {
       "id": "RIVA",
       "tipo": "foto",
-      "x": 10340,
-      "y": 1550,
+      "x": 10540,
+      "y": 1750,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
@@ -48482,15 +50318,15 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
      {
       "id": "T_RIVA",
       "tipo": "tira",
-      "x": 10540,
-      "y": 1800,
+      "x": 10920,
+      "y": 1750,
       "ancho": 300,
       "en": -1,
       "texto": "PRIMER PRESIDENTE DEL PERÚ",
@@ -48498,7 +50334,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48506,7 +50342,7 @@
       "id": "SEGUN_AC",
       "tipo": "tira",
       "x": 10190,
-      "y": 1910,
+      "y": 2130,
       "ancho": 300,
       "en": -1,
       "texto": "SEGÚN LA ACUSACIÓN: PARA ÉL Y PARA SUS SOCIOS",
@@ -48516,14 +50352,14 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
      {
       "id": "LAFUENTE",
       "tipo": "foto",
-      "x": 11300,
+      "x": 11320,
       "y": 1550,
       "ancho": 210,
       "en": -1,
@@ -48553,10 +50389,23 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
+        "origen": 927,
+        "recorte": {
+         "cx": 0.4773,
+         "cy": 0.3885,
+         "ancho": 0.5923
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48576,7 +50425,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48596,7 +50445,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48618,10 +50467,22 @@
        "ancho": 0.9
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-robertson-presenta.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48640,7 +50501,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48679,7 +50540,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48699,7 +50560,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48719,7 +50580,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48758,7 +50619,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48779,7 +50640,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48800,7 +50661,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48819,7 +50680,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48836,7 +50697,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48857,7 +50718,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48878,10 +50739,22 @@
        "cy": 0.5,
        "ancho": 0.9
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-ricketts-cuenta.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48899,7 +50772,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48946,7 +50819,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48965,7 +50838,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -48986,7 +50859,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49005,7 +50878,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49024,7 +50897,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49040,7 +50913,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49059,7 +50932,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49077,7 +50950,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49097,7 +50970,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49117,7 +50990,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49156,7 +51029,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49203,7 +51076,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49224,7 +51097,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49246,10 +51119,22 @@
        "ancho": 0.9
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-barrere-informa.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49269,7 +51154,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49291,7 +51176,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49316,7 +51201,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49335,7 +51220,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49382,7 +51267,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49399,10 +51284,23 @@
       "segun": "PRESIDENTE",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/gamarra/gamarra-02-firma.png",
+        "origen": 984,
+        "recorte": {
+         "cx": 0.533,
+         "cy": 0.4182,
+         "ancho": 0.5797
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49418,10 +51316,23 @@
       "bando": "investigado",
       "rot": 1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castilla/castilla-02-firma.png",
+        "origen": 945,
+        "recorte": {
+         "cx": 0.4804,
+         "cy": 0.4245,
+         "ancho": 0.5879
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49442,7 +51353,7 @@
       "atenua": [
        [
         36.44,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49463,7 +51374,7 @@
       "atenua": [
        [
         36.44,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49484,7 +51395,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49513,7 +51424,7 @@
       "atenua": [
        [
         36.44,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49534,7 +51445,7 @@
       "atenua": [
        [
         41.51,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49555,7 +51466,7 @@
        ],
        [
         41.51,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49577,10 +51488,22 @@
        "ancho": 0.9
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-pickett-afirma.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49601,7 +51524,7 @@
       "atenua": [
        [
         -1,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49620,7 +51543,7 @@
       "atenua": [
        [
         36.44,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49643,7 +51566,7 @@
        ],
        [
         41.51,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49660,10 +51583,23 @@
       "segun": "GENERAL",
       "rot": 1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/vidal/vidal-03-desconfia.png",
+        "origen": 951,
+        "recorte": {
+         "cx": 0.4984,
+         "cy": 0.427,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.0,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49697,6 +51633,18 @@
        ]
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-fonseca-rechazado.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         0.0,
@@ -49707,8 +51655,8 @@
         56.91
        ],
        [
-        63.89,
-        103.35
+        90.58,
+        106.55
        ]
       ]
      },
@@ -49728,7 +51676,7 @@
       "atenua": [
        [
         0.0,
-        103.35
+        106.55
        ]
       ]
      },
@@ -49995,6 +51943,7 @@
          "color": "rojo",
          "fuente": "maquina",
          "respaldo": true,
+         "enfasis": "1 %",
          "clase": "cifra",
          "respaldoAlfa": 0.86
         },
@@ -50084,8 +52033,8 @@
         56.91
        ],
        [
-        63.89,
-        103.35
+        90.58,
+        106.55
        ]
       ]
      },
@@ -50106,7 +52055,7 @@
       "atenua": [
        [
         50.71,
-        103.35
+        106.55
        ]
       ]
      },
@@ -50127,7 +52076,7 @@
       "atenua": [
        [
         56.91,
-        103.35
+        106.55
        ]
       ]
      },
@@ -50142,8 +52091,8 @@
       "tam": 28,
       "atenua": [
        [
-        63.89,
-        103.35
+        90.58,
+        106.55
        ]
       ]
      },
@@ -50159,8 +52108,8 @@
       "filete": "#b3261e",
       "atenua": [
        [
-        63.89,
-        103.35
+        90.58,
+        106.55
        ]
       ]
      },
@@ -50176,8 +52125,8 @@
       "tam": 28,
       "atenua": [
        [
-        87.38,
-        103.35
+        90.58,
+        106.55
        ]
       ]
      },
@@ -50196,8 +52145,8 @@
       "ref": "Q, P. 168",
       "atenua": [
        [
-        87.38,
-        103.35
+        90.58,
+        106.55
        ]
       ]
      },
@@ -50381,6 +52330,7 @@
          "color": "rojo",
          "fuente": "imprenta",
          "respaldo": true,
+         "enfasis": "≈ 5",
          "clase": "cifra",
          "respaldoAlfa": 0.86
         },
@@ -50432,7 +52382,7 @@
        "camara": [
         {
          "en": 71.49,
-         "dura": 15.890000000000015,
+         "dura": 19.090000000000003,
          "x": 980,
          "y": 540,
          "escala": 1.03,
@@ -50582,12 +52532,12 @@
      },
      {
       "de": [
-       8674,
-       1830
+       9154,
+       1836
       ],
       "a": [
        6769,
-       1558
+       1554
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
@@ -50681,11 +52631,11 @@
      {
       "de": [
        10106,
-       1518
+       1576
       ],
       "a": [
-       10205,
-       1523
+       10405,
+       1681
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -50694,16 +52644,16 @@
       "foco": [],
       "estado": "acusada",
       "curva": -0.3,
-      "aleja": 150
+      "pos": 0.6
      },
      {
       "de": [
-       11167,
-       1528
+       11187,
+       1562
       ],
       "a": [
-       10475,
-       1529
+       10675,
+       1694
       ],
       "tipo": "cargo",
       "texto": "LO DEPONE, 1823",
@@ -50714,19 +52664,21 @@
      },
      {
       "de": [
-       11167,
-       1528
+       11187,
+       1562
       ],
       "a": [
-       10475,
-       1529
+       10675,
+       1694
       ],
       "tipo": "denuncia",
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.2
+      "curva": -0.2,
+      "pos": 0.6,
+      "aleja": 60
      },
      {
       "de": [
@@ -51429,7 +53381,7 @@
         0.9653
        ]
       },
-      "sale": 87.28
+      "sale": 90.48
      }
     ],
     "actas": [],
@@ -51445,7 +53397,7 @@
       },
       {
        "desde": 71.49,
-       "hasta": 87.98,
+       "hasta": 91.18,
        "texto": "1848 · LA CUENTA DE CLAY"
       }
      ]
@@ -51497,12 +53449,12 @@
       "volumen": 0.25
      },
      {
-      "en": 88.58,
+      "en": 91.78,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 88.98,
+      "en": 92.18,
       "nombre": "hoja",
       "volumen": 0.25
      }
@@ -51518,7 +53470,7 @@
        "x": 960,
        "y": 990,
        "w": 1500,
-       "en": 99.3,
+       "en": 102.5,
        "size": 30,
        "color": "papel",
        "fuente": "maquina",
@@ -51544,7 +53496,13 @@
      "nivel": 0.34
     },
     "duck_db": -15
-   }
+   },
+   "voz_respiros": [
+    {
+     "en": 87.68,
+     "dura": 3.2
+    }
+   ]
   },
   {
    "id": "s09",
@@ -53421,15 +55379,15 @@
       "viaje": -14,
       "anticipa": 0.012,
       "motivo": "viaje por el riel de 1849 a 1821: el salto se recorre",
-      "x": 11120,
+      "x": 11000,
       "y": 565.0,
       "escala": 0.8
      },
      {
       "en": 78.57,
       "dura": 1.25,
-      "x": 11120,
-      "y": 1974.0,
+      "x": 11000,
+      "y": 2024.0,
       "escala": 3.243,
       "peso": "pesado",
       "motivo": "entra en la foto «LA CUENTA · CUÁNTO COSTÓ LA CORRUPCIÓN», que cobra vida (transición 1)"
@@ -53437,8 +55395,8 @@
      {
       "en": 101.68,
       "dura": 1.3,
-      "x": 11380,
-      "y": 2068,
+      "x": 11340,
+      "y": 2118,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTA"
@@ -55478,6 +57436,19 @@
       "bando": "investigado",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
+        "origen": 1094,
+        "recorte": {
+         "cx": 0.4159,
+         "cy": 0.3507,
+         "ancho": 0.5232
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -55754,6 +57725,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
+        "origen": 932,
+        "recorte": {
+         "cx": 0.4973,
+         "cy": 0.4502,
+         "ancho": 0.6259
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -55794,6 +57778,65 @@
       "rot": -1,
       "ref": "Q, P. 131 Y N. 5",
       "alto": 162,
+      "atenua": [
+       [
+        -1,
+        189.15
+       ]
+      ]
+     },
+     {
+      "id": "VECINOS_FIG",
+      "tipo": "recorte",
+      "x": 8160,
+      "y": 1820,
+      "ancho": 420,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+      "prop": 1.402,
+      "z": 45,
+      "desde": [
+       -260,
+       0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "dx": -95,
+        "dy": 143,
+        "w": 193,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-01.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-02.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-03.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-04.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-05.png",
+         "compartido/imagenes/expediente/figuras/v7/vecino-protesta-1822/vecino-protesta-1822-06.png"
+        ],
+        "cps": 8,
+        "desfase": 4,
+        "bucle": true,
+        "semilla": 2,
+        "dx": 95,
+        "dy": 143,
+        "w": 193,
+        "voltea": true
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -55847,7 +57890,7 @@
      {
       "id": "V_VALLE",
       "tipo": "ventana",
-      "x": 8300,
+      "x": 8780,
       "y": 1820,
       "ancho": 700,
       "en": -1,
@@ -55907,7 +57950,7 @@
      {
       "id": "OFICIALES",
       "tipo": "ficha",
-      "x": 8880,
+      "x": 9360,
       "y": 1860,
       "ancho": 380,
       "en": -1,
@@ -55957,6 +58000,19 @@
       "bando": "investigado",
       "rot": 2,
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
+        "origen": 973,
+        "recorte": {
+         "cx": 0.4671,
+         "cy": 0.4029,
+         "ancho": 0.5756
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -55967,7 +58023,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 8930,
+      "x": 9290,
       "y": 1550,
       "ancho": 190,
       "en": -1,
@@ -55981,6 +58037,18 @@
        "ancho": 0.9
       },
       "origen": 2003,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-cochrane-se-va.png",
+        "origen": 2003,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -55991,7 +58059,7 @@
      {
       "id": "V_COCHRANE",
       "tipo": "ventana",
-      "x": 9440,
+      "x": 9920,
       "y": 1840,
       "ancho": 620,
       "en": -1,
@@ -56048,6 +58116,19 @@
       "segun": "CÓNSUL DE EE. UU.",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/tudor/tudor-04-denuncia.png",
+        "origen": 952,
+        "recorte": {
+         "cx": 0.52,
+         "cy": 0.4039,
+         "ancho": 0.6026
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -56092,6 +58173,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
+        "origen": 884,
+        "recorte": {
+         "cx": 0.4989,
+         "cy": 0.4071,
+         "ancho": 0.6226
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -56504,6 +58598,19 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
+        "origen": 977,
+        "recorte": {
+         "cx": 0.5768,
+         "cy": 0.394,
+         "ancho": 0.5878
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -56559,6 +58666,18 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-kinder-trato.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -56667,8 +58786,8 @@
      {
       "id": "RIVA",
       "tipo": "foto",
-      "x": 10340,
-      "y": 1550,
+      "x": 10540,
+      "y": 1750,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
@@ -56686,8 +58805,8 @@
      {
       "id": "T_RIVA",
       "tipo": "tira",
-      "x": 10540,
-      "y": 1800,
+      "x": 10920,
+      "y": 1750,
       "ancho": 300,
       "en": -1,
       "texto": "PRIMER PRESIDENTE DEL PERÚ",
@@ -56703,7 +58822,7 @@
       "id": "SEGUN_AC",
       "tipo": "tira",
       "x": 10190,
-      "y": 1910,
+      "y": 2130,
       "ancho": 300,
       "en": -1,
       "texto": "SEGÚN LA ACUSACIÓN: PARA ÉL Y PARA SUS SOCIOS",
@@ -56720,7 +58839,7 @@
      {
       "id": "LAFUENTE",
       "tipo": "foto",
-      "x": 11300,
+      "x": 11320,
       "y": 1550,
       "ancho": 210,
       "en": -1,
@@ -56750,6 +58869,19 @@
         }
        ]
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
+        "origen": 927,
+        "recorte": {
+         "cx": 0.4773,
+         "cy": 0.3885,
+         "ancho": 0.5923
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -56815,6 +58947,18 @@
        "ancho": 0.9
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-robertson-presenta.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -57079,6 +59223,18 @@
        "cy": 0.5,
        "ancho": 0.9
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-ricketts-cuenta.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -57447,6 +59603,18 @@
        "ancho": 0.9
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-barrere-informa.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -57620,6 +59788,19 @@
       "segun": "PRESIDENTE",
       "rot": -1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/gamarra/gamarra-02-firma.png",
+        "origen": 984,
+        "recorte": {
+         "cx": 0.533,
+         "cy": 0.4182,
+         "ancho": 0.5797
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -57639,6 +59820,19 @@
       "bando": "investigado",
       "rot": 1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castilla/castilla-02-firma.png",
+        "origen": 945,
+        "recorte": {
+         "cx": 0.4804,
+         "cy": 0.4245,
+         "ancho": 0.5879
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -57794,6 +59988,18 @@
        "ancho": 0.9
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-pickett-afirma.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -57873,6 +60079,19 @@
       "segun": "GENERAL",
       "rot": 1.5,
       "origen": 2048,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/vidal/vidal-03-desconfia.png",
+        "origen": 951,
+        "recorte": {
+         "cx": 0.4984,
+         "cy": 0.427,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -57910,6 +60129,18 @@
        ]
       },
       "origen": 1024,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/002-saqueo-patriota/imagenes/higgsfield/siluetas-v7/medallon-silueta-fonseca-rechazado.png",
+        "origen": 1024,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.5,
+         "ancho": 0.9
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -58415,16 +60646,18 @@
         },
         {
          "tipo": "texto",
-         "texto": "CASI EL DOBLE DE LO PRESTADO · V, P. 26",
-         "x": 1420,
+         "texto": "CASI EL DOBLE DE LO PRESTADO",
+         "x": 1380,
          "y": 295,
-         "w": 808,
+         "w": 636,
          "en": 30.52,
          "size": 34,
          "color": "rojo",
          "fuente": "maquina",
          "respaldo": true,
-         "clase": "cifra",
+         "enfasis": "EL DOBLE",
+         "ref": "V, P. 26",
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         },
         {
@@ -58557,8 +60790,8 @@
      {
       "id": "V_CUENTA",
       "tipo": "ventana",
-      "x": 11120,
-      "y": 1990,
+      "x": 11000,
+      "y": 2040,
       "ancho": 620,
       "en": 77.67,
       "pie": "LA CUENTA · CUÁNTO COSTÓ LA CORRUPCIÓN",
@@ -58925,7 +61158,7 @@
       "palabra": "CUIDÓ",
       "sello": {
        "texto": "DEVOLVIÓ LA HACIENDA",
-       "clase": "represalia",
+       "clase": "estado",
        "en": 145.62
       },
       "origen": 2048,
@@ -59271,12 +61504,12 @@
      },
      {
       "de": [
-       8674,
-       1830
+       9154,
+       1836
       ],
       "a": [
        6769,
-       1558
+       1554
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
@@ -59370,11 +61603,11 @@
      {
       "de": [
        10106,
-       1518
+       1576
       ],
       "a": [
-       10205,
-       1523
+       10405,
+       1681
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -59383,16 +61616,16 @@
       "foco": [],
       "estado": "acusada",
       "curva": -0.3,
-      "aleja": 150
+      "pos": 0.6
      },
      {
       "de": [
-       11167,
-       1528
+       11187,
+       1562
       ],
       "a": [
-       10475,
-       1529
+       10675,
+       1694
       ],
       "tipo": "cargo",
       "texto": "LO DEPONE, 1823",
@@ -59403,19 +61636,21 @@
      },
      {
       "de": [
-       11167,
-       1528
+       11187,
+       1562
       ],
       "a": [
-       10475,
-       1529
+       10675,
+       1694
       ],
       "tipo": "denuncia",
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.2
+      "curva": -0.2,
+      "pos": 0.6,
+      "aleja": 60
      },
      {
       "de": [
@@ -61149,7 +63384,7 @@
         0.9867
        ]
       },
-      "sale": 133.5
+      "sale": 134.5
      },
      {
       "especie": "cuervo",
@@ -61158,21 +63393,21 @@
       "detras": false,
       "claves": [
        {
-        "en": 131.79999999999998,
+        "en": 131.39999999999998,
         "x": 25270.0,
         "y": 1822.8,
         "pose": "vuela",
         "alto": 110
        },
        {
-        "en": 131.85,
+        "en": 131.45,
         "dura": 0.5,
         "x": 25450.0,
         "y": 2022.8,
         "pose": "vuela"
        },
        {
-        "en": 132.39999999999998,
+        "en": 132.0,
         "x": 25450.0,
         "y": 2022.8,
         "pose": "empuja-pico",
@@ -61650,7 +63885,7 @@
         0.9653
        ]
       },
-      "sale": 133.5
+      "sale": 134.5
      },
      {
       "especie": "gato",
@@ -62362,7 +64597,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 858.6,
+    "derivaFase": 861.8,
     "encima": {
      "fondo": "transparent",
      "capas": [

@@ -31,10 +31,13 @@ sys.path.insert(0, str(HIST / "scripts"))
 import riel_motor as M  # noqa: E402
 from riel_motor import FALTAN, MARCO, X, borde, caja, encuadre, rec  # noqa: E402,F401
 
-# ───────── respiros de montaje: solo s05 y s07, que conservan su toma (narracion.json, `respiros_montaje`) ─────────
+# ───────── respiros de montaje: s05 y s07, que conservan su toma, y s08 (A4) (narracion.json, `respiros_montaje`) ─────────
 RESP = {
     "s05": [(1, 2.5), (3, 2.4), (4, 0.8), (6, 2.8), (8, 1.8), (10, 1.0)],
     "s07": [(1, 1.8), (2, 2.0), (5, 4.0), (7, 1.3), (8, 2.0), (11, 0.8)],
+    # A4 (3 dic): la toma de Higgsfield pega «unos cinco» con «Entonces» (0,0 s); el párrafo de la cuenta de Clay cierra con su
+    # respiro (CLAUDE §8) y ahí va la mascota 8, que con la toma sola duraba −0,7 s
+    "s08": [(14, 3.2)],
 }
 RET = {"s00": 1.0}     # la ESC 0 abre 1 s sin voz en la tarjeta que dejó el Ep. 1 (`voz_retraso_s`)
 COLA = {"s00": 3.6, "s01": 3.8, "s02": 2.3, "s03": 3.8, "s04": 3.8, "s05": 5.6, "s06": 3.6, "s07": 4.3, "s08": 3.7, "s09": 9.0}
