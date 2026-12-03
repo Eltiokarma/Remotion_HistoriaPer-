@@ -11865,9 +11865,9 @@
         {
          "tipo": "imagen",
          "src": "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-06.png",
-         "x": 1730,
-         "y": 923,
-         "w": 247,
+         "x": 1640,
+         "y": 850,
+         "w": 353,
          "en": 65.3,
          "entra": "aparece",
          "z": 0.15,
@@ -11919,9 +11919,9 @@
         {
          "tipo": "imagen",
          "src": "compartido/imagenes/expediente/figuras/v7/oficial-reclama/oficial-reclama-03.png",
-         "x": 1850,
-         "y": 938,
-         "w": 230,
+         "x": 1790,
+         "y": 875,
+         "w": 329,
          "en": 65.7,
          "entra": "aparece",
          "z": 0.14,
@@ -36793,9 +36793,9 @@
         {
          "tipo": "imagen",
          "src": "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-06.png",
-         "x": 520,
-         "y": 800,
-         "w": 420,
+         "x": 1500,
+         "y": 640,
+         "w": 260,
          "en": 0,
          "entra": "aparece",
          "z": 0.1,
@@ -36833,8 +36833,8 @@
           {
            "en": 60.16,
            "dura": 6.0,
-           "x": 700,
-           "y": 830,
+           "x": 1660,
+           "y": 645,
            "peso": "solemne"
           }
          ]
@@ -36842,9 +36842,9 @@
         {
          "tipo": "imagen",
          "src": "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-03.png",
-         "x": 250,
-         "y": 790,
-         "w": 170,
+         "x": 1330,
+         "y": 645,
+         "w": 105,
          "en": 0,
          "entra": "aparece",
          "z": 0.12,
@@ -36878,8 +36878,8 @@
           {
            "en": 60.16,
            "dura": 6.0,
-           "x": 400,
-           "y": 820,
+           "x": 1470,
+           "y": 650,
            "peso": "solemne"
           }
          ]

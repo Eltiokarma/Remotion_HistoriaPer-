@@ -262,8 +262,8 @@ capas += [Tx("SECUESTRADAS", 960, 140, rea + 4.4, 56, fuente="imprenta", color="
           Tx("1 · TOMAR", 460, 150, cta + 1.4, 50, fuente="imprenta", w=500), Tx("2 · NO VENDER", 960, 150, cta + 3.3, 50, fuente="imprenta", w=600), Tx("3 · PREMIAR", 1480, 150, cta + 5.0, 50, fuente="imprenta", w=500),
           Tx("EL DUEÑO PERDIÓ SU HACIENDA · EL ESTADO NO COBRÓ CASI NADA · LA TIERRA TERMINÓ EN MANOS DE UN OFICIAL", 960, 1010, cta + 5.2, 24, fuente="mono", w=1700)]
 # §25.3: dos oficiales piden su recompensa (ciclo v7, desfasados); salen antes de la cuenta de los tres pasos
-capas += [PZ.figura("oficial-reclama", 1730, 1070, 300, ofi + 0.3, semilla=1, cps=8, sale=cta - 0.3, z=0.15),
-          PZ.figura("oficial-reclama", 1850, 1075, 280, ofi + 0.7, semilla=4, cps=8, voltea=True, sale=cta - 0.3, z=0.14)]
+capas += [PZ.figura("oficial-reclama", 1640, 1060, 430, ofi + 0.3, semilla=1, cps=8, sale=cta - 0.3, z=0.15),
+          PZ.figura("oficial-reclama", 1790, 1070, 400, ofi + 0.7, semilla=4, cps=8, voltea=True, sale=cta - 0.3, z=0.14)]
 vent(S, "V_VALLE", "h-haciendas", 760, "LA COSTA CENTRAL · HACIENDAS SECUESTRADAS", capas, "las haciendas y las casas de los realistas", prv - 0.4, y=YB2 + 0, rot="EL SECUESTRO · POR ESOS AÑOS", empuje=(990, 520, 1.04), w=700)
 S.h("h-dos-millones", etiqueta=False); S.h("h-se-vende", etiqueta=False); S.h("h-premiados"); S.h("h-tres-pasos", etiqueta=False); S.h("h-premio-virrey", etiqueta=False)
 S.p("REALISTAS", "ficha", "h-haciendas", 1280, YB, 380, ancla="los realistas, los españoles y criollos fieles a España", titulo="LOS REALISTAS", texto="ESPAÑOLES Y CRIOLLOS FIELES A ESPAÑA", sub="PIERDEN HACIENDAS Y CASAS · Q, P. 131", tam=26, rot=1)
@@ -569,8 +569,9 @@ S.h("h-arriero", etiqueta=False); S.h("h-piloto", etiqueta=False); S.h("h-esa-no
 S.ventana("V_AREQUIPA", A25, 800, "DE AREQUIPA AL CALLAO · 1825", [
     L("arequipa-volcan-camino", w=3100, nivel=0.95, z=0),
     # §25.3: la recua y el arriero caminan mientras avanzan (ciclos v7); quietos antes y después
-    dict(ciclo("recua-plata-pina", 520, 800, 420, 0, cps=10, semilla=1, z=0.1, arranca=arr + 0.4, hasta=arr + 6.4), mueve=[{"en": round(arr + 0.4, 2), "dura": 6.0, "x": 700, "y": 830, "peso": "solemne"}]),
-    dict(ciclo("arriero-camina", 250, 790, 170, 0, cps=10, semilla=2, z=0.12, arranca=arr + 0.4, hasta=arr + 6.4), mueve=[{"en": round(arr + 0.4, 2), "dura": 6.0, "x": 400, "y": 820, "peso": "solemne"}]),
+    # A4: en el A3 estaban en (520, 800) y (250, 790): al entrar se veían cortados contra el borde y el empuje hacia el volcán los sacaba de cuadro
+    dict(ciclo("recua-plata-pina", 1500, 640, 260, 0, cps=10, semilla=1, z=0.1, arranca=arr + 0.4, hasta=arr + 6.4), mueve=[{"en": round(arr + 0.4, 2), "dura": 6.0, "x": 1660, "y": 645, "peso": "solemne"}]),
+    dict(ciclo("arriero-camina", 1330, 645, 105, 0, cps=10, semilla=2, z=0.12, arranca=arr + 0.4, hasta=arr + 6.4), mueve=[{"en": round(arr + 0.4, 2), "dura": 6.0, "x": 1470, "y": 650, "peso": "solemne"}]),
     Tx("EL ARRIERO TRAE PLATA PIÑA DESDE AREQUIPA", 960, 1000, arr + 0.6, 30, fuente="maquina", w=1100, sale=round(pil - 0.2, 2), fija=True),
     Tx("UN PILOTO SE COMPROMETE A SUBIRLA A UN BARCO DE GUERRA", 960, 1000, pil + 0.5, 30, fuente="maquina", w=1300, fija=True),
 ], "el arriero que había traído plata piña", noc + 0.12, y=YM + 560, rot="1825 · LA PLATA PIÑA", empuje=(1681, 345, 1.15))
