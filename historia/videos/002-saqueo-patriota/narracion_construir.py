@@ -1,4 +1,4 @@
-"""Arma narracion.json desde guion-v5.md (Ep. 2, A3, 2 de diciembre de 2026): frases, pausas y etiquetas de emoción.
+"""Arma narracion.json desde guion-v6.md (Ep. 2; v5 del 2 de diciembre, v6 del 3 de diciembre de 2026): frases, pausas y etiquetas de emoción.
 
     python3 historia/videos/002-saqueo-patriota/narracion_construir.py
     python3 historia/scripts/tiempos_desde_narracion.py 002-saqueo-patriota
@@ -54,7 +54,7 @@ CORTES = {"s03": {"13": 2.0}, "s09": {"28": 5.0}}   # s09: el corte antes de «P
 REGRABA = {"s00", "s01", "s02", "s03", "s04", "s06", "s08", "s09"}   # s05 y s07 conservan su toma: el texto es el del v3
 
 
-def frases_del_guion(archivo="guion-v5.md"):
+def frases_del_guion(archivo="guion-v6.md"):
     t = (AQUI / archivo).read_text(encoding="utf-8")
     b = re.split(r"^## ESC (\d+) — (.+)$", t, flags=re.M)
     out = {}
@@ -105,7 +105,7 @@ def main():
         "tipo": "clon de la voz de Gerson",
         "modelo": "eleven_v4",
         "voice_settings": {"stability": 0.65, "similarity_boost": 0.8},
-        "nota": "Generado por narracion_construir.py desde guion-v5.md; no se edita a mano. Una toma por escena "
+        "nota": "Generado por narracion_construir.py desde guion-v6.md; no se edita a mano. Una toma por escena "
                 "(scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. "
                 "Ep. 2, con eleven_v4 (como el Ep. 1).",
         "respiro_minimo": 1.0,
