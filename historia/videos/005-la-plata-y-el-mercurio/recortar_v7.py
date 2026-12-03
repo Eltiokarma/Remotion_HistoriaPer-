@@ -87,6 +87,46 @@ TUPAC = {'tupac-e': 'tupac-amaru-de-pie', 'tupac-f': 'tupac-amaru-de-pie-alt-f',
          'tupac-a': 'tupac-amaru-de-pie-alt-a', 'tupac-d': 'tupac-amaru-de-pie-alt-d'}
 # tupac-b se descarta (mancha roja en la frente): su hoja queda en hojas/v7 solo como registro.
 
+# Regeneradas el 3 de diciembre (ver recursos_v7.md): un cuadro suelto reemplaza al de la hoja original.
+# (hoja, índice de 1) → imagen de un solo cuadro en hojas/v7. El busto se escala al ancho del pie del cuadro 01
+# (el corte del busto) y se registra igual que los demás; el medallón, al tamaño del medallón que reemplaza.
+REGEN = {
+    ('felipe-iv', 2): 'felipe-iv-02-regen.png',
+    ('castelldosrius', 4): 'castelldosrius-04-regen.png',
+    ('castelldosrius', 5): 'castelldosrius-05-regen.png',
+    ('sil-denuncian', 1): 'sil-viejo-minero-testifica-regen.png',
+    ('sil-corregidor', 5): 'sil-corregidor-frota-manos-regen.png',
+    ('sil-reforma', 3): 'sil-escobedo-retirado-regen.png',
+}
+
+
+def ancho_pie(solo):
+    """Ancho del 3 % inferior de la máscara: el corte del busto, que es igual en todos los cuadros de una hoja."""
+    ys, xs = np.where(solo)
+    h = ys.max() - ys.min() + 1
+    sel = ys > ys.max() - max(8, 0.03 * h)
+    return float(xs[sel].max() - xs[sel].min() + 1)
+
+
+def regenera(clave, piezas, modo):
+    """Cambia en `piezas` los cuadros de REGEN por su imagen nueva, escalada para que calce con la hoja."""
+    for (k, i), archivo in REGEN.items():
+        if k != clave:
+            continue
+        (b, caja, solo), = componentes(HOJAS / archivo, 1, 1)[0]
+        im = Image.fromarray(b)
+        if modo == 'busto':
+            e = ancho_pie(piezas[0][2]) / ancho_pie(solo)
+        else:   # medallón: el disco nuevo mide lo mismo que el viejo
+            vieja = piezas[i - 1][0]
+            e = max(vieja.shape[:2]) / max(b.shape[:2])
+        tam = (max(1, round(im.width * e)), max(1, round(im.height * e)))
+        im = im.resize(tam, Image.LANCZOS)
+        sm = np.array(Image.fromarray(solo.astype('uint8') * 255).resize(tam, Image.NEAREST)) > 0
+        piezas[i - 1] = (np.array(im), caja, sm)
+    return piezas
+
+
 medidas = {}
 
 
@@ -136,6 +176,7 @@ def mide(lienzos, bucle):
 def bustos(clave):
     personaje, filas, etiq = BUSTOS[clave]
     piezas, W, H = componentes(HOJAS / f'{clave}-hoja.png', len(etiq), filas)
+    piezas = regenera(clave, piezas, 'busto')
     ax, ay = ('celda', 'celda') if clave == 'jorge-juan' else ('suelo', 'abajo')
     lienzos, tam, anc = registra(piezas, W, H, filas, ax, ay)
     archivos = [guarda(l, EXP / 'expresiones/v7' / personaje / f'{clave}-{k:02d}-{e}.png')
@@ -149,6 +190,7 @@ def bustos(clave):
 def siluetas(clave):
     etiq = SILUETAS[clave]
     piezas, W, H = componentes(HOJAS / f'{clave}-hoja.png', len(etiq), 2, une=0)
+    piezas = regenera(clave, piezas, 'medallon')
     archivos, lienzos = [], []
     for (b, _, _), e in zip(piezas, etiq):
         im = Image.fromarray(b)
