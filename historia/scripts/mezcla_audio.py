@@ -195,8 +195,12 @@ def reconstruye(video: str, escenas_json: Path):
                 if am["nombre"] not in amb_cache:
                     amb_cache[am["nombre"]] = decodifica(HIST / "public" / "compartido" / "audio" / "ambiente" / f"{am['nombre']}.mp3")
                 src = amb_cache[am["nombre"]]
-                reps = int(math.ceil(largo / len(src)))
-                x = np.tile(src, (reps, 1))[:largo]          # `loop`: el archivo vuelve a empezar al terminar
+                rampa0 = am.get("rampa_s", 0.5)
+                ini_f = max(0, round(j + (beats[am["desde_beat"]] - rampa0) * fps)) if am.get("desde_beat") and am["desde_beat"] in beats else 0
+                ini = int(ini_f / fps * SR)                  # el bucle empieza cuando abre su ventana (MezclaEscena.tsx)
+                reps = int(math.ceil(max(1, largo - ini) / len(src)))
+                x = np.zeros((largo, 2), np.float32)
+                x[ini:] = np.tile(src, (reps, 1))[:largo - ini]   # `loop`: el archivo vuelve a empezar al terminar
                 vol_f = np.zeros(total_f)
                 rampa = am.get("rampa_s", 0.5)
                 for fr in range(total_f):

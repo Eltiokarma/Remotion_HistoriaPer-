@@ -153,9 +153,16 @@ const Mezcla: React.FC<Props & { actividad: number[] | null }> = ({ escena, vide
           </Sequence>
         );
       })}
-      {(cfg.ambientes ?? []).map((a, k) => (
-        <Audio key={`${a.nombre}-${k}`} src={ambiente(a.nombre)} loop volume={volumenAmbiente(a)} name={`ambiente ${a.nombre}`} />
-      ))}
+      {(cfg.ambientes ?? []).map((a, k) => {
+        // el bucle empieza cuando abre su ventana (menos la rampa), no al comienzo de la escena: así casi ninguna ventana cruza
+        // la vuelta del archivo, donde un MP3 en bucle puede dejar un hueco de 10–25 ms
+        const inicio = a.desde_beat && b[a.desde_beat] !== undefined ? Math.max(0, Math.round(j + (b[a.desde_beat] - (a.rampa_s ?? RAMPA_S)) * fps)) : 0;
+        return (
+          <Sequence key={`${a.nombre}-${k}`} from={inicio} layout="none" name={`ambiente ${a.nombre}`}>
+            <Audio src={ambiente(a.nombre)} loop volume={(f) => volumenAmbiente(a)(f + inicio)} />
+          </Sequence>
+        );
+      })}
       {escena.vozSrc && tramos.length <= 1 ? (
         <Sequence from={j + retraso} durationInFrames={escena.frames - retraso} layout="none" name={escena.vozProvisional ? 'voz provisional' : 'voz'}>
           <Audio src={staticFile(escena.vozSrc)} volume={(f) => Math.min(1, f / FADE_MIN, (escena.frames - retraso - f) / FADE_MIN)} />

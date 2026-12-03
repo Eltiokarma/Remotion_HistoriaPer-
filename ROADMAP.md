@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **77** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **78** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -103,6 +103,7 @@ gantt
   Motor A7, tanda 2 luz de foco en el corcho, expresiones y ciclos de figuras como datos :done, e1lep1motora7focoexpresionesciclos, 2026-12-03, 1d
   Ep. 1 v6.3 año de salida de Amat y fecha de la ejecución de Túpac Amaru, con fuentes complementarias :done, e1mep1v63amattupac, 2026-12-03, 1d
   Motor A7, tandas 3 y 4 cuenta 1776–1781, foco más visible, lentes por ángulo, mula terca, soles de hoy y referencias chicas :done, e1nep1motora7tandas34, 2026-12-03, 1d
+  Ep. 1 efectos y ambientes montados por escena (sonido v2) :done, e1oep1sonidov2efectosambientes, 2026-12-03, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -600,6 +601,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 146 s en contenedor · tokens ¿?
   - Nota: render_s: dos fragmentos de 30 s a media escala (61 s el de s08 y 85 s el de s07). Abierto: 16 referencias por debajo de 13 px con la cámara lejos; soles sin montar en ESC 0 y ESC 3 por falta de respiro; plano nuevo en s10 para Pezuela.
   - Evidencia: [005-la-plata-y-el-mercurio/revision_A7_motor2_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/revision_A7_motor2_2026-12-03.md) · [005-la-plata-y-el-mercurio/equivalencia_pesos_soles_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/equivalencia_pesos_soles_2026-12-03.md) · [videos/DIRECCION_EXPEDIENTE.md](historia/videos/DIRECCION_EXPEDIENTE.md)
+- [x] **Ep. 1: efectos y ambientes montados por escena (sonido v2)** `e1o-ep1-sonido-v2-efectos-ambientes` — ✅ hecho
+  - Entregable: Constructor de sonido anclado a la voz y a las ventanas: mesa seca con tono de sala, mundo que entra con la cámara, crujido de la roca como motivo (mita, roca, derrumbe), sellos iguales en la ESC 8; efectos genéricos pasados a sonidos de Higgsfield; capa de ambientes en la mezcla de medición; bucles que arrancan al abrir su ventana.
+  - Depende de: `e1i-ep1-musica-v2`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Huecos de silencio digital: 34 → 1 (el silencio deliberado de «y perdió», intacto). Sin render de video: falta oír en render si el tono de sala hace clic al dar la vuelta en s06, s08 y s09. Faltan en la biblioteca: destello del oro, quintales de azogue, murmullo del juicio, rebuzno de la mula, lentes que caen, gorra, barreta, la pella, la muela, el ala del cuervo y el oleaje de la ESC 1. Licencias [VERIFICAR].
+  - Evidencia: [005-la-plata-y-el-mercurio/sonido_v2_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/sonido_v2_2026-12-03.md) · [005-la-plata-y-el-mercurio/sonido_v2.json](historia/videos/005-la-plata-y-el-mercurio/sonido_v2.json) · [005-la-plata-y-el-mercurio/sonido_construir.py](historia/videos/005-la-plata-y-el-mercurio/sonido_construir.py) · [scripts/sonido_spotting.py](historia/scripts/sonido_spotting.py)
 
 ### Episodio 0·3 · La deuda defraudada
 

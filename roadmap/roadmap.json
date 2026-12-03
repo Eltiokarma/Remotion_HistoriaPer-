@@ -3029,6 +3029,35 @@
         "maquina": "contenedor"
       },
       "nota": "render_s: dos fragmentos de 30 s a media escala (61 s el de s08 y 85 s el de s07). Abierto: 16 referencias por debajo de 13 px con la cámara lejos; soles sin montar en ESC 0 y ESC 3 por falta de respiro; plano nuevo en s10 para Pezuela."
+    },
+    {
+      "id": "e1o-ep1-sonido-v2-efectos-ambientes",
+      "fase": "e1",
+      "titulo": "Ep. 1: efectos y ambientes montados por escena (sonido v2)",
+      "entregable": "Constructor de sonido anclado a la voz y a las ventanas: mesa seca con tono de sala, mundo que entra con la cámara, crujido de la roca como motivo (mita, roca, derrumbe), sellos iguales en la ESC 8; efectos genéricos pasados a sonidos de Higgsfield; capa de ambientes en la mezcla de medición; bucles que arrancan al abrir su ventana.",
+      "estado": "hecho",
+      "depende_de": [
+        "e1i-ep1-musica-v2"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/sonido_v2_2026-12-03.md",
+        "historia/videos/005-la-plata-y-el-mercurio/sonido_v2.json",
+        "historia/videos/005-la-plata-y-el-mercurio/sonido_construir.py",
+        "historia/scripts/sonido_spotting.py"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "Huecos de silencio digital: 34 → 1 (el silencio deliberado de «y perdió», intacto). Sin render de video: falta oír en render si el tono de sala hace clic al dar la vuelta en s06, s08 y s09. Faltan en la biblioteca: destello del oro, quintales de azogue, murmullo del juicio, rebuzno de la mula, lentes que caen, gorra, barreta, la pella, la muela, el ala del cuervo y el oleaje de la ESC 1. Licencias [VERIFICAR]."
     }
   ]
 }
