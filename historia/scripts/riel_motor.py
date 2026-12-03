@@ -374,7 +374,7 @@ class Esc:
             self.ev.append({"t": e, "ids": [pid], "ano": ano})
         return e
 
-    def expresion(self, pid, gesto, ancla=None, en=None, desfase=0.1):
+    def expresion(self, pid, gesto, ancla=None, en=None, desfase=0.1, motivo=None):
         """La cara (o la postura, si es silueta) de una foto cambia con la frase de la voz (§25.1): corte con fundido corto, sin
         deformar. Sin `ancla` ni `en`, la expresión va desde que la foto se clava. Si el gesto no existe para la persona de la foto, es
         error (`riel_piezas.expresion`)."""
@@ -391,7 +391,7 @@ class Esc:
                 raise SystemExit(f"{self.s}/{pid}: la expresión «{gesto}» necesita su ancla de voz (la foto es de otra escena)")
             e = p["en"]
         else:
-            e = self._reg(f"{pid}~{gesto}", ancla, en, desfase, None, None, difiere=False)
+            e = self._reg(f"{pid}~{gesto}", ancla, en, desfase, motivo, None, difiere=False)
         d["en"] = e
         EP.expr.setdefault(pid, []).append((self.k, d))
         return e
@@ -895,10 +895,15 @@ def _esc_pausas_ciclos(self, piezas, tomas):
         fin = cu.get("hasta", 9e9)
         cu["pausas"] = [[max(a, t0), min(b, fin)] for a, b in _une(riel + propias) if b > t0 and a < fin]
     for q in piezas:
+        for f in q.get("figuras", []):
+            tras = f.pop("arranca_tras", 0)
+            if q.get("en", -1) >= 0:
+                f["arranca"] = round(q["en"] + 0.7 + tras, 2)     # después de llegar (la entrada del recorte dura 0,7 s)
+                pone(f, q["en"], [])
+            else:
+                f.pop("pausas", None)
         if q.get("en", -1) < 0:
             continue
-        for f in q.get("figuras", []):
-            pone(f, q["en"], [])
         if q["tipo"] == "ventana":
             propias = _movimientos(q["mesa"].get("camara", []))
             figs = []

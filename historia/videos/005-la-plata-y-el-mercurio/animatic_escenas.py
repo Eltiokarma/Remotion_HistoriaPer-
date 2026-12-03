@@ -56,6 +56,23 @@ def silueta(S, pid, quien, ano, dx, y, ancla, pie, bando=None, w=190, **kw):
     return S.pz(pid, "foto", ano, dx, y, w, ancla, src=RT + f"medallon-silueta-{quien}.png", pie=pie, bando=bando, **kw)
 
 
+def sil7(quien, gesto):
+    """Una silueta con postura (v7, §25.1) para una capa de ventana; si no existe, el constructor falla."""
+    return PZ.expresion(quien, gesto)["src"]
+
+
+def a_figura(capas, que, accion, y_pies, alto, **kw):
+    """La capa cuyo `src` contiene `que` pasa a ser una figura que actúa (ciclo v7, §25.3): conserva su x, su entrada y su etiqueta."""
+    out = []
+    for c in capas:
+        if que in c.get("src", ""):
+            f = PZ.figura(accion, kw.pop("x", c["x"]), y_pies, alto, c.get("en", 0), z=c.get("z", 0.2), entra=c.get("entra", "aparece"), **kw)
+            out.append({**f, **({"etiqueta": c["etiqueta"]} if c.get("etiqueta") else {})})
+        else:
+            out.append(c)
+    return out
+
+
 def prop(src):
     a, b = PZ.medida(src)
     return round(b / a, 3)
@@ -115,6 +132,8 @@ S.plano(abre + 0.2, ["PREG", "ULLOA", "VEGA"], emax=0.95, dura=1.4, peso="solemn
 # nota 4: el acta llega con «vamos a anotar», colgada bajo la foto de Vega, y sus tres renglones son los de la frase
 S.pz("ACTA_VEGA", "ficha", 1755, 60, 940, 340, "vamos a anotar", desfase=0.2, titulo="ACTA · PABLO DE LA VEGA Y BÁRCENA", texto=["QUÉ HIZO: —", "A QUIÉN PERJUDICÓ: —", "QUÉ LE PASÓ: —"], sub="GOBERNADOR INTERINO · 1755-1758", tam=26, rot=-1)
 S.fl("ULLOA", "VEGA", "denuncia", "LO DENUNCIA", "qué hizo", curva=0.06, lado=1)
+S.expresion("ULLOA", "firme"); S.expresion("VEGA", "aferra-papeles")      # §25.1: las caras cambian con la voz
+S.expresion("ULLOA", "senala", "qué hizo"); S.expresion("VEGA", "se-niega", "qué hizo", desfase=0.4)
 # mascota 2 (escalón 1): el gato entra caminando, se sienta al lado del acta vacía de Vega y la mira; nadie lo tapa (nota 4) y se queda hasta el final (nota 8)
 ca = caja(EP.piezas["ACTA_VEGA"][1])
 gx, gy = ca[0] - ca[2] / 2 - 150, ca[1] + ca[3] / 2 + 30
@@ -142,6 +161,7 @@ S.pz("BARCO44", "recorte", 1744, 60, YP + 80, 200, "Pero llevaban además una or
      motivo="sin voz: el viaje de 1736 a 1744 se recorre en el respiro que sigue a la frase (guion-v4, ESC 1, Aire); el barco no lleva bandera")
 S.hito("h-discurso-1749", "En mil setecientos cuarenta y nueve")
 S.ventana("V_DISCURSO", 1749, -420, "EL INFORME SECRETO · 1749", EP.lugar("s01", 1), "un informe secreto", S.A("Antes de volver a Huancavelica") - 0.2, rot="1749 · EL INFORME SECRETO")
+S.expresion("JJ", "neutral"); S.expresion("JJ", "secreto", "un informe secreto")
 S.pz("COAUTORES", "tira", 1749, 250, YP + 30, 300, "Antes de volver a Huancavelica", texto="ULLOA Y JUAN · COAUTORES, 1749", sub="Q, P. 60; P. 72", tam=28)
 tc = S.F("Antes de volver a Huancavelica")
 S.hito("h-corruptela-1729", en=tc + 0.8)
@@ -163,7 +183,7 @@ S.hito("h-venta-1633", "desde mil seiscientos treinta y tres", barra=7.0)
 # nota 12: «para pagar sus guerras en Europa» deja de ser una caja de texto: es un recorte con dos palabras
 rem = [c for c in EP.lugar("s02", 0) if c["tipo"] != "regla" and "GUERRAS" not in json.dumps(c, ensure_ascii=False)]
 cambia(rem, "medallon-silueta-rey", src=RT + "medallon-felipe-iv.png", w=250, x=330, y=440, en=round(S.A("en el reinado de Felipe Cuarto"), 2), etiqueta=etq(["FELIPE IV", "REY DE ESPAÑA · 1621-1665"], S.A("en el reinado de Felipe Cuarto") + 0.4))
-cambia(rem, "comprador-a-toma-folio", x=1590, y=430, w=330)
+rem = a_figura(rem, "comprador-a-toma-folio", "comprador-1633", 700, 540, x=1590, semilla=1, cps=8, bucle=False)     # §25.3: el criollo rico paga por el cargo (una vez)
 cambia(rem, "CARGO VENAL", x=1080, y=930, w=1000)
 rem.append(Im(RC + "guerra-europa.png", 330, 850, 400, S.A("para pagar sus guerras"), piso=True, z=0.3, etiqueta=etq("GUERRAS EN EUROPA", S.A("para pagar sus guerras") + 0.3, "arriba", 26)))
 S.ventana("V_REMATE", 1633, 430, "SE VENDEN CARGOS · DESDE 1633", rem, "desde mil seiscientos treinta y tres", can - 0.3, rot="DESDE 1633")
@@ -215,6 +235,7 @@ lim += [Im(CAST, 470, 430, 330, lle, etiqueta=etq(["MARQUÉS DE CASTELLDOSRIUS",
 S.ventana("V_LIMA", 1707, 820, "LIMA · 1707", lim, "llegó a Lima", aso - 0.3, rot="1707 · LIMA")
 S.hito("h-recompensa-1702", "como recompensa")
 S.pz("CASTELL", "foto", 1707, -40, YP, 210, "el virrey marqués de Castelldosrius", src=CAST, pie="CASTELLDOSRIUS", bando="investigado", rot=-1.5)
+S.expresion("CASTELL", "trama")          # §25.1: «Se asoció…»; las demás, con su frase más abajo
 S.pz("SOCIOS", "ficha", 1707, -520, YP + 10, 360, "Se asoció con comerciantes", titulo="SUS SOCIOS", texto="COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA", sub="Q, P. 94", tam=27, bando="investigado", rot=1, corredor={"CASTELL": "25 % DE UNOS 3 MILLONES"})
 # nota 14: el puro ya no está de antes. La mercancía de contrabando entra con su frase, pieza por pieza, y el puro es una más
 S.pz("CONTRABANDO", "tira", 1707, -330, 880, 600, "mercancía de contrabando", texto=["CONTRABANDO = CONTRAVENIR UN BANDO O DECRETO", "PROHIBIDO: EL TRATO CON EXTRANJEROS"], sub="Q, P. 93 Y N. 79", tam=28, filete="#b3261e")
@@ -249,18 +270,23 @@ S.mod("CASTELL", "se quedó con la cuarta parte", exagera={"en": None, "nivel": 
 S.mod("CASTELL", "se quedó con la cuarta parte", desfase=0.4, utileria={"en": None, "piezas": [{"cual": "puro", "x": 0.86, "y": 0.72, "ancho": 0.13, "rot": 62}, {"cual": "gorra", "x": 0.5, "y": 0.085, "ancho": 0.6, "rot": -6},
                                                                                               {"cual": "fajo-billetes", "x": 1.02, "y": 0.66, "ancho": 0.32, "rot": 12}]})
 S.fl("SOCIOS", "CASTELL", "dinero", "25 % DE UNOS 3 MILLONES", "se quedó con la cuarta parte", desfase=0.3, lado=-1)
+S.expresion("CASTELL", "contento", "se quedó con la cuarta parte", desfase=0.2)
+S.foco("SOCIOS"); S.foco("CONTRABANDO")      # §25.2: la luz sigue a lo que nombra la voz
 silueta(S, "ESPINOSA", "espinosa", 1709, -20, YP, "Lo denunciaron comerciantes rivales", "ESPINOSA", "denuncio", segun="FACCIÓN RIVAL", rot=2, corredor={"CASTELL": "LO DENUNCIA"})
 S.fl("ESPINOSA", "CASTELL", "denuncia", "LO DENUNCIA", "Lo denunciaron", desfase=0.5, curva=-0.12)
+S.expresion("ESPINOSA", "acusa"); S.expresion("CASTELL", "ofendido", "Lo denunciaron comerciantes rivales", desfase=0.6, motivo="después de que la denuncia lo nombra"); S.foco("ESPINOSA")
 # nota 17: «cerca de cien millones de pesos en plata» es un muro de barras que no deja de crecer mientras el encuadre se aleja
 cien = A("cerca de cien millones")
-madr = [L("sala-consejo-indias.jpg"), *[c for c in EP.lugar("s03", 2) if "medallon-silueta-juez" in c.get("src", "")],
+madr = [L("sala-consejo-indias.jpg"), *[dict(c, src=sil7("fiscal-rios", "cuenta"), expresiones=[{"en": round(A("se había convertido en un"), 2), "src": sil7("fiscal-rios", "senala")}]) for c in EP.lugar("s03", 2) if "medallon-silueta-juez" in c.get("src", "")],
         *PZ.muro(RC + "barra-plata-suelta-1.png", 1260, 1030, 1150, cien, dura=4.2, cols=18, filas=10, aleja=3.0),
         Tx("CERCA DE 100 MILLONES DE PESOS EN 10 AÑOS", 1260, YT + 10, cien, 42, w=1100), Tx("SEGÚN EL FISCAL DEL CONSEJO, 1710 · Q, P. 95", 1260, YT + 75, cien + 0.6, 24, fuente="mono", color="ocre", w=900),
         Tx("EL PALACIO DEL VIRREY: UN «BURDEL»", 1260, YT + 160, A("se había convertido en un"), 36, w=900)]
 S.ventana("V_MADRID", 1709, 2000, "MADRID · EL CONSEJO DE INDIAS", madr, "En Madrid", sep - 0.3, y=YV + 20, rot="1710 · MADRID")
 silueta(S, "FISCAL", "fiscal-rios", 1709, 190, YP, "el fiscal del caso", "DE LOS RÍOS, FISCAL", "denuncio", rot=-2)
+S.expresion("FISCAL", "senala")
 S.hito("h-separado-1709", "fue separado del cargo")
 S.mod("CASTELL", "fue separado del cargo", desfase=0.4, sello={"texto": "SEPARADO DEL CARGO", "en": None})
+S.expresion("CASTELL", "abatido", "Castelldosrius fue separado", desfase=0.3); S.foco("CASTELL", "Castelldosrius fue separado")
 fsep = S.F("Castelldosrius fue separado")
 S.plano(sep + 0.4, ["CASTELL"], emax=1.2, motivo="«fue separado del cargo»: vuelve a él; cae el sello (más cerca: la letra del sello mide 28 px, §24.1)")
 S.acta(fsep + 0.9, "investigado", "EP. 1 · LA PLATA Y EL MERCURIO", CAST, [("NOMBRE", "MARQUÉS DE CASTELLDOSRIUS"), ("CARGO Y AÑOS", "VIRREY DEL PERÚ · 1707-1710"),
@@ -279,22 +305,24 @@ S.pz("CORREG", "ficha", 1575, 0, YP, 400, "el corregidor", titulo="LOS CORREGIDO
 CURACA, CURA, JUEZR, INTEN, TOGADO = (P5 + f"medallon-silueta-{q}.png" for q in ("curaca", "cura-doctrinero", "juez-residencia", "intendente", "visitador-togado"))
 pue = [c for c in EP.lugar("s04", 0) if "obj-mulas" not in c.get("src", "") and "obj-reparto" not in c.get("src", "")]
 pue.insert(2, nubes(190, 340))
+cambia(pue, "medallon-silueta-virrey", src=sil7("corregidor", "erguido"), expresiones=[{"en": round(A(t), 2), "src": sil7("corregidor", g)} for t, g in (("Él cobraba el tributo", "cobra"), ("se lo exigía también", "exige"), ("llevaba doble cuenta", "frota-manos"))])
 pue += PZ.viento(en=0, y=800, h=460, n=38, vel=300, briznas=10, opacidad=0.55)
 pue += [Im(CURACA, 400, 330, 210, cac, etiqueta=etq("EL CACIQUE", cac + 0.3, size=24)), Im(CURA, 670, 330, 210, cac + 0.45, etiqueta=etq("EL CURA", cac + 0.75, size=24)),
         Tx("CÓMPLICES DE LA DOBLE CUENTA · Q, P. 68", 535, 530, A("llevaba doble cuenta"), 26, w=620, fuente="mono", color="ocre")]
 S.ventana("V_PUEBLO", 1575, 640, "EL TRIBUTO Y LA DOBLE CUENTA", pue, "Él cobraba el tributo", rep - 0.2, rot="LO QUE SE SACABA DESDE ABAJO")
 S.pz("CACIQUE", "foto", 1575, -460, 990, 165, "caciques y curas", src=CURACA, origen=648, pie="CACIQUES", bando="investigado", rot=1.5)
-S.pz("CURA", "foto", 1575, -670, 1000, 165, "caciques y curas", desfase=0.3, src=CURA, origen=648, pie="CURAS", bando="investigado", rot=-2)
+S.pz("CURA", "foto", 1575, -670, 1000, 165, "caciques y curas", desfase=0.3, src=CURA, origen=648, pie="CURAS", bando="investigado", rot=-2, persona="cura")
+S.expresion("CACIQUE", "papel-oculto"); S.expresion("CURA", "escribe-libro")
 S.fl("CACIQUE", "CORREG", "favor", "COMPLICIDAD", "caciques y curas", desfase=0.5)
 # nota 19: el reparto ya no es un paneo de tres láminas. Un patio de obraje con el cielo que se mueve, UNA mula que entra caminando (seis cuadros)
 # y, por ella, una lluvia exagerada de moneditas: «a precios exorbitantes». Todo lo que se incorpora lleva sombra
 ex, fex = A("a precios exorbitantes"), S.F("a precios exorbitantes")
-t_mu = rep + 0.5
+t_mu = rep + 2.2          # §25.3: la mula camina cuando la cámara ya entró y quedó quieta
 col = [dict(PZ.cielo_capa(rec(CAP + "costa-dia/cielo.jpg", LOC + "obraje.jpg"), w=2600, y=170, vx=0.6, z=-0.4)[0], id="fondo"),
        *[Im(CAP + f"nubes/nube-{n}.png", x, y, w, 0, entra="corte", sombra=False, z=-0.35, opacidad=0.92, mueve=[{"en": 0, "dura": 50, "x": x + dx, "peso": "natural"}]) for n, x, y, w, dx in [(2, 420, 150, 520, 260), (5, 1380, 110, 560, 200), (3, 1760, 210, 230, 300)]],
        {"tipo": "imagen", "src": rec(CAP + "obraje/obraje-patio-sin-cielo.png", LOC + "obraje.jpg"), "x": 960, "y": 560, "w": 2060, "en": 0, "entra": "corte", "sombra": False, "z": -0.2, "id": "fondo"},
-       {**Im(E_R + "mula-ciclo-1.png", -360, 800, 600, t_mu, entra="corte", piso=True, z=0.2, lugarX=960, mueve=[{"en": round(t_mu, 2), "dura": 2.8, "x": 560, "peso": "natural"}]),
-        "cuadros": {"lista": [E_R + f"mula-ciclo-{i}.png" for i in range(1, 7)], "cps": 9, "hasta": round(t_mu + 2.75, 2)}},
+       {**Im(PZ.cuadros_figura("mula-camina")[0][0], -360, 774, 600, t_mu, entra="corte", piso=True, z=0.2, lugarX=960, mueve=[{"en": round(t_mu, 2), "dura": 2.8, "x": 560, "peso": "natural"}]),
+        "figura": "mula-camina", "cuadros": {"lista": list(PZ.cuadros_figura("mula-camina")[0]), "cps": 12, "hasta": round(t_mu + 2.75, 2), "semilla": 1}},
        Tx("REPARTO = VENTA FORZADA DE MERCANCÍAS Y MULAS", 960, YT, rep + 0.9, 40),
        *PZ.monedas((1780, 330), (1250, 930), ex + 0.1, n=110, dura=fex - ex + 3.6, tam=38, abre=120, vuelo=0.8, plata=True),
        Tx("«A PRECIOS EXORBITANTES» · Q, P. 68", 1250, 1010, ex, 36, color=DOR, w=820, enfasis="EXORBITANTES"), Tx("UNA MULA", 560, 1010, t_mu + 2.9, 30, w=300)]
@@ -305,10 +333,16 @@ S.hilo("h-corregidor-1560", "CORREG")
 S.plano(A("en la década de mil quinientos sesenta") + 0.2, ["CORREG", "CACIQUE", "CURA"], emax=1.0, motivo="«desde que se creó, en la década de 1560»: el extremo izquierdo del riel")
 # nota 21: en la mina caen piedritas y tierra, por rachas: adelanta el derrumbe de 1786
 der_ = A("los derrumbes mataban")
-mina = EP.lugar("s04", 1) + PZ.caida(1010, 120, 1100, 960, en=0, n=18, hilos=4, rachas=(mit + 1.4, mit + 3.4, der_ + 0.3, der_ + 2.2))
+mina = [c for c in EP.lugar("s04", 1) if "fig-mitayos" not in c.get("src", "")] + PZ.caida(1010, 120, 1100, 960, en=0, n=18, hilos=4, rachas=(mit + 1.4, mit + 3.4, der_ + 0.3, der_ + 2.2))
+# §25.3: los mitayos ya no se deslizan quietos: caminan con su ciclo (cargador con el capacho, otro con la barreta), desfasados, cuando la cámara ya entró
+t_mi = mit + 2.3
+mina += [dict(PZ.figura("mitayo-carga", x0, 1000, 600, 0, semilla=sm, voltea=True, entra="corte", z=0.15), mueve=[{"en": round(t_mi, 2), "dura": 9.0, "x": x0 + 520, "peso": "natural"}],
+              cuadros=dict(PZ.figura("mitayo-carga", x0, 1000, 600, t_mi, semilla=sm)["cuadros"], hasta=round(t_mi + 9.0, 2))) for x0, sm in ((180, 1), (-260, 2))]
+mina += [dict(PZ.figura("mitayo-barreta", 1560, 1000, 500, 0, semilla=3, entra="corte", z=0.12), cuadros=PZ.figura("mitayo-barreta", 1560, 1000, 500, t_mi + 0.4, semilla=3)["cuadros"])]
 S.ventana("V_MINA", 1622, 150, "LA MITA · HUANCAVELICA", mina, "Y estaba la mita", gua - 0.2, y=YV + 60, rot="1622 · LA MITA")
 S.hito("h-aponte-1622", "Ya en mil seiscientos veintidós")
 silueta(S, "APONTE", "aponte", 1622, -150, YP - 20, "se denunciaba", "APONTE · 1622", "denuncio", w=185, rot=2)
+S.expresion("APONTE", "alarma")
 S.hito("h-guaman-poma-1615", "el cronista indígena Guamán Poma")
 # nota 22: Guamán Poma a la izquierda y Aponte a la derecha, sobre las fotos del reparto y de la mina, que quedan atrás (el motor les baja la opacidad y las desenfoca: §20.8)
 S.pz("GUAMAN", "ficha", 1615, -290, YP - 20, 400, "Guamán Poma", titulo="GUAMÁN POMA DE AYALA", texto=["CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS", "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"], sub="Q, P. 77", tam=27, bando="denuncio", rot=-1.5)
@@ -318,7 +352,8 @@ jui = [L("juicio-residencia.jpg", w=2100), Tx("JUICIO DE RESIDENCIA", 960, YT, A
        Tx("SOBORNO AL JUEZ · SEGÚN ULLOA Y JUAN", 960, 1000, sob + 0.5, 34, color=ROJ, w=900, enfasis="SOBORNO")]
 S.ventana("V_JUICIO", 1575, -1280, "EL JUICIO DE RESIDENCIA", jui, "un juicio de residencia", ciclo - 0.3, rot="AL TERMINAR EL MANDATO")
 S.sfx.append({"en": round(sob + 0.3, 2), "nombre": "golpe", "volumen": 0.35})
-S.pz("JUECES", "foto", 1575, -700, YP + 10, 185, "sobornaban al juez", src=TOGADO, origen=648, pie="JUECES DE RESIDENCIA", bando="investigado", segun="SEGÚN ULLOA Y JUAN", rot=-1)
+S.pz("JUECES", "foto", 1575, -700, YP + 10, 185, "sobornaban al juez", src=TOGADO, origen=648, pie="JUECES DE RESIDENCIA", bando="investigado", segun="SEGÚN ULLOA Y JUAN", rot=-1, persona="juez")
+S.expresion("JUECES", "recibe-bolsa")
 S.fl("CORREG", "JUECES", "dinero", "SOBORNO AL JUEZ", "sobornaban al juez", desfase=0.5, lado=-1, curva=0.2)
 S.pz("FAJO4", "recorte", 1575, -520, YP - 75, 105, "sobornaban al juez", desfase=1.1, motivo="cae sobre la flecha cuando ya está trazada", src=EXP + "utileria/fajo-billetes.png", rot=-10, z=90, cam=False, desde=[0, -200])
 S.pz("CICLO", "tira", 1575, 40, 950, 430, "pagar por el cargo", texto=["1 · PAGAR POR EL CARGO", "2 · RECUPERARLO DESDE ABAJO", "3 · COMPRAR AL JUEZ"], sub="EL CICLO · SÍNTESIS NUESTRA", tam=30, filete="#b3261e")
@@ -434,6 +469,7 @@ YB = 1000
 # notas 31 y 32: los años de este tramo se separan (480 px por año) y cada rótulo de flecha tiene su hueco: Aguirre deja libre «contactos en la corte»,
 # Holgado baja y se aparta de las dos flechas entre Amat y Ulloa. No se aprieta nada
 S.pz("ULLOA2", "foto", 1760, 900, YB, 210, "Ulloa metió presos a los veedores", src=RT + "medallon-ulloa.png", pie="ULLOA · GOBERNADOR", bando="denuncio", rot=-1.5)
+S.expresion("ULLOA2", "decidido")
 S.hito("h-veedores-1760", "en octubre de mil setecientos sesenta")
 S.pz("VEEDORES", "ficha", 1760, 300, YP, 420, "a los veedores", titulo="LOS VEEDORES DE LA MINA", texto=["CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO", "VEEDOR = ENCARGADO DE VIGILAR LA MINA"], sub="Q, P. 87 Y N. 64", tam=27,
      bando="investigado", segun="SEGÚN ULLOA", rot=-1)
@@ -442,16 +478,21 @@ S.pz("REJA", "recorte", 1760, 460, YP + 95, 250, tras="VEEDORES", desfase=0.4, s
 S.fl("ULLOA2", "VEEDORES", "castigo", "PRESOS EN 1760", "metió presos", desfase=0.5, foco=14, lado=-1, tachaEn=round(suel + 0.5, 2))
 S.pz("PELIGRO", "tira", 1760, 200, YB + 90, 560, "de forma peligrosa", texto=["YERNO Y CONCUÑADO DE UN VEEDOR", "SACABAN MINERAL DEL ESTRIBO"], sub="SEGÚN ULLOA · Q, P. 86", tam=26)
 silueta(S, "AGUIRRE", "aguirre", 1760, 1010, YP - 10, "defensores con contactos", "AGUIRRE · CLÉRIGO", "investigado", segun="SEGÚN ULLOA", w=185, rot=2, corredor={"VEEDORES": "CONTACTOS EN LA CORTE"})
+S.expresion("AGUIRRE", "escribe")
 S.fl("AGUIRRE", "VEEDORES", "proteccion", "CONTACTOS EN LA CORTE", "contactos en la corte", desfase=0.2)
 S.hito("h-mesia-1761", "A fines de mil setecientos sesenta y uno")
 silueta(S, "MESIA", "mesia", 1760, 1420, YP - 10, "un juez de Lima", "MESÍA · OIDOR DE LIMA", None, w=185, rot=-2)
-S.pz("HOLGADO", "foto", 1760, 1400, YB + 330, 185, "el fiscal Diego de Holgado", src=SIL["juez"], pie="HOLGADO · FISCAL", rot=2)
+S.expresion("MESIA", "suelta"); S.expresion("MESIA", "rompe-papel", "cortó su proceso")
+S.pz("HOLGADO", "foto", 1760, 1400, YB + 330, 185, "el fiscal Diego de Holgado", src=SIL["juez"], pie="HOLGADO · FISCAL", rot=2, persona="holgado")
+S.expresion("HOLGADO", "documento")
 S.fl("HOLGADO", "ULLOA2", "denuncia", "LE ABRE JUICIO DE RESIDENCIA", "le abrió a Ulloa", foco=6, curva=0.08, lado=-1)
 S.pz("FAVOR", "tira", 1760, 940, YB + 300, 420, "a su favor", texto="PRIMERAS DECISIONES: A FAVOR DE ULLOA", sub="Q, P. 88", tam=25, filete="#5e6b4e")
 S.hito("h-amat-1761", "el nuevo virrey, Manuel de Amat", barra=1.6)
 S.pz("AMAT", "foto", 1760, 1900, YP + 20, 230, "Manuel de Amat", src=RT + "medallon-amat.png", pie="AMAT", bando="investigado", rot=1.5)
+S.expresion("AMAT", "furioso-neutral"); S.expresion("HOLGADO", "acusa", "iniciaron nuevas investigaciones"); S.expresion("AMAT", "ceno", "iniciaron nuevas investigaciones", desfase=0.4)
 inv = S.fl("AMAT", "ULLOA2", "denuncia", "NUEVAS INVESTIGACIONES", "iniciaron nuevas investigaciones", foco=7, curva=0.05, lado=-1)
 S.mod("ULLOA2", "lo acusaron de los mismos delitos", desfase=0.3, sello={"texto": "ACUSADO", "en": None})
+S.expresion("ULLOA2", "acusado-golpe", "lo acusaron de los mismos delitos", desfase=0.2)
 S.sfx.append({"en": round(A("lo acusaron de los mismos delitos") + 0.3, 2), "nombre": "sello", "volumen": 0.45})
 fur, sob, diez = A("furioso"), A("el soborno acostumbrado"), A("diez mil pesos")
 am = EP.piezas["AMAT"][1]
@@ -475,6 +516,7 @@ S.pz("PURGATORIO", "tira", 1760, 280, YB + 90, 600, "un purgatorio de continuos 
 S.quita("PELIGRO", pur - 0.2)
 S.hito("h-deja-peru-1764", "En mil setecientos sesenta y cuatro")
 S.pz("RELEVO", "tira", 1764, 330, YP - 70, 420, "dejó el Perú", texto="PIDIÓ EL RELEVO UNA Y OTRA VEZ", sub="DEJA EL PERÚ EN 1764 · Q, P. 84; P. 90", tam=27)
+S.expresion("ULLOA2", "acusado-cansado", "dejó el Perú")
 S.encima += EP.fijas("s06")
 qr, fper, madrid = A("Quiroz lo resume así"), S.F("y perdió"), A("Madrid ya había aceptado relevar a Ulloa")
 S.quita("RELEVO", madrid - 0.3)      # ya dijo lo suyo: deja sitio a la orden de Madrid y a las flechas de la cola (v6)
@@ -504,6 +546,7 @@ S.hito("h-copia-consejo-1765", "Quiroz la cita de una copia")
 S.pz("CONSEJO", "ficha", 1765, 420, YP + 40, 420, "Esa copia la mandó el propio Amat", desfase=0.3, titulo="AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765", texto="COPIA DE LA CARTA DE ULLOA", sub="Q, N. 74", tam=26, rot=-1)
 S.pz("COPIA", "recorte", 1765, 700, YP - 60, 150, tras="CONSEJO", desfase=0.2, src=H8 + "copia-con-nota.png", z=120, rot=-5, cam=False)
 S.fl("AMAT", "CONSEJO", "flujo", "COPIA A MADRID", "Esa copia la mandó el propio Amat", desfase=0.4, foco=10)
+S.expresion("AMAT", "venganza-mirada-fria", "Esa copia la mandó el propio Amat", desfase=0.4)
 S.pz("CITA74", "tira", 1765, 420, YB + 70, 560, "la conducta de Ulloa no quedara sin castigo", texto=["«LA MALA CONDUCTA DE ULLOA Y LA NECESIDAD QUE HAY", "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"], sub="AMAT AL CONSEJO · Q, N. 74", tam=25, filete="#7B2D18")
 S.plano(A("Esa copia la mandó el propio Amat") + 0.3, ["AMAT", "CONSEJO", "CITA74"], emax=1.0, dura=1.2, motivo="de Amat a Madrid: la copia y lo que pide")
 pide = A("pidió que la conducta de Ulloa")
@@ -596,8 +639,10 @@ S.pz("ABSUELTOS", "tira", 1777, -200, YC + 130, 520, "absueltos o reprendidos le
 S.hito("h-residencia-1717", "Algunos virreyes perdieron el cargo")
 S.hito("h-guirior-1780", "Algunos virreyes perdieron el cargo", desfase=0.3)
 S.pz("GUIRIOR", "foto", 1777, 380, YC, 200, "Algunos virreyes perdieron el cargo", src=RT + "medallon-guirior.png", pie="GUIRIOR", bando="investigado", rot=-2, sello={"texto": "ABSUELTO", "en": round(A("Algunos virreyes perdieron el cargo") + 1.3, 2)})
+S.expresion("GUIRIOR", "ansioso"); S.expresion("GUIRIOR", "alivio", "Algunos virreyes perdieron el cargo", desfase=1.3, motivo="con su sello ABSUELTO"); S.foco("GUIRIOR")
 S.pz("NINGUNA", "tira", 1777, 330, YC + 270, 620, "el libro no registra", texto="PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO", sub="Q, P. 95; PP. 111-112", tam=25)
 S.pz("AMAT_R", "foto", 1777, 1000, YC, 230, "Amat, el que acusó a Ulloa", src=RT + "medallon-amat.png", pie="AMAT · SU RESIDENCIA", bando="investigado", rot=1.5)
+S.expresion("AMAT_R", "venganza-inquieto"); S.foco("AMAT_R")
 S.pz("CORRUPTELAS", "tira", 1777, 1000, YC - 235, 480, "múltiples corruptelas", texto="«MÚLTIPLES CORRUPTELAS»", sub="SEGÚN QUIROZ · P. 106", tam=30, filete="#7B2D18")
 S.mod("AMAT_R", "fraude de alto vuelo", exagera={"en": None, "nivel": 3, "lentes": 1})
 S.mod("AMAT_R", "la apropiación de joyas", pegados=[{"src": EXP + "utileria/anillos.png", "x": -0.05, "y": 0.86, "ancho": 0.34, "rot": -10, "en": None}])
@@ -605,12 +650,17 @@ tj = A("la apropiación de joyas")
 EP.piezas["AMAT_R"][2][-1][1]["pegados"].append({"src": EXP + "utileria/cofre-joyas.png", "x": 1.08, "y": 0.9, "ancho": 0.46, "rot": 6, "en": round(tj + 0.5, 2)})
 S.pz("CARGOS_R", "tira", 1777, 1010, YC + 240, 400, "joyas y propiedades", desfase=0.4, texto="CARGOS DE SU RESIDENCIA", sub="NO ES UNA SENTENCIA · Q, P. 106", tam=25)
 S.pz("FIADORES", "tira", 1777, 1560, YC - 210, 480, "le exigieron fiadores", texto="LE EXIGEN FIADORES: 100 000 PESOS", sub="Q, P. 108", tam=27)
+S.expresion("AMAT_R", "venganza-desden", "le exigieron fiadores", desfase=0.5); S.foco("FIADORES")
 # nota 37: los que demandan tienen cuerpo: nobles y mercaderes de Lima que lo señalan (figuras genéricas, sin rostro de nadie)
-S.pz("ACREEDORES", "recorte", 1777, 1560, YC + 10, 500, "Nobles y mercaderes de Lima", src=P5 + "fig-acreedores-lima.png", prop=0.5625, z=45, desde=[260, 0])
+# §25.3: ahora son cuatro figuras que actúan (ciclos v7), desfasadas para que el grupo proteste sin moverse a la vez; miran a Amat (izquierda)
+S.pz("ACREEDORES", "recorte", 1777, 1560, YC + 10, 500, "Nobles y mercaderes de Lima", src=PZ.cuadros_figura("criollo-senala")[0][0], prop=0.5625, z=45, desde=[260, 0],
+     figuras=[dict(f, dy=f["dy"] + 140) for f in PZ.grupo([("criollo-senala", -175, 1, False), ("criollo-papel", -55, 2, False), ("criollo-baston", 65, 3, False), ("criollo-libro", 180, 4, False)], 270)])
+S.foco("ACREEDORES")
 S.pz("DEMANDAS", "tira", 1777, 1560, YC + 230, 480, "lo demandaron", texto="DEMANDAS: MÁS DE 750 000 PESOS", sub="NOBLES Y MERCADERES DE LIMA · Q, PP. 108-109", tam=27)
 S.hito("h-residencia-amat-1777", "El juicio de residencia de Amat")
 nod = A("el libro no dice cómo terminó")
 S.mod("AMAT_R", "el libro no dice cómo terminó", desfase=0.45, sello={"texto": "SIN PENA REGISTRADA", "en": None})
+S.expresion("AMAT_R", "venganza-ofendido", "el libro no dice cómo terminó"); S.foco("AMAT_R", "el libro no dice cómo terminó", hasta=round(S.F("el libro no dice cómo terminó") + 0.6, 2))
 S.sfx.append({"en": round(nod + 0.45, 2), "nombre": "sello", "volumen": 0.45})
 f8 = S.F("el libro no dice cómo terminó")
 h8 = S.acta(f8 + 0.9, "investigado", "EP. 1 · LA PLATA Y EL MERCURIO", RT + "medallon-amat.png", [("NOMBRE", "MANUEL DE AMAT Y JUNYENT"), ("CARGO Y AÑOS", "VIRREY DEL PERÚ · 1761-1776"),
@@ -639,6 +689,7 @@ S.hito("h-derrumbe-1786", "En mil setecientos ochenta y seis")
 S.ventana("V_DERRUMBE", 1786, 780, "HUANCAVELICA · 1786", EP.lugar("s08", 1), "una parte de la mina", A("Un viejo minero") - 0.3, rot="1786 · EL DERRUMBE")
 S.hito("h-minero-1791", "Un viejo minero")
 S.pz("MINERO", "foto", 1791, 320, YP, 190, "Un viejo minero", src=P5 + "medallon-silueta-viejo-minero.png", pie="UN VIEJO MINERO", rot=2)
+S.expresion("MINERO", "testifica"); S.expresion("MINERO", "advierte", "todos aseguraban")
 S.pz("CITA_MINERO", "tira", 1791, 780, YP - 40, 560, "todos aseguraban", texto=["DESDE QUE ULLOA LA ENTREGÓ,", "TODOS ASEGURABAN QUE SE IBA A CAER"], sub="DECLARÓ EN 1791 · Q, P. 118, N. 142", tam=27)
 S.encima += EP.fijas("s08")
 S.oculto.append([round(A("Alfonso Quiroz lo dice así") - 0.2, 2), S.fin])
@@ -741,6 +792,7 @@ A = S.A
 S.hito("h-pezuela-1821", "En mil ochocientos veintiuno")
 S.pz("PEZUELA", "foto", 1821, -60, YP + 10, 210, "el virrey Pezuela", src=RT + "medallon-pezuela.png", pie="PEZUELA", bando="investigado", rot=-1.5)
 S.mod("PEZUELA", "fue depuesto", desfase=0.4, sello={"texto": "DEPUESTO", "en": None})
+S.expresion("PEZUELA", "neutral"); S.expresion("PEZUELA", "ofendido", "fue depuesto", desfase=0.3); S.expresion("PEZUELA", "trato", "a cambio de trescientos mil pesos")
 S.pz("CITA_PEZ", "tira", 1821, -560, YP + 10, 520, "por sus claras falencias", texto=["«POR SUS CLARAS FALENCIAS,", "DEFECTOS MILITARES Y VENALIDAD»"], sub="Q, P. 121", tam=27, filete="#7B2D18")
 # nota 41: ahora se cuenta un caso (una carta de 1818, no una sentencia): la bolsa va de los comerciantes a Pezuela, con su cautela escrita. La cadena de oro le cae
 # recién cuando Quiroz lo pone, con Castelldosrius y Amat, entre los que más ganancias privadas amasaron
@@ -752,9 +804,11 @@ S.pz("T300", "ficha", 1821, 660, YP + 240, 400, "trescientos mil pesos", desfase
 gan3 = A("los que más ganancias privadas")
 S.pz("CASTELL10", "foto", 1821, 250, 1330, 150, "Castelldosrius, Amat y Pezuela", src=RT + "medallon-castelldosrius.png", pie="CASTELLDOSRIUS", bando="investigado", rot=-2)
 S.pz("AMAT10", "foto", 1821, 440, 1330, 150, "Castelldosrius, Amat y Pezuela", desfase=0.5, src=RT + "medallon-amat.png", pie="AMAT", bando="investigado", rot=1.5)
+S.expresion("AMAT10", "venganza-satisfecho"); S.expresion("CASTELL10", "contento")
 S.pz("TRES10", "tira", 1821, 345, 1540, 520, "los que más ganancias privadas", texto="LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON", sub="DE LOS QUE QUIROZ COMPARA · P. 123", tam=25, filete="#7B2D18")
 S.mod("PEZUELA", "Castelldosrius, Amat y Pezuela", desfase=1.0, motivo="la cadena cae cuando termina la lista de los tres", exagera={"en": None, "nivel": 3, "lentes": 1})
 S.pz("LASERNA", "foto", 1821, -20, 1010, 185, "el general La Serna", src=RT + "medallon-la-serna.png", pie="LA SERNA · GENERAL", rot=2, corredor={"PEZUELA": "LO DEPONE, 1821"})
+S.expresion("LASERNA", "brazos-cruzados"); S.expresion("PEZUELA", "humillado", "lo depuso", desfase=0.6, motivo="cuando llega la flecha de La Serna")
 S.fl("LASERNA", "PEZUELA", "cargo", "LO DEPONE, 1821", "lo depuso", desfase=0.6, motivo="espera a la foto de La Serna")
 S.pz("GOLPE", "tira", 1821, 420, 1060, 560, "el primer golpe militar moderno", texto=["«QUIZÁS FUERA EL PRIMER GOLPE", "MILITAR MODERNO EN EL PERÚ»"], sub="Q, P. 121", tam=27)
 # nota 42: por qué había deuda (lo dice la voz; aquí, la causa en dos líneas) y un solo rótulo para los préstamos, sin repetirlo arriba ni abajo

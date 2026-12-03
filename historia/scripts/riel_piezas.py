@@ -546,3 +546,16 @@ def figura(accion, x, y_pies, alto, en, semilla=1, cps=12, bucle=True, voltea=Fa
     if sale is not None:
         c["sale"] = round(sale, 2)
     return c
+
+
+def grupo(miembros, alto, cps=8, bucle=True):
+    """Un grupo de figuras que actúan para un recorte del corcho (`figuras` de la pieza, §25.3): `miembros` = [(acción, dx, semilla,
+    voltea)], con dx desde el centro de la pieza y los pies en dy = 0 (el borde de abajo de la caja lo pone quien clava). Cada una
+    arranca en otro cuadro (su semilla) y un poco después que la anterior: el grupo protesta sin moverse a la vez."""
+    out = []
+    for accion, dx, semilla, voltea in miembros:
+        lista, (W, H), pie = cuadros_figura(accion)
+        n = len(lista)
+        out.append({"lista": list(lista), "cps": cps, "desfase": (semilla * 5) % n if bucle else 0, "bucle": bucle, "semilla": semilla,
+                    "arranca_tras": round(((semilla * 37) % 9) / 30, 2), "dx": dx, "dy": round((1 - pie) * alto), "w": round(alto * W / H), "voltea": voltea})
+    return out

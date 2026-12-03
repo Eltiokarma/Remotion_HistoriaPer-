@@ -1,0 +1,129 @@
+# Revisión A7 · motor, tanda 2: personajes que actúan, luz de foco y ciclos (3 de diciembre de 2026)
+
+Construye lo que `DIRECCION_EXPEDIENTE.md` §23 marcaba *por construir* (puntos 3, 4 y 7) y cierra dos abiertos de la tanda 1
+(`revision_A7_motor_2026-12-03.md` §6). La norma corta quedó en `DIRECCION_EXPEDIENTE.md` §25. No se renderizó ningún MP4:
+solo cuadros sueltos con `renderStill` (a media escala, 960 × 540, para las hojas).
+
+**Decisión de Gerson sobre las familias por nivel (decisión 9 de la auditoría):** descartada por Gerson el 3 dic: las cifras
+en letra de máquina pierden peso. La bandera `--familias` y `FAMILIAS_POR_NIVEL` se quitaron del motor (§24.7).
+
+## 1. Qué quedó construido
+
+| Pedido | Estado | Dónde |
+|---|---|---|
+| A · Luz de foco desde datos (`S.foco`, o la propia ancla de la pieza) | hecho | `riel_motor.py` (`foco`, `_luz`), `riel_compone.LUZ`, `Riel/Escena.tsx` (`LUZ`, `filtroSombra`, halo en el corcho) |
+| A · Un foco a la vez; entra y sale con peso (0,7 s pesado; 0,9 s solemne) | hecho | `_luz` corta cada tramo donde empieza el siguiente |
+| A · Sin chocar con la entrada a una ventana ni con el cambio de foco entre capas | hecho: el motor corta el tramo y la escena lo apaga con la escala de la cámara | `_luz`, `kVentana` en `Riel/Escena.tsx` |
+| A · Texto en sombra ≥ 4,5:1; el sello en foco no se atenúa | hecho; la más justa, la cabecera DENUNCIÓ, 5,11:1 | `riel_compone.contraste_pieza(sombra=True)`, `riel_comprueba.py` |
+| B · Expresiones ancladas a la frase (`S.expresion`), bustos y siluetas con postura | hecho | `riel_piezas.expresion`, `riel_motor.expresion`, `Foto.tsx` (`capas`), `Riel/Escena.tsx` (`carasEn`) |
+| B · Corte con fundido corto (0,15 s), sin deformar | hecho | `Mesa/ciclo.ts` (`FUNDE_EXPRESION`) |
+| B · Falla si la expresión no existe (dice cuáles hay) o si es ambigua | hecho | `riel_piezas.expresion` |
+| B · Falla si una foto mostraría la imagen de otro personaje | hecho | `riel_motor._caras`, `riel_piezas.dueno` |
+| B · Siluetas que cambian de postura dentro de una ventana | hecho | `Mesa/Escena.tsx` (`expresiones` de una capa imagen) |
+| C · Ciclos con cadencia y semilla declaradas; bucle o una vez | hecho | `Mesa/ciclo.ts` (`esquemaCiclo`, `pasoCiclo`), `riel_piezas.figura`, `grupo` |
+| C · Quietos mientras la cámara se mueve | hecho: el motor pone `pausas` (tomas del corcho + cámara de la ventana); una ventana con figuras empuja solo al entrar | `riel_motor._pausas_ciclos`, `ventana()` |
+| C · No todos a la vez | hecho: cada semilla da otro cuadro de arranque y otro retraso; dos figuras con la misma semilla en una ventana son error | `_pausas_ciclos` |
+| C · Grupo de figuras en el corcho | hecho: `figuras` de un recorte | `Riel/esquema.ts`, `Riel/Escena.tsx` |
+| E · Letra chica ocre en ventana ≥ 4,5 con el 83 % | hecho: pasa sola a `#cbb488` (4,98:1 al 83 %); el `#c2a878` daba 4,42 (lo medido fue 4,46) | `riel_compone.VENTANA_PANTALLA`, `OCRE_CHICO`, `contraste_cartela` |
+| E · La entrada de REPARTO que no se veía | hecho: un concepto o una cita que llega mientras la cámara entra espera a que termine de entrar (25,56 → 26,56 s), si queda tiempo para leerlo | `riel_motor._compone_ventanas` (`ENTRA_VENTANA`) |
+| `S.cuenta` con «CASI N AÑOS» | hecho: se calcula si las fechas de `linea.json` traen mes; si no, `casi=True` como dato | `riel_motor.cuenta`, `_no_llega` |
+
+## 2. Lo aplicado al Ep. 1 (`animatic_escenas.py`, línea a línea, sin reordenar)
+
+**Expresiones** (25 cambios, todas con su frase):
+
+| Escena | Pieza | Expresiones |
+|---|---|---|
+| s00 | ULLOA, VEGA | firme → señala («qué hizo»); aferra los papeles → se niega |
+| s01 | JJ | neutral → secreto («un informe secreto») |
+| s03 | CASTELL | trama («Se asoció») → contento («la cuarta parte») → ofendido («Lo denunciaron») → abatido («fue separado») |
+| s03 | ESPINOSA, FISCAL; fiscal en V_MADRID | acusa; señala; cuenta → señala («un burdel») |
+| s04 | corregidor en V_PUEBLO (antes, la silueta del virrey) | erguido → cobra → exige → se frota las manos |
+| s04 | CACIQUE, CURA, APONTE, JUECES | papel oculto; escribe el libro; alarma; recibe la bolsa |
+| s06 | ULLOA2 | decidido → acusado-golpe («lo acusaron») → cansado («dejó el Perú») |
+| s06 | AGUIRRE, MESIA, HOLGADO | escribe; suelta → rompe el papel («cortó su proceso»); documento → acusa |
+| s06 | AMAT | furioso-neutral → ceño («nuevas investigaciones») → mirada fría («Esa copia la mandó») |
+| s08 | GUIRIOR, AMAT_R, MINERO | ansioso → alivio (con ABSUELTO); inquieto → desdén (fiadores) → ofendido (sin pena); testifica → advierte |
+| s10 | PEZUELA, AMAT10, CASTELL10, LASERNA | neutral → ofendido → trato → humillado; satisfecho; contento; brazos cruzados |
+
+Personas declaradas donde la base es una silueta genérica: `CURA` (cura), `JUECES` (juez), `HOLGADO` (holgado; antes
+mostraba la silueta del juez, que ahora es de JUECES: el constructor lo marcaría si no la tapara su expresión).
+
+**Luz de foco:** s03 SOCIOS → ESPINOSA → CASTELL (al caer SEPARADO DEL CARGO); s08 GUIRIOR → AMAT_R → FIADORES →
+ACREEDORES → AMAT_R (al caer SIN PENA REGISTRADA). El tramo de CONTRABANDO no se hizo: quedaba más corto que 1,2 s antes de
+entrar a Pisco.
+
+**Ciclos:** la mula del reparto (12 cuadros a 12 c/s; camina cuando la cámara ya entró); dos mitayos que cargan y uno con
+barreta en V_MINA (reemplazan a la lámina quieta que se deslizaba); el comprador de 1633 que paga por el cargo (una vez); los
+cuatro criollos que demandan a Amat (s08, en el corcho, desfasados, mirando a Amat). `tupac-amaru-de-pie.png` ya estaba en
+V_CUZCO y en TUPAC (s07); no se tocó s07.
+
+## 3. Hojas de cuadros
+
+- `historia/out/cuadros/a7-foco-corcho.jpg`: s03 y s08, antes y después, incluido un paso de luz y la entrada a una ventana.
+  A media escala la sombra (0,86) se nota poco: es a propósito (el texto apagado no baja de 4,5:1), pero hay que juzgarla en
+  movimiento.
+- `historia/out/cuadros/a7-expresiones-en-escena.jpg`: Ulloa en cuatro frases (s00 firme y señala; s06 decidido y golpe),
+  Amat (ceño, mirada fría, y tres cuadros de s08), Castelldosrius (trama, abatido y el fundido entre ellos), el corregidor
+  dentro de la ventana (cobra, exige, se frota las manos) y Holgado (documento, acusa). Castelldosrius no está en cuatro
+  frases: su «contento» y su «ofendido» caen con la pieza fuera de cuadro (ver §4·9).
+- `historia/out/cuadros/a7-ciclos-en-escena.jpg`: tiras de los criollos, la mula, los mitayos y el comprador; y los criollos
+  detenidos mientras la cámara se mueve.
+
+## 4. Qué queda abierto
+
+1. **s07 no se tocó**: otra sesión regraba su voz y sus anclas. Quedan por poner las expresiones de ARECHE (avanza con el
+   informe → se va), INTEND (ordena → pesa monedas), ESCOBEDO (retirado; declarar `persona="escobedo"`) y el corregidor
+   derrotado de V_CUZCO y V_ABOLIDO, y la mula terca (Gerson no decidió). Ver §6 para la cuenta 1776 → 1781.
+2. **La cola de s06** (Alasta preso y desesperado; Amat «En venganza») no se tocó: la regraba otra conversación.
+3. **Los bustos v7 no son el medallón**: son la misma persona en el mismo estilo, pero con fondo crema liso y otra mano. El
+   cambio de medallón (V_LIMA, s03) a busto (corcho) se nota en Castelldosrius: hay que mirarlo en movimiento. Felipe IV y
+   Felipe V dentro de las ventanas siguen en medallón.
+4. **La utilería sobre el busto** (lentes «thug», gorra, puro de CASTELL; lentes y anillos de AMAT_R): está puesta en
+   fracciones de la foto, y el busto tiene la cara a la misma altura; revisado solo en los cuadros de la hoja. En s08 los
+   lentes tapan los ojos de Amat: sus gestos se leen por la boca y el ceño, no por la mirada.
+5. **La entrada de CONTRABANDO** queda sin luz propia (tramo de menos de 1,2 s).
+6. **El trabajador (s00, «doscientos») y el comerciante de Lima (s05)** no se montaron: la ventana de las cuentas de s00 no
+   tiene sitio libre sin mover las barras, y el comerciante de s05 es una ficha del corcho junto al contrabando.
+7. **«EL MEDIO PREFERIDO» · Q, P. 92** (s05, V_PLAYA) se lee como cita y también espera a la cámara (1 s): es una fuente.
+8. Las pausas solo cuentan las tomas y la cámara de la ventana; la deriva lenta (§19) queda fuera por ser la excepción
+   declarada.
+9. **Castelldosrius «contento» y «ofendido»** (s03) están en los datos y anclados a su frase, pero en esos momentos la cámara
+   mira otra parte del corcho (o la gorra y los lentes tapan la cara): o se mueve la pieza al cuadro, o se quitan esas dos.
+   Lo decide Gerson.
+
+## 5. Lo que le tocará al Ep. 2 (`002-saqueo-patriota`, no se regeneró; su `escenas.json` valida)
+
+- Declarar `persona=` en las fotos cuya base sea una silueta genérica y que compartan imagen con otra persona: el constructor
+  ahora falla con «mostraría la imagen de …».
+- Si quiere caras que cambian, pedir bustos o siluetas v7 de sus personajes (San Martín, Monteagudo, Riva-Agüero…): hoy no
+  hay ninguno en `expresiones/v7/` y `S.expresion` falla.
+- Poner `S.foco` en los tramos que explican a varios actores, y revisar que sus ventanas con texto chico en ocre pasen al
+  ocre de letra chica (es automático: verlo en los arreglos).
+- Una ventana con figuras pierde el empuje largo (queda quieta tras 1,6 s): revisar los planos donde se contaba con él.
+- Lo pendiente de la tanda 1 (quitar `tono` de los sellos, dar `clase` a MINISTRO DE HACIENDA y RARA VEZ) sigue igual.
+
+## 6. Preparado para s07 (sin aplicar: los hitos `h-amat-deja-1776` y `h-ejecucion-1781` no están en este árbol)
+
+Cuando estén en `linea.json` (con `fecha` «1776-07» y «1781-05», como propone `fuentes_amat_tupac_2026-12-03.md`), van dos
+líneas en s07, cada una debajo de la que pone su hito:
+
+```python
+S.hito("h-amat-deja-1776", "Amat dejó el cargo en mil setecientos setenta y seis")
+S.hito("h-ejecucion-1781", "Era mayo de mil setecientos ochenta y uno")
+S.cuenta("h-amat-deja-1776", "h-ejecucion-1781", ancla="Era mayo de mil setecientos ochenta y uno")
+S.pz("FUENTE_1781", "tira", 1781, 0, YP + 300, 620, "en la plaza del Cuzco", texto="FECHA: REAL ACADEMIA DE LA HISTORIA · CH. WALKER (2014) · NO ESTÁ EN QUIROZ", tam=26)
+```
+
+- El motor escribe «CASI 5 AÑOS» solo: de 1776-07 a 1781-05 no se cumplen cinco años. En el riel de cuadro la pestaña dice
+  «1776 · CASI 5 AÑOS». El rótulo solo mide tiempo entre dos marcas; no lleva flecha ni verbo, así que no sugiere que Amat
+  tuviera que ver con la ejecución. Si alguna fecha quedara solo con el año, se escribe `casi=True` en la llamada.
+- La tira de fuente va al nivel 3 (26 px); su `dx`/`y` los corrige el motor si choca.
+
+## 7. Verificación
+
+- Constructor del Ep. 1: sin errores (regenerado al final). `npm run typecheck`, `npm run reglas`: pasan.
+  `npx tsx scripts/validar.ts 005-la-plata-y-el-mercurio` y `002-saqueo-patriota`: sin errores.
+- Prueba de las reglas de fallo: una expresión que no existe («amat», «sonrie») y una ambigua («amat», «neutral») detienen el
+  constructor con la lista de gestos. Sin la expresión de HOLGADO, el constructor falla: «la foto HOLGADO es de «holgado» y
+  mostraría la imagen de «juez» (medallon-silueta-juez.png)».
