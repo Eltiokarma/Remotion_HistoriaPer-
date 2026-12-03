@@ -2752,6 +2752,35 @@
         "render_s": null,
         "maquina": null
       }
+    },
+    {
+      "id": "e2i-saqueo-revision-guion-v5",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR]",
+      "entregable": "historia/videos/002-saqueo-patriota/revision_A_guion_2026-12-03.md, revision_escribano_v5_2026-12-03.md, revision_cotejo_v5_2026-12-03.md, verificar_riel_2026-12-03.md; linea.json y fuentes.md",
+      "estado": "hecho",
+      "depende_de": [
+        "e2e-saqueo-animatic-a3"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/revision_A_guion_2026-12-03.md",
+        "historia/videos/002-saqueo-patriota/revision_escribano_v5_2026-12-03.md",
+        "historia/videos/002-saqueo-patriota/revision_cotejo_v5_2026-12-03.md",
+        "historia/videos/002-saqueo-patriota/verificar_riel_2026-12-03.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Escribano: 34 hallazgos (3 altos). Cotejo: ninguna cifra, fecha ni nombre de la voz contradice el libro; 17 problemas (5 medios). Riel: 3 de 10 [VERIFICAR] cerrados con página (Witt, Pickett, procurador general); 7 siguen, y las tres imágenes (Cochrane, bolsa, pabellón) siguen sin cotejo: desde la sesión no se abrieron Commons ni otras fuentes web. guion-v5.md no se tocó: los cambios de voz esperan a Gerson y a ElevenLabs, y los de pantalla, a que se libere animatic_escenas.py."
     }
   ]
 }

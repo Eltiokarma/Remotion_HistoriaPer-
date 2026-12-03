@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **67** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
+✅ hecho: **68** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -124,6 +124,7 @@ gantt
   Dirección v2 del expediente en el laboratorio línea de tiempo (riel en el mundo y de cuadro), corcho sin fin, anclas de voz, foco de flechas, dos bandos, cámara con profundidad, sombras con una sola luz, tres transiciones, arco de mascotas, utilería y expresión (muestra 20) :done, lab20lineadetiempo, 2026-12-01, 1d
   Fondos vivos, cifras hechas cantidad y mascotas con ciclo en el laboratorio (muestra 21) 15 variantes de 5 s con el costo de render de cada una :done, lab21fondosvivos, 2026-12-02, 2d
   Ep. 2 Saqueo patriota plan de música por escena (guion v5) según la auditoría de sonido §9 y REGLAS_SUNO :done, e2fsaqueomusicaplan, 2026-12-03, 1d
+  Ep. 2 Saqueo patriota revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR] :done, e2isaqueorevisionguionv5, 2026-12-03, 1d
 ```
 
 Sin fecha (29): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2g-saqueo-recursos-v7` (⛔ bloqueado), `e2h-saqueo-voz-s01-s02` (⛔ bloqueado).
@@ -787,6 +788,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: —
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Bloqueo: El proxy de esta cuenta rechaza api.elevenlabs.io (403) y no hay clave: Gerson tiene que conectar ElevenLabs.
+- [x] **Ep. 2 Saqueo patriota: revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR]** `e2i-saqueo-revision-guion-v5` — ✅ hecho
+  - Entregable: historia/videos/002-saqueo-patriota/revision_A_guion_2026-12-03.md, revision_escribano_v5_2026-12-03.md, revision_cotejo_v5_2026-12-03.md, verificar_riel_2026-12-03.md; linea.json y fuentes.md
+  - Depende de: `e2e-saqueo-animatic-a3`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Escribano: 34 hallazgos (3 altos). Cotejo: ninguna cifra, fecha ni nombre de la voz contradice el libro; 17 problemas (5 medios). Riel: 3 de 10 [VERIFICAR] cerrados con página (Witt, Pickett, procurador general); 7 siguen, y las tres imágenes (Cochrane, bolsa, pabellón) siguen sin cotejo: desde la sesión no se abrieron Commons ni otras fuentes web. guion-v5.md no se tocó: los cambios de voz esperan a Gerson y a ElevenLabs, y los de pantalla, a que se libere animatic_escenas.py.
+  - Evidencia: [002-saqueo-patriota/revision_A_guion_2026-12-03.md](historia/videos/002-saqueo-patriota/revision_A_guion_2026-12-03.md) · [002-saqueo-patriota/revision_escribano_v5_2026-12-03.md](historia/videos/002-saqueo-patriota/revision_escribano_v5_2026-12-03.md) · [002-saqueo-patriota/revision_cotejo_v5_2026-12-03.md](historia/videos/002-saqueo-patriota/revision_cotejo_v5_2026-12-03.md) · [002-saqueo-patriota/verificar_riel_2026-12-03.md](historia/videos/002-saqueo-patriota/verificar_riel_2026-12-03.md)
 
 ## Máquinas
 
