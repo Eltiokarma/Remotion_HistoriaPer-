@@ -2685,6 +2685,73 @@
         "maquina": "contenedor"
       },
       "nota": "Solo cuadros sueltos (renderStill). Familias por nivel: solo muestra tras la bandera --familias, a la espera de Gerson. Abierto: letra chica ocre en ventana a 4,46:1; la entrada de REPARTO no se ve; el Ep. 2 necesita quitar el tono de sus sellos al regenerarse."
+    },
+    {
+      "id": "e2f-saqueo-musica-plan",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: plan de música por escena (guion v5) según la auditoría de sonido §9 y REGLAS_SUNO",
+      "entregable": "historia/videos/002-saqueo-patriota/musica_plan_v1_2026-12-03.md; nota en historia/musica/prompts-suno-ep1-a-ep4.md §4",
+      "estado": "hecho",
+      "depende_de": [
+        "serie-auditoria-sonido-ep1-ep2",
+        "e2e-saqueo-animatic-a3"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/musica_plan_v1_2026-12-03.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Plan sobre el papel, anclado a frases de la voz: no se montó música (el motor sigue cambiando). Auditado con audiovision-2: el desplome de s05 pasa a tension para reservar los acordes de golpe al pico de s07. Pistas nuevas de Suno: ninguna (regla 16); faltan generar ep2-tension, ep2-respiro, ep2-golpe, ep2-cierre y tema-canal, con stems de tension y golpe. ep2-recorrido_v1 no se escuchó (sin acceso al Drive). Licencia de Suno [VERIFICAR antes de publicar]."
+    },
+    {
+      "id": "e2g-saqueo-recursos-v7",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: recursos v7 (expresiones por personaje, siluetas con postura y ciclos de figuras) con el método del Ep. 1",
+      "entregable": "historia/videos/002-saqueo-patriota/recursos_v7.md, recortar_v7.py y fuentes.md; imágenes en R2",
+      "estado": "bloqueado",
+      "depende_de": [
+        "e2e-saqueo-animatic-a3"
+      ],
+      "prevista": null,
+      "real": null,
+      "bloqueo": "Esta cuenta de Claude no tiene conector de Higgsfield, y el proxy rechaza api.cloudflare.com (R2): no se puede generar ni subir. Gerson tiene que conectar Higgsfield y dar acceso a R2.",
+      "evidencia": [],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      }
+    },
+    {
+      "id": "e2h-saqueo-voz-s01-s02",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: corregir el salto de tono entre las tomas s01 y s02 (−3,9 st) con una toma por escena (eleven_v4)",
+      "entregable": "historia/public/videos/002-saqueo-patriota/voz/s01*.mp3 y narracion_tiempos.json",
+      "estado": "bloqueado",
+      "depende_de": [
+        "serie-auditoria-sonido-ep1-ep2"
+      ],
+      "prevista": null,
+      "real": null,
+      "bloqueo": "El proxy de esta cuenta rechaza api.elevenlabs.io (403) y no hay clave: Gerson tiene que conectar ElevenLabs.",
+      "evidencia": [],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      }
     }
   ]
 }

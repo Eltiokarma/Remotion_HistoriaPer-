@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **66** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **67** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -30,6 +30,8 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `e2-storyboard-adaptado` Storyboard del 0·3 rehecho sobre la voz real (versión 2), revisado con dirección y estructura visual: Propuesta del agente: falta la revisión de Gerson, el animatic de la escena 3 para comparar versiones A/B/C, y dibujar las piezas que el storyboard marca como faltantes (pila de vales, línea de 1852, página con huecos, flecha de adelantos, ficha de la abolición, bono y mancha del lavado, barcos en el horizonte).
 - `e2-narracion` Narración del 0·3 con ElevenLabs (Joder Jolines, eleven_v4), con emoción por frase y tiempos reales: Falta que Gerson la escuche (pronunciación de nombres, emoción, ritmo) antes de cuadrar los beats.
 - `e2-arco-guiones` Guiones del Prólogo (puente) y de los episodios 1 a 4, escritos con escribidor-escribano y diseno-y-animacion y revisados por el Escribano: Espera las decisiones de Gerson: recortes propuestos por el Escribano en cada episodio (el Ep. 3 tiene fe; los Ep. 1, 2 y 4 la tienen al aplicar los recortes) y las frases que son inferencia nuestra. Después: adaptar narracion_construir.py y storyboard a los guiones v2 y regenerar la voz.
+- `e2g-saqueo-recursos-v7` Ep. 2 Saqueo patriota: recursos v7 (expresiones por personaje, siluetas con postura y ciclos de figuras) con el método del Ep. 1: Esta cuenta de Claude no tiene conector de Higgsfield, y el proxy rechaza api.cloudflare.com (R2): no se puede generar ni subir. Gerson tiene que conectar Higgsfield y dar acceso a R2.
+- `e2h-saqueo-voz-s01-s02` Ep. 2 Saqueo patriota: corregir el salto de tono entre las tomas s01 y s02 (−3,9 st) con una toma por escena (eleven_v4): El proxy de esta cuenta rechaza api.elevenlabs.io (403) y no hay clave: Gerson tiene que conectar ElevenLabs.
 
 ## Vista temporal
 
@@ -121,9 +123,10 @@ gantt
   Piezas del expediente con lo que piden los manuscritos CONTINÚA, acta abierta y de dos pasos, flecha acusada, varios rótulos y ramas, hilo crudo, tallas de exageración, sorpresa en ocre y RECREACIÓN :done, lab18estadosnuevos, 2026-12-01, 1d
   Dirección v2 del expediente en el laboratorio línea de tiempo (riel en el mundo y de cuadro), corcho sin fin, anclas de voz, foco de flechas, dos bandos, cámara con profundidad, sombras con una sola luz, tres transiciones, arco de mascotas, utilería y expresión (muestra 20) :done, lab20lineadetiempo, 2026-12-01, 1d
   Fondos vivos, cifras hechas cantidad y mascotas con ciclo en el laboratorio (muestra 21) 15 variantes de 5 s con el costo de render de cada una :done, lab21fondosvivos, 2026-12-02, 2d
+  Ep. 2 Saqueo patriota plan de música por escena (guion v5) según la auditoría de sonido §9 y REGLAS_SUNO :done, e2fsaqueomusicaplan, 2026-12-03, 1d
 ```
 
-Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
+Sin fecha (29): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2g-saqueo-recursos-v7` (⛔ bloqueado), `e2h-saqueo-voz-s01-s02` (⛔ bloqueado).
 
 ## Tareas
 
@@ -765,6 +768,25 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Tiempos de pared por variante en el INFORME (7,7 a 19,1 s por 150 cuadros a escala 0,5); no se sumaron como render_s porque dos variantes se renderizaron dos veces y la primera incluye el arranque en frío. Sin medir a 1080p ni memoria. Revisión visual del agente; sin ver por Gerson.
   - Evidencia: [21-fondos-vivos/INFORME.md](historia/laboratorio/muestras/21-fondos-vivos/INFORME.md) · [21-fondos-vivos/hoja.jpg](historia/laboratorio/resultados/21-fondos-vivos/hoja.jpg)
+- [x] **Ep. 2 Saqueo patriota: plan de música por escena (guion v5) según la auditoría de sonido §9 y REGLAS_SUNO** `e2f-saqueo-musica-plan` — ✅ hecho
+  - Entregable: historia/videos/002-saqueo-patriota/musica_plan_v1_2026-12-03.md; nota en historia/musica/prompts-suno-ep1-a-ep4.md §4
+  - Depende de: `serie-auditoria-sonido-ep1-ep2`, `e2e-saqueo-animatic-a3`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Plan sobre el papel, anclado a frases de la voz: no se montó música (el motor sigue cambiando). Auditado con audiovision-2: el desplome de s05 pasa a tension para reservar los acordes de golpe al pico de s07. Pistas nuevas de Suno: ninguna (regla 16); faltan generar ep2-tension, ep2-respiro, ep2-golpe, ep2-cierre y tema-canal, con stems de tension y golpe. ep2-recorrido_v1 no se escuchó (sin acceso al Drive). Licencia de Suno [VERIFICAR antes de publicar].
+  - Evidencia: [002-saqueo-patriota/musica_plan_v1_2026-12-03.md](historia/videos/002-saqueo-patriota/musica_plan_v1_2026-12-03.md)
+- [ ] **Ep. 2 Saqueo patriota: recursos v7 (expresiones por personaje, siluetas con postura y ciclos de figuras) con el método del Ep. 1** `e2g-saqueo-recursos-v7` — ⛔ bloqueado
+  - Entregable: historia/videos/002-saqueo-patriota/recursos_v7.md, recortar_v7.py y fuentes.md; imágenes en R2
+  - Depende de: `e2e-saqueo-animatic-a3`
+  - Prevista: — · Real: —
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Bloqueo: Esta cuenta de Claude no tiene conector de Higgsfield, y el proxy rechaza api.cloudflare.com (R2): no se puede generar ni subir. Gerson tiene que conectar Higgsfield y dar acceso a R2.
+- [ ] **Ep. 2 Saqueo patriota: corregir el salto de tono entre las tomas s01 y s02 (−3,9 st) con una toma por escena (eleven_v4)** `e2h-saqueo-voz-s01-s02` — ⛔ bloqueado
+  - Entregable: historia/public/videos/002-saqueo-patriota/voz/s01*.mp3 y narracion_tiempos.json
+  - Depende de: `serie-auditoria-sonido-ep1-ep2`
+  - Prevista: — · Real: —
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Bloqueo: El proxy de esta cuenta rechaza api.elevenlabs.io (403) y no hay clave: Gerson tiene que conectar ElevenLabs.
 
 ## Máquinas
 
