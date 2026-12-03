@@ -1,463 +1,879 @@
 {
- "voz": "sku3dGbfu1taqEDqvHsQ",
+ "voz": "c46b4749-6c40-4424-9fd2-ce02afcbb0aa",
  "nombre": "Joder Jolines",
- "tipo": "clon de la voz de Gerson",
- "modelo": "eleven_v4",
- "voice_settings": {
-  "stability": 0.65,
-  "similarity_boost": 0.8
- },
- "nota": "Generado por narracion_construir.py desde guion.md; no se edita a mano. Una toma por escena (scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. Ep. 3 v2, con eleven_v4.",
+ "tipo": "element",
+ "nombre_en_higgsfield": "Gerson prueba (de la toma s02 del Ep. 2)",
+ "plataforma": "Higgsfield",
+ "modelo": "text2speech_v2",
+ "variante": "minimax",
+ "voice_settings": {},
+ "nota": "Guion v4. Leer todas las frases de cada escena en una sola toma, en su orden. Las duraciones efectivas se consultan en narracion_tiempos.json.",
  "respiro_minimo": 1.0,
- "nota_respiro": "v4 encadena los párrafos (las pausas de 1 a 1,2 s salían de ~0,45 s): desde 1 s se garantizan con el aire de la toma, para que cada párrafo tenga su corte al editar.",
- "cortes": {
-  "s03": {
-   "11": 2.0
-  }
- },
+ "nota_respiro": "Las marcas de pausa del guion van en segundos. Las pausas sin marca conservan los valores de referencia del formato de narración del canal.",
+ "cortes": {},
  "frases": {
   "s00": [
    [
-    "[calm] [serious] En mil ochocientos cincuenta y uno, el Estado peruano reconocía una deuda de unos cinco millones de pesos con sus propios ciudadanos.",
-    0.8
-   ],
-   [
-    "[calm] [serious] Un año después, la cuenta llegaba a veinticuatro millones: casi cinco veces la cifra anterior.",
-    1.2
-   ],
-   [
-    "[calm] [serious] Y eso pasó justo cuando el país tenía, al fin, una riqueza con qué cubrirla: el guano.",
-    1.0
-   ],
-   [
-    "[serious] [softly] ¿Cómo se infla la deuda de un país que, por fin, puede pagarla?",
+    "¿Cómo se infló la deuda justo cuando, por fin, había con qué pagarla?",
     1.5
    ],
    [
-    "[calm] [serious] La respuesta quedó escrita en expedientes, vales y cartas con firma.",
-    2.0
+    "En mil ochocientos cincuenta y uno, el Perú reconocía cinco millones de pesos en deudas dentro del país.",
+    0.35
+   ],
+   [
+    "Un año después, en mil ochocientos cincuenta y dos, reconocía veinticuatro millones.",
+    0.35
+   ],
+   [
+    "La cuenta era casi cinco veces la del año anterior.",
+    1.5
+   ],
+   [
+    "El Estado ya tenía los ingresos de un abono que vendía al extranjero, el guano.",
+    0.35
+   ],
+   [
+    "Para saber cómo creció la cuenta, sigamos los papeles.",
+    0.35
+   ],
+   [
+    "En una carta, un mariscal le pedía un favor al ministro que firmaba los vales.",
+    0.35
+   ],
+   [
+    "En otro expediente, una mujer reclamaba por una hacienda que le habían expropiado.",
+    1.5
    ]
   ],
   "s01": [
    [
-    "[calm] [warm] Perú, hacia mil ochocientos cincuenta.",
+    "El guano cambió lo que valía un papel viejo.",
     0.35
    ],
    [
-    "[calm] [warm] Han pasado casi treinta años desde la independencia y gobierna Ramón Castilla.",
+    "Imagina que el ejército se llevó ganado de tu hacienda para alimentar a la tropa.",
+    0.35
+   ],
+   [
+    "Quedó una deuda por ese ganado.",
+    0.35
+   ],
+   [
+    "El reclamo era tu pedido para que el Estado la reconociera.",
+    1.5
+   ],
+   [
+    "Durante la guerra de independencia hubo expropiaciones y préstamos forzosos.",
+    0.35
+   ],
+   [
+    "También quedaban deudas con particulares desde fines de la colonia.",
+    0.35
+   ],
+   [
+    "Según el historiador Alfonso Quiroz, por lo general esos acreedores seguían esperando que el gobierno reconociera la deuda.",
+    0.35
+   ],
+   [
+    "Otros tenían billetes del gobierno que habían perdido casi todo su valor.",
+    1.5
+   ],
+   [
+    "Hubo comerciantes con mejor suerte.",
+    0.35
+   ],
+   [
+    "En un apuro, le prestaban al gobierno.",
+    0.35
+   ],
+   [
+    "A algunos, sus vínculos con los caudillos les aseguraban intereses altos y preferencia en el pago.",
+    0.35
+   ],
+   [
+    "Lo que cambió con el guano fue la suerte de muchos de los papeles que seguían guardados.",
+    1.5
+   ],
+   [
+    "Frente a Pisco están las islas de Chincha.",
+    0.35
+   ],
+   [
+    "En ellas se acumuló el excremento de las aves marinas.",
+    0.35
+   ],
+   [
+    "Era el guano, y en Gran Bretaña lo compraban para abonar los campos.",
     1.0
    ],
    [
-    "[calm] [warm] Frente a Pisco están las islas de Chincha, cubiertas de guano.",
+    "Sacarlo exige muchos brazos.",
     0.35
    ],
    [
-    "[calm] [warm] Como vimos en el episodio anterior, en Gran Bretaña lo compran como abono.",
-    1.0
+    "En las islas hay jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso.",
+    1.5
    ],
    [
-    "[calm] [warm] Sacarlo exige muchos brazos.",
+    "¿Cómo llegaba al tesoro peruano la plata de esas ventas?",
     0.35
    ],
    [
-    "[serious] [softly] En las islas hay jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso.",
-    2.0
-   ],
-   [
-    "[calm] [warm] Con la plata del guano, el Estado ya había arreglado su deuda de Londres.",
+    "El Estado encargaba el guano a casas comerciales.",
     0.35
    ],
    [
-    "[calm] [warm] Ahora podía atender la de adentro: lo que les debía a sus propios ciudadanos desde la guerra de independencia, y a veces desde la colonia.",
-    1.0
-   ],
-   [
-    "[calm] [warm] Esa deuda tenía orígenes distintos.",
+    "Las casas cobraban una comisión por venderlo.",
     0.35
    ],
    [
-    "[calm] [warm] Un comerciante, por ejemplo, le había prestado dinero al gobierno en un apuro.",
+    "También le adelantaban dinero al gobierno.",
     0.35
    ],
    [
-    "[calm] [warm] Un hacendado reclamaba el ganado y las cosechas que se habían llevado para mantener a las tropas.",
-    1.2
+    "Así, el tesoro podía disponer de parte del ingreso antes de que se vendiera la carga.",
+    1.5
    ],
    [
-    "[calm] [warm] En mil ochocientos cincuenta, durante el gobierno de Castilla, se dio una ley para ordenarla: revisar cada reclamo, decidir cuánto valía y empezar a pagarlo.",
+    "En mil ochocientos cuarenta y nueve, el Perú había acordado reanudar los pagos de su deuda con los acreedores de Londres.",
     0.35
    ],
    [
-    "[calm] [warm] A esa operación se le llamó consolidación.",
-    1.0
-   ],
-   [
-    "[calm] [warm] Cuando un reclamo se aprobaba, el acreedor recibía un vale: un papel en el que el Estado se comprometía a devolverle esa suma, con intereses.",
-    0.6
-   ],
-   [
-    "[calm] [warm] No era plata en la mano, sino una promesa de pago, y esa promesa se podía vender.",
-    1.2
-   ],
-   [
-    "[calm] [warm] Antes de mil ochocientos cincuenta, muchos de esos reclamos viejos casi no valían nada.",
-    0.6
-   ],
-   [
-    "[calm] [warm] Pero desde fines de los años cuarenta, cuando aún no había ley, algunos ya se iban garantizando con vales.",
-    1.2
-   ],
-   [
-    "[calm] [warm] En mil ochocientos cincuenta y uno llegó a la presidencia José Rufino Echenique.",
+    "Ahora también podía atender a quienes llevaban años cobrándole dentro del país.",
     0.35
    ],
    [
-    "[calm] [warm] Era uno de los oficiales premiados del episodio anterior.",
-    1.0
+    "Ahí empieza la respuesta del gancho.",
+    0.35
    ],
    [
-    "[calm] [warm] Según Quiroz, había gastado en la campaña mucho más de lo que podía ganar como presidente.",
-    0.6
+    "Ante la posibilidad de cobrar, volvieron a tener precio aquellos reclamos casi olvidados.",
+    1.5
    ],
    [
-    "[calm] [warm] Y según un diplomático estadounidense, las casas del guano buscaban asegurarse su influencia con préstamos personales.",
-    1.2
+    "En el gobierno de Ramón Castilla se dio la ley de mil ochocientos cincuenta para ordenar la deuda interna.",
+    0.35
    ],
    [
-    "[calm] [serious] Entonces, había reclamos viejos, una ley para pagarlos, vales que se vendían y un presidente que las casas del guano querían de su lado.",
-    2.0
+    "El dueño de un reclamo presentaba sus papeles.",
+    0.35
+   ],
+   [
+    "Juntos formaban un expediente.",
+    0.35
+   ],
+   [
+    "Había que revisarlo y decidir qué suma reconocería el Estado.",
+    0.35
+   ],
+   [
+    "A esa operación se le llamó consolidación.",
+    1.5
+   ],
+   [
+    "Si el gobierno aprobaba el reclamo, entregaba un vale.",
+    0.35
+   ],
+   [
+    "Era el documento que decía cuánto se comprometía a pagar el Estado, con intereses.",
+    0.35
+   ],
+   [
+    "Se podía guardar hasta el pago o vender a alguien dispuesto a esperar.",
+    0.35
+   ],
+   [
+    "Ya se entiende por qué un comprador podía interesarse en esos papeles.",
+    1.5
+   ],
+   [
+    "En mil ochocientos cincuenta y uno asumió la presidencia José Rufino Echenique.",
+    0.35
+   ],
+   [
+    "Según Quiroz, había gastado en la elección mucho más de lo que podía ganar como presidente.",
+    0.35
+   ],
+   [
+    "El diplomático estadounidense Clay dejó por escrito cómo interpretaban ese apuro las casas del guano.",
+    0.35
+   ],
+   [
+    "Según él, le hacían préstamos personales para ganarse su favor.",
+    1.5
    ]
   ],
   "s02": [
    [
-    "[calm] [warm] La idea de la consolidación era buena, y Quiroz lo reconoce: un Estado que paga lo que debe recupera la confianza de quienes podrían prestarle.",
+    "Había una buena razón para pagar.",
     0.35
    ],
    [
-    "[calm] [warm] Para él, fue un fundamento del crédito público moderno en el Perú.",
-    1.2
-   ],
-   [
-    "[calm] [warm] Pero la ley tenía dos huecos, según Quiroz.",
+    "Si el Estado cumplía con sus acreedores, la próxima vez que necesitara un préstamo alguien podía confiar en él.",
     0.35
    ],
    [
-    "[calm] [warm] Le faltaban reglas claras para los reclamos mal sustentados y para vender o traspasar un vale.",
+    "Eso era recuperar el crédito público.",
+    0.35
+   ],
+   [
+    "Para Quiroz, la consolidación puso una de sus bases en el Perú.",
+    1.5
+   ],
+   [
+    "Pero la ley dejó dos preguntas abiertas.",
+    0.35
+   ],
+   [
+    "Primera, ¿qué prueba bastaba para reconocer una deuda mal sustentada?",
+    0.35
+   ],
+   [
+    "Segunda, ¿con qué requisitos podía pasar el derecho de cobro de una persona a otra?",
+    0.35
+   ],
+   [
+    "Según Quiroz, en ambos casos faltaban reglas claras.",
+    1.5
+   ],
+   [
+    "Volvamos al dueño del reclamo.",
+    0.35
+   ],
+   [
+    "Un especulador podía comprarle el reclamo por muy poco.",
+    0.35
+   ],
+   [
+    "Podía ganar si un día el Estado pagaba.",
+    0.35
+   ],
+   [
+    "Había además otra manera de ganar.",
+    0.35
+   ],
+   [
+    "Con ayuda dentro del gobierno, conseguía que se reconociera más de lo que la deuda original justificaba.",
+    0.35
+   ],
+   [
+    "El dueño original ya había vendido.",
+    0.35
+   ],
+   [
+    "El vale inflado quedaba en otras manos.",
+    1.5
+   ],
+   [
+    "Hacía falta alguien capaz de mover ese expediente.",
+    0.35
+   ],
+   [
+    "Algunos capitalistas gestionaban los reclamos a cambio de una comisión.",
+    0.35
+   ],
+   [
+    "Ciertos funcionarios ofrecían dar preferencia a quienes les cedieran una parte.",
+    0.35
+   ],
+   [
+    "Hubo sobornos a empleados del gobierno y hasta firmas falsificadas.",
+    1.5
+   ],
+   [
+    "Así podía pasar un reclamo por cuatro manos.",
+    0.35
+   ],
+   [
+    "Una persona vendía.",
+    0.35
+   ],
+   [
+    "Otra compraba.",
+    0.35
+   ],
+   [
+    "Un intermediario conseguía que avanzara el trámite.",
+    0.35
+   ],
+   [
+    "Un funcionario intervenía en la aprobación.",
     1.0
    ],
    [
-    "[calm] [warm] Por esos huecos entró el negocio.",
+    "En el siguiente expediente vamos a ver de cerca las dos últimas manos.",
+    1.5
+   ],
+   [
+    "Aquí entra la definición de corrupción que usa Quiroz.",
     0.35
    ],
    [
-    "[calm] [warm] Los especuladores compraban reclamos viejos muy barato y luego gestionaban que el Estado los reconociera por un valor muchas veces mayor.",
-    1.0
-   ],
-   [
-    "[calm] [warm] Para lograrlo había ayuda.",
+    "Un grupo aprovecha el poder público en beneficio propio, en acuerdo con intereses privados.",
     0.35
    ],
    [
-    "[calm] [warm] Algunos capitalistas movían los expedientes por encargo, y ciertos funcionarios prometían un reconocimiento privilegiado a cambio de participaciones y comisiones ilegales.",
-    0.6
-   ],
-   [
-    "[calm] [warm] También se falsificaron documentos y firmas, y se sobornó a empleados del gobierno.",
-    1.0
-   ],
-   [
-    "[calm] [serious] Entonces, un reclamo podía pasar por cuatro manos: alguien vende barato, otro compra, un tercero mueve el expediente y un funcionario lo aprueba.",
-    2.5
-   ],
-   [
-    "[calm] [serious] A eso Quiroz le da un nombre preciso.",
+    "El costo lo paga el país.",
     0.35
    ],
    [
-    "[calm] [serious] Para él, la corrupción es el mal uso del poder público por camarillas de funcionarios, coludidas con intereses privados.",
-    0.6
+    "El guano daba con qué atender una deuda.",
+    0.35
    ],
    [
-    "[calm] [serious] Buscan ventajas económicas o de poder: desvían recursos del Estado y tuercen sus normas e instituciones, contra el desarrollo de la sociedad.",
-    1.0
-   ],
-   [
-    "[calm] [serious] No es solo el tosco saqueo de los fondos públicos, como se suele creer.",
-    1.2
+    "También daba a los compradores una razón para conseguir que el Estado la reconociera por mucho más.",
+    1.5
    ]
   ],
   "s03": [
    [
-    "[calm] [serious] Un expediente muestra con nombres y cifras dos de las cuatro manos: el intermediario y el funcionario.",
-    0.6
-   ],
-   [
-    "[calm] [serious] Ignacia Novoa de Arredondo reclamaba el valor de una hacienda expropiada.",
+    "En mil ochocientos cincuenta y dos, Ignacia Novoa de Arredondo reclamaba por una hacienda expropiada.",
     0.35
    ],
    [
-    "[serious] [softly] Entre sus bienes contaba a quinientas personas esclavizadas, y además pedía lo que la propiedad habría dejado de ganar durante treinta y dos años.",
-    1.0
+    "Entre los bienes de la hacienda contaba a quinientas personas esclavizadas.",
+    0.35
    ],
    [
-    "[serious] [softly] En el Perú de entonces, la esclavitud era legal: se abolió unos años después.",
+    "También pedía los ingresos que, según su reclamo, la propiedad habría producido durante los treinta y dos años siguientes.",
+    0.35
+   ],
+   [
+    "En el Perú todavía regía la esclavitud.",
+    0.35
+   ],
+   [
+    "Se abolió en mil ochocientos cincuenta y cuatro, dos años después del reclamo.",
     1.5
    ],
    [
-    "[calm] [serious] Su intermediario era Domingo Elías, uno de los capitalistas más importantes del país.",
+    "El intermediario era Domingo Elías.",
     0.35
    ],
    [
-    "[calm] [serious] Gestionaba el reclamo a cambio de una comisión, en un acuerdo que Quiroz considera legítimo.",
+    "Administraba algunos asuntos de Novoa a cambio de una comisión, en un acuerdo que Quiroz considera legítimo.",
     0.35
    ],
    [
-    "[calm] [serious] Y no era el único expediente que movía.",
-    0.6
-   ],
-   [
-    "[calm] [serious] En mil ochocientos cincuenta y dos intentó que el gobierno lo aprobara por quinientos mil a seiscientos mil pesos.",
+    "Intentó que el gobierno reconociera entre quinientos mil y seiscientos mil pesos.",
     0.35
    ],
    [
-    "[calm] [serious] Para sí esperaba doscientos mil.",
-    1.0
-   ],
-   [
-    "[calm] [serious] El presidente Echenique respondió que el reclamo estaba fuera de plazo.",
+    "Por su gestión, Elías esperaba recibir doscientos mil.",
     1.5
    ],
    [
-    "[serious] [softly] Días después, se aprobó.",
-    0.8
-   ],
-   [
-    "[serious] [softly] Por novecientos cuarenta y ocho mil quinientos pesos en vales.",
-    2.0
-   ],
-   [
-    "[calm] [serious] Era mucho más de lo que había pedido el propio Elías: de una vez y media a casi el doble.",
-    1.0
-   ],
-   [
-    "[calm] [serious] Según Quiroz, eso fue posible gracias a la participación directa del ministro de Guerra, Juan Crisóstomo Torrico.",
-    0.6
-   ],
-   [
-    "[calm] [serious] Torrico le aseguró a Novoa que el reclamo solamente podía aprobarse con su intervención.",
-    1.0
-   ],
-   [
-    "[calm] [serious] Y Quiroz anota que ella probablemente recibió alrededor de ciento ochenta mil pesos, también en vales.",
-    2.0
-   ],
-   [
-    "[calm] [serious] No sabemos adónde fue cada peso de la diferencia.",
+    "El presidente Echenique le dijo en persona a Elías que el plazo para aprobar el reclamo de Novoa ya había vencido.",
     0.35
    ],
    [
-    "[calm] [serious] Lo que sí documenta Quiroz es quién dijo que el reclamo estaba fuera de plazo, quién intervino después y cuánto se terminó aprobando.",
+    "Días después, el gobierno aprobó el expediente.",
+    0.35
+   ],
+   [
+    "Por novecientos cuarenta y ocho mil quinientos pesos en vales.",
     2.0
+   ],
+   [
+    "¿Qué pasó entre esas dos respuestas?",
+    0.35
+   ],
+   [
+    "Intervino el general Juan Crisóstomo Torrico, un ministro en quien Echenique confiaba.",
+    0.35
+   ],
+   [
+    "Torrico le dijo a Novoa que el reclamo solo se aprobaría si él intervenía.",
+    0.35
+   ],
+   [
+    "Lo sabemos por el propio Elías.",
+    0.35
+   ],
+   [
+    "En agosto de mil ochocientos cincuenta y tres publicó dos cartas dirigidas a Echenique.",
+    0.35
+   ],
+   [
+    "En la segunda contó el caso.",
+    0.35
+   ],
+   [
+    "Quiroz reconstruye ese episodio a partir de su denuncia.",
+    1.5
+   ],
+   [
+    "Queda una pregunta distinta.",
+    0.35
+   ],
+   [
+    "De todo lo que el gobierno aprobó, ¿cuánto llegó a manos de Novoa?",
+    0.35
+   ],
+   [
+    "Según la investigación de Quiroz, ella probablemente recibió alrededor de ciento ochenta mil pesos, también en vales.",
+    0.35
+   ],
+   [
+    "El destino exacto de la diferencia queda abierto.",
+    1.5
+   ],
+   [
+    "Podemos seguir el expediente desde el plazo vencido hasta la aprobación.",
+    0.35
+   ],
+   [
+    "Podemos ver también cuánto le habría tocado a Novoa.",
+    0.35
+   ],
+   [
+    "Quiroz cuenta que el gobierno dejó sin procesar a los involucrados en la trama que denunció Elías.",
+    0.35
+   ],
+   [
+    "La historia de ese expediente sigue en el próximo episodio.",
+    1.5
    ]
   ],
   "s04": [
    [
-    "[calm] [serious] Novoa no fue un caso aislado.",
-    0.6
-   ],
-   [
-    "[calm] [serious] En enero de mil ochocientos cincuenta y dos, el mariscal La Fuente, el del episodio anterior, le escribió al ministro de Hacienda, Manuel de Mendiburu.",
-    0.6
-   ],
-   [
-    "[calm] [serious] Le pedía firmar unos vales que estaban a nombre de otras dos personas.",
-    0.6
-   ],
-   [
-    "[calm] [serious] Y le decía: «Me haría usted un distinguido servicio si usted me los firmara de preferencia».",
-    1.2
-   ],
-   [
-    "[calm] [serious] En junio le volvió a escribir por el resto de ese expediente, que había salido con la firma de uno de ellos.",
-    0.6
-   ],
-   [
-    "[calm] [serious] Esta vez fue más directo: «Estos cuarenta mil y pico de pesos me pertenecen a mí exclusivamente».",
-    1.0
-   ],
-   [
-    "[calm] [serious] Los vales iban a nombre de otros, y él mismo afirmaba que eran suyos.",
-    1.5
-   ],
-   [
-    "[calm] [serious] Entre los coroneles que cobraron, Felipe Coz recibió vales por más de setecientos mil pesos: el quinto monto más grande.",
-    1.2
-   ],
-   [
-    "[calm] [serious] La familia tampoco se quedó fuera.",
+    "Hay otra manera de ver cómo funcionaban los favores.",
     0.35
    ],
    [
-    "[calm] [serious] Pío Tristán, el suegro de Echenique, de pronto se vio metido en tratos que le rindieron ciento veinticuatro mil pesos en vales, según Quiroz.",
-    1.5
+    "Esta vez podemos leer las cartas de quien pidió uno.",
+    0.35
    ],
    [
-    "[calm] [serious] En mil ochocientos cincuenta y cinco, un grabado de Lima dibujó así a Torrico: en una carroza tirada por gallinazos, fumando un cigarro carísimo.",
+    "Se llamaba Antonio Gutiérrez de la Fuente.",
+    0.35
+   ],
+   [
+    "Era mariscal y había sido vicepresidente del Perú.",
     1.0
    ],
    [
-    "[calm] [serious] Según Quiroz, ese cigarro representa los millones de pesos repartidos en la consolidación.",
+    "En mil ochocientos treinta y uno lo habían obligado a dejar el cargo, acusado de conspiración y peculado.",
+    0.35
+   ],
+   [
+    "Peculado es apropiarse de fondos públicos que uno tiene a su cargo.",
+    0.35
+   ],
+   [
+    "Años después, La Fuente volvió al gobierno.",
     1.5
    ],
    [
-    "[calm] [serious] Entonces, la red tenía un mariscal que pedía firmas, coroneles que cobraban y parientes que recibían vales.",
-    2.0
+    "En enero de mil ochocientos cincuenta y dos, La Fuente le escribió al ministro de Hacienda, Manuel de Mendiburu.",
+    0.35
+   ],
+   [
+    "El ministro tenía para firmar vales por noventa y ocho mil pesos.",
+    0.35
+   ],
+   [
+    "La Fuente los presentaba como pertenecientes a Juan de Dios Carrión y Maximiliano Albertini.",
+    1.0
+   ],
+   [
+    "Le pedía al ministro un servicio.",
+    0.35
+   ],
+   [
+    "En la carta se lee «me los firmara de preferencia».",
+    1.5
+   ],
+   [
+    "En junio, La Fuente volvió a escribirle al mismo ministro.",
+    0.35
+   ],
+   [
+    "Ahora hablaba del saldo de un expediente que había pasado con la firma de Carrión.",
+    0.35
+   ],
+   [
+    "Se refería a cuarenta mil y pico de pesos.",
+    0.35
+   ],
+   [
+    "De ese resto escribió «me pertenecen a mí exclusivamente».",
+    1.5
+   ],
+   [
+    "En enero, La Fuente había pedido preferencia para vales a nombre de otras personas.",
+    0.35
+   ],
+   [
+    "En junio reclamaba para sí ese resto tramitado bajo la firma de Carrión.",
+    0.35
+   ],
+   [
+    "El registro oficial ofrece un tercer dato.",
+    0.35
+   ],
+   [
+    "Consigna ochenta y dos mil quinientos pesos en vales otorgados al propio mariscal.",
+    0.35
+   ],
+   [
+    "Son tres cifras con tres significados.",
+    1.5
+   ],
+   [
+    "También aparecen los coroneles Felipe Rivas, Pascual Saco y Felipe Coz.",
+    0.35
+   ],
+   [
+    "Quiroz los sitúa bajo la influencia de Echenique, de La Fuente y, sobre todo, de Torrico.",
+    0.35
+   ],
+   [
+    "Detengámonos en Coz.",
+    0.35
+   ],
+   [
+    "Sus vales sumaban más de setecientos mil pesos.",
+    0.35
+   ],
+   [
+    "Era el quinto monto más grande de la lista.",
+    1.5
+   ],
+   [
+    "Saco favoreció además a su tío Pío Tristán, suegro del presidente Echenique.",
+    0.35
+   ],
+   [
+    "Los tratos de la consolidación le rindieron a Tristán ciento veinticuatro mil pesos en vales, según Quiroz.",
+    0.35
+   ],
+   [
+    "El dinero también circulaba por la familia.",
+    1.5
+   ],
+   [
+    "En mil ochocientos cincuenta y cinco, un grabado de Lima retrató a Torrico en una carroza.",
+    0.35
+   ],
+   [
+    "Los gallinazos tiran de ella.",
+    0.35
+   ],
+   [
+    "Torrico va fumando un cigarro.",
+    0.35
+   ],
+   [
+    "Fíjate en el cigarro.",
+    0.35
+   ],
+   [
+    "En el pie del grabado, Quiroz explica que representa los millones repartidos en esas operaciones.",
+    0.35
+   ],
+   [
+    "La carta deja ver un favor.",
+    0.35
+   ],
+   [
+    "El grabado se burla de la red que los repartía.",
+    1.5
    ]
   ],
   "s05": [
    [
-    "[calm] [serious] Quiroz anota que los expedientes más fraudulentos pasaron en los meses anteriores a dos plazos: junio y octubre de mil ochocientos cincuenta y dos.",
-    1.0
-   ],
-   [
-    "[calm] [serious] Así la deuda saltó de cinco a veinticuatro millones de pesos.",
+    "Volvamos al año de las dos cartas.",
     0.35
    ],
    [
-    "[calm] [serious] Eran millones reconocidos en vales, que el Estado tendría que pagar después.",
-    0.8
-   ],
-   [
-    "[calm] [serious] Y no toda la diferencia fue fraude: para saberlo, hay que abrir los expedientes uno por uno.",
-    1.2
-   ],
-   [
-    "[calm] [serious] Quiroz estudió la documentación oficial de la consolidación.",
+    "En mil ochocientos cincuenta y dos hubo dos fechas límite para aprobar reclamos.",
     0.35
    ],
    [
-    "[calm] [serious] Estima que aproximadamente el dieciséis por ciento de esa deuda fue directamente a funcionarios venales y a sus secuaces.",
+    "Una cayó en junio.",
+    0.35
+   ],
+   [
+    "La otra, en octubre.",
+    0.35
+   ],
+   [
+    "Quiroz encontró que los expedientes más fraudulentos se procesaron en los meses anteriores a esos plazos.",
     1.5
    ],
    [
-    "[calm] [serious] Los vales terminaron concentrados en pocas manos.",
+    "Miremos otra vez las dos pilas del comienzo.",
     0.35
    ],
    [
-    "[calm] [serious] Según Quiroz, la red que se benefició reunía a varias docenas de personas, y en la época le dieron un nombre.",
+    "La deuda reconocida pasó de cinco a veinticuatro millones de pesos.",
+    0.35
+   ],
+   [
+    "Es el valor que el Estado aceptó en vales.",
+    0.35
+   ],
+   [
+    "Para conocer el alcance del fraude hacía falta seguir esos vales hasta las personas que los recibieron.",
+    1.5
+   ],
+   [
+    "Alfonso Quiroz buscó los nombres de los tenedores en los documentos de la consolidación.",
+    0.35
+   ],
+   [
+    "También revisó los registros de los notarios.",
+    0.35
+   ],
+   [
+    "Con esas pistas estimó adónde fue una parte de los veinticuatro millones.",
     1.0
    ],
    [
-    "[serious] [softly] Les decían los consolidados.",
-    2.5
+    "De cada cien pesos en vales, unos dieciséis fueron directamente a funcionarios corruptos y a sus allegados.",
+    0.35
    ],
    [
-    "[serious] [softly] La palabra que designaba una forma de pagar las deudas del Estado terminó señalando a las personas vinculadas con el robo político.",
-    2.0
+    "También hubo dinero que llegó a través de comisiones ilegales.",
+    1.5
    ],
    [
-    "[calm] [serious] Entonces, la deuda creció casi cinco veces en un año, y una parte de esos vales fue a parar a los consolidados.",
-    2.0
+    "Los papeles acabaron concentrados en pocas manos.",
+    0.35
+   ],
+   [
+    "A las varias docenas de personas que integraron la red les dieron un nombre en su tiempo.",
+    0.35
+   ],
+   [
+    "Les decían los consolidados.",
+    0.35
+   ],
+   [
+    "Para la gente de entonces, la palabra señalaba a quienes estaban vinculados al robo político.",
+    1.5
+   ],
+   [
+    "En el centro estaba Torrico.",
+    0.35
+   ],
+   [
+    "El pie del grabado que acabamos de ver lo llama «Cabecilla de los consolidados».",
+    0.35
+   ],
+   [
+    "A su nombre se registraron veintitrés mil cien pesos en vales.",
+    0.35
+   ],
+   [
+    "Según Quiroz, su intervención en los expedientes de mayor valor fue mucho más amplia.",
+    0.35
+   ],
+   [
+    "La cifra oficial mide lo que recibió a su nombre.",
+    0.35
+   ],
+   [
+    "Sus gestiones alcanzaban también los reclamos de otros.",
+    1.5
+   ],
+   [
+    "Así se infló la cuenta.",
+    0.35
+   ],
+   [
+    "El ingreso del guano volvió cobrables los reclamos.",
+    0.35
+   ],
+   [
+    "Los compradores consiguieron papeles baratos y una red negoció que muchos se reconocieran por montos mucho mayores.",
+    0.35
+   ],
+   [
+    "Al aprobarlos, el Estado asumió la obligación de pagarlos.",
+    1.5
    ]
   ],
   "s06": [
    [
-    "[calm] [serious] En mil ochocientos cincuenta y dos, nadie iba a pararlos desde el gobierno.",
+    "En mil ochocientos cincuenta y cinco, ya fuera de la presidencia, Echenique publicó su defensa.",
     0.35
    ],
    [
-    "[calm] [serious] Echenique y la mayoría de sus ministros, dice Quiroz, encabezaban intereses que buscaban beneficios ilícitos.",
-    1.0
-   ],
-   [
-    "[calm] [serious] Y el mismo Echenique, ya caído, defendió la consolidación por escrito.",
-    0.6
-   ],
-   [
-    "[calm] [serious] Sostenía que, a pesar de la especulación, miles de familias se habían beneficiado con ella.",
-    1.2
-   ],
-   [
-    "[calm] [serious] Quiroz lo llama una cínica pretensión, y le responde con los expedientes.",
+    "Reconocía la especulación.",
     0.35
    ],
    [
-    "[calm] [serious] La mayoría de los reclamantes originales quedaron fuera, igual que los pequeños inversionistas que habrían podido participar.",
+    "Según el resumen de Quiroz, sostenía que miles de familias se habían beneficiado con la consolidación.",
     1.5
    ],
    [
-    "[calm] [serious] Quiroz cita los estudios de los años noventa: más corrupción va con menos inversión y menos crecimiento.",
-    0.6
+    "¿Quién tenía los vales unos años después?",
+    0.35
    ],
    [
-    "[calm] [serious] En lugar de aceitar la maquinaria del Estado, dice, la corrupción es grava.",
-    2.0
+    "Los que todavía estaban por pagar habían quedado casi todos en manos de unos cuantos comerciantes y especuladores.",
+    0.35
    ],
    [
-    "[calm] [serious] Con la consolidación, según Quiroz, el capitalismo peruano perdió la oportunidad de construir sus finanzas sobre una deuda pública transparente.",
+    "La mayoría de los reclamantes originales quedaron fuera.",
+    0.35
+   ],
+   [
+    "También quedaron fuera pequeños inversionistas que habrían podido comprar esos papeles.",
     1.5
    ],
    [
-    "[calm] [serious] Por eso, cuando Quiroz saca la cuenta, suma también la inversión que no llegó.",
-    0.6
+    "El propio Echenique declaró por escrito que la consolidación jamás le había reportado un beneficio personal.",
+    0.35
    ],
    [
-    "[calm] [serious] Para el gobierno de Echenique, su estimado equivale a unos sesenta y cinco de cada cien pesos que gastaba el Estado.",
-    2.0
+    "El registro oficial le atribuye trece mil ochocientos pesos en vales.",
+    0.35
    ],
    [
-    "[calm] [serious] Entonces, la consolidación no repartió la riqueza del guano entre miles de familias: la concentró, y dañó el crédito que debía levantar.",
-    2.0
+    "Y Quiroz señala que Echenique y la mayoría de sus ministros encabezaron intereses que buscaban beneficios ilícitos.",
+    1.5
+   ],
+   [
+    "Para medir el efecto de la corrupción en el país, Quiroz abrió una cuenta más amplia.",
+    0.35
+   ],
+   [
+    "Reunió distintos costos y comparó gobiernos.",
+    0.35
+   ],
+   [
+    "Su imagen es la grava en un engranaje.",
+    0.35
+   ],
+   [
+    "Los negocios que torcían las reglas también dificultaban la inversión.",
+    1.5
+   ],
+   [
+    "Tomemos el gobierno de Echenique.",
+    0.35
+   ],
+   [
+    "Imagina cien pesos de gasto público.",
+    0.35
+   ],
+   [
+    "El costo total que estima Quiroz para ese gobierno equivale a unos sesenta y cinco.",
+    0.35
+   ],
+   [
+    "El gasto sirve para medir el tamaño del daño.",
+    0.35
+   ],
+   [
+    "El cuadro abarca la corrupción de todo el gobierno.",
+    0.35
+   ],
+   [
+    "La consolidación es uno de sus casos.",
+    1.5
+   ],
+   [
+    "Podemos medir el mismo daño con otra referencia.",
+    0.35
+   ],
+   [
+    "Pensemos en el valor de todo lo que el país produjo en un año.",
+    0.35
+   ],
+   [
+    "A esa medida se la llama producto bruto interno.",
+    0.35
+   ],
+   [
+    "Por cada cien pesos de producción, el mismo costo equivalía a unos cinco.",
+    1.5
+   ],
+   [
+    "Había una oportunidad de ganar la confianza de quienes le prestaban al Perú.",
+    0.35
+   ],
+   [
+    "Para Quiroz, la manera en que se administró aquella deuda dañó el crédito público.",
+    0.35
+   ],
+   [
+    "Basta volver a mirar la mesa.",
+    0.35
+   ],
+   [
+    "Quien había presentado el reclamo podía quedarse fuera mientras otros conservaban los vales.",
+    1.5
    ]
   ],
   "s07": [
    [
-    "[calm] [warm] Al comienzo de esta serie nos preguntamos adónde fue a parar la plata del guano.",
-    1.0
-   ],
-   [
-    "[calm] [warm] Esa pregunta también estuvo detrás de la tesis de Alfonso Quiroz.",
-    0.6
-   ],
-   [
-    "[calm] [warm] Según el historiador Marcos Cueto, Quiroz quería comprobar si la riqueza del guano se había derrochado en lujos, como sostenían los estudios de entonces.",
-    0.8
-   ],
-   [
-    "[calm] [warm] Encontró otra cosa: algunos habían exagerado el valor de la deuda para enriquecerse a costa del Estado.",
-    1.0
-   ],
-   [
-    "[calm] [warm] Presentó su tesis en mil novecientos ochenta, y siete años después la publicó como libro.",
+    "Algunos historiadores repitieron la defensa de Echenique.",
     0.35
    ],
    [
-    "[calm] [warm] Se llama La deuda defraudada, como este episodio.",
-    2.0
-   ],
-   [
-    "[calm] [warm] Pero la historia de estos vales no terminó en Lima.",
-    0.6
-   ],
-   [
-    "[calm] [warm] En septiembre de mil ochocientos cincuenta y dos, Echenique escribió una carta para la casa Murrieta, de Londres: la misma del arreglo de mil ochocientos cuarenta y nueve.",
-    0.6
-   ],
-   [
-    "[calm] [warm] En ella recomendaba a Mendiburu.",
+    "Años después, Alfonso Quiroz volvió a esos papeles con una pregunta propia.",
     0.35
    ],
    [
-    "[calm] [warm] Al año siguiente, lo envió a Inglaterra con dos encargos.",
-    0.8
-   ],
-   [
-    "[calm] [warm] Uno era volver a negociar ese arreglo.",
+    "En el prólogo, Marcos Cueto cuenta qué quiso averiguar Quiroz sobre el dinero del guano.",
     0.35
    ],
    [
-    "[serious] [softly] El otro tenía que ver con los vales.",
-    2.5
+    "¿En qué lo habían gastado las élites?",
+    0.35
+   ],
+   [
+    "Se decía que lo habían derrochado en artículos de lujo.",
+    1.5
+   ],
+   [
+    "En su tesis de mil novecientos ochenta, Quiroz encontró otro camino para ese dinero.",
+    0.35
+   ],
+   [
+    "Algunos habían exagerado el valor de la deuda para enriquecerse a costa del Estado.",
+    0.35
+   ],
+   [
+    "En mil novecientos ochenta y siete publicó el libro que dio nombre a este episodio, La deuda defraudada.",
+    1.5
+   ],
+   [
+    "Nos queda una carta en la mesa.",
+    0.35
+   ],
+   [
+    "En septiembre de mil ochocientos cincuenta y dos, Echenique escribió a la casa Murrieta, de Londres.",
+    0.35
+   ],
+   [
+    "La casa había intervenido en el arreglo de la deuda externa de mil ochocientos cuarenta y nueve.",
+    0.35
+   ],
+   [
+    "La carta recomendaba a Manuel de Mendiburu.",
+    1.5
+   ],
+   [
+    "En mil ochocientos cincuenta y tres, Echenique lo envió a Londres con dos encargos.",
+    0.35
+   ],
+   [
+    "El primero era renegociar aquel arreglo.",
+    0.35
+   ],
+   [
+    "El segundo tenía que ver con los mismos vales que acabamos de seguir en el Perú.",
+    0.35
+   ],
+   [
+    "¿Cómo podía un papel pagadero aquí convertirse en una deuda que el país tendría que pagar en el extranjero?",
+    1.5
    ]
   ]
  }

@@ -1,6 +1,6 @@
 {
  "episodio": "002-saqueo-patriota",
- "guion": "guion-v5.md",
+ "guion": "guion-v6.md",
  "version": "v5 · 2026-12-01 · manuscrito, sin aprobar · con la pasada de fe (revision_manuscrito_v5_fe.md) · A3 (2026-12-02): recortes de la fe aplicados; sin h-sucre ni h-vizcarra; el sello de los comisionados, sin voz propia, después de La Fuente 1843 (orden de años)",
  "esquema": "DIRECCION_EXPEDIENTE.md §17.2. Extensiones propuestas (si el constructor no las lee, puede ignorarlas): tramos[].px_por_ano, hitos[].escena, hitos[].bando, hitos[].verificar, la fecha «fuera» y la lista «mascotas».",
  "desde": 1777,
@@ -2106,7 +2106,7 @@
    "escena": "s01",
    "quien": "cuervo",
    "escalon": 1,
-   "despues_de": "quién se llevó qué, y qué le pasó",
+   "despues_de": "lo que se llevó cada uno y lo que le pasó después",
    "funcion": "mantiene",
    "que_hace": "se posa en la marca de 1821 y se lleva la galleta del plato"
   },

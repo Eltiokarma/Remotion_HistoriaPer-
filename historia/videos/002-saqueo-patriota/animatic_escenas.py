@@ -174,9 +174,9 @@ S.tomas_extra.append({"en": round(vam, 2), "dura": 1.2, "x": EP.x(1823.4), "y": 
                       "motivo": "«vamos a seguirlas año por año»: se abre para ver el tramo ya clavado, de 1820 a 1826"})
 S.tomas_extra.append({"en": round(vam + 1.3, 2), "dura": 3.6, "x": EP.x(1850) - 500, "y": 330, "escala": 0.8, "peso": "solemne", "ano": 1850,
                       "motivo": "sobrevuela el riel, casi vacío, hasta su extremo: 1850. El destino se anuncia antes de llegar"})
-S.encima += [Tx("EL CAMINO: DE 1820 A 1850", 960, 950, vam + 1.6, 36, fuente="maquina", w=900, sale=round(S.F("quién se llevó qué") + 0.4, 2))]
+S.encima += [Tx("EL CAMINO: DE 1820 A 1850", 960, 950, vam + 1.6, 36, fuente="maquina", w=900, sale=round(S.F("lo que se llevó cada uno") + 0.4, 2))]
 # M2 (escalón 1): el cuervo se posa en la última marca del riel, ladea la cabeza, mira a cámara y se lleva la galleta
-fq = S.F("quién se llevó qué")
+fq = S.F("lo que se llevó cada uno")
 cx, cy = EP.x(1850), 52
 S.mascota(2, 1, "el cuervo se posa en la última marca del riel, 1850, ladea la cabeza y se lleva la galleta", "cuervo", [
     {"en": fq + 0.5, "x": cx + 520, "y": cy - 260, "pose": "vuela", "alto": 170}, {"en": fq + 0.55, "dura": 0.8, "x": cx, "y": cy, "pose": "vuela"},
@@ -206,7 +206,7 @@ S.fl("MONTEAGUDO", "IGLESIAS", "despojo", "SEGÚN EL FOLLETO", "mandaba sacar lo
 S.h("h-monteagudo-fuera")
 ha = S.acta(round(exp - 1.2, 2), "investigado", "MINISTRO DE SAN MARTÍN · 1821-1822", med("monteagudo"),
             [("NOMBRE", "BERNARDO MONTEAGUDO"), ("CARGO", "MINISTRO"), ("QUÉ HIZO", "EXPROPIÓ A LA ÉLITE DE LIMA"), ("LO QUE SIGUIÓ", "EXPULSADO EN 1822")], sello=("EXPULSADO · 1822", "rojo"))
-S.mod("MONTEAGUDO", "lo expulsaron de Lima", en=round(ha + 0.1, 2), motivo="el sello queda en su foto al cerrarse el acta", sello={"texto": "EXPULSADO · 1822", "tono": "rojo", "en": None})
+S.mod("MONTEAGUDO", "lo expulsaron de Lima", en=round(ha + 0.1, 2), motivo="el sello queda en su foto al cerrarse el acta", sello={"texto": "EXPULSADO · 1822", "en": None})
 # el secuestro, en tres pasos que se acumulan (dentro del valle)
 S.h("h-secuestro")
 S.p("SECUESTRO", "tira", "h-secuestro", 760, YB2 + 290, 300, ancla="El método tenía nombre", en=round(max(sec, ha) + 0.15, 2), motivo="espera a que salga el acta de Monteagudo",
@@ -227,7 +227,7 @@ capas += [Tx("SECUESTRADAS", 960, 140, rea + 4.4, 56, fuente="imprenta", color="
           Tx("EL DUEÑO PERDIÓ SU HACIENDA · EL ESTADO NO COBRÓ CASI NADA · LA TIERRA TERMINÓ EN MANOS DE UN OFICIAL", 960, 1010, cta + 6.2, 24, fuente="mono", w=1700)]
 vent(S, "V_VALLE", "h-haciendas", 760, "LA COSTA CENTRAL · HACIENDAS SECUESTRADAS", capas, "las haciendas y las casas de los realistas", prv - 0.4, y=YB2 + 0, rot="EL SECUESTRO · POR ESOS AÑOS", empuje=(990, 520, 1.04), w=700)
 S.h("h-dos-millones", etiqueta=False); S.h("h-se-vende", etiqueta=False); S.h("h-premiados"); S.h("h-tres-pasos", etiqueta=False); S.h("h-premio-virrey", etiqueta=False)
-S.p("REALISTAS", "ficha", "h-haciendas", 1280, YB, 380, ancla="los realistas, los españoles y criollos fieles al rey", titulo="LOS REALISTAS", texto="ESPAÑOLES Y CRIOLLOS FIELES AL REY", sub="PIERDEN HACIENDAS Y CASAS · Q, P. 131", tam=26, rot=1)
+S.p("REALISTAS", "ficha", "h-haciendas", 1280, YB, 380, ancla="los realistas, los españoles y criollos fieles a España", titulo="LOS REALISTAS", texto="ESPAÑOLES Y CRIOLLOS FIELES A ESPAÑA", sub="PIERDEN HACIENDAS Y CASAS · Q, P. 131", tam=26, rot=1)
 S.p("OFICIALES", "ficha", "h-haciendas", 1300, YB2 + 40, 380, ancla="se entregó a oficiales", titulo="OFICIALES PREMIADOS", texto="RECIBEN LAS HACIENDAS COMO RECOMPENSA", sub="Q, PP. 131-132", bando="investigado", tam=26, rot=-1)
 S.p("PREMIO", "tira", "h-haciendas", 1300, YB2 + 250, 300, ancla="Ahora el premio era una hacienda", texto=["EP. 1: EL PREMIO ERA DEL VIRREY", "AHORA: EL PREMIO ES UNA HACIENDA"], tam=27, filete="#b3261e")
 S.h("h-echenique")
@@ -281,7 +281,7 @@ S.p("CONGRESO26", "ficha", "h-recompensa-1826", -330, YB + 20, 360, ancla="con e
 S.fl("CONGRESO26", "BOLIVAR", "dinero", "+1 MILLÓN DE PESOS", "el Congreso lo recompensó", foco=6, curva=0.1)
 ha = S.acta(round(S.F("el Congreso lo recompensó") - 1.8, 2), "investigado", "CAMPAÑA FINAL · 1823-1826", med("bolivar"),
             [("NOMBRE", "SIMÓN BOLÍVAR"), ("CARGO", "AL MANDO DEL PERÚ"), ("QUÉ HIZO", "CONFISCÓ EN EL CALLAO"), ("LO QUE SIGUIÓ", "PREMIO: +1 MILLÓN")], sello=("RECOMPENSADO · 1826", "ocre"))
-S.mod("BOLIVAR", "el Congreso lo recompensó", en=round(ha + 0.1, 2), motivo="el sello queda en su foto al cerrarse el acta", sello={"texto": "RECOMPENSADO · 1826", "tono": "ocre", "en": None})
+S.mod("BOLIVAR", "el Congreso lo recompensó", en=round(ha + 0.1, 2), motivo="el sello queda en su foto al cerrarse el acta", sello={"texto": "RECOMPENSADO · 1826", "en": None})
 # el reclamo y el billete (el mecanismo de la escena), en 1826, bajo la barra de los reclamos
 S.h("h-reclamo", en=round(max(recl, ha + 0.2), 2), motivo="espera a que salga el acta de Bolívar")
 A26 = 1825.3
@@ -553,7 +553,7 @@ S.sfx += [{"en": tcomp, "nombre": "sello", "volumen": 0.35}, {"en": round(tcomp 
 S.h("h-aduaneros")
 S.p("LEY_ADUANA", "ficha", "h-aduaneros", 420, YB2 + 80, 400, ancla="protegida por las autoridades que debían detenerla", titulo="LEY DE ADUANAS: PENA DE MUERTE", texto="PARA EL CONTRABANDO CON AYUDA DE FUNCIONARIOS", sub="SE APLICÓ RARA VEZ", tam=26, rot=-1)
 S.p("ADUANEROS", "ficha", "h-aduaneros", 900, YB2 + 90, 340, ancla="las autoridades que debían detenerla", desfase=0.3, titulo="LOS ADUANEROS", texto="DEBÍAN DETENERLA", tam=26, rot=1)
-S.mod("LEY_ADUANA", "que debían detenerla", en=round(S.F("debían detenerla") + 0.4, 2), motivo="el sello cae cuando termina la frase", sello={"texto": "RARA VEZ", "tono": "apagado", "en": None})
+S.mod("LEY_ADUANA", "que debían detenerla", en=round(S.F("debían detenerla") + 0.4, 2), motivo="el sello cae cuando termina la frase", sello={"texto": "RARA VEZ", "clase": "hueco", "en": None})
 S.sfx.append({"en": round(S.F("debían detenerla") + 0.4, 2), "nombre": "sello", "volumen": 0.4})
 S.cierra()
 
@@ -618,7 +618,7 @@ S.plano(ento - 0.3, ["QUIROS", "CONTRATO40", "SOCIOS", "ERARIO40"], emax=1.0, du
 S.h("h-acta-quiros")
 ha = S.acta(round(S.F("del banquero de los préstamos") - 1.6, 2), "investigado", "CAPITALISTA · EL GUANO, 1840", med("quiros"),
             [("NOMBRE", "FRANCISCO QUIRÓS"), ("CARGO", "CAPITALISTA, SOCIO DE KINDER"), ("QUÉ OBTUVO", "EL PRIMER CONTRATO DEL GUANO")], sello=("SIN PENA REGISTRADA", "gris"))
-S.mod("QUIROS", "un antiguo socio del banquero", en=round(ha + 0.05, 2), motivo="el sello queda en su foto al cerrarse el acta", sello={"texto": "SIN PENA REGISTRADA", "tono": "gris", "en": None})
+S.mod("QUIROS", "un antiguo socio del banquero", en=round(ha + 0.05, 2), motivo="el sello queda en su foto al cerrarse el acta", sello={"texto": "SIN PENA REGISTRADA", "en": None})
 S.cierra()
 
 # ══════════ s08 · la década de los adelantos ══════════
@@ -689,7 +689,7 @@ S = Esc("s09", "el arreglo de 1849 y el balance", 3, "de «cada caso por separad
 arr, cmi, acu, cje, itr, dob, mit, cas, gib, sol, mur, pre, bon, cta, col, ind, idr, ult, kin, lf, pec, mh, exc, lam, lon, ade, rec_, nad, ley, prx = (
     S.A("había que arreglar la deuda vieja"), S.A("se lo encargó a dos comisionados peruanos"), S.A("El acuerdo se firmó en enero"), S.A("El arreglo fue un canje"), S.A("A los intereses que el Perú no había pagado"),
     S.A("casi el doble de lo prestado"), S.A("la mitad de lo que dejara el guano"), S.A("Los comisionados tenían que elegir"), S.A("Primero fueron a la casa Gibbs"), S.A("solo habría aceptado pagarla"),
-    S.A("Terminaron eligiendo a otra casa"), S.A("un premio no revelado para ellos"), S.A("Además recibieron su comisión en bonos nuevos"), S.A("Falta la cuenta que sacó Alfonso Quiroz"),
+    S.A("Terminaron eligiendo a otra casa"), S.A("un premio no revelado para ellos"), S.A("Además recibieron una comisión en bonos nuevos"), S.A("Falta la cuenta que sacó Alfonso Quiroz"),
     S.A("Al final de la colonia"), S.A("En la independencia temprana"), S.A("Pasa de diez porque"), S.A("Queda la última pregunta"), S.A("Contra Kinder"), S.A("A La Fuente lo sacaron de la vicepresidencia"),
     S.A("Peculado es robar"), S.A("llegó a ministro de Hacienda"), S.A("Hubo una excepción"), S.A("José de La Mar devolvió"), S.A("Londres quedó arreglado"), S.A("Pero adentro seguía la otra pila"),
     S.A("en general esa deuda no se había reconocido"), S.A("Eran reclamos que casi no valían nada"), S.A("una ley abrió el camino"), S.A("Próximo episodio"))
@@ -727,7 +727,7 @@ S.mod("OSMA", "un premio no revelado para ellos", desfase=0.5, utileria={"en": N
 S.h("h-comision-bonos", etiqueta=False)
 S.mod("OSMA", "más que duplicaron esa ganancia", desfase=0.2, exagera={"en": None, "nivel": 1, "lentes": 1})
 S.mod("BARREDA", "más que duplicaron esa ganancia", desfase=0.5, exagera={"en": None, "nivel": 1, "lentes": 1})
-S.p("DUPLICAN", "tira", "h-comisionados-1848", 420, YA2 + 130, 300, ancla="Además recibieron su comisión en bonos nuevos", texto=["COMISIÓN EN BONOS NUEVOS:", "LA MÁS QUE DUPLICAN EN POCO TIEMPO"], sub="SEGÚN QUIROZ · P. 179", tam=26, filete="#b3261e")
+S.p("DUPLICAN", "tira", "h-comisionados-1848", 420, YA2 + 130, 300, ancla="Además recibieron una comisión en bonos nuevos", texto=["COMISIÓN EN BONOS NUEVOS:", "LA MÁS QUE DUPLICAN EN POCO TIEMPO"], sub="SEGÚN QUIROZ · P. 179", tam=26, filete="#b3261e")
 fd = S.F("en poco tiempo")
 hx, hy = hueco("BARREDA", 480, 270)
 cerca(S, fd + 0.2, ["OSMA", "BARREDA"], dura=1.0, mas=[(hx, hy, 480, 270)], motivo="respiro: la cadena y los lentes de los comisionados; lugar para la mascota 9")
@@ -757,19 +757,19 @@ vent(S, "V_CUENTA", "h-cuenta-independencia", 2300, "LA CUENTA · CUÁNTO COSTÓ
 S.encima += [Tx("¿ALGUIEN PAGÓ POR TODO LO ANTERIOR?", 960, 940, S.A("¿alguien pagó por todo lo anterior?"), 46, fuente="imprenta", w=1500, sale=round(kin + 2.5, 2))]
 S.h("h-kinder-sello")
 S.pz("ACTA_KINDER", "ficha", 1826.37, 380, YA + 300, 420, "Contra Kinder", titulo="ACTA · THOMAS KINDER", texto=["NO ENTREGÓ EL DINERO CONVENIDO", "REMEDIO: UN JUICIO EN INGLATERRA"], sub="BANQUERO · LONDRES, 1822-1826", bando="investigado", tam=27, rot=-1,
-     sello={"texto": "SIN PENA REGISTRADA", "tono": "gris", "en": round(S.F("un juicio en Inglaterra") + 0.5, 2)})
+     sello={"texto": "SIN PENA REGISTRADA", "en": round(S.F("un juicio en Inglaterra") + 0.5, 2)})
 S.sfx.append({"en": round(S.F("un juicio en Inglaterra") + 0.5, 2), "nombre": "sello", "volumen": 0.45})
 S.fl("OLMEDO", "ACTA_KINDER", "denuncia", "NO DEVUELVE LOS BONOS", "los diplomáticos peruanos vieron", foco=7, curva=0.15)
 S.h("h-la-fuente-1831")
 S.foto("LAFUENTE31", "h-la-fuente-1831", 620, YB + 320, med("la-fuente"), "LA FUENTE", "doble", segun="VICEPRESIDENTE · 1831", ancla="A La Fuente lo sacaron de la vicepresidencia", w=210, rot=-1.5,
-       sello={"texto": "DESTITUIDO · 1831", "tono": "rojo", "en": round(S.A("acusado de conspiración") + 0.2, 2)})
+       sello={"texto": "DESTITUIDO · 1831", "en": round(S.A("acusado de conspiración") + 0.2, 2)})
 S.sfx.append({"en": round(S.A("acusado de conspiración") + 0.2, 2), "nombre": "sello", "volumen": 0.45})
 S.h("h-peculado", etiqueta=False)
 S.p("PECULADO", "tira", "h-la-fuente-1831", 1080, YB + 300, 300, ancla="Peculado es robar", texto=["PECULADO = ROBAR LOS FONDOS PÚBLICOS", "QUE UNO TIENE A SU CARGO"], sub="DLE · ACUSADO DE CONSPIRACIÓN Y DE PECULADO", tam=27, filete="#b3261e")
 S.h("h-la-fuente-1843")
 fmh = S.F("llegó a ministro de Hacienda")
 S.foto("LAFUENTE43", "h-la-fuente-1843", 0, YB + 20, med("la-fuente"), "LA FUENTE", "doble", segun="1843", ancla="Años después volvió al gobierno", w=210, rot=1.5,
-       sello={"texto": "MINISTRO DE HACIENDA", "tono": "continua", "en": round(fmh + 0.1, 2)})
+       sello={"texto": "MINISTRO DE HACIENDA", "clase": "sigue", "en": round(fmh + 0.1, 2)})
 S.sfx.append({"en": round(fmh + 0.1, 2), "nombre": "sello", "volumen": 0.45})
 S.p("SOSPECHA", "tira", "h-la-fuente-1843", 480, YB + 40, 300, ancla="llegó a ministro de Hacienda", texto=["1843 · EN EL GOBIERNO DE VIDAL", "SE SOSPECHABA QUE HABÍA HUIDO CON 23 000 DÓLARES"], sub="Q, P. 158", tam=25)
 # M10 (escalón 3): el gato cae tieso hacia atrás, con la mandíbula por el suelo; el cuervo se la sube con el pico
@@ -785,12 +785,12 @@ MASCOTAS.pop()
 # sin voz: la cámara sigue por el riel hasta 1849 y cae el sello de los comisionados (orden de años)
 S.h("h-comisionados-sello", en=round(fmh + 5.0, 2), motivo="sin voz propia (la frase de la sospecha se recortó): cae al llegar la cámara a 1849, después de los dos sellos de La Fuente")
 cerca(S, fmh + 4.6, ["OSMA", "BARREDA"], dura=1.0, motivo="sigue por el riel de 1843 a 1849: el sello de los comisionados, el último en orden de años")
-S.mod("OSMA", "llegó a ministro de Hacienda", en=round(fmh + 5.1, 2), motivo="sin voz propia: cae al llegar la cámara a 1849 (orden de años: 1826, 1831, 1843, 1849)", sello={"texto": "SIN PENA REGISTRADA", "tono": "gris", "en": None})
+S.mod("OSMA", "llegó a ministro de Hacienda", en=round(fmh + 5.1, 2), motivo="sin voz propia: cae al llegar la cámara a 1849 (orden de años: 1826, 1831, 1843, 1849)", sello={"texto": "SIN PENA REGISTRADA", "en": None})
 S.sfx.append({"en": round(fmh + 5.1, 2), "nombre": "sello", "volumen": 0.45})
 # la excepción: La Mar, 1827 (la cámara vuelve una sola vez)
 S.h("h-la-mar-1827")
 S.foto("LAMAR", "h-la-mar-1827", 180, YB + 20, med("la-mar"), "LA MAR", "denuncio", ancla="José de La Mar devolvió", rot=-1.5, palabra="CUIDÓ", cam=False,
-       sello={"texto": "DEVOLVIÓ LA HACIENDA", "tono": "azul", "en": round(S.F("otros líderes ignoraron") + 0.3, 2)})
+       sello={"texto": "DEVOLVIÓ LA HACIENDA", "en": round(S.F("otros líderes ignoraron") + 0.3, 2)})
 S.sfx.append({"en": round(S.F("otros líderes ignoraron") + 0.3, 2), "nombre": "sello", "volumen": 0.4})
 S.p("HAC_LAMAR", "imagen", "h-la-mar-1827", 640, YB + 30, 420, ancla="la hacienda con que lo premiaron", src=RCE + "haciendas/hacienda-vina-lagar.png", aspecto=1.47, pie="DEVUELTA A SU LEGÍTIMO DUEÑO", rot=1.5, cam=False)
 S.plano(exc + 3.3, ["LAMAR", "HAC_LAMAR"], emax=1.0, dura=1.0, motivo="la cámara vuelve una sola vez: de 1849 a 1827, por la excepción", ano=1827)
@@ -808,7 +808,7 @@ EP.piezas["MONEDA_CODA"][1].update({"x": round(gx - 150), "y": round(gy - 40)})
 # Londres quedó arreglado; adentro, la otra pila
 S.h("h-arreglado", etiqueta=False)
 S.p("ARREGLADO", "ficha", "h-arreglado", 620, YA2 + 30, 380, ancla="Londres quedó arreglado", en=round(lon + 3.3, 2), motivo="la coda del gato ocupa el respiro; la ficha se clava cuando la cámara llega a 1849", cam=False,
-    titulo="LONDRES: ARREGLADO", texto="1849 · LA BOLSA VUELVE A ABRIRSE PARA EL PERÚ", tam=28, rot=-1, sello={"texto": "ARREGLADO · 1849", "tono": "ocre", "en": round(lon + 4.3, 2)})
+    titulo="LONDRES: ARREGLADO", texto="1849 · LA BOLSA VUELVE A ABRIRSE PARA EL PERÚ", tam=28, rot=-1, sello={"texto": "ARREGLADO · 1849", "en": round(lon + 4.3, 2)})
 S.plano(lon + 2.6, ["ARREGLADO"], emax=1.0, dura=1.0, motivo="de 1827 a 1849 por el riel: Londres quedó arreglado")
 S.h("h-reclamos-grises", barra=2.6)
 S.p("OTRAPILA", "recorte", "h-arreglado", 150, YB + 0, 220, ancla="Pero adentro seguía la otra pila", en=round(lon + 4.8, 2), motivo="espera a que la cámara llegue a 1849", cam=False, src=RC + "papeles-deuda.png", desde=[0, -200])
