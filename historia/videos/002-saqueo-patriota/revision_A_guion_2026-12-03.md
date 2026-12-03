@@ -80,6 +80,8 @@ La toma actual termina con «En cada caso vamos a anotar quién se llevó qué, 
 | C | «En cada caso vamos a anotar lo que se llevó cada uno. Y vamos a anotar también lo que le pasó.» | escribano |
 | D | «En cada caso vamos a anotar quién se llevó qué. Y después, qué le pasó.» | auditoría de sonido §9.5 |
 
+**Decidido por Gerson el 3 de diciembre de 2026: A**, después de la prueba en Higgsfield ([`prueba_voz_higgsfield_2026-12-03.md`](prueba_voz_higgsfield_2026-12-03.md)): fue la única que cayó al tono de s02 (+0,3 st). Entra en `guion-v6.md`.
+
 A cambia la pregunta implícita («quién… qué») por una afirmación que cae en «después». Se elige al oír: se generan las candidatas y se
 mide el tono final de cada una contra el comienzo de s02.
 
