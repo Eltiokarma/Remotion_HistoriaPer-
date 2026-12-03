@@ -74,13 +74,13 @@ FIGURAS = {
     'mula-camina': (12, 2, 'masa', 'abajo', True, {}),
     'mula-terca': (8, 2, 'cuerpo', 'abajo', False, {}),
     'mitayo-carga': (12, 2, 'masa', 'abajo', True, {}),
-    'mitayo-barreta': (8, 2, 'pies', 'abajo', True, {}),
+    'mitayo-barreta': (8, 2, 'pies', 'abajo', True, {'une': 40}),
     'trabajador': (8, 2, 'pies', 'abajo', False, {}),
     'criollo-papel': (6, 2, 'pies', 'abajo', True, {}),
     'criollo-senala': (6, 2, 'pies', 'abajo', True, {}),
     'criollo-baston': (6, 2, 'celda', 'celda', True, {}),
     'criollo-libro': (6, 2, 'pies', 'abajo', True, {}),
-    'comprador-1633': (6, 2, 'celda', 'abajo', False, {}),
+    'comprador-1633': (6, 2, 'pies', 'abajo', False, {}),
     'comerciante-lima': (6, 2, 'pies', 'abajo', False, {}),
 }
 TUPAC = {'tupac-e': 'tupac-amaru-de-pie', 'tupac-f': 'tupac-amaru-de-pie-alt-f', 'tupac-c': 'tupac-amaru-de-pie-alt-c',
@@ -182,7 +182,7 @@ def tupac(clave):
     medidas[clave] = {'tipo': 'retrato', 'hoja': rel(HOJAS / f'{clave}.png'), 'tam': list(l.size),
                       'archivo': guarda(l, RET / f'{TUPAC[clave]}.png'),
                       'estado': 'aprobada' if clave == 'tupac-e' else 'alternativa'}
-    return [l], [TUPAC[clave].replace('tupac-amaru-de-pie', 'elegida') or 'elegida']
+    return [l], [('elegida ' if clave == 'tupac-e' else 'alt ') + clave[-1].upper()]
 
 
 def gif(clave, lienzos, bucle):
@@ -253,9 +253,9 @@ if __name__ == '__main__':
     for k in SILUETAS:
         if quiere(k):
             exp.append((k, *siluetas(k)))
-    for k in TUPAC:
-        if quiere(k):
-            exp.append((k, *tupac(k)))
+    tup = [tupac(k) for k in TUPAC if quiere(k)]
+    if tup:   # las cinco candidatas en una sola fila
+        exp.append(('tupac-amaru-de-pie', [l for ls, _ in tup for l in ls], [e for _, es in tup for e in es]))
     for k in FIGURAS:
         if quiere(k):
             cic.append((k, *figuras(k)))

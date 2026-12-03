@@ -1,0 +1,1929 @@
+{
+ "amat-furioso": {
+  "tipo": "expresiones",
+  "personaje": "amat",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/amat-furioso-hoja.png",
+  "cuadros": 8,
+  "tam": [
+   917,
+   992
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    457,
+    980
+   ],
+   "relativa": [
+    0.4984,
+    0.9879
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "expectante",
+   "sospecha",
+   "ceno",
+   "aprieta",
+   "va-a-gritar",
+   "grita",
+   "puno"
+  ],
+  "alto_px": [
+   963,
+   963,
+   961,
+   962,
+   959,
+   961,
+   968,
+   959
+  ],
+  "ancho_px": [
+   854,
+   853,
+   853,
+   853,
+   854,
+   853,
+   853,
+   893
+  ],
+  "paso_1_menos_iou": [
+   0.007,
+   0.013,
+   0.008,
+   0.013,
+   0.015,
+   0.039,
+   0.136
+  ],
+  "paso_mediana": 0.013,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-furioso-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-furioso-02-expectante.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-furioso-03-sospecha.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-furioso-04-ceno.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-furioso-05-aprieta.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-furioso-06-va-a-gritar.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-furioso-07-grita.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-furioso-08-puno.png"
+  ]
+ },
+ "amat-cobra": {
+  "tipo": "expresiones",
+  "personaje": "amat",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/amat-cobra-hoja.png",
+  "cuadros": 8,
+  "tam": [
+   970,
+   1027
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    474,
+    1015
+   ],
+   "relativa": [
+    0.4887,
+    0.9883
+   ]
+  },
+  "etiquetas": [
+   "mano-abierta",
+   "llama",
+   "gesto-dinero",
+   "agarra",
+   "bolsillo",
+   "satisfecho",
+   "silencio",
+   "neutral"
+  ],
+  "alto_px": [
+   1003,
+   1000,
+   1001,
+   1000,
+   1002,
+   996,
+   995,
+   995
+  ],
+  "ancho_px": [
+   853,
+   853,
+   853,
+   854,
+   855,
+   858,
+   854,
+   856
+  ],
+  "paso_1_menos_iou": [
+   0.022,
+   0.034,
+   0.045,
+   0.104,
+   0.273,
+   0.137,
+   0.134
+  ],
+  "paso_mediana": 0.104,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-cobra-01-mano-abierta.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-cobra-02-llama.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-cobra-03-gesto-dinero.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-cobra-04-agarra.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-cobra-05-bolsillo.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-cobra-06-satisfecho.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-cobra-07-silencio.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-cobra-08-neutral.png"
+  ]
+ },
+ "amat-venganza": {
+  "tipo": "expresiones",
+  "personaje": "amat",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/amat-venganza-hoja.png",
+  "cuadros": 8,
+  "tam": [
+   925,
+   953
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    444,
+    941
+   ],
+   "relativa": [
+    0.48,
+    0.9874
+   ]
+  },
+  "etiquetas": [
+   "mirada-fria",
+   "ordena",
+   "sonrisa-fria",
+   "inquieto",
+   "cuello",
+   "desden",
+   "ofendido",
+   "satisfecho"
+  ],
+  "alto_px": [
+   919,
+   921,
+   920,
+   920,
+   918,
+   921,
+   924,
+   929
+  ],
+  "ancho_px": [
+   830,
+   835,
+   831,
+   828,
+   848,
+   829,
+   842,
+   895
+  ],
+  "paso_1_menos_iou": [
+   0.077,
+   0.072,
+   0.006,
+   0.024,
+   0.09,
+   0.097,
+   0.091
+  ],
+  "paso_mediana": 0.077,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-01-mirada-fria.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-02-ordena.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-03-sonrisa-fria.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-04-inquieto.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-05-cuello.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-06-desden.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-07-ofendido.png",
+   "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-08-satisfecho.png"
+  ]
+ },
+ "ulloa-firme": {
+  "tipo": "expresiones",
+  "personaje": "ulloa",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ulloa-firme-hoja.png",
+  "cuadros": 8,
+  "tam": [
+   930,
+   1025
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    457,
+    1013
+   ],
+   "relativa": [
+    0.4914,
+    0.9883
+   ]
+  },
+  "etiquetas": [
+   "firme",
+   "lee",
+   "sospecha",
+   "indignado",
+   "senala",
+   "decidido",
+   "rechaza",
+   "serio"
+  ],
+  "alto_px": [
+   989,
+   986,
+   986,
+   993,
+   993,
+   1001,
+   1001,
+   998
+  ],
+  "ancho_px": [
+   853,
+   891,
+   888,
+   887,
+   875,
+   848,
+   890,
+   870
+  ],
+  "paso_1_menos_iou": [
+   0.1,
+   0.007,
+   0.052,
+   0.064,
+   0.084,
+   0.07,
+   0.069
+  ],
+  "paso_mediana": 0.069,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-01-firme.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-02-lee.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-03-sospecha.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-04-indignado.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-06-decidido.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-07-rechaza.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-08-serio.png"
+  ]
+ },
+ "ulloa-acusado": {
+  "tipo": "expresiones",
+  "personaje": "ulloa",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/ulloa-acusado-hoja.png",
+  "cuadros": 8,
+  "tam": [
+   930,
+   1007
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    466,
+    995
+   ],
+   "relativa": [
+    0.5011,
+    0.9881
+   ]
+  },
+  "etiquetas": [
+   "sorpresa",
+   "golpe",
+   "amargo",
+   "escribe",
+   "piensa",
+   "cansado",
+   "agotado",
+   "resignado"
+  ],
+  "alto_px": [
+   983,
+   983,
+   974,
+   968,
+   971,
+   952,
+   971,
+   964
+  ],
+  "ancho_px": [
+   896,
+   899,
+   896,
+   897,
+   897,
+   902,
+   896,
+   896
+  ],
+  "paso_1_menos_iou": [
+   0.04,
+   0.048,
+   0.057,
+   0.078,
+   0.143,
+   0.115,
+   0.07
+  ],
+  "paso_mediana": 0.07,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-01-sorpresa.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-02-golpe.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-03-amargo.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-04-escribe.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-05-piensa.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-06-cansado.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-07-agotado.png",
+   "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-08-resignado.png"
+  ]
+ },
+ "castelldosrius": {
+  "tipo": "expresiones",
+  "personaje": "castelldosrius",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/castelldosrius-hoja.png",
+  "cuadros": 8,
+  "tam": [
+   925,
+   1011
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    462,
+    999
+   ],
+   "relativa": [
+    0.4995,
+    0.9881
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "endeudado",
+   "trama",
+   "trato",
+   "puro",
+   "contento",
+   "ofendido",
+   "abatido"
+  ],
+  "alto_px": [
+   970,
+   972,
+   971,
+   980,
+   986,
+   987,
+   987,
+   971
+  ],
+  "ancho_px": [
+   887,
+   897,
+   887,
+   887,
+   893,
+   890,
+   892,
+   894
+  ],
+  "paso_1_menos_iou": [
+   0.11,
+   0.108,
+   0.095,
+   0.114,
+   0.043,
+   0.02,
+   0.125
+  ],
+  "paso_mediana": 0.108,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-02-endeudado.png",
+   "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-03-trama.png",
+   "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-04-trato.png",
+   "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-05-puro.png",
+   "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-06-contento.png",
+   "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-07-ofendido.png",
+   "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-08-abatido.png"
+  ]
+ },
+ "pezuela": {
+  "tipo": "expresiones",
+  "personaje": "pezuela",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/pezuela-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   867,
+   945
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    392,
+    933
+   ],
+   "relativa": [
+    0.4521,
+    0.9873
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "trato",
+   "ofendido",
+   "humillado"
+  ],
+  "alto_px": [
+   920,
+   920,
+   919,
+   921
+  ],
+  "ancho_px": [
+   808,
+   843,
+   806,
+   806
+  ],
+  "paso_1_menos_iou": [
+   0.091,
+   0.1,
+   0.077
+  ],
+  "paso_mediana": 0.091,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/pezuela/pezuela-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/pezuela/pezuela-02-trato.png",
+   "compartido/imagenes/expediente/expresiones/v7/pezuela/pezuela-03-ofendido.png",
+   "compartido/imagenes/expediente/expresiones/v7/pezuela/pezuela-04-humillado.png"
+  ]
+ },
+ "guirior": {
+  "tipo": "expresiones",
+  "personaje": "guirior",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/guirior-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   967,
+   1004
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    463,
+    992
+   ],
+   "relativa": [
+    0.4788,
+    0.988
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "ansioso",
+   "alivio",
+   "satisfecho"
+  ],
+  "alto_px": [
+   947,
+   945,
+   967,
+   980
+  ],
+  "ancho_px": [
+   863,
+   914,
+   943,
+   890
+  ],
+  "paso_1_menos_iou": [
+   0.047,
+   0.1,
+   0.098
+  ],
+  "paso_mediana": 0.098,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/guirior/guirior-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/guirior/guirior-02-ansioso.png",
+   "compartido/imagenes/expediente/expresiones/v7/guirior/guirior-03-alivio.png",
+   "compartido/imagenes/expediente/expresiones/v7/guirior/guirior-04-satisfecho.png"
+  ]
+ },
+ "felipe-v": {
+  "tipo": "expresiones",
+  "personaje": "felipe-v",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/felipe-v-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   910,
+   988
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    416,
+    976
+   ],
+   "relativa": [
+    0.4571,
+    0.9879
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "ordena",
+   "recompensa",
+   "asiente"
+  ],
+  "alto_px": [
+   925,
+   923,
+   961,
+   964
+  ],
+  "ancho_px": [
+   826,
+   841,
+   872,
+   862
+  ],
+  "paso_1_menos_iou": [
+   0.043,
+   0.138,
+   0.12
+  ],
+  "paso_mediana": 0.12,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/felipe-v/felipe-v-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/felipe-v/felipe-v-02-ordena.png",
+   "compartido/imagenes/expediente/expresiones/v7/felipe-v/felipe-v-03-recompensa.png",
+   "compartido/imagenes/expediente/expresiones/v7/felipe-v/felipe-v-04-asiente.png"
+  ]
+ },
+ "felipe-iv": {
+  "tipo": "expresiones",
+  "personaje": "felipe-iv",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/felipe-iv-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   950,
+   955
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    510,
+    943
+   ],
+   "relativa": [
+    0.5368,
+    0.9874
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "agobiado",
+   "recibe",
+   "calcula"
+  ],
+  "alto_px": [
+   882,
+   878,
+   931,
+   923
+  ],
+  "ancho_px": [
+   832,
+   834,
+   902,
+   916
+  ],
+  "paso_1_menos_iou": [
+   0.104,
+   0.226,
+   0.141
+  ],
+  "paso_mediana": 0.141,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/felipe-iv/felipe-iv-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/felipe-iv/felipe-iv-02-agobiado.png",
+   "compartido/imagenes/expediente/expresiones/v7/felipe-iv/felipe-iv-03-recibe.png",
+   "compartido/imagenes/expediente/expresiones/v7/felipe-iv/felipe-iv-04-calcula.png"
+  ]
+ },
+ "jorge-juan": {
+  "tipo": "expresiones",
+  "personaje": "jorge-juan",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/jorge-juan-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   944,
+   986
+  ],
+  "ancla": {
+   "x": "celda",
+   "y": "celda",
+   "px": [
+    475,
+    491
+   ],
+   "relativa": [
+    0.5032,
+    0.498
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "escribe",
+   "grave",
+   "secreto"
+  ],
+  "alto_px": [
+   921,
+   923,
+   962,
+   951
+  ],
+  "ancho_px": [
+   787,
+   920,
+   912,
+   895
+  ],
+  "paso_1_menos_iou": [
+   0.206,
+   0.128,
+   0.108
+  ],
+  "paso_mediana": 0.128,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-02-escribe.png",
+   "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-03-grave.png",
+   "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-04-secreto.png"
+  ]
+ },
+ "la-serna": {
+  "tipo": "expresiones",
+  "personaje": "la-serna",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/la-serna-hoja.png",
+  "cuadros": 4,
+  "tam": [
+   895,
+   1006
+  ],
+  "ancla": {
+   "x": "suelo",
+   "y": "abajo",
+   "px": [
+    431,
+    994
+   ],
+   "relativa": [
+    0.4816,
+    0.9881
+   ]
+  },
+  "etiquetas": [
+   "neutral",
+   "ordena",
+   "brazos-cruzados",
+   "frio"
+  ],
+  "alto_px": [
+   934,
+   931,
+   982,
+   973
+  ],
+  "ancho_px": [
+   791,
+   862,
+   812,
+   814
+  ],
+  "paso_1_menos_iou": [
+   0.111,
+   0.119,
+   0.112
+  ],
+  "paso_mediana": 0.112,
+  "archivos": [
+   "compartido/imagenes/expediente/expresiones/v7/la-serna/la-serna-01-neutral.png",
+   "compartido/imagenes/expediente/expresiones/v7/la-serna/la-serna-02-ordena.png",
+   "compartido/imagenes/expediente/expresiones/v7/la-serna/la-serna-03-brazos-cruzados.png",
+   "compartido/imagenes/expediente/expresiones/v7/la-serna/la-serna-04-frio.png"
+  ]
+ },
+ "sil-corregidor": {
+  "tipo": "siluetas",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/sil-corregidor-hoja.png",
+  "cuadros": 8,
+  "etiquetas": [
+   "corregidor-erguido",
+   "corregidor-cobra",
+   "corregidor-exige",
+   "corregidor-susurra",
+   "corregidor-frota-manos",
+   "corregidor-soborna",
+   "corregidor-encoge",
+   "corregidor-derrotado"
+  ],
+  "archivos": [
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-erguido.png",
+    "tam": [
+     969,
+     969
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-cobra.png",
+    "tam": [
+     971,
+     971
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-exige.png",
+    "tam": [
+     972,
+     972
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-susurra.png",
+    "tam": [
+     972,
+     972
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-frota-manos.png",
+    "tam": [
+     975,
+     975
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-soborna.png",
+    "tam": [
+     975,
+     975
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-encoge.png",
+    "tam": [
+     975,
+     975
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-derrotado.png",
+    "tam": [
+     975,
+     975
+    ]
+   }
+  ]
+ },
+ "sil-jueces": {
+  "tipo": "siluetas",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/sil-jueces-hoja.png",
+  "cuadros": 8,
+  "etiquetas": [
+   "juez-solemne",
+   "juez-mira-a-otro-lado",
+   "juez-recibe-bolsa",
+   "juez-guarda-bolsa",
+   "juez-absuelve",
+   "juez-encoge",
+   "juez-papeles",
+   "juez-dormita"
+  ],
+  "archivos": [
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-solemne.png",
+    "tam": [
+     950,
+     950
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-mira-a-otro-lado.png",
+    "tam": [
+     951,
+     951
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-recibe-bolsa.png",
+    "tam": [
+     951,
+     951
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-guarda-bolsa.png",
+    "tam": [
+     950,
+     950
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-absuelve.png",
+    "tam": [
+     950,
+     950
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-encoge.png",
+    "tam": [
+     950,
+     950
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-papeles.png",
+    "tam": [
+     950,
+     950
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-dormita.png",
+    "tam": [
+     950,
+     950
+    ]
+   }
+  ]
+ },
+ "sil-cacique-cura": {
+  "tipo": "siluetas",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/sil-cacique-cura-hoja.png",
+  "cuadros": 8,
+  "etiquetas": [
+   "curaca-cuenta",
+   "curaca-susurra",
+   "curaca-papel-oculto",
+   "curaca-mira-atras",
+   "cura-escribe-libro",
+   "cura-silencio",
+   "cura-reza-y-mira",
+   "cura-mira-atras"
+  ],
+  "archivos": [
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-curaca-cuenta.png",
+    "tam": [
+     957,
+     957
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-curaca-susurra.png",
+    "tam": [
+     957,
+     957
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-curaca-papel-oculto.png",
+    "tam": [
+     957,
+     957
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-curaca-mira-atras.png",
+    "tam": [
+     957,
+     957
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-cura-escribe-libro.png",
+    "tam": [
+     957,
+     957
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-cura-silencio.png",
+    "tam": [
+     957,
+     957
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-cura-reza-y-mira.png",
+    "tam": [
+     957,
+     957
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-cura-mira-atras.png",
+    "tam": [
+     957,
+     957
+    ]
+   }
+  ]
+ },
+ "sil-investigados": {
+  "tipo": "siluetas",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/sil-investigados-hoja.png",
+  "cuadros": 8,
+  "etiquetas": [
+   "vega-aferra-papeles",
+   "vega-se-niega",
+   "aguirre-escribe",
+   "aguirre-acusa",
+   "mesia-rompe-papel",
+   "mesia-suelta",
+   "holgado-documento",
+   "holgado-acusa"
+  ],
+  "archivos": [
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-aferra-papeles.png",
+    "tam": [
+     971,
+     971
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
+    "tam": [
+     971,
+     971
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aguirre-escribe.png",
+    "tam": [
+     970,
+     970
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aguirre-acusa.png",
+    "tam": [
+     970,
+     970
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-mesia-rompe-papel.png",
+    "tam": [
+     973,
+     973
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-mesia-suelta.png",
+    "tam": [
+     973,
+     973
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-holgado-documento.png",
+    "tam": [
+     972,
+     972
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-holgado-acusa.png",
+    "tam": [
+     974,
+     974
+    ]
+   }
+  ]
+ },
+ "sil-reforma": {
+  "tipo": "siluetas",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/sil-reforma-hoja.png",
+  "cuadros": 8,
+  "etiquetas": [
+   "areche-avanza-informe",
+   "areche-se-va",
+   "escobedo-retirado",
+   "intendente-pesa-monedas",
+   "intendente-ordena",
+   "intendente-manda",
+   "alasta-preso",
+   "alasta-desesperado"
+  ],
+  "archivos": [
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-areche-avanza-informe.png",
+    "tam": [
+     957,
+     957
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-areche-se-va.png",
+    "tam": [
+     957,
+     957
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-escobedo-retirado.png",
+    "tam": [
+     957,
+     957
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-pesa-monedas.png",
+    "tam": [
+     957,
+     957
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-ordena.png",
+    "tam": [
+     959,
+     959
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-manda.png",
+    "tam": [
+     959,
+     959
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-alasta-preso.png",
+    "tam": [
+     960,
+     960
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-alasta-desesperado.png",
+    "tam": [
+     959,
+     959
+    ]
+   }
+  ]
+ },
+ "sil-denuncian": {
+  "tipo": "siluetas",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/sil-denuncian-hoja.png",
+  "cuadros": 8,
+  "etiquetas": [
+   "viejo-minero-testifica",
+   "viejo-minero-advierte",
+   "aponte-escribe",
+   "aponte-alarma",
+   "espinosa-acusa",
+   "espinosa-susurra",
+   "fiscal-rios-cuenta",
+   "fiscal-rios-senala"
+  ],
+  "archivos": [
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-viejo-minero-testifica.png",
+    "tam": [
+     966,
+     966
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-viejo-minero-advierte.png",
+    "tam": [
+     966,
+     966
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aponte-escribe.png",
+    "tam": [
+     966,
+     966
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aponte-alarma.png",
+    "tam": [
+     966,
+     966
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-espinosa-acusa.png",
+    "tam": [
+     969,
+     969
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-espinosa-susurra.png",
+    "tam": [
+     969,
+     969
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-cuenta.png",
+    "tam": [
+     969,
+     969
+    ]
+   },
+   {
+    "archivo": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-senala.png",
+    "tam": [
+     968,
+     968
+    ]
+   }
+  ]
+ },
+ "tupac-e": {
+  "tipo": "retrato",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/tupac-e.png",
+  "tam": [
+   1135,
+   2077
+  ],
+  "archivo": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
+  "estado": "aprobada"
+ },
+ "tupac-f": {
+  "tipo": "retrato",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/tupac-f.png",
+  "tam": [
+   1124,
+   2064
+  ],
+  "archivo": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie-alt-f.png",
+  "estado": "alternativa"
+ },
+ "tupac-c": {
+  "tipo": "retrato",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/tupac-c.png",
+  "tam": [
+   1105,
+   2058
+  ],
+  "archivo": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie-alt-c.png",
+  "estado": "alternativa"
+ },
+ "tupac-a": {
+  "tipo": "retrato",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/tupac-a.png",
+  "tam": [
+   888,
+   2085
+  ],
+  "archivo": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie-alt-a.png",
+  "estado": "alternativa"
+ },
+ "tupac-d": {
+  "tipo": "retrato",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/tupac-d.png",
+  "tam": [
+   962,
+   2074
+  ],
+  "archivo": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie-alt-d.png",
+  "estado": "alternativa"
+ },
+ "mula-camina": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/mula-camina-hoja.png",
+  "cuadros": 12,
+  "tam": [
+   645,
+   561
+  ],
+  "fps": 12,
+  "bucle": true,
+  "ancla": {
+   "x": "masa",
+   "y": "abajo",
+   "px": [
+    324,
+    549
+   ],
+   "relativa": [
+    0.5023,
+    0.9786
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   527,
+   522,
+   513,
+   494,
+   490,
+   512,
+   520,
+   527,
+   537,
+   520,
+   517,
+   517
+  ],
+  "ancho_px": [
+   581,
+   605,
+   610,
+   617,
+   593,
+   595,
+   579,
+   588,
+   609,
+   613,
+   602,
+   598
+  ],
+  "paso_1_menos_iou": [
+   0.126,
+   0.123,
+   0.208,
+   0.198,
+   0.263,
+   0.195,
+   0.22,
+   0.172,
+   0.205,
+   0.127,
+   0.197,
+   0.186
+  ],
+  "paso_mediana": 0.196,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-01.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-02.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-03.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-04.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-05.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-06.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-07.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-08.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-09.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-10.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-11.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-12.png"
+  ]
+ },
+ "mula-terca": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/mula-terca-hoja.png",
+  "cuadros": 8,
+  "tam": [
+   1019,
+   833
+  ],
+  "fps": 12,
+  "bucle": false,
+  "ancla": {
+   "x": "cuerpo",
+   "y": "abajo",
+   "px": [
+    457,
+    821
+   ],
+   "relativa": [
+    0.4485,
+    0.9856
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   795,
+   733,
+   734,
+   737,
+   809,
+   745,
+   741,
+   799
+  ],
+  "ancho_px": [
+   887,
+   975,
+   889,
+   896,
+   863,
+   865,
+   995,
+   880
+  ],
+  "paso_1_menos_iou": [
+   0.186,
+   0.225,
+   0.216,
+   0.152,
+   0.119,
+   0.235,
+   0.206
+  ],
+  "paso_mediana": 0.206,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/mula-terca/mula-terca-01.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-terca/mula-terca-02.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-terca/mula-terca-03.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-terca/mula-terca-04.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-terca/mula-terca-05.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-terca/mula-terca-06.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-terca/mula-terca-07.png",
+   "compartido/imagenes/expediente/figuras/v7/mula-terca/mula-terca-08.png"
+  ]
+ },
+ "mitayo-carga": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/mitayo-carga-hoja.png",
+  "cuadros": 12,
+  "tam": [
+   613,
+   941
+  ],
+  "fps": 12,
+  "bucle": true,
+  "ancla": {
+   "x": "masa",
+   "y": "abajo",
+   "px": [
+    313,
+    929
+   ],
+   "relativa": [
+    0.5106,
+    0.9872
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   876,
+   886,
+   902,
+   906,
+   893,
+   888,
+   891,
+   898,
+   902,
+   917,
+   914,
+   886
+  ],
+  "ancho_px": [
+   579,
+   522,
+   511,
+   508,
+   509,
+   518,
+   524,
+   521,
+   518,
+   520,
+   535,
+   588
+  ],
+  "paso_1_menos_iou": [
+   0.237,
+   0.244,
+   0.076,
+   0.246,
+   0.167,
+   0.093,
+   0.229,
+   0.079,
+   0.098,
+   0.257,
+   0.2,
+   0.087
+  ],
+  "paso_mediana": 0.183,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-01.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-02.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-03.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-04.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-05.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-06.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-07.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-08.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-09.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-10.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-11.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-12.png"
+  ]
+ },
+ "mitayo-barreta": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/mitayo-barreta-hoja.png",
+  "cuadros": 8,
+  "tam": [
+   956,
+   1007
+  ],
+  "fps": 12,
+  "bucle": true,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    360,
+    995
+   ],
+   "relativa": [
+    0.3766,
+    0.9881
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   978,
+   976,
+   983,
+   952,
+   965,
+   977,
+   981,
+   976
+  ],
+  "ancho_px": [
+   820,
+   796,
+   698,
+   900,
+   932,
+   752,
+   741,
+   833
+  ],
+  "paso_1_menos_iou": [
+   0.147,
+   0.172,
+   0.237,
+   0.094,
+   0.155,
+   0.16,
+   0.191,
+   0.034
+  ],
+  "paso_mediana": 0.158,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-01.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-02.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-03.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-04.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-05.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-06.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-07.png",
+   "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-08.png"
+  ]
+ },
+ "trabajador": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/trabajador-hoja.png",
+  "cuadros": 8,
+  "tam": [
+   671,
+   1061
+  ],
+  "fps": 12,
+  "bucle": false,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    262,
+    1049
+   ],
+   "relativa": [
+    0.3905,
+    0.9887
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   1036,
+   1035,
+   1019,
+   1031,
+   1037,
+   1026,
+   852,
+   803
+  ],
+  "ancho_px": [
+   381,
+   557,
+   525,
+   456,
+   519,
+   477,
+   527,
+   604
+  ],
+  "paso_1_menos_iou": [
+   0.073,
+   0.055,
+   0.071,
+   0.202,
+   0.258,
+   0.353,
+   0.473
+  ],
+  "paso_mediana": 0.202,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-01.png",
+   "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-02.png",
+   "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-03.png",
+   "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-04.png",
+   "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-05.png",
+   "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-06.png",
+   "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-07.png",
+   "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-08.png"
+  ]
+ },
+ "criollo-papel": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/criollo-papel-hoja.png",
+  "cuadros": 6,
+  "tam": [
+   815,
+   1008
+  ],
+  "fps": 12,
+  "bucle": true,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    502,
+    996
+   ],
+   "relativa": [
+    0.616,
+    0.9881
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   982,
+   984,
+   981,
+   979,
+   976,
+   976
+  ],
+  "ancho_px": [
+   694,
+   753,
+   779,
+   703,
+   782,
+   691
+  ],
+  "paso_1_menos_iou": [
+   0.212,
+   0.069,
+   0.161,
+   0.139,
+   0.125,
+   0.024
+  ],
+  "paso_mediana": 0.132,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-01.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-02.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-03.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-04.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-05.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-06.png"
+  ]
+ },
+ "criollo-senala": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/criollo-senala-hoja.png",
+  "cuadros": 6,
+  "tam": [
+   894,
+   1055
+  ],
+  "fps": 12,
+  "bucle": true,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    503,
+    1043
+   ],
+   "relativa": [
+    0.5626,
+    0.9886
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   1010,
+   1012,
+   1010,
+   1031,
+   1019,
+   1022
+  ],
+  "ancho_px": [
+   727,
+   711,
+   597,
+   827,
+   766,
+   731
+  ],
+  "paso_1_menos_iou": [
+   0.079,
+   0.127,
+   0.195,
+   0.174,
+   0.054,
+   0.046
+  ],
+  "paso_mediana": 0.103,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-01.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-02.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-03.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-04.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-05.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-06.png"
+  ]
+ },
+ "criollo-baston": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/criollo-baston-hoja.png",
+  "cuadros": 6,
+  "tam": [
+   771,
+   1038
+  ],
+  "fps": 12,
+  "bucle": true,
+  "ancla": {
+   "x": "celda",
+   "y": "celda",
+   "px": [
+    416,
+    529
+   ],
+   "relativa": [
+    0.5396,
+    0.5096
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   1010,
+   998,
+   999,
+   1000,
+   1000,
+   1013
+  ],
+  "ancho_px": [
+   625,
+   626,
+   699,
+   685,
+   747,
+   625
+  ],
+  "paso_1_menos_iou": [
+   0.112,
+   0.132,
+   0.139,
+   0.123,
+   0.173,
+   0.014
+  ],
+  "paso_mediana": 0.128,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-01.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-02.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-03.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-04.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-05.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-06.png"
+  ]
+ },
+ "criollo-libro": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/criollo-libro-hoja.png",
+  "cuadros": 6,
+  "tam": [
+   863,
+   1071
+  ],
+  "fps": 12,
+  "bucle": true,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    543,
+    1059
+   ],
+   "relativa": [
+    0.6292,
+    0.9888
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   1013,
+   1014,
+   1012,
+   1013,
+   1047,
+   1013
+  ],
+  "ancho_px": [
+   813,
+   794,
+   765,
+   788,
+   834,
+   819
+  ],
+  "paso_1_menos_iou": [
+   0.075,
+   0.061,
+   0.072,
+   0.309,
+   0.317,
+   0.018
+  ],
+  "paso_mediana": 0.073,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-01.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-02.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-03.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-04.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-05.png",
+   "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-06.png"
+  ]
+ },
+ "comprador-1633": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/comprador-1633-hoja.png",
+  "cuadros": 6,
+  "tam": [
+   883,
+   1040
+  ],
+  "fps": 12,
+  "bucle": false,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    403,
+    1028
+   ],
+   "relativa": [
+    0.4564,
+    0.9885
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   1012,
+   1010,
+   1012,
+   1016,
+   1003,
+   1016
+  ],
+  "ancho_px": [
+   606,
+   695,
+   816,
+   831,
+   740,
+   608
+  ],
+  "paso_1_menos_iou": [
+   0.135,
+   0.18,
+   0.154,
+   0.336,
+   0.23
+  ],
+  "paso_mediana": 0.18,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-01.png",
+   "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-02.png",
+   "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-03.png",
+   "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-04.png",
+   "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-05.png",
+   "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-06.png"
+  ]
+ },
+ "comerciante-lima": {
+  "tipo": "figura",
+  "hoja": "compartido/imagenes/expediente/hojas/v7/comerciante-lima-hoja.png",
+  "cuadros": 6,
+  "tam": [
+   598,
+   1056
+  ],
+  "fps": 12,
+  "bucle": false,
+  "ancla": {
+   "x": "pies",
+   "y": "abajo",
+   "px": [
+    299,
+    1044
+   ],
+   "relativa": [
+    0.5,
+    0.9886
+   ]
+  },
+  "espejo": "por programa",
+  "alto_px": [
+   1028,
+   1030,
+   1029,
+   1031,
+   1030,
+   1032
+  ],
+  "ancho_px": [
+   565,
+   562,
+   542,
+   549,
+   560,
+   555
+  ],
+  "paso_1_menos_iou": [
+   0.076,
+   0.07,
+   0.057,
+   0.089,
+   0.064
+  ],
+  "paso_mediana": 0.07,
+  "archivos": [
+   "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-01.png",
+   "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-02.png",
+   "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-03.png",
+   "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-04.png",
+   "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-05.png",
+   "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-06.png"
+  ]
+ }
+}
