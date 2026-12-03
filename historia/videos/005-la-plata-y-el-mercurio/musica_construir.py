@@ -352,7 +352,10 @@ def actualiza_escenas(resumen):
     ruta = AQUI / "escenas.json"
     data = json.loads(ruta.read_text(encoding="utf-8"))
     for e in data["escenas"]:
+        amb = (e.get("audio") or {}).get("ambientes")   # los ambientes del sonido v2 (sonido_construir.py) no son de la música: se conservan
         e["audio"] = audio_de(e["id"], resumen, (e.get("audio") or {}).get("silencio"))
+        if amb:
+            e["audio"]["ambientes"] = amb
         e["estado_musica"] = resumen[e["id"]]["estado"]
     exc = [x for x in data.get("excepciones", []) if x["regla"] not in ("estados-musica", "ducking")]
     # la misma excepción que escribe animatic_construir.py (DUCKING_V2), después de las de paleta y texto, como allá

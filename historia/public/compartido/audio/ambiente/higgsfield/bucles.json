@@ -1,0 +1,106 @@
+{
+ "higgsfield/01-viento-puna": {
+  "cruce_s": 2.0,
+  "dura_antes": 87.0,
+  "dura": 85.0,
+  "lufs": -30.44,
+  "pico": -13.37,
+  "huella": "757a66efd49b47f5"
+ },
+ "higgsfield/02-cielo-altura-aves": {
+  "cruce_s": 2.0,
+  "dura_antes": 87.0,
+  "dura": 85.0,
+  "lufs": -30.44,
+  "pico": -10.02,
+  "huella": "dffc3983e1172996"
+ },
+ "higgsfield/03-plaza-lima-1707": {
+  "cruce_s": 1.5,
+  "dura_antes": 28.0,
+  "dura": 26.5,
+  "lufs": -30.46,
+  "pico": -12.56,
+  "huella": "7578d0a9066e90da"
+ },
+ "higgsfield/04-costa-pisco": {
+  "cruce_s": 2.0,
+  "dura_antes": 87.0,
+  "dura": 85.0,
+  "lufs": -30.47,
+  "pico": -18.36,
+  "huella": "026722c6911b337f"
+ },
+ "higgsfield/05-playa-noche": {
+  "cruce_s": 2.0,
+  "dura_antes": 45.2,
+  "dura": 43.197,
+  "lufs": -30.6,
+  "pico": -12.27,
+  "huella": "a2cfab6e3f0146b2"
+ },
+ "higgsfield/06-interior-mina": {
+  "cruce_s": 2.0,
+  "dura_antes": 87.0,
+  "dura": 85.0,
+  "lufs": -30.46,
+  "pico": -9.46,
+  "huella": "3047e642934f4c3e"
+ },
+ "higgsfield/07-horno-desazogar": {
+  "cruce_s": 2.0,
+  "dura_antes": 59.0,
+  "dura": 57.0,
+  "lufs": -30.44,
+  "pico": -7.16,
+  "huella": "1215a8c804fe9777"
+ },
+ "higgsfield/08-fuego-clandestino": {
+  "cruce_s": 1.5,
+  "dura_antes": 38.24,
+  "dura": 36.735,
+  "lufs": -30.38,
+  "pico": -1.85,
+  "huella": "42fbb48a13e3d4e9"
+ },
+ "higgsfield/09-ingenio-amalgamacion": {
+  "cruce_s": 2.0,
+  "dura_antes": 87.0,
+  "dura": 85.0,
+  "lufs": -30.45,
+  "pico": -11.62,
+  "huella": "972bf016d90830d8"
+ },
+ "higgsfield/10-sala-consejo-indias": {
+  "cruce_s": 2.0,
+  "dura_antes": 87.0,
+  "dura": 85.0,
+  "lufs": -30.45,
+  "pico": -17.35,
+  "huella": "915c4fde42de4467"
+ },
+ "higgsfield/11-patio-obraje": {
+  "cruce_s": 2.0,
+  "dura_antes": 87.0,
+  "dura": 85.0,
+  "lufs": -30.45,
+  "pico": -2.26,
+  "huella": "5ae93d0afe283732"
+ },
+ "higgsfield/12-imprenta-londres-b": {
+  "cruce_s": 1.5,
+  "dura_antes": 18.0,
+  "dura": 16.5,
+  "lufs": -30.45,
+  "pico": -11.52,
+  "huella": "306ee3de8478459c"
+ },
+ "higgsfield/13-tono-sala-mesa": {
+  "cruce_s": 2.0,
+  "dura_antes": 87.0,
+  "dura": 85.0,
+  "lufs": -30.45,
+  "pico": -20.01,
+  "huella": "8778f0f43f8c3d09"
+ }
+}

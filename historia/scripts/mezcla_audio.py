@@ -9,7 +9,12 @@ en modo «motor», con el ducking por palabra que calcula `useActividadVoz`, o e
 tiras): son pocos y no cambian la medida. El método es el de la auditoría de sonido del Ep. 1 (§1 y §10), que comparó esta clase
 de reconstrucción con un render real de Remotion: 0,05 LU de diferencia.
 
+Desde el sonido v2 del Ep. 1 (3 de diciembre de 2026) también copia los ambientes de `audio.ambientes` (en bucle, con su ventana de
+beats y su `rampa_s`, el silencio y el ducking de −8 dB sin escalón en los respiros, como `volumenAmbiente` de MezclaEscena.tsx), y los
+efectos con subcarpeta (`higgsfield/33-hoja-a`).
+
 Mide: sonoridad integrada y rango (ffmpeg ebur128), voz y música por escena (LUFS de la música en los momentos con voz y sin voz),
+el ambiente por escena (con y sin voz), los efectos (pico sobre −6 dBFS; encima de una palabra a menos de 6 dB de la voz),
 las subidas de la música de 8 dB o más en menos de 1,5 s, la cobertura de música por escena, los huecos (mezcla bajo −55 dBFS
 durante 0,3 s o más), la tarjeta final y el silencio declarado.
 """
@@ -76,8 +81,10 @@ def reconstruye(video: str, escenas_json: Path):
         inicio += frames
     total = inicio
     n = int(total / fps * SR) + SR
-    capas = {k: np.zeros((n, 2), np.float32) for k in ("voz", "musica", "sfx")}
+    capas = {k: np.zeros((n, 2), np.float32) for k in ("voz", "musica", "ambiente", "sfx")}
     sfx_cache: dict[str, np.ndarray] = {}
+    amb_cache: dict[str, np.ndarray] = {}
+    eventos = []                                    # cada efecto puesto: (segundo del episodio, escena, nombre, audio ya escalado)
     for f in filas:
         e, j, l, frames = f["e"], f["j"], f["l"], f["frames"]
         a0 = (f["inicio"] - j) / fps                   # segundo del episodio donde empieza el audio de la escena
@@ -115,6 +122,27 @@ def reconstruye(video: str, escenas_json: Path):
                 w = np.minimum(w, np.clip((hasta - t) / rampa, 0, 1))
             return w
         silf = 1 - ventana(t_win, beats[sil["desde_beat"]], beats[sil["hasta_beat"]], 0.35) if sil else np.ones_like(t_win)
+        # frame de la escena → frame de la voz (−1 dentro de un respiro): `aVoz` de MezclaEscena.tsx
+        tramos = []
+        corre = 0.0
+        desde = 0.0
+        for en, du in f["rs"]:
+            tramos.append((round(desde * fps), round(min(en, f["d"]) * fps), round(corre * fps)))
+            desde = min(en, f["d"])
+            corre += du
+        tramos.append((round(desde * fps), round(f["d"] * fps), round(corre * fps)))
+        def a_voz(g):
+            for de, ha, co in tramos:
+                vv = g - co
+                if de <= vv < ha:
+                    return vv
+            de, ha, co = tramos[-1]
+            return g - co if g - co >= ha else -1
+        act_cache = []
+        def actividad():
+            if not act_cache:
+                act_cache.append(actividad_motor(f["mp3"], fps, frames))
+            return act_cache[0]
         for m in mus:
             x = decodifica(pub / "musica" / m["archivo"])
             if m.get("mezcla") == "pista":
@@ -128,23 +156,7 @@ def reconstruye(video: str, escenas_json: Path):
                 ini_f = 0
                 if m.get("desde_beat") and m["desde_beat"] in beats:
                     ini_f = max(0, round(j + beats[m["desde_beat"]] * fps - 0.5 * fps))
-                act = actividad_motor(f["mp3"], fps, frames)
-                # frame de la escena → frame de la voz (−1 dentro de un respiro)
-                tramos = []
-                corre = 0.0
-                desde = 0.0
-                for en, du in f["rs"]:
-                    tramos.append((round(desde * fps), round(min(en, f["d"]) * fps), round(corre * fps)))
-                    desde = min(en, f["d"])
-                    corre += du
-                tramos.append((round(desde * fps), round(f["d"] * fps), round(corre * fps)))
-                def a_voz(g):
-                    for de, ha, co in tramos:
-                        vv = g - co
-                        if de <= vv < ha:
-                            return vv
-                    de, ha, co = tramos[-1]
-                    return g - co if g - co >= ha else -1
+                act = actividad()
                 total_f = frames + j + l
                 vol_f = np.zeros(total_f)
                 for fr in range(total_f):
@@ -161,6 +173,40 @@ def reconstruye(video: str, escenas_json: Path):
                 fr_idx = np.minimum(total_f - 1, (ini_f + np.arange(largo) * fps / SR).astype(int))
                 o = int((a0 + ini_f / fps) * SR)
                 capas["musica"][o:o + largo] += x[:largo] * vol_f[fr_idx][:, None]
+        # ── ambientes (MezclaEscena.tsx, `volumenAmbiente`): en bucle desde el comienzo del audio de la escena; ventana por beats
+        # con su rampa; silencio; ducking de −8 dB con la actividad de la voz suavizada en los respiros (sin escalón)
+        ambs = au.get("ambientes") or []
+        if ambs:
+            total_f = frames + j + l
+            act = actividad()
+            crudo = np.array([(act[min(len(act) - 1, fv)] if (fv := a_voz(fr - j - round(f["ret"] * fps))) >= 0 else 0.0) for fr in range(total_f)])
+            soltar = math.exp(-1 / (1.1 * fps))
+            y, suelto = 0.0, np.zeros(total_f)
+            for i_, v_ in enumerate(crudo):
+                y = max(v_, y * soltar)
+                suelto[i_] = y
+            ANT = 6
+            habla_amb = np.array([max(suelto[fr + k] * (1 - k / (ANT + 1)) for k in range(ANT + 1) if fr + k < total_f) for fr in range(total_f)])
+            duck_a = 10 ** ((au.get("duck_ambiente_db", -8)) / 20)
+            largo = int(win * SR)
+            fr_idx = np.minimum(total_f - 1, (np.arange(largo) * fps / SR).astype(int))
+            o = int(a0 * SR)
+            for am in ambs:
+                if am["nombre"] not in amb_cache:
+                    amb_cache[am["nombre"]] = decodifica(HIST / "public" / "compartido" / "audio" / "ambiente" / f"{am['nombre']}.mp3")
+                src = amb_cache[am["nombre"]]
+                reps = int(math.ceil(largo / len(src)))
+                x = np.tile(src, (reps, 1))[:largo]          # `loop`: el archivo vuelve a empezar al terminar
+                vol_f = np.zeros(total_f)
+                rampa = am.get("rampa_s", 0.5)
+                for fr in range(total_f):
+                    t = (fr - j) / fps
+                    bordes = min(1, fr / max(6, j), (total_f - fr) / max(6, l))
+                    tramo = ventana(np.array([t]), beats.get(am["desde_beat"]) if am.get("desde_beat") else None,
+                                    beats.get(am["hasta_beat"]) if am.get("hasta_beat") else None, rampa)[0]
+                    s_ = (1 - ventana(np.array([t]), beats[sil["desde_beat"]], beats[sil["hasta_beat"]], 0.35)[0]) if sil else 1
+                    vol_f[fr] = max(0, am["nivel"] * bordes * tramo * s_ * (1 - (1 - duck_a) * habla_amb[fr]))
+                capas["ambiente"][o:o + largo] += x * vol_f[fr_idx][:, None]
         # ── efectos (Sfx.tsx): en segundos de escena; con `dura`, fundidos de 6 cuadros
         for s_ in (e.get("props") or {}).get("sfx", []) or []:
             if s_["en"] < 0:
@@ -179,9 +225,11 @@ def reconstruye(video: str, escenas_json: Path):
                     y[-k:] *= np.linspace(1, 0, k)[:, None]
             o = int((f["inicio"] + round(s_["en"] * fps)) / fps * SR)
             capas["sfx"][o:o + len(y)] += y[: max(0, n - o)]
+            eventos.append((o / SR, e["id"], nombre, round(s_["en"], 2), y))
     fin = int(total / fps * SR)
     for k in capas:
         capas[k] = capas[k][:fin]
+    capas["_eventos"] = eventos
     return capas, filas, fps, total
 
 
@@ -220,7 +268,7 @@ def mmss(t: float) -> str:
 
 
 def mide(capas, filas, fps, total, escenas_json: Path, tmp: Path) -> dict:
-    mezcla = capas["voz"] + capas["musica"] + capas["sfx"]
+    mezcla = capas["voz"] + capas["musica"] + capas["ambiente"] + capas["sfx"]
     tmp.mkdir(parents=True, exist_ok=True)
     wav = tmp / "mezcla.wav"
     import soundfile as sf
@@ -230,6 +278,7 @@ def mide(capas, filas, fps, total, escenas_json: Path, tmp: Path) -> dict:
     db_m = nivel_db(capas["musica"])
     db_v = nivel_db(capas["voz"])
     db_x = nivel_db(mezcla)
+    db_a = nivel_db(capas["ambiente"])
     t_db = np.arange(len(db_m)) * 0.1 + 0.2
     sube = subidas(db_m)
     por = []
@@ -254,10 +303,24 @@ def mide(capas, filas, fps, total, escenas_json: Path, tmp: Path) -> dict:
         lv = lufs(voz)
         m_voz = lufs_donde(hay_voz & hay_mus)
         m_sin = lufs_donde(~hay_voz & hay_mus)
+        # el ambiente (mesa o mundo), con y sin voz, medido igual que la música
+        amb = capas["ambiente"][ia:ib]
+        hay_amb = db_a[sel] > -75
+        def lufs_amb(mask):
+            idx = np.where(mask)[0]
+            if not len(idx):
+                return None
+            partes = [amb[int((t_db[sel][k] - 0.2 - a) * SR):int((t_db[sel][k] + 0.2 - a) * SR)] for k in idx[::2]]
+            x = np.concatenate([p for p in partes if len(p)]) if partes else np.zeros((1, 2))
+            v_ = lufs(x)
+            return None if v_ <= -69 else round(v_, 1)
+        a_voz_l, a_sin_l = lufs_amb(hay_voz & hay_amb), lufs_amb(~hay_voz & hay_amb)
         por.append({"escena": e["id"], "empieza": mmss(a), "dura": round(b - a, 1), "voz_lufs": round(lv, 1),
                     "musica_bajo_voz_lufs": m_voz, "musica_sin_voz_lufs": m_sin,
                     "voz_sobre_musica_db": None if m_voz is None else round(lv - m_voz, 1),
                     "cobertura_musica": round(float(hay_mus.mean()) * 100), "subidas_8db": sum(1 for s in sube if a <= s < b),
+                    "ambiente_bajo_voz_lufs": a_voz_l, "ambiente_sin_voz_lufs": a_sin_l, "cobertura_ambiente": round(float(hay_amb.mean()) * 100),
+                    "efectos": sum(1 for ev in capas.get("_eventos", []) if ev[1] == e["id"]),
                     "estado": e.get("estado_musica")})
     # huecos: mezcla bajo −55 dBFS durante 0,3 s o más
     bajo = db_x < -55
@@ -311,7 +374,28 @@ def mide(capas, filas, fps, total, escenas_json: Path, tmp: Path) -> dict:
         else:
             causa = "dentro de la frase"
         detalle.append({"t": mmss(t), "escena": f["e"]["id"], "s_escena": round(ts, 1), "causa": causa})
-    return {"subidas_detalle": detalle, "lufs_integrado": I, "lra": LRA, "duracion": mmss(total / fps), "subidas_8db": len(sube),
+    # los efectos: ningún pico sobre −6 dBFS; ninguno encima de una palabra a menos de 6 dB de la voz (ventanas de 100 ms)
+    picos, tapan = [], []
+    db_v100 = nivel_db(capas["voz"], 0.1, 0.05)
+    for t0, sid, nombre, en, y in capas.get("_eventos", []):
+        pk = 20 * math.log10(float(np.abs(y).max()) + 1e-9)
+        if pk > -6:
+            picos.append({"escena": sid, "en": en, "efecto": nombre, "pico_dbfs": round(pk, 1)})
+        d_e = nivel_db(y, 0.1, 0.05)
+        k0 = int(t0 / 0.05)
+        peor = None
+        for k_, v_ in enumerate(d_e):
+            kk = k0 + k_
+            if kk >= len(db_v100):
+                break
+            if db_v100[kk] > -40 and v_ > db_v100[kk] - 6:
+                m_ = round(float(v_ - db_v100[kk]), 1)
+                if peor is None or m_ > peor[1]:
+                    peor = (round(en + k_ * 0.05 + 0.05, 2), m_)
+        if peor:
+            tapan.append({"escena": sid, "en": en, "efecto": nombre, "s_escena": peor[0], "efecto_sobre_voz_db": peor[1]})
+    return {"efectos_pico_sobre_6db": picos, "efectos_tapan_voz": tapan, "efectos_total": len(capas.get("_eventos", [])),
+            "subidas_detalle": detalle, "lufs_integrado": I, "lra": LRA, "duracion": mmss(total / fps), "subidas_8db": len(sube),
             "subidas_por_minuto": round(len(sube) / (total / fps / 60), 2), "subidas_en": [mmss(s) for s in sube],
             "escenas": por, "huecos": huecos, "tarjeta_final": tarjeta, "silencio": sil}
 
@@ -338,13 +422,16 @@ if __name__ == "__main__":
                   f"  voz/música {e['voz_sobre_musica_db']} dB  cobertura {e['cobertura_musica']} %  subidas {e['subidas_8db']}")
         from collections import Counter
         print("  subidas por causa:", dict(Counter(d["causa"] for d in r["subidas_detalle"])))
+        for e in r["escenas"]:
+            print(f"  {e['escena']} ambiente bajo voz {e['ambiente_bajo_voz_lufs']}  sin voz {e['ambiente_sin_voz_lufs']}  cobertura {e['cobertura_ambiente']} %  efectos {e['efectos']}")
+        print(f"  efectos: {r['efectos_total']}; pico sobre −6 dBFS: {r['efectos_pico_sobre_6db']}; encima de la voz (< 6 dB): {r['efectos_tapan_voz']}")
         print("  huecos (< −55 dBFS, ≥ 0,3 s):", r["huecos"])
         print("  tarjeta final:", r["tarjeta_final"])
         print("  silencio:", r["silencio"])
         (tmp / "mezcla.wav").unlink(missing_ok=True)
     if out and "--exportar" in args and "--sin-mp3" not in args:
         out.mkdir(parents=True, exist_ok=True)
-        mezcla = capas["voz"] + capas["musica"] + capas["sfx"]
+        mezcla = capas["voz"] + capas["musica"] + capas["ambiente"] + capas["sfx"]
         exporta_mp3(mezcla, out / "mezcla-audio.mp3")
         print("  →", out / "mezcla-audio.mp3")
         if "--extractos" in args:

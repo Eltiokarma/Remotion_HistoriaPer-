@@ -893,3 +893,73 @@ Las filas «El año de la ejecución de Túpac Amaru II» y «ESC 7 · la ejecuc
 | `public/compartido/imagenes/expediente/recortes/lentes-oscuros-34.png` (1275 × 696, en R2) | exageración de Amat (s08, en espejo) y Pezuela (s10): la variante de tres cuartos; la de frente es la de siempre (`lentes-oscuros.png`) | `a9b11675-5a15-43c3-b8fa-0ad42917d9da`, con `lentes-oscuros.png` como referencia (media `2eff93c9-10f4-493c-a40a-0b3048865596`) | `gpt_image_2_6`, 16:9; 0,75 créditos | salida de Higgsfield: **[VERIFICAR antes de publicar]**, como el resto de las salidas del expediente |
 
 Prompt y anclas de ojos: `recursos_v7.md`, «Tanda 4: lentes por ángulo». Objeto genérico, sin persona.
+
+## Sonido v2: efectos y ambientes montados (3 de diciembre de 2026)
+
+Montaje y medidas en [`sonido_v2_2026-12-03.md`](sonido_v2_2026-12-03.md); el plan, en `sonido_v2.json`. Cada sonido de
+Higgsfield que suena en el Ep. 1, con su origen (el identificador completo, el tramo y el prompt de cada uno están en
+[`recursos_sonido_2026-12-03.md`](recursos_sonido_2026-12-03.md) §4). Todos se bajaron o generaron el 3 de diciembre de 2026 para
+este video. **Licencia de todos: `[VERIFICAR antes de publicar]`**: la descarga del catálogo de Epidemic Sound vía Higgsfield
+vale para un video («one download covers one track in one video»), y faltan los términos de uso comercial y Content ID del
+catálogo y los de las salidas de Mirelo en el plan de la cuenta. Ningún `e2-…` suena en este episodio.
+
+Los ambientes se reescribieron como bucles sin costura (cola fundida sobre la cabeza y −30 LUFS; registro en
+`public/compartido/audio/ambiente/higgsfield/bucles.json`).
+
+| Archivo (`public/compartido/audio/…`) | Origen | Dónde suena | Licencia |
+|---|---|---|---|
+| `ambiente/higgsfield/01-viento-puna` | catálogo Epidemic Sound `91fbcd64-…`, vía Higgsfield | s00, s04, s05, s07 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/02-cielo-altura-aves` | catálogo Epidemic Sound `db84c514-…` | s01, s07 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/03-plaza-lima-1707` | generado con Mirelo, job `5d1f0edf-…` | s03 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/04-costa-pisco` | catálogo Epidemic Sound `5597940f-…` | s03 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/05-playa-noche` | catálogo Epidemic Sound `446e6078-…` | s05, s10 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/06-interior-mina` | catálogo Epidemic Sound `ce0ebdb0-…` | s04, s05, s08 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/07-horno-desazogar` | catálogo Epidemic Sound `aa6732c3-…` | s05 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/08-fuego-clandestino` | catálogo Epidemic Sound `550085ad-…` | s05 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/09-ingenio-amalgamacion` | catálogo Epidemic Sound `dd7e0a9b-…` | s05 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/10-sala-consejo-indias` | catálogo Epidemic Sound `c96c249f-…` | s03, s04 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/11-patio-obraje` | catálogo Epidemic Sound `6526b721-…` | s04 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/12-imprenta-londres-b` | generado con Mirelo, job `514beb25-…` | s10 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/13-tono-sala-mesa` | catálogo Epidemic Sound `978fc7fe-…` | todas (la mesa) | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/14-crujido-casco-a/b/c` | catálogo Epidemic Sound `651e60f8-…` | s03 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/15-remos-a/b` | catálogo Epidemic Sound `61f0981f-…` | s03, s05, s10 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/16-barras-plata` | generado con Mirelo, job `b4dbb3f1-…` | s03 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/17-monedas-madera-a` | catálogo Epidemic Sound `528e259c-…` | s04, s05 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/17-monedas-bolsa-b` | catálogo Epidemic Sound `acc4e519-…` | s04 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/18-piedritas-a` | catálogo Epidemic Sound `9c6b0192-…` | s04, s05 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/18-piedritas-c/d` | catálogo Epidemic Sound `ce05f4b5-…` | s04, s05, s08 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/19-crujido-roca-a/b/c` | generados con Mirelo, jobs `c3aab001-…`, `be5d46aa-…`, `8ffa20ca-…` | s04, s05, s08 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/20-llama-ahoga` | catálogo Epidemic Sound `7311858a-…` | s04 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/21-retumbo-derrumbe` | generado con Mirelo, job `3cfb3af1-…` | s08 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/22-tierra-polvo` | catálogo Epidemic Sound `9b821f08-…` | s08 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/23-mercurio` | generado con Mirelo, job `5d95d191-…` | s05 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/24-vapor-siseo` | generado con Mirelo, job `1b194232-…` | s05 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/25-llama-prende` | catálogo Epidemic Sound `bd496d80-…` | s05 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/26-punzon-barra-b` | catálogo Epidemic Sound `03bf4f51-…` | s05 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/27-reja-cierra` | catálogo Epidemic Sound `d98a53eb-…` | s06, s08 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/27-reja-abre` | catálogo Epidemic Sound `f010880a-…` | s06 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/28-tachon-a/b` | catálogo Epidemic Sound `fb230349-…` | s07 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/29-martillo-remate-a` | catálogo Epidemic Sound `58112fd3-…` | s02 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/29-martillo-remate-b` | catálogo Epidemic Sound `59936633-…` | s02 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/30-cadena-oro` | catálogo Epidemic Sound `b143f954-…` | s03 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/31-fajos-a/b` | catálogo Epidemic Sound `bc6116c7-…` | s04 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/31-fajos-c` | catálogo Epidemic Sound `2de72367-…` | s04 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/32-casco-grande` | catálogo Epidemic Sound `ec958aff-…` | s10 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/33-hoja-a…f` | catálogo Epidemic Sound `3e3e1af7-…`, `70b50a47-…`, `8b65534c-…`, `e9e9ce8d-…`, `3cc7ba1b-…`, `af766588-…` | todas menos s09 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/34-chinche-c/d/e` | generados con Mirelo, jobs `5776ec73-…`, `ca695340-…`, `82a99923-…` | s00, s01 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/35-clic-madera-a…d` | catálogo Epidemic Sound `d8443e7e-…`, `8e42d60f-…`, `518d502b-…`, `e2de9007-…` | s00, s02–s06, s09 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/36-pluma-a…d` | catálogo Epidemic Sound `615407c3-…` | s02–s06, s10 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/37-sello-a/b/c` | catálogo Epidemic Sound `87fddb71-…` | s03, s06, s07 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/37-sello-d-seco` | catálogo Epidemic Sound `d530c5b9-…` | s08 (todos los sellos) | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/38-cuervo-aleteo-a` | catálogo Epidemic Sound `3a1ffa34-…` | s00, s02, s05, s10 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/38-cuervo-aleteo-b` | catálogo Epidemic Sound `030a087a-…` | s00, s02, s05, s08, s10 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/39-cuervo-pico-moneda` | catálogo Epidemic Sound `d0431dfc-…` | s00, s05 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/40-cuervo-graznido-a` | catálogo Epidemic Sound `7a5bdf26-…` | s05 (el único graznido) | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/41-gato-pasos-a/b` | catálogo Epidemic Sound `df47ee19-…` | s01, s05, s08, s10 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/42-gato-come` | catálogo Epidemic Sound `1a5cf5c8-…` | s01 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/42-gato-ronroneo` | catálogo Epidemic Sound `78159399-…` | s01 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/43-gato-roce-papel` | generado con Mirelo, job `13461349-…` | s00, s08 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/44-roce-tela` | catálogo Epidemic Sound `4e9f7218-…` | s10 | [VERIFICAR antes de publicar] |
+
+Sigue sonando, además, la «carpeta» de la biblioteca del canal (`sfx/carpeta`, de ElevenLabs, elegida por Gerson el
+2026-11-10; ver `scripts/generar_audio.py`, `DE_ELEVENLABS`) en s03, s06 y s08: no hay carpeta en la biblioteca de Higgsfield.

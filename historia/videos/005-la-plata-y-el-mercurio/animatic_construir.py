@@ -31,6 +31,7 @@ fotos clavadas bajo su año que, al entrar la cámara, son un escenario de capas
 """
 import copy
 import json
+import os
 import sys
 
 from riel_lib import AQUI, FALTAN, MARCO, Episodio, X, borde, caja, encuadre, rec
@@ -119,6 +120,12 @@ if "--probar-falla" in sys.argv:
 _m2 = AQUI / "musica_v2.json"
 MUSICA_V2 = json.loads(_m2.read_text(encoding="utf-8")) if _m2.exists() else None
 DUCKING_V2 = 'música v2 mezclada en la pista (mezcla «pista», musica_v2_2026-12-03.md): bajo la voz, la música queda de 21 a 23 dB por debajo, como pidió auditoria_sonido_2026-12-03.md §4, para que la voz mande sin que la música bombee; en las pausas no sube más de 5 dB sobre ese nivel salvo en los respiros que el plan da a la música (nota de Gerson del 3 de diciembre)'
+# sonido v2 (3 de diciembre de 2026): efectos reales y ambientes que montó sonido_construir.py (sonido_v2_2026-12-03.md)
+_s2 = AQUI / "sonido_v2.json"
+SONIDO_V2 = json.loads(_s2.read_text(encoding="utf-8")) if _s2.exists() and os.environ.get("SIN_SONIDO_V2") != "1" else None  # sonido_construir.py parte de los genéricos
+if SONIDO_V2:
+    import sonido_spotting as SS  # noqa: E402  (historia/scripts/sonido_spotting.py)
+_previo_sfx: dict = {}
 escenas = []
 for S, props in ESC:
     sec, intens, cambio, intencion = S.meta
@@ -136,6 +143,8 @@ for S, props in ESC:
             a["silencio"] = {"desde_beat": "sil_desde", "hasta_beat": "sil_hasta"}
         e["audio"] = a
         e["estado_musica"] = MUSICA_V2[S.s]["estado"]
+    if SONIDO_V2:
+        SS.aplica(e, SONIDO_V2, _previo_sfx)   # efectos y ambientes del sonido v2 (sonido_construir.py): solo props.sfx, beats amb* y audio.ambientes
     escenas.append(e)
 video = {
     "id": "005-la-plata-y-el-mercurio", "titulo": "Ep. 1 · La plata y el mercurio", "formato": "largo", "fps": 30, "ancho": 1920, "alto": 1080,

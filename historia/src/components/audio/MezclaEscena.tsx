@@ -5,7 +5,7 @@ import { musicasDe, type AudioEscena, type EscenaResuelta, type MusicaEscena } f
 import { ambiente, delVideo } from '../../estilo/recursos';
 import { tramosVoz } from '../../direction/voz';
 
-type Ventana = { nivel: number; desde_beat?: string; hasta_beat?: string };
+type Ventana = { nivel: number; desde_beat?: string; hasta_beat?: string; rampa_s?: number };
 
 type Props = {
   escena: EscenaResuelta;
@@ -25,6 +25,8 @@ const SOSTEN_S = 0.9;
 const SUELTA_S = 1.1;
 /** Los ambientes también bajan cuando habla la voz (menos que la música). */
 const DUCK_AMBIENTE_DB = -8;
+/** Cuadros en que el ambiente baja antes de que vuelva la voz al terminar un respiro de montaje (sin escalón). */
+const ANTICIPA_AMBIENTE = 6;
 
 /** 0→1 al pasar por `desde`, 1→0 al pasar por `hasta` (con rampas, nunca en seco). */
 const ventana = (t: number, desde: number | undefined, hasta: number | undefined, rampa = RAMPA_S) => {
@@ -98,6 +100,37 @@ const Mezcla: React.FC<Props & { actividad: number[] | null }> = ({ escena, vide
     return Math.max(0, p.nivel * bordes * tramo * silencio * (1 - (1 - cuanto) * habla));
   };
 
+  /**
+   * Ducking de los ambientes, cuadro a cuadro del audio de la escena: el mismo de la voz, pero sin el escalón de los respiros de
+   * montaje (dentro de un respiro la voz «no habla»: ahí el ambiente sube despacio, con SUELTA_S, y vuelve a bajar en
+   * ANTICIPA_AMBIENTE cuadros antes de la frase siguiente). Ep. 1, sonido v2 (3 de diciembre de 2026).
+   */
+  const hablaAmbiente = useMemo(() => {
+    const crudo: number[] = [];
+    for (let f = 0; f < total; f++) {
+      const fv = aVoz(f - j - retraso);
+      crudo.push(actividad && fv >= 0 ? actividad[Math.min(actividad.length - 1, fv)] ?? 0 : 0);
+    }
+    const soltar = Math.exp(-1 / (SUELTA_S * fps));
+    let y = 0;
+    const suelto = crudo.map((v) => (y = Math.max(v, y * soltar)));
+    return suelto.map((_, f) => {
+      let m = 0;
+      for (let k = 0; k <= ANTICIPA_AMBIENTE && f + k < total; k++) m = Math.max(m, suelto[f + k] * (1 - k / (ANTICIPA_AMBIENTE + 1)));
+      return m;
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [actividad, total, j, retraso, fps]);
+
+  const volumenAmbiente = (a: Ventana) => (f: number): number => {
+    const t = (f - j) / fps;
+    const bordes = Math.min(1, f / Math.max(FADE_MIN, j), (total - f) / Math.max(FADE_MIN, l));
+    const tramo = ventana(t, a.desde_beat ? b[a.desde_beat] : undefined, a.hasta_beat ? b[a.hasta_beat] : undefined, a.rampa_s ?? RAMPA_S);
+    const silencio = sil ? 1 - ventana(t, b[sil.desde_beat], b[sil.hasta_beat], 0.35) : 1;
+    const habla = hablaAmbiente[Math.max(0, Math.min(total - 1, f))] ?? 0;
+    return Math.max(0, a.nivel * bordes * tramo * silencio * (1 - (1 - duckAmbiente) * habla));
+  };
+
   /** Mezcla «pista»: el archivo ya trae fundidos y ducking por frase; aquí solo se respeta el silencio declarado. */
   const volumenPista = (p: MusicaEscena) => (f: number): number => {
     const t = (f - j) / fps;
@@ -120,8 +153,8 @@ const Mezcla: React.FC<Props & { actividad: number[] | null }> = ({ escena, vide
           </Sequence>
         );
       })}
-      {(cfg.ambientes ?? []).map((a) => (
-        <Audio key={a.nombre} src={ambiente(a.nombre)} loop volume={volumen(a, true, duckAmbiente)} name={`ambiente ${a.nombre}`} />
+      {(cfg.ambientes ?? []).map((a, k) => (
+        <Audio key={`${a.nombre}-${k}`} src={ambiente(a.nombre)} loop volume={volumenAmbiente(a)} name={`ambiente ${a.nombre}`} />
       ))}
       {escena.vozSrc && tramos.length <= 1 ? (
         <Sequence from={j + retraso} durationInFrames={escena.frames - retraso} layout="none" name={escena.vozProvisional ? 'voz provisional' : 'voz'}>

@@ -1,0 +1,3193 @@
+{
+ "s00": {
+  "motivo": "El viento de la puna sobre el mapa y la villa hasta que la cámara vuelve al corcho; la mesa, seca. El cuervo llega y la moneda cae en la pausa DESPUÉS de «doscientos»: la cifra la dice la voz.",
+  "ambientes": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb0_d"
+   },
+   {
+    "nombre": "higgsfield/01-viento-puna",
+    "nivel": 0.89,
+    "hasta_beat": "amb1_h"
+   }
+  ],
+  "beats": {
+   "amb0_d": 34.42,
+   "amb1_h": 34.92
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 34.42,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/01-viento-puna",
+    "desde": null,
+    "hasta": 34.92,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "Huancavelica, 1758: viento de puna sobre el mapa y la villa (la escena empieza adentro)"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "higgsfield/38-cuervo-aleteo-b",
+    "en": 49.36,
+    "cat": "mascota",
+    "motivo": "el cuervo llega volando al pie de la barra",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/38-cuervo-aleteo-a",
+    "en": 51.94,
+    "cat": "mascota",
+    "motivo": "se va con la moneda",
+    "db": -4
+   },
+   {
+    "nombre": "higgsfield/39-cuervo-pico-moneda",
+    "en": 53.6,
+    "cat": "mascota",
+    "motivo": "la moneda suena en la pausa, cuando se apaga «doscientos» (nunca encima de la cifra)",
+    "db": 2
+   },
+   {
+    "nombre": "higgsfield/43-gato-roce-papel",
+    "en": 68.48,
+    "cat": "mascota",
+    "motivo": "y se sienta sobre los papeles",
+    "db": 0.0
+   }
+  ],
+  "reglas": {
+   "monedas": {
+    "0": null
+   },
+   "tic": {
+    "1": null
+   }
+  },
+  "quitados": {
+   "monedas": {
+    "0": "caía encima de «doscientos» (auditoría §2.4): la moneda va en la pausa"
+   },
+   "tic": {
+    "1": "el pico del cuervo: lo reemplaza la moneda en la pausa después de «doscientos»"
+   }
+  },
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "tic",
+    "k": 0,
+    "en": 0.4,
+    "queda": "higgsfield/34-chinche-c"
+   },
+   {
+    "de": "golpe",
+    "k": 0,
+    "en": 4.18,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 34.67,
+    "queda": "higgsfield/33-hoja-b"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 35.42,
+    "queda": "higgsfield/33-hoja-a"
+   },
+   {
+    "de": "tic",
+    "k": 1,
+    "en": 51.34,
+    "queda": null,
+    "motivo": "el pico del cuervo: lo reemplaza la moneda en la pausa después de «doscientos»"
+   },
+   {
+    "de": "monedas",
+    "k": 0,
+    "en": 51.94,
+    "queda": null,
+    "motivo": "caía encima de «doscientos» (auditoría §2.4): la moneda va en la pausa"
+   },
+   {
+    "de": "pluma",
+    "k": 0,
+    "en": 66.18,
+    "queda": "higgsfield/36-pluma-c"
+   }
+  ],
+  "ajustes_voz": {
+   "higgsfield/33-hoja-a@35.42": -4.6,
+   "higgsfield/38-cuervo-aleteo-b@49.36": -7.6,
+   "higgsfield/38-cuervo-aleteo-a@51.94": -11.1,
+   "higgsfield/36-pluma-c@66.18": "quitado"
+  }
+ },
+ "s01": {
+  "motivo": "Quito: viento de altura con un pájaro lejano mientras la cámara está en la foto. El informe secreto es mesa (seca). El gato roba y come: foley, no música (la música le da su motivo; el foley, el cuerpo).",
+  "ambientes": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.186,
+    "desde_beat": "amb0_d",
+    "hasta_beat": "amb0_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb1_d"
+   },
+   {
+    "nombre": "higgsfield/02-cielo-altura-aves",
+    "nivel": 0.599,
+    "desde_beat": "amb2_d",
+    "hasta_beat": "amb2_h"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0,
+   "amb0_h": 8.11,
+   "amb1_d": 21.58,
+   "amb2_d": 7.61,
+   "amb2_h": 22.08
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 0.0,
+    "hasta": 8.11,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 21.58,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/02-cielo-altura-aves",
+    "desde": 7.61,
+    "hasta": 22.08,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "Quito, 1735: viento de altura y aves lejanas (las aves y nubes de la imagen)"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "higgsfield/41-gato-pasos-b",
+    "en": 58.83,
+    "cat": "mascota",
+    "motivo": "el gato llega",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/42-gato-come",
+    "en": 60.58,
+    "cat": "mascota",
+    "motivo": "muerde y come (croquetas, no pescado: aproximación)",
+    "db": -2
+   },
+   {
+    "nombre": "higgsfield/42-gato-ronroneo",
+    "en": 63.58,
+    "cat": "mascota",
+    "motivo": "un ronroneo corto al quedar satisfecho",
+    "db": -2
+   }
+  ],
+  "reglas": {},
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 5.77,
+    "queda": "higgsfield/33-hoja-b"
+   },
+   {
+    "de": "tic",
+    "k": 0,
+    "en": 6.14,
+    "queda": "higgsfield/34-chinche-d"
+   },
+   {
+    "de": "tic",
+    "k": 1,
+    "en": 7.53,
+    "queda": "higgsfield/34-chinche-e"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 23.23,
+    "queda": "higgsfield/33-hoja-f"
+   },
+   {
+    "de": "hoja",
+    "k": 2,
+    "en": 24.93,
+    "queda": "higgsfield/33-hoja-e"
+   },
+   {
+    "de": "hoja",
+    "k": 3,
+    "en": 26.95,
+    "queda": "higgsfield/33-hoja-d"
+   },
+   {
+    "de": "hoja",
+    "k": 4,
+    "en": 57.83,
+    "queda": "higgsfield/33-hoja-b"
+   }
+  ],
+  "ajustes_voz": {}
+ },
+ "s02": {
+  "motivo": "Escena de mecanismo: toda mesa. El martillo de remate cae en las micro pausas después de lo que se vende (nunca encima de «1633» ni de «doscientos cincuenta mil»). El cuervo arranca la etiqueta en el respiro.",
+  "ambientes": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb0_d"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 0.0,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "higgsfield/29-martillo-remate-a",
+    "en": 14.97,
+    "cat": "mundo",
+    "motivo": "el remate: la Corona vende los puestos de su tesoro (después de la frase)",
+    "db": -2
+   },
+   {
+    "nombre": "higgsfield/29-martillo-remate-b",
+    "en": 40.84,
+    "cat": "mundo",
+    "motivo": "el cargo de virrey, rematado (después de «pesos»)",
+    "db": -2
+   },
+   {
+    "nombre": "higgsfield/38-cuervo-aleteo-b",
+    "en": 42.58,
+    "cat": "mascota",
+    "motivo": "el cuervo aterriza",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/33-hoja-c",
+    "en": 44.06,
+    "cat": "mascota",
+    "motivo": "arranca la etiqueta del precio (papel)",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/38-cuervo-aleteo-a",
+    "en": 45.16,
+    "cat": "mascota",
+    "motivo": "y despega",
+    "db": -4
+   }
+  ],
+  "reglas": {},
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "tic",
+    "k": 0,
+    "en": 7.06,
+    "queda": "higgsfield/35-clic-madera-b"
+   },
+   {
+    "de": "tic",
+    "k": 1,
+    "en": 7.26,
+    "queda": "higgsfield/35-clic-madera-a"
+   },
+   {
+    "de": "tic",
+    "k": 2,
+    "en": 7.46,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 3,
+    "en": 7.65,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 4,
+    "en": 7.85,
+    "queda": "higgsfield/35-clic-madera-b"
+   },
+   {
+    "de": "tic",
+    "k": 5,
+    "en": 8.05,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 6,
+    "en": 8.25,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 7,
+    "en": 8.45,
+    "queda": "higgsfield/35-clic-madera-b"
+   },
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 8.73,
+    "queda": "higgsfield/33-hoja-f"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 36.36,
+    "queda": "higgsfield/33-hoja-b"
+   },
+   {
+    "de": "hoja",
+    "k": 2,
+    "en": 37.71,
+    "queda": "higgsfield/33-hoja-d"
+   },
+   {
+    "de": "hoja",
+    "k": 3,
+    "en": 49.54,
+    "queda": "higgsfield/33-hoja-c"
+   },
+   {
+    "de": "tic",
+    "k": 8,
+    "en": 51.56,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 9,
+    "en": 51.91,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 10,
+    "en": 52.26,
+    "queda": "higgsfield/35-clic-madera-a"
+   },
+   {
+    "de": "tic",
+    "k": 11,
+    "en": 52.61,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 12,
+    "en": 52.96,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 13,
+    "en": 53.3,
+    "queda": "higgsfield/35-clic-madera-a"
+   },
+   {
+    "de": "tic",
+    "k": 14,
+    "en": 53.65,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 15,
+    "en": 54.0,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "hoja",
+    "k": 4,
+    "en": 54.59,
+    "queda": "higgsfield/33-hoja-a"
+   },
+   {
+    "de": "pluma",
+    "k": 0,
+    "en": 65.9,
+    "queda": "higgsfield/36-pluma-b"
+   },
+   {
+    "de": "pluma",
+    "k": 1,
+    "en": 68.4,
+    "queda": "higgsfield/36-pluma-d"
+   }
+  ],
+  "ajustes_voz": {
+   "higgsfield/35-clic-madera-d@7.65": -1.5,
+   "higgsfield/35-clic-madera-c@8.05": -8.0,
+   "higgsfield/35-clic-madera-b@8.45": -1.1,
+   "higgsfield/33-hoja-b@36.36": -11.8,
+   "higgsfield/38-cuervo-aleteo-a@45.16": -5.4,
+   "higgsfield/35-clic-madera-c@53.65": -0.9,
+   "higgsfield/33-hoja-a@54.59": -1.3,
+   "higgsfield/36-pluma-b@65.90": -7.4
+  }
+ },
+ "s03": {
+  "motivo": "Lima, Pisco y Madrid se oyen cuando la cámara entra en cada foto. Un crujido de casco por barco; los remos de la lancha; la cadena del gato «thug» cae justo antes de que la música se corte. Las barras de Madrid, después de «cien millones de pesos».",
+  "ambientes": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb0_d",
+    "hasta_beat": "amb0_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.19,
+    "desde_beat": "amb1_d",
+    "hasta_beat": "amb1_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.191,
+    "desde_beat": "amb2_d",
+    "hasta_beat": "amb2_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb3_d"
+   },
+   {
+    "nombre": "higgsfield/03-plaza-lima-1707",
+    "nivel": 0.881,
+    "desde_beat": "amb4_d",
+    "hasta_beat": "amb4_h"
+   },
+   {
+    "nombre": "higgsfield/04-costa-pisco",
+    "nivel": 1.0,
+    "desde_beat": "amb5_d",
+    "hasta_beat": "amb5_h"
+   },
+   {
+    "nombre": "higgsfield/10-sala-consejo-indias",
+    "nivel": 1.0,
+    "desde_beat": "amb6_d",
+    "hasta_beat": "amb6_h"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0,
+   "amb0_h": 4.35,
+   "amb1_d": 19.29,
+   "amb1_h": 27.86,
+   "amb2_d": 41.74,
+   "amb2_h": 44.81,
+   "amb3_d": 56.76,
+   "amb4_d": 3.85,
+   "amb4_h": 19.79,
+   "amb5_d": 27.36,
+   "amb5_h": 42.24,
+   "amb6_d": 44.31,
+   "amb6_h": 57.26
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 0.0,
+    "hasta": 4.35,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 19.29,
+    "hasta": 27.86,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 41.74,
+    "hasta": 44.81,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 56.76,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/03-plaza-lima-1707",
+    "desde": 3.85,
+    "hasta": 19.79,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "Lima, 1707: plaza de época (murmullo, cascos, campana lejana)"
+   },
+   {
+    "nombre": "higgsfield/04-costa-pisco",
+    "desde": 27.36,
+    "hasta": 42.24,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la costa de Pisco de día: oleaje y viento"
+   },
+   {
+    "nombre": "higgsfield/10-sala-consejo-indias",
+    "desde": 44.31,
+    "hasta": 57.26,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "Madrid, el Consejo de Indias: sala de piedra"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "higgsfield/14-crujido-casco-a",
+    "en": 28.31,
+    "cat": "mundo",
+    "motivo": "entra el primer barco",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/14-crujido-casco-b",
+    "en": 29.31,
+    "cat": "mundo",
+    "motivo": "el segundo",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/14-crujido-casco-c",
+    "en": 30.21,
+    "cat": "mundo",
+    "motivo": "el tercero",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/15-remos-a",
+    "en": 29.02,
+    "cat": "mundo",
+    "motivo": "la lancha va a la costa",
+    "db": -2
+   },
+   {
+    "nombre": "higgsfield/16-barras-plata",
+    "en": 51.62,
+    "cat": "mundo",
+    "motivo": "la pila de barras se asienta, después de la cifra y por debajo de la voz",
+    "db": -3
+   }
+  ],
+  "reglas": {
+   "golpe": {
+    "0": {
+     "nombre": "higgsfield/30-cadena-oro",
+     "cat": "mundo",
+     "esperado": 38.34,
+     "en": 38.34
+    }
+   },
+   "monedas": {
+    "0": null
+   }
+  },
+  "quitados": {
+   "monedas": {
+    "0": "el destello del oro: no hay sonido de destello (falta); la cadena ya suena"
+   }
+  },
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "tic",
+    "k": 0,
+    "en": 0.97,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 1,
+    "en": 1.32,
+    "queda": "higgsfield/35-clic-madera-a"
+   },
+   {
+    "de": "tic",
+    "k": 2,
+    "en": 1.67,
+    "queda": "higgsfield/35-clic-madera-b"
+   },
+   {
+    "de": "tic",
+    "k": 3,
+    "en": 2.02,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 4,
+    "en": 2.37,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 5,
+    "en": 2.71,
+    "queda": "higgsfield/35-clic-madera-a"
+   },
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 2.91,
+    "queda": "higgsfield/33-hoja-d"
+   },
+   {
+    "de": "tic",
+    "k": 6,
+    "en": 3.06,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 7,
+    "en": 3.41,
+    "queda": "higgsfield/35-clic-madera-a"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 20.64,
+    "queda": "higgsfield/33-hoja-e"
+   },
+   {
+    "de": "golpe",
+    "k": 0,
+    "en": 38.34,
+    "queda": "higgsfield/30-cadena-oro"
+   },
+   {
+    "de": "monedas",
+    "k": 0,
+    "en": 39.09,
+    "queda": null,
+    "motivo": "el destello del oro: no hay sonido de destello (falta); la cadena ya suena"
+   },
+   {
+    "de": "pluma",
+    "k": 0,
+    "en": 42.34,
+    "queda": "higgsfield/36-pluma-a"
+   },
+   {
+    "de": "pluma",
+    "k": 1,
+    "en": 43.29,
+    "queda": "higgsfield/36-pluma-c"
+   },
+   {
+    "de": "hoja",
+    "k": 2,
+    "en": 57.21,
+    "queda": "higgsfield/33-hoja-a"
+   },
+   {
+    "de": "carpeta",
+    "k": 0,
+    "en": 62.91,
+    "queda": "carpeta"
+   },
+   {
+    "de": "sello",
+    "k": 0,
+    "en": 70.4,
+    "queda": "higgsfield/37-sello-a"
+   },
+   {
+    "de": "carpeta",
+    "k": 1,
+    "en": 76.29,
+    "queda": "carpeta"
+   }
+  ],
+  "ajustes_voz": {
+   "higgsfield/35-clic-madera-a@1.32": -0.6,
+   "higgsfield/35-clic-madera-b@1.67": -2.8,
+   "higgsfield/35-clic-madera-d@2.37": -6.2,
+   "higgsfield/35-clic-madera-a@3.41": -1.2,
+   "higgsfield/36-pluma-c@43.29": -10.2,
+   "higgsfield/16-barras-plata@51.62": -8.1
+  }
+ },
+ "s04": {
+  "motivo": "El pueblo (viento de puna), el patio del obraje, la mina y la sala del juicio. En la mita, el goteo y las piedras; el primer crujido de la roca. Cuando la lámpara se apaga, la llama se ahoga y la mina se retira: queda el tono de sala (suspensión, no silencio).",
+  "ambientes": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.189,
+    "desde_beat": "amb0_d",
+    "hasta_beat": "amb0_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb1_d",
+    "hasta_beat": "amb1_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.189,
+    "desde_beat": "amb2_d",
+    "hasta_beat": "amb2_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb3_d",
+    "hasta_beat": "amb3_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.185,
+    "desde_beat": "amb4_d"
+   },
+   {
+    "nombre": "higgsfield/01-viento-puna",
+    "nivel": 0.82,
+    "desde_beat": "amb5_d",
+    "hasta_beat": "amb5_h"
+   },
+   {
+    "nombre": "higgsfield/11-patio-obraje",
+    "nivel": 0.979,
+    "desde_beat": "amb6_d",
+    "hasta_beat": "amb6_h"
+   },
+   {
+    "nombre": "higgsfield/06-interior-mina",
+    "nivel": 1.0,
+    "desde_beat": "amb7_d",
+    "hasta_beat": "amb7_h",
+    "rampa_s": 0.6
+   },
+   {
+    "nombre": "higgsfield/10-sala-consejo-indias",
+    "nivel": 0.64,
+    "desde_beat": "amb8_d",
+    "hasta_beat": "amb8_h"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0,
+   "amb0_h": 6.17,
+   "amb1_d": 24.66,
+   "amb1_h": 25.31,
+   "amb2_d": 36.08,
+   "amb2_h": 44.81,
+   "amb3_d": 53.57,
+   "amb3_h": 72.97,
+   "amb4_d": 82.7,
+   "amb5_d": 5.67,
+   "amb5_h": 25.16,
+   "amb6_d": 24.81,
+   "amb6_h": 36.58,
+   "amb7_d": 44.21,
+   "amb7_h": 53.92,
+   "amb8_d": 72.47,
+   "amb8_h": 83.2
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 0.0,
+    "hasta": 6.17,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 24.66,
+    "hasta": 25.31,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 36.08,
+    "hasta": 44.81,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 53.57,
+    "hasta": 72.97,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 82.7,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/01-viento-puna",
+    "desde": 5.67,
+    "hasta": 25.16,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "el pueblo andino: viento de puna con ráfagas"
+   },
+   {
+    "nombre": "higgsfield/11-patio-obraje",
+    "desde": 24.81,
+    "hasta": 36.58,
+    "nivel": 0.55,
+    "rampa": 0.5,
+    "motivo": "el patio del obraje: cascos y un burro (no mula: aproximación); más bajo por los rebuznos"
+   },
+   {
+    "nombre": "higgsfield/06-interior-mina",
+    "desde": 44.21,
+    "hasta": 53.92,
+    "nivel": 1.0,
+    "rampa": 0.6,
+    "motivo": "la mita: aire de galería y goteo; se retira cuando se apaga la lámpara (suspensión)"
+   },
+   {
+    "nombre": "higgsfield/10-sala-consejo-indias",
+    "desde": 72.47,
+    "hasta": 83.2,
+    "nivel": 0.6,
+    "rampa": 0.5,
+    "motivo": "la sala del juicio de residencia (sin murmullo: falta)"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "higgsfield/17-monedas-madera-a",
+    "en": 31.56,
+    "cat": "mundo",
+    "motivo": "la lluvia de monedas llega a la mesa en el respiro (dos capas: un puñado sobre la bolsa)",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/18-piedritas-c",
+    "en": 45.46,
+    "cat": "mundo",
+    "motivo": "primera racha de piedras, bajo la voz",
+    "db": -4
+   },
+   {
+    "nombre": "higgsfield/18-piedritas-d",
+    "en": 47.46,
+    "cat": "mundo",
+    "motivo": "segunda racha",
+    "db": -4
+   },
+   {
+    "nombre": "higgsfield/18-piedritas-a",
+    "en": 51.68,
+    "cat": "mundo",
+    "motivo": "tercera racha",
+    "db": -5
+   },
+   {
+    "nombre": "higgsfield/20-llama-ahoga",
+    "en": 53.57,
+    "cat": "mundo",
+    "motivo": "la lámpara se apaga: la llama se ahoga (en la pausa)",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/19-crujido-roca-a",
+    "en": 54.12,
+    "cat": "motivo",
+    "motivo": "PRIMER crujido de la roca: el motivo del episodio, en lo oscuro, cuando la lámpara ya se apagó",
+    "db": -2,
+    "dura": 1.06
+   },
+   {
+    "nombre": "higgsfield/31-fajos-b",
+    "en": 79.89,
+    "cat": "mundo",
+    "motivo": "el segundo fajo del soborno",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/31-fajos-c",
+    "en": 80.11,
+    "cat": "mundo",
+    "motivo": "el tercero",
+    "db": 0.0
+   }
+  ],
+  "reglas": {
+   "golpe": {
+    "0": {
+     "nombre": "higgsfield/31-fajos-a",
+     "cat": "mundo",
+     "esperado": 79.42,
+     "en": 79.66999999999999
+    }
+   },
+   "monedas": {
+    "0": {
+     "nombre": "higgsfield/17-monedas-bolsa-b",
+     "cat": "mundo",
+     "esperado": 30.1,
+     "en": 30.1,
+     "db": -4
+    }
+   }
+  },
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "tic",
+    "k": 0,
+    "en": 0.58,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 1,
+    "en": 0.78,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 2,
+    "en": 0.98,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 3,
+    "en": 1.17,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 4,
+    "en": 1.37,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 5,
+    "en": 1.57,
+    "queda": "higgsfield/35-clic-madera-a"
+   },
+   {
+    "de": "tic",
+    "k": 6,
+    "en": 1.77,
+    "queda": "higgsfield/35-clic-madera-b"
+   },
+   {
+    "de": "tic",
+    "k": 7,
+    "en": 1.97,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "pluma",
+    "k": 0,
+    "en": 26.21,
+    "queda": "higgsfield/36-pluma-d"
+   },
+   {
+    "de": "monedas",
+    "k": 0,
+    "en": 30.1,
+    "queda": "higgsfield/17-monedas-bolsa-b"
+   },
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 39.03,
+    "queda": "higgsfield/33-hoja-c"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 56.56,
+    "queda": "higgsfield/33-hoja-e"
+   },
+   {
+    "de": "hoja",
+    "k": 2,
+    "en": 57.01,
+    "queda": "higgsfield/33-hoja-a"
+   },
+   {
+    "de": "tic",
+    "k": 8,
+    "en": 71.0,
+    "queda": "higgsfield/35-clic-madera-a"
+   },
+   {
+    "de": "tic",
+    "k": 9,
+    "en": 71.46,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 10,
+    "en": 71.93,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 11,
+    "en": 72.39,
+    "queda": "higgsfield/35-clic-madera-b"
+   },
+   {
+    "de": "golpe",
+    "k": 0,
+    "en": 79.66999999999999,
+    "queda": "higgsfield/31-fajos-a"
+   },
+   {
+    "de": "pluma",
+    "k": 1,
+    "en": 83.85,
+    "queda": "higgsfield/36-pluma-c"
+   }
+  ],
+  "ajustes_voz": {
+   "higgsfield/35-clic-madera-d@0.58": -5.0,
+   "higgsfield/35-clic-madera-d@0.98": -4.5,
+   "higgsfield/35-clic-madera-c@1.17": -11.2,
+   "higgsfield/35-clic-madera-d@1.37": -3.6,
+   "higgsfield/35-clic-madera-a@1.57": -2.6,
+   "higgsfield/36-pluma-d@26.21": -3.6,
+   "higgsfield/17-monedas-bolsa-b@30.10": -6.1,
+   "higgsfield/18-piedritas-c@45.46": -10.7,
+   "higgsfield/18-piedritas-d@47.46": -5.5,
+   "higgsfield/18-piedritas-a@51.68": -10.3,
+   "higgsfield/35-clic-madera-d@71.46": -2.2,
+   "higgsfield/35-clic-madera-c@71.93": -1.5,
+   "higgsfield/35-clic-madera-b@72.39": -11.8,
+   "higgsfield/31-fajos-a@79.67": -8.8,
+   "higgsfield/31-fajos-c@80.11": -5.5,
+   "higgsfield/36-pluma-c@83.85": -3.6
+  }
+ },
+ "s05": {
+  "motivo": "El camino del mercurio, una ventana tras otra: la boca de la mina (puna), el ingenio (muela), el horno (el fuego entra con la llama), la fundición (el punzón sobre la barra), el fuego clandestino de noche, la playa (remos, el único graznido del cuervo) y la roca (el segundo crujido). En los respiros donde la chacona es protagonista, el mundo se queda a su nivel bajo la voz.",
+  "ambientes": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb0_d",
+    "hasta_beat": "amb0_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb1_d",
+    "hasta_beat": "amb1_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.185,
+    "desde_beat": "amb2_d",
+    "hasta_beat": "amb2_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb3_d",
+    "hasta_beat": "amb3_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.186,
+    "desde_beat": "amb4_d",
+    "hasta_beat": "amb4_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb5_d",
+    "hasta_beat": "amb5_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.189,
+    "desde_beat": "amb6_d",
+    "hasta_beat": "amb6_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.186,
+    "desde_beat": "amb7_d"
+   },
+   {
+    "nombre": "higgsfield/01-viento-puna",
+    "nivel": 1.0,
+    "desde_beat": "amb8_d",
+    "hasta_beat": "amb8_h"
+   },
+   {
+    "nombre": "higgsfield/01-viento-puna",
+    "nivel": 0.242,
+    "desde_beat": "amb9_d",
+    "hasta_beat": "amb9_h"
+   },
+   {
+    "nombre": "higgsfield/01-viento-puna",
+    "nivel": 0.927,
+    "desde_beat": "amb10_d",
+    "hasta_beat": "amb10_h"
+   },
+   {
+    "nombre": "higgsfield/09-ingenio-amalgamacion",
+    "nivel": 1.0,
+    "desde_beat": "amb11_d",
+    "hasta_beat": "amb11_h"
+   },
+   {
+    "nombre": "higgsfield/09-ingenio-amalgamacion",
+    "nivel": 0.472,
+    "desde_beat": "amb12_d",
+    "hasta_beat": "amb12_h"
+   },
+   {
+    "nombre": "higgsfield/09-ingenio-amalgamacion",
+    "nivel": 1.0,
+    "desde_beat": "amb13_d",
+    "hasta_beat": "amb13_h"
+   },
+   {
+    "nombre": "higgsfield/07-horno-desazogar",
+    "nivel": 1.0,
+    "desde_beat": "amb14_d",
+    "hasta_beat": "amb14_h",
+    "rampa_s": 0.4
+   },
+   {
+    "nombre": "higgsfield/07-horno-desazogar",
+    "nivel": 0.462,
+    "desde_beat": "amb15_d",
+    "hasta_beat": "amb15_h",
+    "rampa_s": 0.4
+   },
+   {
+    "nombre": "higgsfield/07-horno-desazogar",
+    "nivel": 1.0,
+    "desde_beat": "amb16_d",
+    "hasta_beat": "amb16_h",
+    "rampa_s": 0.4
+   },
+   {
+    "nombre": "higgsfield/07-horno-desazogar",
+    "nivel": 0.73,
+    "desde_beat": "amb17_d",
+    "hasta_beat": "amb17_h"
+   },
+   {
+    "nombre": "higgsfield/07-horno-desazogar",
+    "nivel": 0.327,
+    "desde_beat": "amb18_d",
+    "hasta_beat": "amb18_h"
+   },
+   {
+    "nombre": "higgsfield/07-horno-desazogar",
+    "nivel": 0.74,
+    "desde_beat": "amb19_d",
+    "hasta_beat": "amb19_h"
+   },
+   {
+    "nombre": "higgsfield/08-fuego-clandestino",
+    "nivel": 1.0,
+    "desde_beat": "amb20_d",
+    "hasta_beat": "amb20_h"
+   },
+   {
+    "nombre": "higgsfield/05-playa-noche",
+    "nivel": 0.752,
+    "desde_beat": "amb21_d",
+    "hasta_beat": "amb21_h"
+   },
+   {
+    "nombre": "higgsfield/06-interior-mina",
+    "nivel": 0.927,
+    "desde_beat": "amb22_d",
+    "hasta_beat": "amb22_h"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0,
+   "amb0_h": 4.35,
+   "amb1_d": 21.5,
+   "amb1_h": 22.15,
+   "amb2_d": 33.54,
+   "amb2_h": 36.81,
+   "amb3_d": 55.96,
+   "amb3_h": 56.61,
+   "amb4_d": 80.5,
+   "amb4_h": 92.17,
+   "amb5_d": 99.99,
+   "amb5_h": 100.59,
+   "amb6_d": 110.24,
+   "amb6_h": 123.33,
+   "amb7_d": 133.88,
+   "amb8_d": 3.85,
+   "amb8_h": 5.51,
+   "amb9_d": 5.01,
+   "amb9_h": 10.01,
+   "amb10_d": 9.51,
+   "amb10_h": 22.0,
+   "amb11_d": 21.65,
+   "amb11_h": 31.34,
+   "amb12_d": 30.84,
+   "amb12_h": 33.84,
+   "amb13_d": 33.34,
+   "amb13_h": 34.04,
+   "amb14_d": 36.41,
+   "amb14_h": 43.44,
+   "amb15_d": 43.04,
+   "amb15_h": 46.44,
+   "amb16_d": 46.04,
+   "amb16_h": 56.36,
+   "amb17_d": 56.11,
+   "amb17_h": 74.07,
+   "amb18_d": 73.57,
+   "amb18_h": 76.57,
+   "amb19_d": 76.07,
+   "amb19_h": 81.0,
+   "amb20_d": 91.67,
+   "amb20_h": 100.49,
+   "amb21_d": 100.09,
+   "amb21_h": 110.74,
+   "amb22_d": 122.83,
+   "amb22_h": 134.38
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 0.0,
+    "hasta": 4.35,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 21.5,
+    "hasta": 22.15,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 33.54,
+    "hasta": 36.81,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 55.96,
+    "hasta": 56.61,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 80.5,
+    "hasta": 92.17,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 99.99,
+    "hasta": 100.59,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 110.24,
+    "hasta": 123.33,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 133.88,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/01-viento-puna",
+    "desde": 3.85,
+    "hasta": 5.51,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la boca de la mina: viento de puna"
+   },
+   {
+    "nombre": "higgsfield/01-viento-puna",
+    "desde": 5.01,
+    "hasta": 10.01,
+    "nivel": 0.4,
+    "rampa": 0.5,
+    "motivo": "respiro protagonista de la música: el mundo se queda a su nivel bajo la voz"
+   },
+   {
+    "nombre": "higgsfield/01-viento-puna",
+    "desde": 9.51,
+    "hasta": 22.0,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la boca de la mina: viento de puna"
+   },
+   {
+    "nombre": "higgsfield/09-ingenio-amalgamacion",
+    "desde": 21.65,
+    "hasta": 31.34,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "el ingenio: la muela de piedra que gira (sin mula: aproximación)"
+   },
+   {
+    "nombre": "higgsfield/09-ingenio-amalgamacion",
+    "desde": 30.84,
+    "hasta": 33.84,
+    "nivel": 0.4,
+    "rampa": 0.5,
+    "motivo": "respiro protagonista de la música: el mundo se queda a su nivel bajo la voz"
+   },
+   {
+    "nombre": "higgsfield/09-ingenio-amalgamacion",
+    "desde": 33.34,
+    "hasta": 34.04,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "el ingenio: la muela de piedra que gira (sin mula: aproximación)"
+   },
+   {
+    "nombre": "higgsfield/07-horno-desazogar",
+    "desde": 36.41,
+    "hasta": 43.44,
+    "nivel": 1.0,
+    "rampa": 0.4,
+    "motivo": "el horno de desazogar: el rugido entra con la llama"
+   },
+   {
+    "nombre": "higgsfield/07-horno-desazogar",
+    "desde": 43.04,
+    "hasta": 46.44,
+    "nivel": 0.4,
+    "rampa": 0.4,
+    "motivo": "respiro protagonista de la música: el mundo se queda a su nivel bajo la voz"
+   },
+   {
+    "nombre": "higgsfield/07-horno-desazogar",
+    "desde": 46.04,
+    "hasta": 56.36,
+    "nivel": 1.0,
+    "rampa": 0.4,
+    "motivo": "el horno de desazogar: el rugido entra con la llama"
+   },
+   {
+    "nombre": "higgsfield/07-horno-desazogar",
+    "desde": 56.11,
+    "hasta": 74.07,
+    "nivel": 0.7,
+    "rampa": 0.5,
+    "motivo": "la fundición: el mismo fuego, más bajo (no se puede hacer más grave en el motor)"
+   },
+   {
+    "nombre": "higgsfield/07-horno-desazogar",
+    "desde": 73.57,
+    "hasta": 76.57,
+    "nivel": 0.28,
+    "rampa": 0.5,
+    "motivo": "respiro protagonista de la música: el mundo se queda a su nivel bajo la voz"
+   },
+   {
+    "nombre": "higgsfield/07-horno-desazogar",
+    "desde": 76.07,
+    "hasta": 81.0,
+    "nivel": 0.7,
+    "rampa": 0.5,
+    "motivo": "la fundición: el mismo fuego, más bajo (no se puede hacer más grave en el motor)"
+   },
+   {
+    "nombre": "higgsfield/08-fuego-clandestino",
+    "desde": 91.67,
+    "hasta": 100.49,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "a escondidas, de noche: fuego chico y cercano"
+   },
+   {
+    "nombre": "higgsfield/05-playa-noche",
+    "desde": 100.09,
+    "hasta": 110.74,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "una playa de noche: olas chicas (el respiro de 5 s es del mar)"
+   },
+   {
+    "nombre": "higgsfield/06-interior-mina",
+    "desde": 122.83,
+    "hasta": 134.38,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la roca que sostiene la mina: goteo y aire de galería"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "higgsfield/17-monedas-madera-a",
+    "en": 17.75,
+    "cat": "mundo",
+    "motivo": "la bolsa del adelanto cae en el almacén",
+    "db": -5
+   },
+   {
+    "nombre": "higgsfield/23-mercurio",
+    "en": 27.67,
+    "cat": "mundo",
+    "motivo": "el mercurio: gotas de metal pesado, con la gota que aparece (después de la palabra)",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/25-llama-prende",
+    "en": 36.56,
+    "cat": "tenue",
+    "motivo": "la llama del horno prende, bajo «y después se calentaba»: tenue y corta (no tapa la voz)",
+    "db": 0.0,
+    "dura": 1.0
+   },
+   {
+    "nombre": "higgsfield/24-vapor-siseo",
+    "en": 39.42,
+    "cat": "tenue",
+    "motivo": "el vapor del mercurio bajo la campana de barro",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/15-remos-b",
+    "en": 102.26,
+    "cat": "mundo",
+    "motivo": "la lancha se acerca al barco de noche",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/38-cuervo-aleteo-b",
+    "en": 102.78,
+    "cat": "mascota",
+    "motivo": "el cuervo llega tarde a la playa",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/40-cuervo-graznido-a",
+    "en": 106.06,
+    "cat": "mascota",
+    "motivo": "el ÚNICO graznido del episodio: pico abierto, llegó tarde",
+    "db": -1
+   },
+   {
+    "nombre": "higgsfield/38-cuervo-aleteo-a",
+    "en": 108.54,
+    "cat": "mascota",
+    "motivo": "y se va",
+    "db": -5
+   },
+   {
+    "nombre": "higgsfield/41-gato-pasos-a",
+    "en": 116.95,
+    "cat": "mascota",
+    "motivo": "pasos del gato en la mesa",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/38-cuervo-aleteo-b",
+    "en": 117.02,
+    "cat": "mascota",
+    "motivo": "el cuervo vuelve con la moneda",
+    "db": -4
+   },
+   {
+    "nombre": "higgsfield/39-cuervo-pico-moneda",
+    "en": 118.1,
+    "cat": "mascota",
+    "motivo": "la deja en la casilla del quinto (un tintineo chico)",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/38-cuervo-aleteo-a",
+    "en": 119.68,
+    "cat": "mascota",
+    "motivo": "y despega",
+    "db": -5
+   },
+   {
+    "nombre": "higgsfield/18-piedritas-c",
+    "en": 128.4,
+    "cat": "mundo",
+    "motivo": "piedritas en la roca, bajo la voz",
+    "db": -4
+   },
+   {
+    "nombre": "higgsfield/18-piedritas-a",
+    "en": 131.22,
+    "cat": "mundo",
+    "motivo": "otra racha",
+    "db": -5
+   },
+   {
+    "nombre": "higgsfield/19-crujido-roca-b",
+    "en": 132.43,
+    "cat": "motivo",
+    "motivo": "SEGUNDO crujido de la roca, más largo, en la pausa después de «tapaban el hueco con desmonte»",
+    "db": 0.0
+   }
+  ],
+  "reglas": {
+   "golpe": {
+    "0": {
+     "nombre": "higgsfield/26-punzon-barra-b",
+     "cat": "golpe",
+     "esperado": 72.3,
+     "en": 72.4,
+     "db": -2
+    }
+   }
+  },
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "tic",
+    "k": 0,
+    "en": 0.97,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 1,
+    "en": 1.32,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 2,
+    "en": 1.67,
+    "queda": "higgsfield/35-clic-madera-b"
+   },
+   {
+    "de": "tic",
+    "k": 3,
+    "en": 2.02,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 4,
+    "en": 2.37,
+    "queda": "higgsfield/35-clic-madera-b"
+   },
+   {
+    "de": "tic",
+    "k": 5,
+    "en": 2.71,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 6,
+    "en": 3.06,
+    "queda": "higgsfield/35-clic-madera-a"
+   },
+   {
+    "de": "tic",
+    "k": 7,
+    "en": 3.41,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 22.5,
+    "queda": "higgsfield/33-hoja-d"
+   },
+   {
+    "de": "golpe",
+    "k": 0,
+    "en": 72.4,
+    "queda": "higgsfield/26-punzon-barra-b"
+   },
+   {
+    "de": "pluma",
+    "k": 0,
+    "en": 86.24,
+    "queda": "higgsfield/36-pluma-a"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 91.87,
+    "queda": "higgsfield/33-hoja-b"
+   }
+  ],
+  "ajustes_voz": {
+   "higgsfield/35-clic-madera-b@1.67": -0.8,
+   "higgsfield/35-clic-madera-c@2.02": -8.9,
+   "higgsfield/35-clic-madera-d@2.71": -2.3,
+   "higgsfield/35-clic-madera-c@3.41": "quitado",
+   "higgsfield/17-monedas-madera-a@17.75": -2.6,
+   "higgsfield/33-hoja-d@22.50": -1.3,
+   "higgsfield/23-mercurio@27.67": -4.3,
+   "higgsfield/25-llama-prende@36.56": -2.5,
+   "higgsfield/24-vapor-siseo@39.42": -6.1,
+   "higgsfield/26-punzon-barra-b@72.40": -11.2,
+   "higgsfield/36-pluma-a@86.24": -5.8,
+   "higgsfield/38-cuervo-aleteo-a@108.54": -4.6,
+   "higgsfield/19-crujido-roca-b@132.43": -7.1
+  }
+ },
+ "s06": {
+  "motivo": "Toda mesa. La reja se cierra con los veedores presos y se abre con el juez que los suelta. Nada en el pico de la música ni en el silencio de «y perdió»: ni mesa, ni mundo, ni efectos. La cola de Alasta, solo mesa.",
+  "ambientes": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb0_d",
+    "hasta_beat": "amb0_h",
+    "rampa_s": 0.35
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb1_d"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0,
+   "amb0_h": 88.76,
+   "amb1_d": 91.11
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 0.0,
+    "hasta": 88.76,
+    "nivel": 1.0,
+    "rampa": 0.35,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 91.11,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "higgsfield/27-reja-cierra",
+    "en": 10.91,
+    "cat": "mundo",
+    "motivo": "la reja se cierra sobre los veedores (en la pausa)",
+    "db": -2
+   },
+   {
+    "nombre": "higgsfield/27-reja-abre",
+    "en": 23.49,
+    "cat": "mundo",
+    "motivo": "el juez de Lima los suelta: la reja se abre en el respiro",
+    "db": -3
+   }
+  ],
+  "reglas": {},
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [
+   [
+    79.36,
+    91.41,
+    "el pico de ep1-golpe bajo la cita de Quiroz y el silencio de «y perdió»"
+   ]
+  ],
+  "genericos": [
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 1.35,
+    "queda": "higgsfield/33-hoja-c"
+   },
+   {
+    "de": "pluma",
+    "k": 0,
+    "en": 4.32,
+    "queda": "higgsfield/36-pluma-b"
+   },
+   {
+    "de": "pluma",
+    "k": 1,
+    "en": 14.02,
+    "queda": "higgsfield/36-pluma-d"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 16.47,
+    "queda": "higgsfield/33-hoja-b"
+   },
+   {
+    "de": "pluma",
+    "k": 2,
+    "en": 29.16,
+    "queda": "higgsfield/36-pluma-c"
+   },
+   {
+    "de": "hoja",
+    "k": 2,
+    "en": 34.77,
+    "queda": "higgsfield/33-hoja-e"
+   },
+   {
+    "de": "pluma",
+    "k": 3,
+    "en": 37.14,
+    "queda": "higgsfield/36-pluma-a"
+   },
+   {
+    "de": "sello",
+    "k": 0,
+    "en": 39.62,
+    "queda": "higgsfield/37-sello-c"
+   },
+   {
+    "de": "golpe",
+    "k": 0,
+    "en": 45.42,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "pluma",
+    "k": 4,
+    "en": 50.13,
+    "queda": "higgsfield/36-pluma-b"
+   },
+   {
+    "de": "hoja",
+    "k": 3,
+    "en": 76.93,
+    "queda": "higgsfield/33-hoja-d"
+   },
+   {
+    "de": "hoja",
+    "k": 4,
+    "en": 91.61,
+    "queda": "higgsfield/33-hoja-a"
+   },
+   {
+    "de": "hoja",
+    "k": 5,
+    "en": 101.13,
+    "queda": "higgsfield/33-hoja-b"
+   },
+   {
+    "de": "pluma",
+    "k": 5,
+    "en": 106.38,
+    "queda": "higgsfield/36-pluma-a"
+   },
+   {
+    "de": "hoja",
+    "k": 6,
+    "en": 120.55,
+    "queda": "higgsfield/33-hoja-e"
+   },
+   {
+    "de": "pluma",
+    "k": 6,
+    "en": 122.52,
+    "queda": "higgsfield/36-pluma-b"
+   },
+   {
+    "de": "hoja",
+    "k": 7,
+    "en": 131.61,
+    "queda": "higgsfield/33-hoja-c"
+   },
+   {
+    "de": "pluma",
+    "k": 7,
+    "en": 138.78,
+    "queda": "higgsfield/36-pluma-c"
+   },
+   {
+    "de": "carpeta",
+    "k": 0,
+    "en": 145.53,
+    "queda": "carpeta"
+   },
+   {
+    "de": "sello",
+    "k": 1,
+    "en": 154.77,
+    "queda": "higgsfield/37-sello-b"
+   },
+   {
+    "de": "carpeta",
+    "k": 1,
+    "en": 162.26,
+    "queda": "carpeta"
+   }
+  ],
+  "ajustes_voz": {
+   "higgsfield/27-reja-cierra@10.91": -8.5,
+   "higgsfield/36-pluma-d@14.02": -2.8,
+   "higgsfield/36-pluma-c@29.16": -9.3,
+   "higgsfield/33-hoja-e@34.77": "quitado",
+   "higgsfield/36-pluma-a@37.14": -8.0,
+   "higgsfield/37-sello-c@39.62": -3.9,
+   "higgsfield/35-clic-madera-d@45.42": -5.2,
+   "higgsfield/36-pluma-b@50.13": -11.5,
+   "higgsfield/33-hoja-a@91.61": -7.9,
+   "higgsfield/33-hoja-b@101.13": -4.9,
+   "higgsfield/36-pluma-a@106.38": "quitado",
+   "higgsfield/33-hoja-c@131.61": -5.5,
+   "higgsfield/36-pluma-c@138.78": -0.3
+  }
+ },
+ "s07": {
+  "motivo": "El Cuzco (viento de altura y aves) y la puna de 1784. Las dos equis son tachones de corrector, no golpes. Ningún efecto pisa el golpe final de la rebelión, después de «en la plaza del Cuzco».",
+  "ambientes": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb0_d",
+    "hasta_beat": "amb0_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb1_d",
+    "hasta_beat": "amb1_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.188,
+    "desde_beat": "amb2_d"
+   },
+   {
+    "nombre": "higgsfield/02-cielo-altura-aves",
+    "nivel": 1.0,
+    "desde_beat": "amb3_d",
+    "hasta_beat": "amb3_h"
+   },
+   {
+    "nombre": "higgsfield/01-viento-puna",
+    "nivel": 1.0,
+    "desde_beat": "amb4_d",
+    "hasta_beat": "amb4_h"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0,
+   "amb0_h": 27.61,
+   "amb1_d": 48.28,
+   "amb1_h": 65.59,
+   "amb2_d": 88.94,
+   "amb3_d": 27.11,
+   "amb3_h": 48.78,
+   "amb4_d": 65.09,
+   "amb4_h": 89.44
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 0.0,
+    "hasta": 27.61,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 48.28,
+    "hasta": 65.59,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 88.94,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/02-cielo-altura-aves",
+    "desde": 27.11,
+    "hasta": 48.78,
+    "nivel": 0.8,
+    "rampa": 0.5,
+    "motivo": "el Cuzco, 1780: viento de altura y aves (bajo la rebelión que sube)"
+   },
+   {
+    "nombre": "higgsfield/01-viento-puna",
+    "desde": 65.09,
+    "hasta": 89.44,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "1784: el pueblo de la puna, viento"
+   }
+  ],
+  "efectos": [],
+  "reglas": {
+   "golpe": {
+    "0": {
+     "nombre": "higgsfield/28-tachon-a",
+     "cat": "mesa",
+     "esperado": 67.86,
+     "en": 67.86,
+     "db": -3
+    },
+    "1": {
+     "nombre": "higgsfield/28-tachon-b",
+     "cat": "mesa",
+     "esperado": 68.56,
+     "en": 68.56,
+     "db": -7
+    }
+   }
+  },
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [
+   [
+    60.34,
+    63.64,
+    "el golpe final de ep1-rebelion, en la pausa tras «en la plaza del Cuzco»"
+   ]
+  ],
+  "genericos": [
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 0.65,
+    "queda": "higgsfield/33-hoja-d"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 7.05,
+    "queda": "higgsfield/33-hoja-b"
+   },
+   {
+    "de": "hoja",
+    "k": 2,
+    "en": 25.27,
+    "queda": "higgsfield/33-hoja-d"
+   },
+   {
+    "de": "sello",
+    "k": 0,
+    "en": 54.44,
+    "queda": "higgsfield/37-sello-c"
+   },
+   {
+    "de": "hoja",
+    "k": 3,
+    "en": 56.95,
+    "queda": "higgsfield/33-hoja-c"
+   },
+   {
+    "de": "hoja",
+    "k": 4,
+    "en": 63.21,
+    "queda": null,
+    "motivo": "zona sin efectos: el golpe final de ep1-rebelion, en la pausa tras «en la plaza del Cuzco»"
+   },
+   {
+    "de": "golpe",
+    "k": 0,
+    "en": 67.86,
+    "queda": "higgsfield/28-tachon-a"
+   },
+   {
+    "de": "golpe",
+    "k": 1,
+    "en": 68.56,
+    "queda": "higgsfield/28-tachon-b"
+   },
+   {
+    "de": "hoja",
+    "k": 5,
+    "en": 90.34,
+    "queda": "higgsfield/33-hoja-d"
+   },
+   {
+    "de": "hoja",
+    "k": 6,
+    "en": 94.71,
+    "queda": "higgsfield/33-hoja-c"
+   }
+  ],
+  "ajustes_voz": {
+   "higgsfield/33-hoja-b@7.05": -0.5,
+   "higgsfield/33-hoja-d@25.27": -0.9,
+   "higgsfield/37-sello-c@54.44": -4.3,
+   "higgsfield/28-tachon-b@68.56": -2.8,
+   "higgsfield/33-hoja-c@94.71": -1.9
+  }
+ },
+ "s08": {
+  "motivo": "La máquina que no castiga: todos los sellos son el mismo, secos, sin eco y al mismo nivel, también el de SIN PENA REGISTRADA (anempatía). La mascota 8: pasos, roce de patas, aleteo. Una reja con los tres presos. El derrumbe de 1786: el tercer crujido cuando cede, la tierra, UN solo retumbo sordo y lejano y después piedritas y el goteo de la mina.",
+  "ambientes": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb0_d",
+    "hasta_beat": "amb0_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.188,
+    "desde_beat": "amb1_d"
+   },
+   {
+    "nombre": "higgsfield/06-interior-mina",
+    "nivel": 1.0,
+    "desde_beat": "amb2_d",
+    "hasta_beat": "amb2_h",
+    "rampa_s": 1.5
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0,
+   "amb0_h": 94.63,
+   "amb1_d": 98.1,
+   "amb2_d": 93.13,
+   "amb2_h": 99.6
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 0.0,
+    "hasta": 94.63,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 98.1,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/06-interior-mina",
+    "desde": 93.13,
+    "hasta": 99.6,
+    "nivel": 1.0,
+    "rampa": 1.5,
+    "motivo": "el derrumbe y después el goteo de la mina de la ESC 4, que se queda 2 s más que la imagen (decisión: el eco del derrumbe)"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "higgsfield/41-gato-pasos-b",
+    "en": 43.95,
+    "cat": "mascota",
+    "motivo": "el gato llega a la mesa",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/38-cuervo-aleteo-b",
+    "en": 45.32,
+    "cat": "mascota",
+    "motivo": "el cuervo aterriza",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/43-gato-roce-papel",
+    "en": 46.4,
+    "cat": "mascota",
+    "motivo": "el gato se sienta sobre el papel",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/43-gato-roce-papel",
+    "en": 67.02,
+    "cat": "mascota",
+    "motivo": "estira las patas sobre el papel",
+    "db": 1
+   },
+   {
+    "nombre": "higgsfield/27-reja-cierra",
+    "en": 88.74,
+    "cat": "mundo",
+    "motivo": "los tres empleados presos: la reja, en el respiro",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/19-crujido-roca-c",
+    "en": 95.39,
+    "cat": "motivo",
+    "motivo": "TERCER crujido: la roca cede (el motivo se cumple), al terminar «se vino abajo»",
+    "db": 1,
+    "dura": 1.87
+   },
+   {
+    "nombre": "higgsfield/22-tierra-polvo",
+    "en": 95.64,
+    "cat": "mundo",
+    "motivo": "roce de tierra y polvo",
+    "db": -2
+   },
+   {
+    "nombre": "higgsfield/21-retumbo-derrumbe",
+    "en": 96.36,
+    "cat": "golpe",
+    "motivo": "UN solo retumbo, sordo y lejano, sin trueno",
+    "db": 0.0,
+    "dura": 1.1
+   },
+   {
+    "nombre": "higgsfield/18-piedritas-d",
+    "en": 97.96,
+    "cat": "mundo",
+    "motivo": "piedritas después del retumbo",
+    "db": -6
+   },
+   {
+    "nombre": "higgsfield/18-piedritas-c",
+    "en": 99.16,
+    "cat": "mundo",
+    "motivo": "y otras, más lejos",
+    "db": -9
+   }
+  ],
+  "reglas": {},
+  "quitados": {},
+  "sello_seco": true,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 15.57,
+    "queda": "higgsfield/33-hoja-f"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 15.77,
+    "queda": "higgsfield/33-hoja-d"
+   },
+   {
+    "de": "hoja",
+    "k": 2,
+    "en": 44.05,
+    "queda": "higgsfield/33-hoja-f"
+   },
+   {
+    "de": "sello",
+    "k": 0,
+    "en": 48.57,
+    "queda": "higgsfield/37-sello-d-seco"
+   },
+   {
+    "de": "carpeta",
+    "k": 0,
+    "en": 50.33,
+    "queda": "carpeta"
+   },
+   {
+    "de": "sello",
+    "k": 1,
+    "en": 58.72,
+    "queda": "higgsfield/37-sello-d-seco"
+   },
+   {
+    "de": "carpeta",
+    "k": 1,
+    "en": 65.47,
+    "queda": "carpeta"
+   },
+   {
+    "de": "hoja",
+    "k": 3,
+    "en": 81.65,
+    "queda": "higgsfield/33-hoja-a"
+   },
+   {
+    "de": "hoja",
+    "k": 4,
+    "en": 84.81,
+    "queda": "higgsfield/33-hoja-d"
+   },
+   {
+    "de": "hoja",
+    "k": 5,
+    "en": 91.79,
+    "queda": "higgsfield/33-hoja-c"
+   },
+   {
+    "de": "hoja",
+    "k": 6,
+    "en": 97.65,
+    "queda": "higgsfield/33-hoja-d"
+   }
+  ],
+  "ajustes_voz": {
+   "higgsfield/33-hoja-f@15.57": -2.0,
+   "higgsfield/33-hoja-d@15.77": -3.1,
+   "higgsfield/41-gato-pasos-b@43.95": -5.2,
+   "higgsfield/38-cuervo-aleteo-b@45.32": -3.0,
+   "higgsfield/43-gato-roce-papel@46.40": -1.6,
+   "higgsfield/33-hoja-a@81.65": -3.0,
+   "higgsfield/33-hoja-c@91.79": -1.2,
+   "higgsfield/18-piedritas-d@97.96": -8.2,
+   "higgsfield/18-piedritas-c@99.16": -1.3
+  }
+ },
+ "s09": {
+  "motivo": "Remanso: la cuenta es mesa. La cifra la dice la voz: las monedas y las siluetas que entran con las cifras no suenan. Un clic de madera por cada caja que sube con «las otras décadas», donde la voz no dice cifras.",
+  "ambientes": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb0_d"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 0.0,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "higgsfield/35-clic-madera-a",
+    "en": 90.53,
+    "cat": "mesa",
+    "motivo": "una caja de otra década que sube a la mesa",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/35-clic-madera-b",
+    "en": 90.78,
+    "cat": "mesa",
+    "motivo": "una caja de otra década que sube a la mesa",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/35-clic-madera-c",
+    "en": 91.03,
+    "cat": "mesa",
+    "motivo": "una caja de otra década que sube a la mesa",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/35-clic-madera-d",
+    "en": 91.28,
+    "cat": "mesa",
+    "motivo": "una caja de otra década que sube a la mesa",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/35-clic-madera-a",
+    "en": 91.53,
+    "cat": "mesa",
+    "motivo": "una caja de otra década que sube a la mesa",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/35-clic-madera-b",
+    "en": 91.78,
+    "cat": "mesa",
+    "motivo": "una caja de otra década que sube a la mesa",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/35-clic-madera-c",
+    "en": 92.03,
+    "cat": "mesa",
+    "motivo": "una caja de otra década que sube a la mesa",
+    "db": -3
+   }
+  ],
+  "reglas": {},
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [],
+  "ajustes_voz": {
+   "higgsfield/35-clic-madera-b@90.78": -0.5,
+   "higgsfield/35-clic-madera-a@91.53": -5.4
+  }
+ },
+ "s10": {
+  "motivo": "Londres (la imprenta de época) y la misma playa de 1825: remos, el buque. El mar se va en 1,5 s con el negro; en el negro solo quedan los pasos del gato y el aleteo del cuervo, bajo el tema.",
+  "ambientes": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb0_d",
+    "hasta_beat": "amb0_h"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "nivel": 0.187,
+    "desde_beat": "amb1_d",
+    "hasta_beat": "amb1_h"
+   },
+   {
+    "nombre": "higgsfield/12-imprenta-londres-b",
+    "nivel": 0.932,
+    "desde_beat": "amb2_d",
+    "hasta_beat": "amb2_h"
+   },
+   {
+    "nombre": "higgsfield/05-playa-noche",
+    "nivel": 0.993,
+    "desde_beat": "amb3_d",
+    "hasta_beat": "amb3_h",
+    "rampa_s": 1.5
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0,
+   "amb0_h": 77.13,
+   "amb1_d": 90.58,
+   "amb1_h": 108.83,
+   "amb2_d": 76.63,
+   "amb2_h": 91.08,
+   "amb3_d": 107.33,
+   "amb3_h": 118.14
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 0.0,
+    "hasta": 77.13,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/13-tono-sala-mesa",
+    "desde": 90.58,
+    "hasta": 108.83,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/12-imprenta-londres-b",
+    "desde": 76.63,
+    "hasta": 91.08,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "Londres, 1826: imprenta de mano de época (generada) y calle con carruajes"
+   },
+   {
+    "nombre": "higgsfield/05-playa-noche",
+    "desde": 107.33,
+    "hasta": 118.14,
+    "nivel": 1.0,
+    "rampa": 1.5,
+    "motivo": "la misma playa, 1825: olas chicas; se va en 1,5 s con el negro"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "higgsfield/38-cuervo-aleteo-b",
+    "en": 69.82,
+    "cat": "mascota",
+    "motivo": "el cuervo llega",
+    "db": -3
+   },
+   {
+    "nombre": "higgsfield/44-roce-tela",
+    "en": 71.5,
+    "cat": "mascota",
+    "motivo": "se pone la banda del oficial (roce de tela)",
+    "db": 0.0
+   },
+   {
+    "nombre": "higgsfield/38-cuervo-aleteo-a",
+    "en": 74.94,
+    "cat": "mascota",
+    "motivo": "y se va",
+    "db": -5
+   },
+   {
+    "nombre": "higgsfield/15-remos-a",
+    "en": 107.78,
+    "cat": "mundo",
+    "motivo": "la lancha entra con las piñas",
+    "db": -4
+   },
+   {
+    "nombre": "higgsfield/32-casco-grande",
+    "en": 111.06,
+    "cat": "mundo",
+    "motivo": "el buque británico entra (velero chico: aproximación)",
+    "db": -5
+   },
+   {
+    "nombre": "higgsfield/15-remos-b",
+    "en": 112.74,
+    "cat": "mundo",
+    "motivo": "la lancha va al buque",
+    "db": -4
+   },
+   {
+    "nombre": "higgsfield/32-casco-grande",
+    "en": 115.84,
+    "cat": "mundo",
+    "motivo": "el buque cruza el cuadro y tapa (transición); se va antes de «Falta saber»",
+    "db": -1,
+    "dura": 1.4
+   },
+   {
+    "nombre": "higgsfield/41-gato-pasos-a",
+    "en": 118.79,
+    "cat": "mascota",
+    "motivo": "en el negro, el gato cruza caminando",
+    "db": -2
+   },
+   {
+    "nombre": "higgsfield/38-cuervo-aleteo-a",
+    "en": 119.99,
+    "cat": "mascota",
+    "motivo": "el cuervo vuela por arriba con su conito",
+    "db": -5
+   }
+  ],
+  "reglas": {},
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 4.99,
+    "queda": "higgsfield/33-hoja-f"
+   },
+   {
+    "de": "pluma",
+    "k": 0,
+    "en": 18.9,
+    "queda": "higgsfield/36-pluma-b"
+   },
+   {
+    "de": "pluma",
+    "k": 1,
+    "en": 39.06,
+    "queda": "higgsfield/36-pluma-d"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 55.93,
+    "queda": "higgsfield/33-hoja-c"
+   },
+   {
+    "de": "hoja",
+    "k": 2,
+    "en": 63.99,
+    "queda": "higgsfield/33-hoja-e"
+   },
+   {
+    "de": "hoja",
+    "k": 3,
+    "en": 78.45,
+    "queda": "higgsfield/33-hoja-f"
+   },
+   {
+    "de": "hoja",
+    "k": 4,
+    "en": 92.27,
+    "queda": "higgsfield/33-hoja-e"
+   },
+   {
+    "de": "hoja",
+    "k": 5,
+    "en": 111.41,
+    "queda": "higgsfield/33-hoja-c"
+   }
+  ],
+  "ajustes_voz": {
+   "higgsfield/36-pluma-b@18.90": -0.7,
+   "higgsfield/33-hoja-c@55.93": -0.0,
+   "higgsfield/38-cuervo-aleteo-b@69.82": -8.5,
+   "higgsfield/44-roce-tela@71.50": -5.7,
+   "higgsfield/38-cuervo-aleteo-a@74.94": -5.5,
+   "higgsfield/33-hoja-f@78.45": -5.3,
+   "higgsfield/33-hoja-e@92.27": -5.7,
+   "higgsfield/15-remos-a@107.78": -11.5,
+   "higgsfield/32-casco-grande@111.06": -11.8,
+   "higgsfield/33-hoja-c@111.41": -5.5,
+   "higgsfield/41-gato-pasos-a@118.79": -7.9,
+   "higgsfield/38-cuervo-aleteo-a@119.99": -7.5
+  }
+ },
+ "_biblioteca": {
+  "ambiente/higgsfield/01-viento-puna.mp3": {
+   "dura": 85.0,
+   "nivel400": -27.07,
+   "pico": -13.37,
+   "lufs": -30.44
+  },
+  "ambiente/higgsfield/02-cielo-altura-aves.mp3": {
+   "dura": 85.0,
+   "nivel400": -22.38,
+   "pico": -10.02,
+   "lufs": -30.44
+  },
+  "ambiente/higgsfield/03-plaza-lima-1707.mp3": {
+   "dura": 26.5,
+   "nivel400": -22.17,
+   "pico": -12.56,
+   "lufs": -30.46
+  },
+  "ambiente/higgsfield/04-costa-pisco.mp3": {
+   "dura": 85.0,
+   "nivel400": -31.16,
+   "pico": -18.36,
+   "lufs": -30.47
+  },
+  "ambiente/higgsfield/05-playa-noche.mp3": {
+   "dura": 43.197,
+   "nivel400": -26.86,
+   "pico": -12.27,
+   "lufs": -30.6
+  },
+  "ambiente/higgsfield/06-interior-mina.mp3": {
+   "dura": 85.0,
+   "nivel400": -29.36,
+   "pico": -9.46,
+   "lufs": -30.46
+  },
+  "ambiente/higgsfield/07-horno-desazogar.mp3": {
+   "dura": 57.0,
+   "nivel400": -29.31,
+   "pico": -7.16,
+   "lufs": -30.44
+  },
+  "ambiente/higgsfield/08-fuego-clandestino.mp3": {
+   "dura": 36.735,
+   "nivel400": -29.23,
+   "pico": -1.85,
+   "lufs": -30.38
+  },
+  "ambiente/higgsfield/09-ingenio-amalgamacion.mp3": {
+   "dura": 85.0,
+   "nivel400": -26.8,
+   "pico": -11.62,
+   "lufs": -30.45
+  },
+  "ambiente/higgsfield/10-sala-consejo-indias.mp3": {
+   "dura": 85.0,
+   "nivel400": -29.42,
+   "pico": -17.35,
+   "lufs": -30.45
+  },
+  "ambiente/higgsfield/11-patio-obraje.mp3": {
+   "dura": 85.0,
+   "nivel400": -17.29,
+   "pico": -2.26,
+   "lufs": -30.45
+  },
+  "ambiente/higgsfield/12-imprenta-londres-b.mp3": {
+   "dura": 16.5,
+   "nivel400": -24.7,
+   "pico": -11.52,
+   "lufs": -30.45
+  },
+  "ambiente/higgsfield/13-tono-sala-mesa.mp3": {
+   "dura": 85.0,
+   "nivel400": -29.8,
+   "pico": -20.01,
+   "lufs": -30.45
+  },
+  "sfx/higgsfield/14-crujido-casco-a.mp3": {
+   "dura": 1.5,
+   "nivel400": -17.58,
+   "pico": -1.76,
+   "lufs": -17.02
+  },
+  "sfx/higgsfield/14-crujido-casco-b.mp3": {
+   "dura": 1.5,
+   "nivel400": -19.96,
+   "pico": -1.78,
+   "lufs": -20.96
+  },
+  "sfx/higgsfield/14-crujido-casco-c.mp3": {
+   "dura": 1.5,
+   "nivel400": -18.44,
+   "pico": -1.81,
+   "lufs": -18.86
+  },
+  "sfx/higgsfield/15-remos-a.mp3": {
+   "dura": 4.0,
+   "nivel400": -22.91,
+   "pico": -1.83,
+   "lufs": -22.8
+  },
+  "sfx/higgsfield/15-remos-b.mp3": {
+   "dura": 4.0,
+   "nivel400": -20.57,
+   "pico": -1.56,
+   "lufs": -22.1
+  },
+  "sfx/higgsfield/16-barras-plata.mp3": {
+   "dura": 4.0,
+   "nivel400": -21.59,
+   "pico": -1.76,
+   "lufs": -21.3
+  },
+  "sfx/higgsfield/17-monedas-bolsa-b.mp3": {
+   "dura": 5.457,
+   "nivel400": -27.04,
+   "pico": -2.36,
+   "lufs": -22.22
+  },
+  "sfx/higgsfield/17-monedas-madera-a.mp3": {
+   "dura": 2.776,
+   "nivel400": -19.66,
+   "pico": -2.05,
+   "lufs": -15.71
+  },
+  "sfx/higgsfield/18-piedritas-a.mp3": {
+   "dura": 2.0,
+   "nivel400": -18.46,
+   "pico": -1.95,
+   "lufs": -16.33
+  },
+  "sfx/higgsfield/18-piedritas-c.mp3": {
+   "dura": 1.096,
+   "nivel400": -29.58,
+   "pico": -1.64,
+   "lufs": -24.63
+  },
+  "sfx/higgsfield/18-piedritas-d.mp3": {
+   "dura": 1.598,
+   "nivel400": -28.38,
+   "pico": -1.37,
+   "lufs": -24.13
+  },
+  "sfx/higgsfield/19-crujido-roca-a.mp3": {
+   "dura": 1.5,
+   "nivel400": -11.06,
+   "pico": -1.76,
+   "lufs": -15.29
+  },
+  "sfx/higgsfield/19-crujido-roca-b.mp3": {
+   "dura": 3.0,
+   "nivel400": -10.0,
+   "pico": -1.76,
+   "lufs": -15.57
+  },
+  "sfx/higgsfield/19-crujido-roca-c.mp3": {
+   "dura": 4.0,
+   "nivel400": -11.14,
+   "pico": -1.76,
+   "lufs": -17.65
+  },
+  "sfx/higgsfield/20-llama-ahoga.mp3": {
+   "dura": 1.216,
+   "nivel400": -24.81,
+   "pico": -1.81,
+   "lufs": -22.62
+  },
+  "sfx/higgsfield/21-retumbo-derrumbe.mp3": {
+   "dura": 4.0,
+   "nivel400": -12.38,
+   "pico": -1.79,
+   "lufs": -17.21
+  },
+  "sfx/higgsfield/22-tierra-polvo.mp3": {
+   "dura": 4.607,
+   "nivel400": -40.78,
+   "pico": -0.98,
+   "lufs": -37.85
+  },
+  "sfx/higgsfield/23-mercurio.mp3": {
+   "dura": 2.0,
+   "nivel400": -21.44,
+   "pico": -1.75,
+   "lufs": -22.22
+  },
+  "sfx/higgsfield/24-vapor-siseo.mp3": {
+   "dura": 9.998,
+   "nivel400": -16.95,
+   "pico": -1.77,
+   "lufs": -15.74
+  },
+  "sfx/higgsfield/25-llama-prende.mp3": {
+   "dura": 1.674,
+   "nivel400": -14.73,
+   "pico": -1.94,
+   "lufs": -15.69
+  },
+  "sfx/higgsfield/26-punzon-barra-b.mp3": {
+   "dura": 0.843,
+   "nivel400": -22.34,
+   "pico": -1.7,
+   "lufs": -16.41
+  },
+  "sfx/higgsfield/27-reja-abre.mp3": {
+   "dura": 3.54,
+   "nivel400": -16.46,
+   "pico": -1.84,
+   "lufs": -14.63
+  },
+  "sfx/higgsfield/27-reja-cierra.mp3": {
+   "dura": 2.776,
+   "nivel400": -17.39,
+   "pico": -1.7,
+   "lufs": -19.13
+  },
+  "sfx/higgsfield/28-tachon-a.mp3": {
+   "dura": 0.6,
+   "nivel400": -19.53,
+   "pico": -2.09,
+   "lufs": -16.04
+  },
+  "sfx/higgsfield/28-tachon-b.mp3": {
+   "dura": 0.6,
+   "nivel400": -16.51,
+   "pico": -2.13,
+   "lufs": -12.21
+  },
+  "sfx/higgsfield/29-martillo-remate-a.mp3": {
+   "dura": 0.743,
+   "nivel400": -14.3,
+   "pico": -1.73,
+   "lufs": -14.57
+  },
+  "sfx/higgsfield/29-martillo-remate-b.mp3": {
+   "dura": 0.505,
+   "nivel400": -17.47,
+   "pico": -1.7,
+   "lufs": -14.46
+  },
+  "sfx/higgsfield/30-cadena-oro.mp3": {
+   "dura": 1.16,
+   "nivel400": -25.46,
+   "pico": -1.35,
+   "lufs": -20.44
+  },
+  "sfx/higgsfield/31-fajos-a.mp3": {
+   "dura": 0.4,
+   "nivel400": -23.84,
+   "pico": -1.61,
+   "lufs": null
+  },
+  "sfx/higgsfield/31-fajos-b.mp3": {
+   "dura": 0.348,
+   "nivel400": -27.35,
+   "pico": -1.71,
+   "lufs": null
+  },
+  "sfx/higgsfield/31-fajos-c.mp3": {
+   "dura": 0.367,
+   "nivel400": -22.64,
+   "pico": -1.6,
+   "lufs": null
+  },
+  "sfx/higgsfield/32-casco-grande.mp3": {
+   "dura": 6.0,
+   "nivel400": -20.02,
+   "pico": -1.99,
+   "lufs": -17.86
+  },
+  "sfx/higgsfield/33-hoja-a.mp3": {
+   "dura": 1.606,
+   "nivel400": -30.24,
+   "pico": -1.85,
+   "lufs": -29.02
+  },
+  "sfx/higgsfield/33-hoja-b.mp3": {
+   "dura": 1.041,
+   "nivel400": -24.42,
+   "pico": -1.77,
+   "lufs": -21.88
+  },
+  "sfx/higgsfield/33-hoja-c.mp3": {
+   "dura": 1.125,
+   "nivel400": -25.18,
+   "pico": -0.75,
+   "lufs": -25.3
+  },
+  "sfx/higgsfield/33-hoja-d.mp3": {
+   "dura": 1.15,
+   "nivel400": -22.04,
+   "pico": -1.68,
+   "lufs": -22.53
+  },
+  "sfx/higgsfield/33-hoja-e.mp3": {
+   "dura": 1.233,
+   "nivel400": -24.87,
+   "pico": -1.4,
+   "lufs": -21.76
+  },
+  "sfx/higgsfield/33-hoja-f.mp3": {
+   "dura": 0.794,
+   "nivel400": -19.96,
+   "pico": -1.96,
+   "lufs": -20.8
+  },
+  "sfx/higgsfield/34-chinche-c.mp3": {
+   "dura": 1.982,
+   "nivel400": -22.44,
+   "pico": -1.77,
+   "lufs": -21.06
+  },
+  "sfx/higgsfield/34-chinche-d.mp3": {
+   "dura": 2.0,
+   "nivel400": -30.69,
+   "pico": -1.01,
+   "lufs": -30.42
+  },
+  "sfx/higgsfield/34-chinche-e.mp3": {
+   "dura": 1.0,
+   "nivel400": -22.9,
+   "pico": -1.69,
+   "lufs": -18.54
+  },
+  "sfx/higgsfield/35-clic-madera-a.mp3": {
+   "dura": 0.223,
+   "nivel400": -19.97,
+   "pico": -1.69,
+   "lufs": null
+  },
+  "sfx/higgsfield/35-clic-madera-b.mp3": {
+   "dura": 0.388,
+   "nivel400": -25.91,
+   "pico": -1.15,
+   "lufs": null
+  },
+  "sfx/higgsfield/35-clic-madera-c.mp3": {
+   "dura": 0.211,
+   "nivel400": -24.84,
+   "pico": -1.44,
+   "lufs": null
+  },
+  "sfx/higgsfield/35-clic-madera-d.mp3": {
+   "dura": 0.637,
+   "nivel400": -19.29,
+   "pico": -1.75,
+   "lufs": -16.25
+  },
+  "sfx/higgsfield/36-pluma-a.mp3": {
+   "dura": 1.2,
+   "nivel400": -16.08,
+   "pico": -1.76,
+   "lufs": -15.65
+  },
+  "sfx/higgsfield/36-pluma-b.mp3": {
+   "dura": 0.8,
+   "nivel400": -15.42,
+   "pico": -1.75,
+   "lufs": -13.65
+  },
+  "sfx/higgsfield/36-pluma-c.mp3": {
+   "dura": 1.0,
+   "nivel400": -17.1,
+   "pico": -1.78,
+   "lufs": -16.37
+  },
+  "sfx/higgsfield/36-pluma-d.mp3": {
+   "dura": 0.699,
+   "nivel400": -15.97,
+   "pico": -1.73,
+   "lufs": -14.28
+  },
+  "sfx/higgsfield/37-sello-a.mp3": {
+   "dura": 0.546,
+   "nivel400": -21.84,
+   "pico": -1.68,
+   "lufs": -19.81
+  },
+  "sfx/higgsfield/37-sello-b.mp3": {
+   "dura": 0.718,
+   "nivel400": -25.38,
+   "pico": -1.62,
+   "lufs": -22.72
+  },
+  "sfx/higgsfield/37-sello-c.mp3": {
+   "dura": 0.72,
+   "nivel400": -22.29,
+   "pico": -1.77,
+   "lufs": -20.11
+  },
+  "sfx/higgsfield/37-sello-d-seco.mp3": {
+   "dura": 0.207,
+   "nivel400": -34.36,
+   "pico": -1.91,
+   "lufs": null
+  },
+  "sfx/higgsfield/38-cuervo-aleteo-a.mp3": {
+   "dura": 3.391,
+   "nivel400": -27.0,
+   "pico": -1.82,
+   "lufs": -22.85
+  },
+  "sfx/higgsfield/38-cuervo-aleteo-b.mp3": {
+   "dura": 3.0,
+   "nivel400": -23.27,
+   "pico": -1.41,
+   "lufs": -21.09
+  },
+  "sfx/higgsfield/39-cuervo-pico-moneda.mp3": {
+   "dura": 0.644,
+   "nivel400": -25.81,
+   "pico": -1.05,
+   "lufs": -19.92
+  },
+  "sfx/higgsfield/40-cuervo-graznido-a.mp3": {
+   "dura": 0.498,
+   "nivel400": -20.87,
+   "pico": -1.86,
+   "lufs": null
+  },
+  "sfx/higgsfield/41-gato-pasos-a.mp3": {
+   "dura": 4.195,
+   "nivel400": -16.88,
+   "pico": -1.77,
+   "lufs": -31.3
+  },
+  "sfx/higgsfield/41-gato-pasos-b.mp3": {
+   "dura": 4.0,
+   "nivel400": -16.24,
+   "pico": -1.76,
+   "lufs": -30.19
+  },
+  "sfx/higgsfield/42-gato-come.mp3": {
+   "dura": 2.855,
+   "nivel400": -29.79,
+   "pico": -1.61,
+   "lufs": -27.85
+  },
+  "sfx/higgsfield/42-gato-ronroneo.mp3": {
+   "dura": 1.5,
+   "nivel400": -10.36,
+   "pico": -1.77,
+   "lufs": -24.28
+  },
+  "sfx/higgsfield/43-gato-roce-papel.mp3": {
+   "dura": 2.0,
+   "nivel400": -33.61,
+   "pico": -1.4,
+   "lufs": -36.71
+  },
+  "sfx/higgsfield/44-roce-tela.mp3": {
+   "dura": 1.723,
+   "nivel400": -22.36,
+   "pico": -1.79,
+   "lufs": -20.08
+  }
+ },
+ "_bucles": {
+  "higgsfield/01-viento-puna": {
+   "cruce_s": 2.0,
+   "dura_antes": 87.0,
+   "dura": 85.0,
+   "lufs": -30.44,
+   "pico": -13.37,
+   "huella": "757a66efd49b47f5"
+  },
+  "higgsfield/02-cielo-altura-aves": {
+   "cruce_s": 2.0,
+   "dura_antes": 87.0,
+   "dura": 85.0,
+   "lufs": -30.44,
+   "pico": -10.02,
+   "huella": "dffc3983e1172996"
+  },
+  "higgsfield/03-plaza-lima-1707": {
+   "cruce_s": 1.5,
+   "dura_antes": 28.0,
+   "dura": 26.5,
+   "lufs": -30.46,
+   "pico": -12.56,
+   "huella": "7578d0a9066e90da"
+  },
+  "higgsfield/04-costa-pisco": {
+   "cruce_s": 2.0,
+   "dura_antes": 87.0,
+   "dura": 85.0,
+   "lufs": -30.47,
+   "pico": -18.36,
+   "huella": "026722c6911b337f"
+  },
+  "higgsfield/05-playa-noche": {
+   "cruce_s": 2.0,
+   "dura_antes": 45.2,
+   "dura": 43.197,
+   "lufs": -30.6,
+   "pico": -12.27,
+   "huella": "a2cfab6e3f0146b2"
+  },
+  "higgsfield/06-interior-mina": {
+   "cruce_s": 2.0,
+   "dura_antes": 87.0,
+   "dura": 85.0,
+   "lufs": -30.46,
+   "pico": -9.46,
+   "huella": "3047e642934f4c3e"
+  },
+  "higgsfield/07-horno-desazogar": {
+   "cruce_s": 2.0,
+   "dura_antes": 59.0,
+   "dura": 57.0,
+   "lufs": -30.44,
+   "pico": -7.16,
+   "huella": "1215a8c804fe9777"
+  },
+  "higgsfield/08-fuego-clandestino": {
+   "cruce_s": 1.5,
+   "dura_antes": 38.24,
+   "dura": 36.735,
+   "lufs": -30.38,
+   "pico": -1.85,
+   "huella": "42fbb48a13e3d4e9"
+  },
+  "higgsfield/09-ingenio-amalgamacion": {
+   "cruce_s": 2.0,
+   "dura_antes": 87.0,
+   "dura": 85.0,
+   "lufs": -30.45,
+   "pico": -11.62,
+   "huella": "972bf016d90830d8"
+  },
+  "higgsfield/10-sala-consejo-indias": {
+   "cruce_s": 2.0,
+   "dura_antes": 87.0,
+   "dura": 85.0,
+   "lufs": -30.45,
+   "pico": -17.35,
+   "huella": "915c4fde42de4467"
+  },
+  "higgsfield/11-patio-obraje": {
+   "cruce_s": 2.0,
+   "dura_antes": 87.0,
+   "dura": 85.0,
+   "lufs": -30.45,
+   "pico": -2.26,
+   "huella": "5ae93d0afe283732"
+  },
+  "higgsfield/12-imprenta-londres-b": {
+   "cruce_s": 1.5,
+   "dura_antes": 18.0,
+   "dura": 16.5,
+   "lufs": -30.45,
+   "pico": -11.52,
+   "huella": "306ee3de8478459c"
+  },
+  "higgsfield/13-tono-sala-mesa": {
+   "cruce_s": 2.0,
+   "dura_antes": 87.0,
+   "dura": 85.0,
+   "lufs": -30.45,
+   "pico": -20.01,
+   "huella": "8778f0f43f8c3d09"
+  }
+ }
+}

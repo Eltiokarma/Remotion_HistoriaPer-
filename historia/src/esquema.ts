@@ -55,7 +55,14 @@ export const esquemaAudio = z.object({
    * Ambientes de la biblioteca compartida (public/compartido/audio/ambiente/<nombre>.mp3). Todos
    * están normalizados a −30 LUFS: con nivel 1 quedan 14 dB por debajo de la voz.
    */
-  ambientes: z.array(z.object({ nombre: z.string(), nivel, ...ventanaBeats })).optional(),
+  ambientes: z.array(z.object({
+    nombre: z.string(), nivel, ...ventanaBeats,
+    /**
+     * Segundos de la rampa al entrar (`desde_beat`) y al salir (`hasta_beat`); por defecto 0,5 (15 cuadros, el corte L). Un
+     * ambiente puede repetirse en la escena con otro nivel (los dos suenan alineados: se funden sin costura). Ep. 1, sonido v2.
+     */
+    rampa_s: z.number().min(0.2).max(5).optional(),
+  })).optional(),
   /** Silencio deliberado: música y ambiente se callan entre dos beats. */
   silencio: z.object({ desde_beat: z.string(), hasta_beat: z.string() }).optional(),
   /** Cuánto baja la música cuando habla la voz (dB negativos). */
