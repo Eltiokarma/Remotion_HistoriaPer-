@@ -65,6 +65,8 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
      * Video: un clip corto que se repite sin salto (preparado en bucle) desde `en`. `bucle` es su largo en segundos;
      * `w` × `h` con `encuadre` lo recortan como a una imagen. Sin sonido; `ritmo` cambia su velocidad.
      */
+    /** Imagen: ciclo de cuadros del mismo tamaño (rutas como `src`), a `cps` por segundo desde `en`; se detiene en `hasta`. `src` es el primer cuadro. */
+    cuadros: z.object({ lista: z.array(z.string()).min(2), cps: z.number().positive().default(8), hasta: z.number().optional() }).optional(),
     bucle: z.number().positive().optional(),
     /** Video: velocidad de reproducción (1 = normal; 1,5 = el mismo oleaje, más nervioso). */
     ritmo: z.number().positive().default(1),

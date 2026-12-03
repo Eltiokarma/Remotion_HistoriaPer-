@@ -262,7 +262,14 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
           background: 'radial-gradient(ellipse at center, rgba(0,0,0,.55) 0%, rgba(0,0,0,.25) 45%, transparent 72%)', filter: 'blur(4px)' }} /> : null}
         {(() => {
           const corrido = c.deriva ? t * c.deriva.vx : 0;
-          const tes00 = <Teselas src={src(c.src)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} />;
+          // ciclo de cuadros (una mula que camina, una lancha que rema): todos montados, se ve el que toca; se detiene en `hasta`
+          const cu = c.cuadros;
+          const paso = cu ? Math.floor(Math.max(0, Math.min(t, cu.hasta ?? t) - c.en) * cu.cps + 1e-6) % cu.lista.length : 0;
+          const tes00 = cu ? (
+            <div style={{ position: 'relative' }}>
+              {cu.lista.map((f, i) => <div key={i} style={{ position: i ? 'absolute' : 'relative', left: 0, top: 0, opacity: i === paso ? 1 : 0 }}><Teselas src={src(f)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} /></div>)}
+            </div>
+          ) : <Teselas src={src(c.src)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} />;
           const tes0 = c.voltea ? <div style={{ transform: 'scaleX(-1)' }}>{tes00}</div> : tes00;
           const tes = c.agua?.length ? <AguaViva id={ruta} t={t} w={c.w} h={c.h ?? c.w * 9 / 16} bandas={c.agua}>{tes0}</AguaViva> : tes0;
           const cuerpo = c.ondula ? (

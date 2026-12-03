@@ -145,9 +145,10 @@ def repetible(origen, destino, solape=384):
     guarda(Image.fromarray(b.astype(np.uint8)), destino, repetible_en_x=True)
 
 
-def empalma(paneles, destino, solape=440, pluma=28):
+def empalma(paneles, destino, solape=440, pluma=70):
     """Une paneles de izquierda a derecha: en la franja de solape busca la costura vertical donde menos se diferencian
-    (programación dinámica) y funde ±pluma px. Antes iguala la altura (desplaza el panel para que casen los perfiles)."""
+    (programación dinámica) y funde ±pluma px. Antes iguala la altura (desplaza el panel para que casen los perfiles,
+    ±40 px como mucho) y al final recorta las filas que el desplazamiento dejó sin imagen."""
     ims = [np.array(Image.open(p).convert('RGB')).astype(np.float32) for p in paneles]
     alto = ims[0].shape[0]
     total, cortes, desfases = ims[0], [], [0]
@@ -155,17 +156,13 @@ def empalma(paneles, destino, solape=440, pluma=28):
         fa, fb = total[:, -solape:], b[:, :solape]
         perfil = lambda x: x.mean(axis=1).mean(axis=1)
         pa, pb = perfil(fa), perfil(fb)
-        dy = min(range(-80, 81), key=lambda d: np.abs(pa[100:-100] - np.roll(pb, d)[100:-100]).mean())
+        dy = min(range(-40, 41), key=lambda d: np.abs(pa[100:-100] - np.roll(pb, d)[100:-100]).mean() + abs(d) * 0.01)
         b = np.roll(b, dy, axis=0)
-        if dy > 0:
-            b[:dy] = b[dy]
-        elif dy < 0:
-            b[dy:] = b[dy - 1]
         fb = b[:, :solape]
         b = b * (fa.mean(axis=(0, 1)) / fb.mean(axis=(0, 1)))  # iguala el tono del papel
         fb = b[:, :solape]
         dif = np.abs(fa - fb).sum(axis=2)
-        dif = ndimage.uniform_filter(dif, 9)
+        dif = ndimage.uniform_filter(dif, 15)
         costo = dif.copy()
         for y in range(1, alto):
             ant = costo[y - 1]
@@ -179,12 +176,16 @@ def empalma(paneles, destino, solape=440, pluma=28):
                 x0 = max(pluma, x - 1)
                 x = x0 + int(np.argmin(costo[y - 1, x0:min(solape - pluma, x + 2)]))
         xs = np.arange(solape)[None, :]
-        peso = np.clip((xs - costura[:, None] + pluma) / (2 * pluma), 0, 1)[:, :, None]
+        peso = np.clip((xs - costura[:, None] + pluma) / (2 * pluma), 0, 1)
+        peso = (peso * peso * (3 - 2 * peso))[:, :, None]
         franja = fa * (1 - peso) + fb * peso
         cortes.append(total.shape[1] - solape + int(np.median(costura)))
         desfases.append(dy)
         total = np.concatenate([total[:, :-solape], franja, b[:, solape:]], axis=1)
-    guarda(Image.fromarray(np.clip(total, 0, 255).astype(np.uint8)), destino, costuras_x=cortes, desfase_vertical_px=desfases)
+    arriba, abajo = max(0, max(desfases)), max(0, -min(desfases))
+    total = total[arriba:alto - abajo]
+    guarda(Image.fromarray(np.clip(total, 0, 255).astype(np.uint8)), destino, costuras_x=cortes, desfase_vertical_px=desfases,
+           filas_recortadas=[arriba, abajo])
 
 
 # ---------- 1 · mapa del virreinato (nota 1) ----------

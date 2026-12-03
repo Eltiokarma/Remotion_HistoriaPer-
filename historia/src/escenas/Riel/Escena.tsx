@@ -257,7 +257,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
             nombre={a.campos[0]} cargo={a.campos[1]} filas={a.campos.slice(2)} sello={a.sello} />
         </AbsoluteFill>
       ))}
-      {p.sorpresas.map((s, i) => (s.src ? <PrimerPlano key={i} t={t} en={s.en} dura={s.dura} src={s.src} fondo={s.fondo} brillo={s.brillo} /> : <Sorpresa key={i} t={t} en={s.en} dura={s.dura} />))}
+      {p.sorpresas.map((s, i) => (s.src ? <PrimerPlano key={i} t={t} en={s.en} dura={s.dura} src={s.src} fondo={s.fondo} brillo={s.brillo} cuadros={s.cuadros} /> : <Sorpresa key={i} t={t} en={s.en} dura={s.dura} />))}
       {p.cruces.map((c, i) => (
         <CruzaYTapa key={i} t={t} en={c.en} dura={c.dura} desde={c.desde} ancho={c.ancho} alto={c.alto} giro={c.src ? 0 : -4}>
           {c.src ? <Img src={staticFile(c.src)} style={{ width: c.ancho, height: c.alto, objectFit: 'contain', background: '#16120e' }} /> : <CarpetaQueCruza />}

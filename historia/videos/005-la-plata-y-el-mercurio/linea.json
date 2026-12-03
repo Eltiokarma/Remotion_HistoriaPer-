@@ -1,7 +1,7 @@
 {
  "episodio": "005-la-plata-y-el-mercurio",
  "version": "v4 (2026-12-01), con la pasada del Escribano y el recotejo de las pp. 59-104 con la parte 1 del libro",
- "guion": "guion-v4.md",
+ "guion": "guion-v5.md",
  "nota": "Línea de tiempo del Ep. 1 (DIRECCION_EXPEDIENTE.md §17.2). Fuente única del riel: el animatic la lee. La forma es la del esquema de `src/components/expediente/Linea.tsx` y de `leer_linea()` en `scripts/expediente_lib.py`: `fecha` es siempre un año de cuatro cifras (o año y mes), `hasta` es un número o null (no nulo = barra), `precision` dice cómo se escribe la fecha (`decada` → DÉCADA DE…, `aprox` → HACIA…), `rotulo` y `barra` son el texto de la etiqueta, y `verificar` lleva el motivo por el que un hito no puede ir a un render final. `ancla_voz` es una frase exacta de la voz de guion-v4.md: la pieza entra en esa frase o hasta 0,5 s después, nunca antes (§17.3). Varias piezas de un hito entran cada una con su palabra: el detalle está en «Piezas y anclas» del guion. Carril: arriba = personas y lo que hicieron; abajo = papeles, leyes y cifras. Campos propios de este archivo, que el esquema ignora: `escena`, `tramo`, `nota`.",
  "desde": 1560,
  "hasta": 1826,
