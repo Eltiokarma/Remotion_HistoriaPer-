@@ -3058,6 +3058,31 @@
         "maquina": "contenedor"
       },
       "nota": "Huecos de silencio digital: 34 → 1 (el silencio deliberado de «y perdió», intacto). Sin render de video: falta oír en render si el tono de sala hace clic al dar la vuelta en s06, s08 y s09. Faltan en la biblioteca: destello del oro, quintales de azogue, murmullo del juicio, rebuzno de la mula, lentes que caen, gorra, barreta, la pella, la muela, el ala del cuervo y el oleaje de la ESC 1. Licencias [VERIFICAR]."
+    },
+    {
+      "id": "e2k-saqueo-pantalla-a7",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: animatic al día con el motor A7 (avisos de §24, gestos y ciclos v7, sellos por clase, referencias en la esquina)",
+      "entregable": "historia/videos/002-saqueo-patriota/animatic_escenas.py, animatic_construir.py, escenas.json, música a3 y revision_A4_pantalla_2026-12-03.md",
+      "estado": "en_curso",
+      "depende_de": [
+        "e2g-saqueo-recursos-v7",
+        "e2i-saqueo-revision-guion-v5"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "En curso."
     }
   ]
 }
