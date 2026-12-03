@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **78** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **79** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -131,6 +131,7 @@ gantt
   Fondos vivos, cifras hechas cantidad y mascotas con ciclo en el laboratorio (muestra 21) 15 variantes de 5 s con el costo de render de cada una :done, lab21fondosvivos, 2026-12-02, 2d
   Ep. 2 Saqueo patriota plan de música por escena (guion v5) según la auditoría de sonido §9 y REGLAS_SUNO :done, e2fsaqueomusicaplan, 2026-12-03, 1d
   Ep. 2 Saqueo patriota recursos v7 (expresiones por personaje, siluetas con postura y ciclos de figuras) con el método del Ep. 1 :done, e2gsaqueorecursosv7, 2026-12-03, 1d
+  Ep. 2 Saqueo patriota recursos v8 (las imágenes que seguían con sustituto abogado de la Corona, Olmedo y Paredes, recorte de 1823, sombreros del consignatario) :done, e2msaqueorecursosv8, 2026-12-03, 1d
   Ep. 2 Saqueo patriota voz completa del guion v6 con «Joder Jolines» de Higgsfield (cierre A de s01 contra el salto de tono s01→s02) :done, e2hsaqueovozs01s02, 2026-12-03, 1d
   Ep. 2 Saqueo patriota revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR] :done, e2isaqueorevisionguionv5, 2026-12-03, 1d
 ```
@@ -847,6 +848,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: 22 hojas de Higgsfield (gpt_image_2_6) → 126 piezas: 56 bustos de 12 personajes, 26 medallones de silueta y 44 cuadros de 6 ciclos; 56,5 créditos (por tarifa y por saldo: 2936,18 → 2879,68). Subidas a R2 (Sin subir: 0). Sin aprobar por Gerson ni montadas; licencia de Higgsfield [VERIFICAR antes de publicar].
   - Evidencia: [002-saqueo-patriota/recursos_v7.md](historia/videos/002-saqueo-patriota/recursos_v7.md) · [002-saqueo-patriota/recortar_v7.py](historia/videos/002-saqueo-patriota/recortar_v7.py) · [002-saqueo-patriota/medidas_v7.json](historia/videos/002-saqueo-patriota/medidas_v7.json) · [002-saqueo-patriota/contactos_v7_expresiones.jpg](historia/videos/002-saqueo-patriota/contactos_v7_expresiones.jpg) · [002-saqueo-patriota/contactos_v7_ciclos.jpg](historia/videos/002-saqueo-patriota/contactos_v7_ciclos.jpg) · [002-saqueo-patriota/fuentes.md](historia/videos/002-saqueo-patriota/fuentes.md) · [recursos/manifiesto.json](historia/recursos/manifiesto.json)
+- [x] **Ep. 2 Saqueo patriota: recursos v8 (las imágenes que seguían con sustituto: abogado de la Corona, Olmedo y Paredes, recorte de 1823, sombreros del consignatario)** `e2m-saqueo-recursos-v8` — ✅ hecho
+  - Entregable: historia/videos/002-saqueo-patriota/recursos_v8.md, recortar_v8.py y fuentes.md (Recursos v8); imágenes en R2
+  - Depende de: `e2g-saqueo-recursos-v7`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Inventario: el A3 ya tenía en R2 todo lo que nombra y el guion v6 no pide imágenes nuevas; faltaban 4 piezas con sustituto o ficha sin foto. 3 hojas de Higgsfield (gpt_image_2_6, 2k) → 11 piezas (6 medallones de silueta, 2 recortes de periódico, 3 sombreros de papel); 6 créditos de un tope de 120, medidos por transacciones (3 × GPT Image 2.6 a −2) y por saldo (2654,17 → 2648,17). Un recorte con anacronismo (torre tipo Big Ben) se descartó y se regeneró. Subidas a R2 (Sin subir: 0). Sin montar (sesión «pantalla») ni aprobar por Gerson; licencia de Higgsfield [VERIFICAR antes de publicar].
+  - Evidencia: [002-saqueo-patriota/recursos_v8.md](historia/videos/002-saqueo-patriota/recursos_v8.md) · [002-saqueo-patriota/recortar_v8.py](historia/videos/002-saqueo-patriota/recortar_v8.py) · [002-saqueo-patriota/medidas_v8.json](historia/videos/002-saqueo-patriota/medidas_v8.json) · [002-saqueo-patriota/contactos_v8.jpg](historia/videos/002-saqueo-patriota/contactos_v8.jpg) · [002-saqueo-patriota/fuentes.md](historia/videos/002-saqueo-patriota/fuentes.md) · [recursos/manifiesto.json](historia/recursos/manifiesto.json)
 - [x] **Ep. 2 Saqueo patriota: voz completa del guion v6 con «Joder Jolines» de Higgsfield (cierre A de s01 contra el salto de tono s01→s02)** `e2h-saqueo-voz-s01-s02` — ✅ hecho
   - Entregable: historia/public/videos/002-saqueo-patriota/voz/*.mp3, narracion_tiempos.json, voz_palabras.json y voz_higgsfield_v6_2026-12-03.md
   - Depende de: `serie-auditoria-sonido-ep1-ep2`

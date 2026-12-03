@@ -1,0 +1,97 @@
+{
+ "sil-ep2-v8-hoja.png": {
+  "hoja": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/hojas/sil-ep2-v8-hoja.png",
+  "piezas": 6,
+  "archivos": [
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/medallon-silueta-abogado-corona-erguido.png",
+    "tam": [
+     754,
+     754
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/medallon-silueta-abogado-corona-dictamina.png",
+    "tam": [
+     754,
+     754
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/medallon-silueta-olmedo-escribe.png",
+    "tam": [
+     754,
+     754
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/medallon-silueta-olmedo-denuncia.png",
+    "tam": [
+     759,
+     759
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/medallon-silueta-paredes-escribe.png",
+    "tam": [
+     759,
+     759
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/medallon-silueta-paredes-denuncia.png",
+    "tam": [
+     760,
+     760
+    ]
+   }
+  ]
+ },
+ "vox-ep2-v8-hoja.png": {
+  "hoja": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/hojas/vox-ep2-v8-hoja.png",
+  "piezas": 3,
+  "archivos": [
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/sombrero-papel-grande.png",
+    "tam": [
+     1104,
+     668
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/sombrero-papel-chico.png",
+    "tam": [
+     720,
+     490
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/sombreros-papel-apilados.png",
+    "tam": [
+     963,
+     650
+    ]
+   }
+  ]
+ },
+ "vox-ep2-v8-periodico-hoja.png": {
+  "hoja": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/hojas/vox-ep2-v8-periodico-hoja.png",
+  "piezas": 2,
+  "archivos": [
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/recorte-lincolns-sun-1823.png",
+    "tam": [
+     683,
+     1504
+    ]
+   },
+   {
+    "archivo": "videos/002-saqueo-patriota/imagenes/higgsfield/v8/recorte-periodico-1823-corto.png",
+    "tam": [
+     641,
+     972
+    ]
+   }
+  ]
+ }
+}
