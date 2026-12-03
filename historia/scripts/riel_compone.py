@@ -14,8 +14,14 @@ motor solo avisaba. Aquí están las reglas que `riel_motor` hace cumplir **al a
 4. **Presupuesto de atención.** `atencion` deja encendidas como mucho PRESUPUESTO piezas a la vez; el resto se atenúa (valor
    y saturación bajos, desenfoque leve). En una ventana, más de TEXTOS_VENTANA carteles a la vez apagan al más viejo.
 5. **Tres niveles tipográficos** y un acento de color por cuadro; contraste WCAG calculado por programa (`contraste`).
+
+Desde el 3 de diciembre de 2026 (§24, Ep. 1 A7, `auditoria_texto_sellos_2026-12-03.md`): el nivel 3 es de 26 px en Plex Mono
+SemiBold; las cifras de IM Fell se miden con Playfair 600 (van en cifras alineadas); cada dato entra según su clase
+(`clase_texto`, `ENTRADA`) y se lee desde que termina de entrar; un cartel lleva un énfasis de una palabra y su apagado no
+baja de 4,5:1 (`contraste_apagado`); la letra de un sello mide al menos 28 px en pantalla al caer (`sello_letra`).
 """
 import math
+import re
 from functools import lru_cache
 from pathlib import Path
 
@@ -24,7 +30,7 @@ from PIL import Image, ImageFont
 HIST = Path(__file__).resolve().parent.parent
 PUB = HIST / "public"
 FUENTES = PUB / "compartido" / "fuentes"
-ARCHIVO = {"maquina": "SpecialElite-Regular.ttf", "mono": "IBMPlexMono-Regular.ttf", "imprenta": "IMFeENsc28P.ttf", "imprentaItalica": "IMFeENit28P.ttf", "libro": "EBGaramond-VF.ttf",
+ARCHIVO = {"maquina": "SpecialElite-Regular.ttf", "mono": "IBMPlexMono-SemiBold.ttf", "imprenta": "IMFeENsc28P.ttf", "imprentaItalica": "IMFeENit28P.ttf", "libro": "EBGaramond-VF.ttf",
            "titulo": "PlayfairDisplay-VF.ttf", "afiche": "Oswald-VF.ttf", "caligrafia": "PinyonScript-Regular.ttf"}
 
 # ───────── los números del sistema (§22) ─────────
@@ -38,8 +44,12 @@ AIRE_CORCHO = 26                 # entre piezas con texto del corcho (px del mun
 AIRE_OBJETO = 10                 # un recorte junto a una caja
 AIRE_HITO = 14                   # una pieza junto a la etiqueta de un hito del riel
 Y_MIN_CORCHO = 190               # borde de arriba más alto que puede tener una pieza (debajo de la cinta y sus barras)
-TIPO_VENTANA = {1: 46, 2: 34, 3: 24}     # título · dato · fuente o nota
-TIPO_CORCHO = {1: 34, 2: 28, 3: 24}      # `tam` de fichas y tiras
+TIPO_VENTANA = {1: 46, 2: 34, 3: 26}     # título · dato · fuente o nota (el 3 era 24 hasta el A7: §24.2)
+TIPO_CORCHO = {1: 34, 2: 28, 3: 26}      # `tam` de fichas y tiras
+NIVEL3 = 26                      # nada con texto baja de aquí (px del mundo a escala 1, o de pantalla en una ventana); va en Plex Mono SemiBold
+LETRA_SELLO = 28                 # la letra de un sello, px de pantalla al caer (§24.1)
+FAMILIAS_POR_NIVEL = {1: "imprenta", 2: "maquina", 3: "mono"}
+FAMILIAS = False                 # la bandera (apagada); `riel_motor` la enciende con `--familias`    # §6.8 de la auditoría: solo con la bandera `--familias` (muestra, no episodio)
 ETIQUETA = 26                    # tamaño base de la etiqueta pegada a un objeto (nombre: × 1,3 = 34)
 PRESUPUESTO = 5                  # piezas encendidas a la vez en el corcho: 1 sujeto + 2 datos + 1 relación + 1 lugar
 TEXTOS_VENTANA = 4               # carteles encendidos a la vez en una ventana: 1 título + 2 datos + 1 fuente
@@ -52,11 +62,25 @@ PLACA = (20, 16, 12, 0.86)       # la cartela de un texto de ventana (Mesa: `res
 # ───────── medir texto ─────────
 @lru_cache(maxsize=None)
 def _fuente(nombre):
-    return ImageFont.truetype(str(FUENTES / ARCHIVO.get(nombre, ARCHIVO["libro"])), 100)
+    f = ImageFont.truetype(str(FUENTES / ARCHIVO.get(nombre, ARCHIVO["libro"])), 100)
+    if nombre == "cifras":
+        f.set_variation_by_axes([600])
+    return f
+
+
+ARCHIVO["cifras"] = "PlayfairDisplay-VF.ttf"           # las cifras de un texto en IM Fell (src/components/texto/Cifras.tsx)
+RACHA_CIFRAS = re.compile(r"\d(?:[\d.,]|\s(?=\d)|[-–](?=\d))*(?:\s?%)?")      # la misma de Cifras.tsx
 
 
 def ancho_texto(texto, fuente, size, espaciado=0.0):
-    """Ancho en px de una línea (`espaciado`: letter-spacing en em)."""
+    """Ancho en px de una línea (`espaciado`: letter-spacing en em). En IM Fell, las cifras van en Playfair 600 (§24.2)."""
+    if fuente in ("imprenta", "imprentaItalica") and RACHA_CIFRAS.search(texto):
+        w, i = 0.0, 0
+        for m in RACHA_CIFRAS.finditer(texto):
+            w += _fuente(fuente).getlength(texto[i:m.start()]) + _fuente("cifras").getlength(m.group()) * 1.0 + 1.0 * len(m.group())
+            i = m.end()
+        w += _fuente(fuente).getlength(texto[i:])
+        return w * size / 100 + espaciado * size * len(texto)
     return _fuente(fuente).getlength(texto) * size / 100 + espaciado * size * len(texto)
 
 
@@ -112,6 +136,20 @@ def nivel_ventana(size):
     return TIPO_VENTANA[1] if size >= 42 else TIPO_VENTANA[2] if size >= 28 else TIPO_VENTANA[3]
 
 
+def numero_nivel(size):
+    return 1 if size >= 42 else 2 if size >= 28 else 3
+
+
+def sub_de(tam, k):
+    """El `sub` de una tira (k = 0,62) o ficha (0,56): nunca baja del nivel 3 (Riel/Escena.tsx, `subDe`)."""
+    return max(NIVEL3, tam * k)
+
+
+def franja_sello(ancho):
+    """Alto de la franja que una ficha guarda abajo para su sello (Riel/Escena.tsx, `franjaSello`)."""
+    return ancho * 0.62 * 0.5 + ancho * 0.06
+
+
 def alto_ficha(p):
     tam, w = p.get("tam", 28), p["ancho"]
     disp = w - tam * (1.0 + (0.24 if p.get("filete") else 0))
@@ -124,7 +162,10 @@ def alto_ficha(p):
         if l:
             h += len(envuelve(l, "maquina", tam * 0.78, disp)) * tam * 0.78 * 1.2
     if p.get("sub"):
-        h += len(envuelve(p["sub"], "mono", tam * 0.56, disp)) * tam * 0.56 * 1.2 + tam * 0.16
+        ss = sub_de(tam, 0.56)
+        h += len(envuelve(p["sub"], "mono", ss, disp, 0.02)) * ss * 1.2 + tam * 0.16
+    if p.get("sello"):
+        h += franja_sello(w)
     return h
 
 
@@ -171,9 +212,9 @@ def caja_pieza(p, marco):
         tam = p.get("tam", 28)
         w = max(ancho_texto(l, "maquina", tam, 0.03) for l in _lineas(p.get("texto")))
         if p.get("sub"):
-            w = max(w, ancho_texto(p["sub"], "mono", tam * 0.62))
+            w = max(w, ancho_texto(p["sub"], "mono", sub_de(tam, 0.62), 0.02))
         w += tam * 1.2 + max(4, tam * 0.2)
-        h = len(_lineas(p.get("texto"))) * tam * 1.14 + tam * 0.58 + (tam * 0.62 * 1.2 + tam * 0.1 if p.get("sub") else 0)
+        h = len(_lineas(p.get("texto"))) * tam * 1.14 + tam * 0.58 + (sub_de(tam, 0.62) * 1.2 + tam * 0.1 if p.get("sub") else 0)
         return (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
     if t == "ventana":
         h = (a - 2 * marco["lado"]) * 9 / 16 + marco["lado"] + marco["pie"]
@@ -207,7 +248,7 @@ def cajas_hitos(linea, x_de_ano, ano_de, franja=None):
     out = {}
     for h in linea["hitos"]:
         x = x_de_ano(linea, ano_de(h["fecha"]))
-        w = max(ancho_texto(h.get("rotulo") or "", "maquina", 26), ancho_texto(h.get("fuente") or "", "mono", 20), 150) + 40
+        w = max(ancho_texto(h.get("rotulo") or "", "maquina", 26), ancho_texto(h.get("fuente") or "", "mono", NIVEL3, 0.02), 150) + 40
         y = franja["cerca"] if h.get("carril", "arriba") == "arriba" else franja["lejos"]
         out[h["id"]] = (x - w / 2, y - 58, x + w / 2, y + 58)
     return out
@@ -404,8 +445,8 @@ def caja_etiqueta(c, lado=None, carpeta=None):
     size = e.get("size", 24)
     estilo = e.get("estilo") or ("persona" if len(ls) > 1 else "nota")
     k1, lh1, f1 = (1.7, 1.0, "titulo") if estilo == "dato" else (1.3, 1.1, "imprenta") if estilo == "persona" else (1.1, 1.15, "imprenta")
-    s2 = max(15, size * 0.7)
-    w = max([ancho_texto(ls[0], f1, size * k1, 0.04 if f1 == "imprenta" else 0.01)] + [ancho_texto(l, "mono", s2, 0.14) for l in ls[1:]]) + 40
+    s2 = NIVEL3                                   # la segunda línea es nivel 3 (Mesa/Escena.tsx, `Etiqueta`): 26 px SemiBold, 0,06 em
+    w = max([ancho_texto(ls[0], f1, size * k1, 0.04 if f1 == "imprenta" else 0.01)] + [ancho_texto(l, "mono", s2, 0.06) for l in ls[1:]]) + 40
     h = size * k1 * lh1 + sum(s2 * 1.35 for _ in ls[1:]) + (4 if len(ls) > 1 else 0) + 21
     b = caja_capa_img(c, carpeta)
     m = e.get("margen", 14)
@@ -453,6 +494,118 @@ def color_de(c):
     return COLOR.get(c, c) if isinstance(c, str) else c
 
 
+# ───────── cada dato entra a su manera (§24.4) ─────────
+ENTRADA = {"fecha": 0.2, "cifra": 0.3, "concepto": 0.62, "fuente": 0.2}      # s; la cita depende de sus renglones (Mesa/Escena.tsx, ENTRADA)
+_FECHA = re.compile(r"^(1[4-9]\d\d)(\s*[-–]\s*\d{2,4})?(?!\s*\d)(?!\s*%)")
+_FUENTE = re.compile(r"^(Q, PP?\.|QUIROZ\b|SEGÚN\b)")
+
+
+def clase_texto(c):
+    """La clase de dato de una capa `texto` (fecha, cita, concepto, fuente o cifra), por la forma del texto; None: texto común.
+    El nombre de una persona no tiene entrada propia aquí: a máquina va solo en las actas (decidido por Gerson, A7)."""
+    t = " ".join(_lineas(c.get("texto"))).strip()
+    if _FECHA.match(t):
+        return "fecha"
+    if t.startswith("«"):
+        return "cita"
+    if " = " in t:
+        return "concepto"
+    if _FUENTE.match(t) or (c.get("fuente") == "mono" and c.get("size", 40) <= TIPO_VENTANA[3]):
+        return "fuente"
+    if any(ch.isdigit() for ch in t):
+        return "cifra"
+    return None
+
+
+def entrada_dura(c):
+    """Cuánto tarda en terminar de entrar una capa de texto: el tiempo de lectura se cuenta desde ahí (§24.4)."""
+    k = c.get("clase")
+    if not k or c.get("entra", "aparece") != "aparece":
+        return 0.0 if c.get("entra") == "corte" else c.get("dura", 0.6)
+    if k == "cita":
+        return 0.55 + 0.25 * (len(_lineas(c.get("texto"))) - 1)
+    return ENTRADA[k]
+
+
+# ───────── el apagado que no apaga la lectura (§24.5) ─────────
+def filtro_apagado(rgb, nivel):
+    """El color de un texto apagado a `nivel` (Mesa/Escena.tsx: grayscale(0,8·k) brightness(1 − 0,15·k), k = (1 − nivel)/0,7)."""
+    k = min(1.0, max(0.0, (1 - nivel) / 0.7))
+    r, g, b = rgb
+    gr = 0.2126 * r + 0.7152 * g + 0.0722 * b                       # la matriz de grayscale() de CSS (luma lineal de Rec. 709 sobre los canales)
+    g8 = 0.8 * k
+    m = [[0.2126 + 0.7874 * (1 - g8), 0.7152 - 0.7152 * (1 - g8), 0.0722 - 0.0722 * (1 - g8)],
+         [0.2126 - 0.2126 * (1 - g8), 0.7152 + 0.2848 * (1 - g8), 0.0722 - 0.0722 * (1 - g8)],
+         [0.2126 - 0.2126 * (1 - g8), 0.7152 - 0.7152 * (1 - g8), 0.0722 + 0.9278 * (1 - g8)]]
+    del gr
+    out = [sum(m[i][j] * (r, g, b)[j] for j in range(3)) for i in range(3)]
+    br = 1 - 0.15 * k
+    return tuple(min(255, max(0, v * br)) for v in out)
+
+
+def contraste_apagado(color, nivel, placa=PLACA, fondo=(255, 255, 255)):
+    """Contraste de un texto apagado (con su cartela también apagada) en el peor caso (cartela sobre blanco)."""
+    col = _rgb(color_de(color)) if isinstance(color, str) else color
+    pl = sobre(placa, fondo)
+    return contraste(filtro_apagado(col, nivel), filtro_apagado(pl, nivel))
+
+
+# ───────── la letra de un sello en pantalla (§24.1) ─────────
+def _en_dos(texto):
+    p = texto.split(" ")
+    if len(p) <= 2:
+        return [texto]
+    c = -(-len(p) // 2)
+    return [" ".join(p[:c]), " ".join(p[c:])]
+
+
+def renglones_sello(texto):
+    """Los renglones de un sello (Acta.tsx, `renglones`)."""
+    if " · " in texto:
+        i = texto.index(" · ")
+        antes = texto[:i]
+        return (_en_dos(antes) if len(antes) > 13 else [antes]) + [texto[i + 3:]]
+    return _en_dos(texto)
+
+
+ESPACIADO_SELLO = {"estado": 2, "impune": 2, "represalia": 2, "hueco": 4}
+UTIL_SELLO = {"estado": 316, "impune": 316, "hueco": 316, "represalia": 270}
+
+
+def sello_letra(texto, clase):
+    """Tamaño de letra de un sello en unidades del dibujo de 380 px de ancho (Acta.tsx, `letraSello`)."""
+    if clase == "sigue":
+        return min(44, 330 / (len(texto) * 0.5))
+    ls = renglones_sello(texto)
+    n = len(ls)
+    base = 42 if n > 2 else (46 if clase == "hueco" else 50) if n > 1 else 70
+    largo = max(len(l) for l in ls)
+    return min(base, (UTIL_SELLO[clase] - ESPACIADO_SELLO[clase] * largo) / (largo * 0.56))
+
+
+HUECOS = ("SIN PENA REGISTRADA", "EL LIBRO NO LO DICE", "MURIÓ ANTES DEL JUICIO", "NO CONSTA")
+CLASES_SELLO = ("estado", "represalia", "hueco", "impune", "sigue")
+
+
+def clase_sello(texto, bando=None, clase=None):
+    """La clase de un sello (§24.1) si la escena no la declara: un hueco del registro por su palabra, IMPUNE, CONTINÚA; lo que
+    le pasa a quien denunció es una represalia; lo demás, una decisión del Estado."""
+    if clase is not None:
+        if clase not in CLASES_SELLO:
+            raise ValueError(f"clase de sello desconocida: {clase}")
+        return clase
+    t = texto.strip().upper()
+    if t == "IMPUNE":
+        return "impune"
+    if t.startswith("CONTINÚA"):
+        return "sigue"
+    if any(t.startswith(h) for h in HUECOS):
+        return "hueco"
+    if bando in ("denuncio",):
+        return "represalia"
+    return "estado"
+
+
 def _fondo_bajo(capas, caja, carpeta):
     """Luminancias extremas (p10, p90) del fondo de la ventana debajo de `caja`, o None si no se puede medir."""
     for c in capas:
@@ -486,13 +639,21 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
     vive = lambda c: (max(a, c.get("en", 0)), min(b, c.get("sale", 9e9)))     # noqa: E731
     juntos = lambda u, v: min(u[1], v[1]) - max(u[0], v[0]) >= 0.4              # noqa: E731
     cuenta = [c for c in capas if not (paneo and not c.get("fija"))]
-    # 1 · tres niveles
+    # 1 · tres niveles; la clase de dato (cómo entra, §24.4); con la bandera de familias, la familia por nivel (muestra)
     for c in cuenta:
         if c.get("tipo") == "texto" and not c.get("clave") and len("".join(_lineas(c.get("texto")))) > 1:
             nv = nivel_ventana(c.get("size", 40))
             if nv != c.get("size"):
                 c["size"] = nv
                 n["tamanos"] += 1
+            if "clase" not in c and c.get("entra", "aparece") == "aparece":
+                k = clase_texto(c)
+                if k:
+                    c["clase"] = k
+            elif c.get("clase") is None:
+                c.pop("clase", None)
+            if FAMILIAS and c.get("fuente") in ("imprenta", "maquina", "mono"):
+                c["fuente"] = FAMILIAS_POR_NIVEL[numero_nivel(c["size"])]
         if c.get("etiqueta") and c["etiqueta"].get("size") != ETIQUETA:
             c["etiqueta"]["size"] = ETIQUETA
             n["tamanos"] += 1
@@ -650,6 +811,12 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
         minimo = CONTRASTE["grande"] if c.get("size", 40) >= TIPO_VENTANA[1] else CONTRASTE["chico"]
         if k < minimo:
             err.append(f"{quien}: «{nom[:40]}» ({col}) tiene {k:.2f}:1 sobre su cartela; mínimo {minimo}:1")
+        # apagado, se sigue leyendo (§24.5): el énfasis vuelve a papel; lo demás, con la curva suave
+        nv = min((ap["nivel"] for ap in c.get("apaga", [])), default=1.0)
+        if nv < 1:
+            ka = contraste_apagado("papel" if c.get("enfasis") else col, nv)
+            if ka < minimo:
+                err.append(f"{quien}: «{nom[:40]}» apagado a {nv} queda en {ka:.2f}:1 sobre su cartela; mínimo {minimo}:1")
     return err, arr, n
 
 

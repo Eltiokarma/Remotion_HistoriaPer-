@@ -95,6 +95,17 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
     fuente: z.enum(['libro', 'maquina', 'titulo', 'mono', 'caligrafia', 'imprenta', 'imprentaItalica', 'afiche']).default('libro'),
     alinea: z.enum(['izquierda', 'centro', 'derecha']).default('centro'),
     negrita: z.boolean().default(false),
+    /**
+     * Qué dato es el texto (DIRECCION_EXPEDIENTE §24.4), y por eso cómo entra: `fecha` se desliza 24 px desde el lado por
+     * donde vino el tiempo (`desde`) en 0,2 s; `cifra` entra entera y se asienta 2 px (nunca cuenta desde cero); `cita`:
+     * las comillas primero y después los renglones, de a uno; `concepto`: el término y, 0,3 s después, la definición desde la
+     * derecha; `fuente`: aparece en 0,2 s, sin moverse. Sin `clase`, entra como dice `entra`. La infiere `riel_motor.capa_txt`.
+     */
+    clase: z.enum(['fecha', 'cifra', 'cita', 'concepto', 'fuente']).optional(),
+    /** Fecha: de qué lado llega (por dónde vino el tiempo en el riel). */
+    desde: z.enum(['izq', 'der']).optional(),
+    /** Una palabra o cifra del texto que lleva el color (`color`); el resto va en papel (§24.5: un énfasis por cartel). */
+    enfasis: z.string().optional(),
     /** Texto sobre una ilustración: placa oscura detrás para llegar a 4,5:1 (diseño y animación, «Acceso»). */
     respaldo: z.boolean().default(false),
     /** Opacidad de la cartela (por defecto 0,78). El sistema de composición del expediente la sube a 0,86 para garantizar el contraste (§22.5). */

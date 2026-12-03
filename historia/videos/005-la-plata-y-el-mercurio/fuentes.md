@@ -838,3 +838,21 @@ Registro completo: `recursos_v8.md`. Todo generado con `gpt_image_2_6` vía Higg
 | `H8/{orden-real-sello, carta-lacrada, carta-lista-abierta, copia-con-nota}.png` | ESC 6 | `f3385965-a132-4b48-a5df-3056186ea57a` | Texto a imagen con nuestra hoja de recortes como estilo | Sin texto legible; sin cotejo de detalle |
 | `H8/medallon-silueta-{beranger, alasta-preso, alasta-libre}.png` | ESC 6 | `0c797a2b-235d-4ab8-b19c-025fe8a72f56` | Texto a imagen con nuestra hoja de medallones | Siluetas sin rostro; sin retrato de época |
 | `H8/{arca-caja-real, pila-pesos-plata, saco-maiz-papas, fardo-tela-obraje, botija-vino, alforjas-arriero}.png` | ESC 9 | `8c1c151c-3c96-40e3-b57f-153aef27ea3f` | Ídem | Objetos genéricos; sin cotejo de detalle |
+
+## Música v2 (3 de diciembre de 2026)
+
+Pistas de **Suno** generadas por Gerson el 3 de diciembre de 2026, instrumentales, con los prompts de `musica/prompts-suno-ep1-a-ep4.md` y de la auditoría (§7.3). Los WAV y sus stems están fuera de git, en `historia/musica/suno/`; en el repositorio solo quedan los recortes por escena (`public/videos/005-la-plata-y-el-mercurio/musica/sNN-m2*.mp3`, 128 kb/s). El identificador es el que Suno escribe en el comentario de cada WAV, y la hora es la de creación que trae el archivo (UTC).
+
+| Pista | Identificador de Suno | Creada | Dónde suena |
+|---|---|---|---|
+| `ep1-tension_v2` | `a56b6222-1b30-4ea6-a1f4-f5a9626413f6` | 14:40:43 | s00, s01, s03, s05, s06 y s08 |
+| `ep1-golpe_v1` | `180d384c-f086-4d5e-b14d-699873e77ed8` | 14:45:26 | s02 y s06 |
+| `ep1-rebelion_v1` | `1e33d8f9-cf3f-4bd2-892a-b7172dd599e9` | 14:47:59 | s07 |
+| `ep1-cierre_v1` | `d9f53726-59e3-4530-a234-1acd94c00765` | 14:52:31 | s08 y s10 |
+| `ep1-recorrido_v1` | `e96996d6-00e4-4e84-bba7-d6095820516d` | 14:57:22 | s03 y s05 |
+| `ep1-respiro_v1` | `fcebd4a5-8829-4a25-bf77-d546784173dd` | 16:48:47 | s04, s06, s08 y s09 |
+| `serie-mascotas_v1` | `9092b367-e33b-4bdf-aeed-5800d346ff55` | 17:02:15 | s01 y s10 |
+
+No se usaron `ep2-recorrido_v1` (es del Ep. 2) ni las candidatas `-c1` de ElevenLabs Music. El tema del canal todavía no existe: suena el provisional del Prólogo (`public/videos/001-el-hombre/musica/s07-tema.mp3`, registrado en el `fuentes.md` de ese video). Qué fragmento de cada pista va en cada escena: [`musica_v2_2026-12-03.md`](musica_v2_2026-12-03.md).
+
+**Licencia:** Suno permite el uso comercial solo de lo generado con un plan de pago. **[VERIFICAR]** con qué plan se generaron estas pistas antes de publicar.

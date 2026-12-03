@@ -5,6 +5,7 @@ import { BANDOS } from './Bandos';
 import { vistaDe, type Camara } from './Camara3D';
 import { TINTA } from './Corcho';
 import { sombraCaja } from './sombras';
+import { ConCifras } from '../texto/Cifras';
 
 /**
  * La línea de tiempo del expediente (DIRECCION_EXPEDIENTE §17.2): la columna del video. Fuente única de fechas:
@@ -130,6 +131,18 @@ export const hitosPorVerificar = (linea: Linea): Hito[] => linea.hitos.filter((h
 
 const PAPEL = '#ebe2cf';
 const OCRE_OSCURO = '#6b5332';
+/** Letra chica sobre papel (título de tramo, fuente del hito): §24.2, de `#6b5332` (6,0:1; cuadro 2,3–3,8) a `#4f3c22` (8,2:1 sobre la cinta). */
+const LETRA_CHICA = '#4f3c22';
+/** Tinta de la memoria del riel (§24.6): las fechas ya nombradas, sin color vivo. */
+const TINTA_MEMORIA = '#3a2c1e';
+
+/**
+ * El riel con memoria (DIRECCION_EXPEDIENTE §24.6): fechas que la voz ya nombró (marcas) y la distancia entre dos de ellas
+ * (cuentas, «23 AÑOS»). `k` (0–1): cuánto están (entran y salen con fundido). Las arma el constructor desde `linea.json`.
+ */
+export type MemoriaRiel = { marcas: { ano: number; texto: string; k: number }[]; cuentas: { de: number; a: number; texto: string; k: number }[] };
+/** Opacidad de la memoria: 25 % menos que el cursor (§20: 20–30 %), sin el latón; la letra sigue sobre 4,5:1. */
+export const OPACIDAD_MEMORIA = 0.75;
 /** Alto de la cinta, px del mundo. */
 export const ALTO_RIEL = 104;
 /** A qué distancia del eje cuelga la etiqueta de un hito (centro de la etiqueta). */
@@ -164,7 +177,9 @@ export const RielMundo: React.FC<{
   lado?: 'ambos' | 'abajo';
   /** Riel arriba: a qué distancia del eje cuelgan las etiquetas (por defecto `FRANJA`; con tres filas de barras hace falta más). */
   franja?: { cerca: number; lejos: number };
-}> = ({ linea, camara, t, y = 0, estados, cursor = null, tendida = 1, lado = 'ambos', franja = FRANJA }) => {
+  /** Las fechas ya nombradas y las cuentas entre ellas (§24.6). */
+  memoria?: MemoriaRiel;
+}> = ({ linea, camara, t, y = 0, estados, cursor = null, tendida = 1, lado = 'ambos', franja = FRANJA, memoria }) => {
   const soloAbajo = lado === 'abajo';
   const conBarra = linea.hitos.filter((h) => h.hasta !== null);
   const filaDe = (id: string) => conBarra.find((h) => h.id === id)?.fila ?? Math.max(0, conBarra.findIndex((h) => h.id === id));
@@ -193,7 +208,7 @@ export const RielMundo: React.FC<{
       marcas.push(<line key={`m${a}`} x1={x} x2={x} y1={ALTO_RIEL / 2 - largo} y2={ALTO_RIEL / 2} stroke={TINTA} strokeWidth={decada ? 3 : 1.6} opacity={decada ? 0.85 : 0.55} />);
       if (a % cadaNumero === 0 && a !== s.hasta) {
         numeros.push(<div key={`n${a}`} style={{ position: 'absolute', left: x + 7, top: y - ALTO_RIEL / 2 + 4, fontFamily: fuente.imprenta, fontSize: 46, lineHeight: 1,
-          color: TINTA, letterSpacing: '0.04em', whiteSpace: 'nowrap' }}>{a}</div>);
+          color: TINTA, letterSpacing: '0.04em', whiteSpace: 'nowrap' }}><ConCifras texto={String(a)} /></div>);
       }
     }
   }
@@ -222,9 +237,10 @@ export const RielMundo: React.FC<{
       {/* el título de cada tramo, a máquina, en el borde de abajo de la cinta */}
       {titulos.map((s) => (
         <div key={`t${s.x0}`} style={{ position: 'absolute', left: Math.max(s.x0 + 22, Math.min(bordeIzq + 30, s.x0 + (s.hasta - s.desde) * s.ppa - 520)), top: y + ALTO_RIEL / 2 - 32,
-          fontFamily: fuente.maquina, fontSize: 24, lineHeight: 1, color: OCRE_OSCURO, letterSpacing: '0.1em', whiteSpace: 'nowrap' }}>{s.tramo!.titulo.toUpperCase()}</div>
+          fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1, color: LETRA_CHICA, letterSpacing: '0.08em', whiteSpace: 'nowrap' }}>{s.tramo!.titulo.toUpperCase()}</div>
       ))}
 
+      {memoria ? <MemoriaMundo linea={linea} memoria={memoria} y={y} izq={izq} der={der} camara={camara} cursor={cursor} /> : null}
       {/* el corredor de latón: marca el año donde está la atención (debajo de barras y etiquetas: no tapa ningún rótulo) */}
       {cursor !== null ? (() => {
         const x = xDeAno(linea, cursor);
@@ -291,10 +307,10 @@ export const RielMundo: React.FC<{
             <div style={{ position: 'absolute', left: x, top: yEt, transform: `translate(-50%, -50%) scale(${mix(1.25, 1, k)}) rotate(${s * 0.8}deg)` }}>
               <div style={{ background: '#f1eadb', boxShadow: sombraCaja(3), borderLeft: `7px solid ${color}`, padding: '6px 14px 5px 12px', whiteSpace: 'nowrap', textAlign: 'left' }}>
                 <div style={{ fontFamily: fuente.imprenta, fontSize: 36, lineHeight: 1.05, color: TINTA, letterSpacing: '0.05em' }}>
-                  {fechaEscrita(h)}{dudoso ? <span style={{ fontFamily: fuente.maquina, fontSize: 19, color: OCRE_OSCURO }}> [VERIFICAR]</span> : null}
+                  <ConCifras texto={fechaEscrita(h)} />{dudoso ? <span style={{ fontFamily: fuente.maquina, fontSize: 26, color: LETRA_CHICA }}> [VERIFICAR]</span> : null}
                 </div>
                 {h.rotulo ? <div style={{ fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1.15, color: TINTA, marginTop: 2 }}>{h.rotulo}</div> : null}
-                <div style={{ fontFamily: fuente.mono, fontSize: 20, lineHeight: 1.1, color: OCRE_OSCURO, marginTop: 2 }}>{h.fuente}</div>
+                <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: 26, lineHeight: 1.1, color: LETRA_CHICA, letterSpacing: '0.02em', marginTop: 2 }}>{h.fuente}</div>
               </div>
             </div>
           </div>
@@ -303,6 +319,77 @@ export const RielMundo: React.FC<{
 
     </>
   );
+};
+
+/** Ancho de un texto en Plex Mono (0,6 em por letra; con el espaciado de 0,02 em). */
+const anchoMono = (texto: string, tam: number) => texto.length * tam * 0.62;
+
+/** Una pestaña de la memoria: papel, filete de tinta y la fecha en Plex Mono SemiBold. `flecha`: está fuera de cuadro, hacia ese lado. */
+const PestanaMemoria: React.FC<{ texto: string; tam: number; flecha?: -1 | 1; fuerte?: boolean }> = ({ texto, tam, flecha, fuerte = false }) => (
+  <span style={{ display: 'inline-flex', alignItems: 'center', gap: tam * 0.25, background: PAPEL, color: TINTA_MEMORIA, fontFamily: fuente.mono, fontWeight: 600, fontSize: tam, lineHeight: 1,
+    letterSpacing: '0.02em', padding: `${tam * 0.14}px ${tam * 0.3}px ${tam * 0.1}px`, borderRadius: 4, boxShadow: `inset 0 0 0 ${fuerte ? 2 : 1.5}px ${TINTA_MEMORIA}`, whiteSpace: 'nowrap' }}>
+    {flecha === -1 ? <svg width={tam * 0.5} height={tam * 0.7} viewBox="0 0 10 14"><path d="M9 1 L2 7 L9 13" fill="none" stroke={TINTA_MEMORIA} strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" /></svg> : null}
+    {texto}
+    {flecha === 1 ? <svg width={tam * 0.5} height={tam * 0.7} viewBox="0 0 10 14"><path d="M1 1 L8 7 L1 13" fill="none" stroke={TINTA_MEMORIA} strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" /></svg> : null}
+  </span>
+);
+
+/**
+ * La memoria en la cinta del corcho (§24.6). Cada fecha ya nombrada deja un marco de tinta punteado en su año, como el
+ * cursor pero sin latón y al 75 %, con su año arriba, en la fila de la etiqueta del cursor (así no choca con el título del
+ * tramo, que va en el borde de abajo de la cinta, ni con las etiquetas de los hitos, que cuelgan debajo). Si el año queda
+ * fuera de cuadro, la pestaña se clava al borde con una flecha hacia donde está. Cerca del cursor, la marca no se dibuja.
+ * Una cuenta es una llave sobre la cinta entre sus dos años, con la distancia en el medio.
+ */
+const MemoriaMundo: React.FC<{ linea: Linea; memoria: MemoriaRiel; y: number; izq: number; der: number; camara: Camara; cursor: number | null }> = ({ linea, memoria, y, camara, cursor }) => {
+  const L = camara.x - 960 / camara.escala, R = camara.x + 960 / camara.escala;
+  const borde = 130 / camara.escala;
+  const xc = cursor === null ? null : xDeAno(linea, cursor);
+  const TAM = 28;
+  const filaTop = y - ALTO_RIEL / 2 - 49;           // la fila de la etiqueta del cursor
+  const cursorTapa = (x: number, w: number) => xc !== null && Math.abs(x - xc) < w / 2 + 70;
+  const out: React.ReactNode[] = [];
+  for (const m of memoria.marcas) {
+    if (m.k <= 0) continue;
+    const x = xDeAno(linea, m.ano);
+    if (xc !== null && Math.abs(x - xc) < 150) continue;
+    const fuera: -1 | 1 | undefined = x < L + borde ? -1 : x > R - borde ? 1 : undefined;
+    const w = anchoMono(m.texto, TAM) + TAM * (fuera ? 1.4 : 0.6);
+    const xe = fuera === -1 ? L + borde * 0.55 + w / 2 : fuera === 1 ? R - borde * 0.55 - w / 2 : x;
+    if (fuera && cursorTapa(xe, w)) continue;
+    out.push(
+      <div key={`mm${m.ano}`} style={{ opacity: OPACIDAD_MEMORIA * m.k }}>
+        {fuera ? null : <div style={{ position: 'absolute', left: x - 56, top: y - ALTO_RIEL / 2 - 7, width: 112, height: ALTO_RIEL + 14, borderRadius: 6, border: `4px dashed ${TINTA_MEMORIA}` }} />}
+        <div style={{ position: 'absolute', left: xe - w / 2, top: filaTop, width: w, textAlign: 'center' }}><PestanaMemoria texto={m.texto} tam={TAM} flecha={fuera} /></div>
+      </div>,
+    );
+  }
+  for (const c of memoria.cuentas) {
+    if (c.k <= 0) continue;
+    const xd = xDeAno(linea, Math.min(c.de, c.a)), xa = xDeAno(linea, Math.max(c.de, c.a));
+    if (xa < L + 40 || xd > R - 40) continue;
+    const x0 = Math.max(xd, L + 40), x1 = Math.min(xa, R - 40);
+    const yb = y - ALTO_RIEL / 2 - 12;
+    const w = anchoMono(c.texto, TAM) + TAM * 0.8;
+    // la cifra va en el medio de la llave; si ahí está la etiqueta del cursor, se corre hacia el otro lado
+    let xm = (x0 + x1) / 2;
+    if (cursorTapa(xm, w) && xc !== null) xm = xc + Math.sign(xm - xc || 1) * (w / 2 + 76);
+    const pico = (x: number, real: boolean, lado: -1 | 1) => (real
+      ? <line x1={x} x2={x} y1={yb} y2={yb + 12} stroke={TINTA_MEMORIA} strokeWidth={3} />
+      : <path d={`M${x + lado * -10} ${yb - 8} L${x} ${yb} L${x + lado * -10} ${yb + 8}`} fill="none" stroke={TINTA_MEMORIA} strokeWidth={3} strokeLinecap="round" />);
+    out.push(
+      <div key={`mc${c.de}-${c.a}`} style={{ opacity: OPACIDAD_MEMORIA * c.k }}>
+        <svg width={1} height={1} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
+          <line x1={x0} x2={x1} y1={yb} y2={yb} stroke={TINTA_MEMORIA} strokeWidth={3} />
+          {pico(x0, x0 === xd, -1)}
+          {pico(x1, x1 === xa, 1)}
+          <line x1={xm} x2={clamp(xm, x0, x1)} y1={filaTop + TAM * 1.3} y2={yb} stroke={TINTA_MEMORIA} strokeWidth={2} strokeDasharray="4 4" />
+        </svg>
+        <div style={{ position: 'absolute', left: xm - w / 2, top: filaTop, width: w, textAlign: 'center' }}><PestanaMemoria texto={c.texto} tam={TAM} fuerte /></div>
+      </div>,
+    );
+  }
+  return <>{out}</>;
 };
 
 /** Dónde cuelga la etiqueta de un hito (centro), para clavar sus piezas cerca sin pisarla. */
@@ -319,7 +406,8 @@ export const lugarDeHito = (linea: Linea, h: Hito, y = 0): { x: number; y: numbe
  * no desaparece nunca más de un plano (§17.2).
  */
 export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rotulo?: string; ancho?: number; alto?: number;
-  /** En el borde de arriba del cuadro (riel arriba, Gerson 2026-12-01). */ arriba?: boolean }> = ({ linea, cursor, k, rotulo, ancho = 1920, alto = 1080, arriba = false }) => {
+  /** En el borde de arriba del cuadro (riel arriba, Gerson 2026-12-01). */ arriba?: boolean;
+  /** Las fechas ya nombradas y sus cuentas (§24.6). */ memoria?: MemoriaRiel }> = ({ linea, cursor, k, rotulo, ancho = 1920, alto = 1080, arriba = false, memoria }) => {
   if (k <= 0) return null;
   const M = 150, H = 44;
   const total = anchoDe(linea);
@@ -330,6 +418,25 @@ export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rot
   const xc = px(cursor);
   const texto = rotulo ?? String(Math.round(cursor));
   const anchoRotulo = texto.length * 16.4 + 28;
+  // la memoria (§24.6): cuñas huecas en los años ya nombrados y su pestaña en la fila del cursor, si no lo pisa; la cuenta,
+  // una llave justo encima de la tira, con la distancia en la fila de arriba (corrida si ahí está el cursor)
+  const TAM = 26;
+  const ocupado: [number, number][] = [[xc - anchoRotulo / 2 - 10, xc + anchoRotulo / 2 + 10]];
+  const libre = (a: number, b: number) => ocupado.every(([c, d]) => b < c || a > d);
+  const cuentas = (memoria?.cuentas ?? []).filter((c) => c.k > 0).map((c) => {
+    const x0 = px(Math.min(c.de, c.a)), x1 = px(Math.max(c.de, c.a));
+    const w = anchoMono(c.texto, TAM) + TAM * 0.8;
+    let xm = clamp((x0 + x1) / 2, M + w / 2, ancho - M - w / 2);
+    if (!libre(xm - w / 2, xm + w / 2)) xm = xc + Math.sign(xm - xc || 1) * (anchoRotulo / 2 + w / 2 + 16);
+    ocupado.push([xm - w / 2 - 8, xm + w / 2 + 8]);
+    return { ...c, x0, x1, xm, w };
+  });
+  const marcas = (memoria?.marcas ?? []).filter((m) => m.k > 0 && Math.abs(px(m.ano) - xc) > 14).map((m) => {
+    const x = px(m.ano), w = anchoMono(m.texto, TAM) + TAM * 0.6;
+    const ve = libre(x - w / 2, x + w / 2);
+    if (ve) ocupado.push([x - w / 2 - 6, x + w / 2 + 6]);
+    return { ...m, x, w, ve };
+  });
   return (
     <div style={{ position: 'absolute', left: 0, top: arriba ? 10 - (1 - k) * 110 : alto - 88 + (1 - k) * 100, width: ancho, height: 88, opacity: clamp(k * 1.5) }}>
       <div style={{ position: 'absolute', left: M - 26, top: 34, width: ancho - 2 * M + 52, height: H, background: 'rgba(235,226,207,.94)', boxShadow: '0 2px 6px rgba(0,0,0,.5)' }} />
@@ -337,12 +444,25 @@ export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rot
         <line x1={M} x2={ancho - M} y1={34 + H - 9} y2={34 + H - 9} stroke={TINTA} strokeWidth={2} opacity={0.75} />
         {años.map((a) => <line key={a} x1={px(a)} x2={px(a)} y1={34 + H - 24} y2={34 + H - 9} stroke={TINTA} strokeWidth={2} opacity={0.75} />)}
         {segs.slice(1).map((s) => <line key={s.x0} x1={px(s.desde)} x2={px(s.desde)} y1={36} y2={34 + H - 2} stroke={OCRE_OSCURO} strokeWidth={1.5} strokeDasharray="3 3" />)}
+        {marcas.map((m) => <path key={`mw${m.ano}`} d={`M${m.x} ${34 + H - 7} L${m.x - 12} ${31} L${m.x + 12} ${31} Z`} fill={PAPEL} stroke={TINTA_MEMORIA} strokeWidth={2.4} strokeLinejoin="round" opacity={OPACIDAD_MEMORIA * m.k} />)}
+        {cuentas.map((c) => (
+          <g key={`cu${c.de}-${c.a}`} opacity={OPACIDAD_MEMORIA * c.k} stroke={TINTA_MEMORIA} strokeWidth={2.6} fill="none">
+            <path d={`M${c.x0} ${36} L${c.x0} ${29} L${c.x1} ${29} L${c.x1} ${36}`} strokeLinejoin="round" />
+            {c.xm < c.x0 || c.xm > c.x1 ? <line x1={c.xm} x2={clamp(c.xm, c.x0, c.x1)} y1={30} y2={29} strokeDasharray="3 3" /> : null}
+          </g>
+        ))}
         {/* el cursor: una cuña de latón sobre la tira */}
         <path d={`M${xc} ${34 + H - 7} L${xc - 13} ${30} L${xc + 13} ${30} Z`} fill="#a8862f" stroke="#4a3413" strokeWidth={2} strokeLinejoin="round" />
       </svg>
       {años.map((a) => (Math.abs(px(a) - xc) < anchoRotulo / 2 + 40 ? null : (
         <div key={a} style={{ position: 'absolute', left: px(a) + 5, top: 38, fontFamily: fuente.mono, fontSize: 21, lineHeight: 1, color: TINTA, opacity: 0.8 }}>{a}</div>
       )))}
+      {marcas.filter((m) => m.ve).map((m) => (
+        <div key={`mt${m.ano}`} style={{ position: 'absolute', left: m.x - m.w / 2, top: -2, width: m.w, textAlign: 'center', opacity: OPACIDAD_MEMORIA * m.k }}><PestanaMemoria texto={m.texto} tam={TAM} /></div>
+      ))}
+      {cuentas.map((c) => (
+        <div key={`ct${c.de}-${c.a}`} style={{ position: 'absolute', left: c.xm - c.w / 2, top: -2, width: c.w, textAlign: 'center', opacity: OPACIDAD_MEMORIA * c.k }}><PestanaMemoria texto={c.texto} tam={TAM} fuerte /></div>
+      ))}
       <div style={{ position: 'absolute', left: clamp(xc - anchoRotulo / 2, M - 20, ancho - M + 20 - anchoRotulo), top: 0, width: anchoRotulo, textAlign: 'center', background: '#a8862f', color: '#231a12',
         fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1, padding: '5px 0 4px', boxShadow: 'inset 0 0 0 1.5px #4a3413, 0 2px 4px rgba(0,0,0,.45)', whiteSpace: 'nowrap' }}>{texto}</div>
     </div>

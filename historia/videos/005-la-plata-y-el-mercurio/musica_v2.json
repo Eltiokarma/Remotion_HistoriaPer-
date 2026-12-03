@@ -3,28 +3,28 @@
   "piezas": [
    {
     "archivo": "s00-m2.mp3",
-    "desde_s": 17.2333,
-    "dura_s": 54.28,
-    "mb": 0.87
+    "desde_s": 15.5333,
+    "dura_s": 58.31,
+    "mb": 0.93
    }
   ],
   "capas": [
    {
     "pista": "ep1-tension_v2 [Keyboard]",
-    "pista_desde": 19.0,
-    "pista_hasta": 75.08,
+    "pista_desde": 20.8,
+    "pista_hasta": 79.22,
     "escena_desde": 15.38,
-    "escena_hasta": 71.46,
+    "escena_hasta": 73.8,
     "estados": [
      "presente"
     ],
-    "motivo": "el pedal de mi entra solo con la pregunta central y se apaga en 2 s antes del corte",
-    "lufs_fragmento": -16.5
+    "motivo": "el pedal de mi entra solo con la pregunta central; en la cola se apaga despacio y termina antes del corte",
+    "lufs_fragmento": -16.4
    },
    {
     "pista": "ep1-tension_v2 [Bass+Guitar+Strings+Synth+Woodwinds]",
-    "pista_desde": 23.55,
-    "pista_hasta": 73.78,
+    "pista_desde": 25.35,
+    "pista_hasta": 75.58,
     "escena_desde": 19.93,
     "escena_hasta": 70.16,
     "estados": [
@@ -136,8 +136,8 @@
    {
     "archivo": "s03-m2b.mp3",
     "desde_s": 41.1333,
-    "dura_s": 44.14,
-    "mb": 0.71
+    "dura_s": 45.04,
+    "mb": 0.72
    }
   ],
   "capas": [
@@ -180,9 +180,9 @@
    {
     "pista": "ep1-recorrido_v1",
     "pista_desde": 24.0,
-    "pista_hasta": 46.97,
+    "pista_hasta": 47.87,
     "escena_desde": 62.26,
-    "escena_hasta": 85.23,
+    "escena_hasta": 86.13,
     "estados": [
      "bajo",
      "presente",
@@ -208,8 +208,8 @@
    {
     "archivo": "s04-m2b.mp3",
     "desde_s": 55.2667,
-    "dura_s": 37.91,
-    "mb": 0.61
+    "dura_s": 38.74,
+    "mb": 0.62
    }
   ],
   "capas": [
@@ -227,16 +227,16 @@
    },
    {
     "pista": "ep1-respiro_v1",
-    "pista_desde": 100.06,
-    "pista_hasta": 138.0,
+    "pista_desde": 98.16,
+    "pista_hasta": 136.9,
     "escena_desde": 55.26,
-    "escena_hasta": 93.2,
+    "escena_hasta": 94.0,
     "estados": [
      "bajo",
      "presente"
     ],
     "motivo": "vuelve muy baja con Guamán Poma y termina en su propio acorde final antes del corte",
-    "lufs_fragmento": -15.6
+    "lufs_fragmento": -15.7
    }
   ],
   "motivo": "En la mita, solo el mundo de la mina (cuando llegue): la música sale antes, nunca dentro. Final que se oye como final.",
@@ -478,15 +478,15 @@
    },
    {
     "pista": "ep1-respiro_v1",
-    "pista_desde": 21.33,
-    "pista_hasta": 29.37,
+    "pista_desde": 19.33,
+    "pista_hasta": 27.37,
     "escena_desde": 120.0,
     "escena_hasta": 128.03,
     "estados": [
      "bajo"
     ],
     "motivo": "en la cola, ep1-respiro muy bajo, que pasa el corte (tapa el hueco del corte s08 → s09)",
-    "lufs_fragmento": -15.9
+    "lufs_fragmento": -15.8
    }
   ],
   "motivo": "Casi sin música: los sellos secos son la anempatía de la máquina. Dos notas graves y la entrada del remanso en la cola.",
@@ -499,22 +499,22 @@
    {
     "archivo": "s09-m2.mp3",
     "desde_s": 0.0,
-    "dura_s": 109.48,
-    "mb": 1.75
+    "dura_s": 110.13,
+    "mb": 1.76
    }
   ],
   "capas": [
    {
     "pista": "ep1-respiro_v1",
-    "pista_desde": 28.47,
-    "pista_hasta": 138.9,
+    "pista_desde": 26.47,
+    "pista_hasta": 137.0,
     "escena_desde": -0.4,
-    "escena_hasta": 110.03,
+    "escena_hasta": 110.13,
     "estados": [
      "bajo",
      "presente"
     ],
-    "motivo": "remanso bajo la cuenta; termina el bloque al final de la escena",
+    "motivo": "remanso bajo la cuenta; termina el bloque en el corte, donde empalma con ep1-cierre",
     "lufs_fragmento": -16.1
    }
   ],
@@ -528,13 +528,13 @@
    {
     "archivo": "s10-m2a.mp3",
     "desde_s": -0.2667,
-    "dura_s": 115.67,
-    "mb": 1.85
+    "dura_s": 115.17,
+    "mb": 1.84
    },
    {
     "archivo": "s10-m2b.mp3",
-    "desde_s": 114.9,
-    "dura_s": 20.37,
+    "desde_s": 114.4,
+    "dura_s": 20.87,
     "mb": 0.33
    }
   ],
@@ -566,8 +566,8 @@
    {
     "pista": "serie-mascotas_v1",
     "pista_desde": 81.0,
-    "pista_hasta": 86.15,
-    "escena_desde": 115.39,
+    "pista_hasta": 86.65,
+    "escena_desde": 114.89,
     "escena_hasta": 120.54,
     "estados": [
      "presente",

@@ -110,6 +110,10 @@ exec((AQUI / "animatic_escenas.py").read_text(encoding="utf-8"))
 if "--probar-falla" in sys.argv:
     print("(--probar-falla no llegó a fallar: revisar)")
     sys.exit(2)
+# música v2 (3 de diciembre de 2026): las piezas que montó musica_construir.py, con su mezcla hecha en el archivo; sin ese montaje,
+# la música continua del A5 con el ducking del motor
+_m2 = AQUI / "musica_v2.json"
+MUSICA_V2 = json.loads(_m2.read_text(encoding="utf-8")) if _m2.exists() else None
 escenas = []
 for S, props in ESC:
     sec, intens, cambio, intencion = S.meta
@@ -120,6 +124,13 @@ for S, props in ESC:
         e["voz_respiros"] = V.voz_respiros(S.s)
     if "sil_desde" in S.beats:
         e["audio"]["silencio"] = {"desde_beat": "sil_desde", "hasta_beat": "sil_hasta"}
+    if MUSICA_V2 and S.s in MUSICA_V2:
+        ps = MUSICA_V2[S.s].get("piezas", [])
+        a = {"musica": [{"archivo": p["archivo"], "nivel": 1.0, "desde_s": p["desde_s"], "mezcla": "pista"} for p in ps]} if ps else {}
+        if "sil_desde" in S.beats:
+            a["silencio"] = {"desde_beat": "sil_desde", "hasta_beat": "sil_hasta"}
+        e["audio"] = a
+        e["estado_musica"] = MUSICA_V2[S.s]["estado"]
     escenas.append(e)
 video = {
     "id": "005-la-plata-y-el-mercurio", "titulo": "Ep. 1 · La plata y el mercurio", "formato": "largo", "fps": 30, "ancho": 1920, "alto": 1080,
@@ -130,7 +141,8 @@ video = {
         {"regla": "paleta", "motivo": "ilustraciones de Higgsfield y de la galería del Ep. 3; la paleta de relaciones del expediente (tintas de flecha, el ultramar del gato) y los "
                                       "dos bandos, almagre y añil, fijos para la serie (DIRECCION_EXPEDIENTE §8 y §17.4)"},
         {"regla": "texto-repite-voz", "escenas": ["s00", "s01", "s02", "s06", "s08"], "motivo": "la pregunta central, las citas textuales y la palabra del episodio se escriben mientras se dicen"},
-        {"regla": "estados-musica", "motivo": "animatic: música provisional de la biblioteca del canal, continua (LECCIONES_ANIMATIC, 21)"},
+    ] + ([] if MUSICA_V2 else [
+        {"regla": "estados-musica", "motivo": "animatic: música provisional de la biblioteca del canal, continua (LECCIONES_ANIMATIC, 21)"}]) + [
         {"regla": "camara-con-motivo", "motivo": "deriva lenta del punto de fuga y del giro en los planos quietos del corcho, para que se sienta la profundidad: decisión de Gerson al "
                                                  "aprobar la muestra 20 B (DIRECCION_EXPEDIENTE §19). Es lenta y no compite con la pieza que entra"},
     ],

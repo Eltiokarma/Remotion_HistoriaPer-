@@ -80,6 +80,10 @@ class Episodio:
         self.aplanar = []                          # ventanas que hay que aplanar a una imagen (scripts/aplanar.mjs)
         self.cuenta = {"piezas_movidas": 0, "flechas_enrutadas": 0, "textos_movidos": 0, "carteles_apagados": 0, "cartelas": 0, "tamanos": 0, "etiquetas_de_lado": 0, "pies": 0, "atenuaciones": 0, "encuadres_abiertos": 0, "encuadres_corridos": 0, "tomas_fundidas": 0}
         self.hitos_caja = C.cajas_hitos(self.linea, X.x_de_ano, X.ano_de)
+        self.dichas = []           # el riel con memoria (§24.6): [(año, texto)] de las fechas que la voz ya dijo, la más reciente al final
+        self.ano_de_hito = {h["id"]: int(h["fecha"][:4]) for h in self.linea["hitos"]}
+        if "--familias" in sys.argv:          # §6.8 de la auditoría: tres familias por nivel, SOLO para la muestra (no para el episodio)
+            C.FAMILIAS = True
 
     def x(self, ano):
         return round(X.x_de_ano(self.linea, ano))
@@ -170,6 +174,41 @@ class Episodio:
         return [self._mover(copy.deepcopy(r), f, 0) for r in self.A3["escenas"][s]["rotulos"] if f(r.get("en", 0)) is not None]
 
 
+# ───────── el año que dice la voz (§24.6: ninguna fecha de la memoria entra antes de que la voz la diga) ─────────
+_UNI = {"un": 1, "uno": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8, "nueve": 9}
+_ESP = {"diez": 10, "once": 11, "doce": 12, "trece": 13, "catorce": 14, "quince": 15, "dieciseis": 16, "diecisiete": 17, "dieciocho": 18, "diecinueve": 19,
+        "veinte": 20, "veintiuno": 21, "veintiun": 21, "veintidos": 22, "veintitres": 23, "veinticuatro": 24, "veinticinco": 25, "veintiseis": 26, "veintisiete": 27,
+        "veintiocho": 28, "veintinueve": 29}
+_DEC = {"treinta": 30, "cuarenta": 40, "cincuenta": 50, "sesenta": 60, "setenta": 70, "ochenta": 80, "noventa": 90}
+_CEN = {"quinientos": 500, "seiscientos": 600, "setecientos": 700, "ochocientos": 800, "novecientos": 900}
+
+
+def anos_dichos(texto):
+    """[(año, palabras)] de los años dichos con palabras en `texto` («mil setecientos cincuenta y ocho» → 1758)."""
+    import unicodedata
+    pal = "".join(c for c in unicodedata.normalize("NFD", texto.lower()) if unicodedata.category(c) != "Mn")
+    w = "".join(c if c.isalpha() else " " for c in pal).split()
+    orig = "".join(c if c.isalpha() or c.isspace() else " " for c in texto).split()
+    out = []
+    for i, x in enumerate(w):
+        if x != "mil":
+            continue
+        n, j = 1000, i + 1
+        if j < len(w) and w[j] in _CEN:
+            n += _CEN[w[j]]; j += 1
+        if j < len(w) and w[j] in _ESP:
+            n += _ESP[w[j]]; j += 1
+        elif j < len(w) and w[j] in _DEC:
+            n += _DEC[w[j]]; j += 1
+            if j + 1 < len(w) and w[j] == "y" and w[j + 1] in _UNI:
+                n += _UNI[w[j + 1]]; j += 2
+        elif j < len(w) and w[j] in _UNI:
+            n += _UNI[w[j]]; j += 1
+        if n > 1000:
+            out.append((n, " ".join(orig[i:j])))
+    return out
+
+
 def caja(p):
     """(x, y, ancho, alto) de la caja visible de una pieza, medida con la fuente real (`riel_compone.caja_pieza`, §22)."""
     b = C.caja_pieza(p, MARCO)
@@ -239,6 +278,7 @@ class Esc:
         self.luces, self.masc, self.actas, self.cruces, self.sorp, self.sfx, self.oculto, self.rot_cuadro = {}, [], [], [], [], [], [], []
         self.encima, self.rotulos, self.tomas_extra, self.tiende, self.beats = [], [], [], None, {}
         self.encima_camara = []     # la Mesa de encima puede tener su cámara (la apertura con mapa: un solo zoom)
+        self.dichas, self.cuentas = [], []   # la memoria del riel (§24.6): fechas dichas en esta escena y cuentas pedidas
         self.fin = round(V.total(s) + COLA[s], 2)
 
     def A(self, texto):
@@ -294,6 +334,8 @@ class Esc:
             en = round(self.A(ancla) - 0.7, 2)
         e = self._reg(pid, ancla, en, desfase, motivo, tras)
         p = {"id": pid, "tipo": tipo, "x": EP.x(ano) + dx, "y": y, "ancho": ancho, "en": e, **kw}
+        if p.get("sello"):
+            p["sello"] = self._sello(pid, p["sello"], p.get("bando"))
         if tipo in ("ficha", "tira"):                     # tres niveles tipográficos (§22.5)
             nv = C.nivel_corcho(p.get("tam", 28))
             if nv != p.get("tam", 28):
@@ -326,8 +368,23 @@ class Esc:
             self.ev.append({"t": e, "ids": [pid], "ano": ano})
         return e
 
+    def _sello(self, pid, sello, bando):
+        """Un sello por clase (§24.1). La escena da el texto y, si hace falta, la `clase`; un `tono` suelto ya no se acepta (era
+        como se escribía «gris» a mano y se saltaba el sistema: auditoría del A6, §4)."""
+        if "tono" in sello:
+            raise SystemExit(f"{self.s}/{pid}: el sello «{sello.get('texto')}» trae `tono` ({sello['tono']}); desde el §24 un sello lleva `clase` "
+                             f"({', '.join(C.CLASES_SELLO)}) o ninguna (la deduce el motor por la palabra y el bando)")
+        return {"texto": sello["texto"], "clase": C.clase_sello(sello["texto"], bando, sello.get("clase")), "en": sello.get("en")}
+
     def mod(self, pid, ancla=None, en=None, desfase=0.1, motivo=None, **kw):
         """Algo que le pasa después a una pieza ya clavada (un sello, la utilería): `kw` lleva el campo con `en` = None."""
+        if "sello" in kw:
+            kw["sello"] = self._sello(pid, kw["sello"], EP.piezas[pid][1].get("bando"))
+            p0 = EP.piezas[pid][1]
+            if p0["tipo"] == "ficha":            # una ficha guarda abajo la franja de su sello, sin correr su borde de arriba (§24.1)
+                h = C.franja_sello(p0["ancho"])
+                p0["alto"] = round(p0.get("alto", caja(p0)[3]) + h)
+                p0["y"] = round(p0["y"] + h / 2)
         e = self._reg(f"{pid}+{'+'.join(kw)}", ancla, en, desfase, motivo, None)
         for v in kw.values():
             for d in (v if isinstance(v, list) else [v]):
@@ -363,7 +420,21 @@ class Esc:
         e = self._reg(hid, ancla or h["ancla_voz"], en, desfase, motivo or ("sin voz: se recorre en el respiro que sigue a su frase (linea.json)" if en is not None else None), None)
         EP.hitos[hid] = {"k": self.k, "en": e, "etiqueta": etiqueta, "barra": ({"en": round(e + 0.4, 2), "dura": barra} if barra else None), "foco": [[e, round(e + foco, 2)]]}
         self.sfx.append({"en": round(e + 0.25, 2), "nombre": "hoja", "volumen": 0.25})
+        # la memoria del riel (§24.6): solo cuenta una fecha que la voz DICE (el año de linea.json en palabras, dentro de la frase
+        # del ancla) y desde el segundo en que lo dice; un hito sin voz (`en=`) no deja memoria
+        if en is None:
+            ano = EP.ano_de_hito[hid]
+            frase = next((f["texto"] for f in EP.T[self.s]["frases"] if X._norma(ancla or h["ancla_voz"]) and " ".join(X._norma(ancla or h["ancla_voz"])) in " ".join(X._norma(f["texto"]))), "")
+            dichos = [w for n, w in anos_dichos(frase) if n == ano]
+            if dichos:
+                self.dichas.append((max(e, self.A(dichos[0])), ano, h["fecha"][:4], hid))
         return e
+
+    def cuenta(self, desde, hasta=None, ancla=None, en=None, sale=None):
+        """La distancia entre dos fechas del riel (§24.6): «23 AÑOS», calculada de `linea.json` (nunca escrita a mano). `desde` y
+        `hasta`: ids de hitos; sin `hasta`, el último que dijo la voz. Entra con `ancla` (o `en`), pero nunca antes de que la voz
+        haya dicho las dos fechas ni antes de que el cursor llegue a una de ellas; si alguna no se dijo, es un error."""
+        self.cuentas.append({"desde": desde, "hasta": hasta, "ancla": ancla, "en": en, "sale": sale})
 
     def luz(self, hid, a, b):
         self.luces.setdefault(hid, []).append([round(a, 2), round(b, 2)])
@@ -445,7 +516,9 @@ class Esc:
         hasta = round(max(s + 1.2, en + 0.4 + n / lee + 0.8), 2)
         a = {"en": round(en, 2), "hasta": hasta, "bando": bando, "sub": sub, "foto": {"src": foto}, "campos": cs, "cps": cps}
         if sello:
-            a["sello"] = {"texto": sello[0], "tono": sello[1], "en": round(s + 0.3, 2)}
+            # la clase sale de la palabra y del bando (§24.1); un tono viejo en la tupla se ignora (la cola de s06 del Ep. 1 todavía lo trae)
+            tx, cl = (sello, None) if isinstance(sello, str) else (sello[0], sello[1] if len(sello) > 1 and sello[1] in C.CLASES_SELLO else None)
+            a["sello"] = {"texto": tx, "clase": C.clase_sello(tx, bando, cl), "en": round(s + 0.3, 2)}
             self.sfx.append({"en": round(s + 0.3, 2), "nombre": "sello", "volumen": 0.45})
         self.actas.append(a)
         self.cruces += [{"en": round(en - 0.5, 2), "dura": 1.0}, {"en": round(hasta - 0.5, 2), "dura": 1.0, "desde": "der"}]

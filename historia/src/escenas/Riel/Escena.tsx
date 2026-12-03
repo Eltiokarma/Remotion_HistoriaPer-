@@ -219,6 +219,12 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
     }
     estados[id] = e;
   }
+  // la memoria del riel (§24.6): entra y sale con fundido, nunca antes de su `en` (el de la voz)
+  const kMem = (en: number, sale?: number) => (en < 0 ? 1 : tramo(t, en, 0.45, 'natural')) * (sale === undefined ? 1 : 1 - tramo(t, sale, 0.45, 'natural'));
+  const memoria = {
+    marcas: p.memoria.marcas.map((m) => ({ ano: m.ano, texto: m.texto, k: kMem(m.en, m.sale) })),
+    cuentas: p.memoria.cuentas.map((c) => ({ de: c.de, a: c.a, texto: c.texto, k: kMem(c.en, c.sale) })),
+  };
   let cursor = p.cursor.ano;
   for (const m of p.cursor.mueve) cursor = mix(cursor ?? m.ano, m.ano, tramo(t, m.en, m.dura, m.peso));
 
@@ -246,7 +252,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
       <Mundo3D camara={cam}>
         <Capa z={0} filtro={filtro}>
           <CorchoSinFin vista={vista} manchas={1} />
-          {p.hilos.filter((h) => sx(h.de[0]) || sx(h.a[0])).map((h, i) => <Hilo key={i} de={h.de} a={h.a} en={h.en} color={OCRE_OSCURO} t={t} />)}
+          {p.hilos.filter((h) => sx(h.de[0]) || sx(h.a[0])).map((h, i) => <Hilo key={i} de={h.de} a={h.a} en={h.en} color="#6b5332" t={t} />)}
           {p.flechas.filter((f) => t >= f.en - 0.05 && (sx(f.de[0]) || sx(f.a[0]))).map((f, i) => {
             const fo = enFoco(t, f.foco);
             const fuera = f.sale === undefined ? 1 : 1 - tramo(t, f.sale, 0.7, 'natural');   // una flecha que se retira se desvanece, nunca de golpe (§20.3)
@@ -256,7 +262,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
           })}
         </Capa>
         <Capa z={10} filtro={filtro}>
-          <RielMundo linea={linea} camara={cam} t={t} estados={estados} cursor={cursor} tendida={p.tiende === undefined ? 1 : tramo(t, p.tiende, 2.4, 'pesado')} lado="abajo" franja={p.franja} />
+          <RielMundo linea={linea} camara={cam} t={t} estados={estados} cursor={cursor} tendida={p.tiende === undefined ? 1 : tramo(t, p.tiende, 2.4, 'pesado')} lado="abajo" franja={p.franja} memoria={memoria} />
         </Capa>
         {p.mascotas.filter((m) => m.detras).map((m, i) => <Mascota key={`d${i}`} m={m} t={t} fps={fps} />)}
         {[...porZ.entries()].sort((a, b) => a[0] - b[0]).map(([zz, qs]) => (
@@ -276,7 +282,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
         {p.mascotas.filter((m) => !m.detras).map((m, i) => <Mascota key={`m${i}`} m={m} t={t} fps={fps} />)}
       </Mundo3D>
       <LuzTablero />
-      <div style={{ position: 'absolute', inset: 0, opacity: tenue, pointerEvents: 'none' }}><RielCuadro linea={linea} arriba cursor={cursor ?? anoDeX(linea, cam.x)} k={kCuadro} rotulo={rotulo} /></div>
+      <div style={{ position: 'absolute', inset: 0, opacity: tenue, pointerEvents: 'none' }}><RielCuadro linea={linea} arriba cursor={cursor ?? anoDeX(linea, cam.x)} k={kCuadro} rotulo={rotulo} memoria={memoria} /></div>
       {p.encima ? <AbsoluteFill><Mesa escena={escena} props={p.encima} video={video} /></AbsoluteFill> : null}
       {p.actas.filter((a) => t >= a.en - 0.2 && t < a.hasta).map((a, i) => (
         <AbsoluteFill key={i}>

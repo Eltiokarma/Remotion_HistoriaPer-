@@ -6,6 +6,7 @@ import { Sfx } from '../../components/audio/Sfx';
 import { Engranaje } from '../../components/graficos/Engranaje';
 import { TextoTiza, TIZA } from '../../components/texto/Tiza';
 import { TrazoRojo } from '../../components/texto/TrazoRojo';
+import { ConCifras } from '../../components/texto/Cifras';
 import { asienta, clamp, mix, tramo } from '../../direction/anim';
 import { azar } from '../../direction/azar';
 import type { EscenaProps, Paleta } from '../../esquema';
@@ -41,6 +42,15 @@ const recorrido = (t: number, c: C, campo: 'x' | 'y' | 'escala' | 'rot', base: n
   return v;
 };
 
+/**
+ * Cuánto dura la entrada de cada clase de dato (§24.4). El tiempo de lectura se cuenta desde que termina
+ * (`scripts/riel_compone.py`, `ENTRADA`, usa los mismos números). La cita depende de sus renglones.
+ */
+export const ENTRADA = { fecha: 0.2, cifra: 0.3, concepto: 0.62, fuente: 0.2, citaBase: 0.55, citaRenglon: 0.25 } as const;
+
+/** Una capa de texto con `clase` entra a su manera (§24.4), no con `entra`. */
+const conClase = (c: C): boolean => c.tipo === 'texto' && !!c.clase && c.entra === 'aparece';
+
 /** Cuánto está la capa: entrada (0→1) por su modo, menos la salida. */
 const presencia = (t: number, c: C) => {
   const k = c.entra === 'corte' ? (t >= c.en ? 1 : 0) : tramo(t, c.en, c.dura, c.entra === 'cae' ? 'tenso' : c.peso);
@@ -72,17 +82,18 @@ const Etiqueta: React.FC<{ e: C; t: number; pal: Paleta }> = ({ e, t, pal }) => 
   // jerarquía tipográfica (diseño y animación, «Carácter»): el nombre o la cifra mandan; el cargo o la unidad acompañan
   const estilo = e.estilo ?? (lineas.length > 1 ? 'persona' : 'nota');
   const l1: CSSProperties = estilo === 'dato'
-    ? { fontFamily: fuente.titulo, fontSize: e.size * 1.7, color: pal.papel, lineHeight: 1.0, letterSpacing: '0.01em' }
+    ? { fontFamily: fuente.titulo, fontSize: e.size * 1.7, color: pal.papel, lineHeight: 1.0, letterSpacing: '0.01em', fontVariantNumeric: 'lining-nums' }
     : estilo === 'persona'
       ? { fontFamily: fuente.imprenta, fontSize: e.size * 1.3, color: pal.papel, lineHeight: 1.1, letterSpacing: '0.04em' }
       : { fontFamily: fuente.imprenta, fontSize: e.size * 1.1, color: pal.papel, lineHeight: 1.15, letterSpacing: '0.04em' };
-  const l2: CSSProperties = { fontFamily: fuente.mono, fontSize: Math.max(15, e.size * 0.7), color: pal.ocre, letterSpacing: '0.14em', lineHeight: 1.35, marginTop: 4 };
+  // la segunda línea (cargo, años) es nivel 3: 26 px en Plex Mono SemiBold, espaciado 0,06 em (§24.2)
+  const l2: CSSProperties = { fontFamily: fuente.mono, fontWeight: 600, fontSize: 26, color: pal.ocre, letterSpacing: '0.06em', lineHeight: 1.35, marginTop: 4 };
   return (
     <div style={{ position: 'absolute', ...pos, opacity: clamp(k * 3) * (1 - sale) }}>
       <div style={{ background: 'rgba(36,26,19,.94)', boxShadow: '0 2px 3px rgba(0,0,0,.5), 0 10px 22px rgba(0,0,0,.35)',
         padding: '10px 20px 11px 16px', borderLeft: `4px solid ${e.filete ? colorDe(e.filete, pal) : pal.rojo}`, whiteSpace: 'nowrap',
         transform: `translateY(${(1 - k) * -22}px) rotate(${-0.6 + asienta(t, e.en + 0.32, 1.0, 16, 7)}deg)` }}>
-        {lineas.map((l, i) => <div key={i} style={i ? l2 : l1}>{l}</div>)}
+        {lineas.map((l, i) => <div key={i} style={i ? l2 : l1}>{i === 0 && l1.fontFamily === fuente.imprenta ? <ConCifras texto={l} /> : l}</div>)}
       </div>
     </div>
   );
@@ -212,14 +223,18 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   if (c.entra === 'arriba') dy = -lejos * (1 - k);
   if (c.entra === 'crece') kEsc = mix(0.6, 1, k);
   if (c.flota) { dx += c.flota.amp * Math.sin(t * c.flota.vel * 2 * Math.PI + c.x * 0.01); dy += 0.4 * c.flota.amp * Math.sin(t * c.flota.vel * 1.3 * 2 * Math.PI); rot += c.flota.giro * Math.sin(t * c.flota.vel * 2 * Math.PI); }
-  const opac = c.opacidad * (c.entra === 'corte' ? k : clamp(k * 1.6)) * (1 - s);
+  if (conClase(c) && c.clase === 'fecha') dx += (c.desde === 'der' ? 24 : -24) * (1 - tramo(t, c.en, ENTRADA.fecha, 'ligero'));
+  if (conClase(c) && c.clase === 'cifra') dy += asienta(t, c.en + ENTRADA.cifra, 2, 18, 9);
+  const opac = c.opacidad * (conClase(c) ? 1 : c.entra === 'corte' ? k : clamp(k * 1.6)) * (1 - s);
   const fo = (c.foco ?? []).reduce((a: number, f: C) => Math.max(a, tramo(t, f.en, 0.35, 'natural') * (f.hasta === undefined ? 1 : 1 - tramo(t, f.hasta, 0.5, 'natural'))), 0);
   let nivel = 1;
   for (const a of c.apaga ?? []) nivel = mix(nivel, a.nivel, tramo(t, a.en, a.dura, 'natural'));
   const filtros: string[] = [];
   if (c.sombra && (c.tipo === 'imagen' || c.tipo === 'pila' || c.tipo === 'caja')) filtros.push('drop-shadow(4px 10px 9px rgba(0,0,0,.5))');
   if (fo > 0) filtros.push(`drop-shadow(0 0 ${14 * fo}px ${pal.ocre})`);
-  if (nivel < 1) filtros.push(`grayscale(${(1 - nivel) * 0.8}) brightness(${mix(0.45, 1, nivel)})`);
+  // el texto apagado se sigue leyendo (§24.5): quita el color y baja el brillo hasta 0,85, nunca más (ocre 4,5:1, ROJ 4,9:1)
+  const kApagaTexto = c.tipo === 'texto' ? clamp((1 - nivel) / 0.7) : 0;
+  if (nivel < 1) filtros.push(c.tipo === 'texto' ? `grayscale(${(0.8 * kApagaTexto).toFixed(3)}) brightness(${(1 - 0.15 * kApagaTexto).toFixed(3)})` : `grayscale(${(1 - nivel) * 0.8}) brightness(${mix(0.45, 1, nivel)})`);
   if (c.desenfoque) filtros.push(`blur(${c.desenfoque}px)`);
   if (c.ajuste) filtros.push(`brightness(${c.ajuste.brillo}) contrast(${c.ajuste.contraste}) saturate(${c.ajuste.saturacion}) hue-rotate(${c.ajuste.tono}deg) sepia(${c.ajuste.sepia})`);
   const base: CSSProperties = {
@@ -294,15 +309,49 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
     const lineas: string[] = Array.isArray(c.texto) ? c.texto : [c.texto ?? ''];
     const sub = c.subraya === undefined ? -1 : tramo(t, c.subraya, 0.6, 'natural');
     const tac = c.tacha === undefined ? -1 : tramo(t, c.tacha, 0.55, 'tenso');
+    const color = colorDe(c.color, pal);
+    // énfasis (§24.5): la palabra lleva el color y el resto va en papel; apagado, la palabra vuelve a papel
+    const enfasis: string | undefined = c.enfasis;
+    const colorEnfasis = kApagaTexto > 0 ? `color-mix(in srgb, ${color} ${(100 * (1 - kApagaTexto)).toFixed(1)}%, ${pal.papel})` : color;
+    const imprenta = c.fuente === 'imprenta' || c.fuente === 'imprentaItalica';
+    // el texto de una línea, con sus cifras alineadas (§24.2) y su énfasis
+    const escribe = (l: string): React.ReactNode => {
+      const trozo = (x: string, estilo?: CSSProperties, k = 0) => (imprenta ? <span key={k} style={estilo}><ConCifras texto={x} estilo={estilo?.color ? { color: estilo.color } : undefined} /></span> : <span key={k} style={estilo}>{x}</span>);
+      if (!enfasis || !l.includes(enfasis)) return trozo(l);
+      const i = l.indexOf(enfasis);
+      return [trozo(l.slice(0, i), undefined, 0), trozo(enfasis, { color: colorEnfasis }, 1), trozo(l.slice(i + enfasis.length), undefined, 2)];
+    };
+    // la entrada por clase (§24.4): qué parte de cada renglón está y cuánto
+    const clase = conClase(c) ? c.clase : undefined;
+    const parte = (l: string, i: number): React.ReactNode => {
+      if (clase === 'fecha') return <span style={{ opacity: tramo(t, c.en, ENTRADA.fecha, 'ligero') }}>{escribe(l)}</span>;
+      if (clase === 'fuente') return <span style={{ opacity: tramo(t, c.en, ENTRADA.fuente, 'natural') }}>{escribe(l)}</span>;
+      if (clase === 'cifra') return <span style={{ opacity: tramo(t, c.en, ENTRADA.cifra, 'natural') }}>{escribe(l)}</span>;
+      if (clase === 'cita') {
+        const kr = tramo(t, c.en + 0.15 + i * ENTRADA.citaRenglon, 0.4, 'solemne');
+        if (i === 0 && l.startsWith('«')) {
+          return <><span style={{ opacity: tramo(t, c.en, 0.3, 'solemne') }}>{escribe('«')}</span><span style={{ opacity: kr }}>{escribe(l.slice(1))}</span></>;
+        }
+        return <span style={{ opacity: kr }}>{escribe(l)}</span>;
+      }
+      if (clase === 'concepto' && l.includes(' = ')) {
+        const j = l.indexOf(' = ');
+        const kd = tramo(t, c.en + 0.3, 0.32, 'natural');
+        return <><span style={{ opacity: tramo(t, c.en, 0.3, 'natural') }}>{escribe(l.slice(0, j))}</span>
+          <span style={{ display: 'inline-block', whiteSpace: 'pre', opacity: kd, transform: `translateX(${(24 * (1 - kd)).toFixed(2)}px)` }}>{escribe(l.slice(j))}</span></>;
+      }
+      if (clase === 'concepto') return <span style={{ opacity: tramo(t, c.en + (i > 0 ? 0.3 : 0), 0.32, 'natural') }}>{escribe(l)}</span>;
+      return escribe(l);
+    };
     return (
       <div style={{ ...base, width: c.w, textAlign: c.alinea === 'izquierda' ? 'left' : c.alinea === 'derecha' ? 'right' : 'center',
-        fontFamily: fuente[c.fuente as keyof typeof fuente], fontSize: c.size, lineHeight: 1.15, color: colorDe(c.color, pal), fontWeight: c.negrita ? 700 : 400,
-        letterSpacing: c.fuente === 'mono' || c.fuente === 'maquina' ? '0.06em' : undefined,
+        fontFamily: fuente[c.fuente as keyof typeof fuente], fontSize: c.size, lineHeight: 1.15, color: enfasis ? pal.papel : color, fontWeight: c.negrita ? 700 : c.fuente === 'mono' ? 600 : 400,
+        letterSpacing: c.fuente === 'mono' || c.fuente === 'maquina' ? '0.06em' : undefined, fontVariantNumeric: c.fuente === 'titulo' ? 'lining-nums' : undefined,
         ...(c.respaldo ? { background: `rgba(20,16,12,${c.respaldoAlfa ?? 0.78})`, padding: '10px 18px 12px', boxShadow: '0 6px 18px rgba(0,0,0,.35)' } : {}) }}>
         {lineas.map((l, i) => (
           <div key={i}>
-            {sub >= 0 ? <TrazoRojo k={sub} color={pal.rojo} tipo="subrayar" grosor={5} semilla={`${ruta}-s${i}`}>{l}</TrazoRojo>
-              : tac >= 0 ? <TrazoRojo k={tac} color={pal.rojo} tipo="tachar" grosor={6} semilla={`${ruta}-t${i}`}>{l}</TrazoRojo> : l}
+            {sub >= 0 ? <TrazoRojo k={sub} color={pal.rojo} tipo="subrayar" grosor={5} semilla={`${ruta}-s${i}`}>{parte(l, i)}</TrazoRojo>
+              : tac >= 0 ? <TrazoRojo k={tac} color={pal.rojo} tipo="tachar" grosor={6} semilla={`${ruta}-t${i}`}>{parte(l, i)}</TrazoRojo> : parte(l, i)}
           </div>
         ))}
         {hijos}
