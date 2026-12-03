@@ -577,6 +577,7 @@ S.cierra()
 S = Esc("s07", "la rebelión y la reforma", 4, "de «la Corona reforma» a «reforma después de una rebelión, y los nuevos funcionarios hacen lo mismo»")
 A = S.A
 CORR = JUEZR        # no hay medallón propio del corregidor: va la silueta con vara (la vara era la insignia del corregidor)
+S.hito("h-amat-deja-1776")   # v6.3: cierra la barra de Amat; la voz dice solo el año
 S.hito("h-areche-1777", "Desde mil setecientos setenta y siete", barra=1.0)
 silueta(S, "ARECHE", "areche", 1777, -40, YP, "José Antonio de Areche", "ARECHE · VISITADOR", "denuncio", w=200, rot=-1.5)
 S.pz("VISITADOR", "tira", 1777, -480, YP - 20, 560, "un visitador", texto="VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES", sub="Q, P. 110", tam=26)
@@ -602,6 +603,11 @@ S.luz("h-rebelion-1780", A("en la tradición de Guamán Poma"), A("En mil seteci
 S.mod("TUPAC", "Fue apresado y ejecutado", desfase=0.5, sello={"texto": "APRESADO Y EJECUTADO", "clase": "represalia", "en": None})
 S.plano(A("Fue apresado y ejecutado") + 0.1, ["TUPAC", "TRADICION"], emax=1.1, motivo="«fue apresado y ejecutado»: a su foto, para que el sello se lea (28 px, §24.1)")
 S.sfx.append({"en": round(A("Fue apresado y ejecutado") + 0.5, 2), "nombre": "sello", "volumen": 0.45})
+S.hito("h-ejecucion-1781")   # v6.3: mayo de 1781, en la plaza del Cuzco
+# la cuenta mide solo el tiempo entre dos fechas del riel (de que Amat dejó el cargo a la ejecución): no las une como causa.
+# «CASI»: el mes de 1776 (julio) no está en linea.json (la voz y el riel dicen solo el año); va como dato [INF] con su fuente
+S.cuenta("h-amat-deja-1776", "h-ejecucion-1781", ancla="La ejecución fue en mayo", casi=True)
+S.pz("FUENTE_1781", "tira", 1781, 0, YP + 300, 620, "en la plaza del Cuzco", texto="FECHA: REAL ACADEMIA DE LA HISTORIA · CH. WALKER (2014) · NO ESTÁ EN QUIROZ", tam=26)
 S.hito("h-intendencias-1784", "En mil setecientos ochenta y cuatro")
 S.cuenta("h-rebelion-1780", "h-intendencias-1784", ancla="En mil setecientos ochenta y cuatro")   # riel con memoria (§24.6): de la rebelión a las intendencias
 # nota 35: los dos abolidos se tachan con una X de recorte y pasan de color a gris; la mulita lleva su cobro. Llega el intendente; y cuando la voz dice que
