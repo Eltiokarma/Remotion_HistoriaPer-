@@ -45,6 +45,12 @@ MESA_LUFS = -45.0                         # el tono de sala de la mesa (auditor�
 MESA = "higgsfield/13-tono-sala-mesa"
 PICO_MAX = -6.2                           # ningún efecto pasa de −6 dBFS de pico (0,2 dB de margen por el redondeo del volumen)
 VOL_MAX = 1.0                             # Remotion: volumen de 0 a 1
+# las excepciones declaradas al tope de −6 dBFS: nombre del efecto → (pico máximo, motivo). La medición del episodio
+# (`mezcla_audio.py --medir`) las informa aparte, como decisión y no como error, mientras no pasen de su pico
+PICO_EXCEPCION = {
+    "higgsfield/45-derrumbe-1786": (-3.2, "el derrumbe de 1786 (ESC 8) es lo más fuerte del episodio en efectos: «estrepitoso y fuerte», "
+                                          "pico hasta −3 dBFS (decisión de Gerson del 3 de diciembre de 2026)"),
+}
 
 GENERICOS = ("tic", "hoja", "pluma", "golpe", "carpeta", "sello", "monedas")
 H = "higgsfield/"
@@ -66,6 +72,7 @@ OBJETIVO = {
     "motivo": -26.0,    # el crujido de la roca (el motivo del episodio)
     "golpe": -26.0,     # los puntos de sincronización fuertes (el punzón en el respiro, el retumbo)
     "tenue": -36.0,     # lo que casi no se oye (el roce de las siluetas, el vapor de fondo)
+    "derrumbe": -14.0,  # el derrumbe de 1786, en el respiro: lo más fuerte del episodio (su pico, en PICO_EXCEPCION)
 }
 JITTER_DB = 1.5        # variación con semilla de la gramática de la mesa (auditoría §5, 33: ±2 dB como máximo)
 
@@ -108,7 +115,7 @@ def volumen(nombre: str, categoria: str, db: float = 0.0) -> float:
         raise SystemExit(f"no existe el efecto {nombre} (public/compartido/audio/sfx/{nombre}.mp3)")
     m = mide(ruta_sfx(nombre))
     g = OBJETIVO[categoria] + db - m["nivel400"]
-    g = min(g, PICO_MAX - m["pico"], 20 * math.log10(VOL_MAX))
+    g = min(g, PICO_EXCEPCION.get(nombre, (PICO_MAX,))[0] - m["pico"], 20 * math.log10(VOL_MAX))
     return round(10 ** (g / 20), 3)
 
 
@@ -121,8 +128,8 @@ _AMB: dict[str, np.ndarray] = {}
 
 
 def nivel_tramo(nombre: str, desde: float, hasta: float, objetivo: float = AMB_LUFS) -> float:
-    """Como `nivel_ambiente`, pero medido en el pedazo del archivo que de verdad suena (el `loop` del motor empieza con el audio de
-    la escena: segundo `t` de la escena = segundo `t + j` del archivo, dando la vuelta). Un ambiente parejo da lo mismo; uno
+    """Como `nivel_ambiente`, pero medido en el pedazo del archivo que de verdad suena (`desde`/`hasta` en segundos del ARCHIVO; el
+    bucle arranca cuando abre su ventana: ver `ambientes_json`). Un ambiente parejo da lo mismo; uno
     desparejo (las aves de Quito: −25 LUFS a los 10 s y −44 a los 55 s) queda a −30 donde se oye, no en promedio."""
     if nombre not in _AMB:
         _AMB[nombre] = decodifica(ruta_amb(nombre))
@@ -316,7 +323,10 @@ def ambientes_json(sid: str, plan: PlanEscena, dur: float, j: float = 0.0) -> tu
     amb, beats = [], {}
     for k, a in enumerate(plan.ambientes):
         d_, h_ = max(0.0, a.desde or 0.0), min(dur, a.hasta if a.hasta is not None else dur)
-        base = nivel_tramo(a.nombre, d_ + j, h_ + j, MESA_LUFS if a.nombre == MESA else AMB_LUFS)
+        # el bucle arranca cuando abre su ventana, menos la rampa (MezclaEscena.tsx y mezcla_audio.py): segundo `t` de la escena =
+        # segundo `t + j − arranque` del archivo; sin `desde`, arranca con la escena (arranque 0)
+        arranque = max(0.0, j + (round(a.desde, 2) if a.desde > 0.01 else 0.0) - a.rampa) if a.desde is not None else 0.0
+        base = nivel_tramo(a.nombre, d_ + j - arranque, h_ + j - arranque, MESA_LUFS if a.nombre == MESA else AMB_LUFS)
         x = {"nombre": a.nombre, "nivel": round(min(VOL_MAX, base * a.nivel), 3)}
         if a.desde is not None and a.desde > 0.01:
             beats[f"amb{k}_d"] = round(a.desde, 2)

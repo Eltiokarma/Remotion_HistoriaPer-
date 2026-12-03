@@ -411,6 +411,9 @@ S.ventana("V_HORNO", X0, 2 * PASO, "PASOS 3 Y 4 · EXPRIMIR Y CALENTAR", [L("hor
 fun, qui, cinco, diez, quintar, sello, ley, fra = A("la fundición oficial"), A("el quinto real"), A("cuando era la quinta parte"), A("ya se pagaba la décima"), A("se llamaba quintar"), A("salía con su sello"), A("La ley prohibía"), A("Ahí entraba el fraude")
 # nota 27: sin la barra de arriba («5 · la fundición oficial…»): se entiende con la fundición de atrás, que ahora tiene luz de fuego. Los rótulos del quinto y de la décima
 # van a la derecha de sus cuadraditos, sin pisarlos, y la barra de plata baja para no cruzarse con ellos
+# el punzón baja y golpea la barra en la pausa después de «salía con su sello», no encima de la frase: el golpe se oye entero y con la
+# imagen (pedido de Gerson del 3 de diciembre, «no escucho la barra… ni que algo se golpee»; sonido_v2_2026-12-03.md)
+golpe5 = round(S.F("salía con su sello") + 0.08, 2)
 FUND = rec(LOC + "casa-fundicion.jpg")
 caj5 = [{"tipo": "caja", "x": 420 + i * 96, "y": 560, "w": 88, "h": 54, "color": DOR if i == 0 else "#8d8f92", "en": round(cinco + 0.05 * i, 2), "sale": round(sello - 0.2, 2)} for i in range(5)]
 caj10 = [{"tipo": "caja", "x": 396 + i * 48, "y": 660, "w": 42, "h": 54, "color": DOR if i == 0 else "#8d8f92", "en": round(diez + 0.04 * i, 2), "sale": round(sello - 0.2, 2)} for i in range(10)]
@@ -418,11 +421,11 @@ S.ventana("V_FUNDICION", X0, 0, "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR", [L("c
           Im(RC + "barra-plata.png", 1480, 880, 380, fun + 0.6, piso=True, z=0.3, sale=sello - 0.2), Tx("QUINTO REAL = LA PARTE DEL REY", 620, 440, qui, 40, color=DOR, w=900, sale=sello - 0.2, enfasis="QUINTO REAL"), *caj5,
           Tx("ANTES: LA QUINTA PARTE", 1160, 560, cinco + 0.3, 28, w=520, sale=sello - 0.2), *caj10, Tx("EN EL PERÚ, DESDE 1736: LA DÉCIMA", 1230, 660, diez + 0.3, 28, w=660, sale=sello - 0.2),
           Tx("QUINTAR = PAGAR AL REY EL QUINTO", 960, YT + 10, quintar, 40, color=DOR, w=1100, enfasis="QUINTAR"),
-          Im(rec(MIN + "barra-marcada.png", RC + "barra-plata.png"), 620, 700, 460, sello, entra="crece", dura=0.3, peso="tenso", piso=True, z=0.3), Im(rec(MIN + "punzon-martillo.png", RC + "sello-lacre.png"), 760, 520, 220, sello - 0.1, entra="arriba", dura=0.25, peso="tenso", z=0.4, sale=sello + 1.4),
-          Im(RC + "plata-pina-cono.png", 1340, 690, 300, sello + 0.9, piso=True, z=0.3), Tx("CON SELLO: PUEDE VENDERSE", 620, 950, ley, 32, w=700), Tx("SIN SELLO: PROHIBIDO VENDERLA", 1340, 950, ley + 0.5, 32, color=ROJ, w=700, enfasis="PROHIBIDO", tacha=round(ley + 1.6, 2)),
+          Im(rec(MIN + "barra-marcada.png", RC + "barra-plata.png"), 620, 700, 460, golpe5 - 0.05, entra="crece", dura=0.3, peso="tenso", piso=True, z=0.3), Im(rec(MIN + "punzon-martillo.png", RC + "sello-lacre.png"), 760, 520, 220, golpe5 - 0.25, entra="arriba", dura=0.25, peso="tenso", z=0.4, sale=golpe5 + 1.3),
+          Im(RC + "plata-pina-cono.png", 1340, 690, 300, golpe5 + 0.7, piso=True, z=0.3), Tx("CON SELLO: PUEDE VENDERSE", 620, 950, ley, 32, w=700), Tx("SIN SELLO: PROHIBIDO VENDERLA", 1340, 950, ley + 0.5, 32, color=ROJ, w=700, enfasis="PROHIBIDO", tacha=round(ley + 1.6, 2)),
           Tx("Q, P. 92; P. 129, N. 2", 960, 1030, ley + 0.9, 22, fuente="mono", color="ocre", w=420)],
           "Había que llevarla a la fundición oficial", fra - 0.2, y=Y3, rot="1758 · EL QUINTO REAL")
-S.sfx.append({"en": round(sello, 2), "nombre": "golpe", "volumen": 0.5})
+S.sfx.append({"en": round(golpe5, 2), "nombre": "golpe", "volumen": 0.5})
 ESQ = ["V_BOCA", "V_INGENIO", "V_HORNO", "V_FUNDICION"]
 S.plano(fra + 0.1, ESQ, emax=0.62, dura=1.3, peso="solemne", motivo="«ahí entraba el fraude»: todo lo anterior queda chico, como esquema de pasos")
 S.pz("MINEROS", "ficha", X0, PASO + 30, Y3 - 60, 400, "los mineros de Huancavelica vendían mercurio", titulo="MINEROS DE AZOGUE", texto="VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY", sub="Q, P. 86", tam=27, bando="investigado", segun="SEGÚN ULLOA", rot=-1)
@@ -647,7 +650,9 @@ corr7 = PZ.gris(Im(sil7("corregidor", "erguido"), 380, 560, 300, ab + 0.3, etiqu
 # anclada a esa frase). Aquí y no en V_CUZCO: lejos de la foto de Túpac Amaru (la duda de recursos_v7.md, punto 4). Lo quieto lo pone el motor
 mula7 = PZ.gris(PZ.figura("mula-terca", 1500, 711, 352, ab + 0.6, semilla=1, cps=8, bucle=False, z=0.3, entra="cae", piso=True,
                           etiqueta=etq("EL REPARTO", ab + 0.8, size=30)), dos_ + 0.95, vuelve=sigue)
-mula7["cuadros"]["arranca"] = round(sigue + 0.4, 2)      # el color vuelve en 0,8 s desde «siguió»; a media vuelta, se planta
+# el rebuzno (cuadros 4 a 6, la boca abierta) cae en la pausa después de «siguió»: ahí se oye entero y en sincronía (pedido de Gerson
+# del 3 de diciembre, «el rebuzno de la mula terca»; sonido_v2_2026-12-03.md). Antes arrancaba con el color y rebuznaba bajo «a los indios»
+mula7["cuadros"]["arranca"] = round(S.F("la venta forzada a los indios siguió") + 0.05 - 3 / 8, 2)
 cobro7 = PZ.gris(Im(RC + "monedas-plata-monton.png", 1730, 690, 190, ab + 0.9, piso=True, z=0.35), dos_ + 0.95, vuelve=sigue)
 abol = [L("pueblo-puna.jpg", nivel=0.5), nubes(190, 340, op=0.2), Tx("LA CORONA ABOLIÓ, EN 1784:", 960, YT, ab, 44), Tx("Q, P. 114", 960, YT + 60, ab + 0.5, 22, fuente="mono", color="ocre", w=260),
         corr7, mula7, cobro7, *PZ.equis(380, 560, 340, 340, dos_ + 0.2), *PZ.equis(1560, 560, 620, 400, dos_ + 0.9, quita=sigue - 0.1),

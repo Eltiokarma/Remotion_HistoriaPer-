@@ -294,3 +294,67 @@ Nada de esto bloquea el animatic.
    volver a bajar por cada episodio?
 5. **Dónde guardar la música** (§1.1): ¿cambiar `recursos.mjs` para que `musica/suno/` suba a R2, o moverla a la carpeta del
    video?
+
+## 8. Segunda tanda: los faltantes, el derrumbe y el punzón (3 de diciembre, notas de Gerson)
+
+Pedido de Gerson después de oír los extractos del sonido v2: generar en Higgsfield los sonidos que faltaban (por prioridad: el
+rebuzno de la mula terca, los lentes que caen, la gorra, el murmullo del juicio, el destello del oro, el ala del cuervo, el
+oleaje de la ESC 1, los quintales de azogue, la barreta, la pella y la muela), 2–3 candidatas de los importantes, elegidas
+midiendo; un derrumbe estrepitoso y un punzón que se oiga. Montaje y medida en
+[`sonido_v2_2026-12-03.md`](sonido_v2_2026-12-03.md) §8. Ningún `e2-…`. Todo bajado o generado el 3 de diciembre de 2026 para
+este video. **Licencia de todo: `[VERIFICAR antes de publicar]`** (§6: una descarga del catálogo por video; términos de uso
+comercial y Content ID del catálogo de Epidemic Sound y de las salidas de Mirelo, sin confirmar).
+
+Medidas: duración, LUFS integrado (sin dato en los de menos de 0,5 s), pico en dBFS; del archivo final, en
+`public/compartido/audio/`. Mirelo es `mirelo_text_to_audio` (0,25 créditos por segundo según la tanda anterior).
+
+### 8.1 Elegidos
+
+| Pedido | Archivo | Origen (job o catálogo), prompt y tratamiento | Dura | LUFS | Pico |
+|---|---|---|---|---|---|
+| Rebuzno de la mula terca (s07) | `sfx/higgsfield/47-mula-rebuzno.mp3` | Mirelo, job `4b8d4c25-f494-4298-b7bc-739cad97d68e` (5 s): «one complete mule bray, about one second long: a high whinny-like intake followed by two hoarse honks, stubborn and annoyed, close, outdoors, then silence». Tramo 0–0,85 s (lo que cabe en la pausa) | 0,85 s | −18,6 | −3,5 |
+| Lentes que caen (s03, s08, s10) | `sfx/higgsfield/48-lentes-a.mp3` | catálogo Epidemic Sound `e4e41fff-c4b4-463c-a2f5-d11adc3b4c0e`: Sunglasses Down On Wooden Table; entero | 0,46 s | — | −0,5 |
+| Lentes, segundo par (s03) | `sfx/higgsfield/48-lentes-b.mp3` | catálogo Epidemic Sound `14c91f2b-1368-428e-a0d9-1e7441a98f70`: Reading Glasses Drop On Table; entero | 0,50 s | — | −0,5 |
+| Gorra (s03) | `sfx/higgsfield/49-gorra.mp3` | catálogo Epidemic Sound `4767969c-d8aa-482b-8ecc-6e1d01d55e6c`: Baseball Cap Throw On Table; entero (aproximación: gorra moderna) | 0,27 s | — | −2,0 |
+| Murmullo del juicio (s04) | `ambiente/higgsfield/14-murmullo-juicio.mp3` | Mirelo, job `e8039f44-48c3-4491-9249-0389d8b0ca75` (20 s): «low indistinct murmur of a small group of men in an 18th century colonial courtroom with stone walls, quiet whispers and shuffling, no intelligible words, no modern sounds». Bucle sin costura (1,5 s) y −30 LUFS (`bucles.json`) | 18,5 s | −30,4 | −10,1 |
+| Destello del oro (s03) | `sfx/higgsfield/50-destello-oro.mp3` | Mirelo, job `2b95e32a-9f26-4287-8feb-006cd8439a01` (2 s): «heavy gold chain dropped onto a neck and chest, short metallic jingle and a tiny bright sparkle ting at the end». Tramo 0,15–2,0 s | 1,85 s | −24,7 | −13,8 |
+| Ala del cuervo (s08) | `sfx/higgsfield/51-ala-cuervo.mp3` | catálogo Epidemic Sound `16d723c7-27e5-4cd4-9fe9-aeeceb255a66`: Wings Bird Wing Flaps Low 01; entero | 1,81 s | −28,0 | −11,0 |
+| Oleaje de la ESC 1 | `ambiente/higgsfield/04-costa-pisco.mp3` | el mismo ambiente del video (§4, pedido 4): no hizo falta bajar otro | — | — | — |
+| Quintales de azogue (s05) | `sfx/higgsfield/52-quintales-azogue.mp3` | Mirelo, job `9b0d7d92-3623-401b-a0ba-b0524397c997` (3 s): «two heavy leather sacks full of liquid mercury set down on a stone warehouse floor, dense dull thuds with a slight liquid slosh». Tramo 0,1–1,7 s | 1,60 s | −16,9 | −3,7 |
+| Barreta del mitayo (s04) | `sfx/higgsfield/53-barreta-a/b/c.mp3` | catálogo Epidemic Sound `02c552df-e546-4e4b-bc01-d34a7f779949`: Hammer Against Rock 01 (24 s); tres golpes sueltos, de 0,07, 0,52 y 0,97 s, de 0,35 s cada uno | 0,35 s | — | −0,3 a −1,0 |
+| Pella (s05) | `sfx/higgsfield/54-pella-pano.mp3` | Mirelo, job `e2d8777b-543a-4abf-b658-8343b44f59f4` (2 s): «squeezing a wet cloth full of thick metallic paste by hand, dense squelch and a few heavy drips». Tramo 0,8–2,0 s | 1,20 s | −26,2 | −4,7 |
+| Muela de la molienda (s05) | `sfx/higgsfield/55-muela-molienda.mp3` | catálogo Epidemic Sound `2dbaabf2-619d-4b58-b9cc-39b78a4890f4`: Millstone Cornmeal Turning Stone (30,9 s); tramo 10–13 s. Sin mula | 3,00 s | −22,4 | −10,5 |
+| Derrumbe de 1786 (s08) | `sfx/higgsfield/45-derrumbe-1786.mp3` | composición: cuerpo de Mirelo, job `545b4668-fd90-4f32-9969-c1e44179cc92` (6 s): «loud rockfall inside a mine tunnel: massive boulders break loose, crash and tumble down, heavy impacts and bouncing rocks, deep booming bass, then gravel and dust settling», tramo 1,6–4,1 s; más dos golpes del catálogo Epidemic Sound `6358c177-1c13-45d5-89fb-1c10baad8244` (Stone Wall Collapsing 01), tramos 2,2–2,9 s (en 0 s) y 4,95–6,05 s (el grande, en 0,80 s). Recortado a 1,70 s, normalizado a −3,5 dBFS de pico | 1,70 s | −18,2 | −3,7 |
+| Cola del derrumbe (s08) | `sfx/higgsfield/45-derrumbe-cola.mp3` | del mismo job `545b4668-…`, tramo 3,8–6,0 s (el polvo y la grava que se asientan) | 2,20 s | −25,3 | −9,3 |
+| Punzón sobre la barra (s05) | `sfx/higgsfield/46-punzon-golpe-eco.mp3` | Mirelo, job `f66965ff-8edb-4f53-b594-261967d94944` (3 s): «a single loud dry clank of a hammer striking a metal stamp into a bar of silver, short ringing tail and the reverb of a large stone workshop, nothing else». Tramo 0–1,4 s, saturación suave del ataque (tanh, +12 dB de densidad con el mismo pico) y eco de taller sintético (ruido con caída exponencial, RT60 ≈ 0,9 s, retardo 12 ms, sin graves, −10 dB) | 1,60 s | −17,6 | −0,3 |
+| Barras de Madrid (s03) | `sfx/higgsfield/56-barras-plata-pila.mp3` | recorte de `16-barras-plata` (§4, Mirelo `b4dbb3f1-…`): solo el golpe de la pila, 1,30–1,58 s | 0,28 s | — | −2,1 |
+
+### 8.2 Candidatas descartadas (medidas en la descarga; no se guardaron en el repo)
+
+| Para | Origen | Por qué no |
+|---|---|---|
+| Mula | Mirelo `d796dfa2-4f27-4a67-a225-cbb78390592b` (3 s, «a stubborn mule braying loudly, one long hee-haw mixed with a horse-like whinny, close, outdoors on a windy high plateau, no music») | casi muda: −36,2 LUFS |
+| Mula | Mirelo `764cb65f-1f11-426f-bfc3-fd12c521b225` (3 s, «close foley: a single mule bray, harsh nasal hee-haw that starts like a whinny and ends in wheezing honks, refusing to move, dry outdoor air») | el rebuzno empieza a 1,6 s y se corta al final |
+| Mula | Mirelo `0e110c18-9bab-4e3b-85a1-1229ca531b39` (4 s, «an angry mule snorts, stamps a hoof on dirt and brays once, stubborn, outdoors, close») | −36,5 LUFS |
+| Mula | Mirelo `8d7fabd3-f7c5-4326-a900-9511a2c0aaee` (5 s, «a single loud mule bray outdoors on a windy Andean plateau, short and complete, harsh and comic, no other animals, then quiet») | rebuzno de 2 s (1,3–3,5 s): no cabe en la pausa de 0,9 s |
+| Mula | catálogo `42f27d98-8489-48bc-960c-380181f46c11` (Donkey Braying, La Preciosita Mexico) | burro, y rebuznos largos |
+| Destello | Mirelo `74b7f089-4bd6-4374-a7fd-bf222dc648ee` (1 s, «a single short bright metallic glint of a gold chain catching the light, tiny high shimmer ting, very short, no reverb») | −34,3 LUFS, muy débil |
+| Quintales | Mirelo `8ddd2380-5978-4bd7-8e15-9f416c18b679` (3 s, «close foley: a very heavy leather bag set down on stone, deep soft thud, leather creak, dense weight») | −33,5 LUFS |
+| Quintales | catálogo `bf293413-77fd-44ef-803e-4e57144822ba` (Leather Holdall Place Down 01) | un solo golpe liviano |
+| Pella | Mirelo `8cef2d6e-c8d5-40f8-908d-7fc76b359bfb` (2 s, «a heavy wet lump of silver and mercury paste placed on a wooden board, dense squelch, thick metallic paste») | casi muda: −50,3 LUFS |
+| Murmullo | catálogo `412a8804-8eaa-4642-8d36-66425a62cb7f` (Public Place Hall People Walla, 121 s) | sala pública moderna; el generado suena a sala chica de piedra |
+| Derrumbe | Mirelo `10b55a1f-3cb8-4d60-a2c3-6ce200762160` (5 s, «violent mine cave-in: huge rocks crash down and bounce on rock, loud thunderous rumble, avalanche of stones, then trailing small pebbles and dust, deep bass, underground») | un rugido parejo de 5 s, sin forma (−14,6 LUFS) |
+| Derrumbe | catálogo `9550898b-42b0-4043-bc82-5a4767a40084` (Rocks Crash Falling Heavy Dusty) y `f636bb9d-2dc9-4e38-89c3-e427284b099b` (Avalanche Medium) | débil el primero; tramos de 9 s el segundo |
+| Punzón | Mirelo `a815884c-a946-4c78-9292-51bea451458c` (2 s, «a blacksmith hammer strikes a steel punch on a silver bar, one hard dry metallic clang with a short workshop echo») | golpe sin cola (−28,8 LUFS) |
+| Punzón | Mirelo `630916ab-4673-4861-969e-7a935d908582` (2 s, «hammer hits a steel stamp on a metal ingot on an anvil, sharp loud ringing clank, short reverb of a stone workshop») | varios golpes (0, 0,2, 0,7, 1,6 s) |
+| Punzón | Mirelo `7080e0b1-a8ab-49dd-961f-b5950dda2c51` (3 s, «one single hard strike of a steel hammer on a punch stamping a silver ingot on an anvil, bright metallic clang that rings and echoes in a stone foundry workshop, only one hit, then the echo fades») | dos golpes (0,85 y 2,0 s) |
+| Punzón | catálogo `0d010d4c-3986-409d-8841-85380aa6ce81` (Anvil Full Body Precise Attack 02) y `28410e22-e610-4886-bd0f-d1e5a02ddb63` (Anvil Indoors Mid Ranged 03) | yunque, no punzón; golpes en serie |
+
+Lo que sigue faltando: la campana de barro de la pella, la mula que mueve la muela, los papeles al mar de la s01.
+
+### 8.3 Créditos y tiempo
+
+18 generaciones de Mirelo (71 s pedidos; a 0,25 créditos por segundo serían 17,75) y 14 descargas del catálogo (sin costo en la
+tanda anterior). Saldo de Higgsfield (`balance`): 2719,67 al empezar, 2648,17 al terminar: −71,50, más de lo que explican las
+generaciones propias. No se revisó `transactions`, así que no se sabe si el resto es de otro agente en la misma cuenta o si
+Mirelo cuesta más ahora: **sin medir**. Tiempo humano: ninguno. Tiempo del agente: sin medir.

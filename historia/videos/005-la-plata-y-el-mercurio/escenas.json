@@ -2928,8 +2928,12 @@
     "amb0_d": 0.0,
     "amb0_h": 8.11,
     "amb1_d": 21.58,
-    "amb2_d": 7.61,
-    "amb2_h": 22.08
+    "amb1_h": 24.78,
+    "amb2_d": 25.28,
+    "amb3_d": 7.61,
+    "amb3_h": 22.08,
+    "amb4_d": 23.98,
+    "amb4_h": 26.08
    },
    "intencion": "",
    "props": {
@@ -5339,14 +5343,27 @@
      },
      {
       "nombre": "higgsfield/13-tono-sala-mesa",
+      "nivel": 0.181,
+      "desde_beat": "amb1_d",
+      "hasta_beat": "amb1_h"
+     },
+     {
+      "nombre": "higgsfield/13-tono-sala-mesa",
       "nivel": 0.187,
-      "desde_beat": "amb1_d"
+      "desde_beat": "amb2_d"
      },
      {
       "nombre": "higgsfield/02-cielo-altura-aves",
-      "nivel": 0.599,
-      "desde_beat": "amb2_d",
-      "hasta_beat": "amb2_h"
+      "nivel": 0.65,
+      "desde_beat": "amb3_d",
+      "hasta_beat": "amb3_h"
+     },
+     {
+      "nombre": "higgsfield/04-costa-pisco",
+      "nivel": 0.739,
+      "desde_beat": "amb4_d",
+      "hasta_beat": "amb4_h",
+      "rampa_s": 0.8
      }
     ]
    },
@@ -11156,6 +11173,12 @@
       "de": "golpe"
      },
      {
+      "en": 38.94,
+      "nombre": "higgsfield/50-destello-oro",
+      "volumen": 0.735,
+      "de": "monedas"
+     },
+     {
       "en": 42.34,
       "nombre": "higgsfield/36-pluma-a",
       "volumen": 0.097,
@@ -11169,8 +11192,8 @@
      },
      {
       "en": 51.62,
-      "nombre": "higgsfield/16-barras-plata",
-      "volumen": 0.133,
+      "nombre": "higgsfield/56-barras-plata-pila",
+      "volumen": 0.624,
       "de": "sonido"
      },
      {
@@ -11178,6 +11201,24 @@
       "nombre": "higgsfield/33-hoja-a",
       "volumen": 0.488,
       "de": "hoja"
+     },
+     {
+      "en": 58.26,
+      "nombre": "higgsfield/48-lentes-a",
+      "volumen": 0.429,
+      "de": "sonido"
+     },
+     {
+      "en": 58.29,
+      "nombre": "higgsfield/49-gorra",
+      "volumen": 0.488,
+      "de": "sonido"
+     },
+     {
+      "en": 59.21,
+      "nombre": "higgsfield/48-lentes-b",
+      "volumen": 0.337,
+      "de": "sonido"
      },
      {
       "en": 62.91,
@@ -11260,13 +11301,13 @@
      },
      {
       "nombre": "higgsfield/13-tono-sala-mesa",
-      "nivel": 0.19,
+      "nivel": 0.185,
       "desde_beat": "amb1_d",
       "hasta_beat": "amb1_h"
      },
      {
       "nombre": "higgsfield/13-tono-sala-mesa",
-      "nivel": 0.191,
+      "nivel": 0.181,
       "desde_beat": "amb2_d",
       "hasta_beat": "amb2_h"
      },
@@ -11277,7 +11318,7 @@
      },
      {
       "nombre": "higgsfield/03-plaza-lima-1707",
-      "nivel": 0.881,
+      "nivel": 1.0,
       "desde_beat": "amb4_d",
       "hasta_beat": "amb4_h"
      },
@@ -11338,7 +11379,9 @@
     "amb7_d": 44.21,
     "amb7_h": 53.92,
     "amb8_d": 72.47,
-    "amb8_h": 83.2
+    "amb8_h": 83.2,
+    "amb9_d": 72.47,
+    "amb9_h": 83.2
    },
    "intencion": "cada concepto llega con su imagen; al «Entonces», los tres pasos quedan juntos en el extremo izquierdo del riel",
    "props": {
@@ -14852,15 +14895,75 @@
       "de": "sonido"
      },
      {
+      "en": 47.28,
+      "nombre": "higgsfield/53-barreta-a",
+      "volumen": 0.427,
+      "de": "sonido"
+     },
+     {
       "en": 47.46,
       "nombre": "higgsfield/18-piedritas-d",
       "volumen": 0.304,
       "de": "sonido"
      },
      {
+      "en": 47.94,
+      "nombre": "higgsfield/53-barreta-b",
+      "volumen": 0.508,
+      "de": "sonido"
+     },
+     {
+      "en": 48.61,
+      "nombre": "higgsfield/53-barreta-c",
+      "volumen": 0.546,
+      "de": "sonido"
+     },
+     {
+      "en": 49.28,
+      "nombre": "higgsfield/53-barreta-a",
+      "volumen": 0.508,
+      "de": "sonido"
+     },
+     {
+      "en": 49.94,
+      "nombre": "higgsfield/53-barreta-b",
+      "volumen": 0.508,
+      "de": "sonido"
+     },
+     {
+      "en": 50.61,
+      "nombre": "higgsfield/53-barreta-c",
+      "volumen": 0.546,
+      "de": "sonido"
+     },
+     {
+      "en": 51.28,
+      "nombre": "higgsfield/53-barreta-a",
+      "volumen": 0.261,
+      "de": "sonido"
+     },
+     {
       "en": 51.68,
       "nombre": "higgsfield/18-piedritas-a",
       "volumen": 0.057,
+      "de": "sonido"
+     },
+     {
+      "en": 51.94,
+      "nombre": "higgsfield/53-barreta-b",
+      "volumen": 0.508,
+      "de": "sonido"
+     },
+     {
+      "en": 52.61,
+      "nombre": "higgsfield/53-barreta-c",
+      "volumen": 0.546,
+      "de": "sonido"
+     },
+     {
+      "en": 53.28,
+      "nombre": "higgsfield/53-barreta-a",
+      "volumen": 0.157,
       "de": "sonido"
      },
      {
@@ -14970,30 +15073,30 @@
      },
      {
       "nombre": "higgsfield/13-tono-sala-mesa",
-      "nivel": 0.189,
+      "nivel": 0.185,
       "desde_beat": "amb2_d",
       "hasta_beat": "amb2_h"
      },
      {
       "nombre": "higgsfield/13-tono-sala-mesa",
-      "nivel": 0.187,
+      "nivel": 0.186,
       "desde_beat": "amb3_d",
       "hasta_beat": "amb3_h"
      },
      {
       "nombre": "higgsfield/13-tono-sala-mesa",
-      "nivel": 0.185,
+      "nivel": 0.188,
       "desde_beat": "amb4_d"
      },
      {
       "nombre": "higgsfield/01-viento-puna",
-      "nivel": 0.82,
+      "nivel": 0.775,
       "desde_beat": "amb5_d",
       "hasta_beat": "amb5_h"
      },
      {
       "nombre": "higgsfield/11-patio-obraje",
-      "nivel": 0.979,
+      "nivel": 1.0,
       "desde_beat": "amb6_d",
       "hasta_beat": "amb6_h"
      },
@@ -15006,9 +15109,15 @@
      },
      {
       "nombre": "higgsfield/10-sala-consejo-indias",
-      "nivel": 0.64,
+      "nivel": 0.655,
       "desde_beat": "amb8_d",
       "hasta_beat": "amb8_h"
+     },
+     {
+      "nombre": "higgsfield/14-murmullo-juicio",
+      "nivel": 0.539,
+      "desde_beat": "amb9_d",
+      "hasta_beat": "amb9_h"
      }
     ]
    },
@@ -15077,8 +15186,8 @@
     "amb16_d": 46.04,
     "amb16_h": 56.36,
     "amb17_d": 56.11,
-    "amb17_h": 74.07,
-    "amb18_d": 73.57,
+    "amb17_h": 73.56,
+    "amb18_d": 73.06,
     "amb18_h": 76.57,
     "amb19_d": 76.07,
     "amb19_h": 81.0,
@@ -18490,7 +18599,7 @@
          "x": 620,
          "y": 700,
          "w": 460,
-         "en": 72.3,
+         "en": 73.41,
          "entra": "crece",
          "z": 0.3,
          "dura": 0.3,
@@ -18503,12 +18612,12 @@
          "x": 760,
          "y": 520,
          "w": 220,
-         "en": 72.2,
+         "en": 73.21,
          "entra": "arriba",
          "z": 0.4,
          "dura": 0.25,
          "peso": "tenso",
-         "sale": 73.7
+         "sale": 74.75999999999999
         },
         {
          "tipo": "imagen",
@@ -18516,7 +18625,7 @@
          "x": 1340,
          "y": 690,
          "w": 300,
-         "en": 73.2,
+         "en": 74.16,
          "entra": "cae",
          "z": 0.3,
          "piso": true
@@ -21021,6 +21130,12 @@
       "de": "tic"
      },
      {
+      "en": 11.52,
+      "nombre": "higgsfield/52-quintales-azogue",
+      "volumen": 0.093,
+      "de": "sonido"
+     },
+     {
       "en": 17.75,
       "nombre": "higgsfield/17-monedas-madera-a",
       "volumen": 0.159,
@@ -21033,9 +21148,21 @@
       "de": "hoja"
      },
      {
+      "en": 25.18,
+      "nombre": "higgsfield/55-muela-molienda",
+      "volumen": 0.067,
+      "de": "sonido"
+     },
+     {
       "en": 27.67,
       "nombre": "higgsfield/23-mercurio",
       "volumen": 0.286,
+      "de": "sonido"
+     },
+     {
+      "en": 35.68,
+      "nombre": "higgsfield/54-pella-pano",
+      "volumen": 0.207,
       "de": "sonido"
      },
      {
@@ -21052,9 +21179,9 @@
       "de": "sonido"
      },
      {
-      "en": 72.4,
-      "nombre": "higgsfield/26-punzon-barra-b",
-      "volumen": 0.143,
+      "en": 73.46,
+      "nombre": "higgsfield/46-punzon-golpe-eco",
+      "volumen": 0.509,
       "de": "golpe"
      },
      {
@@ -21175,7 +21302,7 @@
      },
      {
       "nombre": "higgsfield/13-tono-sala-mesa",
-      "nivel": 0.185,
+      "nivel": 0.182,
       "desde_beat": "amb2_d",
       "hasta_beat": "amb2_h"
      },
@@ -21187,7 +21314,7 @@
      },
      {
       "nombre": "higgsfield/13-tono-sala-mesa",
-      "nivel": 0.186,
+      "nivel": 0.188,
       "desde_beat": "amb4_d",
       "hasta_beat": "amb4_h"
      },
@@ -21199,7 +21326,7 @@
      },
      {
       "nombre": "higgsfield/13-tono-sala-mesa",
-      "nivel": 0.189,
+      "nivel": 0.186,
       "desde_beat": "amb6_d",
       "hasta_beat": "amb6_h"
      },
@@ -21216,13 +21343,13 @@
      },
      {
       "nombre": "higgsfield/01-viento-puna",
-      "nivel": 0.242,
+      "nivel": 0.338,
       "desde_beat": "amb9_d",
       "hasta_beat": "amb9_h"
      },
      {
       "nombre": "higgsfield/01-viento-puna",
-      "nivel": 0.927,
+      "nivel": 0.714,
       "desde_beat": "amb10_d",
       "hasta_beat": "amb10_h"
      },
@@ -21234,7 +21361,7 @@
      },
      {
       "nombre": "higgsfield/09-ingenio-amalgamacion",
-      "nivel": 0.472,
+      "nivel": 0.454,
       "desde_beat": "amb12_d",
       "hasta_beat": "amb12_h"
      },
@@ -21253,7 +21380,7 @@
      },
      {
       "nombre": "higgsfield/07-horno-desazogar",
-      "nivel": 0.462,
+      "nivel": 0.396,
       "desde_beat": "amb15_d",
       "hasta_beat": "amb15_h",
       "rampa_s": 0.4
@@ -21267,19 +21394,19 @@
      },
      {
       "nombre": "higgsfield/07-horno-desazogar",
-      "nivel": 0.73,
+      "nivel": 0.734,
       "desde_beat": "amb17_d",
       "hasta_beat": "amb17_h"
      },
      {
       "nombre": "higgsfield/07-horno-desazogar",
-      "nivel": 0.327,
+      "nivel": 0.21,
       "desde_beat": "amb18_d",
       "hasta_beat": "amb18_h"
      },
      {
       "nombre": "higgsfield/07-horno-desazogar",
-      "nivel": 0.74,
+      "nivel": 0.73,
       "desde_beat": "amb19_d",
       "hasta_beat": "amb19_h"
      },
@@ -21291,13 +21418,13 @@
      },
      {
       "nombre": "higgsfield/05-playa-noche",
-      "nivel": 0.752,
+      "nivel": 1.0,
       "desde_beat": "amb21_d",
       "hasta_beat": "amb21_h"
      },
      {
       "nombre": "higgsfield/06-interior-mina",
-      "nivel": 0.927,
+      "nivel": 1.0,
       "desde_beat": "amb22_d",
       "hasta_beat": "amb22_h"
      }
@@ -29665,7 +29792,7 @@
           "desfase": 0,
           "bucle": false,
           "semilla": 1,
-          "arranca": 86.28,
+          "arranca": 87.61,
           "pausas": [
            [
             88.74,
@@ -30305,6 +30432,12 @@
       "de": "golpe"
      },
      {
+      "en": 87.98,
+      "nombre": "higgsfield/47-mula-rebuzno",
+      "volumen": 0.722,
+      "de": "sonido"
+     },
+     {
       "en": 90.34,
       "nombre": "higgsfield/33-hoja-d",
       "volumen": 0.213,
@@ -30338,24 +30471,24 @@
      },
      {
       "nombre": "higgsfield/13-tono-sala-mesa",
-      "nivel": 0.187,
+      "nivel": 0.188,
       "desde_beat": "amb1_d",
       "hasta_beat": "amb1_h"
      },
      {
       "nombre": "higgsfield/13-tono-sala-mesa",
-      "nivel": 0.188,
+      "nivel": 0.187,
       "desde_beat": "amb2_d"
      },
      {
       "nombre": "higgsfield/02-cielo-altura-aves",
-      "nivel": 1.0,
+      "nivel": 0.533,
       "desde_beat": "amb3_d",
       "hasta_beat": "amb3_h"
      },
      {
       "nombre": "higgsfield/01-viento-puna",
-      "nivel": 1.0,
+      "nivel": 0.825,
       "desde_beat": "amb4_d",
       "hasta_beat": "amb4_h"
      }
@@ -36362,6 +36495,12 @@
       "de": "sello"
      },
      {
+      "en": 49.02,
+      "nombre": "higgsfield/48-lentes-a",
+      "volumen": 0.192,
+      "de": "sonido"
+     },
+     {
       "en": 50.33,
       "nombre": "carpeta",
       "volumen": 0.45,
@@ -36383,6 +36522,12 @@
       "en": 67.02,
       "nombre": "higgsfield/43-gato-roce-papel",
       "volumen": 0.575,
+      "de": "sonido"
+     },
+     {
+      "en": 67.42,
+      "nombre": "higgsfield/51-ala-cuervo",
+      "volumen": 0.414,
       "de": "sonido"
      },
      {
@@ -36410,24 +36555,30 @@
       "de": "hoja"
      },
      {
-      "en": 95.39,
+      "en": 94.76,
       "nombre": "higgsfield/19-crujido-roca-c",
-      "volumen": 0.203,
+      "volumen": 0.033,
       "de": "sonido",
-      "dura": 1.87
+      "dura": 0.99
      },
      {
-      "en": 95.64,
-      "nombre": "higgsfield/22-tierra-polvo",
-      "volumen": 0.548,
+      "en": 95.45,
+      "nombre": "higgsfield/19-crujido-roca-c",
+      "volumen": 0.181,
+      "de": "sonido",
+      "dura": 0.4
+     },
+     {
+      "en": 95.45,
+      "nombre": "higgsfield/45-derrumbe-1786",
+      "volumen": 1.0,
       "de": "sonido"
      },
      {
-      "en": 96.36,
-      "nombre": "higgsfield/21-retumbo-derrumbe",
-      "volumen": 0.208,
-      "de": "sonido",
-      "dura": 1.1
+      "en": 96.85,
+      "nombre": "higgsfield/45-derrumbe-cola",
+      "volumen": 0.217,
+      "de": "sonido"
      },
      {
       "en": 97.65,
@@ -36568,12 +36719,12 @@
      },
      {
       "nombre": "higgsfield/13-tono-sala-mesa",
-      "nivel": 0.188,
+      "nivel": 0.187,
       "desde_beat": "amb1_d"
      },
      {
       "nombre": "higgsfield/06-interior-mina",
-      "nivel": 1.0,
+      "nivel": 0.991,
       "desde_beat": "amb2_d",
       "hasta_beat": "amb2_h",
       "rampa_s": 1.5
@@ -48413,6 +48564,12 @@
       "de": "pluma"
      },
      {
+      "en": 39.96,
+      "nombre": "higgsfield/48-lentes-a",
+      "volumen": 0.114,
+      "de": "sonido"
+     },
+     {
       "en": 55.93,
       "nombre": "higgsfield/33-hoja-c",
       "volumen": 0.365,
@@ -49590,13 +49747,13 @@
      },
      {
       "nombre": "higgsfield/12-imprenta-londres-b",
-      "nivel": 0.932,
+      "nivel": 1.0,
       "desde_beat": "amb2_d",
       "hasta_beat": "amb2_h"
      },
      {
       "nombre": "higgsfield/05-playa-noche",
-      "nivel": 0.993,
+      "nivel": 1.0,
       "desde_beat": "amb3_d",
       "hasta_beat": "amb3_h",
       "rampa_s": 1.5

@@ -42,6 +42,7 @@ A = {
     "puna": H + "01-viento-puna", "aves": H + "02-cielo-altura-aves", "lima": H + "03-plaza-lima-1707", "pisco": H + "04-costa-pisco",
     "playa": H + "05-playa-noche", "mina": H + "06-interior-mina", "horno": H + "07-horno-desazogar", "fuego": H + "08-fuego-clandestino",
     "ingenio": H + "09-ingenio-amalgamacion", "sala": H + "10-sala-consejo-indias", "obraje": H + "11-patio-obraje", "imprenta": H + "12-imprenta-londres-b",
+    "murmullo": H + "14-murmullo-juicio",
 }
 
 
@@ -81,6 +82,36 @@ def capa(s, vid, src=None, tipo=None, n=0):
     if len(hall) <= n:
         raise SystemExit(f"{s}: la ventana {vid} no trae la capa {src or tipo} n.º {n}")
     return hall[n]
+
+
+def pieza(s, pid):
+    hall = [p_ for p_ in DATOS[s]["props"]["piezas"] if p_.get("id") == pid]
+    if not hall:
+        raise SystemExit(f"{s}: no encuentro la pieza {pid}")
+    return hall[0]
+
+
+def aterriza(c):
+    """Segundo en que una capa que entra «cae» toca la mesa (Mesa/Escena.tsx: `tramo(t, en, dura)`, dura 0,6 por defecto)."""
+    return round(c["en"] + (c.get("dura") or 0.6), 2)
+
+
+def respiro_de(s, t):
+    """El respiro de la escena que contiene el segundo `t`."""
+    for k in range(len(ESC[s].respiros)):
+        a, b = R(s, k)
+        if a <= t <= b:
+            return a, b
+    raise SystemExit(f"{s}: el segundo {t:.2f} no cae en un respiro")
+
+
+def lentes(s, pid, motivo):
+    """Los lentes de la exageración caen DESPUÉS de los gestos (Recorte.tsx: `Pegado` toca en `lentesEn`, el segundo par 0,95 s
+    después si la cadena es grande, 0,65 si no): un clic de plástico por par, alternando las dos tomas."""
+    x = pieza(s, pid)["exagera"]
+    n = min(x.get("lentes") or 1, len(x.get("puesta") or [1]))
+    paso = 0.95 if x.get("nivel") == 3 else 0.65
+    return [Efe(H + f"48-lentes-{'ab'[k % 2]}", x["lentesEn"] + k * paso, "mascota", motivo if k == 0 else "el segundo par", db=-2) for k in range(n)]
 
 
 def mascota(s, especie, pose, n=0, donde=None):
@@ -188,7 +219,11 @@ PLAN[s] = p
 s = "s01"
 p = PlanEscena(motivo="Quito: viento de altura con un pájaro lejano mientras la cámara está en la foto. El informe secreto es mesa (seca). "
                       "El gato roba y come: foley, no música (la música le da su motivo; el foley, el cuerpo).")
-p.ambientes = con_mesa(s, [mundo(s, "V_QUITO", "aves", motivo="Quito, 1735: viento de altura y aves lejanas (las aves y nubes de la imagen)")])
+barco = pieza(s, "BARCO44")["en"]
+r_mar = respiro_de(s, barco)
+# el viaje de 1736 a 1744 se recorre en el respiro (el barco cruza el riel): se oye el mar, como una ventana corta que se va con la voz
+mar = Amb(A["pisco"], barco - 1.0, r_mar[1] + 0.4, 0.7, 0.8, "el viaje de 1736 a 1744, en el respiro: el oleaje del barco que cruza (auditoría §4)")
+p.ambientes = con_mesa(s, [mundo(s, "V_QUITO", "aves", motivo="Quito, 1735: viento de altura y aves lejanas (las aves y nubes de la imagen)"), mar])
 p.efectos = [
     Efe(H + "41-gato-pasos-b", mascota(s, "gato", "camina", 1), "mascota", "el gato llega"),
     Efe(H + "42-gato-come", mascota(s, "gato", "roba-pescado"), "mascota", "muerde y come (croquetas, no pescado: aproximación)", db=-2),
@@ -221,16 +256,22 @@ p.ambientes = con_mesa(s, [mundo(s, "V_LIMA", "lima", motivo="Lima, 1707: plaza 
                            mundo(s, "V_PISCO", "pisco", motivo="la costa de Pisco de día: oleaje y viento"),
                            mundo(s, "V_MADRID", "sala", motivo="Madrid, el Consejo de Indias: sala de piedra")])
 thug = gen(s, "golpe", 0)
+brillo = gen(s, "monedas", 0)
+# el destello: la cadena le cae al pecho y brilla (el cuadro del brillo), en el respiro donde la música se corta; el archivo llega a su
+# tintineo a los 0,15 s
 p.reglas = {("golpe", 0): {"nombre": H + "30-cadena-oro", "cat": "mundo", "esperado": thug, "en": thug},
-            ("monedas", 0): None}
-p.quitados = {("monedas", 0): "el destello del oro: no hay sonido de destello (falta); la cadena ya suena"}
+            ("monedas", 0): {"nombre": H + "50-destello-oro", "cat": "mundo", "esperado": brillo, "en": brillo - 0.15, "db": -4}}
 plata = W(s, "millones de pesos en plata")
+gorra = next(u["en"] for u in pieza(s, "CASTELL")["utileria"]["piezas"] if u["cual"] == "gorra")
 p.efectos = [
     Efe(H + "14-crujido-casco-a", capa(s, "V_PISCO", "fragata-francesa-costado")["en"] + 0.4, "mundo", "entra el primer barco"),
     Efe(H + "14-crujido-casco-b", capa(s, "V_PISCO", "fragata-francesa-tres-cuartos")["en"] + 0.4, "mundo", "el segundo"),
     Efe(H + "14-crujido-casco-c", capa(s, "V_PISCO", "navio-frances")["en"] + 0.4, "mundo", "el tercero"),
     Efe(H + "15-remos-a", capa(s, "V_PISCO", "lancha-fardos")["mueve"][0]["en"], "mundo", "la lancha va a la costa", db=-2),
-    Efe(H + "16-barras-plata", plata["h"] + 0.1, "mundo", "la pila de barras se asienta, después de la cifra y por debajo de la voz", db=-3),
+    # la pila de barras de Madrid: el golpe de metal (lo más fuerte del archivo, recortado) en el hueco de 0,3 s después de «plata»
+    Efe(H + "56-barras-plata-pila", calla(s, plata["h"], sosten=0.15) + 0.02, "mundo", "las barras de Madrid: el golpe de la pila (0,28 s), en el hueco de 0,3 s después de «plata»"),
+    *lentes(s, "CASTELL", "Castelldosrius exagerado: los lentes caen sobre la cara (un clic de plástico)"),
+    Efe(H + "49-gorra", gorra + 0.03, "mascota", "y la gorra", db=-3),
 ]
 PLAN[s] = p
 
@@ -245,7 +286,8 @@ mina = mundo(s, "V_MINA", "mina", hasta=lamp + 0.35, rampa=0.6, motivo="la mita:
 p.ambientes = con_mesa(s, [mundo(s, "V_PUEBLO", "puna", motivo="el pueblo andino: viento de puna con ráfagas"),
                            mundo(s, "V_REPARTO", "obraje", nivel=0.55, motivo="el patio del obraje: cascos y un burro (no mula: aproximación); más bajo por los rebuznos"),
                            mina,
-                           mundo(s, "V_JUICIO", "sala", nivel=0.6, motivo="la sala del juicio de residencia (sin murmullo: falta)")])
+                           [mundo(s, "V_JUICIO", "sala", nivel=0.6, motivo="la sala del juicio de residencia"),
+                            mundo(s, "V_JUICIO", "murmullo", nivel=0.55, motivo="el murmullo de la sala del juicio (generado, sin palabras)")]])
 # la mina se va con la lámpara; la mesa vuelve ahí mismo (no espera a la cámara)
 for m in p.ambientes:
     if m.nombre == MESA and m.desde is not None and abs(m.desde - (mina.hasta - mina.rampa)) < 0.01:
@@ -254,6 +296,12 @@ mita = F(s, "Y estaba la mita")
 ex = gen(s, "monedas", 0)
 sob = gen(s, "golpe", 0)
 fajos = [capa(s, "V_JUICIO", "fajo-billetes", n=k)["en"] for k in range(3)]
+# la barreta del mitayo: el golpe es el cuadro 5 de 8 (índice 4: la barra contra la roca, con esquirlas). `pasoCiclo` (Mesa/ciclo.ts):
+# índice = ⌊(t − arranca)·cps⌋ + desfase, módulo 8 → golpea cuando ⌊(t − arranca)·cps⌋ ≡ 4 − desfase (mód 8). Un golpe por ciclo,
+# mientras la lámpara está prendida
+cu = capa(s, "V_MINA", "mitayo-barreta")["cuadros"]
+golpes = [round(cu["arranca"] + ((4 - cu.get("desfase", 0)) % 8 + 8 * m) / cu["cps"], 2) for m in range(60)]
+golpes = [g for g in golpes if V(s, "V_MINA")[0] < g < lamp - 0.2 and not any(a <= g <= b for a, b in cu.get("pausas", []))]
 p.reglas = {("monedas", 0): {"nombre": H + "17-monedas-bolsa-b", "cat": "mundo", "esperado": ex, "en": ex, "db": -4},
             ("golpe", 0): {"nombre": H + "31-fajos-a", "cat": "mundo", "esperado": sob, "en": fajos[0] + 0.35}}
 p.efectos = [
@@ -266,6 +314,7 @@ p.efectos = [
     # en lo oscuro, después de que la llama se ahoga; se corta con fundido antes de «Unos años antes»
     Efe(H + "19-crujido-roca-a", lamp + 0.55, "motivo", "PRIMER crujido de la roca: el motivo del episodio, en lo oscuro, cuando la lámpara ya se apagó", db=-2,
         dura=round(W(s, "Unos años antes")["d"] + 0.1 - (lamp + 0.55), 2)),
+    *[Efe(H + f"53-barreta-{'abc'[k % 3]}", g, "mundo", "la barreta del mitayo contra la roca, con el cuadro del golpe (bajo la voz)", db=-4) for k, g in enumerate(golpes)],
     Efe(H + "31-fajos-b", fajos[1] + 0.35, "mundo", "el segundo fajo del soborno"),
     Efe(H + "31-fajos-c", fajos[2] + 0.35, "mundo", "el tercero"),
 ]
@@ -282,7 +331,10 @@ boca = baja_en(mundo(s, "V_BOCA", "puna", motivo="la boca de la mina: viento de 
 ingenio = baja_en(mundo(s, "V_INGENIO", "ingenio", motivo="el ingenio: la muela de piedra que gira (sin mula: aproximación)"), *rs[1])
 fuego = capa(s, "V_HORNO", tipo="fuego")["en"]
 horno = baja_en(mundo(s, "V_HORNO", "horno", desde=fuego - 0.15, rampa=0.4, motivo="el horno de desazogar: el rugido entra con la llama"), *rs[2])
-fundi = baja_en(mundo(s, "V_FUNDICION", "horno", nivel=0.7, motivo="la fundición: el mismo fuego, más bajo (no se puede hacer más grave en el motor)"), *rs[3])
+golpe5 = capa(s, "V_FUNDICION", "barra-marcada")["en"] + 0.05      # el punzón toca la barra (entra «arriba» en 0,25 s)
+# el fuego de la fundición se baja desde un poco antes del golpe del punzón y durante el respiro: el golpe se oye solo
+fundi = baja_en(mundo(s, "V_FUNDICION", "horno", nivel=0.7, motivo="la fundición: el mismo fuego, más bajo (no se puede hacer más grave en el motor)"),
+                golpe5 - 0.4, rs[3][1], factor=0.3, motivo="el golpe del punzón y el respiro protagonista: el fuego se aparta")
 p.ambientes = con_mesa(s, [boca, ingenio, horno, fundi,
                            mundo(s, "V_NOCHE", "fuego", motivo="a escondidas, de noche: fuego chico y cercano"),
                            mundo(s, "V_PLAYA", "playa", motivo="una playa de noche: olas chicas (el respiro de 5 s es del mar)"),
@@ -292,9 +344,14 @@ merc = W(s, "con mercurio")
 punz = gen(s, "golpe", 0)
 roca = capa(s, "V_ROCA", tipo="caida")["datos"]["rachas"]
 lancha = capa(s, "V_PLAYA", "lancha-pinas-noche")
-p.reglas = {("golpe", 0): {"nombre": H + "26-punzon-barra-b", "cat": "golpe", "esperado": punz, "en": capa(s, "V_FUNDICION", "punzon-martillo")["en"] + 0.2, "db": -2}}
+# el punzón golpea la barra en la pausa después de «salía con su sello» (el motor lo mueve ahí desde el 3 de diciembre): un golpe seco
+# con eco de taller, al tope de pico (−6 dBFS)
+p.reglas = {("golpe", 0): {"nombre": H + "46-punzon-golpe-eco", "cat": "golpe", "esperado": punz, "en": golpe5, "db": 6}}
 p.efectos = [
     Efe(H + "17-monedas-madera-a", capa(s, "V_BOCA", "bolsa-monedas")["en"] + 0.35, "mundo", "la bolsa del adelanto cae en el almacén", db=-5),
+    Efe(H + "52-quintales-azogue", aterriza(capa(s, "V_BOCA", "quintales-azogue")) - 0.5, "mundo", "los quintales de azogue se apoyan en el almacén (el golpe grande cuando tocan, en la pausa)", db=-3),
+    Efe(H + "55-muela-molienda", aterriza(capa(s, "V_INGENIO", "mineral-molido")) - 0.3, "tenue", "la muela muele el mineral («se molía»), bajo la voz"),
+    Efe(H + "54-pella-pano", aterriza(capa(s, "V_HORNO", "pella-en-pano")) - 0.1, "tenue", "la pella se exprime en el paño, bajo la voz", db=2),
     Efe(H + "23-mercurio", max(gota - 0.05, merc["h"] + 0.05), "mundo", "el mercurio: gotas de metal pesado, con la gota que aparece (después de la palabra)"),
     Efe(H + "25-llama-prende", fuego, "tenue", "la llama del horno prende, bajo «y después se calentaba»: tenue y corta (no tapa la voz)", dura=1.0),
     Efe(H + "24-vapor-siseo", capa(s, "V_HORNO", tipo="particulas")["en"], "tenue", "el vapor del mercurio bajo la campana de barro"),
@@ -338,19 +395,27 @@ p.ambientes = con_mesa(s, [mundo(s, "V_CUZCO", "aves", nivel=0.8, motivo="el Cuz
 eq = [capa(s, "V_ABOLIDO", tipo="equis", n=k)["en"] for k in range(2)]
 p.reglas = {("golpe", 0): {"nombre": H + "28-tachon-a", "cat": "mesa", "esperado": gen(s, "golpe", 0), "en": eq[0], "db": -3},
             ("golpe", 1): {"nombre": H + "28-tachon-b", "cat": "mesa", "esperado": gen(s, "golpe", 1), "en": eq[1], "db": -7}}
+mula = capa(s, "V_ABOLIDO", "mula-terca")["cuadros"]
+p.efectos = [
+    # el rebuzno de la mula terca: la boca se abre en el cuadro 4 de 8 (pasoCiclo, sin bucle), en la pausa después de «siguió»
+    Efe(H + "47-mula-rebuzno", round(mula["arranca"] + 3 / mula["cps"], 2), "mundo", "la mula terca se planta y rebuzna: la venta forzada siguió (remate con humor); por encima de la música de la rebelión", db=6),
+]
 PLAN[s] = p
 
 # ───────────────────────── ESC 8 · Residencias que no castigaban ─────────────────────────
 s = "s08"
 p = PlanEscena(motivo="La máquina que no castiga: todos los sellos son el mismo, secos, sin eco y al mismo nivel, también el de SIN PENA "
-                      "REGISTRADA (anempatía). La mascota 8: pasos, roce de patas, aleteo. Una reja con los tres presos. El derrumbe de "
-                      "1786: el tercer crujido cuando cede, la tierra, UN solo retumbo sordo y lejano y después piedritas y el goteo de la mina.",
+                      "REGISTRADA (anempatía). La mascota 8: pasos, roce de patas, aleteo, el ala que tapa los ojos. Una reja con los tres presos. El "
+                      "derrumbe de 1786 (decisión de Gerson del 3 de diciembre: «estrepitoso y fuerte»): el tercer crujido cuando la roca "
+                      "cede, como anuncio; en el respiro, las rocas que caen y rebotan, con cuerpo en graves, lo más fuerte del episodio; "
+                      "después, bajo la voz, el polvo y las piedritas, y el goteo de la mina.",
                sello_seco=True)
 der = V(s, "V_DERRUMBE")
 cede = capa(s, "V_DERRUMBE", "derrumbe-2-cede")["en"]
 polvo = capa(s, "V_DERRUMBE", "derrumbe-3-polvo")["en"]
 escombro = capa(s, "V_DERRUMBE", "derrumbe-4-escombro")["en"]
 abajo, vuelve = W(s, "se vino abajo")["h"], W(s, "Un viejo minero")["d"]
+cae = max(calla(s, abajo), capa(s, "V_DERRUMBE", tipo="particulas")["en"])   # el polvo de la imagen y el fin de «se vino abajo»
 p.ambientes = con_mesa(s, [mundo(s, "V_DERRUMBE", "mina", hasta=der[1] + 2.6, rampa=1.5,
                                  motivo="el derrumbe y después el goteo de la mina de la ESC 4, que se queda 2 s más que la imagen (decisión: el eco del derrumbe)")])
 p.efectos = [
@@ -359,16 +424,21 @@ p.efectos = [
     Efe(H + "43-gato-roce-papel", mascota(s, "gato", "sienta"), "mascota", "el gato se sienta sobre el papel"),
     Efe(H + "43-gato-roce-papel", mascota(s, "gato", "patas-adelante"), "mascota", "estira las patas sobre el papel", db=1),
     Efe(H + "27-reja-cierra", R(s, 2)[0] + 0.1, "mundo", "los tres empleados presos: la reja, en el respiro", db=-3),
-    # la imagen cede mientras la voz dice «se vino abajo»: el crujido espera el fin de la frase (llega tarde, como de lejos) y todo
-    # el derrumbe ocupa el respiro; el retumbo se corta con fundido cuando vuelve la voz («Un viejo minero»)
-    Efe(H + "19-crujido-roca-c", abajo + 0.05, "motivo", "TERCER crujido: la roca cede (el motivo se cumple), al terminar «se vino abajo»", db=1,
-        dura=round(vuelve - (abajo + 0.05), 2)),
-    Efe(H + "22-tierra-polvo", max(polvo, abajo + 0.3), "mundo", "roce de tierra y polvo", db=-2),
-    Efe(H + "21-retumbo-derrumbe", max(escombro, abajo + 0.6), "golpe", "UN solo retumbo, sordo y lejano, sin trueno",
-        dura=round(vuelve + 0.2 - max(escombro, abajo + 0.6), 2)),
-    Efe(H + "18-piedritas-d", escombro + 1.6, "mundo", "piedritas después del retumbo", db=-6),
+    Efe(H + "51-ala-cuervo", mascota(s, "cuervo", "tapa-ojos"), "mascota", "el cuervo se tapa los ojos con un ala", db=-2),
+    *lentes(s, "AMAT_R", "Amat exagerado: los lentes caen (un clic de plástico)"),
+    # decisión de Gerson del 3 de diciembre (cambia la de la auditoría, «sin golpe de efecto»): el derrumbe se siente. El tercer crujido
+    # anuncia con la imagen que cede (bajo «se vino abajo»: cuida_voz lo deja bajo la voz) y empalma con la caída; las rocas caen y
+    # rebotan en el respiro, con el golpe grande sobre el escombro de la imagen (0,95 s después del comienzo del archivo); se apagan
+    # antes de «Un viejo minero» y la cola de polvo y piedritas sigue debajo de la voz
+    Efe(H + "19-crujido-roca-c", cede, "motivo", "TERCER crujido, el anuncio: la roca cede en la imagen, bajo «se vino abajo» (cuida_voz lo deja bajo la voz)", db=-5, dura=round(cae + 0.3 - cede, 2)),
+    Efe(H + "19-crujido-roca-c", cae, "motivo", "y se quiebra entero cuando la voz calla: el crujido abre la caída", dura=0.4),
+    Efe(H + "45-derrumbe-1786", cae, "derrumbe", "el derrumbe: rocas que caen y rebotan, avalancha de piedra, cuerpo en graves; lo más fuerte del episodio"),
+    Efe(H + "45-derrumbe-cola", cae + 1.4, "mundo", "la cola: polvo y piedritas que se asientan, bajo la voz", db=-2),
+    Efe(H + "18-piedritas-d", escombro + 1.6, "mundo", "piedritas después del derrumbe", db=-6),
     Efe(H + "18-piedritas-c", escombro + 2.8, "mundo", "y otras, más lejos", db=-9),
 ]
+if abs(cae + 0.95 - escombro) > 0.4:
+    raise SystemExit(f"s08: el golpe grande del derrumbe ({cae + 0.95:.2f} s) ya no cae sobre el escombro de la imagen ({escombro:.2f} s)")
 PLAN[s] = p
 
 # ───────────────────────── ESC 9 · La cuenta de la colonia ─────────────────────────
@@ -399,6 +469,7 @@ gato_n = mascota(s, "gato", "camina", 1)
 p.efectos = [
     Efe(H + "38-cuervo-aleteo-b", mascota(s, "cuervo", "vuela", 1), "mascota", "el cuervo llega", db=-3),
     Efe(H + "44-roce-tela", mascota(s, "cuervo", "banda"), "mascota", "se pone la banda del oficial (roce de tela)"),
+    *lentes(s, "PEZUELA", "Pezuela exagerado: los lentes caen (un clic de plástico)"),
     Efe(H + "38-cuervo-aleteo-a", mascota(s, "cuervo", "despega"), "mascota", "y se va", db=-5),
     Efe(H + "15-remos-a", lancha["en"] + 0.3, "mundo", "la lancha entra con las piñas", db=-4),
     Efe(H + "32-casco-grande", buque["en"], "mundo", "el buque británico entra (velero chico: aproximación)", db=-5),
@@ -461,10 +532,11 @@ def extractos(data):
         ini[e["id"]] = t
         t += ESC[e["id"]].dur
     mita = V("s04", "V_MINA")[0]
-    punzon = next(x["en"] for x in data["escenas"][5]["props"]["sfx"] if x["nombre"].endswith("26-punzon-barra-b"))
+    punzon = next(x["en"] for x in data["escenas"][5]["props"]["sfx"] if x["nombre"].endswith("46-punzon-golpe-eco"))
     der = V("s08", "V_DERRUMBE")[0]
-    return {"sonido-1-inicio-puna": 0.0, "sonido-2-mita": round(ini["s04"] + mita - 4.0, 2), "sonido-3-horno-barra": round(ini["s05"] + punzon - 26.0, 2),   # el final del horno, la fundición y el punzón
-            "sonido-4-derrumbe": round(ini["s08"] + der - 12.0, 2)}
+    mula = next(x["en"] for x in data["escenas"][7]["props"]["sfx"] if x["nombre"].endswith("47-mula-rebuzno"))
+    return {"sonido-2b-mita": round(ini["s04"] + mita - 4.0, 2), "sonido-3b-horno-barra": round(ini["s05"] + punzon - 24.0, 2),   # el horno, la fundición y el punzón
+            "sonido-4b-derrumbe": round(ini["s08"] + der - 12.0, 2), "sonido-5-mula": round(ini["s07"] + mula - 23.0, 2)}   # las equis y la mula
 
 
 if __name__ == "__main__":

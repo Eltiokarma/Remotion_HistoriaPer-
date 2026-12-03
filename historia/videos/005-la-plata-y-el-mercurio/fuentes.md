@@ -911,7 +911,7 @@ Los ambientes se reescribieron como bucles sin costura (cola fundida sobre la ca
 | `ambiente/higgsfield/01-viento-puna` | catálogo Epidemic Sound `91fbcd64-…`, vía Higgsfield | s00, s04, s05, s07 | [VERIFICAR antes de publicar] |
 | `ambiente/higgsfield/02-cielo-altura-aves` | catálogo Epidemic Sound `db84c514-…` | s01, s07 | [VERIFICAR antes de publicar] |
 | `ambiente/higgsfield/03-plaza-lima-1707` | generado con Mirelo, job `5d1f0edf-…` | s03 | [VERIFICAR antes de publicar] |
-| `ambiente/higgsfield/04-costa-pisco` | catálogo Epidemic Sound `5597940f-…` | s03 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/04-costa-pisco` | catálogo Epidemic Sound `5597940f-…` | s01 (el viaje de 1744, en el respiro), s03 | [VERIFICAR antes de publicar] |
 | `ambiente/higgsfield/05-playa-noche` | catálogo Epidemic Sound `446e6078-…` | s05, s10 | [VERIFICAR antes de publicar] |
 | `ambiente/higgsfield/06-interior-mina` | catálogo Epidemic Sound `ce0ebdb0-…` | s04, s05, s08 | [VERIFICAR antes de publicar] |
 | `ambiente/higgsfield/07-horno-desazogar` | catálogo Epidemic Sound `aa6732c3-…` | s05 | [VERIFICAR antes de publicar] |
@@ -923,19 +923,19 @@ Los ambientes se reescribieron como bucles sin costura (cola fundida sobre la ca
 | `ambiente/higgsfield/13-tono-sala-mesa` | catálogo Epidemic Sound `978fc7fe-…` | todas (la mesa) | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/14-crujido-casco-a/b/c` | catálogo Epidemic Sound `651e60f8-…` | s03 | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/15-remos-a/b` | catálogo Epidemic Sound `61f0981f-…` | s03, s05, s10 | [VERIFICAR antes de publicar] |
-| `sfx/higgsfield/16-barras-plata` | generado con Mirelo, job `b4dbb3f1-…` | s03 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/16-barras-plata` | generado con Mirelo, job `b4dbb3f1-…` | ya no suena (segunda pasada: su golpe, recortado, es el `56`) | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/17-monedas-madera-a` | catálogo Epidemic Sound `528e259c-…` | s04, s05 | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/17-monedas-bolsa-b` | catálogo Epidemic Sound `acc4e519-…` | s04 | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/18-piedritas-a` | catálogo Epidemic Sound `9c6b0192-…` | s04, s05 | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/18-piedritas-c/d` | catálogo Epidemic Sound `ce05f4b5-…` | s04, s05, s08 | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/19-crujido-roca-a/b/c` | generados con Mirelo, jobs `c3aab001-…`, `be5d46aa-…`, `8ffa20ca-…` | s04, s05, s08 | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/20-llama-ahoga` | catálogo Epidemic Sound `7311858a-…` | s04 | [VERIFICAR antes de publicar] |
-| `sfx/higgsfield/21-retumbo-derrumbe` | generado con Mirelo, job `3cfb3af1-…` | s08 | [VERIFICAR antes de publicar] |
-| `sfx/higgsfield/22-tierra-polvo` | catálogo Epidemic Sound `9b821f08-…` | s08 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/21-retumbo-derrumbe` | generado con Mirelo, job `3cfb3af1-…` | ya no suena (segunda pasada: el derrumbe es el `45`) | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/22-tierra-polvo` | catálogo Epidemic Sound `9b821f08-…` | ya no suena (segunda pasada) | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/23-mercurio` | generado con Mirelo, job `5d95d191-…` | s05 | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/24-vapor-siseo` | generado con Mirelo, job `1b194232-…` | s05 | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/25-llama-prende` | catálogo Epidemic Sound `bd496d80-…` | s05 | [VERIFICAR antes de publicar] |
-| `sfx/higgsfield/26-punzon-barra-b` | catálogo Epidemic Sound `03bf4f51-…` | s05 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/26-punzon-barra-b` | catálogo Epidemic Sound `03bf4f51-…` | ya no suena (segunda pasada: el punzón es el `46`) | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/27-reja-cierra` | catálogo Epidemic Sound `d98a53eb-…` | s06, s08 | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/27-reja-abre` | catálogo Epidemic Sound `f010880a-…` | s06 | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/28-tachon-a/b` | catálogo Epidemic Sound `fb230349-…` | s07 | [VERIFICAR antes de publicar] |
@@ -960,6 +960,21 @@ Los ambientes se reescribieron como bucles sin costura (cola fundida sobre la ca
 | `sfx/higgsfield/42-gato-ronroneo` | catálogo Epidemic Sound `78159399-…` | s01 | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/43-gato-roce-papel` | generado con Mirelo, job `13461349-…` | s00, s08 | [VERIFICAR antes de publicar] |
 | `sfx/higgsfield/44-roce-tela` | catálogo Epidemic Sound `4e9f7218-…` | s10 | [VERIFICAR antes de publicar] |
+| `ambiente/higgsfield/14-murmullo-juicio` | generado con Mirelo, job `e8039f44-…` (segunda pasada) | s04 (el juicio) | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/45-derrumbe-1786` | composición: Mirelo, job `545b4668-…`, y catálogo Epidemic Sound `6358c177-…` | s08 (el derrumbe) | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/45-derrumbe-cola` | generado con Mirelo, job `545b4668-…` | s08 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/46-punzon-golpe-eco` | generado con Mirelo, job `f66965ff-…`, con saturación y eco sintético propios | s05 (el punzón) | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/47-mula-rebuzno` | generado con Mirelo, job `4b8d4c25-…` | s07 (la mula terca) | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/48-lentes-a` | catálogo Epidemic Sound `e4e41fff-…` | s03, s08, s10 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/48-lentes-b` | catálogo Epidemic Sound `14c91f2b-…` | s03 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/49-gorra` | catálogo Epidemic Sound `4767969c-…` | s03 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/50-destello-oro` | generado con Mirelo, job `2b95e32a-…` | s03 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/51-ala-cuervo` | catálogo Epidemic Sound `16d723c7-…` | s08 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/52-quintales-azogue` | generado con Mirelo, job `9b0d7d92-…` | s05 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/53-barreta-a/b/c` | catálogo Epidemic Sound `02c552df-…` | s04 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/54-pella-pano` | generado con Mirelo, job `e2d8777b-…` | s05 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/55-muela-molienda` | catálogo Epidemic Sound `2dbaabf2-…` | s05 | [VERIFICAR antes de publicar] |
+| `sfx/higgsfield/56-barras-plata-pila` | recorte de `16-barras-plata` (Mirelo, job `b4dbb3f1-…`) | s03 | [VERIFICAR antes de publicar] |
 
 Sigue sonando, además, la «carpeta» de la biblioteca del canal (`sfx/carpeta`, de ElevenLabs, elegida por Gerson el
 2026-11-10; ver `scripts/generar_audio.py`, `DE_ELEVENLABS`) en s03, s06 y s08: no hay carpeta en la biblioteca de Higgsfield.
