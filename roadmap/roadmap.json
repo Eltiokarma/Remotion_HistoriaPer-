@@ -2421,6 +2421,35 @@
       "nota": "Se usó Gerson prueba en Higgsfield con MiniMax. Los ocho archivos miden −16,0 LUFS a una décima. El mayor salto fue de 2,00 semitonos. La repetición de la escena 5 dejó su entrada en +1,70. El uso comercial de la voz queda pendiente de verificación."
     },
     {
+      "id": "ep3-bloque-e-sonido-v4",
+      "fase": "e2",
+      "titulo": "Ep. 3 · La deuda defraudada · Música por escena, efectos y ambientes",
+      "entregable": "Plan de sonido anclado a las ocho tomas del guion v4, cinco prompts de Suno y el tema del canal, 18 efectos y dos ambientes de Higgsfield.",
+      "estado": "hecho",
+      "depende_de": [
+        "ep3-bloque-d-voz-v4"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/musica_suno_v4.md",
+        "historia/videos/003-la-deuda-defraudada/sonido_v4.md",
+        "historia/videos/003-la-deuda-defraudada/sonido_v4.json",
+        "historia/public/videos/003-la-deuda-defraudada/sonido/higgsfield/amb-chincha.mp3"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Los dos ambientes forman bucles de 62,5 s a −30 LUFS. El vale de Novoa queda en silencio durante 2 s y el tema del canal entra en el negro. Gerson genera la música en Suno. Las licencias de uso comercial siguen pendientes."
+    },
+    {
       "id": "lab-19-mascotas",
       "fase": "e2",
       "titulo": "Las mascotas dentro del video: respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19)",

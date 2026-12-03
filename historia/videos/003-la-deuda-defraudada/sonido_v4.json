@@ -1,0 +1,1694 @@
+{
+  "episodio": "003-la-deuda-defraudada",
+  "guion": "guion-v4.md",
+  "referencia_voz": "narracion_tiempos.json",
+  "fecha": "2026-12-03",
+  "unidad": "Segundos desde el inicio de cada escena propuesta. Las anclas de voz conservan la posición local del MP3 original. Los respiros son añadidos editoriales y el negro final se fija al terminar la toma.",
+  "duracion_voz_s": 922.09,
+  "duracion_propuesta_s": 952.615,
+  "mezcla": {
+    "voz_LUFS": -16,
+    "ambiente_mundo_LUFS": -30,
+    "ambiente_mesa_LUFS": -45,
+    "duck_ambiente_mundo_dB": 8,
+    "musica_presente_dB_bajo_voz": [
+      20,
+      22
+    ],
+    "musica_protagonista_dB_bajo_referencia_voz": [
+      8,
+      10
+    ],
+    "duck_musica_por_frase_dB": [
+      12,
+      18
+    ],
+    "pausa_minima_subida_s": 1.5,
+    "rampa_musica_s": [
+      0.5,
+      1
+    ],
+    "fundido_general_min_cuadros": 6,
+    "fps_referencia": 30,
+    "musica_fuera_de_los_tramos": "ausente"
+  },
+  "archivos": {
+    "amb-mesa": {
+      "tipo": "ambiente",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "1dde2427-2eed-431a-8d15-161b3caf0ce4",
+          "prompt": "Continuous quiet room tone inside a modest nineteenth century Lima archive with shutters closed. Listener seated at a wooden desk. Soft broadband still air, very faint exterior air filtered by thick plaster walls, even, close and almost dry. Constant bed across both ends for a seamless loop. No clock, no paper motion, no machinery, no electric hum, no people, no music.",
+          "duracion_solicitada_s": 30,
+          "duracion_fuente_s": 30.0,
+          "sha256_fuente": "4f776f807e2e1a7d173ea3f5e08e2fca474e08682eb85530c1b1d576b218e1f0"
+        },
+        {
+          "trabajo": "ee562266-9da3-473a-a7aa-0dcafacd1f95",
+          "prompt": "Thirty seconds of steady background air in the same small quiet pre-electric archive. Listener seated at desk in still heavy plaster room; closed shutters soften a barely perceptible drift of outdoor air. Flat stable perspective without events, no clock, no electrical hum, no voices, no music. Continuous throughout for a loop.",
+          "duracion_solicitada_s": 30,
+          "duracion_fuente_s": 30.0,
+          "sha256_fuente": "6744d6b7dd4feffbc1d9f13390adabab47ccdff39d8c442301364fa683ccd4e0"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/amb-mesa.mp3",
+      "duracion_s": 62.5,
+      "LUFS_I": -30.0,
+      "dBTP": -14.21,
+      "bytes": 1001055,
+      "sha256": "034dea4cc92101e0f79d248642e68180a450e5e0f045245a24da5a1b8b570a62",
+      "bucle": {
+        "fundido_cruzado_s": 1.5,
+        "variacion_nivel_en_union_dB": 1.82,
+        "salto_entre_muestras_FS": 0.006552,
+        "duracion_efectiva_s": 62.5
+      }
+    },
+    "amb-chincha": {
+      "tipo": "ambiente",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "8dc59c41-e356-4b9e-9b4c-e0c761c78f82",
+          "prompt": "Continuous location ambience from a rocky guano island off the Pacific coast of Peru circa 1850. Listener high on the work terrace; distant low surf against rock, steady salt wind, an occasional small faraway seabird in the wide background. Modest steady sea, never a dramatic crash. Consistent middle and ends for a loop. No modern engines, no human voices, no work tools, no music.",
+          "duracion_solicitada_s": 30,
+          "duracion_fuente_s": 30.0,
+          "sha256_fuente": "73daf1efd6196639210b71435aaa911da2fce123403a87f2f7110a5735a00cac"
+        },
+        {
+          "trabajo": "12c97690-dae5-48e2-b6be-e7a2d2bebe06",
+          "prompt": "Thirty seconds of steady natural sound on the high rocky terrace of the Chincha Islands. Old Pacific swell heard well below, slow soft breaks against rock, light coastal wind, sparse distant seabirds well behind the waves. Level unbroken atmosphere, continuous tail for loop. No harbor, no engine, no modern objects, no voice, tools or music.",
+          "duracion_solicitada_s": 30,
+          "duracion_fuente_s": 30.0,
+          "sha256_fuente": "98f3f6a911da681ff91c5064ce5c787c44b6ee99c7f8bdee416e4b551aa3b415"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/amb-chincha.mp3",
+      "duracion_s": 62.5,
+      "LUFS_I": -30.0,
+      "dBTP": -11.07,
+      "bytes": 1001055,
+      "sha256": "315be2eb67da5088b921dc9cb98c258a3233ff6804fe84a70eb07bc9cdc10423",
+      "bucle": {
+        "fundido_cruzado_s": 1.5,
+        "variacion_nivel_en_union_dB": 4.36,
+        "salto_entre_muestras_FS": 9.9e-05,
+        "duracion_efectiva_s": 62.5
+      }
+    },
+    "folio-abre": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "fba1f956-a842-4bbc-876c-df547f6b6c5e",
+          "prompt": "Close dry foley, one large sheet of thick nineteenth-century cotton rag proof paper gently unfolding on a bare wooden desk. A papery flutter followed by one small settling touch. A single gesture with clean ends, natural perspective, quiet room, no voice or music.",
+          "duracion_solicitada_s": 3,
+          "duracion_fuente_s": 3.0,
+          "sha256_fuente": "68ad31bc8add8844fe54b6a972f3a19eeee06e8ccaa56ab6956a2a4936412d02"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/folio-abre.mp3",
+      "duracion_s": 3.0,
+      "LUFS_I": -21.25,
+      "dBTP": -5.87,
+      "bytes": 48944,
+      "sha256": "4469401bcd963441de251c53ceb621a55339cea0cd6622b0283b29ee222a4b41",
+      "bucle": null
+    },
+    "pila-vales": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "493ef3c4-db9a-4602-a24e-979093a3a65d",
+          "prompt": "Single close soft low thud of a weighty, squared stack of paper vouchers set flat on solid wood. Short fibrous slap and a little low body, then silence. Physical office foley, no metal, no stamp, no bass boom, no repeated hit, no music or voices.",
+          "duracion_solicitada_s": 3,
+          "duracion_fuente_s": 3.0,
+          "sha256_fuente": "5a4268987203f2725abca4cd56d35730791b6ab50cd287b54450dae16e1fec82"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/pila-vales.mp3",
+      "duracion_s": 3.0,
+      "LUFS_I": -23.49,
+      "dBTP": -5.99,
+      "bytes": 48944,
+      "sha256": "69f7e1eb25550ac3b6bf61dd12eaf25b80b79227ef94d951642e4f26339ce812",
+      "bucle": null
+    },
+    "cuervo-migaja": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "3c307e4f-e6f8-4589-a300-2d67c784c4eb",
+          "prompt": "One tiny dry beak click picking up a dry bread crumb from a wooden desk, barely audible crumb crunch and soft feather shuffle. Intimate animal foley, one action with clean silence around it, no bird call, no cartoon squeak, no music or voices.",
+          "duracion_solicitada_s": 2,
+          "duracion_fuente_s": 2.0,
+          "sha256_fuente": "92c303988a3d0aaf556a25ca193505360572d897c66ef972286fc2f41794fb0a"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/cuervo-migaja.mp3",
+      "duracion_s": 2.0,
+      "LUFS_I": -33.75,
+      "dBTP": -5.87,
+      "bytes": 33061,
+      "sha256": "86eb6fcc208292b5721837bba345acaaa56ea9a2c4fa747460a139084012590d",
+      "bucle": null
+    },
+    "pala-chincha": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "9643fdb2-25d3-4c6a-94f8-f5da7fe9e422",
+          "prompt": "Isolated manual labor foley on a guano island. One worn iron shovel edge scrapes a dry gritty crust, lifts loose granules and lets them fall a little further away. One measured realistic action, close, dry, plain, no sea bed, no voices, no music.",
+          "duracion_solicitada_s": 5,
+          "duracion_fuente_s": 5.0,
+          "sha256_fuente": "607a2085b1496aa92c8579cc4f0d930cb61c0f8ff8b71894b74c6042c1d463dc"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/pala-chincha.mp3",
+      "duracion_s": 5.0,
+      "LUFS_I": -30.58,
+      "dBTP": -6.02,
+      "bytes": 81127,
+      "sha256": "9c37674a9eea595f9b1688cff3ddc256cae7bb030c2a87013548ab267a292a5a",
+      "bucle": null
+    },
+    "saco-cubierta": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "77a74b0e-8f7f-4041-be46-26c7f40d5cc6",
+          "prompt": "Single heavy coarse burlap sack of loose dry material resting onto the wooden deck of a sailing ship. Soft low thud and a brief dusty canvas rustle. Isolated one-off foley with a clean tail, no waves, no music or voices.",
+          "duracion_solicitada_s": 3,
+          "duracion_fuente_s": 3.0,
+          "sha256_fuente": "c16133dd0565db6b852c2e2c8c81a457052f8c999b745617cc0fcd7d0eabd5f0"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/saco-cubierta.mp3",
+      "duracion_s": 3.0,
+      "LUFS_I": -25.01,
+      "dBTP": -6.02,
+      "bytes": 48944,
+      "sha256": "9065cc31d91749caf236b10ac122949f6127b4ad9255aef6e76eb4e0680a6a47",
+      "bucle": null
+    },
+    "traspaso-vendedor": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "069808a5-dd28-450c-87f5-7f3e3a52b3fc",
+          "prompt": "One close Foley gesture: a single thin worn paper claim slides edge-first from a fingertip across an oak table. Small high dry shff, forward then stop; spare silence either side. No writing, no music or voices.",
+          "duracion_solicitada_s": 2,
+          "duracion_fuente_s": 2.0,
+          "sha256_fuente": "6f24477ac1a42796fb3dffefd86ea3880ff0a6b0f965112d4fa40fd550ca106b"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/traspaso-vendedor.mp3",
+      "duracion_s": 2.0,
+      "LUFS_I": -38.99,
+      "dBTP": -6.13,
+      "bytes": 33061,
+      "sha256": "7c0cd804e6e9188ce4b9ebcbe962645de5e2255cde614108afeaa28076d276cc",
+      "bucle": null
+    },
+    "traspaso-gestor": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "1959e49f-e6ad-4f07-ad6e-47484489fd2b",
+          "prompt": "One isolated close Foley gesture: the thumb catches and lifts a creased folded paper dossier from another hand. Short doubled rasp of the fold, soft fabric friction, then stillness. Intimate archival paper sound, no writing, no music or speech.",
+          "duracion_solicitada_s": 2,
+          "duracion_fuente_s": 2.0,
+          "sha256_fuente": "8db00bbcc35af555a5ce7595431eafbd980c4d844ef043bdf5aad0ec847b650b"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/traspaso-gestor.mp3",
+      "duracion_s": 2.0,
+      "LUFS_I": -20.94,
+      "dBTP": -5.53,
+      "bytes": 33061,
+      "sha256": "18b64fbd58811fe446186afbd010084fb22a6d5cfdb60680b7df921e85fb6924",
+      "bucle": null
+    },
+    "traspaso-funcionario": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "91177a87-faa0-4968-b50e-10511ba43e0a",
+          "prompt": "One isolated close Foley gesture: the edge of a stiff stitched file brushes the desk and is received flat in one palm. Short dull cardstock brush ending in a soft stop. Different weight from a thin page. No stamp, no music or voices.",
+          "duracion_solicitada_s": 2,
+          "duracion_fuente_s": 2.0,
+          "sha256_fuente": "89c7c9fe437e539b1e86b37fd6938b9136ea4965ecc6f2a295f337b84f33a20f"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/traspaso-funcionario.mp3",
+      "duracion_s": 2.0,
+      "LUFS_I": -36.14,
+      "dBTP": -5.89,
+      "bytes": 33061,
+      "sha256": "67e3a0485a1ff1d2fd388c3924df77a86039af06bd0d10912ffee352ec1fe305",
+      "bucle": null
+    },
+    "carta-desdobla": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "d6c02516-cba6-4fcf-9bd4-523d96926b51",
+          "prompt": "One folded nineteenth-century letter opened once by hand. Distinct dry crackle of one pressed crease releasing, then the thick paper spreads flat on a wooden desk. Closely miked, little room sound, quick clean onset and tail, no stamp, no words, no music.",
+          "duracion_solicitada_s": 3,
+          "duracion_fuente_s": 3.0,
+          "sha256_fuente": "3928b3be298a206fd6a97627efbf281b1fe90fb3b0247bb53419adf28c1323bc"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/carta-desdobla.mp3",
+      "duracion_s": 3.0,
+      "LUFS_I": -36.22,
+      "dBTP": -5.82,
+      "bytes": 48944,
+      "sha256": "058eade8513908e53462acf5c4086394141170157e42a02374954d6f8098a11c",
+      "bucle": null
+    },
+    "pluma-firma": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "0ff4e998-b3e5-4d07-8a46-3273e2b76a9b",
+          "prompt": "One short pen signature with a steel dip nib on slightly rough rag paper. Two connected scratch strokes and the nib lifts, tiny dry texture, no words spoken, no turning pages, no music. Isolated foley.",
+          "duracion_solicitada_s": 3,
+          "duracion_fuente_s": 3.0,
+          "sha256_fuente": "13279f7aad7380d1c29f94933417c420fbafe38c941975caa89b1bbc7e1e8497"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/pluma-firma.mp3",
+      "duracion_s": 3.0,
+      "LUFS_I": -31.36,
+      "dBTP": -6.04,
+      "bytes": 48944,
+      "sha256": "9646f4d165d5e3f8475749df94a19dc8c8ae2f753c6e7b59997a69f5e8e818b0",
+      "bucle": null
+    },
+    "hoja-fina": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "c2f09cfe-1190-4be9-9f58-b05a2e9405b4",
+          "prompt": "Only one thin page turns in a quiet archive. Finger brushes the edge, one smooth airy sweep, the leaf settles, a brief clean tail. Extremely close and dry, no extra pages, no voices, no musical tones.",
+          "duracion_solicitada_s": 2,
+          "duracion_fuente_s": 2.0,
+          "sha256_fuente": "91a9825e6b8ac273428dec3b77d431763c292e84ffe6a034a8c90153f3193b46"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/hoja-fina.mp3",
+      "duracion_s": 2.0,
+      "LUFS_I": -30.56,
+      "dBTP": -5.69,
+      "bytes": 33061,
+      "sha256": "5e0bbf7d8630ad8f3a16651edd867973db41b812c2b2aa97ef149cece597234a",
+      "bucle": null
+    },
+    "lapiz-cuervo": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "0ed0086c-466a-44c6-ba3c-a3c50e080ecc",
+          "prompt": "A bird's beak snatches a short wooden pencil from the edge of a wooden table. One tiny wood tap, a short sideways skid, a faint feather brush. Real understated close foley. No caw, no comedy sting, no speech or music.",
+          "duracion_solicitada_s": 2,
+          "duracion_fuente_s": 2.0,
+          "sha256_fuente": "dc4aae3efcbcdc69a60d00186112aed51daf84387de60d2f6548e7877042fe3a"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/lapiz-cuervo.mp3",
+      "duracion_s": 2.0,
+      "LUFS_I": -28.15,
+      "dBTP": -6.23,
+      "bytes": 33061,
+      "sha256": "af5ef72d03b429e05f964537da97bf29c06eabc23c46c16116ec211787b2e62f",
+      "bucle": null
+    },
+    "reloj-plazos": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "18134d17-2819-40ed-bc47-5094cd3b07be",
+          "prompt": "Steady old mechanical desk clock tick and tock at a natural measured pace, two slightly different dry wooden clicks cycling evenly. Close clockwork, no chime, no bell, no grinding, no changes of tempo, no other sounds or music. Consistent ends suitable for looping.",
+          "duracion_solicitada_s": 22,
+          "duracion_fuente_s": 22.0,
+          "sha256_fuente": "d39b55b9896018579338ee908938bae61386652e9f58fa0edc93a3b71476e2d8"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/reloj-plazos.mp3",
+      "duracion_s": 22.0,
+      "LUFS_I": -41.48,
+      "dBTP": -5.91,
+      "bytes": 353218,
+      "sha256": "a94b1913d72a487a7aeb51d3f2fed53b7848d8637fef28a6f25031300468d8f7",
+      "bucle": null
+    },
+    "sello-acta": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "f25581b4-a9bc-4106-8561-aa32175cf49c",
+          "prompt": "One nineteenth-century archive stamp pressed firmly into heavy paper on wood. A short solid compact unpitched thump, slight fiber compression and a very short release. Absolutely one strike, dry, no echo, no music or voices.",
+          "duracion_solicitada_s": 2,
+          "duracion_fuente_s": 2.0,
+          "sha256_fuente": "ebe8853e05c21ede9c1570ec79fa793e94a2c6289934135c6332086780f00d95"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/sello-acta.mp3",
+      "duracion_s": 2.0,
+      "LUFS_I": -34.48,
+      "dBTP": -6.14,
+      "bytes": 33061,
+      "sha256": "877b34f60547398ee52f648eb09113cda926cbb34c7ee1425070d094e58638b2",
+      "bucle": null
+    },
+    "grava-engranaje": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "02fedf0f-8bb0-454d-9617-e8c6246597b9",
+          "prompt": "One small pebble jams the slowly turning teeth of an old iron gear. A few close dry grains scrape, metal briefly strains, then stops dead. A single subdued mechanical interruption, no ongoing machine, no cinematic impact, no voices or music.",
+          "duracion_solicitada_s": 3,
+          "duracion_fuente_s": 3.0,
+          "sha256_fuente": "fd823d52626772a8ab1c19e4b3ae4c4d845dbd366647ae60c4503bf34484df89"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/grava-engranaje.mp3",
+      "duracion_s": 3.0,
+      "LUFS_I": -24.97,
+      "dBTP": -5.99,
+      "bytes": 48944,
+      "sha256": "23ea77ac2cfe23492de14e71f153562f66dc506b10a3581c6b95b0950b613de3",
+      "bucle": null
+    },
+    "libro-cierra": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "6218219c-0ae9-408e-ade2-220b785343ce",
+          "prompt": "One clothbound book of historical documents closing gently on a reading table. Brief flutter of page edges into a soft cover contact, then stillness. Close dry perspective, a single action, no dramatic thump, no voices or music.",
+          "duracion_solicitada_s": 3,
+          "duracion_fuente_s": 3.0,
+          "sha256_fuente": "0e89b98ae125e277ac70daa71f6a5d60845599a2e3c2f6a9487f875d2256dbeb"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/libro-cierra.mp3",
+      "duracion_s": 3.0,
+      "LUFS_I": -34.66,
+      "dBTP": -5.99,
+      "bytes": 48944,
+      "sha256": "9a871c849ff7f36c7eefd7ebc2dd35719eed09be9ae1565a0453c5ea9b7965d9",
+      "bucle": null
+    },
+    "pasos-gato": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "ccc8d797-04a3-466f-8e55-15fc7bee01dc",
+          "prompt": "Foley of a small domestic cat moving away across a wooden floor, three or four light padded footfalls, very subtle paw texture, diminishing into the distance. No meow, no collar bell, no claw clatter, no cartoon sound, no music or voices.",
+          "duracion_solicitada_s": 3,
+          "duracion_fuente_s": 3.0,
+          "sha256_fuente": "58a139bdf36055477442ff7afbc3717923d3cce61ecadd5568e2f35117396330"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/pasos-gato.mp3",
+      "duracion_s": 3.0,
+      "LUFS_I": -20.12,
+      "dBTP": -6.03,
+      "bytes": 48944,
+      "sha256": "1431d9f0f300806f2cae9749130f265a69bb0bd2c167a5f7337cdfc94b04d752",
+      "bucle": null
+    },
+    "pasos-cuervo": {
+      "tipo": "efecto",
+      "proveedor": "Higgsfield",
+      "modelo": "mirelo_text_to_audio",
+      "fecha": "2026-12-03",
+      "fuentes": [
+        {
+          "trabajo": "aa43edc0-7c24-4386-96e9-b62a8a7f00ce",
+          "prompt": "A single crow walking away on a wooden floor, a few fine paired claw contacts and a faint feather brush, quiet realistic animal foley, small and dry. No flapping flight and no caw, no cartoon sounds, no talking, no music.",
+          "duracion_solicitada_s": 3,
+          "duracion_fuente_s": 3.0,
+          "sha256_fuente": "6805d545128b7b14c98bcdb11340d18c6cdef325cf81c0d4a4b2603ff124552b"
+        }
+      ],
+      "archivo": "public/videos/003-la-deuda-defraudada/sonido/higgsfield/pasos-cuervo.mp3",
+      "duracion_s": 3.0,
+      "LUFS_I": -23.89,
+      "dBTP": -5.88,
+      "bytes": 48944,
+      "sha256": "b42a6b2d59d359bd3d71ba7c2a9e5c30f3f76753285ecdf6f92a3745917d28f1",
+      "bucle": null
+    }
+  },
+  "escenas": [
+    {
+      "escena": "s00",
+      "titulo": "Una deuda que casi se quintuplicó",
+      "funcion": "La pregunta y el peso de la segunda pila abren el episodio. La diferencia entre cinco y veinticuatro millones se entiende con la voz y un único golpe.",
+      "duracion_mp3_s": 41.705,
+      "duracion_propuesta_s": 42.09,
+      "respiros_editoriales": [
+        {
+          "tras_frase": "La cuenta era casi cinco veces la del año anterior.",
+          "corte_en_mp3_s": 21.738,
+          "aire_en_mp3_s": 1.615,
+          "anadir_s": 0.385,
+          "aire_con_montaje_s": 2.0,
+          "motivo": "Dejar las dos pilas a igual escala durante dos segundos."
+        }
+      ],
+      "musica": [],
+      "ambientes": [
+        {
+          "recurso": "amb-mesa",
+          "entrada": {
+            "t": 0.0,
+            "ancla_visual": "Inicio del MP3",
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 42.09,
+            "ancla_visual": "Fin previsto de la escena",
+            "margen_montaje_s": 0.0
+          },
+          "nivel_sin_voz_LUFS": -45,
+          "duck_con_voz_dB": 0,
+          "rampa_s": 0.4,
+          "accion": "Aire leve y constante alrededor de la voz y los papeles."
+        }
+      ],
+      "efectos": [
+        {
+          "recurso": "folio-abre",
+          "entrada": {
+            "t": 0.0,
+            "ancla_voz": "¿Cómo se infló la deuda justo cuando, por fin, había con qué pagarla?",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 0.0,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 0.56,
+            "ancla_voz": "¿Cómo se infló la deuda justo cuando, por fin, había con qué pagarla?",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 0.0,
+            "margen_montaje_s": 0.56
+          },
+          "desde_archivo_s": 2.205,
+          "pico_objetivo_dBFS": -32,
+          "accion": "Las pruebas se abren con la pregunta. Acento tenue bajo la primera sílaba."
+        },
+        {
+          "recurso": "pila-vales",
+          "entrada": {
+            "t": 17.68,
+            "ancla_voz": "Un año después, en mil ochocientos cincuenta y dos, reconocía veinticuatro millones.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 17.65,
+            "margen_montaje_s": 0.03
+          },
+          "salida": {
+            "t": 18.02,
+            "ancla_voz": "Un año después, en mil ochocientos cincuenta y dos, reconocía veinticuatro millones.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 17.65,
+            "margen_montaje_s": 0.37
+          },
+          "desde_archivo_s": 0.115,
+          "pico_objetivo_dBFS": -18,
+          "accion": "Un golpe grave cuando se asienta la segunda pila, en el aire posterior a la cifra."
+        },
+        {
+          "recurso": "cuervo-migaja",
+          "entrada": {
+            "t": 40.74,
+            "ancla_voz": "En otro expediente, una mujer reclamaba por una hacienda que le habían expropiado.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 40.155,
+            "margen_montaje_s": 0.2
+          },
+          "salida": {
+            "t": 41.39,
+            "ancla_voz": "En otro expediente, una mujer reclamaba por una hacienda que le habían expropiado.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 40.155,
+            "margen_montaje_s": 0.85
+          },
+          "desde_archivo_s": 0.0,
+          "pico_objetivo_dBFS": -27,
+          "accion": "Un contacto de pico al esconder la migaja en el regreso a la mesa."
+        }
+      ],
+      "silencio": null,
+      "tarjeta": null,
+      "inicio_global_propuesto_s": 0
+    },
+    {
+      "escena": "s01",
+      "titulo": "Cuándo vale algo un reclamo",
+      "funcion": "La cámara pasa de la mesa a Chincha. El espectador oye el trabajo antes de seguir el dinero de las casas comerciales al tesoro.",
+      "duracion_mp3_s": 171.275,
+      "duracion_propuesta_s": 172.8,
+      "respiros_editoriales": [
+        {
+          "tras_frase": "En las islas hay jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso.",
+          "corte_en_mp3_s": 73.477,
+          "aire_en_mp3_s": 1.545,
+          "anadir_s": 1.155,
+          "aire_con_montaje_s": 2.7,
+          "motivo": "Después de la descripción del trabajo forzoso, sostener a los trabajadores y la cubierta."
+        },
+        {
+          "tras_frase": "Ya se entiende por qué un comprador podía interesarse en esos papeles.",
+          "corte_en_mp3_s": 147.105,
+          "aire_en_mp3_s": 1.63,
+          "anadir_s": 0.37,
+          "aire_con_montaje_s": 2.0,
+          "motivo": "Leer reclamo, expediente y vale."
+        }
+      ],
+      "musica": [
+        {
+          "pista": "ep3-respiro",
+          "estado": "presente",
+          "entrada": {
+            "t": 36.12,
+            "ancla_voz": "Hubo comerciantes con mejor suerte.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 36.12,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 52.53,
+            "ancla_voz": "Frente a Pisco están las islas de Chincha.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 53.33,
+            "margen_montaje_s": -0.8
+          },
+          "bloques_y_motivo": "Piano de salón del primer bloque. La preferencia en el cobro tiene una cara pública elegante. Retirar al acercarse a las islas."
+        },
+        {
+          "pista": "ep3-recorrido",
+          "estado": "protagonista",
+          "entrada": {
+            "t": 73.005,
+            "ancla_voz": "En las islas hay jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 72.705,
+            "margen_montaje_s": 0.3
+          },
+          "salida": {
+            "t": 75.155,
+            "ancla_voz": "¿Cómo llegaba al tesoro peruano la plata de esas ventas?",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 74.25,
+            "margen_montaje_s": -0.25
+          },
+          "bloques_y_motivo": "Primer bloque, piano y claves. Un gesto breve en el aire de la cubierta. La pala y el saco llevan el primer movimiento."
+        },
+        {
+          "pista": "ep3-respiro",
+          "estado": "presente",
+          "entrada": {
+            "t": 84.365,
+            "ancla_voz": "También le adelantaban dinero al gobierno.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 83.21,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 112.285,
+            "ancla_voz": "En el gobierno de Ramón Castilla se dio la ley de mil ochocientos cincuenta para ordenar la deuda interna.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 111.63,
+            "margen_montaje_s": -0.5
+          },
+          "bloques_y_motivo": "Retomar el piano cuando las casas adelantan dinero. Retirar antes de leer la ley y dejar oír las definiciones."
+        }
+      ],
+      "ambientes": [
+        {
+          "recurso": "amb-mesa",
+          "entrada": {
+            "t": 0.0,
+            "ancla_visual": "Inicio del MP3",
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 53.33,
+            "ancla_voz": "Frente a Pisco están las islas de Chincha.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 53.33,
+            "margen_montaje_s": 0.0
+          },
+          "nivel_sin_voz_LUFS": -45,
+          "duck_con_voz_dB": 0,
+          "rampa_s": 0.4,
+          "accion": "La mesa cede en fundido a la costa."
+        },
+        {
+          "recurso": "amb-chincha",
+          "entrada": {
+            "t": 52.93,
+            "ancla_voz": "Frente a Pisco están las islas de Chincha.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 53.33,
+            "margen_montaje_s": -0.4
+          },
+          "salida": {
+            "t": 75.905,
+            "ancla_voz": "¿Cómo llegaba al tesoro peruano la plata de esas ventas?",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 74.25,
+            "margen_montaje_s": 0.5
+          },
+          "nivel_sin_voz_LUFS": -30,
+          "duck_con_voz_dB": 8,
+          "rampa_s": 0.4,
+          "accion": "El Pacífico se adelanta doce cuadros a la ventana y permanece quince después del regreso. Reducir la cama cuando hablan del trabajo."
+        },
+        {
+          "recurso": "amb-mesa",
+          "entrada": {
+            "t": 75.405,
+            "ancla_voz": "¿Cómo llegaba al tesoro peruano la plata de esas ventas?",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 74.25,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 172.8,
+            "ancla_visual": "Fin previsto de la escena",
+            "margen_montaje_s": 0.0
+          },
+          "nivel_sin_voz_LUFS": -45,
+          "duck_con_voz_dB": 0,
+          "rampa_s": 0.4,
+          "accion": "El papel de regreso devuelve la perspectiva cercana."
+        }
+      ],
+      "efectos": [
+        {
+          "recurso": "pala-chincha",
+          "entrada": {
+            "t": 62.145,
+            "ancla_voz": "Era el guano, y en Gran Bretaña lo compraban para abonar los campos.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 62.105,
+            "margen_montaje_s": 0.04
+          },
+          "salida": {
+            "t": 63.11,
+            "ancla_voz": "Sacarlo exige muchos brazos.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 63.16,
+            "margen_montaje_s": -0.05
+          },
+          "desde_archivo_s": 2.839,
+          "pico_objetivo_dBFS": -24,
+          "accion": "El raspado anticipa «Sacarlo exige muchos brazos». Aislar el golpe en el aire."
+        },
+        {
+          "recurso": "saco-cubierta",
+          "entrada": {
+            "t": 72.735,
+            "ancla_voz": "En las islas hay jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 72.705,
+            "margen_montaje_s": 0.03
+          },
+          "salida": {
+            "t": 73.405,
+            "ancla_voz": "En las islas hay jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 72.705,
+            "margen_montaje_s": 0.7
+          },
+          "desde_archivo_s": 0.205,
+          "pico_objetivo_dBFS": -22,
+          "accion": "Un saco llega a cubierta una vez terminada la frase sobre el trabajo."
+        },
+        {
+          "recurso": "folio-abre",
+          "entrada": {
+            "t": 75.025,
+            "ancla_voz": "¿Cómo llegaba al tesoro peruano la plata de esas ventas?",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 74.25,
+            "margen_montaje_s": -0.38
+          },
+          "salida": {
+            "t": 75.375,
+            "ancla_voz": "¿Cómo llegaba al tesoro peruano la plata de esas ventas?",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 74.25,
+            "margen_montaje_s": -0.03
+          },
+          "desde_archivo_s": 2.469,
+          "pico_objetivo_dBFS": -25,
+          "accion": "El papel acerca la escucha al tesoro al volver de Chincha."
+        }
+      ],
+      "silencio": null,
+      "tarjeta": null,
+      "inicio_global_propuesto_s": 42.09
+    },
+    {
+      "escena": "s02",
+      "titulo": "Las dos decisiones que dejó abiertas la ley",
+      "funcion": "El piano sostiene las preguntas de la ley. Cuando el reclamo pasa por cuatro manos, se oyen tres contactos de papel, de fino a grueso. La definición queda en voz sola sobre la mesa.",
+      "duracion_mp3_s": 112.685,
+      "duracion_propuesta_s": 114.655,
+      "respiros_editoriales": [
+        {
+          "tras_frase": "Un funcionario intervenía en la aprobación.",
+          "corte_en_mp3_s": 85.34,
+          "aire_en_mp3_s": 1.03,
+          "anadir_s": 1.97,
+          "aire_con_montaje_s": 3.0,
+          "motivo": "Ver las cuatro manos una vez que se completa el recorrido."
+        }
+      ],
+      "musica": [
+        {
+          "pista": "ep3-tension",
+          "estado": "presente",
+          "entrada": {
+            "t": 16.955,
+            "ancla_voz": "Pero la ley dejó dos preguntas abiertas.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 16.955,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 74.54,
+            "ancla_voz": "Así podía pasar un reclamo por cuatro manos.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 74.94,
+            "margen_montaje_s": -0.4
+          },
+          "bloques_y_motivo": "Piano y woodblock muy bajo. La voz cromática descubre que faltaban reglas. Salir para los tres traspasos y la definición."
+        }
+      ],
+      "ambientes": [
+        {
+          "recurso": "amb-mesa",
+          "entrada": {
+            "t": 0.0,
+            "ancla_visual": "Inicio del MP3",
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 114.655,
+            "ancla_visual": "Fin previsto de la escena",
+            "margen_montaje_s": 0.0
+          },
+          "nivel_sin_voz_LUFS": -45,
+          "duck_con_voz_dB": 0,
+          "rampa_s": 0.4,
+          "accion": "Aire leve y constante alrededor de la voz y los papeles."
+        }
+      ],
+      "efectos": [
+        {
+          "recurso": "traspaso-vendedor",
+          "entrada": {
+            "t": 78.505,
+            "ancla_voz": "Una persona vendía.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 78.485,
+            "margen_montaje_s": 0.02
+          },
+          "salida": {
+            "t": 78.925,
+            "ancla_voz": "Otra compraba.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 78.945,
+            "margen_montaje_s": -0.02
+          },
+          "desde_archivo_s": 0.0,
+          "pico_objetivo_dBFS": -25,
+          "accion": "Del vendedor al comprador, roce fino sobre madera."
+        },
+        {
+          "recurso": "traspaso-gestor",
+          "entrada": {
+            "t": 79.725,
+            "ancla_voz": "Otra compraba.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 79.705,
+            "margen_montaje_s": 0.02
+          },
+          "salida": {
+            "t": 79.945,
+            "ancla_voz": "Un intermediario conseguía que avanzara el trámite.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 79.965,
+            "margen_montaje_s": -0.02
+          },
+          "desde_archivo_s": 1.122,
+          "pico_objetivo_dBFS": -24,
+          "accion": "Del comprador al intermediario, pliegue entre los dedos."
+        },
+        {
+          "recurso": "traspaso-funcionario",
+          "entrada": {
+            "t": 84.865,
+            "ancla_voz": "Un funcionario intervenía en la aprobación.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 84.825,
+            "margen_montaje_s": 0.04
+          },
+          "salida": {
+            "t": 85.475,
+            "ancla_voz": "Un funcionario intervenía en la aprobación.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 84.825,
+            "margen_montaje_s": 0.65
+          },
+          "desde_archivo_s": 0.0,
+          "pico_objetivo_dBFS": -22,
+          "accion": "Del gestor al funcionario, carpeta recibida y quieta. Dejar el circuito a la vista."
+        }
+      ],
+      "silencio": null,
+      "tarjeta": null,
+      "inicio_global_propuesto_s": 214.89
+    },
+    {
+      "escena": "s03",
+      "titulo": "El expediente de Ignacia Novoa",
+      "funcion": "La cifra aprobada interrumpe la música. Después de dos segundos completos, una carta devuelve la escucha a la investigación de Elías. La cantidad que Novoa habría recibido queda en otro plano.",
+      "duracion_mp3_s": 125.305,
+      "duracion_propuesta_s": 126.92,
+      "respiros_editoriales": [
+        {
+          "tras_frase": "Por novecientos cuarenta y ocho mil quinientos pesos en vales.",
+          "corte_en_mp3_s": 62.65,
+          "aire_en_mp3_s": 2.06,
+          "anadir_s": 0.66,
+          "aire_con_montaje_s": 2.72,
+          "motivo": "Mantener los dos segundos de silencio y dar a la carta un espacio propio antes de la pregunta."
+        },
+        {
+          "tras_frase": "La historia de ese expediente sigue en el próximo episodio.",
+          "corte_en_mp3_s": 124.532,
+          "aire_en_mp3_s": 1.545,
+          "anadir_s": 0.955,
+          "aire_con_montaje_s": 2.5,
+          "motivo": "Releer pedido, aprobación y recepción probable."
+        }
+      ],
+      "musica": [
+        {
+          "pista": "ep3-golpe",
+          "estado": "presente",
+          "entrada": {
+            "t": 46.535,
+            "ancla_voz": "El presidente Echenique le dijo en persona a Elías que el plazo para aprobar el reclamo de Novoa ya había vencido.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 46.535,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 60.63,
+            "ancla_voz": "Por novecientos cuarenta y ocho mil quinientos pesos en vales.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 60.63,
+            "margen_montaje_s": 0.0
+          },
+          "bloques_y_motivo": "Cello sobre do. Adelgazar desde «el plazo para aprobar» y terminar el fundido al acabar «en vales». Reservar el pico para el engranaje."
+        },
+        {
+          "pista": "ep3-golpe",
+          "estado": "presente",
+          "entrada": {
+            "t": 90.52,
+            "ancla_voz": "Queda una pregunta distinta.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 89.86,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 105.55,
+            "ancla_voz": "El destino exacto de la diferencia queda abierto.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 104.89,
+            "margen_montaje_s": 0.0
+          },
+          "bloques_y_motivo": "Último bloque, cello grave. Volver al abrir la pregunta por lo recibido y salir en «queda abierto»."
+        }
+      ],
+      "ambientes": [
+        {
+          "recurso": "amb-mesa",
+          "entrada": {
+            "t": 0.0,
+            "ancla_visual": "Inicio del MP3",
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 60.63,
+            "ancla_voz": "Por novecientos cuarenta y ocho mil quinientos pesos en vales.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 60.63,
+            "margen_montaje_s": 0.0
+          },
+          "nivel_sin_voz_LUFS": -45,
+          "duck_con_voz_dB": 0,
+          "rampa_s": 0.4,
+          "accion": "Cerrar la rampa antes del silencio del vale."
+        },
+        {
+          "recurso": "amb-mesa",
+          "entrada": {
+            "t": 63.35,
+            "ancla_voz": "¿Qué pasó entre esas dos respuestas?",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 62.69,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 126.92,
+            "ancla_visual": "Fin previsto de la escena",
+            "margen_montaje_s": 0.0
+          },
+          "nivel_sin_voz_LUFS": -45,
+          "duck_con_voz_dB": 0,
+          "rampa_s": 0.4,
+          "accion": "La mesa vuelve después del crujido de la carta."
+        }
+      ],
+      "efectos": [
+        {
+          "recurso": "carta-desdobla",
+          "entrada": {
+            "t": 62.78,
+            "ancla_voz": "Por novecientos cuarenta y ocho mil quinientos pesos en vales.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 60.63,
+            "margen_montaje_s": 2.15
+          },
+          "salida": {
+            "t": 63.3,
+            "ancla_voz": "Por novecientos cuarenta y ocho mil quinientos pesos en vales.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 60.63,
+            "margen_montaje_s": 2.67
+          },
+          "desde_archivo_s": 0.0,
+          "pico_objetivo_dBFS": -20,
+          "accion": "La carta rompe el silencio. El primer crujido cae antes de «¿Qué pasó entre esas dos respuestas?»."
+        }
+      ],
+      "silencio": {
+        "desde_s": 60.73,
+        "hasta_s": 62.73,
+        "ancla": "Por novecientos cuarenta y ocho mil quinientos pesos en vales.",
+        "capas_en_mudo": [
+          "música",
+          "ambientes",
+          "efectos"
+        ],
+        "primer_sonido": "carta-desdobla"
+      },
+      "tarjeta": null,
+      "inicio_global_propuesto_s": 329.545
+    },
+    {
+      "escena": "s04",
+      "titulo": "Dos cartas al ministro",
+      "funcion": "El roce y el timbre distinguen las dos cartas. Se oye el trazo al terminar la cita. El grabado permanece quieto mientras la voz llega al cigarro.",
+      "duracion_mp3_s": 152.44,
+      "duracion_propuesta_s": 155.22,
+      "respiros_editoriales": [
+        {
+          "tras_frase": "Son tres cifras con tres significados.",
+          "corte_en_mp3_s": 92.892,
+          "aire_en_mp3_s": 1.625,
+          "anadir_s": 1.375,
+          "aire_con_montaje_s": 3.0,
+          "motivo": "Volver a las tres etiquetas y dejar al cuervo quitar el lápiz."
+        },
+        {
+          "tras_frase": "El grabado se burla de la red que los repartía.",
+          "corte_en_mp3_s": 151.642,
+          "aire_en_mp3_s": 1.595,
+          "anadir_s": 1.405,
+          "aire_con_montaje_s": 3.0,
+          "motivo": "Volver del cigarro a la estampa completa."
+        }
+      ],
+      "musica": [
+        {
+          "pista": "ep3-tension",
+          "estado": "presente",
+          "entrada": {
+            "t": 25.2,
+            "ancla_voz": "Años después, La Fuente volvió al gobierno.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 25.2,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 49.865,
+            "ancla_voz": "En la carta se lee «me los firmara de preferencia».",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 49.865,
+            "margen_montaje_s": 0.0
+          },
+          "bloques_y_motivo": "Primer bloque bajo la vuelta de La Fuente al gobierno. Abrir un hueco para leer en voz alta la primera cita."
+        },
+        {
+          "pista": "ep3-tension",
+          "estado": "presente",
+          "entrada": {
+            "t": 54.83,
+            "ancla_voz": "En junio, La Fuente volvió a escribirle al mismo ministro.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 54.83,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 67.245,
+            "ancla_voz": "De ese resto escribió «me pertenecen a mí exclusivamente».",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 67.245,
+            "margen_montaje_s": 0.0
+          },
+          "bloques_y_motivo": "Segundo bloque con pizzicato tenue. Retirar antes de «me pertenecen a mí exclusivamente»."
+        },
+        {
+          "pista": "ep3-tension",
+          "estado": "presente",
+          "entrada": {
+            "t": 95.08,
+            "ancla_voz": "También aparecen los coroneles Felipe Rivas, Pascual Saco y Felipe Coz.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 93.705,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 129.99,
+            "ancla_voz": "En mil ochocientos cincuenta y cinco, un grabado de Lima retrató a Torrico en una carroza.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 128.615,
+            "margen_montaje_s": 0.0
+          },
+          "bloques_y_motivo": "Piano y cuerda grave, sin percusión bajo nombres e importes. El grabado entra con la música ya fuera."
+        }
+      ],
+      "ambientes": [
+        {
+          "recurso": "amb-mesa",
+          "entrada": {
+            "t": 0.0,
+            "ancla_visual": "Inicio del MP3",
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 155.22,
+            "ancla_visual": "Fin previsto de la escena",
+            "margen_montaje_s": 0.0
+          },
+          "nivel_sin_voz_LUFS": -45,
+          "duck_con_voz_dB": 0,
+          "rampa_s": 0.4,
+          "accion": "Aire leve y constante alrededor de la voz y los papeles."
+        }
+      ],
+      "efectos": [
+        {
+          "recurso": "carta-desdobla",
+          "entrada": {
+            "t": 28.26,
+            "ancla_voz": "Años después, La Fuente volvió al gobierno.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 28.16,
+            "margen_montaje_s": 0.1
+          },
+          "salida": {
+            "t": 28.99,
+            "ancla_voz": "Años después, La Fuente volvió al gobierno.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 28.16,
+            "margen_montaje_s": 0.83
+          },
+          "desde_archivo_s": 0.0,
+          "pico_objetivo_dBFS": -24,
+          "accion": "Preparar la carta de enero con un pliegue grueso antes de que se lea la fecha."
+        },
+        {
+          "recurso": "pluma-firma",
+          "entrada": {
+            "t": 53.345,
+            "ancla_voz": "En la carta se lee «me los firmara de preferencia».",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 53.265,
+            "margen_montaje_s": 0.08
+          },
+          "salida": {
+            "t": 53.915,
+            "ancla_voz": "En la carta se lee «me los firmara de preferencia».",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 53.265,
+            "margen_montaje_s": 0.65
+          },
+          "desde_archivo_s": 0.329,
+          "pico_objetivo_dBFS": -25,
+          "accion": "Una firma al terminar la primera cita."
+        },
+        {
+          "recurso": "hoja-fina",
+          "entrada": {
+            "t": 54.28,
+            "ancla_voz": "En junio, La Fuente volvió a escribirle al mismo ministro.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 54.83,
+            "margen_montaje_s": -0.55
+          },
+          "salida": {
+            "t": 54.78,
+            "ancla_voz": "En junio, La Fuente volvió a escribirle al mismo ministro.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 54.83,
+            "margen_montaje_s": -0.05
+          },
+          "desde_archivo_s": 1.292,
+          "pico_objetivo_dBFS": -24,
+          "accion": "La segunda hoja entra en el aire antes de «En junio»."
+        },
+        {
+          "recurso": "lapiz-cuervo",
+          "entrada": {
+            "t": 92.53,
+            "ancla_voz": "Son tres cifras con tres significados.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 92.08,
+            "margen_montaje_s": 0.45
+          },
+          "salida": {
+            "t": 93.2,
+            "ancla_voz": "Son tres cifras con tres significados.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 92.08,
+            "margen_montaje_s": 1.12
+          },
+          "desde_archivo_s": 0.0,
+          "pico_objetivo_dBFS": -27,
+          "accion": "El cuervo retira el lápiz en el respiro de las tres etiquetas."
+        }
+      ],
+      "silencio": null,
+      "tarjeta": null,
+      "inicio_global_propuesto_s": 456.465
+    },
+    {
+      "escena": "s05",
+      "titulo": "Cuánto se reconoció y a quién fue a parar",
+      "funcion": "El reloj mide el apuro de junio y octubre. La música deja espacio para leer las dos escalas y regresa cuando el grupo recibe el nombre de «los consolidados».",
+      "duracion_mp3_s": 119.46,
+      "duracion_propuesta_s": 122.93,
+      "respiros_editoriales": [
+        {
+          "tras_frase": "Quiroz encontró que los expedientes más fraudulentos se procesaron en los meses anteriores a esos plazos.",
+          "corte_en_mp3_s": 16.965,
+          "aire_en_mp3_s": 1.57,
+          "anadir_s": 0.83,
+          "aire_con_montaje_s": 2.4,
+          "motivo": "Dar la delantera al reloj y al patrón musical al acercarse los expedientes al plazo."
+        },
+        {
+          "tras_frase": "Les decían los consolidados.",
+          "corte_en_mp3_s": 70.605,
+          "aire_en_mp3_s": 0.48,
+          "anadir_s": 2.64,
+          "aire_con_montaje_s": 3.12,
+          "motivo": "Ver la palabra 2,50 s. Después se oye una sola hoja."
+        }
+      ],
+      "musica": [
+        {
+          "pista": "ep3-recorrido",
+          "estado": "presente",
+          "entrada": {
+            "t": 2.24,
+            "ancla_voz": "En mil ochocientos cincuenta y dos hubo dos fechas límite para aprobar reclamos.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 2.24,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 16.18,
+            "ancla_voz": "Quiroz encontró que los expedientes más fraudulentos se procesaron en los meses anteriores a esos plazos.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 16.18,
+            "margen_montaje_s": 0.0
+          },
+          "bloques_y_motivo": "Célula de piano en do dórico. Dejar el tic al reloj real y reservar las claves del arreglo para el respiro."
+        },
+        {
+          "pista": "ep3-recorrido",
+          "estado": "protagonista",
+          "entrada": {
+            "t": 16.18,
+            "ancla_voz": "Quiroz encontró que los expedientes más fraudulentos se procesaron en los meses anteriores a esos plazos.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 16.18,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 18.33,
+            "ancla_voz": "Miremos otra vez las dos pilas del comienzo.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 17.75,
+            "margen_montaje_s": -0.25
+          },
+          "bloques_y_motivo": "El patrón se completa al correr los expedientes hacia el plazo. Cortar a la cuenta con el reloj detenido."
+        },
+        {
+          "pista": "ep3-recorrido",
+          "estado": "presente",
+          "entrada": {
+            "t": 64.135,
+            "ancla_voz": "A las varias docenas de personas que integraron la red les dieron un nombre en su tiempo.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 63.305,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 71.195,
+            "ancla_voz": "Les decían los consolidados.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 70.365,
+            "margen_montaje_s": 0.0
+          },
+          "bloques_y_motivo": "Volver muy bajo al anunciar el nombre. Abrir la textura cuando termina «los consolidados»."
+        },
+        {
+          "pista": "ep3-recorrido",
+          "estado": "protagonista",
+          "entrada": {
+            "t": 71.195,
+            "ancla_voz": "Les decían los consolidados.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 70.365,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 73.695,
+            "ancla_voz": "Les decían los consolidados.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 70.365,
+            "margen_montaje_s": 2.5
+          },
+          "bloques_y_motivo": "Sostener el nombre durante 2,50 s con el último bloque. Terminar antes del paso de la hoja."
+        }
+      ],
+      "ambientes": [
+        {
+          "recurso": "amb-mesa",
+          "entrada": {
+            "t": 0.0,
+            "ancla_visual": "Inicio del MP3",
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 122.93,
+            "ancla_visual": "Fin previsto de la escena",
+            "margen_montaje_s": 0.0
+          },
+          "nivel_sin_voz_LUFS": -45,
+          "duck_con_voz_dB": 0,
+          "rampa_s": 0.4,
+          "accion": "Aire leve y constante alrededor de la voz y los papeles."
+        }
+      ],
+      "efectos": [
+        {
+          "recurso": "reloj-plazos",
+          "entrada": {
+            "t": 2.24,
+            "ancla_voz": "En mil ochocientos cincuenta y dos hubo dos fechas límite para aprobar reclamos.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 2.24,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 18.54,
+            "ancla_voz": "Miremos otra vez las dos pilas del comienzo.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 17.75,
+            "margen_montaje_s": -0.04
+          },
+          "desde_archivo_s": 0.0,
+          "pico_objetivo_dBFS": -31,
+          "accion": "Tic de reloj en dos plazos. Cierre con el último tic antes de volver a las pilas."
+        },
+        {
+          "recurso": "hoja-fina",
+          "entrada": {
+            "t": 73.735,
+            "ancla_voz": "Les decían los consolidados.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 70.365,
+            "margen_montaje_s": 2.54
+          },
+          "salida": {
+            "t": 74.235,
+            "ancla_voz": "Les decían los consolidados.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 70.365,
+            "margen_montaje_s": 3.04
+          },
+          "desde_archivo_s": 1.292,
+          "pico_objetivo_dBFS": -23,
+          "accion": "Una sola hoja después de los 2,50 s de la palabra del episodio."
+        }
+      ],
+      "silencio": null,
+      "tarjeta": null,
+      "inicio_global_propuesto_s": 611.685
+    },
+    {
+      "escena": "s06",
+      "titulo": "La defensa de Echenique",
+      "funcion": "El sello cierra el acta. La grava detiene el engranaje una sola vez. Los números que comparan gasto y producción se explican con la mesa en calma.",
+      "duracion_mp3_s": 121.8,
+      "duracion_propuesta_s": 125.58,
+      "respiros_editoriales": [
+        {
+          "tras_frase": "Su imagen es la grava en un engranaje.",
+          "corte_en_mp3_s": 63.135,
+          "aire_en_mp3_s": 0.22,
+          "anadir_s": 0.88,
+          "aire_con_montaje_s": 1.1,
+          "motivo": "Dejar que la grava se trabe antes de que la voz explique la inversión."
+        },
+        {
+          "tras_frase": "El costo total que estima Quiroz para ese gobierno equivale a unos sesenta y cinco.",
+          "corte_en_mp3_s": 78.04,
+          "aire_en_mp3_s": 0.48,
+          "anadir_s": 1.52,
+          "aire_con_montaje_s": 2.0,
+          "motivo": "Mantener 100 de gasto y 65 de costo antes de cambiar de escala."
+        },
+        {
+          "tras_frase": "Quien había presentado el reclamo podía quedarse fuera mientras otros conservaban los vales.",
+          "corte_en_mp3_s": 120.99,
+          "aire_en_mp3_s": 1.62,
+          "anadir_s": 1.38,
+          "aire_con_montaje_s": 3.0,
+          "motivo": "Sostener la defensa frente a quienes conservaron los vales."
+        }
+      ],
+      "musica": [
+        {
+          "pista": "ep3-tension",
+          "estado": "presente",
+          "entrada": {
+            "t": 7.32,
+            "ancla_voz": "Según el resumen de Quiroz, sostenía que miles de familias se habían beneficiado con la consolidación.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 7.32,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 33.455,
+            "ancla_voz": "El propio Echenique declaró por escrito que la consolidación jamás le había reportado un beneficio personal.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 33.705,
+            "margen_montaje_s": -0.25
+          },
+          "bloques_y_motivo": "Piano grave bajo la defensa y la concentración. Salir antes de la declaración personal y del monto del acta."
+        },
+        {
+          "pista": "ep3-golpe",
+          "estado": "presente",
+          "entrada": {
+            "t": 52.725,
+            "ancla_voz": "Para medir el efecto de la corrupción en el país, Quiroz abrió una cuenta más amplia.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 52.725,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 62.875,
+            "ancla_voz": "Su imagen es la grava en un engranaje.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 63.025,
+            "margen_montaje_s": -0.15
+          },
+          "bloques_y_motivo": "Abrir brevemente el acorde con séptima mayor de la escena de Novoa. Quitar el ataque antes de la grava para que se distinga el atasco."
+        }
+      ],
+      "ambientes": [
+        {
+          "recurso": "amb-mesa",
+          "entrada": {
+            "t": 0.0,
+            "ancla_visual": "Inicio del MP3",
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 125.58,
+            "ancla_visual": "Fin previsto de la escena",
+            "margen_montaje_s": 0.0
+          },
+          "nivel_sin_voz_LUFS": -45,
+          "duck_con_voz_dB": 0,
+          "rampa_s": 0.4,
+          "accion": "Aire leve y constante alrededor de la voz y los papeles."
+        }
+      ],
+      "efectos": [
+        {
+          "recurso": "sello-acta",
+          "entrada": {
+            "t": 51.19,
+            "ancla_voz": "Y Quiroz señala que Echenique y la mayoría de sus ministros encabezaron intereses que buscaban beneficios ilícitos.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 51.13,
+            "margen_montaje_s": 0.06
+          },
+          "salida": {
+            "t": 51.66,
+            "ancla_voz": "Y Quiroz señala que Echenique y la mayoría de sus ministros encabezaron intereses que buscaban beneficios ilícitos.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 51.13,
+            "margen_montaje_s": 0.53
+          },
+          "desde_archivo_s": 0.0,
+          "pico_objetivo_dBFS": -21,
+          "accion": "Sello CONTINÚA al acabar la lectura del acta. El gato reacciona con el gesto."
+        },
+        {
+          "recurso": "grava-engranaje",
+          "entrada": {
+            "t": 63.055,
+            "ancla_voz": "Su imagen es la grava en un engranaje.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 63.025,
+            "margen_montaje_s": 0.03
+          },
+          "salida": {
+            "t": 64.005,
+            "ancla_voz": "Su imagen es la grava en un engranaje.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 63.025,
+            "margen_montaje_s": 0.98
+          },
+          "desde_archivo_s": 0.843,
+          "pico_objetivo_dBFS": -20,
+          "accion": "Un atasco con grava en el aire que sigue a «engranaje». Las comparaciones siguientes quedan despejadas."
+        }
+      ],
+      "silencio": null,
+      "tarjeta": null,
+      "inicio_global_propuesto_s": 734.615
+    },
+    {
+      "escena": "s07",
+      "titulo": "Quién lo contó y hacia dónde fueron los vales",
+      "funcion": "El libro se cierra y queda la carta a Londres. El acorde suspendido deja abierta la pregunta. La primera entrada del tema del canal coincide con el negro y alcanza el final de la tarjeta.",
+      "duracion_mp3_s": 77.42,
+      "duracion_propuesta_s": 92.42,
+      "respiros_editoriales": [],
+      "musica": [
+        {
+          "pista": "ep3-cierre",
+          "estado": "presente",
+          "entrada": {
+            "t": 21.185,
+            "ancla_voz": "En su tesis de mil novecientos ochenta, Quiroz encontró otro camino para ese dinero.",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 21.185,
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 70.325,
+            "ancla_voz": "¿Cómo podía un papel pagadero aquí convertirse en una deuda que el país tendría que pagar en el extranjero?",
+            "borde_frase": "inicio",
+            "t_ancla_mp3_s": 70.325,
+            "margen_montaje_s": 0.0
+          },
+          "bloques_y_motivo": "Piano y cello de la tesis a la carta. En el envío a Londres, buscar la salida en si bemol y despejar la pregunta completa."
+        },
+        {
+          "pista": "tema-canal",
+          "estado": "protagonista",
+          "entrada": {
+            "t": 77.42,
+            "ancla_visual": "Primer cuadro negro tras la pregunta final",
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 92.42,
+            "ancla_visual": "Salida de la tarjeta EL LAVADO",
+            "margen_montaje_s": 5.0
+          },
+          "bloques_y_motivo": "Quena, bombo y charango. Entrar con el primer cuadro negro, tres segundos antes de la tarjeta. Mantener cinco segundos después de que se retire."
+        }
+      ],
+      "ambientes": [
+        {
+          "recurso": "amb-mesa",
+          "entrada": {
+            "t": 0.0,
+            "ancla_visual": "Inicio del MP3",
+            "margen_montaje_s": 0.0
+          },
+          "salida": {
+            "t": 77.42,
+            "ancla_visual": "Primer cuadro negro tras la pregunta final",
+            "margen_montaje_s": 0.0
+          },
+          "nivel_sin_voz_LUFS": -45,
+          "duck_con_voz_dB": 0,
+          "rampa_s": 0.4,
+          "accion": "Aire leve y constante alrededor de la voz y los papeles."
+        }
+      ],
+      "efectos": [
+        {
+          "recurso": "libro-cierra",
+          "entrada": {
+            "t": 38.7,
+            "ancla_voz": "En mil novecientos ochenta y siete publicó el libro que dio nombre a este episodio, La deuda defraudada.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 38.66,
+            "margen_montaje_s": 0.04
+          },
+          "salida": {
+            "t": 39.68,
+            "ancla_voz": "En mil novecientos ochenta y siete publicó el libro que dio nombre a este episodio, La deuda defraudada.",
+            "borde_frase": "fin",
+            "t_ancla_mp3_s": 38.66,
+            "margen_montaje_s": 1.02
+          },
+          "desde_archivo_s": 0.0,
+          "pico_objetivo_dBFS": -23,
+          "accion": "Cerrar el libro después de oír su título y antes de volver al sobre."
+        },
+        {
+          "recurso": "pasos-gato",
+          "entrada": {
+            "t": 77.77,
+            "ancla_visual": "Primer cuadro negro tras la pregunta final",
+            "margen_montaje_s": 0.35
+          },
+          "salida": {
+            "t": 78.82,
+            "ancla_visual": "Primer cuadro negro tras la pregunta final",
+            "margen_montaje_s": 1.4
+          },
+          "desde_archivo_s": 0.0,
+          "pico_objetivo_dBFS": -30,
+          "accion": "Pasos suaves en retirada al salir las mascotas, bajo la entrada del tema."
+        },
+        {
+          "recurso": "pasos-cuervo",
+          "entrada": {
+            "t": 78.72,
+            "ancla_visual": "Primer cuadro negro tras la pregunta final",
+            "margen_montaje_s": 1.3
+          },
+          "salida": {
+            "t": 79.72,
+            "ancla_visual": "Primer cuadro negro tras la pregunta final",
+            "margen_montaje_s": 2.3
+          },
+          "desde_archivo_s": 0.0,
+          "pico_objetivo_dBFS": -31,
+          "accion": "Uñas sobre la madera. Dejan el primer plano al tema antes de la tarjeta."
+        }
+      ],
+      "silencio": null,
+      "tarjeta": {
+        "negro_s": 77.42,
+        "entrada_s": 80.42,
+        "salida_s": 87.42,
+        "fin_tema_s": 92.42
+      },
+      "inicio_global_propuesto_s": 860.195
+    }
+  ]
+}
