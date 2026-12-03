@@ -492,12 +492,12 @@ S.pz("CARTA", "recorte", 1764, 1110, YP - 40, 150, tras="PANAMA", desfase=0.2, s
 S.fl("PANAMA", "AMAT", "denuncia", "A LA CARA: CARTA A AMAT", "Iba dirigida al propio Amat", foco=12, curva=0.12, lado=-1,
      motivo="no es una denuncia ante un juez: la flecha va de Panamá a Amat, y su rótulo lo dice")
 S.plano(A("Iba dirigida al propio Amat") + 0.2, ["PANAMA", "AMAT"], emax=1.0, dura=1.2, motivo="la carta sale de Panamá y va a Amat: los dos en el mismo cuadro")
-S.pz("LISTA", "recorte", 1764, 1000, YB + 80, 200, "le reclamaba por los delitos", desfase=0.2, src=H8 + "carta-lista-abierta.png", z=120, rot=-2)
-S.pz("DELITOS", "tira", 1764, 1000, YB + 330, 560, "había dejado pasar sin castigo", texto=["LOS DELITOS QUE AMAT DEJÓ PASAR SIN CASTIGO", "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"],
+S.pz("LISTA", "recorte", 1764, 1000, YB + 80, 200, "le reclamaba que, siendo virrey", desfase=0.2, src=H8 + "carta-lista-abierta.png", z=120, rot=-2)
+S.pz("DELITOS", "tira", 1764, 1000, YB + 330, 560, "había dejado delitos sin castigar", texto=["LOS DELITOS QUE AMAT DEJÓ PASAR SIN CASTIGO", "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"],
      sub="LA LISTA COMPLETA NO ESTÁ EN EL LIBRO · Q, P. 90", tam=25)
-S.pz("BERANGER", "foto", 1764, 1350, YB + 90, 170, "había dejado pasar sin castigo", desfase=0.8, src=H8 + "medallon-silueta-beranger.png", pie="BERANGER", rot=2,
+S.pz("BERANGER", "foto", 1764, 1350, YB + 90, 170, "había dejado delitos sin castigar", desfase=0.8, src=H8 + "medallon-silueta-beranger.png", pie="BERANGER", rot=2,
      motivo="un nombre que la voz no dice: entra con la frase de los delitos, después de la tira que lo explica")
-S.plano(A("le reclamaba por los delitos") + 0.3, ["LISTA", "DELITOS", "BERANGER"], emax=1.05, dura=1.1, motivo="la lista: de quién son los delitos (de los que Amat dejó pasar)")
+S.plano(A("le reclamaba que, siendo virrey") + 0.3, ["LISTA", "DELITOS", "BERANGER"], emax=1.05, dura=1.1, motivo="la lista: de quién son los delitos (de los que Amat dejó pasar)")
 # 3. la copia a Madrid: el acusado de dejar delitos sin castigo pide castigo (Q, n. 74)
 S.hito("h-copia-consejo-1765", "Quiroz la cita de una copia")
 S.pz("CONSEJO", "ficha", 1765, 420, YP + 40, 420, "Esa copia la mandó el propio Amat", desfase=0.3, titulo="AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765", texto="COPIA DE LA CARTA DE ULLOA", sub="Q, N. 74", tam=26, rot=-1)

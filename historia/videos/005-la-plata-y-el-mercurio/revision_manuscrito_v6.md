@@ -203,3 +203,15 @@ Pasada independiente sobre la cola de la ESC 6 (después de la cita «Ulloa se e
 ### Lo que se hizo con la tercera pasada
 
 Se aplicaron las tres correcciones (frases 5, 7 y 8) y la mejora opcional de la 10 («con sus propios bienes»). Para la 5, en vez de «le reclamaba por los delitos que el virrey había dejado sin castigo» quedó «le reclamaba por los delitos que, siendo virrey, había dejado pasar sin castigo»: conserva el «siendo virrey» del texto de Gerson sin afirmar que el castigo le tocaba (y «dejado pasar» es la forma que ya había dado fe en la segunda pasada). La pausa después de la frase 1 pasó a 1,2 s. Texto grabado: `guion-v6.md`, ESC 6.
+
+## Cuarta pasada: una frase (3 de diciembre de 2026)
+
+Frase: «En ella, Ulloa le reclamaba que, siendo virrey, había dejado delitos sin castigo. Y se los enumeró, uno por uno.» Fuente: Quiroz (2013), p. 90 y n. 74: «Ulloa le escribió una última y cáustica carta a Amat enumerando los delitos que había permitido quedaran sin castigo».
+
+- **Respaldo.** «Había dejado delitos sin castigo» es casi literal de «había permitido quedaran sin castigo». «Siendo virrey» solo dice el cargo que Amat tenía cuando los dejó pasar; no afirma que el castigo le tocara (el problema de la tercera pasada ya no está). «Reclamaba» cabe en «cáustica». «Se los enumeró, uno por uno» = «enumerando» (ya aceptado en la tercera pasada). No dice de quién eran los delitos, como quiere el autor. «Delitos» sin artículo dice incluso menos que el libro («los delitos»): no afirma que fueran todos. No dice de más.
+- **Gramática y oído.** El sujeto de «había dejado» es Amat: lo fijan «le» y «siendo virrey» (Ulloa no lo era); no hay ambigüedad. «Reclamar que» + indicativo, en sentido de quejarse, es uso corriente en el Perú y al oído no se confunde con «exigir que» (eso pediría subjuntivo). «Se los» retoma bien un plural sin artículo («tenía libros y me los prestó»); «se» es Amat. 13 y 7 palabras. Clara.
+- **Corrección.** Ninguna necesaria. (Variante normativa, solo si Gerson la prefiere: «le reprochaba haber dejado, siendo virrey, delitos sin castigo»; repite «reproche» de la frase anterior, por eso no se recomienda.)
+
+**Veredicto: RESPALDADA.** **Doy fe.**
+
+Aplicada sin cambios y grabada (`tomas_v6.md`, v6.2).

@@ -540,7 +540,7 @@
   ]
  },
  "s06": {
-  "duracion": 135.165,
+  "duracion": 136.105,
   "frases": [
    {
     "texto": "Por eso, en octubre de mil setecientos sesenta, Ulloa metió presos a los veedores, los encargados de vigilar la mina, y los acusó de permitir que se explotara de forma peligrosa.",
@@ -599,7 +599,7 @@
    {
     "texto": "Ulloa pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio de continuos desabrimientos».",
     "desde": 61.68,
-    "hasta": 68.12,
+    "hasta": 68.14,
     "cubre": 1.0
    },
    {
@@ -623,73 +623,73 @@
    {
     "texto": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
     "desde": 83.26,
-    "hasta": 89.48,
+    "hasta": 89.7,
     "cubre": 1.0
    },
    {
     "texto": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
-    "desde": 90.68,
-    "hasta": 95.74,
+    "desde": 90.9,
+    "hasta": 95.94,
     "cubre": 1.0
    },
    {
     "texto": "No era una denuncia.",
-    "desde": 96.42,
-    "hasta": 97.5,
+    "desde": 96.6,
+    "hasta": 97.74,
     "cubre": 1.0
    },
    {
     "texto": "Iba dirigida al propio Amat: era un reproche, dicho a la cara.",
-    "desde": 98.0,
-    "hasta": 101.88,
+    "desde": 98.28,
+    "hasta": 102.36,
     "cubre": 1.0
    },
    {
-    "texto": "En ella, Ulloa le reclamaba por los delitos que, siendo virrey, había dejado pasar sin castigo.",
-    "desde": 102.44,
-    "hasta": 108.3,
+    "texto": "En ella, Ulloa le reclamaba que, siendo virrey, había dejado delitos sin castigar.",
+    "desde": 102.98,
+    "hasta": 108.34,
     "cubre": 1.0
    },
    {
     "texto": "Y se los enumeró, uno por uno.",
-    "desde": 108.8,
-    "hasta": 110.94,
+    "desde": 108.88,
+    "hasta": 111.0,
     "cubre": 1.0
    },
    {
     "texto": "Quiroz la cita de una copia.",
-    "desde": 112.14,
-    "hasta": 113.54,
+    "desde": 112.2,
+    "hasta": 113.64,
     "cubre": 1.0
    },
    {
     "texto": "Esa copia la mandó el propio Amat a Madrid, y pidió que la conducta de Ulloa no quedara sin castigo.",
-    "desde": 114.0,
-    "hasta": 119.5,
+    "desde": 114.12,
+    "hasta": 119.76,
     "cubre": 1.0
    },
    {
     "texto": "Ulloa ya estaba fuera del Perú.",
-    "desde": 120.7,
-    "hasta": 122.58,
+    "desde": 120.96,
+    "hasta": 122.74,
     "cubre": 1.0
    },
    {
     "texto": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
-    "desde": 123.0,
-    "hasta": 128.88,
+    "desde": 123.26,
+    "hasta": 129.22,
     "cubre": 1.0
    },
    {
     "texto": "En venganza, Amat lo metió preso.",
-    "desde": 129.28,
-    "hasta": 131.48,
+    "desde": 129.68,
+    "hasta": 131.96,
     "cubre": 1.0
    },
    {
     "texto": "En la cárcel, Alasta mostró señales de locura.",
-    "desde": 131.9,
-    "hasta": 134.6,
+    "desde": 132.46,
+    "hasta": 135.38,
     "cubre": 1.0
    }
   ]

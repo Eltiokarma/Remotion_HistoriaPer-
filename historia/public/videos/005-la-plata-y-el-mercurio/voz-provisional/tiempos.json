@@ -455,7 +455,7 @@
   ]
  },
  "s06": {
-  "duracion": 157.37,
+  "duracion": 156.22,
   "frases": [
    {
     "desde": 0.3,
@@ -544,42 +544,42 @@
    },
    {
     "desde": 117.02,
-    "hasta": 123.18,
-    "texto": "En ella, Ulloa le reclamaba por los delitos que, siendo virrey, había dejado pasar sin castigo."
+    "hasta": 122.02,
+    "texto": "En ella, Ulloa le reclamaba que, siendo virrey, había dejado delitos sin castigar."
    },
    {
-    "desde": 123.58,
-    "hasta": 126.27,
+    "desde": 122.42,
+    "hasta": 125.12,
     "texto": "Y se los enumeró, uno por uno."
    },
    {
-    "desde": 127.47,
-    "hasta": 129.78,
+    "desde": 126.32,
+    "hasta": 128.62,
     "texto": "Quiroz la cita de una copia."
    },
    {
-    "desde": 130.08,
-    "hasta": 137.77,
+    "desde": 128.92,
+    "hasta": 136.62,
     "texto": "Esa copia la mandó el propio Amat a Madrid, y pidió que la conducta de Ulloa no quedara sin castigo."
    },
    {
-    "desde": 138.97,
-    "hasta": 141.28,
+    "desde": 137.82,
+    "hasta": 140.12,
     "texto": "Ulloa ya estaba fuera del Perú."
    },
    {
-    "desde": 141.58,
-    "hasta": 148.88,
+    "desde": 140.42,
+    "hasta": 147.73,
     "texto": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes."
    },
    {
-    "desde": 149.38,
-    "hasta": 151.69,
+    "desde": 148.23,
+    "hasta": 150.54,
     "texto": "En venganza, Amat lo metió preso."
    },
    {
-    "desde": 152.29,
-    "hasta": 155.37,
+    "desde": 151.14,
+    "hasta": 154.22,
     "texto": "En la cárcel, Alasta mostró señales de locura."
    }
   ]

@@ -81,3 +81,7 @@ La etiqueta de la primera frase de la cola pasó a `[serious] [softly]` en `narr
 | s06 → s07 | +2,3 st | **+2,7 st** (102 → 119 Hz; en la v5, +2,5) |
 
 Cotejo: Scribe 99 % (dentro de `narracion.py`); faster-whisper `small`, el texto completo. Caracteres: 8 candidatas de unos 830 = unos 6600 más (sin medir el saldo).
+
+## v6.2 (3 de diciembre de 2026, noche): una frase de la cola de s06
+
+Gerson cambió una frase porque «los delitos que, siendo virrey, había dejado pasar sin castigo» le seguía dejando la duda de si eran delitos de Amat: ahora dice «En ella, Ulloa le reclamaba que, siendo virrey, había dejado delitos sin castigar.» (cuarta pasada de cotejo: respaldada, da fe). Se regrabó el tramo 1 con el mismo procedimiento: 5 candidatas (`r0`–`r4`, primera frase en `[serious] [softly]`, contexto: la cita de Quiroz); **r4 elegida**: arranca a 104 Hz (+0,5 st sobre «y perdió», 101 Hz) y termina a 105 Hz (s06 → s07: +2,2 st). r2 arrancaba a 106 Hz pero juntaba «al virrey» con «No era una denuncia». Texto completo en faster-whisper `small`; Scribe 99 %. Nivel: −16,0 LUFS el tramo viejo y −16,1 la cola (mismas `ganancia_frases`). La pausa de 1,2 s después de la orden de Madrid se conserva. **s06: 136,1 s de voz; episodio: 1170,0 s (19:30).** Unos 4100 caracteres más (sin medir el saldo).
