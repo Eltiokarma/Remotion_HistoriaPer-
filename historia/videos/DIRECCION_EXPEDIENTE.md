@@ -609,7 +609,7 @@ Lo que sigue son las reglas que salen de ahí. Las marcadas *(por construir)* to
    (§22) y el rojo reservado.
 2. **Los sellos se tienen que notar.** Hoy varios no se distinguen de su fondo por falta de contraste. Se corrigen con
    medida (misma auditoría), sin chocar con los dos colores de los bandos.
-3. **Más expresiones por personaje, según el contexto** *(por construir en el motor)*. Cada personaje con rostro tiene de
+3. **Más expresiones por personaje, según el contexto** *(construido: §25.1)*. Cada personaje con rostro tiene de
    tres a cinco expresiones o poses, y cada una se ata a un momento del guion, como ya se hizo con Amat. Los grupos y figuras
    que actúan (los criollos que denuncian a Amat, la mula del reparto, los trabajadores de la mina) llevan **ciclos de varios
    cuadros**, como las mascotas. Una expresión interpreta el contexto que narra el guion; no afirma un hecho nuevo.
@@ -617,13 +617,13 @@ Lo que sigue son las reglas que salen de ahí. Las marcadas *(por construir)* to
    siendo silueta: no se le inventa cara.
 5. **Túpac Amaru II se muestra digno y firme.** Es un símbolo nacional: de pie, heroico sin triunfalismo. No como santo ni
    vulnerable. No hay retrato del natural confirmado, y eso se dice en `fuentes.md`.
-6. **El riel muestra de dónde venimos** *(por construir)*. Además del cursor principal, el riel deja a la vista las **dos
+6. **El riel muestra de dónde venimos** *(construido: §24.6)*. Además del cursor principal, el riel deja a la vista las **dos
    fechas recientes** de la historia (las dos últimas que la voz nombró, o el hito del que parte la cuenta), más apagadas que
    el cursor: menos brillo, menos opacidad, sin color vivo. Sirven para anclarse y para leer distancias: cuántos años pasaron
    entre la salida de Amat y la ejecución de Túpac Amaru, o entre la llegada de Ulloa a Quito y su llegada a Huancavelica.
    Cuando la distancia importa, se escribe entre las dos marcas («19 años»). Vale la regla de §17: ninguna fecha aparece en
    el riel antes de que la voz la nombre, y toda fecha tiene fuente en `linea.json`.
-7. **Luz de foco en el corcho** *(por construir)*. Cuando el corcho muestra varias piezas (una cuenta breve, un travelling,
+7. **Luz de foco en el corcho** *(construido: §25.2)*. Cuando el corcho muestra varias piezas (una cuenta breve, un travelling,
    un cambio de foco), la pieza de la que habla la voz se ilumina y el resto queda un poco en sombra. Si un tramo explica a
    tres actores, la luz pasa de uno a otro con la voz. La luz se mueve con peso (entra y sale despacio, nunca de golpe) y se
    suma al desenfoque de 20 % de §20; no lo reemplaza. Lo que queda en sombra sigue legible.
@@ -714,3 +714,87 @@ debajo de 4,5:1 (el constructor lo mide).
 **24.7 Familias por nivel: descartada.** Descartada por Gerson el 3 dic: las cifras en letra de máquina pierden peso. La
 bandera `--familias` y `riel_compone.FAMILIAS_POR_NIVEL` se quitaron del motor; la muestra
 `out/cuadros/a7-familias-muestra.jpg` queda solo como registro.
+
+## 25. Personajes que actúan, luz de foco y ciclos (construido el 3 de diciembre de 2026, tanda 2 del motor)
+
+Construye lo que §23 dejaba *por construir* (puntos 3, 4 y 7). Son reglas del motor para todos los episodios; los datos los
+pone la escena y el constructor falla si no se cumplen. Revisión con cuadros: `005-…/revision_A7_motor2_2026-12-03.md`.
+
+**25.1 Expresiones como datos.** (`scripts/riel_piezas.py`: `expresion`, `gestos`, `dueno`; `scripts/riel_motor.py`:
+`S.expresion`, `_caras`; `components/expediente/Foto.tsx`: `capas`; `escenas/Riel/Escena.tsx`: `carasEn`;
+`escenas/Mesa/Escena.tsx` y `ciclo.ts`: `expresiones`, `FUNDE_EXPRESION`)
+
+1. Cada foto del corcho tiene **persona**: la nombra el archivo del medallón (`medallon-amat.png` → `amat`;
+   `medallon-silueta-vega.png` → `vega`) o la declara la escena (`persona="holgado"` cuando la base es una silueta genérica).
+2. `S.expresion(pid, gesto, ancla)` cambia la cara (busto v7) o la postura (silueta v7) cuando la voz dice `ancla`; sin
+   ancla, desde que la foto se clava. El gesto se busca **en disco** (lo que hay en `public/` manda): por nombre
+   («endeudado»), o con su hoja o su número si hay dos («furioso-neutral», «venganza-08»).
+3. El cambio es un **fundido de 0,15 s**: la imagen nueva tapa a la anterior; nada se deforma. Un busto v7 trae su encuadre
+   (la mediana de la caja visible de toda su hoja: los gestos de una hoja no saltan) y el papel crema `#e3d2b4` de fondo;
+   una silueta v7 usa el encuadre del medallón de la pieza. De una escena a la otra queda la última expresión.
+4. **El constructor falla** si el gesto no existe para esa persona (y dice cuáles hay), si es ambiguo, o si una foto
+   mostraría la imagen de otra persona (su base mientras se ve, o cualquiera de sus expresiones). Esto cierra §23.8 para
+   las caras.
+5. En una ventana, una capa `imagen` con `expresiones: [{en, src}]` cambia de silueta con el mismo fundido (el corregidor de
+   s04 cobra, exige y se frota las manos).
+6. Una expresión interpreta lo que la voz dice; no afirma un hecho nuevo (§23.3). Las siluetas siguen sin cara (§23.4).
+
+**25.2 Luz de foco en el corcho.** (`riel_motor.py`: `S.foco`, `_luz`; `riel_compone.py`: `LUZ`, `contraste_pieza`;
+`riel_comprueba.py`; `Riel/Escena.tsx`: `LUZ`, `filtroSombra`)
+
+1. `S.foco(pid, ancla=None, hasta=None)`: desde la frase `ancla` (sin ella, desde que la voz nombra la pieza) esa pieza queda
+   a plena luz, con un halo cálido en el corcho, y el resto baja a sombra. El riel no se toca. Los números son los de la
+   tanda 3 (25.6).
+2. **Un solo foco a la vez**: cada tramo termina donde empieza el siguiente, en `hasta` o al final de la escena. Entra en
+   0,7 s (pesado) y sale en 0,9 s (solemne); un tramo de menos de 1,2 s no se hace.
+3. No choca con la ventana: el motor corta el tramo desde 0,9 s antes de que la cámara entre en una foto hasta 1 s después
+   de volver, y la escena lo apaga además con la escala de la cámara (como la deriva). Tampoco se suma al cambio de foco entre
+   capas (`foco` de una pieza que se levanta).
+4. No se suma a la atenuación (§22.4): una pieza atenuada solo baja lo que le falta para llegar a la sombra. La pieza en
+   foco y su sello no se atenúan; los sellos en sombra bajan como mucho a 0,93.
+5. `riel_comprueba` mide la letra de las piezas en sombra (también si además están atenuadas) y la de la pieza realzada, y
+   falla por debajo de 4,5:1. Con los números de 25.6, la más justa es la cabecera DENUNCIÓ de una ficha en sombra y atenuada:
+   4,64.
+
+**25.3 Ciclos de figuras como datos.** (`riel_piezas.py`: `cuadros_figura`, `figura`, `grupo`; `escenas/Mesa/ciclo.ts`:
+`esquemaCiclo`, `pasoCiclo`; `riel_motor.py`: `_pausas_ciclos`; `Riel/Escena.tsx`: `figuras` de un recorte)
+
+1. Un ciclo declara su cadencia (`cps`), su `semilla` (de ella salen el cuadro en que empieza y un retraso de 0 a 0,27 s),
+   si es `bucle` o corre una vez y queda en el último cuadro, y su `hasta`. Los cuadros salen del disco (`figuras/v7/<acción>`).
+2. **Si la cámara se mueve, las figuras quietas** (CLAUDE.md, «Cámara»): el motor pone `pausas` en cada ciclo con las
+   tomas del corcho y la cámara de la ventana; en una pausa el ciclo se detiene en su cuadro y sigue desde ahí. Una ventana
+   con figuras empuja solo mientras la cámara entra (1,6 s) y después queda quieta.
+3. **No todas a la vez**: dos figuras de una misma ventana con la misma semilla son error. En el corcho, un grupo
+   (`figuras` de un recorte) entra como un recorte y cada figura arranca después de llegar, en otro cuadro.
+4. La deriva lenta del corcho (§19) no cuenta como movimiento de cámara: es la excepción declarada.
+
+**25.4 Dos arreglos de la tanda 1.** La letra chica en ocre de una ventana se mide ahora con el brillo con que llega a la
+pantalla (83 %, `VENTANA_PANTALLA`, medido en el A7): el ocre `#c2a878` daba 4,42:1 y pasa solo al ocre de letra chica
+`#cbb488` (4,98:1). Un concepto o una cita que llegaba mientras la cámara entraba en su foto (REPARTO) espera a que la cámara
+termine de entrar (1,25 s), si todavía queda tiempo para leerlo.
+
+**25.5 La cuenta «CASI N AÑOS».** Si las dos fechas de `linea.json` traen mes, `S.cuenta` mide el intervalo y escribe
+«CASI» cuando no se cumplen los años enteros (1776-07 → 1781-05: CASI 5 AÑOS); con solo el año, la escena lo declara
+(`casi=True`, con su fuente).
+
+**25.6 Tanda 3 (3 de diciembre de 2026).** (`Linea.tsx`: `fuente_en`; `riel_compone.py`: `LUZ`, `brillo_sombra`,
+`contraste_pieza`; `Riel/Escena.tsx`: `filtroSombra`, `filtroLuz`; revisión: `005-…/revision_A7_motor2_2026-12-03.md`, «Tanda 3»)
+
+1. **Más luz y más sombra.** Gerson pidió «iluminar más la parte que es foco y dejar un poquito más en sombra lo que no es».
+   - Fuera del foco, la sombra pesa más sobre la imagen que sobre la letra: brillo 0,70 en fotos, imágenes y recortes; 0,80
+     en tiras, fichas y ventanas; 0,72 en el corcho.
+   - La pieza en foco sube a brillo 1,08 y saturación 1,12, y lleva un halo cálido alrededor (`drop-shadow` de 26 px). La
+     mancha de luz del corcho es más ancha (1,5 × la pieza) y más intensa, y va en su propia capa, fuera de la sombra.
+   - La razón de luminancia media entre foco y resto pasa, por ejemplo, de 1,52 a 2,36 con Espinosa (s03) y de 2,28 a 3,49
+     con Guirior (s08). Hoja: `out/cuadros/a7-foco-corcho-v2.jpg`.
+   - La letra no baja de 4,5:1 en ningún estado. Los números salen de esa medida: la cabecera DENUNCIÓ falla con un brillo
+     de 0,72, por eso la letra queda en 0,80.
+2. **La fuente de un hito, una sola vez.** Un hito puede llevar `fuente_en: <pieza>` (en el `RIEL` del constructor). La
+   etiqueta del riel deja de escribir la fuente porque ya está en esa pieza del corcho, y `fuente` se conserva como dato
+   (sigue siendo lo que se comprueba). Si la pieza no está en el corcho, el constructor falla.
+   - Primer uso: la ejecución de Túpac Amaru II (s07). La fecha no está en Quiroz y va en la tira «FECHA: REAL ACADEMIA DE LA
+     HISTORIA · CH. WALKER (2014) · NO ESTÁ EN QUIROZ», junto a su foto. La cámara la sostiene mientras se lee.
+3. **Una cara que no se ve no se cambia.** Si en la frase del gesto la pieza queda fuera de cuadro, el gesto no va. No se
+   mueve la pieza ni la cámara para mostrarlo. Así se quitaron el «contento» y el «ofendido» de Castelldosrius (s03) y el
+   «se va» de Areche (s07).
+

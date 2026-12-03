@@ -242,19 +242,19 @@ ESTADO[s] = "presente (tensión) → golpe → presente en el respiro → pico �
 s = "s07"
 est = F(s, "estalló una gran rebelión")["desde"]
 r0 = R(s, 0)
-ejec = F(s, "Fue apresado y ejecutado")["hasta"]
+ejec = F(s, "La ejecución fue en mayo")["hasta"]            # v6.3: la pausa larga quedó tras la frase de la fecha, no tras «ejecutado»
 abol = F(s, "la Corona abolió dos de las cosas")["desde"]
 fin = F(s, "Los reformadores tampoco duraron")["hasta"]
-tr = 138.0 - (ejec + 0.15)                         # el golpe final de ep1-rebelion (138 s) cae en la pausa después de «ejecutado»
+tr = 138.0 - (ejec + 0.15)                         # el golpe final de ep1-rebelion (138 s) cae en la pausa larga tras «en la plaza del Cuzco»
 PLAN[s] = [
     Capa(REBELION, tr + est - 0.3, est - 0.3, [(est - 0.3, None), (est + 1.5, "presente"), (r0[0] - 0.1, "presente"), (r0[0] + 0.8, "protagonista"),
                                              (r0[1] - 0.2, "protagonista"), (r0[1] + 0.2, "presente"), (ejec, "presente"), (ejec + 0.1, "protagonista"),
                                              (ejec + 3.0, "protagonista"), (ejec + 4.2, None)], None,
-         "sube con la rebelión; protagonista en el respiro; el tutti se derrumba en el golpe final, en la pausa de «ejecutado»"),
+         "sube con la rebelión; protagonista en el respiro; el tutti se derrumba en el golpe final, en la pausa tras la fecha de la ejecución"),
     Capa(REBELION, 1.5, abol - 0.5, [(abol - 0.5, None), (abol + 2.0, "bajo"), (fin, "bajo"), (fin + 1.5, None)], None,
          "lo abolido: el comienzo quieto de la pista, muy bajo; sale antes de la cola"),
 ]
-LIBRES[s] = MS.libres_por_defecto(ESC[s]) + [(ejec, ejec + 4.2)]   # el derrumbe en la pausa de «ejecutado» es decisión del plan
+LIBRES[s] = MS.libres_por_defecto(ESC[s]) + [(ejec, ejec + 4.2)]   # el derrumbe en la pausa tras la fecha de la ejecución es decisión del plan
 MOTIVO[s] = "No es un triunfo: la vía legal terminó en una ejecución. El protagonismo es un derrumbe, no una fanfarria."
 ESTADO[s] = "ausente → presente → protagonista → derrumbe (protagonista) → bajo → sale"
 

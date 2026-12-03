@@ -32,7 +32,8 @@ import riel_piezas as PZ  # noqa: E402
 from mesa_lib import Voz  # noqa: E402
 
 PUB = HIST / "public"
-MARCO = {"lado": 14, "pie": 46}   # el marco de papel de una ventana (igual que MARCO_VENTANA en src/escenas/Riel/Escena.tsx)
+MARCO = {"lado": 14, "pie": 46}
+ENTRA_VENTANA = 1.25               # s: lo que tarda la cámara en entrar en una foto que cobra vida (transición 1)   # el marco de papel de una ventana (igual que MARCO_VENTANA en src/escenas/Riel/Escena.tsx)
 FALTAN = []                        # recursos de planos_v4 que no llegaron: (ruta pedida, lo que se usó)
 
 
@@ -83,6 +84,8 @@ class Episodio:
         self.sello_ancho = {}      # ancho de cada sello que el motor tuvo que ensanchar (§24.1), para las escenas que siguen
         self.dichas = []           # el riel con memoria (§24.6): [(año, texto)] de las fechas que la voz ya dijo, la más reciente al final
         self.ano_de_hito = {h["id"]: int(h["fecha"][:4]) for h in self.linea["hitos"]}
+        # los personajes que actúan (§25): la persona de cada foto y sus expresiones [(escena, {en, src, origen, recorte, fondo})]
+        self.persona, self.expr = {}, {}
 
     def x(self, ano):
         return round(X.x_de_ano(self.linea, ano))
@@ -278,6 +281,7 @@ class Esc:
         self.encima, self.rotulos, self.tomas_extra, self.tiende, self.beats = [], [], [], None, {}
         self.encima_camara = []     # la Mesa de encima puede tener su cámara (la apertura con mapa: un solo zoom)
         self.dichas, self.cuentas = [], []   # la memoria del riel (§24.6): fechas dichas en esta escena y cuentas pedidas
+        self.focos = []                      # la luz de foco del corcho (§25.2): [(pieza, desde, hasta pedido)]
         self.fin = round(V.total(s) + COLA[s], 2)
 
     def A(self, texto):
@@ -331,6 +335,7 @@ class Esc:
         `corredor`: {id: rótulo} de las piezas a las que la unirá una flecha: queda separada de ellas lo que mide ese rótulo."""
         if "--probar-falla" in sys.argv and pid == PROBAR_FALLA:    # la prueba de la regla: los corregidores, 0,7 s antes de que la voz los nombre (el defecto del A3)
             en = round(self.A(ancla) - 0.7, 2)
+        persona = kw.pop("persona", None)
         e = self._reg(pid, ancla, en, desfase, motivo, tras)
         p = {"id": pid, "tipo": tipo, "x": EP.x(ano) + dx, "y": y, "ancho": ancho, "en": e, **kw}
         if p.get("sello"):
@@ -363,8 +368,32 @@ class Esc:
                 EP.cuenta["piezas_movidas"] += 1
                 EP.arreglos.append(f"{self.s}: {pid} se corre ({r[0]:+d}, {r[1]:+d}) px: chocaba con {r[2]}")
         EP.piezas[pid] = (self.k, p, [], ano)
+        if tipo == "foto":            # de quién es la cara (§25.1): la declara la escena (`persona=`) o la nombra el archivo del medallón
+            EP.persona[pid] = persona or (PZ.persona_de_src(p["src"]) if p.get("src") else None)
         if cam:
             self.ev.append({"t": e, "ids": [pid], "ano": ano})
+        return e
+
+    def expresion(self, pid, gesto, ancla=None, en=None, desfase=0.1, motivo=None):
+        """La cara (o la postura, si es silueta) de una foto cambia con la frase de la voz (§25.1): corte con fundido corto, sin
+        deformar. Sin `ancla` ni `en`, la expresión va desde que la foto se clava. Si el gesto no existe para la persona de la foto, es
+        error (`riel_piezas.expresion`)."""
+        k, p, _, _ = EP.piezas[pid]
+        per = EP.persona.get(pid)
+        if p["tipo"] != "foto" or not per:
+            raise SystemExit(f"{self.s}/{pid}: una expresión va en una foto con persona (`persona=` al clavarla)")
+        try:
+            d = PZ.expresion(per, gesto, p)
+        except SystemExit as x:
+            raise SystemExit(f"{self.s}/{pid}: {x}")
+        if ancla is None and en is None:
+            if k != self.k:
+                raise SystemExit(f"{self.s}/{pid}: la expresión «{gesto}» necesita su ancla de voz (la foto es de otra escena)")
+            e = p["en"]
+        else:
+            e = self._reg(f"{pid}~{gesto}", ancla, en, desfase, motivo, None, difiere=False)
+        d["en"] = e
+        EP.expr.setdefault(pid, []).append((self.k, d))
         return e
 
     def _sello(self, pid, sello, bando):
@@ -429,11 +458,56 @@ class Esc:
                 self.dichas.append((max(e, self.A(dichos[0])), ano, h["fecha"][:4], hid))
         return e
 
-    def cuenta(self, desde, hasta=None, ancla=None, en=None, sale=None):
+    def cuenta(self, desde, hasta=None, ancla=None, en=None, sale=None, casi=None):
         """La distancia entre dos fechas del riel (§24.6): «23 AÑOS», calculada de `linea.json` (nunca escrita a mano). `desde` y
         `hasta`: ids de hitos; sin `hasta`, el último que dijo la voz. Entra con `ancla` (o `en`), pero nunca antes de que la voz
-        haya dicho las dos fechas ni antes de que el cursor llegue a una de ellas; si alguna no se dijo, es un error."""
-        self.cuentas.append({"desde": desde, "hasta": hasta, "ancla": ancla, "en": en, "sale": sale})
+        haya dicho las dos fechas ni antes de que el cursor llegue a una de ellas; si alguna no se dijo, es un error.
+        «CASI N AÑOS»: si las dos fechas de `linea.json` traen mes (y día), el motor mide el intervalo y escribe «CASI» cuando no
+        llega a N años enteros (1776-07-17 → 1781-05-18: CASI 5 AÑOS). Si alguna trae solo el año, `casi=True` lo declara como dato
+        (con su fuente en `linea.json`/`fuentes.md`); `casi=False` lo prohíbe."""
+        self.cuentas.append({"desde": desde, "hasta": hasta, "ancla": ancla, "en": en, "sale": sale, "casi": casi})
+
+    def foco(self, pid, ancla=None, en=None, hasta=None, desfase=0.0):
+        """Luz de foco en el corcho (§25.2): desde la frase `ancla` la pieza `pid` queda a plena luz y el resto baja un poco a sombra.
+        Sin `ancla` ni `en`, desde que la voz la nombra (su propia ancla). Un solo foco a la vez: dura hasta el siguiente, hasta
+        `hasta` o hasta el fin de la escena; se apaga mientras la cámara está dentro de una foto."""
+        if pid not in EP.piezas:
+            raise SystemExit(f"{self.s}: foco sobre {pid}, que no está en el corcho")
+        if ancla is None and en is None:
+            if pid not in self.anc:
+                raise SystemExit(f"{self.s}/{pid}: el foco necesita su ancla de voz (la pieza no se nombró en esta escena)")
+            e = round(self.anc[pid] + desfase, 2)
+        else:
+            e = self._reg(f"luz:{pid}", ancla, en, desfase, None, None, difiere=False)
+        self.focos.append((pid, e, hasta))
+        return e
+
+    def _luz(self, piezas):
+        """Los tramos de luz de la escena: uno a la vez; cada uno termina donde empieza el siguiente y se corta mientras la cámara
+        está dentro de una foto (la entrada y la salida, con su margen) o mientras una pieza se levanta (`foco`)."""
+        vivas = {q["id"] for q in piezas}
+        fs = sorted(self.focos, key=lambda f: f[1])
+        cortes = [(v["a"] - C.LUZ["sale"], v["b"] + 1.0) for v in self.vent] + [(q["foco"][0] - 0.8, q["foco"][1] + 0.8) for q in piezas if q.get("foco")]
+        out = []
+        for i, (pid, a, h) in enumerate(fs):
+            if pid not in vivas:
+                EP.errores.append(f"{self.s}: foco sobre {pid}, que no está en el corcho en ese momento")
+                continue
+            b = min(x for x in (fs[i + 1][1] if i + 1 < len(fs) else None, h, self.fin - 0.2) if x is not None)
+            tramos = [[a, b]]
+            for ca, cb in cortes:
+                nuevos = []
+                for x, y in tramos:
+                    if cb <= x or ca >= y:
+                        nuevos.append([x, y])
+                        continue
+                    if ca > x:
+                        nuevos.append([x, ca])
+                    if cb < y:
+                        nuevos.append([cb, y])
+                tramos = nuevos
+            out += [{"id": pid, "en": round(x, 2), "sale": round(y, 2)} for x, y in tramos if y - x >= C.LUZ["minimo"]]
+        return out
 
     def luz(self, hid, a, b):
         self.luces.setdefault(hid, []).append([round(a, 2), round(b, 2)])
@@ -477,8 +551,11 @@ class Esc:
         y, w = YV if y is None else y, WV if w is None else w
         e = -1 if ya else self._reg(vid, ancla, None, 0.05, None, None, difiere=False)
         a = 0 if ya else round(e + 0.5, 2)
+        # con figuras que actúan, el empuje se hace mientras la cámara entra y después queda quieta: si las figuras se mueven, la
+        # cámara no (CLAUDE.md, «Cámara»; §25.3)
+        figuras = any(c.get("figura") for c in capas)
         mesa = {"fondo": fondo, "capas": capas, "inicio": {"x": 960, "y": 540, "escala": 1.0},
-                "camara": camara if camara is not None else [{"en": a, "dura": max(4.0, hasta - a), "x": empuje[0], "y": empuje[1], "escala": empuje[2], "peso": "natural"}]}   # `camara`: un recorrido propio (panorámica)
+                "camara": camara if camara is not None else [{"en": a, "dura": 1.6 if figuras else max(4.0, hasta - a), "x": empuje[0], "y": empuje[1], "escala": empuje[2], "peso": "natural"}]}   # `camara`: un recorrido propio (panorámica)
         p = {"id": vid, "tipo": "ventana", "x": EP.x(ano) + dx, "y": y, "ancho": w, "en": e, "pie": pie, "mesa": mesa}
         r = C.ubicar(C.caja_pieza(p, MARCO), "ventana", e, self._obst(), libre_de=(vid,))    # la ventana también busca sitio libre (§22.3)
         if r is None:
@@ -540,7 +617,7 @@ class Esc:
         for v in self.vent:
             if v["a"] > 0:
                 p = P[v["id"]]
-                tomas.append({"en": v["a"], "dura": 0.04 if v.get("corte") else 1.25, "x": p["x"], "y": p["y"] - (MARCO["pie"] - MARCO["lado"]) / 2, "escala": round(1920 / (p["ancho"] - 2 * MARCO["lado"]), 3), "peso": "pesado",
+                tomas.append({"en": v["a"], "dura": 0.04 if v.get("corte") else ENTRA_VENTANA, "x": p["x"], "y": p["y"] - (MARCO["pie"] - MARCO["lado"]) / 2, "escala": round(1920 / (p["ancho"] - 2 * MARCO["lado"]), 3), "peso": "pesado",
                               "motivo": (f"corte por coincidencia de forma a la foto «{p['pie']}» (transición 5)" if v.get("corte") else f"entra en la foto «{p['pie']}», que cobra vida (transición 1)"), "ano": EP.piezas[v["id"]][3], "ventana": True, "_ids": None})
         for g in grupos:
             ids = list(dict.fromkeys(g["ids"]))
@@ -711,11 +788,23 @@ class Esc:
                     q.update(kw)
             if q.get("sale") == -1:
                 continue
+            ex = sorted(((km, d) for km, d in EP.expr.get(pid, []) if km <= self.k), key=lambda x: (x[0], x[1]["en"]))
+            if ex:       # de las escenas anteriores queda la última cara; las de esta escena, con su segundo
+                antes = [d for km, d in ex if km < self.k]
+                lista = ([dict(antes[-1], en=-1)] if antes else []) + [d for km, d in ex if km == self.k]
+                q["expresiones"] = [{c: d[c] for c in ("en", "src", "origen", "recorte", "fondo") if c in d} for d in lista]
             q.pop("reserva", None)
             if q.get("sello") and pid in EP.sello_ancho:
                 q["selloAncho"] = EP.sello_ancho[pid]
             piezas.append(q)
         self._sellos_legibles(piezas, inicio, tomas)
+        self._caras(piezas)
+        # la fuente del hito va una sola vez (§25.6): si `fuente_en` la manda a una pieza, la pieza tiene que existir en el corcho
+        for hid in EP.hitos:
+            fe = EP.H[hid].get("fuente_en")
+            if fe and EP.hitos[hid]["k"] == self.k and fe not in EP.piezas:
+                EP.errores.append(f"{self.s}: el hito {hid} dice que su fuente está en {fe}, y esa pieza no está en el corcho")
+        self._pausas_ciclos(piezas, tomas)
         self._compone_ventanas(piezas)
         self._atenua(piezas)
         hitos = {}
@@ -732,7 +821,8 @@ class Esc:
                 e["sale"] = h["sale"][1]
             hitos[hid] = e
         memoria = self._memoria()
-        props = {"linea": EP.linea, "inicio": inicio, "tomas": tomas, "cursor": {"ano": cursor0, "mueve": cur}, "hitos": hitos, "piezas": piezas, "memoria": memoria,
+        luz = self._luz(piezas)
+        props = {"linea": EP.linea, "inicio": inicio, "tomas": tomas, "cursor": {"ano": cursor0, "mueve": cur}, "hitos": hitos, "piezas": piezas, "memoria": memoria, "luz": luz,
                  "flechas": [(_ya(copy.deepcopy(f)) | {"foco": _arrastra(f["foco"], k, self.k)}) if k < self.k else f for k, f in EP.flechas if k <= self.k and f.get("sale", 0) != -1],
                  "hilos": [_ya(copy.deepcopy(h)) if k < self.k else h for k, h in EP.hilos if k <= self.k],
                  "mascotas": self.masc, "actas": self.actas, "cruces": self.cruces, "sorpresas": self.sorp,
@@ -753,6 +843,84 @@ class Esc:
         EP.avisos += av
         EP.arreglos += arr
         ESC.append((self, props))
+
+
+def _esc_caras(self, piezas):
+    """Una foto nunca muestra la imagen de otro personaje (§23.8, §25.1): ni su medallón de base mientras se ve, ni ninguna de
+    sus expresiones. De quién es una imagen lo dice su archivo (`riel_piezas.dueno`) contra las personas que declaran las fotos."""
+    conocidas = {p for p in EP.persona.values() if p}
+    for q in piezas:
+        per = EP.persona.get(q["id"])
+        if q["tipo"] != "foto" or not per:
+            continue
+        ex = q.get("expresiones", [])
+        cubre = bool(ex) and (ex[0]["en"] < 0 or (q["en"] >= 0 and ex[0]["en"] <= q["en"] + 0.01))
+        vistas = ([] if cubre else [q.get("src")]) + [d["src"] for d in ex]
+        for src in vistas:
+            if not src:
+                continue
+            du = PZ.dueno(src, conocidas)
+            if du is not None and du != per:
+                EP.errores.append(f"{self.s}: la foto {q['id']} es de «{per}» y mostraría la imagen de «{du}» ({src.rsplit('/', 1)[-1]})")
+
+
+def _no_llega(f0, f1):
+    """True si de la fecha `f0` a la `f1` (AAAA-MM[-DD] de linea.json) no se cumplen los años enteros que da la resta de los años
+    (la cuenta se escribe «CASI N AÑOS»). None si alguna trae solo el año: no se puede medir y lo declara la escena (`casi=`)."""
+    a, b = sorted([f0, f1])
+    if len(a) < 7 or len(b) < 7:
+        return None
+    pa, pb = (tuple(int(x) for x in (f.split("-") + ["1"])[1:3]) for f in (a, b))
+    return pb < pa
+
+
+def _movimientos(tomas, minimo=0.0):
+    """Los tramos [a, b] en que se mueve una cámara (Riel: sus tomas; Mesa: su `camara`)."""
+    return sorted([round(m["en"], 2), round(m["en"] + m["dura"], 2)] for m in tomas if m.get("dura", 0) > minimo)
+
+
+def _une(tramos):
+    out = []
+    for a, b in sorted(tramos):
+        if out and a <= out[-1][1] + 0.05:
+            out[-1][1] = max(out[-1][1], b)
+        else:
+            out.append([a, b])
+    return out
+
+
+def _esc_pausas_ciclos(self, piezas, tomas):
+    """Los ciclos de cuadros (figuras, la lancha) se detienen mientras la cámara se mueve y siguen desde el mismo cuadro cuando
+    para (CLAUDE.md, «Cámara»: si la cámara se mueve, los elementos quietos; §25.3). Dentro de una foto cuenta también la cámara
+    del corcho. Además, dos figuras de un mismo cuadro no arrancan en el mismo cuadro ni en el mismo instante: error."""
+    riel = _movimientos(tomas)
+
+    def pone(cu, en, propias):
+        t0 = cu.get("arranca", en)
+        fin = cu.get("hasta", 9e9)
+        cu["pausas"] = [[max(a, t0), min(b, fin)] for a, b in _une(riel + propias) if b > t0 and a < fin]
+    for q in piezas:
+        for f in q.get("figuras", []):
+            tras = f.pop("arranca_tras", 0)
+            if q.get("en", -1) >= 0:
+                f["arranca"] = round(q["en"] + 0.7 + tras, 2)     # después de llegar (la entrada del recorte dura 0,7 s)
+                pone(f, q["en"], [])
+            else:
+                f.pop("pausas", None)
+        if q.get("en", -1) < 0:
+            continue
+        if q["tipo"] == "ventana":
+            propias = _movimientos(q["mesa"].get("camara", []))
+            figs = []
+            for c in q["mesa"]["capas"]:
+                if c.get("cuadros"):
+                    pone(c["cuadros"], c.get("en", 0), propias)
+                    if c.get("figura"):
+                        figs.append(c)
+            for i, a in enumerate(figs):
+                for b in figs[i + 1:]:
+                    if a["cuadros"].get("arranca") == b["cuadros"].get("arranca") and a["cuadros"].get("desfase") == b["cuadros"].get("desfase"):
+                        EP.errores.append(f"{self.s}: en la foto {q['id']}, las figuras {a['figura']} y {b['figura']} se mueven a la vez (misma semilla): darles otra")
 
 
 def camara_en(inicio, tomas, t):
@@ -840,7 +1008,10 @@ def _esc_memoria(self):
         sig = [tt for tt, _, _, _ in sorted(self.dichas) if tt > en + 0.05]
         sale = c["sale"] if c["sale"] is not None else (round(sig[0], 2) if sig else None)
         n = abs(a - de)
-        cu = {"de": de, "a": a, "texto": f"{n} AÑO{'S' if n != 1 else ''}", "en": en}
+        casi = c.get("casi")
+        if casi is None and c["hasta"]:
+            casi = _no_llega(EP.H[c["desde"]]["fecha"], EP.H[c["hasta"]]["fecha"])
+        cu = {"de": de, "a": a, "texto": f"{'CASI ' if casi else ''}{n} AÑO{'S' if n != 1 else ''}", "en": en}
         if sale is not None:
             cu["sale"] = sale
         cuentas.append(cu)
@@ -871,6 +1042,8 @@ def _esc_fechas_al_cursor(self, capas, a, b):
 
 
 Esc._sellos_legibles = _esc_sellos_legibles
+Esc._caras = _esc_caras
+Esc._pausas_ciclos = _esc_pausas_ciclos
 Esc._memoria = _esc_memoria
 Esc._fechas_al_cursor = _esc_fechas_al_cursor
 
@@ -885,6 +1058,16 @@ def _esc_compone_ventanas(self, piezas):
             continue
         paneo = any(abs(m.get("x", 960) - 960) > 300 for m in p["mesa"].get("camara", []))
         rot = any(isinstance(r, dict) and r.get("en", 0) < v["b"] and r.get("hasta", 9e9) > v["a"] for r in self.rotulos)
+        # un concepto o una cita que llega mientras la cámara entra en la foto no deja ver su entrada en dos tiempos (§24.4; abierto
+        # del A7, REPARTO): espera a que la cámara llegue (ENTRA_VENTANA s, la de `_camara`), si aun así queda tiempo para leerlo
+        if v["a"] > 0 and not v.get("corte"):
+            listo = round(v["a"] + ENTRA_VENTANA + 0.1, 2)
+            for c in p["mesa"]["capas"]:
+                lee = len(" ".join(c["texto"]) if isinstance(c.get("texto"), list) else c.get("texto", "")) / 17 + 1.3
+                if (c.get("tipo") == "texto" and v["a"] - 0.6 <= c.get("en", -1) < listo and c.get("entra", "aparece") == "aparece"
+                        and (c.get("clase") or C.clase_texto(c)) in ("concepto", "cita") and min(v["b"], c.get("sale", 9e9)) - listo >= lee):
+                    EP.arreglos.append(f"{self.s}/{v['id']}: «{' '.join(c['texto']) if isinstance(c['texto'], list) else c['texto']}»"[:90] + f" espera a que la cámara entre ({c['en']} → {listo} s)")
+                    c["en"] = listo
         err, arr, n = C.componer_mesa(p["mesa"]["capas"], v["a"], v["b"], f"{self.s}/{v['id']}", carpeta=EP.carpeta, hay_rotulo_abajo=rot, paneo=paneo)
         self._fechas_al_cursor(p["mesa"]["capas"], v["a"], v["b"])
         EP.errores += err

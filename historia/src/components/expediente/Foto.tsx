@@ -33,6 +33,11 @@ export type FotoProps = {
   pieTam?: number;
   /** Tinta de la silueta y tono de la foto. */
   sepia?: number;
+  /**
+   * Otras imágenes de la misma persona encima de la base (las expresiones, DIRECCION_EXPEDIENTE §25.1): cada una con su origen,
+   * su encuadre, su papel de fondo si viene sin él, y su opacidad (el fundido corto lo calcula quien la dibuja).
+   */
+  capas?: { src: string; origen: number; recorte: Recorte; fondo?: string; op: number }[];
   children?: ReactNode;
 };
 
@@ -55,7 +60,7 @@ const Clip: React.FC<{ alto: number }> = ({ alto }) => (
   </svg>
 );
 
-export const FotoExpediente: React.FC<FotoProps> = ({ src, origen = [1024, 1024], recorte = { cx: 0.5, cy: 0.45, ancho: 0.5 }, ancho, aspecto = 0.8, estilo = 'instantanea', pie, pieTam, sepia = 0.25, children }) => {
+export const FotoExpediente: React.FC<FotoProps> = ({ src, origen = [1024, 1024], recorte = { cx: 0.5, cy: 0.45, ancho: 0.5 }, ancho, aspecto = 0.8, estilo = 'instantanea', pie, pieTam, sepia = 0.25, capas = [], children }) => {
   const borde = estilo === 'instantanea' ? ancho * 0.06 : ancho * 0.035;
   const vw = ancho - 2 * borde;
   const vh = vw / aspecto;
@@ -73,6 +78,16 @@ export const FotoExpediente: React.FC<FotoProps> = ({ src, origen = [1024, 1024]
           <Img src={staticFile(src)} style={{ position: 'absolute', left, top, width: W * esc, maxWidth: 'none',
             filter: `sepia(${sepia}) contrast(1.06) brightness(0.98)` }} />
         ) : <Busto />}
+        {capas.map((c, i) => {
+          const cw = c.recorte.ancho * c.origen;
+          const e = vw / cw;
+          return c.op <= 0 ? null : (
+            <div key={i} style={{ position: 'absolute', inset: 0, opacity: c.op, background: c.fondo }}>
+              <Img src={staticFile(c.src)} style={{ position: 'absolute', left: -(c.recorte.cx * c.origen - cw / 2) * e, top: -(c.recorte.cy * c.origen - cw / aspecto / 2) * e, width: c.origen * e, maxWidth: 'none',
+                filter: `sepia(${sepia}) contrast(1.06) brightness(0.98)` }} />
+            </div>
+          );
+        })}
         {/* la foto tiene su propio velo: viñeta y un poco de brillo del papel fotográfico */}
         <div style={{ position: 'absolute', inset: 0, boxShadow: `inset 0 0 ${vw * 0.18}px rgba(30,18,8,.45)`, background: 'linear-gradient(160deg, rgba(255,250,235,.10), rgba(0,0,0,0) 40%)' }} />
       </div>

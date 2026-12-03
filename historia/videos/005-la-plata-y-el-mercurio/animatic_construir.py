@@ -44,7 +44,7 @@ RESP = {
     "s04": [(3, 2.0), (4, 4.5), (5, 2.0), (9, 2.0)],     # doble cuenta; las monedas por una mula; 1560; Guamán Poma
     "s05": [(0, 4.5), (5, 2.5), (7, 3.0), (13, 2.5), (18, 5.0), (20, 3.0)],   # (0): el recorrido de la mina al almacén (nota 24)
     "s06": [(2, 3.0), (8, 5.0)],                        # los sueltan; el premio sobre el sobre
-    "s07": [(8, 3.0)],                                   # tres denunciantes en 165 años
+    "s07": [(9, 3.0)],                                   # tres denunciantes en 165 años (v6.3: la frase sube un puesto)
     "s08": [(5, 1.5), (8, 19.5), (11, 2.0), (12, 1.5)],  # cuánto; el acta de Amat, el sello y la mascota 8; el polvo
     "s09": [(14, 2.0)],                                  # v6: «los mismos dos millones… de tamaño muy distinto»: las dos medidas quietas, sin voz (voz ≤ 80 %)
     "s10": [(9, 2.5), (12, 2.0), (13, 3.5)],              # 77 años; el buque que zarpa
@@ -75,7 +75,11 @@ RIEL = {
     "h-deja-peru-1764": {"rotulo": "ULLOA DEJA EL PERÚ"}, "h-alasta-preso": {"rotulo": "ALASTA, PRESO"},
     "h-areche-1777": {"rotulo": "ARECHE, VISITADOR", "barra": "ARECHE", "fila": 1, "bando": "denuncio"},
     "h-residencia-amat-1777": {"rotulo": "RESIDENCIA DE AMAT"}, "h-guirior-1780": {"rotulo": "GUIRIOR, RELEVADO", "carril": "abajo"},
-    "h-rebelion-1780": {"rotulo": "REBELIÓN DE TÚPAC AMARU II", "bando": "denuncio"}, "h-intendencias-1784": {"rotulo": "INTENDENCIAS"},
+    "h-rebelion-1780": {"rotulo": "REBELIÓN DE TÚPAC AMARU II", "bando": "denuncio"}, 
+    "h-amat-deja-1776": {"rotulo": "AMAT DEJA EL CARGO"},
+    # la fuente externa de la fecha va una sola vez: en la tira junto a la foto de Túpac Amaru (FUENTE_1781), no en la etiqueta (§25.6)
+    "h-ejecucion-1781": {"rotulo": "EJECUTAN A TÚPAC AMARU II", "fuente_en": "FUENTE_1781", "bando": "denuncio"},
+    "h-intendencias-1784": {"rotulo": "INTENDENCIAS"},
     "h-recaudacion-1785": {"barra": "LA RECAUDACIÓN CRECE · 1785-1795", "fila": 1}, "h-derrumbe-1786": {"rotulo": "SE DERRUMBA LA MINA"},
     "h-escobedo-1787": {"rotulo": "LLAMAN A MADRID A ESCOBEDO", "carril": "abajo"}, "h-minero-1791": {"rotulo": "DECLARA UN VIEJO MINERO"},
     "h-abolida-1812": {"rotulo": "SE ABOLIÓ LA VENTA DE CARGOS"}, "h-credito-1815": {"rotulo": "LA REPÚBLICA HEREDA LA DEUDA"}, "h-credito-1777": {"rotulo": "PRÉSTAMOS CON INTERÉS AL TESORO"},

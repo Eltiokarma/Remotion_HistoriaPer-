@@ -501,6 +501,10 @@
   ],
   "s07": [
    [
+    "[calm] [serious] Amat dejó el cargo en mil setecientos setenta y seis.",
+    0.6
+   ],
+   [
     "[calm] [serious] Pero la Corona igual quiso reformar.",
     0.4
    ],
@@ -538,6 +542,10 @@
    ],
    [
     "[serious] [softly] Fue apresado y ejecutado.",
+    0.8
+   ],
+   [
+    "[serious] [softly] La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
     2.0
    ],
    [

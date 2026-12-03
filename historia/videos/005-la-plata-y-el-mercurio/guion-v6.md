@@ -8,7 +8,7 @@
 **Pregunta central:** si los que debían corregir el abuso eran los que abusaban, ¿quién podía pararlo? (Q, p. 72). Suena hacia los 10 s y se responde en la ESC 8 (Q, p. 126).
 **Palabra del episodio:** *premio* (Q, p. 122). No cambia.
 **Duración estimada:** la de la v5 más unos 45 s de voz en la ESC 6 y unos 45 s en la ESC 9; se mide con las tomas (`tomas_v6.md`).
-**Formato para los scripts.** Igual que la v5. `narracion_construir.py` lee ya este archivo (`guion-v6.md`), con `EMOCION` al día (s06: 25 frases; s09: 17).
+**Formato para los scripts.** Igual que la v5. `narracion_construir.py` lee ya este archivo (`guion-v6.md`), con `EMOCION` al día (s06: 25 frases; s07: 17; s09: 17).
 
 ## Lo que cambia respecto de la v5 (notas de Gerson al A6, 3 de diciembre de 2026)
 
@@ -17,6 +17,7 @@
 | A6, 10:45 (fila 15 de `revision_gerson_A6_2026-12-03.md`) | La carta a Amat: si se la envió a él, si era una acusación ante alguien, de quién eran los delitos y por qué la venganza cayó sobre Alasta | La cola de la escena pasa de 3 frases a 10, en cuatro párrafos: (1) el relevo ya aceptado y la **orden a Amat de no interferir con la partida de Ulloa**; (2) la carta, **dirigida al propio Amat, no a un juez ni al rey**, con los delitos que Amat «había dejado pasar sin castigo» (antes «había dejado sin castigo», que se oía como «delitos de Amat»); (3) **la copia que Amat mandó a Madrid** pidiendo castigo para Ulloa (n. 74, que no se usaba) y la vuelta de tuerca: el acusado de dejar delitos sin castigo pide castigo; (4) Alasta, **partidario de Ulloa que seguía en el Perú**, y fiador. El silencio de «y perdió» y todo lo de antes, iguales (Q, p. 90 y n. 73-74) | ESC 6 |
 | Gerson, al leer la v6 (3 de diciembre de 2026, por la conversación que orquesta) | La cola de la ESC 6 todavía no era clara | **v6.1 de la cola**: texto aprobado por Gerson tras tres idas y vueltas (sale el ejemplo de Beranger de la voz, sale la frase irónica, no se dice «delitos de otros», Alasta se presenta antes de la venganza), con tres correcciones mínimas de la tercera pasada de cotejo (frases 5, 7 y 8: ver `revision_manuscrito_v6.md`) y una opcional («sus propios bienes»). De 10 frases a 12. Toma nueva de la cola | ESC 6 |
 | Gerson, al oír la v6.1 | «…los delitos que, siendo virrey, había dejado pasar sin castigo» todavía se oía como delitos de Amat | **v6.2**: «En ella, Ulloa le reclamaba que, siendo virrey, había dejado delitos sin castigar.» No afirma de quién eran (Q, p. 90: «los delitos que había permitido quedaran sin castigo»). Cuarta pasada de cotejo: respaldada. Toma nueva de la cola | ESC 6 |
+| Gerson, 3 de diciembre de 2026 («confirmo lo de Amat y Túpac Amaru») | El riel no podía mostrar cuántos años pasaron de la salida de Amat a la ejecución de Túpac Amaru II | **v6.3, ESC 7**: dos frases nuevas, el resto igual. Al abrir: «Amat dejó el cargo en mil setecientos setenta y seis.» (Q, p. 109; también pp. 87 y 91). Después de «Fue apresado y ejecutado.»: «La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.» (corregida por la quinta pasada de cotejo, que pidió «La ejecución fue…» en vez de «Era mayo…» para que no se oiga como fecha de la captura; **no está en Quiroz**: RAH, Laviana Cuetos; Walker, 2014, p. 57; ver `fuentes_amat_tupac_2026-12-03.md`). De 15 frases a 17. Toma nueva de s07 | ESC 7 |
 | A6, ESC 9 (fila 16) | «Tres a seis de cada diez pesos del gasto» y «dos a cinco de cada cien» se oían como dos resultados que se contradicen | La escena se reescribe sobre **una sola década** (1750-1759, cuando llega Ulloa): lo desviado, 2,0 millones al año; **contra el gasto** (3,4 millones: casi seis de cada diez, «aparte de esos diez») y **contra el PBI** (48 millones: cuatro de cada cien). Se define cada medida antes de usarla y una frase dice que no se contradicen: son los mismos dos millones medidos contra dos cosas de tamaño muy distinto. Los rangos de las siete décadas pasan a la pantalla. De 10 frases a 17 (Q, pp. 122-125, cuadro 1.2) | ESC 9 |
 
 **Cómo se llegó al texto.** Un borrador con el libro delante (p. 90, n. 73-75; pp. 122-126, cuadro 1.2, n. 153-154); una prueba de comprensión con un lector sin contexto (respondió bien lo central y marcó cinco dudas: el orden después del silencio, «delitos de Amat», un trabalenguas, «otros seis» y «la plata» como metal o dinero); y una pasada independiente de cotejo (0 altas, 5 medias, 5 bajas). Las dos se aplicaron; el detalle, en el informe.
@@ -695,11 +696,13 @@ Ulloa ya estaba fuera del Perú. [PAUSA 0,3s] Juan de Alasta, no: era su partida
 **Cambio:** de «la Corona reforma» a «reforma después de una rebelión, y los nuevos funcionarios hacen lo mismo».
 
 **VO:**
+Amat dejó el cargo en mil setecientos setenta y seis. [PAUSA 0,6s]
+
 Pero la Corona igual quiso reformar. [PAUSA 0,4s] Desde mil setecientos setenta y siete lo intentó José Antonio de Areche, un visitador: un enviado de Madrid con amplios poderes. [PAUSA 0,4s] Trabajaba con una copia del informe secreto de Ulloa y Juan. [PAUSA 0,6s] Según Quiroz, las reformas buscaban que el Perú produjera más rentas para la Corona. [PAUSA 1,2s]
 
 En mil setecientos ochenta estalló una gran rebelión. [PAUSA 0,4s] La encabezó José Gabriel Condorcanqui, un cacique del Cuzco que tomó el nombre de Túpac Amaru Segundo. [PAUSA 0,6s] Había intentado por la vía legal remediar los abusos contra los indios, y había fracasado. [PAUSA 0,6s] Pedía abolir el corregidor, el reparto, el tributo y la mita. [PAUSA 0,8s]
 
-Para Quiroz, era otro reformador contra la corrupción de los funcionarios, en la tradición de Guamán Poma. [PAUSA 0,5s] Fue apresado y ejecutado. [PAUSA 2s]
+Para Quiroz, era otro reformador contra la corrupción de los funcionarios, en la tradición de Guamán Poma. [PAUSA 0,5s] Fue apresado y ejecutado. [PAUSA 0,8s] La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco. [PAUSA 2s]
 
 En mil setecientos ochenta y cuatro, la Corona abolió dos de las cosas que él pedía: los corregidores y el reparto. [PAUSA 0,5s] Y creó las intendencias: en cada provincia, un intendente manejaba las rentas sin pasar por el virrey. [PAUSA 0,4s] Al principio, la recaudación creció. [PAUSA 1s] Pero, según Quiroz, los intendentes empezaron a asumir «la misma autoridad despótica que los corregidores», y la venta forzada a los indios siguió. [PAUSA 1s]
 

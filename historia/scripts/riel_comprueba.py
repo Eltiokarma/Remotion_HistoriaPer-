@@ -191,7 +191,7 @@ def comprobar(S, props, EP, caja, alto_img=None):
             if not (vx0 <= x <= vx1):
                 continue
             y = franja["cerca"] if h["carril"] == "arriba" else franja["lejos"]
-            ancho = max(len(h.get("rotulo") or ""), len(h.get("fuente") or "") * 0.8, 8) * 26 * 0.62 + 34
+            ancho = max(len(h.get("rotulo") or ""), len("" if h.get("fuente_en") else (h.get("fuente") or "")) * 0.8, 8) * 26 * 0.62 + 34
             etq.append((hid, h, (x - ancho / 2, y - 52, x + ancho / 2, y + 52), max(d0, st.get("en", -1))))
         for p, bx, a0, a1 in vis:
             for hid, h, be, e0 in etq:
@@ -259,6 +259,13 @@ def comprobar(S, props, EP, caja, alto_img=None):
                 EP._vistos_contraste = getattr(EP, "_vistos_contraste", set()) | {(p["tipo"], que)}
                 err.append(f"{S.s}: la letra «{que}» de una {p['tipo']} atenuada queda en {k:.2f}:1 (mínimo {C.CONTRASTE['chico']}:1)")
 
+    # la sombra de la luz de foco (§25.2): lo que queda fuera de la luz sigue legible
+    if props.get("luz"):
+        for tipo in {p["tipo"] for p in props["piezas"]}:
+            for modo, kw in (("en sombra", {"sombra": True}), ("en sombra y atenuada", {"sombra": True, "atenuada": True}), ("en foco", {"realce": True})):
+                for que, k in C.contraste_pieza(tipo, **kw):
+                    if k < C.CONTRASTE["chico"]:
+                        err.append(f"{S.s}: con la luz de foco, la letra «{que}» de una {tipo} {modo} queda en {k:.2f}:1 (mínimo {C.CONTRASTE['chico']}:1)")
     # ── rótulos de franja inferior ──
     for r in rot:
         tx = " ".join(_lineas(r.get("texto")))

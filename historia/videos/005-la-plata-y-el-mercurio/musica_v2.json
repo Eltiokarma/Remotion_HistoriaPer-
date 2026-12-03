@@ -399,31 +399,31 @@
   "piezas": [
    {
     "archivo": "s07-m2.mp3",
-    "desde_s": 19.7,
-    "dura_s": 63.87,
-    "mb": 1.02
+    "desde_s": 24.6,
+    "dura_s": 72.17,
+    "mb": 1.16
    }
   ],
   "capas": [
    {
     "pista": "ep1-rebelion_v1",
-    "pista_desde": 108.23,
+    "pista_desde": 101.83,
     "pista_hasta": 142.05,
-    "escena_desde": 19.7,
-    "escena_hasta": 53.52,
+    "escena_desde": 24.62,
+    "escena_hasta": 64.84,
     "estados": [
      "presente",
      "protagonista"
     ],
-    "motivo": "sube con la rebelión; protagonista en el respiro; el tutti se derrumba en el golpe final, en la pausa de «ejecutado»",
-    "lufs_fragmento": -15.7
+    "motivo": "sube con la rebelión; protagonista en el respiro; el tutti se derrumba en el golpe final, en la pausa tras la fecha de la ejecución",
+    "lufs_fragmento": -15.3
    },
    {
     "pista": "ep1-rebelion_v1",
     "pista_desde": 1.5,
-    "pista_hasta": 34.2,
-    "escena_desde": 50.82,
-    "escena_hasta": 83.52,
+    "pista_hasta": 36.08,
+    "escena_desde": 62.14,
+    "escena_hasta": 96.72,
     "estados": [
      "bajo"
     ],
@@ -433,8 +433,8 @@
   ],
   "motivo": "No es un triunfo: la vía legal terminó en una ejecución. El protagonismo es un derrumbe, no una fanfarria.",
   "estado": "ausente → presente → protagonista → derrumbe (protagonista) → bajo → sale",
-  "voz_lufs": -16.1,
-  "dur": 88.4
+  "voz_lufs": -16.0,
+  "dur": 101.87
  },
  "s08": {
   "piezas": [

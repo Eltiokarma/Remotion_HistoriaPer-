@@ -58,6 +58,9 @@ export const esquemaHito = z.object({
   verificar: z.string().optional(),
   /** Fila de su barra bajo la cinta (riel arriba). Sin ella, el orden entre los hitos con barra (muestra 20). Ep. 1 A4: con muchas barras, el constructor reparte filas solo entre las que se pisan. */
   fila: z.number().int().min(0).optional(),
+  /** Tanda 3 (§25.6): la fuente ya está escrita en esta pieza del corcho (una tira junto a la foto), y la etiqueta del riel no la
+   *  repite. `fuente` se conserva como dato: sigue siendo la que se comprueba (sin ella, el hito es dudoso). */
+  fuente_en: z.string().optional(),
 });
 
 export const esquemaLinea = z.object({
@@ -310,7 +313,7 @@ export const RielMundo: React.FC<{
                   <ConCifras texto={fechaEscrita(h)} />{dudoso ? <span style={{ fontFamily: fuente.maquina, fontSize: 26, color: LETRA_CHICA }}> [VERIFICAR]</span> : null}
                 </div>
                 {h.rotulo ? <div style={{ fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1.15, color: TINTA, marginTop: 2 }}>{h.rotulo}</div> : null}
-                <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: 26, lineHeight: 1.1, color: LETRA_CHICA, letterSpacing: '0.02em', marginTop: 2 }}>{h.fuente}</div>
+                {h.fuente_en ? null : <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: 26, lineHeight: 1.1, color: LETRA_CHICA, letterSpacing: '0.02em', marginTop: 2 }}>{h.fuente}</div>}
               </div>
             </div>
           </div>

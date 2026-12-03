@@ -566,6 +566,18 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -635,6 +647,20 @@
        "ancla_voz": "En mil setecientos ochenta estalló una gran rebelión.",
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
+       "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
       },
       {
@@ -1384,6 +1410,53 @@
          "color": "#f3d58a",
          "fuente": "imprenta",
          "clase": "cifra"
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-01.png",
+         "x": 1790,
+         "y": 828,
+         "w": 190,
+         "en": 50.82,
+         "entra": "aparece",
+         "z": 0.3,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-01.png",
+           "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-02.png",
+           "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-03.png",
+           "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-04.png"
+          ],
+          "cps": 6,
+          "desfase": 0,
+          "bucle": false,
+          "semilla": 2,
+          "arranca": 50.89,
+          "pausas": [
+           [
+            56.68,
+            57.98
+           ],
+           [
+            59.83,
+            60.73
+           ],
+           [
+            61.67,
+            63.07
+           ],
+           [
+            64.83,
+            65.78
+           ],
+           [
+            70.95,
+            72.95
+           ]
+          ]
+         },
+         "figura": "trabajador",
+         "sombra": false
         }
        ],
        "inicio": {
@@ -1394,7 +1467,7 @@
        "camara": [
         {
          "en": 34.87,
-         "dura": 21.810000000000002,
+         "dura": 1.6,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -1472,7 +1545,31 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
       "pie": "ULLOA",
       "bando": "denuncio",
-      "rot": -1.5
+      "rot": -1.5,
+      "expresiones": [
+       {
+        "en": 62.42,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-01-firme.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 66.18,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       }
+      ]
      },
      {
       "id": "VEGA",
@@ -1485,7 +1582,29 @@
       "pie": "VEGA",
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
-      "rot": 2
+      "rot": 2,
+      "expresiones": [
+       {
+        "en": 62.57,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-aferra-papeles.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       },
+       {
+        "en": 66.48,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ]
      },
      {
       "id": "ACTA_VEGA",
@@ -1510,6 +1629,7 @@
      "marcas": [],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -3289,6 +3409,18 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -3358,6 +3490,20 @@
        "ancla_voz": "En mil setecientos ochenta estalló una gran rebelión.",
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
+       "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
       },
       {
@@ -3916,6 +4062,19 @@
       "pie": "ULLOA",
       "bando": "denuncio",
       "rot": -1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         21.38,
@@ -3935,6 +4094,18 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.4,
@@ -4212,6 +4383,30 @@
       "pie": "JORGE JUAN",
       "bando": "denuncio",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": 22.33,
+        "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-01-neutral.png",
+        "origen": 944,
+        "recorte": {
+         "cx": 0.509,
+         "cy": 0.4145,
+         "ancho": 0.6241
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 28.62,
+        "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-04-secreto.png",
+        "origen": 944,
+        "recorte": {
+         "cx": 0.509,
+         "cy": 0.4145,
+         "ancho": 0.6241
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         57.23,
@@ -4474,6 +4669,7 @@
       }
      ]
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -5608,6 +5804,18 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -5677,6 +5885,20 @@
        "ancla_voz": "En mil setecientos ochenta estalló una gran rebelión.",
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
+       "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
       },
       {
@@ -6241,6 +6463,19 @@
       "pie": "ULLOA",
       "bando": "denuncio",
       "rot": -1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -6260,6 +6495,18 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -6334,6 +6581,19 @@
       "pie": "JORGE JUAN",
       "bando": "denuncio",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-04-secreto.png",
+        "origen": 944,
+        "recorte": {
+         "cx": 0.509,
+         "cy": 0.4145,
+         "ancho": 0.6241
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -6557,12 +6817,48 @@
         },
         {
          "tipo": "imagen",
-         "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/comprador-a-toma-folio.png",
+         "src": "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-01.png",
          "x": 1590,
-         "y": 430,
-         "w": 330,
+         "y": 436,
+         "w": 395,
          "en": 19.96,
          "entra": "der",
+         "z": 0.2,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-01.png",
+           "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-02.png",
+           "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-03.png",
+           "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-04.png",
+           "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-05.png",
+           "compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-06.png"
+          ],
+          "cps": 8,
+          "desfase": 0,
+          "bucle": false,
+          "semilla": 1,
+          "arranca": 19.99,
+          "pausas": [
+           [
+            34.76,
+            36.06
+           ],
+           [
+            36.21,
+            37.46
+           ],
+           [
+            48.34,
+            49.64
+           ],
+           [
+            50.64,
+            54.84
+           ]
+          ]
+         },
+         "figura": "comprador-1633",
+         "sombra": false,
          "etiqueta": {
           "texto": [
            "CRIOLLOS RICOS",
@@ -6573,13 +6869,6 @@
           "size": 26,
           "margen": 14,
           "filete": "ocre"
-         },
-         "ajuste": {
-          "brillo": 1.0,
-          "contraste": 0.97,
-          "saturacion": 0.86,
-          "tono": -4,
-          "sepia": 0.14
          }
         },
         {
@@ -6624,7 +6913,7 @@
        "camara": [
         {
          "en": 8.93,
-         "dura": 25.830000000000005,
+         "dura": 1.6,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -6904,6 +7193,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -8229,6 +8519,18 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -8298,6 +8600,20 @@
        "ancla_voz": "En mil setecientos ochenta estalló una gran rebelión.",
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
+       "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
       },
       {
@@ -8909,6 +9225,19 @@
       "pie": "ULLOA",
       "bando": "denuncio",
       "rot": -1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -8928,6 +9257,18 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -9002,6 +9343,19 @@
       "pie": "JORGE JUAN",
       "bando": "denuncio",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-04-secreto.png",
+        "origen": 944,
+        "recorte": {
+         "cx": 0.509,
+         "cy": 0.4145,
+         "ancho": 0.6241
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -9498,7 +9852,7 @@
          "w": 189,
          "en": 17.21,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -9575,6 +9929,30 @@
        "clase": "estado",
        "en": 57.26
       },
+      "expresiones": [
+       {
+        "en": 20.79,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-03-trama.png",
+        "origen": 926,
+        "recorte": {
+         "cx": 0.5038,
+         "cy": 0.4205,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 57.16,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-08-abatido.png",
+        "origen": 926,
+        "recorte": {
+         "cx": 0.5038,
+         "cy": 0.4205,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "selloAncho": 1.1
      },
      {
@@ -9948,7 +10326,13 @@
            "compartido/imagenes/expediente/barcos/lancha-fardos-remada-4.png"
           ],
           "cps": 5,
-          "hasta": 32.42
+          "hasta": 32.42,
+          "pausas": [
+           [
+            28.82,
+            32.42
+           ]
+          ]
          },
          "voltea": true
         },
@@ -10007,7 +10391,7 @@
          "w": 696,
          "en": 28.71,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -10078,6 +10462,18 @@
       "bando": "denuncio",
       "segun": "FACCIÓN RIVAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": 41.94,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-espinosa-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         56.56,
@@ -10124,7 +10520,7 @@
         },
         {
          "tipo": "imagen",
-         "src": "imagenes/higgsfield/medallon-silueta-juez.png",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-cuenta.png",
          "x": 420,
          "y": 460,
          "w": 280,
@@ -10142,7 +10538,13 @@
           "size": 26,
           "margen": 14,
           "filete": "ocre"
-         }
+         },
+         "expresiones": [
+          {
+           "en": 53.54,
+           "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-senala.png"
+          }
+         ]
         },
         {
          "tipo": "muro",
@@ -10184,7 +10586,7 @@
          "w": 819,
          "en": 49.8,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -10232,7 +10634,19 @@
       "pie": "DE LOS RÍOS, FISCAL",
       "bando": "denuncio",
       "rot": -2,
-      "pieTam": 17
+      "pieTam": 17,
+      "expresiones": [
+       {
+        "en": 57.51,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-senala.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ]
      }
     ],
     "memoria": {
@@ -10256,6 +10670,23 @@
      ],
      "cuentas": []
     },
+    "luz": [
+     {
+      "id": "SOCIOS",
+      "en": 20.44,
+      "sale": 25.74
+     },
+     {
+      "id": "ESPINOSA",
+      "en": 42.54,
+      "sale": 43.81
+     },
+     {
+      "id": "CASTELL",
+      "en": 57.56,
+      "sale": 86.19
+     }
+    ],
     "flechas": [
      {
       "de": [
@@ -11139,6 +11570,18 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -11208,6 +11651,20 @@
        "ancla_voz": "En mil setecientos ochenta estalló una gran rebelión.",
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
+       "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
       },
       {
@@ -11870,6 +12327,19 @@
       "pie": "ULLOA",
       "bando": "denuncio",
       "rot": -1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -11889,6 +12359,18 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -11963,6 +12445,19 @@
       "pie": "JORGE JUAN",
       "bando": "denuncio",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-04-secreto.png",
+        "origen": 944,
+        "recorte": {
+         "cx": 0.509,
+         "cy": 0.4145,
+         "ancho": 0.6241
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -12301,6 +12796,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-08-abatido.png",
+        "origen": 926,
+        "recorte": {
+         "cx": 0.5038,
+         "cy": 0.4205,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "selloAncho": 1.1,
       "atenua": [
        [
@@ -12504,6 +13012,18 @@
       "bando": "denuncio",
       "segun": "FACCIÓN RIVAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-espinosa-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -12555,6 +13075,18 @@
       "bando": "denuncio",
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-senala.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -12690,7 +13222,7 @@
         },
         {
          "tipo": "imagen",
-         "src": "imagenes/higgsfield/medallon-silueta-virrey.png",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-erguido.png",
          "x": 1520,
          "y": 360,
          "w": 260,
@@ -12709,7 +13241,21 @@
           "margen": 14,
           "filete": "ocre"
          },
-         "z": 0.05
+         "z": 0.05,
+         "expresiones": [
+          {
+           "en": 5.52,
+           "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-cobra.png"
+          },
+          {
+           "en": 12.14,
+           "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-exige.png"
+          },
+          {
+           "en": 16.7,
+           "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-frota-manos.png"
+          }
+         ]
         },
         {
          "tipo": "imagen",
@@ -12855,7 +13401,7 @@
          "w": 620,
          "en": 16.7,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -12891,6 +13437,18 @@
       "pie": "CACIQUES",
       "bando": "investigado",
       "rot": 1.5,
+      "expresiones": [
+       {
+        "en": 25.41,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-curaca-papel-oculto.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         35.88,
@@ -12914,6 +13472,18 @@
       "pie": "CURAS",
       "bando": "investigado",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": 25.81,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-cura-escribe-libro.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         35.88,
@@ -13040,34 +13610,43 @@
         },
         {
          "tipo": "imagen",
-         "src": "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-1.png",
+         "src": "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-01.png",
          "x": -360,
-         "y": 800,
+         "y": 774,
          "w": 600,
-         "en": 25.16,
+         "en": 26.86,
          "entra": "corte",
          "z": 0.2,
          "piso": true,
          "lugarX": 960,
          "mueve": [
           {
-           "en": 25.16,
+           "en": 26.86,
            "dura": 2.8,
            "x": 560,
            "peso": "natural"
           }
          ],
+         "figura": "mula-camina",
          "cuadros": {
           "lista": [
-           "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-1.png",
-           "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-2.png",
-           "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-3.png",
-           "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-4.png",
-           "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-5.png",
-           "compartido/imagenes/expediente/escenarios/reparto/mula-ciclo-6.png"
+           "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-01.png",
+           "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-02.png",
+           "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-03.png",
+           "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-04.png",
+           "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-05.png",
+           "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-06.png",
+           "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-07.png",
+           "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-08.png",
+           "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-09.png",
+           "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-10.png",
+           "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-11.png",
+           "compartido/imagenes/expediente/figuras/v7/mula-camina/mula-camina-12.png"
           ],
-          "cps": 9,
-          "hasta": 27.91
+          "cps": 12,
+          "hasta": 29.61,
+          "semilla": 1,
+          "pausas": []
          }
         },
         {
@@ -13076,7 +13655,7 @@
          "x": 960,
          "y": 185,
          "w": 1031,
-         "en": 25.56,
+         "en": 26.56,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -13132,7 +13711,7 @@
          "x": 560,
          "y": 990,
          "w": 248,
-         "en": 28.06,
+         "en": 29.76,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -13148,7 +13727,7 @@
        "camara": [
         {
          "en": 25.21,
-         "dura": 10.670000000000002,
+         "dura": 1.6,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -13220,35 +13799,6 @@
          ]
         },
         {
-         "tipo": "imagen",
-         "src": "imagenes/higgsfield/fig-mitayos.png",
-         "x": 200,
-         "y": 760,
-         "w": 900,
-         "en": 43.93,
-         "entra": "aparece",
-         "z": 0.15,
-         "sombra": false,
-         "mueve": [
-          {
-           "en": 43.93,
-           "dura": 12.0,
-           "x": 760,
-           "peso": "natural"
-          }
-         ],
-         "etiqueta": {
-          "texto": [
-           "LA MITA",
-           "TRABAJO FORZADO EN LAS MINAS"
-          ],
-          "en": 44.91,
-          "lado": "arriba",
-          "size": 26,
-          "margen": 14
-         }
-        },
-        {
          "tipo": "texto",
          "texto": [
           "1622: LOS DERRUMBES DE HUANCAVELICA",
@@ -13288,6 +13838,137 @@
            53.58
           ]
          }
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-06.png",
+         "x": 180,
+         "y": 708,
+         "w": 391,
+         "en": 0,
+         "entra": "corte",
+         "z": 0.15,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-01.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-02.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-03.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-04.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-05.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-06.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-07.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-08.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-09.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-10.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-11.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-12.png"
+          ],
+          "cps": 12,
+          "desfase": 5,
+          "bucle": true,
+          "semilla": 1,
+          "arranca": 46.39,
+          "hasta": 55.36,
+          "pausas": []
+         },
+         "figura": "mitayo-carga",
+         "sombra": false,
+         "voltea": true,
+         "mueve": [
+          {
+           "en": 46.36,
+           "dura": 9.0,
+           "x": 700,
+           "peso": "natural"
+          }
+         ]
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-11.png",
+         "x": -260,
+         "y": 708,
+         "w": 391,
+         "en": 0,
+         "entra": "corte",
+         "z": 0.15,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-01.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-02.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-03.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-04.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-05.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-06.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-07.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-08.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-09.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-10.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-11.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-carga/mitayo-carga-12.png"
+          ],
+          "cps": 12,
+          "desfase": 10,
+          "bucle": true,
+          "semilla": 2,
+          "arranca": 46.43,
+          "hasta": 55.36,
+          "pausas": []
+         },
+         "figura": "mitayo-carga",
+         "sombra": false,
+         "voltea": true,
+         "mueve": [
+          {
+           "en": 46.36,
+           "dura": 9.0,
+           "x": 260,
+           "peso": "natural"
+          }
+         ]
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-08.png",
+         "x": 1560,
+         "y": 756,
+         "w": 475,
+         "en": 0,
+         "entra": "corte",
+         "z": 0.12,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-04.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-05.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-06.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-07.png",
+           "compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-08.png"
+          ],
+          "cps": 12,
+          "desfase": 7,
+          "bucle": true,
+          "semilla": 3,
+          "arranca": 46.86,
+          "pausas": [
+           [
+            55.36,
+            56.66
+           ],
+           [
+            70.47,
+            74.12
+           ],
+           [
+            82.5,
+            83.8
+           ]
+          ]
+         },
+         "figura": "mitayo-barreta",
+         "sombra": false
         }
        ],
        "inicio": {
@@ -13298,7 +13979,7 @@
        "camara": [
         {
          "en": 44.61,
-         "dura": 10.75,
+         "dura": 1.6,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -13324,6 +14005,18 @@
       "pie": "APONTE · 1622",
       "bando": "denuncio",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": 56.71,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aponte-alarma.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         82.5,
@@ -13413,7 +14106,7 @@
          "w": 189,
          "en": 72.82,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -13503,7 +14196,19 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1,
-      "pieTam": 17
+      "pieTam": 17,
+      "expresiones": [
+       {
+        "en": 83.45,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-recibe-bolsa.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ]
      },
      {
       "id": "FAJO4",
@@ -13564,6 +14269,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -14389,6 +15095,18 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -14458,6 +15176,20 @@
        "ancla_voz": "En mil setecientos ochenta estalló una gran rebelión.",
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
+       "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
       },
       {
@@ -14806,11 +15538,11 @@
      {
       "en": 110.04,
       "dura": 1.3,
-      "x": 14107,
-      "y": 2300,
-      "escala": 0.899,
+      "x": 14664,
+      "y": 2208,
+      "escala": 1.06,
       "peso": "solemne",
-      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA, COMERCIANTES, CASILLAS"
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA, COMERCIANTES, COMERCIANTE5"
      },
      {
       "en": 123.23,
@@ -15214,6 +15946,19 @@
       "pie": "ULLOA",
       "bando": "denuncio",
       "rot": -1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -15233,6 +15978,18 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -15307,6 +16064,19 @@
       "pie": "JORGE JUAN",
       "bando": "denuncio",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-04-secreto.png",
+        "origen": 944,
+        "recorte": {
+         "cx": 0.509,
+         "cy": 0.4145,
+         "ancho": 0.6241
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -15637,6 +16407,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-08-abatido.png",
+        "origen": 926,
+        "recorte": {
+         "cx": 0.5038,
+         "cy": 0.4205,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "selloAncho": 1.1,
       "atenua": [
        [
@@ -15840,6 +16623,18 @@
       "bando": "denuncio",
       "segun": "FACCIÓN RIVAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-espinosa-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -15891,6 +16686,18 @@
       "bando": "denuncio",
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-senala.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -15964,6 +16771,18 @@
       "pie": "CACIQUES",
       "bando": "investigado",
       "rot": 1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-curaca-papel-oculto.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -15983,6 +16802,18 @@
       "pie": "CURAS",
       "bando": "investigado",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-cura-escribe-libro.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -16065,6 +16896,18 @@
       "pie": "APONTE · 1622",
       "bando": "denuncio",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aponte-alarma.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -16142,6 +16985,18 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-recibe-bolsa.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         21.3,
@@ -16336,7 +17191,7 @@
          "w": 311,
          "en": 17.9,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "fija": true,
@@ -17184,7 +18039,7 @@
          "w": 420,
          "en": 77.16,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -17391,7 +18246,7 @@
          "w": 520,
          "en": 94.48,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -17413,7 +18268,13 @@
          "peso": "natural"
         }
        ]
-      }
+      },
+      "atenua": [
+       [
+        110.04,
+        133.68
+       ]
+      ]
      },
      {
       "id": "V_PLAYA",
@@ -17571,9 +18432,9 @@
          "x": 960,
          "y": 267,
          "w": 591,
-         "en": 100.84,
+         "en": 101.84,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "cita",
@@ -17637,6 +18498,53 @@
         148.39
        ]
       ]
+     },
+     {
+      "id": "COMERCIANTE5",
+      "tipo": "recorte",
+      "x": 15322,
+      "y": 1990,
+      "ancho": 170,
+      "en": 110.84,
+      "src": "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-01.png",
+      "prop": 1.766,
+      "z": 45,
+      "desde": [
+       200,
+       0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-01.png",
+         "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-02.png",
+         "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-03.png",
+         "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-04.png",
+         "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-05.png",
+         "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-06.png"
+        ],
+        "cps": 5,
+        "desfase": 0,
+        "bucle": false,
+        "semilla": 3,
+        "dx": 0,
+        "dy": 153,
+        "w": 170,
+        "voltea": false,
+        "arranca": 111.64,
+        "pausas": [
+         [
+          123.23,
+          124.48
+         ],
+         [
+          133.68,
+          134.98
+         ]
+        ]
+       }
+      ],
+      "sale": 133.28
      },
      {
       "id": "FAJO5",
@@ -17837,6 +18745,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -20213,6 +21122,18 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -20282,6 +21203,20 @@
        "ancla_voz": "En mil setecientos ochenta estalló una gran rebelión.",
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
+       "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
       },
       {
@@ -21166,6 +22101,19 @@
       "pie": "ULLOA",
       "bando": "denuncio",
       "rot": -1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -21185,6 +22133,18 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -21259,6 +22219,19 @@
       "pie": "JORGE JUAN",
       "bando": "denuncio",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-04-secreto.png",
+        "origen": 944,
+        "recorte": {
+         "cx": 0.509,
+         "cy": 0.4145,
+         "ancho": 0.6241
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -21589,6 +22562,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-08-abatido.png",
+        "origen": 926,
+        "recorte": {
+         "cx": 0.5038,
+         "cy": 0.4205,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "selloAncho": 1.1,
       "atenua": [
        [
@@ -21792,6 +22778,18 @@
       "bando": "denuncio",
       "segun": "FACCIÓN RIVAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-espinosa-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -21843,6 +22841,18 @@
       "bando": "denuncio",
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-senala.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -21916,6 +22926,18 @@
       "pie": "CACIQUES",
       "bando": "investigado",
       "rot": 1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-curaca-papel-oculto.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -21935,6 +22957,18 @@
       "pie": "CURAS",
       "bando": "investigado",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-cura-escribe-libro.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -22017,6 +23051,18 @@
       "pie": "APONTE · 1622",
       "bando": "denuncio",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aponte-alarma.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -22094,6 +23140,18 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-recibe-bolsa.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -22531,6 +23589,41 @@
        "clase": "represalia",
        "en": 39.62
       },
+      "expresiones": [
+       {
+        "en": 3.66,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-06-decidido.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 39.52,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-02-golpe.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5022,
+         "cy": 0.4174,
+         "ancho": 0.6231
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 78.16,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-06-cansado.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5022,
+         "cy": 0.4174,
+         "ancho": 0.6231
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         72.91,
@@ -22619,6 +23712,18 @@
       "segun": "SEGÚN ULLOA",
       "rot": 2,
       "pieTam": 17.2,
+      "expresiones": [
+       {
+        "en": 13.06,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aguirre-escribe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         27.15,
@@ -22638,6 +23743,28 @@
       "bando": null,
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": 18.62,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-mesia-suelta.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       },
+       {
+        "en": 21.78,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-mesia-rompe-papel.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         32.57,
@@ -22659,6 +23786,28 @@
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez.png",
       "pie": "HOLGADO · FISCAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": 27.9,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-holgado-documento.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       },
+       {
+        "en": 37.14,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-holgado-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         45.02,
@@ -22702,6 +23851,41 @@
       "foco": [
        45.17,
        51.63
+      ],
+      "expresiones": [
+       {
+        "en": 35.6,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-furioso-01-neutral.png",
+        "origen": 917,
+        "recorte": {
+         "cx": 0.4902,
+         "cy": 0.3984,
+         "ancho": 0.6009
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 37.44,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-furioso-04-ceno.png",
+        "origen": 917,
+        "recorte": {
+         "cx": 0.4902,
+         "cy": 0.3984,
+         "ancho": 0.6009
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 122.52,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-01-mirada-fria.png",
+        "origen": 925,
+        "recorte": {
+         "cx": 0.4762,
+         "cy": 0.3892,
+         "ancho": 0.5831
+        },
+        "fondo": "#e3d2b4"
+       }
       ],
       "atenua": [
        [
@@ -23162,6 +24346,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -23752,7 +24937,7 @@
    "id": "s07",
    "seccion": "la rebelión y la reforma",
    "componente": "Riel",
-   "duracion_s": 79.35,
+   "duracion_s": 92.83,
    "cola_s": 6.0,
    "intensidad": 4,
    "cambio": "de «la Corona reforma» a «reforma después de una rebelión, y los nuevos funcionarios hacen lo mismo»",
@@ -24271,6 +25456,18 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -24340,6 +25537,20 @@
        "ancla_voz": "En mil setecientos ochenta estalló una gran rebelión.",
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
+       "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
       },
       {
@@ -24558,7 +25769,7 @@
     },
     "tomas": [
      {
-      "en": 4.71,
+      "en": 8.63,
       "dura": 0.95,
       "x": 17060,
       "y": 623,
@@ -24567,7 +25778,7 @@
       "motivo": "va a lo que nombra la voz: ARECHE, VISITADOR, PANAMA"
      },
      {
-      "en": 10.69,
+      "en": 15.13,
       "dura": 0.95,
       "x": 17060,
       "y": 623,
@@ -24576,7 +25787,7 @@
       "motivo": "va a lo que nombra la voz: COPIA, ARECHE, VISITADOR"
      },
      {
-      "en": 16.61,
+      "en": 21.51,
       "dura": 0.95,
       "x": 18064,
       "y": 777,
@@ -24585,7 +25796,7 @@
       "motivo": "va a lo que nombra la voz: RENTAS, COPIA"
      },
      {
-      "en": 22.43,
+      "en": 27.51,
       "dura": 1.25,
       "x": 18840,
       "y": 884.0,
@@ -24594,7 +25805,7 @@
       "motivo": "entra en la foto «EL CUZCO · 1780», que cobra vida (transición 1)"
      },
      {
-      "en": 41.94,
+      "en": 48.08,
       "dura": 1.3,
       "x": 17558,
       "y": 1087,
@@ -24603,7 +25814,7 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUZCO, TRADICION, TUPAC"
      },
      {
-      "en": 47.48,
+      "en": 53.84,
       "dura": 1.0,
       "x": 18460,
       "y": 1429,
@@ -24612,7 +25823,16 @@
       "motivo": "«fue apresado y ejecutado»: a su foto, para que el sello se lea (28 px, §24.1)"
      },
      {
-      "en": 53.99,
+      "en": 56.51,
+      "dura": 0.9,
+      "x": 18575,
+      "y": 1429,
+      "escala": 1.1,
+      "peso": "pesado",
+      "motivo": "la fecha de la ejecución y su fuente, junto a su foto, el tiempo de leerla (75 letras a 17 por s)"
+     },
+     {
+      "en": 65.49,
       "dura": 1.25,
       "x": 19510,
       "y": 884.0,
@@ -24621,7 +25841,7 @@
       "motivo": "entra en la foto «1784 · LO QUE SE ABOLIÓ», que cobra vida (transición 1)"
      },
      {
-      "en": 75.94,
+      "en": 88.74,
       "dura": 1.3,
       "x": 19318,
       "y": 864,
@@ -24630,7 +25850,7 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_ABOLIDO, INTEND, DESPOTICA"
      },
      {
-      "en": 80.79,
+      "en": 93.91,
       "dura": 0.95,
       "x": 19318,
       "y": 850,
@@ -24643,55 +25863,61 @@
      "ano": 1764,
      "mueve": [
       {
-       "en": 4.71,
+       "en": 8.63,
        "dura": 0.95,
        "ano": 1777,
        "peso": "pesado"
       },
       {
-       "en": 10.69,
+       "en": 15.13,
        "dura": 0.95,
        "ano": 1777,
        "peso": "pesado"
       },
       {
-       "en": 16.61,
+       "en": 21.51,
        "dura": 0.95,
        "ano": 1777,
        "peso": "pesado"
       },
       {
-       "en": 22.43,
+       "en": 27.51,
        "dura": 1.25,
        "ano": 1780,
        "peso": "pesado"
       },
       {
-       "en": 41.94,
+       "en": 48.08,
        "dura": 1.3,
        "ano": 1780,
        "peso": "pesado"
       },
       {
-       "en": 47.48,
+       "en": 53.84,
        "dura": 1.0,
        "ano": 1780,
        "peso": "pesado"
       },
       {
-       "en": 53.99,
+       "en": 56.51,
+       "dura": 0.9,
+       "ano": 1781,
+       "peso": "pesado"
+      },
+      {
+       "en": 65.49,
        "dura": 1.25,
        "ano": 1784,
        "peso": "pesado"
       },
       {
-       "en": 75.94,
+       "en": 88.74,
        "dura": 1.3,
        "ano": 1784,
        "peso": "pesado"
       },
       {
-       "en": 80.79,
+       "en": 93.91,
        "dura": 0.95,
        "ano": 1787,
        "peso": "pesado"
@@ -24866,65 +26092,85 @@
       "etiqueta": true,
       "foco": []
      },
-     "h-areche-1777": {
-      "en": 3.12,
+     "h-amat-deja-1776": {
+      "en": 0.4,
       "etiqueta": true,
       "foco": [
        [
-        3.12,
-        12.12
+        0.4,
+        9.4
+       ]
+      ]
+     },
+     "h-areche-1777": {
+      "en": 6.8,
+      "etiqueta": true,
+      "foco": [
+       [
+        6.8,
+        15.8
        ]
       ],
       "barra": {
-       "en": 3.52,
+       "en": 7.2,
        "dura": 1.0
       }
      },
      "h-rebelion-1780": {
-      "en": 20.1,
+      "en": 25.02,
       "etiqueta": true,
       "foco": [
        [
-        42.34,
-        51.32
+        48.48,
+        62.86
        ],
        [
-        20.1,
-        29.1
+        25.02,
+        34.02
+       ]
+      ]
+     },
+     "h-ejecucion-1781": {
+      "en": 56.7,
+      "etiqueta": true,
+      "foco": [
+       [
+        56.7,
+        65.7
        ]
       ]
      },
      "h-intendencias-1784": {
-      "en": 51.42,
+      "en": 62.96,
       "etiqueta": true,
       "foco": [
        [
-        51.42,
-        60.42
+        62.96,
+        71.96
        ]
       ]
      },
      "h-recaudacion-1785": {
-      "en": 77.29,
+      "en": 90.09,
       "etiqueta": false,
       "foco": [
        [
-        77.29,
-        86.29
+        90.09,
+        99.09
        ]
       ],
       "barra": {
-       "en": 77.69,
+       "en": 90.49,
        "dura": 1.8
       }
      },
      "h-escobedo-1787": {
-      "en": 81.34,
+      "en": 94.46,
       "etiqueta": true,
       "foco": [
        [
-        81.34,
-        90.34
+        94.46,
+        103.46
        ]
       ]
      }
@@ -24958,7 +26204,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -24990,7 +26236,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25008,7 +26254,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25028,7 +26274,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25049,7 +26295,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25064,10 +26310,23 @@
       "pie": "ULLOA",
       "bando": "denuncio",
       "rot": -1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25083,10 +26342,22 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25110,7 +26381,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25142,7 +26413,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25157,10 +26428,23 @@
       "pie": "JORGE JUAN",
       "bando": "denuncio",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-04-secreto.png",
+        "origen": 944,
+        "recorte": {
+         "cx": 0.509,
+         "cy": 0.4145,
+         "ancho": 0.6241
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25179,7 +26463,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25211,7 +26495,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25228,7 +26512,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25251,7 +26535,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25283,7 +26567,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25300,7 +26584,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25332,7 +26616,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25350,7 +26634,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25368,7 +26652,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25386,7 +26670,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25404,7 +26688,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25436,7 +26720,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25487,11 +26771,24 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-08-abatido.png",
+        "origen": 926,
+        "recorte": {
+         "cx": 0.5038,
+         "cy": 0.4205,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "selloAncho": 1.1,
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25512,7 +26809,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25533,7 +26830,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25555,7 +26852,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25577,7 +26874,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25599,7 +26896,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25621,7 +26918,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25642,7 +26939,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25674,7 +26971,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25690,10 +26987,22 @@
       "bando": "denuncio",
       "segun": "FACCIÓN RIVAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-espinosa-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25725,7 +27034,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25741,10 +27050,22 @@
       "bando": "denuncio",
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-senala.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25766,7 +27087,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25798,7 +27119,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25814,10 +27135,22 @@
       "pie": "CACIQUES",
       "bando": "investigado",
       "rot": 1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-curaca-papel-oculto.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25833,10 +27166,22 @@
       "pie": "CURAS",
       "bando": "investigado",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-cura-escribe-libro.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25868,7 +27213,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25900,7 +27245,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25915,10 +27260,22 @@
       "pie": "APONTE · 1622",
       "bando": "denuncio",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aponte-alarma.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25942,7 +27299,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25974,7 +27331,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -25992,10 +27349,22 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-recibe-bolsa.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26016,7 +27385,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26038,7 +27407,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26070,7 +27439,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26102,7 +27471,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26134,7 +27503,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26166,7 +27535,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26188,7 +27557,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26207,7 +27576,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26239,7 +27608,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26271,7 +27640,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26292,7 +27661,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26309,7 +27678,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26326,7 +27695,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26350,7 +27719,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26382,7 +27751,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26408,7 +27777,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26429,10 +27798,23 @@
        "clase": "represalia",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-06-cansado.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5022,
+         "cy": 0.4174,
+         "ancho": 0.6231
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26457,7 +27839,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26474,10 +27856,22 @@
       "segun": "SEGÚN ULLOA",
       "rot": 2,
       "pieTam": 17.2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aguirre-escribe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26493,10 +27887,22 @@
       "bando": null,
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-mesia-rompe-papel.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26510,10 +27916,22 @@
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez.png",
       "pie": "HOLGADO · FISCAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-holgado-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26531,7 +27949,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26546,10 +27964,23 @@
       "pie": "AMAT",
       "bando": "investigado",
       "rot": 1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-01-mirada-fria.png",
+        "origen": 925,
+        "recorte": {
+         "cx": 0.4762,
+         "cy": 0.3892,
+         "ancho": 0.5831
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
-        4.71,
-        89.35
+        8.63,
+        102.83
        ]
       ]
      },
@@ -26568,7 +27999,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26585,7 +28016,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26606,7 +28037,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26623,7 +28054,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26643,7 +28074,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26664,7 +28095,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26681,7 +28112,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26698,11 +28129,11 @@
       "atenua": [
        [
         -1,
-        4.71
+        8.63
        ],
        [
-        16.61,
-        89.35
+        21.51,
+        102.83
        ]
       ]
      },
@@ -26722,7 +28153,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26739,7 +28170,7 @@
       "atenua": [
        [
         -1,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26759,7 +28190,7 @@
       "atenua": [
        [
         0.0,
-        89.35
+        102.83
        ]
       ]
      },
@@ -26769,7 +28200,7 @@
       "x": 17630,
       "y": 640,
       "ancho": 220,
-      "en": 11.44,
+      "en": 15.88,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png",
       "aspecto": 0.75,
       "pie": "LA COPIA DE ARECHE",
@@ -26778,8 +28209,8 @@
       "alto": 326,
       "atenua": [
        [
-        47.48,
-        89.35
+        53.84,
+        102.83
        ]
       ]
      },
@@ -26800,11 +28231,11 @@
       "atenua": [
        [
         0.0,
-        4.71
+        8.63
        ],
        [
-        16.61,
-        89.35
+        21.51,
+        102.83
        ]
       ]
      },
@@ -26823,8 +28254,8 @@
       "tam": 26,
       "atenua": [
        [
-        4.71,
-        89.35
+        8.63,
+        102.83
        ]
       ]
      },
@@ -26846,11 +28277,11 @@
       "atenua": [
        [
         0.0,
-        4.71
+        8.63
        ],
        [
-        16.61,
-        89.35
+        21.51,
+        102.83
        ]
       ]
      },
@@ -26860,20 +28291,32 @@
       "x": 18020,
       "y": 670,
       "ancho": 200,
-      "en": 5.46,
+      "en": 9.38,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-areche.png",
       "pie": "ARECHE · VISITADOR",
       "bando": "denuncio",
       "rot": -1.5,
       "pieTam": 17.7,
+      "expresiones": [
+       {
+        "en": 9.38,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-areche-avanza-informe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
-        16.61,
-        41.94
+        21.51,
+        48.08
        ],
        [
-        47.48,
-        89.35
+        53.84,
+        102.83
        ]
       ]
      },
@@ -26883,14 +28326,14 @@
       "x": 17760,
       "y": 890,
       "ancho": 560,
-      "en": 6.96,
+      "en": 10.98,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
       "sub": "Q, P. 110",
       "tam": 28,
       "atenua": [
        [
-        16.61,
-        89.35
+        21.51,
+        102.83
        ]
       ]
      },
@@ -26900,14 +28343,14 @@
       "x": 18040,
       "y": 1000,
       "ancho": 460,
-      "en": 17.36,
+      "en": 22.26,
       "texto": "LA META: MÁS RENTAS PARA LA CORONA",
       "sub": "SEGÚN QUIROZ · P. 63",
       "tam": 28,
       "atenua": [
        [
-        41.94,
-        89.35
+        48.08,
+        102.83
        ]
       ]
      },
@@ -26917,7 +28360,7 @@
       "x": 18840,
       "y": 900,
       "ancho": 640,
-      "en": 21.93,
+      "en": 27.01,
       "pie": "EL CUZCO · 1780",
       "mesa": {
        "fondo": "#1c1b19",
@@ -27003,7 +28446,7 @@
          "x": 1560,
          "y": 520,
          "w": 300,
-         "en": 24.49,
+         "en": 29.63,
          "entra": "crece",
          "peso": "ligero",
          "dura": 0.45,
@@ -27012,7 +28455,7 @@
            "JOSÉ GABRIEL CONDORCANQUI",
            "TÚPAC AMARU II · CACIQUE DE TINTA, CUZCO"
           ],
-          "en": 24.79,
+          "en": 29.95,
           "lado": "izq",
           "size": 26,
           "margen": 14,
@@ -27021,12 +28464,12 @@
          "z": 0.05,
          "apaga": [
           {
-           "en": 47.58,
+           "en": 53.94,
            "nivel": 0.3,
            "dura": 1.2
           },
           {
-           "en": 37.06,
+           "en": 42.98,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -27040,7 +28483,7 @@
          "x": 480,
          "y": 560,
          "w": 315,
-         "en": 34.28,
+         "en": 40.16,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -27048,7 +28491,7 @@
          "respaldoAlfa": 0.86,
          "apaga": [
           {
-           "en": 37.9,
+           "en": 43.8,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -27056,16 +28499,16 @@
         },
         {
          "tipo": "imagen",
-         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez-residencia.png",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-erguido.png",
          "x": 250,
          "y": 790,
          "w": 220,
-         "en": 34.58,
+         "en": 40.46,
          "entra": "cae",
          "z": 0.1,
          "etiqueta": {
           "texto": "EL CORREGIDOR",
-          "en": 34.78,
+          "en": 40.66,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -27078,13 +28521,13 @@
          "x": 620,
          "y": 800,
          "w": 300,
-         "en": 36.16,
+         "en": 42.06,
          "entra": "cae",
          "z": 0.3,
          "piso": true,
          "etiqueta": {
           "texto": "EL REPARTO",
-          "en": 36.36,
+          "en": 42.26,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -27097,7 +28540,7 @@
          "x": 770,
          "y": 880,
          "w": 64,
-         "en": 36.46,
+         "en": 42.36,
          "entra": "cae",
          "z": 0.35,
          "piso": true
@@ -27108,7 +28551,7 @@
          "x": 1010,
          "y": 800,
          "w": 277,
-         "en": 37.06,
+         "en": 42.98,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -27121,7 +28564,7 @@
          "x": 1330,
          "y": 860,
          "w": 199,
-         "en": 37.9,
+         "en": 43.8,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -27134,9 +28577,9 @@
          "x": 880,
          "y": 1010,
          "w": 206,
-         "en": 35.28,
+         "en": 41.16,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -27150,8 +28593,8 @@
        },
        "camara": [
         {
-         "en": 22.43,
-         "dura": 19.510000000000005,
+         "en": 27.51,
+         "dura": 20.569999999999997,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -27161,8 +28604,8 @@
       },
       "atenua": [
        [
-        47.48,
-        75.94
+        53.84,
+        88.74
        ]
       ]
      },
@@ -27172,7 +28615,7 @@
       "x": 18320,
       "y": 1350,
       "ancho": 290,
-      "en": 42.89,
+      "en": 49.03,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
       "origen": 1135,
       "recorte": {
@@ -27187,12 +28630,12 @@
       "sello": {
        "texto": "APRESADO Y EJECUTADO",
        "clase": "represalia",
-       "en": 48.08
+       "en": 54.44
       },
       "atenua": [
        [
-        75.94,
-        89.35
+        88.74,
+        102.83
        ]
       ]
      },
@@ -27202,7 +28645,7 @@
       "x": 18180,
       "y": 1670,
       "ancho": 560,
-      "en": 42.44,
+      "en": 48.58,
       "texto": [
        "HACIA 1615 · GUAMÁN POMA",
        "1749 · ULLOA Y JUAN",
@@ -27213,8 +28656,29 @@
       "filete": "#3E5C9E",
       "atenua": [
        [
-        75.94,
-        89.35
+        88.74,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "FUENTE_1781",
+      "tipo": "tira",
+      "x": 18810,
+      "y": 1330,
+      "ancho": 430,
+      "en": 57.26,
+      "texto": [
+       "FECHA: REAL ACADEMIA DE LA HISTORIA",
+       "· CH. WALKER (2014) ·"
+      ],
+      "sub": "NO ESTÁ EN QUIROZ",
+      "tam": 28,
+      "sale": 64.94,
+      "atenua": [
+       [
+        88.74,
+        102.83
        ]
       ]
      },
@@ -27224,7 +28688,7 @@
       "x": 19510,
       "y": 900,
       "ancho": 640,
-      "en": 53.49,
+      "en": 64.99,
       "pie": "1784 · LO QUE SE ABOLIÓ",
       "mesa": {
        "fondo": "#1c1b19",
@@ -27275,7 +28739,7 @@
          "x": 960,
          "y": 185,
          "w": 749,
-         "en": 53.44,
+         "en": 64.94,
          "size": 46,
          "color": "papel",
          "fuente": "imprenta",
@@ -27289,9 +28753,9 @@
          "x": 960,
          "y": 285,
          "w": 206,
-         "en": 53.94,
+         "en": 65.44,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -27299,29 +28763,35 @@
         },
         {
          "tipo": "imagen",
-         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez-residencia.png",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-erguido.png",
          "x": 380,
          "y": 560,
          "w": 300,
-         "en": 53.74,
+         "en": 65.24,
          "entra": "cae",
          "z": 0.1,
          "etiqueta": {
           "texto": "EL CORREGIDOR",
-          "en": 53.94,
+          "en": 65.44,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
           "filete": "ocre"
          },
+         "expresiones": [
+          {
+           "en": 67.91,
+           "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-derrotado.png"
+          }
+         ],
          "apaga": [
           {
-           "en": 56.37,
+           "en": 67.91,
            "nivel": 0.15,
            "dura": 0.6
           },
           {
-           "en": 69.92,
+           "en": 82.88,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -27333,13 +28803,13 @@
          "x": 1500,
          "y": 540,
          "w": 430,
-         "en": 54.04,
+         "en": 65.54,
          "entra": "cae",
          "z": 0.3,
          "piso": true,
          "etiqueta": {
           "texto": "EL REPARTO",
-          "en": 54.24,
+          "en": 65.74,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -27347,19 +28817,14 @@
          },
          "apaga": [
           {
-           "en": 57.07,
+           "en": 68.61,
            "nivel": 0.15,
            "dura": 0.6
           },
           {
-           "en": 73.3,
+           "en": 85.88,
            "nivel": 1,
            "dura": 0.8
-          },
-          {
-           "en": 70.42,
-           "nivel": 0.3,
-           "dura": 0.5
           }
          ]
         },
@@ -27369,18 +28834,18 @@
          "x": 1730,
          "y": 690,
          "w": 190,
-         "en": 54.34,
+         "en": 65.84,
          "entra": "cae",
          "z": 0.35,
          "piso": true,
          "apaga": [
           {
-           "en": 57.07,
+           "en": 68.61,
            "nivel": 0.15,
            "dura": 0.6
           },
           {
-           "en": 73.3,
+           "en": 85.88,
            "nivel": 1,
            "dura": 0.8
           }
@@ -27392,7 +28857,7 @@
          "y": 560,
          "w": 340,
          "h": 340,
-         "en": 56.32,
+         "en": 67.86,
          "entra": "corte",
          "z": 0.3,
          "semilla": 17,
@@ -27404,44 +28869,37 @@
          "y": 560,
          "w": 620,
          "h": 400,
-         "en": 57.02,
+         "en": 68.56,
          "entra": "corte",
          "z": 0.3,
          "semilla": 17,
          "datos": {
-          "quita": 73.2
+          "quita": 85.78
          }
         },
         {
          "tipo": "imagen",
-         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-intendente.png",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-pesa-monedas.png",
          "x": 960,
          "y": 560,
          "w": 300,
-         "en": 60.6,
+         "en": 72.36,
          "entra": "cae",
          "z": 0.1,
          "etiqueta": {
           "texto": "EL INTENDENTE",
-          "en": 60.8,
+          "en": 72.56,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
           "filete": "ocre"
-         }
-        },
-        {
-         "tipo": "texto",
-         "texto": "MANEJA LAS RENTAS SIN PASAR POR EL VIRREY",
-         "x": 960,
-         "y": 870,
-         "w": 608,
-         "en": 61.4,
-         "size": 34,
-         "color": "papel",
-         "fuente": "imprenta",
-         "respaldo": true,
-         "respaldoAlfa": 0.86
+         },
+         "expresiones": [
+          {
+           "en": 82.38,
+           "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-manda.png"
+          }
+         ]
         },
         {
          "tipo": "texto",
@@ -27449,10 +28907,10 @@
           "«LA MISMA AUTORIDAD DESPÓTICA",
           "QUE LOS CORREGIDORES»"
          ],
-         "x": 480,
-         "y": 320,
+         "x": 960,
+         "y": 960,
          "w": 686,
-         "en": 69.92,
+         "en": 82.38,
          "size": 34,
          "color": "#f3a08c",
          "fuente": "imprenta",
@@ -27462,7 +28920,7 @@
          "respaldoAlfa": 0.86,
          "apaga": [
           {
-           "en": 73.5,
+           "en": 86.08,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -27472,11 +28930,11 @@
          "tipo": "texto",
          "texto": "Q, P. 117",
          "x": 960,
-         "y": 1005,
+         "y": 845,
          "w": 206,
-         "en": 70.42,
+         "en": 82.88,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -27486,9 +28944,9 @@
          "tipo": "texto",
          "texto": "LA VENTA FORZADA SIGUIÓ",
          "x": 1560,
-         "y": 990,
+         "y": 290,
          "w": 550,
-         "en": 73.5,
+         "en": 86.08,
          "size": 34,
          "color": "#f3d58a",
          "fuente": "imprenta",
@@ -27504,8 +28962,8 @@
        },
        "camara": [
         {
-         "en": 53.99,
-         "dura": 21.949999999999996,
+         "en": 65.49,
+         "dura": 23.25,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -27515,8 +28973,8 @@
       },
       "atenua": [
        [
-        80.79,
-        89.35
+        93.91,
+        102.83
        ]
       ]
      },
@@ -27526,12 +28984,24 @@
       "x": 20010,
       "y": 1010,
       "ancho": 190,
-      "en": 76.89,
+      "en": 89.69,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-intendente.png",
       "origen": 648,
       "pie": "INTENDENTES",
       "bando": "investigado",
-      "rot": 1
+      "rot": 1,
+      "expresiones": [
+       {
+        "en": 89.69,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-manda.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ]
      },
      {
       "id": "DESPOTICA",
@@ -27539,7 +29009,7 @@
       "x": 19530,
       "y": 1220,
       "ancho": 560,
-      "en": 77.69,
+      "en": 90.49,
       "texto": [
        "«LA MISMA AUTORIDAD DESPÓTICA",
        "QUE LOS CORREGIDORES»"
@@ -27554,11 +29024,23 @@
       "x": 19980,
       "y": 650,
       "ancho": 185,
-      "en": 81.54,
+      "en": 94.66,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
       "origen": 648,
       "pie": "ESCOBEDO",
-      "rot": 2
+      "rot": 2,
+      "expresiones": [
+       {
+        "en": 94.66,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-escobedo-retirado.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ]
      }
     ],
     "memoria": {
@@ -27567,40 +29049,66 @@
        "ano": 1760,
        "texto": "1760",
        "en": -1,
-       "sale": 3.37
+       "sale": 1.61
       },
       {
        "ano": 1761,
        "texto": "1761",
        "en": -1,
-       "sale": 20.17
+       "sale": 7.08
       },
       {
        "ano": 1764,
        "texto": "1764",
-       "en": 3.37,
-       "sale": 51.49
+       "en": 1.61,
+       "sale": 25.1
+      },
+      {
+       "ano": 1776,
+       "texto": "1776",
+       "en": 7.08,
+       "sale": 57.77
       },
       {
        "ano": 1777,
        "texto": "1777",
-       "en": 20.17
+       "en": 25.1,
+       "sale": 62.96
       },
       {
        "ano": 1780,
        "texto": "1780",
-       "en": 51.49
+       "en": 57.77
+      },
+      {
+       "ano": 1781,
+       "texto": "1781",
+       "en": 62.96
+      },
+      {
+       "ano": 1776,
+       "texto": "1776",
+       "en": 57.77,
+       "sale": 62.96
       }
      ],
      "cuentas": [
       {
+       "de": 1776,
+       "a": 1781,
+       "texto": "CASI 5 AÑOS",
+       "en": 57.77,
+       "sale": 62.96
+      },
+      {
        "de": 1780,
        "a": 1784,
        "texto": "4 AÑOS",
-       "en": 55.24
+       "en": 66.74
       }
      ]
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -27880,55 +29388,65 @@
      "oculto": [],
      "rotulos": [
       {
-       "desde": 22.43,
-       "hasta": 42.54,
+       "desde": 27.51,
+       "hasta": 48.68,
        "texto": "1780 · EL CUZCO"
       },
       {
-       "desde": 53.99,
-       "hasta": 76.54,
+       "desde": 65.49,
+       "hasta": 89.34,
        "texto": "1784 · LAS INTENDENCIAS"
       }
      ]
     },
     "sfx": [
      {
-      "en": 3.37,
+      "en": 0.65,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 20.35,
+      "en": 7.05,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 48.08,
+      "en": 25.27,
+      "nombre": "hoja",
+      "volumen": 0.25
+     },
+     {
+      "en": 54.44,
       "nombre": "sello",
       "volumen": 0.45
      },
      {
-      "en": 51.67,
+      "en": 56.95,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 56.32,
-      "nombre": "golpe",
-      "volumen": 0.4
-     },
-     {
-      "en": 57.02,
-      "nombre": "golpe",
-      "volumen": 0.4
-     },
-     {
-      "en": 77.54,
+      "en": 63.21,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 81.59,
+      "en": 67.86,
+      "nombre": "golpe",
+      "volumen": 0.4
+     },
+     {
+      "en": 68.56,
+      "nombre": "golpe",
+      "volumen": 0.4
+     },
+     {
+      "en": 90.34,
+      "nombre": "hoja",
+      "volumen": 0.25
+     },
+     {
+      "en": 94.71,
       "nombre": "hoja",
       "volumen": 0.25
      }
@@ -27941,14 +29459,14 @@
      {
       "archivo": "s07-m2.mp3",
       "nivel": 1.0,
-      "desde_s": 19.7,
+      "desde_s": 24.6,
       "mezcla": "pista"
      }
     ]
    },
    "voz_respiros": [
     {
-     "en": 44.35,
+     "en": 50.66,
      "dura": 3.0
     }
    ],
@@ -28477,6 +29995,18 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -28546,6 +30076,20 @@
        "ancla_voz": "En mil setecientos ochenta estalló una gran rebelión.",
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
+       "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
       },
       {
@@ -29162,6 +30706,11 @@
       "etiqueta": true,
       "foco": []
      },
+     "h-amat-deja-1776": {
+      "en": -1,
+      "etiqueta": true,
+      "foco": []
+     },
      "h-areche-1777": {
       "en": -1,
       "etiqueta": true,
@@ -29172,6 +30721,11 @@
       }
      },
      "h-rebelion-1780": {
+      "en": -1,
+      "etiqueta": true,
+      "foco": []
+     },
+     "h-ejecucion-1781": {
       "en": -1,
       "etiqueta": true,
       "foco": []
@@ -29196,7 +30750,7 @@
       "foco": [
        [
         -1,
-        1.99
+        1.63
        ]
       ]
      },
@@ -29406,6 +30960,19 @@
       "pie": "ULLOA",
       "bando": "denuncio",
       "rot": -1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -29425,6 +30992,18 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -29499,6 +31078,19 @@
       "pie": "JORGE JUAN",
       "bando": "denuncio",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-04-secreto.png",
+        "origen": 944,
+        "recorte": {
+         "cx": 0.509,
+         "cy": 0.4145,
+         "ancho": 0.6241
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -29829,6 +31421,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-08-abatido.png",
+        "origen": 926,
+        "recorte": {
+         "cx": 0.5038,
+         "cy": 0.4205,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "selloAncho": 1.1,
       "atenua": [
        [
@@ -30032,6 +31637,18 @@
       "bando": "denuncio",
       "segun": "FACCIÓN RIVAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-espinosa-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -30083,6 +31700,18 @@
       "bando": "denuncio",
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-senala.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -30156,6 +31785,18 @@
       "pie": "CACIQUES",
       "bando": "investigado",
       "rot": 1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-curaca-papel-oculto.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -30175,6 +31816,18 @@
       "pie": "CURAS",
       "bando": "investigado",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-cura-escribe-libro.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -30257,6 +31910,18 @@
       "pie": "APONTE · 1622",
       "bando": "denuncio",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aponte-alarma.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -30334,6 +31999,18 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-recibe-bolsa.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -30771,6 +32448,19 @@
        "clase": "represalia",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-06-cansado.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5022,
+         "cy": 0.4174,
+         "ancho": 0.6231
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -30816,6 +32506,18 @@
       "segun": "SEGÚN ULLOA",
       "rot": 2,
       "pieTam": 17.2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aguirre-escribe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -30835,6 +32537,18 @@
       "bando": null,
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-mesia-rompe-papel.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -30852,6 +32566,18 @@
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez.png",
       "pie": "HOLGADO · FISCAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-holgado-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -30888,6 +32614,19 @@
       "pie": "AMAT",
       "bando": "investigado",
       "rot": 1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-01-mirada-fria.png",
+        "origen": 925,
+        "recorte": {
+         "cx": 0.4762,
+         "cy": 0.3892,
+         "ancho": 0.5831
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -31196,6 +32935,18 @@
       "bando": "denuncio",
       "rot": -1.5,
       "pieTam": 17.7,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-areche-avanza-informe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -31365,6 +33116,18 @@
       "pie": "INTENDENTES",
       "bando": "investigado",
       "rot": 1,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-manda.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         5.35,
@@ -31408,6 +33171,18 @@
       "origen": 648,
       "pie": "ESCOBEDO",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-escobedo-retirado.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         5.35,
@@ -31472,6 +33247,30 @@
        "clase": "estado",
        "en": 16.52
       },
+      "expresiones": [
+       {
+        "en": 15.32,
+        "src": "compartido/imagenes/expediente/expresiones/v7/guirior/guirior-02-ansioso.png",
+        "origen": 967,
+        "recorte": {
+         "cx": 0.514,
+         "cy": 0.4303,
+         "ancho": 0.6106
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 16.52,
+        "src": "compartido/imagenes/expediente/expresiones/v7/guirior/guirior-03-alivio.png",
+        "origen": 967,
+        "recorte": {
+         "cx": 0.514,
+         "cy": 0.4303,
+         "ancho": 0.6106
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         24.77,
@@ -31540,6 +33339,41 @@
        "clase": "hueco",
        "en": 48.57
       },
+      "expresiones": [
+       {
+        "en": 22.96,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-04-inquieto.png",
+        "origen": 925,
+        "recorte": {
+         "cx": 0.4762,
+         "cy": 0.3892,
+         "ancho": 0.5831
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 35.7,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-06-desden.png",
+        "origen": 925,
+        "recorte": {
+         "cx": 0.4762,
+         "cy": 0.3892,
+         "ancho": 0.5831
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 48.22,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-07-ofendido.png",
+        "origen": 925,
+        "recorte": {
+         "cx": 0.4762,
+         "cy": 0.3892,
+         "ancho": 0.5831
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         34.55,
@@ -31618,12 +33452,210 @@
       "y": 1570,
       "ancho": 500,
       "en": 39.52,
-      "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/fig-acreedores-lima.png",
+      "src": "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-01.png",
       "prop": 0.5625,
       "z": 45,
       "desde": [
        260,
        0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-01.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-02.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-03.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-04.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-05.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-06.png"
+        ],
+        "cps": 8,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "dx": -175,
+        "dy": 143,
+        "w": 229,
+        "voltea": false,
+        "arranca": 40.25,
+        "pausas": [
+         [
+          65.82,
+          66.82
+         ],
+         [
+          70.83,
+          71.78
+         ],
+         [
+          79.58,
+          80.53
+         ],
+         [
+          85.01,
+          85.96
+         ],
+         [
+          93.53,
+          94.78
+         ],
+         [
+          97.0,
+          98.3
+         ],
+         [
+          100.69,
+          101.64
+         ]
+        ]
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-01.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-02.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-03.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-04.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-05.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-06.png"
+        ],
+        "cps": 8,
+        "desfase": 4,
+        "bucle": true,
+        "semilla": 2,
+        "dx": -55,
+        "dy": 143,
+        "w": 218,
+        "voltea": false,
+        "arranca": 40.29,
+        "pausas": [
+         [
+          65.82,
+          66.82
+         ],
+         [
+          70.83,
+          71.78
+         ],
+         [
+          79.58,
+          80.53
+         ],
+         [
+          85.01,
+          85.96
+         ],
+         [
+          93.53,
+          94.78
+         ],
+         [
+          97.0,
+          98.3
+         ],
+         [
+          100.69,
+          101.64
+         ]
+        ]
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-01.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-02.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-03.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-04.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-05.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-06.png"
+        ],
+        "cps": 8,
+        "desfase": 3,
+        "bucle": true,
+        "semilla": 3,
+        "dx": 65,
+        "dy": 143,
+        "w": 201,
+        "voltea": false,
+        "arranca": 40.32,
+        "pausas": [
+         [
+          65.82,
+          66.82
+         ],
+         [
+          70.83,
+          71.78
+         ],
+         [
+          79.58,
+          80.53
+         ],
+         [
+          85.01,
+          85.96
+         ],
+         [
+          93.53,
+          94.78
+         ],
+         [
+          97.0,
+          98.3
+         ],
+         [
+          100.69,
+          101.64
+         ]
+        ]
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-01.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-02.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-03.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-04.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-05.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-06.png"
+        ],
+        "cps": 8,
+        "desfase": 2,
+        "bucle": true,
+        "semilla": 4,
+        "dx": 180,
+        "dy": 143,
+        "w": 218,
+        "voltea": false,
+        "arranca": 40.35,
+        "pausas": [
+         [
+          65.82,
+          66.82
+         ],
+         [
+          70.83,
+          71.78
+         ],
+         [
+          79.58,
+          80.53
+         ],
+         [
+          85.01,
+          85.96
+         ],
+         [
+          93.53,
+          94.78
+         ],
+         [
+          97.0,
+          98.3
+         ],
+         [
+          100.69,
+          101.64
+         ]
+        ]
+       }
       ],
       "atenua": [
        [
@@ -31857,7 +33889,29 @@
       "en": 97.4,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-viejo-minero.png",
       "pie": "UN VIEJO MINERO",
-      "rot": 2
+      "rot": 2,
+      "expresiones": [
+       {
+        "en": 97.4,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-viejo-minero-testifica.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       },
+       {
+        "en": 101.44,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-viejo-minero-advierte.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ]
      },
      {
       "id": "CITA_MINERO",
@@ -31877,14 +33931,14 @@
     "memoria": {
      "marcas": [
       {
-       "ano": 1777,
-       "texto": "1777",
+       "ano": 1780,
+       "texto": "1780",
        "en": -1,
        "sale": 91.54
       },
       {
-       "ano": 1780,
-       "texto": "1780",
+       "ano": 1781,
+       "texto": "1781",
        "en": -1
       },
       {
@@ -31895,6 +33949,33 @@
      ],
      "cuentas": []
     },
+    "luz": [
+     {
+      "id": "GUIRIOR",
+      "en": 15.22,
+      "sale": 22.86
+     },
+     {
+      "id": "AMAT_R",
+      "en": 22.86,
+      "sale": 35.2
+     },
+     {
+      "id": "FIADORES",
+      "en": 35.2,
+      "sale": 39.42
+     },
+     {
+      "id": "ACREEDORES",
+      "en": 39.42,
+      "sale": 48.12
+     },
+     {
+      "id": "AMAT_R",
+      "en": 48.12,
+      "sale": 50.28
+     }
+    ],
     "flechas": [
      {
       "de": [
@@ -33338,7 +35419,7 @@
       "caja": true
      }
     ],
-    "derivaFase": 797.8,
+    "derivaFase": 811.267,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -33965,6 +36046,18 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -34034,6 +36127,20 @@
        "ancla_voz": "En mil setecientos ochenta estalló una gran rebelión.",
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
+       "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
       },
       {
@@ -34470,6 +36577,11 @@
       "etiqueta": true,
       "foco": []
      },
+     "h-amat-deja-1776": {
+      "en": -1,
+      "etiqueta": true,
+      "foco": []
+     },
      "h-areche-1777": {
       "en": -1,
       "etiqueta": true,
@@ -34480,6 +36592,11 @@
       }
      },
      "h-rebelion-1780": {
+      "en": -1,
+      "etiqueta": true,
+      "foco": []
+     },
+     "h-ejecucion-1781": {
       "en": -1,
       "etiqueta": true,
       "foco": []
@@ -34674,6 +36791,19 @@
       "pie": "ULLOA",
       "bando": "denuncio",
       "rot": -1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -34693,6 +36823,18 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -34767,6 +36909,19 @@
       "pie": "JORGE JUAN",
       "bando": "denuncio",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-04-secreto.png",
+        "origen": 944,
+        "recorte": {
+         "cx": 0.509,
+         "cy": 0.4145,
+         "ancho": 0.6241
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -35091,6 +37246,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-08-abatido.png",
+        "origen": 926,
+        "recorte": {
+         "cx": 0.5038,
+         "cy": 0.4205,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "selloAncho": 1.1,
       "atenua": [
        [
@@ -35294,6 +37462,18 @@
       "bando": "denuncio",
       "segun": "FACCIÓN RIVAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-espinosa-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -35345,6 +37525,18 @@
       "bando": "denuncio",
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-senala.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -35418,6 +37610,18 @@
       "pie": "CACIQUES",
       "bando": "investigado",
       "rot": 1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-curaca-papel-oculto.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -35437,6 +37641,18 @@
       "pie": "CURAS",
       "bando": "investigado",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-cura-escribe-libro.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -35519,6 +37735,18 @@
       "pie": "APONTE · 1622",
       "bando": "denuncio",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aponte-alarma.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -35596,6 +37824,18 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-recibe-bolsa.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -36033,6 +38273,19 @@
        "clase": "represalia",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-06-cansado.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5022,
+         "cy": 0.4174,
+         "ancho": 0.6231
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -36078,6 +38331,18 @@
       "segun": "SEGÚN ULLOA",
       "rot": 2,
       "pieTam": 17.2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aguirre-escribe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -36097,6 +38362,18 @@
       "bando": null,
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-mesia-rompe-papel.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -36114,6 +38391,18 @@
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez.png",
       "pie": "HOLGADO · FISCAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-holgado-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -36150,6 +38439,19 @@
       "pie": "AMAT",
       "bando": "investigado",
       "rot": 1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-01-mirada-fria.png",
+        "origen": 925,
+        "recorte": {
+         "cx": 0.4762,
+         "cy": 0.3892,
+         "ancho": 0.5831
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -36458,6 +38760,18 @@
       "bando": "denuncio",
       "rot": -1.5,
       "pieTam": 17.7,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-areche-avanza-informe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -36627,6 +38941,18 @@
       "pie": "INTENDENTES",
       "bando": "investigado",
       "rot": 1,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-manda.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -36666,6 +38992,18 @@
       "origen": 648,
       "pie": "ESCOBEDO",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-escobedo-retirado.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -36730,6 +39068,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/guirior/guirior-03-alivio.png",
+        "origen": 967,
+        "recorte": {
+         "cx": 0.514,
+         "cy": 0.4303,
+         "ancho": 0.6106
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -36794,6 +39145,19 @@
        "clase": "hueco",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-07-ofendido.png",
+        "origen": 925,
+        "recorte": {
+         "cx": 0.4762,
+         "cy": 0.3892,
+         "ancho": 0.5831
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -36860,12 +39224,86 @@
       "y": 1570,
       "ancho": 500,
       "en": -1,
-      "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/fig-acreedores-lima.png",
+      "src": "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-01.png",
       "prop": 0.5625,
       "z": 45,
       "desde": [
        260,
        0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-01.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-02.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-03.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-04.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-05.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-06.png"
+        ],
+        "cps": 8,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "dx": -175,
+        "dy": 143,
+        "w": 229,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-01.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-02.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-03.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-04.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-05.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-06.png"
+        ],
+        "cps": 8,
+        "desfase": 4,
+        "bucle": true,
+        "semilla": 2,
+        "dx": -55,
+        "dy": 143,
+        "w": 218,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-01.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-02.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-03.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-04.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-05.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-06.png"
+        ],
+        "cps": 8,
+        "desfase": 3,
+        "bucle": true,
+        "semilla": 3,
+        "dx": 65,
+        "dy": 143,
+        "w": 201,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-01.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-02.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-03.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-04.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-05.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-06.png"
+        ],
+        "cps": 8,
+        "desfase": 2,
+        "bucle": true,
+        "semilla": 4,
+        "dx": 180,
+        "dy": 143,
+        "w": 218,
+        "voltea": false
+       }
       ],
       "atenua": [
        [
@@ -36999,6 +39437,18 @@
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-viejo-minero.png",
       "pie": "UN VIEJO MINERO",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-viejo-minero-advierte.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -38258,13 +40708,14 @@
        "en": -1
       },
       {
-       "ano": 1780,
-       "texto": "1780",
+       "ano": 1781,
+       "texto": "1781",
        "en": -1
       }
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -38552,7 +41003,7 @@
     },
     "sfx": [],
     "rotulos": [],
-    "derivaFase": 925.3
+    "derivaFase": 938.767
    },
    "audio": {
     "musica": [
@@ -39095,6 +41546,18 @@
        "rotulo": "ULLOA DEJA EL PERÚ"
       },
       {
+       "id": "h-amat-deja-1776",
+       "fecha": "1776",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "marca-fin-amat"
+       ],
+       "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
+      },
+      {
        "id": "h-areche-1777",
        "fecha": "1777",
        "hasta": 1780,
@@ -39164,6 +41627,20 @@
        "ancla_voz": "En mil setecientos ochenta estalló una gran rebelión.",
        "fuente": "Quiroz pp. 112-113",
        "rotulo": "REBELIÓN DE TÚPAC AMARU II",
+       "bando": "denuncio"
+      },
+      {
+       "id": "h-ejecucion-1781",
+       "fecha": "1781-05",
+       "hasta": null,
+       "carril": "arriba",
+       "piezas": [
+        "silueta-tupac-amaru"
+       ],
+       "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
       },
       {
@@ -39795,6 +42272,11 @@
       "etiqueta": true,
       "foco": []
      },
+     "h-amat-deja-1776": {
+      "en": -1,
+      "etiqueta": true,
+      "foco": []
+     },
      "h-areche-1777": {
       "en": -1,
       "etiqueta": true,
@@ -39805,6 +42287,11 @@
       }
      },
      "h-rebelion-1780": {
+      "en": -1,
+      "etiqueta": true,
+      "foco": []
+     },
+     "h-ejecucion-1781": {
       "en": -1,
       "etiqueta": true,
       "foco": []
@@ -40059,6 +42546,19 @@
       "pie": "ULLOA",
       "bando": "denuncio",
       "rot": -1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5081,
+         "cy": 0.4087,
+         "ancho": 0.6161
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40078,6 +42578,18 @@
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40152,6 +42664,19 @@
       "pie": "JORGE JUAN",
       "bando": "denuncio",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-04-secreto.png",
+        "origen": 944,
+        "recorte": {
+         "cx": 0.509,
+         "cy": 0.4145,
+         "ancho": 0.6241
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40482,6 +43007,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-08-abatido.png",
+        "origen": 926,
+        "recorte": {
+         "cx": 0.5038,
+         "cy": 0.4205,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "selloAncho": 1.1,
       "atenua": [
        [
@@ -40685,6 +43223,18 @@
       "bando": "denuncio",
       "segun": "FACCIÓN RIVAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-espinosa-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40736,6 +43286,18 @@
       "bando": "denuncio",
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-senala.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40809,6 +43371,18 @@
       "pie": "CACIQUES",
       "bando": "investigado",
       "rot": 1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-curaca-papel-oculto.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40828,6 +43402,18 @@
       "pie": "CURAS",
       "bando": "investigado",
       "rot": -2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-cura-escribe-libro.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40910,6 +43496,18 @@
       "pie": "APONTE · 1622",
       "bando": "denuncio",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aponte-alarma.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -40987,6 +43585,18 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-juez-recibe-bolsa.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -41424,6 +44034,19 @@
        "clase": "represalia",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-acusado-06-cansado.png",
+        "origen": 930,
+        "recorte": {
+         "cx": 0.5022,
+         "cy": 0.4174,
+         "ancho": 0.6231
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -41469,6 +44092,18 @@
       "segun": "SEGÚN ULLOA",
       "rot": 2,
       "pieTam": 17.2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-aguirre-escribe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -41488,6 +44123,18 @@
       "bando": null,
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-mesia-rompe-papel.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -41505,6 +44152,18 @@
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez.png",
       "pie": "HOLGADO · FISCAL",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-holgado-acusa.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -41541,6 +44200,19 @@
       "pie": "AMAT",
       "bando": "investigado",
       "rot": 1.5,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-01-mirada-fria.png",
+        "origen": 925,
+        "recorte": {
+         "cx": 0.4762,
+         "cy": 0.3892,
+         "ancho": 0.5831
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -41849,6 +44521,18 @@
       "bando": "denuncio",
       "rot": -1.5,
       "pieTam": 17.7,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-areche-avanza-informe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -42018,6 +44702,18 @@
       "pie": "INTENDENTES",
       "bando": "investigado",
       "rot": 1,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-manda.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -42057,6 +44753,18 @@
       "origen": 648,
       "pie": "ESCOBEDO",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-escobedo-retirado.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -42121,6 +44829,19 @@
        "clase": "estado",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/guirior/guirior-03-alivio.png",
+        "origen": 967,
+        "recorte": {
+         "cx": 0.514,
+         "cy": 0.4303,
+         "ancho": 0.6106
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -42185,6 +44906,19 @@
        "clase": "hueco",
        "en": -1
       },
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-07-ofendido.png",
+        "origen": 925,
+        "recorte": {
+         "cx": 0.4762,
+         "cy": 0.3892,
+         "ancho": 0.5831
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -42251,12 +44985,86 @@
       "y": 1570,
       "ancho": 500,
       "en": -1,
-      "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/fig-acreedores-lima.png",
+      "src": "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-01.png",
       "prop": 0.5625,
       "z": 45,
       "desde": [
        260,
        0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-01.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-02.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-03.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-04.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-05.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-06.png"
+        ],
+        "cps": 8,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "dx": -175,
+        "dy": 143,
+        "w": 229,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-01.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-02.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-03.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-04.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-05.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-papel/criollo-papel-06.png"
+        ],
+        "cps": 8,
+        "desfase": 4,
+        "bucle": true,
+        "semilla": 2,
+        "dx": -55,
+        "dy": 143,
+        "w": 218,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-01.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-02.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-03.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-04.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-05.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-06.png"
+        ],
+        "cps": 8,
+        "desfase": 3,
+        "bucle": true,
+        "semilla": 3,
+        "dx": 65,
+        "dy": 143,
+        "w": 201,
+        "voltea": false
+       },
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-01.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-02.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-03.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-04.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-05.png",
+         "compartido/imagenes/expediente/figuras/v7/criollo-libro/criollo-libro-06.png"
+        ],
+        "cps": 8,
+        "desfase": 2,
+        "bucle": true,
+        "semilla": 4,
+        "dx": 180,
+        "dy": 143,
+        "w": 218,
+        "voltea": false
+       }
       ],
       "atenua": [
        [
@@ -42390,6 +45198,18 @@
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-viejo-minero.png",
       "pie": "UN VIEJO MINERO",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-viejo-minero-advierte.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -42508,6 +45328,52 @@
        "nivel": 3,
        "lentes": 1
       },
+      "expresiones": [
+       {
+        "en": 6.5,
+        "src": "compartido/imagenes/expediente/expresiones/v7/pezuela/pezuela-01-neutral.png",
+        "origen": 867,
+        "recorte": {
+         "cx": 0.5017,
+         "cy": 0.3934,
+         "ancho": 0.602
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 7.46,
+        "src": "compartido/imagenes/expediente/expresiones/v7/pezuela/pezuela-03-ofendido.png",
+        "origen": 867,
+        "recorte": {
+         "cx": 0.5017,
+         "cy": 0.3934,
+         "ancho": 0.602
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 18.6,
+        "src": "compartido/imagenes/expediente/expresiones/v7/pezuela/pezuela-02-trato.png",
+        "origen": 867,
+        "recorte": {
+         "cx": 0.5017,
+         "cy": 0.3934,
+         "ancho": 0.602
+        },
+        "fondo": "#e3d2b4"
+       },
+       {
+        "en": 39.06,
+        "src": "compartido/imagenes/expediente/expresiones/v7/pezuela/pezuela-04-humillado.png",
+        "origen": 867,
+        "recorte": {
+         "cx": 0.5017,
+         "cy": 0.3934,
+         "ancho": 0.602
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         29.95,
@@ -42626,6 +45492,19 @@
       "bando": "investigado",
       "rot": -2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": 34.92,
+        "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-06-contento.png",
+        "origen": 926,
+        "recorte": {
+         "cx": 0.5038,
+         "cy": 0.4205,
+         "ancho": 0.6209
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         46.55,
@@ -42644,6 +45523,19 @@
       "pie": "AMAT",
       "bando": "investigado",
       "rot": 1.5,
+      "expresiones": [
+       {
+        "en": 35.32,
+        "src": "compartido/imagenes/expediente/expresiones/v7/amat/amat-venganza-08-satisfecho.png",
+        "origen": 925,
+        "recorte": {
+         "cx": 0.4762,
+         "cy": 0.3892,
+         "ancho": 0.5831
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         46.55,
@@ -42688,6 +45580,19 @@
       "pie": "LA SERNA · GENERAL",
       "rot": 2,
       "pieTam": 17,
+      "expresiones": [
+       {
+        "en": 39.1,
+        "src": "compartido/imagenes/expediente/expresiones/v7/la-serna/la-serna-03-brazos-cruzados.png",
+        "origen": 895,
+        "recorte": {
+         "cx": 0.5168,
+         "cy": 0.4363,
+         "ancho": 0.5875
+        },
+        "fondo": "#e3d2b4"
+       }
+      ],
       "atenua": [
        [
         57.35,
@@ -42927,7 +45832,7 @@
          "x": 1330,
          "y": 300,
          "w": 684,
-         "en": 77.38,
+         "en": 78.38,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -42984,7 +45889,7 @@
          "w": 311,
          "en": 83.64,
          "size": 26,
-         "color": "ocre",
+         "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "clase": "fuente",
@@ -43286,8 +46191,8 @@
     "memoria": {
      "marcas": [
       {
-       "ano": 1780,
-       "texto": "1780",
+       "ano": 1781,
+       "texto": "1781",
        "en": -1,
        "sale": 4.84
       },
@@ -43316,6 +46221,7 @@
      ],
      "cuentas": []
     },
+    "luz": [],
     "flechas": [
      {
       "de": [
@@ -44231,7 +47137,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 1034.9,
+    "derivaFase": 1048.367,
     "encima": {
      "fondo": "transparent",
      "capas": [

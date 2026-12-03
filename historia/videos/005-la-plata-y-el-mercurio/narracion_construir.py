@@ -37,7 +37,7 @@ EMOCION = {
     "s04": _escena(13, S, {7: Q}),
     "s05": _escena(24, S),  # A4: se reescribe (el proceso del mercurio, la piña y el quinto)
     "s06": _escena(25, S, {12: Q, 13: Q, 24: Q}),  # v6.1: la cola aprobada por Gerson, 12 frases; bajan «y perdió», la frase que sigue al silencio (para no saltar de tono) y la locura de Alasta
-    "s07": _escena(15, S, {9: Q}),
+    "s07": _escena(17, S, {10: Q, 11: Q}),  # v6.3: abre con «Amat dejó el cargo…»; bajan la ejecución y su fecha
     "s08": _escena(17, S, {13: Q, 16: Q}),  # A3 (guion-v3, B2 y B3): Amat con la voz de Quiroz, el derrumbe de 1786
     "s09": _escena(17, B),  # v6: la cuenta, sobre una sola década y dos medidas
     "s10": _escena(16, B, {14: Q}),  # v5 (notas 40, 41, 42 y 44): tres frases más; baja la pregunta que queda («Falta saber…»)
