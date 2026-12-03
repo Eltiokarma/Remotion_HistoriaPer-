@@ -85,6 +85,7 @@ def golpes_graves(pista, desde, hasta):
 
 # ───────────────────────── el plan, escena por escena (§4 de la auditoría) ─────────────────────────
 PLAN, MOTIVO, ESTADO = {}, {}, {}
+LIBRES = {}  # escena → ventanas donde la música sube sin tope (si no está, los respiros de montaje y lo de antes y después de la voz)
 CONT = {}   # lo que sigue de largo por un corte: (pista, stems, segundo de pista que suena en el segundo 0 de la escena siguiente)
 
 # ESC 0 · ausente hasta la pregunta; el pedal entra con «¿quién podía pararlo?»; sale antes del corte (puente s00 → s01)
@@ -224,15 +225,17 @@ PLAN[s] = [
     Capa(pista, t0, 0.0, [(-0.4, None), (0.0, None), (0.5, "presente"), (solto + 1.0, "presente"), (solto + 3.0, None)], stems,
          "el pedal de s05 sigue por el corte"),
     Capa(pista, t0, 0.0, [(0.0, None), (2.0, "presente"), (solto + 0.5, "presente"), (solto + 2.5, None)], RESTO, "la tensión completa debajo del arresto de los veedores"),
-    Capa(GOLPE, tg + solto - 0.5, solto - 0.5, [(solto - 0.5, None), (solto + 2.0, "presente"), (r1[0] - 0.1, "presente"), (r1[0] + 0.9, "protagonista"),
-                                               (r1[1] - 0.3, "protagonista"), (r1[1] + 0.3, "presente"), (cita - 0.6, "presente"), (cita + 0.4, "pico"),
+    Capa(GOLPE, tg + solto - 0.5, solto - 0.5, [(solto - 0.5, None), (solto + 2.0, "bajo"), (r0[1] + 0.3, "bajo"), (r0[1] + 2.0, "presente"), (cita - 0.6, "presente"), (cita + 0.4, "pico"),
                                                (sil_a, "pico"), (sil_a + 0.01, None)], None,
-         "el veredicto acumula peso desde la reja; golpe del tambor con «lo acusaron»; sube en el respiro del soborno; pico bajo la cita y corte en seco"),
+         "el veredicto acumula peso desde la reja; golpe del tambor con «lo acusaron»; presente en el respiro del soborno (con tope); pico bajo la cita y corte en seco"),
     Capa(RESPIRO, 0.6, carta - 0.3, [(carta - 0.3, None), (carta + 2.0, "bajo"), (ultima + 3.0, "bajo"), (ultima + 5.0, None)], None,
          "después del silencio, nada; el arpa muy baja con la última carta; sostiene 4 s en la cola de Alasta y sale"),
 ]
+# nota de Gerson (extracto del clímax): en las pausas la música subía demasiado. En s06 ningún respiro es de la música: todos con tope
+bl6 = MS.bloques_voz(ESC[s])
+LIBRES[s] = [(-ESC[s].j - 1.0, bl6[0][0]), (bl6[-1][1], ESC[s].dur + ESC[s].l + 1.0)]
 MOTIVO[s] = "Para que el silencio de «y perdió» se sienta, la música tiene que estar presente justo antes; lo que se corta tiene que oírse."
-ESTADO[s] = "presente (tensión) → golpe → protagonista en el respiro → pico → silencio → ausente → bajo (arpa) → ausente"
+ESTADO[s] = "presente (tensión) → golpe → presente en el respiro → pico → silencio → ausente → bajo (arpa) → ausente"
 
 # ESC 7 · ausente con Areche; la rebelión entra con «estalló» y sube; protagonista en el respiro de los denunciantes; después de
 # «Fue apresado y ejecutado», el derrumbe (el golpe final de la pista con el tambor y el bajo solos); lo abolido, muy bajo; sale
@@ -251,6 +254,7 @@ PLAN[s] = [
     Capa(REBELION, 1.5, abol - 0.5, [(abol - 0.5, None), (abol + 2.0, "bajo"), (fin, "bajo"), (fin + 1.5, None)], None,
          "lo abolido: el comienzo quieto de la pista, muy bajo; sale antes de la cola"),
 ]
+LIBRES[s] = MS.libres_por_defecto(ESC[s]) + [(ejec, ejec + 4.2)]   # el derrumbe en la pausa de «ejecutado» es decisión del plan
 MOTIVO[s] = "No es un triunfo: la vía legal terminó en una ejecución. El protagonismo es un derrumbe, no una fanfarria."
 ESTADO[s] = "ausente → presente → protagonista → derrumbe (protagonista) → bajo → sale"
 
@@ -315,7 +319,7 @@ def monta():
     resumen = {}
     for s, capas in PLAN.items():
         esc = ESC[s]
-        mix, t0, inf = MS.render_escena(esc, capas, FU)
+        mix, t0, inf = MS.render_escena(esc, capas, FU, LIBRES.get(s))
         ps = MS.piezas(esc, mix, t0, f"{s}-{VERSION}")
         for p in ps:
             MS.escribe_mp3(p["audio"], SALIDA / p["archivo"])

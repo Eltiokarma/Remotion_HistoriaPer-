@@ -40,6 +40,12 @@ J_FRAMES, L_FRAMES = 12, 15          # los del motor (VideoLargo.tsx)
 PAUSA_LARGA = 1.5                    # s: una pausa más corta no suelta el ducking
 SUBE_S, BAJA_S = 0.75, 0.5           # rampas de la música al salir y al volver la voz
 ANTES_S, DESPUES_S = 0.1, 0.2        # la música ya está baja 0,1 s antes de la frase y espera 0,2 s después
+# Tope en las pausas de la voz (nota de Gerson del 3 de diciembre, extracto del clímax de s06: «en los silencios deberías bajarle
+# un poco el volumen a la música»). Fuera de las ventanas «libres» del plan (por defecto, los respiros de montaje y lo que hay
+# antes de la primera frase y después de la última), la música no sube más de TOPE_DB sobre su nivel bajo la voz, y sube en
+# SUBE_LENTA_S en vez de SUBE_S.
+TOPE_DB = 5.0
+SUBE_LENTA_S = 1.5
 MAX_S = 122.0                        # 128 kb/s · 122 s ≈ 1,95 MB
 KBPS = 128
 
@@ -222,12 +228,12 @@ def bloques_voz(esc: Escena, umbral_db: float = -32.0) -> list[tuple[float, floa
     return [(a, b) for a, b in unidos]
 
 
-def curva_voz(esc: Escena, t: np.ndarray) -> np.ndarray:
-    """0 → 1: cuánto manda la voz en cada instante (1 dentro de un bloque; rampas SUBE_S y BAJA_S en las pausas largas)."""
+def curva_voz(esc: Escena, t: np.ndarray, sube_s: float = SUBE_S) -> np.ndarray:
+    """0 → 1: cuánto manda la voz en cada instante (1 dentro de un bloque; rampas `sube_s` y BAJA_S en las pausas largas)."""
     v = np.zeros_like(t)
     for a, b in bloques_voz(esc):
         sube = np.clip((t - (a - ANTES_S - BAJA_S)) / BAJA_S, 0, 1)          # la música baja antes de la frase
-        baja = np.clip(((b + DESPUES_S + SUBE_S) - t) / SUBE_S, 0, 1)        # y sube despacio después del bloque
+        baja = np.clip(((b + DESPUES_S + sube_s) - t) / sube_s, 0, 1)        # y sube despacio después del bloque
         v = np.maximum(v, np.minimum(sube, baja))
     return v
 
@@ -251,13 +257,29 @@ class Capa:
         return min(ts), max(ts)
 
 
-def render_escena(esc: Escena, capas: list[Capa], fuentes: Fuentes) -> tuple[np.ndarray, float, list[dict]]:
-    """Mezcla las capas de la escena en el reloj del audio de la escena (de −j a dur + l). Devuelve (audio, t0, informe)."""
+def libres_por_defecto(esc: Escena) -> list[tuple[float, float]]:
+    """Donde la música puede subir sin tope: los respiros de montaje, antes de la primera frase y después de la última."""
+    bl = bloques_voz(esc)
+    if not bl:
+        return [(-esc.j - 1.0, esc.dur + esc.l + 1.0)]
+    return [(-esc.j - 1.0, bl[0][0]), *esc.respiros, (bl[-1][1], esc.dur + esc.l + 1.0)]
+
+
+def render_escena(esc: Escena, capas: list[Capa], fuentes: Fuentes, libres: list[tuple[float, float]] | None = None) -> tuple[np.ndarray, float, list[dict]]:
+    """Mezcla las capas de la escena en el reloj del audio de la escena (de −j a dur + l). Devuelve (audio, t0, informe).
+    `libres`: ventanas donde el plan decide que la música sube sin tope (si no se dice, `libres_por_defecto`); en las demás pausas
+    de la voz, la música sube como mucho TOPE_DB y en SUBE_LENTA_S."""
     t0 = -esc.j
     n = int(round((esc.dur + esc.l - t0) * SR))
     mix = np.zeros((n, 2), np.float32)
     t = t0 + np.arange(n) / SR
-    v = curva_voz(esc, t)
+    v_libre = curva_voz(esc, t)
+    v_tope = curva_voz(esc, t, SUBE_LENTA_S)
+    m = np.zeros_like(t)                        # 1 dentro de una ventana libre (con rampas de 0,3 s), 0 en las pausas con tope
+    for a, b in (libres_por_defecto(esc) if libres is None else libres):
+        m = np.maximum(m, np.clip((t - (a - 0.3)) / 0.3, 0, 1) * np.clip(((b + 0.3) - t) / 0.3, 0, 1))
+    v = m * v_libre + (1 - m) * v_tope
+    tope = 10 ** (TOPE_DB / 20)
     informe = []
     for c in capas:
         src = fuentes.audio(c.pista, c.stems)
@@ -300,6 +322,8 @@ def render_escena(esc: Escena, capas: list[Capa], fuentes: Fuentes) -> tuple[np.
                 bajo_a.append(10 ** ((esc.voz_lufs + min(db_, ds) + c.db - ref) / 20))
         gs = np.interp(tt, pts, sin_a)
         gb = np.interp(tt, pts, bajo_a)
+        mm = m[ia:ib]
+        gs = mm * gs + (1 - mm) * np.minimum(gs, gb * tope)
         vv = v[ia:ib]
         g = gs * (1 - vv) + gb * vv
         mix[ia:ib] += frag * g[:, None]
