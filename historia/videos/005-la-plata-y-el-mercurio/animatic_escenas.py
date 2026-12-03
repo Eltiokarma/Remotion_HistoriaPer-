@@ -508,8 +508,8 @@ S.plano(A("una copia que el propio Amat") + 0.3, ["AMAT", "CONSEJO", "CITA74"], 
 pide = A("pedía castigo para Ulloa")
 S.pz("AMAT_FURIOSO2", "fuera", 1760, 1903, bajo, 290, "pedía castigo para Ulloa", desfase=0.0, src=EXP + "expresiones/amat-furioso.png", px=[1775, 2227], z=150, sale=round(pide + 3.2, 2), cam=False)
 S.pz("RECREA6B", "tira", 1760, 2170, YP + 130, 260, "pedía castigo para Ulloa", desfase=0.35, texto=["RECREACIÓN", "SEGÚN LA COPIA"], tam=22, z=215, sale=round(pide + 3.2, 2), cam=False)
-S.fl("CONSEJO", "ULLOA2", "castigo", "PIDE CASTIGO PARA ULLOA", "pedía castigo para Ulloa", desfase=0.5, foco=9, curva=0.25, lado=-1)
-S.plano(pide - 0.2, ["AMAT", "CONSEJO", "ULLOA2"], emax=1.0, dura=1.0, motivo="«pedía castigo para Ulloa»: el acusado acusa")
+# sin flecha de castigo: en el tablero no hay ruta libre que no cruce otra pieza (auditoría A7); lo dicen la cita de la n. 74 y la expresión de Amat
+S.plano(pide - 0.2, ["AMAT", "CONSEJO", "CITA74"], emax=1.05, dura=1.0, motivo="«pedía castigo para Ulloa»: el acusado acusa")
 # 4. la venganza: Alasta, partidario y fiador de Ulloa, que seguía en el Perú (Q, p. 90)
 S.hito("h-alasta-preso", "Juan de Alasta")
 S.pz("ALASTA", "foto", 1764, 560, YB + 110, 200, "Juan de Alasta", src=H8 + "medallon-silueta-alasta-preso.png", pie="ALASTA", rot=-2, cam=False)
@@ -647,78 +647,76 @@ S.pz("CUENTA", "tira", 1806, -560, YC - 120, 520, "Quiroz no buscó condenas", t
 # Las ÁREAS son proporcionales a los números: lado = L_PBI · √(valor / 48). Con el PBI de 820 px, el gasto mide 218 px y lo desviado 167 px;
 # en el primer tiempo (gasto y desviado solos) todo va K veces más grande, y al entrar el PBI se achica a la escala común: la cámara «se abre».
 COSTO, GASTO, PBI, PLATA = 2.0, 3.4, 48.0, 4.8
-L_P = 820
-LADO = {k: round(L_P * (v / PBI) ** 0.5) for k, v in {"d": COSTO, "g": GASTO, "p": PBI, "plata": PLATA}.items()}
-K = 2.3
+L_P = 700
+LADO = {k: round(L_P * (v / PBI) ** 0.5) for k, v in {"d": COSTO, "g": GASTO, "p": PBI, "plata": PLATA}.items()}   # d 143 · g 186 · p 700 · plata 221
+K = 2.7            # primer tiempo: gasto y desviado solos, K veces más grandes (502 y 386 px); al entrar el PBI vuelven a la escala común
 DEC = [("1750-59", 59, 4), ("1760-69", 55, 4), ("1770-79", 43, 3), ("1780-89", 38, 5), ("1790-99", 28, 2), ("1800-09", 33, 3), ("1810-19", 41, 4)]   # % del gasto, % del PBI
 suma, adv, dec, dosm, cuen = A("Primero suma lo desviado"), A("Y advierte que su cálculo"), A("Tomemos una sola década"), A("unos dos millones de pesos al año"), A("Por cuenta nuestra")
 mucho, gasto, seis, segunda, plata, cuatro = A("¿Eso es mucho o poco?"), A("La primera es el gasto"), A("lo desviado equivalía a casi seis"), A("La segunda es mucho más grande"), A("a partir de la plata"), A("los mismos dos millones equivalían")
 mismos, otras, abre = A("son los mismos dos millones"), A("Las otras décadas del episodio"), A("La segunda es mucho más grande") + 0.2
 FONDO9 = {"tipo": "imagen", "src": G3 + "fondo-mesa-expediente.png", "x": 960, "y": 540, "w": 2040, "en": 0, "id": "fondo", "sombra": False, "entra": "corte",
           "apaga": [{"en": 0, "nivel": 0.5, "dura": 0.01}], "ajuste": {"brillo": 1.0, "contraste": 0.97, "saturacion": 0.86, "tono": -4, "sepia": 0.14}}
-BASE1, BASE2 = 820, 975            # línea de piso de los cuadrados en el primer y en el segundo tiempo
-def cuadro(lado_k, x1, x2, color, en, etq_txt, etq_en, hijos=(), sale=None):
-    """Un cuadrado de área proporcional: en el primer tiempo mide lado·K (apoyado en BASE1); al abrir, lado (apoyado en BASE2)."""
-    l = LADO[lado_k]
-    c = {"tipo": "caja", "x": x1, "y": BASE1 - l * K / 2, "w": l, "h": l, "escala": K, "color": color, "en": en, "entra": "crece", "dura": 0.7, "peso": "pesado", "sombra": True,
-         "mueve": [{"en": abre, "dura": 1.8, "x": x2, "y": BASE2 - l / 2, "escala": 1.0, "peso": "solemne"}], "hijos": list(hijos),
-         "etiqueta": {"texto": etq_txt, "en": etq_en, "lado": "arriba", "size": 22, "estilo": "nota", "filete": "#c2a878"}}
-    if sale:
-        c["sale"] = sale
-    return c
+B1, B2 = 760, 880                  # piso de los cuadrados en el primer tiempo y al abrir
+X1 = {"g": 640, "d": 1180}         # primer tiempo: el arca a la izquierda, lo desviado aparte, a la derecha
+X2 = {"g": 250, "d": 470}          # al abrir: los dos chicos a la izquierda; el PBI a la derecha
+XP = 1320
+def cuadro(k, color, en, img, sale):
+    """Cuadrado de área proporcional a su número; el rótulo va aparte (no crece con él: auditoría A7). Al abrir, se achica a la escala común."""
+    l = LADO[k]
+    return {"tipo": "caja", "x": X1[k], "y": B1 - l * K / 2, "w": l, "h": l, "escala": K, "color": color, "en": en, "entra": "crece", "dura": 0.7, "peso": "pesado", "sombra": True, "sale": sale,
+            "mueve": [{"en": abre, "dura": 1.8, "x": X2[k], "y": B2 - l / 2, "escala": 1.0, "peso": "solemne"}],
+            "hijos": [{"tipo": "imagen", "src": img, "x": l / 2, "y": l / 2, "w": round(l * 0.62), "en": round(en + 0.3, 2), "entra": "cae", "dura": 0.4, "sombra": False}]}
 cap9 = [FONDO9,
-        Tx("LO DESVIADO, EN CUATRO PISOS", 960, 150, suma + 0.2, 34, color="papel", fuente="imprenta", w=1400, sale=dec - 0.3),
-        Tx(["I · EL PREMIO DEL VIRREY   II · LO QUE SACABAN LOS CARGOS", "III · LAS DEUDAS SIN COBRAR   IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"], 960, 300, suma + 1.0, 30, color="papel", fuente="imprenta", w=1700, sale=dec - 0.3),
-        Tx("«PROVISIONALMENTE», «DE MODO CONSERVADOR»: CALCULADO POR LO BAJO · Q, P. 122", 960, 470, adv + 0.6, 26, color="#f3d58a", fuente="mono", w=1500, sale=dec - 0.3),
-        Tx("1750-1759 · LA DÉCADA EN QUE LLEGA ULLOA", 960, YT + 10, dec + 0.4, 34, color="papel", fuente="imprenta", w=1400, sale=otras - 0.4),
-        # lo desviado: no cambia de tamaño en toda la escena (solo la cámara se abre)
-        cuadro("d", 1270, 640, "#7B2D18", dosm, "LO DESVIADO · 2,0 MILLONES AL AÑO", dosm + 0.4,
-               hijos=[{"tipo": "imagen", "src": H8 + "pila-pesos-plata.png", "x": LADO["d"] / 2, "y": LADO["d"] / 2, "w": LADO["d"] * 0.5, "en": dosm + 0.3, "entra": "cae", "dura": 0.4, "sombra": False}],
-               sale=otras - 0.4),
-        {"tipo": "siluetas", "x": 960, "y": 960, "w": 1300, "h": 90, "n": 20, "en": cuen + 1.0, "color": "#cdb58a", "sale": gasto - 0.2},
-        Tx("× 500 = EL SUELDO DE UN AÑO DE 10 000 TRABAJADORES LIBRES DE LA MINA · CUENTA NUESTRA · Q, P. 85", 960, 1040, cuen + 1.4, 22, color="papel", fuente="mono", w=1700, sale=gasto - 0.2),
-        Tx("¿MUCHO O POCO? DEPENDE DE CONTRA QUÉ SE MIDA", 960, 1000, mucho + 0.3, 30, color="#f3d58a", fuente="imprenta", w=1500, sale=gasto + 0.2),
-        # contra el gasto: a la misma escala, el arca de la caja real
-        cuadro("g", 700, 360, "#8a6a3e", gasto, "GASTO DEL GOBIERNO DEL VIRREINATO · 3,4 MILLONES AL AÑO", gasto + 0.5,
-               hijos=[{"tipo": "imagen", "src": H8 + "arca-caja-real.png", "x": LADO["g"] / 2, "y": LADO["g"] / 2, "w": LADO["g"] * 0.62, "en": gasto + 0.3, "entra": "cae", "dura": 0.4, "sombra": False}],
-               sale=otras - 0.4),
+        Tx("LO DESVIADO, EN CUATRO PISOS", 960, 200, suma + 0.2, 34, color="papel", fuente="imprenta", w=1400, sale=dec - 0.3),
+        Tx(["I · EL PREMIO DEL VIRREY", "II · LO QUE SACABAN LOS CARGOS", "III · LAS DEUDAS SIN COBRAR", "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"], 960, 400, suma + 1.0, 32, color="papel", fuente="imprenta", w=1400, sale=dec - 0.3),
+        Tx("«PROVISIONALMENTE», «DE MODO CONSERVADOR»: CALCULADO POR LO BAJO · Q, P. 122", 960, 640, adv + 0.6, 26, color="#f3d58a", fuente="mono", w=1500, sale=dec - 0.3),
+        Tx("1750-1759 · LA DÉCADA EN QUE LLEGA ULLOA", 520, YT + 20, dec + 0.4, 30, color="papel", fuente="imprenta", w=820, sale=otras - 0.4),
+        cuadro("d", "#7B2D18", dosm, H8 + "pila-pesos-plata.png", otras - 0.4),
+        Tx("LO DESVIADO · 2,0 MILLONES AL AÑO", X1["d"], B1 + 40, dosm + 0.5, 30, color="papel", fuente="imprenta", w=560, sale=abre - 0.1),
+        {"tipo": "siluetas", "x": 960, "y": 905, "w": 1300, "h": 80, "n": 20, "en": cuen + 1.0, "color": "#cdb58a", "sale": mucho - 0.1},
+        Tx("SUELDO DE UN AÑO DE 10 000 TRABAJADORES LIBRES DE LA MINA · CUENTA NUESTRA · Q, P. 85", 960, 990, cuen + 1.4, 22, color="papel", fuente="mono", w=1700, sale=mucho - 0.1),
+        Tx("¿MUCHO O POCO? DEPENDE DE CONTRA QUÉ SE MIDA", 960, 950, mucho + 0.3, 30, color="#f3d58a", fuente="imprenta", w=1500, sale=gasto + 0.4),
+        cuadro("g", "#8a6a3e", gasto, H8 + "arca-caja-real.png", otras - 0.4),
+        Tx("GASTO DEL GOBIERNO DEL VIRREINATO · 3,4 MILLONES AL AÑO", X1["g"], B1 + 40, gasto + 0.5, 30, color="papel", fuente="imprenta", w=620, sale=abre - 0.1),
         ]
 # diez monedas bajo el gasto y, aparte, casi seis bajo lo desviado (la sexta, a medias): 59 %
-yG = BASE1 + 60
+yM = B1 + 130
 for i in range(10):
-    cap9.append({"tipo": "imagen", "src": RC + "moneda-plata.png", "x": round(700 - LADO["g"] * K / 2 + 30 + i * (LADO["g"] * K - 60) / 9), "y": yG, "w": 50, "en": round(seis + 0.2 + 0.05 * i, 2), "entra": "cae", "dura": 0.3, "sombra": False, "sale": round(abre - 0.1, 2)})
+    cap9.append({"tipo": "imagen", "src": RC + "moneda-plata.png", "x": round(X1["g"] - 225 + i * 50), "y": yM, "w": 44, "en": round(seis + 0.2 + 0.05 * i, 2), "entra": "cae", "dura": 0.3, "sombra": False, "sale": round(abre - 0.1, 2)})
 for i in range(6):
-    cap9.append({"tipo": "imagen", "src": RC + "moneda-plata.png", "x": round(1270 - LADO["d"] * K / 2 + 30 + i * (LADO["d"] * K - 60) / 5), "y": yG, "w": 50, "en": round(seis + 1.0 + 0.08 * i, 2), "entra": "cae", "dura": 0.3,
+    cap9.append({"tipo": "imagen", "src": RC + "moneda-plata.png", "x": round(X1["d"] - 125 + i * 50), "y": yM, "w": 44, "en": round(seis + 1.0 + 0.08 * i, 2), "entra": "cae", "dura": 0.3,
                  "sombra": False, "opacidad": 0.5 if i == 5 else 1, "sale": round(abre - 0.1, 2)})
-cap9 += [Tx("10 PESOS DE GASTO", 700, yG + 60, seis + 0.6, 24, color="papel", fuente="mono", w=500, sale=abre - 0.1),
-         Tx("APARTE: CASI 6 DESVIADOS · 59 %", 1270, yG + 60, seis + 1.5, 24, color="#f3d58a", fuente="mono", w=560, sale=abre - 0.1),
+cap9 += [Tx("POR CADA 10 PESOS DE GASTO", X1["g"], yM + 55, seis + 0.6, 24, color="papel", fuente="mono", w=560, sale=abre - 0.1),
+         Tx("APARTE, CASI 6 DESVIADOS · 59 %", X1["d"], yM + 55, seis + 1.5, 24, color="#f3d58a", fuente="mono", w=560, sale=abre - 0.1),
          # contra el PBI: entra a la escala común, catorce veces el gasto; adentro, la plata (el 10 %, supuesto de Quiroz) y lo que no era plata
-         {"tipo": "caja", "x": 1330, "y": BASE2 - L_P / 2, "w": L_P, "h": L_P, "color": "#4f5a42", "en": abre + 0.6, "entra": "crece", "dura": 1.4, "peso": "solemne", "sombra": True, "sale": otras - 0.4,
-          "etiqueta": {"texto": "PBI · TODO LO QUE PRODUCÍA EL VIRREINATO · 48 MILLONES AL AÑO", "en": round(segunda + 2.2, 2), "lado": "arriba", "size": 22, "estilo": "nota", "filete": "#c2a878"},
-          "hijos": [{"tipo": "imagen", "src": H8 + "saco-maiz-papas.png", "x": 200, "y": 200, "w": 250, "en": abre + 1.6, "entra": "cae", "dura": 0.4, "sombra": False},
-                    {"tipo": "imagen", "src": H8 + "fardo-tela-obraje.png", "x": 560, "y": 210, "w": 260, "en": abre + 1.8, "entra": "cae", "dura": 0.4, "sombra": False},
-                    {"tipo": "imagen", "src": H8 + "botija-vino.png", "x": 180, "y": 560, "w": 170, "en": abre + 2.0, "entra": "cae", "dura": 0.4, "sombra": False},
-                    {"tipo": "imagen", "src": H8 + "alforjas-arriero.png", "x": 440, "y": 600, "w": 260, "en": abre + 2.2, "entra": "cae", "dura": 0.4, "sombra": False},
+         {"tipo": "caja", "x": XP, "y": B2 - L_P / 2, "w": L_P, "h": L_P, "color": "#4f5a42", "en": abre + 0.6, "entra": "crece", "dura": 1.4, "peso": "solemne", "sombra": True, "sale": otras - 0.4,
+          "hijos": [{"tipo": "imagen", "src": H8 + "saco-maiz-papas.png", "x": 160, "y": 160, "w": 210, "en": abre + 1.6, "entra": "cae", "dura": 0.4, "sombra": False},
+                    {"tipo": "imagen", "src": H8 + "fardo-tela-obraje.png", "x": 450, "y": 170, "w": 220, "en": abre + 1.8, "entra": "cae", "dura": 0.4, "sombra": False},
+                    {"tipo": "imagen", "src": H8 + "botija-vino.png", "x": 140, "y": 450, "w": 140, "en": abre + 2.0, "entra": "cae", "dura": 0.4, "sombra": False},
+                    {"tipo": "imagen", "src": H8 + "alforjas-arriero.png", "x": 330, "y": 470, "w": 200, "en": abre + 2.2, "entra": "cae", "dura": 0.4, "sombra": False},
                     {"tipo": "caja", "x": L_P - LADO["plata"] / 2, "y": L_P - LADO["plata"] / 2, "w": LADO["plata"], "h": LADO["plata"], "color": "#9aa0a6", "en": plata + 0.3, "entra": "crece", "dura": 0.6, "sombra": False,
-                     "hijos": [{"tipo": "imagen", "src": ESCN + "mineria/barra-marcada.png", "x": LADO["plata"] / 2, "y": LADO["plata"] / 2, "w": LADO["plata"] * 0.7, "en": plata + 0.6, "entra": "cae", "dura": 0.4, "sombra": False}]}]},
-         Tx("SUPUESTO DE QUIROZ: LA PLATA ERA EL 10 % DEL PBI · Q, P. 125, NOTA A", 1330, BASE2 + 50, plata + 0.8, 22, color="papel", fuente="mono", w=900, sale=otras - 0.4),
-         Tx("4 %", 640, BASE2 - LADO["d"] - 70, cuatro + 1.6, 54, color="#f3d58a", fuente="titulo", w=300, sale=otras - 0.4),
-         Tx("59 %", 360, BASE2 - LADO["g"] - 150, cuatro + 1.8, 40, color="papel", fuente="titulo", w=300, sale=otras - 0.4),
-         Tx(["LOS MISMOS 2 MILLONES", "DOS VARAS DE MEDIR"], 520, 300, mismos + 0.4, 40, color="#f3d58a", fuente="imprenta", w=760, sale=otras - 0.4),
+                     "etiqueta": {"texto": ["LA PLATA: EL 10 % DEL PBI", "SUPUESTO DE QUIROZ · Q, P. 125, NOTA A"], "en": round(plata + 0.8, 2), "lado": "izq", "size": 20, "estilo": "nota", "filete": "#c2a878"},
+                     "hijos": [{"tipo": "imagen", "src": ESCN + "mineria/barra-marcada.png", "x": LADO["plata"] / 2, "y": LADO["plata"] / 2, "w": round(LADO["plata"] * 0.7), "en": plata + 0.6, "entra": "cae", "dura": 0.4, "sombra": False}]}]},
+         Tx("PBI · TODO LO QUE PRODUCÍA EL VIRREINATO · 48 MILLONES AL AÑO", XP, B2 + 40, segunda + 2.2, 24, color="papel", fuente="imprenta", w=1000, sale=otras - 0.4),
+         # la plata (10 % del PBI) lleva su rótulo pegado al cuadro gris (etiqueta), para que el motor no lo saque del PBI (auditoría A7)
+         Tx("GASTO · 3,4", X2["g"], B2 + 40, abre + 1.9, 24, color="papel", fuente="mono", w=200, sale=otras - 0.4),
+         Tx("DESVIADO · 2,0", X2["d"], B2 + 40, abre + 2.0, 24, color="papel", fuente="mono", w=220, sale=otras - 0.4),
+         Tx(["4 %", "DEL PBI"], X2["d"], B2 - LADO["d"] - 90, cuatro + 1.6, 44, color="#f3d58a", fuente="titulo", w=240, sale=otras - 0.4),
+         Tx(["59 %", "DEL GASTO"], X2["g"], B2 - LADO["g"] - 220, cuatro + 2.0, 34, color="papel", fuente="titulo", w=240, sale=otras - 0.4),
+         Tx(["LOS MISMOS 2 MILLONES", "DOS VARAS DE MEDIR"], 400, 330, mismos + 0.4, 40, color="#f3d58a", fuente="imprenta", w=640, sale=otras - 0.4),
          ]
-# las siete décadas del episodio: % del gasto arriba, % del PBI abajo; las dos de Ulloa, marcadas
-X0, PASO9 = 300, 220
+# las siete décadas del episodio: la barra es el % del gasto; abajo, el % del PBI; las dos de Ulloa, en ocre claro (el rojo es del corrector y la culpa)
+X0, PASO9, BASEB = 330, 210, 690
 for i, (d, g, pbi) in enumerate(DEC):
     x, en = X0 + i * PASO9, round(otras + 0.4 + 0.25 * i, 2)
     ulloa = i < 2
-    cap9 += [{"tipo": "caja", "x": x, "y": 600 - g * 4, "w": 120, "h": g * 8, "color": "#b3261e" if ulloa else "#8a6a3e", "en": en, "entra": "abajo", "dura": 0.6, "peso": "pesado", "sombra": False,
-              "apaga": [{"en": round(ent9 + 2.0, 2), "nivel": 1 if ulloa else 0.4, "dura": 0.6}]},
-             Tx(f"{g} %", x, 600 - g * 8 - 30, en + 0.3, 30, color="papel", fuente="titulo", w=200),
-             {"tipo": "caja", "x": x, "y": 690 + pbi * 4, "w": 120, "h": pbi * 8, "color": "#4f5a42", "en": en + 0.2, "entra": "arriba", "dura": 0.5, "sombra": False},
-             Tx(f"{pbi} %", x, 690 + pbi * 8 + 28, en + 0.5, 24, color="papel", fuente="mono", w=160),
-             Tx(d, x, 645, en, 24, color="#f3d58a" if ulloa else "papel", fuente="mono", w=200)]
-cap9 += [Tx("DEL GASTO", X0 - 190, 430, otras + 0.4, 24, color="papel", fuente="mono", w=200), Tx("DEL PBI", X0 - 190, 720, otras + 0.6, 24, color="papel", fuente="mono", w=200),
-         Tx("LAS SIETE DÉCADAS DEL EPISODIO · Q, CUADRO 1.2, P. 125", 960, YT + 10, otras + 0.2, 30, color="papel", fuente="imprenta", w=1500)]
+    cap9 += [{"tipo": "caja", "x": x, "y": BASEB - g * 3, "w": 110, "h": g * 6, "color": "#d9b56a" if ulloa else "#7d6646", "en": en, "entra": "abajo", "dura": 0.6, "peso": "pesado", "sombra": False,
+              "apaga": [{"en": round(ent9 + 2.0, 2), "nivel": 1 if ulloa else 0.45, "dura": 0.6}]},
+             Tx(f"{g} %", x, BASEB - g * 6 - 30, en + 0.3, 30, color="papel", fuente="titulo", w=170),
+             Tx(d, x, BASEB + 35, en, 24, color="#f3d58a" if ulloa else "papel", fuente="mono", w=190),
+             Tx(f"{pbi} %", x, BASEB + 80, en + 0.5, 24, color="#b9c6a3", fuente="mono", w=150)]
+cap9 += [Tx("LAS SIETE DÉCADAS DEL EPISODIO · Q, CUADRO 1.2, P. 125", 960, YT + 20, otras + 0.2, 30, color="papel", fuente="imprenta", w=1500),
+         Tx("BARRA: % DEL GASTO · DEBAJO, EN VERDE: % DEL PBI", 960, BASEB + 150, otras + 2.2, 24, color="papel", fuente="mono", w=1200)]
 fin9 = S.F("más de la mitad del gasto")
 S.ventana("V_CUENTA", 1806, 0, "LA CUENTA · 1750-1819", cap9, "Primero suma lo desviado", fin9 + 0.3, y=YC + 60, w=760, empuje=(960, 540, 1.0), rot="1750-1819 · LA CUENTA",
           camara=[])

@@ -775,3 +775,46 @@ Registro completo, archivo por archivo (identificador del catálogo o job y prom
 - **Licencia:** la herramienta de descarga dice que «one download covers one track in one video»: lo bajado vale para el
   Ep. 1 (y `e2-…` para el Ep. 2); otro video tiene que volver a bajarlo. Uso comercial del catálogo de Epidemic Sound dentro de
   Higgsfield y términos de las salidas de Mirelo y ElevenLabs Music en el plan Plus: **[VERIFICAR antes de publicar]**.
+
+## Manuscrito v6 (3 de diciembre de 2026): la carta de Panamá y la cuenta (notas de Gerson al A6)
+
+Texto en `guion-v6.md`; cotejo frase por frase, en dos pasadas, en `revision_manuscrito_v6.md`.
+
+### ESC 6 · la cola después de «y perdió»
+
+| Dato | Dónde | Cita | Página | Fuente |
+|---|---|---|---|---|
+| Madrid acepta relevar a Ulloa; orden de pasar a Cuba (julio de 1764); a Amat, no interferir | voz y pantalla (`MADRID, JULIO DE 1764: ULLOA PASA A CUBA` · `AL VIRREY: NO INTERFERIR CON SU PARTIDA`) | «Las repetidas peticiones de Ulloa para ser relevado de sus deberes en Huancavelica fueron finalmente atendidas en Madrid. En julio de 1764, Ulloa recibió la orden de viajar a Cuba… Al virrey Amat se le ordenó no interferir con la partida de Ulloa» | 90 | [Q] |
+| La carta de Panamá, dirigida a Amat; los delitos que había permitido que quedaran sin castigo; Beranger | voz y pantalla | «Desde Panamá, Ulloa le escribió una última y cáustica carta a Amat enumerando los delitos que había permitido quedaran sin castigo, entre los cuales mencionaba su reemplazo por Carlos Beranger, un dependiente del propio Amat en la gobernación de Huancavelica» | 90 | [Q] |
+| Fecha y destino de la carta; la copia que Amat manda al Consejo | voz y pantalla (`PANAMÁ · 5 DE DICIEMBRE DE 1764`; `AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765`) | «Copia de Ulloa a Amat, Panamá, 5 de diciembre de 1764, incluido en Amat a Consejo, Lima, 3 de marzo de 1765, subrayando «la mala conducta de Ulloa y la necesidad que hay de que un hecho igual no quede sin castigo», en Gobierno, Lima, leg. 775, AGI» | 90, n. 74 | [Q] |
+| «Madrid» como destino de la copia | voz | El Consejo de la n. 74 se lee como el Consejo de Indias, que sesionaba en la corte. **[VERIFICAR]** de memoria; la nota dice solo «Consejo» y cita el AGI | — | [INF] |
+| Alasta, partidario y fiador; preso en venganza; señales de locura | voz y pantalla | «En venganza, Amat apresó a Juan de Alasta, partidario y fiador de Ulloa, ligado a la acaudalada familia Mendiolaza. Languideciendo en prisión, Alasta mostró señales de locura» | 90 | [Q] |
+| Año de la prisión de Alasta | — | No lo da el libro; sigue abierto (Brown, 2004, p. 204, n. 75). La voz no afirma orden entre la prisión y la copia | 90, n. 75 | [VERIFICAR] |
+
+### ESC 9 · la cuenta, sobre una sola década
+
+| Dato | Dónde | Cita o cálculo | Página | Fuente |
+|---|---|---|---|---|
+| Los cuatro costos y «provisional», «conservador» | voz y pantalla | «es posible cuantificar y estimar provisionalmente, de modo conservador, cuatro costos principales de la corrupción»; «costo desviado (directo e indirecto)» | 122 | [Q] |
+| 1750-1759: costo 2,0; gasto 3,4; PBI 48; 59 %; 4 % (promedios anuales por década, millones de pesos) | voz y pantalla | Cuadro 1.2 | 125 | [Q] |
+| 1760-1769: 55 % del gasto | pantalla y cierre («más de la mitad») | Cuadro 1.2 | 125 | [Q] |
+| Las siete décadas 1750-1819: 59, 55, 43, 38, 28, 33 y 41 % del gasto; 4, 4, 3, 5, 2, 3 y 4 % del PBI | pantalla (barras) | Cuadro 1.2 | 125 | [Q] |
+| El gasto son «gastos fiscales totales» | voz («lo que gastaba en un año el gobierno del virreinato») | «cifras confiables de los gastos fiscales totales» (n. 154: Klein, TePaske) | 123 | [Q] |
+| El PBI se estima desde la plata (la plata, el 10 % del PBI) | voz y pantalla (`SUPUESTO DE QUIROZ: LA PLATA ERA EL 10 % DEL PBI`) | «estimados del producto bruto interno (PBI) (en base al valor de la producción de plata)»; nota a: «Asumiendo que la producción de plata… ascendía al 10 por ciento del PBI» | 123; 125, nota a | [Q] |
+| «Casi seis de cada diez», «cuatro de cada cien», «unos tres millones y medio», «catorce veces» | voz y pantalla | 2,0 ÷ 3,4 = 0,59; 2,0 ÷ 48 = 0,042; 3,4 ≈ 3,5; 48 ÷ 3,4 = 14,1 | 125 | [CÁLCULO] |
+| Diez mil trabajadores | voz | 2 000 000 ÷ 200 pesos al año («unos 200 pesos anuales») | 85 | [CÁLCULO] |
+| Áreas de los cuadrados | pantalla | Lado ∝ √valor: PBI 700 px; gasto 186; desviado 143; plata 221 (`animatic_escenas.py`) | 125 | [CÁLCULO] |
+
+### Voz de la v6
+
+Tomas, candidatas y cotejo: `tomas_v6.md`.
+
+## Recursos de la v8 (3 de diciembre de 2026)
+
+Registro completo: `recursos_v8.md`. Todo generado con `gpt_image_2_6` vía Higgsfield (plan Plus), material propio del canal; 6 créditos.
+
+| Archivo | Escena | Job | Cómo | Cotejo |
+|---|---|---|---|---|
+| `H8/{orden-real-sello, carta-lacrada, carta-lista-abierta, copia-con-nota}.png` | ESC 6 | `f3385965-a132-4b48-a5df-3056186ea57a` | Texto a imagen con nuestra hoja de recortes como estilo | Sin texto legible; sin cotejo de detalle |
+| `H8/medallon-silueta-{beranger, alasta-preso, alasta-libre}.png` | ESC 6 | `0c797a2b-235d-4ab8-b19c-025fe8a72f56` | Texto a imagen con nuestra hoja de medallones | Siluetas sin rostro; sin retrato de época |
+| `H8/{arca-caja-real, pila-pesos-plata, saco-maiz-papas, fardo-tela-obraje, botija-vino, alforjas-arriero}.png` | ESC 9 | `8c1c151c-3c96-40e3-b57f-153aef27ea3f` | Ídem | Objetos genéricos; sin cotejo de detalle |
