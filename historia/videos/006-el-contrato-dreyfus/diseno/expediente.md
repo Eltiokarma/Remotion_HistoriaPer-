@@ -44,12 +44,12 @@ Convenciones (las del expediente del Ep. 3):
 | 1865 | Castilla deportado; Prado depone a Pezet; Pezet nombra a Juan Crisóstomo Torrico ministro en París | pp. 199–200. |
 | 1865 / 1866 | Préstamos con Thomson, Bonar & Co. (1865) y Lachambre (1866) | p. 201. |
 | 1866 | Levantamiento en **Huancané, Puno**, contra la reintroducción de la contribución indígena | «el levantamiento que estalló en Huancané, Puno, en 1866 contra la reintroducción de la contribución indígena» (p. 200). |
-| 3 abr. 1866 | Denuncia contra García Urrutia (ministro de Hacienda de Pezet): 200 000 pesos | p. 201 y n. 22. |
+| 3 abr. 1866 | Carta de Toledo (Contabilidad Nacional) a Pardo sobre García Urrutia (ministro de Hacienda de Pezet): 200 000 pesos; Pardo denuncia (sin fecha en Q) | p. 201 y n. 22. |
 | 2 may. 1866 | Bombardeo español del Callao | p. 202. |
 | Oct. 1867 | Compra de los monitores Oneoto y Catawba (Manco Cápac y Atahualpa) «por más del doble de su valor original» | n. 25 (pp. 201–202). La venta fue «fraudulenta» según el Congreso de EE. UU. (19 jun. 1868). |
 | 1867 | Constitución liberal de 1867 | p. 202. |
 | 1868 | Diez Canseco restablece la Constitución de 1860; contrato del ferrocarril Arequipa–Mollendo con Meiggs | p. 203. |
-| Abr. 1868 | Primer contrato de Meiggs (inicio de la serie de siete líneas) | «Entre abril de 1868 y diciembre de 1871, se le concedieron o asumió contratos para la construcción de siete líneas» (p. 218). Q→Witt, abril de 1868 (n. 31, p. 204). |
+| Abr. 1868 | Primer contrato de Meiggs (inicio de la serie de siete líneas) | «Entre abril de 1868 y diciembre de 1871, se le concedieron o asumió contratos para la construcción de siete líneas» (p. 218). |
 | 18 may. 1868 | Witt: rumor de casi un millón de soles en sobornos de Meiggs | n. 31 (p. 204). |
 | Ago. 1868 | Balta asume la presidencia | «El coronel Balta fue elegido presidente y asumió el mando en agosto de 1868» (p. 204). |
 | Dic. 1868 | Investigación parlamentaria a Diez Canseco; no prospera | p. 204. |
@@ -61,7 +61,7 @@ Convenciones (las del expediente del Ep. 3):
 | Mayo 1869 | Dreyfus ya adelanta dinero | «Dreyfus le venía adelantando dinero al gobierno peruano desde mayo de 1869, meses antes de la presentación formal de las otras tres propuestas» (p. 207). |
 | 26 may. 1869 | Propuesta de Scheel (Dreyfus): 2 millones de toneladas a 36,5 soles | n. 38 (pp. 206–207). |
 | 5 jul. 1869 | Contrato firmado en París, con un acuerdo secreto | p. 207. |
-| 20 jul., 10 ago., 17 ago. 1869 | Las otras tres propuestas (Casós; Compañía de Guano de Gran Bretaña; Candamo y Chávez) | n. 38 (pp. 206–207). **INFERENCIA:** dos de las tres llegan después de la firma en París. |
+| 20 jul., 10 ago., 17 ago. 1869 | Las otras tres propuestas (Casós; Compañía de Guano de Gran Bretaña; Candamo y Chávez) | n. 38 (pp. 206–207). **INFERENCIA:** las tres llegan después de la firma en París (5 de julio); la última, el mismo día de la ratificación en Lima (17 de agosto). |
 | Ago. 1869 | La Cámara da el muelle y dársena del Callao a Templeman, Bergman & Co. | p. 219. |
 | 17 ago. 1869 | Ratificación en Lima | p. 208. |
 | Oct.–nov. 1869 | La Corte Suprema declara que el contrato debe rescindirse; comisión parlamentaria, 8 contra 6 | p. 210. |
@@ -85,9 +85,9 @@ Convenciones (las del expediente del Ep. 3):
 | 1874 | Los Bergman y Dreyfus venden el muelle y dársena a la Société Générale | p. 219. |
 | 22 ago. 1874 | Atentado contra Pardo en la plaza mayor | p. 222. |
 | 1874–1875 | Bogardus compra el vapor Talismán (~60 000 soles); expedición de Piérola en 1875 | p. 223. |
-| 1877 | Muere Meiggs | p. 218. |
 | Mar. 1876 | Prado firma con Raphael & Sons: Peruvian Guano Company; guerra de Dreyfus; cese de pagos de facto | p. 224. |
 | 1876–1879 | Presidencia de Mariano Ignacio Prado; asesinan a Pardo, presidente del Senado | p. 226. **Q no da la fecha.** [VERIFICAR fuera de Q] |
+| 1877 | Muere Meiggs | p. 218. |
 | 1877 | Insurrección del Huáscar | p. 226. |
 | Ene. 1879 | La Peruvian Guano Co. deja de pagar la deuda externa: «el segundo cese de pagos de facto en tres años» | p. 226. |
 
@@ -118,7 +118,7 @@ Bando, según `DIRECCION_EXPEDIENTE.md` (almagre = investigado; añil = denuncia
 | Mariano Ignacio Prado | Dictadura 1865–1867; presidente 1876–1879; firmó la Peruvian Guano Co. en 1876 | 199, 202, 224, 226 | sin color |
 | Pedro Diez Canseco | Cuñado de Castilla; 1868: contratos que «se dice le enriquecieron» (Q→Hovey, p. 203); Arequipa–Mollendo; «indicios» de letras por 100 000 pesos de Meiggs | 203–204 | almagre |
 | José Balta | Asume en ago. 1868; «estallidos de cólera y autoritarismo», «gastos militares descontrolados» (p. 204); asesinado en el golpe de 1872 | 204, 220 | almagre |
-| Manuel Pardo | Ministro de Hacienda de Prado (1865–1866): reformas y denuncias; presidente 1872–1876; asesinado durante el gobierno de Prado | 200–202, 220–226 | añil |
+| Manuel Pardo | Ministro de Hacienda de la dictadura de Prado (1866 consta en Q: Huancané y n. 22; [VERIFICAR] los años exactos): reformas y denuncias; presidente 1872–1876; asesinado durante el gobierno de Prado | 200–202, 220–226 | añil |
 
 ### Ministros y funcionarios
 
@@ -145,7 +145,7 @@ Bando, según `DIRECCION_EXPEDIENTE.md` (almagre = investigado; añil = denuncia
 | Quién | Qué | Página |
 |---|---|---|
 | Auguste Dreyfus / Dreyfus Frères et Cie. | Casa parisina. Contrato del guano de 1869; préstamos de 1870 y 1871; Banco Nacional (emisión clandestina, p. 225). Su abogado, Jules Grévy, presidente de la Asamblea Nacional de Francia (p. 224) | 206–211, 219, 223–225 |
-| Henry Meiggs | Contratista estadounidense; Valparaíso–Santiago en Chile; siete líneas en el Perú; «el hombre más generoso del Perú»; muere en 1877 | 203, 215–218 |
+| Henry Meiggs | Contratista estadounidense; Valparaíso–Santiago en Chile; siete líneas en el Perú; el «hombre más generoso del Perú»; muere en 1877 | 203, 215–218 |
 | Charles y Frederick Bergman | Templeman, Bergman & Co., cuñados de Dreyfus; muelle y dársena del Callao | 219 |
 | Société Générale y Leiden Premsel | Socias de Dreyfus | 207–208 |
 | Henry Schroder & Co. | Agente financiero elegido por Dreyfus en el acuerdo secreto | 207 |
@@ -254,9 +254,9 @@ Recálculo: 20 + 10 + 19 + 4 + 30 = 83 ✓; 25 + 20 + 25 + 3 + 35 = 108 ✓.
 
 Recálculo: 8,3 / 26 = 31,9 % ✓; 8,3 / 240 = 3,46 % ✓; 10,8 / 53 = 20,4 % ✓; 10,8 / 236 = 4,58 % ✓.
 
-**La paradoja que enseña el tramo** (Q-propio, p. 547): «Aunque los costos estimados reales más altos de la corrupción correspondieron a las décadas de 1860 y 1870, el mayor gasto gubernamental y la producción en estas décadas contribuyeron a que se dieran unos niveles relativamente más bajos de corrupción». Y en el capítulo (p. 238): 108 millones para la década de 1870, «el promedio anual más alto de todo el periodo republicano de 1820-1899», y «un asombroso estimado de 4,6 por ciento del PBI», el más alto del siglo XIX «exceptuando la década muy particular de 1820».
+**La paradoja que enseña el tramo** (Q-propio, p. 547): «Aunque los costos estimados reales más altos de la corrupción correspondieron a las décadas de 1860 y 1870, el mayor gasto gubernamental y la producción en estas décadas contribuyeron a que se dieran unos niveles relativamente más bajos de corrupción». Y en el capítulo (p. 238): 108 millones para la década de 1870, «el promedio anual más alto de todo el periodo republicano de 1820-1899», y «un asombroso estimado de 4,6 por ciento del PBI», el más alto del siglo XIX «exceptuando la década muy particular de 1820». **Pero su propio cuadro A.4 da 5,0 % a los años 1880** (§9.13).
 
-- **Cómo se dice en la voz** (`mapa-serie.md`, «Cómo entra la cuenta»): una cifra de la década, traducida. Propuesta: «de cada cien soles que gastaba el Estado, unos veinte» (base: gasto) y, aparte y dicho cuál es cuál, el monto de la década (108 millones, el mayor del siglo). **Nunca** el 20 % y el 4,6 % juntos sin decir que uno es del gasto y otro de todo lo que producía el país.
+- **Cómo se dice en la voz** (`mapa-serie.md`, «Cómo entra la cuenta»): una cifra de la década, traducida. Propuesta: «por cada cien soles que gastaba el Estado, la corrupción costaba unos veinte» (base: gasto; es un cociente, §9.15) y, aparte y dicho cuál es cuál, el monto de la década (108 millones, el mayor del siglo). **Nunca** el 20 % y el 4,6 % juntos sin decir que uno es del gasto y otro de todo lo que producía el país.
 - **Cautelas que van siempre:** «estimado», y que el total incluye la inversión que no llegó (35 de los 108 millones son inversión perdida, la columna más grande).
 - **INFERENCIA útil para la voz:** de los 108 millones, 25 son sobornos en contratos públicos: casi uno de cada cuatro soles de la cuenta.
 - **INFERENCIA de escala:** el gasto anual del Estado pasó de 8 millones (1850s) a 53 (1870s): casi siete veces.
@@ -282,7 +282,7 @@ Q, p. 238: «Específicamente, el gobierno de Balta-Piérola (1869-1872) y la di
 - **Piérola:** en 1872 se defendió «ante una legislatura incapaz de probar convincentemente su corrupción administrativa» (p. 223). Después conspiró y llegó al poder en 1879 (tramo V).
 - **Dreyfus:** litigó en Londres y París; Pardo solo pudo sentar en 1874 las bases para liquidar el contrato (p. 223). Respaldo de Grévy (p. 224). Q no habla de sanción.
 - **Meiggs:** murió en 1877; García Calderón asesoró a sus herederos «en materia de procedimientos de bancarrota y arreglo de cuentas con el Estado» (p. 218). Q no habla de sanción.
-- **Thomson, Bonar & Co.:** el único arreglo con cobro, en 1878, por cobros irregulares de los años sesenta: «La suma acordada fue relativamente pequeña» (p. 197).
+- **Thomson, Bonar & Co.:** un arreglo con cobro, en 1878, por cobros irregulares de los años sesenta: «La suma acordada fue relativamente pequeña» (p. 197).
 - **Sello propuesto:** IMPUNE para Diez Canseco, Piérola, Dreyfus y Meiggs, según lo que dice Q. Para Balta, no: lo asesinan en 1872 (no es sanción). [Decisión de dirección]
 
 ---
@@ -290,7 +290,7 @@ Q, p. 238: «Específicamente, el gobierno de Balta-Piérola (1869-1872) y la di
 ## 7. Los que denunciaron o intentaron reformar
 
 - **García Calderón:** contra más deuda externa; renuncia (pp. 204–205). Q no lo pinta como héroe limpio: «ni siquiera él estaba libre de embarazosos conflictos de interés» (p. 214) y fue abogado de Meiggs (p. 215). Es el personaje de dos caras del tramo (marco partido, como La Fuente en el Ep. 2).
-- **Pardo:** denuncia a García Urrutia (p. 201); como presidente, reduce el ejército y la burocracia de aduanas (p. 222); recibe la cuenta: el guano entero comprometido a la deuda (p. 220). Q lo defiende: «llevaba a cabo sus asuntos oficiales, entonces y después, con una transparencia y honestidad inusuales, no obstante los defectos de algunos de sus asociados comerciales» (p. 202). Pero fue socio de la Compañía Nacional (p. 196) y negoció préstamos de guerra caros (p. 201). Su error, según Q: el salitre y los bancos (pp. 224–225).
+- **Pardo:** denuncia a García Urrutia (p. 201); como presidente, reduce el ejército y la burocracia de aduanas (p. 222); recibe la cuenta: el guano entero comprometido a la deuda (p. 220). Q lo defiende: «llevaba a cabo sus asuntos oficiales, entonces y después, con una transparencia y honestidad inusuales, no obstante los defectos de algunos de sus asociados comerciales» (p. 202). Pero fue socio de la Compañía Nacional (p. 196), y sus críticos le reprocharon los empréstitos caros de 1865 y 1866 (p. 201), que Q no ve como razón para acusarlo (p. 202). Su error, según Q: el salitre y los bancos (pp. 224–225).
 - **Bogardus:** denunció a los nacionales, y también tenía acciones de Dreyfus y fue el operador de Piérola (pp. 197, 208, 223). Denunciante con intereses.
 - **Argumaniz:** se negó a pagar a la señora limeña (p. 216). Q→Argumaniz, memoria inédita.
 - **Witt:** testigo con intereses: era consignatario, compró acciones del contrato Dreyfus con su hijo en 1870 (n. 51) y se retiró del Chimbote–Huaraz «al sospechar de falta de rectitud» (n. 60).
@@ -304,9 +304,9 @@ Q, p. 238: «Específicamente, el gobierno de Balta-Piérola (1869-1872) y la di
 3. **Los cuadernos verdes o rojos** de Meiggs, donde llevaba el registro de los sobornos (p. 217, «legendarios»; n. 59).
 4. **El secreto de Meiggs:** que las autoridades «se vendieran y fijaran su propio precio» (p. 216).
 5. **Los porteros:** Meiggs ganó «derramando el oro hasta a los porteros del Ministerio […] conociendo perfectamente la índole del país» (Q→Argumaniz, p. 216).
-6. **La señora limeña** que le pidió el pago a Argumaniz y le dijo «con pesar que esa era una costumbre muy arraigada y que nada se podía lograr sin recurrir a ello» (p. 216; paráfrasis de Q, sin comillas).
+6. **La señora limeña** que le pidió el pago a Argumaniz y le dijo «con pesar que esa era una costumbre muy arraigada y que nada se podía lograr sin recurrir a ello» (p. 216; texto de Q en estilo indirecto: en la voz, sin comillas y como lo que contó Argumaniz).
 7. **La inauguración en barcos de guerra:** mil invitados, tres barcos de guerra y un vapor, comida, fuegos artificiales y «un equipo de artistas ecuestres» (p. 217).
-8. **«el hombre más generoso del Perú»** (p. 217).
+8. **el «hombre más generoso del Perú»** (p. 217).
 9. **El voto:** 63 contra 33 (p. 210).
 10. **«fundamentalmente porque ellos no habían presentado sobornos lo suficientemente grandes»** (Q→Witt→Velarde, n. 48).
 11. **«No pagarle a nadie»** (Q→Witt, 1 ene. 1871, n. 50). Cita completa: «Se conseguirán préstamos hasta que ningún capitalista europeo esté dispuesto a invertir sus fondos en bonos peruanos, ¿y entonces qué se habrá de hacer? No pagarle a nadie».
@@ -324,7 +324,7 @@ Q, p. 238: «Específicamente, el gobierno de Balta-Piérola (1869-1872) y la di
 
 ## 9. Contradicciones, huecos y cautelas del autor
 
-1. **El adelanto mensual.** Q, p. 208: «adelantarle al gobierno 700.000 soles cada mes por un total de 2,4 millones de soles». Siete meses de 700 000 ya pasan de 2,4 millones. Puede faltar una palabra en el libro (otro rubro, otro plazo) o ser una errata. [VERIFICAR contra la fuente de Q: Dreyfus Frères, *Texto del contrato*, 1869, pp. 5, 12 y 16–17, n. 41]. **En la voz no va ninguna de las dos cifras** hasta resolverlo.
+1. **El adelanto mensual.** Q, p. 208: «adelantarle al gobierno 700.000 soles cada mes por un total de 2,4 millones de soles». Cuatro meses de 700 000 (2,8 millones) ya pasan de 2,4 millones. Puede faltar una palabra en el libro (otro rubro, otro plazo) o ser una errata. [VERIFICAR contra la fuente de Q: Dreyfus Frères, *Texto del contrato*, 1869, pp. 5, 12 y 16–17, n. 41]. **En la voz no va ninguna de las dos cifras** hasta resolverlo.
 2. **Balta-Piérola, 1868 o 1869.** A.7 (p. 551): «Diez Canseco, Balta/Piérola (1868-1872)». Texto (p. 238): «Balta-Piérola (1869-1872)». No se contradicen del todo (A.7 incluye a Diez Canseco), pero en pantalla se usa la fila del cuadro con su nombre completo.
 3. **Q y Basadre discrepan sobre Piérola.** Basadre «argumentaba que el contrato Dreyfus fue un logro de Piérola que consiguió liberar las finanzas nacionales de las garras de la oligarquía financiera local» (n. 49). Gootenberg «minimiza el papel de la corrupción» (n. 49). Q discrepa (p. 211). **Esta discusión va en la voz, en una frase:** es honesto y le da al espectador la otra lectura.
 4. **«al parecer».** «Estas medidas financieras irresponsables se diseñaron, **al parecer**, para generar oportunidades a ganancias corruptas» (p. 215). Se conserva la cautela.
@@ -336,3 +336,10 @@ Q, p. 238: «Específicamente, el gobierno de Balta-Piérola (1869-1872) y la di
 10. **Witt no es neutral.** Era consignatario y accionista; Q lo usa con sus intereses a la vista (pp. 194–195; n. 51; n. 60). Cuando la voz dice «un comerciante alemán anotó», conviene decir una vez quién era.
 11. **Pardo, defendido por Q.** La p. 202 es un juicio del autor («La contratación de préstamos a alto interés en tiempo de guerra no constituye una razón verosímil para acusar a Pardo»). Si el guion lo dice, se atribuye a Quiroz.
 12. **El A.3 llama «1860-1869*» a la década con asterisco** (p. 546): el asterisco remite a la nota de moneda (peso y sol). No es una advertencia sobre el dato.
+13. **Q contra su cuadro.** La p. 238 dice que el 4,6 % del PBI de los años setenta es el más alto del siglo salvo los años 1820; el A.4 (p. 548) da 5,0 % a los años 1880 (recálculo: 2,9 / 58 = 5,0 %). En pantalla va solo `4,6 % (CUADRO A.4)`, sin el «más alto» (cotejo v1, B1).
+14. **El diccionario de 1879.** La definición de corrupción de García Calderón que cita Q (p. 193, n. 5) es de la 2.ª edición, París, 1879; la primera (1860–1862) solo se remite con «Véase, también». En pantalla, el diccionario va sin años o con `2.ª ED., 1879`.
+15. **El 20 % es un cociente, no una parte del gasto.** El A.4 divide el costo anual de la corrupción (que incluye inversión perdida y contrabando) entre el gasto. Se dice «por cada cien soles que gastaba el Estado, la corrupción costaba unos veinte», nunca «de cada cien se perdían veinte».
+
+---
+
+**Cotejo aplicado (3 de diciembre de 2026):** correcciones n.º 9, 10, 16 y 23 a 30 de `../revision_cotejo_v1_2026-12-03.md`, y las notas 13 a 15 de §9.
