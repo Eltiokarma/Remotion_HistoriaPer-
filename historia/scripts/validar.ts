@@ -17,7 +17,7 @@ import {
 } from '../src/direction/ritmo';
 import { CATALOGO } from '../src/escenas/esquemas';
 import { COLA_S } from '../src/direction/voz';
-import type { ReglaDeOficio } from '../src/esquema';
+import { musicasDe, type ReglaDeOficio } from '../src/esquema';
 import { validarVideo } from '../src/validacion';
 import { medir, mmss, PUBLIC, RAIZ, VIDEOS } from './comun';
 
@@ -111,7 +111,7 @@ function revisar(carpeta: string): { errores: number; avisos: number } {
     const usados = new Set(Object.keys(entrada?.beats ?? {}));
     const audio = e.audio;
     const deAudio = [
-      audio?.musica?.desde_beat, audio?.musica?.hasta_beat,
+      ...musicasDe(audio).flatMap((mu) => [mu.desde_beat, mu.hasta_beat]),
       ...(audio?.ambientes ?? []).flatMap((a) => [a.desde_beat, a.hasta_beat]),
       audio?.silencio?.desde_beat, audio?.silencio?.hasta_beat,
     ].filter((b): b is string => !!b);
@@ -156,8 +156,8 @@ function revisar(carpeta: string): { errores: number; avisos: number } {
       if (r.forma !== 'tiza' && dura < texto.length / 17) avisos.push(`${e.id}: el rótulo «${texto.slice(0, 40)}» dura ${dura.toFixed(1)} s y pide ${(texto.length / 17).toFixed(1)} s para leerse (17 c/s)`);
     }
 
-    if (audio?.musica && !existsSync(path.join(PUBLIC, 'videos', video.id, 'musica', audio.musica.archivo))) {
-      errores.push(`${e.id}: no existe la música public/videos/${video.id}/musica/${audio.musica.archivo}`);
+    for (const mu of musicasDe(audio)) {
+      if (!existsSync(path.join(PUBLIC, 'videos', video.id, 'musica', mu.archivo))) errores.push(`${e.id}: no existe la música public/videos/${video.id}/musica/${mu.archivo}`);
     }
     for (const a of audio?.ambientes ?? []) {
       if (!existsSync(path.join(PUBLIC, 'compartido', 'audio', 'ambiente', `${a.nombre}.mp3`))) {

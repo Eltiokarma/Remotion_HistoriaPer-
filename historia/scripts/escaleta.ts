@@ -14,7 +14,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { ENSENAR } from '../src/direction/ritmo';
 import { CATALOGO } from '../src/escenas/esquemas';
-import type { Escena } from '../src/esquema';
+import { musicasDe, type Escena } from '../src/esquema';
 import { validarVideo } from '../src/validacion';
 import { medir, PUBLIC, VIDEOS } from './comun';
 
@@ -117,8 +117,11 @@ for (const e of v.escenas as Escena[]) {
   }
   const a = e.audio ?? {};
   const enBeat = (b?: string) => (b && e.beats[b] !== undefined ? inicio + e.beats[b] * m.k : undefined);
-  if (a.musica) filas.push({ t: enBeat(a.musica.desde_beat) ?? inicio, sonido: `música ${a.musica.archivo} (nivel ${a.musica.nivel})` });
-  if (a.musica?.hasta_beat) filas.push({ t: enBeat(a.musica.hasta_beat)!, sonido: 'se va la música' });
+  for (const mu of musicasDe(a)) {
+    const desde = mu.desde_s !== undefined ? inicio + Math.max(0, mu.desde_s) : enBeat(mu.desde_beat) ?? inicio;
+    filas.push({ t: desde, sonido: `música ${mu.archivo} (nivel ${mu.nivel}${mu.mezcla === 'pista' ? ', mezcla en la pista' : ''})` });
+    if (mu.hasta_beat) filas.push({ t: enBeat(mu.hasta_beat)!, sonido: 'se va la música' });
+  }
   for (const am of a.ambientes ?? []) {
     filas.push({ t: enBeat(am.desde_beat) ?? inicio, sonido: `ambiente ${am.nombre} (${am.nivel})` });
     if (am.hasta_beat) filas.push({ t: enBeat(am.hasta_beat)!, sonido: `se va el ambiente ${am.nombre}` });

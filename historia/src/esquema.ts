@@ -23,12 +23,34 @@ export const esquemaPaleta = z.object({
 const nivel = z.number().min(0).max(1.5);
 const ventanaBeats = { desde_beat: z.string().optional(), hasta_beat: z.string().optional() };
 
+/**
+ * Una pieza de música de la escena: un archivo de public/videos/<id>/musica/. Suena desde el inicio de la
+ * escena; si trae `desde_beat`, el archivo empieza a sonar en ese beat (la música entra ahí).
+ */
+export const esquemaMusica = z.object({
+  archivo: z.string(),
+  nivel,
+  ...ventanaBeats,
+  /**
+   * Segundo de la escena en que empieza el archivo (negativo: antes del corte, dentro del corte J). Si no
+   * viene, el archivo empieza con el audio de la escena (o en `desde_beat`).
+   */
+  desde_s: z.number().min(-2).optional(),
+  /**
+   * Quién hace la mezcla de esta pieza. `motor` (por defecto): el motor la baja bajo la voz (`duck_db`) y la
+   * funde en los bordes de la escena. `pista`: el archivo ya trae sus entradas, salidas, fundidos y el ducking
+   * por frase (lo calcula el constructor con la voz real, `scripts/musica_spotting.py`); el motor solo la pone
+   * en su lugar y respeta el `silencio`. Ep. 1, música v2 (3 de diciembre de 2026).
+   */
+  mezcla: z.enum(['motor', 'pista']).optional(),
+});
+
 export const esquemaAudio = z.object({
   /**
-   * Música de la escena: un archivo de public/videos/<id>/musica/. Suena desde el inicio de la
-   * escena; si trae `desde_beat`, el archivo empieza a sonar en ese beat (la música entra ahí).
+   * Música de la escena: una pieza o varias (por ejemplo, dos tramos separados por una ausencia, para que
+   * ningún MP3 pase de 2 MB, CLAUDE.md §1.1·5).
    */
-  musica: z.object({ archivo: z.string(), nivel, ...ventanaBeats }).nullable().optional(),
+  musica: z.union([esquemaMusica, z.array(esquemaMusica)]).nullable().optional(),
   /**
    * Ambientes de la biblioteca compartida (public/compartido/audio/ambiente/<nombre>.mp3). Todos
    * están normalizados a −30 LUFS: con nivel 1 quedan 14 dB por debajo de la voz.
@@ -142,6 +164,14 @@ export const esquemaVideo = z.object({
 
 export type Paleta = z.infer<typeof esquemaPaleta>;
 export type AudioEscena = z.infer<typeof esquemaAudio>;
+export type MusicaEscena = z.infer<typeof esquemaMusica>;
+
+/** Las piezas de música de una escena, siempre como lista (el JSON puede traer una sola o varias). */
+export const musicasDe = (audio: AudioEscena | undefined): MusicaEscena[] => {
+  const m = audio?.musica;
+  if (!m) return [];
+  return Array.isArray(m) ? m : [m];
+};
 export type Escena = z.infer<typeof esquemaEscena>;
 export type VideoData = z.infer<typeof esquemaVideo>;
 

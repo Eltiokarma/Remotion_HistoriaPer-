@@ -1,7 +1,7 @@
 import { useAudioData } from '@remotion/media-utils';
 import { useMemo } from 'react';
 import { Audio, Sequence, staticFile } from 'remotion';
-import type { AudioEscena, EscenaResuelta } from '../../esquema';
+import { musicasDe, type AudioEscena, type EscenaResuelta, type MusicaEscena } from '../../esquema';
 import { ambiente, delVideo } from '../../estilo/recursos';
 import { tramosVoz } from '../../direction/voz';
 
@@ -98,17 +98,28 @@ const Mezcla: React.FC<Props & { actividad: number[] | null }> = ({ escena, vide
     return Math.max(0, p.nivel * bordes * tramo * silencio * (1 - (1 - cuanto) * habla));
   };
 
-  // si la música "entra" en un beat, el archivo empieza a sonar ahí (no hace falta rellenarlo con silencio)
-  const musica = cfg.musica;
-  const inicioMusica = musica?.desde_beat && b[musica.desde_beat] !== undefined ? Math.max(0, Math.round(j + b[musica.desde_beat] * fps - RAMPA_S * fps)) : 0;
+  /** Mezcla «pista»: el archivo ya trae fundidos y ducking por frase; aquí solo se respeta el silencio declarado. */
+  const volumenPista = (p: MusicaEscena) => (f: number): number => {
+    const t = (f - j) / fps;
+    const silencio = sil ? 1 - ventana(t, b[sil.desde_beat], b[sil.hasta_beat], 0.35) : 1;
+    return Math.max(0, p.nivel * silencio);
+  };
 
   return (
     <>
-      {musica ? (
-        <Sequence from={inicioMusica} layout="none" name={`música ${musica.archivo}`}>
-          <Audio src={delVideo(videoId, `musica/${musica.archivo}`)} volume={(f) => volumen(musica, true)(f + inicioMusica)} />
-        </Sequence>
-      ) : null}
+      {musicasDe(cfg).map((musica, k) => {
+        // dónde empieza el archivo: `desde_s` (segundo de la escena), o el beat en que la música "entra" (no hace falta
+        // rellenarlo con silencio), o el comienzo del audio de la escena
+        const inicio = musica.desde_s !== undefined
+          ? Math.max(0, Math.round(j + musica.desde_s * fps))
+          : musica.desde_beat && b[musica.desde_beat] !== undefined ? Math.max(0, Math.round(j + b[musica.desde_beat] * fps - RAMPA_S * fps)) : 0;
+        const pista = musica.mezcla === 'pista';
+        return (
+          <Sequence key={k} from={inicio} layout="none" name={`música ${musica.archivo}`}>
+            <Audio src={delVideo(videoId, `musica/${musica.archivo}`)} volume={(f) => (pista ? volumenPista(musica)(f + inicio) : volumen(musica, true)(f + inicio))} />
+          </Sequence>
+        );
+      })}
       {(cfg.ambientes ?? []).map((a) => (
         <Audio key={a.nombre} src={ambiente(a.nombre)} loop volume={volumen(a, true, duckAmbiente)} name={`ambiente ${a.nombre}`} />
       ))}
