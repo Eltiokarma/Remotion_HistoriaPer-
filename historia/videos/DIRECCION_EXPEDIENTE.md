@@ -541,3 +541,12 @@ los episodios:
 11. **No repetir la misma entrada** a un lugar (alejarse y volver a entrar a la misma foto).
 12. **Las cifras grandes se ven grandes**: cien millones en plata son muchas barras, no una.
 13. **Cierre del episodio**: fondo negro, mascotas que salen caminando y el título del próximo episodio, grande.
+
+## 21. Notas de Gerson al Ep. 1 A5 (2026-12-03): orden en pantalla, empalmes y mascotas
+
+1. **El desorden sigue.** «En la mayoría de los frames» carteles, flechas, fotos, medallones y objetos se siguen
+   aplastando y estorbando; lo del A4 se corrigió solo en parte. Pide una **auditoría con las skills
+   `estructura-visual-motion` y `teoria-del-color`** y corregir de raíz (no cuadro por cuadro): una regla de
+   composición que el motor haga cumplir.
+2. **Empalmes**: hay pequeños errores al pegar escenas, saltos breves de cámara.
+3. **Mascotas**: su movimiento necesita más cuadros todavía. Se pueden gastar créditos de Higgsfield en lo que falte.
