@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-12-02**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-12-02**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **58** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **60** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -93,6 +93,7 @@ gantt
   Ep. 1 · La plata y el mercurio revisión A2 (ficha de Quiroz, ficha del giro, re-promesa con toma nueva de s01, cola de 12 s con el tema, [VERIFICAR] de 18 a 1) :done, e1cep1revisiona2, 2026-12-01, 1d
   Ep. 1 · La plata y el mercurio animatic A3, se abre el expediente (corcho en la Mesa, salidas y vueltas, 4 actas, 47 flechas, mascotas por §16 tomas nuevas de s00, s05 y s08 respiros dentro de una toma) :done, e1dep1animatica3, 2026-12-01, 1d
   Ep. 1 · La plata y el mercurio animatic A4 sobre la línea de tiempo (dirección v2 riel arriba y de cuadro, corcho sin fin, anclas de voz comprobadas, dos bandos, ventanas de collage, 10 mascotas tomas nuevas de s00, s02, s05, s06 y s10) :done, e1eep1animatica4, 2026-12-01, 2d
+  Ep. 1 · La plata y el mercurio animatic A5 con las 45 notas de Gerson al A4 (apertura en el mapa, fondos vivos, cifras hechas cantidad, mascotas con ciclo, recortes en vez de cajas, reyes con cara, cierre en negro) :done, e1fep1animatica5, 2026-12-02, 2d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -113,6 +114,7 @@ gantt
   Las mascotas dentro del video respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19) :done, lab19mascotas, 2026-12-01, 1d
   Piezas del expediente con lo que piden los manuscritos CONTINÚA, acta abierta y de dos pasos, flecha acusada, varios rótulos y ramas, hilo crudo, tallas de exageración, sorpresa en ocre y RECREACIÓN :done, lab18estadosnuevos, 2026-12-01, 1d
   Dirección v2 del expediente en el laboratorio línea de tiempo (riel en el mundo y de cuadro), corcho sin fin, anclas de voz, foco de flechas, dos bandos, cámara con profundidad, sombras con una sola luz, tres transiciones, arco de mascotas, utilería y expresión (muestra 20) :done, lab20lineadetiempo, 2026-12-01, 1d
+  Fondos vivos, cifras hechas cantidad y mascotas con ciclo en el laboratorio (muestra 21) 15 variantes de 5 s con el costo de render de cada una :done, lab21fondosvivos, 2026-12-02, 2d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -512,6 +514,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 1568 s en contenedor · tokens ¿?
   - Nota: 1033,15 s (17:13,2), 30 994 cuadros, medidos con ffprobe en el MP4 a escala 0,5 (A3: 914,3 s); −16,4 LUFS. render_s es el render completo, de pared (1,52 s por segundo de video); los cuadros de revisión no se cronometraron. 187 anclas de voz comprobadas; el constructor falla si algo entra antes (--probar-falla). Render técnico correcto y revisión visual del agente; sin ver por Gerson. Abierto: corte por coincidencia de forma, tres solapes de posición vistos en la hoja final y lo demás de la revisión, §6.
   - Evidencia: [005-la-plata-y-el-mercurio/revision_A4_2026-12-01.md](historia/videos/005-la-plata-y-el-mercurio/revision_A4_2026-12-01.md) · [005-la-plata-y-el-mercurio/narracion_tiempos.json](historia/videos/005-la-plata-y-el-mercurio/narracion_tiempos.json) · [005-la-plata-y-el-mercurio/voz_palabras.json](historia/videos/005-la-plata-y-el-mercurio/voz_palabras.json) · [005-la-plata-y-el-mercurio/subtitulos.es.srt](historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt) · [005-la-plata-y-el-mercurio/publicacion.md](historia/videos/005-la-plata-y-el-mercurio/publicacion.md)
+- [x] **Ep. 1 · La plata y el mercurio: animatic A5 con las 45 notas de Gerson al A4 (apertura en el mapa, fondos vivos, cifras hechas cantidad, mascotas con ciclo, recortes en vez de cajas, reyes con cara, cierre en negro)** `e1f-ep1-animatic-a5` — ✅ hecho
+  - Entregable: historia/videos/005-la-plata-y-el-mercurio/animatic_escenas.py + animatic_construir.py + escenas.json + revision_A5_2026-12-03.md; historia/scripts/riel_piezas.py y riel_comprueba.py; historia/src/escenas/Mesa/ (lugarX); historia/out/ep1-a5.mp4 y ep1-a5-vista.mp4 (fuera de git)
+  - Depende de: `e1e-ep1-animatic-a4`
+  - Prevista: — · Real: 2026-12-02 → 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R 2371 s en contenedor · tokens ¿?
+  - Nota: 1096,27 s (18:16,3), 32 888 cuadros, medidos con ffprobe en el MP4 a escala 0,5 (A4: 1033,15 s); −16,4 LUFS. render_s es la suma de los 14 tramos de 2500 cuadros (2,16 s por segundo de video); los cuadros de revisión, la unión y la vista ligera no se cronometraron. 40 notas de imagen, animación y posición marcadas en la columna Estado; la 36 (retrato de Escobedo) no se pudo como se pidió. Render técnico correcto y revisión visual del agente sobre hojas de cuadros; sin ver por Gerson. Abierto: revision_A5, §4 (fotos del corcho vacías, corregidor sin medallón, salto de tono s04→s05, licencia de Higgsfield por verificar).
+  - Evidencia: [005-la-plata-y-el-mercurio/revision_A5_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/revision_A5_2026-12-03.md) · [005-la-plata-y-el-mercurio/revision_gerson_A4_2026-12-02.md](historia/videos/005-la-plata-y-el-mercurio/revision_gerson_A4_2026-12-02.md) · [005-la-plata-y-el-mercurio/subtitulos.es.srt](historia/videos/005-la-plata-y-el-mercurio/subtitulos.es.srt) · [005-la-plata-y-el-mercurio/publicacion.md](historia/videos/005-la-plata-y-el-mercurio/publicacion.md) · [005-la-plata-y-el-mercurio/fuentes.md](historia/videos/005-la-plata-y-el-mercurio/fuentes.md)
 
 ### Episodio 0·3 · La deuda defraudada
 
@@ -702,6 +711,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 360.4 s en contenedor · tokens ¿?
   - Nota: DIRECCION_EXPEDIENTE §17 y §18 (paso 2a). render_s: último render completo a escala 0,5 (67,3 s; 1,08 s por segundo de video) más el de 1080p (177,4 s; 2,84 s por segundo); hubo tres renders completos de corrección antes, sin contar. Higgsfield: 11,25 créditos (669 → 657,75). Almagre #7B2D18 y añil #3E5C9E: 0,220 OKLab entre sí, 0,198 en el peor caso de deficiencia cromática simulada; en gris apenas se distinguen, por eso van forma y palabra. El constructor falla si una pieza entra antes de su ancla de voz (probado). Falta el visto bueno de Gerson, la prueba con otra persona y llevar las piezas a la Mesa de los episodios. Pasada B (mismo día): Gerson pidió el riel en la parte superior y más detalle; clip de 77,0 s, 115,7 s de render a escala 0,5 (1,50 s por segundo; sumado a render_s), 2 créditos más (657,75 → 655,75). La B no se midió a 1080p.
   - Evidencia: [20-linea-de-tiempo/INFORME.md](historia/laboratorio/muestras/20-linea-de-tiempo/INFORME.md) · [20-linea-de-tiempo/RECURSOS.md](historia/laboratorio/muestras/20-linea-de-tiempo/RECURSOS.md) · [20-linea-de-tiempo/bandos.json](historia/laboratorio/muestras/20-linea-de-tiempo/bandos.json) · [20-linea-de-tiempo/tiempos.json](historia/laboratorio/muestras/20-linea-de-tiempo/tiempos.json) · [20-linea-de-tiempo/previa-caliente.json](historia/laboratorio/resultados/20-linea-de-tiempo/previa-caliente.json) · [20-linea-de-tiempo/final-caliente.json](historia/laboratorio/resultados/20-linea-de-tiempo/final-caliente.json) · [20-linea-de-tiempo/revision.json](historia/laboratorio/resultados/20-linea-de-tiempo/revision.json) · [20b-linea-de-tiempo/previa-caliente.json](historia/laboratorio/resultados/20b-linea-de-tiempo/previa-caliente.json) · [20b-linea-de-tiempo/revision.json](historia/laboratorio/resultados/20b-linea-de-tiempo/revision.json)
+- [x] **Fondos vivos, cifras hechas cantidad y mascotas con ciclo en el laboratorio (muestra 21): 15 variantes de 5 s con el costo de render de cada una** `lab-21-fondos-vivos` — ✅ hecho
+  - Entregable: historia/laboratorio/muestras/21-fondos-vivos/ (Muestra.tsx, construir.py, plan.json, INFORME.md); funciones nuevas en historia/scripts/riel_piezas.py; historia/laboratorio/resultados/21-fondos-vivos/hoja.jpg
+  - Depende de: `lab-20-linea-de-tiempo`
+  - Prevista: — · Real: 2026-12-02 → 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Tiempos de pared por variante en el INFORME (7,7 a 19,1 s por 150 cuadros a escala 0,5); no se sumaron como render_s porque dos variantes se renderizaron dos veces y la primera incluye el arranque en frío. Sin medir a 1080p ni memoria. Revisión visual del agente; sin ver por Gerson.
+  - Evidencia: [21-fondos-vivos/INFORME.md](historia/laboratorio/muestras/21-fondos-vivos/INFORME.md) · [21-fondos-vivos/hoja.jpg](historia/laboratorio/resultados/21-fondos-vivos/hoja.jpg)
 
 ## Máquinas
 

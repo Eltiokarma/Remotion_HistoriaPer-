@@ -733,7 +733,7 @@ Seis tomas nuevas, generadas el 3 de diciembre de 2026 con ElevenLabs (plan Crea
 
 ## Recursos de la v5 y del animatic A5
 
-Procedencia de las imágenes nuevas, pasada desde `recursos_v5.md` (ahí están las medidas, los avisos y lo descartado). En el A5 las monedas de la mula del reparto van de plata (dibujadas por programa), no con los recortes de oro; el mapa no lleva fronteras y solo rotula Lima y Huancavelica.
+Procedencia de las imágenes nuevas, pasada desde `recursos_v5.md` (ahí están las medidas, los avisos y lo descartado). En el A5 las monedas de la mula del reparto van de plata, por decisión de Gerson del 3 de diciembre de 2026: en s04 las dibuja el programa y en s07 el montón es `EXP/recortes/monedas-plata-monton.png`, que es `monedas-oro-monton.png` pasado a gris y teñido por programa (misma procedencia y licencia que el original); el mapa no lleva fronteras y solo rotula Lima y Huancavelica.
 
 ### Recursos de la v5 (3 de diciembre de 2026)
 
