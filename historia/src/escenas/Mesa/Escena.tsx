@@ -267,7 +267,7 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
           const paso = cu ? Math.floor(Math.max(0, Math.min(t, cu.hasta ?? t) - c.en) * cu.cps + 1e-6) % cu.lista.length : 0;
           const tes00 = cu ? (
             <div style={{ position: 'relative' }}>
-              {cu.lista.map((f, i) => <div key={i} style={{ position: i ? 'absolute' : 'relative', left: 0, top: 0, opacity: i === paso ? 1 : 0 }}><Teselas src={src(f)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} /></div>)}
+              {cu.lista.map((f: string, i: number) => <div key={i} style={{ position: i ? 'absolute' : 'relative', left: 0, top: 0, opacity: i === paso ? 1 : 0 }}><Teselas src={src(f)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} /></div>)}
             </div>
           ) : <Teselas src={src(c.src)} w={c.w} h={c.h} encuadre={c.encuadre} corrido={corrido} />;
           const tes0 = c.voltea ? <div style={{ transform: 'scaleX(-1)' }}>{tes00}</div> : tes00;

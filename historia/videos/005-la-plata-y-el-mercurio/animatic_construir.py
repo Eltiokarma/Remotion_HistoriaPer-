@@ -1,9 +1,13 @@
-"""Arma escenas.json del Ep. 1, La plata y el mercurio: **animatic A4** (1 de diciembre de 2026), sobre la línea de tiempo.
+"""Arma escenas.json del Ep. 1, La plata y el mercurio: **animatic A5** (3 de diciembre de 2026), sobre la línea de tiempo.
+
+El A5 aplica las 45 notas de Gerson al A4 (`revision_gerson_A4_2026-12-02.md`; qué se hizo con cada una, en
+`revision_A5_2026-12-03.md`) con la voz de `guion-v5.md`. Las comprobaciones de §20 (`scripts/riel_comprueba.py`) corren al
+cerrar cada escena: un texto bajo el riel, dos rótulos encimados o un rótulo que no se alcanza a leer detienen este script.
 
     python3 historia/videos/005-la-plata-y-el-mercurio/animatic_construir.py
     python3 historia/videos/005-la-plata-y-el-mercurio/musica_construir.py
 
-Sigue `guion-v4.md` y la dirección v2 (`../DIRECCION_EXPEDIENTE.md` §17–§19; modelo: la muestra 20 B). El A3 (todo en un corcho)
+Sigue `guion-v5.md` (la v4 del guion con la voz nueva de seis escenas) y la dirección v2 (`../DIRECCION_EXPEDIENTE.md` §17–§19; modelo: la muestra 20 B). El A3 (todo en un corcho)
 queda en `animatic_a3_construir.py`; de él se conservan los lugares de afuera (`lugares_a3.json`), que aquí son **ventanas**:
 fotos clavadas bajo su año que, al entrar la cámara, son un escenario de capas (una `Mesa` adentro). Lo nuevo:
 
@@ -27,30 +31,30 @@ RESP = {
     "s00": [(3, 3.0)],                                   # la pregunta sola; debajo se traza el riel
     "s01": [(0, 2.0), (3, 4.0)],                         # viaje 1758 → 1735; la ruta y los papeles al mar
     "s02": [(0, 3.0), (7, 1.5)],                         # viaje 1749 → 1633; el sillón vacío y el cuervo
-    "s03": [(4, 4.0), (5, 1.5), (9, 14.0)],               # los tres barcos; la sorpresa; el acta de Castelldosrius
-    "s04": [(3, 2.0), (4, 4.0), (5, 2.0), (9, 2.0)],     # doble cuenta; collage del reparto; 1560; Guamán Poma
-    "s05": [(5, 2.5), (7, 3.0), (13, 2.5), (18, 5.0), (20, 3.0)],
-    "s06": [(4, 3.0), (10, 5.0)],                        # los sueltan; el premio sobre el sobre
+    "s03": [(5, 4.5), (6, 2.6), (10, 14.0)],              # los barcos y la lancha; el gato del negocio redondo; el acta de Castelldosrius
+    "s04": [(3, 2.0), (4, 4.5), (5, 2.0), (9, 2.0)],     # doble cuenta; las monedas por una mula; 1560; Guamán Poma
+    "s05": [(0, 4.5), (5, 2.5), (7, 3.0), (13, 2.5), (18, 5.0), (20, 3.0)],   # (0): el recorrido de la mina al almacén (nota 24)
+    "s06": [(2, 3.0), (8, 5.0)],                        # los sueltan; el premio sobre el sobre
     "s07": [(8, 3.0)],                                   # tres denunciantes en 165 años
     "s08": [(5, 1.5), (8, 19.5), (11, 2.0), (12, 1.5)],  # cuánto; el acta de Amat, el sello y la mascota 8; el polvo
-    "s10": [(6, 2.5), (9, 2.0), (10, 3.5)],              # 77 años; el buque que zarpa
+    "s10": [(9, 2.5), (12, 2.0), (13, 3.5)],              # 77 años; el buque que zarpa
 }
-COLA = {"s00": 5.1, "s01": 9.0, "s02": 6.0, "s03": 2.0, "s04": 5.0, "s05": 5.6, "s06": 20.0, "s07": 6.0, "s08": 7.6, "s09": 5.6, "s10": 12.0}
+COLA = {"s00": 5.1, "s01": 9.0, "s02": 6.0, "s03": 2.0, "s04": 5.0, "s05": 5.6, "s06": 20.0, "s07": 6.0, "s08": 7.6, "s09": 5.6, "s10": 9.0}
 # escala por tramo (§17.2): px por año. `resto` vale para los años entre tramos.
-ESCALAS = {"t1": 40, "t2": 110, "t3": 110, "t4": 400, "t5": 150, "t6": 150, "resto": 120}
+ESCALAS = {"t1": 40, "t2": 110, "t3": 110, "t4": 480, "t5": 150, "t6": 150, "resto": 120}
 # rótulos cortos, franja y fila de cada hito (lo que `linea.json` deja a la puesta en cuadro). carril: arriba = franja cercana.
 RIEL = {
     "h-corregidor-1560": {"rotulo": "SE CREA EL CARGO · YA HAY QUEJAS", "barra": "CORREGIDOR", "fila": 1, "bando": "investigado", "carril": "arriba"},
     "h-guaman-poma-1615": {"rotulo": "GUAMÁN POMA DIBUJA LOS ABUSOS", "bando": "denuncio", "carril": "abajo"},
     "h-aponte-1622": {"rotulo": "MEMORIAL DE APONTE", "bando": "denuncio", "carril": "arriba"},
-    "h-venta-1633": {"rotulo": "EL REY VENDE CARGOS DEL TESORO", "barra": "LA VENTA DE CARGOS · 1633-1812", "fila": 0},
+    "h-venta-1633": {"rotulo": "SE VENDEN LOS CARGOS DEL TESORO", "barra": "LA VENTA DE CARGOS · 1633-1812", "fila": 0},
     "h-carta-1660": {"rotulo": "CARTA ANÓNIMA"}, "h-oidor-1687": {"rotulo": "YA SE VENDE EL CARGO DE JUEZ"},
     "h-canete-1690": {"rotulo": "CAÑETE COMPRA EL CARGO DE VIRREY", "barra": "", "fila": 1},
     "h-recompensa-1702": {"rotulo": "EL CARGO, EN RECOMPENSA"},
-    "h-castelldosrius-1707": {"rotulo": "VIRREY CASTELLDOSRIUS", "barra": "SU GOBIERNO", "fila": 1, "bando": "investigado"},
+    "h-castelldosrius-1707": {"rotulo": "LLEGA A LIMA UN NUEVO VIRREY", "barra": "1707-1710", "fila": 1, "bando": "investigado"},
     "h-separado-1709": {"rotulo": "SEPARADO DEL CARGO · MUERE EN 1710"}, "h-oficial-1711": {"rotulo": "UN OFICIAL DENUNCIA Y PIERDE SU PUESTO", "bando": "denuncio"},
     "h-residencia-1717": {"rotulo": "SU RESIDENCIA: SIN PENA"}, "h-corruptela-1729": {"rotulo": "«CORRUPTELA», EN EL DICCIONARIO"},
-    "h-mision-1735": {"rotulo": "EL REY LOS MANDA A QUITO"}, "h-viaje-1736": {"barra": "EL VIAJE · 1736-1744", "fila": 1},
+    "h-mision-1735": {"rotulo": "FELIPE V LOS MANDA A QUITO"}, "h-viaje-1736": {"barra": "EL VIAJE · 1736-1744", "fila": 1},
     "h-papeles-1744": {"rotulo": "PARTEN DE REGRESO"}, "h-discurso-1749": {"rotulo": "EL INFORME SECRETO", "bando": "denuncio"},
     "h-vega-1755": {"rotulo": "VEGA, GOBERNADOR INTERINO", "barra": "VEGA", "fila": 1, "bando": "investigado"},
     "h-monopolio-1758": {"rotulo": "EL MERCURIO, MONOPOLIO DEL REY"}, "h-pina-fraude-1758": {"rotulo": "PLATA PIÑA SIN QUINTAR"},
@@ -64,8 +68,8 @@ RIEL = {
     "h-rebelion-1780": {"rotulo": "REBELIÓN DE TÚPAC AMARU II", "bando": "denuncio"}, "h-intendencias-1784": {"rotulo": "INTENDENCIAS"},
     "h-recaudacion-1785": {"barra": "LA RECAUDACIÓN CRECE · 1785-1795", "fila": 1}, "h-derrumbe-1786": {"rotulo": "SE DERRUMBA LA MINA"},
     "h-escobedo-1787": {"rotulo": "LLAMAN A MADRID A ESCOBEDO", "carril": "abajo"}, "h-minero-1791": {"rotulo": "DECLARA UN VIEJO MINERO"},
-    "h-abolida-1812": {"rotulo": "SE ABOLIÓ LA VENTA DE CARGOS"}, "h-credito-1815": {"rotulo": "EL CRÉDITO PÚBLICO SIGUE"},
-    "h-pezuela-1821": {"rotulo": "PEZUELA, DEPUESTO", "bando": "investigado"}, "h-prestamo-1822": {"rotulo": "EL PERÚ YA DEBE A LONDRES"},
+    "h-abolida-1812": {"rotulo": "SE ABOLIÓ LA VENTA DE CARGOS"}, "h-credito-1815": {"rotulo": "LA REPÚBLICA HEREDA LA DEUDA"}, "h-credito-1777": {"rotulo": "PRÉSTAMOS CON INTERÉS AL TESORO"},
+    "h-pezuela-1821": {"rotulo": "PEZUELA, DEPUESTO", "bando": "investigado"}, "h-prestamo-1822": {"rotulo": "PRIMER PRÉSTAMO EN LONDRES"},
     "h-noticias-1826": {"rotulo": "EL INFORME SE PUBLICA EN LONDRES"}, "h-pina-britanicos": {"rotulo": "UN CASO: 4 DE JULIO DE 1825"},
 }
 EP = Episodio(RESP, ESCALAS, RIEL)
@@ -84,6 +88,9 @@ import riel_motor  # noqa: E402  (el motor compartido: `historia/scripts/riel_mo
 
 riel_motor.iniciar(EP, COLA, 900, 640)
 from riel_motor import ESC, MASCOTAS, Esc, _quieta, _ya, adentro, capa_img, capa_txt, dentro, fondo_img  # noqa: E402,F401
+import riel_piezas as PZ  # noqa: E402  (fondos vivos, mascotas con ciclos, cifras hechas cantidad, mapa y cierre: §20)
+
+MED5 = json.loads((AQUI / "medidas_v5.json").read_text(encoding="utf-8")) if (AQUI / "medidas_v5.json").exists() else {}
 
 FOTO = {"origen": 2048}
 YP, YV, WV = 630, 900, 640   # fila de retratos y fichas; fila de ventanas y su ancho
@@ -98,7 +105,7 @@ for S, props in ESC:
     sec, intens, cambio, intencion = S.meta
     e = {"id": S.s, "seccion": sec, "componente": "Riel", "duracion_s": V.dur(S.s), "cola_s": COLA[S.s], "intensidad": intens, "cambio": cambio, "transicion_salida": "corte",
          "beats_ajustados": True, "beats": S.beats, "intencion": intencion, "props": props,
-         "audio": {"musica": {"archivo": f"{S.s}-a4.mp3", "nivel": 0.34}, "duck_db": -15}}
+         "audio": {"musica": {"archivo": f"{S.s}-a5.mp3", "nivel": 0.34}, "duck_db": -15}}
     if V.voz_respiros(S.s):
         e["voz_respiros"] = V.voz_respiros(S.s)
     if "sil_desde" in S.beats:
@@ -121,10 +128,16 @@ video = {
 }
 (AQUI / "escenas.json").write_text(json.dumps(video, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 total = sum(S.fin for S, _ in ESC)
-print(f"escenas.json del Ep. 1 (A4): {len(EP.piezas)} piezas, {len(EP.flechas)} flechas, {len(EP.hitos)} hitos en el riel; {EP.n_anclas} anclas comprobadas, ninguna entra antes de ser nombrada; ≈ {total:.1f} s")
+print(f"escenas.json del Ep. 1 (A5): {len(EP.piezas)} piezas, {len(EP.flechas)} flechas, {len(EP.hitos)} hitos en el riel; {EP.n_anclas} anclas comprobadas, ninguna entra antes de ser nombrada; ≈ {total:.1f} s")
+for a in EP.arreglos:
+    print("ARREGLO ·", a)
 for a in EP.avisos:
     print("AVISO ·", a)
+for a in EP.errores:
+    print("ERROR ·", a)
 for m in MASCOTAS:
     print("  mascota", m)
 for f in sorted(set(FALTAN)):
     print("  FALTA", f)
+if EP.errores and "--tolera" not in sys.argv:
+    sys.exit(f"{len(EP.errores)} errores de las comprobaciones de §20: escenas.json se escribió, pero no se renderiza hasta corregirlos")
