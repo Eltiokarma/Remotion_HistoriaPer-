@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **71** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **72** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -126,10 +126,11 @@ gantt
   Dirección v2 del expediente en el laboratorio línea de tiempo (riel en el mundo y de cuadro), corcho sin fin, anclas de voz, foco de flechas, dos bandos, cámara con profundidad, sombras con una sola luz, tres transiciones, arco de mascotas, utilería y expresión (muestra 20) :done, lab20lineadetiempo, 2026-12-01, 1d
   Fondos vivos, cifras hechas cantidad y mascotas con ciclo en el laboratorio (muestra 21) 15 variantes de 5 s con el costo de render de cada una :done, lab21fondosvivos, 2026-12-02, 2d
   Ep. 2 Saqueo patriota plan de música por escena (guion v5) según la auditoría de sonido §9 y REGLAS_SUNO :done, e2fsaqueomusicaplan, 2026-12-03, 1d
+  Ep. 2 Saqueo patriota recursos v7 (expresiones por personaje, siluetas con postura y ciclos de figuras) con el método del Ep. 1 :done, e2gsaqueorecursosv7, 2026-12-03, 1d
   Ep. 2 Saqueo patriota revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR] :done, e2isaqueorevisionguionv5, 2026-12-03, 1d
 ```
 
-Sin fecha (29): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2g-saqueo-recursos-v7` (🔄 en curso), `e2h-saqueo-voz-s01-s02` (⛔ bloqueado).
+Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2h-saqueo-voz-s01-s02` (⛔ bloqueado).
 
 ## Tareas
 
@@ -799,11 +800,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Plan sobre el papel, anclado a frases de la voz: no se montó música (el motor sigue cambiando). Auditado con audiovision-2: el desplome de s05 pasa a tension para reservar los acordes de golpe al pico de s07. Pistas nuevas de Suno: ninguna (regla 16); faltan generar ep2-tension, ep2-respiro, ep2-golpe, ep2-cierre y tema-canal, con stems de tension y golpe. ep2-recorrido_v1 no se escuchó (sin acceso al Drive). Licencia de Suno [VERIFICAR antes de publicar].
   - Evidencia: [002-saqueo-patriota/musica_plan_v1_2026-12-03.md](historia/videos/002-saqueo-patriota/musica_plan_v1_2026-12-03.md)
-- [ ] **Ep. 2 Saqueo patriota: recursos v7 (expresiones por personaje, siluetas con postura y ciclos de figuras) con el método del Ep. 1** `e2g-saqueo-recursos-v7` — 🔄 en curso
+- [x] **Ep. 2 Saqueo patriota: recursos v7 (expresiones por personaje, siluetas con postura y ciclos de figuras) con el método del Ep. 1** `e2g-saqueo-recursos-v7` — ✅ hecho
   - Entregable: historia/videos/002-saqueo-patriota/recursos_v7.md, recortar_v7.py y fuentes.md; imágenes en R2
   - Depende de: `e2e-saqueo-animatic-a3`
-  - Prevista: — · Real: 2026-12-03 → …
+  - Prevista: — · Real: 2026-12-03
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 22 hojas de Higgsfield (gpt_image_2_6) → 126 piezas: 56 bustos de 12 personajes, 26 medallones de silueta y 44 cuadros de 6 ciclos; 56,5 créditos (por tarifa y por saldo: 2936,18 → 2879,68). Subidas a R2 (Sin subir: 0). Sin aprobar por Gerson ni montadas; licencia de Higgsfield [VERIFICAR antes de publicar].
+  - Evidencia: [002-saqueo-patriota/recursos_v7.md](historia/videos/002-saqueo-patriota/recursos_v7.md) · [002-saqueo-patriota/recortar_v7.py](historia/videos/002-saqueo-patriota/recortar_v7.py) · [002-saqueo-patriota/medidas_v7.json](historia/videos/002-saqueo-patriota/medidas_v7.json) · [002-saqueo-patriota/contactos_v7_expresiones.jpg](historia/videos/002-saqueo-patriota/contactos_v7_expresiones.jpg) · [002-saqueo-patriota/contactos_v7_ciclos.jpg](historia/videos/002-saqueo-patriota/contactos_v7_ciclos.jpg) · [002-saqueo-patriota/fuentes.md](historia/videos/002-saqueo-patriota/fuentes.md) · [recursos/manifiesto.json](historia/recursos/manifiesto.json)
 - [ ] **Ep. 2 Saqueo patriota: corregir el salto de tono entre las tomas s01 y s02 (−3,9 st) con una toma por escena (eleven_v4)** `e2h-saqueo-voz-s01-s02` — ⛔ bloqueado
   - Entregable: historia/public/videos/002-saqueo-patriota/voz/s01*.mp3 y narracion_tiempos.json
   - Depende de: `serie-auditoria-sonido-ep1-ep2`
