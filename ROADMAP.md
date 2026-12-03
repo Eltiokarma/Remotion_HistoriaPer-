@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **61** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **62** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -95,6 +95,7 @@ gantt
   Ep. 1 · La plata y el mercurio animatic A4 sobre la línea de tiempo (dirección v2 riel arriba y de cuadro, corcho sin fin, anclas de voz comprobadas, dos bandos, ventanas de collage, 10 mascotas tomas nuevas de s00, s02, s05, s06 y s10) :done, e1eep1animatica4, 2026-12-01, 2d
   Ep. 1 · La plata y el mercurio animatic A5 con las 45 notas de Gerson al A4 (apertura en el mapa, fondos vivos, cifras hechas cantidad, mascotas con ciclo, recortes en vez de cajas, reyes con cara, cierre en negro) :done, e1fep1animatica5, 2026-12-02, 2d
   Ep. 1 · La plata y el mercurio animatic A6 con sistema de composición que hace cumplir el motor (auditoría del A5, retícula y zonas, colocación con choques, rutas de flecha, presupuesto de atención, color), empalmes sin salto y mascotas con ciclos v6 :done, e1gep1animatica6, 2026-12-03, 1d
+  Auditoría de sonido del Ep. 1 (A5/A6) y del Ep. 2 (A3) Higgsfield, guion y Suno :done, serieauditoriasonidoep1ep2, 2026-12-03, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -529,6 +530,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 2384 s en contenedor · tokens ¿?
   - Nota: 1096,27 s (18:16,3), 32 888 cuadros, medidos con ffprobe en el MP4 a escala 0,5; −16,4 LUFS. render_s es la suma de los 14 tramos; cuadros sueltos, imágenes aplanadas, unión y vista ligera sin cronometrar. Cuadros con alguna falla de composición (uno cada 3 s, clasificación a ojo del agente, mismo criterio): 257 → 112 de 365. Empalmes con salto: 10 → 0 de 10 (datos de cámara y diferencia de imagen en el MP4). Sin ver por Gerson. Abierto: 97 cuadros con una pieza cortada por el borde, vistas generales con piezas chicas, 21 errores del constructor del Ep. 2 con el motor nuevo (lista en revision_A6 §7), prueba con otra persona.
   - Evidencia: [005-la-plata-y-el-mercurio/revision_A6_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/revision_A6_2026-12-03.md) · [005-la-plata-y-el-mercurio/auditoria_composicion_A5_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_composicion_A5_2026-12-03.md) · [videos/DIRECCION_EXPEDIENTE.md](historia/videos/DIRECCION_EXPEDIENTE.md)
+- [x] **Auditoría de sonido del Ep. 1 (A5/A6) y del Ep. 2 (A3): Higgsfield, guion y Suno** `serie-auditoria-sonido-ep1-ep2` — ✅ hecho
+  - Entregable: Diagnóstico con Chion y Davis, medidas de la mezcla, plan de spotting del Ep. 1 y tres listas: pedidos a Higgsfield, cambios de guion por sonido y pistas de Suno.
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Medido sobre una reconstrucción de la mezcla validada contra el MP4 (−16,2 frente a −16,4 LUFS). Hallazgos: música que bombea en cada pausa (4,8 subidas por minuto), todas las pistas en re menor, tema del canal mal anclado y tarjeta final muda (10 s), 10,9 s sin música en la ESC 4 del Ep. 2 (el constructor mide antes de quitar silencios), saltos de −3,0 st (s00→s01, s04→s05) y −3,9 st (Ep. 2, s01→s02), fondos vivos y mascotas sin sonido. No se generó nada.
+  - Evidencia: [005-la-plata-y-el-mercurio/auditoria_sonido_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_sonido_2026-12-03.md)
 
 ### Episodio 0·3 · La deuda defraudada
 
