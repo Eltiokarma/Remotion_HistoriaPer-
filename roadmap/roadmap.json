@@ -2718,13 +2718,16 @@
       "fase": "e2",
       "titulo": "Ep. 2 Saqueo patriota: recursos v7 (expresiones por personaje, siluetas con postura y ciclos de figuras) con el método del Ep. 1",
       "entregable": "historia/videos/002-saqueo-patriota/recursos_v7.md, recortar_v7.py y fuentes.md; imágenes en R2",
-      "estado": "bloqueado",
+      "estado": "en_curso",
       "depende_de": [
         "e2e-saqueo-animatic-a3"
       ],
       "prevista": null,
-      "real": null,
-      "bloqueo": "Esta cuenta de Claude no tiene conector de Higgsfield, y el proxy rechaza api.cloudflare.com (R2): no se puede generar ni subir. Gerson tiene que conectar Higgsfield y dar acceso a R2.",
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": null
+      },
+      "bloqueo": null,
       "evidencia": [],
       "tiempo": {
         "humano_min": null,
@@ -2744,7 +2747,7 @@
       ],
       "prevista": null,
       "real": null,
-      "bloqueo": "El proxy de esta cuenta rechaza api.elevenlabs.io (403) y no hay clave: Gerson tiene que conectar ElevenLabs.",
+      "bloqueo": "ElevenLabs ya está conectado (la síntesis responde), pero Gerson pidió el 2026-12-03 no usarlo por los pocos créditos. La narración no puede pasar a Higgsfield (CLAUDE.md §1.1·1). Espera a que Gerson recargue créditos o lo autorice.",
       "evidencia": [],
       "tiempo": {
         "humano_min": null,
