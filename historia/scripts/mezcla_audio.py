@@ -304,7 +304,7 @@ def mide(capas, filas, fps, total, escenas_json: Path, tmp: Path) -> dict:
         sin_voz = db_v[int(t / 0.1):int((t + 1.5) / 0.1)]
         if previo.min() < -60:
             causa = "entrada"
-        elif any(a - 0.3 <= ts <= b for a, b in resp):
+        elif any(a - 1.5 <= ts <= b for a, b in resp):   # la pausa que desemboca en un respiro de montaje es parte de él
             causa = "respiro"
         elif len(sin_voz) and (sin_voz < -45).all():
             causa = "pausa larga"

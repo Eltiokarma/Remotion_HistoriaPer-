@@ -403,3 +403,146 @@ def cierre_negro(en, fin, titulo, sobre="PRÓXIMO EPISODIO", sub=None, mascotas=
         capas.append({"tipo": "texto", "texto": sub, "x": 960, "y": 660, "w": 1700, "size": 34, "color": "papel", "fuente": "imprenta", "en": round(tt + 1.6, 2), "entra": "aparece", "dura": 0.8, "fija": True, "opacidad": 0.85})
     capas += list(mascotas)
     return capas
+
+
+# ───────── personajes que actúan: expresiones y ciclos como datos (DIRECCION_EXPEDIENTE §25) ─────────
+# Lo que hay en disco manda: el catálogo se lee de public/ (recursos v7, `videos/005-…/recursos_v7.md`). Pedir una expresión que
+# no existe, o una imagen que es de otra persona, es error del constructor.
+EXPR_V7 = "compartido/imagenes/expediente/expresiones/v7/"
+FIG_V7 = "compartido/imagenes/expediente/figuras/v7/"
+FONDO_BUSTO = "#e3d2b4"       # el papel crema detrás de un busto v7 (los bustos vienen sin fondo; el de los medallones es crema)
+FUNDE_EXPRESION = 0.15         # s: el cambio es un fundido corto (nunca se deforma la cara)
+
+
+def _gestos_busto(persona):
+    """[(hoja, nn, gesto, ruta)] de los bustos v7 de una persona."""
+    out = []
+    for f in sorted((PUB / EXPR_V7 / persona).glob(f"{persona}-*.png")):
+        partes = f.stem[len(persona) + 1:].split("-")
+        if partes[0].isdigit():
+            hoja, nn, gesto = persona, partes[0], "-".join(partes[1:])
+        else:
+            hoja, nn, gesto = f"{persona}-{partes[0]}", partes[1], "-".join(partes[2:])
+        out.append((hoja, nn, gesto, f"{EXPR_V7}{persona}/{f.name}"))
+    return out
+
+
+@lru_cache(maxsize=None)
+def _siluetas_v7():
+    """{nombre de archivo sin «medallon-silueta-»: ruta} de todas las siluetas con postura (v7) de los episodios."""
+    return {f.stem[len("medallon-silueta-"):]: str(f.relative_to(PUB)) for f in sorted(PUB.glob("videos/*/imagenes/higgsfield/siluetas-v7/medallon-silueta-*.png"))}
+
+
+@lru_cache(maxsize=None)
+def _encuadre_hoja(persona, hoja):
+    """El recorte de un busto v7 para que la cara quede donde la deja el medallón (cabeza arriba, hombros abajo): sale de la caja
+    de lo que no es transparente, mediana de toda la hoja (así todos los gestos de la hoja comparten encuadre y no saltan)."""
+    cajas, W = [], None
+    for h, _, _, ruta in _gestos_busto(persona):
+        if h != hoja:
+            continue
+        with Image.open(PUB / ruta) as im:
+            W = im.size[0]
+            cajas.append(im.getchannel("A").getbbox())
+    med = lambda xs: sorted(xs)[len(xs) // 2]     # noqa: E731
+    cx, top, bw = med([(b[0] + b[2]) / 2 for b in cajas]), med([b[1] for b in cajas]), med([b[2] - b[0] for b in cajas])
+    return W, {"cx": round(cx / W, 4), "cy": round((top + 0.406 * bw) / W, 4), "ancho": round(0.646 * bw / W, 4)}
+
+
+def gestos(persona):
+    """Los gestos que existen para una persona (bustos v7 y siluetas v7), para los mensajes de error."""
+    b = [f"{h[len(persona) + 1:] + '-' if h != persona else ''}{nn}-{g}" for h, nn, g, _ in _gestos_busto(persona)]
+    s = [k[len(persona) + 1:] for k in _siluetas_v7() if k.startswith(persona + "-")]
+    return b + s
+
+
+def expresion(persona, gesto, pieza=None):
+    """La imagen de `persona` con el gesto pedido, lista para una foto del corcho: {src, origen, recorte, fondo?, gesto}.
+    `gesto`: el nombre («endeudado»), o con su hoja o número si hace falta («furioso-grita», «venganza-08»). Un busto v7 trae su
+    encuadre y el papel crema de fondo; una silueta v7 comparte el encuadre del medallón de la pieza (`pieza`: su recorte y origen).
+    Si el gesto no existe para esa persona, o si hay más de uno que calce, es error."""
+    cands = []
+    for hoja, nn, g, ruta in _gestos_busto(persona):
+        suf = hoja[len(persona) + 1:] if hoja != persona else ""
+        if gesto in (g, f"{suf}-{g}", f"{suf}-{nn}", f"{nn}-{g}", f"{suf}-{nn}-{g}", nn):
+            W, rec = _encuadre_hoja(persona, hoja)
+            cands.append({"src": ruta, "origen": W, "recorte": rec, "fondo": FONDO_BUSTO})
+    ruta = _siluetas_v7().get(f"{persona}-{gesto}")
+    if ruta:
+        r = (pieza or {}).get("recorte") or {"cx": 0.5, "cy": 0.42, "ancho": 0.5}
+        cands.append({"src": ruta, "origen": (pieza or {}).get("origen", 2048), "recorte": r})
+    if not cands:
+        hay = gestos(persona)
+        raise SystemExit(f"no existe la expresión «{gesto}» de «{persona}»" + (f": hay {', '.join(hay)}" if hay else ": esa persona no tiene expresiones (ni bustos v7 ni siluetas v7)"))
+    if len(cands) > 1:
+        raise SystemExit(f"la expresión «{gesto}» de «{persona}» es ambigua: {', '.join(c['src'].rsplit('/', 1)[-1] for c in cands)} (dar la hoja o el número)")
+    return {**cands[0], "gesto": gesto}
+
+
+def dueno(src, personas):
+    """De quién es la imagen `src`: la persona conocida más larga cuyo nombre empieza el del archivo (o la carpeta del busto). None:
+    una imagen de nadie en particular (una silueta genérica que ningún personaje declara)."""
+    if src.startswith(EXPR_V7):
+        return src[len(EXPR_V7):].split("/")[0]
+    nombre = src.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+    for pref in ("medallon-silueta-", "medallon-"):
+        if nombre.startswith(pref):
+            nombre = nombre[len(pref):]
+            break
+    for p in sorted(personas, key=len, reverse=True):
+        if nombre == p or nombre.startswith(p + "-"):
+            return p
+    return None
+
+
+def persona_de_src(src):
+    """La persona que nombra el archivo de un medallón («medallon-amat.png» → amat; «medallon-silueta-vega.png» → vega)."""
+    nombre = src.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+    for pref in ("medallon-silueta-", "medallon-"):
+        if nombre.startswith(pref):
+            return nombre[len(pref):]
+    return None
+
+
+@lru_cache(maxsize=None)
+def cuadros_figura(accion):
+    """Los cuadros de un ciclo v7 (12 c/s, lienzo común por acción) y su apoyo (los pies) en fracción del lienzo."""
+    lista = [str(f.relative_to(PUB)) for f in sorted((PUB / FIG_V7 / accion).glob(f"{accion}-[0-9][0-9].png"))]
+    if len(lista) < 2:
+        raise SystemExit(f"no existe el ciclo «{accion}» en {FIG_V7} (hay: {', '.join(sorted(d.name for d in (PUB / FIG_V7).iterdir()))})")
+    W, H = medida(lista[0])
+    bajo = 0
+    for f in lista:
+        with Image.open(PUB / f) as im:
+            bajo = max(bajo, im.getchannel("A").getbbox()[3])
+    return tuple(lista), (W, H), round(bajo / H, 4)
+
+
+# cuántos cuadros tiene cada parte de un ciclo que no es uno solo (recursos_v7.md: trabajador 01–04 cobra, 05–08 se protege)
+TRAMOS_FIGURA = {"trabajador": {"cobra": (0, 4), "derrumbe": (4, 8)}}
+
+
+def figura(accion, x, y_pies, alto, en, semilla=1, cps=12, bucle=True, voltea=False, tramo=None, hasta=None, sale=None, z=0.2, entra="aparece", **kw):
+    """Una figura que actúa (criollos, mula, trabajadores…): una capa `imagen` de la Mesa con su ciclo v7 como datos. `alto`: alto del
+    lienzo en px; `y_pies`: dónde pisa. `semilla` desfasa el ciclo (cada figura arranca en otro cuadro y un poco después), para que
+    un grupo no se mueva a la vez. `bucle=False`: corre una vez y queda en el último cuadro. Las pausas mientras la cámara se mueve
+    las pone el motor (`riel_motor`, §25.3): aquí no se sabe dónde está la cámara."""
+    lista, (W, H), pie = cuadros_figura(accion)
+    if tramo:
+        a, b = TRAMOS_FIGURA[accion][tramo]
+        lista = lista[a:b]
+    w = round(alto * W / H)
+    y = round(y_pies - (pie - 0.5) * alto)
+    n = len(lista)
+    desfase = (semilla * 5) % n if bucle else 0
+    retraso = round(((semilla * 37) % 9) / 30, 2)          # 0 a 0,27 s: no arrancan todas en el mismo cuadro
+    cu = {"lista": list(lista), "cps": cps, "desfase": desfase, "bucle": bucle, "semilla": semilla}
+    if hasta is not None:
+        cu["hasta"] = round(hasta, 2)
+    c = capa_figura = {"tipo": "imagen", "src": lista[desfase], "x": round(x), "y": y, "w": w, "en": round(en, 2), "entra": entra, "z": z,
+                       "cuadros": dict(cu, arranca=round(en + retraso, 2)), "figura": accion, "sombra": False, **kw}
+    if voltea:
+        c["voltea"] = True
+    if sale is not None:
+        c["sale"] = round(sale, 2)
+    return capa_figura
