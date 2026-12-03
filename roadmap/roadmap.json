@@ -3058,6 +3058,28 @@
         "maquina": "contenedor"
       },
       "nota": "Huecos de silencio digital: 34 → 1 (el silencio deliberado de «y perdió», intacto). Sin render de video: falta oír en render si el tono de sala hace clic al dar la vuelta en s06, s08 y s09. Faltan en la biblioteca: destello del oro, quintales de azogue, murmullo del juicio, rebuzno de la mula, lentes que caen, gorra, barreta, la pella, la muela, el ala del cuervo y el oleaje de la ESC 1. Licencias [VERIFICAR]."
+    },
+    {
+      "id": "e5-manuscrito-tramo-iv",
+      "fase": "e2",
+      "titulo": "Ep. 5 El contrato Dreyfus (tramo IV, 1860–1879): expediente y manuscrito v1",
+      "entregable": "Carpeta historia/videos/006-el-contrato-dreyfus/ solo con documentos: expediente del cap. 3 de Quiroz con páginas y la cuenta del tramo (A.3/A.4), guion v1, pasadas independientes del escribano y de cotejo, fuentes.md y glosario.txt.",
+      "estado": "en_curso",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": null
     }
   ]
 }

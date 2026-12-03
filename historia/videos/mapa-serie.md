@@ -23,7 +23,7 @@
 | **I · La plata y el mercurio** | las minas, los cargos que se compraban y el contrabando de plata | 1750–1820 | cap. 1: «Desvelando abusos», «Purgatorio minero» (Huancavelica), «Plata y contrabando», «Círculos de patronazgo virreinales», «Ciclos de corrupción colonial» | cuadros 1.1 y 1.2 (pp. 122–126): por periodos desde 1680; el pico es 1710–1719, con 88 % del gasto | por leer |
 | **II · El botín de la independencia** | lo confiscado y lo prestado en Londres | 1821–1849 | cap. 2: «Saqueo patriota», «Turbios préstamos externos», «Círculos de patronazgo caudillesco» | A.3: años veinte, treinta y cuarenta (27, 22 y 25 millones); A.7: independencia temprana, 139 % del gasto | **Ep. 2**, estructura v2 |
 | **III · El guano** | el guano, y las deudas que se pagaron con él | 1840–1859 | cap. 2: «El azote del régimen guanero», «Escándalos de la consolidación de la deuda», «Compensación de la manumisión», «Venalidad impertérrita» | A.3: años cincuenta (50 millones, el doble que los cuarenta); A.7: Echenique 65 % | **Ep. 3** y **Ep. 4**, estructura v2 |
-| **IV · El guano monopolizado y las obras** | el monopolio del guano, el contrato Dreyfus y los ferrocarriles | 1860–1879 | cap. 3: «Negocios guaneros monopólicos», «El infame Contrato Dreyfus», «Avalancha de obras públicas», «Hacia la bancarrota» | A.3 y A.4: años sesenta y setenta (los setenta tienen el mayor monto del siglo y el menor porcentaje del gasto, 20 %; pp. 238 y 546–548) | por leer; semilla en el Ep. 4 (Dreyfus, 1869) |
+| **IV · El guano monopolizado y las obras** | el monopolio del guano, el contrato Dreyfus y los ferrocarriles | 1860–1879 | cap. 3: «Negocios guaneros monopólicos», «El infame Contrato Dreyfus», «Avalancha de obras públicas», «Hacia la bancarrota» | A.3 y A.4: años sesenta y setenta (los setenta tienen el mayor monto del siglo y el menor porcentaje del gasto, 20 %; pp. 238 y 546–548) | **Ep. 5**, `006-el-contrato-dreyfus`: expediente y manuscrito v1 (3 dic. 2026); semilla en el Ep. 4 (Dreyfus, 1869) |
 | **V · La guerra perdida** | lo que se perdió y se cobró en la guerra con Chile | 1879–1883 | cap. 3: «Ignominia en la guerra», «Pérdidas exacerbadas» | A.7: Piérola 1.º e Iglesias, 70 % del gasto | por leer |
 | **VI · Los ferrocarriles por la deuda** | la deuda externa canjeada por los ferrocarriles y el guano que quedaba | 1884–1895 | cap. 4: «Se alquilan militares», «El Contrato Grace» | A.5 y A.6 [por confirmar el corte de 1884–1899] | por leer |
 | **VII · Los empréstitos de la modernización** | los préstamos y las obras públicas | 1895–1930 | cap. 4: «El legado del Califa», «Leguía y los civilistas», «Escándalos del Oncenio de Leguía», «Sanciones ineptas» | A.7: civilistas, 25 % (de los más bajos); Oncenio de Leguía, 72 % (el récord del siglo XX) | por leer |
@@ -63,6 +63,7 @@ Orden cronológico:
 | 1 | I · La plata y el mercurio | `005-la-plata-y-el-mercurio`, por crear |
 | 2 | II · El botín de la independencia | `002-saqueo-patriota` |
 | 3 y 4 | III · El guano | `003-la-deuda-defraudada` y `004-el-lavado` (por crear) |
-| 5 en adelante | IV a X y el epílogo | por crear |
+| 5 | IV · El guano monopolizado y las obras | `006-el-contrato-dreyfus` (manuscrito v1) |
+| 6 en adelante | V a X y el epílogo | por crear |
 
 Cada tramo puede ocupar uno o más episodios, según lo que su capítulo dé para enseñar con respiros (CLAUDE §8).
