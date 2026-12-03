@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **81** · 🔄 en curso: **16** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **82** · 🔄 en curso: **15** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -136,9 +136,10 @@ gantt
   Ep. 2 Saqueo patriota voz completa del guion v6 con «Joder Jolines» de Higgsfield (cierre A de s01 contra el salto de tono s01→s02) :done, e2hsaqueovozs01s02, 2026-12-03, 1d
   Ep. 2 Saqueo patriota revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR] :done, e2isaqueorevisionguionv5, 2026-12-03, 1d
   Ep. 2 Saqueo patriota rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes :done, e2lsaqueorigor, 2026-12-03, 1d
+  Ep. 5 El contrato Dreyfus (tramo IV, 1860–1879) expediente y manuscrito v1 :done, e5manuscritotramoiv, 2026-12-03, 1d
 ```
 
-Sin fecha (30): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2j-saqueo-vista-higgsfield` (🔄 en curso), `e2k-saqueo-pantalla-a7` (🔄 en curso), `e5-manuscrito-tramo-iv` (🔄 en curso).
+Sin fecha (29): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2j-saqueo-vista-higgsfield` (🔄 en curso), `e2k-saqueo-pantalla-a7` (🔄 en curso).
 
 ## Tareas
 
@@ -898,10 +899,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-03 → …
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: En curso.
-- [ ] **Ep. 5 El contrato Dreyfus (tramo IV, 1860–1879): expediente y manuscrito v1** `e5-manuscrito-tramo-iv` — 🔄 en curso
+- [x] **Ep. 5 El contrato Dreyfus (tramo IV, 1860–1879): expediente y manuscrito v1** `e5-manuscrito-tramo-iv` — ✅ hecho
   - Entregable: Carpeta historia/videos/006-el-contrato-dreyfus/ solo con documentos: expediente del cap. 3 de Quiroz con páginas y la cuenta del tramo (A.3/A.4), guion v1, pasadas independientes del escribano y de cotejo, fuentes.md y glosario.txt.
-  - Prevista: — · Real: 2026-12-03 → …
+  - Prevista: — · Real: 2026-12-03
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Guion v1.1: 9 escenas, 2228 palabras, ≈ 14:21 de voz estimada (sin voz grabada). Escribano: 50 hallazgos; cotejo: 36 (3 altos cada uno, sobre todo el 20 % del A.4 dicho como parte del gasto). Aplicado lo que no pide decisión; 9 decisiones para Gerson al final del guion. [VERIFICAR] abiertos: adelanto mensual de Dreyfus (Q, p. 208 no cuadra), lugar del banquete, fechas fuera de Q (golpe de 1872, asesinato de Pardo, tren a Puno). Sin imágenes, voz ni animatic.
+  - Evidencia: [diseno/expediente.md](historia/videos/006-el-contrato-dreyfus/diseno/expediente.md) · [006-el-contrato-dreyfus/guion-v1.md](historia/videos/006-el-contrato-dreyfus/guion-v1.md) · [006-el-contrato-dreyfus/revision_escribano_v1_2026-12-03.md](historia/videos/006-el-contrato-dreyfus/revision_escribano_v1_2026-12-03.md) · [006-el-contrato-dreyfus/revision_cotejo_v1_2026-12-03.md](historia/videos/006-el-contrato-dreyfus/revision_cotejo_v1_2026-12-03.md) · [006-el-contrato-dreyfus/fuentes.md](historia/videos/006-el-contrato-dreyfus/fuentes.md) · [006-el-contrato-dreyfus/glosario.txt](historia/videos/006-el-contrato-dreyfus/glosario.txt)
 
 ## Máquinas
 

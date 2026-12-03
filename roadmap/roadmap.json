@@ -3178,22 +3178,29 @@
       "fase": "e2",
       "titulo": "Ep. 5 El contrato Dreyfus (tramo IV, 1860–1879): expediente y manuscrito v1",
       "entregable": "Carpeta historia/videos/006-el-contrato-dreyfus/ solo con documentos: expediente del cap. 3 de Quiroz con páginas y la cuenta del tramo (A.3/A.4), guion v1, pasadas independientes del escribano y de cotejo, fuentes.md y glosario.txt.",
-      "estado": "en_curso",
+      "estado": "hecho",
       "depende_de": [],
       "prevista": null,
       "real": {
         "inicio": "2026-12-03",
-        "fin": null
+        "fin": "2026-12-03"
       },
       "bloqueo": null,
-      "evidencia": [],
+      "evidencia": [
+        "historia/videos/006-el-contrato-dreyfus/diseno/expediente.md",
+        "historia/videos/006-el-contrato-dreyfus/guion-v1.md",
+        "historia/videos/006-el-contrato-dreyfus/revision_escribano_v1_2026-12-03.md",
+        "historia/videos/006-el-contrato-dreyfus/revision_cotejo_v1_2026-12-03.md",
+        "historia/videos/006-el-contrato-dreyfus/fuentes.md",
+        "historia/videos/006-el-contrato-dreyfus/glosario.txt"
+      ],
       "tiempo": {
         "humano_min": null,
         "agente": null,
         "render_s": null,
         "maquina": "contenedor"
       },
-      "nota": null
+      "nota": "Guion v1.1: 9 escenas, 2228 palabras, ≈ 14:21 de voz estimada (sin voz grabada). Escribano: 50 hallazgos; cotejo: 36 (3 altos cada uno, sobre todo el 20 % del A.4 dicho como parte del gasto). Aplicado lo que no pide decisión; 9 decisiones para Gerson al final del guion. [VERIFICAR] abiertos: adelanto mensual de Dreyfus (Q, p. 208 no cuadra), lugar del banquete, fechas fuera de Q (golpe de 1872, asesinato de Pardo, tren a Puno). Sin imágenes, voz ni animatic."
     }
   ]
 }
