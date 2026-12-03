@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **75** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **76** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -122,6 +122,7 @@ gantt
   Manuscritos con el expediente Ep. 1 v3, Ep. 2 v4, Ep. 3 v3, Ep. 4 v2 :done, expedientemanuscritos, 2026-12-01, 1d
   Ep. 3 · La deuda defraudada · Bloque A de guion y cotejo independiente :done, ep3bloqueaguionv4, 2026-12-03, 1d
   Ep. 3 · La deuda defraudada · Bloque B de línea de tiempo :done, ep3bloqueblineav4, 2026-12-03, 1d
+  Ep. 3 · La deuda defraudada · Retratos, siluetas y ciclos del guion v4 :done, ep3bloquecimagenesv4, 2026-12-03, 1d
   Las mascotas dentro del video respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19) :done, lab19mascotas, 2026-12-01, 1d
   Piezas del expediente con lo que piden los manuscritos CONTINÚA, acta abierta y de dos pasos, flecha acusada, varios rótulos y ramas, hilo crudo, tallas de exageración, sorpresa en ocre y RECREACIÓN :done, lab18estadosnuevos, 2026-12-01, 1d
   Dirección v2 del expediente en el laboratorio línea de tiempo (riel en el mundo y de cuadro), corcho sin fin, anclas de voz, foco de flechas, dos bandos, cámara con profundidad, sombras con una sola luz, tres transiciones, arco de mascotas, utilería y expresión (muestra 20) :done, lab20lineadetiempo, 2026-12-01, 1d
@@ -781,6 +782,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Se cotejaron las 18 menciones de años, las 11 vueltas a hitos anteriores y siete referencias de contexto. Los días documentados se distinguen de los plazos conocidos solo por mes. La sincronización en segundos corresponde a la toma del bloque D.
   - Evidencia: [003-la-deuda-defraudada/linea.json](historia/videos/003-la-deuda-defraudada/linea.json) · [003-la-deuda-defraudada/guion-v4.md](historia/videos/003-la-deuda-defraudada/guion-v4.md) · [003-la-deuda-defraudada/fuentes.md](historia/videos/003-la-deuda-defraudada/fuentes.md)
+- [x] **Ep. 3 · La deuda defraudada · Retratos, siluetas y ciclos del guion v4** `ep3-bloque-c-imagenes-v4` — ✅ hecho
+  - Entregable: 31 láminas de ChatGPT y 156 recortes para las ocho escenas. Nueve retratos con cuatro expresiones, seis siluetas con cuatro posturas y dieciséis ciclos de seis cuadros.
+  - Depende de: `ep3-bloque-b-linea-v4`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Los 187 PNG se recuperaron de R2 y se compararon con su huella y el original local. Cada serie documenta los archivos, el prompt literal, las referencias, la fecha y las frases de voz de cada gesto. Sigue pendiente la verificación del uso comercial.
+  - Evidencia: [003-la-deuda-defraudada/recursos_v4.md](historia/videos/003-la-deuda-defraudada/recursos_v4.md) · [003-la-deuda-defraudada/fuentes.md](historia/videos/003-la-deuda-defraudada/fuentes.md) · [recursos/manifiesto.json](historia/recursos/manifiesto.json)
 - [x] **Las mascotas dentro del video: respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19)** `lab-19-mascotas` — ✅ hecho
   - Entregable: Dos clips de 15 s con sonido (19a respiro, 19b corcho), ocho cuadros clave nuevos del gato y el cuervo, la sorpresa en negro, verde y ocre, Cuervo.tsx y Gato.tsx ampliado, e INFORME.md con la función de tono de cada aparición y la recomendación de cuántas por episodio
   - Depende de: `lab-18-ajustes`

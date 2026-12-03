@@ -2364,6 +2364,34 @@
       "nota": "Se cotejaron las 18 menciones de años, las 11 vueltas a hitos anteriores y siete referencias de contexto. Los días documentados se distinguen de los plazos conocidos solo por mes. La sincronización en segundos corresponde a la toma del bloque D."
     },
     {
+      "id": "ep3-bloque-c-imagenes-v4",
+      "fase": "e2",
+      "titulo": "Ep. 3 · La deuda defraudada · Retratos, siluetas y ciclos del guion v4",
+      "entregable": "31 láminas de ChatGPT y 156 recortes para las ocho escenas. Nueve retratos con cuatro expresiones, seis siluetas con cuatro posturas y dieciséis ciclos de seis cuadros.",
+      "estado": "hecho",
+      "depende_de": [
+        "ep3-bloque-b-linea-v4"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/recursos_v4.md",
+        "historia/videos/003-la-deuda-defraudada/fuentes.md",
+        "historia/recursos/manifiesto.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Los 187 PNG se recuperaron de R2 y se compararon con su huella y el original local. Cada serie documenta los archivos, el prompt literal, las referencias, la fecha y las frases de voz de cada gesto. Sigue pendiente la verificación del uso comercial."
+    },
+    {
       "id": "lab-19-mascotas",
       "fase": "e2",
       "titulo": "Las mascotas dentro del video: respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19)",
