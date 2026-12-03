@@ -539,10 +539,10 @@ def figura(accion, x, y_pies, alto, en, semilla=1, cps=12, bucle=True, voltea=Fa
     cu = {"lista": list(lista), "cps": cps, "desfase": desfase, "bucle": bucle, "semilla": semilla}
     if hasta is not None:
         cu["hasta"] = round(hasta, 2)
-    c = capa_figura = {"tipo": "imagen", "src": lista[desfase], "x": round(x), "y": y, "w": w, "en": round(en, 2), "entra": entra, "z": z,
+    c = {"tipo": "imagen", "src": lista[desfase], "x": round(x), "y": y, "w": w, "en": round(en, 2), "entra": entra, "z": z,
                        "cuadros": dict(cu, arranca=round(en + retraso, 2)), "figura": accion, "sombra": False, **kw}
     if voltea:
         c["voltea"] = True
     if sale is not None:
         c["sale"] = round(sale, 2)
-    return capa_figura
+    return c
