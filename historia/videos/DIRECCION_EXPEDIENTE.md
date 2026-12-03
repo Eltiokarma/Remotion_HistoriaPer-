@@ -711,5 +711,6 @@ debajo de 4,5:1 (el constructor lo mide).
 3. Las pestañas no pisan el cursor ni el rótulo del tramo: se corren hacia afuera; una marca que no encuentra lugar no se
    dibuja.
 
-**24.7 Familias por nivel (solo muestra).** `riel_compone.FAMILIAS_POR_NIVEL` (imprenta, máquina, mono) se aplica solo con
-`--familias`. La bandera queda apagada hasta que Gerson vea `out/cuadros/a7-familias-muestra.jpg`.
+**24.7 Familias por nivel: descartada.** Descartada por Gerson el 3 dic: las cifras en letra de máquina pierden peso. La
+bandera `--familias` y `riel_compone.FAMILIAS_POR_NIVEL` se quitaron del motor; la muestra
+`out/cuadros/a7-familias-muestra.jpg` queda solo como registro.

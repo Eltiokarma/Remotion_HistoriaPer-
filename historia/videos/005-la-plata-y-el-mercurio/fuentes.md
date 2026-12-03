@@ -856,3 +856,17 @@ Pistas de **Suno** generadas por Gerson el 3 de diciembre de 2026, instrumentale
 No se usaron `ep2-recorrido_v1` (es del Ep. 2) ni las candidatas `-c1` de ElevenLabs Music. El tema del canal todavía no existe: suena el provisional del Prólogo (`public/videos/001-el-hombre/musica/s07-tema.mp3`, registrado en el `fuentes.md` de ese video). Qué fragmento de cada pista va en cada escena: [`musica_v2_2026-12-03.md`](musica_v2_2026-12-03.md).
 
 **Licencia:** Suno permite el uso comercial solo de lo generado con un plan de pago. **[VERIFICAR]** con qué plan se generaron estas pistas antes de publicar.
+
+## Fuentes complementarias (Amat y Túpac Amaru)
+
+**Propuesta pendiente del visto bueno de Gerson** (3 de diciembre de 2026). Detalle, citas y frases propuestas: [`fuentes_amat_tupac_2026-12-03.md`](fuentes_amat_tupac_2026-12-03.md). Nada de esto está aplicado al guion, a `linea.json` ni a las escenas.
+
+| Dato | Fuente | Marca |
+|---|---|---|
+| Amat deja el cargo en 1776 | Quiroz, pp. 87, 91 (fig. 2) y 109: ya estaba en el libro | [Q] |
+| Relevado por Guirior el 17 de julio de 1776 | J. de la Puente Brunke, «Manuel de Amat y Junyent», DB~e, Real Academia de la Historia; Markham, *A History of Peru* (1892), pp. 189-190 | [EXT] |
+| La rebelión empieza el 4 de noviembre de 1780 (detención de Arriaga) | M. L. Laviana Cuetos, «José Gabriel Condorcanqui», DB~e, RAH; K. W. Brown, *Encyclopedia of Latin American History and Culture* | [EXT] |
+| Ejecutado en la Plaza Mayor del Cuzco el 18 de mayo de 1781 | Laviana Cuetos, DB~e, RAH; Ch. Walker, «Reflections of Tupac Amaru», *Berkeley Review of Latin American Studies*, otoño de 2014, p. 57 | [EXT] |
+| De julio de 1776 a mayo de 1781: casi 5 años (4 años y 10 meses) | Cálculo con las dos fechas de arriba | [INF] |
+
+Las filas «El año de la ejecución de Túpac Amaru II» y «ESC 7 · la ejecución, sin fecha» (no se escribe `1781`) **siguen vigentes**. Quedarán superadas solo si Gerson aprueba la propuesta; entonces se anota aquí la fecha de su visto bueno.

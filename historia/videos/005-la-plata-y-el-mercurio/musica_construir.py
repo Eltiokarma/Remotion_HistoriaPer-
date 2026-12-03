@@ -343,6 +343,9 @@ def audio_de(s, resumen, silencio):
     return a
 
 
+DUCKING_V2 = 'música v2 mezclada en la pista (mezcla «pista», musica_v2_2026-12-03.md): bajo la voz, la música queda de 21 a 23 dB por debajo, como pidió auditoria_sonido_2026-12-03.md §4, para que la voz mande sin que la música bombee; en las pausas no sube más de 5 dB sobre ese nivel salvo en los respiros que el plan da a la música (nota de Gerson del 3 de diciembre)'
+
+
 def actualiza_escenas(resumen):
     """escenas.json es generado por animatic_construir.py, que lee musica_v2.json; aquí se reescribe solo el audio y el estado de la
     música para que un solo comando deje todo montado sin regenerar el resto (mismo resultado que regenerar)."""
@@ -351,7 +354,11 @@ def actualiza_escenas(resumen):
     for e in data["escenas"]:
         e["audio"] = audio_de(e["id"], resumen, (e.get("audio") or {}).get("silencio"))
         e["estado_musica"] = resumen[e["id"]]["estado"]
-    data["excepciones"] = [x for x in data.get("excepciones", []) if x["regla"] != "estados-musica"]
+    exc = [x for x in data.get("excepciones", []) if x["regla"] not in ("estados-musica", "ducking")]
+    # la misma excepción que escribe animatic_construir.py (DUCKING_V2), después de las de paleta y texto, como allá
+    k = next((i for i, x in enumerate(exc) if x["regla"] == "camara-con-motivo"), len(exc))
+    exc.insert(k, {"regla": "ducking", "motivo": DUCKING_V2})
+    data["excepciones"] = exc
     ruta.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 

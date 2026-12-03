@@ -34,6 +34,10 @@
    "motivo": "la pregunta central, las citas textuales y la palabra del episodio se escriben mientras se dicen"
   },
   {
+   "regla": "ducking",
+   "motivo": "música v2 mezclada en la pista (mezcla «pista», musica_v2_2026-12-03.md): bajo la voz, la música queda de 21 a 23 dB por debajo, como pidió auditoria_sonido_2026-12-03.md §4, para que la voz mande sin que la música bombee; en las pausas no sube más de 5 dB sobre ese nivel salvo en los respiros que el plan da a la música (nota de Gerson del 3 de diciembre)"
+  },
+  {
    "regla": "camara-con-motivo",
    "motivo": "deriva lenta del punto de fuga y del giro en los planos quietos del corcho, para que se sienta la profundidad: decisión de Gerson al aprobar la muestra 20 B (DIRECCION_EXPEDIENTE §19). Es lenta y no compite con la pieza que entra"
   }
@@ -19650,7 +19654,7 @@
      {
       "archivo": "s05-m2c.mp3",
       "nivel": 1.0,
-      "desde_s": 133.3,
+      "desde_s": 133.3333,
       "mezcla": "pista"
      }
     ]
@@ -23742,7 +23746,7 @@
      "dura": 5.0
     }
    ],
-   "estado_musica": "presente (tensión) → golpe → protagonista en el respiro → pico → silencio → ausente → bajo (arpa) → ausente"
+   "estado_musica": "presente (tensión) → golpe → presente en el respiro → pico → silencio → ausente → bajo (arpa) → ausente"
   },
   {
    "id": "s07",

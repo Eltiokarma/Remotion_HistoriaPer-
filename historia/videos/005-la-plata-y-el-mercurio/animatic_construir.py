@@ -114,6 +114,7 @@ if "--probar-falla" in sys.argv:
 # la música continua del A5 con el ducking del motor
 _m2 = AQUI / "musica_v2.json"
 MUSICA_V2 = json.loads(_m2.read_text(encoding="utf-8")) if _m2.exists() else None
+DUCKING_V2 = 'música v2 mezclada en la pista (mezcla «pista», musica_v2_2026-12-03.md): bajo la voz, la música queda de 21 a 23 dB por debajo, como pidió auditoria_sonido_2026-12-03.md §4, para que la voz mande sin que la música bombee; en las pausas no sube más de 5 dB sobre ese nivel salvo en los respiros que el plan da a la música (nota de Gerson del 3 de diciembre)'
 escenas = []
 for S, props in ESC:
     sec, intens, cambio, intencion = S.meta
@@ -141,7 +142,7 @@ video = {
         {"regla": "paleta", "motivo": "ilustraciones de Higgsfield y de la galería del Ep. 3; la paleta de relaciones del expediente (tintas de flecha, el ultramar del gato) y los "
                                       "dos bandos, almagre y añil, fijos para la serie (DIRECCION_EXPEDIENTE §8 y §17.4)"},
         {"regla": "texto-repite-voz", "escenas": ["s00", "s01", "s02", "s06", "s08"], "motivo": "la pregunta central, las citas textuales y la palabra del episodio se escriben mientras se dicen"},
-    ] + ([] if MUSICA_V2 else [
+    ] + ([{"regla": "ducking", "motivo": DUCKING_V2}] if MUSICA_V2 else [
         {"regla": "estados-musica", "motivo": "animatic: música provisional de la biblioteca del canal, continua (LECCIONES_ANIMATIC, 21)"}]) + [
         {"regla": "camara-con-motivo", "motivo": "deriva lenta del punto de fuga y del giro en los planos quietos del corcho, para que se sienta la profundidad: decisión de Gerson al "
                                                  "aprobar la muestra 20 B (DIRECCION_EXPEDIENTE §19). Es lenta y no compite con la pieza que entra"},

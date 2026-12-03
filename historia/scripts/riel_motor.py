@@ -83,8 +83,6 @@ class Episodio:
         self.sello_ancho = {}      # ancho de cada sello que el motor tuvo que ensanchar (§24.1), para las escenas que siguen
         self.dichas = []           # el riel con memoria (§24.6): [(año, texto)] de las fechas que la voz ya dijo, la más reciente al final
         self.ano_de_hito = {h["id"]: int(h["fecha"][:4]) for h in self.linea["hitos"]}
-        if "--familias" in sys.argv:          # §6.8 de la auditoría: tres familias por nivel, SOLO para la muestra (no para el episodio)
-            C.FAMILIAS = True
 
     def x(self, ano):
         return round(X.x_de_ano(self.linea, ano))

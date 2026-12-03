@@ -28,7 +28,7 @@ Encargo aprobado por Gerson a partir de `auditoria_texto_sellos_2026-12-03.md` (
 | Cifras que nunca cuentan desde cero | hecho: ninguna clase cuenta; la cifra asienta 2 px | `Mesa/Escena.tsx` |
 | Un énfasis por cartel; apagado suave ≥ 4,5:1 | hecho; el constructor mide el apagado | `Mesa/Escena.tsx`, `riel_compone.contraste_apagado` |
 | Correcciones sueltas de §6.9 | hecho (SIN BANDO, ACUSADO, favor, flujo; el cursor no se toca) | `Riel/Escena.tsx`, `relaciones.ts`, `Flecha.tsx` |
-| Familias por nivel (§6.8) | solo muestra, tras `--familias` (apagada) | `riel_compone.FAMILIAS_POR_NIVEL` |
+| Familias por nivel (§6.8) | descartada por Gerson el 3 dic: las cifras en letra de máquina pierden peso; la bandera se quitó | — |
 
 ### C. Riel con memoria
 
@@ -130,7 +130,8 @@ después « = PAGAR AL REY EL QUINTO» desde la derecha; el sello deja ver el pa
    del trazo. O se modela en `riel_comprueba`, o el ocre de la letra chica sobre respaldo se aclara.
 2. **El concepto que entra con la ventana** (REPARTO, s04) no muestra su entrada: llega mientras la cámara entra, y
    durante la entrada se ve la imagen aplanada. Las aplanadas se regeneraron con `aplanar.mjs` (ver §7).
-3. **Familias por nivel**: la bandera sigue apagada hasta que Gerson vea la muestra.
+3. **Familias por nivel**: descartada por Gerson el 3 dic: las cifras en letra de máquina pierden peso. La bandera
+   `--familias` se quitó del motor (tanda 2).
 4. **La memoria en el riel del corcho** (`MemoriaMundo`) no se revisó en tantos cuadros como la del riel de cuadro.
 5. **PRESO (Alasta) y DEPUESTO atenuado**: calculados, no medidos en el cuadro.
 

@@ -48,8 +48,7 @@ TIPO_VENTANA = {1: 46, 2: 34, 3: 26}     # título · dato · fuente o nota (el 
 TIPO_CORCHO = {1: 34, 2: 28, 3: 26}      # `tam` de fichas y tiras
 NIVEL3 = 26                      # nada con texto baja de aquí (px del mundo a escala 1, o de pantalla en una ventana); va en Plex Mono SemiBold
 LETRA_SELLO = 28                 # la letra de un sello, px de pantalla al caer (§24.1)
-FAMILIAS_POR_NIVEL = {1: "imprenta", 2: "maquina", 3: "mono"}
-FAMILIAS = False                 # la bandera (apagada); `riel_motor` la enciende con `--familias`    # §6.8 de la auditoría: solo con la bandera `--familias` (muestra, no episodio)
+# las familias por nivel (§24.7) quedaron descartadas por Gerson el 3 dic: las cifras en letra de máquina pierden peso
 ETIQUETA = 26                    # tamaño base de la etiqueta pegada a un objeto (nombre: × 1,3 = 34)
 PRESUPUESTO = 5                  # piezas encendidas a la vez en el corcho: 1 sujeto + 2 datos + 1 relación + 1 lugar
 TEXTOS_VENTANA = 4               # carteles encendidos a la vez en una ventana: 1 título + 2 datos + 1 fuente
@@ -664,7 +663,7 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
     vive = lambda c: (max(a, c.get("en", 0)), min(b, c.get("sale", 9e9)))     # noqa: E731
     juntos = lambda u, v: min(u[1], v[1]) - max(u[0], v[0]) >= 0.4              # noqa: E731
     cuenta = [c for c in capas if not (paneo and not c.get("fija"))]
-    # 1 · tres niveles; la clase de dato (cómo entra, §24.4); con la bandera de familias, la familia por nivel (muestra)
+    # 1 · tres niveles; la clase de dato (cómo entra, §24.4)
     for c in cuenta:
         if c.get("tipo") == "texto" and not c.get("clave") and len("".join(_lineas(c.get("texto")))) > 1:
             nv = nivel_ventana(c.get("size", 40))
@@ -677,8 +676,6 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
                     c["clase"] = k
             elif c.get("clase") is None:
                 c.pop("clase", None)
-            if FAMILIAS and c.get("fuente") in ("imprenta", "maquina", "mono"):
-                c["fuente"] = FAMILIAS_POR_NIVEL[numero_nivel(c["size"])]
         if c.get("etiqueta") and c["etiqueta"].get("size") != ETIQUETA:
             c["etiqueta"]["size"] = ETIQUETA
             n["tamanos"] += 1

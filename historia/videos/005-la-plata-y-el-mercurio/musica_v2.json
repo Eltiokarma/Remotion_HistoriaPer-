@@ -260,8 +260,8 @@
    },
    {
     "archivo": "s05-m2c.mp3",
-    "desde_s": 133.3,
-    "dura_s": 14.67,
+    "desde_s": 133.3333,
+    "dura_s": 14.63,
     "mb": 0.24
    }
   ],
@@ -370,11 +370,11 @@
     "escena_desde": 19.9,
     "escena_hasta": 88.77,
     "estados": [
+     "bajo",
      "pico",
-     "presente",
-     "protagonista"
+     "presente"
     ],
-    "motivo": "el veredicto acumula peso desde la reja; golpe del tambor con «lo acusaron»; sube en el respiro del soborno; pico bajo la cita y corte en seco",
+    "motivo": "el veredicto acumula peso desde la reja; golpe del tambor con «lo acusaron»; presente en el respiro del soborno (con tope); pico bajo la cita y corte en seco",
     "lufs_fragmento": -12.9
    },
    {
@@ -391,7 +391,7 @@
    }
   ],
   "motivo": "Para que el silencio de «y perdió» se sienta, la música tiene que estar presente justo antes; lo que se corta tiene que oírse.",
-  "estado": "presente (tensión) → golpe → protagonista en el respiro → pico → silencio → ausente → bajo (arpa) → ausente",
+  "estado": "presente (tensión) → golpe → presente en el respiro → pico → silencio → ausente → bajo (arpa) → ausente",
   "voz_lufs": -16.1,
   "dur": 164.17
  },
