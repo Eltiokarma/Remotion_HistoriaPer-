@@ -755,3 +755,23 @@ Procedencia de las imágenes nuevas, pasada desde `recursos_v5.md` (ahí están 
 | `H5/locaciones/juicio-residencia.jpg`, `H5/fig-acreedores-lima.png` | 23, 37 | `ef488b8d-…` · `5775b324-…` | Texto a imagen | Figuras genéricas, no personas reales. sin cotejo de detalle |
 
 Los ids completos de cada job están en la tabla principal de este archivo.
+
+## Sonido desde Higgsfield (3 de diciembre de 2026)
+
+Registro completo, archivo por archivo (identificador del catálogo o job y prompt, duración, LUFS, pico):
+[`recursos_sonido_2026-12-03.md`](recursos_sonido_2026-12-03.md). Ejecuta las listas 1 y 3 de
+[`auditoria_sonido_2026-12-03.md`](auditoria_sonido_2026-12-03.md). Nada está montado todavía.
+
+- **Música:** Higgsfield no ofrece Suno a esta cuenta (`Model not found: suno`). Ocho candidatas, una por pista, con
+  **ElevenLabs Music v2.5** vía Higgsfield, instrumental, con el STYLE y el LYRICS de `musica/prompts-suno-ep1-a-ep4.md`
+  (§2 y §3) y de la auditoría (§7.3) en un solo texto: `ep1-tension`, `ep1-respiro`, `ep1-recorrido`, `ep1-golpe`,
+  `ep1-rebelion`, `ep1-cierre`, `tema-canal` y `serie-mascotas`, en `historia/musica/suno/<pista>-c1.mp3` (MP3 128 kb/s; fuera de
+  git; respaldo en la biblioteca de Higgsfield, jobs en el registro). 146,09 créditos. Pendiente de que Gerson apruebe el cambio
+  de Suno a ElevenLabs Music y elija de oído.
+- **Ambientes (23) y efectos (72)** en `public/compartido/audio/ambiente/higgsfield/` y `public/compartido/audio/sfx/higgsfield/`:
+  77 del catálogo de **Epidemic Sound** vía Higgsfield (61 descargas, 0 créditos) y 18 generados con **Mirelo**
+  (`mirelo_text_to_audio`, 31,63 créditos con 3 tomas descartadas). Cubren los 44 pedidos del Ep. 1 y los 11 del Ep. 2
+  (`e2-…`). Ambientes en bucle a −30 LUFS; efectos sin silencio inicial y con pico a −1,5 dBFS.
+- **Licencia:** la herramienta de descarga dice que «one download covers one track in one video»: lo bajado vale para el
+  Ep. 1 (y `e2-…` para el Ep. 2); otro video tiene que volver a bajarlo. Uso comercial del catálogo de Epidemic Sound dentro de
+  Higgsfield y términos de las salidas de Mirelo y ElevenLabs Music en el plan Plus: **[VERIFICAR antes de publicar]**.
