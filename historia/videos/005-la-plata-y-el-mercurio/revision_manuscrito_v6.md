@@ -127,3 +127,48 @@ Todas las frases propuestas quedan en 25 palabras o menos (la más larga, 9.17, 
 **No doy fe.** Quedan 0 altas y 5 medias (6.6, 6.7, 9.11, 9.15 y 9.17), más 5 bajas (6.3, 6.5, 6.8, 9.14 y 9.16). Con los cambios 1 a 4 y 6 a 10 aplicados tal como están arriba, las cifras y las citas quedan como en el libro y no veo otra falla que impida dar fe; aun así, la fe la da otra pasada sobre el texto ya corregido.
 
 **Lección para quien escribe:** las dos medias de cifras tienen la misma raíz. Una razón entre dos magnitudes se dice con «equivale a», nunca con un verbo que suma o que hace a una parte de la otra («costaba otros», «son»), y la cantidad se nombra siempre con el mismo término («lo desviado», «los dos millones»), no con «la corrupción» ni con «la plata».
+
+---
+
+## Segunda pasada, sobre el texto final
+
+**Fecha:** 3 de diciembre de 2026 · **Quién:** la misma pasada independiente (otro agente), con el mismo método.
+**Texto:** `guion-v6.md`. En la ESC 6, el VO desde «Madrid ya había aceptado relevarlo»; en la ESC 9, todo el VO. Las frases que no cambiaron respecto de la primera pasada mantienen su veredicto: 6.2, 6.9, 9.1 a 9.10 menos 9.3, y 9.12.
+
+```
+ACTA · 005 · segunda pasada · 3 de diciembre de 2026
+Frases que cambiaron y se cotejaron: 15 (8 de la ESC 6, 7 de la ESC 9)
+Altas: 0 · Medias: 0 · Bajas: 1 (más una sugerencia opcional)
+Frase más larga: 25 palabras (cierre de la ESC 9); ninguna pasa de 25.
+```
+
+| # | Frase final | Qué la respalda | Comentario | Veredicto |
+|---|---|---|---|---|
+| 6.1 | «Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.» | p. 90 | El pluscuamperfecto ya no deja oír el relevo como posterior a «dejó el Perú». 19 palabras. | RESPALDADA |
+| 6.3 | «La carta no iba dirigida a un juez ni al rey: iba dirigida al propio Amat.» | p. 90; n. 74 («Copia de Ulloa a Amat») | Afirma solo el destinatario. | RESPALDADA |
+| 6.4 | «En ella le enumeraba los delitos que Amat, siendo virrey, había dejado pasar sin castigo.» | p. 90: «los delitos que había permitido quedaran sin castigo» | «Dejado pasar sin castigo» equivale a «permitido quedaran sin castigo». «Siendo virrey» es una glosa que no agrega datos. 15 palabras. | RESPALDADA |
+| 6.5a | «Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.» | n. 74 («incluido en Amat a Consejo, Lima, 3 de marzo de 1765») | «Madrid» por «Consejo» (de Indias): de memoria, por confirmar, como en la primera pasada. | RESPALDADA |
+| 6.5b | «Junto con la copia, Amat subrayaba «la mala conducta de Ulloa» y pedía que un hecho así no quedara sin castigo.» | n. 74: «subrayando "la mala conducta de Ulloa y la necesidad que hay de que un hecho igual no quede sin castigo"» | Lo que va entre comillas es textual. «Un hecho así» parafrasea, sin comillas, «un hecho igual», y es fiel. 21 palabras. | RESPALDADA |
+| 6.6 | «Así, el virrey al que Ulloa acusaba de dejar delitos sin castigo pedía castigo para Ulloa.» | p. 90 y n. 74, puestas una junto a otra | Es lectura nuestra (la ironía) y descansa en dos hechos que constan. Ya no hay duda sobre quién es quién: «el virrey» solo puede ser Amat y el castigo se pide para Ulloa. 16 palabras. | LECTURA NUESTRA (aceptable) |
+| 6.7 | «En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.» | p. 90: «En venganza, Amat apresó a Juan de Alasta, partidario y fiador de Ulloa» | «Que seguía en el Perú» se deduce de que lo apresó el virrey del Perú. Ya no se afirma ningún motivo ni ningún orden respecto de la copia de 1765. La fecha de la prisión sigue [VERIFICAR] en Brown (2004), pero la voz no la dice. | RESPALDADA |
+| 6.8 | «Alasta era también el fiador de Ulloa: el que respondía por él con sus bienes.» | p. 90 | «Él» es Ulloa, y se entiende. 15 palabras. | RESPALDADA |
+| 9.3 | «Y advierte que su cálculo es provisional y conservador: hecho por lo bajo.» | p. 122: «estimar provisionalmente, de modo conservador» | La glosa es fiel: un estimado conservador peca por lo bajo. Pero **«hecho por lo bajo» se puede oír como «hecho a escondidas»** («decir algo por lo bajo»), y este es un episodio sobre corrupción. | CORREGIR (Baja) |
+| 9.11 | «Es decir: por cada diez pesos que gastaba el gobierno, lo desviado equivalía a casi seis, aparte de esos diez.» | Cuadro 1.2, col. V: 59 %; p. 122: «Todos estos eran fondos desviados de fines públicos hacia ganancias privadas» | Ver el análisis debajo de la tabla. 20 palabras. | LECTURA NUESTRA (aceptable) |
+| 9.13 | «Quiroz lo estima a partir de la plata que salía de las minas: unos cuarenta y ocho millones de pesos.» | Cuadro 1.2, col. I («Producción de plata») y II (I/0,1); nota a | «Que salía de las minas» quita la ambigüedad entre el metal y el dinero, y es exacto: es producción de plata. El supuesto del 10 % sigue en pantalla. 20 palabras. | RESPALDADA |
+| 9.14 | «Contra esa medida, los mismos dos millones equivalían a cuatro de cada cien pesos.» | Cuadro 1.2, col. VI: 4 % (2,0 ÷ 48 = 4,17 %) | Sin «que producía el virreinato» la frase queda bien: «contra esa medida» ya dice la base. 14 palabras. | RESPALDADA |
+| 9.15 | «No son dos resultados que se contradicen: son los mismos dos millones, medidos contra dos cosas de tamaño muy distinto.» | — | El término clave se repite igual. | RESPALDADA |
+| 9.16 | «Las otras décadas del episodio se calculan igual, con las mismas dos medidas.» | Cuadro 1.2, de 1750 a 1819 | Ya no se puede oír como «dan lo mismo». | RESPALDADA |
+| 9.17 | «Entonces, según la cuenta de Quiroz, mientras Ulloa denunciaba el abuso, lo desviado en todo el virreinato equivalía a más de la mitad del gasto.» | Cuadro 1.2: 59 % y 55 % | La atribución y el alcance son correctos. 25 palabras, en el tope. | RESPALDADA |
+
+**Sobre «aparte de esos diez» (9.11).** Afirma algo que el cuadro no dice con todas sus letras, porque el cuadro solo da una razón (IV/III): que los seis pesos no están dentro de los diez del gasto. Aun así, es la lectura que se sigue de la definición de Quiroz. Lo que suma son «fondos desviados de fines públicos» (p. 122), y por eso no son gasto público. Tres de sus cuatro pisos ni siquiera entraron a la caja: el premio y lo que exprimían los cargos lo pagaban particulares; las deudas sin cobrar y las «rentas no recabadas» nunca se cobraron. Lo que pedí en la primera pasada se cumple: «aparte» no dice que los seis salieran de la caja, solo que no forman parte del gasto. Hay un matiz que no cambia el veredicto: la nota del cuadro 1.1 dice que el piso II se estimó «en base a los costos administrativos totales». Esa es la base del cálculo, no una prueba de que ese dinero esté dentro del gasto. **No dice de más.**
+
+Solo queda una observación de oído, opcional y que no condiciona la fe: la frase termina en «diez», así que la última cifra que se oye no es la del resultado. Si se quiere que cierre en el término clave: «Es decir: por cada diez pesos que gastaba el gobierno, se desviaban casi seis más, por fuera de ese gasto.» (20 palabras).
+
+**Cambio propuesto (Baja):**
+- Antes: «Y advierte que su cálculo es provisional y conservador: hecho por lo bajo.»
+- Después: «Y advierte que su cálculo es provisional y conservador: calculado por lo bajo.»
+- Si se quiere evitar del todo el «por lo bajo»: «Y advierte que su cálculo es provisional y conservador: prefiere quedarse corto.»
+
+**Sigue pendiente, sin cambiar la voz:** reasignar en la tabla de piezas de la ESC 9 la pieza `ENTRE 1,3 Y 2,3 MILLONES` (pasa a `2,0 MILLONES · 1750-1759`) y las anclas que ya no existen. La prisión de Alasta queda [VERIFICAR] en Brown (2004), aunque la voz no da su fecha.
+
+**Doy fe** del texto final de la ESC 6 (desde «Madrid ya había aceptado relevarlo») y de la ESC 9: 0 altas y 0 medias. Queda una baja («hecho por lo bajo») que recomiendo corregir antes de grabar.

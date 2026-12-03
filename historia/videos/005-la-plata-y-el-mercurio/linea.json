@@ -1,7 +1,7 @@
 {
  "episodio": "005-la-plata-y-el-mercurio",
- "version": "v4 (2026-12-01), con la pasada del Escribano y el recotejo de las pp. 59-104 con la parte 1 del libro",
- "guion": "guion-v5.md",
+ "version": "v4 (2026-12-01), con la pasada del Escribano y el recotejo de las pp. 59-104 con la parte 1 del libro · v6 (ESC 6 y ESC 9: guion-v6.md, 3 de diciembre de 2026)",
+ "guion": "guion-v6.md",
  "nota": "Línea de tiempo del Ep. 1 (DIRECCION_EXPEDIENTE.md §17.2). Fuente única del riel: el animatic la lee. La forma es la del esquema de `src/components/expediente/Linea.tsx` y de `leer_linea()` en `scripts/expediente_lib.py`: `fecha` es siempre un año de cuatro cifras (o año y mes), `hasta` es un número o null (no nulo = barra), `precision` dice cómo se escribe la fecha (`decada` → DÉCADA DE…, `aprox` → HACIA…), `rotulo` y `barra` son el texto de la etiqueta, y `verificar` lleva el motivo por el que un hito no puede ir a un render final. `ancla_voz` es una frase exacta de la voz de guion-v4.md: la pieza entra en esa frase o hasta 0,5 s después, nunca antes (§17.3). Varias piezas de un hito entran cada una con su palabra: el detalle está en «Piezas y anclas» del guion. Carril: arriba = personas y lo que hicieron; abajo = papeles, leyes y cifras. Campos propios de este archivo, que el esquema ignora: `escena`, `tramo`, `nota`.",
  "desde": 1560,
  "hasta": 1826,
@@ -414,14 +414,13 @@
    "hasta": 1819,
    "carril": "abajo",
    "piezas": [
-    "siete-barras-cuadro-1-2",
-    "diez-monedas"
+    "siete-barras-cuadro-1-2"
    ],
-   "ancla_voz": "En los años de este episodio, según la década, la corrupción costó el equivalente a entre tres y seis de cada diez pesos del gasto.",
+   "ancla_voz": "Las otras décadas del episodio se calculan igual, con las mismas dos medidas.",
    "escena": "ESC 9",
    "tramo": "t6",
    "fuente": "Quiroz p. 125, cuadro 1.2",
-   "nota": "Siete barras, una por década, apoyadas en el riel. Cruza los tramos t4 a t6."
+   "nota": "v6: Siete barras, una por década, apoyadas en el riel, con el % del gasto arriba y el del PBI abajo; entran después de la explicación con una sola década (1750-1759). Cruza los tramos t4 a t6."
   },
   {
    "id": "h-vega-1755",
@@ -558,6 +557,21 @@
    "fuente": "Quiroz pp. 87-88"
   },
   {
+   "id": "h-orden-madrid-1764",
+   "fecha": "1764-07",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "orden-real-sello",
+    "tira-orden-madrid"
+   ],
+   "ancla_voz": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+   "escena": "ESC 6",
+   "tramo": "t4",
+   "fuente": "Quiroz p. 90 («En julio de 1764, Ulloa recibió la orden de viajar a Cuba… Al virrey Amat se le ordenó no interferir con la partida de Ulloa») y n. 73",
+   "nota": "v6 (3 de diciembre de 2026). El mes es el de la orden a Ulloa; el libro no fecha aparte la orden a Amat: se dice en la misma oración."
+  },
+  {
    "id": "h-carta-panama-1764",
    "fecha": "1764",
    "hasta": null,
@@ -566,10 +580,26 @@
     "ficha-panama",
     "flecha-ultima-carta"
    ],
-   "ancla_voz": "Desde Panamá, Ulloa le escribió una última carta al propio Amat, y en ella le enumeró los delitos que Amat, como virrey, había dejado sin castigo.",
+   "ancla_voz": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
    "escena": "ESC 6",
    "tramo": "t4",
-   "fuente": "Quiroz p. 90 y n. 74 (Panamá, 5 de diciembre de 1764)"
+   "fuente": "Quiroz p. 90 y n. 74 (Panamá, 5 de diciembre de 1764)",
+   "nota": "v6: la carta va dirigida al propio Amat, no a un juez ni al rey; enumera los delitos que Amat había dejado pasar sin castigo (Q, p. 90)."
+  },
+  {
+   "id": "h-copia-consejo-1765",
+   "fecha": "1765-03-03",
+   "hasta": null,
+   "carril": "abajo",
+   "piezas": [
+    "copia-con-nota",
+    "ficha-amat-al-consejo"
+   ],
+   "ancla_voz": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+   "escena": "ESC 6",
+   "tramo": "t4",
+   "fuente": "Quiroz n. 74 («Copia de Ulloa a Amat, Panamá, 5 de diciembre de 1764, incluido en Amat a Consejo, Lima, 3 de marzo de 1765, subrayando «la mala conducta de Ulloa y la necesidad que hay de que un hecho igual no quede sin castigo»», Gobierno, Lima, leg. 775, AGI)",
+   "nota": "v6. La voz no dice si la copia fue antes o después de la prisión de Alasta: el libro no fecha la prisión."
   },
   {
    "id": "h-deja-peru-1764",
@@ -819,7 +849,7 @@
     "flecha-preso-en-venganza",
     "sello-preso"
    ],
-   "ancla_voz": "En venganza, Amat metió preso a Juan de Alasta, el fiador de Ulloa: el que respondía por él con sus bienes.",
+   "ancla_voz": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
    "escena": "ESC 6",
    "tramo": "t4",
    "fuente": "Quiroz p. 90",

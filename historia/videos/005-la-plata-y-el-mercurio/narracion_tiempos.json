@@ -540,7 +540,7 @@
   ]
  },
  "s06": {
-  "duracion": 102.45,
+  "duracion": 139.165,
   "frases": [
    {
     "texto": "Por eso, en octubre de mil setecientos sesenta, Ulloa metió presos a los veedores, los encargados de vigilar la mina, y los acusó de permitir que se explotara de forma peligrosa.",
@@ -551,91 +551,133 @@
    {
     "texto": "Los detenidos tenían defensores con contactos en la corte del virrey.",
     "desde": 12.06,
-    "hasta": 15.58,
+    "hasta": 15.56,
     "cubre": 1.0
    },
    {
     "texto": "A fines de mil setecientos sesenta y uno, un juez de Lima llegó de visita, soltó a los presos y cortó su proceso.",
-    "desde": 16.14,
+    "desde": 16.12,
     "hasta": 22.74,
     "cubre": 1.0
    },
    {
     "texto": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
     "desde": 23.94,
-    "hasta": 28.38,
+    "hasta": 28.4,
     "cubre": 1.0
    },
    {
     "texto": "Las primeras decisiones fueron a su favor.",
-    "desde": 28.88,
-    "hasta": 30.84,
+    "desde": 28.9,
+    "hasta": 30.86,
     "cubre": 1.0
    },
    {
     "texto": "Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado.",
-    "desde": 31.28,
-    "hasta": 39.4,
+    "desde": 31.3,
+    "hasta": 39.42,
     "cubre": 1.0
    },
    {
     "texto": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-    "desde": 40.9,
-    "hasta": 47.88,
+    "desde": 40.92,
+    "hasta": 47.9,
     "cubre": 0.95
    },
    {
     "texto": "Eso es lo que Ulloa escribió a Madrid.",
-    "desde": 48.36,
-    "hasta": 50.34,
+    "desde": 48.38,
+    "hasta": 50.36,
     "cubre": 1.0
    },
    {
     "texto": "Si es cierto, el cargo de gobernador de Huancavelica tenía un precio que no figuraba en ningún papel: diez mil pesos, y los cobraba el virrey, para su bolsillo.",
-    "desde": 50.82,
-    "hasta": 60.16,
+    "desde": 50.84,
+    "hasta": 60.18,
     "cubre": 0.9655172413793104
    },
    {
     "texto": "Ulloa pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio de continuos desabrimientos».",
-    "desde": 61.66,
-    "hasta": 68.1,
+    "desde": 61.68,
+    "hasta": 68.12,
     "cubre": 1.0
    },
    {
     "texto": "En mil setecientos sesenta y cuatro dejó el Perú.",
-    "desde": 68.54,
-    "hasta": 70.92,
+    "desde": 68.58,
+    "hasta": 70.96,
     "cubre": 1.0
    },
    {
     "texto": "Quiroz lo resume así: «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales,",
-    "desde": 71.92,
-    "hasta": 79.44,
+    "desde": 71.96,
+    "hasta": 79.46,
     "cubre": 1.0
    },
    {
     "texto": "y perdió».",
-    "desde": 80.1,
-    "hasta": 80.62,
+    "desde": 80.14,
+    "hasta": 80.66,
     "cubre": 1.0
    },
    {
-    "texto": "Desde Panamá, Ulloa le escribió una última carta al propio Amat, y en ella le enumeró los delitos que Amat, como virrey, había dejado sin castigo.",
-    "desde": 82.92,
-    "hasta": 91.66,
+    "texto": "Madrid ya había aceptado relevarlo, y al virrey Amat le había ordenado no interferir con la partida de Ulloa.",
+    "desde": 83.22,
+    "hasta": 89.68,
     "cubre": 1.0
    },
    {
-    "texto": "En venganza, Amat metió preso a Juan de Alasta, el fiador de Ulloa: el que respondía por él con sus bienes.",
-    "desde": 92.22,
-    "hasta": 98.5,
+    "texto": "Ya fuera del Perú, desde Panamá, Ulloa le escribió una última carta.",
+    "desde": 90.24,
+    "hasta": 94.84,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La carta no iba dirigida a un juez ni al rey: iba dirigida al propio Amat.",
+    "desde": 95.32,
+    "hasta": 100.1,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En ella le enumeraba los delitos que Amat, siendo virrey, había dejado pasar sin castigo.",
+    "desde": 100.58,
+    "hasta": 105.8,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Quiroz la cita a partir de una copia que el propio Amat mandó a Madrid.",
+    "desde": 107.0,
+    "hasta": 110.64,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Junto con la copia, Amat subrayaba «la mala conducta de Ulloa» y pedía que un hecho así no quedara sin castigo.",
+    "desde": 111.02,
+    "hasta": 118.02,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Así, el virrey al que Ulloa acusaba de dejar delitos sin castigo pedía castigo para Ulloa.",
+    "desde": 118.46,
+    "hasta": 124.06,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En venganza, Amat metió preso a un partidario de Ulloa que seguía en el Perú: Juan de Alasta.",
+    "desde": 125.26,
+    "hasta": 130.6,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Alasta era también el fiador de Ulloa: el que respondía por él con sus bienes.",
+    "desde": 130.98,
+    "hasta": 135.32,
     "cubre": 1.0
    },
    {
     "texto": "En la cárcel, Alasta mostró señales de locura.",
-    "desde": 99.12,
-    "hasta": 101.98,
+    "desde": 135.72,
+    "hasta": 138.54,
     "cubre": 1.0
    }
   ]
@@ -843,66 +885,108 @@
   ]
  },
  "s09": {
-  "duracion": 63.75,
+  "duracion": 101.97,
   "frases": [
    {
     "texto": "Por eso Quiroz no buscó condenas: sacó la cuenta.",
     "desde": 0.3,
-    "hasta": 3.5,
+    "hasta": 3.48,
     "cubre": 1.0
    },
    {
     "texto": "Primero suma lo desviado: el premio del virrey, lo que sacaban los cargos, las deudas sin cobrar y los impuestos perdidos por el contrabando.",
-    "desde": 4.5,
-    "hasta": 12.56,
+    "desde": 4.48,
+    "hasta": 12.7,
     "cubre": 1.0
    },
    {
-    "texto": "Después compara esa suma con lo que gastaba el virreinato y con el tamaño de toda su economía, el PBI.",
-    "desde": 13.0,
-    "hasta": 18.76,
+    "texto": "Y advierte que su cálculo es provisional y conservador: calculado por lo bajo.",
+    "desde": 13.2,
+    "hasta": 17.58,
     "cubre": 1.0
    },
    {
-    "texto": "Para la colonia, estima el PBI a partir de la plata.",
-    "desde": 19.16,
-    "hasta": 22.24,
+    "texto": "Tomemos una sola década: la de mil setecientos cincuenta, cuando Ulloa llegó a Huancavelica.",
+    "desde": 19.08,
+    "hasta": 24.38,
     "cubre": 1.0
    },
    {
-    "texto": "Y advierte que su cálculo del costo es provisional y conservador.",
-    "desde": 22.6,
-    "hasta": 26.02,
-    "cubre": 1.0
-   },
-   {
-    "texto": "En los años de este episodio, según la década, la corrupción costó el equivalente a entre tres y seis de cada diez pesos del gasto.",
-    "desde": 27.52,
-    "hasta": 34.96,
-    "cubre": 1.0
-   },
-   {
-    "texto": "En la mayoría de esas décadas eran unos dos millones de pesos al año.",
-    "desde": 36.96,
-    "hasta": 40.52,
+    "texto": "En esa década, lo desviado sumó, en promedio, unos dos millones de pesos al año.",
+    "desde": 24.88,
+    "hasta": 29.8,
     "cubre": 1.0
    },
    {
     "texto": "Por cuenta nuestra, eso alcanzaba para el sueldo de un año de diez mil trabajadores libres de la mina.",
-    "desde": 40.8,
-    "hasta": 46.0,
+    "desde": 30.24,
+    "hasta": 35.68,
+    "cubre": 0.9473684210526315
+   },
+   {
+    "texto": "¿Eso es mucho o poco?",
+    "desde": 37.18,
+    "hasta": 38.6,
     "cubre": 1.0
    },
    {
-    "texto": "Frente a toda la economía, la proporción era mucho menor: entre dos y cinco de cada cien pesos.",
-    "desde": 47.5,
-    "hasta": 53.2,
+    "texto": "Depende de contra qué se mida, y Quiroz lo mide contra dos cosas.",
+    "desde": 39.12,
+    "hasta": 42.78,
     "cubre": 1.0
    },
    {
-    "texto": "Entonces, según la cuenta de Quiroz, en los años en que Ulloa denunciaba el abuso, ese abuso costaba el equivalente a más de la mitad de lo que gastaba el virreinato.",
-    "desde": 54.4,
-    "hasta": 63.48,
+    "texto": "La primera es el gasto: todo lo que gastaba en un año el gobierno del virreinato.",
+    "desde": 43.78,
+    "hasta": 48.16,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Eran unos tres millones y medio de pesos al año.",
+    "desde": 48.56,
+    "hasta": 51.2,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Es decir: por cada diez pesos que gastaba el gobierno, lo desviado equivalía a casi seis, aparte de esos diez.",
+    "desde": 51.6,
+    "hasta": 58.36,
+    "cubre": 1.0
+   },
+   {
+    "texto": "La segunda es mucho más grande: el PBI, todo lo que producía el virreinato en un año.",
+    "desde": 60.36,
+    "hasta": 66.02,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Quiroz lo estima a partir de la plata que salía de las minas: unos cuarenta y ocho millones de pesos.",
+    "desde": 66.4,
+    "hasta": 71.72,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Contra esa medida, los mismos dos millones equivalían a cuatro de cada cien pesos.",
+    "desde": 72.16,
+    "hasta": 77.3,
+    "cubre": 1.0
+   },
+   {
+    "texto": "No son dos resultados que se contradicen: son los mismos dos millones, medidos contra dos cosas de tamaño muy distinto.",
+    "desde": 78.8,
+    "hasta": 85.78,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Las otras décadas del episodio se calculan igual, con las mismas dos medidas.",
+    "desde": 87.78,
+    "hasta": 92.02,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Entonces, según la cuenta de Quiroz, mientras Ulloa denunciaba el abuso, lo desviado en todo el virreinato equivalía a más de la mitad del gasto.",
+    "desde": 93.02,
+    "hasta": 101.54,
     "cubre": 1.0
    }
   ]

@@ -792,7 +792,7 @@ La escena se reescribe entera (nota de Gerson al A6). La idea que faltaba: **una
 **VO:**
 Por eso Quiroz no buscó condenas: sacó la cuenta. [PAUSA 1s]
 
-Primero suma lo desviado: el premio del virrey, lo que sacaban los cargos, las deudas sin cobrar y los impuestos perdidos por el contrabando. [PAUSA 0,6s] Y advierte que su cálculo es provisional y conservador: hecho por lo bajo. [PAUSA 1,5s]
+Primero suma lo desviado: el premio del virrey, lo que sacaban los cargos, las deudas sin cobrar y los impuestos perdidos por el contrabando. [PAUSA 0,6s] Y advierte que su cálculo es provisional y conservador: calculado por lo bajo. [PAUSA 1,5s]
 
 Tomemos una sola década: la de mil setecientos cincuenta, cuando Ulloa llegó a Huancavelica. [PAUSA 0,5s] En esa década, lo desviado sumó, en promedio, unos dos millones de pesos al año. [PAUSA 0,6s] Por cuenta nuestra, eso alcanzaba para el sueldo de un año de diez mil trabajadores libres de la mina. [PAUSA 1,5s]
 
@@ -810,7 +810,7 @@ Las otras décadas del episodio se calculan igual, con las mismas dos medidas. [
 
 | # | Frase | Por qué | Fuente |
 |---|---|---|---|
-| 3 | «…provisional y conservador: hecho por lo bajo.» | El lector en frío oyó «conservador» como postura política | Q, p. 122 («estimar provisionalmente, de modo conservador») |
+| 3 | «…provisional y conservador: calculado por lo bajo.» | El lector en frío oyó «conservador» como postura política | Q, p. 122 («estimar provisionalmente, de modo conservador») |
 | 4-5 | «Tomemos una sola década…» · «En esa década, lo desviado sumó, en promedio, unos dos millones de pesos al año.» | Se ancla la explicación en una década con sus números, en vez de dos rangos | Q, p. 125, cuadro 1.2, 1750-1759: costo 2,0 (promedio anual por década) |
 | 7-8 | «¿Eso es mucho o poco?» · «Depende de contra qué se mida, y Quiroz lo mide contra dos cosas.» | Señal de estructura: anuncia que vienen dos medidas | Q, p. 123 |
 | 9-11 | «La primera es el gasto…» · «Eran unos tres millones y medio…» · «…lo desviado equivalía a casi seis, aparte de esos diez.» | Se define el gasto antes de usarlo; «aparte de esos diez» dice que es una comparación de tamaños, no una parte del gasto | Q, p. 123 («cifras confiables de los gastos fiscales totales», n. 154); cuadro 1.2: 3,4 y 59 % |
