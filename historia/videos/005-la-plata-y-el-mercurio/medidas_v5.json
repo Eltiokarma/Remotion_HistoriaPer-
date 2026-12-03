@@ -706,16 +706,20 @@
  "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/locaciones/recorrido-mina-almacen.jpg": {
   "tam": [
    10640,
-   1648
+   1646
   ],
   "costuras_x": [
-   3428,
-   7101
+   3570,
+   6965
   ],
   "desfase_vertical_px": [
    0,
-   -16,
-   -48
+   0,
+   -2
+  ],
+  "filas_recortadas": [
+   0,
+   2
   ]
  },
  "compartido/imagenes/expediente/escenarios/mineria/mineral-molido.png": [
