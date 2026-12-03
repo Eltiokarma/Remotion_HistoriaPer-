@@ -102,5 +102,13 @@
   "lufs": -30.45,
   "pico": -20.01,
   "huella": "8778f0f43f8c3d09"
+ },
+ "higgsfield/14-murmullo-juicio": {
+  "cruce_s": 1.5,
+  "dura_antes": 20.0,
+  "dura": 18.5,
+  "lufs": -30.44,
+  "pico": -10.11,
+  "huella": "688a23f05316f926"
  }
 }

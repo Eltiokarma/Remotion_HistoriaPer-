@@ -379,11 +379,16 @@ def mide(capas, filas, fps, total, escenas_json: Path, tmp: Path) -> dict:
             causa = "dentro de la frase"
         detalle.append({"t": mmss(t), "escena": f["e"]["id"], "s_escena": round(ts, 1), "causa": causa})
     # los efectos: ningún pico sobre −6 dBFS; ninguno encima de una palabra a menos de 6 dB de la voz (ventanas de 100 ms)
-    picos, tapan = [], []
+    # (salvo las excepciones declaradas en `sonido_spotting.PICO_EXCEPCION`, que se informan aparte mientras no pasen de su pico)
+    from sonido_spotting import PICO_EXCEPCION
+    picos, excepciones, tapan = [], [], []
     db_v100 = nivel_db(capas["voz"], 0.1, 0.05)
     for t0, sid, nombre, en, y in capas.get("_eventos", []):
         pk = 20 * math.log10(float(np.abs(y).max()) + 1e-9)
-        if pk > -6:
+        if nombre in PICO_EXCEPCION and pk > -6:
+            tope, motivo = PICO_EXCEPCION[nombre]
+            (excepciones if pk <= tope + 0.3 else picos).append({"escena": sid, "en": en, "efecto": nombre, "pico_dbfs": round(pk, 1), "tope": tope, "motivo": motivo})
+        elif pk > -6:
             picos.append({"escena": sid, "en": en, "efecto": nombre, "pico_dbfs": round(pk, 1)})
         d_e = nivel_db(y, 0.1, 0.05)
         k0 = int(t0 / 0.05)
@@ -398,7 +403,7 @@ def mide(capas, filas, fps, total, escenas_json: Path, tmp: Path) -> dict:
                     peor = (round(en + k_ * 0.05 + 0.05, 2), m_)
         if peor:
             tapan.append({"escena": sid, "en": en, "efecto": nombre, "s_escena": peor[0], "efecto_sobre_voz_db": peor[1]})
-    return {"efectos_pico_sobre_6db": picos, "efectos_tapan_voz": tapan, "efectos_total": len(capas.get("_eventos", [])),
+    return {"efectos_pico_sobre_6db": picos, "efectos_pico_excepcion": excepciones, "efectos_tapan_voz": tapan, "efectos_total": len(capas.get("_eventos", [])),
             "subidas_detalle": detalle, "lufs_integrado": I, "lra": LRA, "duracion": mmss(total / fps), "subidas_8db": len(sube),
             "subidas_por_minuto": round(len(sube) / (total / fps / 60), 2), "subidas_en": [mmss(s) for s in sube],
             "escenas": por, "huecos": huecos, "tarjeta_final": tarjeta, "silencio": sil}
@@ -428,7 +433,7 @@ if __name__ == "__main__":
         print("  subidas por causa:", dict(Counter(d["causa"] for d in r["subidas_detalle"])))
         for e in r["escenas"]:
             print(f"  {e['escena']} ambiente bajo voz {e['ambiente_bajo_voz_lufs']}  sin voz {e['ambiente_sin_voz_lufs']}  cobertura {e['cobertura_ambiente']} %  efectos {e['efectos']}")
-        print(f"  efectos: {r['efectos_total']}; pico sobre −6 dBFS: {r['efectos_pico_sobre_6db']}; encima de la voz (< 6 dB): {r['efectos_tapan_voz']}")
+        print(f"  efectos: {r['efectos_total']}; pico sobre −6 dBFS: {r['efectos_pico_sobre_6db']}; excepciones declaradas: {[(x['escena'], x['en'], x['efecto'], x['pico_dbfs']) for x in r['efectos_pico_excepcion']]}; encima de la voz (< 6 dB): {r['efectos_tapan_voz']}")
         print("  huecos (< −55 dBFS, ≥ 0,3 s):", r["huecos"])
         print("  tarjeta final:", r["tarjeta_final"])
         print("  silencio:", r["silencio"])
