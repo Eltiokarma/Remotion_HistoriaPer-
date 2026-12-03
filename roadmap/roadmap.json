@@ -2748,13 +2748,17 @@
       "prevista": null,
       "real": null,
       "bloqueo": "ElevenLabs ya está conectado (la síntesis responde), pero Gerson pidió el 2026-12-03 no usarlo por los pocos créditos. La narración no puede pasar a Higgsfield (CLAUDE.md §1.1·1). Espera a que Gerson recargue créditos o lo autorice.",
-      "evidencia": [],
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/prueba_voz_higgsfield_2026-12-03.md",
+        "historia/videos/002-saqueo-patriota/medir_tono.py"
+      ],
       "tiempo": {
         "humano_min": null,
         "agente": null,
         "render_s": null,
         "maquina": null
-      }
+      },
+      "nota": "Prueba en Higgsfield del 2026-12-03 (elevenlabs_v4 con un clon de prueba): la candidata A («…lo que se llevó cada uno y lo que le pasó después.») es la única que cae al tono de s02 (+0,3 st); la D sube como pregunta (−7,6 st). El clon habla ~6 st más agudo que la voz final: vale la comparación, no la cifra. Falta que Gerson elija de oído y la toma final en ElevenLabs."
     },
     {
       "id": "e2i-saqueo-revision-guion-v5",
