@@ -479,6 +479,10 @@ tambor de campaña apagado y frame drum de cuero, y un woodblock que hace de rel
 pistas. El guion todavía espera al Escribano; si cambia su **Sonido**, cambia esta tabla, no las
 pistas.
 
+> **Reemplazada el 3 de diciembre de 2026** por el plan por escena del guion v5:
+> [`videos/002-saqueo-patriota/musica_plan_v1_2026-12-03.md`](../videos/002-saqueo-patriota/musica_plan_v1_2026-12-03.md).
+> Las cinco pistas y sus prompts no cambian. La tabla de abajo queda como registro.
+
 | Escena | Estado | Pista |
 |---|---|---|
 | ESC 0 · Londres, 1822 | ausente → presente muy baja con la pregunta | `ep2-tension`, primer bloque |
