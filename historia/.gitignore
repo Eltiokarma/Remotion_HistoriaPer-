@@ -8,6 +8,8 @@ public/videos/*/imagenes/
 public/videos/*/bocetos/
 # La música de Suno (WAV originales y stems): pesada, se guarda en Drive. En git queda su registro en fuentes.md.
 public/videos/*/musica/suno/
+# Candidatas de música generadas fuera de Suno web (Higgsfield, 2026-12-03): fuera de git; sus enlaces y medidas en el registro de sonido del Ep. 1.
+musica/suno/
 __pycache__/
 # Tomas de efectos de ElevenLabs en prueba (las elegidas pasan a sfx/ y ambiente/).
 public/compartido/audio/candidatos-elevenlabs/
