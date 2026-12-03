@@ -1,4 +1,115 @@
-# Fuentes del borrador del episodio 002
+# Fuentes del episodio 3 · La deuda defraudada
+
+<a id="bloque-a-v4"></a>
+
+## Bloque A · Guion v4
+
+**Vigencia.** Este registro corresponde a la voz y los rótulos de [guion-v4.md](guion-v4.md), revisados el 3 de diciembre de 2026. Las fichas de las versiones anteriores se conservan más abajo. Las páginas de **Q** son las impresas de Alfonso W. Quiroz, *Historia de la corrupción en el Perú*, IEP/IDL, 2013. Una nota que cruza de página lleva ambos folios. Se distinguieron las afirmaciones del autor, los testimonios que cita, los cálculos y ejemplos del episodio y las fuentes complementarias. [Prólogo e introducción](../../bibliografia/quiroz-2013-texto/Parte_01_PDF_001-103.md#pagina-17) · [Capítulo 2](../../bibliografia/quiroz-2013-texto/Parte_02_PDF_104-206.md#pagina-169) · [Apéndice](../../bibliografia/quiroz-2013-texto/Parte_06_PDF_515-616.md#pagina-546)
+
+### Escena 0 · La cuenta que abre el episodio
+
+| Dato de voz o pantalla | Página y alcance |
+|---|---|
+| Perú, 1851 y 1852. De 5 a 24 millones de pesos reconocidos | Q, p. 170, y p. 172 para la unidad, pesos en vales de la consolidación. Son saldos de deuda interna consolidada. El aumento reconocido es de 19 millones. La proporción del episodio sale de 24 ÷ 5 = 4,8. |
+| Guano, abono de exportación e ingresos del Estado | Q, pp. 164–169. La relación entre esa renta y la revalorización de viejos reclamos es una síntesis del narrador sobre pp. 169–170. |
+| Expediente por una hacienda y pedido de firma preferente al ministro | Q, p. 171, n. 112 y pp. 174–175, n. 121. La carta prueba el pedido de firma. La respuesta del ministro a ese pedido no consta en ese pasaje. |
+
+### Escena 1 · Antes y después del guano
+
+| Dato de voz o pantalla | Página y alcance |
+|---|---|
+| Acreedores de fines de la colonia, expropiaciones y préstamos forzosos de la independencia, billetes depreciados | Q, p. 169 y prólogo de Marcos Cueto, pp. 17–18. En general esos créditos habían quedado sin reconocer o garantizados con billetes depreciados. Un grupo distinto de comerciantes obtuvo reconocimiento e intereses privilegiados por préstamos de emergencia al gobierno en las décadas de 1830 y 1840. |
+| Ganado requisado para mantener a las tropas | Ejemplo del narrador. Heraclio Bonilla describe bienes reclamados por los hacendados, incluidas reses y cosechas, en *Guano y burguesía en el Perú*, 2.ª ed., IEP, 1984, pp. 20–21. La persona a la que se invita a imaginar la escena es ilustrativa. [Bonilla, p. 21](https://repositorio.iep.org.pe/server/api/core/bitstreams/f33c5e56-b0d4-49d0-a5b1-e010f4608068/content#page=21) |
+| Islas de Chincha frente al puerto de Pisco. Excremento de aves marinas y uso como abono. Gran Bretaña | Q, pp. 164–166, para el comercio británico. José M. Cancino ubica el archipiélago frente a Pisco y explica el origen del guano en «La Naturaleza del Guano de Islas», *Boletín de la Compañía Administradora del Guano*, XXVI, n.º 4, abril de 1950, p. [33], primera página del artículo, anterior al folio 34. [Reproducción de IMARPE](https://repositorio.imarpe.gob.pe/server/api/core/bitstreams/aa33c144-911d-41ba-844d-95b048915fbb/content#page=2) |
+| Jornaleros libres, presos, personas esclavizadas y trabajadores chinos sometidos a coerción, a mediados del siglo XIX | Fuente externa. Bonilla, prólogo de 1984, pp. 10–11, recoge las categorías de W. M. Mathew. Cecilia Méndez estudia las formas de contratación y coerción en *Los trabajadores guaneros del Perú, 1840–1879* (1987), pp. 45–46 y cuadro 2. Su cuadro documenta la composición de la fuerza laboral en 1853 con fuentes de la gobernación. La fecha describe la prueba disponible. La indumentaria de una figura por sí sola no permite asignarle una condición laboral. [Bonilla, prólogo](https://repositorio.iep.org.pe/server/api/core/bitstreams/f33c5e56-b0d4-49d0-a5b1-e010f4608068/content#page=11) · [Méndez, texto y cuadro](https://www.history.ucsb.edu/wp-content/uploads/M%C3%A9ndez-1987-Los-trabajadores-guaneros-del-Per%C3%BA-1840-1879.pdf#page=68) |
+| Casas comerciales encargadas de vender, comisiones, adelantos y embarque de los sacos | Q, pp. 164–168, sobre la consignación y los anticipos a cuenta de ventas. El recorrido del dinero explica qué es un adelanto. W. M. Mathew, *La firma inglesa Gibbs y el monopolio del guano en el Perú*, pp. 162–163, sobre el embarque. [Edición del BCRP](https://www.bcrp.gob.pe/docs/Publicaciones/libros/2020/la-firma-inglesa-gibbs-y-el-monopolio-del-guano-en-el-peru.pdf#page=156) |
+| Londres y el arreglo de la deuda externa de 1849 | Q, pp. 178–179, y Catalina Vizcarra, «Guano, compromisos creíbles y el pago de la deuda externa peruana del siglo XIX», *Economía* 34(67), 2011, pp. 10–11, 18–19 y 26. Se renegoció la deuda para reanudar su servicio. Seguían existiendo obligaciones con los acreedores. [Artículo de la autora](https://revistas.pucp.edu.pe/index.php/economia/article/view/2612/0) |
+| Ramón Castilla y la ley del 16 de marzo de 1850 | Q, pp. 169–170 y n. 111, con referencia a *El Peruano*, 23, n.º 23. Q, p. 551, cuadro A.7, da el primer gobierno de Castilla (1845–1851). Castilla atribuye la aprobación al Congreso, a propuesta de su gobierno. [Mensaje de Castilla, 20 de marzo de 1851, p. 15](https://www.congreso.gob.pe/Docs/participacion/museo/congreso/files/mensajes/1841-1860/mensaje-1851-1.pdf#page=15) |
+| Reclamo, expediente, consolidación y vale negociable con intereses | Definiciones del episodio sobre Q, pp. 169–171 y 180. La carpeta reúne la documentación del reclamo. El vale reconoce una obligación del Estado. La cartela dice GANA INTERESES. Castilla describe el primer dividendo al 3 % en abril de 1851 y la progresión al máximo de 6 % en 1854. Q, p. 180, describe vales al 6 % en la conversión posterior. Orrego confirma la periodicidad anual, p. 325. [Mensaje de Castilla, pp. 15–16](https://www.congreso.gob.pe/Docs/participacion/museo/congreso/files/mensajes/1841-1860/mensaje-1851-1.pdf#page=16) · [Juan Luis Orrego, *Histórica* 14(2)](https://revistas.pucp.edu.pe/index.php/historica/article/download/7766/8019/30489#page=9) |
+| José Rufino Echenique asume en 1851, costo de la elección y préstamos personales | Q, p. 168 y n. 108. El gasto en ganar la elección es la observación de Quiroz. El motivo atribuido a los consignatarios procede del diplomático estadounidense J. Randolph Clay, en carta a Daniel Webster, Lima, 8 de febrero de 1851, citada por Quiroz. |
+
+### Escena 2 · Reconocimiento, traspaso y fraude
+
+| Dato de voz o pantalla | Página y alcance |
+|---|---|
+| Recuperar el crédito público | Q, p. 169. Servir las deudas debía devolver la confianza de los prestamistas. La valoración de la consolidación como fundamento del crédito público moderno se atribuye a Quiroz. |
+| Dos vacíos de la ley de 1850 | Q, p. 170 y n. 111. Eran insuficientes las reglas de prueba de los créditos mal sustentados y los criterios de endoso o traspaso. |
+| Comprar el papel barato y obtener el reconocimiento exagerado de la deuda | Q, p. 170. Se distinguen la compraventa del reclamo, hecha a descuento, y la negociación privilegiada o fraudulenta que elevaba el valor reconocido. Cobrar una comisión por una gestión podía ser legítimo, como en el acuerdo inicial de Elías (p. 171). |
+| Participaciones, comisiones ilegales, documentos y firmas falsificados y empleados sobornados | Q, pp. 170–171. La descripción corresponde al conjunto de operaciones. El libro documenta por separado qué ocurrió en el caso Novoa. |
+| Cuatro manos y definición de corrupción | El vendedor, el comprador, el intermediario y el funcionario forman un ejemplo de recorrido construido sobre Q, pp. 170–171. Q, pp. 38–40, sustenta la definición narrada en palabras propias, que vincula grupos privados, abuso del poder público y daño al país. |
+
+### Escena 3 · Elías, Novoa y Torrico
+
+| Dato de voz o pantalla | Página y alcance |
+|---|---|
+| Ignacia Novoa de Arredondo, hacienda expropiada, 500 personas esclavizadas y 32 años | Q, p. 171, n. 112. Son elementos del reclamo de 1852. Los 32 años corresponden a ingresos futuros alegados por la reclamante. La cifra de personas se presenta separada de los importes monetarios. |
+| Abolición de la esclavitud. Huancayo, 3 de diciembre de 1854 | Q, p. 181, da el año. El lugar y el día proceden del decreto, art. 1 y data final. Los dos años respecto de 1852 son una comparación del episodio. [Decreto conservado por el Congreso](https://www.leyes.congreso.gob.pe/Documentos/LeyesXIX/1854009.pdf#page=1) |
+| Domingo Elías, acuerdo legítimo por comisión. Pedido de 500 000–600 000 pesos y expectativa personal de 200 000 | Q, pp. 170–171. Elías intentó que se reconociera el primer importe. Los 200 000 describen lo que esperaba obtener por su gestión. El libro no acredita que llegara a cobrar esa suma. |
+| Echenique comunicó personalmente a Elías el vencimiento del plazo. Pocos días después se aprobaron 948 500 pesos **en vales** | Q, p. 171, n. 112. FUERA DE PLAZO es una ficha editorial que resume una comunicación personal. El papel de Echenique en ese intercambio no identifica al firmante de la aprobación posterior. |
+| General Juan Crisóstomo Torrico, ministro de confianza, e intervención que él presentó como necesaria | Q, p. 171 y n. 112, con p. 174 sobre la confianza de Echenique. El relato se remonta a la segunda carta de Elías. El dicho de Torrico llega a través de Elías y de Quiroz. |
+| Dos cartas dirigidas a Echenique en agosto de 1853. Segunda carta fechada el 16 de agosto en Lima. *El Comercio* | Q, pp. 171–172, nn. 112 y 114. La primera lleva fecha del 12 de agosto. La n. 112 identifica la segunda, el periódico y su reimpresión de 1853 en Valparaíso. |
+| Novoa **probablemente** recibió **alrededor de** 180 000 pesos, **también en vales** | Q, p. 171, **n. 113**, que remite a *La deuda defraudada*, 1987, pp. 170–172. Esta estimación procede de la investigación de Quiroz. Continúa sin establecerse el reparto exacto del saldo. |
+| Falta de procesamiento de los involucrados y sello CONTINÚA | Q, p. 172 y n. 115, refiere la falta de procesamiento por el gobierno tras las denuncias. CONTINÚA indica que la serie retoma el expediente. Novoa figura como reclamante. |
+
+### Escena 4 · Las cartas al ministro
+
+| Dato de voz o pantalla | Página y alcance |
+|---|---|
+| Antonio Gutiérrez de la Fuente, mariscal y vicepresidente destituido en 1831. Acusación de conspiración y peculado. Regreso al gobierno | Q, pp. 152–153, n. 66, p. 158 para su cargo en 1843 y p. 174 para su actuación en la época de Echenique. En 1831 se trata de una acusación. *Peculado* se explica en palabras del episodio a partir de la acepción del DLE, entrada electrónica sin paginar. [RAE y ASALE, «peculado»](https://dle.rae.es/peculado) |
+| Primera carta. Lima, 7 de enero de 1852. Manuel de Mendiburu, ministro de Hacienda. 98 000 pesos para la firma, presentados como de Juan de Dios Carrión y Maximiliano Albertini | Q, pp. 174–175, n. 121. Archivo Histórico Riva-Agüero, Colección Mendiburu, Epistolario, MEN 54, n.os 27–28, citado por Quiroz. Cita de la p. 174, copiada tal como aparece: «me los firmara de preferencia». |
+| Segunda carta. Lima, 3 de junio de 1852. Saldo de cuarenta mil y pico tramitado con la firma de Carrión | Q, p. 175, continuación de la n. 121. La Fuente escribió sobre ese resto «me pertenecen a mí exclusivamente». La atribución es del autor de la carta y se limita a ese saldo. |
+| 82 500 pesos otorgados a La Fuente en vales | Q, p. 174, n. 121, registra ese importe oficial por separado del pedido de firma de enero y de la declaración de junio. La participación de La Fuente en cobros ilícitos está documentada en el párrafo principal de esa página. |
+| Coroneles Felipe Rivas, Pascual Saco y Felipe Coz. Rivas 77 500, Saco 78 800 y Coz 731 200 pesos en vales. Coz ocupó el quinto lugar | Q, p. 175 y n. 122. El texto sitúa a los coroneles bajo la influencia de Echenique, La Fuente y sobre todo Torrico. La lista da el monto y el lugar de Coz entre los mayores beneficiarios. |
+| Pío Tristán, tío de Saco y suegro de Echenique. 124 000 pesos en vales | Q, p. 175 y n. 123. Saco favoreció a su tío. El importe va a nombre de Tristán. |
+| Carroza, gallinazos y cigarro de Torrico en la caricatura limeña de 1855 | Q, p. 159, fig. 3 y pie. Cándido, *Adefesios*, Lima, L. Williez, 1855, grabado n.º 2, Biblioteca Nacional del Perú. La carroza se ve en la reproducción de la galería del episodio. El significado de los millones lo da el pie de Quiroz. La caricatura, sus poses y la utilería moderna del corcho se distinguen de los hechos documentados. |
+
+### Escena 5 · La base del 16 %
+
+| Dato de voz o pantalla | Página y alcance |
+|---|---|
+| Plazos de junio y octubre de 1852, con una última oleada de expedientes fraudulentos en los meses previos | Q, p. 170. Los dos plazos pertenecen a 1852. El crecimiento desde 1851 abarca un periodo mayor. |
+| 16 % aproximadamente al circuito directo y más de 30 % indirecto por comisiones | Q, pp. 172–173, n. 116. La base de ambas estimaciones es la deuda total de **24 millones de pesos en vales**. Los porcentajes describen vías de distribución. Quiroz no demuestra que se puedan sumar como grupos excluyentes. |
+| Alfonso Quiroz estudió personalmente los nombres de los tenedores y los protocolos notariales | Q, p. 172 y p. 173, n. 116. Confirmación en la investigación del propio autor, *La deuda defraudada*, 2.ª ed., Universidad del Pacífico, 2020, cap. 4, pp. 124–125, tabla 11. Explica su cruce con los vales observados y los protocolos. La tabla suma 3 849 600 pesos, coherentes con el 16 % aproximado. [Edición de la Universidad del Pacífico](https://fondoeditorial.up.edu.pe/wp-content/uploads/2020/08/La_deuda_defraudada_extracto.pdf) |
+| Varias docenas de personas, sobrenombre *los consolidados* y su sentido en la época | Q, pp. 173–174, nn. 118–119. El nombre designaba a los vinculados a corrupción o robo políticos. El pie de la fig. 3, p. 159, dice textualmente «Cabecilla de los consolidados». |
+| General Torrico. 23 100 pesos en vales a su nombre y mayor intervención en los expedientes más importantes | Q, p. 174, n. 120, con pp. 171 y 175 para su actuación. Su intervención adicional queda sin monto propio. El fondo privado que menciona Q, p. 174, comprendía además comisiones por compras militares. La caricatura de nivel 2 y el sello CONTINÚA son decisiones de dirección. |
+
+### Escena 6 · Qué mide la comparación entre gobiernos
+
+| Dato de voz o pantalla | Página y alcance |
+|---|---|
+| José Rufino Echenique, gobierno de 1851 a 1855. Defensa publicada en 1855, ya fuera de la presidencia | Q, p. 551, cuadro A.7, y p. 173, n. 117. El propio título lo presenta como presidente despojado. Ese mismo año salió en Nueva York *El general Echenique, presidente despojado del Perú, en su vindicación*, p. 101 del original citado por Q. |
+| Beneficios para miles de familias y exclusión de la mayoría de los reclamantes originales | Q, p. 173 y n. 117. *Miles de familias* es la paráfrasis de Quiroz. Echenique empleó una formulación distinta en el original reproducido por Quiroz, *La deuda defraudada*, ed. 2020, p. 121. Q distingue los vales pendientes de pago, concentrados posteriormente entre pocos comerciantes y especuladores, y los pequeños inversionistas excluidos. [Reproducción en la edición de la UP](https://fondoeditorial.up.edu.pe/wp-content/uploads/2020/08/La_deuda_defraudada_extracto.pdf) |
+| Echenique negó beneficio personal en la consolidación. 13 800 pesos en vales a su nombre. Intereses de Echenique y de la mayoría de sus ministros | Q, p. 176, n. 126, y p. 174. El importe oficial es distinto de la sospecha de beneficios indirectos, que el guion deja fuera. En el corcho la declaración y el registro ocupan dos fichas. |
+| Corrupción como grava, menor inversión y comparación de los costos | Q, p. 40 y pp. 536–537. La imagen de la grava pertenece a Quiroz. La relación general entre corrupción e inversión se presenta como la discute el autor. |
+| Gobierno de Echenique, costo estimado equivalente al **65 % del gasto público** o al **5,0 % del PBI** | Q, p. 550, p. 551, cuadro A.7, fila 5, pp. 553–554. Ambas bases miden el costo total estimado de la corrupción en ese gobierno. El cuadro incluye costos desviados e indirectos. PBI se explica para el espectador como producción del país en un año. |
+| Alcance de la inversión perdida | Q, pp. 545–546, cuadro A.3, categoría V. Se calculan 20 millones para **la década 1850–1859**, dentro de 50 millones de costos decenales estimados. El A.7 remite a los cuadros decenales en p. 553. La p. 554 comenta sus costos indirectos. Para el gobierno de Echenique, el A.7 no ofrece un monto separado de inversión perdida. La voz y los rótulos respetan ese límite. |
+| Crédito público dañado y oportunidad perdida | Q, pp. 169 y 173 y p. 551, cuadro A.7. Es la interpretación de Quiroz sobre la oportunidad de construir finanzas públicas transparentes. |
+
+### Escena 7 · La investigación y el viaje a Londres
+
+| Dato de voz o pantalla | Página y alcance |
+|---|---|
+| La justificación de Echenique tuvo eco posterior entre historiadores | Q, p. 173 y n. 117. |
+| Marcos Cueto relata qué investigó Alfonso W. Quiroz. La hipótesis sobre los lujos y el hallazgo de la deuda exagerada | Prólogo de **Cueto** a Q, pp. 17–18. El recuerdo es de Cueto. El hallazgo es de Quiroz. |
+| Tesis de 1980 y libro de 1987, *La deuda defraudada* | Cueto, p. 17, para la tesis. Q, p. 171, n. 113, da el título correcto y la edición de 1987 del Instituto Nacional de Cultura en Lima. En el prólogo el título presenta una errata. |
+| Casa Murrieta de Londres, arreglo de 1849. Carta de Echenique, Lima, 10 de septiembre de 1852, recomendando a Manuel de Mendiburu | Q, pp. 178–179, n. 139. Se atribuyen separadamente la carta de recomendación y la negociación anterior. |
+| 1853. Misión de Mendiburu en Londres y dos encargos | Q, p. 179, párrafo sobre el ministro plenipotenciario. Le correspondía renegociar el arreglo de la deuda externa de 1849 y contratar la conversión de parte de la deuda interna consolidada en nueva deuda externa. El título del episodio siguiente y los dos sobres son decisiones de la serie. |
+
+### Qué significan los soles en el expediente Novoa
+
+La unidad de partida es el peso nominal. Q, p. 546, nota al cuadro A.3, equipara el peso del siglo XIX a ocho reales y a un dólar de la época. Se conserva la referencia aproximada de **143 soles de 2026 por peso de 1852** adoptada en este episodio. Con la tabla histórica de precios de EE. UU. del proyecto se usa un multiplicador redondeado de 42. La venta interbancaria del BCRP del 17 de noviembre de 2026 fue 3,412 soles por dólar. El producto es 143,304. Los 500 000–600 000 pesos pedidos equivalen con el factor redondeado a 71,5–85,8 millones. En pantalla se redondean a múltiplos de cinco millones: **≈ 70–85 millones**. Se rotula como cálculo propio y solo junto al pedido de Elías. [Cuadro de Quiroz](../../bibliografia/quiroz-2013-texto/Parte_06_PDF_515-616.md#pagina-546) · [Serie de venta interbancaria del BCRP, PD04638PD](https://estadisticas.bcrp.gob.pe/estadisticas/series/diarias/resultados/PD04638PD)
+
+**Control del orden de magnitud.** Se enlazaron las dos series de Minneapolis en el año 1913. La larga da 25 para 1852 y 29,7 para 1913. La moderna da 9,9 para 1913. El IPC-U de octubre de 2026 fue 337,511. La cuenta alternativa (29,7 ÷ 25) × (337,511 ÷ 9,9) × 3,412 da unos 138 soles por peso, dentro del intervalo editorial de 137–148. Las cifras anteriores a 1913 son reconstrucciones. Esta comparación aproxima poder adquisitivo a partir de precios de EE. UU. [Minneapolis, serie larga](https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-) · [Minneapolis, serie desde 1913](https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-) · [BLS, octubre de 2026](https://www.bls.gov/news.release/archives/cpi_11102026.htm)
+
+### Comprobaciones que siguen abiertas antes de publicar
+
+- **[VERIFICAR] Uso comercial de los recursos generados.** Imágenes de ChatGPT, voz del clon de Higgsfield y efectos o ambientes que se escojan. Registrar términos, cuenta o plan, fecha y condiciones aplicables a cada recurso en su bloque. La aprobación de la voz por Gerson consta en el acta del guion.
+- **[VERIFICAR] Imágenes de archivo.** Licencia y edad del retrato de Mendiburu, ámbito de la licencia del retrato de Elías, procedencia del retrato de Tristán, crédito del fotógrafo de referencia para el medallón de Quiroz y condiciones de la BNP si se solicita el grabado en alta resolución. Las fichas originales de identificación figuran en el historial de este archivo. El mapa y la carga de Chincha pueden representarse con las evidencias de la escena 1. El detalle histórico de un muelle específico sigue pendiente si se usa esa imagen.
+- **[VERIFICAR] Eventual revisión nominal del expediente de Novoa por la Junta de Examen Fiscal.** Las fuentes cotejadas permiten documentar la actuación general de la Junta, pero no individualizan el expediente de Novoa. El guion solo refiere la reacción del gobierno a las denuncias y usa CONTINÚA como enlace narrativo.
+
+---
+
+## Historial de fuentes del borrador que se numeró 002
 
 Consulta: 9 de noviembre de 2026. Base narrativa: fichas de lectura existentes y contraste con publicaciones académicas o institucionales en internet. No se descargaron libros, imágenes ni videos.
 

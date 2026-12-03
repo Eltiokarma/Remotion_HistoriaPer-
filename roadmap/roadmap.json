@@ -2308,6 +2308,34 @@
       "nota": "Falta la pasada del escribano (fe) y las decisiones de Gerson."
     },
     {
+      "id": "ep3-bloque-a-guion-v4",
+      "fase": "e2",
+      "titulo": "Ep. 3 · La deuda defraudada · Bloque A de guion y cotejo independiente",
+      "entregable": "Guion v4 de ocho escenas, fuentes por dato de voz y pantalla, acta de cotejo y lectura en frío.",
+      "estado": "hecho",
+      "depende_de": [
+        "expediente-manuscritos"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/guion-v4.md",
+        "historia/videos/003-la-deuda-defraudada/fuentes.md",
+        "historia/videos/003-la-deuda-defraudada/revision_manuscrito_v4.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Pregunta en la primera frase. 212 frases de voz de hasta 21 palabras y 40 anclas de imagen cotejadas. El bloque B partirá de esta versión. Licencias comerciales pendientes de verificación antes de publicar."
+    },
+    {
       "id": "lab-19-mascotas",
       "fase": "e2",
       "titulo": "Las mascotas dentro del video: respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19)",
