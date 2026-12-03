@@ -577,6 +577,7 @@ S.cierra()
 S = Esc("s07", "la rebelión y la reforma", 4, "de «la Corona reforma» a «reforma después de una rebelión, y los nuevos funcionarios hacen lo mismo»")
 A = S.A
 CORR = JUEZR        # no hay medallón propio del corregidor: va la silueta con vara (la vara era la insignia del corregidor)
+S.hito("h-amat-deja-1776")   # v6.3: cierra la barra de Amat; la voz y el riel dicen solo el año
 S.hito("h-areche-1777", "Desde mil setecientos setenta y siete", barra=1.0)
 silueta(S, "ARECHE", "areche", 1777, -40, YP, "José Antonio de Areche", "ARECHE · VISITADOR", "denuncio", w=200, rot=-1.5)
 S.pz("VISITADOR", "tira", 1777, -480, YP - 20, 560, "un visitador", texto="VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES", sub="Q, P. 110", tam=26)
@@ -602,6 +603,15 @@ S.luz("h-rebelion-1780", A("en la tradición de Guamán Poma"), A("En mil seteci
 S.mod("TUPAC", "Fue apresado y ejecutado", desfase=0.5, sello={"texto": "APRESADO Y EJECUTADO", "clase": "represalia", "en": None})
 S.plano(A("Fue apresado y ejecutado") + 0.1, ["TUPAC", "TRADICION"], emax=1.1, motivo="«fue apresado y ejecutado»: a su foto, para que el sello se lea (28 px, §24.1)")
 S.sfx.append({"en": round(A("Fue apresado y ejecutado") + 0.5, 2), "nombre": "sello", "volumen": 0.45})
+# tanda 3 (§25.6): la fecha de la ejecución no está en Quiroz. Su fuente va una sola vez, en una tira junto a la foto de Túpac Amaru
+# (la etiqueta del riel no la repite: RIEL["h-ejecucion-1781"]["fuente_en"]), y la cámara se queda en él lo que tarda en leerse.
+# La cuenta mide solo el tiempo entre dos fechas del riel: no une a Amat con la ejecución. «CASI»: la voz y el riel dicen solo 1776;
+# el mes (julio) está en linea.json como fuente externa y la distancia, [INF].
+S.hito("h-ejecucion-1781")
+S.cuenta("h-amat-deja-1776", "h-ejecucion-1781", ancla="La ejecución fue en mayo", casi=True)
+S.pz("FUENTE_1781", "tira", 1780, 150, YP - 10, 430, "mayo de mil setecientos ochenta y uno", texto=["FECHA: REAL ACADEMIA DE LA HISTORIA", "· CH. WALKER (2014) ·"], sub="NO ESTÁ EN QUIROZ", tam=26)
+S.plano(A("mayo de mil setecientos ochenta y uno"), ["TUPAC", "FUENTE_1781"], emax=1.1, dura=0.9,
+        motivo="la fecha de la ejecución y su fuente, junto a su foto, el tiempo de leerla (75 letras a 17 por s)")
 S.hito("h-intendencias-1784", "En mil setecientos ochenta y cuatro")
 S.cuenta("h-rebelion-1780", "h-intendencias-1784", ancla="En mil setecientos ochenta y cuatro")   # riel con memoria (§24.6): de la rebelión a las intendencias
 # nota 35: los dos abolidos se tachan con una X de recorte y pasan de color a gris; la mulita lleva su cobro. Llega el intendente; y cuando la voz dice que

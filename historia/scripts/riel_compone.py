@@ -252,7 +252,7 @@ def cajas_hitos(linea, x_de_ano, ano_de, franja=None):
     out = {}
     for h in linea["hitos"]:
         x = x_de_ano(linea, ano_de(h["fecha"]))
-        w = max(ancho_texto(h.get("rotulo") or "", "maquina", 26), ancho_texto(h.get("fuente") or "", "mono", NIVEL3, 0.02), 150) + 40
+        w = max(ancho_texto(h.get("rotulo") or "", "maquina", 26), ancho_texto("" if h.get("fuente_en") else (h.get("fuente") or ""), "mono", NIVEL3, 0.02), 150) + 40
         y = franja["cerca"] if h.get("carril", "arriba") == "arriba" else franja["lejos"]
         out[h["id"]] = (x - w / 2, y - 58, x + w / 2, y + 58)
     return out

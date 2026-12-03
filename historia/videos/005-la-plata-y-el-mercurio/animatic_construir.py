@@ -75,7 +75,11 @@ RIEL = {
     "h-deja-peru-1764": {"rotulo": "ULLOA DEJA EL PERÚ"}, "h-alasta-preso": {"rotulo": "ALASTA, PRESO"},
     "h-areche-1777": {"rotulo": "ARECHE, VISITADOR", "barra": "ARECHE", "fila": 1, "bando": "denuncio"},
     "h-residencia-amat-1777": {"rotulo": "RESIDENCIA DE AMAT"}, "h-guirior-1780": {"rotulo": "GUIRIOR, RELEVADO", "carril": "abajo"},
-    "h-rebelion-1780": {"rotulo": "REBELIÓN DE TÚPAC AMARU II", "bando": "denuncio"}, "h-intendencias-1784": {"rotulo": "INTENDENCIAS"},
+    "h-rebelion-1780": {"rotulo": "REBELIÓN DE TÚPAC AMARU II", "bando": "denuncio"}, 
+    "h-amat-deja-1776": {"rotulo": "AMAT DEJA EL CARGO"},
+    # la fuente externa de la fecha va una sola vez: en la tira junto a la foto de Túpac Amaru (FUENTE_1781), no en la etiqueta (§25.6)
+    "h-ejecucion-1781": {"rotulo": "EJECUTAN A TÚPAC AMARU II", "fuente_en": "FUENTE_1781", "bando": "denuncio"},
+    "h-intendencias-1784": {"rotulo": "INTENDENCIAS"},
     "h-recaudacion-1785": {"barra": "LA RECAUDACIÓN CRECE · 1785-1795", "fila": 1}, "h-derrumbe-1786": {"rotulo": "SE DERRUMBA LA MINA"},
     "h-escobedo-1787": {"rotulo": "LLAMAN A MADRID A ESCOBEDO", "carril": "abajo"}, "h-minero-1791": {"rotulo": "DECLARA UN VIEJO MINERO"},
     "h-abolida-1812": {"rotulo": "SE ABOLIÓ LA VENTA DE CARGOS"}, "h-credito-1815": {"rotulo": "LA REPÚBLICA HEREDA LA DEUDA"}, "h-credito-1777": {"rotulo": "PRÉSTAMOS CON INTERÉS AL TESORO"},

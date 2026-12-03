@@ -191,7 +191,7 @@ def comprobar(S, props, EP, caja, alto_img=None):
             if not (vx0 <= x <= vx1):
                 continue
             y = franja["cerca"] if h["carril"] == "arriba" else franja["lejos"]
-            ancho = max(len(h.get("rotulo") or ""), len(h.get("fuente") or "") * 0.8, 8) * 26 * 0.62 + 34
+            ancho = max(len(h.get("rotulo") or ""), len("" if h.get("fuente_en") else (h.get("fuente") or "")) * 0.8, 8) * 26 * 0.62 + 34
             etq.append((hid, h, (x - ancho / 2, y - 52, x + ancho / 2, y + 52), max(d0, st.get("en", -1))))
         for p, bx, a0, a1 in vis:
             for hid, h, be, e0 in etq:

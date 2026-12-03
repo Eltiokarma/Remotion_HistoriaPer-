@@ -574,7 +574,8 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp"
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
       },
       {
        "id": "h-areche-1777",
@@ -657,7 +658,10 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
+       "bando": "denuncio"
       },
       {
        "id": "h-intendencias-1784",
@@ -3366,7 +3370,8 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp"
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
       },
       {
        "id": "h-areche-1777",
@@ -3449,7 +3454,10 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
+       "bando": "denuncio"
       },
       {
        "id": "h-intendencias-1784",
@@ -5757,7 +5765,8 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp"
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
       },
       {
        "id": "h-areche-1777",
@@ -5840,7 +5849,10 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
+       "bando": "denuncio"
       },
       {
        "id": "h-intendencias-1784",
@@ -8468,7 +8480,8 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp"
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
       },
       {
        "id": "h-areche-1777",
@@ -8551,7 +8564,10 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
+       "bando": "denuncio"
       },
       {
        "id": "h-intendencias-1784",
@@ -11537,7 +11553,8 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp"
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
       },
       {
        "id": "h-areche-1777",
@@ -11620,7 +11637,10 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
+       "bando": "denuncio"
       },
       {
        "id": "h-intendencias-1784",
@@ -15058,7 +15078,8 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp"
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
       },
       {
        "id": "h-areche-1777",
@@ -15141,7 +15162,10 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
+       "bando": "denuncio"
       },
       {
        "id": "h-intendencias-1784",
@@ -21028,7 +21052,8 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp"
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
       },
       {
        "id": "h-areche-1777",
@@ -21111,7 +21136,10 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
+       "bando": "denuncio"
       },
       {
        "id": "h-intendencias-1784",
@@ -25358,7 +25386,8 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp"
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
       },
       {
        "id": "h-areche-1777",
@@ -25441,7 +25470,10 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
+       "bando": "denuncio"
       },
       {
        "id": "h-intendencias-1784",
@@ -25713,6 +25745,15 @@
       "motivo": "«fue apresado y ejecutado»: a su foto, para que el sello se lea (28 px, §24.1)"
      },
      {
+      "en": 56.51,
+      "dura": 0.9,
+      "x": 17558,
+      "y": 1102,
+      "escala": 0.6,
+      "peso": "pesado",
+      "motivo": "la fecha de la ejecución y su fuente, junto a su foto, el tiempo de leerla (75 letras a 17 por s)"
+     },
+     {
       "en": 65.49,
       "dura": 1.25,
       "x": 19510,
@@ -25733,9 +25774,9 @@
      {
       "en": 93.91,
       "dura": 0.95,
-      "x": 19318,
-      "y": 850,
-      "escala": 1.066,
+      "x": 19972,
+      "y": 870,
+      "escala": 1.129,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ESCOBEDO, INTEND, DESPOTICA"
      }
@@ -25776,6 +25817,12 @@
       {
        "en": 53.84,
        "dura": 1.0,
+       "ano": 1780,
+       "peso": "pesado"
+      },
+      {
+       "en": 56.51,
+       "dura": 0.9,
        "ano": 1780,
        "peso": "pesado"
       },
@@ -25967,6 +26014,16 @@
       "etiqueta": true,
       "foco": []
      },
+     "h-amat-deja-1776": {
+      "en": 0.4,
+      "etiqueta": true,
+      "foco": [
+       [
+        0.4,
+        9.4
+       ]
+      ]
+     },
      "h-areche-1777": {
       "en": 6.8,
       "etiqueta": true,
@@ -25992,6 +26049,16 @@
        [
         25.02,
         34.02
+       ]
+      ]
+     },
+     "h-ejecucion-1781": {
+      "en": 56.7,
+      "etiqueta": true,
+      "foco": [
+       [
+        56.7,
+        65.7
        ]
       ]
      },
@@ -28176,6 +28243,10 @@
       "atenua": [
        [
         21.51,
+        56.51
+       ],
+       [
+        88.74,
         102.83
        ]
       ]
@@ -28448,7 +28519,11 @@
       "atenua": [
        [
         53.84,
-        88.74
+        56.51
+       ],
+       [
+        93.91,
+        102.83
        ]
       ]
      },
@@ -28497,6 +28572,26 @@
       "sub": "LA MISMA DENUNCIA, A LO LARGO DE 165 AÑOS · Q, PP. 112-113",
       "tam": 28,
       "filete": "#3E5C9E",
+      "atenua": [
+       [
+        88.74,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "FUENTE_1781",
+      "tipo": "tira",
+      "x": 18660,
+      "y": 600,
+      "ancho": 430,
+      "en": 57.26,
+      "texto": [
+       "FECHA: REAL ACADEMIA DE LA HISTORIA",
+       "· CH. WALKER (2014) ·"
+      ],
+      "sub": "NO ESTÁ EN QUIROZ",
+      "tam": 28,
       "atenua": [
        [
         88.74,
@@ -28853,32 +28948,57 @@
        "ano": 1760,
        "texto": "1760",
        "en": -1,
-       "sale": 7.08
+       "sale": 1.61
       },
       {
        "ano": 1761,
        "texto": "1761",
        "en": -1,
-       "sale": 25.1
+       "sale": 7.08
       },
       {
        "ano": 1764,
        "texto": "1764",
+       "en": 1.61,
+       "sale": 25.1
+      },
+      {
+       "ano": 1776,
+       "texto": "1776",
        "en": 7.08,
-       "sale": 62.96
+       "sale": 57.77
       },
       {
        "ano": 1777,
        "texto": "1777",
-       "en": 25.1
+       "en": 25.1,
+       "sale": 62.96
       },
       {
        "ano": 1780,
        "texto": "1780",
+       "en": 57.77
+      },
+      {
+       "ano": 1781,
+       "texto": "1781",
        "en": 62.96
+      },
+      {
+       "ano": 1776,
+       "texto": "1776",
+       "en": 57.77,
+       "sale": 62.96
       }
      ],
      "cuentas": [
+      {
+       "de": 1776,
+       "a": 1781,
+       "texto": "CASI 5 AÑOS",
+       "en": 57.77,
+       "sale": 62.96
+      },
       {
        "de": 1780,
        "a": 1784,
@@ -29180,6 +29300,11 @@
     },
     "sfx": [
      {
+      "en": 0.65,
+      "nombre": "hoja",
+      "volumen": 0.25
+     },
+     {
       "en": 7.05,
       "nombre": "hoja",
       "volumen": 0.25
@@ -29193,6 +29318,11 @@
       "en": 54.44,
       "nombre": "sello",
       "volumen": 0.45
+     },
+     {
+      "en": 56.95,
+      "nombre": "hoja",
+      "volumen": 0.25
      },
      {
       "en": 63.21,
@@ -29772,7 +29902,8 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp"
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
       },
       {
        "id": "h-areche-1777",
@@ -29855,7 +29986,10 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
+       "bando": "denuncio"
       },
       {
        "id": "h-intendencias-1784",
@@ -30067,9 +30201,9 @@
      ]
     },
     "inicio": {
-     "x": 19318,
-     "y": 850,
-     "escala": 1.066
+     "x": 19972,
+     "y": 870,
+     "escala": 1.129
     },
     "tomas": [
      {
@@ -30471,6 +30605,11 @@
       "etiqueta": true,
       "foco": []
      },
+     "h-amat-deja-1776": {
+      "en": -1,
+      "etiqueta": true,
+      "foco": []
+     },
      "h-areche-1777": {
       "en": -1,
       "etiqueta": true,
@@ -30481,6 +30620,11 @@
       }
      },
      "h-rebelion-1780": {
+      "en": -1,
+      "etiqueta": true,
+      "foco": []
+     },
+     "h-ejecucion-1781": {
       "en": -1,
       "etiqueta": true,
       "foco": []
@@ -32758,7 +32902,7 @@
       },
       "atenua": [
        [
-        5.35,
+        -1,
         128.49
        ]
       ]
@@ -32808,6 +32952,26 @@
       "sub": "LA MISMA DENUNCIA, A LO LARGO DE 165 AÑOS · Q, PP. 112-113",
       "tam": 28,
       "filete": "#3E5C9E",
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "FUENTE_1781",
+      "tipo": "tira",
+      "x": 18660,
+      "y": 600,
+      "ancho": 430,
+      "en": -1,
+      "texto": [
+       "FECHA: REAL ACADEMIA DE LA HISTORIA",
+       "· CH. WALKER (2014) ·"
+      ],
+      "sub": "NO ESTÁ EN QUIROZ",
+      "tam": 28,
       "atenua": [
        [
         -1,
@@ -33650,14 +33814,14 @@
     "memoria": {
      "marcas": [
       {
-       "ano": 1777,
-       "texto": "1777",
+       "ano": 1780,
+       "texto": "1780",
        "en": -1,
        "sale": 91.54
       },
       {
-       "ano": 1780,
-       "texto": "1780",
+       "ano": 1781,
+       "texto": "1781",
        "en": -1
       },
       {
@@ -35773,7 +35937,8 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp"
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
       },
       {
        "id": "h-areche-1777",
@@ -35856,7 +36021,10 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
+       "bando": "denuncio"
       },
       {
        "id": "h-intendencias-1784",
@@ -36292,6 +36460,11 @@
       "etiqueta": true,
       "foco": []
      },
+     "h-amat-deja-1776": {
+      "en": -1,
+      "etiqueta": true,
+      "foco": []
+     },
      "h-areche-1777": {
       "en": -1,
       "etiqueta": true,
@@ -36302,6 +36475,11 @@
       }
      },
      "h-rebelion-1780": {
+      "en": -1,
+      "etiqueta": true,
+      "foco": []
+     },
+     "h-ejecucion-1781": {
       "en": -1,
       "etiqueta": true,
       "foco": []
@@ -38591,6 +38769,26 @@
       ]
      },
      {
+      "id": "FUENTE_1781",
+      "tipo": "tira",
+      "x": 18660,
+      "y": 600,
+      "ancho": 430,
+      "en": -1,
+      "texto": [
+       "FECHA: REAL ACADEMIA DE LA HISTORIA",
+       "· CH. WALKER (2014) ·"
+      ],
+      "sub": "NO ESTÁ EN QUIROZ",
+      "tam": 28,
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
       "id": "V_ABOLIDO",
       "tipo": "ventana",
       "x": 19510,
@@ -40377,8 +40575,8 @@
        "en": -1
       },
       {
-       "ano": 1780,
-       "texto": "1780",
+       "ano": 1781,
+       "texto": "1781",
        "en": -1
       }
      ],
@@ -41223,7 +41421,8 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp"
+       "fuente": "Quiroz pp",
+       "rotulo": "AMAT DEJA EL CARGO"
       },
       {
        "id": "h-areche-1777",
@@ -41306,7 +41505,10 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond"
+       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "rotulo": "EJECUTAN A TÚPAC AMARU II",
+       "fuente_en": "FUENTE_1781",
+       "bando": "denuncio"
       },
       {
        "id": "h-intendencias-1784",
@@ -41937,6 +42139,11 @@
       "etiqueta": true,
       "foco": []
      },
+     "h-amat-deja-1776": {
+      "en": -1,
+      "etiqueta": true,
+      "foco": []
+     },
      "h-areche-1777": {
       "en": -1,
       "etiqueta": true,
@@ -41947,6 +42154,11 @@
       }
      },
      "h-rebelion-1780": {
+      "en": -1,
+      "etiqueta": true,
+      "foco": []
+     },
+     "h-ejecucion-1781": {
       "en": -1,
       "etiqueta": true,
       "foco": []
@@ -44302,6 +44514,26 @@
       ]
      },
      {
+      "id": "FUENTE_1781",
+      "tipo": "tira",
+      "x": 18660,
+      "y": 600,
+      "ancho": 430,
+      "en": -1,
+      "texto": [
+       "FECHA: REAL ACADEMIA DE LA HISTORIA",
+       "· CH. WALKER (2014) ·"
+      ],
+      "sub": "NO ESTÁ EN QUIROZ",
+      "tam": 28,
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
       "id": "V_ABOLIDO",
       "tipo": "ventana",
       "x": 19510,
@@ -45810,8 +46042,8 @@
     "memoria": {
      "marcas": [
       {
-       "ano": 1780,
-       "texto": "1780",
+       "ano": 1781,
+       "texto": "1781",
        "en": -1,
        "sale": 4.84
       },

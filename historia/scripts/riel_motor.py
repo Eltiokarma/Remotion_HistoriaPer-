@@ -799,6 +799,11 @@ class Esc:
             piezas.append(q)
         self._sellos_legibles(piezas, inicio, tomas)
         self._caras(piezas)
+        # la fuente del hito va una sola vez (§25.6): si `fuente_en` la manda a una pieza, la pieza tiene que existir en el corcho
+        for hid in EP.hitos:
+            fe = EP.H[hid].get("fuente_en")
+            if fe and EP.hitos[hid]["k"] == self.k and fe not in EP.piezas:
+                EP.errores.append(f"{self.s}: el hito {hid} dice que su fuente está en {fe}, y esa pieza no está en el corcho")
         self._pausas_ciclos(piezas, tomas)
         self._compone_ventanas(piezas)
         self._atenua(piezas)
