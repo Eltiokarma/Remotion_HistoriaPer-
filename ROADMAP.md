@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **73** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **74** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -122,6 +122,7 @@ gantt
   Rostros del expediente (Ep. 1–4) :done, expedienterostros, 2026-12-01, 1d
   Manuscritos con el expediente Ep. 1 v3, Ep. 2 v4, Ep. 3 v3, Ep. 4 v2 :done, expedientemanuscritos, 2026-12-01, 1d
   Ep. 3 · La deuda defraudada · Bloque A de guion y cotejo independiente :done, ep3bloqueaguionv4, 2026-12-03, 1d
+  Ep. 3 · La deuda defraudada · Bloque B de línea de tiempo :done, ep3bloqueblineav4, 2026-12-03, 1d
   Las mascotas dentro del video respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19) :done, lab19mascotas, 2026-12-01, 1d
   Piezas del expediente con lo que piden los manuscritos CONTINÚA, acta abierta y de dos pasos, flecha acusada, varios rótulos y ramas, hilo crudo, tallas de exageración, sorpresa en ocre y RECREACIÓN :done, lab18estadosnuevos, 2026-12-01, 1d
   Dirección v2 del expediente en el laboratorio línea de tiempo (riel en el mundo y de cuadro), corcho sin fin, anclas de voz, foco de flechas, dos bandos, cámara con profundidad, sombras con una sola luz, tres transiciones, arco de mascotas, utilería y expresión (muestra 20) :done, lab20lineadetiempo, 2026-12-01, 1d
@@ -773,6 +774,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Pregunta en la primera frase. 212 frases de voz de hasta 21 palabras y 40 anclas de imagen cotejadas. El bloque B partirá de esta versión. Licencias comerciales pendientes de verificación antes de publicar.
   - Evidencia: [003-la-deuda-defraudada/guion-v4.md](historia/videos/003-la-deuda-defraudada/guion-v4.md) · [003-la-deuda-defraudada/fuentes.md](historia/videos/003-la-deuda-defraudada/fuentes.md) · [003-la-deuda-defraudada/revision_manuscrito_v4.md](historia/videos/003-la-deuda-defraudada/revision_manuscrito_v4.md)
+- [x] **Ep. 3 · La deuda defraudada · Bloque B de línea de tiempo** `ep3-bloque-b-linea-v4` — ✅ hecho
+  - Entregable: Línea de tiempo del guion v4 con 25 hitos fechados, fuentes por página y frases literales de voz. Recorrido de las ocho escenas.
+  - Depende de: `ep3-bloque-a-guion-v4`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Se cotejaron las 18 menciones de años, las 11 vueltas a hitos anteriores y siete referencias de contexto. Los días documentados se distinguen de los plazos conocidos solo por mes. La sincronización en segundos corresponde a la toma del bloque D.
+  - Evidencia: [003-la-deuda-defraudada/linea.json](historia/videos/003-la-deuda-defraudada/linea.json) · [003-la-deuda-defraudada/guion-v4.md](historia/videos/003-la-deuda-defraudada/guion-v4.md) · [003-la-deuda-defraudada/fuentes.md](historia/videos/003-la-deuda-defraudada/fuentes.md)
 - [x] **Las mascotas dentro del video: respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19)** `lab-19-mascotas` — ✅ hecho
   - Entregable: Dos clips de 15 s con sonido (19a respiro, 19b corcho), ocho cuadros clave nuevos del gato y el cuervo, la sorpresa en negro, verde y ocre, Cuervo.tsx y Gato.tsx ampliado, e INFORME.md con la función de tono de cada aparición y la recomendación de cuántas por episodio
   - Depende de: `lab-18-ajustes`

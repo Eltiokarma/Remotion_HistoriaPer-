@@ -1,0 +1,697 @@
+{
+  "episodio": "003-la-deuda-defraudada",
+  "version": "Bloque B · 3 de diciembre de 2026",
+  "guion": "guion-v4.md",
+  "fuentes": "fuentes.md#bloque-a-v4",
+  "nota": "Los hitos se consultan por fecha. El recorrido da el orden en que se oyen en las ocho escenas. Cada paso remite a un hito. En la primera aparición rige su ancla_voz. Una vuelta a una pieza ya vista lleva el ancla de esa nueva mención. Cuando la entrada cae dentro de una oración, frase_guion conserva la oración completa. Los contextos se leen en las fichas con la precisión temporal del guion. El riel conserva las dos últimas fechas ya dichas en la voz.",
+  "desde": 1831,
+  "hasta": 1987,
+  "px_por_ano": 12,
+  "nota_escala": "El tramo de las cartas y los plazos se amplía. El pliegue entre 1856 y 1980 comprime el salto a la investigación de Quiroz. Los límites de escala son de montaje. Un año sin mes y un mes sin día conservan esa precisión, incluso cuando comparten fecha con otra ficha.",
+  "tramos": [
+    {
+      "id": "t1",
+      "desde": 1831,
+      "hasta": 1849,
+      "titulo": "El antecedente de La Fuente",
+      "px_por_ano": 20
+    },
+    {
+      "id": "t2",
+      "desde": 1849,
+      "hasta": 1856,
+      "titulo": "La deuda y los vales",
+      "px_por_ano": 240
+    },
+    {
+      "id": "t3",
+      "desde": 1980,
+      "hasta": 1987,
+      "titulo": "La investigación de Quiroz",
+      "px_por_ano": 60
+    }
+  ],
+  "recorrido": [
+    {
+      "escena": "ESC 0",
+      "de": null,
+      "a": 1852,
+      "sentido": "aparece",
+      "pasos": [
+        {
+          "hito": "h-saldo-1851"
+        },
+        {
+          "hito": "h-saldo-1852"
+        }
+      ]
+    },
+    {
+      "escena": "ESC 1",
+      "de": 1852,
+      "a": 1851,
+      "sentido": "atrás y adelante",
+      "pasos": [
+        {
+          "hito": "h-arreglo-londres"
+        },
+        {
+          "hito": "h-ley-consolidacion"
+        },
+        {
+          "hito": "h-echenique-asume"
+        },
+        {
+          "hito": "h-testimonio-clay"
+        }
+      ]
+    },
+    {
+      "escena": "ESC 2",
+      "de": 1851,
+      "a": 1850,
+      "sentido": "atrás",
+      "pasos": [
+        {
+          "hito": "h-ley-consolidacion",
+          "ancla_voz": "dos preguntas abiertas.",
+          "nota": "Se vuelve a la misma ley para mostrar las reglas de prueba y de traspaso.",
+          "fuente": "Quiroz, p. 170, n. 111."
+        }
+      ]
+    },
+    {
+      "escena": "ESC 3",
+      "de": 1850,
+      "a": 1852,
+      "sentido": "adelante y atrás",
+      "pasos": [
+        {
+          "hito": "h-reclamo-novoa"
+        },
+        {
+          "hito": "h-abolicion"
+        },
+        {
+          "hito": "h-reclamo-novoa",
+          "ancla_voz": "El intermediario era Domingo Elías.",
+          "nota": "Vuelve la carpeta del reclamo. El pedido y la comisión esperada se leen por separado."
+        },
+        {
+          "hito": "h-aviso-plazo-novoa"
+        },
+        {
+          "hito": "h-aprobacion-novoa"
+        },
+        {
+          "hito": "h-intervencion-torrico"
+        },
+        {
+          "hito": "h-primera-carta-elias"
+        },
+        {
+          "hito": "h-segunda-carta-elias"
+        },
+        {
+          "hito": "h-reclamo-novoa",
+          "ancla_voz": "probablemente recibió alrededor de ciento ochenta mil pesos, también en vales.",
+          "nota": "Vuelve la mesa del expediente. La fecha del cobro y el destino de la diferencia siguen abiertos.",
+          "fuente": "Quiroz, p. 171, n. 113."
+        }
+      ]
+    },
+    {
+      "escena": "ESC 4",
+      "de": 1852,
+      "a": 1855,
+      "sentido": "atrás y adelante",
+      "pasos": [
+        {
+          "hito": "h-salida-la-fuente"
+        },
+        {
+          "hito": "h-carta-la-fuente-enero"
+        },
+        {
+          "hito": "h-carta-la-fuente-junio"
+        },
+        {
+          "hito": "h-carta-la-fuente-enero",
+          "ancla_voz": "En enero, La Fuente había pedido preferencia para vales a nombre de otras personas."
+        },
+        {
+          "hito": "h-carta-la-fuente-junio",
+          "ancla_voz": "En junio reclamaba para sí ese resto tramitado bajo la firma de Carrión."
+        },
+        {
+          "hito": "h-grabado-torrico"
+        }
+      ]
+    },
+    {
+      "escena": "ESC 5",
+      "de": 1855,
+      "a": 1852,
+      "sentido": "atrás y adelante",
+      "pasos": [
+        {
+          "hito": "h-saldo-1852",
+          "ancla_voz": "hubo dos fechas límite para aprobar reclamos.",
+          "nota": "Se recupera el año. Los plazos entran uno a uno y la pila vuelve cuando se oye su importe.",
+          "fuente": "Quiroz, p. 170."
+        },
+        {
+          "hito": "h-plazo-junio"
+        },
+        {
+          "hito": "h-plazo-octubre"
+        },
+        {
+          "hito": "h-saldo-1851",
+          "ancla_voz": "cinco a veinticuatro millones de pesos.",
+          "nota": "Se ilumina la primera pila al oír «cinco»."
+        },
+        {
+          "hito": "h-saldo-1852",
+          "ancla_voz": "veinticuatro millones de pesos.",
+          "nota": "Se ilumina la segunda pila. Este es el total al que Quiroz refiere sus porcentajes.",
+          "fuente": "Quiroz, pp. 170 y 172–173, n. 116."
+        },
+        {
+          "hito": "h-grabado-torrico",
+          "ancla_voz": "El pie del grabado que acabamos de ver lo llama «Cabecilla de los consolidados»."
+        },
+        {
+          "hito": "h-reclamo-novoa",
+          "ancla_voz": "los reclamos de otros.",
+          "nota": "El foco deja el acta de Torrico y vuelve al expediente de Novoa.",
+          "fuente": "Quiroz, pp. 171 y 174, nn. 112 y 120."
+        }
+      ]
+    },
+    {
+      "escena": "ESC 6",
+      "de": 1852,
+      "a": 1855,
+      "sentido": "adelante",
+      "pasos": [
+        {
+          "hito": "h-defensa-echenique"
+        },
+        {
+          "hito": "h-gobierno-echenique"
+        }
+      ]
+    },
+    {
+      "escena": "ESC 7",
+      "de": 1855,
+      "a": 1853,
+      "sentido": "adelante y atrás",
+      "pasos": [
+        {
+          "hito": "h-tesis-quiroz"
+        },
+        {
+          "hito": "h-libro-quiroz"
+        },
+        {
+          "hito": "h-carta-murrieta"
+        },
+        {
+          "hito": "h-arreglo-londres",
+          "ancla_voz": "mil ochocientos cuarenta y nueve.",
+          "nota": "Vuelve el acuerdo que la misión de 1853 debía renegociar."
+        },
+        {
+          "hito": "h-mision-mendiburu"
+        }
+      ]
+    }
+  ],
+  "hitos": [
+    {
+      "id": "h-salida-la-fuente",
+      "fecha": "1831-04",
+      "hasta": null,
+      "carril": "arriba",
+      "piezas": [
+        "la_fuente",
+        "ficha-acusacion"
+      ],
+      "ancla_voz": "acusado de conspiración y peculado.",
+      "frase_guion": "En mil ochocientos treinta y uno lo habían obligado a dejar el cargo, acusado de conspiración y peculado.",
+      "escena": "ESC 4",
+      "tramo": "t1",
+      "fuente": "Quiroz, pp. 152–153, n. 66.",
+      "rotulo": "ACUSACIÓN",
+      "nota": "Quiroz sitúa en abril la salida de la vicepresidencia. El rótulo del guion solo da el año y presenta la acusación."
+    },
+    {
+      "id": "h-arreglo-londres",
+      "fecha": "1849",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "arreglo-deuda-externa"
+      ],
+      "ancla_voz": "reanudar los pagos de su deuda con los acreedores de Londres.",
+      "frase_guion": "En mil ochocientos cuarenta y nueve, el Perú había acordado reanudar los pagos de su deuda con los acreedores de Londres.",
+      "escena": "ESC 1",
+      "tramo": "t2",
+      "fuente": "Quiroz, pp. 178–179. Vizcarra (2011), pp. 18–19 y 26.",
+      "rotulo": "ARREGLO DE LA DEUDA EXTERNA",
+      "nota": "El acuerdo reanudaba el servicio de la deuda. La casa Murrieta y la misión de Mendiburu entran en la escena 7."
+    },
+    {
+      "id": "h-ley-consolidacion",
+      "fecha": "1850-03-16",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "castilla",
+        "ley-consolidacion",
+        "carpeta-reclamo",
+        "vale-reconocido"
+      ],
+      "ancla_voz": "para ordenar la deuda interna.",
+      "frase_guion": "En el gobierno de Ramón Castilla se dio la ley de mil ochocientos cincuenta para ordenar la deuda interna.",
+      "escena": "ESC 1",
+      "tramo": "t2",
+      "fuente": "Quiroz, pp. 169–170, n. 111. El Peruano, n.º 23.",
+      "rotulo": "16 DE MARZO · LEY DE CONSOLIDACIÓN",
+      "nota": "La voz ya ha dicho 1850 cuando entra la fecha completa de la ley. La carpeta y el vale se descubren con sus definiciones."
+    },
+    {
+      "id": "h-saldo-1851",
+      "fecha": "1851",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "pila-cinco-millones"
+      ],
+      "ancla_voz": "cinco millones de pesos en deudas dentro del país.",
+      "frase_guion": "En mil ochocientos cincuenta y uno, el Perú reconocía cinco millones de pesos en deudas dentro del país.",
+      "escena": "ESC 0",
+      "tramo": "t2",
+      "fuente": "Quiroz, pp. 170 y 172.",
+      "rotulo": "5 MILLONES DE PESOS",
+      "nota": "Saldo anual de deuda interna reconocida. Las dos pilas del gancho tienen la misma escala."
+    },
+    {
+      "id": "h-echenique-asume",
+      "fecha": "1851",
+      "hasta": null,
+      "carril": "arriba",
+      "piezas": [
+        "echenique"
+      ],
+      "ancla_voz": "asumió la presidencia José Rufino Echenique.",
+      "frase_guion": "En mil ochocientos cincuenta y uno asumió la presidencia José Rufino Echenique.",
+      "escena": "ESC 1",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 168 y p. 551, cuadro A.7.",
+      "rotulo": "ECHENIQUE ASUME LA PRESIDENCIA",
+      "nota": "Aquí entra el inicio del mandato. La comparación de todo el gobierno tiene su propia barra en la escena 6."
+    },
+    {
+      "id": "h-gobierno-echenique",
+      "fecha": "1851",
+      "hasta": 1855,
+      "carril": "arriba",
+      "piezas": [
+        "echenique",
+        "cuadro-a7"
+      ],
+      "ancla_voz": "Tomemos el gobierno de Echenique.",
+      "escena": "ESC 6",
+      "tramo": "t2",
+      "fuente": "Quiroz, pp. 550–551, cuadro A.7, fila 5, y pp. 553–554.",
+      "rotulo": "COSTO DE LA CORRUPCIÓN",
+      "barra": "GOBIERNO DE ECHENIQUE",
+      "nota": "La barra se abre en la escena 6, una vez oídos ambos años. Las dos escalas comparan el mismo costo del gobierno con el gasto público y con el PBI."
+    },
+    {
+      "id": "h-testimonio-clay",
+      "fecha": "1851-02-08",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "clay",
+        "carta-clay-webster"
+      ],
+      "ancla_voz": "Clay dejó por escrito cómo interpretaban ese apuro las casas del guano.",
+      "frase_guion": "El diplomático estadounidense Clay dejó por escrito cómo interpretaban ese apuro las casas del guano.",
+      "escena": "ESC 1",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 168, n. 108.",
+      "rotulo": "TESTIMONIO DE CLAY",
+      "nota": "El 8 de febrero fecha la carta de Clay a Daniel Webster. En pantalla se identifica al diplomático. El motivo que atribuyó a los préstamos entra con «Según él»."
+    },
+    {
+      "id": "h-saldo-1852",
+      "fecha": "1852",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "pila-veinticuatro-millones"
+      ],
+      "ancla_voz": "veinticuatro millones.",
+      "frase_guion": "Un año después, en mil ochocientos cincuenta y dos, reconocía veinticuatro millones.",
+      "escena": "ESC 0",
+      "tramo": "t2",
+      "fuente": "Quiroz, pp. 170 y 172.",
+      "rotulo": "24 MILLONES DE PESOS",
+      "nota": "Valor reconocido en vales. En la escena 5 vuelve esta misma pila para mostrar la base del cálculo de Quiroz."
+    },
+    {
+      "id": "h-reclamo-novoa",
+      "fecha": "1852",
+      "hasta": null,
+      "carril": "arriba",
+      "piezas": [
+        "novoa",
+        "expediente-novoa"
+      ],
+      "ancla_voz": "Ignacia Novoa de Arredondo reclamaba por una hacienda expropiada.",
+      "frase_guion": "En mil ochocientos cincuenta y dos, Ignacia Novoa de Arredondo reclamaba por una hacienda expropiada.",
+      "escena": "ESC 3",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 171, n. 112.",
+      "rotulo": "RECLAMO DE NOVOA",
+      "nota": "1852 fecha el reclamo. Los 32 años eran ingresos futuros alegados. El año 2026 pertenece al pie de la equivalencia monetaria."
+    },
+    {
+      "id": "h-aviso-plazo-novoa",
+      "fecha": "1852",
+      "hasta": null,
+      "carril": "arriba",
+      "piezas": [
+        "echenique",
+        "elias",
+        "ficha-fuera-de-plazo"
+      ],
+      "ancla_voz": "el plazo para aprobar el reclamo de Novoa ya había vencido.",
+      "frase_guion": "El presidente Echenique le dijo en persona a Elías que el plazo para aprobar el reclamo de Novoa ya había vencido.",
+      "escena": "ESC 3",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 171, n. 112.",
+      "rotulo": "FUERA DE PLAZO",
+      "nota": "Comunicación personal de Echenique a Elías. La fuente fecha el expediente en 1852 y deja abierto a cuál de los plazos se refería el presidente."
+    },
+    {
+      "id": "h-aprobacion-novoa",
+      "fecha": "1852",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "vale-novoa"
+      ],
+      "ancla_voz": "el gobierno aprobó el expediente.",
+      "frase_guion": "Días después, el gobierno aprobó el expediente.",
+      "escena": "ESC 3",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 171, n. 112.",
+      "rotulo": "APROBACIÓN DEL EXPEDIENTE",
+      "nota": "Ocurrió días después del aviso. La cifra entra en la frase siguiente, «Por novecientos cuarenta y ocho mil quinientos pesos en vales.», y queda durante el silencio."
+    },
+    {
+      "id": "h-intervencion-torrico",
+      "fecha": "1852",
+      "hasta": null,
+      "carril": "arriba",
+      "piezas": [
+        "torrico",
+        "novoa"
+      ],
+      "ancla_voz": "el general Juan Crisóstomo Torrico, un ministro en quien Echenique confiaba.",
+      "frase_guion": "Intervino el general Juan Crisóstomo Torrico, un ministro en quien Echenique confiaba.",
+      "escena": "ESC 3",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 171, n. 112.",
+      "rotulo": "INTERVENCIÓN DE TORRICO",
+      "nota": "La escena reconstruye la intervención a partir de la segunda carta de Elías de 1853. El trámite relatado pertenece al expediente de 1852."
+    },
+    {
+      "id": "h-carta-la-fuente-enero",
+      "fecha": "1852-01-07",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "carta-la-fuente-enero",
+        "vales-carrion-albertini"
+      ],
+      "ancla_voz": "La Fuente le escribió al ministro de Hacienda, Manuel de Mendiburu.",
+      "frase_guion": "En enero de mil ochocientos cincuenta y dos, La Fuente le escribió al ministro de Hacienda, Manuel de Mendiburu.",
+      "escena": "ESC 4",
+      "tramo": "t2",
+      "fuente": "Quiroz, pp. 174–175, n. 121. AHRA, MEN 54, n.os 27–28.",
+      "rotulo": "ENERO · CARTA AL MINISTRO",
+      "nota": "El riel recupera enero de 1852 al oír el año. El encabezado «7 DE ENERO DE 1852 · LIMA» y los vales se descubren al oír «noventa y ocho mil pesos». La Fuente los presentaba a nombre de Carrión y Albertini."
+    },
+    {
+      "id": "h-plazo-junio",
+      "fecha": "1852-06",
+      "hasta": null,
+      "carril": "arriba",
+      "piezas": [
+        "plazo-junio"
+      ],
+      "ancla_voz": "junio.",
+      "frase_guion": "Una cayó en junio.",
+      "escena": "ESC 5",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 170.",
+      "rotulo": "JUNIO · PLAZO PARA RECLAMOS",
+      "nota": "Quiroz da el mes. La carta de La Fuente del día 3 tiene otro hito."
+    },
+    {
+      "id": "h-carta-la-fuente-junio",
+      "fecha": "1852-06-03",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "carta-la-fuente-junio",
+        "saldo-carrion"
+      ],
+      "ancla_voz": "En junio, La Fuente volvió a escribirle al mismo ministro.",
+      "escena": "ESC 4",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 175, continuación de la n. 121. AHRA, MEN 54, n.os 27–28.",
+      "rotulo": "3 DE JUNIO · LIMA",
+      "nota": "La Fuente reclamaba como propio el saldo de cuarenta mil y pico. Los 82 500 pesos oficialmente otorgados al mariscal figuran aparte en el registro."
+    },
+    {
+      "id": "h-carta-murrieta",
+      "fecha": "1852-09-10",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "carta-echenique-murrieta",
+        "murrieta"
+      ],
+      "ancla_voz": "Echenique escribió a la casa Murrieta, de Londres.",
+      "frase_guion": "En septiembre de mil ochocientos cincuenta y dos, Echenique escribió a la casa Murrieta, de Londres.",
+      "escena": "ESC 7",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 179, n. 139. AHRA, MEN 441, n.º 2.",
+      "rotulo": "10 DE SEPTIEMBRE · LIMA",
+      "nota": "Fecha de la carta de recomendación. La casa se identifica al oír «Murrieta» y el recomendado cuando la voz nombra a Mendiburu."
+    },
+    {
+      "id": "h-plazo-octubre",
+      "fecha": "1852-10",
+      "hasta": null,
+      "carril": "arriba",
+      "piezas": [
+        "plazo-octubre"
+      ],
+      "ancla_voz": "octubre.",
+      "frase_guion": "La otra, en octubre.",
+      "escena": "ESC 5",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 170.",
+      "rotulo": "OCTUBRE · PLAZO PARA RECLAMOS",
+      "nota": "La fuente da el mes. La oleada de expedientes se sitúa en los meses previos a los dos plazos."
+    },
+    {
+      "id": "h-mision-mendiburu",
+      "fecha": "1853",
+      "hasta": null,
+      "carril": "arriba",
+      "piezas": [
+        "mendiburu",
+        "pliego-lima-londres"
+      ],
+      "ancla_voz": "lo envió a Londres con dos encargos.",
+      "frase_guion": "En mil ochocientos cincuenta y tres, Echenique lo envió a Londres con dos encargos.",
+      "escena": "ESC 7",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 179 y n. 139.",
+      "rotulo": "MISIÓN A LONDRES",
+      "nota": "Año del envío. El primer encargo se refiere al arreglo de 1849. El segundo abre la pregunta por el paso de vales internos a deuda externa."
+    },
+    {
+      "id": "h-primera-carta-elias",
+      "fecha": "1853-08-12",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "elias",
+        "periodico-el-comercio"
+      ],
+      "ancla_voz": "publicó dos cartas dirigidas a Echenique.",
+      "frase_guion": "En agosto de mil ochocientos cincuenta y tres publicó dos cartas dirigidas a Echenique.",
+      "escena": "ESC 3",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 172, n. 114 y p. 171, n. 112.",
+      "rotulo": "AGOSTO · EL COMERCIO",
+      "nota": "El 12 es la fecha que lleva la primera carta. La voz anuncia las dos y se abre el periódico con el mes. El relato de Novoa se identifica al nombrar la segunda."
+    },
+    {
+      "id": "h-segunda-carta-elias",
+      "fecha": "1853-08-16",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "segunda-carta-elias"
+      ],
+      "ancla_voz": "En la segunda contó el caso.",
+      "escena": "ESC 3",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 171, n. 112.",
+      "rotulo": "16 DE AGOSTO · EL COMERCIO",
+      "nota": "La data de la segunda carta es Lima, 16 de agosto. Los aproximadamente 180 000 pesos que Novoa probablemente recibió proceden de la investigación citada en la n. 113."
+    },
+    {
+      "id": "h-abolicion",
+      "fecha": "1854-12-03",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "decreto-huancayo"
+      ],
+      "ancla_voz": "dos años después del reclamo.",
+      "frase_guion": "Se abolió en mil ochocientos cincuenta y cuatro, dos años después del reclamo.",
+      "escena": "ESC 3",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 181. [EXT] Decreto de Huancayo, art. 1 y data final, p. 1.",
+      "url_fuente": "https://www.leyes.congreso.gob.pe/Documentos/LeyesXIX/1854009.pdf#page=1",
+      "rotulo": "3 DE DICIEMBRE · HUANCAYO",
+      "nota": "Quiroz da el año. El decreto da el día y el lugar. La fecha completa se descubre al terminar de oír 1854."
+    },
+    {
+      "id": "h-grabado-torrico",
+      "fecha": "1855",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "grabado-candido-torrico"
+      ],
+      "ancla_voz": "un grabado de Lima retrató a Torrico en una carroza.",
+      "frase_guion": "En mil ochocientos cincuenta y cinco, un grabado de Lima retrató a Torrico en una carroza.",
+      "escena": "ESC 4",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 159, fig. 3. Cándido, Adefesios, Lima, grabado n.º 2.",
+      "rotulo": "ADEFESIOS · LIMA",
+      "nota": "1855 es el año de la estampa. El sobrenombre que trae su pie se lee en la escena 5."
+    },
+    {
+      "id": "h-defensa-echenique",
+      "fecha": "1855",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "vindicacion-echenique"
+      ],
+      "ancla_voz": "Echenique publicó su defensa.",
+      "frase_guion": "En mil ochocientos cincuenta y cinco, ya fuera de la presidencia, Echenique publicó su defensa.",
+      "escena": "ESC 6",
+      "tramo": "t2",
+      "fuente": "Quiroz, p. 173, n. 117 y p. 551, cuadro A.7.",
+      "rotulo": "DEFENSA DE ECHENIQUE",
+      "nota": "Ese año acabó su gobierno y publicó su vindicación en Nueva York. La afirmación sobre miles de familias se presenta como paráfrasis de Quiroz."
+    },
+    {
+      "id": "h-tesis-quiroz",
+      "fecha": "1980",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "tesis-quiroz"
+      ],
+      "ancla_voz": "Quiroz encontró otro camino para ese dinero.",
+      "frase_guion": "En su tesis de mil novecientos ochenta, Quiroz encontró otro camino para ese dinero.",
+      "escena": "ESC 7",
+      "tramo": "t3",
+      "fuente": "Marcos Cueto, prólogo a Quiroz, pp. 17–18.",
+      "rotulo": "TESIS DE QUIROZ"
+    },
+    {
+      "id": "h-libro-quiroz",
+      "fecha": "1987",
+      "hasta": null,
+      "carril": "abajo",
+      "piezas": [
+        "libro-deuda-defraudada"
+      ],
+      "ancla_voz": "publicó el libro que dio nombre a este episodio",
+      "frase_guion": "En mil novecientos ochenta y siete publicó el libro que dio nombre a este episodio, La deuda defraudada.",
+      "escena": "ESC 7",
+      "tramo": "t3",
+      "fuente": "Quiroz, p. 171, n. 113. Cueto, prólogo, p. 17.",
+      "rotulo": "LIBRO DE QUIROZ",
+      "nota": "Entra 1987 tras oírse el año. El título se descubre al oír «La deuda defraudada»."
+    }
+  ],
+  "contextos": [
+    {
+      "escena": "ESC 1",
+      "fecha": "Guerra de independencia",
+      "ancla_voz": "Durante la guerra de independencia hubo expropiaciones y préstamos forzosos.",
+      "fuente": "Quiroz, p. 169.",
+      "nota": "El ganado del párrafo anterior es el ejemplo con el que el guion explica el reclamo."
+    },
+    {
+      "escena": "ESC 1",
+      "fecha": "Fines de la colonia",
+      "ancla_voz": "También quedaban deudas con particulares desde fines de la colonia.",
+      "fuente": "Quiroz, p. 169 y prólogo de Cueto, pp. 17–18."
+    },
+    {
+      "escena": "ESC 1",
+      "fecha": "Décadas de 1830 y 1840",
+      "ancla_voz": "Hubo comerciantes con mejor suerte.",
+      "fuente": "Quiroz, p. 169.",
+      "nota": "La fuente ubica en estas décadas los préstamos de emergencia de ciertos comerciantes."
+    },
+    {
+      "escena": "ESC 1",
+      "fecha": "Mediados del siglo XIX",
+      "ancla_voz": "En las islas hay jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso.",
+      "fuente": "[EXT] Bonilla, Guano y burguesía en el Perú (1984), pp. 10–11. Méndez, Los trabajadores guaneros del Perú (1987), pp. 45–46 y cuadro 2.",
+      "nota": "La ficha de Chincha usa el periodo. El cuadro de Méndez documenta la composición de la fuerza laboral en 1853."
+    },
+    {
+      "escena": "ESC 4",
+      "fecha": "Años después de 1831",
+      "ancla_voz": "Años después, La Fuente volvió al gobierno.",
+      "fuente": "Quiroz, p. 158 (su cargo en 1843) y p. 174.",
+      "nota": "La fuente documenta cargos posteriores. El guion deja abierta la fecha de su primer regreso."
+    },
+    {
+      "escena": "ESC 4",
+      "fecha": "Durante la consolidación",
+      "ancla_voz": "El registro oficial ofrece un tercer dato.",
+      "fuente": "Quiroz, pp. 174–175, nn. 121–123.",
+      "nota": "La lista distingue los vales otorgados a La Fuente, Rivas, Saco, Coz y Tristán. Las cartas de enero y junio tienen sus propias fechas."
+    },
+    {
+      "escena": "ESC 6",
+      "fecha": "Años después de la consolidación",
+      "ancla_voz": "¿Quién tenía los vales unos años después?",
+      "fuente": "Quiroz, p. 173.",
+      "nota": "Se trata de los vales todavía pendientes de pago."
+    }
+  ]
+}
