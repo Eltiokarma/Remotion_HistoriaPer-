@@ -539,6 +539,36 @@ Expresiones, siluetas expresivas y figuras en movimiento (pedido de Gerson: de 3
 
 Sin banderas, enseñas, texto, letras ni números en ninguna hoja (revisado a ojo). El piloto que rema reusa la lancha del Ep. 1 (sin generación nueva); Osma sigue como collage sin cara.
 
+## Rigor del 3 de diciembre de 2026, segunda pasada (sesión «Ep. 2 · rigor»)
+
+Detalle y estado por hito en [`rigor_2026-12-03.md`](rigor_2026-12-03.md). Quiroz se leyó en `historia/bibliografia/quiroz-2013-texto/Texto_extraido_por_pagina.txt`. **La web no se pudo leer:** WebFetch y el proxy rechazaron `commons.wikimedia.org`, `wikipedia.org`, `upload.wikimedia.org`, `archive.org`, `books.google.com`, `hathitrust.org`, `gutenberg.org`, `rmg.co.uk`, `revistafenix.bnp.gob.pe`, `cambridge.org` y `archivohistoricodemarina.mil.pe`. Lo que viene del buscador va como pista: con eso no se cerró ningún hito.
+
+### Páginas corregidas en `linea.json` (cotejo, n.º 15 y 16)
+
+- `h-impago-anuncio` y `h-impago-1826`: se agrega la p. 140, que es la que trae el año: «el desastre del incumplimiento de los préstamos peruanos de 1826» (Q, p. 140).
+- `h-deuda-colonial`: «Q, pp. 135-136» («además de los más de catorce millones de pesos», p. 135, que sigue en la 136).
+- `h-echenique`: «Q, p. 132» (la p. 168 es Echenique presidente, no el premio).
+- `h-reclamo` mantiene «V, p. 20», que no está anotada en este archivo: **`[VERIFICAR]`** al abrir Vizcarra.
+- `h-kinder-sello`: se quita la pieza `flecha-castigo-tachada-no-lo-llevan-a-juicio`. Q, p. 140, n. 30: «El único remedio de este mal es entrar en un litis que debe reputarse como un mal mayor»; el libro no dice si hubo juicio. Corrección de pantalla en [`correcciones_pantalla_2026-12-03.md`](correcciones_pantalla_2026-12-03.md).
+
+### Citas nuevas de Quiroz para los `[VERIFICAR]` (no los cierran)
+
+- **Préstamos del rey** (`h-prestamos-del-rey`). Q, p. 129, en un párrafo fechado en 1818: «Los crecientes gastos militares exigían que las autoridades impusieran préstamos públicos voluntarios o forzados a los ricos comerciantes y a la nobleza de Lima». No da el año de los préstamos.
+- **Los siete millones** (`h-reclamos-7`). Q, p. 135: «La deuda interna de ese entonces incluía los salarios impagos de los empleados del gobierno, diversos reclamos de proveedores locales y propietarios expropiados, y pagos incumplidos originalmente respaldados por la deuda externa, todo lo cual sumaba aproximadamente siete millones de pesos». «De ese entonces» sigue al diputado de 1827 (n. 20).
+- **La plata de las iglesias** (`h-plata-iglesias`). Q, p. 133: los decretos de confiscación de Bolívar y Sánchez Carrión son «en el periodo 1824-1825»; p. 134: «En 1826 se vio obligado a dejar las riendas del poder»; n. 14: Gamarra a Bolívar, Cuzco, 12 de septiembre de 1825, informa haber cumplido «sus decretos de expropiar y gravar las propiedades eclesiásticas». La orden cae entre 1824 y 1826.
+- **La Fuente, prefecto** (`h-la-fuente-prefecto`). Q, p. 145: «Durante las conmociones causadas por la forzada partida de Bolívar en 1826 […] El Libertador les había dejado como prefectos de los departamentos sureños de Cuzco y Arequipa, respectivamente» (Gamarra y La Fuente). Ya era prefecto en 1826.
+- **La Mar** (`h-la-mar-1827`). La n. 48 (p. 146) va pegada a la frase de 1827 («Contó con el vigoroso respaldo de Luna Pizarro»), pero no fecha el premio ni la devolución. Sigue haciendo falta Basadre, vol. 1, pp. 232, 278 y 281.
+- **Aduaneros** (`h-aduaneros`), **haciendas**, **premiados** y **Echenique**: Quiroz no da más que lo ya anotado. Qué fuente haría falta en cada caso: `rigor_2026-12-03.md`.
+
+### Pistas del buscador (sin abrir; no se usan en pantalla)
+
+- La Fuente depuso a Riva-Agüero en Trujillo la noche del 25 de noviembre de 1823 (Encuentro.pe, Infobae, Fuentes Históricas del Perú: divulgación). Haría falta el *Manifiesto* de La Fuente (Q, n. 27), Basadre o Paz Soldán. Interesa a la flecha `LO DEPONE, 1823` (cotejo, n.º 10).
+- La Fuente fue prefecto de Arequipa hasta 1828; en 1829 ya lo era Juan Francisco Reyes (Wikipedia en español y biografías).
+- Pezuela pidió préstamos al Consulado en febrero y julio de 1820 (La República, divulgación); hubo un empréstito forzoso de un millón (*Histórica*, PUCP, 1984, resumen). Fuente académica que haría falta: Mazzeo, *Revista Complutense de Historia de América*, 2006.
+- Cochrane: la mezzotinta de Charles Turner según Stroehling (publicada el 24 de enero de 1809) está en Royal Museums Greenwich (`rmgc-object-154945` y `154946`) y en la Government Art Collection (`?p=10154` y `10133`). Es obra de dominio público por antigüedad, pero falta leer las condiciones de la reproducción, o hallar el archivo en Commons con su plantilla.
+- Pabellón británico: solo la regla general (antes de 1864, tres escuadras de colores; reforma de 1864). El comodoro de la estación de Sudamérica entre 1819 y 1824 fue Hardy (DNB, fragmento). Fuente que haría falta: Perrin, *British Flags* (1922; está en Gutenberg) y Basil Hall, *Extracts from a Journal* (1824).
+- Bolsa: un volumen del *Course of the Exchange* de 1828 «listed Government funds, Foreign bonds» (Spink, lote 14016000545), y *The Spectator* publicaba una tabla de «Foreign Funds» con el bono peruano en 1829. No hay nada de 1825.
+
 ## Recursos v8 (3 de diciembre de 2026)
 
 Las piezas que seguían con sustituto o como ficha sin foto (detalle, escena y frase de cada una: [`recursos_v8.md`](recursos_v8.md)). **Toda pieza es RECREACIÓN**: imágenes nuevas, sin fuente gráfica de terceros; las únicas referencias son generaciones propias ya registradas en este archivo (hoja v5 de medallones `78f81a29-f723-4716-9e23-f36147f1a7ac`, hoja v7 de testigos `7cc60a5b-fa1e-4939-87d1-e7e7c9814057`, recortes Vox ep2 `53bb0115-cffc-4066-9043-3694abfb045e` y papeles ep2 `502347d2-45b5-4dea-814c-14d9ec5419c2`). Ningún rostro: los tres personajes son siluetas sin rasgos.

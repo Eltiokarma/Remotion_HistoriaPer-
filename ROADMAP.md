@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **79** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **81** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -125,6 +125,7 @@ gantt
   Ep. 3 · La deuda defraudada · Bloque B de línea de tiempo :done, ep3bloqueblineav4, 2026-12-03, 1d
   Ep. 3 · La deuda defraudada · Retratos, siluetas y ciclos del guion v4 :done, ep3bloquecimagenesv4, 2026-12-03, 1d
   Ep. 3 · La deuda defraudada · Voz de Joder Jolines y cotejo del guion v4 :done, ep3bloquedvozv4, 2026-12-03, 1d
+  Ep. 3 · La deuda defraudada · Música por escena, efectos y ambientes :done, ep3bloqueesonidov4, 2026-12-03, 1d
   Las mascotas dentro del video respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19) :done, lab19mascotas, 2026-12-01, 1d
   Piezas del expediente con lo que piden los manuscritos CONTINÚA, acta abierta y de dos pasos, flecha acusada, varios rótulos y ramas, hilo crudo, tallas de exageración, sorpresa en ocre y RECREACIÓN :done, lab18estadosnuevos, 2026-12-01, 1d
   Dirección v2 del expediente en el laboratorio línea de tiempo (riel en el mundo y de cuadro), corcho sin fin, anclas de voz, foco de flechas, dos bandos, cámara con profundidad, sombras con una sola luz, tres transiciones, arco de mascotas, utilería y expresión (muestra 20) :done, lab20lineadetiempo, 2026-12-01, 1d
@@ -134,6 +135,7 @@ gantt
   Ep. 2 Saqueo patriota recursos v8 (las imágenes que seguían con sustituto abogado de la Corona, Olmedo y Paredes, recorte de 1823, sombreros del consignatario) :done, e2msaqueorecursosv8, 2026-12-03, 1d
   Ep. 2 Saqueo patriota voz completa del guion v6 con «Joder Jolines» de Higgsfield (cierre A de s01 contra el salto de tono s01→s02) :done, e2hsaqueovozs01s02, 2026-12-03, 1d
   Ep. 2 Saqueo patriota revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR] :done, e2isaqueorevisionguionv5, 2026-12-03, 1d
+  Ep. 2 Saqueo patriota rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes :done, e2lsaqueorigor, 2026-12-03, 1d
 ```
 
 Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2j-saqueo-vista-higgsfield` (🔄 en curso).
@@ -806,6 +808,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Se usó Gerson prueba en Higgsfield con MiniMax. Los ocho archivos miden −16,0 LUFS a una décima. El mayor salto fue de 2,00 semitonos. La repetición de la escena 5 dejó su entrada en +1,70. El uso comercial de la voz queda pendiente de verificación.
   - Evidencia: [003-la-deuda-defraudada/voz_higgsfield_v4.md](historia/videos/003-la-deuda-defraudada/voz_higgsfield_v4.md) · [003-la-deuda-defraudada/cotejo_voz_v4.json](historia/videos/003-la-deuda-defraudada/cotejo_voz_v4.json) · [003-la-deuda-defraudada/narracion_tiempos.json](historia/videos/003-la-deuda-defraudada/narracion_tiempos.json) · [voz/s00.mp3](historia/public/videos/003-la-deuda-defraudada/voz/s00.mp3)
+- [x] **Ep. 3 · La deuda defraudada · Música por escena, efectos y ambientes** `ep3-bloque-e-sonido-v4` — ✅ hecho
+  - Entregable: Plan de sonido anclado a las ocho tomas del guion v4, cinco prompts de Suno y el tema del canal, 18 efectos y dos ambientes de Higgsfield.
+  - Depende de: `ep3-bloque-d-voz-v4`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Los dos ambientes forman bucles de 62,5 s a −30 LUFS. El vale de Novoa queda en silencio durante 2 s y el tema del canal entra en el negro. Gerson genera la música en Suno. Las licencias de uso comercial siguen pendientes.
+  - Evidencia: [003-la-deuda-defraudada/musica_suno_v4.md](historia/videos/003-la-deuda-defraudada/musica_suno_v4.md) · [003-la-deuda-defraudada/sonido_v4.md](historia/videos/003-la-deuda-defraudada/sonido_v4.md) · [003-la-deuda-defraudada/sonido_v4.json](historia/videos/003-la-deuda-defraudada/sonido_v4.json) · [higgsfield/amb-chincha.mp3](historia/public/videos/003-la-deuda-defraudada/sonido/higgsfield/amb-chincha.mp3)
 - [x] **Las mascotas dentro del video: respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19)** `lab-19-mascotas` — ✅ hecho
   - Entregable: Dos clips de 15 s con sonido (19a respiro, 19b corcho), ocho cuadros clave nuevos del gato y el cuervo, la sorpresa en negro, verde y ocre, Cuervo.tsx y Gato.tsx ampliado, e INFORME.md con la función de tono de cada aparición y la recomendación de cuántas por episodio
   - Depende de: `lab-18-ajustes`
@@ -876,6 +885,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Escribano: 34 hallazgos (3 altos). Cotejo: ninguna cifra, fecha ni nombre de la voz contradice el libro; 17 problemas (5 medios). Riel: 3 de 10 [VERIFICAR] cerrados con página (Witt, Pickett, procurador general); 7 siguen, y las tres imágenes (Cochrane, bolsa, pabellón) siguen sin cotejo: desde la sesión no se abrieron Commons ni otras fuentes web. guion-v5.md no se tocó: los cambios de voz esperan a Gerson y a ElevenLabs, y los de pantalla, a que se libere animatic_escenas.py.
   - Evidencia: [002-saqueo-patriota/revision_A_guion_2026-12-03.md](historia/videos/002-saqueo-patriota/revision_A_guion_2026-12-03.md) · [002-saqueo-patriota/revision_escribano_v5_2026-12-03.md](historia/videos/002-saqueo-patriota/revision_escribano_v5_2026-12-03.md) · [002-saqueo-patriota/revision_cotejo_v5_2026-12-03.md](historia/videos/002-saqueo-patriota/revision_cotejo_v5_2026-12-03.md) · [002-saqueo-patriota/verificar_riel_2026-12-03.md](historia/videos/002-saqueo-patriota/verificar_riel_2026-12-03.md)
+- [x] **Ep. 2 Saqueo patriota: rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes** `e2l-saqueo-rigor` — ✅ hecho
+  - Entregable: historia/videos/002-saqueo-patriota/rigor_2026-12-03.md, correcciones_pantalla_2026-12-03.md; linea.json y fuentes.md
+  - Depende de: `e2i-saqueo-revision-guion-v5`
+  - Prevista: — · Real: 2026-12-03
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: 15 [VERIFICAR] siguen abiertos: Quiroz no da esos años y la red de la sesión bloqueó todas las fuentes web (Commons, Fénix, Cambridge, archive.org), así que cada uno lleva la cita nueva y la fuente que haría falta. Corregidas 4 páginas de fuente y quitada la flecha del juicio. Correcciones de pantalla entregadas a la sesión «pantalla». Las tres imágenes siguen sin cotejo (la candidata para Cochrane es la mezzotinta de Turner de 1809, sin licencia leída).
+  - Evidencia: [002-saqueo-patriota/rigor_2026-12-03.md](historia/videos/002-saqueo-patriota/rigor_2026-12-03.md) · [002-saqueo-patriota/correcciones_pantalla_2026-12-03.md](historia/videos/002-saqueo-patriota/correcciones_pantalla_2026-12-03.md) · [002-saqueo-patriota/linea.json](historia/videos/002-saqueo-patriota/linea.json) · [002-saqueo-patriota/fuentes.md](historia/videos/002-saqueo-patriota/fuentes.md)
 
 ## Máquinas
 

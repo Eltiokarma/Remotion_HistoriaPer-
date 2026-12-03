@@ -2421,6 +2421,35 @@
       "nota": "Se usó Gerson prueba en Higgsfield con MiniMax. Los ocho archivos miden −16,0 LUFS a una décima. El mayor salto fue de 2,00 semitonos. La repetición de la escena 5 dejó su entrada en +1,70. El uso comercial de la voz queda pendiente de verificación."
     },
     {
+      "id": "ep3-bloque-e-sonido-v4",
+      "fase": "e2",
+      "titulo": "Ep. 3 · La deuda defraudada · Música por escena, efectos y ambientes",
+      "entregable": "Plan de sonido anclado a las ocho tomas del guion v4, cinco prompts de Suno y el tema del canal, 18 efectos y dos ambientes de Higgsfield.",
+      "estado": "hecho",
+      "depende_de": [
+        "ep3-bloque-d-voz-v4"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/musica_suno_v4.md",
+        "historia/videos/003-la-deuda-defraudada/sonido_v4.md",
+        "historia/videos/003-la-deuda-defraudada/sonido_v4.json",
+        "historia/public/videos/003-la-deuda-defraudada/sonido/higgsfield/amb-chincha.mp3"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Los dos ambientes forman bucles de 62,5 s a −30 LUFS. El vale de Novoa queda en silencio durante 2 s y el tema del canal entra en el negro. Gerson genera la música en Suno. Las licencias de uso comercial siguen pendientes."
+    },
+    {
       "id": "lab-19-mascotas",
       "fase": "e2",
       "titulo": "Las mascotas dentro del video: respiro del gato en un tramo duro del Ep. 2 y el gato y el cuervo en el corcho (muestra 19)",
@@ -3089,6 +3118,35 @@
         "maquina": "contenedor"
       },
       "nota": "Huecos de silencio digital: 34 → 1 (el silencio deliberado de «y perdió», intacto). Sin render de video: falta oír en render si el tono de sala hace clic al dar la vuelta en s06, s08 y s09. Faltan en la biblioteca: destello del oro, quintales de azogue, murmullo del juicio, rebuzno de la mula, lentes que caen, gorra, barreta, la pella, la muela, el ala del cuervo y el oleaje de la ESC 1. Licencias [VERIFICAR]."
+    },
+    {
+      "id": "e2l-saqueo-rigor",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes",
+      "entregable": "historia/videos/002-saqueo-patriota/rigor_2026-12-03.md, correcciones_pantalla_2026-12-03.md; linea.json y fuentes.md",
+      "estado": "hecho",
+      "depende_de": [
+        "e2i-saqueo-revision-guion-v5"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/rigor_2026-12-03.md",
+        "historia/videos/002-saqueo-patriota/correcciones_pantalla_2026-12-03.md",
+        "historia/videos/002-saqueo-patriota/linea.json",
+        "historia/videos/002-saqueo-patriota/fuentes.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "15 [VERIFICAR] siguen abiertos: Quiroz no da esos años y la red de la sesión bloqueó todas las fuentes web (Commons, Fénix, Cambridge, archive.org), así que cada uno lleva la cita nueva y la fuente que haría falta. Corregidas 4 páginas de fuente y quitada la flecha del juicio. Correcciones de pantalla entregadas a la sesión «pantalla». Las tres imágenes siguen sin cotejo (la candidata para Cochrane es la mezzotinta de Turner de 1809, sin licencia leída)."
     }
   ]
 }
