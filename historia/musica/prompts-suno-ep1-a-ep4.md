@@ -1099,3 +1099,59 @@ consolidado», que va solo con la pluma, y después entra el tema.
    uno. Si prefieres cinco, sale `ep1-rebelion` y la ESC 7 usa el pico de `ep1-golpe`.
 7. **El Ep. 2 todavía espera al Escribano.** Si cambia la sección **Sonido** de una escena, cambia
    la tabla de uso y no hace falta generar otra vez.
+
+
+## 7. Serie · las mascotas · `serie-mascotas.wav` (añadido el 3 de diciembre de 2026)
+
+Sale de la auditoría de sonido del Ep. 1 (`historia/videos/005-la-plata-y-el-mercurio/auditoria_sonido_2026-12-03.md`, §7.3).
+Unos 1:10 a 104 BPM, instrumental.
+
+**Por qué.** El gato y el cuervo son de toda la serie, tienen un arco en tres escalones (§17.6 de la dirección) y hoy no
+tienen sonido propio. Ninguna pista de la biblioteca sirve: las del Ep. 1 son tensión, respiro, recorrido, golpe, rebelión y
+cierre, y usar cualquiera en un gag le daría un significado que no tiene. Davis advierte que la música que anuncia «esto es
+gracioso» delata el chiste (BF36), así que esta pista **no es música cómica**: es un motivo pícaro, seco y corto, pensado
+para cortarse en fragmentos de 3 a 6 s y usarse dos o tres veces por episodio, nunca bajo una víctima. El foley de §5 C hace
+el resto.
+
+**Estados.** Ausente en casi todas las apariciones (solo foley). Presente en el escalón 1, cuando la mascota tiene aire
+propio (s01, cola del pescado). Protagonista solo en el escalón 3, en la cola final (s10), donde su versión completa y
+solemne de broma se funde con la entrada del tema del canal. En la sorpresa del gato y en el *thug* de s03 **no suena**: la
+suspensión hace el gag.
+
+**Función, duración y tempo.** Un leitmotiv de la serie, en tres bloques separables: pícaro (pizzicato y woodblock),
+impresionado (el mismo motivo suspendido en el arpa), exageración (todos, con un aire solemne de broma, y vuelta al
+pizzicato). Unos 1:10 a 104 BPM. Instrumentos de la familia de la serie, sin quena, charango ni pentatónica andina (la
+reserva del tema).
+
+**LYRICS**
+
+```
+[Pizzicato Cello] [Woodblock]
+[Am] [Am/G] [Fmaj7] [E7sus4]
+
+[Pizzicato Cello] [Woodblock] [Baroque Harp]
+[Am] [Am/G] [Fmaj7] [E7sus4]
+[Dm7] [G6] [Cmaj7] [E7sus4]
+
+[Baroque Harp] [Viola da Gamba]
+[Fmaj7] [Fmaj7] [E7sus4] [E7sus4]
+
+[Pizzicato Cello] [Woodblock] [Baroque Harp] [Viola da Gamba] [Violone] [Frame Drum]
+[Am] [G6] [Fmaj7] [E7]
+[Dm9] [G6] [Cmaj7] [E7b9]
+[Am] [G6] [Fmaj7] [E7]
+
+[Pizzicato Cello] [Woodblock]
+[Am] [Am/G] [Fmaj7] [Asus4]
+```
+
+**STYLE**
+
+```
+Playful colonial baroque miniature, dry pizzicato cello tiptoeing a sly staccato motif, crisp woodblock ticking on the off-beats like a pickpocket's footsteps, baroque harp answering in light plucked harmonics, viola da gamba holding a long mock-serious note, bowed violone and frame drum joining for a pompous mock-solemn full statement; instrumental, small dry wooden room, close and intimate, clear separation, narrow stereo; steady 104 BPM, a sneaky tiptoe that pauses in suspense, swells once into a pretend-grand statement, then tiptoes away on a single plucked note; no vocals, no singing, no humming, no voice, no choir, no quena, no pan flute, no charango, no synths, no drum kit, no comedic slide whistle, no cartoon sound effects
+```
+
+**Teoría.** Está en la menor con la dominante sin resolver (`E7sus4`): el ladronzuelo nunca termina de salirse con la suya.
+El bloque del arpa y la gamba se queda en fa, a medio tono del mi, como la duda del que fue descubierto. La versión
+completa usa la misma cadencia andaluza de la tensión del Ep. 1 (la, sol, fa, mi), pero en pizzicato: el sistema contado
+en miniatura, que es lo que las mascotas son (§4 de la dirección). Termina en `Asus4`, que pide el re del tema del canal.
