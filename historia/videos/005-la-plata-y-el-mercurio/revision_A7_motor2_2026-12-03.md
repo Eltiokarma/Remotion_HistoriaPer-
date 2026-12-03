@@ -138,3 +138,108 @@ S.pz("FUENTE_1781", "tira", 1781, 0, YP + 300, 620, "en la plaza del Cuzco", tex
 - Prueba de las reglas de fallo: una expresión que no existe («amat», «sonrie») y una ambigua («amat», «neutral») detienen el
   constructor con la lista de gestos. Sin la expresión de HOLGADO, el constructor falla: «la foto HOLGADO es de «holgado» y
   mostraría la imagen de «juez» (medallon-silueta-juez.png)».
+
+## Tanda 3 (3 de diciembre de 2026)
+
+Encargo del coordinador. Sin commits ni render de video; solo `renderStill`. No se tocaron el audio ni `musica_*`.
+Hojas: `historia/out/cuadros/a7-s07-cuenta-fuente.jpg` y `historia/out/cuadros/a7-foco-corcho-v2.jpg`.
+
+### 1. s07: la cuenta y la fuente
+
+La cuenta y la fuente se aplicaron en s07, y §6 queda sustituido.
+
+**Hitos.** `S.hito("h-amat-deja-1776")` va al empezar la escena, con el rótulo «AMAT DEJA EL CARGO». `S.hito("h-ejecucion-1781")`
+lleva el rótulo «EJECUTAN A TÚPAC AMARU II».
+
+**La cuenta.** `S.cuenta("h-amat-deja-1776", "h-ejecucion-1781", ancla="La ejecución fue en mayo", casi=True)`.
+- Lleva `casi=True` porque `linea.json` trae solo «1776» (el mes está en la fuente; la distancia es [INF]).
+- La frase empieza en 56,0 s de la escena. La voz dice «ochenta y uno» y el cursor llega a 1781 en 57,4–57,8 s. La pestaña
+  «1776 · CASI 5 AÑOS» entra en 57,77 s, con la fecha que la cierra: dentro de la frase y no después.
+- Antes entraba en 59,4 s, porque el plano tomaba el año de TUPAC (1780) y el cursor no llegaba a 1781. Ahora el plano lleva
+  `ano=1781`.
+- Sale en 62,96 s, cuando la voz dice 1784.
+- Nada la pisa: se miró a escala completa en 57,9 y 60,0 s.
+
+**La fuente, una sola vez.** El riel ya no la escribe. El dato nuevo `fuente_en` (§25.6) la manda a la tira FUENTE_1781.
+- La tira va a la derecha de la foto de Túpac, a su altura.
+- Entra con «mayo de mil setecientos ochenta y uno» (57,26 s). El plano de la cámara («TUPAC», «FUENTE_1781», ×1,1) la sostiene
+  desde 56,5 hasta 65,5 s: más del doble de los 4,4 s que piden sus 75 caracteres a 17 por segundo.
+- Se descuelga dentro de V_ABOLIDO (64,94 s), y por eso no le quita sitio a s08: las piezas de s08 quedan donde estaban.
+- La tira no nombra a Amat. La pestaña solo pone dos fechas y una distancia, sin flecha ni verbo.
+
+### 2. Expresiones de s07
+
+Siguen `recursos_v7.md`.
+- **ARECHE:** «avanza-informe» desde que se clava.
+- **El corregidor:** en V_CUZCO pasa a la silueta v7 «erguido» (antes era el juez con vara). En V_ABOLIDO está «erguido» y queda
+  «derrotado» cuando lo tacha la X.
+- **El intendente:** en V_ABOLIDO «pesa-monedas» y pasa a «manda» con «la misma autoridad despótica». La foto INTEND del corcho
+  queda en «manda».
+- **ESCOBEDO:** `persona="escobedo"`, «retirado».
+- **No van:**
+  - el «se va» de Areche: cuando la voz lo dice, la cámara está en V_ABOLIDO y él queda 1300 px fuera de cuadro. Un plano que lo
+    alcance abre a 0,6 y corta a Escobedo; mismo criterio que en s03;
+  - la mula «terca», que Gerson no ha decidido.
+
+### 3. Castelldosrius en s03
+
+Se quitaron el «contento» y el «ofendido». La pieza no se movió. Quedan «trama» y «abatido».
+
+### 4. Luz de foco más visible
+
+Los números están en §25.6.
+
+| Brillo y realce | Tanda 2 | Tanda 3 |
+|---|---|---|
+| Sombra de imagen (foto, imagen, recorte) | 0,86 | 0,70 |
+| Sombra de letra (tira, ficha, ventana) | 0,86 | 0,80 |
+| Corcho | 0,88 | 0,72 |
+| Pieza en foco | — | brillo 1,08 · saturación 1,12 · halo de 26 px |
+
+La mancha de luz del corcho es más grande y va fuera de la sombra.
+
+**Medida.** La razón es la luminancia relativa media del foco sobre la del resto, en `renderStill` a escala completa. Las
+máscaras salen de comparar el cuadro con luz y el mismo cuadro sin luz. El detalle está en `historia/out/a7/mide-foco-t3.json`
+y el script en `historia/out/a7/mide_foco.py`.
+
+| Cuadro | Sin luz | Tanda 2 | Tanda 3 |
+|---|---|---|---|
+| s03 ESPINOSA | 1,17 | 1,52 | 2,36 |
+| s03 CASTELL | 0,70 | 0,78 | 1,12 |
+| s08 GUIRIOR | 1,80 | 2,28 | 3,49 |
+| s08 la luz pasa a Amat | 1,33 | 1,54 | 2,10 |
+| s08 AMAT | 1,35 | 1,64 | 2,45 |
+| s08 FIADORES | 1,57 | 1,89 | 2,66 |
+| s08 los criollos | 0,53 | 0,69 | 1,01 |
+
+En la tanda 3, el foco sube un 20 % sobre la imagen sin luz y el resto baja un 20–40 %. En «Se asoció» (s03, SOCIOS, 21,8 s)
+la luz no está encendida en ese cuadro: no hay medida.
+
+**La letra** (`contraste_pieza`; `riel_comprueba` revisa los tres estados):
+- en sombra, la más justa es la cabecera DENUNCIÓ: 4,81:1;
+- en sombra y atenuada: 4,64:1;
+- en foco: 5,67:1;
+- el pie de una foto en sombra: 7,68:1.
+
+### 5. El trabajador (s00) y el comerciante (s05)
+
+Los dos están en recursos v7 y tienen su frase; se montaron.
+- **El trabajador** (`trabajador`, tramo «cobra», una vez, 6 c/s) va en V_CUENTAS, a la derecha de la barra de sus 200 pesos. Entra
+  con «Un trabajador libre de la mina».
+- **El comerciante de Lima** (`comerciante-lima`, una vez, 5 c/s) es un recorte junto a la ficha COMERCIANTES. Entra con «los
+  comerciantes de Lima».
+  - Se descuelga antes de que llegue la ficha de los pisos, para no correrla.
+  - La toma de la cámara de «vuelve de la foto al corcho» (s05, 110 s) pasa de ×0,90 a ×1,06 para incluirlo. Hay que mirarla
+    en movimiento.
+
+### 6. Lo que queda abierto
+
+- La pestaña de la cuenta dice «1776 · CASI 5 AÑOS» junto al cursor en 1781; no escribe «1776 → 1781». Así es el formato de la
+  memoria del riel (§24.6). Si Gerson quiere la flecha, es un cambio del riel, no de s07.
+- El hito 1776 se pone al empezar s07, cuando la cámara todavía no ha llegado a esa parte del riel: su etiqueta no se ve hasta
+  que la cámara pasa por ahí.
+- La luz más fuerte hay que verla en movimiento. Las entradas y salidas de 0,7 y 0,9 s no cambiaron.
+
+### 7. Verificación
+
+Está en el informe final (constructor, aplanadas, `recursos:subir`, typecheck, reglas, validar 005 y 002).

@@ -743,8 +743,8 @@ pone la escena y el constructor falla si no se cumplen. Revisión con cuadros: `
 `riel_comprueba.py`; `Riel/Escena.tsx`: `LUZ`, `filtroSombra`)
 
 1. `S.foco(pid, ancla=None, hasta=None)`: desde la frase `ancla` (sin ella, desde que la voz nombra la pieza) esa pieza queda
-   a plena luz, con un halo cálido en el corcho, y el resto baja a sombra: brillo 0,86 en las piezas, 0,88 en el corcho. El
-   riel no se toca.
+   a plena luz, con un halo cálido en el corcho, y el resto baja a sombra. El riel no se toca. Los números son los de la
+   tanda 3 (25.6).
 2. **Un solo foco a la vez**: cada tramo termina donde empieza el siguiente, en `hasta` o al final de la escena. Entra en
    0,7 s (pesado) y sale en 0,9 s (solemne); un tramo de menos de 1,2 s no se hace.
 3. No choca con la ventana: el motor corta el tramo desde 0,9 s antes de que la cámara entre en una foto hasta 1 s después
@@ -752,8 +752,9 @@ pone la escena y el constructor falla si no se cumplen. Revisión con cuadros: `
    capas (`foco` de una pieza que se levanta).
 4. No se suma a la atenuación (§22.4): una pieza atenuada solo baja lo que le falta para llegar a la sombra. La pieza en
    foco y su sello no se atenúan; los sellos en sombra bajan como mucho a 0,93.
-5. `riel_comprueba` mide la letra de las piezas en sombra y falla por debajo de 4,5:1 (la más justa, la cabecera DENUNCIÓ:
-   5,11).
+5. `riel_comprueba` mide la letra de las piezas en sombra (también si además están atenuadas) y la de la pieza realzada, y
+   falla por debajo de 4,5:1. Con los números de 25.6, la más justa es la cabecera DENUNCIÓ de una ficha en sombra y atenuada:
+   4,64.
 
 **25.3 Ciclos de figuras como datos.** (`riel_piezas.py`: `cuadros_figura`, `figura`, `grupo`; `escenas/Mesa/ciclo.ts`:
 `esquemaCiclo`, `pasoCiclo`; `riel_motor.py`: `_pausas_ciclos`; `Riel/Escena.tsx`: `figuras` de un recorte)
@@ -775,3 +776,25 @@ termine de entrar (1,25 s), si todavía queda tiempo para leerlo.
 **25.5 La cuenta «CASI N AÑOS».** Si las dos fechas de `linea.json` traen mes, `S.cuenta` mide el intervalo y escribe
 «CASI» cuando no se cumplen los años enteros (1776-07 → 1781-05: CASI 5 AÑOS); con solo el año, la escena lo declara
 (`casi=True`, con su fuente).
+
+**25.6 Tanda 3 (3 de diciembre de 2026).** (`Linea.tsx`: `fuente_en`; `riel_compone.py`: `LUZ`, `brillo_sombra`,
+`contraste_pieza`; `Riel/Escena.tsx`: `filtroSombra`, `filtroLuz`; revisión: `005-…/revision_A7_motor2_2026-12-03.md`, «Tanda 3»)
+
+1. **Más luz y más sombra.** Gerson pidió «iluminar más la parte que es foco y dejar un poquito más en sombra lo que no es».
+   - Fuera del foco, la sombra pesa más sobre la imagen que sobre la letra: brillo 0,70 en fotos, imágenes y recortes; 0,80
+     en tiras, fichas y ventanas; 0,72 en el corcho.
+   - La pieza en foco sube a brillo 1,08 y saturación 1,12, y lleva un halo cálido alrededor (`drop-shadow` de 26 px). La
+     mancha de luz del corcho es más ancha (1,5 × la pieza) y más intensa, y va en su propia capa, fuera de la sombra.
+   - La razón de luminancia media entre foco y resto pasa, por ejemplo, de 1,52 a 2,36 con Espinosa (s03) y de 2,28 a 3,49
+     con Guirior (s08). Hoja: `out/cuadros/a7-foco-corcho-v2.jpg`.
+   - La letra no baja de 4,5:1 en ningún estado. Los números salen de esa medida: la cabecera DENUNCIÓ falla con un brillo
+     de 0,72, por eso la letra queda en 0,80.
+2. **La fuente de un hito, una sola vez.** Un hito puede llevar `fuente_en: <pieza>` (en el `RIEL` del constructor). La
+   etiqueta del riel deja de escribir la fuente porque ya está en esa pieza del corcho, y `fuente` se conserva como dato
+   (sigue siendo lo que se comprueba). Si la pieza no está en el corcho, el constructor falla.
+   - Primer uso: la ejecución de Túpac Amaru II (s07). La fecha no está en Quiroz y va en la tira «FECHA: REAL ACADEMIA DE LA
+     HISTORIA · CH. WALKER (2014) · NO ESTÁ EN QUIROZ», junto a su foto. La cámara la sostiene mientras se lee.
+3. **Una cara que no se ve no se cambia.** Si en la frase del gesto la pieza queda fuera de cuadro, el gesto no va. No se
+   mueve la pieza ni la cámara para mostrarlo. Así se quitaron el «contento» y el «ofendido» de Castelldosrius (s03) y el
+   «se va» de Areche (s07).
+

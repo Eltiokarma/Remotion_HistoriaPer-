@@ -262,9 +262,10 @@ def comprobar(S, props, EP, caja, alto_img=None):
     # la sombra de la luz de foco (§25.2): lo que queda fuera de la luz sigue legible
     if props.get("luz"):
         for tipo in {p["tipo"] for p in props["piezas"]}:
-            for que, k in C.contraste_pieza(tipo, sombra=True):
-                if k < C.CONTRASTE["chico"]:
-                    err.append(f"{S.s}: con la luz de foco, la letra «{que}» de una {tipo} en sombra queda en {k:.2f}:1 (mínimo {C.CONTRASTE['chico']}:1)")
+            for modo, kw in (("en sombra", {"sombra": True}), ("en sombra y atenuada", {"sombra": True, "atenuada": True}), ("en foco", {"realce": True})):
+                for que, k in C.contraste_pieza(tipo, **kw):
+                    if k < C.CONTRASTE["chico"]:
+                        err.append(f"{S.s}: con la luz de foco, la letra «{que}» de una {tipo} {modo} queda en {k:.2f}:1 (mínimo {C.CONTRASTE['chico']}:1)")
     # ── rótulos de franja inferior ──
     for r in rot:
         tx = " ".join(_lineas(r.get("texto")))

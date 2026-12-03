@@ -1410,6 +1410,53 @@
          "color": "#f3d58a",
          "fuente": "imprenta",
          "clase": "cifra"
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-01.png",
+         "x": 1790,
+         "y": 828,
+         "w": 190,
+         "en": 50.82,
+         "entra": "aparece",
+         "z": 0.3,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-01.png",
+           "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-02.png",
+           "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-03.png",
+           "compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-04.png"
+          ],
+          "cps": 6,
+          "desfase": 0,
+          "bucle": false,
+          "semilla": 2,
+          "arranca": 50.89,
+          "pausas": [
+           [
+            56.68,
+            57.98
+           ],
+           [
+            59.83,
+            60.73
+           ],
+           [
+            61.67,
+            63.07
+           ],
+           [
+            64.83,
+            65.78
+           ],
+           [
+            70.95,
+            72.95
+           ]
+          ]
+         },
+         "figura": "trabajador",
+         "sombra": false
         }
        ],
        "inicio": {
@@ -1420,7 +1467,7 @@
        "camara": [
         {
          "en": 34.87,
-         "dura": 21.810000000000002,
+         "dura": 1.6,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -9895,28 +9942,6 @@
         "fondo": "#e3d2b4"
        },
        {
-        "en": 36.68,
-        "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-06-contento.png",
-        "origen": 926,
-        "recorte": {
-         "cx": 0.5038,
-         "cy": 0.4205,
-         "ancho": 0.6209
-        },
-        "fondo": "#e3d2b4"
-       },
-       {
-        "en": 42.44,
-        "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-07-ofendido.png",
-        "origen": 926,
-        "recorte": {
-         "cx": 0.5038,
-         "cy": 0.4205,
-         "ancho": 0.6209
-        },
-        "fondo": "#e3d2b4"
-       },
-       {
         "en": 57.16,
         "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-08-abatido.png",
         "origen": 926,
@@ -15513,11 +15538,11 @@
      {
       "en": 110.04,
       "dura": 1.3,
-      "x": 14107,
-      "y": 2300,
-      "escala": 0.899,
+      "x": 14664,
+      "y": 2208,
+      "escala": 1.06,
       "peso": "solemne",
-      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA, COMERCIANTES, CASILLAS"
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA, COMERCIANTES, COMERCIANTE5"
      },
      {
       "en": 123.23,
@@ -18243,7 +18268,13 @@
          "peso": "natural"
         }
        ]
-      }
+      },
+      "atenua": [
+       [
+        110.04,
+        133.68
+       ]
+      ]
      },
      {
       "id": "V_PLAYA",
@@ -18467,6 +18498,53 @@
         148.39
        ]
       ]
+     },
+     {
+      "id": "COMERCIANTE5",
+      "tipo": "recorte",
+      "x": 15322,
+      "y": 1990,
+      "ancho": 170,
+      "en": 110.84,
+      "src": "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-01.png",
+      "prop": 1.766,
+      "z": 45,
+      "desde": [
+       200,
+       0
+      ],
+      "figuras": [
+       {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-01.png",
+         "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-02.png",
+         "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-03.png",
+         "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-04.png",
+         "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-05.png",
+         "compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-06.png"
+        ],
+        "cps": 5,
+        "desfase": 0,
+        "bucle": false,
+        "semilla": 3,
+        "dx": 0,
+        "dy": 153,
+        "w": 170,
+        "voltea": false,
+        "arranca": 111.64,
+        "pausas": [
+         [
+          123.23,
+          124.48
+         ],
+         [
+          133.68,
+          134.98
+         ]
+        ]
+       }
+      ],
+      "sale": 133.28
      },
      {
       "id": "FAJO5",
@@ -25747,9 +25825,9 @@
      {
       "en": 56.51,
       "dura": 0.9,
-      "x": 17558,
-      "y": 1102,
-      "escala": 0.6,
+      "x": 18575,
+      "y": 1429,
+      "escala": 1.1,
       "peso": "pesado",
       "motivo": "la fecha de la ejecución y su fuente, junto a su foto, el tiempo de leerla (75 letras a 17 por s)"
      },
@@ -25774,9 +25852,9 @@
      {
       "en": 93.91,
       "dura": 0.95,
-      "x": 19972,
-      "y": 870,
-      "escala": 1.129,
+      "x": 19318,
+      "y": 850,
+      "escala": 1.066,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ESCOBEDO, INTEND, DESPOTICA"
      }
@@ -25823,7 +25901,7 @@
       {
        "en": 56.51,
        "dura": 0.9,
-       "ano": 1780,
+       "ano": 1781,
        "peso": "pesado"
       },
       {
@@ -28219,6 +28297,18 @@
       "bando": "denuncio",
       "rot": -1.5,
       "pieTam": 17.7,
+      "expresiones": [
+       {
+        "en": 9.38,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-areche-avanza-informe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         21.51,
@@ -28243,10 +28333,6 @@
       "atenua": [
        [
         21.51,
-        56.51
-       ],
-       [
-        88.74,
         102.83
        ]
       ]
@@ -28413,7 +28499,7 @@
         },
         {
          "tipo": "imagen",
-         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez-residencia.png",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-erguido.png",
          "x": 250,
          "y": 790,
          "w": 220,
@@ -28519,11 +28605,7 @@
       "atenua": [
        [
         53.84,
-        56.51
-       ],
-       [
-        93.91,
-        102.83
+        88.74
        ]
       ]
      },
@@ -28582,8 +28664,8 @@
      {
       "id": "FUENTE_1781",
       "tipo": "tira",
-      "x": 18660,
-      "y": 600,
+      "x": 18810,
+      "y": 1330,
       "ancho": 430,
       "en": 57.26,
       "texto": [
@@ -28592,6 +28674,7 @@
       ],
       "sub": "NO ESTÁ EN QUIROZ",
       "tam": 28,
+      "sale": 64.94,
       "atenua": [
        [
         88.74,
@@ -28680,7 +28763,7 @@
         },
         {
          "tipo": "imagen",
-         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez-residencia.png",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-erguido.png",
          "x": 380,
          "y": 560,
          "w": 300,
@@ -28695,6 +28778,12 @@
           "margen": 14,
           "filete": "ocre"
          },
+         "expresiones": [
+          {
+           "en": 67.91,
+           "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-derrotado.png"
+          }
+         ],
          "apaga": [
           {
            "en": 67.91,
@@ -28702,7 +28791,7 @@
            "dura": 0.6
           },
           {
-           "en": 82.38,
+           "en": 82.88,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -28736,11 +28825,6 @@
            "en": 85.88,
            "nivel": 1,
            "dura": 0.8
-          },
-          {
-           "en": 82.88,
-           "nivel": 0.3,
-           "dura": 0.5
           }
          ]
         },
@@ -28795,7 +28879,7 @@
         },
         {
          "tipo": "imagen",
-         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-intendente.png",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-pesa-monedas.png",
          "x": 960,
          "y": 560,
          "w": 300,
@@ -28809,20 +28893,13 @@
           "size": 26,
           "margen": 14,
           "filete": "ocre"
-         }
-        },
-        {
-         "tipo": "texto",
-         "texto": "MANEJA LAS RENTAS SIN PASAR POR EL VIRREY",
-         "x": 960,
-         "y": 870,
-         "w": 608,
-         "en": 73.16,
-         "size": 34,
-         "color": "papel",
-         "fuente": "imprenta",
-         "respaldo": true,
-         "respaldoAlfa": 0.86
+         },
+         "expresiones": [
+          {
+           "en": 82.38,
+           "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-manda.png"
+          }
+         ]
         },
         {
          "tipo": "texto",
@@ -28830,8 +28907,8 @@
           "«LA MISMA AUTORIDAD DESPÓTICA",
           "QUE LOS CORREGIDORES»"
          ],
-         "x": 480,
-         "y": 320,
+         "x": 960,
+         "y": 960,
          "w": 686,
          "en": 82.38,
          "size": 34,
@@ -28853,7 +28930,7 @@
          "tipo": "texto",
          "texto": "Q, P. 117",
          "x": 960,
-         "y": 1005,
+         "y": 845,
          "w": 206,
          "en": 82.88,
          "size": 26,
@@ -28867,7 +28944,7 @@
          "tipo": "texto",
          "texto": "LA VENTA FORZADA SIGUIÓ",
          "x": 1560,
-         "y": 990,
+         "y": 290,
          "w": 550,
          "en": 86.08,
          "size": 34,
@@ -28912,7 +28989,19 @@
       "origen": 648,
       "pie": "INTENDENTES",
       "bando": "investigado",
-      "rot": 1
+      "rot": 1,
+      "expresiones": [
+       {
+        "en": 89.69,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-manda.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ]
      },
      {
       "id": "DESPOTICA",
@@ -28939,7 +29028,19 @@
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
       "origen": 648,
       "pie": "ESCOBEDO",
-      "rot": 2
+      "rot": 2,
+      "expresiones": [
+       {
+        "en": 94.66,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-escobedo-retirado.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ]
      }
     ],
     "memoria": {
@@ -30201,9 +30302,9 @@
      ]
     },
     "inicio": {
-     "x": 19972,
-     "y": 870,
-     "escala": 1.129
+     "x": 19318,
+     "y": 850,
+     "escala": 1.066
     },
     "tomas": [
      {
@@ -32834,6 +32935,18 @@
       "bando": "denuncio",
       "rot": -1.5,
       "pieTam": 17.7,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-areche-avanza-informe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -32902,7 +33015,7 @@
       },
       "atenua": [
        [
-        -1,
+        5.35,
         128.49
        ]
       ]
@@ -32960,26 +33073,6 @@
       ]
      },
      {
-      "id": "FUENTE_1781",
-      "tipo": "tira",
-      "x": 18660,
-      "y": 600,
-      "ancho": 430,
-      "en": -1,
-      "texto": [
-       "FECHA: REAL ACADEMIA DE LA HISTORIA",
-       "· CH. WALKER (2014) ·"
-      ],
-      "sub": "NO ESTÁ EN QUIROZ",
-      "tam": 28,
-      "atenua": [
-       [
-        -1,
-        128.49
-       ]
-      ]
-     },
-     {
       "id": "V_ABOLIDO",
       "tipo": "ventana",
       "x": 19510,
@@ -33023,6 +33116,18 @@
       "pie": "INTENDENTES",
       "bando": "investigado",
       "rot": 1,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-manda.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         5.35,
@@ -33066,6 +33171,18 @@
       "origen": 648,
       "pie": "ESCOBEDO",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-escobedo-retirado.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         5.35,
@@ -38643,6 +38760,18 @@
       "bando": "denuncio",
       "rot": -1.5,
       "pieTam": 17.7,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-areche-avanza-informe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -38769,26 +38898,6 @@
       ]
      },
      {
-      "id": "FUENTE_1781",
-      "tipo": "tira",
-      "x": 18660,
-      "y": 600,
-      "ancho": 430,
-      "en": -1,
-      "texto": [
-       "FECHA: REAL ACADEMIA DE LA HISTORIA",
-       "· CH. WALKER (2014) ·"
-      ],
-      "sub": "NO ESTÁ EN QUIROZ",
-      "tam": 28,
-      "atenua": [
-       [
-        0.05,
-        110.57
-       ]
-      ]
-     },
-     {
       "id": "V_ABOLIDO",
       "tipo": "ventana",
       "x": 19510,
@@ -38832,6 +38941,18 @@
       "pie": "INTENDENTES",
       "bando": "investigado",
       "rot": 1,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-manda.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -38871,6 +38992,18 @@
       "origen": 648,
       "pie": "ESCOBEDO",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-escobedo-retirado.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         0.05,
@@ -44388,6 +44521,18 @@
       "bando": "denuncio",
       "rot": -1.5,
       "pieTam": 17.7,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-areche-avanza-informe.png",
+        "origen": 2048,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -44514,26 +44659,6 @@
       ]
      },
      {
-      "id": "FUENTE_1781",
-      "tipo": "tira",
-      "x": 18660,
-      "y": 600,
-      "ancho": 430,
-      "en": -1,
-      "texto": [
-       "FECHA: REAL ACADEMIA DE LA HISTORIA",
-       "· CH. WALKER (2014) ·"
-      ],
-      "sub": "NO ESTÁ EN QUIROZ",
-      "tam": 28,
-      "atenua": [
-       [
-        -1,
-        136.23
-       ]
-      ]
-     },
-     {
       "id": "V_ABOLIDO",
       "tipo": "ventana",
       "x": 19510,
@@ -44577,6 +44702,18 @@
       "pie": "INTENDENTES",
       "bando": "investigado",
       "rot": 1,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-intendente-manda.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,
@@ -44616,6 +44753,18 @@
       "origen": 648,
       "pie": "ESCOBEDO",
       "rot": 2,
+      "expresiones": [
+       {
+        "en": -1,
+        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-escobedo-retirado.png",
+        "origen": 648,
+        "recorte": {
+         "cx": 0.5,
+         "cy": 0.42,
+         "ancho": 0.5
+        }
+       }
+      ],
       "atenua": [
        [
         -1,

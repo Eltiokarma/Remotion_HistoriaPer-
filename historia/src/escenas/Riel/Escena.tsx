@@ -78,16 +78,24 @@ const filtroAtenua = (k: number, desenfoca = true): string | undefined => (k <= 
   : `saturate(${mix(1, ATENUA.saturacion, k).toFixed(3)}) brightness(${mix(1, ATENUA.brillo, k).toFixed(3)})${desenfoca ? ` blur(${(ATENUA.desenfoque * k).toFixed(2)}px)` : ''}`);
 
 /**
- * La luz de foco del corcho (§25.2; los números son los de `LUZ` en scripts/riel_compone.py): lo que no está en foco baja a
- * `sombra` de brillo, el corcho a `corcho`; entra en `entra` s y sale en `sale` s.
+ * La luz de foco del corcho (§25.2 y §25.6; los números son los de `LUZ` en scripts/riel_compone.py, que los mide contra la letra):
+ * lo que no está en foco baja a `sombra` de brillo si es letra (tira, ficha, ventana) y a `sombraImagen` si es imagen (foto,
+ * imagen, recorte); el corcho, a `corcho`. La pieza en foco sube `realce` de brillo y `satura` de saturación, con un halo cálido
+ * alrededor (`HALO`) y una mancha de luz en el corcho. Entra en `entra` s y sale en `sale` s.
  */
-const LUZ = { sombra: 0.86, corcho: 0.88, entra: 0.7, sale: 0.9 };
+const LUZ = { sombra: 0.8, sombraImagen: 0.7, corcho: 0.72, realce: 1.08, satura: 1.12, entra: 0.7, sale: 0.9 };
+const HALO = { radio: 26, color: [255, 210, 140] as const, alfa: 0.55 };
+const TIPOS_IMAGEN = new Set(['foto', 'imagen', 'recorte']);
 
-/** La sombra de la luz de foco sobre una pieza que ya está atenuada: solo lo que falta para llegar a la sombra (no se suman). */
-const filtroSombra = (kSombra: number, kAten: number): string | undefined => {
-  const extra = mix(1, LUZ.sombra, kSombra) / mix(1, ATENUA.brillo, kAten);
+/** La sombra de la luz de foco sobre una pieza (si ya está atenuada, solo lo que falta para llegar a la sombra: no se suman). */
+const filtroSombra = (kSombra: number, kAten: number, tipo: string): string | undefined => {
+  const extra = mix(1, TIPOS_IMAGEN.has(tipo) ? LUZ.sombraImagen : LUZ.sombra, kSombra) / mix(1, ATENUA.brillo, kAten);
   return extra < 0.999 ? `brightness(${extra.toFixed(3)})` : undefined;
 };
+
+/** La pieza en foco: un poco más de brillo y de color, y un halo cálido que la despega del corcho (§25.6). */
+const filtroLuz = (k: number): string | undefined => (k <= 0.001 ? undefined
+  : `brightness(${mix(1, LUZ.realce, k).toFixed(3)}) saturate(${mix(1, LUZ.satura, k).toFixed(3)}) drop-shadow(0 0 ${HALO.radio}px rgba(${HALO.color.join(',')},${(HALO.alfa * k).toFixed(3)}))`);
 
 /** Las expresiones de una foto que se ven en `t` (§25.1): la última ya asentada y las que entran encima con su fundido. */
 const carasEn = (p: Pz, t: number) => {
@@ -97,10 +105,10 @@ const carasEn = (p: Pz, t: number) => {
   return caras.flatMap((e, i) => (i < u ? [] : [{ ...e, op: i === u ? 1 : tramo(t, e.en, FUNDE_EXPRESION, 'natural') }]));
 };
 
-const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz['mesa']>) => ReactNode; sombra?: number }> = ({ p, t, mesa, sombra = 0 }) => {
+const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz['mesa']>) => ReactNode; sombra?: number; luz?: number }> = ({ p, t, mesa, sombra = 0, luz = 0 }) => {
   const cae = p.en < 0 ? undefined : p.en + 0.42;
   const kAten = p.atenua ? encendido(t, p.atenua) : 0;
-  const fs = sombra > 0.001 ? filtroSombra(sombra, kAten) : undefined;
+  const fs = [sombra > 0.001 ? filtroSombra(sombra, kAten, p.tipo) : undefined, filtroLuz(luz)].filter(Boolean).join(' ') || undefined;
   const ap = p.apaga ? 1 - 0.55 * encendido(t, p.apaga) : 1;
   if (p.sale !== undefined && t >= p.sale + 0.4) return null;
   const op = (p.sale !== undefined ? 1 - tramo(t, p.sale, 0.4, 'natural') : 1) * ap;
@@ -281,6 +289,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
     for (const l of luces) { if (l.id === id) dentro = Math.max(dentro, l.k); else fuera *= 1 - l.k; }
     return (1 - fuera) * (1 - dentro);
   };
+  const luzDe = (id: string) => luces.reduce((a, l) => (l.id === id ? Math.max(a, l.k) : a), 0);
   const kLuz = luces.length ? 1 - luces.reduce((a, l) => a * (1 - l.k), 1) : 0;
   const filtroCorcho = [filtro, kLuz > 0.001 ? `brightness(${mix(1, LUZ.corcho, kLuz).toFixed(3)})` : undefined].filter(Boolean).join(' ') || undefined;
 
@@ -303,13 +312,6 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
       <Mundo3D camara={cam}>
         <Capa z={0} filtro={filtroCorcho}>
           <CorchoSinFin vista={vista} manchas={1} />
-          {luces.map((l) => {
-            const q = p.piezas.find((x) => x.id === l.id);
-            if (!q) return null;
-            const r = q.ancho * 1.25;
-            return <div key={`luz-${l.id}`} style={{ position: 'absolute', left: q.x - r, top: q.y - r, width: 2 * r, height: 2 * r, borderRadius: '50%', opacity: l.k,
-              background: 'radial-gradient(circle, rgba(255,236,204,.22) 0%, rgba(255,236,204,.10) 45%, rgba(255,236,204,0) 70%)' }} />;
-          })}
           {p.hilos.filter((h) => sx(h.de[0]) || sx(h.a[0])).map((h, i) => <Hilo key={i} de={h.de} a={h.a} en={h.en} color="#6b5332" t={t} />)}
           {p.flechas.filter((f) => t >= f.en - 0.05 && (sx(f.de[0]) || sx(f.a[0]))).map((f, i) => {
             const fo = enFoco(t, f.foco);
@@ -319,13 +321,25 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
               t={t} fps={fps} opacidad={fo.opacidad * fuera} opacidadRotulo={fo.opacidadRotulo * fuera} />;
           })}
         </Capa>
+        {/* la mancha de luz sobre el corcho, fuera de su sombra: la luz no se oscurece con lo que alumbra (§25.6) */}
+        {luces.length ? (
+          <Capa z={0}>
+            {luces.map((l) => {
+              const q = p.piezas.find((x) => x.id === l.id);
+              if (!q) return null;
+              const r = q.ancho * 1.5;
+              return <div key={`luz-${l.id}`} style={{ position: 'absolute', left: q.x - r, top: q.y - r, width: 2 * r, height: 2 * r, borderRadius: '50%', opacity: l.k,
+                background: 'radial-gradient(circle, rgba(255,226,178,.42) 0%, rgba(255,226,178,.2) 42%, rgba(255,226,178,0) 70%)' }} />;
+            })}
+          </Capa>
+        ) : null}
         <Capa z={10} filtro={filtro}>
           <RielMundo linea={linea} camara={cam} t={t} estados={estados} cursor={cursor} tendida={p.tiende === undefined ? 1 : tramo(t, p.tiende, 2.4, 'pesado')} lado="abajo" franja={p.franja} memoria={memoria} />
         </Capa>
         {p.mascotas.filter((m) => m.detras).map((m, i) => <Mascota key={`d${i}`} m={m} t={t} fps={fps} />)}
         {[...porZ.entries()].sort((a, b) => a[0] - b[0]).map(([zz, qs]) => (
           <Capa key={zz} z={zz} filtro={zz <= 26 ? filtro : undefined} opacidad={zz > 26 && kFoco > 0 && qs.every((q) => q.tipo === 'recorte') ? 1 - 0.55 * kFoco : undefined}>
-            {qs.map((q) => <Dibuja key={q.id} p={q} t={t} fps={fps} mesa={mesa} sombra={luces.length ? sombraDe(q.id) : 0} />)}
+            {qs.map((q) => <Dibuja key={q.id} p={q} t={t} fps={fps} mesa={mesa} sombra={luces.length ? sombraDe(q.id) : 0} luz={luces.length ? luzDe(q.id) : 0} />)}
           </Capa>
         ))}
         {enfocada && visibles.includes(enfocada) ? (

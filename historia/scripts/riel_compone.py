@@ -53,9 +53,13 @@ ETIQUETA = 26                    # tamaño base de la etiqueta pegada a un objet
 PRESUPUESTO = 5                  # piezas encendidas a la vez en el corcho: 1 sujeto + 2 datos + 1 relación + 1 lugar
 TEXTOS_VENTANA = 4               # carteles encendidos a la vez en una ventana: 1 título + 2 datos + 1 fuente
 ATENUA = {"saturacion": 0.4, "brillo": 0.74, "desenfoque": 1.0}     # lo que no está encendido (Escena.tsx usa los mismos)
-# la luz de foco del corcho (§25.2; Riel/Escena.tsx, `LUZ`): lo que no está en foco baja a `sombra` de brillo (el corcho, a
-# `corcho`); entra en `entra` s (pesado), sale en `sale` s (solemne); un tramo más corto que `minimo` no se hace
-LUZ = {"sombra": 0.86, "corcho": 0.88, "entra": 0.7, "sale": 0.9, "minimo": 1.2}
+# la luz de foco del corcho (§25.2; Riel/Escena.tsx, `LUZ`): lo que no está en foco baja a sombra de brillo, más lo que es
+# imagen que lo que es letra (tanda 3, §25.6: «iluminar más la parte que es foco y dejar un poquito más en sombra lo que no es»):
+# `sombra` para las piezas de texto (tira, ficha, ventana), `sombra_imagen` para fotos, imágenes y recortes, `corcho` para el corcho.
+# La pieza en foco sube `realce` de brillo y `satura` de saturación, con un halo cálido. Entra en `entra` s (pesado), sale en
+# `sale` s (solemne); un tramo más corto que `minimo` no se hace. Los números salen de la letra: ver `contraste_pieza`.
+LUZ = {"sombra": 0.80, "sombra_imagen": 0.70, "corcho": 0.72, "realce": 1.08, "satura": 1.12, "entra": 0.7, "sale": 0.9, "minimo": 1.2}
+TIPOS_IMAGEN = ("foto", "imagen", "recorte")
 CUADRO = {"lado": 110, "abajo": 80, "arriba": 150, "cinta": 110}    # márgenes de seguridad del encuadre, px de pantalla
 CONTRASTE = {"chico": 4.5, "grande": 3.0}
 PLACA = (20, 16, 12, 0.86)       # la cartela de un texto de ventana (Mesa: `respaldo`)
@@ -580,10 +584,33 @@ PARES_PIEZA = {
 }
 
 
-def contraste_pieza(tipo, atenuada=False, sombra=False):
-    """[(qué, contraste)] de la letra de una pieza del corcho, entera, atenuada o en la sombra de la luz de foco (§25.2)."""
-    oscura = lambda c: tuple(v * LUZ["sombra"] for v in _rgb(c))     # noqa: E731
-    f = (lambda c: filtro_atenua(_rgb(c))) if atenuada else (oscura if sombra else _rgb)
+def _satura(rgb, s):
+    r, g, b = rgb
+    m = [[0.213 + 0.787 * s, 0.715 - 0.715 * s, 0.072 - 0.072 * s],
+         [0.213 - 0.213 * s, 0.715 + 0.285 * s, 0.072 - 0.072 * s],
+         [0.213 - 0.213 * s, 0.715 - 0.715 * s, 0.072 + 0.928 * s]]
+    return tuple(min(255, max(0, sum(m[i][j] * (r, g, b)[j] for j in range(3)))) for i in range(3))
+
+
+def brillo_sombra(tipo):
+    """El brillo de una pieza fuera de la luz de foco (§25.6): las imágenes bajan más que la letra."""
+    return LUZ["sombra_imagen"] if tipo in TIPOS_IMAGEN else LUZ["sombra"]
+
+
+def contraste_pieza(tipo, atenuada=False, sombra=False, realce=False):
+    """[(qué, contraste)] de la letra de una pieza del corcho, entera, atenuada, en la sombra de la luz de foco (§25.2; si además
+    está atenuada, el brillo final es el de la sombra cuando es más bajo: Escena.tsx, `filtroSombra`) o realzada por la luz."""
+    k = brillo_sombra(tipo)
+    if atenuada and sombra:
+        f = lambda c: tuple(v * min(1.0, k / ATENUA["brillo"]) for v in filtro_atenua(_rgb(c)))     # noqa: E731
+    elif atenuada:
+        f = lambda c: filtro_atenua(_rgb(c))     # noqa: E731
+    elif sombra:
+        f = lambda c: tuple(v * k for v in _rgb(c))     # noqa: E731
+    elif realce:
+        f = lambda c: tuple(min(255, v * LUZ["realce"]) for v in _satura(_rgb(c), LUZ["satura"]))     # noqa: E731
+    else:
+        f = _rgb
     return [(q, contraste(f(a), f(b))) for q, a, b in PARES_PIEZA.get(tipo, [])]
 
 
