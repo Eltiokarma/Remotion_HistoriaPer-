@@ -518,3 +518,26 @@ solo escriben en la carpeta de su episodio.
 - **Frase de Ulloa y Amat** (Ep. 1, s06): versión detallada, cotejada con Quiroz p. 88.
 - Pendientes de pulido que pasan a los episodios: riel de cuadro cuando la cinta sale de cuadro en un acercamiento;
   que el cuadro no quede vacío mientras se espera un ancla (encuadrar más cerrado en vez de adelantar piezas).
+
+## 20. Reglas que salen de las notas de Gerson al Ep. 1 A4 (2026-12-02)
+
+Las 45 notas están en `videos/005-la-plata-y-el-mercurio/revision_gerson_A4_2026-12-02.md`. Estas valen para todos
+los episodios:
+
+1. **Sin doble presentación**: el nombre de alguien aparece una vez; lo demás son datos nuevos, agrupados en un lugar.
+2. **El riel nunca tapa**: el texto que choca con el riel baja; si choca una imagen, el riel baja 20–30 % de
+   opacidad. Se comprueba en todos los cuadros (por programa: caja de cada rótulo contra la franja del riel).
+3. **Nada aparece ni desaparece de golpe**: flechas, mascotas y piezas entran y salen con movimiento o desvanecido.
+4. **Mascotas con más cuadros**: vuelo y gestos orgánicos (si vuela a la izquierda, mira a la izquierda), con
+   entrada y salida; persisten en la escena.
+5. **El gato sorprendido se reserva** para el escalón 3 (robo exagerado, ladrón premiado). Para el negocio redondo,
+   **el gato «thug life»**: lentes de sol de borde dorado, collar de oro, sonrisa de campeón, primer plano.
+6. **Fondos vivos**: cielo, nubes y mar se mueven; toda fogata u horno tiene luz que vibra; viento en la pampa;
+   polvo y piedritas donde algo está por caerse. Si hace falta, el fondo se genera o se recorta por capas.
+7. **Texto a imagen**: si un cuadro junta varias cajas de texto, al menos la mitad pasa a recortes estilo Vox.
+8. **Lo de atrás, atrás**: 20 % de desenfoque u opacidad menos, y sombra de lo de adelante sobre lo de atrás.
+9. **«El rey» tiene cara y nombre**: cada vez que la voz dice el rey, se dice cuál y se muestra.
+10. **Los rótulos se leen**: mínimo 2 s en pantalla; nada apretado; si no cabe, se abre el espacio bajo el riel.
+11. **No repetir la misma entrada** a un lugar (alejarse y volver a entrar a la misma foto).
+12. **Las cifras grandes se ven grandes**: cien millones en plata son muchas barras, no una.
+13. **Cierre del episodio**: fondo negro, mascotas que salen caminando y el título del próximo episodio, grande.
