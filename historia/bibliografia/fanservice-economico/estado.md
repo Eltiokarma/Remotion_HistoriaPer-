@@ -1,14 +1,14 @@
 # Estado del banco editorial
 
-**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 40 de 100.
+**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 50 de 100.
 
 El [temario original](temario-anterior.md) conserva el punto de partida. El [método](metodo.md) explica el criterio para sumar una ficha a este índice. Si una cifra o atribución cambia después de un nuevo cotejo, se corrige el expediente y se registra el cambio en su acta.
 
 | IDs | Bloque | Cotejados |
 | --- | --- | ---: |
 | 001–020 | Andes | 10/20 |
-| 021–040 | Brasil y Amazonía oriental | 10/20 |
-| 041–060 | México y Centroamérica | 5/20 |
+| 021–040 | Brasil y Amazonía oriental | 15/20 |
+| 041–060 | México y Centroamérica | 10/20 |
 | 061–080 | Caribe | 15/20 |
 | 081–100 | Cono Sur | 0/20 |
 
@@ -34,11 +34,21 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 - [FEH028. La soya que podía crecer más tiempo antes de florecer](expedientes/028-soya-cerrado-fotoperiodo.md)
 - [FEH029. ¿A qué hogares llegó el dinero de Bolsa Família?](expedientes/029-bolsa-familia-a-quien-llega.md)
 - [FEH030. Los automóviles del Mercosur tenían reglas propias](expedientes/030-mercosur-automoviles-reglas.md)
+- [FEH031. El impuesto que podía financiar una fábrica en el Nordeste](expedientes/031-sudene-impuesto-inversion.md)
+- [FEH032. ¿Qué quería decir que el petróleo era «nuestro»?](expedientes/032-petrobras-quien-hacia-que.md)
+- [FEH033. Vale nació con una mina y un ferrocarril en el mismo negocio](expedientes/033-vale-de-mina-a-puerto.md)
+- [FEH034. La reserva que buscaba conservar el bosque dejándolo trabajar](expedientes/034-acre-bosque-reserva-extractiva.md)
+- [FEH035. ¿Qué le pasa al costo de una represa cuando termina de pagar su construcción?](expedientes/035-itaipu-derecho-y-uso-energia.md)
 - [FEH041. México expropió el petróleo: ¿con qué pagaría los pozos?](expedientes/041-petroleo-expropiacion-mexico.md)
 - [FEH042. El precio del canal antes de que Panamá lo administrara](expedientes/042-panama-del-contrato-al-traspaso.md)
 - [FEH043. ¿Cuánto bosque salvó pagar por conservarlo?](expedientes/043-costa-rica-pagar-por-el-bosque.md)
 - [FEH044. La finca que valía una cosa para el impuesto y otra para el dueño](expedientes/044-guatemala-reforma-valor-fiscal.md)
 - [FEH045. El Salvador pasó del colón al dólar: ¿qué cambió en el crédito?](expedientes/045-el-salvador-colon-dolar.md)
+- [FEH046. La huelga que llevó a los bananeros a una mesa de negociación](expedientes/046-honduras-huelga-negociacion.md)
+- [FEH047. Nicaragua concedió derechos exclusivos sobre un canal que no se construyó](expedientes/047-nicaragua-canal-que-no-se-hizo.md)
+- [FEH048. La caoba de Belice cambió quién controlaba el trabajo en el bosque](expedientes/048-belice-caoba-y-esclavitud.md)
+- [FEH049. El maíz que entró por encima del cupo](expedientes/049-mexico-maiz-tlcan.md)
+- [FEH050. La deuda de 80 000 millones y la factura de agosto de 1982](expedientes/050-mexico-deuda-vencimiento-1982.md)
 - [FEH061. ¿A quién indemnizó Gran Bretaña cuando abolió la esclavitud?](expedientes/061-compensacion-jamaica.md)
 - [FEH062. ¿Por qué convenía comprar un ingenio en marcha?](expedientes/062-comprar-ingenio-barbados.md)
 - [FEH063. El lago de asfalto que se convirtió en concesión](expedientes/063-asfalto-trinidad.md)
