@@ -3259,6 +3259,86 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "serie-mapa-recursos-por-tramo",
+      "fase": "e2",
+      "titulo": "Mapa de recursos de toda la serie de Quiroz",
+      "entregable": "Doce apartados con el prólogo, los tramos I a X y el epílogo, páginas impresas, cifras y personajes que se reutilizan.",
+      "estado": "hecho",
+      "depende_de": [
+        "e3-auditoria-chatgpt"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "docs/recursos_serie/README.md",
+        "historia/videos/mapa-serie.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "El reparto hasta el Ep. 5 viene del plan del canal. Los Eps. 6 a 12 son una propuesta de numeración de trabajo."
+    },
+    {
+      "id": "ep3-inventario-recursos-auditado",
+      "fase": "e2",
+      "titulo": "Ep. 3 · Inventario de recursos y propuestas de título, gancho y miniatura",
+      "entregable": "Lista para elección de Gerson. Incluye 73 recursos visuales y documentales, 20 archivos de sonido, ocho tomas de voz, cinco títulos, tres ganchos y dos miniaturas propuestas.",
+      "estado": "hecho",
+      "depende_de": [
+        "serie-mapa-recursos-por-tramo",
+        "e3-auditoria-chatgpt"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "docs/recursos_serie/ep03_la-deuda-defraudada.md",
+        "historia/videos/003-la-deuda-defraudada/auditoria_chatgpt_2026-12-04.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Se aplicaron los veredictos y los controles de la auditoría del 4 de diciembre. La producción de imágenes espera el visto bueno de Gerson."
+    },
+    {
+      "id": "serie-biblioteca-referencias-r2-20261204",
+      "fase": "e2",
+      "titulo": "Biblioteca R2 completa para la nueva tanda de recursos",
+      "entregable": "Descarga y verificación de la biblioteca de historia-recursos en el entorno de producción de recursos.",
+      "estado": "bloqueado",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": null
+      },
+      "bloqueo": "La descarga íntegra requiere una conexión de nube con acceso de lectura a historia-recursos.",
+      "evidencia": [
+        "docs/recursos_serie/ep03_la-deuda-defraudada.md",
+        "historia/recursos/manifiesto.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "En esta sesión se cotejaron 28 imágenes conservadas por SHA-256 y se revisaron hojas de contacto del canal. La puerta de lectura del bucket respondió 9106 al descargador oficial."
     }
   ]
 }

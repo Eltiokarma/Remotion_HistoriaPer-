@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **86** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **88** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -30,6 +30,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `e2-storyboard-adaptado` Storyboard del 0·3 rehecho sobre la voz real (versión 2), revisado con dirección y estructura visual: Propuesta del agente: falta la revisión de Gerson, el animatic de la escena 3 para comparar versiones A/B/C, y dibujar las piezas que el storyboard marca como faltantes (pila de vales, línea de 1852, página con huecos, flecha de adelantos, ficha de la abolición, bono y mancha del lavado, barcos en el horizonte).
 - `e2-narracion` Narración del 0·3 con ElevenLabs (Joder Jolines, eleven_v4), con emoción por frase y tiempos reales: Falta que Gerson la escuche (pronunciación de nombres, emoción, ritmo) antes de cuadrar los beats.
 - `e2-arco-guiones` Guiones del Prólogo (puente) y de los episodios 1 a 4, escritos con escribidor-escribano y diseno-y-animacion y revisados por el Escribano: Espera las decisiones de Gerson: recortes propuestos por el Escribano en cada episodio (el Ep. 3 tiene fe; los Ep. 1, 2 y 4 la tienen al aplicar los recortes) y las frases que son inferencia nuestra. Después: adaptar narracion_construir.py y storyboard a los guiones v2 y regenerar la voz.
+- `serie-biblioteca-referencias-r2-20261204` Biblioteca R2 completa para la nueva tanda de recursos: La descarga íntegra requiere una conexión de nube con acceso de lectura a historia-recursos.
 
 ## Vista temporal
 
@@ -141,9 +142,11 @@ gantt
   Ep. 2 Saqueo patriota animatic al día con el motor A7 (avisos de §24, gestos y ciclos v7, sellos por clase, referencias en la esquina) :done, e2ksaqueopantallaa7, 2026-12-03, 2d
   Ep. 5 El contrato Dreyfus (tramo IV, 1860–1879) expediente y manuscrito v1 :done, e5manuscritotramoiv, 2026-12-03, 1d
   Ep. 3 auditoría de lo entregado por ChatGPT y encargo nuevo (solo recursos) :done, e3auditoriachatgpt, 2026-12-04, 1d
+  Mapa de recursos de toda la serie de Quiroz :done, seriemaparecursosportramo, 2026-12-04, 1d
+  Ep. 3 · Inventario de recursos y propuestas de título, gancho y miniatura :done, ep3inventariorecursosauditado, 2026-12-04, 1d
 ```
 
-Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
+Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado).
 
 ## Tareas
 
@@ -922,6 +925,27 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-04
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [003-la-deuda-defraudada/auditoria_chatgpt_2026-12-04.md](historia/videos/003-la-deuda-defraudada/auditoria_chatgpt_2026-12-04.md) · [docs/PROMPT_CHATGPT_RECURSOS_2026-12-04.md](docs/PROMPT_CHATGPT_RECURSOS_2026-12-04.md)
+- [x] **Mapa de recursos de toda la serie de Quiroz** `serie-mapa-recursos-por-tramo` — ✅ hecho
+  - Entregable: Doce apartados con el prólogo, los tramos I a X y el epílogo, páginas impresas, cifras y personajes que se reutilizan.
+  - Depende de: `e3-auditoria-chatgpt`
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: El reparto hasta el Ep. 5 viene del plan del canal. Los Eps. 6 a 12 son una propuesta de numeración de trabajo.
+  - Evidencia: [recursos_serie/README.md](docs/recursos_serie/README.md) · [videos/mapa-serie.md](historia/videos/mapa-serie.md)
+- [x] **Ep. 3 · Inventario de recursos y propuestas de título, gancho y miniatura** `ep3-inventario-recursos-auditado` — ✅ hecho
+  - Entregable: Lista para elección de Gerson. Incluye 73 recursos visuales y documentales, 20 archivos de sonido, ocho tomas de voz, cinco títulos, tres ganchos y dos miniaturas propuestas.
+  - Depende de: `serie-mapa-recursos-por-tramo`, `e3-auditoria-chatgpt`
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Se aplicaron los veredictos y los controles de la auditoría del 4 de diciembre. La producción de imágenes espera el visto bueno de Gerson.
+  - Evidencia: [recursos_serie/ep03_la-deuda-defraudada.md](docs/recursos_serie/ep03_la-deuda-defraudada.md) · [003-la-deuda-defraudada/auditoria_chatgpt_2026-12-04.md](historia/videos/003-la-deuda-defraudada/auditoria_chatgpt_2026-12-04.md)
+- [ ] **Biblioteca R2 completa para la nueva tanda de recursos** `serie-biblioteca-referencias-r2-20261204` — ⛔ bloqueado
+  - Entregable: Descarga y verificación de la biblioteca de historia-recursos en el entorno de producción de recursos.
+  - Prevista: — · Real: 2026-12-04 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Bloqueo: La descarga íntegra requiere una conexión de nube con acceso de lectura a historia-recursos.
+  - Nota: En esta sesión se cotejaron 28 imágenes conservadas por SHA-256 y se revisaron hojas de contacto del canal. La puerta de lectura del bucket respondió 9106 al descargador oficial.
+  - Evidencia: [recursos_serie/ep03_la-deuda-defraudada.md](docs/recursos_serie/ep03_la-deuda-defraudada.md) · [recursos/manifiesto.json](historia/recursos/manifiesto.json)
 
 ## Máquinas
 
