@@ -3177,6 +3177,35 @@
         "maquina": null
       },
       "nota": "Constructor: de 73 a 65 avisos, sin errores; 335 anclas (antes 314); 17:29,9 (+3,2 s de respiro en s08). 23 gestos v7 en 17 fotos, 6 ciclos v7, luz de foco en s02, referencias de ventana a la esquina, sellos sin tono (La Mar pasa de «represalia» a «estado»), correcciones 1, 2, 3 y 5 de la sesión «rigor». De los 62 avisos de referencias, 57 son piezas de escenas anteriores medidas en planos generales (medida del motor) y 6 del tablero del Ep. 1. Hojas de cuadros antes/después cada 3 s (350 + 350, renderStill); sin MP4. Abierto para el motor: medida de referencias por escena y caras_v7.json para gestos bajo lentes."
+    },
+    {
+      "id": "e5-manuscrito-tramo-iv",
+      "fase": "e2",
+      "titulo": "Ep. 5 El contrato Dreyfus (tramo IV, 1860–1879): expediente y manuscrito v1",
+      "entregable": "Carpeta historia/videos/006-el-contrato-dreyfus/ solo con documentos: expediente del cap. 3 de Quiroz con páginas y la cuenta del tramo (A.3/A.4), guion v1, pasadas independientes del escribano y de cotejo, fuentes.md y glosario.txt.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-03",
+        "fin": "2026-12-03"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/006-el-contrato-dreyfus/diseno/expediente.md",
+        "historia/videos/006-el-contrato-dreyfus/guion-v1.md",
+        "historia/videos/006-el-contrato-dreyfus/revision_escribano_v1_2026-12-03.md",
+        "historia/videos/006-el-contrato-dreyfus/revision_cotejo_v1_2026-12-03.md",
+        "historia/videos/006-el-contrato-dreyfus/fuentes.md",
+        "historia/videos/006-el-contrato-dreyfus/glosario.txt"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "Guion v1.1: 9 escenas, 2228 palabras, ≈ 14:21 de voz estimada (sin voz grabada). Escribano: 50 hallazgos; cotejo: 36 (3 altos cada uno, sobre todo el 20 % del A.4 dicho como parte del gasto). Aplicado lo que no pide decisión; 9 decisiones para Gerson al final del guion. [VERIFICAR] abiertos: adelanto mensual de Dreyfus (Q, p. 208 no cuadra), lugar del banquete, fechas fuera de Q (golpe de 1872, asesinato de Pardo, tren a Puno). Sin imágenes, voz ni animatic."
     }
   ]
 }
