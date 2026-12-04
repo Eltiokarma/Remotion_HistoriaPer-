@@ -1833,31 +1833,11 @@
      ]
     },
     "inicio": {
-     "x": 2970,
-     "y": 790,
-     "escala": 1.25
+     "x": 9765,
+     "y": 814.0,
+     "escala": 3.243
     },
     "tomas": [
-     {
-      "en": 1.24,
-      "dura": 2.61,
-      "peso": "solemne",
-      "viaje": 14,
-      "anticipa": 0.012,
-      "motivo": "viaje por el riel de 1819 a 1823: el salto se recorre",
-      "x": 9765,
-      "y": 565.0,
-      "escala": 0.8
-     },
-     {
-      "en": 3.85,
-      "dura": 1.25,
-      "x": 9765,
-      "y": 814.0,
-      "escala": 3.243,
-      "peso": "pesado",
-      "motivo": "entra en la foto «LONDRES · OCTUBRE DE 1822», que cobra vida (transición 1)"
-     },
      {
       "en": 36.94,
       "dura": 0.6,
@@ -1878,20 +1858,8 @@
      }
     ],
     "cursor": {
-     "ano": 1819,
+     "ano": 1822.75,
      "mueve": [
-      {
-       "en": 1.24,
-       "dura": 2.61,
-       "ano": 1822.75,
-       "peso": "solemne"
-      },
-      {
-       "en": 3.85,
-       "dura": 1.25,
-       "ano": 1822.75,
-       "peso": "pesado"
-      },
       {
        "en": 36.94,
        "dura": 0.6,
@@ -2675,8 +2643,8 @@
       ],
       "apaga": [
        [
-        4.0,
-        45.23
+        0,
+        53.23
        ]
       ]
      },
@@ -2702,8 +2670,8 @@
       ],
       "apaga": [
        [
-        4.0,
-        45.23
+        0,
+        53.23
        ]
       ]
      },
@@ -2747,7 +2715,7 @@
       "x": 9765,
       "y": 830,
       "ancho": 620,
-      "en": 1.35,
+      "en": -1,
       "pie": "LONDRES · OCTUBRE DE 1822",
       "mesa": {
        "fondo": "#1c1b19",
@@ -2789,37 +2757,11 @@
          "z": 0.1,
          "rot": -3,
          "etiqueta": {
-          "texto": [
-           "CONTRATO DEL PRÉSTAMO",
-           "LONDRES, OCTUBRE DE 1822"
-          ],
-          "en": 3.7,
+          "texto": "CONTRATO DEL PRÉSTAMO",
+          "en": 12.94,
           "lado": "abajo",
           "size": 26,
-          "hasta": 14.68,
-          "margen": 14,
-          "filete": "ocre"
-         }
-        },
-        {
-         "tipo": "imagen",
-         "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mapa-ruta-1825.png",
-         "x": 430,
-         "y": 560,
-         "w": 560,
-         "en": 4.84,
-         "entra": "izq",
-         "z": 0.1,
-         "rot": 2,
-         "sale": 17.88,
-         "etiqueta": {
-          "texto": [
-           "AL OTRO LADO DEL MAR:",
-           "EL PERÚ, EN GUERRA CON ESPAÑA"
-          ],
-          "en": 5.24,
-          "lado": "arriba",
-          "size": 26,
+          "hasta": 16.48,
           "margen": 14,
           "filete": "ocre"
          }
@@ -2986,8 +2928,7 @@
          "fuente": "maquina",
          "respaldo": true,
          "clase": "fecha",
-         "respaldoAlfa": 0.86,
-         "desde": "izq"
+         "respaldoAlfa": 0.86
         },
         {
          "tipo": "texto",
@@ -3013,8 +2954,8 @@
        },
        "camara": [
         {
-         "en": 3.85,
-         "dura": 35.09,
+         "en": 0,
+         "dura": 36.940000000000005,
          "x": 1010,
          "y": 545,
          "escala": 1.05,
@@ -3557,10 +3498,15 @@
     "cruces": [],
     "sorpresas": [],
     "rielCuadro": {
-     "oculto": [],
+     "oculto": [
+      [
+       0,
+       13.14
+      ]
+     ],
      "rotulos": [
       {
-       "desde": 1.85,
+       "desde": 0,
        "hasta": 37.54,
        "texto": "LONDRES · OCTUBRE DE 1822"
       }
@@ -3568,9 +3514,19 @@
     },
     "sfx": [
      {
+      "en": 1.4,
+      "nombre": "tic",
+      "volumen": 0.35
+     },
+     {
       "en": 1.65,
       "nombre": "hoja",
       "volumen": 0.25
+     },
+     {
+      "en": 6.48,
+      "nombre": "tic",
+      "volumen": 0.35
      },
      {
       "en": 38.14,
@@ -3606,6 +3562,92 @@
     ],
     "rotulos": [],
     "derivaFase": 0.0,
+    "encima": {
+     "fondo": "transparent",
+     "capas": [
+      {
+       "tipo": "velo",
+       "color": "#d9cfb4",
+       "x": 960,
+       "y": 540,
+       "en": 0,
+       "entra": "corte",
+       "sale": 11.94,
+       "opacidad": 1,
+       "id": "fondo"
+      },
+      {
+       "tipo": "mapa",
+       "x": 960.4,
+       "y": 561.5,
+       "w": 1920,
+       "h": 1080.0,
+       "en": 0,
+       "entra": "corte",
+       "sale": 11.94,
+       "sombra": false,
+       "datos": {
+        "encuadre": [
+         -118.0,
+         -40.0,
+         78.0,
+         60.0
+        ],
+        "lugares": [
+         {
+          "nombre": "LONDRES",
+          "lon": -0.13,
+          "lat": 51.51,
+          "en": 1.4,
+          "principal": true,
+          "lado": "der",
+          "sub": "OCTUBRE DE 1822"
+         },
+         {
+          "nombre": "LIMA",
+          "lon": -77.04,
+          "lat": -12.05,
+          "en": 6.48,
+          "lado": "der",
+          "sub": "EL PERÚ, EN GUERRA CON ESPAÑA"
+         }
+        ],
+        "apaga": 10.54
+       }
+      },
+      {
+       "tipo": "texto",
+       "texto": "COSTAS SEGÚN NATURAL EARTH · SIN FRONTERAS",
+       "x": 1500,
+       "y": 1040,
+       "w": 800,
+       "size": 20,
+       "color": "#6b5332",
+       "fuente": "mono",
+       "en": 0.4,
+       "sale": 10.64,
+       "fija": true
+      }
+     ],
+     "grado": {
+      "contraste": 1,
+      "saturacion": 1,
+      "brillo": 1,
+      "calidez": 0,
+      "negros": 0
+     },
+     "camara": [
+      {
+       "en": 10.64,
+       "dura": 2.2,
+       "x": 1155,
+       "y": 170,
+       "escala": 14,
+       "peso": "solemne",
+       "log": true
+      }
+     ]
+    },
     "franja": {
      "cerca": 300,
      "lejos": 440
@@ -9688,9 +9730,8 @@
       "y": 1748,
       "escala": 1.048,
       "peso": "solemne",
-      "motivo": "viaje por el riel de 1850 a 1821: el salto se recorre",
-      "viaje": -14,
-      "anticipa": 0.012
+      "motivo": "viaje por el riel de 1850 a 1821: el salto se recorre (sin anticipación: abre la escena)",
+      "viaje": -14
      },
      {
       "en": 14.68,
@@ -25803,9 +25844,8 @@
       "y": 728,
       "escala": 1.3,
       "peso": "solemne",
-      "motivo": "viaje por el riel de 1823 a 1825: el salto se recorre",
-      "viaje": 14,
-      "anticipa": 0.012
+      "motivo": "viaje por el riel de 1823 a 1825: el salto se recorre (sin anticipación: abre la escena)",
+      "viaje": 14
      },
      {
       "en": 8.19,
@@ -40073,8 +40113,7 @@
       "dura": 2.4,
       "peso": "solemne",
       "viaje": 14,
-      "anticipa": 0.012,
-      "motivo": "viaje por el riel de 1828 a 1840: el salto se recorre",
+      "motivo": "viaje por el riel de 1828 a 1840: el salto se recorre (sin anticipación: abre la escena)",
       "x": 21320,
       "y": 565.0,
       "escala": 0.8

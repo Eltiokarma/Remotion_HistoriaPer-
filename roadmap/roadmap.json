@@ -2979,6 +2979,34 @@
       "nota": "Render por tramos de 2500 cuadros (--scale=0.5, --concurrency=2), 13 tramos en 2493 s, y unión a dos pasadas (247 kb/s de video). Un render entero a 1080p iba a 2 cuadros/s y se abandonó al 43 %; un reinicio del contenedor cortó el primer intento por tramos. Incluye el A4 de la sesión «pantalla». A 540p no se leen las referencias chicas."
     },
     {
+      "id": "e2l-saqueo-mapa-saltos-carteles",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: mapa de apertura (Londres, octubre de 1822), saltos de cuadro en los cortes, gancho y auditoría de carteles",
+      "entregable": "Mapa en s00; saltos de s02, s05 y s07 resueltos en datos; salto_cortes_2026-12-04.md; gancho_youtube_2026-12-04.md; auditoría de carteles (en curso)",
+      "estado": "en_curso",
+      "depende_de": [
+        "e2j-saqueo-vista-higgsfield"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/salto_cortes_2026-12-04.md",
+        "historia/videos/002-saqueo-patriota/gancho_youtube_2026-12-04.md",
+        "historia/videos/002-saqueo-patriota/animatic_escenas.py"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "Saltos medidos con cuadros sueltos y correlación de fase: en el corte, 0 px de desplazamiento tras quitar la anticipación a las tomas que abren escena (antes, unos 225 px). Lo que toca al motor (anticipación con en < 0,4 s, barrida del acta, corte de la palabra clave) queda propuesto a la sesión del motor."
+    },
+    {
       "id": "e2i-saqueo-revision-guion-v5",
       "fase": "e2",
       "titulo": "Ep. 2 Saqueo patriota: revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR]",
