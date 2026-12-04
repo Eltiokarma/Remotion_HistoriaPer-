@@ -1,15 +1,15 @@
 # Estado del banco editorial
 
-**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 30 de 100.
+**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 40 de 100.
 
 El [temario original](temario-anterior.md) conserva el punto de partida. El [método](metodo.md) explica el criterio para sumar una ficha a este índice. Si una cifra o atribución cambia después de un nuevo cotejo, se corrige el expediente y se registra el cambio en su acta.
 
 | IDs | Bloque | Cotejados |
 | --- | --- | ---: |
 | 001–020 | Andes | 10/20 |
-| 021–040 | Brasil y Amazonía oriental | 5/20 |
+| 021–040 | Brasil y Amazonía oriental | 10/20 |
 | 041–060 | México y Centroamérica | 5/20 |
-| 061–080 | Caribe | 10/20 |
+| 061–080 | Caribe | 15/20 |
 | 081–100 | Cono Sur | 0/20 |
 
 ## Expedientes cotejados
@@ -29,6 +29,11 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 - [FEH023. El caucho pagaba una deuda que empezaba antes de la primera cosecha](expedientes/023-caucho-cuenta-del-barracon.md)
 - [FEH024. ¿Podía Ford producir su propio caucho en la Amazonía?](expedientes/024-fordlandia-empresa-caucho.md)
 - [FEH025. ¿Cómo se repartieron los costos de construir Volta Redonda?](expedientes/025-acero-volta-redonda-vivienda.md)
+- [FEH026. ¿Qué cambia en la tienda cuando se congela el precio?](expedientes/026-cruzado-precio-congelado.md)
+- [FEH027. La unidad en que se anotaba el precio no era la moneda con que se pagaba](expedientes/027-urv-precio-y-pago.md)
+- [FEH028. La soya que podía crecer más tiempo antes de florecer](expedientes/028-soya-cerrado-fotoperiodo.md)
+- [FEH029. ¿A qué hogares llegó el dinero de Bolsa Família?](expedientes/029-bolsa-familia-a-quien-llega.md)
+- [FEH030. Los automóviles del Mercosur tenían reglas propias](expedientes/030-mercosur-automoviles-reglas.md)
 - [FEH041. México expropió el petróleo: ¿con qué pagaría los pozos?](expedientes/041-petroleo-expropiacion-mexico.md)
 - [FEH042. El precio del canal antes de que Panamá lo administrara](expedientes/042-panama-del-contrato-al-traspaso.md)
 - [FEH043. ¿Cuánto bosque salvó pagar por conservarlo?](expedientes/043-costa-rica-pagar-por-el-bosque.md)
@@ -44,6 +49,11 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 - [FEH068. La zona franca que nació junto a un negocio azucarero](expedientes/068-zona-franca-la-romana.md)
 - [FEH069. La última zafra dejó una empresa cerrada y una deuda abierta](expedientes/069-ultima-zafra-san-cristobal.md)
 - [FEH070. Las casas de Shell mostraban la jerarquía de la refinería](expedientes/070-casas-petroleo-curazao.md)
+- [FEH071. La banana de Santa Lucía y el precio del acceso a Europa](expedientes/071-banano-santa-lucia.md)
+- [FEH072. Cosechar sal lejos de casa: las salinas de Bonaire](expedientes/072-sal-bonaire.md)
+- [FEH073. La fábrica de azúcar que todavía se construía y ya tenía una huelga](expedientes/073-sueldo-frome-jamaica.md)
+- [FEH074. Cuánto podía tardar en volver una cosecha de nuez moscada](expedientes/074-nuez-moscada-granada.md)
+- [FEH075. El bono que puede aplazar pagos cuando el seguro desembolsa](expedientes/075-bonos-huracan-barbados.md)
 
 ## Cómo retomar
 
