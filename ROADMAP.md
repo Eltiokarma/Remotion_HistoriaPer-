@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **100** · 🔄 en curso: **14** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **102** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -152,13 +152,15 @@ gantt
   Eps. 4 y 5 · Primer lote de ambientes y efecto ferroviario :done, serieep45sonidoshiggsfield, 2026-12-04, 1d
   Ep. 3 · Prueba de voz ElevenLabs v4 (tomas A, B, C) :done, e3vozelevenv4prueba, 2026-12-04, 1d
   Ep. 3 · Efectos y ambiente en Higgsfield :done, e3sonidohiggsfield, 2026-12-04, 1d
+  Ep. 3 · Guion v6 recorte, gancho de YouTube, seis auditorías y árbitro :done, e3guionv6, 2026-12-04, 1d
   Ep. 3 · Recursos v5 expresiones, ciclos, utilería y fondos :done, e3recursosv5, 2026-12-04, 1d
   Ep. 3 · Gallinazos transición de 8 s y animación de 15 s :done, e3gallinazos, 2026-12-04, 1d
   Ep. 3 · Música por estados con ausencias :done, e3musicav5, 2026-12-04, 1d
+  Ep. 3 · Voz final de la v6 (ElevenLabs v4, toma B) :done, e3vozv6, 2026-12-04, 1d
   Serie · Skill producir-episodio (agentes en paralelo) :done, serieskillproducirepisodio, 2026-12-04, 1d
 ```
 
-Sin fecha (30): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-guion-v6` (🔄 en curso), `e3-voz-v6` (⏳ pendiente).
+Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado).
 
 ## Tareas
 
@@ -1009,13 +1011,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Licencia de Higgsfield en [VERIFICAR].
   - Evidencia: [003-la-deuda-defraudada/recursos_sonido_2026-12-04.md](historia/videos/003-la-deuda-defraudada/recursos_sonido_2026-12-04.md)
-- [ ] **Ep. 3 · Guion v6: recorte, gancho de YouTube, seis auditorías y árbitro** `e3-guion-v6` — 🔄 en curso
+- [x] **Ep. 3 · Guion v6: recorte, gancho de YouTube, seis auditorías y árbitro** `e3-guion-v6` — ✅ hecho
   - Entregable: guion-v6.md (≈ 12:40 de voz), arbitraje y fe del escribano.
   - Depende de: `e3-auditoria-chatgpt`
-  - Prevista: — · Real: 2026-12-04 → …
+  - Prevista: — · Real: 2026-12-04
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Falta la fe del escribano y el cotejo de las frases cambiadas.
-  - Evidencia: [003-la-deuda-defraudada/guion-v6.md](historia/videos/003-la-deuda-defraudada/guion-v6.md) · [003-la-deuda-defraudada/arbitraje_guion_2026-12-04.md](historia/videos/003-la-deuda-defraudada/arbitraje_guion_2026-12-04.md) · [003-la-deuda-defraudada/gancho_youtube_2026-12-04.md](historia/videos/003-la-deuda-defraudada/gancho_youtube_2026-12-04.md)
+  - Nota: Escribano da fe (11 frases retocadas) y cotejo de las frases cambiadas da fe (2 cambios). 1789 palabras.
+  - Evidencia: [003-la-deuda-defraudada/guion-v6.md](historia/videos/003-la-deuda-defraudada/guion-v6.md) · [003-la-deuda-defraudada/arbitraje_guion_2026-12-04.md](historia/videos/003-la-deuda-defraudada/arbitraje_guion_2026-12-04.md) · [003-la-deuda-defraudada/gancho_youtube_2026-12-04.md](historia/videos/003-la-deuda-defraudada/gancho_youtube_2026-12-04.md) · [003-la-deuda-defraudada/fe_escribano_v6_2026-12-04.md](historia/videos/003-la-deuda-defraudada/fe_escribano_v6_2026-12-04.md) · [003-la-deuda-defraudada/cotejo_v6_cambios_2026-12-04.md](historia/videos/003-la-deuda-defraudada/cotejo_v6_cambios_2026-12-04.md)
 - [x] **Ep. 3 · Recursos v5: expresiones, ciclos, utilería y fondos** `e3-recursos-v5` — ✅ hecho
   - Entregable: Más cuadros por personaje y hojas de contacto.
   - Prevista: — · Real: 2026-12-04
@@ -1033,12 +1035,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Licencia de ElevenLabs Music en [VERIFICAR].
   - Evidencia: [003-la-deuda-defraudada/musica_v5_2026-12-04.md](historia/videos/003-la-deuda-defraudada/musica_v5_2026-12-04.md)
-- [ ] **Ep. 3 · Voz final de la v6 (ElevenLabs v4, toma B)** `e3-voz-v6` — ⏳ pendiente
+- [x] **Ep. 3 · Voz final de la v6 (ElevenLabs v4, toma B)** `e3-voz-v6` — ✅ hecho
   - Entregable: Ocho tomas, −16 LUFS, cotejo con whisper y tiempos por frase.
   - Depende de: `e3-guion-v6`
-  - Prevista: — · Real: 2026-12-04 → …
+  - Prevista: — · Real: 2026-12-04
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Evidencia: [003-la-deuda-defraudada/narracion_construir.py](historia/videos/003-la-deuda-defraudada/narracion_construir.py) · [003-la-deuda-defraudada/narracion_higgsfield.py](historia/videos/003-la-deuda-defraudada/narracion_higgsfield.py)
+  - Nota: 8 tomas, una por escena, sin retomas: 677 s de voz, −15,7 a −15,8 LUFS, guion 96–100 % (las frases marcadas eran nombres mal oídos por whisper). Animatic con voz real ≈ 773,8 s.
+  - Evidencia: [003-la-deuda-defraudada/narracion_construir.py](historia/videos/003-la-deuda-defraudada/narracion_construir.py) · [003-la-deuda-defraudada/narracion_higgsfield.py](historia/videos/003-la-deuda-defraudada/narracion_higgsfield.py) · [003-la-deuda-defraudada/narracion_tiempos.json](historia/videos/003-la-deuda-defraudada/narracion_tiempos.json) · [003-la-deuda-defraudada/voz_palabras.json](historia/videos/003-la-deuda-defraudada/voz_palabras.json) · [voz/](historia/public/videos/003-la-deuda-defraudada/voz/)
 - [x] **Serie · Skill producir-episodio (agentes en paralelo)** `serie-skill-producir-episodio` — ✅ hecho
   - Entregable: Fases, plantillas de encargo, árbitro y lecciones del Ep. 3.
   - Prevista: — · Real: 2026-12-04
