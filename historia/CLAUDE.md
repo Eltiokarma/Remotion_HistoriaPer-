@@ -435,6 +435,10 @@ con sus palabras la idea central? Si no, el video expuso pero no enseñó.
 
 ## 14. Cómo trabajar conmigo (Claude Code)
 
+- **Un episodio se produce con agentes en paralelo**: skill `producir-episodio` (orquestador = el modelo más avanzado; agentes
+  intermedios con un skill cada uno; auditorías en paralelo y un árbitro que resuelve sus contradicciones; las lecciones de
+  todas las correcciones en su `lecciones.md`). Decidido por Gerson el 2026-12-04.
+
 - Antes de escribir componentes nuevos, revisa si uno existente con otras props resuelve el caso
   (carpeta «catalogo» del Studio).
 - Cuando cambie el guion, primero la voz provisional y la escaleta; después las escenas.

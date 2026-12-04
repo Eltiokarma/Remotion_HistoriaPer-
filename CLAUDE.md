@@ -20,4 +20,8 @@ propuesta o pendiente. Las pruebas de herramientas nuevas van en `historia/labor
 README), nunca dentro de un episodio.
 Los prompts de Suno siguen `docs/REGLAS_SUNO.md`; ElevenLabs, `docs/RUTINA_ELEVENLABS.md`.
 
+**Producir un episodio:** con agentes en paralelo según el skill `historia/.claude/skills/producir-episodio/` (el
+orquestador es el modelo más avanzado; los agentes, modelos intermedios, cada uno con su skill; auditorías en paralelo y un
+árbitro). Decidido por Gerson el 2026-12-04.
+
 Se trabaja sobre `main`. Mensajes de commit en español.
