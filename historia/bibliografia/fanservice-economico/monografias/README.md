@@ -2,7 +2,7 @@
 
 Los textos de esta carpeta son monografías, no las [fichas de selección de temas](../estado.md). La meta es 100 monografías en Markdown, cada una con 8–10 páginas de cuerpo sin contar bibliografía ni acta, con investigación documental y dos lecturas. **Los únicos trabajos que cuentan son los que aparecen en la tabla de entregas.** El banco de fichas no suma al total de esta etapa.
 
-**Total verificado: 13 de 100 monografías.**
+**Total verificado: 16 de 100 monografías.**
 
 ## Primera tanda
 
@@ -28,6 +28,9 @@ La prueba de extensión usa papel A4, márgenes de 2,5 cm, Times de 12 puntos, i
 | FEH021 | [El café en el camino de Santos](021-cafe-camino-y-ferrocarril.md) | 9 | [Acta](revision/FEH021.md) |
 | FEH022 | [La tierra que un vecino declaró en Araraquara](022-tierra-declarar-no-es-comprar.md) | 9 | [Acta](revision/FEH022.md) |
 | FEH023 | [La cuenta del barracón en la Amazonía brasileña](023-caucho-cuenta-del-barracon.md) | 8 | [Acta](revision/FEH023.md) |
+| FEH042 | [El precio del canal antes de que Panamá lo administrara](042-panama-del-contrato-al-traspaso.md) | 9 | [Acta](revision/FEH042.md) |
+| FEH043 | [¿Cuánto bosque salvó pagar por conservarlo?](043-costa-rica-pagar-por-el-bosque.md) | 8 | [Acta](revision/FEH043.md) |
+| FEH044 | [La finca que valía una cosa para el impuesto y otra para el dueño](044-guatemala-reforma-valor-fiscal.md) | 9 | [Acta](revision/FEH044.md) |
 | FEH081 | [El acreedor que cobraría en tierra](081-bonos-por-tierra.md) | 10 | [Acta](revision/FEH081.md) |
 | FEH082 | [Del corral de la pampa al mostrador británico](082-carne-frio.md) | 9 | [Acta](revision/FEH082.md) |
 
