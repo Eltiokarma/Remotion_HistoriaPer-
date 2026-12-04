@@ -3259,6 +3259,61 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "e2-recursos-v9-cierre",
+      "fase": "e2",
+      "titulo": "Ep. 2: recursos v9 del cierre (ley de 1850 impresa sin texto legible y cuatro ciclos nuevos de mascotas: gato en cuatro patas, gato ratero sigiloso, gato y cuervo arrastrando bolsas de dinero)",
+      "entregable": "Ciclos en figuras/v7 (12 cuadros, lienzo común, con espejo), documento de la ley, registro en recursos_v9.md y fuentes.md, y fragmento para pegar al final de s09 (sin montar).",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/recursos_v9.md",
+        "historia/videos/002-saqueo-patriota/recortar_v9.py",
+        "historia/videos/002-saqueo-patriota/medidas_v9.json",
+        "historia/videos/002-saqueo-patriota/contactos_v9.jpg"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
+    },
+    {
+      "id": "e2-gancho-v7-cierre",
+      "fase": "e2",
+      "titulo": "Ep. 2: gancho C «Las dos orillas» con la pregunta «¿Cuán endeudado…?», voz v7 (s00 y s04 regrabadas, s02 recortada), menos rótulos con los datos verificados, y cierre con la ley de 1850 y las mascotas arrastrando el dinero",
+      "entregable": "guion-v7, voz v7 en voz/, animatic s00 rehecho, densidad de 14,0 a 10,8 rótulos por minuto, cierre de s09 montado con recursos v9",
+      "estado": "hecho",
+      "depende_de": [
+        "e2-recursos-v9-cierre"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/guion-v7.md",
+        "historia/videos/002-saqueo-patriota/gancho_v7_redaccion_2026-12-04.md",
+        "historia/videos/002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md",
+        "historia/videos/002-saqueo-patriota/auditoria_carteles_2026-12-04.md",
+        "historia/videos/002-saqueo-patriota/animatic_escenas.py"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
     }
   ]
 }

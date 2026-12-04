@@ -14,12 +14,12 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 
 
-def voz_por_escena(archivo="guion-v6.md"):
+def voz_por_escena(archivo="guion-v7.md"):
     t = (AQUI / archivo).read_text(encoding="utf-8")
     b = re.split(r"^## ESC (\d+) — (.+)$", t, flags=re.M)
     out = {}
     for i in range(1, len(b), 3):
-        vo = re.search(r"\*\*VO:\*\*\n(.*?)\n\n\*\*Línea:\*\*", b[i + 2], flags=re.S).group(1)
+        vo = re.search(r"\*\*VO:\*\*\n(.*?)(?:\n\n\*\*|\n---|\Z)", b[i + 2], flags=re.S).group(1)   # hasta el bloque siguiente (en v7, la ESC 0 sigue con «Imagen y aire»)
         vo = re.sub(r"<!--.*?-->", "", vo, flags=re.S)                 # los comentarios no se leen
         vo = re.sub(r"\[(PAUSA|SILENCIO)[^\]]*\]", " ", vo)            # ni las marcas de pausa
         out[f"s{int(b[i]):02d}"] = re.sub(r"\s+", " ", vo).strip()
@@ -28,7 +28,7 @@ def voz_por_escena(archivo="guion-v6.md"):
 
 def main():
     linea = json.loads((AQUI / "linea.json").read_text(encoding="utf-8"))
-    voz = voz_por_escena(linea.get("guion", "guion-v6.md"))
+    voz = voz_por_escena(linea.get("guion", "guion-v7.md"))
     errores, pendientes, pos = [], [], {}
     desde, hasta = linea["desde"], linea["hasta"]
     for h in linea["hitos"]:

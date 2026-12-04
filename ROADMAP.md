@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **86** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **88** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -141,6 +141,8 @@ gantt
   Ep. 2 Saqueo patriota animatic al día con el motor A7 (avisos de §24, gestos y ciclos v7, sellos por clase, referencias en la esquina) :done, e2ksaqueopantallaa7, 2026-12-03, 2d
   Ep. 5 El contrato Dreyfus (tramo IV, 1860–1879) expediente y manuscrito v1 :done, e5manuscritotramoiv, 2026-12-03, 1d
   Ep. 3 auditoría de lo entregado por ChatGPT y encargo nuevo (solo recursos) :done, e3auditoriachatgpt, 2026-12-04, 1d
+  Ep. 2 recursos v9 del cierre (ley de 1850 impresa sin texto legible y cuatro ciclos nuevos de mascotas gato en cuatro patas, gato ratero sigiloso, gato y cuervo arrastrando bolsas de dinero) :done, e2recursosv9cierre, 2026-12-04, 1d
+  Ep. 2 gancho C «Las dos orillas» con la pregunta «¿Cuán endeudado…?», voz v7 (s00 y s04 regrabadas, s02 recortada), menos rótulos con los datos verificados, y cierre con la ley de 1850 y las mascotas arrastrando el dinero :done, e2ganchov7cierre, 2026-12-04, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -922,6 +924,17 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-04
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [003-la-deuda-defraudada/auditoria_chatgpt_2026-12-04.md](historia/videos/003-la-deuda-defraudada/auditoria_chatgpt_2026-12-04.md) · [docs/PROMPT_CHATGPT_RECURSOS_2026-12-04.md](docs/PROMPT_CHATGPT_RECURSOS_2026-12-04.md)
+- [x] **Ep. 2: recursos v9 del cierre (ley de 1850 impresa sin texto legible y cuatro ciclos nuevos de mascotas: gato en cuatro patas, gato ratero sigiloso, gato y cuervo arrastrando bolsas de dinero)** `e2-recursos-v9-cierre` — ✅ hecho
+  - Entregable: Ciclos en figuras/v7 (12 cuadros, lienzo común, con espejo), documento de la ley, registro en recursos_v9.md y fuentes.md, y fragmento para pegar al final de s09 (sin montar).
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [002-saqueo-patriota/recursos_v9.md](historia/videos/002-saqueo-patriota/recursos_v9.md) · [002-saqueo-patriota/recortar_v9.py](historia/videos/002-saqueo-patriota/recortar_v9.py) · [002-saqueo-patriota/medidas_v9.json](historia/videos/002-saqueo-patriota/medidas_v9.json) · [002-saqueo-patriota/contactos_v9.jpg](historia/videos/002-saqueo-patriota/contactos_v9.jpg)
+- [x] **Ep. 2: gancho C «Las dos orillas» con la pregunta «¿Cuán endeudado…?», voz v7 (s00 y s04 regrabadas, s02 recortada), menos rótulos con los datos verificados, y cierre con la ley de 1850 y las mascotas arrastrando el dinero** `e2-gancho-v7-cierre` — ✅ hecho
+  - Entregable: guion-v7, voz v7 en voz/, animatic s00 rehecho, densidad de 14,0 a 10,8 rótulos por minuto, cierre de s09 montado con recursos v9
+  - Depende de: `e2-recursos-v9-cierre`
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [002-saqueo-patriota/guion-v7.md](historia/videos/002-saqueo-patriota/guion-v7.md) · [002-saqueo-patriota/gancho_v7_redaccion_2026-12-04.md](historia/videos/002-saqueo-patriota/gancho_v7_redaccion_2026-12-04.md) · [002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md](historia/videos/002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md) · [002-saqueo-patriota/auditoria_carteles_2026-12-04.md](historia/videos/002-saqueo-patriota/auditoria_carteles_2026-12-04.md) · [002-saqueo-patriota/animatic_escenas.py](historia/videos/002-saqueo-patriota/animatic_escenas.py)
 
 ## Máquinas
 

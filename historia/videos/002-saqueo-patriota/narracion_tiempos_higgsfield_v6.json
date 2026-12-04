@@ -1,47 +1,53 @@
 {
  "s00": {
-  "duracion": 39.631,
+  "duracion": 39.487,
   "frases": [
    {
     "texto": "Londres, octubre de mil ochocientos veintidós.",
     "desde": 0.3,
-    "hasta": 3.18,
+    "hasta": 3.28,
     "cubre": 1.0
    },
    {
-    "texto": "Al otro lado del mar, el Perú todavía pelea su guerra de independencia contra España, y no tiene con qué pagarla.",
-    "desde": 3.84,
-    "hasta": 10.48,
+    "texto": "Todavía en guerra con España, el Perú firma su primer préstamo extranjero.",
+    "desde": 3.94,
+    "hasta": 8.1,
     "cubre": 1.0
    },
    {
-    "texto": "Ese mes firma su primer préstamo extranjero: un millón doscientas mil libras esterlinas.",
-    "desde": 10.94,
-    "hasta": 16.44,
-    "cubre": 0.7692307692307693
-   },
-   {
-    "texto": "Un abogado de la Corona británica opinó que ese contrato era nulo en la práctica, por usura.",
-    "desde": 17.94,
-    "hasta": 23.08,
+    "texto": "Por cada cien libras que promete devolver, recibe setenta y cinco.",
+    "desde": 8.58,
+    "hasta": 12.0,
     "cubre": 1.0
    },
    {
-    "texto": "Por cada cien libras que el Perú se comprometía a devolver, recibía setenta y cinco.",
-    "desde": 23.46,
-    "hasta": 27.54,
+    "texto": "¿Cuán endeudado nace un país que acaba de independizarse?",
+    "desde": 13.2,
+    "hasta": 16.24,
     "cubre": 1.0
    },
    {
-    "texto": "Con un segundo préstamo, el Perú recibió la mitad de todo lo prestado, y casi de inmediato dejó de pagar.",
-    "desde": 29.04,
-    "hasta": 35.14,
+    "texto": "Adentro, en Lima, el nuevo gobierno se quedaba con las haciendas de quienes seguían fieles a España.",
+    "desde": 17.24,
+    "hasta": 22.74,
     "cubre": 1.0
    },
    {
-    "texto": "¿Cómo nace endeudado un país que acaba de liberarse?",
-    "desde": 36.34,
-    "hasta": 39.14,
+    "texto": "Quiroz dice que los jefes de la independencia abusaron de la expropiación y del crédito en nombre de la causa patriota.",
+    "desde": 23.16,
+    "hasta": 29.36,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Y afuera, sumando ese préstamo y el siguiente, al Perú le llegó solo la mitad.",
+    "desde": 29.36,
+    "hasta": 35.54,
+    "cubre": 1.0
+   },
+   {
+    "texto": "En mil ochocientos veintiséis, el Perú dejó de pagar.",
+    "desde": 36.12,
+    "hasta": 38.98,
     "cubre": 1.0
    }
   ]
@@ -172,7 +178,7 @@
   ]
  },
  "s02": {
-  "duracion": 109.136,
+  "duracion": 104.816,
   "frases": [
    {
     "texto": "Con una guerra que pagar y sin dinero, los jefes de la independencia tomaron lo que había.",
@@ -181,123 +187,117 @@
     "cubre": 1.0
    },
    {
-    "texto": "Según Quiroz, abusaron de la expropiación en nombre de la causa patriota.",
-    "desde": 6.08,
-    "hasta": 10.28,
-    "cubre": 0.9166666666666666
-   },
-   {
     "texto": "Entre mil ochocientos veintiuno y mil ochocientos veintidós, San Martín y su ministro Bernardo Monteagudo expropiaron a la élite comercial de Lima.",
-    "desde": 11.28,
-    "hasta": 19.32,
+    "desde": 6.46,
+    "hasta": 14.54,
     "cubre": 0.8636363636363636
    },
    {
     "texto": "Algunos peruanos indignados protestaron.",
-    "desde": 19.78,
-    "hasta": 22.0,
+    "desde": 15.02,
+    "hasta": 17.22,
     "cubre": 1.0
    },
    {
     "texto": "Según ellos, Monteagudo mandaba sacar los tesoros de las iglesias, no para salvar a la patria sino para pagar espías y obras inútiles.",
-    "desde": 22.46,
-    "hasta": 30.32,
+    "desde": 17.68,
+    "hasta": 25.5,
     "cubre": 0.9565217391304348
    },
    {
     "texto": "En mil ochocientos veintidós lo expulsaron de Lima.",
-    "desde": 30.76,
-    "hasta": 33.54,
+    "desde": 26.02,
+    "hasta": 28.76,
     "cubre": 1.0
    },
    {
     "texto": "El método tenía nombre: secuestro.",
-    "desde": 38.04,
-    "hasta": 40.48,
+    "desde": 28.76,
+    "hasta": 36.18,
     "cubre": 1.0
    },
    {
     "texto": "El Estado se quedaba con las haciendas y las casas de los realistas, los españoles y criollos fieles a España.",
-    "desde": 40.88,
-    "hasta": 46.9,
+    "desde": 36.54,
+    "hasta": 42.6,
     "cubre": 1.0
    },
    {
     "texto": "Se valoraron en unos dos millones de pesos.",
-    "desde": 47.26,
-    "hasta": 49.54,
+    "desde": 43.0,
+    "hasta": 45.24,
     "cubre": 1.0
    },
    {
     "texto": "La idea era venderlas para llenar la caja.",
-    "desde": 52.54,
-    "hasta": 54.8,
+    "desde": 48.24,
+    "hasta": 50.52,
     "cubre": 1.0
    },
    {
     "texto": "Pero el secuestro espantó la inversión y empeoró la economía, y así eran difíciles de vender: no sirvieron para aumentar los ingresos del Estado.",
-    "desde": 55.08,
-    "hasta": 62.96,
+    "desde": 50.76,
+    "hasta": 58.68,
     "cubre": 1.0
    },
    {
     "texto": "Con los años, la mayor parte se entregó a oficiales que pedían recompensa por la guerra.",
-    "desde": 63.4,
-    "hasta": 67.96,
+    "desde": 59.16,
+    "hasta": 63.7,
     "cubre": 1.0
    },
    {
     "texto": "La cuenta queda así: el dueño perdió su hacienda, el Estado no cobró casi nada, y la tierra terminó en manos de un oficial.",
-    "desde": 68.96,
-    "hasta": 76.48,
+    "desde": 64.7,
+    "hasta": 72.2,
     "cubre": 1.0
    },
    {
     "texto": "En el episodio anterior, el premio era lo que se llevaba el virrey.",
-    "desde": 79.48,
-    "hasta": 82.82,
+    "desde": 75.2,
+    "hasta": 78.5,
     "cubre": 1.0
    },
    {
     "texto": "Ahora el premio era una hacienda.",
-    "desde": 83.16,
-    "hasta": 85.38,
+    "desde": 78.88,
+    "hasta": 81.08,
     "cubre": 1.0
    },
    {
     "texto": "Entre los oficiales premiados estuvo José Rufino Echenique.",
-    "desde": 85.74,
-    "hasta": 89.04,
+    "desde": 81.44,
+    "hasta": 84.72,
     "cubre": 1.0
    },
    {
     "texto": "Tampoco se salvó la plata que el gobierno de San Martín había juntado.",
-    "desde": 91.04,
-    "hasta": 94.46,
-    "cubre": 0.9230769230769231
+    "desde": 86.72,
+    "hasta": 90.14,
+    "cubre": 1.0
    },
    {
     "texto": "Se la llevó el almirante Thomas Cochrane, el jefe de la flota chilena de la expedición.",
-    "desde": 94.72,
-    "hasta": 99.2,
-    "cubre": 0.875
+    "desde": 90.46,
+    "hasta": 94.88,
+    "cubre": 1.0
    },
    {
     "texto": "No le habían pagado, y se cobró por su cuenta.",
-    "desde": 99.56,
-    "hasta": 101.92,
+    "desde": 95.24,
+    "hasta": 97.62,
     "cubre": 1.0
    },
    {
     "texto": "Quiroz le puso un nombre a todo esto.",
-    "desde": 104.92,
-    "hasta": 106.58,
+    "desde": 100.62,
+    "hasta": 102.26,
     "cubre": 0.875
    },
    {
     "texto": "Saqueo patriota.",
-    "desde": 107.58,
-    "hasta": 108.7,
+    "desde": 103.26,
+    "hasta": 104.38,
     "cubre": 1.0
    }
   ]
@@ -398,102 +398,108 @@
   ]
  },
  "s04": {
-  "duracion": 90.304,
+  "duracion": 95.473,
   "frases": [
    {
     "texto": "Sin crédito adentro, quedaba pedir afuera.",
     "desde": 0.3,
-    "hasta": 3.14,
+    "hasta": 3.1,
     "cubre": 1.0
    },
    {
     "texto": "Volvamos a mil ochocientos veintidós, a Londres.",
-    "desde": 3.68,
-    "hasta": 6.5,
+    "desde": 3.58,
+    "hasta": 6.24,
     "cubre": 1.0
    },
    {
     "texto": "El primer préstamo lo negociaron dos enviados y amigos de San Martín; uno era el médico británico James Paroissien.",
-    "desde": 8.0,
-    "hasta": 13.92,
+    "desde": 7.74,
+    "hasta": 13.76,
     "cubre": 0.9473684210526315
    },
    {
     "texto": "El contratista fue un banquero de Londres, Thomas Kinder.",
-    "desde": 15.04,
-    "hasta": 18.08,
+    "desde": 14.84,
+    "hasta": 17.82,
     "cubre": 1.0
    },
    {
     "texto": "Kinder vendía el préstamo en bonos.",
-    "desde": 20.58,
-    "hasta": 22.5,
+    "desde": 20.32,
+    "hasta": 22.36,
     "cubre": 1.0
    },
    {
     "texto": "Un bono es un papel de deuda que se compra y se vende, y su precio se cuenta sobre cien.",
-    "desde": 22.9,
-    "hasta": 27.78,
+    "desde": 22.7,
+    "hasta": 27.58,
     "cubre": 1.0
    },
    {
     "texto": "Quien lo compraba le prestaba al Perú, y el Perú prometía devolverle cien libras, con un interés del seis por ciento al año.",
-    "desde": 28.24,
-    "hasta": 35.02,
+    "desde": 28.02,
+    "hasta": 34.82,
     "cubre": 1.0
    },
    {
     "texto": "El abuso estaba en lo que se entregaba.",
-    "desde": 36.52,
-    "hasta": 38.46,
+    "desde": 36.32,
+    "hasta": 38.24,
     "cubre": 1.0
    },
    {
     "texto": "Por cada bono de cien, al Perú le llegaban setenta y cinco; pero quedaba debiendo las cien completas, al seis por ciento.",
-    "desde": 38.88,
-    "hasta": 46.08,
+    "desde": 38.56,
+    "hasta": 45.76,
     "cubre": 1.0
    },
    {
-    "texto": "Por eso aquel abogado habló de usura: un interés excesivo, mayor que el que la ley permitía.",
-    "desde": 46.08,
-    "hasta": 53.52,
+    "texto": "Por eso un abogado de la Corona británica opinó que el contrato del préstamo era nulo en la práctica.",
+    "desde": 45.76,
+    "hasta": 53.42,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El abogado habló de usura: un interés excesivo, mayor que el que la ley permitía.",
+    "desde": 53.8,
+    "hasta": 58.78,
     "cubre": 1.0
    },
    {
     "texto": "Mientras negociaba con Kinder en nombre del Perú, Paroissien hacía negocios privados con el mismo Kinder.",
-    "desde": 56.02,
-    "hasta": 61.46,
+    "desde": 61.28,
+    "hasta": 66.76,
     "cubre": 0.9375
    },
    {
     "texto": "Quiroz llama a esos tratos impropios e incompatibles con su misión.",
-    "desde": 62.16,
-    "hasta": 65.64,
-    "cubre": 0.9090909090909091
+    "desde": 67.44,
+    "hasta": 71.12,
+    "cubre": 0.8181818181818182
    },
    {
     "texto": "El Congreso aprobó el préstamo en mil ochocientos veintitrés, con José de la Riva-Agüero como primer presidente del Perú.",
-    "desde": 65.64,
-    "hasta": 75.66,
-    "cubre": 0.85
+    "desde": 74.62,
+    "hasta": 80.8,
+    "cubre": 1.0
    },
    {
     "texto": "A Riva-Agüero lo acusaron de presionar por una ley que le diera cien mil pesos del préstamo y valiosas tierras del Estado.",
-    "desde": 76.34,
-    "hasta": 82.16,
+    "desde": 81.44,
+    "hasta": 87.3,
     "cubre": 0.9130434782608695
    },
    {
     "texto": "Según la acusación, eran para él y para sus socios.",
-    "desde": 82.56,
-    "hasta": 85.5,
+    "desde": 87.66,
+    "hasta": 90.7,
     "cubre": 1.0
    },
    {
     "texto": "Uno de sus acusadores fue el general La Fuente, el mismo que lo había depuesto.",
-    "desde": 85.84,
-    "hasta": 89.86,
+    "desde": 90.94,
+    "hasta": 94.96,
     "cubre": 1.0
    }
   ]

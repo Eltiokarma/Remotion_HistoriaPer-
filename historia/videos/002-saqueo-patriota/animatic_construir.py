@@ -39,7 +39,7 @@ RESP = {
     # respiro (CLAUDE §8) y ahí va la mascota 8, que con la toma sola duraba −0,7 s
     "s08": [(14, 3.2)],
 }
-RET = {"s00": 1.0}     # la ESC 0 abre 1 s sin voz en la tarjeta que dejó el Ep. 1 (`voz_retraso_s`)
+RET = {"s00": 0.0}     # guion v7 (gancho C): el primer cuadro es el mapa y la voz entra a los 0,3 s (antes, 1 s sin voz en la tarjeta del Ep. 1)
 COLA = {"s00": 3.6, "s01": 3.8, "s02": 2.3, "s03": 3.8, "s04": 3.8, "s05": 5.6, "s06": 3.6, "s07": 4.3, "s08": 3.7, "s09": 9.0}
 # escala por tramo (§17.2), px por año. Los años densos se abren; la colonia y los caudillos, comprimidos.
 ESCALAS = {"t0": 80, "t1": 2300, "t2": 1600, "t3": 320, "t4": 640, "t5": 1900, "resto": 1500}
@@ -53,7 +53,7 @@ INCIERTOS = {"h-prestamos-del-rey", "h-reclamos-7", "h-haciendas", "h-premiados"
 
 # rótulos cortos de cada hito (lo que `linea.json` deja a la puesta en cuadro); `barra`: texto de su barra de duración
 RIEL = {
-    "h-contrato-1822": {"rotulo": "PRIMER PRÉSTAMO EXTRANJERO"}, "h-abogado-1823": {"rotulo": "«NULO EN LA PRÁCTICA, POR USURA»"},
+    "h-contrato-1822": {"rotulo": "PRIMER PRÉSTAMO EXTRANJERO"}, "h-abogado-1823": {"rotulo": "NULO EN LA PRÁCTICA, POR USURA"},
     "h-segundo-anuncio": {"rotulo": "SEGUNDO PRÉSTAMO"}, "h-impago-anuncio": {"rotulo": "EL PERÚ DEJA DE PAGAR"},
     "h-san-martin-1820": {"rotulo": "DESEMBARCA SAN MARTÍN", "bando": "investigado"}, "h-pezuela-1816": {"barra": "PEZUELA, VIRREY · 1816-1821", "bando": "investigado"},
     "h-la-serna-1821": {"rotulo": "LA SERNA DEPONE A PEZUELA"}, "h-proclamacion-1821": {"rotulo": "SE PROCLAMA LA INDEPENDENCIA"},
@@ -381,7 +381,7 @@ for S, props in M.ESC:
 video = {
     "id": "002-saqueo-patriota", "titulo": "Ep. 2 · Saqueo patriota", "formato": "largo", "fps": 30, "ancho": 1920, "alto": 1080,
     "paleta": {"fondo": "#1c1b19", "papel": "#ede4d3", "ocre": "#c2a878", "rojo": "#b3261e", "verde": "#5e6b4e"},
-    "pregunta_central": "¿Cómo nace endeudado un país que acaba de liberarse?",
+    "pregunta_central": "¿Cuán endeudado nace un país que acaba de independizarse?",
     "atmosfera": {"grano": 0.08, "vineta": 0.4},
     "excepciones": [
         {"regla": "paleta", "motivo": "ilustraciones de Higgsfield y de la galería del Ep. 3; la paleta de relaciones del expediente (tintas de flecha, el ultramar del gato) y los "
