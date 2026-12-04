@@ -1,4 +1,4 @@
-"""Arma narracion.json desde guion-v6.md (Ep. 2; v5 del 2 de diciembre, v6 del 3 de diciembre de 2026): frases, pausas y etiquetas de emoción.
+"""Arma narracion.json desde guion-v7.md (Ep. 2; v5 del 2 de diciembre, v6 del 3 y v7 —gancho C— del 4 de diciembre de 2026): frases, pausas y etiquetas de emoción.
 
     python3 historia/videos/002-saqueo-patriota/narracion_construir.py
     python3 historia/scripts/tiempos_desde_narracion.py 002-saqueo-patriota
@@ -37,11 +37,11 @@ def _escena(n, base, cambios=None):
 # Solo bajan la frase de la gente común que paga más caro (s03, antes del silencio) y la deuda de adentro que
 # también se pagará con el guano (s09, el cierre). «Próximo episodio» va cálido y en toma aparte.
 EMOCION = {  # v5 (A3, con recortes): frases por escena; baja la gente común (s03, antes del silencio) y la ley de 1850 (s09)
-    "s00": _escena(7, S),
+    "s00": _escena(8, S),
     "s01": _escena(20, B),
-    "s02": _escena(21, S),
+    "s02": _escena(20, S),
     "s03": _escena(15, S, {13: Q}),
-    "s04": _escena(16, S),
+    "s04": _escena(17, S),
     "s05": _escena(12, S),
     "s06": _escena(20, S),
     "s07": _escena(13, S),
@@ -54,7 +54,7 @@ CORTES = {"s03": {"13": 2.0}, "s09": {"28": 5.0}}   # s09: el corte antes de «P
 REGRABA = {"s00", "s01", "s02", "s03", "s04", "s06", "s08", "s09"}   # s05 y s07 conservan su toma: el texto es el del v3
 
 
-def frases_del_guion(archivo="guion-v6.md"):
+def frases_del_guion(archivo="guion-v7.md"):
     t = (AQUI / archivo).read_text(encoding="utf-8")
     b = re.split(r"^## ESC (\d+) — (.+)$", t, flags=re.M)
     out = {}
@@ -105,7 +105,7 @@ def main():
         "tipo": "clon de la voz de Gerson",
         "modelo": "eleven_v4",
         "voice_settings": {"stability": 0.65, "similarity_boost": 0.8},
-        "nota": "Generado por narracion_construir.py desde guion-v6.md; no se edita a mano. Una toma por escena "
+        "nota": "Generado por narracion_construir.py desde guion-v7.md; no se edita a mano. Una toma por escena "
                 "(scripts/narracion.py); cada frase es [texto con etiquetas de emoción, pausa después en segundos]. "
                 "Ep. 2, con eleven_v4 (como el Ep. 1).",
         "respiro_minimo": 1.0,

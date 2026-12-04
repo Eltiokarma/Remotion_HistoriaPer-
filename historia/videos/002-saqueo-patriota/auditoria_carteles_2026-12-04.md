@@ -155,3 +155,166 @@ SOLAPE nuevos, sin avisos de cara nuevos); `linea_comprobar.py`, `typecheck`, `r
 - **Decisiones de Gerson:** cierres con pared de papelitos, densidad general, BOLSA CERRADA, la pregunta de s05 y el
   `encima` de s08.
 - **Avisos de referencia chica (§24.8):** son de piezas viejas en planos abiertos; quedan como estaban (hay menos que antes).
+
+## Densidad y datos (4 de diciembre, tercera pasada)
+
+Encargo: «Baja los rótulos, pero también tiene que entenderse la idea». La meta era de 8 a 10 rótulos nuevos por minuto y
+no más de 2 o 3 legibles a la vez en cuadro cerrado. Se aplicó el criterio de Mayer:
+
+- **Se queda:** la persona con su cargo la primera vez, la cifra clave, la fecha y el concepto nuevo con su definición.
+- **Sale:** lo que repite la voz, lo secundario y lo decorativo.
+
+No cambió ningún dato. Cada edición lleva el comentario «densidad (3.ª pasada)» en `animatic_escenas.py`. Cuando se
+quitó una pieza del corcho, su lugar quedó reservado (`OCUP`, «ID~») para que el acomodo no corriera lo demás.
+
+Esta pasada no tocó s00 (el gancho), la línea de Quiroz «abusaron» de s02, el V_BONO de s04, el cierre de s09 (de LEY50
+al final) ni las mascotas del final. Esos tramos los rehace otra sesión, con la voz v7.
+
+### Rótulos por escena
+
+Medí con un contador propio sobre `escenas.json`. Cuenta como **nuevo** todo texto que entra en la escena:
+
+- fichas, tiras y fotos con pie;
+- el título de cada ventana y sus textos y etiquetas;
+- las flechas con rótulo;
+- los textos `encima`;
+- las actas.
+
+No cuenta las etiquetas del riel ni las referencias chicas.
+
+El **máximo a la vez** es una estimación. Se muestrea cada 0,25 s con la cámara en su última toma y cuenta el texto en
+cuadro, sin atenuar y de al menos 14 px. «Antes» es la versión de git, con la voz v6. «Después» es el archivo de ahora,
+con la voz v7 en s00, s02 y s04.
+
+| Escena | Nuevos antes | Por minuto antes | Máximo antes | Nuevos después | Por minuto después | Máximo después |
+|---|---:|---:|---:|---:|---:|---:|
+| s00 (no tocada) | 12 | 16,3 | 5 | 13 | 18,1 | 3 |
+| s01 | 17 | 8,8 | 8 | 14 | 7,2 | 8 |
+| s02 | 30 | 16,1 | 7 | 19 | 10,6 | 6 |
+| s03 | 20 | 13,4 | 7 | 15 | 10,1 | 4 |
+| s04 | 25 | 15,9 | 8 | 20 | 12,1 | 6 |
+| s05 | 27 | 17,6 | 8 | 18 | 11,7 | 6 |
+| s06 | 24 | 12,9 | 6 | 18 | 9,7 | 5 |
+| s07 | 22 | 13,6 | 8 | 17 | 10,5 | 6 |
+| s08 | 26 | 14,8 | 10 | 21 | 11,9 | 6 |
+| s09 | 42 | 13,4 | 8 | 34 | 10,8 | 6 |
+| **Total** | **245** | **14,0** | — | **189** | **10,8** | — |
+
+Sin contar s00 ni el cierre de s09, el episodio queda en unos 10,4 rótulos nuevos por minuto. Cómo leer los máximos:
+
+- **No llegan a 2 o 3.** Los máximos que siguen altos son esquemas: los tres pasos de V_VALLE, la cadena Estado →
+  consignatario → compradores de V_CONSIG y las barras de V_BONO. Sus partes se leen como una sola figura con
+  etiquetas junto a su referente, no como rótulos sueltos.
+- **El 8 de s01** sale del tablero del Ep. 1 en plano abierto: son 23 piezas de otro episodio y se ven chicas.
+- **El 6 de s05 a t = 0** son piezas que vienen de s04.
+- **s04 sube con la voz v7.** Su voz es más larga, y el rótulo del abogado lo agregó la otra sesión.
+
+### Qué se quitó y por qué la idea se sigue entendiendo
+
+- **s01**
+  - **Qué se quitó:** PROCLAMA, ACREEDOR y el rótulo de la flecha élite → erario.
+  - **Por qué se entiende:** la voz lo dice, y quedan las fichas con cargo y la flecha.
+  - **El final del tramo pasa a 1849.** La toma de sobrevuelo, el rótulo «EL CAMINO: DE 1820 A 1849» y el cuervo M2 van
+    sobre la marca de 1849.
+- **s02**
+  - **Flechas sin rótulo:** San Martín → Monteagudo, vecinos → Monteagudo y Monteagudo → iglesias. La relación la da la
+    flecha, y la ficha IGLESIAS lleva su fuente («SEGÚN EL FOLLETO · Q, P. 131, N. 5»).
+  - **V_VALLE:** cuatro rótulos se juntan en uno, «SECUESTRADAS: ≈ 2 MILLONES DE PESOS · Q, P. 131», arriba y grande.
+  - **Fuera:** REALISTAS, PREMIO y la etiqueta «reservas de plata en barras» de V_COCHRANE.
+  - **Se mantienen:** los tres pasos (tomar, no vender, premiar), que cierran el párrafo.
+- **s03**
+  - **Tudor:** la tira dice solo «CARTA DEL 3 DE MAYO DE 1824: LLAMA «INVASORES» A SAN MARTÍN». Se quitó la flecha
+    «invasores» que apuntaba a Bolívar.
+  - **Fuera:** RELEVO, T_CREDITO y «el último bastión realista».
+  - **V_CALLAO:** queda «BOLÍVAR CONFISCA BIENES».
+  - **Flecha congreso → Bolívar:** va sin rótulo. La ficha del premio ya dice qué recibe.
+- **s04**
+  - **Fuera:** «segunda pasada…», la línea repetida del interés, P_TRATO, SEGUN_AC, LF_ACUSA y la flecha «LO DEPONE,
+    1823».
+  - **Por qué se entiende:** el estado «acusada» de la flecha ya muestra «SEGÚN LA ACUSACIÓN»; La Fuente queda en el
+    plano con Riva y el Congreso.
+  - **V_BONO:** £100 y el 6 % salen cuando entra la usura, y dejan solo DEBE 100 / RECIBE 75.
+- **s05**
+  - **Fuera:** NOENTREGO, BOL_ANSIOSO, «fines de 1825…», TRATOS5 y las etiquetas de los montones de monedas.
+  - **La mitad** se ve en las monedas y la dice la voz.
+  - **El medallón de Quiroz** lleva la idea: «SEGÚN QUIROZ: SE ENRIQUECEN CON COMISIONES Y TRATOS IMPROPIOS · Q,
+    P. 140». La tira A30 sale cuando entra el medallón, para no taparse con él.
+  - **La pregunta** va en un solo rótulo de dos líneas.
+- **s06**
+  - **V_MAR:** queda solo «27 MILLONES DE DÓLARES EN PLATA Y ORO», con la fuente chica (cónsul Ricketts, Q, p. 142).
+  - **Sin rótulo:** las flechas de los pasos 2 y 3 y la de «el impuesto no llega».
+  - **Fuera:** el texto del muelle.
+  - **La ley de aduanas** queda en una ficha: «PENA DE MUERTE — AL ADUANERO QUE AYUDE AL CONTRABANDO».
+- **s07**
+  - **Fuera:** URGENCIA, T_SOBORNOS y VIDAL_FIRME.
+  - **Sin rótulo:** dos flechas.
+  - **El medallón** lleva la idea: «SEGÚN QUIROZ: SOBORNOS A LAS MÁS ALTAS AUTORIDADES · Q, P. 165».
+- **s08**
+  - **V_CONSIG:** un rótulo, «COBRA COMISIÓN Y LE CARGA LOS GASTOS AL ESTADO». El adelanto y el 1 % salen antes, y se
+    quitó «hasta el doble».
+  - **SOMB1** junta las dos sombras: «VENDE Y LLEVA LAS CUENTAS Y ADEMÁS LE PRESTA». Fuera SOMB2 e INV1846.
+  - **V_CLAY:** fuera la línea de los propios papeles. La dice la voz.
+- **s09, antes de LEY50**
+  - **V_CANJE:** fuera «bonos viejos» y «bonos nuevos · el principal».
+  - **Quedan:** los 23 años, la deuda reconocida, «casi el doble» y «la mitad del guano».
+  - **Sin rótulo:** dos flechas.
+  - **V_CUENTA:** sin título y sin texto dentro de las barras. Quedan los periodos con su porcentaje, y la fuente pasa
+    a chica.
+  - **ARREGLADO:** dice «LONDRES — LA BOLSA VUELVE A ABRIRSE PARA EL PERÚ», con el sello «ARREGLADO · 1849».
+
+Cada párrafo sigue cerrando con su idea legible de un vistazo. Lo comprobé en cuadros sueltos (19 cuadros de s01 a
+s09):
+
+- V_VALLE;
+- la tira de Tudor;
+- BOLÍVAR CONFISCA;
+- V_BONO;
+- el medallón de s05;
+- la pregunta de s05;
+- los 27 millones;
+- PENA DE MUERTE;
+- el medallón de s07;
+- V_CONSIG;
+- SOMB1;
+- SOLOSI;
+- V_CUENTA.
+
+### Datos (decisión de Gerson: «1849, no verifiques esos cargos, si Tudor llama a San Martín, solo a él…»)
+
+- **1849:** el tramo del episodio termina en 1849 (riel de s01, cuervo y sello ARREGLADO). La ley del 16 de marzo de
+  1850 conserva su fecha.
+- **Cargos de Cochrane, Monteagudo, García del Río y Bolívar:** quedan como estaban, sin marca, por decisión de Gerson.
+- **Tudor:** Quiroz, p. 135, n. 18. La carta del 3 de mayo de 1824 habla de «los invasores que vinieron a proclamar la
+  libertad y la independencia». Apunta solo a San Martín.
+- **«El mayor millonario de la república»:** p. 165. Es una paráfrasis de Quiroz sobre las memorias de Vidal, no una cita
+  textual. No hay rótulo con esa frase.
+- **El «habría» de Gibbs:** p. 178, no 179. Quiroz dice que Gibbs «solo habría aceptado pagar si esta comisión estaba
+  claramente justificada y sustentada ante el gobierno peruano». La ficha SOLOSI lleva «SEGÚN QUIROZ, P. 178».
+- **Osma y Barreda (diciembre de 1848) y Murrieta:** también en la p. 178. Las subs de ENCARGO y MURRIETA quedan en
+  «Q, P. 178».
+- **El «premio» no revelado y «más que duplicaron»:** p. 179.
+- **«EL PRINCIPAL»:** no aparece en Quiroz. Se quitó el rótulo.
+- **Ley de Aduanas:** Quiroz no nombra una «Ley de Aduanas». En la p. 144 dice que había pena de muerte para los
+  oficiales de aduana que ayudaran al contrabando y que «rara vez» se aplicaba. La ficha quedó «PENA DE MUERTE / AL
+  ADUANERO QUE AYUDE AL CONTRABANDO · Q, P. 144».
+- **La Fuente, prefecto (1828 frente a 1831):** Quiroz lo pone de prefecto de Arequipa «a finales de la década de 1820»
+  (p. 142). El informe de Barrère es del 4 de abril de 1831 (p. 143, n. 36). Las dos fechas se sostienen: 1828 es la
+  posición aproximada en el riel y 1831 es la fecha del informe. No se cambió nada.
+- **27 millones, según el cónsul Ricketts:** p. 142.
+
+### Comprobaciones
+
+| Comprobación | Resultado |
+|---|---|
+| `animatic_construir.py` | Código 0: 314 anclas, «ninguna entra antes de ser nombrada» |
+| `npm run -s typecheck` | En verde |
+| `npm run -s reglas` | En verde |
+| `validar.ts 002-saqueo-patriota` | «Todo en orden» |
+| `linea_comprobar.py` | **Falla.** `linea.json` ya apunta a `guion-v7.md` (cambio de la otra sesión) y el script no encuentra el bloque `**VO:** … **Línea:**` con el formato nuevo. No es de esta pasada. |
+
+### Para la sesión del motor o de `linea.json`
+
+- **El riel termina en 1850.** Tanto el riel como el riel de cuadro llegan a 1850 porque `linea.json` llega hasta ahí
+  por la ley. Si se quiere que el tramo visible acabe en 1849, se cambia allí.
+- **`linea_comprobar.py`:** hay que adaptarlo al formato de `guion-v7.md`.
+- **Avisos de referencia chica en s00:** el aviso «Q, P. 139» de MITAD (2,1 px) es de la ficha nueva del gancho.

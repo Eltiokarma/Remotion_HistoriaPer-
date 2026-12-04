@@ -1,6 +1,6 @@
 {
  "episodio": "002-saqueo-patriota",
- "guion": "guion-v6.md",
+ "guion": "guion-v7.md",
  "version": "v5 · 2026-12-01 · manuscrito, sin aprobar · con la pasada de fe (revision_manuscrito_v5_fe.md) · A3 (2026-12-02): recortes de la fe aplicados; sin h-sucre ni h-vizcarra; el sello de los comisionados, sin voz propia, después de La Fuente 1843 (orden de años)",
  "esquema": "DIRECCION_EXPEDIENTE.md §17.2. Extensiones propuestas (si el constructor no las lee, puede ignorarlas): tramos[].px_por_ano, hitos[].escena, hitos[].bando, hitos[].verificar, la fecha «fuera» y la lista «mascotas».",
  "desde": 1777,
@@ -19,7 +19,7 @@
   "acusado": "almagre rayado · ACUSADO (propuesta, decide Gerson)",
   "ninguno": "sin color: testigo, autoridad o perjudicado"
  },
- "regla_ancla": "Una pieza entra en la palabra de su ancla_voz o hasta 0,5 s después; el constructor debe fallar si entra antes. Las anclas son subcadenas exactas de la voz de guion-v5.md (sin marcas de pausa ni comentarios).",
+ "regla_ancla": "Una pieza entra en la palabra de su ancla_voz o hasta 0,5 s después; el constructor debe fallar si entra antes. Las anclas son subcadenas exactas de la voz de guion-v7.md (sin marcas de pausa ni comentarios).",
  "fecha": "Año, año-mes o año-mes-día. «fuera» = la pieza no cuelga del riel (medallón de Quiroz, preguntas, la palabra del episodio, vistas).",
  "tramos": [
   {
@@ -87,27 +87,12 @@
    "hasta": null,
    "carril": "arriba",
    "piezas": [
-    "cifra-1200000-libras",
-    "balanza-libra-pesos"
+    "cifra-1200000-libras"
    ],
-   "ancla_voz": "un millón doscientas mil libras esterlinas",
-   "fuente": "Q, p. 137; p. 165 (5 pesos por libra)",
+   "ancla_voz": "su primer préstamo extranjero",
+   "fuente": "Q, p. 137 (la cifra solo en pantalla desde el guion v7)",
    "bando": null,
    "verificar": null
-  },
-  {
-   "id": "h-abogado-1823",
-   "escena": "s00",
-   "fecha": "1823-02-20",
-   "hasta": null,
-   "carril": "arriba",
-   "piezas": [
-    "silueta-abogado",
-    "recorte-lincolns-sun"
-   ],
-   "ancla_voz": "Un abogado de la Corona británica",
-   "fuente": "Q, p. 138 y n. 25 (Quiroz traduce «Mr. Solicitor General» por «procurador general»; el cargo es uno de los Law Officers of the Crown, adjunto del Attorney General: «Solicitor General for England and Wales», Wikipedia, vía buscador; ver fuentes.md, «Cotejo del 3 de diciembre de 2026»)",
-   "bando": null
   },
   {
    "id": "h-75-de-100",
@@ -118,8 +103,23 @@
    "piezas": [
     "cien-monedas"
    ],
-   "ancla_voz": "recibía setenta y cinco",
+   "ancla_voz": "recibe setenta y cinco",
    "fuente": "Q, p. 138, n. 25",
+   "bando": null,
+   "verificar": null
+  },
+  {
+   "id": "h-lima-gancho",
+   "escena": "s00",
+   "fecha": "1821",
+   "hasta": "1822",
+   "carril": "abajo",
+   "piezas": [
+    "hacienda-confiscada-gancho",
+    "cita-causa-patriota"
+   ],
+   "ancla_voz": "Adentro, en Lima",
+   "fuente": "Q, p. 130 (San Martín y Monteagudo expropiaron «en el periodo 1821-1822»; «abusaron de la expropiación, las corruptelas y el crédito externo e interno en nombre de la causa patriota»); p. 131",
    "bando": null,
    "verificar": null
   },
@@ -132,7 +132,7 @@
    "piezas": [
     "marca-1825"
    ],
-   "ancla_voz": "Con un segundo préstamo",
+   "ancla_voz": "sumando ese préstamo y el siguiente",
    "fuente": "Q, p. 139",
    "bando": null,
    "verificar": null
@@ -146,7 +146,7 @@
    "piezas": [
     "sello-impago-1826"
    ],
-   "ancla_voz": "casi de inmediato dejó de pagar",
+   "ancla_voz": "el Perú dejó de pagar",
    "fuente": "Q, pp. 136 y 140; V, p. 11",
    "bando": null,
    "verificar": null
@@ -834,6 +834,20 @@
    "fuente": "Q, p. 138, n. 25",
    "bando": null,
    "verificar": null
+  },
+  {
+   "id": "h-abogado-1823",
+   "escena": "s04",
+   "fecha": "1823-02-20",
+   "hasta": null,
+   "carril": "arriba",
+   "piezas": [
+    "silueta-abogado",
+    "recorte-lincolns-sun"
+   ],
+   "ancla_voz": "un abogado de la Corona británica",
+   "fuente": "Q, p. 138 y n. 25 (Quiroz traduce «Mr. Solicitor General» por «procurador general»; el cargo es uno de los Law Officers of the Crown, adjunto del Attorney General: «Solicitor General for England and Wales», Wikipedia, vía buscador; ver fuentes.md, «Cotejo del 3 de diciembre de 2026»)",
+   "bando": null
   },
   {
    "id": "h-usura",
@@ -2096,7 +2110,7 @@
    "escena": "s00",
    "quien": "gato",
    "escalon": 1,
-   "despues_de": "¿Cómo nace endeudado un país que acaba de liberarse?",
+   "despues_de": "En mil ochocientos veintiséis, el Perú dejó de pagar",
    "funcion": "relaja",
    "que_hace": "roba una moneda de las veinticinco apartadas y la esconde bajo la chistera"
   },

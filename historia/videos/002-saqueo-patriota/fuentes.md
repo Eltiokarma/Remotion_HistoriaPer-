@@ -584,3 +584,36 @@ Las piezas que seguían con sustituto o como ficha sin foto (detalle, escena y f
 | `vox-ep2-v8-periodico-hoja.png` | `9d8cc507-983d-4e57-8a04-a03ecc3998e2` | Lo mismo, solo dos columnas de un periódico de Londres de 1823, la cabecera en tipos ilegibles y un párrafo subrayado en ocre. «NO pictures, NO illustrations, NO buildings, NO towers, NO bridges, NO coat of arms, NO crown» | `recorte-lincolns-sun-1823`, `recorte-periodico-1823-corto` | 2 | El diario y la fecha: Q, p. 138, n. 25 (*Lincoln's Sun*, 20 de febrero de 1823). La pieza no reproduce ese diario (no se vio un ejemplar): es un periódico genérico sin texto; si se nombra, lo escribe Remotion. Formato de la cabecera de 1823, sin cotejo |
 
 Sin banderas, enseñas, texto, letras ni números en las piezas usadas (revisado a ojo sobre gris).
+
+## Recursos v9 (4 de diciembre de 2026): el cierre, la ley de 1850 y las mascotas que se llevan el dinero
+
+Detalle, medidas y fragmento para el animatic en [`recursos_v9.md`](recursos_v9.md). **Toda pieza es RECREACIÓN**, generada
+con `gpt_image_2_6` vía Higgsfield (`quality: high`, fondo transparente), en el plan de la cuenta del canal. **Licencia:**
+términos de Higgsfield para las salidas de `gpt_image_2_6`; uso comercial `[VERIFICAR antes de publicar]`, como el resto del
+expediente. Las mascotas son diseño propio del canal; las únicas referencias son hojas nuestras ya registradas (ciclos v6 del
+Ep. 1, `005…/ciclos_v6.md`). Ninguna fuente gráfica de terceros.
+
+| Hoja original | Trabajo | Referencias | Piezas | Créditos |
+|---|---|---|---|---|
+| `…/mascotas/hojas-v9/gato-cuatro-patas.png` | `299254f1-0296-40cc-a37c-bd3b65908a4f` | `867115a4-…` (gato-camina v6), `2161aa7e-…` (gato-cola v6) | `figuras/v7/gato-cuatro-patas-{der,izq}/` | 3,25 |
+| `…/mascotas/hojas-v9/gato-sigilo.png` | `2442337a-c8c1-445b-8eb9-48356631ff24` | `68884e9f-…` (la descartada), `867115a4-…` | `figuras/v7/gato-sigilo-{der,izq}/` | 3,25 |
+| `…/mascotas/hojas-v9/gato-sigilo-descartada.png` | `68884e9f-7512-4586-ae1e-6d545fa0c1d8` | `867115a4-…` | ninguna (levantaba poco las piernas) | 3,25 |
+| `…/mascotas/hojas-v9/gato-arrastra-bolsa.png` | `16547403-0933-432a-9ee6-08e932e7de35` | `867115a4-…`, `2161aa7e-…` | `figuras/v7/gato-arrastra-bolsa-{der,izq}/` | 3,25 |
+| `…/mascotas/hojas-v9/cuervo-arrastra-bolsa.png` | `1505feec-8834-41a5-9b03-b9eb6a6ec6c5` | `9ed80934-…` (cuervo-camina v6), `4d091ea1-…` (cuervo-roba v6) | `figuras/v7/cuervo-arrastra-bolsa-{der,izq}/` | 3,25 |
+| `imagenes/higgsfield/v9/hojas/ley-1850-hoja.png` | `ed404c3a-e078-4b4b-a67f-98e1271bd66b` | ninguna | `imagenes/higgsfield/v9/ley-1850-documento.png` | 2 |
+
+Las bolsas y las monedas son una metáfora de pantalla (el dinero que se llevan), no un objeto documentado.
+
+**La ley del documento.** Es una hoja impresa genérica de 1850, **sin texto legible** generado: encabezado, artículos y
+párrafo final son textura de imprenta; la firma es una rúbrica de lazos sin letras. Lo legible lo escribe Remotion:
+
+- `LEY · 16 DE MARZO DE 1850`: Q, p. 170 y n. 111 («la ley del 16 de marzo de 1850»; «Ley de la consolidación, El Peruano,
+  23, n.° 23, 16 de marzo de 1850»).
+- `RAMÓN CASTILLA` al pie de la rúbrica: Q, p. 161 («Del Río colaboró estrechamente con Castilla en la promulgación de la ley
+  de consolidación de la deuda interna»); el guion del Ep. 3 (`003…/guion-v4.md`, ESC 1): «En el gobierno de Ramón Castilla se
+  dio la ley de mil ochocientos cincuenta». Manuel del Río ya no era ministro: renunció en julio de 1849 (Q, p. 161, n. 91).
+  **El ministro que refrendó la ley no consta en Quiroz** `[VERIFICAR]` contra *El Peruano* del 16-III-1850, igual que la
+  fórmula exacta del encabezado («EL PRESIDENTE DE LA REPÚBLICA…»), que no sale en pantalla hasta cotejarla.
+- **Echenique no firmó esta ley** (asumió en 1851; Q, p. 168). Si va la tarjeta `LA COBRÓ ECHENIQUE · 13 800 EN VALES`: Q,
+  p. 176, n. 126 («se le concedieron oficialmente 13.800 pesos en vales»). La decide Gerson.
+- El escudo con banderas de la viñeta no se cotejó con la de *El Peruano* de 1850.
