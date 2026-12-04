@@ -2,7 +2,7 @@
 
 Los textos de esta carpeta son monografías, no las [fichas de selección de temas](../estado.md). La meta es 100 monografías en Markdown, cada una con 8–10 páginas de cuerpo sin contar bibliografía ni acta, con investigación documental y dos lecturas. **Los únicos trabajos que cuentan son los que aparecen en la tabla de entregas.** El banco de fichas no suma al total de esta etapa.
 
-**Total verificado: 57 de 100 monografías.**
+**Total verificado: 59 de 100 monografías.**
 
 ## Primera tanda
 
@@ -33,6 +33,8 @@ La prueba de extensión usa papel A4, márgenes de 2,5 cm, Times de 12 puntos, i
 | FEH010 | [Los diez centavos del café y el costo de guardar una cosecha en Colombia, 1927–1940](010-cafe-fondo-colombia.md) | 10 | [Acta](revision/FEH010.md) |
 | FEH011 | [Quién vendía el salitre de Chile cuando una oficina volvía a trabajar](011-salitre-comprador-unico.md) | 9 | [Acta](revision/FEH011.md) |
 | FEH012 | [La cuenta que acompañó la nacionalización del cobre chileno](012-cobre-indemnizacion-chile.md) | 10 | [Acta](revision/FEH012.md) |
+| FEH013 | [Del pozo de Lago Agrio al primer embarque en Balao](013-petroleo-oriente-balao.md) | 9 | [Acta](revision/FEH013.md) |
+| FEH014 | [Quién adelantaba el dinero y quién compraba el racimo en el Ecuador bananero](014-banano-credito-carretera.md) | 9 | [Acta](revision/FEH014.md) |
 | FEH021 | [El café en el camino de Santos](021-cafe-camino-y-ferrocarril.md) | 9 | [Acta](revision/FEH021.md) |
 | FEH022 | [La tierra que un vecino declaró en Araraquara](022-tierra-declarar-no-es-comprar.md) | 9 | [Acta](revision/FEH022.md) |
 | FEH023 | [La cuenta del barracón en la Amazonía brasileña](023-caucho-cuenta-del-barracon.md) | 8 | [Acta](revision/FEH023.md) |
