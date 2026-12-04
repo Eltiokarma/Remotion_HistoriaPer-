@@ -2,7 +2,7 @@
 
 Los textos de esta carpeta son monografías, no las [fichas de selección de temas](../estado.md). La meta es 100 monografías en Markdown, cada una con 8–10 páginas de cuerpo sin contar bibliografía ni acta, con investigación documental y dos lecturas. **Los únicos trabajos que cuentan son los que aparecen en la tabla de entregas.** El banco de fichas no suma al total de esta etapa.
 
-**Total verificado: 41 de 100 monografías.**
+**Total verificado: 43 de 100 monografías.**
 
 ## Primera tanda
 
@@ -50,6 +50,8 @@ La prueba de extensión usa papel A4, márgenes de 2,5 cm, Times de 12 puntos, i
 | FEH065 | [El impuesto que llegaba al cafetal. Haití y el diagnóstico fiscal de 1949](065-impuesto-cafe-haiti.md) | 8 | [Acta](revision/FEH065.md) |
 | FEH066 | [Dos barcos, dos reglas para la carga que llega a Puerto Rico](066-cabotaje-puerto-rico.md) | 10 | [Acta](revision/FEH066.md) |
 | FEH067 | [Diez años para retirar un crédito contributivo en Puerto Rico](067-credito-936-puerto-rico.md) | 9 | [Acta](revision/FEH067.md) |
+| FEH068 | [La zona franca que nació junto a un negocio azucarero](068-zona-franca-la-romana.md) | 10 | [Acta](revision/FEH068.md) |
+| FEH069 | [La última zafra de San Cristóbal y la deuda que quedó por pagar](069-ultima-zafra-san-cristobal.md) | 9 | [Acta](revision/FEH069.md) |
 | FEH081 | [El acreedor que cobraría en tierra](081-bonos-por-tierra.md) | 10 | [Acta](revision/FEH081.md) |
 | FEH082 | [Del corral de la pampa al mostrador británico](082-carne-frio.md) | 9 | [Acta](revision/FEH082.md) |
 | FEH083 | [El frasco de Fray Bentos](083-frasco-fray-bentos.md) | 10 | [Acta](revision/FEH083.md) |
