@@ -3,6 +3,12 @@
 **Investigación de fondo · Perú · 1869–1877, con una mirada al comercio posterior**  
 **Pregunta:** ¿Qué decidió el Gobierno cuando rechazó el reclamo del municipio y eligió el emplazamiento de la estación de Puno, y hasta dónde se pueden demostrar sus efectos?
 
+## Antes de entrar al caso
+
+Puno está a orillas del Titicaca. Para situar la discusión, conviene seguir el corredor en sentido contrario al de un tren que llega desde Arequipa: desde Puno, en el altiplano, se cruzaba la cordillera hacia Arequipa y, desde allí, se podía continuar al puerto de Mollendo. La vía Mollendo–Arequipa entró al tráfico en 1871 [3, p. 183; 5, p. 260]. La extensión hacia Puno se incorporaba a un comercio que ya movía lana y otros productos con animales de carga. El lago tampoco empezó a navegarse con el tren: cuando se discutió el emplazamiento, Puno ya había recibido un vapor armado junto a la orilla [3, pp. 182–184; 8, p. 228, n. 1].
+
+En esa decisión intervinieron tres partes: el municipio, que reclamaba la facultad de elegir dónde recibir la vía; el empresario ferroviario, que proponía el lugar; y el Gobierno nacional, que financiaba la línea y resolvía con asesoría de ingenieros. El punto importaba porque un tren no llevaba por sí solo un bulto hasta el barco, la tienda o el depósito. El **transbordo** es ese paso de un medio de transporte a otro. Elegir la estación era también decidir dónde empezaría ese tramo que quedaba por hacer [1; 6].
+
 ## 1. El país pagaba la vía; la ciudad recibía la estación
 
 El 24 de junio de 1873, una resolución expedida en Lima zanjó un desacuerdo sobre el punto donde debía colocarse la estación del ferrocarril de Arequipa a Puno. La Municipalidad del Cercado de Puno había invocado el artículo 44 de la antigua ley de municipalidades para reclamar la facultad de elegir el lugar. El Gobierno le negó esa facultad: la vía no era local, se construía con fondos fiscales y, según el informe de la Junta Central de Ingenieros, el lugar escogido por el empresario reunía condiciones para la estación. La aprobación no fue lisa y llana, porque exigió modificar las curvas de entrada y salida. Se resolvieron, por tanto, dos asuntos distintos en un mismo acto: quién podía escoger el sitio y con qué condiciones podía construir allí [1, p. 15].
