@@ -97,6 +97,8 @@
 
 ### Qué significan los soles en el expediente Novoa
 
+> **Sustituido el 4 de diciembre de 2026.** Este párrafo (143 soles por peso, por precios de EE. UU.) ya no manda: Gerson eligió la equivalencia **por sueldos** del Ep. 1, 92–108 soles por peso → `≈ 46–65 MILLONES DE SOLES DE HOY*` (ver la sección «Soles de hoy por sueldos» al final y el cotejo, §4). Se deja como historial.
+
 La unidad de partida es el peso nominal. Q, p. 546, nota al cuadro A.3, equipara el peso del siglo XIX a ocho reales y a un dólar de la época. Se conserva la referencia aproximada de **143 soles de 2026 por peso de 1852** adoptada en este episodio. Con la tabla histórica de precios de EE. UU. del proyecto se usa un multiplicador redondeado de 42. La venta interbancaria del BCRP del 17 de noviembre de 2026 fue 3,412 soles por dólar. El producto es 143,304. Los 500 000–600 000 pesos pedidos equivalen con el factor redondeado a 71,5–85,8 millones. En pantalla se redondean a múltiplos de cinco millones: **≈ 70–85 millones**. Se rotula como cálculo propio y solo junto al pedido de Elías. [Cuadro de Quiroz](../../bibliografia/quiroz-2013-texto/Parte_06_PDF_515-616.md#pagina-546) · [Serie de venta interbancaria del BCRP, PD04638PD](https://estadisticas.bcrp.gob.pe/estadisticas/series/diarias/resultados/PD04638PD)
 
 **Control del orden de magnitud.** Se enlazaron las dos series de Minneapolis en el año 1913. La larga da 25 para 1852 y 29,7 para 1913. La moderna da 9,9 para 1913. El IPC-U de octubre de 2026 fue 337,511. La cuenta alternativa (29,7 ÷ 25) × (337,511 ÷ 9,9) × 3,412 da unos 138 soles por peso, dentro del intervalo editorial de 137–148. Las cifras anteriores a 1913 son reconstrucciones. Esta comparación aproxima poder adquisitivo a partir de precios de EE. UU. [Minneapolis, serie larga](https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-) · [Minneapolis, serie desde 1913](https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-) · [BLS, octubre de 2026](https://www.bls.gov/news.release/archives/cpi_11102026.htm)
@@ -561,6 +563,8 @@ Se usa en la hoja del reclamo de Novoa (versión F del animatic de la escena 3).
 
 ## Conversión aproximada de pesos de 1852 a soles de hoy (21 de noviembre de 2026)
 
+> **Sustituida el 4 de diciembre de 2026** por la sección «Soles de hoy por sueldos» (al final). Se deja como historial; sus cifras no van en pantalla.
+
 Pedido de Gerson: que en la carta de Elías (escena 3, plano 3.2) se vea lo que pedía también en soles de hoy, para que después se pueda medir lo que aprobó Torrico. En pantalla: «≈ 70–85 millones de soles de hoy*» y la nota «* conversión aproximada».
 
 **Cálculo**, en tres pasos:
@@ -727,3 +731,13 @@ están en R2, no en git.
 
 Todo lo anterior es **recreación**: no son imágenes de época. Los retratos de Commons solo se usaron como referencia de
 identidad, y su licencia está en «Retratos».
+
+## Soles de hoy por sueldos (4 de diciembre de 2026)
+
+Decisión de Gerson: los soles de hoy se calculan por sueldos, como en el Ep. 1, y no por precios de EE. UU. Quiroz no da un sueldo de trabajador para 1852, así que se usa la razón del Ep. 1 (opción A del cotejo, `auditoria_guion_cotejo_2026-12-04.md` §4): 200 pesos al año de sueldo (Q, p. 85, década de 1750) frente a la remuneración mínima minera de hoy, 1537,50 soles por 12 o 14 pagos (18 450 a 21 525 soles al año). Da **92 a 108 soles por peso** (`../005-la-plata-y-el-mercurio/equivalencia_pesos_soles_2026-12-03.md`).
+
+| Monto en pesos | Cálculo | En pantalla |
+|---|---|---|
+| 500 000–600 000 (pedido de Elías, ESC 3) | 500 000 × 92,25 = 46,1 M; 600 000 × 107,63 = 64,6 M | `≈ 46–65 MILLONES DE SOLES DE HOY*` |
+
+Nota en pantalla: `* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO`. Es la única cifra en soles del episodio (guion v6, ESC 3) y va en el respiro que sigue a la cifra en pesos. Usar un sueldo de la década de 1750 para 1852 es una aproximación nuestra: por eso va como cálculo propio y en rango.

@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **94** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **100** · 🔄 en curso: **14** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -150,9 +150,15 @@ gantt
   Ep. 5 · Recursos de El contrato Dreyfus por escena :done, ep5listarecursosdreyfus, 2026-12-04, 1d
   Inventarios de los tramos V a X y del epílogo :done, serieinventariostramosvepilogo, 2026-12-04, 1d
   Eps. 4 y 5 · Primer lote de ambientes y efecto ferroviario :done, serieep45sonidoshiggsfield, 2026-12-04, 1d
+  Ep. 3 · Prueba de voz ElevenLabs v4 (tomas A, B, C) :done, e3vozelevenv4prueba, 2026-12-04, 1d
+  Ep. 3 · Efectos y ambiente en Higgsfield :done, e3sonidohiggsfield, 2026-12-04, 1d
+  Ep. 3 · Recursos v5 expresiones, ciclos, utilería y fondos :done, e3recursosv5, 2026-12-04, 1d
+  Ep. 3 · Gallinazos transición de 8 s y animación de 15 s :done, e3gallinazos, 2026-12-04, 1d
+  Ep. 3 · Música por estados con ausencias :done, e3musicav5, 2026-12-04, 1d
+  Serie · Skill producir-episodio (agentes en paralelo) :done, serieskillproducirepisodio, 2026-12-04, 1d
 ```
 
-Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado).
+Sin fecha (30): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-guion-v6` (🔄 en curso), `e3-voz-v6` (⏳ pendiente).
 
 ## Tareas
 
@@ -991,6 +997,54 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Siete tomas de Mirelo en Higgsfield. Los cuatro MP3 de producción quedan por debajo del límite de 2 MB por archivo. Licencia comercial pendiente de verificar.
   - Evidencia: [higgsfield/amb-rada.mp3](historia/public/videos/004-el-lavado/sonido/higgsfield/amb-rada.mp3) · [higgsfield/amb-banquete.mp3](historia/public/videos/006-el-contrato-dreyfus/sonido/higgsfield/amb-banquete.mp3) · [higgsfield/amb-muelle.mp3](historia/public/videos/006-el-contrato-dreyfus/sonido/higgsfield/amb-muelle.mp3) · [higgsfield/golpe-riel.mp3](historia/public/videos/006-el-contrato-dreyfus/sonido/higgsfield/golpe-riel.mp3) · [004-el-lavado/fuentes.md](historia/videos/004-el-lavado/fuentes.md) · [006-el-contrato-dreyfus/fuentes.md](historia/videos/006-el-contrato-dreyfus/fuentes.md)
+- [x] **Ep. 3 · Prueba de voz ElevenLabs v4 (tomas A, B, C)** `e3-voz-eleven-v4-prueba` — ✅ hecho
+  - Entregable: Tres tomas de la apertura medidas con whisper y F0; Gerson elige la B (calmado y lento).
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Voz «Joder Jolines» en Higgsfield, modelo elevenlabs_v4.
+  - Evidencia: [003-la-deuda-defraudada/voz_eleven_v4_prueba_2026-12-04.md](historia/videos/003-la-deuda-defraudada/voz_eleven_v4_prueba_2026-12-04.md)
+- [x] **Ep. 3 · Efectos y ambiente en Higgsfield** `e3-sonido-higgsfield` — ✅ hecho
+  - Entregable: 14 efectos y un ambiente de Congreso, con variantes elegidas por medida.
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Licencia de Higgsfield en [VERIFICAR].
+  - Evidencia: [003-la-deuda-defraudada/recursos_sonido_2026-12-04.md](historia/videos/003-la-deuda-defraudada/recursos_sonido_2026-12-04.md)
+- [ ] **Ep. 3 · Guion v6: recorte, gancho de YouTube, seis auditorías y árbitro** `e3-guion-v6` — 🔄 en curso
+  - Entregable: guion-v6.md (≈ 12:40 de voz), arbitraje y fe del escribano.
+  - Depende de: `e3-auditoria-chatgpt`
+  - Prevista: — · Real: 2026-12-04 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Falta la fe del escribano y el cotejo de las frases cambiadas.
+  - Evidencia: [003-la-deuda-defraudada/guion-v6.md](historia/videos/003-la-deuda-defraudada/guion-v6.md) · [003-la-deuda-defraudada/arbitraje_guion_2026-12-04.md](historia/videos/003-la-deuda-defraudada/arbitraje_guion_2026-12-04.md) · [003-la-deuda-defraudada/gancho_youtube_2026-12-04.md](historia/videos/003-la-deuda-defraudada/gancho_youtube_2026-12-04.md)
+- [x] **Ep. 3 · Recursos v5: expresiones, ciclos, utilería y fondos** `e3-recursos-v5` — ✅ hecho
+  - Entregable: Más cuadros por personaje y hojas de contacto.
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Retoques pendientes: banda de Elías, nota musical de funcionario-aprueba 08, cordillera del Callao.
+  - Evidencia: [003-la-deuda-defraudada/recursos_v5.md](historia/videos/003-la-deuda-defraudada/recursos_v5.md)
+- [x] **Ep. 3 · Gallinazos: transición de 8 s y animación de 15 s** `e3-gallinazos` — ✅ hecho
+  - Entregable: Del grabado de 1855 a nuestro estilo y animación en el mismo estilo.
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [003-la-deuda-defraudada/gallinazos_2026-12-04.md](historia/videos/003-la-deuda-defraudada/gallinazos_2026-12-04.md)
+- [x] **Ep. 3 · Música por estados con ausencias** `e3-musica-v5` — ✅ hecho
+  - Entregable: 13 piezas recortadas y su plan.
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Licencia de ElevenLabs Music en [VERIFICAR].
+  - Evidencia: [003-la-deuda-defraudada/musica_v5_2026-12-04.md](historia/videos/003-la-deuda-defraudada/musica_v5_2026-12-04.md)
+- [ ] **Ep. 3 · Voz final de la v6 (ElevenLabs v4, toma B)** `e3-voz-v6` — ⏳ pendiente
+  - Entregable: Ocho tomas, −16 LUFS, cotejo con whisper y tiempos por frase.
+  - Depende de: `e3-guion-v6`
+  - Prevista: — · Real: 2026-12-04 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [003-la-deuda-defraudada/narracion_construir.py](historia/videos/003-la-deuda-defraudada/narracion_construir.py) · [003-la-deuda-defraudada/narracion_higgsfield.py](historia/videos/003-la-deuda-defraudada/narracion_higgsfield.py)
+- [x] **Serie · Skill producir-episodio (agentes en paralelo)** `serie-skill-producir-episodio` — ✅ hecho
+  - Entregable: Fases, plantillas de encargo, árbitro y lecciones del Ep. 3.
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Decidido por Gerson el 2026-12-04.
+  - Evidencia: [producir-episodio/SKILL.md](historia/.claude/skills/producir-episodio/SKILL.md) · [producir-episodio/lecciones.md](historia/.claude/skills/producir-episodio/lecciones.md)
 
 ## Máquinas
 
