@@ -3291,7 +3291,7 @@
       "id": "ep3-inventario-recursos-auditado",
       "fase": "e2",
       "titulo": "Ep. 3 · Inventario de recursos y propuestas de título, gancho y miniatura",
-      "entregable": "Lista para elección de Gerson. Incluye 73 recursos visuales y documentales, 20 archivos de sonido, ocho tomas de voz, cinco títulos, tres ganchos y dos miniaturas propuestas.",
+      "entregable": "Lista para revisión de ChatGPT por indicación de Gerson. Incluye 73 recursos visuales y documentales, 20 archivos de sonido, ocho tomas de voz, cinco títulos, tres ganchos y dos miniaturas propuestas.",
       "estado": "hecho",
       "depende_de": [
         "serie-mapa-recursos-por-tramo",
@@ -3313,7 +3313,7 @@
         "render_s": null,
         "maquina": null
       },
-      "nota": "Se aplicaron los veredictos y los controles de la auditoría del 4 de diciembre. La producción de imágenes espera el visto bueno de Gerson."
+      "nota": "Se aplicaron los veredictos y los controles de la auditoría del 4 de diciembre. Por indicación de Gerson, ChatGPT comunicará la aprobación editorial del Ep. 3."
     },
     {
       "id": "serie-biblioteca-referencias-r2-20261204",
@@ -3394,6 +3394,124 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "ep4-lista-recursos-lavado",
+      "fase": "e2",
+      "titulo": "Ep. 4 · Recursos de El lavado por escena",
+      "entregable": "Cinco títulos, tres ganchos, dos miniaturas y fichas de imagen, documentos, sonidos y voz para las nueve escenas.",
+      "estado": "hecho",
+      "depende_de": [
+        "serie-mapa-recursos-por-tramo"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "docs/recursos_serie/ep04_el-lavado.md",
+        "historia/videos/004-el-lavado/fuentes.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "La distinción entre rehabilitar vales y mantener la responsabilidad penal tiene página impresa en Ugarte."
+    },
+    {
+      "id": "ep5-lista-recursos-dreyfus",
+      "fase": "e2",
+      "titulo": "Ep. 5 · Recursos de El contrato Dreyfus por escena",
+      "entregable": "Inventario para el manuscrito v1.1 y los identificadores de sus nueve escenas, con cinco títulos, tres ganchos y dos miniaturas.",
+      "estado": "hecho",
+      "depende_de": [
+        "serie-mapa-recursos-por-tramo"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "docs/recursos_serie/ep05_el-contrato-dreyfus.md",
+        "historia/videos/006-el-contrato-dreyfus/fuentes.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "La crónica contemporánea sitúa la inauguración en Lima y diferencia los cubiertos preparados de los invitados contados por Quiroz."
+    },
+    {
+      "id": "serie-inventarios-tramos-v-epilogo",
+      "fase": "e2",
+      "titulo": "Inventarios de los tramos V a X y del epílogo",
+      "entregable": "Siete listas con fuentes por pieza, referencias exactas, bloques provisionales y opciones de publicación.",
+      "estado": "hecho",
+      "depende_de": [
+        "serie-mapa-recursos-por-tramo"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "docs/recursos_serie/ep06_la-guerra-perdida.md",
+        "docs/recursos_serie/ep07_los-ferrocarriles-por-la-deuda.md",
+        "docs/recursos_serie/ep08_los-emprestitos-de-la-modernizacion.md",
+        "docs/recursos_serie/ep09_los-pactos-secretos.md",
+        "docs/recursos_serie/ep10_el-contrabando-y-las-empresas-del-estado.md",
+        "docs/recursos_serie/ep11_el-estado-capturado.md",
+        "docs/recursos_serie/ep12_la-reforma-y-su-desgaste.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Los números 6–12 son provisionales y las letras de cada lista son bloques de contenido. Falta el guion para hacer producción por escena."
+    },
+    {
+      "id": "serie-ep45-sonidos-higgsfield",
+      "fase": "e2",
+      "titulo": "Eps. 4 y 5 · Primer lote de ambientes y efecto ferroviario",
+      "entregable": "Tres ambientes de 62,5 s cerca de −30 LUFS y un golpe aislado de riel, con controles de nivel y procedencia.",
+      "estado": "hecho",
+      "depende_de": [
+        "ep4-lista-recursos-lavado",
+        "ep5-lista-recursos-dreyfus"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/public/videos/004-el-lavado/sonido/higgsfield/amb-rada.mp3",
+        "historia/public/videos/006-el-contrato-dreyfus/sonido/higgsfield/amb-banquete.mp3",
+        "historia/public/videos/006-el-contrato-dreyfus/sonido/higgsfield/amb-muelle.mp3",
+        "historia/public/videos/006-el-contrato-dreyfus/sonido/higgsfield/golpe-riel.mp3",
+        "historia/videos/004-el-lavado/fuentes.md",
+        "historia/videos/006-el-contrato-dreyfus/fuentes.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Siete tomas de Mirelo en Higgsfield. Los cuatro MP3 de producción quedan por debajo del límite de 2 MB por archivo. Licencia comercial pendiente de verificar."
     }
   ]
 }

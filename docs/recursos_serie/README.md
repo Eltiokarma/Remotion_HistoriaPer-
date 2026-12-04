@@ -1,8 +1,25 @@
 # Mapa de recursos de Historia de la corrupción en el Perú
 
-Primera tanda · 4 de diciembre de 2026 · [Lista para elegir del Ep. 3](ep03_la-deuda-defraudada.md)
+Actualizado el 4 de diciembre de 2026. ChatGPT comunicará la aprobación de la lista del Ep. 3, según indicó Gerson.
 
 ¿Qué tendría que ver el espectador para entender qué se repartía en cada época? En la consolidación es un vale. En el Contrato Grace, ese papel por sí solo ya no explica el trato y hace falta el ferrocarril que cambió de administrador. Este mapa identifica la prueba, el objeto que la hace legible y las personas que conviene dibujar una sola vez. El orden publicado llega hasta el Ep. 5. Para pedir recursos, proponemos provisionalmente un episodio por tramo del V al epílogo (Eps. 6–12). Gerson puede dividirlos y conservar la clave romana. [Plan de la serie](../../historia/videos/mapa-serie.md) · [Índice de páginas impresas de Quiroz](../../historia/bibliografia/quiroz-2013-texto/Indice_paginas.csv)
+
+## Inventarios por episodio
+
+Las listas de los Eps. 4 y 5 siguen sus nueve escenas. Los números del 6 al 12 son provisionales. Cada una de esas siete listas corresponde a un tramo del libro, con bloques de trabajo mientras se prepara el guion.
+
+| Ep. | Inventario | Base de trabajo |
+|---|---|---|
+| 3 | [La deuda defraudada](ep03_la-deuda-defraudada.md) | Lista auditada de la v4. Ya se publicó el [guion v5](../../historia/videos/003-la-deuda-defraudada/guion-v5.md). ChatGPT comunicará la aprobación. |
+| 4 | [El lavado](ep04_el-lavado.md) | Guion v2 y decisiones E1–E5. Incluye el ambiente de la rada. |
+| 5 | [El contrato Dreyfus](ep05_el-contrato-dreyfus.md) | Manuscrito v1.1. Incluye el banquete, el muelle y el golpe de riel. |
+| 6 | [La guerra perdida](ep06_la-guerra-perdida.md) | Tramo V. Lista provisional según el libro. |
+| 7 | [Los ferrocarriles por la deuda](ep07_los-ferrocarriles-por-la-deuda.md) | Tramo VI. Lista provisional según el libro. |
+| 8 | [Los empréstitos de la modernización](ep08_los-emprestitos-de-la-modernizacion.md) | Tramo VII. Lista provisional según el libro. |
+| 9 | [Los pactos secretos](ep09_los-pactos-secretos.md) | Tramo VIII. Lista provisional según el libro. |
+| 10 | [El contrabando y las empresas del Estado](ep10_el-contrabando-y-las-empresas-del-estado.md) | Tramo IX. Lista provisional según el libro. |
+| 11 | [El Estado capturado](ep11_el-estado-capturado.md) | Tramo X. Lista provisional según el libro. |
+| 12 | [La reforma y su desgaste](ep12_la-reforma-y-su-desgaste.md) | Tramo del epílogo. Lista provisional según el libro. |
 
 ### 0 · Prólogo · El hombre que siguió los papeles
 
@@ -22,7 +39,7 @@ Primera tanda · 4 de diciembre de 2026 · [Lista para elegir del Ep. 3](ep03_la
 
 ### IV · El guano monopolizado y las obras · 1860–1879
 
-**Ep. 5, `006-el-contrato-dreyfus`.** En París y Lima, Auguste Dreyfus, Nicolás de Piérola y el gobierno de José Balta se entienden a través de dos papeles distintos, el registro de accionistas y el contrato ratificado el **17 de agosto de 1869**. Para Henry Meiggs sirven el riel, el contrato ferroviario y sendos recorridos de Lima a La Oroya y de Arequipa a Puno. Los **800 invitados** al banquete dan la escala de la fiesta. Una mesa preparada permite representarla sin atribuir nombres a los asistentes. Del Ep. 4 vuelve Nicanor González como accionista. José Rufino Echenique y el negociador Juan Martín Echenique requieren fichas distintas. En la década de 1870 el costo estimado equivale al **20 % del gasto**, promedio decenal del cuadro A.4. [Q, pp. 205–209 y 215–218](../../historia/bibliografia/quiroz-2013-texto/Parte_03_PDF_207-309.md#pagina-208) · [Cuadro A.4, p. 548](../../historia/bibliografia/quiroz-2013-texto/Cuadros_estadisticos.md#página-548) · [Fuentes del manuscrito](../../historia/videos/006-el-contrato-dreyfus/fuentes.md)
+**Ep. 5, `006-el-contrato-dreyfus`.** En París y Lima, Auguste Dreyfus, Nicolás de Piérola y el gobierno de José Balta se entienden a través de dos papeles distintos, el registro de accionistas y el contrato ratificado el **17 de agosto de 1869**. Para Henry Meiggs sirven el riel, el contrato ferroviario y sendos recorridos de Lima a La Oroya y de Arequipa a Puno. Quiroz cuenta **800 invitados** al banquete. La crónica de *El Peruano* describe **600 cubiertos** preparados en el antiguo colegio militar de Lima. La mesa puede representarse con ambos créditos. [Crónica del 3 de enero de 1870](https://repocaslit.minedu.gob.pe/handle/123456789/2597) Del Ep. 4 vuelve Nicanor González como accionista. José Rufino Echenique y el negociador Juan Martín Echenique requieren fichas distintas. En la década de 1870 el costo estimado equivale al **20 % del gasto**, promedio decenal del cuadro A.4. [Q, pp. 205–209 y 215–218](../../historia/bibliografia/quiroz-2013-texto/Parte_03_PDF_207-309.md#pagina-208) · [Cuadro A.4, p. 548](../../historia/bibliografia/quiroz-2013-texto/Cuadros_estadisticos.md#página-548) · [Fuentes del manuscrito](../../historia/videos/006-el-contrato-dreyfus/fuentes.md)
 
 ### V · La guerra perdida · 1879–1883
 
