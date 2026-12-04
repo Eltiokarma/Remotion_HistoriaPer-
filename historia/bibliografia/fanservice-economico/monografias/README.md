@@ -1,0 +1,32 @@
+# Fanservice de historia económica: investigaciones de fondo
+
+Los textos de esta carpeta son monografías, no las [fichas de selección de temas](../estado.md). La meta es 100 monografías en Markdown, cada una con 8–10 páginas de cuerpo sin contar bibliografía ni acta, con investigación documental y dos lecturas. **Los únicos trabajos que cuentan son los que aparecen en la tabla de entregas.** El banco de fichas no suma al total de esta etapa.
+
+## Primera tanda · 6 de 100 monografías
+
+La prueba de extensión usa papel A4, márgenes de 2,5 cm, Times de 12 puntos, interlínea de 17,5 puntos y 8 puntos después de cada párrafo. Se maquetó solo el cuerpo, sin la bibliografía. Los PDF de control sirven para contar, no son entregables: aquí se publica el Markdown versionado.
+
+| ID | Investigación | Páginas de cuerpo |
+| --- | --- | ---: |
+| FEH001 | [Quién decide el sitio de la estación de Puno](001-estacion-puno.md) | 8 |
+| FEH002 | [La crisis de la anchoveta peruana](002-anchoveta-captura.md) | 8 |
+| FEH024 | [Fordlândia y Belterra](024-fordlandia-empresa-caucho.md) | 9 |
+| FEH041 | [La expropiación petrolera mexicana](041-petroleo-expropiacion-mexico.md) | 9 |
+| FEH078 | [La regalía venezolana de 1943 y la regla de 1948](078-petroleo-venezuela.md) | 8 |
+| FEH098 | [Las cuotas y los compradores de carne del pacto Roca–Runciman](098-roca-runciman-quince.md) | 9 |
+
+[Acta de revisión de la primera tanda](acta-001.md).
+
+## Temario y trabajo anterior
+
+La cola de trabajo conserva los identificadores del [banco FEH001–FEH100](../estado.md). El [temario anterior](../temario-anterior.md) es otra pieza: conserva 100 títulos históricos, mientras que su [cruce](../trazabilidad-temario.md) identifica 45 títulos con algún parentesco editorial y deja 55 sin vínculo. *Parentesco* no significa que una investigación resuelva todas las preguntas del título anterior. Tampoco el banco nuevo sustituye al archivo histórico.
+
+En la revisión se localizaron, además, otra tabla de 100 temas con referencias sugeridas, cien consignas de investigación y borradores extensos en el proyecto histórico. No se encontró una carpeta anterior de los 100 temas en las ramas revisadas del repositorio. Quedan por recuperar y contrastar borradores sobre la economía de la Conquista, El Dorado, reformas borbónicas, deuda de la Independencia, finanzas de las primeras repúblicas, patrimonio de Bolívar, revolución de Haití y guano. Como son borradores, sus afirmaciones y bibliografías no cuentan como evidencia hasta cotejarlas. Se cotejarán con el banco para señalar si amplían un asunto o plantean uno distinto, sin sustituir IDs en silencio.
+
+## Cómo continuar
+
+1. En el [índice de fichas](../estado.md), escoger el primer ID sin monografía, salvo que otra ficha inminente tenga documentación lista y aporte una pregunta igual de sólida. Después de la primera tanda, el primer ID pendiente es FEH003. Preservar las fichas existentes; poner los desarrollos en esta carpeta en la rama `investigacion/fanservice-100`.
+2. Para cada ID, formular una pregunta que pueda contestarse con documentos. Consultar y contrastar documentos de época, estudios o series con localizadores precisos; buscar también en la lengua pertinente. La prosa debe darle al lector contexto, cronología, explicación económica, resultados que sí se pueden verificar, límites e hipótesis que se puedan poner a prueba.
+3. Leer y aplicar `.claude/skills/escribidor-escribano/SKILL.md`: un Escribidor redacta y un Escribano distinto revisa hechos, composición, párrafos, oraciones y términos. Corregir primero los errores que cambian el sentido. Hacer acta de correcciones, alcance de la verificación y dudas restantes. Una cifra derivada debe poder recalcularse con las unidades de la fuente.
+4. Comprobar que el cuerpo, no el aparato de notas, ocupe entre ocho y diez páginas en la maqueta fijada. No completar una extensión con opinión repetida, referencias, pies ni bloque de producción; si falta evidencia, seguir investigando. Una cita accesible no equivale a permiso de reproducción.
+5. Publicar por tandas con un archivo por tema, leer los archivos en GitHub después del commit y actualizar la tabla. Si una fuente central falta, no marcar ese ID como terminado. No mezclar el banco con episodios ya en producción ni añadir subtemas que solo repitan un mismo expediente.
