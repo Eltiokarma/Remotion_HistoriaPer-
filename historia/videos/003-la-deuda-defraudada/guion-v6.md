@@ -395,7 +395,7 @@ La deuda interna reconocida pasó de cinco a veinticuatro millones de pesos en v
 Para ver adónde fueron esos vales, Quiroz los siguió en los documentos de la consolidación y en los registros de los notarios. [PAUSA 0,6s] De esos veinticuatro millones, aproximadamente dieciséis de cada cien pesos fueron directamente a funcionarios corruptos y a sus secuaces. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: la regla de cien casillas, dieciséis encendidas -->
 
 <!-- {tono: la palabra del episodio, despacio | etiquetas: [calm] [slowly]} -->
-Parte de esos vales quedó concentrada en pocas manos: una red de varias docenas de personas. [PAUSA 0,6s] En su tiempo había una palabra para señalar a los vinculados con la corrupción o el robo político. [PAUSA 0,8s] Con ella se conoció a esta red: los consolidados. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: la palabra del episodio, quieta, a pantalla completa; debajo, en tiza, su sentido de época -->
+La red de corrupción de la consolidación conectó a varias docenas de personas. [PAUSA 0,6s] En su tiempo había una palabra para señalar a los vinculados con la corrupción o el robo político. [PAUSA 0,8s] Con ella se conoció a esta red: los consolidados. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: la palabra del episodio, quieta, a pantalla completa; debajo, en tiza, su sentido de época -->
 
 <!-- {tono: serio, con el dedo en el dato | etiquetas: [calm] [serious]} -->
 En el pie del grabado de su libro, Quiroz llama a Torrico «Cabecilla de los consolidados». [PAUSA 0,5s] Oficialmente recibió veintitrés mil cien pesos en vales, pero tuvo una participación mucho mayor en el reconocimiento de los expedientes más importantes. [PAUSA 1,2s]
@@ -494,7 +494,7 @@ Sección IV. La tesis va en cuatro frases y arranca de la defensa de Echenique q
 
 **VO:**
 <!-- {tono: narrativo, entra el historiador; más cálido | etiquetas: [calm] [thoughtful]} -->
-Algunos historiadores repitieron después la defensa de Echenique. [PAUSA 0,5s] Cuando Quiroz empezó a investigar, la historiografía aseguraba que la riqueza del guano se había derrochado en lujos. [PAUSA 1s]
+Algunos historiadores repitieron después la defensa de Echenique. [PAUSA 0,5s] Había además otra idea corriente. [PAUSA 0,4s] Cuando Quiroz empezó a investigar, la historiografía aseguraba que la riqueza del guano se había derrochado en lujos. [PAUSA 1s]
 
 <!-- {tono: cálido, con respeto | etiquetas: [calm]} -->
 En su tesis de mil novecientos ochenta, Quiroz encontró que se había exagerado el valor de la deuda para enriquecerse a costa del Estado. [PAUSA 0,8s] En mil novecientos ochenta y siete la publicó como libro: La deuda defraudada, el título de este episodio. [PAUSA 1,5s] <!-- respiro de montaje +2 s: las dos fichas, tesis y libro -->
