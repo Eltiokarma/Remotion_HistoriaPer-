@@ -570,8 +570,8 @@ S.ventana("V_AREQUIPA", A25, 800, "DE AREQUIPA AL CALLAO · 1825", [
     L("arequipa-volcan-camino", w=3100, nivel=0.95, z=0),
     # §25.3: la recua y el arriero caminan mientras avanzan (ciclos v7); quietos antes y después
     # A4: en el A3 estaban en (520, 800) y (250, 790): al entrar se veían cortados contra el borde y el empuje hacia el volcán los sacaba de cuadro
-    dict(ciclo("recua-plata-pina", 1500, 640, 260, 0, cps=10, semilla=1, z=0.1, arranca=arr + 0.4, hasta=arr + 6.4), mueve=[{"en": round(arr + 0.4, 2), "dura": 6.0, "x": 1660, "y": 645, "peso": "solemne"}]),
-    dict(ciclo("arriero-camina", 1330, 645, 105, 0, cps=10, semilla=2, z=0.12, arranca=arr + 0.4, hasta=arr + 6.4), mueve=[{"en": round(arr + 0.4, 2), "dura": 6.0, "x": 1470, "y": 650, "peso": "solemne"}]),
+    dict(ciclo("recua-plata-pina", 1500, 590, 260, 0, cps=10, semilla=1, z=0.1, arranca=arr + 0.4, hasta=arr + 6.4), mueve=[{"en": round(arr + 0.4, 2), "dura": 6.0, "x": 1660, "y": 595, "peso": "solemne"}]),
+    dict(ciclo("arriero-camina", 1330, 595, 105, 0, cps=10, semilla=2, z=0.12, arranca=arr + 0.4, hasta=arr + 6.4), mueve=[{"en": round(arr + 0.4, 2), "dura": 6.0, "x": 1470, "y": 600, "peso": "solemne"}]),
     Tx("EL ARRIERO TRAE PLATA PIÑA DESDE AREQUIPA", 960, 1000, arr + 0.6, 30, fuente="maquina", w=1100, sale=round(pil - 0.2, 2), fija=True),
     Tx("UN PILOTO SE COMPROMETE A SUBIRLA A UN BARCO DE GUERRA", 960, 1000, pil + 0.5, 30, fuente="maquina", w=1300, fija=True),
 ], "el arriero que había traído plata piña", noc + 0.12, y=YM + 560, rot="1825 · LA PLATA PIÑA", empuje=(1681, 345, 1.15))

@@ -36794,7 +36794,7 @@
          "tipo": "imagen",
          "src": "compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-06.png",
          "x": 1500,
-         "y": 640,
+         "y": 590,
          "w": 260,
          "en": 0,
          "entra": "aparece",
@@ -36834,7 +36834,7 @@
            "en": 60.16,
            "dura": 6.0,
            "x": 1660,
-           "y": 645,
+           "y": 595,
            "peso": "solemne"
           }
          ]
@@ -36843,7 +36843,7 @@
          "tipo": "imagen",
          "src": "compartido/imagenes/expediente/figuras/v7/arriero-camina/arriero-camina-03.png",
          "x": 1330,
-         "y": 645,
+         "y": 595,
          "w": 105,
          "en": 0,
          "entra": "aparece",
@@ -36879,7 +36879,7 @@
            "en": 60.16,
            "dura": 6.0,
            "x": 1470,
-           "y": 650,
+           "y": 600,
            "peso": "solemne"
           }
          ]

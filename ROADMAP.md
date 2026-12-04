@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **81** · 🔄 en curso: **15** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **82** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -136,9 +136,10 @@ gantt
   Ep. 2 Saqueo patriota voz completa del guion v6 con «Joder Jolines» de Higgsfield (cierre A de s01 contra el salto de tono s01→s02) :done, e2hsaqueovozs01s02, 2026-12-03, 1d
   Ep. 2 Saqueo patriota revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR] :done, e2isaqueorevisionguionv5, 2026-12-03, 1d
   Ep. 2 Saqueo patriota rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes :done, e2lsaqueorigor, 2026-12-03, 1d
+  Ep. 2 Saqueo patriota animatic al día con el motor A7 (avisos de §24, gestos y ciclos v7, sellos por clase, referencias en la esquina) :done, e2ksaqueopantallaa7, 2026-12-03, 2d
 ```
 
-Sin fecha (29): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2j-saqueo-vista-higgsfield` (🔄 en curso), `e2k-saqueo-pantalla-a7` (🔄 en curso).
+Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2j-saqueo-vista-higgsfield` (🔄 en curso).
 
 ## Tareas
 
@@ -892,12 +893,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: 15 [VERIFICAR] siguen abiertos: Quiroz no da esos años y la red de la sesión bloqueó todas las fuentes web (Commons, Fénix, Cambridge, archive.org), así que cada uno lleva la cita nueva y la fuente que haría falta. Corregidas 4 páginas de fuente y quitada la flecha del juicio. Correcciones de pantalla entregadas a la sesión «pantalla». Las tres imágenes siguen sin cotejo (la candidata para Cochrane es la mezzotinta de Turner de 1809, sin licencia leída).
   - Evidencia: [002-saqueo-patriota/rigor_2026-12-03.md](historia/videos/002-saqueo-patriota/rigor_2026-12-03.md) · [002-saqueo-patriota/correcciones_pantalla_2026-12-03.md](historia/videos/002-saqueo-patriota/correcciones_pantalla_2026-12-03.md) · [002-saqueo-patriota/linea.json](historia/videos/002-saqueo-patriota/linea.json) · [002-saqueo-patriota/fuentes.md](historia/videos/002-saqueo-patriota/fuentes.md)
-- [ ] **Ep. 2 Saqueo patriota: animatic al día con el motor A7 (avisos de §24, gestos y ciclos v7, sellos por clase, referencias en la esquina)** `e2k-saqueo-pantalla-a7` — 🔄 en curso
+- [x] **Ep. 2 Saqueo patriota: animatic al día con el motor A7 (avisos de §24, gestos y ciclos v7, sellos por clase, referencias en la esquina)** `e2k-saqueo-pantalla-a7` — ✅ hecho
   - Entregable: historia/videos/002-saqueo-patriota/animatic_escenas.py, animatic_construir.py, escenas.json, música a3 y revision_A4_pantalla_2026-12-03.md
   - Depende de: `e2g-saqueo-recursos-v7`, `e2i-saqueo-revision-guion-v5`
-  - Prevista: — · Real: 2026-12-03 → …
+  - Prevista: — · Real: 2026-12-03 → 2026-12-04
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: En curso.
+  - Nota: Constructor: de 73 a 65 avisos, sin errores; 335 anclas (antes 314); 17:29,9 (+3,2 s de respiro en s08). 23 gestos v7 en 17 fotos, 6 ciclos v7, luz de foco en s02, referencias de ventana a la esquina, sellos sin tono (La Mar pasa de «represalia» a «estado»), correcciones 1, 2, 3 y 5 de la sesión «rigor». De los 62 avisos de referencias, 57 son piezas de escenas anteriores medidas en planos generales (medida del motor) y 6 del tablero del Ep. 1. Hojas de cuadros antes/después cada 3 s (350 + 350, renderStill); sin MP4. Abierto para el motor: medida de referencias por escena y caras_v7.json para gestos bajo lentes.
+  - Evidencia: [002-saqueo-patriota/revision_A4_pantalla_2026-12-03.md](historia/videos/002-saqueo-patriota/revision_A4_pantalla_2026-12-03.md) · [002-saqueo-patriota/contactos_a4_antes_despues.jpg](historia/videos/002-saqueo-patriota/contactos_a4_antes_despues.jpg) · [002-saqueo-patriota/animatic_escenas.py](historia/videos/002-saqueo-patriota/animatic_escenas.py) · [002-saqueo-patriota/escenas.json](historia/videos/002-saqueo-patriota/escenas.json)
 
 ## Máquinas
 

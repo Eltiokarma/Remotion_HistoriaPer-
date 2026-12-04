@@ -3153,7 +3153,7 @@
       "fase": "e2",
       "titulo": "Ep. 2 Saqueo patriota: animatic al día con el motor A7 (avisos de §24, gestos y ciclos v7, sellos por clase, referencias en la esquina)",
       "entregable": "historia/videos/002-saqueo-patriota/animatic_escenas.py, animatic_construir.py, escenas.json, música a3 y revision_A4_pantalla_2026-12-03.md",
-      "estado": "en_curso",
+      "estado": "hecho",
       "depende_de": [
         "e2g-saqueo-recursos-v7",
         "e2i-saqueo-revision-guion-v5"
@@ -3161,17 +3161,22 @@
       "prevista": null,
       "real": {
         "inicio": "2026-12-03",
-        "fin": null
+        "fin": "2026-12-04"
       },
       "bloqueo": null,
-      "evidencia": [],
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/revision_A4_pantalla_2026-12-03.md",
+        "historia/videos/002-saqueo-patriota/contactos_a4_antes_despues.jpg",
+        "historia/videos/002-saqueo-patriota/animatic_escenas.py",
+        "historia/videos/002-saqueo-patriota/escenas.json"
+      ],
       "tiempo": {
         "humano_min": null,
         "agente": null,
         "render_s": null,
         "maquina": null
       },
-      "nota": "En curso."
+      "nota": "Constructor: de 73 a 65 avisos, sin errores; 335 anclas (antes 314); 17:29,9 (+3,2 s de respiro en s08). 23 gestos v7 en 17 fotos, 6 ciclos v7, luz de foco en s02, referencias de ventana a la esquina, sellos sin tono (La Mar pasa de «represalia» a «estado»), correcciones 1, 2, 3 y 5 de la sesión «rigor». De los 62 avisos de referencias, 57 son piezas de escenas anteriores medidas en planos generales (medida del motor) y 6 del tablero del Ep. 1. Hojas de cuadros antes/después cada 3 s (350 + 350, renderStill); sin MP4. Abierto para el motor: medida de referencias por escena y caras_v7.json para gestos bajo lentes."
     }
   ]
 }
