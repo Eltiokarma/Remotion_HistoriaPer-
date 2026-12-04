@@ -1,0 +1,18 @@
+{
+ "@003-la-deuda-defraudada/higgsfield/amb-chincha-bucle": {
+  "cruce_s": 2.0,
+  "dura_antes": 62.5,
+  "dura": 60.501,
+  "lufs": -30.43,
+  "pico": -14.29,
+  "huella": "6cc1fafecb050412"
+ },
+ "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle": {
+  "cruce_s": 2.0,
+  "dura_antes": 62.5,
+  "dura": 60.501,
+  "lufs": -30.45,
+  "pico": -16.73,
+  "huella": "95460924b0530bdf"
+ }
+}

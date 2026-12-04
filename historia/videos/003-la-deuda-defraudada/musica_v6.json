@@ -1,0 +1,343 @@
+{
+ "s00": {
+  "piezas": [
+   {
+    "archivo": "s00-m6.mp3",
+    "desde_s": 20.0333,
+    "dura_s": 14.47,
+    "mb": 0.23
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep3-tension-a",
+    "pista_desde": -0.04,
+    "pista_hasta": 14.34,
+    "escena_desde": 20.0,
+    "escena_hasta": 34.38,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "el motivo (piano y madera, sin cuerdas) entra bajo con la bisagra «no fue un caso suelto»; sostiene el respiro de las dos pilas y se apaga antes del corte",
+    "lufs_fragmento": -28.1
+   },
+   {
+    "pista": "ep3-golpe-b",
+    "pista_desde": 9.03,
+    "pista_hasta": 13.47,
+    "escena_desde": 30.01,
+    "escena_hasta": 34.45,
+    "estados": [
+     "nota"
+    ],
+    "motivo": "un golpe grave (el ataque de la pista está en 9,07 s) cuando la segunda pila se asienta: el peso, sin pisar la voz",
+    "lufs_fragmento": -32.4
+   }
+  ],
+  "motivo": "La música no llega hasta que el caso y la pregunta se oyeron en seco; entra con la bisagra y es el motivo del episodio, sin cuerdas todavía.",
+  "estado": "ausente (el caso y la pregunta) → presente (motivo) → nota grave en el respiro → se apaga antes del corte",
+  "voz_lufs": -15.9,
+  "dur": 34.43
+ },
+ "s01": {
+  "piezas": [
+   {
+    "archivo": "s01-m6a.mp3",
+    "desde_s": 27.7,
+    "dura_s": 8.91,
+    "mb": 0.14
+   },
+   {
+    "archivo": "s01-m6b.mp3",
+    "desde_s": 57.1667,
+    "dura_s": 38.68,
+    "mb": 0.62
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep3-respiro-a",
+    "pista_desde": 6.4,
+    "pista_hasta": 15.26,
+    "escena_desde": 27.7,
+    "escena_hasta": 36.56,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "la bonanza suena pulida y sin preguntas, como la casa que cobra; sale antes de que aparezcan los brazos de Chincha",
+    "lufs_fragmento": -21.2
+   },
+   {
+    "pista": "ep3-tension-a",
+    "pista_desde": 24.0,
+    "pista_hasta": 62.64,
+    "escena_desde": 57.16,
+    "escena_hasta": 95.8,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "la causa de la paradoja: el motivo vuelve con cuerdas en pizzicato y madera desde 1849, sube hasta «el guano les puso precio», respira en el respiro y se retira en «plazo oficial»",
+    "lufs_fragmento": -21.9
+   }
+  ],
+  "motivo": "Página nueva sin música; el salón solo donde el guano enriquece; ausencia en Chincha (el trabajo forzoso suena a pala y saco, no a salón); la causa, con la tensión.",
+  "estado": "ausente → presente (salón, la bonanza) → ausente en Chincha → presente creciendo (1849 → «puso precio») → se retira en «plazo oficial» → ausente (el vale, Midas, Echenique)",
+  "voz_lufs": -15.8,
+  "dur": 151.13
+ },
+ "s02": {
+  "piezas": [
+   {
+    "archivo": "s02-m6a.mp3",
+    "desde_s": 27.0333,
+    "dura_s": 45.71,
+    "mb": 0.73
+   },
+   {
+    "archivo": "s02-m6b.mp3",
+    "desde_s": 82.3333,
+    "dura_s": 4.31,
+    "mb": 0.07
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep3-recorrido-a",
+    "pista_desde": 0.0,
+    "pista_hasta": 45.67,
+    "escena_desde": 27.02,
+    "escena_hasta": 72.69,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "la célula de proceso suma una capa por mano (pizzicato, claves, madera): su crecimiento acompaña a «cuatro manos»; sale al terminar el respiro, antes de la definición",
+    "lufs_fragmento": -25.3
+   },
+   {
+    "pista": "ep3-golpe-b",
+    "pista_desde": 9.03,
+    "pista_hasta": 13.27,
+    "escena_desde": 82.36,
+    "escena_hasta": 86.6,
+    "estados": [
+     "nota"
+    ],
+    "motivo": "una nota grave tensa el cierre de la sección I: el caso del comienzo está cerca (sin pisar «Entonces…»)",
+    "lufs_fragmento": -32.2
+   }
+  ],
+  "motivo": "El valle es de definiciones: ninguna nota. La música es el proceso (la célula que se multiplica) solo donde el reclamo cambia de manos.",
+  "estado": "ausente → presente creciendo (cuatro manos) → ausente en la definición → nota grave en la pausa",
+  "voz_lufs": -15.8,
+  "dur": 96.03
+ },
+ "s03": {
+  "piezas": [
+   {
+    "archivo": "s03-m6a.mp3",
+    "desde_s": 21.4333,
+    "dura_s": 30.77,
+    "mb": 0.49
+   },
+   {
+    "archivo": "s03-m6b.mp3",
+    "desde_s": 93.6333,
+    "dura_s": 13.55,
+    "mb": 0.22
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep3-golpe-b",
+    "pista_desde": 70.4,
+    "pista_hasta": 101.15,
+    "escena_desde": 21.4,
+    "escena_hasta": 52.15,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "el cello y el tambor preparan el silencio (BF30: la música tiene que estar presente justo antes de cortarse); corte en seco en «vales»",
+    "lufs_fragmento": -14.9
+   },
+   {
+    "pista": "ep3-tension-a",
+    "pista_desde": 132.0,
+    "pista_hasta": 145.49,
+    "escena_desde": 93.66,
+    "escena_hasta": 107.15,
+    "estados": [
+     "bajo"
+    ],
+    "motivo": "el motivo vacío, piano y madera, sin resolver: lo que el libro no dice",
+    "lufs_fragmento": -23.9
+   }
+  ],
+  "motivo": "El único silencio total del episodio es sobre los 948 500: la música estuvo presente (30 s de cello y tambor) y se retira con la voz, no antes; la carta rompe el silencio y la música no vuelve hasta lo que el libro no dice.",
+  "estado": "ausente → presente (cello y tambor) → corte en seco + silencio total → ausente (carta, Torrico, Elías, «menos de uno») → bajo (el libro no dice) → se apaga en el respiro",
+  "voz_lufs": -15.9,
+  "dur": 109.67,
+  "silencio": {
+   "sil_desde": 52.15,
+   "sil_hasta": 54.05
+  }
+ },
+ "s04": {
+  "piezas": [
+   {
+    "archivo": "s04-m6a.mp3",
+    "desde_s": 15.2333,
+    "dura_s": 16.24,
+    "mb": 0.26
+   },
+   {
+    "archivo": "s04-m6b.mp3",
+    "desde_s": 33.3,
+    "dura_s": 9.87,
+    "mb": 0.16
+   },
+   {
+    "archivo": "s04-m6c.mp3",
+    "desde_s": 48.1,
+    "dura_s": 57.48,
+    "mb": 0.92
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep3-respiro-b",
+    "pista_desde": 48.44,
+    "pista_hasta": 138.74,
+    "escena_desde": 15.24,
+    "escena_hasta": 105.54,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "el salón vuelve, elegante, sobre el regreso de La Fuente (desfachatez); se retira en las dos citas textuales y sale antes de «Entonces…»",
+    "lufs_fragmento": -18.5
+   }
+  ],
+  "motivo": "La elegancia irónica de quien cobra sin pudor; la palabra-texto manda en las citas (ahí la música se va).",
+  "estado": "ausente → presente (salón) → se retira en la cita de enero → presente → se retira en la de junio → presente (grabado) → sale antes de «Entonces…»",
+  "voz_lufs": -15.8,
+  "dur": 117.5
+ },
+ "s05": {
+  "piezas": [
+   {
+    "archivo": "s05-m6.mp3",
+    "desde_s": 6.9333,
+    "dura_s": 83.06,
+    "mb": 1.33
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep3-recorrido-a",
+    "pista_desde": 44.0,
+    "pista_hasta": 123.52,
+    "escena_desde": 6.94,
+    "escena_hasta": 86.46,
+    "estados": [
+     "bajo",
+     "presente",
+     "protagonista"
+    ],
+    "motivo": "el reloj: la célula se acelera hacia cada fecha; protagonista en el respiro de la palabra del episodio; baja con la respuesta («Así se infló la deuda») y se retira antes del golpe",
+    "lufs_fragmento": -19.0
+   },
+   {
+    "pista": "ep3-golpe-b",
+    "pista_desde": 104.0,
+    "pista_hasta": 108.0,
+    "escena_desde": 85.94,
+    "escena_hasta": 89.94,
+    "estados": [
+     "pico"
+    ],
+    "motivo": "el pico explicativo: el peso de la pista cae en el respiro final, con pila, regla y grabado juntos; decae hasta el corte (no debe superar al silencio de la ESC 3 en importancia)",
+    "lufs_fragmento": -10.5
+   }
+  ],
+  "motivo": "La secuencia de la cuenta: el reloj acelera hacia el plazo; la palabra del episodio sola con la música protagonista; la respuesta, con el golpe.",
+  "estado": "ausente → presente (reloj) → protagonista («consolidados») → presente/bajo (Torrico, la respuesta) → se retira → pico en el respiro final → se apaga",
+  "voz_lufs": -15.8,
+  "dur": 90.67
+ },
+ "s06": {
+  "piezas": [
+   {
+    "archivo": "s06-m6.mp3",
+    "desde_s": 55.3333,
+    "dura_s": 21.09,
+    "mb": 0.34
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep3-tension-a",
+    "pista_desde": 88.5,
+    "pista_hasta": 109.54,
+    "escena_desde": 55.34,
+    "escena_hasta": 76.38,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "su tramo más tenso, solo para «sesenta y cinco de cada cien»: desprecio contenido; sale antes de «Entonces…»",
+    "lufs_fragmento": -17.0
+   }
+  ],
+  "motivo": "Casi toda la escena seca (la defensa se contesta con vales, no con música); la tensión llega con el cálculo del costo y se va antes del cierre.",
+  "estado": "ausente → bajo → presente en la cifra y el respiro → bajo → sale antes de «Entonces…»",
+  "voz_lufs": -15.9,
+  "dur": 90.0
+ },
+ "s07": {
+  "piezas": [
+   {
+    "archivo": "s07-m6a.mp3",
+    "desde_s": 30.2333,
+    "dura_s": 43.65,
+    "mb": 0.7
+   },
+   {
+    "archivo": "s07-m6b.mp3",
+    "desde_s": 75.6667,
+    "dura_s": 9.2,
+    "mb": 0.15
+   }
+  ],
+  "capas": [
+   {
+    "pista": "ep3-cierre-a",
+    "pista_desde": 94.04,
+    "pista_hasta": 137.65,
+    "escena_desde": 30.24,
+    "escena_hasta": 73.85,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "la elegía sube con el viaje y se adelgaza a piano y cello para la pregunta (Mu4: ningún acorde fuerte sobre ella); su cola termina antes del negro",
+    "lufs_fragmento": -21.0
+   },
+   {
+    "pista": "tema-provisional",
+    "pista_desde": 0.0,
+    "pista_hasta": 9.67,
+    "escena_desde": 75.2,
+    "escena_hasta": 84.87,
+    "estados": [
+     "presente",
+     "protagonista"
+    ],
+    "motivo": "el tema del canal (provisional) entra con la tarjeta del próximo episodio, 1,5 s después del negro, y cubre la tarjeta hasta el último cuadro",
+    "lufs_fragmento": -14.8
+   }
+  ],
+  "motivo": "El viaje a Londres es una elegía que se adelgaza hasta la pregunta; el negro queda sin música y el tema llega como respuesta, anclado a la tarjeta.",
+  "estado": "ausente → presente (viaje) → bajo (la pregunta) → negro sin música → tema protagonista hasta el último cuadro",
+  "voz_lufs": -15.8,
+  "dur": 84.87
+ }
+}

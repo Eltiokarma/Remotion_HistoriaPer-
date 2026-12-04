@@ -1,0 +1,906 @@
+{
+ "s00": {
+  "motivo": "El caso y la pregunta se oyen en seco: mesa, papel y pluma del motor. La segunda pila se asienta en el respiro (el motivo chico del peso).",
+  "ambientes": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "nivel": 0.209,
+    "desde_beat": "amb0_d"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "desde": 0.0,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
+    "en": 0.0,
+    "cat": "mesa",
+    "motivo": "la serie abre con las pruebas de imprenta: un folio que se abre antes de la voz",
+    "db": -4,
+    "dura": 0.5
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/e3-03-pila-asienta",
+    "en": 30.05,
+    "cat": "golpe",
+    "motivo": "primer punto de sincronización: el peso visible de la cifra (la segunda pila se asienta, junto a la nota grave de la música)",
+    "db": -2
+   }
+  ],
+  "reglas": {},
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 6.07,
+    "queda": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 9.49,
+    "queda": "@003-la-deuda-defraudada/higgsfield/folio-abre"
+   },
+   {
+    "de": "pluma",
+    "k": 0,
+    "en": 11.12,
+    "queda": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio"
+   },
+   {
+    "de": "pluma",
+    "k": 1,
+    "en": 17.04,
+    "queda": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio"
+   },
+   {
+    "de": "hoja",
+    "k": 2,
+    "en": 26.91,
+    "queda": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio"
+   },
+   {
+    "de": "hoja",
+    "k": 3,
+    "en": 28.05,
+    "queda": "@003-la-deuda-defraudada/higgsfield/carta-desdobla"
+   }
+  ],
+  "ajustes_voz": {
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@6.07": -11.2,
+   "@003-la-deuda-defraudada/higgsfield/folio-abre@9.49": -9.8,
+   "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio@11.12": "quitado",
+   "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio@17.04": -5.0,
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@26.91": -9.0,
+   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@28.05": -1.6
+  }
+ },
+ "s01": {
+  "motivo": "Papel seco en el corcho; el ganado se aleja (fuera de campo); Chincha entra con la cámara (mar y aves), con su pala y su saco; un solo tic de reloj en «plazo oficial»; tres papeles de materia creciente (reclamo, expediente, vale).",
+  "ambientes": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "nivel": 0.189,
+    "desde_beat": "amb0_d",
+    "hasta_beat": "amb0_h"
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "nivel": 0.187,
+    "desde_beat": "amb1_d"
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-chincha-bucle",
+    "nivel": 1.0,
+    "desde_beat": "amb2_d",
+    "hasta_beat": "amb2_h"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0,
+   "amb0_h": 38.99,
+   "amb1_d": 51.46,
+   "amb2_d": 38.49,
+   "amb2_h": 51.96
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "desde": 0.0,
+    "hasta": 38.99,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "desde": 51.46,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-chincha-bucle",
+    "desde": 38.49,
+    "hasta": 51.96,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "las islas de Chincha: costa, viento y aves; el mundo entra con la cámara (J) y se va después de ella (L)"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/e3-06-ganado-arreo",
+    "en": 17.8,
+    "cat": "mundo",
+    "motivo": "el ganado sale del cuadro y deja el papel RECLAMO: fuera de campo activo, tenue, sin voces",
+    "db": -6,
+    "dura": 2.6
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/pala-chincha",
+    "en": 39.4,
+    "cat": "mundo",
+    "motivo": "indicio materializador del trabajo forzoso: una pala que raspa, en la pausa tras «brazos»",
+    "db": -4,
+    "dura": 0.55
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/saco-cubierta",
+    "en": 48.36,
+    "cat": "mundo",
+    "motivo": "un saco sordo en el respiro del trabajo forzoso: el cuerpo, sin mascota ni música",
+    "db": -3,
+    "dura": 1.2
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+    "en": 13.76,
+    "cat": "mesa",
+    "motivo": "el reclamo: hoja fina (primer papel de la transformación)",
+    "db": -2,
+    "dura": 0.8
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio",
+    "en": 86.82,
+    "cat": "mesa",
+    "motivo": "el expediente: carpeta, un papel más grueso",
+    "db": -2,
+    "dura": 0.8
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/sello-acta",
+    "en": 102.0,
+    "cat": "sello",
+    "motivo": "el vale con su sello seco: el papel que ya vale (la misma marca del corrector de las actas)",
+    "db": 0.0,
+    "dura": 1.0
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/reloj-plazos",
+    "en": 96.39,
+    "cat": "tenue",
+    "motivo": "un tic de reloj, uno solo, en «plazo oficial» (la música se retiró para que se oiga)",
+    "db": 0.0,
+    "dura": 0.95
+   }
+  ],
+  "reglas": {},
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 61.97,
+    "queda": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 82.39,
+    "queda": "@003-la-deuda-defraudada/higgsfield/carta-desdobla"
+   },
+   {
+    "de": "hoja",
+    "k": 2,
+    "en": 121.51,
+    "queda": "@003-la-deuda-defraudada/higgsfield/folio-abre"
+   },
+   {
+    "de": "hoja",
+    "k": 3,
+    "en": 130.51,
+    "queda": "@003-la-deuda-defraudada/higgsfield/carta-desdobla"
+   }
+  ],
+  "ajustes_voz": {
+   "@003-la-deuda-defraudada/higgsfield/e3-06-ganado-arreo@17.80": -4.1,
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@61.97": -1.0,
+   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@82.39": -3.9,
+   "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio@86.82": -4.9,
+   "@003-la-deuda-defraudada/higgsfield/folio-abre@121.51": -8.5,
+   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@130.51": "quitado"
+  }
+ },
+ "s02": {
+  "motivo": "Escena de mecanismo, toda mesa: un roce distinto por cada traspaso (de fino a grueso); la pluma cuando se nombra la firma falsa; la definición de Quiroz, con la mesa sola.",
+  "ambientes": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "nivel": 0.194,
+    "desde_beat": "amb0_d"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "desde": 0.0,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio",
+    "en": 55.5,
+    "cat": "mesa",
+    "motivo": "la firma se oye cuando se nombra el fraude (en la pausa tras «firmas»)",
+    "db": 0.0,
+    "dura": 0.9
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-vendedor-limpio",
+    "en": 63.24,
+    "cat": "mesa",
+    "motivo": "mano 1: vende barato (el roce más fino)",
+    "db": 0.0
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+    "en": 64.74,
+    "cat": "mesa",
+    "motivo": "mano 2: compra",
+    "db": 0.0,
+    "dura": 0.8
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-gestor",
+    "en": 65.92,
+    "cat": "mesa",
+    "motivo": "mano 3: mueve el expediente",
+    "db": 0.0,
+    "dura": 0.9
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio",
+    "en": 67.92,
+    "cat": "mesa",
+    "motivo": "mano 4: el funcionario aprueba (el más grueso, con ataque)",
+    "db": 0.0,
+    "dura": 0.9
+   }
+  ],
+  "reglas": {},
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [],
+  "ajustes_voz": {
+   "@003-la-deuda-defraudada/higgsfield/traspaso-vendedor-limpio@63.24": -0.2,
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@64.74": -2.3,
+   "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio@67.92": -2.6
+  }
+ },
+ "s03": {
+  "motivo": "Sobre las 500 personas esclavizadas solo la mesa (respeto). El sello de aprobación con peso es el último sonido antes de la cifra; silencio total sobre 948 500 (sin voz, música, mesa ni efectos); la carta rompe el silencio.",
+  "ambientes": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "nivel": 0.187,
+    "desde_beat": "amb0_d"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "desde": 0.0,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/e3-02-sello-peso-a",
+    "en": 48.5,
+    "cat": "golpe",
+    "motivo": "el Estado se obliga: el único sello con peso del episodio, en la pausa tras «expediente»; último sonido antes de la cifra",
+    "db": 0.0,
+    "dura": 0.45
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
+    "en": 54.05,
+    "cat": "mesa",
+    "motivo": "el papel de la carta rompe el silencio (guion v6)",
+    "db": 0.0,
+    "dura": 0.8
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/e3-09-periodico",
+    "en": 75.34,
+    "cat": "mesa",
+    "motivo": "el periódico de agosto de 1853: otro papel, más fino y crujiente",
+    "db": 0.0,
+    "dura": 0.8
+   }
+  ],
+  "reglas": {
+   "carpeta": {
+    "0": null
+   },
+   "hoja": {
+    "1": null
+   }
+  },
+  "quitados": {
+   "carpeta": {
+    "0": "la carpeta genérica cae sobre la voz (3,5 dB bajo ella en la medición): se quita, la imagen ya lo muestra"
+   },
+   "hoja": {
+    "1": "respeto: sobre las quinientas personas esclavizadas y la fecha de la abolición solo suena la mesa"
+   }
+  },
+  "sello_seco": true,
+  "sin_efectos": [
+   [
+    52.129999999999995,
+    54.04,
+    "el silencio total del episodio (sobre los 948 500)"
+   ]
+  ],
+  "genericos": [
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 2.85,
+    "queda": "@003-la-deuda-defraudada/higgsfield/folio-abre"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 17.23,
+    "queda": null,
+    "motivo": "respeto: sobre las quinientas personas esclavizadas y la fecha de la abolición solo suena la mesa"
+   },
+   {
+    "de": "hoja",
+    "k": 2,
+    "en": 47.27,
+    "queda": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio"
+   },
+   {
+    "de": "hoja",
+    "k": 3,
+    "en": 62.43,
+    "queda": "@003-la-deuda-defraudada/higgsfield/folio-abre"
+   },
+   {
+    "de": "hoja",
+    "k": 4,
+    "en": 75.29,
+    "queda": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio"
+   },
+   {
+    "de": "hoja",
+    "k": 5,
+    "en": 77.61,
+    "queda": "@003-la-deuda-defraudada/higgsfield/carta-desdobla"
+   },
+   {
+    "de": "carpeta",
+    "k": 0,
+    "en": 95.75,
+    "queda": null,
+    "motivo": "la carpeta genérica cae sobre la voz (3,5 dB bajo ella en la medición): se quita, la imagen ya lo muestra"
+   },
+   {
+    "de": "sello",
+    "k": 0,
+    "en": 101.49,
+    "queda": "@003-la-deuda-defraudada/higgsfield/sello-acta"
+   },
+   {
+    "de": "carpeta",
+    "k": 1,
+    "en": 105.54,
+    "queda": "carpeta"
+   }
+  ],
+  "ajustes_voz": {
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@47.27": -3.5,
+   "@003-la-deuda-defraudada/higgsfield/folio-abre@62.43": -0.2,
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@75.29": "quitado",
+   "@003-la-deuda-defraudada/higgsfield/e3-09-periodico@75.34": -3.5
+  }
+ },
+ "s04": {
+  "motivo": "Pluma y roce de las dos hojas (carta de enero, segunda hoja de junio); la firma al terminar la cita; al pasar al grabado, el papel queda quieto (sin carroza, sin cigarro: la palabra y la pantalla ya señalan).",
+  "ambientes": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "nivel": 0.187,
+    "desde_beat": "amb0_d"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "desde": 0.0,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio",
+    "en": 33.1,
+    "cat": "mesa",
+    "motivo": "el trazo al terminar la cita de enero",
+    "db": 0.0,
+    "dura": 0.9
+   }
+  ],
+  "reglas": {
+   "hoja": {
+    "0": {
+     "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
+     "cat": "mesa",
+     "esperado": 20.75,
+     "db": 0.0,
+     "dura": 1.0
+    },
+    "1": {
+     "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+     "cat": "mesa",
+     "esperado": 34.57,
+     "db": -2.0,
+     "dura": 0.8
+    }
+   }
+  },
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 20.75,
+    "queda": "@003-la-deuda-defraudada/higgsfield/carta-desdobla"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 34.57,
+    "queda": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio"
+   }
+  ],
+  "ajustes_voz": {}
+ },
+ "s05": {
+  "motivo": "El reloj acompaña la carrera hacia cada plazo y se detiene en la cuenta; la pila chica vuelve (el motivo); los vales contados, textura baja; una sola hoja tras la palabra del episodio; el golpe de la deuda cae en el respiro final, preparado por todo lo anterior (H15).",
+  "ambientes": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "nivel": 0.193,
+    "desde_beat": "amb0_d"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "desde": 0.0,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/reloj-plazos",
+    "en": 0.3,
+    "cat": "tenue",
+    "motivo": "vectorización hacia la fecha: el reloj corre con «dos plazos» y se detiene cuando empieza la cuenta",
+    "db": 0.0,
+    "dura": 12.38
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/e3-03-pila-asienta",
+    "en": 18.55,
+    "cat": "golpe",
+    "motivo": "la pila chica vuelve (recurrencia del motivo del gancho)",
+    "db": -4
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/e3-04-vales-cuenta",
+    "en": 23.0,
+    "cat": "tenue",
+    "motivo": "el trabajo de archivo de Quiroz, textura laxa que linealiza sin sincronizar; sale antes de «dieciséis de cada cien»",
+    "db": 0.0,
+    "dura": 3.22
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+    "en": 56.2,
+    "cat": "mesa",
+    "motivo": "una sola hoja después de la palabra del episodio (guion v6)",
+    "db": 0.0,
+    "dura": 0.8
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/e3-01-deuda-golpe-a",
+    "en": 86.5,
+    "cat": "golpe",
+    "motivo": "el clímax: los vales caen como deuda; el único golpe fuerte del episodio, mismo material que la pila del gancho",
+    "db": 4
+   }
+  ],
+  "reglas": {},
+  "quitados": {},
+  "sello_seco": true,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 4.95,
+    "queda": "@003-la-deuda-defraudada/higgsfield/folio-abre"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 6.21,
+    "queda": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio"
+   },
+   {
+    "de": "carpeta",
+    "k": 0,
+    "en": 63.02,
+    "queda": "carpeta"
+   },
+   {
+    "de": "sello",
+    "k": 0,
+    "en": 69.68,
+    "queda": "@003-la-deuda-defraudada/higgsfield/sello-acta"
+   },
+   {
+    "de": "carpeta",
+    "k": 1,
+    "en": 74.28,
+    "queda": "carpeta"
+   }
+  ],
+  "ajustes_voz": {
+   "@003-la-deuda-defraudada/higgsfield/reloj-plazos@0.30": -1.8,
+   "@003-la-deuda-defraudada/higgsfield/folio-abre@4.95": -5.8,
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@6.21": -8.2,
+   "@003-la-deuda-defraudada/higgsfield/e3-04-vales-cuenta@23.00": -1.2,
+   "@003-la-deuda-defraudada/higgsfield/sello-acta@69.68": -2.9
+  }
+ },
+ "s06": {
+  "motivo": "Todo seco: el gato no suena (no hay mascotas). Los vales se amontonan en pocas manos; el sello cae con el acta; la grava traba el engranaje, una vez.",
+  "ambientes": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "nivel": 0.193,
+    "desde_beat": "amb0_d"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "desde": 0.0,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/e3-05-vales-amontonan-b",
+    "en": 18.88,
+    "cat": "mesa",
+    "motivo": "recurrencia del gesto: los vales se juntan en unas pocas manos (más chico que el golpe de la ESC 5)",
+    "db": 0.0
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/grava-engranaje",
+    "en": 48.7,
+    "cat": "golpe",
+    "motivo": "un único golpe mecánico: la grava traba el engranaje (pausa tras «máquina»)",
+    "db": -6,
+    "dura": 1.2
+   }
+  ],
+  "reglas": {
+   "carpeta": {
+    "0": null
+   }
+  },
+  "quitados": {
+   "carpeta": {
+    "0": "la carpeta genérica quedaba 1 dB sobre la voz en la medición: se quita"
+   }
+  },
+  "sello_seco": true,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "carpeta",
+    "k": 0,
+    "en": 32.9,
+    "queda": null,
+    "motivo": "la carpeta genérica quedaba 1 dB sobre la voz en la medición: se quita"
+   },
+   {
+    "de": "sello",
+    "k": 0,
+    "en": 38.41,
+    "queda": "@003-la-deuda-defraudada/higgsfield/sello-acta"
+   },
+   {
+    "de": "carpeta",
+    "k": 1,
+    "en": 42.45,
+    "queda": "carpeta"
+   },
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 57.91,
+    "queda": "@003-la-deuda-defraudada/higgsfield/folio-abre"
+   }
+  ],
+  "ajustes_voz": {
+   "@003-la-deuda-defraudada/higgsfield/folio-abre@57.91": -5.7
+  }
+ },
+ "s07": {
+  "motivo": "El libro se cierra al nombrar el título; tics y hojas del motor por tramo del viaje (sin mar: lo lleva la música); la pregunta final sin golpe (punto evitado); el negro con tono de sala hasta la entrada del tema.",
+  "ambientes": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "nivel": 0.192,
+    "desde_beat": "amb0_d"
+   }
+  ],
+  "beats": {
+   "amb0_d": 0.0
+  },
+  "ambientes_plan": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "desde": 0.0,
+    "hasta": null,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   }
+  ],
+  "efectos": [
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/libro-cierra",
+    "en": 30.3,
+    "cat": "mesa",
+    "motivo": "gramática de la serie: el libro se cierra con el título del episodio",
+    "db": 0.0,
+    "dura": 1.2
+   }
+  ],
+  "reglas": {},
+  "quitados": {},
+  "sello_seco": false,
+  "sin_efectos": [],
+  "genericos": [
+   {
+    "de": "hoja",
+    "k": 0,
+    "en": 24.57,
+    "queda": "@003-la-deuda-defraudada/higgsfield/carta-desdobla"
+   },
+   {
+    "de": "hoja",
+    "k": 1,
+    "en": 37.63,
+    "queda": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio"
+   },
+   {
+    "de": "hoja",
+    "k": 2,
+    "en": 54.15,
+    "queda": "@003-la-deuda-defraudada/higgsfield/carta-desdobla"
+   }
+  ],
+  "ajustes_voz": {
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@37.63": -6.2,
+   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@54.15": -2.3
+  }
+ },
+ "_biblioteca": {
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/amb-chincha-bucle.mp3": {
+   "dura": 60.501,
+   "nivel400": -24.49,
+   "pico": -14.29,
+   "lufs": -30.43
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/amb-mesa-bucle.mp3": {
+   "dura": 60.501,
+   "nivel400": -23.57,
+   "pico": -16.73,
+   "lufs": -30.45
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/carta-desdobla.mp3": {
+   "dura": 3.0,
+   "nivel400": -35.81,
+   "pico": -8.86,
+   "lufs": -35.92
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/e3-01-deuda-golpe-a.mp3": {
+   "dura": 1.399,
+   "nivel400": -22.88,
+   "pico": -1.76,
+   "lufs": -22.53
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/e3-02-sello-peso-a.mp3": {
+   "dura": 0.62,
+   "nivel400": -20.33,
+   "pico": -1.75,
+   "lufs": -18.24
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/e3-03-pila-asienta.mp3": {
+   "dura": 0.55,
+   "nivel400": -16.87,
+   "pico": -1.77,
+   "lufs": -16.15
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/e3-04-vales-cuenta.mp3": {
+   "dura": 5.987,
+   "nivel400": -26.36,
+   "pico": -0.76,
+   "lufs": -26.45
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/e3-05-vales-amontonan-b.mp3": {
+   "dura": 1.6,
+   "nivel400": -28.81,
+   "pico": -1.46,
+   "lufs": -25.58
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/e3-06-ganado-arreo.mp3": {
+   "dura": 6.987,
+   "nivel400": -21.52,
+   "pico": -1.8,
+   "lufs": -24.67
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/e3-09-periodico.mp3": {
+   "dura": 1.0,
+   "nivel400": -27.34,
+   "pico": -1.68,
+   "lufs": -23.58
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/folio-abre.mp3": {
+   "dura": 3.0,
+   "nivel400": -23.45,
+   "pico": -9.03,
+   "lufs": -21.33
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/grava-engranaje.mp3": {
+   "dura": 3.0,
+   "nivel400": -21.63,
+   "pico": -9.22,
+   "lufs": -24.91
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/hoja-fina-limpio.mp3": {
+   "dura": 2.0,
+   "nivel400": -25.15,
+   "pico": -1.34,
+   "lufs": -23.09
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/libro-cierra.mp3": {
+   "dura": 3.0,
+   "nivel400": -30.59,
+   "pico": -9.0,
+   "lufs": -34.77
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/pala-chincha.mp3": {
+   "dura": 5.0,
+   "nivel400": -28.67,
+   "pico": -9.1,
+   "lufs": -31.12
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/pluma-firma-limpio.mp3": {
+   "dura": 3.0,
+   "nivel400": -22.48,
+   "pico": -1.78,
+   "lufs": -24.38
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/reloj-plazos.mp3": {
+   "dura": 22.0,
+   "nivel400": -40.74,
+   "pico": -9.42,
+   "lufs": -41.63
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/saco-cubierta.mp3": {
+   "dura": 3.0,
+   "nivel400": -23.14,
+   "pico": -9.05,
+   "lufs": -24.71
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/sello-acta.mp3": {
+   "dura": 2.0,
+   "nivel400": -36.83,
+   "pico": -9.21,
+   "lufs": -34.47
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/traspaso-funcionario-limpio.mp3": {
+   "dura": 2.0,
+   "nivel400": -26.37,
+   "pico": -1.54,
+   "lufs": -29.14
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/traspaso-gestor.mp3": {
+   "dura": 2.0,
+   "nivel400": -25.29,
+   "pico": -9.16,
+   "lufs": -20.95
+  },
+  "videos/003-la-deuda-defraudada/sonido/higgsfield/traspaso-vendedor-limpio.mp3": {
+   "dura": 1.999,
+   "nivel400": -32.37,
+   "pico": -1.44,
+   "lufs": -31.28
+  }
+ }
+}
