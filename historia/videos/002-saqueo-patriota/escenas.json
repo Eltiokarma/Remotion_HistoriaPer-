@@ -5520,11 +5520,20 @@
      {
       "en": 50.89,
       "dura": 0.95,
-      "x": 4692,
-      "y": 1748,
-      "escala": 1.048,
+      "x": 4898,
+      "y": 1746,
+      "escala": 1.102,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ELITE, SANMARTIN, V_BAHIA"
+     },
+     {
+      "en": 55.8,
+      "dura": 1.2,
+      "x": 5376,
+      "y": 1805,
+      "escala": 0.784,
+      "peso": "pesado",
+      "motivo": "auditoría 4-dic: la élite, la flecha y el erario en un solo cuadro"
      },
      {
       "en": 60.74,
@@ -5552,7 +5561,7 @@
       "en": 78.36,
       "dura": 2.4,
       "x": 5376,
-      "y": 1839,
+      "y": 1797,
       "escala": 0.784,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1815 a 1821: el salto se recorre",
@@ -5646,6 +5655,12 @@
       {
        "en": 50.89,
        "dura": 0.95,
+       "ano": 1820.67,
+       "peso": "pesado"
+      },
+      {
+       "en": 55.8,
+       "dura": 1.2,
        "ano": 1820.67,
        "peso": "pesado"
       },
@@ -5983,6 +5998,7 @@
         117.15
        ]
       ],
+      "segun": "VIRREY PEZUELA",
       "apaga": [
        [
         0,
@@ -6829,7 +6845,7 @@
         50.89
        ],
        [
-        69.15,
+        55.8,
         117.15
        ]
       ]
@@ -6904,32 +6920,18 @@
         },
         {
          "tipo": "texto",
-         "texto": "8 DE SEPTIEMBRE DE 1820 · LA EXPEDICIÓN DESEMBARCA",
+         "texto": "8 DE SEPTIEMBRE DE 1820 · DESEMBARCA",
          "x": 960,
          "y": 930,
-         "w": 1097,
+         "w": 805,
          "en": 8.54,
          "size": 34,
          "color": "papel",
          "fuente": "maquina",
          "respaldo": true,
-         "clase": "cifra",
-         "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "UN EJÉRCITO QUE VIENE DE CHILE",
-         "x": 780,
-         "y": 830,
-         "w": 574,
-         "en": 9.34,
-         "size": 26,
-         "color": "papel",
-         "fuente": "mono",
-         "respaldo": true,
          "ref": "MARKHAM 1892, P. 245",
-         "clase": "fuente",
-         "refTam": 13,
+         "clase": "cifra",
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         }
        ],
@@ -6955,7 +6957,11 @@
         50.89
        ],
        [
-        69.15,
+        55.8,
+        78.36
+       ],
+       [
+        88.61,
         117.15
        ]
       ]
@@ -6974,17 +6980,10 @@
       "sub": "DLE, S. V. VIRREINATO",
       "tam": 28,
       "filete": "#b3261e",
+      "sale": 21.0,
       "atenua": [
        [
         32.15,
-        50.89
-       ],
-       [
-        69.15,
-        78.36
-       ],
-       [
-        88.61,
         117.15
        ]
       ]
@@ -7117,6 +7116,7 @@
       "sub": "DLE",
       "tam": 28,
       "filete": "#b3261e",
+      "sale": 71.68,
       "atenua": [
        [
         78.36,
@@ -9728,9 +9728,9 @@
      {
       "en": 0.05,
       "dura": 4.2,
-      "x": 4692,
-      "y": 1748,
-      "escala": 1.048,
+      "x": 5432,
+      "y": 1800,
+      "escala": 0.747,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1850 a 1821: el salto se recorre (sin anticipación: abre la escena)",
       "viaje": -14
@@ -9745,11 +9745,20 @@
       "motivo": "va a lo que nombra la voz: MONTEAGUDO, EXPROPIA, LIMA21"
      },
      {
+      "en": 17.74,
+      "dura": 1.2,
+      "x": 6472,
+      "y": 1512,
+      "escala": 1.1,
+      "peso": "pesado",
+      "motivo": "auditoría 4-dic: el ministro, con su cargo, y lo que hizo, juntos"
+     },
+     {
       "en": 19.13,
       "dura": 0.95,
-      "x": 7732,
-      "y": 1647,
-      "escala": 0.842,
+      "x": 7707,
+      "y": 1749,
+      "escala": 0.863,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: VECINOS, VECINOS_FIG, LIMA21"
      },
@@ -9757,13 +9766,13 @@
       "en": 23.23,
       "dura": 0.95,
       "x": 8090,
-      "y": 1671,
+      "y": 1662,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: IGLESIAS, VECINOS"
      },
      {
-      "en": 37.56,
+      "en": 37.44,
       "dura": 0.95,
       "x": 6920,
       "y": 2268,
@@ -9783,38 +9792,47 @@
      {
       "en": 80.44,
       "dura": 1.3,
-      "x": 8340,
-      "y": 1605,
-      "escala": 0.968,
+      "x": 8320,
+      "y": 1705,
+      "escala": 1.049,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_VALLE, CARRIL_B, VECINOS"
      },
      {
       "en": 82.24,
       "dura": 0.95,
-      "x": 8899,
-      "y": 1605,
-      "escala": 0.968,
+      "x": 8799,
+      "y": 1703,
+      "escala": 1.132,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: OFICIALES, V_VALLE, CARRIL_B"
      },
      {
       "en": 86.99,
       "dura": 0.95,
-      "x": 7292,
-      "y": 1765,
+      "x": 8510,
+      "y": 1895,
+      "escala": 0.817,
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: ECHENIQUE, REALISTAS, OFICIALES"
+     },
+     {
+      "en": 88.54,
+      "dura": 1.2,
+      "x": 9112,
+      "y": 2006,
       "escala": 1.1,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ECHENIQUE, REALISTAS, PREMIO"
+      "motivo": "auditoría 4-dic: los oficiales premiados y uno de ellos, con la flecha entera"
      },
      {
       "en": 94.63,
       "dura": 0.95,
-      "x": 8810,
-      "y": 1647,
-      "escala": 1.3,
+      "x": 9055,
+      "y": 1896,
+      "escala": 0.83,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: COCHRANE"
+      "motivo": "va a lo que nombra la voz: COCHRANE, ECHENIQUE"
      },
      {
       "en": 97.67,
@@ -9851,6 +9869,12 @@
        "peso": "pesado"
       },
       {
+       "en": 17.74,
+       "dura": 1.2,
+       "ano": 1821,
+       "peso": "pesado"
+      },
+      {
        "en": 19.13,
        "dura": 0.95,
        "ano": 1822,
@@ -9863,7 +9887,7 @@
        "peso": "pesado"
       },
       {
-       "en": 37.56,
+       "en": 37.44,
        "dura": 0.95,
        "ano": 1821,
        "peso": "pesado"
@@ -9889,6 +9913,12 @@
       {
        "en": 86.99,
        "dura": 0.95,
+       "ano": 1821,
+       "peso": "pesado"
+      },
+      {
+       "en": 88.54,
+       "dura": 1.2,
        "ano": 1821,
        "peso": "pesado"
       },
@@ -10251,6 +10281,7 @@
         112.44
        ]
       ],
+      "segun": "VIRREY PEZUELA",
       "apaga": [
        [
         0,
@@ -10991,6 +11022,7 @@
       "filete": "#b3261e",
       "rot": -1.5,
       "alto": 227,
+      "sale": 0.3,
       "atenua": [
        [
         0.05,
@@ -11024,10 +11056,6 @@
        }
       ],
       "atenua": [
-       [
-        0.05,
-        14.68
-       ],
        [
         23.23,
         112.44
@@ -11074,27 +11102,6 @@
       ]
      },
      {
-      "id": "VIRREINATO",
-      "tipo": "tira",
-      "x": 4200,
-      "y": 1820,
-      "ancho": 300,
-      "en": -1,
-      "texto": [
-       "VIRREINATO = TERRITORIO QUE GOBIERNA",
-       "UN VIRREY EN NOMBRE DEL REY"
-      ],
-      "sub": "DLE, S. V. VIRREINATO",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        14.68,
-        112.44
-       ]
-      ]
-     },
-     {
       "id": "LIMA21",
       "tipo": "imagen",
       "x": 7040,
@@ -11108,6 +11115,10 @@
       "atenua": [
        [
         0.05,
+        19.13
+       ],
+       [
+        23.23,
         112.44
        ]
       ]
@@ -11126,6 +11137,10 @@
        [
         0.05,
         14.68
+       ],
+       [
+        17.74,
+        19.13
        ],
        [
         23.23,
@@ -11214,33 +11229,7 @@
         80.44
        ],
        [
-        82.24,
-        112.44
-       ]
-      ]
-     },
-     {
-      "id": "ACREEDOR",
-      "tipo": "tira",
-      "x": 8440,
-      "y": 1200,
-      "ancho": 300,
-      "en": -1,
-      "texto": "ACREEDOR = AQUEL A QUIEN SE LE DEBE",
-      "sub": "DLE",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        0.05,
-        19.13
-       ],
-       [
-        23.23,
-        80.44
-       ],
-       [
-        86.99,
+        88.54,
         112.44
        ]
       ]
@@ -11259,7 +11248,7 @@
       ],
       "atenua": [
        [
-        19.13,
+        17.74,
         112.44
        ]
       ]
@@ -11280,7 +11269,7 @@
       "alto": 195,
       "atenua": [
        [
-        19.13,
+        17.74,
         112.44
        ]
       ]
@@ -11301,7 +11290,7 @@
       "alto": 200,
       "atenua": [
        [
-        19.13,
+        17.74,
         112.44
        ]
       ]
@@ -11316,12 +11305,13 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-monteagudo.png",
       "pie": "MONTEAGUDO",
       "bando": "investigado",
+      "segun": "MINISTRO",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
        "texto": "EXPULSADO · 1822",
        "clase": "estado",
-       "en": 38.26
+       "en": 36.49
       },
       "expresiones": [
        {
@@ -11349,7 +11339,7 @@
       ],
       "atenua": [
        [
-        37.56,
+        37.44,
         112.44
        ]
       ]
@@ -11368,7 +11358,7 @@
       "ref": "Q, P. 130",
       "atenua": [
        [
-        37.56,
+        37.44,
         112.44
        ]
       ]
@@ -11389,11 +11379,15 @@
       "alto": 162,
       "atenua": [
        [
-        37.56,
+        37.44,
         80.44
        ],
        [
         82.24,
+        86.99
+       ],
+       [
+        88.54,
         112.44
        ]
       ]
@@ -11437,8 +11431,8 @@
           24.18
          ],
          [
-          37.56,
-          38.51
+          37.44,
+          38.39
          ],
          [
           42.55,
@@ -11455,6 +11449,10 @@
          [
           86.99,
           87.94
+         ],
+         [
+          88.54,
+          89.74
          ],
          [
           94.63,
@@ -11494,8 +11492,8 @@
           24.18
          ],
          [
-          37.56,
-          38.51
+          37.44,
+          38.39
          ],
          [
           42.55,
@@ -11514,6 +11512,10 @@
           87.94
          ],
          [
+          88.54,
+          89.74
+         ],
+         [
           94.63,
           95.58
          ],
@@ -11530,7 +11532,7 @@
       ],
       "atenua": [
        [
-        37.56,
+        37.44,
         80.44
        ],
        [
@@ -11548,14 +11550,13 @@
       "en": 23.98,
       "titulo": "LAS IGLESIAS DE LIMA",
       "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
       "tam": 26,
       "rot": 1,
       "ref": "Q, P. 131, N. 5",
-      "alto": 153,
+      "alto": 118,
       "atenua": [
        [
-        37.56,
+        37.44,
         80.44
        ],
        [
@@ -11570,7 +11571,7 @@
       "x": 7020,
       "y": 2110,
       "ancho": 300,
-      "en": 38.31,
+      "en": 38.19,
       "texto": [
        "SECUESTRO = EL ESTADO EMBARGA LOS BIENES",
        "DE UN ENEMIGO Y SE QUEDA CON ELLOS"
@@ -11893,16 +11894,19 @@
         },
         {
          "tipo": "texto",
-         "texto": "EL DUEÑO PERDIÓ SU HACIENDA · EL ESTADO NO COBRÓ CASI NADA · LA TIERRA TERMINÓ EN MANOS DE UN OFICIAL",
+         "texto": "REALISTAS = FIELES A ESPAÑA",
          "x": 960,
-         "y": 990,
-         "w": 1676,
-         "en": 74.16,
-         "size": 26,
+         "y": 955,
+         "w": 612,
+         "en": 43.9,
+         "size": 34,
          "color": "papel",
-         "fuente": "mono",
+         "fuente": "maquina",
          "respaldo": true,
-         "clase": "fuente",
+         "sale": 59.56,
+         "ref": "Q, P. 131",
+         "clase": "concepto",
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         },
         {
@@ -11940,6 +11944,10 @@
            [
             86.99,
             87.94
+           ],
+           [
+            88.54,
+            89.74
            ],
            [
             94.63,
@@ -11994,6 +12002,10 @@
            [
             86.99,
             87.94
+           ],
+           [
+            88.54,
+            89.74
            ],
            [
             94.63,
@@ -12052,6 +12064,7 @@
       "rot": 1,
       "ref": "Q, P. 131",
       "alto": 194,
+      "sale": 80.24,
       "atenua": [
        [
         94.63,
@@ -12087,10 +12100,7 @@
       "y": 1970,
       "ancho": 300,
       "en": 83.26,
-      "texto": [
-       "EP. 1: EL PREMIO ERA DEL VIRREY",
-       "AHORA: EL PREMIO ES UNA HACIENDA"
-      ],
+      "texto": "PREMIO: DEL VIRREY → UNA HACIENDA",
       "tam": 28,
       "filete": "#b3261e",
       "atenua": [
@@ -12103,13 +12113,14 @@
      {
       "id": "ECHENIQUE",
       "tipo": "foto",
-      "x": 6640,
-      "y": 1560,
+      "x": 8780,
+      "y": 2250,
       "ancho": 190,
       "en": 87.74,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
       "pie": "ECHENIQUE",
       "bando": "investigado",
+      "segun": "OFICIAL",
       "rot": 2,
       "origen": 1024,
       "expresiones": [
@@ -12308,31 +12319,17 @@
         },
         {
          "tipo": "texto",
-         "texto": "NO LE HABÍAN PAGADO: SE COBRA EN PLATA",
+         "texto": "COCHRANE · JEFE DE LA FLOTA CHILENA",
          "x": 960,
          "y": 960,
-         "w": 825,
+         "w": 773,
          "en": 98.88,
          "size": 34,
          "color": "papel",
          "fuente": "maquina",
          "respaldo": true,
-         "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "JEFE DE LA FLOTA CHILENA DE LA EXPEDICIÓN",
-         "x": 960,
-         "y": 860,
-         "w": 766,
-         "en": 99.58,
-         "size": 26,
-         "color": "papel",
-         "fuente": "mono",
-         "respaldo": true,
          "ref": "Q, P. 132",
-         "clase": "fuente",
-         "refTam": 13,
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         }
        ],
@@ -12481,7 +12478,7 @@
       ],
       "a": [
        5785,
-       1529
+       1535
       ],
       "tipo": "cargo",
       "texto": "SU MINISTRO",
@@ -12498,11 +12495,11 @@
      {
       "de": [
        7494,
-       1512
+       1513
       ],
       "a": [
        6055,
-       1527
+       1533
       ],
       "tipo": "denuncia",
       "texto": "LO DENUNCIAN",
@@ -12519,11 +12516,11 @@
      {
       "de": [
        6047,
-       1551
+       1557
       ],
       "a": [
        7486,
-       1801
+       1802
       ],
       "tipo": "despojo",
       "texto": "SEGÚN EL FOLLETO",
@@ -12540,24 +12537,24 @@
      },
      {
       "de": [
-       9154,
-       1836
+       9190,
+       1970
       ],
       "a": [
-       6769,
-       1554
+       8909,
+       2152
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
       "en": 88.14,
-      "lado": 1,
+      "lado": -1,
       "foco": [
        [
         88.14,
         93.14
        ]
       ],
-      "curva": 0.1
+      "curva": -0.5
      }
     ],
     "hilos": [],
@@ -12565,7 +12562,7 @@
     "actas": [
      {
       "en": 30.9,
-      "hasta": 38.16,
+      "hasta": 36.39,
       "bando": "investigado",
       "sub": "MINISTRO DE SAN MARTÍN · 1821-1822",
       "foto": {
@@ -12586,18 +12583,13 @@
         "etiqueta": "QUÉ HIZO",
         "valor": "EXPROPIÓ A LA ÉLITE DE LIMA",
         "en": 32.56
-       },
-       {
-        "etiqueta": "LO QUE SIGUIÓ",
-        "valor": "EXPULSADO EN 1822",
-        "en": 33.68
        }
       ],
       "cps": 28,
       "sello": {
        "texto": "EXPULSADO · 1822",
        "clase": "estado",
-       "en": 34.74
+       "en": 33.98
       }
      }
     ],
@@ -12607,7 +12599,7 @@
       "dura": 1.0
      },
      {
-      "en": 37.66,
+      "en": 35.89,
       "dura": 1.0,
       "desde": "der"
      },
@@ -12696,12 +12688,12 @@
       "volumen": 0.25
      },
      {
-      "en": 34.74,
+      "en": 33.98,
       "nombre": "sello",
       "volumen": 0.45
      },
      {
-      "en": 37.91,
+      "en": 36.14,
       "nombre": "carpeta",
       "volumen": 0.4
      },
@@ -14686,7 +14678,7 @@
       "en": 50.75,
       "dura": 0.95,
       "x": 14450,
-      "y": 1561,
+      "y": 1553,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: RECIBO, T_RECLAMO"
@@ -14694,8 +14686,8 @@
      {
       "en": 54.05,
       "dura": 0.95,
-      "x": 14637,
-      "y": 1583,
+      "x": 14828,
+      "y": 1528,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: BILLETE, T_BILLETE, T_RECLAMO"
@@ -14703,36 +14695,36 @@
      {
       "en": 59.51,
       "dura": 0.95,
-      "x": 14889,
-      "y": 1581,
-      "escala": 0.943,
+      "x": 14940,
+      "y": 1573,
+      "escala": 1.196,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: BILLETE2, T_SINRESP, T_RECLAMO"
      },
      {
       "en": 64.27,
       "dura": 0.95,
-      "x": 15451,
-      "y": 1605,
-      "escala": 0.969,
+      "x": 15461,
+      "y": 1600,
+      "escala": 1.138,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: COFRE, T_CREDITO, T_BILLETE"
      },
      {
       "en": 70.29,
       "dura": 0.95,
-      "x": 15595,
-      "y": 1989,
-      "escala": 1.16,
+      "x": 15461,
+      "y": 1920,
+      "escala": 1.138,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PILA, T_PILA, T_CREDITO"
      },
      {
       "en": 73.51,
       "dura": 0.95,
-      "x": 15595,
-      "y": 1989,
-      "escala": 1.16,
+      "x": 15461,
+      "y": 1920,
+      "escala": 1.138,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: GENTE, T_CREDITO, T_PILA"
      },
@@ -15237,6 +15229,7 @@
         90.46
        ]
       ],
+      "segun": "VIRREY PEZUELA",
       "apaga": [
        [
         0,
@@ -15965,26 +15958,6 @@
       ]
      },
      {
-      "id": "PREG",
-      "tipo": "ficha",
-      "x": 10405,
-      "y": 740,
-      "ancho": 470,
-      "en": -1,
-      "titulo": "¿CÓMO NACE ENDEUDADO UN PAÍS QUE ACABA DE LIBERARSE?",
-      "sub": "LA PREGUNTA DEL EPISODIO",
-      "tam": 34,
-      "filete": "#b3261e",
-      "rot": -1.5,
-      "alto": 227,
-      "atenua": [
-       [
-        -1,
-        90.46
-       ]
-      ]
-     },
-     {
       "id": "SANMARTIN",
       "tipo": "foto",
       "x": 4643,
@@ -16048,27 +16021,6 @@
         }
        ]
       },
-      "atenua": [
-       [
-        -1,
-        90.46
-       ]
-      ]
-     },
-     {
-      "id": "VIRREINATO",
-      "tipo": "tira",
-      "x": 4200,
-      "y": 1820,
-      "ancho": 300,
-      "en": -1,
-      "texto": [
-       "VIRREINATO = TERRITORIO QUE GOBIERNA",
-       "UN VIRREY EN NOMBRE DEL REY"
-      ],
-      "sub": "DLE, S. V. VIRREINATO",
-      "tam": 28,
-      "filete": "#b3261e",
       "atenua": [
        [
         -1,
@@ -16190,24 +16142,6 @@
       ]
      },
      {
-      "id": "ACREEDOR",
-      "tipo": "tira",
-      "x": 8440,
-      "y": 1200,
-      "ancho": 300,
-      "en": -1,
-      "texto": "ACREEDOR = AQUEL A QUIEN SE LE DEBE",
-      "sub": "DLE",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        -1,
-        90.46
-       ]
-      ]
-     },
-     {
       "id": "LEGAJO",
       "tipo": "recorte",
       "x": 5580,
@@ -16278,6 +16212,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-monteagudo.png",
       "pie": "MONTEAGUDO",
       "bando": "investigado",
+      "segun": "MINISTRO",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -16413,11 +16348,10 @@
       "en": -1,
       "titulo": "LAS IGLESIAS DE LIMA",
       "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
       "tam": 26,
       "rot": 1,
       "ref": "Q, P. 131, N. 5",
-      "alto": 153,
+      "alto": 118,
       "atenua": [
        [
         -1,
@@ -16487,27 +16421,6 @@
       ]
      },
      {
-      "id": "REALISTAS",
-      "tipo": "ficha",
-      "x": 7660,
-      "y": 2050,
-      "ancho": 380,
-      "en": -1,
-      "titulo": "LOS REALISTAS",
-      "texto": "ESPAÑOLES Y CRIOLLOS FIELES A ESPAÑA",
-      "sub": "PIERDEN HACIENDAS Y CASAS",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 131",
-      "alto": 194,
-      "atenua": [
-       [
-        -1,
-        90.46
-       ]
-      ]
-     },
-     {
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
@@ -16535,10 +16448,7 @@
       "y": 1970,
       "ancho": 300,
       "en": -1,
-      "texto": [
-       "EP. 1: EL PREMIO ERA DEL VIRREY",
-       "AHORA: EL PREMIO ES UNA HACIENDA"
-      ],
+      "texto": "PREMIO: DEL VIRREY → UNA HACIENDA",
       "tam": 28,
       "filete": "#b3261e",
       "atenua": [
@@ -16551,13 +16461,14 @@
      {
       "id": "ECHENIQUE",
       "tipo": "foto",
-      "x": 6640,
-      "y": 1560,
+      "x": 8780,
+      "y": 2250,
       "ancho": 190,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
       "pie": "ECHENIQUE",
       "bando": "investigado",
+      "segun": "OFICIAL",
       "rot": 2,
       "origen": 1024,
       "expresiones": [
@@ -16756,6 +16667,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
       "pie": "BOLÍVAR",
       "bando": "investigado",
+      "segun": "SIMÓN BOLÍVAR",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -16901,10 +16813,10 @@
         },
         {
          "tipo": "texto",
-         "texto": "BOLÍVAR CONFISCA LOS BIENES DE LOS REFUGIADOS",
+         "texto": "BOLÍVAR CONFISCA BIENES",
          "x": 960,
          "y": 385,
-         "w": 781,
+         "w": 427,
          "en": 26.62,
          "size": 26,
          "color": "papel",
@@ -16924,10 +16836,7 @@
          "entra": "der",
          "z": 0.1,
          "etiqueta": {
-          "texto": [
-           "ADORNOS DE PLATA DE LAS IGLESIAS,",
-           "PARA MANTENER AL EJÉRCITO · Q, P. 134"
-          ],
+          "texto": "PLATA DE IGLESIAS → EJÉRCITO · Q, P. 134",
           "en": 29.72,
           "lado": "arriba",
           "size": 26,
@@ -16971,11 +16880,12 @@
       "ancho": 360,
       "en": 34.78,
       "titulo": "EL CONGRESO · 1826",
-      "texto": "CON EL ESTADO EN EXTREMA PENURIA Y ENDEUDADO",
+      "texto": "ESTADO EN EXTREMA PENURIA",
       "tam": 28,
       "rot": 1,
       "ref": "Q, P. 133",
-      "alto": 159,
+      "alto": 133,
+      "sale": 51.5,
       "atenua": [
        [
         50.75,
@@ -17011,7 +16921,6 @@
       "ancho": 300,
       "en": 51.9,
       "texto": "RECLAMO CONTRA EL ESTADO",
-      "sub": "AL DUEÑO DE UNA CASA, AL COMERCIANTE OBLIGADO A PRESTAR",
       "tam": 28,
       "atenua": [
        [
@@ -17032,30 +16941,18 @@
        0,
        -200
       ],
-      "rot": 3,
-      "atenua": [
-       [
-        64.27,
-        90.46
-       ]
-      ]
+      "rot": 3
      },
      {
       "id": "T_BILLETE",
       "tipo": "tira",
-      "x": 14930,
-      "y": 1800,
+      "x": 15070,
+      "y": 1650,
       "ancho": 300,
       "en": 56.32,
       "texto": "BILLETE = PAPEL QUE PROMETE PAGAR DESPUÉS",
       "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        70.29,
-        90.46
-       ]
-      ]
+      "filete": "#b3261e"
      },
      {
       "id": "BILLETE2",
@@ -17081,7 +16978,7 @@
       "id": "BILLETE3",
       "tipo": "recorte",
       "x": 15490,
-      "y": 1520,
+      "y": 1500,
       "ancho": 210,
       "en": 60.46,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -17101,7 +16998,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1620,
+      "y": 1500,
       "ancho": 210,
       "en": 60.66,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -17120,7 +17017,7 @@
      {
       "id": "T_SINRESP",
       "tipo": "tira",
-      "x": 15560,
+      "x": 15420,
       "y": 1790,
       "ancho": 300,
       "en": 61.4,
@@ -17150,7 +17047,7 @@
      {
       "id": "T_CREDITO",
       "tipo": "tira",
-      "x": 16080,
+      "x": 15960,
       "y": 1710,
       "ancho": 300,
       "en": 65.32,
@@ -17190,11 +17087,11 @@
       "ancho": 340,
       "en": 74.26,
       "titulo": "LA GENTE COMÚN",
-      "texto": "LA TERMINARÁ PAGANDO, Y MÁS CARA",
+      "texto": "LA PAGARÁ MÁS CARA",
       "sub": "SEGÚN QUIROZ",
       "tam": 28,
       "rot": 1,
-      "alto": 180
+      "alto": 153
      }
     ],
     "memoria": {
@@ -17299,7 +17196,7 @@
       ],
       "a": [
        5785,
-       1529
+       1535
       ],
       "tipo": "cargo",
       "texto": "SU MINISTRO",
@@ -17311,11 +17208,11 @@
      {
       "de": [
        7494,
-       1512
+       1513
       ],
       "a": [
        6055,
-       1527
+       1533
       ],
       "tipo": "denuncia",
       "texto": "LO DENUNCIAN",
@@ -17327,11 +17224,11 @@
      {
       "de": [
        6047,
-       1551
+       1557
       ],
       "a": [
        7486,
-       1801
+       1802
       ],
       "tipo": "despojo",
       "texto": "SEGÚN EL FOLLETO",
@@ -17343,28 +17240,28 @@
      },
      {
       "de": [
-       9154,
-       1836
+       9190,
+       1970
       ],
       "a": [
-       6769,
-       1554
+       8909,
+       2152
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
-      "curva": 0.1
+      "curva": -0.5
      },
      {
       "de": [
        12346,
-       1534
+       1535
       ],
       "a": [
        11981,
-       1529
+       1535
       ],
       "tipo": "denuncia",
       "texto": "«INVASORES»",
@@ -17385,7 +17282,7 @@
       ],
       "a": [
        11981,
-       1527
+       1534
       ],
       "tipo": "dinero",
       "texto": "+1 MILLÓN DE PESOS",
@@ -17397,7 +17294,8 @@
         43.6
        ]
       ],
-      "curva": 0.38
+      "curva": 0.38,
+      "sale": 51.5
      },
      {
       "de": [
@@ -17409,7 +17307,7 @@
        1960
       ],
       "tipo": "deuda",
-      "texto": "SE PAGARÁ MÁS CARO",
+      "texto": "",
       "en": 76.7,
       "lado": 1,
       "foco": [
@@ -17418,9 +17316,7 @@
         80.7
        ]
       ],
-      "curva": 0.08,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": 0.08
      }
     ],
     "hilos": [],
@@ -19460,7 +19356,7 @@
       "en": 15.34,
       "dura": 2.4,
       "x": 10805,
-      "y": 953,
+      "y": 1033,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1823 a 1823: el salto se recorre",
@@ -19477,13 +19373,31 @@
       "motivo": "entra en la foto «EL BONO · LONDRES, 1822», que cobra vida (transición 1)"
      },
      {
-      "en": 58.8,
+      "en": 55.02,
       "dura": 1.3,
-      "x": 11331,
-      "y": 929,
+      "x": 11325,
+      "y": 828,
       "escala": 1.3,
       "peso": "solemne",
-      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_BONO, P_TRATO, KINDER"
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_BONO"
+     },
+     {
+      "en": 58.37,
+      "dura": 0.63,
+      "x": 11753,
+      "y": 938,
+      "escala": 1.3,
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: P_TRATO"
+     },
+     {
+      "en": 59.0,
+      "dura": 1.2,
+      "x": 11712,
+      "y": 1295,
+      "escala": 0.675,
+      "peso": "pesado",
+      "motivo": "auditoría 4-dic: V_BONO cierra antes; Kinder cambia de cara a la vista, junto a «cerrando un trato»"
      },
      {
       "en": 62.59,
@@ -19506,36 +19420,36 @@
      {
       "en": 70.46,
       "dura": 0.95,
-      "x": 10095,
-      "y": 1493,
-      "escala": 1.04,
+      "x": 10115,
+      "y": 1500,
+      "escala": 1.024,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: RIVA, IMPROPIOS, CONGRESO23"
      },
      {
       "en": 81.91,
       "dura": 0.95,
-      "x": 10384,
-      "y": 1807,
-      "escala": 1.098,
+      "x": 9970,
+      "y": 1777,
+      "escala": 1.046,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: SEGUN_AC, T_RIVA, V_COCHRANE"
+      "motivo": "va a lo que nombra la voz: SEGUN_AC, OFICIALES, V_COCHRANE"
      },
      {
       "en": 85.99,
       "dura": 0.95,
-      "x": 12167,
-      "y": 1778,
-      "escala": 0.882,
+      "x": 10538,
+      "y": 1795,
+      "escala": 0.916,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: LF_ACUSA, LAFUENTE, TUDOR"
+      "motivo": "va a lo que nombra la voz: LF_ACUSA, LAFUENTE, SEGUN_AC"
      },
      {
       "en": 90.06,
       "dura": 1.4,
-      "x": 10448,
-      "y": 1569,
-      "escala": 0.86,
+      "x": 10538,
+      "y": 1795,
+      "escala": 0.916,
       "peso": "solemne",
       "motivo": "respiro: La Fuente con medio marco, solo la mitad añil; la otra mitad queda por llenar"
      }
@@ -19574,8 +19488,20 @@
        "peso": "pesado"
       },
       {
-       "en": 58.8,
+       "en": 55.02,
        "dura": 1.3,
+       "ano": 1822.75,
+       "peso": "pesado"
+      },
+      {
+       "en": 58.37,
+       "dura": 0.63,
+       "ano": 1822.67,
+       "peso": "pesado"
+      },
+      {
+       "en": 59.0,
+       "dura": 1.2,
        "ano": 1822.75,
        "peso": "pesado"
       },
@@ -20084,6 +20010,7 @@
         95.1
        ]
       ],
+      "segun": "VIRREY PEZUELA",
       "apaga": [
        [
         0,
@@ -20812,26 +20739,6 @@
       ]
      },
      {
-      "id": "PREG",
-      "tipo": "ficha",
-      "x": 10405,
-      "y": 740,
-      "ancho": 470,
-      "en": -1,
-      "titulo": "¿CÓMO NACE ENDEUDADO UN PAÍS QUE ACABA DE LIBERARSE?",
-      "sub": "LA PREGUNTA DEL EPISODIO",
-      "tam": 34,
-      "filete": "#b3261e",
-      "rot": -1.5,
-      "alto": 227,
-      "atenua": [
-       [
-        -1,
-        95.1
-       ]
-      ]
-     },
-     {
       "id": "SANMARTIN",
       "tipo": "foto",
       "x": 4643,
@@ -20895,27 +20802,6 @@
         }
        ]
       },
-      "atenua": [
-       [
-        -1,
-        95.1
-       ]
-      ]
-     },
-     {
-      "id": "VIRREINATO",
-      "tipo": "tira",
-      "x": 4200,
-      "y": 1820,
-      "ancho": 300,
-      "en": -1,
-      "texto": [
-       "VIRREINATO = TERRITORIO QUE GOBIERNA",
-       "UN VIRREY EN NOMBRE DEL REY"
-      ],
-      "sub": "DLE, S. V. VIRREINATO",
-      "tam": 28,
-      "filete": "#b3261e",
       "atenua": [
        [
         -1,
@@ -21041,24 +20927,6 @@
       ]
      },
      {
-      "id": "ACREEDOR",
-      "tipo": "tira",
-      "x": 8440,
-      "y": 1200,
-      "ancho": 300,
-      "en": -1,
-      "texto": "ACREEDOR = AQUEL A QUIEN SE LE DEBE",
-      "sub": "DLE",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        -1,
-        95.1
-       ]
-      ]
-     },
-     {
       "id": "LEGAJO",
       "tipo": "recorte",
       "x": 5580,
@@ -21129,6 +20997,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-monteagudo.png",
       "pie": "MONTEAGUDO",
       "bando": "investigado",
+      "segun": "MINISTRO",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -21264,11 +21133,10 @@
       "en": -1,
       "titulo": "LAS IGLESIAS DE LIMA",
       "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
       "tam": 26,
       "rot": 1,
       "ref": "Q, P. 131, N. 5",
-      "alto": 153,
+      "alto": 118,
       "atenua": [
        [
         -1,
@@ -21338,27 +21206,6 @@
       ]
      },
      {
-      "id": "REALISTAS",
-      "tipo": "ficha",
-      "x": 7660,
-      "y": 2050,
-      "ancho": 380,
-      "en": -1,
-      "titulo": "LOS REALISTAS",
-      "texto": "ESPAÑOLES Y CRIOLLOS FIELES A ESPAÑA",
-      "sub": "PIERDEN HACIENDAS Y CASAS",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 131",
-      "alto": 194,
-      "atenua": [
-       [
-        -1,
-        95.1
-       ]
-      ]
-     },
-     {
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
@@ -21375,6 +21222,10 @@
       "atenua": [
        [
         -1,
+        81.91
+       ],
+       [
+        85.99,
         95.1
        ]
       ]
@@ -21386,10 +21237,7 @@
       "y": 1970,
       "ancho": 300,
       "en": -1,
-      "texto": [
-       "EP. 1: EL PREMIO ERA DEL VIRREY",
-       "AHORA: EL PREMIO ES UNA HACIENDA"
-      ],
+      "texto": "PREMIO: DEL VIRREY → UNA HACIENDA",
       "tam": 28,
       "filete": "#b3261e",
       "atenua": [
@@ -21402,13 +21250,14 @@
      {
       "id": "ECHENIQUE",
       "tipo": "foto",
-      "x": 6640,
-      "y": 1560,
+      "x": 8780,
+      "y": 2250,
       "ancho": 190,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
       "pie": "ECHENIQUE",
       "bando": "investigado",
+      "segun": "OFICIAL",
       "rot": 2,
       "origen": 1024,
       "expresiones": [
@@ -21463,6 +21312,10 @@
       "atenua": [
        [
         -1,
+        81.91
+       ],
+       [
+        85.99,
         95.1
        ]
       ]
@@ -21511,10 +21364,6 @@
        [
         -1,
         81.91
-       ],
-       [
-        85.99,
-        95.1
        ]
       ]
      },
@@ -21581,6 +21430,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
       "pie": "BOLÍVAR",
       "bando": "investigado",
+      "segun": "SIMÓN BOLÍVAR",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -21604,6 +21454,10 @@
       "atenua": [
        [
         -1,
+        59.0
+       ],
+       [
+        62.59,
         95.1
        ]
       ]
@@ -21624,6 +21478,10 @@
       "atenua": [
        [
         -1,
+        59.0
+       ],
+       [
+        62.59,
         95.1
        ]
       ]
@@ -21663,30 +21521,6 @@
       "atenua": [
        [
         -1,
-        85.99
-       ],
-       [
-        90.06,
-        95.1
-       ]
-      ]
-     },
-     {
-      "id": "CONGRESO26",
-      "tipo": "ficha",
-      "x": 14810,
-      "y": 1520,
-      "ancho": 360,
-      "en": -1,
-      "titulo": "EL CONGRESO · 1826",
-      "texto": "CON EL ESTADO EN EXTREMA PENURIA Y ENDEUDADO",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 133",
-      "alto": 159,
-      "atenua": [
-       [
-        -1,
         95.1
        ]
       ]
@@ -21719,7 +21553,6 @@
       "ancho": 300,
       "en": -1,
       "texto": "RECLAMO CONTRA EL ESTADO",
-      "sub": "AL DUEÑO DE UNA CASA, AL COMERCIANTE OBLIGADO A PRESTAR",
       "tam": 28,
       "atenua": [
        [
@@ -21743,7 +21576,7 @@
       "rot": 3,
       "atenua": [
        [
-        -1,
+        9.24,
         95.1
        ]
       ]
@@ -21751,8 +21584,8 @@
      {
       "id": "T_BILLETE",
       "tipo": "tira",
-      "x": 14930,
-      "y": 1800,
+      "x": 15070,
+      "y": 1650,
       "ancho": 300,
       "en": -1,
       "texto": "BILLETE = PAPEL QUE PROMETE PAGAR DESPUÉS",
@@ -21760,7 +21593,7 @@
       "filete": "#b3261e",
       "atenua": [
        [
-        -1,
+        9.24,
         95.1
        ]
       ]
@@ -21789,7 +21622,7 @@
       "id": "BILLETE3",
       "tipo": "recorte",
       "x": 15490,
-      "y": 1520,
+      "y": 1500,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -21809,7 +21642,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1620,
+      "y": 1500,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -21828,7 +21661,7 @@
      {
       "id": "T_SINRESP",
       "tipo": "tira",
-      "x": 15560,
+      "x": 15420,
       "y": 1790,
       "ancho": 300,
       "en": -1,
@@ -21864,7 +21697,7 @@
      {
       "id": "T_CREDITO",
       "tipo": "tira",
-      "x": 16080,
+      "x": 15960,
       "y": 1710,
       "ancho": 300,
       "en": -1,
@@ -21922,11 +21755,11 @@
       "ancho": 340,
       "en": -1,
       "titulo": "LA GENTE COMÚN",
-      "texto": "LA TERMINARÁ PAGANDO, Y MÁS CARA",
+      "texto": "LA PAGARÁ MÁS CARA",
       "sub": "SEGÚN QUIROZ",
       "tam": 28,
       "rot": 1,
-      "alto": 180,
+      "alto": 153,
       "atenua": [
        [
         9.24,
@@ -22071,7 +21904,7 @@
       "origen": 2048,
       "atenua": [
        [
-        58.8,
+        55.02,
         95.1
        ]
       ]
@@ -22116,6 +21949,10 @@
       ],
       "atenua": [
        [
+        55.02,
+        59.0
+       ],
+       [
         81.91,
         95.1
        ]
@@ -22134,7 +21971,7 @@
       "ref": "Q, P. 137",
       "atenua": [
        [
-        58.8,
+        55.02,
         95.1
        ]
       ]
@@ -22193,6 +22030,10 @@
       ],
       "atenua": [
        [
+        55.02,
+        59.0
+       ],
+       [
         81.91,
         95.1
        ]
@@ -22246,10 +22087,7 @@
          "z": 0.1,
          "rot": -3,
          "etiqueta": {
-          "texto": [
-           "BONO = PAPEL DE DEUDA QUE SE COMPRA Y SE VENDE",
-           "SU PRECIO SE CUENTA SOBRE 100"
-          ],
+          "texto": "BONO = PAPEL DE DEUDA",
           "en": 23.3,
           "lado": "abajo",
           "size": 26,
@@ -22296,8 +22134,12 @@
           "arranca": 28.84,
           "pausas": [
            [
-            58.8,
-            60.1
+            55.02,
+            56.32
+           ],
+           [
+            58.37,
+            60.2
            ],
            [
             62.59,
@@ -22327,36 +22169,13 @@
          },
          "figura": "caballero-compra-bono",
          "sombra": false,
-         "etiqueta": {
-          "texto": "QUIEN LO COMPRA LE PRESTA AL PERÚ",
-          "en": 28.74,
-          "lado": "der",
-          "size": 26,
-          "margen": 14,
-          "filete": "ocre"
-         },
          "sale": 39.62
-        },
-        {
-         "tipo": "texto",
-         "texto": "EL PERÚ DEBE: 100 LIBRAS",
-         "x": 1420,
-         "y": 330,
-         "w": 520,
-         "en": 30.8,
-         "size": 34,
-         "color": "papel",
-         "fuente": "imprenta",
-         "respaldo": true,
-         "sale": 39.62,
-         "clase": "cifra",
-         "respaldoAlfa": 0.86
         },
         {
          "tipo": "texto",
          "texto": "INTERÉS: 6 % AL AÑO",
          "x": 1420,
-         "y": 510,
+         "y": 330,
          "w": 433,
          "en": 32.74,
          "size": 34,
@@ -22419,10 +22238,10 @@
         },
         {
          "tipo": "texto",
-         "texto": "6 % AL AÑO, SOBRE LA DEUDA CONTRATADA",
+         "texto": "6 % AL AÑO SOBRE LOS 100",
          "x": 1350,
          "y": 330,
-         "w": 696,
+         "w": 469,
          "en": 42.48,
          "size": 26,
          "color": "papel",
@@ -22445,21 +22264,9 @@
          "fuente": "imprenta",
          "respaldo": true,
          "subraya": 50.48,
+         "ref": "DLE",
          "clase": "concepto",
-         "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "DLE · MAYOR QUE EL QUE LA LEY PERMITÍA",
-         "x": 1440,
-         "y": 890,
-         "w": 714,
-         "en": 50.08,
-         "size": 26,
-         "color": "papel",
-         "fuente": "mono",
-         "respaldo": true,
-         "clase": "fuente",
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         }
        ],
@@ -22480,6 +22287,10 @@
        ]
       },
       "atenua": [
+       [
+        58.37,
+        59.0
+       ],
        [
         62.59,
         95.1
@@ -22502,10 +22313,6 @@
       "atenua": [
        [
         70.46,
-        85.99
-       ],
-       [
-        90.06,
         95.1
        ]
       ]
@@ -22525,7 +22332,7 @@
       "atenua": [
        [
         81.91,
-        90.06
+        95.1
        ]
       ]
      },
@@ -22553,24 +22360,9 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
       "pie": "RIVA-AGÜERO",
       "bando": "acusado",
+      "segun": "PRIMER PRESIDENTE",
       "rot": 1.5,
       "origen": 2048
-     },
-     {
-      "id": "T_RIVA",
-      "tipo": "tira",
-      "x": 10920,
-      "y": 1750,
-      "ancho": 300,
-      "en": 74.22,
-      "texto": "PRIMER PRESIDENTE DEL PERÚ",
-      "tam": 28,
-      "atenua": [
-       [
-        90.06,
-        95.1
-       ]
-      ]
      },
      {
       "id": "SEGUN_AC",
@@ -22587,7 +22379,7 @@
      {
       "id": "LAFUENTE",
       "tipo": "foto",
-      "x": 11320,
+      "x": 11340,
       "y": 1550,
       "ancho": 210,
       "en": 87.2,
@@ -22614,8 +22406,8 @@
      {
       "id": "LF_ACUSA",
       "tipo": "imagen",
-      "x": 12160,
-      "y": 1560,
+      "x": 11320,
+      "y": 2020,
       "ancho": 290,
       "en": 86.74,
       "src": "compartido/imagenes/expediente/expresiones/la-fuente-acusador.png",
@@ -22728,7 +22520,7 @@
       ],
       "a": [
        5785,
-       1529
+       1535
       ],
       "tipo": "cargo",
       "texto": "SU MINISTRO",
@@ -22740,11 +22532,11 @@
      {
       "de": [
        7494,
-       1512
+       1513
       ],
       "a": [
        6055,
-       1527
+       1533
       ],
       "tipo": "denuncia",
       "texto": "LO DENUNCIAN",
@@ -22756,11 +22548,11 @@
      {
       "de": [
        6047,
-       1551
+       1557
       ],
       "a": [
        7486,
-       1801
+       1802
       ],
       "tipo": "despojo",
       "texto": "SEGÚN EL FOLLETO",
@@ -22772,28 +22564,28 @@
      },
      {
       "de": [
-       9154,
-       1836
+       9190,
+       1970
       ],
       "a": [
-       6769,
-       1554
+       8909,
+       2152
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
-      "curva": 0.1
+      "curva": -0.5
      },
      {
       "de": [
        12346,
-       1534
+       1535
       ],
       "a": [
        11981,
-       1529
+       1535
       ],
       "tipo": "denuncia",
       "texto": "«INVASORES»",
@@ -22809,14 +22601,15 @@
       ],
       "a": [
        11981,
-       1527
+       1534
       ],
       "tipo": "dinero",
       "texto": "+1 MILLÓN DE PESOS",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.38
+      "curva": 0.38,
+      "sale": -1
      },
      {
       "de": [
@@ -22828,13 +22621,11 @@
        1960
       ],
       "tipo": "deuda",
-      "texto": "SE PAGARÁ MÁS CARO",
+      "texto": "",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.08,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": 0.08
      },
      {
       "de": [
@@ -22846,7 +22637,7 @@
        1032
       ],
       "tipo": "contrato",
-      "texto": "EL CONTRATISTA DEL PRÉSTAMO",
+      "texto": "",
       "en": 15.94,
       "lado": -1,
       "foco": [
@@ -22869,7 +22660,7 @@
       "tipo": "negocio",
       "texto": "NEGOCIOS PRIVADOS",
       "en": 59.2,
-      "lado": 1,
+      "lado": -1,
       "foco": [
        [
         59.2,
@@ -22881,11 +22672,11 @@
      {
       "de": [
        10106,
-       1576
+       1578
       ],
       "a": [
        10405,
-       1681
+       1686
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -22903,12 +22694,12 @@
      },
      {
       "de": [
-       11187,
+       11207,
        1562
       ],
       "a": [
        10675,
-       1694
+       1700
       ],
       "tipo": "cargo",
       "texto": "LO DEPONE, 1823",
@@ -22924,12 +22715,12 @@
      },
      {
       "de": [
-       11187,
+       11207,
        1562
       ],
       "a": [
        10675,
-       1694
+       1700
       ],
       "tipo": "denuncia",
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
@@ -22941,9 +22732,7 @@
         94.34
        ]
       ],
-      "curva": -0.2,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": -0.2
      }
     ],
     "hilos": [],
@@ -23941,7 +23730,7 @@
       },
       {
        "desde": 23.45,
-       "hasta": 59.4,
+       "hasta": 55.62,
        "texto": "1822 · EL BONO"
       }
      ]
@@ -25827,9 +25616,9 @@
      ]
     },
     "inicio": {
-     "x": 10448,
-     "y": 1569,
-     "escala": 0.86
+     "x": 10538,
+     "y": 1795,
+     "escala": 0.916
     },
     "tomas": [
      {
@@ -25872,9 +25661,9 @@
      {
       "en": 33.92,
       "dura": 1.3,
-      "x": 14281,
-      "y": 1196,
-      "escala": 0.784,
+      "x": 14383,
+      "y": 1186,
+      "escala": 0.796,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MITAD, OFI_BOL, BOL_ANSIOSO"
      },
@@ -25882,8 +25671,8 @@
       "en": 37.3,
       "dura": 1.0,
       "x": 14068,
-      "y": 1812,
-      "escala": 1.048,
+      "y": 1785,
+      "escala": 1.112,
       "peso": "pesado",
       "motivo": "respiro: la ficha de los oficiales y Bolívar ansioso, quietos y legibles (la referencia llega a 13 px, §24.8)"
      },
@@ -25908,9 +25697,9 @@
      {
       "en": 58.13,
       "dura": 0.95,
-      "x": 15831,
-      "y": 923,
-      "escala": 1.3,
+      "x": 15909,
+      "y": 896,
+      "escala": 1.228,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: SUELDOS, OLMEDO, V_PATIO"
      },
@@ -25918,7 +25707,7 @@
       "en": 65.67,
       "dura": 0.95,
       "x": 15952,
-      "y": 926,
+      "y": 897,
       "escala": 1.157,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: TRATOS5, SUELDOS, V_PATIO"
@@ -25926,15 +25715,24 @@
      {
       "en": 72.07,
       "dura": 0.95,
-      "x": 16054,
-      "y": 930,
-      "escala": 1.016,
+      "x": 16034,
+      "y": 929,
+      "escala": 1.041,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: DEUDA18, TRATOS5, V_PATIO"
      },
      {
-      "en": 76.14,
-      "dura": 3.98,
+      "en": 73.32,
+      "dura": 1.4,
+      "x": 16640,
+      "y": 378,
+      "escala": 1.105,
+      "peso": "pesado",
+      "motivo": "auditoría 4-dic: la deuda que queda, sola y de cerca"
+     },
+     {
+      "en": 76.36,
+      "dura": 3.76,
       "x": 26404,
       "y": 760,
       "escala": 0.62,
@@ -26025,8 +25823,14 @@
        "peso": "pesado"
       },
       {
-       "en": 76.14,
-       "dura": 3.98,
+       "en": 73.32,
+       "dura": 1.4,
+       "ano": 1826,
+       "peso": "pesado"
+      },
+      {
+       "en": 76.36,
+       "dura": 3.76,
        "ano": 1848.6,
        "peso": "solemne"
       },
@@ -26605,6 +26409,7 @@
         93.3
        ]
       ],
+      "segun": "VIRREY PEZUELA",
       "apaga": [
        [
         0,
@@ -27333,26 +27138,6 @@
       ]
      },
      {
-      "id": "PREG",
-      "tipo": "ficha",
-      "x": 10405,
-      "y": 740,
-      "ancho": 470,
-      "en": -1,
-      "titulo": "¿CÓMO NACE ENDEUDADO UN PAÍS QUE ACABA DE LIBERARSE?",
-      "sub": "LA PREGUNTA DEL EPISODIO",
-      "tam": 34,
-      "filete": "#b3261e",
-      "rot": -1.5,
-      "alto": 227,
-      "atenua": [
-       [
-        0.06,
-        93.3
-       ]
-      ]
-     },
-     {
       "id": "SANMARTIN",
       "tipo": "foto",
       "x": 4643,
@@ -27416,27 +27201,6 @@
         }
        ]
       },
-      "atenua": [
-       [
-        0.06,
-        93.3
-       ]
-      ]
-     },
-     {
-      "id": "VIRREINATO",
-      "tipo": "tira",
-      "x": 4200,
-      "y": 1820,
-      "ancho": 300,
-      "en": -1,
-      "texto": [
-       "VIRREINATO = TERRITORIO QUE GOBIERNA",
-       "UN VIRREY EN NOMBRE DEL REY"
-      ],
-      "sub": "DLE, S. V. VIRREINATO",
-      "tam": 28,
-      "filete": "#b3261e",
       "atenua": [
        [
         0.06,
@@ -27558,24 +27322,6 @@
       ]
      },
      {
-      "id": "ACREEDOR",
-      "tipo": "tira",
-      "x": 8440,
-      "y": 1200,
-      "ancho": 300,
-      "en": -1,
-      "texto": "ACREEDOR = AQUEL A QUIEN SE LE DEBE",
-      "sub": "DLE",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        0.06,
-        93.3
-       ]
-      ]
-     },
-     {
       "id": "LEGAJO",
       "tipo": "recorte",
       "x": 5580,
@@ -27646,6 +27392,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-monteagudo.png",
       "pie": "MONTEAGUDO",
       "bando": "investigado",
+      "segun": "MINISTRO",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -27781,11 +27528,10 @@
       "en": -1,
       "titulo": "LAS IGLESIAS DE LIMA",
       "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
       "tam": 26,
       "rot": 1,
       "ref": "Q, P. 131, N. 5",
-      "alto": 153,
+      "alto": 118,
       "atenua": [
        [
         0.06,
@@ -27855,27 +27601,6 @@
       ]
      },
      {
-      "id": "REALISTAS",
-      "tipo": "ficha",
-      "x": 7660,
-      "y": 2050,
-      "ancho": 380,
-      "en": -1,
-      "titulo": "LOS REALISTAS",
-      "texto": "ESPAÑOLES Y CRIOLLOS FIELES A ESPAÑA",
-      "sub": "PIERDEN HACIENDAS Y CASAS",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 131",
-      "alto": 194,
-      "atenua": [
-       [
-        0.06,
-        93.3
-       ]
-      ]
-     },
-     {
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
@@ -27903,10 +27628,7 @@
       "y": 1970,
       "ancho": 300,
       "en": -1,
-      "texto": [
-       "EP. 1: EL PREMIO ERA DEL VIRREY",
-       "AHORA: EL PREMIO ES UNA HACIENDA"
-      ],
+      "texto": "PREMIO: DEL VIRREY → UNA HACIENDA",
       "tam": 28,
       "filete": "#b3261e",
       "atenua": [
@@ -27919,13 +27641,14 @@
      {
       "id": "ECHENIQUE",
       "tipo": "foto",
-      "x": 6640,
-      "y": 1560,
+      "x": 8780,
+      "y": 2250,
       "ancho": 190,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
       "pie": "ECHENIQUE",
       "bando": "investigado",
+      "segun": "OFICIAL",
       "rot": 2,
       "origen": 1024,
       "expresiones": [
@@ -28094,6 +27817,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
       "pie": "BOLÍVAR",
       "bando": "investigado",
+      "segun": "SIMÓN BOLÍVAR",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -28181,26 +27905,6 @@
       ]
      },
      {
-      "id": "CONGRESO26",
-      "tipo": "ficha",
-      "x": 14810,
-      "y": 1520,
-      "ancho": 360,
-      "en": -1,
-      "titulo": "EL CONGRESO · 1826",
-      "texto": "CON EL ESTADO EN EXTREMA PENURIA Y ENDEUDADO",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 133",
-      "alto": 159,
-      "atenua": [
-       [
-        0.06,
-        93.3
-       ]
-      ]
-     },
-     {
       "id": "RECIBO",
       "tipo": "recorte",
       "x": 14440,
@@ -28216,10 +27920,6 @@
       "atenua": [
        [
         0.06,
-        33.92
-       ],
-       [
-        48.86,
         93.3
        ]
       ]
@@ -28232,15 +27932,10 @@
       "ancho": 300,
       "en": -1,
       "texto": "RECLAMO CONTRA EL ESTADO",
-      "sub": "AL DUEÑO DE UNA CASA, AL COMERCIANTE OBLIGADO A PRESTAR",
       "tam": 28,
       "atenua": [
        [
         0.06,
-        33.92
-       ],
-       [
-        48.86,
         93.3
        ]
       ]
@@ -28268,8 +27963,8 @@
      {
       "id": "T_BILLETE",
       "tipo": "tira",
-      "x": 14930,
-      "y": 1800,
+      "x": 15070,
+      "y": 1650,
       "ancho": 300,
       "en": -1,
       "texto": "BILLETE = PAPEL QUE PROMETE PAGAR DESPUÉS",
@@ -28310,7 +28005,7 @@
       "id": "BILLETE3",
       "tipo": "recorte",
       "x": 15490,
-      "y": 1520,
+      "y": 1500,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -28334,7 +28029,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1620,
+      "y": 1500,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -28357,7 +28052,7 @@
      {
       "id": "T_SINRESP",
       "tipo": "tira",
-      "x": 15560,
+      "x": 15420,
       "y": 1790,
       "ancho": 300,
       "en": -1,
@@ -28397,7 +28092,7 @@
      {
       "id": "T_CREDITO",
       "tipo": "tira",
-      "x": 16080,
+      "x": 15960,
       "y": 1710,
       "ancho": 300,
       "en": -1,
@@ -28455,11 +28150,11 @@
       "ancho": 340,
       "en": -1,
       "titulo": "LA GENTE COMÚN",
-      "texto": "LA TERMINARÁ PAGANDO, Y MÁS CARA",
+      "texto": "LA PAGARÁ MÁS CARA",
       "sub": "SEGÚN QUIROZ",
       "tam": 28,
       "rot": 1,
-      "alto": 180,
+      "alto": 153,
       "atenua": [
        [
         0.06,
@@ -28745,24 +28440,9 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
       "pie": "RIVA-AGÜERO",
       "bando": "acusado",
+      "segun": "PRIMER PRESIDENTE",
       "rot": 1.5,
       "origen": 2048,
-      "atenua": [
-       [
-        0.06,
-        93.3
-       ]
-      ]
-     },
-     {
-      "id": "T_RIVA",
-      "tipo": "tira",
-      "x": 10920,
-      "y": 1750,
-      "ancho": 300,
-      "en": -1,
-      "texto": "PRIMER PRESIDENTE DEL PERÚ",
-      "tam": 28,
       "atenua": [
        [
         0.06,
@@ -28791,7 +28471,7 @@
      {
       "id": "LAFUENTE",
       "tipo": "foto",
-      "x": 11320,
+      "x": 11340,
       "y": 1550,
       "ancho": 210,
       "en": -1,
@@ -28824,8 +28504,8 @@
      {
       "id": "LF_ACUSA",
       "tipo": "imagen",
-      "x": 12160,
-      "y": 1560,
+      "x": 11320,
+      "y": 2020,
       "ancho": 290,
       "en": -1,
       "src": "compartido/imagenes/expediente/expresiones/la-fuente-acusador.png",
@@ -28856,7 +28536,7 @@
       "alto": 133,
       "atenua": [
        [
-        33.92,
+        48.86,
         93.3
        ]
       ]
@@ -29026,12 +28706,9 @@
          "z": 0.1,
          "rot": -6,
          "etiqueta": {
-          "texto": [
-           "INTERESES COBRADOS DE ENTRADA",
-           "SE DESCUENTAN ANTES DE ENTREGAR"
-          ],
+          "texto": "INTERESES",
           "en": 26.52,
-          "lado": "arriba",
+          "lado": "abajo",
           "size": 26,
           "margen": 14,
           "filete": "ocre"
@@ -29135,12 +28812,12 @@
       "id": "BOL_ANSIOSO",
       "tipo": "imagen",
       "x": 14340,
-      "y": 2010,
+      "y": 1960,
       "ancho": 290,
       "en": 35.9,
       "src": "compartido/imagenes/expediente/expresiones/bolivar-ansioso.png",
       "aspecto": 0.8,
-      "pie": "ESPERABA «ANSIOSAMENTE» LOS FONDOS",
+      "pie": "ESPERABA LOS FONDOS",
       "recreacion": true,
       "rot": -1.5,
       "alto": 406,
@@ -29259,19 +28936,6 @@
         },
         {
          "tipo": "texto",
-         "texto": "30",
-         "x": 790,
-         "y": 520,
-         "w": 140,
-         "en": 49.16,
-         "size": 46,
-         "color": "rojo",
-         "fuente": "imprenta",
-         "respaldo": true,
-         "clase": "cifra"
-        },
-        {
-         "tipo": "texto",
          "texto": "IMPAGO · 1826",
          "x": 1320,
          "y": 420,
@@ -29345,7 +29009,11 @@
             73.02
            ],
            [
-            76.14,
+            73.32,
+            74.72
+           ],
+           [
+            76.36,
             84.32
            ]
           ]
@@ -29410,15 +29078,13 @@
      {
       "id": "SUELDOS",
       "tipo": "tira",
-      "x": 16160,
-      "y": 900,
+      "x": 16240,
+      "y": 600,
       "ancho": 300,
       "en": 58.88,
-      "texto": [
-       "SIN SUELDO: ACREEDORES DEL MISMO",
-       "ESTADO QUE REPRESENTABAN"
-      ],
+      "texto": "SIN SUELDO: ACREEDORES DE SU PROPIO ESTADO",
       "tam": 28,
+      "sale": 72.52,
       "atenua": [
        [
         72.07,
@@ -29435,12 +29101,13 @@
       "en": 66.42,
       "texto": "SE ENRIQUECEN CON COMISIONES Y TRATOS IMPROPIOS",
       "tam": 28,
-      "ref": "QUIROZ, P. 140"
+      "ref": "QUIROZ, P. 140",
+      "sale": 72.52
      },
      {
       "id": "DEUDA18",
       "tipo": "ficha",
-      "x": 16680,
+      "x": 16640,
       "y": 750,
       "ancho": 420,
       "en": 72.82,
@@ -29555,7 +29222,7 @@
       ],
       "a": [
        5785,
-       1529
+       1535
       ],
       "tipo": "cargo",
       "texto": "SU MINISTRO",
@@ -29567,11 +29234,11 @@
      {
       "de": [
        7494,
-       1512
+       1513
       ],
       "a": [
        6055,
-       1527
+       1533
       ],
       "tipo": "denuncia",
       "texto": "LO DENUNCIAN",
@@ -29583,11 +29250,11 @@
      {
       "de": [
        6047,
-       1551
+       1557
       ],
       "a": [
        7486,
-       1801
+       1802
       ],
       "tipo": "despojo",
       "texto": "SEGÚN EL FOLLETO",
@@ -29599,28 +29266,28 @@
      },
      {
       "de": [
-       9154,
-       1836
+       9190,
+       1970
       ],
       "a": [
-       6769,
-       1554
+       8909,
+       2152
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
-      "curva": 0.1
+      "curva": -0.5
      },
      {
       "de": [
        12346,
-       1534
+       1535
       ],
       "a": [
        11981,
-       1529
+       1535
       ],
       "tipo": "denuncia",
       "texto": "«INVASORES»",
@@ -29636,14 +29303,15 @@
       ],
       "a": [
        11981,
-       1527
+       1534
       ],
       "tipo": "dinero",
       "texto": "+1 MILLÓN DE PESOS",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.38
+      "curva": 0.38,
+      "sale": -1
      },
      {
       "de": [
@@ -29655,13 +29323,11 @@
        1960
       ],
       "tipo": "deuda",
-      "texto": "SE PAGARÁ MÁS CARO",
+      "texto": "",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.08,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": 0.08
      },
      {
       "de": [
@@ -29673,7 +29339,7 @@
        1032
       ],
       "tipo": "contrato",
-      "texto": "EL CONTRATISTA DEL PRÉSTAMO",
+      "texto": "",
       "en": -1,
       "lado": -1,
       "foco": [],
@@ -29691,18 +29357,18 @@
       "tipo": "negocio",
       "texto": "NEGOCIOS PRIVADOS",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
       "curva": 0.24
      },
      {
       "de": [
        10106,
-       1576
+       1578
       ],
       "a": [
        10405,
-       1681
+       1686
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -29715,12 +29381,12 @@
      },
      {
       "de": [
-       11187,
+       11207,
        1562
       ],
       "a": [
        10675,
-       1694
+       1700
       ],
       "tipo": "cargo",
       "texto": "LO DEPONE, 1823",
@@ -29736,12 +29402,12 @@
      },
      {
       "de": [
-       11187,
+       11207,
        1562
       ],
       "a": [
        10675,
-       1694
+       1700
       ],
       "tipo": "denuncia",
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
@@ -29753,9 +29419,7 @@
         0.7
        ]
       ],
-      "curva": -0.2,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": -0.2
      },
      {
       "de": [
@@ -29781,26 +29445,25 @@
      },
      {
       "de": [
-       16122,
-       834
+       16183,
+       646
       ],
       "a": [
-       16123,
-       836
+       16181,
+       648
       ],
       "tipo": "deuda",
-      "texto": "SUELDOS IMPAGOS",
+      "texto": "",
       "en": 60.1,
-      "lado": -1,
+      "lado": 1,
       "foco": [
        [
         60.1,
         66.1
        ]
       ],
-      "curva": 0.26,
-      "pos": 0.32,
-      "aleja": 150
+      "curva": 0.1,
+      "sale": 72.52
      }
     ],
     "hilos": [],
@@ -29813,8 +29476,8 @@
       "claves": [
        {
         "en": 29.38,
-        "x": 14768.2,
-        "y": 958.9,
+        "x": 14552.3,
+        "y": 908.0,
         "pose": "sorprendido",
         "alto": 86,
         "opacidad": 0
@@ -29822,15 +29485,15 @@
        {
         "en": 29.43,
         "dura": 0.25,
-        "x": 14768.2,
-        "y": 958.9,
+        "x": 14552.3,
+        "y": 908.0,
         "pose": "sorprendido",
         "opacidad": 1
        },
        {
         "en": 30.58,
-        "x": 14768.2,
-        "y": 958.9,
+        "x": 14552.3,
+        "y": 908.0,
         "pose": "moneda-escondida",
         "alto": 86
        }
@@ -30881,7 +30544,7 @@
       "volumen": 0.25
      },
      {
-      "en": 77.02,
+      "en": 77.19,
       "nombre": "tic",
       "volumen": 0.35
      },
@@ -30891,7 +30554,7 @@
       "volumen": 0.25
      },
      {
-      "en": 79.32,
+      "en": 79.37,
       "nombre": "tic",
       "volumen": 0.35
      },
@@ -32835,11 +32498,11 @@
      {
       "en": 5.99,
       "dura": 0.95,
-      "x": 11440,
-      "y": 2458,
-      "escala": 1.3,
+      "x": 11380,
+      "y": 2161,
+      "escala": 1.217,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CARRIL_M"
+      "motivo": "va a lo que nombra la voz: CARRIL_M, LF_ACUSA"
      },
      {
       "en": 8.77,
@@ -32871,45 +32534,54 @@
      {
       "en": 34.59,
       "dura": 0.95,
-      "x": 13837,
-      "y": 2748,
-      "escala": 1.003,
+      "x": 13695,
+      "y": 2602,
+      "escala": 1.205,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: IMPUESTO, MANO, T_MANO"
+      "motivo": "va a lo que nombra la voz: IMPUESTO, MANO, T_PINA"
+     },
+     {
+      "en": 40.83,
+      "dura": 0.95,
+      "x": 14749,
+      "y": 2453,
+      "escala": 1.135,
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: BARCO_G, IMPUESTO, T_PILA"
      },
      {
       "en": 43.29,
       "dura": 0.95,
-      "x": 14264,
-      "y": 2864,
-      "escala": 1.212,
+      "x": 14383,
+      "y": 2641,
+      "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: T_BARCO, T_MANO"
+      "motivo": "va a lo que nombra la voz: T_BARCO, IMPUESTO"
      },
      {
       "en": 46.02,
       "dura": 1.3,
-      "x": 14279,
-      "y": 2443,
-      "escala": 0.697,
+      "x": 13951,
+      "y": 2648,
+      "escala": 1.0,
       "peso": "solemne",
       "motivo": "los tres pasos del contrabando, quietos: mina, comerciante, barco; el impuesto no llega"
      },
      {
       "en": 48.75,
       "dura": 0.95,
-      "x": 14396,
-      "y": 2761,
-      "escala": 1.019,
+      "x": 14615,
+      "y": 2641,
+      "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: WITT, T_BARCO, T_MANO"
+      "motivo": "va a lo que nombra la voz: WITT, T_BARCO, IMPUESTO"
      },
      {
       "en": 56.23,
       "dura": 0.95,
-      "x": 14907,
-      "y": 2761,
-      "escala": 1.021,
+      "x": 14870,
+      "y": 2689,
+      "escala": 0.977,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: GIBBS25, WITT, T_BARCO"
      },
@@ -32935,7 +32607,7 @@
       "en": 76.06,
       "dura": 1.3,
       "x": 15490,
-      "y": 3278,
+      "y": 3238,
       "escala": 1.288,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MUELLE, V_AREQUIPA"
@@ -32962,28 +32634,28 @@
       "en": 88.51,
       "dura": 0.95,
       "x": 17510,
-      "y": 1780,
-      "escala": 1.015,
+      "y": 1766,
+      "escala": 1.046,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: FORTUNA, PREFECTO, BARRERE"
      },
      {
-      "en": 90.68,
-      "dura": 2.4,
-      "x": 11506,
-      "y": 1284,
-      "escala": 0.685,
+      "en": 90.42,
+      "dura": 2.66,
+      "x": 10587,
+      "y": 1793,
+      "escala": 0.976,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1828 a 1823: el salto se recorre",
       "viaje": -14,
       "anticipa": 0.012
      },
      {
-      "en": 102.88,
-      "dura": 2.4,
+      "en": 102.62,
+      "dura": 2.66,
       "x": 17510,
-      "y": 1780,
-      "escala": 1.015,
+      "y": 1741,
+      "escala": 1.107,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1823 a 1828: el salto se recorre",
       "viaje": 14,
@@ -33019,6 +32691,12 @@
       },
       {
        "en": 34.59,
+       "dura": 0.95,
+       "ano": 1824.2,
+       "peso": "pesado"
+      },
+      {
+       "en": 40.83,
        "dura": 0.95,
        "ano": 1824.2,
        "peso": "pesado"
@@ -33084,14 +32762,14 @@
        "peso": "pesado"
       },
       {
-       "en": 90.68,
-       "dura": 2.4,
+       "en": 90.42,
+       "dura": 2.66,
        "ano": 1823,
        "peso": "solemne"
       },
       {
-       "en": 102.88,
-       "dura": 2.4,
+       "en": 102.62,
+       "dura": 2.66,
        "ano": 1828,
        "peso": "solemne"
       }
@@ -33780,6 +33458,7 @@
         112.6
        ]
       ],
+      "segun": "VIRREY PEZUELA",
       "apaga": [
        [
         0,
@@ -34508,26 +34187,6 @@
       ]
      },
      {
-      "id": "PREG",
-      "tipo": "ficha",
-      "x": 10405,
-      "y": 740,
-      "ancho": 470,
-      "en": -1,
-      "titulo": "¿CÓMO NACE ENDEUDADO UN PAÍS QUE ACABA DE LIBERARSE?",
-      "sub": "LA PREGUNTA DEL EPISODIO",
-      "tam": 34,
-      "filete": "#b3261e",
-      "rot": -1.5,
-      "alto": 227,
-      "atenua": [
-       [
-        -1,
-        112.6
-       ]
-      ]
-     },
-     {
       "id": "SANMARTIN",
       "tipo": "foto",
       "x": 4643,
@@ -34591,27 +34250,6 @@
         }
        ]
       },
-      "atenua": [
-       [
-        -1,
-        112.6
-       ]
-      ]
-     },
-     {
-      "id": "VIRREINATO",
-      "tipo": "tira",
-      "x": 4200,
-      "y": 1820,
-      "ancho": 300,
-      "en": -1,
-      "texto": [
-       "VIRREINATO = TERRITORIO QUE GOBIERNA",
-       "UN VIRREY EN NOMBRE DEL REY"
-      ],
-      "sub": "DLE, S. V. VIRREINATO",
-      "tam": 28,
-      "filete": "#b3261e",
       "atenua": [
        [
         -1,
@@ -34733,24 +34371,6 @@
       ]
      },
      {
-      "id": "ACREEDOR",
-      "tipo": "tira",
-      "x": 8440,
-      "y": 1200,
-      "ancho": 300,
-      "en": -1,
-      "texto": "ACREEDOR = AQUEL A QUIEN SE LE DEBE",
-      "sub": "DLE",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        -1,
-        112.6
-       ]
-      ]
-     },
-     {
       "id": "LEGAJO",
       "tipo": "recorte",
       "x": 5580,
@@ -34821,6 +34441,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-monteagudo.png",
       "pie": "MONTEAGUDO",
       "bando": "investigado",
+      "segun": "MINISTRO",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -34956,11 +34577,10 @@
       "en": -1,
       "titulo": "LAS IGLESIAS DE LIMA",
       "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
       "tam": 26,
       "rot": 1,
       "ref": "Q, P. 131, N. 5",
-      "alto": 153,
+      "alto": 118,
       "atenua": [
        [
         -1,
@@ -35030,27 +34650,6 @@
       ]
      },
      {
-      "id": "REALISTAS",
-      "tipo": "ficha",
-      "x": 7660,
-      "y": 2050,
-      "ancho": 380,
-      "en": -1,
-      "titulo": "LOS REALISTAS",
-      "texto": "ESPAÑOLES Y CRIOLLOS FIELES A ESPAÑA",
-      "sub": "PIERDEN HACIENDAS Y CASAS",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 131",
-      "alto": 194,
-      "atenua": [
-       [
-        -1,
-        112.6
-       ]
-      ]
-     },
-     {
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
@@ -35078,10 +34677,7 @@
       "y": 1970,
       "ancho": 300,
       "en": -1,
-      "texto": [
-       "EP. 1: EL PREMIO ERA DEL VIRREY",
-       "AHORA: EL PREMIO ES UNA HACIENDA"
-      ],
+      "texto": "PREMIO: DEL VIRREY → UNA HACIENDA",
       "tam": 28,
       "filete": "#b3261e",
       "atenua": [
@@ -35094,13 +34690,14 @@
      {
       "id": "ECHENIQUE",
       "tipo": "foto",
-      "x": 6640,
-      "y": 1560,
+      "x": 8780,
+      "y": 2250,
       "ancho": 190,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
       "pie": "ECHENIQUE",
       "bando": "investigado",
+      "segun": "OFICIAL",
       "rot": 2,
       "origen": 1024,
       "expresiones": [
@@ -35269,6 +34866,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
       "pie": "BOLÍVAR",
       "bando": "investigado",
+      "segun": "SIMÓN BOLÍVAR",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -35356,26 +34954,6 @@
       ]
      },
      {
-      "id": "CONGRESO26",
-      "tipo": "ficha",
-      "x": 14810,
-      "y": 1520,
-      "ancho": 360,
-      "en": -1,
-      "titulo": "EL CONGRESO · 1826",
-      "texto": "CON EL ESTADO EN EXTREMA PENURIA Y ENDEUDADO",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 133",
-      "alto": 159,
-      "atenua": [
-       [
-        -1,
-        112.6
-       ]
-      ]
-     },
-     {
       "id": "RECIBO",
       "tipo": "recorte",
       "x": 14440,
@@ -35403,7 +34981,6 @@
       "ancho": 300,
       "en": -1,
       "texto": "RECLAMO CONTRA EL ESTADO",
-      "sub": "AL DUEÑO DE UNA CASA, AL COMERCIANTE OBLIGADO A PRESTAR",
       "tam": 28,
       "atenua": [
        [
@@ -35435,8 +35012,8 @@
      {
       "id": "T_BILLETE",
       "tipo": "tira",
-      "x": 14930,
-      "y": 1800,
+      "x": 15070,
+      "y": 1650,
       "ancho": 300,
       "en": -1,
       "texto": "BILLETE = PAPEL QUE PROMETE PAGAR DESPUÉS",
@@ -35473,7 +35050,7 @@
       "id": "BILLETE3",
       "tipo": "recorte",
       "x": 15490,
-      "y": 1520,
+      "y": 1500,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -35493,7 +35070,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1620,
+      "y": 1500,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -35512,7 +35089,7 @@
      {
       "id": "T_SINRESP",
       "tipo": "tira",
-      "x": 15560,
+      "x": 15420,
       "y": 1790,
       "ancho": 300,
       "en": -1,
@@ -35548,7 +35125,7 @@
      {
       "id": "T_CREDITO",
       "tipo": "tira",
-      "x": 16080,
+      "x": 15960,
       "y": 1710,
       "ancho": 300,
       "en": -1,
@@ -35576,6 +35153,10 @@
       "atenua": [
        [
         -1,
+        40.83
+       ],
+       [
+        43.29,
         112.6
        ]
       ]
@@ -35594,6 +35175,10 @@
       "atenua": [
        [
         -1,
+        40.83
+       ],
+       [
+        43.29,
         112.6
        ]
       ]
@@ -35606,11 +35191,11 @@
       "ancho": 340,
       "en": -1,
       "titulo": "LA GENTE COMÚN",
-      "texto": "LA TERMINARÁ PAGANDO, Y MÁS CARA",
+      "texto": "LA PAGARÁ MÁS CARA",
       "sub": "SEGÚN QUIROZ",
       "tam": 28,
       "rot": 1,
-      "alto": 180,
+      "alto": 153,
       "atenua": [
        [
         -1,
@@ -35862,10 +35447,6 @@
       "atenua": [
        [
         -1,
-        90.68
-       ],
-       [
-        102.88,
         112.6
        ]
       ]
@@ -35900,31 +35481,16 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
       "pie": "RIVA-AGÜERO",
       "bando": "acusado",
+      "segun": "PRIMER PRESIDENTE",
       "rot": 1.5,
       "origen": 2048,
       "atenua": [
        [
         -1,
-        90.68
+        90.42
        ],
        [
-        102.88,
-        112.6
-       ]
-      ]
-     },
-     {
-      "id": "T_RIVA",
-      "tipo": "tira",
-      "x": 10920,
-      "y": 1750,
-      "ancho": 300,
-      "en": -1,
-      "texto": "PRIMER PRESIDENTE DEL PERÚ",
-      "tam": 28,
-      "atenua": [
-       [
-        -1,
+        102.62,
         112.6
        ]
       ]
@@ -35943,10 +35509,6 @@
       "atenua": [
        [
         -1,
-        90.68
-       ],
-       [
-        102.88,
         112.6
        ]
       ]
@@ -35954,7 +35516,7 @@
      {
       "id": "LAFUENTE",
       "tipo": "foto",
-      "x": 11320,
+      "x": 11340,
       "y": 1550,
       "ancho": 210,
       "en": -1,
@@ -36001,10 +35563,10 @@
       "atenua": [
        [
         -1,
-        90.68
+        90.42
        ],
        [
-        102.88,
+        102.62,
         112.6
        ]
       ]
@@ -36012,8 +35574,8 @@
      {
       "id": "LF_ACUSA",
       "tipo": "imagen",
-      "x": 12160,
-      "y": 1560,
+      "x": 11320,
+      "y": 2020,
       "ancho": 290,
       "en": -1,
       "src": "compartido/imagenes/expediente/expresiones/la-fuente-acusador.png",
@@ -36025,10 +35587,14 @@
       "atenua": [
        [
         -1,
-        90.68
+        5.99
        ],
        [
-        102.88,
+        8.77,
+        90.42
+       ],
+       [
+        102.62,
         112.6
        ]
       ]
@@ -36172,12 +35738,12 @@
       "id": "BOL_ANSIOSO",
       "tipo": "imagen",
       "x": 14340,
-      "y": 2010,
+      "y": 1960,
       "ancho": 290,
       "en": -1,
       "src": "compartido/imagenes/expediente/expresiones/bolivar-ansioso.png",
       "aspecto": 0.8,
-      "pie": "ESPERABA «ANSIOSAMENTE» LOS FONDOS",
+      "pie": "ESPERABA LOS FONDOS",
       "recreacion": true,
       "rot": -1.5,
       "alto": 406,
@@ -36270,45 +35836,9 @@
       ]
      },
      {
-      "id": "SUELDOS",
-      "tipo": "tira",
-      "x": 16160,
-      "y": 900,
-      "ancho": 300,
-      "en": -1,
-      "texto": [
-       "SIN SUELDO: ACREEDORES DEL MISMO",
-       "ESTADO QUE REPRESENTABAN"
-      ],
-      "tam": 28,
-      "atenua": [
-       [
-        -1,
-        112.6
-       ]
-      ]
-     },
-     {
-      "id": "TRATOS5",
-      "tipo": "tira",
-      "x": 16280,
-      "y": 1020,
-      "ancho": 300,
-      "en": -1,
-      "texto": "SE ENRIQUECEN CON COMISIONES Y TRATOS IMPROPIOS",
-      "tam": 28,
-      "ref": "QUIROZ, P. 140",
-      "atenua": [
-       [
-        5.99,
-        112.6
-       ]
-      ]
-     },
-     {
       "id": "DEUDA18",
       "tipo": "ficha",
-      "x": 16680,
+      "x": 16640,
       "y": 750,
       "ancho": 420,
       "en": -1,
@@ -36609,7 +36139,7 @@
       "sale": 25.94,
       "atenua": [
        [
-        43.29,
+        40.83,
         112.6
        ]
       ]
@@ -36649,7 +36179,7 @@
       "filete": "#b3261e",
       "atenua": [
        [
-        43.29,
+        40.83,
         112.6
        ]
       ]
@@ -36657,8 +36187,8 @@
      {
       "id": "IMPUESTO",
       "tipo": "ficha",
-      "x": 13260,
-      "y": 2970,
+      "x": 14200,
+      "y": 2440,
       "ancho": 400,
       "en": 35.34,
       "titulo": "IMPUESTO A LA PLATA",
@@ -36668,7 +36198,7 @@
       "alto": 144,
       "atenua": [
        [
-        56.23,
+        76.06,
         112.6
        ]
       ]
@@ -36676,7 +36206,7 @@
      {
       "id": "MANO",
       "tipo": "recorte",
-      "x": 13880,
+      "x": 13840,
       "y": 2600,
       "ancho": 230,
       "en": 37.64,
@@ -36687,23 +36217,7 @@
       ],
       "atenua": [
        [
-        56.23,
-        112.6
-       ]
-      ]
-     },
-     {
-      "id": "T_MANO",
-      "tipo": "tira",
-      "x": 13940,
-      "y": 2790,
-      "ancho": 300,
-      "en": 39.48,
-      "texto": "EL MINERO SE LA VENDE ANTES A UN COMERCIANTE",
-      "tam": 28,
-      "atenua": [
-       [
-        56.23,
+        76.06,
         112.6
        ]
       ]
@@ -36711,7 +36225,7 @@
      {
       "id": "BARCO_G",
       "tipo": "recorte",
-      "x": 14520,
+      "x": 14600,
       "y": 2610,
       "ancho": 330,
       "en": 41.58,
@@ -36730,12 +36244,12 @@
      {
       "id": "T_BARCO",
       "tipo": "tira",
-      "x": 14520,
-      "y": 2930,
+      "x": 14560,
+      "y": 2880,
       "ancho": 300,
       "en": 44.04,
-      "texto": "EN UN BARCO DE GUERRA EXTRANJERO: SALE SIN PAGAR NADA",
-      "tam": 28,
+      "texto": "SALE SIN PAGAR NADA",
+      "tam": 34,
       "filete": "#b3261e",
       "ref": "Q, P. 545",
       "atenua": [
@@ -36813,14 +36327,7 @@
            "nivel": 0.95,
            "dura": 0.01
           }
-         ],
-         "ajuste": {
-          "brillo": 1.0,
-          "contraste": 0.92,
-          "saturacion": 0.85,
-          "tono": 0,
-          "sepia": 0
-         }
+         ]
         },
         {
          "tipo": "imagen",
@@ -36915,35 +36422,6 @@
            "peso": "solemne"
           }
          ]
-        },
-        {
-         "tipo": "texto",
-         "texto": "EL ARRIERO TRAE PLATA PIÑA DESDE AREQUIPA",
-         "x": 960,
-         "y": 1000,
-         "w": 910,
-         "en": 60.36,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": true,
-         "sale": 63.58,
-         "fija": true,
-         "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "UN PILOTO SE COMPROMETE A SUBIRLA A UN BARCO DE GUERRA",
-         "x": 960,
-         "y": 1000,
-         "w": 1186,
-         "en": 64.28,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": true,
-         "fija": true,
-         "respaldoAlfa": 0.86
         }
        ],
        "inicio": {
@@ -37121,8 +36599,8 @@
       "filete": "#b3261e",
       "atenua": [
        [
-        90.68,
-        112.6
+        90.42,
+        102.62
        ]
       ]
      },
@@ -37189,13 +36667,18 @@
       "ancho": 400,
       "en": 89.26,
       "titulo": "FORTUNA: AL MENOS 200 000 PESOS",
-      "texto": "PROTEGE EL CONTRABANDO Y DESVÍA FONDOS PÚBLICOS",
       "sub": "SEGÚN BARRÈRE",
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1,
       "ref": "Q, PP. 142-143, N. 36",
-      "alto": 228
+      "alto": 175,
+      "atenua": [
+       [
+        102.62,
+        112.6
+       ]
+      ]
      },
      {
       "id": "LEY_ADUANA",
@@ -37206,28 +36689,14 @@
       "en": 105.08,
       "titulo": "LEY DE ADUANAS: PENA DE MUERTE",
       "texto": "PARA EL CONTRABANDO CON AYUDA DE FUNCIONARIOS",
-      "sub": "SE APLICÓ RARA VEZ",
       "tam": 28,
       "rot": -1,
-      "alto": 328,
+      "alto": 292,
       "sello": {
        "texto": "RARA VEZ",
        "clase": "hueco",
        "en": 108.04
       }
-     },
-     {
-      "id": "ADUANEROS",
-      "tipo": "ficha",
-      "x": 18020,
-      "y": 1910,
-      "ancho": 340,
-      "en": 105.94,
-      "titulo": "LOS ADUANEROS",
-      "texto": "DEBÍAN DETENERLA",
-      "tam": 28,
-      "rot": 1,
-      "alto": 85
      }
     ],
     "memoria": {
@@ -37332,7 +36801,7 @@
       ],
       "a": [
        5785,
-       1529
+       1535
       ],
       "tipo": "cargo",
       "texto": "SU MINISTRO",
@@ -37344,11 +36813,11 @@
      {
       "de": [
        7494,
-       1512
+       1513
       ],
       "a": [
        6055,
-       1527
+       1533
       ],
       "tipo": "denuncia",
       "texto": "LO DENUNCIAN",
@@ -37360,11 +36829,11 @@
      {
       "de": [
        6047,
-       1551
+       1557
       ],
       "a": [
        7486,
-       1801
+       1802
       ],
       "tipo": "despojo",
       "texto": "SEGÚN EL FOLLETO",
@@ -37376,28 +36845,28 @@
      },
      {
       "de": [
-       9154,
-       1836
+       9190,
+       1970
       ],
       "a": [
-       6769,
-       1554
+       8909,
+       2152
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
-      "curva": 0.1
+      "curva": -0.5
      },
      {
       "de": [
        12346,
-       1534
+       1535
       ],
       "a": [
        11981,
-       1529
+       1535
       ],
       "tipo": "denuncia",
       "texto": "«INVASORES»",
@@ -37413,14 +36882,15 @@
       ],
       "a": [
        11981,
-       1527
+       1534
       ],
       "tipo": "dinero",
       "texto": "+1 MILLÓN DE PESOS",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.38
+      "curva": 0.38,
+      "sale": -1
      },
      {
       "de": [
@@ -37432,13 +36902,11 @@
        1960
       ],
       "tipo": "deuda",
-      "texto": "SE PAGARÁ MÁS CARO",
+      "texto": "",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.08,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": 0.08
      },
      {
       "de": [
@@ -37450,7 +36918,7 @@
        1032
       ],
       "tipo": "contrato",
-      "texto": "EL CONTRATISTA DEL PRÉSTAMO",
+      "texto": "",
       "en": -1,
       "lado": -1,
       "foco": [],
@@ -37468,18 +36936,18 @@
       "tipo": "negocio",
       "texto": "NEGOCIOS PRIVADOS",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
       "curva": 0.24
      },
      {
       "de": [
        10106,
-       1576
+       1578
       ],
       "a": [
        10405,
-       1681
+       1686
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -37492,12 +36960,12 @@
      },
      {
       "de": [
-       11187,
+       11207,
        1562
       ],
       "a": [
        10675,
-       1694
+       1700
       ],
       "tipo": "cargo",
       "texto": "LO DEPONE, 1823",
@@ -37508,21 +36976,19 @@
      },
      {
       "de": [
-       11187,
+       11207,
        1562
       ],
       "a": [
        10675,
-       1694
+       1700
       ],
       "tipo": "denuncia",
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.2,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": -0.2
      },
      {
       "de": [
@@ -37543,21 +37009,20 @@
      },
      {
       "de": [
-       16122,
-       834
+       16183,
+       646
       ],
       "a": [
-       16123,
-       836
+       16181,
+       648
       ],
       "tipo": "deuda",
-      "texto": "SUELDOS IMPAGOS",
+      "texto": "",
       "en": -1,
-      "lado": -1,
+      "lado": 1,
       "foco": [],
-      "curva": 0.26,
-      "pos": 0.32,
-      "aleja": 150
+      "curva": 0.1,
+      "sale": -1
      },
      {
       "de": [
@@ -37565,7 +37030,7 @@
        2600
       ],
       "a": [
-       13741,
+       13701,
        2600
       ],
       "tipo": "flujo",
@@ -37582,12 +37047,12 @@
      },
      {
       "de": [
-       14011,
+       13971,
        2602
       ],
       "a": [
-       14331,
-       2607
+       14411,
+       2608
       ],
       "tipo": "flujo",
       "texto": "PASO 3",
@@ -37603,17 +37068,17 @@
      },
      {
       "de": [
-       13260,
-       2701
+       13361,
+       2583
       ],
       "a": [
-       13260,
-       2874
+       13976,
+       2478
       ],
       "tipo": "dinero",
       "texto": "EL IMPUESTO NO LLEGA",
       "en": 44.24,
-      "lado": 1,
+      "lado": -1,
       "foco": [
        [
         44.24,
@@ -37621,7 +37086,8 @@
        ]
       ],
       "estado": "no_paso",
-      "curva": 0.3
+      "curva": 0.3,
+      "aleja": 30
      },
      {
       "de": [
@@ -37665,7 +37131,8 @@
         95.46
        ]
       ],
-      "curva": 0.12
+      "curva": 0.12,
+      "sale": 136.2
      }
     ],
     "hilos": [],
@@ -40096,8 +39563,8 @@
     },
     "inicio": {
      "x": 17510,
-     "y": 1780,
-     "escala": 1.015
+     "y": 1741,
+     "escala": 1.107
     },
     "tomas": [
      {
@@ -40131,7 +39598,7 @@
      {
       "en": 20.89,
       "dura": 0.95,
-      "x": 21305,
+      "x": 21333,
       "y": 1752,
       "escala": 1.087,
       "peso": "pesado",
@@ -40161,7 +39628,7 @@
       "en": 41.35,
       "dura": 3.57,
       "x": 21642,
-      "y": 1778,
+      "y": 1772,
       "escala": 0.944,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1824 a 1841: el salto se recorre",
@@ -40172,7 +39639,7 @@
       "en": 44.92,
       "dura": 1.0,
       "x": 21642,
-      "y": 1778,
+      "y": 1772,
       "escala": 0.944,
       "peso": "pesado",
       "motivo": "vuelve de Londres a 1840 por el riel: el antiguo socio del banquero, ahora con el contrato"
@@ -40180,62 +39647,62 @@
      {
       "en": 50.79,
       "dura": 0.95,
-      "x": 22472,
-      "y": 1776,
-      "escala": 1.032,
+      "x": 22538,
+      "y": 1769,
+      "escala": 1.048,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: URGENCIA, QUIROS, ERARIO40"
      },
      {
       "en": 54.99,
       "dura": 0.95,
-      "x": 22544,
-      "y": 1776,
-      "escala": 1.032,
+      "x": 22488,
+      "y": 1769,
+      "escala": 1.048,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PICKETT, URGENCIA, SOCIOS"
      },
      {
       "en": 58.73,
       "dura": 0.95,
-      "x": 22640,
-      "y": 1781,
-      "escala": 0.865,
+      "x": 22593,
+      "y": 1772,
+      "escala": 0.934,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: G50, URGENCIA, PICKETT"
      },
      {
       "en": 67.61,
       "dura": 0.95,
-      "x": 22640,
-      "y": 1767,
-      "escala": 0.865,
+      "x": 22593,
+      "y": 1766,
+      "escala": 0.934,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: SOBRE, T_SOBORNOS, G50"
      },
      {
       "en": 71.65,
       "dura": 0.95,
-      "x": 22486,
-      "y": 1670,
-      "escala": 1.235,
+      "x": 22593,
+      "y": 1766,
+      "escala": 0.934,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: VIDAL, T_SOBORNOS"
+      "motivo": "va a lo que nombra la voz: VIDAL, T_SOBORNOS, SOCIOS"
      },
      {
       "en": 75.69,
       "dura": 0.95,
-      "x": 23652,
-      "y": 1729,
-      "escala": 1.224,
+      "x": 22787,
+      "y": 1721,
+      "escala": 0.827,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: FONSECA, VIDAL_FIRME, VIDAL"
+      "motivo": "va a lo que nombra la voz: FONSECA, VIDAL_FIRME, T_SOBORNOS"
      },
      {
       "en": 84.34,
       "dura": 1.2,
       "x": 21683,
-      "y": 1737,
+      "y": 1770,
       "escala": 1.0,
       "peso": "solemne",
       "motivo": "«entonces»: el contrato, la sociedad y el antiguo socio, juntos"
@@ -41079,6 +40546,7 @@
         97.89
        ]
       ],
+      "segun": "VIRREY PEZUELA",
       "apaga": [
        [
         0,
@@ -41807,26 +41275,6 @@
       ]
      },
      {
-      "id": "PREG",
-      "tipo": "ficha",
-      "x": 10405,
-      "y": 740,
-      "ancho": 470,
-      "en": -1,
-      "titulo": "¿CÓMO NACE ENDEUDADO UN PAÍS QUE ACABA DE LIBERARSE?",
-      "sub": "LA PREGUNTA DEL EPISODIO",
-      "tam": 34,
-      "filete": "#b3261e",
-      "rot": -1.5,
-      "alto": 227,
-      "atenua": [
-       [
-        -1,
-        97.89
-       ]
-      ]
-     },
-     {
       "id": "SANMARTIN",
       "tipo": "foto",
       "x": 4643,
@@ -41890,27 +41338,6 @@
         }
        ]
       },
-      "atenua": [
-       [
-        -1,
-        97.89
-       ]
-      ]
-     },
-     {
-      "id": "VIRREINATO",
-      "tipo": "tira",
-      "x": 4200,
-      "y": 1820,
-      "ancho": 300,
-      "en": -1,
-      "texto": [
-       "VIRREINATO = TERRITORIO QUE GOBIERNA",
-       "UN VIRREY EN NOMBRE DEL REY"
-      ],
-      "sub": "DLE, S. V. VIRREINATO",
-      "tam": 28,
-      "filete": "#b3261e",
       "atenua": [
        [
         -1,
@@ -42032,24 +41459,6 @@
       ]
      },
      {
-      "id": "ACREEDOR",
-      "tipo": "tira",
-      "x": 8440,
-      "y": 1200,
-      "ancho": 300,
-      "en": -1,
-      "texto": "ACREEDOR = AQUEL A QUIEN SE LE DEBE",
-      "sub": "DLE",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        -1,
-        97.89
-       ]
-      ]
-     },
-     {
       "id": "LEGAJO",
       "tipo": "recorte",
       "x": 5580,
@@ -42120,6 +41529,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-monteagudo.png",
       "pie": "MONTEAGUDO",
       "bando": "investigado",
+      "segun": "MINISTRO",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -42255,11 +41665,10 @@
       "en": -1,
       "titulo": "LAS IGLESIAS DE LIMA",
       "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
       "tam": 26,
       "rot": 1,
       "ref": "Q, P. 131, N. 5",
-      "alto": 153,
+      "alto": 118,
       "atenua": [
        [
         -1,
@@ -42329,27 +41738,6 @@
       ]
      },
      {
-      "id": "REALISTAS",
-      "tipo": "ficha",
-      "x": 7660,
-      "y": 2050,
-      "ancho": 380,
-      "en": -1,
-      "titulo": "LOS REALISTAS",
-      "texto": "ESPAÑOLES Y CRIOLLOS FIELES A ESPAÑA",
-      "sub": "PIERDEN HACIENDAS Y CASAS",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 131",
-      "alto": 194,
-      "atenua": [
-       [
-        -1,
-        97.89
-       ]
-      ]
-     },
-     {
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
@@ -42377,10 +41765,7 @@
       "y": 1970,
       "ancho": 300,
       "en": -1,
-      "texto": [
-       "EP. 1: EL PREMIO ERA DEL VIRREY",
-       "AHORA: EL PREMIO ES UNA HACIENDA"
-      ],
+      "texto": "PREMIO: DEL VIRREY → UNA HACIENDA",
       "tam": 28,
       "filete": "#b3261e",
       "atenua": [
@@ -42393,13 +41778,14 @@
      {
       "id": "ECHENIQUE",
       "tipo": "foto",
-      "x": 6640,
-      "y": 1560,
+      "x": 8780,
+      "y": 2250,
       "ancho": 190,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
       "pie": "ECHENIQUE",
       "bando": "investigado",
+      "segun": "OFICIAL",
       "rot": 2,
       "origen": 1024,
       "expresiones": [
@@ -42568,6 +41954,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
       "pie": "BOLÍVAR",
       "bando": "investigado",
+      "segun": "SIMÓN BOLÍVAR",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -42655,26 +42042,6 @@
       ]
      },
      {
-      "id": "CONGRESO26",
-      "tipo": "ficha",
-      "x": 14810,
-      "y": 1520,
-      "ancho": 360,
-      "en": -1,
-      "titulo": "EL CONGRESO · 1826",
-      "texto": "CON EL ESTADO EN EXTREMA PENURIA Y ENDEUDADO",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 133",
-      "alto": 159,
-      "atenua": [
-       [
-        -1,
-        97.89
-       ]
-      ]
-     },
-     {
       "id": "RECIBO",
       "tipo": "recorte",
       "x": 14440,
@@ -42702,7 +42069,6 @@
       "ancho": 300,
       "en": -1,
       "texto": "RECLAMO CONTRA EL ESTADO",
-      "sub": "AL DUEÑO DE UNA CASA, AL COMERCIANTE OBLIGADO A PRESTAR",
       "tam": 28,
       "atenua": [
        [
@@ -42734,8 +42100,8 @@
      {
       "id": "T_BILLETE",
       "tipo": "tira",
-      "x": 14930,
-      "y": 1800,
+      "x": 15070,
+      "y": 1650,
       "ancho": 300,
       "en": -1,
       "texto": "BILLETE = PAPEL QUE PROMETE PAGAR DESPUÉS",
@@ -42772,7 +42138,7 @@
       "id": "BILLETE3",
       "tipo": "recorte",
       "x": 15490,
-      "y": 1520,
+      "y": 1500,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -42792,7 +42158,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1620,
+      "y": 1500,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -42811,7 +42177,7 @@
      {
       "id": "T_SINRESP",
       "tipo": "tira",
-      "x": 15560,
+      "x": 15420,
       "y": 1790,
       "ancho": 300,
       "en": -1,
@@ -42847,7 +42213,7 @@
      {
       "id": "T_CREDITO",
       "tipo": "tira",
-      "x": 16080,
+      "x": 15960,
       "y": 1710,
       "ancho": 300,
       "en": -1,
@@ -42905,11 +42271,11 @@
       "ancho": 340,
       "en": -1,
       "titulo": "LA GENTE COMÚN",
-      "texto": "LA TERMINARÁ PAGANDO, Y MÁS CARA",
+      "texto": "LA PAGARÁ MÁS CARA",
       "sub": "SEGÚN QUIROZ",
       "tam": 28,
       "rot": 1,
-      "alto": 180,
+      "alto": 153,
       "atenua": [
        [
         -1,
@@ -43199,24 +42565,9 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
       "pie": "RIVA-AGÜERO",
       "bando": "acusado",
+      "segun": "PRIMER PRESIDENTE",
       "rot": 1.5,
       "origen": 2048,
-      "atenua": [
-       [
-        -1,
-        97.89
-       ]
-      ]
-     },
-     {
-      "id": "T_RIVA",
-      "tipo": "tira",
-      "x": 10920,
-      "y": 1750,
-      "ancho": 300,
-      "en": -1,
-      "texto": "PRIMER PRESIDENTE DEL PERÚ",
-      "tam": 28,
       "atenua": [
        [
         -1,
@@ -43245,7 +42596,7 @@
      {
       "id": "LAFUENTE",
       "tipo": "foto",
-      "x": 11320,
+      "x": 11340,
       "y": 1550,
       "ancho": 210,
       "en": -1,
@@ -43298,8 +42649,8 @@
      {
       "id": "LF_ACUSA",
       "tipo": "imagen",
-      "x": 12160,
-      "y": 1560,
+      "x": 11320,
+      "y": 2020,
       "ancho": 290,
       "en": -1,
       "src": "compartido/imagenes/expediente/expresiones/la-fuente-acusador.png",
@@ -43454,12 +42805,12 @@
       "id": "BOL_ANSIOSO",
       "tipo": "imagen",
       "x": 14340,
-      "y": 2010,
+      "y": 1960,
       "ancho": 290,
       "en": -1,
       "src": "compartido/imagenes/expediente/expresiones/bolivar-ansioso.png",
       "aspecto": 0.8,
-      "pie": "ESPERABA «ANSIOSAMENTE» LOS FONDOS",
+      "pie": "ESPERABA LOS FONDOS",
       "recreacion": true,
       "rot": -1.5,
       "alto": 406,
@@ -43552,45 +42903,9 @@
       ]
      },
      {
-      "id": "SUELDOS",
-      "tipo": "tira",
-      "x": 16160,
-      "y": 900,
-      "ancho": 300,
-      "en": -1,
-      "texto": [
-       "SIN SUELDO: ACREEDORES DEL MISMO",
-       "ESTADO QUE REPRESENTABAN"
-      ],
-      "tam": 28,
-      "atenua": [
-       [
-        -1,
-        97.89
-       ]
-      ]
-     },
-     {
-      "id": "TRATOS5",
-      "tipo": "tira",
-      "x": 16280,
-      "y": 1020,
-      "ancho": 300,
-      "en": -1,
-      "texto": "SE ENRIQUECEN CON COMISIONES Y TRATOS IMPROPIOS",
-      "tam": 28,
-      "ref": "QUIROZ, P. 140",
-      "atenua": [
-       [
-        -1,
-        97.89
-       ]
-      ]
-     },
-     {
       "id": "DEUDA18",
       "tipo": "ficha",
-      "x": 16680,
+      "x": 16640,
       "y": 750,
       "ancho": 420,
       "en": -1,
@@ -43752,8 +43067,8 @@
      {
       "id": "IMPUESTO",
       "tipo": "ficha",
-      "x": 13260,
-      "y": 2970,
+      "x": 14200,
+      "y": 2440,
       "ancho": 400,
       "en": -1,
       "titulo": "IMPUESTO A LA PLATA",
@@ -43771,7 +43086,7 @@
      {
       "id": "MANO",
       "tipo": "recorte",
-      "x": 13880,
+      "x": 13840,
       "y": 2600,
       "ancho": 230,
       "en": -1,
@@ -43788,25 +43103,9 @@
       ]
      },
      {
-      "id": "T_MANO",
-      "tipo": "tira",
-      "x": 13940,
-      "y": 2790,
-      "ancho": 300,
-      "en": -1,
-      "texto": "EL MINERO SE LA VENDE ANTES A UN COMERCIANTE",
-      "tam": 28,
-      "atenua": [
-       [
-        -1,
-        97.89
-       ]
-      ]
-     },
-     {
       "id": "BARCO_G",
       "tipo": "recorte",
-      "x": 14520,
+      "x": 14600,
       "y": 2610,
       "ancho": 330,
       "en": -1,
@@ -43825,12 +43124,12 @@
      {
       "id": "T_BARCO",
       "tipo": "tira",
-      "x": 14520,
-      "y": 2930,
+      "x": 14560,
+      "y": 2880,
       "ancho": 300,
       "en": -1,
-      "texto": "EN UN BARCO DE GUERRA EXTRANJERO: SALE SIN PAGAR NADA",
-      "tam": 28,
+      "texto": "SALE SIN PAGAR NADA",
+      "tam": 34,
       "filete": "#b3261e",
       "ref": "Q, P. 545",
       "atenua": [
@@ -43982,7 +43281,7 @@
       "filete": "#b3261e",
       "atenua": [
        [
-        -1,
+        18.42,
         97.89
        ]
       ]
@@ -44052,16 +43351,15 @@
       "ancho": 400,
       "en": -1,
       "titulo": "FORTUNA: AL MENOS 200 000 PESOS",
-      "texto": "PROTEGE EL CONTRABANDO Y DESVÍA FONDOS PÚBLICOS",
       "sub": "SEGÚN BARRÈRE",
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1,
       "ref": "Q, PP. 142-143, N. 36",
-      "alto": 228,
+      "alto": 175,
       "atenua": [
        [
-        18.42,
+        -1,
         97.89
        ]
       ]
@@ -44075,34 +43373,14 @@
       "en": -1,
       "titulo": "LEY DE ADUANAS: PENA DE MUERTE",
       "texto": "PARA EL CONTRABANDO CON AYUDA DE FUNCIONARIOS",
-      "sub": "SE APLICÓ RARA VEZ",
       "tam": 28,
       "rot": -1,
-      "alto": 328,
+      "alto": 292,
       "sello": {
        "texto": "RARA VEZ",
        "clase": "hueco",
        "en": -1
       },
-      "atenua": [
-       [
-        18.42,
-        97.89
-       ]
-      ]
-     },
-     {
-      "id": "ADUANEROS",
-      "tipo": "ficha",
-      "x": 18020,
-      "y": 1910,
-      "ancho": 340,
-      "en": -1,
-      "titulo": "LOS ADUANEROS",
-      "texto": "DEBÍAN DETENERLA",
-      "tam": 28,
-      "rot": 1,
-      "alto": 85,
       "atenua": [
        [
         18.42,
@@ -44244,7 +43522,7 @@
         {
          "tipo": "imagen",
          "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-54-frasco-laboratorio.png",
-         "x": 330,
+         "x": 640,
          "y": 760,
          "w": 150,
          "en": 7.02,
@@ -44344,13 +43622,14 @@
      {
       "id": "CASTILLA",
       "tipo": "foto",
-      "x": 21763,
+      "x": 21803,
       "y": 1550,
       "ancho": 190,
       "en": 21.64,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castilla.png",
       "pie": "CASTILLA",
       "bando": "investigado",
+      "segun": "MINISTRO DE HACIENDA",
       "rot": 1.5,
       "origen": 2048,
       "expresiones": [
@@ -44380,10 +43659,6 @@
       "atenua": [
        [
         36.41,
-        50.79
-       ],
-       [
-        54.99,
         97.89
        ]
       ]
@@ -44430,6 +43705,10 @@
       "atenua": [
        [
         58.73,
+        71.65
+       ],
+       [
+        75.69,
         84.34
        ]
       ]
@@ -44458,13 +43737,14 @@
      {
       "id": "QUIROS",
       "tipo": "foto",
-      "x": 22013,
+      "x": 22093,
       "y": 1550,
       "ancho": 200,
       "en": 44.72,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-quiros.png",
       "pie": "QUIRÓS",
       "bando": "investigado",
+      "segun": "FRANCISCO QUIRÓS",
       "rot": 1.5,
       "origen": 2048,
       "exagera": {
@@ -44480,7 +43760,7 @@
       "atenua": [
        [
         71.65,
-        84.34
+        75.69
        ]
       ]
      },
@@ -44492,15 +43772,15 @@
       "ancho": 340,
       "en": 45.32,
       "titulo": "EL ERARIO",
-      "texto": "RECIBE 90 000 PESOS (18 000 LIBRAS)",
-      "sub": "EN CUOTAS, EN EFECTIVO Y EN BILLETES",
+      "texto": "RECIBE 90 000 PESOS",
+      "sub": "18 000 LIBRAS · EN CUOTAS, EN EFECTIVO Y EN BILLETES",
       "tam": 28,
       "rot": -1,
       "ref": "Q, P. 165",
-      "alto": 225,
+      "alto": 199,
       "atenua": [
        [
-        71.65,
+        75.69,
         84.34
        ]
       ]
@@ -44512,9 +43792,10 @@
       "y": 1520,
       "ancho": 300,
       "en": 51.54,
-      "texto": "URGENCIA: SE ACERCA UNA GUERRA CON BOLIVIA",
-      "sub": "1841 · EL CONTRATO SE RESCINDE; LA SOCIEDAD SIGUE EN EL NEGOCIO",
+      "texto": "URGENCIA: GUERRA CON BOLIVIA",
+      "sub": "1841 · EL CONTRATO SE RESCINDE; LA SOCIEDAD SIGUE",
       "tam": 28,
+      "sale": 84.24,
       "atenua": [
        [
         67.61,
@@ -44572,11 +43853,11 @@
      {
       "id": "G50",
       "tipo": "ficha",
-      "x": 23433,
+      "x": 23313,
       "y": 1510,
       "ancho": 380,
       "en": 59.48,
-      "titulo": "GANANCIA NETA: ≥ 50 %",
+      "titulo": "GANANCIA NETA: ≥ 50 %",
       "texto": "LO QUE DEJA EL GUANO EN INGLATERRA",
       "sub": "SEGÚN PICKETT, 1841 · TESTIGO",
       "tam": 28,
@@ -44585,7 +43866,7 @@
       "alto": 211,
       "atenua": [
        [
-        71.65,
+        75.69,
         97.89
        ]
       ]
@@ -44593,7 +43874,7 @@
      {
       "id": "SOBRE",
       "tipo": "recorte",
-      "x": 22273,
+      "x": 22353,
       "y": 1710,
       "ancho": 170,
       "en": 68.36,
@@ -44601,20 +43882,21 @@
       "desde": [
        0,
        -200
-      ]
+      ],
+      "sale": 84.24
      },
      {
       "id": "T_SOBORNOS",
       "tipo": "tira",
-      "x": 22493,
+      "x": 22553,
       "y": 1380,
       "ancho": 300,
       "en": 68.66,
       "texto": "SOBORNOS A LAS MÁS ALTAS AUTORIDADES",
-      "sub": "«FUENTES INDEPENDIENTES»",
       "tam": 28,
       "filete": "#b3261e",
       "ref": "Q, P. 165",
+      "sale": 84.24,
       "atenua": [
        [
         84.34,
@@ -44626,7 +43908,7 @@
       "id": "VIDAL",
       "tipo": "foto",
       "x": 23080,
-      "y": 1850,
+      "y": 1900,
       "ancho": 200,
       "en": 72.4,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-vidal.png",
@@ -44663,7 +43945,7 @@
      {
       "id": "FONSECA",
       "tipo": "foto",
-      "x": 23810,
+      "x": 23690,
       "y": 1560,
       "ancho": 180,
       "en": 76.44,
@@ -44824,7 +44106,7 @@
       ],
       "a": [
        5785,
-       1529
+       1535
       ],
       "tipo": "cargo",
       "texto": "SU MINISTRO",
@@ -44836,11 +44118,11 @@
      {
       "de": [
        7494,
-       1512
+       1513
       ],
       "a": [
        6055,
-       1527
+       1533
       ],
       "tipo": "denuncia",
       "texto": "LO DENUNCIAN",
@@ -44852,11 +44134,11 @@
      {
       "de": [
        6047,
-       1551
+       1557
       ],
       "a": [
        7486,
-       1801
+       1802
       ],
       "tipo": "despojo",
       "texto": "SEGÚN EL FOLLETO",
@@ -44868,28 +44150,28 @@
      },
      {
       "de": [
-       9154,
-       1836
+       9190,
+       1970
       ],
       "a": [
-       6769,
-       1554
+       8909,
+       2152
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
-      "curva": 0.1
+      "curva": -0.5
      },
      {
       "de": [
        12346,
-       1534
+       1535
       ],
       "a": [
        11981,
-       1529
+       1535
       ],
       "tipo": "denuncia",
       "texto": "«INVASORES»",
@@ -44905,14 +44187,15 @@
       ],
       "a": [
        11981,
-       1527
+       1534
       ],
       "tipo": "dinero",
       "texto": "+1 MILLÓN DE PESOS",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.38
+      "curva": 0.38,
+      "sale": -1
      },
      {
       "de": [
@@ -44924,13 +44207,11 @@
        1960
       ],
       "tipo": "deuda",
-      "texto": "SE PAGARÁ MÁS CARO",
+      "texto": "",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.08,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": 0.08
      },
      {
       "de": [
@@ -44942,7 +44223,7 @@
        1032
       ],
       "tipo": "contrato",
-      "texto": "EL CONTRATISTA DEL PRÉSTAMO",
+      "texto": "",
       "en": -1,
       "lado": -1,
       "foco": [],
@@ -44960,18 +44241,18 @@
       "tipo": "negocio",
       "texto": "NEGOCIOS PRIVADOS",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
       "curva": 0.24
      },
      {
       "de": [
        10106,
-       1576
+       1578
       ],
       "a": [
        10405,
-       1681
+       1686
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -44984,12 +44265,12 @@
      },
      {
       "de": [
-       11187,
+       11207,
        1562
       ],
       "a": [
        10675,
-       1694
+       1700
       ],
       "tipo": "cargo",
       "texto": "LO DEPONE, 1823",
@@ -45000,21 +44281,19 @@
      },
      {
       "de": [
-       11187,
+       11207,
        1562
       ],
       "a": [
        10675,
-       1694
+       1700
       ],
       "tipo": "denuncia",
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.2,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": -0.2
      },
      {
       "de": [
@@ -45035,21 +44314,20 @@
      },
      {
       "de": [
-       16122,
-       834
+       16183,
+       646
       ],
       "a": [
-       16123,
-       836
+       16181,
+       648
       ],
       "tipo": "deuda",
-      "texto": "SUELDOS IMPAGOS",
+      "texto": "",
       "en": -1,
-      "lado": -1,
+      "lado": 1,
       "foco": [],
-      "curva": 0.26,
-      "pos": 0.32,
-      "aleja": 150
+      "curva": 0.1,
+      "sale": -1
      },
      {
       "de": [
@@ -45057,7 +44335,7 @@
        2600
       ],
       "a": [
-       13741,
+       13701,
        2600
       ],
       "tipo": "flujo",
@@ -45069,12 +44347,12 @@
      },
      {
       "de": [
-       14011,
+       13971,
        2602
       ],
       "a": [
-       14331,
-       2607
+       14411,
+       2608
       ],
       "tipo": "flujo",
       "texto": "PASO 3",
@@ -45085,20 +44363,21 @@
      },
      {
       "de": [
-       13260,
-       2701
+       13361,
+       2583
       ],
       "a": [
-       13260,
-       2874
+       13976,
+       2478
       ],
       "tipo": "dinero",
       "texto": "EL IMPUESTO NO LLEGA",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
       "estado": "no_paso",
-      "curva": 0.3
+      "curva": 0.3,
+      "aleja": 30
      },
      {
       "de": [
@@ -45133,27 +44412,6 @@
       "lado": 1,
       "foco": [],
       "curva": 0.12
-     },
-     {
-      "de": [
-       20980,
-       1534
-      ],
-      "a": [
-       21634,
-       1530
-      ],
-      "tipo": "cargo",
-      "texto": "MINISTRO DE HACIENDA",
-      "en": 20.58,
-      "lado": -1,
-      "foco": [
-       [
-        20.58,
-        26.58
-       ]
-      ],
-      "curva": -0.3
      },
      {
       "de": [
@@ -45201,12 +44459,12 @@
      },
      {
       "de": [
-       23670,
-       1601
+       23550,
+       1624
       ],
       "a": [
        23215,
-       1782
+       1810
       ],
       "tipo": "dinero",
       "texto": "SOBORNO OFRECIDO",
@@ -45219,7 +44477,7 @@
        ]
       ],
       "estado": "no_paso",
-      "curva": -0.08
+      "curva": 0.25
      }
     ],
     "hilos": [],
@@ -45305,12 +44563,6 @@
       "en": 19.62,
       "nombre": "hoja",
       "volumen": 0.25
-     },
-     {
-      "en": 20.58,
-      "nombre": "pluma",
-      "volumen": 0.25,
-      "dura": 0.9
      },
      {
       "en": 27.63,
@@ -47260,7 +46512,7 @@
     },
     "inicio": {
      "x": 21683,
-     "y": 1737,
+     "y": 1770,
      "escala": 1.0
     },
     "tomas": [
@@ -47271,14 +46523,14 @@
       "viaje": 14,
       "anticipa": 0.012,
       "motivo": "viaje por el riel de 1841 a 1842: el salto se recorre",
-      "x": 24300,
+      "x": 24180,
       "y": 565.0,
       "escala": 0.8
      },
      {
       "en": 7.17,
       "dura": 1.25,
-      "x": 24300,
+      "x": 24180,
       "y": 1624.0,
       "escala": 3.243,
       "peso": "pesado",
@@ -47287,47 +46539,56 @@
      {
       "en": 36.44,
       "dura": 1.3,
-      "x": 23381,
-      "y": 1812,
-      "escala": 0.692,
+      "x": 23236,
+      "y": 1820,
+      "escala": 0.678,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CONSIG, SOBORNAR, ERARIO40"
      },
      {
       "en": 41.51,
       "dura": 0.95,
-      "x": 23106,
-      "y": 1827,
-      "escala": 0.978,
+      "x": 23280,
+      "y": 2074,
+      "escala": 1.198,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: GIBBS42, SOBORNAR, FONSECA"
+      "motivo": "va a lo que nombra la voz: GIBBS42, SOBORNAR"
      },
      {
       "en": 50.71,
       "dura": 0.95,
-      "x": 23280,
-      "y": 1998,
-      "escala": 1.3,
+      "x": 24088,
+      "y": 1751,
+      "escala": 1.158,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: SOMB1, SOMB2"
+      "motivo": "va a lo que nombra la voz: SOMB1, SOMB2, FONSECA"
      },
      {
       "en": 56.91,
       "dura": 0.95,
-      "x": 24065,
-      "y": 1799,
-      "escala": 1.033,
+      "x": 24118,
+      "y": 1763,
+      "escala": 1.125,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: INCENT, SOMB1, SOMB2"
      },
      {
       "en": 63.89,
       "dura": 1.0,
-      "x": 24960,
+      "x": 24940,
       "y": 1821,
       "escala": 1.15,
       "peso": "pesado",
       "motivo": "sin voz: la orden de 1846 se lee en el respiro, de cerca (su referencia, a 13 px, §24.8)"
+     },
+     {
+      "en": 66.94,
+      "dura": 1.0,
+      "x": 25760,
+      "y": 1517,
+      "escala": 1.0,
+      "peso": "pesado",
+      "motivo": "auditoría 4-dic: Clay entero mientras la voz lo presenta (quedaba cortado por el borde)"
      },
      {
       "en": 71.49,
@@ -47400,6 +46661,12 @@
        "en": 63.89,
        "dura": 1.0,
        "ano": 1846,
+       "peso": "pesado"
+      },
+      {
+       "en": 66.94,
+       "dura": 1.0,
+       "ano": 1848.0,
        "peso": "pesado"
       },
       {
@@ -48219,6 +47486,7 @@
         106.55
        ]
       ],
+      "segun": "VIRREY PEZUELA",
       "apaga": [
        [
         0,
@@ -48947,26 +48215,6 @@
       ]
      },
      {
-      "id": "PREG",
-      "tipo": "ficha",
-      "x": 10405,
-      "y": 740,
-      "ancho": 470,
-      "en": -1,
-      "titulo": "¿CÓMO NACE ENDEUDADO UN PAÍS QUE ACABA DE LIBERARSE?",
-      "sub": "LA PREGUNTA DEL EPISODIO",
-      "tam": 34,
-      "filete": "#b3261e",
-      "rot": -1.5,
-      "alto": 227,
-      "atenua": [
-       [
-        -1,
-        106.55
-       ]
-      ]
-     },
-     {
       "id": "SANMARTIN",
       "tipo": "foto",
       "x": 4643,
@@ -49030,27 +48278,6 @@
         }
        ]
       },
-      "atenua": [
-       [
-        -1,
-        106.55
-       ]
-      ]
-     },
-     {
-      "id": "VIRREINATO",
-      "tipo": "tira",
-      "x": 4200,
-      "y": 1820,
-      "ancho": 300,
-      "en": -1,
-      "texto": [
-       "VIRREINATO = TERRITORIO QUE GOBIERNA",
-       "UN VIRREY EN NOMBRE DEL REY"
-      ],
-      "sub": "DLE, S. V. VIRREINATO",
-      "tam": 28,
-      "filete": "#b3261e",
       "atenua": [
        [
         -1,
@@ -49172,24 +48399,6 @@
       ]
      },
      {
-      "id": "ACREEDOR",
-      "tipo": "tira",
-      "x": 8440,
-      "y": 1200,
-      "ancho": 300,
-      "en": -1,
-      "texto": "ACREEDOR = AQUEL A QUIEN SE LE DEBE",
-      "sub": "DLE",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        -1,
-        106.55
-       ]
-      ]
-     },
-     {
       "id": "LEGAJO",
       "tipo": "recorte",
       "x": 5580,
@@ -49260,6 +48469,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-monteagudo.png",
       "pie": "MONTEAGUDO",
       "bando": "investigado",
+      "segun": "MINISTRO",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -49395,11 +48605,10 @@
       "en": -1,
       "titulo": "LAS IGLESIAS DE LIMA",
       "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
       "tam": 26,
       "rot": 1,
       "ref": "Q, P. 131, N. 5",
-      "alto": 153,
+      "alto": 118,
       "atenua": [
        [
         -1,
@@ -49469,27 +48678,6 @@
       ]
      },
      {
-      "id": "REALISTAS",
-      "tipo": "ficha",
-      "x": 7660,
-      "y": 2050,
-      "ancho": 380,
-      "en": -1,
-      "titulo": "LOS REALISTAS",
-      "texto": "ESPAÑOLES Y CRIOLLOS FIELES A ESPAÑA",
-      "sub": "PIERDEN HACIENDAS Y CASAS",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 131",
-      "alto": 194,
-      "atenua": [
-       [
-        -1,
-        106.55
-       ]
-      ]
-     },
-     {
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
@@ -49517,10 +48705,7 @@
       "y": 1970,
       "ancho": 300,
       "en": -1,
-      "texto": [
-       "EP. 1: EL PREMIO ERA DEL VIRREY",
-       "AHORA: EL PREMIO ES UNA HACIENDA"
-      ],
+      "texto": "PREMIO: DEL VIRREY → UNA HACIENDA",
       "tam": 28,
       "filete": "#b3261e",
       "atenua": [
@@ -49533,13 +48718,14 @@
      {
       "id": "ECHENIQUE",
       "tipo": "foto",
-      "x": 6640,
-      "y": 1560,
+      "x": 8780,
+      "y": 2250,
       "ancho": 190,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
       "pie": "ECHENIQUE",
       "bando": "investigado",
+      "segun": "OFICIAL",
       "rot": 2,
       "origen": 1024,
       "expresiones": [
@@ -49708,6 +48894,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
       "pie": "BOLÍVAR",
       "bando": "investigado",
+      "segun": "SIMÓN BOLÍVAR",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -49795,26 +48982,6 @@
       ]
      },
      {
-      "id": "CONGRESO26",
-      "tipo": "ficha",
-      "x": 14810,
-      "y": 1520,
-      "ancho": 360,
-      "en": -1,
-      "titulo": "EL CONGRESO · 1826",
-      "texto": "CON EL ESTADO EN EXTREMA PENURIA Y ENDEUDADO",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 133",
-      "alto": 159,
-      "atenua": [
-       [
-        -1,
-        106.55
-       ]
-      ]
-     },
-     {
       "id": "RECIBO",
       "tipo": "recorte",
       "x": 14440,
@@ -49842,7 +49009,6 @@
       "ancho": 300,
       "en": -1,
       "texto": "RECLAMO CONTRA EL ESTADO",
-      "sub": "AL DUEÑO DE UNA CASA, AL COMERCIANTE OBLIGADO A PRESTAR",
       "tam": 28,
       "atenua": [
        [
@@ -49874,8 +49040,8 @@
      {
       "id": "T_BILLETE",
       "tipo": "tira",
-      "x": 14930,
-      "y": 1800,
+      "x": 15070,
+      "y": 1650,
       "ancho": 300,
       "en": -1,
       "texto": "BILLETE = PAPEL QUE PROMETE PAGAR DESPUÉS",
@@ -49912,7 +49078,7 @@
       "id": "BILLETE3",
       "tipo": "recorte",
       "x": 15490,
-      "y": 1520,
+      "y": 1500,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -49932,7 +49098,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1620,
+      "y": 1500,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -49951,7 +49117,7 @@
      {
       "id": "T_SINRESP",
       "tipo": "tira",
-      "x": 15560,
+      "x": 15420,
       "y": 1790,
       "ancho": 300,
       "en": -1,
@@ -49987,7 +49153,7 @@
      {
       "id": "T_CREDITO",
       "tipo": "tira",
-      "x": 16080,
+      "x": 15960,
       "y": 1710,
       "ancho": 300,
       "en": -1,
@@ -50045,11 +49211,11 @@
       "ancho": 340,
       "en": -1,
       "titulo": "LA GENTE COMÚN",
-      "texto": "LA TERMINARÁ PAGANDO, Y MÁS CARA",
+      "texto": "LA PAGARÁ MÁS CARA",
       "sub": "SEGÚN QUIROZ",
       "tam": 28,
       "rot": 1,
-      "alto": 180,
+      "alto": 153,
       "atenua": [
        [
         -1,
@@ -50335,24 +49501,9 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
       "pie": "RIVA-AGÜERO",
       "bando": "acusado",
+      "segun": "PRIMER PRESIDENTE",
       "rot": 1.5,
       "origen": 2048,
-      "atenua": [
-       [
-        -1,
-        106.55
-       ]
-      ]
-     },
-     {
-      "id": "T_RIVA",
-      "tipo": "tira",
-      "x": 10920,
-      "y": 1750,
-      "ancho": 300,
-      "en": -1,
-      "texto": "PRIMER PRESIDENTE DEL PERÚ",
-      "tam": 28,
       "atenua": [
        [
         -1,
@@ -50381,7 +49532,7 @@
      {
       "id": "LAFUENTE",
       "tipo": "foto",
-      "x": 11320,
+      "x": 11340,
       "y": 1550,
       "ancho": 210,
       "en": -1,
@@ -50434,8 +49585,8 @@
      {
       "id": "LF_ACUSA",
       "tipo": "imagen",
-      "x": 12160,
-      "y": 1560,
+      "x": 11320,
+      "y": 2020,
       "ancho": 290,
       "en": -1,
       "src": "compartido/imagenes/expediente/expresiones/la-fuente-acusador.png",
@@ -50590,12 +49741,12 @@
       "id": "BOL_ANSIOSO",
       "tipo": "imagen",
       "x": 14340,
-      "y": 2010,
+      "y": 1960,
       "ancho": 290,
       "en": -1,
       "src": "compartido/imagenes/expediente/expresiones/bolivar-ansioso.png",
       "aspecto": 0.8,
-      "pie": "ESPERABA «ANSIOSAMENTE» LOS FONDOS",
+      "pie": "ESPERABA LOS FONDOS",
       "recreacion": true,
       "rot": -1.5,
       "alto": 406,
@@ -50688,45 +49839,9 @@
       ]
      },
      {
-      "id": "SUELDOS",
-      "tipo": "tira",
-      "x": 16160,
-      "y": 900,
-      "ancho": 300,
-      "en": -1,
-      "texto": [
-       "SIN SUELDO: ACREEDORES DEL MISMO",
-       "ESTADO QUE REPRESENTABAN"
-      ],
-      "tam": 28,
-      "atenua": [
-       [
-        -1,
-        106.55
-       ]
-      ]
-     },
-     {
-      "id": "TRATOS5",
-      "tipo": "tira",
-      "x": 16280,
-      "y": 1020,
-      "ancho": 300,
-      "en": -1,
-      "texto": "SE ENRIQUECEN CON COMISIONES Y TRATOS IMPROPIOS",
-      "tam": 28,
-      "ref": "QUIROZ, P. 140",
-      "atenua": [
-       [
-        -1,
-        106.55
-       ]
-      ]
-     },
-     {
       "id": "DEUDA18",
       "tipo": "ficha",
-      "x": 16680,
+      "x": 16640,
       "y": 750,
       "ancho": 420,
       "en": -1,
@@ -50888,8 +50003,8 @@
      {
       "id": "IMPUESTO",
       "tipo": "ficha",
-      "x": 13260,
-      "y": 2970,
+      "x": 14200,
+      "y": 2440,
       "ancho": 400,
       "en": -1,
       "titulo": "IMPUESTO A LA PLATA",
@@ -50907,7 +50022,7 @@
      {
       "id": "MANO",
       "tipo": "recorte",
-      "x": 13880,
+      "x": 13840,
       "y": 2600,
       "ancho": 230,
       "en": -1,
@@ -50924,25 +50039,9 @@
       ]
      },
      {
-      "id": "T_MANO",
-      "tipo": "tira",
-      "x": 13940,
-      "y": 2790,
-      "ancho": 300,
-      "en": -1,
-      "texto": "EL MINERO SE LA VENDE ANTES A UN COMERCIANTE",
-      "tam": 28,
-      "atenua": [
-       [
-        -1,
-        106.55
-       ]
-      ]
-     },
-     {
       "id": "BARCO_G",
       "tipo": "recorte",
-      "x": 14520,
+      "x": 14600,
       "y": 2610,
       "ancho": 330,
       "en": -1,
@@ -50961,12 +50060,12 @@
      {
       "id": "T_BARCO",
       "tipo": "tira",
-      "x": 14520,
-      "y": 2930,
+      "x": 14560,
+      "y": 2880,
       "ancho": 300,
       "en": -1,
-      "texto": "EN UN BARCO DE GUERRA EXTRANJERO: SALE SIN PAGAR NADA",
-      "tam": 28,
+      "texto": "SALE SIN PAGAR NADA",
+      "tam": 34,
       "filete": "#b3261e",
       "ref": "Q, P. 545",
       "atenua": [
@@ -51188,13 +50287,12 @@
       "ancho": 400,
       "en": -1,
       "titulo": "FORTUNA: AL MENOS 200 000 PESOS",
-      "texto": "PROTEGE EL CONTRABANDO Y DESVÍA FONDOS PÚBLICOS",
       "sub": "SEGÚN BARRÈRE",
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1,
       "ref": "Q, PP. 142-143, N. 36",
-      "alto": 228,
+      "alto": 175,
       "atenua": [
        [
         -1,
@@ -51211,34 +50309,14 @@
       "en": -1,
       "titulo": "LEY DE ADUANAS: PENA DE MUERTE",
       "texto": "PARA EL CONTRABANDO CON AYUDA DE FUNCIONARIOS",
-      "sub": "SE APLICÓ RARA VEZ",
       "tam": 28,
       "rot": -1,
-      "alto": 328,
+      "alto": 292,
       "sello": {
        "texto": "RARA VEZ",
        "clase": "hueco",
        "en": -1
       },
-      "atenua": [
-       [
-        -1,
-        106.55
-       ]
-      ]
-     },
-     {
-      "id": "ADUANEROS",
-      "tipo": "ficha",
-      "x": 18020,
-      "y": 1910,
-      "ancho": 340,
-      "en": -1,
-      "titulo": "LOS ADUANEROS",
-      "texto": "DEBÍAN DETENERLA",
-      "tam": 28,
-      "rot": 1,
-      "alto": 85,
       "atenua": [
        [
         -1,
@@ -51329,13 +50407,14 @@
      {
       "id": "CASTILLA",
       "tipo": "foto",
-      "x": 21763,
+      "x": 21803,
       "y": 1550,
       "ancho": 190,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castilla.png",
       "pie": "CASTILLA",
       "bando": "investigado",
+      "segun": "MINISTRO DE HACIENDA",
       "rot": 1.5,
       "origen": 2048,
       "expresiones": [
@@ -51395,7 +50474,7 @@
       "alto": 207,
       "atenua": [
        [
-        36.44,
+        41.51,
         106.55
        ]
       ]
@@ -51424,13 +50503,14 @@
      {
       "id": "QUIROS",
       "tipo": "foto",
-      "x": 22013,
+      "x": 22093,
       "y": 1550,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-quiros.png",
       "pie": "QUIRÓS",
       "bando": "investigado",
+      "segun": "FRANCISCO QUIRÓS",
       "rot": 1.5,
       "origen": 2048,
       "exagera": {
@@ -51445,7 +50525,7 @@
       },
       "atenua": [
        [
-        36.44,
+        41.51,
         106.55
        ]
       ]
@@ -51458,34 +50538,13 @@
       "ancho": 340,
       "en": -1,
       "titulo": "EL ERARIO",
-      "texto": "RECIBE 90 000 PESOS (18 000 LIBRAS)",
-      "sub": "EN CUOTAS, EN EFECTIVO Y EN BILLETES",
+      "texto": "RECIBE 90 000 PESOS",
+      "sub": "18 000 LIBRAS · EN CUOTAS, EN EFECTIVO Y EN BILLETES",
       "tam": 28,
       "rot": -1,
       "ref": "Q, P. 165",
-      "alto": 225,
+      "alto": 199,
       "atenua": [
-       [
-        41.51,
-        106.55
-       ]
-      ]
-     },
-     {
-      "id": "URGENCIA",
-      "tipo": "tira",
-      "x": 22680,
-      "y": 1520,
-      "ancho": 300,
-      "en": -1,
-      "texto": "URGENCIA: SE ACERCA UNA GUERRA CON BOLIVIA",
-      "sub": "1841 · EL CONTRATO SE RESCINDE; LA SOCIEDAD SIGUE EN EL NEGOCIO",
-      "tam": 28,
-      "atenua": [
-       [
-        -1,
-        36.44
-       ],
        [
         41.51,
         106.55
@@ -51532,62 +50591,21 @@
      {
       "id": "G50",
       "tipo": "ficha",
-      "x": 23433,
+      "x": 23313,
       "y": 1510,
       "ancho": 380,
       "en": -1,
-      "titulo": "GANANCIA NETA: ≥ 50 %",
+      "titulo": "GANANCIA NETA: ≥ 50 %",
       "texto": "LO QUE DEJA EL GUANO EN INGLATERRA",
       "sub": "SEGÚN PICKETT, 1841 · TESTIGO",
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1,
       "alto": 211,
+      "sale": 41.56,
       "atenua": [
        [
         -1,
-        106.55
-       ]
-      ]
-     },
-     {
-      "id": "SOBRE",
-      "tipo": "recorte",
-      "x": 22273,
-      "y": 1710,
-      "ancho": 170,
-      "en": -1,
-      "src": "compartido/imagenes/expediente/recortes/sobre-apreton.png",
-      "desde": [
-       0,
-       -200
-      ],
-      "atenua": [
-       [
-        36.44,
-        106.55
-       ]
-      ]
-     },
-     {
-      "id": "T_SOBORNOS",
-      "tipo": "tira",
-      "x": 22493,
-      "y": 1380,
-      "ancho": 300,
-      "en": -1,
-      "texto": "SOBORNOS A LAS MÁS ALTAS AUTORIDADES",
-      "sub": "«FUENTES INDEPENDIENTES»",
-      "tam": 28,
-      "filete": "#b3261e",
-      "ref": "Q, P. 165",
-      "atenua": [
-       [
-        -1,
-        36.44
-       ],
-       [
-        41.51,
         106.55
        ]
       ]
@@ -51596,7 +50614,7 @@
       "id": "VIDAL",
       "tipo": "foto",
       "x": 23080,
-      "y": 1850,
+      "y": 1900,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-vidal.png",
@@ -51628,7 +50646,7 @@
      {
       "id": "FONSECA",
       "tipo": "foto",
-      "x": 23810,
+      "x": 23690,
       "y": 1560,
       "ancho": 180,
       "en": -1,
@@ -51670,14 +50688,10 @@
       "atenua": [
        [
         0.0,
-        41.51
+        50.71
        ],
        [
-        50.71,
-        56.91
-       ],
-       [
-        90.58,
+        56.91,
         106.55
        ]
       ]
@@ -51695,6 +50709,7 @@
       "recreacion": true,
       "rot": -1.5,
       "alto": 383,
+      "sale": 41.56,
       "atenua": [
        [
         0.0,
@@ -51705,7 +50720,7 @@
      {
       "id": "V_CONSIG",
       "tipo": "ventana",
-      "x": 24300,
+      "x": 24180,
       "y": 1640,
       "ancho": 620,
       "en": 6.37,
@@ -51857,44 +50872,23 @@
         },
         {
          "tipo": "texto",
-         "texto": "ENCARGA LA VENTA",
-         "x": 650,
-         "y": 410,
-         "w": 224,
-         "en": 6.92,
-         "size": 26,
-         "color": "papel",
-         "fuente": "mono",
-         "respaldo": true,
-         "clase": "fuente",
-         "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "COBRA UNA COMISIÓN",
+         "texto": "COBRA COMISIÓN",
          "x": 760,
          "y": 640,
-         "w": 436,
+         "w": 355,
          "en": 11.96,
          "size": 34,
          "color": "papel",
          "fuente": "maquina",
          "respaldo": true,
-         "respaldoAlfa": 0.86,
-         "apaga": [
-          {
-           "en": 30.5,
-           "nivel": 0.3,
-           "dura": 0.5
-          }
-         ]
+         "respaldoAlfa": 0.86
         },
         {
          "tipo": "texto",
-         "texto": "LE CARGA AL ESTADO LOS GASTOS",
+         "texto": "+ GASTOS, AL ESTADO",
          "x": 760,
-         "y": 760,
-         "w": 507,
+         "y": 740,
+         "w": 435,
          "en": 13.36,
          "size": 34,
          "color": "papel",
@@ -51928,10 +50922,10 @@
         },
         {
          "tipo": "texto",
-         "texto": "ADELANTO = PRÉSTAMO A CUENTA DEL GUANO QUE AÚN NO SE VENDE",
+         "texto": "ADELANTO = PRÉSTAMO SOBRE GUANO AÚN NO VENDIDO",
          "x": 640,
          "y": 910,
-         "w": 1140,
+         "w": 1036,
          "en": 16.32,
          "size": 34,
          "color": "papel",
@@ -51943,7 +50937,7 @@
         {
          "tipo": "texto",
          "texto": "HASTA 1 % DE INTERÉS AL MES · SEGÚN QUIROZ",
-         "x": 1240,
+         "x": 640,
          "y": 415,
          "w": 900,
          "en": 25.54,
@@ -52002,21 +50996,20 @@
            "color": "papel",
            "fuente": "maquina",
            "respaldo": false
+          },
+          {
+           "tipo": "texto",
+           "texto": "HASTA EL DOBLE",
+           "x": 420,
+           "y": 32,
+           "w": 400,
+           "en": 30.5,
+           "size": 40,
+           "color": "papel",
+           "fuente": "imprenta",
+           "respaldo": true
           }
          ]
-        },
-        {
-         "tipo": "texto",
-         "texto": "HASTA EL DOBLE",
-         "x": 1640,
-         "y": 930,
-         "w": 358,
-         "en": 30.5,
-         "size": 34,
-         "color": "papel",
-         "fuente": "imprenta",
-         "respaldo": true,
-         "respaldoAlfa": 0.86
         }
        ],
        "inicio": {
@@ -52038,7 +51031,7 @@
       "atenua": [
        [
         41.51,
-        56.91
+        50.71
        ],
        [
         90.58,
@@ -52049,15 +51042,12 @@
      {
       "id": "SOBORNAR",
       "tipo": "tira",
-      "x": 22900,
+      "x": 22920,
       "y": 2200,
       "ancho": 300,
       "en": 36.84,
-      "texto": [
-       "CONSIGNACIONES A CASAS DISPUESTAS",
-       "A SOBORNAR A FUNCIONARIOS"
-      ],
-      "sub": "DE SUCESIVOS GOBIERNOS · SEGÚN QUIROZ",
+      "texto": "CASAS DISPUESTAS A SOBORNAR FUNCIONARIOS",
+      "sub": "SEGÚN QUIROZ",
       "tam": 28,
       "filete": "#b3261e",
       "atenua": [
@@ -52083,7 +51073,7 @@
       "alto": 207,
       "atenua": [
        [
-        56.91,
+        90.58,
         106.55
        ]
       ]
@@ -52091,8 +51081,8 @@
      {
       "id": "SOMB1",
       "tipo": "tira",
-      "x": 23500,
-      "y": 2180,
+      "x": 24262,
+      "y": 1905,
       "ancho": 300,
       "en": 51.46,
       "texto": "VENDE Y LLEVA LAS CUENTAS",
@@ -52107,8 +51097,8 @@
      {
       "id": "SOMB2",
       "tipo": "tira",
-      "x": 23700,
-      "y": 1820,
+      "x": 24182,
+      "y": 1990,
       "ancho": 300,
       "en": 53.22,
       "texto": "Y ADEMÁS PRESTA",
@@ -52124,11 +51114,11 @@
      {
       "id": "INCENT",
       "tipo": "tira",
-      "x": 24460,
-      "y": 1980,
+      "x": 24370,
+      "y": 2095,
       "ancho": 300,
       "en": 57.66,
-      "texto": "POCOS INCENTIVOS PARA SER HONESTOS CON LAS CUENTAS",
+      "texto": "POCOS INCENTIVOS PARA SER HONESTOS",
       "sub": "SEGÚN QUIROZ",
       "tam": 28,
       "atenua": [
@@ -52141,7 +51131,7 @@
      {
       "id": "INV1846",
       "tipo": "tira",
-      "x": 24960,
+      "x": 24940,
       "y": 1820,
       "ancho": 300,
       "en": 64.64,
@@ -52289,15 +51279,16 @@
         },
         {
          "tipo": "texto",
-         "texto": "UNA CUARTA PARTE, EN SUS PROPIOS PAPELES DE DEUDA",
+         "texto": "25 = SUS PROPIOS PAPELES DE DEUDA",
          "x": 960,
          "y": 520,
-         "w": 1170,
+         "w": 804,
          "en": 74.0,
          "size": 34,
          "color": "papel",
          "fuente": "mono",
          "respaldo": true,
+         "clase": "concepto",
          "respaldoAlfa": 0.86
         },
         {
@@ -52335,19 +51326,6 @@
          "respaldo": true,
          "enfasis": "≈ 5",
          "clase": "cifra",
-         "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "ESOS PAPELES VALÍAN EN LA CALLE LA QUINTA PARTE DE LO QUE DECÍAN",
-         "x": 960,
-         "y": 620,
-         "w": 1500,
-         "en": 79.88,
-         "size": 34,
-         "color": "papel",
-         "fuente": "mono",
-         "respaldo": true,
          "respaldoAlfa": 0.86
         },
         {
@@ -52491,7 +51469,7 @@
       ],
       "a": [
        5785,
-       1529
+       1535
       ],
       "tipo": "cargo",
       "texto": "SU MINISTRO",
@@ -52503,11 +51481,11 @@
      {
       "de": [
        7494,
-       1512
+       1513
       ],
       "a": [
        6055,
-       1527
+       1533
       ],
       "tipo": "denuncia",
       "texto": "LO DENUNCIAN",
@@ -52519,11 +51497,11 @@
      {
       "de": [
        6047,
-       1551
+       1557
       ],
       "a": [
        7486,
-       1801
+       1802
       ],
       "tipo": "despojo",
       "texto": "SEGÚN EL FOLLETO",
@@ -52535,28 +51513,28 @@
      },
      {
       "de": [
-       9154,
-       1836
+       9190,
+       1970
       ],
       "a": [
-       6769,
-       1554
+       8909,
+       2152
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
-      "curva": 0.1
+      "curva": -0.5
      },
      {
       "de": [
        12346,
-       1534
+       1535
       ],
       "a": [
        11981,
-       1529
+       1535
       ],
       "tipo": "denuncia",
       "texto": "«INVASORES»",
@@ -52572,14 +51550,15 @@
       ],
       "a": [
        11981,
-       1527
+       1534
       ],
       "tipo": "dinero",
       "texto": "+1 MILLÓN DE PESOS",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.38
+      "curva": 0.38,
+      "sale": -1
      },
      {
       "de": [
@@ -52591,13 +51570,11 @@
        1960
       ],
       "tipo": "deuda",
-      "texto": "SE PAGARÁ MÁS CARO",
+      "texto": "",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.08,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": 0.08
      },
      {
       "de": [
@@ -52609,7 +51586,7 @@
        1032
       ],
       "tipo": "contrato",
-      "texto": "EL CONTRATISTA DEL PRÉSTAMO",
+      "texto": "",
       "en": -1,
       "lado": -1,
       "foco": [],
@@ -52627,18 +51604,18 @@
       "tipo": "negocio",
       "texto": "NEGOCIOS PRIVADOS",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
       "curva": 0.24
      },
      {
       "de": [
        10106,
-       1576
+       1578
       ],
       "a": [
        10405,
-       1681
+       1686
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -52651,12 +51628,12 @@
      },
      {
       "de": [
-       11187,
+       11207,
        1562
       ],
       "a": [
        10675,
-       1694
+       1700
       ],
       "tipo": "cargo",
       "texto": "LO DEPONE, 1823",
@@ -52667,21 +51644,19 @@
      },
      {
       "de": [
-       11187,
+       11207,
        1562
       ],
       "a": [
        10675,
-       1694
+       1700
       ],
       "tipo": "denuncia",
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.2,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": -0.2
      },
      {
       "de": [
@@ -52702,21 +51677,20 @@
      },
      {
       "de": [
-       16122,
-       834
+       16183,
+       646
       ],
       "a": [
-       16123,
-       836
+       16181,
+       648
       ],
       "tipo": "deuda",
-      "texto": "SUELDOS IMPAGOS",
+      "texto": "",
       "en": -1,
-      "lado": -1,
+      "lado": 1,
       "foco": [],
-      "curva": 0.26,
-      "pos": 0.32,
-      "aleja": 150
+      "curva": 0.1,
+      "sale": -1
      },
      {
       "de": [
@@ -52724,7 +51698,7 @@
        2600
       ],
       "a": [
-       13741,
+       13701,
        2600
       ],
       "tipo": "flujo",
@@ -52736,12 +51710,12 @@
      },
      {
       "de": [
-       14011,
+       13971,
        2602
       ],
       "a": [
-       14331,
-       2607
+       14411,
+       2608
       ],
       "tipo": "flujo",
       "texto": "PASO 3",
@@ -52752,20 +51726,21 @@
      },
      {
       "de": [
-       13260,
-       2701
+       13361,
+       2583
       ],
       "a": [
-       13260,
-       2874
+       13976,
+       2478
       ],
       "tipo": "dinero",
       "texto": "EL IMPUESTO NO LLEGA",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
       "estado": "no_paso",
-      "curva": 0.3
+      "curva": 0.3,
+      "aleja": 30
      },
      {
       "de": [
@@ -52803,22 +51778,6 @@
      },
      {
       "de": [
-       20980,
-       1534
-      ],
-      "a": [
-       21634,
-       1530
-      ],
-      "tipo": "cargo",
-      "texto": "MINISTRO DE HACIENDA",
-      "en": -1,
-      "lado": -1,
-      "foco": [],
-      "curva": -0.3
-     },
-     {
-      "de": [
        12024,
        1081
       ],
@@ -52853,12 +51812,12 @@
      },
      {
       "de": [
-       23670,
-       1601
+       23550,
+       1624
       ],
       "a": [
        23215,
-       1782
+       1810
       ],
       "tipo": "dinero",
       "texto": "SOBORNO OFRECIDO",
@@ -52866,7 +51825,7 @@
       "lado": -1,
       "foco": [],
       "estado": "no_paso",
-      "curva": -0.08
+      "curva": 0.25
      }
     ],
     "hilos": [],
@@ -52879,7 +51838,7 @@
       "claves": [
        {
         "en": 87.98,
-        "x": 26125.8,
+        "x": 26088.8,
         "y": 1768.9,
         "pose": "moneda",
         "alto": 84,
@@ -52888,27 +51847,27 @@
        {
         "en": 88.03,
         "dura": 0.25,
-        "x": 26125.8,
+        "x": 26088.8,
         "y": 1768.9,
         "pose": "moneda",
         "opacidad": 1
        },
        {
         "en": 88.88000000000001,
-        "x": 26125.8,
+        "x": 26088.8,
         "y": 1768.9,
         "pose": "papel-pico",
         "alto": 84
        },
        {
         "en": 89.78,
-        "x": 26125.8,
+        "x": 26088.8,
         "y": 1768.9,
         "pose": "mira-papel"
        },
        {
         "en": 90.68,
-        "x": 26125.8,
+        "x": 26088.8,
         "y": 1768.9,
         "pose": "papel-frente"
        }
@@ -55314,8 +54273,8 @@
      {
       "en": 14.69,
       "dura": 1.25,
-      "x": 27220,
-      "y": 764.0,
+      "x": 27300,
+      "y": 1034.0,
       "escala": 3.243,
       "peso": "pesado",
       "motivo": "entra en la foto «EL CANJE · LONDRES, 1849», que cobra vida (transición 1)"
@@ -55323,52 +54282,52 @@
      {
       "en": 39.72,
       "dura": 1.3,
-      "x": 26869,
-      "y": 859,
-      "escala": 1.286,
+      "x": 26993,
+      "y": 917,
+      "escala": 1.275,
       "peso": "solemne",
-      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CANJE, OSMA, ENCARGO"
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CANJE, BARREDA, OSMA"
      },
      {
       "en": 43.35,
       "dura": 0.95,
-      "x": 26347,
-      "y": 936,
+      "x": 25887,
+      "y": 728,
       "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: GIBBS49, ENCARGO"
+      "motivo": "va a lo que nombra la voz: GIBBS49"
      },
      {
       "en": 51.03,
       "dura": 0.95,
-      "x": 26320,
-      "y": 906,
-      "escala": 1.238,
+      "x": 25887,
+      "y": 911,
+      "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: SOLOSI, GIBBS49, ENCARGO"
+      "motivo": "va a lo que nombra la voz: SOLOSI, GIBBS49"
      },
      {
       "en": 55.77,
       "dura": 0.95,
-      "x": 27545,
-      "y": 658,
-      "escala": 1.3,
+      "x": 27238,
+      "y": 884,
+      "escala": 0.986,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: MURRIETA, V_CANJE"
+      "motivo": "va a lo que nombra la voz: MURRIETA, V_CANJE, BARREDA"
      },
      {
       "en": 63.77,
       "dura": 0.95,
-      "x": 27667,
-      "y": 886,
-      "escala": 1.3,
+      "x": 27238,
+      "y": 884,
+      "escala": 0.986,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: DUPLICAN, MURRIETA"
+      "motivo": "va a lo que nombra la voz: DUPLICAN, MURRIETA, BARREDA"
      },
      {
       "en": 70.88,
       "dura": 1.0,
-      "x": 26528,
+      "x": 26539,
       "y": 1011,
       "escala": 1.02,
       "peso": "pesado",
@@ -55381,15 +54340,15 @@
       "viaje": -14,
       "anticipa": 0.012,
       "motivo": "viaje por el riel de 1849 a 1821: el salto se recorre",
-      "x": 11000,
+      "x": 8040,
       "y": 565.0,
       "escala": 0.8
      },
      {
       "en": 78.57,
       "dura": 1.25,
-      "x": 11000,
-      "y": 2024.0,
+      "x": 8040,
+      "y": 2684.0,
       "escala": 3.243,
       "peso": "pesado",
       "motivo": "entra en la foto «LA CUENTA · CUÁNTO COSTÓ LA CORRUPCIÓN», que cobra vida (transición 1)"
@@ -55397,16 +54356,16 @@
      {
       "en": 101.68,
       "dura": 1.3,
-      "x": 11340,
-      "y": 2118,
-      "escala": 1.3,
+      "x": 8308,
+      "y": 2487,
+      "escala": 1.025,
       "peso": "solemne",
-      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTA"
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTA, ECHENIQUE"
      },
      {
-      "en": 104.7,
-      "dura": 2.4,
-      "x": 17592,
+      "en": 103.71,
+      "dura": 3.39,
+      "x": 17112,
       "y": 948,
       "escala": 1.3,
       "peso": "solemne",
@@ -55417,27 +54376,36 @@
      {
       "en": 115.77,
       "dura": 0.95,
-      "x": 18174,
-      "y": 1757,
-      "escala": 1.104,
+      "x": 18169,
+      "y": 1748,
+      "escala": 1.128,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: LAFUENTE31, BARRERE, ADUANEROS"
+      "motivo": "va a lo que nombra la voz: LAFUENTE31, BARRERE, LEY_ADUANA"
      },
      {
       "en": 122.41,
       "dura": 0.95,
-      "x": 19109,
+      "x": 19049,
       "y": 1803,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PECULADO, LAFUENTE31"
      },
      {
+      "en": 123.36,
+      "dura": 1.46,
+      "x": 19049,
+      "y": 1809,
+      "escala": 1.0,
+      "peso": "pesado",
+      "motivo": "auditoría 4-dic: el concepto nuevo, de cerca y quieto antes de seguir a 1843"
+     },
+     {
       "en": 124.82,
       "dura": 2.4,
-      "x": 24679,
-      "y": 1781,
-      "escala": 1.043,
+      "x": 25280,
+      "y": 1688,
+      "escala": 1.3,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1831 a 1843: el salto se recorre",
       "viaje": 14,
@@ -55446,27 +54414,27 @@
      {
       "en": 130.4,
       "dura": 0.8,
-      "x": 24921,
-      "y": 1784,
-      "escala": 0.945,
+      "x": 25627,
+      "y": 1829,
+      "escala": 0.946,
       "peso": "pesado",
       "motivo": "respiro: el segundo sello de La Fuente; lugar para la mascota 10"
      },
      {
       "en": 134.8,
       "dura": 1.0,
-      "x": 26618,
+      "x": 26628,
       "y": 763,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "sigue por el riel de 1843 a 1849: el sello de los comisionados, el último en orden de años"
      },
      {
-      "en": 136.68,
-      "dura": 3.62,
-      "x": 17200,
-      "y": 1780,
-      "escala": 1.0,
+      "en": 136.62,
+      "dura": 3.68,
+      "x": 17072,
+      "y": 1094,
+      "escala": 0.705,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1849 a 1827: el salto se recorre",
       "viaje": -14,
@@ -55482,11 +54450,11 @@
       "motivo": "respiro: La Mar, la hacienda devuelta y, al lado, la coda del gato"
      },
      {
-      "en": 148.97,
-      "dura": 3.75,
-      "x": 27119,
-      "y": 840,
-      "escala": 0.933,
+      "en": 148.69,
+      "dura": 4.03,
+      "x": 27840,
+      "y": 1065,
+      "escala": 1.0,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1827 a 1849: el salto se recorre",
       "viaje": 14,
@@ -55495,20 +54463,20 @@
      {
       "en": 156.85,
       "dura": 0.95,
-      "x": 27700,
-      "y": 1282,
-      "escala": 1.281,
+      "x": 27730,
+      "y": 1234,
+      "escala": 1.116,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: NORECON, ARREGLADO"
+      "motivo": "va a lo que nombra la voz: NORECON, ARREGLADO, V_CANJE"
      },
      {
       "en": 162.49,
       "dura": 0.95,
       "x": 26740,
-      "y": 1708,
+      "y": 1638,
       "escala": 1.164,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: RECL0, CASINADA, NORECON"
+      "motivo": "va a lo que nombra la voz: RECL0, NORECON, V_CLAY"
      },
      {
       "en": 166.1,
@@ -55609,8 +54577,8 @@
        "peso": "pesado"
       },
       {
-       "en": 104.7,
-       "dura": 2.4,
+       "en": 103.71,
+       "dura": 3.39,
        "ano": 1826.37,
        "peso": "solemne"
       },
@@ -55623,6 +54591,12 @@
       {
        "en": 122.41,
        "dura": 0.95,
+       "ano": 1831.25,
+       "peso": "pesado"
+      },
+      {
+       "en": 123.36,
+       "dura": 1.46,
        "ano": 1831.25,
        "peso": "pesado"
       },
@@ -55645,8 +54619,8 @@
        "peso": "pesado"
       },
       {
-       "en": 136.68,
-       "dura": 3.62,
+       "en": 136.62,
+       "dura": 3.68,
        "ano": 1827,
        "peso": "solemne"
       },
@@ -55657,8 +54631,8 @@
        "peso": "pesado"
       },
       {
-       "en": 148.97,
-       "dura": 3.75,
+       "en": 148.69,
+       "dura": 4.03,
        "ano": 1849,
        "peso": "solemne"
       },
@@ -56679,6 +55653,7 @@
         189.15
        ]
       ],
+      "segun": "VIRREY PEZUELA",
       "apaga": [
        [
         0,
@@ -57407,26 +56382,6 @@
       ]
      },
      {
-      "id": "PREG",
-      "tipo": "ficha",
-      "x": 10405,
-      "y": 740,
-      "ancho": 470,
-      "en": -1,
-      "titulo": "¿CÓMO NACE ENDEUDADO UN PAÍS QUE ACABA DE LIBERARSE?",
-      "sub": "LA PREGUNTA DEL EPISODIO",
-      "tam": 34,
-      "filete": "#b3261e",
-      "rot": -1.5,
-      "alto": 227,
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
       "id": "SANMARTIN",
       "tipo": "foto",
       "x": 4643,
@@ -57490,27 +56445,6 @@
         }
        ]
       },
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
-      "id": "VIRREINATO",
-      "tipo": "tira",
-      "x": 4200,
-      "y": 1820,
-      "ancho": 300,
-      "en": -1,
-      "texto": [
-       "VIRREINATO = TERRITORIO QUE GOBIERNA",
-       "UN VIRREY EN NOMBRE DEL REY"
-      ],
-      "sub": "DLE, S. V. VIRREINATO",
-      "tam": 28,
-      "filete": "#b3261e",
       "atenua": [
        [
         -1,
@@ -57632,24 +56566,6 @@
       ]
      },
      {
-      "id": "ACREEDOR",
-      "tipo": "tira",
-      "x": 8440,
-      "y": 1200,
-      "ancho": 300,
-      "en": -1,
-      "texto": "ACREEDOR = AQUEL A QUIEN SE LE DEBE",
-      "sub": "DLE",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
       "id": "LEGAJO",
       "tipo": "recorte",
       "x": 5580,
@@ -57720,6 +56636,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-monteagudo.png",
       "pie": "MONTEAGUDO",
       "bando": "investigado",
+      "segun": "MINISTRO",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -57855,11 +56772,10 @@
       "en": -1,
       "titulo": "LAS IGLESIAS DE LIMA",
       "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
       "tam": 26,
       "rot": 1,
       "ref": "Q, P. 131, N. 5",
-      "alto": 153,
+      "alto": 118,
       "atenua": [
        [
         -1,
@@ -57929,27 +56845,6 @@
       ]
      },
      {
-      "id": "REALISTAS",
-      "tipo": "ficha",
-      "x": 7660,
-      "y": 2050,
-      "ancho": 380,
-      "en": -1,
-      "titulo": "LOS REALISTAS",
-      "texto": "ESPAÑOLES Y CRIOLLOS FIELES A ESPAÑA",
-      "sub": "PIERDEN HACIENDAS Y CASAS",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 131",
-      "alto": 194,
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
@@ -57977,10 +56872,7 @@
       "y": 1970,
       "ancho": 300,
       "en": -1,
-      "texto": [
-       "EP. 1: EL PREMIO ERA DEL VIRREY",
-       "AHORA: EL PREMIO ES UNA HACIENDA"
-      ],
+      "texto": "PREMIO: DEL VIRREY → UNA HACIENDA",
       "tam": 28,
       "filete": "#b3261e",
       "atenua": [
@@ -57993,13 +56885,14 @@
      {
       "id": "ECHENIQUE",
       "tipo": "foto",
-      "x": 6640,
-      "y": 1560,
+      "x": 8780,
+      "y": 2250,
       "ancho": 190,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
       "pie": "ECHENIQUE",
       "bando": "investigado",
+      "segun": "OFICIAL",
       "rot": 2,
       "origen": 1024,
       "expresiones": [
@@ -58018,6 +56911,10 @@
       "atenua": [
        [
         -1,
+        101.68
+       ],
+       [
+        103.71,
         189.15
        ]
       ]
@@ -58168,6 +57065,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
       "pie": "BOLÍVAR",
       "bando": "investigado",
+      "segun": "SIMÓN BOLÍVAR",
       "rot": 1.5,
       "origen": 2048,
       "sello": {
@@ -58255,26 +57153,6 @@
       ]
      },
      {
-      "id": "CONGRESO26",
-      "tipo": "ficha",
-      "x": 14810,
-      "y": 1520,
-      "ancho": 360,
-      "en": -1,
-      "titulo": "EL CONGRESO · 1826",
-      "texto": "CON EL ESTADO EN EXTREMA PENURIA Y ENDEUDADO",
-      "tam": 28,
-      "rot": 1,
-      "ref": "Q, P. 133",
-      "alto": 159,
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
       "id": "RECIBO",
       "tipo": "recorte",
       "x": 14440,
@@ -58302,7 +57180,6 @@
       "ancho": 300,
       "en": -1,
       "texto": "RECLAMO CONTRA EL ESTADO",
-      "sub": "AL DUEÑO DE UNA CASA, AL COMERCIANTE OBLIGADO A PRESTAR",
       "tam": 28,
       "atenua": [
        [
@@ -58334,8 +57211,8 @@
      {
       "id": "T_BILLETE",
       "tipo": "tira",
-      "x": 14930,
-      "y": 1800,
+      "x": 15070,
+      "y": 1650,
       "ancho": 300,
       "en": -1,
       "texto": "BILLETE = PAPEL QUE PROMETE PAGAR DESPUÉS",
@@ -58372,7 +57249,7 @@
       "id": "BILLETE3",
       "tipo": "recorte",
       "x": 15490,
-      "y": 1520,
+      "y": 1500,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -58392,7 +57269,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1620,
+      "y": 1500,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -58411,7 +57288,7 @@
      {
       "id": "T_SINRESP",
       "tipo": "tira",
-      "x": 15560,
+      "x": 15420,
       "y": 1790,
       "ancho": 300,
       "en": -1,
@@ -58447,7 +57324,7 @@
      {
       "id": "T_CREDITO",
       "tipo": "tira",
-      "x": 16080,
+      "x": 15960,
       "y": 1710,
       "ancho": 300,
       "en": -1,
@@ -58505,11 +57382,11 @@
       "ancho": 340,
       "en": -1,
       "titulo": "LA GENTE COMÚN",
-      "texto": "LA TERMINARÁ PAGANDO, Y MÁS CARA",
+      "texto": "LA PAGARÁ MÁS CARA",
       "sub": "SEGÚN QUIROZ",
       "tam": 28,
       "rot": 1,
-      "alto": 180,
+      "alto": 153,
       "atenua": [
        [
         -1,
@@ -58795,24 +57672,9 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-riva-aguero.png",
       "pie": "RIVA-AGÜERO",
       "bando": "acusado",
+      "segun": "PRIMER PRESIDENTE",
       "rot": 1.5,
       "origen": 2048,
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
-      "id": "T_RIVA",
-      "tipo": "tira",
-      "x": 10920,
-      "y": 1750,
-      "ancho": 300,
-      "en": -1,
-      "texto": "PRIMER PRESIDENTE DEL PERÚ",
-      "tam": 28,
       "atenua": [
        [
         -1,
@@ -58841,7 +57703,7 @@
      {
       "id": "LAFUENTE",
       "tipo": "foto",
-      "x": 11320,
+      "x": 11340,
       "y": 1550,
       "ancho": 210,
       "en": -1,
@@ -58894,8 +57756,8 @@
      {
       "id": "LF_ACUSA",
       "tipo": "imagen",
-      "x": 12160,
-      "y": 1560,
+      "x": 11320,
+      "y": 2020,
       "ancho": 290,
       "en": -1,
       "src": "compartido/imagenes/expediente/expresiones/la-fuente-acusador.png",
@@ -59050,12 +57912,12 @@
       "id": "BOL_ANSIOSO",
       "tipo": "imagen",
       "x": 14340,
-      "y": 2010,
+      "y": 1960,
       "ancho": 290,
       "en": -1,
       "src": "compartido/imagenes/expediente/expresiones/bolivar-ansioso.png",
       "aspecto": 0.8,
-      "pie": "ESPERABA «ANSIOSAMENTE» LOS FONDOS",
+      "pie": "ESPERABA LOS FONDOS",
       "recreacion": true,
       "rot": -1.5,
       "alto": 406,
@@ -59122,7 +57984,7 @@
       "atenua": [
        [
         -1,
-        104.7
+        103.71
        ],
        [
         115.77,
@@ -59152,45 +58014,9 @@
       ]
      },
      {
-      "id": "SUELDOS",
-      "tipo": "tira",
-      "x": 16160,
-      "y": 900,
-      "ancho": 300,
-      "en": -1,
-      "texto": [
-       "SIN SUELDO: ACREEDORES DEL MISMO",
-       "ESTADO QUE REPRESENTABAN"
-      ],
-      "tam": 28,
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
-      "id": "TRATOS5",
-      "tipo": "tira",
-      "x": 16280,
-      "y": 1020,
-      "ancho": 300,
-      "en": -1,
-      "texto": "SE ENRIQUECEN CON COMISIONES Y TRATOS IMPROPIOS",
-      "tam": 28,
-      "ref": "QUIROZ, P. 140",
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
       "id": "DEUDA18",
       "tipo": "ficha",
-      "x": 16680,
+      "x": 16640,
       "y": 750,
       "ancho": 420,
       "en": -1,
@@ -59204,6 +58030,10 @@
       "atenua": [
        [
         -1,
+        136.62
+       ],
+       [
+        148.69,
         189.15
        ]
       ]
@@ -59352,8 +58182,8 @@
      {
       "id": "IMPUESTO",
       "tipo": "ficha",
-      "x": 13260,
-      "y": 2970,
+      "x": 14200,
+      "y": 2440,
       "ancho": 400,
       "en": -1,
       "titulo": "IMPUESTO A LA PLATA",
@@ -59371,7 +58201,7 @@
      {
       "id": "MANO",
       "tipo": "recorte",
-      "x": 13880,
+      "x": 13840,
       "y": 2600,
       "ancho": 230,
       "en": -1,
@@ -59388,25 +58218,9 @@
       ]
      },
      {
-      "id": "T_MANO",
-      "tipo": "tira",
-      "x": 13940,
-      "y": 2790,
-      "ancho": 300,
-      "en": -1,
-      "texto": "EL MINERO SE LA VENDE ANTES A UN COMERCIANTE",
-      "tam": 28,
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
       "id": "BARCO_G",
       "tipo": "recorte",
-      "x": 14520,
+      "x": 14600,
       "y": 2610,
       "ancho": 330,
       "en": -1,
@@ -59425,12 +58239,12 @@
      {
       "id": "T_BARCO",
       "tipo": "tira",
-      "x": 14520,
-      "y": 2930,
+      "x": 14560,
+      "y": 2880,
       "ancho": 300,
       "en": -1,
-      "texto": "EN UN BARCO DE GUERRA EXTRANJERO: SALE SIN PAGAR NADA",
-      "tam": 28,
+      "texto": "SALE SIN PAGAR NADA",
+      "tam": 34,
       "filete": "#b3261e",
       "ref": "Q, P. 545",
       "atenua": [
@@ -59580,6 +58394,7 @@
       "sub": "DICCIONARIO DE AMERICANISMOS",
       "tam": 28,
       "filete": "#b3261e",
+      "sale": 136.2,
       "atenua": [
        [
         -1,
@@ -59624,6 +58439,10 @@
        ],
        [
         122.41,
+        136.62
+       ],
+       [
+        148.69,
         189.15
        ]
       ]
@@ -59641,6 +58460,7 @@
       "recreacion": true,
       "rot": -1.5,
       "alto": 406,
+      "sale": 136.2,
       "atenua": [
        [
         -1,
@@ -59656,13 +58476,13 @@
       "ancho": 400,
       "en": -1,
       "titulo": "FORTUNA: AL MENOS 200 000 PESOS",
-      "texto": "PROTEGE EL CONTRABANDO Y DESVÍA FONDOS PÚBLICOS",
       "sub": "SEGÚN BARRÈRE",
       "tam": 28,
       "filete": "#b3261e",
       "rot": 1,
       "ref": "Q, PP. 142-143, N. 36",
-      "alto": 228,
+      "alto": 175,
+      "sale": 136.2,
       "atenua": [
        [
         -1,
@@ -59679,15 +58499,15 @@
       "en": -1,
       "titulo": "LEY DE ADUANAS: PENA DE MUERTE",
       "texto": "PARA EL CONTRABANDO CON AYUDA DE FUNCIONARIOS",
-      "sub": "SE APLICÓ RARA VEZ",
       "tam": 28,
       "rot": -1,
-      "alto": 328,
+      "alto": 292,
       "sello": {
        "texto": "RARA VEZ",
        "clase": "hueco",
        "en": -1
       },
+      "sale": 136.2,
       "atenua": [
        [
         -1,
@@ -59695,37 +58515,6 @@
        ],
        [
         122.41,
-        136.68
-       ],
-       [
-        148.97,
-        189.15
-       ]
-      ]
-     },
-     {
-      "id": "ADUANEROS",
-      "tipo": "ficha",
-      "x": 18020,
-      "y": 1910,
-      "ancho": 340,
-      "en": -1,
-      "titulo": "LOS ADUANEROS",
-      "texto": "DEBÍAN DETENERLA",
-      "tam": 28,
-      "rot": 1,
-      "alto": 85,
-      "atenua": [
-       [
-        -1,
-        115.77
-       ],
-       [
-        122.41,
-        136.68
-       ],
-       [
-        148.97,
         189.15
        ]
       ]
@@ -59813,13 +58602,14 @@
      {
       "id": "CASTILLA",
       "tipo": "foto",
-      "x": 21763,
+      "x": 21803,
       "y": 1550,
       "ancho": 190,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castilla.png",
       "pie": "CASTILLA",
       "bando": "investigado",
+      "segun": "MINISTRO DE HACIENDA",
       "rot": 1.5,
       "origen": 2048,
       "expresiones": [
@@ -59908,13 +58698,14 @@
      {
       "id": "QUIROS",
       "tipo": "foto",
-      "x": 22013,
+      "x": 22093,
       "y": 1550,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-quiros.png",
       "pie": "QUIRÓS",
       "bando": "investigado",
+      "segun": "FRANCISCO QUIRÓS",
       "rot": 1.5,
       "origen": 2048,
       "exagera": {
@@ -59942,29 +58733,12 @@
       "ancho": 340,
       "en": -1,
       "titulo": "EL ERARIO",
-      "texto": "RECIBE 90 000 PESOS (18 000 LIBRAS)",
-      "sub": "EN CUOTAS, EN EFECTIVO Y EN BILLETES",
+      "texto": "RECIBE 90 000 PESOS",
+      "sub": "18 000 LIBRAS · EN CUOTAS, EN EFECTIVO Y EN BILLETES",
       "tam": 28,
       "rot": -1,
       "ref": "Q, P. 165",
-      "alto": 225,
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
-      "id": "URGENCIA",
-      "tipo": "tira",
-      "x": 22680,
-      "y": 1520,
-      "ancho": 300,
-      "en": -1,
-      "texto": "URGENCIA: SE ACERCA UNA GUERRA CON BOLIVIA",
-      "sub": "1841 · EL CONTRATO SE RESCINDE; LA SOCIEDAD SIGUE EN EL NEGOCIO",
-      "tam": 28,
+      "alto": 199,
       "atenua": [
        [
         -1,
@@ -60010,69 +58784,10 @@
       ]
      },
      {
-      "id": "G50",
-      "tipo": "ficha",
-      "x": 23433,
-      "y": 1510,
-      "ancho": 380,
-      "en": -1,
-      "titulo": "GANANCIA NETA: ≥ 50 %",
-      "texto": "LO QUE DEJA EL GUANO EN INGLATERRA",
-      "sub": "SEGÚN PICKETT, 1841 · TESTIGO",
-      "tam": 28,
-      "filete": "#b3261e",
-      "rot": 1,
-      "alto": 211,
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
-      "id": "SOBRE",
-      "tipo": "recorte",
-      "x": 22273,
-      "y": 1710,
-      "ancho": 170,
-      "en": -1,
-      "src": "compartido/imagenes/expediente/recortes/sobre-apreton.png",
-      "desde": [
-       0,
-       -200
-      ],
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
-      "id": "T_SOBORNOS",
-      "tipo": "tira",
-      "x": 22493,
-      "y": 1380,
-      "ancho": 300,
-      "en": -1,
-      "texto": "SOBORNOS A LAS MÁS ALTAS AUTORIDADES",
-      "sub": "«FUENTES INDEPENDIENTES»",
-      "tam": 28,
-      "filete": "#b3261e",
-      "ref": "Q, P. 165",
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
       "id": "VIDAL",
       "tipo": "foto",
       "x": 23080,
-      "y": 1850,
+      "y": 1900,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-vidal.png",
@@ -60104,7 +58819,7 @@
      {
       "id": "FONSECA",
       "tipo": "foto",
-      "x": 23810,
+      "x": 23690,
       "y": 1560,
       "ancho": 180,
       "en": -1,
@@ -60151,29 +58866,9 @@
       ]
      },
      {
-      "id": "VIDAL_FIRME",
-      "tipo": "imagen",
-      "x": 23380,
-      "y": 1880,
-      "ancho": 280,
-      "en": -1,
-      "src": "compartido/imagenes/expediente/expresiones/vidal-firme.png",
-      "aspecto": 0.82,
-      "pie": "SEGÚN SU MEMORIA DE 1855",
-      "recreacion": true,
-      "rot": -1.5,
-      "alto": 383,
-      "atenua": [
-       [
-        -1,
-        189.15
-       ]
-      ]
-     },
-     {
       "id": "V_CONSIG",
       "tipo": "ventana",
-      "x": 24300,
+      "x": 24180,
       "y": 1640,
       "ancho": 620,
       "en": -1,
@@ -60212,15 +58907,12 @@
      {
       "id": "SOBORNAR",
       "tipo": "tira",
-      "x": 22900,
+      "x": 22920,
       "y": 2200,
       "ancho": 300,
       "en": -1,
-      "texto": [
-       "CONSIGNACIONES A CASAS DISPUESTAS",
-       "A SOBORNAR A FUNCIONARIOS"
-      ],
-      "sub": "DE SUCESIVOS GOBIERNOS · SEGÚN QUIROZ",
+      "texto": "CASAS DISPUESTAS A SOBORNAR FUNCIONARIOS",
+      "sub": "SEGÚN QUIROZ",
       "tam": 28,
       "filete": "#b3261e",
       "atenua": [
@@ -60254,8 +58946,8 @@
      {
       "id": "SOMB1",
       "tipo": "tira",
-      "x": 23500,
-      "y": 2180,
+      "x": 24262,
+      "y": 1905,
       "ancho": 300,
       "en": -1,
       "texto": "VENDE Y LLEVA LAS CUENTAS",
@@ -60270,8 +58962,8 @@
      {
       "id": "SOMB2",
       "tipo": "tira",
-      "x": 23700,
-      "y": 1820,
+      "x": 24182,
+      "y": 1990,
       "ancho": 300,
       "en": -1,
       "texto": "Y ADEMÁS PRESTA",
@@ -60287,11 +58979,11 @@
      {
       "id": "INCENT",
       "tipo": "tira",
-      "x": 24460,
-      "y": 1980,
+      "x": 24370,
+      "y": 2095,
       "ancho": 300,
       "en": -1,
-      "texto": "POCOS INCENTIVOS PARA SER HONESTOS CON LAS CUENTAS",
+      "texto": "POCOS INCENTIVOS PARA SER HONESTOS",
       "sub": "SEGÚN QUIROZ",
       "tam": 28,
       "atenua": [
@@ -60304,7 +58996,7 @@
      {
       "id": "INV1846",
       "tipo": "tira",
-      "x": 24960,
+      "x": 24940,
       "y": 1820,
       "ancho": 300,
       "en": -1,
@@ -60394,7 +59086,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-osma.png",
       "pie": "OSMA",
       "bando": "investigado",
-      "segun": "COMISIONADO",
+      "segun": "OSMA · COMISIONADO",
       "rot": -1.5,
       "origen": 2048,
       "utileria": {
@@ -60422,7 +59114,7 @@
       "selloAncho": 0.931,
       "atenua": [
        [
-        63.77,
+        101.68,
         189.15
        ]
       ]
@@ -60437,7 +59129,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-barreda.png",
       "pie": "BARREDA",
       "bando": "investigado",
-      "segun": "COMISIONADO",
+      "segun": "BARREDA · COMISIONADO",
       "rot": 1.5,
       "recorte": {
        "cx": 0.5,
@@ -60452,7 +59144,7 @@
       },
       "atenua": [
        [
-        39.72,
+        43.35,
         55.77
        ],
        [
@@ -60468,17 +59160,14 @@
       "y": 1090,
       "ancho": 300,
       "en": 5.4,
-      "texto": "CASTILLA, YA PRESIDENTE, LES ENCARGA EL ARREGLO",
+      "texto": "CASTILLA, PRESIDENTE: ENCARGA EL ARREGLO",
       "sub": "1848",
       "tam": 28,
       "ref": "Q, P. 179",
+      "sale": 40.02,
       "atenua": [
        [
-        55.77,
-        148.97
-       ],
-       [
-        156.85,
+        39.72,
         189.15
        ]
       ]
@@ -60486,8 +59175,8 @@
      {
       "id": "V_CANJE",
       "tipo": "ventana",
-      "x": 27220,
-      "y": 780,
+      "x": 27300,
+      "y": 1050,
       "ancho": 620,
       "en": 14.19,
       "pie": "EL CANJE · LONDRES, 1849",
@@ -60698,11 +59387,11 @@
         55.77
        ],
        [
-        63.77,
-        148.97
+        101.68,
+        156.85
        ],
        [
-        156.85,
+        162.49,
         189.15
        ]
       ]
@@ -60715,10 +59404,10 @@
       "ancho": 360,
       "en": 44.1,
       "titulo": "CASA GIBBS · LONDRES",
-      "texto": "LE PIDEN UNA COMISIÓN PARA ELLOS",
+      "texto": "LE PIDEN 0,5 % PARA ELLOS",
       "tam": 28,
       "rot": -1,
-      "alto": 144,
+      "alto": 118,
       "atenua": [
        [
         63.77,
@@ -60771,8 +59460,8 @@
      {
       "id": "DUPLICAN",
       "tipo": "tira",
-      "x": 27327,
-      "y": 1150,
+      "x": 27207,
+      "y": 750,
       "ancho": 300,
       "en": 64.52,
       "texto": [
@@ -60792,8 +59481,8 @@
      {
       "id": "V_CUENTA",
       "tipo": "ventana",
-      "x": 11000,
-      "y": 2040,
+      "x": 8040,
+      "y": 2700,
       "ancho": 620,
       "en": 77.67,
       "pie": "LA CUENTA · CUÁNTO COSTÓ LA CORRUPCIÓN",
@@ -60996,7 +59685,7 @@
       },
       "atenua": [
        [
-        104.7,
+        103.71,
         189.15
        ]
       ]
@@ -61004,7 +59693,7 @@
      {
       "id": "ACTA_KINDER",
       "tipo": "ficha",
-      "x": 17152,
+      "x": 17112,
       "y": 1030,
       "ancho": 420,
       "en": 106.9,
@@ -61026,10 +59715,10 @@
       "atenua": [
        [
         122.41,
-        136.68
+        136.62
        ],
        [
-        148.97,
+        148.69,
         189.15
        ]
       ]
@@ -61044,7 +59733,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-fuente.png",
       "pie": "LA FUENTE",
       "bando": "doble",
-      "segun": "VICEPRESIDENTE · 1831",
+      "segun": "LA FUENTE · VICEPRESIDENTE",
       "rot": -1.5,
       "sello": {
        "texto": "DESTITUIDO · 1831",
@@ -61054,7 +59743,7 @@
       "origen": 2048,
       "atenua": [
        [
-        136.68,
+        136.62,
         189.15
        ]
       ]
@@ -61062,7 +59751,7 @@
      {
       "id": "PECULADO",
       "tipo": "tira",
-      "x": 19260,
+      "x": 19220,
       "y": 1800,
       "ancho": 300,
       "en": 123.16,
@@ -61070,12 +59759,12 @@
        "PECULADO = ROBAR LOS FONDOS PÚBLICOS",
        "QUE UNO TIENE A SU CARGO"
       ],
-      "sub": "DLE · ACUSADO DE CONSPIRACIÓN Y DE PECULADO",
+      "sub": "DLE",
       "tam": 28,
       "filete": "#b3261e",
       "atenua": [
        [
-        136.68,
+        136.62,
         189.15
        ]
       ]
@@ -61090,7 +59779,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-fuente.png",
       "pie": "LA FUENTE",
       "bando": "doble",
-      "segun": "1843",
+      "segun": "LA FUENTE · 1843",
       "rot": 1.5,
       "sello": {
        "texto": "MINISTRO DE HACIENDA",
@@ -61100,7 +59789,7 @@
       "origen": 2048,
       "atenua": [
        [
-        136.68,
+        136.62,
         189.15
        ]
       ]
@@ -61108,19 +59797,19 @@
      {
       "id": "SOSPECHA",
       "tipo": "tira",
-      "x": 24400,
-      "y": 2140,
+      "x": 25380,
+      "y": 1965,
       "ancho": 300,
       "en": 129.04,
       "texto": [
-       "1843 · EN EL GOBIERNO DE VIDAL",
-       "SE SOSPECHABA QUE HABÍA HUIDO CON 23 000 DÓLARES"
+       "1843 · GOBIERNO DE VIDAL",
+       "SOSPECHA: HUYÓ CON 23 000 DÓLARES"
       ],
       "tam": 26,
       "ref": "Q, P. 158",
       "atenua": [
        [
-        148.97,
+        148.69,
         189.15
        ]
       ]
@@ -61135,6 +59824,7 @@
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-mar.png",
       "pie": "LA MAR",
       "bando": "denuncio",
+      "segun": "JOSÉ DE LA MAR",
       "rot": -1.5,
       "palabra": "CUIDÓ",
       "sello": {
@@ -61145,7 +59835,7 @@
       "origen": 2048,
       "atenua": [
        [
-        148.97,
+        148.69,
         189.15
        ]
       ]
@@ -61173,7 +59863,7 @@
       "id": "CORRECTA",
       "tipo": "tira",
       "x": 17760,
-      "y": 2200,
+      "y": 2080,
       "ancho": 300,
       "en": 142.98,
       "texto": "UNA ACCIÓN CORRECTA QUE OTROS LÍDERES IGNORARON",
@@ -61307,17 +59997,6 @@
       "rot": -2
      },
      {
-      "id": "CASINADA",
-      "tipo": "tira",
-      "x": 27080,
-      "y": 1960,
-      "ancho": 300,
-      "en": 164.12,
-      "texto": "RECLAMOS QUE CASI NO VALÍAN NADA",
-      "tam": 28,
-      "filete": "#b3261e"
-     },
-     {
       "id": "LEY50",
       "tipo": "ficha",
       "x": 29177,
@@ -61441,7 +60120,7 @@
       ],
       "a": [
        5785,
-       1529
+       1535
       ],
       "tipo": "cargo",
       "texto": "SU MINISTRO",
@@ -61453,11 +60132,11 @@
      {
       "de": [
        7494,
-       1512
+       1513
       ],
       "a": [
        6055,
-       1527
+       1533
       ],
       "tipo": "denuncia",
       "texto": "LO DENUNCIAN",
@@ -61469,11 +60148,11 @@
      {
       "de": [
        6047,
-       1551
+       1557
       ],
       "a": [
        7486,
-       1801
+       1802
       ],
       "tipo": "despojo",
       "texto": "SEGÚN EL FOLLETO",
@@ -61485,28 +60164,28 @@
      },
      {
       "de": [
-       9154,
-       1836
+       9190,
+       1970
       ],
       "a": [
-       6769,
-       1554
+       8909,
+       2152
       ],
       "tipo": "flujo",
       "texto": "UNO DE LOS PREMIADOS",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
-      "curva": 0.1
+      "curva": -0.5
      },
      {
       "de": [
        12346,
-       1534
+       1535
       ],
       "a": [
        11981,
-       1529
+       1535
       ],
       "tipo": "denuncia",
       "texto": "«INVASORES»",
@@ -61522,14 +60201,15 @@
       ],
       "a": [
        11981,
-       1527
+       1534
       ],
       "tipo": "dinero",
       "texto": "+1 MILLÓN DE PESOS",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.38
+      "curva": 0.38,
+      "sale": -1
      },
      {
       "de": [
@@ -61541,13 +60221,11 @@
        1960
       ],
       "tipo": "deuda",
-      "texto": "SE PAGARÁ MÁS CARO",
+      "texto": "",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.08,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": 0.08
      },
      {
       "de": [
@@ -61559,7 +60237,7 @@
        1032
       ],
       "tipo": "contrato",
-      "texto": "EL CONTRATISTA DEL PRÉSTAMO",
+      "texto": "",
       "en": -1,
       "lado": -1,
       "foco": [],
@@ -61577,18 +60255,18 @@
       "tipo": "negocio",
       "texto": "NEGOCIOS PRIVADOS",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
       "curva": 0.24
      },
      {
       "de": [
        10106,
-       1576
+       1578
       ],
       "a": [
        10405,
-       1681
+       1686
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -61601,12 +60279,12 @@
      },
      {
       "de": [
-       11187,
+       11207,
        1562
       ],
       "a": [
        10675,
-       1694
+       1700
       ],
       "tipo": "cargo",
       "texto": "LO DEPONE, 1823",
@@ -61617,21 +60295,19 @@
      },
      {
       "de": [
-       11187,
+       11207,
        1562
       ],
       "a": [
        10675,
-       1694
+       1700
       ],
       "tipo": "denuncia",
       "texto": "«ESPANTOSA DILAPIDACIÓN»",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.2,
-      "pos": 0.6,
-      "aleja": 60
+      "curva": -0.2
      },
      {
       "de": [
@@ -61652,21 +60328,20 @@
      },
      {
       "de": [
-       16122,
-       834
+       16183,
+       646
       ],
       "a": [
-       16123,
-       836
+       16181,
+       648
       ],
       "tipo": "deuda",
-      "texto": "SUELDOS IMPAGOS",
+      "texto": "",
       "en": -1,
-      "lado": -1,
+      "lado": 1,
       "foco": [],
-      "curva": 0.26,
-      "pos": 0.32,
-      "aleja": 150
+      "curva": 0.1,
+      "sale": -1
      },
      {
       "de": [
@@ -61674,7 +60349,7 @@
        2600
       ],
       "a": [
-       13741,
+       13701,
        2600
       ],
       "tipo": "flujo",
@@ -61686,12 +60361,12 @@
      },
      {
       "de": [
-       14011,
+       13971,
        2602
       ],
       "a": [
-       14331,
-       2607
+       14411,
+       2608
       ],
       "tipo": "flujo",
       "texto": "PASO 3",
@@ -61702,20 +60377,21 @@
      },
      {
       "de": [
-       13260,
-       2701
+       13361,
+       2583
       ],
       "a": [
-       13260,
-       2874
+       13976,
+       2478
       ],
       "tipo": "dinero",
       "texto": "EL IMPUESTO NO LLEGA",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
       "estado": "no_paso",
-      "curva": 0.3
+      "curva": 0.3,
+      "aleja": 30
      },
      {
       "de": [
@@ -61749,23 +60425,8 @@
       "en": -1,
       "lado": 1,
       "foco": [],
-      "curva": 0.12
-     },
-     {
-      "de": [
-       20980,
-       1534
-      ],
-      "a": [
-       21634,
-       1530
-      ],
-      "tipo": "cargo",
-      "texto": "MINISTRO DE HACIENDA",
-      "en": -1,
-      "lado": -1,
-      "foco": [],
-      "curva": -0.3
+      "curva": 0.12,
+      "sale": -1
      },
      {
       "de": [
@@ -61803,12 +60464,12 @@
      },
      {
       "de": [
-       23670,
-       1601
+       23550,
+       1624
       ],
       "a": [
        23215,
-       1782
+       1810
       ],
       "tipo": "dinero",
       "texto": "SOBORNO OFRECIDO",
@@ -61816,7 +60477,7 @@
       "lado": -1,
       "foco": [],
       "estado": "no_paso",
-      "curva": -0.08
+      "curva": 0.25
      },
      {
       "de": [
@@ -61828,7 +60489,7 @@
        742
       ],
       "tipo": "dinero",
-      "texto": "PIDEN 0,5 % PARA ELLOS",
+      "texto": "",
       "en": 46.88,
       "lado": 1,
       "foco": [
@@ -61838,8 +60499,7 @@
        ]
       ],
       "estado": "no_paso",
-      "curva": 0.2,
-      "aleja": 150
+      "curva": 0.2
      },
      {
       "de": [
@@ -61868,7 +60528,7 @@
        746
       ],
       "a": [
-       26884,
+       26905,
        771
       ],
       "tipo": "dinero",
@@ -61886,11 +60546,11 @@
      {
       "de": [
        16283,
-       798
+       800
       ],
       "a": [
-       16918,
-       967
+       16878,
+       965
       ],
       "tipo": "denuncia",
       "texto": "NO DEVUELVE LOS BONOS",
@@ -62901,8 +61561,8 @@
       "claves": [
        {
         "en": 130.79999999999998,
-        "x": 25600.0,
-        "y": 2022.8,
+        "x": 25920.0,
+        "y": 2262.8,
         "pose": "sorprendido",
         "alto": 200,
         "opacidad": 0
@@ -62910,15 +61570,15 @@
        {
         "en": 130.85,
         "dura": 0.2,
-        "x": 25600.0,
-        "y": 2022.8,
+        "x": 25920.0,
+        "y": 2262.8,
         "pose": "sorprendido",
         "opacidad": 1
        },
        {
         "en": 131.5,
-        "x": 25640.0,
-        "y": 2022.8,
+        "x": 25960.0,
+        "y": 2262.8,
         "pose": "tieso-mandibula",
         "alto": 100
        }
@@ -63375,22 +62035,22 @@
       "claves": [
        {
         "en": 131.39999999999998,
-        "x": 25270.0,
-        "y": 1822.8,
+        "x": 25590.0,
+        "y": 2062.8,
         "pose": "vuela",
         "alto": 110
        },
        {
         "en": 131.45,
         "dura": 0.5,
-        "x": 25450.0,
-        "y": 2022.8,
+        "x": 25770.0,
+        "y": 2262.8,
         "pose": "vuela"
        },
        {
         "en": 132.0,
-        "x": 25450.0,
-        "y": 2022.8,
+        "x": 25770.0,
+        "y": 2262.8,
         "pose": "empuja-pico",
         "alto": 100
        }
@@ -64522,7 +63182,7 @@
       "volumen": 0.25
      },
      {
-      "en": 137.48,
+      "en": 137.43,
       "nombre": "tic",
       "volumen": 0.35
      },
@@ -64532,7 +63192,7 @@
       "volumen": 0.25
      },
      {
-      "en": 139.58,
+      "en": 139.56,
       "nombre": "tic",
       "volumen": 0.35
      },
@@ -64542,17 +63202,17 @@
       "volumen": 0.4
      },
      {
+      "en": 149.58,
+      "nombre": "tic",
+      "volumen": 0.35
+     },
+     {
       "en": 149.67,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 149.79,
-      "nombre": "tic",
-      "volumen": 0.35
-     },
-     {
-      "en": 151.97,
+      "en": 151.91,
       "nombre": "tic",
       "volumen": 0.35
      },
@@ -64591,7 +63251,7 @@
        "en": 75.18,
        "entra": "izq",
        "z": 0.1,
-       "sale": 101.68,
+       "sale": 93.18,
        "sombra": true
       },
       {
@@ -64605,7 +63265,7 @@
        "color": "papel",
        "fuente": "maquina",
        "respaldo": true,
-       "sale": 101.68,
+       "sale": 93.18,
        "alinea": "izquierda"
       },
       {

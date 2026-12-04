@@ -78,3 +78,80 @@ La regla del canal (§5) admite **dos rótulos a la vez**. El episodio la pasa d
    - la cita «el mayor millonario de la república»;
    - la frase del «habría» de Gibbs;
    - la fuente de la Ley de Aduanas.
+
+## Correcciones aplicadas (4 de diciembre, segunda pasada)
+
+Solo se tocó `animatic_escenas.py` (cada cambio lleva un comentario «4-dic»); `escenas.json` sale de reconstruir.
+No cambió ningún dato, cita ni línea del guion: los cargos que ahora van en la banda de la foto ya estaban en flechas,
+actas o fichas del mismo episodio. La duración no cambió (≈ 1049.9 s), así que los inicios de escena siguen iguales.
+Cuadros en el scratchpad de la sesión (`fix/v1`, `fix/v2`, `fix/v3`, `fix/k2`), a media resolución.
+
+| # | Hallazgo (tramo y tiempo) | Qué cambió | Cómo se comprobó (cuadro) |
+|---|---|---|---|
+| 1 | s01 · 1:16 · el sello DEPUESTO tapa el nombre de Pezuela | banda `segun` «VIRREY PEZUELA» desde s01 (la voz dice «el virrey Pezuela») | f2280 |
+| 2 | s01 · 1:16 · LO DEPONE, 1821 caía sobre otro rótulo | la flecha va del lado libre (`lado=1`) | f2280 |
+| 3 | s01 · 0:53–1:40 · VIRREINATO no salía nunca | `quita` al pasar a Pezuela | f3000 (ya no está) |
+| 4 | s01 · 0:53 · V_BAHIA con dos rótulos que copiaban la voz | uno solo: fecha, «DESEMBARCA» y la fuente | f1800 |
+| 5 | s01 · 1:41 · ÉLITE y ERARIO, con la flecha cortada | plano a los dos en «unos voluntarios, otros a la fuerza» | f3031 |
+| 6 | s01 · ACREEDOR quedaba hasta el final | `quita` antes de la línea de crédito | build |
+| 7 | s02 · PREG (la pregunta del inicio) seguía en el tablero | `quita` al empezar s02 | f4950 |
+| 8 | s02 · 2:58 · Monteagudo sin cargo; EXPROPIA lejos | banda «MINISTRO» y plano a la foto con EXPROPIA; el acta pierde «LO QUE SIGUIÓ» (repetía el sello) | f5362 |
+| 9 | s02 · 3:37 · línea de 95 caracteres en V_VALLE, pegada al borde | «REALISTAS = FIELES A ESPAÑA · Q, P. 131», a 955 px | f6523 (v3) |
+| 10 | s02 · REALISTAS e IGLESIAS seguían en s03–s04 | `quita` de REALISTAS; IGLESIAS acorta su referencia | build, f7500 |
+| 11 | s02 · 4:10 · Echenique lejos de OFICIALES PREMIADOS | junto a la ficha (`libre`), banda «OFICIAL», plano con la flecha entera; su sitio viejo queda reservado para que Cochrane no se corra | f7492, f7500, f8027 |
+| 12 | s02 · 4:22 · V_COCHRANE con dos rótulos chicos | uno solo a 32 px | f7877 |
+| 13 | s02 · PREMIO en dos líneas que copiaban la voz | «PREMIO: DEL VIRREY → UNA HACIENDA» | lugares |
+| 14 | s03 · 5:06 · CONGRESO26 junto a Bolívar copiaba la voz y no salía | «ESTADO EN EXTREMA PENURIA»; `quita` y fuera su flecha «+1 MILLÓN» | f9208 |
+| 15 | s03 · 5:20 · el sello RECOMPENSADO tapa «BOLÍVAR» | banda «SIMÓN BOLÍVAR» | f9600 (k2), f12640 |
+| 16 | s03 · V_CALLAO y el cáliz con rótulos largos | «BOLÍVAR CONFISCA BIENES · Q, P. 133»; «PLATA DE IGLESIAS → EJÉRCITO · Q, P. 134» | f9600 |
+| 17 | s03 · 5:50 · T_RECLAMO, GENTE y la flecha de la pila copiaban la voz | sin sub; «LA PAGARÁ MÁS CARA»; flecha sin rótulo | f10500 |
+| 18 | s04 · 6:30 · la definición de bono, cortada por el borde izquierdo | «BONO = PAPEL DE DEUDA», dentro del cuadro | f11700 |
+| 19 | s04 · 6:45 · V_BONO: etiqueta del caballero, «EL PERÚ DEBE: 100», usura en dos líneas | fuera la etiqueta y «EL PERÚ DEBE»; interés «6 % AL AÑO SOBRE LOS 100 · Q, P. 138, N. 25»; usura con `ref="DLE"` | f12150 |
+| 20 | s04 · V_BONO cerraba dentro del párrafo de Paroissien | cierra con su respiro (antes de «negocios privados») | f12600 |
+| 21 | s04 · 7:00 · Kinder cambiaba de cara fuera de cuadro (aviso nuevo al cerrar antes V_BONO) | plano a Kinder y «CERRANDO UN TRATO»; NEGOCIOS PRIVADOS del otro lado | f12640, f12670 |
+| 22 | s04 · flecha PAROISSIEN→KINDER «contrato» con rótulo que no se veía | sin rótulo (Kinder ya lleva BANQUERO) | f11400 |
+| 23 | s04 · 7:20 · T_RIVA suelta repetía el cargo | fuera; banda «PRIMER PRESIDENTE» | f13200, f13560 |
+| 24 | s04 · 7:32 · la recreación de La Fuente acusando, entre Bolívar y Tudor | debajo de LA FUENTE (`libre`); V_CUENTA, que perdía su hueco, va a la franja de mar | f13560, f19200, f28350 |
+| 25 | s05 · 8:07 · el gato tapaba «LA OTRA MITAD» | sobre la mesa, entre GASTOS e INTERESES; la tercera etiqueta, «INTERESES» | f14560, f14621 (v3) |
+| 26 | s05 · BOL_ANSIOSO y el «30» de V_PATIO repetían la voz | pie «ESPERABA LOS FONDOS»; fuera el «30» | f15600 |
+| 27 | s05 · 8:40 · SUELDOS IMPAGOS cortado por la derecha | «SIN SUELDO: ACREEDORES DE SU PROPIO ESTADO», una línea dentro del cuadro; flecha sin rótulo | f15600 |
+| 28 | s05 · 8:49 · SUELDOS y TRATOS5 seguían con la deuda | `quita` (y la flecha) antes de DEUDA18; plano a la deuda | f15888 |
+| 29 | s06 · 9:55 · IMPUESTO lejos de la mano que no paga | junto a la mano y la flecha EL IMPUESTO NO LLEGA (`libre`); fuera T_MANO; T_BARCO «SALE SIN PAGAR NADA · Q, P. 545» | f17850 |
+| 30 | s06 · V_AREQUIPA con dos rótulos, FORTUNA/LEY_ADUANA/ADUANEROS repetían la voz | fuera los dos rótulos, el texto de FORTUNA, la sub de LEY_ADUANA y ADUANEROS | lugares, f19200 |
+| 31 | s07 · 11:15 · el frasco de V_ISLAS y su etiqueta, contra el borde izquierdo | más adentro del cuadro (x 330 → 640) | f20250 |
+| 32 | s07 · 11:22 · Castilla sin cargo a la vista | banda «MINISTRO DE HACIENDA» (la flecha de cargo sobraba) | f20475, f22200 |
+| 33 | s07 · 12:20 · ERARIO40, URGENCIA, G50, T_SOBORNOS largos o cortados | textos cortos con su página; G50 sin corte de línea; SOBORNO OFRECIDO del otro lado; URGENCIA, T_SOBORNOS y SOBRE salen al llegar Vidal; Quirós con banda «FRANCISCO QUIRÓS» | f22200 |
+| 34 | s08 · 13:10 · V_CONSIG con rótulos que copiaban la voz | fuera ENCARGA LA VENTA; ADELANTO en una línea; HASTA EL DOBLE dentro de su barra | f23700 |
+| 35 | s08 · 13:20–13:35 · SOMB1, SOMB2, INCENT lejos de la consignación | junto a V_CONSIG (`libre`); SOBORNAR e INCENT más cortos; G50 y VIDAL_FIRME salen al llegar Gibbs | f24000, f24450 |
+| 36 | s08 · 13:43 · Clay cortado mientras la voz lo presenta | plano a Clay | f24715 |
+| 37 | s08 · 13:55 · V_CLAY con dos líneas | «25 = SUS PROPIOS PAPELES DE DEUDA»; el cuervo (tapaba la «E» del resultado), a x 210 | f25068 |
+| 38 | s09 · 14:30 · ENCARGO seguía; V_CANJE pegado arriba | «CASTILLA, PRESIDENTE: ENCARGA EL ARREGLO» con `quita`; V_CANJE a la fila de abajo, para que las flechas a Murrieta no pasen detrás | f26100, f27750 |
+| 39 | s09 · 15:10 · «PIDEN 0,5» cortado arriba | «LE PIDEN 0,5 % PARA ELLOS» en la ficha; la flecha sin rótulo | f27300 |
+| 40 | s09 · bandas de foto tapadas por sellos (La Fuente, Osma, Barreda, La Mar) | `segun` con el nombre y el cargo ya dado | f27750, f29580, f29800, f30150 |
+| 41 | s09 · 16:26 · PECULADO pasaba sin mirarlo | sub «DLE»; plano a La Fuente y la definición | f29580, f29587 |
+| 42 | s09 · 16:33 · SOSPECHA lejos de La Fuente 1843 | debajo de su foto, con el año (`libre`) | f29800 |
+| 43 | s09 · 16:45 · La Fuente prefecto (1828) entre La Mar y la hacienda | `quita` de LF_MANOSO, PREFECTO, FORTUNA, LEY_ADUANA y la flecha INFORME DE 1831 al llegar La Mar; fuera CASINADA | f30150, f30250 |
+
+Comprobaciones finales: `animatic_construir.py` sale con 0 («ninguna entra antes de ser nombrada», sin SIN LUGAR ni
+SOLAPE nuevos, sin avisos de cara nuevos); `linea_comprobar.py`, `typecheck`, `reglas` y `validar.ts` sin errores.
+
+### No aplicado y por qué
+
+- **Sellos que tapan el nombre (en general):** el sello va al 82 % de la foto, fijo en el componente. Aquí se puso el
+  nombre en la banda `segun`; la regla «un sello nunca tapa el nombre» sigue siendo de la sesión del motor. La medalla
+  de Barreda (exagera) tampoco se mueve desde los datos.
+- **HASTA 1 % junto al barco (s08, 13:10):** lo sube el acomodo de textos del motor; desde la escena no se fija.
+- **Cursor del riel (años redondeados) y 1828 contra 1831 de La Fuente prefecto:** motor y `linea.json`.
+- **Piezas junto a la idea equivocada que piden otro tablero:** la tesis de los carriles, ADENTRO compitiendo, el plano
+  de apertura de s02, CONGRESO26 junto a Bolívar (≈ 3000 px), OFI_BOL en el carril equivocado (sigue el aviso de doble
+  presentación de Bolívar en s05, s06 y s09) y NEGOCIOS PRIVADOS / P_TRATO (≈ 4000 px; solo se cambió el lado del rótulo).
+- **Los pasos 1·2·3 de V_VALLE:** se leen bien en los cuadros; moverlos pide rehacer la ventana.
+- **LEY50 (s09):** alargar el plano hasta `fley + 2.5` choca con el siguiente; queda para cuando se mire el cierre.
+- **Las dos flechas La Fuente → Riva:** una lleva una cita; no se toca.
+- **[VERIFICAR] abiertos:** «INVASORES», el cargo de Bolívar, «EL PRINCIPAL», el «habría» de SOLOSI y EL CAMINO 1850 contra
+  1849 dependen de la fuente.
+- **s00 (bloque del contrato), la cámara de Cochrane, el tamaño del texto de cargo y la jerarquía de la ficha:** fuera
+  del encargo o del componente.
+- **Decisiones de Gerson:** cierres con pared de papelitos, densidad general, BOLSA CERRADA, la pregunta de s05 y el
+  `encima` de s08.
+- **Avisos de referencia chica (§24.8):** son de piezas viejas en planos abiertos; quedan como estaban (hay menos que antes).

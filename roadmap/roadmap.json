@@ -2982,21 +2982,22 @@
       "id": "e2l-saqueo-mapa-saltos-carteles",
       "fase": "e2",
       "titulo": "Ep. 2 Saqueo patriota: mapa de apertura (Londres, octubre de 1822), saltos de cuadro en los cortes, gancho y auditoría de carteles",
-      "entregable": "Mapa en s00; saltos de s02, s05 y s07 resueltos en datos; salto_cortes_2026-12-04.md; gancho_youtube_2026-12-04.md; auditoría de carteles (en curso)",
-      "estado": "en_curso",
+      "entregable": "Mapa en s00; saltos de s02, s05 y s07 resueltos en datos; salto_cortes_2026-12-04.md; gancho_youtube_2026-12-04.md; auditoria_carteles_2026-12-04.md (tres tramos) y 43 correcciones de pantalla más 13 cifras metidas en su barra",
+      "estado": "hecho",
       "depende_de": [
         "e2j-saqueo-vista-higgsfield"
       ],
       "prevista": null,
       "real": {
         "inicio": "2026-12-04",
-        "fin": null
+        "fin": "2026-12-04"
       },
       "bloqueo": null,
       "evidencia": [
         "historia/videos/002-saqueo-patriota/salto_cortes_2026-12-04.md",
         "historia/videos/002-saqueo-patriota/gancho_youtube_2026-12-04.md",
-        "historia/videos/002-saqueo-patriota/animatic_escenas.py"
+        "historia/videos/002-saqueo-patriota/animatic_escenas.py",
+        "historia/videos/002-saqueo-patriota/auditoria_carteles_2026-12-04.md"
       ],
       "tiempo": {
         "humano_min": null,
@@ -3004,7 +3005,7 @@
         "render_s": null,
         "maquina": "contenedor"
       },
-      "nota": "Saltos medidos con cuadros sueltos y correlación de fase: en el corte, 0 px de desplazamiento tras quitar la anticipación a las tomas que abren escena (antes, unos 225 px). Lo que toca al motor (anticipación con en < 0,4 s, barrida del acta, corte de la palabra clave) queda propuesto a la sesión del motor."
+      "nota": "Saltos medidos con cuadros sueltos y correlación de fase: en el corte, 0 px de desplazamiento tras quitar la anticipación a las tomas que abren escena (antes, unos 225 px). Lo que toca al motor (anticipación con en < 0,4 s, barrida del acta, corte de la palabra clave) queda propuesto a la sesión del motor. Auditoría: 421 cuadros a 1080p cada 2,5 s; 15–17 rótulos nuevos por minuto y hasta 13 legibles a la vez. Quedan para Gerson el gancho, el cierre (pared de papelitos), la densidad y los [VERIFICAR] de la auditoría."
     },
     {
       "id": "e2i-saqueo-revision-guion-v5",
