@@ -5,18 +5,18 @@
 **Estado:** versión 6 del 4 de diciembre de 2026, tras el árbitro: [`arbitraje_guion_2026-12-04.md`](arbitraje_guion_2026-12-04.md). Base: [`guion-v5.md`](guion-v5.md), que no se toca (historial). Aplica las seis auditorías de la v5 (Escribano, Mairena, Dirección, Multimedia, YouTube y cotejo con Quiroz) y la decisión de Gerson de dar los soles de hoy por sueldos. Se conservan las líneas que Gerson aprobó en la v3 («toque de Midas», «eran papeles viejos», «no repartió… la concentró», la bisagra). Qué cambió, con su porqué, está en el arbitraje y en la nota «Voz v5 → v6» de cada escena.
 **Pregunta central:** ¿Cómo se infló la deuda justo cuando, gracias al guano, por fin había con qué pagarla? Suena hacia el segundo 14–15, después del caso (el hecho va primero, sin la fecha; YouTube H1, G14). Se responde en dos tiempos, como en la v3: la causa en la ESC 1 («Por eso el guano les puso precio a esos reclamos viejos») y el cómo y el cuánto en la ESC 5 («Así se infló la deuda: …»).
 **Palabra del episodio:** *los consolidados* (Q, p. 174). Quieta, a pantalla completa, en la ESC 5.
-**Duración estimada:** voz de la v6 medida con `medir.py` (2,72 palabras por segundo de habla más las pausas marcadas, descontando una pausa doble): **1742 palabras, ≈ 12 min 23 s de voz** (12 min 32 s a 138,9 palabras por minuto), por debajo de los ≈ 12 min 40 s que aprobó Gerson; con los respiros de montaje, ≈ 13 min 22 s de episodio. Ninguna oración pasa de 25 palabras. La voz se graba con ElevenLabs v4, tono calmado y lento (toma B). Marcas: `[calm]` en todo; `[slowly]` solo en 17 párrafos (cifras, cierres y la bisagra); `[serious]` con mesura; ni `[sad]` ni `[ironic]` (Dirección H18–H19).
+**Duración estimada:** voz de la v6 medida con `medir.py` (2,72 palabras por segundo de habla más las pausas marcadas, descontando una pausa doble): **1789 palabras, ≈ 12 min 40 s de voz** (12 min 53 s a 138,9 palabras por minuto), a la medida de los ≈ 12 min 40 s que aprobó Gerson; con los 60,5 s de respiros de montaje, ≈ 13 min 41 s de episodio. Ninguna oración pasa de 25 palabras. La voz se graba con ElevenLabs v4, tono calmado y lento (toma B). Marcas: `[calm]` en todo; `[slowly]` solo en 14 párrafos (cifras, cierres y la bisagra); `[serious]` con mesura; ni `[sad]` ni `[ironic]` (Dirección H18–H19).
 **Gramática del expediente:** la de la v4 (riel arriba, corcho, actas, `RECREACIÓN`, almagre y añil, `CONTINÚA` en las actas de Novoa, Torrico y Echenique). Donde esta versión no dice nada de la imagen, vale la tabla **Imagen y anclas** de la misma escena en `guion-v4.md`. Donde choca, manda el bloque **Piezas y anclas** de aquí.
 
 ## Formato para los scripts y para la voz
 
-Igual que la v4: cada escena es `## ESC n — Título`, y su voz va entera bajo `**VO:**`, en párrafos separados por una línea en blanco. `narracion_construir.py` parte la voz por las marcas de pausa y por los puntos. Para leer esta versión hay que cambiar `guion-v4.md` por `guion-v5.md` en `frases_del_guion()`. No se tocó aquí: lo cambia quien arme la toma.
+Igual que la v4: cada escena es `## ESC n — Título`, y su voz va entera bajo `**VO:**`, en párrafos separados por una línea en blanco. `narracion_construir.py` parte la voz por las marcas de pausa y por los puntos. Para leer esta versión hay que cambiar `guion-v4.md` por `guion-v6.md` en `frases_del_guion()`. No se tocó aquí: lo cambia quien arme la toma.
 
 Dentro de la voz hay tres clases de marca:
 
 - **`[PAUSA n s]` y `[SILENCIO 2s]`** son la medida de la toma, como siempre. El silencio, sin voz ni música, es uno solo: sobre los 948 500 de Novoa (ESC 3). Al pasar el texto a ElevenLabs v4, una `[PAUSA]` de 1 s o más se escribe `[pause]`; las más cortas quedan como puntuación (punto o coma). El tiempo exacto se ajusta al cortar la toma.
 - **`<!-- {tono: … | etiquetas: …} -->`** abre cada párrafo. Va en comentario para que el motor no lo lea (`narracion_construir.py` borra los comentarios antes de partir las frases). El matiz está en palabras, para quien dirige. Las **etiquetas** son las de ElevenLabs v4 que pidió Gerson, en inglés y entre corchetes, listas para copiar delante del párrafo:
-  - **base de todo el episodio:** `[calm]`. Es el narrador que explica en la sobremesa, no un actor. `[slowly]` solo donde la cifra o el cierre lo piden (17 párrafos).
+  - **base de todo el episodio:** `[calm]`. Es el narrador que explica en la sobremesa, no un actor. `[slowly]` solo donde la cifra o el cierre lo piden (14 párrafos).
   - **un matiz por párrafo, como mucho:** `[serious]` con mesura (el caso, la cuenta, las definiciones) y `[thoughtful]` (las preguntas y el trabajo del historiador). Ni `[ironic]` ni `[sad]`: la ironía y la pena las pone el texto, no la voz (Dirección H18–H19).
   - Un tono base por escena y pocos cambios (LECCIONES n.º 2). Lo fuerte se dice más bajo, no más alto (`direccion-historia` §3). Ninguna etiqueta de grito, risa o susurro.
 - **`<!-- respiro de montaje +n s: … -->`** cierra el párrafo que lo lleva. Es tiempo de imagen sin voz que se agrega al cortar, con la imagen ya terminada (CLAUDE §8, cuarto paso del párrafo audiovisual). La toma no lo lleva. Sirve para que la voz no pase del 80 % de cada escena.
@@ -60,7 +60,7 @@ ESC 7  La tesis de Quiroz; Mendiburu sale para Londres con los vales.
 |---|---|---|
 | reclamo | ESC 0 (de pasada) y ESC 1 | «los papeles con los que la gente le cobraba al Estado…» y el ejemplo del ganado |
 | intermediario | ESC 0 | palabra de todos los días; en la ESC 2 se vuelve una de las cuatro manos |
-| casas del guano | ESC 1 | «firmas que cobraban una comisión y le adelantaban dinero al gobierno» |
+| casas del guano | (no se dice) | la v6 no las presenta en la voz: dice «los comerciantes que vendían el guano» (ESC 1, cita de Clay); el término «casas del guano» queda para la pantalla |
 | deuda interna | ESC 1 | «…a quienes le cobraban dentro del país: la deuda interna» |
 | expediente | ESC 1 | «sus papeles en una carpeta, el expediente» |
 | consolidación | ESC 1 | «A esa operación se le llamó consolidación» |
@@ -125,7 +125,7 @@ Y aquel reclamo no fue un caso suelto. [PAUSA 0,4s] En un año, la deuda que el 
 
 ## ESC 1 — Papeles viejos
 
-Abre con la bisagra aprobada en la v3 (D1) y responde la causa de la paradoja. Presenta: reclamo, casas del guano, deuda interna, expediente, consolidación, plazo oficial y vale; y a Echenique, sin depender del Ep. 2.
+Abre con la bisagra aprobada en la v3 (D1) y responde la causa de la paradoja. Presenta: reclamo, deuda interna, expediente, consolidación, plazo oficial y vale; y a Echenique, sin depender del Ep. 2.
 
 **Cambio:** de «el guano resolvió las deudas» a «el guano les puso precio a unos papeles que no valían nada, y el gobierno que iba a aprobarlos lo presidía un hombre con gastos que no podía cubrir».
 **Intensidad:** 3.
@@ -142,10 +142,10 @@ Imagina que, durante la guerra, el ejército se llevó el ganado de tu hacienda.
 Durante décadas, esos reclamos casi no valieron nada. [PAUSA 0,6s] Hasta que llegó el guano. [PAUSA 0,4s] Era el excremento de las aves marinas de las islas de Chincha, frente a Pisco, y en Gran Bretaña se compraba como abono. [PAUSA 1s]
 
 <!-- {tono: grave, contenido; más lento; sin teñirlo de pena | etiquetas: [calm] [serious]} -->
-Sacarlo exigía muchos brazos. [PAUSA 0,3s] En las islas trabajaban jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: el barco se carga, cámara quieta -->
+Sacar el guano exigía muchos brazos. [PAUSA 0,3s] En las islas trabajaban jornaleros libres, pero también presos, personas esclavizadas e inmigrantes chinos sometidos a trabajo forzoso. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: el barco se carga, cámara quieta -->
 
 <!-- {tono: la bisagra, firme y claro; el «Por eso» con peso | etiquetas: [calm] [slowly] [serious]} -->
-El dueño de esos depósitos era el Estado, y vender el guano le dio una riqueza repentina. [PAUSA 1s] En mil ochocientos cuarenta y nueve, el Perú acordó reanudar los pagos de su deuda con los acreedores de Londres. [PAUSA 0,5s] Y con ese dinero también podía atender a quienes le cobraban dentro del país: la deuda interna. [PAUSA 0,6s] Por eso el guano les puso precio a esos reclamos viejos. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: los folios pasan de gris a ocre, uno por uno -->
+El dueño de esos depósitos era el Estado, y vender el guano le dio una riqueza repentina. [PAUSA 1s] En mil ochocientos cuarenta y nueve, el Perú acordó reanudar los pagos de su deuda con los acreedores de Londres. [PAUSA 0,5s] Y con el dinero del guano también podía atender a quienes le cobraban dentro del país: la deuda interna. [PAUSA 0,6s] Por eso el guano les puso precio a esos reclamos viejos. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: los folios pasan de gris a ocre, uno por uno -->
 
 <!-- {tono: explicativo, paso a paso | etiquetas: [calm]} -->
 En mil ochocientos cincuenta, el gobierno de Ramón Castilla dictó una ley para ordenar la deuda interna. [PAUSA 0,5s] El dueño de un reclamo presentaba sus documentos en una carpeta, el expediente, y el gobierno decidía qué suma le reconocía. [PAUSA 0,5s] A esa operación se le llamó consolidación. [PAUSA 1s]
@@ -160,7 +160,7 @@ Si el gobierno aprobaba el reclamo, entregaba un vale: un papel en el que el Est
 En mil ochocientos cincuenta y uno asumió la presidencia José Rufino Echenique. [PAUSA 0,5s] Según Quiroz, había gastado en la elección mucho más de lo que podía ganar en el cargo. [PAUSA 0,5s] Y según el diplomático estadounidense Randolph Clay, los comerciantes que vendían el guano buscaban asegurarse la influencia del nuevo presidente con préstamos personales. [PAUSA 1,2s]
 
 <!-- {tono: cierre de escena, quieto | etiquetas: [calm] [slowly]} -->
-Así, unos reclamos dormidos se volvieron cobrables. [PAUSA 1,5s] <!-- respiro de montaje +2 s: el corcho con lo que clavó la escena -->
+Así, con el guano y la ley, unos reclamos dormidos se volvieron cobrables. [PAUSA 1,5s] <!-- respiro de montaje +2 s: el corcho con lo que clavó la escena -->
 
 **Voz v5 → v6:** entra el guano en el gancho (la ESC 1 lo explica ya sin presentarlo desde cero), se aclara que el guano era del Estado y que el arreglo de 1849 es con Londres (Escribano #2, #5; Q pp. 166–168). «Reclamo» y «libro» con un solo sentido: «el reclamo» es el papel; «el libro» es siempre el de Quiroz. «Los vales» se definen antes de usarlos. Sale la frase «Lo que no valía nada se volvía un papel con precio» (repetía la bisagra, G7). El cierre de la escena queda en lo que se mostró: reclamos cobrables; la carga sobre el presidente la lleva el párrafo de Echenique y Clay, con «según» en cada afirmación (cotejo C2). Se conserva el toque de Midas y la bisagra aprobada por Gerson.
 
@@ -214,7 +214,7 @@ La idea de la consolidación era buena, y Quiroz lo reconoce. [PAUSA 0,5s] Un Es
 Pero la ley dejó dos huecos. [PAUSA 0,4s] El primero: no fijaba reglas claras para reconocer reclamos mal sustentados. [PAUSA 0,4s] El segundo: no precisaba los criterios para traspasarlos de una persona a otra. [PAUSA 1s] <!-- respiro de montaje +1,5 s: las dos llaves sobre la ley -->
 
 <!-- {tono: explicativo, concreto | etiquetas: [calm]} -->
-Por esos huecos entró el especulador, alguien que compra barato pensando en cobrar caro. [PAUSA 0,4s] Si el reclamo era el tuyo, el del ganado, te lo compraba por muy poco. [PAUSA 0,5s] Después conseguía que el Estado lo reconociera por una suma muchas veces mayor. [PAUSA 1s]
+Por esos huecos entró el especulador, alguien que compra barato pensando en cobrar caro. [PAUSA 0,4s] Si el reclamo era el tuyo, el del ganado, el especulador te lo compraba por muy poco. [PAUSA 0,5s] Después conseguía que el Estado lo reconociera por una suma muchas veces mayor. [PAUSA 1s]
 
 <!-- {tono: explicativo, seco en «a cambio de una parte» | etiquetas: [calm]} -->
 Algunos capitalistas movían los expedientes y cobraban comisiones, y ciertos funcionarios prometían un reconocimiento privilegiado a cambio de una parte del negocio. [PAUSA 0,5s] También se falsificaron documentos y firmas, y se sobornó a empleados públicos. [PAUSA 1s]
@@ -272,7 +272,7 @@ El intermediario era Domingo Elías, uno de los capitalistas más importantes de
 Echenique le dijo en persona a Elías que ese reclamo no había cumplido el plazo oficial. [PAUSA 1,2s] Días después, el gobierno aprobó el expediente. [PAUSA 0,8s] Por novecientos cuarenta y ocho mil quinientos pesos en vales. [SILENCIO 2s]
 
 <!-- {tono: sobrio, sigue la pista | etiquetas: [calm] [thoughtful]} -->
-Eso era de una vez y media a casi el doble de lo que había pedido Elías. [PAUSA 0,8s] ¿Qué pasó entre el no y el sí? [PAUSA 0,5s] Participó el general Juan Crisóstomo Torrico, un ministro en quien Echenique confiaba. [PAUSA 0,4s] Torrico le aseguró a Novoa que el reclamo solo se aprobaría si él intervenía. [PAUSA 1,2s]
+Eso era entre una vez y media y casi el doble de lo que había pedido Elías. [PAUSA 0,8s] ¿Qué pasó entre el no y el sí? [PAUSA 0,5s] Participó el general Juan Crisóstomo Torrico, un ministro en quien Echenique confiaba. [PAUSA 0,4s] Torrico le aseguró a Novoa que el reclamo solo se aprobaría si él intervenía. [PAUSA 1,2s]
 
 <!-- {tono: explicativo, la fuente | etiquetas: [calm] [serious]} -->
 Lo sabemos por Elías, que en agosto de mil ochocientos cincuenta y tres publicó dos cartas a Echenique. [PAUSA 0,4s] En la segunda contó el caso de Novoa. [PAUSA 1,2s] <!-- respiro de montaje +1,5 s: el periódico de 1853 junto al acta -->
@@ -281,7 +281,7 @@ Lo sabemos por Elías, que en agosto de mil ochocientos cincuenta y tres public�
 ¿Y cuánto le llegó a Novoa? [PAUSA 0,5s] Según Quiroz, ella probablemente recibió alrededor de ciento ochenta mil pesos, también en vales. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: pedido, aprobado y recibido en la misma mesa -->
 
 <!-- {tono: cierre seco | etiquetas: [calm] [serious]} -->
-El libro no dice adónde fue cada peso de la diferencia. [PAUSA 0,4s] Sí dice que el gobierno no hizo nada para llevar a juicio a los involucrados en la trama que denunció Elías. [PAUSA 1,5s] <!-- respiro de montaje +1,5 s: sello CONTINÚA sobre el acta -->
+El libro no dice adónde fue cada peso de la diferencia entre lo aprobado y lo que recibió Novoa. [PAUSA 0,4s] Sí dice que el gobierno no hizo nada para llevar a juicio a los involucrados en la trama que denunció Elías. [PAUSA 1,5s] <!-- respiro de montaje +1,5 s: sello CONTINÚA sobre el acta -->
 
 **Voz v5 → v6:** el reclamo de Novoa se llama «fuera de plazo» y «expediente» siempre igual (G2). La cifra en pesos va sola y la equivalencia en soles de hoy (≈ 46–65 millones, por sueldos, cálculo nuestro) va en el respiro posterior (decisión de Gerson). Sale «una vez y media» como cifra aislada: ahora «de una vez y media a casi el doble», con las dos bases dichas. Salen la frase de los treinta y dos años y «de cada cinco pesos…» (recorte; el cociente 19 % queda como pieza en pantalla marcada «cálculo nuestro»). «Probablemente recibió» conserva la cautela de Q (C4). Se dice que el libro no cuenta adónde fue cada peso de la diferencia (C1). Etiquetas: `[serious]` solo en los párrafos del caso; la cifra baja, no sube.
 
@@ -327,7 +327,7 @@ Responde «¿quiénes más?» con las cartas de La Fuente, un coronel, el suegro
 Hubo más. [PAUSA 0,5s] Unas cartas muestran a uno de los que pedían favores: el mariscal Antonio Gutiérrez de la Fuente. [PAUSA 0,6s] En mil ochocientos treinta y uno había dejado la vicepresidencia, acusado de conspiración y de apropiarse de fondos públicos. [PAUSA 1s]
 
 <!-- {tono: narrativo, la carta se lee con calma | etiquetas: [calm]} -->
-Años después, La Fuente regresó al gobierno. [PAUSA 0,4s] En enero de mil ochocientos cincuenta y dos le escribió al ministro de Hacienda, Manuel de Mendiburu. [PAUSA 0,5s] Mendiburu tenía por firmar unos vales que, según la carta, eran de otros dos hombres. [PAUSA 0,5s] La Fuente le pedía un favor: «me los firmara de preferencia». [PAUSA 1,2s]
+Años después, La Fuente regresó al gobierno. [PAUSA 0,4s] En enero de mil ochocientos cincuenta y dos le escribió al ministro de Hacienda, Manuel de Mendiburu. [PAUSA 0,5s] Mendiburu tenía pendientes de firma unos vales que, según la carta, eran de otros dos hombres. [PAUSA 0,5s] La Fuente le pedía un favor: «me los firmara de preferencia». [PAUSA 1,2s]
 
 <!-- {tono: igual de plano que la carta de enero; que el contraste lo haga el texto | etiquetas: [calm]} -->
 En junio le escribió otra vez. [PAUSA 0,4s] Se refería a lo que quedaba de un expediente, que había salido con la firma de uno de aquellos dos hombres. [PAUSA 0,5s] Y fue directo: [PAUSA 1s] «Estos cuarenta mil y pico de pesos me pertenecen a mí exclusivamente». [PAUSA 1s]
@@ -342,7 +342,7 @@ La familia del presidente no quedó fuera. [PAUSA 0,3s] Su suegro, Pío Tristán
 En mil ochocientos cincuenta y cinco, un grabado de Lima retrató a Torrico en una carroza tirada por gallinazos. [PAUSA 0,4s] <!-- respiro de montaje +6 s, sin voz: la cámara recorre la fila de gallinazos hasta el cigarro (el único tramo sin voz del episodio, a propósito) -->
 
 <!-- {tono: narrativo, la voz entra cuando la cámara llega al cigarro | etiquetas: [calm]} -->
-Torrico va fumando un cigarro carísimo que, según Quiroz, representa los millones de las tramas de la consolidación. [PAUSA 1,2s] <!-- respiro de montaje +3 s: vuelta al grabado entero -->
+Torrico va fumando un cigarro carísimo que, según Quiroz, representa los millones de pesos repartidos por tramas corruptas de la consolidación. [PAUSA 1,2s] <!-- respiro de montaje +3 s: vuelta al grabado entero -->
 
 <!-- {tono: cierre de sección, firme | etiquetas: [calm] [slowly]} -->
 Entonces, el caso de Novoa era la manera de trabajar de una red, del mariscal al suegro del presidente. [PAUSA 1,5s] <!-- respiro de montaje +2 s: el corcho de la sección II -->
@@ -389,19 +389,19 @@ Abre la sección III. Recoge los plazos y la cuenta del gancho, presenta la pala
 Hubo dos plazos para aprobar reclamos en mil ochocientos cincuenta y dos: uno en junio y otro en octubre. [PAUSA 0,5s] En los meses previos a esos plazos se procesaron los expedientes más fraudulentos. [PAUSA 1,2s]
 
 <!-- {tono: sobrio, la cifra del comienzo | etiquetas: [calm] [slowly]} -->
-La deuda reconocida pasó de cinco a veinticuatro millones de pesos en vales. [PAUSA 1s] <!-- respiro de montaje +1 s: la pila de 1851 crece hasta la de 1852, a la misma escala -->
+La deuda interna reconocida pasó de cinco a veinticuatro millones de pesos en vales. [PAUSA 1s] <!-- respiro de montaje +1 s: la pila de 1851 crece hasta la de 1852, a la misma escala -->
 
 <!-- {tono: explicativo, con respeto por el trabajo de archivo | etiquetas: [calm] [thoughtful]} -->
 Para ver adónde fueron esos vales, Quiroz los siguió en los documentos de la consolidación y en los registros de los notarios. [PAUSA 0,6s] De esos veinticuatro millones, aproximadamente dieciséis de cada cien pesos fueron directamente a funcionarios corruptos y a sus secuaces. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: la regla de cien casillas, dieciséis encendidas -->
 
 <!-- {tono: la palabra del episodio, despacio | etiquetas: [calm] [slowly]} -->
-Esos vales quedaron concentrados en pocas manos: una red de varias docenas de personas. [PAUSA 0,6s] En su tiempo había una palabra para señalar a los vinculados con la corrupción o el robo político. [PAUSA 0,8s] Con ella se conoció a esta red: los consolidados. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: la palabra del episodio, quieta, a pantalla completa; debajo, en tiza, su sentido de época -->
+Parte de esos vales quedó concentrada en pocas manos: una red de varias docenas de personas. [PAUSA 0,6s] En su tiempo había una palabra para señalar a los vinculados con la corrupción o el robo político. [PAUSA 0,8s] Con ella se conoció a esta red: los consolidados. [PAUSA 1,5s] <!-- respiro de montaje +2,5 s: la palabra del episodio, quieta, a pantalla completa; debajo, en tiza, su sentido de época -->
 
 <!-- {tono: serio, con el dedo en el dato | etiquetas: [calm] [serious]} -->
 En el pie del grabado de su libro, Quiroz llama a Torrico «Cabecilla de los consolidados». [PAUSA 0,5s] Oficialmente recibió veintitrés mil cien pesos en vales, pero tuvo una participación mucho mayor en el reconocimiento de los expedientes más importantes. [PAUSA 1,2s]
 
 <!-- {tono: la respuesta, firme y en calma | etiquetas: [calm] [slowly] [serious]} -->
-Así se infló la deuda: el guano les puso precio a esos reclamos viejos. [PAUSA 0,6s] Y los especuladores, con ayuda de capitalistas y funcionarios, consiguieron que el Estado los reconociera por sumas muy superiores a lo que habían costado. [PAUSA 1,5s] <!-- respiro de montaje +2 s: pila de 24, regla de 16 y acta de Torrico juntas -->
+Así se infló la deuda: el guano les puso precio a esos reclamos viejos. [PAUSA 0,6s] Y los especuladores, con ayuda de capitalistas y funcionarios, consiguieron que el Estado reconociera esos reclamos por sumas muy superiores a lo que habían costado. [PAUSA 1,5s] <!-- respiro de montaje +2 s: pila de 24, regla de 16 y acta de Torrico juntas -->
 
 **Voz v5 → v6:** «Hubo dos plazos» en singular de época y sin «hubo dos fechas límite»; la palabra *consolidados* se dice como la usa Q p. 174, sin «venía de la consolidación» [INF] ni «terminó señalando»; «los dieciséis de cada cien» con su base. Sale «La deuda creció casi cinco veces…» de la respuesta (la cuenta ya está en pantalla y en la ESC 0).
 
