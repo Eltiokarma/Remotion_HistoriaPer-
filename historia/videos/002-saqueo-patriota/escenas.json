@@ -2850,20 +2850,21 @@
          "en": 25.66,
          "entra": "crece",
          "sombra": true,
-         "id": "b100"
-        },
-        {
-         "tipo": "texto",
-         "texto": "EL PERÚ SE COMPROMETE A DEVOLVER: 100",
-         "x": 730,
-         "y": 830,
-         "w": 780,
-         "en": 25.86,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": false,
-         "clase": "cifra"
+         "id": "b100",
+         "hijos": [
+          {
+           "tipo": "texto",
+           "texto": "EL PERÚ SE COMPROMETE A DEVOLVER: 100",
+           "x": 400,
+           "y": 35,
+           "w": 780,
+           "en": 25.86,
+           "size": 30,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false
+          }
+         ]
         },
         {
          "tipo": "caja",
@@ -2875,20 +2876,21 @@
          "en": 27.56,
          "entra": "crece",
          "sombra": true,
-         "id": "b75"
-        },
-        {
-         "tipo": "texto",
-         "texto": "RECIBE: 75",
-         "x": 1250,
-         "y": 410,
-         "w": 560,
-         "en": 27.76,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": false,
-         "clase": "cifra"
+         "id": "b75",
+         "hijos": [
+          {
+           "tipo": "texto",
+           "texto": "RECIBE: 75",
+           "x": 300,
+           "y": 35,
+           "w": 560,
+           "en": 27.76,
+           "size": 30,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false
+          }
+         ]
         },
         {
          "tipo": "imagen",
@@ -2903,7 +2905,7 @@
           {
            "en": 28.76,
            "dura": 1.0,
-           "x": 1820,
+           "x": 1700,
            "y": 520,
            "rot": 12,
            "peso": "pesado"
@@ -2920,7 +2922,7 @@
          "tipo": "texto",
          "texto": "1825 · SEGUNDO PRÉSTAMO: LLEGA LA MITAD DE TODO",
          "x": 1300,
-         "y": 940,
+         "y": 840,
          "w": 900,
          "en": 30.34,
          "size": 34,
@@ -2933,8 +2935,8 @@
         {
          "tipo": "texto",
          "texto": "IMPAGO · 1826",
-         "x": 1340,
-         "y": 810,
+         "x": 1300,
+         "y": 970,
          "w": 372,
          "en": 34.38,
          "size": 46,
@@ -22253,14 +22255,7 @@
           "size": 26,
           "margen": 14,
           "filete": "ocre"
-         },
-         "apaga": [
-          {
-           "en": 38.52,
-           "nivel": 0.3,
-           "dura": 0.5
-          }
-         ]
+         }
         },
         {
          "tipo": "texto",
@@ -22381,21 +22376,21 @@
          "color": "#7B2D18",
          "en": 38.32,
          "entra": "crece",
-         "sombra": true
-        },
-        {
-         "tipo": "texto",
-         "texto": "LO QUE DEBE: 100",
-         "x": 1350,
-         "y": 240,
-         "w": 380,
-         "en": 38.52,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": true,
-         "clase": "cifra",
-         "respaldoAlfa": 0.86
+         "sombra": true,
+         "hijos": [
+          {
+           "tipo": "texto",
+           "texto": "LO QUE DEBE: 100",
+           "x": 400,
+           "y": 42,
+           "w": 760,
+           "en": 38.52,
+           "size": 34,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false
+          }
+         ]
         },
         {
          "tipo": "caja",
@@ -22406,21 +22401,21 @@
          "color": "#5e6b4e",
          "en": 40.02,
          "entra": "crece",
-         "sombra": true
-        },
-        {
-         "tipo": "texto",
-         "texto": "LO QUE RECIBE: 75",
-         "x": 1250,
-         "y": 640,
-         "w": 396,
-         "en": 40.22,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": true,
-         "clase": "cifra",
-         "respaldoAlfa": 0.86
+         "sombra": true,
+         "hijos": [
+          {
+           "tipo": "texto",
+           "texto": "LO QUE RECIBE: 75",
+           "x": 300,
+           "y": 42,
+           "w": 560,
+           "en": 40.22,
+           "size": 34,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false
+          }
+         ]
         },
         {
          "tipo": "texto",
