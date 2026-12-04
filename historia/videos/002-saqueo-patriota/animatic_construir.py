@@ -29,7 +29,7 @@ AQUI = Path(__file__).resolve().parent
 HIST = AQUI.parent.parent
 sys.path.insert(0, str(HIST / "scripts"))
 import riel_motor as M  # noqa: E402
-from riel_motor import FALTAN, MARCO, X, borde, caja, encuadre, rec  # noqa: E402,F401
+from riel_motor import FALTAN, MARCO, X, adentro, borde, caja, encuadre, rec  # noqa: E402,F401
 
 # ───────── respiros de montaje: s05 y s07, que conservan su toma, y s08 (A4) (narracion.json, `respiros_montaje`) ─────────
 RESP = {
@@ -356,6 +356,16 @@ def solapes():
 
 # ───────── el video ─────────
 escenas = []
+# La anticipación de un viaje empieza 0,4 s antes de su `en` (`anticipa()` de direction/anim.ts, prep 0,4 en Camara3D). El motor deja
+# viajes en 0,05 s al abrir una escena: la cámara ya va retrocediendo en el primer cuadro y el corte salta ~225 px (s02, s05 y s07;
+# medido el 4 de diciembre en la vista previa, salto_cortes_2026-12-04.md). Hasta que se corrija en el motor, esos viajes van sin
+# anticipación: la llegada sigue anclada a la voz.
+PREP_ANTICIPA = 0.4
+for S, props in M.ESC:
+    for m in props.get("tomas", []):
+        if m.get("anticipa") and m["en"] < PREP_ANTICIPA + 0.05:
+            m.pop("anticipa")
+            m["motivo"] = m.get("motivo", "") + " (sin anticipación: abre la escena)"
 for S, props in M.ESC:
     sec, intens, cambio, intencion = S.meta
     e = {"id": S.s, "seccion": sec, "componente": "Riel", "duracion_s": V.dur(S.s), "cola_s": COLA[S.s], "intensidad": intens, "cambio": cambio, "transicion_salida": "corte",

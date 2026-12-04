@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **85** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **85** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -142,7 +142,7 @@ gantt
   Ep. 3 auditoría de lo entregado por ChatGPT y encargo nuevo (solo recursos) :done, e3auditoriachatgpt, 2026-12-04, 1d
 ```
 
-Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
+Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `e2l-saqueo-mapa-saltos-carteles` (🔄 en curso).
 
 ## Tareas
 
@@ -882,6 +882,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 2493 s en contenedor · tokens ¿?
   - Nota: Render por tramos de 2500 cuadros (--scale=0.5, --concurrency=2), 13 tramos en 2493 s, y unión a dos pasadas (247 kb/s de video). Un render entero a 1080p iba a 2 cuadros/s y se abandonó al 43 %; un reinicio del contenedor cortó el primer intento por tramos. Incluye el A4 de la sesión «pantalla». A 540p no se leen las referencias chicas.
   - Evidencia: [002-saqueo-patriota/escenas.json](historia/videos/002-saqueo-patriota/escenas.json) · [002-saqueo-patriota/animatic_escenas.py](historia/videos/002-saqueo-patriota/animatic_escenas.py) · [002-saqueo-patriota/linea_comprobar.py](historia/videos/002-saqueo-patriota/linea_comprobar.py)
+- [ ] **Ep. 2 Saqueo patriota: mapa de apertura (Londres, octubre de 1822), saltos de cuadro en los cortes, gancho y auditoría de carteles** `e2l-saqueo-mapa-saltos-carteles` — 🔄 en curso
+  - Entregable: Mapa en s00; saltos de s02, s05 y s07 resueltos en datos; salto_cortes_2026-12-04.md; gancho_youtube_2026-12-04.md; auditoría de carteles (en curso)
+  - Depende de: `e2j-saqueo-vista-higgsfield`
+  - Prevista: — · Real: 2026-12-04 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Saltos medidos con cuadros sueltos y correlación de fase: en el corte, 0 px de desplazamiento tras quitar la anticipación a las tomas que abren escena (antes, unos 225 px). Lo que toca al motor (anticipación con en < 0,4 s, barrida del acta, corte de la palabra clave) queda propuesto a la sesión del motor.
+  - Evidencia: [002-saqueo-patriota/salto_cortes_2026-12-04.md](historia/videos/002-saqueo-patriota/salto_cortes_2026-12-04.md) · [002-saqueo-patriota/gancho_youtube_2026-12-04.md](historia/videos/002-saqueo-patriota/gancho_youtube_2026-12-04.md) · [002-saqueo-patriota/animatic_escenas.py](historia/videos/002-saqueo-patriota/animatic_escenas.py)
 - [x] **Ep. 2 Saqueo patriota: revisión del guion v5 con el escribano, cotejo independiente contra Quiroz y rótulos del riel con [VERIFICAR]** `e2i-saqueo-revision-guion-v5` — ✅ hecho
   - Entregable: historia/videos/002-saqueo-patriota/revision_A_guion_2026-12-03.md, revision_escribano_v5_2026-12-03.md, revision_cotejo_v5_2026-12-03.md, verificar_riel_2026-12-03.md; linea.json y fuentes.md
   - Depende de: `e2e-saqueo-animatic-a3`

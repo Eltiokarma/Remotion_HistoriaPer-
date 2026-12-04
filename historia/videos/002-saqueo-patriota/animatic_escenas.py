@@ -112,25 +112,37 @@ S = Esc("s00", "gancho: Londres, 1822", 3, "de «la independencia trajo libertad
         "abre 1 s sin voz en la tarjeta que dejó el Ep. 1 (sus datos reales) y viaja por el riel hasta octubre de 1822; yuxtaposición: 100 que se deben junto a 75 que llegan")
 lon, mar_, cif, abo, s75, seg, imp, preg = (S.A("Londres, octubre"), S.A("Al otro lado del mar"), S.A("un millón doscientas mil"), S.A("Un abogado de la Corona"),
                                             S.A("recibía setenta y cinco"), S.A("Con un segundo préstamo"), S.A("casi de inmediato dejó de pagar"), S.A("¿Cómo nace endeudado"))
-S.luz1["EP1/PROXIMO"] = (0, 4.0)
-S.luz1["EP1/SIGUE"] = (0, 4.0)
 S.h("h-contrato-1822")
+# nota de Gerson del 4 de diciembre: abrir con un mapa para orientar (como Huancavelica en el Ep. 1). Solo costas (Natural Earth, dominio
+# público), sin fronteras: el mapa afirma dos lugares por sus coordenadas. Londres se enciende con «Londres», Lima con «el Perú»; la
+# cámara entra a Londres antes de «Ese mes firma» y el mapa se funde sobre la ventana del banco, donde ya está la escena.
+fir = S.A("Ese mes firma")
+LUG = [{"nombre": "LONDRES", "lon": -0.13, "lat": 51.51, "en": round(lon + 0.1, 2), "principal": True, "lado": "der", "sub": "OCTUBRE DE 1822"},
+       {"nombre": "LIMA", "lon": -77.04, "lat": -12.05, "en": round(S.A("el Perú todavía") + 0.1, 2), "lado": "der", "sub": "EL PERÚ, EN GUERRA CON ESPAÑA"}]
+t_zoom = round(fir - 1.3, 2)
+mapa, cam_mapa, t_mapa = PZ.apertura_mapa(LUG, "LONDRES", t_zoom, 2.2, encuadre=(-118.0, -40.0, 78.0, 60.0), w_mapa=1920, en_pantalla=(1155, 170),
+                                         fuente_mapa="COSTAS SEGÚN NATURAL EARTH · SIN FRONTERAS")
+S.encima += mapa
+S.encima_camara = cam_mapa
+S.oculto.append([0, round(t_mapa + 0.3, 2)])     # sobre el mapa no hay riel
+S.sfx += [{"en": round(lon + 0.1, 2), "nombre": "tic", "volumen": 0.35}, {"en": round(S.A("el Perú todavía") + 0.1, 2), "nombre": "tic", "volumen": 0.35}]
 vent(S, "V_BANCO", "h-contrato-1822", 0, "LONDRES · OCTUBRE DE 1822", [
     L("casa-bancaria-noche", w=2040, nivel=0.9),
-    Im(G3 + "obj-22-contrato-emprestito.png", 960, 610, 300, 0, entra="aparece", rot=-3, etiqueta={"texto": ["CONTRATO DEL PRÉSTAMO", "LONDRES, OCTUBRE DE 1822"], "en": round(lon + 2.4, 2), "lado": "abajo", "size": 26, "hasta": round(cif - 0.2, 2)}),
-    Im(G3 + "fondo-mapa-ruta-1825.png", 430, 560, 560, mar_, entra="izq", rot=2, sale=round(cif + 3.0, 2), etiqueta={"texto": ["AL OTRO LADO DEL MAR:", "EL PERÚ, EN GUERRA CON ESPAÑA"], "en": round(mar_ + 0.4, 2), "lado": "arriba", "size": 26}),
+    Im(G3 + "obj-22-contrato-emprestito.png", 960, 610, 300, 0, entra="aparece", rot=-3, etiqueta={"texto": "CONTRATO DEL PRÉSTAMO", "en": round(t_mapa + 0.1, 2), "lado": "abajo", "size": 26, "hasta": round(cif + 1.6, 2)}),
     Tx("£1 200 000", 1420, 300, cif, 92, fuente="imprenta", w=800, sale=round(s75 - 0.3, 2)),
     Tx("PRIMER PRÉSTAMO EXTRANJERO DEL PERÚ · Q, P. 137", 1420, 400, cif + 0.5, 26, fuente="maquina", w=800, sale=round(s75 - 0.3, 2)),
     Im(G3 + "obj-31-balanza.png", 1480, 660, 330, cif + 0.9, entra="cae", sale=round(abo - 0.2, 2), etiqueta={"texto": "1 LIBRA = 5 PESOS", "en": round(cif + 1.4, 2), "lado": "abajo", "size": 26}),
     Im(G3 + "obj-11-pagina-periodico.png", 1500, 600, 300, abo, entra="der", rot=4, sale=round(s75 - 0.3, 2),
        etiqueta={"texto": ["UN ABOGADO DE LA CORONA, 1823:", "«NULO EN LA PRÁCTICA», POR USURA", "RECREACIÓN · Q, P. 138, N. 25"], "en": round(abo + 0.5, 2), "lado": "abajo", "size": 24}),
-    rect(1350, 250, 800, 70, "#7B2D18", s75 - 1.9, id="b100"), Tx("EL PERÚ SE COMPROMETE A DEVOLVER: 100", 1350, 250, s75 - 1.7, 30, fuente="maquina", w=780, respaldo=False),
-    rect(1250, 350, 600, 70, "#5e6b4e", s75, id="b75"), Tx("RECIBE: 75", 1250, 350, s75 + 0.2, 30, fuente="maquina", w=560, respaldo=False),
-    Im(G3 + "obj-12-monedas.png", 1640, 380, 170, s75 + 0.5, entra="crece", mueve=[{"en": round(s75 + 1.2, 2), "dura": 1.0, "x": 1820, "y": 520, "rot": 12, "peso": "pesado"}],
+    # el número va DENTRO de su barra (hijo de la caja): suelto, el acomodo de textos lo sacaba de la barra (auditoría de carteles, 4-dic)
+    rect(1350, 250, 800, 70, "#7B2D18", s75 - 1.9, id="b100", hijos=[Tx("EL PERÚ SE COMPROMETE A DEVOLVER: 100", 400, 35, s75 - 1.7, 30, fuente="maquina", w=780, respaldo=False)]),
+    rect(1250, 350, 600, 70, "#5e6b4e", s75, id="b75", hijos=[Tx("RECIBE: 75", 300, 35, s75 + 0.2, 30, fuente="maquina", w=560, respaldo=False)]),
+    Im(G3 + "obj-12-monedas.png", 1640, 380, 170, s75 + 0.5, entra="crece", mueve=[{"en": round(s75 + 1.2, 2), "dura": 1.0, "x": 1700, "y": 520, "rot": 12, "peso": "pesado"}],
        etiqueta={"texto": "25 SE APARTAN", "en": round(s75 + 1.6, 2), "lado": "abajo", "size": 24}),
     Tx("1825 · SEGUNDO PRÉSTAMO: LLEGA LA MITAD DE TODO", 1300, 760, seg + 0.3, 30, fuente="maquina", w=900),
     Tx("IMPAGO · 1826", 1300, 850, imp, 54, fuente="imprenta", color="rojo", w=700, rot=-4, enfasis="IMPAGO"),
-], "Londres, octubre", preg - 0.4, tarde=2.0, rot="LONDRES · OCTUBRE DE 1822", empuje=(1010, 545, 1.05))
+], "Londres, octubre", preg - 0.4, ya=True, rot="LONDRES · OCTUBRE DE 1822", empuje=(1010, 545, 1.05))
+adentro("V_BANCO")
 S.h("h-cifra-1822", etiqueta=False); S.h("h-abogado-1823"); S.h("h-75-de-100", etiqueta=False); S.h("h-segundo-anuncio"); S.h("h-impago-anuncio")
 S.p("PREG", "ficha", "h-contrato-1822", 640, YA + 10, 470, "¿Cómo nace endeudado", titulo="¿CÓMO NACE ENDEUDADO UN PAÍS QUE ACABA DE LIBERARSE?", sub="LA PREGUNTA DEL EPISODIO", tam=32, filete="#b3261e", rot=-1.5)
 hx, hy = hueco("PREG", 260, 250)
@@ -387,8 +399,8 @@ vent(S, "V_BONO", "h-bono", 1560, "EL BONO · LONDRES, 1822", [
     ciclo("caballero-compra-bono", 950, 640, 330, qui, cps=6, bucle=False, semilla=1, entra="der", z=0.06, sale=lle - 0.4, arranca=qui + 0.6, etiqueta={"texto": "QUIEN LO COMPRA LE PRESTA AL PERÚ", "en": round(qui + 0.5, 2), "lado": "arriba", "size": 26}),
     Tx("EL PERÚ DEBE: 100 LIBRAS", 1420, 330, pro, 40, fuente="imprenta", w=800, sale=round(lle - 0.4, 2)),
     Tx("INTERÉS: 6 % AL AÑO", 1420, 410, S.A("con un interés del seis por ciento"), 34, fuente="maquina", w=700, sale=round(lle - 0.4, 2)),
-    rect(1350, 420, 800, 84, "#7B2D18", lle - 1.7), Tx("LO QUE DEBE: 100", 1350, 420, lle - 1.5, 34, fuente="maquina", w=760, respaldo=False),
-    rect(1250, 560, 600, 84, "#5e6b4e", lle), Tx("LO QUE RECIBE: 75", 1250, 560, lle + 0.2, 34, fuente="maquina", w=560, respaldo=False),
+    rect(1350, 420, 800, 84, "#7B2D18", lle - 1.7, hijos=[Tx("LO QUE DEBE: 100", 400, 42, lle - 1.5, 34, fuente="maquina", w=760, respaldo=False)]),
+    rect(1250, 560, 600, 84, "#5e6b4e", lle, hijos=[Tx("LO QUE RECIBE: 75", 300, 42, lle + 0.2, 34, fuente="maquina", w=560, respaldo=False)]),
     Tx("6 % AL AÑO, SOBRE LA DEUDA CONTRATADA · Q, P. 138, N. 25", 1350, 330, S.A("pero quedaba debiendo las cien completas") + 0.5, 26, fuente="mono", w=900),
     Tx("USURA = INTERÉS EXCESIVO EN UN PRÉSTAMO", 1300, 800, usu, 40, fuente="imprenta", w=1100, subraya=round(usu + 1.2, 2)),
     Tx("DLE · MAYOR QUE EL QUE LA LEY PERMITÍA", 1300, 870, usu + 0.8, 26, fuente="mono", w=900),
