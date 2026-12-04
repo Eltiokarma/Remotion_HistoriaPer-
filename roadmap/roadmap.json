@@ -2952,9 +2952,9 @@
     {
       "id": "e2j-saqueo-vista-higgsfield",
       "fase": "e2",
-      "titulo": "Ep. 2 Saqueo patriota: animatic A3 reconstruido sobre la voz de Higgsfield (guion v6, anclas al día, sellos por clase del §24) y vista previa a 720p",
-      "entregable": "historia/videos/002-saqueo-patriota/escenas.json, animatic_escenas.py, linea.json, música a3; historia/out/002-saqueo-patriota-hf-720p.mp4 (fuera de git)",
-      "estado": "en_curso",
+      "titulo": "Ep. 2 Saqueo patriota: vista previa del animatic A4 con la voz de Higgsfield (guion v6), menos de 50 MB",
+      "entregable": "historia/out/002-saqueo-patriota-hf-vista.mp4 (fuera de git): 960×540, 17:30, 46,5 MB, −16,0 LUFS",
+      "estado": "hecho",
       "depende_de": [
         "e2h-saqueo-voz-s01-s02",
         "e2i-saqueo-revision-guion-v5"
@@ -2962,7 +2962,7 @@
       "prevista": null,
       "real": {
         "inicio": "2026-12-03",
-        "fin": null
+        "fin": "2026-12-04"
       },
       "bloqueo": null,
       "evidencia": [
@@ -2973,10 +2973,10 @@
       "tiempo": {
         "humano_min": null,
         "agente": null,
-        "render_s": null,
-        "maquina": null
+        "render_s": 2493,
+        "maquina": "contenedor"
       },
-      "nota": "Quedan 73 avisos del motor A7 (§24: referencias chicas, solapes de billetes, una mascota corta en s09) para la siguiente pasada."
+      "nota": "Render por tramos de 2500 cuadros (--scale=0.5, --concurrency=2), 13 tramos en 2493 s, y unión a dos pasadas (247 kb/s de video). Un render entero a 1080p iba a 2 cuadros/s y se abandonó al 43 %; un reinicio del contenedor cortó el primer intento por tramos. Incluye el A4 de la sesión «pantalla». A 540p no se leen las referencias chicas."
     },
     {
       "id": "e2i-saqueo-revision-guion-v5",
