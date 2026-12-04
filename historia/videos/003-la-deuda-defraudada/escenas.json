@@ -47,7 +47,7 @@
    "id": "s00",
    "seccion": "I · por qué justo entonces: el caso",
    "componente": "Riel",
-   "duracion_s": 38.44,
+   "duracion_s": 29.371,
    "cola_s": 2.0,
    "intensidad": 4,
    "cambio": "de «una deuda es una deuda» a «un reclamo vencido se aprobó por más de lo pedido, y la deuda entera creció casi cinco veces justo cuando había con qué pagarla»",
@@ -451,7 +451,7 @@
       "motivo": "va a lo que nombra la voz: ECH0"
      },
      {
-      "en": 2.84,
+      "en": 2.25,
       "dura": 0.95,
       "x": 935,
       "y": 369,
@@ -460,7 +460,7 @@
       "motivo": "va a lo que nombra la voz: ELI0, ECH0"
      },
      {
-      "en": 7.7,
+      "en": 5.17,
       "dura": 0.95,
       "x": 935,
       "y": 804,
@@ -469,16 +469,16 @@
       "motivo": "va a lo que nombra la voz: FUERA, ECH0, ELI0"
      },
      {
-      "en": 11.92,
+      "en": 8.59,
       "dura": 0.95,
       "x": 1220,
       "y": 820,
       "escala": 1.231,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CARP, PED, FUERA"
+      "motivo": "va a lo que nombra la voz: CARP, PED, ECH0"
      },
      {
-      "en": 16.11,
+      "en": 11.67,
       "dura": 1.0,
       "x": 977,
       "y": 878,
@@ -487,16 +487,16 @@
       "motivo": "la pregunta, sola y en foco, después del caso"
      },
      {
-      "en": 26.21,
+      "en": 19.89,
       "dura": 0.95,
-      "x": 1600,
-      "y": 1645,
-      "escala": 1.3,
+      "x": 977,
+      "y": 977,
+      "escala": 0.824,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: FOLIO"
+      "motivo": "va a lo que nombra la voz: FOLIO, PREG, FUERA"
      },
      {
-      "en": 33.79,
+      "en": 25.91,
       "dura": 0.95,
       "x": 782,
       "y": 1381,
@@ -505,7 +505,7 @@
       "motivo": "va a lo que nombra la voz: PILA51, T51, PILA52"
      },
      {
-      "en": 39.84,
+      "en": 30.77,
       "dura": 1.8,
       "x": 926,
       "y": 1204,
@@ -524,43 +524,43 @@
        "peso": "pesado"
       },
       {
-       "en": 2.84,
+       "en": 2.25,
        "dura": 0.95,
        "ano": 1852,
        "peso": "pesado"
       },
       {
-       "en": 7.7,
+       "en": 5.17,
        "dura": 0.95,
        "ano": 1852,
        "peso": "pesado"
       },
       {
-       "en": 11.92,
+       "en": 8.59,
        "dura": 0.95,
        "ano": 1852,
        "peso": "pesado"
       },
       {
-       "en": 16.11,
+       "en": 11.67,
        "dura": 1.0,
        "ano": 1851,
        "peso": "pesado"
       },
       {
-       "en": 26.21,
+       "en": 19.89,
        "dura": 0.95,
        "ano": 1852,
        "peso": "pesado"
       },
       {
-       "en": 33.79,
+       "en": 25.91,
        "dura": 0.95,
        "ano": 1851,
        "peso": "pesado"
       },
       {
-       "en": 39.84,
+       "en": 30.77,
        "dura": 1.8,
        "ano": 1851,
        "peso": "pesado"
@@ -569,42 +569,42 @@
     },
     "hitos": {
      "h-aviso-plazo-novoa": {
-      "en": 8.35,
+      "en": 5.82,
       "etiqueta": true,
       "foco": [
        [
-        8.35,
-        17.35
+        5.82,
+        14.82
        ]
       ]
      },
      "h-aprobacion-novoa": {
-      "en": 12.57,
+      "en": 9.24,
       "etiqueta": true,
       "foco": [
        [
-        12.57,
-        21.57
+        9.24,
+        18.24
        ]
       ]
      },
      "h-saldo-1851": {
-      "en": 34.54,
+      "en": 26.66,
       "etiqueta": true,
       "foco": [
        [
-        34.54,
-        43.54
+        26.66,
+        35.66
        ]
       ]
      },
      "h-saldo-1852": {
-      "en": 35.65,
+      "en": 27.8,
       "etiqueta": true,
       "foco": [
        [
-        35.65,
-        44.65
+        27.8,
+        36.8
        ]
       ]
      }
@@ -616,13 +616,13 @@
       "x": 750,
       "y": 640,
       "ancho": 210,
-      "en": 0.1,
+      "en": 0.4,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
       "rot": -1.5,
       "atenua": [
        [
-        16.11,
-        44.44
+        11.67,
+        35.37
        ]
       ]
      },
@@ -632,13 +632,13 @@
       "x": 1120,
       "y": 640,
       "ancho": 210,
-      "en": 3.59,
+      "en": 3.0,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-elias.png",
       "rot": 1.5,
       "atenua": [
        [
-        26.21,
-        44.44
+        19.89,
+        35.37
        ]
       ]
      },
@@ -648,7 +648,7 @@
       "x": 930,
       "y": 920,
       "ancho": 360,
-      "en": 8.45,
+      "en": 5.92,
       "titulo": "FUERA DE PLAZO",
       "texto": "EL RECLAMO YA VENCIÓ",
       "tam": 28,
@@ -658,8 +658,8 @@
       "alto": 101,
       "atenua": [
        [
-        26.21,
-        44.44
+        25.91,
+        35.37
        ]
       ]
      },
@@ -669,15 +669,15 @@
       "x": 660,
       "y": 940,
       "ancho": 120,
-      "en": 8.75,
+      "en": 6.22,
       "src": "compartido/imagenes/expediente/recortes/reloj-bolsillo.png",
       "prop": 0.704,
       "z": 60,
       "rot": -6,
       "atenua": [
        [
-        26.21,
-        44.44
+        25.91,
+        35.37
        ]
       ]
      },
@@ -687,7 +687,7 @@
       "x": 1410,
       "y": 953,
       "ancho": 340,
-      "en": 12.67,
+      "en": 9.34,
       "titulo": "EL EXPEDIENTE",
       "texto": [
        "SUMA APROBADA: ________"
@@ -699,12 +699,12 @@
       "sello": {
        "texto": "APROBADO",
        "clase": "estado",
-       "en": 12.97
+       "en": 9.64
       },
       "atenua": [
        [
-        33.79,
-        39.84
+        25.91,
+        30.77
        ]
       ]
      },
@@ -714,14 +714,14 @@
       "x": 1700,
       "y": 1170,
       "ancho": 300,
-      "en": 14.47,
+      "en": 10.72,
       "texto": "LO PEDIDO",
       "tam": 28,
       "rot": -1,
       "atenua": [
        [
-        26.21,
-        44.44
+        25.91,
+        35.37
        ]
       ]
      },
@@ -731,20 +731,14 @@
       "x": 420,
       "y": 1170,
       "ancho": 520,
-      "en": 16.86,
+      "en": 12.42,
       "titulo": "¿CÓMO SE INFLÓ LA DEUDA?",
       "texto": "JUSTO CUANDO HABÍA CON QUÉ PAGARLA",
       "sub": "LA PREGUNTA DEL EPISODIO",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.2,
-      "alto": 211,
-      "atenua": [
-       [
-        26.21,
-        33.79
-       ]
-      ]
+      "alto": 211
      },
      {
       "id": "SACO",
@@ -752,15 +746,15 @@
       "x": 1740,
       "y": 880,
       "ancho": 170,
-      "en": 22.02,
+      "en": 16.64,
       "src": "videos/003-la-deuda-defraudada/imagenes/v5/utileria/saco-guano-abierto.png",
       "prop": 1.055,
       "z": 60,
       "rot": -3,
       "atenua": [
        [
-        33.79,
-        44.44
+        25.91,
+        35.37
        ]
       ]
      },
@@ -770,7 +764,7 @@
       "x": 1040,
       "y": 1420,
       "ancho": 170,
-      "en": 34.54,
+      "en": 26.66,
       "src": "videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
       "prop": 0.851,
       "z": 50
@@ -781,7 +775,7 @@
       "x": 1040,
       "y": 1570,
       "ancho": 300,
-      "en": 34.74,
+      "en": 26.86,
       "texto": "1851 · 5 MILLONES DE PESOS",
       "tam": 28,
       "rot": -1
@@ -792,7 +786,7 @@
       "x": 1230,
       "y": 1360,
       "ancho": 372,
-      "en": 35.65,
+      "en": 27.8,
       "src": "videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
       "prop": 0.851,
       "z": 50
@@ -803,7 +797,7 @@
       "x": 1230,
       "y": 1690,
       "ancho": 420,
-      "en": 35.85,
+      "en": 28.0,
       "texto": [
        "1852 · 24 MILLONES DE PESOS",
        "DEUDA INTERNA RECONOCIDA"
@@ -820,7 +814,7 @@
       "x": 1600,
       "y": 1440,
       "ancho": 160,
-      "en": 26.96,
+      "en": 20.64,
       "src": "videos/003-la-deuda-defraudada/imagenes/v5/utileria/folio-reclamo.png",
       "prop": 1.058,
       "z": 70,
@@ -848,12 +842,12 @@
       ],
       "tipo": "dinero",
       "texto": "MÁS DE LO PEDIDO",
-      "en": 14.87,
+      "en": 11.12,
       "lado": 1,
       "foco": [
        [
-        14.87,
-        20.87
+        11.12,
+        17.12
        ]
       ],
       "pos": 0.32,
@@ -870,12 +864,12 @@
       ],
       "tipo": "dinero",
       "texto": "",
-      "en": 22.42,
+      "en": 17.04,
       "lado": 1,
       "foco": [
        [
-        22.42,
-        27.42
+        17.04,
+        22.04
        ]
       ]
      }
@@ -891,34 +885,34 @@
     },
     "sfx": [
      {
-      "en": 8.6,
+      "en": 6.07,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 12.82,
+      "en": 9.49,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 14.87,
+      "en": 11.12,
       "nombre": "pluma",
       "volumen": 0.25,
       "dura": 0.9
      },
      {
-      "en": 22.42,
+      "en": 17.04,
       "nombre": "pluma",
       "volumen": 0.25,
       "dura": 0.9
      },
      {
-      "en": 34.79,
+      "en": 26.91,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 35.9,
+      "en": 28.05,
       "nombre": "hoja",
       "volumen": 0.25
      }
@@ -930,11 +924,11 @@
    "audio": {},
    "voz_respiros": [
     {
-     "en": 24.49,
+     "en": 18.39,
      "dura": 1.0
     },
     {
-     "en": 37.84,
+     "en": 29.055,
      "dura": 2.0
     }
    ]
@@ -943,7 +937,7 @@
    "id": "s01",
    "seccion": "I · por qué justo entonces: el guano y la ley",
    "componente": "Riel",
-   "duracion_s": 186.98,
+   "duracion_s": 139.083,
    "cola_s": 2.0,
    "intensidad": 3,
    "cambio": "de «el guano resolvió las deudas» a «el guano les puso precio a unos papeles que no valían nada, y el gobierno que iba a aprobarlos lo presidía un hombre con gastos que no podía cubrir»",
@@ -1338,7 +1332,7 @@
     },
     "tomas": [
      {
-      "en": 1.26,
+      "en": 1.16,
       "dura": 1.4,
       "x": 1255,
       "y": 1545,
@@ -1347,7 +1341,7 @@
       "motivo": "«no era un préstamo nuevo: eran papeles viejos»: la cámara entra, `pesado`, en el folio polvoriento del gancho"
      },
      {
-      "en": 10.79,
+      "en": 8.09,
       "dura": 0.95,
       "x": 478,
       "y": 369,
@@ -1356,7 +1350,7 @@
       "motivo": "va a lo que nombra la voz: GUERRA, ECH0, ELI0"
      },
      {
-      "en": 16.79,
+      "en": 12.81,
       "dura": 0.95,
       "x": 478,
       "y": 369,
@@ -1365,7 +1359,7 @@
       "motivo": "va a lo que nombra la voz: RECLAMO, GUERRA, ECH0"
      },
      {
-      "en": 34.72,
+      "en": 26.01,
       "dura": 0.95,
       "x": 727,
       "y": 638,
@@ -1374,7 +1368,7 @@
       "motivo": "va a lo que nombra la voz: DEPREC, ELI0, FUERA"
      },
      {
-      "en": 42.58,
+      "en": 31.11,
       "dura": 0.95,
       "x": 478,
       "y": 846,
@@ -1383,7 +1377,7 @@
       "motivo": "va a lo que nombra la voz: CHINCHA, DEPREC, ECH0"
      },
      {
-      "en": 52.29,
+      "en": 38.89,
       "dura": 1.25,
       "x": 460,
       "y": 1504.0,
@@ -1392,7 +1386,7 @@
       "motivo": "entra en la foto «LAS ISLAS DE CHINCHA», que cobra vida (transición 1)"
      },
      {
-      "en": 67.8,
+      "en": 51.26,
       "dura": 1.3,
       "x": 812,
       "y": 1381,
@@ -1401,7 +1395,7 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CHINCHA, PREG, T51"
      },
      {
-      "en": 91.18,
+      "en": 68.57,
       "dura": 0.95,
       "x": 459,
       "y": 1310,
@@ -1410,7 +1404,7 @@
       "motivo": "va a lo que nombra la voz: DEUDAINT, PREG, V_CHINCHA"
      },
      {
-      "en": 105.26,
+      "en": 79.73,
       "dura": 0.95,
       "x": 828,
       "y": 677,
@@ -1419,16 +1413,16 @@
       "motivo": "va a lo que nombra la voz: CASTILLA, LEY"
      },
      {
-      "en": 114.64,
+      "en": 85.87,
       "dura": 0.95,
-      "x": 507,
-      "y": 638,
-      "escala": 0.722,
+      "x": 688,
+      "y": 578,
+      "escala": 1.073,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: EXPED, LEY, CHINCHA"
+      "motivo": "va a lo que nombra la voz: EXPED, LEY, CASTILLA"
      },
      {
-      "en": 122.18,
+      "en": 91.61,
       "dura": 0.95,
       "x": 1108,
       "y": 1258,
@@ -1437,7 +1431,7 @@
       "motivo": "va a lo que nombra la voz: CONSOL, T51, T52"
      },
      {
-      "en": 126.78,
+      "en": 95.33,
       "dura": 0.95,
       "x": 212,
       "y": 1263,
@@ -1446,7 +1440,7 @@
       "motivo": "va a lo que nombra la voz: PLAZO, PREG, V_CHINCHA"
      },
      {
-      "en": 134.23,
+      "en": 100.95,
       "dura": 0.95,
       "x": 447,
       "y": 1340,
@@ -1455,7 +1449,7 @@
       "motivo": "va a lo que nombra la voz: VALE, PLAZO"
      },
      {
-      "en": 147.82,
+      "en": 110.13,
       "dura": 0.95,
       "x": 2320,
       "y": 365,
@@ -1464,7 +1458,7 @@
       "motivo": "va a lo que nombra la voz: QUIROZ"
      },
      {
-      "en": 153.53,
+      "en": 114.15,
       "dura": 0.95,
       "x": 785,
       "y": 1638,
@@ -1473,16 +1467,16 @@
       "motivo": "va a lo que nombra la voz: MIDAS, T52, V_CHINCHA"
      },
      {
-      "en": 162.55,
+      "en": 120.71,
       "dura": 0.95,
-      "x": 675,
-      "y": 539,
-      "escala": 0.832,
+      "x": 755,
+      "y": 864,
+      "escala": 0.6,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CARGO_E, ECH0, ELI0"
+      "motivo": "va a lo que nombra la voz: CARGO_E, MIDAS, EXPED"
      },
      {
-      "en": 167.52,
+      "en": 124.85,
       "dura": 0.95,
       "x": 1454,
       "y": 1482,
@@ -1491,25 +1485,25 @@
       "motivo": "va a lo que nombra la voz: GASTO, T51, T52"
      },
      {
-      "en": 176.89,
+      "en": 131.31,
       "dura": 0.95,
       "x": 792,
       "y": 864,
       "escala": 0.6,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CLAY, CASAS, ECH0"
+      "motivo": "va a lo que nombra la voz: CLAY, CASAS, GASTO"
      },
      {
-      "en": 186.2,
+      "en": 138.25,
       "dura": 0.95,
-      "x": 1624,
-      "y": 1926,
-      "escala": 1.3,
+      "x": 792,
+      "y": 864,
+      "escala": 0.6,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CITA_C, CASAS"
+      "motivo": "va a lo que nombra la voz: CITA_C, CLAY, CASAS"
      },
      {
-      "en": 195.38,
+      "en": 147.48,
       "dura": 2.0,
       "x": 792,
       "y": 864,
@@ -1522,121 +1516,121 @@
      "ano": 1851,
      "mueve": [
       {
-       "en": 1.26,
+       "en": 1.16,
        "dura": 1.4,
        "ano": 1852,
        "peso": "pesado"
       },
       {
-       "en": 10.79,
+       "en": 8.09,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 16.79,
+       "en": 12.81,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 34.72,
+       "en": 26.01,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 42.58,
+       "en": 31.11,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 52.29,
+       "en": 38.89,
        "dura": 1.25,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 67.8,
+       "en": 51.26,
        "dura": 1.3,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 91.18,
+       "en": 68.57,
        "dura": 0.95,
        "ano": 1850,
        "peso": "pesado"
       },
       {
-       "en": 105.26,
+       "en": 79.73,
        "dura": 0.95,
        "ano": 1850,
        "peso": "pesado"
       },
       {
-       "en": 114.64,
+       "en": 85.87,
        "dura": 0.95,
        "ano": 1850,
        "peso": "pesado"
       },
       {
-       "en": 122.18,
+       "en": 91.61,
        "dura": 0.95,
        "ano": 1850,
        "peso": "pesado"
       },
       {
-       "en": 126.78,
+       "en": 95.33,
        "dura": 0.95,
        "ano": 1850,
        "peso": "pesado"
       },
       {
-       "en": 134.23,
+       "en": 100.95,
        "dura": 0.95,
        "ano": 1851,
        "peso": "pesado"
       },
       {
-       "en": 147.82,
+       "en": 110.13,
        "dura": 0.95,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 153.53,
+       "en": 114.15,
        "dura": 0.95,
        "ano": 1851,
        "peso": "pesado"
       },
       {
-       "en": 162.55,
+       "en": 120.71,
        "dura": 0.95,
        "ano": 1851,
        "peso": "pesado"
       },
       {
-       "en": 167.52,
+       "en": 124.85,
        "dura": 0.95,
        "ano": 1851,
        "peso": "pesado"
       },
       {
-       "en": 176.89,
+       "en": 131.31,
        "dura": 0.95,
        "ano": 1851,
        "peso": "pesado"
       },
       {
-       "en": 186.2,
+       "en": 138.25,
        "dura": 0.95,
        "ano": 1851,
        "peso": "pesado"
       },
       {
-       "en": 195.38,
+       "en": 147.48,
        "dura": 2.0,
        "ano": 1850,
        "peso": "pesado"
@@ -1660,7 +1654,7 @@
       "foco": [
        [
         -1,
-        0.7
+        1.29
        ]
       ]
      },
@@ -1670,47 +1664,47 @@
       "foco": [
        [
         -1,
-        1.21
+        2.43
        ]
       ]
      },
      "h-arreglo-londres": {
-      "en": 80.34,
+      "en": 61.72,
       "etiqueta": true,
       "foco": [
        [
-        80.34,
-        89.34
+        61.72,
+        70.72
        ]
       ]
      },
      "h-ley-consolidacion": {
-      "en": 108.3,
+      "en": 82.14,
       "etiqueta": true,
       "foco": [
        [
-        108.3,
-        117.3
+        82.14,
+        91.14
        ]
       ]
      },
      "h-echenique-asume": {
-      "en": 163.1,
+      "en": 121.26,
       "etiqueta": true,
       "foco": [
        [
-        163.1,
-        172.1
+        121.26,
+        130.26
        ]
       ]
      },
      "h-testimonio-clay": {
-      "en": 174.78,
+      "en": 130.26,
       "etiqueta": true,
       "foco": [
        [
-        174.78,
-        183.78
+        130.26,
+        139.26
        ]
       ]
      }
@@ -1729,11 +1723,11 @@
       "atenua": [
        [
         -1,
-        10.79
+        8.09
        ],
        [
-        34.72,
-        199.98
+        26.01,
+        152.08
        ]
       ]
      },
@@ -1749,11 +1743,11 @@
       "atenua": [
        [
         -1,
-        10.79
+        8.09
        ],
        [
-        67.8,
-        199.98
+        51.26,
+        152.08
        ]
       ]
      },
@@ -1774,11 +1768,11 @@
       "atenua": [
        [
         -1,
-        34.72
+        26.01
        ],
        [
-        42.58,
-        199.98
+        31.11,
+        152.08
        ]
       ]
      },
@@ -1796,19 +1790,19 @@
       "atenua": [
        [
         -1,
-        42.58
+        31.11
        ],
        [
-        67.8,
-        91.18
+        51.26,
+        68.57
        ],
        [
-        105.26,
-        114.64
+        79.73,
+        91.61
        ],
        [
-        134.23,
-        199.98
+        100.95,
+        152.08
        ]
       ]
      },
@@ -1834,12 +1828,12 @@
       },
       "atenua": [
        [
-        1.26,
-        34.72
+        1.16,
+        26.01
        ],
        [
-        42.58,
-        199.98
+        31.11,
+        152.08
        ]
       ]
      },
@@ -1856,7 +1850,7 @@
       "atenua": [
        [
         -1,
-        199.98
+        152.08
        ]
       ]
      },
@@ -1876,16 +1870,16 @@
       "alto": 211,
       "atenua": [
        [
-        1.26,
-        34.72
+        1.16,
+        26.01
        ],
        [
-        42.58,
-        67.8
+        31.11,
+        51.26
        ],
        [
-        91.18,
-        199.98
+        68.57,
+        152.08
        ]
       ]
      },
@@ -1903,15 +1897,11 @@
       "atenua": [
        [
         -1,
-        147.82
+        110.13
        ],
        [
-        153.53,
-        176.89
-       ],
-       [
-        186.2,
-        199.98
+        114.15,
+        152.08
        ]
       ]
      },
@@ -1927,12 +1917,12 @@
       "z": 50,
       "atenua": [
        [
-        1.26,
-        134.23
+        1.16,
+        100.95
        ],
        [
-        147.82,
-        195.38
+        110.13,
+        147.48
        ]
       ]
      },
@@ -1949,23 +1939,23 @@
       "atenua": [
        [
         0.0,
-        1.26
+        1.16
        ],
        [
-        10.79,
-        67.8
+        8.09,
+        51.26
        ],
        [
-        105.26,
-        122.18
+        79.73,
+        91.61
        ],
        [
-        126.78,
-        167.52
+        95.33,
+        124.85
        ],
        [
-        176.89,
-        199.98
+        131.31,
+        152.08
        ]
       ]
      },
@@ -1981,12 +1971,12 @@
       "z": 50,
       "atenua": [
        [
-        1.26,
-        134.23
+        1.16,
+        100.95
        ],
        [
-        147.82,
-        195.38
+        110.13,
+        147.48
        ]
       ]
      },
@@ -2009,27 +1999,27 @@
       "atenua": [
        [
         0.0,
-        1.26
+        1.16
        ],
        [
-        10.79,
-        67.8
+        8.09,
+        51.26
        ],
        [
-        105.26,
-        122.18
+        79.73,
+        91.61
        ],
        [
-        126.78,
-        153.53
+        95.33,
+        114.15
        ],
        [
-        162.55,
-        167.52
+        120.71,
+        124.85
        ],
        [
-        176.89,
-        199.98
+        131.31,
+        152.08
        ]
       ]
      },
@@ -2050,16 +2040,16 @@
       ],
       "atenua": [
        [
-        10.79,
-        122.18
+        8.09,
+        91.61
        ],
        [
-        126.78,
-        167.52
+        95.33,
+        120.71
        ],
        [
-        176.89,
-        199.98
+        131.31,
+        152.08
        ]
       ]
      },
@@ -2069,7 +2059,7 @@
       "x": -70,
       "y": 640,
       "ancho": 400,
-      "en": 11.54,
+      "en": 8.84,
       "titulo": "GUERRA DE INDEPENDENCIA",
       "texto": "EXPROPIACIONES Y PRÉSTAMOS FORZOSOS",
       "tam": 28,
@@ -2078,12 +2068,12 @@
       "alto": 159,
       "atenua": [
        [
-        34.72,
-        42.58
+        26.01,
+        31.11
        ],
        [
-        67.8,
-        199.98
+        51.26,
+        152.08
        ]
       ]
      },
@@ -2093,7 +2083,7 @@
       "x": 400,
       "y": 650,
       "ancho": 340,
-      "en": 17.54,
+      "en": 13.56,
       "titulo": "RECLAMO",
       "texto": "EJEMPLO: EL GANADO QUE SE LLEVÓ EL EJÉRCITO",
       "sub": "BONILLA, PP. 20-21",
@@ -2103,16 +2093,12 @@
       "alto": 147,
       "atenua": [
        [
-        34.72,
-        42.58
+        26.01,
+        31.11
        ],
        [
-        67.8,
-        162.55
-       ],
-       [
-        167.52,
-        199.98
+        51.26,
+        152.08
        ]
       ]
      },
@@ -2122,7 +2108,7 @@
       "x": 540,
       "y": 900,
       "ancho": 380,
-      "en": 17.64,
+      "en": 13.66,
       "src": "compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-01.png",
       "prop": 0.5,
       "z": 45,
@@ -2154,96 +2140,92 @@
         "dy": 65,
         "w": 236,
         "voltea": false,
-        "arranca": 18.37,
+        "arranca": 14.39,
         "pausas": [
          [
-          34.72,
-          35.67
+          26.01,
+          26.96
          ],
          [
-          42.58,
-          43.53
+          31.11,
+          32.06
          ],
          [
-          52.29,
-          53.54
+          38.89,
+          40.14
          ],
          [
-          67.8,
-          69.1
+          51.26,
+          52.56
          ],
          [
-          91.18,
-          92.13
+          68.57,
+          69.52
          ],
          [
-          105.26,
-          106.21
+          79.73,
+          80.68
          ],
          [
-          114.64,
-          115.59
+          85.87,
+          86.82
          ],
          [
-          122.18,
-          123.13
+          91.61,
+          92.56
          ],
          [
-          126.78,
-          127.73
+          95.33,
+          96.28
          ],
          [
-          134.23,
-          135.18
+          100.95,
+          101.9
          ],
          [
-          147.82,
-          148.77
+          110.13,
+          111.08
          ],
          [
-          153.53,
-          154.48
+          114.15,
+          115.1
          ],
          [
-          162.55,
-          163.5
+          120.71,
+          121.66
          ],
          [
-          167.52,
-          168.47
+          124.85,
+          125.8
          ],
          [
-          176.89,
-          177.84
+          131.31,
+          132.26
          ],
          [
-          186.2,
-          187.15
+          138.25,
+          139.2
          ],
          [
-          195.38,
-          197.38
+          147.48,
+          149.48
          ]
         ]
        }
       ],
-      "sale": 26.57,
+      "sale": 20.3,
       "atenua": [
        [
-        34.72,
-        105.26
+        26.01,
+        79.73
        ],
        [
-        122.18,
-        126.78
+        91.61,
+        95.33
        ],
        [
-        134.23,
-        162.55
-       ],
-       [
-        167.52,
-        195.38
+        100.95,
+        147.48
        ]
       ]
      },
@@ -2253,15 +2235,15 @@
       "x": -70,
       "y": 920,
       "ancho": 170,
-      "en": 35.27,
+      "en": 26.56,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
       "prop": 0.705,
       "z": 55,
       "rot": -5,
       "atenua": [
        [
-        67.8,
-        199.98
+        51.26,
+        152.08
        ]
       ]
      },
@@ -2271,19 +2253,15 @@
       "x": 210,
       "y": 810,
       "ancho": 420,
-      "en": 35.47,
+      "en": 26.76,
       "texto": "BILLETES «EXTREMADAMENTE DEPRECIADOS»",
       "tam": 28,
       "rot": -1,
       "ref": "Q, P. 169",
       "atenua": [
        [
-        67.8,
-        162.55
-       ],
-       [
-        167.52,
-        199.98
+        51.26,
+        152.08
        ]
       ]
      },
@@ -2293,7 +2271,7 @@
       "x": 890,
       "y": 1060,
       "ancho": 360,
-      "en": 43.33,
+      "en": 31.86,
       "titulo": "ISLAS DE CHINCHA",
       "texto": "FRENTE A PISCO",
       "sub": "CANCINO (1950)",
@@ -2302,16 +2280,16 @@
       "alto": 121,
       "atenua": [
        [
-        67.8,
-        91.18
+        51.26,
+        68.57
        ],
        [
-        105.26,
-        114.64
+        79.73,
+        91.61
        ],
        [
-        134.23,
-        199.98
+        100.95,
+        152.08
        ]
       ]
      },
@@ -2321,7 +2299,7 @@
       "x": 460,
       "y": 1520,
       "ancho": 640,
-      "en": 51.79,
+      "en": 38.39,
       "pie": "LAS ISLAS DE CHINCHA",
       "mesa": {
        "fondo": "#1c1b19",
@@ -2351,7 +2329,7 @@
          "x": 560,
          "y": 765,
          "w": 254,
-         "en": 51.94,
+         "en": 38.54,
          "entra": "aparece",
          "z": 0.3,
          "cuadros": {
@@ -2373,67 +2351,67 @@
           "desfase": 5,
           "bucle": true,
           "semilla": 1,
-          "arranca": 51.97,
+          "arranca": 38.57,
           "pausas": [
            [
-            52.29,
-            53.89
+            38.89,
+            40.49
            ],
            [
-            67.8,
-            69.1
+            51.26,
+            52.56
            ],
            [
-            91.18,
-            92.13
+            68.57,
+            69.52
            ],
            [
-            105.26,
-            106.21
+            79.73,
+            80.68
            ],
            [
-            114.64,
-            115.59
+            85.87,
+            86.82
            ],
            [
-            122.18,
-            123.13
+            91.61,
+            92.56
            ],
            [
-            126.78,
-            127.73
+            95.33,
+            96.28
            ],
            [
-            134.23,
-            135.18
+            100.95,
+            101.9
            ],
            [
-            147.82,
-            148.77
+            110.13,
+            111.08
            ],
            [
-            153.53,
-            154.48
+            114.15,
+            115.1
            ],
            [
-            162.55,
-            163.5
+            120.71,
+            121.66
            ],
            [
-            167.52,
-            168.47
+            124.85,
+            125.8
            ],
            [
-            176.89,
-            177.84
+            131.31,
+            132.26
            ],
            [
-            186.2,
-            187.15
+            138.25,
+            139.2
            ],
            [
-            195.38,
-            197.38
+            147.48,
+            149.48
            ]
           ]
          },
@@ -2446,7 +2424,7 @@
          "x": 940,
          "y": 765,
          "w": 377,
-         "en": 52.24,
+         "en": 38.84,
          "entra": "aparece",
          "z": 0.3,
          "cuadros": {
@@ -2464,67 +2442,67 @@
           "desfase": 2,
           "bucle": true,
           "semilla": 2,
-          "arranca": 52.31,
+          "arranca": 38.91,
           "pausas": [
            [
-            52.31,
-            53.89
+            38.91,
+            40.49
            ],
            [
-            67.8,
-            69.1
+            51.26,
+            52.56
            ],
            [
-            91.18,
-            92.13
+            68.57,
+            69.52
            ],
            [
-            105.26,
-            106.21
+            79.73,
+            80.68
            ],
            [
-            114.64,
-            115.59
+            85.87,
+            86.82
            ],
            [
-            122.18,
-            123.13
+            91.61,
+            92.56
            ],
            [
-            126.78,
-            127.73
+            95.33,
+            96.28
            ],
            [
-            134.23,
-            135.18
+            100.95,
+            101.9
            ],
            [
-            147.82,
-            148.77
+            110.13,
+            111.08
            ],
            [
-            153.53,
-            154.48
+            114.15,
+            115.1
            ],
            [
-            162.55,
-            163.5
+            120.71,
+            121.66
            ],
            [
-            167.52,
-            168.47
+            124.85,
+            125.8
            ],
            [
-            176.89,
-            177.84
+            131.31,
+            132.26
            ],
            [
-            186.2,
-            187.15
+            138.25,
+            139.2
            ],
            [
-            195.38,
-            197.38
+            147.48,
+            149.48
            ]
           ]
          },
@@ -2537,7 +2515,7 @@
          "x": 1300,
          "y": 765,
          "w": 385,
-         "en": 52.54,
+         "en": 39.14,
          "entra": "aparece",
          "z": 0.3,
          "cuadros": {
@@ -2555,67 +2533,67 @@
           "desfase": 7,
           "bucle": true,
           "semilla": 3,
-          "arranca": 52.64,
+          "arranca": 39.24,
           "pausas": [
            [
-            52.64,
-            53.89
+            39.24,
+            40.49
            ],
            [
-            67.8,
-            69.1
+            51.26,
+            52.56
            ],
            [
-            91.18,
-            92.13
+            68.57,
+            69.52
            ],
            [
-            105.26,
-            106.21
+            79.73,
+            80.68
            ],
            [
-            114.64,
-            115.59
+            85.87,
+            86.82
            ],
            [
-            122.18,
-            123.13
+            91.61,
+            92.56
            ],
            [
-            126.78,
-            127.73
+            95.33,
+            96.28
            ],
            [
-            134.23,
-            135.18
+            100.95,
+            101.9
            ],
            [
-            147.82,
-            148.77
+            110.13,
+            111.08
            ],
            [
-            153.53,
-            154.48
+            114.15,
+            115.1
            ],
            [
-            162.55,
-            163.5
+            120.71,
+            121.66
            ],
            [
-            167.52,
-            168.47
+            124.85,
+            125.8
            ],
            [
-            176.89,
-            177.84
+            131.31,
+            132.26
            ],
            [
-            186.2,
-            187.15
+            138.25,
+            139.2
            ],
            [
-            195.38,
-            197.38
+            147.48,
+            149.48
            ]
           ]
          },
@@ -2628,7 +2606,7 @@
          "x": 1650,
          "y": 766,
          "w": 471,
-         "en": 52.84,
+         "en": 39.44,
          "entra": "aparece",
          "z": 0.3,
          "cuadros": {
@@ -2646,67 +2624,67 @@
           "desfase": 4,
           "bucle": true,
           "semilla": 4,
-          "arranca": 52.97,
+          "arranca": 39.57,
           "pausas": [
            [
-            52.97,
-            53.89
+            39.57,
+            40.49
            ],
            [
-            67.8,
-            69.1
+            51.26,
+            52.56
            ],
            [
-            91.18,
-            92.13
+            68.57,
+            69.52
            ],
            [
-            105.26,
-            106.21
+            79.73,
+            80.68
            ],
            [
-            114.64,
-            115.59
+            85.87,
+            86.82
            ],
            [
-            122.18,
-            123.13
+            91.61,
+            92.56
            ],
            [
-            126.78,
-            127.73
+            95.33,
+            96.28
            ],
            [
-            134.23,
-            135.18
+            100.95,
+            101.9
            ],
            [
-            147.82,
-            148.77
+            110.13,
+            111.08
            ],
            [
-            153.53,
-            154.48
+            114.15,
+            115.1
            ],
            [
-            162.55,
-            163.5
+            120.71,
+            121.66
            ],
            [
-            167.52,
-            168.47
+            124.85,
+            125.8
            ],
            [
-            176.89,
-            177.84
+            131.31,
+            132.26
            ],
            [
-            186.2,
-            187.15
+            138.25,
+            139.2
            ],
            [
-            195.38,
-            197.38
+            147.48,
+            149.48
            ]
           ]
          },
@@ -2721,7 +2699,7 @@
        },
        "camara": [
         {
-         "en": 52.29,
+         "en": 38.89,
          "dura": 1.6,
          "x": 975,
          "y": 545,
@@ -2732,16 +2710,16 @@
       },
       "atenua": [
        [
-        105.26,
-        122.18
+        79.73,
+        91.61
        ],
        [
-        134.23,
-        153.53
+        100.95,
+        114.15
        ],
        [
-        162.55,
-        199.98
+        120.71,
+        152.08
        ]
       ]
      },
@@ -2751,7 +2729,7 @@
       "x": -220,
       "y": 1170,
       "ancho": 520,
-      "en": 91.93,
+      "en": 69.32,
       "texto": [
        "DEUDA INTERNA:",
        "LA QUE EL ESTADO TENÍA CON GENTE DEL PAÍS"
@@ -2761,16 +2739,16 @@
       "rot": -1,
       "atenua": [
        [
-        105.26,
-        114.64
+        79.73,
+        95.33
        ],
        [
-        122.18,
-        126.78
+        100.95,
+        120.71
        ],
        [
-        134.23,
-        199.98
+        124.85,
+        152.08
        ]
       ]
      },
@@ -2780,7 +2758,7 @@
       "x": 380,
       "y": 940,
       "ancho": 380,
-      "en": 108.4,
+      "en": 82.24,
       "titulo": "16 DE MARZO DE 1850",
       "texto": "LEY DE CONSOLIDACIÓN",
       "tam": 28,
@@ -2789,16 +2767,12 @@
       "alto": 133,
       "atenua": [
        [
-        122.18,
-        126.78
+        91.61,
+        95.33
        ],
        [
-        134.23,
-        162.55
-       ],
-       [
-        167.52,
-        195.38
+        100.95,
+        147.48
        ]
       ]
      },
@@ -2808,19 +2782,15 @@
       "x": 1360,
       "y": 640,
       "ancho": 210,
-      "en": 106.01,
+      "en": 80.48,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castilla.png",
       "pie": "CASTILLA · 1845-1851",
       "rot": 2,
       "pieTam": 17,
       "atenua": [
        [
-        122.18,
-        162.55
-       ],
-       [
-        167.52,
-        199.98
+        91.61,
+        152.08
        ]
       ]
      },
@@ -2830,7 +2800,7 @@
       "x": 460,
       "y": 270,
       "ancho": 340,
-      "en": 115.39,
+      "en": 86.62,
       "titulo": "EXPEDIENTE",
       "texto": [
        "EL RECLAMO, EN UNA CARPETA ATADA"
@@ -2840,8 +2810,12 @@
       "alto": 111,
       "atenua": [
        [
-        126.78,
-        195.38
+        100.95,
+        120.71
+       ],
+       [
+        124.85,
+        147.48
        ]
       ]
      },
@@ -2851,7 +2825,7 @@
       "x": 1760,
       "y": 1270,
       "ancho": 560,
-      "en": 122.93,
+      "en": 92.36,
       "texto": [
        "CONSOLIDAR: REVISAR UN RECLAMO VIEJO",
        "Y FIJAR CUÁNTO RECONOCE EL ESTADO"
@@ -2861,12 +2835,12 @@
       "ref": "Q, PP. 169-170",
       "atenua": [
        [
-        134.23,
-        167.52
+        110.13,
+        120.71
        ],
        [
-        176.89,
-        199.98
+        131.31,
+        152.08
        ]
       ]
      },
@@ -2876,7 +2850,7 @@
       "x": -20,
       "y": 1330,
       "ancho": 320,
-      "en": 127.53,
+      "en": 96.08,
       "texto": "PLAZO OFICIAL",
       "tam": 28,
       "filete": "#b3261e",
@@ -2884,8 +2858,8 @@
       "ref": "Q, P. 171",
       "atenua": [
        [
-        147.82,
-        199.98
+        110.13,
+        152.08
        ]
       ]
      },
@@ -2895,7 +2869,7 @@
       "x": 970,
       "y": 1290,
       "ancho": 300,
-      "en": 134.98,
+      "en": 101.7,
       "src": "videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale.png",
       "aspecto": 1.392,
       "pie": "OBLIGACIÓN DEL ESTADO · GANA INTERESES",
@@ -2904,8 +2878,8 @@
       "alto": 261,
       "atenua": [
        [
-        147.82,
-        195.38
+        114.15,
+        147.48
        ]
       ]
      },
@@ -2915,14 +2889,14 @@
       "x": 1720,
       "y": 640,
       "ancho": 190,
-      "en": 148.57,
+      "en": 110.88,
       "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
       "origen": 1024,
       "pie": "ALFONSO QUIROZ",
       "rot": 1.5,
       "expresiones": [
        {
-        "en": 148.57,
+        "en": 110.88,
         "src": "compartido/imagenes/expediente/expresiones/v7/quiroz/quiroz-01-neutral.png",
         "origen": 965,
         "recorte": {
@@ -2935,12 +2909,8 @@
       ],
       "atenua": [
        [
-        162.55,
-        176.89
-       ],
-       [
-        186.2,
-        199.98
+        120.71,
+        152.08
        ]
       ]
      },
@@ -2950,7 +2920,7 @@
       "x": 510,
       "y": 1810,
       "ancho": 640,
-      "en": 154.28,
+      "en": 114.9,
       "texto": [
        "«EL TOQUE DE MIDAS DE LA CONSOLIDACIÓN»",
        "MIDAS: EL REY DEL MITO QUE VOLVÍA ORO LO QUE TOCABA"
@@ -2961,12 +2931,8 @@
       "ref": "Q, P. 170",
       "atenua": [
        [
-        167.52,
-        176.89
-       ],
-       [
-        186.2,
-        195.38
+        124.85,
+        131.31
        ]
       ]
      },
@@ -2976,15 +2942,15 @@
       "x": 420,
       "y": 510,
       "ancho": 330,
-      "en": 163.3,
+      "en": 121.46,
       "texto": "PRESIDENTE · 1851-1855",
       "tam": 28,
       "rot": -1,
       "ref": "Q, P. 551",
       "atenua": [
        [
-        186.2,
-        199.98
+        147.48,
+        152.08
        ]
       ]
      },
@@ -2994,7 +2960,7 @@
       "x": 1900,
       "y": 1440,
       "ancho": 380,
-      "en": 168.27,
+      "en": 125.6,
       "titulo": "GASTÓ EN LA ELECCIÓN",
       "texto": "MÁS DE LO QUE PODÍA GANAR COMO PRESIDENTE",
       "tam": 28,
@@ -3003,8 +2969,8 @@
       "alto": 159,
       "atenua": [
        [
-        186.2,
-        199.98
+        138.25,
+        152.08
        ]
       ]
      },
@@ -3014,7 +2980,7 @@
       "x": 2000,
       "y": 990,
       "ancho": 270,
-      "en": 177.64,
+      "en": 132.06,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-clay.png",
       "pie": "CLAY · DIPLOMÁTICO EE. UU.",
       "bando": "denuncio",
@@ -3027,7 +2993,7 @@
       "x": 1170,
       "y": 1850,
       "ancho": 400,
-      "en": 178.84,
+      "en": 133.5,
       "titulo": "CASAS DEL GUANO",
       "texto": "VENDEN EL GUANO Y ADELANTAN DINERO",
       "tam": 28,
@@ -3036,8 +3002,8 @@
       "alto": 127,
       "atenua": [
        [
-        195.38,
-        199.98
+        147.48,
+        152.08
        ]
       ]
      },
@@ -3047,7 +3013,7 @@
       "x": 1760,
       "y": 1850,
       "ancho": 600,
-      "en": 186.95,
+      "en": 139.0,
       "texto": [
        "«ASEGURAR LA INFLUENCIA DEL NUEVO PRESIDENTE",
        "MEDIANTE PRÉSTAMOS PERSONALES»"
@@ -3063,12 +3029,12 @@
       {
        "ano": 1849,
        "texto": "1849",
-       "en": 108.3
+       "en": 82.14
       },
       {
        "ano": 1850,
        "texto": "1850",
-       "en": 163.1
+       "en": 121.26
       }
      ],
      "cuentas": [
@@ -3076,7 +3042,7 @@
        "de": 1849,
        "a": 1851,
        "texto": "2 AÑOS",
-       "en": 163.5
+       "en": 121.66
       }
      ]
     },
@@ -3124,57 +3090,57 @@
      "oculto": [],
      "rotulos": [
       {
-       "desde": 52.29,
-       "hasta": 68.4,
+       "desde": 38.89,
+       "hasta": 51.86,
        "texto": "CHINCHA · EL GUANO"
       }
      ]
     },
     "sfx": [
      {
-      "en": 80.59,
+      "en": 61.97,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 108.55,
+      "en": 82.39,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 163.35,
+      "en": 121.51,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 175.03,
+      "en": 130.51,
       "nombre": "hoja",
       "volumen": 0.25
      }
     ],
     "rotulos": [],
-    "derivaFase": 43.467
+    "derivaFase": 34.4
    },
    "audio": {},
    "voz_respiros": [
     {
-     "en": 64.75,
+     "en": 48.21,
      "dura": 2.5
     },
     {
-     "en": 96.59,
+     "en": 72.29,
      "dura": 2.5
     },
     {
-     "en": 125.52,
+     "en": 93.36,
      "dura": 1.0
     },
     {
-     "en": 151.64,
+     "en": 111.26,
      "dura": 2.0
     },
     {
-     "en": 186.23,
+     "en": 138.802,
      "dura": 2.0
     }
    ]
@@ -3183,7 +3149,7 @@
    "id": "s02",
    "seccion": "I · por qué justo entonces: los dos huecos",
    "componente": "Riel",
-   "duracion_s": 112.82,
+   "duracion_s": 87.47,
    "cola_s": 2.0,
    "intensidad": 2,
    "cambio": "de «pagar las deudas es una buena idea» a «una buena idea con dos huecos, y lo que entró por ellos tiene un nombre: corrupción»",
@@ -3578,25 +3544,16 @@
     },
     "tomas": [
      {
-      "en": 11.79,
+      "en": 9.55,
       "dura": 0.95,
       "x": 265,
       "y": 2062,
       "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CIRC, MIDAS"
+      "motivo": "va a lo que nombra la voz: CIRC, LEY2, MIDAS"
      },
      {
-      "en": 14.57,
-      "dura": 0.95,
-      "x": 265,
-      "y": 2062,
-      "escala": 1.3,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: LEY2, CIRC, MIDAS"
-     },
-     {
-      "en": 20.45,
+      "en": 16.63,
       "dura": 0.95,
       "x": 469,
       "y": 1681,
@@ -3605,7 +3562,7 @@
       "motivo": "va a lo que nombra la voz: HUECO1, CIRC, LEY2"
      },
      {
-      "en": 27.17,
+      "en": 21.83,
       "dura": 0.95,
       "x": 1600,
       "y": 2250,
@@ -3614,7 +3571,7 @@
       "motivo": "va a lo que nombra la voz: HUECO2"
      },
      {
-      "en": 34.25,
+      "en": 27.81,
       "dura": 0.95,
       "x": 1609,
       "y": 1862,
@@ -3623,7 +3580,7 @@
       "motivo": "va a lo que nombra la voz: ESPEC, HUECO2"
      },
      {
-      "en": 50.79,
+      "en": 40.45,
       "dura": 0.95,
       "x": 1102,
       "y": 1744,
@@ -3632,34 +3589,25 @@
       "motivo": "va a lo que nombra la voz: SELLO2, CASAS, CITA_C"
      },
      {
-      "en": 76.89,
-      "dura": 0.95,
-      "x": 843,
-      "y": 2109,
-      "escala": 1.123,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: EJEMPLO, M1, M2"
-     },
-     {
-      "en": 84.59,
+      "en": 60.65,
       "dura": 0.95,
       "x": 840,
       "y": 2080,
       "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: M4, M1, M2"
+      "motivo": "va a lo que nombra la voz: EJEMPLO, M1, M2"
      },
      {
-      "en": 93.97,
+      "en": 74.77,
       "dura": 0.95,
-      "x": 1938,
-      "y": 814,
-      "escala": 1.23,
+      "x": 907,
+      "y": 864,
+      "escala": 0.6,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CORR, CASTILLA, QUIROZ"
+      "motivo": "va a lo que nombra la voz: CORR, M4, PREG"
      },
      {
-      "en": 118.12,
+      "en": 92.77,
       "dura": 2.0,
       "x": 907,
       "y": 1226,
@@ -3672,61 +3620,49 @@
      "ano": 1850,
      "mueve": [
       {
-       "en": 11.79,
+       "en": 9.55,
        "dura": 0.95,
        "ano": 1850,
        "peso": "pesado"
       },
       {
-       "en": 14.57,
+       "en": 16.63,
        "dura": 0.95,
        "ano": 1850,
        "peso": "pesado"
       },
       {
-       "en": 20.45,
+       "en": 21.83,
        "dura": 0.95,
        "ano": 1850,
        "peso": "pesado"
       },
       {
-       "en": 27.17,
-       "dura": 0.95,
-       "ano": 1850,
-       "peso": "pesado"
-      },
-      {
-       "en": 34.25,
+       "en": 27.81,
        "dura": 0.95,
        "ano": 1851,
        "peso": "pesado"
       },
       {
-       "en": 50.79,
+       "en": 40.45,
        "dura": 0.95,
        "ano": 1851,
        "peso": "pesado"
       },
       {
-       "en": 76.89,
+       "en": 60.65,
        "dura": 0.95,
        "ano": 1851,
        "peso": "pesado"
       },
       {
-       "en": 84.59,
-       "dura": 0.95,
-       "ano": 1851,
-       "peso": "pesado"
-      },
-      {
-       "en": 93.97,
+       "en": 74.77,
        "dura": 0.95,
        "ano": 1852,
        "peso": "pesado"
       },
       {
-       "en": 118.12,
+       "en": 92.77,
        "dura": 2.0,
        "ano": 1850,
        "peso": "pesado"
@@ -3789,7 +3725,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -3805,7 +3741,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -3826,7 +3762,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -3844,7 +3780,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -3871,7 +3807,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -3888,7 +3824,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -3909,7 +3845,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -3927,11 +3863,7 @@
       "atenua": [
        [
         -1,
-        93.97
-       ],
-       [
-        118.12,
-        122.32
+        96.97
        ]
       ]
      },
@@ -3947,8 +3879,8 @@
       "z": 50,
       "atenua": [
        [
-        11.79,
-        122.32
+        9.55,
+        96.97
        ]
       ]
      },
@@ -3965,11 +3897,11 @@
       "atenua": [
        [
         -1,
-        20.45
+        16.63
        ],
        [
-        27.17,
-        122.32
+        21.83,
+        96.97
        ]
       ]
      },
@@ -3985,8 +3917,8 @@
       "z": 50,
       "atenua": [
        [
-        11.79,
-        122.32
+        9.55,
+        96.97
        ]
       ]
      },
@@ -4009,7 +3941,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4031,7 +3963,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4051,7 +3983,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4072,7 +4004,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4090,7 +4022,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4108,7 +4040,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4128,7 +4060,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4160,11 +4092,11 @@
       "atenua": [
        [
         -1,
-        20.45
+        16.63
        ],
        [
-        27.17,
-        122.32
+        21.83,
+        96.97
        ]
       ]
      },
@@ -4185,7 +4117,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4204,8 +4136,8 @@
       "alto": 133,
       "atenua": [
        [
-        11.79,
-        122.32
+        9.55,
+        96.97
        ]
       ]
      },
@@ -4223,11 +4155,7 @@
       "atenua": [
        [
         -1,
-        93.97
-       ],
-       [
-        118.12,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4247,8 +4175,8 @@
       "alto": 111,
       "atenua": [
        [
-        11.79,
-        122.32
+        9.55,
+        96.97
        ]
       ]
      },
@@ -4269,7 +4197,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4288,7 +4216,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4307,8 +4235,8 @@
       "alto": 261,
       "atenua": [
        [
-        11.79,
-        122.32
+        9.55,
+        96.97
        ]
       ]
      },
@@ -4339,11 +4267,7 @@
       "atenua": [
        [
         -1,
-        93.97
-       ],
-       [
-        118.12,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4364,8 +4288,8 @@
       "ref": "Q, P. 170",
       "atenua": [
        [
-        20.45,
-        122.32
+        16.63,
+        96.97
        ]
       ]
      },
@@ -4383,7 +4307,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4403,7 +4327,7 @@
       "atenua": [
        [
         -1,
-        122.32
+        96.97
        ]
       ]
      },
@@ -4421,12 +4345,8 @@
       "pieTam": 17,
       "atenua": [
        [
-        11.79,
-        93.97
-       ],
-       [
-        118.12,
-        122.32
+        9.55,
+        96.97
        ]
       ]
      },
@@ -4446,11 +4366,11 @@
       "atenua": [
        [
         -1,
-        50.79
+        40.45
        ],
        [
-        76.89,
-        122.32
+        60.65,
+        96.97
        ]
       ]
      },
@@ -4472,11 +4392,11 @@
       "atenua": [
        [
         0.0,
-        50.79
+        40.45
        ],
        [
-        76.89,
-        122.32
+        60.65,
+        96.97
        ]
       ]
      },
@@ -4486,7 +4406,7 @@
       "x": 220,
       "y": 1950,
       "ancho": 700,
-      "en": 12.54,
+      "en": 10.3,
       "texto": [
        "PRÉSTAMO  →  PAGO  →  CONFIANZA"
       ],
@@ -4494,11 +4414,11 @@
       "ref": "Q, P. 169",
       "tam": 28,
       "rot": -1,
-      "sale": 15.42,
+      "sale": 12.54,
       "atenua": [
        [
-        27.17,
-        122.32
+        21.83,
+        96.97
        ]
       ]
      },
@@ -4508,7 +4428,7 @@
       "x": 680,
       "y": 1970,
       "ancho": 380,
-      "en": 15.32,
+      "en": 12.44,
       "titulo": "LEY DE CONSOLIDACIÓN",
       "texto": "1850",
       "ref": "Q, P. 170",
@@ -4517,12 +4437,12 @@
       "alto": 133,
       "atenua": [
        [
-        27.17,
-        50.79
+        21.83,
+        40.45
        ],
        [
-        76.89,
-        118.12
+        60.65,
+        92.77
        ]
       ]
      },
@@ -4532,7 +4452,7 @@
       "x": -100,
       "y": 1550,
       "ancho": 520,
-      "en": 21.2,
+      "en": 17.38,
       "texto": [
        "SIN REGLA CLARA:",
        "DEUDAS MAL SUSTENTADAS"
@@ -4542,8 +4462,8 @@
       "rot": -1,
       "atenua": [
        [
-        34.25,
-        118.12
+        27.81,
+        92.77
        ]
       ]
      },
@@ -4553,7 +4473,7 @@
       "x": 1120,
       "y": 1990,
       "ancho": 420,
-      "en": 27.92,
+      "en": 22.58,
       "texto": [
        "SIN REGLA CLARA:",
        "TRASPASO"
@@ -4563,8 +4483,8 @@
       "rot": 1,
       "atenua": [
        [
-        50.79,
-        118.12
+        40.45,
+        74.77
        ]
       ]
      },
@@ -4574,7 +4494,7 @@
       "x": 1780,
       "y": 1610,
       "ancho": 600,
-      "en": 35.0,
+      "en": 28.56,
       "texto": [
        "ESPECULADOR:",
        "COMPRA BARATO PARA COBRAR CARO"
@@ -4584,8 +4504,8 @@
       "rot": -1,
       "atenua": [
        [
-        76.89,
-        122.32
+        60.65,
+        96.97
        ]
       ]
      },
@@ -4595,15 +4515,15 @@
       "x": 960,
       "y": 1470,
       "ancho": 150,
-      "en": 45.2,
+      "en": 36.64,
       "src": "compartido/imagenes/expediente/recortes/bolsa-monedas.png",
       "prop": 0.831,
       "z": 55,
       "rot": 4,
       "atenua": [
        [
-        76.89,
-        122.32
+        60.65,
+        96.97
        ]
       ]
      },
@@ -4613,7 +4533,7 @@
       "x": 1450,
       "y": 2010,
       "ancho": 300,
-      "en": 51.54,
+      "en": 41.2,
       "titulo": "RECONOCIDO POR",
       "texto": "MUCHAS VECES MÁS",
       "ref": "Q, PP. 170-171",
@@ -4623,8 +4543,8 @@
       "alto": 133,
       "atenua": [
        [
-        84.59,
-        118.12
+        60.65,
+        74.77
        ]
       ]
      },
@@ -4634,7 +4554,7 @@
       "x": 320,
       "y": 1940,
       "ancho": 250,
-      "en": 79.24,
+      "en": 62.64,
       "titulo": "1",
       "texto": "VENDE BARATO",
       "tam": 26,
@@ -4642,8 +4562,8 @@
       "alto": 79,
       "atenua": [
        [
-        93.97,
-        122.32
+        92.77,
+        96.97
        ]
       ]
      },
@@ -4653,7 +4573,7 @@
       "x": 720,
       "y": 2120,
       "ancho": 250,
-      "en": 81.3,
+      "en": 64.14,
       "titulo": "2",
       "texto": "COMPRA",
       "tam": 26,
@@ -4661,8 +4581,8 @@
       "alto": 79,
       "atenua": [
        [
-        93.97,
-        122.32
+        74.77,
+        96.97
        ]
       ]
      },
@@ -4672,7 +4592,7 @@
       "x": 1020,
       "y": 2120,
       "ancho": 250,
-      "en": 82.73,
+      "en": 65.32,
       "titulo": "3",
       "texto": "MUEVE EL EXPEDIENTE",
       "tam": 26,
@@ -4680,8 +4600,8 @@
       "alto": 103,
       "atenua": [
        [
-        93.97,
-        122.32
+        74.77,
+        96.97
        ]
       ]
      },
@@ -4691,7 +4611,7 @@
       "x": 1320,
       "y": 2160,
       "ancho": 250,
-      "en": 85.34,
+      "en": 67.32,
       "titulo": "4",
       "texto": "APRUEBA",
       "tam": 26,
@@ -4700,8 +4620,8 @@
       "alto": 79,
       "atenua": [
        [
-        118.12,
-        122.32
+        92.77,
+        96.97
        ]
       ]
      },
@@ -4711,7 +4631,7 @@
       "x": 920,
       "y": 2260,
       "ancho": 360,
-      "en": 77.64,
+      "en": 61.4,
       "texto": "EJEMPLO DE RECORRIDO",
       "sub": "RECONSTRUCCIÓN",
       "ref": "Q, PP. 170-171",
@@ -4719,8 +4639,8 @@
       "rot": 0,
       "atenua": [
        [
-        93.97,
-        122.32
+        74.77,
+        96.97
        ]
       ]
      },
@@ -4730,7 +4650,7 @@
       "x": 2120,
       "y": 640,
       "ancho": 520,
-      "en": 94.72,
+      "en": 75.52,
       "titulo": "CORRUPCIÓN",
       "texto": [
        "FUNCIONARIOS COLUDIDOS CON INTERESES PRIVADOS"
@@ -4803,20 +4723,20 @@
     },
     "sfx": [],
     "rotulos": [],
-    "derivaFase": 242.467
+    "derivaFase": 185.5
    },
    "audio": {},
    "voz_respiros": [
     {
-     "en": 31.16,
+     "en": 25.12,
      "dura": 1.5
     },
     {
-     "en": 86.71,
+     "en": 67.89,
      "dura": 3.0
     },
     {
-     "en": 112.07,
+     "en": 87.055,
      "dura": 2.0
     }
    ]
@@ -4825,7 +4745,7 @@
    "id": "s03",
    "seccion": "II · el expediente de Novoa",
    "componente": "Riel",
-   "duracion_s": 135.94,
+   "duracion_s": 98.594,
    "cola_s": 3.0,
    "intensidad": 5,
    "cambio": "de «así funcionaba» a «así se aprobó un reclamo que el presidente había dado por vencido, y lo que la reclamante recibió fue una parte chica»",
@@ -5220,7 +5140,7 @@
     },
     "tomas": [
      {
-      "en": 2.42,
+      "en": 1.85,
       "dura": 0.95,
       "x": 2330,
       "y": 815,
@@ -5229,7 +5149,7 @@
       "motivo": "va a lo que nombra la voz: NOVOA, CLAY, CORR"
      },
      {
-      "en": 9.57,
+      "en": 6.55,
       "dura": 0.95,
       "x": 2348,
       "y": 423,
@@ -5238,7 +5158,7 @@
       "motivo": "va a lo que nombra la voz: HACIENDA, NOVOA"
      },
      {
-      "en": 16.34,
+      "en": 11.23,
       "dura": 0.95,
       "x": 2206,
       "y": 435,
@@ -5247,7 +5167,7 @@
       "motivo": "va a lo que nombra la voz: QUIN, HACIENDA"
      },
      {
-      "en": 23.17,
+      "en": 16.23,
       "dura": 0.95,
       "x": 1590,
       "y": 716,
@@ -5256,7 +5176,7 @@
       "motivo": "va a lo que nombra la voz: ABOL, QUIN, CLAY"
      },
      {
-      "en": 39.37,
+      "en": 28.03,
       "dura": 0.95,
       "x": 2160,
       "y": 1516,
@@ -5265,7 +5185,7 @@
       "motivo": "va a lo que nombra la voz: COMIS"
      },
      {
-      "en": 47.94,
+      "en": 33.61,
       "dura": 0.95,
       "x": 2152,
       "y": 1516,
@@ -5274,25 +5194,25 @@
       "motivo": "va a lo que nombra la voz: PEDIDO, COMIS"
      },
      {
-      "en": 58.46,
+      "en": 41.95,
       "dura": 0.95,
       "x": 2392,
       "y": 1348,
       "escala": 1.112,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: VENC, PEDIDO_SOLES"
+      "motivo": "va a lo que nombra la voz: VENC, PEDIDO, PEDIDO_SOLES"
      },
      {
-      "en": 67.48,
+      "en": 48.17,
       "dura": 0.95,
-      "x": 2076,
-      "y": 1538,
-      "escala": 1.234,
+      "x": 2775,
+      "y": 1258,
+      "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: APR, CONSOL, CITA_C"
+      "motivo": "va a lo que nombra la voz: APR, VENC"
      },
      {
-      "en": 74.9,
+      "en": 54.21,
       "dura": 0.95,
       "x": 2122,
       "y": 1552,
@@ -5301,16 +5221,16 @@
       "motivo": "va a lo que nombra la voz: VECES, APR, CONSOL"
      },
      {
-      "en": 85.15,
+      "en": 61.43,
       "dura": 0.95,
-      "x": 1430,
-      "y": 2102,
-      "escala": 1.237,
+      "x": 1929,
+      "y": 1753,
+      "escala": 0.878,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: TORR, CASAS, CITA_C"
+      "motivo": "va a lo que nombra la voz: TORR, VECES, T52"
      },
      {
-      "en": 91.6,
+      "en": 65.93,
       "dura": 0.95,
       "x": 1304,
       "y": 2160,
@@ -5319,25 +5239,16 @@
       "motivo": "va a lo que nombra la voz: INTERV, TORR, CASAS"
      },
      {
-      "en": 104.03,
+      "en": 74.49,
       "dura": 0.95,
-      "x": 1735,
-      "y": 1971,
-      "escala": 1.011,
+      "x": 1699,
+      "y": 1955,
+      "escala": 1.057,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: AGOSTO, CITA_C, SELLO2"
+      "motivo": "va a lo que nombra la voz: AGOSTO, CARTA2, INTERV"
      },
      {
-      "en": 106.77,
-      "dura": 0.95,
-      "x": 1735,
-      "y": 1971,
-      "escala": 1.011,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CARTA2, AGOSTO, CITA_C"
-     },
-     {
-      "en": 119.37,
+      "en": 86.4,
       "dura": 0.95,
       "x": 1770,
       "y": 1952,
@@ -5346,7 +5257,7 @@
       "motivo": "va a lo que nombra la voz: RECIB, CITA_C, TORR"
      },
      {
-      "en": 143.34,
+      "en": 105.99,
       "dura": 2.2,
       "x": 2370,
       "y": 1659,
@@ -5359,91 +5270,85 @@
      "ano": 1850,
      "mueve": [
       {
-       "en": 2.42,
+       "en": 1.85,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 9.57,
+       "en": 6.55,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 16.34,
+       "en": 11.23,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 23.17,
+       "en": 16.23,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 39.37,
+       "en": 28.03,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 47.94,
+       "en": 33.61,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 58.46,
+       "en": 41.95,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 67.48,
+       "en": 48.17,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 74.9,
+       "en": 54.21,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 85.15,
+       "en": 61.43,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 91.6,
+       "en": 65.93,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 104.03,
+       "en": 74.49,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 106.77,
+       "en": 86.4,
        "dura": 0.95,
        "ano": 1854,
        "peso": "pesado"
       },
       {
-       "en": 119.37,
-       "dura": 0.95,
-       "ano": 1854,
-       "peso": "pesado"
-      },
-      {
-       "en": 143.34,
+       "en": 105.99,
        "dura": 2.2,
        "ano": 1854,
        "peso": "pesado"
@@ -5457,12 +5362,12 @@
       "foco": []
      },
      "h-aprobacion-novoa": {
-      "en": 64.36,
+      "en": 47.02,
       "etiqueta": true,
       "foco": [
        [
-        64.36,
-        73.36
+        47.02,
+        56.02
        ]
       ]
      },
@@ -5497,52 +5402,52 @@
       "foco": []
      },
      "h-reclamo-novoa": {
-      "en": 3.17,
+      "en": 2.6,
       "etiqueta": true,
       "foco": [
        [
-        3.17,
-        12.17
+        2.6,
+        11.6
        ]
       ]
      },
      "h-abolicion": {
-      "en": 23.92,
+      "en": 16.98,
       "etiqueta": true,
       "foco": [
        [
-        23.92,
-        32.92
+        16.98,
+        25.98
        ]
       ]
      },
      "h-intervencion-torrico": {
-      "en": 85.9,
+      "en": 62.18,
       "etiqueta": true,
       "foco": [
        [
-        85.9,
-        94.9
+        62.18,
+        71.18
        ]
       ]
      },
      "h-primera-carta-elias": {
-      "en": 104.58,
+      "en": 75.04,
       "etiqueta": true,
       "foco": [
        [
-        104.58,
-        113.58
+        75.04,
+        84.04
        ]
       ]
      },
      "h-segunda-carta-elias": {
-      "en": 107.52,
+      "en": 77.36,
       "etiqueta": true,
       "foco": [
        [
-        107.52,
-        116.52
+        77.36,
+        86.36
        ]
       ]
      }
@@ -5561,7 +5466,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5578,7 +5483,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5599,7 +5504,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5617,7 +5522,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5644,7 +5549,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5661,11 +5566,11 @@
       "atenua": [
        [
         -1,
-        2.42
+        1.85
        ],
        [
-        9.57,
-        147.94
+        6.55,
+        110.59
        ]
       ]
      },
@@ -5686,7 +5591,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5704,11 +5609,11 @@
       "atenua": [
        [
         -1,
-        2.42
+        1.85
        ],
        [
-        9.57,
-        147.94
+        6.55,
+        110.59
        ]
       ]
      },
@@ -5725,11 +5630,11 @@
       "atenua": [
        [
         -1,
-        23.17
+        16.23
        ],
        [
-        39.37,
-        147.94
+        28.03,
+        110.59
        ]
       ]
      },
@@ -5746,7 +5651,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5763,11 +5668,11 @@
       "atenua": [
        [
         -1,
-        23.17
+        16.23
        ],
        [
-        39.37,
-        147.94
+        28.03,
+        110.59
        ]
       ]
      },
@@ -5790,7 +5695,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5812,11 +5717,7 @@
       "atenua": [
        [
         -1,
-        67.48
-       ],
-       [
-        74.9,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5836,7 +5737,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5857,7 +5758,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5875,7 +5776,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5893,7 +5794,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5913,7 +5814,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5945,7 +5846,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5966,7 +5867,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -5986,7 +5887,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -6004,7 +5905,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -6025,7 +5926,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -6046,11 +5947,7 @@
       "atenua": [
        [
         -1,
-        67.48
-       ],
-       [
-        74.9,
-        147.94
+        110.59
        ]
       ]
      },
@@ -6069,7 +5966,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -6089,11 +5986,11 @@
       "atenua": [
        [
         -1,
-        23.17
+        16.23
        ],
        [
-        39.37,
-        147.94
+        28.03,
+        110.59
        ]
       ]
      },
@@ -6124,11 +6021,11 @@
       "atenua": [
        [
         -1,
-        2.42
+        1.85
        ],
        [
-        9.57,
-        147.94
+        6.55,
+        110.59
        ]
       ]
      },
@@ -6150,7 +6047,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -6168,7 +6065,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -6188,11 +6085,11 @@
       "atenua": [
        [
         -1,
-        74.9
+        54.21
        ],
        [
-        85.15,
-        147.94
+        61.43,
+        110.59
        ]
       ]
      },
@@ -6211,15 +6108,15 @@
       "atenua": [
        [
         -1,
-        2.42
+        1.85
        ],
        [
-        9.57,
-        23.17
+        6.55,
+        16.23
        ],
        [
-        39.37,
-        147.94
+        28.03,
+        110.59
        ]
       ]
      },
@@ -6239,7 +6136,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -6261,15 +6158,15 @@
       "atenua": [
        [
         -1,
-        67.48
+        54.21
        ],
        [
-        91.6,
-        119.37
+        61.43,
+        86.4
        ],
        [
-        143.34,
-        147.94
+        105.99,
+        110.59
        ]
       ]
      },
@@ -6288,12 +6185,12 @@
       "alto": 133,
       "atenua": [
        [
-        2.42,
-        91.6
+        1.85,
+        65.93
        ],
        [
-        104.03,
-        147.94
+        74.49,
+        110.59
        ]
       ]
      },
@@ -6313,8 +6210,8 @@
       "rot": -1,
       "atenua": [
        [
-        2.42,
-        147.94
+        1.85,
+        110.59
        ]
       ]
      },
@@ -6334,12 +6231,12 @@
       "rot": 1,
       "atenua": [
        [
-        2.42,
-        85.15
+        1.85,
+        74.49
        ],
        [
-        91.6,
-        147.94
+        86.4,
+        110.59
        ]
       ]
      },
@@ -6360,11 +6257,11 @@
       "atenua": [
        [
         -1,
-        67.48
+        54.21
        ],
        [
-        85.15,
-        147.94
+        61.43,
+        110.59
        ]
       ]
      },
@@ -6382,7 +6279,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -6402,12 +6299,12 @@
       "alto": 133,
       "atenua": [
        [
-        2.42,
-        104.03
+        1.85,
+        61.43
        ],
        [
-        106.77,
-        147.94
+        65.93,
+        110.59
        ]
       ]
      },
@@ -6426,7 +6323,7 @@
       "atenua": [
        [
         -1,
-        147.94
+        110.59
        ]
       ]
      },
@@ -6445,11 +6342,11 @@
       "atenua": [
        [
         -1,
-        91.6
+        65.93
        ],
        [
-        104.03,
-        147.94
+        74.49,
+        110.59
        ]
       ]
      },
@@ -6468,15 +6365,11 @@
       "atenua": [
        [
         -1,
-        85.15
+        74.49
        ],
        [
-        91.6,
-        104.03
-       ],
-       [
-        119.37,
-        147.94
+        86.4,
+        110.59
        ]
       ]
      },
@@ -6496,11 +6389,15 @@
       "atenua": [
        [
         -1,
-        119.37
+        61.43
        ],
        [
-        143.34,
-        147.94
+        65.93,
+        86.4
+       ],
+       [
+        105.99,
+        110.59
        ]
       ]
      },
@@ -6519,11 +6416,11 @@
       "atenua": [
        [
         -1,
-        85.15
+        65.93
        ],
        [
-        104.03,
-        147.94
+        74.49,
+        110.59
        ]
       ]
      },
@@ -6545,8 +6442,8 @@
       "alto": 127,
       "atenua": [
        [
-        9.57,
-        147.94
+        6.55,
+        110.59
        ]
       ]
      },
@@ -6556,15 +6453,15 @@
       "x": 2910,
       "y": 680,
       "ancho": 290,
-      "en": 3.17,
+      "en": 2.6,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-novoa.png",
       "pie": "IGNACIA NOVOA DE ARREDONDO",
       "rot": -1.5,
       "pieTam": 17,
       "atenua": [
        [
-        16.34,
-        147.94
+        16.23,
+        110.59
        ]
       ]
      },
@@ -6574,15 +6471,15 @@
       "x": 1830,
       "y": 300,
       "ancho": 340,
-      "en": 10.32,
+      "en": 7.3,
       "texto": "RECLAMO POR UNA HACIENDA EXPROPIADA",
       "ref": "Q, P. 171, N. 112",
       "tam": 28,
       "rot": 1,
       "atenua": [
        [
-        39.37,
-        147.94
+        28.03,
+        110.59
        ]
       ]
      },
@@ -6592,7 +6489,7 @@
       "x": 2380,
       "y": 820,
       "ancho": 380,
-      "en": 17.09,
+      "en": 11.98,
       "titulo": "500 PERSONAS ESCLAVIZADAS",
       "texto": "CONTADAS ENTRE LOS BIENES DE LA HACIENDA",
       "ref": "Q, P. 171",
@@ -6600,11 +6497,11 @@
       "filete": "#b3261e",
       "rot": -1,
       "alto": 159,
-      "sale": 20.28,
+      "sale": 14.36,
       "atenua": [
        [
-        39.37,
-        147.94
+        28.03,
+        110.59
        ]
       ]
      },
@@ -6614,7 +6511,7 @@
       "x": 2520,
       "y": 800,
       "ancho": 430,
-      "en": 23.92,
+      "en": 16.98,
       "titulo": "3 DE DICIEMBRE DE 1854",
       "texto": "HUANCAYO · SE ABOLE LA ESCLAVITUD",
       "ref": "Q, P. 181",
@@ -6623,8 +6520,8 @@
       "alto": 133,
       "atenua": [
        [
-        39.37,
-        147.94
+        28.03,
+        110.59
        ]
       ]
      },
@@ -6634,7 +6531,7 @@
       "x": 2290,
       "y": 1600,
       "ancho": 400,
-      "en": 48.69,
+      "en": 34.36,
       "titulo": "PEDIDO",
       "texto": "500 000 - 600 000 PESOS",
       "ref": "Q, P. 171",
@@ -6643,8 +6540,8 @@
       "alto": 101,
       "atenua": [
        [
-        58.46,
-        143.34
+        48.17,
+        105.99
        ]
       ]
      },
@@ -6654,7 +6551,7 @@
       "x": 2290.0,
       "y": 1730,
       "ancho": 400,
-      "en": 52.37,
+      "en": 36.95,
       "texto": "≈ 46-65 MILLONES DE SOLES DE HOY*",
       "ref": [
        "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO"
@@ -6663,12 +6560,8 @@
       "rot": -0.5,
       "atenua": [
        [
-        67.48,
-        104.03
-       ],
-       [
-        119.37,
-        147.94
+        48.17,
+        110.59
        ]
       ]
      },
@@ -6678,14 +6571,14 @@
       "x": 2340,
       "y": 1240,
       "ancho": 360,
-      "en": 40.12,
+      "en": 28.78,
       "texto": "COMISIÓN ESPERADA · 200 000",
       "tam": 28,
       "rot": 1,
       "atenua": [
        [
-        58.46,
-        147.94
+        41.95,
+        110.59
        ]
       ]
      },
@@ -6695,7 +6588,7 @@
       "x": 2520,
       "y": 1040,
       "ancho": 360,
-      "en": 59.21,
+      "en": 42.7,
       "titulo": "FUERA DE PLAZO",
       "texto": "EL RECLAMO YA VENCIÓ",
       "tam": 28,
@@ -6704,8 +6597,8 @@
       "alto": 85,
       "atenua": [
        [
-        74.9,
-        147.94
+        54.21,
+        110.59
        ]
       ]
      },
@@ -6715,7 +6608,7 @@
       "x": 2340,
       "y": 1370,
       "ancho": 420,
-      "en": 68.23,
+      "en": 48.92,
       "titulo": "APROBADO",
       "texto": "948 500 PESOS EN VALES",
       "ref": "Q, P. 171",
@@ -6725,8 +6618,8 @@
       "alto": 122,
       "atenua": [
        [
-        85.15,
-        143.34
+        65.93,
+        105.99
        ]
       ]
      },
@@ -6736,7 +6629,7 @@
       "x": 2680,
       "y": 1520,
       "ancho": 560,
-      "en": 75.65,
+      "en": 54.96,
       "texto": [
        "1,58 VECES 600 000",
        "1,90 VECES 500 000"
@@ -6746,8 +6639,8 @@
       "rot": -1,
       "atenua": [
        [
-        85.15,
-        147.94
+        65.93,
+        110.59
        ]
       ]
      },
@@ -6757,7 +6650,7 @@
       "x": 1750,
       "y": 2130,
       "ancho": 200,
-      "en": 85.9,
+      "en": 62.18,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-torrico.png",
       "pie": "TORRICO · MINISTRO",
       "bando": "investigado",
@@ -6765,12 +6658,12 @@
       "pieTam": 17.6,
       "atenua": [
        [
-        104.03,
-        119.37
+        74.49,
+        86.4
        ],
        [
-        143.34,
-        147.94
+        105.99,
+        110.59
        ]
       ]
      },
@@ -6780,7 +6673,7 @@
       "x": 1330,
       "y": 2280,
       "ancho": 360,
-      "en": 92.35,
+      "en": 66.68,
       "texto": [
        "SOLO CON SU INTERVENCIÓN",
        "PODÍA APROBARSE"
@@ -6790,8 +6683,8 @@
       "rot": 1,
       "atenua": [
        [
-        143.34,
-        147.94
+        105.99,
+        110.59
        ]
       ]
      },
@@ -6801,15 +6694,15 @@
       "x": 1360,
       "y": 1440,
       "ancho": 260,
-      "en": 104.58,
+      "en": 75.04,
       "src": "videos/003-la-deuda-defraudada/imagenes/v5/utileria/periodico.png",
       "prop": 0.717,
       "z": 55,
       "rot": -3,
       "atenua": [
        [
-        119.37,
-        147.94
+        86.4,
+        110.59
        ]
       ]
      },
@@ -6819,7 +6712,7 @@
       "x": 2200,
       "y": 2000,
       "ancho": 440,
-      "en": 104.78,
+      "en": 75.24,
       "texto": "AGOSTO DE 1853 · DOS CARTAS A ECHENIQUE",
       "sub": "RECREACIÓN",
       "ref": "Q, P. 172, N. 114",
@@ -6827,8 +6720,8 @@
       "rot": 1,
       "atenua": [
        [
-        119.37,
-        147.94
+        86.4,
+        110.59
        ]
       ]
      },
@@ -6838,7 +6731,7 @@
       "x": 2160,
       "y": 2110,
       "ancho": 440,
-      "en": 107.52,
+      "en": 77.36,
       "texto": "CARTA DEL 16 DE AGOSTO DE 1853",
       "ref": "Q, N. 112",
       "tam": 28,
@@ -6846,8 +6739,8 @@
       "rot": -1,
       "atenua": [
        [
-        119.37,
-        147.94
+        86.4,
+        110.59
        ]
       ]
      },
@@ -6857,7 +6750,7 @@
       "x": 2360,
       "y": 1840,
       "ancho": 420,
-      "en": 120.12,
+      "en": 87.15,
       "titulo": "NOVOA RECIBIÓ",
       "texto": "PROBABLEMENTE ≈ 180 000 EN VALES",
       "ref": "Q, N. 113",
@@ -6872,23 +6765,23 @@
        "ano": 1849,
        "texto": "1849",
        "en": -1,
-       "sale": 25.41
+       "sale": 17.63
       },
       {
        "ano": 1850,
        "texto": "1850",
        "en": -1,
-       "sale": 104.58
+       "sale": 75.04
       },
       {
        "ano": 1851,
        "texto": "1851",
-       "en": 25.41
+       "en": 17.63
       },
       {
        "ano": 1854,
        "texto": "1854",
-       "en": 104.58
+       "en": 75.04
       }
      ],
      "cuentas": []
@@ -6932,8 +6825,8 @@
     "mascotas": [],
     "actas": [
      {
-      "en": 130.0,
-      "hasta": 139.79,
+      "en": 96.0,
+      "hasta": 105.79,
       "bando": "investigado",
       "sub": "EL RECLAMO DE NOVOA",
       "foto": {
@@ -6943,22 +6836,22 @@
        {
         "etiqueta": "NOMBRE",
         "valor": "IGNACIA NOVOA DE ARREDONDO",
-        "en": 130.4
+        "en": 96.4
        },
        {
         "etiqueta": "PEDÍA",
         "valor": "500 000 A 600 000 PESOS",
-        "en": 131.48
+        "en": 97.48
        },
        {
         "etiqueta": "SE APROBÓ",
         "valor": "948 500 PESOS EN VALES",
-        "en": 132.45
+        "en": 98.45
        },
        {
         "etiqueta": "RECIBIÓ",
         "valor": "PROBABLEMENTE ≈ 180 000",
-        "en": 133.39
+        "en": 99.39
        }
       ],
       "cps": 28,
@@ -6966,17 +6859,17 @@
       "sello": {
        "texto": "CONTINÚA",
        "clase": "sigue",
-       "en": 135.49
+       "en": 101.49
       }
      }
     ],
     "cruces": [
      {
-      "en": 129.5,
+      "en": 95.5,
       "dura": 1.0
      },
      {
-      "en": 139.29,
+      "en": 105.29,
       "dura": 1.0,
       "desde": "der"
      }
@@ -6988,74 +6881,74 @@
     },
     "sfx": [
      {
-      "en": 3.42,
+      "en": 2.85,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 24.17,
+      "en": 17.23,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 64.61,
+      "en": 47.27,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 86.15,
+      "en": 62.43,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 104.83,
+      "en": 75.29,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 107.77,
+      "en": 77.61,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 129.75,
+      "en": 95.75,
       "nombre": "carpeta",
       "volumen": 0.45
      },
      {
-      "en": 135.49,
+      "en": 101.49,
       "nombre": "sello",
       "volumen": 0.45
      },
      {
-      "en": 139.54,
+      "en": 105.54,
       "nombre": "carpeta",
       "volumen": 0.4
      }
     ],
     "rotulos": [],
-    "derivaFase": 363.8
+    "derivaFase": 281.5
    },
    "audio": {},
    "voz_respiros": [
     {
-     "en": 29.01,
+     "en": 20.15,
      "dura": 1.0
     },
     {
-     "en": 51.82,
+     "en": 36.4,
      "dura": 1.5
     },
     {
-     "en": 108.48,
+     "en": 77.48,
      "dura": 1.5
     },
     {
-     "en": 120.25,
+     "en": 86.51,
      "dura": 2.5
     },
     {
-     "en": 135.19,
+     "en": 98.347,
      "dura": 1.5
     }
    ]
@@ -7064,7 +6957,7 @@
    "id": "s04",
    "seccion": "II · las cartas de La Fuente y el grabado",
    "componente": "Riel",
-   "duracion_s": 132.62,
+   "duracion_s": 99.43,
    "cola_s": 2.0,
    "intensidad": 4,
    "cambio": "de «¿quiénes más?» a «los coroneles, el suegro y un grabado de Lima que retrató a Torrico»",
@@ -7459,7 +7352,7 @@
     },
     "tomas": [
      {
-      "en": 5.8,
+      "en": 4.51,
       "dura": 0.95,
       "x": 1102,
       "y": 2228,
@@ -7468,25 +7361,16 @@
       "motivo": "va a lo que nombra la voz: LF, M3, M4"
      },
      {
-      "en": 14.17,
+      "en": 10.39,
       "dura": 0.95,
-      "x": 1060,
-      "y": 2089,
-      "escala": 0.973,
+      "x": 1138,
+      "y": 1128,
+      "escala": 0.6,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ACUS, LF"
+      "motivo": "va a lo que nombra la voz: ACUS, PECU, LF"
      },
      {
-      "en": 16.77,
-      "dura": 0.95,
-      "x": 1730,
-      "y": 1905,
-      "escala": 1.097,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: PECU, ACUS, T52"
-     },
-     {
-      "en": 21.81,
+      "en": 16.41,
       "dura": 0.95,
       "x": 1694,
       "y": 1948,
@@ -7495,34 +7379,25 @@
       "motivo": "va a lo que nombra la voz: VUELVE, ACUS, PECU"
      },
      {
-      "en": 27.33,
+      "en": 19.75,
       "dura": 0.95,
-      "x": 1891,
-      "y": 2244,
-      "escala": 1.3,
+      "x": 1099,
+      "y": 1922,
+      "escala": 0.605,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ENERO, VUELVE"
+      "motivo": "va a lo que nombra la voz: ENERO, MEND, PECU"
      },
      {
-      "en": 30.27,
+      "en": 27.21,
       "dura": 0.95,
-      "x": 1505,
-      "y": 2604,
-      "escala": 1.3,
+      "x": 1732,
+      "y": 2171,
+      "escala": 1.015,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: MEND, VUELVE, ENERO"
+      "motivo": "va a lo que nombra la voz: VALES98, ENERO, TORR"
      },
      {
-      "en": 37.09,
-      "dura": 0.95,
-      "x": 1788,
-      "y": 2143,
-      "escala": 1.102,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: VALES98, TORR, PECU"
-     },
-     {
-      "en": 42.01,
+      "en": 30.87,
       "dura": 0.95,
       "x": 1732,
       "y": 2171,
@@ -7531,7 +7406,7 @@
       "motivo": "va a lo que nombra la voz: PREFER, VALES98, M4"
      },
      {
-      "en": 45.81,
+      "en": 33.57,
       "dura": 0.95,
       "x": 1617,
       "y": 2218,
@@ -7540,7 +7415,7 @@
       "motivo": "va a lo que nombra la voz: JUNIO, VALES98, PREFER"
      },
      {
-      "en": 62.63,
+      "en": 44.97,
       "dura": 0.95,
       "x": 1862,
       "y": 2230,
@@ -7549,7 +7424,7 @@
       "motivo": "va a lo que nombra la voz: PERT, VALES98, JUNIO"
      },
      {
-      "en": 78.07,
+      "en": 57.05,
       "dura": 0.95,
       "x": 1607,
       "y": 2337,
@@ -7558,7 +7433,7 @@
       "motivo": "va a lo que nombra la voz: OFIC, MEND, PREFER"
      },
      {
-      "en": 94.9,
+      "en": 70.72,
       "dura": 0.95,
       "x": 2408,
       "y": 2894,
@@ -7567,7 +7442,7 @@
       "motivo": "va a lo que nombra la voz: TRIS, T124, JUNIO"
      },
      {
-      "en": 108.4,
+      "en": 79.77,
       "dura": 1.4,
       "x": 1820,
       "y": 3644,
@@ -7576,7 +7451,7 @@
       "motivo": "el grabado: la cámara lo toma entero y se queda hasta el cigarro (la pieza lleva 23 s de video)"
      },
      {
-      "en": 116.3,
+      "en": 87.67,
       "dura": 0.95,
       "x": 1820,
       "y": 3581,
@@ -7585,7 +7460,7 @@
       "motivo": "va a lo que nombra la voz: GAL2, GAL1"
      },
      {
-      "en": 147.42,
+      "en": 114.23,
       "dura": 2.0,
       "x": 1262,
       "y": 1810,
@@ -7598,91 +7473,79 @@
      "ano": 1854,
      "mueve": [
       {
-       "en": 5.8,
+       "en": 4.51,
        "dura": 0.95,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 14.17,
+       "en": 10.39,
        "dura": 0.95,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 16.77,
+       "en": 16.41,
        "dura": 0.95,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 21.81,
+       "en": 19.75,
        "dura": 0.95,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 27.33,
+       "en": 27.21,
        "dura": 0.95,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 30.27,
+       "en": 30.87,
        "dura": 0.95,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 37.09,
+       "en": 33.57,
        "dura": 0.95,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 42.01,
+       "en": 44.97,
        "dura": 0.95,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 45.81,
+       "en": 57.05,
        "dura": 0.95,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 62.63,
+       "en": 70.72,
        "dura": 0.95,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 78.07,
-       "dura": 0.95,
-       "ano": 1853,
-       "peso": "pesado"
-      },
-      {
-       "en": 94.9,
-       "dura": 0.95,
-       "ano": 1853,
-       "peso": "pesado"
-      },
-      {
-       "en": 108.4,
+       "en": 79.77,
        "dura": 1.4,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 116.3,
+       "en": 87.67,
        "dura": 0.95,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 147.42,
+       "en": 114.23,
        "dura": 2.0,
        "ano": 1853,
        "peso": "pesado"
@@ -7756,22 +7619,22 @@
       "foco": []
      },
      "h-carta-la-fuente-enero": {
-      "en": 28.08,
+      "en": 20.5,
       "etiqueta": true,
       "foco": [
        [
-        28.08,
-        37.08
+        20.5,
+        29.5
        ]
       ]
      },
      "h-carta-la-fuente-junio": {
-      "en": 46.56,
+      "en": 34.32,
       "etiqueta": true,
       "foco": [
        [
-        46.56,
-        55.56
+        34.32,
+        43.32
        ]
       ]
      }
@@ -7790,7 +7653,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -7807,7 +7670,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -7828,7 +7691,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -7846,7 +7709,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -7873,7 +7736,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -7890,7 +7753,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -7911,7 +7774,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -7929,7 +7792,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -7946,7 +7809,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -7963,7 +7826,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -7980,7 +7843,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8003,7 +7866,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8025,7 +7888,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8045,7 +7908,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8066,7 +7929,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8084,7 +7947,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8102,7 +7965,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8122,7 +7985,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8154,7 +8017,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8175,7 +8038,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8195,7 +8058,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8213,7 +8076,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8234,7 +8097,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8255,7 +8118,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8274,7 +8137,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8294,7 +8157,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8325,7 +8188,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8347,7 +8210,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8365,7 +8228,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8385,7 +8248,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8404,7 +8267,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8424,7 +8287,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8446,7 +8309,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8466,7 +8329,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8487,7 +8350,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8508,7 +8371,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8529,7 +8392,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8547,7 +8410,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8568,7 +8431,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8587,7 +8450,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8606,7 +8469,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8625,15 +8488,15 @@
       "atenua": [
        [
         -1,
-        5.8
+        4.51
        ],
        [
-        14.17,
-        21.81
+        10.39,
+        16.41
        ],
        [
-        27.33,
-        151.62
+        19.75,
+        118.43
        ]
       ]
      },
@@ -8653,15 +8516,11 @@
       "atenua": [
        [
         -1,
-        5.8
+        4.51
        ],
        [
-        14.17,
-        16.77
-       ],
-       [
-        21.81,
-        151.62
+        10.39,
+        118.43
        ]
       ]
      },
@@ -8680,7 +8539,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8703,7 +8562,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8721,7 +8580,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8739,7 +8598,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8759,7 +8618,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8778,12 +8637,12 @@
       "alto": 101,
       "atenua": [
        [
-        5.8,
-        16.77
+        4.51,
+        16.41
        ],
        [
-        27.33,
-        151.62
+        19.75,
+        118.43
        ]
       ]
      },
@@ -8803,7 +8662,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8820,7 +8679,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8840,7 +8699,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8860,8 +8719,8 @@
       "alto": 122,
       "atenua": [
        [
-        5.8,
-        151.62
+        4.51,
+        118.43
        ]
       ]
      },
@@ -8882,7 +8741,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8901,15 +8760,15 @@
       "atenua": [
        [
         -1,
-        5.8
+        4.51
        ],
        [
-        14.17,
-        42.01
+        16.41,
+        30.87
        ],
        [
-        45.81,
-        151.62
+        33.57,
+        118.43
        ]
       ]
      },
@@ -8930,19 +8789,11 @@
       "atenua": [
        [
         -1,
-        5.8
+        4.51
        ],
        [
-        14.17,
-        16.77
-       ],
-       [
-        21.81,
-        37.09
-       ],
-       [
-        42.01,
-        151.62
+        10.39,
+        118.43
        ]
       ]
      },
@@ -8960,7 +8811,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8979,7 +8830,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -8998,7 +8849,7 @@
       "atenua": [
        [
         -1,
-        151.62
+        118.43
        ]
       ]
      },
@@ -9017,12 +8868,16 @@
       "alto": 101,
       "atenua": [
        [
-        5.8,
-        37.09
+        4.51,
+        10.39
        ],
        [
-        45.81,
-        151.62
+        16.41,
+        27.21
+       ],
+       [
+        33.57,
+        118.43
        ]
       ]
      },
@@ -9032,7 +8887,7 @@
       "x": 580,
       "y": 2400,
       "ancho": 220,
-      "en": 6.55,
+      "en": 5.26,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-fuente.png",
       "pie": "LA FUENTE · MARISCAL",
       "bando": "investigado",
@@ -9040,8 +8895,12 @@
       "pieTam": 17,
       "atenua": [
        [
-        16.77,
-        151.62
+        16.41,
+        19.75
+       ],
+       [
+        27.21,
+        118.43
        ]
       ]
      },
@@ -9051,7 +8910,7 @@
       "x": 1730,
       "y": 1720,
       "ancho": 380,
-      "en": 14.92,
+      "en": 11.14,
       "texto": "ABRIL DE 1831 · ACUSACIÓN",
       "ref": "Q, P. 153, N. 66",
       "tam": 28,
@@ -9059,8 +8918,8 @@
       "rot": 1,
       "atenua": [
        [
-        27.33,
-        151.62
+        27.21,
+        118.43
        ]
       ]
      },
@@ -9070,7 +8929,7 @@
       "x": 2180,
       "y": 2220,
       "ancho": 520,
-      "en": 17.52,
+      "en": 13.14,
       "texto": [
        "PECULADO: APROPIARSE DE LOS",
        "FONDOS PÚBLICOS QUE UNO ADMINISTRA"
@@ -9080,12 +8939,8 @@
       "rot": -1,
       "atenua": [
        [
-        27.33,
-        37.09
-       ],
-       [
-        78.07,
-        147.42
+        57.05,
+        114.23
        ]
       ]
      },
@@ -9095,15 +8950,15 @@
       "x": 1450,
       "y": 2390,
       "ancho": 420,
-      "en": 22.56,
+      "en": 17.16,
       "texto": "VOLVIÓ AL GOBIERNO",
       "ref": "Q, PP. 158 Y 174",
       "tam": 28,
       "rot": 1,
       "atenua": [
        [
-        42.01,
-        151.62
+        30.87,
+        118.43
        ]
       ]
      },
@@ -9113,23 +8968,19 @@
       "x": 980,
       "y": 2490,
       "ancho": 220,
-      "en": 31.02,
+      "en": 22.34,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-mendiburu.png",
       "pie": "MENDIBURU · HACIENDA",
       "rot": 1.5,
       "pieTam": 17,
       "atenua": [
        [
-        42.01,
-        45.81
+        44.97,
+        57.05
        ],
        [
-        62.63,
-        78.07
-       ],
-       [
-        94.9,
-        151.62
+        70.72,
+        118.43
        ]
       ]
      },
@@ -9139,7 +8990,7 @@
       "x": 1860,
       "y": 2370,
       "ancho": 400,
-      "en": 28.08,
+      "en": 20.5,
       "titulo": "LIMA · 7 DE ENERO DE 1852",
       "texto": "CARTA AL MINISTRO",
       "ref": "Q, P. 174, N. 121",
@@ -9148,8 +8999,8 @@
       "alto": 133,
       "atenua": [
        [
-        37.09,
-        151.62
+        30.87,
+        118.43
        ]
       ]
      },
@@ -9159,7 +9010,7 @@
       "x": 2320,
       "y": 2430,
       "ancho": 300,
-      "en": 37.84,
+      "en": 27.96,
       "src": "videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale.png",
       "aspecto": 1.392,
       "pie": "98 000 PESOS · CARRIÓN · ALBERTINI",
@@ -9169,8 +9020,8 @@
       "alto": 261,
       "atenua": [
        [
-        94.9,
-        151.62
+        70.72,
+        118.43
        ]
       ]
      },
@@ -9180,7 +9031,7 @@
       "x": 1450,
       "y": 2520,
       "ancho": 640,
-      "en": 42.76,
+      "en": 31.62,
       "texto": "«ME LOS FIRMARA DE PREFERENCIA»",
       "sub": "U.: USTED",
       "ref": "Q, P. 174, N. 121",
@@ -9189,8 +9040,8 @@
       "rot": -1,
       "atenua": [
        [
-        94.9,
-        147.42
+        70.72,
+        114.23
        ]
       ]
      },
@@ -9200,7 +9051,7 @@
       "x": 2020,
       "y": 2660,
       "ancho": 400,
-      "en": 46.56,
+      "en": 34.32,
       "titulo": "LIMA · 3 DE JUNIO DE 1852",
       "texto": "SEGUNDA CARTA",
       "ref": "Q, P. 175, N. 121",
@@ -9209,8 +9060,8 @@
       "alto": 133,
       "atenua": [
        [
-        108.4,
-        151.62
+        79.77,
+        118.43
        ]
       ]
      },
@@ -9220,7 +9071,7 @@
       "x": 2540,
       "y": 2640,
       "ancho": 600,
-      "en": 63.38,
+      "en": 45.72,
       "texto": "«ME PERTENECEN A MÍ EXCLUSIVAMENTE»",
       "sub": "RECREACIÓN",
       "ref": "Q, N. 121",
@@ -9229,12 +9080,12 @@
       "rot": -1,
       "atenua": [
        [
-        78.07,
-        94.9
+        57.05,
+        70.72
        ],
        [
-        108.4,
-        147.42
+        79.77,
+        114.23
        ]
       ]
      },
@@ -9244,7 +9095,7 @@
       "x": 1450,
       "y": 2710,
       "ancho": 460,
-      "en": 78.82,
+      "en": 57.8,
       "titulo": "82 500 PESOS EN VALES",
       "texto": "REGISTRO OFICIAL",
       "ref": "Q, N. 121",
@@ -9253,8 +9104,8 @@
       "alto": 101,
       "atenua": [
        [
-        94.9,
-        147.42
+        70.72,
+        114.23
        ]
       ]
      },
@@ -9264,14 +9115,14 @@
       "x": 2720,
       "y": 2850,
       "ancho": 190,
-      "en": 95.65,
+      "en": 71.47,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tristan.png",
       "pie": "PÍO TRISTÁN",
       "rot": 1.5,
       "atenua": [
        [
-        108.4,
-        151.62
+        87.67,
+        118.43
        ]
       ]
      },
@@ -9281,15 +9132,15 @@
       "x": 2720,
       "y": 3040,
       "ancho": 400,
-      "en": 95.95,
+      "en": 71.77,
       "texto": "124 000 PESOS EN VALES",
       "ref": "Q, P. 175",
       "tam": 28,
       "rot": -1,
       "atenua": [
        [
-        108.4,
-        151.62
+        87.67,
+        118.43
        ]
       ]
      },
@@ -9299,23 +9150,23 @@
       "x": 1820,
       "y": 3610,
       "ancho": 1000,
-      "en": 109.15,
+      "en": 80.52,
       "src": "videos/003-la-deuda-defraudada/imagenes/gallinazos/gallinazos-1-transicion-8s.mp4",
       "pie": "CÁNDIDO · ADEFESIOS · LIMA, 1855 · BNP",
       "ref": "Q, P. 159, FIG. 3",
       "video": {
        "desde": 0,
-       "pieHasta": 113.25,
-       "recreacionDesde": 113.25
+       "pieHasta": 84.62,
+       "recreacionDesde": 84.62
       },
       "aspecto": 1.778,
       "recreacion": true,
       "alto": 712,
-      "sale": 117.05,
+      "sale": 88.42,
       "atenua": [
        [
-        147.42,
-        151.62
+        114.23,
+        118.43
        ]
       ]
      },
@@ -9325,12 +9176,12 @@
       "x": 1820,
       "y": 3610,
       "ancho": 1000,
-      "en": 117.05,
+      "en": 88.42,
       "src": "videos/003-la-deuda-defraudada/imagenes/gallinazos/gallinazos-2-animacion-15s.mp4",
       "video": {
        "desde": 3,
        "corte": true,
-       "inicio": 117.05
+       "inicio": 88.42
       },
       "aspecto": 1.778,
       "recreacion": true,
@@ -9343,7 +9194,7 @@
        "ano": 1851,
        "texto": "1851",
        "en": -1,
-       "sale": 28.08
+       "sale": 20.5
       },
       {
        "ano": 1854,
@@ -9353,7 +9204,7 @@
       {
        "ano": 1853,
        "texto": "1853",
-       "en": 28.08
+       "en": 20.5
       }
      ],
      "cuentas": []
@@ -9404,35 +9255,35 @@
     },
     "sfx": [
      {
-      "en": 28.33,
+      "en": 20.75,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 46.81,
+      "en": 34.57,
       "nombre": "hoja",
       "volumen": 0.25
      }
     ],
     "rotulos": [],
-    "derivaFase": 510.767
+    "derivaFase": 391.1
    },
    "audio": {},
    "voz_respiros": [
     {
-     "en": 87.35,
+     "en": 64.51,
      "dura": 3.0
     },
     {
-     "en": 112.2,
+     "en": 82.11,
      "dura": 8.0
     },
     {
-     "en": 122.28,
+     "en": 91.14,
      "dura": 3.0
     },
     {
-     "en": 131.87,
+     "en": 98.995,
      "dura": 2.0
     }
    ]
@@ -9441,7 +9292,7 @@
    "id": "s05",
    "seccion": "III · la cuenta y los consolidados",
    "componente": "Riel",
-   "duracion_s": 109.9,
+   "duracion_s": 80.63,
    "cola_s": 2.0,
    "intensidad": 4,
    "cambio": "de «hubo expedientes fraudulentos antes de cada plazo» a «así se infló la deuda: el guano puso precio, y los especuladores consiguieron que el Estado reconociera sumas mucho mayores»",
@@ -9836,7 +9687,7 @@
     },
     "tomas": [
      {
-      "en": 5.21,
+      "en": 3.95,
       "dura": 0.95,
       "x": 439,
       "y": 2064,
@@ -9845,7 +9696,7 @@
       "motivo": "va a lo que nombra la voz: JUN, OCT, MIDAS"
      },
      {
-      "en": 16.26,
+      "en": 12.48,
       "dura": 1.6,
       "x": 466,
       "y": 1275,
@@ -9854,25 +9705,16 @@
       "motivo": "vuelven las dos pilas del gancho a la misma escala: la cuenta"
      },
      {
+      "en": 22.83,
+      "dura": 0.95,
+      "x": 609,
+      "y": 2186,
+      "escala": 0.92,
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: DOC, NOTAR, M2"
+     },
+     {
       "en": 28.53,
-      "dura": 0.95,
-      "x": 609,
-      "y": 2186,
-      "escala": 0.92,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: DOC, M2, LF"
-     },
-     {
-      "en": 32.03,
-      "dura": 0.95,
-      "x": 609,
-      "y": 2186,
-      "escala": 0.92,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: NOTAR, DOC, M2"
-     },
-     {
-      "en": 37.23,
       "dura": 0.95,
       "x": 804,
       "y": 2108,
@@ -9881,7 +9723,7 @@
       "motivo": "va a lo que nombra la voz: REG16, REG30, DOC"
      },
      {
-      "en": 68.52,
+      "en": 51.35,
       "dura": 1.0,
       "x": 10,
       "y": 2909,
@@ -9890,7 +9732,7 @@
       "motivo": "la palabra del episodio, quieta y sola, a pantalla completa"
      },
      {
-      "en": 73.93,
+      "en": 56.25,
       "dura": 0.95,
       "x": 530,
       "y": 2512,
@@ -9899,7 +9741,7 @@
       "motivo": "va a lo que nombra la voz: GRAB2, CONSOLID"
      },
      {
-      "en": 95.32,
+      "en": 71.6,
       "dura": 2.0,
       "x": 1138,
       "y": 864,
@@ -9912,15 +9754,21 @@
      "ano": 1853,
      "mueve": [
       {
-       "en": 5.21,
+       "en": 3.95,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 16.26,
+       "en": 12.48,
        "dura": 1.6,
        "ano": 1851,
+       "peso": "pesado"
+      },
+      {
+       "en": 22.83,
+       "dura": 0.95,
+       "ano": 1849,
        "peso": "pesado"
       },
       {
@@ -9930,31 +9778,19 @@
        "peso": "pesado"
       },
       {
-       "en": 32.03,
-       "dura": 0.95,
-       "ano": 1849,
-       "peso": "pesado"
-      },
-      {
-       "en": 37.23,
-       "dura": 0.95,
-       "ano": 1849,
-       "peso": "pesado"
-      },
-      {
-       "en": 68.52,
+       "en": 51.35,
        "dura": 1.0,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 73.93,
+       "en": 56.25,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 95.32,
+       "en": 71.6,
        "dura": 2.0,
        "ano": 1852,
        "peso": "pesado"
@@ -10038,22 +9874,22 @@
       "foco": []
      },
      "h-plazo-junio": {
+      "en": 4.7,
+      "etiqueta": true,
+      "foco": [
+       [
+        4.7,
+        13.7
+       ]
+      ]
+     },
+     "h-plazo-octubre": {
       "en": 5.96,
       "etiqueta": true,
       "foco": [
        [
         5.96,
         14.96
-       ]
-      ]
-     },
-     "h-plazo-octubre": {
-      "en": 7.15,
-      "etiqueta": true,
-      "foco": [
-       [
-        7.15,
-        16.15
        ]
       ]
      }
@@ -10072,7 +9908,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10089,7 +9925,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10110,7 +9946,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10128,7 +9964,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10155,7 +9991,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10172,7 +10008,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10193,7 +10029,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10211,7 +10047,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10228,11 +10064,11 @@
       "atenua": [
        [
         -1,
-        16.26
+        12.48
        ],
        [
-        28.53,
-        120.9
+        22.83,
+        91.63
        ]
       ]
      },
@@ -10249,7 +10085,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10266,11 +10102,11 @@
       "atenua": [
        [
         -1,
-        16.26
+        12.48
        ],
        [
-        28.53,
-        120.9
+        22.83,
+        91.63
        ]
       ]
      },
@@ -10293,7 +10129,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10315,7 +10151,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10335,7 +10171,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10356,7 +10192,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10374,7 +10210,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10392,7 +10228,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10412,7 +10248,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10444,7 +10280,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10465,7 +10301,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10485,7 +10321,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10503,7 +10339,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10524,7 +10360,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10545,7 +10381,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10564,7 +10400,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10584,7 +10420,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10615,7 +10451,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10637,11 +10473,11 @@
       "atenua": [
        [
         -1,
-        5.21
+        3.95
        ],
        [
-        16.26,
-        120.9
+        12.48,
+        91.63
        ]
       ]
      },
@@ -10659,7 +10495,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10679,7 +10515,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10698,7 +10534,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10718,7 +10554,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10740,7 +10576,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10760,7 +10596,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10781,7 +10617,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10802,7 +10638,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10823,7 +10659,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10841,7 +10677,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10862,7 +10698,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10881,7 +10717,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10900,7 +10736,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10919,7 +10755,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10939,7 +10775,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -10958,11 +10794,11 @@
       "atenua": [
        [
         -1,
-        5.21
+        3.95
        ],
        [
-        16.26,
-        120.9
+        12.48,
+        91.63
        ]
       ]
      },
@@ -10985,7 +10821,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11003,7 +10839,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11021,7 +10857,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11041,7 +10877,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11061,7 +10897,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11081,7 +10917,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11098,7 +10934,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11118,7 +10954,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11139,7 +10975,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11160,7 +10996,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11179,7 +11015,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11200,11 +11036,11 @@
       "atenua": [
        [
         -1,
-        28.53
+        22.83
        ],
        [
-        37.23,
-        120.9
+        28.53,
+        91.63
        ]
       ]
      },
@@ -11222,7 +11058,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11241,7 +11077,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11260,7 +11096,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11280,7 +11116,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11299,15 +11135,11 @@
       "atenua": [
        [
         -1,
-        28.53
+        51.35
        ],
        [
-        32.03,
-        68.52
-       ],
-       [
-        73.93,
-        120.9
+        56.25,
+        91.63
        ]
       ]
      },
@@ -11326,7 +11158,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11346,8 +11178,8 @@
       "rot": -1,
       "atenua": [
        [
-        5.21,
-        120.9
+        3.95,
+        91.63
        ]
       ]
      },
@@ -11365,7 +11197,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11383,21 +11215,21 @@
       "atenua": [
        [
         -1,
-        28.53
+        22.83
        ],
        [
-        37.23,
-        68.52
+        28.53,
+        51.35
        ],
        [
-        73.93,
-        120.9
+        56.25,
+        91.63
        ]
       ],
       "atras": [
        [
-        74.88,
-        95.32
+        57.2,
+        71.6
        ]
       ]
      },
@@ -11417,7 +11249,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11438,7 +11270,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11457,8 +11289,8 @@
       "rot": -1,
       "atenua": [
        [
-        5.21,
-        120.9
+        3.95,
+        91.63
        ]
       ]
      },
@@ -11478,7 +11310,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11497,8 +11329,8 @@
       "rot": -1,
       "atenua": [
        [
-        5.21,
-        120.9
+        3.95,
+        91.63
        ]
       ]
      },
@@ -11517,18 +11349,18 @@
       "alto": 101,
       "atenua": [
        [
-        5.21,
-        37.23
+        3.95,
+        28.53
        ],
        [
-        68.52,
-        95.32
+        51.35,
+        71.6
        ]
       ],
       "atras": [
        [
-        74.88,
-        95.32
+        57.2,
+        71.6
        ]
       ]
      },
@@ -11545,7 +11377,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11563,7 +11395,7 @@
       "atenua": [
        [
         -1,
-        120.9
+        91.63
        ]
       ]
      },
@@ -11578,15 +11410,15 @@
       "video": {
        "desde": 3,
        "corte": true,
-       "inicio": 117.05
+       "inicio": 88.42
       },
       "aspecto": 1.778,
       "recreacion": true,
       "alto": 562,
       "atenua": [
        [
-        5.21,
-        120.9
+        3.95,
+        91.63
        ]
       ]
      },
@@ -11596,19 +11428,15 @@
       "x": -40,
       "y": 1960,
       "ancho": 400,
-      "en": 5.96,
+      "en": 4.7,
       "texto": "JUNIO DE 1852 · PLAZO",
       "ref": "Q, P. 170",
       "tam": 28,
       "rot": -1,
       "atenua": [
        [
-        16.26,
-        28.53
-       ],
-       [
-        37.23,
-        95.32
+        28.53,
+        71.6
        ]
       ]
      },
@@ -11618,7 +11446,7 @@
       "x": 360,
       "y": 2100,
       "ancho": 420,
-      "en": 7.15,
+      "en": 5.96,
       "texto": "OCTUBRE DE 1852 · PLAZO",
       "ref": "Q, P. 170",
       "tam": 28,
@@ -11626,8 +11454,8 @@
       "rot": 1,
       "atenua": [
        [
-        16.26,
-        120.9
+        22.83,
+        91.63
        ]
       ]
      },
@@ -11637,15 +11465,15 @@
       "x": -40,
       "y": 2210,
       "ancho": 520,
-      "en": 29.28,
+      "en": 23.58,
       "texto": "DOCUMENTACIÓN DE LA CONSOLIDACIÓN",
       "ref": "Q, P. 172",
       "tam": 26,
       "rot": -1,
       "atenua": [
        [
-        68.52,
-        95.32
+        51.35,
+        71.6
        ]
       ]
      },
@@ -11655,15 +11483,15 @@
       "x": 240,
       "y": 2310,
       "ancho": 420,
-      "en": 32.78,
+      "en": 25.7,
       "texto": "REGISTROS NOTARIALES",
       "ref": "UP 2020, PP. 124-125",
       "tam": 26,
       "rot": 1,
       "atenua": [
        [
-        68.52,
-        120.9
+        51.35,
+        91.63
        ]
       ]
      },
@@ -11673,7 +11501,7 @@
       "x": -40,
       "y": 2460,
       "ancho": 860,
-      "en": 37.98,
+      "en": 29.28,
       "texto": [
        "16 DE CADA 100 PESOS: A FUNCIONARIOS CORRUPTOS Y SUS SECUACES",
        "■■■■■■■■■■■■■■■■□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□",
@@ -11685,8 +11513,8 @@
       "rot": -1,
       "atenua": [
        [
-        68.52,
-        95.32
+        51.35,
+        71.6
        ]
       ]
      },
@@ -11696,7 +11524,7 @@
       "x": 880,
       "y": 2740,
       "ancho": 520,
-      "en": 38.38,
+      "en": 29.68,
       "titulo": "MÁS DEL 30 % · POR COMISIONES ILEGALES",
       "texto": "MISMA BASE · NO SE SUMAN",
       "ref": "Q, N. 116",
@@ -11705,14 +11533,14 @@
       "alto": 124,
       "atenua": [
        [
-        73.93,
-        120.9
+        56.25,
+        91.63
        ]
       ],
       "atras": [
        [
-        74.88,
-        95.32
+        57.2,
+        71.6
        ]
       ]
      },
@@ -11722,7 +11550,7 @@
       "x": 130,
       "y": 2710,
       "ancho": 900,
-      "en": 69.27,
+      "en": 52.1,
       "titulo": "LOS CONSOLIDADOS",
       "texto": "PERSONAS VINCULADAS A LA CORRUPCIÓN O EL ROBO POLÍTICO",
       "ref": "Q, P. 174, N. 119",
@@ -11730,11 +11558,11 @@
       "filete": "#b3261e",
       "rot": 0,
       "alto": 122,
-      "sale": 74.88,
+      "sale": 57.2,
       "atenua": [
        [
-        95.32,
-        120.9
+        71.6,
+        91.63
        ]
       ]
      },
@@ -11744,7 +11572,7 @@
       "x": 1060,
       "y": 2710,
       "ancho": 640,
-      "en": 74.68,
+      "en": 57.0,
       "src": "videos/003-la-deuda-defraudada/imagenes/gallinazos/gallinazos-readaptacion-1080.png",
       "aspecto": 1.778,
       "pie": "«CABECILLA DE LOS CONSOLIDADOS»",
@@ -11808,8 +11636,8 @@
     "mascotas": [],
     "actas": [
      {
-      "en": 83.55,
-      "hasta": 94.81,
+      "en": 63.27,
+      "hasta": 74.53,
       "bando": "investigado",
       "sub": "JUAN CRISÓSTOMO TORRICO",
       "foto": {
@@ -11819,17 +11647,17 @@
        {
         "etiqueta": "NOMBRE",
         "valor": "JUAN CRISÓSTOMO TORRICO",
-        "en": 83.95
+        "en": 63.67
        },
        {
         "etiqueta": "OFICIALMENTE",
         "valor": "23 100 PESOS EN VALES · REGISTRO OFICIAL",
-        "en": 84.92
+        "en": 64.64
        },
        {
         "etiqueta": "PERO",
         "valor": "«UNA PARTICIPACIÓN MUCHO MAYOR» EN LOS EXPEDIENTES MÁS IMPORTANTES",
-        "en": 86.5
+        "en": 66.22
        }
       ],
       "cps": 28,
@@ -11837,17 +11665,17 @@
       "sello": {
        "texto": "CONTINÚA",
        "clase": "sigue",
-       "en": 89.96
+       "en": 69.68
       }
      }
     ],
     "cruces": [
      {
-      "en": 83.05,
+      "en": 62.77,
       "dura": 1.0
      },
      {
-      "en": 94.31,
+      "en": 74.03,
       "dura": 1.0,
       "desde": "der"
      }
@@ -11859,50 +11687,50 @@
     },
     "sfx": [
      {
+      "en": 4.95,
+      "nombre": "hoja",
+      "volumen": 0.25
+     },
+     {
       "en": 6.21,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 7.4,
-      "nombre": "hoja",
-      "volumen": 0.25
-     },
-     {
-      "en": 83.3,
+      "en": 63.02,
       "nombre": "carpeta",
       "volumen": 0.45
      },
      {
-      "en": 89.96,
+      "en": 69.68,
       "nombre": "sello",
       "volumen": 0.45
      },
      {
-      "en": 94.56,
+      "en": 74.28,
       "nombre": "carpeta",
       "volumen": 0.4
      }
     ],
     "rotulos": [],
-    "derivaFase": 661.4
+    "derivaFase": 508.533
    },
    "audio": {},
    "voz_respiros": [
     {
-     "en": 23.24,
+     "en": 18.96,
      "dura": 1.0
     },
     {
-     "en": 46.21,
+     "en": 35.21,
      "dura": 2.5
     },
     {
-     "en": 67.83,
+     "en": 50.15,
      "dura": 2.5
     },
     {
-     "en": 109.15,
+     "en": 80.345,
      "dura": 2.0
     }
    ]
@@ -11911,7 +11739,7 @@
    "id": "s06",
    "seccion": "III · la defensa de Echenique",
    "componente": "Riel",
-   "duracion_s": 111.6,
+   "duracion_s": 81.43,
    "cola_s": 2.0,
    "intensidad": 4,
    "cambio": "de «Echenique dijo que miles de familias se beneficiaron» a «la consolidación concentró la riqueza del guano y dañó el crédito que debía levantar»",
@@ -12306,7 +12134,7 @@
     },
     "tomas": [
      {
-      "en": 10.09,
+      "en": 7.11,
       "dura": 0.95,
       "x": 740,
       "y": 2782,
@@ -12315,7 +12143,7 @@
       "motivo": "va a lo que nombra la voz: FAM, GRAB2"
      },
      {
-      "en": 17.6,
+      "en": 12.35,
       "dura": 0.95,
       "x": 740,
       "y": 2782,
@@ -12324,7 +12152,7 @@
       "motivo": "va a lo que nombra la voz: CINIC, FAM, GRAB2"
      },
      {
-      "en": 24.04,
+      "en": 17.83,
       "dura": 0.95,
       "x": 530,
       "y": 2872,
@@ -12333,7 +12161,7 @@
       "motivo": "va a lo que nombra la voz: POCOS, CINIC, GRAB2"
      },
      {
-      "en": 39.44,
+      "en": 27.97,
       "dura": 0.95,
       "x": 310,
       "y": 3216,
@@ -12342,7 +12170,7 @@
       "motivo": "va a lo que nombra la voz: FUERA6, POCOS, FAM"
      },
      {
-      "en": 63.65,
+      "en": 46.67,
       "dura": 0.95,
       "x": 600,
       "y": 3734,
@@ -12351,7 +12179,7 @@
       "motivo": "va a lo que nombra la voz: GRAVA"
      },
      {
-      "en": 77.91,
+      "en": 56.91,
       "dura": 0.95,
       "x": 300,
       "y": 3734,
@@ -12360,7 +12188,7 @@
       "motivo": "va a lo que nombra la voz: A7, GRAVA"
      },
      {
-      "en": 86.06,
+      "en": 62.7,
       "dura": 0.95,
       "x": 300,
       "y": 3734,
@@ -12369,7 +12197,7 @@
       "motivo": "va a lo que nombra la voz: B100, B65, A7"
      },
      {
-      "en": 90.85,
+      "en": 66.01,
       "dura": 0.95,
       "x": 338,
       "y": 4026,
@@ -12378,7 +12206,7 @@
       "motivo": "va a lo que nombra la voz: PBI, B100, B65"
      },
      {
-      "en": 116.9,
+      "en": 86.73,
       "dura": 2.0,
       "x": 233,
       "y": 3387,
@@ -12391,55 +12219,55 @@
      "ano": 1852,
      "mueve": [
       {
-       "en": 10.09,
+       "en": 7.11,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 17.6,
+       "en": 12.35,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 24.04,
+       "en": 17.83,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 39.44,
+       "en": 27.97,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 63.65,
+       "en": 46.67,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 77.91,
+       "en": 56.91,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 86.06,
+       "en": 62.7,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 90.85,
+       "en": 66.01,
        "dura": 0.95,
        "ano": 1849,
        "peso": "pesado"
       },
       {
-       "en": 116.9,
+       "en": 86.73,
        "dura": 2.0,
        "ano": 1849,
        "peso": "pesado"
@@ -12533,12 +12361,12 @@
       "foco": []
      },
      "h-gobierno-echenique": {
-      "en": 78.66,
+      "en": 57.66,
       "etiqueta": true,
       "foco": [
        [
-        78.66,
-        87.66
+        57.66,
+        66.66
        ]
       ]
      }
@@ -12557,7 +12385,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12574,7 +12402,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12595,7 +12423,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12613,7 +12441,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12640,7 +12468,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12657,7 +12485,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12678,7 +12506,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12696,7 +12524,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12713,7 +12541,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12730,7 +12558,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12747,7 +12575,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12770,7 +12598,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12792,7 +12620,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12812,7 +12640,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12833,7 +12661,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12851,7 +12679,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12869,7 +12697,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12889,7 +12717,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12921,7 +12749,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12942,7 +12770,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12962,7 +12790,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -12980,7 +12808,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13001,7 +12829,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13022,7 +12850,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13041,7 +12869,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13061,7 +12889,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13092,7 +12920,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13114,7 +12942,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13132,7 +12960,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13152,7 +12980,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13171,7 +12999,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13191,7 +13019,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13213,7 +13041,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13233,7 +13061,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13254,7 +13082,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13275,7 +13103,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13296,7 +13124,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13314,7 +13142,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13335,7 +13163,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13354,7 +13182,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13373,7 +13201,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13392,7 +13220,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13412,7 +13240,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13431,7 +13259,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13454,7 +13282,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13472,7 +13300,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13490,7 +13318,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13510,7 +13338,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13530,7 +13358,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13550,7 +13378,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13567,7 +13395,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13587,7 +13415,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13608,7 +13436,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13629,7 +13457,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13648,7 +13476,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13669,7 +13497,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13687,7 +13515,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13706,7 +13534,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13725,7 +13553,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13745,7 +13573,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13764,7 +13592,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13783,7 +13611,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13804,7 +13632,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13822,7 +13650,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13840,21 +13668,21 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ],
       "atras": [
        [
-        11.04,
-        17.6
+        8.06,
+        12.35
        ],
        [
-        18.55,
-        24.04
+        13.3,
+        17.83
        ],
        [
-        24.99,
-        39.44
+        18.78,
+        27.97
        ]
       ]
      },
@@ -13874,7 +13702,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13895,7 +13723,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13915,7 +13743,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13935,7 +13763,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13955,7 +13783,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -13974,26 +13802,26 @@
       "alto": 101,
       "atenua": [
        [
-        10.09,
-        121.1
+        7.11,
+        90.93
        ]
       ],
       "atras": [
        [
-        11.04,
-        17.6
+        8.06,
+        12.35
        ],
        [
-        18.55,
-        24.04
+        13.3,
+        17.83
        ],
        [
-        24.99,
-        39.44
+        18.78,
+        27.97
        ],
        [
-        118.9,
-        120.1
+        88.73,
+        89.93
        ]
       ]
      },
@@ -14010,7 +13838,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -14028,7 +13856,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -14043,7 +13871,7 @@
       "video": {
        "desde": 3,
        "corte": true,
-       "inicio": 117.05
+       "inicio": 88.42
       },
       "aspecto": 1.778,
       "recreacion": true,
@@ -14051,7 +13879,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -14068,8 +13896,8 @@
       "rot": -1,
       "atenua": [
        [
-        10.09,
-        121.1
+        7.11,
+        90.93
        ]
       ]
      },
@@ -14088,7 +13916,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -14105,8 +13933,8 @@
       "rot": -1,
       "atenua": [
        [
-        10.09,
-        121.1
+        7.11,
+        90.93
        ]
       ]
      },
@@ -14124,7 +13952,7 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ]
      },
@@ -14146,8 +13974,8 @@
       "rot": -1,
       "atenua": [
        [
-        10.09,
-        121.1
+        7.11,
+        90.93
        ]
       ]
      },
@@ -14167,29 +13995,29 @@
       "atenua": [
        [
         -1,
-        121.1
+        90.93
        ]
       ],
       "atras": [
        [
-        11.04,
-        17.6
+        8.06,
+        12.35
        ],
        [
-        18.55,
-        24.04
+        13.3,
+        17.83
        ],
        [
-        24.99,
-        39.44
+        18.78,
+        27.97
        ],
        [
-        40.39,
-        63.65
+        28.92,
+        46.67
        ],
        [
-        118.9,
-        120.1
+        88.73,
+        89.93
        ]
       ]
      },
@@ -14209,8 +14037,8 @@
       "alto": 456,
       "atenua": [
        [
-        39.44,
-        121.1
+        27.97,
+        90.93
        ]
       ]
      },
@@ -14220,19 +14048,15 @@
       "x": -40,
       "y": 3000,
       "ancho": 260,
-      "en": 6.63,
+      "en": 4.46,
       "src": "compartido/imagenes/expediente/recortes/libro-cuero.png",
       "prop": 1.035,
       "z": 55,
       "rot": -3,
       "atenua": [
        [
-        17.6,
-        24.04
-       ],
-       [
-        63.65,
-        116.9
+        46.67,
+        86.73
        ]
       ]
      },
@@ -14242,7 +14066,7 @@
       "x": 360,
       "y": 3000,
       "ancho": 520,
-      "en": 10.84,
+      "en": 7.86,
       "titulo": "BENEFICIO PARA MILES DE FAMILIAS",
       "texto": "PARÁFRASIS DE LO QUE SOSTENÍA SU DEFENSA",
       "sub": "RECREACIÓN",
@@ -14252,12 +14076,12 @@
       "alto": 169,
       "atenua": [
        [
-        24.04,
-        39.44
+        17.83,
+        27.97
        ],
        [
-        63.65,
-        121.1
+        46.67,
+        90.93
        ]
       ]
      },
@@ -14267,7 +14091,7 @@
       "x": 960,
       "y": 3000,
       "ancho": 520,
-      "en": 18.35,
+      "en": 13.1,
       "texto": "«LA CÍNICA PRETENSIÓN DE ECHENIQUE»",
       "ref": "Q, P. 173",
       "tam": 28,
@@ -14275,8 +14099,8 @@
       "rot": -1,
       "atenua": [
        [
-        39.44,
-        121.1
+        27.97,
+        90.93
        ]
       ]
      },
@@ -14286,7 +14110,7 @@
       "x": -40,
       "y": 3250,
       "ancho": 560,
-      "en": 24.79,
+      "en": 18.58,
       "titulo": "CASI TODOS LOS VALES PENDIENTES",
       "texto": "EN MANOS DE UNOS CUANTOS COMERCIANTES Y ESPECULADORES",
       "ref": "Q, P. 173",
@@ -14295,8 +14119,8 @@
       "alto": 159,
       "atenua": [
        [
-        63.65,
-        116.9
+        46.67,
+        86.73
        ]
       ]
      },
@@ -14306,15 +14130,15 @@
       "x": 640,
       "y": 3250,
       "ancho": 520,
-      "en": 40.19,
+      "en": 28.72,
       "texto": "LOS DUEÑOS ORIGINALES QUEDARON FUERA",
       "ref": "Q, P. 173",
       "tam": 26,
       "rot": -1,
       "atenua": [
        [
-        63.65,
-        121.1
+        46.67,
+        90.93
        ]
       ]
      },
@@ -14324,7 +14148,7 @@
       "x": 640,
       "y": 3500,
       "ancho": 560,
-      "en": 64.4,
+      "en": 47.42,
       "titulo": "LA CORRUPCIÓN TRABA LA MÁQUINA",
       "texto": "COMO LA GRAVA EN UN ENGRANAJE",
       "ref": "Q, PP. 536-537",
@@ -14333,8 +14157,8 @@
       "alto": 133,
       "atenua": [
        [
-        90.85,
-        121.1
+        66.01,
+        90.93
        ]
       ]
      },
@@ -14344,19 +14168,13 @@
       "x": -40,
       "y": 3500,
       "ancho": 560,
-      "en": 78.66,
+      "en": 57.66,
       "titulo": "CUADRO A.7",
       "texto": "COSTO DE LA CORRUPCIÓN POR GOBIERNO",
       "ref": "Q, P. 551",
       "tam": 28,
       "rot": -1,
-      "alto": 101,
-      "atenua": [
-       [
-        90.85,
-        116.9
-       ]
-      ]
+      "alto": 101
      },
      {
       "id": "B100",
@@ -14364,7 +14182,7 @@
       "x": -40,
       "y": 3750,
       "ancho": 600,
-      "en": 86.81,
+      "en": 63.45,
       "texto": "GASTO PÚBLICO = 100",
       "tam": 28,
       "rot": -1
@@ -14375,7 +14193,7 @@
       "x": -40,
       "y": 3920,
       "ancho": 390,
-      "en": 87.11,
+      "en": 63.75,
       "texto": "65 · COSTO ESTIMADO",
       "tam": 28,
       "filete": "#b3261e",
@@ -14387,7 +14205,7 @@
       "x": 690,
       "y": 3830,
       "ancho": 560,
-      "en": 91.6,
+      "en": 66.76,
       "texto": [
        "≈ 5 % DEL PBI",
        "MISMO COSTO, OTRA BASE"
@@ -14451,8 +14269,8 @@
     "mascotas": [],
     "actas": [
      {
-      "en": 47.82,
-      "hasta": 57.37,
+      "en": 33.15,
+      "hasta": 42.7,
       "bando": "investigado",
       "sub": "JOSÉ RUFINO ECHENIQUE",
       "foto": {
@@ -14462,17 +14280,17 @@
        {
         "etiqueta": "NOMBRE",
         "valor": "JOSÉ RUFINO ECHENIQUE",
-        "en": 48.22
+        "en": 33.55
        },
        {
         "etiqueta": "DECLARÓ",
         "valor": "NO HABERSE BENEFICIADO PERSONALMENTE",
-        "en": 49.12
+        "en": 34.45
        },
        {
         "etiqueta": "OFICIALMENTE",
         "valor": "13 800 PESOS EN VALES · REGISTRO OFICIAL",
-        "en": 50.56
+        "en": 35.89
        }
       ],
       "cps": 28,
@@ -14480,17 +14298,17 @@
       "sello": {
        "texto": "CONTINÚA",
        "clase": "sigue",
-       "en": 53.08
+       "en": 38.41
       }
      }
     ],
     "cruces": [
      {
-      "en": 47.32,
+      "en": 32.65,
       "dura": 1.0
      },
      {
-      "en": 56.87,
+      "en": 42.2,
       "dura": 1.0,
       "desde": "der"
      }
@@ -14502,41 +14320,41 @@
     },
     "sfx": [
      {
-      "en": 47.57,
+      "en": 32.9,
       "nombre": "carpeta",
       "volumen": 0.45
      },
      {
-      "en": 53.08,
+      "en": 38.41,
       "nombre": "sello",
       "volumen": 0.45
      },
      {
-      "en": 57.12,
+      "en": 42.45,
       "nombre": "carpeta",
       "volumen": 0.4
      },
      {
-      "en": 78.91,
+      "en": 57.91,
       "nombre": "hoja",
       "volumen": 0.25
      }
     ],
     "rotulos": [],
-    "derivaFase": 781.3
+    "derivaFase": 599.167
    },
    "audio": {},
    "voz_respiros": [
     {
-     "en": 54.62,
+     "en": 38.92,
      "dura": 2.5
     },
     {
-     "en": 89.55,
+     "en": 64.71,
      "dura": 2.0
     },
     {
-     "en": 110.85,
+     "en": 81.205,
      "dura": 2.0
     }
    ]
@@ -14545,7 +14363,7 @@
    "id": "s07",
    "seccion": "IV · quién lo contó, y hacia Londres",
    "componente": "Riel",
-   "duracion_s": 97.9,
+   "duracion_s": 71.332,
    "cola_s": 9.0,
    "intensidad": 3,
    "cambio": "de «alguien repitió la defensa y Quiroz la desmintió» a «una parte de la deuda inflada en Lima iba a cruzar el mar»",
@@ -14949,7 +14767,7 @@
       "motivo": "va a lo que nombra la voz: HIST"
      },
      {
-      "en": 7.83,
+      "en": 7.97,
       "dura": 0.95,
       "x": 1833,
       "y": 4620,
@@ -14958,7 +14776,7 @@
       "motivo": "va a lo que nombra la voz: CUETO, HIST"
      },
      {
-      "en": 12.74,
+      "en": 11.01,
       "dura": 0.95,
       "x": 1833,
       "y": 4620,
@@ -14967,16 +14785,16 @@
       "motivo": "va a lo que nombra la voz: LUJOS, CUETO, HIST"
      },
      {
-      "en": 18.59,
+      "en": 15.61,
       "dura": 0.95,
-      "x": 1857,
-      "y": 4886,
+      "x": 1863,
+      "y": 4630,
       "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: TESIS, LUJOS"
+      "motivo": "va a lo que nombra la voz: TESIS, CUETO, LUJOS"
      },
      {
-      "en": 31.77,
+      "en": 23.57,
       "dura": 0.95,
       "x": 1760,
       "y": 4886,
@@ -14985,7 +14803,7 @@
       "motivo": "va a lo que nombra la voz: LIBRO87, TESIS"
      },
      {
-      "en": 48.08,
+      "en": 36.63,
       "dura": 0.95,
       "x": 1760,
       "y": 4886,
@@ -14994,7 +14812,7 @@
       "motivo": "va a lo que nombra la voz: MURR, TESIS, LIBRO87"
      },
      {
-      "en": 54.35,
+      "en": 41.49,
       "dura": 0.95,
       "x": 1790,
       "y": 4886,
@@ -15003,7 +14821,7 @@
       "motivo": "va a lo que nombra la voz: ARR49, MURR, TESIS"
      },
      {
-      "en": 64.27,
+      "en": 48.36,
       "dura": 1.6,
       "x": 1765,
       "y": 2417,
@@ -15012,7 +14830,7 @@
       "motivo": "vuelve Mendiburu entre las dos cartas de La Fuente (Ep. 3, ESC 4)"
      },
      {
-      "en": 78.05,
+      "en": 57.71,
       "dura": 0.95,
       "x": 1500,
       "y": 5420,
@@ -15021,7 +14839,7 @@
       "motivo": "va a lo que nombra la voz: SOB1"
      },
      {
-      "en": 82.79,
+      "en": 61.45,
       "dura": 0.95,
       "x": 1806,
       "y": 5420,
@@ -15030,7 +14848,7 @@
       "motivo": "va a lo que nombra la voz: SOB2, SOB1"
      },
      {
-      "en": 89.23,
+      "en": 66.89,
       "dura": 0.95,
       "x": 2064,
       "y": 5490,
@@ -15039,7 +14857,7 @@
       "motivo": "va a lo que nombra la voz: MITAD, SOB2, SOB1"
      },
      {
-      "en": 96.27,
+      "en": 71.91,
       "dura": 0.95,
       "x": 2475,
       "y": 5420,
@@ -15048,7 +14866,7 @@
       "motivo": "va a lo que nombra la voz: VALEFIN, MITAD"
      },
      {
-      "en": 101.7,
+      "en": 75.13,
       "dura": 1.4,
       "x": 2130,
       "y": 5595,
@@ -15067,73 +14885,73 @@
        "peso": "pesado"
       },
       {
-       "en": 7.83,
+       "en": 7.97,
        "dura": 0.95,
        "ano": 1855,
        "peso": "pesado"
       },
       {
-       "en": 12.74,
+       "en": 11.01,
        "dura": 0.95,
        "ano": 1855,
        "peso": "pesado"
       },
       {
-       "en": 18.59,
+       "en": 15.61,
        "dura": 0.95,
        "ano": 1855,
        "peso": "pesado"
       },
       {
-       "en": 31.77,
+       "en": 23.57,
        "dura": 0.95,
        "ano": 1855,
        "peso": "pesado"
       },
       {
-       "en": 48.08,
+       "en": 36.63,
        "dura": 0.95,
        "ano": 1855,
        "peso": "pesado"
       },
       {
-       "en": 54.35,
+       "en": 41.49,
        "dura": 0.95,
        "ano": 1855,
        "peso": "pesado"
       },
       {
-       "en": 64.27,
+       "en": 48.36,
        "dura": 1.6,
        "ano": 1853,
        "peso": "pesado"
       },
       {
-       "en": 78.05,
+       "en": 57.71,
        "dura": 0.95,
        "ano": 1855,
        "peso": "pesado"
       },
       {
-       "en": 82.79,
+       "en": 61.45,
        "dura": 0.95,
        "ano": 1855,
        "peso": "pesado"
       },
       {
-       "en": 89.23,
+       "en": 66.89,
        "dura": 0.95,
        "ano": 1855,
        "peso": "pesado"
       },
       {
-       "en": 96.27,
+       "en": 71.91,
        "dura": 0.95,
        "ano": 1855,
        "peso": "pesado"
       },
       {
-       "en": 101.7,
+       "en": 75.13,
        "dura": 1.4,
        "ano": 1855,
        "peso": "pesado"
@@ -15232,32 +15050,32 @@
       "foco": []
      },
      "h-libro-quiroz": {
-      "en": 32.52,
+      "en": 24.32,
       "etiqueta": true,
       "foco": [
        [
-        32.52,
-        41.52
+        24.32,
+        33.32
        ]
       ]
      },
      "h-carta-murrieta": {
-      "en": 48.83,
+      "en": 37.38,
       "etiqueta": true,
       "foco": [
        [
-        48.83,
-        57.83
+        37.38,
+        46.38
        ]
       ]
      },
      "h-mision-mendiburu": {
-      "en": 71.76,
+      "en": 53.9,
       "etiqueta": true,
       "foco": [
        [
-        71.76,
-        80.76
+        53.9,
+        62.9
        ]
       ]
      }
@@ -15276,7 +15094,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15293,7 +15111,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15314,7 +15132,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15332,7 +15150,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15359,7 +15177,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15376,7 +15194,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15397,7 +15215,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15415,7 +15233,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15432,7 +15250,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15449,7 +15267,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15466,7 +15284,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15489,7 +15307,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15511,7 +15329,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15531,7 +15349,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15552,7 +15370,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15570,7 +15388,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15588,7 +15406,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15608,7 +15426,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15640,7 +15458,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15661,7 +15479,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15681,7 +15499,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15699,7 +15517,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15720,7 +15538,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15741,7 +15559,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15760,7 +15578,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15780,7 +15598,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15811,7 +15629,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15833,7 +15651,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15851,7 +15669,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15871,7 +15689,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15890,7 +15708,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15910,7 +15728,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15932,7 +15750,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15952,7 +15770,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15973,7 +15791,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -15994,7 +15812,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16015,7 +15833,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16033,7 +15851,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16054,7 +15872,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16073,7 +15891,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16092,7 +15910,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16111,7 +15929,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16131,7 +15949,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16150,7 +15968,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16173,7 +15991,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16191,7 +16009,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16209,7 +16027,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16229,7 +16047,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16249,7 +16067,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16269,7 +16087,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16286,7 +16104,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16306,7 +16124,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16327,7 +16145,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16348,7 +16166,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16367,7 +16185,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16388,7 +16206,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16406,7 +16224,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16425,7 +16243,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16444,7 +16262,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16464,7 +16282,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16483,7 +16301,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16502,7 +16320,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16523,7 +16341,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16541,7 +16359,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16559,17 +16377,17 @@
       "atenua": [
        [
         0.05,
-        64.27
+        48.36
        ],
        [
-        78.05,
-        112.4
+        57.71,
+        85.83
        ]
       ],
       "atras": [
        [
-        65.87,
-        78.05
+        49.96,
+        57.71
        ]
       ]
      },
@@ -16589,11 +16407,11 @@
       "atenua": [
        [
         0.05,
-        64.27
+        48.36
        ],
        [
-        78.05,
-        112.4
+        57.71,
+        85.83
        ]
       ]
      },
@@ -16614,7 +16432,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16634,7 +16452,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16654,11 +16472,11 @@
       "atenua": [
        [
         0.05,
-        64.27
+        48.36
        ],
        [
-        78.05,
-        112.4
+        57.71,
+        85.83
        ]
       ]
      },
@@ -16678,7 +16496,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16698,13 +16516,13 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ],
       "atras": [
        [
-        65.87,
-        78.05
+        49.96,
+        57.71
        ]
       ]
      },
@@ -16721,7 +16539,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16739,7 +16557,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16754,7 +16572,7 @@
       "video": {
        "desde": 3,
        "corte": true,
-       "inicio": 117.05
+       "inicio": 88.42
       },
       "aspecto": 1.778,
       "recreacion": true,
@@ -16762,7 +16580,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16780,7 +16598,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16799,7 +16617,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16817,7 +16635,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16835,7 +16653,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16858,7 +16676,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16878,13 +16696,13 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ],
       "atras": [
        [
-        65.87,
-        78.05
+        49.96,
+        57.71
        ]
       ]
      },
@@ -16905,7 +16723,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16923,7 +16741,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16944,7 +16762,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16963,7 +16781,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -16983,7 +16801,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -17001,7 +16819,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -17021,7 +16839,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -17041,7 +16859,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -17058,7 +16876,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -17076,7 +16894,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -17097,7 +16915,7 @@
       "atenua": [
        [
         0.05,
-        112.4
+        85.83
        ]
       ]
      },
@@ -17107,7 +16925,7 @@
       "x": 1500,
       "y": 4400,
       "ancho": 600,
-      "en": 0.1,
+      "en": 0.4,
       "titulo": "«ALGUNOS HISTORIADORES SE HAN HECHO ECO DE LA INTERESADA JUSTIFICACIÓN QUE ECHENIQUE HICIERA»",
       "ref": "Q, P. 173",
       "tam": 26,
@@ -17115,8 +16933,8 @@
       "alto": 160,
       "atenua": [
        [
-        18.59,
-        112.4
+        15.61,
+        85.83
        ]
       ]
      },
@@ -17126,15 +16944,15 @@
       "x": 2200,
       "y": 4400,
       "ancho": 560,
-      "en": 8.58,
+      "en": 8.72,
       "texto": "SEGÚN EL PRÓLOGO DE MARCOS CUETO",
       "ref": "Q, PP. 17-18",
       "tam": 26,
       "rot": 1,
       "atenua": [
        [
-        18.59,
-        112.4
+        23.57,
+        85.83
        ]
       ]
      },
@@ -17144,15 +16962,15 @@
       "x": 2200,
       "y": 4650,
       "ancho": 480,
-      "en": 13.49,
+      "en": 11.76,
       "texto": "LA RIQUEZA, DERROCHADA EN LUJOS",
       "ref": "Q, P. 18",
       "tam": 26,
       "rot": -1,
       "atenua": [
        [
-        31.77,
-        112.4
+        23.57,
+        85.83
        ]
       ]
      },
@@ -17162,7 +16980,7 @@
       "x": 1500,
       "y": 4650,
       "ancho": 480,
-      "en": 19.34,
+      "en": 16.36,
       "titulo": "1980 · TESIS DE QUIROZ",
       "texto": "EL VALOR DE LA DEUDA SE HABÍA EXAGERADO",
       "ref": "CUETO, P. 17",
@@ -17172,8 +16990,8 @@
       "alto": 127,
       "atenua": [
        [
-        64.27,
-        112.4
+        48.36,
+        85.83
        ]
       ]
      },
@@ -17183,7 +17001,7 @@
       "x": 2020,
       "y": 4790,
       "ancho": 480,
-      "en": 32.52,
+      "en": 24.32,
       "titulo": "1987 · LA DEUDA DEFRAUDADA",
       "texto": "LA TESIS, PUBLICADA COMO LIBRO",
       "ref": "Q, N. 113",
@@ -17192,8 +17010,8 @@
       "alto": 133,
       "atenua": [
        [
-        54.35,
-        112.4
+        41.49,
+        85.83
        ]
       ]
      },
@@ -17203,7 +17021,7 @@
       "x": 1500,
       "y": 4900,
       "ancho": 480,
-      "en": 48.83,
+      "en": 37.38,
       "titulo": "LIMA · 10 DE SEPTIEMBRE DE 1852",
       "texto": "CARTA A LA CASA MURRIETA, DE LONDRES",
       "sub": "RECREACIÓN",
@@ -17213,8 +17031,8 @@
       "alto": 169,
       "atenua": [
        [
-        64.27,
-        112.4
+        48.36,
+        85.83
        ]
       ]
      },
@@ -17224,15 +17042,15 @@
       "x": 2050,
       "y": 4920,
       "ancho": 480,
-      "en": 55.1,
+      "en": 42.24,
       "texto": "1849 · ARREGLO DE LA DEUDA EXTERNA",
       "ref": "Q, P. 178",
       "tam": 26,
       "rot": -1,
       "atenua": [
        [
-        64.27,
-        112.4
+        57.71,
+        85.83
        ]
       ]
      },
@@ -17242,15 +17060,15 @@
       "x": 1500,
       "y": 5150,
       "ancho": 520,
-      "en": 78.8,
+      "en": 58.46,
       "texto": "RENEGOCIAR EL ARREGLO DE 1849",
       "ref": "Q, P. 179",
       "tam": 26,
       "rot": 1,
       "atenua": [
        [
-        96.27,
-        112.4
+        71.91,
+        85.83
        ]
       ]
      },
@@ -17260,7 +17078,7 @@
       "x": 2100,
       "y": 5150,
       "ancho": 480,
-      "en": 83.54,
+      "en": 62.2,
       "texto": "UN VALE ASOMA DEL SOBRE CERRADO",
       "ref": "Q, P. 179",
       "tam": 26,
@@ -17268,8 +17086,8 @@
       "rot": -1,
       "atenua": [
        [
-        96.27,
-        112.4
+        71.91,
+        85.83
        ]
       ]
      },
@@ -17279,17 +17097,11 @@
       "x": 2630,
       "y": 5150,
       "ancho": 540,
-      "en": 89.98,
+      "en": 67.64,
       "texto": "≈ 50 % SE VOLVIÓ DEUDA EXTERNA",
       "ref": "Q, P. 172",
       "tam": 26,
-      "rot": 1,
-      "atenua": [
-       [
-        101.7,
-        112.4
-       ]
-      ]
+      "rot": 1
      },
      {
       "id": "VALEFIN",
@@ -17297,7 +17109,7 @@
       "x": 2130,
       "y": 5410,
       "ancho": 260,
-      "en": 97.02,
+      "en": 72.66,
       "src": "videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale.png",
       "aspecto": 1.392,
       "recreacion": true,
@@ -17311,29 +17123,29 @@
        "ano": 1854,
        "texto": "1854",
        "en": -1,
-       "sale": 32.52
+       "sale": 24.32
       },
       {
        "ano": 1852,
        "texto": "1852",
-       "en": 32.52,
-       "sale": 48.83
+       "en": 24.32,
+       "sale": 37.38
       },
       {
        "ano": 1853,
        "texto": "1853",
        "en": -1,
-       "sale": 74.19
+       "sale": 55.4
       },
       {
        "ano": 1987,
        "texto": "1987",
-       "en": 48.83
+       "en": 37.38
       },
       {
        "ano": 1852,
        "texto": "1852",
-       "en": 74.19
+       "en": 55.4
       }
      ],
      "cuentas": []
@@ -17384,23 +17196,23 @@
     },
     "sfx": [
      {
-      "en": 32.77,
+      "en": 24.57,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 49.08,
+      "en": 37.63,
       "nombre": "hoja",
       "volumen": 0.25
      },
      {
-      "en": 72.01,
+      "en": 54.15,
       "nombre": "hoja",
       "volumen": 0.25
      }
     ],
     "rotulos": [],
-    "derivaFase": 901.4,
+    "derivaFase": 689.1,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -17409,7 +17221,7 @@
        "color": "#0b0a09",
        "x": 960,
        "y": 540,
-       "en": 99.1,
+       "en": 73.9,
        "entra": "aparece",
        "dura": 1.4,
        "peso": "solemne",
@@ -17425,7 +17237,7 @@
        "size": 46,
        "color": "ocre",
        "fuente": "mono",
-       "en": 100.5,
+       "en": 75.3,
        "entra": "aparece",
        "dura": 0.8,
        "fija": true
@@ -17439,7 +17251,7 @@
        "size": 150,
        "color": "papel",
        "fuente": "titulo",
-       "en": 101.0,
+       "en": 75.8,
        "entra": "crece",
        "dura": 0.9,
        "peso": "solemne",
@@ -17458,15 +17270,15 @@
    "audio": {},
    "voz_respiros": [
     {
-     "en": 37.05,
+     "en": 28.34,
      "dura": 2.0
     },
     {
-     "en": 68.16,
+     "en": 50.3,
      "dura": 1.0
     },
     {
-     "en": 96.9,
+     "en": 71.016,
      "dura": 1.5
     }
    ]

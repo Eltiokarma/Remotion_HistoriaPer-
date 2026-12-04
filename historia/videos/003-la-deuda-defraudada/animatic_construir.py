@@ -47,7 +47,7 @@ _RESP = {
     "s03": [("se abolió recién en mil ochocientos cincuenta y cuatro", 1.0), ("entre quinientos mil y seiscientos mil pesos", 1.5), ("En la segunda contó el caso de Novoa", 1.5), ("también en vales", 2.5), ("la trama que denunció Elías", 1.5)],
     # s04 (v6): la voz del grabado se parte en dos frases con ≈6 s sin voz en medio: el viaje de la cámara por la fila de gallinazos (la litografía
     # y su transición de 8 s corren sobre la primera frase y el respiro; el recorrido de 15 s sigue hasta «cigarro»)
-    "s04": [("reclamaba como suyo el resto de ese expediente", 3.0), ("en una carroza tirada por gallinazos", 8.0), ("las tramas de la consolidación", 3.0), ("al suegro del presidente", 2.0)],
+    "s04": [("reclamaba como suyo el resto de ese expediente", 3.0), ("en una carroza tirada por gallinazos", 8.0), ("tramas corruptas de la consolidación", 3.0), ("al suegro del presidente", 2.0)],
     "s05": [("pasó de cinco a veinticuatro millones de pesos en vales", 1.0), ("funcionarios corruptos y a sus secuaces", 2.5), ("los consolidados", 2.5), ("por sumas muy superiores a lo que habían costado", 2.0)],
     "s06": [("trece mil ochocientos pesos en vales", 2.5), ("sesenta y cinco de cada cien pesos que gastaba el Estado", 2.0), ("el crédito que debía levantar", 2.0)],
     "s07": [("el título de este episodio", 2.0), ("le pidió firmar", 1.0), ("acreedores de fuera", 1.5)],

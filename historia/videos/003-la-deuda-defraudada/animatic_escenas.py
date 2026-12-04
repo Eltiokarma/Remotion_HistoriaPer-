@@ -216,7 +216,7 @@ S.hito("h-plazo-junio", "uno en junio", barra=None)
 S.pz("JUN", "tira", 1849, -400, Ye, 400, "uno en junio", texto="JUNIO DE 1852 · PLAZO", ref="Q, P. 170", tam=26, rot=-1)
 S.hito("h-plazo-octubre", "otro en octubre", barra=None)
 S.pz("OCT", "tira", 1849, 60, Ye, 420, "otro en octubre", texto="OCTUBRE DE 1852 · PLAZO", ref="Q, P. 170", tam=26, filete="#b3261e", rot=1)
-S.plano(A("La deuda reconocida pasó de cinco") - 0.2, ["PILA51", "PILA52"], emax=0.9, dura=1.6, peso="pesado", motivo="vuelven las dos pilas del gancho a la misma escala: la cuenta")
+S.plano(A("La deuda interna reconocida pasó de cinco") - 0.2, ["PILA51", "PILA52"], emax=0.9, dura=1.6, peso="pesado", motivo="vuelven las dos pilas del gancho a la misma escala: la cuenta")
 S.pz("DOC", "tira", 1849, -400, Yf, 520, "los documentos de la consolidación", texto="DOCUMENTACIÓN DE LA CONSOLIDACIÓN", ref="Q, P. 172", tam=24, rot=-1)
 S.pz("NOTAR", "tira", 1849, 200, Yf, 420, "registros de los notarios", texto="REGISTROS NOTARIALES", ref="UP 2020, PP. 124-125", tam=24, rot=1)
 casillas = ["■" * 16 + "□" * 34, "□" * 50]
