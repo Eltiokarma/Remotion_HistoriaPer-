@@ -1,6 +1,6 @@
 # Estado del banco editorial
 
-**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 50 de 100.
+**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 60 de 100.
 
 El [temario original](temario-anterior.md) conserva el punto de partida. El [método](metodo.md) explica el criterio para sumar una ficha a este índice. Si una cifra o atribución cambia después de un nuevo cotejo, se corrige el expediente y se registra el cambio en su acta.
 
@@ -10,7 +10,7 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 | 021–040 | Brasil y Amazonía oriental | 15/20 |
 | 041–060 | México y Centroamérica | 10/20 |
 | 061–080 | Caribe | 15/20 |
-| 081–100 | Cono Sur | 0/20 |
+| 081–100 | Cono Sur | 10/20 |
 
 ## Expedientes cotejados
 
@@ -64,6 +64,16 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 - [FEH073. La fábrica de azúcar que todavía se construía y ya tenía una huelga](expedientes/073-sueldo-frome-jamaica.md)
 - [FEH074. Cuánto podía tardar en volver una cosecha de nuez moscada](expedientes/074-nuez-moscada-granada.md)
 - [FEH075. El bono que puede aplazar pagos cuando el seguro desembolsa](expedientes/075-bonos-huracan-barbados.md)
+- [FEH081. ¿Cómo se pagó con tierras una campaña que todavía no empezaba?](expedientes/081-bonos-por-tierra.md)
+- [FEH082. ¿Qué cambió cuando la carne pudo viajar sin el animal?](expedientes/082-carne-frio.md)
+- [FEH083. ¿Por qué una receta alemana se volvió industria en Fray Bentos?](expedientes/083-frasco-fray-bentos.md)
+- [FEH084. ¿Qué falta cuando una represa entrega casas lejos del trabajo?](expedientes/084-yacyreta-mudanza-trabajo.md)
+- [FEH085. ¿Cómo terminó la yerba de un bosque fiscal en un paquete de marca?](expedientes/085-yerba-fiscal-marca.md)
+- [FEH086. ¿Qué tiempo podía reclamar un obrero uruguayo después de 1915?](expedientes/086-ocho-horas.md)
+- [FEH087. ¿Por qué dos ahorros en dólares tuvieron destinos distintos en 2002?](expedientes/087-ahorros-uruguay-2002.md)
+- [FEH088. ¿Qué prometía el uno a uno antes de llamarse uno a uno?](expedientes/088-convertibilidad-austral.md)
+- [FEH089. ¿Qué queda de una deuda cuando los trabajadores reabren la fábrica?](expedientes/089-impa-fabrica-recuperada.md)
+- [FEH090. ¿Qué podía entregar un Estado a cambio de crédito tras la guerra?](expedientes/090-ferrocarril-paraguay-deuda.md)
 
 ## Cómo retomar
 
