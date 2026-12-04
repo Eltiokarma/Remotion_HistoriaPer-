@@ -7286,6 +7286,11 @@
       "bytes": 1227255,
       "subido": "2026-12-03"
     },
+    "public/videos/003-la-deuda-defraudada/imagenes/aplanadas/V_CHINCHA.jpg": {
+      "sha256": "0574cd8ef5306d59d4105c6d0bd803309fdeb66581adcaba415877efcf6f4a54",
+      "bytes": 422788,
+      "subido": "2026-12-04"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/chatgpt-v4/ciclos/aves-chincha/01-reposo.png": {
       "sha256": "cc08ffa7bd4b489492d16cd0fdf7f68d00dd43a56fbfd6b7188fd40cf3be9a7b",
       "bytes": 237208,
@@ -9394,6 +9399,61 @@
     "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale.png": {
       "sha256": "91a34a963b02f559aed4144087be9b861c0a7714c2bd208b0bcfd23f3a722005",
       "bytes": 2777033,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/musica/suno/ep3-cierre-a.mp3": {
+      "sha256": "b326ec42e55b4d858bfed5ea7a6b1523033ad1cce31291b8a53f26192d8d9202",
+      "bytes": 2240723,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/musica/suno/ep3-cierre-b.mp3": {
+      "sha256": "e8856b275666d1567c316dde707a2adb407cb2dec1fd5d476cde473de81af874",
+      "bytes": 2240723,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/musica/suno/ep3-golpe-a.mp3": {
+      "sha256": "a48929261de7cbf1b0ac00045ae785c97b2af5e1be2dd72c2ebd0d7b05a316a5",
+      "bytes": 2400801,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/musica/suno/ep3-golpe-b.mp3": {
+      "sha256": "d15e372a94c83922596abf2859052148e6ad39eab8d2e544235b7667c82665aa",
+      "bytes": 2400801,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/musica/suno/ep3-recorrido-a.mp3": {
+      "sha256": "9520c20440af7fa823e542f470d8409c463b88bb3fbb0f5751bc52023a3c4a32",
+      "bytes": 2400801,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/musica/suno/ep3-recorrido-b.mp3": {
+      "sha256": "edee1d4c800f6f2b5b2f293d8e3b36ae3e39a80ea677211c30e87ec0435445f0",
+      "bytes": 2400801,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/musica/suno/ep3-respiro-a.mp3": {
+      "sha256": "ea59828cc733fa64f11355a6de31c1f650ca7989e433d4c91289083f761b8280",
+      "bytes": 2400801,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/musica/suno/ep3-respiro-b.mp3": {
+      "sha256": "4cafe54263c4e372dfcab84f2763e2e2a7ed39fbea01a0cb55dafddaf70aa1da",
+      "bytes": 2400801,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/musica/suno/ep3-tension-a.mp3": {
+      "sha256": "a52e4ee986f95730a36971dce66ad8b8e477c152f826f189272e382167c91e54",
+      "bytes": 2400801,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/musica/suno/ep3-tension-b.mp3": {
+      "sha256": "dab9bb59ef498126d6265691cb8d9c204526603987d8ced06246309658ccf5d9",
+      "bytes": 2400801,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/musica/suno/ep3-tension-c.mp3": {
+      "sha256": "f2094677a6d3fc6a10adebaec6e85ed55b5ab6a25ebd8afdbc5d2298ccc0dc6f",
+      "bytes": 1440749,
       "subido": "2026-12-04"
     },
     "public/videos/005-la-plata-y-el-mercurio/bocetos/0-1.png": {
