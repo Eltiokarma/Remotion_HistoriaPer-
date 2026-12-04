@@ -340,3 +340,14 @@ Saldo al empezar: 2626,01 (`balance`). La cuenta la usaban otros agentes a la ve
 mismo minuto), así que el gasto propio se mide por línea y no por diferencia de saldo. Tiempo humano: ninguno. Tiempo del
 agente: sin medir con precisión (las generaciones van de 07:35 a 07:43 UTC; la lectura previa y la medición, aparte). Render:
 ninguno.
+
+## Elección de variantes (4 de diciembre, por medidas; Gerson delegó la elección)
+
+- **Clímax: `e3-01-deuda-golpe-a`.** Tiene la cola entera (1,40 s: golpe, asiento y silencio), mientras que en la `-b` la
+  generación corta la cola en 120 ms y el golpe termina en seco. Además sale de la misma toma que la pila de la ESC 0
+  (`e3-03`): el clímax es el mismo sonido que el espectador oyó al principio, ahora grande (rima sonora, audiovision). La `-b`
+  es 6 dB más fuerte, pero el nivel se fija en la mezcla (+4 dB, §4.2); la forma no se puede arreglar.
+- **Sello: `e3-02-sello-peso-a`.** Es un solo ataque con caída limpia y grave («el Estado que se obliga»), y es 2,2 dB más
+  fuerte en LUFS que la `-b` con el mismo pico. La `-b` es el más fuerte de cuatro golpes seguidos, más seco y «de oficina»:
+  le quita peso al último sonido antes del silencio de Novoa.
+- Las `-b` quedan en el repositorio como reserva.
