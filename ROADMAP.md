@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-12-03**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **84** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
+✅ hecho: **85** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **4** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -139,6 +139,7 @@ gantt
   Ep. 2 Saqueo patriota rigor — cerrar con Quiroz los [VERIFICAR] de linea.json, correcciones de pantalla del escribano y cotejo de las tres imágenes :done, e2lsaqueorigor, 2026-12-03, 1d
   Ep. 2 Saqueo patriota animatic al día con el motor A7 (avisos de §24, gestos y ciclos v7, sellos por clase, referencias en la esquina) :done, e2ksaqueopantallaa7, 2026-12-03, 2d
   Ep. 5 El contrato Dreyfus (tramo IV, 1860–1879) expediente y manuscrito v1 :done, e5manuscritotramoiv, 2026-12-03, 1d
+  Ep. 3 auditoría de lo entregado por ChatGPT y encargo nuevo (solo recursos) :done, e3auditoriachatgpt, 2026-12-04, 1d
 ```
 
 Sin fecha (27): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado).
@@ -908,6 +909,11 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Guion v1.1: 9 escenas, 2228 palabras, ≈ 14:21 de voz estimada (sin voz grabada). Escribano: 50 hallazgos; cotejo: 36 (3 altos cada uno, sobre todo el 20 % del A.4 dicho como parte del gasto). Aplicado lo que no pide decisión; 9 decisiones para Gerson al final del guion. [VERIFICAR] abiertos: adelanto mensual de Dreyfus (Q, p. 208 no cuadra), lugar del banquete, fechas fuera de Q (golpe de 1872, asesinato de Pardo, tren a Puno). Sin imágenes, voz ni animatic.
   - Evidencia: [diseno/expediente.md](historia/videos/006-el-contrato-dreyfus/diseno/expediente.md) · [006-el-contrato-dreyfus/guion-v1.md](historia/videos/006-el-contrato-dreyfus/guion-v1.md) · [006-el-contrato-dreyfus/revision_escribano_v1_2026-12-03.md](historia/videos/006-el-contrato-dreyfus/revision_escribano_v1_2026-12-03.md) · [006-el-contrato-dreyfus/revision_cotejo_v1_2026-12-03.md](historia/videos/006-el-contrato-dreyfus/revision_cotejo_v1_2026-12-03.md) · [006-el-contrato-dreyfus/fuentes.md](historia/videos/006-el-contrato-dreyfus/fuentes.md) · [006-el-contrato-dreyfus/glosario.txt](historia/videos/006-el-contrato-dreyfus/glosario.txt)
+- [x] **Ep. 3: auditoría de lo entregado por ChatGPT y encargo nuevo (solo recursos)** `e3-auditoria-chatgpt` — ✅ hecho
+  - Entregable: Informe con veredicto por recurso (usar, retocar, rehacer), medidas contra el Ep. 1 y reglas para el próximo encargo; prompt nuevo de ChatGPT.
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [003-la-deuda-defraudada/auditoria_chatgpt_2026-12-04.md](historia/videos/003-la-deuda-defraudada/auditoria_chatgpt_2026-12-04.md) · [docs/PROMPT_CHATGPT_RECURSOS_2026-12-04.md](docs/PROMPT_CHATGPT_RECURSOS_2026-12-04.md)
 
 ## Máquinas
 

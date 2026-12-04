@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -3206,6 +3206,25 @@
         "maquina": "contenedor"
       },
       "nota": "Guion v1.1: 9 escenas, 2228 palabras, ≈ 14:21 de voz estimada (sin voz grabada). Escribano: 50 hallazgos; cotejo: 36 (3 altos cada uno, sobre todo el 20 % del A.4 dicho como parte del gasto). Aplicado lo que no pide decisión; 9 decisiones para Gerson al final del guion. [VERIFICAR] abiertos: adelanto mensual de Dreyfus (Q, p. 208 no cuadra), lugar del banquete, fechas fuera de Q (golpe de 1872, asesinato de Pardo, tren a Puno). Sin imágenes, voz ni animatic."
+    },
+    {
+      "id": "e3-auditoria-chatgpt",
+      "fase": "e2",
+      "titulo": "Ep. 3: auditoría de lo entregado por ChatGPT y encargo nuevo (solo recursos)",
+      "entregable": "Informe con veredicto por recurso (usar, retocar, rehacer), medidas contra el Ep. 1 y reglas para el próximo encargo; prompt nuevo de ChatGPT.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/auditoria_chatgpt_2026-12-04.md",
+        "docs/PROMPT_CHATGPT_RECURSOS_2026-12-04.md"
+      ],
+      "tiempo": null
     }
   ]
 }
