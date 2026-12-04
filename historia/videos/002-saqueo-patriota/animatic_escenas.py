@@ -463,8 +463,8 @@ vent(S, "V_MITAD", "h-mitad", 1000, "LA MITAD · LONDRES, 1825", [
     Im(G3 + "obj-12-monedas.png", 420, 470, 240, mit, entra="cae", etiqueta={"texto": "COMISIONES", "en": round(mit + 0.3, 2), "lado": "abajo", "size": 30}),
     Im(G3 + "obj-12-monedas.png", 820, 470, 240, mit + 0.9, entra="cae", rot=8, etiqueta={"texto": "GASTOS", "en": round(mit + 1.2, 2), "lado": "abajo", "size": 30}),
     Im(G3 + "obj-12-monedas.png", 1240, 470, 240, mit + 1.8, entra="cae", rot=-6, etiqueta={"texto": ["INTERESES COBRADOS DE ENTRADA", "SE DESCUENTAN ANTES DE ENTREGAR"], "en": round(mit + 2.2, 2), "lado": "abajo", "size": 26}),
-    rect(700, 850, 700, 60, "#7B2D18", fm + 0.3), Tx("SE QUEDA EN LONDRES: LA MITAD", 700, 850, fm + 0.5, 28, fuente="maquina", w=680, respaldo=False),
-    rect(1420, 850, 700, 60, "#5e6b4e", fm + 0.9), Tx("LLEGA AL PERÚ: LA OTRA MITAD", 1420, 850, fm + 1.1, 28, fuente="maquina", w=680, respaldo=False),
+    rect(700, 850, 700, 60, "#7B2D18", fm + 0.3, hijos=[Tx("SE QUEDA EN LONDRES: LA MITAD", 350, 30, fm + 0.5, 28, fuente="maquina", w=680, respaldo=False)]),
+    rect(1420, 850, 700, 60, "#5e6b4e", fm + 0.9, hijos=[Tx("LLEGA AL PERÚ: LA OTRA MITAD", 350, 30, fm + 1.1, 28, fuente="maquina", w=680, respaldo=False)]),
 ], "Ahí está la mitad que vimos al principio", ofi - 0.4, rot="1825 · LLEGA LA MITAD", empuje=(990, 545, 1.04))
 # M4 (escalón 2): el gato ve irse la mitad de las monedas, mira la suya y la guarda detrás de la espalda
 gx, gy = dentro("V_MITAD", 1700, 1010)
@@ -714,8 +714,8 @@ vent(S, "V_CONSIG", "h-consignacion", 0, "LA CONSIGNACIÓN DEL GUANO", [
     FL([[900, 800], [640, 860], [380, 800]], adl + 0.5, color="rojo"),
     Tx("ADELANTO = PRÉSTAMO A CUENTA DEL GUANO QUE AÚN NO SE VENDE", 640, 910, adl + 0.8, 30, fuente="maquina", w=1150),
     Tx("HASTA 1 % DE INTERÉS AL MES · SEGÚN QUIROZ", 640, 975, uno, 30, fuente="maquina", w=900, color="rojo", enfasis="1 %"),
-    rect(1500, 760, 560, 64, "#b3261e", doc), Tx("ADELANTOS: HASTA 12 % AL AÑO", 1500, 760, doc + 0.2, 28, fuente="maquina", w=540, respaldo=False),
-    rect(1360, 850, 280, 64, "#6b5332", doc + 1.6), Tx("LONDRES: 6 %", 1360, 850, doc + 1.8, 28, fuente="maquina", w=270, respaldo=False),
+    rect(1500, 760, 560, 64, "#b3261e", doc, hijos=[Tx("ADELANTOS: HASTA 12 % AL AÑO", 280, 32, doc + 0.2, 28, fuente="maquina", w=540, respaldo=False)]),
+    rect(1360, 850, 280, 64, "#6b5332", doc + 1.6, hijos=[Tx("LONDRES: 6 %", 140, 32, doc + 1.8, 28, fuente="maquina", w=270, respaldo=False)]),
     Tx("HASTA EL DOBLE", 1640, 930, doc + 2.6, 40, fuente="imprenta", w=400),
 ], "casas comerciales llamadas consignatarias", sbn - 0.3, rot="DESDE 1842 · CONSIGNACIÓN", empuje=(1000, 600, 1.06), tarde=0.3)
 for hh in ("h-comision-gastos", "h-adelanto", "h-uno-por-ciento", "h-doce", "h-sobornos-func"):
@@ -738,8 +738,8 @@ vent(S, "V_CLAY", "h-clay-1848", 300, "LA CUENTA DE CLAY · 1848", [
     dict(fondo_img(G3 + "fondo-mesa-expediente.png", w=2040, z=-0.25, nivel=0.5)),
     Tx("DE CADA 100 PESOS DE GUANO", 960, 180, cua - 0.6, 50, fuente="imprenta", w=1300),
     rect(960, 400, 1200, 110, "#6b5332", cua - 0.4, sale=round(cua + 0.9, 2)),
-    rect(810, 400, 900, 110, "#5e6b4e", cua + 0.9), Tx("75 · EL RESTO", 810, 400, cua + 1.1, 40, fuente="maquina", w=800, respaldo=False),
-    rect(1410, 400, 300, 110, "#b3261e", cua + 0.9, sale=round(qui + 1.2, 2)), Tx("25 EN PAPELES", 1410, 400, cua + 1.3, 30, fuente="maquina", w=290, respaldo=False, sale=round(qui + 1.2, 2)),
+    rect(810, 400, 900, 110, "#5e6b4e", cua + 0.9, hijos=[Tx("75 · EL RESTO", 450, 55, cua + 1.1, 40, fuente="maquina", w=800, respaldo=False)]),
+    rect(1410, 400, 300, 110, "#b3261e", cua + 0.9, sale=round(qui + 1.2, 2), hijos=[Tx("25 EN PAPELES", 150, 55, cua + 1.3, 30, fuente="maquina", w=290, respaldo=False, sale=round(qui + 1.2, 2))]),
     Tx("UNA CUARTA PARTE, EN SUS PROPIOS PAPELES DE DEUDA", 960, 520, cua + 2.0, 28, fuente="mono", w=1300),
     {"tipo": "caja", "x": 1410, "y": 400, "w": 300, "h": 110, "color": "#3a2a1a", "en": round(qui + 1.2, 2), "opacidad": 0.45, "sombra": False},
     rect(1290, 400, 60, 110, "#b3261e", qui + 1.2), Tx("DICE 25 · VALE ≈ 5", 1410, 300, qui + 1.6, 40, fuente="imprenta", w=600, color="rojo", enfasis="≈ 5"),
@@ -821,10 +821,10 @@ S.h("h-cuenta-colonia"); S.h("h-cuenta-independencia"); S.h("h-indirectos", etiq
 vent(S, "V_CUENTA", "h-cuenta-independencia", 2300, "LA CUENTA · CUÁNTO COSTÓ LA CORRUPCIÓN", [
     dict(fondo_img(G3 + "fondo-mesa-historiador.png", w=2040, z=-0.25, nivel=0.45)),
     Tx("COSTO DE LA CORRUPCIÓN, COMPARADO CON EL GASTO DEL ESTADO", 960, 130, cta + 2.8, 34, fuente="maquina", w=1600),
-    rect(960, 330, 1000, 70, "#4a4034", col - 0.5), Tx("EL GASTO DEL ESTADO = 10", 960, 330, col - 0.3, 28, fuente="maquina", w=900, respaldo=False),
-    rect(665, 470, 410, 90, "#7B2D18", col + 1.8), Tx("≈ 4 DE CADA 10", 665, 470, col + 2.0, 34, fuente="maquina", w=400, respaldo=False),
+    rect(960, 330, 1000, 70, "#4a4034", col - 0.5, hijos=[Tx("EL GASTO DEL ESTADO = 10", 500, 35, col - 0.3, 28, fuente="maquina", w=900, respaldo=False)]),
+    rect(665, 470, 410, 90, "#7B2D18", col + 1.8, hijos=[Tx("≈ 4 DE CADA 10", 205, 45, col + 2.0, 34, fuente="maquina", w=400, respaldo=False)]),
     Tx("FINAL DE LA COLONIA · 1810-1820 · 41 %", 1320, 470, col + 2.4, 28, fuente="mono", w=800),
-    rect(1155, 650, 1390, 90, "#b3261e", ind + 2.6), Tx("CASI 14 POR CADA 10", 800, 650, ind + 2.8, 34, fuente="maquina", w=600, respaldo=False),
+    rect(1155, 650, 1390, 90, "#b3261e", ind + 2.6, hijos=[Tx("CASI 14 POR CADA 10", 340, 45, ind + 2.8, 34, fuente="maquina", w=600, respaldo=False)]),
     Tx("INDEPENDENCIA TEMPRANA · 1821-1829 · 139 %", 960, 760, ind + 3.2, 28, fuente="mono", w=900),
     Tx("PASA DE 10: INCLUYE COSTOS INDIRECTOS (EL CONTRABANDO, LA INVERSIÓN QUE NO LLEGÓ)", 960, 900, idr, 28, fuente="maquina", w=1700),
     Tx("Q, CUADROS DE COSTOS; ESTIMADOS DEL AUTOR", 960, 970, idr + 1.2, 22, fuente="mono", w=1000),

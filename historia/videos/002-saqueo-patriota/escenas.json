@@ -28994,14 +28994,7 @@
           "size": 26,
           "margen": 14,
           "filete": "ocre"
-         },
-         "apaga": [
-          {
-           "en": 29.68,
-           "nivel": 0.3,
-           "dura": 0.5
-          }
-         ]
+         }
         },
         {
          "tipo": "imagen",
@@ -29053,19 +29046,21 @@
          "color": "#7B2D18",
          "en": 28.88,
          "entra": "crece",
-         "sombra": true
-        },
-        {
-         "tipo": "texto",
-         "texto": "SE QUEDA EN LONDRES: LA MITAD",
-         "x": 700,
-         "y": 790,
-         "w": 680,
-         "en": 29.08,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": false
+         "sombra": true,
+         "hijos": [
+          {
+           "tipo": "texto",
+           "texto": "SE QUEDA EN LONDRES: LA MITAD",
+           "x": 350,
+           "y": 30,
+           "w": 680,
+           "en": 29.08,
+           "size": 28,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false
+          }
+         ]
         },
         {
          "tipo": "caja",
@@ -29076,19 +29071,21 @@
          "color": "#5e6b4e",
          "en": 29.48,
          "entra": "crece",
-         "sombra": true
-        },
-        {
-         "tipo": "texto",
-         "texto": "LLEGA AL PERÚ: LA OTRA MITAD",
-         "x": 1420,
-         "y": 790,
-         "w": 680,
-         "en": 29.68,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": false
+         "sombra": true,
+         "hijos": [
+          {
+           "tipo": "texto",
+           "texto": "LLEGA AL PERÚ: LA OTRA MITAD",
+           "x": 350,
+           "y": 30,
+           "w": 680,
+           "en": 29.68,
+           "size": 28,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false
+          }
+         ]
         }
        ],
        "inicio": {
@@ -51886,7 +51883,7 @@
          "respaldoAlfa": 0.86,
          "apaga": [
           {
-           "en": 28.1,
+           "en": 30.5,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -51903,14 +51900,7 @@
          "color": "papel",
          "fuente": "maquina",
          "respaldo": true,
-         "respaldoAlfa": 0.86,
-         "apaga": [
-          {
-           "en": 29.7,
-           "nivel": 0.3,
-           "dura": 0.5
-          }
-         ]
+         "respaldoAlfa": 0.86
         },
         {
          "tipo": "flecha",
@@ -51948,14 +51938,7 @@
          "fuente": "maquina",
          "respaldo": true,
          "clase": "concepto",
-         "respaldoAlfa": 0.86,
-         "apaga": [
-          {
-           "en": 30.5,
-           "nivel": 0.3,
-           "dura": 0.5
-          }
-         ]
+         "respaldoAlfa": 0.86
         },
         {
          "tipo": "texto",
@@ -51981,20 +51964,21 @@
          "color": "#b3261e",
          "en": 27.9,
          "entra": "crece",
-         "sombra": true
-        },
-        {
-         "tipo": "texto",
-         "texto": "ADELANTOS: HASTA 12 % AL AÑO",
-         "x": 1500,
-         "y": 680,
-         "w": 540,
-         "en": 28.1,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": false,
-         "clase": "cifra"
+         "sombra": true,
+         "hijos": [
+          {
+           "tipo": "texto",
+           "texto": "ADELANTOS: HASTA 12 % AL AÑO",
+           "x": 280,
+           "y": 32,
+           "w": 540,
+           "en": 28.1,
+           "size": 28,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false
+          }
+         ]
         },
         {
          "tipo": "caja",
@@ -52005,27 +51989,27 @@
          "color": "#6b5332",
          "en": 29.5,
          "entra": "crece",
-         "sombra": true
-        },
-        {
-         "tipo": "texto",
-         "texto": "LONDRES: 6 %",
-         "x": 1420,
-         "y": 930,
-         "w": 262,
-         "en": 29.7,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": true,
-         "clase": "cifra",
-         "respaldoAlfa": 0.86
+         "sombra": true,
+         "hijos": [
+          {
+           "tipo": "texto",
+           "texto": "LONDRES: 6 %",
+           "x": 140,
+           "y": 32,
+           "w": 270,
+           "en": 29.7,
+           "size": 28,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false
+          }
+         ]
         },
         {
          "tipo": "texto",
          "texto": "HASTA EL DOBLE",
          "x": 1640,
-         "y": 310,
+         "y": 930,
          "w": 358,
          "en": 30.5,
          "size": 34,
@@ -52260,25 +52244,19 @@
          "color": "#5e6b4e",
          "en": 72.9,
          "entra": "crece",
-         "sombra": true
-        },
-        {
-         "tipo": "texto",
-         "texto": "75 · EL RESTO",
-         "x": 810,
-         "y": 320,
-         "w": 800,
-         "en": 73.1,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": false,
-         "clase": "cifra",
-         "apaga": [
+         "sombra": true,
+         "hijos": [
           {
-           "en": 85.34,
-           "nivel": 0.3,
-           "dura": 0.5
+           "tipo": "texto",
+           "texto": "75 · EL RESTO",
+           "x": 450,
+           "y": 55,
+           "w": 800,
+           "en": 73.1,
+           "size": 40,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false
           }
          ]
         },
@@ -52292,21 +52270,22 @@
          "en": 72.9,
          "entra": "crece",
          "sombra": true,
-         "sale": 80.78
-        },
-        {
-         "tipo": "texto",
-         "texto": "25 EN PAPELES",
-         "x": 1410,
-         "y": 320,
-         "w": 290,
-         "en": 73.3,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": false,
          "sale": 80.78,
-         "clase": "cifra"
+         "hijos": [
+          {
+           "tipo": "texto",
+           "texto": "25 EN PAPELES",
+           "x": 150,
+           "y": 55,
+           "w": 290,
+           "en": 73.3,
+           "size": 30,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false,
+           "sale": 80.78
+          }
+         ]
         },
         {
          "tipo": "texto",
@@ -60861,7 +60840,7 @@
          "respaldoAlfa": 0.86,
          "apaga": [
           {
-           "en": 89.7,
+           "en": 94.58,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -60876,26 +60855,19 @@
          "color": "#4a4034",
          "en": 80.9,
          "entra": "crece",
-         "sombra": true
-        },
-        {
-         "tipo": "texto",
-         "texto": "EL GASTO DEL ESTADO = 10",
-         "x": 1000,
-         "y": 410,
-         "w": 547,
-         "en": 81.1,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": true,
-         "clase": "concepto",
-         "respaldoAlfa": 0.86,
-         "apaga": [
+         "sombra": true,
+         "hijos": [
           {
-           "en": 90.1,
-           "nivel": 0.3,
-           "dura": 0.5
+           "tipo": "texto",
+           "texto": "EL GASTO DEL ESTADO = 10",
+           "x": 500,
+           "y": 35,
+           "w": 900,
+           "en": 81.1,
+           "size": 28,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false
           }
          ]
         },
@@ -60908,26 +60880,19 @@
          "color": "#7B2D18",
          "en": 83.2,
          "entra": "crece",
-         "sombra": true
-        },
-        {
-         "tipo": "texto",
-         "texto": "≈ 4 DE CADA 10",
-         "x": 665,
-         "y": 550,
-         "w": 324,
-         "en": 83.4,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": true,
-         "clase": "cifra",
-         "respaldoAlfa": 0.86,
-         "apaga": [
+         "sombra": true,
+         "hijos": [
           {
-           "en": 93.38,
-           "nivel": 0.3,
-           "dura": 0.5
+           "tipo": "texto",
+           "texto": "≈ 4 DE CADA 10",
+           "x": 205,
+           "y": 45,
+           "w": 400,
+           "en": 83.4,
+           "size": 34,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false
           }
          ]
         },
@@ -60935,7 +60900,7 @@
          "tipo": "texto",
          "texto": "FINAL DE LA COLONIA · 1810-1820 · 41 %",
          "x": 1320,
-         "y": 530,
+         "y": 470,
          "w": 800,
          "en": 83.8,
          "size": 34,
@@ -60943,14 +60908,7 @@
          "fuente": "mono",
          "respaldo": true,
          "clase": "cifra",
-         "respaldoAlfa": 0.86,
-         "apaga": [
-          {
-           "en": 94.58,
-           "nivel": 0.3,
-           "dura": 0.5
-          }
-         ]
+         "respaldoAlfa": 0.86
         },
         {
          "tipo": "caja",
@@ -60961,27 +60919,27 @@
          "color": "#b3261e",
          "en": 89.5,
          "entra": "crece",
-         "sombra": true
-        },
-        {
-         "tipo": "texto",
-         "texto": "CASI 14 POR CADA 10",
-         "x": 800,
-         "y": 730,
-         "w": 429,
-         "en": 89.7,
-         "size": 34,
-         "color": "papel",
-         "fuente": "maquina",
-         "respaldo": true,
-         "clase": "cifra",
-         "respaldoAlfa": 0.86
+         "sombra": true,
+         "hijos": [
+          {
+           "tipo": "texto",
+           "texto": "CASI 14 POR CADA 10",
+           "x": 340,
+           "y": 45,
+           "w": 600,
+           "en": 89.7,
+           "size": 34,
+           "color": "papel",
+           "fuente": "maquina",
+           "respaldo": false
+          }
+         ]
         },
         {
          "tipo": "texto",
          "texto": "INDEPENDENCIA TEMPRANA · 1821-1829 · 139 %",
          "x": 960,
-         "y": 840,
+         "y": 760,
          "w": 872,
          "en": 90.1,
          "size": 34,
@@ -60995,7 +60953,7 @@
          "tipo": "texto",
          "texto": "PASA DE 10: INCLUYE COSTOS INDIRECTOS (EL CONTRABANDO, LA INVERSIÓN QUE NO LLEGÓ)",
          "x": 960,
-         "y": 960,
+         "y": 900,
          "w": 1700,
          "en": 93.38,
          "size": 34,
@@ -61008,8 +60966,8 @@
         {
          "tipo": "texto",
          "texto": "Q, CUADROS DE COSTOS; ESTIMADOS DEL AUTOR",
-         "x": 1440,
-         "y": 730,
+         "x": 960,
+         "y": 990,
          "w": 766,
          "en": 94.58,
          "size": 26,
