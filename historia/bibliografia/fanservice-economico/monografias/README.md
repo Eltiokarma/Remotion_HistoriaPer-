@@ -2,7 +2,7 @@
 
 Los textos de esta carpeta son monografías, no las [fichas de selección de temas](../estado.md). La meta es 100 monografías en Markdown, cada una con 8–10 páginas de cuerpo sin contar bibliografía ni acta, con investigación documental y dos lecturas. **Los únicos trabajos que cuentan son los que aparecen en la tabla de entregas.** El banco de fichas no suma al total de esta etapa.
 
-**Total verificado: 63 de 100 monografías.**
+**Total verificado: 65 de 100 monografías.**
 
 ## Primera tanda
 
@@ -68,6 +68,8 @@ La prueba de extensión usa papel A4, márgenes de 2,5 cm, Times de 12 puntos, i
 | FEH069 | [La última zafra de San Cristóbal y la deuda que quedó por pagar](069-ultima-zafra-san-cristobal.md) | 9 | [Acta](revision/FEH069.md) |
 | FEH070 | [Las casas de Shell mostraban la jerarquía de la refinería](070-casas-petroleo-curazao.md) | 10 | [Acta](revision/FEH070.md) |
 | FEH071 | [La banana de Santa Lucía y el precio de llegar a Europa](071-banano-santa-lucia.md) | 10 | [Acta](revision/FEH071.md) |
+| FEH072 | [Cosechar sal lejos de casa en Bonaire](072-sal-bonaire.md) | 10 | [Acta](revision/FEH072.md) |
+| FEH073 | [El jornal de los obreros que levantaron el ingenio de Frome](073-sueldo-frome-jamaica.md) | 9 | [Acta](revision/FEH073.md) |
 | FEH081 | [El acreedor que cobraría en tierra](081-bonos-por-tierra.md) | 10 | [Acta](revision/FEH081.md) |
 | FEH082 | [Del corral de la pampa al mostrador británico](082-carne-frio.md) | 9 | [Acta](revision/FEH082.md) |
 | FEH083 | [El frasco de Fray Bentos](083-frasco-fray-bentos.md) | 10 | [Acta](revision/FEH083.md) |
