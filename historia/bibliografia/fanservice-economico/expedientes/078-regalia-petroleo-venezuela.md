@@ -8,7 +8,7 @@ Una regalía calculada como fracción de la producción parte de lo que sale del
 
 ## Lo que sabemos
 
-La investigación de Jesús Mora Contreras identifica dos decisiones fiscales: uniformar la regalía mínima en un sexto de la producción y someter a las compañías al régimen general de impuestos, incluido el impuesto sobre la renta [1]. Un telegrama de febrero de 1943 cuenta que el presidente Isaías Medina Angarita entregó a representantes de las petroleras el borrador final. El embajador estadounidense observó que la disposición sobre refinación objetada por las compañías se había separado del borrador legislativo que él describía [2]. Ese despacho documenta una negociación, no certifica por sí mismo el texto aprobado.
+El artículo 41, ordinal 1.º, fijó como tasa ordinaria un sexto del crudo extraído y medido en el campo. El Ejecutivo podía elegir un pago en efectivo, en crudo o combinado, y autorizar ciertas rebajas. Además de la regalía, Jesús Mora Contreras identifica la incorporación de las compañías al régimen general de impuestos, incluido el impuesto sobre la renta [1], [3]. Un telegrama de febrero de 1943 cuenta que el presidente Isaías Medina Angarita entregó a representantes de las petroleras el borrador final. El embajador estadounidense observó que la disposición sobre refinación objetada por las compañías se había separado del borrador legislativo que él describía [2]. Ese despacho documenta una negociación, no certifica por sí mismo el texto aprobado.
 
 La proporción de la regalía sirve para calcular lo que corresponde al Estado, pero no prueba cuánto cobró ni si recibió crudo. Recaudar sobre ganancias exige además verificar las cuentas de las compañías. Para hablar de lo que llegó al presupuesto no basta la tasa: también importan cuánto se extrajo, cuánto se vendió y cuánto se reconoció como costo [1].
 
@@ -22,5 +22,6 @@ La proporción de la regalía sirve para calcular lo que corresponde al Estado, 
 
 1. [1] J. Mora Contreras, “Derechos de propiedad, compañías petroleras, Estado y renta en Venezuela”, [estudio publicado en América Latina Hoy, p. 7 del PDF, apartado de la reforma de 1943](https://revistas.usal.es/cuatro/index.php/1130-2887/en/article/download/5939/5967/20515#page=7), 2009.
 2. [2] F. P. Corrigan, “The Ambassador in Venezuela to the Secretary of State”, 5 de febrero de 1943, [FRUS 1943, vol. VI, doc. 682](https://history.state.gov/historicaldocuments/frus1943v06/d682).
+3. [3] Congreso Nacional de Venezuela, *Ley de Hidrocarburos*, *Gaceta Oficial*, n.º 31 extraordinario, 13 de marzo de 1943, [p. 7, art. 41, ordinal 1.º y parágrafo](https://www.petroleoydesarrollo.com/_files/ugd/69bae2_69f4bfba53fc498abe91b54f21f0998a.pdf#page=7).
 
-**Control de redacción:** se cotejaron los conceptos y se evitó llamar reparto de utilidades al impuesto. Antes del guion, cotejar el texto de la Gaceta extraordinaria 31 y la base legal exacta de pago. Se aplicó el acta Escribano FEH076–080.
+**Control de redacción:** se cotejaron los conceptos y se evitó llamar reparto de utilidades al impuesto. Se aplicó el acta Escribano FEH076–080 y se cotejó después el facsímil de la Gaceta: confirma la tasa ordinaria y las distintas formas de pago. Lo cobrado en efectivo o crudo queda por demostrar con cuentas de ejecución.
