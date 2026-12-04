@@ -2,7 +2,7 @@
 
 Los textos de esta carpeta son monografías, no las [fichas de selección de temas](../estado.md). La meta es 100 monografías en Markdown, cada una con 8–10 páginas de cuerpo sin contar bibliografía ni acta, con investigación documental y dos lecturas. **Los únicos trabajos que cuentan son los que aparecen en la tabla de entregas.** El banco de fichas no suma al total de esta etapa.
 
-**Total verificado: 23 de 100 monografías.**
+**Total verificado: 25 de 100 monografías.**
 
 ## Primera tanda
 
@@ -36,6 +36,8 @@ La prueba de extensión usa papel A4, márgenes de 2,5 cm, Times de 12 puntos, i
 | FEH061 | [¿A quién indemnizó Gran Bretaña cuando abolió la esclavitud?](061-compensacion-jamaica.md) | 9 | [Acta](revision/FEH061.md) |
 | FEH062 | [¿Por qué convenía comprar un ingenio en marcha?](062-comprar-ingenio-barbados.md) | 9 | [Acta](revision/FEH062.md) |
 | FEH063 | [El lago de asfalto que se convirtió en concesión](063-asfalto-trinidad.md) | 9 | [Acta](revision/FEH063.md) |
+| FEH064 | [El descuento que recibió el azúcar de Cuba en Estados Unidos](064-arancel-cuba-1903.md) | 8 | [Acta](revision/FEH064.md) |
+| FEH065 | [El impuesto que llegaba al cafetal. Haití y el diagnóstico fiscal de 1949](065-impuesto-cafe-haiti.md) | 8 | [Acta](revision/FEH065.md) |
 | FEH081 | [El acreedor que cobraría en tierra](081-bonos-por-tierra.md) | 10 | [Acta](revision/FEH081.md) |
 | FEH082 | [Del corral de la pampa al mostrador británico](082-carne-frio.md) | 9 | [Acta](revision/FEH082.md) |
 | FEH083 | [El frasco de Fray Bentos](083-frasco-fray-bentos.md) | 10 | [Acta](revision/FEH083.md) |
