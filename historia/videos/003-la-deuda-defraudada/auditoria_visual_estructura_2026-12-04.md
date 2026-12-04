@@ -1,0 +1,69 @@
+# Ep. 3 · auditoría visual con `estructura-visual-motion` (animatic A1, voz final, 4 de diciembre de 2026)
+
+Vistas: las 9 hojas de contacto y los cuadros t0008, t0057, t0084, t0095 y t0112. Medidas: `narracion_tiempos.json`, `voz_palabras.json`, `escenas.json` (`voz_respiros` y piezas GAL1/GAL2 de la s04) y `animatic_escenas.py`. El tiempo del cuadro es (tNNNN − 1) × 6 s. Pruebas pendientes: la de otra persona («¿qué pasó?») y la de «sin sonido».
+
+## Veredicto
+
+Se **entiende** a medias y se **siente** poco. El corcho aclara quién es quién y las actas y el grabado dan buenos cambios de espacio, pero las cuatro cumbres del guion (cifra de Novoa, «los consolidados», barras 100/65 y gallinazos) no son las imágenes más intensas: las barras no son barras, la palabra del episodio es una tira de 100 px arriba, la cifra con su silencio de 2 s es un cartel de tamaño igual al resto, y solo los gallinazos cumplen. Diagnóstico dominante (capa de relación/composición): **afinidad casi total** (mismo corcho, mismas tiras, misma escala) sin contraste reservado para el clímax, y planos abiertos largos con letra ilegible.
+
+## Medida de los gallinazos (ESC 4): el informe del montaje ya no vale
+
+Con la voz real, en tiempo de escena (la voz más sus respiros: +3 s de «reclamaba como suyo…» y +8 s después de «gallinazos»):
+
+| Hecho | Escena (s) | Fuente |
+|---|---|---|
+| «un grabado de Lima…» (voz 77,42 + 3) y entra GAL1 | 80,4 / 80,52 | `voz_palabras.json`, `escenas.json` |
+| Dice «gallinazos» (termina) | 84,96 | voz 81,96 + 3 |
+| Silencio de voz de 8 s | 85,1 → 93,1 | `voz_respiros` {en 82,11, dura 8} |
+| Termina la transición y entra GAL2 (clip s 3) | 88,42 | `escenas.json` |
+| Voz: «Torrico va fumando un **cigarro**» | Torrico 93,1 · cigarro **94,42**–94,86 | voz 83,42 + 11 |
+| Cigarro entra a cuadro (brasa arriba a la izquierda; clip s 7) | ≈ 92,4 | análisis del clip de 15 s |
+| Cigarro grande y legible (clip s 8–9) | ≈ 93,4–94,4 | ídem |
+| Cigarro + cara en reposo (clip s 11–12) | ≈ 96,4–97,4 | ídem |
+| «millones de pesos» | 97,8–98,7 | voz 86,82 + 11 |
+| Fin del clip (12 s útiles desde `desde` 3) | ≈ 100,4 | 88,42 + 12 |
+| El cuadro cambia a «cierra la sección II» | ≈ 114,2 | atenuación de GAL1 `[114.23, 118.43]` |
+
+**Conclusión:** el cigarro llega entre 0 y 2 s **antes** de la palabra «cigarro», no 2,5 s después. El desfase del informe salía de la voz estimada. Con la voz real el calce es bueno y la anticipación (ver el objeto un instante antes de oírlo) favorece. No se toca `desde` salvo que se quiera la brasa justo sobre la palabra: `desde` 2,5 la retrasa 0,5 s. El respiro de 8 s también está bien repartido: 3,3 s de transición sobre silencio, 4,7 s de recorrido por la fila (la «ruta» antes del destino) y la voz vuelve con la cámara ya en el cigarro. El problema ahora es el **después** (hallazgo 4).
+
+## Hallazgos
+
+**1 · ALTA · t0112–t0115 (666–690 s), s06 · las «barras» 100/65 no son barras.** Se ven dos tiras de texto sueltas arriba a la izquierda, de ancho casi igual (228 y 225 px en un cuadro de 960: 65 se ve como 99 %), y el 65 va con el filete rojo en otra tira. Regla: «una imagen puede parecer informativa pero no permitir extraer información fiable»; «si el tamaño codifica cantidad, conservar la equivalencia». En el código B100 mide 600 y B65 390 (proporción correcta), pero la tira se ajusta al texto y la pierde. Arreglo: dejar de usar `tira` para esto y repetir el recurso de `REG16`: dos reglas de casillas con el mismo número de casillas (`"■"*50` y `"■"*33 + "□"*17`, base 50) con el rótulo aparte («GASTO PÚBLICO = 100», «65 · COSTO ESTIMADO»); B100 llena en 0,7 s (`pesado`) al decir «gasto» y B65 llena sobre ella en el desfase 0,4 al decir «sesenta y cinco»; la casilla de 35 queda vacía y roja (lo que no llegó). Plano `emax` 1,4 centrado en las dos reglas (hoy salen a 8 % del alto), PBI entra solo en el respiro, como ya está.
+
+**2 · ALTA · t0095 (564 s), s05 · «LOS CONSOLIDADOS» no está a pantalla completa.** Es una tira de ≈ 100 px de alto pegada arriba (46 pt), con tres cuartos del cuadro en corcho vacío; los demás cuadros del episodio tienen texto del mismo tamaño. Reglas: reservar el contraste para el clímax; el centro con intención para la solemnidad. El plano `emax` 1,5 `solemne` de `S.plano(A("los consolidados")…)` hace zoom sobre una pieza ya pequeña. Arreglo: subir `tam` de 46 a ≈ 110 y `ancho` de 900 a 1500, bajar el subtítulo, y que el plano la centre en el cuadro (hoy el centro del plano cae en el cartel, no en el corcho de abajo); atenuar a 0 todo lo demás con `S.quita` de las piezas vecinas 0,3 s antes; la palabra entra con el golpe de «los consolidados» y se despinta con el respiro de 2,5 s, no antes.
+
+**3 · ALTA · t0057 (336 s), s03 · la cifra 948 500 y su silencio de 2 s.** En la toma real hay 2,0 s de silencio de voz (49,62 → 51,62; en escena ≈ 335,5–337,5 s) y el cuadro es: `FUERA DE PLAZO`, `COMISIÓN`, `APROBADO 948 500` y `PEDIDO` con igual peso, `APROBADO` a la izquierda con un cuarto del ancho; el rojo es solo el filete. Faltan: un cambio de escala (34 pt contra 28 pt de las otras: +21 %), una cámara dedicada y un corte de todo lo demás. Es el pico del episodio (intensidad 5) y se ve como la escena 2. Reglas: «si todo está enfatizado, pierdes capacidad de enfatizar»; el silencio se llena con imagen quieta. Arreglo: `S.plano(A("novecientos cuarenta y ocho") - 0.2, ["APR"], emax=1.6, dura=1.2, peso="solemne")` y que la cámara no se mueva durante los 2 s; las demás piezas bajan a 35 % por `atenua`; `tam` de APR 34 → 60, ancho 420 → 650; sin pieza nueva entrando en esa ventana (la primera que entra es VECES, anclada a «Eso era entre una vez y media» a los 51,6: bien). El cambio de plano para la comparación con el pedido queda después del silencio.
+
+**4 · ALTA · t0083–t0085 (492–504 s), s04 · lo que viene después del cigarro.** El clip termina hacia 100,4 s de escena y el plano de cierre llega en 114,2: casi 14 s con el mismo primer plano de la cara con el cigarro (tres cuadros seguidos con la misma tarjeta; el humo es lo único que cambia entre cuadros: diferencia media 8–9 niveles contra 25–40 entre otros cuadros). En esos 14 s la voz dice la lectura de Quiroz («los millones») y después pasa al caso de Novoa («la manera de trabajar de una red, del mariscal al suegro del presidente»), que no tienen imagen propia. Es la imagen más fuerte del episodio y se gasta en una espera. Reglas: movimiento ≠ progresión; pasar del caso a la red pide ver la red. Arreglo: en 97,4 s (cigarro en reposo, 3 s antes del «millones») quitar el plano de cierre y abrirlo ya, `S.plano(g0 + 17.0, ["GAL2", "PREFER", "PERT", "OFIC"], emax=0.7, dura=2.0, peso="solemne")`, para que «millones» (97,8) caiga con la tarjeta ya reducida en el corcho, y dejar el cigarro/brasa como sello rojo con `S.pz("BRASA", "recorte", …)` del cuadro final; el tramo «Novoa… del mariscal al suegro» se apoya en las fotos de La Fuente, Echenique y el suegro ya clavadas.
+
+**5 · ALTA · t0027–t0033, t0045–t0047, t0099–t0102 (156–198, 264–282, 588–612 s) · planos abiertos largos con letra ilegible.** Son ≈ 75 s en los que la cámara está abierta al corcho entero: las tiras miden 6–9 px (bajo el piso de 13 px de §24.8; el propio informe lo avisa) y entre cuadros casi no cambia nada, mientras la voz sigue enseñando (t0027 es el final de la s01: «el guano les puso precio»). Se ve «saturado» (cientos de papeles iguales) y a la vez «esquelético» en lo que importa. Reglas: una idea por cuadro; «cuadros que acumulan» solo valen si al final se lee la idea; no estar abierto para siempre. Arreglo: acotar los planos de cierre de sección (el `S.plano(S.fin - 3.0, …, emax 0.7–0.9)` de s01, s02, s04, s06) a ≤ 4 s (`dura` 2,0 + 2 s de espera) y dejar el resto del tramo en un plano medio (`emax` 1,0–1,2) sobre la última pieza que se explica; la vista abierta, que sea la última, con las piezas viejas bajadas a 25 % para que la idea nueva destaque.
+
+**6 · MEDIA · t0109–t0128 (648–762 s), s06 y s07 · composición descompensada y corcho vacío.** En ≈ 120 s las piezas se pegan al tercio superior (1–3 tiras) y el 60–75 % inferior es corcho liso: t0109–t0111 (`LA CORRUPCIÓN TRABA LA MÁQUINA`), t0112–t0115, t0116–t0118, t0126–t0128. Es la parte donde más se ve «esquelético» y «pegado a un lado». Causa probable: el centro del plano cae sobre el hilo de las piezas por el eje Y del respiro; las posiciones `Y6c/Y6d/Y7…` de los pasos de 250 px dejan un hueco bajo cada una. Regla: «aire en la dirección de la mirada», no aire muerto. Arreglo: poner `ancla` del plano en el centro de la pieza nueva (no en el cartel), con `emax` 1,2, o juntar las piezas que se leen juntas (GRAVA + A7 en la misma fila Y6c, B100/B65/PBI bajo A7 con −60 px de intervalo).
+
+**7 · MEDIA · t0006–t0008 (30–42 s), s00 · el gancho recorta su cifra.** La pila de 1852 (24 millones) sale cortada por el borde superior y por la cinta del tiempo (t0008). Las áreas sí guardan la proporción (170 px contra 372: 4,8× en área, correcto). La cifra del gancho se lee por el rótulo, no por la imagen. Arreglo: `S.plano(… ["PILA51","PILA52"], emax=0.9)` con el centro 90 px más abajo para que entren completas, y la 1851 a la izquierda sin tapar.
+
+**8 · MEDIA · t0014–t0015 (78–90 s) frente a todo el resto · el único cambio de espacio del primer tercio.** El plano de Chincha a pantalla completa funciona (profundidad, valor distinto del corcho); lo que falla es que entre t0016 y t0095 (≈ 8 min) no hay otro. Las dos variaciones de espacio que existen (acta de Novoa, Torrico, Echenique y el grabado) están bien, pero entre 96 y 340 s (s01–s02) solo hay corcho. Reglas: el contraste de espacio tiene que ir creciendo hacia la cumbre, no gastarse al comienzo. Arreglo: reservar un corte a pleno papel para s02 (por ejemplo el «Midas» t0034, hoy una tira sobre corcho vacío) y llevar el de Chincha de nuevo, pequeño, en s01.
+
+**9 · MEDIA · t0064–t0065 y t0097–t0098 y t0107–t0108 · actas.** Son lo mejor del episodio (fondo oscuro de carpeta, papel claro y la ficha que se llena), pero el sello «CONTINÚA» es la misma flecha pequeña en las tres y entra con el mismo peso; la de Novoa es la cumbre (intensidad 5) y la de Echenique la más baja. Arreglo: la de Novoa lleva el sello 1,3× y entra en `tenso` (cae y golpea) justo tras «180 000»; las de Torrico y Echenique, `natural`.
+
+**10 · MEDIA · t0096, t0103–t0105, t0125 · el grabado reaparece como «sticker».** GRAB2 (la readaptación fija con `RECREACIÓN`) vuelve pequeño en tres escenas, con su pie ««CABECILLA DE LOS CONSOLIDADOS»» cortado por el borde derecho del cuadro (t0096, t0103, t0104) y rotado 1°. Se lee como pieza pegada al fondo y pierde la carga del recorrido. Arreglo: o se quita en s05/s06 (el cierre de la ESC 5 no lo necesita), o se amplía al 60 % del ancho en la sección donde se cita su pie y se corrige la anchura del pie (`pie=` en dos líneas).
+
+**11 · MEDIA · t0019–t0026, t0035–t0044 · papeles grises.** Las atenuaciones (573 en total) bajan los papeles viejos a gris; juntas con el marrón del corcho dejan el valor casi plano (poco contraste de valor entre lo nuevo y lo viejo, t0037–t0042). El oscurecer no corrige la jerarquía. Arreglo: en vez de bajar todo a gris, bajar el valor de lo viejo a 60 % y subir a 100 % solo lo que la voz nombra en ese segundo; reservar el rojo del filete para lo que sea culpa (ya está bien usado).
+
+**12 · BAJA · todo el episodio · ritmo de cortes y cámara.** Hay 38 encuadres corridos y 3 fundidos; entre ellos, casi todo es el mismo pan suave sobre corcho. La prueba «tres planos seguidos iguales» pasa (los planos largos de 14 s y los de 3 s se alternan), pero los cortes duros solo ocurren en las actas. Arreglo: en el tramo de t0034–t0044 (s02) sumar un corte duro en lugar de un pan cuando cambia la idea («un fundamento… → especulador»).
+
+**13 · BAJA · todo · el aspecto «sticker».** Las piezas recortadas (la pila de vales, la bolsa, el libro) llevan un borde blanco de recorte (t0006, t0105) que las pega al corcho como etiquetas y no como objetos con sombra de contacto. Arreglo: sombra más larga y más suave debajo y borde blanco al 40 %.
+
+**14 · BAJA · t0001 (0 s) · apertura.** El primer cuadro es corcho liso y las fotos de Echenique y Castilla entran a los 6 s (t0002), cuando la voz ya dijo «presidente» (0,46 s). El cuadro de 0 s no mide el desfase real; revisar a los 0,5 s que la foto llegue con «presidente» (regla: imagen nueva con su palabra ±0,5 s).
+
+## Lo que está bien (no tocar)
+
+1. **Los gallinazos (t0080–t0085):** la secuencia de 23 s es una pieza propia, la mejor del episodio: el documento primero, empuje, tinta, y un recorrido que parte lento, atraviesa la fila de aves y frena en el cigarro; el rojo único de la brasa es el destino. El calce con la voz real es bueno (hallazgo del encabezado). Cambiar solo lo que sigue (4).
+2. **Las actas sobre fondo oscuro** (t0064, t0097, t0107): cambio de espacio y de valor, con la ficha que se llena a la voz; es el mejor contraste del episodio.
+3. **Chincha a pantalla completa** (t0014–t0015) y las dos pilas a escala por área (4,8×) en el gancho (t0007–t0008): la imagen cuenta la cifra sin rótulo.
+4. **La cifra de la voz y el silencio de 2 s existen en la toma real** (49,62 → 51,62): el material de audio ya hace lo difícil; falta ponerle imagen (3).
+5. **El rojo reservado al filete de la culpa** (APROBADO, PEDIDO, FUERA DE PLAZO, `PERT`, B65): no se ha gastado en decoración, lo que deja espacio para que la brasa sea el único rojo real.
+
+## Orden de versiones (una variable por versión)
+
+A: barras reales (1). B: la palabra del episodio y la cifra con su plano propio (2, 3). C: recorte de los planos abiertos y composición del tramo s06–s07 (5, 6). D: el cierre de la ESC 4 y el grabado repetido (4, 10). Comprobar cada versión con la prueba de la silueta (cuadro a 160 px: ¿se ve la cifra?) y la de gris.
