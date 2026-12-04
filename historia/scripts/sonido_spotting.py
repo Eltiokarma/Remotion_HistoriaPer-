@@ -63,6 +63,37 @@ FAMILIAS = {
     "monedas": [H + "17-monedas-madera-a"],
 }
 SELLO_SECO = H + "37-sello-d-seco"
+GOLPE = H + "35-clic-madera-d"            # el genérico `golpe` del motor
+E3 = "@003-la-deuda-defraudada/higgsfield/"
+# Las variantes propias de cada episodio (recursos_sonido_2026-12-04.md §2.3 del Ep. 3). El Ep. 1 es el de por defecto;
+# `usa_video("003-…")` cambia las familias, el sello seco y el golpe antes de construir el sonido de ese episodio.
+FAMILIAS_VIDEO = {
+    "003-la-deuda-defraudada": {
+        "familias": {
+            "hoja": [E3 + "hoja-fina-limpio", E3 + "folio-abre", E3 + "carta-desdobla"],
+            "chinche": [H + f"34-chinche-{c}" for c in "abcde"],
+            "clic": [H + f"35-clic-madera-{c}" for c in "abcd"],
+            "pluma": [E3 + "pluma-firma-limpio"],
+            "sello": [E3 + "sello-acta"],
+            "monedas": [H + "17-monedas-madera-a"],
+        },
+        "sello_seco": E3 + "sello-acta",
+        "golpe": E3 + "e3-03-pila-asienta",
+    },
+}
+_FAMILIAS_EP1 = {k: list(v) for k, v in FAMILIAS.items()}
+VIDEO = None
+
+
+def usa_video(video: str | None) -> None:
+    """Elige las familias de genéricos del episodio (None o uno sin entrada: las del Ep. 1). Se llama al empezar su `sonido_construir.py`."""
+    global SELLO_SECO, GOLPE, VIDEO
+    cfg = FAMILIAS_VIDEO.get(video or "")
+    FAMILIAS.clear()
+    FAMILIAS.update({k: list(v) for k, v in (cfg["familias"] if cfg else _FAMILIAS_EP1).items()})
+    SELLO_SECO = cfg["sello_seco"] if cfg else H + "37-sello-d-seco"
+    GOLPE = cfg["golpe"] if cfg else H + "35-clic-madera-d"
+    VIDEO = video
 # el nivel de cada categoría: el máximo del nivel en ventanas de 400 ms, en dBFS (la voz, mientras habla, anda en −20 de mediana)
 OBJETIVO = {
     "mesa": -35.0,      # papel, chinche, clic, pluma: la gramática seca del expediente (las genéricas andaban en −33 a −37)
@@ -81,12 +112,23 @@ JITTER_DB = 1.5        # variación con semilla de la gramática de la mesa (aud
 _MED: dict[str, dict] = {}
 
 
+def _del_video(nombre: str) -> Path | None:
+    """`@<video>/<ruta>` → public/videos/<video>/sonido/<ruta>.mp3 (los efectos y ambientes propios de un episodio). Misma convención
+    que `src/estilo/recursos.ts`. Sin `@`, el nombre es de la biblioteca compartida."""
+    if not nombre.startswith("@"):
+        return None
+    video, _, ruta = nombre[1:].partition("/")
+    if not video or not ruta:
+        raise SystemExit(f"nombre de sonido mal formado: {nombre!r} (se espera @<video>/<ruta>)")
+    return HIST / "public" / "videos" / video / "sonido" / f"{ruta}.mp3"
+
+
 def ruta_sfx(nombre: str) -> Path:
-    return SFX_DIR / f"{nombre}.mp3"
+    return _del_video(nombre) or SFX_DIR / f"{nombre}.mp3"
 
 
 def ruta_amb(nombre: str) -> Path:
-    return AMB_DIR / f"{nombre}.mp3"
+    return _del_video(nombre) or AMB_DIR / f"{nombre}.mp3"
 
 
 def nivel400(x: np.ndarray) -> float:
@@ -112,7 +154,7 @@ def mide(ruta: Path) -> dict:
 def volumen(nombre: str, categoria: str, db: float = 0.0) -> float:
     """Volumen de un efecto para que llegue al nivel de su categoría (+ `db`), sin pasar de −6 dBFS de pico ni de 1."""
     if nombre in GENERICOS or not ruta_sfx(nombre).exists():
-        raise SystemExit(f"no existe el efecto {nombre} (public/compartido/audio/sfx/{nombre}.mp3)")
+        raise SystemExit(f"no existe el efecto {nombre} ({ruta_sfx(nombre).relative_to(HIST)})")
     m = mide(ruta_sfx(nombre))
     g = OBJETIVO[categoria] + db - m["nivel400"]
     g = min(g, PICO_EXCEPCION.get(nombre, (PICO_MAX,))[0] - m["pico"], 20 * math.log10(VOL_MAX))
@@ -146,11 +188,17 @@ def nivel_tramo(nombre: str, desde: float, hasta: float, objetivo: float = AMB_L
 BUCLES = AMB_DIR / "higgsfield" / "bucles.json"
 
 
+def _bucles_de(nombre: str) -> Path:
+    """El registro de bucles: el compartido, o el de la carpeta de sonido del video si el ambiente es suyo (`@<video>/…`)."""
+    return HIST / "public" / "videos" / nombre[1:].partition("/")[0] / "sonido" / "bucles.json" if nombre.startswith("@") else BUCLES
+
+
 def prepara_bucle(nombre: str, cruce_s: float = 2.0) -> dict:
     """Deja el ambiente listo para el `loop` del motor: su cola se funde (potencia constante) sobre su cabeza, así el final empalma
     con el principio sin salto; se recorta lo que sobra y se normaliza a −30 LUFS. Se hace una sola vez por archivo (registro en
     `ambiente/higgsfield/bucles.json`, con la huella del resultado: si el archivo cambia, se vuelve a hacer)."""
-    reg = json.loads(BUCLES.read_text(encoding="utf-8")) if BUCLES.exists() else {}
+    registro = _bucles_de(nombre)
+    reg = json.loads(registro.read_text(encoding="utf-8")) if registro.exists() else {}
     ruta = ruta_amb(nombre)
     huella = hashlib.sha1(ruta.read_bytes()).hexdigest()[:16]
     if nombre in reg and reg[nombre].get("huella") == huella:
@@ -176,7 +224,7 @@ def prepara_bucle(nombre: str, cruce_s: float = 2.0) -> dict:
     m = mide(ruta)
     reg[nombre] = {"cruce_s": round(n / sr, 2), "dura_antes": round(len(x) / sr, 2), "dura": m["dura"], "lufs": m["lufs"], "pico": m["pico"],
                    "huella": hashlib.sha1(ruta.read_bytes()).hexdigest()[:16]}
-    BUCLES.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    registro.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return reg[nombre]
 
 
@@ -293,7 +341,7 @@ def mapea(sid: str, sfx: list[dict], plan: PlanEscena, previo: dict | None = Non
                 inf.append({"de": g, "k": k, "en": en, "queda": "carpeta"})
                 continue
             elif g == "golpe":
-                nombre, db = H + "35-clic-madera-d", 0.0
+                nombre, db = GOLPE, 0.0
             else:
                 nombre = _baraja(FAMILIAS[fam], f"{sid}-{g}-{k}", previo.get(fam))
                 previo[fam] = nombre

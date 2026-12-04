@@ -419,7 +419,7 @@ def _gestos_busto(persona):
     out = []
     for f in sorted((PUB / EXPR_V7 / persona).glob(f"{persona}-*.png")):
         partes = f.stem[len(persona) + 1:].split("-")
-        if partes[0].isdigit():
+        if partes[0].isdigit() and len(partes[0]) <= 2:      # «01» es el número del cuadro; «1852» (la-fuente-1852-…) es parte de la hoja
             hoja, nn, gesto = persona, partes[0], "-".join(partes[1:])
         else:
             hoja, nn, gesto = f"{persona}-{partes[0]}", partes[1], "-".join(partes[2:])
@@ -430,7 +430,9 @@ def _gestos_busto(persona):
 @lru_cache(maxsize=None)
 def _siluetas_v7():
     """{nombre de archivo sin «medallon-silueta-»: ruta} de todas las siluetas con postura (v7) de los episodios."""
-    return {f.stem[len("medallon-silueta-"):]: str(f.relative_to(PUB)) for f in sorted(PUB.glob("videos/*/imagenes/higgsfield/siluetas-v7/medallon-silueta-*.png"))}
+    # Ep. 1 y 2: videos/<v>/imagenes/higgsfield/siluetas-v7/; Ep. 3 (recursos_v5.md): videos/<v>/imagenes/v5/siluetas/
+    ficheros = sorted(PUB.glob("videos/*/imagenes/higgsfield/siluetas-v7/medallon-silueta-*.png")) + sorted(PUB.glob("videos/*/imagenes/v5/siluetas/medallon-silueta-*.png"))
+    return {f.stem[len("medallon-silueta-"):]: str(f.relative_to(PUB)) for f in ficheros}
 
 
 @lru_cache(maxsize=None)

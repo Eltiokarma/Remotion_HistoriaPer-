@@ -160,8 +160,10 @@ function revisar(carpeta: string): { errores: number; avisos: number } {
       if (!existsSync(path.join(PUBLIC, 'videos', video.id, 'musica', mu.archivo))) errores.push(`${e.id}: no existe la música public/videos/${video.id}/musica/${mu.archivo}`);
     }
     for (const a of audio?.ambientes ?? []) {
-      if (!existsSync(path.join(PUBLIC, 'compartido', 'audio', 'ambiente', `${a.nombre}.mp3`))) {
-        errores.push(`${e.id}: no existe el ambiente "${a.nombre}" (public/compartido/audio/ambiente/${a.nombre}.mp3)`);
+      const propio = /^@([^/]+)\/(.+)$/.exec(a.nombre);
+      const ruta = propio ? path.join(PUBLIC, 'videos', propio[1], 'sonido', `${propio[2]}.mp3`) : path.join(PUBLIC, 'compartido', 'audio', 'ambiente', `${a.nombre}.mp3`);
+      if (!existsSync(ruta)) {
+        errores.push(`${e.id}: no existe el ambiente "${a.nombre}" (${path.relative(PUBLIC, ruta)})`);
       }
     }
     if (audio?.duck_db !== undefined && (audio.duck_db < DUCKING_DB[0] || audio.duck_db > DUCKING_DB[1])) {

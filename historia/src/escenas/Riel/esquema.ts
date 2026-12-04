@@ -82,6 +82,23 @@ const pieza = z.object({
   foco: ventana.optional(),
   mesa: esquemaMesa.optional(),
   recreacion: z.boolean().optional(),
+  /**
+   * imagen: la lámina es un MP4 (`src` termina en .mp4), sin audio propio (Ep. 3: los gallinazos). Arranca en `en` (la frase a la
+   * que está anclada la pieza; con `en: -1` arranca con la escena). `desde`: segundo del clip en que empieza (recorta la cabeza).
+   * No se queda en el último cuadro: para «volver al cuadro entero» se clava otra imagen (el PNG) cuando el clip termina.
+   * `aspecto` (ancho/alto) es obligatorio: el constructor no mide MP4.
+   */
+  video: z.object({
+    desde: z.number().min(0).default(0),
+    /** Segundo de la escena en que arranca el clip, si no es el de `en` (la pieza ya estaba, o es la segunda mitad de una secuencia). */
+    inicio: z.number().optional(),
+    /** Entra de golpe, sin la caída de la chincha: la segunda pieza de una secuencia que continúa a la primera sin que se note el empalme. */
+    corte: z.boolean().default(false),
+    /** El pie (`pie`) solo se ve hasta ese segundo de la escena (el pie histórico de la litografía: no es del cuadro generado). */
+    pieHasta: z.number().optional(),
+    /** `recreacion` solo desde ese segundo de la escena (la litografía es el documento; la rotulan cuando pasa a ser lo generado). */
+    recreacionDesde: z.number().optional(),
+  }).optional(),
   /** recorte: alto / ancho de la imagen (para la X y las cajas). */
   prop: z.number().optional(),
   /** Paso de color a gris y de vuelta (nota 35): `nivel` 1 = color, 0 = gris y oscuro. Cada paso parte del anterior. */

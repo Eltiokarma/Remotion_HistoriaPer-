@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { AbsoluteFill, Img, staticFile, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame } from 'remotion';
 import type { z } from 'zod';
 import { Sfx } from '../../components/audio/Sfx';
 import { Acta, SelloCae } from '../../components/expediente/Acta';
@@ -124,8 +124,9 @@ const carasEn = (p: Pz, t: number) => {
   return caras.flatMap((e, i) => (i < u ? [] : [{ ...e, op: i === u ? 1 : tramo(t, e.en, FUNDE_EXPRESION, 'natural') }]));
 };
 
-const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz['mesa']>) => ReactNode; sombra?: number; luz?: number }> = ({ p, t, mesa, sombra = 0, luz = 0 }) => {
-  const cae = p.en < 0 ? undefined : p.en + 0.42;
+const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz['mesa']>) => ReactNode; sombra?: number; luz?: number }> = ({ p, t, fps, mesa, sombra = 0, luz = 0 }) => {
+  if (p.video && p.en >= 0 && t < p.en) return null;
+  const cae = p.en < 0 || p.video?.corte ? undefined : p.en + 0.42;
   const kAten = p.atenua ? encendido(t, p.atenua) : 0;
   const fs = [sombra > 0.001 ? filtroSombra(sombra, kAten, p.tipo) : undefined, filtroLuz(luz)].filter(Boolean).join(' ') || undefined;
   const ap = p.apaga ? 1 - 0.55 * encendido(t, p.apaga) : 1;
@@ -205,9 +206,13 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
   } else if (p.tipo === 'imagen') {
     cuerpo = (
       <div style={{ background: '#f3eee3', padding: `${p.ancho * 0.04}px ${p.ancho * 0.04}px ${p.pie ? p.ancho * 0.15 : p.ancho * 0.04}px`, position: 'relative', boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.12)' }}>
-        {p.src ? <Img src={staticFile(p.src)} style={{ width: '100%', display: 'block', aspectRatio: p.aspecto ? String(p.aspecto) : undefined, objectFit: 'cover' }} /> : null}
-        {p.pie ? <div style={{ position: 'absolute', left: 0, right: 0, bottom: p.ancho * 0.03, textAlign: 'center', fontFamily: fuente.maquina, fontSize: Math.max(18, p.ancho * 0.075), color: TINTA, lineHeight: 1, whiteSpace: 'nowrap' }}>{p.pie}</div> : null}
-        {p.recreacion ? <div style={{ position: 'absolute', right: p.ancho * 0.05, top: p.ancho * 0.05, background: 'rgba(35,26,18,.82)', color: '#f1eadb', fontFamily: fuente.mono, fontSize: Math.max(13, p.ancho * 0.05), padding: '2px 6px', letterSpacing: '0.1em' }}>RECREACIÓN</div> : null}
+        {p.src && p.video ? (
+          <Sequence from={Math.max(0, Math.round((p.video.inicio ?? p.en) * fps))} layout="none" name={`video ${p.id}`}>
+            <OffthreadVideo src={staticFile(p.src)} muted volume={0} startFrom={Math.round(p.video.desde * fps)} style={{ width: '100%', display: 'block', aspectRatio: p.aspecto ? String(p.aspecto) : undefined, objectFit: 'cover' }} />
+          </Sequence>
+        ) : p.src ? <Img src={staticFile(p.src)} style={{ width: '100%', display: 'block', aspectRatio: p.aspecto ? String(p.aspecto) : undefined, objectFit: 'cover' }} /> : null}
+        {p.pie && (p.video?.pieHasta === undefined || t < p.video.pieHasta) ? <div style={{ position: 'absolute', left: 0, right: 0, bottom: p.ancho * 0.03, textAlign: 'center', fontFamily: fuente.maquina, fontSize: Math.max(18, p.ancho * 0.075), color: TINTA, lineHeight: 1, whiteSpace: 'nowrap' }}>{p.pie}</div> : null}
+        {p.recreacion && (p.video?.recreacionDesde === undefined || t >= p.video.recreacionDesde) ? <div style={{ position: 'absolute', right: p.ancho * 0.05, top: p.ancho * 0.05, background: 'rgba(35,26,18,.82)', color: '#f1eadb', fontFamily: fuente.mono, fontSize: Math.max(13, p.ancho * 0.05), padding: '2px 6px', letterSpacing: '0.1em' }}>RECREACIÓN</div> : null}
       </div>
     );
   } else if (p.tipo === 'ventana') {

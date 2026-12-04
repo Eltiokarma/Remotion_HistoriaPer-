@@ -30,6 +30,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from musica_spotting import SR, decodifica, lufs  # noqa: E402
+from sonido_spotting import ruta_amb, ruta_sfx  # noqa: E402
 
 HIST = Path(__file__).resolve().parent.parent
 FPS_DEF = 30
@@ -193,7 +194,7 @@ def reconstruye(video: str, escenas_json: Path):
             o = int(a0 * SR)
             for am in ambs:
                 if am["nombre"] not in amb_cache:
-                    amb_cache[am["nombre"]] = decodifica(HIST / "public" / "compartido" / "audio" / "ambiente" / f"{am['nombre']}.mp3")
+                    amb_cache[am["nombre"]] = decodifica(ruta_amb(am["nombre"]))
                 src = amb_cache[am["nombre"]]
                 rampa0 = am.get("rampa_s", 0.5)
                 ini_f = max(0, round(j + (beats[am["desde_beat"]] - rampa0) * fps)) if am.get("desde_beat") and am["desde_beat"] in beats else 0
@@ -217,7 +218,7 @@ def reconstruye(video: str, escenas_json: Path):
                 continue
             nombre = s_["nombre"]
             if nombre not in sfx_cache:
-                ruta = HIST / "public" / "compartido" / "audio" / "sfx" / f"{nombre}.mp3"
+                ruta = ruta_sfx(nombre)
                 sfx_cache[nombre] = decodifica(ruta) if ruta.exists() else np.zeros((1, 2), np.float32)
             y = sfx_cache[nombre].copy() * s_.get("volumen", 0.7)
             if s_.get("dura") is not None:
