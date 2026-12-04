@@ -991,9 +991,9 @@ def pisa(accion, x, y_pies, w, en, **kw):
 
 LEY_CAPAS = [
     Im(LEY, LX, LY, LW, t_ley, entra="cae", z=0.3, sombra=True, fija=True),
-    Tx("LEY · 16 DE MARZO DE 1850", *ley_xy(0.5, 0.316), t_ley + 0.5, 17, fuente="maquina", w=300, color="#2b2118", fija=True),   # Q, p. 170 y n. 111
+    Tx("LEY · 16 DE MARZO DE 1850", *ley_xy(0.5, 0.316), t_ley + 0.5, 17, fuente="maquina", w=300, respaldo=False, color="#2b2118", fija=True),   # Q, p. 170 y n. 111
     # Tx("EL PRESIDENTE DE LA REPÚBLICA", *ley_xy(0.5, 0.232), t_ley + 0.5, 15, fuente="imprenta", w=320, color="#2b2118", fija=True),  # [VERIFICAR] la fórmula contra El Peruano, 16-III-1850
-    Tx("RAMÓN CASTILLA", *ley_xy(0.70, 0.935), t_ley + 1.1, 16, fuente="imprenta", w=220, color="#2b2118", fija=True),   # la rúbrica es ilegible; el nombre, Q, p. 161
+    Tx("RAMÓN CASTILLA", *ley_xy(0.70, 0.935), t_ley + 1.1, 16, fuente="imprenta", w=220, respaldo=False, color="#2b2118", fija=True),   # la rúbrica es ilegible; el nombre, Q, p. 161
     Tx("RECREACIÓN", LX, round(LY + LH / 2 + 22), t_ley + 0.5, 18, fuente="mono", w=300, respaldo=False, color="ocre", fija=True),
     # Gerson (4-dic) pidió «la firma del personaje que nos robará»: la ley la firmó Castilla (Q, p. 161); el corrector marca quién la cobró (Q, p. 176, n. 126)
     Tx("LA COBRÓ ECHENIQUE · 13 800 EN VALES · Q, P. 176", LX, round(LY + LH / 2 + 62), t_ley + 2.0, 22, fuente="maquina", w=520, color="#b3261e", fija=True),

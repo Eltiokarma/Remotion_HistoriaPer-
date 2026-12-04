@@ -62386,7 +62386,7 @@
        "size": 17,
        "color": "#2b2118",
        "fuente": "maquina",
-       "respaldo": true,
+       "respaldo": false,
        "fija": true
       },
       {
@@ -62399,7 +62399,7 @@
        "size": 16,
        "color": "#2b2118",
        "fuente": "imprenta",
-       "respaldo": true,
+       "respaldo": false,
        "fija": true
       },
       {
