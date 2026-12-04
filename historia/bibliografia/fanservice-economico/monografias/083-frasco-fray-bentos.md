@@ -100,3 +100,5 @@ El establecimiento que hoy se conserva en Fray Bentos incluye ampliaciones y edi
 - «Ueber Fleischextract». *Polytechnisches Journal*, 175, 1865, p. 167. [Noticia alemana](https://dingler.bbaw.de/articles/mi175mi02_7.html).
 - «Ueber die Fabrication des Fleischextractes in Uruguay». *Polytechnisches Journal*, 191, 1869, p. 507. Reproducción de una crónica del *Buenos Ayres Standard* recogida por el *Mechanics’ Magazine*. [Texto digital](https://dingler.bbaw.de/articles/mi191mi06_11.html).
 - Unesco, Centro del Patrimonio Mundial. *Fray Bentos Industrial Landscape*, descripción y criterios de inscripción. [Ficha del conjunto industrial](https://whc.unesco.org/en/list/1464/).
+
+**Complemento documental posterior:** [Dos etiquetas y fuentes visuales para Fray Bentos](anexos/FEH083-etiquetas-y-fuentes-visuales.md), con el anuncio de 1871 y la pieza de Wellcome. No modifica el cuerpo ni el conteo de páginas de esta monografía.
