@@ -616,6 +616,26 @@
       "bytes": 1647001,
       "subido": "2026-12-03"
     },
+    "public/compartido/imagenes/expediente/expresiones/v7/castilla/castilla-ley-01-anuncia.png": {
+      "sha256": "3d4917224f9503d7f9a159772ca32e05a2a028b495d3a7bd4d1928d198bdadc3",
+      "bytes": 1723450,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/castilla/castilla-ley-02-lee-ley.png": {
+      "sha256": "f37a4e4779427891764e426cb300da9781ca477ebdfe2a7f950c29ea7eb610be",
+      "bytes": 1727231,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/castilla/castilla-ley-03-ordena.png": {
+      "sha256": "e7d88eff6d11d78c680c640db617930d9611d38ce6b29f35b704e4ec1b54ad96",
+      "bytes": 1691456,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/castilla/castilla-ley-04-satisfecho.png": {
+      "sha256": "ca3771d9315a1f2dd259cb55011299581b3a39057104ebd612cf79c85e7abd41",
+      "bytes": 1702168,
+      "subido": "2026-12-04"
+    },
     "public/compartido/imagenes/expediente/expresiones/v7/clay/clay-01-neutral.png": {
       "sha256": "0fb9cb34c54feed61ac61c1099b584ab575d0a9b381a18543d7efa5aaeb73406",
       "bytes": 1420724,
@@ -636,6 +656,26 @@
       "bytes": 1496673,
       "subido": "2026-12-03"
     },
+    "public/compartido/imagenes/expediente/expresiones/v7/clay/clay-carta-01-observa.png": {
+      "sha256": "6ff17d74dbb16e83ac4ae65f4b1c8f4646a6838f430d34c2162d4ec0cba565af",
+      "bytes": 1511506,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/clay/clay-carta-02-sospecha.png": {
+      "sha256": "d517ac333155c828dd50ab3c4298610eff7e8c8c35eb7f2737fd8790bd64575f",
+      "bytes": 1519782,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/clay/clay-carta-03-confia.png": {
+      "sha256": "c9876a153d24647f88452020c10e6010ada0bc15608b54e72c057015ebf19d3a",
+      "bytes": 1606414,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/clay/clay-carta-04-sella.png": {
+      "sha256": "3828bf19cebd5eb1a3c7e445a073d69d41760e91f783a74974a5603f2966bed0",
+      "bytes": 1626235,
+      "subido": "2026-12-04"
+    },
     "public/compartido/imagenes/expediente/expresiones/v7/echenique/echenique-01-neutral.png": {
       "sha256": "fb87564aa0081ae408d1611929e23c3663b8eece6966861470171b80618e89bf",
       "bytes": 1433005,
@@ -655,6 +695,86 @@
       "sha256": "0b461ca620f17d3206c67afeaff808be0a3916a22de1c05ec1e04713b2717cbc",
       "bytes": 1447170,
       "subido": "2026-12-03"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/echenique/echenique-defensa-01-plazo-vencido.png": {
+      "sha256": "659bd8da0fdd31ec4199ebd151c414f1248a669a79ca28b5240756d2f77fd008",
+      "bytes": 1761691,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/echenique/echenique-defensa-02-firma.png": {
+      "sha256": "e11fa9b1e676f30ff43efce9f66732a88d3919038ef0389ada5fcbb7f4cb429b",
+      "bytes": 1733762,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/echenique/echenique-defensa-03-incomodo.png": {
+      "sha256": "e7903ef3e35e3c89ae59fda4ee681cc80385245a915d88d8d66c285e2d1296fa",
+      "bytes": 1695769,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/echenique/echenique-defensa-04-defiende.png": {
+      "sha256": "bb021167798208d5e3ef4ef2d4d731f18ea7a1a9f9a022c3022fdc683e0e441e",
+      "bytes": 1735465,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/echenique/echenique-defensa-05-jamas.png": {
+      "sha256": "636a5be3b47f7af86816f3c43b2fea366f8456bd5d920b92143e0bd138aa5c88",
+      "bytes": 1736470,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/echenique/echenique-defensa-06-indignado.png": {
+      "sha256": "57c4d6153d481a5bbd38dd045f3c8110591ebcfd611c6a1ec221a58dd7b372e5",
+      "bytes": 1816921,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/echenique/echenique-defensa-07-escribe-carta.png": {
+      "sha256": "c9be0f030b6a256c5d5363232dc7498b355a869f85ed0ffe059dbf5b39b88654",
+      "bytes": 1715153,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/echenique/echenique-defensa-08-envia.png": {
+      "sha256": "de9baca810a6576f35de9929f981d4bc2b75c467eaa04a7f5e4754fdaa0d9e25",
+      "bytes": 1709959,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/elias/elias-01-atento.png": {
+      "sha256": "84dd9e50dfc4b65b621f2726adce31125452dd73ff78a30b88fa967342f95a55",
+      "bytes": 1575137,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/elias/elias-02-pide.png": {
+      "sha256": "205b629259c245694347e118a847f8cfee2320ca07ccb4dad70a9b5cd61c1677",
+      "bytes": 1700859,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/elias/elias-03-calcula.png": {
+      "sha256": "58b9d2fe98b159dd94dc0e47454dc3986ab76ac33eb4ee50b91ea9a60fdfdd85",
+      "bytes": 1636053,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/elias/elias-04-sorpresa.png": {
+      "sha256": "f8e6f763f930e962af8da7f614170ea0172f62d0a9ae6b7ff51aad6d1b6050b7",
+      "bytes": 1651665,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/elias/elias-05-indignado.png": {
+      "sha256": "30f1dc77ba55d149564c779d7daf9c3b46a62d852a8471915dbe9003834e110d",
+      "bytes": 1637655,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/elias/elias-06-escribe.png": {
+      "sha256": "c1fc8bddea9383b6fd704c216627049068c480fd09597f05d9c909ce3dcb8e8c",
+      "bytes": 1714620,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/elias/elias-07-denuncia.png": {
+      "sha256": "44eeb5eca6604c5ce0a2ad9768183405604d376924a7244abedb65aa7e5a1bf3",
+      "bytes": 1724441,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/elias/elias-08-senala.png": {
+      "sha256": "337b180eec8fbf235d5e590073f130879fc186ed26ceda42c9d4a3dcf01face4",
+      "bytes": 1657049,
+      "subido": "2026-12-04"
     },
     "public/compartido/imagenes/expediente/expresiones/v7/felipe-iv/felipe-iv-01-neutral.png": {
       "sha256": "eb322ffd701e6d21002f862b1f78e16290db33a7ba87d3a53c26b10b7e6de71b",
@@ -796,6 +916,46 @@
       "bytes": 1540964,
       "subido": "2026-12-03"
     },
+    "public/compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-1852-01-neutral.png": {
+      "sha256": "988d2d023c24ea599fd232dfea40d860b76594811343aed72305b0d25c4acd75",
+      "bytes": 1649134,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-1852-02-escribe.png": {
+      "sha256": "951047dd3f0d295e8f02ae77aced98d893f0a8a5130b0e57770c10ccacc1d402",
+      "bytes": 1720827,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-1852-03-pide-favor.png": {
+      "sha256": "5d10d1b63a6b6b38d10fe3cfdb58204a4765e0c370515d4fd8f95dc30281da91",
+      "bytes": 1771036,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-1852-04-ofendido.png": {
+      "sha256": "4349a7131046d505b5211702572d04273c7fb945e8a67b2dee426d0345ac36a7",
+      "bytes": 1677858,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-1852-05-reclama.png": {
+      "sha256": "183974b27aad3ddadc546d829edcbec3c5901cf5c7c24d2829905fcb9896e1c7",
+      "bytes": 1719603,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-1852-06-mio.png": {
+      "sha256": "cac517e9fb3bd1b969e2a094e059d06c62d7e52222e72785ca6d1ea78ead0af0",
+      "bytes": 1799270,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-1852-07-astuto.png": {
+      "sha256": "e603553332e5bc5a8e513bce67047bf5693e9a205c2c6cfa4e2f87cf6110a282",
+      "bytes": 1736749,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-1852-08-satisfecho.png": {
+      "sha256": "726aa4e067791e792f5caad93a9969b4a5c7d64263dd245d9d0f0edfd63b4dce",
+      "bytes": 1676592,
+      "subido": "2026-12-04"
+    },
     "public/compartido/imagenes/expediente/expresiones/v7/la-serna/la-serna-01-neutral.png": {
       "sha256": "2e1879dbdce3abecc651822a6fee3daaed18062f673786ff66c40f64bfe09e60",
       "bytes": 1315801,
@@ -815,6 +975,46 @@
       "sha256": "81c406b4d2be564485bc20275e5008f45c8e40787df696fa21c06775b3f715ff",
       "bytes": 1382322,
       "subido": "2026-12-03"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/mendiburu/mendiburu-01-neutral.png": {
+      "sha256": "411ce1e463bb26da8af01487a6e8feb129fd8a545731997a9ea55fc3880a8887",
+      "bytes": 1768869,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/mendiburu/mendiburu-02-lee-carta.png": {
+      "sha256": "05b82fd8c70f19734f4b367a1f8cf1a6d298a8931f916b21cb7d4919464b5a2a",
+      "bytes": 1767702,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/mendiburu/mendiburu-03-duda.png": {
+      "sha256": "52ebf79a408817fe8eabb032b11e232e676cb482e8a501b8b4e9db70d1562044",
+      "bytes": 1749425,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/mendiburu/mendiburu-04-firma.png": {
+      "sha256": "2680ca2549b3d752ef077255c67173117da0a71868b5e6c60bcdcd07cbb0ad5e",
+      "bytes": 1729092,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/mendiburu/mendiburu-05-favor.png": {
+      "sha256": "6e867849bb48f1fb60f153da3d558ba7cfd70238c3f409e75086978ed2a62410",
+      "bytes": 1753864,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/mendiburu/mendiburu-06-recibe-encargo.png": {
+      "sha256": "19f2f031ca73833e1ecc6814fb2ce58b2bd28cf646ba59a07ae492884b3f4019",
+      "bytes": 1755718,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/mendiburu/mendiburu-07-decidido.png": {
+      "sha256": "d80ad5768488e2fe3ef4a0da83faaffe6cf049d07476a0300d7f5157cec1bfd7",
+      "bytes": 1762195,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/mendiburu/mendiburu-08-parte.png": {
+      "sha256": "82f1601a0a5c73c03729fb3caa94e84389236faaf125c569c59213e155bf329a",
+      "bytes": 1749781,
+      "subido": "2026-12-04"
     },
     "public/compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-01-neutral.png": {
       "sha256": "1ee2e9760813fed7823a11c3f3ce502bf1fba3f6e74d1f86741cc7686923d502",
@@ -896,6 +1096,46 @@
       "bytes": 1510768,
       "subido": "2026-12-03"
     },
+    "public/compartido/imagenes/expediente/expresiones/v7/quiroz/quiroz-01-neutral.png": {
+      "sha256": "50814580944de23259742b5bda26cb98d0d797c40c432071fc2c6a48265348b3",
+      "bytes": 1738294,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/quiroz/quiroz-02-lee.png": {
+      "sha256": "46a7a96f6d07e4cd60c708a55059dea0e9041a300681607d4a780d1ef41dc87f",
+      "bytes": 1787931,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/quiroz/quiroz-03-anota.png": {
+      "sha256": "a50b437ff19fbf4d1d584d88dbfee64e90866365f04c6337cc7a179f8c2616de",
+      "bytes": 1787327,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/quiroz/quiroz-04-hallazgo.png": {
+      "sha256": "038faf1820c800214f1e4dd9d1537db8aab495c005f807c3f4853a98162489ea",
+      "bytes": 1762321,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/quiroz/quiroz-05-cuenta.png": {
+      "sha256": "43d4c37f174ec8caca2140c2879dfc15a8d72eff9df69784b2dc3d7d9087bcab",
+      "bytes": 1784488,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/quiroz/quiroz-06-lupa.png": {
+      "sha256": "7df2715a92e062e24620ec5aa0473afeb9f2828cee042a9b7a0f2e947f023207",
+      "bytes": 1801739,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/quiroz/quiroz-07-grave.png": {
+      "sha256": "62a8c58cdb1054be8ceb395e5a22963d24131fea3a2ee0ed1dbd39cb4363f2ef",
+      "bytes": 1741041,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/quiroz/quiroz-08-explica.png": {
+      "sha256": "ea2c49ec27d3f59a29d3391f90f1703f9bfc8b829fc9472a06ef18c48fdb78e1",
+      "bytes": 1773984,
+      "subido": "2026-12-04"
+    },
     "public/compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-01-neutral.png": {
       "sha256": "7a18ce8a3043ad8e7a2b005cbf425ef193578a482a4ecd70d5799e1046a480e2",
       "bytes": 1372037,
@@ -915,6 +1155,86 @@
       "sha256": "c32f6994bfe1b76990a7195072bbb97e80ccf1973063cbae6e7a0ca623187dde",
       "bytes": 1597106,
       "subido": "2026-12-03"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/torrico/torrico-01-neutral.png": {
+      "sha256": "958e610fdb5125b897e50eea3e6b78508437712406a0793c8a72d4fabf815da2",
+      "bytes": 1557375,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/torrico/torrico-02-confidencia.png": {
+      "sha256": "7a5322d66aa3d1cfbce027d2f8e61fbf274faa587c758b032475b63c87b073d1",
+      "bytes": 1610282,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/torrico/torrico-03-insiste.png": {
+      "sha256": "3590962fa7a7ca37958f66a960b6963d17122b38268c008c118e2f3e489d1c05",
+      "bytes": 1589942,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/torrico/torrico-04-yo-intervengo.png": {
+      "sha256": "4f2952ccad2ea1b5d1341bb4d3b2550d63b21c6cdcb5494aa9c938fd73ba523d",
+      "bytes": 1582477,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/torrico/torrico-05-dinero.png": {
+      "sha256": "d3998f370b8d8c8fce0755f51523a84a0f532137d49ed7ec2d14763764f9bf2c",
+      "bytes": 1591302,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/torrico/torrico-06-aferra-vales.png": {
+      "sha256": "6c2cae42ad91042d7a17bd89aafb0b037ddcb5f0a8d81a79377743427966c574",
+      "bytes": 1638935,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/torrico/torrico-07-satisfecho.png": {
+      "sha256": "2fdb6ec68bfb951d936f63c5a78c8fcc8b940238ea5a396c7a70e9e575369aaa",
+      "bytes": 1645458,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/torrico/torrico-08-desden.png": {
+      "sha256": "c1545a89fb29ef1c2081f79c29633885414098fd829c6a571e07d04ba5a8a31d",
+      "bytes": 1649438,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/tristan/tristan-01-neutral.png": {
+      "sha256": "68f1b2e82f00dff5ff75f51ee71d1e0062a6aab487e60ff79cfd45710033c52e",
+      "bytes": 1575935,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/tristan/tristan-02-escucha.png": {
+      "sha256": "ee3e748103359d11960a351dac5958bccc346bd82f1939924d84de405886c679",
+      "bytes": 1715558,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/tristan/tristan-03-recibe.png": {
+      "sha256": "c10c8678125a5c427a5aee831c0e14833f7044938c7aa9ceb830fda9526b423b",
+      "bytes": 1637552,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/tristan/tristan-04-cuenta.png": {
+      "sha256": "bce0f81e24c351bf8c5bf8d3b4542854eb560a6614ed88c8d0664064bf4b994e",
+      "bytes": 1623748,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/tristan/tristan-05-satisfecho.png": {
+      "sha256": "62c8b3da92634722190bdc27ad8e6b46397336768d74b85ccfa01a8fde0a942b",
+      "bytes": 1619962,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/tristan/tristan-06-complice.png": {
+      "sha256": "7475a6ea1c2dd2dd1ab5cf9e94cbcd692f50cfb4ea85b640baa4906146b38045",
+      "bytes": 1632713,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/tristan/tristan-07-guarda.png": {
+      "sha256": "c29a1e41dd719416bcbb72812e65228c021d525523e9e38ad90de823880323dc",
+      "bytes": 1641516,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/expresiones/v7/tristan/tristan-08-serio.png": {
+      "sha256": "aa9062b756b77ce975bf3b163512e1ff95d1282e661f33af6b4250224b2c351a",
+      "bytes": 1604476,
+      "subido": "2026-12-04"
     },
     "public/compartido/imagenes/expediente/expresiones/v7/tudor/tudor-01-neutral.png": {
       "sha256": "1610a5d6a9b017a557454570fce7ba792403ae123a9ce722a5054140635963d7",
@@ -1111,6 +1431,66 @@
       "bytes": 717851,
       "subido": "2026-12-03"
     },
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-01.png": {
+      "sha256": "bc33aeee0ef711fc23afdfb3fa200441e4a2523466a039bce2f971c957ffa8b6",
+      "bytes": 1099918,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-02.png": {
+      "sha256": "23bfa598051f3feb1238dc286076fb3044f2408635f6854052dbfab36eb55bc8",
+      "bytes": 1005446,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-03.png": {
+      "sha256": "7e6328522b069849d475e2165689eecc4d1ea4bb3a9b8cbd47d8f6d9f965e779",
+      "bytes": 963196,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-04.png": {
+      "sha256": "27714eddc115ee4de8697005600e7face940f780793fe2220774a9724c112833",
+      "bytes": 947970,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-05.png": {
+      "sha256": "204b45c7ebbac35e3ae88692be1ba35078ba958c83fac296ff4429cec290ff35",
+      "bytes": 999630,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-06.png": {
+      "sha256": "bd128199a12ef2b320c323064856fdf1c74ebb5b4aa58d3ff10d42efd7cfe18d",
+      "bytes": 1018583,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-07.png": {
+      "sha256": "ceb017b0a81e8074482ef6f4d644801b3d31ffe95d078848b8a78e8c5206c08a",
+      "bytes": 1045754,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-08.png": {
+      "sha256": "400a42b6dff18228ac4402a100ac23fb0d14caa92bddb56a2061cca4eda8b2d3",
+      "bytes": 1027958,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-09.png": {
+      "sha256": "4eb82ff3f763e07262ea07feebc1c08662005eabf44fecbd171d2ec27fd618e8",
+      "bytes": 1034162,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-10.png": {
+      "sha256": "a9d0c86e0fa3388e0f26d19a45deb340793042426ba7857ea28f44a8d6e591c0",
+      "bytes": 1068864,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-11.png": {
+      "sha256": "1cf28c038c54fd201bb1faf7a44ccf43c30cee8b664926cd29bbbf1016b75113",
+      "bytes": 1068598,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/chino-carga/chino-carga-12.png": {
+      "sha256": "f1fe5b6682968ead84e96553b930b7336d74d40a5a5ffb959ad499da3a917765",
+      "bytes": 1112461,
+      "subido": "2026-12-04"
+    },
     "public/compartido/imagenes/expediente/figuras/v7/comerciante-lima/comerciante-lima-01.png": {
       "sha256": "4b7529a08e075f48cf6acf061278c168b5166282e69e7cdc7ff9be51c3d2a2d5",
       "bytes": 1114499,
@@ -1141,6 +1521,46 @@
       "bytes": 1111296,
       "subido": "2026-12-03"
     },
+    "public/compartido/imagenes/expediente/figuras/v7/compra-reclamo/compra-reclamo-01.png": {
+      "sha256": "d0bc357494d54912112b2270e19069151ed19463a808a018e9d24760c02b4569",
+      "bytes": 993020,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/compra-reclamo/compra-reclamo-02.png": {
+      "sha256": "97a7e649f0a3bb0e847ced619cccc4b84b0c2b28f560f714471603fed35d0f0c",
+      "bytes": 1114876,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/compra-reclamo/compra-reclamo-03.png": {
+      "sha256": "2cdef9cd2cc755cec9b61ab0c564582a3dca6b762ffa7e0e582d1612db2921c1",
+      "bytes": 1186041,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/compra-reclamo/compra-reclamo-04.png": {
+      "sha256": "7a04e62457b49c27317c3a745a601885f819579c1b0200a1721d1cfb3cbca249",
+      "bytes": 1131540,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/compra-reclamo/compra-reclamo-05.png": {
+      "sha256": "ee562b2c68596301ad13e775cefc4934cd67f0608f8f0e3e2618f4795bf83d76",
+      "bytes": 892940,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/compra-reclamo/compra-reclamo-06.png": {
+      "sha256": "98cfdd54e872eb435d2784736148a044079cf425915953ec3b399e8083ec5564",
+      "bytes": 927322,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/compra-reclamo/compra-reclamo-07.png": {
+      "sha256": "d1db53376d7b2103935f15e717534528817b11244fb31b9ec0cd616ed53b3c50",
+      "bytes": 1211665,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/compra-reclamo/compra-reclamo-08.png": {
+      "sha256": "292ad45495c494007ed57280b240ede561109d33ed2bed6141f78606346872b6",
+      "bytes": 992254,
+      "subido": "2026-12-04"
+    },
     "public/compartido/imagenes/expediente/figuras/v7/comprador-1633/comprador-1633-01.png": {
       "sha256": "a567dc736e8a0a365028b2827bb314d6aa3c105c137535876a5216f472821b20",
       "bytes": 1031219,
@@ -1170,6 +1590,46 @@
       "sha256": "0603fbc441476a2679e1b0739c854792b9a9dd69ef42c17d8b6c870b7320a8bb",
       "bytes": 1040399,
       "subido": "2026-12-03"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/consolidado-cuenta/consolidado-cuenta-01.png": {
+      "sha256": "a21e74e03cd907c03c0e76eaafb3d486b300fcfa0af1f0dfc5e95f8f24b46e8c",
+      "bytes": 1457329,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/consolidado-cuenta/consolidado-cuenta-02.png": {
+      "sha256": "a0a9601c08181473ba4ce77415368a10492f64edbcb9deb58883cb0d0106f0dd",
+      "bytes": 1442601,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/consolidado-cuenta/consolidado-cuenta-03.png": {
+      "sha256": "ac89c07dc95d7aab94a9a7c34adbb91fff16479afce4436d3dd606aa685aa9a6",
+      "bytes": 1454375,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/consolidado-cuenta/consolidado-cuenta-04.png": {
+      "sha256": "29ed6ec6f552249242d5d0d6997141e53e7f877945503911d7c4a300862fbc1f",
+      "bytes": 1561143,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/consolidado-cuenta/consolidado-cuenta-05.png": {
+      "sha256": "ff6cd3ef1f444dc96c1b56e88547b8d6c4d15d424d4d22b5c8e75fa0c8f82ccf",
+      "bytes": 1479704,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/consolidado-cuenta/consolidado-cuenta-06.png": {
+      "sha256": "43eb30b283aa91a16d8dc29953c9fc3506e861a0f651afdda10d87ec8a986086",
+      "bytes": 1447610,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/consolidado-cuenta/consolidado-cuenta-07.png": {
+      "sha256": "c245dd956caa2c9ef4404ff6cf9e501e8ecca04faf09606655a4db4fd6ed058b",
+      "bytes": 1608502,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/consolidado-cuenta/consolidado-cuenta-08.png": {
+      "sha256": "f8102b4cf44c0b2e92b94f1de4f7cc883a7e07b4f67416aebecf0f218af06cf7",
+      "bytes": 1487526,
+      "subido": "2026-12-04"
     },
     "public/compartido/imagenes/expediente/figuras/v7/corredor-desplome/corredor-desplome-01.png": {
       "sha256": "79ee9150c5883b62f55bce45b4661164e33a62e5ea227fc46b788f39e8e025f8",
@@ -1321,484 +1781,264 @@
       "bytes": 1322810,
       "subido": "2026-12-03"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-der/cuervo-arrastra-bolsa-der-01.png": {
-      "sha256": "72855fbf768d745bbed9eab029ac78de3918ec485681f3f35e0cc5d4d39244e0",
-      "bytes": 203490,
+    "public/compartido/imagenes/expediente/figuras/v7/esclavizado-barreta/esclavizado-barreta-01.png": {
+      "sha256": "cc2de654f382be2bd400590d692832df633c1f187923f1478002ba5726b66597",
+      "bytes": 1250019,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-der/cuervo-arrastra-bolsa-der-02.png": {
-      "sha256": "01c39e367f6f3427725f05e493749d6b9dce9ee8ba0a29730415f89833f7629c",
-      "bytes": 205617,
+    "public/compartido/imagenes/expediente/figuras/v7/esclavizado-barreta/esclavizado-barreta-02.png": {
+      "sha256": "af965b01956587108e02f93465d3b7f8056a14f1f670542dfc9e1ac94d277aad",
+      "bytes": 1202413,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-der/cuervo-arrastra-bolsa-der-03.png": {
-      "sha256": "a759c212e1630a2a9514d8474d4f609e7980c1c70b610d40b3b0fd80773795ab",
-      "bytes": 199268,
+    "public/compartido/imagenes/expediente/figuras/v7/esclavizado-barreta/esclavizado-barreta-03.png": {
+      "sha256": "149925f3cd9e8682a5432de7cf46c5d53f508e1041fc3dda7b3d92b442d2b34d",
+      "bytes": 1275442,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-der/cuervo-arrastra-bolsa-der-04.png": {
-      "sha256": "c9ba41eb3fb2d13aa877841c0ff76a5b6378c911270fcb4202db799a335e9ebb",
-      "bytes": 195664,
+    "public/compartido/imagenes/expediente/figuras/v7/esclavizado-barreta/esclavizado-barreta-04.png": {
+      "sha256": "3d77298b46c2b4f29cf0cb2f593c1a0240aed846a5218af7e5d46254c0708563",
+      "bytes": 1217707,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-der/cuervo-arrastra-bolsa-der-05.png": {
-      "sha256": "fc4e3bf69eb958afc5cb0cfc96d56dd23f2fdb5dbe3735af8a40b245ba1574e9",
-      "bytes": 199552,
+    "public/compartido/imagenes/expediente/figuras/v7/esclavizado-barreta/esclavizado-barreta-05.png": {
+      "sha256": "a6f44fc58143cc75d3e7de51712534a1973a3653646fa7ea5d50f33acf3672f4",
+      "bytes": 1191252,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-der/cuervo-arrastra-bolsa-der-06.png": {
-      "sha256": "d00b02195721a751842439cf4901c57c76496ef9c3c3312a6b4bae677b53e462",
-      "bytes": 204277,
+    "public/compartido/imagenes/expediente/figuras/v7/esclavizado-barreta/esclavizado-barreta-06.png": {
+      "sha256": "a00de8798737c3e976f6c5a3bd88b12a38491f79109b391790005a730d92bbbd",
+      "bytes": 1121510,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-der/cuervo-arrastra-bolsa-der-07.png": {
-      "sha256": "60160220349de2608b0f053a9a097cf0b4f7a916092d4fcf80fa0736c346a17f",
-      "bytes": 192535,
+    "public/compartido/imagenes/expediente/figuras/v7/esclavizado-barreta/esclavizado-barreta-07.png": {
+      "sha256": "aef0d15dc11a54071be326df08c1b7e8f13c21162f9c235b8b103bf29fdad5c4",
+      "bytes": 1132191,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-der/cuervo-arrastra-bolsa-der-08.png": {
-      "sha256": "ab5575dc379cd4cd4722c013b3ce7eec649dc689aa7fc4e4709ad6afa4c230ee",
-      "bytes": 202622,
+    "public/compartido/imagenes/expediente/figuras/v7/esclavizado-barreta/esclavizado-barreta-08.png": {
+      "sha256": "af147a680dfc014721d8e90405b4d5e57efe72987458256d75e4fde243d841be",
+      "bytes": 1257553,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-der/cuervo-arrastra-bolsa-der-09.png": {
-      "sha256": "78e97f7795b3ef6e52d6fc88efc5c622dc800fb375e258112d4020476b7581c0",
-      "bytes": 202234,
+    "public/compartido/imagenes/expediente/figuras/v7/escribano-copia/escribano-copia-01.png": {
+      "sha256": "14a596845cbf996d866587030ef27c526ab2b0c07c5c8a993729088fe45e20af",
+      "bytes": 1406305,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-der/cuervo-arrastra-bolsa-der-10.png": {
-      "sha256": "ddae72829be4714bae6892234ebe9cd96058e60d8e19740e8cc7fd3d1f1f566a",
-      "bytes": 200209,
+    "public/compartido/imagenes/expediente/figuras/v7/escribano-copia/escribano-copia-02.png": {
+      "sha256": "2098fd0949bb2e83486eeab1e46f99a56b494593f502e952a3fb5b25392e7be6",
+      "bytes": 1302492,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-der/cuervo-arrastra-bolsa-der-11.png": {
-      "sha256": "be1172e10d1b99dbe15be2503313d1d9b0966420e1000ee3554b45a63b7fdd2a",
-      "bytes": 200523,
+    "public/compartido/imagenes/expediente/figuras/v7/escribano-copia/escribano-copia-03.png": {
+      "sha256": "76937fb734107c5f12cde3937b847a108fa6bcc15ba292fd62b9eddad6b2364c",
+      "bytes": 1293783,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-der/cuervo-arrastra-bolsa-der-12.png": {
-      "sha256": "a3ad874111d07620869730c5a7c02b0a0f30595d2c26329dcffc343cd20735b3",
-      "bytes": 201019,
+    "public/compartido/imagenes/expediente/figuras/v7/escribano-copia/escribano-copia-04.png": {
+      "sha256": "746aca9a3f4c42f96ebef7582eca533b85595e9cdb3a2bcb51df10e948b2a4e1",
+      "bytes": 1353312,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-izq/cuervo-arrastra-bolsa-izq-01.png": {
-      "sha256": "cc5a4be4e0fc27f4df0a7f793fca846ae940fe3b24b04e9ba3f6ff3662eb8cec",
-      "bytes": 203901,
+    "public/compartido/imagenes/expediente/figuras/v7/escribano-copia/escribano-copia-05.png": {
+      "sha256": "5e73ca99e206ee7d6a816a5b5dba7c83bc2033ef16d4c07a7c5a0194729985a1",
+      "bytes": 1270209,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-izq/cuervo-arrastra-bolsa-izq-02.png": {
-      "sha256": "9302bd1ec006abad185c51fe72735125ae80917db7a96b5cc034287ccbb2d98b",
-      "bytes": 205466,
+    "public/compartido/imagenes/expediente/figuras/v7/escribano-copia/escribano-copia-06.png": {
+      "sha256": "2a4a72c0272e4f4f7cc0ed91e713e3f37ac4e3913bf0fbc10cf731efc2de0ffb",
+      "bytes": 1377653,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-izq/cuervo-arrastra-bolsa-izq-03.png": {
-      "sha256": "8a7be7412ba0d2cd50de26df1d1929b4e003d003782b89b215948798f51c6960",
-      "bytes": 199255,
+    "public/compartido/imagenes/expediente/figuras/v7/escribano-copia/escribano-copia-07.png": {
+      "sha256": "9f304199e9b5a91844973ddf6f2863a162ec19af8fba63fa4dba6b12175ba16a",
+      "bytes": 1311545,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-izq/cuervo-arrastra-bolsa-izq-04.png": {
-      "sha256": "682b1d8a4a8f16bdfe7676b1eee2de6245eef29e4bf4380f694ab8edbaacbdf5",
-      "bytes": 195516,
+    "public/compartido/imagenes/expediente/figuras/v7/escribano-copia/escribano-copia-08.png": {
+      "sha256": "fee3f1bd274098b38aebe35312d200c1afa1d6570124a038a61ea9e319b080b5",
+      "bytes": 1513673,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-izq/cuervo-arrastra-bolsa-izq-05.png": {
-      "sha256": "0df3010b07d1ffc8671b9e977dad5cd678f0d2f1fc68e1d793c9b2a8ec109354",
-      "bytes": 199642,
+    "public/compartido/imagenes/expediente/figuras/v7/funcionario-aprueba/funcionario-aprueba-01.png": {
+      "sha256": "12e5fd5bd741b410a1c206827fa876b93fde2da219dc6596a018bf2276d1039e",
+      "bytes": 1199716,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-izq/cuervo-arrastra-bolsa-izq-06.png": {
-      "sha256": "3599356a452ca4677abfd943beb95e8055d8642b5aaed687a5e67cdae36c9c77",
-      "bytes": 204596,
+    "public/compartido/imagenes/expediente/figuras/v7/funcionario-aprueba/funcionario-aprueba-02.png": {
+      "sha256": "89bd16fd00c46bcb68a8ef807090fec68e9fc801d368bc0c4ef3418a09e0ec10",
+      "bytes": 967622,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-izq/cuervo-arrastra-bolsa-izq-07.png": {
-      "sha256": "a2ecf993ba73c0eac1b8ae6093b24fcba7c85f742d0c26073e220129bde43e28",
-      "bytes": 192849,
+    "public/compartido/imagenes/expediente/figuras/v7/funcionario-aprueba/funcionario-aprueba-03.png": {
+      "sha256": "76dafa95ed56d8fbe6d1192fc87ec8a7ad3ee46f627d472bec914418ec2d9a94",
+      "bytes": 1061087,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-izq/cuervo-arrastra-bolsa-izq-08.png": {
-      "sha256": "e95b4646bccb8bc6fd836e75e23d4dd0428077ce85c8d21b5115cbf87a87f4e0",
-      "bytes": 202972,
+    "public/compartido/imagenes/expediente/figuras/v7/funcionario-aprueba/funcionario-aprueba-04.png": {
+      "sha256": "9ccb0b41c9ed7310bf37c8a6bcee0e37bd6ae550cb4f0d60e20f311ce3829749",
+      "bytes": 1080048,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-izq/cuervo-arrastra-bolsa-izq-09.png": {
-      "sha256": "31dcbff5225b29b84ffd63749146238cc918f6aae3b2d2b3db9eb74968ceaca5",
-      "bytes": 202447,
+    "public/compartido/imagenes/expediente/figuras/v7/funcionario-aprueba/funcionario-aprueba-05.png": {
+      "sha256": "3bf7e77b9692c6ddff58338fec587bd5d862743560192075909ec76546e605f9",
+      "bytes": 1105454,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-izq/cuervo-arrastra-bolsa-izq-10.png": {
-      "sha256": "d8a7e7ca533e263c4dd41343e391b743259e4d10639e43b5778c1fbcd26441de",
-      "bytes": 200246,
+    "public/compartido/imagenes/expediente/figuras/v7/funcionario-aprueba/funcionario-aprueba-06.png": {
+      "sha256": "8bf4ae8a8c777d90a7217b8394ed2caa66c423066dadf15ed7f01205484e3e0d",
+      "bytes": 1298409,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-izq/cuervo-arrastra-bolsa-izq-11.png": {
-      "sha256": "f95134aea3764b8b142420ec83755c931d5e46d912454a04514b80db4995394f",
-      "bytes": 200680,
+    "public/compartido/imagenes/expediente/figuras/v7/funcionario-aprueba/funcionario-aprueba-07.png": {
+      "sha256": "3df1218be3ba69b9a0e9fdf34720ab4e163ba47b4716a9614f5d14b5ce2ff1a7",
+      "bytes": 1287733,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/cuervo-arrastra-bolsa-izq/cuervo-arrastra-bolsa-izq-12.png": {
-      "sha256": "b2212639221d4f470e0cffbe060618312e25d056eb47fa54225485a642b9cf6c",
-      "bytes": 200836,
+    "public/compartido/imagenes/expediente/figuras/v7/funcionario-aprueba/funcionario-aprueba-08.png": {
+      "sha256": "393f89b32f57b42d2b3d10dd095e6de092901bf4495894295fdb0c9a6c019df2",
+      "bytes": 1060154,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-01.png": {
-      "sha256": "6bab21ed0cd84f1863ee012d3fee085b363ca54463543c1d9af5ee4a22fefbba",
-      "bytes": 501747,
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-01.png": {
+      "sha256": "fbbe7c13a5345d0ac591d3b84588c2edfe566390448e35c75d6f6b4608828d01",
+      "bytes": 481397,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-02.png": {
-      "sha256": "0b8f2b71b6c0da63bef8f572860f3bc431399f6ed58c4dad0bd719f145dc1c8c",
-      "bytes": 495782,
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-02.png": {
+      "sha256": "9caf00af0551b792ba67f2fdb893a76ace8680debc2b788dfb60f5a5ca61d779",
+      "bytes": 466452,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-03.png": {
-      "sha256": "088b39e893d087a2a46c2dcb18283619b06d46b467566cfff9647c66ae7f9f18",
-      "bytes": 489604,
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-03.png": {
+      "sha256": "65cebeb52680a7c129994560ddff3edbf0b590737fa2816920956bfc5d6c8eda",
+      "bytes": 453914,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-04.png": {
-      "sha256": "f4b672b62fb13134642fab5bc89b0976688dbac5dbf585fa6dd937d46f1ceeeb",
-      "bytes": 488881,
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-04.png": {
+      "sha256": "7d171d976965a2e562811b2ecf9957a0e5495e915922fe386177763fb4231290",
+      "bytes": 466017,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-05.png": {
-      "sha256": "965825b9ea9b3dd1d08900cb219324b3b1c7d66f29fcae47fe72cc2090a2a8c3",
-      "bytes": 509002,
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-05.png": {
+      "sha256": "d995c345dbd9d8d1371493b926b14ad9db3083fd32fe8e36d2569ce55891f3fd",
+      "bytes": 464025,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-06.png": {
-      "sha256": "13a43f35b7441e6e86446ce6a60a2541c29c757b529c053530926e58553fa898",
-      "bytes": 471550,
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-06.png": {
+      "sha256": "c129ac5d2d20e453e02c5c16b6c6a56d87f2f11ac8aa104a8e238df4cd46c3ae",
+      "bytes": 452665,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-07.png": {
-      "sha256": "90d80b014d8735db95df96f1360461366e27adf41329d1ee71e972e1021da9b7",
-      "bytes": 477878,
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-07.png": {
+      "sha256": "8b55d94eb4a7003fd8e2e94541f5f8d8747afb312c76c755347813a5325b1c6f",
+      "bytes": 471376,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-08.png": {
-      "sha256": "cc28d2b6713700a22a0da8b1dd376e1f1c7580b00d8636ba0b6ce0b6ab02c2ca",
-      "bytes": 475535,
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-08.png": {
+      "sha256": "79b1b5eec31d74b8eb7d129a87cb4b353e435abf819e8064e1580950cf2b8086",
+      "bytes": 476984,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-09.png": {
-      "sha256": "9da9efe2d7b461fe3db0ed97eba5ba880197827ba0f8e100fb1b06a17660ca78",
-      "bytes": 476398,
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-09.png": {
+      "sha256": "17cad0da7e2440b50c646a9e6c63db02aecac1669f6e0c15d5307f0472aaf287",
+      "bytes": 473011,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-10.png": {
-      "sha256": "caef397c535c7d2cd2bd416970bc75f8b2eb923158f4f42cb42234a0a09f4bdd",
-      "bytes": 464319,
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-10.png": {
+      "sha256": "7411497b32a45508d2b1462d8b40fc9bdcc44ee8f59ef6c15e7d7e96430e801e",
+      "bytes": 475603,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-11.png": {
-      "sha256": "415f8c2d838cab34e7a5a318891b5449f56aafb5c81d22b8b46f8b63fc6738bb",
-      "bytes": 461631,
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-11.png": {
+      "sha256": "8bd2b0509a89fd8d56b6271f023ab82df16dab8749762299a5bac013ed515590",
+      "bytes": 476409,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-12.png": {
-      "sha256": "d43a75445a438e9f3ce4a00a258947ac4ccc1aae355986850ea7d0e4b5413efc",
-      "bytes": 459979,
+    "public/compartido/imagenes/expediente/figuras/v7/ganado-camina/ganado-camina-12.png": {
+      "sha256": "3a0bf2fe1a8aad6daa11f3b97218360c31dd6ede17adb60d958249bcd43adad6",
+      "bytes": 476725,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-izq/gato-arrastra-bolsa-izq-01.png": {
-      "sha256": "47e113d12d6572bc03ca66cce36fd954ffe13ff247204a82b981183e179b7300",
-      "bytes": 501374,
+    "public/compartido/imagenes/expediente/figuras/v7/guanay/guanay-01.png": {
+      "sha256": "6d0c1f0a127ae4c29d0ddc8ebfc9e4b2332d6616a2715af4d16bb89934e97328",
+      "bytes": 936458,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-izq/gato-arrastra-bolsa-izq-02.png": {
-      "sha256": "825b6ff3dbd78c4d3f68af34a86b51c28a49e439e90322b37bd9f541087835a4",
-      "bytes": 496036,
+    "public/compartido/imagenes/expediente/figuras/v7/guanay/guanay-02.png": {
+      "sha256": "9f0c95d8b5d186df65fba625ae34a0770a143027f30498c34e7dcde0921dd23a",
+      "bytes": 939290,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-izq/gato-arrastra-bolsa-izq-03.png": {
-      "sha256": "b66818cd28c5f6daae220391dbe048308d448d417aa71293bb91ed83711375d3",
-      "bytes": 489780,
+    "public/compartido/imagenes/expediente/figuras/v7/guanay/guanay-03.png": {
+      "sha256": "3cafd2391006df015fa95921492bc3cfb39d8a09453f519763350f56732a8b11",
+      "bytes": 1142870,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-izq/gato-arrastra-bolsa-izq-04.png": {
-      "sha256": "49a18d143de15768c9e6d9c1fc787551635fe4357afbf6e69f8988a068924fb7",
-      "bytes": 487078,
+    "public/compartido/imagenes/expediente/figuras/v7/guanay/guanay-04.png": {
+      "sha256": "f84aaae1ff693f537c2720ff5520aa4eee2027288109c587ba2970214ea29a59",
+      "bytes": 1202826,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-izq/gato-arrastra-bolsa-izq-05.png": {
-      "sha256": "388378d94e28c77b59e38e40713d09cbffd055bae1d5d1061f218f7136e2cdc9",
-      "bytes": 509719,
+    "public/compartido/imagenes/expediente/figuras/v7/guanay/guanay-05.png": {
+      "sha256": "f91b60268ded3da58e714cc4cb44e0ca513ddc846e04a8ac8a84b9fa82a9cb79",
+      "bytes": 1072396,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-izq/gato-arrastra-bolsa-izq-06.png": {
-      "sha256": "79b6221a90db7120231c5fe9175a20424b76d6f7f72b471c9541be9664b29457",
-      "bytes": 472376,
+    "public/compartido/imagenes/expediente/figuras/v7/guanay/guanay-06.png": {
+      "sha256": "bebffbdbcfca15241120f3a37402ab1246e77e789e207f5523962935305029bb",
+      "bytes": 985790,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-izq/gato-arrastra-bolsa-izq-07.png": {
-      "sha256": "a947bf6ad527cc6aae7b92218b4382af80b17b1eb85a058b708067ed628901a7",
-      "bytes": 478967,
+    "public/compartido/imagenes/expediente/figuras/v7/guanay/guanay-07.png": {
+      "sha256": "c14872adad38c44c5857759333cdcb5719351ec0c83e7c320b89a867b1dfc82f",
+      "bytes": 922949,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-izq/gato-arrastra-bolsa-izq-08.png": {
-      "sha256": "bd02fbc8ec59643269da4130ca27419143d542b027f944670da02cdf16256b16",
-      "bytes": 475841,
+    "public/compartido/imagenes/expediente/figuras/v7/guanay/guanay-08.png": {
+      "sha256": "909b1bff97e780d17357d55997f7dba53a26e1e8e8feda8fe9f2300691915e00",
+      "bytes": 957517,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-izq/gato-arrastra-bolsa-izq-09.png": {
-      "sha256": "4c0ae1cb3cb7773091866a82f73e3fcf7a3d2185ee5ddc9a8fecf736ae5669e1",
-      "bytes": 476345,
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-tramite/intermediario-tramite-01.png": {
+      "sha256": "c9600bb6fc7bafe7aca091254e51da79c2b5d26d29260389332dfc046816e627",
+      "bytes": 1088783,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-izq/gato-arrastra-bolsa-izq-10.png": {
-      "sha256": "5c77511c4e98fce274614e3de82cc94d919d83721a213d18220b9c6ae84ea9b9",
-      "bytes": 464121,
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-tramite/intermediario-tramite-02.png": {
+      "sha256": "812ea1bee6d16ed29f64c9ff047f0f70de3ecb51ff0f2836d4c8a3f39168a7dc",
+      "bytes": 1139595,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-izq/gato-arrastra-bolsa-izq-11.png": {
-      "sha256": "fcff630a3cb50d5331478419fe0bf72da04e4a5146e179993e501881240a6655",
-      "bytes": 461724,
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-tramite/intermediario-tramite-03.png": {
+      "sha256": "312d3731ddb37e39f59c462b093dc2186c103929e44ef0dab31bccc52fde0a1a",
+      "bytes": 1109550,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-izq/gato-arrastra-bolsa-izq-12.png": {
-      "sha256": "981a6f58c4c1aceaa1b34d84f599867fb34eb2abd9820c56722668383f1dba6e",
-      "bytes": 459496,
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-tramite/intermediario-tramite-04.png": {
+      "sha256": "3a0ed0582371df2700114dfb24cdfe6961fd863c47f1296cdedba2d8b8b3c1a4",
+      "bytes": 1193294,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-01.png": {
-      "sha256": "664b0b646cbf4ee0ce51d3f26ed3adaa5ecae4ee968551b8ea6cdcd7f95c409e",
-      "bytes": 394877,
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-tramite/intermediario-tramite-05.png": {
+      "sha256": "309015e646bdebc0bd32a597bb63daeec8a5887f90c19a34d7b3b8e428720cad",
+      "bytes": 1240366,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-02.png": {
-      "sha256": "36c7bb06277df41b9fca0b59e936ceb1ba6ee9342f5da4ea3cf7667e4b90ff65",
-      "bytes": 386383,
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-tramite/intermediario-tramite-06.png": {
+      "sha256": "848389f613a6a63417ce3c063be8f9946bdfb88b15edd1bda1ccdba4e256fa44",
+      "bytes": 1189669,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-03.png": {
-      "sha256": "1ebc9623c045e7b91411d17ca1211d2066ca85f90c79c6578bbb1bd6c645db76",
-      "bytes": 385242,
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-tramite/intermediario-tramite-07.png": {
+      "sha256": "88aa31ed259cdf7caec4df74dcfd28a0c9e352f8d942e6267b7e6b32afbc3a89",
+      "bytes": 1165493,
       "subido": "2026-12-04"
     },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-04.png": {
-      "sha256": "f13371f267e2e8a303af703ab0fdb67289b2c0a764190909450a9ed1799efde6",
-      "bytes": 377500,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-05.png": {
-      "sha256": "f30c172555db7521f864883e295b06b391fa24dbe6600bfe0c4da6d774a30c40",
-      "bytes": 385132,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-06.png": {
-      "sha256": "d38b0d2da40df5ba5000c0162c559ae743e1dc42f1fe3da9a0740886473bec39",
-      "bytes": 387026,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-07.png": {
-      "sha256": "3ad096ad1fd518c7e955f35539004535807d0d843c6f80b0301463534e518a71",
-      "bytes": 390469,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-08.png": {
-      "sha256": "f6fe1b91e55f2cf5fca7de1f5779c15500aaec5ca43790731211544e44d34da4",
-      "bytes": 376045,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-09.png": {
-      "sha256": "a0532e33ec9d8a9dfe744a1b8efbfb716d1a33b9749adf09fd2cd84e6c037f17",
-      "bytes": 364789,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-10.png": {
-      "sha256": "c66945229e6f82b5d8167a0d8094159ec6b9c2759b05293c0615eec429afaa0d",
-      "bytes": 390742,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-11.png": {
-      "sha256": "a12c665d2c507de37c3d8be508e2fe7f4943108bfb769d45606b1b507510877b",
-      "bytes": 383019,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-12.png": {
-      "sha256": "b5943b82f284db441293308b6dab1e4c28958dc0eb7393b0471ef4743fce7f3a",
-      "bytes": 388961,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-01.png": {
-      "sha256": "57ca5f4e5a7d4f5a5ba2d18958ee20774400c55653230cf760c8f7afb4e1eba4",
-      "bytes": 393878,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-02.png": {
-      "sha256": "910bf45904e2ba8ecaa9e1aefd4599c907277e37fa7551c8c8aa2967706f439a",
-      "bytes": 384587,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-03.png": {
-      "sha256": "d3a2255b0cdaf514a9351605b125529e3ccbcf775fd1d1cf4acb162342a79742",
-      "bytes": 383807,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-04.png": {
-      "sha256": "0fd1f9d046fc802b4e44f42f2a59acc3f057b3a854d75817cbd778c1014ba058",
-      "bytes": 376586,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-05.png": {
-      "sha256": "80246ddffb8d87059452899fd232a85a97ae61570171f1c39e4fa7d230fb394c",
-      "bytes": 383197,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-06.png": {
-      "sha256": "7aab3dbb77c97da7163d60e838148c8a01425d0e2e685fa81f227b42162e01fc",
-      "bytes": 385378,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-07.png": {
-      "sha256": "7c582fdc9b3a45282089b32f578d5332c16478af9a87439c441264d83a79841b",
-      "bytes": 390088,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-08.png": {
-      "sha256": "e2cf8bf6005b6dd0eb4a008d3a20a89497bf51c2152135495905f5a4d77514ff",
-      "bytes": 375673,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-09.png": {
-      "sha256": "5a0b86c891abf8d81df9af0a76b053e2c46b3dcbe95dd4d2a3134f5436f1a11e",
-      "bytes": 362693,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-10.png": {
-      "sha256": "6b462826f160aa8b00756fd43b748f1b950425ae824af4f88a089c2b956f9fee",
-      "bytes": 389596,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-11.png": {
-      "sha256": "d4ec0d1b9fa7826becebcdf326276fb8888c567da6ae064ad1f44107a7a353dd",
-      "bytes": 381567,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-12.png": {
-      "sha256": "df5b6477457744726b5a772855840d84ad9c476dff30b99d32678cb5b088928b",
-      "bytes": 388356,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-01.png": {
-      "sha256": "123ae3521162038b58b8bdff3e07672ad86120c661704e12dfb02c9aae0d78f6",
-      "bytes": 359777,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-02.png": {
-      "sha256": "56178742c8478ac9add0f6a7079113db6842eb8aad2f69a10f30006ea8ffca04",
-      "bytes": 354734,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-03.png": {
-      "sha256": "b1a314b6db1d04442439b30a1d21beae6e2b2380b39b271c878103397a806a9e",
-      "bytes": 345100,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-04.png": {
-      "sha256": "8576d33a710b044843a1e083a81aff0989968a694603991ff85868da6ab2b88e",
-      "bytes": 358755,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-05.png": {
-      "sha256": "52b481e555e20508ec8665727ab096308b07fc97f4ffe984d0c37a1649ee4007",
-      "bytes": 359556,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-06.png": {
-      "sha256": "931df24f604abbeb4ddd1259fab8f76d5854c8f799a6fe481ba098e233503f41",
-      "bytes": 366475,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-07.png": {
-      "sha256": "6198e3216b7f891cec713e11cd202547cd902e10969ca9e7769e5b487c01c61b",
-      "bytes": 357902,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-08.png": {
-      "sha256": "85024579b7c62f3d48d0d661154c0d395f7f707f90c44e4260a6acfde9617779",
-      "bytes": 341701,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-09.png": {
-      "sha256": "a3481054ef17900d38d8ae22dc81590ab683ad708d192f38183c94264353da77",
-      "bytes": 351700,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-10.png": {
-      "sha256": "7e4ace89610aa90c4d675bcff2178b798f65afeca24c8722a34292728d9a587c",
-      "bytes": 350621,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-11.png": {
-      "sha256": "763b2da6e58841bd0aab81ae90a15db71a1f91359ff2200ff3e7159f434abb7a",
-      "bytes": 375711,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-12.png": {
-      "sha256": "cb3f4013200e6f9b3118a21f73b49d5a7deb93b89d9178e5324e5c0c87ad17e1",
-      "bytes": 367947,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-izq/gato-sigilo-izq-01.png": {
-      "sha256": "2ced8248f1ef5bb61b23da87b9685e8286bac098991fb2737e3be002d010fa87",
-      "bytes": 358893,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-izq/gato-sigilo-izq-02.png": {
-      "sha256": "6459d82624e5dd0c852216311b72d81c2f33a3e27cc60d9fd9cde63c8a0c63e0",
-      "bytes": 353273,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-izq/gato-sigilo-izq-03.png": {
-      "sha256": "5b34da4158e1f49f71d059654a01eb041b5b0c0a4a6ca1adc95fa44b8ced3a80",
-      "bytes": 344420,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-izq/gato-sigilo-izq-04.png": {
-      "sha256": "c47078b64990cd3f8424e517731772cb3d6b2ae6cd7f7449d210c3334b0b0c0f",
-      "bytes": 358283,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-izq/gato-sigilo-izq-05.png": {
-      "sha256": "cda3316541e9a7e58fb6eaf7470d5788e35bf4610ccafbc27df4fdb6a8d5b6a6",
-      "bytes": 357997,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-izq/gato-sigilo-izq-06.png": {
-      "sha256": "19ac5dfe441ddfd60e90e09a3817f5bdefb85ab3ae334c235bc27d268f067a76",
-      "bytes": 366603,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-izq/gato-sigilo-izq-07.png": {
-      "sha256": "1ba9cd7dc9eb99eb12ab370f12af17761352905f73b93e09a86559579de748dc",
-      "bytes": 357253,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-izq/gato-sigilo-izq-08.png": {
-      "sha256": "675889c66646e9a02406dd475ccd5e93116a2c3931be90d7ace81746b32ce05e",
-      "bytes": 340058,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-izq/gato-sigilo-izq-09.png": {
-      "sha256": "4b82e198809599af99016e63b1ae1c2d5139637d5432c7e195b06fb2591e9f46",
-      "bytes": 349769,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-izq/gato-sigilo-izq-10.png": {
-      "sha256": "1f18e14dae84a26630c4b79b2109e5a931096654abf8719c85f05396dc36ade7",
-      "bytes": 350969,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-izq/gato-sigilo-izq-11.png": {
-      "sha256": "e815417146b72f3b5c66ac58c7dcf50ca224411ff144300f6c5761fc3980a45d",
-      "bytes": 376025,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/figuras/v7/gato-sigilo-izq/gato-sigilo-izq-12.png": {
-      "sha256": "b4253f09091cdb6b0e5d1d88d65a131198fef568bb0659d33d45731e4a0e4fad",
-      "bytes": 366839,
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-tramite/intermediario-tramite-08.png": {
+      "sha256": "59d0ca2d21c84abca75e943de2c720451593efcf62ec48c427f04baa3ed58ad9",
+      "bytes": 1146148,
       "subido": "2026-12-04"
     },
     "public/compartido/imagenes/expediente/figuras/v7/mitayo-barreta/mitayo-barreta-01.png": {
@@ -2031,6 +2271,126 @@
       "bytes": 928703,
       "subido": "2026-12-03"
     },
+    "public/compartido/imagenes/expediente/figuras/v7/preso-carretilla/preso-carretilla-01.png": {
+      "sha256": "f2ef59195abfbe3276979b96498aee322f5a60520eaf32e0ced625c386021391",
+      "bytes": 1108189,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/preso-carretilla/preso-carretilla-02.png": {
+      "sha256": "5b13b6837291927fc1a505b90e28c5f55a3d1e89d5dec05756cf139df9c5bc54",
+      "bytes": 1091122,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/preso-carretilla/preso-carretilla-03.png": {
+      "sha256": "52f2eac6faaa1bd931b21d506fdaa8646d0e9e6417f8b5c610a343b774fe12e6",
+      "bytes": 1086058,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/preso-carretilla/preso-carretilla-04.png": {
+      "sha256": "69cffca55fc6a03542ab5ca6153eb414256c3fedc593007f6b71d9f7072d1fc8",
+      "bytes": 1139807,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/preso-carretilla/preso-carretilla-05.png": {
+      "sha256": "a2405886907d3ddbe585cf5cd6e3e6e56196f87c8d1a14db645ed0ec712dce00",
+      "bytes": 1120327,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/preso-carretilla/preso-carretilla-06.png": {
+      "sha256": "61b1cb011e6e80ff60bffe2dedd0769478dc763c2e75d280481c8ebb543c2fdd",
+      "bytes": 1060648,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/preso-carretilla/preso-carretilla-07.png": {
+      "sha256": "131f1772de176cd28f1396348243fcb6c9443ed515cc6b89564595a3fce04179",
+      "bytes": 1080800,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/preso-carretilla/preso-carretilla-08.png": {
+      "sha256": "3be37b8c08d92db14c3232a864ced6b057f18ca664a1e7761c76c69f82f1050b",
+      "bytes": 1136919,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-anciano-espera/reclamante-anciano-espera-01.png": {
+      "sha256": "d0592472c636dbe27210b0782191fd2f6aa1f9a82a777c71c8062930fb2e5130",
+      "bytes": 1010171,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-anciano-espera/reclamante-anciano-espera-02.png": {
+      "sha256": "92538892ca13af410cf23f5d0e0650b5c2757d457215d41876b3cf06384be52c",
+      "bytes": 1109564,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-anciano-espera/reclamante-anciano-espera-03.png": {
+      "sha256": "82700e679a97ac96409179a24a7ce43f0109d82a9a34d7c4aff9ca5bbf7ec866",
+      "bytes": 1134700,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-anciano-espera/reclamante-anciano-espera-04.png": {
+      "sha256": "70a1e2ffea738e5df9729d3462a9c306b1b556b3f3851ba2380da278371539b1",
+      "bytes": 1077276,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-anciano-espera/reclamante-anciano-espera-05.png": {
+      "sha256": "8a4d55737ea338b5209c2c3a188011b4fdafb51ab801b4856a3d0181f45af831",
+      "bytes": 1274378,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-anciano-espera/reclamante-anciano-espera-06.png": {
+      "sha256": "05e1f9d8d4c6762e98155a2e301305ad3c0a6680e7dad5461ce6da82f966ec4d",
+      "bytes": 1190175,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-anciano-espera/reclamante-anciano-espera-07.png": {
+      "sha256": "88b835bbdd93e6cb2a860e8b5edda1b30380b7952b39c07f934279bd55ba8e62",
+      "bytes": 1176638,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-anciano-espera/reclamante-anciano-espera-08.png": {
+      "sha256": "e08b5ef07a9ee10b978aac7a86e57cc11dffcf151de9d5c995956264e74ae91f",
+      "bytes": 1367411,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-mujer-espera/reclamante-mujer-espera-01.png": {
+      "sha256": "d1f42767208dcdc8e7a51409bab49f7fdfab4b74ad75801694cd47c07aeecd91",
+      "bytes": 1065469,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-mujer-espera/reclamante-mujer-espera-02.png": {
+      "sha256": "5efadd5915c2eea1b82375d88629191553394f29105a7f182faadc391f2fd59e",
+      "bytes": 1070281,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-mujer-espera/reclamante-mujer-espera-03.png": {
+      "sha256": "b5516c90c51ddbd19040b0eb46954656b720e17a89faecc452916ef3abd34aae",
+      "bytes": 1154480,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-mujer-espera/reclamante-mujer-espera-04.png": {
+      "sha256": "9fe386a6fefcd28608467afde8794ef46bf4bf9831b447eb2a3e7bf14e0e98ca",
+      "bytes": 1128883,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-mujer-espera/reclamante-mujer-espera-05.png": {
+      "sha256": "d20a9ff0da3753edaa0241d10e7e4f7f7a1aee302f164439e78c348f196f4f17",
+      "bytes": 1165396,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-mujer-espera/reclamante-mujer-espera-06.png": {
+      "sha256": "f767bdf19c91b01ec49558064d762328d2e7891dbbf9b263afcedc1b4b81726d",
+      "bytes": 1330068,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-mujer-espera/reclamante-mujer-espera-07.png": {
+      "sha256": "75bc415968effbb15707bda2a69e78b3b80c5197dd66c111ec050534eb370769",
+      "bytes": 1125770,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/reclamante-mujer-espera/reclamante-mujer-espera-08.png": {
+      "sha256": "3bff93e807b1ff0de9fcce13741b6770fed9ace4b23791961ce19c01ee2f4326",
+      "bytes": 1471774,
+      "subido": "2026-12-04"
+    },
     "public/compartido/imagenes/expediente/figuras/v7/recua-plata-pina/recua-plata-pina-01.png": {
       "sha256": "aa400c10da5849ccba67dbc65ea9626dd253d9f717ca80fbc54dbe17546dfa2f",
       "bytes": 587007,
@@ -2090,6 +2450,86 @@
       "sha256": "ce0fe9765d3d93ae2f645bc79eef2c05a180e55b81c4a7ac68f46ec197bdf590",
       "bytes": 575136,
       "subido": "2026-12-03"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/tenedor-vales/tenedor-vales-01.png": {
+      "sha256": "246c691c1da7b5bb5f096fb06baf39d7debb90687aa4cb1b46b85175c3f05e5b",
+      "bytes": 1337875,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/tenedor-vales/tenedor-vales-02.png": {
+      "sha256": "edc2e930a180bc6f8f20d5514b003614c539d5421d8fdaeb00c63799d95e4eb8",
+      "bytes": 1226088,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/tenedor-vales/tenedor-vales-03.png": {
+      "sha256": "43ea676f37fca896b3b46be12717cee1b5bca9cb6be2fd77dbb65112d004e3d7",
+      "bytes": 1208561,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/tenedor-vales/tenedor-vales-04.png": {
+      "sha256": "97692206042d5cc4b526259195d6e898cabd8002dc8a8d9b9372d546342a0824",
+      "bytes": 1210497,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/tenedor-vales/tenedor-vales-05.png": {
+      "sha256": "9209cab79c8521926f79497234be380d7344b24fe1eec015aef93d89a157c2a4",
+      "bytes": 1387773,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/tenedor-vales/tenedor-vales-06.png": {
+      "sha256": "927cabd0bfdb7c6df5cc9ff0a102cbea9a1f597198b759bbed9481833bf42155",
+      "bytes": 1168843,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/tenedor-vales/tenedor-vales-07.png": {
+      "sha256": "d0bbd9f39e07a748c7352c254e8473d7a670678a02e70744a81d9c82ac572fec",
+      "bytes": 1165709,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/tenedor-vales/tenedor-vales-08.png": {
+      "sha256": "080b20d371105e6035a2b89998c5d93704eff4b4f750a6a9f0f63434d08a3d29",
+      "bytes": 1175036,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/trabajador-barreta/trabajador-barreta-01.png": {
+      "sha256": "e1f0c227540eaf373ea82e57dd061c807683e0dff66eeb8c57ea1e4014fcc571",
+      "bytes": 1204705,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/trabajador-barreta/trabajador-barreta-02.png": {
+      "sha256": "6ee822c8ef693785a9c87ed644b1a72e3e364c9746400ebc58233d6a1caf683b",
+      "bytes": 1164954,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/trabajador-barreta/trabajador-barreta-03.png": {
+      "sha256": "61eb084c712bb8f35b0c73b86bd9bbade5085ccaabe0bb9e9be355e120c7bda6",
+      "bytes": 1175514,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/trabajador-barreta/trabajador-barreta-04.png": {
+      "sha256": "4c35949905cdaff39a3b8b64bfa3f1ac9751ada3e7030468450ce891229ed4fc",
+      "bytes": 1154206,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/trabajador-barreta/trabajador-barreta-05.png": {
+      "sha256": "82906c6c00683c92c22158d15ec32c052b30d9ac061e593b6cbbf8f0c972a560",
+      "bytes": 1121238,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/trabajador-barreta/trabajador-barreta-06.png": {
+      "sha256": "e66a9c140e17a10b1e9b23f81dfe9bca289b280f7bc8031f4a72b186e539340d",
+      "bytes": 1086336,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/trabajador-barreta/trabajador-barreta-07.png": {
+      "sha256": "9bb843f5179c054b4be9f577dffb0d9905bf86acf3890c1bc2e5647f3c1502d4",
+      "bytes": 1189586,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/trabajador-barreta/trabajador-barreta-08.png": {
+      "sha256": "a74de56069243b19ca5e4c78270f19ebdb3f30a429a678482a6580a28a690596",
+      "bytes": 1199975,
+      "subido": "2026-12-04"
     },
     "public/compartido/imagenes/expediente/figuras/v7/trabajador/trabajador-01.png": {
       "sha256": "1b587a341d9cf739cecbaa38541130abaa85110445333643ecc156842f702120",
@@ -2160,6 +2600,46 @@
       "sha256": "4fb0c76f649d535370e5b925905966ed597950c768e193e568a65c4e1ce8a890",
       "bytes": 927915,
       "subido": "2026-12-03"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/vende-reclamo/vende-reclamo-01.png": {
+      "sha256": "2d4704e478564541c0bd4e1a7a5f8ac6b552f472360d19db2a7c9f0700b486a2",
+      "bytes": 1037634,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/vende-reclamo/vende-reclamo-02.png": {
+      "sha256": "9c96605d63c4cb7ffa1a158da450f748a7704660197f379cef64927fa2e1b542",
+      "bytes": 1135910,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/vende-reclamo/vende-reclamo-03.png": {
+      "sha256": "655f84c3135b3504e918d8128c397fa45a8ef97090d8e5ae5fcae3b3da17f21d",
+      "bytes": 1263910,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/vende-reclamo/vende-reclamo-04.png": {
+      "sha256": "25dcf0872157db5a87a823302e6f06fe5c7b55e2f1d57abdfe67b9bbebd071fc",
+      "bytes": 1235609,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/vende-reclamo/vende-reclamo-05.png": {
+      "sha256": "e38ccb88393e6b853f8bd6689ca74960a3aebc20dc22773954700432fce97175",
+      "bytes": 1130569,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/vende-reclamo/vende-reclamo-06.png": {
+      "sha256": "0fe682c6875f9460bc2ec8098ba4f9ad9d665add885a5ce9a2f8bfcabd45a833",
+      "bytes": 1153366,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/vende-reclamo/vende-reclamo-07.png": {
+      "sha256": "567fae2a6877dc4af0478127ced2efbd5abe4afdc94eee1abda4c9f28aa8b180",
+      "bytes": 1112810,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/vende-reclamo/vende-reclamo-08.png": {
+      "sha256": "fcdc44f5289a555d76f40b141878c957f343fe3baa10d1398237d2009eec54b8",
+      "bytes": 1124537,
+      "subido": "2026-12-04"
     },
     "public/compartido/imagenes/expediente/hojas/acreedores-lima-original.png": {
       "sha256": "59ff3ca8f87ab5e50f7f232bde544cfa76cb53a5193ffc6c5aefbf20896f690a",
@@ -2525,6 +3005,206 @@
       "sha256": "84aac6d740031eb65a3f4f463483899cae4a15e9d37f2f7be8bbcd96002ab204",
       "bytes": 7111844,
       "subido": "2026-12-03"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-castilla-ley-hoja.png": {
+      "sha256": "d667a14ba7bc026c695feeea2ef7acd22cf16c4513fc9b7780d7947f7cd6569b",
+      "bytes": 7685175,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-chino-carga-hoja.png": {
+      "sha256": "88576cf7341261fd17e27673b76cd8e85884150b247ccafdeb1788fa6d4c970c",
+      "bytes": 15200027,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-clay-carta-hoja.png": {
+      "sha256": "a914d7feaced16d2463906ac29dbf437fc2f41c859d237fd45b38ea41eb427f0",
+      "bytes": 7279282,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-compra-reclamo-hoja.png": {
+      "sha256": "6041b21bd05e97368db28ed6fc6d7b347889adf4aad774d2fda2c6a88cc7f2d5",
+      "bytes": 10750197,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-consolidado-cuenta-descartada-1.png": {
+      "sha256": "3bb5a538ece2af0108a9049290ba799b79bb3e897bce74770e3456807195893b",
+      "bytes": 15164785,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-consolidado-cuenta-hoja.png": {
+      "sha256": "56d6e231b4f0499c3d6c5012a1221b028665a9936b6955e9ab82a628fe5f2e77",
+      "bytes": 14315806,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-echenique-defensa-hoja.png": {
+      "sha256": "d29d6c86d30394ae3f1c67958a5546ea5d9788b49e19d1797a77b3a06b85a1c2",
+      "bytes": 15534387,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-elias-hoja.png": {
+      "sha256": "fadedd9bdc57afd4ae5b0a0e045966abf916c304b08527a195c8bbe48136f28c",
+      "bytes": 14888133,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-esclavizado-barreta-hoja.png": {
+      "sha256": "e4116f29d4d5592161584e94a9e9e19787abe764d5c05b7a69942d44e3d5960e",
+      "bytes": 13038944,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-escribano-copia-descartada-1.png": {
+      "sha256": "2bc3d4dd388b25553e3528434e737f2b653db32102e8890945619f803c7622d4",
+      "bytes": 14206945,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-escribano-copia-hoja.png": {
+      "sha256": "26b5ddc53d1cfd912add8fff5a6add84594b63b5f4dc753e3f0ba4dd8bbffda8",
+      "bytes": 13778006,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-fondo-archivo.png": {
+      "sha256": "d8f3e88a1584d1378d1c087149b5bec628a6c01e8535dd33d1de5452738a476a",
+      "bytes": 19896452,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-fondo-callao-noche.png": {
+      "sha256": "9aec433cd0ad1253d053854a78234b845962c5b8b5849396d0797e0e22637e44",
+      "bytes": 20373010,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-fondo-chincha-limpio.png": {
+      "sha256": "92b6583dcb6de51af9db59a9eb04a8ef6f9a397e94f7680e47cdbb6ce58d34d3",
+      "bytes": 19629667,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-fondo-chincha-plano.png": {
+      "sha256": "cc8a2379de974d23908fb0af3a0e63c5b962f427360259200940c0d4af10fd46",
+      "bytes": 21089757,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-fondo-mapa-ruta-1825.png": {
+      "sha256": "4313034dc606fca89da0f2cce39dc6820d3c0a2cfdf5ded7f33359c1805ded64",
+      "bytes": 18387729,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-fondo-mar.png": {
+      "sha256": "29aa1dfc85a2f96f1875f5669eca55be9aa4ea308a8051a87654b52645826431",
+      "bytes": 17089290,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-fondo-mesa-expediente.png": {
+      "sha256": "dcd43a3190c3edc714add6d1c965876d80e1032eb11b47a466a48942f322ba08",
+      "bytes": 19175628,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-fondo-mesa-historiador.png": {
+      "sha256": "53144137750607962543a0eadbec47f7cc5a5ebc0dcd5153b24e30dc197fa8c0",
+      "bytes": 21850345,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-funcionario-aprueba-hoja.png": {
+      "sha256": "b6f27d712bb09d7c3563a5427a0afcf35fbcdd23faac643a70b70fe82e79b813",
+      "bytes": 11864771,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-ganado-camina-hoja.png": {
+      "sha256": "6fa1e72f82de5175e5283153cd8135ed89b272946b1ba80eea61fa3f9fc44d57",
+      "bytes": 8936612,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-guanay-hoja.png": {
+      "sha256": "af10fc4cc763e429080d4fe6cd9ecf15a483b6c2ff6429898f4c991e6b725ad8",
+      "bytes": 11076819,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-intermediario-tramite-hoja.png": {
+      "sha256": "5ec1c820303e644c8c15f09f7cf57a805a9db2415ccf4e42e0095c934db57b92",
+      "bytes": 11881611,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-la-fuente-1852-hoja.png": {
+      "sha256": "0945739760f298f55593dcee33d7210d747115bd9fe7c99852f8bad3ff31daf9",
+      "bytes": 15421649,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-mendiburu-hoja.png": {
+      "sha256": "cdb548dc365f4553f8cba511dd3938ba1136be7228c032546ef72bb0bd5b031c",
+      "bytes": 15625684,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-preso-carretilla-hoja.png": {
+      "sha256": "a59f196a2dbc35c27139a75122c6b4071c5f6424687d7a73715835753526895a",
+      "bytes": 12646549,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-quiroz-hoja.png": {
+      "sha256": "1fa7ed696d08b78e216042a4fa44c4ba4b7b368f57e41bd1a924af83f8810277",
+      "bytes": 15623402,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-reclamante-anciano-espera-hoja.png": {
+      "sha256": "9a50c912a50a4f8897fbb5ec675d59f43cba535d09e64366223f8c4a37853611",
+      "bytes": 12121177,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-reclamante-mujer-espera-hoja.png": {
+      "sha256": "12e26cf0cd7e70c5a1bdf875c3a6579e123c791e87e6ea8319a7e07a4c57b3eb",
+      "bytes": 12544887,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-sil-coroneles-hoja.png": {
+      "sha256": "a1fc1250eded1d6b24636d8dc5a6f6405ba7792aabb2593526c6e4aadd279450",
+      "bytes": 9822437,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-sil-coz-descartada-1.png": {
+      "sha256": "a03c2c0714f808a58da60c7698b087e219b4a14516626303f49f5f68357b104f",
+      "bytes": 6916716,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-sil-novoa-hoja.png": {
+      "sha256": "5091b3d19d54d25be8cd4307f81c2d03e9d45f293769cc8be041df08cf6481b1",
+      "bytes": 10428947,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-tenedor-vales-hoja.png": {
+      "sha256": "6088fcb8ddeb9a2d93ccc1e2b7e0fcbae6c9776c5c3099476e1d82996683835d",
+      "bytes": 12904295,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-torrico-hoja.png": {
+      "sha256": "4fad4b261cbb573db4225a67ee4f348236e170bab0fd8af3a3320229e8b4a83c",
+      "bytes": 14736796,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-trabajador-barreta-hoja.png": {
+      "sha256": "014989c970ab1ca85b61cca1a7fa2c81b6c32993796f2dabd396b61f58cab634",
+      "bytes": 12872887,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-tristan-hoja.png": {
+      "sha256": "00f0c3ff4bc9dda488b50d010a5467efe4d913a45d42613dcc5dd084e88a3a81",
+      "bytes": 14719972,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-util-carpetas-hoja.png": {
+      "sha256": "338bfd53e749c551b542bb7aefe878bb26c2ac5c513a4d8c4370343987ae6c04",
+      "bytes": 17754776,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-util-estado-hoja.png": {
+      "sha256": "8119d7778c5740e30fbdf1730c39772d79b73c87abdfbc846c4347450e680572",
+      "bytes": 18443113,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-util-vales-hoja.png": {
+      "sha256": "cc9289d3ef5804a0fa886a3ca695597111375d2ccff5240d301bbe95295ac3bd",
+      "bytes": 18042885,
+      "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/ep3-vende-reclamo-hoja.png": {
+      "sha256": "e3a8ccaae72e8ff1c330cb88b0d782d7fa7fb9344c934724b1ad9d5fd52b2250",
+      "bytes": 12061062,
+      "subido": "2026-12-04"
     },
     "public/compartido/imagenes/expediente/hojas/v7/felipe-iv-02-regen.png": {
       "sha256": "ac2b1294f816b7daa2a1a2678b42873b11522d543984673180f89638ee39b51c",
@@ -5301,31 +5981,6 @@
       "bytes": 4696965,
       "subido": "2026-12-03"
     },
-    "public/compartido/imagenes/expediente/mascotas/hojas-v9/cuervo-arrastra-bolsa.png": {
-      "sha256": "15cb3b0ac8d9b65cb6391159684ac2c4f313edc3081bf07ab6aa270f5708c3e0",
-      "bytes": 8301855,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/mascotas/hojas-v9/gato-arrastra-bolsa.png": {
-      "sha256": "59821cdd3807390c6ebe9feea11271eaf60cd84f821c5cfad0c1b50c516ca99a",
-      "bytes": 8315700,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/mascotas/hojas-v9/gato-cuatro-patas.png": {
-      "sha256": "41afd2e918d3de0437ecc04ed6d55a6e333966499bed8e2b1a6540c22e2e0ddd",
-      "bytes": 8228419,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/mascotas/hojas-v9/gato-sigilo-descartada.png": {
-      "sha256": "200d7318de31bb0be9533d0b3ef1281c87aedddee5dd73cbb36d80130f1e09fb",
-      "bytes": 9750000,
-      "subido": "2026-12-04"
-    },
-    "public/compartido/imagenes/expediente/mascotas/hojas-v9/gato-sigilo.png": {
-      "sha256": "6e3ede7d8bf56dfdea4afb9918b59c8c2039fe014b9179b35af53896bf195492",
-      "bytes": 9170235,
-      "subido": "2026-12-04"
-    },
     "public/compartido/imagenes/expediente/mascotas/mascotas-hoja-espaldas.png": {
       "sha256": "41e6dce1df86ae597f32a5a47c506973acae7d921fea8afee90abb20450fd89c",
       "bytes": 4414290,
@@ -6631,16 +7286,6 @@
       "bytes": 1227255,
       "subido": "2026-12-03"
     },
-    "public/videos/002-saqueo-patriota/imagenes/higgsfield/v9/hojas/ley-1850-hoja.png": {
-      "sha256": "993114dfec37d1d6df77bce32c3377b46e4476dcf98533b3014d54f2bbb0078a",
-      "bytes": 6101204,
-      "subido": "2026-12-04"
-    },
-    "public/videos/002-saqueo-patriota/imagenes/higgsfield/v9/ley-1850-documento.png": {
-      "sha256": "dfb41df6879ef90e29d80808701f1b0aec1c489a4eed74f5b12e66d0b93d5b8a",
-      "bytes": 5875599,
-      "subido": "2026-12-04"
-    },
     "public/videos/003-la-deuda-defraudada/imagenes/chatgpt-v4/ciclos/aves-chincha/01-reposo.png": {
       "sha256": "cc08ffa7bd4b489492d16cd0fdf7f68d00dd43a56fbfd6b7188fd40cf3be9a7b",
       "bytes": 237208,
@@ -7916,6 +8561,66 @@
       "bytes": 879349,
       "subido": "2026-11-28"
     },
+    "public/videos/003-la-deuda-defraudada/imagenes/gallinazos/gallinazos-1-transicion-8s.mp4": {
+      "sha256": "774c6e7ff306b3f840fa06b7852a10f1f48d20fa902d5f214068145166824fd5",
+      "bytes": 3633019,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/gallinazos/gallinazos-2-animacion-15s.mp4": {
+      "sha256": "078ebfa9cc704a44983886174cee5242832ba8fcd638cbd62424edc4d67321cd",
+      "bytes": 34139831,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/gallinazos/gallinazos-completo-23s.mp4": {
+      "sha256": "5e7742e95d885fd4940ef6aafcc2be7e8229f09efa6e6770ce251ae0807086c7",
+      "bytes": 35535899,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/gallinazos/gallinazos-readaptacion-1080.png": {
+      "sha256": "eca882c679fc1c706a86d8318b76cb57d9b9f48a8213db0e42ff57e50ac3ef83",
+      "bytes": 4607142,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/gallinazos/gallinazos-readaptacion-4k.png": {
+      "sha256": "f29b1da166a9188d6cd67603129c51f786c1308f7fea9087e111501029580038",
+      "bytes": 16086360,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/gallinazos/variantes/animacion-a-kling4-0-camara-fija-12s.mp4": {
+      "sha256": "f88ab2990a18b196ca3fd2940bf068ef085893ca8cf814836f20c4deaf9692de",
+      "bytes": 13568684,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/gallinazos/variantes/animacion-a-seedance-2-5-camara-fija-12s.mp4": {
+      "sha256": "37676d237c2ceb1e6eaa326018f2e3f29a5c122cbfa0dc7305842b08f716fc9e",
+      "bytes": 11483959,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/gallinazos/variantes/transicion-kling4-0-primer-ultimo-cuadro.mp4": {
+      "sha256": "bdc1ce0ef1fe0ad6016816120d6aab3a756294fe5e02f5c1592ae870149f14a3",
+      "bytes": 7232233,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/gallinazos/variantes/var-a-gpt-image-2-6.png": {
+      "sha256": "8a7d4849943ff7fea0b5f66aa537b5e8430a8ef5eebd342a8852a89b7418fc7e",
+      "bytes": 18358264,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/gallinazos/variantes/var-b-gpt-image-2-6.png": {
+      "sha256": "09367a639877a6aac99ca9c2d86cff680ea5d2d966223b023f3093c6e074d0ca",
+      "bytes": 17644832,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/gallinazos/variantes/var-c-seedream-5-5.png": {
+      "sha256": "b94a7c2bc885804cb1a1f6a0408c165c4e7eb86a362d7974e6bebd922e4024a8",
+      "bytes": 12495649,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/gallinazos/variantes/var-d-gpt-image-2-6-elegida.png": {
+      "sha256": "f29b1da166a9188d6cd67603129c51f786c1308f7fea9087e111501029580038",
+      "bytes": 16086360,
+      "subido": "2026-12-04"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/grabado-1855-gratitud-de-los-gallinazos.png": {
       "sha256": "7abcb98929814df928571fff3ef09fba8ed0007f0cb707f78c205cb74057f79d",
       "bytes": 127724,
@@ -8480,6 +9185,216 @@
       "sha256": "c41623d1edf67883e7677c13fb97f357dba1e346cb6c2d7429ebb0de3bbdaf8c",
       "bytes": 3885108,
       "subido": "2026-12-03"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-archivo.jpg": {
+      "sha256": "8d2287bd8a131b683a6154d309aa5f185b800ab8ef85cdfa1fdce55e40c53fa5",
+      "bytes": 3677979,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-callao-noche.jpg": {
+      "sha256": "1d9e37f18901df79b6be3880aff347631b7daf6a331efabff0e913c3b19bf1c2",
+      "bytes": 3331761,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-chincha-limpio.jpg": {
+      "sha256": "e01ef94a9ede943aadf4fe9093d31f48c4e553d8e81c566af651468ceed0d94a",
+      "bytes": 3193087,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-chincha-plano.jpg": {
+      "sha256": "373cf6e6250e5fc6e542360fbf934ab61b425df497158efcabd736598e7203ec",
+      "bytes": 3576463,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mapa-ruta-1825.jpg": {
+      "sha256": "2fcf11c9ef96700dd06534b61abe581b22484f652b498a2607186e111d30a35e",
+      "bytes": 3142458,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mar.jpg": {
+      "sha256": "65f845b2c5dd14aa5ce3ec973bb5cefab6bf271edf9b7efea8f9c075386ebe3d",
+      "bytes": 2787936,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-expediente.jpg": {
+      "sha256": "5e2473d8ad0e7134d7c546547a57cb3afedf022d4a20ca7c66ec430487d15135",
+      "bytes": 2911151,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/fondos/fondo-mesa-historiador.jpg": {
+      "sha256": "74119d6dc44f6ce18fa0664c8f8a9bfc32ce2d421b38c64ceca56f07927f1e70",
+      "bytes": 3525440,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-albertini-guarda.png": {
+      "sha256": "40ecd2bd0aec1172652aad08447061ff6508469cbd4c6bad503747efc4215837",
+      "bytes": 1164386,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-albertini-recibe.png": {
+      "sha256": "fd508bb63e3f94b7b206848d7c339aaf43fed2f826164e7c5cd14aff3bbcf30e",
+      "bytes": 1154848,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-carrion-entrega.png": {
+      "sha256": "9f8feb579bd3d8c35947c5c6e7f19ffd0e98d969e9c1e863d152cc2fd4d72a5e",
+      "bytes": 1174536,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-carrion-firma.png": {
+      "sha256": "b8dd5e3786acad324bc73aa870c616645909006baf3d90f0bf96ab3e8b5d43f2",
+      "bytes": 1178583,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-coz-abraza-vales.png": {
+      "sha256": "f9e5e5d29f67147787daa14eb50dbcc954568f85094838dd521504756ed5ed46",
+      "bytes": 1016151,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-coz-erguido.png": {
+      "sha256": "da0c82b211cafdbb32121f27ee38000a6bff2ac30b2b0ebc3640ea7a2a494ed8",
+      "bytes": 947552,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-coz-satisfecho.png": {
+      "sha256": "c5ebc63dff35ff1ead99b277c7e25f2da6a1bcadc2f02048c0eae65e25d9ace4",
+      "bytes": 976358,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-novoa-espera.png": {
+      "sha256": "abb7529f965fb985298cf220581bc719ee8127d2dfd5e00b27b3c0e701c596f7",
+      "bytes": 1146202,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-novoa-mira-papel.png": {
+      "sha256": "bf7477514566abf29aaad491a5abea8fda0a73404aff1a37cca073837823222d",
+      "bytes": 1144711,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-novoa-presenta.png": {
+      "sha256": "f189c139f9f3e303208951f6259b4f2353f271deb15d7d1df57566c7b5c0eaa8",
+      "bytes": 1192111,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-novoa-recibe-poco.png": {
+      "sha256": "3af1fbf0d07f74e3c4fdbd6ee0fb57ce1b01c481cbe6f8550ee0e7eb13fb7691",
+      "bytes": 1139946,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-rivas-erguido.png": {
+      "sha256": "3fb89f572b2384b197851cc190bfdc38255fa6fa14fd8f4dcb79b761e0eb32d3",
+      "bytes": 979440,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-rivas-recibe-vales.png": {
+      "sha256": "381da9c2a245b23ac1fba83e0b380b7f4c8edfccddc10aae7821558dd6751975",
+      "bytes": 1030628,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-rivas-saluda.png": {
+      "sha256": "b6bcf802997406808d9cf931cdbead3b70f9896171897538e6d6a4042cab4e5a",
+      "bytes": 994309,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-saco-entrega.png": {
+      "sha256": "46d339756b85da6ad1d767e37b090b20c3e1cd746cdff39b354ccc906a847acd",
+      "bytes": 982549,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/siluetas/medallon-silueta-saco-escribe.png": {
+      "sha256": "4a80bfdfaf8842eaee3cc3875bb73d669aab0b05330f6e643b25fe320d0be54a",
+      "bytes": 982203,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-abierta.png": {
+      "sha256": "d5caa283566b659e904ed99656f3ca245d926be765ba4d3c2b20e26163293cad",
+      "bytes": 3038244,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carpeta-cerrada.png": {
+      "sha256": "6e732f369a098768d28f739d42010ce8abc73a82b31a16617da1dee565739a9b",
+      "bytes": 2338781,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/carta-elias.png": {
+      "sha256": "e551abc53071302a4a523a33c7c362e21eb1a42f50f6c2312577a78e4d6cf615",
+      "bytes": 1977271,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/cofre-caudales.png": {
+      "sha256": "3e881ec93f2dfcfcc94e91e70b7cbe3157bba139b83f38c4386fc2de4ea08a62",
+      "bytes": 2812401,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/contrato-emprestito.png": {
+      "sha256": "ba69f296ac2504ad4ebd41205390b96abdc66d2b623156c3d6c6a35db7208ac7",
+      "bytes": 2647794,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/estado-edificio.png": {
+      "sha256": "e765d58df5fde3c5b2a8e1acd73dc9bc6b93781abc89fe95a302dc2ef0487a65",
+      "bytes": 3441387,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/folio-reclamo.png": {
+      "sha256": "61df335f2622434ca315da2cbc49c8fa83221ab99e1fb37e0262c68e2d7d5c72",
+      "bytes": 2405852,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/hoja-ley.png": {
+      "sha256": "37057593051d8d164f737944061d7e85b57d52c466a54cb08670bf06882d769d",
+      "bytes": 2370354,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/isla-guano.png": {
+      "sha256": "a8a23bb9d5da46e73752066072d210c82f7dae0ed5eedec3bf807bf3f9cecafc",
+      "bytes": 2899839,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/oficio-echenique.png": {
+      "sha256": "eff29df51629b7ce2d3240284fe463c158f65407b52502302fe9544d293814b4",
+      "bytes": 2619128,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/papel-sellado.png": {
+      "sha256": "ece977e40d49eb74e2fbccb18f3b96e3f2af9c9f0c58a804af0ebb51768f89de",
+      "bytes": 2757436,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/periodico.png": {
+      "sha256": "5c1ee6ec65f3076504e92015c214f6d4b4186574425c7cf152e7036dbd4c0528",
+      "bytes": 2809099,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png": {
+      "sha256": "368d6bbea1457a6c5b4f114b0f9ca10ca1e617ae114b54858980941601889a16",
+      "bytes": 3041231,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/recibo-novoa.png": {
+      "sha256": "8f168a7fa8b60eba70f009a40fdf53ce6d644d85e443a6d42d4a054afabc7052",
+      "bytes": 2571702,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/saco-guano-abierto.png": {
+      "sha256": "573cacaf568ce8421f2b3a8e64fd65ef3c13dd77ee7388d4921e9e1f599e3b2c",
+      "bytes": 2314422,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/sobre-pago.png": {
+      "sha256": "d3707e4802c62c931b14047403216fda921fbb704e6e56d48df472d129ee63be",
+      "bytes": 2764333,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale-reverso.png": {
+      "sha256": "3a162efc80dbffb98e8273cbc3fe3dad8c8c5ae3bbe988d421f5560b7a94d347",
+      "bytes": 2605689,
+      "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/v5/utileria/vale.png": {
+      "sha256": "91a34a963b02f559aed4144087be9b861c0a7714c2bd208b0bcfd23f3a722005",
+      "bytes": 2777033,
+      "subido": "2026-12-04"
     },
     "public/videos/005-la-plata-y-el-mercurio/bocetos/0-1.png": {
       "sha256": "99adbaf7ecf5e96f2a28562362676025fbc78aa4ade89fcb4080c29661bb4912",
