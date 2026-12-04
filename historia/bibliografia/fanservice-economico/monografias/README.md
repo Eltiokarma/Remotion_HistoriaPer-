@@ -4,6 +4,20 @@ Los textos de esta carpeta son monografías, no las [fichas de selección de tem
 
 **Total verificado: 65 de 100 monografías.**
 
+## Punto de pausa · 4 de diciembre de 2026
+
+La etapa queda cerrada con 65 monografías y 35 temas pendientes. No hay nuevas tandas en curso. El índice distingue los escritos completos de las fichas que sirven para iniciar la investigación. Cuando se solicite retomar, los primeros temas pendientes son:
+
+| Región | Primer ID pendiente | Temas pendientes en el bloque |
+| --- | --- | ---: |
+| Andes | FEH015 | 6 |
+| Brasil y Amazonía | FEH033 | 8 |
+| México y Centroamérica | FEH053 | 8 |
+| Caribe | FEH074 | 6 |
+| Cono Sur | FEH093 | 7 |
+
+Al retomar se mantiene el mismo criterio: contexto previo para leer cada caso de forma autónoma, 8–10 páginas de cuerpo, fuentes localizables y segunda lectura independiente.
+
 ## Primera tanda
 
 La prueba de extensión usa papel A4, márgenes de 2,5 cm, Times de 12 puntos, interlínea de 17,5 puntos y 8 puntos después de cada párrafo. Se maquetó solo el cuerpo, sin la bibliografía. Los PDF de control sirven para contar, no son entregables: aquí se publica el Markdown versionado.
@@ -95,7 +109,7 @@ Antes de la primera sección del caso, incluye **«Antes de entrar al caso»**. 
 
 ## Cómo continuar
 
-1. En el [índice de fichas](../estado.md), escoger el primer ID sin monografía, salvo que otra ficha inminente tenga documentación lista y aporte una pregunta igual de sólida. El trabajo se reparte en cinco rangos: Andes, FEH001–020; Brasil y Amazonía, FEH021–040; México y Centroamérica, FEH041–060; Caribe, FEH061–080; Cono Sur, FEH081–100. El primer lote nuevo es FEH003, 004, 021, 022, 042, 043, 061, 062, 081 y 082. Preservar las fichas existentes; poner los desarrollos en esta carpeta en la rama `investigacion/fanservice-100`.
+1. En el [índice de fichas](../estado.md), escoger el primer ID sin monografía, salvo que otra ficha inminente tenga documentación lista y aporte una pregunta igual de sólida. El trabajo se reparte en cinco rangos: Andes, FEH001–020; Brasil y Amazonía, FEH021–040; México y Centroamérica, FEH041–060; Caribe, FEH061–080; Cono Sur, FEH081–100. El primer lote regional abarcó FEH003, 004, 021, 022, 042, 043, 061, 062, 081 y 082. Preservar las fichas existentes; poner los desarrollos en esta carpeta en la rama `investigacion/fanservice-100`.
 2. Para cada ID, formular una pregunta que pueda contestarse con documentos. Consultar y contrastar documentos de época, estudios o series con localizadores precisos; buscar también en la lengua pertinente. La prosa debe darle al lector contexto, cronología, explicación económica, resultados que sí se pueden verificar, límites e hipótesis que se puedan poner a prueba.
 3. Leer y aplicar `.claude/skills/escribidor-escribano/SKILL.md`: un Escribidor redacta y un Escribano distinto revisa hechos, composición, párrafos, oraciones y términos. Corregir primero los errores que cambian el sentido. Hacer acta de correcciones, alcance de la verificación y dudas restantes. Una cifra derivada debe poder recalcularse con las unidades de la fuente.
 4. Comprobar que el cuerpo, no el aparato de notas, ocupe entre ocho y diez páginas en la maqueta fijada. No completar una extensión con opinión repetida, referencias, pies ni bloque de producción; si falta evidencia, seguir investigando. Una cita accesible no equivale a permiso de reproducción.
