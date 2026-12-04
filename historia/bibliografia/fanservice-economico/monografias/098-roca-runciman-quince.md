@@ -2,6 +2,12 @@
 
 **Argentina y Reino Unido, 1932–1936**, con antecedentes de 1927 y un epílogo sobre las reglas de 1937–1939. Monografía de investigación, no guion.
 
+## Antes de entrar al caso
+
+La carne de un novillo argentino no llegaba por sí sola al mercado británico. Un frigorífico debía comprarlo, faenarlo y preparar la carne para una travesía con refrigeración; alguien debía contratar espacio en el buque, y un importador debía recibir y colocar el producto. La carne **enfriada**, conservada a baja temperatura sin congelarse, se cotizaba por separado de la congelada. Una planta podía dominar un tramo de esa cadena sin controlar el resto, y la nacionalidad del capital del frigorífico no cambiaba el origen argentino de la carne [2, cols. 1547–1549; 4, cuadros 5–6; 5, cuadro XVIII].
+
+A comienzos de los años treinta, las preferencias británicas acordadas en Ottawa pusieron en primer plano quién conservaría el acceso a ese mercado [2; 6; 12]. Londres debía decidir qué importaciones restringía o autorizaba; Buenos Aires quería preservar la salida para sus exportadores y abrir un canal a ciertas entidades de productores. Un **cupo de importación** fija cuánto puede entrar bajo una regla: no reserva espacio en el barco, no obliga a un mayorista a comprar y no dice cuánto recibirá el ganadero. La investigación empieza donde esas decisiones dejan de coincidir [1, art. I y protocolo, §§ 3–4; 6; 7, pp. 155–156].
+
 ## 1. Lo que quedaba entre el papel y el barco
 
 En junio de 1935, dos años después de la firma del pacto Roca–Runciman, el Senado argentino discutía un problema que no se resolvía con presentar el tratado en una aduana. El despacho de la minoría sostuvo que la Corporación Argentina de Productores de Carnes aún no tenía contratado el flete y que las bodegas frigoríficas estaban repartidas por la conferencia naviera hasta el 17 de julio. A la vez, registró ofertas de mayoristas londinenses dispuestos a distribuir su carne. Si ambas cosas eran ciertas, ya había quien pudiera venderla al llegar, pero aún faltaba quién la llevara. [7, sesión del 11 de junio de 1935, p. 155, conclusiones 30 y 31].
