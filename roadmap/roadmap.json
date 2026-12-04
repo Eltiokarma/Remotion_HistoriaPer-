@@ -50,6 +50,10 @@
     {
       "id": "e2",
       "titulo": "Episodio 0·3 · La deuda defraudada"
+    },
+    {
+      "id": "feh",
+      "titulo": "Fanservice de historia económica de América Latina"
     }
   ],
   "tareas": [
@@ -3394,6 +3398,54 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "fase": "feh",
+      "prevista": null,
+      "bloqueo": null,
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "id": "feh-metodo",
+      "titulo": "Recuperar el temario y documentar el método de investigación",
+      "entregable": "historia/bibliografia/fanservice-economico/README.md",
+      "estado": "hecho",
+      "depende_de": [],
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "evidencia": [
+        "historia/bibliografia/fanservice-economico/README.md"
+      ]
+    },
+    {
+      "fase": "feh",
+      "prevista": null,
+      "bloqueo": null,
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "id": "feh-100",
+      "titulo": "Documentar y cotejar 100 temas de historia económica latinoamericana",
+      "entregable": "historia/bibliografia/fanservice-economico/estado.md",
+      "estado": "en_curso",
+      "depende_de": [
+        "feh-metodo"
+      ],
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": null
+      },
+      "evidencia": [
+        "historia/bibliografia/fanservice-economico/estado.md"
+      ]
     }
   ]
 }
