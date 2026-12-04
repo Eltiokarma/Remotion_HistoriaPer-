@@ -2,6 +2,12 @@
 
 **Venezuela, 1942–1948.** Investigación sobre el derecho a extraer petróleo, la medición en el campo y el reparto fiscal al cierre del año. El caso saudí de 1950 sirve de comparación, no de explicación de lo ocurrido en Venezuela.
 
+## Antes de entrar al caso
+
+A principios de los años cuarenta, Venezuela podía decidir en qué condiciones se extraía el petróleo, mientras empresas concesionarias operaban campos y participaban en su transporte y refinación. Una **concesión** autorizaba ciertas operaciones sin transferir la propiedad del yacimiento. Como los títulos se habían otorgado bajo disposiciones diferentes, cambiar la regla hacia adelante y adaptar los títulos vigentes eran dos decisiones distintas. También era posible extraer crudo en Venezuela y refinarlo fuera; la discusión sobre Aruba y Curazao muestra que aumentar la participación fiscal y atraer trabajo industrial al país no eran el mismo objetivo [2; 3; 4, arts. 3 y 99–105].
+
+Para seguir la historia, imagina dos cuentas. En la primera se mide lo que sale del pozo: la **regalía** se calcula sobre el crudo medido y puede pagarse en crudo o en moneda. En la segunda se mira cuánto queda a la compañía al cierre, después de ingresos, costos y gravámenes. Quien lea «un sexto» y «mitad» como dos porcentajes del mismo monto perderá el centro del caso. La ley petrolera de 1943 y el impuesto adicional de 1948 actuaron sobre cuentas diferentes [4, arts. 41 y 50; 6; 10].
+
 ## 1. Dos papeles sobre la mesa de Miraflores
 
 El 5 de febrero de 1943, Isaías Medina Angarita recibió por separado a representantes de las petroleras en Miraflores. Según el telegrama que el embajador Frank P. Corrigan envió a Washington esa tarde, cada representante recibió el borrador de una ley; los de Royal Dutch y Standard Oil de Nueva Jersey recibieron, además, un borrador de convenio para construir refinerías. El despacho consignó una capacidad de 8.000 toneladas métricas diarias y un plazo de cinco años contados desde el final de la guerra. Esas cifras pertenecen al proyecto descrito por Corrigan: no son la capacidad instalada en Venezuela ni una fecha de puesta en marcha [1].
