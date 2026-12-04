@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **90** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **94** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -146,6 +146,10 @@ gantt
   Ep. 3 · Inventario de recursos y propuestas de título, gancho y miniatura :done, ep3inventariorecursosauditado, 2026-12-04, 1d
   Ep. 2 recursos v9 del cierre (ley de 1850 impresa sin texto legible y cuatro ciclos nuevos de mascotas gato en cuatro patas, gato ratero sigiloso, gato y cuervo arrastrando bolsas de dinero) :done, e2recursosv9cierre, 2026-12-04, 1d
   Ep. 2 gancho C «Las dos orillas» con la pregunta «¿Cuán endeudado…?», voz v7 (s00 y s04 regrabadas, s02 recortada), menos rótulos con los datos verificados, y cierre con la ley de 1850 y las mascotas arrastrando el dinero :done, e2ganchov7cierre, 2026-12-04, 1d
+  Ep. 4 · Recursos de El lavado por escena :done, ep4listarecursoslavado, 2026-12-04, 1d
+  Ep. 5 · Recursos de El contrato Dreyfus por escena :done, ep5listarecursosdreyfus, 2026-12-04, 1d
+  Inventarios de los tramos V a X y del epílogo :done, serieinventariostramosvepilogo, 2026-12-04, 1d
+  Eps. 4 y 5 · Primer lote de ambientes y efecto ferroviario :done, serieep45sonidoshiggsfield, 2026-12-04, 1d
 ```
 
 Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado).
@@ -935,11 +939,11 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Nota: El reparto hasta el Ep. 5 viene del plan del canal. Los Eps. 6 a 12 son una propuesta de numeración de trabajo.
   - Evidencia: [recursos_serie/README.md](docs/recursos_serie/README.md) · [videos/mapa-serie.md](historia/videos/mapa-serie.md)
 - [x] **Ep. 3 · Inventario de recursos y propuestas de título, gancho y miniatura** `ep3-inventario-recursos-auditado` — ✅ hecho
-  - Entregable: Lista para elección de Gerson. Incluye 73 recursos visuales y documentales, 20 archivos de sonido, ocho tomas de voz, cinco títulos, tres ganchos y dos miniaturas propuestas.
+  - Entregable: Lista para revisión de ChatGPT por indicación de Gerson. Incluye 73 recursos visuales y documentales, 20 archivos de sonido, ocho tomas de voz, cinco títulos, tres ganchos y dos miniaturas propuestas.
   - Depende de: `serie-mapa-recursos-por-tramo`, `e3-auditoria-chatgpt`
   - Prevista: — · Real: 2026-12-04
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Se aplicaron los veredictos y los controles de la auditoría del 4 de diciembre. La producción de imágenes espera el visto bueno de Gerson.
+  - Nota: Se aplicaron los veredictos y los controles de la auditoría del 4 de diciembre. Por indicación de Gerson, ChatGPT comunicará la aprobación editorial del Ep. 3.
   - Evidencia: [recursos_serie/ep03_la-deuda-defraudada.md](docs/recursos_serie/ep03_la-deuda-defraudada.md) · [003-la-deuda-defraudada/auditoria_chatgpt_2026-12-04.md](historia/videos/003-la-deuda-defraudada/auditoria_chatgpt_2026-12-04.md)
 - [ ] **Biblioteca R2 completa para la nueva tanda de recursos** `serie-biblioteca-referencias-r2-20261204` — ⛔ bloqueado
   - Entregable: Descarga y verificación de la biblioteca de historia-recursos en el entorno de producción de recursos.
@@ -959,6 +963,34 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-04
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [002-saqueo-patriota/guion-v7.md](historia/videos/002-saqueo-patriota/guion-v7.md) · [002-saqueo-patriota/gancho_v7_redaccion_2026-12-04.md](historia/videos/002-saqueo-patriota/gancho_v7_redaccion_2026-12-04.md) · [002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md](historia/videos/002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md) · [002-saqueo-patriota/auditoria_carteles_2026-12-04.md](historia/videos/002-saqueo-patriota/auditoria_carteles_2026-12-04.md) · [002-saqueo-patriota/animatic_escenas.py](historia/videos/002-saqueo-patriota/animatic_escenas.py)
+- [x] **Ep. 4 · Recursos de El lavado por escena** `ep4-lista-recursos-lavado` — ✅ hecho
+  - Entregable: Cinco títulos, tres ganchos, dos miniaturas y fichas de imagen, documentos, sonidos y voz para las nueve escenas.
+  - Depende de: `serie-mapa-recursos-por-tramo`
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: La distinción entre rehabilitar vales y mantener la responsabilidad penal tiene página impresa en Ugarte.
+  - Evidencia: [recursos_serie/ep04_el-lavado.md](docs/recursos_serie/ep04_el-lavado.md) · [004-el-lavado/fuentes.md](historia/videos/004-el-lavado/fuentes.md)
+- [x] **Ep. 5 · Recursos de El contrato Dreyfus por escena** `ep5-lista-recursos-dreyfus` — ✅ hecho
+  - Entregable: Inventario para el manuscrito v1.1 y los identificadores de sus nueve escenas, con cinco títulos, tres ganchos y dos miniaturas.
+  - Depende de: `serie-mapa-recursos-por-tramo`
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: La crónica contemporánea sitúa la inauguración en Lima y diferencia los cubiertos preparados de los invitados contados por Quiroz.
+  - Evidencia: [recursos_serie/ep05_el-contrato-dreyfus.md](docs/recursos_serie/ep05_el-contrato-dreyfus.md) · [006-el-contrato-dreyfus/fuentes.md](historia/videos/006-el-contrato-dreyfus/fuentes.md)
+- [x] **Inventarios de los tramos V a X y del epílogo** `serie-inventarios-tramos-v-epilogo` — ✅ hecho
+  - Entregable: Siete listas con fuentes por pieza, referencias exactas, bloques provisionales y opciones de publicación.
+  - Depende de: `serie-mapa-recursos-por-tramo`
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Los números 6–12 son provisionales y las letras de cada lista son bloques de contenido. Falta el guion para hacer producción por escena.
+  - Evidencia: [recursos_serie/ep06_la-guerra-perdida.md](docs/recursos_serie/ep06_la-guerra-perdida.md) · [recursos_serie/ep07_los-ferrocarriles-por-la-deuda.md](docs/recursos_serie/ep07_los-ferrocarriles-por-la-deuda.md) · [recursos_serie/ep08_los-emprestitos-de-la-modernizacion.md](docs/recursos_serie/ep08_los-emprestitos-de-la-modernizacion.md) · [recursos_serie/ep09_los-pactos-secretos.md](docs/recursos_serie/ep09_los-pactos-secretos.md) · [recursos_serie/ep10_el-contrabando-y-las-empresas-del-estado.md](docs/recursos_serie/ep10_el-contrabando-y-las-empresas-del-estado.md) · [recursos_serie/ep11_el-estado-capturado.md](docs/recursos_serie/ep11_el-estado-capturado.md) · [recursos_serie/ep12_la-reforma-y-su-desgaste.md](docs/recursos_serie/ep12_la-reforma-y-su-desgaste.md)
+- [x] **Eps. 4 y 5 · Primer lote de ambientes y efecto ferroviario** `serie-ep45-sonidos-higgsfield` — ✅ hecho
+  - Entregable: Tres ambientes de 62,5 s cerca de −30 LUFS y un golpe aislado de riel, con controles de nivel y procedencia.
+  - Depende de: `ep4-lista-recursos-lavado`, `ep5-lista-recursos-dreyfus`
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Siete tomas de Mirelo en Higgsfield. Los cuatro MP3 de producción quedan por debajo del límite de 2 MB por archivo. Licencia comercial pendiente de verificar.
+  - Evidencia: [higgsfield/amb-rada.mp3](historia/public/videos/004-el-lavado/sonido/higgsfield/amb-rada.mp3) · [higgsfield/amb-banquete.mp3](historia/public/videos/006-el-contrato-dreyfus/sonido/higgsfield/amb-banquete.mp3) · [higgsfield/amb-muelle.mp3](historia/public/videos/006-el-contrato-dreyfus/sonido/higgsfield/amb-muelle.mp3) · [higgsfield/golpe-riel.mp3](historia/public/videos/006-el-contrato-dreyfus/sonido/higgsfield/golpe-riel.mp3) · [004-el-lavado/fuentes.md](historia/videos/004-el-lavado/fuentes.md) · [006-el-contrato-dreyfus/fuentes.md](historia/videos/006-el-contrato-dreyfus/fuentes.md)
 
 ## Máquinas
 

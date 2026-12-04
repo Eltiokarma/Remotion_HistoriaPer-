@@ -1,5 +1,7 @@
 # Fuentes del episodio 5 · El contrato Dreyfus (1860–1879)
 
+La [actualización de recursos y fuentes del 4 de diciembre](#recursos-y-sonido-del-4-de-diciembre-de-2026) añade los cotejos históricos y los sonidos de producción.
+
 Acompaña a [guion-v1.md](guion-v1.md) (v1.1). 3 de diciembre de 2026. Puesto al día con el cotejo independiente (`revision_cotejo_v1_2026-12-03.md`). Manuscrito: todavía no hay voz, imágenes ni animatic, así que este archivo solo registra **datos**; la tabla de recursos con su licencia se abre cuando haya imágenes (`historia/CLAUDE.md` §1.1·3).
 
 **Cómo se trabajó.** Los datos salen de la lectura completa de Q, pp. 191–226 (cap. 3 hasta «Hacia la bancarrota»), pp. 238–239 (balance del capítulo) y pp. 543–551 (apéndice), sobre el texto extraído de `historia/bibliografia/quiroz-2013-texto/`. El detalle, con citas, está en [diseno/expediente.md](diseno/expediente.md). No se abrió ninguna fuente primaria de las que Quiroz cita en sus notas: lo que dicen Witt, Hovey, Argumaniz, Aramburú, Quimper o Basadre llega a través de Q y se atribuye así en la voz.
@@ -146,3 +148,45 @@ Convenciones: «…» es cita textual de Q; **Q→X** es lo que Q cuenta de X; *
 1. **[VERIFICAR]** el adelanto mensual de Dreyfus (Q, p. 208): no va a la voz mientras no se resuelva.
 2. **[VERIFICAR]** fuera de Q, si se quieren decir: el lugar del banquete de 1870, el día del golpe de 1872, la fecha del asesinato de Pardo, los años de Pardo en Hacienda, el año de la licitación del Lima–Jauja, la llegada del tren a Puno y su paso por Juliaca. Cada uno va con su fuente declarada en pantalla, como en el Ep. 1.
 3. Recursos: ninguno todavía. Cuando haya imágenes, cada una con origen y licencia en una tabla nueva de este archivo.
+
+## Recursos y sonido del 4 de diciembre de 2026
+
+Esta tanda acompaña la [lista de recursos](../../../docs/recursos_serie/ep05_el-contrato-dreyfus.md). Las cuatro entregas de los Eps. 4 y 5 son recreaciones sonoras originales. Las tomas se generaron en Higgsfield con Mirelo Text to Audio (FAL). Se conservan los identificadores y el texto íntegro de cada pedido. Licencia comercial de Higgsfield y del proveedor **[VERIFICAR]** antes de publicar.
+
+**Crónica de la inauguración.** *El Peruano*, 3 de enero de 1870, p. 2, sitúa la primera piedra del 1 de enero junto a la portada de Monserrate, en Lima. La comitiva fue luego al antiguo colegio militar, donde el diario registra 600 cubiertos preparados. Quiroz, p. 217, cuenta 800 invitados. Queda acreditada Lima como ciudad. Conservar los sustantivos y las atribuciones junto a ambas cifras. [Facsímil de El Peruano en la Casa de la Literatura](https://repocaslit.minedu.gob.pe/handle/123456789/2597)
+
+**Referencia del altiplano.** La Municipalidad de San Román recoge la fecha del 14 de septiembre de 1873 para la primera locomotora en Juliaca. Los *Apuntes históricos* de la Municipalidad de Puno datan la inauguración de la línea Arequipa–Puno el 1 de enero de 1874. La filmación contemporánea opcional del manuscrito sigue pendiente de decisión. [San Román](https://www.gob.pe/institucion/munisanroman/noticias/834498-autoridades-de-la-provincia-de-san-roman-conmemoran-los-150-anos-de-la-llegada-del-primer-tren-a-juliaca) · [Municipalidad de Puno](https://portal.munipuno.gob.pe/sites/default/files/archivos-mpp-2022/APUNTES-HistoricosPuno-c.pdf#page=34)
+
+**Manuel Pardo.** La ficha biográfica del Museo del Congreso permite fechar su muerte en el Senado el 16 de noviembre de 1878. El retrato que identifica el museo necesita crédito y permiso de reproducción. [Biografía del Congreso, hoja 20 del PDF](https://www3.congreso.gob.pe/Docs/participacion/museo/congreso/files/files/manuel_pardo.pdf#page=20) · [Retrato en la publicación del museo](https://www.congreso.gob.pe/Docs/participacion/museo/files/web-las-casas_inquisicion.pdf#page=26)
+
+### Archivos de producción
+
+MP3 mono a 44,1 kHz y 128 kb/s. Para cada ambiente se unieron dos originales de 30 s con fundidos cruzados de 1,5 s y se usó un tramo interior para completar una vuelta de 62,5 s. Se midieron el archivo codificado y la unión entre su comienzo y su final. El golpe ferroviario se recortó alrededor del ataque y conserva su caída natural.
+
+| Archivo | Duración | LUFS integrados | Pico real (dBTP) | Diferencia de nivel en la unión | Bytes | SHA-256 |
+|---|---:|---:|---:|---:|---:|---|
+| [amb-banquete.mp3](../../public/videos/006-el-contrato-dreyfus/sonido/higgsfield/amb-banquete.mp3) | 62,50 s | −29,99 | −10,41 | 0,02 dB | 1001055 | `5c68456b3bbc5a09e441657293a190225f6b4f0df30787f3411131ac1dc6a56d` |
+| [amb-muelle.mp3](../../public/videos/006-el-contrato-dreyfus/sonido/higgsfield/amb-muelle.mp3) | 62,50 s | −30,00 | −10,82 | 0,04 dB | 1001055 | `6ff2f19401884bad646664330e568a730343a34f8f05859ba6c08bc9fc4e8681` |
+| [golpe-riel.mp3](../../public/videos/006-el-contrato-dreyfus/sonido/higgsfield/golpe-riel.mp3) | 1,64 s | −27,58 | −6,13 | Una sola acción | 27210 | `7d0eca9e973d4206b0dcf04db963c08b2e081998112ac1f0039bd4a03918e08f` |
+
+### Pedidos a Higgsfield
+
+**amb-banquete · toma A · 30 s.** Trabajo `8f680b5a-e363-4bbf-8b9f-a43cf1396bfc`.
+
+Inside an old plaster hall in Lima in January 1870, during a formal banquet. Far-off layered indistinct room murmur like soft air, scattered small china and cutlery contacts, cloth and chairs settling at a distance. The listener is on the edge of the hall. Calm continuous background, no foreground voices, no intelligible words, no laughs, speeches or music.
+
+**amb-banquete · toma B · 30 s.** Trabajo `984fd4a8-1d0f-451d-ae0b-286a77209520`.
+
+Another continuous take from the back of a large nineteenth-century Lima dining hall, with dispersed quiet conversation too distant for any syllable to stand out, occasional soft earthenware and cutlery sounds, dry linen, broad masonry reflections. Steady level, no clapping or music, no foreground events or modern appliances.
+
+**amb-muelle · toma A · 30 s.** Trabajo `472aa2f2-2a56-48a6-87ab-d2d511c3b70c`.
+
+Under the edge of a timber cargo wharf at Callao in the 1870s. Slow soft water slap against pilings and low wooden resonance, an occasional subtle rope strain close to the listener, small coastal breeze behind. Quiet, even working harbour bed, no surf breakers, crowd, horns, engines, conversation or music.
+
+**amb-muelle · toma B · 30 s.** Trabajo `ef72a705-1853-418d-84d6-3edf04495d27`.
+
+Quiet 1870s Peruvian timber wharf, a second take beside the pilings. Soft irregular hollow water sounds below the boards, faint rope creak and sheltered air, a darker and more enclosed acoustic than the open sea. Stable background for narration, no motors, metal machinery, whistle, music or voices.
+
+**golpe-riel · toma A · 3 s.** Trabajo `1253b0da-df22-456d-bf69-814f460756dc`.
+
+One deliberate close hammer strike on an iron railway rail resting on a timber sleeper outdoors in the Andes in the 1870s. One clear attack, a short dark iron ring and dry natural decay into quiet air. Isolated documentary foley. Only a single impact. No rhythm, repeated hammering, train, voices or music.

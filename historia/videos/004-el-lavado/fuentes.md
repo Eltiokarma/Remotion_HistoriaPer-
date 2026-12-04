@@ -1,5 +1,7 @@
 # Fuentes del episodio 4 · El lavado (1852–1871)
 
+La [actualización de recursos y fuentes del 4 de diciembre](#recursos-y-sonido-del-4-de-diciembre-de-2026) añade los cotejos históricos y los sonidos de producción.
+
 Borrador del Escribidor, 21 de noviembre de 2026, revisado por el Escribano el mismo día (ver el acta al final de `guion.md`). Acompaña a [guion.md](guion.md).
 
 **Cómo se trabajó.** Los datos salen del expediente del 0·3 (`../003-la-deuda-defraudada/diseno/expediente.md`), de la estructura aprobada (`../arco-estructura.md`, «Ep. 4 · El lavado») y de la versión corregida por el Escribano de `../003-la-deuda-defraudada/diseno/propuesta-s04-conversion.md`. Las citas textuales y las páginas que no estaban en el expediente se cotejaron el 21 de noviembre de 2026 contra el texto extraído de Q (la página impresa aparece en el texto como una línea sola) y de V. No se consultaron por separado las fuentes primarias que Quiroz cita en sus notas (cartas, despachos, *El Peruano*, informes de la junta).
@@ -286,3 +288,26 @@ Siluetas propias (Higgsfield, hojas de cuatro cortadas por programación): Hegan
 González (calvo, mayor) y Casós (joven, corbatín), hoja `f4f570b0-af37-40da-a0a5-dfb7b97f2c11`; Juan Martín Echenique (joven de
 1869) y Joaquín Torrico (coronel con capa corta), hoja `b72c51ae-6cfb-4a13-a217-4c9e5849f296`. Ninguna es retrato.
 
+## Recursos y sonido del 4 de diciembre de 2026
+
+Esta tanda acompaña la [lista de recursos](../../../docs/recursos_serie/ep04_el-lavado.md). Las cuatro entregas de los Eps. 4 y 5 son recreaciones sonoras originales. Las tomas se generaron en Higgsfield con Mirelo Text to Audio (FAL). Se conservan los identificadores y el texto íntegro de cada pedido. Licencia comercial de Higgsfield y del proveedor **[VERIFICAR]** antes de publicar.
+
+**Cotejo histórico de esta tanda.** César A. Ugarte, *Bosquejo de la historia económica del Perú*, apartado «Deuda pública», p. impresa 124 (hoja 139 del PDF del BCRP). Ugarte fecha la disposición inicial el 2 de enero de 1857. Quiroz, p. 183, da el 29 de diciembre de 1856 para la suspensión. Ugarte explica que al rehabilitarse los vales el 11 de marzo subsistieron la depuración judicial y la responsabilidad penal. La página de Ugarte queda identificada. Falta establecer la relación exacta entre las dos fechas anteriores a partir del texto legal original. [Reedición del BCRP, p. 124](https://www.bcrp.gob.pe/docs/Publicaciones/libros/bosquejo-de-la-historia-economica-del-peru/bosquejo-historia.pdf#page=139) · [Decreto del 3 de diciembre de 1854 sobre manumisión](https://www.leyes.congreso.gob.pe/Documentos/LeyesXIX/1854009.pdf#page=1)
+
+### Archivos de producción
+
+MP3 mono a 44,1 kHz y 128 kb/s. Para cada ambiente se unieron dos originales de 30 s con fundidos cruzados de 1,5 s y se usó un tramo interior para completar una vuelta de 62,5 s. Se midieron el archivo codificado y la unión entre su comienzo y su final.
+
+| Archivo | Duración | LUFS integrados | Pico real (dBTP) | Diferencia de nivel en la unión | Bytes | SHA-256 |
+|---|---:|---:|---:|---:|---:|---|
+| [amb-rada.mp3](../../public/videos/004-el-lavado/sonido/higgsfield/amb-rada.mp3) | 62,50 s | −30,00 | −10,37 | 0,02 dB | 1001055 | `258811a725555a97332deec278c707674a19acc39e8beb3d14f38ab7fd151e3a` |
+
+### Pedidos a Higgsfield
+
+**amb-rada · toma A · 30 s.** Trabajo `8446bed7-9d88-4f41-8219-5ce3632baa2b`.
+
+Pacific roadstead off Callao, Peru, 1857. Distant even swell against the wooden hull of an anchored sailing vessel, broad soft wind, just audible hemp rigging. The listener is offshore, far from any wharf or crowd. Uninterrupted steady ambience for a documentary dialogue bed; natural variations without prominent events. No engine, horn, voice, music or rhythmic pulses.
+
+**amb-rada · toma B · 30 s.** Trabajo `2b373bf0-4b88-436d-b062-99cf9edb9606`.
+
+A second sustained take on a quietly anchored wooden sailing ship in the Callao roadstead in 1857. Broad wind above the deck, fine wash against floating timber, small distant creaks in slack hemp lines. Stable wide atmosphere, very few transients, no people, horns, metal impacts, instruments or modern engines.
