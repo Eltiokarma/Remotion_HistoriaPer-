@@ -1,0 +1,858 @@
+{
+ "torrico": {
+  "lote": "prueba",
+  "job": "ecec50b9-8b7e-4cb1-8d0a-432f99c3fa32",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ab00aa83-bd9e-4a0a-977e-3f7c54bb4916"
+    },
+    {
+     "role": "image_references",
+     "value": "ec95f7e1-2193-48fc-ba7a-ef3f60a524fd"
+    },
+    {
+     "role": "image_references",
+     "value": "ce29cef2-1b90-4c1e-85cb-2fc0eb3f40ca"
+    }
+   ],
+   "prompt": "Animation sheet: the SAME man as in the first reference image drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide transparent gaps between the cells, nothing touching. In every cell the same bust cut-out (head, shoulders and chest down to mid-torso), at the SAME size and SAME scale, in the SAME position in its cell, head at the same height, the same three-quarter angle as the first reference, so the cells can be alternated as animation frames. Only the face, the head tilt and the hands change, with strong, clearly readable expressions like a 19th-century press caricature, in this order (top row left to right, then bottom row left to right): 1) calm, composed, neutral, as in the reference; 2) leaning in, speaking confidentially, one hand raised beside his mouth, eyebrows up; 3) index finger raised firmly, insisting, brows down, mouth open; 4) one hand pressed flat on his own chest, self-important, chin raised, 'only through me'; 5) sly half smile, eyes narrowed, rubbing thumb against fingertips; 6) clutching a fan of folded blank papers against his chest, possessive, eyes darting sideways; 7) smug and satisfied, chin up, both hands clasped over his belly; 8) dismissive wave of the hand, eyes half shut, disdainful. The papers have only illegible scribbles, no letters. Keep him recognisable in every cell: General Juan Crisostomo Torrico, about 50, curly dark hair, thick curled moustache, small pointed goatee, heavy face, dark military tunic with high embroidered collar, epaulettes and a row of star medals as in the first reference. Hand-coloured mid-19th-century copperplate engraving exactly like the second reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. (The third reference shows the sheet layout only, not the man.) No medallion ring, no frame, no background, no ground, no shadow, no text, no letters, no numbers. Hands have five fingers."
+  }
+ },
+ "elias": {
+  "lote": "1",
+  "job": "a8e68fbd-1180-4a18-9e4d-595708548234",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: the SAME man as in the first reference image drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide transparent gaps between the cells, nothing touching. In every cell the same bust cut-out (head, shoulders and chest down to mid-torso), at the SAME size and SAME scale, in the SAME position in its cell, head at the same height, the same angle as the first reference, so the cells can be alternated as animation frames. Only the face, the head tilt and the hands change, with strong, clearly readable expressions like a 19th-century press caricature, and the hands acting, in this order (top row left to right, then bottom row left to right): 1) attentive, calm, listening; 2) presenting an open folder of papers with both hands, persuasive, eyebrows up; 3) calculating, counting on his fingers, eyes looking up; 4) surprised, eyebrows high, mouth open, one hand raised; 5) indignant, frowning hard, fist clenched in front of his chest; 6) writing a letter with a quill pen, looking down, lips pressed; 7) holding up a folded newspaper sheet, mouth open, denouncing; 8) pointing accusingly to the right with his index finger, brows down. Papers have only illegible scribbles, no letters. Keep him recognisable in every cell: Domingo Elias, about 47, high bald forehead, dark hair at the sides, horizontal moustache, white shirt and white bow tie, black frock coat, the red and white sash across the chest, exactly as in the first reference. Hand-coloured mid-19th-century copperplate engraving exactly like the style reference: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. (The third reference shows the sheet layout only, not the man.) No medallion ring, no frame, no background, no ground, no shadow, no text, no letters, no numbers. Hands have five fingers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "03cc58d5-06f6-40d6-a770-31e58b8b971d"
+    },
+    {
+     "role": "image_references",
+     "value": "ec95f7e1-2193-48fc-ba7a-ef3f60a524fd"
+    },
+    {
+     "role": "image_references",
+     "value": "ce29cef2-1b90-4c1e-85cb-2fc0eb3f40ca"
+    }
+   ]
+  }
+ },
+ "mendiburu": {
+  "lote": "1",
+  "job": "a1ec4895-2011-4958-b4f1-0c26aa2183c6",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: the SAME man as in the first reference image drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide transparent gaps between the cells, nothing touching. In every cell the same bust cut-out (head, shoulders and chest down to mid-torso), at the SAME size and SAME scale, in the SAME position in its cell, head at the same height, the same angle as the first reference, so the cells can be alternated as animation frames. Only the face, the head tilt and the hands change, with strong, clearly readable expressions like a 19th-century press caricature, and the hands acting, in this order (top row left to right, then bottom row left to right): 1) calm, neutral, as in the reference; 2) reading a letter held in both hands, eyebrows slightly raised; 3) doubtful, hand on his chin, one eyebrow up; 4) signing a paper with a quill pen, looking down, concentrated; 5) a small complicit smile and nod, a folded paper in one hand; 6) receiving a sealed letter with both hands, slight respectful bow; 7) determined, jaw set, one hand on the lapel of his tunic; 8) holding his bicorne hat against his chest, head turned toward the right, ready to leave on a journey. Papers have only illegible scribbles, no letters. Keep him recognisable in every cell: Manuel de Mendiburu, about 47, grey-white hair, clean shaven, broad face, high-collared grey-green military tunic with gilt buttons and fringed epaulettes, exactly as in the first reference. Hand-coloured mid-19th-century copperplate engraving exactly like the style reference: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. (The third reference shows the sheet layout only, not the man.) No medallion ring, no frame, no background, no ground, no shadow, no text, no letters, no numbers. Hands have five fingers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "f86286cf-8736-4ffe-89b1-198c8f9d836a"
+    },
+    {
+     "role": "image_references",
+     "value": "ec95f7e1-2193-48fc-ba7a-ef3f60a524fd"
+    },
+    {
+     "role": "image_references",
+     "value": "ce29cef2-1b90-4c1e-85cb-2fc0eb3f40ca"
+    }
+   ]
+  }
+ },
+ "tristan": {
+  "lote": "1",
+  "job": "923e88ec-1a4d-4672-ba83-01a88ee96e32",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: the SAME man as in the first reference image drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide transparent gaps between the cells, nothing touching. In every cell the same bust cut-out (head, shoulders and chest down to mid-torso), at the SAME size and SAME scale, in the SAME position in its cell, head at the same height, the same angle as the first reference, so the cells can be alternated as animation frames. Only the face, the head tilt and the hands change, with strong, clearly readable expressions like a 19th-century press caricature, and the hands acting, in this order (top row left to right, then bottom row left to right): 1) calm, neutral, as in the reference; 2) listening, head tilted, one hand cupped behind his ear; 3) receiving folded papers into his open palm, pleased eyebrows; 4) counting folded papers between his fingers, lips moving; 5) satisfied smile, both hands clasped; 6) complicit wink, one finger raised to his lips; 7) tucking the folded papers inside his coat, glancing sideways; 8) serious, upright, hands down. Papers have only illegible scribbles, no letters. Keep him recognisable in every cell: Pio Tristan, an elderly gentleman of about 78, dark hair combed forward, heavy-lidded eyes, long nose, clean shaven, high white collar, black stock, dark frock coat, exactly as in the first reference. Hand-coloured mid-19th-century copperplate engraving exactly like the style reference: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. (The third reference shows the sheet layout only, not the man.) No medallion ring, no frame, no background, no ground, no shadow, no text, no letters, no numbers. Hands have five fingers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "be94a5e7-f54a-488c-9a52-652a2d677c17"
+    },
+    {
+     "role": "image_references",
+     "value": "ec95f7e1-2193-48fc-ba7a-ef3f60a524fd"
+    },
+    {
+     "role": "image_references",
+     "value": "ce29cef2-1b90-4c1e-85cb-2fc0eb3f40ca"
+    }
+   ]
+  }
+ },
+ "quiroz": {
+  "lote": "1",
+  "job": "6cf43f8b-0d4f-4f82-a942-0ef6511bc5f9",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: the SAME man as in the first reference image drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide transparent gaps between the cells, nothing touching. In every cell the same bust cut-out (head, shoulders and chest down to mid-torso), at the SAME size and SAME scale, in the SAME position in its cell, head at the same height, the same angle as the first reference, so the cells can be alternated as animation frames. Only the face, the head tilt and the hands change, with strong, clearly readable expressions like a 19th-century press caricature, and the hands acting, in this order (top row left to right, then bottom row left to right): 1) calm, neutral, as in the reference; 2) reading an old yellowed document held in both hands, absorbed; 3) taking notes in a small notebook with a pen, looking down; 4) discovery: eyebrows raised, index finger lifted, mouth half open; 5) counting on his fingers, concentrated; 6) looking through a magnifying glass held close to one eye; 7) grave, frowning, lips pressed; 8) explaining to the viewer with one open hand, friendly and firm. Papers have only illegible scribbles, no letters. Keep him recognisable in every cell: the historian Alfonso W. Quiroz in the 1980s, about 35 to 40, short brown hair, clean shaven, dark jacket over a light blue open-collar shirt, exactly the face of the first reference (modern clothes are correct for him). Hand-coloured mid-19th-century copperplate engraving exactly like the style reference: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. (The third reference shows the sheet layout only, not the man.) No medallion ring, no frame, no background, no ground, no shadow, no text, no letters, no numbers. Hands have five fingers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "99eb6168-e140-4911-9e40-73cb7497ed56"
+    },
+    {
+     "role": "image_references",
+     "value": "ec95f7e1-2193-48fc-ba7a-ef3f60a524fd"
+    },
+    {
+     "role": "image_references",
+     "value": "ce29cef2-1b90-4c1e-85cb-2fc0eb3f40ca"
+    }
+   ]
+  }
+ },
+ "la-fuente-1852": {
+  "lote": "1",
+  "job": "df2df5d6-6270-40ff-a9ce-dad4d48b4892",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: the SAME man as in the first reference image drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide transparent gaps between the cells, nothing touching. In every cell the same bust cut-out (head, shoulders and chest down to mid-torso), at the SAME size and SAME scale, in the SAME position in its cell, head at the same height, the same angle as the first reference, so the cells can be alternated as animation frames. Only the face, the head tilt and the hands change, with strong, clearly readable expressions like a 19th-century press caricature, and the hands acting, in this order (top row left to right, then bottom row left to right): 1) calm, neutral, as in the reference; 2) writing a letter with a quill pen, looking down, sly concentration; 3) asking a favour: leaning forward, palms pressed together, ingratiating smile, eyebrows up; 4) offended, chin up, one hand on his chest, nostrils flared; 5) demanding, holding a paper out at arm's length, mouth open; 6) pulling a paper tight against his chest with both hands, possessive, 'it is mine'; 7) sly sideways look, one finger tapping the side of his nose; 8) satisfied smile, chin up, hands down. Papers have only illegible scribbles, no letters. Keep him recognisable in every cell: Marshal Antonio Gutierrez de la Fuente at about 56 years old: dark hair with a side parting falling over the ears, thick dark moustache, deep-set tired eyes, lined face, dark military tunic buttoned up with gilt buttons, embroidered collar and fringed epaulettes, exactly as in the first reference (NOT younger). Hand-coloured mid-19th-century copperplate engraving exactly like the style reference: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. (The third reference shows the sheet layout only, not the man.) No medallion ring, no frame, no background, no ground, no shadow, no text, no letters, no numbers. Hands have five fingers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "8ed64d35-fd30-4078-8099-48096dda8191"
+    },
+    {
+     "role": "image_references",
+     "value": "ec95f7e1-2193-48fc-ba7a-ef3f60a524fd"
+    },
+    {
+     "role": "image_references",
+     "value": "ce29cef2-1b90-4c1e-85cb-2fc0eb3f40ca"
+    }
+   ]
+  }
+ },
+ "echenique-defensa": {
+  "lote": "1",
+  "job": "08ce7d03-1cdf-4fe0-9846-cae2c7325b3c",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: the SAME man as in the first reference image drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide transparent gaps between the cells, nothing touching. In every cell the same bust cut-out (head, shoulders and chest down to mid-torso), at the SAME size and SAME scale, in the SAME position in its cell, head at the same height, the same angle as the first reference, so the cells can be alternated as animation frames. Only the face, the head tilt and the hands change, with strong, clearly readable expressions like a 19th-century press caricature, and the hands acting, in this order (top row left to right, then bottom row left to right): 1) firm refusal: one palm raised outward toward the left, 'too late', brows down, mouth closed; 2) signing a paper with a quill pen, looking down; 3) uneasy, tugging his collar with one finger, eyes darting sideways; 4) defensive, holding a small closed book against his chest with both hands, chin raised; 5) protesting innocence, one hand on his heart, eyebrows high, mouth open, 'never'; 6) indignant, frowning, fist clenched beside his face; 7) writing a letter with a quill, a small satisfied smile; 8) handing a sealed letter forward with an outstretched arm, commanding. Papers have only illegible scribbles, no letters. Keep him recognisable in every cell: President Jose Rufino Echenique, about 43, clean shaven, high forehead, dark wavy hair at the sides, dark military tunic with embroidered collar, white sash across the chest and epaulettes, exactly as in the first reference. Hand-coloured mid-19th-century copperplate engraving exactly like the style reference: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. (The second reference shows the sheet layout only, not the man.) No medallion ring, no frame, no background, no ground, no shadow, no text, no letters, no numbers. Hands have five fingers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "acd883a6-7a24-4f2b-87ef-3d2973c28e76"
+    },
+    {
+     "role": "image_references",
+     "value": "ce29cef2-1b90-4c1e-85cb-2fc0eb3f40ca"
+    },
+    {
+     "role": "image_references",
+     "value": "ec95f7e1-2193-48fc-ba7a-ef3f60a524fd"
+    }
+   ]
+  }
+ },
+ "castilla-ley": {
+  "lote": "1",
+  "job": "719ee80e-f7e3-460d-be9d-cf65152a294f",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "2k",
+   "aspect_ratio": "1:1",
+   "background": "transparent",
+   "prompt": "Animation sheet: the SAME man as in the first reference image drawn 4 times in a 2 x 2 grid on a fully transparent background, with wide transparent gaps between the cells, nothing touching. In every cell the same bust cut-out (head, shoulders and chest down to mid-torso), at the SAME size and SAME scale, in the SAME position in its cell, head at the same height, the same angle as the first reference, so the cells can be alternated as animation frames. Only the face, the head tilt and the hands change, with strong, clearly readable expressions like a 19th-century press caricature, and the hands acting, in this order (top row left to right, then bottom row left to right): 1) announcing, one hand raised with the palm open, mouth open, eyebrows up; 2) reading a long document held in both hands, attentive; 3) pointing forward firmly with his index finger, ordering; 4) satisfied, a slight nod and a small smile, arms down. Papers have only illegible scribbles, no letters. Keep him recognisable in every cell: President Ramon Castilla, about 52, curly dark hair, thick dark moustache, dark tunic with heavy gold embroidery and gold epaulettes, exactly as in the first reference. Hand-coloured mid-19th-century copperplate engraving exactly like the style reference: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. (The second reference shows the sheet layout only, not the man.) No medallion ring, no frame, no background, no ground, no shadow, no text, no letters, no numbers. Hands have five fingers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "0b59fbea-a49e-42a2-8168-28b4b545eb9e"
+    },
+    {
+     "role": "image_references",
+     "value": "d11facb6-5ab6-43d7-9c78-4ede1dff9c24"
+    },
+    {
+     "role": "image_references",
+     "value": "ec95f7e1-2193-48fc-ba7a-ef3f60a524fd"
+    }
+   ]
+  }
+ },
+ "clay-carta": {
+  "lote": "1",
+  "job": "0785d057-a3d2-4d41-99ad-a21165a825c5",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "2k",
+   "aspect_ratio": "1:1",
+   "background": "transparent",
+   "prompt": "Animation sheet: the SAME man as in the first reference image drawn 4 times in a 2 x 2 grid on a fully transparent background, with wide transparent gaps between the cells, nothing touching. In every cell the same bust cut-out (head, shoulders and chest down to mid-torso), at the SAME size and SAME scale, in the SAME position in its cell, head at the same height, the same angle as the first reference, so the cells can be alternated as animation frames. Only the face, the head tilt and the hands change, with strong, clearly readable expressions like a 19th-century press caricature, and the hands acting, in this order (top row left to right, then bottom row left to right): 1) observing, eyes narrowed, looking sideways; 2) suspicious, one eyebrow raised, one hand stroking his chin; 3) confiding, one hand cupped at the side of his mouth, eyebrows up; 4) sealing a folded letter with a stick of red wax, looking down. Papers have only illegible scribbles, no letters. Keep him recognisable in every cell: the US diplomat John Randolph Clay, about 43, bald crown, curly hair at the sides, moustache and fringe beard, dark frock coat, waistcoat and bow tie, exactly as in the first reference. Hand-coloured mid-19th-century copperplate engraving exactly like the style reference: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. (The second reference shows the sheet layout only, not the man.) No medallion ring, no frame, no background, no ground, no shadow, no text, no letters, no numbers. Hands have five fingers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "e2a32b1c-46fb-47fa-b8d8-e69d1848ab8d"
+    },
+    {
+     "role": "image_references",
+     "value": "d11facb6-5ab6-43d7-9c78-4ede1dff9c24"
+    },
+    {
+     "role": "image_references",
+     "value": "ec95f7e1-2193-48fc-ba7a-ef3f60a524fd"
+    }
+   ]
+  }
+ },
+ "sil-novoa": {
+  "lote": "1",
+  "job": "e3e80b64-b1e1-45d8-818f-b4f6c365f87a",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Sheet of 8 round silhouette medallions in a 4 x 2 grid, in exactly the style of the style reference medallions: a flat solid dark sepia-brown silhouette bust in profile with NO facial features at all (no eyes, no mouth, no inner face lines: a solid flat shape), INSIDE a cream round paper medallion disc with a thin double brown ring; flat cream-white shapes only for collars, lace, braid and cuffs. All 8 medallions exactly the same size, with wide transparent gaps between them, fully transparent background outside the rings. The emotion is shown ONLY through the outline: tilt of the head, shoulders, hands (as silhouettes), hat and the papers they hold (flat cream shapes). Order: top row left to right, then bottom row left to right. Medallions 1 to 4 show the SAME woman as the FIRST reference (Ignacia Novoa, a Lima widow of about 1852: hair in a low bun with a comb, fringed shawl over the shoulders): 1) holding out a thick folder of papers in both hands, presenting her claim; 2) hands clasped in front, head slightly bowed, waiting; 3) looking down at one small paper in her hand, shoulders dropped, disappointed; 4) holding a paper up close and reading it, head tilted. Medallions 5 and 6 show a gentleman of 1852 in profile: tall top hat, long side whiskers, high collar and cravat, frock coat (Juan de Dios Carrion): 5) signing a paper held on a small board, head bent; 6) handing a folded paper forward with one hand. Medallions 7 and 8 show a DIFFERENT gentleman, bareheaded with curly hair, a full rounded beard and small round spectacles, frock coat (Maximiliano Albertini): 7) receiving a folded paper with an open hand; 8) tucking a folded paper inside his coat. Each of the three people must have a clearly different outline. No text, no letters, no numbers, no faces drawn inside the silhouettes.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "335e5896-b0f1-4a37-8dc1-e74f56701bb4"
+    },
+    {
+     "role": "image_references",
+     "value": "78f81a29-f723-4716-9e23-f36147f1a7ac"
+    }
+   ]
+  }
+ },
+ "sil-coroneles": {
+  "lote": "1",
+  "job": "181b4797-2b29-4438-a18b-84f813010123",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Sheet of 8 round silhouette medallions in a 4 x 2 grid, in exactly the style of the style reference medallions: a flat solid dark sepia-brown silhouette bust in profile with NO facial features at all (no eyes, no mouth, no inner face lines: a solid flat shape), INSIDE a cream round paper medallion disc with a thin double brown ring; flat cream-white shapes only for collars, lace, braid and cuffs. All 8 medallions exactly the same size, with wide transparent gaps between them, fully transparent background outside the rings. The emotion is shown ONLY through the outline: tilt of the head, shoulders, hands (as silhouettes), hat and the papers they hold (flat cream shapes). Order: top row left to right, then bottom row left to right. Three DIFFERENT Peruvian army colonels of 1852, each with a clearly different outline so the viewer can tell them apart at a glance. Medallions 1 to 3: Colonel Felipe Rivas, slim and tall, wearing a tall cylindrical shako with a short pompom plume (NOT a kepi), high collar and epaulettes: 1) upright, chin raised; 2) one hand held out low receiving a bundle of papers; 3) military salute. Medallions 4 to 6: Colonel Felipe Coz, heavy-set and stout with a thick neck, bareheaded with a receding hairline, big bushy side whiskers joined to a heavy moustache, double-breasted tunic with epaulettes: 4) upright, chest out; 5) hugging a tall stack of papers tied with string against his chest with both arms; 6) leaning back with satisfaction, belly forward, chin up, hands on his belly. Medallions 7 and 8: Colonel Pascual Saco, the SAME figure as the FIRST reference (bicorne hat worn sideways, embroidered collar, sash across the chest, epaulettes), younger and slim: 7) writing on a paper with a quill, head bent; 8) handing a folded paper forward with a slight bow. No kepis. No text, no letters, no numbers, no faces drawn inside the silhouettes.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "aa4b3a24-6616-42f6-b09e-03f83aa0d923"
+    },
+    {
+     "role": "image_references",
+     "value": "78f81a29-f723-4716-9e23-f36147f1a7ac"
+    }
+   ]
+  }
+ },
+ "tenedor-vales": {
+  "lote": "1",
+  "job": "a13da700-f1f7-42d8-ae78-e28b717f63c3",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: a Lima speculator of 1852 who holds government bonds (vales): black top hat, dark frock coat, patterned waistcoat with a gold watch chain, light trousers, boots, sideburns and moustache, plump and smug, facing left (costume like the man in the first reference). Frames: 1) holding a fan of printed papers up in his right hand, admiring it; 2) licking his thumb; 3) counting off one paper with the thumb, lips moving; 4) counting the next, head bobbing; 5) fanning himself with the papers, eyes half closed; 6) tapping the fan of papers against his left palm, grinning; 7) tucking the papers inside his coat, glancing sideways; 8) patting the coat pocket with a satisfied smile. Full body, same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head, the face and the body lean change clearly from cell to cell (big readable movement, not small). Hand-coloured mid-19th-century copperplate engraving exactly like the style reference: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers. (The second reference shows the drawing style and the sheet method only.)",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "bed9fab3-e035-4202-9f61-33bc00585dcd"
+    },
+    {
+     "role": "image_references",
+     "value": "0333ca8c-c8fc-406d-9b2d-10da6444d6cd"
+    }
+   ]
+  }
+ },
+ "reclamante-anciano-espera": {
+  "lote": "1",
+  "job": "cc5454f0-ae5d-47ca-a7dd-66b1a8e09d36",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: an elderly original claimant in Lima, 1852, a poor veteran in a worn, patched brown frock coat, old low-crowned hat, white whiskers, leaning on a walking cane, holding his folded claim papers tied with a ribbon, facing left, waiting in a queue. Frames: 1) standing, both hands on the cane, papers under his arm; 2) craning his neck forward to look up the queue, on tiptoe; 3) unfolding the papers and checking them, worried; 4) a long sigh, shoulders sagging, head down; 5) tapping the cane impatiently, frowning; 6) wiping his brow with a handkerchief; 7) taking out a pocket watch and looking at it; 8) shaking the papers in the air, mouth open, complaining. Full body, same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head, the face and the body lean change clearly from cell to cell (big readable movement, not small). Hand-coloured mid-19th-century copperplate engraving exactly like the style reference: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers. (The first reference shows the drawing style and the sheet method only.)",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "0333ca8c-c8fc-406d-9b2d-10da6444d6cd"
+    }
+   ]
+  }
+ },
+ "reclamante-mujer-espera": {
+  "lote": "2",
+  "job": "306db7d8-17fe-4d16-bfcf-21e261a63bcf",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: a Lima widow of 1852 who is an original claimant, in a dark full skirt, a fringed cream shawl over her head and shoulders, holding a bundle of claim papers tied with a ribbon, facing left, waiting in a queue (costume like the woman on the left of the first reference). Frames: 1) standing, papers clasped to her chest; 2) rising on tiptoe and leaning to look up the queue; 3) untying the ribbon and checking the papers, anxious; 4) pressing a hand to her cheek, worried; 5) adjusting the shawl, looking back over her shoulder; 6) fanning herself with the papers; 7) clutching the papers with both hands, head bowed, praying; 8) holding the papers out toward the left, pleading, mouth open. Full body, same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head, the face and the body lean change clearly from cell to cell (big readable movement, not small). Hand-coloured mid-19th-century copperplate engraving exactly like the LAST reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers. (The first reference gives only the costume and the person; ignore its smooth digital painting and copy the engraving technique of the last reference.)",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "9ab99199-6727-4365-b169-eea235692d61"
+    },
+    {
+     "role": "image_references",
+     "value": "0333ca8c-c8fc-406d-9b2d-10da6444d6cd"
+    }
+   ]
+  }
+ },
+ "vende-reclamo": {
+  "lote": "2",
+  "job": "1262fb27-308f-40c0-bf11-35e0c1f48a68",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: the original owner of a claim, a modest Lima woman of 1852 in a dark skirt, ochre blouse and cream shawl, hair in a bun, selling her old claim paper, facing right (the same woman as in the first reference). Frames: 1) holding the folded claim paper against her chest, hesitant; 2) looking down at it, doubtful; 3) holding it out toward the right with one hand, reluctant; 4) letting go of it, the hand still open; 5) receiving a small cloth purse of coins in her palm; 6) weighing the small purse, disappointed, eyebrows up; 7) looking back toward the right where the paper went, sad; 8) tucking the purse in her shawl, shoulders dropped. Full body, same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head, the face and the body lean change clearly from cell to cell (big readable movement, not small). Hand-coloured mid-19th-century copperplate engraving exactly like the LAST reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers. (The first reference gives only the costume and the person; ignore its smooth digital painting and copy the engraving technique of the last reference.)",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "0612d204-788f-45ed-8732-1d800e6c02ed"
+    },
+    {
+     "role": "image_references",
+     "value": "0333ca8c-c8fc-406d-9b2d-10da6444d6cd"
+    }
+   ]
+  }
+ },
+ "compra-reclamo": {
+  "lote": "2",
+  "job": "8d276360-ae56-424a-9ee8-8294a085da6e",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: a buyer of old claims in Lima, 1852: dark green frock coat, ochre waistcoat, cravat, dark trousers, top hat, sideburns, facing left (the same man as in the first reference). Frames: 1) standing, one hand extended open toward the left, smiling slyly; 2) taking a folded paper with two fingers; 3) holding the paper up to his eye, inspecting it, one eyebrow up; 4) tossing a small coin purse with his other hand toward the left, casually; 5) grinning, rubbing the paper between finger and thumb; 6) tucking the paper inside his coat; 7) tipping his top hat, mocking politeness; 8) walking off a step to the right, glancing back with a smirk. Full body, same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head, the face and the body lean change clearly from cell to cell (big readable movement, not small). Hand-coloured mid-19th-century copperplate engraving exactly like the LAST reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers. (The first reference gives only the costume and the person; ignore its smooth digital painting and copy the engraving technique of the last reference.)",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "4461ebe6-319d-45a9-86c2-8d2b18596231"
+    },
+    {
+     "role": "image_references",
+     "value": "0333ca8c-c8fc-406d-9b2d-10da6444d6cd"
+    }
+   ]
+  }
+ },
+ "intermediario-tramite": {
+  "lote": "2",
+  "job": "464a7e2f-7266-4dcf-9a78-8ffd16d07a54",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: a well-connected middleman of Lima, 1852: brown frock coat, grey waistcoat, cravat, dark trousers, moustache, carrying a fat folder of claim papers, facing left (the same man as in the first reference). Frames: 1) standing, folder under his arm, confident; 2) leaning forward, whispering behind his hand; 3) opening the folder and tapping a page with his finger; 4) presenting the open folder forward with both hands, persuasive smile; 5) shrugging, palms up, 'it can be arranged'; 6) holding out an open palm low at his side, waiting for his commission; 7) closing his fingers over a few coins, pleased; 8) tapping the side of his nose and winking. Full body, same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head, the face and the body lean change clearly from cell to cell (big readable movement, not small). Hand-coloured mid-19th-century copperplate engraving exactly like the LAST reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers. (The first reference gives only the costume and the person; ignore its smooth digital painting and copy the engraving technique of the last reference.)",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "2bc3160c-4f2e-4723-ba47-7c50f6a30042"
+    },
+    {
+     "role": "image_references",
+     "value": "0333ca8c-c8fc-406d-9b2d-10da6444d6cd"
+    }
+   ]
+  }
+ },
+ "funcionario-aprueba": {
+  "lote": "2",
+  "job": "9510fdfb-b94a-4d86-8289-170276e6e841",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: a government official of the Lima treasury, 1852: black frock coat, high white collar, black cravat, grey hair, spectacles pushed up on his forehead, facing right (the same man as in the first reference). Frames: 1) standing, receiving a thick folder with both hands; 2) glancing left and right over the folder, suspicious of being watched; 3) leafing through the pages quickly without reading, bored; 4) raising a wooden hand stamp high; 5) bringing the stamp down hard on the folder held against his forearm; 6) handing the folder back to the right, smug; 7) taking a small envelope from the right with his other hand, eyes looking away; 8) slipping the envelope into his coat, whistling innocently. Full body, same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head, the face and the body lean change clearly from cell to cell (big readable movement, not small). Hand-coloured mid-19th-century copperplate engraving exactly like the LAST reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers. (The first reference gives only the costume and the person; ignore its smooth digital painting and copy the engraving technique of the last reference.)",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "d5bc91ef-cb4a-4d49-b734-3071f6a338a7"
+    },
+    {
+     "role": "image_references",
+     "value": "0333ca8c-c8fc-406d-9b2d-10da6444d6cd"
+    }
+   ]
+  }
+ },
+ "consolidado-cuenta-descartada-1": {
+  "lote": "2",
+  "job": "6cfbc518-a302-4eb3-8873-291efbc79cee",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: one of 'los consolidados', a stout, rich Lima bondholder of 1852: black frock coat straining over his belly, gold watch chain, top hat pushed back, side whiskers, standing behind a small wooden table (the table is part of the figure and identical in every cell) covered with stacks of tied printed papers, facing the viewer. Frames: 1) both hands resting on two stacks, greedy smile; 2) licking his thumb; 3) counting one stack fast with his thumb, lips moving; 4) moving the counted stack to his side, eyes on the next; 5) counting the next stack, sweating with excitement; 6) hugging an armful of stacks to his chest, eyes closed with pleasure; 7) laughing with his head thrown back; 8) leaning over the stacks with both arms spread over them, possessive, glaring sideways. Full body, same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head, the face and the body lean change clearly from cell to cell (big readable movement, not small). Hand-coloured mid-19th-century copperplate engraving exactly like the reference images: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers. (The references show the drawing style and the sheet method only, not the man.)",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "0333ca8c-c8fc-406d-9b2d-10da6444d6cd"
+    },
+    {
+     "role": "image_references",
+     "value": "ad9d387a-18f0-42f0-a392-da2770db2821"
+    }
+   ]
+  }
+ },
+ "escribano-copia-descartada-1": {
+  "lote": "2",
+  "job": "7e79aed3-7acc-48ed-849c-1be4cfac2752",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: a government clerk (escribano) of Lima, 1852, thin, in a black frock coat with ink-stained cuffs, sleeve protectors, spectacles, standing at a tall wooden writing desk with an inkwell (the desk is part of the figure and identical in every cell), facing left. Frames: 1) dipping a quill pen in the inkwell; 2) writing quickly, head bent; 3) writing, tongue out in concentration; 4) sprinkling sand from a pounce pot over the page; 5) blowing on the page; 6) lifting a wooden hand stamp; 7) stamping the page with force; 8) holding the page up to the left, handing it over, tired. Full body, same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head, the face and the body lean change clearly from cell to cell (big readable movement, not small). Hand-coloured mid-19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "0333ca8c-c8fc-406d-9b2d-10da6444d6cd"
+    }
+   ]
+  }
+ },
+ "chino-carga": {
+  "lote": "2",
+  "job": "46c7bba9-0ea1-4ccf-8866-4d464152ffe5",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 12 times in a 6 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: a Chinese indentured labourer (coolie) on the Chincha guano islands around 1855: conical woven bamboo hat, loose faded blue-grey cotton jacket and trousers rolled to the knee, bare feet, a long queue braid, carrying a heavy sack of guano on his shoulder, walking to the right in place (no travel), bent under the weight, dignified and exhausted, never a caricature. Frames: 12 evenly spaced phases of one natural walking cycle under a heavy load (frame 13 would equal frame 1): the legs alternate, the sack bounces a little, the head nods with each step. Full body, same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head, the face and the body lean change clearly from cell to cell (big readable movement, not small). Hand-coloured mid-19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "0e9cfcaa-b17b-4a84-a74a-2f231ef88dd2"
+    }
+   ]
+  }
+ },
+ "trabajador-barreta": {
+  "lote": "2",
+  "job": "7aaa8db1-0752-4cce-8cf7-1a88e3d7c55d",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: an enslaved Afro-Peruvian labourer on the Chincha guano islands around 1852: bare-chested, worn white cotton trousers rolled up, a cloth tied on his head, barefoot, breaking the hard guano crust with a long iron bar (barreta), seen from the side facing right, strong and dignified, never a caricature. Frames: 1) bar raised high above his head; 2) swinging down; 3) the bar striking the ground in front of him, a puff of guano dust; 4) levering the bar, leaning back; 5) lifting the bar again; 6) pausing, wiping his brow with his forearm; 7) gripping the bar, looking up; 8) raising the bar again. Full body, same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head, the face and the body lean change clearly from cell to cell (big readable movement, not small). Hand-coloured mid-19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "67529861-ec78-4ae8-9e2c-52661499c6d9"
+    }
+   ]
+  }
+ },
+ "preso-carretilla": {
+  "lote": "2",
+  "job": "3af95d10-6b7d-4092-bf4f-f0ad26e3fe51",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: a convict sent to work on the Chincha guano islands around 1852: shaved head, striped coarse shirt, torn trousers, an iron ring on one ankle with a short broken chain, barefoot, pushing a wooden wheelbarrow full of guano to the right in place (the wheelbarrow is part of the figure), dignified, never a caricature. Frames: 8 evenly spaced phases of a heavy walking push cycle (frame 9 would equal frame 1): the legs alternate, the body leans forward, the arms strain, the wheelbarrow bounces slightly. Full body, same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head, the face and the body lean change clearly from cell to cell (big readable movement, not small). Hand-coloured mid-19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "0e9cfcaa-b17b-4a84-a74a-2f231ef88dd2"
+    }
+   ]
+  }
+ },
+ "ganado-camina": {
+  "lote": "2",
+  "job": "902ed256-0841-4a46-876c-2d4d6b6cd44c",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: the SAME animal drawn 12 times in a 6 x 2 grid, side view, walking to the left in place (no travel), on a fully transparent background with wide gaps between the cells. Same size, same scale and the same ground line in every cell. The animal: a lean Peruvian criollo ox of the early 19th century (a hacienda steer, not a dairy cow: no big udder), long lyre-shaped horns, bony hips, brown and cream mottled coat, a rope halter with a hanging lead rope. The legs go through 12 evenly spaced phases of one natural four-beat walk cycle (frame 13 would equal frame 1); the head nods slightly with each step, the tail swings. Hand-coloured mid-19th-century copperplate engraving exactly like the reference image (the pack mule): visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no rider, no soldier.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "bf32056c-772a-454a-b8fd-f64fcd24b5af"
+    }
+   ]
+  }
+ },
+ "guanay": {
+  "lote": "2",
+  "job": "5b2132cb-35d8-4efe-93ab-6e94418b2ddf",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: the SAME pair of guanay cormorants (Leucocarbo bougainvillii, the guano bird of the Peruvian islands: glossy black head, neck and back, white throat patch, white chest and belly, a bare red patch of skin around the eye, pink feet) standing on a small rock (the rock is identical in every cell), drawn 8 times in a 4 x 2 grid on a fully transparent background with wide gaps between the cells. Same size, same scale. Frames: 1) both standing; 2) the front bird turns its head; 3) the front bird opens its wings to dry them; 4) wings fully spread; 5) wings folding; 6) the back bird stretches its neck up and calls with the beak open; 7) both preen; 8) back toward frame 1. Hand-coloured mid-19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows, cream tones, aged-paper palette. No ground beyond the rock, no shadow, no text.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "bf32056c-772a-454a-b8fd-f64fcd24b5af"
+    }
+   ]
+  }
+ },
+ "sil-coz-descartada-1": {
+  "lote": "3",
+  "job": "dfcd574b-47d6-4390-b10e-6dd167b0c49d",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Sheet of 3 round silhouette medallions in one row, in exactly the style of the medallions of the reference images: a flat solid dark sepia-brown silhouette bust in STRICT SIDE PROFILE facing right (the outline of the forehead, the nose, the lips and the chin is clearly visible against the cream disc; never seen from the back, never from the front), with NO facial features inside (a solid flat shape), INSIDE a cream round paper medallion disc with a thin double brown ring; flat cream-white shapes only for collar braid, epaulette fringe and the papers. All 3 medallions exactly the same size as in the second reference, with wide transparent gaps, fully transparent background outside the rings. The figure: Colonel Felipe Coz, a Peruvian army colonel of 1852, heavy-set and stout with a thick neck and a double chin, bareheaded with a receding hairline and hair combed back, big bushy side whiskers joined to a heavy drooping moustache, double-breasted tunic with high collar and fringed epaulettes, belly forward. 1) upright, chest out, chin raised proudly; 2) hugging a tall stack of papers tied with string against his chest with both arms, head bent toward it greedily; 3) leaning back with satisfaction, belly forward, chin up, one hand patting his belly. No hat, no kepi. No text, no letters, no numbers, no eyes or mouth drawn.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "78f81a29-f723-4716-9e23-f36147f1a7ac"
+    },
+    {
+     "role": "image_references",
+     "value": "181b4797-2b29-4438-a18b-84f813010123"
+    }
+   ]
+  }
+ },
+ "consolidado-cuenta": {
+  "lote": "3",
+  "job": "2f149eb6-1c9a-494d-9384-f8c24c98532b",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: one of 'los consolidados', a stout rich Lima bondholder in 1852, dressed strictly in the fashion of the 1850s: black frock coat to the knee straining over his belly, black LONG trousers down to the shoes (no knee breeches, no stockings, no buckled shoes), ochre waistcoat with a gold watch chain, white shirt with a high stiff collar and a black silk neck-cloth tied in a bow (no lace, no jabot, no ruffles), top hat, short grey hair and mutton-chop side whiskers (no wig), standing behind a small plain wooden table (the table is part of the figure and identical in every cell) with stacks of tied printed papers, facing the viewer. Frames: 1) both hands resting on two stacks, greedy smile; 2) licking his thumb; 3) counting one stack fast with his thumb, lips moving; 4) moving the counted stack to his side, eyes on the next; 5) counting the next stack, sweating with excitement; 6) hugging an armful of stacks to his chest, eyes closed with pleasure; 7) laughing with his head thrown back, hands up; 8) leaning over the stacks with both arms spread over them, possessive, glaring sideways. Same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head and the face change clearly from cell to cell. Hand-coloured mid-19th-century copperplate engraving exactly like the reference images: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers. (The references show the drawing style and the sheet method only, not the man.)",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "0333ca8c-c8fc-406d-9b2d-10da6444d6cd"
+    },
+    {
+     "role": "image_references",
+     "value": "ad9d387a-18f0-42f0-a392-da2770db2821"
+    }
+   ]
+  }
+ },
+ "escribano-copia": {
+  "lote": "3",
+  "job": "8db48dcd-4652-4b42-9dc8-b2aa92fc296e",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: a thin government clerk (escribano) of Lima in 1852, dressed strictly in the fashion of the 1850s: worn black frock coat, black LONG trousers down to the shoes (no knee breeches, no stockings, no buckles), plain white shirt cuffs with black cloth sleeve protectors (no lace cuffs, no jabot, no ruffles), high collar with a thin black neck-tie, small round wire spectacles, short dark hair with sideburns (no wig, no ponytail), standing at a tall plain wooden writing desk with an inkwell (the desk is part of the figure and identical in every cell), facing left. Frames: 1) dipping a quill pen in the inkwell; 2) writing quickly, head bent; 3) writing, tongue out in concentration; 4) sprinkling sand over the page from a small round pounce pot; 5) blowing on the page; 6) lifting a small wooden hand stamp; 7) stamping the page with force; 8) holding the page up to the left, handing it over, tired. Same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head and the face change clearly from cell to cell. Hand-coloured mid-19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream skin tone, aged-paper palette. No ground, no shadow, no text, no letters on the papers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "0333ca8c-c8fc-406d-9b2d-10da6444d6cd"
+    }
+   ]
+  }
+ },
+ "esclavizado-barreta": {
+  "lote": "3",
+  "job": "5ed1003b-a447-4ade-9dfb-2b36ccdeebb4",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Animation sheet: ONE single figure drawn 8 times in a 4 x 2 grid on a fully transparent background, with wide gaps between the cells. The figure: an enslaved Black man of African descent working on the Chincha guano islands of Peru around 1852: dark brown skin, short tightly curled black hair, broad nose and full lips drawn with respect (never a caricature), bare-chested, worn cream cotton trousers rolled to the calf, a plain cloth tied around his waist, barefoot, breaking the hard guano crust with a long iron bar (barreta), seen from the side facing right, strong and dignified. Frames: 1) bar raised high above his head; 2) swinging down; 3) the bar striking the ground in front of him, a puff of guano dust; 4) levering the bar, leaning back; 5) lifting the bar again; 6) pausing, wiping his brow with his forearm; 7) gripping the bar, looking up; 8) raising the bar again. Same size, same scale and same feet position in every cell, so the cells can be alternated as animation frames at 12 frames per second; the arms, the head and the body lean change clearly from cell to cell. Hand-coloured mid-19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), aged-paper palette. No ground, no shadow, no text, no chains.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "67529861-ec78-4ae8-9e2c-52661499c6d9"
+    }
+   ]
+  }
+ },
+ "util-vales": {
+  "lote": "3",
+  "job": "ab0f05a6-50e8-4810-aec3-f633a62e8fa0",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Sticker sheet: 6 separate paper props of Lima in 1852 in a 3 x 2 grid on a fully transparent background, each object with a thick clean WHITE sticker border following its outline, exactly like the reference stickers, wide gaps between them, every object large and filling its cell. 1) a single handwritten claim document (a folio of old laid paper) with a small official seal in the corner, slightly curled; 2) a government debt voucher ('vale') seen from the front: a small engraved certificate with an ornamental border, a round printed coat-of-arms device and an empty signature line; 3) the SAME voucher seen from the back, plain with two faint brown endorsement scribbles and a small stamp; 4) a thick pile of such vouchers tied crosswise with a red tape; 5) a small folded payment envelope closed with a red wax seal; 6) a small receipt slip torn from a book, with a perforated left edge. Every paper shows only illegible scribble lines, never readable text. Hand-coloured mid-19th-century copperplate engraving exactly like the reference images: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue), cream paper tones, aged-paper palette. No text, no letters, no numbers, no drop shadow.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "3130cbad-934c-43ec-b9c1-1044e1df3886"
+    },
+    {
+     "role": "image_references",
+     "value": "7bdaaf8f-fb68-419a-8e22-59e9387468a2"
+    },
+    {
+     "role": "image_references",
+     "value": "9d1cf1f6-95ba-4e94-9c7e-619ba14363c0"
+    }
+   ]
+  }
+ },
+ "util-carpetas": {
+  "lote": "3",
+  "job": "dec1442c-4fc3-4e07-bcd3-532620c6319c",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Sticker sheet: 6 separate paper props of Lima in 1852 in a 3 x 2 grid on a fully transparent background, each object with a thick clean WHITE sticker border following its outline, exactly like the reference stickers, wide gaps between them, every object large and filling its cell. 1) a government file folder of brown pasteboard lying OPEN, showing a stack of handwritten pages inside; 2) the SAME folder CLOSED and tied with a cotton tape bow; 3) a sheet of official stamped paper (papel sellado) with a large round embossed tax stamp at the top; 4) a folded mid-19th-century newspaper of four pages with columns of tiny illegible print and a plain masthead band without letters; 5) a private letter folded in three and closed with a red wax seal, with the address side showing illegible handwriting; 6) an official government letter (oficio) on large paper with a printed coat-of-arms device at the top and a large flourish signature. Every paper shows only illegible scribble lines, never readable text. Hand-coloured mid-19th-century copperplate engraving exactly like the reference images: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue), cream paper tones, aged-paper palette. No text, no letters, no numbers, no drop shadow.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "3130cbad-934c-43ec-b9c1-1044e1df3886"
+    },
+    {
+     "role": "image_references",
+     "value": "7bdaaf8f-fb68-419a-8e22-59e9387468a2"
+    },
+    {
+     "role": "image_references",
+     "value": "9d1cf1f6-95ba-4e94-9c7e-619ba14363c0"
+    }
+   ]
+  }
+ },
+ "util-estado": {
+  "lote": "3",
+  "job": "8e5e0640-264a-4bf5-b4d6-af430d6f359d",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "background": "transparent",
+   "prompt": "Sticker sheet: 6 separate props of Peru around 1852 in a 3 x 2 grid on a fully transparent background, each object with a thick clean WHITE sticker border following its outline, exactly like the reference stickers, wide gaps between them, every object large and filling its cell. 1) a printed law broadside: one large sheet with a coat-of-arms device at the top and two columns of tiny illegible print; 2) a bound loan contract of several large pages sewn at the spine with a red silk ribbon and a hanging red wax seal; 3) an iron-bound wooden strongbox (treasury chest) with a heavy padlock, lid closed; 4) an open jute sack of guano, the grey-ochre powdery guano heaped at the mouth; 5) the facade of a neoclassical government building of Lima in the 1850s (the State): two storeys, a pediment, six columns, tall wooden balconies, a central double door, steps in front (no flags with letters, no clock); 6) a small rocky guano island of the Chincha group: steep reddish rock cliffs crowned with thick cream-white guano layers, a few seabirds, a wooden loading chute down to the water's edge. Every paper shows only illegible scribble lines, never readable text. Hand-coloured mid-19th-century copperplate engraving exactly like the reference images: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue), cream tones, aged-paper palette. No text, no letters, no numbers, no drop shadow.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "3130cbad-934c-43ec-b9c1-1044e1df3886"
+    },
+    {
+     "role": "image_references",
+     "value": "7bdaaf8f-fb68-419a-8e22-59e9387468a2"
+    },
+    {
+     "role": "image_references",
+     "value": "9d1cf1f6-95ba-4e94-9c7e-619ba14363c0"
+    }
+   ]
+  }
+ },
+ "fondo-archivo": {
+  "lote": "3",
+  "job": "d7c0a21b-d107-45f5-a755-c560daf5e3c9",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "prompt": "Background plate, seen straight on: the interior of a government archive in Lima around 1852: tall plain wooden shelves of dark worn wood from floor to ceiling, filled with bundles of papers tied with tape, leather-bound ledgers and pasteboard file boxes, some bundles sagging; a high barred window on the left letting in a pale shaft of daylight with dust; a wooden ladder leaning on the shelves; the lower third of the picture a plain worn wooden floor, left fairly empty so figures can stand there. Hand-coloured early 19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream highlights, aged-paper palette, not saturated. No people, no animals, no text, no letters, no numbers, no frame, no border, no vignette.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "264c6724-0327-4f8c-81c2-3f829e5f0e6d"
+    }
+   ]
+  }
+ },
+ "fondo-mesa-expediente": {
+  "lote": "3",
+  "job": "64e89eb8-d05a-4041-be43-8c3f9547deaa",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "prompt": "Background plate, seen from directly above: the top of an old government office table of Lima around 1852, covered with a worn green baize cloth with brown stains, a brass inkwell with a quill in the top right corner, a pounce pot and a small wooden hand stamp near it, a corner of a leather ledger at the bottom left; the large centre of the table left EMPTY so papers can be placed on it later. Hand-coloured early 19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), aged-paper palette, the green very muted toward olive-brown. No people, no hands, no text, no letters, no numbers, no frame, no border, no vignette.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "264c6724-0327-4f8c-81c2-3f829e5f0e6d"
+    }
+   ]
+  }
+ },
+ "fondo-mesa-historiador": {
+  "lote": "3",
+  "job": "4ca621bf-f6e1-489f-bc17-2cb69668fc63",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "prompt": "Background plate, seen from directly above: the top of an old historian's study desk of dark walnut wood with visible grain and old scratches, a large worn leather writing blotter in the middle left EMPTY so papers can be placed on it later, along the edges only old things: a stack of three leather-bound old books at the top left, a brass magnifying glass, a candle-less brass candlestick, an inkwell with a steel dip pen, a few loose yellowed letters tied with a ribbon at the bottom right. No lamp, no electric light, no modern objects, no paper clips, no pencils with erasers. Hand-coloured early 19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), aged-paper palette, not saturated. No people, no hands, no text, no letters, no numbers, no frame, no border, no vignette.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "264c6724-0327-4f8c-81c2-3f829e5f0e6d"
+    }
+   ]
+  }
+ },
+ "fondo-chincha-limpio": {
+  "lote": "3",
+  "job": "86669e47-b438-4a05-ba4c-f912b02f17cf",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "prompt": "Background plate: the top of one of the Chincha guano islands of Peru around 1850 seen from the ground at eye level: a wide flat plateau of thick cream and grey-ochre guano crust, cracked and terraced where it has been dug, a low cliff edge on the right falling to the grey-green Pacific, two smaller guano islands and an anchored sailing ship far away on the horizon, a hazy pale sky (the coastal garúa). The foreground is an empty flat stretch of guano where figures can walk. Hand-coloured early 19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream highlights, aged-paper palette. No people, no animals in the foreground, no text, no letters, no numbers, no frame, no border, no vignette.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "264c6724-0327-4f8c-81c2-3f829e5f0e6d"
+    }
+   ]
+  }
+ },
+ "fondo-chincha-plano": {
+  "lote": "3",
+  "job": "2d0e6f01-733c-4508-a63c-2a757366b54c",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "prompt": "Wide establishing view of the Chincha guano islands of Peru around 1855, seen from the sea at an oblique high angle: the North Island with its steep reddish rock cliffs covered by huge cream-white mountains of guano cut into terraces by the digging; wooden chutes (mangueras) of canvas and planks running down the cliffs to the water; long wooden huts of the workers on the top; dozens of tall-masted sailing ships at anchor around the island waiting to be loaded, small boats and lighters between them; flocks of seabirds over the cliffs; the grey-green Pacific and a hazy sky. Tiny figures of workers on the guano, too small to show details. Hand-coloured early 19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo), cream highlights, aged-paper palette. No steamships, no text, no letters, no numbers, no flags with letters, no frame, no border, no vignette.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "264c6724-0327-4f8c-81c2-3f829e5f0e6d"
+    }
+   ]
+  }
+ },
+ "fondo-callao-noche": {
+  "lote": "3",
+  "job": "303b45f5-4b5a-4a30-b02c-47b99007e7ff",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "prompt": "Background plate: the port of Callao, Peru, at night around 1852, seen from the water: a calm dark bay with a moon low behind thin clouds and its broken reflection on the water, sailing ships at anchor with furled sails and a few small oil lanterns glowing warm on their sterns, the low dark silhouette of the town with the stone fortress of the Real Felipe and a church tower on the right, a long wooden pier. Night rendered as warm dark sepia and tobacco-brown with cream moonlight (never blue, never grey, no indigo). Hand-coloured early 19th-century copperplate engraving exactly like the reference images: visible fine cross-hatching in every shadow, sepia ink line, flat muted colours, aged-paper palette. No steamships, no people, no text, no letters, no numbers, no frame, no border, no vignette.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "04c5511c-01c5-44a3-8c20-aa84fa1a964a"
+    },
+    {
+     "role": "image_references",
+     "value": "264c6724-0327-4f8c-81c2-3f829e5f0e6d"
+    }
+   ]
+  }
+ },
+ "fondo-mapa-ruta-1825": {
+  "lote": "3",
+  "job": "41ebf92c-2cca-4553-aa80-372774353382",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "prompt": "An old engraved sea chart of the Atlantic and the eastern Pacific as printed around 1825: South America complete with the Andes drawn as hatched hill strokes, the west coast of Europe with the British Isles, the west coast of Africa; a dotted ship route running from London down the Atlantic, around Cape Horn and up the Pacific coast to Callao; a compass rose in the open ocean, thin rhumb lines, a plain cartouche frame left EMPTY; the sea in pale cream with fine horizontal hatching (not blue), the land in pale ochre with tobacco-brown hatching, the paper aged and a little foxed. Hand-coloured early 19th-century copperplate engraving exactly like the reference image: sepia ink line, flat muted colours, warm tobacco-brown shadows (never grey, never blue, no indigo). No place names, no text, no letters, no numbers, no scale bar with numbers.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "264c6724-0327-4f8c-81c2-3f829e5f0e6d"
+    }
+   ]
+  }
+ },
+ "fondo-mar": {
+  "lote": "3",
+  "job": "55ead472-82f2-4c08-90bf-476f4ea259df",
+  "params": {
+   "model": "gpt_image_2_6",
+   "quality": "high",
+   "resolution": "4k",
+   "aspect_ratio": "16:9",
+   "prompt": "Background plate: the open Pacific off the coast of Peru on an overcast day around 1850, seen at eye level from a low boat: a flat horizon a little above the middle, a calm grey-green sea with long low swells drawn with fine horizontal engraved lines, a hazy pale sky with soft low clouds of the coastal garúa, nothing else. The sea and sky rendered in muted green-ochre, cream and warm tobacco-brown (never blue, never grey, no indigo). Hand-coloured early 19th-century copperplate engraving exactly like the reference image: visible fine cross-hatching, sepia ink line, flat muted colours, aged-paper palette. No ships, no birds, no land, no people, no text, no frame, no border, no vignette.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "264c6724-0327-4f8c-81c2-3f829e5f0e6d"
+    }
+   ]
+  }
+ }
+}

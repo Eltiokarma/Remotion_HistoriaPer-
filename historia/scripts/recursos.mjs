@@ -35,7 +35,7 @@ const INCLUIR = [
 ];
 const IGNORAR = /(^|\/)(\.DS_Store|Thumbs\.db|desktop\.ini)$/;
 
-const TIPOS = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp', svg: 'image/svg+xml', wav: 'audio/wav', mp3: 'audio/mpeg', zip: 'application/zip', json: 'application/json' };
+const TIPOS = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp', svg: 'image/svg+xml', wav: 'audio/wav', mp3: 'audio/mpeg', zip: 'application/zip', json: 'application/json', mp4: 'video/mp4' };
 
 const auth = () => {
   const t = process.env.CLOUDFLARE_API_TOKEN;

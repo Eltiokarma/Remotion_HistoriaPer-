@@ -543,5 +543,16 @@ Reglas que chocan entre documentos. Aquí se listan; el árbitro decide cuál ma
 - **14. Numeración:** manda la tabla de `historia/videos/mapa-serie.md` y la de carpetas del traspaso: Prólogo `001`, Ep. 1 `005`,
   Ep. 2 `002`, Ep. 3 `003`, Ep. 4 `004`, Ep. 5 `006`. Las etiquetas «0·N» son anteriores al 21-nov.
 
-Las demás (1–4, 7–11, 13, 15) las decide el árbitro de cada episodio con el orden de autoridad de `SKILL.md` §4, o
+### Resueltas por Gerson (4-dic, al preguntarle)
+
+- **1. Música:** manda el spotting **por estados con ausencias** (música v2 del Ep. 1: entra, sale, cambia; silencio
+  deliberado). La «música continua» de `LECCIONES_ANIMATIC` §21 queda solo para animatics provisionales. **[Gerson]**
+- **3. Rojo:** va en rojo el **corrector** (subrayar, tachar, señalar), la **culpa** (la deuda inflada, la flecha de culpa) y el
+  **castigo** (IMPUNE y los sellos de castigo: APRESADO, EJECUTADO). Nada más. **[Gerson]**
+- **7. Soles de hoy:** en toda la serie, **por sueldos** (método del Ep. 1: 1 peso ≈ S/ 100). Las cifras de los Ep. 2 y 3 hechas
+  por precios de EE. UU. se rehacen con ese método. **[Gerson]**
+- **8. Rótulos por minuto:** sin tope fijo; lo decide el árbitro de la auditoría visual de cada episodio, midiendo la
+  saturación (sigue valiendo: no más de dos a la vez). **[Gerson]**
+
+Las demás (2, 4, 9–11, 13, 15) las decide el árbitro de cada episodio con el orden de autoridad de `SKILL.md` §4, o
 Gerson cuando el árbitro las marca **[Gerson]**.

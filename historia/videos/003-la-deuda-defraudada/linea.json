@@ -1,7 +1,7 @@
 {
   "episodio": "003-la-deuda-defraudada",
-  "version": "Bloque B · 3 de diciembre de 2026",
-  "guion": "guion-v4.md",
+  "version": "Bloque B · anclas a guion-v5.md, 4 de diciembre de 2026",
+  "guion": "guion-v5.md",
   "fuentes": "fuentes.md#bloque-a-v4",
   "nota": "Los hitos se consultan por fecha. El recorrido da el orden en que se oyen en las ocho escenas. Cada paso remite a un hito. En la primera aparición rige su ancla_voz. Una vuelta a una pieza ya vista lleva el ancla de esa nueva mención. Cuando la entrada cae dentro de una oración, frase_guion conserva la oración completa. Los contextos se leen en las fichas con la precisión temporal del guion. El riel conserva las dos últimas fechas ya dichas en la voz.",
   "desde": 1831,
@@ -39,6 +39,20 @@
       "sentido": "aparece",
       "pasos": [
         {
+          "hito": "h-aviso-plazo-novoa",
+          "ancla_voz": "está fuera de plazo.",
+          "nota": "Gancho: el aviso del plazo vencido, sin nombres ni cifra. El hito es de la ESC 3, donde se paga con nombres; aquí se adelanta su pieza (ficha FUERA DE PLAZO) y el riel se enciende en 1852.",
+          "fuente": "Quiroz, p. 171, n. 112.",
+          "frase_guion": "El presidente del Perú le dice en persona a un intermediario que el reclamo que gestiona está fuera de plazo."
+        },
+        {
+          "hito": "h-aprobacion-novoa",
+          "ancla_voz": "el gobierno lo aprueba",
+          "nota": "Gancho: el sello APROBADO con el hueco de la cifra; la cifra entra en la ESC 3.",
+          "fuente": "Quiroz, p. 171, n. 112.",
+          "frase_guion": "Días después, el gobierno lo aprueba por mucho más de lo pedido."
+        },
+        {
           "hito": "h-saldo-1851"
         },
         {
@@ -74,9 +88,10 @@
       "pasos": [
         {
           "hito": "h-ley-consolidacion",
-          "ancla_voz": "dos preguntas abiertas.",
+          "ancla_voz": "Pero la ley dejó dos huecos",
           "nota": "Se vuelve a la misma ley para mostrar las reglas de prueba y de traspaso.",
-          "fuente": "Quiroz, p. 170, n. 111."
+          "fuente": "Quiroz, p. 170, n. 111.",
+          "frase_guion": "Pero la ley dejó dos huecos."
         }
       ]
     },
@@ -94,8 +109,9 @@
         },
         {
           "hito": "h-reclamo-novoa",
-          "ancla_voz": "El intermediario era Domingo Elías.",
-          "nota": "Vuelve la carpeta del reclamo. El pedido y la comisión esperada se leen por separado."
+          "ancla_voz": "El intermediario era Domingo Elías",
+          "nota": "Vuelve la carpeta del reclamo. El pedido y la comisión esperada se leen por separado.",
+          "frase_guion": "El intermediario era Domingo Elías, uno de los capitalistas más importantes del país."
         },
         {
           "hito": "h-aviso-plazo-novoa"
@@ -116,7 +132,8 @@
           "hito": "h-reclamo-novoa",
           "ancla_voz": "probablemente recibió alrededor de ciento ochenta mil pesos, también en vales.",
           "nota": "Vuelve la mesa del expediente. La fecha del cobro y el destino de la diferencia siguen abiertos.",
-          "fuente": "Quiroz, p. 171, n. 113."
+          "fuente": "Quiroz, p. 171, n. 113.",
+          "frase_guion": "Según Quiroz, ella probablemente recibió alrededor de ciento ochenta mil pesos, también en vales."
         }
       ]
     },
@@ -137,11 +154,13 @@
         },
         {
           "hito": "h-carta-la-fuente-enero",
-          "ancla_voz": "En enero, La Fuente había pedido preferencia para vales a nombre de otras personas."
+          "ancla_voz": "En enero, los vales eran de otros",
+          "frase_guion": "En enero, los vales eran de otros; en junio, aquel resto era suyo."
         },
         {
           "hito": "h-carta-la-fuente-junio",
-          "ancla_voz": "En junio reclamaba para sí ese resto tramitado bajo la firma de Carrión."
+          "ancla_voz": "en junio, aquel resto era suyo.",
+          "frase_guion": "En enero, los vales eran de otros; en junio, aquel resto era suyo."
         },
         {
           "hito": "h-grabado-torrico"
@@ -156,9 +175,10 @@
       "pasos": [
         {
           "hito": "h-saldo-1852",
-          "ancla_voz": "hubo dos fechas límite para aprobar reclamos.",
+          "ancla_voz": "hubo dos fechas límite para aprobar reclamos",
           "nota": "Se recupera el año. Los plazos entran uno a uno y la pila vuelve cuando se oye su importe.",
-          "fuente": "Quiroz, p. 170."
+          "fuente": "Quiroz, p. 170.",
+          "frase_guion": "En mil ochocientos cincuenta y dos hubo dos fechas límite para aprobar reclamos, una en junio y otra en octubre."
         },
         {
           "hito": "h-plazo-junio"
@@ -168,24 +188,28 @@
         },
         {
           "hito": "h-saldo-1851",
-          "ancla_voz": "cinco a veinticuatro millones de pesos.",
-          "nota": "Se ilumina la primera pila al oír «cinco»."
+          "ancla_voz": "Volvamos a la cuenta del comienzo: de cinco",
+          "nota": "Se ilumina la primera pila al oír «cinco».",
+          "frase_guion": "Volvamos a la cuenta del comienzo: de cinco a veinticuatro millones de pesos en vales."
         },
         {
           "hito": "h-saldo-1852",
-          "ancla_voz": "veinticuatro millones de pesos.",
+          "ancla_voz": "a veinticuatro millones de pesos en vales.",
           "nota": "Se ilumina la segunda pila. Este es el total al que Quiroz refiere sus porcentajes.",
-          "fuente": "Quiroz, pp. 170 y 172–173, n. 116."
+          "fuente": "Quiroz, pp. 170 y 172–173, n. 116.",
+          "frase_guion": "Volvamos a la cuenta del comienzo: de cinco a veinticuatro millones de pesos en vales."
         },
         {
           "hito": "h-grabado-torrico",
-          "ancla_voz": "El pie del grabado que acabamos de ver lo llama «Cabecilla de los consolidados»."
+          "ancla_voz": "Quiroz lo llama «Cabecilla de los consolidados».",
+          "frase_guion": "Al pie de aquel grabado, Quiroz lo llama «Cabecilla de los consolidados»."
         },
         {
           "hito": "h-reclamo-novoa",
-          "ancla_voz": "los reclamos de otros.",
+          "ancla_voz": "fue mucho mayor.",
           "nota": "El foco deja el acta de Torrico y vuelve al expediente de Novoa.",
-          "fuente": "Quiroz, pp. 171 y 174, nn. 112 y 120."
+          "fuente": "Quiroz, pp. 171 y 174, nn. 112 y 120.",
+          "frase_guion": "A su nombre se registraron veintitrés mil cien pesos en vales, pero su participación fue mucho mayor."
         }
       ]
     },
@@ -220,8 +244,9 @@
         },
         {
           "hito": "h-arreglo-londres",
-          "ancla_voz": "mil ochocientos cuarenta y nueve.",
-          "nota": "Vuelve el acuerdo que la misión de 1853 debía renegociar."
+          "ancla_voz": "aquel arreglo de mil ochocientos cuarenta y nueve.",
+          "nota": "Vuelve el acuerdo que la misión de 1853 debía renegociar.",
+          "frase_guion": "Esa casa había intervenido en aquel arreglo de mil ochocientos cuarenta y nueve."
         },
         {
           "hito": "h-mision-mendiburu"
@@ -240,7 +265,7 @@
         "ficha-acusacion"
       ],
       "ancla_voz": "acusado de conspiración y peculado.",
-      "frase_guion": "En mil ochocientos treinta y uno lo habían obligado a dejar el cargo, acusado de conspiración y peculado.",
+      "frase_guion": "En mil ochocientos treinta y uno había dejado la vicepresidencia, acusado de conspiración y peculado.",
       "escena": "ESC 4",
       "tramo": "t1",
       "fuente": "Quiroz, pp. 152–153, n. 66.",
@@ -275,7 +300,7 @@
         "vale-reconocido"
       ],
       "ancla_voz": "para ordenar la deuda interna.",
-      "frase_guion": "En el gobierno de Ramón Castilla se dio la ley de mil ochocientos cincuenta para ordenar la deuda interna.",
+      "frase_guion": "En mil ochocientos cincuenta, el gobierno de Ramón Castilla dio una ley para ordenar la deuda interna.",
       "escena": "ESC 1",
       "tramo": "t2",
       "fuente": "Quiroz, pp. 169–170, n. 111. El Peruano, n.º 23.",
@@ -290,8 +315,8 @@
       "piezas": [
         "pila-cinco-millones"
       ],
-      "ancla_voz": "cinco millones de pesos en deudas dentro del país.",
-      "frase_guion": "En mil ochocientos cincuenta y uno, el Perú reconocía cinco millones de pesos en deudas dentro del país.",
+      "ancla_voz": "pasó de cinco",
+      "frase_guion": "En un año, la deuda que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos.",
       "escena": "ESC 0",
       "tramo": "t2",
       "fuente": "Quiroz, pp. 170 y 172.",
@@ -323,13 +348,14 @@
         "echenique",
         "cuadro-a7"
       ],
-      "ancla_voz": "Tomemos el gobierno de Echenique.",
+      "ancla_voz": "La cuenta abarca todo el gobierno de Echenique",
       "escena": "ESC 6",
       "tramo": "t2",
       "fuente": "Quiroz, pp. 550–551, cuadro A.7, fila 5, y pp. 553–554.",
       "rotulo": "COSTO DE LA CORRUPCIÓN",
       "barra": "GOBIERNO DE ECHENIQUE",
-      "nota": "La barra se abre en la escena 6, una vez oídos ambos años. Las dos escalas comparan el mismo costo del gobierno con el gasto público y con el PBI."
+      "nota": "La barra se abre en la escena 6, una vez oídos ambos años. Las dos escalas comparan el mismo costo del gobierno con el gasto público y con el PBI.",
+      "frase_guion": "La cuenta abarca todo el gobierno de Echenique, no solo la consolidación."
     },
     {
       "id": "h-testimonio-clay",
@@ -340,8 +366,8 @@
         "clay",
         "carta-clay-webster"
       ],
-      "ancla_voz": "Clay dejó por escrito cómo interpretaban ese apuro las casas del guano.",
-      "frase_guion": "El diplomático estadounidense Clay dejó por escrito cómo interpretaban ese apuro las casas del guano.",
+      "ancla_voz": "según el diplomático estadounidense Randolph Clay",
+      "frase_guion": "Y según el diplomático estadounidense Randolph Clay, los comerciantes que vendían el guano se ganaban al nuevo presidente con préstamos personales.",
       "escena": "ESC 1",
       "tramo": "t2",
       "fuente": "Quiroz, p. 168, n. 108.",
@@ -356,8 +382,8 @@
       "piezas": [
         "pila-veinticuatro-millones"
       ],
-      "ancla_voz": "veinticuatro millones.",
-      "frase_guion": "Un año después, en mil ochocientos cincuenta y dos, reconocía veinticuatro millones.",
+      "ancla_voz": "a veinticuatro millones de pesos.",
+      "frase_guion": "En un año, la deuda que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos.",
       "escena": "ESC 0",
       "tramo": "t2",
       "fuente": "Quiroz, pp. 170 y 172.",
@@ -391,8 +417,8 @@
         "elias",
         "ficha-fuera-de-plazo"
       ],
-      "ancla_voz": "el plazo para aprobar el reclamo de Novoa ya había vencido.",
-      "frase_guion": "El presidente Echenique le dijo en persona a Elías que el plazo para aprobar el reclamo de Novoa ya había vencido.",
+      "ancla_voz": "el plazo de ese reclamo ya había vencido.",
+      "frase_guion": "Echenique le dijo en persona a Elías que el plazo de ese reclamo ya había vencido.",
       "escena": "ESC 3",
       "tramo": "t2",
       "fuente": "Quiroz, p. 171, n. 112.",
@@ -441,8 +467,8 @@
         "carta-la-fuente-enero",
         "vales-carrion-albertini"
       ],
-      "ancla_voz": "La Fuente le escribió al ministro de Hacienda, Manuel de Mendiburu.",
-      "frase_guion": "En enero de mil ochocientos cincuenta y dos, La Fuente le escribió al ministro de Hacienda, Manuel de Mendiburu.",
+      "ancla_voz": "le escribió al ministro de Hacienda, Manuel de Mendiburu.",
+      "frase_guion": "En enero de mil ochocientos cincuenta y dos le escribió al ministro de Hacienda, Manuel de Mendiburu.",
       "escena": "ESC 4",
       "tramo": "t2",
       "fuente": "Quiroz, pp. 174–175, n. 121. AHRA, MEN 54, n.os 27–28.",
@@ -457,8 +483,8 @@
       "piezas": [
         "plazo-junio"
       ],
-      "ancla_voz": "junio.",
-      "frase_guion": "Una cayó en junio.",
+      "ancla_voz": "una en junio",
+      "frase_guion": "En mil ochocientos cincuenta y dos hubo dos fechas límite para aprobar reclamos, una en junio y otra en octubre.",
       "escena": "ESC 5",
       "tramo": "t2",
       "fuente": "Quiroz, p. 170.",
@@ -474,7 +500,7 @@
         "carta-la-fuente-junio",
         "saldo-carrion"
       ],
-      "ancla_voz": "En junio, La Fuente volvió a escribirle al mismo ministro.",
+      "ancla_voz": "En junio, La Fuente volvió a escribirle.",
       "escena": "ESC 4",
       "tramo": "t2",
       "fuente": "Quiroz, p. 175, continuación de la n. 121. AHRA, MEN 54, n.os 27–28.",
@@ -506,8 +532,8 @@
       "piezas": [
         "plazo-octubre"
       ],
-      "ancla_voz": "octubre.",
-      "frase_guion": "La otra, en octubre.",
+      "ancla_voz": "otra en octubre.",
+      "frase_guion": "En mil ochocientos cincuenta y dos hubo dos fechas límite para aprobar reclamos, una en junio y otra en octubre.",
       "escena": "ESC 5",
       "tramo": "t2",
       "fuente": "Quiroz, p. 170.",
@@ -524,7 +550,7 @@
         "pliego-lima-londres"
       ],
       "ancla_voz": "lo envió a Londres con dos encargos.",
-      "frase_guion": "En mil ochocientos cincuenta y tres, Echenique lo envió a Londres con dos encargos.",
+      "frase_guion": "En mil ochocientos cincuenta y tres lo envió a Londres con dos encargos.",
       "escena": "ESC 7",
       "tramo": "t2",
       "fuente": "Quiroz, p. 179 y n. 139.",
@@ -541,7 +567,7 @@
         "periodico-el-comercio"
       ],
       "ancla_voz": "publicó dos cartas dirigidas a Echenique.",
-      "frase_guion": "En agosto de mil ochocientos cincuenta y tres publicó dos cartas dirigidas a Echenique.",
+      "frase_guion": "Lo sabemos por el propio Elías, que en agosto de mil ochocientos cincuenta y tres publicó dos cartas dirigidas a Echenique.",
       "escena": "ESC 3",
       "tramo": "t2",
       "fuente": "Quiroz, p. 172, n. 114 y p. 171, n. 112.",
@@ -556,7 +582,7 @@
       "piezas": [
         "segunda-carta-elias"
       ],
-      "ancla_voz": "En la segunda contó el caso.",
+      "ancla_voz": "En la segunda contó el caso de Novoa.",
       "escena": "ESC 3",
       "tramo": "t2",
       "fuente": "Quiroz, p. 171, n. 112.",
@@ -572,7 +598,7 @@
         "decreto-huancayo"
       ],
       "ancla_voz": "dos años después del reclamo.",
-      "frase_guion": "Se abolió en mil ochocientos cincuenta y cuatro, dos años después del reclamo.",
+      "frase_guion": "En el Perú la esclavitud todavía era legal: se abolió en mil ochocientos cincuenta y cuatro, dos años después del reclamo.",
       "escena": "ESC 3",
       "tramo": "t2",
       "fuente": "Quiroz, p. 181. [EXT] Decreto de Huancayo, art. 1 y data final, p. 1.",
@@ -588,8 +614,8 @@
       "piezas": [
         "grabado-candido-torrico"
       ],
-      "ancla_voz": "un grabado de Lima retrató a Torrico en una carroza.",
-      "frase_guion": "En mil ochocientos cincuenta y cinco, un grabado de Lima retrató a Torrico en una carroza.",
+      "ancla_voz": "un grabado de Lima retrató a Torrico en una carroza",
+      "frase_guion": "En mil ochocientos cincuenta y cinco, un grabado de Lima retrató a Torrico en una carroza tirada por gallinazos.",
       "escena": "ESC 4",
       "tramo": "t2",
       "fuente": "Quiroz, p. 159, fig. 3. Cándido, Adefesios, Lima, grabado n.º 2.",
@@ -605,7 +631,7 @@
         "vindicacion-echenique"
       ],
       "ancla_voz": "Echenique publicó su defensa.",
-      "frase_guion": "En mil ochocientos cincuenta y cinco, ya fuera de la presidencia, Echenique publicó su defensa.",
+      "frase_guion": "En mil ochocientos cincuenta y cinco, Echenique publicó su defensa.",
       "escena": "ESC 6",
       "tramo": "t2",
       "fuente": "Quiroz, p. 173, n. 117 y p. 551, cuadro A.7.",
@@ -636,7 +662,7 @@
         "libro-deuda-defraudada"
       ],
       "ancla_voz": "publicó el libro que dio nombre a este episodio",
-      "frase_guion": "En mil novecientos ochenta y siete publicó el libro que dio nombre a este episodio, La deuda defraudada.",
+      "frase_guion": "En mil novecientos ochenta y siete publicó el libro que dio nombre a este episodio, *La deuda defraudada*.",
       "escena": "ESC 7",
       "tramo": "t3",
       "fuente": "Quiroz, p. 171, n. 113. Cueto, prólogo, p. 17.",
@@ -648,22 +674,17 @@
     {
       "escena": "ESC 1",
       "fecha": "Guerra de independencia",
-      "ancla_voz": "Durante la guerra de independencia hubo expropiaciones y préstamos forzosos.",
+      "ancla_voz": "deudas de la guerra de independencia",
       "fuente": "Quiroz, p. 169.",
-      "nota": "El ganado del párrafo anterior es el ejemplo con el que el guion explica el reclamo."
+      "nota": "El ganado del párrafo anterior es el ejemplo con el que el guion explica el reclamo.",
+      "frase_guion": "Eran reclamos, los papeles con los que la gente le cobraba al Estado deudas de la guerra de independencia, y a veces de la colonia."
     },
     {
       "escena": "ESC 1",
       "fecha": "Fines de la colonia",
-      "ancla_voz": "También quedaban deudas con particulares desde fines de la colonia.",
-      "fuente": "Quiroz, p. 169 y prólogo de Cueto, pp. 17–18."
-    },
-    {
-      "escena": "ESC 1",
-      "fecha": "Décadas de 1830 y 1840",
-      "ancla_voz": "Hubo comerciantes con mejor suerte.",
-      "fuente": "Quiroz, p. 169.",
-      "nota": "La fuente ubica en estas décadas los préstamos de emergencia de ciertos comerciantes."
+      "ancla_voz": "y a veces de la colonia.",
+      "fuente": "Quiroz, p. 169 y prólogo de Cueto, pp. 17–18.",
+      "frase_guion": "Eran reclamos, los papeles con los que la gente le cobraba al Estado deudas de la guerra de independencia, y a veces de la colonia."
     },
     {
       "escena": "ESC 1",
@@ -682,16 +703,18 @@
     {
       "escena": "ESC 4",
       "fecha": "Durante la consolidación",
-      "ancla_voz": "El registro oficial ofrece un tercer dato.",
+      "ancla_voz": "varios coroneles hicieron de intermediarios.",
       "fuente": "Quiroz, pp. 174–175, nn. 121–123.",
-      "nota": "La lista distingue los vales otorgados a La Fuente, Rivas, Saco, Coz y Tristán. Las cartas de enero y junio tienen sus propias fechas."
+      "nota": "La lista distingue los vales otorgados a La Fuente, Rivas, Saco, Coz y Tristán. Las cartas de enero y junio tienen sus propias fechas.",
+      "frase_guion": "Bajo la influencia de Torrico, sobre todo, varios coroneles hicieron de intermediarios."
     },
     {
       "escena": "ESC 6",
       "fecha": "Años después de la consolidación",
-      "ancla_voz": "¿Quién tenía los vales unos años después?",
+      "ancla_voz": "Unos años después, los que faltaba pagar",
       "fuente": "Quiroz, p. 173.",
-      "nota": "Se trata de los vales todavía pendientes de pago."
+      "nota": "Se trata de los vales todavía pendientes de pago.",
+      "frase_guion": "Unos años después, los que faltaba pagar estaban casi todos en manos de unos cuantos comerciantes y especuladores."
     }
   ]
 }

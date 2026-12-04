@@ -107,6 +107,21 @@ La unidad de partida es el peso nominal. Q, p. 546, nota al cuadro A.3, equipara
 - **[VERIFICAR] Imágenes de archivo.** Licencia y edad del retrato de Mendiburu, ámbito de la licencia del retrato de Elías, procedencia del retrato de Tristán, crédito del fotógrafo de referencia para el medallón de Quiroz y condiciones de la BNP si se solicita el grabado en alta resolución. Las fichas originales de identificación figuran en el historial de este archivo. El mapa y la carga de Chincha pueden representarse con las evidencias de la escena 1. El detalle histórico de un muelle específico sigue pendiente si se usa esa imagen.
 - **[VERIFICAR] Eventual revisión nominal del expediente de Novoa por la Junta de Examen Fiscal.** Las fuentes cotejadas permiten documentar la actuación general de la Junta, pero no individualizan el expediente de Novoa. El guion solo refiere la reacción del gobierno a las denuncias y usa CONTINÚA como enlace narrativo.
 
+<a id="anadidos-v5"></a>
+
+### Añadidos de la v5 (4 de diciembre de 2026)
+
+El [guion v5](guion-v5.md) no trae datos de archivo nuevos: usa los de este bloque. Entran cuatro frases nuevas, que se apoyan así. Cotejadas en `bibliografia/quiroz-2013-texto/Texto_extraido_por_pagina.txt`.
+
+| Frase de la v5 | Apoyo | Tipo |
+|---|---|---|
+| «No fue un caso suelto.» (ESC 0) | Q, p. 171: el de Novoa fue un negocio «que no fue la única operación de reclamo en la cual actuó como intermediario» Elías; Q, p. 170: «Una última oleada de reconocimiento de deudas tuvo lugar en los escasos meses previos a las fechas límites de junio y octubre de 1852, cuando se procesaron los expedientes más fraudulentos». | fuente |
+| «De cada cinco pesos aprobados, le habría tocado menos de uno.» (ESC 3) | 180 000 ÷ 948 500 = 0,19. Los 180 000 son la estimación de Quiroz, n. 113 («probablemente recibió alrededor de 180.000 pesos en vales»); por eso la voz dice «le habría tocado». | cálculo nuestro |
+| «La palabra venía de la consolidación y terminó señalando a los vinculados con la corrupción o el robo político.» (ESC 5) | Q, p. 174: «se les conoció también como los consolidados, un término usado extensamente en ese entonces para denotar a personas vinculadas a la corrupción o robo políticos». Que el nombre venga de la operación de consolidación es el parentesco de las dos palabras; el libro no lo explica. | [INF] |
+| «Entonces, parte de la deuda que se infló en Lima iba a cruzar el mar.» (ESC 7) | Q, p. 172: de los vales, «alrededor del 50 por ciento se convirtió en deuda externa». En pantalla, `≈ 50 %`. | fuente |
+
+Además, la v5 da el nombre de **Randolph Clay** en la voz (ESC 1). Q, p. 168: «Según el diplomático estadounidense J. Randolph Clay, los consignatarios se aprovechaban de dichas circunstancias para "asegurar la influencia del nuevo presidente mediante préstamos personales"». La voz dice «los comerciantes que vendían el guano» por «consignatarios», que no se presenta.
+
 ---
 
 <a id="bloque-c-v4"></a>
@@ -308,6 +323,8 @@ Las 2.283 palabras se cotejaron en las ocho pistas. El informe identifica la tom
 **Música de Suno.** Se conservaron las cinco composiciones del episodio 3 y el tema común escritos para la biblioteca del canal. El documento del episodio recoge los campos STYLE y LYRICS, la función musical y la duración deseada. La generación y elección de los WAV corresponden a Gerson. **[VERIFICAR] Uso comercial de cada toma seleccionada.** Al recibirla, registrar aquí el nombre del archivo, enlace de Suno, fecha de generación y plan de la cuenta en esa fecha. [Prompts de Suno](musica_suno_v4.md) · [Biblioteca de la serie](../../musica/prompts-suno-ep1-a-ep4.md)
 
 **Efectos y ambientes de Higgsfield.** Se generaron expresamente para este episodio con Mirelo. La mesa, las islas de Chincha, el trabajo con pala, los roces de los expedientes, la pluma, el reloj, el sello, la grava y las mascotas son recreaciones sonoras. Los 18 efectos proceden de 18 tomas. Cada uno de los dos ambientes combina dos tomas de 30 s. Para cada fuente, el banco guarda el prompt literal, el identificador de generación, la fecha y la huella del archivo. Los 20 MP3 de montaje son archivos de audio pequeños del episodio. **[VERIFICAR] Licencia comercial de los efectos y ambientes de Higgsfield/Mirelo para su publicación en YouTube.** [Archivos, prompts y procedencia](sonido_v4.json)
+
+**Efectos y ambiente nuevos (4 de diciembre de 2026).** Generados en Higgsfield con Mirelo (`mirelo_text_to_audio`) para este episodio: 14 efectos en `public/videos/003-la-deuda-defraudada/sonido/higgsfield/e3-*.mp3` (el golpe de los vales que se vuelven deuda, el sello de aprobación, la pila, los vales que se cuentan y se amontonan, el ganado, la carroza del grabado, el cigarro, el periódico, la campanilla y los pasos del gato) y un ambiente compartido de la serie, `public/compartido/audio/ambiente/higgsfield/15-congreso-lima-1850.mp3` (registrado en `bucles.json`). Son recreaciones sonoras, no grabaciones de época. Además, cuatro copias `-limpio` de efectos de ChatGPT (pasa-altos que quita la corriente continua; los originales no se tocaron). Job de cada uno, prompt literal, tramo, tratamiento y medidas: [recursos_sonido_2026-12-04.md](recursos_sonido_2026-12-04.md) §3. **[VERIFICAR] Términos de Higgsfield para el uso comercial en YouTube de las salidas de Mirelo (plan de la cuenta: «ultra» al 4 de diciembre de 2026, según `balance`).** No se usó el catálogo de Epidemic Sound; si el montaje usa efectos compartidos que vienen de ese catálogo (monedas, cadena, lentes, clics, tono de sala), **[VERIFICAR]** su licencia y la regla de una descarga por video (§5 de ese documento).
 
 ---
 
@@ -676,3 +693,37 @@ recortes de época en semitono y marcos de foto, cuando se hagan, con su origen 
 como los demás generados). El gallinazo y el cigarro, recortados del grabado de 1855: misma licencia que el grabado (dominio
 público; la copia es la del libro, Q, entre pp. 158–159). Tristán va con `medallon-tristan.png` (no con la silueta de anciano);
 La Fuente, con `medallon-la-fuente.png` (Courret, vejez), y sale el [VERIFICAR] sobre Drexel.
+
+## «Gratitud de los gallinazos»: readaptación y animación (4 de diciembre de 2026)
+
+Pedido de Gerson: pasar la litografía de 1855 a nuestro estilo y darle vida. Detalle, jobs y prompts en
+`gallinazos_2026-12-04.md`; archivos en `public/videos/003-la-deuda-defraudada/imagenes/gallinazos/` (fuera de git, R2).
+
+| Archivo | Origen | Licencia |
+|---|---|---|
+| `grabado-1855-gratitud-de-los-gallinazos.png` (fuente de todo lo de abajo) | Cándido, *Adefesios*, Lima, L. Williez, 1855, n.º 2, BNP; reproducido en Q, fig. 3, entre pp. 158–159 | **Dominio público** (ver «Grabados de época») |
+| `gallinazos-readaptacion-4k.png` / `-1080.png` | Higgsfield `gpt_image_2_6`, job `4cf4bca6-2d17-42b4-b31c-a4bdbea1e028`, con la litografía y dos piezas del Ep. 1 como referencia | Generado: [VERIFICAR] términos de Higgsfield |
+| `gallinazos-1-transicion-8s.mp4` | Montaje propio (`gallinazos_transicion.py`) de la litografía y la readaptación | Lo de la litografía, dominio público; lo demás, como la readaptación [VERIFICAR] |
+| `gallinazos-2-animacion-15s.mp4` | Higgsfield `seedance_2_5`, job `72a7a413-f8c4-4254-a582-90e08df13623`, desde la readaptación | Generado: [VERIFICAR] términos de Higgsfield |
+| `gallinazos-completo-23s.mp4` y `variantes/` | Las anteriores unidas; variantes descartadas con su job en el registro | Como sus partes |
+
+La readaptación conserva lo que muestra el grabado (carroza, paraguas, cigarro, gallinazos enjaezados, bandada, carroña) y
+no agrega personajes ni texto; la cara es la de la caricatura de Cándido, no la del retrato de Torrico. La animación solo
+mueve lo que el grabado ya muestra (los gallinazos tiran, el humo sube, Torrico fuma). Es una **recreación**: si se monta
+con el pie histórico, el rótulo de la fila de anclas (CÁNDIDO · ADEFESIOS · LIMA, 1855 · BNP) va en el tramo de la
+litografía original; sobre la readaptación y la animación corresponde `RECREACIÓN`. El rojo es solo la brasa del cigarro.
+
+## Recursos v5: rehechos de la auditoría y más cuadros (4 de diciembre de 2026)
+
+El detalle, los jobs y las medidas están en `recursos_v5.md`; los prompts completos, en `prompts_v5.json`. Los archivos
+están en R2, no en git.
+
+| Archivos | Origen | Licencia |
+|---|---|---|
+| `compartido/imagenes/expediente/expresiones/v7/{torrico,elias,mendiburu,tristan,quiroz,la-fuente,echenique,castilla,clay}/…` (64 bustos) | Higgsfield `gpt_image_2_6`, con referencia de estilo del Ep. 1 y el retrato del personaje (Commons o Higgsfield) como referencia de identidad | Generado: [VERIFICAR] términos de Higgsfield |
+| `compartido/imagenes/expediente/figuras/v7/<accion>/…` (15 ciclos) | Higgsfield `gpt_image_2_6`, con figuras del Ep. 1 como referencia de estilo | Generado: [VERIFICAR] términos de Higgsfield |
+| `videos/003-la-deuda-defraudada/imagenes/v5/{siluetas,utileria,fondos}/…` | Higgsfield `gpt_image_2_6`. Las siluetas de Coz llevan un retoque por programa (`recortar_v5.py`) | Generado: [VERIFICAR] términos de Higgsfield |
+| `compartido/imagenes/expediente/hojas/v7/ep3-*.png` (hojas originales y descartadas) | Higgsfield `gpt_image_2_6` | Generado: [VERIFICAR] términos de Higgsfield |
+
+Todo lo anterior es **recreación**: no son imágenes de época. Los retratos de Commons solo se usaron como referencia de
+identidad, y su licencia está en «Retratos».
