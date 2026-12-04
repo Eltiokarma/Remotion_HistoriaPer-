@@ -1,6 +1,8 @@
 # Estado del banco editorial
 
-**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 100 de 100.
+**Última actualización:** 4 de diciembre de 2026. **Fichas de selección cotejadas:** 100 de 100.
+
+Estas fichas no son las investigaciones de 8–10 páginas. La serie de textos de fondo y su avance comprobado están en [Monografías](monografias/README.md).
 
 El [temario original](temario-anterior.md) conserva el punto de partida. El [método](metodo.md) explica el criterio para sumar una ficha a este índice. Si una cifra o atribución cambia después de un nuevo cotejo, se corrige el expediente y se registra el cambio en su acta.
 
