@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **103** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **106** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -159,6 +159,9 @@ gantt
   Ep. 3 · Voz final de la v6 (ElevenLabs v4, toma B) :done, e3vozv6, 2026-12-04, 1d
   Serie · Skill producir-episodio (agentes en paralelo) :done, serieskillproducirepisodio, 2026-12-04, 1d
   Ep. 3 · animatic A2 arbitraje visual aplicado a las muestras A (0-120 s) y B (236-356 s) :done, e3animatica2arbitrajevisual, 2026-12-04, 1d
+  Ep. 3 · Música y sonido montados sobre la voz final :done, e3sonidomontaje, 2026-12-04, 1d
+  Ep. 3 · Cinco auditorías visuales del animatic A1 y árbitro :done, e3auditoriavisuala1, 2026-12-04, 1d
+  Ep. 3 · Dos muestras de 2 minutos (< 40 MB) :done, e3muestras2min, 2026-12-04, 1d
 ```
 
 Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado).
@@ -1055,6 +1058,27 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Decisiones de Gerson pendientes aplicadas de forma provisional (ver el informe). Sin video completo renderizado.
   - Evidencia: [003-la-deuda-defraudada/animatic_a2_2026-12-04.md](historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md) · [ep3-a2/hojaA.jpg](historia/out/ep3-a2/hojaA.jpg) · [ep3-a2/hojaB.jpg](historia/out/ep3-a2/hojaB.jpg)
+- [x] **Ep. 3 · Música y sonido montados sobre la voz final** `e3-sonido-montaje` — ✅ hecho
+  - Entregable: Bloque audio en las 8 escenas, medido con mezcla_audio.
+  - Depende de: `e3-voz-v6`
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Medido, no escuchado: −15,9 LUFS, música 21–23 dB bajo la voz (CLAUDE §6 pide 12–18: decisión de Gerson).
+  - Evidencia: [003-la-deuda-defraudada/sonido_a1_2026-12-04.md](historia/videos/003-la-deuda-defraudada/sonido_a1_2026-12-04.md) · [003-la-deuda-defraudada/musica_construir.py](historia/videos/003-la-deuda-defraudada/musica_construir.py) · [003-la-deuda-defraudada/sonido_construir.py](historia/videos/003-la-deuda-defraudada/sonido_construir.py)
+- [x] **Ep. 3 · Cinco auditorías visuales del animatic A1 y árbitro** `e3-auditoria-visual-a1` — ✅ hecho
+  - Entregable: Diseño, color, estructura, multimedia, dirección y arbitraje con lista de cambios.
+  - Depende de: `e3-voz-v6`
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Cinco preguntas para Gerson en el arbitraje.
+  - Evidencia: [003-la-deuda-defraudada/arbitraje_visual_2026-12-04.md](historia/videos/003-la-deuda-defraudada/arbitraje_visual_2026-12-04.md)
+- [x] **Ep. 3 · Dos muestras de 2 minutos (< 40 MB)** `e3-muestras-2min` — ✅ hecho
+  - Entregable: Muestra A 0:00–2:00 y B 3:56–5:56, 1440×810, ≈ 35,6 MB cada una.
+  - Depende de: `e3-animatic-a2-arbitraje-visual`, `e3-sonido-montaje`
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R 886 s en contenedor de la sesión · tokens ¿?
+  - Nota: Render por tramos a escala 0,75: A 390 s, B 496 s (suma de tiempos.txt). Mezcla −15,8 y −15,9 LUFS; silencio de Novoa medido 1,5 s bajo −50 dB. Archivos (fuera de git): historia/out/ep3-muestra-A-gancho-0000-0200.mp4 y ep3-muestra-B-cuatro-manos-novoa-0356-0556.mp4.
+  - Evidencia: [003-la-deuda-defraudada/animatic_a2_2026-12-04.md](historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md) · [scripts/render_tramos.sh](historia/scripts/render_tramos.sh)
 
 ## Máquinas
 

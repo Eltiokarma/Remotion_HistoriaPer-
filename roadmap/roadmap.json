@@ -3743,6 +3743,88 @@
         "maquina": "contenedor"
       },
       "nota": "Decisiones de Gerson pendientes aplicadas de forma provisional (ver el informe). Sin video completo renderizado."
+    },
+    {
+      "id": "e3-sonido-montaje",
+      "fase": "e2",
+      "titulo": "Ep. 3 · Música y sonido montados sobre la voz final",
+      "entregable": "Bloque audio en las 8 escenas, medido con mezcla_audio.",
+      "estado": "hecho",
+      "depende_de": [
+        "e3-voz-v6"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/sonido_a1_2026-12-04.md",
+        "historia/videos/003-la-deuda-defraudada/musica_construir.py",
+        "historia/videos/003-la-deuda-defraudada/sonido_construir.py"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Medido, no escuchado: −15,9 LUFS, música 21–23 dB bajo la voz (CLAUDE §6 pide 12–18: decisión de Gerson)."
+    },
+    {
+      "id": "e3-auditoria-visual-a1",
+      "fase": "e2",
+      "titulo": "Ep. 3 · Cinco auditorías visuales del animatic A1 y árbitro",
+      "entregable": "Diseño, color, estructura, multimedia, dirección y arbitraje con lista de cambios.",
+      "estado": "hecho",
+      "depende_de": [
+        "e3-voz-v6"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/arbitraje_visual_2026-12-04.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Cinco preguntas para Gerson en el arbitraje."
+    },
+    {
+      "id": "e3-muestras-2min",
+      "fase": "e2",
+      "titulo": "Ep. 3 · Dos muestras de 2 minutos (< 40 MB)",
+      "entregable": "Muestra A 0:00–2:00 y B 3:56–5:56, 1440×810, ≈ 35,6 MB cada una.",
+      "estado": "hecho",
+      "depende_de": [
+        "e3-animatic-a2-arbitraje-visual",
+        "e3-sonido-montaje"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md",
+        "historia/scripts/render_tramos.sh"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 886,
+        "maquina": "contenedor de la sesión"
+      },
+      "nota": "Render por tramos a escala 0,75: A 390 s, B 496 s (suma de tiempos.txt). Mezcla −15,8 y −15,9 LUFS; silencio de Novoa medido 1,5 s bajo −50 dB. Archivos (fuera de git): historia/out/ep3-muestra-A-gancho-0000-0200.mp4 y ep3-muestra-B-cuatro-manos-novoa-0356-0556.mp4."
     }
   ]
 }
