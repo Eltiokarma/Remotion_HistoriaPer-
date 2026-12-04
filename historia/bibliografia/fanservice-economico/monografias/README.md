@@ -2,7 +2,7 @@
 
 Los textos de esta carpeta son monografías, no las [fichas de selección de temas](../estado.md). La meta es 100 monografías en Markdown, cada una con 8–10 páginas de cuerpo sin contar bibliografía ni acta, con investigación documental y dos lecturas. **Los únicos trabajos que cuentan son los que aparecen en la tabla de entregas.** El banco de fichas no suma al total de esta etapa.
 
-**Total verificado: 31 de 100 monografías.**
+**Total verificado: 33 de 100 monografías.**
 
 ## Primera tanda
 
@@ -48,6 +48,8 @@ La prueba de extensión usa papel A4, márgenes de 2,5 cm, Times de 12 puntos, i
 | FEH082 | [Del corral de la pampa al mostrador británico](082-carne-frio.md) | 9 | [Acta](revision/FEH082.md) |
 | FEH083 | [El frasco de Fray Bentos](083-frasco-fray-bentos.md) | 10 | [Acta](revision/FEH083.md) |
 | FEH084 | [Yacyretá y la distancia entre la casa y el trabajo](084-yacyreta-mudanza-trabajo.md) | 10 | [Acta](revision/FEH084.md) |
+| FEH085 | [Del yerbal fiscal a la yerba Flor de Lis](085-yerba-fiscal-marca.md) | 10 | [Acta](revision/FEH085.md) |
+| FEH086 | [Las ocho horas y el reloj de los trabajadores uruguayos](086-ocho-horas.md) | 10 | [Acta](revision/FEH086.md) |
 
 ## Temario y trabajo anterior
 
