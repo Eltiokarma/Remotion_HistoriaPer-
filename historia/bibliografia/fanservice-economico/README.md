@@ -9,6 +9,7 @@ La investigación sigue el rastro de un recurso, un trabajo o un pago hasta las 
 - [Los cien títulos anteriores](temario-anterior.md) conservan la numeración del borrador. Eran propuestas para investigar, no conclusiones que haya que defender.
 - [Método de investigación y revisión](metodo.md) explica qué cuenta como ficha cotejada.
 - [Biblioteca de partida](biblioteca.md) separa fuentes generales de archivos que pueden sostener una afirmación concreta.
+- [Primeros videos sugeridos](primeros-videos.md) propone por dónde empezar y cuándo dividir una investigación.
 - [Estado y siguiente paso](estado.md) indica qué se publicó y desde dónde se retoma el trabajo.
 
 La serie peruana de Quiroz y los episodios en producción conservan sus propios guiones y fuentes. Este directorio los enlaza cuando son útiles; no sustituye esos documentos ni vuelve a contar el mismo argumento como otro video.

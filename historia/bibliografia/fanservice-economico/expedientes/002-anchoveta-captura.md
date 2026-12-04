@@ -1,4 +1,4 @@
-# FEH002. ¿Cómo se agota una pesquería que todavía descarga pescado?
+# FEH002. ¿Cómo entró en crisis una pesquería que todavía descargaba pescado?
 
 **Costa peruana · 1970–1973**
 
@@ -8,7 +8,7 @@ Una fábrica cuenta las toneladas que llegan al muelle; esa cifra no dice cuánt
 
 - Una revisión publicada por la FAO recoge 12,4 millones de toneladas métricas para la captura peruana de anchoveta en 1970 y menos de dos millones en 1973 [1]. Se trata de capturas reportadas oficialmente, no de estimaciones de biomasa.
 - La FAO identifica dos causas principales: el esfuerzo pesquero elevado y El Niño, que afectó la llegada de peces jóvenes a la población explotada [2]. Un estudio histórico de los informes técnicos muestra que el propio cálculo de cuánto se podía pescar también fue disputado [3, pp. 406–409].
-- El mecanismo importa a una tripulación, a una fábrica de harina y a su puerto por la misma razón: si caen las entregas, la capacidad instalada no asegura jornadas ni compras de materia prima. La ficha no mide cuántos empleos se perdieron.
+- Para la FAO, la falta de una reducción adecuada de la presión pesquera agravó y prolongó el descenso [2]. El mecanismo importa a una tripulación, a una fábrica de harina y a su puerto por la misma razón: si caen las entregas, la capacidad instalada no asegura jornadas ni compras de materia prima. La ficha no mide cuántos empleos se perdieron.
 
 **Hipótesis comprobable.** En el puerto con mayor conversión a harina, las jornadas remuneradas seguían más de cerca el tonelaje industrial que en un puerto con otras pesquerías. Comparar planillas, desembarques por especie y días de veda de dos puertos; que ambos tengan la misma dependencia laboral debilitaría la hipótesis.
 

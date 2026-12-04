@@ -1,4 +1,4 @@
-# FEH003. ¿Qué le conviene vender a una mina cuando llega el tren?
+# FEH003. Con la llegada del tren, ¿vender mineral o fundirlo cerca de la mina?
 
 **Sierra central, Perú · fines del siglo XIX y comienzos del XX**
 

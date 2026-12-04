@@ -2,7 +2,7 @@
 
 **Putumayo, entonces en disputa entre Perú y Colombia · 1910–1912**
 
-Un comprador puede entregar bienes antes de recibir lo que ha encargado. En las operaciones del Putumayo investigadas por Roger Casement, los encargados de la compañía entregaban bienes que el trabajador indígena no podía rechazar y exigir luego caucho para saldar la cuenta [1]. La obligación se entiende mirando quién podía decidir si aceptaba el intercambio.
+Un comprador puede entregar bienes antes de recibir lo que ha encargado. En las operaciones del Putumayo investigadas por Roger Casement, los encargados de la compañía entregaban bienes que el trabajador indígena no podía rechazar. Luego le exigían caucho para saldar la cuenta que ellos mismos controlaban [1]. La obligación se entiende mirando quién podía decidir si aceptaba el intercambio.
 
 ## Qué sostiene la evidencia
 

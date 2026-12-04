@@ -1,13 +1,13 @@
 # Estado del banco editorial
 
-**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 20 de 100.
+**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 30 de 100.
 
 El [temario original](temario-anterior.md) conserva el punto de partida. El [método](metodo.md) explica el criterio para sumar una ficha a este índice. Si una cifra o atribución cambia después de un nuevo cotejo, se corrige el expediente y se registra el cambio en su acta.
 
 | IDs | Bloque | Cotejados |
 | --- | --- | ---: |
-| 001–020 | Andes | 5/20 |
-| 021–040 | Brasil y Amazonía oriental | 0/20 |
+| 001–020 | Andes | 10/20 |
+| 021–040 | Brasil y Amazonía oriental | 5/20 |
 | 041–060 | México y Centroamérica | 5/20 |
 | 061–080 | Caribe | 10/20 |
 | 081–100 | Cono Sur | 0/20 |
@@ -15,10 +15,20 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 ## Expedientes cotejados
 
 - [FEH001. ¿Quién escoge dónde termina el tren de Puno?](expedientes/001-estacion-puno.md)
-- [FEH002. ¿Cómo se agota una pesquería que todavía descarga pescado?](expedientes/002-anchoveta-captura.md)
-- [FEH003. ¿Qué le conviene vender a una mina cuando llega el tren?](expedientes/003-arriero-mina-ferrocarril.md)
+- [FEH002. ¿Cómo entró en crisis una pesquería que todavía descargaba pescado?](expedientes/002-anchoveta-captura.md)
+- [FEH003. Con la llegada del tren, ¿vender mineral o fundirlo cerca de la mina?](expedientes/003-arriero-mina-ferrocarril.md)
 - [FEH004. El adelanto de mercancías que obligaba a entregar caucho](expedientes/004-caucho-deuda-putumayo.md)
 - [FEH005. Cuando el ingenio cambia de dueño, ¿quién decide qué hacer?](expedientes/005-hacienda-cooperativa-azucarera.md)
+- [FEH006. ¿Qué recibió Bolivia al nacionalizar las minas de estaño?](expedientes/006-comibol-balance-catavi.md)
+- [FEH007. ¿Qué se compra cuando se firma una concesión de agua?](expedientes/007-cochabamba-agua-contrato.md)
+- [FEH008. Cómo Bolivia abrió otro mercado para su gas](expedientes/008-gas-ducto-brasil-bolivia.md)
+- [FEH009. Cómo una enfermedad puso en riesgo las ventas del cacao ecuatoriano](expedientes/009-cacao-enfermedad-guayaquil.md)
+- [FEH010. ¿Por qué los cafeteros colombianos propusieron gravar su propio café?](expedientes/010-cafe-fondo-colombia.md)
+- [FEH021. Antes del tren, ¿cómo bajaba el café a Santos?](expedientes/021-cafe-camino-y-ferrocarril.md)
+- [FEH022. ¿Qué podía probar un papel sobre la propiedad de la tierra?](expedientes/022-tierra-declarar-no-es-comprar.md)
+- [FEH023. El caucho pagaba una deuda que empezaba antes de la primera cosecha](expedientes/023-caucho-cuenta-del-barracon.md)
+- [FEH024. ¿Podía Ford producir su propio caucho en la Amazonía?](expedientes/024-fordlandia-empresa-caucho.md)
+- [FEH025. ¿Cómo se repartieron los costos de construir Volta Redonda?](expedientes/025-acero-volta-redonda-vivienda.md)
 - [FEH041. México expropió el petróleo: ¿con qué pagaría los pozos?](expedientes/041-petroleo-expropiacion-mexico.md)
 - [FEH042. El precio del canal antes de que Panamá lo administrara](expedientes/042-panama-del-contrato-al-traspaso.md)
 - [FEH043. ¿Cuánto bosque salvó pagar por conservarlo?](expedientes/043-costa-rica-pagar-por-el-bosque.md)
