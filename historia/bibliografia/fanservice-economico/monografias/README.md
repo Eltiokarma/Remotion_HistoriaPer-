@@ -10,10 +10,10 @@ La prueba de extensión usa papel A4, márgenes de 2,5 cm, Times de 12 puntos, i
 | --- | --- | ---: |
 | FEH001 | [Quién decide el sitio de la estación de Puno](001-estacion-puno.md) | 8 |
 | FEH002 | [La crisis de la anchoveta peruana](002-anchoveta-captura.md) | 8 |
-| FEH024 | [Fordlândia y Belterra](024-fordlandia-empresa-caucho.md) | 9 |
+| FEH024 | [Fordlândia y Belterra](024-fordlandia-empresa-caucho.md) | 10 |
 | FEH041 | [La expropiación petrolera mexicana](041-petroleo-expropiacion-mexico.md) | 9 |
-| FEH078 | [La regalía venezolana de 1943 y la regla de 1948](078-petroleo-venezuela.md) | 8 |
-| FEH098 | [Las cuotas y los compradores de carne del pacto Roca–Runciman](098-roca-runciman-quince.md) | 9 |
+| FEH078 | [La regalía venezolana de 1943 y la regla de 1948](078-petroleo-venezuela.md) | 9 |
+| FEH098 | [Las cuotas y los compradores de carne del pacto Roca–Runciman](098-roca-runciman-quince.md) | 10 |
 
 [Acta de revisión de la primera tanda](acta-001.md).
 
@@ -23,9 +23,13 @@ La cola de trabajo conserva los identificadores del [banco FEH001–FEH100](../e
 
 En la revisión se localizaron, además, otra tabla de 100 temas con referencias sugeridas, cien consignas de investigación y borradores extensos en el proyecto histórico. No se encontró una carpeta anterior de los 100 temas en las ramas revisadas del repositorio. Quedan por recuperar y contrastar borradores sobre la economía de la Conquista, El Dorado, reformas borbónicas, deuda de la Independencia, finanzas de las primeras repúblicas, patrimonio de Bolívar, revolución de Haití y guano. Como son borradores, sus afirmaciones y bibliografías no cuentan como evidencia hasta cotejarlas. Se cotejarán con el banco para señalar si amplían un asunto o plantean uno distinto, sin sustituir IDs en silencio.
 
+## Un texto que se pueda leer por sí solo
+
+Antes de la primera sección del caso, incluye **«Antes de entrar al caso»**. Explica dónde y cuándo ocurre, cómo funcionaba el negocio o la institución antes del problema, quién podía decidir y qué concepto necesita el lector. Ofrece el antecedente en el propio texto, no mediante una remisión a otra monografía. Una entradilla no tiene que adelantar el desenlace ni repetir el inicio de la narración.
+
 ## Cómo continuar
 
-1. En el [índice de fichas](../estado.md), escoger el primer ID sin monografía, salvo que otra ficha inminente tenga documentación lista y aporte una pregunta igual de sólida. Después de la primera tanda, el primer ID pendiente es FEH003. Preservar las fichas existentes; poner los desarrollos en esta carpeta en la rama `investigacion/fanservice-100`.
+1. En el [índice de fichas](../estado.md), escoger el primer ID sin monografía, salvo que otra ficha inminente tenga documentación lista y aporte una pregunta igual de sólida. El trabajo se reparte en cinco rangos: Andes, FEH001–020; Brasil y Amazonía, FEH021–040; México y Centroamérica, FEH041–060; Caribe, FEH061–080; Cono Sur, FEH081–100. El primer lote nuevo es FEH003, 004, 021, 022, 042, 043, 061, 062, 081 y 082. Preservar las fichas existentes; poner los desarrollos en esta carpeta en la rama `investigacion/fanservice-100`.
 2. Para cada ID, formular una pregunta que pueda contestarse con documentos. Consultar y contrastar documentos de época, estudios o series con localizadores precisos; buscar también en la lengua pertinente. La prosa debe darle al lector contexto, cronología, explicación económica, resultados que sí se pueden verificar, límites e hipótesis que se puedan poner a prueba.
 3. Leer y aplicar `.claude/skills/escribidor-escribano/SKILL.md`: un Escribidor redacta y un Escribano distinto revisa hechos, composición, párrafos, oraciones y términos. Corregir primero los errores que cambian el sentido. Hacer acta de correcciones, alcance de la verificación y dudas restantes. Una cifra derivada debe poder recalcularse con las unidades de la fuente.
 4. Comprobar que el cuerpo, no el aparato de notas, ocupe entre ocho y diez páginas en la maqueta fijada. No completar una extensión con opinión repetida, referencias, pies ni bloque de producción; si falta evidencia, seguir investigando. Una cita accesible no equivale a permiso de reproducción.
