@@ -10,7 +10,7 @@ Cuando se anuncia el fin de una ventaja fiscal, una fábrica no tiene que cerrar
 
 El crédito reducía impuestos federales de empresas que reunían las condiciones del régimen. La sección 1601 de la nueva ley lo derogó y previó una transición para determinados beneficiarios en ejercicios fiscales comenzados antes del 1 de enero de 2006. Una empresa podía seguir aplicándolo durante parte de 2006 si su ejercicio había empezado antes [1], [2]. El informe de la oficina de auditoría federal reconstruyó el retiro y examinó indicadores de empleo, establecimientos y actividad económica durante la transición [2].
 
-Un cambio de domicilio fiscal puede mover beneficios registrados sin que desaparezca una planta; una caída en nómina, en cambio, sí cambia cuántas familias cobran de ella. El informe permite buscar esas señales por separado. Tampoco toda pérdida de empleos industriales se puede atribuir al crédito: en el mismo periodo hubo cambios sectoriales y factores comunes a otras economías [2].
+Un cambio de domicilio fiscal puede mover beneficios registrados sin que desaparezca una planta; una caída en nómina, en cambio, sí cambia cuántas familias cobran de ella, y el informe permite buscar esas señales por separado. Tampoco toda pérdida de empleos industriales se puede atribuir al crédito: en el mismo periodo hubo cambios sectoriales y factores comunes a otras economías [2].
 
 ## Hipótesis y prueba
 

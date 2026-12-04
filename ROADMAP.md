@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **91** · 🔄 en curso: **14** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **92** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -148,9 +148,10 @@ gantt
   Ep. 2 gancho C «Las dos orillas» con la pregunta «¿Cuán endeudado…?», voz v7 (s00 y s04 regrabadas, s02 recortada), menos rótulos con los datos verificados, y cierre con la ley de 1850 y las mascotas arrastrando el dinero :done, e2ganchov7cierre, 2026-12-04, 1d
   section Fanservice de historia económica de América Latina
   Recuperar el temario y documentar el método de investigación :done, fehmetodo, 2026-12-04, 1d
+  Documentar y cotejar 100 temas de historia económica latinoamericana :done, feh100, 2026-12-04, 1d
 ```
 
-Sin fecha (29): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `feh-100` (🔄 en curso).
+Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado).
 
 ## Tareas
 
@@ -969,10 +970,10 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-04
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [fanservice-economico/README.md](historia/bibliografia/fanservice-economico/README.md)
-- [ ] **Documentar y cotejar 100 temas de historia económica latinoamericana** `feh-100` — 🔄 en curso
+- [x] **Documentar y cotejar 100 temas de historia económica latinoamericana** `feh-100` — ✅ hecho
   - Entregable: historia/bibliografia/fanservice-economico/estado.md
   - Depende de: `feh-metodo`
-  - Prevista: — · Real: 2026-12-04 → …
+  - Prevista: — · Real: 2026-12-04
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [fanservice-economico/estado.md](historia/bibliografia/fanservice-economico/estado.md)
 

@@ -8,7 +8,7 @@ El reloj de salida es un buen lugar para comenzar la historia de las ocho horas.
 
 ## Qué ocurrió y cómo funcionó
 
-El artículo 1 de la Ley 5.350 fijó ocho horas de trabajo efectivo para grupos enumerados, entre ellos obreros de fábricas, talleres, astilleros, canteras, obras y puertos. El artículo 2 dispuso un máximo de 48 horas por cada seis días de labor y el 3 trató los descansos diarios [1]. La ANEP documenta proyectos previos en 1905, 1906 y 1911 y sitúa el debate en las demandas obreras por horarios y salarios [2, «La cuestión obrera en el Uruguay»].
+El artículo 1 de la Ley 5.350 fijó ocho horas de trabajo efectivo para grupos enumerados, entre ellos obreros de fábricas, talleres, astilleros, canteras, obras y puertos. El artículo 2 extendió el límite a trabajadores ocupados en obras del Estado. El artículo 3 permitió excepciones para adultos en casos especiales, con un máximo de 48 horas por cada seis días de labor. El artículo 4 encargó al Poder Ejecutivo reglamentar los descansos diarios [1]. La ANEP documenta proyectos previos en 1905, 1906 y 1911 y sitúa el debate en las demandas obreras por horarios y salarios [2, «La cuestión obrera en el Uruguay»].
 
 ## A quién le importaba
 
@@ -26,7 +26,7 @@ Comparar el artículo 1 con una planilla de turnos de un oficio enumerado, si se
 
 ## Fuentes consultadas
 
-1. República Oriental del Uruguay, «Ley N.º 5.350», 17 nov. 1915, arts. 1–3, texto original. [Texto](https://www.impo.com.uy/bases/leyes-originales/5350-1915).
+1. República Oriental del Uruguay, «Ley N.º 5.350», 17 nov. 1915, arts. 1–4, texto original. [Texto](https://www.impo.com.uy/bases/leyes-originales/5350-1915).
 2. Administración Nacional de Educación Pública, «Se aprueba Ley de las 8 horas», efeméride del 17 nov. 1915, s. f., apartado «La cuestión obrera en el Uruguay». [Texto](https://uruguayeduca.anep.edu.uy/efemerides/se-aprueba-ley-de-las-8-horas).
 
 ## Control editorial

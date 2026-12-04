@@ -4,11 +4,11 @@
 
 ## Entrada
 
-En un registro que publicó el Parlamento en 1838 aparecen los nombres de las personas a cuyo favor se adjudicó dinero. En la fila de Jamaica que veremos, las personas esclavizadas aparecen como un número. Leamos una fila de Jamaica para descubrir a quién reconoció como acreedor el Parlamento británico [1], [2].
+En un registro que publicó el Parlamento en 1838 aparecen los nombres de las personas a cuyo favor se adjudicó dinero. La fila de Jamaica permite ver a quién se reconoció como acreedor: las personas esclavizadas aparecen en ella como un número [1], [2].
 
 ## Lo que sabemos
 
-La ley de 1833 asignó 20 millones de libras a la compensación de antiguos propietarios en el conjunto de colonias comprendidas. Esa cifra no corresponde solo a Jamaica. La publicación parlamentaria separó las reclamaciones por distritos; en Surrey, Jamaica, la fila de la reclamación 156 registra la adjudicación de 39 libras, 1 chelín y 8 peniques a Agnes Ann Westgate por dos personas [1], [2]. La columna identifica a la parte adjudicataria, pero no demuestra por sí sola que cada receptor administrara una plantación [3].
+La ley de 1833 asignó 20 millones de libras a la compensación de antiguos propietarios en el conjunto de colonias comprendidas, no solo en Jamaica. La publicación parlamentaria separó las reclamaciones por distritos; en Surrey, Jamaica, la fila de la reclamación 156 registra la adjudicación de 39 libras, 1 chelín y 8 peniques a Agnes Ann Westgate por dos personas [1], [2]. La columna identifica a la parte adjudicataria, pero no demuestra por sí sola que cada receptor administrara una plantación [3].
 
 El expediente de compensación cuenta personas para calcular un pago, pero el mismo archivo conserva otras series que anotan nombres y movimientos de personas esclavizadas [3]. Esta diferencia permite contar cómo leía el Estado a cada parte, sin poner en boca de una persona lo que un funcionario registró sobre ella.
 

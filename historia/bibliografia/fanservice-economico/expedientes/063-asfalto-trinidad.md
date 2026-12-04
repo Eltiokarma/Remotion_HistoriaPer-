@@ -23,4 +23,4 @@ Ese permiso acercó dos asuntos que conviene mantener separados: a quién podía
 1. [1] Cámara de los Comunes del Reino Unido, “Pitch Lake Concession, Trinidad”, pregunta de Barnes y respuesta de Thomas, [Hansard, 1 de mayo de 1924](https://hansard.parliament.uk/commons/1924-05-01/debates/b0055608-b2a8-4004-b031-50c6b110f0de/PitchLakeConcessionTrinidad).
 2. [2] National Archives of Trinidad and Tobago, *Trinidad Lake Asphalt Company Collection*, [entrada de la escritura del 12 de julio de 1888](https://natt.gov.tt/node/157).
 
-**Control de redacción:** se cotejaron la fecha, la titularidad de las tierras y el compromiso de abastecimiento. La escritura integral y su cotejo integral quedan pendientes. Se aplicó el acta Escribano FEH061–065.
+**Control de redacción:** se cotejaron la fecha, la titularidad de las tierras y el compromiso de abastecimiento. Queda pendiente cotejar la escritura completa. Se aplicó el acta Escribano FEH061–065.

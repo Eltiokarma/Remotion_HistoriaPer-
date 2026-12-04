@@ -10,7 +10,7 @@ El 30 de julio de 2005 terminó la producción comercial de azúcar en San Crist
 
 La estrategia de adaptación del Gobierno fecha el final de la producción y organiza una transición para trabajadores y tierras [1]. El Fondo Monetario Internacional estimó que las pérdidas de la industria habían equivalido a entre 3 % y 4 % del producto interno bruto anual en los últimos años, incluso antes del siguiente recorte anunciado de acceso preferencial europeo. También reportó una deuda de la azucarera que el Gobierno debía atender, de alrededor del 29 % del producto interno bruto [2].
 
-Esos dos porcentajes no se suman. El primero mide el tamaño anual de una pérdida; el segundo compara el saldo de la deuda con lo producido en un año. Tampoco dicen cuánto tiempo tardó un cortador en conseguir otro empleo: esa pregunta necesita estadísticas de trabajadores y resultados de los programas de adaptación.
+Los dos porcentajes no se suman: el primero mide el tamaño anual de una pérdida; el segundo compara el saldo de la deuda con lo producido en un año. Tampoco dicen cuánto tiempo tardó un cortador en conseguir otro empleo: esa pregunta necesita estadísticas de trabajadores y resultados de los programas de adaptación.
 
 ## Hipótesis y prueba
 

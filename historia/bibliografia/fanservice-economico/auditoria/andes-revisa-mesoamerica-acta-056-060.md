@@ -1,0 +1,17 @@
+# Acta independiente · FEH056–060 · 4 dic. 2026
+
+Pasada: verdad y localizador, composición y lectura para alguien que no conoce previamente el episodio. No se modificaron los expedientes.
+
+| Ficha | Escala | Gravedad | Hallazgo y corrección propuesta |
+| --- | --- | --- | --- |
+| 056 | 1, verdad | Media | Las cifras 9,7 %, 11 % y 8 % están en el texto de FAO, que cita a OTR y distingue grupos. En 1995 «mancomunado» no significaba necesariamente una pareja: la FAO documenta que podía favorecer vínculos padre–hijo. En 1997 el art. 49 especificó que, para efectos de esa ley, los títulos de reforma a nombre del jefe de familia se entendían extendidos también a cónyuge o pareja en unión de hecho estable. «Obligatoriedad» de titulación conjunta resulta demasiado amplia si se lee como emitir todos los títulos nuevos a dos nombres. Citar el [art. 49 de Ley 278 en NATLEX](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/92446/NIC92446.pdf) junto a la FAO y escribir el supuesto. |
+| 057 | 1, referencia legal | Alta | El trámite para naves de servicio internacional ante consulados, oficinas o por medios autorizados está en el **artículo 13**, no en el 10. El art. 10 trata de los efectos de la inscripción preliminar. Se ve en la [Gaceta n.º 26100, copia de la Cámara Marítima, PDF p. 3](https://camaramaritima.org.pa/wp-content/uploads/2023/08/ley57agosto2008Mmercante-es.pdf#page=3). Corregir texto y nota. El informe de Panamá a la FAO sí documenta la exigencia de licencia previa para pesqueros (Decreto Ejecutivo 49 del 10 nov. 1997) y cancelaciones registrales, no cese probado de pesca. |
+| 058 | 1, verdad | Baja | Arts. 81–83 del Diario Oficial sustentan la diferencia y la versión de autor confirma 28 % relativo, no puntos, en el panel Progresa; p. 20 del PDF discute el resultado y p. 29 lo recapitula. Se podría definir «dominio pleno» en la oración, como «el paso de una parcela a un título de propiedad inscrita», y añadir p. 20 como respaldo a la introducción. No se equiparan las dos figuras. |
+| 059 | 1, referencia primaria | Baja | FAO/PMA dice unas 35 000 t netas, cerca del 35 % de lo esperado antes de Mitch, con compensación parcial por resiembra. Morris et al. estudiaron hogares en zonas pobres a siete a nueve meses, no una muestra general de todos los hogares hondureños. El [artículo por DOI](https://doi.org/10.1016/S0305-750X(01)00091-2) mejora el registro secundario; la ficha ya acota la población. |
+| 060 | 1, fecha / 2, composición | Baja | El informe del Banco Central, PDF p. 33, contrasta la erosión del régimen preferente con el acceso sin cupo y sin arancel a partir de la expiración del Protocolo en septiembre de 2009. El BID, PDF p. 12, usa 80–90 % para total exportado, no UE. Conviene señalar «acceso libre de arancel en el nuevo marco» en vez de «arancel bajo» si se está explicando septiembre de 2009; distinguir el precio de referencia del precio recibido por cada productor. |
+
+Una lección: leer el verbo exacto de una ley permite contar un cambio concreto sin atribuirle más de lo que regula. La titulación compartida y el cambio de registro se entienden mejor si se dice qué documento se transforma.
+
+**Doy fe condicionada** a corregir el supuesto de la Ley 278 en 056 y el artículo exacto en 057. El núcleo de 058–060 está suficientemente respaldado dentro de sus límites.
+
+**Cierre.** Se delimitó el supuesto de la Ley 278, se corrigió el artículo de la ley marítima y se hicieron más precisos los localizadores y las comparaciones.

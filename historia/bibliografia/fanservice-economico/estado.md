@@ -1,6 +1,6 @@
 # Estado del banco editorial
 
-**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 80 de 100.
+**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 100 de 100.
 
 El [temario original](temario-anterior.md) conserva el punto de partida. El [método](metodo.md) explica el criterio para sumar una ficha a este índice. Si una cifra o atribución cambia después de un nuevo cotejo, se corrige el expediente y se registra el cambio en su acta.
 
@@ -8,9 +8,9 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 | --- | --- | ---: |
 | 001–020 | Andes | 20/20 |
 | 021–040 | Brasil y Amazonía oriental | 20/20 |
-| 041–060 | México y Centroamérica | 15/20 |
-| 061–080 | Caribe | 15/20 |
-| 081–100 | Cono Sur | 10/20 |
+| 041–060 | México y Centroamérica | 20/20 |
+| 061–080 | Caribe | 20/20 |
+| 081–100 | Cono Sur | 20/20 |
 
 ## Expedientes cotejados
 
@@ -69,6 +69,11 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 - [FEH053. ¿Qué parte de una exportación se fabricó en México?](expedientes/053-mexico-frontera-maquiladora.md)
 - [FEH054. El bono para descargar Chivo no fue lo mismo que pagar con bitcóin](expedientes/054-el-salvador-bitcoin-uso.md)
 - [FEH055. El camarón de exportación cambió el uso de la costa hondureña](expedientes/055-honduras-camaron-y-manglar.md)
+- [FEH056. Nicaragua repartió tierra: ¿a nombre de quién quedó?](expedientes/056-nicaragua-tierra-y-mujeres.md)
+- [FEH057. Un barco podía izar bandera panameña sin pescar frente a Panamá](expedientes/057-panama-bandera-y-licencia.md)
+- [FEH058. ¿Podías dejar el campo sin perder tu parcela en el ejido?](expedientes/058-mexico-ejido-certificacion.md)
+- [FEH059. Después de Mitch, perder la siembra no era perder toda la cosecha del año](expedientes/059-honduras-mitch-frijol.md)
+- [FEH060. Belice conservó la puerta al mercado europeo, pero cambió el precio del azúcar](expedientes/060-belice-azucar-preferencia-europea.md)
 - [FEH061. ¿A quién indemnizó Gran Bretaña cuando abolió la esclavitud?](expedientes/061-compensacion-jamaica.md)
 - [FEH062. ¿Por qué convenía comprar un ingenio en marcha?](expedientes/062-comprar-ingenio-barbados.md)
 - [FEH063. El lago de asfalto que se convirtió en concesión](expedientes/063-asfalto-trinidad.md)
@@ -84,6 +89,11 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 - [FEH073. La fábrica de azúcar que todavía se construía y ya tenía una huelga](expedientes/073-sueldo-frome-jamaica.md)
 - [FEH074. Cuánto podía tardar en volver una cosecha de nuez moscada](expedientes/074-nuez-moscada-granada.md)
 - [FEH075. El bono que puede aplazar pagos cuando el seguro desembolsa](expedientes/075-bonos-huracan-barbados.md)
+- [FEH076. Un departamento nuevo y el trabajo de hacer llegar la seguridad social](expedientes/076-seguridad-social-martinica.md)
+- [FEH077. Cuando Montserrat tuvo que mudar sus puertas de entrada](expedientes/077-puerto-montserrat.md)
+- [FEH078. Un sexto del crudo no es la mitad de las ganancias](expedientes/078-regalia-petroleo-venezuela.md)
+- [FEH079. La aduana dominicana cobraba; el tratado ordenaba a quién pagar primero](expedientes/079-aduanas-deuda-dominicana.md)
+- [FEH080. Qué comparten las islas que usan el mismo dólar caribeño](expedientes/080-dolar-caribe-oriental.md)
 - [FEH081. ¿Cómo se pagó con tierras una campaña que todavía no empezaba?](expedientes/081-bonos-por-tierra.md)
 - [FEH082. ¿Qué cambió cuando la carne pudo viajar sin el animal?](expedientes/082-carne-frio.md)
 - [FEH083. ¿Por qué una receta alemana se volvió industria en Fray Bentos?](expedientes/083-frasco-fray-bentos.md)
@@ -94,7 +104,17 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 - [FEH088. ¿Qué prometía el uno a uno antes de llamarse uno a uno?](expedientes/088-convertibilidad-austral.md)
 - [FEH089. ¿Qué queda de una deuda cuando los trabajadores reabren la fábrica?](expedientes/089-impa-fabrica-recuperada.md)
 - [FEH090. ¿Qué podía entregar un Estado a cambio de crédito tras la guerra?](expedientes/090-ferrocarril-paraguay-deuda.md)
+- [FEH091. ¿Por qué un producto necesitaba demostrar de dónde venía para pagar menos?](expedientes/091-mercosur-origen.md)
+- [FEH092. ¿Cómo convirtió Uruguay horas de trabajo en viviendas?](expedientes/092-viviendas-horas-trabajo.md)
+- [FEH093. ¿Cómo puede un mapa de suelos cambiar lo que un país produce?](expedientes/093-bosques-por-mapa.md)
+- [FEH094. ¿Qué hacía una petrolera administrando baños y viviendas?](expedientes/094-ypf-banos-vivienda.md)
+- [FEH095. ¿Para qué se junta una cooperativa cuando producir es solo la mitad del negocio?](expedientes/095-fernheim-cooperativa.md)
+- [FEH096. ¿Cómo llegó el agua de Buenos Aires a preocupar a los banqueros de Londres?](expedientes/096-baring-agua.md)
+- [FEH097. ¿Por qué Uruguay condicionó un monopolio a producir la mitad de la nafta?](expedientes/097-ancap-nafta-mitad.md)
+- [FEH098. ¿Qué protegía el pacto Roca–Runciman y quién podía usar su cuota?](expedientes/098-roca-runciman-quince.md)
+- [FEH099. ¿Qué tres departamentos concentraban siete de cada diez hectáreas de soja en Paraguay?](expedientes/099-paraguay-mapa-soja.md)
+- [FEH100. ¿Qué debía compartir Uruguay antes de autorizar una fábrica en la ribera?](expedientes/100-rio-uruguay-pastera.md)
 
 ## Cómo retomar
 
-Continúa con los IDs que falten en cada bloque. Para incorporar un caso nuevo, lee primero el método y el skill del repositorio; para corregir un caso, empieza por su ficha y el [directorio de actas](auditoria/). Guarda un nuevo commit sin mover los archivos de los episodios en producción.
+El primer objetivo está completo. Para ampliar hacia 200, consulta la [trazabilidad del temario](trazabilidad-temario.md) y abre cada tema nuevo solo si hay una pregunta y evidencia propias. Para incorporar un caso nuevo, lee primero el método y el skill del repositorio; para corregir un caso, empieza por su ficha y el [directorio de actas](auditoria/). Guarda un nuevo commit sin mover los archivos de los episodios en producción.

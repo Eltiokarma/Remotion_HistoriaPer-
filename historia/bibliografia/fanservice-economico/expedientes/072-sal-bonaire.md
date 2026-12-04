@@ -4,13 +4,13 @@
 
 ## Entrada
 
-Una persona esclavizada podía pasar la semana levantando sal al sur de Bonaire y recorrer la isla para recibir su ración y visitar a su familia. Cuando la administración trasladó parte de esa población más cerca de la faena, acortó una caminata al trasladar a parte de las personas que trabajaban en las salinas [1].
+Una persona esclavizada podía pasar la semana levantando sal al sur de Bonaire y recorrer la isla para recibir su ración y visitar a su familia. Para acortar esa caminata, la administración trasladó a una parte de los trabajadores esclavizados a un asentamiento más cercano a las salinas [1].
 
 ## Lo que sabemos
 
 El estudio de la salina naranja, basado en archivos y trabajo arqueológico, distingue los refugios provisionales de las pequeñas cabañas de piedra que se levantaron hacia 1850–1851 junto a las salinas blanca y naranja [1]. También identifica otra decisión de 1850: establecer Mundo Nobo al sur de Kralendijk para alojar a parte del grupo esclavizado. No se debe confundir ese asentamiento con las cabañas junto al sitio de trabajo. El archivo neerlandés conserva, por separado, una fotografía catalogada de los alojamientos de las salinas [2].
 
-La administración organizaba trabajo, raciones y alojamiento. Los documentos muestran esos arreglos y permiten reconstruir trayectos, pero no presentan la voz de todas las personas a las que obligó a mudarse. Una mejora en techo o distancia tampoco convierte el traslado obligatorio en un beneficio consentido.
+La administración organizaba trabajo, raciones y alojamiento; los documentos muestran esos arreglos y permiten reconstruir trayectos, pero no presentan la voz de todas las personas a las que obligó a mudarse. Una mejora en techo o distancia tampoco convierte el traslado obligatorio en un beneficio consentido.
 
 ## Hipótesis y prueba
 
