@@ -2,6 +2,12 @@
 
 **Perú, 1970–1973.** La industria de harina de pescado había aprendido a convertir una gran captura en un producto de exportación. No tenía una manera igualmente rápida de distinguir entre un mar que seguía produciendo peces y una flota que todavía conseguía reunirlos en sus bodegas. Cuando ambas cosas dejaron de coincidir, el problema se trasladó del mar a los muelles, a los bancos y a los hogares.
 
+## Antes de entrar al caso
+
+La anchoveta es un pez pequeño de la costa del Pacífico sudoriental. Antes de la crisis de los años setenta, buena parte del negocio peruano consistía en llevarla a plantas que la convertían en harina y aceite. La harina podía venderse fuera del país para fabricar alimento animal. Así, el pescado que entraba por un muelle conectaba tres economías: la del barco que lo extraía, la de la planta que lo procesaba y la del comprador que pagaba por el producto industrial [3, pp. 57–58; 4, pp. 406–409].
+
+Cada actor tomaba una decisión que no resolvía las demás. Los armadores decidían cómo pescar y competir por la captura; los científicos del Instituto del Mar del Perú (IMARPE) estimaban el estado de la población [7; 8]; las autoridades decidían cuánto y cuándo podía pescarse. Las fábricas y quienes trabajaban en ellas dependían de que la materia prima siguiera llegando. Para entender el desacuerdo hay que separar **desembarque**, lo que los barcos entregan y se registra en tierra, de **biomasa**, el peso estimado de los peces vivos en una zona. Si la flota encuentra concentraciones de anchoveta, todavía puede descargar mucho sin que eso diga cuánto queda para la siguiente campaña [3, pp. 57–61; 6].
+
 ## 1. El año en que una buena descarga dejó de ser una buena noticia
 
 Si uno juzgara la pesquería únicamente por las toneladas del año, encontraría que en 1972 el Perú todavía obtuvo unos 4,45 millones de toneladas de anchoveta. El país todavía movía una carga de escala industrial, pero ese volumen representaba menos de la mitad de lo registrado en 1971. Además, el total se acumuló principalmente en los primeros meses de pesca. El desembarque que parece robusto cuando se mira una sola barra anual pasa a verse como el tramo final de una campaña breve cuando se recupera el orden de los meses [1, años 1970–1973; 3, pp. 57–58].
