@@ -2,7 +2,7 @@
 
 Los textos de esta carpeta son monografías, no las [fichas de selección de temas](../estado.md). La meta es 100 monografías en Markdown, cada una con 8–10 páginas de cuerpo sin contar bibliografía ni acta, con investigación documental y dos lecturas. **Los únicos trabajos que cuentan son los que aparecen en la tabla de entregas.** El banco de fichas no suma al total de esta etapa.
 
-**Total verificado: 29 de 100 monografías.**
+**Total verificado: 31 de 100 monografías.**
 
 ## Primera tanda
 
@@ -27,6 +27,8 @@ La prueba de extensión usa papel A4, márgenes de 2,5 cm, Times de 12 puntos, i
 | FEH004 | [El adelanto de mercancías que obligaba a entregar caucho](004-caucho-deuda-putumayo.md) | 8 | [Acta](revision/FEH004.md) |
 | FEH005 | [Casa Grande: quién decidía en la cooperativa azucarera](005-hacienda-cooperativa-azucarera.md) | 9 | [Acta](revision/FEH005.md) |
 | FEH006 | [Las llaves y las cuentas de Catavi](006-comibol-balance-catavi.md) | 9 | [Acta](revision/FEH006.md) |
+| FEH007 | [¿Qué se compra cuando se firma una concesión de agua?](007-cochabamba-agua-contrato.md) | 10 | [Acta](revision/FEH007.md) |
+| FEH008 | [Del campo de Río Grande a los hornos de São Paulo](008-gas-ducto-brasil-bolivia.md) | 10 | [Acta](revision/FEH008.md) |
 | FEH021 | [El café en el camino de Santos](021-cafe-camino-y-ferrocarril.md) | 9 | [Acta](revision/FEH021.md) |
 | FEH022 | [La tierra que un vecino declaró en Araraquara](022-tierra-declarar-no-es-comprar.md) | 9 | [Acta](revision/FEH022.md) |
 | FEH023 | [La cuenta del barracón en la Amazonía brasileña](023-caucho-cuenta-del-barracon.md) | 8 | [Acta](revision/FEH023.md) |
