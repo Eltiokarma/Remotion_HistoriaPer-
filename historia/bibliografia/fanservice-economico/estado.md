@@ -1,14 +1,14 @@
 # Estado del banco editorial
 
-**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 60 de 100.
+**Última actualización:** 4 de diciembre de 2026. **Expedientes cotejados publicados:** 80 de 100.
 
 El [temario original](temario-anterior.md) conserva el punto de partida. El [método](metodo.md) explica el criterio para sumar una ficha a este índice. Si una cifra o atribución cambia después de un nuevo cotejo, se corrige el expediente y se registra el cambio en su acta.
 
 | IDs | Bloque | Cotejados |
 | --- | --- | ---: |
-| 001–020 | Andes | 10/20 |
-| 021–040 | Brasil y Amazonía oriental | 15/20 |
-| 041–060 | México y Centroamérica | 10/20 |
+| 001–020 | Andes | 20/20 |
+| 021–040 | Brasil y Amazonía oriental | 20/20 |
+| 041–060 | México y Centroamérica | 15/20 |
 | 061–080 | Caribe | 15/20 |
 | 081–100 | Cono Sur | 10/20 |
 
@@ -24,6 +24,16 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 - [FEH008. Cómo Bolivia abrió otro mercado para su gas](expedientes/008-gas-ducto-brasil-bolivia.md)
 - [FEH009. Cómo una enfermedad puso en riesgo las ventas del cacao ecuatoriano](expedientes/009-cacao-enfermedad-guayaquil.md)
 - [FEH010. ¿Por qué los cafeteros colombianos propusieron gravar su propio café?](expedientes/010-cafe-fondo-colombia.md)
+- [FEH011. Cómo Chile agrupó las ventas del salitre](expedientes/011-salitre-comprador-unico.md)
+- [FEH012. La cuenta que acompañó la nacionalización del cobre chileno](expedientes/012-cobre-indemnizacion-chile.md)
+- [FEH013. El primer embarque de crudo amazónico en Esmeraldas](expedientes/013-petroleo-oriente-balao.md)
+- [FEH014. El crédito y los caminos detrás del banano ecuatoriano](expedientes/014-banano-credito-carretera.md)
+- [FEH015. La mita de Potosí podía convertirse en un pago](expedientes/015-potosi-mita-pago.md)
+- [FEH016. ¿Por qué los precios subieron al empezar la estabilización de 1990?](expedientes/016-peru-dos-precios-1990.md)
+- [FEH017. Choropampa: el costo que aparece fuera de la mina](expedientes/017-choropampa-costo-traslado.md)
+- [FEH018. El derecho a usar el agua y el agua que llega al fundo](expedientes/018-chile-derechos-agua-valle.md)
+- [FEH019. La cuenta que hizo desaparecer al sucre de los precios](expedientes/019-ecuador-sucre-a-dolar.md)
+- [FEH020. ¿A quién le conviene que suba el precio de la quinua?](expedientes/020-quinua-comprador-vendedor.md)
 - [FEH021. Antes del tren, ¿cómo bajaba el café a Santos?](expedientes/021-cafe-camino-y-ferrocarril.md)
 - [FEH022. ¿Qué podía probar un papel sobre la propiedad de la tierra?](expedientes/022-tierra-declarar-no-es-comprar.md)
 - [FEH023. El caucho pagaba una deuda que empezaba antes de la primera cosecha](expedientes/023-caucho-cuenta-del-barracon.md)
@@ -39,6 +49,11 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 - [FEH033. Vale nació con una mina y un ferrocarril en el mismo negocio](expedientes/033-vale-de-mina-a-puerto.md)
 - [FEH034. La reserva que buscaba conservar el bosque dejándolo trabajar](expedientes/034-acre-bosque-reserva-extractiva.md)
 - [FEH035. ¿Qué le pasa al costo de una represa cuando termina de pagar su construcción?](expedientes/035-itaipu-derecho-y-uso-energia.md)
+- [FEH036. Surinam unió la bauxita y la energía en un mismo acuerdo](expedientes/036-surinam-bauxita-represa.md)
+- [FEH037. Cerró el ingenio, ¿a qué distancia quedaba el siguiente trabajo?](expedientes/037-guyana-ingenios-cierre-trabajo.md)
+- [FEH038. Las textiles pidieron el mismo salario por el mismo trabajo](expedientes/038-operarias-salario-textil.md)
+- [FEH039. En plena crisis, el Tesoro podía prestarle al banco de desarrollo](expedientes/039-bndes-credito-crisis.md)
+- [FEH040. ¿Quién guardó el café que el mercado no compraba?](expedientes/040-taubate-comprar-cafe-para-sostener-precio.md)
 - [FEH041. México expropió el petróleo: ¿con qué pagaría los pozos?](expedientes/041-petroleo-expropiacion-mexico.md)
 - [FEH042. El precio del canal antes de que Panamá lo administrara](expedientes/042-panama-del-contrato-al-traspaso.md)
 - [FEH043. ¿Cuánto bosque salvó pagar por conservarlo?](expedientes/043-costa-rica-pagar-por-el-bosque.md)
@@ -49,6 +64,11 @@ El [temario original](temario-anterior.md) conserva el punto de partida. El [mé
 - [FEH048. La caoba de Belice cambió quién controlaba el trabajo en el bosque](expedientes/048-belice-caoba-y-esclavitud.md)
 - [FEH049. El maíz que entró por encima del cupo](expedientes/049-mexico-maiz-tlcan.md)
 - [FEH050. La deuda de 80 000 millones y la factura de agosto de 1982](expedientes/050-mexico-deuda-vencimiento-1982.md)
+- [FEH051. Costa Rica: el caficultor entregaba su cosecha antes de conocer el precio final](expedientes/051-costa-rica-cafe-liquidacion.md)
+- [FEH052. El libreto que podía impedirle a un jornalero cambiar de finca](expedientes/052-guatemala-jornaleros-y-adelantos.md)
+- [FEH053. ¿Qué parte de una exportación se fabricó en México?](expedientes/053-mexico-frontera-maquiladora.md)
+- [FEH054. El bono para descargar Chivo no fue lo mismo que pagar con bitcóin](expedientes/054-el-salvador-bitcoin-uso.md)
+- [FEH055. El camarón de exportación cambió el uso de la costa hondureña](expedientes/055-honduras-camaron-y-manglar.md)
 - [FEH061. ¿A quién indemnizó Gran Bretaña cuando abolió la esclavitud?](expedientes/061-compensacion-jamaica.md)
 - [FEH062. ¿Por qué convenía comprar un ingenio en marcha?](expedientes/062-comprar-ingenio-barbados.md)
 - [FEH063. El lago de asfalto que se convirtió en concesión](expedientes/063-asfalto-trinidad.md)
