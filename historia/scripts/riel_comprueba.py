@@ -295,3 +295,121 @@ def comprobar(S, props, EP, caja, alto_img=None):
         if t1 - t0 < 2.0:
             av.append(f"{S.s}: una mascota ({m['especie']}) está solo {t1 - t0:.1f} s: que persista (§20.4)")
     return err, av, arr
+
+
+# ───────────────────────── comprobaciones del episodio entero (M7, arbitraje visual del Ep. 3) ─────────────────────────
+# Rótulos por ventana de 60 s, piezas visibles y encendidas por cuadro de cámara, y tomas «de mapa» o con letra chica. Son AVISOS: no
+# bloquean (el árbitro las pidió para medir las muestras con la regla nueva). Las llama el constructor del episodio, una vez, con ESC.
+TOPE_ROTULOS = {"media": 8, "ventana": 10, "concepto": 6}     # por minuto: media del episodio; máximo en 60 s; en una ventana que presenta un concepto
+TOPE_VISIBLES, TOPE_ENCENDIDAS = 12, 5
+ESCALA_MAPA, SEG_MAPA, TAM_AFIRMACION = 0.7, 4.0, 24
+CON_TEXTO_VISTO = ("ficha", "tira", "foto", "imagen", "ventana")
+
+
+def _estado_camara(props, t):
+    """La cámara asentada en el segundo `t` de su escena (la de después de la última toma que ya terminó) y si está en movimiento."""
+    cam, mueve = dict(props["inicio"]), False
+    for tm in sorted(props["tomas"], key=lambda x: x["en"]):
+        if tm["en"] <= t:
+            if tm["en"] + tm["dura"] <= t:
+                for k in ("x", "y", "escala"):
+                    if k in tm:
+                        cam[k] = tm[k]
+            else:
+                mueve = True
+                break
+    return cam, mueve
+
+
+def rotulos_nuevos(props):
+    """[(segundo de la escena, id)] de lo que nace en esta escena y es un rótulo: ficha, tira, pie de foto o de ventana nuevos y actas.
+    No cuentan el riel, las referencias, los sellos ni los recortes sin texto."""
+    out = []
+    for p in props["piezas"]:
+        if p.get("en", -1) < 0:
+            continue
+        if p["tipo"] in ("ficha", "tira") or (p["tipo"] in ("foto", "imagen", "ventana") and p.get("pie")):
+            out.append((p["en"], p["id"]))
+    out += [(a["en"], "acta") for a in props.get("actas", [])]
+    return out
+
+
+def comprobar_episodio(ESC, caja, ventanas=((0, 120), (236, 356)), paso=0.5):
+    """`ESC`: [(escena, props)] ya cerradas. Devuelve (avisos, medidas). `medidas`: rótulos por minuto (media, máximo en 60 s y dónde),
+    visibles y encendidas máximas por cuadro y las tomas de mapa, para el informe."""
+    av, med = [], {"escenas": {}, "ventanas": {}}
+    t0, rot, inicio = 0.0, [], {}
+    for S, props in ESC:
+        inicio[S.s] = t0
+        rot += [(round(t0 + e, 2), i, S.s) for e, i in rotulos_nuevos(props)]
+        t0 += S.fin
+    total = t0
+    rot.sort()
+    ts = [r[0] for r in rot]
+    media = len(rot) / (total / 60) if total else 0
+    peor = max(((sum(1 for u in ts if a <= u < a + 60), a) for a in ts), default=(0, 0))
+    med.update({"duracion_s": round(total, 1), "rotulos": len(rot), "rotulos_por_min_media": round(media, 1), "rotulos_max_60s": peor[0], "rotulos_max_60s_desde": peor[1]})
+    if media > TOPE_ROTULOS["media"]:
+        av.append(f"episodio: {media:.1f} rótulos nuevos por minuto de media (tope {TOPE_ROTULOS['media']})")
+    for a in sorted({a for a in ts}):
+        n = sum(1 for u in ts if a <= u < a + 60)
+        if n > TOPE_ROTULOS["ventana"]:
+            av.append(f"episodio: {n} rótulos nuevos entre {a:.0f} y {a + 60:.0f} s (tope {TOPE_ROTULOS['ventana']} en cualquier ventana de 60 s)")
+            break
+    for a, b in ventanas:
+        dentro = [u for u in ts if a <= u < b]
+        mx = max(((sum(1 for u in ts if c <= u < c + 60), c) for c in [a] + [u for u in ts if a <= u <= b - 60]), default=(0, a))
+        med["ventanas"][f"{a}-{b}"] = {"rotulos": len(dentro), "por_min": round(len(dentro) / ((b - a) / 60), 1), "max_60s": mx[0]}
+    # piezas visibles y encendidas por cuadro de cámara; tomas de mapa; letra de afirmación < 24 px
+    vmax = emax = (0, "", 0)
+    chicas = {}
+    for S, props in ESC:
+        piezas = props["piezas"]
+        mapa_ini = None
+        t = 0.0
+        while t < S.fin:
+            cam, mueve = _estado_camara(props, t)
+            e = cam["escala"]
+            if not mueve and e <= 1.6:
+                vx0, vx1, vy0, vy1 = cam["x"] - 960 / e, cam["x"] + 960 / e, cam["y"] - 540 / e, cam["y"] + 540 / e
+                vis, enc = [], []
+                for p in piezas:
+                    if p["tipo"] not in CON_TEXTO_VISTO or p.get("sale", 9e9) <= t or (p.get("en", -1) > t):
+                        continue
+                    x, y, w, h = caja(p)
+                    if x + w / 2 < vx0 or x - w / 2 > vx1 or y + h / 2 < vy0 or y - h / 2 > vy1:
+                        continue
+                    vis.append(p["id"])
+                    if not any(a0 <= t < a1 for a0, a1 in p.get("atenua", [])):
+                        enc.append(p["id"])
+                    if p["tipo"] in ("ficha", "tira") and p.get("tam", 28) * e < TAM_AFIRMACION - 0.05 and p.get("en", -1) >= 0 and t - p["en"] > 1.0:
+                        chicas.setdefault(S.s, {}).setdefault(p["id"], round(p.get("tam", 28) * e, 1))
+                if len(vis) > vmax[0]:
+                    vmax = (len(vis), S.s, round(inicio[S.s] + t, 1))
+                if len(enc) > emax[0]:
+                    emax = (len(enc), S.s, round(inicio[S.s] + t, 1))
+                if len(vis) > TOPE_VISIBLES:
+                    med.setdefault("_vis", []).append((S.s, round(inicio[S.s] + t, 1), len(vis)))
+                if len(enc) > TOPE_ENCENDIDAS:
+                    med.setdefault("_enc", []).append((S.s, round(inicio[S.s] + t, 1), len(enc)))
+                if e < ESCALA_MAPA:
+                    mapa_ini = t if mapa_ini is None else mapa_ini
+                    if t - mapa_ini > SEG_MAPA + 0.01 and not any(m[0] == S.s and m[1] == mapa_ini for m in med.setdefault("_mapa", [])):
+                        med["_mapa"].append((S.s, mapa_ini, round(inicio[S.s] + mapa_ini, 1), cam["escala"]))
+                else:
+                    mapa_ini = None
+            t += paso
+    med["visibles_max"], med["encendidas_max"] = {"n": vmax[0], "escena": vmax[1], "seg": vmax[2]}, {"n": emax[0], "escena": emax[1], "seg": emax[2]}
+    for clave, tope, que in (("_vis", TOPE_VISIBLES, "piezas visibles"), ("_enc", TOPE_ENCENDIDAS, "piezas encendidas")):
+        lista = med.pop(clave, [])
+        if lista:
+            peor = max(lista, key=lambda x: x[2])
+            av.append(f"{len(lista) * paso:.1f} s con más de {tope} {que} en cuadro; lo peor, {peor[2]} en {peor[0]} hacia el segundo {peor[1]} del episodio")
+            med[f"{que.replace(' ', '_')}_exceso_s"] = round(len(lista) * paso, 1)
+    for s_, ini, seg, esc in med.pop("_mapa", []):
+        av.append(f"{s_}: toma de mapa (escala {esc} < {ESCALA_MAPA}) de más de {SEG_MAPA:.0f} s desde el segundo {seg} del episodio")
+    med["tomas_de_mapa_mas_de_4s"] = len([a for a in av if "toma de mapa" in a])
+    for s_, d in chicas.items():
+        av.append(f"{s_}: {len(d)} piezas con letra de afirmación bajo {TAM_AFIRMACION} px a 1080p ({', '.join(f'{k} {v}' for k, v in list(d.items())[:6])}{'…' if len(d) > 6 else ''})")
+    med["piezas_con_letra_menor_24px"] = sum(len(d) for d in chicas.values())
+    return av, med

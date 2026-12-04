@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **102** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **103** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -158,6 +158,7 @@ gantt
   Ep. 3 · Música por estados con ausencias :done, e3musicav5, 2026-12-04, 1d
   Ep. 3 · Voz final de la v6 (ElevenLabs v4, toma B) :done, e3vozv6, 2026-12-04, 1d
   Serie · Skill producir-episodio (agentes en paralelo) :done, serieskillproducirepisodio, 2026-12-04, 1d
+  Ep. 3 · animatic A2 arbitraje visual aplicado a las muestras A (0-120 s) y B (236-356 s) :done, e3animatica2arbitrajevisual, 2026-12-04, 1d
 ```
 
 Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado).
@@ -1048,6 +1049,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Decidido por Gerson el 2026-12-04.
   - Evidencia: [producir-episodio/SKILL.md](historia/.claude/skills/producir-episodio/SKILL.md) · [producir-episodio/lecciones.md](historia/.claude/skills/producir-episodio/lecciones.md)
+- [x] **Ep. 3 · animatic A2: arbitraje visual aplicado a las muestras A (0-120 s) y B (236-356 s)** `e3-animatic-a2-arbitraje-visual` — ✅ hecho
+  - Entregable: historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md + motor Riel (M1, M2, M5, M6, M7, M11)
+  - Prevista: — · Real: 2026-12-04
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Decisiones de Gerson pendientes aplicadas de forma provisional (ver el informe). Sin video completo renderizado.
+  - Evidencia: [003-la-deuda-defraudada/animatic_a2_2026-12-04.md](historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md) · [ep3-a2/hojaA.jpg](historia/out/ep3-a2/hojaA.jpg) · [ep3-a2/hojaB.jpg](historia/out/ep3-a2/hojaB.jpg)
 
 ## Máquinas
 

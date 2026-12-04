@@ -167,6 +167,8 @@ def ref_dentro(texto):
 
 def ref_tam(p):
     """La letra de la referencia de una tira o ficha (px del mundo): la mitad del cuerpo, nunca bajo REF['min']."""
+    if p.get("refTam"):      # una nota que condiciona una cifra (Ep. 3, C18): su tamaño propio
+        return float(p["refTam"])
     tam = p.get("tam", 28)
     return round(max(REF["min"], REF["k"] * tam), 1)
 

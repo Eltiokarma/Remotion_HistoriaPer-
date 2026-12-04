@@ -273,14 +273,14 @@
    },
    {
     "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-vendedor-limpio",
-    "en": 63.24,
+    "en": 43.92,
     "cat": "mesa",
     "motivo": "mano 1: vende barato (el roce más fino)",
     "db": 0.0
    },
    {
     "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
-    "en": 64.74,
+    "en": 64.64,
     "cat": "mesa",
     "motivo": "mano 2: compra",
     "db": 0.0,
@@ -288,7 +288,7 @@
    },
    {
     "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-gestor",
-    "en": 65.92,
+    "en": 65.82,
     "cat": "mesa",
     "motivo": "mano 3: mueve el expediente",
     "db": 0.0,
@@ -296,7 +296,7 @@
    },
    {
     "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio",
-    "en": 67.92,
+    "en": 48.14,
     "cat": "mesa",
     "motivo": "mano 4: el funcionario aprueba (el más grueso, con ataque)",
     "db": 0.0,
@@ -307,11 +307,18 @@
   "quitados": {},
   "sello_seco": false,
   "sin_efectos": [],
-  "genericos": [],
+  "genericos": [
+   {
+    "de": "pluma",
+    "k": 0,
+    "en": 47.84,
+    "queda": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio"
+   }
+  ],
   "ajustes_voz": {
-   "@003-la-deuda-defraudada/higgsfield/traspaso-vendedor-limpio@63.24": -0.2,
-   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@64.74": -2.3,
-   "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio@67.92": -2.6
+   "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio@47.84": "quitado",
+   "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio@48.14": -0.3,
+   "@003-la-deuda-defraudada/higgsfield/traspaso-gestor@65.82": -1.8
   }
  },
  "s03": {
@@ -403,7 +410,7 @@
    {
     "de": "hoja",
     "k": 2,
-    "en": 47.27,
+    "en": 49.07,
     "queda": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio"
    },
    {
@@ -434,21 +441,22 @@
    {
     "de": "sello",
     "k": 0,
-    "en": 101.49,
+    "en": 102.24,
     "queda": "@003-la-deuda-defraudada/higgsfield/sello-acta"
    },
    {
     "de": "carpeta",
     "k": 1,
-    "en": 105.54,
+    "en": 106.83,
     "queda": "carpeta"
    }
   ],
   "ajustes_voz": {
-   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@47.27": -3.5,
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@49.07": -4.0,
    "@003-la-deuda-defraudada/higgsfield/folio-abre@62.43": -0.2,
    "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@75.29": "quitado",
-   "@003-la-deuda-defraudada/higgsfield/e3-09-periodico@75.34": -3.5
+   "@003-la-deuda-defraudada/higgsfield/e3-09-periodico@75.34": -3.5,
+   "@003-la-deuda-defraudada/higgsfield/sello-acta@102.24": -2.7
   }
  },
  "s04": {
@@ -688,13 +696,13 @@
    {
     "de": "sello",
     "k": 0,
-    "en": 38.41,
+    "en": 39.96,
     "queda": "@003-la-deuda-defraudada/higgsfield/sello-acta"
    },
    {
     "de": "carpeta",
     "k": 1,
-    "en": 42.45,
+    "en": 45.04,
     "queda": "carpeta"
    },
    {

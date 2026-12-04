@@ -41,6 +41,8 @@ const subDe = (tam: number, k: number) => Math.max(NIVEL3, tam * k);
  * números son los de `REF` en scripts/riel_compone.py.
  */
 const REF = { k: 0.5, min: 13, color: '#6b5332', renglon: 1.1 };
+/** El `tam` que da la letra de la referencia de una pieza: con `refTam` propio (nota que condiciona una cifra), el doble de él. */
+const tamRef = (p: { tam: number; refTam?: number }) => (p.refTam ? p.refTam * 2 : p.tam);
 const refTam = (tam: number) => Math.round(Math.max(REF.min, REF.k * tam) * 10) / 10;
 const renglonesRef = (r?: string | string[]) => (r === undefined ? 0 : Array.isArray(r) ? r.length : 1);
 const Referencia: React.FC<{ texto: string | string[]; tam: number; derecha: number; abajo: number }> = ({ texto, tam, derecha, abajo }) => (
@@ -137,10 +139,10 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
     if (k <= 0) return null;
     return (
       <div style={{ position: 'absolute', left: p.x, top: p.y, transform: `translate(-50%, -50%) rotate(${p.rot}deg) scale(${mix(1.18, 1, k)})`, opacity: clamp(k * 3) * op, background: PAPEL, color: TINTA, filter: [filtroAtenua(kAten), fs].filter(Boolean).join(' ') || undefined,
-        padding: `${p.tam * 0.32}px ${p.tam * 0.6}px ${p.tam * 0.26 + refTam(p.tam) * REF.renglon * renglonesRef(p.ref)}px`, borderLeft: `${Math.max(4, p.tam * 0.2)}px solid ${p.filete ?? TINTA}`, boxShadow: sombraCaja(3, p.tam / 26), whiteSpace: 'nowrap' }}>
+        padding: `${p.tam * 0.32}px ${p.tam * 0.6}px ${p.tam * 0.26 + refTam(tamRef(p)) * REF.renglon * renglonesRef(p.ref)}px`, borderLeft: `${Math.max(4, p.tam * 0.2)}px solid ${p.filete ?? TINTA}`, boxShadow: sombraCaja(3, p.tam / 26), whiteSpace: 'nowrap' }}>
         {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam, lineHeight: 1.14, letterSpacing: '0.03em' }}>{l}</div>)}
         {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 0.62), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: '0.02em', marginTop: p.tam * 0.1 }}>{p.sub}</div> : null}
-        {p.ref ? <><AnchoRef texto={p.ref} tam={p.tam} /><Referencia texto={p.ref} tam={p.tam} derecha={p.tam * 0.6} abajo={p.tam * 0.16} /></> : null}
+        {p.ref ? <><AnchoRef texto={p.ref} tam={tamRef(p)} /><Referencia texto={p.ref} tam={tamRef(p)} derecha={p.tam * 0.6} abajo={p.tam * 0.16} /></> : null}
       </div>
     );
   }
@@ -193,11 +195,11 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
     cuerpo = (
       <div style={{ width: p.ancho }}>
         <Cabecera bando={p.bando} segun={p.segun} tam={p.tam} />
-        <div style={{ position: 'relative', background: PAPEL, color: TINTA, padding: `${p.tam * 0.4}px ${p.tam * 0.5}px ${p.tam * 0.34 + refTam(p.tam) * REF.renglon * renglonesRef(p.ref)}px`, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.14)', borderLeft: p.filete ? `${p.tam * 0.24}px solid ${p.filete}` : undefined }}>
+        <div style={{ position: 'relative', background: PAPEL, color: TINTA, padding: `${p.tam * 0.4}px ${p.tam * 0.5}px ${p.tam * 0.34 + refTam(tamRef(p)) * REF.renglon * renglonesRef(p.ref)}px`, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.14)', borderLeft: p.filete ? `${p.tam * 0.24}px solid ${p.filete}` : undefined }}>
           {p.titulo ? <div style={{ fontFamily: fuente.imprenta, fontSize: p.tam * 1.12, lineHeight: 1.04, letterSpacing: '0.03em' }}><ConCifras texto={p.titulo} /></div> : null}
           {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam * 0.78, lineHeight: 1.2, marginTop: i === 0 && p.titulo ? p.tam * 0.2 : 0 }}>{l}</div>)}
           {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 0.56), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: '0.02em', marginTop: p.tam * 0.16 }}>{p.sub}</div> : null}
-          {p.ref ? <Referencia texto={p.ref} tam={p.tam} derecha={p.tam * 0.5} abajo={p.tam * 0.2} /> : null}
+          {p.ref ? <Referencia texto={p.ref} tam={tamRef(p)} derecha={p.tam * 0.5} abajo={p.tam * 0.2} /> : null}
         </div>
         {/* con sello, la ficha guarda abajo su franja (la reserva el constructor, `riel_compone.franja_sello`): el sello no tapa el texto */}
         {p.sello ? <div style={{ height: franjaSello(p.ancho), background: PAPEL, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.14)' }} /> : null}
@@ -223,6 +225,8 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
           <div style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: `scale(${w / 1920})`, transformOrigin: '0 0' }}>{p.mesa ? mesa(p.mesa) : null}</div>
         </div>
         {p.pie ? <div style={{ position: 'absolute', left: 0, right: 0, bottom: 9, textAlign: 'center', fontFamily: fuente.maquina, fontSize: 27, color: TINTA, lineHeight: 1, whiteSpace: 'nowrap' }}>{p.pie}</div> : null}
+        {/* M11 (Ep. 3): el sello RECREACIÓN de una ventana que es una escena generada, en la esquina de su marco */}
+        {p.recreacion ? <div style={{ position: 'absolute', right: MARCO_VENTANA.lado + 10, top: MARCO_VENTANA.lado + 10, background: 'rgba(35,26,18,.82)', color: '#f1eadb', fontFamily: fuente.mono, fontSize: 18, padding: '2px 8px', letterSpacing: '0.1em' }}>RECREACIÓN</div> : null}
       </div>
     );
   }
@@ -386,7 +390,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
         <AbsoluteFill key={i}>
           <Acta t={t} entra={a.en - 1} cps={a.cps} bando={a.bando} encabezado="ACTA DEL EXPEDIENTE" sub={a.sub}
             foto={{ src: a.foto.src, origen: [a.foto.origen, a.foto.origen], recorte: { cx: 0.5, cy: 0.42, ancho: 0.5 }, ancho: 300, estilo: 'clip' }}
-            nombre={a.campos[0]} cargo={a.campos[1]} filas={a.campos.slice(2)} sello={a.sello} referencia={a.ref} />
+            nombre={a.campos[0]} cargo={a.campos[1]} etiquetaCargo={a.etiquetaCargo} filas={a.campos.slice(2)} sello={a.sello} referencia={a.ref} />
         </AbsoluteFill>
       ))}
       {p.sorpresas.map((s, i) => (s.src ? <PrimerPlano key={i} t={t} en={s.en} dura={s.dura} src={s.src} fondo={s.fondo} brillo={s.brillo} cuadros={s.cuadros} /> : <Sorpresa key={i} t={t} en={s.en} dura={s.dura} />))}

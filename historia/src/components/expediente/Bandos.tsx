@@ -23,6 +23,8 @@ import { fuente } from '../../estilo/fuentes';
 export const ALMAGRE = '#7B2D18';
 export const ANIL = '#3E5C9E';
 const LETRA = '#f6f0e2';
+/** Contorno claro interior del marco de bando (M6): separa el almagre del corcho (1,09:1) y de los ojos con deuteranopía. */
+const CONTORNO = '#EFE7D6';
 
 /** `acusado` (Ep. 2 A3; propuesta D3, decide Gerson): alguien a quien acusaron y el libro no respalda la acusación: almagre RAYADO y la palabra ACUSADO. */
 export type Bando = 'investigado' | 'denuncio' | 'doble' | 'acusado';
@@ -86,7 +88,8 @@ export const MarcoBando: React.FC<{ bando: Bando | null; ancho: number; grosor?:
   );
   return (
     <div style={{ position: 'relative', width: ancho }}>
-      <div style={{ position: 'absolute', left: -g, right: -g, top: -g, bottom: -g, background: fondo }} />
+      {/* M6 (arbitraje visual del Ep. 3): el almagre contra el corcho da 1,09:1; un contorno claro de 3 px por dentro del borde y una sombra de 6 px del lado del corcho lo despegan sin cambiar el almagre */}
+      <div style={{ position: 'absolute', left: -g, right: -g, top: -g, bottom: -g, background: fondo, boxShadow: `inset 0 0 0 3px ${CONTORNO}, 0 0 6px 1px rgba(20,12,6,0.5)` }} />
       {bando === 'doble' && falta > 0 ? <div style={{ position: 'absolute', left: -g, right: -g, top: -g, bottom: -g, background: medio, opacity: falta, outline: `2px dashed ${ALMAGRE}`, outlineOffset: -2 }} /> : null}
       {bando === 'doble' ? [pestana('investigado', false, undefined, 1 - falta), pestana('denuncio', true)] : bando === 'acusado' ? pestana('investigado', false, 'ACUSADO') : pestana(bando, false, otra)}
       <div style={{ position: 'relative' }}>{children}</div>

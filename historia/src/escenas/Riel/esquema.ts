@@ -82,6 +82,8 @@ const pieza = z.object({
   foco: ventana.optional(),
   mesa: esquemaMesa.optional(),
   recreacion: z.boolean().optional(),
+  /** tira y ficha: tamaño propio de la referencia, px del mundo (una nota que condiciona una cifra; Ep. 3, C18). Sin él, la mitad de `tam`. */
+  refTam: z.number().positive().optional(),
   /**
    * imagen: la lámina es un MP4 (`src` termina en .mp4), sin audio propio (Ep. 3: los gallinazos). Arranca en `en` (la frase a la
    * que está anclada la pieza; con `en: -1` arranca con la escena). `desde`: segundo del clip en que empieza (recorta la cabeza).
@@ -169,6 +171,7 @@ export const esquema = z.object({
   actas: z.array(z.object({ en: z.number(), hasta: z.number(), bando: z.enum(['investigado', 'denuncio', 'doble']).nullable().default(null), sub: z.string().default(''),
     foto: z.object({ src: z.string(), origen: z.number().default(2048) }), campos: z.array(z.object({ etiqueta: z.string(), valor: z.string(), en: z.number() })).min(3),
     sello: sello.optional(), cps: z.number().default(28),
+    /** Etiqueta del campo de cargo (M1, Ep. 3: `CARGO`); sin ella, `CARGO Y AÑOS` (Ep. 1 y 2). */ etiquetaCargo: z.string().optional(),
     /** La fuente del acta (§24.8): chica, en la esquina de abajo de la hoja; ya no es un campo. */ ref: z.string().optional() })).default([]),
   /** Un objeto que cruza y tapa (transición 3): la carpeta, o un recorte (`src`, con su ancho en px de pantalla). */
   cruces: z.array(z.object({ en: z.number(), dura: z.number().default(1), src: z.string().optional(), ancho: z.number().default(2500), alto: z.number().default(1500), desde: z.enum(['izq', 'der']).default('izq') })).default([]),

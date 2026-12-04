@@ -286,6 +286,8 @@ export type ActaProps = {
   /** Nombre y cargo van junto a la foto; el resto, en filas. */
   nombre: CampoActa;
   cargo: CampoActa;
+  /** Etiqueta del campo de cargo (M1, Ep. 3: `CARGO`); por defecto `CARGO Y AÑOS`. */
+  etiquetaCargo?: string;
   filas: CampoActa[];
   /**
    * Qué le pasó. Sin sello, el acta queda **abierta**: el lugar del sello se ve vacío (un recuadro punteado) y los campos
@@ -318,7 +320,7 @@ export type ActaProps = {
   referencia?: string;
 };
 
-export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, filas, sello, continua, cps = 40, entra = 0, sinMesa = false, densa = false, bando = null, referencia }) => {
+export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, cargo, etiquetaCargo, filas, sello, continua, cps = 40, entra = 0, sinMesa = false, densa = false, bando = null, referencia }) => {
   const bandos: ('investigado' | 'denuncio')[] = bando === 'doble' ? ['investigado', 'denuncio'] : bando === 'acusado' ? ['investigado'] : bando ? [bando] : [];
   const kE = sinMesa ? 1 : tramo(t, entra, 0.55, 'tenso');
   const sellos = sello === undefined ? [] : Array.isArray(sello) ? sello : [sello];
@@ -388,7 +390,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
             {etiqueta('NOMBRE')}
             {campo(nombre, densa ? 40 : 46, fuente.imprenta)}
             <div style={{ height: densa ? 6 : 12 }} />
-            {etiqueta('CARGO Y AÑOS')}
+            {etiqueta(etiquetaCargo ?? 'CARGO Y AÑOS')}
             {campo(cargo, densa ? 23 : 30)}
           </div>
           {/* filas */}

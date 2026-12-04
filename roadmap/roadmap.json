@@ -3717,6 +3717,32 @@
         "maquina": null
       },
       "nota": "Decidido por Gerson el 2026-12-04."
+    },
+    {
+      "id": "e3-animatic-a2-arbitraje-visual",
+      "fase": "e2",
+      "titulo": "Ep. 3 · animatic A2: arbitraje visual aplicado a las muestras A (0-120 s) y B (236-356 s)",
+      "entregable": "historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md + motor Riel (M1, M2, M5, M6, M7, M11)",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-04",
+        "fin": "2026-12-04"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md",
+        "historia/out/ep3-a2/hojaA.jpg",
+        "historia/out/ep3-a2/hojaB.jpg"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      },
+      "nota": "Decisiones de Gerson pendientes aplicadas de forma provisional (ver el informe). Sin video completo renderizado."
     }
   ]
 }

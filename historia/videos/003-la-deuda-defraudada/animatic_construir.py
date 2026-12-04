@@ -59,29 +59,29 @@ ESCALAS = {"t1": 20, "t2": 240, "t3": 60, "resto": 4}
 # la puesta en cuadro de cada hito (rótulos de linea.json; `fila`: la de su barra; `carril`: el de linea.json)
 RIEL = {
     "h-salida-la-fuente": {"rotulo": "ACUSACIÓN DE LA FUENTE", "bando": "investigado"},
-    "h-arreglo-londres": {"rotulo": "ARREGLO DE LA DEUDA EXTERNA"},
-    "h-ley-consolidacion": {"rotulo": "LEY DE CONSOLIDACIÓN"},
-    "h-saldo-1851": {"rotulo": "5 MILLONES DE PESOS"},
+    "h-arreglo-londres": {"rotulo": "ARREGLO"},
+    "h-ley-consolidacion": {"rotulo": "LEY"},
+    "h-saldo-1851": {"rotulo": "5 MILLONES"},
     "h-echenique-asume": {"rotulo": "ECHENIQUE ASUME", "bando": "investigado"},
     "h-gobierno-echenique": {"rotulo": "COSTO DE LA CORRUPCIÓN", "barra": "GOBIERNO DE ECHENIQUE · 1851-1855", "fila": 0, "bando": "investigado"},
-    "h-testimonio-clay": {"rotulo": "TESTIMONIO DE CLAY", "bando": "denuncio"},
-    "h-saldo-1852": {"rotulo": "24 MILLONES DE PESOS"},
+    "h-testimonio-clay": {"rotulo": "CLAY"},
+    "h-saldo-1852": {"rotulo": "24 MILLONES"},
     "h-reclamo-novoa": {"rotulo": "RECLAMO DE NOVOA"},
     "h-aviso-plazo-novoa": {"rotulo": "FUERA DE PLAZO"},
-    "h-aprobacion-novoa": {"rotulo": "APROBADO POR 948 500"},
+    "h-aprobacion-novoa": {"rotulo": "APROBADO"},
     "h-intervencion-torrico": {"rotulo": "INTERVIENE TORRICO", "bando": "investigado"},
-    "h-carta-la-fuente-enero": {"rotulo": "ENERO · CARTA AL MINISTRO"},
+    "h-carta-la-fuente-enero": {"rotulo": "ENERO · CARTA"},
     "h-plazo-junio": {"rotulo": "JUNIO · PLAZO"},
-    "h-carta-la-fuente-junio": {"rotulo": "3 DE JUNIO · SEGUNDA CARTA"},
+    "h-carta-la-fuente-junio": {"rotulo": "JUNIO · CARTA"},
     "h-carta-murrieta": {"rotulo": "CARTA A MURRIETA"},
     "h-plazo-octubre": {"rotulo": "OCTUBRE · PLAZO"},
-    "h-mision-mendiburu": {"rotulo": "MENDIBURU VA A LONDRES"},
+    "h-mision-mendiburu": {"rotulo": "A LONDRES"},
     "h-primera-carta-elias": {"rotulo": "AGOSTO · EL COMERCIO"},
-    "h-segunda-carta-elias": {"rotulo": "16 DE AGOSTO · 2.ª CARTA", "bando": "denuncio"},
-    "h-abolicion": {"rotulo": "SE ABOLE LA ESCLAVITUD"},
+    "h-segunda-carta-elias": {"rotulo": "AGOSTO · CARTA"},
+    "h-abolicion": {"rotulo": "ABOLICIÓN"},
     "h-grabado-torrico": {"rotulo": "GRABADO DE TORRICO"},
     "h-defensa-echenique": {"rotulo": "DEFENSA DE ECHENIQUE"},
-    "h-tesis-quiroz": {"rotulo": "TESIS DE QUIROZ", "bando": "denuncio"},
+    "h-tesis-quiroz": {"rotulo": "TESIS DE QUIROZ"},
     "h-libro-quiroz": {"rotulo": "LA DEUDA DEFRAUDADA"},
 }
 EP = Episodio(RESP, ESCALAS, RIEL)
@@ -153,8 +153,11 @@ video = {
 }
 (AQUI / "escenas.json").write_text(json.dumps(video, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 faltan_aplanar = riel_motor.escribe_aplanar(EP)
+# M7 (arbitraje visual): rótulos por ventana de 60 s, visibles y encendidas por cuadro, tomas de mapa y letra chica; son avisos, no bloquean
+import riel_comprueba  # noqa: E402
+AVISOS_EP, MEDIDAS_EP = riel_comprueba.comprobar_episodio(ESC, riel_motor.caja)
 (AQUI.parent.parent / "out" / "ep3-a1").mkdir(parents=True, exist_ok=True)
-(AQUI.parent.parent / "out" / "ep3-a1" / "constructor.json").write_text(json.dumps({"cuenta": EP.cuenta, "arreglos": EP.arreglos, "avisos": EP.avisos, "errores": EP.errores}, ensure_ascii=False, indent=1), encoding="utf-8")
+(AQUI.parent.parent / "out" / "ep3-a1" / "constructor.json").write_text(json.dumps({"cuenta": EP.cuenta, "arreglos": EP.arreglos, "avisos": EP.avisos, "errores": EP.errores, "avisos_episodio": AVISOS_EP, "medidas_episodio": MEDIDAS_EP}, ensure_ascii=False, indent=1), encoding="utf-8")
 total = sum(S.fin for S, _ in ESC)
 print(f"escenas.json del Ep. 3 (A1, voz estimada): {len(EP.piezas)} piezas, {len(EP.flechas)} flechas, {len(EP.hitos)} hitos en el riel; {EP.n_anclas} anclas comprobadas, ninguna entra antes de ser nombrada; ≈ {total:.1f} s")
 print("composición (§22):", ", ".join(f"{k.replace('_', ' ')} {v}" for k, v in EP.cuenta.items()), f"· {len(EP.arreglos)} arreglos en out/ep3-a1/constructor.json")
@@ -164,6 +167,9 @@ for a in (EP.arreglos if "--arreglos" in sys.argv else []):
     print("ARREGLO ·", a)
 for a in EP.avisos:
     print("AVISO ·", a)
+for a in AVISOS_EP:
+    print("AVISO (M7) ·", a)
+print("medidas (M7):", json.dumps(MEDIDAS_EP, ensure_ascii=False))
 for a in EP.errores:
     print("ERROR ·", a)
 for m in MASCOTAS:

@@ -240,10 +240,20 @@ export const RielMundo: React.FC<{
       </svg>
       {numeros}
       {/* el título de cada tramo, a máquina, en el borde de abajo de la cinta */}
-      {titulos.map((s) => (
-        <div key={`t${s.x0}`} style={{ position: 'absolute', left: Math.max(s.x0 + 22, Math.min(bordeIzq + 30, s.x0 + (s.hasta - s.desde) * s.ppa - 520)), top: y + ALTO_RIEL / 2 - 32,
-          fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1, color: LETRA_CHICA, letterSpacing: '0.08em', whiteSpace: 'nowrap' }}>{s.tramo!.titulo.toUpperCase()}</div>
-      ))}
+      {/* M5 (arbitraje visual del Ep. 3): el título no pasa del fin de su tramo (no se pisa con el del siguiente), se oculta bajo la cuña del cursor y con la cámara cerca (escala > 1,1) */}
+      {camara.escala > 1.1 ? null : titulos.map((s) => {
+        const x1 = s.x0 + (s.hasta - s.desde) * s.ppa;
+        const left = Math.max(s.x0 + 22, Math.min(bordeIzq + 30, x1 - 520));
+        const ancho = Math.max(0, x1 - left - 16);
+        const texto = s.tramo!.titulo.toUpperCase();
+        const estimado = Math.min(ancho, texto.length * 26 * 0.66);
+        const bajoCuna = cursor !== null && (() => { const cx = xDeAno(linea, cursor); return left < cx + 66 && left + estimado > cx - 66; })();
+        if (ancho < 90 || bajoCuna) return null;
+        return (
+          <div key={`t${s.x0}`} style={{ position: 'absolute', left, top: y + ALTO_RIEL / 2 - 32, maxWidth: ancho, overflow: 'hidden', textOverflow: 'ellipsis',
+            fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1, color: LETRA_CHICA, letterSpacing: '0.08em', whiteSpace: 'nowrap' }}>{texto}</div>
+        );
+      })}
 
       {memoria ? <MemoriaMundo linea={linea} memoria={memoria} y={y} izq={izq} der={der} camara={camara} cursor={cursor} /> : null}
       {/* el corredor de latón: marca el año donde está la atención (debajo de barras y etiquetas: no tapa ningún rótulo) */}
@@ -299,7 +309,10 @@ export const RielMundo: React.FC<{
         const s = soloAbajo ? 1 : h.carril === 'arriba' ? -1 : 1;
         const foco = e.foco ?? 1;
         const rebote = e.en < 0 ? 0 : asienta(t, e.en + 0.3, 5, 22, 9);
-        const yEt = (soloAbajo ? y + (h.carril === 'arriba' ? franja.cerca : franja.lejos) : y + s * (CUELGA + (h.hasta !== null ? 38 : 0))) + s * rebote;
+        // M5: una etiqueta a menos de 120 px de la anterior de su carril baja a una segunda fila (que no se pisen)
+        const previos = linea.hitos.filter((o) => o.carril === h.carril && o.id !== h.id && estados[o.id]?.en !== undefined && xDeFecha(linea, o.fecha) < x && x - xDeFecha(linea, o.fecha) < 120);
+        const fila = previos.length % 2;
+        const yEt = (soloAbajo ? y + (h.carril === 'arriba' ? franja.cerca : franja.lejos) : y + s * (CUELGA + (h.hasta !== null ? 38 : 0))) + s * (rebote + fila * 108);
         const color = h.bando && h.bando !== 'doble' ? BANDOS[h.bando].color : OCRE_OSCURO;
         const dudoso = !!h.verificar || !h.fuente.trim();
         return (

@@ -459,7 +459,7 @@ class Esc:
         EP.piezas[pid][2].append((self.k, kw))
         return e
 
-    def equivale(self, de, texto, tras, nota="corta", x=None, y=None, dy=0, size=26, pausa=0.15, respiro_min=0.5, ancla=None):
+    def equivale(self, de, texto, tras, nota="corta", x=None, y=None, dy=0, size=26, pausa=0.15, respiro_min=0.5, ancla=None, nota_tam=None):
         """Una equivalencia en moneda de hoy (§26), declarada como dato: una línea subordinada a la cifra en pesos que entra en el
         respiro que sigue a la frase `tras` (donde la voz dice la cifra), con su asterisco y su nota al pie (`larga`: el método
         entero, una sola vez y antes que ninguna corta; `corta`: las demás). La nota va chica en la esquina de su caja (§24.8).
@@ -490,10 +490,10 @@ class Esc:
         p = EP.piezas[de][1]
         x0, y0, x1, y1 = C.caja_pieza(p, MARCO)
         pid = de + "_SOLES"
-        q = {"tam": 26, "texto": texto, "ref": ref}
+        q = {"tam": 26, "texto": texto, "ref": ref, **({"refTam": nota_tam} if nota_tam else {})}   # `nota_tam`: la nota a ese tamaño (px del mundo), si la letra de la referencia no alcanza (Ep. 3, C18)
         h = C.caja_pieza({**q, "tipo": "tira", "x": 0, "y": 0, "ancho": 0}, MARCO)[3] * 2
         self.pz(pid, "tira", EP.piezas[de][3], (x if x is not None else (x0 + x1) / 2) - EP.x(EP.piezas[de][3]), round(y1 + 10 + h / 2 + dy), 400,
-                en=en, ancla=tras, cam=False, sobre=(de,), texto=texto, ref=ref, tam=26, rot=p.get("rot", 0) * 0.5, **({"filete": p["filete"]} if p.get("filete") else {}),
+                en=en, ancla=tras, cam=False, sobre=(de,), texto=texto, ref=ref, tam=26, rot=p.get("rot", 0) * 0.5, **({"refTam": nota_tam} if nota_tam else {}), **({"filete": p["filete"]} if p.get("filete") else {}),
                 motivo=f"§26: la equivalencia en soles entra en el respiro que sigue a la cifra ({sig - fin:.1f} s)")
         return en
 
@@ -626,7 +626,7 @@ class Esc:
         yh = (262 if h["carril"] == "arriba" else 404) + 52
         EP.hilos.append((self.k, {"de": [EP.x(X.ano_de(h["fecha"])), yh], "a": [round((c[0] + c[2]) / 2), round(c[1] + 8)], "en": round(max(p["en"], EP.hitos[hid]["en"] if EP.hitos[hid]["k"] == self.k else 0) + 0.5, 2)}))
 
-    def ventana(self, vid, ano, dx, pie, capas, ancla=None, hasta=None, ya=False, y=None, w=None, empuje=(975, 545, 1.04), rot=None, fondo="#1c1b19", camara=None):
+    def ventana(self, vid, ano, dx, pie, capas, ancla=None, hasta=None, ya=False, y=None, w=None, empuje=(975, 545, 1.04), rot=None, fondo="#1c1b19", camara=None, recreacion=False):
         """Una foto que es un escenario. La cámara entra apenas se clava (`ancla`) y vuelve en `hasta`. `ya`: la escena empieza adentro."""
         y, w = YV if y is None else y, WV if w is None else w
         e = -1 if ya else self._reg(vid, ancla, None, 0.05, None, None, difiere=False)
@@ -637,6 +637,8 @@ class Esc:
         mesa = {"fondo": fondo, "capas": capas, "inicio": {"x": 960, "y": 540, "escala": 1.0},
                 "camara": camara if camara is not None else [{"en": a, "dura": 1.6 if figuras else max(4.0, hasta - a), "x": empuje[0], "y": empuje[1], "escala": empuje[2], "peso": "natural"}]}   # `camara`: un recorrido propio (panorámica)
         p = {"id": vid, "tipo": "ventana", "x": EP.x(ano) + dx, "y": y, "ancho": w, "en": e, "pie": pie, "mesa": mesa}
+        if recreacion:      # M11: el sello RECREACIÓN en el marco de la ventana (Ep. 3)
+            p["recreacion"] = True
         r = C.ubicar(C.caja_pieza(p, MARCO), "ventana", e, self._obst(), libre_de=(vid,))    # la ventana también busca sitio libre (§22.3)
         if r is None:
             EP.errores.append(f"{self.s}: la ventana {vid} no tiene sitio libre en el corcho: espera o sobra")
@@ -662,8 +664,13 @@ class Esc:
         self.masc.append(PZ.mascota(especie, claves, alto, z, detras, sale if sale else None))
         MASCOTAS.append((n, self.s, escalon, que))
 
-    def acta(self, en, bando, sub, foto, campos, sello=None, cps=28, lee=17.0):
-        """Un acta a cuadro: entra y sale detrás de la carpeta que cruza. Se escribe a `cps` y se queda lo que tarda en leerse (17 por s)."""
+    def acta(self, en, bando, sub, foto, campos, sello=None, cps=28, lee=17.0, cargo=None, etiqueta_cargo="CARGO"):
+        """Un acta a cuadro: entra y sale detrás de la carpeta que cruza. Se escribe a `cps` y se queda lo que tarda en leerse (17 por s).
+        `bando=None`: sin respaldo, sin color (M2, Ep. 3: un acta que no es de investigado ni de denunciante). `cargo` (M1, Ep. 3): el valor del campo
+        de cargo, con su etiqueta `etiqueta_cargo` (por defecto CARGO); entra detrás del NOMBRE y los demás `campos` quedan como filas con SU etiqueta
+        (PEDÍA, OFICIALMENTE, DECLARÓ…). Sin `cargo`, el segundo campo sigue siendo el cargo (Ep. 1 y 2, sin cambio)."""
+        if cargo is not None:
+            campos = [campos[0], (etiqueta_cargo, cargo)] + list(campos[1:])
         s, cs, n = en + 0.4, [], 0
         ref = None
         for etq, val in campos:            # la fuente no es un campo: va chica en la esquina de la hoja (§24.8)
@@ -680,6 +687,8 @@ class Esc:
             n += len(val) + len(etq)
         hasta = round(max(s + 1.2, en + 0.4 + n / lee + 0.8), 2)
         a = {"en": round(en, 2), "hasta": hasta, "bando": bando, "sub": sub, "foto": {"src": foto}, "campos": cs, "cps": cps}
+        if cargo is not None:
+            a["etiquetaCargo"] = etiqueta_cargo
         if ref:
             a["ref"] = ref
         if sello:
