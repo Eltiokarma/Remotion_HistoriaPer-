@@ -2,7 +2,7 @@
 
 Los textos de esta carpeta son monografías, no las [fichas de selección de temas](../estado.md). La meta es 100 monografías en Markdown, cada una con 8–10 páginas de cuerpo sin contar bibliografía ni acta, con investigación documental y dos lecturas. **Los únicos trabajos que cuentan son los que aparecen en la tabla de entregas.** El banco de fichas no suma al total de esta etapa.
 
-**Total verificado: 61 de 100 monografías.**
+**Total verificado: 63 de 100 monografías.**
 
 ## Primera tanda
 
@@ -44,6 +44,8 @@ La prueba de extensión usa papel A4, márgenes de 2,5 cm, Times de 12 puntos, i
 | FEH028 | [El tiempo que necesitaba la soya del Cerrado para florecer](028-soya-cerrado-fotoperiodo.md) | 9 | [Acta](revision/FEH028.md) |
 | FEH029 | [¿A qué hogares llegó el dinero de Bolsa Família?](029-bolsa-familia-a-quien-llega.md) | 9 | [Acta](revision/FEH029.md) |
 | FEH030 | [Los automóviles del Mercosur tenían reglas propias](030-mercosur-automoviles-reglas.md) | 9 | [Acta](revision/FEH030.md) |
+| FEH031 | [El impuesto que podía financiar una fábrica en el Nordeste](031-sudene-impuesto-inversion.md) | 9 | [Acta](revision/FEH031.md) |
+| FEH032 | [¿Qué quería decir que el petróleo era «nuestro»?](032-petrobras-quien-hacia-que.md) | 9 | [Acta](revision/FEH032.md) |
 | FEH042 | [El precio del canal antes de que Panamá lo administrara](042-panama-del-contrato-al-traspaso.md) | 9 | [Acta](revision/FEH042.md) |
 | FEH043 | [¿Cuánto bosque salvó pagar por conservarlo?](043-costa-rica-pagar-por-el-bosque.md) | 8 | [Acta](revision/FEH043.md) |
 | FEH044 | [La finca que valía una cosa para el impuesto y otra para el dueño](044-guatemala-reforma-valor-fiscal.md) | 9 | [Acta](revision/FEH044.md) |
