@@ -2,7 +2,7 @@
 
 Los textos de esta carpeta son monografías, no las [fichas de selección de temas](../estado.md). La meta es 100 monografías en Markdown, cada una con 8–10 páginas de cuerpo sin contar bibliografía ni acta, con investigación documental y dos lecturas. **Los únicos trabajos que cuentan son los que aparecen en la tabla de entregas.** El banco de fichas no suma al total de esta etapa.
 
-**Total verificado: 55 de 100 monografías.**
+**Total verificado: 57 de 100 monografías.**
 
 ## Primera tanda
 
@@ -51,6 +51,8 @@ La prueba de extensión usa papel A4, márgenes de 2,5 cm, Times de 12 puntos, i
 | FEH048 | [La caoba, el río y quienes podían mandar en el bosque de Belice](048-belice-caoba-y-esclavitud.md) | 10 | [Acta](revision/FEH048.md) |
 | FEH049 | [El maíz que entró por encima del cupo](049-mexico-maiz-tlcan.md) | 10 | [Acta](revision/FEH049.md) |
 | FEH050 | [México, agosto de 1982. La deuda de 80 000 millones y el pago del lunes](050-mexico-deuda-vencimiento-1982.md) | 9 | [Acta](revision/FEH050.md) |
+| FEH051 | [Costa Rica: el caficultor entregaba su cosecha antes de conocer el precio final](051-costa-rica-cafe-liquidacion.md) | 10 | [Acta](revision/FEH051.md) |
+| FEH052 | [El libreto que podía impedirle a un jornalero cambiar de finca](052-guatemala-jornaleros-y-adelantos.md) | 9 | [Acta](revision/FEH052.md) |
 | FEH061 | [¿A quién indemnizó Gran Bretaña cuando abolió la esclavitud?](061-compensacion-jamaica.md) | 9 | [Acta](revision/FEH061.md) |
 | FEH062 | [¿Por qué convenía comprar un ingenio en marcha?](062-comprar-ingenio-barbados.md) | 9 | [Acta](revision/FEH062.md) |
 | FEH063 | [El lago de asfalto que se convirtió en concesión](063-asfalto-trinidad.md) | 9 | [Acta](revision/FEH063.md) |
