@@ -324,6 +324,8 @@ def cajas_hitos(linea, x_de_ano, ano_de, franja=None):
     for h in linea["hitos"]:
         x = x_de_ano(linea, ano_de(h["fecha"]))
         w = max(ancho_texto(h.get("rotulo") or "", "maquina", 26), ancho_texto("" if h.get("fuente_en") else (h.get("fuente") or ""), "mono", REF["min"], 0.02), 150) + 40     # la fuente del hito va chica (§24.8)
+        if h.get("fecha_texto"):      # la línea grande dice otra cosa en lugar del año (`fecha_texto`, Linea.tsx): se mide
+            w = max(w, ancho_texto(h["fecha_texto"], "imprenta", 36, 0.05) + 40)
         y = franja["cerca"] if h.get("carril", "arriba") == "arriba" else franja["lejos"]
         out[h["id"]] = (x - w / 2, y - 58, x + w / 2, y + 58)
     return out

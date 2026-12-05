@@ -49,6 +49,10 @@ export const esquemaHito = z.object({
   rotulo: z.string().optional(),
   /** `incierta` (Ep. 2 A3): el libro no da la fecha; la etiqueta dice «POR ESOS AÑOS» y su barra va punteada. */
   precision: z.enum(['ano', 'decada', 'aprox', 'incierta']).optional(),
+  /** Lo que dice la línea grande de la etiqueta en lugar de la fecha, cuando el libro no da el año del hito y no se escribe uno
+   *  (Ep. 1, Alasta: «tras la carta de diciembre de 1764»; decisión de Gerson, 2026-12-05). La `fecha` queda solo para ubicarlo
+   *  en la cinta: con `fecha_texto`, ningún año suyo sale en pantalla, ni «HACIA …». */
+  fecha_texto: z.string().optional(),
   /** Texto de la barra de duración (si `hasta` no es null). */
   barra: z.string().optional(),
   /** Bando del hito, del reparto y solo con respaldo del libro (§17.4): tiñe la barra y el filete de la etiqueta. */
@@ -121,6 +125,7 @@ export const anchoDe = (linea: Linea): number => xDeAno(linea, linea.hasta);
 
 /** Cómo se escribe la fecha de un hito en su etiqueta. */
 export const fechaEscrita = (h: Hito): string => {
+  if (h.fecha_texto) return h.fecha_texto;
   const a = h.fecha.slice(0, 4);
   if (h.precision === 'decada') return `DÉCADA DE ${a}`;
   if (h.precision === 'aprox') return `HACIA ${a}`;

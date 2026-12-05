@@ -408,7 +408,11 @@ regenerado y comprobado, con los tiempos que no se midieron en `null`.
 
 ## Parte D · Lo que quedó abierto en el Ep. 1 (5 de diciembre de 2026)
 
-- Corcho bajo el riel en los tramos de A17: sin corregir.
+- Corcho bajo el riel (A17): corregido en el motor detrás de la bandera `EP.bajo_riel` (solo Ep. 1; el Ep. 3 sale idéntico). Recentra,
+  aleja (×0,93, ×0,86, nunca < 0,7) o abre la toma. Siguen asomando bordes en s05 (10:17), s06 (11:21, ~114 px) y s08 (~16:40, toma
+  abierta a 0,6); bajo el riel en total pasó de 561,5 a 454 segundos-pieza. Para otro episodio: activar la bandera y comparar antes y después.
+- Alasta: el riel ya no muestra año (campo `fecha_texto` del hito, «TRAS LA CARTA DE DICIEMBRE DE 1764»); el hito dejó de estar en `verificar`.
+- El Ep. 2 no construye («no existe el ciclo gato-arrastra-bolsa-der»): falla anterior a esta ronda.
 - Ventanas cuyo título bajó por los rótulos de abajo: se aplanaron y subieron en el commit `9446ca7`; si se vuelven a tocar, se
   aplanan otra vez.
 - Dos huecos de 0,7 s en s09 (pista `aprender-a-medir`) y los cruces entre familias de tonalidad (670, 838 y 951 s): nadie los oyó.

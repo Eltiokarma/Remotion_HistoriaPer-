@@ -577,9 +577,10 @@ pue += [Im(CURACA, 400, 330, 210, cac, etiqueta=etq("EL CACIQUE", cac + 0.3, siz
 # sean de la misma época (fuentes.md). Entra con «el pago anual»; la equivalencia, en la pausa que sigue (0,42 s: la frase no deja más)
 pue += [Tx("TRIBUTO: ENTRE 4 Y 9 PESOS AL AÑO · Q, PP. 67-68 Y N. 16", 470, 950, A("el pago anual"), 34, w=900),
         S.equivale(None, "≈ DE UNA A DOS SEMANAS DE TRABAJO EN LA MINA*", "Él cobraba el tributo", nota="corta", x=1220, y=960, respiro_min=0.4)]
-S.ventana("V_PUEBLO", 1575, 640, "EL TRIBUTO Y LA DOBLE CUENTA", pue, "Él cobraba el tributo", rep - 0.2, rot="DÉCADA DE 1560")
+S.ventana("V_PUEBLO", 1575, 640, "EL TRIBUTO Y LA DOBLE CUENTA", pue, "Él cobraba el tributo", rep - 0.2, rot="EL TRIBUTO")
 # el cursor de cuadro estaba en 1575 (el sitio de las fotos en el corcho), un año que nadie dice: va al medio de la década en que se creó el cargo (Q, p. 68),
-# con el rótulo «DÉCADA DE 1560» (en 1560 justo, la cuña tapaba la marca del año en la cinta)
+# (en 1560 justo, la cuña tapaba la marca del año en la cinta). El rótulo del cursor dice lo que dice la voz: «EL TRIBUTO», «EL REPARTO», y «DÉCADA DE 1560»
+# recién con «en la década de mil quinientos sesenta» (auditoría del riel, 2026-12-05: antes salía desde V_PUEBLO, 30 s antes de la voz)
 S.cursor_en(1575, 1565)
 S.olvida([1812, 1707, 1702], 0.0)    # 1812, 1707 y 1702 no se explican en la escena de los corregidores: años sueltos
 abajo_v(S, "V_PUEBLO", 1565, "EL CORREGIDOR", [I_CORREG], ancla="der")
@@ -599,7 +600,10 @@ col = [dict(PZ.cielo_capa(rec(CAP + "costa-dia/cielo.jpg", LOC + "obraje.jpg"), 
        Tx("REPARTO = VENTA FORZADA DE MERCANCÍAS Y MULAS", 960, YT, rep + 0.9, 40),
        *PZ.monedas((1780, 330), (1250, 930), ex + 0.1, n=110, dura=fex - ex + 3.6, tam=38, abre=120, vuelo=0.8, plata=True),
        Tx("«A PRECIOS EXORBITANTES» · Q, P. 68", 1250, 1010, ex, 36, color=DOR, w=820, enfasis="EXORBITANTES"), Tx("UNA MULA", 560, 1010, t_mu + 2.9, 30, w=300)]
-S.ventana("V_REPARTO", 1575, 1340, "EL REPARTO", col, "Además estaba el reparto", que - 0.3, y=YV + 60, rot="DÉCADA DE 1560")
+S.ventana("V_REPARTO", 1575, 1340, "EL REPARTO", col, "Además estaba el reparto", que - 0.3, y=YV + 60, rot="EL REPARTO")
+dec = A("en la década de mil quinientos sesenta")
+S.rot_cuadro[-1]["hasta"] = round(dec, 2)       # «EL REPARTO» sigue hasta que la voz dice la década (sin rótulo, el cursor diría «1565», que nadie dice)
+S.rot_cuadro.append({"desde": round(dec, 2), "hasta": round(dec + 2.5, 2), "texto": "DÉCADA DE 1560"})   # hasta que la cámara vuelve a la cinta, donde la dice la etiqueta del hito
 abajo_v(S, "V_REPARTO", 1565, "EL CORREGIDOR", [I_CORREG], ancla="der")
 S.sfx.append({"en": round(ex + 0.4, 2), "nombre": "monedas", "volumen": 0.35, "dura": 2.5})
 S.hito("h-corregidor-1560", "en la década de mil quinientos sesenta", barra=1.0)
@@ -961,7 +965,10 @@ S.cierra()
 S = Esc("s08", "residencias que no castigaban", 4, "de «había juicios» a «los juicios no castigaban: el virrey que acusó a Ulloa queda sin pena registrada, los castigos caen abajo y la mina que Ulloa entregó se viene abajo»",
         "la escena del sello: casi todo en el tablero; la única salida es el derrumbe de 1786, sin personas")
 A = S.A
-YC, YD = 1560, 2060
+# la franja de s08 baja 140 px (era 1560 y 2060): pegada bajo las piezas de s07 (DESPOTICA, INTEND), con la cámara cerca sus tiras
+# quedaban asomando bajo el riel de cuadro (s08 15:51–16:09 y 16:42–16:51; auditoría del riel, 2026-12-05). Con aire entre las dos
+# franjas, el encuadre deja lo de s07 fuera de cuadro, por encima. s09 vuelve a YC = 1560
+YC, YD = 1700, 2200
 S.pz("INEFICACIA", "tira", 1777, -200, YC - 60, 480, "de prominente ineficacia", texto=["JUICIOS DE RESIDENCIA:", "«DE PROMINENTE INEFICACIA»"], sub="Q, P. 69", tam=30, filete="#b3261e")
 S.pz("ABSUELTOS", "tira", 1777, -200, YC + 130, 520, "absueltos o reprendidos levemente", texto=["«…ABSUELTOS O REPRENDIDOS", "LEVEMENTE»"], sub="Q, P. 69", tam=28)
 S.hito("h-residencia-1717", "Algunos virreyes perdieron el cargo")
@@ -1040,6 +1047,7 @@ S = Esc("s09", "la cuenta de la colonia", 3, "de «se robaba» a «lo desviado e
         "los mismos dos millones, dos varas de medir; en los años de Ulloa, más de la mitad del gasto»",
         "una sola pila que no cambia de tamaño, puesta al lado de dos cosas de tamaño muy distinto: la cámara se abre cuando cambia la vara de medir")
 A = S.A
+YC = 1560           # la franja de s09 no cambia (s08 bajó la suya)
 ent9 = A("Entonces, según la cuenta de Quiroz")
 S.pz("CUENTA", "tira", 1806, -560, YC - 120, 520, "Quiroz no buscó condenas", texto="QUIROZ NO BUSCÓ CONDENAS: SACÓ LA CUENTA", sub="Q, PP. 122-125", tam=28)
 # Cuadro 1.2 (Q, p. 125), promedios anuales por década, en millones de pesos: costo de la corrupción, gasto fiscal y PBI estimado (plata / 0,1).

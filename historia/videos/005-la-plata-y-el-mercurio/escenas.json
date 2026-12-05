@@ -522,7 +522,7 @@
        "id": "h-orden-madrid-1764",
        "fecha": "1764-07",
        "hasta": null,
-       "carril": "arriba",
+       "carril": "abajo",
        "piezas": [
         "orden-real-sello",
         "tira-orden-madrid"
@@ -812,8 +812,8 @@
        "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
-       "rotulo": "ALASTA, PRESO",
-       "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+       "rotulo": "TRAS LA CARTA DE DICIEMBRE DE 1764",
+       "fecha_texto": "ALASTA, PRESO"
       },
       {
        "id": "h-empleados-presos",
@@ -885,7 +885,7 @@
       "en": 36.28,
       "dura": 0.65,
       "x": 13690,
-      "y": 998,
+      "y": 958,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_HUANCA"
@@ -912,7 +912,7 @@
       "en": 62.81,
       "dura": 0.9,
       "x": 12640,
-      "y": 1030,
+      "y": 990,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "«para responder esa pregunta»: la pregunta, sola y en foco (nota 3)"
@@ -3784,7 +3784,7 @@
        "id": "h-orden-madrid-1764",
        "fecha": "1764-07",
        "hasta": null,
-       "carril": "arriba",
+       "carril": "abajo",
        "piezas": [
         "orden-real-sello",
         "tira-orden-madrid"
@@ -4074,8 +4074,8 @@
        "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
-       "rotulo": "ALASTA, PRESO",
-       "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+       "rotulo": "TRAS LA CARTA DE DICIEMBRE DE 1764",
+       "fecha_texto": "ALASTA, PRESO"
       },
       {
        "id": "h-empleados-presos",
@@ -4176,8 +4176,8 @@
       "en": 21.08,
       "dura": 1.3,
       "x": 9824,
-      "y": 744,
-      "escala": 1.285,
+      "y": 724,
+      "escala": 1.195,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_QUITO, JJ"
      },
@@ -4202,36 +4202,36 @@
      {
       "en": 33.43,
       "dura": 0.95,
-      "x": 10464,
-      "y": 855,
-      "escala": 1.032,
+      "x": 10444,
+      "y": 875,
+      "escala": 0.888,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PAPELES, MAR44, JJ44"
      },
      {
       "en": 38.59,
       "dura": 0.95,
-      "x": 10458,
-      "y": 705,
-      "escala": 0.838,
+      "x": 10398,
+      "y": 685,
+      "escala": 0.721,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: LOND, MAR44, V_QUITO"
      },
      {
       "en": 41.59,
       "dura": 0.95,
-      "x": 10458,
-      "y": 705,
-      "escala": 0.838,
+      "x": 10398,
+      "y": 685,
+      "escala": 0.721,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: REG46, MAR44, LOND"
      },
      {
       "en": 45.31,
       "dura": 0.95,
-      "x": 11234,
-      "y": 633,
-      "escala": 0.993,
+      "x": 11194,
+      "y": 541,
+      "escala": 0.829,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: COAUTORES, LOND, REG46"
      },
@@ -4247,9 +4247,9 @@
      {
       "en": 68.26,
       "dura": 0.96,
-      "x": 10542,
-      "y": 1113,
-      "escala": 0.94,
+      "x": 10602,
+      "y": 1093,
+      "escala": 0.874,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_DISCURSO, MAR44, CAPT"
      },
@@ -6824,7 +6824,7 @@
        "id": "h-orden-madrid-1764",
        "fecha": "1764-07",
        "hasta": null,
-       "carril": "arriba",
+       "carril": "abajo",
        "piezas": [
         "orden-real-sello",
         "tira-orden-madrid"
@@ -7114,8 +7114,8 @@
        "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
-       "rotulo": "ALASTA, PRESO",
-       "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+       "rotulo": "TRAS LA CARTA DE DICIEMBRE DE 1764",
+       "fecha_texto": "ALASTA, PRESO"
       },
       {
        "id": "h-empleados-presos",
@@ -7207,7 +7207,7 @@
       "en": 34.72,
       "dura": 1.3,
       "x": 3350,
-      "y": 998,
+      "y": 958,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_REMATE"
@@ -7225,7 +7225,7 @@
       "en": 53.83,
       "dura": 1.3,
       "x": 5630,
-      "y": 998,
+      "y": 958,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CANETE"
@@ -9941,7 +9941,7 @@
        "id": "h-orden-madrid-1764",
        "fecha": "1764-07",
        "hasta": null,
-       "carril": "arriba",
+       "carril": "abajo",
        "piezas": [
         "orden-real-sello",
         "tira-orden-madrid"
@@ -10231,8 +10231,8 @@
        "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
-       "rotulo": "ALASTA, PRESO",
-       "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+       "rotulo": "TRAS LA CARTA DE DICIEMBRE DE 1764",
+       "fecha_texto": "ALASTA, PRESO"
       },
       {
        "id": "h-empleados-presos",
@@ -10332,9 +10332,9 @@
      {
       "en": 52.63,
       "dura": 0.65,
-      "x": 5888,
-      "y": 829,
-      "escala": 1.154,
+      "x": 5655,
+      "y": 649,
+      "escala": 0.793,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CONTRABANDO, CASTELL, SOCIOS"
      },
@@ -10359,9 +10359,9 @@
      {
       "en": 84.74,
       "dura": 1.3,
-      "x": 7367,
+      "x": 7387,
       "y": 981,
-      "escala": 0.955,
+      "escala": 0.821,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PISCO, ESPINOSA, FACCION"
      },
@@ -13627,7 +13627,7 @@
        "id": "h-orden-madrid-1764",
        "fecha": "1764-07",
        "hasta": null,
-       "carril": "arriba",
+       "carril": "abajo",
        "piezas": [
         "orden-real-sello",
         "tira-orden-madrid"
@@ -13917,8 +13917,8 @@
        "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
-       "rotulo": "ALASTA, PRESO",
-       "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+       "rotulo": "TRAS LA CARTA DE DICIEMBRE DE 1764",
+       "fecha_texto": "ALASTA, PRESO"
       },
       {
        "id": "h-empleados-presos",
@@ -14028,7 +14028,7 @@
       "en": 35.88,
       "dura": 1.3,
       "x": 1590,
-      "y": 1005,
+      "y": 965,
       "escala": 1.269,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_REPARTO, V_PUEBLO"
@@ -14054,9 +14054,9 @@
      {
       "en": 55.36,
       "dura": 1.3,
-      "x": 2390,
-      "y": 756,
-      "escala": 1.134,
+      "x": 2570,
+      "y": 696,
+      "escala": 0.975,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MINA, APONTE, GUAMAN"
      },
@@ -16845,11 +16845,16 @@
       {
        "desde": 6.07,
        "hasta": 25.06,
-       "texto": "DÉCADA DE 1560"
+       "texto": "EL TRIBUTO"
       },
       {
        "desde": 25.21,
-       "hasta": 36.48,
+       "hasta": 38.68,
+       "texto": "EL REPARTO"
+      },
+      {
+       "desde": 38.68,
+       "hasta": 41.18,
        "texto": "DÉCADA DE 1560"
       },
       {
@@ -17740,7 +17745,7 @@
        "id": "h-orden-madrid-1764",
        "fecha": "1764-07",
        "hasta": null,
-       "carril": "arriba",
+       "carril": "abajo",
        "piezas": [
         "orden-real-sello",
         "tira-orden-madrid"
@@ -18030,8 +18035,8 @@
        "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
-       "rotulo": "ALASTA, PRESO",
-       "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+       "rotulo": "TRAS LA CARTA DE DICIEMBRE DE 1764",
+       "fecha_texto": "ALASTA, PRESO"
       },
       {
        "id": "h-empleados-presos",
@@ -18122,9 +18127,9 @@
      {
       "en": 21.3,
       "dura": 0.75,
-      "x": 12762,
-      "y": 1758,
-      "escala": 1.3,
+      "x": 12062,
+      "y": 1738,
+      "escala": 1.209,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_BOCA"
      },
@@ -18140,9 +18145,9 @@
      {
       "en": 33.34,
       "dura": 0.75,
-      "x": 12862,
-      "y": 1758,
-      "escala": 1.3,
+      "x": 12802,
+      "y": 1778,
+      "escala": 1.209,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_INGENIO"
      },
@@ -18159,7 +18164,7 @@
       "en": 55.76,
       "dura": 0.75,
       "x": 14222,
-      "y": 1658,
+      "y": 1618,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_HORNO"
@@ -18176,8 +18181,8 @@
      {
       "en": 80.3,
       "dura": 1.3,
-      "x": 12598,
-      "y": 961,
+      "x": 12523,
+      "y": 805,
       "escala": 0.6,
       "peso": "solemne",
       "motivo": "«ahí entraba el fraude»: todo lo anterior queda chico, como esquema de pasos"
@@ -18185,7 +18190,7 @@
      {
       "en": 82.33,
       "dura": 0.95,
-      "x": 13512,
+      "x": 13652,
       "y": 2203,
       "escala": 1.3,
       "peso": "pesado",
@@ -18194,9 +18199,9 @@
      {
       "en": 85.09,
       "dura": 0.95,
-      "x": 13507,
-      "y": 1760,
-      "escala": 1.29,
+      "x": 13567,
+      "y": 1740,
+      "escala": 1.2,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PARTICULARES, MINEROS, V_INGENIO"
      },
@@ -18213,7 +18218,7 @@
       "en": 99.79,
       "dura": 0.7,
       "x": 13842,
-      "y": 2550,
+      "y": 2510,
       "escala": 1.25,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_NOCHE, V_PLAYA"
@@ -18230,7 +18235,7 @@
      {
       "en": 110.04,
       "dura": 1.3,
-      "x": 14664,
+      "x": 14644,
       "y": 2208,
       "escala": 1.06,
       "peso": "solemne",
@@ -18248,8 +18253,8 @@
      {
       "en": 133.68,
       "dura": 1.3,
-      "x": 13932,
-      "y": 1348,
+      "x": 13856,
+      "y": 961,
       "escala": 0.6,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_ROCA, PISOS, V_HORNO"
@@ -24386,7 +24391,7 @@
        "id": "h-orden-madrid-1764",
        "fecha": "1764-07",
        "hasta": null,
-       "carril": "arriba",
+       "carril": "abajo",
        "piezas": [
         "orden-real-sello",
         "tira-orden-madrid"
@@ -24676,8 +24681,8 @@
        "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
-       "rotulo": "ALASTA, PRESO",
-       "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+       "rotulo": "TRAS LA CARTA DE DICIEMBRE DE 1764",
+       "fecha_texto": "ALASTA, PRESO"
       },
       {
        "id": "h-empleados-presos",
@@ -24740,35 +24745,35 @@
      ]
     },
     "inicio": {
-     "x": 13932,
-     "y": 1348,
+     "x": 13856,
+     "y": 961,
      "escala": 0.6
     },
     "tomas": [
      {
       "en": 2.91,
       "dura": 0.95,
-      "x": 14743,
-      "y": 810,
-      "escala": 1.3,
+      "x": 14803,
+      "y": 790,
+      "escala": 1.209,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ULLOA2, VEEDORES"
      },
      {
       "en": 9.07,
       "dura": 0.95,
-      "x": 14744,
-      "y": 810,
-      "escala": 1.3,
+      "x": 14804,
+      "y": 790,
+      "escala": 1.209,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PELIGRO, ULLOA2, VEEDORES"
      },
      {
       "en": 12.31,
       "dura": 0.95,
-      "x": 14802,
-      "y": 769,
-      "escala": 1.193,
+      "x": 14862,
+      "y": 749,
+      "escala": 1.109,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: AGUIRRE, VEEDORES, PELIGRO"
      },
@@ -24784,18 +24789,18 @@
      {
       "en": 27.15,
       "dura": 0.95,
-      "x": 15388,
-      "y": 1101,
-      "escala": 1.298,
+      "x": 15448,
+      "y": 1121,
+      "escala": 1.207,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: HOLGADO, ULLOA2"
      },
      {
       "en": 32.57,
       "dura": 0.95,
-      "x": 15786,
-      "y": 934,
-      "escala": 0.882,
+      "x": 15866,
+      "y": 914,
+      "escala": 0.82,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: FAVOR, AMAT, HOLGADO"
      },
@@ -24811,9 +24816,9 @@
      {
       "en": 51.53,
       "dura": 1.0,
-      "x": 15776,
-      "y": 934,
-      "escala": 0.882,
+      "x": 15876,
+      "y": 914,
+      "escala": 0.82,
       "peso": "pesado",
       "motivo": "vuelve a los dos: el soborno que no pasó"
      },
@@ -24821,7 +24826,7 @@
       "en": 61.39,
       "dura": 0.95,
       "x": 16190,
-      "y": 1453,
+      "y": 1413,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PREMIO6"
@@ -24830,7 +24835,7 @@
       "en": 72.91,
       "dura": 0.95,
       "x": 14730,
-      "y": 835,
+      "y": 815,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PURGATORIO"
@@ -24857,7 +24862,7 @@
       "en": 95.25,
       "dura": 0.95,
       "x": 16459,
-      "y": 1312,
+      "y": 1272,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ORDEN_T, PREMIO6, PREMIO6_SOLES"
@@ -24865,9 +24870,9 @@
      {
       "en": 101.99,
       "dura": 0.95,
-      "x": 16479,
-      "y": 923,
-      "escala": 0.863,
+      "x": 16499,
+      "y": 843,
+      "escala": 0.742,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PANAMA, ORDEN_T, AMAT"
      },
@@ -24884,7 +24889,7 @@
       "en": 111.51,
       "dura": 0.65,
       "x": 16569,
-      "y": 1283,
+      "y": 1263,
       "escala": 1.285,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: LISTA, ORDEN_T, PREMIO6"
@@ -24893,17 +24898,17 @@
       "en": 112.16,
       "dura": 1.1,
       "x": 16755,
-      "y": 905,
-      "escala": 0.945,
+      "y": 764,
+      "escala": 0.728,
       "peso": "pesado",
       "motivo": "la lista: de quién son los delitos (de los que Amat dejó pasar)"
      },
      {
       "en": 113.75,
       "dura": 0.95,
-      "x": 16995,
-      "y": 1274,
-      "escala": 1.3,
+      "x": 16835,
+      "y": 1294,
+      "escala": 1.118,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: DELITOS, BERANGER, ORDEN_T"
      },
@@ -24919,18 +24924,18 @@
      {
       "en": 124.4,
       "dura": 0.95,
-      "x": 16855,
-      "y": 853,
-      "escala": 0.855,
+      "x": 16755,
+      "y": 773,
+      "escala": 0.735,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CITA74, CONSEJO, RECREA6B"
      },
      {
       "en": 131.26,
       "dura": 1.0,
-      "x": 16581,
-      "y": 966,
-      "escala": 0.823,
+      "x": 17061,
+      "y": 946,
+      "escala": 0.765,
       "peso": "pesado",
       "motivo": "Alasta, que seguía en el Perú: se presenta antes de la venganza"
      }
@@ -27235,6 +27240,7 @@
         "fondo": "#e3d2b4"
        }
       ],
+      "selloAncho": 0.936,
       "atenua": [
        [
         72.91,
@@ -27952,7 +27958,8 @@
        "texto": "PRESO",
        "clase": "represalia",
        "en": 142.82
-      }
+      },
+      "selloAncho": 0.982
      }
     ],
     "memoria": {
@@ -29083,7 +29090,7 @@
        "id": "h-orden-madrid-1764",
        "fecha": "1764-07",
        "hasta": null,
-       "carril": "arriba",
+       "carril": "abajo",
        "piezas": [
         "orden-real-sello",
         "tira-orden-madrid"
@@ -29373,8 +29380,8 @@
        "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
-       "rotulo": "ALASTA, PRESO",
-       "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+       "rotulo": "TRAS LA CARTA DE DICIEMBRE DE 1764",
+       "fecha_texto": "ALASTA, PRESO"
       },
       {
        "id": "h-empleados-presos",
@@ -29437,9 +29444,9 @@
      ]
     },
     "inicio": {
-     "x": 16581,
-     "y": 966,
-     "escala": 0.823
+     "x": 17061,
+     "y": 946,
+     "escala": 0.765
     },
     "tomas": [
      {
@@ -29463,9 +29470,9 @@
      {
       "en": 21.51,
       "dura": 0.95,
-      "x": 18064,
-      "y": 797,
-      "escala": 1.3,
+      "x": 18104,
+      "y": 777,
+      "escala": 1.209,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: RENTAS, COPIA"
      },
@@ -29481,9 +29488,9 @@
      {
       "en": 48.08,
       "dura": 1.3,
-      "x": 18315,
-      "y": 1108,
-      "escala": 0.952,
+      "x": 18615,
+      "y": 1010,
+      "escala": 0.712,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUZCO, TRADICION, TUPAC"
      },
@@ -29499,9 +29506,9 @@
      {
       "en": 56.51,
       "dura": 0.9,
-      "x": 18315,
-      "y": 1108,
-      "escala": 0.952,
+      "x": 18615,
+      "y": 1010,
+      "escala": 0.712,
       "peso": "pesado",
       "motivo": "la fecha de la ejecución y su fuente, junto a su foto, el tiempo de leerla"
      },
@@ -29517,18 +29524,18 @@
      {
       "en": 88.74,
       "dura": 1.3,
-      "x": 19318,
-      "y": 864,
-      "escala": 1.066,
+      "x": 19198,
+      "y": 1064,
+      "escala": 0.917,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_ABOLIDO, INTEND, DESPOTICA"
      },
      {
       "en": 93.91,
       "dura": 0.95,
-      "x": 19318,
-      "y": 890,
-      "escala": 1.066,
+      "x": 19658,
+      "y": 675,
+      "escala": 0.746,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ESCOBEDO, INTEND, DESPOTICA"
      }
@@ -31787,6 +31794,7 @@
         "fondo": "#e3d2b4"
        }
       ],
+      "selloAncho": 0.936,
       "atenua": [
        [
         -1,
@@ -32271,6 +32279,7 @@
        "clase": "represalia",
        "en": -1
       },
+      "selloAncho": 0.982,
       "atenua": [
        [
         0.0,
@@ -34007,7 +34016,7 @@
        "id": "h-orden-madrid-1764",
        "fecha": "1764-07",
        "hasta": null,
-       "carril": "arriba",
+       "carril": "abajo",
        "piezas": [
         "orden-real-sello",
         "tira-orden-madrid"
@@ -34297,8 +34306,8 @@
        "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
-       "rotulo": "ALASTA, PRESO",
-       "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+       "rotulo": "TRAS LA CARTA DE DICIEMBRE DE 1764",
+       "fecha_texto": "ALASTA, PRESO"
       },
       {
        "id": "h-empleados-presos",
@@ -34361,61 +34370,61 @@
      ]
     },
     "inicio": {
-     "x": 19318,
-     "y": 890,
-     "escala": 1.066
+     "x": 19658,
+     "y": 675,
+     "escala": 0.746
     },
     "tomas": [
      {
       "en": 5.41,
       "dura": 0.95,
-      "x": 18280,
-      "y": 1432,
+      "x": 17460,
+      "y": 1569,
       "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: INEFICACIA"
+      "motivo": "va a lo que nombra la voz: INEFICACIA, TRADICION"
      },
      {
       "en": 10.89,
       "dura": 0.95,
-      "x": 18268,
-      "y": 1432,
+      "x": 17460,
+      "y": 1569,
       "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ABSUELTOS, INEFICACIA"
+      "motivo": "va a lo que nombra la voz: ABSUELTOS, INEFICACIA, TRADICION"
      },
      {
       "en": 14.35,
       "dura": 0.95,
-      "x": 18232,
-      "y": 1424,
-      "escala": 1.056,
+      "x": 18189,
+      "y": 1731,
+      "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: GUIRIOR, NINGUNA, INEFICACIA"
      },
      {
       "en": 22.23,
       "dura": 0.95,
-      "x": 18526,
-      "y": 1522,
-      "escala": 1.3,
+      "x": 18426,
+      "y": 1782,
+      "escala": 1.118,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: AMAT_R, GUIRIOR, NINGUNA"
      },
      {
       "en": 24.69,
       "dura": 0.95,
-      "x": 18590,
-      "y": 1533,
-      "escala": 1.3,
+      "x": 18490,
+      "y": 1598,
+      "escala": 1.101,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CORRUPTELAS, NINGUNA, AMAT_R"
      },
      {
       "en": 30.17,
       "dura": 0.95,
-      "x": 19455,
-      "y": 1533,
+      "x": 19500,
+      "y": 1673,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CARGOS_R, AMAT_R, CORRUPTELAS"
@@ -34424,7 +34433,7 @@
       "en": 34.71,
       "dura": 0.95,
       "x": 19511,
-      "y": 1618,
+      "y": 1698,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: FIADORES, CARGOS_R"
@@ -34433,7 +34442,7 @@
       "en": 38.97,
       "dura": 0.95,
       "x": 19511,
-      "y": 1618,
+      "y": 1698,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ACREEDORES, DEMANDAS, CARGOS_R"
@@ -34442,7 +34451,7 @@
       "en": 69.5,
       "dura": 1.0,
       "x": 19550,
-      "y": 1654,
+      "y": 1714,
       "escala": 1.25,
       "peso": "pesado",
       "motivo": "vuelve del acta al sello: al que más cargos tuvo no le pasa nada (mascota 8, escalón 3)"
@@ -34450,8 +34459,8 @@
      {
       "en": 71.31,
       "dura": 0.95,
-      "x": 18680,
-      "y": 2312,
+      "x": 18480,
+      "y": 2412,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: HISTORIADOR"
@@ -34459,18 +34468,18 @@
      {
       "en": 79.95,
       "dura": 0.95,
-      "x": 18780,
-      "y": 1713,
-      "escala": 0.735,
+      "x": 18683,
+      "y": 1630,
+      "escala": 0.678,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: MEDIANOS, HISTORIADOR, DEMANDAS_SOLES"
      },
      {
       "en": 85.79,
       "dura": 0.95,
-      "x": 19683,
-      "y": 1712,
-      "escala": 1.053,
+      "x": 19743,
+      "y": 1812,
+      "escala": 0.979,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: EMPLEADOS, MEDIANOS, AMAT_R"
      },
@@ -34486,18 +34495,18 @@
      {
       "en": 97.92,
       "dura": 1.3,
-      "x": 20610,
+      "x": 20670,
       "y": 723,
-      "escala": 1.212,
+      "escala": 1.127,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_DERRUMBE, MINERO"
      },
      {
       "en": 101.57,
       "dura": 0.95,
-      "x": 20620,
-      "y": 744,
-      "escala": 1.135,
+      "x": 20680,
+      "y": 764,
+      "escala": 1.056,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CITA_MINERO, V_DERRUMBE, MINERO"
      }
@@ -36822,6 +36831,7 @@
         "fondo": "#e3d2b4"
        }
       ],
+      "selloAncho": 0.936,
       "atenua": [
        [
         -1,
@@ -37298,6 +37308,7 @@
        "clase": "represalia",
        "en": -1
       },
+      "selloAncho": 0.982,
       "atenua": [
        [
         -1,
@@ -37428,10 +37439,6 @@
       "atenua": [
        [
         -1,
-        14.35
-       ],
-       [
-        22.23,
         130.03
        ]
       ]
@@ -37455,6 +37462,10 @@
       "atenua": [
        [
         -1,
+        5.41
+       ],
+       [
+        14.35,
         130.03
        ]
       ]
@@ -37577,8 +37588,8 @@
      {
       "id": "INEFICACIA",
       "tipo": "tira",
-      "x": 17880,
-      "y": 1340,
+      "x": 17860,
+      "y": 1680,
       "ancho": 480,
       "en": 6.16,
       "texto": [
@@ -37599,7 +37610,7 @@
       "id": "ABSUELTOS",
       "tipo": "tira",
       "x": 17860,
-      "y": 1690,
+      "y": 1830,
       "ancho": 520,
       "en": 11.64,
       "texto": [
@@ -37618,8 +37629,8 @@
      {
       "id": "GUIRIOR",
       "tipo": "foto",
-      "x": 18620,
-      "y": 1560,
+      "x": 18440,
+      "y": 1760,
       "ancho": 200,
       "en": 15.1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
@@ -37666,7 +37677,7 @@
       "id": "NINGUNA",
       "tipo": "tira",
       "x": 18390,
-      "y": 1830,
+      "y": 1970,
       "ancho": 620,
       "en": 17.22,
       "texto": "PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO",
@@ -37687,7 +37698,7 @@
       "id": "AMAT_R",
       "tipo": "foto",
       "x": 19060,
-      "y": 1560,
+      "y": 1700,
       "ancho": 230,
       "en": 22.98,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
@@ -37776,7 +37787,7 @@
        ],
        [
         71.31,
-        79.95
+        85.79
        ],
        [
         97.92,
@@ -37787,8 +37798,8 @@
      {
       "id": "CORRUPTELAS",
       "tipo": "tira",
-      "x": 19020,
-      "y": 1265,
+      "x": 19060,
+      "y": 1405,
       "ancho": 480,
       "en": 25.44,
       "texto": "«MÚLTIPLES CORRUPTELAS»",
@@ -37798,6 +37809,10 @@
       "atenua": [
        [
         34.71,
+        79.95
+       ],
+       [
+        85.79,
         130.03
        ]
       ]
@@ -37806,7 +37821,7 @@
       "id": "CARGOS_R",
       "tipo": "tira",
       "x": 19070,
-      "y": 1820,
+      "y": 1960,
       "ancho": 400,
       "en": 30.92,
       "texto": "CARGOS DE SU RESIDENCIA",
@@ -37828,7 +37843,7 @@
       "id": "FIADORES",
       "tipo": "tira",
       "x": 19620,
-      "y": 1350,
+      "y": 1490,
       "ancho": 480,
       "en": 35.46,
       "texto": "LE EXIGEN FIADORES: 100 000 PESOS",
@@ -37845,7 +37860,7 @@
       "id": "ACREEDORES",
       "tipo": "recorte",
       "x": 19620,
-      "y": 1570,
+      "y": 1710,
       "ancho": 500,
       "en": 39.72,
       "src": "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-01.png",
@@ -38064,7 +38079,7 @@
       "id": "DEMANDAS",
       "tipo": "tira",
       "x": 19620,
-      "y": 1790,
+      "y": 1930,
       "ancho": 480,
       "en": 40.94,
       "texto": "DEMANDAS: MÁS DE 750 000 PESOS",
@@ -38082,7 +38097,7 @@
       "id": "DEMANDAS_SOLES",
       "tipo": "tira",
       "x": 19620.0,
-      "y": 1878,
+      "y": 2018,
       "ancho": 400,
       "en": 43.39,
       "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
@@ -38104,7 +38119,7 @@
       "id": "HISTORIADOR",
       "tipo": "tira",
       "x": 18680,
-      "y": 2060,
+      "y": 2200,
       "ancho": 640,
       "en": 72.06,
       "texto": [
@@ -38124,7 +38139,7 @@
       "id": "MEDIANOS",
       "tipo": "tira",
       "x": 19560,
-      "y": 2060,
+      "y": 2200,
       "ancho": 600,
       "en": 80.7,
       "texto": [
@@ -38144,7 +38159,7 @@
       "id": "EMPLEADOS",
       "tipo": "ficha",
       "x": 20290,
-      "y": 1600,
+      "y": 1740,
       "ancho": 400,
       "en": 86.54,
       "titulo": "TRES EMPLEADOS DE LA MINA",
@@ -38667,7 +38682,7 @@
        {
         "en": 44.1,
         "x": 18210,
-        "y": 1820,
+        "y": 1960,
         "pose": "camina",
         "alto": 280,
         "opacidad": 0
@@ -38676,38 +38691,38 @@
         "en": 44.15,
         "dura": 2.4,
         "x": 18730,
-        "y": 1820,
+        "y": 1960,
         "pose": "camina",
         "opacidad": 1
        },
        {
         "en": 46.6,
         "x": 18730,
-        "y": 1820,
+        "y": 1960,
         "pose": "sienta"
        },
        {
         "en": 47.27,
         "x": 18730,
-        "y": 1820,
+        "y": 1960,
         "pose": "sentado"
        },
        {
         "en": 69.60000000000001,
         "x": 18730,
-        "y": 1820,
+        "y": 1960,
         "pose": "reojo"
        },
        {
         "en": 70.7,
         "x": 18730,
-        "y": 1820,
+        "y": 1960,
         "pose": "patas-adelante"
        },
        {
         "en": 73.80000000000001,
         "x": 18730,
-        "y": 1820,
+        "y": 1960,
         "pose": "sentado"
        }
       ],
@@ -39163,7 +39178,7 @@
        {
         "en": 45.5,
         "x": 19910,
-        "y": 1390,
+        "y": 1530,
         "pose": "vuela",
         "opacidad": 0,
         "alto": 150
@@ -39172,26 +39187,26 @@
         "en": 45.52,
         "dura": 1.4,
         "x": 19390,
-        "y": 1770,
+        "y": 1910,
         "pose": "vuela",
         "opacidad": 1
        },
        {
         "en": 46.95,
         "x": 19390,
-        "y": 1770,
+        "y": 1910,
         "pose": "ladeado"
        },
        {
         "en": 71.10000000000001,
         "x": 19390,
-        "y": 1770,
+        "y": 1910,
         "pose": "tapa-ojos"
        },
        {
         "en": 74.0,
         "x": 19390,
-        "y": 1770,
+        "y": 1910,
         "pose": "espia"
        }
       ],
@@ -40558,7 +40573,7 @@
        "id": "h-orden-madrid-1764",
        "fecha": "1764-07",
        "hasta": null,
-       "carril": "arriba",
+       "carril": "abajo",
        "piezas": [
         "orden-real-sello",
         "tira-orden-madrid"
@@ -40848,8 +40863,8 @@
        "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
-       "rotulo": "ALASTA, PRESO",
-       "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+       "rotulo": "TRAS LA CARTA DE DICIEMBRE DE 1764",
+       "fecha_texto": "ALASTA, PRESO"
       },
       {
        "id": "h-empleados-presos",
@@ -40912,16 +40927,16 @@
      ]
     },
     "inicio": {
-     "x": 20620,
-     "y": 744,
-     "escala": 1.135
+     "x": 20680,
+     "y": 764,
+     "escala": 1.056
     },
     "tomas": [
      {
       "en": 0.05,
       "dura": 0.95,
       "x": 21430,
-      "y": 1708,
+      "y": 1668,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CUENTA"
@@ -40939,8 +40954,8 @@
       "en": 103.84,
       "dura": 1.3,
       "x": 21780,
-      "y": 1733,
-      "escala": 1.199,
+      "y": 1713,
+      "escala": 1.115,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTA, RESUMEN9, CUENTA"
      }
@@ -43153,6 +43168,7 @@
         "fondo": "#e3d2b4"
        }
       ],
+      "selloAncho": 0.936,
       "atenua": [
        [
         0.05,
@@ -43629,6 +43645,7 @@
        "clase": "represalia",
        "en": -1
       },
+      "selloAncho": 0.982,
       "atenua": [
        [
         0.05,
@@ -43904,8 +43921,8 @@
      {
       "id": "INEFICACIA",
       "tipo": "tira",
-      "x": 17880,
-      "y": 1340,
+      "x": 17860,
+      "y": 1680,
       "ancho": 480,
       "en": -1,
       "texto": [
@@ -43926,7 +43943,7 @@
       "id": "ABSUELTOS",
       "tipo": "tira",
       "x": 17860,
-      "y": 1690,
+      "y": 1830,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -43945,8 +43962,8 @@
      {
       "id": "GUIRIOR",
       "tipo": "foto",
-      "x": 18620,
-      "y": 1560,
+      "x": 18440,
+      "y": 1760,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
@@ -43982,7 +43999,7 @@
       "id": "NINGUNA",
       "tipo": "tira",
       "x": 18390,
-      "y": 1830,
+      "y": 1970,
       "ancho": 620,
       "en": -1,
       "texto": "PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO",
@@ -43999,7 +44016,7 @@
       "id": "AMAT_R",
       "tipo": "foto",
       "x": 19060,
-      "y": 1560,
+      "y": 1700,
       "ancho": 230,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
@@ -44069,8 +44086,8 @@
      {
       "id": "CORRUPTELAS",
       "tipo": "tira",
-      "x": 19020,
-      "y": 1265,
+      "x": 19060,
+      "y": 1405,
       "ancho": 480,
       "en": -1,
       "texto": "«MÚLTIPLES CORRUPTELAS»",
@@ -44088,7 +44105,7 @@
       "id": "CARGOS_R",
       "tipo": "tira",
       "x": 19070,
-      "y": 1820,
+      "y": 1960,
       "ancho": 400,
       "en": -1,
       "texto": "CARGOS DE SU RESIDENCIA",
@@ -44106,7 +44123,7 @@
       "id": "FIADORES",
       "tipo": "tira",
       "x": 19620,
-      "y": 1350,
+      "y": 1490,
       "ancho": 480,
       "en": -1,
       "texto": "LE EXIGEN FIADORES: 100 000 PESOS",
@@ -44123,7 +44140,7 @@
       "id": "ACREEDORES",
       "tipo": "recorte",
       "x": 19620,
-      "y": 1570,
+      "y": 1710,
       "ancho": 500,
       "en": -1,
       "src": "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-01.png",
@@ -44218,7 +44235,7 @@
       "id": "DEMANDAS",
       "tipo": "tira",
       "x": 19620,
-      "y": 1790,
+      "y": 1930,
       "ancho": 480,
       "en": -1,
       "texto": "DEMANDAS: MÁS DE 750 000 PESOS",
@@ -44236,7 +44253,7 @@
       "id": "DEMANDAS_SOLES",
       "tipo": "tira",
       "x": 19620.0,
-      "y": 1878,
+      "y": 2018,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
@@ -44254,7 +44271,7 @@
       "id": "HISTORIADOR",
       "tipo": "tira",
       "x": 18680,
-      "y": 2060,
+      "y": 2200,
       "ancho": 640,
       "en": -1,
       "texto": [
@@ -44274,7 +44291,7 @@
       "id": "MEDIANOS",
       "tipo": "tira",
       "x": 19560,
-      "y": 2060,
+      "y": 2200,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -44294,7 +44311,7 @@
       "id": "EMPLEADOS",
       "tipo": "ficha",
       "x": 20290,
-      "y": 1600,
+      "y": 1740,
       "ancho": 400,
       "en": -1,
       "titulo": "TRES EMPLEADOS DE LA MINA",
@@ -46497,7 +46514,7 @@
        "id": "h-orden-madrid-1764",
        "fecha": "1764-07",
        "hasta": null,
-       "carril": "arriba",
+       "carril": "abajo",
        "piezas": [
         "orden-real-sello",
         "tira-orden-madrid"
@@ -46787,8 +46804,8 @@
        "ancla_voz": "Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes.",
        "fuente": "Quiroz p. 90",
        "precision": "aprox",
-       "rotulo": "ALASTA, PRESO",
-       "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+       "rotulo": "TRAS LA CARTA DE DICIEMBRE DE 1764",
+       "fecha_texto": "ALASTA, PRESO"
       },
       {
        "id": "h-empleados-presos",
@@ -46852,8 +46869,8 @@
     },
     "inicio": {
      "x": 21780,
-     "y": 1733,
-     "escala": 1.199
+     "y": 1713,
+     "escala": 1.115
     },
     "tomas": [
      {
@@ -46887,7 +46904,7 @@
       "en": 18.96,
       "dura": 0.95,
       "x": 24562,
-      "y": 781,
+      "y": 741,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: BOLSA300, T300, COMERC10"
@@ -46896,7 +46913,7 @@
       "en": 29.95,
       "dura": 0.95,
       "x": 24465,
-      "y": 1794,
+      "y": 1754,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: TRES10"
@@ -46905,7 +46922,7 @@
       "en": 34.17,
       "dura": 0.95,
       "x": 24465,
-      "y": 1464,
+      "y": 1424,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CASTELL10, AMAT10, TRES10"
@@ -46914,26 +46931,26 @@
       "en": 38.35,
       "dura": 0.9,
       "x": 24343,
-      "y": 988,
-      "escala": 0.769,
+      "y": 1008,
+      "escala": 0.715,
       "peso": "pesado",
       "motivo": "tanda 4 (§25.7): «lo depuso»: La Serna y Pezuela en cuadro; el gesto humillado y después los lentes se ven (antes caían fuera de cuadro)"
      },
      {
       "en": 41.15,
       "dura": 0.95,
-      "x": 24390,
-      "y": 1093,
-      "escala": 1.171,
+      "x": 24570,
+      "y": 1113,
+      "escala": 1.089,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: GOLPE, CASTELL10, AMAT10"
      },
      {
       "en": 46.55,
       "dura": 0.95,
-      "x": 24000,
-      "y": 988,
-      "escala": 0.769,
+      "x": 24160,
+      "y": 1008,
+      "escala": 0.715,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CAUSA, LASERNA, GOLPE"
      },
@@ -46941,7 +46958,7 @@
       "en": 57.35,
       "dura": 0.95,
       "x": 23320,
-      "y": 1308,
+      "y": 1268,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CREDITO, PAGARE"
@@ -46967,17 +46984,17 @@
      {
       "en": 90.38,
       "dura": 1.3,
-      "x": 25642,
-      "y": 860,
-      "escala": 1.3,
+      "x": 25274,
+      "y": 653,
+      "escala": 0.988,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_LONDRES, BONO, DOSVECES"
      },
      {
       "en": 100.13,
       "dura": 0.95,
-      "x": 24765,
-      "y": 1314,
+      "x": 25645,
+      "y": 994,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: HERENCIA, DOSVECES"
@@ -46995,7 +47012,7 @@
       "en": 134.61,
       "dura": 0.5,
       "x": 24595,
-      "y": 1580,
+      "y": 1480,
       "escala": 0.885,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA2, AMAT10, TRES10"
@@ -49347,6 +49364,7 @@
         "fondo": "#e3d2b4"
        }
       ],
+      "selloAncho": 0.936,
       "atenua": [
        [
         -1,
@@ -49823,6 +49841,7 @@
        "clase": "represalia",
        "en": -1
       },
+      "selloAncho": 0.982,
       "atenua": [
        [
         -1,
@@ -50098,8 +50117,8 @@
      {
       "id": "INEFICACIA",
       "tipo": "tira",
-      "x": 17880,
-      "y": 1340,
+      "x": 17860,
+      "y": 1680,
       "ancho": 480,
       "en": -1,
       "texto": [
@@ -50120,7 +50139,7 @@
       "id": "ABSUELTOS",
       "tipo": "tira",
       "x": 17860,
-      "y": 1690,
+      "y": 1830,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -50139,8 +50158,8 @@
      {
       "id": "GUIRIOR",
       "tipo": "foto",
-      "x": 18620,
-      "y": 1560,
+      "x": 18440,
+      "y": 1760,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
@@ -50176,7 +50195,7 @@
       "id": "NINGUNA",
       "tipo": "tira",
       "x": 18390,
-      "y": 1830,
+      "y": 1970,
       "ancho": 620,
       "en": -1,
       "texto": "PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO",
@@ -50193,7 +50212,7 @@
       "id": "AMAT_R",
       "tipo": "foto",
       "x": 19060,
-      "y": 1560,
+      "y": 1700,
       "ancho": 230,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
@@ -50263,8 +50282,8 @@
      {
       "id": "CORRUPTELAS",
       "tipo": "tira",
-      "x": 19020,
-      "y": 1265,
+      "x": 19060,
+      "y": 1405,
       "ancho": 480,
       "en": -1,
       "texto": "«MÚLTIPLES CORRUPTELAS»",
@@ -50282,7 +50301,7 @@
       "id": "CARGOS_R",
       "tipo": "tira",
       "x": 19070,
-      "y": 1820,
+      "y": 1960,
       "ancho": 400,
       "en": -1,
       "texto": "CARGOS DE SU RESIDENCIA",
@@ -50300,7 +50319,7 @@
       "id": "FIADORES",
       "tipo": "tira",
       "x": 19620,
-      "y": 1350,
+      "y": 1490,
       "ancho": 480,
       "en": -1,
       "texto": "LE EXIGEN FIADORES: 100 000 PESOS",
@@ -50317,7 +50336,7 @@
       "id": "ACREEDORES",
       "tipo": "recorte",
       "x": 19620,
-      "y": 1570,
+      "y": 1710,
       "ancho": 500,
       "en": -1,
       "src": "compartido/imagenes/expediente/figuras/v7/criollo-senala/criollo-senala-01.png",
@@ -50412,7 +50431,7 @@
       "id": "DEMANDAS",
       "tipo": "tira",
       "x": 19620,
-      "y": 1790,
+      "y": 1930,
       "ancho": 480,
       "en": -1,
       "texto": "DEMANDAS: MÁS DE 750 000 PESOS",
@@ -50430,7 +50449,7 @@
       "id": "DEMANDAS_SOLES",
       "tipo": "tira",
       "x": 19620.0,
-      "y": 1878,
+      "y": 2018,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
@@ -50448,7 +50467,7 @@
       "id": "HISTORIADOR",
       "tipo": "tira",
       "x": 18680,
-      "y": 2060,
+      "y": 2200,
       "ancho": 640,
       "en": -1,
       "texto": [
@@ -50468,7 +50487,7 @@
       "id": "MEDIANOS",
       "tipo": "tira",
       "x": 19560,
-      "y": 2060,
+      "y": 2200,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -50488,7 +50507,7 @@
       "id": "EMPLEADOS",
       "tipo": "ficha",
       "x": 20290,
-      "y": 1600,
+      "y": 1740,
       "ancho": 400,
       "en": -1,
       "titulo": "TRES EMPLEADOS DE LA MINA",

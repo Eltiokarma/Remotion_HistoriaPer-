@@ -881,10 +881,9 @@
    "escena": "ESC 6",
    "tramo": "t4",
    "fuente": "Quiroz p. 90",
-   "nota": "Único hito que sigue abierto. Cuelga a la derecha de 1764.",
+   "nota": "Cuelga a la derecha de 1764. Sin año en pantalla (decisión de Gerson, 2026-12-05): la p. 90 no da el año de la prisión (recotejado con la parte 1 del libro, 2026-12-01). Lo verificado es el orden: la prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (Q, p. 90 y n. 74), y la etiqueta dice eso, «TRAS LA CARTA DE DICIEMBRE DE 1764», sin afirmar un año (`fecha_texto` en la puesta en cuadro). Por eso deja de estar marcado `verificar`. La `fecha` 1765 solo lo ubica en la cinta, a la derecha de la carta; `precision: aprox` se conserva. Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74), y el libro no dice si la prisión fue antes o después de eso. El año solo podría salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir: si se abre y da el año, se puede escribir.",
    "precision": "aprox",
-   "rotulo": "PRESO EN VENGANZA",
-   "verificar": "Sigue abierto. Recotejado con la parte 1 del libro (2026-12-01): la p. 90 no da el año. La prisión viene después de la carta de Ulloa desde Panamá, del 5 de diciembre de 1764 (n. 74); Amat escribe al Consejo sobre esa carta el 3 de marzo de 1765 (n. 74). El año solo puede salir del artículo que cita la n. 75 (Kendall Brown, «The Curious Insanity of Juan de Alasta…», Colonial Latin American Review 13, 2004, pp. 199-211, esp. 204), que no se pudo abrir. Mientras tanto la etiqueta no lleva año: dice TRAS LA CARTA DE DICIEMBRE DE 1764."
+   "rotulo": "PRESO EN VENGANZA"
   },
   {
    "id": "h-empleados-presos",

@@ -33,6 +33,14 @@ from mesa_lib import Voz  # noqa: E402
 
 PUB = HIST / "public"
 MARCO = {"lado": 14, "pie": 46}
+# con el riel de cuadro arriba (x entre RIEL_X), la franja de pantalla 0–BAJO_RIEL queda detrás de él: nada del corcho asoma ahí (px de pantalla;
+# el riel llega a 104 y ningún cartel sube de 140-150). Las etiquetas de los hitos cuelgan de la cinta a FRANJA_RIEL px de su eje
+# (`FRANJA` de `src/components/expediente/Linea.tsx`).
+BAJO_RIEL = 150
+RIEL_X = (124, 1796)               # ancho del riel de cuadro en pantalla (`FRANJA_CUADRO` de riel_comprueba)
+LEJOS_RIEL = 0.7                   # el arreglo bajo el riel no aleja la cámara por debajo de esto (la toma «de mapa» de riel_comprueba)
+AIRE_RIEL = 200                    # lo enfocado, desde aquí (px de pantalla), con aire bajo el riel de cuadro (pedido de Gerson, 2026-12-05)
+FRANJA_RIEL = {"cerca": 205, "lejos": 356}
 ENTRA_VENTANA = 1.25               # s: lo que tarda la cámara en entrar en una foto que cobra vida (transición 1)   # el marco de papel de una ventana (igual que MARCO_VENTANA en src/escenas/Riel/Escena.tsx)
 FALTAN = []                        # recursos de planos_v4 que no llegaron: (ruta pedida, lo que se usó)
 
@@ -83,6 +91,10 @@ class Episodio:
         self.equivalencias = []      # (escena, segundo, texto, nota): las líneas en soles de hoy (§26), en el orden del episodio
         self.lentes_puestos = []     # (escena, pieza, cara, pose, variante, espejo, segundo): para el informe de la tanda 4 (§25.7)
         self.hitos_caja = C.cajas_hitos(self.linea, X.x_de_ano, X.ano_de)
+        # el arreglo de las tomas bajo el riel de cuadro (`Esc._bajo_riel`, auditoría del riel del Ep. 1, 2026-12-05): por ahora solo
+        # lo pide el Ep. 1. En el Ep. 3 también saca lo que asoma bajo el riel, pero achica letra y referencias y suma avisos de
+        # composición: no es solo para mejor y queda apagado hasta revisarlo allí
+        self.bajo_riel = False
         self.sello_ancho = {}      # ancho de cada sello que el motor tuvo que ensanchar (§24.1), para las escenas que siguen
         self.dichas = []           # el riel con memoria (§24.6): [(año, texto)] de las fechas que la voz ya dijo, la más reciente al final
         self.ano_de_hito = {h["id"]: int(h["fecha"][:4]) for h in self.linea["hitos"]}
@@ -250,6 +262,61 @@ def encuadre(cajas, emax=1.3, emin=0.6):
         return {"x": round((x0 + x1) / 2), "y": round(540 / e2 - m["cinta"]), "escala": round(e2, 3)}
     e = max(emin, min(e, (1080 - m["arriba"] - m["abajo"]) / max(1, y1 - y0)))     # la cinta sale de cuadro: queda el riel de cuadro
     return {"x": round((x0 + x1) / 2), "y": round(max(540 / e - m["cinta"], y0 + (540 - m["arriba"]) / e)), "escala": round(e, 3)}
+
+
+def _franja_riel(enc, c, hasta):
+    """Área (px del mundo) de la caja `c` que cae en la franja de pantalla 0–`hasta` bajo el riel de cuadro, con la cámara `enc`."""
+    e = enc["escala"]
+    x0, y0 = enc["x"] - 960 / e, enc["y"] - 540 / e
+    it = C.inter(c, (x0 + RIEL_X[0] / e, y0, x0 + RIEL_X[1] / e, y0 + hasta / e))
+    return it[0] * it[1] if it else 0.0
+
+
+def _busca_bajo_riel(enc, cj, otras, bajo):
+    """(cámara, penalización): recentra y, si no alcanza, se aleja hasta un 14 % (`Esc._bajo_riel`). `cj`: lo enfocado; `otras`:
+    lo demás con texto; `bajo`: las etiquetas de los hitos."""
+    e0 = enc["escala"]
+    x0, x1, y0, y1 = min(c[0] for c in cj), max(c[2] for c in cj), min(c[1] for c in cj), max(c[3] for c in cj)
+
+    def libre(e):
+        """(medio hueco en x, valores de dy) con escala `e`: lo enfocado dentro de sus márgenes (arriba, el duro de 150 px)."""
+        lx = (1920 - 2 * C.CUADRO["lado"]) / e - (x1 - x0)
+        ya, yb = y1 - (540 - C.CUADRO["abajo"]) / e - enc["y"], y0 + (540 - C.CUADRO["arriba"]) / e - enc["y"]
+        ds = {d for d in range(int(ya) // 20 * 20, int(yb) + 1, 20) if ya <= d <= yb and enc["y"] + d >= 540 / e - C.CUADRO["cinta"]}
+        return lx, sorted(ds | ({0} if ya <= 0 <= yb else set()))
+
+    def pena(dx, dy, e):
+        cam = {"x": enc["x"] + dx, "y": enc["y"] + dy, "escala": e}
+        v = (cam["x"] - 960 / e, cam["y"] - 540 / e + C.RIEL_CUADRO / e, cam["x"] + 960 / e, cam["y"] + 540 / e)
+        tot = 0.0
+        for c in otras:
+            it = C.inter(c, v)
+            f = it[0] * it[1] / C.area(c) if it else 0
+            if 0.03 < f < 0.97:
+                tot += min(f, 1 - f) * C.area(c)
+        tot += sum(_franja_riel(cam, c, BAJO_RIEL) for c in otras + bajo) + sum(_franja_riel(cam, c, AIRE_RIEL) for c in cj)
+        return tot
+    base = pena(0, 0, e0)
+    if base <= 400:
+        return enc, base
+    mejor = None
+    for f in (1.0, 0.93, 0.86):
+        e = round(e0 * f, 3)
+        if f < 1 and e < min(e0, LEJOS_RIEL):
+            break       # alejarse no lleva a una toma de mapa (riel_comprueba: escala < 0,7)
+        lx, ds = libre(e)
+        for dx in range(-int(max(0, lx) / 2) // 20 * 20, int(max(0, lx) / 2) + 1, 20):
+            for dy in ds:
+                c = (round(pena(dx, dy, e) / 2000), round((1 - f) * 4000 + abs(dx) + abs(dy)), dx, dy, e)
+                if mejor is None or c[:2] < mejor[:2]:
+                    mejor = c
+        if mejor and mejor[0] == 0:
+            break       # ya no asoma nada: no se aleja más
+    if mejor and (mejor[2] or mejor[3] or mejor[4] != e0):
+        p = pena(mejor[2], mejor[3], mejor[4])
+        if p < base - 400:
+            return dict(enc, x=enc["x"] + mejor[2], y=round(enc["y"] + mejor[3]), escala=mejor[4]), p
+    return enc, base
 
 
 # ───────── el estado del episodio que se está armando (uno por proceso) ─────────
@@ -899,6 +966,8 @@ class Esc:
         x0, x1, y0, y1 = min(c[0] for c in cj), max(c[2] for c in cj), min(c[1] for c in cj), max(c[3] for c in cj)
         libx = (1920 - 2 * C.CUADRO["lado"]) / e - (x1 - x0)
         sin_cinta = enc["y"] > 540 / e - C.CUADRO["cinta"] + 5
+        if sin_cinta and EP.bajo_riel:
+            return self._bajo_riel(enc, cj, vivas, t), ids
         dys = [0]
         if sin_cinta:
             ya, yb = y1 - (540 - C.CUADRO["abajo"]) / e - enc["y"], y0 + (540 - C.CUADRO["arriba"]) / e - enc["y"]
@@ -920,6 +989,39 @@ class Esc:
                 enc = dict(enc, x=enc["x"] + mejor[2], y=round(enc["y"] + mejor[3]))
                 EP.cuenta["encuadres_corridos"] += 1
         return enc, ids
+
+    def _bajo_riel(self, enc, cj, vivas, t):
+        """Una toma del corcho con el riel de cuadro arriba (la cinta quedó fuera de cuadro). El riel tapa la franja de pantalla
+        0–BAJO_RIEL: lo que asoma ahí (una pieza con texto, una foto, la etiqueta de un hito) queda medio tapado (auditoría del riel
+        del Ep. 1, 2026-12-05, pedido de Gerson). Y lo enfocado va desde AIRE_RIEL, con aire bajo el riel. Se busca, de lo que menos
+        cambia a lo que más: (1) recentrar (correr la cámara en x y en y sin sacar a lo nombrado de sus márgenes); (2) alejarse un
+        poco (hasta un 14 %); (3) si algo sigue asomando, abrir la toma hasta dejarlo entero debajo del riel, si eso no cuesta más
+        de un 22 % de escala (como `_abre` con lo que corta el borde). Penaliza: lo cortado por los bordes (como antes), lo que
+        asoma bajo el riel y lo enfocado que sube de AIRE_RIEL. Un cambio se acepta solo si mejora."""
+        otras = [c for _, c in vivas()]
+        bajo = []           # las etiquetas de los hitos ya puestas, con su fila (como `Linea.tsx`: FRANJA y `fila * 108`)
+        hs = [hid for hid, h in EP.hitos.items() if h["k"] < self.k or (h["k"] == self.k and h["en"] <= t + 1.0)]
+        xs = {hid: X.x_de_ano(EP.linea, X.ano_de(EP.H[hid]["fecha"])) for hid in hs}
+        for hid in hs:
+            car = EP.H[hid].get("carril", "arriba")
+            fila = sum(1 for o in hs if o != hid and EP.H[o].get("carril", "arriba") == car and 0 < xs[hid] - xs[o] < 120) % 2
+            c = EP.hitos_caja[hid]
+            yc = FRANJA_RIEL["cerca" if car == "arriba" else "lejos"] + fila * 108
+            bajo.append((c[0], yc - 50, c[2], yc + 50))
+        r = _busca_bajo_riel(enc, cj, otras, bajo)
+        if r[1] > 2000:     # (3) lo que sigue asomando entra entero en la toma, si alejarse cuesta menos de un 22 %
+            asoman = [c for c in otras + bajo if _franja_riel(r[0], c, BAJO_RIEL) > 0]
+            enc2 = encuadre([((c[0] + c[2]) / 2, (c[1] + c[3]) / 2, c[2] - c[0], c[3] - c[1]) for c in cj + asoman], enc["escala"])
+            if enc2["escala"] >= max(enc["escala"] * 0.78, min(enc["escala"], LEJOS_RIEL)):
+                if enc2["y"] <= 540 / enc2["escala"] - C.CUADRO["cinta"] + 5:      # con la cinta en cuadro: ya no hay riel de cuadro
+                    r = (enc2, 0)
+                else:
+                    r2 = _busca_bajo_riel(enc2, cj + asoman, [c for c in otras if c not in asoman], [c for c in bajo if c not in asoman])
+                    if r2[1] < r[1] - 2000:
+                        r = r2
+        if r[0] != enc:
+            EP.cuenta["encuadres_corridos"] += 1
+        return r[0]
 
     def cierra(self):
         try:

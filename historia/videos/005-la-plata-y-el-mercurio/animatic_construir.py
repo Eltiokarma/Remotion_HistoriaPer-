@@ -73,7 +73,11 @@ RIEL = {
     "h-veedores-1760": {"rotulo": "PRESOS LOS VEEDORES"},
     "h-amat-1761": {"rotulo": "NUEVO VIRREY: AMAT", "barra": "AMAT, VIRREY · 1761-1776", "fila": 2, "bando": "investigado", "carril": "abajo"},
     "h-mesia-1761": {"fecha": "1761-11", "rotulo": "UN JUEZ DE LIMA LOS SUELTA"}, "h-carta-panama-1764": {"rotulo": "ÚLTIMA CARTA A AMAT"},
-    "h-deja-peru-1764": {"rotulo": "ULLOA DEJA EL PERÚ"}, "h-alasta-preso": {"rotulo": "ALASTA, PRESO"},
+    "h-deja-peru-1764": {"rotulo": "ULLOA DEJA EL PERÚ"},
+    # Alasta, sin año (Gerson, 2026-12-05): el libro no lo da; lo verificado es que fue tras la carta del 5 de diciembre de 1764 (Q, p. 90 y n. 74).
+    # La línea grande no lleva fecha (`fecha_texto`): ni «HACIA 1765» ni [VERIFICAR]. La orden de julio de 1764 baja a la franja lejana: en la
+    # cercana, a 240 px, la etiqueta de Alasta la tapaba («176…»)
+    "h-alasta-preso": {"fecha_texto": "ALASTA, PRESO", "rotulo": "TRAS LA CARTA DE DICIEMBRE DE 1764"}, "h-orden-madrid-1764": {"carril": "abajo"},
     "h-areche-1777": {"rotulo": "ARECHE, VISITADOR", "barra": "ARECHE", "fila": 1, "bando": "denuncio"},
     "h-residencia-amat-1777": {"rotulo": "RESIDENCIA DE AMAT"}, "h-guirior-1780": {"rotulo": "GUIRIOR, RELEVADO", "carril": "abajo"},
     "h-rebelion-1780": {"rotulo": "REBELIÓN DE TÚPAC AMARU II", "bando": "denuncio"}, 
@@ -88,6 +92,7 @@ RIEL = {
     "h-noticias-1826": {"rotulo": "EL INFORME SE PUBLICA EN LONDRES"}, "h-pina-britanicos": {"rotulo": "UN CASO: 4 DE JULIO DE 1825"},
 }
 EP = Episodio(RESP, ESCALAS, RIEL)
+EP.bajo_riel = True      # las tomas del corcho no dejan nada asomando bajo el riel de cuadro (auditoría del riel, 2026-12-05; `riel_motor.Esc._bajo_riel`)
 V, T = EP.V, EP.T
 H1, H3, G3 = "videos/001-el-hombre/imagenes/higgsfield/", "videos/003-la-deuda-defraudada/imagenes/higgsfield/", "videos/003-la-deuda-defraudada/imagenes/chatgpt/"
 RT = "videos/003-la-deuda-defraudada/imagenes/retratos/"
