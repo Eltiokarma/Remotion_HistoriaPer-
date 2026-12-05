@@ -291,7 +291,7 @@
   ]
  },
  "s03": {
-  "duracion": 111.59,
+  "duracion": 113.85,
   "frases": [
    {
     "texto": "Un ejemplo de antes de Ulloa.",
@@ -314,7 +314,7 @@
    {
     "texto": "Había sido embajador de España en la corte de Luis Catorce, en Francia, y apoyó sin condiciones a Felipe Quinto, el primer rey Borbón, en la guerra por la corona española.",
     "desde": 8.58,
-    "hasta": 18.0,
+    "hasta": 17.98,
     "cubre": 0.9354838709677419
    },
    {
@@ -331,80 +331,80 @@
    },
    {
     "texto": "Según Quiroz, el futuro virrey estaba «fuertemente endeudado», prometía devolver favores y tal vez contaba con recuperar su fortuna en el Perú.",
-    "desde": 31.96,
-    "hasta": 40.14,
+    "desde": 33.04,
+    "hasta": 41.22,
     "cubre": 1.0
    },
    {
     "texto": "Pidió la licencia de viaje de costumbre, pero para un séquito inusualmente grande, en el que había muchos franceses.",
-    "desde": 40.52,
-    "hasta": 46.86,
+    "desde": 41.6,
+    "hasta": 47.94,
     "cubre": 1.0
    },
    {
     "texto": "Se asoció con comerciantes de alto rango, nacidos en España.",
-    "desde": 48.06,
-    "hasta": 51.24,
+    "desde": 49.14,
+    "hasta": 52.32,
     "cubre": 1.0
    },
    {
     "texto": "Contra las órdenes de la Corona, ellos hacían contrabando con capitanes de barcos franceses.",
-    "desde": 51.56,
-    "hasta": 56.16,
+    "desde": 52.64,
+    "hasta": 57.24,
     "cubre": 1.0
    },
    {
     "texto": "De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte.",
-    "desde": 56.56,
-    "hasta": 61.3,
+    "desde": 57.64,
+    "hasta": 62.38,
     "cubre": 1.0
    },
    {
     "texto": "Esa parte no la cobraba él mismo: lo hacía un hombre de su confianza, que también manejaba lo que el virrey cobraba por nombrar autoridades interinas.",
-    "desde": 61.62,
-    "hasta": 69.22,
+    "desde": 63.88,
+    "hasta": 71.48,
     "cubre": 1.0
    },
    {
     "texto": "En Pisco, adonde llegaban naves francesas, una de esas autoridades interinas ocupó el lugar del titular, Francisco Espinosa.",
-    "desde": 69.56,
-    "hasta": 76.74,
+    "desde": 71.82,
+    "hasta": 79.0,
     "cubre": 0.9444444444444444
    },
    {
     "texto": "Lo denunció ante el Consejo de Indias la facción de Espinosa, que reunía a muchos comerciantes vascos contrarios a ese contrabando «corrupto».",
-    "desde": 77.94,
-    "hasta": 85.4,
+    "desde": 80.2,
+    "hasta": 87.66,
     "cubre": 1.0
    },
    {
     "texto": "En Madrid, el fiscal del caso calculó que, en diez años, los franceses se habían llevado cerca de cien millones de pesos en plata.",
-    "desde": 85.74,
-    "hasta": 93.04,
+    "desde": 88.0,
+    "hasta": 95.3,
     "cubre": 1.0
    },
    {
     "texto": "Y sostuvo que el palacio del virrey se había convertido en un «burdel».",
-    "desde": 93.34,
-    "hasta": 97.02,
+    "desde": 95.6,
+    "hasta": 99.28,
     "cubre": 1.0
    },
    {
     "texto": "Castelldosrius fue separado del cargo, una sanción con pocos precedentes, y murió en Lima esperando su apelación.",
-    "desde": 98.22,
-    "hasta": 103.64,
+    "desde": 100.48,
+    "hasta": 105.9,
     "cubre": 0.9411764705882353
    },
    {
     "texto": "Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas.",
-    "desde": 104.64,
-    "hasta": 108.86,
+    "desde": 106.9,
+    "hasta": 111.12,
     "cubre": 1.0
    },
    {
     "texto": "Lo grueso se sacaba más abajo.",
-    "desde": 109.26,
-    "hasta": 111.26,
+    "desde": 111.52,
+    "hasta": 113.52,
     "cubre": 1.0
    }
   ]

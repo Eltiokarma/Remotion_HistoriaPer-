@@ -11,16 +11,16 @@ Columnas: **t** = minuto del video · **Voz** = cada frase cuando empieza · **I
 | s00 | Riel | 0:00.0 | 103 s | 80 % | 24 s | 170 | 14.9 | 26 | 6 | 7 (4.4/min) | 2 (1.3/min) | 🟡 frase de 26 palabras · voz 80 % |
 | s01 | Riel | 1:42.6 | 96 s | 77 % | 21 s | 166 | 14.6 | 23 | 5 | 19 (13.4/min) | 9 (6.4/min) | 🟡 13.4 datos/min |
 | s02 | Riel | 3:18.5 | 78 s | 71 % | 23 s | 160 | 15.0 | 27 | 5 | 10 (8.9/min) | 1 (0.9/min) | 🟡 frase de 27 palabras · 8.9 datos/min |
-| s03 | Riel | 4:36.4 | 135 s | 74 % | 40 s | 173 | 16.9 | 31 | 5 | 12 (6.5/min) | 13 (7.0/min) | 🔴 voz seguida 40 s · frase de 31 palabras · 6.5 datos/min |
-| s04 | Riel | 6:51.1 | 95 s | 73 % | 21 s | 162 | 16.4 | 19 | 5 | 7 (5.3/min) | 19 (14.4/min) | 🟢 |
-| s05 | Riel | 8:25.7 | 147 s | 70 % | 24 s | 172 | 14.5 | 22 | 6 | 5 (2.5/min) | 45 (22.3/min) | 🟢 |
-| s06 | Riel | 10:53.1 | 164 s | 70 % | 20 s | 154 | 14.0 | 31 | 9 | 14 (6.2/min) | 5 (2.2/min) | 🟡 frase de 31 palabras · 6.2 datos/min |
-| s07 | Riel | 13:37.3 | 102 s | 79 % | 23 s | 151 | 13.8 | 23 | 5 | 17 (11.0/min) | 9 (5.8/min) | 🟡 11.0 datos/min |
-| s08 | Riel | 15:19.2 | 129 s | 66 % | 34 s | 162 | 15.4 | 25 | 5 | 3 (1.9/min) | 5 (3.1/min) | 🟡 voz seguida 34 s |
-| s09 | Riel | 17:28.2 | 110 s | 79 % | 17 s | 157 | 15.7 | 25 | 8 | 9 (5.3/min) | 1 (0.6/min) | 🟢 |
-| s10 | Riel | 19:17.8 | 135 s | 78 % | 37 s | 150 | 18.4 | 41 | 7 | 8 (4.1/min) | 8 (4.1/min) | 🟡 voz seguida 37 s · frase de 41 palabras |
+| s03 | Riel | 4:36.4 | 137 s | 73 % | 24 s | 169 | 16.9 | 31 | 7 | 12 (6.3/min) | 13 (6.9/min) | 🟡 frase de 31 palabras · 6.3 datos/min |
+| s04 | Riel | 6:53.4 | 95 s | 73 % | 21 s | 162 | 16.4 | 19 | 5 | 7 (5.3/min) | 19 (14.4/min) | 🟢 |
+| s05 | Riel | 8:28.0 | 147 s | 70 % | 24 s | 172 | 14.5 | 22 | 6 | 5 (2.5/min) | 45 (22.3/min) | 🟢 |
+| s06 | Riel | 10:55.4 | 164 s | 70 % | 20 s | 154 | 14.0 | 31 | 9 | 14 (6.2/min) | 5 (2.2/min) | 🟡 frase de 31 palabras · 6.2 datos/min |
+| s07 | Riel | 13:39.6 | 102 s | 79 % | 23 s | 151 | 13.8 | 23 | 5 | 17 (11.0/min) | 9 (5.8/min) | 🟡 11.0 datos/min |
+| s08 | Riel | 15:21.4 | 129 s | 66 % | 34 s | 162 | 15.4 | 25 | 5 | 3 (1.9/min) | 5 (3.1/min) | 🟡 voz seguida 34 s |
+| s09 | Riel | 17:30.5 | 110 s | 79 % | 17 s | 157 | 15.7 | 25 | 8 | 9 (5.3/min) | 1 (0.6/min) | 🟢 |
+| s10 | Riel | 19:20.1 | 135 s | 78 % | 37 s | 150 | 18.4 | 41 | 7 | 8 (4.1/min) | 8 (4.1/min) | 🟡 voz seguida 37 s · frase de 41 palabras |
 
-Total: 21:33.1. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 25 s, frases ≤ 25 palabras, ≤ 6 nombres y cifras por minuto, voz ≤ 80 % de la escena. 🟢 cumple · 🟡 una o dos alertas · 🔴 tres o más · ⚪ fuera del semáforo a propósito (excepción declarada).
+Total: 21:35.4. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 25 s, frases ≤ 25 palabras, ≤ 6 nombres y cifras por minuto, voz ≤ 80 % de la escena. 🟢 cumple · 🟡 una o dos alertas · 🔴 tres o más · ⚪ fuera del semáforo a propósito (excepción declarada).
 
 
 ## s00 · gancho: Huancavelica, 1758; se abre el expediente — `Riel` · 0:00.0–1:42.6 (102.6 s)
@@ -131,12 +131,12 @@ Total: 21:33.1. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 | 4:16.5 | Para lo que el virrey ganaba ilegalmente desde su puesto, Quiroz usa una palabra: su premio. |  |  |
 | 4:24.3 | Entonces, la Corona vendía los cargos, y el que pagaba por uno venía a sacar de él lo que había pagado. |  |  |
 
-## s03 · el virrey que llegó endeudado — `Riel` · 4:36.4–6:51.1 (134.7 s)
+## s03 · el virrey que llegó endeudado — `Riel` · 4:36.4–6:53.4 (137.0 s)
 
 - **Cambio:** de «el virrey representa al rey» a «el virrey viene a recuperar lo suyo»
 - **Intensidad:** 3 · **Música:** bajo (arpa) → presente (virrey) → chacona presente → bajo en el gato → protagonista (respiro largo) → bajo
-- **Semáforo para enseñar:** 🔴 voz seguida 40 s · frase de 31 palabras · 6.5 datos/min
-- **Métricas:** voz el 74 % del tiempo · tramo más largo sin pausa de párrafo: 39.6 s · 321 palabras · 173 por minuto · 19 frases de 16.9 palabras en promedio (la más larga: 31) · 5 pausa(s) de párrafo (≥ 1 s) · 13 cambios de imagen
+- **Semáforo para enseñar:** 🟡 frase de 31 palabras · 6.3 datos/min
+- **Métricas:** voz el 73 % del tiempo · tramo más largo sin pausa de párrafo: 24.3 s · 321 palabras · 169 por minuto · 19 frases de 16.9 palabras en promedio (la más larga: 31) · 7 pausa(s) de párrafo (≥ 1 s) · 13 cambios de imagen
 - **Nombres y cifras que se dicen (12):** Ulloa · Lima · Castelldosrius · Quiroz · Perú · España · Madrid · mil · siete · tres millones · diez · cien millones
 
 | t | Voz | Imagen | Sonido |
@@ -146,50 +146,50 @@ Total: 21:33.1. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 | 4:36.4 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
 | 4:36.7 | Un ejemplo de antes de Ulloa. |  |  |
 | 4:39.1 | En mil setecientos siete llegó a Lima el virrey marqués de Castelldosrius. |  |  |
-| 4:40.3 |  | **amb4_d** — (beat propio) |  |
-| 4:40.3 |  |  | ambiente higgsfield/03-plaza-lima-1707 (1) |
-| 4:40.8 |  | **amb0_h** — (beat propio) |  |
-| 4:40.8 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 4:40.4 |  | **amb4_d** — (beat propio) |  |
+| 4:40.4 |  |  | ambiente higgsfield/03-plaza-lima-1707 (1) |
+| 4:40.9 |  | **amb0_h** — (beat propio) |  |
+| 4:40.9 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
 | 4:43.6 | No compró el cargo. |  |  |
 | 4:45.0 | Había sido embajador de España en la corte de Luis Catorce, en Francia, y apoyó sin condiciones a Felipe Quinto, el primer rey Borbón, en la guerra por la corona española. |  |  |
 | 4:54.8 | En mil setecientos dos, el rey le dio el virreinato del Perú como recompensa. |  |  |
 | 4:59.3 | Pero la guerra en el mar no lo dejó embarcarse hasta mil setecientos seis, y esa misma guerra le costó sus propiedades en Barcelona, que cayó en manos del bando rival. |  |  |
-| 5:08.4 | Según Quiroz, el futuro virrey estaba «fuertemente endeudado», prometía devolver favores y tal vez contaba con recuperar su fortuna en el Perú. |  |  |
-| 5:16.9 | Pidió la licencia de viaje de costumbre, pero para un séquito inusualmente grande, en el que había muchos franceses. |  |  |
-| 5:24.0 |  | **amb1_d** — (beat propio) |  |
-| 5:24.0 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.186) |
-| 5:24.5 | Se asoció con comerciantes de alto rango, nacidos en España. |  |  |
-| 5:24.5 |  | **amb4_h** — (beat propio) |  |
-| 5:24.5 |  |  | se va el ambiente higgsfield/03-plaza-lima-1707 |
-| 5:28.0 | Contra las órdenes de la Corona, ellos hacían contrabando con capitanes de barcos franceses. |  |  |
-| 5:31.1 |  | **amb5_d** — (beat propio) |  |
-| 5:31.1 |  |  | ambiente higgsfield/04-costa-pisco (1) |
-| 5:31.6 |  | **amb1_h** — (beat propio) |  |
-| 5:31.6 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 5:37.5 | De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte. |  |  |
-| 5:45.1 | Esa parte no la cobraba él mismo: lo hacía un hombre de su confianza, que también manejaba lo que el virrey cobraba por nombrar autoridades interinas. |  |  |
+| 5:09.4 | Según Quiroz, el futuro virrey estaba «fuertemente endeudado», prometía devolver favores y tal vez contaba con recuperar su fortuna en el Perú. |  |  |
+| 5:18.0 | Pidió la licencia de viaje de costumbre, pero para un séquito inusualmente grande, en el que había muchos franceses. |  |  |
+| 5:25.1 |  | **amb1_d** — (beat propio) |  |
+| 5:25.1 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.186) |
+| 5:25.5 | Se asoció con comerciantes de alto rango, nacidos en España. |  |  |
+| 5:25.6 |  | **amb4_h** — (beat propio) |  |
+| 5:25.6 |  |  | se va el ambiente higgsfield/03-plaza-lima-1707 |
+| 5:29.0 | Contra las órdenes de la Corona, ellos hacían contrabando con capitanes de barcos franceses. |  |  |
+| 5:32.1 |  | **amb5_d** — (beat propio) |  |
+| 5:32.1 |  |  | ambiente higgsfield/04-costa-pisco (1) |
+| 5:32.6 |  | **amb1_h** — (beat propio) |  |
+| 5:32.6 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 5:38.5 | De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte. |  |  |
+| 5:47.4 | Esa parte no la cobraba él mismo: lo hacía un hombre de su confianza, que también manejaba lo que el virrey cobraba por nombrar autoridades interinas. |  |  |
 | 5:51.5 |  |  | música s03-m3b.mp3 (nivel 1, mezcla en la pista) |
-| 5:53.1 | En Pisco, adonde llegaban naves francesas, una de esas autoridades interinas ocupó el lugar del titular, Francisco Espinosa. |  |  |
-| 6:01.3 |  | **amb2_d** — (beat propio) |  |
-| 6:01.3 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.185) |
-| 6:01.4 | Lo denunció ante el Consejo de Indias la facción de Espinosa, que reunía a muchos comerciantes vascos contrarios a ese contrabando «corrupto». |  |  |
-| 6:01.8 |  | **amb5_h** — (beat propio) |  |
-| 6:01.8 |  |  | se va el ambiente higgsfield/04-costa-pisco |
-| 6:09.2 | En Madrid, el fiscal del caso calculó que, en diez años, los franceses se habían llevado cerca de cien millones de pesos en plata. |  |  |
-| 6:09.4 |  | **amb6_d** — (beat propio) |  |
-| 6:09.4 |  |  | ambiente higgsfield/10-sala-consejo-indias (1) |
-| 6:09.9 |  | **amb2_h** — (beat propio) |  |
-| 6:09.9 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 6:16.8 | Y sostuvo que el palacio del virrey se había convertido en un «burdel». |  |  |
-| 6:21.6 |  | **amb3_d** — (beat propio) |  |
-| 6:21.6 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 6:21.7 | Castelldosrius fue separado del cargo, una sanción con pocos precedentes, y murió en Lima esperando su apelación. |  |  |
-| 6:22.1 |  | **amb6_h** — (beat propio) |  |
-| 6:22.1 |  |  | se va el ambiente higgsfield/10-sala-consejo-indias |
-| 6:42.1 | Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas. |  |  |
-| 6:46.8 | Lo grueso se sacaba más abajo. |  |  |
+| 5:55.3 | En Pisco, adonde llegaban naves francesas, una de esas autoridades interinas ocupó el lugar del titular, Francisco Espinosa. |  |  |
+| 6:03.6 |  | **amb2_d** — (beat propio) |  |
+| 6:03.6 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.185) |
+| 6:03.7 | Lo denunció ante el Consejo de Indias la facción de Espinosa, que reunía a muchos comerciantes vascos contrarios a ese contrabando «corrupto». |  |  |
+| 6:04.1 |  | **amb5_h** — (beat propio) |  |
+| 6:04.1 |  |  | se va el ambiente higgsfield/04-costa-pisco |
+| 6:11.5 | En Madrid, el fiscal del caso calculó que, en diez años, los franceses se habían llevado cerca de cien millones de pesos en plata. |  |  |
+| 6:11.7 |  | **amb6_d** — (beat propio) |  |
+| 6:11.7 |  |  | ambiente higgsfield/10-sala-consejo-indias (1) |
+| 6:12.2 |  | **amb2_h** — (beat propio) |  |
+| 6:12.2 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 6:19.1 | Y sostuvo que el palacio del virrey se había convertido en un «burdel». |  |  |
+| 6:23.9 |  | **amb3_d** — (beat propio) |  |
+| 6:23.9 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 6:24.0 | Castelldosrius fue separado del cargo, una sanción con pocos precedentes, y murió en Lima esperando su apelación. |  |  |
+| 6:24.4 |  | **amb6_h** — (beat propio) |  |
+| 6:24.4 |  |  | se va el ambiente higgsfield/10-sala-consejo-indias |
+| 6:44.4 | Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas. |  |  |
+| 6:49.0 | Lo grueso se sacaba más abajo. |  |  |
 
-## s04 · lo que se sacaba desde abajo — `Riel` · 6:51.1–8:25.7 (94.6 s)
+## s04 · lo que se sacaba desde abajo — `Riel` · 6:53.4–8:28.0 (94.6 s)
 
 - **Cambio:** de «el cargo cuesta» a «el cargo se recupera exprimiendo a los indios, y al final se compra al juez»
 - **Intención:** cada concepto llega con su imagen; al «Entonces», los tres pasos quedan juntos en el extremo izquierdo del riel
@@ -200,60 +200,60 @@ Total: 21:33.1. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 
 | t | Voz | Imagen | Sonido |
 |---|---|---|---|
-| 6:51.1 |  | **amb0_d** — (beat propio) |  |
-| 6:51.1 |  |  | música s04-m3.mp3 (nivel 1, mezcla en la pista) |
-| 6:51.1 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.189) |
-| 6:51.4 | Abajo estaba, por ejemplo, el corregidor, la autoridad del rey en una provincia. |  |  |
-| 6:56.6 | Él cobraba el tributo, el pago anual que la ley les imponía a los indios varones adultos. |  |  |
-| 6:56.8 |  | **amb5_d** — (beat propio) |  |
-| 6:56.8 |  |  | ambiente higgsfield/01-viento-puna (0.775) |
-| 6:57.3 |  | **amb0_h** — (beat propio) |  |
-| 6:57.3 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 7:01.9 | Según Ulloa y Juan, se lo exigía también a los que la ley dejaba fuera. |  |  |
-| 7:06.2 | Y con ayuda de caciques y curas llevaba doble cuenta: reportaba menos indios y se quedaba con la diferencia. |  |  |
-| 7:15.8 | Además estaba el reparto: el corregidor obligaba a los indios a comprarle mercancías y mulas a precios exorbitantes. |  |  |
-| 7:15.8 |  | **amb1_d** — (beat propio) |  |
-| 7:15.8 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 7:15.9 |  | **amb6_d** — (beat propio) |  |
-| 7:15.9 |  |  | ambiente higgsfield/11-patio-obraje (1) |
-| 7:16.3 |  | **amb5_h** — (beat propio) |  |
-| 7:16.3 |  |  | se va el ambiente higgsfield/01-viento-puna |
-| 7:16.4 |  | **amb1_h** — (beat propio) |  |
-| 7:16.4 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 7:27.2 |  | **amb2_d** — (beat propio) |  |
-| 7:27.2 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.185) |
-| 7:27.3 | Las quejas contra ese cargo venían desde que se creó, en la década de mil quinientos sesenta. |  |  |
-| 7:27.7 |  | **amb6_h** — (beat propio) |  |
-| 7:27.7 |  |  | se va el ambiente higgsfield/11-patio-obraje |
-| 7:35.2 | Y estaba la mita, el trabajo forzado de los indios en las minas. |  |  |
-| 7:35.3 |  | **amb7_d** — (beat propio) |  |
-| 7:35.3 |  |  | ambiente higgsfield/06-interior-mina (1) |
-| 7:35.9 |  | **amb2_h** — (beat propio) |  |
-| 7:35.9 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 7:39.2 | Ya en mil seiscientos veintidós se denunciaba que en Huancavelica los derrumbes mataban a muchos indios. |  |  |
-| 7:44.7 |  | **amb3_d** — (beat propio) |  |
-| 7:44.7 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.186) |
-| 7:45.0 |  | **amb7_h** — (beat propio) |  |
-| 7:45.0 |  |  | se va el ambiente higgsfield/06-interior-mina |
-| 7:46.7 | Unos años antes, el cronista indígena Guamán Poma había dibujado los abusos de corregidores y curas. |  |  |
-| 7:52.6 | Quiroz considera su obra el primer tratado contra la corrupción que causaba el maltrato a los indios. |  |  |
-| 8:00.8 | Al terminar su mandato, cada autoridad pasaba por un juicio de residencia, una revisión de lo que había hecho. |  |  |
-| 8:03.6 |  | **amb8_d** — (beat propio) |  |
-| 8:03.6 |  | **amb9_d** — (beat propio) |  |
-| 8:03.6 |  |  | ambiente higgsfield/10-sala-consejo-indias (0.655) |
-| 8:03.6 |  |  | ambiente higgsfield/14-murmullo-juicio (0.539) |
-| 8:04.1 |  | **amb3_h** — (beat propio) |  |
-| 8:04.1 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 8:06.8 | Pero, según Ulloa y Juan, corregidores y virreyes simplemente sobornaban al juez para evitar el castigo. |  |  |
-| 8:13.8 |  | **amb4_d** — (beat propio) |  |
-| 8:13.8 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.188) |
-| 8:13.9 | Entonces, el ciclo tenía tres pasos: pagar por el cargo, recuperarlo desde abajo y comprar al juez. |  |  |
-| 8:14.3 |  | **amb8_h** — (beat propio) |  |
-| 8:14.3 |  | **amb9_h** — (beat propio) |  |
-| 8:14.3 |  |  | se va el ambiente higgsfield/10-sala-consejo-indias |
-| 8:14.3 |  |  | se va el ambiente higgsfield/14-murmullo-juicio |
+| 6:53.4 |  | **amb0_d** — (beat propio) |  |
+| 6:53.4 |  |  | música s04-m3.mp3 (nivel 1, mezcla en la pista) |
+| 6:53.4 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.189) |
+| 6:53.7 | Abajo estaba, por ejemplo, el corregidor, la autoridad del rey en una provincia. |  |  |
+| 6:58.9 | Él cobraba el tributo, el pago anual que la ley les imponía a los indios varones adultos. |  |  |
+| 6:59.1 |  | **amb5_d** — (beat propio) |  |
+| 6:59.1 |  |  | ambiente higgsfield/01-viento-puna (0.775) |
+| 6:59.6 |  | **amb0_h** — (beat propio) |  |
+| 6:59.6 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 7:04.2 | Según Ulloa y Juan, se lo exigía también a los que la ley dejaba fuera. |  |  |
+| 7:08.4 | Y con ayuda de caciques y curas llevaba doble cuenta: reportaba menos indios y se quedaba con la diferencia. |  |  |
+| 7:18.1 | Además estaba el reparto: el corregidor obligaba a los indios a comprarle mercancías y mulas a precios exorbitantes. |  |  |
+| 7:18.1 |  | **amb1_d** — (beat propio) |  |
+| 7:18.1 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 7:18.2 |  | **amb6_d** — (beat propio) |  |
+| 7:18.2 |  |  | ambiente higgsfield/11-patio-obraje (1) |
+| 7:18.6 |  | **amb5_h** — (beat propio) |  |
+| 7:18.6 |  |  | se va el ambiente higgsfield/01-viento-puna |
+| 7:18.7 |  | **amb1_h** — (beat propio) |  |
+| 7:18.7 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 7:29.5 |  | **amb2_d** — (beat propio) |  |
+| 7:29.5 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.185) |
+| 7:29.6 | Las quejas contra ese cargo venían desde que se creó, en la década de mil quinientos sesenta. |  |  |
+| 7:30.0 |  | **amb6_h** — (beat propio) |  |
+| 7:30.0 |  |  | se va el ambiente higgsfield/11-patio-obraje |
+| 7:37.5 | Y estaba la mita, el trabajo forzado de los indios en las minas. |  |  |
+| 7:37.6 |  | **amb7_d** — (beat propio) |  |
+| 7:37.6 |  |  | ambiente higgsfield/06-interior-mina (1) |
+| 7:38.2 |  | **amb2_h** — (beat propio) |  |
+| 7:38.2 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 7:41.4 | Ya en mil seiscientos veintidós se denunciaba que en Huancavelica los derrumbes mataban a muchos indios. |  |  |
+| 7:47.0 |  | **amb3_d** — (beat propio) |  |
+| 7:47.0 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.186) |
+| 7:47.3 |  | **amb7_h** — (beat propio) |  |
+| 7:47.3 |  |  | se va el ambiente higgsfield/06-interior-mina |
+| 7:49.0 | Unos años antes, el cronista indígena Guamán Poma había dibujado los abusos de corregidores y curas. |  |  |
+| 7:54.9 | Quiroz considera su obra el primer tratado contra la corrupción que causaba el maltrato a los indios. |  |  |
+| 8:03.1 | Al terminar su mandato, cada autoridad pasaba por un juicio de residencia, una revisión de lo que había hecho. |  |  |
+| 8:05.9 |  | **amb8_d** — (beat propio) |  |
+| 8:05.9 |  | **amb9_d** — (beat propio) |  |
+| 8:05.9 |  |  | ambiente higgsfield/10-sala-consejo-indias (0.655) |
+| 8:05.9 |  |  | ambiente higgsfield/14-murmullo-juicio (0.539) |
+| 8:06.4 |  | **amb3_h** — (beat propio) |  |
+| 8:06.4 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 8:09.1 | Pero, según Ulloa y Juan, corregidores y virreyes simplemente sobornaban al juez para evitar el castigo. |  |  |
+| 8:16.1 |  | **amb4_d** — (beat propio) |  |
+| 8:16.1 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.188) |
+| 8:16.2 | Entonces, el ciclo tenía tres pasos: pagar por el cargo, recuperarlo desde abajo y comprar al juez. |  |  |
+| 8:16.6 |  | **amb8_h** — (beat propio) |  |
+| 8:16.6 |  | **amb9_h** — (beat propio) |  |
+| 8:16.6 |  |  | se va el ambiente higgsfield/10-sala-consejo-indias |
+| 8:16.6 |  |  | se va el ambiente higgsfield/14-murmullo-juicio |
 
-## s05 · la mina del rey — `Riel` · 8:25.7–10:53.1 (147.4 s)
+## s05 · la mina del rey — `Riel` · 8:28.0–10:55.4 (147.4 s)
 
 - **Cambio:** de «la mina da plata al rey» a «el mercurio del rey hacía plata que no pasaba por el rey»
 - **Intención:** la secuencia propia del episodio: un recorrido de la mina al almacén y cuatro fotos bajo 1758, una por paso; al «ahí entraba el fraude» se ven todas juntas, como esquema, y el fraude se cuelga al lado
@@ -264,173 +264,173 @@ Total: 21:33.1. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 
 | t | Voz | Imagen | Sonido |
 |---|---|---|---|
-| 8:25.7 |  | **amb0_d** — (beat propio) |  |
-| 8:25.7 |  |  | música s05-m3a.mp3 (nivel 1, mezcla en la pista) |
-| 8:25.7 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 8:26.0 | Pero no solo se exprimía a los indios: también al rey, en su propia mina. |  |  |
-| 8:29.5 |  | **amb8_d** — (beat propio) |  |
-| 8:29.5 |  |  | ambiente higgsfield/01-viento-puna (1) |
-| 8:30.0 |  | **amb0_h** — (beat propio) |  |
-| 8:30.0 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 8:30.7 |  | **amb9_d** — (beat propio) |  |
-| 8:30.7 |  |  | ambiente higgsfield/01-viento-puna (0.338) |
-| 8:31.2 |  | **amb8_h** — (beat propio) |  |
-| 8:31.2 |  |  | se va el ambiente higgsfield/01-viento-puna |
-| 8:35.2 |  | **amb10_d** — (beat propio) |  |
-| 8:35.2 |  |  | ambiente higgsfield/01-viento-puna (0.714) |
-| 8:35.5 | El mercurio era un monopolio de la Corona: solo el rey podía comprarlo y repartirlo. |  |  |
-| 8:35.7 |  | **amb9_h** — (beat propio) |  |
-| 8:35.7 |  |  | se va el ambiente higgsfield/01-viento-puna |
-| 8:40.8 | Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros de Huancavelica. |  |  |
-| 8:47.2 | ¿Y para qué servía ese mercurio? |  |  |
-| 8:47.2 |  | **amb1_d** — (beat propio) |  |
-| 8:47.2 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 8:47.3 |  | **amb11_d** — (beat propio) |  |
-| 8:47.3 |  |  | ambiente higgsfield/09-ingenio-amalgamacion (1) |
-| 8:47.7 |  | **amb10_h** — (beat propio) |  |
-| 8:47.7 |  |  | se va el ambiente higgsfield/01-viento-puna |
-| 8:47.8 |  | **amb1_h** — (beat propio) |  |
-| 8:47.8 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 8:49.2 | Para sacar la plata, el mineral se molía y se mezclaba con mercurio. |  |  |
-| 8:53.3 | El mercurio se pega a la plata y la separa de la piedra. |  |  |
-| 8:56.5 |  | **amb12_d** — (beat propio) |  |
-| 8:56.5 |  |  | ambiente higgsfield/09-ingenio-amalgamacion (0.454) |
-| 8:57.0 |  | **amb11_h** — (beat propio) |  |
-| 8:57.0 |  |  | se va el ambiente higgsfield/09-ingenio-amalgamacion |
-| 8:59.0 |  | **amb13_d** — (beat propio) |  |
-| 8:59.0 |  |  | ambiente higgsfield/09-ingenio-amalgamacion (1) |
-| 8:59.2 | Esa pasta de plata y mercurio se exprimía en un paño y después se calentaba. |  |  |
-| 8:59.2 |  | **amb2_d** — (beat propio) |  |
-| 8:59.2 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.182) |
-| 8:59.5 |  | **amb12_h** — (beat propio) |  |
-| 8:59.5 |  |  | se va el ambiente higgsfield/09-ingenio-amalgamacion |
-| 8:59.7 |  | **amb13_h** — (beat propio) |  |
-| 8:59.7 |  |  | se va el ambiente higgsfield/09-ingenio-amalgamacion |
-| 9:02.1 |  | **amb14_d** — (beat propio) |  |
-| 9:02.1 |  |  | ambiente higgsfield/07-horno-desazogar (1) |
-| 9:02.5 |  | **amb2_h** — (beat propio) |  |
-| 9:02.5 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 9:03.7 | Con el calor, el mercurio se iba en vapor, y una parte se recogía para usarla otra vez. |  |  |
-| 9:08.7 |  | **amb15_d** — (beat propio) |  |
-| 9:08.7 |  |  | ambiente higgsfield/07-horno-desazogar (0.396) |
-| 9:09.1 |  | **amb14_h** — (beat propio) |  |
-| 9:09.1 |  |  | se va el ambiente higgsfield/07-horno-desazogar |
-| 9:11.7 |  | **amb16_d** — (beat propio) |  |
-| 9:11.7 |  |  | ambiente higgsfield/07-horno-desazogar (1) |
-| 9:11.9 | Lo que quedaba era una masa de plata esponjosa, en forma de cono: la piña. |  |  |
-| 9:12.1 |  | **amb15_h** — (beat propio) |  |
-| 9:12.1 |  |  | se va el ambiente higgsfield/07-horno-desazogar |
-| 9:18.9 | Pero una piña todavía no era plata legal. |  |  |
-| 9:21.7 | Había que llevarla a la fundición oficial, donde la fundían en barras. |  |  |
-| 9:21.7 |  | **amb3_d** — (beat propio) |  |
-| 9:21.7 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 9:21.8 |  | **amb17_d** — (beat propio) |  |
-| 9:21.8 |  |  | ambiente higgsfield/07-horno-desazogar (0.734) |
-| 9:22.1 |  | **amb16_h** — (beat propio) |  |
-| 9:22.1 |  |  | se va el ambiente higgsfield/07-horno-desazogar |
-| 9:22.3 |  | **amb3_h** — (beat propio) |  |
-| 9:22.3 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 9:25.6 | Allí el rey cobraba su parte: el quinto real. |  |  |
-| 9:28.9 | El nombre venía de cuando era la quinta parte; en los años de Ulloa, en el Perú ya se pagaba la décima. |  |  |
-| 9:34.7 | Pagar esa parte se llamaba quintar, y la barra ya quintada salía con su sello. |  |  |
-| 9:38.8 |  | **amb18_d** — (beat propio) |  |
-| 9:38.8 |  |  | ambiente higgsfield/07-horno-desazogar (0.21) |
-| 9:39.3 |  | **amb17_h** — (beat propio) |  |
-| 9:39.3 |  |  | se va el ambiente higgsfield/07-horno-desazogar |
-| 9:41.8 |  | **amb19_d** — (beat propio) |  |
-| 9:41.8 |  |  | ambiente higgsfield/07-horno-desazogar (0.73) |
-| 9:42.0 | La ley prohibía vender la plata antes de quintarla. |  |  |
-| 9:42.3 |  | **amb18_h** — (beat propio) |  |
-| 9:42.3 |  |  | se va el ambiente higgsfield/07-horno-desazogar |
-| 9:46.2 | Ahí entraba el fraude. |  |  |
-| 9:46.2 |  | **amb4_d** — (beat propio) |  |
-| 9:46.2 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.188) |
-| 9:46.7 |  | **amb19_h** — (beat propio) |  |
-| 9:46.7 |  |  | se va el ambiente higgsfield/07-horno-desazogar |
-| 9:47.7 | Según Ulloa, los mineros de Huancavelica vendían mercurio por su cuenta a particulares, en vez de entregarlo al almacén del rey. |  |  |
-| 9:54.8 | Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto. |  |  |
-| 9:57.4 |  | **amb20_d** — (beat propio) |  |
-| 9:57.4 |  |  | ambiente higgsfield/08-fuego-clandestino (1) |
-| 9:57.9 |  | **amb4_h** — (beat propio) |  |
-| 9:57.9 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 10:01.9 | Y una piña sin quintar servía para comprar: era el medio preferido para pagar la mercancía de contrabando. |  |  |
-| 10:05.7 |  | **amb5_d** — (beat propio) |  |
-| 10:05.7 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 10:05.8 |  | **amb21_d** — (beat propio) |  |
-| 10:05.8 |  |  | ambiente higgsfield/05-playa-noche (1) |
-| 10:06.2 |  | **amb20_h** — (beat propio) |  |
-| 10:06.2 |  |  | se va el ambiente higgsfield/08-fuego-clandestino |
-| 10:06.3 |  | **amb5_h** — (beat propio) |  |
-| 10:06.3 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 10:13.0 | Según Quiroz, los que más ganaban con ese contrabando eran los comerciantes de Lima. |  |  |
-| 10:13.2 |  |  | música s05-m3b.mp3 (nivel 1, mezcla en la pista) |
-| 10:15.9 |  | **amb6_d** — (beat propio) |  |
-| 10:15.9 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.186) |
-| 10:16.4 |  | **amb21_h** — (beat propio) |  |
-| 10:16.4 |  |  | se va el ambiente higgsfield/05-playa-noche |
-| 10:17.6 | Así el rey perdía dos veces: el quinto de la plata y el impuesto de la mercancía. |  |  |
-| 10:27.3 | Y según Ulloa, las deudas de los mineros pasaron años sin cobrarse, por un descuido fraudulento. |  |  |
-| 10:28.5 |  | **amb22_d** — (beat propio) |  |
-| 10:28.5 |  |  | ambiente higgsfield/06-interior-mina (1) |
-| 10:29.0 |  | **amb6_h** — (beat propio) |  |
-| 10:29.0 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 10:33.1 | Algunos sacaban mineral de la misma roca que sostenía la mina, y tapaban el hueco con desmonte. |  |  |
-| 10:39.6 | Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y el mercurio del rey terminaba haciendo plata para otros. |  |  |
-| 10:39.6 |  | **amb7_d** — (beat propio) |  |
-| 10:39.6 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.186) |
-| 10:40.1 |  | **amb22_h** — (beat propio) |  |
-| 10:40.1 |  |  | se va el ambiente higgsfield/06-interior-mina |
+| 8:28.0 |  | **amb0_d** — (beat propio) |  |
+| 8:28.0 |  |  | música s05-m3a.mp3 (nivel 1, mezcla en la pista) |
+| 8:28.0 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 8:28.3 | Pero no solo se exprimía a los indios: también al rey, en su propia mina. |  |  |
+| 8:31.8 |  | **amb8_d** — (beat propio) |  |
+| 8:31.8 |  |  | ambiente higgsfield/01-viento-puna (1) |
+| 8:32.3 |  | **amb0_h** — (beat propio) |  |
+| 8:32.3 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 8:33.0 |  | **amb9_d** — (beat propio) |  |
+| 8:33.0 |  |  | ambiente higgsfield/01-viento-puna (0.338) |
+| 8:33.5 |  | **amb8_h** — (beat propio) |  |
+| 8:33.5 |  |  | se va el ambiente higgsfield/01-viento-puna |
+| 8:37.5 |  | **amb10_d** — (beat propio) |  |
+| 8:37.5 |  |  | ambiente higgsfield/01-viento-puna (0.714) |
+| 8:37.7 | El mercurio era un monopolio de la Corona: solo el rey podía comprarlo y repartirlo. |  |  |
+| 8:38.0 |  | **amb9_h** — (beat propio) |  |
+| 8:38.0 |  |  | se va el ambiente higgsfield/01-viento-puna |
+| 8:43.1 | Para asegurarse esa compra, el tesoro real les adelantaba dinero a los mineros de Huancavelica. |  |  |
+| 8:49.5 | ¿Y para qué servía ese mercurio? |  |  |
+| 8:49.5 |  | **amb1_d** — (beat propio) |  |
+| 8:49.5 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 8:49.6 |  | **amb11_d** — (beat propio) |  |
+| 8:49.6 |  |  | ambiente higgsfield/09-ingenio-amalgamacion (1) |
+| 8:50.0 |  | **amb10_h** — (beat propio) |  |
+| 8:50.0 |  |  | se va el ambiente higgsfield/01-viento-puna |
+| 8:50.1 |  | **amb1_h** — (beat propio) |  |
+| 8:50.1 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 8:51.5 | Para sacar la plata, el mineral se molía y se mezclaba con mercurio. |  |  |
+| 8:55.6 | El mercurio se pega a la plata y la separa de la piedra. |  |  |
+| 8:58.8 |  | **amb12_d** — (beat propio) |  |
+| 8:58.8 |  |  | ambiente higgsfield/09-ingenio-amalgamacion (0.454) |
+| 8:59.3 |  | **amb11_h** — (beat propio) |  |
+| 8:59.3 |  |  | se va el ambiente higgsfield/09-ingenio-amalgamacion |
+| 9:01.3 |  | **amb13_d** — (beat propio) |  |
+| 9:01.3 |  |  | ambiente higgsfield/09-ingenio-amalgamacion (1) |
+| 9:01.5 | Esa pasta de plata y mercurio se exprimía en un paño y después se calentaba. |  |  |
+| 9:01.5 |  | **amb2_d** — (beat propio) |  |
+| 9:01.5 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.182) |
+| 9:01.8 |  | **amb12_h** — (beat propio) |  |
+| 9:01.8 |  |  | se va el ambiente higgsfield/09-ingenio-amalgamacion |
+| 9:02.0 |  | **amb13_h** — (beat propio) |  |
+| 9:02.0 |  |  | se va el ambiente higgsfield/09-ingenio-amalgamacion |
+| 9:04.4 |  | **amb14_d** — (beat propio) |  |
+| 9:04.4 |  |  | ambiente higgsfield/07-horno-desazogar (1) |
+| 9:04.8 |  | **amb2_h** — (beat propio) |  |
+| 9:04.8 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 9:06.0 | Con el calor, el mercurio se iba en vapor, y una parte se recogía para usarla otra vez. |  |  |
+| 9:11.0 |  | **amb15_d** — (beat propio) |  |
+| 9:11.0 |  |  | ambiente higgsfield/07-horno-desazogar (0.396) |
+| 9:11.4 |  | **amb14_h** — (beat propio) |  |
+| 9:11.4 |  |  | se va el ambiente higgsfield/07-horno-desazogar |
+| 9:14.0 |  | **amb16_d** — (beat propio) |  |
+| 9:14.0 |  |  | ambiente higgsfield/07-horno-desazogar (1) |
+| 9:14.2 | Lo que quedaba era una masa de plata esponjosa, en forma de cono: la piña. |  |  |
+| 9:14.4 |  | **amb15_h** — (beat propio) |  |
+| 9:14.4 |  |  | se va el ambiente higgsfield/07-horno-desazogar |
+| 9:21.2 | Pero una piña todavía no era plata legal. |  |  |
+| 9:23.9 | Había que llevarla a la fundición oficial, donde la fundían en barras. |  |  |
+| 9:23.9 |  | **amb3_d** — (beat propio) |  |
+| 9:23.9 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 9:24.1 |  | **amb17_d** — (beat propio) |  |
+| 9:24.1 |  |  | ambiente higgsfield/07-horno-desazogar (0.734) |
+| 9:24.3 |  | **amb16_h** — (beat propio) |  |
+| 9:24.3 |  |  | se va el ambiente higgsfield/07-horno-desazogar |
+| 9:24.6 |  | **amb3_h** — (beat propio) |  |
+| 9:24.6 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 9:27.9 | Allí el rey cobraba su parte: el quinto real. |  |  |
+| 9:31.2 | El nombre venía de cuando era la quinta parte; en los años de Ulloa, en el Perú ya se pagaba la décima. |  |  |
+| 9:37.0 | Pagar esa parte se llamaba quintar, y la barra ya quintada salía con su sello. |  |  |
+| 9:41.0 |  | **amb18_d** — (beat propio) |  |
+| 9:41.0 |  |  | ambiente higgsfield/07-horno-desazogar (0.21) |
+| 9:41.5 |  | **amb17_h** — (beat propio) |  |
+| 9:41.5 |  |  | se va el ambiente higgsfield/07-horno-desazogar |
+| 9:44.0 |  | **amb19_d** — (beat propio) |  |
+| 9:44.0 |  |  | ambiente higgsfield/07-horno-desazogar (0.73) |
+| 9:44.2 | La ley prohibía vender la plata antes de quintarla. |  |  |
+| 9:44.5 |  | **amb18_h** — (beat propio) |  |
+| 9:44.5 |  |  | se va el ambiente higgsfield/07-horno-desazogar |
+| 9:48.5 | Ahí entraba el fraude. |  |  |
+| 9:48.5 |  | **amb4_d** — (beat propio) |  |
+| 9:48.5 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.188) |
+| 9:49.0 |  | **amb19_h** — (beat propio) |  |
+| 9:49.0 |  |  | se va el ambiente higgsfield/07-horno-desazogar |
+| 9:50.0 | Según Ulloa, los mineros de Huancavelica vendían mercurio por su cuenta a particulares, en vez de entregarlo al almacén del rey. |  |  |
+| 9:57.0 | Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto. |  |  |
+| 9:59.6 |  | **amb20_d** — (beat propio) |  |
+| 9:59.6 |  |  | ambiente higgsfield/08-fuego-clandestino (1) |
+| 10:00.1 |  | **amb4_h** — (beat propio) |  |
+| 10:00.1 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 10:04.1 | Y una piña sin quintar servía para comprar: era el medio preferido para pagar la mercancía de contrabando. |  |  |
+| 10:08.0 |  | **amb5_d** — (beat propio) |  |
+| 10:08.0 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 10:08.1 |  | **amb21_d** — (beat propio) |  |
+| 10:08.1 |  |  | ambiente higgsfield/05-playa-noche (1) |
+| 10:08.5 |  | **amb20_h** — (beat propio) |  |
+| 10:08.5 |  |  | se va el ambiente higgsfield/08-fuego-clandestino |
+| 10:08.6 |  | **amb5_h** — (beat propio) |  |
+| 10:08.6 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 10:09.6 |  |  | música s05-m3b.mp3 (nivel 1, mezcla en la pista) |
+| 10:15.2 | Según Quiroz, los que más ganaban con ese contrabando eran los comerciantes de Lima. |  |  |
+| 10:18.2 |  | **amb6_d** — (beat propio) |  |
+| 10:18.2 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.186) |
+| 10:18.7 |  | **amb21_h** — (beat propio) |  |
+| 10:18.7 |  |  | se va el ambiente higgsfield/05-playa-noche |
+| 10:19.9 | Así el rey perdía dos veces: el quinto de la plata y el impuesto de la mercancía. |  |  |
+| 10:29.6 | Y según Ulloa, las deudas de los mineros pasaron años sin cobrarse, por un descuido fraudulento. |  |  |
+| 10:30.8 |  | **amb22_d** — (beat propio) |  |
+| 10:30.8 |  |  | ambiente higgsfield/06-interior-mina (1) |
+| 10:31.3 |  | **amb6_h** — (beat propio) |  |
+| 10:31.3 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 10:35.4 | Algunos sacaban mineral de la misma roca que sostenía la mina, y tapaban el hueco con desmonte. |  |  |
+| 10:41.9 | Entonces, el virrey cobraba su premio, el corregidor exprimía a los indios, y el mercurio del rey terminaba haciendo plata para otros. |  |  |
+| 10:41.9 |  | **amb7_d** — (beat propio) |  |
+| 10:41.9 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.186) |
+| 10:42.4 |  | **amb22_h** — (beat propio) |  |
+| 10:42.4 |  |  | se va el ambiente higgsfield/06-interior-mina |
 
-## s06 · Ulloa contra la red — `Riel` · 10:53.1–13:37.3 (164.2 s)
+## s06 · Ulloa contra la red — `Riel` · 10:55.4–13:39.6 (164.2 s)
 
 - **Cambio:** de «llega el honesto y gana el juicio» a «al honesto lo acusan de lo mismo, y pierde»
 - **Intención:** el único silencio del episodio, después de «y perdió»: nada se mueve, no hay riel ni corcho. Las flechas entre Ulloa y Amat se encienden solo cuando la voz las dice
-- **Intensidad:** 5 · **Música:** presente (tensión) → bajo/presente (golpe) → pico → silencio de 2,35 s (a confirmar) → bajo (ep2-recorrido)
+- **Intensidad:** 5 · **Música:** presente (tensión) → bajo/presente (golpe) → pico → silencio de 2,35 s (confirmado por Gerson el 2026-12-05) → bajo (ep2-recorrido)
 - **Semáforo para enseñar:** 🟡 frase de 31 palabras · 6.2 datos/min
 - **Métricas:** voz el 70 % del tiempo · tramo más largo sin pausa de párrafo: 20.1 s · 350 palabras · 154 por minuto · 25 frases de 14.0 palabras en promedio (la más larga: 31) · 9 pausa(s) de párrafo (≥ 1 s) · 5 cambios de imagen
 - **Nombres y cifras que se dicen (14):** Ulloa · Lima · Diego de Holgado · Manuel de Amat · Holgado · Según Ulloa · Amat · Perú · Juan de Alasta · Alasta · mil · sesenta · diez mil · sesenta y cuatro
 
 | t | Voz | Imagen | Sonido |
 |---|---|---|---|
-| 10:53.1 |  | **amb0_d** — (beat propio) |  |
-| 10:53.1 |  |  | música s06-m3a.mp3 (nivel 1, mezcla en la pista) |
-| 10:53.1 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 10:53.4 | Por eso, en octubre de mil setecientos sesenta, Ulloa metió presos a los veedores, los encargados de vigilar la mina, y los acusó de permitir que se explotara de forma peligrosa. |  |  |
-| 11:05.2 | Los detenidos tenían defensores con contactos en la corte del virrey. |  |  |
-| 11:09.3 | A fines de mil setecientos sesenta y uno, un juez de Lima llegó de visita, soltó a los presos y cortó su proceso. |  |  |
-| 11:20.1 | Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia. |  |  |
-| 11:25.0 | Las primeras decisiones fueron a su favor. |  |  |
-| 11:27.4 | Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado. |  |  |
-| 11:37.1 | Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos. |  |  |
-| 11:44.5 | Eso es lo que Ulloa escribió a Madrid. |  |  |
-| 11:47.0 | Si es cierto, el cargo de gobernador de Huancavelica tenía un precio que no figuraba en ningún papel: diez mil pesos, y los cobraba el virrey, para su bolsillo. |  |  |
-| 12:02.8 | Ulloa pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio de continuos desabrimientos». |  |  |
-| 12:09.7 | En mil setecientos sesenta y cuatro dejó el Perú. |  |  |
-| 12:13.1 | Quiroz lo resume así: «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales, |  |  |
-| 12:21.3 | y perdió». |  |  |
-| 12:21.9 |  | **sil_desde** — (beat propio) |  |
-| 12:21.9 |  | **amb0_h** — (beat propio) |  |
-| 12:21.9 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 12:21.9 |  |  | **silencio deliberado** |
-| 12:24.2 |  | **sil_hasta** — (beat propio) |  |
-| 12:24.2 |  | **amb1_d** — (beat propio) |  |
-| 12:24.2 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 12:24.2 |  |  | vuelve el sonido |
-| 12:24.3 |  |  | música s06-m3b.mp3 (nivel 1, mezcla en la pista) |
-| 12:24.4 | Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida. |  |  |
-| 12:32.0 | Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey. |  |  |
-| 12:37.7 | No era una denuncia. |  |  |
-| 12:39.4 | Iba dirigida al propio Amat: era un reproche, dicho a la cara. |  |  |
-| 12:44.1 | En ella, Ulloa le reclamaba que, siendo virrey, había dejado delitos sin castigar. |  |  |
-| 12:50.0 | Y se los enumeró, uno por uno. |  |  |
-| 12:53.3 | Quiroz la cita de una copia. |  |  |
-| 12:55.3 | Esa copia la mandó el propio Amat a Madrid, y pidió que la conducta de Ulloa no quedara sin castigo. |  |  |
-| 13:02.1 | Ulloa ya estaba fuera del Perú. |  |  |
-| 13:04.4 | Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes. |  |  |
-| 13:10.8 | En venganza, Amat lo metió preso. |  |  |
-| 13:13.6 | En la cárcel, Alasta mostró señales de locura. |  |  |
+| 10:55.4 |  | **amb0_d** — (beat propio) |  |
+| 10:55.4 |  |  | música s06-m3a.mp3 (nivel 1, mezcla en la pista) |
+| 10:55.4 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 10:55.7 | Por eso, en octubre de mil setecientos sesenta, Ulloa metió presos a los veedores, los encargados de vigilar la mina, y los acusó de permitir que se explotara de forma peligrosa. |  |  |
+| 11:07.5 | Los detenidos tenían defensores con contactos en la corte del virrey. |  |  |
+| 11:11.5 | A fines de mil setecientos sesenta y uno, un juez de Lima llegó de visita, soltó a los presos y cortó su proceso. |  |  |
+| 11:22.4 | Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia. |  |  |
+| 11:27.3 | Las primeras decisiones fueron a su favor. |  |  |
+| 11:29.7 | Pero el nuevo virrey, Manuel de Amat, y Holgado iniciaron nuevas investigaciones y lo acusaron de los mismos delitos que él había denunciado. |  |  |
+| 11:39.3 | Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos. |  |  |
+| 11:46.8 | Eso es lo que Ulloa escribió a Madrid. |  |  |
+| 11:49.3 | Si es cierto, el cargo de gobernador de Huancavelica tenía un precio que no figuraba en ningún papel: diez mil pesos, y los cobraba el virrey, para su bolsillo. |  |  |
+| 12:05.1 | Ulloa pidió una y otra vez que lo relevaran, y llamó a su gobierno «un purgatorio de continuos desabrimientos». |  |  |
+| 12:12.0 | En mil setecientos sesenta y cuatro dejó el Perú. |  |  |
+| 12:15.4 | Quiroz lo resume así: «Ulloa se enfrentó a un bastión de intereses corruptos, coludidos con las más altas autoridades coloniales, |  |  |
+| 12:23.6 | y perdió». |  |  |
+| 12:24.2 |  | **sil_desde** — (beat propio) |  |
+| 12:24.2 |  | **amb0_h** — (beat propio) |  |
+| 12:24.2 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 12:24.2 |  |  | **silencio deliberado** |
+| 12:26.5 |  | **sil_hasta** — (beat propio) |  |
+| 12:26.5 |  | **amb1_d** — (beat propio) |  |
+| 12:26.5 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 12:26.5 |  |  | vuelve el sonido |
+| 12:26.5 |  |  | música s06-m3b.mp3 (nivel 1, mezcla en la pista) |
+| 12:26.7 | Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida. |  |  |
+| 12:34.3 | Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey. |  |  |
+| 12:40.0 | No era una denuncia. |  |  |
+| 12:41.7 | Iba dirigida al propio Amat: era un reproche, dicho a la cara. |  |  |
+| 12:46.4 | En ella, Ulloa le reclamaba que, siendo virrey, había dejado delitos sin castigar. |  |  |
+| 12:52.3 | Y se los enumeró, uno por uno. |  |  |
+| 12:55.6 | Quiroz la cita de una copia. |  |  |
+| 12:57.5 | Esa copia la mandó el propio Amat a Madrid, y pidió que la conducta de Ulloa no quedara sin castigo. |  |  |
+| 13:04.4 | Ulloa ya estaba fuera del Perú. |  |  |
+| 13:06.7 | Juan de Alasta, no: era su partidario y su fiador, el que respondía por él con sus propios bienes. |  |  |
+| 13:13.1 | En venganza, Amat lo metió preso. |  |  |
+| 13:15.9 | En la cárcel, Alasta mostró señales de locura. |  |  |
 
-## s07 · la rebelión y la reforma — `Riel` · 13:37.3–15:19.2 (101.9 s)
+## s07 · la rebelión y la reforma — `Riel` · 13:39.6–15:21.4 (101.9 s)
 
 - **Cambio:** de «la Corona reforma» a «reforma después de una rebelión, y los nuevos funcionarios hacen lo mismo»
 - **Intensidad:** 4 · **Música:** bajo (mar) → presente → protagonista → derrumbe (protagonista) → bajo con lo abolido
@@ -440,44 +440,44 @@ Total: 21:33.1. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 
 | t | Voz | Imagen | Sonido |
 |---|---|---|---|
-| 13:37.3 |  | **amb0_d** — (beat propio) |  |
-| 13:37.3 |  |  | música s07-m3.mp3 (nivel 1, mezcla en la pista) |
-| 13:37.3 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 13:37.6 | Amat dejó el cargo en mil setecientos setenta y seis. |  |  |
-| 13:41.2 | Pero la Corona igual quiso reformar. |  |  |
-| 13:44.0 | Desde mil setecientos setenta y siete lo intentó José Antonio de Areche, un visitador: un enviado de Madrid con amplios poderes. |  |  |
-| 13:52.4 | Trabajaba con una copia del informe secreto de Ulloa y Juan. |  |  |
-| 13:56.3 | Según Quiroz, las reformas buscaban que el Perú produjera más rentas para la Corona. |  |  |
-| 14:02.2 | En mil setecientos ochenta estalló una gran rebelión. |  |  |
-| 14:04.4 |  | **amb3_d** — (beat propio) |  |
-| 14:04.4 |  |  | ambiente higgsfield/02-cielo-altura-aves (0.533) |
-| 14:04.9 |  | **amb0_h** — (beat propio) |  |
-| 14:04.9 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 14:05.8 | La encabezó José Gabriel Condorcanqui, un cacique del Cuzco que tomó el nombre de Túpac Amaru Segundo. |  |  |
-| 14:12.0 | Había intentado por la vía legal remediar los abusos contra los indios, y había fracasado. |  |  |
-| 14:17.4 | Pedía abolir el corregidor, el reparto, el tributo y la mita. |  |  |
-| 14:22.0 | Para Quiroz, era otro reformador contra la corrupción de los funcionarios, en la tradición de Guamán Poma. |  |  |
-| 14:25.6 |  | **amb1_d** — (beat propio) |  |
-| 14:25.6 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.188) |
-| 14:26.1 |  | **amb3_h** — (beat propio) |  |
-| 14:26.1 |  |  | se va el ambiente higgsfield/02-cielo-altura-aves |
-| 14:31.2 | Fue apresado y ejecutado. |  |  |
-| 14:33.5 | La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco. |  |  |
-| 14:39.9 | En mil setecientos ochenta y cuatro, la Corona abolió dos de las cosas que él pedía: los corregidores y el reparto. |  |  |
-| 14:42.4 |  | **amb4_d** — (beat propio) |  |
-| 14:42.4 |  |  | ambiente higgsfield/01-viento-puna (0.825) |
-| 14:42.9 |  | **amb1_h** — (beat propio) |  |
-| 14:42.9 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 14:47.0 | Y creó las intendencias: en cada provincia, un intendente manejaba las rentas sin pasar por el virrey. |  |  |
-| 14:53.4 | Al principio, la recaudación creció. |  |  |
-| 14:56.4 | Pero, según Quiroz, los intendentes empezaron a asumir «la misma autoridad despótica que los corregidores», y la venta forzada a los indios siguió. |  |  |
-| 15:06.2 | Los reformadores tampoco duraron: Areche se fue impopular, y unos años después llamaron a Madrid a su sucesor. |  |  |
-| 15:06.2 |  | **amb2_d** — (beat propio) |  |
-| 15:06.2 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 15:06.7 |  | **amb4_h** — (beat propio) |  |
-| 15:06.7 |  |  | se va el ambiente higgsfield/01-viento-puna |
+| 13:39.6 |  | **amb0_d** — (beat propio) |  |
+| 13:39.6 |  |  | música s07-m3.mp3 (nivel 1, mezcla en la pista) |
+| 13:39.6 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 13:39.9 | Amat dejó el cargo en mil setecientos setenta y seis. |  |  |
+| 13:43.5 | Pero la Corona igual quiso reformar. |  |  |
+| 13:46.3 | Desde mil setecientos setenta y siete lo intentó José Antonio de Areche, un visitador: un enviado de Madrid con amplios poderes. |  |  |
+| 13:54.7 | Trabajaba con una copia del informe secreto de Ulloa y Juan. |  |  |
+| 13:58.6 | Según Quiroz, las reformas buscaban que el Perú produjera más rentas para la Corona. |  |  |
+| 14:04.5 | En mil setecientos ochenta estalló una gran rebelión. |  |  |
+| 14:06.7 |  | **amb3_d** — (beat propio) |  |
+| 14:06.7 |  |  | ambiente higgsfield/02-cielo-altura-aves (0.533) |
+| 14:07.2 |  | **amb0_h** — (beat propio) |  |
+| 14:07.2 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 14:08.0 | La encabezó José Gabriel Condorcanqui, un cacique del Cuzco que tomó el nombre de Túpac Amaru Segundo. |  |  |
+| 14:14.3 | Había intentado por la vía legal remediar los abusos contra los indios, y había fracasado. |  |  |
+| 14:19.7 | Pedía abolir el corregidor, el reparto, el tributo y la mita. |  |  |
+| 14:24.3 | Para Quiroz, era otro reformador contra la corrupción de los funcionarios, en la tradición de Guamán Poma. |  |  |
+| 14:27.8 |  | **amb1_d** — (beat propio) |  |
+| 14:27.8 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.188) |
+| 14:28.3 |  | **amb3_h** — (beat propio) |  |
+| 14:28.3 |  |  | se va el ambiente higgsfield/02-cielo-altura-aves |
+| 14:33.5 | Fue apresado y ejecutado. |  |  |
+| 14:35.8 | La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco. |  |  |
+| 14:42.2 | En mil setecientos ochenta y cuatro, la Corona abolió dos de las cosas que él pedía: los corregidores y el reparto. |  |  |
+| 14:44.7 |  | **amb4_d** — (beat propio) |  |
+| 14:44.7 |  |  | ambiente higgsfield/01-viento-puna (0.825) |
+| 14:45.2 |  | **amb1_h** — (beat propio) |  |
+| 14:45.2 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 14:49.3 | Y creó las intendencias: en cada provincia, un intendente manejaba las rentas sin pasar por el virrey. |  |  |
+| 14:55.7 | Al principio, la recaudación creció. |  |  |
+| 14:58.7 | Pero, según Quiroz, los intendentes empezaron a asumir «la misma autoridad despótica que los corregidores», y la venta forzada a los indios siguió. |  |  |
+| 15:08.5 | Los reformadores tampoco duraron: Areche se fue impopular, y unos años después llamaron a Madrid a su sucesor. |  |  |
+| 15:08.5 |  | **amb2_d** — (beat propio) |  |
+| 15:08.5 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 15:09.0 |  | **amb4_h** — (beat propio) |  |
+| 15:09.0 |  |  | se va el ambiente higgsfield/01-viento-puna |
 
-## s08 · residencias que no castigaban — `Riel` · 15:19.2–17:28.2 (129.1 s)
+## s08 · residencias que no castigaban — `Riel` · 15:21.4–17:30.5 (129.1 s)
 
 - **Cambio:** de «había juicios» a «los juicios no castigaban: el virrey que acusó a Ulloa queda sin pena registrada, los castigos caen abajo y la mina que Ulloa entregó se viene abajo»
 - **Intención:** la escena del sello: casi todo en el tablero; la única salida es el derrumbe de 1786, sin personas
@@ -488,39 +488,39 @@ Total: 21:33.1. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 
 | t | Voz | Imagen | Sonido |
 |---|---|---|---|
-| 15:19.2 |  | **amb0_d** — (beat propio) |  |
-| 15:19.2 |  |  | música s08-m3a.mp3 (nivel 1, mezcla en la pista) |
-| 15:19.2 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 15:19.5 | Pero a los que abusaban casi nunca los castigaron. |  |  |
-| 15:22.7 | Quiroz llama a los juicios de residencia mecanismos «de prominente ineficacia». |  |  |
-| 15:27.4 | Escribe que «la mayoría de las veces, los residenciados eran absueltos o reprendidos levemente». |  |  |
-| 15:34.2 | Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción. |  |  |
-| 15:41.1 | Según Quiroz, Amat, el que acusó a Ulloa, se vio envuelto en múltiples corruptelas. |  |  |
-| 15:46.1 | Los cargos contra él iban del fraude de alto vuelo a la apropiación de joyas y propiedades. |  |  |
-| 15:52.9 | Antes de irse, a Amat también le exigieron fiadores, por cien mil pesos, para responder a los juicios. |  |  |
-| 15:58.8 | Nobles y mercaderes de Lima lo demandaron por más de setecientos cincuenta mil. |  |  |
-| 16:03.1 | El juicio de residencia de Amat es uno de los más largos que se guardan en los archivos, y el libro no dice cómo terminó. |  |  |
-| 16:30.3 | Quiroz advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción. |  |  |
-| 16:37.4 | Los castigos claros que cuenta el libro cayeron sobre funcionarios medianos, o sobre los que denunciaban. |  |  |
-| 16:42.8 | En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes. |  |  |
-| 16:51.2 | En mil setecientos ochenta y seis, una parte de la mina de Huancavelica se vino abajo. |  |  |
-| 16:51.4 |  | _ficha:_ 1786 · SE DERRUMBA UNA PARTE DE LA MINA · DE SANTA BÁRBARA, EN HUANCAVELICA |  |
-| 16:53.1 |  | **amb2_d** — (beat propio) |  |
-| 16:53.1 |  |  | ambiente higgsfield/06-interior-mina (0.994) |
-| 16:54.6 |  | **amb0_h** — (beat propio) |  |
-| 16:54.6 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 16:57.4 | Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer. |  |  |
-| 16:58.2 |  | **amb1_d** — (beat propio) |  |
-| 16:58.2 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 16:59.7 |  | **amb2_h** — (beat propio) |  |
-| 16:59.7 |  |  | se va el ambiente higgsfield/06-interior-mina |
-| 17:04.6 | Entonces, ¿hasta dónde había llegado? |  |  |
-| 17:07.3 | Ulloa perdió, Túpac Amaru fue ejecutado y los reformadores fueron relevados. |  |  |
-| 17:12.3 |  | _ficha:_ ALFONSO W. QUIROZ · HISTORIADOR · HISTORIA DE LA CORRUPCIÓN EN EL PERÚ (2013) |  |
-| 17:12.5 | Alfonso Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció». |  |  |
-| 17:18.0 |  |  | música s08-m3b.mp3 (nivel 1, mezcla en la pista) |
+| 15:21.4 |  | **amb0_d** — (beat propio) |  |
+| 15:21.4 |  |  | música s08-m3a.mp3 (nivel 1, mezcla en la pista) |
+| 15:21.4 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 15:21.7 | Pero a los que abusaban casi nunca los castigaron. |  |  |
+| 15:24.9 | Quiroz llama a los juicios de residencia mecanismos «de prominente ineficacia». |  |  |
+| 15:29.7 | Escribe que «la mayoría de las veces, los residenciados eran absueltos o reprendidos levemente». |  |  |
+| 15:36.4 | Algunos virreyes perdieron el cargo, pero el libro no registra que alguno recibiera en su residencia una pena por corrupción. |  |  |
+| 15:43.4 | Según Quiroz, Amat, el que acusó a Ulloa, se vio envuelto en múltiples corruptelas. |  |  |
+| 15:48.4 | Los cargos contra él iban del fraude de alto vuelo a la apropiación de joyas y propiedades. |  |  |
+| 15:55.2 | Antes de irse, a Amat también le exigieron fiadores, por cien mil pesos, para responder a los juicios. |  |  |
+| 16:01.0 | Nobles y mercaderes de Lima lo demandaron por más de setecientos cincuenta mil. |  |  |
+| 16:05.3 | El juicio de residencia de Amat es uno de los más largos que se guardan en los archivos, y el libro no dice cómo terminó. |  |  |
+| 16:32.5 | Quiroz advierte que el historiador no es un juez: que no haya sentencias no quiere decir que no haya habido corrupción. |  |  |
+| 16:39.7 | Los castigos claros que cuenta el libro cayeron sobre funcionarios medianos, o sobre los que denunciaban. |  |  |
+| 16:45.0 | En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes. |  |  |
+| 16:53.4 | En mil setecientos ochenta y seis, una parte de la mina de Huancavelica se vino abajo. |  |  |
+| 16:53.6 |  | _ficha:_ 1786 · SE DERRUMBA UNA PARTE DE LA MINA · DE SANTA BÁRBARA, EN HUANCAVELICA |  |
+| 16:55.4 |  | **amb2_d** — (beat propio) |  |
+| 16:55.4 |  |  | ambiente higgsfield/06-interior-mina (0.994) |
+| 16:56.9 |  | **amb0_h** — (beat propio) |  |
+| 16:56.9 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 16:59.6 | Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer. |  |  |
+| 17:00.4 |  | **amb1_d** — (beat propio) |  |
+| 17:00.4 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 17:01.9 |  | **amb2_h** — (beat propio) |  |
+| 17:01.9 |  |  | se va el ambiente higgsfield/06-interior-mina |
+| 17:06.8 | Entonces, ¿hasta dónde había llegado? |  |  |
+| 17:09.6 | Ulloa perdió, Túpac Amaru fue ejecutado y los reformadores fueron relevados. |  |  |
+| 17:14.6 |  | _ficha:_ ALFONSO W. QUIROZ · HISTORIADOR · HISTORIA DE LA CORRUPCIÓN EN EL PERÚ (2013) |  |
+| 17:14.7 | Alfonso Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció». |  |  |
+| 17:20.3 |  |  | música s08-m3b.mp3 (nivel 1, mezcla en la pista) |
 
-## s09 · la cuenta de la colonia — `Riel` · 17:28.2–19:17.8 (109.6 s)
+## s09 · la cuenta de la colonia — `Riel` · 17:30.5–19:20.1 (109.6 s)
 
 - **Cambio:** de «se robaba» a «lo desviado era casi seis de cada diez pesos del gasto y cuatro de cada cien de la economía: los mismos dos millones, dos varas de medir; en los años de Ulloa, más de la mitad del gasto»
 - **Intención:** una sola pila que no cambia de tamaño, puesta al lado de dos cosas de tamaño muy distinto: la cámara se abre cuando cambia la vara de medir
@@ -531,28 +531,28 @@ Total: 21:33.1. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 
 | t | Voz | Imagen | Sonido |
 |---|---|---|---|
-| 17:28.2 |  | **amb0_d** — (beat propio) |  |
-| 17:28.2 |  |  | música s09-m3.mp3 (nivel 1, mezcla en la pista) |
-| 17:28.2 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 17:28.5 | Por eso Quiroz no buscó condenas: sacó la cuenta. |  |  |
-| 17:32.7 | Primero suma lo desviado: el premio del virrey, lo que sacaban los cargos, las deudas sin cobrar y los impuestos perdidos por el contrabando. |  |  |
-| 17:41.4 | Y advierte que su cálculo es provisional y conservador: calculado por lo bajo. |  |  |
-| 17:47.3 | Tomemos una sola década: la de mil setecientos cincuenta, cuando Ulloa llegó a Huancavelica. |  |  |
-| 17:53.1 | En esa década, lo desviado sumó, en promedio, unos dos millones de pesos al año. |  |  |
-| 17:58.5 | Por cuenta nuestra, eso alcanzaba para el sueldo de un año de diez mil trabajadores libres de la mina. |  |  |
-| 18:05.4 | ¿Eso es mucho o poco? |  |  |
-| 18:07.3 | Depende de contra qué se mida, y Quiroz lo mide contra dos cosas. |  |  |
-| 18:12.0 | La primera es el gasto: todo lo que gastaba en un año el gobierno del virreinato. |  |  |
-| 18:16.8 | Eran unos tres millones y medio de pesos al año. |  |  |
-| 18:19.8 | Es decir: por cada diez pesos que gastaba el gobierno, lo desviado equivalía a casi seis, aparte de esos diez. |  |  |
-| 18:28.6 | La segunda es mucho más grande: el PBI, todo lo que producía el virreinato en un año. |  |  |
-| 18:34.6 | Quiroz lo estima a partir de la plata que salía de las minas: unos cuarenta y ocho millones de pesos. |  |  |
-| 18:40.4 | Contra esa medida, los mismos dos millones equivalían a cuatro de cada cien pesos. |  |  |
-| 18:47.0 | No son dos resultados que se contradicen: son los mismos dos millones, medidos contra dos cosas de tamaño muy distinto. |  |  |
-| 18:58.0 | Las otras décadas del episodio se calculan igual, con las mismas dos medidas. |  |  |
-| 19:03.2 | Entonces, según la cuenta de Quiroz, mientras Ulloa denunciaba el abuso, lo desviado en todo el virreinato equivalía a más de la mitad del gasto. |  |  |
+| 17:30.5 |  | **amb0_d** — (beat propio) |  |
+| 17:30.5 |  |  | música s09-m3.mp3 (nivel 1, mezcla en la pista) |
+| 17:30.5 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 17:30.8 | Por eso Quiroz no buscó condenas: sacó la cuenta. |  |  |
+| 17:35.0 | Primero suma lo desviado: el premio del virrey, lo que sacaban los cargos, las deudas sin cobrar y los impuestos perdidos por el contrabando. |  |  |
+| 17:43.7 | Y advierte que su cálculo es provisional y conservador: calculado por lo bajo. |  |  |
+| 17:49.6 | Tomemos una sola década: la de mil setecientos cincuenta, cuando Ulloa llegó a Huancavelica. |  |  |
+| 17:55.4 | En esa década, lo desviado sumó, en promedio, unos dos millones de pesos al año. |  |  |
+| 18:00.7 | Por cuenta nuestra, eso alcanzaba para el sueldo de un año de diez mil trabajadores libres de la mina. |  |  |
+| 18:07.7 | ¿Eso es mucho o poco? |  |  |
+| 18:09.6 | Depende de contra qué se mida, y Quiroz lo mide contra dos cosas. |  |  |
+| 18:14.3 | La primera es el gasto: todo lo que gastaba en un año el gobierno del virreinato. |  |  |
+| 18:19.1 | Eran unos tres millones y medio de pesos al año. |  |  |
+| 18:22.1 | Es decir: por cada diez pesos que gastaba el gobierno, lo desviado equivalía a casi seis, aparte de esos diez. |  |  |
+| 18:30.9 | La segunda es mucho más grande: el PBI, todo lo que producía el virreinato en un año. |  |  |
+| 18:36.9 | Quiroz lo estima a partir de la plata que salía de las minas: unos cuarenta y ocho millones de pesos. |  |  |
+| 18:42.7 | Contra esa medida, los mismos dos millones equivalían a cuatro de cada cien pesos. |  |  |
+| 18:49.3 | No son dos resultados que se contradicen: son los mismos dos millones, medidos contra dos cosas de tamaño muy distinto. |  |  |
+| 19:00.3 | Las otras décadas del episodio se calculan igual, con las mismas dos medidas. |  |  |
+| 19:05.5 | Entonces, según la cuenta de Quiroz, mientras Ulloa denunciaba el abuso, lo desviado en todo el virreinato equivalía a más de la mitad del gasto. |  |  |
 
-## s10 · lo que hereda la república — `Riel` · 19:17.8–21:33.1 (135.3 s)
+## s10 · lo que hereda la república — `Riel` · 19:20.1–21:35.4 (135.3 s)
 
 - **Cambio:** de «se acaba la colonia» a «el sistema pasa a la república, y la plata sigue saliendo»
 - **Intensidad:** 1 · **Música:** presente → bajo → mascotas protagonista (breve) → tema protagonista hasta el final
@@ -562,38 +562,38 @@ Total: 21:33.1. Semáforo (src/direction/ritmo.ts → ENSENAR): voz seguida ≤ 
 
 | t | Voz | Imagen | Sonido |
 |---|---|---|---|
-| 19:17.8 |  | **amb0_d** — (beat propio) |  |
-| 19:17.8 |  |  | música s10-m3a.mp3 (nivel 1, mezcla en la pista) |
-| 19:17.8 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 19:18.1 | Pero cuando la colonia se acabó, su manera de gobernar siguió en pie. |  |  |
-| 19:22.5 | En mil ochocientos veintiuno, el virrey Pezuela fue depuesto, según Quiroz, «por sus claras falencias, defectos militares y venalidad». |  |  |
-| 19:31.5 | De esa venalidad hay un caso en una carta enviada de Lima en mil ochocientos dieciocho: a cambio de trescientos mil pesos de unos comerciantes, Pezuela permitió cargar azúcar y tabaco, libres de impuestos, en los barcos de una expedición militar. |  |  |
-| 19:46.5 | De los virreyes que Quiroz compara, los que más ganancias privadas amasaron con el cargo fueron tres: Castelldosrius, Amat y Pezuela. |  |  |
-| 19:55.9 | A Pezuela lo depuso el general La Serna, y para Quiroz quizás fue el primer golpe militar moderno del Perú. |  |  |
-| 20:03.1 | La colonia dejó también deudas: los gastos militares vaciaban el tesoro del virreinato, y la élite de Lima prefería prestarle dinero antes que pagar impuestos directos. |  |  |
-| 20:13.4 | En mil setecientos setenta y siete se establecieron préstamos con interés: Quiroz lo llama un embrionario sistema de crédito público. |  |  |
-| 20:21.5 | La república se quedó con el sistema y con la deuda. |  |  |
-| 20:24.7 | Y sus caudillos, según Quiroz, «heredaron la influencia de los oficiales militares del tardío sistema colonial». |  |  |
-| 20:32.6 | El informe secreto de Ulloa y Juan se publicó recién en mil ochocientos veintiséis, en Londres. |  |  |
-| 20:34.5 |  | **amb2_d** — (beat propio) |  |
-| 20:34.5 |  |  | ambiente higgsfield/12-imprenta-londres-b (1) |
-| 20:35.0 |  | **amb0_h** — (beat propio) |  |
-| 20:35.0 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 20:41.1 | Un comerciante inglés lo editó para advertir sobre las malas condiciones políticas y de inversión que heredaban las nuevas repúblicas. |  |  |
-| 20:48.4 | Para ese año, el Perú ya se había prestado dinero en Londres, dos veces, en nombre de su independencia. |  |  |
-| 20:48.4 |  | **amb1_d** — (beat propio) |  |
-| 20:48.4 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
-| 20:48.9 |  | **amb2_h** — (beat propio) |  |
-| 20:48.9 |  |  | se va el ambiente higgsfield/12-imprenta-londres-b |
-| 20:56.0 | Entonces, la colonia se fue, pero dejó sus militares, sus préstamos y sus redes de favores. |  |  |
-| 21:01.3 |  |  | música s10-m3b.mp3 (nivel 1, mezcla en la pista) |
-| 21:05.0 | Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos. |  |  |
-| 21:05.2 |  | **amb3_d** — (beat propio) |  |
-| 21:05.2 |  |  | ambiente higgsfield/05-playa-noche (1) |
-| 21:06.7 |  | **amb1_h** — (beat propio) |  |
-| 21:06.7 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
-| 21:15.4 | Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar la plata. |  |  |
-| 21:16.0 |  | **amb3_h** — (beat propio) |  |
-| 21:16.0 |  |  | se va el ambiente higgsfield/05-playa-noche |
-| 21:21.3 | Próximo episodio: Saqueo patriota. |  |  |
+| 19:20.1 |  | **amb0_d** — (beat propio) |  |
+| 19:20.1 |  |  | música s10-m3a.mp3 (nivel 1, mezcla en la pista) |
+| 19:20.1 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 19:20.4 | Pero cuando la colonia se acabó, su manera de gobernar siguió en pie. |  |  |
+| 19:24.7 | En mil ochocientos veintiuno, el virrey Pezuela fue depuesto, según Quiroz, «por sus claras falencias, defectos militares y venalidad». |  |  |
+| 19:33.8 | De esa venalidad hay un caso en una carta enviada de Lima en mil ochocientos dieciocho: a cambio de trescientos mil pesos de unos comerciantes, Pezuela permitió cargar azúcar y tabaco, libres de impuestos, en los barcos de una expedición militar. |  |  |
+| 19:48.7 | De los virreyes que Quiroz compara, los que más ganancias privadas amasaron con el cargo fueron tres: Castelldosrius, Amat y Pezuela. |  |  |
+| 19:58.1 | A Pezuela lo depuso el general La Serna, y para Quiroz quizás fue el primer golpe militar moderno del Perú. |  |  |
+| 20:05.4 | La colonia dejó también deudas: los gastos militares vaciaban el tesoro del virreinato, y la élite de Lima prefería prestarle dinero antes que pagar impuestos directos. |  |  |
+| 20:15.7 | En mil setecientos setenta y siete se establecieron préstamos con interés: Quiroz lo llama un embrionario sistema de crédito público. |  |  |
+| 20:23.7 | La república se quedó con el sistema y con la deuda. |  |  |
+| 20:27.0 | Y sus caudillos, según Quiroz, «heredaron la influencia de los oficiales militares del tardío sistema colonial». |  |  |
+| 20:34.8 | El informe secreto de Ulloa y Juan se publicó recién en mil ochocientos veintiséis, en Londres. |  |  |
+| 20:36.7 |  | **amb2_d** — (beat propio) |  |
+| 20:36.7 |  |  | ambiente higgsfield/12-imprenta-londres-b (1) |
+| 20:37.2 |  | **amb0_h** — (beat propio) |  |
+| 20:37.2 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 20:43.3 | Un comerciante inglés lo editó para advertir sobre las malas condiciones políticas y de inversión que heredaban las nuevas repúblicas. |  |  |
+| 20:50.7 | Para ese año, el Perú ya se había prestado dinero en Londres, dos veces, en nombre de su independencia. |  |  |
+| 20:50.7 |  | **amb1_d** — (beat propio) |  |
+| 20:50.7 |  |  | ambiente higgsfield/13-tono-sala-mesa (0.187) |
+| 20:51.2 |  | **amb2_h** — (beat propio) |  |
+| 20:51.2 |  |  | se va el ambiente higgsfield/12-imprenta-londres-b |
+| 20:58.3 | Entonces, la colonia se fue, pero dejó sus militares, sus préstamos y sus redes de favores. |  |  |
+| 21:03.6 |  |  | música s10-m3b.mp3 (nivel 1, mezcla en la pista) |
+| 21:07.2 | Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos. |  |  |
+| 21:07.4 |  | **amb3_d** — (beat propio) |  |
+| 21:07.4 |  |  | ambiente higgsfield/05-playa-noche (1) |
+| 21:08.9 |  | **amb1_h** — (beat propio) |  |
+| 21:08.9 |  |  | se va el ambiente higgsfield/13-tono-sala-mesa |
+| 21:17.6 | Falta saber quién pagó la guerra de la independencia, y a dónde fue a parar la plata. |  |  |
+| 21:18.2 |  | **amb3_h** — (beat propio) |  |
+| 21:18.2 |  |  | se va el ambiente higgsfield/05-playa-noche |
+| 21:23.6 | Próximo episodio: Saqueo patriota. |  |  |
 

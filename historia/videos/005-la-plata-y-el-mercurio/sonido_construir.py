@@ -264,7 +264,7 @@ p.reglas = {("golpe", 0): {"nombre": H + "30-cadena-oro", "cat": "mundo", "esper
 plata = W(s, "millones de pesos en plata")
 gorra = next(u["en"] for u in pieza(s, "CASTELL")["utileria"]["piezas"] if u["cual"] == "gorra")
 p.efectos = [
-    Efe(H + "14-crujido-casco-a", capa(s, "V_PISCO", "fragata-francesa-costado")["en"] + 0.4, "mundo", "entra el primer barco"),
+    Efe(H + "14-crujido-casco-a", capa(s, "V_PISCO", "fragata-francesa-costado")["en"] + 0.4, "mundo", "entra el primer barco (bajo «franceses»: −6 dB para no tapar la voz)", db=-6),
     Efe(H + "14-crujido-casco-b", capa(s, "V_PISCO", "fragata-francesa-tres-cuartos")["en"] + 0.4, "mundo", "el segundo"),
     Efe(H + "14-crujido-casco-c", capa(s, "V_PISCO", "navio-frances")["en"] + 0.4, "mundo", "el tercero"),
     Efe(H + "15-remos-a", capa(s, "V_PISCO", "lancha-fardos")["mueve"][0]["en"], "mundo", "la lancha va a la costa", db=-2),
@@ -410,6 +410,8 @@ p = PlanEscena(motivo="La máquina que no castiga: todos los sellos son el mismo
                       "cede, como anuncio; en el respiro, las rocas que caen y rebotan, con cuerpo en graves, lo más fuerte del episodio; "
                       "después, bajo la voz, el polvo y las piedritas, y el goteo de la mina.",
                sello_seco=True)
+# el sello SIN PENA REGISTRADA suena cuando cae en la imagen, en la pausa entre «terminó» y «Quiroz advierte» (antes pisaba el final de la palabra)
+p.reglas[("sello", 0)] = {"nombre": H + "37-sello-d-seco", "cat": "sello", "en": pieza(s, "AMAT_R")["sello"]["en"]}
 der = V(s, "V_DERRUMBE")
 cede = capa(s, "V_DERRUMBE", "derrumbe-2-cede")["en"]
 polvo = capa(s, "V_DERRUMBE", "derrumbe-3-polvo")["en"]
@@ -430,7 +432,7 @@ p.efectos = [
     # anuncia con la imagen que cede (bajo «se vino abajo»: cuida_voz lo deja bajo la voz) y empalma con la caída; las rocas caen y
     # rebotan en el respiro, con el golpe grande sobre el escombro de la imagen (0,95 s después del comienzo del archivo); se apagan
     # antes de «Un viejo minero» y la cola de polvo y piedritas sigue debajo de la voz
-    Efe(H + "19-crujido-roca-c", cede, "motivo", "TERCER crujido, el anuncio: la roca cede en la imagen, bajo «se vino abajo» (cuida_voz lo deja bajo la voz)", db=-5, dura=round(cae + 0.3 - cede, 2)),
+    Efe(H + "19-crujido-roca-c", cede, "motivo", "TERCER crujido, el anuncio: la roca cede en la imagen, bajo «se vino abajo» (cuida_voz lo deja bajo la voz; −14 dB para que no tape la palabra)", db=-14, dura=round(cae + 0.3 - cede, 2)),
     Efe(H + "19-crujido-roca-c", cae, "motivo", "y se quiebra entero cuando la voz calla: el crujido abre la caída", dura=0.4),
     Efe(H + "45-derrumbe-1786", cae, "derrumbe", "el derrumbe: rocas que caen y rebotan, avalancha de piedra, cuerpo en graves; lo más fuerte del episodio"),
     Efe(H + "45-derrumbe-cola", cae + 1.4, "mundo", "la cola: polvo y piedritas que se asientan, bajo la voz", db=-2),
@@ -472,7 +474,7 @@ p.efectos = [
     *lentes(s, "PEZUELA", "Pezuela exagerado: los lentes caen (un clic de plástico)"),
     Efe(H + "38-cuervo-aleteo-a", mascota(s, "cuervo", "despega"), "mascota", "y se va", db=-5),
     Efe(H + "15-remos-a", lancha["en"] + 0.3, "mundo", "la lancha entra con las piñas", db=-4),
-    Efe(H + "32-casco-grande", buque["en"], "mundo", "el buque británico entra (velero chico: aproximación)", db=-5),
+    Efe(H + "32-casco-grande", buque["en"], "mundo", "el buque británico entra (velero chico: aproximación; −9 dB, cae bajo «la guerra de la independencia»)", db=-9),
     Efe(H + "15-remos-b", lancha["mueve"][0]["en"], "mundo", "la lancha va al buque", db=-4),
     Efe(H + "32-casco-grande", cruce, "mundo", "el buque cruza el cuadro y tapa (transición); se va antes de «Falta saber»", db=-1,
         dura=round(W(s, "Falta saber")["d"] + 0.1 - cruce, 2)),

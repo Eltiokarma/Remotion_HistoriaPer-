@@ -9455,7 +9455,7 @@
    "id": "s03",
    "seccion": "el virrey que llegó endeudado",
    "componente": "Riel",
-   "duracion_s": 111.59,
+   "duracion_s": 113.85,
    "cola_s": 2.0,
    "intensidad": 3,
    "cambio": "de «el virrey representa al rey» a «el virrey viene a recuperar lo suyo»",
@@ -9463,18 +9463,18 @@
    "beats_ajustados": true,
    "beats": {
     "amb0_d": 0.0,
-    "amb0_h": 4.43,
-    "amb1_d": 47.61,
-    "amb1_h": 55.15,
-    "amb2_d": 84.94,
-    "amb2_h": 93.49,
-    "amb3_d": 105.22,
-    "amb4_d": 3.93,
-    "amb4_h": 48.11,
-    "amb5_d": 54.65,
-    "amb5_h": 85.44,
-    "amb6_d": 92.99,
-    "amb6_h": 105.72
+    "amb0_h": 4.45,
+    "amb1_d": 48.69,
+    "amb1_h": 56.21,
+    "amb2_d": 87.2,
+    "amb2_h": 95.75,
+    "amb3_d": 107.48,
+    "amb4_d": 3.95,
+    "amb4_h": 49.19,
+    "amb5_d": 55.71,
+    "amb5_h": 87.7,
+    "amb6_d": 95.25,
+    "amb6_h": 107.98
    },
    "intencion": "",
    "props": {
@@ -10301,7 +10301,7 @@
     },
     "tomas": [
      {
-      "en": 0.13,
+      "en": 0.15,
       "dura": 4.2,
       "peso": "solemne",
       "viaje": -14,
@@ -10312,7 +10312,7 @@
       "escala": 0.8
      },
      {
-      "en": 4.33,
+      "en": 4.35,
       "dura": 1.25,
       "x": 7190,
       "y": 884.0,
@@ -10321,7 +10321,7 @@
       "motivo": "entra en la foto «LIMA · 1707», que cobra vida (transición 1)"
      },
      {
-      "en": 47.41,
+      "en": 48.49,
       "dura": 1.1,
       "x": 6410,
       "y": 589,
@@ -10330,7 +10330,7 @@
       "motivo": "«Se asoció con comerciantes»: la cámara se corre a la izquierda, a los socios (I6)"
      },
      {
-      "en": 52.63,
+      "en": 53.73,
       "dura": 0.65,
       "x": 5655,
       "y": 649,
@@ -10339,7 +10339,7 @@
       "motivo": "va a lo que nombra la voz: CONTRABANDO, CASTELL, SOCIOS"
      },
      {
-      "en": 53.28,
+      "en": 54.38,
       "dura": 1.0,
       "x": 6420,
       "y": 612,
@@ -10348,7 +10348,7 @@
       "motivo": "«metían mercancía de contrabando»: la mercancía entra pieza por pieza bajo los socios (nota 14)"
      },
      {
-      "en": 55.05,
+      "en": 56.11,
       "dura": 1.25,
       "x": 7890,
       "y": 884.0,
@@ -10357,7 +10357,7 @@
       "motivo": "entra en la foto «LA COSTA DE PISCO», que cobra vida (transición 1)"
      },
      {
-      "en": 84.74,
+      "en": 87.0,
       "dura": 1.3,
       "x": 7387,
       "y": 981,
@@ -10366,7 +10366,7 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PISCO, ESPINOSA, FACCION"
      },
      {
-      "en": 93.39,
+      "en": 95.65,
       "dura": 1.25,
       "x": 8590,
       "y": 1004.0,
@@ -10375,7 +10375,7 @@
       "motivo": "entra en la foto «MADRID · EL CONSEJO DE INDIAS», que cobra vida (transición 1)"
      },
      {
-      "en": 105.02,
+      "en": 107.28,
       "dura": 1.0,
       "x": 5630,
       "y": 405,
@@ -10388,55 +10388,55 @@
      "ano": 1812,
      "mueve": [
       {
-       "en": 0.13,
+       "en": 0.15,
        "dura": 4.2,
        "ano": 1707,
        "peso": "solemne"
       },
       {
-       "en": 4.33,
+       "en": 4.35,
        "dura": 1.25,
        "ano": 1707,
        "peso": "pesado"
       },
       {
-       "en": 47.41,
+       "en": 48.49,
        "dura": 1.1,
        "ano": 1707,
        "peso": "pesado"
       },
       {
-       "en": 52.63,
+       "en": 53.73,
        "dura": 0.65,
        "ano": 1707,
        "peso": "pesado"
       },
       {
-       "en": 53.28,
+       "en": 54.38,
        "dura": 1.0,
        "ano": 1707,
        "peso": "pesado"
       },
       {
-       "en": 55.05,
+       "en": 56.11,
        "dura": 1.25,
        "ano": 1707,
        "peso": "pesado"
       },
       {
-       "en": 84.74,
+       "en": 87.0,
        "dura": 1.3,
        "ano": 1707,
        "peso": "pesado"
       },
       {
-       "en": 93.39,
+       "en": 95.65,
        "dura": 1.25,
        "ano": 1710,
        "peso": "pesado"
       },
       {
-       "en": 105.02,
+       "en": 107.28,
        "dura": 1.0,
        "ano": 1707,
        "peso": "pesado"
@@ -10539,22 +10539,22 @@
       }
      },
      "h-recompensa-1702": {
-      "en": 48.71,
+      "en": 49.79,
       "etiqueta": true,
       "foco": [
        [
-        48.71,
-        57.71
+        49.79,
+        58.79
        ]
       ]
      },
      "h-separado-1709": {
-      "en": 105.42,
+      "en": 107.68,
       "etiqueta": true,
       "foco": [
        [
-        105.42,
-        114.42
+        107.68,
+        116.68
        ]
       ]
      }
@@ -10588,7 +10588,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10620,7 +10620,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10638,7 +10638,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10657,7 +10657,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10678,7 +10678,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10709,7 +10709,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10740,7 +10740,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10761,7 +10761,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10782,7 +10782,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10803,7 +10803,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10835,7 +10835,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10867,7 +10867,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10898,7 +10898,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10916,7 +10916,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10936,7 +10936,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10956,7 +10956,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10974,7 +10974,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -10991,7 +10991,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -11011,7 +11011,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -11032,7 +11032,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -11049,7 +11049,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -11069,7 +11069,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -11088,7 +11088,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -11120,7 +11120,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -11138,7 +11138,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -11163,7 +11163,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -11195,7 +11195,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -11212,7 +11212,7 @@
       "atenua": [
        [
         -1,
-        135.69
+        137.95
        ]
       ]
      },
@@ -11244,11 +11244,11 @@
       "atenua": [
        [
         -1,
-        47.41
+        48.49
        ],
        [
-        52.63,
-        135.69
+        53.73,
+        137.95
        ]
       ]
      },
@@ -11267,8 +11267,8 @@
       "alto": 107,
       "atenua": [
        [
-        47.41,
-        135.69
+        48.49,
+        137.95
        ]
       ]
      },
@@ -11285,8 +11285,8 @@
       "rot": -3,
       "atenua": [
        [
-        47.41,
-        135.69
+        48.49,
+        137.95
        ]
       ]
      },
@@ -11327,8 +11327,8 @@
       ],
       "atenua": [
        [
-        47.41,
-        135.69
+        48.49,
+        137.95
        ]
       ]
      },
@@ -11345,8 +11345,8 @@
       "rot": 3,
       "atenua": [
        [
-        47.41,
-        135.69
+        48.49,
+        137.95
        ]
       ]
      },
@@ -11356,7 +11356,7 @@
       "x": 7190,
       "y": 900,
       "ancho": 640,
-      "en": 3.83,
+      "en": 3.85,
       "pie": "LIMA · 1707",
       "mesa": {
        "fondo": "#1c1b19",
@@ -11572,7 +11572,7 @@
          "fuente": "imprenta",
          "respaldo": true,
          "alinea": "izquierda",
-         "sale": 33.52,
+         "sale": 34.6,
          "clase": "fecha",
          "respaldoAlfa": 0.86,
          "desde": "izq"
@@ -11589,7 +11589,7 @@
          "fuente": "imprenta",
          "respaldo": true,
          "alinea": "izquierda",
-         "sale": 33.52,
+         "sale": 34.6,
          "clase": "fecha",
          "respaldoAlfa": 0.86,
          "desde": "izq"
@@ -11603,7 +11603,7 @@
          "en": 22.98,
          "entra": "cae",
          "z": 0.3,
-         "sale": 33.52
+         "sale": 34.6
         },
         {
          "tipo": "texto",
@@ -11617,7 +11617,7 @@
          "fuente": "imprenta",
          "respaldo": true,
          "alinea": "izquierda",
-         "sale": 33.52,
+         "sale": 34.6,
          "respaldoAlfa": 0.86
         },
         {
@@ -11626,14 +11626,14 @@
          "x": 1140,
          "y": 690,
          "w": 1000,
-         "en": 34.02,
+         "en": 35.1,
          "size": 46,
          "color": "#f3a08c",
          "fuente": "imprenta",
          "respaldo": true,
          "alinea": "izquierda",
          "enfasis": "ENDEUDADO",
-         "sale": 40.42,
+         "sale": 41.5,
          "clase": "cita",
          "respaldoAlfa": 0.86
         },
@@ -11643,10 +11643,10 @@
          "x": 1750,
          "y": 690,
          "w": 150,
-         "en": 34.27,
+         "en": 35.35,
          "entra": "cae",
          "z": 0.3,
-         "sale": 40.42
+         "sale": 41.5
         },
         {
          "tipo": "texto",
@@ -11654,13 +11654,13 @@
          "x": 1140,
          "y": 790,
          "w": 1000,
-         "en": 35.68,
+         "en": 37.0,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
          "alinea": "izquierda",
-         "sale": 40.42,
+         "sale": 41.5,
          "respaldoAlfa": 0.86
         },
         {
@@ -11669,13 +11669,13 @@
          "x": 1140,
          "y": 890,
          "w": 1000,
-         "en": 37.6,
+         "en": 38.66,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
          "alinea": "izquierda",
-         "sale": 40.42,
+         "sale": 41.5,
          "respaldoAlfa": 0.86
         },
         {
@@ -11687,7 +11687,7 @@
          "x": 1230,
          "y": 730,
          "w": 1180,
-         "en": 40.52,
+         "en": 41.6,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -11705,8 +11705,8 @@
        },
        "camara": [
         {
-         "en": 4.33,
-         "dura": 43.43000000000001,
+         "en": 4.35,
+         "dura": 44.49,
          "x": 960,
          "y": 540,
          "escala": 1.02,
@@ -11716,8 +11716,8 @@
       },
       "atenua": [
        [
-        52.63,
-        135.69
+        53.73,
+        137.95
        ]
       ]
      },
@@ -11727,16 +11727,16 @@
       "x": 6330,
       "y": 690,
       "ancho": 210,
-      "en": 49.11,
+      "en": 50.19,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png",
       "pie": "CASTELLDOSRIUS",
       "bando": "investigado",
       "rot": -1.5,
       "exagera": {
-       "en": 85.69,
+       "en": 87.95,
        "nivel": 3,
        "lentes": 2,
-       "lentesEn": 106.72,
+       "lentesEn": 108.98,
        "puesta": [
         {
          "src": "compartido/imagenes/expediente/recortes/lentes-oscuros.png",
@@ -11757,7 +11757,7 @@
        ]
       },
       "utileria": {
-       "en": 86.09,
+       "en": 88.35,
        "piezas": [
         {
          "cual": "puro",
@@ -11765,7 +11765,7 @@
          "y": 0.72,
          "ancho": 0.13,
          "rot": 62,
-         "en": 107.02
+         "en": 109.28
         },
         {
          "cual": "gorra",
@@ -11773,7 +11773,7 @@
          "y": 0.085,
          "ancho": 0.6,
          "rot": -6,
-         "en": 106.72
+         "en": 108.98
         },
         {
          "cual": "fajo-billetes",
@@ -11787,11 +11787,11 @@
       "sello": {
        "texto": "SEPARADO DEL CARGO",
        "clase": "estado",
-       "en": 105.72
+       "en": 107.98
       },
       "expresiones": [
        {
-        "en": 49.11,
+        "en": 50.19,
         "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-03-trama.png",
         "origen": 926,
         "recorte": {
@@ -11802,7 +11802,7 @@
         "fondo": "#e3d2b4"
        },
        {
-        "en": 105.62,
+        "en": 107.88,
         "src": "compartido/imagenes/expediente/expresiones/v7/castelldosrius/castelldosrius-08-abatido.png",
         "origen": 926,
         "recorte": {
@@ -11821,7 +11821,7 @@
       "x": 5510,
       "y": 580,
       "ancho": 360,
-      "en": 48.16,
+      "en": 49.24,
       "titulo": "SUS SOCIOS",
       "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
       "tam": 28,
@@ -11831,8 +11831,8 @@
       "alto": 156,
       "atenua": [
        [
-        105.02,
-        135.69
+        107.28,
+        137.95
        ]
       ]
      },
@@ -11842,7 +11842,7 @@
       "x": 6040,
       "y": 1180,
       "ancho": 600,
-      "en": 53.38,
+      "en": 54.48,
       "texto": [
        "CONTRABANDO = CONTRAVENIR UN BANDO O DECRETO",
        "PROHIBIDO: EL TRATO CON EXTRANJEROS"
@@ -11852,8 +11852,8 @@
       "ref": "Q, P. 93 Y N. 79",
       "atenua": [
        [
-        84.74,
-        135.69
+        87.0,
+        137.95
        ]
       ]
      },
@@ -11863,7 +11863,7 @@
       "x": 5770,
       "y": 1045,
       "ancho": 170,
-      "en": 53.63,
+      "en": 54.73,
       "src": "compartido/imagenes/expediente/recortes/contrabando-telas.png",
       "prop": 0.773,
       "z": 60,
@@ -11874,8 +11874,8 @@
       ],
       "atenua": [
        [
-        84.74,
-        135.69
+        87.0,
+        137.95
        ]
       ]
      },
@@ -11885,7 +11885,7 @@
       "x": 5955,
       "y": 1037,
       "ancho": 170,
-      "en": 53.85,
+      "en": 54.95,
       "src": "compartido/imagenes/expediente/recortes/contrabando-loza.png",
       "prop": 0.873,
       "z": 64,
@@ -11896,8 +11896,8 @@
       ],
       "atenua": [
        [
-        84.74,
-        135.69
+        87.0,
+        137.95
        ]
       ]
      },
@@ -11907,7 +11907,7 @@
       "x": 6140,
       "y": 1045,
       "ancho": 160,
-      "en": 54.07,
+      "en": 55.17,
       "src": "compartido/imagenes/expediente/recortes/contrabando-botellas.png",
       "prop": 0.813,
       "z": 68,
@@ -11918,8 +11918,8 @@
       ],
       "atenua": [
        [
-        84.74,
-        135.69
+        87.0,
+        137.95
        ]
       ]
      },
@@ -11929,7 +11929,7 @@
       "x": 6325,
       "y": 1037,
       "ancho": 160,
-      "en": 54.29,
+      "en": 55.39,
       "src": "compartido/imagenes/expediente/recortes/contrabando-barriles.png",
       "prop": 0.836,
       "z": 72,
@@ -11940,8 +11940,8 @@
       ],
       "atenua": [
        [
-        84.74,
-        135.69
+        87.0,
+        137.95
        ]
       ]
      },
@@ -11951,7 +11951,7 @@
       "x": 6490,
       "y": 1090,
       "ancho": 70,
-      "en": 54.53,
+      "en": 55.63,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
       "rot": 50,
       "z": 60,
@@ -11961,8 +11961,8 @@
       ],
       "atenua": [
        [
-        84.74,
-        105.02
+        87.0,
+        107.28
        ]
       ]
      },
@@ -11972,7 +11972,7 @@
       "x": 7890,
       "y": 900,
       "ancho": 640,
-      "en": 54.55,
+      "en": 55.61,
       "pie": "LA COSTA DE PISCO",
       "mesa": {
        "fondo": "#1c1b19",
@@ -12091,7 +12091,7 @@
          "x": 1790,
          "y": 400,
          "w": 200,
-         "en": 55.2,
+         "en": 56.26,
          "entra": "der",
          "z": -0.2,
          "dura": 2.2,
@@ -12109,7 +12109,7 @@
          "x": 1020,
          "y": 455,
          "w": 290,
-         "en": 56.2,
+         "en": 57.26,
          "entra": "der",
          "z": -0.15,
          "dura": 2.2,
@@ -12146,7 +12146,7 @@
          "x": 1450,
          "y": 540,
          "w": 540,
-         "en": 57.1,
+         "en": 58.16,
          "entra": "der",
          "z": 0.05,
          "dura": 2.4,
@@ -12164,7 +12164,7 @@
          "x": 1240,
          "y": 700,
          "w": 400,
-         "en": 56.76,
+         "en": 57.84,
          "entra": "aparece",
          "z": 0.2,
          "dura": 0.5,
@@ -12176,7 +12176,7 @@
          },
          "mueve": [
           {
-           "en": 56.96,
+           "en": 58.04,
            "dura": 3.4,
            "x": 600,
            "y": 640,
@@ -12192,11 +12192,11 @@
            "compartido/imagenes/expediente/barcos/lancha-fardos-remada-4.png"
           ],
           "cps": 5,
-          "hasta": 60.36,
+          "hasta": 61.44,
           "pausas": [
            [
-            56.76,
-            60.36
+            57.84,
+            61.44
            ]
           ]
          },
@@ -12208,7 +12208,7 @@
          "x": 330,
          "y": 624,
          "w": 84,
-         "en": 60.46,
+         "en": 61.54,
          "entra": "cae",
          "z": 0.1,
          "piso": true
@@ -12219,7 +12219,7 @@
          "x": 415,
          "y": 632,
          "w": 62,
-         "en": 60.71,
+         "en": 61.79,
          "entra": "cae",
          "z": 0.1,
          "piso": true
@@ -12230,7 +12230,7 @@
          "x": 250,
          "y": 630,
          "w": 72,
-         "en": 60.96,
+         "en": 62.04,
          "entra": "cae",
          "z": 0.1,
          "piso": true
@@ -12241,13 +12241,13 @@
          "x": 476,
          "y": 226,
          "w": 720,
-         "en": 55.5,
+         "en": 56.56,
          "size": 46,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
          "alinea": "izquierda",
-         "sale": 70.72,
+         "sale": 72.96,
          "clase": "cifra",
          "respaldoAlfa": 0.86
         },
@@ -12257,13 +12257,13 @@
          "x": 476,
          "y": 307,
          "w": 720,
-         "en": 56.0,
+         "en": 57.06,
          "size": 26,
          "color": "#cbb488",
          "fuente": "mono",
          "respaldo": true,
          "alinea": "izquierda",
-         "sale": 70.72,
+         "sale": 72.96,
          "ref": "Q, P. 94",
          "clase": "fuente",
          "refTam": 13,
@@ -12278,7 +12278,7 @@
          "x": 496,
          "y": 239,
          "w": 760,
-         "en": 71.02,
+         "en": 73.26,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -12292,7 +12292,7 @@
          "x": 496,
          "y": 338,
          "w": 760,
-         "en": 74.52,
+         "en": 76.76,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -12309,7 +12309,7 @@
          "x": 496,
          "y": 481,
          "w": 760,
-         "en": 76.66,
+         "en": 78.92,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -12325,13 +12325,13 @@
          "x": 1362,
          "y": 830,
          "w": 900,
-         "en": 62.12,
+         "en": 63.2,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
          "alinea": "derecha",
-         "sale": 70.72,
+         "sale": 72.96,
          "clase": "cifra",
          "respaldoAlfa": 0.86
         },
@@ -12341,14 +12341,14 @@
          "x": 1362,
          "y": 925,
          "w": 900,
-         "en": 64.28,
+         "en": 65.38,
          "size": 34,
          "color": "#f3d58a",
          "fuente": "imprenta",
          "respaldo": true,
          "alinea": "derecha",
          "enfasis": "25 %",
-         "sale": 70.72,
+         "sale": 72.96,
          "clase": "cifra",
          "respaldoAlfa": 0.86
         }
@@ -12360,8 +12360,8 @@
        },
        "camara": [
         {
-         "en": 55.05,
-         "dura": 29.690000000000012,
+         "en": 56.11,
+         "dura": 30.89,
          "x": 960,
          "y": 540,
          "escala": 1.02,
@@ -12371,8 +12371,8 @@
       },
       "atenua": [
        [
-        105.02,
-        135.69
+        107.28,
+        137.95
        ]
       ]
      },
@@ -12382,7 +12382,7 @@
       "x": 6930,
       "y": 1310,
       "ancho": 190,
-      "en": 86.78,
+      "en": 89.06,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-espinosa.png",
       "pie": "ESPINOSA",
       "bando": "denuncio",
@@ -12390,7 +12390,7 @@
       "rot": 2,
       "expresiones": [
        {
-        "en": 86.78,
+        "en": 89.06,
         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-espinosa-acusa.png",
         "origen": 2048,
         "recorte": {
@@ -12402,8 +12402,8 @@
       ],
       "atenua": [
        [
-        105.02,
-        135.69
+        107.28,
+        137.95
        ]
       ]
      },
@@ -12413,7 +12413,7 @@
       "x": 6830,
       "y": 620,
       "ancho": 470,
-      "en": 88.02,
+      "en": 90.56,
       "texto": [
        "FACCIÓN DE ESPINOSA: COMERCIANTES VASCOS",
        "CONTRA EL CONTRABANDO «CORRUPTO»"
@@ -12423,8 +12423,8 @@
       "ref": "Q, P. 95",
       "atenua": [
        [
-        105.02,
-        135.69
+        107.28,
+        137.95
        ]
       ]
      },
@@ -12434,7 +12434,7 @@
       "x": 8590,
       "y": 1020,
       "ancho": 640,
-      "en": 92.89,
+      "en": 95.15,
       "pie": "MADRID · EL CONSEJO DE INDIAS",
       "mesa": {
        "fondo": "#1c1b19",
@@ -12471,7 +12471,7 @@
          "x": 420,
          "y": 460,
          "w": 280,
-         "en": 92.89,
+         "en": 95.15,
          "entra": "crece",
          "peso": "ligero",
          "dura": 0.45,
@@ -12480,7 +12480,7 @@
            "EL FISCAL, EN MADRID",
            "CALCULA EL DAÑO"
           ],
-          "en": 93.18,
+          "en": 95.44,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -12488,7 +12488,7 @@
          },
          "expresiones": [
           {
-           "en": 102.06,
+           "en": 104.32,
            "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-fiscal-rios-senala.png"
           }
          ]
@@ -12499,7 +12499,7 @@
          "x": 1260,
          "y": 1030,
          "w": 1150,
-         "en": 97.76,
+         "en": 100.0,
          "dura": 4.2,
          "entra": "corte",
          "sombra": false,
@@ -12517,7 +12517,7 @@
          "x": 1260,
          "y": 226,
          "w": 1036,
-         "en": 97.76,
+         "en": 100.0,
          "size": 46,
          "color": "papel",
          "fuente": "imprenta",
@@ -12531,7 +12531,7 @@
          "x": 1260,
          "y": 340,
          "w": 626,
-         "en": 98.36,
+         "en": 100.6,
          "size": 26,
          "color": "#cbb488",
          "fuente": "mono",
@@ -12547,7 +12547,7 @@
          "x": 1260,
          "y": 445,
          "w": 759,
-         "en": 102.06,
+         "en": 104.32,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -12562,7 +12562,7 @@
        },
        "camara": [
         {
-         "en": 93.39,
+         "en": 95.65,
          "dura": 11.629999999999995,
          "x": 975,
          "y": 545,
@@ -12578,7 +12578,7 @@
       "x": 6720,
       "y": 890,
       "ancho": 200,
-      "en": 105.97,
+      "en": 108.23,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-fiscal-rios.png",
       "pie": "DE LOS RÍOS, FISCAL",
       "bando": "denuncio",
@@ -12603,7 +12603,7 @@
       {
        "ano": 1707,
        "texto": "1707",
-       "en": 48.71
+       "en": 49.79
       }
      ],
      "cuentas": []
@@ -12611,18 +12611,18 @@
     "luz": [
      {
       "id": "SOCIOS",
-      "en": 48.76,
-      "sale": 53.28
+      "en": 49.84,
+      "sale": 54.38
      },
      {
       "id": "ESPINOSA",
-      "en": 86.68,
-      "sale": 92.49
+      "en": 88.96,
+      "sale": 94.75
      },
      {
       "id": "CASTELL",
-      "en": 106.02,
-      "sale": 134.49
+      "en": 108.28,
+      "sale": 136.75
      }
     ],
     "flechas": [
@@ -12693,12 +12693,12 @@
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
-      "en": 86.49,
+      "en": 88.75,
       "lado": -1,
       "foco": [
        [
-        86.49,
-        94.49
+        88.75,
+        96.75
        ]
       ]
      },
@@ -12713,12 +12713,12 @@
       ],
       "tipo": "denuncia",
       "texto": "LO DENUNCIA",
-      "en": 85.54,
+      "en": 87.8,
       "lado": 1,
       "foco": [
        [
-        85.54,
-        93.54
+        87.8,
+        95.8
        ]
       ],
       "curva": -0.12
@@ -12728,8 +12728,8 @@
     "mascotas": [],
     "actas": [
      {
-      "en": 111.64,
-      "hasta": 131.08,
+      "en": 113.9,
+      "hasta": 133.34,
       "bando": "investigado",
       "sub": "EP. 1 · LA PLATA Y EL MERCURIO",
       "foto": {
@@ -12739,27 +12739,27 @@
        {
         "etiqueta": "NOMBRE",
         "valor": "MARQUÉS DE CASTELLDOSRIUS",
-        "en": 112.04
+        "en": 114.3
        },
        {
         "etiqueta": "CARGO Y AÑOS",
         "valor": "VIRREY DEL PERÚ · 1707-1710",
-        "en": 113.08
+        "en": 115.34
        },
        {
         "etiqueta": "QUÉ HIZO",
         "valor": "SE ASOCIÓ CON COMERCIANTES EN EL CONTRABANDO CON CAPITANES FRANCESES",
-        "en": 114.2
+        "en": 116.46
        },
        {
         "etiqueta": "CUÁNTO DINERO SE LLEVÓ",
         "valor": "EL 25 % DE UNOS 3 MILLONES DE PESOS",
-        "en": 116.78
+        "en": 119.04
        },
        {
         "etiqueta": "QUÉ LE PASÓ",
         "valor": "SEPARADO DEL CARGO EN 1709; MURIÓ EN LIMA EN 1710, ESPERANDO SU APELACIÓN",
-        "en": 118.18
+        "en": 120.44
        }
       ],
       "cps": 28,
@@ -12767,24 +12767,24 @@
       "sello": {
        "texto": "SEPARADO DEL CARGO",
        "clase": "estado",
-       "en": 121.99
+       "en": 124.25
       }
      }
     ],
     "cruces": [
      {
-      "en": 111.14,
+      "en": 113.4,
       "dura": 1.0
      },
      {
-      "en": 130.58,
+      "en": 132.84,
       "dura": 1.0,
       "desde": "der"
      }
     ],
     "sorpresas": [
      {
-      "en": 66.1,
+      "en": 67.18,
       "dura": 2.4,
       "src": "compartido/imagenes/expediente/mascotas/gato/gato-thug-base.png",
       "brillo": true,
@@ -12804,18 +12804,18 @@
      "oculto": [],
      "rotulos": [
       {
-       "desde": 4.33,
-       "hasta": 48.36,
+       "desde": 4.35,
+       "hasta": 49.44,
        "texto": "1707"
       },
       {
-       "desde": 55.05,
-       "hasta": 85.34,
+       "desde": 56.11,
+       "hasta": 87.6,
        "texto": "1707-1710"
       },
       {
-       "desde": 93.39,
-       "hasta": 105.62,
+       "desde": 95.65,
+       "hasta": 107.88,
        "texto": "1710"
       }
      ],
@@ -12823,10 +12823,10 @@
       {
        "ano": 1707,
        "texto": "LIMA",
-       "en": 5.13,
+       "en": 5.15,
        "fila": 0,
        "ancla": "centro",
-       "sale": 47.76,
+       "sale": 48.84,
        "iconos": [
         "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png"
        ]
@@ -12834,10 +12834,10 @@
       {
        "ano": 1707,
        "texto": "PISCO",
-       "en": 55.85,
+       "en": 56.91,
        "fila": 0,
        "ancla": "centro",
-       "sale": 84.74,
+       "sale": 87.0,
        "iconos": [
         "compartido/imagenes/expediente/barcos/navio-frances.png"
        ]
@@ -12845,10 +12845,10 @@
       {
        "ano": 1707,
        "texto": "LIMA",
-       "en": 94.19,
+       "en": 96.45,
        "fila": 0,
        "ancla": "izq",
-       "sale": 105.02,
+       "sale": 107.28,
        "iconos": [
         "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png"
        ]
@@ -12856,10 +12856,10 @@
       {
        "ano": 1710,
        "texto": "MADRID",
-       "en": 94.19,
+       "en": 96.45,
        "fila": 0,
        "ancla": "der",
-       "sale": 105.02,
+       "sale": 107.28,
        "iconos": [
         "compartido/imagenes/expediente/recortes/corona-real.png"
        ]
@@ -12868,31 +12868,37 @@
     },
     "sfx": [
      {
-      "en": 1.05,
+      "en": 1.07,
       "nombre": "higgsfield/35-clic-madera-c",
       "volumen": 0.32,
       "de": "tic"
      },
      {
-      "en": 1.4,
+      "en": 1.42,
       "nombre": "higgsfield/35-clic-madera-a",
       "volumen": 0.21,
       "de": "tic"
      },
      {
-      "en": 1.75,
+      "en": 1.77,
       "nombre": "higgsfield/35-clic-madera-b",
-      "volumen": 0.322,
+      "volumen": 0.262,
       "de": "tic"
      },
      {
-      "en": 2.45,
+      "en": 2.12,
+      "nombre": "higgsfield/35-clic-madera-c",
+      "volumen": 0.366,
+      "de": "tic"
+     },
+     {
+      "en": 2.47,
       "nombre": "higgsfield/35-clic-madera-d",
       "volumen": 0.064,
       "de": "tic"
      },
      {
-      "en": 2.79,
+      "en": 2.81,
       "nombre": "higgsfield/35-clic-madera-a",
       "volumen": 0.158,
       "de": "tic"
@@ -12904,115 +12910,115 @@
       "de": "hoja"
      },
      {
-      "en": 3.14,
+      "en": 3.16,
       "nombre": "higgsfield/35-clic-madera-d",
       "volumen": 0.168,
       "de": "tic"
      },
      {
-      "en": 3.49,
+      "en": 3.51,
       "nombre": "higgsfield/35-clic-madera-a",
       "volumen": 0.204,
       "de": "tic"
      },
      {
-      "en": 48.96,
+      "en": 50.04,
       "nombre": "higgsfield/33-hoja-e",
       "volumen": 0.307,
       "de": "hoja"
      },
      {
-      "en": 55.6,
+      "en": 56.66,
       "nombre": "higgsfield/14-crujido-casco-a",
-      "volumen": 0.076,
+      "volumen": 0.057,
       "de": "sonido"
      },
      {
-      "en": 56.6,
+      "en": 57.66,
       "nombre": "higgsfield/14-crujido-casco-b",
       "volumen": 0.396,
       "de": "sonido"
      },
      {
-      "en": 56.96,
+      "en": 58.04,
       "nombre": "higgsfield/15-remos-a",
       "volumen": 0.442,
       "de": "sonido"
      },
      {
-      "en": 57.5,
+      "en": 58.56,
       "nombre": "higgsfield/14-crujido-casco-c",
       "volumen": 0.333,
       "de": "sonido"
      },
      {
-      "en": 66.1,
+      "en": 67.18,
       "nombre": "higgsfield/30-cadena-oro",
       "volumen": 0.572,
       "de": "golpe"
      },
      {
-      "en": 66.7,
+      "en": 67.78,
       "nombre": "higgsfield/50-destello-oro",
       "volumen": 0.735,
       "de": "monedas"
      },
      {
-      "en": 85.54,
+      "en": 87.8,
       "nombre": "higgsfield/36-pluma-a",
       "volumen": 0.097,
       "de": "pluma"
      },
      {
-      "en": 86.49,
+      "en": 88.75,
       "nombre": "higgsfield/36-pluma-c",
-      "volumen": 0.122,
+      "volumen": 0.11,
       "de": "pluma"
      },
      {
-      "en": 100.17,
+      "en": 102.42,
       "nombre": "higgsfield/56-barras-plata-pila",
       "volumen": 0.624,
       "de": "sonido"
      },
      {
-      "en": 105.67,
+      "en": 107.93,
       "nombre": "higgsfield/33-hoja-a",
-      "volumen": 0.234,
+      "volumen": 0.259,
       "de": "hoja"
      },
      {
-      "en": 106.72,
+      "en": 108.98,
       "nombre": "higgsfield/48-lentes-a",
       "volumen": 0.429,
       "de": "sonido"
      },
      {
-      "en": 106.75,
+      "en": 109.01,
       "nombre": "higgsfield/49-gorra",
       "volumen": 0.488,
       "de": "sonido"
      },
      {
-      "en": 107.67,
+      "en": 109.93,
       "nombre": "higgsfield/48-lentes-b",
-      "volumen": 0.268,
+      "volumen": 0.337,
       "de": "sonido"
      },
      {
-      "en": 111.39,
+      "en": 113.65,
       "nombre": "carpeta",
       "volumen": 0.45,
       "de": "carpeta"
      },
      {
-      "en": 121.99,
+      "en": 124.25,
       "nombre": "higgsfield/37-sello-b",
       "volumen": 0.562,
       "de": "sello"
      },
      {
-      "en": 130.83,
+      "en": 133.09,
       "nombre": "carpeta",
       "volumen": 0.4,
       "de": "carpeta"
@@ -13027,7 +13033,7 @@
        "tipo": "velo",
        "color": "#0e0c0a",
        "w": 2400,
-       "en": 130.07,
+       "en": 132.33,
        "dura": 0.6,
        "opacidad": 0.85,
        "fija": true
@@ -13038,7 +13044,7 @@
        "x": 960,
        "y": 540,
        "w": 1500,
-       "en": 130.36,
+       "en": 132.62,
        "size": 56,
        "color": "papel",
        "fuente": "libro",
@@ -13117,15 +13123,15 @@
    },
    "voz_respiros": [
     {
-     "en": 56.36,
+     "en": 57.44,
      "dura": 4.5
     },
     {
-     "en": 61.46,
+     "en": 63.13,
      "dura": 2.6
     },
     {
-     "en": 104.14,
+     "en": 106.4,
      "dura": 14.0
     }
    ],
@@ -16919,7 +16925,7 @@
      {
       "en": 0.58,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.147,
+      "volumen": 0.169,
       "de": "tic"
      },
      {
@@ -16931,25 +16937,25 @@
      {
       "en": 0.98,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.054,
+      "volumen": 0.108,
       "de": "tic"
      },
      {
       "en": 1.17,
       "nombre": "higgsfield/35-clic-madera-c",
-      "volumen": 0.256,
+      "volumen": 0.158,
       "de": "tic"
      },
      {
       "en": 1.37,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.097,
+      "volumen": 0.116,
       "de": "tic"
      },
      {
       "en": 1.57,
       "nombre": "higgsfield/35-clic-madera-a",
-      "volumen": 0.169,
+      "volumen": 0.156,
       "de": "tic"
      },
      {
@@ -16961,19 +16967,19 @@
      {
       "en": 1.97,
       "nombre": "higgsfield/35-clic-madera-c",
-      "volumen": 0.113,
+      "volumen": 0.296,
       "de": "tic"
      },
      {
       "en": 26.21,
       "nombre": "higgsfield/36-pluma-d",
-      "volumen": 0.086,
+      "volumen": 0.104,
       "de": "pluma"
      },
      {
       "en": 30.1,
       "nombre": "higgsfield/17-monedas-bolsa-b",
-      "volumen": 0.236,
+      "volumen": 0.297,
       "de": "monedas"
      },
      {
@@ -16991,25 +16997,25 @@
      {
       "en": 45.46,
       "nombre": "higgsfield/18-piedritas-c",
-      "volumen": 0.325,
+      "volumen": 0.51,
       "de": "sonido"
      },
      {
       "en": 47.28,
       "nombre": "higgsfield/53-barreta-a",
-      "volumen": 0.485,
+      "volumen": 0.508,
       "de": "sonido"
      },
      {
       "en": 47.46,
       "nombre": "higgsfield/18-piedritas-d",
-      "volumen": 0.156,
+      "volumen": 0.192,
       "de": "sonido"
      },
      {
       "en": 47.94,
       "nombre": "higgsfield/53-barreta-b",
-      "volumen": 0.423,
+      "volumen": 0.187,
       "de": "sonido"
      },
      {
@@ -17021,7 +17027,7 @@
      {
       "en": 49.28,
       "nombre": "higgsfield/53-barreta-a",
-      "volumen": 0.448,
+      "volumen": 0.508,
       "de": "sonido"
      },
      {
@@ -17039,13 +17045,13 @@
      {
       "en": 51.28,
       "nombre": "higgsfield/53-barreta-a",
-      "volumen": 0.347,
+      "volumen": 0.351,
       "de": "sonido"
      },
      {
       "en": 51.68,
       "nombre": "higgsfield/18-piedritas-a",
-      "volumen": 0.061,
+      "volumen": 0.059,
       "de": "sonido"
      },
      {
@@ -17063,7 +17069,7 @@
      {
       "en": 53.28,
       "nombre": "higgsfield/53-barreta-a",
-      "volumen": 0.166,
+      "volumen": 0.198,
       "de": "sonido"
      },
      {
@@ -17094,7 +17100,7 @@
      {
       "en": 71.0,
       "nombre": "higgsfield/35-clic-madera-a",
-      "volumen": 0.044,
+      "volumen": 0.155,
       "de": "tic"
      },
      {
@@ -17106,13 +17112,13 @@
      {
       "en": 71.93,
       "nombre": "higgsfield/35-clic-madera-c",
-      "volumen": 0.197,
+      "volumen": 0.186,
       "de": "tic"
      },
      {
       "en": 79.67,
       "nombre": "higgsfield/31-fajos-a",
-      "volumen": 0.258,
+      "volumen": 0.219,
       "de": "golpe"
      },
      {
@@ -17124,12 +17130,18 @@
      {
       "en": 80.11,
       "nombre": "higgsfield/31-fajos-c",
-      "volumen": 0.169,
+      "volumen": 0.25,
       "de": "sonido"
+     },
+     {
+      "en": 83.85,
+      "nombre": "higgsfield/36-pluma-c",
+      "volumen": 0.068,
+      "de": "pluma"
      }
     ],
     "rotulos": [],
-    "derivaFase": 411.1
+    "derivaFase": 413.367
    },
    "audio": {
     "musica": [
@@ -23553,13 +23565,13 @@
      {
       "en": 1.67,
       "nombre": "higgsfield/35-clic-madera-b",
-      "volumen": 0.339,
+      "volumen": 0.335,
       "de": "tic"
      },
      {
       "en": 2.02,
       "nombre": "higgsfield/35-clic-madera-c",
-      "volumen": 0.122,
+      "volumen": 0.101,
       "de": "tic"
      },
      {
@@ -23571,7 +23583,7 @@
      {
       "en": 2.71,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.17,
+      "volumen": 0.159,
       "de": "tic"
      },
      {
@@ -23581,58 +23593,52 @@
       "de": "tic"
      },
      {
-      "en": 3.41,
-      "nombre": "higgsfield/35-clic-madera-c",
-      "volumen": 0.309,
-      "de": "tic"
-     },
-     {
       "en": 11.52,
       "nombre": "higgsfield/52-quintales-azogue",
-      "volumen": 0.067,
+      "volumen": 0.122,
       "de": "sonido"
      },
      {
       "en": 17.75,
       "nombre": "higgsfield/17-monedas-madera-a",
-      "volumen": 0.171,
+      "volumen": 0.177,
       "de": "sonido"
      },
      {
       "en": 22.5,
       "nombre": "higgsfield/33-hoja-d",
-      "volumen": 0.25,
+      "volumen": 0.188,
       "de": "hoja"
      },
      {
       "en": 25.18,
       "nombre": "higgsfield/55-muela-molienda",
-      "volumen": 0.086,
+      "volumen": 0.107,
       "de": "sonido"
      },
      {
       "en": 27.67,
       "nombre": "higgsfield/23-mercurio",
-      "volumen": 0.171,
+      "volumen": 0.23,
       "de": "sonido"
      },
      {
       "en": 35.68,
       "nombre": "higgsfield/54-pella-pano",
-      "volumen": 0.258,
+      "volumen": 0.386,
       "de": "sonido"
      },
      {
       "en": 36.56,
       "nombre": "higgsfield/25-llama-prende",
-      "volumen": 0.079,
+      "volumen": 0.036,
       "de": "sonido",
       "dura": 1.0
      },
      {
       "en": 39.42,
       "nombre": "higgsfield/24-vapor-siseo",
-      "volumen": 0.039,
+      "volumen": 0.038,
       "de": "sonido"
      },
      {
@@ -23644,13 +23650,13 @@
      {
       "en": 86.24,
       "nombre": "higgsfield/36-pluma-a",
-      "volumen": 0.082,
+      "volumen": 0.055,
       "de": "pluma"
      },
      {
       "en": 91.87,
       "nombre": "higgsfield/33-hoja-b",
-      "volumen": 0.106,
+      "volumen": 0.261,
       "de": "hoja"
      },
      {
@@ -23674,7 +23680,7 @@
      {
       "en": 108.54,
       "nombre": "higgsfield/38-cuervo-aleteo-a",
-      "volumen": 0.216,
+      "volumen": 0.13,
       "de": "sonido"
      },
      {
@@ -23698,7 +23704,7 @@
      {
       "en": 119.68,
       "nombre": "higgsfield/38-cuervo-aleteo-a",
-      "volumen": 0.182,
+      "volumen": 0.316,
       "de": "sonido"
      },
      {
@@ -23716,12 +23722,12 @@
      {
       "en": 132.43,
       "nombre": "higgsfield/19-crujido-roca-b",
-      "volumen": 0.072,
+      "volumen": 0.049,
       "de": "sonido"
      }
     ],
     "rotulos": [],
-    "derivaFase": 505.633
+    "derivaFase": 507.9
    },
    "audio": {
     "musica": [
@@ -23734,7 +23740,7 @@
      {
       "archivo": "s05-m3b.mp3",
       "nivel": 1.0,
-      "desde_s": 107.5333,
+      "desde_s": 101.6333,
       "mezcla": "pista"
      }
     ],
@@ -28377,13 +28383,13 @@
      {
       "en": 10.91,
       "nombre": "higgsfield/27-reja-cierra",
-      "volumen": 0.234,
+      "volumen": 0.221,
       "de": "sonido"
      },
      {
       "en": 14.02,
       "nombre": "higgsfield/36-pluma-d",
-      "volumen": 0.115,
+      "volumen": 0.074,
       "de": "pluma"
      },
      {
@@ -28401,37 +28407,31 @@
      {
       "en": 29.16,
       "nombre": "higgsfield/36-pluma-c",
-      "volumen": 0.053,
+      "volumen": 0.042,
       "de": "pluma"
      },
      {
       "en": 34.77,
       "nombre": "higgsfield/33-hoja-e",
-      "volumen": 0.122,
+      "volumen": 0.134,
       "de": "hoja"
-     },
-     {
-      "en": 37.14,
-      "nombre": "higgsfield/36-pluma-a",
-      "volumen": 0.081,
-      "de": "pluma"
      },
      {
       "en": 39.62,
       "nombre": "higgsfield/37-sello-c",
-      "volumen": 0.24,
+      "volumen": 0.39,
       "de": "sello"
      },
      {
       "en": 45.42,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.078,
+      "volumen": 0.083,
       "de": "golpe"
      },
      {
       "en": 50.13,
       "nombre": "higgsfield/36-pluma-b",
-      "volumen": 0.052,
+      "volumen": 0.024,
       "de": "pluma"
      },
      {
@@ -28443,7 +28443,7 @@
      {
       "en": 91.61,
       "nombre": "higgsfield/33-hoja-a",
-      "volumen": 0.396,
+      "volumen": 0.387,
       "de": "hoja"
      },
      {
@@ -28451,12 +28451,6 @@
       "nombre": "higgsfield/33-hoja-b",
       "volumen": 0.311,
       "de": "hoja"
-     },
-     {
-      "en": 106.38,
-      "nombre": "higgsfield/36-pluma-a",
-      "volumen": 0.097,
-      "de": "pluma"
      },
      {
       "en": 120.55,
@@ -28473,13 +28467,13 @@
      {
       "en": 131.61,
       "nombre": "higgsfield/33-hoja-c",
-      "volumen": 0.232,
+      "volumen": 0.219,
       "de": "hoja"
      },
      {
       "en": 138.78,
       "nombre": "higgsfield/36-pluma-c",
-      "volumen": 0.059,
+      "volumen": 0.051,
       "de": "pluma"
      },
      {
@@ -28502,7 +28496,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 653.033,
+    "derivaFase": 655.3,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -28602,7 +28596,7 @@
      "dura": 5.0
     }
    ],
-   "estado_musica": "presente (tensión) → bajo/presente (golpe) → pico → silencio de 2,35 s (a confirmar) → bajo (ep2-recorrido)"
+   "estado_musica": "presente (tensión) → bajo/presente (golpe) → pico → silencio de 2,35 s (confirmado por Gerson el 2026-12-05) → bajo (ep2-recorrido)"
   },
   {
    "id": "s07",
@@ -33424,7 +33418,7 @@
      {
       "en": 0.65,
       "nombre": "higgsfield/33-hoja-d",
-      "volumen": 0.254,
+      "volumen": 0.266,
       "de": "hoja"
      },
      {
@@ -33436,13 +33430,13 @@
      {
       "en": 25.27,
       "nombre": "higgsfield/33-hoja-d",
-      "volumen": 0.199,
+      "volumen": 0.211,
       "de": "hoja"
      },
      {
       "en": 54.44,
       "nombre": "higgsfield/37-sello-c",
-      "volumen": 0.362,
+      "volumen": 0.446,
       "de": "sello"
      },
      {
@@ -33454,7 +33448,7 @@
      {
       "en": 67.86,
       "nombre": "higgsfield/28-tachon-a",
-      "volumen": 0.119,
+      "volumen": 0.112,
       "de": "golpe"
      },
      {
@@ -33470,20 +33464,14 @@
       "de": "sonido"
      },
      {
-      "en": 90.34,
-      "nombre": "higgsfield/33-hoja-d",
-      "volumen": 0.139,
-      "de": "hoja"
-     },
-     {
       "en": 94.71,
       "nombre": "higgsfield/33-hoja-c",
-      "volumen": 0.231,
+      "volumen": 0.228,
       "de": "hoja"
      }
     ],
     "rotulos": [],
-    "derivaFase": 817.133
+    "derivaFase": 819.4
    },
    "audio": {
     "musica": [
@@ -37710,7 +37698,7 @@
        "en": 28.48,
        "nivel": 3,
        "lentes": 1,
-       "lentesEn": 49.26,
+       "lentesEn": 49.66,
        "puesta": [
         {
          "src": "compartido/imagenes/expediente/recortes/lentes-oscuros-34.png",
@@ -37743,7 +37731,7 @@
       "sello": {
        "texto": "SIN PENA REGISTRADA",
        "clase": "hueco",
-       "en": 48.81
+       "en": 49.21
       },
       "expresiones": [
        {
@@ -39772,19 +39760,19 @@
      {
       "en": 15.35,
       "nombre": "higgsfield/33-hoja-f",
-      "volumen": 0.13,
+      "volumen": 0.138,
       "de": "hoja"
      },
      {
       "en": 15.55,
       "nombre": "higgsfield/33-hoja-d",
-      "volumen": 0.238,
+      "volumen": 0.193,
       "de": "hoja"
      },
      {
       "en": 44.15,
       "nombre": "higgsfield/41-gato-pasos-b",
-      "volumen": 0.154,
+      "volumen": 0.144,
       "de": "sonido"
      },
      {
@@ -39796,7 +39784,7 @@
      {
       "en": 45.52,
       "nombre": "higgsfield/38-cuervo-aleteo-b",
-      "volumen": 0.259,
+      "volumen": 0.231,
       "de": "sonido"
      },
      {
@@ -39806,15 +39794,15 @@
       "de": "sonido"
      },
      {
-      "en": 48.81,
+      "en": 49.21,
       "nombre": "higgsfield/37-sello-d-seco",
-      "volumen": 0.153,
+      "volumen": 0.61,
       "de": "sello"
      },
      {
-      "en": 49.26,
+      "en": 49.66,
       "nombre": "higgsfield/48-lentes-a",
-      "volumen": 0.3,
+      "volumen": 0.21,
       "de": "sonido"
      },
      {
@@ -39844,13 +39832,13 @@
      {
       "en": 71.1,
       "nombre": "higgsfield/51-ala-cuervo",
-      "volumen": 0.365,
+      "volumen": 0.414,
       "de": "sonido"
      },
      {
       "en": 82.39,
       "nombre": "higgsfield/33-hoja-a",
-      "volumen": 0.302,
+      "volumen": 0.195,
       "de": "hoja"
      },
      {
@@ -39868,13 +39856,13 @@
      {
       "en": 92.79,
       "nombre": "higgsfield/33-hoja-c",
-      "volumen": 0.256,
+      "volumen": 0.223,
       "de": "hoja"
      },
      {
       "en": 95.62,
       "nombre": "higgsfield/19-crujido-roca-c",
-      "volumen": 0.026,
+      "volumen": 0.032,
       "de": "sonido",
       "dura": 0.98
      },
@@ -39894,7 +39882,7 @@
      {
       "en": 97.7,
       "nombre": "higgsfield/45-derrumbe-cola",
-      "volumen": 0.329,
+      "volumen": 0.194,
       "de": "sonido"
      },
      {
@@ -39906,13 +39894,13 @@
      {
       "en": 98.86,
       "nombre": "higgsfield/18-piedritas-d",
-      "volumen": 0.188,
+      "volumen": 0.288,
       "de": "sonido"
      },
      {
       "en": 100.06,
       "nombre": "higgsfield/18-piedritas-c",
-      "volumen": 0.384,
+      "volumen": 0.312,
       "de": "sonido"
      }
     ],
@@ -39944,7 +39932,7 @@
       "caja": true
      }
     ],
-    "derivaFase": 918.967,
+    "derivaFase": 921.233,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -45967,7 +45955,7 @@
      {
       "en": 90.78,
       "nombre": "higgsfield/35-clic-madera-b",
-      "volumen": 0.235,
+      "volumen": 0.196,
       "de": "sonido"
      },
      {
@@ -45985,7 +45973,7 @@
      {
       "en": 91.53,
       "nombre": "higgsfield/35-clic-madera-a",
-      "volumen": 0.067,
+      "volumen": 0.087,
       "de": "sonido"
      },
      {
@@ -46002,7 +45990,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 1048.0
+    "derivaFase": 1050.267
    },
    "audio": {
     "musica": [
@@ -52471,19 +52459,19 @@
      {
       "en": 18.9,
       "nombre": "higgsfield/36-pluma-b",
-      "volumen": 0.112,
+      "volumen": 0.121,
       "de": "pluma"
      },
      {
       "en": 39.06,
       "nombre": "higgsfield/36-pluma-d",
-      "volumen": 0.121,
+      "volumen": 0.089,
       "de": "pluma"
      },
      {
       "en": 39.96,
       "nombre": "higgsfield/48-lentes-a",
-      "volumen": 0.114,
+      "volumen": 0.133,
       "de": "sonido"
      },
      {
@@ -52501,7 +52489,7 @@
      {
       "en": 69.82,
       "nombre": "higgsfield/38-cuervo-aleteo-b",
-      "volumen": 0.097,
+      "volumen": 0.167,
       "de": "sonido"
      },
      {
@@ -52513,37 +52501,37 @@
      {
       "en": 74.94,
       "nombre": "higgsfield/38-cuervo-aleteo-a",
-      "volumen": 0.168,
+      "volumen": 0.202,
       "de": "sonido"
      },
      {
       "en": 78.45,
       "nombre": "higgsfield/33-hoja-f",
-      "volumen": 0.097,
+      "volumen": 0.157,
       "de": "hoja"
      },
      {
       "en": 92.27,
       "nombre": "higgsfield/33-hoja-e",
-      "volumen": 0.19,
+      "volumen": 0.254,
       "de": "hoja"
      },
      {
       "en": 107.78,
       "nombre": "higgsfield/15-remos-a",
-      "volumen": 0.093,
+      "volumen": 0.116,
       "de": "sonido"
      },
      {
       "en": 111.06,
       "nombre": "higgsfield/32-casco-grande",
-      "volumen": 0.058,
+      "volumen": 0.049,
       "de": "sonido"
      },
      {
       "en": 111.41,
       "nombre": "higgsfield/33-hoja-c",
-      "volumen": 0.203,
+      "volumen": 0.22,
       "de": "hoja"
      },
      {
@@ -52562,18 +52550,18 @@
      {
       "en": 118.79,
       "nombre": "higgsfield/41-gato-pasos-a",
-      "volumen": 0.056,
+      "volumen": 0.098,
       "de": "sonido"
      },
      {
       "en": 119.99,
       "nombre": "higgsfield/38-cuervo-aleteo-a",
-      "volumen": 0.124,
+      "volumen": 0.151,
       "de": "sonido"
      }
     ],
     "rotulos": [],
-    "derivaFase": 1157.6,
+    "derivaFase": 1159.867,
     "encima": {
      "fondo": "transparent",
      "capas": [

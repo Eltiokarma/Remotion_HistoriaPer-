@@ -194,8 +194,8 @@
    {
     "archivo": "s03-m3b.mp3",
     "desde_s": 75.1,
-    "dura_s": 60.13,
-    "mb": 0.96
+    "dura_s": 62.4,
+    "mb": 1.0
    }
   ],
   "capas": [
@@ -227,9 +227,9 @@
    {
     "pista": "ep1-recorrido_v1",
     "pista_desde": 0.99,
-    "pista_hasta": 81.54,
+    "pista_hasta": 83.8,
     "escena_desde": 54.68,
-    "escena_hasta": 135.23,
+    "escena_hasta": 137.5,
     "estados": [
      "bajo",
      "presente",
@@ -242,7 +242,7 @@
   "motivo": "La chacona se planta con el contrabando francés; en el gag la música baja un escalón en vez de callarse; el respiro largo es de la música.",
   "estado": "bajo (arpa) → presente (virrey) → chacona presente → bajo en el gato → protagonista (respiro largo) → bajo",
   "voz_lufs": -16.0,
-  "dur": 134.73
+  "dur": 137.0
  },
  "s04": {
   "piezas": [
@@ -256,10 +256,10 @@
   "capas": [
    {
     "pista": "ep1-recorrido_v1",
-    "pista_desde": 80.64,
-    "pista_hasta": 163.73,
+    "pista_desde": 82.9,
+    "pista_hasta": 167.01,
     "escena_desde": -0.4,
-    "escena_hasta": 82.7,
+    "escena_hasta": 83.7,
     "estados": [
      "bajo",
      "presente"
@@ -270,8 +270,8 @@
    {
     "pista": "ep1-recorrido_v1",
     "pista_desde": 83.2,
-    "pista_hasta": 99.0,
-    "escena_desde": 79.3,
+    "pista_hasta": 97.99,
+    "escena_desde": 80.3,
     "escena_hasta": 95.1,
     "estados": [
      "presente"
@@ -290,21 +290,21 @@
    {
     "archivo": "s05-m3a.mp3",
     "desde_s": 0.0,
-    "dura_s": 108.03,
-    "mb": 1.73
+    "dura_s": 102.13,
+    "mb": 1.64
    },
    {
     "archivo": "s05-m3b.mp3",
-    "desde_s": 107.5333,
-    "dura_s": 40.43,
-    "mb": 0.65
+    "desde_s": 101.6333,
+    "dura_s": 46.33,
+    "mb": 0.74
    }
   ],
   "capas": [
    {
     "pista": "ep1-recorrido_v1",
-    "pista_desde": 98.1,
-    "pista_hasta": 179.8,
+    "pista_desde": 97.09,
+    "pista_hasta": 178.79,
     "escena_desde": -0.4,
     "escena_hasta": 81.3,
     "estados": [
@@ -317,8 +317,8 @@
    {
     "pista": "ep1-tension_v2",
     "pista_desde": 40.43,
-    "pista_hasta": 110.06,
-    "escena_desde": 78.33,
+    "pista_hasta": 110.92,
+    "escena_desde": 77.47,
     "escena_hasta": 147.97,
     "estados": [
      "bajo",
@@ -351,10 +351,10 @@
   "capas": [
    {
     "pista": "ep1-tension_v2",
-    "pista_desde": 109.16,
-    "pista_hasta": 131.96,
+    "pista_desde": 110.02,
+    "pista_hasta": 132.32,
     "escena_desde": -0.4,
-    "escena_hasta": 22.4,
+    "escena_hasta": 21.9,
     "estados": [
      "presente"
     ],
@@ -363,9 +363,9 @@
    },
    {
     "pista": "ep1-golpe_v1",
-    "pista_desde": 17.29,
+    "pista_desde": 16.79,
     "pista_hasta": 88.65,
-    "escena_desde": 17.4,
+    "escena_desde": 16.9,
     "escena_hasta": 88.76,
     "estados": [
      "bajo",
@@ -390,7 +390,7 @@
    }
   ],
   "motivo": "Para que el silencio de «y perdió» se sienta, la música tiene que estar presente justo antes; y tiene que volver después, sin dejar un hueco: vuelve a los 2,35 s.",
-  "estado": "presente (tensión) → bajo/presente (golpe) → pico → silencio de 2,35 s (a confirmar) → bajo (ep2-recorrido)",
+  "estado": "presente (tensión) → bajo/presente (golpe) → pico → silencio de 2,35 s (confirmado por Gerson el 2026-12-05) → bajo (ep2-recorrido)",
   "voz_lufs": -16.1,
   "dur": 164.17
  },

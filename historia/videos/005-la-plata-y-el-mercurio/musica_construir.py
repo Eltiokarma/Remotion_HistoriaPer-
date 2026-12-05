@@ -388,7 +388,7 @@ MOTIVO[s] = "La secuencia propia del episodio: la chacona con el camino del merc
 ESTADO[s] = "presente → protagonista en los respiros (chacona) → presente (tensión) → bajo en la playa y la roca → presente con «Entonces…»"
 
 # ESC 6 · la tensión sigue; el golpe entra cuando el juez suelta a los presos; un golpe del tambor cae con «lo acusaron»; presente en el respiro del
-# soborno (con tope); PICO bajo la cita de Quiroz y corte en seco en «y perdió» (el silencio, a confirmar con Gerson); tras el silencio vuelve la música:
+# soborno (con tope); PICO bajo la cita de Quiroz y corte en seco en «y perdió» (el silencio, confirmado por Gerson el 2026-12-05); tras el silencio vuelve la música:
 # ep2-recorrido (el mar, del Ep. 2) bajo «una última carta», que se despide de Panamá, y bajo la cola de Alasta
 s = s6
 tramo(GOLPE, k_g, anexa(entra(x_g, x_g + L_G, "bajo"), [(G(s, r6[0][1]) + 0.3, "bajo"), (G(s, r6[0][1]) + 2.0, "presente"), (G(s, cita6) - 0.6, "presente"), (G(s, cita6) + 0.4, "pico"),
@@ -396,7 +396,7 @@ tramo(GOLPE, k_g, anexa(entra(x_g, x_g + L_G, "bajo"), [(G(s, r6[0][1]) + 0.3, "
       "el veredicto acumula peso desde la reja; golpe del tambor con «lo acusaron»; pico bajo la cita y corte en seco en el silencio")
 LIBRES[s] = []     # nota de Gerson (3-dic): en las pausas la música subía demasiado; en s06 ningún respiro es de la música
 MOTIVO[s] = "Para que el silencio de «y perdió» se sienta, la música tiene que estar presente justo antes; y tiene que volver después, sin dejar un hueco: vuelve a los 2,35 s."
-ESTADO[s] = "presente (tensión) → bajo/presente (golpe) → pico → silencio de 2,35 s (a confirmar) → bajo (ep2-recorrido)"
+ESTADO[s] = "presente (tensión) → bajo/presente (golpe) → pico → silencio de 2,35 s (confirmado por Gerson el 2026-12-05) → bajo (ep2-recorrido)"
 
 # ESC 7 · ep2-recorrido sigue bajo hasta «estalló»; la rebelión entra y sube; protagonista en el respiro de los denunciantes; el derrumbe en el golpe
 # final de la pista, tras la fecha de la ejecución; después, el comienzo quieto de la pista, bajo, con «lo abolido»

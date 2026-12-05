@@ -584,47 +584,47 @@
   ],
   "beats": {
    "amb0_d": 0.0,
-   "amb0_h": 4.43,
-   "amb1_d": 47.61,
-   "amb1_h": 55.15,
-   "amb2_d": 84.94,
-   "amb2_h": 93.49,
-   "amb3_d": 105.22,
-   "amb4_d": 3.93,
-   "amb4_h": 48.11,
-   "amb5_d": 54.65,
-   "amb5_h": 85.44,
-   "amb6_d": 92.99,
-   "amb6_h": 105.72
+   "amb0_h": 4.45,
+   "amb1_d": 48.69,
+   "amb1_h": 56.21,
+   "amb2_d": 87.2,
+   "amb2_h": 95.75,
+   "amb3_d": 107.48,
+   "amb4_d": 3.95,
+   "amb4_h": 49.19,
+   "amb5_d": 55.71,
+   "amb5_h": 87.7,
+   "amb6_d": 95.25,
+   "amb6_h": 107.98
   },
   "ambientes_plan": [
    {
     "nombre": "higgsfield/13-tono-sala-mesa",
     "desde": 0.0,
-    "hasta": 4.43,
+    "hasta": 4.45,
     "nivel": 1.0,
     "rampa": 0.5,
     "motivo": "la mesa: tono de sala muy bajo en el corcho"
    },
    {
     "nombre": "higgsfield/13-tono-sala-mesa",
-    "desde": 47.61,
-    "hasta": 55.15,
+    "desde": 48.69,
+    "hasta": 56.21,
     "nivel": 1.0,
     "rampa": 0.5,
     "motivo": "la mesa: tono de sala muy bajo en el corcho"
    },
    {
     "nombre": "higgsfield/13-tono-sala-mesa",
-    "desde": 84.94,
-    "hasta": 93.49,
+    "desde": 87.2,
+    "hasta": 95.75,
     "nivel": 1.0,
     "rampa": 0.5,
     "motivo": "la mesa: tono de sala muy bajo en el corcho"
    },
    {
     "nombre": "higgsfield/13-tono-sala-mesa",
-    "desde": 105.22,
+    "desde": 107.48,
     "hasta": null,
     "nivel": 1.0,
     "rampa": 0.5,
@@ -632,24 +632,24 @@
    },
    {
     "nombre": "higgsfield/03-plaza-lima-1707",
-    "desde": 3.93,
-    "hasta": 48.11,
+    "desde": 3.95,
+    "hasta": 49.19,
     "nivel": 1.0,
     "rampa": 0.5,
     "motivo": "Lima, 1707: plaza de época (murmullo, cascos, campana lejana)"
    },
    {
     "nombre": "higgsfield/04-costa-pisco",
-    "desde": 54.65,
-    "hasta": 85.44,
+    "desde": 55.71,
+    "hasta": 87.7,
     "nivel": 1.0,
     "rampa": 0.5,
     "motivo": "la costa de Pisco de día: oleaje y viento"
    },
    {
     "nombre": "higgsfield/10-sala-consejo-indias",
-    "desde": 92.99,
-    "hasta": 105.72,
+    "desde": 95.25,
+    "hasta": 107.98,
     "nivel": 1.0,
     "rampa": 0.5,
     "motivo": "Madrid, el Consejo de Indias: sala de piedra"
@@ -658,56 +658,56 @@
   "efectos": [
    {
     "nombre": "higgsfield/14-crujido-casco-a",
-    "en": 55.6,
+    "en": 56.66,
     "cat": "mundo",
-    "motivo": "entra el primer barco",
-    "db": 0.0
+    "motivo": "entra el primer barco (bajo «franceses»: −6 dB para no tapar la voz)",
+    "db": -6
    },
    {
     "nombre": "higgsfield/14-crujido-casco-b",
-    "en": 56.6,
+    "en": 57.66,
     "cat": "mundo",
     "motivo": "el segundo",
     "db": 0.0
    },
    {
     "nombre": "higgsfield/14-crujido-casco-c",
-    "en": 57.5,
+    "en": 58.56,
     "cat": "mundo",
     "motivo": "el tercero",
     "db": 0.0
    },
    {
     "nombre": "higgsfield/15-remos-a",
-    "en": 56.96,
+    "en": 58.04,
     "cat": "mundo",
     "motivo": "la lancha va a la costa",
     "db": -2
    },
    {
     "nombre": "higgsfield/56-barras-plata-pila",
-    "en": 100.17,
+    "en": 102.42,
     "cat": "mundo",
     "motivo": "las barras de Madrid: el golpe de la pila (0,28 s), en el hueco de 0,3 s después de «plata»",
     "db": 0.0
    },
    {
     "nombre": "higgsfield/48-lentes-a",
-    "en": 106.72,
+    "en": 108.98,
     "cat": "mascota",
     "motivo": "Castelldosrius exagerado: los lentes caen sobre la cara (un clic de plástico)",
     "db": -2
    },
    {
     "nombre": "higgsfield/48-lentes-b",
-    "en": 107.67,
+    "en": 109.93,
     "cat": "mascota",
     "motivo": "el segundo par",
     "db": -2
    },
    {
     "nombre": "higgsfield/49-gorra",
-    "en": 106.75,
+    "en": 109.01,
     "cat": "mascota",
     "motivo": "y la gorra",
     "db": -3
@@ -718,16 +718,16 @@
     "0": {
      "nombre": "higgsfield/30-cadena-oro",
      "cat": "mundo",
-     "esperado": 66.1,
-     "en": 66.1
+     "esperado": 67.18,
+     "en": 67.18
     }
    },
    "monedas": {
     "0": {
      "nombre": "higgsfield/50-destello-oro",
      "cat": "mundo",
-     "esperado": 66.85,
-     "en": 66.69999999999999,
+     "esperado": 67.93,
+     "en": 67.78,
      "db": -4
     }
    }
@@ -739,37 +739,37 @@
    {
     "de": "tic",
     "k": 0,
-    "en": 1.05,
+    "en": 1.07,
     "queda": "higgsfield/35-clic-madera-c"
    },
    {
     "de": "tic",
     "k": 1,
-    "en": 1.4,
+    "en": 1.42,
     "queda": "higgsfield/35-clic-madera-a"
    },
    {
     "de": "tic",
     "k": 2,
-    "en": 1.75,
+    "en": 1.77,
     "queda": "higgsfield/35-clic-madera-b"
    },
    {
     "de": "tic",
     "k": 3,
-    "en": 2.1,
+    "en": 2.12,
     "queda": "higgsfield/35-clic-madera-c"
    },
    {
     "de": "tic",
     "k": 4,
-    "en": 2.45,
+    "en": 2.47,
     "queda": "higgsfield/35-clic-madera-d"
    },
    {
     "de": "tic",
     "k": 5,
-    "en": 2.79,
+    "en": 2.81,
     "queda": "higgsfield/35-clic-madera-a"
    },
    {
@@ -781,76 +781,76 @@
    {
     "de": "tic",
     "k": 6,
-    "en": 3.14,
+    "en": 3.16,
     "queda": "higgsfield/35-clic-madera-d"
    },
    {
     "de": "tic",
     "k": 7,
-    "en": 3.49,
+    "en": 3.51,
     "queda": "higgsfield/35-clic-madera-a"
    },
    {
     "de": "hoja",
     "k": 1,
-    "en": 48.96,
+    "en": 50.04,
     "queda": "higgsfield/33-hoja-e"
    },
    {
     "de": "golpe",
     "k": 0,
-    "en": 66.1,
+    "en": 67.18,
     "queda": "higgsfield/30-cadena-oro"
    },
    {
     "de": "monedas",
     "k": 0,
-    "en": 66.69999999999999,
+    "en": 67.78,
     "queda": "higgsfield/50-destello-oro"
    },
    {
     "de": "pluma",
     "k": 0,
-    "en": 85.54,
+    "en": 87.8,
     "queda": "higgsfield/36-pluma-a"
    },
    {
     "de": "pluma",
     "k": 1,
-    "en": 86.49,
+    "en": 88.75,
     "queda": "higgsfield/36-pluma-c"
    },
    {
     "de": "hoja",
     "k": 2,
-    "en": 105.67,
+    "en": 107.93,
     "queda": "higgsfield/33-hoja-a"
    },
    {
     "de": "carpeta",
     "k": 0,
-    "en": 111.39,
+    "en": 113.65,
     "queda": "carpeta"
    },
    {
     "de": "sello",
     "k": 0,
-    "en": 121.99,
+    "en": 124.25,
     "queda": "higgsfield/37-sello-b"
    },
    {
     "de": "carpeta",
     "k": 1,
-    "en": 130.83,
+    "en": 133.09,
     "queda": "carpeta"
    }
   ],
   "ajustes_voz": {
-   "higgsfield/35-clic-madera-c@2.10": "quitado",
-   "higgsfield/35-clic-madera-d@2.45": -8.5,
-   "higgsfield/14-crujido-casco-a@55.60": -12.0,
-   "higgsfield/33-hoja-a@105.67": -6.4,
-   "higgsfield/48-lentes-b@107.67": -2.0
+   "higgsfield/35-clic-madera-b@1.77": -1.8,
+   "higgsfield/35-clic-madera-d@2.47": -8.5,
+   "higgsfield/14-crujido-casco-a@56.66": -8.5,
+   "higgsfield/36-pluma-c@88.75": -0.9,
+   "higgsfield/33-hoja-a@107.93": -5.5
   }
  },
  "s04": {
@@ -1288,28 +1288,23 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/35-clic-madera-d@0.58": -1.2,
-   "higgsfield/35-clic-madera-d@0.98": -9.8,
-   "higgsfield/35-clic-madera-c@1.17": -2.3,
-   "higgsfield/35-clic-madera-d@1.37": -6.1,
-   "higgsfield/35-clic-madera-a@1.57": -1.7,
-   "higgsfield/35-clic-madera-c@1.97": -8.4,
-   "higgsfield/36-pluma-d@26.21": -2.4,
-   "higgsfield/17-monedas-bolsa-b@30.10": -7.6,
-   "higgsfield/18-piedritas-c@45.46": -5.2,
-   "higgsfield/53-barreta-a@47.28": -0.4,
-   "higgsfield/18-piedritas-d@47.46": -11.3,
-   "higgsfield/53-barreta-b@47.94": -1.6,
-   "higgsfield/53-barreta-a@49.28": -1.1,
-   "higgsfield/53-barreta-a@51.28": -3.3,
-   "higgsfield/18-piedritas-a@51.68": -9.8,
-   "higgsfield/53-barreta-a@53.28": -9.7,
-   "higgsfield/35-clic-madera-a@71.00": -11.0,
-   "higgsfield/35-clic-madera-c@71.93": -4.5,
+   "higgsfield/35-clic-madera-d@0.98": -3.8,
+   "higgsfield/35-clic-madera-c@1.17": -6.5,
+   "higgsfield/35-clic-madera-d@1.37": -4.5,
+   "higgsfield/35-clic-madera-a@1.57": -2.4,
+   "higgsfield/36-pluma-d@26.21": -0.8,
+   "higgsfield/17-monedas-bolsa-b@30.10": -5.6,
+   "higgsfield/18-piedritas-c@45.46": -1.3,
+   "higgsfield/18-piedritas-d@47.46": -9.5,
+   "higgsfield/53-barreta-b@47.94": -8.7,
+   "higgsfield/53-barreta-a@51.28": -3.2,
+   "higgsfield/18-piedritas-a@51.68": -10.0,
+   "higgsfield/53-barreta-a@53.28": -8.2,
+   "higgsfield/35-clic-madera-c@71.93": -5.0,
    "higgsfield/35-clic-madera-b@72.39": "quitado",
-   "higgsfield/31-fajos-a@79.67": -7.2,
-   "higgsfield/31-fajos-c@80.11": -10.1,
-   "higgsfield/36-pluma-c@83.85": "quitado"
+   "higgsfield/31-fajos-a@79.67": -8.6,
+   "higgsfield/31-fajos-c@80.11": -6.7,
+   "higgsfield/36-pluma-c@83.85": -6.0
   }
  },
  "s05": {
@@ -1907,21 +1902,22 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/35-clic-madera-b@1.67": -0.0,
-   "higgsfield/35-clic-madera-c@2.02": -8.1,
-   "higgsfield/52-quintales-azogue@11.52": -7.5,
-   "higgsfield/17-monedas-madera-a@17.75": -2.0,
-   "higgsfield/33-hoja-d@22.50": -0.5,
-   "higgsfield/55-muela-molienda@25.18": -8.7,
-   "higgsfield/23-mercurio@27.67": -8.8,
-   "higgsfield/54-pella-pano@35.68": -8.6,
-   "higgsfield/25-llama-prende@36.56": -0.7,
-   "higgsfield/24-vapor-siseo@39.42": -9.2,
-   "higgsfield/36-pluma-a@86.24": -4.1,
-   "higgsfield/33-hoja-b@91.87": -8.0,
-   "higgsfield/38-cuervo-aleteo-a@108.54": -3.3,
-   "higgsfield/38-cuervo-aleteo-a@119.68": -4.8,
-   "higgsfield/19-crujido-roca-b@132.43": -6.8
+   "higgsfield/35-clic-madera-b@1.67": -0.1,
+   "higgsfield/35-clic-madera-c@2.02": -9.7,
+   "higgsfield/35-clic-madera-d@2.71": -0.6,
+   "higgsfield/35-clic-madera-c@3.41": "quitado",
+   "higgsfield/52-quintales-azogue@11.52": -2.3,
+   "higgsfield/17-monedas-madera-a@17.75": -1.7,
+   "higgsfield/33-hoja-d@22.50": -3.0,
+   "higgsfield/55-muela-molienda@25.18": -6.8,
+   "higgsfield/23-mercurio@27.67": -6.2,
+   "higgsfield/54-pella-pano@35.68": -5.1,
+   "higgsfield/25-llama-prende@36.56": -7.6,
+   "higgsfield/24-vapor-siseo@39.42": -9.4,
+   "higgsfield/36-pluma-a@86.24": -7.6,
+   "higgsfield/33-hoja-b@91.87": -0.2,
+   "higgsfield/38-cuervo-aleteo-a@108.54": -7.7,
+   "higgsfield/19-crujido-roca-b@132.43": -10.2
   }
  },
  "s06": {
@@ -2118,17 +2114,18 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/36-pluma-d@14.02": -0.2,
-   "higgsfield/36-pluma-c@29.16": -8.5,
-   "higgsfield/33-hoja-e@34.77": -8.0,
-   "higgsfield/36-pluma-a@37.14": -2.2,
-   "higgsfield/37-sello-c@39.62": -6.4,
-   "higgsfield/35-clic-madera-d@45.42": -6.4,
-   "higgsfield/36-pluma-b@50.13": -5.3,
-   "higgsfield/33-hoja-a@91.61": -3.7,
-   "higgsfield/36-pluma-a@106.38": -0.4,
-   "higgsfield/33-hoja-c@131.61": -3.9,
-   "higgsfield/36-pluma-c@138.78": -6.1
+   "higgsfield/27-reja-cierra@10.91": -0.5,
+   "higgsfield/36-pluma-d@14.02": -4.1,
+   "higgsfield/36-pluma-c@29.16": -10.6,
+   "higgsfield/33-hoja-e@34.77": -7.2,
+   "higgsfield/36-pluma-a@37.14": "quitado",
+   "higgsfield/37-sello-c@39.62": -2.2,
+   "higgsfield/35-clic-madera-d@45.42": -5.9,
+   "higgsfield/36-pluma-b@50.13": -11.9,
+   "higgsfield/33-hoja-a@91.61": -3.9,
+   "higgsfield/36-pluma-a@106.38": "quitado",
+   "higgsfield/33-hoja-c@131.61": -4.4,
+   "higgsfield/36-pluma-c@138.78": -7.4
   }
  },
  "s07": {
@@ -2317,11 +2314,10 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/33-hoja-d@0.65": -0.4,
-   "higgsfield/33-hoja-d@25.27": -0.5,
-   "higgsfield/37-sello-c@54.44": -3.4,
-   "higgsfield/33-hoja-d@90.34": -3.7,
-   "higgsfield/33-hoja-c@94.71": -2.3
+   "higgsfield/37-sello-c@54.44": -1.6,
+   "higgsfield/28-tachon-a@67.86": -0.5,
+   "higgsfield/33-hoja-d@90.34": "quitado",
+   "higgsfield/33-hoja-c@94.71": -2.4
   }
  },
  "s08": {
@@ -2424,7 +2420,7 @@
    },
    {
     "nombre": "higgsfield/48-lentes-a",
-    "en": 49.26,
+    "en": 49.66,
     "cat": "mascota",
     "motivo": "Amat exagerado: los lentes caen (un clic de plástico)",
     "db": -2
@@ -2433,8 +2429,8 @@
     "nombre": "higgsfield/19-crujido-roca-c",
     "en": 95.62,
     "cat": "motivo",
-    "motivo": "TERCER crujido, el anuncio: la roca cede en la imagen, bajo «se vino abajo» (cuida_voz lo deja bajo la voz)",
-    "db": -5,
+    "motivo": "TERCER crujido, el anuncio: la roca cede en la imagen, bajo «se vino abajo» (cuida_voz lo deja bajo la voz; −14 dB para que no tape la palabra)",
+    "db": -14,
     "dura": 0.98
    },
    {
@@ -2474,7 +2470,15 @@
     "db": -9
    }
   ],
-  "reglas": {},
+  "reglas": {
+   "sello": {
+    "0": {
+     "nombre": "higgsfield/37-sello-d-seco",
+     "cat": "sello",
+     "en": 49.21
+    }
+   }
+  },
   "quitados": {},
   "sello_seco": true,
   "sin_efectos": [],
@@ -2500,7 +2504,7 @@
    {
     "de": "sello",
     "k": 0,
-    "en": 48.81,
+    "en": 49.21,
     "queda": "higgsfield/37-sello-d-seco"
    },
    {
@@ -2547,17 +2551,17 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/33-hoja-f@15.35": -3.0,
-   "higgsfield/41-gato-pasos-b@44.15": -0.5,
-   "higgsfield/37-sello-d-seco@48.81": -12.0,
-   "higgsfield/48-lentes-a@49.26": -3.1,
-   "higgsfield/51-ala-cuervo@71.10": -1.1,
-   "higgsfield/33-hoja-a@82.39": -4.4,
-   "higgsfield/33-hoja-c@92.79": -3.3,
-   "higgsfield/19-crujido-roca-c@95.62": -12.0,
-   "higgsfield/45-derrumbe-cola@97.70": -0.1,
-   "higgsfield/18-piedritas-d@98.86": -8.9,
-   "higgsfield/18-piedritas-c@100.06": -0.9
+   "higgsfield/33-hoja-f@15.35": -2.5,
+   "higgsfield/33-hoja-d@15.55": -1.8,
+   "higgsfield/41-gato-pasos-b@44.15": -1.1,
+   "higgsfield/38-cuervo-aleteo-b@45.52": -1.0,
+   "higgsfield/48-lentes-a@49.66": -6.2,
+   "higgsfield/33-hoja-a@82.39": -8.2,
+   "higgsfield/33-hoja-c@92.79": -4.5,
+   "higgsfield/19-crujido-roca-c@95.62": -0.9,
+   "higgsfield/45-derrumbe-cola@97.70": -4.7,
+   "higgsfield/18-piedritas-d@98.86": -5.2,
+   "higgsfield/18-piedritas-c@100.06": -2.7
   }
  },
  "s09": {
@@ -2639,8 +2643,8 @@
   "sin_efectos": [],
   "genericos": [],
   "ajustes_voz": {
-   "higgsfield/35-clic-madera-b@90.78": -0.5,
-   "higgsfield/35-clic-madera-a@91.53": -5.4
+   "higgsfield/35-clic-madera-b@90.78": -2.1,
+   "higgsfield/35-clic-madera-a@91.53": -3.1
   }
  },
  "s10": {
@@ -2756,8 +2760,8 @@
     "nombre": "higgsfield/32-casco-grande",
     "en": 111.06,
     "cat": "mundo",
-    "motivo": "el buque británico entra (velero chico: aproximación)",
-    "db": -5
+    "motivo": "el buque británico entra (velero chico: aproximación; −9 dB, cae bajo «la guerra de la independencia»)",
+    "db": -9
    },
    {
     "nombre": "higgsfield/15-remos-b",
@@ -2844,19 +2848,18 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/36-pluma-b@18.90": -0.7,
-   "higgsfield/48-lentes-a@39.96": -11.5,
-   "higgsfield/33-hoja-c@55.93": -0.0,
-   "higgsfield/38-cuervo-aleteo-b@69.82": -8.5,
+   "higgsfield/36-pluma-d@39.06": -2.7,
+   "higgsfield/48-lentes-a@39.96": -10.2,
+   "higgsfield/38-cuervo-aleteo-b@69.82": -3.8,
    "higgsfield/44-roce-tela@71.50": -7.2,
-   "higgsfield/38-cuervo-aleteo-a@74.94": -5.5,
-   "higgsfield/33-hoja-f@78.45": -5.3,
-   "higgsfield/33-hoja-e@92.27": -5.7,
-   "higgsfield/15-remos-a@107.78": -11.5,
-   "higgsfield/32-casco-grande@111.06": -11.8,
-   "higgsfield/33-hoja-c@111.41": -5.5,
-   "higgsfield/41-gato-pasos-a@118.79": -7.9,
-   "higgsfield/38-cuervo-aleteo-a@119.99": -8.1
+   "higgsfield/38-cuervo-aleteo-a@74.94": -3.9,
+   "higgsfield/33-hoja-f@78.45": -1.1,
+   "higgsfield/33-hoja-e@92.27": -3.2,
+   "higgsfield/15-remos-a@107.78": -9.6,
+   "higgsfield/32-casco-grande@111.06": -9.2,
+   "higgsfield/33-hoja-c@111.41": -4.8,
+   "higgsfield/41-gato-pasos-a@118.79": -3.0,
+   "higgsfield/38-cuervo-aleteo-a@119.99": -6.4
   }
  },
  "_biblioteca": {

@@ -995,11 +995,11 @@ S.pz("DEMANDAS", "tira", 1777, 1560, YC + 230, 480, "lo demandaron", texto="DEMA
 S.equivale("DEMANDAS", "≈ 75 MILLONES DE SOLES DE HOY*", "lo demandaron por más de setecientos cincuenta mil")      # tanda 4 (§26)
 S.hito("h-residencia-amat-1777", "El juicio de residencia de Amat")
 nod = A("el libro no dice cómo terminó")
-S.mod("AMAT_R", "el libro no dice cómo terminó", desfase=0.45, sello={"texto": "SIN PENA REGISTRADA", "en": None})
+S.mod("AMAT_R", "el libro no dice cómo terminó", desfase=0.85, sello={"texto": "SIN PENA REGISTRADA", "en": None})
 S.expresion("AMAT_R", "venganza-ofendido", "el libro no dice cómo terminó"); S.foco("AMAT_R", "el libro no dice cómo terminó", hasta=round(S.F("el libro no dice cómo terminó") + 0.6, 2))
 S.sfx.append({"en": round(nod + 0.45, 2), "nombre": "sello", "volumen": 0.45})
 # tanda 4 (§25.7): los lentes caen al final, con el sello SIN PENA REGISTRADA y después del último gesto (ofendido): los gestos se ven a cara descubierta
-S.lentes("AMAT_R", "el libro no dice cómo terminó", desfase=0.9, motivo="después del gesto ofendido y del sello SIN PENA REGISTRADA")
+S.lentes("AMAT_R", "el libro no dice cómo terminó", desfase=1.3, motivo="después del gesto ofendido y del sello SIN PENA REGISTRADA")
 f8 = S.F("el libro no dice cómo terminó")
 h8 = S.acta(f8 + 0.9, "investigado", "EP. 1 · LA PLATA Y EL MERCURIO", RT + "medallon-amat.png", [("NOMBRE", "MANUEL DE AMAT Y JUNYENT"), ("CARGO Y AÑOS", "VIRREY DEL PERÚ · 1761-1776"),
             ("QUÉ HIZO", "«MÚLTIPLES CORRUPTELAS», SEGÚN QUIROZ"), ("CUÁNTO DINERO SE LLEVÓ", "NO CONSTA EN EL LIBRO"),
