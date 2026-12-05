@@ -226,17 +226,17 @@
    {
     "archivo": "s05-m6.mp3",
     "desde_s": 6.9333,
-    "dura_s": 83.06,
-    "mb": 1.33
+    "dura_s": 84.58,
+    "mb": 1.35
    }
   ],
   "capas": [
    {
     "pista": "ep3-recorrido-a",
     "pista_desde": 44.0,
-    "pista_hasta": 123.52,
+    "pista_hasta": 128.52,
     "escena_desde": 6.94,
-    "escena_hasta": 86.46,
+    "escena_hasta": 91.46,
     "estados": [
      "bajo",
      "presente",
@@ -248,20 +248,20 @@
    {
     "pista": "ep3-golpe-b",
     "pista_desde": 104.0,
-    "pista_hasta": 108.0,
-    "escena_desde": 85.94,
-    "escena_hasta": 89.94,
+    "pista_hasta": 107.5,
+    "escena_desde": 80.07,
+    "escena_hasta": 83.57,
     "estados": [
      "pico"
     ],
     "motivo": "el pico explicativo: el peso de la pista cae en el respiro final, con pila, regla y grabado juntos; decae hasta el corte (no debe superar al silencio de la ESC 3 en importancia)",
-    "lufs_fragmento": -10.5
+    "lufs_fragmento": -10.4
    }
   ],
   "motivo": "La secuencia de la cuenta: el reloj acelera hacia el plazo; la palabra del episodio sola con la música protagonista; la respuesta, con el golpe.",
   "estado": "ausente → presente (reloj) → protagonista («consolidados») → presente/bajo (Torrico, la respuesta) → se retira → pico en el respiro final → se apaga",
   "voz_lufs": -15.8,
-  "dur": 90.67
+  "dur": 97.17
  },
  "s06": {
   "piezas": [

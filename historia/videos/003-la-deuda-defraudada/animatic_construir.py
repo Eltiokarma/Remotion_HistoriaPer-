@@ -48,7 +48,9 @@ _RESP = {
     # s04 (v6): la voz del grabado se parte en dos frases con ≈6 s sin voz en medio: el viaje de la cámara por la fila de gallinazos (la litografía
     # y su transición de 8 s corren sobre la primera frase y el respiro; el recorrido de 15 s sigue hasta «cigarro»)
     "s04": [("reclamaba como suyo el resto de ese expediente", 3.0), ("en una carroza tirada por gallinazos", 8.0), ("tramas corruptas de la consolidación", 3.0), ("al suegro del presidente", 2.0)],
-    "s05": [("pasó de cinco a veinticuatro millones de pesos en vales", 1.0), ("funcionarios corruptos y a sus secuaces", 2.5), ("los consolidados", 2.5), ("por sumas muy superiores a lo que habían costado", 2.0)],
+    # s05 (nivel Ep. 1, 5 dic.): más aire donde la pantalla lo pide: la regla de 10 × 10 (4,5 s), la palabra clave con su definición en negro (4 s, se lee
+    # en 4,2 s), la respuesta a la pregunta del gancho (1,5 s tras «reclamos viejos») y el cierre de la sección; también rompe s05-s07 parejos
+    "s05": [("pasó de cinco a veinticuatro millones de pesos en vales", 1.0), ("funcionarios corruptos y a sus secuaces", 4.5), ("los consolidados", 4.0), ("el guano les puso precio a esos reclamos viejos", 1.5), ("por sumas muy superiores a lo que habían costado", 3.5)],
     "s06": [("trece mil ochocientos pesos en vales", 2.5), ("sesenta y cinco de cada cien pesos que gastaba el Estado", 2.0), ("el crédito que debía levantar", 2.0)],
     "s07": [("el título de este episodio", 2.0), ("le pidió firmar", 1.0), ("acreedores de fuera", 1.5)],
 }
@@ -85,6 +87,8 @@ RIEL = {
     "h-libro-quiroz": {"rotulo": "LA DEUDA DEFRAUDADA"},
 }
 EP = Episodio(RESP, ESCALAS, RIEL)
+EP.bajo_riel = True      # A17 (NIVEL_EP1): las tomas del corcho no dejan nada asomando bajo el riel de cuadro (`riel_motor.Esc._bajo_riel`)
+EP.presupuesto = 4       # A13: como mucho 4 piezas con texto encendidas a la vez (COMPOSICION_PANTALLA §5); el motor guarda 5 para los otros episodios
 V, T = EP.V, EP.T
 H1 = "videos/001-el-hombre/imagenes/higgsfield/"
 V5 = "videos/003-la-deuda-defraudada/imagenes/v5/"

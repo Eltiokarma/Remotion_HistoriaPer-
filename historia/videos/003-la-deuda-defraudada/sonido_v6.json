@@ -64,7 +64,7 @@
    {
     "de": "pluma",
     "k": 1,
-    "en": 17.04,
+    "en": 18.69,
     "queda": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio"
    },
    {
@@ -84,7 +84,6 @@
    "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@6.07": -11.2,
    "@003-la-deuda-defraudada/higgsfield/folio-abre@9.49": -9.8,
    "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio@11.12": "quitado",
-   "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio@17.04": -5.0,
    "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@26.91": -9.0,
    "@003-la-deuda-defraudada/higgsfield/carta-desdobla@28.05": -1.6
   }
@@ -441,13 +440,13 @@
    {
     "de": "sello",
     "k": 0,
-    "en": 102.24,
+    "en": 105.49,
     "queda": "@003-la-deuda-defraudada/higgsfield/sello-acta"
    },
    {
     "de": "carpeta",
     "k": 1,
-    "en": 106.83,
+    "en": 113.77,
     "queda": "carpeta"
    }
   ],
@@ -455,8 +454,7 @@
    "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@49.07": -4.0,
    "@003-la-deuda-defraudada/higgsfield/folio-abre@62.43": -0.2,
    "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@75.29": "quitado",
-   "@003-la-deuda-defraudada/higgsfield/e3-09-periodico@75.34": -3.5,
-   "@003-la-deuda-defraudada/higgsfield/sello-acta@102.24": -2.7
+   "@003-la-deuda-defraudada/higgsfield/e3-09-periodico@75.34": -3.5
   }
  },
  "s04": {
@@ -533,7 +531,7 @@
   "ambientes": [
    {
     "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
-    "nivel": 0.193,
+    "nivel": 0.19,
     "desde_beat": "amb0_d"
    }
   ],
@@ -576,7 +574,7 @@
    },
    {
     "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
-    "en": 56.2,
+    "en": 59.7,
     "cat": "mesa",
     "motivo": "una sola hoja después de la palabra del episodio (guion v6)",
     "db": 0.0,
@@ -584,7 +582,7 @@
    },
    {
     "nombre": "@003-la-deuda-defraudada/higgsfield/e3-01-deuda-golpe-a",
-    "en": 86.5,
+    "en": 80.62,
     "cat": "golpe",
     "motivo": "el clímax: los vales caen como deuda; el único golpe fuerte del episodio, mismo material que la pila del gancho",
     "db": 4
@@ -610,19 +608,19 @@
    {
     "de": "carpeta",
     "k": 0,
-    "en": 63.02,
+    "en": 66.52,
     "queda": "carpeta"
    },
    {
     "de": "sello",
     "k": 0,
-    "en": 69.68,
+    "en": 77.58,
     "queda": "@003-la-deuda-defraudada/higgsfield/sello-acta"
    },
    {
     "de": "carpeta",
     "k": 1,
-    "en": 74.28,
+    "en": 86.72,
     "queda": "carpeta"
    }
   ],
@@ -631,7 +629,7 @@
    "@003-la-deuda-defraudada/higgsfield/folio-abre@4.95": -5.8,
    "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@6.21": -8.2,
    "@003-la-deuda-defraudada/higgsfield/e3-04-vales-cuenta@23.00": -1.2,
-   "@003-la-deuda-defraudada/higgsfield/sello-acta@69.68": -2.9
+   "@003-la-deuda-defraudada/higgsfield/sello-acta@77.58": -1.7
   }
  },
  "s06": {
@@ -696,13 +694,13 @@
    {
     "de": "sello",
     "k": 0,
-    "en": 39.96,
+    "en": 43.68,
     "queda": "@003-la-deuda-defraudada/higgsfield/sello-acta"
    },
    {
     "de": "carpeta",
     "k": 1,
-    "en": 45.04,
+    "en": 52.63,
     "queda": "carpeta"
    },
    {
@@ -713,6 +711,7 @@
    }
   ],
   "ajustes_voz": {
+   "@003-la-deuda-defraudada/higgsfield/sello-acta@43.68": -1.2,
    "@003-la-deuda-defraudada/higgsfield/folio-abre@57.91": -5.7
   }
  },
@@ -770,11 +769,18 @@
     "k": 2,
     "en": 54.15,
     "queda": "@003-la-deuda-defraudada/higgsfield/carta-desdobla"
+   },
+   {
+    "de": "pluma",
+    "k": 0,
+    "en": 67.06,
+    "queda": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio"
    }
   ],
   "ajustes_voz": {
    "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@37.63": -6.2,
-   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@54.15": -2.3
+   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@54.15": -2.3,
+   "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio@67.06": -4.3
   }
  },
  "_biblioteca": {

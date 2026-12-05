@@ -7836,10 +7836,20 @@
       "bytes": 5875599,
       "subido": "2026-12-05"
     },
+    "public/videos/003-la-deuda-defraudada/imagenes/aplanadas/V_BARRAS.jpg": {
+      "sha256": "ed67218c6fbbcc60c2de3967fdfc91c4d911926ec9b20238726c69d535b84b6a",
+      "bytes": 92491,
+      "subido": "2026-12-05"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/aplanadas/V_CHINCHA.jpg": {
       "sha256": "0574cd8ef5306d59d4105c6d0bd803309fdeb66581adcaba415877efcf6f4a54",
       "bytes": 422788,
       "subido": "2026-12-04"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/aplanadas/V_REG16.jpg": {
+      "sha256": "363a9a4a33b1b21814a57e936d90a73a03ccdad4364ccd4804f424f02928cb3d",
+      "bytes": 92631,
+      "subido": "2026-12-05"
     },
     "public/videos/003-la-deuda-defraudada/imagenes/chatgpt-v4/ciclos/aves-chincha/01-reposo.png": {
       "sha256": "cc08ffa7bd4b489492d16cd0fdf7f68d00dd43a56fbfd6b7188fd40cf3be9a7b",

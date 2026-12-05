@@ -41,8 +41,40 @@ EP.cam = {"x": EP.x(1852) - 60, "y": 820, "escala": 0.95}
 EP.cursor = 1852
 
 # Re-bandeo del corcho (arbitraje visual C12): cada escena tiene su hoja, con su base y sus filas; las bases se separan lo bastante para que la hoja
-# vieja no entre en cuadro cuando la cámara muestra la nueva. s00 queda donde estaba (filas YP…Y4); s01 ≈ 2500, s02 ≈ 4900, s03 ≈ 6900, s04 ≈ 8900,
-# s05 ≈ 11800, s06 ≈ 13300, s07 ≈ 14800. El constructor ya no mueve piezas de una escena por culpa de otra.
+# vieja no entre en cuadro cuando la cámara muestra la nueva. s00 queda donde estaba (filas YP…Y4); s01 en tres hojas (2500, 4300, 6000), s02 en dos (7800, 9550), s03 en tres (11200, 12500, 13800), s04 ≈ 15500 (A13, 5 dic.),
+# s05 ≈ 18400, s06 ≈ 19900, s07 en tres (21400, 23000, 24500). El constructor ya no mueve piezas de una escena por culpa de otra.
+def negro(S, t0, t1, lineas, fuente=None, size=110, letra="libro", clase="cita", y=None):
+    """A7 (NIVEL_EP1, regla G11 de Gerson): la oración importante va UNA vez, sobre negro, centrada en 960 × 540 y grande (96-120 px), lo que
+    la voz tarde en decirla (2-3 s como mínimo), y no vuelve a la mesa. `fuente`: la referencia, una línea chica debajo, en el mismo eje."""
+    n = len(lineas) if isinstance(lineas, list) else 1
+    yt = y if y is not None else 540 - (n - 1) * size * 0.55 - (40 if fuente else 0)
+    S.encima.append({"tipo": "velo", "color": "#0b0a09", "x": 960, "y": 540, "en": round(t0, 2), "sale": round(t1, 2), "entra": "aparece", "dura": 0.3, "fija": True, "opacidad": 1})
+    S.encima.append({"tipo": "texto", "texto": lineas, "x": 960, "y": round(yt), "w": 1800, "size": size, "color": "papel", "fuente": letra, "fija": True, "negrita": True,
+                     "en": round(t0 + 0.2, 2), "sale": round(t1, 2), "clase": clase})
+    if fuente:
+        S.encima.append({"tipo": "texto", "texto": fuente, "x": 960, "y": round(yt + n * size * 0.55 + 110), "w": 1500, "size": 32, "color": "ocre", "fuente": "mono", "fija": True,
+                         "en": round(t0 + 0.4, 2), "sale": round(t1, 2), "clase": "fuente"})
+    return round(t1, 2)
+
+
+# casillas sobre el fondo oscuro de la foto (el comprobador de contraste mide el texto contra ese fondo): llenas en papel, vacías en gris tinta
+PAPEL_C, VACIA = "#ede4d3", "#4a4239"
+LLENA = PAPEL_C    # [Gerson] pregunta abierta: ¿las casillas de culpa (16 y 65) en rojo de culpa o sin rojo? Provisional: sin rojo (arbitraje, pregunta 4); se cambia aquí
+
+
+def casillas(x0, y0, n, llenas, en, lado=56, paso=66, por_fila=None, cada=0.03, color=None):
+    """M3 sin motor nuevo: N casillas de verdad (capas `caja` de la ventana), M llenas; la proporción es exacta porque cada casilla mide lo mismo.
+    Se llenan una tras otra desde `en` (`cada` s). `por_fila`: la cuadrícula (10 para la de 10 × 10)."""
+    fila = por_fila or n
+    out = []
+    for i in range(n):
+        x, y = x0 + (i % fila) * paso, y0 + (i // fila) * paso
+        out.append({"tipo": "caja", "x": x, "y": y, "w": lado, "h": lado, "color": VACIA, "en": round(en - 0.4, 2), "entra": "aparece", "dura": 0.3})
+        if i < llenas:
+            out.append({"tipo": "caja", "x": x, "y": y, "w": lado, "h": lado, "color": color or LLENA, "en": round(en + i * cada, 2), "entra": "aparece", "dura": 0.15})
+    return out
+
+
 def hoja(base):
     """Las cuatro filas de una hoja (retratos y sujetos / objetos y datos / lo que cuelga después / lo último)."""
     return base, base + 280, base + 530, base + 780
@@ -64,10 +96,11 @@ S.mod("CARP", "aprueba ese reclamo", desfase=0.5, sello={"texto": "APROBADO", "e
 S.hito("h-aprobacion-novoa", "aprueba ese reclamo", barra=None, etiqueta=False)    # C01: la cifra no está en el riel del gancho; el hito de la ESC 3 la ancla a la voz
 S.pz("PED", "tira", 1852, 620, Y3, 300, "mucho más de lo pedido", desfase=0.1, texto="LO PEDIDO", tam=28, rot=-1)
 S.fl("PED", "CARP", "dinero", "MÁS DE LO PEDIDO", "mucho más de lo pedido", desfase=0.5, foco=6.0)
-S.pz("PREG", "ficha", 1851, -420, Y3, 520, "Cómo se infló la deuda", desfase=0.0, titulo="¿CÓMO SE INFLÓ LA DEUDA?", texto="JUSTO CUANDO HABÍA CON QUÉ PAGARLA", sub="LA PREGUNTA DEL EPISODIO", tam=32, filete="#b3261e", rot=-1.2)
-S.plano(A("Cómo se infló la deuda") - 0.2, ["PREG"], emax=1.35, dura=1.0, motivo="la pregunta, sola y en foco, después del caso")
-S.pz("SACO", "recorte", 1852, 660, Y2 - 40, 170, "había con qué pagarla", src=UT + "saco-guano-abierto.png", prop=prop(UT + "saco-guano-abierto.png"), z=60, rot=-3, cam=False)
-S.fl("SACO", "CARP", "dinero", "", "había con qué pagarla", desfase=0.5, foco=5.0)
+# A7 (G11): la pregunta central va una sola vez, sobre negro y en grande, mientras la voz la dice; ya no queda como ficha en el corcho (PREG salió)
+t_preg = negro(S, S.A("Cómo se infló la deuda") - 0.15, max(S.F("con qué pagarla") + 0.35, S.A("Cómo se infló la deuda") + 3.0),
+               ["¿Cómo se infló la deuda", "justo cuando había con qué pagarla?"], size=100, clase="cita")
+S.pz("SACO", "recorte", 1852, 660, Y2 - 40, 170, "había con qué pagarla", en=round(t_preg + 0.2, 2), motivo="espera a que se vaya el negro de la pregunta (A7)", src=UT + "saco-guano-abierto.png", prop=prop(UT + "saco-guano-abierto.png"), z=60, rot=-3, cam=False)
+S.fl("SACO", "CARP", "dinero", "", "había con qué pagarla", en=round(t_preg + 0.7, 2), motivo="espera al saco", foco=5.0)
 S.hito("h-saldo-1851", "pasó de cinco")
 S.pz("PILA51", "recorte", 1851, 200, Y4, 170, "pasó de cinco", src=UT + "pila-vales.png", prop=prop(UT + "pila-vales.png"), z=50, cam=True)
 S.pz("T51", "tira", 1851, 200, Y4 + 150, 300, "pasó de cinco", desfase=0.3, texto="1851 · 5 MILLONES DE PESOS", tam=26, rot=-1)
@@ -81,7 +114,9 @@ S.cierra()
 
 
 # ══════════ s01 · papeles viejos ══════════
-YP, Y2, Y3, Y4 = 2500, 2780, 3550, 3800    # la ventana de Chincha tiene su banda (y = 3200) entre la fila de objetos y la de lo que cuelga
+YP, Y2 = 2500, 2780            # hoja A (los papeles viejos y el guano); la ventana de Chincha tiene su banda (y = 3200) debajo
+HB0, HB1, HB2 = 4300, 4580, 4850   # hoja B (la ley, el expediente, el vale y Midas)
+HC0, HC1, HC2 = 6000, 6300, 6600   # hoja C (Echenique, sus gastos y el testigo Clay): A13, una hoja por idea; ninguna pasa de 6 carteles a la vista
 S = Esc("s01", "I · por qué justo entonces: el guano y la ley", 3, "de «el guano resolvió las deudas» a «el guano les puso precio a unos papeles que no valían nada, y el gobierno que iba a aprobarlos lo presidía un hombre con gastos que no podía cubrir»",
         "retorno con cambio: la cámara entra en el folio polvoriento del gancho; el mundo de Chincha es una foto con figuras que actúan (§25.3); el reloj de bolsillo sobre la carpeta se queda en el corcho para la ESC 3 y la ESC 5; hoja propia (C12)")
 A = S.A
@@ -99,34 +134,39 @@ fin_brazos, sig_brazos = EP.respiro(S.s, "sometidos a trabajo forzoso")
 chi = [cv] + [PZ.figura(a, x, 960, 400, A("muchos brazos") + 0.2 + 0.3 * i, semilla=i + 1, z=0.3) for i, (a, x) in enumerate((("chino-carga", 560), ("esclavizado-barreta", 940), ("trabajador-barreta", 1300), ("preso-carretilla", 1650)))]
 # C23 + M11: la ventana lleva el sello RECREACIÓN (en su marco y en el riel de cuadro) y la cámara se queda quieta mientras las figuras actúan
 S.ventana("V_CHINCHA", 1849, 700, "LAS ISLAS DE CHINCHA", chi, "muchos brazos", sig_brazos - 0.2, y=3200, rot="RECREACIÓN · CHINCHA, EL GUANO", recreacion=True)
+# A6: el cursor lleva solo el año; el lugar va DEBAJO de la línea, con su ícono, mientras la cámara está dentro de la foto (fuente: CHINCHA, Cancino 1950)
+S.rotulo_abajo(1849, "ISLAS DE CHINCHA", S.A("muchos brazos"), sig_brazos - 0.2, iconos=[UT + "saco-guano-abierto.png"], fila=0, ancla="der")
 S.hito("h-arreglo-londres", barra=None)
-S.pz("DEUDAINT", "tira", 1850, -380, Y3, 520, "la deuda interna", texto=["DEUDA INTERNA:", "LA QUE EL ESTADO TENÍA CON GENTE DEL PAÍS"], tam=28, rot=-1)
+S.pz("DEUDAINT", "tira", 1850, -380, HB2, 520, "la deuda interna", texto=["DEUDA INTERNA:", "LA QUE EL ESTADO TENÍA CON GENTE DEL PAÍS"], tam=28, rot=-1)
 S.hito("h-ley-consolidacion", barra=None)
-S.pz("LEY", "ficha", 1850, 80, YP, 380, "para ordenar la deuda interna", desfase=0.2, titulo="16 DE MARZO DE 1850", texto="LEY DE CONSOLIDACIÓN", sub="Q, P. 170, N. 111", tam=28, rot=-1)
-foto(S, "CASTILLA", "castilla", 1850, 520, YP, "Ramón Castilla", pie="CASTILLA · 1845-1851", w=200, rot=2)
-S.pz("EXPED", "ficha", 1850, 40, Y2 + 30, 340, "una carpeta, el expediente", titulo="EXPEDIENTE", texto=["EL RECLAMO, EN UNA CARPETA ATADA"], tam=26, rot=1)
-S.pz("CONSOL", "tira", 1850, 480, Y2 + 30, 560, "se le llamó consolidación", texto=["CONSOLIDAR: REVISAR UN RECLAMO VIEJO", "Y FIJAR CUÁNTO RECONOCE EL ESTADO"], sub="Q, PP. 169-170", tam=26, rot=-1)
-S.pz("PLAZO", "tira", 1850, -380, Y3 + 160, 320, "un plazo oficial", texto="PLAZO OFICIAL", sub="Q, P. 171", tam=28, rot=1)
-S.pz("VALE", "imagen", 1851, -330, Y3 + 20, 300, "entregaba un vale", src=UT + "vale.png", aspecto=asp(UT + "vale.png"), pie="OBLIGACIÓN DEL ESTADO · GANA INTERESES", recreacion=True, rot=-2)
-S.pz("QUIROZ", "foto", 1853, 400, YP, 190, "Alfonso Quiroz", src=QUIROZ, persona="quiroz", origen=1024, pie="ALFONSO QUIROZ", rot=1.5)
+S.pz("LEY", "ficha", 1850, 80, HB0, 380, "para ordenar la deuda interna", desfase=0.2, titulo="16 DE MARZO DE 1850", texto="LEY DE CONSOLIDACIÓN", sub="Q, P. 170, N. 111", tam=28, rot=-1)
+foto(S, "CASTILLA", "castilla", 1850, 520, HB0, "Ramón Castilla", pie="CASTILLA · 1845-1851", w=200, rot=2)
+S.pz("EXPED", "ficha", 1850, 40, HB1, 340, "una carpeta, el expediente", titulo="EXPEDIENTE", texto=["EL RECLAMO, EN UNA CARPETA ATADA"], tam=26, rot=1)
+S.pz("CONSOL", "tira", 1850, 480, HB1, 560, "se le llamó consolidación", texto=["CONSOLIDAR: REVISAR UN RECLAMO VIEJO", "Y FIJAR CUÁNTO RECONOCE EL ESTADO"], sub="Q, PP. 169-170", tam=26, rot=-1)
+S.pz("PLAZO", "tira", 1850, -380, HB2 + 160, 320, "un plazo oficial", texto="PLAZO OFICIAL", sub="Q, P. 171", tam=28, rot=1)
+S.pz("VALE", "imagen", 1851, -330, HB2 + 20, 300, "entregaba un vale", src=UT + "vale.png", aspecto=asp(UT + "vale.png"), pie="OBLIGACIÓN DEL ESTADO · GANA INTERESES", recreacion=True, rot=-2, z=80)
+# C11 (composición: C): el vale entero, masa a la izquierda, y el plazo como contrapeso; la cámara se acerca cuando la voz lo nombra
+S.plano(A("entregaba un vale") - 0.2, ["VALE", "PLAZO"], emax=1.2, dura=1.2, motivo="el vale se ve entero cuando la voz lo nombra (C11)")
+S.pz("QUIROZ", "foto", 1853, 400, HB0, 190, "Alfonso Quiroz", src=QUIROZ, persona="quiroz", origen=1024, pie="ALFONSO QUIROZ", rot=1.5)
 S.expresion("QUIROZ", "neutral")
-S.pz("MIDAS", "tira", 1851, 130, Y3 + 40, 640, "toque de Midas", texto=["«EL TOQUE DE MIDAS DE LA CONSOLIDACIÓN»", "MIDAS: EL REY DEL MITO QUE VOLVÍA ORO LO QUE TOCABA"], sub="Q, P. 170", tam=26, rot=1)
+S.pz("MIDAS", "tira", 1851, 130, HB2 + 40, 640, "toque de Midas", texto=["«EL TOQUE DE MIDAS DE LA CONSOLIDACIÓN»", "MIDAS: EL REY DEL MITO QUE VOLVÍA ORO LO QUE TOCABA"], sub="Q, P. 170", tam=26, rot=1)
 S.hito("h-echenique-asume", barra=None)
-foto(S, "ECH1", "echenique", 1851, 1060, Y3 + 20, "asumió la presidencia José Rufino Echenique", desfase=0.2, pie="ECHENIQUE", w=200, rot=-1.5)   # el presidente de la hoja de esta escena (el del gancho, ECH0, queda en su hoja)
-S.pz("CARGO_E", "tira", 1851, -140, Y2 + 150, 330, "asumió la presidencia José Rufino Echenique", desfase=0.3, texto="PRESIDENTE · 1851-1855", sub="Q, P. 551", tam=26, rot=-1)
-S.pz("GASTO", "ficha", 1851, 660, Y2 + 100, 380, "había gastado en la elección", titulo="GASTÓ EN LA ELECCIÓN", texto="MÁS DE LO QUE PODÍA GANAR COMO PRESIDENTE", sub="Q, P. 168, N. 108", tam=26, rot=1)
+foto(S, "ECH1", "echenique", 1851, 1060, HC0, "asumió la presidencia José Rufino Echenique", desfase=0.2, pie="ECHENIQUE", w=200, rot=-1.5)   # el presidente de la hoja de esta escena (el del gancho, ECH0, queda en su hoja)
+S.pz("CARGO_E", "tira", 1851, -300, HC0 + 30, 330, "asumió la presidencia José Rufino Echenique", desfase=0.3, texto="PRESIDENTE · 1851-1855", sub="Q, P. 551", tam=26, rot=-1)
+S.pz("GASTO", "ficha", 1851, 280, HC0 + 10, 380, "había gastado en la elección", titulo="GASTÓ EN LA ELECCIÓN", texto="MÁS DE LO QUE PODÍA GANAR COMO PRESIDENTE", sub="Q, P. 168, N. 108", tam=26, rot=1)
 S.hito("h-testimonio-clay", barra=None)
-foto(S, "CLAY", "clay", 1851, 700, Y3 + 40, "Randolph Clay", pie="CLAY · DIPLOMÁTICO EE. UU.", w=190, rot=-1.5)     # C03: testigo, sin bando
-S.pz("CASAS", "ficha", 1851, 330, Y3 + 400, 400, "los comerciantes que vendían el guano", titulo="CASAS DEL GUANO", texto="VENDEN EL GUANO Y ADELANTAN DINERO", sub="Q, PP. 164-168", tam=26, rot=1)
-S.pz("CITA_C", "tira", 1851, 700, Y3 + 400, 600, "préstamos personales", desfase=0.5, texto=["«ASEGURAR LA INFLUENCIA DEL NUEVO PRESIDENTE", "MEDIANTE PRÉSTAMOS PERSONALES»"], sub="CLAY, 8 DE FEB. DE 1851", ref="Q, P. 168", tam=24, rot=-1)
+foto(S, "CLAY", "clay", 1851, 1060, HC1 + 40, "Randolph Clay", pie="CLAY · DIPLOMÁTICO EE. UU.", w=190, rot=-1.5)     # C03: testigo, sin bando
+S.pz("CASAS", "ficha", 1851, 80, HC2, 400, "los comerciantes que vendían el guano", titulo="CASAS DEL GUANO", texto="VENDEN EL GUANO Y ADELANTAN DINERO", sub="Q, PP. 164-168", tam=26, rot=1)
+S.pz("CITA_C", "tira", 1851, 640, HC2, 600, "préstamos personales", desfase=0.5, texto=["«ASEGURAR LA INFLUENCIA DEL NUEVO PRESIDENTE", "MEDIANTE PRÉSTAMOS PERSONALES»"], sub="CLAY, 8 DE FEB. DE 1851", ref="Q, P. 168", tam=24, rot=-1)
 S.cuenta("h-arreglo-londres", "h-testimonio-clay", ancla="asumió la presidencia José Rufino Echenique")
-S.plano(S.fin - 3.4, ["VALE", "CLAY", "ECH1"], emax=1.0, dura=1.4, peso="solemne", motivo="cierra la escena (≤ 4 s): el vale, el testigo y el presidente con gastos, medio plano de tres piezas contiguas de la misma fila")
+S.plano(S.fin - 3.4, ["ECH1", "GASTO", "CLAY"], emax=1.0, dura=1.4, peso="solemne", motivo="cierra la escena (≤ 4 s) en su hoja C: el presidente, sus gastos y el testigo (composición: C)")
 S.rotulos = []
 S.cierra()
 
 
 # ══════════ s02 · los dos huecos de la ley ══════════
-R0, R1, R2, R3, R4 = 4900, 5150, 5400, 5650, 6020
+R0, R1, R2 = 7800, 8050, 8300        # hoja 1: la idea buena y sus dos huecos
+R3, R4 = 9550, 9920                   # hoja 2: las cuatro manos y la palabra CORRUPCIÓN (A13: cambio de hoja en vez de 8 carteles a la vista)
 S = Esc("s02", "I · por qué justo entonces: los dos huecos", 2, "de «pagar las deudas es una buena idea» a «una buena idea con dos huecos, y lo que entró por ellos tiene un nombre: corrupción»",
         "una idea por cuadro; los carteles de la idea buena salen antes de que entren las dos llaves; las cuatro manos son cuatro siluetas en una fila, una por palabra, con la carpeta que viaja (C10)")
 A = S.A
@@ -145,6 +185,13 @@ XM = (-540, -180, 180, 540)
 S.pz("M1", "foto", 1851, XM[0], R3, 200, "Algunos capitalistas", desfase=0, src=RT + "medallon-silueta-civil-1830.png", persona="silueta-civil-1830", rot=-1.5)
 S.pz("M4", "foto", 1851, XM[3], R3, 200, "ciertos funcionarios", desfase=0, src=SIL + "medallon-silueta-rivas-saluda.png", persona="silueta-rivas-saluda", origen=940, rot=1.5)
 S.fl("M1", "M4", "favor", "", "ciertos funcionarios", desfase=0.3, foco=6.0)
+# cuadros del 5 dic.: de «Algunos capitalistas» a «Alguien lo vendía» (≈ 20 s) la cámara abarcaba la hoja del especulador y la de las manos a la vez
+# (1250 px de alto: un plano de mapa con letra ilegible). Cambio de hoja (A13): lo de la hoja 1 sale y la cámara se queda con las dos manos
+for _pid in ("LEY2", "HUECO1", "HUECO2", "ESPEC", "PLATA"):
+    S.quita(_pid, round(A("Algunos capitalistas") - 0.2, 2))
+S.quita("SELLO2", round(A("Algunos capitalistas") + 0.6, 2))   # el sello pide 2 s de lectura: sale ya en el viaje de la cámara
+S.plano(A("Algunos capitalistas") - 0.1, ["M1", "M4"], emax=1.0, dura=1.2, peso="pesado", motivo="cambio de hoja: las dos manos de la comisión y del funcionario")
+S.plano(A("ciertos funcionarios") + 0.4, ["M1", "M4"], emax=1.0, dura=0.9, peso="pesado", motivo="se queda con las dos manos: la toma automática volvía al sello que ya salió y quedaba a 0,6")
 S.mod("M1", "Alguien lo vendía barato", desfase=0, pie="VENDE")
 S.pz("M2", "foto", 1851, XM[1], R3, 200, "otro lo compraba", desfase=0, src=SIL + "medallon-silueta-coz-erguido.png", persona="silueta-coz-erguido", origen=940, pie="COMPRA", rot=1)
 S.pz("M3", "foto", 1851, XM[2], R3, 200, "un tercero movía el expediente", desfase=0, src=SIL + "medallon-silueta-saco-entrega.png", persona="silueta-saco-entrega", origen=946, pie="MUEVE", rot=-1)
@@ -161,58 +208,64 @@ S.pz("VALE2", "recorte", 1851, XM[1] - 195, R3 + 140, 120, "otro lo compraba", d
 S.pz("EJEMPLO", "tira", 1851, 0, R3 + 250, 420, "Alguien lo vendía barato", desfase=0.4, texto="EJEMPLO DE RECORRIDO", sub="RECONSTRUCCIÓN", ref="Q, PP. 170-171", tam=24, rot=0)
 S.plano(A("Alguien lo vendía barato") - 0.2, ["M1", "M2", "M3", "M4"], emax=1.0, dura=1.2, peso="pesado", motivo="la cámara abarca las cuatro manos: vende, compra, mueve, aprueba")
 S.pz("CORR", "ficha", 1851, 0, R4, 520, "corrupción", titulo="CORRUPCIÓN", texto=["FUNCIONARIOS COLUDIDOS CON INTERESES PRIVADOS"], ref="Q, P. 38", tam=28, rot=-1)
-S.plano(S.fin - 3.8, ["LEY2", "HUECO1", "HUECO2", "CORR"], emax=0.7, dura=1.3, peso="solemne", motivo="cierra la sección I (≤ 4 s): el corcho con la ley, sus dos huecos y la palabra")
+S.plano(S.fin - 3.8, ["M1", "M2", "M3", "M4", "CORR"], emax=0.9, dura=1.3, peso="solemne", motivo="cierra la sección I (≤ 4 s): las cuatro manos y la palabra (antes abarcaba de la ley a CORR, 2100 px: ilegible en los cuadros del 5 dic.)")
 S.rotulos = []
 S.cierra()
 
 
 # ══════════ s03 · el expediente de Novoa ══════════
-YP, Y2, Y3, Y4 = hoja(6900)
+YP, Y2, _, _ = hoja(11200)          # hoja 1: Novoa, la hacienda, Elías y lo pedido
+HA0, HA1 = 12500, 12920             # hoja 2: lo aprobado, la cuenta y lo recibido (los tres importes juntos)
+HT0 = 13800                         # hoja 3: Torrico y las cartas de Elías
 S = Esc("s03", "II · el expediente de Novoa", 5, "de «así funcionaba» a «así se aprobó un reclamo que el presidente había dado por vencido, y lo que la reclamante recibió fue una parte chica»",
         "el caso del gancho con nombres y cifra; el acta de Novoa se llena con la voz y se sella CONTINÚA; el único silencio del episodio (2 s) deja la cifra sola, en foco y a 60 px (C15)")
 A = S.A
+# el caso es de 1852 y las cartas de Elías de 1853: cada pieza lleva su año (el cursor marcaba 1854 mientras se contaba 1852); su dx compensa el
+# cambio de año para que la hoja quede donde estaba. Solo ABOL (la abolición) queda en 1854.
 S.hito("h-reclamo-novoa", "Ignacia Novoa de Arredondo", barra=None)
-foto(S, "NOVOA", "novoa", 1854, 1350, YP + 40, "Ignacia Novoa de Arredondo", pie="IGNACIA NOVOA DE ARREDONDO", w=210, rot=-1.5)
-S.pz("HACIENDA", "tira", 1854, 0, YP + 20, 340, "una hacienda expropiada", texto="RECLAMO POR UNA HACIENDA EXPROPIADA", ref="Q, P. 171, N. 112", tam=26, rot=1)
+foto(S, "NOVOA", "novoa", 1852, 1830, YP + 40, "Ignacia Novoa de Arredondo", pie="IGNACIA NOVOA DE ARREDONDO", w=210, rot=-1.5)
+S.pz("HACIENDA", "tira", 1852, 480, YP + 20, 340, "una hacienda expropiada", texto="RECLAMO POR UNA HACIENDA EXPROPIADA", ref="Q, P. 171, N. 112", tam=26, rot=1)
 S.plano(A("Ignacia Novoa de Arredondo") - 0.3, ["NOVOA", "HACIENDA"], emax=1.2, dura=1.2, peso="pesado", motivo="la escena abre en su hoja: Novoa y su hacienda (C13)")
-S.pz("QUIN", "ficha", 1854, 520, YP, 380, "quinientas personas esclavizadas", titulo="500 PERSONAS ESCLAVIZADAS", texto="CONTADAS ENTRE LOS BIENES DE LA HACIENDA", ref="Q, P. 171", tam=28, rot=-1)   # C06 y C17: sin rojo y no se retira
+S.pz("QUIN", "ficha", 1852, 1000, YP, 380, "quinientas personas esclavizadas", titulo="500 PERSONAS ESCLAVIZADAS", texto="CONTADAS ENTRE LOS BIENES DE LA HACIENDA", ref="Q, P. 171", tam=28, rot=-1)   # C06 y C17: sin rojo y no se retira
 S.foco("QUIN", "quinientas personas esclavizadas")
 S.plano(A("quinientas personas esclavizadas") - 0.2, ["QUIN"], emax=1.2, dura=1.0, peso="solemne", motivo="lo humano, quieto y solo en cuadro (C17)")
 S.hito("h-abolicion", "se abolió recién en mil ochocientos cincuenta y cuatro", barra=None)
 S.pz("ABOL", "ficha", 1854, 1010, YP + 0, 400, "se abolió recién en mil ochocientos cincuenta y cuatro", titulo="3 DE DICIEMBRE DE 1854", texto="HUANCAYO · SE ABOLE LA ESCLAVITUD", ref="Q, P. 181", tam=26, rot=-1)
 # C02: el retrato de Elías (con su banda histórica; decisión de Gerson pendiente, provisional: se deja) llega cuando la voz dice su nombre
-foto(S, "ELI1", "elias", 1854, -480, YP + 30, "El intermediario era Domingo Elías", pie="DOMINGO ELÍAS · CAPITALISTA", w=210, rot=1.5)
-S.pz("PEDIDO", "ficha", 1854, 150, Y2 + 120, 400, "entre quinientos mil y seiscientos mil", titulo="PEDIDO", texto="500 000 - 600 000 PESOS", ref="Q, P. 171", tam=28, rot=-1)
+foto(S, "ELI1", "elias", 1852, 0, YP + 30, "El intermediario era Domingo Elías", pie="DOMINGO ELÍAS · CAPITALISTA", w=210, rot=1.5)
+S.pz("PEDIDO", "ficha", 1852, 630, Y2 + 120, 400, "entre quinientos mil y seiscientos mil", titulo="PEDIDO", texto="500 000 - 600 000 PESOS", ref="Q, P. 171", tam=28, rot=-1)
 S.equivale("PEDIDO", "≈ 46-65 MILLONES DE SOLES DE HOY*", "entre quinientos mil y seiscientos mil pesos", nota="larga", nota_tam=18)   # C18: la nota, a 18 px (decisión de Gerson pendiente; provisional)
 S.plano(A("entre quinientos mil y seiscientos mil") - 0.2, ["PEDIDO", "PEDIDO_SOLES"], emax=1.3, dura=1.0, peso="pesado", motivo="el pedido y su equivalencia en soles, juntos y con la nota legible (C18)")
 # C07: COMIS sale (la comisión sigue en la voz y en fuentes.md): con ella s03 pasaba de 10 rótulos en 60 s; el árbitro pedía fusionarla en PEDIDO si hacía falta, pero la voz la dice antes que el pedido
 S.plano(A("no había cumplido el plazo oficial") - 0.2, ["FUERA", "RELOJ", "ECH0", "ELI0"], emax=1.0, dura=0.12, peso="tenso", motivo="corte duro de vuelta al gancho: el plazo vencido de la ESC 0 (C16; el pan de ≈ 6000 px no cabe en 1,6 s: se corta)")
-S.pz("APR", "ficha", 1854, 100, Y3 + 120, 650, "novecientos cuarenta y ocho mil quinientos", desfase=0.2, titulo="APROBADO", texto="948 500 PESOS EN VALES", ref="Q, P. 171", tam=60, filete="#b3261e", rot=1)
+S.pz("APR", "ficha", 1852, 580, HA0, 650, "novecientos cuarenta y ocho mil quinientos", desfase=0.2, titulo="APROBADO", texto="948 500 PESOS EN VALES", ref="Q, P. 171", tam=60, filete="#b3261e", rot=1)
 S.hito("h-aprobacion-novoa", "novecientos cuarenta y ocho mil quinientos", barra=None)   # C01: el hito de la ESC 3, anclado a la cifra
 S.foco("APR", "novecientos cuarenta y ocho mil quinientos")
 S.plano(A("novecientos cuarenta y ocho mil quinientos") - 0.2, ["APR"], emax=1.6, dura=0.12, peso="solemne", motivo="corte duro desde el gancho a la cifra, sola y a 60 px, antes del silencio de 2 s (C15)")
-S.pz("VECES", "tira", 1854, 760, Y3 + 130, 560, "una vez y media", texto=["1,58 VECES 600 000", "1,90 VECES 500 000"], sub="CÁLCULO NUESTRO", tam=26, rot=-1)
-foto(S, "TORR", "torrico", 1854, -430, Y3 + 120, "Juan Crisóstomo Torrico", pie="TORRICO · MINISTRO", w=200, bando="investigado", rot=-1.5)
+S.pz("VECES", "tira", 1852, 1240, HA0 + 10, 560, "una vez y media", texto=["1,58 VECES 600 000", "1,90 VECES 500 000"], sub="CÁLCULO NUESTRO", tam=26, rot=-1)
+foto(S, "TORR", "torrico", 1852, 50, HT0, "Juan Crisóstomo Torrico", pie="TORRICO · MINISTRO", w=200, bando="investigado", rot=-1.5)
 S.hito("h-intervencion-torrico", "Juan Crisóstomo Torrico", barra=None)
-S.pz("INTERV", "tira", 1854, -430, Y3 + 360, 360, "le aseguró a Novoa", desfase=0.3, texto=["SOLO CON SU INTERVENCIÓN", "PODÍA APROBARSE"], ref="Q, P. 171", tam=24, rot=1)
+S.pz("INTERV", "tira", 1852, 50, HT0 + 240, 360, "le aseguró a Novoa", desfase=0.3, texto=["SOLO CON SU INTERVENCIÓN", "PODÍA APROBARSE"], ref="Q, P. 171", tam=24, rot=1)
 S.hito("h-primera-carta-elias", "publicó dos cartas a Echenique", barra=None)
-S.pz("PERIO", "recorte", 1854, 0, Y4 + 180, 260, "publicó dos cartas a Echenique", src=UT + "periodico.png", prop=prop(UT + "periodico.png"), z=55, rot=-3, cam=False)
-S.pz("AGOSTO", "tira", 1854, 470, Y4 + 180, 440, "publicó dos cartas a Echenique", desfase=0.3, texto="AGOSTO DE 1853 · DOS CARTAS A ECHENIQUE", sub="RECREACIÓN", ref="Q, P. 172, N. 114", tam=24, rot=1)
+S.pz("PERIO", "recorte", 1853, 540, HT0 + 330, 260, "publicó dos cartas a Echenique", src=UT + "periodico.png", prop=prop(UT + "periodico.png"), z=55, rot=-3, cam=False)
+S.pz("AGOSTO", "tira", 1853, 1010, HT0 + 330, 440, "publicó dos cartas a Echenique", desfase=0.3, texto="AGOSTO DE 1853 · DOS CARTAS A ECHENIQUE", sub="RECREACIÓN", ref="Q, P. 172, N. 114", tam=24, rot=1)
 S.hito("h-segunda-carta-elias", "En la segunda contó el caso de Novoa", barra=None)
-S.pz("CARTA2", "tira", 1854, 420, Y4 + 380, 440, "En la segunda contó el caso de Novoa", texto="CARTA DEL 16 DE AGOSTO DE 1853", ref="Q, N. 112", tam=26, rot=-1)
-S.pz("RECIB", "ficha", 1854, 980, Y4 + 180, 420, "ciento ochenta mil pesos", titulo="NOVOA RECIBIÓ", texto="PROBABLEMENTE ≈ 180 000 EN VALES", ref="Q, N. 113", tam=28, rot=1)
-# M1 y M2: el acta lleva su cargo con su etiqueta, y cada dato con la suya (PEDÍA, SE APROBÓ, RECIBIÓ); Novoa no es investigada ni denunciante: sin bando
+S.pz("CARTA2", "tira", 1853, 960, HT0 + 530, 440, "En la segunda contó el caso de Novoa", texto="CARTA DEL 16 DE AGOSTO DE 1853", ref="Q, N. 112", tam=26, rot=-1)
+S.pz("RECIB", "ficha", 1852, 580, HA1, 420, "ciento ochenta mil pesos", titulo="NOVOA RECIBIÓ", texto="PROBABLEMENTE ≈ 180 000 EN VALES", ref="Q, N. 113", tam=28, rot=1)
+# A4/A14 (nivel Ep. 1): el acta responde las tres preguntas (qué hizo, cuánto se llevó, qué le pasó), con la fe del Escribano (fe_nivel_ep1_2026-12-05 §1.1);
+# Novoa no es investigada ni denunciante: sin bando. [Gerson] sello: CONTINÚA o SIN DATO EN EL LIBRO (el Escribano recomienda lo segundo si el Ep. 4 no la retoma)
 S.acta(A("no hizo nada para llevar a juicio") - 4.2, None, "EL RECLAMO DE NOVOA", MED("novoa"),
-       [("NOMBRE", "IGNACIA NOVOA DE ARREDONDO"), ("PEDÍA", "500 000 A 600 000 PESOS"), ("SE APROBÓ", "948 500 PESOS EN VALES"), ("RECIBIÓ", "PROBABLEMENTE ≈ 180 000"), ("FUENTE", "QUIROZ, PP. 171-172")],
-       sello="CONTINÚA", cargo="RECLAMANTE · 1852")
-S.plano(S.fin - 3.4, ["PEDIDO", "APR", "RECIB"], emax=1.0, dura=1.4, peso="solemne", motivo="cierra la escena (≤ 4 s): se releen los tres importes a la vez (pedido, aprobado y recibido)")
+       [("NOMBRE", "IGNACIA NOVOA DE ARREDONDO"), ("CARGO Y AÑOS", "RECLAMANTE, SIN CARGO · 1852"), ("QUÉ HIZO", "RECLAMÓ POR UNA HACIENDA EXPROPIADA"),
+        ("CUÁNTO DINERO SE LLEVÓ", "APROBADOS 948 500 EN VALES · COBRÓ PROB. ≈ 180 000"), ("QUÉ LE PASÓ", "SEGÚN ELÍAS, SE APROBÓ SIN CUMPLIR EL PLAZO OFICIAL"),
+        ("FUENTE", "QUIROZ, PP. 171-172, N. 112-113")], sello="CONTINÚA")
+S.plano(S.fin - 3.4, ["APR", "VECES", "RECIB"], emax=1.0, dura=1.4, peso="solemne", motivo="cierra la escena (≤ 4 s): se releen los tres importes a la vez (pedido, aprobado y recibido)")
 S.rotulos = []
 S.cierra()
 
 
 # ══════════ s04 · «me los firmara de preferencia» ══════════
-Ya, Yb, Yc, Yd = 8900, 9150, 9400, 9650          # hoja propia (C12): el corcho sigue creciendo hacia abajo
-S = Esc("s04", "II · las cartas de La Fuente y el grabado", 4, "de «¿quiénes más?» a «los coroneles, el suegro y un grabado de Lima que retrató a Torrico»",
+Ya, Yb, Yc, Yd = 15500, 15750, 16000, 16250          # hoja propia (C12): el corcho sigue creciendo hacia abajo
+S = Esc("s04", "II · las cartas de La Fuente y el grabado", 3, "de «¿quiénes más?» a «los coroneles, el suegro y un grabado de Lima que retrató a Torrico»",
         "cada carta es un papel; las citas textuales van iluminadas dentro de la carta; la secuencia de los gallinazos es la pieza grande de la escena (transición de 8 s y después el recorrido hasta el cigarro)")
 A = S.A
 foto(S, "LF", "la-fuente", 1853, -300, Ya, "Antonio Gutiérrez de la Fuente", pie="LA FUENTE · MARISCAL", w=210, bando="investigado", rot=-1.5)
@@ -220,32 +273,46 @@ S.pz("ACUS", "tira", 1853, 130, Ya, 380, "acusado de conspiración y de apropiar
 S.pz("PECU", "tira", 1853, 560, Ya, 520, "apropiarse de fondos públicos", desfase=0.4, texto=["PECULADO: APROPIARSE DE LOS", "FONDOS PÚBLICOS QUE UNO ADMINISTRA"], ref="DLE", tam=24, rot=-1)
 S.pz("VUELVE", "tira", 1853, 130, Yb - 40, 420, "regresó al gobierno", texto="VOLVIÓ AL GOBIERNO", ref="Q, PP. 158 Y 174", tam=26, rot=1)
 foto(S, "MEND", "mendiburu", 1853, -300, Yb + 40, "Manuel de Mendiburu", pie="MENDIBURU · HACIENDA", w=200, rot=1.5)
-S.pz("ENERO", "ficha", 1853, 500, Yb + 20, 400, "le escribió al ministro de Hacienda", titulo="LIMA · 7 DE ENERO DE 1852", texto="CARTA AL MINISTRO", ref="Q, P. 174, N. 121", tam=26, rot=-1)
+S.pz("ENERO", "ficha", 1852, 740, Yb + 20, 400, "le escribió al ministro de Hacienda", titulo="LIMA · 7 DE ENERO DE 1852", texto="CARTA AL MINISTRO", ref="Q, P. 174, N. 121", tam=26, rot=-1)
 S.hito("h-carta-la-fuente-enero", "le escribió al ministro de Hacienda", barra=None)
-S.pz("VALES98", "imagen", 1853, 1000, Yb, 300, "eran de otros dos hombres", src=UT + "vale.png", aspecto=asp(UT + "vale.png"), recreacion=True, ref="Q, N. 121", rot=2)
-S.pz("PREFER", "tira", 1853, 130, Yc, 640, "me los firmara de preferencia", texto="«ME LOS FIRMARA DE PREFERENCIA»", sub="U.: USTED", ref="Q, P. 174, N. 121", tam=28, filete="#b3261e", rot=-1)
+S.pz("VALES98", "imagen", 1852, 1240, Yb, 300, "eran de otros dos hombres", src=UT + "vale.png", aspecto=asp(UT + "vale.png"), recreacion=True, ref="Q, N. 121", rot=2)
+# A7 (G11): la cita central del episodio, una sola vez, sobre negro y en grande; la s07 la recoge («firmar "de preferencia"»). Ya no es tira (PREFER salió)
+_, _sig_pref = EP.respiro(S.s, "me los firmara de preferencia")
+negro(S, S.A("me los firmara de preferencia") - 0.15, min(_sig_pref - 0.1, max(S.F("me los firmara de preferencia") + 0.4, S.A("me los firmara de preferencia") + 3.4)),
+      "«…me los firmara de preferencia»", fuente="LA FUENTE A MENDIBURU · ENERO DE 1852 · Q, PP. 174-175, N. 121", size=108)   # fe §4.2
 S.hito("h-carta-la-fuente-junio", "En junio le escribió otra vez", barra=None)
-S.pz("JUNIO", "ficha", 1853, 700, Yc, 400, "En junio le escribió otra vez", titulo="LIMA · 3 DE JUNIO DE 1852", texto="SEGUNDA CARTA", ref="Q, P. 175, N. 121", tam=26, rot=1)
-S.pz("PERT", "tira", 1853, 1100, Yc, 600, "me pertenecen a mí exclusivamente", texto="«ME PERTENECEN A MÍ EXCLUSIVAMENTE»", sub="RECREACIÓN", ref="Q, N. 121", tam=24, filete="#b3261e", rot=-1)
+S.pz("JUNIO", "ficha", 1852, 940, Yc, 400, "En junio le escribió otra vez", titulo="LIMA · 3 DE JUNIO DE 1852", texto="SEGUNDA CARTA", ref="Q, P. 175, N. 121", tam=26, rot=1)
+S.pz("PERT", "tira", 1852, 1340, Yc, 600, "me pertenecen a mí exclusivamente", texto="«ME PERTENECEN A MÍ EXCLUSIVAMENTE»", sub="RECREACIÓN", ref="Q, N. 121", tam=24, filete="#b3261e", rot=-1)
+# C31 · mascota (escalón 1; guion ESC 4: «en el respiro de las cartas, el cuervo…»): llega volando a la segunda carta, la mira de lado y se va. No hay ciclo de
+# «quitar el lápiz»: se usa lo que hay (aterriza, espía, se va) y no se inventa una pose
+_rc = S.F("reclamaba como suyo el resto de ese expediente")
+_cj = caja(EP.piezas["JUNIO"][1])
+_cx, _cy = _cj[0] + _cj[2] / 2 + 60, _cj[1] + _cj[3] / 2 - 20
+S.mascota(1, 1, "en el respiro de las cartas, el cuervo aterriza junto a la carta de junio, la espía y se va", "cuervo",
+          PZ.vuelo(_cx + 260, _cy - 170, _cx, _cy, _rc + 0.2, 1.0, "ladeado", alto=60) + [{"en": _rc + 1.4, "x": _cx, "y": _cy, "pose": "espia"}] + PZ.se_va(_cx, _cy, _cx + 300, _cy - 200, _rc + 2.4, 1.1),
+          alto=60, z=40)
 foto(S, "TRIS", "tristan", 1853, 1400, Yd + 120, "Pío Tristán", pie="PÍO TRISTÁN", w=190, rot=1.5)
 S.pz("T124", "tira", 1853, 1400, Yd + 330, 400, "Pío Tristán", desfase=0.4, texto="124 000 PESOS EN VALES", ref="Q, P. 175", tam=26, rot=-1)
 g0 = A("un grabado de Lima retrató a Torrico en una carroza")
 G_ANCHO, G_Y, G_DX = 1000, Yd + 900, 500
 GR = dict(aspecto=1.778, recreacion=True)
-S.pz("GAL1", "imagen", 1853, G_DX, G_Y, G_ANCHO, "un grabado de Lima retrató a Torrico en una carroza", src=GAL + "gallinazos-1-transicion-8s.mp4", pie="CÁNDIDO · ADEFESIOS · LIMA, 1855 · BNP", ref="Q, P. 159, FIG. 3", libre=True,
+S.pz("GAL1", "imagen", 1855, G_DX - 480, G_Y, G_ANCHO, "un grabado de Lima retrató a Torrico en una carroza", src=GAL + "gallinazos-1-transicion-8s.mp4", pie="CÁNDIDO · ADEFESIOS · 1855", ref="BNP · Q, P. 159, FIG. 3", libre=True,
      video={"desde": 0, "pieHasta": round(g0 + 4.2, 2), "recreacionDesde": round(g0 + 4.2, 2)}, **GR)
-S.pz("GAL2", "imagen", 1853, G_DX, G_Y, G_ANCHO, "un grabado de Lima retrató a Torrico en una carroza", en=round(g0 + 8.0, 2), motivo="la segunda mitad de la secuencia: el recorrido continúa al terminar la transición, sin que se note el empalme",
+S.pz("GAL2", "imagen", 1855, G_DX - 480, G_Y, G_ANCHO, "un grabado de Lima retrató a Torrico en una carroza", en=round(g0 + 8.0, 2), motivo="la segunda mitad de la secuencia: el recorrido continúa al terminar la transición, sin que se note el empalme",
      src=GAL + "gallinazos-2-animacion-15s.mp4", libre=True, video={"desde": 3, "corte": True, "inicio": round(g0 + 8.0, 2)}, **GR)
 S.quita("GAL1", round(g0 + 8.0, 2))
 S.plano(A("Antonio Gutiérrez de la Fuente") - 0.3, ["LF", "ACUS"], emax=1.2, dura=1.0, peso="pesado", motivo="la escena abre en su hoja: La Fuente y su acusación (C13)")
+S.plano(A("En mil ochocientos treinta y uno") - 0.2, ["LF", "ACUS"], emax=1.2, dura=1.0, peso="pesado", ano=1831, motivo="el cursor del riel va a 1831 cuando la voz dice el año de la acusación (A6); la cámara no se mueve")
+S.plano(A("Años después") - 0.2, ["LF", "VUELVE"], emax=1.2, dura=1.0, peso="pesado", motivo="el cursor vuelve a los años de la consolidación con «regresó al gobierno»")
 S.plano(g0 - 0.2, ["GAL1"], emax=1.0, dura=1.4, peso="pesado", motivo="el grabado: la cámara lo toma entero y se queda hasta el cigarro (la pieza lleva 23 s de video)")
-S.plano(S.fin - 3.0, ["PREFER", "PERT", "GAL2"], emax=0.7, dura=2.0, peso="solemne", motivo="cierra la sección II: el corcho con las cartas, el registro oficial y el grabado")
+# C26 (composición: C): el cierre se abre 3 s antes de «millones», sobre el grabado vivo y las dos fotos ya clavadas: «del mariscal al suegro del presidente»
+S.plano(g0 + 17.0, ["GAL2"], emax=1.0, dura=2.0, peso="solemne", motivo="cierra la sección II: el grabado vivo (C26). Con el suegro y sus vales al lado la toma quedaba a 0,6 (aviso de mapa y cuadros del 5 dic.)")
 S.rotulos = []
 S.cierra()
 
 
 # ══════════ s05 · la cuenta y los consolidados ══════════
-Ye, Yf, Yg, Yh = 11800, 12050, 12300, 12550          # hoja propia (C12); los años de las piezas, los de su fecha (C12)
+Ye, Yf, Yg, Yh = 18400, 18650, 18900, 19150          # hoja propia (C12); los años de las piezas, los de su fecha (C12)
 S = Esc("s05", "III · la cuenta y los consolidados", 4, "de «hubo expedientes fraudulentos antes de cada plazo» a «así se infló la deuda: el guano puso precio, y los especuladores consiguieron que el Estado reconociera sumas mucho mayores»",
         "vuelven las dos pilas del gancho, a la misma escala; la regla de cien casillas dice lo que son los 16; la palabra del episodio va sola, a pantalla completa")
 A = S.A
@@ -253,26 +320,37 @@ S.hito("h-plazo-junio", "uno en junio", barra=None)
 S.pz("JUN", "tira", 1852, -400, Ye, 400, "uno en junio", texto="JUNIO DE 1852 · PLAZO", ref="Q, P. 170", tam=26, rot=-1)
 S.hito("h-plazo-octubre", "otro en octubre", barra=None)
 S.pz("OCT", "tira", 1852, 60, Ye, 420, "otro en octubre", texto="OCTUBRE DE 1852 · PLAZO", ref="Q, P. 170", tam=26, rot=1)
-S.plano(A("uno en junio") - 0.3, ["JUN", "OCT"], emax=1.2, dura=1.0, peso="pesado", motivo="la escena abre en su hoja: los dos plazos de 1852 (C13)")
+S.plano(A("uno en junio") - 0.3, ["JUN", "OCT"], emax=1.2, dura=1.0, peso="pesado", motivo="la escena abre en su hoja: los dos plazos de 1852 (C13); hasta ahí sigue el grabado con que cierra s04 (abrir en 0 dejaba 4 s de corcho vacío)")
 S.plano(A("La deuda interna reconocida pasó de cinco") - 0.2, ["PILA51", "PILA52"], emax=0.9, dura=1.6, peso="pesado", motivo="vuelven las dos pilas del gancho a la misma escala: la cuenta")
 S.pz("DOC", "tira", 1852, -400, Yf, 520, "los documentos de la consolidación", texto="DOCUMENTACIÓN DE LA CONSOLIDACIÓN", ref="Q, P. 172", tam=24, rot=-1)
 S.pz("NOTAR", "tira", 1852, 200, Yf, 420, "registros de los notarios", texto="REGISTROS NOTARIALES", ref="UP 2020, PP. 124-125", tam=24, rot=1)
-casillas = ["■" * 16 + "□" * 34, "□" * 50]
-S.pz("REG16", "tira", 1852, -400, Yg, 860, "aproximadamente dieciséis de cada cien pesos", texto=["16 DE CADA 100 PESOS: A FUNCIONARIOS CORRUPTOS Y SUS SECUACES", *casillas], ref="Q, P. 172, N. 116", tam=22, filete="#b3261e", rot=-1)
-S.pz("CONSOLID", "ficha", 1853, -50, Yh, 900, "los consolidados", titulo="LOS CONSOLIDADOS", texto="PERSONAS VINCULADAS A LA CORRUPCIÓN O EL ROBO POLÍTICO", ref="Q, P. 174, N. 119", tam=46, rot=0)
-S.quita("CONSOLID", round(A("En el pie del grabado de su libro") + 0.3, 2))
-S.plano(A("los consolidados") - 0.2, ["CONSOLID"], emax=1.5, dura=1.0, peso="solemne", motivo="la palabra del episodio, quieta y sola, a pantalla completa")
-S.pz("GRAB2", "imagen", 1855, 700, Yh, 640, "En el pie del grabado de su libro", src=GAL + "gallinazos-readaptacion-1080.png", aspecto=1.778, pie="«CABECILLA DE LOS CONSOLIDADOS»", recreacion=True, ref="Q, P. 159, FIG. 3", libre=True, rot=1)
+# C20 (composición: A, simetría sobre 960): la regla de 16 es una foto del corcho con una cuadrícula real de 10 × 10 (casilla de 56 px, ≥ 40 a 1080p),
+# 16 llenas; la cámara entra cuando la voz dice la cifra y lo único encendido es la regla. Sale en el respiro de «secuaces».
+_r16 = S.A("aproximadamente dieciséis de cada cien pesos")
+_, sig16 = EP.respiro(S.s, "funcionarios corruptos y a sus secuaces")
+reg = [Tx("≈ 16 DE CADA 100 PESOS EN VALES", 960, 175, _r16 - 0.1, 50, w=1400, respaldo=False, fuente="titulo"),
+       *casillas(960 - 4.5 * 66, 290, 100, 16, _r16 + 0.6, por_fila=10, cada=0.05),
+       Tx("DE LOS 24 MILLONES: DIRECTAMENTE A FUNCIONARIOS VENALES Y SUS SECUACES · Q, P. 172", 960, 975, _r16 + 1.2, 28, w=1700, respaldo=False)]
+S.ventana("V_REG16", 1852, -100, "16 DE CADA 100", reg, "aproximadamente dieciséis de cada cien pesos", sig16 - 0.2, y=Yg + 120, w=760, empuje=(960, 540, 1.02))
+# C14 + A7: la palabra del episodio, a pantalla completa, sola y quieta, sobre negro, con su definición debajo (nada más en cuadro durante su respiro)
+_, _sig_cons = EP.respiro(S.s, "los consolidados")
+negro(S, S.A("los consolidados") - 0.15, _sig_cons - 0.1, "LOS CONSOLIDADOS", fuente="PERSONAS VINCULADAS A LA CORRUPCIÓN O ROBO POLÍTICOS · Q, P. 174, N. 119",
+      size=120, letra="titulo", clase="concepto")
+S.pz("GRAB2", "imagen", 1855, 220, Yh, 760, "En el pie del grabado de su libro", src=GAL + "gallinazos-readaptacion-1080.png", aspecto=1.778, pie="«CABECILLA DE LOS CONSOLIDADOS»", recreacion=True, ref="Q, P. 159, FIG. 3", rot=1)   # C25: 760 de ancho y sin `libre`
 S.acta(A("veintitrés mil cien") - 0.4, "investigado", "JUAN CRISÓSTOMO TORRICO", MED("torrico"),
-       [("NOMBRE", "JUAN CRISÓSTOMO TORRICO"), ("OFICIALMENTE", "23 100 PESOS EN VALES · REGISTRO OFICIAL"), ("PERO", "«UNA PARTICIPACIÓN MUCHO MAYOR» EN LOS EXPEDIENTES MÁS IMPORTANTES"), ("FUENTE", "QUIROZ, N. 120")], sello="CONTINÚA")
-S.plano(A("Así se infló la deuda") - 0.2, ["PILA52", "REG16", "GRAB2"], emax=0.6, dura=2.0, peso="solemne", motivo="la cámara se abre: pila, regla y grabado juntos (la respuesta a la pregunta del gancho)")
+       [("NOMBRE", "JUAN CRISÓSTOMO TORRICO"), ("CARGO Y AÑOS", "PREMIER Y MINISTRO DE GUERRA · GOBIERNO DE ECHENIQUE"),
+        ("QUÉ HIZO", "TUVO «UNA PARTICIPACIÓN MUCHO MAYOR» EN LOS EXPEDIENTES"), ("CUÁNTO DINERO SE LLEVÓ", "OFICIAL: 23 100 EN VALES · EL LIBRO NO DA LO REAL"),
+        ("QUÉ LE PASÓ", "EXILIO EN 1855 · EN 1865 FUE MINISTRO EN PARÍS"), ("FUENTE", "QUIROZ, PP. 171, 174, 200, N. 120")], sello="CONTINÚA")   # fe §1.2
+# la respuesta a la pregunta del gancho en dos retornos (C19; una toma que juntara hojas tan lejanas sería un plano de mapa ilegible):
+S.plano(A("Así se infló la deuda") - 0.2, ["PILA51", "PILA52", "T52"], emax=0.9, dura=1.6, peso="solemne", motivo="«Así se infló la deuda»: vuelven las dos pilas del gancho, la respuesta a su pregunta")
+S.plano(A("Y los especuladores") - 0.2, ["M1", "M2", "M3", "M4"], emax=1.0, dura=1.4, peso="pesado", motivo="retorno a la cadena de s02: vende, compra, mueve, aprueba (C19)")
 S.rotulos = []
 S.cierra()
 
 
 # ══════════ s06 · la defensa de Echenique ══════════
-Y6a, Y6b, Y6c, Y6d = 13300, 13550, 13800, 14050
-S = Esc("s06", "III · la defensa de Echenique", 4, "de «Echenique dijo que miles de familias se beneficiaron» a «la consolidación concentró la riqueza del guano y dañó el crédito que debía levantar»",
+Y6a, Y6b, Y6c, Y6d = 19900, 20150, 20400, 20650
+S = Esc("s06", "III · la defensa de Echenique", 3, "de «Echenique dijo que miles de familias se beneficiaron» a «la consolidación concentró la riqueza del guano y dañó el crédito que debía levantar»",
         "el acta de Echenique se sella CONTINÚA; la grava es una sola pieza; las dos barras (100 y 65) van juntas y la segunda base (PBI) llega en el respiro")
 A = S.A
 S.pz("LIB55", "recorte", 1855, -400, Y6a, 260, "publicó su defensa", src=RC + "libro-cuero.png", prop=prop(RC + "libro-cuero.png"), z=55, rot=-3, cam=False)
@@ -280,43 +358,78 @@ S.pz("FAM", "ficha", 1855, 0, Y6a, 520, "miles de familias", titulo="BENEFICIO P
 S.plano(A("publicó su defensa") - 0.3, ["LIB55", "FAM"], emax=1.2, dura=1.0, peso="pesado", motivo="la escena abre en su hoja: el libro y la defensa de Echenique (C13)")
 S.pz("CINIC", "tira", 1855, 520, Y6a, 520, "una cínica pretensión", texto="«LA CÍNICA PRETENSIÓN DE ECHENIQUE»", ref="Q, P. 173", tam=26, rot=-1)
 S.pz("POCOS", "ficha", 1855, -400, Y6b, 560, "casi todos los vales que aún faltaba pagar", titulo="CASI TODOS LOS VALES PENDIENTES", texto="EN MANOS DE UNOS CUANTOS COMERCIANTES Y ESPECULADORES", ref="Q, P. 173", tam=26, rot=1)
-S.pz("FUERA6", "tira", 1855, 280, Y6b, 520, "quedaron fuera", texto="LOS DUEÑOS ORIGINALES QUEDARON FUERA", ref="Q, P. 173", tam=24, rot=-1)
-S.acta(A("trece mil ochocientos") - 3.2, "investigado", "JOSÉ RUFINO ECHENIQUE", MED("echenique"),
-       [("NOMBRE", "JOSÉ RUFINO ECHENIQUE"), ("DECLARÓ", "EN SUS ESCRITOS: NO HABERSE BENEFICIADO PERSONALMENTE"), ("OFICIALMENTE", "13 800 PESOS EN VALES · REGISTRO OFICIAL"), ("FUENTE", "QUIROZ, N. 126")], sello="CONTINÚA", cargo="PRESIDENTE · 1851-1855")
+S.pz("FUERA6", "tira", 1855, 280, Y6b, 520, "quedaron fuera", texto="LA MAYORÍA DE LOS RECLAMANTES ORIGINALES QUEDÓ FUERA", ref="Q, P. 173", tam=24, rot=-1)
+h_ech = S.acta(A("trece mil ochocientos") - 3.2, "investigado", "JOSÉ RUFINO ECHENIQUE", MED("echenique"),
+       [("NOMBRE", "JOSÉ RUFINO ECHENIQUE"), ("CARGO Y AÑOS", "PRESIDENTE DEL PERÚ · 1851-1855"), ("QUÉ HIZO", "LE DIJO A ELÍAS QUE EL RECLAMO NO CUMPLÍA EL PLAZO"),
+        ("CUÁNTO DINERO SE LLEVÓ", "OFICIAL: 13 800 EN VALES · SOSPECHA: HASTA 2 MILLONES"), ("QUÉ LE PASÓ", "SE DEFENDIÓ EN 1855 · EXILIO; VOLVIÓ Y SE REHABILITÓ"),
+        ("FUENTE", "QUIROZ, PP. 168, 171, 173, 176, 205, N. 126")], sello="CONTINÚA")   # fe §1.3; [Gerson] DECLARÓ como sub
+# C31 · mascota (escalón 2; guion ESC 6: «el gato, en el único respiro sin víctimas a la vista»): al cerrarse el acta, entra caminando y se sienta junto al libro de la defensa
+_cj = caja(EP.piezas["LIB55"][1])
+_gx, _gy = _cj[0] - _cj[2] / 2 - 120, _cj[1] + _cj[3] / 2 - 30
+S.mascota(2, 2, "al cerrarse el acta de Echenique, el gato entra caminando y se sienta junto al libro de su defensa", "gato",
+          [{"en": h_ech + 0.1, "x": _gx - 330, "y": _gy, "pose": "camina", "alto": 200, "opacidad": 0}, {"en": h_ech + 0.15, "dura": 1.8, "x": _gx, "y": _gy, "pose": "camina", "opacidad": 1},
+           {"en": h_ech + 2.0, "x": _gx, "y": _gy, "pose": "sentado"}], alto=200, z=40, sale=S.fin - 0.25)
+S.plano(h_ech + 0.2, ["LIB55", "FAM"], emax=1.2, dura=1.0, motivo="vuelve del acta a la defensa de Echenique, con el gato que llega (C27)")
 S.pz("GRAVA", "ficha", 1853, 280, Y6c, 560, "como la grava en una máquina", titulo="LA CORRUPCIÓN TRABA LA MÁQUINA", texto="COMO LA GRAVA EN UN ENGRANAJE", ref="Q, PP. 536-537", tam=26, rot=1)
 S.hito("h-gobierno-echenique", "abarca todo el gobierno de Echenique")
-S.pz("A7", "ficha", 1853, -400, Y6c, 560, "abarca todo el gobierno de Echenique", titulo="CUADRO A.7", texto="COSTO DE LA CORRUPCIÓN POR GOBIERNO", ref="Q, P. 551", tam=26, rot=-1)
-S.pz("B100", "tira", 1853, -400, Y6d, 600, "sesenta y cinco de cada cien", texto="GASTO PÚBLICO = 100", tam=28, rot=-1)
-S.pz("B65", "tira", 1853, -400, Y6d + 170, 390, "sesenta y cinco de cada cien", desfase=0.4, texto="65 · COSTO ESTIMADO", tam=28, filete="#b3261e", rot=1)
-S.plano(S.fin - 3.0, ["B100", "B65"], emax=0.9, dura=2.0, peso="solemne", motivo="cierra la sección III: el corcho con el cuadro, las dos barras y la segunda base")
+# C21 (composición: B, dos escalones con el mismo origen en x = 352): las barras 100 y 65 son una foto del corcho con casillas reales (20 y 13 de
+# 13/20 = 65 % exacto; casilla de 56 px). Entra con «Ese cálculo es provisional» (el título y el pie dicen qué abarca), la de 100 se llena con
+# «El costo estimado» y la de 65, debajo y con el mismo origen, con «sesenta y cinco»; la cámara se queda quieta en el respiro. Sin PBI (G5).
+_prov, _ce, _65 = S.A("Ese cálculo es provisional"), S.A("El costo estimado"), S.A("sesenta y cinco de cada cien")
+_, sig65 = EP.respiro(S.s, "sesenta y cinco de cada cien")
+X0 = 352
+bar = [Tx(["COSTO DE LA CORRUPCIÓN", "GOBIERNO DE ECHENIQUE · 1851-1855"], 960, 200, _prov + 0.2, 46, w=1600, respaldo=False, fuente="titulo"),
+       Tx("GASTO PÚBLICO = 100", X0 - 28 + 450, 380, _ce, 34, w=900, respaldo=False, alinea="izquierda"),
+       *casillas(X0, 450, 20, 20, _ce + 0.3, cada=0.035, color=PAPEL_C),
+       Tx("COSTO ESTIMADO = 65", X0 - 28 + 450, 600, _65, 34, w=900, respaldo=False, alinea="izquierda"),
+       *casillas(X0, 670, 20, 13, _65 + 0.4, cada=0.06),
+       Tx("ESTIMACIÓN PROVISIONAL · TODO EL GOBIERNO DE ECHENIQUE, NO SOLO LA CONSOLIDACIÓN · Q, PP. 535 Y 551, CUADRO A.7", 960, 860, _prov + 1.0, 26, w=1600, respaldo=False)]
+S.ventana("V_BARRAS", 1853, -400, "65 DE CADA 100", bar, "Ese cálculo es provisional", sig65 - 0.2, y=Y6c + 120, w=760, empuje=(960, 540, 1.02))
+S.plano(S.fin - 3.4, ["GRAVA", "V_BARRAS"], emax=0.9, dura=1.4, peso="solemne", motivo="cierra la sección III (≤ 4 s): la grava y la foto de las barras, juntas")
 S.rotulos = []
 S.cierra()
 
 
 # ══════════ s07 · quién lo contó, y hacia Londres ══════════
-Y7a, Y7b, Y7c, Y7d = 14800, 15050, 15300, 15550
-S = Esc("s07", "IV · quién lo contó, y hacia Londres", 3, "de «alguien repitió la defensa y Quiroz la desmintió» a «una parte de la deuda inflada en Lima iba a cruzar el mar»",
+Y7a, Y7b = 21400, 21650        # hoja 1: la defensa repetida, la tesis y el libro
+H7c, H7d = 23000, 23250        # hoja 2: Murrieta, el arreglo de 1849 y los dos encargos
+H7e = 24500                    # hoja 3: Lima → Londres (A13: cambio de hoja en vez de 10 carteles a la vista)
+S = Esc("s07", "IV · quién lo contó, y hacia Londres", 1, "de «alguien repitió la defensa y Quiroz la desmintió» a «una parte de la deuda inflada en Lima iba a cruzar el mar»",
         "dos fichas (tesis y libro) con el aire que les toca; el último vale cruza hacia Londres y todo queda en negro con la tarjeta del próximo episodio")
 A = S.A
 S.pz("HIST", "ficha", 1855, -300, Y7a, 600, "Algunos historiadores", titulo="«ALGUNOS HISTORIADORES SE HAN HECHO ECO DE LA INTERESADA JUSTIFICACIÓN QUE ECHENIQUE HICIERA»", ref="Q, P. 173", tam=24, rot=-1)
 S.pz("CUETO", "tira", 1855, 400, Y7a, 560, "la historiografía aseguraba", texto="SEGÚN EL PRÓLOGO DE MARCOS CUETO", ref="Q, PP. 17-18", tam=24, rot=1)
 S.plano(A("Algunos historiadores") - 0.3, ["HIST", "CUETO"], emax=1.2, dura=1.0, peso="pesado", motivo="la escena abre en su hoja: la justificación que algunos repitieron (C13)")
 S.pz("LUJOS", "tira", 1855, 400, Y7b, 480, "derrochado en lujos", texto="LA RIQUEZA, DERROCHADA EN LUJOS", ref="Q, P. 18", tam=24, rot=-1)
-S.pz("TESIS", "ficha", 1855, -300, Y7b, 480, "Quiroz encontró que se había exagerado el valor de la deuda", titulo="1980 · TESIS DE QUIROZ", texto="EL VALOR DE LA DEUDA SE HABÍA EXAGERADO", ref="CUETO, P. 17", tam=26, rot=1)
+S.pz("TESIS", "ficha", 1855, -300, Y7b, 480, "Quiroz encontró que se había exagerado el valor de la deuda", titulo="1980 · TESIS DE QUIROZ", texto="EL VALOR DE LA DEUDA SE HABÍA EXAGERADO", ref="CUETO, PP. 17-18", tam=26, rot=1)
+# C22: Quiroz con su tesis (el guion lo pide) y el tachón del corrector sobre «derrochada en lujos» cuando la voz dice lo que encontró
+S.pz("QZ7", "foto", 1855, -720, Y7b, 190, "Quiroz encontró que se había exagerado", src=QUIROZ, persona="quiroz", origen=1024, pie="ALFONSO QUIROZ", rot=-1.5)
+S.mod("LUJOS", "encontró que se había exagerado", desfase=0.6, tacha={"en": None})
 S.pz("LIBRO87", "ficha", 1855, 100, Y7b + 20, 480, "La deuda defraudada, el título de este episodio", titulo="1987 · LA DEUDA DEFRAUDADA", texto="LA TESIS, PUBLICADA COMO LIBRO", ref="Q, N. 113", tam=26, rot=-1)
+S.pz("LIBCUERO", "recorte", 1855, 420, Y7b + 40, 170, "La deuda defraudada, el título de este episodio", desfase=0.4, src=RC + "libro-cuero.png", prop=prop(RC + "libro-cuero.png"), z=55, rot=4, cam=False)
 S.hito("h-libro-quiroz", "La deuda defraudada, el título de este episodio", barra=None)
-S.pz("MURR", "ficha", 1855, -300, Y7c, 480, "a la casa de comercio Murrieta, de Londres", titulo="LIMA · 10 DE SEPTIEMBRE DE 1852", texto="CARTA A LA CASA MURRIETA, DE LONDRES", sub="RECREACIÓN", ref="Q, N. 139", tam=26, rot=1)
+S.pz("MURR", "ficha", 1855, -300, H7c, 480, "a la casa de comercio Murrieta, de Londres", titulo="LIMA · 10 DE SEPTIEMBRE DE 1852", texto="CARTA A LA CASA MURRIETA, DE LONDRES", sub="RECREACIÓN", ref="Q, N. 139", tam=26, rot=1)
 S.hito("h-carta-murrieta", "a la casa de comercio Murrieta, de Londres", barra=None)
-S.pz("ARR49", "tira", 1855, 250, Y7c, 480, "el arreglo de la deuda con Londres de mil ochocientos cuarenta y nueve", texto="1849 · ARREGLO DE LA DEUDA EXTERNA", ref="Q, P. 178", tam=24, rot=-1)
-S.plano(A("el ministro al que La Fuente le pidió firmar") - 0.2, ["MEND", "ENERO", "JUNIO"], emax=0.9, dura=1.6, peso="pesado", motivo="vuelve Mendiburu entre las dos cartas de La Fuente (Ep. 3, ESC 4)")
+S.pz("ARR49", "tira", 1855, 250, H7c, 480, "el arreglo de la deuda con Londres de mil ochocientos cuarenta y nueve", texto="1849 · ARREGLO DE LA DEUDA EXTERNA", ref="Q, P. 178", tam=24, rot=-1)
+S.plano(A("el ministro al que La Fuente le pidió firmar") - 0.2, ["MEND"], emax=1.6, dura=1.6, peso="pesado", motivo="vuelve Mendiburu entre las dos cartas de La Fuente (Ep. 3, ESC 4)")
 S.hito("h-mision-mendiburu", "Echenique lo envió a Londres", barra=None)
-S.pz("SOB1", "tira", 1855, -300, Y7d, 520, "Uno era renegociar aquel arreglo", texto="RENEGOCIAR EL ARREGLO DE 1849", ref="Q, P. 179", tam=24, rot=1)
-S.pz("SOB2", "tira", 1855, 300, Y7d, 480, "estos mismos vales", texto="UN VALE ASOMA DEL SOBRE CERRADO", ref="Q, P. 179", tam=24, rot=-1)
-S.pz("MITAD", "tira", 1855, 750, Y7d, 540, "iba a cruzar el mar", texto="≈ 50 % DE LOS VALES SE CONVIRTIÓ EN DEUDA EXTERNA", ref="Q, P. 172", tam=22, rot=1)
+# C22 (composición: A, los dos encargos en espejo sobre 960): dos sobres (imágenes, ya no tiras que describen un sobre que no está); del segundo asoma un vale
+S.pz("SOB1", "imagen", 1855, -300, H7d, 300, "Uno era renegociar aquel arreglo", src=UT + "sobre-pago.png", aspecto=asp(UT + "sobre-pago.png"), pie="RENEGOCIAR EL ARREGLO DE 1849", ref="Q, P. 179", recreacion=True, rot=-1.5)
+S.pz("SOB2", "imagen", 1855, 300, H7d, 300, "el otro tenía que ver con estos mismos vales", src=UT + "sobre-pago.png", aspecto=asp(UT + "sobre-pago.png"), pie="ESTOS MISMOS VALES", ref="Q, P. 179", recreacion=True, rot=1.5)
+S.pz("VALESOB", "recorte", 1855, 330, H7d - 110, 150, "el otro tenía que ver con estos mismos vales", desfase=0.4, src=UT + "vale.png", prop=prop(UT + "vale.png"), z=70, rot=-12, cam=False)
+# «iba a cruzar el mar»: Lima → Londres, con una flecha de dinero; el último vale cruza y la mitad queda escrita, chica (C07)
+# cuadros del 5 dic.: anclado a «iba a cruzar el mar», el viaje entraba 1,7 s antes del negro de la pregunta y no se leía. Ahora Lima entra con «la deuda
+# que se infló en Lima» (≈ 4 s a la vista). MITAD sale: la voz dice «parte», no «la mitad», y el libro da 50 % (p. 172) y 46 % (p. 180) (fe §3)
+S.pz("LIMA7", "tira", 1855, -420, H7e, 220, "parte de la deuda que se infló en Lima", desfase=0.3, texto="LIMA", tam=28, rot=-1)
+S.pz("VALEFIN", "imagen", 1855, 100, H7e + 90, 220, "parte de la deuda que se infló en Lima", desfase=0.8, src=UT + "vale.png", aspecto=asp(UT + "vale.png"), recreacion=True, rot=3)
+S.pz("LOND7", "tira", 1855, 620, H7e, 260, "parte de la deuda que se infló en Lima", desfase=1.3, texto="LONDRES", sub="MENDIBURU, 1853", ref="Q, P. 179", tam=28, rot=1)
+S.fl("LIMA7", "LOND7", "dinero", "", "parte de la deuda que se infló en Lima", desfase=1.6, foco=5.0)
+S.plano(A("parte de la deuda que se infló en Lima") - 0.2, ["LIMA7", "LOND7", "VALEFIN"], emax=1.0, dura=1.2, peso="pesado", motivo="el viaje: de Lima a Londres, con el último vale en medio")
 fin_ext, _ = EP.respiro(S.s, "acreedores de fuera")
-S.pz("VALEFIN", "imagen", 1855, 330, Y7d + 260, 260, "con acreedores de fuera", src=UT + "vale.png", aspecto=asp(UT + "vale.png"), recreacion=True, rot=3)
-S.plano(S.fin - 9.5, ["VALEFIN"], emax=1.4, dura=1.4, peso="pesado", motivo="el último vale solo, en cuadro, antes del negro")
+# A7: la pregunta que se lleva el Ep. 4, una sola vez, sobre negro y en grande; el negro sigue sin corte hasta la tarjeta del próximo episodio
+t_q4 = S.A("Cómo podía un vale")
 t_neg = round(fin_ext + 0.2, 2)
+negro(S, t_q4 - 0.15, t_neg + 0.6, ["¿Cómo podía un vale que se pagaba aquí", "volverse una deuda con acreedores de fuera?"], size=86, clase="cita")
 S.encima += PZ.cierre_negro(t_neg, S.fin, "EL LAVADO", sobre="PRÓXIMO EPISODIO", t_titulo=round(t_neg + 1.4, 2))
 S.rotulos = []
 S.cierra()

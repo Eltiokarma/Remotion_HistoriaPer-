@@ -209,7 +209,7 @@ def plan_de(ESC, DATOS):
     s = "s07"
     lima = F(s, "Y los vales no se quedaron en Lima")["desde"]
     preg = F(s, "¿Cómo podía un vale que se pagaba aquí")
-    t_neg = next(c["en"] for c in DATOS[s]["props"]["encima"]["capas"] if c.get("tipo") == "velo")
+    t_neg = max(c["en"] for c in DATOS[s]["props"]["encima"]["capas"] if c.get("tipo") == "velo")   # el último velo: el negro del cierre (la pregunta del Ep. 4 ya va en su propio negro)
     t_card = next(c["en"] for c in DATOS[s]["props"]["encima"]["capas"] if c.get("texto") == "PRÓXIMO EPISODIO")
     fin_pista = 137.5                                                  # el último sonido de ep3-cierre-a
     dur = ESC[s].dur
