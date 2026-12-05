@@ -1,0 +1,814 @@
+{
+ "version": "v4",
+ "fecha": "2026-12-05",
+ "escenas": {
+  "s00": {
+   "piezas": [
+    {
+     "archivo": "s00-m4.mp3",
+     "desde_s": 0.0,
+     "dura_s": 43.63,
+     "mb": 0.7
+    }
+   ],
+   "capas": [
+    {
+     "pista": "tension",
+     "pista_desde": 0.4,
+     "pista_hasta": 44.03,
+     "escena_desde": 0.0,
+     "escena_hasta": 43.63,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "tensión: la música ya suena en el primer cuadro (muy baja); la pregunta central la sube un escalón; sigue por el corte hacia s01",
+     "lufs_fragmento": -16.4
+    }
+   ],
+   "motivo": "Música desde el primer cuadro, sin cortar: la tensión (arpa y madera, pedal grave) bajo la cifra del préstamo; la pregunta central sube un escalón; sigue por el corte hacia s01.",
+   "estado": "bajo → presente desde la pregunta central → sigue por el corte",
+   "voz_lufs": -16.0,
+   "dur": 43.13
+  },
+  "s01": {
+   "piezas": [
+    {
+     "archivo": "s01-m4.mp3",
+     "desde_s": 0.0,
+     "dura_s": 116.7,
+     "mb": 1.87
+    }
+   ],
+   "capas": [
+    {
+     "pista": "tension",
+     "pista_desde": 43.13,
+     "pista_hasta": 89.45,
+     "escena_desde": -0.4,
+     "escena_hasta": 45.92,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "tensión: la música ya suena en el primer cuadro (muy baja); la pregunta central la sube un escalón; sigue por el corte hacia s01",
+     "lufs_fragmento": -16.4
+    },
+    {
+     "pista": "recorr",
+     "pista_desde": 2.73,
+     "pista_hasta": 78.51,
+     "escena_desde": 40.92,
+     "escena_hasta": 116.7,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "la chacona (un bajo que se repite) llega con la guerra que hay que pagar: el sistema pasa de un gobierno a otro",
+     "lufs_fragmento": -15.6
+    }
+   ],
+   "motivo": "Explicación de mesa: la tensión es un hilo bajo San Martín y el virrey; la chacona entra con «una guerra hay que pagarla» y sube un escalón solo en «las dos deudas» y en la cifra de Quiroz.",
+   "estado": "bajo (tensión) → chacona baja → presente en «las dos deudas» y en la cifra → bajo → presente en «el país nació con dos deudas»",
+   "voz_lufs": -15.8,
+   "dur": 116.2
+  },
+  "s02": {
+   "piezas": [
+    {
+     "archivo": "s02-m4.mp3",
+     "desde_s": 0.0,
+     "dura_s": 114.43,
+     "mb": 1.83
+    }
+   ],
+   "capas": [
+    {
+     "pista": "recorr",
+     "pista_desde": 77.61,
+     "pista_hasta": 188.62,
+     "escena_desde": -0.4,
+     "escena_hasta": 110.61,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "la chacona (un bajo que se repite) llega con la guerra que hay que pagar: el sistema pasa de un gobierno a otro",
+     "lufs_fragmento": -15.6
+    },
+    {
+     "pista": "tension",
+     "pista_desde": 92.14,
+     "pista_hasta": 100.76,
+     "escena_desde": 105.81,
+     "escena_hasta": 114.43,
+     "estados": [
+      "presente"
+     ],
+     "motivo": "la tensión vuelve (otro tramo, con su pedal grave) para «Saqueo patriota»: la palabra del episodio cae sobre una nota grave, sin acorde",
+     "lufs_fragmento": -16.3
+    }
+   ],
+   "motivo": "Mecanismo de robo: la chacona acumula en lugar de comentar; sube un escalón con «secuestro» y con «premio»; al decir «Saqueo patriota» entra la tensión con su nota grave y sigue por el corte.",
+   "estado": "presente (chacona) → bajo → presente en «secuestro» y en «premio» → bajo → tensión presente en «Saqueo patriota»",
+   "voz_lufs": -15.7,
+   "dur": 113.93
+  },
+  "s03": {
+   "piezas": [
+    {
+     "archivo": "s03-m4a.mp3",
+     "desde_s": 0.0,
+     "dura_s": 77.38,
+     "mb": 1.24
+    },
+    {
+     "archivo": "s03-m4b.mp3",
+     "desde_s": 79.4,
+     "dura_s": 10.63,
+     "mb": 0.17
+    }
+   ],
+   "capas": [
+    {
+     "pista": "tension",
+     "pista_desde": 99.86,
+     "pista_hasta": 141.22,
+     "escena_desde": -0.4,
+     "escena_hasta": 40.96,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "la tensión vuelve (otro tramo, con su pedal grave) para «Saqueo patriota»: la palabra del episodio cae sobre una nota grave, sin acorde",
+     "lufs_fragmento": -16.3
+    },
+    {
+     "pista": "golpe",
+     "pista_desde": 56.03,
+     "pista_hasta": 97.41,
+     "escena_desde": 35.96,
+     "escena_hasta": 77.34,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "único cruce de familia (mi menor → do menor): la tensión llega a su final natural y el golpe entra bajo, en la pausa; pesa hasta el silencio",
+     "lufs_fragmento": -12.6
+    },
+    {
+     "pista": "ep2",
+     "pista_desde": 1.2,
+     "pista_hasta": 11.82,
+     "escena_desde": 79.41,
+     "escena_hasta": 90.03,
+     "estados": [
+      "bajo"
+     ],
+     "motivo": "vuelve la música tras el silencio con la pista del episodio: ep2-recorrido (su comienzo quieto) y el préstamo cruza el Atlántico",
+     "lufs_fragmento": -16.4
+    }
+   ],
+   "motivo": "La escena del silencio: la tensión muere en su cola, el golpe (la pista más pesada) sube con el billete sin respaldo, está presente en «y más cara», se corta en seco y vuelve con otra pista.",
+   "estado": "tensión presente → golpe bajo (cruce de familia en la pausa) → presente → presente justo antes del silencio (se corta) → bajo (ep2-recorrido) al volver",
+   "voz_lufs": -15.9,
+   "dur": 89.53
+  },
+  "s04": {
+   "piezas": [
+    {
+     "archivo": "s04-m4.mp3",
+     "desde_s": 0.0,
+     "dura_s": 99.83,
+     "mb": 1.6
+    }
+   ],
+   "capas": [
+    {
+     "pista": "ep2",
+     "pista_desde": 10.92,
+     "pista_hasta": 67.97,
+     "escena_desde": -0.4,
+     "escena_hasta": 56.65,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "vuelve la música tras el silencio con la pista del episodio: ep2-recorrido (su comienzo quieto) y el préstamo cruza el Atlántico",
+     "lufs_fragmento": -16.4
+    },
+    {
+     "pista": "respiro",
+     "pista_desde": 0.86,
+     "pista_hasta": 49.04,
+     "escena_desde": 51.65,
+     "escena_hasta": 99.83,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "el arpa barroca como hilo bajo los tratos de Paroissien y el Congreso",
+     "lufs_fragmento": -16.2
+    }
+   ],
+   "motivo": "Una cuenta que se oye: ep2-recorrido lleva el préstamo a Londres y se aparta del bono y de la usura; sube un escalón en «setenta y cinco» (el abuso); el arpa sostiene los tratos de Paroissien y el Congreso.",
+   "estado": "bajo (ep2, vuelve tras el silencio) → presente en Londres y en «el abuso» → bajo → presente en los tratos privados (respiro) → bajo en la acusación",
+   "voz_lufs": -15.7,
+   "dur": 99.33
+  },
+  "s05": {
+   "piezas": [
+    {
+     "archivo": "s05-m4.mp3",
+     "desde_s": 0.0,
+     "dura_s": 92.87,
+     "mb": 1.49
+    }
+   ],
+   "capas": [
+    {
+     "pista": "respiro",
+     "pista_desde": 48.14,
+     "pista_hasta": 89.33,
+     "escena_desde": -0.4,
+     "escena_hasta": 40.79,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "el arpa barroca como hilo bajo los tratos de Paroissien y el Congreso",
+     "lufs_fragmento": -16.2
+    },
+    {
+     "pista": "golpe",
+     "pista_desde": 103.31,
+     "pista_hasta": 145.26,
+     "escena_desde": 36.79,
+     "escena_hasta": 78.74,
+     "estados": [
+      "nota",
+      "pico",
+      "presente"
+     ],
+     "motivo": "el golpe cae sobre la bolsa de Londres; su cola grave es la nota bajo la deuda de un millón ochocientas mil libras",
+     "lufs_fragmento": -13.8
+    },
+    {
+     "pista": "ep2",
+     "pista_desde": 68.64,
+     "pista_hasta": 86.26,
+     "escena_desde": 75.24,
+     "escena_hasta": 92.87,
+     "estados": [
+      "bajo"
+     ],
+     "motivo": "ep2-recorrido (la columna) vuelve bajo la pregunta y abre el viaje de la plata por mar",
+     "lufs_fragmento": -15.8
+    }
+   ],
+   "motivo": "El golpe cae con la bolsa de Londres y su cola grave sostiene la cifra de la deuda; el arpa lo cuenta antes sin comentar.",
+   "estado": "bajo → presente (arpa) → pico en «se desplomó la bolsa» → presente → nota grave en la deuda de Londres",
+   "voz_lufs": -15.7,
+   "dur": 92.37
+  },
+  "s06": {
+   "piezas": [
+    {
+     "archivo": "s06-m4.mp3",
+     "desde_s": 0.0,
+     "dura_s": 112.17,
+     "mb": 1.8
+    }
+   ],
+   "capas": [
+    {
+     "pista": "ep2",
+     "pista_desde": 85.36,
+     "pista_hasta": 117.93,
+     "escena_desde": -0.4,
+     "escena_hasta": 32.16,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "ep2-recorrido (la columna) vuelve bajo la pregunta y abre el viaje de la plata por mar",
+     "lufs_fragmento": -15.8
+    },
+    {
+     "pista": "cierre",
+     "pista_desde": 0.4,
+     "pista_hasta": 84.9,
+     "escena_desde": 27.66,
+     "escena_hasta": 112.17,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "el contrabando se cuenta sobre una música cansada y pareja que no se detiene",
+     "lufs_fragmento": -15.4
+    }
+   ],
+   "motivo": "La plata sale por mar: ep2-recorrido abre el viaje; la chacona cansada sostiene el contrabando, baja cuando la voz lee el diario de Witt y sube con «Se hizo esa noche».",
+   "estado": "bajo (ep2 bajo la pregunta) → presente en «salían por mar» → bajo → presente (chacona cansada) → bajo en el diario de Witt → presente → bajo → presente en la protección del prefecto",
+   "voz_lufs": -15.9,
+   "dur": 111.67
+  },
+  "s07": {
+   "piezas": [
+    {
+     "archivo": "s07-m4.mp3",
+     "desde_s": 0.0,
+     "dura_s": 97.47,
+     "mb": 1.56
+    }
+   ],
+   "capas": [
+    {
+     "pista": "cierre",
+     "pista_desde": 84.0,
+     "pista_hasta": 91.87,
+     "escena_desde": -0.4,
+     "escena_hasta": 7.46,
+     "estados": [
+      "presente"
+     ],
+     "motivo": "el contrabando se cuenta sobre una música cansada y pareja que no se detiene",
+     "lufs_fragmento": -15.4
+    },
+    {
+     "pista": "rebel",
+     "pista_desde": 60.23,
+     "pista_hasta": 143.34,
+     "escena_desde": 2.46,
+     "escena_hasta": 85.57,
+     "estados": [
+      "bajo",
+      "presente",
+      "protagonista"
+     ],
+     "motivo": "la rebelión crece con el guano: el pico del episodio es un derrumbe, no una fanfarria; nadie ganó",
+     "lufs_fragmento": -15.3
+    },
+    {
+     "pista": "ep2",
+     "pista_desde": 119.84,
+     "pista_hasta": 135.73,
+     "escena_desde": 81.57,
+     "escena_hasta": 97.47,
+     "estados": [
+      "protagonista"
+     ],
+     "motivo": "tras el golpe grave de la rebelión, el final de ep2-recorrido cubre la cola del guano: música sola, protagonista",
+     "lufs_fragmento": -14.6
+    }
+   ],
+   "motivo": "El pico del episodio: la rebelión crece desde el comienzo de la escena, es protagonista en los respiros largos y su golpe grave cae en «un antiguo socio del banquero»; el final de ep2-recorrido cubre la cola, sin fanfarria.",
+   "estado": "bajo → presente → protagonista en los respiros → presente → bajo (Vidal) → presente (golpe grave) → protagonista (cola, ep2)",
+   "voz_lufs": -15.7,
+   "dur": 96.97
+  },
+  "s08": {
+   "piezas": [
+    {
+     "archivo": "s08-m4.mp3",
+     "desde_s": 0.0,
+     "dura_s": 106.67,
+     "mb": 1.71
+    }
+   ],
+   "capas": [
+    {
+     "pista": "ep2",
+     "pista_desde": 134.83,
+     "pista_hasta": 141.36,
+     "escena_desde": -0.4,
+     "escena_hasta": 6.13,
+     "estados": [
+      "presente",
+      "protagonista"
+     ],
+     "motivo": "tras el golpe grave de la rebelión, el final de ep2-recorrido cubre la cola del guano: música sola, protagonista",
+     "lufs_fragmento": -14.6
+    },
+    {
+     "pista": "respiro",
+     "pista_desde": 92.54,
+     "pista_hasta": 137.18,
+     "escena_desde": 1.63,
+     "escena_hasta": 46.27,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "el arpa es el hilo de mesa de los consignatarios y del uno por ciento al mes",
+     "lufs_fragmento": -15.9
+    },
+    {
+     "pista": "golpe",
+     "pista_desde": 0.16,
+     "pista_hasta": 53.25,
+     "escena_desde": 41.77,
+     "escena_hasta": 94.86,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "el golpe (su comienzo) cae sobre el papel que valía la quinta parte",
+     "lufs_fragmento": -14.0
+    },
+    {
+     "pista": "ladeuda",
+     "pista_desde": 2.11,
+     "pista_hasta": 18.42,
+     "escena_desde": 90.36,
+     "escena_hasta": 106.67,
+     "estados": [
+      "presente"
+     ],
+     "motivo": "la deuda (Prólogo) lleva el cierre de s08 y el canje de 1849",
+     "lufs_fragmento": -18.6
+    }
+   ],
+   "motivo": "Los adelantos con interés se cuentan sobre un arpa pareja; el golpe cae en el papel que valía unos cinco; la escena termina presente.",
+   "estado": "presente (ep2, cola del guano) → bajo (arpa) → presente en «el uno por ciento al mes» → bajo → presente → golpe bajo → presente en el papel que valía cinco",
+   "voz_lufs": -15.8,
+   "dur": 106.17
+  },
+  "s09": {
+   "piezas": [
+    {
+     "archivo": "s09-m4a.mp3",
+     "desde_s": 0.0,
+     "dura_s": 85.07,
+     "mb": 1.36
+    },
+    {
+     "archivo": "s09-m4b.mp3",
+     "desde_s": 84.5667,
+     "dura_s": 99.47,
+     "mb": 1.59
+    },
+    {
+     "archivo": "s09-m4c.mp3",
+     "desde_s": 183.5333,
+     "dura_s": 28.53,
+     "mb": 0.46
+    }
+   ],
+   "capas": [
+    {
+     "pista": "ladeuda",
+     "pista_desde": 17.52,
+     "pista_hasta": 35.95,
+     "escena_desde": -0.4,
+     "escena_hasta": 18.03,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "la deuda (Prólogo) lleva el cierre de s08 y el canje de 1849",
+     "lufs_fragmento": -18.6
+    },
+    {
+     "pista": "aprend",
+     "pista_desde": 3.84,
+     "pista_hasta": 46.44,
+     "escena_desde": 13.53,
+     "escena_hasta": 56.13,
+     "estados": [
+      "bajo"
+     ],
+     "motivo": "aprender a medir (calma, medida) sostiene las cuentas: el canje y la cuenta de Quiroz",
+     "lufs_fragmento": -20.4
+    },
+    {
+     "pista": "aprend",
+     "pista_desde": 47.37,
+     "pista_hasta": 90.24,
+     "escena_desde": 55.13,
+     "escena_hasta": 98.0,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "salta el hueco mudo de aprender a medir sobre un compás",
+     "lufs_fragmento": -15.7
+    },
+    {
+     "pista": "rebel",
+     "pista_desde": 0.51,
+     "pista_hasta": 60.12,
+     "escena_desde": 93.5,
+     "escena_hasta": 153.11,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "la rebelión, en su comienzo quieto, lleva los desenlaces (La Fuente, el peculado) y crece hacia la excepción de La Mar",
+     "lufs_fragmento": -17.2
+    },
+    {
+     "pista": "cierre",
+     "pista_desde": 95.25,
+     "pista_hasta": 146.96,
+     "escena_desde": 148.11,
+     "escena_hasta": 199.82,
+     "estados": [
+      "bajo",
+      "presente"
+     ],
+     "motivo": "el eco de la pregunta central cae sobre la chacona cansada: el sistema sigue",
+     "lufs_fragmento": -17.1
+    },
+    {
+     "pista": "tema",
+     "pista_desde": 0.53,
+     "pista_hasta": 16.78,
+     "escena_desde": 195.82,
+     "escena_hasta": 212.07,
+     "estados": [
+      "presente",
+      "protagonista"
+     ],
+     "motivo": "el tema del canal (provisional) entra con «Próximo episodio» y cubre la tarjeta hasta el último cuadro",
+     "lufs_fragmento": -14.7
+    }
+   ],
+   "motivo": "El balance sin subrayar las cifras: la deuda y aprender a medir sostienen el canje y la cuenta de Quiroz; la rebelión, quieta, lleva los desenlaces; la chacona cansada cierra el círculo y el tema llega como respuesta anclado a «Próximo episodio».",
+   "estado": "presente (la deuda) → bajo → presente → bajo (cuenta de Quiroz) → presente en la última pregunta → bajo (rebelión) → presente en la excepción → chacona presente en el eco → bajo → presente → tema protagonista hasta el final",
+   "voz_lufs": -15.8,
+   "dur": 212.07
+  }
+ },
+ "empalmes": [
+  {
+   "que": "tensión → chacona (s01, «Y una guerra hay que pagarla»)",
+   "episodio_s": 84.05,
+   "de": "tension",
+   "a": "recorr",
+   "L_s": 5.0,
+   "compas_de_B_en_pista_s": 2.73
+  },
+  {
+   "que": "chacona → tensión (s02, «Quiroz le puso un nombre a todo esto»)",
+   "episodio_s": 265.14,
+   "de": "recorr",
+   "a": "tension",
+   "L_s": 4.8,
+   "compas_de_B_en_pista_s": 92.14
+  },
+  {
+   "que": "tensión → golpe (s03, pausa antes de «Falta ver qué pasó con los que perdieron algo»)",
+   "episodio_s": 309.23,
+   "de": "tension",
+   "a": "golpe",
+   "L_s": 5.0,
+   "compas_de_B_en_pista_s": 56.03
+  },
+  {
+   "que": "ep2-recorrido → respiro (s04, «El abogado habló de usura»)",
+   "episodio_s": 414.45,
+   "de": "ep2",
+   "a": "respiro",
+   "L_s": 5.0,
+   "compas_de_B_en_pista_s": 0.86
+  },
+  {
+   "que": "respiro → golpe (s05, «A fines de mil ochocientos veinticinco se desplomó»)",
+   "episodio_s": 498.92,
+   "de": "respiro",
+   "a": "golpe",
+   "L_s": 4.0,
+   "compas_de_B_en_pista_s": 103.31
+  },
+  {
+   "que": "golpe → ep2-recorrido (s05, «Y esa bolsa no volvió a abrirse»)",
+   "episodio_s": 537.37,
+   "de": "golpe",
+   "a": "ep2",
+   "L_s": 3.5,
+   "compas_de_B_en_pista_s": 68.64
+  },
+  {
+   "que": "ep2-recorrido → chacona cansada (s06, «El contrabando funcionaba así»)",
+   "episodio_s": 582.16,
+   "de": "ep2",
+   "a": "cierre",
+   "L_s": 4.5,
+   "compas_de_B_en_pista_s": 0.4
+  },
+  {
+   "que": "chacona cansada → rebelión (s07, «Lo que iba a pagar la deuda estaba en las islas»)",
+   "episodio_s": 668.63,
+   "de": "cierre",
+   "a": "rebel",
+   "L_s": 5.0,
+   "compas_de_B_en_pista_s": 60.23
+  },
+  {
+   "que": "rebelión → ep2-recorrido (s07, «Entonces, el Perú por fin tenía con qué pagar»)",
+   "episodio_s": 747.74,
+   "de": "rebel",
+   "a": "ep2",
+   "L_s": 4.0,
+   "compas_de_B_en_pista_s": 119.84
+  },
+  {
+   "que": "ep2-recorrido → respiro (s08, «Siguió siendo el dueño»)",
+   "episodio_s": 764.76,
+   "de": "ep2",
+   "a": "respiro",
+   "L_s": 4.5,
+   "compas_de_B_en_pista_s": 92.54
+  },
+  {
+   "que": "respiro → golpe (s08, «Desde mil ochocientos cuarenta y dos, el consignatario más importante»)",
+   "episodio_s": 804.9,
+   "de": "respiro",
+   "a": "golpe",
+   "L_s": 4.5,
+   "compas_de_B_en_pista_s": 0.16
+  },
+  {
+   "que": "golpe → la deuda (s08, «Entonces, el guano se gastaba antes de venderse»)",
+   "episodio_s": 853.49,
+   "de": "golpe",
+   "a": "ladeuda",
+   "L_s": 4.5,
+   "compas_de_B_en_pista_s": 2.11
+  },
+  {
+   "que": "la deuda → aprender a medir (s09, «El arreglo fue un canje»)",
+   "episodio_s": 882.83,
+   "de": "ladeuda",
+   "a": "aprend",
+   "L_s": 4.5,
+   "compas_de_B_en_pista_s": 3.84
+  },
+  {
+   "que": "aprender a medir → aprender a medir (s09, salta su hueco mudo)",
+   "episodio_s": 924.43,
+   "de": "aprend",
+   "a": "aprend",
+   "L_s": 1.0,
+   "compas_de_B_en_pista_s": 47.37
+  },
+  {
+   "que": "aprender a medir → rebelión (s09, «Contra Kinder, los diplomáticos peruanos»)",
+   "episodio_s": 962.8,
+   "de": "aprend",
+   "a": "rebel",
+   "L_s": 4.5,
+   "compas_de_B_en_pista_s": 0.51
+  },
+  {
+   "que": "rebelión → chacona cansada (s09, «Entonces, ¿cuán endeudado nace un país…?»)",
+   "episodio_s": 1017.41,
+   "de": "rebel",
+   "a": "cierre",
+   "L_s": 5.0,
+   "compas_de_B_en_pista_s": 95.25
+  },
+  {
+   "que": "la chacona cansada → tema del canal (s09, «Próximo episodio»)",
+   "episodio_s": 1065.12,
+   "de": "cierre",
+   "a": "tema",
+   "L_s": 4.0,
+   "compas_de_B_en_pista_s": 0.53
+  }
+ ],
+ "usos_de_pista_s": {
+  "tension": [
+   [
+    0.4,
+    89.45
+   ],
+   [
+    92.14,
+    141.22
+   ]
+  ],
+  "recorr": [
+   [
+    2.73,
+    188.62
+   ]
+  ],
+  "golpe": [
+   [
+    56.03,
+    97.41
+   ],
+   [
+    103.31,
+    145.26
+   ],
+   [
+    0.16,
+    53.25
+   ]
+  ],
+  "ep2": [
+   [
+    1.2,
+    67.97
+   ],
+   [
+    68.64,
+    117.93
+   ],
+   [
+    119.84,
+    141.36
+   ]
+  ],
+  "respiro": [
+   [
+    0.86,
+    89.33
+   ],
+   [
+    92.54,
+    137.18
+   ]
+  ],
+  "cierre": [
+   [
+    0.4,
+    91.87
+   ],
+   [
+    95.25,
+    146.96
+   ]
+  ],
+  "rebel": [
+   [
+    60.23,
+    143.34
+   ],
+   [
+    0.51,
+    60.12
+   ]
+  ],
+  "ladeuda": [
+   [
+    2.11,
+    35.95
+   ]
+  ],
+  "aprend": [
+   [
+    3.84,
+    46.44
+   ],
+   [
+    47.37,
+    90.24
+   ]
+  ],
+  "tema": [
+   [
+    0.53,
+    16.78
+   ]
+  ]
+ },
+ "holgura_de_pista_s": {
+  "tension (G 0)": 55.0,
+  "recorr (G 84)": 3.3,
+  "tension (G 265)": 3.2,
+  "golpe (G 309)": 48.7,
+  "ep2 (G 353)": 76.5,
+  "respiro (G 414)": 50.0,
+  "golpe (G 499)": 0.8,
+  "ep2 (G 537)": 26.5,
+  "cierre (G 582)": 57.8,
+  "rebel (G 669)": 0.4,
+  "ep2 (G 748)": 3.1,
+  "respiro (G 765)": 2.2,
+  "golpe (G 805)": 92.8,
+  "ladeuda (G 853)": 0.1,
+  "aprend (G 883)": 44.2,
+  "aprend (G 924)": 0.4,
+  "rebel (G 963)": 83.7,
+  "cierre (G 1017)": 2.7,
+  "tema (G 1065)": 10.4
+ },
+ "maestros_wav": {
+  "ladeuda": {
+   "mp3": "s06-la-deuda.mp3",
+   "wav": [
+    "V01_mus-G_ver01_3"
+   ],
+   "lag_s": [
+    -1.86998
+   ],
+   "dur_maestro_s": 36.39,
+   "dur_mp3_s": 34.78,
+   "compuesta": false
+  }
+ }
+}
