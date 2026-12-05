@@ -314,6 +314,13 @@ El primero es el de Vega. [PAUSA 0,6s] Qué hizo: según Ulloa, en su gobierno l
 | «Qué le pasó: el libro no lo cuenta» | Campo `QUÉ LE PASÓ` · `EL LIBRO NO LO CUENTA`; cae el sello hueco `SIN DATO EN EL LIBRO` | Q, pp. 84-86 y nn. 59-60 |
 | «Sí cuenta por qué se permitían esas ganancias: las más altas autoridades recibían de regalo barras de plata el día de su santo» | Ventana `V_REGALOS`: arriba, dos siluetas (`LAS MÁS ALTAS AUTORIDADES`); abajo, el cajón de barras (`REGALO: BARRAS DE PLATA`) **sube** hacia ellas, `EL DÍA DE SU SANTO`. Primera respuesta a «hasta qué nivel». **Mascota 2** al volver al corcho | Q, p. 85 |
 
+**Piezas y anclas, apuntes H aplicados (5 dic., agente de imagen):**
+
+| Frase que la nombra | Pieza que entra (v6.2, apuntes H/I aplicados) | Fuente |
+|---|---|---|
+| «El primero es el de Vega» | La flecha `LO DENUNCIA` Ulloa → Vega entra tras el nombre de Vega (corrige el error «nada entra antes de ser nombrado») | Q, p. 85 |
+| «¿Qué hizo? ¿Cuánto dinero se llevó? ¿Qué le pasó?» | Las tres preguntas, sobre negro, 2 s cada una; el acta de Vega usa esos tres campos | Pregunta de Gerson |
+
 **Aire:**
 - Después de «¿quién podía parar la corrupción…?» (pausa de 1,5 s, que pasa a 4,5): **+3 s**. La pregunta queda sola y, debajo de ella, se traza el riel de izquierda a derecha, de `1560` a `1826`; se enciende el tramo `1750-1820` y el cursor cae en 1758 con un tic. Es la primera vez que el espectador ve la columna del video: necesita mirarla sin que le hablen.
 - La sorpresa del gato de la v3 (1,5 s) sale de aquí: pasa a la ESC 3. El respiro después de «unos doscientos» se queda en 1,5 s, con la llave roja quieta.
@@ -370,6 +377,17 @@ Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentr
 | «Antes de volver a Huancavelica» | Vuelta al corcho: Jorge Juan junto a Ulloa, `COAUTORES, 1749`; el «Discurso» bajo el hito 1749; el acta de Ulloa con sus tres primeros campos | Q, p. 60; p. 72 |
 | (aire, sin voz) | La nota *corruptela*, bajo el hito 1729. **Mascota 3** | Q, p. 76, n. 39 |
 
+**Piezas y anclas, apuntes H e I aplicados (5 dic., agente de imagen):**
+
+| Frase que la nombra | Pieza que entra (v6.2, apuntes H/I aplicados) | Fuente |
+|---|---|---|
+| «Empieza el abuso del Perú desde aquellos que debieran corregirlo» | Pantalla negra, letra grande, al menos 3,9 s; una sola vez | Q, p. 72 |
+| «escribieron un informe secreto» | La tira `ULLOA Y JUAN · COAUTORES, 1749` (referencia agrandada para llegar a 13 px) | Q, p. 60; p. 72 |
+| «Juan llegó sin problemas» | Jorge Juan cambia a la cara «secreto» con la cámara cerca (antes cambiaba fuera de cuadro) | — |
+| «un texto fundador» | `TEXTO FUNDADOR DE LA TRADICIÓN ANTICORRUPCIÓN` entra con la voz y queda hasta que se cierra la foto | Q, p. 62 |
+| «Para ese abuso, la época ya tenía una palabra: corruptela» (I1) | La foto del informe se cierra; el riel viaja a 1729 y entra la ficha `CORRUPTELA` | Q, p. 76, n. 39 |
+| «El diccionario de mil setecientos veintinueve» (I1) | Hito `1729 · «CORRUPTELA», EN EL DICCIONARIO`; la definición se lee mientras la voz la dice. Mascota 3 al final de la definición | Q, p. 76, n. 39 |
+
 **Aire:**
 - El viaje del riel de 1758 a 1735 dura 2,5 s y cae en la pausa de 0,6 s después de «algo así»: **+2 s**.
 - v6.2 (H4): el respiro R4 (la ruta y los papeles al mar) ya no existe: ahora tiene voz (frases 5 a 8). El respiro R2 (*corruptela*, 7 s) del A3 se conserva. Los barcos van **sin bandera**.
@@ -415,6 +433,19 @@ Entonces, la Corona vendía los cargos, y el que pagaba por uno venía a sacar d
 | «su premio» | La palabra del episodio, a pantalla completa, quieta 2,5 s | Q, p. 122 |
 | «Entonces, la Corona vendía los cargos» | Vuelta al corcho: la Corona, Cañete con `COMPRÓ EL CARGO`, la cartulina de la pirámide con un piso, `PREMIO DEL VIRREY` | Q, pp. 70-72 |
 
+**Piezas y anclas, apuntes I aplicados (5 dic., agente de imagen):**
+
+| Frase que la nombra | Pieza que entra (v6.2, apuntes H/I aplicados) | Fuente |
+|---|---|---|
+| «Los compradores eran sobre todo criollos ricos» (I7) | La imagen del criollo, 20 % más chica | Q, p. 70 |
+| «un cargo venal» (I8) | `CARGO VENAL · UN CARGO QUE SE PAGABA PARA OBTENERLO`, 100 px a la derecha | Q, p. 70 |
+| «para pagar sus guerras en Europa» (I9) | Bajo la imagen de la guerra: `PARA FINANCIAR GUERRAS EN EUROPA` | Q, p. 70 |
+| «el que compraba un cargo también vendía» (I3) | La cámara se queda en el plano de la carta de 1660 | Q, p. 103 |
+| «Esa práctica se abolió recién en mil ochocientos doce» (I3) | Recién entonces sale la ventana de Cañete y el riel viaja a 1812 | Q, p. 72 |
+| «Para lo que el virrey ganaba ilegalmente desde su puesto» | Ficha `LO QUE EL VIRREY GANABA · ILEGALMENTE, DESDE SU PUESTO` (llena el tramo; no dice «premio») | Q, p. 122 |
+| «su premio» | La palabra, a pantalla completa (sin cambio) | Q, p. 122 |
+| «Entonces, la Corona vendía los cargos, y el que pagaba por uno venía a sacar de él lo que había pagado» (I4) | Corona → flecha `VENDE CARGOS` → el criollo de 1633 que, cuadro a cuadro y con fundido, se pone peluca y toga (juez) → flecha roja `CORRUPTELA` → monedas. Sin silla ni bolsa | Q, pp. 70-72 |
+
 **Aire:**
 - El viaje de 1749 a 1633 dura 3,5 s; cae en la pausa de 0,5 s después de «mucho antes»: **+3 s**. Las décadas pasan con un tic cada una; la cámara frena en 1633 y el mostrador ya está ahí.
 - Después de «Murió antes de llegar a Lima» (pausa de 1 s): **+1,5 s** para el sillón vacío y el cuervo.
@@ -429,15 +460,17 @@ Entonces, la Corona vendía los cargos, y el que pagaba por uno venía a sacar d
 **Cambio:** de «el virrey representa al rey» a «el virrey viene a recuperar lo suyo».
 
 **VO:**
-Un ejemplo de antes de Ulloa. [PAUSA 0,4s] En mil setecientos siete llegó a Lima el virrey marqués de Castelldosrius. [PAUSA 0,5s] No compró el cargo. [PAUSA 0,4s] Había sido embajador de España en la corte de Luis Catorce, en Francia, y apoyó sin condiciones a Felipe Quinto, el primer rey Borbón, en la guerra por la corona española. [PAUSA 0,5s] En mil setecientos dos, el rey le dio el virreinato del Perú como recompensa. [PAUSA 0,4s] Pero la guerra en el mar no lo dejó embarcarse hasta mil setecientos seis, y esa misma guerra le costó sus propiedades en Barcelona, que cayó en manos del bando rival. [PAUSA 0,6s] Por eso llegaba, dice Quiroz, «fuertemente endeudado», y tal vez contaba con recuperar su fortuna en el Perú. [PAUSA 1,2s]
+Un ejemplo de antes de Ulloa. [PAUSA 0,4s] En mil setecientos siete llegó a Lima el virrey marqués de Castelldosrius. [PAUSA 0,5s] No compró el cargo. [PAUSA 0,4s] Había sido embajador de España en la corte de Luis Catorce, en Francia, y apoyó sin condiciones a Felipe Quinto, el primer rey Borbón, en la guerra por la corona española. [PAUSA 0,5s] En mil setecientos dos, el rey le dio el virreinato del Perú como recompensa. [PAUSA 0,4s] Pero la guerra en el mar no lo dejó embarcarse hasta mil setecientos seis, y esa misma guerra le costó sus propiedades en Barcelona, que cayó en manos del bando rival. [PAUSA 0,6s] Según Quiroz, el futuro virrey estaba «fuertemente endeudado», prometía devolver favores y tal vez contaba con recuperar su fortuna en el Perú. [PAUSA 0,5s] Pidió la licencia de viaje de costumbre, pero para un séquito inusualmente grande, en el que había muchos franceses. [PAUSA 1,2s]
 
-Se asoció con comerciantes de alto rango, nacidos en España. [PAUSA 0,4s] Contra las órdenes de la Corona, ellos metían mercancía de contrabando en barcos franceses. [PAUSA 0,6s] De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte. [PAUSA 1,2s]
+Se asoció con comerciantes de alto rango, nacidos en España. [PAUSA 0,4s] Contra las órdenes de la Corona, ellos hacían contrabando con capitanes de barcos franceses. [PAUSA 0,6s] De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte. [PAUSA 0,6s] Esa parte no la cobraba él mismo: lo hacía un hombre de su confianza, que también manejaba lo que el virrey cobraba por nombrar autoridades interinas. [PAUSA 0,5s] En Pisco, adonde llegaban naves francesas, una de esas autoridades interinas ocupó el lugar del titular, Francisco Espinosa. [PAUSA 1,2s]
 
-Lo denunciaron comerciantes rivales. [PAUSA 0,4s] En Madrid, el fiscal del caso calculó que, en diez años, los franceses se habían llevado cerca de cien millones de pesos en plata. [PAUSA 0,6s] Y sostuvo que el palacio del virrey se había convertido en un «burdel». [PAUSA 1,2s]
+Lo denunció ante el Consejo de Indias la facción de Espinosa, que reunía a muchos comerciantes vascos contrarios a ese contrabando «corrupto». [PAUSA 0,4s] En Madrid, el fiscal del caso calculó que, en diez años, los franceses se habían llevado cerca de cien millones de pesos en plata. [PAUSA 0,6s] Y sostuvo que el palacio del virrey se había convertido en un «burdel». [PAUSA 1,2s]
 
 Castelldosrius fue separado del cargo, una sanción con pocos precedentes, y murió en Lima esperando su apelación. [PAUSA 1s]
 
 Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas. Lo grueso se sacaba más abajo. [PAUSA 1,5s]
+
+**Voz v6.2b (5 dic.):** apunte de Gerson «aún no unimos todos los puntos». Escritas por el Escribidor y con fe del Escribano (0 altas, 0 medias; contra Q, pp. 94-95): la deuda y los favores prometidos, la licencia para un séquito con muchos franceses, el contrabando con capitanes franceses (antes «metían mercancía… en barcos franceses»), el hombre de confianza que cobraba la parte del virrey y lo cobrado por nombrar autoridades interinas, el interino de Pisco en lugar del titular Espinosa, y la facción de Espinosa como denunciante. Sin causas que el libro no da: no se dice que Espinosa denunciara por haber sido desplazado ni que el interino pagara. Toma nueva de s03.
 
 **Voz v5:** **cambian dos frases** (13 frases; la v4 tenía 12). La 3 nombra al rey: «Felipe Quinto, el primer rey Borbón, se lo dio como recompensa» (notas 9 y 13; Q, p. 94). La 5 se parte en dos (5 y 6): iba cortada en cinco tramos y decía «contra un decreto del rey», que no era un decreto único ni decía de qué rey; ahora, «Contra las órdenes de la Corona» (Q, p. 93: «la Corona implementó una serie de órdenes, pesquisas y medidas»). Toma nueva de s03. Todo lo que el animatic numera después de la 5 sube uno.
 
@@ -464,6 +497,23 @@ Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas. Lo 
 | «separado del cargo» | Hito `1709`; flecha de **castigo** de la Corona. Sello `SEPARADO DEL CARGO`. Se llena su acta | Q, p. 95 |
 | «murió en Lima» | Hito `1710`; apagado, `1717` | Q, p. 95 |
 | «Lo grueso se sacaba más abajo» | La cámara baja por la cartulina de la pirámide al piso vacío | Q, p. 124 |
+
+**Piezas y anclas, apuntes I aplicados y voz v6.2b (5 dic., agente de imagen):**
+
+| Frase que la nombra | Pieza que entra (v6.2, apuntes H/I aplicados) | Fuente |
+|---|---|---|
+| «embajador de España en la corte de Luis Catorce» (I5) | Silueta de rey `LUIS XIV · REY DE FRANCIA` y `FUE EMBAJADOR EN SU CORTE` | Q, p. 94 |
+| «el rey le dio el virreinato… como recompensa» | `1702 · EL VIRREINATO, EN RECOMPENSA` (también en el rótulo del hito); la flecha de cargo entra con «le dio» | Q, p. 94 |
+| «no lo dejó embarcarse hasta mil setecientos seis» (I6) | `1706 · RECIÉN PUEDE EMBARCARSE`, con el recorte de la guerra | Q, p. 94 |
+| «sus propiedades en Barcelona» (I6) | `PIERDE SUS PROPIEDADES EN BARCELONA` | Q, p. 94 |
+| «prometía devolver favores» / «tal vez contaba» | `PROMETÍA DEVOLVER FAVORES`; `TAL VEZ CONTABA CON RECUPERAR SU FORTUNA` (3 s en pantalla) | Q, p. 94 |
+| «Pidió la licencia de viaje de costumbre» | `LICENCIA DE VIAJE DE COSTUMBRE, PERO CON UN SÉQUITO MUY GRANDE: MUCHOS FRANCESES` | Q, p. 94 |
+| «Se asoció con comerciantes» (I6) | La cámara se corre a la izquierda, a los socios | Q, p. 94 |
+| «hacían contrabando con capitanes de barcos franceses» | Contrabando y costa de Pisco (los anclajes de la v6 pasan a estas palabras) | Q, p. 93-94 |
+| «un hombre de su confianza» / «por nombrar autoridades interinas» | `ANTONIO MARÍ GINOVÉS, SU HOMBRE DE CONFIANZA`; `COBRABA POR NOMBRAR AUTORIDADES INTERINAS` (ventana de Pisco) | Q, pp. 94-95 |
+| «En Pisco… ocupó el lugar del titular, Francisco Espinosa» | `EN PISCO, UN INTERINO OCUPA EL LUGAR DEL TITULAR FRANCISCO ESPINOSA` (no dice que pagó) | Q, p. 95 |
+| «Lo denunció ante el Consejo de Indias la facción de Espinosa» | Silueta de Espinosa con `SU FACCIÓN: COMERCIANTES VASCOS`, tira `FACCIÓN DE ESPINOSA…` y flecha `LO DENUNCIA` (no dice que denunció por haber sido desplazado) | Q, p. 95 |
+| «Castelldosrius fue separado del cargo» | Acta: QUÉ HIZO · CUÁNTO DINERO SE LLEVÓ (`EL 25 % DE UNOS 3 MILLONES DE PESOS`) · QUÉ LE PASÓ | Q, pp. 94-95 |
 
 **Aire:**
 - Después de «en barcos franceses» (pausa de 0,6 s): **+4 s** sin voz. El paneo de la costa de Pisco: llegan los tres barcos, uno por uno, y de cada uno baja una lancha con fardos distintos (telas, cajas, toneles). Es la primera vez que el contrabando **se ve** como algo que llega, no como una palabra.
@@ -806,6 +856,13 @@ Entonces, ¿hasta dónde había llegado? [PAUSA 0,5s] Ulloa perdió, Túpac Amar
 | «Un viejo minero» | Su silueta, sin color, y la tarjeta con su cita; `1791` | Q, p. 118, n. 142 |
 | «Ulloa perdió» | Último campo de su acta: `SENTENCIA DE SU RESIDENCIA: NO CONSTA EN EL LIBRO` | [INF] |
 | «Alfonso Quiroz lo dice así» | Su medallón, abajo; la respuesta, bajo la pregunta | Q, p. 126 |
+
+**Piezas y anclas, apuntes G e I aplicados (5 dic., agente de imagen):**
+
+| Frase que la nombra | Pieza que entra (v6.2, apuntes H/I aplicados) | Fuente |
+|---|---|---|
+| «Entonces, ¿hasta dónde había llegado?» (G) | Pantalla negra con `¿HASTA DÓNDE HABÍA LLEGADO?` en 118 px, una vez, 2,6 s o más (sustituye a la vieja «¿Quién podía pararlo?», que ya no está en `escenas.json`) | Pregunta del guion |
+| «Según Quiroz, Amat… se vio envuelto en múltiples corruptelas» | Acta de Amat: QUÉ HIZO · CUÁNTO DINERO SE LLEVÓ = `NO CONSTA EN EL LIBRO` · QUÉ LE PASÓ = fiadores por 100 000, demandas por más de 750 000, sin sentencia en el libro | Q, pp. 106-109 |
 
 **Aire:**
 - Después de «el libro no dice cómo terminó» (pausa de 1,5 s): **+3 s** para la mascota 8, antes de «Quiroz advierte». Va aquí, lejos de los tres empleados presos, del derrumbe y del minero.

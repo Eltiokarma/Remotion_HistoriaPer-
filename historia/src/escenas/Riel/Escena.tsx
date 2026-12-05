@@ -23,7 +23,7 @@ import type { EscenaProps } from '../../esquema';
 import { fuente } from '../../estilo/fuentes';
 import { ConCifras } from '../../components/texto/Cifras';
 import { Mesa } from '../Mesa/Escena';
-import { FUNDE_EXPRESION, pasoCiclo } from '../Mesa/ciclo';
+import { FUNDE_EXPRESION, avanceCiclo, pasoCiclo } from '../Mesa/ciclo';
 import type { esquema } from './esquema';
 
 type P = z.infer<typeof esquema>;
@@ -162,7 +162,7 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
           {p.figuras.map((f, i) => {
             const paso = pasoCiclo(t, f, p.en);
             return f.lista.map((src, j) => (
-              <Img key={`${i}-${j}`} src={staticFile(src)} style={{ position: 'absolute', left: f.dx - f.w / 2, top: f.dy, width: f.w, transform: `translateY(-100%)${f.voltea ? ' scaleX(-1)' : ''}`, opacity: j === paso ? 1 : 0, filter: sombraSilueta(3) }} />
+              <Img key={`${i}-${j}`} src={staticFile(src)} style={{ position: 'absolute', left: f.dx - f.w / 2, top: f.dy, width: f.w, transform: `translateY(-100%)${f.voltea ? ' scaleX(-1)' : ''}`, opacity: f.funde ? (j === paso ? (paso === 0 ? 1 : avanceCiclo(t, f, p.en, f.funde)) : j === paso - 1 ? 1 : 0) : (j === paso ? 1 : 0), filter: sombraSilueta(3) }} />
             ));
           })}
         </div>

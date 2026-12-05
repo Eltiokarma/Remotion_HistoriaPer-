@@ -120,7 +120,7 @@ const pieza = z.object({
    */
   expresiones: z.array(z.object({ en: z.number(), src: z.string(), origen: z.number(), recorte: z.object({ cx: z.number(), cy: z.number(), ancho: z.number() }), fondo: z.string().optional() })).optional(),
   /** recorte: un grupo de figuras que actúan (§25.3) en lugar de la imagen: cada una con su ciclo, su lugar (px desde el centro) y su alto. */
-  figuras: z.array(esquemaCiclo.extend({ dx: z.number(), dy: z.number(), w: z.number().positive(), voltea: z.boolean().default(false) })).optional(),
+  figuras: z.array(esquemaCiclo.extend({ dx: z.number(), dy: z.number(), w: z.number().positive(), voltea: z.boolean().default(false), funde: z.number().positive().optional() })).optional(),
 });
 
 const clave = z.object({ en: z.number(), x: z.number(), y: z.number(), dura: z.number().default(0.01), pose: z.string().optional(), alto: z.number().optional(),

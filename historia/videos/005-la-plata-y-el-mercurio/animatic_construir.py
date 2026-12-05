@@ -41,7 +41,7 @@ RESP = {
     "s00": [(3, 3.0)],                                   # la pregunta sola; debajo se traza el riel
     "s01": [(0, 2.0)],                                   # viaje 1758 → 1735 (v6.2, H4: el regreso de 1744 ya tiene voz y no necesita respiro)
     "s02": [(0, 3.0), (7, 1.5)],                         # viaje 1749 → 1633; el sillón vacío y el cuervo
-    "s03": [(5, 4.5), (6, 2.6), (10, 14.0)],              # los barcos y la lancha; el gato del negocio redondo; el acta de Castelldosrius
+    "s03": [(9, 4.5), (10, 2.6), (16, 14.0)],              # los barcos y la lancha; el gato del negocio redondo; el acta de Castelldosrius (v6.2b: la voz de s03 tiene 19 frases)
     "s04": [(3, 2.0), (4, 4.5), (5, 2.0), (9, 2.0)],     # doble cuenta; las monedas por una mula; 1560; Guamán Poma
     "s05": [(0, 4.5), (5, 2.5), (7, 3.0), (13, 2.5), (18, 5.0), (20, 3.0)],   # (0): el recorrido de la mina al almacén (nota 24)
     "s06": [(2, 3.0), (8, 5.0)],                        # los sueltan; el premio sobre el sobre
@@ -61,7 +61,7 @@ RIEL = {
     "h-venta-1633": {"rotulo": "SE VENDEN LOS CARGOS DEL TESORO", "barra": "LA VENTA DE CARGOS · 1633-1812", "fila": 0},
     "h-carta-1660": {"rotulo": "CARTA ANÓNIMA"}, "h-oidor-1687": {"rotulo": "YA SE VENDE EL CARGO DE JUEZ"},
     "h-canete-1690": {"rotulo": "CAÑETE COMPRA EL CARGO DE VIRREY", "barra": "", "fila": 1},
-    "h-recompensa-1702": {"rotulo": "EL CARGO, EN RECOMPENSA"},
+    "h-recompensa-1702": {"rotulo": "EL VIRREINATO, EN RECOMPENSA"},
     "h-castelldosrius-1707": {"rotulo": "LLEGA A LIMA UN NUEVO VIRREY", "barra": "1707-1710", "fila": 1, "bando": "investigado"},
     "h-separado-1709": {"rotulo": "SEPARADO DEL CARGO · MUERE EN 1710"}, "h-oficial-1711": {"rotulo": "UN OFICIAL DENUNCIA Y PIERDE SU PUESTO", "bando": "denuncio"},
     "h-residencia-1717": {"rotulo": "SU RESIDENCIA: SIN PENA"}, "h-corruptela-1729": {"rotulo": "«CORRUPTELA», EN EL DICCIONARIO"},
@@ -144,7 +144,10 @@ for S, props in ESC:
         e["audio"] = a
         e["estado_musica"] = MUSICA_V2[S.s]["estado"]
     if SONIDO_V2:
-        SS.aplica(e, SONIDO_V2, _previo_sfx)   # efectos y ambientes del sonido v2 (sonido_construir.py): solo props.sfx, beats amb* y audio.ambientes
+        try:
+            SS.aplica(e, SONIDO_V2, _previo_sfx)   # efectos y ambientes del sonido v2 (sonido_construir.py): solo props.sfx, beats amb* y audio.ambientes
+        except SystemExit as _x:   # la voz de la escena cambió (v6.2) y su plan de sonido sigue en los tiempos viejos: queda con los efectos genéricos hasta rehacer sonido_construir.py
+            EP.avisos.append(f"{S.s}: plan de sonido v2 desactualizado ({_x}); la escena queda con los efectos genéricos hasta correr sonido_construir.py")
     escenas.append(e)
 video = {
     "id": "005-la-plata-y-el-mercurio", "titulo": "Ep. 1 · La plata y el mercurio", "formato": "largo", "fps": 30, "ancho": 1920, "alto": 1080,

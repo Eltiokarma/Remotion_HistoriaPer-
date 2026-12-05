@@ -1661,6 +1661,36 @@
       "bytes": 688329,
       "subido": "2026-12-03"
     },
+    "public/compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-01.png": {
+      "sha256": "d8ed4368356dc7fcd36657e90808405660f257c11a07005303cc74861261bef8",
+      "bytes": 850274,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-02.png": {
+      "sha256": "b4b6d82f07b9d7e1a5d9d91ea0faa76c148ff7032e9a29a8b913ee8119fbf35e",
+      "bytes": 840614,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-03.png": {
+      "sha256": "336a1b177fff9cf29bfc1dc643720914995f2c601824e0c16ee0abb592026126",
+      "bytes": 909843,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-04.png": {
+      "sha256": "be6931daba02c04ba94e299d7ff55c3bf8b0360b3688b96687c68c7bc2c387ca",
+      "bytes": 966068,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-05.png": {
+      "sha256": "e0ecf3bb4eb7e2fbddb1b05caaa574fe124a48dc5e915f15fcc9d61f6124d70c",
+      "bytes": 969432,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-06.png": {
+      "sha256": "13e3b3d5784b6e24b69a1697489f20178d4ccebbc0f89d333fccf216e90dbac6",
+      "bytes": 984271,
+      "subido": "2026-12-05"
+    },
     "public/compartido/imagenes/expediente/figuras/v7/criollo-baston/criollo-baston-01.png": {
       "sha256": "1a06874a49f4a9706d96d8328a7c42946d135ab37a42ae92c8e2650f2fce6d8c",
       "bytes": 1173763,
@@ -2895,6 +2925,11 @@
       "sha256": "6a6fd020f378538b620a6b507be657b82d5f7f52a8e3ba08321f726aefc3a414",
       "bytes": 8998132,
       "subido": "2026-12-03"
+    },
+    "public/compartido/imagenes/expediente/hojas/v7/criollo-a-juez-hoja.png": {
+      "sha256": "8d7fc5872ad8e856907da8e9cd7ae56216a84a611d5f2a301aad17664f8c5a60",
+      "bytes": 9224152,
+      "subido": "2026-12-05"
     },
     "public/compartido/imagenes/expediente/hojas/v7/criollo-baston-hoja.png": {
       "sha256": "56486786e822317794d7ec1c284bf64cc05d5df9accf61fd5ee1acb3ecc4cfbd",
@@ -9512,9 +9547,9 @@
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_CUENTAS.jpg": {
-      "sha256": "3a44330fde60a337384bd85d3d559e32e164fab37a04aae7b6058d5e7ff0bbcc",
-      "bytes": 286359,
-      "subido": "2026-12-03"
+      "sha256": "013e67f784243039bdae114cc8362798a48c3ea1542fe277b8d0506d82c03c9b",
+      "bytes": 285458,
+      "subido": "2026-12-05"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_CUZCO.jpg": {
       "sha256": "6d311ad79107e0c5f3704c3d8f99789b5faaccd165b8e2023ae4e7d081379816",
@@ -9527,9 +9562,9 @@
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_DISCURSO.jpg": {
-      "sha256": "94ab4aa48b83b1734bdd1811c56ff89f3c33d8131cd04b678568ad9d1c3b9e99",
-      "bytes": 284932,
-      "subido": "2026-12-03"
+      "sha256": "5b166adec1ee61bdb9266d2b624fbbcceebfb293fb44862085105275fd8089c7",
+      "bytes": 284873,
+      "subido": "2026-12-05"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_FUNDICION.jpg": {
       "sha256": "cac3a9262a3c08857104f6cf13099eb03586eaab180de0a255ef9dffcf518ae7",
@@ -9542,9 +9577,9 @@
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_HUANCA.jpg": {
-      "sha256": "a5d5d92907c4cb712d897c36a10c7573f472526880d7f4e22582587136e8af13",
-      "bytes": 455652,
-      "subido": "2026-12-03"
+      "sha256": "b9651d761d17fa4ce1659f2059ebd9f988b59c321b5bb2e52753c7a31ea91d4d",
+      "bytes": 456010,
+      "subido": "2026-12-05"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_INGENIO.jpg": {
       "sha256": "709a3b00402541a674dce89e005cf4963c4b032c9ed888ce2d66009ea7c3a0ea",
@@ -9602,9 +9637,14 @@
       "subido": "2026-12-03"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_QUITO.jpg": {
-      "sha256": "8a3e985d8d9239c1b282569c82b1fdda6577f543b8edb9d7c8074bd12e5f4da2",
-      "bytes": 413105,
-      "subido": "2026-12-03"
+      "sha256": "e28480b22ea65ea96ff41e7e9da42b57f30e5aecb283b718d430d51065e17fc4",
+      "bytes": 429414,
+      "subido": "2026-12-05"
+    },
+    "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REGALOS.jpg": {
+      "sha256": "fee5aaeda4d615a5d451f3bc9172a8cc0dd9855cc73f945920f03de597ec1029",
+      "bytes": 282851,
+      "subido": "2026-12-05"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REMATE.jpg": {
       "sha256": "cdedbb89c968802caee1ee2c5bcffaf2fb4b8b1674728c2401f88e145c0682f4",

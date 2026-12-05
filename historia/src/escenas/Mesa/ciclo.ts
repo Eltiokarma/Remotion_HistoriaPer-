@@ -30,5 +30,17 @@ export const pasoCiclo = (t: number, cu: Pick<Ciclo, 'lista' | 'cps' | 'hasta' |
   return cu.bucle === false ? Math.min(i, n - 1) : i % n;
 };
 
+/** Opt-in (`funde`, s): la fracción de la transición hacia el cuadro `paso` en el segundo `t` (0 a 1), para fundir un cuadro con el siguiente
+ *  en una transformación a pocos cuadros por segundo (Ep. 1, criollo-a-juez). Solo vale con `bucle: false`; ignora las pausas finas. */
+export const avanceCiclo = (t: number, cu: Pick<Ciclo, 'lista' | 'cps' | 'arranca' | 'pausas' | 'hasta'>, en: number, funde: number): number => {
+  const t0 = cu.arranca ?? en;
+  const t1 = Math.min(t, cu.hasta ?? t);
+  let corre = Math.max(0, t1 - t0);
+  for (const [a, b] of cu.pausas ?? []) corre -= Math.max(0, Math.min(b, t1) - Math.max(a, t0));
+  const e = Math.max(0, corre) * cu.cps;
+  const dentro = Math.min(e, cu.lista.length - 1) % 1 === 0 && e >= cu.lista.length - 1 ? e - (cu.lista.length - 1) : e % 1;   // el último cuadro se funde una vez y queda
+  return Math.min(1, dentro / Math.max(1e-6, funde * cu.cps));
+};
+
 /** s: el cambio de expresión de una cara o de una silueta (§25.1), un fundido corto, sin deformar (`riel_piezas.FUNDE_EXPRESION`). */
 export const FUNDE_EXPRESION = 0.15;
