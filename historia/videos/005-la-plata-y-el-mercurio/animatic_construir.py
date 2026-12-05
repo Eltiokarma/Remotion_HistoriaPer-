@@ -149,7 +149,7 @@ for S, props in ESC:
 video = {
     "id": "005-la-plata-y-el-mercurio", "titulo": "Ep. 1 · La plata y el mercurio", "formato": "largo", "fps": 30, "ancho": 1920, "alto": 1080,
     "paleta": {"fondo": "#1c1b19", "papel": "#ede4d3", "ocre": "#c2a878", "rojo": "#b3261e", "verde": "#5e6b4e"},
-    "pregunta_central": "Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién podía pararlo?",
+    "pregunta_central": "¿Hasta qué nivel había llegado la corrupción durante el virreinato?",
     "atmosfera": {"grano": 0.08, "vineta": 0.4},
     "excepciones": [
         {"regla": "paleta", "motivo": "ilustraciones de Higgsfield y de la galería del Ep. 3; la paleta de relaciones del expediente (tintas de flecha, el ultramar del gato) y los "

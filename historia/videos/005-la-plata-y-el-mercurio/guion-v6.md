@@ -5,7 +5,7 @@
 **Estado:** versión 6 del 3 de diciembre de 2026, sobre `guion-v5.md` (el del animatic A6, que no se toca: es el historial). Responde a las dos notas de Gerson al A6 que piden más guion: la carta de Ulloa a Amat (ESC 6, hacia 10:45) y la cuenta de la corrupción (ESC 9). Plan: [`plan_revision_s06_s09_2026-12-03.md`](plan_revision_s06_s09_2026-12-03.md). Cambian **solo la cola de la ESC 6** (lo que sigue al silencio de «y perdió») **y la ESC 9 entera**; lo demás es la v5 tal cual, y el estado de la v5 sigue valiendo para lo que no cambió. Cotejo independiente frase por frase: [`revision_manuscrito_v6.md`](revision_manuscrito_v6.md); prueba de comprensión con un lector sin contexto e informe: [`revision_s06_s09_2026-12-03.md`](revision_s06_s09_2026-12-03.md). Tomas de voz: [`tomas_v6.md`](tomas_v6.md). Recursos nuevos: [`recursos_v8.md`](recursos_v8.md).
 **Estado de la v5, que sigue valiendo para lo que no cambió:** versión 5 del 3 de diciembre de 2026, sobre `guion-v4.md`; aplica las notas de tipo GUION de [`revision_gerson_A4_2026-12-02.md`](revision_gerson_A4_2026-12-02.md).
 **Recotejo con el libro (pp. 59-104):** hecho el 1 de diciembre de 2026 contra `../../bibliografia/quiroz-2013-texto/Parte_01_PDF_001-103.md`, cuando Gerson entregó la parte 1. Tabla dato por dato y lo que se corrigió aquí: [`recotejo_parte1_2026-12-01.md`](recotejo_parte1_2026-12-01.md).
-**Pregunta central:** ¿quién podía parar la corrupción si quienes debían corregirla eran los corruptos? (Q, p. 72). Empieza hacia los 14 s y se responde en la ESC 8 (Q, p. 126).
+**Pregunta central:** ¿hasta qué nivel había llegado la corrupción durante el virreinato? (v6.2, apunte H1 de Gerson, 5 dic.; antes: «¿quién podía parar la corrupción si quienes debían corregirla eran los corruptos?»)
 **Palabra del episodio:** *premio* (Q, p. 122). No cambia.
 **Duración estimada:** la de la v5 más unos 45 s de voz en la ESC 6 y unos 45 s en la ESC 9; se mide con las tomas (`tomas_v6.md`).
 **Formato para los scripts.** Igual que la v5. `narracion_construir.py` lee ya este archivo (`guion-v6.md`), con `EMOCION` al día (s06: 25 frases; s07: 17; s09: 17).
@@ -262,9 +262,9 @@ Recoge la última frase del Prólogo («El libro empieza en Huancavelica, en mil
 **Cambio:** de «llega un gobierno nuevo» a «el que llegó a limpiar es el acusado, y se abre un expediente para saber qué le pasó a cada uno».
 
 **VO:**
-Huancavelica, mil setecientos cincuenta y ocho. [PAUSA 0,6s] Antonio de Ulloa llega a gobernar este pueblo y su mina, donde encuentra fraudes en las rentas del rey. [PAUSA 0,5s] Intenta castigarlos y, en menos de seis años, el acusado es él. [PAUSA 1s]
+Huancavelica, mil setecientos cincuenta y ocho. [PAUSA 0,6s] Antonio de Ulloa llega a gobernar este pueblo y su mina, donde encuentra fraudes en las rentas del rey. [PAUSA 0,5s] Intenta castigar a los responsables y, en menos de seis años, el acusado es él. [PAUSA 1s]
 
-¿Quién podía parar la corrupción si quienes debían corregirla eran los corruptos? [PAUSA 1,5s]
+¿Hasta qué nivel había llegado la corrupción durante el virreinato? [PAUSA 1,5s]
 
 Ulloa era marino y hombre de ciencia, y la mina era la única fuente importante de mercurio en América. [PAUSA 0,6s] A ese metal también se le llamaba azogue, y era fundamental para refinar la plata. [PAUSA 1,2s]
 
@@ -272,11 +272,15 @@ Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, y
 
 Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año. [PAUSA 0,8s] Un trabajador libre de la mina recibía unos doscientos. [PAUSA 1,5s]
 
-Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú. [PAUSA 0,8s] Para responder esa pregunta, aquí se abre un expediente. [PAUSA 0,5s] De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó. [PAUSA 1,5s]
+Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú. [PAUSA 0,8s] Para responder esa pregunta, aquí se abren varios expedientes. [PAUSA 0,5s] De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó. [PAUSA 1s]
+
+El primero es el de Vega. [PAUSA 0,6s] Qué hizo: según Ulloa, en su gobierno la mina se explotaba sin cuidar que se derrumbara, y la venta del mercurio se volvió un negocio privado. [PAUSA 0,6s] A quién perjudicó: al rey, con fraudes en las cuentas de su tesoro. [PAUSA 0,6s] Qué le pasó: el libro no lo cuenta. [PAUSA 0,8s] Sí cuenta por qué se permitían esas ganancias: las más altas autoridades recibían de regalo barras de plata el día de su santo. [PAUSA 1,5s]
 
 **Voz v4:** **cambia** (13 frases; la v3 tenía 12). Una frase nueva, la 11: «Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú.» Las otras doce, iguales. Por qué: quien llega del Prólogo oye que esto es lo que se le prometió, y quien llega de la calle se entera de que hay un libro y un autor antes de que aparezca el corcho. Va **después** del gancho y de la pregunta: los primeros diez segundos no se tocan.
 
 **Voz v6 → v6.1 (5 dic.):** **cambian las tres primeras frases y la pregunta; siguen 13 frases** (s00 conserva las etiquetas: la pregunta, frase 4, baja con `[serious] [softly]`). Apuntes G1 y G2 de Gerson (`revision_gerson_2026-12-05.md`). G1: «e intenta limpiarla» no decía de qué; ahora dice qué encontró Ulloa («fraudes en las rentas del rey», Q, p. 59, que él «se encontró con» al llegar en noviembre de 1758) y qué intentó («castigarlos», Q, p. 60: «esfuerzos reformistas […] por corregir y castigar estas transgresiones»). No se dice que lo mandaran a averiguar por qué la mina rendía poco: Q no lo dice. G2: la pregunta ya no repite «los mismos que abusaban», que, pegada a «el acusado es él», hacía creer que Ulloa robaba; ahora pregunta por la corrupción y por quienes debían corregirla, con las palabras de la cita de la ESC 1 («aquellos que debieran corregirlo», Q, p. 72), que así queda como su respuesta. Medida: unos 17,7 s hasta el final de la pregunta, que empieza hacia los 14 s (la v6 llegaba a 16,8 s; ver `gancho_v61_2026-12-05.md`). **Ajuste que queda para Gerson:** la ESC 8 repite la pregunta con «Entonces, ¿quién podía pararlo?»; para que siga siendo eco exacto pasaría a «¿quién podía pararla?» (una palabra, toma nueva de esa frase). Mientras no se cambie, «pararlo» se entiende por «el abuso» de la ESC 1.
+
+**Voz v6.1 → v6.2 (5 dic., segunda ronda):** 18 frases. Apuntes H1 y H2 de Gerson (`revision_gerson_2026-12-05b.md`): «Intenta castigar a los responsables»; la pregunta pasa a «¿Hasta qué nivel había llegado la corrupción durante el virreinato?» (pregunta central del episodio); «aquí se abren varios expedientes»; cinco frases nuevas con el expediente de Vega, que responde las tres preguntas (Q, p. 85; qué le pasó: el libro no lo dice) y cierra con los regalos de barras de plata a las más altas autoridades (Q, p. 85). Toma nueva de s00 (93 s).
 
 **Línea:** el riel se dibuja por primera vez con la pregunta (ver Aire). Cursor en **1758**. Hitos: `h-ulloa-llega-1758`, `h-acusado-1764`, `h-vega-1755`.
 
@@ -323,11 +327,15 @@ Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia 
 **VO:**
 No era la primera vez que Ulloa denunciaba algo así. [PAUSA 0,6s] En mil setecientos treinta y cinco, el rey Felipe Quinto lo mandó a Quito con otro joven marino, Jorge Juan. [PAUSA 0,5s] Iban a ayudar a unos científicos franceses a medir la forma de la Tierra. [PAUSA 0,4s] Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente. [PAUSA 1,2s]
 
+En mil setecientos cuarenta y cuatro volvieron a España en barcos separados, para no perderlo todo si uno naufragaba. [PAUSA 0,6s] Juan llegó sin problemas. [PAUSA 0,4s] La marina británica capturó el barco de Ulloa, y antes de que lo apresaran, él echó al mar los papeles secretos que llevaba. [PAUSA 0,8s] Aun así, en Londres lo trataron bien, y la Royal Society, la sociedad científica inglesa, lo hizo miembro. [PAUSA 1,2s]
+
 En mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros de la Corona. Hacia el final, lo dijeron en una línea: [PAUSA 0,5s] «Empieza el abuso del Perú desde aquellos que debieran corregirlo». [PAUSA 1,5s]
 
 Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí. [PAUSA 0,6s] Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción. [PAUSA 1s]
 
 Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está por qué Ulloa perdió. [PAUSA 1s]
+
+**Voz v6.2 (5 dic.):** 14 frases. Apunte H4 de Gerson: el barco del regreso no se explicaba. Cuatro frases nuevas después de «la orden aparte»: barcos separados (oct. 1744), Juan llegó sin problema, captura británica del navío francés y papeles por la borda, buen trato en Londres y la Royal Society (Q, pp. 65-66). El respiro sin voz del barco pasa a tener voz. Toma nueva de s01 (73 s).
 
 **Voz v5:** **cambia una frase** (10 frases, como la v4). La 2 nombra al rey: «el rey Felipe Quinto lo mandó a Quito» (nota 9; Q, p. 63). Toma nueva de s01.
 

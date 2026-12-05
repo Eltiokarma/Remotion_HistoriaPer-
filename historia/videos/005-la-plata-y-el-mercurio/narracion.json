@@ -55,11 +55,11 @@
     0.5
    ],
    [
-    "[calm] [serious] Intenta castigarlos y, en menos de seis años, el acusado es él.",
+    "[calm] [serious] Intenta castigar a los responsables y, en menos de seis años, el acusado es él.",
     1.0
    ],
    [
-    "[serious] [softly] ¿Quién podía parar la corrupción si quienes debían corregirla eran los corruptos?",
+    "[serious] [softly] ¿Hasta qué nivel había llegado la corrupción durante el virreinato?",
     1.5
    ],
    [
@@ -91,11 +91,31 @@
     0.8
    ],
    [
-    "[calm] [serious] Para responder esa pregunta, aquí se abre un expediente.",
+    "[calm] [serious] Para responder esa pregunta, aquí se abren varios expedientes.",
     0.5
    ],
    [
     "[calm] [serious] De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó.",
+    1.0
+   ],
+   [
+    "[calm] [serious] El primero es el de Vega.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Qué hizo: según Ulloa, en su gobierno la mina se explotaba sin cuidar que se derrumbara, y la venta del mercurio se volvió un negocio privado.",
+    0.6
+   ],
+   [
+    "[calm] [serious] A quién perjudicó: al rey, con fraudes en las cuentas de su tesoro.",
+    0.6
+   ],
+   [
+    "[calm] [serious] Qué le pasó: el libro no lo cuenta.",
+    0.8
+   ],
+   [
+    "[calm] [serious] Sí cuenta por qué se permitían esas ganancias: las más altas autoridades recibían de regalo barras de plata el día de su santo.",
     1.5
    ]
   ],
@@ -114,6 +134,22 @@
    ],
    [
     "[calm] [warm] Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
+    1.2
+   ],
+   [
+    "[calm] [warm] En mil setecientos cuarenta y cuatro volvieron a España en barcos separados, para no perderlo todo si uno naufragaba.",
+    0.6
+   ],
+   [
+    "[calm] [warm] Juan llegó sin problemas.",
+    0.4
+   ],
+   [
+    "[calm] [warm] La marina británica capturó el barco de Ulloa, y antes de que lo apresaran, él echó al mar los papeles secretos que llevaba.",
+    0.8
+   ],
+   [
+    "[calm] [warm] Aun así, en Londres lo trataron bien, y la Royal Society, la sociedad científica inglesa, lo hizo miembro.",
     1.2
    ],
    [

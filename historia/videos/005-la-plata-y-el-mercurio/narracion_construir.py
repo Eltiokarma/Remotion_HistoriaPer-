@@ -30,8 +30,8 @@ def _escena(n, base, cambios=None):
 # Ep. 1 (29 de noviembre de 2026). Tono parejo por escena (Gerson: «aplanar la emoción, sin picos»); solo bajan las
 # muertes de la mita, la derrota de Ulloa, la locura de Alasta, la ejecución de Túpac Amaru y la frase que responde la pregunta.
 EMOCION = {
-    "s00": _escena(13, S, {3: Q}),  # A4 (guion-v4): una frase nueva, la 11 (el libro de Quiroz); baja la pregunta
-    "s01": _escena(10, B),  # v5: la frase 2 nombra al rey (Felipe V); mismo número de frases
+    "s00": _escena(18, S, {3: Q}),  # v6.2 (5 dic., apuntes H de Gerson): la pregunta nueva (frase 4) baja; cinco frases nuevas con el expediente de Vega
+    "s01": _escena(14, B),  # v6.2: cinco frases nuevas, el regreso de 1744 (barcos separados, captura, papeles al mar, Royal Society)
     "s02": _escena(12, B),  # v5: Felipe IV y «la Corona» en tres frases; mismo número
     "s03": _escena(13, B),  # v5: la frase del contrabando se parte en dos (5 y 6); Felipe V en la 3
     "s04": _escena(13, S, {7: Q}),
