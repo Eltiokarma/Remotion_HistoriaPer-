@@ -3,18 +3,18 @@
   "piezas": [
    {
     "archivo": "s00-m2.mp3",
-    "desde_s": 15.5333,
-    "dura_s": 58.31,
-    "mb": 0.93
+    "desde_s": 17.9667,
+    "dura_s": 58.81,
+    "mb": 0.94
    }
   ],
   "capas": [
    {
     "pista": "ep1-tension_v2 [Keyboard]",
     "pista_desde": 20.8,
-    "pista_hasta": 79.22,
-    "escena_desde": 15.38,
-    "escena_hasta": 73.8,
+    "pista_hasta": 79.73,
+    "escena_desde": 17.8,
+    "escena_hasta": 76.73,
     "estados": [
      "presente"
     ],
@@ -23,10 +23,10 @@
    },
    {
     "pista": "ep1-tension_v2 [Bass+Guitar+Strings+Synth+Woodwinds]",
-    "pista_desde": 25.35,
-    "pista_hasta": 75.58,
-    "escena_desde": 19.93,
-    "escena_hasta": 70.16,
+    "pista_desde": 25.45,
+    "pista_hasta": 76.06,
+    "escena_desde": 22.45,
+    "escena_hasta": 73.06,
     "estados": [
      "presente"
     ],
@@ -37,7 +37,7 @@
   "motivo": "La pregunta cae en un espacio limpio; la primera nota es un hecho. La música termina antes del corte: s01 abre página nueva.",
   "estado": "ausente hasta la pregunta → presente (pedal, luego tensión) → sale antes del corte",
   "voz_lufs": -16.1,
-  "dur": 74.4
+  "dur": 77.33
  },
  "s01": {
   "piezas": [

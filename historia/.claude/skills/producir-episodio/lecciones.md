@@ -244,6 +244,21 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
 - **P22. Cuando el cuadro queda vacío esperando un ancla, encuadra más cerrado; no adelantes piezas.** **[Gerson]** (Dirección
   §19.)
 
+- **P23. Las oraciones importantes se dicen con fondo negro y texto grande, a pantalla completa, 2–3 s, y no vuelven a salir.** La
+  cita «Empieza el abuso del Perú desde aquellos que debieran corregirlo» (Ep. 1, ESC 1) y las tres preguntas del expediente
+  (ESC 0) van así; después no se repiten en la mesa. Dictado por Gerson el 2026-12-05. **[Gerson]** (Ep. 1
+  `revision_gerson_2026-12-05.md`, G11 y G4; Dirección §20.14.)
+- **P24. Una pregunta que la pantalla promete no se deja vacía.** Un acta con «QUÉ HIZO: —» es un error: o se responde o no se
+  muestra. Antes de poner en pantalla un esquema fijo («qué hizo / a quién perjudicó / qué le pasó»), se rastrea que cada
+  personaje lo responda; si no, se reformula o se saca. **[Gerson]** (Ep. 1 G4; la tabla del rastreo está en
+  `revision_gerson_2026-12-05_aplicada.md`.)
+- **P25. La línea de tiempo de cuadro se entiende sin explicación:** el año arriba (el cursor lleva solo su año), el lugar o el
+  hecho de cada fecha DEBAJO de la línea con un ícono chico, y ninguna cuenta («23 AÑOS») encima. Si choca con algo de abajo,
+  se reacomoda lo de abajo. **[Gerson]** (Ep. 1 G5 y G9; motor: `S.rotulo_abajo`.)
+- **P26. Los medallones de una escena van a la misma altura, con sus nombres a la misma altura debajo; el texto de explicación,
+  centrado bajo su medallón.** El orden visual se arma con una fila y una columna, no pieza por pieza. **[Gerson]** (Ep. 1 G6,
+  G8, G12 y G13.)
+
 ## Movimiento y cámara
 
 - **M1. Nada aparece ni desaparece de golpe:** flechas, mascotas y piezas entran y salen con movimiento o desvanecido. «Las

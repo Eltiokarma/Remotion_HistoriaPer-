@@ -9,18 +9,18 @@
    },
    {
     "nombre": "higgsfield/01-viento-puna",
-    "nivel": 0.89,
+    "nivel": 0.913,
     "hasta_beat": "amb1_h"
    }
   ],
   "beats": {
-   "amb0_d": 34.42,
-   "amb1_h": 34.92
+   "amb0_d": 36.76,
+   "amb1_h": 37.26
   },
   "ambientes_plan": [
    {
     "nombre": "higgsfield/13-tono-sala-mesa",
-    "desde": 34.42,
+    "desde": 36.76,
     "hasta": null,
     "nivel": 1.0,
     "rampa": 0.5,
@@ -29,7 +29,7 @@
    {
     "nombre": "higgsfield/01-viento-puna",
     "desde": null,
-    "hasta": 34.92,
+    "hasta": 37.26,
     "nivel": 1.0,
     "rampa": 0.5,
     "motivo": "Huancavelica, 1758: viento de puna sobre el mapa y la villa (la escena empieza adentro)"
@@ -38,28 +38,28 @@
   "efectos": [
    {
     "nombre": "higgsfield/38-cuervo-aleteo-b",
-    "en": 49.36,
+    "en": 52.12,
     "cat": "mascota",
     "motivo": "el cuervo llega volando al pie de la barra",
     "db": -3
    },
    {
     "nombre": "higgsfield/38-cuervo-aleteo-a",
-    "en": 51.94,
+    "en": 54.7,
     "cat": "mascota",
     "motivo": "se va con la moneda",
     "db": -4
    },
    {
     "nombre": "higgsfield/39-cuervo-pico-moneda",
-    "en": 53.6,
+    "en": 56.55,
     "cat": "mascota",
     "motivo": "la moneda suena en la pausa, cuando se apaga «doscientos» (nunca encima de la cifra)",
     "db": 2
    },
    {
     "nombre": "higgsfield/43-gato-roce-papel",
-    "en": 68.48,
+    "en": 75.87,
     "cat": "mascota",
     "motivo": "y se sienta sobre los papeles",
     "db": 0.0
@@ -93,47 +93,46 @@
    {
     "de": "golpe",
     "k": 0,
-    "en": 4.18,
+    "en": 4.28,
     "queda": "higgsfield/35-clic-madera-d"
    },
    {
     "de": "hoja",
     "k": 0,
-    "en": 34.67,
+    "en": 37.01,
     "queda": "higgsfield/33-hoja-b"
    },
    {
     "de": "hoja",
     "k": 1,
-    "en": 35.42,
+    "en": 37.76,
     "queda": "higgsfield/33-hoja-a"
    },
    {
     "de": "tic",
     "k": 1,
-    "en": 51.34,
+    "en": 54.1,
     "queda": null,
     "motivo": "el pico del cuervo: lo reemplaza la moneda en la pausa después de «doscientos»"
    },
    {
     "de": "monedas",
     "k": 0,
-    "en": 51.94,
+    "en": 54.7,
     "queda": null,
     "motivo": "caía encima de «doscientos» (auditoría §2.4): la moneda va en la pausa"
    },
    {
     "de": "pluma",
     "k": 0,
-    "en": 66.18,
+    "en": 73.67,
     "queda": "higgsfield/36-pluma-c"
    }
   ],
   "ajustes_voz": {
-   "higgsfield/33-hoja-a@35.42": -4.6,
-   "higgsfield/38-cuervo-aleteo-b@49.36": -7.6,
-   "higgsfield/38-cuervo-aleteo-a@51.94": -11.1,
-   "higgsfield/36-pluma-c@66.18": "quitado"
+   "higgsfield/33-hoja-a@37.76": -0.1,
+   "higgsfield/38-cuervo-aleteo-b@52.12": -9.0,
+   "higgsfield/38-cuervo-aleteo-a@54.70": -9.3
   }
  },
  "s01": {
@@ -500,14 +499,16 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/35-clic-madera-d@7.65": -1.5,
-   "higgsfield/35-clic-madera-c@8.05": -8.0,
-   "higgsfield/35-clic-madera-b@8.45": -1.1,
-   "higgsfield/33-hoja-b@36.36": -11.8,
-   "higgsfield/38-cuervo-aleteo-a@45.16": -5.4,
-   "higgsfield/35-clic-madera-c@53.65": -0.9,
-   "higgsfield/33-hoja-a@54.59": -1.3,
-   "higgsfield/36-pluma-b@65.90": -7.4
+   "higgsfield/35-clic-madera-d@7.65": -6.4,
+   "higgsfield/35-clic-madera-c@8.05": -9.8,
+   "higgsfield/35-clic-madera-d@8.25": -4.0,
+   "higgsfield/35-clic-madera-b@8.45": -0.9,
+   "higgsfield/33-hoja-b@36.36": -2.3,
+   "higgsfield/38-cuervo-aleteo-b@42.58": -4.2,
+   "higgsfield/33-hoja-c@44.06": -3.1,
+   "higgsfield/38-cuervo-aleteo-a@45.16": -8.6,
+   "higgsfield/33-hoja-a@54.59": -1.2,
+   "higgsfield/36-pluma-b@65.90": -8.5
   }
  },
  "s03": {
@@ -819,11 +820,11 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/35-clic-madera-a@1.32": -0.6,
-   "higgsfield/35-clic-madera-b@1.67": -2.8,
-   "higgsfield/35-clic-madera-d@2.37": -6.2,
-   "higgsfield/35-clic-madera-a@3.41": -1.2,
-   "higgsfield/36-pluma-c@43.29": -10.2
+   "higgsfield/35-clic-madera-a@1.32": -1.9,
+   "higgsfield/35-clic-madera-b@1.67": -2.7,
+   "higgsfield/35-clic-madera-a@3.41": -0.0,
+   "higgsfield/36-pluma-c@43.29": "quitado",
+   "higgsfield/48-lentes-b@59.21": -0.4
   }
  },
  "s04": {
@@ -1261,25 +1262,23 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/35-clic-madera-d@0.58": -5.0,
-   "higgsfield/35-clic-madera-d@0.98": -4.5,
-   "higgsfield/35-clic-madera-c@1.17": -11.2,
-   "higgsfield/35-clic-madera-d@1.37": -3.6,
-   "higgsfield/35-clic-madera-a@1.57": -2.6,
-   "higgsfield/36-pluma-d@26.21": -3.6,
-   "higgsfield/17-monedas-bolsa-b@30.10": -6.1,
-   "higgsfield/18-piedritas-c@45.46": -10.7,
-   "higgsfield/53-barreta-a@47.28": -1.5,
-   "higgsfield/18-piedritas-d@47.46": -5.5,
-   "higgsfield/53-barreta-a@51.28": -5.8,
-   "higgsfield/18-piedritas-a@51.68": -10.3,
-   "higgsfield/53-barreta-a@53.28": -10.2,
-   "higgsfield/35-clic-madera-d@71.46": -2.2,
-   "higgsfield/35-clic-madera-c@71.93": -1.5,
-   "higgsfield/35-clic-madera-b@72.39": -11.8,
-   "higgsfield/31-fajos-a@79.67": -8.8,
-   "higgsfield/31-fajos-c@80.11": -5.5,
-   "higgsfield/36-pluma-c@83.85": -3.6
+   "higgsfield/35-clic-madera-d@0.98": -3.8,
+   "higgsfield/35-clic-madera-c@1.17": -6.5,
+   "higgsfield/35-clic-madera-d@1.37": -4.5,
+   "higgsfield/35-clic-madera-a@1.57": -2.4,
+   "higgsfield/36-pluma-d@26.21": -0.8,
+   "higgsfield/17-monedas-bolsa-b@30.10": -5.6,
+   "higgsfield/18-piedritas-c@45.46": -1.3,
+   "higgsfield/18-piedritas-d@47.46": -9.5,
+   "higgsfield/53-barreta-b@47.94": -8.7,
+   "higgsfield/53-barreta-a@51.28": -3.2,
+   "higgsfield/18-piedritas-a@51.68": -10.0,
+   "higgsfield/53-barreta-a@53.28": -8.2,
+   "higgsfield/35-clic-madera-c@71.93": -5.0,
+   "higgsfield/35-clic-madera-b@72.39": "quitado",
+   "higgsfield/31-fajos-a@79.67": -8.6,
+   "higgsfield/31-fajos-c@80.11": -6.7,
+   "higgsfield/36-pluma-c@83.85": -6.0
   }
  },
  "s05": {
@@ -1877,21 +1876,22 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/35-clic-madera-b@1.67": -0.8,
-   "higgsfield/35-clic-madera-c@2.02": -8.9,
-   "higgsfield/35-clic-madera-d@2.71": -2.3,
+   "higgsfield/35-clic-madera-b@1.67": -0.1,
+   "higgsfield/35-clic-madera-c@2.02": -9.7,
+   "higgsfield/35-clic-madera-d@2.71": -0.6,
    "higgsfield/35-clic-madera-c@3.41": "quitado",
-   "higgsfield/52-quintales-azogue@11.52": -4.7,
-   "higgsfield/17-monedas-madera-a@17.75": -2.6,
-   "higgsfield/33-hoja-d@22.50": -1.3,
-   "higgsfield/55-muela-molienda@25.18": -10.8,
-   "higgsfield/23-mercurio@27.67": -4.3,
-   "higgsfield/54-pella-pano@35.68": -10.5,
-   "higgsfield/25-llama-prende@36.56": -2.5,
-   "higgsfield/24-vapor-siseo@39.42": -6.1,
-   "higgsfield/36-pluma-a@86.24": -5.8,
-   "higgsfield/38-cuervo-aleteo-a@108.54": -4.6,
-   "higgsfield/19-crujido-roca-b@132.43": -7.1
+   "higgsfield/52-quintales-azogue@11.52": -2.3,
+   "higgsfield/17-monedas-madera-a@17.75": -0.9,
+   "higgsfield/33-hoja-d@22.50": -3.0,
+   "higgsfield/55-muela-molienda@25.18": -6.8,
+   "higgsfield/23-mercurio@27.67": -6.2,
+   "higgsfield/54-pella-pano@35.68": -5.1,
+   "higgsfield/25-llama-prende@36.56": -7.6,
+   "higgsfield/24-vapor-siseo@39.42": -9.4,
+   "higgsfield/36-pluma-a@86.24": -7.0,
+   "higgsfield/33-hoja-b@91.87": -0.2,
+   "higgsfield/38-cuervo-aleteo-a@108.54": -7.7,
+   "higgsfield/19-crujido-roca-b@132.43": -10.2
   }
  },
  "s06": {
@@ -2088,19 +2088,18 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/27-reja-cierra@10.91": -8.5,
-   "higgsfield/36-pluma-d@14.02": -2.8,
-   "higgsfield/36-pluma-c@29.16": -9.3,
-   "higgsfield/33-hoja-e@34.77": "quitado",
-   "higgsfield/36-pluma-a@37.14": -8.0,
-   "higgsfield/37-sello-c@39.62": -3.9,
-   "higgsfield/35-clic-madera-d@45.42": -5.2,
-   "higgsfield/36-pluma-b@50.13": -11.5,
-   "higgsfield/33-hoja-a@91.61": -7.9,
-   "higgsfield/33-hoja-b@101.13": -4.9,
+   "higgsfield/27-reja-cierra@10.91": -0.5,
+   "higgsfield/36-pluma-d@14.02": -4.1,
+   "higgsfield/36-pluma-c@29.16": -10.6,
+   "higgsfield/33-hoja-e@34.77": -7.2,
+   "higgsfield/36-pluma-a@37.14": "quitado",
+   "higgsfield/37-sello-c@39.62": -2.2,
+   "higgsfield/35-clic-madera-d@45.42": -5.9,
+   "higgsfield/36-pluma-b@50.13": -11.9,
+   "higgsfield/33-hoja-a@91.61": -3.9,
    "higgsfield/36-pluma-a@106.38": "quitado",
-   "higgsfield/33-hoja-c@131.61": -5.5,
-   "higgsfield/36-pluma-c@138.78": -0.3
+   "higgsfield/33-hoja-c@131.61": -4.4,
+   "higgsfield/36-pluma-c@138.78": -7.4
   }
  },
  "s07": {
@@ -2289,11 +2288,10 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/33-hoja-b@7.05": -0.5,
-   "higgsfield/33-hoja-d@25.27": -0.9,
-   "higgsfield/37-sello-c@54.44": -4.3,
-   "higgsfield/28-tachon-b@68.56": -2.8,
-   "higgsfield/33-hoja-c@94.71": -1.9
+   "higgsfield/37-sello-c@54.44": -1.6,
+   "higgsfield/28-tachon-a@67.86": -0.5,
+   "higgsfield/33-hoja-d@90.34": "quitado",
+   "higgsfield/33-hoja-c@94.71": -2.3
   }
  },
  "s08": {
@@ -2519,18 +2517,16 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/33-hoja-f@15.57": -2.0,
-   "higgsfield/33-hoja-d@15.77": -3.1,
-   "higgsfield/41-gato-pasos-b@43.95": -5.2,
-   "higgsfield/38-cuervo-aleteo-b@45.32": -3.0,
-   "higgsfield/43-gato-roce-papel@46.40": -1.6,
-   "higgsfield/48-lentes-a@49.02": -7.0,
-   "higgsfield/33-hoja-a@81.65": -3.0,
-   "higgsfield/33-hoja-c@91.79": -1.2,
-   "higgsfield/19-crujido-roca-c@94.76": -9.7,
-   "higgsfield/45-derrumbe-cola@96.85": -3.7,
-   "higgsfield/18-piedritas-d@97.96": -8.2,
-   "higgsfield/18-piedritas-c@99.16": -1.3
+   "higgsfield/33-hoja-f@15.57": -1.5,
+   "higgsfield/41-gato-pasos-b@43.95": -6.0,
+   "higgsfield/38-cuervo-aleteo-b@45.32": -2.3,
+   "higgsfield/43-gato-roce-papel@46.40": -4.0,
+   "higgsfield/48-lentes-a@49.02": -5.6,
+   "higgsfield/33-hoja-a@81.65": -3.5,
+   "higgsfield/19-crujido-roca-c@94.76": -11.7,
+   "higgsfield/45-derrumbe-cola@96.85": -5.4,
+   "higgsfield/18-piedritas-d@97.96": -6.4,
+   "higgsfield/18-piedritas-c@99.16": -2.6
   }
  },
  "s09": {
@@ -2612,8 +2608,8 @@
   "sin_efectos": [],
   "genericos": [],
   "ajustes_voz": {
-   "higgsfield/35-clic-madera-b@90.78": -0.5,
-   "higgsfield/35-clic-madera-a@91.53": -5.4
+   "higgsfield/35-clic-madera-b@90.78": -2.7,
+   "higgsfield/35-clic-madera-a@91.53": -9.6
   }
  },
  "s10": {
@@ -2817,19 +2813,16 @@
    }
   ],
   "ajustes_voz": {
-   "higgsfield/36-pluma-b@18.90": -0.7,
-   "higgsfield/48-lentes-a@39.96": -11.5,
-   "higgsfield/33-hoja-c@55.93": -0.0,
-   "higgsfield/38-cuervo-aleteo-b@69.82": -8.5,
-   "higgsfield/44-roce-tela@71.50": -5.7,
-   "higgsfield/38-cuervo-aleteo-a@74.94": -5.5,
-   "higgsfield/33-hoja-f@78.45": -5.3,
-   "higgsfield/33-hoja-e@92.27": -5.7,
-   "higgsfield/15-remos-a@107.78": -11.5,
-   "higgsfield/32-casco-grande@111.06": -11.8,
-   "higgsfield/33-hoja-c@111.41": -5.5,
-   "higgsfield/41-gato-pasos-a@118.79": -7.9,
-   "higgsfield/38-cuervo-aleteo-a@119.99": -7.5
+   "higgsfield/48-lentes-a@39.96": -12.0,
+   "higgsfield/38-cuervo-aleteo-b@69.82": -2.5,
+   "higgsfield/44-roce-tela@71.50": -5.4,
+   "higgsfield/38-cuervo-aleteo-a@74.94": -2.5,
+   "higgsfield/33-hoja-f@78.45": -6.0,
+   "higgsfield/15-remos-a@107.78": -12.0,
+   "higgsfield/32-casco-grande@111.06": -12.0,
+   "higgsfield/33-hoja-c@111.41": -3.6,
+   "higgsfield/41-gato-pasos-a@118.79": -3.1,
+   "higgsfield/38-cuervo-aleteo-a@119.99": -6.8
   }
  },
  "_biblioteca": {
@@ -3480,6 +3473,14 @@
    "lufs": -30.44,
    "pico": -10.11,
    "huella": "688a23f05316f926"
+  },
+  "higgsfield/15-congreso-lima-1850": {
+   "cruce_s": 1.5,
+   "dura_antes": 22.0,
+   "dura": 20.5,
+   "lufs": -30.45,
+   "pico": -11.4,
+   "huella": "c695f4500448f349"
   }
  }
 }

@@ -292,6 +292,7 @@ class Esc:
         self.encima, self.rotulos, self.tomas_extra, self.tiende, self.beats = [], [], [], None, {}
         self.encima_camara = []     # la Mesa de encima puede tener su cámara (la apertura con mapa: un solo zoom)
         self.dichas, self.cuentas = [], []   # la memoria del riel (§24.6): fechas dichas en esta escena y cuentas pedidas
+        self.abajo = []                      # rótulos bajo la línea del riel de cuadro (G5/G9, Ep. 1): [{ano, texto, iconos, en, sale, fila, ancla}]
         self.focos = []                      # la luz de foco del corcho (§25.2): [(pieza, desde, hasta pedido)]
         self.fin = round(V.total(s) + COLA[s], 2)
 
@@ -649,6 +650,18 @@ class Esc:
         EP.piezas[vid] = (self.k, p, [], ano)
         self.entra(vid, a, hasta, rot)
 
+    def rotulo_abajo(self, ano, texto, en, sale=None, iconos=(), fila=0, ancla="centro"):
+        """Un rótulo DEBAJO de la línea del riel de cuadro, colgado del año `ano` con su guion (Gerson, 2026-12-05, G5/G9): el lugar o lo que pasó
+        ese año («Quito», «Huancavelica»), con un ícono chico de lo que se habla (`iconos`: rutas de imagen, se recortan en círculo). `fila` 0 o 1
+        (dos filas para que los rótulos de años cercanos no se pisen); `ancla`: `izq` (el rótulo se extiende a la izquierda de su año), `der` o `centro`.
+        Solo lo usa quien lo pide: sin esto, el riel de cuadro queda como estaba (Ep. 3 no cambia)."""
+        r = {"ano": ano, "texto": texto, "en": round(en, 2), "fila": fila, "ancla": ancla}
+        if sale is not None:
+            r["sale"] = round(sale, 2)
+        if iconos:
+            r["iconos"] = list(iconos)
+        self.abajo.append(r)
+
     def entra(self, vid, a, hasta, rot=None):
         p = EP.piezas[vid][1]
         self.vent.append({"id": vid, "a": round(a, 2), "b": round(hasta, 2), "n": 0, "pie": p["pie"]})
@@ -927,7 +940,7 @@ class Esc:
                  "flechas": [(_ya(copy.deepcopy(f)) | {"foco": _arrastra(f["foco"], k, self.k)}) if k < self.k else f for k, f in EP.flechas if k <= self.k and f.get("sale", 0) != -1],
                  "hilos": [_ya(copy.deepcopy(h)) if k < self.k else h for k, h in EP.hilos if k <= self.k],
                  "mascotas": self.masc, "actas": self.actas, "cruces": self.cruces, "sorpresas": self.sorp,
-                 "rielCuadro": {"oculto": self.oculto, "rotulos": self.rot_cuadro},
+                 "rielCuadro": {"oculto": self.oculto, "rotulos": self.rot_cuadro, **({"abajo": self.abajo} if self.abajo else {})},
                  "sfx": sorted(self.sfx, key=lambda x: x["en"]), "rotulos": self.rotulos}
         props["derivaFase"] = round(EP.t0, 3)      # la deriva sigue de una escena a la otra: sin salto en el empalme (§22.6)
         EP.t0 += -(-round(self.fin * 30, 3) // 1) / 30

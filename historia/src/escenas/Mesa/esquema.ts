@@ -197,6 +197,10 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
      * según el tamaño de la capa: en un fondo a cuadro completo, no pasar de 2–3 px.
      */
     desenfoque: z.number().min(0).max(12).optional(),
+    /** Imagen: se recorta a este polígono (puntos [x, y] en % de la caja de la imagen; pueden salirse de 0–100): un fondo partido en diagonal (Ep. 1, G7). */
+    poligono: z.array(z.tuple([z.number(), z.number()])).min(3).optional(),
+    /** Texto sin cartela sobre una imagen: un resplandor del color dado alrededor de la letra, para llegar a contraste sin tapar la ilustración (Ep. 1, G8). */
+    halo: z.string().optional(),
     /** Imagen: se voltea en horizontal (el barco que tiene que ir hacia el otro lado; el lado que falta en la hoja). */
     voltea: z.boolean().optional(),
     /** A qué lugar pertenece la capa (cada lugar mide 2000 px) cuando su `x` de partida está fuera de él: lo que entra caminando desde fuera del cuadro. */

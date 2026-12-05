@@ -179,7 +179,10 @@ export const esquema = z.object({
   sorpresas: z.array(z.object({ en: z.number(), dura: z.number().default(1.3), src: z.string().optional(), fondo: z.string().optional(), brillo: z.boolean().optional(), cuadros: z.array(z.object({ src: z.string(), en: z.number() })).optional() })).default([]),
   /** Riel de cuadro: sale solo cuando la cinta queda fuera de cuadro; aquí, cuándo NO va y qué rótulo lleva. */
   rielCuadro: z.object({ oculto: z.array(ventana).default([]), /** Baja a 75 % en esas ventanas: una imagen le llega al borde (§20.2). */ tenue: z.array(ventana).default([]),
-    rotulos: z.array(z.object({ desde: z.number(), hasta: z.number(), texto: z.string() })).default([]) }).default({ oculto: [], tenue: [], rotulos: [] }),
+    rotulos: z.array(z.object({ desde: z.number(), hasta: z.number(), texto: z.string() })).default([]),
+    /** Rótulos debajo de la línea (Gerson, 2026-12-05): el lugar o el hecho de cada año, con un ícono chico. Vacío: el riel queda como siempre. */
+    abajo: z.array(z.object({ ano: z.number(), texto: z.string(), en: z.number(), sale: z.number().optional(), iconos: z.array(z.string()).default([]), fila: z.number().int().min(0).max(1).default(0),
+      ancla: z.enum(['izq', 'der', 'centro']).default('centro') })).default([]) }).default({ oculto: [], tenue: [], rotulos: [], abajo: [] }),
   sfx: z.array(z.object({ en: z.number(), nombre: z.string(), volumen: z.number().default(0.5), dura: z.number().optional() })).default([]),
   rotulos: z.array(z.unknown()).optional(),
 });

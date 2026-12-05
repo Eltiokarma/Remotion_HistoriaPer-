@@ -336,6 +336,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
   // el riel de cuadro sobre una imagen que le llega al borde baja a 75 % (§20.2); entre ventanas, vuelve
   const tenue = 1 - 0.25 * encendido(t, p.rielCuadro.tenue);
   const rotulo = p.rielCuadro.rotulos.find((r) => t >= r.desde && t < r.hasta)?.texto;
+  const abajo = p.rielCuadro.abajo.map((a) => ({ ano: a.ano, texto: a.texto, iconos: a.iconos, fila: a.fila, ancla: a.ancla, k: kMem(a.en, a.sale) })).filter((a) => a.k > 0);
 
   return (
     <AbsoluteFill style={{ background: '#2a1c10' }}>
@@ -384,7 +385,7 @@ export const Riel: React.FC<EscenaProps<P>> = ({ props: p, video, escena }) => {
         {p.mascotas.filter((m) => !m.detras).map((m, i) => <Mascota key={`m${i}`} m={m} t={t} fps={fps} />)}
       </Mundo3D>
       <LuzTablero />
-      <div style={{ position: 'absolute', inset: 0, opacity: tenue, pointerEvents: 'none' }}><RielCuadro linea={linea} arriba cursor={cursor ?? anoDeX(linea, cam.x)} k={kCuadro} rotulo={rotulo} memoria={memoria} /></div>
+      <div style={{ position: 'absolute', inset: 0, opacity: tenue, pointerEvents: 'none' }}><RielCuadro linea={linea} arriba cursor={cursor ?? anoDeX(linea, cam.x)} k={kCuadro} rotulo={rotulo} memoria={memoria} abajo={abajo} /></div>
       {p.encima ? <AbsoluteFill><Mesa escena={escena} props={p.encima} video={video} /></AbsoluteFill> : null}
       {p.actas.filter((a) => t >= a.en - 0.2 && t < a.hasta).map((a, i) => (
         <AbsoluteFill key={i}>

@@ -47,15 +47,15 @@
    "id": "s00",
    "seccion": "gancho: Huancavelica, 1758; se abre el expediente",
    "componente": "Riel",
-   "duracion_s": 66.25,
+   "duracion_s": 69.19,
    "cola_s": 5.1,
    "intensidad": 3,
    "cambio": "de «llega un gobierno nuevo» a «el que llegó a limpiar es el acusado, y se abre un expediente para saber qué le pasó a cada uno»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
-    "amb0_d": 34.42,
-    "amb1_h": 34.92
+    "amb0_d": 36.76,
+    "amb1_h": 37.26
    },
    "intencion": "yuxtaposición: 30 000 pesos del interino junto a los 200 del trabajador libre. El episodio abre en el mapa del virreinato: se ubica Huancavelica, cae el medallón de Ulloa y la cámara entra una sola vez a la villa (nota 1)",
    "props": {
@@ -882,7 +882,7 @@
     },
     "tomas": [
      {
-      "en": 34.22,
+      "en": 36.56,
       "dura": 0.65,
       "x": 13690,
       "y": 998,
@@ -891,7 +891,7 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_HUANCA"
      },
      {
-      "en": 34.87,
+      "en": 37.21,
       "dura": 1.25,
       "x": 12310,
       "y": 884.0,
@@ -900,7 +900,7 @@
       "motivo": "entra en la foto «LAS CUENTAS DEL INTERINO», que cobra vida (transición 1)"
      },
      {
-      "en": 56.68,
+      "en": 59.62,
       "dura": 1.3,
       "x": 11798,
       "y": 545,
@@ -909,16 +909,16 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTAS, QUIROZ, LIBRO"
      },
      {
-      "en": 59.83,
+      "en": 62.75,
       "dura": 0.9,
       "x": 12640,
-      "y": 1009,
+      "y": 1025,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "«para responder esa pregunta»: la pregunta, sola y en foco (nota 3)"
      },
      {
-      "en": 61.67,
+      "en": 64.19,
       "dura": 1.4,
       "x": 12874,
       "y": 611,
@@ -927,16 +927,16 @@
       "motivo": "«aquí se abre un expediente»: de la pregunta a los dos primeros retratos"
      },
      {
-      "en": 64.83,
+      "en": 72.72,
       "dura": 0.95,
-      "x": 12068,
-      "y": 590,
-      "escala": 0.771,
+      "x": 12310,
+      "y": 762,
+      "escala": 1.214,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ACTA_VEGA, QUIROZ, LIBRO"
+      "motivo": "va a lo que nombra la voz: ACTA_VEGA, VEGA"
      },
      {
-      "en": 70.95,
+      "en": 73.89,
       "dura": 2.0,
       "x": 12815,
       "y": 649,
@@ -949,43 +949,43 @@
      "ano": 1758,
      "mueve": [
       {
-       "en": 34.22,
+       "en": 36.56,
        "dura": 0.65,
        "ano": 1758,
        "peso": "pesado"
       },
       {
-       "en": 34.87,
+       "en": 37.21,
        "dura": 1.25,
        "ano": 1755,
        "peso": "pesado"
       },
       {
-       "en": 56.68,
+       "en": 59.62,
        "dura": 1.3,
        "ano": 1755,
        "peso": "pesado"
       },
       {
-       "en": 59.83,
+       "en": 62.75,
        "dura": 0.9,
        "ano": 1758,
        "peso": "pesado"
       },
       {
-       "en": 61.67,
+       "en": 64.19,
        "dura": 1.4,
        "ano": 1758,
        "peso": "pesado"
       },
       {
-       "en": 64.83,
+       "en": 72.72,
        "dura": 0.95,
        "ano": 1755,
        "peso": "pesado"
       },
       {
-       "en": 70.95,
+       "en": 73.89,
        "dura": 2.0,
        "ano": 1755,
        "peso": "pesado"
@@ -994,30 +994,30 @@
     },
     "hitos": {
      "h-ulloa-llega-1758": {
-      "en": 35.17,
+      "en": 37.51,
       "etiqueta": true,
       "foco": [
        [
-        35.17,
-        44.17
+        37.51,
+        46.51
        ]
       ],
       "barra": {
-       "en": 35.57,
+       "en": 37.91,
        "dura": 1.8
       }
      },
      "h-vega-1755": {
-      "en": 34.42,
+      "en": 36.76,
       "etiqueta": true,
       "foco": [
        [
-        34.42,
-        43.42
+        36.76,
+        45.76
        ]
       ],
       "barra": {
-       "en": 34.82,
+       "en": 37.16,
        "dura": 1.2
       }
      }
@@ -1097,7 +1097,7 @@
          "x": 700,
          "y": 790,
          "w": 340,
-         "en": 25.74,
+         "en": 28.31,
          "entra": "cae",
          "piso": true,
          "z": 0.1,
@@ -1106,7 +1106,7 @@
            "MERCURIO · AZOGUE",
            "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"
           ],
-          "en": 29.09,
+          "en": 31.69,
           "lado": "arriba",
           "size": 26,
           "margen": 14,
@@ -1119,13 +1119,13 @@
          "x": 1110,
          "y": 830,
          "w": 280,
-         "en": 31.41,
+         "en": 34.01,
          "entra": "cae",
          "piso": true,
          "z": 0.1,
          "etiqueta": {
           "texto": "SIRVE PARA REFINAR LA PLATA",
-          "en": 31.61,
+          "en": 34.21,
           "lado": "arriba",
           "size": 26,
           "margen": 14,
@@ -1141,7 +1141,7 @@
        "camara": [
         {
          "en": 0,
-         "dura": 34.22,
+         "dura": 36.559999999999995,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -1151,8 +1151,8 @@
       },
       "atenua": [
        [
-        56.68,
-        70.95
+        59.62,
+        73.89
        ]
       ]
      },
@@ -1162,7 +1162,7 @@
       "x": 12310,
       "y": 900,
       "ancho": 640,
-      "en": 34.37,
+      "en": 36.71,
       "pie": "LAS CUENTAS DEL INTERINO",
       "mesa": {
        "fondo": "#1c1b19",
@@ -1198,7 +1198,7 @@
          "x": 360,
          "y": 420,
          "w": 260,
-         "en": 35.33,
+         "en": 37.99,
          "entra": "crece",
          "peso": "ligero",
          "dura": 0.45,
@@ -1207,7 +1207,7 @@
            "PABLO DE LA VEGA Y BÁRCENA",
            "GOBERNADOR INTERINO · 1755-1758"
           ],
-          "en": 35.63,
+          "en": 38.3,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -1220,7 +1220,7 @@
          "x": 820,
          "y": 420,
          "w": 250,
-         "en": 41.66,
+         "en": 44.44,
          "entra": "cae",
          "rot": -3,
          "hijos": [
@@ -1233,7 +1233,7 @@
            "x": 125,
            "y": 120,
            "w": 220,
-           "en": 41.77,
+           "en": 44.54,
            "size": 24,
            "color": "tinta",
            "fuente": "imprenta"
@@ -1244,7 +1244,7 @@
            "x": 125,
            "y": 250,
            "w": 220,
-           "en": 42.18,
+           "en": 44.94,
            "size": 22,
            "color": "rojo",
            "fuente": "mono",
@@ -1265,7 +1265,7 @@
          "x": 1150,
          "y": 420,
          "w": 250,
-         "en": 42.86,
+         "en": 45.59,
          "entra": "cae",
          "rot": 2,
          "hijos": [
@@ -1278,7 +1278,7 @@
            "x": 125,
            "y": 120,
            "w": 220,
-           "en": 42.96,
+           "en": 45.69,
            "size": 24,
            "color": "tinta",
            "fuente": "imprenta"
@@ -1289,7 +1289,7 @@
            "x": 125,
            "y": 250,
            "w": 220,
-           "en": 43.38,
+           "en": 46.09,
            "size": 22,
            "color": "rojo",
            "fuente": "mono",
@@ -1310,7 +1310,7 @@
          "x": 1480,
          "y": 420,
          "w": 250,
-         "en": 43.95,
+         "en": 46.65,
          "entra": "cae",
          "rot": -1,
          "hijos": [
@@ -1323,7 +1323,7 @@
            "x": 125,
            "y": 120,
            "w": 220,
-           "en": 44.05,
+           "en": 46.75,
            "size": 24,
            "color": "tinta",
            "fuente": "imprenta"
@@ -1334,7 +1334,7 @@
            "x": 125,
            "y": 250,
            "w": 220,
-           "en": 44.47,
+           "en": 47.15,
            "size": 22,
            "color": "rojo",
            "fuente": "mono",
@@ -1356,8 +1356,8 @@
          "w": 1000,
          "h": 60,
          "valor": 100,
-         "llena": 49.32,
-         "en": 49.02,
+         "llena": 52.09,
+         "en": 51.78,
          "color": "#f3d58a",
          "fondo": "#5a4636",
          "hijos": [
@@ -1367,7 +1367,7 @@
            "x": 500,
            "y": -46,
            "w": 1000,
-           "en": 49.22,
+           "en": 51.99,
            "size": 30,
            "color": "papel",
            "fuente": "imprenta"
@@ -1381,8 +1381,8 @@
          "w": 1000,
          "h": 60,
          "valor": 0.7,
-         "llena": 53.18,
-         "en": 52.88,
+         "llena": 56.11,
+         "en": 55.8,
          "color": "#f3d58a",
          "fondo": "#5a4636",
          "hijos": [
@@ -1392,7 +1392,7 @@
            "x": 500,
            "y": -46,
            "w": 1000,
-           "en": 53.08,
+           "en": 56.0,
            "size": 30,
            "color": "papel",
            "fuente": "imprenta"
@@ -1408,7 +1408,7 @@
          "x": 360,
          "y": 800,
          "w": 520,
-         "en": 53.88,
+         "en": 56.82,
          "size": 34,
          "color": "#f3d58a",
          "fuente": "imprenta",
@@ -1420,7 +1420,7 @@
          "x": 1790,
          "y": 828,
          "w": 190,
-         "en": 50.82,
+         "en": 53.66,
          "entra": "aparece",
          "z": 0.3,
          "cuadros": {
@@ -1434,32 +1434,33 @@
           "desfase": 0,
           "bucle": false,
           "semilla": 2,
-          "arranca": 50.89,
+          "arranca": 53.73,
           "pausas": [
            [
-            56.68,
-            57.98
+            59.62,
+            60.92
            ],
            [
-            59.83,
-            60.73
+            62.75,
+            63.65
            ],
            [
-            61.67,
-            63.07
+            64.19,
+            65.59
            ],
            [
-            64.83,
-            65.78
+            72.72,
+            73.67
            ],
            [
-            70.95,
-            72.95
+            73.89,
+            75.89
            ]
           ]
          },
          "figura": "trabajador",
-         "sombra": false
+         "sombra": false,
+         "voltea": true
         }
        ],
        "inicio": {
@@ -1469,7 +1470,7 @@
        },
        "camara": [
         {
-         "en": 34.87,
+         "en": 37.21,
          "dura": 1.6,
          "x": 975,
          "y": 545,
@@ -1480,8 +1481,8 @@
       },
       "atenua": [
        [
-        59.83,
-        75.35
+        62.75,
+        78.29
        ]
       ]
      },
@@ -1491,15 +1492,15 @@
       "x": 11150,
       "y": 640,
       "ancho": 180,
-      "en": 57.68,
+      "en": 60.56,
       "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
       "origen": 1024,
       "pie": "QUIROZ",
       "rot": 1.5,
       "atenua": [
        [
-        70.95,
-        75.35
+        72.72,
+        78.29
        ]
       ]
      },
@@ -1509,7 +1510,7 @@
       "x": 11140,
       "y": 950,
       "ancho": 350,
-      "en": 58.74,
+      "en": 61.38,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA",
@@ -1519,8 +1520,8 @@
       "alto": 290,
       "atenua": [
        [
-        70.95,
-        75.35
+        72.72,
+        78.29
        ]
       ]
      },
@@ -1530,15 +1531,21 @@
       "x": 12920,
       "y": 880,
       "ancho": 500,
-      "en": 60.58,
-      "titulo": "¿QUIÉN PODÍA PARARLO?",
-      "texto": "SI LOS QUE DEBÍAN CORREGIR EL ABUSO ERAN LOS MISMOS QUE ABUSABAN",
+      "en": 63.5,
+      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
+      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
       "ref": "Q, P. 72",
-      "alto": 262
+      "alto": 230,
+      "atenua": [
+       [
+        72.72,
+        73.89
+       ]
+      ]
      },
      {
       "id": "ULLOA",
@@ -1546,14 +1553,14 @@
       "x": 13610,
       "y": 510,
       "ancho": 210,
-      "en": 62.42,
+      "en": 64.94,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
       "pie": "ULLOA",
       "bando": "denuncio",
       "rot": -1.5,
       "expresiones": [
        {
-        "en": 62.42,
+        "en": 64.94,
         "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-01-firme.png",
         "origen": 930,
         "recorte": {
@@ -1564,7 +1571,7 @@
         "fondo": "#e3d2b4"
        },
        {
-        "en": 66.18,
+        "en": 73.67,
         "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
         "origen": 930,
         "recorte": {
@@ -1582,7 +1589,7 @@
       "x": 11850,
       "y": 630,
       "ancho": 200,
-      "en": 62.57,
+      "en": 65.09,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-vega.png",
       "pie": "VEGA",
       "bando": "investigado",
@@ -1590,7 +1597,7 @@
       "rot": 2,
       "expresiones": [
        {
-        "en": 62.57,
+        "en": 65.09,
         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-aferra-papeles.png",
         "origen": 2048,
         "recorte": {
@@ -1600,7 +1607,7 @@
         }
        },
        {
-        "en": 66.48,
+        "en": 74.07,
         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
         "origen": 2048,
         "recorte": {
@@ -1615,19 +1622,18 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 960,
+      "y": 980,
       "ancho": 340,
-      "en": 65.58,
+      "en": 73.47,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
       "texto": [
-       "QUÉ HIZO: —",
-       "A QUIÉN PERJUDICÓ: —",
-       "QUÉ LE PASÓ: —"
+       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
+       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
       ],
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 270
+      "alto": 322
      }
     ],
     "memoria": {
@@ -1647,12 +1653,12 @@
       ],
       "tipo": "denuncia",
       "texto": "LO DENUNCIA",
-      "en": 66.18,
+      "en": 73.67,
       "lado": 1,
       "foco": [
        [
-        66.18,
-        74.18
+        73.67,
+        81.67
        ]
       ],
       "curva": 0.06
@@ -1667,7 +1673,7 @@
       "detras": false,
       "claves": [
        {
-        "en": 49.34,
+        "en": 52.1,
         "x": 12751.2,
         "y": 796.9,
         "pose": "vuela",
@@ -1675,7 +1681,7 @@
         "alto": 56
        },
        {
-        "en": 49.36,
+        "en": 52.12,
         "dura": 1.1,
         "x": 12501.2,
         "y": 966.9,
@@ -1683,19 +1689,19 @@
         "opacidad": 1
        },
        {
-        "en": 50.49,
+        "en": 53.25,
         "x": 12501.2,
         "y": 966.9,
         "pose": "ladeado"
        },
        {
-        "en": 51.239999999999995,
+        "en": 54.0,
         "x": 12501.2,
         "y": 966.9,
         "pose": "roba"
        },
        {
-        "en": 51.94,
+        "en": 54.7,
         "dura": 1.3,
         "x": 12801.2,
         "y": 766.9,
@@ -2173,7 +2179,7 @@
         0.9653
        ]
       },
-      "sale": 53.34
+      "sale": 56.1
      },
      {
       "especie": "gato",
@@ -2182,31 +2188,31 @@
       "detras": false,
       "claves": [
        {
-        "en": 66.38,
+        "en": 73.77000000000001,
         "x": 11140.0,
-        "y": 1125.0,
+        "y": 1171.0,
         "pose": "camina",
         "alto": 240,
         "opacidad": 0
        },
        {
-        "en": 66.42999999999999,
+        "en": 73.82000000000001,
         "dura": 2.0,
         "x": 11470.0,
-        "y": 1125.0,
+        "y": 1171.0,
         "pose": "camina",
         "opacidad": 1
        },
        {
-        "en": 68.47999999999999,
+        "en": 75.87,
         "x": 11470.0,
-        "y": 1125.0,
+        "y": 1171.0,
         "pose": "sienta"
        },
        {
-        "en": 69.15,
+        "en": 76.54,
         "x": 11470.0,
-        "y": 1125.0,
+        "y": 1171.0,
         "pose": "sentado"
        }
       ],
@@ -2652,7 +2658,7 @@
         0.9867
        ]
       },
-      "sale": 74.1
+      "sale": 77.04
      }
     ],
     "actas": [],
@@ -2662,18 +2668,18 @@
      "oculto": [
       [
        0,
-       23.63
+       26.15
       ]
      ],
      "rotulos": [
       {
        "desde": 0,
-       "hasta": 34.82,
+       "hasta": 37.16,
        "texto": "HUANCAVELICA · 1758"
       },
       {
-       "desde": 34.87,
-       "hasta": 57.28,
+       "desde": 37.21,
+       "hasta": 60.22,
        "texto": "1755-1758 · EL INTERINO"
       }
      ]
@@ -2686,43 +2692,49 @@
       "de": "tic"
      },
      {
-      "en": 4.18,
+      "en": 4.28,
       "nombre": "higgsfield/35-clic-madera-d",
       "volumen": 0.164,
       "de": "golpe"
      },
      {
-      "en": 34.67,
+      "en": 37.01,
       "nombre": "higgsfield/33-hoja-b",
       "volumen": 0.271,
       "de": "hoja"
      },
      {
-      "en": 35.42,
+      "en": 37.76,
       "nombre": "higgsfield/33-hoja-a",
-      "volumen": 0.292,
+      "volumen": 0.49,
       "de": "hoja"
      },
      {
-      "en": 49.36,
+      "en": 52.12,
       "nombre": "higgsfield/38-cuervo-aleteo-b",
-      "volumen": 0.108,
+      "volumen": 0.092,
       "de": "sonido"
      },
      {
-      "en": 51.94,
+      "en": 54.7,
       "nombre": "higgsfield/38-cuervo-aleteo-a",
-      "volumen": 0.099,
+      "volumen": 0.122,
       "de": "sonido"
      },
      {
-      "en": 53.6,
+      "en": 56.55,
       "nombre": "higgsfield/39-cuervo-pico-moneda",
       "volumen": 0.553,
       "de": "sonido"
      },
      {
-      "en": 68.48,
+      "en": 73.67,
+      "nombre": "higgsfield/36-pluma-c",
+      "volumen": 0.139,
+      "de": "pluma"
+     },
+     {
+      "en": 75.87,
       "nombre": "higgsfield/43-gato-roce-papel",
       "volumen": 0.575,
       "de": "sonido"
@@ -2730,7 +2742,7 @@
     ],
     "rotulos": [],
     "derivaFase": 0.0,
-    "tiende": 34.52,
+    "tiende": 36.86,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -2741,7 +2753,7 @@
        "y": 540,
        "en": 0,
        "entra": "corte",
-       "sale": 22.43,
+       "sale": 24.95,
        "opacidad": 1,
        "id": "fondo"
       },
@@ -2753,7 +2765,7 @@
        "h": 1797.1,
        "en": 0,
        "entra": "corte",
-       "sale": 22.43,
+       "sale": 24.95,
        "sombra": false,
        "datos": {
         "encuadre": [
@@ -2781,7 +2793,7 @@
           "sub": "CAPITAL DEL VIRREINATO"
          }
         ],
-        "apaga": 20.93
+        "apaga": 23.45
        },
        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/mapas/mapa-virreinato-peru.jpg"
       },
@@ -2796,7 +2808,7 @@
        "fuente": "imprenta",
        "respaldo": true,
        "en": 0.3,
-       "sale": 20.83,
+       "sale": 23.35,
        "fija": true
       },
       {
@@ -2805,20 +2817,20 @@
        "x": 1470,
        "y": 370,
        "w": 250,
-       "en": 3.78,
+       "en": 3.88,
        "entra": "cae",
        "dura": 0.5,
        "z": 0,
-       "sale": 21.38,
+       "sale": 23.9,
        "etiqueta": {
         "texto": [
          "ANTONIO DE ULLOA",
          "GOBERNADOR · 1758-1764"
         ],
-        "en": 4.18,
+        "en": 4.28,
         "lado": "abajo",
         "size": 28,
-        "hasta": 21.23
+        "hasta": 23.75
        }
       },
       {
@@ -2831,37 +2843,97 @@
        "color": "#6b5332",
        "fuente": "mono",
        "en": 0.4,
-       "sale": 21.03,
+       "sale": 23.55,
        "fija": true
       },
       {
        "tipo": "velo",
        "color": "#0e0c0a",
        "w": 2400,
-       "en": 11.78,
+       "en": 14.66,
        "dura": 0.6,
-       "opacidad": 0.82,
+       "opacidad": 1,
        "fija": true,
-       "sale": 20.38
+       "sale": 19.9
       },
       {
        "tipo": "texto",
        "texto": [
-        "Si los que debían corregir el abuso eran los mismos que abusaban,",
-        "¿quién podía pararlo?"
+        "¿Quién podía parar la corrupción",
+        "si quienes debían corregirla eran los corruptos?"
        ],
        "x": 960,
        "y": 540,
        "w": 1500,
-       "en": 12.08,
+       "en": 14.96,
        "size": 50,
        "color": "papel",
        "fuente": "libro",
        "fija": true,
        "peso": "solemne",
        "dura": 0.8,
-       "sale": 20.38,
+       "sale": 19.9,
        "respaldo": true
+      },
+      {
+       "tipo": "velo",
+       "color": "#0b0a09",
+       "x": 960,
+       "y": 540,
+       "en": 68.59,
+       "sale": 73.37,
+       "entra": "aparece",
+       "dura": 0.4,
+       "fija": true,
+       "opacidad": 1
+      },
+      {
+       "tipo": "texto",
+       "texto": "¿Qué hizo?",
+       "x": 960,
+       "y": 330,
+       "w": 1700,
+       "size": 120,
+       "color": "papel",
+       "fuente": "titulo",
+       "fija": true,
+       "en": 68.99,
+       "sale": 73.37,
+       "entra": "crece",
+       "dura": 0.5,
+       "peso": "solemne"
+      },
+      {
+       "tipo": "texto",
+       "texto": "¿A quién perjudicó?",
+       "x": 960,
+       "y": 540,
+       "w": 1700,
+       "size": 120,
+       "color": "papel",
+       "fuente": "titulo",
+       "fija": true,
+       "en": 69.87,
+       "sale": 73.37,
+       "entra": "crece",
+       "dura": 0.5,
+       "peso": "solemne"
+      },
+      {
+       "tipo": "texto",
+       "texto": "¿Qué le pasó?",
+       "x": 960,
+       "y": 750,
+       "w": 1700,
+       "size": 120,
+       "color": "papel",
+       "fuente": "titulo",
+       "fija": true,
+       "en": 71.17,
+       "sale": 73.37,
+       "entra": "crece",
+       "dura": 0.5,
+       "peso": "solemne"
       }
      ],
      "grado": {
@@ -2873,7 +2945,7 @@
      },
      "camara": [
       {
-       "en": 21.03,
+       "en": 23.55,
        "dura": 2.3,
        "x": 1040,
        "y": 600,
@@ -2889,7 +2961,7 @@
      {
       "archivo": "s00-m2.mp3",
       "nivel": 1.0,
-      "desde_s": 15.5333,
+      "desde_s": 17.9667,
       "mezcla": "pista"
      }
     ],
@@ -2901,14 +2973,14 @@
      },
      {
       "nombre": "higgsfield/01-viento-puna",
-      "nivel": 0.89,
+      "nivel": 0.913,
       "hasta_beat": "amb1_h"
      }
     ]
    },
    "voz_respiros": [
     {
-     "en": 17.53,
+     "en": 20.05,
      "dura": 3.0
     }
    ],
@@ -4076,14 +4148,14 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARARLO?",
-      "texto": "SI LOS QUE DEBÍAN CORREGIR EL ABUSO ERAN LOS MISMOS QUE ABUSABAN",
+      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
+      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
       "ref": "Q, P. 72",
-      "alto": 262,
+      "alto": 230,
       "atenua": [
        [
         0.4,
@@ -4157,19 +4229,18 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 960,
+      "y": 980,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
       "texto": [
-       "QUÉ HIZO: —",
-       "A QUIÉN PERJUDICÓ: —",
-       "QUÉ LE PASÓ: —"
+       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
+       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
       ],
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 270,
+      "alto": 322,
       "atenua": [
        [
         0.4,
@@ -4279,9 +4350,45 @@
         },
         {
          "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/mapas/mapa-virreinato-peru.jpg",
+         "x": 1082,
+         "y": 1112,
+         "w": 3000,
+         "en": 0,
+         "entra": "corte",
+         "sombra": false,
+         "z": -0.2,
+         "ajuste": {
+          "brillo": 0.96,
+          "contraste": 1.0,
+          "saturacion": 0.95,
+          "tono": 0,
+          "sepia": 0
+         },
+         "poligono": [
+          [
+           11.92,
+           -0.4
+          ],
+          [
+           55.86,
+           -0.4
+          ],
+          [
+           40.32,
+           49.46
+          ],
+          [
+           11.92,
+           49.46
+          ]
+         ]
+        },
+        {
+         "tipo": "imagen",
          "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-felipe-v.png",
-         "x": 300,
-         "y": 300,
+         "x": 330,
+         "y": 410,
          "w": 230,
          "en": 7.74,
          "entra": "crece",
@@ -4309,8 +4416,8 @@
         {
          "tipo": "imagen",
          "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
-         "x": 1240,
-         "y": 420,
+         "x": 1230,
+         "y": 410,
          "w": 230,
          "en": 8.68,
          "entra": "crece",
@@ -4331,8 +4438,8 @@
         {
          "tipo": "imagen",
          "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
-         "x": 1600,
-         "y": 420,
+         "x": 1640,
+         "y": 410,
          "w": 230,
          "en": 10.5,
          "entra": "crece",
@@ -4344,7 +4451,7 @@
            "MARINO · 22 AÑOS"
           ],
           "en": 10.72,
-          "lado": "arriba",
+          "lado": "abajo",
           "size": 26,
           "margen": 14,
           "filete": "ocre"
@@ -4354,39 +4461,123 @@
          "tipo": "imagen",
          "src": "imagenes/higgsfield/obj-cuadrante.png",
          "x": 760,
-         "y": 760,
-         "w": 360,
+         "y": 800,
+         "w": 300,
          "en": 12.71,
          "entra": "abajo",
          "piso": true,
-         "z": 0.12,
-         "etiqueta": {
-          "texto": [
-           "MEDIR LA FORMA DE LA TIERRA",
-           "CON CIENTÍFICOS FRANCESES"
-          ],
-          "en": 13.01,
-          "lado": "der",
-          "size": 26,
-          "margen": 14,
-          "filete": "ocre"
-         }
+         "z": 0.12
         },
         {
          "tipo": "texto",
          "texto": [
-          "ORDEN APARTE:",
-          "INFORMAR AL REY SOBRE LOS LUGARES Y SU GENTE"
+          "MEDIR LA FORMA DE LA TIERRA",
+          "CON CIENTÍFICOS FRANCESES"
          ],
-         "x": 1350,
-         "y": 920,
-         "w": 857,
-         "en": 17.32,
+         "x": 1435.0,
+         "y": 770,
+         "w": 631,
+         "en": 13.01,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
          "respaldoAlfa": 0.86
+        },
+        {
+         "tipo": "texto",
+         "texto": [
+          "ORDEN APARTE:",
+          "INFORMAR AL REY SOBRE",
+          "LOS LUGARES Y SU GENTE"
+         ],
+         "x": 1435.0,
+         "y": 915,
+         "w": 700,
+         "en": 17.32,
+         "size": 34,
+         "color": "tinta",
+         "fuente": "imprenta",
+         "respaldo": false,
+         "halo": "#f1e8d2"
+        },
+        {
+         "tipo": "flecha",
+         "puntos": [
+          [
+           1258,
+           -20
+          ],
+          [
+           792,
+           1100
+          ]
+         ],
+         "color": "#efe6d2",
+         "grosor": 5,
+         "punta": false,
+         "en": 0.05,
+         "dura": 0.01,
+         "entra": "corte"
+        },
+        {
+         "tipo": "texto",
+         "texto": "QUITO",
+         "x": 620,
+         "y": 238,
+         "w": 145,
+         "en": 7.64,
+         "size": 26,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "respaldoAlfa": 0.86
+        },
+        {
+         "tipo": "flecha",
+         "puntos": [
+          [
+           620,
+           276
+          ],
+          [
+           620,
+           316
+          ]
+         ],
+         "color": "#3a2c1e",
+         "grosor": 7,
+         "punta": true,
+         "en": 7.640000000000001,
+         "dura": 0.4,
+         "peso": "tenso"
+        },
+        {
+         "tipo": "texto",
+         "texto": "VIRREINATO DEL PERÚ",
+         "x": 330,
+         "y": 905,
+         "w": 373,
+         "en": 7.64,
+         "size": 26,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "respaldoAlfa": 0.86
+        },
+        {
+         "tipo": "texto",
+         "texto": "MAPA ILUSTRADO; COSTA SEGÚN NATURAL EARTH · SIN FRONTERAS",
+         "x": 410,
+         "y": 985,
+         "w": 700,
+         "en": 7.64,
+         "size": 26,
+         "color": "#33251a",
+         "fuente": "mono",
+         "respaldo": false,
+         "halo": "#e9ddb9",
+         "clase": "fuente"
         }
        ],
        "inicio": {
@@ -4512,7 +4703,7 @@
         {
          "tipo": "imagen",
          "src": "imagenes/higgsfield/libro-manuscrito.png",
-         "x": 520,
+         "x": 470,
          "y": 560,
          "w": 420,
          "en": 28.66,
@@ -4525,10 +4716,10 @@
             "POLÍTICAS…»"
            ],
            "x": 210.0,
-           "y": 144.9,
+           "y": 190,
            "w": 302.4,
            "en": 28.86,
-           "size": 32,
+           "size": 30,
            "color": "tinta",
            "fuente": "titulo",
            "dura": 0.4
@@ -4537,10 +4728,10 @@
            "tipo": "texto",
            "texto": "ULLOA Y JUAN · 1749",
            "x": 210.0,
-           "y": 214.51500000000001,
+           "y": 296,
            "w": 302.4,
            "en": 29.05,
-           "size": 16,
+           "size": 18,
            "color": "#6b4a2e",
            "fuente": "mono",
            "dura": 0.4
@@ -4562,8 +4753,8 @@
         },
         {
          "tipo": "recorte",
-         "x": 760,
-         "y": 860,
+         "x": 765,
+         "y": 880,
          "w": 130,
          "en": 29.64,
          "datos": {
@@ -4572,38 +4763,10 @@
          }
         },
         {
-         "tipo": "texto",
-         "texto": [
-          "«Empieza el abuso del Perú",
-          "desde aquellos que debieran corregirlo»"
-         ],
-         "x": 1250,
-         "y": 420,
-         "w": 1000,
-         "en": 34.08,
-         "size": 46,
-         "color": "papel",
-         "fuente": "libro",
-         "subraya": 36.68,
-         "clase": "cita"
-        },
-        {
-         "tipo": "texto",
-         "texto": "ULLOA Y JUAN, SEGÚN Q, p. 72",
-         "x": 1250,
-         "y": 560,
-         "w": 800,
-         "en": 34.68,
-         "size": 26,
-         "color": "ocre",
-         "fuente": "mono",
-         "clase": "fuente"
-        },
-        {
          "tipo": "imagen",
          "src": "imagenes/higgsfield/medallon-silueta-virrey.png",
-         "x": 1250,
-         "y": 800,
+         "x": 1010,
+         "y": 560,
          "w": 220,
          "en": 39.7,
          "entra": "crece",
@@ -4616,7 +4779,7 @@
            "CON LOS PODEROSOS DE AQUÍ"
           ],
           "en": 40.0,
-          "lado": "der",
+          "lado": "abajo",
           "size": 26,
           "margen": 14,
           "filete": "ocre"
@@ -4625,13 +4788,52 @@
         {
          "tipo": "imagen",
          "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
-         "x": 200,
-         "y": 770,
+         "x": 1580,
+         "y": 560,
          "w": 210,
          "en": 44.55,
          "entra": "crece",
          "peso": "ligero",
          "dura": 0.45
+        },
+        {
+         "tipo": "texto",
+         "texto": [
+          "TEXTO FUNDADOR DE LA TRADICIÓN ANTICORRUPCIÓN",
+          "SEGÚN QUIROZ"
+         ],
+         "x": 1450,
+         "y": 335,
+         "w": 737,
+         "en": 47.23,
+         "size": 34,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "respaldoAlfa": 0.86
+        },
+        {
+         "tipo": "flecha",
+         "puntos": [
+          [
+           1000,
+           340
+          ],
+          [
+           820,
+           330
+          ],
+          [
+           690,
+           430
+          ]
+         ],
+         "color": "#f3d58a",
+         "grosor": 6,
+         "punta": true,
+         "en": 47.53,
+         "dura": 0.8,
+         "peso": "pesado"
         }
        ],
        "inicio": {
@@ -4700,15 +4902,7 @@
        "en": 26.7
       }
      ],
-     "cuentas": [
-      {
-       "de": 1735,
-       "a": 1758,
-       "texto": "23 AÑOS",
-       "en": 8.01,
-       "sale": 26.7
-      }
-     ]
+     "cuentas": []
     },
     "luz": [],
     "flechas": [
@@ -4728,7 +4922,7 @@
       "foco": [
        [
         -1,
-        0.7
+        4.38
        ]
       ],
       "curva": 0.06
@@ -5227,16 +5421,41 @@
     "sorpresas": [],
     "rielCuadro": {
      "oculto": [],
-     "rotulos": [
+     "rotulos": [],
+     "abajo": [
       {
-       "desde": 8.01,
-       "hasta": 21.98,
-       "texto": "1735 · QUITO"
+       "ano": 1758,
+       "texto": "HUANCAVELICA",
+       "en": 5.6,
+       "fila": 0,
+       "ancla": "der",
+       "sale": 60.78,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
+        "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png"
+       ]
       },
       {
-       "desde": 29.07,
-       "hasta": 50.98,
-       "texto": "1749 · EL INFORME SECRETO"
+       "ano": 1735,
+       "texto": "QUITO",
+       "en": 8.0,
+       "fila": 0,
+       "ancla": "izq",
+       "sale": 60.78,
+       "iconos": [
+        "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/quito-volcan.png"
+       ]
+      },
+      {
+       "ano": 1749,
+       "texto": "EL INFORME SECRETO",
+       "en": 30.3,
+       "fila": 1,
+       "ancla": "centro",
+       "sale": 60.78,
+       "iconos": [
+        "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png"
+       ]
       }
      ]
     },
@@ -5302,22 +5521,64 @@
       "de": "sonido"
      }
     ],
-    "rotulos": [
-     {
-      "en": 47.23,
-      "forma": "tira",
-      "texto": [
-       "TEXTO FUNDADOR DE LA TRADICIÓN ANTICORRUPCIÓN",
-       "SEGÚN QUIROZ"
-      ],
-      "x": 1810,
-      "y": 946,
-      "hasta": 51.94,
-      "alinea": "derecha",
-      "caja": false
+    "rotulos": [],
+    "derivaFase": 77.3,
+    "encima": {
+     "fondo": "transparent",
+     "capas": [
+      {
+       "tipo": "velo",
+       "color": "#0b0a09",
+       "x": 960,
+       "y": 540,
+       "en": 33.93,
+       "sale": 38.01,
+       "entra": "aparece",
+       "dura": 0.3,
+       "fija": true,
+       "opacidad": 1
+      },
+      {
+       "tipo": "texto",
+       "texto": [
+        "«Empieza el abuso del Perú",
+        "desde aquellos que debieran corregirlo»"
+       ],
+       "x": 960,
+       "y": 470,
+       "w": 1800,
+       "size": 96,
+       "color": "papel",
+       "fuente": "libro",
+       "fija": true,
+       "en": 34.13,
+       "sale": 38.01,
+       "clase": "cita",
+       "subraya": 36.68
+      },
+      {
+       "tipo": "texto",
+       "texto": "ULLOA Y JUAN, SEGÚN Q, p. 72",
+       "x": 960,
+       "y": 700,
+       "w": 1200,
+       "size": 34,
+       "color": "ocre",
+       "fuente": "mono",
+       "fija": true,
+       "en": 34.83,
+       "sale": 38.01,
+       "clase": "fuente"
+      }
+     ],
+     "grado": {
+      "contraste": 1,
+      "saturacion": 1,
+      "brillo": 1,
+      "calidez": 0,
+      "negros": 0
      }
-    ],
-    "derivaFase": 74.367
+    }
    },
    "audio": {
     "musica": [
@@ -6539,14 +6800,14 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARARLO?",
-      "texto": "SI LOS QUE DEBÍAN CORREGIR EL ABUSO ERAN LOS MISMOS QUE ABUSABAN",
+      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
+      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
       "ref": "Q, P. 72",
-      "alto": 262,
+      "alto": 230,
       "atenua": [
        [
         -1,
@@ -6620,19 +6881,18 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 960,
+      "y": 980,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
       "texto": [
-       "QUÉ HIZO: —",
-       "A QUIÉN PERJUDICÓ: —",
-       "QUÉ LE PASÓ: —"
+       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
+       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
       ],
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 270,
+      "alto": 322,
       "atenua": [
        [
         -1,
@@ -7946,7 +8206,7 @@
      {
       "en": 7.65,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.15,
+      "volumen": 0.085,
       "de": "tic"
      },
      {
@@ -7958,19 +8218,19 @@
      {
       "en": 8.05,
       "nombre": "higgsfield/35-clic-madera-c",
-      "volumen": 0.113,
+      "volumen": 0.092,
       "de": "tic"
      },
      {
       "en": 8.25,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.189,
+      "volumen": 0.119,
       "de": "tic"
      },
      {
       "en": 8.45,
       "nombre": "higgsfield/35-clic-madera-b",
-      "volumen": 0.346,
+      "volumen": 0.354,
       "de": "tic"
      },
      {
@@ -7988,7 +8248,7 @@
      {
       "en": 36.36,
       "nombre": "higgsfield/33-hoja-b",
-      "volumen": 0.087,
+      "volumen": 0.259,
       "de": "hoja"
      },
      {
@@ -8006,19 +8266,19 @@
      {
       "en": 42.58,
       "nombre": "higgsfield/38-cuervo-aleteo-b",
-      "volumen": 0.259,
+      "volumen": 0.16,
       "de": "sonido"
      },
      {
       "en": 44.06,
       "nombre": "higgsfield/33-hoja-c",
-      "volumen": 0.456,
+      "volumen": 0.319,
       "de": "sonido"
      },
      {
       "en": 45.16,
       "nombre": "higgsfield/38-cuervo-aleteo-a",
-      "volumen": 0.191,
+      "volumen": 0.132,
       "de": "sonido"
      },
      {
@@ -8066,7 +8326,7 @@
      {
       "en": 53.65,
       "nombre": "higgsfield/35-clic-madera-c",
-      "volumen": 0.32,
+      "volumen": 0.355,
       "de": "tic"
      },
      {
@@ -8078,13 +8338,13 @@
      {
       "en": 54.59,
       "nombre": "higgsfield/33-hoja-a",
-      "volumen": 0.522,
+      "volumen": 0.528,
       "de": "hoja"
      },
      {
       "en": 65.9,
       "nombre": "higgsfield/36-pluma-b",
-      "volumen": 0.044,
+      "volumen": 0.039,
       "de": "pluma"
      },
      {
@@ -8095,7 +8355,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 140.567,
+    "derivaFase": 143.5,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -9395,14 +9655,14 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARARLO?",
-      "texto": "SI LOS QUE DEBÍAN CORREGIR EL ABUSO ERAN LOS MISMOS QUE ABUSABAN",
+      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
+      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
       "ref": "Q, P. 72",
-      "alto": 262,
+      "alto": 230,
       "atenua": [
        [
         -1,
@@ -9476,19 +9736,18 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 960,
+      "y": 980,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
       "texto": [
-       "QUÉ HIZO: —",
-       "A QUIÉN PERJUDICÓ: —",
-       "QUÉ LE PASÓ: —"
+       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
+       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
       ],
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 270,
+      "alto": 322,
       "atenua": [
        [
         -1,
@@ -11091,13 +11350,13 @@
      {
       "en": 1.32,
       "nombre": "higgsfield/35-clic-madera-a",
-      "volumen": 0.196,
+      "volumen": 0.169,
       "de": "tic"
      },
      {
       "en": 1.67,
       "nombre": "higgsfield/35-clic-madera-b",
-      "volumen": 0.233,
+      "volumen": 0.236,
       "de": "tic"
      },
      {
@@ -11109,7 +11368,7 @@
      {
       "en": 2.37,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.084,
+      "volumen": 0.171,
       "de": "tic"
      },
      {
@@ -11133,7 +11392,7 @@
      {
       "en": 3.41,
       "nombre": "higgsfield/35-clic-madera-a",
-      "volumen": 0.178,
+      "volumen": 0.204,
       "de": "tic"
      },
      {
@@ -11185,12 +11444,6 @@
       "de": "pluma"
      },
      {
-      "en": 43.29,
-      "nombre": "higgsfield/36-pluma-c",
-      "volumen": 0.038,
-      "de": "pluma"
-     },
-     {
       "en": 51.62,
       "nombre": "higgsfield/56-barras-plata-pila",
       "volumen": 0.624,
@@ -11217,7 +11470,7 @@
      {
       "en": 59.21,
       "nombre": "higgsfield/48-lentes-b",
-      "volumen": 0.337,
+      "volumen": 0.322,
       "de": "sonido"
      },
      {
@@ -11240,7 +11493,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 217.0,
+    "derivaFase": 219.933,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -12628,14 +12881,14 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARARLO?",
-      "texto": "SI LOS QUE DEBÍAN CORREGIR EL ABUSO ERAN LOS MISMOS QUE ABUSABAN",
+      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
+      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
       "ref": "Q, P. 72",
-      "alto": 262,
+      "alto": 230,
       "atenua": [
        [
         0.05,
@@ -12709,19 +12962,18 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 960,
+      "y": 980,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
       "texto": [
-       "QUÉ HIZO: —",
-       "A QUIÉN PERJUDICÓ: —",
-       "QUÉ LE PASÓ: —"
+       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
+       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
       ],
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 270,
+      "alto": 322,
       "atenua": [
        [
         0.05,
@@ -14819,7 +15071,7 @@
      {
       "en": 0.58,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.095,
+      "volumen": 0.169,
       "de": "tic"
      },
      {
@@ -14831,25 +15083,25 @@
      {
       "en": 0.98,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.1,
+      "volumen": 0.108,
       "de": "tic"
      },
      {
       "en": 1.17,
       "nombre": "higgsfield/35-clic-madera-c",
-      "volumen": 0.092,
+      "volumen": 0.158,
       "de": "tic"
      },
      {
       "en": 1.37,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.129,
+      "volumen": 0.116,
       "de": "tic"
      },
      {
       "en": 1.57,
       "nombre": "higgsfield/35-clic-madera-a",
-      "volumen": 0.153,
+      "volumen": 0.156,
       "de": "tic"
      },
      {
@@ -14867,13 +15119,13 @@
      {
       "en": 26.21,
       "nombre": "higgsfield/36-pluma-d",
-      "volumen": 0.075,
+      "volumen": 0.104,
       "de": "pluma"
      },
      {
       "en": 30.1,
       "nombre": "higgsfield/17-monedas-bolsa-b",
-      "volumen": 0.28,
+      "volumen": 0.297,
       "de": "monedas"
      },
      {
@@ -14891,25 +15143,25 @@
      {
       "en": 45.46,
       "nombre": "higgsfield/18-piedritas-c",
-      "volumen": 0.173,
+      "volumen": 0.51,
       "de": "sonido"
      },
      {
       "en": 47.28,
       "nombre": "higgsfield/53-barreta-a",
-      "volumen": 0.427,
+      "volumen": 0.508,
       "de": "sonido"
      },
      {
       "en": 47.46,
       "nombre": "higgsfield/18-piedritas-d",
-      "volumen": 0.304,
+      "volumen": 0.192,
       "de": "sonido"
      },
      {
       "en": 47.94,
       "nombre": "higgsfield/53-barreta-b",
-      "volumen": 0.508,
+      "volumen": 0.187,
       "de": "sonido"
      },
      {
@@ -14939,13 +15191,13 @@
      {
       "en": 51.28,
       "nombre": "higgsfield/53-barreta-a",
-      "volumen": 0.261,
+      "volumen": 0.351,
       "de": "sonido"
      },
      {
       "en": 51.68,
       "nombre": "higgsfield/18-piedritas-a",
-      "volumen": 0.057,
+      "volumen": 0.059,
       "de": "sonido"
      },
      {
@@ -14963,7 +15215,7 @@
      {
       "en": 53.28,
       "nombre": "higgsfield/53-barreta-a",
-      "volumen": 0.157,
+      "volumen": 0.198,
       "de": "sonido"
      },
      {
@@ -15000,25 +15252,19 @@
      {
       "en": 71.46,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.134,
+      "volumen": 0.173,
       "de": "tic"
      },
      {
       "en": 71.93,
       "nombre": "higgsfield/35-clic-madera-c",
-      "volumen": 0.279,
-      "de": "tic"
-     },
-     {
-      "en": 72.39,
-      "nombre": "higgsfield/35-clic-madera-b",
-      "volumen": 0.085,
+      "volumen": 0.186,
       "de": "tic"
      },
      {
       "en": 79.67,
       "nombre": "higgsfield/31-fajos-a",
-      "volumen": 0.214,
+      "volumen": 0.219,
       "de": "golpe"
      },
      {
@@ -15030,18 +15276,18 @@
      {
       "en": 80.11,
       "nombre": "higgsfield/31-fajos-c",
-      "volumen": 0.287,
+      "volumen": 0.25,
       "de": "sonido"
      },
      {
       "en": 83.85,
       "nombre": "higgsfield/36-pluma-c",
-      "volumen": 0.089,
+      "volumen": 0.068,
       "de": "pluma"
      }
     ],
     "rotulos": [],
-    "derivaFase": 303.4
+    "derivaFase": 306.333
    },
    "audio": {
     "musica": [
@@ -16537,14 +16783,14 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARARLO?",
-      "texto": "SI LOS QUE DEBÍAN CORREGIR EL ABUSO ERAN LOS MISMOS QUE ABUSABAN",
+      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
+      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
       "ref": "Q, P. 72",
-      "alto": 262,
+      "alto": 230,
       "atenua": [
        [
         -1,
@@ -16618,19 +16864,18 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 960,
+      "y": 980,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
       "texto": [
-       "QUÉ HIZO: —",
-       "A QUIÉN PERJUDICÓ: —",
-       "QUÉ LE PASÓ: —"
+       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
+       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
       ],
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 270,
+      "alto": 322,
       "atenua": [
        [
         -1,
@@ -21102,13 +21347,13 @@
      {
       "en": 1.67,
       "nombre": "higgsfield/35-clic-madera-b",
-      "volumen": 0.309,
+      "volumen": 0.335,
       "de": "tic"
      },
      {
       "en": 2.02,
       "nombre": "higgsfield/35-clic-madera-c",
-      "volumen": 0.111,
+      "volumen": 0.101,
       "de": "tic"
      },
      {
@@ -21120,7 +21365,7 @@
      {
       "en": 2.71,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.13,
+      "volumen": 0.159,
       "de": "tic"
      },
      {
@@ -21132,50 +21377,50 @@
      {
       "en": 11.52,
       "nombre": "higgsfield/52-quintales-azogue",
-      "volumen": 0.093,
+      "volumen": 0.122,
       "de": "sonido"
      },
      {
       "en": 17.75,
       "nombre": "higgsfield/17-monedas-madera-a",
-      "volumen": 0.159,
+      "volumen": 0.194,
       "de": "sonido"
      },
      {
       "en": 22.5,
       "nombre": "higgsfield/33-hoja-d",
-      "volumen": 0.228,
+      "volumen": 0.188,
       "de": "hoja"
      },
      {
       "en": 25.18,
       "nombre": "higgsfield/55-muela-molienda",
-      "volumen": 0.067,
+      "volumen": 0.107,
       "de": "sonido"
      },
      {
       "en": 27.67,
       "nombre": "higgsfield/23-mercurio",
-      "volumen": 0.286,
+      "volumen": 0.23,
       "de": "sonido"
      },
      {
       "en": 35.68,
       "nombre": "higgsfield/54-pella-pano",
-      "volumen": 0.207,
+      "volumen": 0.386,
       "de": "sonido"
      },
      {
       "en": 36.56,
       "nombre": "higgsfield/25-llama-prende",
-      "volumen": 0.064,
+      "volumen": 0.036,
       "de": "sonido",
       "dura": 1.0
      },
      {
       "en": 39.42,
       "nombre": "higgsfield/24-vapor-siseo",
-      "volumen": 0.055,
+      "volumen": 0.038,
       "de": "sonido"
      },
      {
@@ -21187,13 +21432,13 @@
      {
       "en": 86.24,
       "nombre": "higgsfield/36-pluma-a",
-      "volumen": 0.067,
+      "volumen": 0.059,
       "de": "pluma"
      },
      {
       "en": 91.87,
       "nombre": "higgsfield/33-hoja-b",
-      "volumen": 0.267,
+      "volumen": 0.261,
       "de": "hoja"
      },
      {
@@ -21217,7 +21462,7 @@
      {
       "en": 108.54,
       "nombre": "higgsfield/38-cuervo-aleteo-a",
-      "volumen": 0.186,
+      "volumen": 0.13,
       "de": "sonido"
      },
      {
@@ -21259,12 +21504,12 @@
      {
       "en": 132.43,
       "nombre": "higgsfield/19-crujido-roca-b",
-      "volumen": 0.07,
+      "volumen": 0.049,
       "de": "sonido"
      }
     ],
     "rotulos": [],
-    "derivaFase": 397.933
+    "derivaFase": 400.867
    },
    "audio": {
     "musica": [
@@ -22940,14 +23185,14 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARARLO?",
-      "texto": "SI LOS QUE DEBÍAN CORREGIR EL ABUSO ERAN LOS MISMOS QUE ABUSABAN",
+      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
+      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
       "ref": "Q, P. 72",
-      "alto": 262,
+      "alto": 230,
       "atenua": [
        [
         -1,
@@ -23021,19 +23266,18 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 960,
+      "y": 980,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
       "texto": [
-       "QUÉ HIZO: —",
-       "A QUIÉN PERJUDICÓ: —",
-       "QUÉ LE PASÓ: —"
+       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
+       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
       ],
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 270,
+      "alto": 322,
       "atenua": [
        [
         -1,
@@ -25661,13 +25905,13 @@
      {
       "en": 10.91,
       "nombre": "higgsfield/27-reja-cierra",
-      "volumen": 0.088,
+      "volumen": 0.221,
       "de": "sonido"
      },
      {
       "en": 14.02,
       "nombre": "higgsfield/36-pluma-d",
-      "volumen": 0.085,
+      "volumen": 0.074,
       "de": "pluma"
      },
      {
@@ -25685,31 +25929,31 @@
      {
       "en": 29.16,
       "nombre": "higgsfield/36-pluma-c",
-      "volumen": 0.049,
+      "volumen": 0.042,
       "de": "pluma"
      },
      {
-      "en": 37.14,
-      "nombre": "higgsfield/36-pluma-a",
-      "volumen": 0.041,
-      "de": "pluma"
+      "en": 34.77,
+      "nombre": "higgsfield/33-hoja-e",
+      "volumen": 0.134,
+      "de": "hoja"
      },
      {
       "en": 39.62,
       "nombre": "higgsfield/37-sello-c",
-      "volumen": 0.32,
+      "volumen": 0.39,
       "de": "sello"
      },
      {
       "en": 45.42,
       "nombre": "higgsfield/35-clic-madera-d",
-      "volumen": 0.09,
+      "volumen": 0.083,
       "de": "golpe"
      },
      {
       "en": 50.13,
       "nombre": "higgsfield/36-pluma-b",
-      "volumen": 0.025,
+      "volumen": 0.024,
       "de": "pluma"
      },
      {
@@ -25721,13 +25965,13 @@
      {
       "en": 91.61,
       "nombre": "higgsfield/33-hoja-a",
-      "volumen": 0.244,
+      "volumen": 0.387,
       "de": "hoja"
      },
      {
       "en": 101.13,
       "nombre": "higgsfield/33-hoja-b",
-      "volumen": 0.177,
+      "volumen": 0.311,
       "de": "hoja"
      },
      {
@@ -25745,13 +25989,13 @@
      {
       "en": 131.61,
       "nombre": "higgsfield/33-hoja-c",
-      "volumen": 0.193,
+      "volumen": 0.219,
       "de": "hoja"
      },
      {
       "en": 138.78,
       "nombre": "higgsfield/36-pluma-c",
-      "volumen": 0.116,
+      "volumen": 0.051,
       "de": "pluma"
      },
      {
@@ -25774,7 +26018,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 545.333,
+    "derivaFase": 548.267,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -27239,14 +27483,14 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARARLO?",
-      "texto": "SI LOS QUE DEBÍAN CORREGIR EL ABUSO ERAN LOS MISMOS QUE ABUSABAN",
+      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
+      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
       "ref": "Q, P. 72",
-      "alto": 262,
+      "alto": 230,
       "atenua": [
        [
         -1,
@@ -27320,19 +27564,18 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 960,
+      "y": 980,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
       "texto": [
-       "QUÉ HIZO: —",
-       "A QUIÉN PERJUDICÓ: —",
-       "QUÉ LE PASÓ: —"
+       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
+       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
       ],
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 270,
+      "alto": 322,
       "atenua": [
        [
         -1,
@@ -30398,19 +30641,19 @@
      {
       "en": 7.05,
       "nombre": "higgsfield/33-hoja-b",
-      "volumen": 0.248,
+      "volumen": 0.263,
       "de": "hoja"
      },
      {
       "en": 25.27,
       "nombre": "higgsfield/33-hoja-d",
-      "volumen": 0.19,
+      "volumen": 0.211,
       "de": "hoja"
      },
      {
       "en": 54.44,
       "nombre": "higgsfield/37-sello-c",
-      "volumen": 0.327,
+      "volumen": 0.446,
       "de": "sello"
      },
      {
@@ -30422,13 +30665,13 @@
      {
       "en": 67.86,
       "nombre": "higgsfield/28-tachon-a",
-      "volumen": 0.119,
+      "volumen": 0.112,
       "de": "golpe"
      },
      {
       "en": 68.56,
       "nombre": "higgsfield/28-tachon-b",
-      "volumen": 0.038,
+      "volumen": 0.053,
       "de": "golpe"
      },
      {
@@ -30438,20 +30681,14 @@
       "de": "sonido"
      },
      {
-      "en": 90.34,
-      "nombre": "higgsfield/33-hoja-d",
-      "volumen": 0.213,
-      "de": "hoja"
-     },
-     {
       "en": 94.71,
       "nombre": "higgsfield/33-hoja-c",
-      "volumen": 0.242,
+      "volumen": 0.231,
       "de": "hoja"
      }
     ],
     "rotulos": [],
-    "derivaFase": 709.433
+    "derivaFase": 712.367
    },
    "audio": {
     "musica": [
@@ -31972,14 +32209,14 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARARLO?",
-      "texto": "SI LOS QUE DEBÍAN CORREGIR EL ABUSO ERAN LOS MISMOS QUE ABUSABAN",
+      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
+      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
       "ref": "Q, P. 72",
-      "alto": 262,
+      "alto": 230,
       "atenua": [
        [
         -1,
@@ -32053,19 +32290,18 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 960,
+      "y": 980,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
       "texto": [
-       "QUÉ HIZO: —",
-       "A QUIÉN PERJUDICÓ: —",
-       "QUÉ LE PASÓ: —"
+       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
+       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
       ],
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 270,
+      "alto": 322,
       "atenua": [
        [
         -1,
@@ -36455,19 +36691,19 @@
      {
       "en": 15.57,
       "nombre": "higgsfield/33-hoja-f",
-      "volumen": 0.146,
+      "volumen": 0.155,
       "de": "hoja"
      },
      {
       "en": 15.77,
       "nombre": "higgsfield/33-hoja-d",
-      "volumen": 0.167,
+      "volumen": 0.238,
       "de": "hoja"
      },
      {
       "en": 43.95,
       "nombre": "higgsfield/41-gato-pasos-b",
-      "volumen": 0.09,
+      "volumen": 0.082,
       "de": "sonido"
      },
      {
@@ -36479,13 +36715,13 @@
      {
       "en": 45.32,
       "nombre": "higgsfield/38-cuervo-aleteo-b",
-      "volumen": 0.183,
+      "volumen": 0.199,
       "de": "sonido"
      },
      {
       "en": 46.4,
       "nombre": "higgsfield/43-gato-roce-papel",
-      "volumen": 0.478,
+      "volumen": 0.363,
       "de": "sonido"
      },
      {
@@ -36497,7 +36733,7 @@
      {
       "en": 49.02,
       "nombre": "higgsfield/48-lentes-a",
-      "volumen": 0.192,
+      "volumen": 0.225,
       "de": "sonido"
      },
      {
@@ -36533,7 +36769,7 @@
      {
       "en": 81.65,
       "nombre": "higgsfield/33-hoja-a",
-      "volumen": 0.355,
+      "volumen": 0.335,
       "de": "hoja"
      },
      {
@@ -36551,13 +36787,13 @@
      {
       "en": 91.79,
       "nombre": "higgsfield/33-hoja-c",
-      "volumen": 0.326,
+      "volumen": 0.374,
       "de": "hoja"
      },
      {
       "en": 94.76,
       "nombre": "higgsfield/19-crujido-roca-c",
-      "volumen": 0.033,
+      "volumen": 0.027,
       "de": "sonido",
       "dura": 0.99
      },
@@ -36577,7 +36813,7 @@
      {
       "en": 96.85,
       "nombre": "higgsfield/45-derrumbe-cola",
-      "volumen": 0.217,
+      "volumen": 0.179,
       "de": "sonido"
      },
      {
@@ -36589,13 +36825,13 @@
      {
       "en": 97.96,
       "nombre": "higgsfield/18-piedritas-d",
-      "volumen": 0.204,
+      "volumen": 0.251,
       "de": "sonido"
      },
      {
       "en": 99.16,
       "nombre": "higgsfield/18-piedritas-c",
-      "volumen": 0.367,
+      "volumen": 0.316,
       "de": "sonido"
      }
     ],
@@ -36627,7 +36863,7 @@
       "caja": true
      }
     ],
-    "derivaFase": 811.267,
+    "derivaFase": 814.2,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -37997,14 +38233,14 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARARLO?",
-      "texto": "SI LOS QUE DEBÍAN CORREGIR EL ABUSO ERAN LOS MISMOS QUE ABUSABAN",
+      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
+      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
       "ref": "Q, P. 72",
-      "alto": 262,
+      "alto": 230,
       "atenua": [
        [
         0.05,
@@ -38078,19 +38314,18 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 960,
+      "y": 980,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
       "texto": [
-       "QUÉ HIZO: —",
-       "A QUIÉN PERJUDICÓ: —",
-       "QUÉ LE PASÓ: —"
+       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
+       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
       ],
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 270,
+      "alto": 322,
       "atenua": [
        [
         0.05,
@@ -42326,7 +42561,7 @@
      {
       "en": 90.78,
       "nombre": "higgsfield/35-clic-madera-b",
-      "volumen": 0.235,
+      "volumen": 0.182,
       "de": "sonido"
      },
      {
@@ -42344,7 +42579,7 @@
      {
       "en": 91.53,
       "nombre": "higgsfield/35-clic-madera-a",
-      "volumen": 0.067,
+      "volumen": 0.041,
       "de": "sonido"
      },
      {
@@ -42361,7 +42596,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 938.767
+    "derivaFase": 941.7
    },
    "audio": {
     "musica": [
@@ -43896,14 +44131,14 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARARLO?",
-      "texto": "SI LOS QUE DEBÍAN CORREGIR EL ABUSO ERAN LOS MISMOS QUE ABUSABAN",
+      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
+      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
       "ref": "Q, P. 72",
-      "alto": 262,
+      "alto": 230,
       "atenua": [
        [
         -1,
@@ -43977,19 +44212,18 @@
       "id": "ACTA_VEGA",
       "tipo": "ficha",
       "x": 11790,
-      "y": 960,
+      "y": 980,
       "ancho": 340,
       "en": -1,
       "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
       "texto": [
-       "QUÉ HIZO: —",
-       "A QUIÉN PERJUDICÓ: —",
-       "QUÉ LE PASÓ: —"
+       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
+       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
       ],
       "sub": "GOBERNADOR INTERINO · 1755-1758",
       "tam": 28,
       "rot": -1,
-      "alto": 270,
+      "alto": 322,
       "atenua": [
        [
         -1,
@@ -48554,7 +48788,7 @@
      {
       "en": 18.9,
       "nombre": "higgsfield/36-pluma-b",
-      "volumen": 0.112,
+      "volumen": 0.121,
       "de": "pluma"
      },
      {
@@ -48566,7 +48800,7 @@
      {
       "en": 39.96,
       "nombre": "higgsfield/48-lentes-a",
-      "volumen": 0.114,
+      "volumen": 0.108,
       "de": "sonido"
      },
      {
@@ -48584,49 +48818,49 @@
      {
       "en": 69.82,
       "nombre": "higgsfield/38-cuervo-aleteo-b",
-      "volumen": 0.097,
+      "volumen": 0.194,
       "de": "sonido"
      },
      {
       "en": 71.5,
       "nombre": "higgsfield/44-roce-tela",
-      "volumen": 0.171,
+      "volumen": 0.177,
       "de": "sonido"
      },
      {
       "en": 74.94,
       "nombre": "higgsfield/38-cuervo-aleteo-a",
-      "volumen": 0.168,
+      "volumen": 0.237,
       "de": "sonido"
      },
      {
       "en": 78.45,
       "nombre": "higgsfield/33-hoja-f",
-      "volumen": 0.097,
+      "volumen": 0.089,
       "de": "hoja"
      },
      {
       "en": 92.27,
       "nombre": "higgsfield/33-hoja-e",
-      "volumen": 0.19,
+      "volumen": 0.367,
       "de": "hoja"
      },
      {
       "en": 107.78,
       "nombre": "higgsfield/15-remos-a",
-      "volumen": 0.093,
+      "volumen": 0.088,
       "de": "sonido"
      },
      {
       "en": 111.06,
       "nombre": "higgsfield/32-casco-grande",
-      "volumen": 0.058,
+      "volumen": 0.056,
       "de": "sonido"
      },
      {
       "en": 111.41,
       "nombre": "higgsfield/33-hoja-c",
-      "volumen": 0.203,
+      "volumen": 0.252,
       "de": "hoja"
      },
      {
@@ -48645,18 +48879,18 @@
      {
       "en": 118.79,
       "nombre": "higgsfield/41-gato-pasos-a",
-      "volumen": 0.056,
+      "volumen": 0.097,
       "de": "sonido"
      },
      {
       "en": 119.99,
       "nombre": "higgsfield/38-cuervo-aleteo-a",
-      "volumen": 0.133,
+      "volumen": 0.144,
       "de": "sonido"
      }
     ],
     "rotulos": [],
-    "derivaFase": 1048.367,
+    "derivaFase": 1051.3,
     "encima": {
      "fondo": "transparent",
      "capas": [

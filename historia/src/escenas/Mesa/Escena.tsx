@@ -310,7 +310,8 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
               })}
             </div>
           ) : tes;
-          return c.mascara ? <div style={mascaraCss(c.mascara)}>{cuerpo}</div> : cuerpo;
+          const conMascara = c.mascara ? <div style={mascaraCss(c.mascara)}>{cuerpo}</div> : cuerpo;
+          return c.poligono ? <div style={{ clipPath: `polygon(${c.poligono.map(([px, py]: [number, number]) => `${px}% ${py}%`).join(', ')})` }}>{conMascara}</div> : conMascara;
         })()}
         {hijos}
         {c.recreacion ? <MarcaRecreacion esquina={c.recreacion === true ? 'abajo-der' : c.recreacion} tam={Math.max(14, c.w * 0.045)} margen={c.w * 0.03} /> : null}
@@ -360,6 +361,7 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
       <div style={{ ...base, width: c.w, textAlign: c.alinea === 'izquierda' ? 'left' : c.alinea === 'derecha' ? 'right' : 'center',
         fontFamily: fuente[c.fuente as keyof typeof fuente], fontSize: c.size, lineHeight: 1.15, color: enfasis ? pal.papel : color, fontWeight: c.negrita ? 700 : c.fuente === 'mono' ? 600 : 400,
         letterSpacing: c.fuente === 'mono' || c.fuente === 'maquina' ? '0.06em' : undefined, fontVariantNumeric: c.fuente === 'titulo' ? 'lining-nums' : undefined,
+        ...(c.halo ? { WebkitTextStroke: `${Math.max(4, c.size * 0.16)}px ${c.halo}`, paintOrder: 'stroke fill', textShadow: `0 0 10px ${c.halo}, 0 0 20px ${c.halo}` } : {}),
         ...(c.respaldo ? { background: `rgba(20,16,12,${c.respaldoAlfa ?? 0.78})`, padding: '10px 18px 12px', boxShadow: '0 6px 18px rgba(0,0,0,.35)' } : {}),
         ...(c.ref ? { paddingBottom: (c.respaldo ? 12 : 0) + (c.refTam ?? c.size * 0.5) * 1.1 * (Array.isArray(c.ref) ? c.ref.length : 1) } : {}) }}>
         {/* la referencia al libro (§24.8): chica, en la esquina de abajo a la derecha; no es un renglón del texto */}

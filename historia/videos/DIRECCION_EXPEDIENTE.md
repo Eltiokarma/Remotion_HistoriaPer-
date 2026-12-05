@@ -541,6 +541,14 @@ los episodios:
 11. **No repetir la misma entrada** a un lugar (alejarse y volver a entrar a la misma foto).
 12. **Las cifras grandes se ven grandes**: cien millones en plata son muchas barras, no una.
 13. **Cierre del episodio**: fondo negro, mascotas que salen caminando y el título del próximo episodio, grande.
+14. **Las oraciones importantes se dicen con fondo negro y texto grande, a pantalla completa, 2–3 s, y después no vuelven a salir.**
+    La cita de Ulloa y Juan (Ep. 1, ESC 1) y las tres preguntas del expediente (ESC 0) son ese caso. Dictado por Gerson el
+    2026-12-05 (`videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05.md`, G11 y G4). El texto no queda también en el
+    cuadro de la mesa: dicho una vez, grande, se va.
+15. **La línea de tiempo de cuadro**: el año arriba y, debajo de la línea, el lugar o el hecho de cada fecha con un ícono chico;
+    sin cuentas escritas («23 AÑOS»). Dictado por Gerson el 2026-12-05 (G5 y G9). Motor: `Esc.rotulo_abajo`, `RielCuadro.abajo`.
+16. **Alineación**: medallones de una misma escena a la misma altura, nombres y textos debajo a la misma altura, el texto
+    explicativo centrado bajo su medallón. Dictado por Gerson el 2026-12-05 (G6, G8, G12, G13).
 
 ## 21. Notas de Gerson al Ep. 1 A5 (2026-12-03): orden en pantalla, empalmes y mascotas
 

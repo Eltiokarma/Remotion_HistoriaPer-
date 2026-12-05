@@ -916,7 +916,13 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
         if v[1] - v[0] <= 0.05:
             continue
         nom = " ".join(_lineas(c.get("texto")))
-        if not c.get("respaldo"):                    # ¿se lee sobre su fondo? si no, lleva cartela
+        if not c.get("respaldo") and c.get("halo"):  # texto sin cartela con su resplandor (Ep. 1, G8): se mide contra el color del resplandor, no contra el fondo
+            col = color_de(c.get("color", "tinta"))
+            minimo = CONTRASTE["grande"] if c.get("size", 40) >= TIPO_VENTANA[1] else CONTRASTE["chico"]
+            kh = contraste(col, _rgb(c["halo"])) if col.startswith("#") else 0
+            if kh < minimo:
+                err.append(f"{quien}: «{nom[:40]}» ({col}) tiene {kh:.2f}:1 sobre su resplandor {c['halo']}; mínimo {minimo}:1")
+        elif not c.get("respaldo"):                  # ¿se lee sobre su fondo? si no, lleva cartela
             lum = _fondo_bajo(capas, caja_capa_texto(c), carpeta)
             col = color_de(c.get("color", "tinta"))
             minimo = CONTRASTE["grande"] if c.get("size", 40) >= TIPO_VENTANA[1] else CONTRASTE["chico"]

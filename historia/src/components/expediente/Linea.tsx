@@ -1,3 +1,4 @@
+import { Img, staticFile } from 'remotion';
 import { z } from 'zod';
 import { asienta, clamp, mix, tramo } from '../../direction/anim';
 import { fuente } from '../../estilo/fuentes';
@@ -424,9 +425,49 @@ export const lugarDeHito = (linea: Linea, h: Hito, y = 0): { x: number; y: numbe
  * cursor en el año del que se habla. Aparece cuando la cámara sale del corcho y se va cuando vuelve (`k`, 0–1): la línea
  * no desaparece nunca más de un plano (§17.2).
  */
+/** Un rótulo bajo la línea del riel de cuadro: el año al que cuelga, lo que dice, sus íconos (rutas de public/), fila (0 o 1), hacia dónde se extiende desde su año y cuánto está (0–1). */
+export type RotuloAbajo = { ano: number; texto: string; iconos: string[]; fila: number; ancla: 'izq' | 'der' | 'centro'; k: number };
+const ICONO = 44;
+const ALTO_ABAJO = 54;
+
+const RotulosAbajo: React.FC<{ linea: Linea; rotulos: RotuloAbajo[]; px: (a: number) => number; ancho: number; M: number }> = ({ linea, rotulos, px, ancho, M }) => {
+  const TOP = 34 + 44 + 8;                                   // justo bajo la cinta
+  return (
+    <>
+      {rotulos.map((r) => {
+        const x = px(r.ano);
+        const w = r.iconos.length * (ICONO + 6) + r.texto.length * 28 * 0.6 + 26;
+        const left = r.ancla === 'izq' ? x + 26 - w : r.ancla === 'der' ? x - 26 : x - w / 2;
+        const L = clamp(left, M - 40, ancho - M + 40 - w);
+        const top = TOP + r.fila * (ALTO_ABAJO + 8);
+        const centro = clamp(x, L + 12, L + w - 12);
+        return (
+          <div key={`ab${r.ano}-${r.texto}`} style={{ opacity: clamp(r.k * 1.5) }}>
+            <svg width={ancho} height={TOP + 2 * (ALTO_ABAJO + 8)} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
+              <line x1={x} x2={x} y1={34 + 44 - 2} y2={top + 6} stroke={TINTA_MEMORIA} strokeWidth={2.4} />
+              <line x1={x} x2={centro} y1={top + 6} y2={top + 6} stroke={TINTA_MEMORIA} strokeWidth={2.4} />
+            </svg>
+            <div style={{ position: 'absolute', left: L, top, width: w, height: ALTO_ABAJO, display: 'flex', alignItems: 'center', gap: 6, padding: '0 12px 0 5px', boxSizing: 'border-box',
+              background: PAPEL, boxShadow: `inset 0 0 0 2px ${TINTA_MEMORIA}, 0 2px 4px rgba(0,0,0,.4)`, borderRadius: 4, whiteSpace: 'nowrap' }}>
+              {r.iconos.map((s) => (
+                <span key={s} style={{ width: ICONO, height: ICONO, borderRadius: '50%', overflow: 'hidden', flex: 'none', boxShadow: `inset 0 0 0 2px ${TINTA_MEMORIA}`, background: '#e3d2b4', display: 'block' }}>
+                  <Img src={staticFile(s)} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+                </span>
+              ))}
+              <span style={{ fontFamily: fuente.maquina, fontSize: 28, lineHeight: 1, color: TINTA, letterSpacing: '0.04em', paddingTop: 3 }}>{r.texto}</span>
+            </div>
+          </div>
+        );
+      })}
+    </>
+  );
+};
+
 export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rotulo?: string; ancho?: number; alto?: number;
   /** En el borde de arriba del cuadro (riel arriba, Gerson 2026-12-01). */ arriba?: boolean;
-  /** Las fechas ya nombradas y sus cuentas (§24.6). */ memoria?: MemoriaRiel }> = ({ linea, cursor, k, rotulo, ancho = 1920, alto = 1080, arriba = false, memoria }) => {
+  /** Las fechas ya nombradas y sus cuentas (§24.6). */ memoria?: MemoriaRiel;
+  /** Rótulos DEBAJO de la línea, colgados de su año (Gerson, 2026-12-05): el lugar o el hecho, con un ícono chico. Sin ellos, la tira queda como siempre. */
+  abajo?: RotuloAbajo[] }> = ({ linea, cursor, k, rotulo, ancho = 1920, alto = 1080, arriba = false, memoria, abajo = [] }) => {
   if (k <= 0) return null;
   const M = 150, H = 44;
   const total = anchoDe(linea);
@@ -501,6 +542,7 @@ export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rot
       ))}
       <div style={{ position: 'absolute', left: clamp(xc - anchoRotulo / 2, M - 20, ancho - M + 20 - anchoRotulo), top: 0, width: anchoRotulo, textAlign: 'center', background: '#a8862f', color: '#231a12',
         fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1, padding: '5px 0 4px', boxShadow: 'inset 0 0 0 1.5px #4a3413, 0 2px 4px rgba(0,0,0,.45)', whiteSpace: 'nowrap' }}>{texto}</div>
+      {abajo.length ? <RotulosAbajo linea={linea} rotulos={abajo} px={px} ancho={ancho} M={M} /> : null}
     </div>
   );
 };
