@@ -39,18 +39,18 @@ def _escena(n, base, cambios=None):
 EMOCION = {  # v5 (A3, con recortes): frases por escena; baja la gente común (s03, antes del silencio) y la ley de 1850 (s09)
     "s00": _escena(8, S),
     "s01": _escena(20, B),
-    "s02": _escena(20, S),
+    "s02": _escena(21, S),
     "s03": _escena(15, S, {13: Q}),
     "s04": _escena(17, S),
     "s05": _escena(12, S),
     "s06": _escena(20, S),
     "s07": _escena(13, S),
-    "s08": _escena(16, S),
-    "s09": _escena(30, S, {28: Q, 29: B}),
+    "s08": _escena(16, S, {15: "[serious] [slowly]"}),   # 5-dic: el cierre de s08 baja (salto de tono a s09: −3,5 → −1,1 semitonos)
+    "s09": _escena(34, S, {31: Q, 32: Q, 33: B}),
 }
 
 # El único silencio del episodio (después de «y más cara», s03) y «Próximo episodio» sola (s09), en tomas aparte.
-CORTES = {"s03": {"13": 2.0}, "s09": {"28": 5.0}}   # s09: el corte antes de «Próximo episodio» es el riel completo (5 s)
+CORTES = {"s03": {"13": 2.0}, "s09": {"32": 5.0}}   # s09: el corte antes de «Próximo episodio» es el riel completo (5 s)
 REGRABA = {"s00", "s01", "s02", "s03", "s04", "s06", "s08", "s09"}   # s05 y s07 conservan su toma: el texto es el del v3
 
 

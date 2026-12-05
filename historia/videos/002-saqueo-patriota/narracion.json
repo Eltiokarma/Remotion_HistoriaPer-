@@ -15,7 +15,7 @@
    "13": 2.0
   },
   "s09": {
-   "28": 5.0
+   "32": 5.0
   }
  },
  "nota_respiros_montaje": "Pausas que el v5 alarga sin regrabar (s05 y s07): segundos de más después de cada frase; se resuelven en el montaje (voz_respiros).",
@@ -159,6 +159,10 @@
   "s02": [
    [
     "[calm] [serious] Con una guerra que pagar y sin dinero, los jefes de la independencia tomaron lo que había.",
+    1.0
+   ],
+   [
+    "[calm] [serious] De cada uno vamos a preguntar tres cosas: ¿qué hizo?, ¿cuánto dinero se llevó?, ¿qué le pasó?",
     1.0
    ],
    [
@@ -618,13 +622,13 @@
     4.0
    ],
    [
-    "[calm] [serious] Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que le prestaba al Estado.",
+    "[serious] [slowly] Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que le prestaba al Estado.",
     4.0
    ]
   ],
   "s09": [
    [
-    "[calm] [serious] Para que Londres volviera a prestar, había que arreglar la deuda vieja.",
+    "[calm] [serious] Quedaba arreglar la deuda vieja con los acreedores de Londres.",
     1.0
    ],
    [
@@ -656,7 +660,7 @@
     0.5
    ],
    [
-    "[calm] [serious] Primero fueron a la casa Gibbs, y le pidieron para ellos una comisión de medio por ciento de todo el arreglo.",
+    "[calm] [serious] Primero fueron a la casa Gibbs: a cambio de darle el manejo del canje, le pidieron para ellos una comisión de medio por ciento de todo el arreglo.",
     0.6
    ],
    [
@@ -672,7 +676,7 @@
     0.6
    ],
    [
-    "[calm] [serious] Además recibieron una comisión en bonos nuevos, y según Quiroz más que duplicaron esa ganancia en poco tiempo.",
+    "[calm] [serious] Además recibieron una comisión en bonos nuevos, y según Quiroz más que duplicaron ese beneficio en poco tiempo.",
     4.5
    ],
    [
@@ -709,15 +713,27 @@
    ],
    [
     "[calm] [serious] Años después volvió al gobierno, y llegó a ministro de Hacienda.",
-    6.0
+    0.5
    ],
    [
-    "[calm] [serious] Hubo una excepción.",
+    "[calm] [serious] Según Quiroz, en mil ochocientos cuarenta y tres se sospechaba que había huido con veintitrés mil dólares.",
+    5.0
+   ],
+   [
+    "[calm] [serious] Hubo excepciones, pero pocas.",
     0.4
    ],
    [
     "[calm] [serious] José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron.",
     4.0
+   ],
+   [
+    "[calm] [serious] Entonces, ¿cuán endeudado nace un país que acaba de independizarse?",
+    1.5
+   ],
+   [
+    "[calm] [serious] Afuera, el Perú terminó debiendo casi el doble de lo que le prestaron.",
+    1.0
    ],
    [
     "[calm] [serious] Londres quedó arreglado.",
@@ -736,7 +752,11 @@
     0.6
    ],
    [
-    "[serious] [softly] En marzo de mil ochocientos cincuenta, una ley abrió el camino para pagarlos.",
+    "[serious] [softly] Un año después, en marzo de mil ochocientos cincuenta, Castilla firmó una ley que abrió el camino para pagarlos.",
+    0.6
+   ],
+   [
+    "[serious] [softly] Entre los beneficiados estuvo José Rufino Echenique: le concedieron trece mil ochocientos pesos en vales.",
     5.0
    ],
    [
