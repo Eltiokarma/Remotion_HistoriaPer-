@@ -261,7 +261,11 @@
     0.6
    ],
    [
-    "[calm] [warm] Por eso llegaba, dice Quiroz, «fuertemente endeudado», y tal vez contaba con recuperar su fortuna en el Perú.",
+    "[calm] [warm] Según Quiroz, el futuro virrey estaba «fuertemente endeudado», prometía devolver favores y tal vez contaba con recuperar su fortuna en el Perú.",
+    0.5
+   ],
+   [
+    "[calm] [warm] Pidió la licencia de viaje de costumbre, pero para un séquito inusualmente grande, en el que había muchos franceses.",
     1.2
    ],
    [
@@ -269,15 +273,23 @@
     0.4
    ],
    [
-    "[calm] [warm] Contra las órdenes de la Corona, ellos metían mercancía de contrabando en barcos franceses.",
+    "[calm] [warm] Contra las órdenes de la Corona, ellos hacían contrabando con capitanes de barcos franceses.",
     0.6
    ],
    [
     "[calm] [warm] De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte.",
+    0.6
+   ],
+   [
+    "[calm] [warm] Esa parte no la cobraba él mismo: lo hacía un hombre de su confianza, que también manejaba lo que el virrey cobraba por nombrar autoridades interinas.",
+    0.5
+   ],
+   [
+    "[calm] [warm] En Pisco, adonde llegaban naves francesas, una de esas autoridades interinas ocupó el lugar del titular, Francisco Espinosa.",
     1.2
    ],
    [
-    "[calm] [warm] Lo denunciaron comerciantes rivales.",
+    "[calm] [warm] Lo denunció ante el Consejo de Indias la facción de Espinosa, que reunía a muchos comerciantes vascos contrarios a ese contrabando «corrupto».",
     0.4
    ],
    [

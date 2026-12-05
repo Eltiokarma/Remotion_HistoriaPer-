@@ -33,7 +33,7 @@ EMOCION = {
     "s00": _escena(18, S, {3: Q}),  # v6.2 (5 dic., apuntes H de Gerson): la pregunta nueva (frase 4) baja; cinco frases nuevas con el expediente de Vega
     "s01": _escena(16, B),  # v6.2: la entrada «corruptela» de 1729 (frases 13-14, apunte I1); cinco frases nuevas, el regreso de 1744 (barcos separados, captura, papeles al mar, Royal Society)
     "s02": _escena(12, B),  # v5: Felipe IV y «la Corona» en tres frases; mismo número
-    "s03": _escena(16, B),  # v6.2 (apunte I5): por qué el virreinato fue recompensa (embajador, Guerra de Sucesión, 1702, 1706, Barcelona); v5: la frase del contrabando se parte en dos (5 y 6); Felipe V en la 3
+    "s03": _escena(19, B),  # v6.2b: los puntos de Castelldosrius (séquito, intermediario, Pisco, facción de Espinosa); v6.2 (apunte I5): por qué el virreinato fue recompensa (embajador, Guerra de Sucesión, 1702, 1706, Barcelona); v5: la frase del contrabando se parte en dos (5 y 6); Felipe V en la 3
     "s04": _escena(13, S, {7: Q}),
     "s05": _escena(24, S),  # A4: se reescribe (el proceso del mercurio, la piña y el quinto)
     "s06": _escena(25, S, {12: Q, 13: Q, 24: Q}),  # v6.1: la cola aprobada por Gerson, 12 frases; bajan «y perdió», la frase que sigue al silencio (para no saltar de tono) y la locura de Alasta
