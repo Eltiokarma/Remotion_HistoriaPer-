@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **107** · 🔄 en curso: **14** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **108** · 🔄 en curso: **14** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -163,6 +163,7 @@ gantt
   Ep. 3 · Música y sonido montados sobre la voz final :done, e3sonidomontaje, 2026-12-04, 1d
   Ep. 3 · Cinco auditorías visuales del animatic A1 y árbitro :done, e3auditoriavisuala1, 2026-12-04, 1d
   Ep. 3 · Dos muestras de 2 minutos (< 40 MB) :done, e3muestras2min, 2026-12-04, 1d
+  Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md) riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones :done, e2nivelep1, 2026-12-05, 1d
 ```
 
 Sin fecha (30): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-gerson-2026-12-05-hi` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
@@ -648,8 +649,8 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Entregable: Pregunta central nueva, expediente de Vega, regreso de 1744, corruptela con voz, cadena criollo-juez, Castelldosrius con los puntos unidos (fe del Escribano), «¿Cuánto dinero se llevó?», ESC 8 con la pregunta nueva y música de punta a punta desde la biblioteca común.
   - Depende de: `e1-revision-gerson-2026-12-05`
   - Prevista: — · Real: 2026-12-05 → …
-  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Voz nueva de s00, s01, s02 (respiro), s03 y s08. Imagen y música montadas; sin render (Gerson pidió no renderizar todavía). Decididos por Gerson: silencio de s06 se queda, ducking 20–24 dB, corruptela en el corcho, ficha antes de «su premio». Reglas de composición en pantalla escritas (manual, rejilla y comprobador de avisos); falta aplicarlas a s00–s03 según la auditoría.  Composición de s00–s03 corregida (Lima, Pisco, Quito, Vega, Felipe IV, actas) y riel de tiempo de todo el episodio con rótulos de abajo (cuadros fijos revisados, sin render). Antes de la muestra: dos respiros de 1,5 s en la ESC 3 (misma toma), sello de la ESC 8 en la pausa y efectos bajados bajo la voz. Muestra de 50 MB lanzada en GitHub Actions el 2026-12-05 (vista-previa) para escuchar los cruces de música y la ESC 8 completa.
+  - Tiempo: H ¿? · A ¿? · R 5035 s en contenedor de la sesión · tokens ¿?
+  - Nota: Voz nueva de s00, s01, s02 (respiro), s03 y s08. Imagen y música montadas; sin render (Gerson pidió no renderizar todavía). Decididos por Gerson: silencio de s06 se queda, ducking 20–24 dB, corruptela en el corcho, ficha antes de «su premio». Reglas de composición en pantalla escritas (manual, rejilla y comprobador de avisos); falta aplicarlas a s00–s03 según la auditoría.  Composición de s00–s03 corregida (Lima, Pisco, Quito, Vega, Felipe IV, actas) y riel de tiempo de todo el episodio con rótulos de abajo (cuadros fijos revisados, sin render). Antes de la muestra: dos respiros de 1,5 s en la ESC 3 (misma toma), sello de la ESC 8 en la pausa y efectos bajados bajo la voz. Muestra v8 renderizada en el contenedor el 2026-12-05 (GitHub Actions respondió 403 al lanzarla): 21:35, 720p, 64 MB, −16,2 LUFS, historia/out/muestra-ep1/ep1-v8-muestra.mp4 fuera de git; render 4494 s y total con compresión 5035 s, para escuchar los cruces de música y la ESC 8 completa.
   - Evidencia: [005-la-plata-y-el-mercurio/revision_gerson_2026-12-05b.md](historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05b.md) · [005-la-plata-y-el-mercurio/revision_gerson_2026-12-05c.md](historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05c.md) · [005-la-plata-y-el-mercurio/revision_gerson_2026-12-05_HI_aplicada.md](historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05_HI_aplicada.md) · [005-la-plata-y-el-mercurio/musica_v3_2026-12-05.md](historia/videos/005-la-plata-y-el-mercurio/musica_v3_2026-12-05.md) · [musica/BIBLIOTECA.md](historia/musica/BIBLIOTECA.md) · [videos/COMPOSICION_PANTALLA.md](historia/videos/COMPOSICION_PANTALLA.md) · [005-la-plata-y-el-mercurio/auditoria_composicion_2026-12-05.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_composicion_2026-12-05.md) · [005-la-plata-y-el-mercurio/auditoria_riel_2026-12-05.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_riel_2026-12-05.md)
 
 ### Episodio 0·3 · La deuda defraudada
@@ -1099,6 +1100,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Pausado: Gerson pidió volver al Ep. 1 el 2026-12-05.
   - Evidencia: [003-la-deuda-defraudada/pendientes_2026-12-05.md](historia/videos/003-la-deuda-defraudada/pendientes_2026-12-05.md)
+- [x] **Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones** `e2-nivel-ep1` — ✅ hecho
+  - Entregable: s02, s08 y s09 regrabadas; animatic con las correcciones de composición (A6, A7, A8, A13, A16); música v3 continua de la biblioteca, voz 20,6-23,7 dB sobre la música, un solo silencio (s03, 2,08 s). Los cuatro arreglos que faltaban (PREG de s00, V_BONO, DUPLICAN, V_CUENTA) aplicados el 5-dic; música v3 con cinco pistas leídas de los WAV de Drive (tajadas, país, la deuda, el hombre y tres velocidades), mismas medidas. Sin escuchar: falta que Gerson la oiga. Rutina de composición §6 (5-dic, tarde): saturación 0/0, huérfanas 14→6, casi 51→42, margen 20→5; música v4 (familia A y ep2-recorrido) montada en el animatic
+  - Depende de: `e2-gancho-v7-cierre`
+  - Prevista: — · Real: 2026-12-05
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md](historia/videos/002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md) · [002-saqueo-patriota/auditoria_composicion_2026-12-05.md](historia/videos/002-saqueo-patriota/auditoria_composicion_2026-12-05.md) · [002-saqueo-patriota/auditoria_nivel_guion_2026-12-05.md](historia/videos/002-saqueo-patriota/auditoria_nivel_guion_2026-12-05.md) · [002-saqueo-patriota/animatic_escenas.py](historia/videos/002-saqueo-patriota/animatic_escenas.py) · [002-saqueo-patriota/fuentes.md](historia/videos/002-saqueo-patriota/fuentes.md) · [002-saqueo-patriota/musica_v3_2026-12-05.md](historia/videos/002-saqueo-patriota/musica_v3_2026-12-05.md) · [002-saqueo-patriota/musica_v3_medidas.json](historia/videos/002-saqueo-patriota/musica_v3_medidas.json) · [002-saqueo-patriota/musica_maestros.json](historia/videos/002-saqueo-patriota/musica_maestros.json) · [002-saqueo-patriota/musica_v4_2026-12-05.md](historia/videos/002-saqueo-patriota/musica_v4_2026-12-05.md) · [002-saqueo-patriota/musica_v4_medidas.json](historia/videos/002-saqueo-patriota/musica_v4_medidas.json)
 
 ## Máquinas
 
