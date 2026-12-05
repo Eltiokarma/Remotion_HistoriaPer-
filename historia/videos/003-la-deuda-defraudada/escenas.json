@@ -34,8 +34,8 @@
    "motivo": "la pregunta central, las citas textuales («me los firmara de preferencia») y la palabra del episodio se escriben mientras se dicen"
   },
   {
-   "regla": "estados-musica",
-   "motivo": "animatic sin música: llega con la voz nueva (musica_construir.py del Ep. 3, pendiente)"
+   "regla": "ducking",
+   "motivo": "música v6 mezclada en la pista (mezcla «pista», sonido_a1_2026-12-04.md): bajo la voz, la música queda a 21 dB por debajo (estado «presente»; «bajo», a 23; «protagonista» y «pico», a 21 y 18 solo en los respiros), como en el Ep. 1 (auditoria_sonido_2026-12-03.md §4), para que la voz mande sin que la música bombee; en las pausas no sube más de 5 dB sobre ese nivel salvo en los respiros que el plan da a la música (nota de Gerson del 3 de diciembre)"
   },
   {
    "regla": "camara-con-motivo",
@@ -53,7 +53,9 @@
    "cambio": "de «una deuda es una deuda» a «un reclamo vencido se aprobó por más de lo pedido, y la deuda entera creció casi cinco veces justo cuando había con qué pagarla»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {},
+   "beats": {
+    "amb0_d": 0.0
+   },
    "intencion": "el caso sin nombres ni cifra: la cifra es un hueco en el sello; paga la ESC 3. La pregunta suena hacia el segundo 17, después del caso (gancho_youtube_2026-12-04). Elías, silueta sin nombre y sin banda (C02)",
    "props": {
     "linea": {
@@ -851,36 +853,47 @@
     },
     "sfx": [
      {
+      "en": 0.0,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
+      "volumen": 0.167,
+      "de": "sonido",
+      "dura": 0.5
+     },
+     {
       "en": 6.07,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+      "volumen": 0.081,
+      "de": "hoja"
      },
      {
       "en": 9.49,
-      "nombre": "hoja",
-      "volumen": 0.25
-     },
-     {
-      "en": 11.12,
-      "nombre": "pluma",
-      "volumen": 0.25,
-      "dura": 0.9
+      "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
+      "volumen": 0.073,
+      "de": "hoja"
      },
      {
       "en": 18.69,
-      "nombre": "pluma",
-      "volumen": 0.25,
-      "dura": 0.9
+      "nombre": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio",
+      "volumen": 0.263,
+      "de": "pluma"
      },
      {
       "en": 26.91,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+      "volumen": 0.104,
+      "de": "hoja"
      },
      {
       "en": 28.05,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
+      "volumen": 0.832,
+      "de": "hoja"
+     },
+     {
+      "en": 30.05,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/e3-03-pila-asienta",
+      "volumen": 0.278,
+      "de": "sonido"
      }
     ],
     "rotulos": [],
@@ -929,7 +942,23 @@
      }
     }
    },
-   "audio": {},
+   "audio": {
+    "musica": [
+     {
+      "archivo": "s00-m6.mp3",
+      "nivel": 1.0,
+      "desde_s": 20.0333,
+      "mezcla": "pista"
+     }
+    ],
+    "ambientes": [
+     {
+      "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+      "nivel": 0.209,
+      "desde_beat": "amb0_d"
+     }
+    ]
+   },
    "voz_respiros": [
     {
      "en": 18.39,
@@ -939,7 +968,8 @@
      "en": 29.055,
      "dura": 2.0
     }
-   ]
+   ],
+   "estado_musica": "ausente (el caso y la pregunta) → presente (motivo) → nota grave en el respiro → se apaga antes del corte"
   },
   {
    "id": "s01",
@@ -951,7 +981,13 @@
    "cambio": "de «el guano resolvió las deudas» a «el guano les puso precio a unos papeles que no valían nada, y el gobierno que iba a aprobarlos lo presidía un hombre con gastos que no podía cubrir»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {},
+   "beats": {
+    "amb0_d": 0.0,
+    "amb0_h": 38.99,
+    "amb1_d": 51.46,
+    "amb2_d": 38.49,
+    "amb2_h": 51.96
+   },
    "intencion": "retorno con cambio: la cámara entra en el folio polvoriento del gancho; el mundo de Chincha es una foto con figuras que actúan (§25.3); el reloj de bolsillo sobre la carpeta se queda en el corcho para la ESC 3 y la ESC 5; hoja propia (C12)",
    "props": {
     "linea": {
@@ -2984,30 +3020,111 @@
     },
     "sfx": [
      {
+      "en": 13.76,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+      "volumen": 0.256,
+      "de": "sonido",
+      "dura": 0.8
+     },
+     {
+      "en": 17.8,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/e3-06-ganado-arreo",
+      "volumen": 0.148,
+      "de": "sonido",
+      "dura": 2.6
+     },
+     {
+      "en": 39.4,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/pala-chincha",
+      "volumen": 0.682,
+      "de": "sonido",
+      "dura": 0.55
+     },
+     {
+      "en": 48.36,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/saco-cubierta",
+      "volumen": 0.405,
+      "de": "sonido",
+      "dura": 1.2
+     },
+     {
       "en": 61.97,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+      "volumen": 0.245,
+      "de": "hoja"
      },
      {
       "en": 82.39,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
+      "volumen": 0.638,
+      "de": "hoja"
+     },
+     {
+      "en": 86.82,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio",
+      "volumen": 0.167,
+      "de": "sonido",
+      "dura": 0.8
+     },
+     {
+      "en": 96.39,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/reloj-plazos",
+      "volumen": 1.0,
+      "de": "sonido",
+      "dura": 0.95
+     },
+     {
+      "en": 102.0,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/sello-acta",
+      "volumen": 1.0,
+      "de": "sonido",
+      "dura": 1.0
      },
      {
       "en": 121.51,
-      "nombre": "hoja",
-      "volumen": 0.25
-     },
-     {
-      "en": 130.51,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
+      "volumen": 0.107,
+      "de": "hoja"
      }
     ],
     "rotulos": [],
     "derivaFase": 34.4
    },
-   "audio": {},
+   "audio": {
+    "musica": [
+     {
+      "archivo": "s01-m6a.mp3",
+      "nivel": 1.0,
+      "desde_s": 27.7,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s01-m6b.mp3",
+      "nivel": 1.0,
+      "desde_s": 57.1667,
+      "mezcla": "pista"
+     }
+    ],
+    "ambientes": [
+     {
+      "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+      "nivel": 0.189,
+      "desde_beat": "amb0_d",
+      "hasta_beat": "amb0_h"
+     },
+     {
+      "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+      "nivel": 0.187,
+      "desde_beat": "amb1_d"
+     },
+     {
+      "nombre": "@003-la-deuda-defraudada/higgsfield/amb-chincha-bucle",
+      "nivel": 1.0,
+      "desde_beat": "amb2_d",
+      "hasta_beat": "amb2_h"
+     }
+    ]
+   },
    "voz_respiros": [
     {
      "en": 48.21,
@@ -3029,7 +3146,8 @@
      "en": 138.802,
      "dura": 2.0
     }
-   ]
+   ],
+   "estado_musica": "ausente → presente (salón, la bonanza) → ausente en Chincha → presente creciendo (1849 → «puso precio») → se retira en «plazo oficial» → ausente (el vale, Midas, Echenique)"
   },
   {
    "id": "s02",
@@ -3041,7 +3159,9 @@
    "cambio": "de «pagar las deudas es una buena idea» a «una buena idea con dos huecos, y lo que entró por ellos tiene un nombre: corrupción»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {},
+   "beats": {
+    "amb0_d": 0.0
+   },
    "intencion": "una idea por cuadro; los carteles de la idea buena salen antes de que entren las dos llaves; las cuatro manos son cuatro siluetas en una fila, una por palabra, con la carpeta que viaja (C10)",
    "props": {
     "linea": {
@@ -4740,16 +4860,66 @@
     },
     "sfx": [
      {
-      "en": 47.84,
-      "nombre": "pluma",
-      "volumen": 0.25,
+      "en": 43.92,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-vendedor-limpio",
+      "volumen": 0.578,
+      "de": "sonido"
+     },
+     {
+      "en": 48.14,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio",
+      "volumen": 0.357,
+      "de": "sonido",
+      "dura": 0.9
+     },
+     {
+      "en": 55.5,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio",
+      "volumen": 0.237,
+      "de": "sonido",
+      "dura": 0.9
+     },
+     {
+      "en": 64.64,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+      "volumen": 0.322,
+      "de": "sonido",
+      "dura": 0.8
+     },
+     {
+      "en": 65.82,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-gestor",
+      "volumen": 0.266,
+      "de": "sonido",
       "dura": 0.9
      }
     ],
     "rotulos": [],
     "derivaFase": 185.5
    },
-   "audio": {},
+   "audio": {
+    "musica": [
+     {
+      "archivo": "s02-m6a.mp3",
+      "nivel": 1.0,
+      "desde_s": 27.0333,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s02-m6b.mp3",
+      "nivel": 1.0,
+      "desde_s": 82.3333,
+      "mezcla": "pista"
+     }
+    ],
+    "ambientes": [
+     {
+      "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+      "nivel": 0.194,
+      "desde_beat": "amb0_d"
+     }
+    ]
+   },
    "voz_respiros": [
     {
      "en": 25.12,
@@ -4763,7 +4933,8 @@
      "en": 87.055,
      "dura": 2.0
     }
-   ]
+   ],
+   "estado_musica": "ausente → presente creciendo (cuatro manos) → ausente en la definición → nota grave en la pausa"
   },
   {
    "id": "s03",
@@ -4775,7 +4946,11 @@
    "cambio": "de «así funcionaba» a «así se aprobó un reclamo que el presidente había dado por vencido, y lo que la reclamante recibió fue una parte chica»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {},
+   "beats": {
+    "sil_desde": 52.15,
+    "sil_hasta": 54.05,
+    "amb0_d": 0.0
+   },
    "intencion": "el caso del gancho con nombres y cifra; el acta de Novoa se llena con la voz y se sella CONTINÚA; el único silencio del episodio (2 s) deja la cifra sola, en foco y a 60 px (C15)",
    "props": {
     "linea": {
@@ -6751,54 +6926,92 @@
     "sfx": [
      {
       "en": 2.85,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
+      "volumen": 0.249,
+      "de": "hoja"
      },
      {
-      "en": 17.23,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "en": 48.5,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/e3-02-sello-peso-a",
+      "volumen": 0.521,
+      "de": "sonido",
+      "dura": 0.45
      },
      {
       "en": 49.07,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+      "volumen": 0.172,
+      "de": "hoja"
+     },
+     {
+      "en": 54.05,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
+      "volumen": 1.0,
+      "de": "sonido",
+      "dura": 0.8
      },
      {
       "en": 62.43,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
+      "volumen": 0.22,
+      "de": "hoja"
      },
      {
-      "en": 75.29,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "en": 75.34,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/e3-09-periodico",
+      "volumen": 0.277,
+      "de": "sonido",
+      "dura": 0.8
      },
      {
       "en": 77.61,
-      "nombre": "hoja",
-      "volumen": 0.25
-     },
-     {
-      "en": 95.75,
-      "nombre": "carpeta",
-      "volumen": 0.45
+      "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
+      "volumen": 1.0,
+      "de": "hoja"
      },
      {
       "en": 105.49,
-      "nombre": "sello",
-      "volumen": 0.45
+      "nombre": "@003-la-deuda-defraudada/higgsfield/sello-acta",
+      "volumen": 1.0,
+      "de": "sello"
      },
      {
       "en": 113.77,
       "nombre": "carpeta",
-      "volumen": 0.4
+      "volumen": 0.4,
+      "de": "carpeta"
      }
     ],
     "rotulos": [],
     "derivaFase": 281.5
    },
-   "audio": {},
+   "audio": {
+    "musica": [
+     {
+      "archivo": "s03-m6a.mp3",
+      "nivel": 1.0,
+      "desde_s": 21.4333,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s03-m6b.mp3",
+      "nivel": 1.0,
+      "desde_s": 93.6333,
+      "mezcla": "pista"
+     }
+    ],
+    "silencio": {
+     "desde_beat": "sil_desde",
+     "hasta_beat": "sil_hasta"
+    },
+    "ambientes": [
+     {
+      "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+      "nivel": 0.187,
+      "desde_beat": "amb0_d"
+     }
+    ]
+   },
    "voz_respiros": [
     {
      "en": 20.15,
@@ -6820,7 +7033,8 @@
      "en": 98.347,
      "dura": 1.5
     }
-   ]
+   ],
+   "estado_musica": "ausente → presente (cello y tambor) → corte en seco + silencio total → ausente (carta, Torrico, Elías, «menos de uno») → bajo (el libro no dice) → se apaga en el respiro"
   },
   {
    "id": "s04",
@@ -6832,7 +7046,9 @@
    "cambio": "de «¿quiénes más?» a «los coroneles, el suegro y un grabado de Lima que retrató a Torrico»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {},
+   "beats": {
+    "amb0_d": 0.0
+   },
    "intencion": "cada carta es un papel; las citas textuales van iluminadas dentro de la carta; la secuencia de los gallinazos es la pieza grande de la escena (transición de 8 s y después el recorrido hasta el cigarro)",
    "props": {
     "linea": {
@@ -9487,13 +9703,24 @@
     "sfx": [
      {
       "en": 20.75,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
+      "volumen": 1.0,
+      "de": "hoja",
+      "dura": 1.0
+     },
+     {
+      "en": 33.1,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio",
+      "volumen": 0.237,
+      "de": "sonido",
+      "dura": 0.9
      },
      {
       "en": 34.57,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+      "volumen": 0.256,
+      "de": "hoja",
+      "dura": 0.8
      }
     ],
     "rotulos": [],
@@ -9552,7 +9779,35 @@
      }
     }
    },
-   "audio": {},
+   "audio": {
+    "musica": [
+     {
+      "archivo": "s04-m6a.mp3",
+      "nivel": 1.0,
+      "desde_s": 15.2333,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s04-m6b.mp3",
+      "nivel": 1.0,
+      "desde_s": 33.3,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s04-m6c.mp3",
+      "nivel": 1.0,
+      "desde_s": 48.1,
+      "mezcla": "pista"
+     }
+    ],
+    "ambientes": [
+     {
+      "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+      "nivel": 0.187,
+      "desde_beat": "amb0_d"
+     }
+    ]
+   },
    "voz_respiros": [
     {
      "en": 64.51,
@@ -9570,7 +9825,8 @@
      "en": 98.995,
      "dura": 2.0
     }
-   ]
+   ],
+   "estado_musica": "ausente → presente (salón) → se retira en la cita de enero → presente → se retira en la de junio → presente (grabado) → sale antes de «Entonces…»"
   },
   {
    "id": "s05",
@@ -9582,7 +9838,9 @@
    "cambio": "de «hubo expedientes fraudulentos antes de cada plazo» a «así se infló la deuda: el guano puso precio, y los especuladores consiguieron que el Estado reconociera sumas mucho mayores»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {},
+   "beats": {
+    "amb0_d": 0.0
+   },
    "intencion": "vuelven las dos pilas del gancho, a la misma escala; la regla de cien casillas dice lo que son los 16; la palabra del episodio va sola, a pantalla completa",
    "props": {
     "linea": {
@@ -13132,29 +13390,67 @@
     },
     "sfx": [
      {
+      "en": 0.3,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/reloj-plazos",
+      "volumen": 0.813,
+      "de": "sonido",
+      "dura": 12.38
+     },
+     {
       "en": 4.95,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
+      "volumen": 0.16,
+      "de": "hoja"
      },
      {
       "en": 6.21,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+      "volumen": 0.113,
+      "de": "hoja"
+     },
+     {
+      "en": 18.55,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/e3-03-pila-asienta",
+      "volumen": 0.221,
+      "de": "sonido"
+     },
+     {
+      "en": 23.0,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/e3-04-vales-cuenta",
+      "volumen": 0.287,
+      "de": "sonido",
+      "dura": 3.22
+     },
+     {
+      "en": 59.7,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+      "volumen": 0.322,
+      "de": "sonido",
+      "dura": 0.8
      },
      {
       "en": 66.52,
       "nombre": "carpeta",
-      "volumen": 0.45
+      "volumen": 0.45,
+      "de": "carpeta"
      },
      {
       "en": 77.58,
-      "nombre": "sello",
-      "volumen": 0.45
+      "nombre": "@003-la-deuda-defraudada/higgsfield/sello-acta",
+      "volumen": 0.822,
+      "de": "sello"
+     },
+     {
+      "en": 80.62,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/e3-01-deuda-golpe-a",
+      "volumen": 0.6,
+      "de": "sonido"
      },
      {
       "en": 86.72,
       "nombre": "carpeta",
-      "volumen": 0.4
+      "volumen": 0.4,
+      "de": "carpeta"
      }
     ],
     "rotulos": [],
@@ -13213,7 +13509,23 @@
      }
     }
    },
-   "audio": {},
+   "audio": {
+    "musica": [
+     {
+      "archivo": "s05-m6.mp3",
+      "nivel": 1.0,
+      "desde_s": 6.9333,
+      "mezcla": "pista"
+     }
+    ],
+    "ambientes": [
+     {
+      "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+      "nivel": 0.19,
+      "desde_beat": "amb0_d"
+     }
+    ]
+   },
    "voz_respiros": [
     {
      "en": 18.96,
@@ -13235,7 +13547,8 @@
      "en": 80.345,
      "dura": 3.5
     }
-   ]
+   ],
+   "estado_musica": "ausente → presente (reloj) → protagonista («consolidados») → presente/bajo (Torrico, la respuesta) → se retira → pico en el respiro final → se apaga"
   },
   {
    "id": "s06",
@@ -13247,7 +13560,9 @@
    "cambio": "de «Echenique dijo que miles de familias se beneficiaron» a «la consolidación concentró la riqueza del guano y dañó el crédito que debía levantar»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {},
+   "beats": {
+    "amb0_d": 0.0
+   },
    "intencion": "el acta de Echenique se sella CONTINÚA; la grava es una sola pieza; las dos barras (100 y 65) van juntas y sin PBI (G5; Gerson, 5 dic.)",
    "props": {
     "linea": {
@@ -16985,30 +17300,57 @@
     },
     "sfx": [
      {
-      "en": 32.9,
-      "nombre": "carpeta",
-      "volumen": 0.45
+      "en": 18.88,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/e3-05-vales-amontonan-b",
+      "volumen": 0.49,
+      "de": "sonido"
      },
      {
       "en": 43.68,
-      "nombre": "sello",
-      "volumen": 0.45
+      "nombre": "@003-la-deuda-defraudada/higgsfield/sello-acta",
+      "volumen": 0.871,
+      "de": "sello"
+     },
+     {
+      "en": 48.7,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/grava-engranaje",
+      "volumen": 0.303,
+      "de": "sonido",
+      "dura": 1.2
      },
      {
       "en": 52.63,
       "nombre": "carpeta",
-      "volumen": 0.4
+      "volumen": 0.4,
+      "de": "carpeta"
      },
      {
       "en": 57.91,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
+      "volumen": 0.126,
+      "de": "hoja"
      }
     ],
     "rotulos": [],
     "derivaFase": 605.667
    },
-   "audio": {},
+   "audio": {
+    "musica": [
+     {
+      "archivo": "s06-m6.mp3",
+      "nivel": 1.0,
+      "desde_s": 55.3333,
+      "mezcla": "pista"
+     }
+    ],
+    "ambientes": [
+     {
+      "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+      "nivel": 0.193,
+      "desde_beat": "amb0_d"
+     }
+    ]
+   },
    "voz_respiros": [
     {
      "en": 38.92,
@@ -17022,7 +17364,8 @@
      "en": 81.205,
      "dura": 2.0
     }
-   ]
+   ],
+   "estado_musica": "ausente → bajo → presente en la cifra y el respiro → bajo → sale antes de «Entonces…»"
   },
   {
    "id": "s07",
@@ -17034,7 +17377,9 @@
    "cambio": "de «alguien repitió la defensa y Quiroz la desmintió» a «una parte de la deuda inflada en Lima iba a cruzar el mar»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {},
+   "beats": {
+    "amb0_d": 0.0
+   },
    "intencion": "dos fichas (tesis y libro) con el aire que les toca; el último vale cruza hacia Londres y todo queda en negro con la tarjeta del próximo episodio",
    "props": {
     "linea": {
@@ -19704,24 +20049,34 @@
     "sfx": [
      {
       "en": 24.57,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
+      "volumen": 1.0,
+      "de": "hoja"
+     },
+     {
+      "en": 30.3,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/libro-cierra",
+      "volumen": 0.602,
+      "de": "sonido",
+      "dura": 1.2
      },
      {
       "en": 37.63,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
+      "volumen": 0.14,
+      "de": "hoja"
      },
      {
       "en": 54.15,
-      "nombre": "hoja",
-      "volumen": 0.25
+      "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
+      "volumen": 0.767,
+      "de": "hoja"
      },
      {
       "en": 67.06,
-      "nombre": "pluma",
-      "volumen": 0.25,
-      "dura": 0.9
+      "nombre": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio",
+      "volumen": 0.126,
+      "de": "pluma"
      }
     ],
     "rotulos": [],
@@ -19810,7 +20165,29 @@
      }
     }
    },
-   "audio": {},
+   "audio": {
+    "musica": [
+     {
+      "archivo": "s07-m6a.mp3",
+      "nivel": 1.0,
+      "desde_s": 30.2333,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s07-m6b.mp3",
+      "nivel": 1.0,
+      "desde_s": 75.6667,
+      "mezcla": "pista"
+     }
+    ],
+    "ambientes": [
+     {
+      "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+      "nivel": 0.192,
+      "desde_beat": "amb0_d"
+     }
+    ]
+   },
    "voz_respiros": [
     {
      "en": 28.34,
@@ -19824,7 +20201,8 @@
      "en": 71.016,
      "dura": 1.5
     }
-   ]
+   ],
+   "estado_musica": "ausente → presente (viaje) → bajo (la pregunta) → negro sin música → tema protagonista hasta el último cuadro"
   }
  ]
 }
