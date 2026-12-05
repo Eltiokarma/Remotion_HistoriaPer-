@@ -1102,11 +1102,11 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Nota: Pausado: Gerson pidió volver al Ep. 1 el 2026-12-05.
   - Evidencia: [003-la-deuda-defraudada/pendientes_2026-12-05.md](historia/videos/003-la-deuda-defraudada/pendientes_2026-12-05.md)
 - [x] **Ep. 3 · Nivel Ep. 1 y arbitraje visual en todo el episodio** `e3-nivel-ep1` — ✅ hecho
-  - Entregable: Animatic con hojas, cuatro pantallas negras, regla de 16 y barras 100/65 en casillas, actas con las tres preguntas, fe del Escribano y nota de revisión (sin render de video).
+  - Entregable: Animatic con hojas, cuatro pantallas negras, regla de 16 y barras 100/65 en casillas, actas con las tres preguntas, fe del Escribano y nota de revisión (sin render de video). Muestra completa a 960×540 (26,4 MB, fuera de git).
   - Depende de: `e3-auditoria-visual-a1`
   - Prevista: — · Real: 2026-12-05
-  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Rama de la sesión, no main. Decisiones para Gerson en la nota (rótulos con corcho, sello de Novoa, color de casillas, PBI y otras).
+  - Tiempo: H ¿? · A ¿? · R 1086 s en contenedor de la sesión · tokens ¿?
+  - Nota: Rama de la sesión, no main. Decisiones de Gerson aplicadas el 5 dic. Render por tramos: 1086 s, suma de tiempos.txt (segundo render, ya con música; el primero salió sin música por un error de orden y se descartó).
   - Evidencia: [003-la-deuda-defraudada/nivel_ep1_aplicado_2026-12-05.md](historia/videos/003-la-deuda-defraudada/nivel_ep1_aplicado_2026-12-05.md) · [003-la-deuda-defraudada/fe_nivel_ep1_2026-12-05.md](historia/videos/003-la-deuda-defraudada/fe_nivel_ep1_2026-12-05.md) · [003-la-deuda-defraudada/escenas.json](historia/videos/003-la-deuda-defraudada/escenas.json)
 - [x] **Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones** `e2-nivel-ep1` — ✅ hecho
   - Entregable: s02, s08 y s09 regrabadas; animatic con las correcciones de composición (A6, A7, A8, A13, A16); música v3 continua de la biblioteca, voz 20,6-23,7 dB sobre la música, un solo silencio (s03, 2,08 s). Los cuatro arreglos que faltaban (PREG de s00, V_BONO, DUPLICAN, V_CUENTA) aplicados el 5-dic; música v3 con cinco pistas leídas de los WAV de Drive (tajadas, país, la deuda, el hombre y tres velocidades), mismas medidas. Sin escuchar: falta que Gerson la oiga

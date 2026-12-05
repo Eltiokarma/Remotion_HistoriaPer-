@@ -107,3 +107,33 @@ Se trabajó en la rama de la sesión (`claude/sharp-hamilton-bj7omd`), no en `ma
 - **La «doble presentación» de NOVOA.**
 - **Hueco de corcho vacío.** Entre el fin de s03 y Torrico hay un tránsito de cámara de ≈ 3 s.
 - **Voz para «las tres preguntas»** del expediente y eco de la pregunta en el clímax: el guion del Ep. 3 no las tiene; habría que regrabar.
+
+## 5. Decisiones de Gerson (5 dic., «acepto tus recomendaciones en todo»)
+
+- **Rótulos de abajo con corcho.** Van ACREEDORES DE LONDRES (s01) y MENDIBURU A LONDRES (s07).
+  - LEY DE CONSOLIDACIÓN no va: entra con la ficha LEY y la repetiría, que es la condición del Escribano.
+  - ACUSACIÓN no va: cuelga de 1831 y el riel de cuadro empieza en 1851, así que no se ve.
+- **Sello de Novoa:** CONTINÚA, porque el Ep. 4 retoma «el caso Novoa».
+- **Acta de Echenique:** su declaración de no haberse beneficiado personalmente va como subtítulo («DECLARÓ: …»).
+- **Se confirman:**
+  - casillas sin rojo;
+  - PBI fuera;
+  - nota de 18 px;
+  - Elías con banda;
+  - ESC 7 vaga;
+  - sin regrabar la voz.
+- **Ajuste fino:** queda para después de la muestra.
+
+## 6. Muestra
+
+Episodio completo a 960 × 540 (`out/ep3-muestra-completa-n1-vista.mp4`, fuera de git), renderizado por tramos (`render_tramos.sh` y
+`unir_tramos.sh`, crf 30).
+
+**El primer render salió sin música**, por un error de orden. Después de `sonido_construir.py` corrí otra vez `animatic_construir.py`, que
+reescribe `escenas.json` y deja vacío el bloque `audio`. Se rehízo en el orden correcto: animatic → música → sonido, sin repetir el animatic.
+
+**Medido en la muestra buena** (26,4 MB, 13:00, −16,0 LUFS integrados): con `silencedetect` a −50 dB y 1,5 s, el único silencio es el
+deliberado de Novoa (1,52 s, en el segundo ≈ 334). El tema suena en la tarjeta final.
+
+**A revisar al escuchar.** El plan de música del Ep. 3 (v5/v6, del 4 de diciembre) es «por estados con ausencias», con pistas propias del
+episodio. `CLAUDE.md` §6 (5 de diciembre) pide música de la biblioteca común. La medición no encuentra huecos, pero falta oírlo.

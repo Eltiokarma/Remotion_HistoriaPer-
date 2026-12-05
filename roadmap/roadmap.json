@@ -3852,7 +3852,7 @@
       "id": "e3-nivel-ep1",
       "fase": "e2",
       "titulo": "Ep. 3 · Nivel Ep. 1 y arbitraje visual en todo el episodio",
-      "entregable": "Animatic con hojas, cuatro pantallas negras, regla de 16 y barras 100/65 en casillas, actas con las tres preguntas, fe del Escribano y nota de revisión (sin render de video).",
+      "entregable": "Animatic con hojas, cuatro pantallas negras, regla de 16 y barras 100/65 en casillas, actas con las tres preguntas, fe del Escribano y nota de revisión (sin render de video). Muestra completa a 960×540 (26,4 MB, fuera de git).",
       "estado": "hecho",
       "depende_de": [
         "e3-auditoria-visual-a1"
@@ -3871,10 +3871,10 @@
       "tiempo": {
         "humano_min": null,
         "agente": null,
-        "render_s": null,
-        "maquina": null
+        "render_s": 1086,
+        "maquina": "contenedor de la sesión"
       },
-      "nota": "Rama de la sesión, no main. Decisiones para Gerson en la nota (rótulos con corcho, sello de Novoa, color de casillas, PBI y otras)."
+      "nota": "Rama de la sesión, no main. Decisiones de Gerson aplicadas el 5 dic. Render por tramos: 1086 s, suma de tiempos.txt (segundo render, ya con música; el primero salió sin música por un error de orden y se descartó)."
     },
     {
       "id": "e1-revision-gerson-2026-12-05",
