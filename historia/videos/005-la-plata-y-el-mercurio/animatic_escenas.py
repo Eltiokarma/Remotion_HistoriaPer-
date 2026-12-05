@@ -126,7 +126,8 @@ for _c in cue:
     if "medallon-silueta-vega" in _c.get("src", "") or (_c.get("tipo") == "texto" and "150 VECES" in json.dumps(_c, ensure_ascii=False)):
         _c["x"] = 405
         if _c.get("tipo") == "texto":
-            _c["w"], _c["alinea"], _c["x"], _c["respaldo"] = 710, "izquierda", 455, True      # «MÁS DE 150 VECES / CÁLCULO NUESTRO: 30 000 ÷ 200»: dos líneas, no tres; mismo borde izquierdo que la placa (100); más ancha que ella en ≥ 98 px, para que sus ejes no «casi» coincidan
+            _c["w"], _c["alinea"], _c["x"], _c["respaldo"] = 710, "izquierda", 455, True
+            _c["texto"] = [s.replace("30 000 ÷ 200", "30 000 ENTRE 200") for s in _c["texto"]]   # el «÷» de la imprenta se lee como guion a tamaño de pantalla      # «MÁS DE 150 VECES / CÁLCULO NUESTRO: 30 000 ÷ 200»: dos líneas, no tres; mismo borde izquierdo que la placa (100); más ancha que ella en ≥ 98 px, para que sus ejes no «casi» coincidan
     elif _c.get("tipo") == "barra":
         _c["x"], _c["w"] = 1290, 900      # borde izquierdo en 840 (≥ 24 px de la cartela del «150»); las dos barras conservan su proporción
     elif "obj-09-folio-sencillo" in _c.get("src", ""):
@@ -268,15 +269,15 @@ qui.insert(i_volcan + 1, mapa_q)
 t_rey = rey["en"]
 t_lima, t_hua = t_rey + 0.5, t_rey + 1.0
 TINTA_MAPA = "#3a2c1e"
-# composición: C (masa a la izquierda con el mapa, el par Ulloa–Juan a la derecha). Los rótulos del mapa (los topónimos) cuentan como rótulos: salen con fundido
+# composición: C (masa a la izquierda con el mapa, el par Ulloa–Juan a la derecha). Los topónimos son parte del mapa, no rótulos (toponimo=True; Gerson 2026-12-05), pero igual salen con fundido
 # cuando ya están los tres retratos (hoja 2: los tres nombres + lo que se explica); «MEDIR LA FORMA…» sale cuando entra la orden aparte.
 t_ull, t_top = ull["en"], round(jj["en"] + 0.8, 2)
 qui += [{"tipo": "flecha", "puntos": [list(BORDE[0]), list(BORDE[1])], "color": "#efe6d2", "grosor": 5, "punta": False, "en": 0.05, "dura": 0.01, "entra": "corte"},
         # los tres lugares: punto y rótulo (el punto es un círculo de tinta; Huancavelica, en rojo como en el mapa de la apertura)
-        Tx("●", QX, QY, t_rey - 0.1, 44, color=TINTA_MAPA, w=80, respaldo=False, halo="#e9ddb9"), Tx("QUITO", QX + 105, QY, t_rey - 0.1, 26, w=170, respaldoAlfa=0.86, sale=t_top),
-        Tx("●", LIM[0], LIM[1], t_lima, 44, color=TINTA_MAPA, w=80, respaldo=False, halo="#e9ddb9"), Tx("LIMA", LIM[0] - 100, LIM[1] - 4, t_lima, 26, w=130, respaldoAlfa=0.86, sale=t_top),
-        Tx("●", HUA[0], HUA[1], t_hua, 44, color="#b3261e", w=80, respaldo=False, halo="#e9ddb9"), Tx("HUANCAVELICA", HUA[0] - 76, HUA[1] + 58, t_hua, 26, w=300, respaldoAlfa=0.86, sale=t_top),
-        Tx("VIRREINATO DEL PERÚ", 412, 700, t_rey - 0.1, 26, w=420, respaldoAlfa=0.86, sale=round(t_rey + 2.4, 2))]
+        Tx("●", QX, QY, t_rey - 0.1, 44, color=TINTA_MAPA, w=80, respaldo=False, halo="#e9ddb9"), Tx("QUITO", QX + 105, QY, t_rey - 0.1, 26, w=170, respaldoAlfa=0.86, sale=t_top, toponimo=True),
+        Tx("●", LIM[0], LIM[1], t_lima, 44, color=TINTA_MAPA, w=80, respaldo=False, halo="#e9ddb9"), Tx("LIMA", LIM[0] - 100, LIM[1] - 4, t_lima, 26, w=130, respaldoAlfa=0.86, sale=t_top, toponimo=True),
+        Tx("●", HUA[0], HUA[1], t_hua, 44, color="#b3261e", w=80, respaldo=False, halo="#e9ddb9"), Tx("HUANCAVELICA", HUA[0] - 76, HUA[1] + 58, t_hua, 26, w=300, respaldoAlfa=0.86, sale=t_top, toponimo=True),
+        Tx("VIRREINATO DEL PERÚ", 412, 700, t_rey - 0.1, 26, w=420, respaldoAlfa=0.86, sale=round(t_rey + 2.4, 2), toponimo=True)]
 S.ventana("V_QUITO", 1735, 420, "QUITO · 1735", qui, "el rey Felipe Quinto", f3 + 0.3, empuje=EMPUJE_SUAVE)
 S.pz("JJ", "foto", 1735, -60, YP, 200, "Jorge Juan", src=RT + "medallon-jorge-juan.png", pie="JORGE JUAN", bando="denuncio", rot=-2)
 # H4 (Gerson, 2026-12-05b): el regreso de 1744 ya tiene voz (s01, frases 5 a 8; Q, pp. 65-66): barcos separados, Juan llega sin problemas, la marina británica captura el barco de Ulloa y él

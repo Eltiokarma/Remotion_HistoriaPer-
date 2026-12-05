@@ -66,6 +66,8 @@ def _atenuada(p, t):
 def _caja_capa(c):
     """Caja en pantalla de una capa de ventana con texto (o una imagen con etiqueta); None si no lleva texto."""
     if c["tipo"] == "texto":
+        if c.get("toponimo"):      # nombre de lugar sobre un mapa: es parte del mapa, no un rótulo (Gerson, 2026-12-05)
+            return None
         if len(" ".join(_lineas(c.get("texto")))) <= 3:
             return None
         return C.caja_capa_texto(c)

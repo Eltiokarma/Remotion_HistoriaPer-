@@ -1403,7 +1403,7 @@
          "tipo": "texto",
          "texto": [
           "MÁS DE 150 VECES",
-          "CÁLCULO NUESTRO: 30 000 ÷ 200"
+          "CÁLCULO NUESTRO: 30 000 ENTRE 200"
          ],
          "x": 455,
          "y": 800,
@@ -4940,7 +4940,8 @@
          "fuente": "imprenta",
          "respaldo": true,
          "respaldoAlfa": 0.86,
-         "sale": 11.32
+         "sale": 11.32,
+         "toponimo": true
         },
         {
          "tipo": "texto",
@@ -4967,7 +4968,8 @@
          "fuente": "imprenta",
          "respaldo": true,
          "respaldoAlfa": 0.86,
-         "sale": 11.32
+         "sale": 11.32,
+         "toponimo": true
         },
         {
          "tipo": "texto",
@@ -4994,7 +4996,8 @@
          "fuente": "imprenta",
          "respaldo": true,
          "respaldoAlfa": 0.86,
-         "sale": 11.32
+         "sale": 11.32,
+         "toponimo": true
         },
         {
          "tipo": "texto",
@@ -5008,7 +5011,8 @@
          "fuente": "imprenta",
          "respaldo": true,
          "respaldoAlfa": 0.86,
-         "sale": 10.14
+         "sale": 10.14,
+         "toponimo": true
         }
        ],
        "inicio": {
