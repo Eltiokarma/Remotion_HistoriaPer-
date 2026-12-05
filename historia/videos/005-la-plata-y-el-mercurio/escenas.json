@@ -12,7 +12,7 @@
   "rojo": "#b3261e",
   "verde": "#5e6b4e"
  },
- "pregunta_central": "Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién podía pararlo?",
+ "pregunta_central": "¿Hasta qué nivel había llegado la corrupción durante el virreinato?",
  "atmosfera": {
   "grano": 0.08,
   "vineta": 0.4
@@ -47,7 +47,7 @@
    "id": "s00",
    "seccion": "gancho: Huancavelica, 1758; se abre el expediente",
    "componente": "Riel",
-   "duracion_s": 69.19,
+   "duracion_s": 93.49,
    "cola_s": 5.1,
    "intensidad": 3,
    "cambio": "de «llega un gobierno nuevo» a «el que llegó a limpiar es el acusado, y se abre un expediente para saber qué le pasó a cada uno»",
@@ -362,7 +362,7 @@
        ],
        "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
        "fuente": "Quiroz p. 65",
-       "rotulo": "PARTEN DE REGRESO"
+       "rotulo": "BARCOS SEPARADOS · CAPTURAN A ULLOA"
       },
       {
        "id": "h-discurso-1749",
@@ -882,7 +882,7 @@
     },
     "tomas": [
      {
-      "en": 36.56,
+      "en": 36.42,
       "dura": 0.65,
       "x": 13690,
       "y": 998,
@@ -891,7 +891,7 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_HUANCA"
      },
      {
-      "en": 37.21,
+      "en": 37.07,
       "dura": 1.25,
       "x": 12310,
       "y": 884.0,
@@ -900,7 +900,7 @@
       "motivo": "entra en la foto «LAS CUENTAS DEL INTERINO», que cobra vida (transición 1)"
      },
      {
-      "en": 59.62,
+      "en": 59.42,
       "dura": 1.3,
       "x": 11798,
       "y": 545,
@@ -909,83 +909,83 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTAS, QUIROZ, LIBRO"
      },
      {
-      "en": 62.75,
+      "en": 62.55,
       "dura": 0.9,
       "x": 12640,
-      "y": 1025,
+      "y": 1030,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "«para responder esa pregunta»: la pregunta, sola y en foco (nota 3)"
      },
      {
-      "en": 64.19,
+      "en": 63.97,
       "dura": 1.4,
-      "x": 12874,
-      "y": 611,
-      "escala": 0.749,
+      "x": 12778,
+      "y": 673,
+      "escala": 0.69,
       "peso": "solemne",
-      "motivo": "«aquí se abre un expediente»: de la pregunta a los dos primeros retratos"
+      "motivo": "«aquí se abren varios expedientes»: los retratos y los legajos apilados"
      },
      {
-      "en": 72.72,
-      "dura": 0.95,
-      "x": 12310,
-      "y": 762,
-      "escala": 1.214,
+      "en": 89.57,
+      "dura": 1.25,
+      "x": 13020,
+      "y": 1204.0,
+      "escala": 3.137,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ACTA_VEGA, VEGA"
+      "motivo": "entra en la foto «REGALOS A LAS ALTAS AUTORIDADES», que cobra vida (transición 1)"
      },
      {
-      "en": 73.89,
+      "en": 97.8,
       "dura": 2.0,
-      "x": 12815,
-      "y": 649,
-      "escala": 0.711,
+      "x": 12488,
+      "y": 790,
+      "escala": 0.6,
       "peso": "solemne",
-      "motivo": "cierra la escena: el expediente recién abierto, con su tramo del riel a la vista"
+      "motivo": "cierra la escena: los expedientes abiertos y la primera respuesta (los regalos), con su tramo del riel a la vista"
      }
     ],
     "cursor": {
      "ano": 1758,
      "mueve": [
       {
-       "en": 36.56,
+       "en": 36.42,
        "dura": 0.65,
        "ano": 1758,
        "peso": "pesado"
       },
       {
-       "en": 37.21,
+       "en": 37.07,
        "dura": 1.25,
        "ano": 1755,
        "peso": "pesado"
       },
       {
-       "en": 59.62,
+       "en": 59.42,
        "dura": 1.3,
        "ano": 1755,
        "peso": "pesado"
       },
       {
-       "en": 62.75,
+       "en": 62.55,
        "dura": 0.9,
        "ano": 1758,
        "peso": "pesado"
       },
       {
-       "en": 64.19,
+       "en": 63.97,
        "dura": 1.4,
        "ano": 1758,
        "peso": "pesado"
       },
       {
-       "en": 72.72,
-       "dura": 0.95,
-       "ano": 1755,
+       "en": 89.57,
+       "dura": 1.25,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
-       "en": 73.89,
+       "en": 97.8,
        "dura": 2.0,
        "ano": 1755,
        "peso": "pesado"
@@ -994,30 +994,30 @@
     },
     "hitos": {
      "h-ulloa-llega-1758": {
-      "en": 37.51,
+      "en": 37.37,
       "etiqueta": true,
       "foco": [
        [
-        37.51,
-        46.51
+        37.37,
+        46.37
        ]
       ],
       "barra": {
-       "en": 37.91,
+       "en": 37.77,
        "dura": 1.8
       }
      },
      "h-vega-1755": {
-      "en": 36.76,
+      "en": 36.62,
       "etiqueta": true,
       "foco": [
        [
-        36.76,
-        45.76
+        36.62,
+        45.62
        ]
       ],
       "barra": {
-       "en": 37.16,
+       "en": 37.02,
        "dura": 1.2
       }
      }
@@ -1097,7 +1097,7 @@
          "x": 700,
          "y": 790,
          "w": 340,
-         "en": 28.31,
+         "en": 27.87,
          "entra": "cae",
          "piso": true,
          "z": 0.1,
@@ -1106,7 +1106,7 @@
            "MERCURIO · AZOGUE",
            "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"
           ],
-          "en": 31.69,
+          "en": 31.27,
           "lado": "arriba",
           "size": 26,
           "margen": 14,
@@ -1119,13 +1119,13 @@
          "x": 1110,
          "y": 830,
          "w": 280,
-         "en": 34.01,
+         "en": 33.66,
          "entra": "cae",
          "piso": true,
          "z": 0.1,
          "etiqueta": {
           "texto": "SIRVE PARA REFINAR LA PLATA",
-          "en": 34.21,
+          "en": 33.86,
           "lado": "arriba",
           "size": 26,
           "margen": 14,
@@ -1141,7 +1141,7 @@
        "camara": [
         {
          "en": 0,
-         "dura": 36.559999999999995,
+         "dura": 36.42,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -1151,8 +1151,8 @@
       },
       "atenua": [
        [
-        59.62,
-        73.89
+        59.42,
+        102.59
        ]
       ]
      },
@@ -1162,7 +1162,7 @@
       "x": 12310,
       "y": 900,
       "ancho": 640,
-      "en": 36.71,
+      "en": 36.57,
       "pie": "LAS CUENTAS DEL INTERINO",
       "mesa": {
        "fondo": "#1c1b19",
@@ -1198,7 +1198,7 @@
          "x": 360,
          "y": 420,
          "w": 260,
-         "en": 37.99,
+         "en": 37.62,
          "entra": "crece",
          "peso": "ligero",
          "dura": 0.45,
@@ -1207,7 +1207,7 @@
            "PABLO DE LA VEGA Y BÁRCENA",
            "GOBERNADOR INTERINO · 1755-1758"
           ],
-          "en": 38.3,
+          "en": 37.93,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -1220,7 +1220,7 @@
          "x": 820,
          "y": 420,
          "w": 250,
-         "en": 44.44,
+         "en": 44.0,
          "entra": "cae",
          "rot": -3,
          "hijos": [
@@ -1233,7 +1233,7 @@
            "x": 125,
            "y": 120,
            "w": 220,
-           "en": 44.54,
+           "en": 44.1,
            "size": 24,
            "color": "tinta",
            "fuente": "imprenta"
@@ -1244,7 +1244,7 @@
            "x": 125,
            "y": 250,
            "w": 220,
-           "en": 44.94,
+           "en": 44.5,
            "size": 22,
            "color": "rojo",
            "fuente": "mono",
@@ -1265,7 +1265,7 @@
          "x": 1150,
          "y": 420,
          "w": 250,
-         "en": 45.59,
+         "en": 45.15,
          "entra": "cae",
          "rot": 2,
          "hijos": [
@@ -1278,7 +1278,7 @@
            "x": 125,
            "y": 120,
            "w": 220,
-           "en": 45.69,
+           "en": 45.25,
            "size": 24,
            "color": "tinta",
            "fuente": "imprenta"
@@ -1289,7 +1289,7 @@
            "x": 125,
            "y": 250,
            "w": 220,
-           "en": 46.09,
+           "en": 45.65,
            "size": 22,
            "color": "rojo",
            "fuente": "mono",
@@ -1310,7 +1310,7 @@
          "x": 1480,
          "y": 420,
          "w": 250,
-         "en": 46.65,
+         "en": 46.21,
          "entra": "cae",
          "rot": -1,
          "hijos": [
@@ -1323,7 +1323,7 @@
            "x": 125,
            "y": 120,
            "w": 220,
-           "en": 46.75,
+           "en": 46.31,
            "size": 24,
            "color": "tinta",
            "fuente": "imprenta"
@@ -1334,7 +1334,7 @@
            "x": 125,
            "y": 250,
            "w": 220,
-           "en": 47.15,
+           "en": 46.71,
            "size": 22,
            "color": "rojo",
            "fuente": "mono",
@@ -1356,8 +1356,8 @@
          "w": 1000,
          "h": 60,
          "valor": 100,
-         "llena": 52.09,
-         "en": 51.78,
+         "llena": 51.71,
+         "en": 51.4,
          "color": "#f3d58a",
          "fondo": "#5a4636",
          "hijos": [
@@ -1367,7 +1367,7 @@
            "x": 500,
            "y": -46,
            "w": 1000,
-           "en": 51.99,
+           "en": 51.61,
            "size": 30,
            "color": "papel",
            "fuente": "imprenta"
@@ -1381,8 +1381,8 @@
          "w": 1000,
          "h": 60,
          "valor": 0.7,
-         "llena": 56.11,
-         "en": 55.8,
+         "llena": 55.71,
+         "en": 55.41,
          "color": "#f3d58a",
          "fondo": "#5a4636",
          "hijos": [
@@ -1392,7 +1392,7 @@
            "x": 500,
            "y": -46,
            "w": 1000,
-           "en": 56.0,
+           "en": 55.61,
            "size": 30,
            "color": "papel",
            "fuente": "imprenta"
@@ -1408,7 +1408,7 @@
          "x": 360,
          "y": 800,
          "w": 520,
-         "en": 56.82,
+         "en": 56.42,
          "size": 34,
          "color": "#f3d58a",
          "fuente": "imprenta",
@@ -1420,7 +1420,7 @@
          "x": 1790,
          "y": 828,
          "w": 190,
-         "en": 53.66,
+         "en": 53.42,
          "entra": "aparece",
          "z": 0.3,
          "cuadros": {
@@ -1434,27 +1434,27 @@
           "desfase": 0,
           "bucle": false,
           "semilla": 2,
-          "arranca": 53.73,
+          "arranca": 53.49,
           "pausas": [
            [
-            59.62,
-            60.92
+            59.42,
+            60.72
            ],
            [
-            62.75,
-            63.65
+            62.55,
+            63.45
            ],
            [
-            64.19,
-            65.59
+            63.97,
+            65.37
            ],
            [
-            72.72,
-            73.67
+            89.57,
+            90.82
            ],
            [
-            73.89,
-            75.89
+            97.8,
+            99.8
            ]
           ]
          },
@@ -1470,7 +1470,7 @@
        },
        "camara": [
         {
-         "en": 37.21,
+         "en": 37.07,
          "dura": 1.6,
          "x": 975,
          "y": 545,
@@ -1481,8 +1481,8 @@
       },
       "atenua": [
        [
-        62.75,
-        78.29
+        62.55,
+        102.59
        ]
       ]
      },
@@ -1492,15 +1492,15 @@
       "x": 11150,
       "y": 640,
       "ancho": 180,
-      "en": 60.56,
+      "en": 60.36,
       "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
       "origen": 1024,
       "pie": "QUIROZ",
       "rot": 1.5,
       "atenua": [
        [
-        72.72,
-        78.29
+        97.8,
+        102.59
        ]
       ]
      },
@@ -1508,20 +1508,18 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 950,
+      "y": 910,
       "ancho": 350,
-      "en": 61.38,
+      "en": 61.18,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
-      "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA",
       "tam": 28,
       "rot": -1,
-      "ref": "Q, P. 59",
-      "alto": 290,
+      "alto": 177,
       "atenua": [
        [
-        72.72,
-        78.29
+        97.8,
+        102.59
        ]
       ]
      },
@@ -1531,21 +1529,14 @@
       "x": 12920,
       "y": 880,
       "ancho": 500,
-      "en": 63.5,
-      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
-      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
+      "en": 63.3,
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "ref": "Q, P. 72",
-      "alto": 230,
-      "atenua": [
-       [
-        72.72,
-        73.89
-       ]
-      ]
+      "alto": 219
      },
      {
       "id": "ULLOA",
@@ -1553,14 +1544,14 @@
       "x": 13610,
       "y": 510,
       "ancho": 210,
-      "en": 64.94,
+      "en": 64.72,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
       "pie": "ULLOA",
       "bando": "denuncio",
       "rot": -1.5,
       "expresiones": [
        {
-        "en": 64.94,
+        "en": 64.72,
         "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-01-firme.png",
         "origen": 930,
         "recorte": {
@@ -1571,7 +1562,7 @@
         "fondo": "#e3d2b4"
        },
        {
-        "en": 73.67,
+        "en": 74.66,
         "src": "compartido/imagenes/expediente/expresiones/v7/ulloa/ulloa-firme-05-senala.png",
         "origen": 930,
         "recorte": {
@@ -1589,7 +1580,7 @@
       "x": 11850,
       "y": 630,
       "ancho": 200,
-      "en": 65.09,
+      "en": 64.87,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-vega.png",
       "pie": "VEGA",
       "bando": "investigado",
@@ -1597,7 +1588,7 @@
       "rot": 2,
       "expresiones": [
        {
-        "en": 65.09,
+        "en": 64.87,
         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-aferra-papeles.png",
         "origen": 2048,
         "recorte": {
@@ -1607,7 +1598,7 @@
         }
        },
        {
-        "en": 74.07,
+        "en": 75.06,
         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-vega-se-niega.png",
         "origen": 2048,
         "recorte": {
@@ -1619,21 +1610,210 @@
       ]
      },
      {
-      "id": "ACTA_VEGA",
-      "tipo": "ficha",
-      "x": 11790,
-      "y": 980,
-      "ancho": 340,
-      "en": 73.47,
-      "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
-      "texto": [
-       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
-       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
-      ],
-      "sub": "GOBERNADOR INTERINO · 1755-1758",
-      "tam": 28,
-      "rot": -1,
-      "alto": 322
+      "id": "LEG1",
+      "tipo": "recorte",
+      "x": 11630,
+      "y": 820,
+      "ancho": 150,
+      "en": 65.36,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -6,
+      "desde": [
+       -200,
+       0
+      ]
+     },
+     {
+      "id": "LEG2",
+      "tipo": "recorte",
+      "x": 11770,
+      "y": 905,
+      "ancho": 150,
+      "en": 65.66,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": 4,
+      "desde": [
+       -200,
+       0
+      ]
+     },
+     {
+      "id": "LEG3",
+      "tipo": "recorte",
+      "x": 11870,
+      "y": 910,
+      "ancho": 150,
+      "en": 65.96,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -2,
+      "desde": [
+       -200,
+       0
+      ]
+     },
+     {
+      "id": "V_REGALOS",
+      "tipo": "ventana",
+      "x": 13020,
+      "y": 1220,
+      "ancho": 640,
+      "en": 89.07,
+      "pie": "REGALOS A LAS ALTAS AUTORIDADES",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
+         "x": 960,
+         "y": 540,
+         "w": 2040,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "apaga": [
+          {
+           "en": 0,
+           "nivel": 0.55,
+           "dura": 0.01
+          }
+         ],
+         "ajuste": {
+          "brillo": 1.0,
+          "contraste": 0.97,
+          "saturacion": 0.86,
+          "tono": -4,
+          "sepia": 0.14
+         }
+        },
+        {
+         "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-virrey.png",
+         "x": 1380,
+         "y": 470,
+         "w": 250,
+         "en": 91.3,
+         "entra": "crece",
+         "z": 0.1,
+         "peso": "ligero",
+         "dura": 0.45
+        },
+        {
+         "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez.png",
+         "x": 1690,
+         "y": 470,
+         "w": 250,
+         "en": 91.55,
+         "entra": "crece",
+         "z": 0.1,
+         "peso": "ligero",
+         "dura": 0.45
+        },
+        {
+         "tipo": "texto",
+         "texto": "LAS MÁS ALTAS AUTORIDADES",
+         "x": 1535,
+         "y": 280,
+         "w": 589,
+         "en": 91.4,
+         "size": 34,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "respaldoAlfa": 0.86,
+         "ref": "Q, P. 85",
+         "refTam": 17.0
+        },
+        {
+         "tipo": "flecha",
+         "puntos": [
+          [
+           500,
+           800
+          ],
+          [
+           760,
+           700
+          ],
+          [
+           1020,
+           600
+          ]
+         ],
+         "color": "#f3d58a",
+         "grosor": 7,
+         "punta": true,
+         "en": 93.26,
+         "dura": 1.0,
+         "peso": "pesado"
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/recortes/cajon-barras-plata.png",
+         "x": 400,
+         "y": 860,
+         "w": 380,
+         "en": 93.26,
+         "entra": "cae",
+         "z": 0.1,
+         "mueve": [
+          {
+           "en": 94.18,
+           "dura": 2.8,
+           "x": 1130,
+           "y": 620,
+           "peso": "solemne"
+          }
+         ]
+        },
+        {
+         "tipo": "texto",
+         "texto": "REGALO: BARRAS DE PLATA",
+         "x": 400,
+         "y": 1000,
+         "w": 540,
+         "en": 93.78,
+         "size": 34,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "respaldoAlfa": 0.86
+        },
+        {
+         "tipo": "texto",
+         "texto": "EL DÍA DE SU SANTO",
+         "x": 1130,
+         "y": 850,
+         "w": 416,
+         "en": 94.68,
+         "size": 34,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "respaldoAlfa": 0.86
+        }
+       ],
+       "inicio": {
+        "x": 960,
+        "y": 540,
+        "escala": 1.0
+       },
+       "camara": [
+        {
+         "en": 89.57,
+         "dura": 8.230000000000004,
+         "x": 975,
+         "y": 545,
+         "escala": 1.04,
+         "peso": "natural"
+        }
+       ]
+      }
      }
     ],
     "memoria": {
@@ -1653,12 +1833,12 @@
       ],
       "tipo": "denuncia",
       "texto": "LO DENUNCIA",
-      "en": 73.67,
+      "en": 73.55,
       "lado": 1,
       "foco": [
        [
-        73.67,
-        81.67
+        73.55,
+        81.55
        ]
       ],
       "curva": 0.06
@@ -1673,7 +1853,7 @@
       "detras": false,
       "claves": [
        {
-        "en": 52.1,
+        "en": 51.94,
         "x": 12751.2,
         "y": 796.9,
         "pose": "vuela",
@@ -1681,7 +1861,7 @@
         "alto": 56
        },
        {
-        "en": 52.12,
+        "en": 51.96,
         "dura": 1.1,
         "x": 12501.2,
         "y": 966.9,
@@ -1689,19 +1869,19 @@
         "opacidad": 1
        },
        {
-        "en": 53.25,
+        "en": 53.09,
         "x": 12501.2,
         "y": 966.9,
         "pose": "ladeado"
        },
        {
-        "en": 54.0,
+        "en": 53.839999999999996,
         "x": 12501.2,
         "y": 966.9,
         "pose": "roba"
        },
        {
-        "en": 54.7,
+        "en": 54.54,
         "dura": 1.3,
         "x": 12801.2,
         "y": 766.9,
@@ -2179,7 +2359,7 @@
         0.9653
        ]
       },
-      "sale": 56.1
+      "sale": 55.94
      },
      {
       "especie": "gato",
@@ -2188,31 +2368,31 @@
       "detras": false,
       "claves": [
        {
-        "en": 73.77000000000001,
-        "x": 11140.0,
-        "y": 1171.0,
+        "en": 98.2,
+        "x": 11045.642672955017,
+        "y": 890.7777058672391,
         "pose": "camina",
         "alto": 240,
         "opacidad": 0
        },
        {
-        "en": 73.82000000000001,
+        "en": 98.25,
         "dura": 2.0,
-        "x": 11470.0,
-        "y": 1171.0,
+        "x": 11375.642672955017,
+        "y": 890.7777058672391,
         "pose": "camina",
         "opacidad": 1
        },
        {
-        "en": 75.87,
-        "x": 11470.0,
-        "y": 1171.0,
+        "en": 100.3,
+        "x": 11375.642672955017,
+        "y": 890.7777058672391,
         "pose": "sienta"
        },
        {
-        "en": 76.54,
-        "x": 11470.0,
-        "y": 1171.0,
+        "en": 100.97,
+        "x": 11375.642672955017,
+        "y": 890.7777058672391,
         "pose": "sentado"
        }
       ],
@@ -2658,29 +2838,88 @@
         0.9867
        ]
       },
-      "sale": 77.04
+      "sale": 101.34
      }
     ],
-    "actas": [],
-    "cruces": [],
+    "actas": [
+     {
+      "en": 73.7,
+      "hasta": 89.47,
+      "bando": "investigado",
+      "sub": "EP. 1 · SEGÚN ULLOA",
+      "foto": {
+       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-vega.png"
+      },
+      "campos": [
+       {
+        "etiqueta": "NOMBRE",
+        "valor": "PABLO DE LA VEGA Y BÁRCENA",
+        "en": 73.9
+       },
+       {
+        "etiqueta": "CARGO Y AÑOS",
+        "valor": "GOBERNADOR INTERINO · 1755-1758",
+        "en": 74.5
+       },
+       {
+        "etiqueta": "QUÉ HIZO · LA MINA",
+        "valor": "LA EXPLOTÓ SIN CUIDAR QUE SE DERRUMBARA",
+        "en": 74.66
+       },
+       {
+        "etiqueta": "QUÉ HIZO · EL MERCURIO",
+        "valor": "SU VENTA SE VOLVIÓ UN NEGOCIO PRIVADO",
+        "en": 79.08
+       },
+       {
+        "etiqueta": "A QUIÉN PERJUDICÓ",
+        "valor": "AL REY: FRAUDES EN LAS CUENTAS DE SU TESORO",
+        "en": 82.64
+       }
+      ],
+      "cps": 34,
+      "ref": "QUIROZ, P. 85",
+      "sello": {
+       "texto": "EL LIBRO NO LO CUENTA",
+       "clase": "hueco",
+       "en": 87.58
+      }
+     }
+    ],
+    "cruces": [
+     {
+      "en": 73.2,
+      "dura": 1.0
+     },
+     {
+      "en": 88.97,
+      "dura": 1.0,
+      "desde": "der"
+     }
+    ],
     "sorpresas": [],
     "rielCuadro": {
      "oculto": [
       [
        0,
-       26.15
+       25.73
       ]
      ],
      "rotulos": [
       {
        "desde": 0,
-       "hasta": 37.16,
+       "hasta": 37.02,
        "texto": "HUANCAVELICA · 1758"
       },
       {
-       "desde": 37.21,
-       "hasta": 60.22,
+       "desde": 37.07,
+       "hasta": 60.02,
        "texto": "1755-1758 · EL INTERINO"
+      },
+      {
+       "desde": 89.57,
+       "hasta": 98.4,
+       "texto": "1750 · LOS REGALOS DE PLATA"
       }
      ]
     },
@@ -2692,21 +2931,21 @@
       "de": "tic"
      },
      {
-      "en": 4.28,
+      "en": 4.32,
       "nombre": "higgsfield/35-clic-madera-d",
       "volumen": 0.164,
       "de": "golpe"
      },
      {
-      "en": 37.01,
+      "en": 36.87,
       "nombre": "higgsfield/33-hoja-b",
       "volumen": 0.271,
       "de": "hoja"
      },
      {
-      "en": 37.76,
+      "en": 37.62,
       "nombre": "higgsfield/33-hoja-a",
-      "volumen": 0.49,
+      "volumen": 0.496,
       "de": "hoja"
      },
      {
@@ -2728,7 +2967,13 @@
       "de": "sonido"
      },
      {
-      "en": 73.67,
+      "en": 73.45,
+      "nombre": "carpeta",
+      "volumen": 0.45,
+      "de": "carpeta"
+     },
+     {
+      "en": 73.55,
       "nombre": "higgsfield/36-pluma-c",
       "volumen": 0.139,
       "de": "pluma"
@@ -2738,11 +2983,23 @@
       "nombre": "higgsfield/43-gato-roce-papel",
       "volumen": 0.575,
       "de": "sonido"
+     },
+     {
+      "en": 87.88,
+      "nombre": "higgsfield/37-sello-a",
+      "volumen": 0.37,
+      "de": "sello"
+     },
+     {
+      "en": 89.22,
+      "nombre": "carpeta",
+      "volumen": 0.4,
+      "de": "carpeta"
      }
     ],
     "rotulos": [],
     "derivaFase": 0.0,
-    "tiende": 36.86,
+    "tiende": 36.72,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -2753,7 +3010,7 @@
        "y": 540,
        "en": 0,
        "entra": "corte",
-       "sale": 24.95,
+       "sale": 24.53,
        "opacidad": 1,
        "id": "fondo"
       },
@@ -2765,7 +3022,7 @@
        "h": 1797.1,
        "en": 0,
        "entra": "corte",
-       "sale": 24.95,
+       "sale": 24.53,
        "sombra": false,
        "datos": {
         "encuadre": [
@@ -2793,7 +3050,7 @@
           "sub": "CAPITAL DEL VIRREINATO"
          }
         ],
-        "apaga": 23.45
+        "apaga": 23.03
        },
        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/mapas/mapa-virreinato-peru.jpg"
       },
@@ -2808,7 +3065,7 @@
        "fuente": "imprenta",
        "respaldo": true,
        "en": 0.3,
-       "sale": 23.35,
+       "sale": 22.93,
        "fija": true
       },
       {
@@ -2817,62 +3074,49 @@
        "x": 1470,
        "y": 370,
        "w": 250,
-       "en": 3.88,
+       "en": 3.92,
        "entra": "cae",
        "dura": 0.5,
        "z": 0,
-       "sale": 23.9,
+       "sale": 23.48,
        "etiqueta": {
         "texto": [
          "ANTONIO DE ULLOA",
          "GOBERNADOR · 1758-1764"
         ],
-        "en": 4.28,
+        "en": 4.32,
         "lado": "abajo",
         "size": 28,
-        "hasta": 23.75
+        "hasta": 23.33
        }
-      },
-      {
-       "tipo": "texto",
-       "texto": "MAPA ILUSTRADO; COSTA SEGÚN NATURAL EARTH · SIN FRONTERAS",
-       "x": 1500,
-       "y": 1040,
-       "w": 800,
-       "size": 20,
-       "color": "#6b5332",
-       "fuente": "mono",
-       "en": 0.4,
-       "sale": 23.55,
-       "fija": true
       },
       {
        "tipo": "velo",
        "color": "#0e0c0a",
        "w": 2400,
-       "en": 14.66,
+       "en": 15.5,
        "dura": 0.6,
        "opacidad": 1,
        "fija": true,
-       "sale": 19.9
+       "sale": 19.73
       },
       {
        "tipo": "texto",
        "texto": [
-        "¿Quién podía parar la corrupción",
-        "si quienes debían corregirla eran los corruptos?"
+        "¿Hasta qué nivel había llegado la corrupción",
+        "durante el virreinato?"
        ],
        "x": 960,
        "y": 540,
-       "w": 1500,
-       "en": 14.96,
-       "size": 50,
+       "w": 1700,
+       "en": 15.8,
+       "size": 96,
        "color": "papel",
        "fuente": "libro",
        "fija": true,
        "peso": "solemne",
        "dura": 0.8,
-       "sale": 19.9,
+       "sale": 19.73,
        "respaldo": true
       },
       {
@@ -2880,8 +3124,8 @@
        "color": "#0b0a09",
        "x": 960,
        "y": 540,
-       "en": 68.59,
-       "sale": 73.37,
+       "en": 68.79,
+       "sale": 73.45,
        "entra": "aparece",
        "dura": 0.4,
        "fija": true,
@@ -2897,8 +3141,8 @@
        "color": "papel",
        "fuente": "titulo",
        "fija": true,
-       "en": 68.99,
-       "sale": 73.37,
+       "en": 69.19,
+       "sale": 73.45,
        "entra": "crece",
        "dura": 0.5,
        "peso": "solemne"
@@ -2913,8 +3157,8 @@
        "color": "papel",
        "fuente": "titulo",
        "fija": true,
-       "en": 69.87,
-       "sale": 73.37,
+       "en": 70.09,
+       "sale": 73.45,
        "entra": "crece",
        "dura": 0.5,
        "peso": "solemne"
@@ -2929,8 +3173,8 @@
        "color": "papel",
        "fuente": "titulo",
        "fija": true,
-       "en": 71.17,
-       "sale": 73.37,
+       "en": 71.35,
+       "sale": 73.45,
        "entra": "crece",
        "dura": 0.5,
        "peso": "solemne"
@@ -2945,7 +3189,7 @@
      },
      "camara": [
       {
-       "en": 23.55,
+       "en": 23.13,
        "dura": 2.3,
        "x": 1040,
        "y": 600,
@@ -2980,7 +3224,7 @@
    },
    "voz_respiros": [
     {
-     "en": 20.05,
+     "en": 19.63,
      "dura": 3.0
     }
    ],
@@ -2990,7 +3234,7 @@
    "id": "s01",
    "seccion": "el informe secreto",
    "componente": "Riel",
-   "duracion_s": 51.19,
+   "duracion_s": 84.81,
    "cola_s": 9.0,
    "intensidad": 1,
    "cambio": "de «la colonia era un orden» a «dos marinos del rey escribieron que el abuso empezaba en los que debían corregirlo»",
@@ -3312,7 +3556,7 @@
        ],
        "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
        "fuente": "Quiroz p. 65",
-       "rotulo": "PARTEN DE REGRESO"
+       "rotulo": "BARCOS SEPARADOS · CAPTURAN A ULLOA"
       },
       {
        "id": "h-discurso-1749",
@@ -3826,9 +4070,9 @@
      ]
     },
     "inicio": {
-     "x": 12815,
-     "y": 649,
-     "escala": 0.711
+     "x": 12488,
+     "y": 790,
+     "escala": 0.6
     },
     "tomas": [
      {
@@ -3841,7 +4085,7 @@
       "motivo": "«no era la primera vez que Ulloa…»: a su foto, antes de retroceder por el riel"
      },
      {
-      "en": 5.61,
+      "en": 5.57,
       "dura": 2.4,
       "peso": "solemne",
       "viaje": -14,
@@ -3852,7 +4096,7 @@
       "escala": 0.8
      },
      {
-      "en": 8.01,
+      "en": 7.97,
       "dura": 1.25,
       "x": 9960,
       "y": 884.0,
@@ -3861,7 +4105,7 @@
       "motivo": "entra en la foto «QUITO · 1735», que cobra vida (transición 1)"
      },
      {
-      "en": 21.38,
+      "en": 21.08,
       "dura": 1.3,
       "x": 9824,
       "y": 744,
@@ -3870,34 +4114,61 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_QUITO, JJ"
      },
      {
-      "en": 24.23,
+      "en": 24.13,
       "dura": 0.95,
-      "x": 10030,
-      "y": 744,
-      "escala": 1.285,
+      "x": 10125,
+      "y": 380,
+      "escala": 1.101,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: BARCO44, JJ, V_QUITO"
+      "motivo": "va a lo que nombra la voz: OCT44, NAVJ, NAVU"
      },
      {
-      "en": 29.07,
+      "en": 27.65,
+      "dura": 0.95,
+      "x": 10328,
+      "y": 578,
+      "escala": 0.785,
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: JJ44, LLEGO, CAPT"
+     },
+     {
+      "en": 33.43,
+      "dura": 0.95,
+      "x": 10464,
+      "y": 855,
+      "escala": 1.032,
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: PAPELES, MAR44, JJ44"
+     },
+     {
+      "en": 39.69,
+      "dura": 0.95,
+      "x": 10458,
+      "y": 705,
+      "escala": 0.838,
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: LOND, REG46, MAR44"
+     },
+     {
+      "en": 47.05,
       "dura": 1.25,
-      "x": 10660,
-      "y": 1324.0,
+      "x": 10120,
+      "y": 1384.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «EL INFORME SECRETO · 1749», que cobra vida (transición 1)"
      },
      {
-      "en": 50.38,
+      "en": 80.08,
       "dura": 1.3,
-      "x": 11135,
-      "y": 790,
+      "x": 11000,
+      "y": 958,
       "escala": 0.6,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_DISCURSO, COAUTORES, V_CUENTAS"
      },
      {
-      "en": 57.23,
+      "en": 86.91,
       "dura": 0.95,
       "x": 8840,
       "y": 364,
@@ -3916,43 +4187,61 @@
        "peso": "pesado"
       },
       {
-       "en": 5.61,
+       "en": 5.57,
        "dura": 2.4,
        "ano": 1735,
        "peso": "solemne"
       },
       {
-       "en": 8.01,
+       "en": 7.97,
        "dura": 1.25,
        "ano": 1735,
        "peso": "pesado"
       },
       {
-       "en": 21.38,
+       "en": 21.08,
        "dura": 1.3,
        "ano": 1735,
        "peso": "pesado"
       },
       {
-       "en": 24.23,
+       "en": 24.13,
        "dura": 0.95,
        "ano": 1744,
        "peso": "pesado"
       },
       {
-       "en": 29.07,
+       "en": 27.65,
+       "dura": 0.95,
+       "ano": 1744,
+       "peso": "pesado"
+      },
+      {
+       "en": 33.43,
+       "dura": 0.95,
+       "ano": 1744,
+       "peso": "pesado"
+      },
+      {
+       "en": 39.69,
+       "dura": 0.95,
+       "ano": 1746,
+       "peso": "pesado"
+      },
+      {
+       "en": 47.05,
        "dura": 1.25,
        "ano": 1749,
        "peso": "pesado"
       },
       {
-       "en": 50.38,
+       "en": 80.08,
        "dura": 1.3,
        "ano": 1749,
        "peso": "pesado"
       },
       {
-       "en": 57.23,
+       "en": 86.91,
        "dura": 0.95,
        "ano": 1729,
        "peso": "pesado"
@@ -3979,56 +4268,56 @@
       }
      },
      "h-mision-1735": {
-      "en": 5.52,
+      "en": 5.5,
       "etiqueta": true,
       "foco": [
        [
-        5.52,
-        14.52
+        5.5,
+        14.5
        ]
       ]
      },
      "h-viaje-1736": {
-      "en": 22.979999999999997,
+      "en": 22.12,
       "etiqueta": false,
       "foco": [
        [
-        22.979999999999997,
-        31.98
+        22.12,
+        31.12
        ]
       ],
       "barra": {
-       "en": 23.38,
+       "en": 22.52,
        "dura": 2.6
       }
      },
      "h-papeles-1744": {
-      "en": 24.68,
+      "en": 23.78,
       "etiqueta": true,
       "foco": [
        [
-        24.68,
-        33.68
+        23.78,
+        32.78
        ]
       ]
      },
      "h-discurso-1749": {
-      "en": 26.7,
+      "en": 44.4,
       "etiqueta": true,
       "foco": [
        [
-        26.7,
-        35.7
+        44.4,
+        53.4
        ]
       ]
      },
      "h-corruptela-1729": {
-      "en": 57.58,
+      "en": 87.25999999999999,
       "etiqueta": true,
       "foco": [
        [
-        57.58,
-        66.58
+        87.25999999999999,
+        96.26
        ]
       ]
      }
@@ -4061,8 +4350,8 @@
       },
       "atenua": [
        [
-        0.4,
-        67.19
+        -1,
+        96.81
        ]
       ]
      },
@@ -4094,11 +4383,11 @@
       "atenua": [
        [
         -1,
-        50.38
+        80.08
        ],
        [
-        57.23,
-        67.19
+        86.91,
+        96.81
        ]
       ]
      },
@@ -4116,7 +4405,7 @@
       "atenua": [
        [
         -1,
-        67.19
+        96.81
        ]
       ]
      },
@@ -4124,20 +4413,18 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 950,
+      "y": 910,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
-      "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA",
       "tam": 28,
       "rot": -1,
-      "ref": "Q, P. 59",
-      "alto": 290,
+      "alto": 177,
       "atenua": [
        [
         -1,
-        67.19
+        96.81
        ]
       ]
      },
@@ -4148,18 +4435,17 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
-      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "ref": "Q, P. 72",
-      "alto": 230,
+      "alto": 219,
       "atenua": [
        [
         0.4,
-        67.19
+        96.81
        ]
       ]
      },
@@ -4189,8 +4475,8 @@
       ],
       "atenua": [
        [
-        21.38,
-        67.19
+        21.08,
+        96.81
        ]
       ]
      },
@@ -4221,30 +4507,102 @@
       "atenua": [
        [
         0.4,
-        67.19
+        96.81
        ]
       ]
      },
      {
-      "id": "ACTA_VEGA",
-      "tipo": "ficha",
-      "x": 11790,
-      "y": 980,
-      "ancho": 340,
+      "id": "LEG1",
+      "tipo": "recorte",
+      "x": 11630,
+      "y": 820,
+      "ancho": 150,
       "en": -1,
-      "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
-      "texto": [
-       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
-       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -6,
+      "desde": [
+       -200,
+       0
       ],
-      "sub": "GOBERNADOR INTERINO · 1755-1758",
-      "tam": 28,
-      "rot": -1,
-      "alto": 322,
       "atenua": [
        [
         0.4,
-        67.19
+        96.81
+       ]
+      ]
+     },
+     {
+      "id": "LEG2",
+      "tipo": "recorte",
+      "x": 11770,
+      "y": 905,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": 4,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        0.4,
+        96.81
+       ]
+      ]
+     },
+     {
+      "id": "LEG3",
+      "tipo": "recorte",
+      "x": 11870,
+      "y": 910,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -2,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        0.4,
+        96.81
+       ]
+      ]
+     },
+     {
+      "id": "V_REGALOS",
+      "tipo": "ventana",
+      "x": 13020,
+      "y": 1220,
+      "ancho": 640,
+      "en": -1,
+      "pie": "REGALOS A LAS ALTAS AUTORIDADES",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REGALOS.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
+      "atenua": [
+       [
+        0.4,
+        96.81
        ]
       ]
      },
@@ -4254,7 +4612,7 @@
       "x": 9960,
       "y": 900,
       "ancho": 640,
-      "en": 7.51,
+      "en": 7.47,
       "pie": "QUITO · 1735",
       "mesa": {
        "fondo": "#1c1b19",
@@ -4351,9 +4709,9 @@
         {
          "tipo": "imagen",
          "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/mapas/mapa-virreinato-peru.jpg",
-         "x": 1082,
-         "y": 1112,
-         "w": 3000,
+         "x": 876,
+         "y": 771,
+         "w": 2053,
          "en": 0,
          "entra": "corte",
          "sombra": false,
@@ -4367,20 +4725,20 @@
          },
          "poligono": [
           [
-           11.92,
-           -0.4
+           4.39,
+           -1.4
           ],
           [
-           55.86,
-           -0.4
+           68.59,
+           -1.4
           ],
           [
-           40.32,
-           49.46
+           45.89,
+           71.42
           ],
           [
-           11.92,
-           49.46
+           4.39,
+           71.42
           ]
          ]
         },
@@ -4399,7 +4757,7 @@
            "FELIPE V",
            "REY DE ESPAÑA · 1700-1746"
           ],
-          "en": 8.06,
+          "en": 8.02,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -4407,7 +4765,7 @@
          },
          "apaga": [
           {
-           "en": 17.32,
+           "en": 10.74,
            "nivel": 0.3,
            "dura": 0.5
           }
@@ -4441,7 +4799,7 @@
          "x": 1640,
          "y": 410,
          "w": 230,
-         "en": 10.5,
+         "en": 10.52,
          "entra": "crece",
          "peso": "ligero",
          "dura": 0.45,
@@ -4450,7 +4808,7 @@
            "JORGE JUAN",
            "MARINO · 22 AÑOS"
           ],
-          "en": 10.72,
+          "en": 10.74,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -4460,9 +4818,9 @@
         {
          "tipo": "imagen",
          "src": "imagenes/higgsfield/obj-cuadrante.png",
-         "x": 760,
-         "y": 800,
-         "w": 300,
+         "x": 985,
+         "y": 735,
+         "w": 220,
          "en": 12.71,
          "entra": "abajo",
          "piso": true,
@@ -4477,7 +4835,7 @@
          "x": 1435.0,
          "y": 770,
          "w": 631,
-         "en": 13.01,
+         "en": 13.0,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -4494,7 +4852,7 @@
          "x": 1435.0,
          "y": 915,
          "w": 700,
-         "en": 17.32,
+         "en": 17.11,
          "size": 34,
          "color": "tinta",
          "fuente": "imprenta",
@@ -4522,41 +4880,108 @@
         },
         {
          "tipo": "texto",
-         "texto": "QUITO",
-         "x": 620,
-         "y": 238,
-         "w": 145,
+         "texto": "●",
+         "x": 560,
+         "y": 235,
+         "w": 80,
          "en": 7.64,
-         "size": 26,
+         "size": 44,
+         "color": "#3a2c1e",
+         "fuente": "imprenta",
+         "respaldo": false,
+         "halo": "#e9ddb9"
+        },
+        {
+         "tipo": "texto",
+         "texto": "QUITO",
+         "x": 665,
+         "y": 235,
+         "w": 170,
+         "en": 7.64,
+         "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
-         "respaldoAlfa": 0.86
+         "respaldoAlfa": 0.86,
+         "apaga": [
+          {
+           "en": 8.9,
+           "nivel": 0.3,
+           "dura": 0.5
+          }
+         ]
         },
         {
-         "tipo": "flecha",
-         "puntos": [
-          [
-           620,
-           276
-          ],
-          [
-           620,
-           316
-          ]
-         ],
+         "tipo": "texto",
+         "texto": "●",
+         "x": 637,
+         "y": 859,
+         "w": 80,
+         "en": 8.24,
+         "size": 44,
          "color": "#3a2c1e",
-         "grosor": 7,
-         "punta": true,
-         "en": 7.640000000000001,
-         "dura": 0.4,
-         "peso": "tenso"
+         "fuente": "imprenta",
+         "respaldo": false,
+         "halo": "#e9ddb9"
+        },
+        {
+         "tipo": "texto",
+         "texto": "LIMA",
+         "x": 537,
+         "y": 855,
+         "w": 130,
+         "en": 8.24,
+         "size": 34,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "respaldoAlfa": 0.86,
+         "apaga": [
+          {
+           "en": 13.0,
+           "nivel": 0.3,
+           "dura": 0.5
+          }
+         ]
+        },
+        {
+         "tipo": "texto",
+         "texto": "●",
+         "x": 746,
+         "y": 898,
+         "w": 80,
+         "en": 8.74,
+         "size": 44,
+         "color": "#b3261e",
+         "fuente": "imprenta",
+         "respaldo": false,
+         "halo": "#e9ddb9"
+        },
+        {
+         "tipo": "texto",
+         "texto": "HUANCAVELICA",
+         "x": 696,
+         "y": 956,
+         "w": 300,
+         "en": 8.74,
+         "size": 34,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "respaldoAlfa": 0.86,
+         "apaga": [
+          {
+           "en": 17.11,
+           "nivel": 0.3,
+           "dura": 0.5
+          }
+         ]
         },
         {
          "tipo": "texto",
          "texto": "VIRREINATO DEL PERÚ",
-         "x": 330,
-         "y": 905,
+         "x": 300,
+         "y": 700,
          "w": 373,
          "en": 7.64,
          "size": 26,
@@ -4564,20 +4989,6 @@
          "fuente": "imprenta",
          "respaldo": true,
          "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "MAPA ILUSTRADO; COSTA SEGÚN NATURAL EARTH · SIN FRONTERAS",
-         "x": 410,
-         "y": 985,
-         "w": 700,
-         "en": 7.64,
-         "size": 26,
-         "color": "#33251a",
-         "fuente": "mono",
-         "respaldo": false,
-         "halo": "#e9ddb9",
-         "clase": "fuente"
         }
        ],
        "inicio": {
@@ -4587,8 +4998,8 @@
        },
        "camara": [
         {
-         "en": 8.01,
-         "dura": 13.37,
+         "en": 7.97,
+         "dura": 13.110000000000003,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -4598,8 +5009,12 @@
       },
       "atenua": [
        [
-        57.23,
-        67.19
+        24.13,
+        39.69
+       ],
+       [
+        80.08,
+        96.81
        ]
       ]
      },
@@ -4609,14 +5024,14 @@
       "x": 9480,
       "y": 630,
       "ancho": 200,
-      "en": 22.33,
+      "en": 22.03,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
       "pie": "JORGE JUAN",
       "bando": "denuncio",
       "rot": -2,
       "expresiones": [
        {
-        "en": 22.33,
+        "en": 22.03,
         "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-01-neutral.png",
         "origen": 944,
         "recorte": {
@@ -4627,7 +5042,7 @@
         "fondo": "#e3d2b4"
        },
        {
-        "en": 28.62,
+        "en": 46.6,
         "src": "compartido/imagenes/expediente/expresiones/v7/jorge-juan/jorge-juan-04-secreto.png",
         "origen": 944,
         "recorte": {
@@ -4640,37 +5055,211 @@
       ],
       "atenua": [
        [
-        50.38,
-        67.19
+        33.43,
+        80.08
+       ],
+       [
+        86.91,
+        96.81
        ]
       ]
      },
      {
-      "id": "BARCO44",
-      "tipo": "recorte",
+      "id": "OCT44",
+      "tipo": "tira",
       "x": 10590,
-      "y": 710,
-      "ancho": 200,
-      "en": 24.979999999999997,
+      "y": 470,
+      "ancho": 420,
+      "en": 24.88,
+      "texto": "OCTUBRE DE 1744 · BARCOS SEPARADOS",
+      "tam": 28,
+      "rot": -1,
+      "ref": "Q, P. 65",
+      "atenua": [
+       [
+        39.69,
+        96.81
+       ]
+      ]
+     },
+     {
+      "id": "NAVJ",
+      "tipo": "recorte",
+      "x": 10380,
+      "y": 650,
+      "ancho": 170,
+      "en": 25.08,
       "src": "compartido/imagenes/expediente/barcos/fragata-de-popa.png",
+      "prop": 1.572,
+      "desde": [
+       -260,
+       0
+      ],
+      "atenua": [
+       [
+        39.69,
+        96.81
+       ]
+      ]
+     },
+     {
+      "id": "NAVU",
+      "tipo": "recorte",
+      "x": 10680,
+      "y": 700,
+      "ancho": 240,
+      "en": 25.18,
+      "src": "compartido/imagenes/expediente/barcos/navio-frances.png",
+      "prop": 0.818,
       "desde": [
        260,
        0
       ],
       "atenua": [
        [
-        50.38,
-        67.19
+        80.08,
+        96.81
+       ]
+      ]
+     },
+     {
+      "id": "JJ44",
+      "tipo": "foto",
+      "x": 10390,
+      "y": 960,
+      "ancho": 150,
+      "en": 28.4,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
+      "pie": "JUAN",
+      "bando": "denuncio",
+      "rot": 2,
+      "atenua": [
+       [
+        39.69,
+        96.81
+       ]
+      ]
+     },
+     {
+      "id": "LLEGO",
+      "tipo": "tira",
+      "x": 10500,
+      "y": 1140,
+      "ancho": 380,
+      "en": 28.6,
+      "texto": "LLEGÓ SIN PROBLEMAS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        39.69,
+        96.81
+       ]
+      ]
+     },
+     {
+      "id": "CAPT",
+      "tipo": "tira",
+      "x": 11000,
+      "y": 1080,
+      "ancho": 520,
+      "en": 30.22,
+      "texto": [
+       "CAPTURADO POR LA MARINA BRITÁNICA",
+       "EL BARCO FRANCÉS DE ULLOA"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        39.69,
+        96.81
+       ]
+      ]
+     },
+     {
+      "id": "PAPELES",
+      "tipo": "recorte",
+      "x": 10620,
+      "y": 780,
+      "ancho": 110,
+      "en": 34.18,
+      "src": "compartido/imagenes/expediente/recortes/pliego-lacrado.png",
+      "prop": 0.841,
+      "rot": -8,
+      "desde": [
+       0,
+       -180
+      ],
+      "atenua": [
+       [
+        80.08,
+        96.81
+       ]
+      ]
+     },
+     {
+      "id": "MAR44",
+      "tipo": "tira",
+      "x": 10760,
+      "y": 1230,
+      "ancho": 480,
+      "en": 34.38,
+      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        80.08,
+        96.81
+       ]
+      ]
+     },
+     {
+      "id": "LOND",
+      "tipo": "tira",
+      "x": 11050,
+      "y": 280,
+      "ancho": 480,
+      "en": 40.44,
+      "texto": [
+       "LONDRES · LA ROYAL SOCIETY",
+       "LO HACE MIEMBRO"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        80.08,
+        96.81
+       ]
+      ]
+     },
+     {
+      "id": "REG46",
+      "tipo": "tira",
+      "x": 10830,
+      "y": 560,
+      "ancho": 380,
+      "en": 42.19,
+      "texto": "VUELVE A ESPAÑA EN 1746",
+      "tam": 28,
+      "rot": 1,
+      "ref": "Q, P. 66",
+      "atenua": [
+       [
+        80.08,
+        96.81
        ]
       ]
      },
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10660,
-      "y": 1340,
+      "x": 10120,
+      "y": 1400,
       "ancho": 640,
-      "en": 28.57,
+      "en": 46.55,
       "pie": "EL INFORME SECRETO · 1749",
       "mesa": {
        "fondo": "#1c1b19",
@@ -4706,7 +5295,7 @@
          "x": 470,
          "y": 560,
          "w": 420,
-         "en": 28.66,
+         "en": 46.43,
          "hijos": [
           {
            "tipo": "texto",
@@ -4718,7 +5307,7 @@
            "x": 210.0,
            "y": 190,
            "w": 302.4,
-           "en": 28.86,
+           "en": 46.62,
            "size": 30,
            "color": "tinta",
            "fuente": "titulo",
@@ -4730,7 +5319,7 @@
            "x": 210.0,
            "y": 296,
            "w": 302.4,
-           "en": 29.05,
+           "en": 46.81,
            "size": 18,
            "color": "#6b4a2e",
            "fuente": "mono",
@@ -4745,21 +5334,10 @@
          "x": 300,
          "y": 300,
          "w": 170,
-         "en": 29.25,
+         "en": 47.01,
          "datos": {
           "src": "compartido/imagenes/expediente/recortes/pluma-tintero.png",
           "flota": 6
-         }
-        },
-        {
-         "tipo": "recorte",
-         "x": 765,
-         "y": 880,
-         "w": 130,
-         "en": 29.64,
-         "datos": {
-          "src": "compartido/imagenes/expediente/recortes/sello-lacre.png",
-          "flota": 5
          }
         },
         {
@@ -4768,7 +5346,7 @@
          "x": 1010,
          "y": 560,
          "w": 220,
-         "en": 39.7,
+         "en": 57.33,
          "entra": "crece",
          "peso": "ligero",
          "dura": 0.45,
@@ -4778,7 +5356,7 @@
            "GOBIERNA EN NOMBRE DEL REY,",
            "CON LOS PODEROSOS DE AQUÍ"
           ],
-          "en": 40.0,
+          "en": 57.63,
           "lado": "abajo",
           "size": 26,
           "margen": 14,
@@ -4791,7 +5369,7 @@
          "x": 1580,
          "y": 560,
          "w": 210,
-         "en": 44.55,
+         "en": 62.07,
          "entra": "crece",
          "peso": "ligero",
          "dura": 0.45
@@ -4805,7 +5383,7 @@
          "x": 1450,
          "y": 335,
          "w": 737,
-         "en": 47.23,
+         "en": 64.68,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -4831,7 +5409,7 @@
          "color": "#f3d58a",
          "grosor": 6,
          "punta": true,
-         "en": 47.53,
+         "en": 64.98,
          "dura": 0.8,
          "peso": "pesado"
         }
@@ -4843,8 +5421,8 @@
        },
        "camara": [
         {
-         "en": 29.07,
-         "dura": 21.309999999999995,
+         "en": 47.05,
+         "dura": 33.03,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -4854,8 +5432,8 @@
       },
       "atenua": [
        [
-        57.23,
-        67.19
+        86.91,
+        96.81
        ]
       ]
      },
@@ -4865,7 +5443,7 @@
       "x": 11510,
       "y": 380,
       "ancho": 300,
-      "en": 50.68,
+      "en": 80.38,
       "texto": "ULLOA Y JUAN · COAUTORES, 1749",
       "tam": 28,
       "ref": "Q, P. 60; P. 72"
@@ -4876,7 +5454,7 @@
       "x": 9060,
       "y": 670,
       "ancho": 430,
-      "en": 57.980000000000004,
+      "en": 87.66,
       "titulo": "CORRUPTELA",
       "texto": [
        "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
@@ -4894,12 +5472,18 @@
       {
        "ano": 1758,
        "texto": "1758",
-       "en": 5.59
+       "en": 5.57,
+       "sale": 44.4
       },
       {
        "ano": 1735,
        "texto": "1735",
-       "en": 26.7
+       "en": 23.78
+      },
+      {
+       "ano": 1744,
+       "texto": "1744",
+       "en": 44.4
       }
      ],
      "cuentas": []
@@ -4919,12 +5503,7 @@
       "texto": "LO DENUNCIA",
       "en": -1,
       "lado": 1,
-      "foco": [
-       [
-        -1,
-        4.38
-       ]
-      ],
+      "foco": [],
       "curva": 0.06
      }
     ],
@@ -4937,7 +5516,7 @@
       "detras": false,
       "claves": [
        {
-        "en": 58.78,
+        "en": 88.46,
         "x": 8270,
         "y": 860,
         "pose": "camina",
@@ -4945,7 +5524,7 @@
         "opacidad": 0
        },
        {
-        "en": 58.83,
+        "en": 88.50999999999999,
         "dura": 1.7,
         "x": 8690,
         "y": 860,
@@ -4953,19 +5532,19 @@
         "opacidad": 1
        },
        {
-        "en": 60.58,
+        "en": 90.25999999999999,
         "x": 8690,
         "y": 860,
         "pose": "roba-pescado"
        },
        {
-        "en": 61.78,
+        "en": 91.46,
         "x": 8690,
         "y": 860,
         "pose": "comiendo"
        },
        {
-        "en": 63.58,
+        "en": 93.25999999999999,
         "x": 8690,
         "y": 860,
         "pose": "satisfecho"
@@ -5413,7 +5992,7 @@
         0.9867
        ]
       },
-      "sale": 65.94
+      "sale": 95.56
      }
     ],
     "actas": [],
@@ -5429,7 +6008,7 @@
        "en": 5.6,
        "fila": 0,
        "ancla": "der",
-       "sale": 60.78,
+       "sale": 90.46,
        "iconos": [
         "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
         "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png"
@@ -5441,7 +6020,7 @@
        "en": 8.0,
        "fila": 0,
        "ancla": "izq",
-       "sale": 60.78,
+       "sale": 90.46,
        "iconos": [
         "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/quito-volcan.png"
        ]
@@ -5449,10 +6028,10 @@
       {
        "ano": 1749,
        "texto": "EL INFORME SECRETO",
-       "en": 30.3,
+       "en": 46.5,
        "fila": 1,
        "ancla": "centro",
-       "sale": 60.78,
+       "sale": 90.46,
        "iconos": [
         "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png"
        ]
@@ -5461,45 +6040,39 @@
     },
     "sfx": [
      {
-      "en": 5.77,
+      "en": 5.75,
       "nombre": "higgsfield/33-hoja-b",
       "volumen": 0.253,
       "de": "hoja"
      },
      {
-      "en": 6.14,
+      "en": 6.1,
       "nombre": "higgsfield/34-chinche-d",
       "volumen": 0.55,
       "de": "tic"
      },
      {
-      "en": 7.53,
+      "en": 7.49,
       "nombre": "higgsfield/34-chinche-e",
       "volumen": 0.247,
       "de": "tic"
      },
      {
-      "en": 23.23,
+      "en": 22.37,
       "nombre": "higgsfield/33-hoja-f",
       "volumen": 0.19,
       "de": "hoja"
      },
      {
-      "en": 24.93,
+      "en": 24.03,
       "nombre": "higgsfield/33-hoja-e",
       "volumen": 0.334,
       "de": "hoja"
      },
      {
-      "en": 26.95,
+      "en": 44.65,
       "nombre": "higgsfield/33-hoja-d",
       "volumen": 0.249,
-      "de": "hoja"
-     },
-     {
-      "en": 57.83,
-      "nombre": "higgsfield/33-hoja-b",
-      "volumen": 0.267,
       "de": "hoja"
      },
      {
@@ -5519,10 +6092,16 @@
       "nombre": "higgsfield/42-gato-ronroneo",
       "volumen": 0.066,
       "de": "sonido"
+     },
+     {
+      "en": 87.51,
+      "nombre": "higgsfield/33-hoja-b",
+      "volumen": 0.267,
+      "de": "hoja"
      }
     ],
     "rotulos": [],
-    "derivaFase": 77.3,
+    "derivaFase": 101.6,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -5531,8 +6110,8 @@
        "color": "#0b0a09",
        "x": 960,
        "y": 540,
-       "en": 33.93,
-       "sale": 38.01,
+       "en": 52.45,
+       "sale": 55.65,
        "entra": "aparece",
        "dura": 0.3,
        "fija": true,
@@ -5547,14 +6126,14 @@
        "x": 960,
        "y": 470,
        "w": 1800,
-       "size": 96,
+       "size": 106,
        "color": "papel",
        "fuente": "libro",
        "fija": true,
-       "en": 34.13,
-       "sale": 38.01,
-       "clase": "cita",
-       "subraya": 36.68
+       "negrita": true,
+       "en": 52.65,
+       "sale": 55.65,
+       "clase": "cita"
       },
       {
        "tipo": "texto",
@@ -5566,8 +6145,8 @@
        "color": "ocre",
        "fuente": "mono",
        "fija": true,
-       "en": 34.83,
-       "sale": 38.01,
+       "en": 53.35,
+       "sale": 55.65,
        "clase": "fuente"
       }
      ],
@@ -5630,12 +6209,8 @@
    },
    "voz_respiros": [
     {
-     "en": 3.16,
+     "en": 3.12,
      "dura": 2.0
-    },
-    {
-     "en": 19.68,
-     "dura": 4.0
     }
    ],
    "estado_musica": "ausente al abrir → presente → pedal en la cita → presente → sale; mascotas presente en la cola"
@@ -5958,7 +6533,7 @@
        ],
        "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
        "fuente": "Quiroz p. 65",
-       "rotulo": "PARTEN DE REGRESO"
+       "rotulo": "BARCOS SEPARADOS · CAPTURAN A ULLOA"
       },
       {
        "id": "h-discurso-1749",
@@ -6776,16 +7351,14 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 950,
+      "y": 910,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
-      "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA",
       "tam": 28,
       "rot": -1,
-      "ref": "Q, P. 59",
-      "alto": 290,
+      "alto": 177,
       "atenua": [
        [
         -1,
@@ -6800,14 +7373,13 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
-      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "ref": "Q, P. 72",
-      "alto": 230,
+      "alto": 219,
       "atenua": [
        [
         -1,
@@ -6878,21 +7450,93 @@
       ]
      },
      {
-      "id": "ACTA_VEGA",
-      "tipo": "ficha",
-      "x": 11790,
-      "y": 980,
-      "ancho": 340,
+      "id": "LEG1",
+      "tipo": "recorte",
+      "x": 11630,
+      "y": 820,
+      "ancho": 150,
       "en": -1,
-      "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
-      "texto": [
-       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
-       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -6,
+      "desde": [
+       -200,
+       0
       ],
-      "sub": "GOBERNADOR INTERINO · 1755-1758",
-      "tam": 28,
-      "rot": -1,
-      "alto": 322,
+      "atenua": [
+       [
+        -1,
+        77.41
+       ]
+      ]
+     },
+     {
+      "id": "LEG2",
+      "tipo": "recorte",
+      "x": 11770,
+      "y": 905,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": 4,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        77.41
+       ]
+      ]
+     },
+     {
+      "id": "LEG3",
+      "tipo": "recorte",
+      "x": 11870,
+      "y": 910,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -2,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        77.41
+       ]
+      ]
+     },
+     {
+      "id": "V_REGALOS",
+      "tipo": "ventana",
+      "x": 13020,
+      "y": 1220,
+      "ancho": 640,
+      "en": -1,
+      "pie": "REGALOS A LAS ALTAS AUTORIDADES",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REGALOS.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
       "atenua": [
        [
         -1,
@@ -6964,13 +7608,52 @@
       ]
      },
      {
-      "id": "BARCO44",
-      "tipo": "recorte",
+      "id": "OCT44",
+      "tipo": "tira",
       "x": 10590,
-      "y": 710,
-      "ancho": 200,
+      "y": 470,
+      "ancho": 420,
+      "en": -1,
+      "texto": "OCTUBRE DE 1744 · BARCOS SEPARADOS",
+      "tam": 28,
+      "rot": -1,
+      "ref": "Q, P. 65",
+      "atenua": [
+       [
+        -1,
+        77.41
+       ]
+      ]
+     },
+     {
+      "id": "NAVJ",
+      "tipo": "recorte",
+      "x": 10380,
+      "y": 650,
+      "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/barcos/fragata-de-popa.png",
+      "prop": 1.572,
+      "desde": [
+       -260,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        77.41
+       ]
+      ]
+     },
+     {
+      "id": "NAVU",
+      "tipo": "recorte",
+      "x": 10680,
+      "y": 700,
+      "ancho": 240,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/barcos/navio-frances.png",
+      "prop": 0.818,
       "desde": [
        260,
        0
@@ -6983,10 +7666,141 @@
       ]
      },
      {
+      "id": "JJ44",
+      "tipo": "foto",
+      "x": 10390,
+      "y": 960,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
+      "pie": "JUAN",
+      "bando": "denuncio",
+      "rot": 2,
+      "atenua": [
+       [
+        -1,
+        77.41
+       ]
+      ]
+     },
+     {
+      "id": "LLEGO",
+      "tipo": "tira",
+      "x": 10500,
+      "y": 1140,
+      "ancho": 380,
+      "en": -1,
+      "texto": "LLEGÓ SIN PROBLEMAS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        77.41
+       ]
+      ]
+     },
+     {
+      "id": "CAPT",
+      "tipo": "tira",
+      "x": 11000,
+      "y": 1080,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "CAPTURADO POR LA MARINA BRITÁNICA",
+       "EL BARCO FRANCÉS DE ULLOA"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        77.41
+       ]
+      ]
+     },
+     {
+      "id": "PAPELES",
+      "tipo": "recorte",
+      "x": 10620,
+      "y": 780,
+      "ancho": 110,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/pliego-lacrado.png",
+      "prop": 0.841,
+      "rot": -8,
+      "desde": [
+       0,
+       -180
+      ],
+      "atenua": [
+       [
+        -1,
+        77.41
+       ]
+      ]
+     },
+     {
+      "id": "MAR44",
+      "tipo": "tira",
+      "x": 10760,
+      "y": 1230,
+      "ancho": 480,
+      "en": -1,
+      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        77.41
+       ]
+      ]
+     },
+     {
+      "id": "LOND",
+      "tipo": "tira",
+      "x": 11050,
+      "y": 280,
+      "ancho": 480,
+      "en": -1,
+      "texto": [
+       "LONDRES · LA ROYAL SOCIETY",
+       "LO HACE MIEMBRO"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        77.41
+       ]
+      ]
+     },
+     {
+      "id": "REG46",
+      "tipo": "tira",
+      "x": 10830,
+      "y": 560,
+      "ancho": 380,
+      "en": -1,
+      "texto": "VUELVE A ESPAÑA EN 1746",
+      "tam": 28,
+      "rot": 1,
+      "ref": "Q, P. 66",
+      "atenua": [
+       [
+        -1,
+        77.41
+       ]
+      ]
+     },
+     {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10660,
-      "y": 1340,
+      "x": 10120,
+      "y": 1400,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -7545,14 +8359,14 @@
     "memoria": {
      "marcas": [
       {
-       "ano": 1758,
-       "texto": "1758",
+       "ano": 1735,
+       "texto": "1735",
        "en": -1,
        "sale": 8.48
       },
       {
-       "ano": 1735,
-       "texto": "1735",
+       "ano": 1744,
+       "texto": "1744",
        "en": -1,
        "sale": 49.29
       },
@@ -8355,7 +9169,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 143.5,
+    "derivaFase": 197.433,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -8766,7 +9580,7 @@
        ],
        "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
        "fuente": "Quiroz p. 65",
-       "rotulo": "PARTEN DE REGRESO"
+       "rotulo": "BARCOS SEPARADOS · CAPTURAN A ULLOA"
       },
       {
        "id": "h-discurso-1749",
@@ -9631,16 +10445,14 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 950,
+      "y": 910,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
-      "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA",
       "tam": 28,
       "rot": -1,
-      "ref": "Q, P. 59",
-      "alto": 290,
+      "alto": 177,
       "atenua": [
        [
         -1,
@@ -9655,14 +10467,13 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
-      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "ref": "Q, P. 72",
-      "alto": 230,
+      "alto": 219,
       "atenua": [
        [
         -1,
@@ -9733,21 +10544,93 @@
       ]
      },
      {
-      "id": "ACTA_VEGA",
-      "tipo": "ficha",
-      "x": 11790,
-      "y": 980,
-      "ancho": 340,
+      "id": "LEG1",
+      "tipo": "recorte",
+      "x": 11630,
+      "y": 820,
+      "ancho": 150,
       "en": -1,
-      "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
-      "texto": [
-       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
-       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -6,
+      "desde": [
+       -200,
+       0
       ],
-      "sub": "GOBERNADOR INTERINO · 1755-1758",
-      "tam": 28,
-      "rot": -1,
-      "alto": 322,
+      "atenua": [
+       [
+        -1,
+        87.39
+       ]
+      ]
+     },
+     {
+      "id": "LEG2",
+      "tipo": "recorte",
+      "x": 11770,
+      "y": 905,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": 4,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        87.39
+       ]
+      ]
+     },
+     {
+      "id": "LEG3",
+      "tipo": "recorte",
+      "x": 11870,
+      "y": 910,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -2,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        87.39
+       ]
+      ]
+     },
+     {
+      "id": "V_REGALOS",
+      "tipo": "ventana",
+      "x": 13020,
+      "y": 1220,
+      "ancho": 640,
+      "en": -1,
+      "pie": "REGALOS A LAS ALTAS AUTORIDADES",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REGALOS.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
       "atenua": [
        [
         -1,
@@ -9819,13 +10702,52 @@
       ]
      },
      {
-      "id": "BARCO44",
-      "tipo": "recorte",
+      "id": "OCT44",
+      "tipo": "tira",
       "x": 10590,
-      "y": 710,
-      "ancho": 200,
+      "y": 470,
+      "ancho": 420,
+      "en": -1,
+      "texto": "OCTUBRE DE 1744 · BARCOS SEPARADOS",
+      "tam": 28,
+      "rot": -1,
+      "ref": "Q, P. 65",
+      "atenua": [
+       [
+        -1,
+        87.39
+       ]
+      ]
+     },
+     {
+      "id": "NAVJ",
+      "tipo": "recorte",
+      "x": 10380,
+      "y": 650,
+      "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/barcos/fragata-de-popa.png",
+      "prop": 1.572,
+      "desde": [
+       -260,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        87.39
+       ]
+      ]
+     },
+     {
+      "id": "NAVU",
+      "tipo": "recorte",
+      "x": 10680,
+      "y": 700,
+      "ancho": 240,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/barcos/navio-frances.png",
+      "prop": 0.818,
       "desde": [
        260,
        0
@@ -9838,10 +10760,141 @@
       ]
      },
      {
+      "id": "JJ44",
+      "tipo": "foto",
+      "x": 10390,
+      "y": 960,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
+      "pie": "JUAN",
+      "bando": "denuncio",
+      "rot": 2,
+      "atenua": [
+       [
+        -1,
+        87.39
+       ]
+      ]
+     },
+     {
+      "id": "LLEGO",
+      "tipo": "tira",
+      "x": 10500,
+      "y": 1140,
+      "ancho": 380,
+      "en": -1,
+      "texto": "LLEGÓ SIN PROBLEMAS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        87.39
+       ]
+      ]
+     },
+     {
+      "id": "CAPT",
+      "tipo": "tira",
+      "x": 11000,
+      "y": 1080,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "CAPTURADO POR LA MARINA BRITÁNICA",
+       "EL BARCO FRANCÉS DE ULLOA"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        87.39
+       ]
+      ]
+     },
+     {
+      "id": "PAPELES",
+      "tipo": "recorte",
+      "x": 10620,
+      "y": 780,
+      "ancho": 110,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/pliego-lacrado.png",
+      "prop": 0.841,
+      "rot": -8,
+      "desde": [
+       0,
+       -180
+      ],
+      "atenua": [
+       [
+        -1,
+        87.39
+       ]
+      ]
+     },
+     {
+      "id": "MAR44",
+      "tipo": "tira",
+      "x": 10760,
+      "y": 1230,
+      "ancho": 480,
+      "en": -1,
+      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        87.39
+       ]
+      ]
+     },
+     {
+      "id": "LOND",
+      "tipo": "tira",
+      "x": 11050,
+      "y": 280,
+      "ancho": 480,
+      "en": -1,
+      "texto": [
+       "LONDRES · LA ROYAL SOCIETY",
+       "LO HACE MIEMBRO"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        87.39
+       ]
+      ]
+     },
+     {
+      "id": "REG46",
+      "tipo": "tira",
+      "x": 10830,
+      "y": 560,
+      "ancho": 380,
+      "en": -1,
+      "texto": "VUELVE A ESPAÑA EN 1746",
+      "tam": 28,
+      "rot": 1,
+      "ref": "Q, P. 66",
+      "atenua": [
+       [
+        -1,
+        87.39
+       ]
+      ]
+     },
+     {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10660,
-      "y": 1340,
+      "x": 10120,
+      "y": 1400,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -11481,8 +12534,8 @@
      },
      {
       "en": 70.4,
-      "nombre": "higgsfield/37-sello-a",
-      "volumen": 0.374,
+      "nombre": "higgsfield/37-sello-b",
+      "volumen": 0.562,
       "de": "sello"
      },
      {
@@ -11493,7 +12546,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 219.933,
+    "derivaFase": 273.867,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -11941,7 +12994,7 @@
        ],
        "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
        "fuente": "Quiroz p. 65",
-       "rotulo": "PARTEN DE REGRESO"
+       "rotulo": "BARCOS SEPARADOS · CAPTURAN A ULLOA"
       },
       {
        "id": "h-discurso-1749",
@@ -12857,16 +13910,14 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 950,
+      "y": 910,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
-      "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA",
       "tam": 28,
       "rot": -1,
-      "ref": "Q, P. 59",
-      "alto": 290,
+      "alto": 177,
       "atenua": [
        [
         0.05,
@@ -12881,14 +13932,13 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
-      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "ref": "Q, P. 72",
-      "alto": 230,
+      "alto": 219,
       "atenua": [
        [
         0.05,
@@ -12959,21 +14009,93 @@
       ]
      },
      {
-      "id": "ACTA_VEGA",
-      "tipo": "ficha",
-      "x": 11790,
-      "y": 980,
-      "ancho": 340,
+      "id": "LEG1",
+      "tipo": "recorte",
+      "x": 11630,
+      "y": 820,
+      "ancho": 150,
       "en": -1,
-      "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
-      "texto": [
-       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
-       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -6,
+      "desde": [
+       -200,
+       0
       ],
-      "sub": "GOBERNADOR INTERINO · 1755-1758",
-      "tam": 28,
-      "rot": -1,
-      "alto": 322,
+      "atenua": [
+       [
+        0.05,
+        95.53
+       ]
+      ]
+     },
+     {
+      "id": "LEG2",
+      "tipo": "recorte",
+      "x": 11770,
+      "y": 905,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": 4,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        0.05,
+        95.53
+       ]
+      ]
+     },
+     {
+      "id": "LEG3",
+      "tipo": "recorte",
+      "x": 11870,
+      "y": 910,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -2,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        0.05,
+        95.53
+       ]
+      ]
+     },
+     {
+      "id": "V_REGALOS",
+      "tipo": "ventana",
+      "x": 13020,
+      "y": 1220,
+      "ancho": 640,
+      "en": -1,
+      "pie": "REGALOS A LAS ALTAS AUTORIDADES",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REGALOS.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
       "atenua": [
        [
         0.05,
@@ -13045,13 +14167,52 @@
       ]
      },
      {
-      "id": "BARCO44",
-      "tipo": "recorte",
+      "id": "OCT44",
+      "tipo": "tira",
       "x": 10590,
-      "y": 710,
-      "ancho": 200,
+      "y": 470,
+      "ancho": 420,
+      "en": -1,
+      "texto": "OCTUBRE DE 1744 · BARCOS SEPARADOS",
+      "tam": 28,
+      "rot": -1,
+      "ref": "Q, P. 65",
+      "atenua": [
+       [
+        0.05,
+        95.53
+       ]
+      ]
+     },
+     {
+      "id": "NAVJ",
+      "tipo": "recorte",
+      "x": 10380,
+      "y": 650,
+      "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/barcos/fragata-de-popa.png",
+      "prop": 1.572,
+      "desde": [
+       -260,
+       0
+      ],
+      "atenua": [
+       [
+        0.05,
+        95.53
+       ]
+      ]
+     },
+     {
+      "id": "NAVU",
+      "tipo": "recorte",
+      "x": 10680,
+      "y": 700,
+      "ancho": 240,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/barcos/navio-frances.png",
+      "prop": 0.818,
       "desde": [
        260,
        0
@@ -13064,10 +14225,141 @@
       ]
      },
      {
+      "id": "JJ44",
+      "tipo": "foto",
+      "x": 10390,
+      "y": 960,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
+      "pie": "JUAN",
+      "bando": "denuncio",
+      "rot": 2,
+      "atenua": [
+       [
+        0.05,
+        95.53
+       ]
+      ]
+     },
+     {
+      "id": "LLEGO",
+      "tipo": "tira",
+      "x": 10500,
+      "y": 1140,
+      "ancho": 380,
+      "en": -1,
+      "texto": "LLEGÓ SIN PROBLEMAS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        0.05,
+        95.53
+       ]
+      ]
+     },
+     {
+      "id": "CAPT",
+      "tipo": "tira",
+      "x": 11000,
+      "y": 1080,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "CAPTURADO POR LA MARINA BRITÁNICA",
+       "EL BARCO FRANCÉS DE ULLOA"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        0.05,
+        95.53
+       ]
+      ]
+     },
+     {
+      "id": "PAPELES",
+      "tipo": "recorte",
+      "x": 10620,
+      "y": 780,
+      "ancho": 110,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/pliego-lacrado.png",
+      "prop": 0.841,
+      "rot": -8,
+      "desde": [
+       0,
+       -180
+      ],
+      "atenua": [
+       [
+        0.05,
+        95.53
+       ]
+      ]
+     },
+     {
+      "id": "MAR44",
+      "tipo": "tira",
+      "x": 10760,
+      "y": 1230,
+      "ancho": 480,
+      "en": -1,
+      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        0.05,
+        95.53
+       ]
+      ]
+     },
+     {
+      "id": "LOND",
+      "tipo": "tira",
+      "x": 11050,
+      "y": 280,
+      "ancho": 480,
+      "en": -1,
+      "texto": [
+       "LONDRES · LA ROYAL SOCIETY",
+       "LO HACE MIEMBRO"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        0.05,
+        95.53
+       ]
+      ]
+     },
+     {
+      "id": "REG46",
+      "tipo": "tira",
+      "x": 10830,
+      "y": 560,
+      "ancho": 380,
+      "en": -1,
+      "texto": "VUELVE A ESPAÑA EN 1746",
+      "tam": 28,
+      "rot": 1,
+      "ref": "Q, P. 66",
+      "atenua": [
+       [
+        0.05,
+        95.53
+       ]
+      ]
+     },
+     {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10660,
-      "y": 1340,
+      "x": 10120,
+      "y": 1400,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -15287,7 +16579,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 306.333
+    "derivaFase": 360.267
    },
    "audio": {
     "musica": [
@@ -15749,7 +17041,7 @@
        ],
        "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
        "fuente": "Quiroz p. 65",
-       "rotulo": "PARTEN DE REGRESO"
+       "rotulo": "BARCOS SEPARADOS · CAPTURAN A ULLOA"
       },
       {
        "id": "h-discurso-1749",
@@ -16283,7 +17575,7 @@
       "en": 4.25,
       "dura": 1.25,
       "x": 12462,
-      "y": 1544.0,
+      "y": 1644.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «DE LA MINA AL ALMACÉN DEL REY», que cobra vida (transición 1)"
@@ -16291,17 +17583,17 @@
      {
       "en": 21.3,
       "dura": 0.75,
-      "x": 12822,
-      "y": 1670,
-      "escala": 1.25,
+      "x": 12762,
+      "y": 1758,
+      "escala": 1.3,
       "peso": "solemne",
-      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_BOCA, V_INGENIO"
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_BOCA"
      },
      {
       "en": 22.05,
       "dura": 1.25,
       "x": 13182,
-      "y": 1544.0,
+      "y": 1644.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «PASOS 1 Y 2 · MOLER Y MEZCLAR», que cobra vida (transición 1)"
@@ -16310,7 +17602,7 @@
       "en": 33.34,
       "dura": 0.75,
       "x": 12862,
-      "y": 1658,
+      "y": 1758,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_INGENIO"
@@ -16327,17 +17619,17 @@
      {
       "en": 55.76,
       "dura": 0.75,
-      "x": 13542,
-      "y": 1670,
-      "escala": 1.25,
+      "x": 14222,
+      "y": 1658,
+      "escala": 1.3,
       "peso": "solemne",
-      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_HORNO, V_INGENIO"
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_HORNO"
      },
      {
       "en": 56.51,
       "dura": 1.25,
       "x": 12462,
-      "y": 2014.0,
+      "y": 2094.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR», que cobra vida (transición 1)"
@@ -16345,29 +17637,29 @@
      {
       "en": 80.3,
       "dura": 1.3,
-      "x": 13182,
-      "y": 1987,
-      "escala": 0.62,
+      "x": 12920,
+      "y": 961,
+      "escala": 0.6,
       "peso": "solemne",
       "motivo": "«ahí entraba el fraude»: todo lo anterior queda chico, como esquema de pasos"
      },
      {
       "en": 82.33,
       "dura": 0.95,
-      "x": 12777,
-      "y": 2128,
+      "x": 13512,
+      "y": 2203,
       "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: MINEROS, V_FUNDICION"
+      "motivo": "va a lo que nombra la voz: MINEROS"
      },
      {
       "en": 85.09,
       "dura": 0.95,
-      "x": 13502,
-      "y": 2163,
-      "escala": 1.3,
+      "x": 13507,
+      "y": 1760,
+      "escala": 1.29,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: PARTICULARES, MINEROS"
+      "motivo": "va a lo que nombra la voz: PARTICULARES, MINEROS, V_INGENIO"
      },
      {
       "en": 92.07,
@@ -16417,8 +17709,8 @@
      {
       "en": 133.68,
       "dura": 1.3,
-      "x": 14292,
-      "y": 2008,
+      "x": 13932,
+      "y": 1348,
       "escala": 0.6,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_ROCA, PISOS, V_HORNO"
@@ -16759,16 +18051,14 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 950,
+      "y": 910,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
-      "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA",
       "tam": 28,
       "rot": -1,
-      "ref": "Q, P. 59",
-      "alto": 290,
+      "alto": 177,
       "atenua": [
        [
         -1,
@@ -16783,14 +18073,13 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
-      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "ref": "Q, P. 72",
-      "alto": 230,
+      "alto": 219,
       "atenua": [
        [
         -1,
@@ -16861,24 +18150,100 @@
       ]
      },
      {
-      "id": "ACTA_VEGA",
-      "tipo": "ficha",
-      "x": 11790,
-      "y": 980,
-      "ancho": 340,
+      "id": "LEG1",
+      "tipo": "recorte",
+      "x": 11630,
+      "y": 820,
+      "ancho": 150,
       "en": -1,
-      "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
-      "texto": [
-       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
-       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -6,
+      "desde": [
+       -200,
+       0
       ],
-      "sub": "GOBERNADOR INTERINO · 1755-1758",
-      "tam": 28,
-      "rot": -1,
-      "alto": 322,
       "atenua": [
        [
         -1,
+        148.39
+       ]
+      ]
+     },
+     {
+      "id": "LEG2",
+      "tipo": "recorte",
+      "x": 11770,
+      "y": 905,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": 4,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        148.39
+       ]
+      ]
+     },
+     {
+      "id": "LEG3",
+      "tipo": "recorte",
+      "x": 11870,
+      "y": 910,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -2,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        148.39
+       ]
+      ]
+     },
+     {
+      "id": "V_REGALOS",
+      "tipo": "ventana",
+      "x": 13020,
+      "y": 1220,
+      "ancho": 640,
+      "en": -1,
+      "pie": "REGALOS A LAS ALTAS AUTORIDADES",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REGALOS.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
+      "atenua": [
+       [
+        -1,
+        80.3
+       ],
+       [
+        82.33,
         148.39
        ]
       ]
@@ -16947,13 +18312,52 @@
       ]
      },
      {
-      "id": "BARCO44",
-      "tipo": "recorte",
+      "id": "OCT44",
+      "tipo": "tira",
       "x": 10590,
-      "y": 710,
-      "ancho": 200,
+      "y": 470,
+      "ancho": 420,
+      "en": -1,
+      "texto": "OCTUBRE DE 1744 · BARCOS SEPARADOS",
+      "tam": 28,
+      "rot": -1,
+      "ref": "Q, P. 65",
+      "atenua": [
+       [
+        -1,
+        148.39
+       ]
+      ]
+     },
+     {
+      "id": "NAVJ",
+      "tipo": "recorte",
+      "x": 10380,
+      "y": 650,
+      "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/barcos/fragata-de-popa.png",
+      "prop": 1.572,
+      "desde": [
+       -260,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        148.39
+       ]
+      ]
+     },
+     {
+      "id": "NAVU",
+      "tipo": "recorte",
+      "x": 10680,
+      "y": 700,
+      "ancho": 240,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/barcos/navio-frances.png",
+      "prop": 0.818,
       "desde": [
        260,
        0
@@ -16966,10 +18370,141 @@
       ]
      },
      {
+      "id": "JJ44",
+      "tipo": "foto",
+      "x": 10390,
+      "y": 960,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
+      "pie": "JUAN",
+      "bando": "denuncio",
+      "rot": 2,
+      "atenua": [
+       [
+        -1,
+        148.39
+       ]
+      ]
+     },
+     {
+      "id": "LLEGO",
+      "tipo": "tira",
+      "x": 10500,
+      "y": 1140,
+      "ancho": 380,
+      "en": -1,
+      "texto": "LLEGÓ SIN PROBLEMAS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        148.39
+       ]
+      ]
+     },
+     {
+      "id": "CAPT",
+      "tipo": "tira",
+      "x": 11000,
+      "y": 1080,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "CAPTURADO POR LA MARINA BRITÁNICA",
+       "EL BARCO FRANCÉS DE ULLOA"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        148.39
+       ]
+      ]
+     },
+     {
+      "id": "PAPELES",
+      "tipo": "recorte",
+      "x": 10620,
+      "y": 780,
+      "ancho": 110,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/pliego-lacrado.png",
+      "prop": 0.841,
+      "rot": -8,
+      "desde": [
+       0,
+       -180
+      ],
+      "atenua": [
+       [
+        -1,
+        148.39
+       ]
+      ]
+     },
+     {
+      "id": "MAR44",
+      "tipo": "tira",
+      "x": 10760,
+      "y": 1230,
+      "ancho": 480,
+      "en": -1,
+      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        148.39
+       ]
+      ]
+     },
+     {
+      "id": "LOND",
+      "tipo": "tira",
+      "x": 11050,
+      "y": 280,
+      "ancho": 480,
+      "en": -1,
+      "texto": [
+       "LONDRES · LA ROYAL SOCIETY",
+       "LO HACE MIEMBRO"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        148.39
+       ]
+      ]
+     },
+     {
+      "id": "REG46",
+      "tipo": "tira",
+      "x": 10830,
+      "y": 560,
+      "ancho": 380,
+      "en": -1,
+      "texto": "VUELVE A ESPAÑA EN 1746",
+      "tam": 28,
+      "rot": 1,
+      "ref": "Q, P. 66",
+      "atenua": [
+       [
+        -1,
+        148.39
+       ]
+      ]
+     },
+     {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10660,
-      "y": 1340,
+      "x": 10120,
+      "y": 1400,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -17936,7 +19471,7 @@
       "id": "V_BOCA",
       "tipo": "ventana",
       "x": 12462,
-      "y": 1560,
+      "y": 1660,
       "ancho": 640,
       "en": 2.63,
       "pie": "DE LA MINA AL ALMACÉN DEL REY",
@@ -18102,7 +19637,7 @@
       "id": "V_INGENIO",
       "tipo": "ventana",
       "x": 13182,
-      "y": 1560,
+      "y": 1660,
       "ancho": 640,
       "en": 21.55,
       "pie": "PASOS 1 Y 2 · MOLER Y MEZCLAR",
@@ -18323,8 +19858,16 @@
       },
       "atenua": [
        [
+        55.76,
+        80.3
+       ],
+       [
         82.33,
-        133.68
+        85.09
+       ],
+       [
+        99.79,
+        148.39
        ]
       ]
      },
@@ -18551,7 +20094,7 @@
       "atenua": [
        [
         82.33,
-        133.68
+        148.39
        ]
       ]
      },
@@ -18559,7 +20102,7 @@
       "id": "V_FUNDICION",
       "tipo": "ventana",
       "x": 12462,
-      "y": 2030,
+      "y": 2110,
       "ancho": 640,
       "en": 56.01,
       "pie": "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR",
@@ -18924,8 +20467,8 @@
       },
       "atenua": [
        [
-        85.09,
-        148.39
+        82.33,
+        133.68
        ]
       ]
      },
@@ -18933,7 +20476,7 @@
       "id": "MINEROS",
       "tipo": "ficha",
       "x": 13212,
-      "y": 1970,
+      "y": 2010,
       "ancho": 400,
       "en": 83.08,
       "titulo": "MINEROS DE AZOGUE",
@@ -19320,13 +20863,7 @@
          "peso": "natural"
         }
        ]
-      },
-      "atenua": [
-       [
-        133.68,
-        148.39
-       ]
-      ]
+      }
      },
      {
       "id": "COMERCIANTES",
@@ -19710,11 +21247,11 @@
      {
       "de": [
        13428,
-       1970
+       1995
       ],
       "a": [
        13628,
-       1970
+       1982
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
@@ -19726,8 +21263,7 @@
         94.24
        ]
       ],
-      "pos": 0.68,
-      "aleja": 30
+      "pos": 0.68
      }
     ],
     "hilos": [
@@ -21509,7 +23045,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 400.867
+    "derivaFase": 454.8
    },
    "audio": {
     "musica": [
@@ -22025,7 +23561,7 @@
        ],
        "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
        "fuente": "Quiroz p. 65",
-       "rotulo": "PARTEN DE REGRESO"
+       "rotulo": "BARCOS SEPARADOS · CAPTURAN A ULLOA"
       },
       {
        "id": "h-discurso-1749",
@@ -22539,8 +24075,8 @@
      ]
     },
     "inicio": {
-     "x": 14292,
-     "y": 2008,
+     "x": 13932,
+     "y": 1348,
      "escala": 0.6
     },
     "tomas": [
@@ -23161,16 +24697,14 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 950,
+      "y": 910,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
-      "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA",
       "tam": 28,
       "rot": -1,
-      "ref": "Q, P. 59",
-      "alto": 290,
+      "alto": 177,
       "atenua": [
        [
         -1,
@@ -23185,14 +24719,13 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
-      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "ref": "Q, P. 72",
-      "alto": 230,
+      "alto": 219,
       "atenua": [
        [
         -1,
@@ -23263,21 +24796,93 @@
       ]
      },
      {
-      "id": "ACTA_VEGA",
-      "tipo": "ficha",
-      "x": 11790,
-      "y": 980,
-      "ancho": 340,
+      "id": "LEG1",
+      "tipo": "recorte",
+      "x": 11630,
+      "y": 820,
+      "ancho": 150,
       "en": -1,
-      "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
-      "texto": [
-       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
-       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -6,
+      "desde": [
+       -200,
+       0
       ],
-      "sub": "GOBERNADOR INTERINO · 1755-1758",
-      "tam": 28,
-      "rot": -1,
-      "alto": 322,
+      "atenua": [
+       [
+        -1,
+        165.1
+       ]
+      ]
+     },
+     {
+      "id": "LEG2",
+      "tipo": "recorte",
+      "x": 11770,
+      "y": 905,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": 4,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        165.1
+       ]
+      ]
+     },
+     {
+      "id": "LEG3",
+      "tipo": "recorte",
+      "x": 11870,
+      "y": 910,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -2,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        165.1
+       ]
+      ]
+     },
+     {
+      "id": "V_REGALOS",
+      "tipo": "ventana",
+      "x": 13020,
+      "y": 1220,
+      "ancho": 640,
+      "en": -1,
+      "pie": "REGALOS A LAS ALTAS AUTORIDADES",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REGALOS.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
       "atenua": [
        [
         -1,
@@ -23349,13 +24954,52 @@
       ]
      },
      {
-      "id": "BARCO44",
-      "tipo": "recorte",
+      "id": "OCT44",
+      "tipo": "tira",
       "x": 10590,
-      "y": 710,
-      "ancho": 200,
+      "y": 470,
+      "ancho": 420,
+      "en": -1,
+      "texto": "OCTUBRE DE 1744 · BARCOS SEPARADOS",
+      "tam": 28,
+      "rot": -1,
+      "ref": "Q, P. 65",
+      "atenua": [
+       [
+        -1,
+        165.1
+       ]
+      ]
+     },
+     {
+      "id": "NAVJ",
+      "tipo": "recorte",
+      "x": 10380,
+      "y": 650,
+      "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/barcos/fragata-de-popa.png",
+      "prop": 1.572,
+      "desde": [
+       -260,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        165.1
+       ]
+      ]
+     },
+     {
+      "id": "NAVU",
+      "tipo": "recorte",
+      "x": 10680,
+      "y": 700,
+      "ancho": 240,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/barcos/navio-frances.png",
+      "prop": 0.818,
       "desde": [
        260,
        0
@@ -23368,10 +25012,141 @@
       ]
      },
      {
+      "id": "JJ44",
+      "tipo": "foto",
+      "x": 10390,
+      "y": 960,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
+      "pie": "JUAN",
+      "bando": "denuncio",
+      "rot": 2,
+      "atenua": [
+       [
+        -1,
+        165.1
+       ]
+      ]
+     },
+     {
+      "id": "LLEGO",
+      "tipo": "tira",
+      "x": 10500,
+      "y": 1140,
+      "ancho": 380,
+      "en": -1,
+      "texto": "LLEGÓ SIN PROBLEMAS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        165.1
+       ]
+      ]
+     },
+     {
+      "id": "CAPT",
+      "tipo": "tira",
+      "x": 11000,
+      "y": 1080,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "CAPTURADO POR LA MARINA BRITÁNICA",
+       "EL BARCO FRANCÉS DE ULLOA"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        165.1
+       ]
+      ]
+     },
+     {
+      "id": "PAPELES",
+      "tipo": "recorte",
+      "x": 10620,
+      "y": 780,
+      "ancho": 110,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/pliego-lacrado.png",
+      "prop": 0.841,
+      "rot": -8,
+      "desde": [
+       0,
+       -180
+      ],
+      "atenua": [
+       [
+        -1,
+        165.1
+       ]
+      ]
+     },
+     {
+      "id": "MAR44",
+      "tipo": "tira",
+      "x": 10760,
+      "y": 1230,
+      "ancho": 480,
+      "en": -1,
+      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        165.1
+       ]
+      ]
+     },
+     {
+      "id": "LOND",
+      "tipo": "tira",
+      "x": 11050,
+      "y": 280,
+      "ancho": 480,
+      "en": -1,
+      "texto": [
+       "LONDRES · LA ROYAL SOCIETY",
+       "LO HACE MIEMBRO"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        165.1
+       ]
+      ]
+     },
+     {
+      "id": "REG46",
+      "tipo": "tira",
+      "x": 10830,
+      "y": 560,
+      "ancho": 380,
+      "en": -1,
+      "texto": "VUELVE A ESPAÑA EN 1746",
+      "tam": 28,
+      "rot": 1,
+      "ref": "Q, P. 66",
+      "atenua": [
+       [
+        -1,
+        165.1
+       ]
+      ]
+     },
+     {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10660,
-      "y": 1340,
+      "x": 10120,
+      "y": 1400,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -24338,7 +26113,7 @@
       "id": "V_BOCA",
       "tipo": "ventana",
       "x": 12462,
-      "y": 1560,
+      "y": 1660,
       "ancho": 640,
       "en": -1,
       "pie": "DE LA MINA AL ALMACÉN DEL REY",
@@ -24370,7 +26145,7 @@
       "id": "V_INGENIO",
       "tipo": "ventana",
       "x": 13182,
-      "y": 1560,
+      "y": 1660,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 1 Y 2 · MOLER Y MEZCLAR",
@@ -24393,7 +26168,7 @@
       },
       "atenua": [
        [
-        2.91,
+        -1,
         165.1
        ]
       ]
@@ -24425,7 +26200,7 @@
       },
       "atenua": [
        [
-        2.91,
+        -1,
         165.1
        ]
       ]
@@ -24434,7 +26209,7 @@
       "id": "V_FUNDICION",
       "tipo": "ventana",
       "x": 12462,
-      "y": 2030,
+      "y": 2110,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR",
@@ -24457,7 +26232,7 @@
       },
       "atenua": [
        [
-        -1,
+        2.91,
         165.1
        ]
       ]
@@ -24466,7 +26241,7 @@
       "id": "MINEROS",
       "tipo": "ficha",
       "x": 13212,
-      "y": 1970,
+      "y": 2010,
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
@@ -24562,7 +26337,7 @@
       },
       "atenua": [
        [
-        -1,
+        2.91,
         165.1
        ]
       ]
@@ -25624,19 +27399,18 @@
      {
       "de": [
        13428,
-       1970
+       1995
       ],
       "a": [
        13628,
-       1970
+       1982
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.68,
-      "aleja": 30
+      "pos": 0.68
      },
      {
       "de": [
@@ -26018,7 +27792,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 548.267,
+    "derivaFase": 602.2,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -26446,7 +28220,7 @@
        ],
        "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
        "fuente": "Quiroz p. 65",
-       "rotulo": "PARTEN DE REGRESO"
+       "rotulo": "BARCOS SEPARADOS · CAPTURAN A ULLOA"
       },
       {
        "id": "h-discurso-1749",
@@ -27459,16 +29233,14 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 950,
+      "y": 910,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
-      "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA",
       "tam": 28,
       "rot": -1,
-      "ref": "Q, P. 59",
-      "alto": 290,
+      "alto": 177,
       "atenua": [
        [
         -1,
@@ -27483,14 +29255,13 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
-      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "ref": "Q, P. 72",
-      "alto": 230,
+      "alto": 219,
       "atenua": [
        [
         -1,
@@ -27561,21 +29332,93 @@
       ]
      },
      {
-      "id": "ACTA_VEGA",
-      "tipo": "ficha",
-      "x": 11790,
-      "y": 980,
-      "ancho": 340,
+      "id": "LEG1",
+      "tipo": "recorte",
+      "x": 11630,
+      "y": 820,
+      "ancho": 150,
       "en": -1,
-      "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
-      "texto": [
-       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
-       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -6,
+      "desde": [
+       -200,
+       0
       ],
-      "sub": "GOBERNADOR INTERINO · 1755-1758",
-      "tam": 28,
-      "rot": -1,
-      "alto": 322,
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "LEG2",
+      "tipo": "recorte",
+      "x": 11770,
+      "y": 905,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": 4,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "LEG3",
+      "tipo": "recorte",
+      "x": 11870,
+      "y": 910,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -2,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "V_REGALOS",
+      "tipo": "ventana",
+      "x": 13020,
+      "y": 1220,
+      "ancho": 640,
+      "en": -1,
+      "pie": "REGALOS A LAS ALTAS AUTORIDADES",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REGALOS.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
       "atenua": [
        [
         -1,
@@ -27647,13 +29490,52 @@
       ]
      },
      {
-      "id": "BARCO44",
-      "tipo": "recorte",
+      "id": "OCT44",
+      "tipo": "tira",
       "x": 10590,
-      "y": 710,
-      "ancho": 200,
+      "y": 470,
+      "ancho": 420,
+      "en": -1,
+      "texto": "OCTUBRE DE 1744 · BARCOS SEPARADOS",
+      "tam": 28,
+      "rot": -1,
+      "ref": "Q, P. 65",
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "NAVJ",
+      "tipo": "recorte",
+      "x": 10380,
+      "y": 650,
+      "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/barcos/fragata-de-popa.png",
+      "prop": 1.572,
+      "desde": [
+       -260,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "NAVU",
+      "tipo": "recorte",
+      "x": 10680,
+      "y": 700,
+      "ancho": 240,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/barcos/navio-frances.png",
+      "prop": 0.818,
       "desde": [
        260,
        0
@@ -27666,10 +29548,141 @@
       ]
      },
      {
+      "id": "JJ44",
+      "tipo": "foto",
+      "x": 10390,
+      "y": 960,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
+      "pie": "JUAN",
+      "bando": "denuncio",
+      "rot": 2,
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "LLEGO",
+      "tipo": "tira",
+      "x": 10500,
+      "y": 1140,
+      "ancho": 380,
+      "en": -1,
+      "texto": "LLEGÓ SIN PROBLEMAS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "CAPT",
+      "tipo": "tira",
+      "x": 11000,
+      "y": 1080,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "CAPTURADO POR LA MARINA BRITÁNICA",
+       "EL BARCO FRANCÉS DE ULLOA"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "PAPELES",
+      "tipo": "recorte",
+      "x": 10620,
+      "y": 780,
+      "ancho": 110,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/pliego-lacrado.png",
+      "prop": 0.841,
+      "rot": -8,
+      "desde": [
+       0,
+       -180
+      ],
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "MAR44",
+      "tipo": "tira",
+      "x": 10760,
+      "y": 1230,
+      "ancho": 480,
+      "en": -1,
+      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "LOND",
+      "tipo": "tira",
+      "x": 11050,
+      "y": 280,
+      "ancho": 480,
+      "en": -1,
+      "texto": [
+       "LONDRES · LA ROYAL SOCIETY",
+       "LO HACE MIEMBRO"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
+      "id": "REG46",
+      "tipo": "tira",
+      "x": 10830,
+      "y": 560,
+      "ancho": 380,
+      "en": -1,
+      "texto": "VUELVE A ESPAÑA EN 1746",
+      "tam": 28,
+      "rot": 1,
+      "ref": "Q, P. 66",
+      "atenua": [
+       [
+        -1,
+        102.83
+       ]
+      ]
+     },
+     {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10660,
-      "y": 1340,
+      "x": 10120,
+      "y": 1400,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -28636,7 +30649,7 @@
       "id": "V_BOCA",
       "tipo": "ventana",
       "x": 12462,
-      "y": 1560,
+      "y": 1660,
       "ancho": 640,
       "en": -1,
       "pie": "DE LA MINA AL ALMACÉN DEL REY",
@@ -28668,7 +30681,7 @@
       "id": "V_INGENIO",
       "tipo": "ventana",
       "x": 13182,
-      "y": 1560,
+      "y": 1660,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 1 Y 2 · MOLER Y MEZCLAR",
@@ -28732,7 +30745,7 @@
       "id": "V_FUNDICION",
       "tipo": "ventana",
       "x": 12462,
-      "y": 2030,
+      "y": 2110,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR",
@@ -28764,7 +30777,7 @@
       "id": "MINEROS",
       "tipo": "ficha",
       "x": 13212,
-      "y": 1970,
+      "y": 2010,
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
@@ -30454,19 +32467,18 @@
      {
       "de": [
        13428,
-       1970
+       1995
       ],
       "a": [
        13628,
-       1970
+       1982
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.68,
-      "aleja": 30
+      "pos": 0.68
      },
      {
       "de": [
@@ -30688,7 +32700,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 712.367
+    "derivaFase": 766.3
    },
    "audio": {
     "musica": [
@@ -31061,7 +33073,7 @@
        ],
        "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
        "fuente": "Quiroz p. 65",
-       "rotulo": "PARTEN DE REGRESO"
+       "rotulo": "BARCOS SEPARADOS · CAPTURAN A ULLOA"
       },
       {
        "id": "h-discurso-1749",
@@ -32185,16 +34197,14 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 950,
+      "y": 910,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
-      "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA",
       "tam": 28,
       "rot": -1,
-      "ref": "Q, P. 59",
-      "alto": 290,
+      "alto": 177,
       "atenua": [
        [
         -1,
@@ -32209,14 +34219,13 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
-      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "ref": "Q, P. 72",
-      "alto": 230,
+      "alto": 219,
       "atenua": [
        [
         -1,
@@ -32287,21 +34296,93 @@
       ]
      },
      {
-      "id": "ACTA_VEGA",
-      "tipo": "ficha",
-      "x": 11790,
-      "y": 980,
-      "ancho": 340,
+      "id": "LEG1",
+      "tipo": "recorte",
+      "x": 11630,
+      "y": 820,
+      "ancho": 150,
       "en": -1,
-      "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
-      "texto": [
-       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
-       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -6,
+      "desde": [
+       -200,
+       0
       ],
-      "sub": "GOBERNADOR INTERINO · 1755-1758",
-      "tam": 28,
-      "rot": -1,
-      "alto": 322,
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "LEG2",
+      "tipo": "recorte",
+      "x": 11770,
+      "y": 905,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": 4,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "LEG3",
+      "tipo": "recorte",
+      "x": 11870,
+      "y": 910,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -2,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "V_REGALOS",
+      "tipo": "ventana",
+      "x": 13020,
+      "y": 1220,
+      "ancho": 640,
+      "en": -1,
+      "pie": "REGALOS A LAS ALTAS AUTORIDADES",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REGALOS.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
       "atenua": [
        [
         -1,
@@ -32373,13 +34454,52 @@
       ]
      },
      {
-      "id": "BARCO44",
-      "tipo": "recorte",
+      "id": "OCT44",
+      "tipo": "tira",
       "x": 10590,
-      "y": 710,
-      "ancho": 200,
+      "y": 470,
+      "ancho": 420,
+      "en": -1,
+      "texto": "OCTUBRE DE 1744 · BARCOS SEPARADOS",
+      "tam": 28,
+      "rot": -1,
+      "ref": "Q, P. 65",
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "NAVJ",
+      "tipo": "recorte",
+      "x": 10380,
+      "y": 650,
+      "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/barcos/fragata-de-popa.png",
+      "prop": 1.572,
+      "desde": [
+       -260,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "NAVU",
+      "tipo": "recorte",
+      "x": 10680,
+      "y": 700,
+      "ancho": 240,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/barcos/navio-frances.png",
+      "prop": 0.818,
       "desde": [
        260,
        0
@@ -32392,10 +34512,141 @@
       ]
      },
      {
+      "id": "JJ44",
+      "tipo": "foto",
+      "x": 10390,
+      "y": 960,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
+      "pie": "JUAN",
+      "bando": "denuncio",
+      "rot": 2,
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "LLEGO",
+      "tipo": "tira",
+      "x": 10500,
+      "y": 1140,
+      "ancho": 380,
+      "en": -1,
+      "texto": "LLEGÓ SIN PROBLEMAS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "CAPT",
+      "tipo": "tira",
+      "x": 11000,
+      "y": 1080,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "CAPTURADO POR LA MARINA BRITÁNICA",
+       "EL BARCO FRANCÉS DE ULLOA"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "PAPELES",
+      "tipo": "recorte",
+      "x": 10620,
+      "y": 780,
+      "ancho": 110,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/pliego-lacrado.png",
+      "prop": 0.841,
+      "rot": -8,
+      "desde": [
+       0,
+       -180
+      ],
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "MAR44",
+      "tipo": "tira",
+      "x": 10760,
+      "y": 1230,
+      "ancho": 480,
+      "en": -1,
+      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "LOND",
+      "tipo": "tira",
+      "x": 11050,
+      "y": 280,
+      "ancho": 480,
+      "en": -1,
+      "texto": [
+       "LONDRES · LA ROYAL SOCIETY",
+       "LO HACE MIEMBRO"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
+      "id": "REG46",
+      "tipo": "tira",
+      "x": 10830,
+      "y": 560,
+      "ancho": 380,
+      "en": -1,
+      "texto": "VUELVE A ESPAÑA EN 1746",
+      "tam": 28,
+      "rot": 1,
+      "ref": "Q, P. 66",
+      "atenua": [
+       [
+        -1,
+        128.49
+       ]
+      ]
+     },
+     {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10660,
-      "y": 1340,
+      "x": 10120,
+      "y": 1400,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -33362,7 +35613,7 @@
       "id": "V_BOCA",
       "tipo": "ventana",
       "x": 12462,
-      "y": 1560,
+      "y": 1660,
       "ancho": 640,
       "en": -1,
       "pie": "DE LA MINA AL ALMACÉN DEL REY",
@@ -33394,7 +35645,7 @@
       "id": "V_INGENIO",
       "tipo": "ventana",
       "x": 13182,
-      "y": 1560,
+      "y": 1660,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 1 Y 2 · MOLER Y MEZCLAR",
@@ -33458,7 +35709,7 @@
       "id": "V_FUNDICION",
       "tipo": "ventana",
       "x": 12462,
-      "y": 2030,
+      "y": 2110,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR",
@@ -33490,7 +35741,7 @@
       "id": "MINEROS",
       "tipo": "ficha",
       "x": 13212,
-      "y": 1970,
+      "y": 2010,
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
@@ -35446,19 +37697,18 @@
      {
       "de": [
        13428,
-       1970
+       1995
       ],
       "a": [
        13628,
-       1970
+       1982
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.68,
-      "aleja": 30
+      "pos": 0.68
      },
      {
       "de": [
@@ -36863,7 +39113,7 @@
       "caja": true
      }
     ],
-    "derivaFase": 814.2,
+    "derivaFase": 868.133,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -37305,7 +39555,7 @@
        ],
        "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
        "fuente": "Quiroz p. 65",
-       "rotulo": "PARTEN DE REGRESO"
+       "rotulo": "BARCOS SEPARADOS · CAPTURAN A ULLOA"
       },
       {
        "id": "h-discurso-1749",
@@ -38209,16 +40459,14 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 950,
+      "y": 910,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
-      "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA",
       "tam": 28,
       "rot": -1,
-      "ref": "Q, P. 59",
-      "alto": 290,
+      "alto": 177,
       "atenua": [
        [
         0.05,
@@ -38233,14 +40481,13 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
-      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "ref": "Q, P. 72",
-      "alto": 230,
+      "alto": 219,
       "atenua": [
        [
         0.05,
@@ -38311,21 +40558,93 @@
       ]
      },
      {
-      "id": "ACTA_VEGA",
-      "tipo": "ficha",
-      "x": 11790,
-      "y": 980,
-      "ancho": 340,
+      "id": "LEG1",
+      "tipo": "recorte",
+      "x": 11630,
+      "y": 820,
+      "ancho": 150,
       "en": -1,
-      "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
-      "texto": [
-       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
-       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -6,
+      "desde": [
+       -200,
+       0
       ],
-      "sub": "GOBERNADOR INTERINO · 1755-1758",
-      "tam": 28,
-      "rot": -1,
-      "alto": 322,
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "LEG2",
+      "tipo": "recorte",
+      "x": 11770,
+      "y": 905,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": 4,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "LEG3",
+      "tipo": "recorte",
+      "x": 11870,
+      "y": 910,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -2,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "V_REGALOS",
+      "tipo": "ventana",
+      "x": 13020,
+      "y": 1220,
+      "ancho": 640,
+      "en": -1,
+      "pie": "REGALOS A LAS ALTAS AUTORIDADES",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REGALOS.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
       "atenua": [
        [
         0.05,
@@ -38397,13 +40716,52 @@
       ]
      },
      {
-      "id": "BARCO44",
-      "tipo": "recorte",
+      "id": "OCT44",
+      "tipo": "tira",
       "x": 10590,
-      "y": 710,
-      "ancho": 200,
+      "y": 470,
+      "ancho": 420,
+      "en": -1,
+      "texto": "OCTUBRE DE 1744 · BARCOS SEPARADOS",
+      "tam": 28,
+      "rot": -1,
+      "ref": "Q, P. 65",
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "NAVJ",
+      "tipo": "recorte",
+      "x": 10380,
+      "y": 650,
+      "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/barcos/fragata-de-popa.png",
+      "prop": 1.572,
+      "desde": [
+       -260,
+       0
+      ],
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "NAVU",
+      "tipo": "recorte",
+      "x": 10680,
+      "y": 700,
+      "ancho": 240,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/barcos/navio-frances.png",
+      "prop": 0.818,
       "desde": [
        260,
        0
@@ -38416,10 +40774,141 @@
       ]
      },
      {
+      "id": "JJ44",
+      "tipo": "foto",
+      "x": 10390,
+      "y": 960,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
+      "pie": "JUAN",
+      "bando": "denuncio",
+      "rot": 2,
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "LLEGO",
+      "tipo": "tira",
+      "x": 10500,
+      "y": 1140,
+      "ancho": 380,
+      "en": -1,
+      "texto": "LLEGÓ SIN PROBLEMAS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "CAPT",
+      "tipo": "tira",
+      "x": 11000,
+      "y": 1080,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "CAPTURADO POR LA MARINA BRITÁNICA",
+       "EL BARCO FRANCÉS DE ULLOA"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "PAPELES",
+      "tipo": "recorte",
+      "x": 10620,
+      "y": 780,
+      "ancho": 110,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/pliego-lacrado.png",
+      "prop": 0.841,
+      "rot": -8,
+      "desde": [
+       0,
+       -180
+      ],
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "MAR44",
+      "tipo": "tira",
+      "x": 10760,
+      "y": 1230,
+      "ancho": 480,
+      "en": -1,
+      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "LOND",
+      "tipo": "tira",
+      "x": 11050,
+      "y": 280,
+      "ancho": 480,
+      "en": -1,
+      "texto": [
+       "LONDRES · LA ROYAL SOCIETY",
+       "LO HACE MIEMBRO"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
+      "id": "REG46",
+      "tipo": "tira",
+      "x": 10830,
+      "y": 560,
+      "ancho": 380,
+      "en": -1,
+      "texto": "VUELVE A ESPAÑA EN 1746",
+      "tam": 28,
+      "rot": 1,
+      "ref": "Q, P. 66",
+      "atenua": [
+       [
+        0.05,
+        110.57
+       ]
+      ]
+     },
+     {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10660,
-      "y": 1340,
+      "x": 10120,
+      "y": 1400,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -39380,7 +41869,7 @@
       "id": "V_BOCA",
       "tipo": "ventana",
       "x": 12462,
-      "y": 1560,
+      "y": 1660,
       "ancho": 640,
       "en": -1,
       "pie": "DE LA MINA AL ALMACÉN DEL REY",
@@ -39412,7 +41901,7 @@
       "id": "V_INGENIO",
       "tipo": "ventana",
       "x": 13182,
-      "y": 1560,
+      "y": 1660,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 1 Y 2 · MOLER Y MEZCLAR",
@@ -39476,7 +41965,7 @@
       "id": "V_FUNDICION",
       "tipo": "ventana",
       "x": 12462,
-      "y": 2030,
+      "y": 2110,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR",
@@ -39508,7 +41997,7 @@
       "id": "MINEROS",
       "tipo": "ficha",
       "x": 13212,
-      "y": 1970,
+      "y": 2010,
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
@@ -42379,19 +44868,18 @@
      {
       "de": [
        13428,
-       1970
+       1995
       ],
       "a": [
        13628,
-       1970
+       1982
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.68,
-      "aleja": 30
+      "pos": 0.68
      },
      {
       "de": [
@@ -42596,7 +45084,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 941.7
+    "derivaFase": 995.633
    },
    "audio": {
     "musica": [
@@ -42948,7 +45436,7 @@
        ],
        "ancla_voz": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
        "fuente": "Quiroz p. 65",
-       "rotulo": "PARTEN DE REGRESO"
+       "rotulo": "BARCOS SEPARADOS · CAPTURAN A ULLOA"
       },
       {
        "id": "h-discurso-1749",
@@ -44107,16 +46595,14 @@
       "id": "LIBRO",
       "tipo": "ficha",
       "x": 11140,
-      "y": 950,
+      "y": 910,
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
-      "sub": "EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA",
       "tam": 28,
       "rot": -1,
-      "ref": "Q, P. 59",
-      "alto": 290,
+      "alto": 177,
       "atenua": [
        [
         -1,
@@ -44131,14 +46617,13 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?",
-      "texto": "SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "ref": "Q, P. 72",
-      "alto": 230,
+      "alto": 219,
       "atenua": [
        [
         -1,
@@ -44209,21 +46694,93 @@
       ]
      },
      {
-      "id": "ACTA_VEGA",
-      "tipo": "ficha",
-      "x": 11790,
-      "y": 980,
-      "ancho": 340,
+      "id": "LEG1",
+      "tipo": "recorte",
+      "x": 11630,
+      "y": 820,
+      "ancho": 150,
       "en": -1,
-      "titulo": "ACTA · PABLO DE LA VEGA Y BÁRCENA",
-      "texto": [
-       "QUÉ HIZO: NO ENTREGÓ LAS CUENTAS",
-       "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -6,
+      "desde": [
+       -200,
+       0
       ],
-      "sub": "GOBERNADOR INTERINO · 1755-1758",
-      "tam": 28,
-      "rot": -1,
-      "alto": 322,
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "LEG2",
+      "tipo": "recorte",
+      "x": 11770,
+      "y": 905,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": 4,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "LEG3",
+      "tipo": "recorte",
+      "x": 11870,
+      "y": 910,
+      "ancho": 150,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/legajo-secuestro.png",
+      "prop": 1.246,
+      "rot": -2,
+      "desde": [
+       -200,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "V_REGALOS",
+      "tipo": "ventana",
+      "x": 13020,
+      "y": 1220,
+      "ancho": 640,
+      "en": -1,
+      "pie": "REGALOS A LAS ALTAS AUTORIDADES",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_REGALOS.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
       "atenua": [
        [
         -1,
@@ -44295,13 +46852,52 @@
       ]
      },
      {
-      "id": "BARCO44",
-      "tipo": "recorte",
+      "id": "OCT44",
+      "tipo": "tira",
       "x": 10590,
-      "y": 710,
-      "ancho": 200,
+      "y": 470,
+      "ancho": 420,
+      "en": -1,
+      "texto": "OCTUBRE DE 1744 · BARCOS SEPARADOS",
+      "tam": 28,
+      "rot": -1,
+      "ref": "Q, P. 65",
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "NAVJ",
+      "tipo": "recorte",
+      "x": 10380,
+      "y": 650,
+      "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/barcos/fragata-de-popa.png",
+      "prop": 1.572,
+      "desde": [
+       -260,
+       0
+      ],
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "NAVU",
+      "tipo": "recorte",
+      "x": 10680,
+      "y": 700,
+      "ancho": 240,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/barcos/navio-frances.png",
+      "prop": 0.818,
       "desde": [
        260,
        0
@@ -44314,10 +46910,141 @@
       ]
      },
      {
+      "id": "JJ44",
+      "tipo": "foto",
+      "x": 10390,
+      "y": 960,
+      "ancho": 150,
+      "en": -1,
+      "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-jorge-juan.png",
+      "pie": "JUAN",
+      "bando": "denuncio",
+      "rot": 2,
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "LLEGO",
+      "tipo": "tira",
+      "x": 10500,
+      "y": 1140,
+      "ancho": 380,
+      "en": -1,
+      "texto": "LLEGÓ SIN PROBLEMAS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "CAPT",
+      "tipo": "tira",
+      "x": 11000,
+      "y": 1080,
+      "ancho": 520,
+      "en": -1,
+      "texto": [
+       "CAPTURADO POR LA MARINA BRITÁNICA",
+       "EL BARCO FRANCÉS DE ULLOA"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "PAPELES",
+      "tipo": "recorte",
+      "x": 10620,
+      "y": 780,
+      "ancho": 110,
+      "en": -1,
+      "src": "compartido/imagenes/expediente/recortes/pliego-lacrado.png",
+      "prop": 0.841,
+      "rot": -8,
+      "desde": [
+       0,
+       -180
+      ],
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "MAR44",
+      "tipo": "tira",
+      "x": 10760,
+      "y": 1230,
+      "ancho": 480,
+      "en": -1,
+      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "tam": 28,
+      "rot": 1,
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "LOND",
+      "tipo": "tira",
+      "x": 11050,
+      "y": 280,
+      "ancho": 480,
+      "en": -1,
+      "texto": [
+       "LONDRES · LA ROYAL SOCIETY",
+       "LO HACE MIEMBRO"
+      ],
+      "tam": 28,
+      "rot": -1,
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
+      "id": "REG46",
+      "tipo": "tira",
+      "x": 10830,
+      "y": 560,
+      "ancho": 380,
+      "en": -1,
+      "texto": "VUELVE A ESPAÑA EN 1746",
+      "tam": 28,
+      "rot": 1,
+      "ref": "Q, P. 66",
+      "atenua": [
+       [
+        -1,
+        136.23
+       ]
+      ]
+     },
+     {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10660,
-      "y": 1340,
+      "x": 10120,
+      "y": 1400,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -45284,7 +48011,7 @@
       "id": "V_BOCA",
       "tipo": "ventana",
       "x": 12462,
-      "y": 1560,
+      "y": 1660,
       "ancho": 640,
       "en": -1,
       "pie": "DE LA MINA AL ALMACÉN DEL REY",
@@ -45316,7 +48043,7 @@
       "id": "V_INGENIO",
       "tipo": "ventana",
       "x": 13182,
-      "y": 1560,
+      "y": 1660,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 1 Y 2 · MOLER Y MEZCLAR",
@@ -45380,7 +48107,7 @@
       "id": "V_FUNDICION",
       "tipo": "ventana",
       "x": 12462,
-      "y": 2030,
+      "y": 2110,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR",
@@ -45412,7 +48139,7 @@
       "id": "MINEROS",
       "tipo": "ficha",
       "x": 13212,
-      "y": 1970,
+      "y": 2010,
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
@@ -48021,19 +50748,18 @@
      {
       "de": [
        13428,
-       1970
+       1995
       ],
       "a": [
        13628,
-       1970
+       1982
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.68,
-      "aleja": 30
+      "pos": 0.68
      },
      {
       "de": [
@@ -48890,7 +51616,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 1051.3,
+    "derivaFase": 1105.233,
     "encima": {
      "fondo": "transparent",
      "capas": [

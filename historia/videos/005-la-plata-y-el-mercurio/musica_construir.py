@@ -88,9 +88,9 @@ PLAN, MOTIVO, ESTADO = {}, {}, {}
 LIBRES = {}  # escena → ventanas donde la música sube sin tope (si no está, los respiros de montaje y lo de antes y después de la voz)
 CONT = {}   # lo que sigue de largo por un corte: (pista, stems, segundo de pista que suena en el segundo 0 de la escena siguiente)
 
-# ESC 0 · ausente hasta la pregunta; el pedal entra con el final de la pregunta («eran los corruptos?»); sale antes del corte (puente s00 → s01)
+# ESC 0 · ausente hasta la pregunta; el pedal entra con el final de la pregunta («durante el virreinato?»); sale antes del corte (puente s00 → s01)
 s = "s00"
-q = W(s, "eran los corruptos")
+q = W(s, "durante el virreinato")   # v6.2 (H1): el final de la pregunta nueva; antes «eran los corruptos»
 r0 = R(s, 0)
 fin = F(s, "De cada persona de esta historia").get("hasta")
 t_ped = 20.8                                  # el pedal de ep1-tension (stem «Keyboard») empieza a sonar en el segundo 21,0 de la pista

@@ -978,3 +978,20 @@ Los ambientes se reescribieron como bucles sin costura (cola fundida sobre la ca
 
 Sigue sonando, además, la «carpeta» de la biblioteca del canal (`sfx/carpeta`, de ElevenLabs, elegida por Gerson el
 2026-11-10; ver `scripts/generar_audio.py`, `DE_ELEVENLABS`) en s03, s06 y s08: no hay carpeta en la biblioteca de Higgsfield.
+
+## Manuscrito v6.2 (5 de diciembre de 2026): segunda ronda de apuntes de Gerson (H1 a H7) · ESC 0 y ESC 1
+
+Texto en `guion-v6.md` (v6.2); lo aplicado en pantalla, en `revision_gerson_2026-12-05b_aplicada.md`.
+
+| Dato | Dónde | Cita | Página | Fuente |
+|---|---|---|---|---|
+| Las más altas autoridades recibían de regalo barras de plata el día de su santo (ESC 0, ventana `V_REGALOS`) | voz y pantalla (`REGALO: BARRAS DE PLATA` · `EL DÍA DE SU SANTO` · `LAS MÁS ALTAS AUTORIDADES`) | «las más altas autoridades permitían tal desmesurada e ilícita ganancia, pues recibían regalos en la forma de barras de plata por el día de su santo» | 85 | [Q] |
+| Lo que Ulloa dice de Vega: la mina se explotaba sin cuidar su derrumbe; la venta del mercurio, negocio privado; fraudes en las cuentas del tesoro (campos del acta de Vega) | voz y acta (`QUÉ HIZO · LA MINA`, `QUÉ HIZO · EL MERCURIO`, `A QUIÉN PERJUDICÓ`) | «Según Ulloa, citando lo que consideraba era la confesión de parte de Vega, la mina de Huancavelica se explotaba sin preocupación alguna por su derrumbe; la contabilidad y tesoro real quedó a merced de los fraudes […]; el monopolio de la compra y distribución del mercurio se convirtió en objeto de utilidad privada» | 85 | [Q] |
+| Qué le pasó a Vega: el libro no lo cuenta (sello `EL LIBRO NO LO CUENTA`) | voz y acta | No consta en el texto del libro (pp. 84-86 y nn. 59-60). Es un hueco del registro, no una afirmación de impunidad | 84-86, nn. 59-60 | [Q] (ausencia) |
+| Regreso a España en octubre de 1744, en barcos separados «para disminuir el riesgo de perder esta preciosa información» (ESC 1; ficha `OCTUBRE DE 1744 · BARCOS SEPARADOS`) | voz y pantalla | «Ulloa y Juan regresaron por separado a España en octubre de 1744 para disminuir el riesgo de perder esta preciosa información» | 65 | [Q] |
+| Juan llegó sin problemas (`LLEGÓ SIN PROBLEMAS`) | voz y pantalla | El libro dice que Juan llegó sin contratiempos; la voz lo resume | 65 | [Q] |
+| La marina británica captura el navío francés en que viajaba Ulloa; él echa por la borda los papeles confidenciales antes de ser apresado (`CAPTURADO POR LA MARINA BRITÁNICA`, `ECHÓ AL MAR LOS PAPELES SECRETOS`) | voz y pantalla | «la marina británica capturó el navío francés en el cual viajaba Ulloa. Antes de ser aprehendido, Ulloa echó por la borda los papeles confidenciales» | 65 | [Q] |
+| Buen trato en Boston y Londres; la Royal Society lo incorpora como miembro; regresa a España en julio de 1746 (`LONDRES · LA ROYAL SOCIETY LO HACE MIEMBRO`, `VUELVE A ESPAÑA EN 1746`) | voz y pantalla (la voz no dice 1746: lo trae la pantalla) | «buen trato en Boston y Londres de parte de las autoridades navales británicas y de la Royal Society, que lo incorporó como miembro. Regresó sano y salvo a España en julio de 1746» | 66 | [Q] |
+| «La sociedad científica inglesa» | voz | Glosa nuestra de «Royal Society» | — | [INF] |
+| Imágenes de los barcos del regreso: sin bandera. El barco de Juan es un recorte neutro (`fragata-de-popa.png`); el de Ulloa, el navío francés del banco (`navio-frances.png`). El buque británico de 1825 NO se usa: es de otra época y de otro hecho | pantalla | — | — | [Recurso propio, `planos_v4.md`] |
+| Mapa de la ESC 0 y de la ESC 1 (Quito, Lima y Huancavelica marcados; sin el pie en pantalla) | pantalla | Mapa ilustrado `mapa-virreinato-peru.jpg` (Higgsfield, imagen a imagen sobre una base propia). **Atribución, que ya no va en la imagen:** costa de Natural Earth 1:50m vía el paquete `world-atlas` (dominio público), sin fronteras. Posiciones orientativas de los lugares (lon/lat de `riel_piezas` y de `animatic_escenas.py`) | — | [Recurso propio] |

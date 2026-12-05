@@ -39,7 +39,7 @@ from riel_lib import AQUI, FALTAN, MARCO, Episodio, X, borde, caja, encuadre, re
 # ───────── respiros de montaje (guion-v4, bloques «Aire»): (frase después de la cual va, segundos) ─────────
 RESP = {
     "s00": [(3, 3.0)],                                   # la pregunta sola; debajo se traza el riel
-    "s01": [(0, 2.0), (3, 4.0)],                         # viaje 1758 → 1735; la ruta y los papeles al mar
+    "s01": [(0, 2.0)],                                   # viaje 1758 → 1735 (v6.2, H4: el regreso de 1744 ya tiene voz y no necesita respiro)
     "s02": [(0, 3.0), (7, 1.5)],                         # viaje 1749 → 1633; el sillón vacío y el cuervo
     "s03": [(5, 4.5), (6, 2.6), (10, 14.0)],              # los barcos y la lancha; el gato del negocio redondo; el acta de Castelldosrius
     "s04": [(3, 2.0), (4, 4.5), (5, 2.0), (9, 2.0)],     # doble cuenta; las monedas por una mula; 1560; Guamán Poma
@@ -66,7 +66,7 @@ RIEL = {
     "h-separado-1709": {"rotulo": "SEPARADO DEL CARGO · MUERE EN 1710"}, "h-oficial-1711": {"rotulo": "UN OFICIAL DENUNCIA Y PIERDE SU PUESTO", "bando": "denuncio"},
     "h-residencia-1717": {"rotulo": "SU RESIDENCIA: SIN PENA"}, "h-corruptela-1729": {"rotulo": "«CORRUPTELA», EN EL DICCIONARIO"},
     "h-mision-1735": {"rotulo": "FELIPE V LOS MANDA A QUITO"}, "h-viaje-1736": {"barra": "EL VIAJE · 1736-1744", "fila": 1},
-    "h-papeles-1744": {"rotulo": "PARTEN DE REGRESO"}, "h-discurso-1749": {"rotulo": "EL INFORME SECRETO", "bando": "denuncio"},
+    "h-papeles-1744": {"rotulo": "BARCOS SEPARADOS · CAPTURAN A ULLOA"}, "h-discurso-1749": {"rotulo": "EL INFORME SECRETO", "bando": "denuncio"},
     "h-vega-1755": {"rotulo": "VEGA, GOBERNADOR INTERINO", "barra": "VEGA", "fila": 1, "bando": "investigado"},
     "h-monopolio-1758": {"rotulo": "EL MERCURIO, MONOPOLIO DEL REY"}, "h-pina-fraude-1758": {"rotulo": "PLATA PIÑA SIN QUINTAR"},
     "h-ulloa-llega-1758": {"rotulo": "ULLOA LLEGA A HUANCAVELICA", "barra": "ULLOA, GOBERNADOR · 1758-1764", "fila": 1, "bando": "denuncio"},

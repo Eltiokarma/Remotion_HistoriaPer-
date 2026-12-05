@@ -272,9 +272,9 @@ Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, y
 
 Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año. [PAUSA 0,8s] Un trabajador libre de la mina recibía unos doscientos. [PAUSA 1,5s]
 
-Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú. [PAUSA 0,8s] Para responder esa pregunta, aquí se abren varios expedientes. [PAUSA 0,5s] De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó. [PAUSA 1s]
+Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú. [PAUSA 0,8s] Para responder esa pregunta, aquí se abren varios expedientes. [PAUSA 0,5s] De cada persona de esta historia vamos a anotar qué hizo, cuánto dinero se llevó y qué le pasó. [PAUSA 1s]
 
-El primero es el de Vega. [PAUSA 0,6s] Qué hizo: según Ulloa, en su gobierno la mina se explotaba sin cuidar que se derrumbara, y la venta del mercurio se volvió un negocio privado. [PAUSA 0,6s] A quién perjudicó: al rey, con fraudes en las cuentas de su tesoro. [PAUSA 0,6s] Qué le pasó: el libro no lo cuenta. [PAUSA 0,8s] Sí cuenta por qué se permitían esas ganancias: las más altas autoridades recibían de regalo barras de plata el día de su santo. [PAUSA 1,5s]
+El primero es el de Vega. [PAUSA 0,6s] Qué hizo: según Ulloa, en su gobierno la mina se explotaba sin cuidar que se derrumbara, y la venta del mercurio se volvió un negocio privado. [PAUSA 0,6s] Cuánto dinero se llevó: más de treinta mil pesos al año, según Ulloa. [PAUSA 0,6s] Qué le pasó: el libro no lo cuenta. [PAUSA 0,8s] Sí cuenta por qué se permitían esas ganancias: las más altas autoridades recibían de regalo barras de plata el día de su santo. [PAUSA 1,5s]
 
 **Voz v4:** **cambia** (13 frases; la v3 tenía 12). Una frase nueva, la 11: «Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú.» Las otras doce, iguales. Por qué: quien llega del Prólogo oye que esto es lo que se le prometió, y quien llega de la calle se entera de que hay un libro y un autor antes de que aparezca el corcho. Va **después** del gancho y de la pregunta: los primeros diez segundos no se tocan.
 
@@ -308,10 +308,10 @@ El primero es el de Vega. [PAUSA 0,6s] Qué hizo: según Ulloa, en su gobierno l
 | «Para responder esa pregunta» | Ficha del corcho `¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?` / `DURANTE EL VIRREINATO` / `LA PREGUNTA DEL EXPEDIENTE` (v6.2, H1) | — |
 | «aquí se abren varios expedientes» (v6.2, H2) | Ulloa y Vega sobre su año y **tres legajos apilados** (`legajo-secuestro.png`, uno tras otro): son varios y el de Vega va primero | DIRECCION §1 |
 | «El primero es el de Vega» (v6.2, H2) | La flecha de **denuncia** de Ulloa a Vega: `LO DENUNCIA`. Tira `EXPEDIENTE`… (el legajo de Vega, primero) | Q, p. 85 y n. 59 |
-| «vamos a anotar qué hizo, a quién perjudicó y qué le pasó» (G4) | Pantalla negra con las tres preguntas, una por palabra (sin acta vacía) | DIRECCION §3 |
+| «vamos a anotar qué hizo, cuánto dinero se llevó y qué le pasó» (G4) | Pantalla negra con las tres preguntas, una por palabra (sin acta vacía) | DIRECCION §3 |
 | «Qué hizo: según Ulloa, en su gobierno la mina se explotaba sin cuidar que se derrumbara…» (v6.2, H2) | **Acta de Pablo de la Vega y Bárcena** a cuadro, que se llena campo por campo con la voz: `QUÉ HIZO · LA MINA` (`LA EXPLOTÓ SIN CUIDAR QUE SE DERRUMBARA`) y, con «y la venta del mercurio», `QUÉ HIZO · EL MERCURIO` (`SU VENTA SE VOLVIÓ UN NEGOCIO PRIVADO`); `SEGÚN ULLOA` | Q, p. 85 |
-| «A quién perjudicó: al rey, con fraudes en las cuentas de su tesoro» | `A QUIÉN PERJUDICÓ` · `AL REY: FRAUDES EN LAS CUENTAS DE SU TESORO` | Q, p. 85 |
-| «Qué le pasó: el libro no lo cuenta» | Cae el sello (hueco del registro) `EL LIBRO NO LO CUENTA` | Q, pp. 84-86 y nn. 59-60 |
+| «Cuánto dinero se llevó: más de treinta mil pesos al año, según Ulloa» | `CUÁNTO DINERO SE LLEVÓ` · `MÁS DE 30 000 PESOS AL AÑO · SEGÚN ULLOA` | Q, p. 85 y n. 59 |
+| «Qué le pasó: el libro no lo cuenta» | Campo `QUÉ LE PASÓ` · `EL LIBRO NO LO CUENTA`; cae el sello hueco `SIN DATO EN EL LIBRO` | Q, pp. 84-86 y nn. 59-60 |
 | «Sí cuenta por qué se permitían esas ganancias: las más altas autoridades recibían de regalo barras de plata el día de su santo» | Ventana `V_REGALOS`: arriba, dos siluetas (`LAS MÁS ALTAS AUTORIDADES`); abajo, el cajón de barras (`REGALO: BARRAS DE PLATA`) **sube** hacia ellas, `EL DÍA DE SU SANTO`. Primera respuesta a «hasta qué nivel». **Mascota 2** al volver al corcho | Q, p. 85 |
 
 **Aire:**
@@ -780,7 +780,7 @@ Los castigos claros que cuenta el libro cayeron sobre funcionarios medianos, o s
 
 En mil setecientos ochenta y seis, una parte de la mina de Huancavelica se vino abajo. [PAUSA 0,5s] Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer. [PAUSA 1,5s]
 
-Entonces, ¿quién podía pararlo? [PAUSA 0,5s] Ulloa perdió, Túpac Amaru fue ejecutado y los reformadores fueron relevados. [PAUSA 0,5s] Alfonso Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció». [PAUSA 2,5s]
+Entonces, ¿hasta dónde había llegado? [PAUSA 0,5s] Ulloa perdió, Túpac Amaru fue ejecutado y los reformadores fueron relevados. [PAUSA 0,5s] Alfonso Quiroz lo dice así: «A pesar de serios intentos por efectuar reformas, la corrupción profundamente arraigada venció». [PAUSA 2,5s]
 
 **Voz v4:** **igual** (`voz/s08.mp3`, 17 frases, la toma del A3).
 

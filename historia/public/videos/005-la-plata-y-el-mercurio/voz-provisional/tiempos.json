@@ -63,7 +63,7 @@
     "hasta": 64.55
    },
    {
-    "texto": "De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó.",
+    "texto": "De cada persona de esta historia vamos a anotar qué hizo, cuánto dinero se llevó y qué le pasó.",
     "desde": 65.05,
     "hasta": 70.13
    },
@@ -78,7 +78,7 @@
     "hasta": 80.69
    },
    {
-    "texto": "A quién perjudicó: al rey, con fraudes en las cuentas de su tesoro.",
+    "texto": "Cuánto dinero se llevó: más de treinta mil pesos al año, según Ulloa.",
     "desde": 81.29,
     "hasta": 85.01
    },
@@ -820,7 +820,7 @@
    {
     "desde": 99.49,
     "hasta": 101.03,
-    "texto": "Entonces, ¿quién podía pararlo?"
+    "texto": "Entonces, ¿hasta dónde había llegado?"
    },
    {
     "desde": 101.53,

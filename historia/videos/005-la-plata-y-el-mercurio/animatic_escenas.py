@@ -87,8 +87,8 @@ S = Esc("s00", "gancho: Huancavelica, 1758; se abre el expediente", 3,
         "de «llega un gobierno nuevo» a «el que llegó a limpiar es el acusado, y se abre un expediente para saber qué le pasó a cada uno»",
         "yuxtaposición: 30 000 pesos del interino junto a los 200 del trabajador libre. El episodio abre en el mapa del virreinato: se ubica Huancavelica, cae el medallón de Ulloa "
         "y la cámara entra una sola vez a la villa (nota 1)")
-preg, mar, inte = S.A("Quién podía parar"), S.A("Ulloa era marino"), S.A("mandaba un gobernador interino")
-gan, lib, resp, abre, anota = S.A("más de treinta mil pesos"), S.A("Con este caso"), S.A("Para responder esa pregunta"), S.A("aquí se abre un expediente"), S.A("vamos a anotar")
+preg, mar, inte = S.A("Hasta qué nivel"), S.A("Ulloa era marino"), S.A("mandaba un gobernador interino")
+gan, lib, resp, abre, anota = S.A("más de treinta mil pesos"), S.A("Con este caso"), S.A("Para responder esa pregunta"), S.A("aquí se abren varios expedientes"), S.A("vamos a anotar")
 # nota 1: el mapa; el lugar se enciende con su nombre, el medallón de Ulloa cae a su lado, la pregunta va encima y recién después se entra a la villa
 MAPA = P5 + "mapas/mapa-virreinato-peru.jpg"
 LUG = [{"nombre": "HUANCAVELICA", "lon": -74.97, "lat": -12.79, "en": 0.4, "principal": True, "lado": "abajo", "sub": "LA MINA DE MERCURIO DEL REY"},
@@ -97,12 +97,12 @@ t_zoom = round(mar - 0.25, 2)
 mapa, cam_mapa, t_mapa = PZ.apertura_mapa(LUG, "HUANCAVELICA", t_zoom, 2.3, encuadre=(-92.0, -25.0, -53.0, 4.25), imagen={"src": rec(MAPA), "tam": [3312, 2480]}, w_mapa=2400, en_pantalla=(1040, 600),
                                          titulo="VIRREINATO DEL PERÚ · 1758", t_medallon=S.A("Antonio de Ulloa") + 0.1,
                                          medallon={"src": RT + "medallon-ulloa.png", "rotulo": ["ANTONIO DE ULLOA", "GOBERNADOR · 1758-1764"], "w": 250, "dx": 430, "dy": -230, "lado": "abajo"},
-                                         fuente_mapa="MAPA ILUSTRADO; COSTA SEGÚN NATURAL EARTH · SIN FRONTERAS")
-# la pregunta de la v6.1 (G2): la voz cambió y la pregunta a pantalla oscura lleva el texto nuevo y sus tiempos nuevos (los del A3 en `lugares_a3.json` ya no cuadran con la voz)
-_p0, _p1 = round(S.A("Quién podía parar") - 0.3, 2), round(S.F("eran los corruptos") + 0.6, 2)
+                                         fuente_mapa=None)   # H3: la atribución (Natural Earth, sin fronteras) va a fuentes.md, no en pantalla
+# la pregunta de la v6.2 (H1, 2026-12-05b): «¿Hasta qué nivel había llegado la corrupción durante el virreinato?», en negro total y letra grande (G), con los tiempos de la voz nueva
+_p0, _p1 = round(S.A("Hasta qué nivel") - 0.3, 2), round(S.F("durante el virreinato") + 0.85, 2)
 FIJAS0 = [c for c in EP.fijas("s00") if "Si los que debían" not in json.dumps(c, ensure_ascii=False) and not (c["tipo"] == "velo" and c.get("opacidad") == 0.85)]
 FIJAS0 += [{"tipo": "velo", "color": "#0e0c0a", "w": 2400, "en": _p0, "dura": 0.6, "opacidad": 1, "fija": True, "sale": _p1},
-           {"tipo": "texto", "texto": ["¿Quién podía parar la corrupción", "si quienes debían corregirla eran los corruptos?"], "x": 960, "y": 540, "w": 1500, "en": round(_p0 + 0.3, 2), "size": 50, "color": "papel",
+           {"tipo": "texto", "texto": ["¿Hasta qué nivel había llegado la corrupción", "durante el virreinato?"], "x": 960, "y": 540, "w": 1700, "en": round(_p0 + 0.3, 2), "size": 96, "color": "papel",
             "fuente": "libro", "fija": True, "peso": "solemne", "dura": 0.8, "sale": _p1}]
 S.encima += mapa + [dict(c, respaldo=True) if c["tipo"] != "velo" else dict(c, opacidad=1) for c in FIJAS0]
 S.encima_camara = cam_mapa
@@ -118,7 +118,7 @@ t_150 = max(c["en"] for c in cue if "150 VECES" in json.dumps(c, ensure_ascii=Fa
 # G3 (Gerson, 2026-12-05): la silueta del trabajador libre mira a la izquierda, hacia su barra (voltea=True)
 # tanda 3 (§25.3): el trabajador libre de la mina, con su cobro (ciclo v7 «cobra», una vez), junto a la barra de sus 200 pesos
 cue.append(PZ.figura("trabajador", 1790, 975, 300, S.A("Un trabajador libre"), semilla=2, cps=6, bucle=False, tramo="cobra", z=0.3, voltea=True))
-S.ventana("V_CUENTAS", 1755, 520, "LAS CUENTAS DEL INTERINO", cue, "mandaba un gobernador interino", max(lib - 0.5, t_150 + 2.8), rot="1755-1758 · EL INTERINO")
+S.ventana("V_CUENTAS", 1755, 520, "LAS CUENTAS DEL INTERINO", cue, "mandaba un gobernador interino", max(lib - 0.5, t_150 + 3.0), rot="1755-1758 · EL INTERINO")
 S.hito("h-vega-1755", "mandaba un gobernador interino", barra=1.2)
 # mascota 1 (escalón 1): el cuervo llega volando desde la derecha (mirando hacia donde va: nota 2), aterriza, ladea la cabeza y se lleva UNA moneda
 cx, cy = dentro("V_CUENTAS", 1560, 800)
@@ -128,39 +128,73 @@ S.mascota(1, 1, "el cuervo llega volando al pie de la barra de «más de 30 000 
 S.sfx += [{"en": round(gan + 2.9, 2), "nombre": "tic", "volumen": 0.3}, {"en": round(gan + 3.5, 2), "nombre": "monedas", "volumen": 0.2, "dura": 0.6}]
 # el libro y su autor, en la franja de abajo
 S.pz("QUIROZ", "foto", 1755, -640, YP + 10, 180, "Alfonso Quiroz", src=QUIROZ, origen=1024, pie="QUIROZ", rot=1.5)
-S.pz("LIBRO", "ficha", 1755, -650, 910, 350, "Historia de la corrupción en el Perú", titulo="«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»", texto="ALFONSO W. QUIROZ · HISTORIADOR · 2013", sub="EL CAPÍTULO 1 EMPIEZA EN HUANCAVELICA · P. 59", tam=26, rot=-1)
+S.pz("LIBRO", "ficha", 1755, -650, 910, 350, "Historia de la corrupción en el Perú", titulo="«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»", texto="ALFONSO W. QUIROZ · HISTORIADOR · 2013", tam=26, rot=-1)   # H7 (Gerson, 2026-12-05b): sin «el capítulo 1 empieza en Huancavelica»
 # nota 3: cuando la voz dice «para responder esa pregunta», la pregunta está a cuadro, grande y en foco
-S.pz("PREG", "ficha", 1758, -330, 880, 500, "Para responder esa pregunta", desfase=0.0, titulo="¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?", texto="SI QUIENES DEBÍAN CORREGIRLA ERAN LOS CORRUPTOS", sub="LA PREGUNTA DEL EXPEDIENTE · Q, P. 72",
+S.pz("PREG", "ficha", 1758, -330, 880, 500, "Para responder esa pregunta", desfase=0.0, titulo="¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?", texto="DURANTE EL VIRREINATO", sub="LA PREGUNTA DEL EXPEDIENTE",
      tam=32, filete="#b3261e", rot=-1.5)
 S.plano(resp - 0.1, ["PREG"], emax=1.3, dura=0.9, motivo="«para responder esa pregunta»: la pregunta, sola y en foco (nota 3)")
 # nota 6: Ulloa todavía no lleva sello; se lo ponen el virrey y el fiscal en la ESC 6
-S.pz("ULLOA", "foto", 1758, 60, YP, 210, "aquí se abre un expediente", desfase=0.3, src=RT + "medallon-ulloa.png", pie="ULLOA", bando="denuncio", rot=-1.5)
-S.pz("VEGA", "foto", 1755, 60, YP, 200, "aquí se abre un expediente", desfase=0.45, src=RT + "medallon-silueta-vega.png", pie="VEGA", bando="investigado", segun="SEGÚN ULLOA", rot=2,
+S.pz("ULLOA", "foto", 1758, 60, YP, 210, "aquí se abren varios expedientes", desfase=0.3, src=RT + "medallon-ulloa.png", pie="ULLOA", bando="denuncio", rot=-1.5)
+S.pz("VEGA", "foto", 1755, 60, YP, 200, "aquí se abren varios expedientes", desfase=0.45, src=RT + "medallon-silueta-vega.png", pie="VEGA", bando="investigado", segun="SEGÚN ULLOA", rot=2,
      motivo="el interino ya fue nombrado; se clava cuando se abre el expediente")
-S.plano(abre + 0.2, ["PREG", "ULLOA", "VEGA"], emax=0.95, dura=1.4, peso="solemne", motivo="«aquí se abre un expediente»: de la pregunta a los dos primeros retratos")
+# H2 (Gerson, 2026-12-05b): «aquí se abren varios expedientes»: se ve que son varios (legajos apilados) y el de Vega va primero
+LEG = RC + "legajo-secuestro.png"
+S.pz("LEG1", "recorte", 1755, -120, YP + 190, 150, "varios expedientes", desfase=0.0, src=rec(LEG), prop=prop(LEG), rot=-6, desde=[-200, 0],
+     motivo="el primero de los varios expedientes: el de Vega")
+S.pz("LEG2", "recorte", 1755, -20, YP + 215, 150, "varios expedientes", desfase=0.3, src=rec(LEG), prop=prop(LEG), rot=4, desde=[-200, 0])
+S.pz("LEG3", "recorte", 1755, 80, YP + 240, 150, "varios expedientes", desfase=0.6, src=rec(LEG), prop=prop(LEG), rot=-2, desde=[-200, 0], motivo="el tercer legajo cae con la palabra «expedientes», que la voz dice al final de la frase")
+S.plano(abre + 0.2, ["PREG", "ULLOA", "VEGA", "LEG1", "LEG2", "LEG3"], emax=0.95, dura=1.4, peso="solemne", motivo="«aquí se abren varios expedientes»: los retratos y los legajos apilados")
 # G4 (Gerson, 2026-12-05): las tres preguntas NO van en un acta vacía (guiones sin respuesta = error). Van en pantalla oscura, con letras grandes,
 # cuando la voz las dice: cada una entra con su palabra y todas se van juntas poco después de «qué le pasó». Fija en pantalla (encima de todo).
-PREGUNTAS_EXPEDIENTE = [("¿Qué hizo?", "qué hizo"), ("¿A quién perjudicó?", "a quién perjudicó"), ("¿Qué le pasó?", "qué le pasó")]   # una sola lista: si se saca una, se saca de la voz y de aquí
+PREGUNTAS_EXPEDIENTE = [("¿Qué hizo?", "qué hizo"), ("¿Cuánto dinero se llevó?", "cuánto dinero se llevó"), ("¿Qué le pasó?", "qué le pasó")]   # una sola lista: si se saca una, se saca de la voz y de aquí
 _q0 = S.A(PREGUNTAS_EXPEDIENTE[0][1])
-_negro_a, _negro_b = round(_q0 - 0.45, 2), round(max(S.F(PREGUNTAS_EXPEDIENTE[-1][1]) + 0.9, S.A(PREGUNTAS_EXPEDIENTE[-1][1]) + 2.15), 2)   # cada pregunta se lee 2 s como mínimo
+_negro_a, _negro_b = round(_q0 - 0.45, 2), round(max(S.F(PREGUNTAS_EXPEDIENTE[-1][1]) + 0.35, S.A(PREGUNTAS_EXPEDIENTE[-1][1]) + 2.05), 2)   # cada pregunta se lee 2 s como mínimo (regla del constructor)
 S.encima += [{"tipo": "velo", "color": "#0b0a09", "x": 960, "y": 540, "en": _negro_a, "sale": _negro_b, "entra": "aparece", "dura": 0.4, "fija": True, "opacidad": 1}]
 for _i, (_txt, _anc) in enumerate(PREGUNTAS_EXPEDIENTE):
     S.encima.append({"tipo": "texto", "texto": _txt, "x": 960, "y": 330 + 210 * _i, "w": 1700, "size": 120, "color": "papel", "fuente": "titulo", "fija": True, "en": round(S.A(_anc) - 0.05, 2), "sale": _negro_b,
                      "entra": "crece", "dura": 0.5, "peso": "solemne"})
-# lo que se clava en el corcho mientras dura el negro espera a que se vaya: el acta de Vega, la flecha de la denuncia y el gato
+# lo que se clava en el corcho mientras dura el negro espera a que se vaya
 anota = _negro_b
-# nota 4 (revisada por G4): el acta de Vega lleva solo lo que la voz ya contó (qué hizo); lo que le pasó y a quién perjudicó no está dicho todavía y no se escribe
-S.pz("ACTA_VEGA", "ficha", 1755, 60, 940, 340, "vamos a anotar", en=round(_negro_b + 0.1, 2), titulo="ACTA · PABLO DE LA VEGA Y BÁRCENA", texto=["QUÉ HIZO: NO ENTREGÓ LAS CUENTAS", "SEGÚN ULLOA: GANÓ 30 000 PESOS AL AÑO POR MEDIOS ILÍCITOS"], sub="GOBERNADOR INTERINO · 1755-1758", tam=26, rot=-1,
-     motivo="espera a que se vaya la pantalla oscura de las tres preguntas (G4)")
-S.fl("ULLOA", "VEGA", "denuncia", "LO DENUNCIA", "qué hizo", en=round(_negro_b + 0.3, 2), curva=0.06, lado=1, motivo="espera a que se vaya la pantalla oscura de las tres preguntas (G4)")
+S.fl("ULLOA", "VEGA", "denuncia", "LO DENUNCIA", "El primero es el de Vega", en=round(_negro_b + 0.1, 2), curva=0.06, lado=1, motivo="espera a que se vaya la pantalla oscura de las tres preguntas (G4)")
 S.expresion("ULLOA", "firme"); S.expresion("VEGA", "aferra-papeles")      # §25.1: las caras cambian con la voz
-S.expresion("ULLOA", "senala", "qué hizo", en=round(_negro_b + 0.3, 2)); S.expresion("VEGA", "se-niega", "qué hizo", en=round(_negro_b + 0.7, 2))
-# mascota 2 (escalón 1): el gato entra caminando, se sienta al lado del acta de Vega y la mira; nadie lo tapa (nota 4) y se queda hasta el final (nota 8)
-ca = caja(EP.piezas["ACTA_VEGA"][1])
-gx, gy = ca[0] - ca[2] / 2 - 150, ca[1] + ca[3] / 2 + 30
-S.mascota(2, 1, "el gato entra caminando, se sienta junto al acta de Vega y la mira", "gato", [{"en": anota + 0.4, "x": gx - 330, "y": gy, "pose": "camina", "alto": 240, "opacidad": 0},
-          {"en": anota + 0.45, "dura": 2.0, "x": gx, "y": gy, "pose": "camina", "opacidad": 1}, {"en": anota + 2.5, "x": gx, "y": gy, "pose": "sentado"}], alto=240, z=40, sale=S.fin - 0.25)
-S.plano(S.fin - 3.2, ["VEGA", "ULLOA", "PREG", "ACTA_VEGA", "V_HUANCA"], emax=0.9, dura=2.0, peso="solemne", motivo="cierra la escena: el expediente recién abierto, con su tramo del riel a la vista")
+S.expresion("ULLOA", "senala", "Qué hizo: según Ulloa"); S.expresion("VEGA", "se-niega", "Qué hizo: según Ulloa", en=round(S.A("Qué hizo: según Ulloa") + 0.5, 2))
+# H2: el acta de Vega se llena campo por campo al ritmo de la voz (frases 15 a 17 de la v6.2): qué hizo (mina; mercurio), cuánto dinero se llevó, qué le pasó (el libro no lo cuenta)
+t_ac, t_h1, t_h2 = S.A("El primero es el de Vega"), S.A("Qué hizo: según Ulloa"), S.A("y la venta del mercurio")
+t_pj, t_pa = S.A("Cuánto dinero se llevó: más de"), S.A("Qué le pasó: el libro no lo cuenta")
+f_pa = S.F("el libro no lo cuenta")
+t_ac = max(t_ac + 0.5, _negro_b + 0.15)
+S.acta(t_ac, "investigado", "EP. 1 · SEGÚN ULLOA", RT + "medallon-silueta-vega.png", [("NOMBRE", "PABLO DE LA VEGA Y BÁRCENA"), ("CARGO Y AÑOS", "GOBERNADOR INTERINO · 1755-1758"),
+       ("QUÉ HIZO · LA MINA", "LA EXPLOTÓ SIN CUIDAR QUE SE DERRUMBARA"), ("QUÉ HIZO · EL MERCURIO", "SU VENTA SE VOLVIÓ UN NEGOCIO PRIVADO"),
+       ("CUÁNTO DINERO SE LLEVÓ", "MÁS DE 30 000 PESOS AL AÑO · SEGÚN ULLOA"), ("QUÉ LE PASÓ", "EL LIBRO NO LO CUENTA"), ("FUENTE", "QUIROZ, P. 85")], sello=("SIN DATO EN EL LIBRO", "hueco"))
+_a = S.actas[-1]
+for _c, _t in zip(_a["campos"], [t_ac + 0.2, t_ac + 0.8, t_h1 + 0.1, t_h2 + 0.1, t_pj + 0.1, t_pa + 0.1, t_pa + 0.1]):
+    _c["en"] = round(_t, 2)
+_a["cps"] = 34
+_a["sello"]["en"] = round(t_pa + 1.0, 2)                     # cae con «lo cuenta»
+_a["hasta"] = round(f_pa + 0.85, 2)
+S.cruces[-1]["en"] = round(_a["hasta"] - 0.5, 2)
+S.sfx[-1]["en"] = round(_a["hasta"] - 0.25, 2)
+for _x in S.sfx:
+    if _x.get("nombre") == "sello":
+        _x["en"] = round(_a["sello"]["en"] + 0.3, 2)
+# H2: lo que el libro sí cuenta, y responde «hasta qué nivel»: las más altas autoridades recibían barras de plata de regalo. Una ventana: la plata sube de abajo hacia ellas.
+t_si, t_alt, t_reg, t_bar, t_san = S.A("Sí cuenta por qué"), S.A("las más altas autoridades"), S.A("de regalo"), S.A("barras de plata"), S.A("el día de su santo")
+RG = [c for c in base(EP.lugar("s01", 1))]
+RG += [capa_img(SIL["virrey"], 1380, 470, 250, t_alt, entra="crece", peso="ligero", dura=0.45), capa_img(SIL["juez"], 1690, 470, 250, t_alt + 0.25, entra="crece", peso="ligero", dura=0.45),
+       Tx("LAS MÁS ALTAS AUTORIDADES", 1535, 280, t_alt + 0.1, 40, w=900, respaldoAlfa=0.86),
+       {"tipo": "flecha", "puntos": [[500, 800], [760, 700], [1020, 600]], "color": "#f3d58a", "grosor": 7, "punta": True, "en": round(t_reg, 2), "dura": 1.0, "peso": "pesado"},
+       capa_img(rec(RC + "cajon-barras-plata.png"), 400, 860, 380, t_reg, entra="cae", mueve=[{"en": round(t_bar + 0.4, 2), "dura": 2.8, "x": 1130, "y": 620, "peso": "solemne"}]),
+       Tx("REGALO: BARRAS DE PLATA", 400, 1000, t_bar, 36, w=700, respaldoAlfa=0.86),
+       Tx("EL DÍA DE SU SANTO", 1130, 850, t_san, 36, w=700, respaldoAlfa=0.86),
+       Tx("Q, P. 85", 1700, 1000, t_alt + 0.5, 24, color="ocre", fuente="mono", w=300, respaldo=False)]
+S.ventana("V_REGALOS", 1758, -150, "REGALOS A LAS ALTAS AUTORIDADES", RG, "Sí cuenta por qué", round(S.F("el día de su santo") + 1.6, 2), rot="1750 · LOS REGALOS DE PLATA")
+# mascota 2 (escalón 1): el gato entra caminando, se sienta junto a los legajos de los expedientes y los mira; nadie lo tapa (nota 4) y se queda hasta el final (nota 8)
+ca = caja(EP.piezas["LEG1"][1])
+gx, gy = ca[0] - ca[2] / 2 - 170, ca[1] + ca[3] / 2 - 30
+tg = round(S.F("el día de su santo") + 2.0, 2)
+S.mascota(2, 1, "el gato entra caminando, se sienta junto a los legajos de los expedientes y los mira", "gato", [{"en": tg, "x": gx - 330, "y": gy, "pose": "camina", "alto": 240, "opacidad": 0},
+          {"en": tg + 0.05, "dura": 2.0, "x": gx, "y": gy, "pose": "camina", "opacidad": 1}, {"en": tg + 2.1, "x": gx, "y": gy, "pose": "sentado"}], alto=240, z=40, sale=S.fin - 0.25)
+S.plano(S.fin - 3.0, ["VEGA", "ULLOA", "PREG", "LEG1", "V_REGALOS"], emax=0.9, dura=2.0, peso="solemne", motivo="cierra la escena: los expedientes abiertos y la primera respuesta (los regalos), con su tramo del riel a la vista")
 S.rotulos = []
 S.cierra()
 
@@ -191,15 +225,26 @@ jj.update(x=X_JUAN, y=ROW)
 jj["etiqueta"]["lado"] = "abajo"
 t_medir, t_orden = cua["etiqueta"]["en"], orden["en"]
 cua.pop("etiqueta")
-cua.update(x=760, y=800, w=300)
+cua.update(x=985, y=735, w=220)     # H3: sale del mapa (tapaba Lima y Huancavelica)
 qui.remove(orden)
 qui += [Tx(["MEDIR LA FORMA DE LA TIERRA", "CON CIENTÍFICOS FRANCESES"], CX, 770, t_medir, 32, w=700, respaldoAlfa=0.86),
         Tx(["ORDEN APARTE:", "INFORMAR AL REY SOBRE", "LOS LUGARES Y SU GENTE"], CX, 915, t_orden, 32, color="tinta", w=700, respaldo=False, halo="#f1e8d2")]
-# el mapa: Quito en (QX, QY); el cuadro es la hoja entera (3312 × 2480 px, equirrectangular −92…−53° y 4,25…−25°) a 3000 px de ancho
-MAPA_W, MAPA_H = 3000, round(3000 * 2480 / 3312)
-FQ = ((-78.51 + 92) / 39, (4.25 + 0.19) / 29.25)             # Quito: fracción del ancho y del alto del mapa
-QX, QY = 620, 330
-mx, my = QX + (0.5 - FQ[0]) * MAPA_W, QY + (0.5 - FQ[1]) * MAPA_H
+# el mapa (H3, Gerson 2026-12-05b): el mismo mapa ilustrado, ahora en un encuadre donde caben QUITO, LIMA y HUANCAVELICA para comparar las distancias, y sin el pie de la atribución
+# (va a fuentes.md). El cuadro es la hoja entera (3312 × 2480 px, equirrectangular −92…−53° y 4,25…−25°) a K px por px de la hoja.
+K = 0.62
+MAPA_W, MAPA_H = round(3312 * K), round(2480 * K)
+OESTE, NORTE, DLON, DLAT = -92.0, 4.25, 39.0, 29.25
+
+
+def en_mapa(lon, lat, ox, oy, lon0=-78.51, lat0=-0.19):
+    """Dónde cae (lon, lat) en el cuadro si Quito (lon0, lat0) cae en (ox, oy)."""
+    return round(ox + (lon - lon0) / DLON * MAPA_W), round(oy + (lat0 - lat) / DLAT * MAPA_H)
+
+
+QX, QY = 560, 235
+LIM = en_mapa(-77.04, -12.05, QX, QY)
+HUA = en_mapa(-74.97, -12.79, QX, QY)
+mx, my = QX + (0.5 - (-78.51 - OESTE) / DLON) * MAPA_W, QY + (0.5 - (NORTE + 0.19) / DLAT) * MAPA_H
 izq0, arr0 = mx - MAPA_W / 2, my - MAPA_H / 2
 BORDE = [(1258, -20), (792, 1100)]                            # la diagonal: arriba a la derecha → abajo a la izquierda
 poli = [(-60, -20), BORDE[0], BORDE[1], (-60, 1100)]
@@ -208,18 +253,31 @@ mapa_q = {"tipo": "imagen", "src": MAPA, "x": round(mx), "y": round(my), "w": MA
 i_volcan = qui.index(_c(qui, "quito-volcan"))
 qui.insert(i_volcan + 1, mapa_q)
 t_rey = rey["en"]
+t_lima, t_hua = t_rey + 0.5, t_rey + 1.0
+TINTA_MAPA = "#3a2c1e"
 qui += [{"tipo": "flecha", "puntos": [list(BORDE[0]), list(BORDE[1])], "color": "#efe6d2", "grosor": 5, "punta": False, "en": 0.05, "dura": 0.01, "entra": "corte"},
-        Tx("QUITO", QX, QY - 92, t_rey - 0.1, 26, w=220, respaldoAlfa=0.86),
-        {"tipo": "flecha", "puntos": [[QX, QY - 54], [QX, QY - 14]], "color": "#3a2c1e", "grosor": 7, "punta": True, "en": t_rey - 0.1, "dura": 0.4, "peso": "tenso"},
-        Tx("VIRREINATO DEL PERÚ", 330, 905, t_rey - 0.1, 26, w=420, respaldoAlfa=0.86),
-        Tx("MAPA ILUSTRADO; COSTA SEGÚN NATURAL EARTH · SIN FRONTERAS", 410, 985, t_rey - 0.1, 18, color="#33251a", fuente="mono", w=700, respaldo=False, halo="#e9ddb9")]
+        # los tres lugares: punto y rótulo (el punto es un círculo de tinta; Huancavelica, en rojo como en el mapa de la apertura)
+        Tx("●", QX, QY, t_rey - 0.1, 44, color=TINTA_MAPA, w=80, respaldo=False, halo="#e9ddb9"), Tx("QUITO", QX + 105, QY, t_rey - 0.1, 28, w=170, respaldoAlfa=0.86),
+        Tx("●", LIM[0], LIM[1], t_lima, 44, color=TINTA_MAPA, w=80, respaldo=False, halo="#e9ddb9"), Tx("LIMA", LIM[0] - 100, LIM[1] - 4, t_lima, 28, w=130, respaldoAlfa=0.86),
+        Tx("●", HUA[0], HUA[1], t_hua, 44, color="#b3261e", w=80, respaldo=False, halo="#e9ddb9"), Tx("HUANCAVELICA", HUA[0] - 50, HUA[1] + 58, t_hua, 28, w=300, respaldoAlfa=0.86),
+        Tx("VIRREINATO DEL PERÚ", 300, 700, t_rey - 0.1, 26, w=420, respaldoAlfa=0.86)]
 S.ventana("V_QUITO", 1735, 420, "QUITO · 1735", qui, "el rey Felipe Quinto", f3 + 0.3)
 S.pz("JJ", "foto", 1735, -60, YP, 200, "Jorge Juan", src=RT + "medallon-jorge-juan.png", pie="JORGE JUAN", bando="denuncio", rot=-2)
-# sin voz (respiro): la barra del viaje y la partida de regreso
-S.hito("h-viaje-1736", en=f3 + 1.9, barra=2.6, etiqueta=False)
-S.hito("h-papeles-1744", en=f3 + 3.6)
-S.pz("BARCO44", "recorte", 1744, 60, YP + 80, 200, "Pero llevaban además una orden aparte", en=f3 + 3.9, src=rec(BARCO + "fragata-de-popa.png", RC + "pluma-tintero.png"), desde=[260, 0],
-     motivo="sin voz: el viaje de 1736 a 1744 se recorre en el respiro que sigue a la frase (guion-v4, ESC 1, Aire); el barco no lleva bandera")
+# H4 (Gerson, 2026-12-05b): el regreso de 1744 ya tiene voz (s01, frases 5 a 8; Q, pp. 65-66): barcos separados, Juan llega sin problemas, la marina británica captura el barco de Ulloa y él
+# echa al mar los papeles secretos, y en Londres la Royal Society lo hace miembro (vuelve a España en julio de 1746). Cada cosa entra con su frase.
+S.hito("h-viaje-1736", "En mil setecientos cuarenta y cuatro", barra=2.6, etiqueta=False)
+S.hito("h-papeles-1744", "volvieron a España en barcos separados")
+NAVJ, NAVU, PLG = BARCO + "fragata-de-popa.png", BARCO + "navio-frances.png", RC + "pliego-lacrado.png"      # sin bandera: el libro no dice de qué país era el barco de Juan; el de Ulloa era francés (Q, p. 65)
+S.pz("OCT44", "tira", 1744, 60, 470, 420, "barcos separados", desfase=0.2, texto="OCTUBRE DE 1744 · BARCOS SEPARADOS", sub="Q, P. 65", tam=26, rot=-1)
+S.pz("NAVJ", "recorte", 1744, -150, 650, 170, "barcos separados", desfase=0.4, src=rec(NAVJ, RC + "pluma-tintero.png"), prop=prop(NAVJ), desde=[-260, 0])
+S.pz("NAVU", "recorte", 1744, 150, 700, 240, "barcos separados", desfase=0.5, src=rec(NAVU, NAVJ), prop=prop(NAVU), desde=[260, 0])
+S.pz("JJ44", "foto", 1744, -300, 800, 150, "Juan llegó sin problemas", desfase=0.1, src=RT + "medallon-jorge-juan.png", pie="JUAN", bando="denuncio", rot=2)
+S.pz("LLEGO", "tira", 1744, -170, 900, 380, "Juan llegó sin problemas", desfase=0.3, texto="LLEGÓ SIN PROBLEMAS", tam=26, rot=1)
+S.pz("CAPT", "tira", 1744, 150, 880, 520, "La marina británica capturó el barco de Ulloa", desfase=0.2, texto=["CAPTURADO POR LA MARINA BRITÁNICA", "EL BARCO FRANCÉS DE ULLOA"], tam=26, rot=-1)
+S.pz("PAPELES", "recorte", 1744, 90, 780, 110, "echó al mar los papeles secretos", desfase=0.1, src=rec(PLG, RC + "pluma-tintero.png"), prop=prop(PLG), rot=-8, desde=[0, -180])
+S.pz("MAR44", "tira", 1744, 230, 990, 480, "echó al mar los papeles secretos", desfase=0.3, texto="ECHÓ AL MAR LOS PAPELES SECRETOS", tam=26, rot=1)
+S.pz("LOND", "tira", 1746, 120, 540, 480, "la Royal Society", desfase=0.2, texto=["LONDRES · LA ROYAL SOCIETY", "LO HACE MIEMBRO"], tam=26, rot=-1)
+S.pz("REG46", "tira", 1746, 120, 680, 380, "lo hizo miembro", desfase=0.2, texto="VUELVE A ESPAÑA EN 1746", sub="Q, P. 66", tam=26, rot=1)
 S.hito("h-discurso-1749", "En mil setecientos cuarenta y nueve")
 dis = EP.lugar("s01", 1)
 # G11 (regla de Gerson, 2026-12-05): la frase importante va una sola vez, a pantalla completa, sobre negro y en grande; ya no se repite en la mesa
@@ -228,8 +286,8 @@ for c in cita:
     dis.remove(c)
 t_c0, t_c1 = round(S.A("Empieza el abuso") - 0.15, 2), round(S.F("corregirlo") + 0.35, 2)
 S.encima += [{"tipo": "velo", "color": "#0b0a09", "x": 960, "y": 540, "en": t_c0, "sale": t_c1, "entra": "aparece", "dura": 0.3, "fija": True, "opacidad": 1},
-             {"tipo": "texto", "texto": ["«Empieza el abuso del Perú", "desde aquellos que debieran corregirlo»"], "x": 960, "y": 470, "w": 1800, "size": 96, "color": "papel", "fuente": "libro", "fija": True,
-              "en": round(t_c0 + 0.2, 2), "sale": t_c1, "clase": "cita", "subraya": round(cita[0]["subraya"], 2)},
+             {"tipo": "texto", "texto": ["«Empieza el abuso del Perú", "desde aquellos que debieran corregirlo»"], "x": 960, "y": 470, "w": 1800, "size": 106, "color": "papel", "fuente": "libro", "fija": True, "negrita": True,
+              "en": round(t_c0 + 0.2, 2), "sale": t_c1, "clase": "cita"},   # H5: sin subrayado rojo; en negrita y un 10 % más grande (96 → 106 px)
              {"tipo": "texto", "texto": "ULLOA Y JUAN, SEGÚN Q, p. 72", "x": 960, "y": 700, "w": 1200, "size": 34, "color": "ocre", "fuente": "mono", "fija": True, "en": round(t_c0 + 0.9, 2), "sale": t_c1, "clase": "fuente"}]
 # G10: la recreación del «Discurso y reflexiones políticas», ordenada: el título CENTRADO dentro de la cartela del libro (a la altura de su centro) y los autores FUERA de la
 # cartela, debajo. G12: el medallón del virrey, a la altura del Discurso, con su texto centrado debajo. G13: Quiroz a la derecha, y «texto fundador» más arriba con una flecha al libro.
@@ -242,7 +300,7 @@ for h in lib["hijos"]:
     else:
         h.update(y=296, size=18)
 _c(dis, "pluma-tintero").update(x=300, y=300)
-_c(dis, "sello-lacre").update(x=765, y=880)
+dis.remove(_c(dis, "sello-lacre"))     # H6 (Gerson, 2026-12-05b): sin el sello de lacre que flotaba junto al Discurso
 vir = _c(dis, "medallon-silueta-virrey")
 vir.update(x=1010, y=ROW2)
 vir["etiqueta"]["lado"] = "abajo"
@@ -257,7 +315,7 @@ I_ULLOA, I_MERC, I_QUITO, I_LIBRO = RT + "medallon-ulloa.png", H1 + "obj-mercuri
 _fin_rotulos = round(S.F("Antes de volver a Huancavelica") + 4.0, 2)
 S.rotulo_abajo(1758, "HUANCAVELICA", S.A("Antonio de Ulloa") if False else 5.6, _fin_rotulos, iconos=[I_ULLOA, I_MERC], fila=0, ancla="der")
 S.rotulo_abajo(1735, "QUITO", f3 - 5.0 if False else 8.0, _fin_rotulos, iconos=[I_QUITO], fila=0, ancla="izq")
-S.rotulo_abajo(1749, "EL INFORME SECRETO", 30.3, _fin_rotulos, iconos=[I_LIBRO], fila=1, ancla="centro")
+S.rotulo_abajo(1749, "EL INFORME SECRETO", S.A("un informe secreto"), _fin_rotulos, iconos=[I_LIBRO], fila=1, ancla="centro")
 S.expresion("JJ", "neutral"); S.expresion("JJ", "secreto", "un informe secreto")
 S.pz("COAUTORES", "tira", 1749, 250, YP + 30, 300, "Antes de volver a Huancavelica", texto="ULLOA Y JUAN · COAUTORES, 1749", sub="Q, P. 60; P. 72", tam=28)
 tc = S.F("Antes de volver a Huancavelica")

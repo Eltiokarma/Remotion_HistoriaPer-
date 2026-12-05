@@ -205,7 +205,7 @@ p.efectos = [
     Efe(H + "38-cuervo-aleteo-b", llega, "mascota", "el cuervo llega volando al pie de la barra", db=-3),
     Efe(H + "38-cuervo-aleteo-a", vuela, "mascota", "se va con la moneda", db=-4),
     Efe(H + "39-cuervo-pico-moneda", calla(s, dos["h"]) + 0.05, "mascota", "la moneda suena en la pausa, cuando se apaga «doscientos» (nunca encima de la cifra)", db=2),
-    # sin pasos: el gato cruza mientras la voz dice «a quién perjudicó y qué le pasó» (los pasos la tapaban aun 12 dB más bajos, y
+    # sin pasos: el gato cruza mientras la voz dice «cuánto dinero se llevó y qué le pasó» (los pasos la tapaban aun 12 dB más bajos, y
     # después de la voz ya está sentado); queda el roce del papel cuando se sienta
     Efe(H + "43-gato-roce-papel", mascota(s, "gato", "sienta"), "mascota", "y se sienta sobre los papeles"),
 ]
