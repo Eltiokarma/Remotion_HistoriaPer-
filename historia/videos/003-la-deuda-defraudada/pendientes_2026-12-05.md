@@ -1,5 +1,7 @@
 # Ep. 3 · Pendientes al pausar (5 de diciembre de 2026)
 
+> **Para retomar desde otra sesión, empezar por `RETOMAR_EP3.md`** (escrito el mismo día): ordena la lectura, las herramientas y las decisiones del Ep. 1 que ya cierran parte de esta lista.
+
 Gerson pidió volver al Ep. 1. El Ep. 3 queda así: guion v6 con fe del escribano y del cotejo, voz final (ElevenLabs v4, toma B), música y sonido montados, animatic A2 con el arbitraje visual aplicado **solo en las dos ventanas de muestra** (A 0:00–2:00 y B 3:56–5:56) y las dos muestras entregadas (`historia/out/ep3-muestra-A-gancho-0000-0200.mp4`, `historia/out/ep3-muestra-B-cuatro-manos-novoa-0356-0556.mp4`, ≈ 35,6 MB, fuera de git). Al retomar, empezar por este archivo, por `arbitraje_visual_2026-12-04.md` y por `animatic_a2_2026-12-04.md`.
 
 ## 1. Decisiones de Gerson pendientes
