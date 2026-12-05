@@ -617,3 +617,13 @@ párrafo final son textura de imprenta; la firma es una rúbrica de lazos sin le
 - **Echenique no firmó esta ley** (asumió en 1851; Q, p. 168). Si va la tarjeta `LA COBRÓ ECHENIQUE · 13 800 EN VALES`: Q,
   p. 176, n. 126 («se le concedieron oficialmente 13.800 pesos en vales»). La decide Gerson.
 - El escudo con banderas de la viñeta no se cotejó con la de *El Peruano* de 1850.
+
+## Guion v7 · nivel del Ep. 1 (5 de diciembre de 2026)
+
+Datos que la voz o la pantalla usan desde la regrabación de s02, s08 y s09 (sin comillas: paráfrasis, con su página).
+
+- **Castilla, presidente en 1850, y la ley de 1850**: Q, p. 161 y p. 170, n. 111. La voz dice «Castilla firmó una ley que abrió el camino para pagarlos» (pedido de Gerson del 5 de diciembre). Quiroz habla de la *promulgación* (p. 161) y su n. 91 deja una duda sobre la fecha; «firmó» es la palabra de Gerson y queda como decisión suya. El riel cierra en 1849: la ley va **fuera** del riel (`linea.json`, h-ley-1850).
+- **Echenique, 13 800 pesos en vales**: Q, p. 176, n. 126 (voz de s09 y tarjeta del cierre, «ECHENIQUE RECIBIÓ 13 800 PESOS EN VALES · Q, P. 176, N. 126»).
+- **La Fuente**: Q, p. 158 (ministro de Hacienda de Vidal en 1843; la sospecha de los 23 000 dólares, ya registrada arriba).
+- **La Mar**: Q, p. 146 (la elección de 1827 y la cuenta de Quiroz, «SEGÚN QUIROZ · P. 146, N. 48»).
+- **Actas con seis campos** (NIVEL_EP1): Monteagudo, Q, p. 131 (ministro de San Martín, 1821-1822; salida obligada del Perú); Bolívar, Q, p. 133 (más de un millón de pesos, premio del Congreso en 1826; el libro no cuenta ningún castigo); Quirós, Q, p. 154, n. 69 y p. 165 (el contrato de 1840 por 90 000 pesos, rescindido en 1841). Donde el libro no da el monto, el campo dice «NO CONSTA EN EL LIBRO».

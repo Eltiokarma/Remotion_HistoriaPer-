@@ -1,0 +1,604 @@
+{
+ "s00": {
+  "piezas": [
+   {
+    "archivo": "s00-m3.mp3",
+    "desde_s": 0.0,
+    "dura_s": 43.63,
+    "mb": 0.7
+   }
+  ],
+  "capas": [
+   {
+    "pista": "tajadas",
+    "pista_desde": 0.4,
+    "pista_hasta": 4.65,
+    "escena_desde": 0.0,
+    "escena_hasta": 4.25,
+    "estados": [
+     "bajo"
+    ],
+    "motivo": "",
+    "lufs_fragmento": -22.4
+   },
+   {
+    "pista": "tajadas",
+    "pista_desde": 6.84,
+    "pista_hasta": 33.05,
+    "escena_desde": 3.25,
+    "escena_hasta": 29.46,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "tensión: la música ya suena en el primer cuadro (muy baja); la pregunta central la sube un escalón",
+    "lufs_fragmento": -18.1
+   },
+   {
+    "pista": "pais",
+    "pista_desde": 1.35,
+    "pista_hasta": 20.02,
+    "escena_desde": 24.96,
+    "escena_hasta": 43.63,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "tajadas → país nuevo (s00, «Y afuera…»)",
+    "lufs_fragmento": -18.4
+   }
+  ],
+  "motivo": "Música desde el primer cuadro, sin cortar: pulso frío bajo la cifra del préstamo («setenta y cinco» por cien); la pregunta central sube un escalón; sigue por el corte hacia s01.",
+  "estado": "bajo → presente desde la pregunta central → sigue por el corte",
+  "voz_lufs": -16.0,
+  "dur": 43.13
+ },
+ "s01": {
+  "piezas": [
+   {
+    "archivo": "s01-m3.mp3",
+    "desde_s": 0.0,
+    "dura_s": 116.7,
+    "mb": 1.87
+   }
+  ],
+  "capas": [
+   {
+    "pista": "pais",
+    "pista_desde": 19.12,
+    "pista_hasta": 37.7,
+    "escena_desde": -0.4,
+    "escena_hasta": 18.18,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "tajadas → país nuevo (s00, «Y afuera…»)",
+    "lufs_fragmento": -18.4
+   },
+   {
+    "pista": "p6s07",
+    "pista_desde": 10.99,
+    "pista_hasta": 101.68,
+    "escena_desde": 13.18,
+    "escena_hasta": 103.87,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "hilo bajo las definiciones; sube un escalón en «las dos deudas» y en la cifra heredada",
+    "lufs_fragmento": -19.3
+   },
+   {
+    "pista": "mecan",
+    "pista_desde": 3.27,
+    "pista_hasta": 21.11,
+    "escena_desde": 98.87,
+    "escena_hasta": 116.7,
+    "estados": [
+     "bajo"
+    ],
+    "motivo": "cama lenta → mecanismo (s01, «Vamos a seguirlas año por año»)",
+    "lufs_fragmento": -16.5
+   }
+  ],
+  "motivo": "Explicación de mesa: la música es un hilo (país nuevo para la independencia, una cama lenta para las dos deudas) y sube un escalón solo donde la voz dice «las dos deudas» y la cifra de Quiroz.",
+  "estado": "presente (país nuevo) → bajo → presente en «las dos deudas» y en la cifra → bajo → presente en «el país nació con dos deudas»",
+  "voz_lufs": -15.8,
+  "dur": 116.2
+ },
+ "s02": {
+  "piezas": [
+   {
+    "archivo": "s02-m3.mp3",
+    "desde_s": 0.0,
+    "dura_s": 114.43,
+    "mb": 1.83
+   }
+  ],
+  "capas": [
+   {
+    "pista": "mecan",
+    "pista_desde": 20.21,
+    "pista_hasta": 70.66,
+    "escena_desde": -0.4,
+    "escena_hasta": 50.05,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "cama lenta → mecanismo (s01, «Vamos a seguirlas año por año»)",
+    "lufs_fragmento": -16.5
+   },
+   {
+    "pista": "ladeuda",
+    "pista_desde": 2.11,
+    "pista_hasta": 29.01,
+    "escena_desde": 45.05,
+    "escena_hasta": 71.95,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "mecanismo → la deuda (s02, «Se valoraron en unos dos millones»)",
+    "lufs_fragmento": -18.6
+   },
+   {
+    "pista": "gener",
+    "pista_desde": 0.4,
+    "pista_hasta": 47.89,
+    "escena_desde": 66.95,
+    "escena_hasta": 114.43,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "la deuda → generación (s02, «La cuenta queda así»)",
+    "lufs_fragmento": -12.4
+   }
+  ],
+  "motivo": "Mecanismo de robo: la música acumula en lugar de comentar; sube un escalón con «secuestro» y con «premio»; al decir «Saqueo patriota» (palabra del episodio) la música queda presente y sigue por el corte, sin acorde.",
+  "estado": "bajo (mecanismo) → presente en «secuestro» → presente (la deuda) → bajo → presente en «premio» y en «Quiroz le puso un nombre»",
+  "voz_lufs": -15.7,
+  "dur": 113.93
+ },
+ "s03": {
+  "piezas": [
+   {
+    "archivo": "s03-m3a.mp3",
+    "desde_s": 0.0,
+    "dura_s": 77.38,
+    "mb": 1.24
+   },
+   {
+    "archivo": "s03-m3b.mp3",
+    "desde_s": 79.4,
+    "dura_s": 10.63,
+    "mb": 0.17
+   }
+  ],
+  "capas": [
+   {
+    "pista": "gener",
+    "pista_desde": 46.99,
+    "pista_hasta": 60.24,
+    "escena_desde": -0.4,
+    "escena_hasta": 12.85,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "la deuda → generación (s02, «La cuenta queda así»)",
+    "lufs_fragmento": -12.4
+   },
+   {
+    "pista": "puente",
+    "pista_desde": 1.2,
+    "pista_hasta": 39.01,
+    "escena_desde": 7.85,
+    "escena_hasta": 45.66,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "generación → puente (s03, «Para entonces mandaba Simón Bolívar»)",
+    "lufs_fragmento": -16.3
+   },
+   {
+    "pista": "epoca",
+    "pista_desde": 1.2,
+    "pista_hasta": 37.88,
+    "escena_desde": 40.66,
+    "escena_hasta": 77.34,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "puente → colchón (s03, «Falta ver qué pasó con los que perdieron algo»)",
+    "lufs_fragmento": -13.0
+   },
+   {
+    "pista": "cuenta",
+    "pista_desde": 0.96,
+    "pista_hasta": 11.58,
+    "escena_desde": 79.41,
+    "escena_hasta": 90.03,
+    "estados": [
+     "bajo"
+    ],
+    "motivo": "vuelve la música tras el silencio con otra pista: la cuenta, lenta y medida",
+    "lufs_fragmento": -18.6
+   }
+  ],
+  "motivo": "La escena que lleva el silencio: la música crece bajo el billete sin respaldo, está presente en «y más cara», se corta en seco y vuelve con otra pista.",
+  "estado": "bajo (puente) → presente → presente justo antes del silencio (se corta) → bajo (cuenta) al volver",
+  "voz_lufs": -15.9,
+  "dur": 89.53
+ },
+ "s04": {
+  "piezas": [
+   {
+    "archivo": "s04-m3.mp3",
+    "desde_s": 0.0,
+    "dura_s": 99.83,
+    "mb": 1.6
+   }
+  ],
+  "capas": [
+   {
+    "pista": "cuenta",
+    "pista_desde": 10.68,
+    "pista_hasta": 72.96,
+    "escena_desde": -0.4,
+    "escena_hasta": 61.88,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "vuelve la música tras el silencio con otra pista: la cuenta, lenta y medida",
+    "lufs_fragmento": -18.6
+   },
+   {
+    "pista": "objec",
+    "pista_desde": 0.4,
+    "pista_hasta": 43.35,
+    "escena_desde": 56.88,
+    "escena_hasta": 99.83,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "cuenta → objeciones (s04, «Mientras negociaba con Kinder»)",
+    "lufs_fragmento": -19.0
+   }
+  ],
+  "motivo": "Una cuenta que se oye: «cuenta» mide sin comentar; sube un escalón en «setenta y cinco» (el abuso); el Congreso y la acusación a Riva-Agüero entran sobre una música que crece.",
+  "estado": "bajo (cuenta, vuelve tras el silencio) → presente en el bono y en «setenta y cinco» → bajo en la usura → presente en el Congreso (objeciones)",
+  "voz_lufs": -15.7,
+  "dur": 99.33
+ },
+ "s05": {
+  "piezas": [
+   {
+    "archivo": "s05-m3.mp3",
+    "desde_s": 0.0,
+    "dura_s": 92.87,
+    "mb": 1.49
+   }
+  ],
+  "capas": [
+   {
+    "pista": "objec",
+    "pista_desde": 42.45,
+    "pista_hasta": 87.05,
+    "escena_desde": -0.4,
+    "escena_hasta": 44.2,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "cuenta → objeciones (s04, «Mientras negociaba con Kinder»)",
+    "lufs_fragmento": -19.0
+   },
+   {
+    "pista": "aprend",
+    "pista_desde": 3.84,
+    "pista_hasta": 46.44,
+    "escena_desde": 39.2,
+    "escena_hasta": 81.8,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "objeciones → aprender a medir (s05, «A fines de mil ochocientos veinticinco se desplomó»)",
+    "lufs_fragmento": -20.4
+   },
+   {
+    "pista": "aprend",
+    "pista_desde": 47.37,
+    "pista_hasta": 59.44,
+    "escena_desde": 80.8,
+    "escena_hasta": 92.87,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "aprender a medir → aprender a medir (s05, salta su hueco mudo)",
+    "lufs_fragmento": -15.7
+   }
+  ],
+  "motivo": "La bolsa de Londres se desploma sobre la parte más alta de «objeciones»; «aprender a medir» sostiene la cuenta de la deuda y no comenta la pregunta de la segunda mitad.",
+  "estado": "presente (objeciones crece) → presente en «se desplomó la bolsa» → bajo (aprender a medir) → presente en la deuda de Londres → bajo bajo la pregunta",
+  "voz_lufs": -15.7,
+  "dur": 92.37
+ },
+ "s06": {
+  "piezas": [
+   {
+    "archivo": "s06-m3.mp3",
+    "desde_s": 0.0,
+    "dura_s": 112.17,
+    "mb": 1.8
+   }
+  ],
+  "capas": [
+   {
+    "pista": "aprend",
+    "pista_desde": 58.54,
+    "pista_hasta": 88.62,
+    "escena_desde": -0.4,
+    "escena_hasta": 29.68,
+    "estados": [
+     "bajo"
+    ],
+    "motivo": "aprender a medir → aprender a medir (s05, salta su hueco mudo)",
+    "lufs_fragmento": -15.7
+   },
+   {
+    "pista": "medir",
+    "pista_desde": 2.43,
+    "pista_hasta": 89.91,
+    "escena_desde": 24.68,
+    "escena_hasta": 112.17,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "aprender a medir → pulso del mar (s06, «El contrabando funcionaba así»)",
+    "lufs_fragmento": -17.7
+   }
+  ],
+  "motivo": "Un pulso que no se detiene mientras la plata sale por mar; baja cuando la voz lee el diario de Witt y sube con «Se hizo esa noche».",
+  "estado": "presente (pulso del mar) → bajo en el diario de Witt → presente → bajo → presente en la protección del prefecto",
+  "voz_lufs": -15.9,
+  "dur": 111.67
+ },
+ "s07": {
+  "piezas": [
+   {
+    "archivo": "s07-m3.mp3",
+    "desde_s": 0.0,
+    "dura_s": 97.47,
+    "mb": 1.56
+   }
+  ],
+  "capas": [
+   {
+    "pista": "medir",
+    "pista_desde": 89.01,
+    "pista_hasta": 96.96,
+    "escena_desde": -0.4,
+    "escena_hasta": 7.55,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "aprender a medir → pulso del mar (s06, «El contrabando funcionaba así»)",
+    "lufs_fragmento": -17.7
+   },
+   {
+    "pista": "capas",
+    "pista_desde": 24.44,
+    "pista_hasta": 65.44,
+    "escena_desde": 2.55,
+    "escena_hasta": 43.55,
+    "estados": [
+     "presente",
+     "protagonista"
+    ],
+    "motivo": "pulso del mar → capas (s07, «Lo que iba a pagar la deuda estaba en las islas»)",
+    "lufs_fragmento": -12.9
+   },
+   {
+    "pista": "qmedir",
+    "pista_desde": 1.78,
+    "pista_hasta": 60.69,
+    "escena_desde": 38.55,
+    "escena_hasta": 97.47,
+    "estados": [
+     "bajo",
+     "presente",
+     "protagonista"
+    ],
+    "motivo": "capas → pulsos parejos (s07, «A cambio, la sociedad pagó solo noventa mil pesos»)",
+    "lufs_fragmento": -16.3
+   }
+  ],
+  "motivo": "El pico del episodio: la música es protagonista en los respiros largos del guano y llega a su meseta con el contrato; no es una fanfarria: nadie ganó.",
+  "estado": "presente (capas) → protagonista en los respiros → presente (pulsos) → bajo (Vidal) → presente",
+  "voz_lufs": -15.7,
+  "dur": 96.97
+ },
+ "s08": {
+  "piezas": [
+   {
+    "archivo": "s08-m3.mp3",
+    "desde_s": 0.0,
+    "dura_s": 106.67,
+    "mb": 1.71
+   }
+  ],
+  "capas": [
+   {
+    "pista": "qmedir",
+    "pista_desde": 59.79,
+    "pista_hasta": 67.62,
+    "escena_desde": -0.4,
+    "escena_hasta": 7.43,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "capas → pulsos parejos (s07, «A cambio, la sociedad pagó solo noventa mil pesos»)",
+    "lufs_fragmento": -16.3
+   },
+   {
+    "pista": "p6s08",
+    "pista_desde": 0.4,
+    "pista_hasta": 53.63,
+    "escena_desde": 2.43,
+    "escena_hasta": 55.66,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "pulsos parejos → seria (s08, «Siguió siendo el dueño»)",
+    "lufs_fragmento": -21.2
+   },
+   {
+    "pista": "anim01",
+    "pista_desde": 2.11,
+    "pista_hasta": 58.12,
+    "escena_desde": 50.66,
+    "escena_hasta": 106.67,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "seria → cama larga (s08, «Para Quiroz, así los consignatarios»)",
+    "lufs_fragmento": -18.5
+   }
+  ],
+  "motivo": "Los adelantos con interés se cuentan sobre una música seria, sin gracia; la cama larga entra en el diplomático que cuenta el préstamo y sostiene el cierre de la escena.",
+  "estado": "presente (seria) → presente en «el uno por ciento al mes» → bajo → bajo (cama) → presente en el diplomático y en «el guano se gastaba antes de venderse»",
+  "voz_lufs": -15.8,
+  "dur": 106.17
+ },
+ "s09": {
+  "piezas": [
+   {
+    "archivo": "s09-m3a.mp3",
+    "desde_s": 0.0,
+    "dura_s": 93.6,
+    "mb": 1.5
+   },
+   {
+    "archivo": "s09-m3b.mp3",
+    "desde_s": 93.1,
+    "dura_s": 118.97,
+    "mb": 1.9
+   }
+  ],
+  "capas": [
+   {
+    "pista": "anim01",
+    "pista_desde": 57.22,
+    "pista_hasta": 96.44,
+    "escena_desde": -0.4,
+    "escena_hasta": 38.82,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "seria → cama larga (s08, «Para Quiroz, así los consignatarios»)",
+    "lufs_fragmento": -18.5
+   },
+   {
+    "pista": "p6s04",
+    "pista_desde": 2.24,
+    "pista_hasta": 44.8,
+    "escena_desde": 33.82,
+    "escena_hasta": 76.38,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "cama larga → comisión (s09, «Los comisionados tenían que elegir una casa»)",
+    "lufs_fragmento": -16.7
+   },
+   {
+    "pista": "pregunta",
+    "pista_desde": 0.93,
+    "pista_hasta": 37.73,
+    "escena_desde": 71.38,
+    "escena_hasta": 108.18,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "comisión → la cuenta de Quiroz (s09, «Falta la cuenta que sacó Alfonso Quiroz»)",
+    "lufs_fragmento": -16.4
+   },
+   {
+    "pista": "tres",
+    "pista_desde": 12.38,
+    "pista_hasta": 49.54,
+    "escena_desde": 103.18,
+    "escena_hasta": 140.34,
+    "estados": [
+     "bajo"
+    ],
+    "motivo": "la cuenta → los desenlaces (s09, «Contra Kinder, los diplomáticos peruanos»)",
+    "lufs_fragmento": -16.1
+   },
+   {
+    "pista": "serie",
+    "pista_desde": 7.75,
+    "pista_hasta": 27.77,
+    "escena_desde": 135.34,
+    "escena_hasta": 155.35,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "los desenlaces → la excepción (s09, «Hubo excepciones, pero pocas»)",
+    "lufs_fragmento": -19.6
+   },
+   {
+    "pista": "nadador",
+    "pista_desde": 3.0,
+    "pista_hasta": 34.21,
+    "escena_desde": 150.35,
+    "escena_hasta": 181.56,
+    "estados": [
+     "bajo",
+     "presente"
+    ],
+    "motivo": "la excepción → el eco en negro (s09, «Entonces, ¿cuán endeudado nace un país…?»)",
+    "lufs_fragmento": -15.3
+   },
+   {
+    "pista": "hombre",
+    "pista_desde": 1.44,
+    "pista_hasta": 24.53,
+    "escena_desde": 176.56,
+    "escena_hasta": 199.65,
+    "estados": [
+     "presente"
+    ],
+    "motivo": "el eco → el cierre de círculo (s09, «Eran reclamos que casi no valían nada»)",
+    "lufs_fragmento": -18.0
+   },
+   {
+    "pista": "tema",
+    "pista_desde": 0.53,
+    "pista_hasta": 16.95,
+    "escena_desde": 195.65,
+    "escena_hasta": 212.07,
+    "estados": [
+     "presente",
+     "protagonista"
+    ],
+    "motivo": "el tema del canal (provisional) entra con «Próximo episodio» y cubre la tarjeta hasta el último cuadro",
+    "lufs_fragmento": -14.7
+   }
+  ],
+  "motivo": "El tema llega como respuesta anclado por texto a «Próximo episodio» y llena la tarjeta; antes, la música lleva cada tramo del balance sin subrayar las cifras.",
+  "estado": "bajo → presente → bajo (cuenta de Quiroz) → presente en la última pregunta → bajo → presente → tema protagonista hasta el final",
+  "voz_lufs": -15.8,
+  "dur": 212.07
+ }
+}

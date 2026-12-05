@@ -366,6 +366,10 @@ for S, props in M.ESC:
         if m.get("anticipa") and m["en"] < PREP_ANTICIPA + 0.05:
             m.pop("anticipa")
             m["motivo"] = m.get("motivo", "") + " (sin anticipación: abre la escena)"
+# música v3 (5 de diciembre de 2026, NIVEL_EP1): continua, de la biblioteca común, mezclada en la pista por musica_construir.py
+# (musica_v3_2026-12-05.md): la voz queda de 20 a 24 dB sobre la música; el único hueco es el silencio deliberado de s03
+_m2 = AQUI / "musica_v2.json"
+MUSICA_V2 = json.loads(_m2.read_text(encoding="utf-8")) if _m2.exists() else None
 for S, props in M.ESC:
     sec, intens, cambio, intencion = S.meta
     e = {"id": S.s, "seccion": sec, "componente": "Riel", "duracion_s": V.dur(S.s), "cola_s": COLA[S.s], "intensidad": intens, "cambio": cambio, "transicion_salida": "corte",
@@ -377,6 +381,13 @@ for S, props in M.ESC:
         e["voz_respiros"] = V.voz_respiros(S.s)
     if "sil_desde" in S.beats:
         e["audio"]["silencio"] = {"desde_beat": "sil_desde", "hasta_beat": "sil_hasta"}
+    if MUSICA_V2 and S.s in MUSICA_V2:
+        ps = MUSICA_V2[S.s].get("piezas", [])
+        a = {"musica": [{"archivo": p["archivo"], "nivel": 1.0, "desde_s": p["desde_s"], "mezcla": "pista"} for p in ps], "duck_db": -22} if ps else {}
+        if "sil_desde" in S.beats:
+            a["silencio"] = {"desde_beat": "sil_desde", "hasta_beat": "sil_hasta"}
+        e["audio"] = a
+        e["estado_musica"] = MUSICA_V2[S.s]["estado"]
     escenas.append(e)
 video = {
     "id": "002-saqueo-patriota", "titulo": "Ep. 2 · Saqueo patriota", "formato": "largo", "fps": 30, "ancho": 1920, "alto": 1080,
@@ -390,7 +401,7 @@ video = {
         {"regla": "pregunta-tardia", "motivo": "la pregunta central suena hacia los 0:37; el bucle se abre en los primeros 10 s: un país en guerra que firma un préstamo (guion-v5)"},
         {"regla": "intensidad-plana", "motivo": "la curva es la del guion v5 (3·2·3·4·3·4·3·5·3·3): sube, baja y tiene un solo pico en la ESC 7"},
         {"regla": "duraciones-parejas", "motivo": "las escenas duran lo que dura su voz (s03, s04 y s05 quedan a menos de 10 %); adentro de cada una los planos alternan ventanas largas y piezas cortas"},
-        {"regla": "estados-musica", "motivo": "animatic: música provisional de la biblioteca del canal, continua (LECCIONES_ANIMATIC, 21)"},
+        *([] if MUSICA_V2 else [{"regla": "estados-musica", "motivo": "animatic: música provisional de la biblioteca del canal, continua (LECCIONES_ANIMATIC, 21)"}]),
         {"regla": "camara-con-motivo", "motivo": "deriva lenta del punto de fuga y del giro en los planos quietos del corcho, para que se sienta la profundidad: decisión de Gerson al "
                                                  "aprobar la muestra 20 B (DIRECCION_EXPEDIENTE §19). Es lenta y no compite con la pieza que entra"},
     ],

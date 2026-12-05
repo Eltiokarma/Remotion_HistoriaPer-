@@ -178,126 +178,132 @@
   ]
  },
  "s02": {
-  "duracion": 104.816,
+  "duracion": 111.59,
   "frases": [
    {
     "texto": "Con una guerra que pagar y sin dinero, los jefes de la independencia tomaron lo que había.",
     "desde": 0.3,
-    "hasta": 5.46,
+    "hasta": 5.58,
+    "cubre": 1.0
+   },
+   {
+    "texto": "De cada uno vamos a preguntar tres cosas: ¿qué hizo?, ¿cuánto dinero se llevó?, ¿qué le pasó?",
+    "desde": 6.58,
+    "hasta": 12.78,
     "cubre": 1.0
    },
    {
     "texto": "Entre mil ochocientos veintiuno y mil ochocientos veintidós, San Martín y su ministro Bernardo Monteagudo expropiaron a la élite comercial de Lima.",
-    "desde": 6.46,
-    "hasta": 14.54,
-    "cubre": 0.8636363636363636
+    "desde": 13.78,
+    "hasta": 21.88,
+    "cubre": 0.9545454545454546
    },
    {
     "texto": "Algunos peruanos indignados protestaron.",
-    "desde": 15.02,
-    "hasta": 17.22,
+    "desde": 22.32,
+    "hasta": 24.6,
     "cubre": 1.0
    },
    {
     "texto": "Según ellos, Monteagudo mandaba sacar los tesoros de las iglesias, no para salvar a la patria sino para pagar espías y obras inútiles.",
-    "desde": 17.68,
-    "hasta": 25.5,
+    "desde": 25.02,
+    "hasta": 32.82,
     "cubre": 0.9565217391304348
    },
    {
     "texto": "En mil ochocientos veintidós lo expulsaron de Lima.",
-    "desde": 26.02,
-    "hasta": 28.76,
+    "desde": 33.34,
+    "hasta": 36.04,
     "cubre": 1.0
    },
    {
     "texto": "El método tenía nombre: secuestro.",
-    "desde": 28.76,
-    "hasta": 36.18,
+    "desde": 40.54,
+    "hasta": 43.04,
     "cubre": 1.0
    },
    {
     "texto": "El Estado se quedaba con las haciendas y las casas de los realistas, los españoles y criollos fieles a España.",
-    "desde": 36.54,
-    "hasta": 42.6,
+    "desde": 43.42,
+    "hasta": 49.42,
     "cubre": 1.0
    },
    {
     "texto": "Se valoraron en unos dos millones de pesos.",
-    "desde": 43.0,
-    "hasta": 45.24,
+    "desde": 49.8,
+    "hasta": 52.1,
     "cubre": 1.0
    },
    {
     "texto": "La idea era venderlas para llenar la caja.",
-    "desde": 48.24,
-    "hasta": 50.52,
+    "desde": 55.1,
+    "hasta": 57.42,
     "cubre": 1.0
    },
    {
     "texto": "Pero el secuestro espantó la inversión y empeoró la economía, y así eran difíciles de vender: no sirvieron para aumentar los ingresos del Estado.",
-    "desde": 50.76,
-    "hasta": 58.68,
+    "desde": 57.72,
+    "hasta": 65.62,
     "cubre": 1.0
    },
    {
     "texto": "Con los años, la mayor parte se entregó a oficiales que pedían recompensa por la guerra.",
-    "desde": 59.16,
-    "hasta": 63.7,
+    "desde": 66.06,
+    "hasta": 70.56,
     "cubre": 1.0
    },
    {
     "texto": "La cuenta queda así: el dueño perdió su hacienda, el Estado no cobró casi nada, y la tierra terminó en manos de un oficial.",
-    "desde": 64.7,
-    "hasta": 72.2,
+    "desde": 71.56,
+    "hasta": 78.86,
     "cubre": 1.0
    },
    {
     "texto": "En el episodio anterior, el premio era lo que se llevaba el virrey.",
-    "desde": 75.2,
-    "hasta": 78.5,
+    "desde": 81.86,
+    "hasta": 85.1,
     "cubre": 1.0
    },
    {
     "texto": "Ahora el premio era una hacienda.",
-    "desde": 78.88,
-    "hasta": 81.08,
+    "desde": 85.46,
+    "hasta": 87.38,
     "cubre": 1.0
    },
    {
     "texto": "Entre los oficiales premiados estuvo José Rufino Echenique.",
-    "desde": 81.44,
-    "hasta": 84.72,
+    "desde": 87.76,
+    "hasta": 91.06,
     "cubre": 1.0
    },
    {
     "texto": "Tampoco se salvó la plata que el gobierno de San Martín había juntado.",
-    "desde": 86.72,
-    "hasta": 90.14,
+    "desde": 93.06,
+    "hasta": 96.48,
     "cubre": 1.0
    },
    {
     "texto": "Se la llevó el almirante Thomas Cochrane, el jefe de la flota chilena de la expedición.",
-    "desde": 90.46,
-    "hasta": 94.88,
+    "desde": 96.8,
+    "hasta": 101.3,
     "cubre": 1.0
    },
    {
     "texto": "No le habían pagado, y se cobró por su cuenta.",
-    "desde": 95.24,
-    "hasta": 97.62,
+    "desde": 101.7,
+    "hasta": 104.06,
     "cubre": 1.0
    },
    {
     "texto": "Quiroz le puso un nombre a todo esto.",
-    "desde": 100.62,
-    "hasta": 102.26,
-    "cubre": 0.875
+    "desde": 107.06,
+    "hasta": 109.06,
+    "cubre": 1.0
    },
    {
     "texto": "Saqueo patriota.",
-    "desde": 103.26,
-    "hasta": 104.38,
+    "desde": 110.06,
+    "hasta": 111.16,
     "cubre": 1.0
    }
   ]
@@ -790,288 +796,312 @@
   ]
  },
  "s08": {
-  "duracion": 98.65,
+  "duracion": 99.21,
   "frases": [
    {
     "texto": "Pero el Estado no esperó a vender el guano para gastarlo.",
     "desde": 0.3,
-    "hasta": 3.32,
+    "hasta": 3.28,
     "cubre": 1.0
    },
    {
     "texto": "Siguió siendo el dueño, y encargó la venta a casas comerciales llamadas consignatarias.",
-    "desde": 3.78,
-    "hasta": 8.62,
+    "desde": 3.68,
+    "hasta": 8.54,
     "cubre": 1.0
    },
    {
     "texto": "El consignatario vendía el guano en el extranjero, cobraba una comisión y le cargaba al Estado los gastos.",
-    "desde": 9.14,
-    "hasta": 15.12,
+    "desde": 9.1,
+    "hasta": 14.84,
     "cubre": 1.0
    },
    {
     "texto": "Además le daba adelantos al gobierno: préstamos a cuenta del guano que todavía no se había vendido.",
-    "desde": 15.52,
-    "hasta": 21.0,
+    "desde": 15.28,
+    "hasta": 20.76,
     "cubre": 1.0
    },
    {
     "texto": "Según Quiroz, esos adelantos llegaron a cobrar hasta el uno por ciento de interés al mes.",
-    "desde": 23.0,
-    "hasta": 27.9,
+    "desde": 22.76,
+    "hasta": 27.64,
     "cubre": 0.9375
    },
    {
     "texto": "Son doce al año: el doble de lo que cobraba el préstamo de Londres.",
-    "desde": 27.9,
-    "hasta": 32.16,
+    "desde": 28.1,
+    "hasta": 32.08,
     "cubre": 1.0
    },
    {
     "texto": "Y las consignaciones iban a casas dispuestas también a sobornar a funcionarios de sucesivos gobiernos.",
-    "desde": 33.66,
-    "hasta": 39.22,
+    "desde": 33.58,
+    "hasta": 39.02,
     "cubre": 1.0
    },
    {
     "texto": "Desde mil ochocientos cuarenta y dos, el consignatario más importante fue la casa Gibbs: la misma para la que Witt despachaba plata.",
-    "desde": 40.22,
-    "hasta": 47.46,
-    "cubre": 1.0
+    "desde": 40.02,
+    "hasta": 47.24,
+    "cubre": 0.9545454545454546
    },
    {
     "texto": "El que vendía el guano llevaba las cuentas, y además era el prestamista de su cliente.",
-    "desde": 50.46,
-    "hasta": 54.98,
+    "desde": 50.24,
+    "hasta": 54.9,
     "cubre": 1.0
    },
    {
     "texto": "Para Quiroz, así los consignatarios tenían pocos incentivos para ser honestos con las cuentas.",
-    "desde": 55.28,
-    "hasta": 60.28,
-    "cubre": 0.8571428571428571
+    "desde": 55.22,
+    "hasta": 60.34,
+    "cubre": 0.9285714285714286
    },
    {
     "texto": "Y un gobierno que les debía plata tenía pocos motivos para cambiarlos.",
-    "desde": 60.46,
-    "hasta": 64.24,
+    "desde": 60.72,
+    "hasta": 64.42,
     "cubre": 1.0
    },
    {
     "texto": "Un diplomático de Estados Unidos contó cómo fue uno de esos préstamos.",
-    "desde": 66.74,
-    "hasta": 70.42,
+    "desde": 66.92,
+    "hasta": 70.6,
     "cubre": 1.0
    },
    {
     "texto": "El gobierno aceptó que una cuarta parte de lo que dejaba su guano se le pagara con sus propios papeles de deuda.",
-    "desde": 70.94,
-    "hasta": 76.76,
+    "desde": 71.12,
+    "hasta": 76.84,
     "cubre": 1.0
    },
    {
     "texto": "Esos papeles valían en la calle alrededor de la quinta parte de lo que decían.",
-    "desde": 77.12,
-    "hasta": 81.34,
+    "desde": 77.22,
+    "hasta": 81.3,
     "cubre": 1.0
    },
    {
     "texto": "Es decir: de cada cien pesos de guano, veinticinco se le pagaban al Estado con papel que valía unos cinco.",
-    "desde": 81.74,
-    "hasta": 87.68,
+    "desde": 81.72,
+    "hasta": 87.76,
     "cubre": 1.0
    },
    {
     "texto": "Entonces, el guano se gastaba antes de venderse, y el que lo vendía era también el que le prestaba al Estado.",
-    "desde": 87.68,
-    "hasta": 98.1,
+    "desde": 91.76,
+    "hasta": 98.64,
     "cubre": 1.0
    }
   ]
  },
  "s09": {
-  "duracion": 179.147,
+  "duracion": 203.015,
   "frases": [
    {
-    "texto": "Para que Londres volviera a prestar, había que arreglar la deuda vieja.",
+    "texto": "Quedaba arreglar la deuda vieja con los acreedores de Londres.",
     "desde": 0.3,
-    "hasta": 4.3,
+    "hasta": 3.32,
     "cubre": 1.0
    },
    {
     "texto": "Castilla, ya presidente, se lo encargó a dos comisionados peruanos.",
-    "desde": 5.3,
-    "hasta": 9.54,
+    "desde": 4.32,
+    "hasta": 8.5,
     "cubre": 1.0
    },
    {
     "texto": "El acuerdo se firmó en enero de mil ochocientos cuarenta y nueve.",
-    "desde": 9.96,
-    "hasta": 13.14,
+    "desde": 8.9,
+    "hasta": 11.98,
     "cubre": 1.0
    },
    {
     "texto": "El arreglo fue un canje: los bonos viejos, que ya nadie pagaba, se cambiaron por bonos nuevos.",
-    "desde": 14.14,
-    "hasta": 19.66,
+    "desde": 12.98,
+    "hasta": 18.44,
     "cubre": 1.0
    },
    {
     "texto": "A los intereses que el Perú no había pagado en más de veinte años también se les dio su bono.",
-    "desde": 20.28,
-    "hasta": 25.34,
+    "desde": 19.0,
+    "hasta": 24.1,
     "cubre": 1.0
    },
    {
     "texto": "Así, la deuda reconocida llegó a unos tres millones seiscientas mil libras: casi el doble de lo prestado.",
-    "desde": 25.66,
-    "hasta": 32.3,
+    "desde": 24.42,
+    "hasta": 30.76,
     "cubre": 0.8333333333333334
    },
    {
     "texto": "Y para pagarla se comprometió la mitad de lo que dejara el guano vendido en Gran Bretaña.",
-    "desde": 32.54,
-    "hasta": 37.02,
+    "desde": 30.76,
+    "hasta": 35.48,
     "cubre": 0.9411764705882353
    },
    {
     "texto": "Los comisionados tenían que elegir una casa de Londres que hiciera el canje.",
-    "desde": 40.02,
-    "hasta": 43.62,
+    "desde": 38.48,
+    "hasta": 42.0,
     "cubre": 1.0
    },
    {
-    "texto": "Primero fueron a la casa Gibbs, y le pidieron para ellos una comisión de medio por ciento de todo el arreglo.",
-    "desde": 44.0,
-    "hasta": 49.72,
+    "texto": "Primero fueron a la casa Gibbs: a cambio de darle el manejo del canje, le pidieron para ellos una comisión de medio por ciento de todo el arreglo.",
+    "desde": 42.38,
+    "hasta": 50.22,
     "cubre": 1.0
    },
    {
     "texto": "Gibbs, según Quiroz, solo habría aceptado pagarla si quedaba justificada ante el gobierno peruano.",
-    "desde": 50.04,
-    "hasta": 55.42,
+    "desde": 50.56,
+    "hasta": 55.9,
     "cubre": 0.9285714285714286
    },
    {
     "texto": "Terminaron eligiendo a otra casa, que Quiroz llama de dudoso prestigio.",
-    "desde": 56.42,
-    "hasta": 60.68,
+    "desde": 56.9,
+    "hasta": 61.2,
     "cubre": 0.9090909090909091
    },
    {
     "texto": "Ese contrato incluía un premio no revelado para ellos.",
-    "desde": 61.02,
-    "hasta": 63.9,
+    "desde": 61.2,
+    "hasta": 64.36,
     "cubre": 1.0
    },
    {
-    "texto": "Además recibieron una comisión en bonos nuevos, y según Quiroz más que duplicaron esa ganancia en poco tiempo.",
-    "desde": 64.42,
-    "hasta": 70.68,
-    "cubre": 0.9444444444444444
+    "texto": "Además recibieron una comisión en bonos nuevos, y según Quiroz más que duplicaron ese beneficio en poco tiempo.",
+    "desde": 64.84,
+    "hasta": 71.08,
+    "cubre": 1.0
    },
    {
     "texto": "Falta la cuenta que sacó Alfonso Quiroz: lo que costó la corrupción, comparado con lo que gastaba el Estado.",
-    "desde": 75.18,
-    "hasta": 80.9,
-    "cubre": 0.9473684210526315
+    "desde": 75.58,
+    "hasta": 81.42,
+    "cubre": 1.0
    },
    {
     "texto": "Al final de la colonia, ese costo equivalía a unos cuatro de cada diez pesos del gasto.",
-    "desde": 81.4,
-    "hasta": 86.6,
+    "desde": 81.88,
+    "hasta": 86.86,
     "cubre": 1.0
    },
    {
     "texto": "En la independencia temprana, por cada diez pesos que gastaba el Estado, equivalía a casi catorce.",
-    "desde": 86.88,
-    "hasta": 92.38,
+    "desde": 87.06,
+    "hasta": 92.5,
     "cubre": 1.0
    },
    {
     "texto": "Pasa de diez porque Quiroz cuenta también costos indirectos: el contrabando y la inversión que no llegó.",
-    "desde": 93.38,
-    "hasta": 99.08,
+    "desde": 93.5,
+    "hasta": 99.3,
     "cubre": 0.9411764705882353
    },
    {
     "texto": "Queda la última pregunta: ¿alguien pagó por todo lo anterior?",
-    "desde": 102.08,
-    "hasta": 105.3,
+    "desde": 102.3,
+    "hasta": 105.6,
     "cubre": 1.0
    },
    {
     "texto": "Contra Kinder, los diplomáticos peruanos vieron un solo remedio, un juicio en Inglaterra, y lo llamaron un mal mayor.",
-    "desde": 106.8,
+    "desde": 107.1,
     "hasta": 114.42,
     "cubre": 1.0
    },
    {
     "texto": "A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, acusado de conspiración y de peculado.",
     "desde": 116.42,
-    "hasta": 122.76,
+    "hasta": 122.52,
     "cubre": 1.0
    },
    {
     "texto": "Peculado es robar los fondos públicos que uno tiene a su cargo.",
-    "desde": 123.06,
-    "hasta": 126.38,
+    "desde": 122.8,
+    "hasta": 126.18,
     "cubre": 1.0
    },
    {
     "texto": "Años después volvió al gobierno, y llegó a ministro de Hacienda.",
-    "desde": 126.92,
-    "hasta": 130.2,
+    "desde": 126.64,
+    "hasta": 130.08,
     "cubre": 1.0
    },
    {
-    "texto": "Hubo una excepción.",
-    "desde": 136.2,
-    "hasta": 137.38,
+    "texto": "Según Quiroz, en mil ochocientos cuarenta y tres se sospechaba que había huido con veintitrés mil dólares.",
+    "desde": 130.5,
+    "hasta": 136.08,
+    "cubre": 0.9411764705882353
+   },
+   {
+    "texto": "Hubo excepciones, pero pocas.",
+    "desde": 141.08,
+    "hasta": 142.9,
     "cubre": 1.0
    },
    {
     "texto": "José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron.",
-    "desde": 137.86,
-    "hasta": 145.32,
+    "desde": 143.36,
+    "hasta": 150.86,
+    "cubre": 0.9583333333333334
+   },
+   {
+    "texto": "Entonces, ¿cuán endeudado nace un país que acaba de independizarse?",
+    "desde": 154.86,
+    "hasta": 158.9,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Afuera, el Perú terminó debiendo casi el doble de lo que le prestaron.",
+    "desde": 160.4,
+    "hasta": 164.04,
     "cubre": 1.0
    },
    {
     "texto": "Londres quedó arreglado.",
-    "desde": 149.32,
-    "hasta": 150.7,
+    "desde": 165.04,
+    "hasta": 166.42,
     "cubre": 1.0
    },
    {
     "texto": "Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria.",
-    "desde": 151.12,
-    "hasta": 156.16,
+    "desde": 166.72,
+    "hasta": 171.78,
     "cubre": 1.0
    },
    {
     "texto": "Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados.",
-    "desde": 156.5,
-    "hasta": 162.78,
+    "desde": 172.1,
+    "hasta": 178.18,
     "cubre": 0.9444444444444444
    },
    {
     "texto": "Eran reclamos que casi no valían nada.",
-    "desde": 163.14,
-    "hasta": 165.36,
+    "desde": 178.56,
+    "hasta": 180.76,
     "cubre": 1.0
    },
    {
-    "texto": "En marzo de mil ochocientos cincuenta, una ley abrió el camino para pagarlos.",
-    "desde": 165.86,
-    "hasta": 170.18,
+    "texto": "Un año después, en marzo de mil ochocientos cincuenta, Castilla firmó una ley que abrió el camino para pagarlos.",
+    "desde": 181.24,
+    "hasta": 187.48,
     "cubre": 1.0
+   },
+   {
+    "texto": "Entre los beneficiados estuvo José Rufino Echenique: le concedieron trece mil ochocientos pesos en vales.",
+    "desde": 187.48,
+    "hasta": 194.12,
+    "cubre": 0.9333333333333333
    },
    {
     "texto": "Próximo episodio: La deuda defraudada.",
-    "desde": 175.18,
-    "hasta": 177.82,
-    "cubre": 0.8
+    "desde": 199.12,
+    "hasta": 202.44,
+    "cubre": 1.0
    }
   ]
  }

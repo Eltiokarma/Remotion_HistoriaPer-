@@ -1752,7 +1752,7 @@
    "piezas": [
     "decreto-1842-tachado"
    ],
-   "ancla_voz": "había que arreglar la deuda vieja",
+   "ancla_voz": "Quedaba arreglar la deuda vieja",
    "fuente": "V, p. 22, n. 22",
    "bando": null,
    "verificar": null
@@ -1908,7 +1908,7 @@
     "recorte-mendiburu-1871",
     "acta-osma-barreda"
    ],
-   "ancla_voz": "más que duplicaron esa ganancia en poco tiempo",
+   "ancla_voz": "más que duplicaron ese beneficio en poco tiempo",
    "fuente": "Q, p. 179 y n. 138",
    "bando": "investigado",
    "verificar": null
@@ -2098,7 +2098,7 @@
     "ley-16-marzo-1850",
     "tarjeta-proximo-1850"
    ],
-   "ancla_voz": "una ley abrió el camino para pagarlos",
+   "ancla_voz": "Castilla firmó una ley que abrió el camino para pagarlos",
    "fuente": "Q, p. 170 y n. 111",
    "bando": null,
    "verificar": null,
@@ -2183,7 +2183,7 @@
    "escena": "s09",
    "quien": "gato y cuervo",
    "escalon": 3,
-   "despues_de": "más que duplicaron esa ganancia en poco tiempo",
+   "despues_de": "más que duplicaron ese beneficio en poco tiempo",
    "funcion": "potencia",
    "que_hace": "el gato pisa su chistera; el cuervo se tapa la cara con un ala"
   },
