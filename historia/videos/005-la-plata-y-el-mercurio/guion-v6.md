@@ -293,9 +293,9 @@ El primero es el de Vega. [PAUSA 0,6s] Qué hizo: según Ulloa, en su gobierno l
 | «Antonio de Ulloa» | Su foto, con marco **añil** y pestaña `DENUNCIÓ`. Ficha `ANTONIO DE ULLOA (1716-1795) · GOBERNADOR Y SUPERINTENDENTE DE LA MINA` | Q, p. 59; p. 60 |
 | «este pueblo y su mina» | La villa de Huancavelica (imagen grande, paneo corto) y, al fondo, la bocamina | Q, p. 59 |
 | «donde encuentra fraudes en las rentas del rey» | El libro de cuentas de la mina, con la columna de rentas reales marcada por el corrector: `FRAUDES EN LA RECEPCIÓN Y CONTABILIDAD DE RENTAS REALES` | Q, p. 59 |
-| «Intenta castigarlos» | La gota de mercurio sobre la bocamina se limpia de polvo (el gesto de «limpiar» pasa a la imagen) | Q, p. 60 |
+| «Intenta castigar a los responsables» (v6.2, H1) | La gota de mercurio sobre la bocamina se limpia de polvo (el gesto de «limpiar» pasa a la imagen) | Q, p. 60 |
 | «el acusado es él» | Sello rojo `ACUSADO` sobre la franja blanca de la foto. Recorte del reloj de bolsillo, `EN MENOS DE 6 AÑOS` | Q, p. 88; p. 84 |
-| «¿quién podía parar la corrupción…?» | La pregunta en una ficha a máquina, `¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?`. Después, en el aire, el riel | Q, p. 72 |
+| «¿Hasta qué nivel había llegado la corrupción durante el virreinato?» (v6.2, H1) | La pregunta, en negro total y letra grande (96 px). Después, en el aire, el riel | pregunta central del episodio |
 | «marino y hombre de ciencia» | Recorte del cuadrante (`obj-cuadrante.png`) junto a su foto | Q, p. 59 |
 | «la única fuente importante de mercurio en América» | Ficha `A UNOS 3600 METROS · LA ÚNICA FUENTE IMPORTANTE DE MERCURIO EN AMÉRICA` | Q, p. 59 |
 | «azogue» | La gota cae y se aplasta. Rótulo `AZOGUE = MERCURIO`; recorte de la badana | Q, p. 59 |
@@ -304,10 +304,15 @@ El primero es el de Vega. [PAUSA 0,6s] Qué hizo: según Ulloa, en su gobierno l
 | «las del tesoro», «las de los mineros», «las del mercurio» | Tres libros de cuentas, uno por palabra, que quedan como contornos vacíos: `TESORERÍA`, `GREMIO DE MINEROS`, `AZOGUE` | Q, p. 85 |
 | «más de treinta mil pesos al año» | La columna de monedas sube: `MÁS DE 30 000 PESOS AL AÑO · SEGÚN ULLOA`. **Mascota 1** | Q, p. 85 y n. 59 |
 | «unos doscientos» | La pila mínima, `TRABAJADOR LIBRE DE LA MINA · UNOS 200 PESOS AL AÑO`. La llave roja, `MÁS DE 150 VECES` (`CÁLCULO NUESTRO`) | Q, p. 85 |
-| «el libro de Alfonso Quiroz» | El libro cerrado y el medallón de Quiroz, en el carril de abajo: `ALFONSO W. QUIROZ · HISTORIADOR` / `HISTORIA DE LA CORRUPCIÓN EN EL PERÚ (2013)` | Q, p. 59 (ahí empieza el capítulo 1) |
-| «aquí se abre un expediente» | El corcho, vacío y quieto 0,8 s; después caen la pregunta, la foto del lugar, Ulloa y Vega, cada uno sobre su año del riel | DIRECCION §1 |
-| «qué hizo» | La flecha de **denuncia** de Ulloa a Vega: `LO DENUNCIA` | Q, p. 85 y n. 59 |
-| «qué hizo, a quién perjudicó y qué le pasó» | El acta vacía de Vega: se enciende un campo por palabra. `QUÉ LE PASÓ: —`. **Mascota 2** | DIRECCION §3 |
+| «el libro de Alfonso Quiroz» | El libro cerrado y el medallón de Quiroz, en el carril de abajo: `ALFONSO W. QUIROZ · HISTORIADOR` / `HISTORIA DE LA CORRUPCIÓN EN EL PERÚ (2013)`. Sin «el capítulo 1 empieza en Huancavelica» (v6.2, H7) | Q, p. 59 |
+| «Para responder esa pregunta» | Ficha del corcho `¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?` / `DURANTE EL VIRREINATO` / `LA PREGUNTA DEL EXPEDIENTE` (v6.2, H1) | — |
+| «aquí se abren varios expedientes» (v6.2, H2) | Ulloa y Vega sobre su año y **tres legajos apilados** (`legajo-secuestro.png`, uno tras otro): son varios y el de Vega va primero | DIRECCION §1 |
+| «El primero es el de Vega» (v6.2, H2) | La flecha de **denuncia** de Ulloa a Vega: `LO DENUNCIA`. Tira `EXPEDIENTE`… (el legajo de Vega, primero) | Q, p. 85 y n. 59 |
+| «vamos a anotar qué hizo, a quién perjudicó y qué le pasó» (G4) | Pantalla negra con las tres preguntas, una por palabra (sin acta vacía) | DIRECCION §3 |
+| «Qué hizo: según Ulloa, en su gobierno la mina se explotaba sin cuidar que se derrumbara…» (v6.2, H2) | **Acta de Pablo de la Vega y Bárcena** a cuadro, que se llena campo por campo con la voz: `QUÉ HIZO · LA MINA` (`LA EXPLOTÓ SIN CUIDAR QUE SE DERRUMBARA`) y, con «y la venta del mercurio», `QUÉ HIZO · EL MERCURIO` (`SU VENTA SE VOLVIÓ UN NEGOCIO PRIVADO`); `SEGÚN ULLOA` | Q, p. 85 |
+| «A quién perjudicó: al rey, con fraudes en las cuentas de su tesoro» | `A QUIÉN PERJUDICÓ` · `AL REY: FRAUDES EN LAS CUENTAS DE SU TESORO` | Q, p. 85 |
+| «Qué le pasó: el libro no lo cuenta» | Cae el sello (hueco del registro) `EL LIBRO NO LO CUENTA` | Q, pp. 84-86 y nn. 59-60 |
+| «Sí cuenta por qué se permitían esas ganancias: las más altas autoridades recibían de regalo barras de plata el día de su santo» | Ventana `V_REGALOS`: arriba, dos siluetas (`LAS MÁS ALTAS AUTORIDADES`); abajo, el cajón de barras (`REGALO: BARRAS DE PLATA`) **sube** hacia ellas, `EL DÍA DE SU SANTO`. Primera respuesta a «hasta qué nivel». **Mascota 2** al volver al corcho | Q, p. 85 |
 
 **Aire:**
 - Después de «¿quién podía parar la corrupción…?» (pausa de 1,5 s, que pasa a 4,5): **+3 s**. La pregunta queda sola y, debajo de ella, se traza el riel de izquierda a derecha, de `1560` a `1826`; se enciende el tramo `1750-1820` y el cursor cae en 1758 con un tic. Es la primera vez que el espectador ve la columna del video: necesita mirarla sin que le hablen.
@@ -333,6 +338,8 @@ En mil setecientos cuarenta y nueve escribieron un informe secreto para los mini
 
 Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí. [PAUSA 0,6s] Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción. [PAUSA 1s]
 
+Para ese abuso, la época ya tenía una palabra: corruptela. [PAUSA 0,5s] El diccionario de mil setecientos veintinueve la definía así: «mala costumbre, o abuso, introducido contra la ley». [PAUSA 1,5s]
+
 Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está por qué Ulloa perdió. [PAUSA 1s]
 
 **Voz v6.2 (5 dic.):** 14 frases. Apunte H4 de Gerson: el barco del regreso no se explicaba. Cuatro frases nuevas después de «la orden aparte»: barcos separados (oct. 1744), Juan llegó sin problema, captura británica del navío francés y papeles por la borda, buen trato en Londres y la Royal Society (Q, pp. 65-66). El respiro sin voz del barco pasa a tener voz. Toma nueva de s01 (73 s).
@@ -346,13 +353,17 @@ Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentr
 | Frase que la nombra | Pieza que entra | Fuente |
 |---|---|---|
 | «No era la primera vez que Ulloa denunciaba algo así» | La cámara entra en la foto de Ulloa y sale al riel | Q, p. 60 |
-| «En mil setecientos treinta y cinco, el rey Felipe Quinto lo mandó a Quito» | El recorte del rey, con su nombre una vez: `FELIPE V · REY DE ESPAÑA, 1700-1746`. Ficha `1735 · ENCARGO DEL REY`; Quito con su volcán (`quito-volcan.png`, paneo) | Q, pp. 63-64 |
+| «En mil setecientos treinta y cinco, el rey Felipe Quinto lo mandó a Quito» | El recorte del rey, con su nombre una vez: `FELIPE V · REY DE ESPAÑA, 1700-1746`. Fondo partido en diagonal: a la izquierda, el mapa ilustrado con **QUITO, LIMA y HUANCAVELICA** marcados (punto y rótulo; sin el pie de la atribución, v6.2, H3); a la derecha, Quito con su volcán (`quito-volcan.png`) | Q, pp. 63-64 |
 | «Jorge Juan» | Su foto, marco **añil**; `ULLOA, 19 AÑOS · JUAN, 22 AÑOS` | Q, pp. 63-64 y n. 7 |
 | «medir la forma de la Tierra» | El arco de meridiano en tiza | Q, pp. 63-64 |
 | «una orden aparte» | El segundo sobre, lacrado: `INSTRUCCIONES SEPARADAS · 22 DE ABRIL DE 1735` | Q, p. 64 y n. 7 |
-| (aire, sin voz) | La ruta `1736-1744` y el barco de regreso | Q, p. 60; p. 65 |
-| «un informe secreto» | El manuscrito: `«DISCURSO Y REFLEXIONES POLÍTICAS…» · 1749` · `RECREACIÓN` | Q, p. 60; p. 72 |
-| «Empieza el abuso del Perú…» | La línea se escribe a pluma; el corrector la subraya | Q, p. 72 y n. 30 |
+| «En mil setecientos cuarenta y cuatro volvieron a España en barcos separados» (v6.2, H4) | La barra `1736-1744`; el hito `1744` dice `BARCOS SEPARADOS · CAPTURAN A ULLOA`; tira `OCTUBRE DE 1744 · BARCOS SEPARADOS` y dos barcos sin bandera, apartados | Q, p. 65 |
+| «Juan llegó sin problemas» | Su medallón y la tira `LLEGÓ SIN PROBLEMAS` | Q, p. 65 |
+| «La marina británica capturó el barco de Ulloa» | El navío francés (`navio-frances.png`) y la tira `CAPTURADO POR LA MARINA BRITÁNICA` / `EL BARCO FRANCÉS DE ULLOA` (sin buque británico: el de 1825 no vale para 1744) | Q, p. 65 |
+| «echó al mar los papeles secretos» | Un pliego lacrado cae; tira `ECHÓ AL MAR LOS PAPELES SECRETOS` | Q, p. 65 |
+| «la Royal Society… lo hizo miembro» | Tira `LONDRES · LA ROYAL SOCIETY LO HACE MIEMBRO`; después `VUELVE A ESPAÑA EN 1746` (lo trae la pantalla) | Q, p. 66 |
+| «un informe secreto» | El manuscrito: `«DISCURSO Y REFLEXIONES POLÍTICAS…» · 1749` · `RECREACIÓN`. Sin el sello de lacre flotando junto a él (v6.2, H6) | Q, p. 60; p. 72 |
+| «Empieza el abuso del Perú…» | A pantalla negra, en **negrita** y un 10 % más grande (106 px), **sin subrayado rojo** (v6.2, H5); no vuelve | Q, p. 72 y n. 30 |
 | «Hablaban del virrey» | El sillón con la ficha `VIRREY`, unido a siluetas `GRUPOS DE PODER LOCALES` | Q, p. 72 |
 | «Para Quiroz» | Su medallón, en el carril de abajo (ya presentado en la ESC 0: aquí sin ficha larga) | Q, p. 62 |
 | «un texto fundador» | La cita de Quiroz en tarjeta, con su página | Q, p. 62 |
@@ -361,7 +372,7 @@ Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentr
 
 **Aire:**
 - El viaje del riel de 1758 a 1735 dura 2,5 s y cae en la pausa de 0,6 s después de «algo así»: **+2 s**.
-- Los respiros R4 (la ruta y los papeles al mar, 5,5 s) y R2 (*corruptela*, 7 s) del A3 se conservan. En el R4, el barco es uno de los recursos nuevos (ver `planos_v4.md`), **sin bandera**: el libro no dice de qué país era.
+- v6.2 (H4): el respiro R4 (la ruta y los papeles al mar) ya no existe: ahora tiene voz (frases 5 a 8). El respiro R2 (*corruptela*, 7 s) del A3 se conserva. Los barcos van **sin bandera**.
 - Total nuevo: **+2 s**.
 
 **Mascotas:** 3 (gato, escalón 1). **Utilería y expresiones:** ninguna.
@@ -377,7 +388,7 @@ Pero el abuso que denunciaban venía de mucho antes. [PAUSA 0,5s] Según Ulloa y
 
 Según Quiroz, la Corona los vendía para pagar sus guerras en Europa sin cobrarles más impuestos a las élites de aquí. [PAUSA 1,2s]
 
-Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos. [PAUSA 0,4s] Murió antes de llegar a Lima. [PAUSA 1s] Según Quiroz, una carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía. [PAUSA 1s] Esa práctica se abolió recién en mil ochocientos doce. [PAUSA 1,2s]
+Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos. [PAUSA 0,4s] Murió antes de llegar a Lima. [PAUSA 1s] Según Quiroz, una carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía. [PAUSA 2,5s] Esa práctica se abolió recién en mil ochocientos doce. [PAUSA 1,2s]
 
 Para lo que el virrey ganaba ilegalmente desde su puesto, Quiroz usa una palabra: su premio. [PAUSA 2,5s]
 
@@ -418,7 +429,7 @@ Entonces, la Corona vendía los cargos, y el que pagaba por uno venía a sacar d
 **Cambio:** de «el virrey representa al rey» a «el virrey viene a recuperar lo suyo».
 
 **VO:**
-Un ejemplo de antes de Ulloa. [PAUSA 0,4s] En mil setecientos siete llegó a Lima el virrey marqués de Castelldosrius. [PAUSA 0,5s] No compró el cargo: Felipe Quinto, el primer rey Borbón, se lo dio como recompensa. [PAUSA 0,5s] Pero llegaba, dice Quiroz, «fuertemente endeudado», y tal vez contaba con recuperar su fortuna en el Perú. [PAUSA 1,2s]
+Un ejemplo de antes de Ulloa. [PAUSA 0,4s] En mil setecientos siete llegó a Lima el virrey marqués de Castelldosrius. [PAUSA 0,5s] No compró el cargo. [PAUSA 0,4s] Había sido embajador de España en la corte de Luis Catorce, en Francia, y apoyó sin condiciones a Felipe Quinto, el primer rey Borbón, en la guerra por la corona española. [PAUSA 0,5s] En mil setecientos dos, el rey le dio el virreinato del Perú como recompensa. [PAUSA 0,4s] Pero la guerra en el mar no lo dejó embarcarse hasta mil setecientos seis, y esa misma guerra le costó sus propiedades en Barcelona, que cayó en manos del bando rival. [PAUSA 0,6s] Por eso llegaba, dice Quiroz, «fuertemente endeudado», y tal vez contaba con recuperar su fortuna en el Perú. [PAUSA 1,2s]
 
 Se asoció con comerciantes de alto rango, nacidos en España. [PAUSA 0,4s] Contra las órdenes de la Corona, ellos metían mercancía de contrabando en barcos franceses. [PAUSA 0,6s] De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte. [PAUSA 1,2s]
 

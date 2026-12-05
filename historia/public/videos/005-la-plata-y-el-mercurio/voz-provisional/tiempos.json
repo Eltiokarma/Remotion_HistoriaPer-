@@ -1,261 +1,331 @@
 {
  "s00": {
-  "duracion": 83.6,
+  "duracion": 97.13,
   "frases": [
    {
+    "texto": "Huancavelica, mil setecientos cincuenta y ocho.",
     "desde": 0.3,
-    "hasta": 2.61,
-    "texto": "Huancavelica, mil setecientos cincuenta y ocho."
+    "hasta": 3.22
    },
    {
-    "desde": 3.21,
-    "hasta": 8.59,
-    "texto": "Antonio de Ulloa llega a gobernar este pueblo y su mina, e intenta limpiarla."
+    "texto": "Antonio de Ulloa llega a gobernar este pueblo y su mina, donde encuentra fraudes en las rentas del rey.",
+    "desde": 3.82,
+    "hasta": 9.16
    },
    {
-    "desde": 9.19,
-    "hasta": 12.65,
-    "texto": "En menos de seis años, el acusado es él."
+    "texto": "Intenta castigar a los responsables y, en menos de seis años, el acusado es él.",
+    "desde": 9.66,
+    "hasta": 14.84
    },
    {
-    "desde": 13.85,
-    "hasta": 19.62,
-    "texto": "Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién podía pararlo?"
+    "texto": "¿Hasta qué nivel había llegado la corrupción durante el virreinato?",
+    "desde": 15.84,
+    "hasta": 18.92
    },
    {
-    "desde": 21.12,
-    "hasta": 28.43,
-    "texto": "Ulloa era marino y hombre de ciencia, y la mina era la única fuente importante de mercurio en América."
+    "texto": "Ulloa era marino y hombre de ciencia, y la mina era la única fuente importante de mercurio en América.",
+    "desde": 20.42,
+    "hasta": 26.16
    },
    {
-    "desde": 29.03,
-    "hasta": 34.8,
-    "texto": "A ese metal también se le llamaba azogue, y era fundamental para refinar la plata."
+    "texto": "A ese metal también se le llamaba azogue, y era fundamental para refinar la plata.",
+    "desde": 26.76,
+    "hasta": 31.42
    },
    {
-    "desde": 36.0,
-    "hasta": 43.31,
-    "texto": "Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas."
+    "texto": "Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas.",
+    "desde": 32.62,
+    "hasta": 39.42
    },
    {
-    "desde": 43.66,
-    "hasta": 50.2,
-    "texto": "No se las entregó: ni las del tesoro, ni las de los mineros, ni las del mercurio."
+    "texto": "No se las entregó: ni las del tesoro, ni las de los mineros, ni las del mercurio.",
+    "desde": 39.77,
+    "hasta": 44.03
    },
    {
-    "desde": 51.2,
-    "hasta": 57.35,
-    "texto": "Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año."
+    "texto": "Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año.",
+    "desde": 45.03,
+    "hasta": 50.19
    },
    {
-    "desde": 58.15,
-    "hasta": 61.61,
-    "texto": "Un trabajador libre de la mina recibía unos doscientos."
+    "texto": "Un trabajador libre de la mina recibía unos doscientos.",
+    "desde": 50.99,
+    "hasta": 53.77
    },
    {
-    "desde": 63.11,
-    "hasta": 70.42,
-    "texto": "Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú."
+    "texto": "Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú.",
+    "desde": 55.27,
+    "hasta": 60.43
    },
    {
-    "desde": 71.22,
-    "hasta": 74.68,
-    "texto": "Para responder esa pregunta, aquí se abre un expediente."
+    "texto": "Para responder esa pregunta, aquí se abren varios expedientes.",
+    "desde": 61.23,
+    "hasta": 64.55
    },
    {
-    "desde": 75.18,
-    "hasta": 82.1,
-    "texto": "De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó."
+    "texto": "De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó.",
+    "desde": 65.05,
+    "hasta": 70.13
+   },
+   {
+    "texto": "El primero es el de Vega.",
+    "desde": 71.13,
+    "hasta": 72.45
+   },
+   {
+    "texto": "Qué hizo: según Ulloa, en su gobierno la mina se explotaba sin cuidar que se derrumbara, y la venta del mercurio se volvió un negocio privado.",
+    "desde": 73.05,
+    "hasta": 80.69
+   },
+   {
+    "texto": "A quién perjudicó: al rey, con fraudes en las cuentas de su tesoro.",
+    "desde": 81.29,
+    "hasta": 85.01
+   },
+   {
+    "texto": "Qué le pasó: el libro no lo cuenta.",
+    "desde": 85.61,
+    "hasta": 87.65
+   },
+   {
+    "texto": "Sí cuenta por qué se permitían esas ganancias: las más altas autoridades recibían de regalo barras de plata el día de su santo.",
+    "desde": 88.45,
+    "hasta": 95.63
    }
   ]
  },
  "s01": {
-  "duracion": 62.95,
+  "duracion": 86.73,
   "frases": [
    {
+    "texto": "No era la primera vez que Ulloa denunciaba algo así.",
     "desde": 0.3,
-    "hasta": 4.15,
-    "texto": "No era la primera vez que Ulloa denunciaba algo así."
+    "hasta": 2.84
    },
    {
-    "desde": 4.75,
-    "hasta": 12.44,
-    "texto": "En mil setecientos treinta y cinco, el rey Felipe Quinto lo mandó a Quito con otro joven marino, Jorge Juan."
+    "texto": "En mil setecientos treinta y cinco, el rey Felipe Quinto lo mandó a Quito con otro joven marino, Jorge Juan.",
+    "desde": 3.44,
+    "hasta": 9.38
    },
    {
-    "desde": 12.94,
-    "hasta": 18.32,
-    "texto": "Iban a ayudar a unos científicos franceses a medir la forma de la Tierra."
+    "texto": "Iban a ayudar a unos científicos franceses a medir la forma de la Tierra.",
+    "desde": 9.88,
+    "hasta": 13.44
    },
    {
-    "desde": 18.72,
-    "hasta": 24.49,
-    "texto": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente."
+    "texto": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
+    "desde": 13.84,
+    "hasta": 18.9
    },
    {
-    "desde": 25.69,
-    "hasta": 31.85,
-    "texto": "En mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros de la Corona."
+    "texto": "En mil setecientos cuarenta y cuatro volvieron a España en barcos separados, para no perderlo todo si uno naufragaba.",
+    "desde": 20.1,
+    "hasta": 26.02
    },
    {
-    "desde": 32.2,
-    "hasta": 35.27,
-    "texto": "Hacia el final, lo dijeron en una línea:"
+    "texto": "Juan llegó sin problemas.",
+    "desde": 26.62,
+    "hasta": 27.94
    },
    {
-    "desde": 35.77,
-    "hasta": 39.62,
-    "texto": "«Empieza el abuso del Perú desde aquellos que debieran corregirlo»."
+    "texto": "La marina británica capturó el barco de Ulloa, y antes de que lo apresaran, él echó al mar los papeles secretos que llevaba.",
+    "desde": 28.34,
+    "hasta": 34.58
    },
    {
-    "desde": 41.12,
-    "hasta": 47.66,
-    "texto": "Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí."
+    "texto": "Aun así, en Londres lo trataron bien, y la Royal Society, la sociedad científica inglesa, lo hizo miembro.",
+    "desde": 35.38,
+    "hasta": 41.64
    },
    {
-    "desde": 48.26,
-    "hasta": 53.26,
-    "texto": "Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción."
+    "texto": "En mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros de la Corona.",
+    "desde": 42.84,
+    "hasta": 47.56
    },
    {
-    "desde": 54.26,
-    "hasta": 61.95,
-    "texto": "Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está por qué Ulloa perdió."
+    "texto": "Hacia el final, lo dijeron en una línea:",
+    "desde": 47.91,
+    "hasta": 50.09
+   },
+   {
+    "texto": "«Empieza el abuso del Perú desde aquellos que debieran corregirlo».",
+    "desde": 50.59,
+    "hasta": 54.15
+   },
+   {
+    "texto": "Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí.",
+    "desde": 55.65,
+    "hasta": 60.43
+   },
+   {
+    "texto": "Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción.",
+    "desde": 61.03,
+    "hasta": 66.07
+   },
+   {
+    "texto": "Para ese abuso, la época ya tenía una palabra: corruptela.",
+    "desde": 67.07,
+    "hasta": 70.81
+   },
+   {
+    "texto": "El diccionario de mil setecientos veintinueve la definía así: «mala costumbre, o abuso, introducido contra la ley».",
+    "desde": 71.31,
+    "hasta": 78.05
+   },
+   {
+    "texto": "Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está por qué Ulloa perdió.",
+    "desde": 79.55,
+    "hasta": 85.73
    }
   ]
  },
  "s02": {
-  "duracion": 81.93,
+  "duracion": 69.24,
   "frases": [
    {
+    "texto": "Pero el abuso que denunciaban venía de mucho antes.",
     "desde": 0.3,
-    "hasta": 3.76,
-    "texto": "Pero el abuso que denunciaban venía de mucho antes."
+    "hasta": 3.48
    },
    {
-    "desde": 4.26,
-    "hasta": 14.65,
-    "texto": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro."
+    "texto": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
+    "desde": 3.98,
+    "hasta": 11.92
    },
    {
-    "desde": 15.05,
-    "hasta": 18.51,
-    "texto": "Después sumó otros más altos, hasta el de juez."
+    "texto": "Después sumó otros más altos, hasta el de juez.",
+    "desde": 12.32,
+    "hasta": 14.92
    },
    {
-    "desde": 18.91,
-    "hasta": 22.37,
-    "texto": "Los compradores eran sobre todo criollos ricos, nacidos aquí."
+    "texto": "Los compradores eran sobre todo criollos ricos, nacidos aquí.",
+    "desde": 15.32,
+    "hasta": 18.64
    },
    {
-    "desde": 22.97,
-    "hasta": 28.74,
-    "texto": "A eso se le llamaba un cargo venal: un cargo que se pagaba para obtenerlo."
+    "texto": "A eso se le llamaba un cargo venal: un cargo que se pagaba para obtenerlo.",
+    "desde": 19.24,
+    "hasta": 23.64
    },
    {
-    "desde": 29.94,
-    "hasta": 38.02,
-    "texto": "Según Quiroz, la Corona los vendía para pagar sus guerras en Europa sin cobrarles más impuestos a las élites de aquí."
+    "texto": "Según Quiroz, la Corona los vendía para pagar sus guerras en Europa sin cobrarles más impuestos a las élites de aquí.",
+    "desde": 24.84,
+    "hasta": 31.0
    },
    {
-    "desde": 39.22,
-    "hasta": 46.91,
-    "texto": "Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos."
+    "texto": "Se llegó a vender hasta el cargo de virrey: el conde de Cañete lo compró por doscientos cincuenta mil pesos.",
+    "desde": 32.2,
+    "hasta": 37.9
    },
    {
-    "desde": 47.31,
-    "hasta": 49.62,
-    "texto": "Murió antes de llegar a Lima."
+    "texto": "Murió antes de llegar a Lima.",
+    "desde": 38.3,
+    "hasta": 39.56
    },
    {
-    "desde": 50.62,
-    "hasta": 57.54,
-    "texto": "Según Quiroz, una carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía."
+    "texto": "Según Quiroz, una carta anónima de mil seiscientos sesenta lo explicaba: el que compraba un cargo también vendía.",
+    "desde": 40.56,
+    "hasta": 47.06
    },
    {
-    "desde": 58.54,
-    "hasta": 62.0,
-    "texto": "Esa práctica se abolió recién en mil ochocientos doce."
+    "texto": "Esa práctica se abolió recién en mil ochocientos doce.",
+    "desde": 49.56,
+    "hasta": 52.42
    },
    {
-    "desde": 63.2,
-    "hasta": 69.35,
-    "texto": "Para lo que el virrey ganaba ilegalmente desde su puesto, Quiroz usa una palabra: su premio."
+    "texto": "Para lo que el virrey ganaba ilegalmente desde su puesto, Quiroz usa una palabra: su premio.",
+    "desde": 53.62,
+    "hasta": 58.98
    },
    {
-    "desde": 71.85,
-    "hasta": 79.93,
-    "texto": "Entonces, la Corona vendía los cargos, y el que pagaba por uno venía a sacar de él lo que había pagado."
+    "texto": "Entonces, la Corona vendía los cargos, y el que pagaba por uno venía a sacar de él lo que había pagado.",
+    "desde": 61.48,
+    "hasta": 67.24
    }
   ]
  },
  "s03": {
-  "duracion": 75.53,
+  "duracion": 82.69,
   "frases": [
    {
+    "texto": "Un ejemplo de antes de Ulloa.",
     "desde": 0.3,
-    "hasta": 2.61,
-    "texto": "Un ejemplo de antes de Ulloa."
+    "hasta": 1.94
    },
    {
-    "desde": 3.01,
-    "hasta": 7.62,
-    "texto": "En mil setecientos siete llegó a Lima el virrey marqués de Castelldosrius."
+    "texto": "En mil setecientos siete llegó a Lima el virrey marqués de Castelldosrius.",
+    "desde": 2.34,
+    "hasta": 5.5
    },
    {
-    "desde": 8.12,
-    "hasta": 13.89,
-    "texto": "No compró el cargo: Felipe Quinto, el primer rey Borbón, se lo dio como recompensa."
+    "texto": "No compró el cargo.",
+    "desde": 6.0,
+    "hasta": 6.9
    },
    {
-    "desde": 14.39,
-    "hasta": 20.93,
-    "texto": "Pero llegaba, dice Quiroz, «fuertemente endeudado», y tal vez contaba con recuperar su fortuna en el Perú."
+    "texto": "Había sido embajador de España en la corte de Luis Catorce, en Francia, y apoyó sin condiciones a Felipe Quinto, el primer rey Borbón, en la guerra por la corona española.",
+    "desde": 7.3,
+    "hasta": 16.88
    },
    {
-    "desde": 22.13,
-    "hasta": 25.98,
-    "texto": "Se asoció con comerciantes de alto rango, nacidos en España."
+    "texto": "En mil setecientos dos, el rey le dio el virreinato del Perú como recompensa.",
+    "desde": 17.38,
+    "hasta": 21.48
    },
    {
-    "desde": 26.38,
-    "hasta": 31.76,
-    "texto": "Contra las órdenes de la Corona, ellos metían mercancía de contrabando en barcos franceses."
+    "texto": "Pero la guerra en el mar no lo dejó embarcarse hasta mil setecientos seis, y esa misma guerra le costó sus propiedades en Barcelona, que cayó en manos del bando rival.",
+    "desde": 21.88,
+    "hasta": 30.54
    },
    {
-    "desde": 32.36,
-    "hasta": 38.9,
-    "texto": "De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte."
+    "texto": "Por eso llegaba, dice Quiroz, «fuertemente endeudado», y tal vez contaba con recuperar su fortuna en el Perú.",
+    "desde": 31.14,
+    "hasta": 37.2
    },
    {
-    "desde": 40.1,
-    "hasta": 41.64,
-    "texto": "Lo denunciaron comerciantes rivales."
+    "texto": "Se asoció con comerciantes de alto rango, nacidos en España.",
+    "desde": 38.4,
+    "hasta": 41.62
    },
    {
-    "desde": 42.04,
-    "hasta": 51.27,
-    "texto": "En Madrid, el fiscal del caso calculó que, en diez años, los franceses se habían llevado cerca de cien millones de pesos en plata."
+    "texto": "Contra las órdenes de la Corona, ellos metían mercancía de contrabando en barcos franceses.",
+    "desde": 42.02,
+    "hasta": 46.68
    },
    {
-    "desde": 51.87,
-    "hasta": 56.87,
-    "texto": "Y sostuvo que el palacio del virrey se había convertido en un «burdel»."
+    "texto": "De ese negocio, de unos tres millones de pesos, el virrey se quedó con la cuarta parte.",
+    "desde": 47.28,
+    "hasta": 52.12
    },
    {
-    "desde": 58.07,
-    "hasta": 64.61,
-    "texto": "Castelldosrius fue separado del cargo, una sanción con pocos precedentes, y murió en Lima esperando su apelación."
+    "texto": "Lo denunciaron comerciantes rivales.",
+    "desde": 53.32,
+    "hasta": 55.1
    },
    {
-    "desde": 65.61,
-    "hasta": 71.38,
-    "texto": "Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas."
+    "texto": "En Madrid, el fiscal del caso calculó que, en diez años, los franceses se habían llevado cerca de cien millones de pesos en plata.",
+    "desde": 55.5,
+    "hasta": 62.72
    },
    {
-    "desde": 71.73,
-    "hasta": 74.03,
-    "texto": "Lo grueso se sacaba más abajo."
+    "texto": "Y sostuvo que el palacio del virrey se había convertido en un «burdel».",
+    "desde": 63.32,
+    "hasta": 67.08
+   },
+   {
+    "texto": "Castelldosrius fue separado del cargo, una sanción con pocos precedentes, y murió en Lima esperando su apelación.",
+    "desde": 68.28,
+    "hasta": 73.64
+   },
+   {
+    "texto": "Pero, en las cuentas de Quiroz, lo del virrey era de las partes más chicas.",
+    "desde": 74.64,
+    "hasta": 78.92
+   },
+   {
+    "texto": "Lo grueso se sacaba más abajo.",
+    "desde": 79.27,
+    "hasta": 81.19
    }
   ]
  },

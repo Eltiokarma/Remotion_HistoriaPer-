@@ -1,6 +1,6 @@
 {
  "s00": {
-  "duracion": 93.07,
+  "duracion": 93.49,
   "frases": [
    {
     "texto": "Huancavelica, mil setecientos cincuenta y ocho.",
@@ -22,181 +22,193 @@
    },
    {
     "texto": "¿Hasta qué nivel había llegado la corrupción durante el virreinato?",
-    "desde": 16.0,
-    "hasta": 19.08,
+    "desde": 15.8,
+    "hasta": 18.88,
     "cubre": 1.0
    },
    {
     "texto": "Ulloa era marino y hombre de ciencia, y la mina era la única fuente importante de mercurio en América.",
-    "desde": 20.58,
-    "hasta": 26.32,
+    "desde": 20.38,
+    "hasta": 26.12,
     "cubre": 1.0
    },
    {
     "texto": "A ese metal también se le llamaba azogue, y era fundamental para refinar la plata.",
-    "desde": 26.66,
-    "hasta": 31.32,
+    "desde": 26.46,
+    "hasta": 31.12,
     "cubre": 1.0
    },
    {
     "texto": "Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas.",
-    "desde": 32.52,
-    "hasta": 39.32,
+    "desde": 32.32,
+    "hasta": 39.12,
     "cubre": 1.0
    },
    {
     "texto": "No se las entregó: ni las del tesoro, ni las de los mineros, ni las del mercurio.",
-    "desde": 39.74,
-    "hasta": 44.0,
+    "desde": 39.54,
+    "hasta": 43.8,
     "cubre": 1.0
    },
    {
     "texto": "Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año.",
-    "desde": 45.0,
-    "hasta": 50.16,
+    "desde": 44.8,
+    "hasta": 49.96,
     "cubre": 0.9375
    },
    {
     "texto": "Un trabajador libre de la mina recibía unos doscientos.",
-    "desde": 50.5,
-    "hasta": 53.28,
+    "desde": 50.3,
+    "hasta": 53.08,
     "cubre": 1.0
    },
    {
     "texto": "Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú.",
-    "desde": 54.78,
-    "hasta": 59.94,
+    "desde": 54.58,
+    "hasta": 59.74,
     "cubre": 1.0
    },
    {
     "texto": "Para responder esa pregunta, aquí se abren varios expedientes.",
-    "desde": 60.3,
-    "hasta": 63.62,
+    "desde": 60.1,
+    "hasta": 63.42,
     "cubre": 1.0
    },
    {
     "texto": "De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó.",
-    "desde": 63.98,
-    "hasta": 69.06,
+    "desde": 63.78,
+    "hasta": 68.86,
     "cubre": 1.0
    },
    {
     "texto": "El primero es el de Vega.",
-    "desde": 69.44,
-    "hasta": 70.76,
+    "desde": 69.86,
+    "hasta": 71.18,
     "cubre": 1.0
    },
    {
     "texto": "Qué hizo: según Ulloa, en su gobierno la mina se explotaba sin cuidar que se derrumbara, y la venta del mercurio se volvió un negocio privado.",
-    "desde": 71.14,
-    "hasta": 78.78,
+    "desde": 71.56,
+    "hasta": 79.2,
     "cubre": 1.0
    },
    {
     "texto": "A quién perjudicó: al rey, con fraudes en las cuentas de su tesoro.",
-    "desde": 79.12,
-    "hasta": 82.84,
+    "desde": 79.54,
+    "hasta": 83.26,
     "cubre": 1.0
    },
    {
     "texto": "Qué le pasó: el libro no lo cuenta.",
-    "desde": 83.16,
-    "hasta": 85.2,
+    "desde": 83.58,
+    "hasta": 85.62,
     "cubre": 1.0
    },
    {
     "texto": "Sí cuenta por qué se permitían esas ganancias: las más altas autoridades recibían de regalo barras de plata el día de su santo.",
-    "desde": 85.6,
-    "hasta": 92.78,
+    "desde": 86.02,
+    "hasta": 93.2,
     "cubre": 1.0
    }
   ]
  },
  "s01": {
-  "duracion": 72.97,
+  "duracion": 84.81,
   "frases": [
    {
     "texto": "No era la primera vez que Ulloa denunciaba algo así.",
     "desde": 0.3,
-    "hasta": 2.92,
+    "hasta": 2.84,
     "cubre": 1.0
    },
    {
     "texto": "En mil setecientos treinta y cinco, el rey Felipe Quinto lo mandó a Quito con otro joven marino, Jorge Juan.",
-    "desde": 3.44,
-    "hasta": 9.38,
+    "desde": 3.4,
+    "hasta": 9.34,
     "cubre": 0.95
    },
    {
     "texto": "Iban a ayudar a unos científicos franceses a medir la forma de la Tierra.",
-    "desde": 9.84,
-    "hasta": 13.62,
+    "desde": 9.8,
+    "hasta": 13.36,
     "cubre": 1.0
    },
    {
     "texto": "Pero llevaban además una orden aparte: informar al rey sobre los lugares y su gente.",
-    "desde": 13.98,
-    "hasta": 19.12,
+    "desde": 13.72,
+    "hasta": 18.78,
     "cubre": 1.0
    },
    {
     "texto": "En mil setecientos cuarenta y cuatro volvieron a España en barcos separados, para no perderlo todo si uno naufragaba.",
-    "desde": 20.32,
-    "hasta": 26.34,
+    "desde": 19.98,
+    "hasta": 25.9,
     "cubre": 1.0
    },
    {
     "texto": "Juan llegó sin problemas.",
-    "desde": 26.8,
-    "hasta": 28.08,
+    "desde": 26.3,
+    "hasta": 27.62,
     "cubre": 1.0
    },
    {
     "texto": "La marina británica capturó el barco de Ulloa, y antes de que lo apresaran, él echó al mar los papeles secretos que llevaba.",
-    "desde": 28.46,
-    "hasta": 34.84,
+    "desde": 28.02,
+    "hasta": 34.26,
     "cubre": 1.0
    },
    {
     "texto": "Aun así, en Londres lo trataron bien, y la Royal Society, la sociedad científica inglesa, lo hizo miembro.",
-    "desde": 36.34,
-    "hasta": 42.64,
+    "desde": 34.66,
+    "hasta": 40.92,
     "cubre": 1.0
    },
    {
     "texto": "En mil setecientos cuarenta y nueve escribieron un informe secreto para los ministros de la Corona.",
-    "desde": 42.96,
-    "hasta": 47.84,
+    "desde": 42.12,
+    "hasta": 46.84,
     "cubre": 1.0
    },
    {
     "texto": "Hacia el final, lo dijeron en una línea:",
-    "desde": 48.84,
-    "hasta": 51.04,
+    "desde": 47.2,
+    "hasta": 49.38,
     "cubre": 1.0
    },
    {
     "texto": "«Empieza el abuso del Perú desde aquellos que debieran corregirlo».",
-    "desde": 51.48,
-    "hasta": 55.04,
+    "desde": 49.74,
+    "hasta": 53.3,
     "cubre": 1.0
    },
    {
     "texto": "Hablaban del virrey, que gobernaba en nombre del rey, coludido con los grupos de poder de aquí.",
-    "desde": 55.4,
-    "hasta": 60.26,
+    "desde": 54.8,
+    "hasta": 59.58,
     "cubre": 1.0
    },
    {
     "texto": "Para Quiroz, ese informe puede considerarse un texto fundador de la tradición anticorrupción.",
-    "desde": 60.58,
-    "hasta": 65.76,
+    "desde": 59.92,
+    "hasta": 64.96,
+    "cubre": 1.0
+   },
+   {
+    "texto": "Para ese abuso, la época ya tenía una palabra: corruptela.",
+    "desde": 65.96,
+    "hasta": 69.7,
+    "cubre": 1.0
+   },
+   {
+    "texto": "El diccionario de mil setecientos veintinueve la definía así: «mala costumbre, o abuso, introducido contra la ley».",
+    "desde": 70.04,
+    "hasta": 76.78,
     "cubre": 1.0
    },
    {
     "texto": "Antes de volver a Huancavelica, hay que ver cómo funcionaba ese abuso por dentro: ahí está por qué Ulloa perdió.",
-    "desde": 66.16,
-    "hasta": 72.58,
+    "desde": 78.28,
+    "hasta": 84.46,
     "cubre": 1.0
    }
   ]
