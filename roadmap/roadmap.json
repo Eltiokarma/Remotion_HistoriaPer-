@@ -3913,15 +3913,15 @@
       "id": "e2-nivel-ep1",
       "fase": "e2",
       "titulo": "Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones",
-      "entregable": "s02, s08 y s09 regrabadas; animatic con las correcciones de composición (A6, A7, A8, A13, A16); música v3 continua de la biblioteca, voz 20,6-23,7 dB sobre la música, un solo silencio (s03, 2,08 s). Los cuatro arreglos que faltaban (PREG de s00, V_BONO, DUPLICAN, V_CUENTA) aplicados el 5-dic; música desde los WAV de Drive, en curso",
-      "estado": "en_curso",
+      "entregable": "s02, s08 y s09 regrabadas; animatic con las correcciones de composición (A6, A7, A8, A13, A16); música v3 continua de la biblioteca, voz 20,6-23,7 dB sobre la música, un solo silencio (s03, 2,08 s). Los cuatro arreglos que faltaban (PREG de s00, V_BONO, DUPLICAN, V_CUENTA) aplicados el 5-dic; música v3 con cinco pistas leídas de los WAV de Drive (tajadas, país, la deuda, el hombre y tres velocidades), mismas medidas. Sin escuchar: falta que Gerson la oiga",
+      "estado": "hecho",
       "depende_de": [
         "e2-gancho-v7-cierre"
       ],
       "prevista": null,
       "real": {
         "inicio": "2026-12-05",
-        "fin": null
+        "fin": "2026-12-05"
       },
       "bloqueo": null,
       "evidencia": [
@@ -3931,7 +3931,8 @@
         "historia/videos/002-saqueo-patriota/animatic_escenas.py",
         "historia/videos/002-saqueo-patriota/fuentes.md",
         "historia/videos/002-saqueo-patriota/musica_v3_2026-12-05.md",
-        "historia/videos/002-saqueo-patriota/musica_v3_medidas.json"
+        "historia/videos/002-saqueo-patriota/musica_v3_medidas.json",
+        "historia/videos/002-saqueo-patriota/musica_maestros.json"
       ],
       "tiempo": {
         "humano_min": null,

@@ -22,11 +22,13 @@ Mismo método que el Ep. 1 (`005-…/musica_construir.py`, nivel de `producir-ep
 - El único silencio es el de s03 (tras «y más cara»), que declara el animatic con `sil_desde`/`sil_hasta` (anclados al texto en
   `animatic_escenas.py`); la música está presente justo antes y vuelve con otra pista al terminar.
 
-DE DÓNDE SALE LA MÚSICA (límite de esta pasada): los WAV de Suno de la biblioteca (`ep1-tension_v2`, `ep1-respiro_v1`, `ep1-recorrido_v1`,
-`ep1-golpe_v1`, `ep1-rebelion_v1`, `ep1-cierre_v1`, `ep2-recorrido_v1`…) viven en `historia/musica/suno/drive/` (Drive de Gerson, fuera de
-git y de R2) y NO estaban en el contenedor donde se montó esto. Por eso las pistas de abajo son las de la biblioteca que sí están en git:
-los recortes de Suno del Prólogo (familia B de `musica/BIBLIOTECA.md`) y las pistas sintetizadas del Prólogo y del 000 (familia C,
-provisionales). Cuando los WAV estén a mano, se cambian en `PISTAS` y se vuelve a correr: el plan es por función y por texto de la voz.
+DE DÓNDE SALE LA MÚSICA: de los recortes MP3 de la biblioteca que viven en git (los Suno Pro del Prólogo, familia B de `musica/BIBLIOTECA.md`, y las pistas
+sintetizadas del Prólogo y del 000, familia C, provisionales) y, DONDE EL MAESTRO QUEDÓ DEMOSTRADO, del WAV de Suno que Gerson pasó (`V01_mus-*`, en
+`historia/musica/suno/drive/`, fuera de git y de R2). `musica_maestros.py` demuestra por correlación cruzada de la forma de onda qué WAV es el maestro de
+qué MP3 y en qué desfase (`musica_maestros.json`); aquí esas pistas se leen del WAV puesto en el eje de tiempo de su MP3 (mismo segundo de pista que antes:
+las rejillas de compás y los `tp` de las anclas siguen valiendo) y el resto sigue con su MP3. Los WAV de la familia A (`ep1-tension_v2`, `ep1-respiro_v1`,
+`ep1-recorrido_v1`, `ep1-golpe_v1`, `ep1-rebelion_v1`, `ep1-cierre_v1`, `ep2-recorrido_v1`…) también están en esa carpeta pero ESTA pasada no los usa: el plan es
+el mismo y cambiar una pista por otra sería rehacerlo. Sin los WAV a mano, todo cae a los MP3 con un aviso.
 
 Orden de los constructores cuando cambia el animatic: `animatic_construir.py` → `musica_construir.py`.
 """
@@ -87,7 +89,77 @@ IGUALES = [("cuenta", "003-s04-animatic"), ("objec", "003-s03-animatic"), ("meca
            ("serie", "003-s07-animatic"), ("pais", "p6-s03"), ("tajadas", "p6-s00")]   # solo documentan lo que se descartó; ninguna de las del lado derecho está en PISTAS
 
 ESC = MS.carga_escenas(AQUI, PUB)
-FU = MS.Fuentes(HIST / "musica" / "suno" / "drive", RUTA)
+DRIVE = HIST / "musica" / "suno" / "drive"
+FU = MS.Fuentes(DRIVE, RUTA)
+
+
+def carga_maestros():
+    """Pistas cuyo maestro WAV está demostrado (`musica_maestros.json`) y a mano: {pista: audio estéreo a 48 kHz en el eje de tiempo de su MP3, con la
+    ganancia MP3/WAV, y para las compuestas con la ganancia de cada capa en cada instante}. Las que no, siguen con su MP3."""
+    ruta = AQUI / "musica_maestros.json"
+    if not ruta.exists():
+        print("AVISO: no hay musica_maestros.json (python3 musica_maestros.py): todas las pistas salen de sus MP3")
+        return {}, {}
+    datos = json.loads(ruta.read_text(encoding="utf-8"))
+    audios, info = {}, {}
+    for n, d in datos.items():
+        if n not in PISTAS or not d["demostrada"]:
+            continue
+        falta = [c["wav"] for c in d["capas"] if not (DRIVE / f"{c['wav']}.wav").exists()]
+        if falta:
+            print(f"AVISO: {n}: faltan los WAV {falta}; sigue con su MP3")
+            continue
+        n_mp3 = int(round(d["dur_mp3_s"] * MS.SR))
+        if d["compuesta"]:
+            g = d["gate"]
+            t = np.arange(n_mp3) / MS.SR
+            cen = g["centro0_s"] + np.arange(len(g["capas"][0])) * g["hop_s"]
+            y = np.zeros((n_mp3, 2), np.float32)
+            for c, env in zip(d["capas"], g["capas"]):
+                x = FU.audio_wav(DRIVE / f"{c['wav']}.wav")
+                idx = np.arange(n_mp3) + int(round(c["lag_s"] * MS.SR))
+                ok = (idx >= 0) & (idx < len(x))
+                y[ok] += (x[idx[ok]] * np.interp(t[ok], cen, env)[:, None]).astype(np.float32)
+            largo = n_mp3
+        else:
+            c = d["capas"][0]
+            x = FU.audio_wav(DRIVE / f"{c['wav']}.wav")
+            lag = int(round(c["lag_s"] * MS.SR))
+            largo = len(x) - lag                       # el WAV sigue más allá del MP3 (cola); nada se inventa
+            idx = np.arange(max(largo, n_mp3)) + lag
+            ok = (idx >= 0) & (idx < len(x))
+            y = np.zeros((len(idx), 2), np.float32)
+            y[ok] = x[idx[ok]] * np.float32(c["ganancia_mp3_sobre_wav"])
+        audios[n] = y
+        info[n] = {"mp3": d["mp3"], "wav": [c["wav"] for c in d["capas"]], "lag_s": [c["lag_s"] for c in d["capas"]], "dur_maestro_s": round(len(y) / MS.SR, 2),
+                   "dur_mp3_s": d["dur_mp3_s"], "compuesta": d["compuesta"]}
+    return audios, info
+
+
+def _wav(self, ruta):
+    if ruta not in self._cache:
+        self._cache[ruta] = MS.decodifica(ruta)
+    return self._cache[ruta]
+
+
+MS.Fuentes.audio_wav = _wav
+MAESTRO_AUDIO, MAESTRO_INFO = carga_maestros()
+for _n, _y in MAESTRO_AUDIO.items():
+    FU._cache[(_n, None)] = _y
+    print(f"maestro WAV: {_n} ← {MAESTRO_INFO[_n]['wav']} (lag {MAESTRO_INFO[_n]['lag_s']}), {MAESTRO_INFO[_n]['dur_maestro_s']} s (el MP3 duraba {MAESTRO_INFO[_n]['dur_mp3_s']} s)")
+
+
+def ruta_de_rejilla(n):
+    """Para medir el compás: el MP3, o, si la pista sale de un WAV, el maestro ya puesto en el eje del MP3 y cortado donde acaba el MP3 (misma música que
+    midió la rejilla de antes; la cola extra del WAV movería la fase del compás sin que la música cambie). WAV mono en out/, fuera de git."""
+    if n not in MAESTRO_AUDIO:
+        return n, RUTA[n]
+    from scipy.io import wavfile
+    carpeta = HIST / "out" / "ep2-m3"
+    carpeta.mkdir(parents=True, exist_ok=True)
+    f = carpeta / f"maestro-{n}.wav"
+    wavfile.write(f, MS.SR, MAESTRO_AUDIO[n][:int(round(MAESTRO_INFO[n]["dur_mp3_s"] * MS.SR))].mean(1).astype(np.float32))
+    return n + "@wav", f
 DATOS = {e["id"]: e for e in json.loads((AQUI / "escenas.json").read_text(encoding="utf-8"))["escenas"]}
 ORDEN = list(ESC)
 START, _a = {}, 0.0
@@ -95,7 +167,7 @@ for _s in ORDEN:
     START[_s] = _a
     _a += ESC[_s].dur
 TOTAL = _a
-REJ = {n: C.rejilla(n, RUTA[n], BPM[n], REJILLAS) for n in PISTAS}
+REJ = {n: C.rejilla(ruta_de_rejilla(n)[0], ruta_de_rejilla(n)[1], BPM[n], REJILLAS) for n in PISTAS}
 
 
 # ───────────────────────── anclas ─────────────────────────
@@ -222,6 +294,8 @@ def arma():
                 raise SystemExit(f"tramo {sg['pista']}: los puntos no van en orden ({a[0]:.2f} → {b[0]:.2f}; ¿un ancla cambió de lugar?)")
         tp0, tp1 = env[0][0] + sg["k"], env[-1][0] + sg["k"]
         dur = len(FU.audio(sg["pista"])) / MS.SR
+        if sg["pista"] in MAESTRO_INFO and tp0 < max(0.0, -MAESTRO_INFO[sg["pista"]]["lag_s"][0]) - 0.05:
+            raise SystemExit(f"{sg['pista']}: el tramo empieza en el segundo {tp0:.2f}, antes de donde empieza el WAV maestro ({-MAESTRO_INFO[sg['pista']]['lag_s'][0]:.2f} s)")
         if tp0 < -0.01:
             raise SystemExit(f"{sg['pista']}: el tramo empieza en el segundo de pista {tp0:.2f} (antes del principio)")
         if tp1 > dur - 0.3:
@@ -476,7 +550,8 @@ def monta():
         print(s, f"{esc.dur:6.1f} s", " · ".join(f"{p['archivo']} desde {p['desde_s']:.2f} ({len(p['audio']) / MS.SR:.1f} s, "
                                                  f"{(SALIDA / p['archivo']).stat().st_size / 1e6:.2f} MB)" for p in ps))
     holguras = {f"{sg['pista']} (G {sg['x_in'] if sg['x_in'] is not None else 0:.0f})": sg["holgura_s"] for sg in SEGS}
-    out = {"version": "v3", "fecha": "2026-12-05", "escenas": resumen, "empalmes": EMPALMES, "usos_de_pista_s": USOS, "holgura_de_pista_s": holguras}
+    out = {"version": "v3", "fecha": "2026-12-05", "escenas": resumen, "empalmes": EMPALMES, "usos_de_pista_s": USOS, "holgura_de_pista_s": holguras,
+           "maestros_wav": MAESTRO_INFO}
     (AQUI / "musica_v3.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     # musica_v2.json lleva lo mismo que el v3 para `animatic_construir.py` (mismo nombre que en el Ep. 1)
     (AQUI / "musica_v2.json").write_text(json.dumps(resumen, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

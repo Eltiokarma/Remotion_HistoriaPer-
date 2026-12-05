@@ -19,7 +19,7 @@
      "bajo"
     ],
     "motivo": "",
-    "lufs_fragmento": -22.5
+    "lufs_fragmento": -22.4
    },
    {
     "pista": "tajadas",
@@ -535,22 +535,22 @@
    },
    {
     "pista": "tres",
-    "pista_desde": 10.4,
-    "pista_hasta": 47.73,
+    "pista_desde": 12.38,
+    "pista_hasta": 49.54,
     "escena_desde": 103.18,
-    "escena_hasta": 140.51,
+    "escena_hasta": 140.34,
     "estados": [
      "bajo"
     ],
     "motivo": "la cuenta → los desenlaces (s09, «Contra Kinder, los diplomáticos peruanos»)",
-    "lufs_fragmento": -16.2
+    "lufs_fragmento": -16.1
    },
    {
     "pista": "serie",
     "pista_desde": 7.75,
     "pista_hasta": 27.77,
-    "escena_desde": 135.51,
-    "escena_hasta": 155.52,
+    "escena_desde": 135.34,
+    "escena_hasta": 155.35,
     "estados": [
      "presente"
     ],
@@ -560,15 +560,15 @@
    {
     "pista": "nadador",
     "pista_desde": 3.0,
-    "pista_hasta": 34.04,
-    "escena_desde": 150.52,
+    "pista_hasta": 34.21,
+    "escena_desde": 150.35,
     "escena_hasta": 181.56,
     "estados": [
      "bajo",
      "presente"
     ],
     "motivo": "la excepción → el eco en negro (s09, «Entonces, ¿cuán endeudado nace un país…?»)",
-    "lufs_fragmento": -15.2
+    "lufs_fragmento": -15.3
    },
    {
     "pista": "hombre",

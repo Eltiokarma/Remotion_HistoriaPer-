@@ -41,7 +41,7 @@ Instrumentales, con los prompts de `musica/prompts-suno-ep1-a-ep4.md` y de la au
 
 ### B · Suno de Gerson, Prólogo (10-nov-2026, plan **Pro**)
 
-En git solo quedan los recortes por escena de `public/videos/001-el-hombre/musica/` (los WAV originales estaban en el Drive de Gerson y en `musica/suno/`, hoy ausentes de este contenedor). Origen en `videos/001-el-hombre/fuentes.md` (línea de la música de s00 a s06). Licencia: uso comercial según el plan Pro de Suno; **[VERIFICAR]** los términos vigentes y anotar el enlace de cada canción.
+En git quedan los recortes por escena de `public/videos/001-el-hombre/musica/`; los maestros WAV llegaron el 5-dic-2026 (Drive de Gerson → `historia/musica/suno/drive/V01_mus-*.wav`, fuera de git y de R2; tabla al final de esta sección). Origen en `videos/001-el-hombre/fuentes.md` (línea de la música de s00 a s06). Licencia: uso comercial según el plan Pro de Suno; **[VERIFICAR]** los términos vigentes y anotar el enlace de cada canción.
 
 | Recorte | Duración | LUFS | Tonalidad (inf.) | Carácter |
 |---|---:|---:|---|---|
@@ -51,6 +51,24 @@ En git solo quedan los recortes por escena de `public/videos/001-el-hombre/music
 | `001/s04-tres-velocidades`, `s04-capas` | 53,5 s, 71,0 s | −15,8, −13,8 | si menor, re menor | Capas que entran de a una. |
 | `001/s05-aprender-a-medir` | 91,0 s | −17,4 | fa mayor, ≈ 73 BPM | **Calma, medida, 2 onsets por segundo.** Remanso para una cuenta. Usada en Ep. 1 s09 (música v3). |
 | `001/s06-la-deuda`, `s06-puente` | 34,8 s, 39,9 s | −17,7, −16,3 | re mayor, re menor | Puente muy quieto. |
+
+**Maestros WAV de la familia B (Drive de Gerson, 5-dic-2026).** Siete `V01_mus-*.wav`, estéreo a 48 kHz. La correspondencia con los recortes de git se **midió** por correlación cruzada de la forma de onda (`videos/002-saqueo-patriota/musica_maestros.py`, resultado en `musica_maestros.json`): `lag` es el segundo del WAV que cae en el segundo 0 del MP3 (segundo del WAV = segundo del MP3 + lag; un lag negativo es silencio que el MP3 lleva delante). Tonalidad inferida del croma; el tempo del detector de librosa sale doblado o triplicado en las capas E (136, 144, 185) y no se toma: el pulso de `tres-velocidades` medido en el MP3 es de ≈ 67 BPM.
+
+| WAV | Duración | LUFS | Tonalidad (inf.) | Corresponde a (recorte de git) | lag | Parecido medido |
+|---|---:|---:|---|---|---:|---|
+| `V01_mus01_ver03` | 34,8 s | −16,9 | re menor | `001/s00-tajadas` (entero); también `s00-p6` (montaje, lag +0,11 s) | −0,29 s | r = 1,000 mediana, 0,981 mínimo (11 de 11 ventanas de 3 s > 0,95); el MP3 sale a 0,84 del nivel del WAV |
+| `V01_mus02_ver02` | 39,6 s | −17,0 | re menor | `001/s02-el-hombre` (entero); `s01-el-hombre` (lag −0,49 s); `s02-p6` (montaje) | +8,573 s | r = 1,000 (8 de 8 ventanas); `s01-el-hombre` 3 de 3; ganancia MP3/WAV 0,85 |
+| `V01_mus03_ver01_5` | 45,6 s | −16,7 | sol mayor | `001/s03-pais-nuevo` (entero); `s03-p6` (montaje) | +6,050 s | r = 1,000 (13 de 13 ventanas); ganancia 0,81 |
+| `V01_mus-G_ver01_3` | 34,5 s | −13,3 | re mayor (r croma 0,75) | `001/s06-la-deuda`; `s05-p6` (montaje, lag +0,22 s, primeros 27 s) | −1,870 s | r = 1,000 mediana, 10 de 11 ventanas > 0,95 (la última baja a 0,90: fundido de salida del MP3); ganancia 0,54 |
+| `V01_mus-E01_ver01_2` | 54,8 s | −16,3 | sol mayor | **capa** de `001/s04-tres-velocidades` | −10,415 s | ver abajo |
+| `V01_mus-E02_ver01_2` | 44,9 s | −15,7 | re mayor | **capa** de `001/s04-tres-velocidades` | −17,801 s | ver abajo |
+| `V01_mus-E03_ver01_5` | 39,8 s | −17,7 | re mayor | **capa** de `001/s04-tres-velocidades` | −24,171 s | ver abajo |
+
+- `s04-tres-velocidades` (53,5 s) **es la suma de E01, E02 y E03**, cada una con su desfase y ganancia (MP3/WAV ≈ 0,87, 0,73, 0,81) y encendida o apagada por tramos (de 32,5 a 38,5 s solo suena E03; E02 vuelve a 38,5 s y E01 a 45,5 s). Reconstruida con las tres, la diferencia contra el MP3 es de −33 dB de mediana (82 de 83 ventanas de 0,5 s a −24 dB o menos; r = 0,999): el piso del códec MP3.
+- `001/s04-p6` (montaje del Prólogo) lleva las mismas tres capas (lags +1,50, −5,89, −12,26 s) **solo hasta el segundo ≈ 39**: de 39 a 57 s ningún WAV lo explica (residuo ≈ 0 dB). **No se da por demostrada**; sigue con su MP3.
+- Sin maestro demostrado (ninguna ventana de 3 s pasa de 0,5 contra ningún WAV de la carpeta, ni los `V01_mus` ni los `ep1-*`, salvo las tres pistas que se dicen enseguida): `s05-aprender-a-medir`, `s07-p6`, `s08-p6`, `s06-puente`, `s02-nadador`, `s05-medir` (001), `s07-tema`. `s04-capas` (r ≈ 0,7 de 33 s en adelante), `s03-epoca` (≈ 0,6) y `s06-puente` (≈ 0,5) muestran un parecido flojo con un punto fijo de `V01_mus01_ver03` repetido a lo largo de la pista (una nota sostenida estirada o en bucle): es un indicio de parentesco, no una prueba; siguen con su MP3. `s00-gancho` no corresponde a ningún `V01_mus`.
+- Los WAV son más largos que los recortes: `tajadas` +1,5 s de cola, `el-hombre` +4,7 s, `pais-nuevo` +0,5 s, `la-deuda` +1,6 s. Nada de eso estaba en git.
+- Licencia: igual que el resto de la familia B (plan **Pro** de Suno, 10-nov-2026): **[VERIFICAR]**.
 
 ### C · Sintetizado con `scripts/generar_audio.py` (material propio, sin licencias de terceros; **provisional**)
 
@@ -87,6 +105,6 @@ Tonalidades parecidas no bastan para sonar bien juntas; la prueba es de oído, y
 |---|---|---|
 | Prólogo (001) | Familia B y C, montaje continuo | `001-el-hombre/musica/sNN-p6.mp3` |
 | Ep. 1 (005) | **Música v3: continua, biblioteca común** (A, B y tema provisional) | `005-…/musica/sNN-m3*.mp3`; plan en `musica_v3_2026-12-05.md` |
-| Ep. 2 (002) | Provisional continua (D); `ep2-recorrido_v1` aún sin montar | `002-…/musica/sNN-a3.mp3` |
+| Ep. 2 (002) | **Música v3 continua** (B y C; `tajadas`, `país nuevo`, `la deuda`, `el hombre` y `tres velocidades` leídas de los WAV de Drive desde el 5-dic); `ep2-recorrido_v1` aún sin montar | `002-…/musica/sNN-m3*.mp3`; `musica_v3_2026-12-05.md` |
 | Ep. 3 (003) | v5/v6 con estados y ausencias (E): **hay que revisarla con la regla nueva** | `003-…/musica/sNN-m5*.mp3`, `sNN-m6*.mp3` |
 | Ep. 4, Ep. 5 | sin música | — |

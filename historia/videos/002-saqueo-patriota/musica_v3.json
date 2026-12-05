@@ -22,7 +22,7 @@
       "bajo"
      ],
      "motivo": "",
-     "lufs_fragmento": -22.5
+     "lufs_fragmento": -22.4
     },
     {
      "pista": "tajadas",
@@ -538,22 +538,22 @@
     },
     {
      "pista": "tres",
-     "pista_desde": 10.4,
-     "pista_hasta": 47.73,
+     "pista_desde": 12.38,
+     "pista_hasta": 49.54,
      "escena_desde": 103.18,
-     "escena_hasta": 140.51,
+     "escena_hasta": 140.34,
      "estados": [
       "bajo"
      ],
      "motivo": "la cuenta → los desenlaces (s09, «Contra Kinder, los diplomáticos peruanos»)",
-     "lufs_fragmento": -16.2
+     "lufs_fragmento": -16.1
     },
     {
      "pista": "serie",
      "pista_desde": 7.75,
      "pista_hasta": 27.77,
-     "escena_desde": 135.51,
-     "escena_hasta": 155.52,
+     "escena_desde": 135.34,
+     "escena_hasta": 155.35,
      "estados": [
       "presente"
      ],
@@ -563,15 +563,15 @@
     {
      "pista": "nadador",
      "pista_desde": 3.0,
-     "pista_hasta": 34.04,
-     "escena_desde": 150.52,
+     "pista_hasta": 34.21,
+     "escena_desde": 150.35,
      "escena_hasta": 181.56,
      "estados": [
       "bajo",
       "presente"
      ],
      "motivo": "la excepción → el eco en negro (s09, «Entonces, ¿cuán endeudado nace un país…?»)",
-     "lufs_fragmento": -15.2
+     "lufs_fragmento": -15.3
     },
     {
      "pista": "hombre",
@@ -756,11 +756,11 @@
    "de": "pregunta",
    "a": "tres",
    "L_s": 5.0,
-   "compas_de_B_en_pista_s": 10.4
+   "compas_de_B_en_pista_s": 12.38
   },
   {
    "que": "los desenlaces → la excepción (s09, «Hubo excepciones, pero pocas»)",
-   "episodio_s": 1004.81,
+   "episodio_s": 1004.64,
    "de": "tres",
    "a": "serie",
    "L_s": 5.0,
@@ -768,7 +768,7 @@
   },
   {
    "que": "la excepción → el eco en negro (s09, «Entonces, ¿cuán endeudado nace un país…?»)",
-   "episodio_s": 1019.82,
+   "episodio_s": 1019.65,
    "de": "serie",
    "a": "nadador",
    "L_s": 5.0,
@@ -910,8 +910,8 @@
   ],
   "tres": [
    [
-    10.4,
-    47.73
+    12.38,
+    49.54
    ]
   ],
   "serie": [
@@ -923,7 +923,7 @@
   "nadador": [
    [
     3.0,
-    34.04
+    34.21
    ]
   ],
   "hombre": [
@@ -940,12 +940,12 @@
   ]
  },
  "holgura_de_pista_s": {
-  "tajadas (G 0)": 28.6,
-  "tajadas (G 3)": 0.2,
-  "pais (G 25)": 1.0,
+  "tajadas (G 0)": 30.1,
+  "tajadas (G 3)": 1.7,
+  "pais (G 25)": 1.5,
   "p6s07 (G 56)": 1.2,
   "mecan (G 142)": 0.7,
-  "ladeuda (G 204)": 5.5,
+  "ladeuda (G 204)": 7.1,
   "gener (G 226)": 1.8,
   "puente (G 281)": 0.6,
   "epoca (G 314)": 14.1,
@@ -960,10 +960,76 @@
   "anim01 (G 814)": 27.3,
   "p6s04 (G 903)": 11.9,
   "pregunta (G 941)": 8.4,
-  "tres (G 972)": 5.5,
+  "tres (G 972)": 3.7,
   "serie (G 1005)": 41.7,
-  "nadador (G 1020)": 3.1,
-  "hombre (G 1046)": 1.4,
+  "nadador (G 1020)": 2.9,
+  "hombre (G 1046)": 6.2,
   "tema (G 1065)": 10.2
+ },
+ "maestros_wav": {
+  "tajadas": {
+   "mp3": "s00-tajadas.mp3",
+   "wav": [
+    "V01_mus01_ver03"
+   ],
+   "lag_s": [
+    -0.29
+   ],
+   "dur_maestro_s": 35.05,
+   "dur_mp3_s": 33.543,
+   "compuesta": false
+  },
+  "pais": {
+   "mp3": "s03-pais-nuevo.mp3",
+   "wav": [
+    "V01_mus03_ver01_5"
+   ],
+   "lag_s": [
+    6.05
+   ],
+   "dur_maestro_s": 39.55,
+   "dur_mp3_s": 39.02,
+   "compuesta": false
+  },
+  "ladeuda": {
+   "mp3": "s06-la-deuda.mp3",
+   "wav": [
+    "V01_mus-G_ver01_3"
+   ],
+   "lag_s": [
+    -1.86998
+   ],
+   "dur_maestro_s": 36.39,
+   "dur_mp3_s": 34.78,
+   "compuesta": false
+  },
+  "hombre": {
+   "mp3": "s02-el-hombre.mp3",
+   "wav": [
+    "V01_mus02_ver02"
+   ],
+   "lag_s": [
+    8.57331
+   ],
+   "dur_maestro_s": 30.99,
+   "dur_mp3_s": 26.272,
+   "compuesta": false
+  },
+  "tres": {
+   "mp3": "s04-tres-velocidades.mp3",
+   "wav": [
+    "V01_mus-E01_ver01_2",
+    "V01_mus-E02_ver01_2",
+    "V01_mus-E03_ver01_5"
+   ],
+   "lag_s": [
+    -10.41499,
+    -17.801,
+    -24.171
+   ],
+   "dur_maestro_s": 53.49,
+   "dur_mp3_s": 53.492,
+   "compuesta": true
+  }
  }
 }
