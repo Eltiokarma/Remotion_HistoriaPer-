@@ -643,7 +643,7 @@ A La Fuente lo sacaron de la vicepresidencia en mil ochocientos treinta y uno, a
 
 Hubo una excepción. [PAUSA 0,4s] José de La Mar devolvió a su legítimo dueño la hacienda con que lo premiaron: según Quiroz, una acción correcta que otros líderes ignoraron. [PAUSA 4s]<!-- AIRE: el acta corta de La Mar, en añil; la coda del gato, si Gerson la aprueba -->
 
-Londres quedó arreglado. [PAUSA 0,5s] Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria. [PAUSA 0,5s] Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados. [PAUSA 0,8s] Eran reclamos que casi no valían nada.<!-- NUEVA --> [PAUSA 0,6s] En marzo de mil ochocientos cincuenta, una ley abrió el camino para pagarlos. [PAUSA 5s]<!-- AIRE: el riel completo, de 1777 a 1850; es también el corte de la toma -->
+Londres quedó arreglado. [PAUSA 0,5s] Pero adentro seguía la otra pila: lo tomado y lo prestado en nombre de la patria. [PAUSA 0,5s] Según Quiroz, en general esa deuda no se había reconocido, o se había garantizado con billetes muy depreciados. [PAUSA 0,8s] Eran reclamos que casi no valían nada.<!-- NUEVA --> [PAUSA 0,6s] En marzo de mil ochocientos cincuenta, una ley abrió el camino para pagarlos. [PAUSA 5s]<!-- AIRE: el riel completo, de 1777 a 1849; es también el corte de la toma -->
 
 Próximo episodio: La deuda defraudada.
 

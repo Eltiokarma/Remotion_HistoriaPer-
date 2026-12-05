@@ -57,6 +57,20 @@ def rect(x, y, w, h, color, t, **kw):
     return {"tipo": "caja", "x": x, "y": y, "w": w, "h": h, "color": color, "en": round(t, 2), "entra": "crece", "sombra": True, **kw}
 
 
+def camina(S, accion, wx0, wx1, wy_pies, alto_mundo, en, dura, sale, cps=12):
+    """Gerson, 5-dic: el gato camina en cuatro patas o como ratero sigiloso, no con el paso bípedo de la tabla del motor. El tramo que
+    camina va como ciclo v7 encima del cuadro (`fija`), con el plano quieto en curso (la última toma de `S.tomas_extra`) para pasar del
+    corcho a la pantalla: x = 960 + (x_mundo − cámara.x)·escala. Al llegar (o antes de salir) lo releva la mascota con su pose."""
+    c = S.tomas_extra[-1]
+    e = c["escala"]
+    _, (W_, H_), pie = PZ.cuadros_figura(accion)
+    w = alto_mundo * e * W_ / H_
+    sx = lambda wx: round(960 + (wx - c["x"]) * e)
+    yc = round(540 + (wy_pies - c["y"]) * e - (pie - 0.5) * w * H_ / W_)
+    return dict(ciclo(accion, sx(wx0), yc, round(w), en, cps=cps, semilla=1, z=0.4, fija=True, sale=round(sale, 2), entra="aparece"),
+                mueve=[{"en": round(en, 2), "dura": round(dura, 2), "x": sx(wx1), "y": yc, "peso": "natural"}])
+
+
 def bandera(cual, x, y, w, t, **kw):
     """Bandera por programación (banderas_construir.py), solo las de planos_v5.md §3.1."""
     return Im(BAN + cual + ".png", x, y, w, t, entra="aparece", sombra=False, z=0.1, flota={"amp": 2, "vel": 0.6, "giro": 1.5}, **kw)
@@ -158,9 +172,10 @@ cerca(S, S.A("al Perú le llegó solo la mitad") - 0.2, ["MITAD", "IMPAGO"], dur
 # M1 (escalón 1): de las monedas apartadas, el gato se lleva una, de puntillas, y la esconde bajo la chistera
 fp = S.F("el Perú dejó de pagar")
 gx, gy = hx + 60, hy + 115
-S.mascota(1, 1, "el gato se lleva una moneda de puntillas y la esconde bajo la chistera", "gato", [
-    {"en": fp + 0.4, "x": gx - 420, "y": gy, "pose": "puntillas-moneda", "alto": 200, "opacidad": 0}, {"en": fp + 0.45, "dura": 1.2, "x": gx, "y": gy, "pose": "puntillas-moneda", "opacidad": 1},
-    {"en": fp + 1.75, "x": gx, "y": gy, "pose": "chistera-moneda", "alto": 220}], alto=200, z=40)
+# Gerson, 5-dic: llega como ratero sigiloso (rodilla alta, pisada suave), no con el paso bípedo; al llegar, la reacción vertical
+S.encima.append(camina(S, "gato-sigilo-der", gx - 300, gx, gy, 200, fp + 0.4, 1.3, fp + 1.6, cps=10))
+S.mascota(1, 1, "el gato llega como ratero sigiloso y esconde una moneda bajo la chistera", "gato", [
+    {"en": fp + 1.6, "x": gx, "y": gy, "pose": "chistera-moneda", "alto": 220, "opacidad": 0}, {"en": fp + 1.65, "dura": 0.3, "x": gx, "y": gy, "pose": "chistera-moneda", "opacidad": 1}], alto=200, z=40)
 S.sfx += [{"en": round(fp + 1.8, 2), "nombre": "monedas", "volumen": 0.2, "dura": 0.5}]
 S.cierra()
 
@@ -452,7 +467,8 @@ fi = S.F("impropios e incompatibles")
 gx, gy = hx + 200, hy + 105
 S.mascota(3, 1, "el gato se lleva la pluma del tintero del banquero; el cuervo lo mira", "gato", [
     {"en": fi + 0.6, "x": gx + 60, "y": gy, "pose": "pluma", "alto": 190, "opacidad": 0}, {"en": fi + 0.65, "dura": 0.3, "x": gx + 40, "y": gy, "pose": "pluma", "opacidad": 1},
-    {"en": fi + 1.0, "dura": 1.9, "x": gx - 420, "y": gy, "pose": "pluma"}], alto=190, z=40, sale=fi + 3.2)
+    {"en": fi + 1.0, "x": gx + 40, "y": gy, "pose": "pluma"}], alto=190, z=40, sale=fi + 1.2)
+S.encima.append(camina(S, "gato-cuatro-patas-izq", gx + 40, gx - 420, gy, 150, fi + 1.2, 1.7, fi + 2.7, cps=14))     # Gerson, 5-dic: se va en cuatro patas
 S.mascota(3, 1, "(el cuervo mira al gato)", "cuervo", [{"en": fi + 0.7, "x": gx + 80, "y": gy, "pose": "perfil", "alto": 120, "voltea": True, "opacidad": 0}, {"en": fi + 0.75, "dura": 0.3, "x": gx + 80, "y": gy, "pose": "perfil", "voltea": True, "opacidad": 1},
                                                               {"en": fi + 1.9, "x": gx + 80, "y": gy, "pose": "ladeado", "voltea": True}], alto=120, z=40, sale=fi + 3.2)
 MASCOTAS.pop()
@@ -956,9 +972,10 @@ hx, hy = hueco("HAC_LAMAR", 330, 250, pref=("der", "abajo", "izq"))
 gx, gy = hx + 60, hy + 115
 cerca(S, fl_ + 0.2, ["LAMAR", "HAC_LAMAR", "CORRECTA"], dura=0.9, mas=[(hx, hy, 330, 250)], motivo="respiro: La Mar, la hacienda devuelta y, al lado, la coda del gato")
 S.mascota(11, 3, "coda: el gato saca la moneda del gancho de debajo de la chistera y la deja junto a la hacienda devuelta", "gato", [
-    {"en": fl_ + 0.9, "x": gx, "y": gy, "pose": "chistera-moneda", "alto": 210, "opacidad": 0}, {"en": fl_ + 0.95, "dura": 0.3, "x": gx, "y": gy, "pose": "chistera-moneda", "opacidad": 1},
-    {"en": fl_ + 2.2, "x": gx, "y": gy, "pose": "patas-vacias", "alto": 200}], alto=210, z=40, sale=lon - 0.1)
-S.pz("MONEDA_CODA", "recorte", 1827, 0, 0, 70, "una acción correcta que otros líderes ignoraron", en=round(fl_ + 2.2, 2), motivo="coda del gato: la moneda del gancho vuelve, en el respiro", libre=True, cam=False, src=RC + "moneda-plata.png", desde=[60, -80], z=44)
+    {"en": fl_ + 2.35, "x": gx, "y": gy, "pose": "chistera-moneda", "alto": 210, "opacidad": 0}, {"en": fl_ + 2.4, "dura": 0.3, "x": gx, "y": gy, "pose": "chistera-moneda", "opacidad": 1},
+    {"en": fl_ + 3.0, "x": gx, "y": gy, "pose": "patas-vacias", "alto": 200}], alto=210, z=40, sale=lon - 0.1)
+S.encima.append(camina(S, "gato-cuatro-patas-der", gx - 380, gx, gy, 150, fl_ + 1.15, 1.3, fl_ + 2.35, cps=14))     # Gerson, 5-dic: llega en cuatro patas
+S.pz("MONEDA_CODA", "recorte", 1827, 0, 0, 70, "una acción correcta que otros líderes ignoraron", en=round(fl_ + 3.0, 2), motivo="coda del gato: la moneda del gancho vuelve, en el respiro", libre=True, cam=False, src=RC + "moneda-plata.png", desde=[60, -80], z=44)
 EP.piezas["MONEDA_CODA"][1].update({"x": round(gx - 150), "y": round(gy - 40)})
 # Londres quedó arreglado; adentro, la otra pila
 S.h("h-arreglado", etiqueta=False)
@@ -971,12 +988,12 @@ S.p("NORECON", "ficha", "h-arreglado", 600, YB + 20, 420, ancla="en general esa 
 for i, (dx, dy, r) in enumerate([(180, 260, -5), (360, 300, 4), (540, 250, -2)]):
     S.p(f"RECL{i}", "recorte", "h-arreglado", dx, YB + dy, 170, ancla="Eran reclamos que casi no valían nada", desfase=0.1 + i * 0.2, src=RC + "billete-gobierno.png", desde=[0, -180], rot=r, cam=(i == 0), libre=(i > 0))
 OCUP.append(("CASINADA~", 27080, 1960, 554, 48))     # 4-dic: CASINADA sobra (los billetes y la ficha ya lo dicen); su lugar queda reservado
-S.h("h-ley-1850")
-S.p("LEY50", "ficha", "h-ley-1850", 300, YB + 20, 400, ancla="una ley abrió el camino", titulo="LEY DEL 16 DE MARZO DE 1850", texto="ABRE EL CAMINO PARA PAGAR LA DEUDA DE ADENTRO", sub="CONTINÚA EN EL EP. 3", tam=27, filete="#b3261e", rot=-1)
+# Gerson, 5-dic: el riel cierra en 1849; la ficha de la ley no cuelga de 1850 (h-ley-1850 es «fuera»)
+S.pz("LEY50", "ficha", 1849.3, 300, YB + 20, 400, ancla="una ley abrió el camino", titulo="LEY DEL 16 DE MARZO DE 1850", texto="ABRE EL CAMINO PARA PAGAR LA DEUDA DE ADENTRO", sub="CONTINÚA EN EL EP. 3", tam=27, filete="#b3261e", rot=-1)
 fley = S.F("para pagarlos")
-S.tomas_extra.append({"en": round(fley + 0.7, 2), "dura": 1.0, "x": EP.x(1849.4), "y": 1500, "escala": 0.32, "peso": "solemne", "ano": 1849.4, "abre": True, "motivo": "se abre: el final del camino, 1849-1850"})
+S.tomas_extra.append({"en": round(fley + 0.7, 2), "dura": 1.0, "x": EP.x(1849.4), "y": 1500, "escala": 0.32, "peso": "solemne", "ano": 1849.4, "abre": True, "motivo": "se abre: el final del camino, 1849"})
 S.tomas_extra.append({"en": round(fley + 1.8, 2), "dura": 3.4, "x": EP.x(1823.2), "y": 1500, "escala": 0.3, "peso": "solemne", "ano": 1823.2,
-                      "motivo": "el camino recorrido, de vuelta: de 1850 a 1820 por el riel, con todo lo clavado; queda como mapa"})
+                      "motivo": "el camino recorrido, de vuelta: de 1849 a 1820 por el riel, con todo lo clavado; queda como mapa"})
 # ── cierre en negro con la ley de 1850 y las mascotas que se llevan el dinero (recursos_v9.md) ──
 LEY = P2 + "v9/ley-1850-documento.png"          # 1340 × 2026; RECREACIÓN, todo el texto impreso es ilegible
 LX, LY, LW = 1520, 470, 360                      # centro y ancho de la ley en pantalla (fija)

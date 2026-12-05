@@ -69,7 +69,7 @@
    "props": {
     "linea": {
      "desde": 1777,
-     "hasta": 1850,
+     "hasta": 1849.6,
      "px_por_ano": 1500,
      "tramos": [
       {
@@ -110,7 +110,7 @@
       {
        "id": "t5",
        "desde": 1849,
-       "hasta": 1850,
+       "hasta": 1849.6,
        "titulo": "El arreglo",
        "px_por_ano": 1900
       }
@@ -667,7 +667,7 @@
       {
        "id": "h-gente-comun",
        "fecha": "1826",
-       "hasta": 1850.0,
+       "hasta": 1849.0,
        "carril": "abajo",
        "piezas": [
         "gente_comun",
@@ -1829,19 +1829,6 @@
        "fuente": "Q, pp. 169-170",
        "barra": "RECLAMOS QUE CASI NO VALÍAN NADA · 1821-1849",
        "fila": 6
-      },
-      {
-       "id": "h-ley-1850",
-       "fecha": "1850-03-16",
-       "hasta": null,
-       "carril": "abajo",
-       "piezas": [
-        "ley-16-marzo-1850",
-        "tarjeta-proximo-1850"
-       ],
-       "ancla_voz": "una ley abrió el camino para pagarlos",
-       "fuente": "Q, p. 170 y n. 111",
-       "rotulo": "LEY PARA PAGAR LA DEUDA INTERNA"
       }
      ]
     },
@@ -3148,27 +3135,20 @@
       "detras": false,
       "claves": [
        {
-        "en": 39.379999999999995,
-        "x": 13700.0,
-        "y": 1071.9312,
-        "pose": "puntillas-moneda",
-        "alto": 200,
-        "opacidad": 0
-       },
-       {
-        "en": 39.43,
-        "dura": 1.2,
-        "x": 14120.0,
-        "y": 1071.9312,
-        "pose": "puntillas-moneda",
-        "opacidad": 1
-       },
-       {
-        "en": 40.73,
+        "en": 40.58,
         "x": 14120.0,
         "y": 1071.9312,
         "pose": "chistera-moneda",
-        "alto": 220
+        "alto": 220,
+        "opacidad": 0
+       },
+       {
+        "en": 40.629999999999995,
+        "dura": 0.3,
+        "x": 14120.0,
+        "y": 1071.9312,
+        "pose": "chistera-moneda",
+        "opacidad": 1
        }
       ],
       "ciclos": {
@@ -3779,6 +3759,50 @@
        "respaldo": true,
        "sale": 30.24,
        "alinea": "izquierda"
+      },
+      {
+       "tipo": "imagen",
+       "src": "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-06.png",
+       "x": 1006,
+       "y": 680,
+       "w": 167,
+       "en": 39.38,
+       "entra": "aparece",
+       "z": 0.4,
+       "cuadros": {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-01.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-02.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-03.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-04.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-05.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-06.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-07.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-08.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-09.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-10.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-11.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-12.png"
+        ],
+        "cps": 10,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "arranca": 39.41
+       },
+       "figura": "gato-sigilo-der",
+       "sombra": false,
+       "fija": true,
+       "sale": 40.58,
+       "mueve": [
+        {
+         "en": 39.38,
+         "dura": 1.3,
+         "x": 1396,
+         "y": 680,
+         "peso": "natural"
+        }
+       ]
       }
      ],
      "grado": {
@@ -3828,7 +3852,7 @@
    "props": {
     "linea": {
      "desde": 1777,
-     "hasta": 1850,
+     "hasta": 1849.6,
      "px_por_ano": 1500,
      "tramos": [
       {
@@ -3869,7 +3893,7 @@
       {
        "id": "t5",
        "desde": 1849,
-       "hasta": 1850,
+       "hasta": 1849.6,
        "titulo": "El arreglo",
        "px_por_ano": 1900
       }
@@ -4426,7 +4450,7 @@
       {
        "id": "h-gente-comun",
        "fecha": "1826",
-       "hasta": 1850.0,
+       "hasta": 1849.0,
        "carril": "abajo",
        "piezas": [
         "gente_comun",
@@ -5588,19 +5612,6 @@
        "fuente": "Q, pp. 169-170",
        "barra": "RECLAMOS QUE CASI NO VALÍAN NADA · 1821-1849",
        "fila": 6
-      },
-      {
-       "id": "h-ley-1850",
-       "fecha": "1850-03-16",
-       "hasta": null,
-       "carril": "abajo",
-       "piezas": [
-        "ley-16-marzo-1850",
-        "tarjeta-proximo-1850"
-       ],
-       "ancla_voz": "una ley abrió el camino para pagarlos",
-       "fuente": "Q, p. 170 y n. 111",
-       "rotulo": "LEY PARA PAGAR LA DEUDA INTERNA"
       }
      ]
     },
@@ -8158,7 +8169,7 @@
    "props": {
     "linea": {
      "desde": 1777,
-     "hasta": 1850,
+     "hasta": 1849.6,
      "px_por_ano": 1500,
      "tramos": [
       {
@@ -8199,7 +8210,7 @@
       {
        "id": "t5",
        "desde": 1849,
-       "hasta": 1850,
+       "hasta": 1849.6,
        "titulo": "El arreglo",
        "px_por_ano": 1900
       }
@@ -8756,7 +8767,7 @@
       {
        "id": "h-gente-comun",
        "fecha": "1826",
-       "hasta": 1850.0,
+       "hasta": 1849.0,
        "carril": "abajo",
        "piezas": [
         "gente_comun",
@@ -9918,19 +9929,6 @@
        "fuente": "Q, pp. 169-170",
        "barra": "RECLAMOS QUE CASI NO VALÍAN NADA · 1821-1849",
        "fila": 6
-      },
-      {
-       "id": "h-ley-1850",
-       "fecha": "1850-03-16",
-       "hasta": null,
-       "carril": "abajo",
-       "piezas": [
-        "ley-16-marzo-1850",
-        "tarjeta-proximo-1850"
-       ],
-       "ancla_voz": "una ley abrió el camino para pagarlos",
-       "fuente": "Q, p. 170 y n. 111",
-       "rotulo": "LEY PARA PAGAR LA DEUDA INTERNA"
       }
      ]
     },
@@ -13011,7 +13009,7 @@
    "props": {
     "linea": {
      "desde": 1777,
-     "hasta": 1850,
+     "hasta": 1849.6,
      "px_por_ano": 1500,
      "tramos": [
       {
@@ -13052,7 +13050,7 @@
       {
        "id": "t5",
        "desde": 1849,
-       "hasta": 1850,
+       "hasta": 1849.6,
        "titulo": "El arreglo",
        "px_por_ano": 1900
       }
@@ -13609,7 +13607,7 @@
       {
        "id": "h-gente-comun",
        "fecha": "1826",
-       "hasta": 1850.0,
+       "hasta": 1849.0,
        "carril": "abajo",
        "piezas": [
         "gente_comun",
@@ -14771,19 +14769,6 @@
        "fuente": "Q, pp. 169-170",
        "barra": "RECLAMOS QUE CASI NO VALÍAN NADA · 1821-1849",
        "fila": 6
-      },
-      {
-       "id": "h-ley-1850",
-       "fecha": "1850-03-16",
-       "hasta": null,
-       "carril": "abajo",
-       "piezas": [
-        "ley-16-marzo-1850",
-        "tarjeta-proximo-1850"
-       ],
-       "ancla_voz": "una ley abrió el camino para pagarlos",
-       "fuente": "Q, p. 170 y n. 111",
-       "rotulo": "LEY PARA PAGAR LA DEUDA INTERNA"
       }
      ]
     },
@@ -17715,7 +17700,7 @@
    "props": {
     "linea": {
      "desde": 1777,
-     "hasta": 1850,
+     "hasta": 1849.6,
      "px_por_ano": 1500,
      "tramos": [
       {
@@ -17756,7 +17741,7 @@
       {
        "id": "t5",
        "desde": 1849,
-       "hasta": 1850,
+       "hasta": 1849.6,
        "titulo": "El arreglo",
        "px_por_ano": 1900
       }
@@ -18313,7 +18298,7 @@
       {
        "id": "h-gente-comun",
        "fecha": "1826",
-       "hasta": 1850.0,
+       "hasta": 1849.0,
        "carril": "abajo",
        "piezas": [
         "gente_comun",
@@ -19475,19 +19460,6 @@
        "fuente": "Q, pp. 169-170",
        "barra": "RECLAMOS QUE CASI NO VALÍAN NADA · 1821-1849",
        "fila": 6
-      },
-      {
-       "id": "h-ley-1850",
-       "fecha": "1850-03-16",
-       "hasta": null,
-       "carril": "abajo",
-       "piezas": [
-        "ley-16-marzo-1850",
-        "tarjeta-proximo-1850"
-       ],
-       "ancla_voz": "una ley abrió el camino para pagarlos",
-       "fuente": "Q, p. 170 y n. 111",
-       "rotulo": "LEY PARA PAGAR LA DEUDA INTERNA"
       }
      ]
     },
@@ -22823,8 +22795,7 @@
        },
        {
         "en": 72.12,
-        "dura": 1.9,
-        "x": 10605.0,
+        "x": 11065.0,
         "y": 1477.2,
         "pose": "pluma"
        }
@@ -23271,7 +23242,7 @@
         0.9867
        ]
       },
-      "sale": 74.32
+      "sale": 72.32
      },
      {
       "especie": "cuervo",
@@ -23885,6 +23856,62 @@
     ],
     "rotulos": [],
     "derivaFase": 355.867,
+    "encima": {
+     "fondo": "transparent",
+     "capas": [
+      {
+       "tipo": "imagen",
+       "src": "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-06.png",
+       "x": 1272,
+       "y": 837,
+       "w": 214,
+       "en": 72.32,
+       "entra": "aparece",
+       "z": 0.4,
+       "cuadros": {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-01.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-02.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-03.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-04.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-05.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-06.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-07.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-08.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-09.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-10.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-11.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-12.png"
+        ],
+        "cps": 14,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "arranca": 72.35
+       },
+       "figura": "gato-cuatro-patas-izq",
+       "sombra": false,
+       "fija": true,
+       "sale": 73.82,
+       "mueve": [
+        {
+         "en": 72.32,
+         "dura": 1.7,
+         "x": 674,
+         "y": 837,
+         "peso": "natural"
+        }
+       ]
+      }
+     ],
+     "grado": {
+      "contraste": 1,
+      "saturacion": 1,
+      "brillo": 1,
+      "calidez": 0,
+      "negros": 0
+     }
+    },
     "franja": {
      "cerca": 300,
      "lejos": 440
@@ -23913,7 +23940,7 @@
    "props": {
     "linea": {
      "desde": 1777,
-     "hasta": 1850,
+     "hasta": 1849.6,
      "px_por_ano": 1500,
      "tramos": [
       {
@@ -23954,7 +23981,7 @@
       {
        "id": "t5",
        "desde": 1849,
-       "hasta": 1850,
+       "hasta": 1849.6,
        "titulo": "El arreglo",
        "px_por_ano": 1900
       }
@@ -24511,7 +24538,7 @@
       {
        "id": "h-gente-comun",
        "fecha": "1826",
-       "hasta": 1850.0,
+       "hasta": 1849.0,
        "carril": "abajo",
        "piezas": [
         "gente_comun",
@@ -25673,19 +25700,6 @@
        "fuente": "Q, pp. 169-170",
        "barra": "RECLAMOS QUE CASI NO VALÍAN NADA · 1821-1849",
        "fila": 6
-      },
-      {
-       "id": "h-ley-1850",
-       "fecha": "1850-03-16",
-       "hasta": null,
-       "carril": "abajo",
-       "piezas": [
-        "ley-16-marzo-1850",
-        "tarjeta-proximo-1850"
-       ],
-       "ancla_voz": "una ley abrió el camino para pagarlos",
-       "fuente": "Q, p. 170 y n. 111",
-       "rotulo": "LEY PARA PAGAR LA DEUDA INTERNA"
       }
      ]
     },
@@ -30579,7 +30593,7 @@
    "props": {
     "linea": {
      "desde": 1777,
-     "hasta": 1850,
+     "hasta": 1849.6,
      "px_por_ano": 1500,
      "tramos": [
       {
@@ -30620,7 +30634,7 @@
       {
        "id": "t5",
        "desde": 1849,
-       "hasta": 1850,
+       "hasta": 1849.6,
        "titulo": "El arreglo",
        "px_por_ano": 1900
       }
@@ -31177,7 +31191,7 @@
       {
        "id": "h-gente-comun",
        "fecha": "1826",
-       "hasta": 1850.0,
+       "hasta": 1849.0,
        "carril": "abajo",
        "piezas": [
         "gente_comun",
@@ -32339,19 +32353,6 @@
        "fuente": "Q, pp. 169-170",
        "barra": "RECLAMOS QUE CASI NO VALÍAN NADA · 1821-1849",
        "fila": 6
-      },
-      {
-       "id": "h-ley-1850",
-       "fecha": "1850-03-16",
-       "hasta": null,
-       "carril": "abajo",
-       "piezas": [
-        "ley-16-marzo-1850",
-        "tarjeta-proximo-1850"
-       ],
-       "ancla_voz": "una ley abrió el camino para pagarlos",
-       "fuente": "Q, p. 170 y n. 111",
-       "rotulo": "LEY PARA PAGAR LA DEUDA INTERNA"
       }
      ]
     },
@@ -37481,7 +37482,7 @@
    "props": {
     "linea": {
      "desde": 1777,
-     "hasta": 1850,
+     "hasta": 1849.6,
      "px_por_ano": 1500,
      "tramos": [
       {
@@ -37522,7 +37523,7 @@
       {
        "id": "t5",
        "desde": 1849,
-       "hasta": 1850,
+       "hasta": 1849.6,
        "titulo": "El arreglo",
        "px_por_ano": 1900
       }
@@ -38079,7 +38080,7 @@
       {
        "id": "h-gente-comun",
        "fecha": "1826",
-       "hasta": 1850.0,
+       "hasta": 1849.0,
        "carril": "abajo",
        "piezas": [
         "gente_comun",
@@ -39241,19 +39242,6 @@
        "fuente": "Q, pp. 169-170",
        "barra": "RECLAMOS QUE CASI NO VALÍAN NADA · 1821-1849",
        "fila": 6
-      },
-      {
-       "id": "h-ley-1850",
-       "fecha": "1850-03-16",
-       "hasta": null,
-       "carril": "abajo",
-       "piezas": [
-        "ley-16-marzo-1850",
-        "tarjeta-proximo-1850"
-       ],
-       "ancla_voz": "una ley abrió el camino para pagarlos",
-       "fuente": "Q, p. 170 y n. 111",
-       "rotulo": "LEY PARA PAGAR LA DEUDA INTERNA"
       }
      ]
     },
@@ -44235,7 +44223,7 @@
    "props": {
     "linea": {
      "desde": 1777,
-     "hasta": 1850,
+     "hasta": 1849.6,
      "px_por_ano": 1500,
      "tramos": [
       {
@@ -44276,7 +44264,7 @@
       {
        "id": "t5",
        "desde": 1849,
-       "hasta": 1850,
+       "hasta": 1849.6,
        "titulo": "El arreglo",
        "px_por_ano": 1900
       }
@@ -44833,7 +44821,7 @@
       {
        "id": "h-gente-comun",
        "fecha": "1826",
-       "hasta": 1850.0,
+       "hasta": 1849.0,
        "carril": "abajo",
        "piezas": [
         "gente_comun",
@@ -45995,19 +45983,6 @@
        "fuente": "Q, pp. 169-170",
        "barra": "RECLAMOS QUE CASI NO VALÍAN NADA · 1821-1849",
        "fila": 6
-      },
-      {
-       "id": "h-ley-1850",
-       "fecha": "1850-03-16",
-       "hasta": null,
-       "carril": "abajo",
-       "piezas": [
-        "ley-16-marzo-1850",
-        "tarjeta-proximo-1850"
-       ],
-       "ancla_voz": "una ley abrió el camino para pagarlos",
-       "fuente": "Q, p. 170 y n. 111",
-       "rotulo": "LEY PARA PAGAR LA DEUDA INTERNA"
       }
      ]
     },
@@ -51761,7 +51736,7 @@
    "props": {
     "linea": {
      "desde": 1777,
-     "hasta": 1850,
+     "hasta": 1849.6,
      "px_por_ano": 1500,
      "tramos": [
       {
@@ -51802,7 +51777,7 @@
       {
        "id": "t5",
        "desde": 1849,
-       "hasta": 1850,
+       "hasta": 1849.6,
        "titulo": "El arreglo",
        "px_por_ano": 1900
       }
@@ -52359,7 +52334,7 @@
       {
        "id": "h-gente-comun",
        "fecha": "1826",
-       "hasta": 1850.0,
+       "hasta": 1849.0,
        "carril": "abajo",
        "piezas": [
         "gente_comun",
@@ -53521,19 +53496,6 @@
        "fuente": "Q, pp. 169-170",
        "barra": "RECLAMOS QUE CASI NO VALÍAN NADA · 1821-1849",
        "fila": 6
-      },
-      {
-       "id": "h-ley-1850",
-       "fecha": "1850-03-16",
-       "hasta": null,
-       "carril": "abajo",
-       "piezas": [
-        "ley-16-marzo-1850",
-        "tarjeta-proximo-1850"
-       ],
-       "ancla_voz": "una ley abrió el camino para pagarlos",
-       "fuente": "Q, p. 170 y n. 111",
-       "rotulo": "LEY PARA PAGAR LA DEUDA INTERNA"
       }
      ]
     },
@@ -53772,15 +53734,13 @@
       "motivo": "va a lo que nombra la voz: RECL0, NORECON, V_CLAY"
      },
      {
-      "en": 166.1,
-      "dura": 2.4,
-      "x": 29177,
-      "y": 1518,
-      "escala": 1.3,
-      "peso": "solemne",
-      "motivo": "viaje por el riel de 1849 a 1850: el salto se recorre",
-      "viaje": 14,
-      "anticipa": 0.012
+      "en": 167.55,
+      "dura": 0.95,
+      "x": 27730,
+      "y": 1234,
+      "escala": 1.116,
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: LEY50, V_CANJE, ARREGLADO"
      },
      {
       "en": 170.88,
@@ -53942,10 +53902,10 @@
        "peso": "pesado"
       },
       {
-       "en": 166.1,
-       "dura": 2.4,
-       "ano": 1850.17,
-       "peso": "solemne"
+       "en": 167.55,
+       "dura": 0.95,
+       "ano": 1849.3,
+       "peso": "pesado"
       },
       {
        "en": 170.88,
@@ -54858,16 +54818,6 @@
        "en": 163.64,
        "dura": 2.6
       }
-     },
-     "h-ley-1850": {
-      "en": 168.3,
-      "etiqueta": true,
-      "foco": [
-       [
-        168.3,
-        177.3
-       ]
-      ]
      }
     },
     "piezas": [
@@ -58236,7 +58186,7 @@
         162.49
        ],
        [
-        166.1,
+        167.55,
         189.15
        ]
       ]
@@ -58524,7 +58474,7 @@
        ],
        [
         162.49,
-        189.15
+        167.55
        ]
       ]
      },
@@ -58954,7 +58904,7 @@
       "x": 16650,
       "y": 2304,
       "ancho": 70,
-      "en": 147.52,
+      "en": 148.32,
       "src": "compartido/imagenes/expediente/recortes/moneda-plata.png",
       "desde": [
        60,
@@ -58963,7 +58913,7 @@
       "z": 44,
       "atenua": [
        [
-        156.85,
+        162.49,
         189.15
        ]
       ]
@@ -58988,7 +58938,7 @@
       "atenua": [
        [
         162.49,
-        189.15
+        167.55
        ]
       ]
      },
@@ -59006,7 +58956,7 @@
       ],
       "atenua": [
        [
-        166.1,
+        167.55,
         189.15
        ]
       ]
@@ -59023,7 +58973,13 @@
       "sub": "SEGÚN QUIROZ",
       "tam": 28,
       "rot": 1,
-      "alto": 180
+      "alto": 180,
+      "atenua": [
+       [
+        167.55,
+        189.15
+       ]
+      ]
      },
      {
       "id": "RECL0",
@@ -59070,7 +59026,7 @@
      {
       "id": "LEY50",
       "tipo": "ficha",
-      "x": 29177,
+      "x": 27730,
       "y": 1520,
       "ancho": 400,
       "en": 168.3,
@@ -59100,18 +59056,12 @@
       {
        "ano": 1842,
        "texto": "1842",
-       "en": 11.55,
-       "sale": 168.3
+       "en": 11.55
       },
       {
        "ano": 1849,
        "texto": "1849",
        "en": 119.07
-      },
-      {
-       "ano": 1831,
-       "texto": "1831",
-       "en": 168.3
       }
      ],
      "cuentas": []
@@ -61570,7 +61520,7 @@
       "detras": false,
       "claves": [
        {
-        "en": 146.22,
+        "en": 147.67,
         "x": 16800.0,
         "y": 2344.357142857143,
         "pose": "chistera-moneda",
@@ -61578,7 +61528,7 @@
         "opacidad": 0
        },
        {
-        "en": 146.26999999999998,
+        "en": 147.72,
         "dura": 0.3,
         "x": 16800.0,
         "y": 2344.357142857143,
@@ -61586,7 +61536,7 @@
         "opacidad": 1
        },
        {
-        "en": 147.51999999999998,
+        "en": 148.32,
         "x": 16800.0,
         "y": 2344.357142857143,
         "pose": "patas-vacias",
@@ -62257,11 +62207,6 @@
       "volumen": 0.25
      },
      {
-      "en": 168.55,
-      "nombre": "hoja",
-      "volumen": 0.25
-     },
-     {
       "en": 172.1,
       "nombre": "tic",
       "volumen": 0.35
@@ -62315,6 +62260,50 @@
        "fuente": "imprenta",
        "respaldo": true,
        "sale": 109.3
+      },
+      {
+       "tipo": "imagen",
+       "src": "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-06.png",
+       "x": 143,
+       "y": 889,
+       "w": 141,
+       "en": 146.47,
+       "entra": "aparece",
+       "z": 0.4,
+       "cuadros": {
+        "lista": [
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-01.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-02.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-03.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-04.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-05.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-06.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-07.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-08.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-09.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-10.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-11.png",
+         "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-der/gato-cuatro-patas-der-12.png"
+        ],
+        "cps": 14,
+        "desfase": 5,
+        "bucle": true,
+        "semilla": 1,
+        "arranca": 146.5
+       },
+       "figura": "gato-cuatro-patas-der",
+       "sombra": false,
+       "fija": true,
+       "sale": 147.67,
+       "mueve": [
+        {
+         "en": 146.47,
+         "dura": 1.3,
+         "x": 469,
+         "y": 889,
+         "peso": "natural"
+        }
+       ]
       },
       {
        "tipo": "velo",
