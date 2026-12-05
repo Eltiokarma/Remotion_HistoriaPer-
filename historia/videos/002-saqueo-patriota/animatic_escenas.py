@@ -160,8 +160,8 @@ vent(S, "V_BANCO", "h-contrato-1822", 0, "LONDRES · OCTUBRE DE 1822", [
 abajo_v(S, "V_BANCO", 1822, "LONDRES · EL PRÉSTAMO", (med("garcia-del-rio-v2"),))   # A6 (NIVEL_EP1): el cursor lleva solo el año
 adentro("V_BANCO")
 S.h("h-cifra-1822", etiqueta=False); S.h("h-75-de-100", etiqueta=False)
-S.p("PREG", "ficha", "h-contrato-1822", 640, YA + 10, 470, "¿Cuán endeudado", titulo="¿CUÁN ENDEUDADO NACE UN PAÍS QUE ACABA DE INDEPENDIZARSE?", sub="LA PREGUNTA DEL EPISODIO", tam=32, filete="#b3261e", rot=-1.5)
-cerca(S, preg + 0.1, ["V_BANCO", "PREG"], dura=1.4, motivo="la pregunta se clava bajo el riel, en 1822: plano quieto para leerla")
+S.p("PREG", "ficha", "h-contrato-1822", 640, YA, 470, "¿Cuán endeudado", titulo="¿CUÁN ENDEUDADO NACE UN PAÍS QUE ACABA DE INDEPENDIZARSE?", sub="LA PREGUNTA DEL EPISODIO", tam=32, filete="#b3261e", rot=-1.5)
+cerca(S, preg - 0.4, ["V_BANCO", "PREG"], dura=1.4, motivo="la pregunta se clava bajo el riel, en 1822: la cámara llega antes, para que no entre cortada por el borde (composición 5-dic, #6)")
 # la otra orilla: adentro, en Lima, las haciendas de los que seguían fieles a España (Q, pp. 130-131). Una sola hacienda, con su lacre;
 # las cinco del secuestro quedan para la ESC 2
 S.h("h-lima-gancho", etiqueta=False)
@@ -468,9 +468,9 @@ S.fl("PAROISSIEN", "KINDER", "contrato", "", "El contratista fue un banquero",  
 S.h("h-bono", etiqueta=False); S.h("h-bono-promesa", etiqueta=False); S.h("h-75-y-100", etiqueta=False); S.h("h-abogado-1823"); S.h("h-usura")
 vent(S, "V_BONO", "h-bono", 1560, "EL BONO · LONDRES, 1822", [
     L("city-calle-lluvia", w=2040, nivel=0.6),
-    Im(RCE + "bonos/bono-viejo-1822.png", 520, 560, 330, 0, entra="aparece", rot=-3, etiqueta={"texto": "BONO = PAPEL DE DEUDA", "en": round(bon + 0.4, 2), "lado": "abajo", "size": 26, "hasta": round(usu - 0.2, 2)}),     # 4-dic: el borde la cortaba; «sobre 100» lo dice £100
-    Tx("£100", 520, 300, bon + 1.6, 64, fuente="imprenta", w=300, sale=round(usu - 0.2, 2)),     # densidad: el bono y su £100 dejan el cuadro a la usura
-    ciclo("caballero-compra-bono", 950, 640, 330, qui, cps=6, bucle=False, semilla=1, entra="der", z=0.06, sale=lle - 0.4, arranca=qui + 0.6),     # 4-dic: sin la etiqueta que copiaba la voz (y caía lejos, entre las cifras); «EL PERÚ DEBE: 100» repetía £100
+    Im(RCE + "bonos/bono-viejo-1822.png", 640, 560, 330, 0, entra="aparece", rot=-3, etiqueta={"texto": "BONO = PAPEL DE DEUDA", "en": round(bon + 0.4, 2), "lado": "abajo", "size": 26, "hasta": round(usu - 0.2, 2)}),     # 4-dic: el borde la cortaba; «sobre 100» lo dice £100
+    Tx("£100", 640, 300, bon + 1.6, 64, fuente="imprenta", w=300, sale=round(usu - 0.2, 2)),     # densidad: el bono y su £100 dejan el cuadro a la usura
+    ciclo("caballero-compra-bono", 1010, 640, 330, qui, cps=6, bucle=False, semilla=1, entra="der", z=0.06, sale=lle - 0.4, arranca=qui + 0.6),     # 4-dic: sin la etiqueta que copiaba la voz (y caía lejos, entre las cifras); «EL PERÚ DEBE: 100» repetía £100
     # densidad: fuera «INTERÉS: 6 % AL AÑO» (lo repite, con lo que importa, «6 % AL AÑO SOBRE LOS 100»)
     rect(1350, 420, 800, 84, "#7B2D18", lle - 1.7, hijos=[Tx("LO QUE DEBE: 100", 400, 42, lle - 1.5, 34, fuente="maquina", w=760, respaldo=False)]),
     rect(1250, 560, 600, 84, "#5e6b4e", lle, hijos=[Tx("LO QUE RECIBE: 75", 300, 42, lle + 0.2, 34, fuente="maquina", w=560, respaldo=False)]),
@@ -929,6 +929,7 @@ S.mod("OSMA", "un premio no revelado para ellos", desfase=0.5, utileria={"en": N
 S.h("h-comision-bonos", etiqueta=False)
 S.mod("OSMA", "más que duplicaron ese beneficio", desfase=0.2, exagera={"en": None, "nivel": 1, "lentes": 1})
 S.mod("BARREDA", "más que duplicaron ese beneficio", desfase=0.5, exagera={"en": None, "nivel": 1, "lentes": 1})
+S.quita_flecha("«PREMIO» NO REVELADO", S.A("Además recibieron una comisión en bonos nuevos") - 0.3)   # composición 5-dic (#4): la tira tapaba la etiqueta y se cruzaba con la flecha
 S.p("DUPLICAN", "tira", "h-comisionados-1848", 420, YA2 + 130, 300, ancla="Además recibieron una comisión en bonos nuevos", texto=["COMISIÓN EN BONOS NUEVOS:", "LA MÁS QUE DUPLICAN EN POCO TIEMPO"], sub="SEGÚN QUIROZ · P. 179", tam=26, filete="#b3261e")
 fd = S.F("en poco tiempo")
 hx, hy = hueco("BARREDA", 480, 270)
@@ -951,9 +952,9 @@ vent(S, "V_CUENTA", "h-cuenta-independencia", 2300, "LA CUENTA · CUÁNTO COSTÓ
     # densidad (3.ª pasada): las barras sin «≈ 4 DE CADA 10» ni «CASI 14 POR CADA 10»: su largo contra la barra de 10 lo muestra, la voz
     # lo dice y el rótulo de al lado da el periodo y la cifra exacta
     rect(665, 470, 410, 90, "#7B2D18", col + 1.8),
-    Tx("FINAL DE LA COLONIA · 1810-1820 · 41 %", 1320, 470, col + 2.4, 28, fuente="mono", w=800),
+    Tx("FINAL DE LA COLONIA · 1810-1820 · 41 %", 960, 540, col + 2.4, 28, fuente="mono", w=900),
     rect(1155, 650, 1390, 90, "#b3261e", ind + 2.6),
-    Tx("INDEPENDENCIA TEMPRANA · 1821-1829 · 139 %", 960, 760, ind + 3.2, 28, fuente="mono", w=900),
+    Tx("INDEPENDENCIA TEMPRANA · 1821-1829 · 139 %", 960, 720, ind + 3.2, 28, fuente="mono", w=1100),
     Tx("PASA DE 10: INCLUYE COSTOS INDIRECTOS (EL CONTRABANDO, LA INVERSIÓN QUE NO LLEGÓ)", 960, 900, idr, 28, fuente="maquina", w=1700,
        ref="Q, CUADROS DE COSTOS; ESTIMADOS DEL AUTOR"),     # densidad: la fuente, chica en la esquina
 ], "lo que costó la corrupción", ult - 0.4, y=YM + 60, rot="1821",
