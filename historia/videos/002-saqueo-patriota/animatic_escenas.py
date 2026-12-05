@@ -156,7 +156,7 @@ vent(S, "V_BANCO", "h-contrato-1822", 0, "LONDRES · OCTUBRE DE 1822", [
     rect(1250, 350, 600, 70, "#5e6b4e", s75, id="b75", hijos=[Tx("RECIBE: 75", 300, 35, s75 + 0.2, 30, fuente="maquina", w=560, respaldo=False)]),
     Im(G3 + "obj-12-monedas.png", 1640, 380, 170, s75 + 0.5, entra="crece", mueve=[{"en": round(s75 + 1.2, 2), "dura": 1.0, "x": 1700, "y": 520, "rot": 12, "peso": "pesado"}],
        etiqueta={"texto": "25 SE APARTAN", "en": round(s75 + 1.6, 2), "lado": "abajo", "size": 24}),
-], "Londres, octubre", preg - 0.3, ya=True, rot="1822", empuje=(1010, 545, 1.05))
+], "Londres, octubre", preg - 0.3, ya=True, rot="1822", empuje=(960, 540, 1.02))
 abajo_v(S, "V_BANCO", 1822, "LONDRES · EL PRÉSTAMO", (med("garcia-del-rio-v2"),))   # A6 (NIVEL_EP1): el cursor lleva solo el año
 adentro("V_BANCO")
 S.h("h-cifra-1822", etiqueta=False); S.h("h-75-de-100", etiqueta=False)
@@ -170,7 +170,7 @@ vent(S, "V_LIMA", "h-lima-gancho", -200, "LIMA · 1821-1822", [
     Im(RCE + "haciendas/hacienda-portada-capilla.png", 900, 560, 520, lim + 0.6, entra="cae", z=0.05),
     Tx("CONFISCADA", 900, 330, S.A("se quedaba con las haciendas") + 0.3, 46, fuente="imprenta", color="rojo", w=520, rot=-6),
     Tx("«EN NOMBRE DE LA CAUSA PATRIOTA»", 960, 780, cau, 42, fuente="imprenta", w=1300, ref="Q, P. 130", respaldo=True),
-], "Adentro, en Lima", afu - 0.3, y=YVB, rot="1821-1822", empuje=(960, 560, 1.04))
+], "Adentro, en Lima", afu - 0.3, y=YVB, rot="1821-1822", empuje=(960, 540, 1.02))
 abajo_v(S, "V_LIMA", 1821, "LIMA · LO DE ADENTRO", (med("san-martin"),))   # A6 (NIVEL_EP1): el cursor lleva solo el año
 quiroz(S, quz, afu - 0.3)
 # y afuera otra vez: la suma de los dos préstamos y el impago, en el carril de Londres
@@ -205,7 +205,7 @@ vent(S, "V_BAHIA", "h-san-martin-1820", 220, "LA COSTA DEL PERÚ · 1820", [
     bandera("chilena-1817", 870, 520, 70, 0),
     # auditoría de carteles (4-dic, 2.ª pasada): «UN EJÉRCITO QUE VIENE DE CHILE» copiaba la voz (la bandera ya lo dice); queda la fecha
     Tx("8 DE SEPTIEMBRE DE 1820 · DESEMBARCA · MARKHAM 1892, P. 245", 960, 930, sm + 1.8, 32, fuente="maquina", w=1300),
-], "desembarcó en la costa del Perú", vir - 0.3, rot="1820", empuje=(1040, 540, 1.06))
+], "desembarcó en la costa del Perú", vir - 0.3, rot="1820", empuje=(960, 540, 1.02))
 abajo_v(S, "V_BAHIA", 1820, "DESEMBARCA SAN MARTÍN", (med("san-martin"),))   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.h("h-virreinato", etiqueta=False)
 S.p("VIRREINATO", "tira", "h-virreinato", 760, YB2, 300, texto=["VIRREINATO = TERRITORIO QUE GOBIERNA", "UN VIRREY EN NOMBRE DEL REY"], sub="DLE, S. V. VIRREINATO", tam=28, filete="#b3261e")
@@ -329,7 +329,7 @@ capas += [Tx("SECUESTRADAS: ≈ 2 MILLONES DE PESOS · Q, P. 131", 960, 150, dos
 # §25.3: dos oficiales piden su recompensa (ciclo v7, desfasados); salen antes de la cuenta de los tres pasos
 capas += [PZ.figura("oficial-reclama", 1640, 1060, 430, ofi + 0.3, semilla=1, cps=8, sale=cta - 0.3, z=0.15),
           PZ.figura("oficial-reclama", 1790, 1070, 400, ofi + 0.7, semilla=4, cps=8, voltea=True, sale=cta - 0.3, z=0.14)]
-vent(S, "V_VALLE", "h-haciendas", 760, "LA COSTA CENTRAL · HACIENDAS SECUESTRADAS", capas, "las haciendas y las casas de los realistas", prv - 0.4, y=YB2 + 0, rot="1821", empuje=(990, 520, 1.04), w=700)
+vent(S, "V_VALLE", "h-haciendas", 760, "LA COSTA CENTRAL · HACIENDAS SECUESTRADAS", capas, "las haciendas y las casas de los realistas", prv - 0.4, y=YB2 + 0, rot="1821", empuje=(960, 540, 1.02), w=700)
 abajo_v(S, "V_VALLE", 1821, "EL SECUESTRO · POR ESOS AÑOS", (med("monteagudo"),))   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.h("h-dos-millones", etiqueta=False); S.h("h-se-vende", etiqueta=False); S.h("h-premiados"); S.h("h-tres-pasos", etiqueta=False); S.h("h-premio-virrey", etiqueta=False)
 # densidad (3.ª pasada): fuera la ficha REALISTAS (entraba después de su salida: nunca se veía; el concepto va en la ventana)
@@ -357,7 +357,7 @@ vent(S, "V_COCHRANE", "h-cochrane", 2180, "EL CALLAO · 1821", [
        ),     # densidad: sin la etiqueta «reservas de plata en barras» (la voz dice «la plata» y la imagen son barras de plata)
     # auditoría 4-dic: un solo rótulo, persona y cargo («NO LE HABÍAN PAGADO» lo cuenta el barco que se va con la plata)
     Tx("COCHRANE · JEFE DE LA FLOTA CHILENA · Q, P. 132", 960, 960, cob - 1.6, 32, fuente="maquina", w=1300),
-], "el jefe de la flota chilena", nom - 0.5, y=YB2 + 20, rot="1821", empuje=(940, 540, 1.04))
+], "el jefe de la flota chilena", nom - 0.5, y=YB2 + 20, rot="1821", empuje=(960, 540, 1.02))
 abajo_v(S, "V_COCHRANE", 1821, "LA PLATA DEL GOBIERNO", ())   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.expresion("COCHRANE", "se-va", "Quiroz le puso un nombre")
 S.cruces.append({"en": round(nom - 1.5, 2), "dura": 2.0, "src": RCE + "barcos/fragata-escuadra-chilena.png", "ancho": 1500, "alto": 1500, "desde": "der"})
@@ -391,7 +391,7 @@ vent(S, "V_CALLAO", "h-callao", 520, "EL CALLAO · 1824-1825", [
     bandera("espanola-guerra-1785", 905, 318, 64, 0),
     Tx("BOLÍVAR CONFISCA BIENES · Q, P. 133", 960, 150, cal + 1.6, 40, fuente="imprenta", w=1300),     # densidad: fuera «EL ÚLTIMO BASTIÓN REALISTA» (copiaba la voz; el título dice EL CALLAO)
     Im(G3 + "obj-49-caliz-candelero.png", 1480, 780, 360, pla, entra="der", etiqueta={"texto": "PLATA DE IGLESIAS → EJÉRCITO · Q, P. 134", "en": round(pla + 0.5, 2), "lado": "arriba", "size": 26}),
-], "la fortaleza del Callao", S.A("con el Estado en extrema penuria") - 1.0, rot="1824-1825", empuje=(1010, 560, 1.06))
+], "la fortaleza del Callao", S.A("con el Estado en extrema penuria") - 1.0, rot="1824-1825", empuje=(960, 540, 1.02))
 abajo_v(S, "V_CALLAO", 1824, "LA FORTALEZA DEL CALLAO", ())   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.h("h-plata-iglesias", etiqueta=False)
 S.h("h-recompensa-1826")
@@ -452,7 +452,7 @@ vent(S, "V_CITY", "h-vuelta-1822", 420, "LONDRES · LA CITY, HACIA 1822", [
     Im(RCE + "barcos/paquebote-1822.png", 1500, 760, 330, 0, entra="aparece", z=0.06, flota={"amp": 3, "vel": 0.3, "giro": 0.5}, mueve=[{"en": round(vol + 0.6, 2), "dura": 6.0, "x": 1150, "y": 770, "peso": "solemne"}]),
     bandera("britanica-mercante", 1658, 720, 48, 0, mueve=[{"en": round(vol + 0.6, 2), "dura": 6.0, "x": 1308, "y": 730, "peso": "solemne"}]),
     # densidad: fuera «SEGUNDA PASADA, POR EL CARRIL DE AFUERA» (indicación de dirección, no un dato; el riel ya marca «1822 · LONDRES»)
-], "a Londres", env - 0.3, y=YVA + 60, rot="1822", empuje=(1120, 540, 1.05))
+], "a Londres", env - 0.3, y=YVA + 60, rot="1822", empuje=(960, 540, 1.02))
 abajo_v(S, "V_CITY", 1822, "LONDRES · LA CITY", (med("garcia-del-rio-v2"),))   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.h("h-enviados-1822")
 S.foto("GARCIA", "h-enviados-1822", -900, YA + 250, med("garcia-del-rio-v2"), "GARCÍA DEL RÍO", "investigado", ancla="dos enviados y amigos de San Martín", w=180, rot=-2)
@@ -480,7 +480,7 @@ vent(S, "V_BONO", "h-bono", 1560, "EL BONO · LONDRES, 1822", [
        etiqueta={"texto": ["UN ABOGADO DE LA CORONA:", "NULO EN LA PRÁCTICA", "RECREACIÓN · Q, P. 138, N. 25"], "en": round(S.A("un abogado de la Corona británica") + 0.5, 2), "lado": "izq", "size": 24}),
     Tx("USURA = INTERÉS EXCESIVO EN UN PRÉSTAMO", 1300, 800, usu, 40, fuente="imprenta", w=1100, subraya=round(usu + 1.2, 2), ref="DLE"),   # 4-dic: sin la línea que copiaba la voz
 ], "Un bono es un papel de deuda", min(neg - 0.3, S.F("mayor que el que la ley permitía") + 1.5),     # 4-dic: cierra con su respiro, no dentro del párrafo de Paroissien
-    rot="1822", empuje=(1000, 545, 1.04))
+    rot="1822", empuje=(960, 540, 1.02))
 abajo_v(S, "V_BONO", 1822, "EL BONO", ())   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.h("h-negocios-privados", etiqueta=False)
 S.fl("PAROISSIEN", "KINDER", "negocio", "NEGOCIOS PRIVADOS", "hacía negocios privados con el mismo Kinder", foco=12, curva=0.24, lado=-1)   # 4-dic: el rótulo, lejos de Cochrane
@@ -554,7 +554,7 @@ vent(S, "V_MITAD", "h-mitad", 1000, "LA MITAD · LONDRES, 1825", [
     Im(G3 + "obj-12-monedas.png", 1240, 470, 240, mit + 1.8, entra="cae", rot=-6),
     rect(700, 850, 700, 60, "#7B2D18", fm + 0.3, hijos=[Tx("SE QUEDA EN LONDRES: LA MITAD", 350, 30, fm + 0.5, 28, fuente="maquina", w=680, respaldo=False)]),
     rect(1420, 850, 700, 60, "#5e6b4e", fm + 0.9, hijos=[Tx("LLEGA AL PERÚ: LA OTRA MITAD", 350, 30, fm + 1.1, 28, fuente="maquina", w=680, respaldo=False)]),
-], "Ahí está la mitad que vimos al principio", ofi - 0.4, rot="1825", empuje=(990, 545, 1.04))
+], "Ahí está la mitad que vimos al principio", ofi - 0.4, rot="1825", empuje=(960, 540, 1.02))
 abajo_v(S, "V_MITAD", 1825, "LLEGA LA MITAD", ())   # A6 (NIVEL_EP1): el cursor lleva solo el año
 # M4 (escalón 2): el gato ve irse la mitad de las monedas, mira la suya y la guarda detrás de la espalda
 gx, gy = dentro("V_MITAD", 1000, 845)      # 4-dic: el gato tapaba «LA OTRA MITAD»; ahora, sobre la mesa, entre GASTOS e INTERESES
@@ -576,7 +576,7 @@ vent(S, "V_PATIO", "h-bolsa-1825", 520, "LA CITY DE LONDRES, 1825", [
     Tx("IMPAGO · 1826", 1320, 420, dej, 70, fuente="imprenta", color="rojo", w=800, rot=-5, enfasis="IMPAGO"),
     Tx("EL PRECIO DEL BONO PERUANO", 520, 270, bol + 1.6, 26, fuente="mono", w=700),
     ciclo("corredor-desplome", 1560, 760, 300, bol + 1.0, cps=6, bucle=False, semilla=1, z=0.06),     # §25.3: el corredor se derrumba una vez
-], "se desplomó la bolsa de Londres", tre - 0.3, rot="1825-1826", empuje=(1000, 560, 1.05))
+], "se desplomó la bolsa de Londres", tre - 0.3, rot="1825-1826", empuje=(960, 540, 1.02))
 abajo_v(S, "V_PATIO", 1825, "SE DESPLOMA LA BOLSA", ())   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.h("h-impago-1826"); S.h("h-bonos-30")
 S.p("OLMEDO", "ficha", "h-bonos-30", 300, YA + 10, 400, ancla="según los diplomáticos peruanos", titulo="OLMEDO Y PAREDES", texto="DIPLOMÁTICOS DEL PERÚ EN LONDRES · 1826", sub="Q, P. 140", bando="denuncio", tam=26, rot=-1)
@@ -637,7 +637,7 @@ S.ventana("V_MAR", 1824.2, 300, "EL PACÍFICO · 1819-1825", [
     # densidad (3.ª pasada): fuera «BARCOS DE GUERRA BRITÁNICOS» (la voz lo dice y se ven, con su bandera)
     # densidad (3.ª pasada): la cuenta del cónsul va como referencia chica de la cifra; fuera la línea que repetía la voz
     Tx("27 MILLONES DE DÓLARES EN PLATA Y ORO · 1819-1825", 960, 960, m27, 38, fuente="maquina", w=1500, ref="CUENTA DEL CÓNSUL RICKETTS · Q, P. 142"),
-], "Entre mil ochocientos diecinueve", asi - 0.3, y=YM + 120, w=700, rot="1819-1825", empuje=(970, 545, 1.04))
+], "Entre mil ochocientos diecinueve", asi - 0.3, y=YM + 120, w=700, rot="1819-1825", empuje=(960, 540, 1.02))
 abajo_v(S, "V_MAR", 1819, "POR MAR", ())   # A6 (NIVEL_EP1): el cursor lleva solo el año
 OCUP.append(("V_MAR", *caja(EP.piezas["V_MAR"][1])))
 # M6 (escalón 2): el gato cuenta con la pata las barras que suben al barco; la red del bote se lleva también su pescado
@@ -745,7 +745,7 @@ vent(S, "V_ISLAS", "h-islas", 420, "ISLAS DE LA COSTA · EL GUANO", [
     Im(AV + "piquero-clavado.png", 1350, 110, 120, isl + 2.0, entra="aparece", sombra=False, z=0.1, mueve=[{"en": round(isl + 2.2, 2), "dura": 2.2, "x": 1480, "y": 600, "peso": "tenso"}], sale=round(isl + 4.3, 2)),
     Tx("GUANO = EXCREMENTO DE LAS AVES MARINAS", 960, 950, S.A("el excremento de las aves marinas"), 40, fuente="imprenta", w=1300),
     Im(G3 + "obj-54-frasco-laboratorio.png", 640, 760, 150, expe, entra="cae", sale=round(con - 0.5, 2), etiqueta={"texto": ["ABONO RICO EN NITRÓGENO Y FÓSFORO", "EXPERIMENTOS DE LOS AÑOS 1830"], "en": round(expe + 0.6, 2), "lado": "der", "size": 26}),
-], "estaba en las islas de la costa", con - 0.4, rot="1840", empuje=(1330, 540, 1.04))
+], "estaba en las islas de la costa", con - 0.4, rot="1840", empuje=(960, 540, 1.02))
 abajo_v(S, "V_ISLAS", 1840, "LAS ISLAS DEL GUANO", ())   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.h("h-experimentos")
 S.h("h-contrato-1840")
@@ -828,7 +828,7 @@ vent(S, "V_CONSIG", "h-consignacion", 0, "LA CONSIGNACIÓN DEL GUANO", [
     rect(1500, 760, 560, 64, "#b3261e", doc, hijos=[Tx("ADELANTOS: HASTA 12 % AL AÑO", 280, 32, doc + 0.2, 28, fuente="maquina", w=540, respaldo=False)]),
     # densidad (3.ª pasada): sin «HASTA EL DOBLE»: las dos barras, 12 contra 6, lo muestran; la voz lo dice
     rect(1360, 850, 280, 64, "#6b5332", doc + 1.6, hijos=[Tx("LONDRES: 6 %", 140, 32, doc + 1.8, 28, fuente="maquina", w=270, respaldo=False)]),
-], "casas comerciales llamadas consignatarias", sbn - 0.3, rot="1842", empuje=(1000, 600, 1.06), tarde=0.3)
+], "casas comerciales llamadas consignatarias", sbn - 0.3, rot="1842", empuje=(960, 540, 1.02), tarde=0.3)
 abajo_v(S, "V_CONSIG", 1842, "DESDE 1842 · LA CONSIGNACIÓN", ())   # A6 (NIVEL_EP1): el cursor lleva solo el año
 for hh in ("h-comision-gastos", "h-adelanto", "h-uno-por-ciento", "h-doce", "h-sobornos-func"):
     S.h(hh, etiqueta=False)
@@ -864,7 +864,7 @@ vent(S, "V_CLAY", "h-clay-1848", 300, "LA CUENTA DE CLAY · 1848", [
     # 4-dic: fuera «ESOS PAPELES VALÍAN…»: la barra que se encoge y «DICE 25 · VALE ≈ 5» ya lo dicen
     Im(RC + "papeles-deuda.png", 1500, 800, 230, cua + 1.6, entra="cae", rot=6),
     Tx("EL ESTADO RECIBE: 75 + 5 = 80", 760, 820, esd + 3.6, 50, fuente="imprenta", w=1100, subraya=round(esd + 4.6, 2)),
-], "El gobierno aceptó que una cuarta parte", ento - 0.3, rot="1848", empuje=(980, 540, 1.03))
+], "El gobierno aceptó que una cuarta parte", ento - 0.3, rot="1848", empuje=(960, 540, 1.02))
 abajo_v(S, "V_CLAY", 1848, "LA CUENTA DE CLAY", (med("clay"),))   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.h("h-cuarta-parte", etiqueta=False); S.h("h-quinta-parte", etiqueta=False)
 # M8 (escalón 2): el cuervo entrega su moneda en la ventanilla y recibe un papel; lo mira, lo voltea, mira a cámara
@@ -911,7 +911,7 @@ vent(S, "V_CANJE", "h-canje", 560, "EL CANJE · LONDRES, 1849", [
     Tx("DEUDA RECONOCIDA: ≈ £3 600 000", 960, 150, S.A("la deuda reconocida llegó"), 54, fuente="imprenta", w=1400),
     Tx("CASI EL DOBLE DE LO PRESTADO · V, P. 26", 960, 235, dob, 30, fuente="maquina", w=1000, color="rojo", enfasis="EL DOBLE"),
     Tx("SE PAGA CON LA MITAD DEL GUANO VENDIDO EN GRAN BRETAÑA", 960, 1000, mit, 32, fuente="maquina", w=1500),
-], "El arreglo fue un canje", cas - 0.3, y=YA2 + 80, rot="1849", empuje=(1010, 545, 1.04))     # 4-dic: en la fila de abajo, para que las flechas a Murrieta no pasen detrás
+], "El arreglo fue un canje", cas - 0.3, y=YA2 + 80, rot="1849", empuje=(960, 540, 1.02))     # 4-dic: en la fila de abajo, para que las flechas a Murrieta no pasen detrás
 abajo_v(S, "V_CANJE", 1849, "ENERO · EL CANJE", ())   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.p("GIBBS49", "ficha", "h-gibbs-medio", -700, YA + 0, 360, ancla="Primero fueron a la casa Gibbs", titulo="CASA GIBBS · LONDRES", texto="LE PIDEN 0,5 % PARA ELLOS", tam=26, rot=-1)
 S.h("h-gibbs-medio", etiqueta=False)
@@ -958,7 +958,7 @@ vent(S, "V_CUENTA", "h-cuenta-independencia", 2300, "LA CUENTA · CUÁNTO COSTÓ
     Tx("PASA DE 10: INCLUYE COSTOS INDIRECTOS (EL CONTRABANDO, LA INVERSIÓN QUE NO LLEGÓ)", 960, 900, idr, 28, fuente="maquina", w=1700,
        ref="Q, CUADROS DE COSTOS; ESTIMADOS DEL AUTOR"),     # densidad: la fuente, chica en la esquina
 ], "lo que costó la corrupción", ult - 0.4, y=YM + 60, rot="1821",
-     empuje=(980, 540, 1.03), tarde=0.4)    # 4-dic: su hueco de 1821 lo ocupa ahora LF_ACUSA; va en la franja de mar, libre en esos años
+     empuje=(960, 540, 1.02), tarde=0.4)    # 4-dic: su hueco de 1821 lo ocupa ahora LF_ACUSA; va en la franja de mar, libre en esos años
 abajo_v(S, "V_CUENTA", 1821, "LA CUENTA DE QUIROZ", (rec(QUIROZ),))   # A6 (NIVEL_EP1): el cursor lleva solo el año
 # ¿alguien pagó? Los sellos, viajando por el riel en orden de años
 S.encima += [Tx("¿ALGUIEN PAGÓ POR TODO LO ANTERIOR?", 960, 940, S.A("¿alguien pagó por todo lo anterior?"), 46, fuente="imprenta", w=1500, sale=round(kin + 2.5, 2))]
