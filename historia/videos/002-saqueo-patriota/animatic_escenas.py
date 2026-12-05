@@ -242,7 +242,7 @@ vent(S, "V_BAHIA", "h-san-martin-1820", 220, "LA COSTA DEL PERÚ · 1820", [
     bandera("chilena-1817", 870, 520, 70, 0),
     # auditoría de carteles (4-dic, 2.ª pasada): «UN EJÉRCITO QUE VIENE DE CHILE» copiaba la voz (la bandera ya lo dice); queda la fecha
     Tx("8 DE SEPTIEMBRE DE 1820 · DESEMBARCA · MARKHAM 1892, P. 245", 960, 930, sm + 1.8, 32, fuente="maquina", w=1300),
-], "desembarcó en la costa del Perú", vir - 0.3, rot="1820", empuje=(960, 540, 1.02))
+], "desembarcó en la costa del Perú", vir - 0.3, rot="1820", empuje=(960, 540, 1.02), y=YVB - 31)
 abajo_v(S, "V_BAHIA", 1820, "DESEMBARCA SAN MARTÍN", (med("san-martin"),))   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.h("h-virreinato", etiqueta=False)
 S.p("VIRREINATO", "tira", "h-virreinato", 760, YB2, 300, texto=["VIRREINATO = TERRITORIO QUE GOBIERNA", "UN VIRREY EN NOMBRE DEL REY"], sub="DLE, S. V. VIRREINATO", tam=28, filete="#b3261e")
@@ -451,7 +451,7 @@ S.pz("RECIBO", "recorte", A26, 420, YB - 20, 170, "le quedaba un reclamo contra 
 S.pz("T_RECLAMO", "tira", A26, 430, YB + 190, 300, "le quedaba un reclamo contra el Estado", desfase=0.4, texto="RECLAMO CONTRA EL ESTADO", tam=28)   # 4-dic: el sub copiaba la voz; el recibo dice el resto
 S.h("h-billete", etiqueta=False); S.h("h-sin-respaldo", etiqueta=False)
 S.pz("BILLETE", "recorte", A26, 900, YB - 30, 250, "un billete del gobierno", src=RC + "billete-gobierno.png", desde=[0, -200], rot=3)
-S.pz("T_BILLETE", "tira", A26, 910, YB + 150, 300, "un papel que prometía pagar después", texto="BILLETE = PAPEL QUE PROMETE PAGAR DESPUÉS", tam=27, filete="#b3261e")
+S.pz("T_BILLETE", "tira", A26, 910, YB + 190, 300, "un papel que prometía pagar después", texto="BILLETE = PAPEL QUE PROMETE PAGAR DESPUÉS", tam=27, filete="#b3261e")
 for i, (dx, dy, r) in enumerate([(1330, -60, -6), (1470, 20, 5), (1380, 120, -2)]):
     S.pz(f"BILLETE{i + 2}", "recorte", A26, dx, YB + dy, 210, "emitía más billetes sin respaldo", desfase=0.1 + i * 0.2, src=RC + "billete-gobierno.png", desde=[0, -200], rot=r, cam=(i == 0), libre=(i > 0))
 S.pz("T_SINRESP", "tira", A26, 1400, YB + 290, 300, "sin respaldo", texto="MÁS BILLETES, SIN RESPALDO", sub="Q, P. 135", tam=28)
@@ -501,7 +501,7 @@ S.foto("PAROISSIEN", "h-enviados-1822", -640, YA + 250, med("paroissien-v2"), "P
 S.expresion("PAROISSIEN", "negocia")
 S.p("ENVIADOS", "tira", "h-enviados-1822", -760, YA2 + 130, 300, ancla="dos enviados y amigos de San Martín", desfase=0.4, texto="ENVIADOS DE SAN MARTÍN A LONDRES", sub="NEGOCIAN EL PRÉSTAMO · Q, P. 137", tam=27)
 S.h("h-kinder-1822")
-S.foto("KINDER", "h-kinder-1822", 130, YA + 320, med("silueta-civil-1830-chistera"), "KINDER", "investigado", segun="BANQUERO", ancla="Thomas Kinder", rot=2, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9}, persona="kinder")
+S.foto("KINDER", "h-kinder-1822", 60, YA + 320, med("silueta-civil-1830-chistera"), "KINDER", "investigado", segun="BANQUERO", ancla="Thomas Kinder", rot=2, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9}, persona="kinder")
 S.expresion("KINDER", "vende-bono", "Kinder vendía el préstamo en bonos")
 S.fl("PAROISSIEN", "KINDER", "contrato", "", "El contratista fue un banquero",    # 4-dic: sin rótulo (no se llegaba a ver; Kinder ya lleva BANQUERO)
       desfase=0.9, motivo="espera a que la foto de Kinder esté clavada", foco=5, curva=-0.2, lado=-1)
@@ -618,13 +618,13 @@ vent(S, "V_PATIO", "h-bolsa-1825", 520, "LA CITY DE LONDRES, 1825", [
     # densidad: fuera «FINES DE 1825 · SE DESPLOMA LA BOLSA» (la voz lo dice, el corredor se derrumba y el riel marca «1825-1826 · LA BOLSA»)
     *[rect(300 + i * 95, 560 - h_ / 2, 70, h_, "#b3261e" if i > 1 else "#6b5332", bol + 1.4 + i * 0.45) for i, h_ in enumerate((200, 190, 140, 100, 60))],
     Tx("IMPAGO · 1826", 1320, 420, dej, 70, fuente="imprenta", color="rojo", w=800, rot=-5, enfasis="IMPAGO"),
-    Tx("EL PRECIO DEL BONO PERUANO", 520, 270, bol + 1.6, 26, fuente="mono", w=700),
+    Tx("EL PRECIO DEL BONO PERUANO", 640, 270, bol + 1.6, 26, fuente="mono", w=700),
     ciclo("corredor-desplome", 1560, 760, 300, bol + 1.0, cps=6, bucle=False, semilla=1, z=0.06),     # §25.3: el corredor se derrumba una vez
 ], "se desplomó la bolsa de Londres", tre - 0.3, rot="1825-1826", empuje=(960, 540, 1.02))
 abajo_v(S, "V_PATIO", 1825, "SE DESPLOMA LA BOLSA", ())   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.h("h-impago-1826"); S.h("h-bonos-30")
 S.p("OLMEDO", "ficha", "h-bonos-30", 311, YA + 22, 400, ancla="según los diplomáticos peruanos", titulo="OLMEDO Y PAREDES", texto="DIPLOMÁTICOS DEL PERÚ EN LONDRES · 1826", sub="Q, P. 140", bando="denuncio", tam=26, rot=-1)
-S.p("A30", "tira", "h-bonos-30", 330, YA2 + 40, 300, ancla="sus bonos llegaron a caer a treinta", texto=["«…LOS FONDOS DEL PERÚ QUE ALGÚN DÍA", "HAN DESCENDIDO A 30»"], sub="30 LIBRAS POR CADA 100 QUE PROMETÍAN", tam=28, filete="#b3261e")
+S.p("A30", "tira", "h-bonos-30", 260, YA2 + 40, 300, ancla="sus bonos llegaron a caer a treinta", texto=["«…LOS FONDOS DEL PERÚ QUE ALGÚN DÍA", "HAN DESCENDIDO A 30»"], sub="30 LIBRAS POR CADA 100 QUE PROMETÍAN", tam=28, filete="#b3261e")
 # M5 (escalón 2): al cuervo se le cae la galleta del pico
 f30 = S.F("por cada cien que prometían")
 ca = caja(EP.piezas["A30"][1])
@@ -682,7 +682,7 @@ S.ventana("V_MAR", 1824.2, 300, "EL PACÍFICO · 1819-1825", [
     # densidad (3.ª pasada): fuera «BARCOS DE GUERRA BRITÁNICOS» (la voz lo dice y se ven, con su bandera)
     # densidad (3.ª pasada): la cuenta del cónsul va como referencia chica de la cifra; fuera la línea que repetía la voz
     Tx("27 MILLONES DE DÓLARES EN PLATA Y ORO · 1819-1825", 960, 960, m27, 38, fuente="maquina", w=1500, ref="CUENTA DEL CÓNSUL RICKETTS · Q, P. 142"),
-], "Entre mil ochocientos diecinueve", asi - 0.3, y=YM + 120, w=700, rot="1819-1825", empuje=(960, 540, 1.02))
+], "Entre mil ochocientos diecinueve", asi - 0.3, y=YM + 140, w=700, rot="1819-1825", empuje=(960, 540, 1.02))
 abajo_v(S, "V_MAR", 1819, "POR MAR", ())   # A6 (NIVEL_EP1): el cursor lleva solo el año
 OCUP.append(("V_MAR", *caja(EP.piezas["V_MAR"][1])))
 # M6 (escalón 2): el gato cuenta con la pata las barras que suben al barco; la red del bote se lleva también su pescado
@@ -839,7 +839,7 @@ OCUP.append(("T_SOBORNOS~", 22553, 1380, 625, 64))     # densidad: fuera la tira
 S.h("h-vidal")
 for _q in ("PICKETT", "G50"):
     S.quita(_q, S.A("El general Francisco de Vidal") - 0.5)   # NIVEL_EP1 (A13): Pickett y su ganancia dejan sitio a Vidal y Fonseca (≤ 4 encendidas)
-S.foto("VIDAL", "h-vidal", 1500, YB, med("vidal"), "VIDAL", "denuncio", segun="GENERAL", ancla="El general Francisco de Vidal", rot=1.5)
+S.foto("VIDAL", "h-vidal", 1500, YB + 20, med("vidal"), "VIDAL", "denuncio", segun="GENERAL", ancla="El general Francisco de Vidal", rot=1.5)
 S.expresion("VIDAL", "escribe")
 S.foto("FONSECA", "h-vidal", 1150, YB, med("silueta-fonseca"), "FONSECA", "investigado", segun="AGENTE DE LA SOCIEDAD", ancla="un agente de esa sociedad", rot=-2, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9},
        utileria={"en": round(S.A("un agente de esa sociedad") + 0.5, 2), "piezas": [{"cual": "fajo-billetes", "x": 0.82, "y": 0.9, "ancho": 0.3, "rot": 12}]})
@@ -916,7 +916,7 @@ vent(S, "V_CLAY", "h-clay-1848", 300, "LA CUENTA DE CLAY · 1848", [
     rect(1290, 400, 60, 110, "#b3261e", qui + 1.2), Tx("DICE 25 · VALE ≈ 5", 1410, 300, qui + 1.6, 40, fuente="imprenta", w=600, color="rojo", enfasis="≈ 5"),
     # 4-dic: fuera «ESOS PAPELES VALÍAN…»: la barra que se encoge y «DICE 25 · VALE ≈ 5» ya lo dicen
     Im(RC + "papeles-deuda.png", 1500, 800, 230, cua + 1.6, entra="cae", rot=6),
-    Tx("EL ESTADO RECIBE: 75 + 5 = 80", 760, 820, esd + 3.6, 50, fuente="imprenta", w=1100, subraya=round(esd + 4.6, 2)),
+    Tx("EL ESTADO RECIBE: 75 MÁS 5, 80", 960, 820, esd + 3.6, 50, fuente="imprenta", w=1100, subraya=round(esd + 4.6, 2)),
 ], "El gobierno aceptó que una cuarta parte", ento - 0.3, rot="1848", empuje=(960, 540, 1.02))
 abajo_v(S, "V_CLAY", 1848, "LA CUENTA DE CLAY", (med("clay"),))   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.h("h-cuarta-parte", etiqueta=False); S.h("h-quinta-parte", etiqueta=False)
@@ -1092,7 +1092,7 @@ S.encima += [{"tipo": "velo", "color": "#0b0a09", "x": 960, "y": 540, "en": roun
               "en": round(eco + 0.3, 2), "sale": _eco_b, "entra": "crece", "dura": 0.5, "peso": "solemne"}]
 # Londres quedó arreglado; adentro, la otra pila
 S.h("h-arreglado", etiqueta=False)
-S.p("ARREGLADO", "ficha", "h-arreglado", 620, YA2 + 30, 380, ancla="Londres quedó arreglado", en=round(lon + 3.3, 2), motivo="la coda del gato ocupa el respiro; la ficha se clava cuando la cámara llega a 1849", cam=False,
+S.p("ARREGLADO", "ficha", "h-arreglado", 620, YA2 + 51, 380, ancla="Londres quedó arreglado", en=round(lon + 3.3, 2), motivo="la coda del gato ocupa el respiro; la ficha se clava cuando la cámara llega a 1849", cam=False,
     titulo="LONDRES", texto="LA BOLSA VUELVE A ABRIRSE PARA EL PERÚ", tam=28, rot=-1, sello={"texto": "ARREGLADO · 1849", "en": round(lon + 4.3, 2)})
 S.plano(lon + 2.6, ["ARREGLADO"], emax=1.0, dura=1.0, motivo="de 1827 a 1849 por el riel: Londres quedó arreglado")
 S.h("h-reclamos-grises", barra=2.6)
