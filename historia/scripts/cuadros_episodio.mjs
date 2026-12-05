@@ -21,7 +21,7 @@ if (!process.argv.includes('--reusar') || !fs.existsSync(path.join(paquete, 'ind
   const ap = `videos/${id}/imagenes/aplanadas`;
   if (fs.existsSync(path.join('public', ap))) fs.cpSync(path.join('public', ap), path.join(paquete, 'public', ap), { recursive: true });
 }
-const navegador = await openBrowser('chrome');
+const navegador = await openBrowser('chrome', { browserExecutable: process.env.REMOTION_CHROME ?? null });   // REMOTION_CHROME: un Chrome ya instalado (la nube no puede bajar el suyo)
 const paso = Math.round(Number(cada) * video.fps);
 let f0 = 0;
 for (const e of video.escenas) {

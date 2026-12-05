@@ -21,7 +21,7 @@ for (const e of video.escenas) {
   delete p.encima;
 }
 const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts'), publicDir: path.resolve('public'), outDir: path.resolve('out/.paquete-cuadros'), enableCaching: true });
-const navegador = await openBrowser('chrome');
+const navegador = await openBrowser('chrome', { browserExecutable: process.env.REMOTION_CHROME ?? null });   // REMOTION_CHROME: un Chrome ya instalado (la nube no puede bajar el suyo)
 for (const t of tareas) {
   // la cámara, quieta y dentro de la ventana (aunque en la escena no llegue a entrar): marco de 14 px a los lados y 46 abajo
   const esc = video.escenas.find((e) => e.id === t.escena);
