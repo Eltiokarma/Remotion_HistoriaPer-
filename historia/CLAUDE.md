@@ -452,6 +452,11 @@ con sus palabras la idea central? Si no, el video expuso pero no enseñó.
 - **Un episodio se produce con agentes en paralelo**: skill `producir-episodio` (orquestador = el modelo más avanzado; agentes
   intermedios con un skill cada uno; auditorías en paralelo y un árbitro que resuelve sus contradicciones; las lecciones de
   todas las correcciones en su `lecciones.md`). Decidido por Gerson el 2026-12-04.
+- **Nivel Ep. 1**: para llevar cualquier episodio al nivel que alcanzó el Ep. 1 después del A7, se sigue
+  [`.claude/skills/producir-episodio/NIVEL_EP1.md`](.claude/skills/producir-episodio/NIVEL_EP1.md) (rondas G, H e I de Gerson,
+  2026-12-05).
+- **Render solo con pedido**: para revisar se sacan cuadros fijos y hojas (`scripts/cuadros_episodio.mjs`); un video se renderiza
+  solo cuando Gerson lo pide (§15; así se trabajó la ronda de Gerson del 2026-12-05).
 
 - Antes de escribir componentes nuevos, revisa si uno existente con otras props resuelve el caso
   (carpeta «catalogo» del Studio).

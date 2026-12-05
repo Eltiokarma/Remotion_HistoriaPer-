@@ -920,3 +920,34 @@ lo que vale para el motor y los constructores:
 3. No se hace música por episodio: se arma con las pistas de la biblioteca común (`historia/musica/BIBLIOTECA.md`) y se reutilizan.
 4. Se conservan los estados (bajo, presente, protagonista, nota) y el ducking v2; lo que cambia es que ninguno es «ausente».
 5. El Ep. 1 se rehízo así: `videos/005-la-plata-y-el-mercurio/musica_v3_2026-12-05.md`. Los Ep. 2 y 3 deben revisarse con esta regla.
+
+## 28. Lo que dejó escrito la ronda del Ep. 1 después del A7 (Gerson, 2026-12-05)
+
+Apuntes G1–G13, H1–H7 e I1–I9 de `005-la-plata-y-el-mercurio/revision_gerson_2026-12-05*.md`. Lo que ya estaba en §20.14–§20.16, §27,
+«Música continua», CLAUDE §5 y §6 y `COMPOSICION_PANTALLA.md` no se repite aquí. La receta completa para llevar otro episodio a este
+nivel está en `historia/.claude/skills/producir-episodio/NIVEL_EP1.md`.
+
+1. **La voz explica lo que la pantalla muestra.** Antes de la pregunta central, la voz dice qué encontró el protagonista y qué intentó,
+   con hechos del libro, y la pregunta no lo deja bajo sospecha (G1, G2, H1). Un barco, un año o una palabra de diccionario que se ven
+   sin que la voz los explique dejan un vacío: o la voz los cuenta con el libro, o salen (H4, el regreso de 1744; I1, *corruptela* en
+   1729). Cuando Gerson pregunta «¿por qué?», se responde en la voz y se unen los puntos (I6, el virreinato en recompensa).
+2. **Las tres preguntas del expediente son «¿Qué hizo?», «¿Cuánto dinero se llevó?» y «¿Qué le pasó?».** «¿A quién perjudicó?» salió
+   porque el episodio no la respondía para nadie. Cada acta responde las tres; si el libro no da el dato, el campo dice `NO CONSTA EN
+   EL LIBRO` o la voz dice «el libro no lo cuenta». Las preguntas viven en una sola lista del constructor (`PREGUNTAS_EXPEDIENTE`) y
+   se cambian a la vez que la voz. El acta lleva una sola columna de etiquetas.
+3. **Rótulos de abajo en todo el episodio** (pedido de Gerson de llevar a todo el video el criterio de G5 y G9;
+   `005-…/auditoria_riel_2026-12-05.md`). Cada fecha que dice la voz lleva debajo del riel un rótulo corto con ícono y su fuente;
+   sin fuente, la fecha sale. Solo aparecen mientras la cámara está dentro de una foto (entran 0,8 s después de que la foto llena el
+   cuadro y salen al volver al corcho), dos a la vez como mucho. El cursor dice solo el año; la pestaña de una fecha que ya no se usa
+   se borra (`olvida`); no se escriben cuentas de años.
+4. **El corcho no queda bajo el riel.** Cuando la cámara se acerca al corcho, ninguna tira ni foto queda debajo de la franja del riel.
+   Es encuadre de la cámara del corcho. En el Ep. 1 queda pendiente en los tramos que lista la auditoría del riel.
+5. **Una transformación se anima con cuadros, no con un corte** (I4). El criollo que compra un cargo y se vuelve juez es una tira de
+   seis cuadros generados del mismo personaje en un lienzo común, fundidos entre sí (`funde`). La cadena se lee con tres nodos como
+   mucho, a la misma altura y con pasos iguales, y la flecha roja lleva la palabra que el episodio ya definió (CORRUPTELA).
+6. **Lo que el Escribano da por bueno se aplica sin esperar a Gerson** (decisión de la ronda I). El Escribano corrige las inferencias
+   que el libro no afirma («desplazado», «por eso llegaba endeudado», «esos barcos», «el virrey puso») y los nombres mal leídos
+   («Ginovés» es apellido, no gentilicio).
+7. **La cámara se queda donde pesa la frase y va hacia lo que se nombra.** Con «el que compraba un cargo también vendía», la cámara
+   se queda en la carta (la pausa de la voz pasó a 2,5 s) y no sale hacia 1812 hasta «Esa práctica se abolió» (I3). Con «se asoció con
+   comerciantes», la cámara se corre hacia los comerciantes (I5).

@@ -82,6 +82,17 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
 - **G23. No regeneres la voz hasta tener la versión final de la sección.** **[Gerson]** (Ep. 3 `revision_manuscrito_v3_fe`,
   21-nov.)
 
+- **G24. Antes de la pregunta central, la voz dice qué encontró el protagonista y qué intentó; la pregunta no lo deja bajo
+  sospecha.** «Ulloa viene a limpiarlo» no decía de qué, y «los mismos que abusaban», pegado a «el acusado es él», hacía creer que
+  Ulloa robaba. Quedó «encuentra fraudes en las rentas del rey. Intenta castigar a los responsables» y la pregunta «¿Hasta qué nivel
+  había llegado la corrupción durante el virreinato?», con eco exacto en el clímax («Entonces, ¿hasta dónde había llegado?»). No se
+  inventa un encargo que el libro no registra. **[Gerson]** (Ep. 1 G1, G2 y H1; `gancho_v61_2026-12-05.md`; Dirección §28.1.)
+- **G25. Lo que se ve, la voz lo explica; lo que el Escribano da por bueno se aplica sin esperar a Gerson.** Un barco sin voz (el
+  regreso de 1744), una palabra de diccionario sin voz (*corruptela*, 1729) o «el cargo en recompensa» sin decir cómo dejan un vacío:
+  o la voz lo cuenta con el libro o la pieza sale. El Escribano corrige las inferencias que el libro no afirma («desplazado», «por eso
+  llegaba endeudado», «esos barcos», «el virrey puso») y los nombres («Ginovés» es apellido, no gentilicio). **[Gerson]** (Ep. 1 H4,
+  I1, I6 y decisiones de la ronda I; Dirección §28.1 y §28.6.)
+
 ## Voz
 
 - **V1. Una toma por escena, nunca frase por frase.** Lo más importante: que no suene cortada ni grabada a distancias
@@ -120,6 +131,15 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
 - **V14. Declara la voz generada solo en la descripción del video** (quién hace qué), sin recalcarlo en el video, y verifica
   antes de publicar las condiciones comerciales de la voz generada. **[Gerson]** (`TRASPASO_2026-11-10-tarde`; Ep. 3
   `voz_higgsfield_v4` [VERIFICAR].)
+
+- **V15. Rehaz `voz-provisional/tiempos.json` antes de pedir tomas.** `scripts/narracion.py` toma de ahí los respiros; si el
+  archivo tiene otro número de frases que el guion, las pausas nuevas (los 2,5 s después de «también vendía») no se aplican y no hay
+  aviso. Se rehace con `python3 scripts/tiempos_desde_narracion.py <carpeta>`. **[trampa]** (Ep. 1 commit 10f5d80.)
+- **V16. Frases, emociones y tomas.** `narracion_construir.py` exige que cada escena tenga tantas etiquetas en `EMOCION` como frases;
+  una toma que existe no se regenera, así que para forzar otra se renombra `voz-pruebas/tomas/sNN-toma0.mp3` con un sufijo de
+  versión. **[trampa]** (Ep. 1, ronda del 2026-12-05.)
+- **V17. El cotejo con faster-whisper `small` confunde palabras** («mi rey», «5 condiciones»): antes de pedir otra toma, la frase
+  dudosa se transcribe con `medium` sobre un recorte. **[trampa]** (Ep. 1, `scripts/marcas_voz.py`, ronda del 2026-12-05.)
 
 ## Imágenes y personajes
 
@@ -183,6 +203,11 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
   **[Gerson]** (Dirección §13 y §19.)
 - **I23. Un libro distinto por obra, con su portada de Higgsfield de frente y sin texto, y el título escrito grande en tinta
   oscura sobre la etiqueta clara.** (Lecciones §9.)
+
+- **I24. Una transformación se anima con cuadros generados, no con un corte.** El criollo que se vuelve juez: una hoja en cuadrícula
+  en Higgsfield (`gpt_image_2_6`, con la figura previa como referencia), seis cuadros cortados en un lienzo común con los pies abajo
+  (`figuras/v7/criollo-a-juez/`), fundidos con `funde`; licencia `[VERIFICAR]` en `fuentes.md`; `npm run recursos:subir` y commit del
+  manifiesto los hace el orquestador. **[Gerson]** (Ep. 1 I4; `revision_gerson_2026-12-05_HI_aplicada.md`; Dirección §28.5.)
 
 ## Pantalla y carteles
 
@@ -266,6 +291,21 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
   atenúan o pasan a otra hoja del corcho. Rutina de 12 pasos con `rejilla_cuadros.py` y `composicion_comprueba.py`; el Ep. 1 tiene
   10 rótulos a la vez en la plaza de Lima (s03). **[Gerson]** (5-dic; `videos/COMPOSICION_PANTALLA.md`; Dirección §27.)
 
+- **P28. Las tres preguntas del expediente son «¿Qué hizo?», «¿Cuánto dinero se llevó?» y «¿Qué le pasó?».** «¿A quién perjudicó?»
+  salió porque nadie la respondía. Cada acta responde las tres; si el libro no da el dato, `NO CONSTA EN EL LIBRO` o «el libro no lo
+  cuenta». Viven en una sola lista (`PREGUNTAS_EXPEDIENTE`) y se cambian junto con la voz. **[Gerson]** (Ep. 1, decisiones de la ronda
+  I; Dirección §28.2.)
+- **P29. El criterio del riel se lleva a todo el episodio:** cada fecha que dice la voz, con rótulo de abajo corto, ícono y fuente
+  (sin fuente, la fecha sale); rótulos solo dentro de las fotos y dos a la vez; pestañas que ya no sirven, borradas (`olvida`); sin
+  cuentas de años. **[Gerson]** (Ep. 1 `auditoria_riel_2026-12-05.md`; Dirección §28.3.)
+- **P30. Los topónimos no son rótulos:** QUITO, LIMA o HUANCAVELICA sobre un mapa llevan `toponimo=True` y no cuentan para el tope ni
+  para la alineación. Cuando la voz compara lugares, el mapa los muestra todos, sin bibliografía dentro. **[Gerson]** (Ep. 1 H3;
+  commit 84cd700; `COMPOSICION_PANTALLA.md` §5.)
+- **P31. Ninguna pieza del corcho queda bajo el riel** cuando la cámara se acerca; es encuadre de la cámara del corcho. Pendiente en
+  siete tramos del Ep. 1. (Ep. 1 `auditoria_riel_2026-12-05.md`; Dirección §28.4.)
+- **P32. Las operaciones se escriben con palabras:** «30 000 ENTRE 200», porque el «÷» se lee como guion a tamaño de pantalla; la
+  cifra y su cálculo, en dos líneas. (Ep. 1 commit 84cd700; `COMPOSICION_PANTALLA.md` §2.)
+
 ## Movimiento y cámara
 
 - **M1. Nada aparece ni desaparece de golpe:** flechas, mascotas y piezas entran y salen con movimiento o desvanecido. «Las
@@ -312,6 +352,12 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
 - **M17. Cierre del episodio:** fondo negro, las mascotas salen caminando con más cuadros y, al centro y grande, el título del
   próximo episodio; no se vuelve al corcho. **[Gerson]** (notas A4 n.º 45; Dirección §20.13.)
 
+- **M18. La cámara se queda donde pesa la frase y va hacia lo que se nombra.** En «el que compraba un cargo también vendía» se queda
+  (pausa de 2,5 s en la voz) y no sale hacia 1812 hasta la frase siguiente; en «se asoció con comerciantes» se corre hacia ellos.
+  **[Gerson]** (Ep. 1 I3 e I5; Dirección §28.7.)
+- **M19. Empuje suave en las ventanas con texto al margen:** `empuje=(960, 540, 1.02)`; el 1,04 por defecto corre los bordes unos
+  45 px y saca el texto de la zona segura. (Ep. 1 commit 1270aad; `COMPOSICION_PANTALLA.md` §1.)
+
 ## Color
 
 - **C1. Contraste medido (WCAG):** texto chico ≥ 4,5:1, grande ≥ 3:1, también en las piezas atenuadas, en sombra y en la
@@ -346,8 +392,9 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
 - **Mu2. En las pausas de la voz la música sube como máximo 5 dB, y en 1,5 s en vez de 0,75;** vuelve despacio solo en las
   pausas largas. Solo los respiros que el plan declara libres escapan al tope. **[Gerson]** («en los silencios deberías bajarle
   un poco el volumen a la música», 3-dic; `musica_v2` §3.)
-- **Mu3. Un solo número de ducking bajo la voz: de 12 a 18 dB.** (CLAUDE §6; Ep. 3 `auditoria_chatgpt` §7: había una
-  contradicción en el nivel.)
+- **Mu3. Un solo número de ducking bajo la voz: de 20 a 24 dB (revisada 2026-12-05; antes, 12 a 18).** `DUCKING_DB` en
+  `src/direction/ritmo.ts`; el Prólogo y el Ep. 2 quedan con aviso del validador hasta que se remezclen. **[Gerson]** (CLAUDE §6;
+  Ep. 1 `revision_gerson_2026-12-05c.md`, decisión 2; antes, Ep. 3 `auditoria_chatgpt` §7.)
 - **Mu4. Nunca un acorde fuerte sobre la pregunta:** el acorde final de la pista G caía encima de «¿Adónde fue a parar esa
   plata?»; ahora suena ~0,5 s después, con la voz ya fuera. **[Gerson]** (`001-el-hombre/revision_gerson_2026-11-10`, tercera
   escucha.)
@@ -395,6 +442,10 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
   **[Gerson]** (Ep. 3 `voz_eleven_v4_prueba`, 4-dic.)
 - **E11. La descarga del catálogo de Epidemic Sound vale para un solo video:** cada episodio pide de nuevo la descarga de lo que
   use; no se reutiliza lo bajado para otro. **[trampa]** (`recursos_sonido_2026-12-03` §6; los `e2-…` son del Ep. 2.)
+
+- **E12. Orden de construcción: `animatic_construir.py` → `musica_construir.py` → `sonido_construir.py`.** Si desaparece una pieza que
+  ancla un efecto (`BARCO44` en el Ep. 1), `sonido_construir.py` falla con «no encuentro la pieza»: se reancla el efecto a una pieza
+  que exista o a una frase de la voz. **[trampa]** (Ep. 1 commit d6c98ab.)
 
 ## Montaje y motor
 
@@ -455,6 +506,13 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
   de Suno, todas en `[VERIFICAR]`; paquete de publicación con subtítulos, descripción, capítulos y miniaturas A/B (título y
   gancho con `experto-youtube`). (`TRASPASO_2026-12-03`; `recursos_sonido` §6; `TRASPASO` 4-dic.)
 
+- **R10. Cuadros fijos sí; render de video solo cuando Gerson lo pide.** La ronda del 2026-12-05 se revisó entera con
+  `node scripts/cuadros_episodio.mjs <carpeta> <dir> <cada_s> --escala 0.5 --solo s02,s03` (el nombre de la carpeta, no `v005-…`),
+  `scripts/rejilla_cuadros.py` y `scripts/hoja_cuadros.py`. **[Gerson]** (CLAUDE §14 y §15.)
+- **R11. Ventana que cambia, ventana que se aplana:** `node scripts/aplanar.mjs <carpeta> --solo V_X`; después `npm run
+  recursos:subir` y commit del manifiesto. Si no, la foto del corcho sigue mostrando la versión vieja. **[trampa]** (Ep. 1
+  `auditoria_riel_2026-12-05.md`; commit 9446ca7.)
+
 ## Trabajo entre agentes y git
 
 - **A1. Cada sesión es dueña de sus archivos y no toca los de las demás.** `historia/src/`, `historia/scripts/` y
@@ -486,6 +544,12 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
   su tarea del roadmap, con lo no medido en `null`. (`REPARTO_PARALELO_2026-12-03`; CLAUDE raíz.)
 - **A11. Deja esquemas para quien continúe:** lista de lectura, estado de cada episodio, lo que no está en git y qué hace falta
   para renderizar. **[Gerson]** (Dirección §17.9; `TRASPASO_2026-12-03`.)
+
+- **A12. El orquestador mira las hojas «después» con sus propios ojos antes de pasárselas a Gerson.** En la ronda del 2026-12-05
+  encontró placas montadas, un cartel desbordado, texto cortado en el borde y un rótulo bajo el margen que el agente había dado por
+  buenos. Antes de entregar: `npx tsc --noEmit`, `npm run reglas`, `npm run validar` (hoy, dos errores conocidos del Ep. 3), el
+  comprobador de composición y el roadmap (`node roadmap/generar.mjs` y `--comprobar`, con lo no medido en `null`). (Ep. 1, ronda del
+  2026-12-05; `NIVEL_EP1.md`.)
 
 ---
 

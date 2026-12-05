@@ -13,6 +13,9 @@ Antes de empezar, lee: `historia/CLAUDE.md`, `historia/videos/DIRECCION_EXPEDIEN
 el skill `canal-historia` y **[`lecciones.md`](lecciones.md)** (todas las correcciones de Gerson, por fase). Lo que dice
 `lecciones.md` es obligatorio para cada agente: cópiale la sección de su fase en el encargo.
 
+**Para llevar un episodio al nivel del Ep. 1 después del A7** (rondas G, H e I de Gerson del 2026-12-05), sigue
+**[`NIVEL_EP1.md`](NIVEL_EP1.md)**: qué cambió y dónde quedó cada regla, la rutina con comandos y la lista de chequeo.
+
 ## 1. Quién hace qué
 
 - **Orquestador: el modelo más avanzado disponible** (el de la sesión principal). Lee, decide, reparte, revisa con sus

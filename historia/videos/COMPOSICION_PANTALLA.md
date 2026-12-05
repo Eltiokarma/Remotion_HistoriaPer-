@@ -49,6 +49,10 @@ abajo 1040, ningún cartel de ventana sobre 140). 96 px es el 5 % del ancho, el 
 queda reservada para los subtítulos, cuando se hagan (CLAUDE §10), y para el rótulo de franja inferior. Un texto entre 70 y 96 px
 del borde o entre 984 y 1040 de altura es un aviso; por fuera de 70 o de 1040 es un fallo.
 
+**El empuje de cámara mueve los márgenes** (Ep. 1, ronda de Gerson del 2026-12-05). El empuje lento por defecto dentro de una ventana
+(1,04) corre los bordes unos 45 px hacia afuera, y un texto colocado en 96 termina fuera de la zona segura. En una ventana con texto
+cerca de los márgenes, el empuje es suave y centrado, `empuje=(960, 540, 1.02)`, y al colocar la pieza se cuenta ese corrimiento.
+
 **Casi alineados.** Entre dos piezas que se ven a la vez, mismo tipo de borde (izquierdo con izquierdo, centro con centro…):
 
 | Diferencia | Se lee como | Qué se hace |
@@ -71,7 +75,8 @@ del borde o entre 984 y 1040 de altura es un aviso; por fuera de 70 o de 1040 es
 | **Palabra clave** | Sola. En el centro (poder) o con el borde izquierdo en el tercio 640 sobre la línea 540 (tensión). | |
 | **Imagen principal** | Su centro de interés (la cara, el objeto) en un punto fuerte; el horizonte en 360 o en 720, **nunca en 540** (parte la imagen en dos mitades iguales). El texto va en el tercio opuesto. | punto fuerte ±(64, 36) |
 | **Flecha y cadena** (corona → flecha → personaje → flecha → tesoro) | Nodos en la **misma y**, sobre 360, 540 o 720. Como mucho **tres nodos por cadena** en pantalla, uno por columna (centros 320, 960, 1552). Pasos iguales: la distancia entre nodos no varía más de 10 %. El rótulo de la flecha, centrado en ella y uno solo. Una cadena más larga se parte en dos planos o en dos hojas del corcho. | misma cy ±6; paso regular ±10 % |
-| **Riel y línea de tiempo** | Franja fija 0–104; no se le pone nada encima ni por debajo hasta 140. Las marcas de «de dónde venimos» van pegadas al cursor, no flotando. | §20.2, §24.6 |
+| **Riel y línea de tiempo** | Franja fija 0–104; no se le pone nada encima ni por debajo hasta 140. Las marcas de «de dónde venimos» van pegadas al cursor, no flotando. Los rótulos de abajo (lugar o hecho con ícono) solo dentro de una foto y dos a la vez como mucho. Cuando la cámara se acerca al corcho, ninguna tira ni foto queda bajo el riel (Gerson, 2026-12-05; DIRECCION_EXPEDIENTE §28.3 y §28.4). | §20.2, §20.15, §24.6 |
+| **Cifra con su cálculo** | La operación se escribe con palabras: «30 000 ENTRE 200», no «30 000 ÷ 200», porque el «÷» de imprenta se lee como un guion a tamaño de pantalla. La cifra y su cálculo caben en dos líneas (Ep. 1, ronda de Gerson del 2026-12-05). | |
 | **Referencia (fuente)** | Esquina inferior derecha de su caja (§24.8). No cuenta como pieza. | |
 
 **Por tipo de plano.**
@@ -121,7 +126,9 @@ hizo pide C.
 ## 5. Saturación de notas
 
 Gerson ve el desorden cuando hay demasiadas notas escritas. Una pieza «con texto» es una ficha, tira, cartel, pie, etiqueta de
-medallón, rótulo de franja o título; no cuentan las referencias ni los sellos (§24.8).
+medallón, rótulo de franja o título; no cuentan las referencias ni los sellos (§24.8). **Tampoco cuentan los topónimos**: el
+nombre de un lugar sobre un mapa (QUITO, LIMA, HUANCAVELICA) es parte del mapa, no un rótulo. Se marca con `toponimo=True` y el
+comprobador lo salta, aunque igual sale con fundido cuando deja de servir (Gerson, 2026-12-05).
 
 | Límite | Cifra | Por qué |
 |---|---|---|
