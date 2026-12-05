@@ -48,3 +48,13 @@ antes de la voz v6.2).
 Otras decisiones del día: «¿A quién perjudicó?» sale del video y la reemplaza «¿Cuánto dinero se llevó?»; la ESC 8 repite la
 pregunta como «Entonces, ¿hasta dónde había llegado?»; la ESC 3 une los puntos de Castelldosrius (fe del Escribano contra Q,
 pp. 94-95); lo que el Escribano da por bueno se aplica sin esperar confirmación de Gerson.
+
+## Decisiones de Gerson al cierre de la ronda
+
+1. El silencio de 2,35 s después de «y perdió» (s06) se queda: «está dramático». Es la única ausencia de música.
+2. Ducking: se actualiza la regla del canal a 20–24 dB bajo la voz (CLAUDE.md §6, `DUCKING_DB`). El Prólogo y el Ep. 2
+   (−12 a −16) quedan con aviso del validador hasta que se remezclen.
+3. La definición de *corruptela* se queda en la ficha del corcho, no a pantalla negra.
+4. Se queda la ficha «Lo que el virrey ganaba ilegalmente desde su puesto» antes de «su premio».
+5. Nueva regla de composición en pantalla (rejilla de tercios, pesos, ±10 %, simetría o escalones, límite de notas):
+   encargada como manual y rutina (`videos/COMPOSICION_PANTALLA.md`).

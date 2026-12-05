@@ -269,10 +269,12 @@ hacia el clímax y no es plana (desviación ≥ 1).
 El sonido transforma lo que se ve; no lo acompaña nomás (Michel Chion). Es la mitad del video.
 
 - **La voz manda.** Va a −16 LUFS. Los ambientes están normalizados a −30 LUFS (14 dB por debajo)
-  y bajan 8 dB más cuando hay voz; la música baja entre 12 y 18 dB (`duck_db`). El ducking se
+  y bajan 8 dB más cuando hay voz; la música queda entre 20 y 24 dB por debajo de la voz (`duck_db`;
+  Gerson, 2026-12-05: antes eran 12–18 dB). El ducking se
   sostiene en las pausas cortas entre frases y vuelve despacio solo en las pausas largas.
 - **Silencio deliberado:** al menos un momento de 1,5–3 s sin música por video, justo antes o
-  después del dato más fuerte. En el guion: `[SILENCIO 2s]`; en `escenas.json`: `audio.silencio`.
+  después del dato más fuerte. Es la única ausencia de música permitida (el de «y perdió» del Ep. 1, 2,35 s, lo
+  confirmó Gerson el 2026-12-05: «está dramático»). En el guion: `[SILENCIO 2s]`; en `escenas.json`: `audio.silencio`.
 - **Música continua (Gerson, 2026-12-05):** todo el video lleva música de principio a fin, sin
   tramos vacíos; la única ausencia permitida es el silencio deliberado de arriba. Sale de la
   biblioteca común (`musica/BIBLIOTECA.md`), no de piezas hechas para un episodio. Sigue sin ser

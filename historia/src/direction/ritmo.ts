@@ -10,7 +10,7 @@ export const DESVIACION_MINIMA = 1;
 /** Silencio deliberado: entre 1.5 y 3 s. */
 export const SILENCIO_S: [number, number] = [1.5, 3];
 /** Ducking de la música bajo la voz, en dB. */
-export const DUCKING_DB: [number, number] = [-18, -12];
+export const DUCKING_DB: [number, number] = [-24, -20];
 /** Estados que debe recorrer la música en un video (al menos tres). */
 export const ESTADOS_MUSICA = ['bajo', 'presente', 'protagonista'] as const;
 
