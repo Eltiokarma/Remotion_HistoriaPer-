@@ -36,9 +36,47 @@ Revisión con cuadros fijos cada 3 s (hojas «antes» y «después» del riel po
 
 - **Corcho bajo el riel de cuadro.** Cuando la cámara se acerca al corcho, algunas tiras y fotos quedan debajo del riel
   (s01 2:30, s04 7:48–8:00, s05 9:51–10:27, s06 11:21–11:24, s07 15:09–15:18 «INTENDENCIAS»/«LLAMAN A MADRID A ESCOBEDO»,
-  s08 15:51–16:09 y 16:42–16:51). Es encuadre de cámara del corcho, no del riel; no se tocó.
+  s08 15:51–16:09 y 16:42–16:51). Es encuadre de cámara del corcho, no del riel; no se tocó. *(Después: el motor lo corrigió en parte con `EP.bajo_riel`, y la ronda
+  de la muestra v8, más abajo, cerró s05 10:17, s06 11:21 y s08 16:33–16:58.)*
 - **Aplanadas.** Las fotos cuyo título bajó para dejar sitio a los rótulos (p. ej. V_ABOLIDO, V_PISCO) necesitan
   `node scripts/aplanar.mjs` y subir recursos; no se hizo.
 - V_JUICIO conserva el cursor «AL TERMINAR EL MANDATO» (no es una fecha; el juicio no tiene año propio en el guion).
 - En V_PUEBLO, «DÉCADA DE 1560» aparece unos segundos antes de que la voz lo diga.
 - Se quitó «1750 · LOS REGALOS DE PLATA»: no hay fuente para 1750.
+
+## Ronda de la muestra v8: corcho bajo el riel en la ESC 5, la ESC 6 y la ESC 8 (5 de diciembre de 2026, otra cuenta)
+
+Pedido de Gerson al retomar el Ep. 1: corregir el corcho que todavía asomaba bajo el riel en la ESC 5 (10:17), la ESC 6 (11:21) y
+la ESC 8 (cerca de 16:40), sin tocar el empuje global. No se tocó el motor (`scripts/riel_*.py`): todo va en
+`animatic_escenas.py`, así que el Prólogo, el Ep. 2 y el Ep. 3 no cambian. Cuadros «antes» (los de la v8) y «ahora»:
+`riel_v8_antes_despues.jpg`.
+
+**Por qué el motor no podía.** En los tres casos, la pieza que asomaba estaba a menos de 120 px (de mundo) de lo que la voz
+nombraba. Con el riel arriba, lo nombrado necesita 200 px de pantalla de aire (`AIRE_RIEL`), así que ningún recentrado deja la
+otra pieza fuera, y abrir la toma mete más piezas (en la ESC 8, la cascada de `_abre` llevó la toma a 0,68 y metió seis). La
+salida fue la de A13 y A17: encuadrar con la geometría a la vista, o pasar a otra hoja del corcho.
+
+| Momento | En la v8 | Qué se hizo | Ahora |
+|---|---|---|---|
+| ESC 5 · 10:18, vuelta de la playa a los comerciantes | Toma de 1,06 con la playa y los comerciantes: el pie de V_HORNO («PASOS 3 Y 4») detrás del riel (67 px) y PARTICULARES cortada a la izquierda | La cámara sale de la foto directo a la columna de los comerciantes (`S.tomas_extra`, escala 1,3), con el borde izquierdo en x = 14 525: la playa (llega a 14 522), el horno y PARTICULARES quedan fuera, de costado. El gato de la mascota 7 llega por la derecha (por la izquierda quedaba fuera de cuadro) y el puro baja a la esquina de la ficha | Nada asoma |
+| ESC 6 · 11:23, Holgado | Toma de 1,21: las fotos de Aguirre y Mesía cortadas detrás del riel (114 y 116 px) | Se abre la toma (`S.plano` con Holgado, Ulloa y Mesía; Aguirre queda entero entre ellos): 0,80, casi la de la toma siguiente (0,82) | Nada asoma |
+| ESC 8 · 16:33–16:58, la conclusión y los empleados | 16:41: toma abierta a 0,68 con seis piezas detrás del riel (Beranger, el visitador, las rentas, el Cuzco, lo abolido, el intendente); 16:48: «MÚLTIPLES CORRUPTELAS» (173 px) | Las dos tiras de la conclusión pasan a otra hoja, debajo de la columna de Amat (YD de 2200 a 2500), una sobre otra con el borde izquierdo común, y la cámara las encuadra centradas desde «el historiador no es un juez» y se queda quieta cuando llega la segunda. La ficha de los empleados va sola, corrida hasta dejar fuera las tiras de las demandas | Nada asoma de 16:33 a 16:58 |
+
+**Cómo se midió.** `python3 scripts/riel_bajo_mide.py 005-la-plata-y-el-mercurio` (nuevo; la medición de la ronda anterior no
+quedó en el repo, así que sus 561,5 y 454 no se comparan con estas): 309,0 segundos-pieza en la v8 y 228,0 ahora. Cuadros a
+1080p de los tres momentos, revisados uno por uno. `animatic_construir.py`, `sonido_construir.py` y otra vez
+`animatic_construir.py` sin error; `npm run validar` («Todo en orden»), `tsc` y `reglas` limpios. `musica_construir.py` no corre
+en este contenedor (le faltan los WAV de `musica/suno/drive/`, que no están en R2), pero la música se ancla a la voz, que no cambió.
+
+**Avisos.** El comprobador de composición quedó con dos avisos menos (la ESC 8 tenía 8 piezas a la vista y una sin línea) y uno
+nuevo: Holgado y Mesía «casi alineados» en la ESC 6 (de 17 a 30 px), porque ahora salen juntos en cuadro. Se probó correrlo, pero cualquier
+cambio de Holgado mueve en cascada las piezas de la ESC 6 y aparece otro aviso a los 103 s de la escena. Queda declarado aquí.
+
+**Queda para mirar (no se tocó; medida geométrica, sin revisar con los ojos):**
+
+- ESC 6, de 11:23 a 11:39: encima del riel asoman las etiquetas del propio riel «PRESOS LOS VEEDORES» y «UN JUEZ DE LIMA LOS
+  SUELTA». Ya pasaba en la v8 desde 11:28 (la toma siguiente, sin cambios); la toma nueva lo adelanta 4 s.
+- ESC 6, 11:23: en la esquina de abajo a la izquierda, el borde de una foto queda cortado.
+- Lo que más pesa en el resto del episodio, según la medición: ESC 6 13:07 (CONSEJO, 32 s quieta, 0,77), ESC 8 15:36 (DELITOS,
+  TÚPAC, TRADICIÓN), ESC 10 20:02 y 20:27 (PEZUELA), ESC 5 9:54 (V_REGALOS y V_HORNO) y ESC 8 16:01 («MÚLTIPLES CORRUPTELAS», que
+  se lee entera bajo el riel; el acta a pantalla completa tapa buena parte de esa toma).

@@ -75,9 +75,9 @@ Remotion: `v005-la-plata-y-el-mercurio`.
    - los dos respiros nuevos de la ESC 3;
    - los cruces de música cerca de 11:10, 13:58 y 15:51 (670, 838 y 951 s), con pulsos residuales de 275 y 307 ms;
    - dos huecos de 0,7 s en la ESC 9 (pista `aprender-a-medir`).
-2. **Corcho bajo el riel que todavía asoma:** ESC 5 (10:17), ESC 6 (11:21, unos 114 px) y ESC 8 (cerca de 16:40, toma
-   abierta a 0,6). Se corrige pasando a otra hoja del corcho, recentrando o abriendo la toma, nunca tocando el empuje
-   global (NIVEL_EP1 A16 y A17).
+2. ~~**Corcho bajo el riel que todavía asoma:** ESC 5 (10:17), ESC 6 (11:21) y ESC 8 (cerca de 16:40).~~ Hecho en la
+   ronda de la v8 (final de `auditoria_riel_2026-12-05.md`; cuadros en `riel_v8_antes_despues.jpg`). Lo que sigue
+   asomando en otras escenas está medido allí mismo, con `scripts/riel_bajo_mide.py`.
 3. **Preguntas abiertas para Gerson** (NIVEL_EP1, Parte D):
    - si los esquemas de composición pasan a un campo de `escenas.json`;
    - si el aviso de «casi alineados» sube a error en los episodios nuevos;
