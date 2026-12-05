@@ -12,7 +12,7 @@
   "rojo": "#b3261e",
   "verde": "#5e6b4e"
  },
- "pregunta_central": "¿Cómo se infló la deuda justo cuando, por fin, había con qué pagarla?",
+ "pregunta_central": "¿Cómo se enriquecieron los primeros gobernantes con el dinero del guano?",
  "atmosfera": {
   "grano": 0.08,
   "vineta": 0.4
@@ -47,14 +47,18 @@
    "id": "s00",
    "seccion": "I · por qué justo entonces: el caso",
    "componente": "Riel",
-   "duracion_s": 29.371,
+   "duracion_s": 27.699,
    "cola_s": 2.0,
    "intensidad": 4,
    "cambio": "de «una deuda es una deuda» a «un reclamo vencido se aprobó por más de lo pedido, y la deuda entera creció casi cinco veces justo cuando había con qué pagarla»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
-    "amb0_d": 0.0
+    "amb0_d": 0.0,
+    "amb0_h": 0.5,
+    "amb1_d": 13.27,
+    "amb2_d": 0.0,
+    "amb2_h": 13.77
    },
    "intencion": "el caso sin nombres ni cifra: la cifra es un hueco en el sello; paga la ESC 3. La pregunta suena hacia el segundo 17, después del caso (gancho_youtube_2026-12-04). Elías, silueta sin nombre y sin banda (C02)",
    "props": {
@@ -435,67 +439,40 @@
      ]
     },
     "inicio": {
-     "x": 1020,
-     "y": 820,
-     "escala": 0.95
+     "x": -420,
+     "y": 884.0,
+     "escala": 3.137
     },
     "tomas": [
      {
-      "en": 0.05,
-      "dura": 0.95,
-      "x": 750,
-      "y": 369,
-      "escala": 1.128,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ECH0"
-     },
-     {
-      "en": 2.25,
-      "dura": 0.95,
-      "x": 935,
-      "y": 369,
-      "escala": 1.128,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ELI0, ECH0"
-     },
-     {
-      "en": 5.17,
-      "dura": 0.95,
-      "x": 935,
-      "y": 764,
+      "en": 13.07,
+      "dura": 1.3,
+      "x": -420,
+      "y": 958,
       "escala": 1.3,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: FUERA, ECH0, ELI0"
+      "peso": "solemne",
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PALACIO"
      },
      {
-      "en": 8.59,
+      "en": 15.88,
       "dura": 0.95,
-      "x": 1220,
-      "y": 800,
-      "escala": 1.145,
+      "x": 1168,
+      "y": 957,
+      "escala": 0.766,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CARP, PED, ECH0"
+      "motivo": "va a lo que nombra la voz: ECH0, ELI0, FUERA"
      },
      {
-      "en": 19.89,
+      "en": 25.38,
       "dura": 0.95,
-      "x": 1600,
-      "y": 1605,
-      "escala": 1.3,
+      "x": 1745,
+      "y": 1266,
+      "escala": 0.841,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: FOLIO"
+      "motivo": "va a lo que nombra la voz: PILA52, T52, PILA51"
      },
      {
-      "en": 25.91,
-      "dura": 0.95,
-      "x": 831,
-      "y": 1462,
-      "escala": 1.3,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: PILA51, T51, PILA52"
-     },
-     {
-      "en": 30.77,
+      "en": 29.1,
       "dura": 1.6,
       "x": 1803,
       "y": 1247,
@@ -508,43 +485,25 @@
      "ano": 1852,
      "mueve": [
       {
-       "en": 0.05,
+       "en": 13.07,
+       "dura": 1.3,
+       "ano": 1852,
+       "peso": "pesado"
+      },
+      {
+       "en": 15.88,
        "dura": 0.95,
        "ano": 1852,
        "peso": "pesado"
       },
       {
-       "en": 2.25,
+       "en": 25.38,
        "dura": 0.95,
        "ano": 1852,
        "peso": "pesado"
       },
       {
-       "en": 5.17,
-       "dura": 0.95,
-       "ano": 1852,
-       "peso": "pesado"
-      },
-      {
-       "en": 8.59,
-       "dura": 0.95,
-       "ano": 1852,
-       "peso": "pesado"
-      },
-      {
-       "en": 19.89,
-       "dura": 0.95,
-       "ano": 1852,
-       "peso": "pesado"
-      },
-      {
-       "en": 25.91,
-       "dura": 0.95,
-       "ano": 1851,
-       "peso": "pesado"
-      },
-      {
-       "en": 30.77,
+       "en": 29.1,
        "dura": 1.6,
        "ano": 1851,
        "peso": "pesado"
@@ -553,22 +512,22 @@
     },
     "hitos": {
      "h-aviso-plazo-novoa": {
-      "en": 5.82,
+      "en": 17.53,
       "etiqueta": false,
       "foco": [
        [
-        5.82,
-        14.82
+        17.53,
+        26.53
        ]
       ]
      },
      "h-aprobacion-novoa": {
-      "en": 9.24,
+      "en": 18.43,
       "etiqueta": false,
       "foco": [
        [
-        9.24,
-        18.24
+        18.43,
+        27.43
        ]
       ]
      },
@@ -583,30 +542,497 @@
       ]
      },
      "h-saldo-1852": {
-      "en": 27.8,
+      "en": 26.13,
       "etiqueta": true,
       "foco": [
        [
-        27.8,
-        36.8
+        26.13,
+        35.13
        ]
       ]
      }
     },
     "piezas": [
      {
+      "id": "V_PALACIO",
+      "tipo": "ventana",
+      "x": -420,
+      "y": 900,
+      "ancho": 640,
+      "en": -1,
+      "pie": "PALACIO DE GOBIERNO · LIMA",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/fondos/palacio-lima-1850-recreacion.png",
+         "x": 960,
+         "y": 540,
+         "w": 1990,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": -0.25,
+         "apaga": [
+          {
+           "en": 0,
+           "nivel": 0.8,
+           "dura": 0.01
+          },
+          {
+           "en": 7.56,
+           "nivel": 0.5,
+           "dura": 0.7
+          }
+         ],
+         "ajuste": {
+          "brillo": 1.0,
+          "contraste": 0.92,
+          "saturacion": 0.85,
+          "tono": 0,
+          "sepia": 0
+         }
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+         "x": 640,
+         "y": 705,
+         "w": 400,
+         "en": 0.2,
+         "entra": "aparece",
+         "z": 0.3,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-04.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-04.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-04.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-04.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-04.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-04.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-04.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-06.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-06.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-06.png",
+           "compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-06.png"
+          ],
+          "cps": 10,
+          "desfase": 0,
+          "bucle": false,
+          "semilla": 1,
+          "arranca": 0.2
+         },
+         "figura": "echenique-fuera-de-plazo",
+         "sombra": false,
+         "sale": 7.56
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+         "x": 1270,
+         "y": 700,
+         "w": 423,
+         "en": 0.2,
+         "entra": "aparece",
+         "z": 0.3,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-04.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-04.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-04.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-04.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-04.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-04.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-06.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-06.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-06.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-06.png"
+          ],
+          "cps": 10,
+          "desfase": 0,
+          "bucle": false,
+          "semilla": 1,
+          "arranca": 0.2
+         },
+         "figura": "intermediario-presenta",
+         "sombra": false,
+         "voltea": true,
+         "sale": 7.56
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-01.png",
+         "x": 700,
+         "y": 700,
+         "w": 406,
+         "en": 7.56,
+         "entra": "aparece",
+         "z": 0.3,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-01.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-04.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-06.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-06.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-06.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-06.png",
+           "compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-06.png"
+          ],
+          "cps": 10,
+          "desfase": 0,
+          "bucle": false,
+          "semilla": 1,
+          "arranca": 7.56
+         },
+         "figura": "intermediario-recibe-aprobado",
+         "sombra": false,
+         "sale": 12.67
+        },
+        {
+         "tipo": "imagen",
+         "src": "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+         "x": 1240,
+         "y": 705,
+         "w": 530,
+         "en": 7.76,
+         "entra": "aparece",
+         "z": 0.28,
+         "cuadros": {
+          "lista": [
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-02.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-03.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-03.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-03.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-03.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-03.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-03.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-04.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-04.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-04.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-04.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-04.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-04.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-04.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-04.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-04.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-05.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-05.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-05.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-05.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png",
+           "compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png"
+          ],
+          "cps": 10,
+          "desfase": 0,
+          "bucle": false,
+          "semilla": 1,
+          "arranca": 7.76
+         },
+         "figura": "torrico-sombra-sella",
+         "sombra": false,
+         "voltea": true,
+         "sale": 12.67
+        },
+        {
+         "tipo": "texto",
+         "texto": "PALACIO DE GOBIERNO · LIMA, 1852",
+         "x": 960,
+         "y": 195,
+         "w": 677,
+         "en": 0.4,
+         "size": 34,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "sale": 7.56,
+         "clase": "cifra",
+         "respaldoAlfa": 0.86
+        },
+        {
+         "tipo": "texto",
+         "texto": "FUERA DE PLAZO",
+         "x": 960,
+         "y": 345,
+         "w": 349,
+         "en": 5.72,
+         "size": 34,
+         "color": "papel",
+         "fuente": "maquina",
+         "respaldo": true,
+         "sale": 8.16,
+         "ref": "Q, P. 171",
+         "refTam": 17.0,
+         "respaldoAlfa": 0.86
+        },
+        {
+         "tipo": "texto",
+         "texto": "DÍAS DESPUÉS",
+         "x": 960,
+         "y": 195,
+         "w": 300,
+         "en": 7.66,
+         "size": 34,
+         "color": "papel",
+         "fuente": "imprenta",
+         "respaldo": true,
+         "sale": 12.67,
+         "respaldoAlfa": 0.86
+        },
+        {
+         "tipo": "texto",
+         "texto": "APROBADO: MÁS DE LO PEDIDO",
+         "x": 960,
+         "y": 345,
+         "w": 593,
+         "en": 9.49,
+         "size": 34,
+         "color": "papel",
+         "fuente": "maquina",
+         "respaldo": true,
+         "sale": 12.67,
+         "ref": "Q, P. 171",
+         "refTam": 17.0,
+         "respaldoAlfa": 0.86
+        }
+       ],
+       "inicio": {
+        "x": 960,
+        "y": 540,
+        "escala": 1.0
+       },
+       "camara": [
+        {
+         "en": 0,
+         "dura": 1.6,
+         "x": 960,
+         "y": 540,
+         "escala": 1.0,
+         "peso": "natural"
+        }
+       ]
+      },
+      "recreacion": true,
+      "atenua": [
+       [
+        15.88,
+        33.7
+       ]
+      ]
+     },
+     {
       "id": "ECH0",
       "tipo": "foto",
       "x": 750,
       "y": 640,
       "ancho": 210,
-      "en": 0.4,
+      "en": 16.63,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png",
       "rot": -1.5,
       "atenua": [
        [
-        19.89,
-        35.37
+        29.1,
+        33.7
        ]
       ]
      },
@@ -616,13 +1042,13 @@
       "x": 1120,
       "y": 640,
       "ancho": 210,
-      "en": 3.0,
+      "en": 16.93,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-civil-1830-chistera.png",
       "rot": 1.5,
       "atenua": [
        [
-        19.89,
-        35.37
+        29.1,
+        33.7
        ]
       ]
      },
@@ -632,7 +1058,7 @@
       "x": 930,
       "y": 920,
       "ancho": 360,
-      "en": 5.92,
+      "en": 17.53,
       "titulo": "FUERA DE PLAZO",
       "texto": "EL RECLAMO YA VENCIÓ",
       "tam": 28,
@@ -641,8 +1067,8 @@
       "alto": 101,
       "atenua": [
        [
-        19.89,
-        35.37
+        29.1,
+        33.7
        ]
       ]
      },
@@ -652,15 +1078,15 @@
       "x": 660,
       "y": 940,
       "ancho": 120,
-      "en": 6.22,
+      "en": 17.83,
       "src": "compartido/imagenes/expediente/recortes/reloj-bolsillo.png",
       "prop": 0.704,
       "z": 60,
       "rot": -6,
       "atenua": [
        [
-        19.89,
-        35.37
+        29.1,
+        33.7
        ]
       ]
      },
@@ -670,7 +1096,7 @@
       "x": 1410,
       "y": 953,
       "ancho": 340,
-      "en": 9.34,
+      "en": 18.43,
       "titulo": "EL EXPEDIENTE",
       "texto": [
        "SUMA APROBADA: ________"
@@ -682,29 +1108,12 @@
       "sello": {
        "texto": "APROBADO",
        "clase": "estado",
-       "en": 9.64
+       "en": 18.83
       },
       "atenua": [
        [
-        25.91,
-        35.37
-       ]
-      ]
-     },
-     {
-      "id": "PED",
-      "tipo": "tira",
-      "x": 1700,
-      "y": 1170,
-      "ancho": 300,
-      "en": 10.72,
-      "texto": "LO PEDIDO",
-      "tam": 28,
-      "rot": -1,
-      "atenua": [
-       [
-        19.89,
-        35.37
+        29.1,
+        33.7
        ]
       ]
      },
@@ -714,15 +1123,15 @@
       "x": 1740,
       "y": 880,
       "ancho": 170,
-      "en": 18.19,
+      "en": 19.33,
       "src": "videos/003-la-deuda-defraudada/imagenes/v5/utileria/saco-guano-abierto.png",
       "prop": 1.055,
       "z": 60,
       "rot": -3,
       "atenua": [
        [
-        30.77,
-        35.37
+        29.1,
+        33.7
        ]
       ]
      },
@@ -754,7 +1163,7 @@
       "x": 1230,
       "y": 1360,
       "ancho": 372,
-      "en": 27.8,
+      "en": 26.13,
       "src": "videos/003-la-deuda-defraudada/imagenes/v5/utileria/pila-vales.png",
       "prop": 0.851,
       "z": 50
@@ -765,7 +1174,7 @@
       "x": 1230,
       "y": 1690,
       "ancho": 420,
-      "en": 28.0,
+      "en": 26.33,
       "texto": [
        "1852 · 24 MILLONES DE PESOS",
        "DEUDA INTERNA RECONOCIDA"
@@ -801,28 +1210,6 @@
     "flechas": [
      {
       "de": [
-       1646,
-       1130
-      ],
-      "a": [
-       1604,
-       1098
-      ],
-      "tipo": "dinero",
-      "texto": "MÁS DE LO PEDIDO",
-      "en": 11.12,
-      "lado": 1,
-      "foco": [
-       [
-        11.12,
-        17.12
-       ]
-      ],
-      "pos": 0.32,
-      "aleja": 30
-     },
-     {
-      "de": [
        1639,
        902
       ],
@@ -832,12 +1219,12 @@
       ],
       "tipo": "dinero",
       "texto": "",
-      "en": 18.69,
+      "en": 19.73,
       "lado": 1,
       "foco": [
        [
-        18.69,
-        23.69
+        19.73,
+        24.73
        ]
       ]
      }
@@ -849,7 +1236,13 @@
     "sorpresas": [],
     "rielCuadro": {
      "oculto": [],
-     "rotulos": []
+     "rotulos": [
+      {
+       "desde": 0,
+       "hasta": 13.67,
+       "texto": "RECREACIÓN · LIMA, 1852"
+      }
+     ]
     },
     "sfx": [
      {
@@ -860,37 +1253,49 @@
       "dura": 0.5
      },
      {
-      "en": 6.07,
+      "en": 7.81,
+      "nombre": "carpeta",
+      "volumen": 0.3,
+      "de": "carpeta"
+     },
+     {
+      "en": 9.46,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/sello-acta",
+      "volumen": 1.0,
+      "de": "sello"
+     },
+     {
+      "en": 17.78,
       "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
-      "volumen": 0.081,
+      "volumen": 0.295,
       "de": "hoja"
      },
      {
-      "en": 9.49,
+      "en": 18.68,
       "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
-      "volumen": 0.073,
+      "volumen": 0.112,
       "de": "hoja"
      },
      {
-      "en": 18.69,
+      "en": 19.73,
       "nombre": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio",
-      "volumen": 0.263,
+      "volumen": 0.135,
       "de": "pluma"
      },
      {
-      "en": 26.91,
+      "en": 26.38,
       "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
-      "volumen": 0.104,
+      "volumen": 0.217,
       "de": "hoja"
      },
      {
-      "en": 28.05,
+      "en": 26.91,
       "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
-      "volumen": 0.832,
+      "volumen": 0.676,
       "de": "hoja"
      },
      {
-      "en": 30.05,
+      "en": 31.75,
       "nombre": "@003-la-deuda-defraudada/higgsfield/e3-03-pila-asienta",
       "volumen": 0.278,
       "de": "sonido"
@@ -907,8 +1312,8 @@
        "color": "#0b0a09",
        "x": 960,
        "y": 540,
-       "en": 12.27,
-       "sale": 17.99,
+       "en": 12.67,
+       "sale": 16.43,
        "entra": "aparece",
        "dura": 0.3,
        "fija": true,
@@ -917,19 +1322,20 @@
       {
        "tipo": "texto",
        "texto": [
-        "¿Cómo se infló la deuda",
-        "justo cuando había con qué pagarla?"
+        "¿Cómo se enriquecieron",
+        "los primeros gobernantes",
+        "con el dinero del guano?"
        ],
        "x": 960,
-       "y": 485,
+       "y": 434,
        "w": 1800,
-       "size": 100,
+       "size": 96,
        "color": "papel",
        "fuente": "libro",
        "fija": true,
        "negrita": true,
-       "en": 12.47,
-       "sale": 17.99,
+       "en": 12.87,
+       "sale": 16.43,
        "clase": "cita"
       }
      ],
@@ -947,25 +1353,37 @@
      {
       "archivo": "s00-m6.mp3",
       "nivel": 1.0,
-      "desde_s": 20.0333,
+      "desde_s": 0.3,
       "mezcla": "pista"
      }
     ],
     "ambientes": [
      {
       "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+      "nivel": 0.187,
+      "desde_beat": "amb0_d",
+      "hasta_beat": "amb0_h"
+     },
+     {
+      "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
       "nivel": 0.209,
-      "desde_beat": "amb0_d"
+      "desde_beat": "amb1_d"
+     },
+     {
+      "nombre": "higgsfield/03-plaza-lima-1707",
+      "nivel": 1.0,
+      "desde_beat": "amb2_d",
+      "hasta_beat": "amb2_h"
      }
     ]
    },
    "voz_respiros": [
     {
-     "en": 18.39,
+     "en": 16.83,
      "dura": 1.0
     },
     {
-     "en": 29.055,
+     "en": 27.37,
      "dura": 2.0
     }
    ],
@@ -1695,7 +2113,7 @@
       "foco": [
        [
         -1,
-        1.29
+        2.96
        ]
       ]
      },
@@ -1751,6 +2169,39 @@
      }
     },
     "piezas": [
+     {
+      "id": "V_PALACIO",
+      "tipo": "ventana",
+      "x": -420,
+      "y": 900,
+      "ancho": 640,
+      "en": -1,
+      "pie": "PALACIO DE GOBIERNO · LIMA",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/003-la-deuda-defraudada/imagenes/aplanadas/V_PALACIO.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
+      "recreacion": true,
+      "atenua": [
+       [
+        -1,
+        152.08
+       ]
+      ]
+     },
      {
       "id": "ECH0",
       "tipo": "foto",
@@ -1841,23 +2292,6 @@
        "clase": "estado",
        "en": -1
       },
-      "atenua": [
-       [
-        -1,
-        152.08
-       ]
-      ]
-     },
-     {
-      "id": "PED",
-      "tipo": "tira",
-      "x": 1700,
-      "y": 1170,
-      "ancho": 300,
-      "en": -1,
-      "texto": "LO PEDIDO",
-      "tam": 28,
-      "rot": -1,
       "atenua": [
        [
         -1,
@@ -2948,23 +3382,6 @@
     "flechas": [
      {
       "de": [
-       1646,
-       1130
-      ],
-      "a": [
-       1604,
-       1098
-      ],
-      "tipo": "dinero",
-      "texto": "MÁS DE LO PEDIDO",
-      "en": -1,
-      "lado": 1,
-      "foco": [],
-      "pos": 0.32,
-      "aleja": 30
-     },
-     {
-      "de": [
        1639,
        902
       ],
@@ -3029,7 +3446,7 @@
      {
       "en": 17.8,
       "nombre": "@003-la-deuda-defraudada/higgsfield/e3-06-ganado-arreo",
-      "volumen": 0.148,
+      "volumen": 0.152,
       "de": "sonido",
       "dura": 2.6
      },
@@ -3050,19 +3467,19 @@
      {
       "en": 61.97,
       "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
-      "volumen": 0.245,
+      "volumen": 0.275,
       "de": "hoja"
      },
      {
       "en": 82.39,
       "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
-      "volumen": 0.638,
+      "volumen": 0.646,
       "de": "hoja"
      },
      {
       "en": 86.82,
       "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio",
-      "volumen": 0.167,
+      "volumen": 0.294,
       "de": "sonido",
       "dura": 0.8
      },
@@ -3083,12 +3500,18 @@
      {
       "en": 121.51,
       "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
-      "volumen": 0.107,
+      "volumen": 0.088,
+      "de": "hoja"
+     },
+     {
+      "en": 130.51,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
+      "volumen": 0.75,
       "de": "hoja"
      }
     ],
     "rotulos": [],
-    "derivaFase": 34.4
+    "derivaFase": 32.7
    },
    "audio": {
     "musica": [
@@ -3776,6 +4199,39 @@
     },
     "piezas": [
      {
+      "id": "V_PALACIO",
+      "tipo": "ventana",
+      "x": -420,
+      "y": 900,
+      "ancho": 640,
+      "en": -1,
+      "pie": "PALACIO DE GOBIERNO · LIMA",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/003-la-deuda-defraudada/imagenes/aplanadas/V_PALACIO.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
+      "recreacion": true,
+      "atenua": [
+       [
+        0.05,
+        96.97
+       ]
+      ]
+     },
+     {
       "id": "ECH0",
       "tipo": "foto",
       "x": 750,
@@ -3865,23 +4321,6 @@
        "clase": "estado",
        "en": -1
       },
-      "atenua": [
-       [
-        0.05,
-        96.97
-       ]
-      ]
-     },
-     {
-      "id": "PED",
-      "tipo": "tira",
-      "x": 1700,
-      "y": 1170,
-      "ancho": 300,
-      "en": -1,
-      "texto": "LO PEDIDO",
-      "tam": 28,
-      "rot": -1,
       "atenua": [
        [
         0.05,
@@ -4798,23 +5237,6 @@
     "flechas": [
      {
       "de": [
-       1646,
-       1130
-      ],
-      "a": [
-       1604,
-       1098
-      ],
-      "tipo": "dinero",
-      "texto": "MÁS DE LO PEDIDO",
-      "en": -1,
-      "lado": 1,
-      "foco": [],
-      "pos": 0.32,
-      "aleja": 30
-     },
-     {
-      "de": [
        1639,
        902
       ],
@@ -4866,9 +5288,15 @@
       "de": "sonido"
      },
      {
+      "en": 47.84,
+      "nombre": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio",
+      "volumen": 0.116,
+      "de": "pluma"
+     },
+     {
       "en": 48.14,
       "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio",
-      "volumen": 0.357,
+      "volumen": 0.37,
       "de": "sonido",
       "dura": 0.9
      },
@@ -4889,13 +5317,13 @@
      {
       "en": 65.82,
       "nombre": "@003-la-deuda-defraudada/higgsfield/traspaso-gestor",
-      "volumen": 0.266,
+      "volumen": 0.285,
       "de": "sonido",
       "dura": 0.9
      }
     ],
     "rotulos": [],
-    "derivaFase": 185.5
+    "derivaFase": 183.8
    },
    "audio": {
     "musica": [
@@ -5650,6 +6078,39 @@
     },
     "piezas": [
      {
+      "id": "V_PALACIO",
+      "tipo": "ventana",
+      "x": -420,
+      "y": 900,
+      "ancho": 640,
+      "en": -1,
+      "pie": "PALACIO DE GOBIERNO · LIMA",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/003-la-deuda-defraudada/imagenes/aplanadas/V_PALACIO.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
+      "recreacion": true,
+      "atenua": [
+       [
+        -1,
+        110.59
+       ]
+      ]
+     },
+     {
       "id": "ECH0",
       "tipo": "foto",
       "x": 750,
@@ -5763,23 +6224,6 @@
       ]
      },
      {
-      "id": "PED",
-      "tipo": "tira",
-      "x": 1700,
-      "y": 1170,
-      "ancho": 300,
-      "en": -1,
-      "texto": "LO PEDIDO",
-      "tam": 28,
-      "rot": -1,
-      "atenua": [
-       [
-        -1,
-        110.59
-       ]
-      ]
-     },
-     {
       "id": "SACO",
       "tipo": "recorte",
       "x": 1740,
@@ -5793,6 +6237,10 @@
       "atenua": [
        [
         -1,
+        42.2
+       ],
+       [
+        48.17,
         110.59
        ]
       ]
@@ -6814,23 +7262,6 @@
     "flechas": [
      {
       "de": [
-       1646,
-       1130
-      ],
-      "a": [
-       1604,
-       1098
-      ],
-      "tipo": "dinero",
-      "texto": "MÁS DE LO PEDIDO",
-      "en": -1,
-      "lado": 1,
-      "foco": [],
-      "pos": 0.32,
-      "aleja": 30
-     },
-     {
-      "de": [
        1639,
        902
       ],
@@ -6940,26 +7371,26 @@
      {
       "en": 49.07,
       "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
-      "volumen": 0.172,
+      "volumen": 0.266,
       "de": "hoja"
      },
      {
       "en": 54.05,
       "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
-      "volumen": 1.0,
+      "volumen": 0.335,
       "de": "sonido",
       "dura": 0.8
      },
      {
       "en": 62.43,
       "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
-      "volumen": 0.22,
+      "volumen": 0.225,
       "de": "hoja"
      },
      {
       "en": 75.34,
       "nombre": "@003-la-deuda-defraudada/higgsfield/e3-09-periodico",
-      "volumen": 0.277,
+      "volumen": 0.225,
       "de": "sonido",
       "dura": 0.8
      },
@@ -6983,7 +7414,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 281.5
+    "derivaFase": 279.8
    },
    "audio": {
     "musica": [
@@ -7723,6 +8154,39 @@
     },
     "piezas": [
      {
+      "id": "V_PALACIO",
+      "tipo": "ventana",
+      "x": -420,
+      "y": 900,
+      "ancho": 640,
+      "en": -1,
+      "pie": "PALACIO DE GOBIERNO · LIMA",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/003-la-deuda-defraudada/imagenes/aplanadas/V_PALACIO.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
+      "recreacion": true,
+      "atenua": [
+       [
+        -1,
+        118.43
+       ]
+      ]
+     },
+     {
       "id": "ECH0",
       "tipo": "foto",
       "x": 750,
@@ -7812,23 +8276,6 @@
        "clase": "estado",
        "en": -1
       },
-      "atenua": [
-       [
-        -1,
-        118.43
-       ]
-      ]
-     },
-     {
-      "id": "PED",
-      "tipo": "tira",
-      "x": 1700,
-      "y": 1170,
-      "ancho": 300,
-      "en": -1,
-      "texto": "LO PEDIDO",
-      "tam": 28,
-      "rot": -1,
       "atenua": [
        [
         -1,
@@ -9116,23 +9563,6 @@
     "flechas": [
      {
       "de": [
-       1646,
-       1130
-      ],
-      "a": [
-       1604,
-       1098
-      ],
-      "tipo": "dinero",
-      "texto": "MÁS DE LO PEDIDO",
-      "en": -1,
-      "lado": 1,
-      "foco": [],
-      "pos": 0.32,
-      "aleja": 30
-     },
-     {
-      "de": [
        1639,
        902
       ],
@@ -9724,7 +10154,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 391.1,
+    "derivaFase": 389.4,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -10450,6 +10880,39 @@
     },
     "piezas": [
      {
+      "id": "V_PALACIO",
+      "tipo": "ventana",
+      "x": -420,
+      "y": 900,
+      "ancho": 640,
+      "en": -1,
+      "pie": "PALACIO DE GOBIERNO · LIMA",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/003-la-deuda-defraudada/imagenes/aplanadas/V_PALACIO.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
+      "recreacion": true,
+      "atenua": [
+       [
+        -1,
+        98.13
+       ]
+      ]
+     },
+     {
       "id": "ECH0",
       "tipo": "foto",
       "x": 750,
@@ -10555,23 +11018,6 @@
       ]
      },
      {
-      "id": "PED",
-      "tipo": "tira",
-      "x": 1700,
-      "y": 1170,
-      "ancho": 300,
-      "en": -1,
-      "texto": "LO PEDIDO",
-      "tam": 28,
-      "rot": -1,
-      "atenua": [
-       [
-        -1,
-        98.13
-       ]
-      ]
-     },
-     {
       "id": "SACO",
       "tipo": "recorte",
       "x": 1740,
@@ -10585,6 +11031,14 @@
       "atenua": [
        [
         -1,
+        12.48
+       ],
+       [
+        22.83,
+        75.1
+       ],
+       [
+        81.82,
         98.13
        ]
       ]
@@ -10705,6 +11159,10 @@
       "atenua": [
        [
         -1,
+        75.1
+       ],
+       [
+        81.82,
         98.13
        ]
       ]
@@ -13279,23 +13737,6 @@
     "flechas": [
      {
       "de": [
-       1646,
-       1130
-      ],
-      "a": [
-       1604,
-       1098
-      ],
-      "tipo": "dinero",
-      "texto": "MÁS DE LO PEDIDO",
-      "en": -1,
-      "lado": 1,
-      "foco": [],
-      "pos": 0.32,
-      "aleja": 30
-     },
-     {
-      "de": [
        1639,
        902
       ],
@@ -13392,20 +13833,20 @@
      {
       "en": 0.3,
       "nombre": "@003-la-deuda-defraudada/higgsfield/reloj-plazos",
-      "volumen": 0.813,
+      "volumen": 0.944,
       "de": "sonido",
       "dura": 12.38
      },
      {
       "en": 4.95,
       "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
-      "volumen": 0.16,
+      "volumen": 0.182,
       "de": "hoja"
      },
      {
       "en": 6.21,
       "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
-      "volumen": 0.113,
+      "volumen": 0.109,
       "de": "hoja"
      },
      {
@@ -13417,7 +13858,7 @@
      {
       "en": 23.0,
       "nombre": "@003-la-deuda-defraudada/higgsfield/e3-04-vales-cuenta",
-      "volumen": 0.287,
+      "volumen": 0.33,
       "de": "sonido",
       "dura": 3.22
      },
@@ -13437,7 +13878,7 @@
      {
       "en": 77.58,
       "nombre": "@003-la-deuda-defraudada/higgsfield/sello-acta",
-      "volumen": 0.822,
+      "volumen": 1.0,
       "de": "sello"
      },
      {
@@ -13454,7 +13895,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 508.533,
+    "derivaFase": 506.833,
     "encima": {
      "fondo": "transparent",
      "capas": [
@@ -14202,6 +14643,39 @@
     },
     "piezas": [
      {
+      "id": "V_PALACIO",
+      "tipo": "ventana",
+      "x": -420,
+      "y": 900,
+      "ancho": 640,
+      "en": -1,
+      "pie": "PALACIO DE GOBIERNO · LIMA",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/003-la-deuda-defraudada/imagenes/aplanadas/V_PALACIO.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
+      "recreacion": true,
+      "atenua": [
+       [
+        -1,
+        90.93
+       ]
+      ]
+     },
+     {
       "id": "ECH0",
       "tipo": "foto",
       "x": 750,
@@ -14291,23 +14765,6 @@
        "clase": "estado",
        "en": -1
       },
-      "atenua": [
-       [
-        -1,
-        90.93
-       ]
-      ]
-     },
-     {
-      "id": "PED",
-      "tipo": "tira",
-      "x": 1700,
-      "y": 1170,
-      "ancho": 300,
-      "en": -1,
-      "texto": "LO PEDIDO",
-      "tam": 28,
-      "rot": -1,
       "atenua": [
        [
         -1,
@@ -16709,23 +17166,6 @@
     "flechas": [
      {
       "de": [
-       1646,
-       1130
-      ],
-      "a": [
-       1604,
-       1098
-      ],
-      "tipo": "dinero",
-      "texto": "MÁS DE LO PEDIDO",
-      "en": -1,
-      "lado": 1,
-      "foco": [],
-      "pos": 0.32,
-      "aleja": 30
-     },
-     {
-      "de": [
        1639,
        902
       ],
@@ -17302,13 +17742,13 @@
      {
       "en": 18.88,
       "nombre": "@003-la-deuda-defraudada/higgsfield/e3-05-vales-amontonan-b",
-      "volumen": 0.49,
+      "volumen": 0.282,
       "de": "sonido"
      },
      {
       "en": 43.68,
       "nombre": "@003-la-deuda-defraudada/higgsfield/sello-acta",
-      "volumen": 0.871,
+      "volumen": 0.372,
       "de": "sello"
      },
      {
@@ -17327,12 +17767,12 @@
      {
       "en": 57.91,
       "nombre": "@003-la-deuda-defraudada/higgsfield/folio-abre",
-      "volumen": 0.126,
+      "volumen": 0.124,
       "de": "hoja"
      }
     ],
     "rotulos": [],
-    "derivaFase": 605.667
+    "derivaFase": 603.967
    },
    "audio": {
     "musica": [
@@ -18044,6 +18484,39 @@
     },
     "piezas": [
      {
+      "id": "V_PALACIO",
+      "tipo": "ventana",
+      "x": -420,
+      "y": 900,
+      "ancho": 640,
+      "en": -1,
+      "pie": "PALACIO DE GOBIERNO · LIMA",
+      "mesa": {
+       "fondo": "#1c1b19",
+       "capas": [
+        {
+         "tipo": "imagen",
+         "src": "videos/003-la-deuda-defraudada/imagenes/aplanadas/V_PALACIO.jpg",
+         "x": 960,
+         "y": 540,
+         "w": 1920,
+         "en": 0,
+         "id": "fondo",
+         "sombra": false,
+         "entra": "corte",
+         "z": 0
+        }
+       ]
+      },
+      "recreacion": true,
+      "atenua": [
+       [
+        0.05,
+        85.83
+       ]
+      ]
+     },
+     {
       "id": "ECH0",
       "tipo": "foto",
       "x": 750,
@@ -18133,23 +18606,6 @@
        "clase": "estado",
        "en": -1
       },
-      "atenua": [
-       [
-        0.05,
-        85.83
-       ]
-      ]
-     },
-     {
-      "id": "PED",
-      "tipo": "tira",
-      "x": 1700,
-      "y": 1170,
-      "ancho": 300,
-      "en": -1,
-      "texto": "LO PEDIDO",
-      "tam": 28,
-      "rot": -1,
       "atenua": [
        [
         0.05,
@@ -19957,23 +20413,6 @@
     "flechas": [
      {
       "de": [
-       1646,
-       1130
-      ],
-      "a": [
-       1604,
-       1098
-      ],
-      "tipo": "dinero",
-      "texto": "MÁS DE LO PEDIDO",
-      "en": -1,
-      "lado": 1,
-      "foco": [],
-      "pos": 0.32,
-      "aleja": 30
-     },
-     {
-      "de": [
        1639,
        902
       ],
@@ -20050,7 +20489,7 @@
      {
       "en": 24.57,
       "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
-      "volumen": 1.0,
+      "volumen": 0.653,
       "de": "hoja"
      },
      {
@@ -20063,24 +20502,18 @@
      {
       "en": 37.63,
       "nombre": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio",
-      "volumen": 0.14,
+      "volumen": 0.15,
       "de": "hoja"
      },
      {
       "en": 54.15,
       "nombre": "@003-la-deuda-defraudada/higgsfield/carta-desdobla",
-      "volumen": 0.767,
+      "volumen": 1.0,
       "de": "hoja"
-     },
-     {
-      "en": 67.06,
-      "nombre": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio",
-      "volumen": 0.126,
-      "de": "pluma"
      }
     ],
     "rotulos": [],
-    "derivaFase": 695.6,
+    "derivaFase": 693.9,
     "encima": {
      "fondo": "transparent",
      "capas": [

@@ -92,12 +92,13 @@ def plan_de(ESC, DATOS):
     pila = calla_en(ESC[s], W(s, "millones de pesos")["h"]) + 0.05        # donde cae la segunda pila (sonido_construir.py usa la misma cuenta)
     dur = ESC[s].dur
     PLAN[s] = [
-        Capa(TENSION, 0.0, caso - 0.1, [(caso - 0.14, None), (caso - 0.08, "presente"), (dur - 1.1, "presente"), (dur - 0.05, None)], None,
-             "el motivo (piano y madera, sin cuerdas) entra bajo con la bisagra «no fue un caso suelto»; sostiene el respiro de las dos pilas y se apaga antes del corte"),
+        Capa(TENSION, 0.0, 0.3, [(0.3, None), (1.5, "bajo"), (caso - 0.4, "bajo"), (caso + 0.3, "presente"), (dur - 1.1, "presente"), (dur - 0.05, None)], None,
+             "música continua (CLAUDE.md §6, Gerson 5 dic.): el motivo (piano y madera, sin cuerdas) suena bajo desde el palacio, bajo el caso y la "
+             "pregunta, y sube a presente con la bisagra «no fue un caso suelto»; sostiene el respiro de las dos pilas y se apaga antes del corte"),
         Capa(GOLPE, 9.07, pila, [(pila - 0.04, None), (pila + 0.02, "nota"), (pila + 2.8, "nota"), (pila + 4.4, None)], None,
              "un golpe grave (el ataque de la pista está en 9,07 s) cuando la segunda pila se asienta: el peso, sin pisar la voz"),
     ]
-    MOTIVO[s] = "La música no llega hasta que el caso y la pregunta se oyeron en seco; entra con la bisagra y es el motivo del episodio, sin cuerdas todavía."
+    MOTIVO[s] = "El motivo del episodio suena bajo desde el palacio (sin cuerdas todavía) y sube con la bisagra; la única ausencia de música del episodio sigue siendo el silencio de Novoa."
     ESTADO[s] = "ausente (el caso y la pregunta) → presente (motivo) → nota grave en el respiro → se apaga antes del corte"
 
     # ESC 1 · ausente al abrir; el salón de piano y cello solo en la bonanza («Hasta que llegó el guano» → fin de la frase del guano),

@@ -3,41 +3,42 @@
   "piezas": [
    {
     "archivo": "s00-m6.mp3",
-    "desde_s": 20.0333,
-    "dura_s": 14.47,
-    "mb": 0.23
+    "desde_s": 0.3,
+    "dura_s": 32.97,
+    "mb": 0.53
    }
   ],
   "capas": [
    {
     "pista": "ep3-tension-a",
-    "pista_desde": -0.04,
-    "pista_hasta": 14.34,
-    "escena_desde": 20.0,
-    "escena_hasta": 34.38,
+    "pista_desde": 0.0,
+    "pista_hasta": 32.42,
+    "escena_desde": 0.3,
+    "escena_hasta": 32.72,
     "estados": [
+     "bajo",
      "presente"
     ],
-    "motivo": "el motivo (piano y madera, sin cuerdas) entra bajo con la bisagra «no fue un caso suelto»; sostiene el respiro de las dos pilas y se apaga antes del corte",
-    "lufs_fragmento": -28.1
+    "motivo": "música continua (CLAUDE.md §6, Gerson 5 dic.): el motivo (piano y madera, sin cuerdas) suena bajo desde el palacio, bajo el caso y la pregunta, y sube a presente con la bisagra «no fue un caso suelto»; sostiene el respiro de las dos pilas y se apaga antes del corte",
+    "lufs_fragmento": -26.2
    },
    {
     "pista": "ep3-golpe-b",
     "pista_desde": 9.03,
     "pista_hasta": 13.47,
-    "escena_desde": 30.01,
-    "escena_hasta": 34.45,
+    "escena_desde": 31.71,
+    "escena_hasta": 36.15,
     "estados": [
      "nota"
     ],
     "motivo": "un golpe grave (el ataque de la pista está en 9,07 s) cuando la segunda pila se asienta: el peso, sin pisar la voz",
-    "lufs_fragmento": -32.4
+    "lufs_fragmento": -31.4
    }
   ],
-  "motivo": "La música no llega hasta que el caso y la pregunta se oyeron en seco; entra con la bisagra y es el motivo del episodio, sin cuerdas todavía.",
+  "motivo": "El motivo del episodio suena bajo desde el palacio (sin cuerdas todavía) y sube con la bisagra; la única ausencia de música del episodio sigue siendo el silencio de Novoa.",
   "estado": "ausente (el caso y la pregunta) → presente (motivo) → nota grave en el respiro → se apaga antes del corte",
-  "voz_lufs": -15.9,
-  "dur": 34.43
+  "voz_lufs": -15.8,
+  "dur": 32.77
  },
  "s01": {
   "piezas": [

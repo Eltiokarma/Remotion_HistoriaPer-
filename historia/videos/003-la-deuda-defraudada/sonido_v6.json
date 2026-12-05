@@ -1,24 +1,56 @@
 {
  "s00": {
-  "motivo": "El caso y la pregunta se oyen en seco: mesa, papel y pluma del motor. La segunda pila se asienta en el respiro (el motivo chico del peso).",
+  "motivo": "El caso pasa en la plaza del palacio (Gerson, 5 dic.): se oye el lugar (plaza de Lima, bajo) mientras la cámara está dentro; la pregunta y el corcho vuelven a la mesa. La segunda pila se asienta en el respiro (el motivo chico del peso).",
   "ambientes": [
    {
     "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "nivel": 0.187,
+    "desde_beat": "amb0_d",
+    "hasta_beat": "amb0_h"
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
     "nivel": 0.209,
-    "desde_beat": "amb0_d"
+    "desde_beat": "amb1_d"
+   },
+   {
+    "nombre": "higgsfield/03-plaza-lima-1707",
+    "nivel": 1.0,
+    "desde_beat": "amb2_d",
+    "hasta_beat": "amb2_h"
    }
   ],
   "beats": {
-   "amb0_d": 0.0
+   "amb0_d": 0.0,
+   "amb0_h": 0.5,
+   "amb1_d": 13.27,
+   "amb2_d": 0.0,
+   "amb2_h": 13.77
   },
   "ambientes_plan": [
    {
     "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
     "desde": 0.0,
+    "hasta": 0.5,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "@003-la-deuda-defraudada/higgsfield/amb-mesa-bucle",
+    "desde": 13.27,
     "hasta": null,
     "nivel": 1.0,
     "rampa": 0.5,
     "motivo": "la mesa: tono de sala muy bajo en el corcho"
+   },
+   {
+    "nombre": "higgsfield/03-plaza-lima-1707",
+    "desde": 0.0,
+    "hasta": 13.77,
+    "nivel": 1.0,
+    "rampa": 0.5,
+    "motivo": "la plaza del palacio: el lugar suena (supercampo, Chion) mientras la cámara está dentro; se va con el negro de la pregunta"
    }
   ],
   "efectos": [
@@ -32,7 +64,7 @@
    },
    {
     "nombre": "@003-la-deuda-defraudada/higgsfield/e3-03-pila-asienta",
-    "en": 30.05,
+    "en": 31.75,
     "cat": "golpe",
     "motivo": "primer punto de sincronización: el peso visible de la cifra (la segunda pila se asienta, junto a la nota grave de la música)",
     "db": -2
@@ -44,48 +76,53 @@
   "sin_efectos": [],
   "genericos": [
    {
+    "de": "carpeta",
+    "k": 0,
+    "en": 7.81,
+    "queda": "carpeta"
+   },
+   {
+    "de": "sello",
+    "k": 0,
+    "en": 9.46,
+    "queda": "@003-la-deuda-defraudada/higgsfield/sello-acta"
+   },
+   {
     "de": "hoja",
     "k": 0,
-    "en": 6.07,
+    "en": 17.78,
     "queda": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio"
    },
    {
     "de": "hoja",
     "k": 1,
-    "en": 9.49,
+    "en": 18.68,
     "queda": "@003-la-deuda-defraudada/higgsfield/folio-abre"
    },
    {
     "de": "pluma",
     "k": 0,
-    "en": 11.12,
-    "queda": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio"
-   },
-   {
-    "de": "pluma",
-    "k": 1,
-    "en": 18.69,
+    "en": 19.73,
     "queda": "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio"
    },
    {
     "de": "hoja",
     "k": 2,
-    "en": 26.91,
+    "en": 26.38,
     "queda": "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio"
    },
    {
     "de": "hoja",
     "k": 3,
-    "en": 28.05,
+    "en": 26.91,
     "queda": "@003-la-deuda-defraudada/higgsfield/carta-desdobla"
    }
   ],
   "ajustes_voz": {
-   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@6.07": -11.2,
-   "@003-la-deuda-defraudada/higgsfield/folio-abre@9.49": -9.8,
-   "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio@11.12": "quitado",
-   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@26.91": -9.0,
-   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@28.05": -1.6
+   "@003-la-deuda-defraudada/higgsfield/folio-abre@18.68": -6.1,
+   "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio@19.73": -5.6,
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@26.38": -2.6,
+   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@26.91": -3.4
   }
  },
  "s01": {
@@ -231,12 +268,10 @@
    }
   ],
   "ajustes_voz": {
-   "@003-la-deuda-defraudada/higgsfield/e3-06-ganado-arreo@17.80": -4.1,
-   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@61.97": -1.0,
-   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@82.39": -3.9,
-   "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio@86.82": -4.9,
-   "@003-la-deuda-defraudada/higgsfield/folio-abre@121.51": -8.5,
-   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@130.51": "quitado"
+   "@003-la-deuda-defraudada/higgsfield/e3-06-ganado-arreo@17.80": -3.9,
+   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@82.39": -3.8,
+   "@003-la-deuda-defraudada/higgsfield/folio-abre@121.51": -10.2,
+   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@130.51": -2.5
   }
  },
  "s02": {
@@ -315,9 +350,8 @@
    }
   ],
   "ajustes_voz": {
-   "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio@47.84": "quitado",
-   "@003-la-deuda-defraudada/higgsfield/traspaso-funcionario-limpio@48.14": -0.3,
-   "@003-la-deuda-defraudada/higgsfield/traspaso-gestor@65.82": -1.8
+   "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio@47.84": -6.1,
+   "@003-la-deuda-defraudada/higgsfield/traspaso-gestor@65.82": -1.2
   }
  },
  "s03": {
@@ -451,10 +485,10 @@
    }
   ],
   "ajustes_voz": {
-   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@49.07": -4.0,
-   "@003-la-deuda-defraudada/higgsfield/folio-abre@62.43": -0.2,
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@49.07": -0.2,
+   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@54.05": -9.5,
    "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@75.29": "quitado",
-   "@003-la-deuda-defraudada/higgsfield/e3-09-periodico@75.34": -3.5
+   "@003-la-deuda-defraudada/higgsfield/e3-09-periodico@75.34": -5.3
   }
  },
  "s04": {
@@ -625,11 +659,9 @@
    }
   ],
   "ajustes_voz": {
-   "@003-la-deuda-defraudada/higgsfield/reloj-plazos@0.30": -1.8,
-   "@003-la-deuda-defraudada/higgsfield/folio-abre@4.95": -5.8,
-   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@6.21": -8.2,
-   "@003-la-deuda-defraudada/higgsfield/e3-04-vales-cuenta@23.00": -1.2,
-   "@003-la-deuda-defraudada/higgsfield/sello-acta@77.58": -1.7
+   "@003-la-deuda-defraudada/higgsfield/reloj-plazos@0.30": -0.5,
+   "@003-la-deuda-defraudada/higgsfield/folio-abre@4.95": -4.7,
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@6.21": -8.5
   }
  },
  "s06": {
@@ -711,8 +743,9 @@
    }
   ],
   "ajustes_voz": {
-   "@003-la-deuda-defraudada/higgsfield/sello-acta@43.68": -1.2,
-   "@003-la-deuda-defraudada/higgsfield/folio-abre@57.91": -5.7
+   "@003-la-deuda-defraudada/higgsfield/e3-05-vales-amontonan-b@18.88": -4.8,
+   "@003-la-deuda-defraudada/higgsfield/sello-acta@43.68": -8.6,
+   "@003-la-deuda-defraudada/higgsfield/folio-abre@57.91": -5.8
   }
  },
  "s07": {
@@ -778,12 +811,18 @@
    }
   ],
   "ajustes_voz": {
-   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@37.63": -6.2,
-   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@54.15": -2.3,
-   "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio@67.06": -4.3
+   "@003-la-deuda-defraudada/higgsfield/carta-desdobla@24.57": -3.7,
+   "@003-la-deuda-defraudada/higgsfield/hoja-fina-limpio@37.63": -5.6,
+   "@003-la-deuda-defraudada/higgsfield/pluma-firma-limpio@67.06": "quitado"
   }
  },
  "_biblioteca": {
+  "ambiente/higgsfield/03-plaza-lima-1707.mp3": {
+   "dura": 26.5,
+   "nivel400": -22.17,
+   "pico": -12.56,
+   "lufs": -30.46
+  },
   "videos/003-la-deuda-defraudada/sonido/higgsfield/amb-chincha-bucle.mp3": {
    "dura": 60.501,
    "nivel400": -24.49,

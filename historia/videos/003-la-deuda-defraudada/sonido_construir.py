@@ -109,9 +109,12 @@ PLAN: dict[str, PlanEscena] = {}
 
 # ───────────────────────── ESC 0 · Fuera de plazo ─────────────────────────
 s = "s00"
-p = PlanEscena(motivo="El caso y la pregunta se oyen en seco: mesa, papel y pluma del motor. La segunda pila se asienta en el respiro (el motivo chico del peso).")
+p = PlanEscena(motivo="El caso pasa en la plaza del palacio (Gerson, 5 dic.): se oye el lugar (plaza de Lima, bajo) mientras la cámara está dentro; la "
+                      "pregunta y el corcho vuelven a la mesa. La segunda pila se asienta en el respiro (el motivo chico del peso).")
 pila = calla(s, W(s, "millones de pesos")["h"]) + 0.05
-p.ambientes = mesa(s)
+a, b = V(s, "V_PALACIO")
+plaza = Amb(SS.H + "03-plaza-lima-1707", a, b + 0.2 + RAMPA, 1.0, RAMPA, "la plaza del palacio: el lugar suena (supercampo, Chion) mientras la cámara está dentro; se va con el negro de la pregunta")
+p.ambientes = mesa(s, [plaza])
 p.efectos = [
     Efe(E("folio-abre"), 0.0, "mesa", "la serie abre con las pruebas de imprenta: un folio que se abre antes de la voz", db=-4, dura=0.5),
     Efe(E("e3-03-pila-asienta"), pila, "golpe", "primer punto de sincronización: el peso visible de la cifra (la segunda pila se asienta, junto a la nota grave de la música)", db=-2),
