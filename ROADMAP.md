@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **109** · 🔄 en curso: **14** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **109** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -31,6 +31,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `e2-narracion` Narración del 0·3 con ElevenLabs (Joder Jolines, eleven_v4), con emoción por frase y tiempos reales: Falta que Gerson la escuche (pronunciación de nombres, emoción, ritmo) antes de cuadrar los beats.
 - `e2-arco-guiones` Guiones del Prólogo (puente) y de los episodios 1 a 4, escritos con escribidor-escribano y diseno-y-animacion y revisados por el Escribano: Espera las decisiones de Gerson: recortes propuestos por el Escribano en cada episodio (el Ep. 3 tiene fe; los Ep. 1, 2 y 4 la tienen al aplicar los recortes) y las frases que son inferencia nuestra. Después: adaptar narracion_construir.py y storyboard a los guiones v2 y regenerar la voz.
 - `serie-biblioteca-referencias-r2-20261204` Biblioteca R2 completa para la nueva tanda de recursos: La descarga íntegra requiere una conexión de nube con acceso de lectura a historia-recursos.
+- `e3-bloque0-gancho` Ep. 3 · Bloque 0:00–2:00: el gancho en el palacio (hasta el segundo 20): Imagen de época del palacio: la descarga desde Commons quedó bloqueada en la sesión; falta la revisión del Escribano («primeros gobernantes», Torrico como el que aprueba).
 
 ## Vista temporal
 
@@ -167,7 +168,7 @@ gantt
   Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md) riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones :done, e2nivelep1, 2026-12-05, 1d
 ```
 
-Sin fecha (30): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-gerson-2026-12-05-hi` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
+Sin fecha (31): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-gerson-2026-12-05-hi` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e3-bloque0-gancho` (🔄 en curso).
 
 ## Tareas
 
@@ -1108,6 +1109,14 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 1086 s en contenedor de la sesión · tokens ¿?
   - Nota: Rama de la sesión, no main. Decisiones de Gerson aplicadas el 5 dic. Render por tramos: 1086 s, suma de tiempos.txt (segundo render, ya con música; el primero salió sin música por un error de orden y se descartó).
   - Evidencia: [003-la-deuda-defraudada/nivel_ep1_aplicado_2026-12-05.md](historia/videos/003-la-deuda-defraudada/nivel_ep1_aplicado_2026-12-05.md) · [003-la-deuda-defraudada/fe_nivel_ep1_2026-12-05.md](historia/videos/003-la-deuda-defraudada/fe_nivel_ep1_2026-12-05.md) · [003-la-deuda-defraudada/escenas.json](historia/videos/003-la-deuda-defraudada/escenas.json)
+- [ ] **Ep. 3 · Bloque 0:00–2:00: el gancho en el palacio (hasta el segundo 20)** `e3-bloque0-gancho` — 🔄 en curso
+  - Entregable: Gancho dentro del Palacio de Gobierno (recreación) con Echenique, el intermediario y la silueta que sella, de cuerpo entero (4 ciclos de 6 cuadros); pregunta nueva con 1 s de aire antes; corcho después de la pregunta; plaza y música continua. Render de 0–20 s a 1080p (fuera de git).
+  - Depende de: `e3-nivel-ep1`
+  - Prevista: — · Real: 2026-12-05 → …
+  - Tiempo: H ¿? · A ¿? · R 110 s en contenedor de la sesión · tokens ¿?
+  - Bloqueo: Imagen de época del palacio: la descarga desde Commons quedó bloqueada en la sesión; falta la revisión del Escribano («primeros gobernantes», Torrico como el que aprueba).
+  - Nota: Rama de la sesión, no main. Render de los cuadros 0–629 en un tramo (tiempos.txt: 110 s). Sigue el resto del bloque 0 (20 s–2:00) y la música continua en los demás bloques.
+  - Evidencia: [003-la-deuda-defraudada/bloque0_gancho_2026-12-05.md](historia/videos/003-la-deuda-defraudada/bloque0_gancho_2026-12-05.md) · [003-la-deuda-defraudada/escenas.json](historia/videos/003-la-deuda-defraudada/escenas.json)
 - [x] **Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones** `e2-nivel-ep1` — ✅ hecho
   - Entregable: s02, s08 y s09 regrabadas; animatic con las correcciones de composición (A6, A7, A8, A13, A16); música v3 continua de la biblioteca, voz 20,6-23,7 dB sobre la música, un solo silencio (s03, 2,08 s). Los cuatro arreglos que faltaban (PREG de s00, V_BONO, DUPLICAN, V_CUENTA) aplicados el 5-dic; música v3 con cinco pistas leídas de los WAV de Drive (tajadas, país, la deuda, el hombre y tres velocidades), mismas medidas. Sin escuchar: falta que Gerson la oiga
   - Depende de: `e2-gancho-v7-cierre`

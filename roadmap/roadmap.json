@@ -3877,6 +3877,33 @@
       "nota": "Rama de la sesión, no main. Decisiones de Gerson aplicadas el 5 dic. Render por tramos: 1086 s, suma de tiempos.txt (segundo render, ya con música; el primero salió sin música por un error de orden y se descartó)."
     },
     {
+      "id": "e3-bloque0-gancho",
+      "fase": "e2",
+      "titulo": "Ep. 3 · Bloque 0:00–2:00: el gancho en el palacio (hasta el segundo 20)",
+      "entregable": "Gancho dentro del Palacio de Gobierno (recreación) con Echenique, el intermediario y la silueta que sella, de cuerpo entero (4 ciclos de 6 cuadros); pregunta nueva con 1 s de aire antes; corcho después de la pregunta; plaza y música continua. Render de 0–20 s a 1080p (fuera de git).",
+      "estado": "en_curso",
+      "depende_de": [
+        "e3-nivel-ep1"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-05",
+        "fin": null
+      },
+      "bloqueo": "Imagen de época del palacio: la descarga desde Commons quedó bloqueada en la sesión; falta la revisión del Escribano («primeros gobernantes», Torrico como el que aprueba).",
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/bloque0_gancho_2026-12-05.md",
+        "historia/videos/003-la-deuda-defraudada/escenas.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 110,
+        "maquina": "contenedor de la sesión"
+      },
+      "nota": "Rama de la sesión, no main. Render de los cuadros 0–629 en un tramo (tiempos.txt: 110 s). Sigue el resto del bloque 0 (20 s–2:00) y la música continua en los demás bloques."
+    },
+    {
       "id": "e1-revision-gerson-2026-12-05",
       "fase": "e1",
       "titulo": "Ep. 1 · Apuntes de Gerson sobre los dos primeros minutos (G1–G13)",
