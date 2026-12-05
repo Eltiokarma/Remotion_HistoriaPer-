@@ -7,7 +7,7 @@ set -eu
 D=$(realpath "$1"); OUT=$(realpath -m "$2"); CRF=${3:-}; FPS=${4:-30}
 cd "$D"; rm -f lista.txt alist.txt
 for f in t??.mp4; do
-  n=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of csv=p=0 "$f")
+  n=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of csv=p=0 "$f" | tr -dc 0-9)   # algunas versiones de ffprobe dejan una coma al final
   d=$(python3 -c "print($n/$FPS)")
   ffmpeg -v error -y -i "$f" -vn -ac 2 -ar 48000 -af apad -t "$d" "${f%.mp4}.wav"
   echo "file '$f'" >> lista.txt; echo "duration $d" >> lista.txt; echo "file '${f%.mp4}.wav'" >> alist.txt
