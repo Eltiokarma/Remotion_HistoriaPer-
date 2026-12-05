@@ -33,3 +33,18 @@ antes de la voz v6.2).
 | I4 | 3:30 | Corona → «cargo venal» → silla y bolsa → monedas: no se entiende. Corona → flecha «VENDE CARGOS» → el criollo que se transforma en juez (animación con más cuadros) → flecha roja → monedas, con una palabra | Imagen. Palabra recomendada: **CORRUPTELA** (la que define la ESC 1 un minuto antes: «abuso introducido contra la ley»). Llenar el silencio de 3:32-3:33 con esa transformación |
 | I5 | 3:58 | Con «se asoció con comerciantes», la cámara sigue en la foto de Lima de 1707: moverla a la izquierda, hacia los comerciantes | Imagen |
 | I6 | ESC 3 | «1702 · el cargo en recompensa»: ¿cómo se da un virreinato en recompensa? ¿se sorteó? | Voz nueva de s03 (Q, p. 94): embajador de España en la corte de Luis XIV, apoyo sin condiciones a Felipe V en la guerra por la corona; en 1702 el virreinato como recompensa; la guerra en el mar no lo deja embarcar hasta 1706 y le cuesta sus propiedades de Barcelona, que cae en manos del bando rival; por eso llega endeudado. No se sorteó: era un premio político |
+
+## Añadidos de Gerson (mismo día)
+
+> En el minuto 2:48 a la imagen de criollos ricos, redúcela un 20% en tamaño. Mueve un poco a la derecha el texto de
+> cargo venal, un cargo que se pagaba para obtenerlo. Y debajo de la imagen de la guerra poner para financiar guerras.
+
+| # | Minuto (A7) | Qué pide |
+|---|---|---|
+| I7 | 2:48 | La imagen de los criollos ricos, 20 % más chica |
+| I8 | 2:48 | «Cargo venal: un cargo que se pagaba para obtenerlo», un poco a la derecha |
+| I9 | ESC 2 | Debajo de la imagen de la guerra, el rótulo «PARA FINANCIAR GUERRAS» |
+
+Otras decisiones del día: «¿A quién perjudicó?» sale del video y la reemplaza «¿Cuánto dinero se llevó?»; la ESC 8 repite la
+pregunta como «Entonces, ¿hasta dónde había llegado?»; la ESC 3 une los puntos de Castelldosrius (fe del Escribano contra Q,
+pp. 94-95); lo que el Escribano da por bueno se aplica sin esperar confirmación de Gerson.
