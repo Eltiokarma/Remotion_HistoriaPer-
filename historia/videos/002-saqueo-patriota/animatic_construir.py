@@ -368,7 +368,11 @@ for S, props in M.ESC:
             m["motivo"] = m.get("motivo", "") + " (sin anticipación: abre la escena)"
 # música v3 (5 de diciembre de 2026, NIVEL_EP1): continua, de la biblioteca común, mezclada en la pista por musica_construir.py
 # (musica_v3_2026-12-05.md): la voz queda de 20 a 24 dB sobre la música; el único hueco es el silencio deliberado de s03
-_m2 = AQUI / "musica_v2.json"
+# v4 (5-dic, pedido de Gerson): familia A y ep2-recorrido (musica_v4_2026-12-05.md); musica_v4_piezas.json tiene el formato de
+# musica_v2.json. Sin la v4, la v3.
+_m2 = AQUI / "musica_v4_piezas.json"
+if not _m2.exists():
+    _m2 = AQUI / "musica_v2.json"
 MUSICA_V2 = json.loads(_m2.read_text(encoding="utf-8")) if _m2.exists() else None
 for S, props in M.ESC:
     sec, intens, cambio, intencion = S.meta

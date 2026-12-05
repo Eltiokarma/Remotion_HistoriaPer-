@@ -118,6 +118,41 @@ def cerca(S, t, ids, dura=1.2, emax=1.3, abajo=0, motivo=None, peso="pesado", ma
     S.tomas_extra.append({"en": round(t, 2), "dura": dura, **enc, "peso": peso, "motivo": motivo or f"plano quieto: {', '.join(ids[:3])}", "ano": EP.piezas[ids[0]][3]})
 
 
+def toma(S, t, ids, x, y, e, motivo, dura=1.0, peso="pesado", ano=None):
+    """Composición 5-dic (rutina §6): un plano fijo con la cámara puesta a mano en (x, y, e) para que lo que importa caiga sobre la rejilla y lo
+    vecino quede fuera. `ids`: lo que queda encendido (el resto se atenúa). Se pone 0,3 s después de la toma automática de esa frase, para que
+    la releve (las tomas a menos de 0,6 s se funden en la última)."""
+    S.tomas_extra.append({"en": round(t, 2), "dura": dura, "x": round(x), "y": round(y), "escala": round(e, 3), "peso": peso, "motivo": motivo,
+                          "ano": EP.piezas[ids[0]][3], "_ids": list(ids)})
+
+
+# Composición 5-dic (rutina de COMPOSICION_PANTALLA §6): planos fijos con la cámara puesta a mano. Cada fila: (segundo de la escena, piezas encendidas, x, y, escala, esquema, por qué).
+# Los números salen de probar posiciones de cámara contra la rejilla (texto entero dentro de x 96–1824, y 140–984; cada pieza sobre una línea; nada vecino cortado por el borde).
+# Se ponen 0,3 s después de la toma automática de esa frase, que releva (las tomas a menos de 0,6 s se funden en la última).
+TOMAS_COMP = {
+    "s01": [(43.93, ["ERARIO21"], 6620, 1536, 1.3, "C", "la caja vacía y la ventana de Lima, dentro de la zona segura (V_LIMA tocaba el borde)")],
+    "s02": [(17.59, ["MONTEAGUDO"], 6629, 1540, 1.3, "C", "Monteagudo y su acta a la izquierda; la foto de Lima ya no sale cortada")],
+    "s04": [(75.17, ["CONGRESO23"], 10290, 1670, 1.3, "C", "el Congreso solo; antes el plano arrastraba a Kinder, cortado arriba"),
+            (71.52, ["KINDER"], 11124, 940, 1.3, "C", "Kinder entero, con la ventana del bono dentro de la zona segura"),
+            (77.53, ["CONGRESO23", "RIVA"], 10290, 1640, 1.3, "C", "el Congreso (texto) a la izquierda y Riva-Agüero (masa) a la derecha, sin la ventana de Cochrane"),
+            (91.92, ["RIVA", "LAFUENTE"], 10869, 1660, 1.3, "C", "el acusado a la izquierda y su acusador a la derecha, con aire entre los dos"),
+            (95.5, ["CONGRESO23", "RIVA", "LAFUENTE"], 10610, 1760, 1.0, "B", "respiro: tres escalones (Congreso, Riva-Agüero, La Fuente) a la misma altura")],
+    "s05": [(2.8, ["CONTRATO25"], 13560, 973, 1.3, "C", "el contrato del segundo préstamo, con IMPAGO dentro de la zona segura")],
+    "s06": [(9.07, ["RICKETTS", "CARRIL_M"], 11622, 2633, 1.3, "C", "el cónsul Ricketts sobre una línea de la rejilla")],
+    "s07": [(40.0, ["QUIROS_LON", "KINDER"], 10960, 860, 1.1, "C", "Quirós en Londres, a la izquierda, y Kinder, su socio, en el tercio central"),
+            (21.19, ["GAMARRA", "CASTILLA", "CONTRATO40"], 21342, 1740, 1.05, "C", "Gamarra y Castilla a los lados, el contrato debajo y las islas entre ellos; nada sale del margen"),
+            (32.85, ["V_ISLAS", "CASTILLA", "CONTRATO40", "SOCIOS"], 21583, 1740, 1.04, "B", "las islas, el contrato y la sociedad en escalones")],
+    "s08": [(94.96, ["CLAY", "V_CLAY"], 26105, 1624, 1.3, "C", "Clay y su cuenta, sobre la rejilla")],
+    "s09": [(130.58, ["V_CLAY", "LAFUENTE43", "SOSPECHA"], 25894, 1700, 1.06, "C", "el segundo sello de La Fuente con la cuenta de Clay entera")],
+}
+
+
+def aplica(S):
+    for t, ids, x, y, e, esq, por in TOMAS_COMP.get(S.s, []):
+        toma(S, t, ids, x, y, e, f"composición, esquema {esq}: {por}")
+
+
+
 def quiroz(S, t, hasta, texto="SEGÚN ALFONSO W. QUIROZ", w=420):
     """El medallón de Quiroz, abajo y fuera del riel, mientras la voz lo cita (§14). `w`: más ancho si lleva la idea (densidad, 3.ª pasada)."""
     S.encima += [Im(QUIROZ, 150, 950, 170, t, entra="izq", sale=round(hasta, 2), sombra=True),
@@ -187,6 +222,7 @@ S.encima.append(camina(S, "gato-sigilo-der", gx - 300, gx, gy, 200, fp + 0.4, 1.
 S.mascota(1, 1, "el gato llega como ratero sigiloso y esconde una moneda bajo la chistera", "gato", [
     {"en": fp + 1.6, "x": gx, "y": gy, "pose": "chistera-moneda", "alto": 220, "opacidad": 0}, {"en": fp + 1.65, "dura": 0.3, "x": gx, "y": gy, "pose": "chistera-moneda", "opacidad": 1}], alto=200, z=40)
 S.sfx += [{"en": round(fp + 1.8, 2), "nombre": "monedas", "volumen": 0.2, "dura": 0.5}]
+aplica(S)
 S.cierra()
 
 # ══════════ s01 · una guerra sin caja ══════════
@@ -264,6 +300,7 @@ S.mascota(2, 1, "el cuervo se posa en la marca de 1849, el final del camino, lad
     {"en": fq + 0.5, "x": cx + 520, "y": cy - 260, "pose": "vuela", "alto": 170}, {"en": fq + 0.55, "dura": 0.8, "x": cx, "y": cy, "pose": "vuela"},
     {"en": fq + 1.4, "x": cx, "y": cy, "pose": "ladeado"}, {"en": fq + 2.3, "x": cx, "y": cy, "pose": "galleta"},
     {"en": fq + 3.1, "dura": 0.9, "x": cx - 620, "y": cy - 330, "pose": "vuela"}], alto=170, z=40, sale=fq + 4.0)
+aplica(S)
 S.cierra()
 
 # ══════════ s02 · saqueo patriota ══════════
@@ -274,6 +311,7 @@ mon, pro, igl, exp, sec, rea, dos, ven, ofi, cta, prv, aho, ech, tam_, coc, cob,
     S.A("eran difíciles de vender"), S.A("se entregó a oficiales"), S.A("La cuenta queda así"), S.A("el premio era lo que se llevaba el virrey"), S.A("Ahora el premio era una hacienda"),
     S.A("José Rufino Echenique"), S.A("Tampoco se salvó la plata"), S.A("el almirante Thomas Cochrane"), S.A("y se cobró por su cuenta"), S.A("Quiroz le puso un nombre"), S.A("Saqueo patriota."))
 S.plano(0.5, ["SANMARTIN", "ERARIO21"], emax=1.1, motivo="«los jefes de la independencia tomaron lo que había»: a San Martín y a la caja vacía")
+S.quita("RECLAMOS7", 17.0)             # composición 5-dic (rutina §6): la ficha de la deuda de s01 quedaba cortada en el borde de los planos del secuestro (36 s); se va al entrar Monteagudo
 S.quita("PREG", 0.3)                   # auditoría 4-dic: la pregunta del episodio ya se leyó; quedaba junto a Kinder (6:20, 7:10, 10:42)
 # Nivel Ep. 1 (A4, A7; 5-dic): las tres preguntas del expediente, una vez, en negro y con letra grande; después las responde cada acta
 PREGUNTAS_EXPEDIENTE = [("¿QUÉ HIZO?", "qué hizo"), ("¿CUÁNTO DINERO SE LLEVÓ?", "cuánto dinero se llevó"), ("¿QUÉ LE PASÓ?", "qué le pasó")]   # una sola lista: si cambia una, cambia la voz
@@ -338,7 +376,7 @@ S.p("OFICIALES", "ficha", "h-haciendas", 1300, YB2 + 40, 380, ancla="se entregó
 OCUP.append(("PREMIO~", 7040, 1970, 562, 48))     # densidad: fuera la tira PREMIO (repetía la voz y la ficha OFICIALES PREMIADOS)
 S.h("h-echenique")
 # auditoría 4-dic: el acomodo lo dejaba a 2700 px de OFICIALES, entre fichas de s01; va bajo la ventana del valle, junto a los premiados
-S.foto("ECHENIQUE", "h-haciendas", 3040, YB2 + 330, med("echenique"), "ECHENIQUE", "investigado", segun="OFICIAL", ancla="José Rufino Echenique", w=190, rot=2, libre=True)
+S.foto("ECHENIQUE", "h-haciendas", 3040, YB2 + 330, med("echenique"), "ECHENIQUE", "investigado", segun="OFICIAL", ancla="José Rufino Echenique", rot=2, libre=True)
 OCUP.append(("ECHENIQUE", *caja(EP.piezas["ECHENIQUE"][1])))
 OCUP.append(("ECHENIQUE~", 6640, 1560, 211, 321))    # 4-dic: su sitio viejo queda reservado, para que COCHRANE no se corra al lado de Monteagudo
 S.fl("OFICIALES", "ECHENIQUE", "flujo", "", "José Rufino Echenique", desfase=0.5, foco=5, curva=0.1)
@@ -346,7 +384,7 @@ S.plano(S.A("José Rufino Echenique") + 1.1, ["OFICIALES", "ECHENIQUE"], emax=1.
 S.expresion("ECHENIQUE", "neutral"); S.expresion("ECHENIQUE", "recibe", "José Rufino Echenique", desfase=0.9, motivo="recibe cuando la flecha de los premiados ya llegó a su foto"); S.foco("ECHENIQUE", "José Rufino Echenique")
 # Cochrane y la plata
 S.h("h-cochrane")
-S.foto("COCHRANE", "h-cochrane", 2090, YB, rec(P2 + "retratos/medallon-silueta-cochrane.png"), "COCHRANE", "investigado", ancla="el almirante Thomas Cochrane", w=185, rot=-1.5, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9})
+S.foto("COCHRANE", "h-cochrane", 2090, YB, rec(P2 + "retratos/medallon-silueta-cochrane.png"), "COCHRANE", "investigado", ancla="el almirante Thomas Cochrane", rot=-1.5, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9})
 S.expresion("COCHRANE", "erguido")      # silueta v7: la postura, sin cara (§25.1·6)
 vent(S, "V_COCHRANE", "h-cochrane", 2180, "EL CALLAO · 1821", [
     L("mar-franja", w=2300, nivel=0.9, agua=[{"y0": 0, "y1": 1000, "vx": 14, "fuerza": 8}]),
@@ -366,6 +404,7 @@ S.encima += [{"tipo": "velo", "color": "#16120e", "opacidad": 0.93, "en": round(
              Tx("SAQUEO PATRIOTA", 960, 500, pal, 150, fuente="imprenta", w=1800, respaldo=False, color="papel", fija=True),
              Tx("ASÍ LO LLAMÓ ALFONSO W. QUIROZ · P. 130", 960, 640, pal + 0.9, 30, fuente="maquina", w=1400, respaldo=False, color="ocre", fija=True)]
 S.oculto.append([round(pal - 0.3, 2), S.fin])
+aplica(S)
 S.cierra()
 
 # ══════════ s03 · lo tomado se vuelve deuda ══════════
@@ -381,7 +420,7 @@ S.expresion("TUDOR", "escribe"); S.expresion("TUDOR", "indignado", "llamó invas
 # (la cita, la fecha de la carta y la nota: Q, p. 135 y n. 18)
 S.p("CARTA_TUDOR", "tira", "h-tudor-1824", 420, YB - 60, 300, ancla="llamó invasores", desfase=0.3, texto=["CARTA DEL 3 DE MAYO DE 1824:", "LLAMA «INVASORES» A SAN MARTÍN"], sub="Q, P. 135 Y N. 18", tam=27)
 S.h("h-bolivar")
-S.foto("BOLIVAR", "h-bolivar", 1500, YB, med("bolivar"), "BOLÍVAR", "investigado", segun="SIMÓN BOLÍVAR", ancla="Simón Bolívar", w=210, rot=1.5)   # 4-dic: el sello RECOMPENSADO tapa el pie; el nombre queda legible en la banda de abajo
+S.foto("BOLIVAR", "h-bolivar", 1500, YB, med("bolivar"), "BOLÍVAR", "investigado", segun="SIMÓN BOLÍVAR", ancla="Simón Bolívar", rot=1.5)   # 4-dic: el sello RECOMPENSADO tapa el pie; el nombre queda legible en la banda de abajo
 S.expresion("BOLIVAR", "neutral"); S.expresion("TUDOR", "denuncia", "llamó invasores", desfase=0.9, motivo="alza el dedo con su carta (la tira nombra a San Martín); ya no hay flecha a Bolívar")
 S.expresion("BOLIVAR", "resuelto", "Siguió el mismo camino")
 OCUP.append(("RELEVO~", 11840, 1860, 539, 114))     # densidad: fuera la tira RELEVO (copiaba la voz; la barra del riel dice «BOLÍVAR AL MANDO · 1823-1826»)
@@ -438,6 +477,7 @@ S.encima += [{"tipo": "velo", "color": "#0b0a09", "x": 960, "y": 540, "en": _d0,
 x0, x1 = EP.x(1820.4), EP.x(1827.4)
 S.tomas_extra.append({"en": round(S.F("se volvió deuda") + 0.3, 2), "dura": 2.2, "x": round((x0 + x1) / 2), "y": 1500, "escala": round(1860 / (x1 - x0), 3), "peso": "solemne", "ano": 1823.5,
                       "motivo": "vista del tramo 1820-1826 por el carril de adentro: quién estuvo y qué le pasó, sin rótulos de flecha"})
+aplica(S)
 S.cierra()
 
 # ══════════ s04 · el primer préstamo ══════════
@@ -455,12 +495,12 @@ vent(S, "V_CITY", "h-vuelta-1822", 420, "LONDRES · LA CITY, HACIA 1822", [
 ], "a Londres", env - 0.3, y=YVA + 60, rot="1822", empuje=(960, 540, 1.02))
 abajo_v(S, "V_CITY", 1822, "LONDRES · LA CITY", (med("garcia-del-rio-v2"),))   # A6 (NIVEL_EP1): el cursor lleva solo el año
 S.h("h-enviados-1822")
-S.foto("GARCIA", "h-enviados-1822", -900, YA + 250, med("garcia-del-rio-v2"), "GARCÍA DEL RÍO", "investigado", ancla="dos enviados y amigos de San Martín", w=180, rot=-2)
-S.foto("PAROISSIEN", "h-enviados-1822", -640, YA + 250, med("paroissien-v2"), "PAROISSIEN", "investigado", segun="MÉDICO BRITÁNICO", ancla="el médico británico James Paroissien", w=190, rot=1.5, persona="paroissien")
+S.foto("GARCIA", "h-enviados-1822", -900, YA + 250, med("garcia-del-rio-v2"), "GARCÍA DEL RÍO", "investigado", ancla="dos enviados y amigos de San Martín", rot=-2)
+S.foto("PAROISSIEN", "h-enviados-1822", -640, YA + 250, med("paroissien-v2"), "PAROISSIEN", "investigado", segun="MÉDICO BRITÁNICO", ancla="el médico británico James Paroissien", rot=1.5, persona="paroissien")
 S.expresion("PAROISSIEN", "negocia")
 S.p("ENVIADOS", "tira", "h-enviados-1822", -760, YA2 + 130, 300, ancla="dos enviados y amigos de San Martín", desfase=0.4, texto="ENVIADOS DE SAN MARTÍN A LONDRES", sub="NEGOCIAN EL PRÉSTAMO · Q, P. 137", tam=27)
 S.h("h-kinder-1822")
-S.foto("KINDER", "h-kinder-1822", 130, YA + 320, med("silueta-civil-1830-chistera"), "KINDER", "investigado", segun="BANQUERO", ancla="Thomas Kinder", w=185, rot=2, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9}, persona="kinder")
+S.foto("KINDER", "h-kinder-1822", 130, YA + 320, med("silueta-civil-1830-chistera"), "KINDER", "investigado", segun="BANQUERO", ancla="Thomas Kinder", rot=2, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9}, persona="kinder")
 S.expresion("KINDER", "vende-bono", "Kinder vendía el préstamo en bonos")
 S.fl("PAROISSIEN", "KINDER", "contrato", "", "El contratista fue un banquero",    # 4-dic: sin rótulo (no se llegaba a ver; Kinder ya lleva BANQUERO)
       desfase=0.9, motivo="espera a que la foto de Kinder esté clavada", foco=5, curva=-0.2, lado=-1)
@@ -490,7 +530,7 @@ S.mod("PAROISSIEN", "hacía negocios privados con el mismo Kinder", desfase=0.5,
 S.mod("KINDER", "hacía negocios privados con el mismo Kinder", desfase=0.5, utileria={"en": None, "piezas": [{"cual": "puro", "x": 0.14, "y": 0.86, "ancho": 0.2, "rot": -20}]})
 # densidad (3.ª pasada): fuera la recreación P_TRATO; su pie entre comillas parecía una cita y repetía la flecha NEGOCIOS PRIVADOS
 OCUP.append(("P_TRATO~", 11833, 1020, 300, 415))
-S.p("IMPROPIOS", "tira", "h-enviados-1822", 400, YA2 + 60, 300, ancla="impropios e incompatibles", texto="TRATOS IMPROPIOS E INCOMPATIBLES CON SU MISIÓN", sub="ASÍ LOS LLAMA QUIROZ · P. 137", tam=27, filete="#b3261e")
+S.p("IMPROPIOS", "tira", "h-enviados-1822", 1781, YA2 + 91, 300, libre=True, ancla="impropios e incompatibles", texto="TRATOS IMPROPIOS E INCOMPATIBLES CON SU MISIÓN", sub="ASÍ LOS LLAMA QUIROZ · P. 137", tam=27, filete="#b3261e")
 hx, hy = hueco("KINDER", 620, 230)
 cerca(S, S.F("impropios e incompatibles") + 0.1, ["KINDER", "PAROISSIEN"], dura=1.0, mas=[(hx, hy, 620, 230)], motivo="respiro: los dos puros echan humo; abajo, lugar para la mascota 3")
 # M3 (escalón 1): el gato se lleva la pluma del tintero del banquero; el cuervo lo mira
@@ -505,16 +545,18 @@ S.mascota(3, 1, "(el cuervo mira al gato)", "cuervo", [{"en": fi + 0.7, "x": gx 
 MASCOTAS.pop()
 # el Congreso, Riva-Agüero y La Fuente, por el carril de adentro, en 1823
 S.h("h-riva-aguero-1823")
+S.quita("V_COCHRANE", S.A("El Congreso aprobó el préstamo") - 0.3)   # composición 5-dic: la foto de Cochrane (s02-s03) queda pegada a Riva-Agüero y asomaba en todos los planos del Congreso y La Fuente; sigue en su hoja de 1821
 S.p("CONGRESO23", "ficha", "h-riva-aguero-1823", -420, YB + 10, 340, ancla="El Congreso aprobó el préstamo", titulo="EL CONGRESO · 1823", texto="APRUEBA EL PRÉSTAMO DE LONDRES", sub="Q, P. 138", tam=26, rot=-1)
 # 4-dic: el cargo va con la foto (la tira suelta quedaba a 150 px y cortada por el borde derecho)
 S.foto("RIVA", "h-riva-aguero-1823", 200, YB, med("riva-aguero"), "RIVA-AGÜERO", "acusado", segun="PRIMER PRESIDENTE", ancla="José de la Riva-Agüero", rot=1.5)
+# (el plano del Congreso y Riva-Agüero va en TOMAS_COMP, s04: 77,53 s, esquema C)
 OCUP.append(("T_RIVA~", 10920, 1750, 478, 48))       # su lugar queda reservado: así no se corre lo que viene después
 S.h("h-acusacion-1823", etiqueta=False)
 S.fl("CONGRESO23", "RIVA", "dinero", "100 000 PESOS Y TIERRAS", "cien mil pesos del préstamo", foco=13, estado="acusada", curva=-0.3, lado=-1)
 # densidad: fuera SEGUN_AC; la cautela queda en la flecha («100 000 PESOS Y TIERRAS · SEGÚN LA ACUSACIÓN») y en el marco rayado de acusado
 OCUP.append(("SEGUN_AC~", 10190, 2130, 742, 98))
 S.h("h-la-fuente-1823")
-S.foto("LAFUENTE", "h-la-fuente-1823", 760, YB, med("la-fuente-1825"), "LA FUENTE", "doble", ancla="el general La Fuente", w=210, rot=-1.5, completa=99999, persona="la-fuente")
+S.foto("LAFUENTE", "h-la-fuente-1823", 760, YB, med("la-fuente-1825"), "LA FUENTE", "doble", ancla="el general La Fuente", rot=-1.5, completa=99999, persona="la-fuente")
 S.expresion("LAFUENTE", "ceno")
 COMPLETA["LAFUENTE"] = (6, 0)
 # densidad (3.ª pasada): fuera la flecha «LO DEPONE, 1823»: dos flechas entre las mismas fotos; queda la de la cita, y el riel dice
@@ -523,6 +565,7 @@ S.fl("LAFUENTE", "RIVA", "denuncia", "«ESPANTOSA DILAPIDACIÓN»", "Uno de sus 
 # densidad (3.ª pasada): fuera la recreación LF_ACUSA (su pie «ACUSA» repetía la flecha de la cita); su lugar sigue reservado
 OCUP.append(("LF_ACUSA~", 12160, 1560, 290, 406)); OCUP.append(("LF_ACUSA~2", 11320, 2020, 290, 406))
 S.plano(S.F("lo había depuesto") + 0.4, ["RIVA", "LAFUENTE", "CONGRESO23"], emax=1.0, dura=1.4, peso="solemne", motivo="respiro: La Fuente con medio marco, solo la mitad añil; la otra mitad queda por llenar")
+aplica(S)
 S.cierra()
 
 # ══════════ s05 · el segundo préstamo y el impago (toma conservada; el aire nuevo va en respiros de montaje) ══════════
@@ -534,7 +577,7 @@ s25, rob, noe, mit, ofi, bol, dej, tre, sue, enr, deu, cer, pr2 = (S.A("se firm�
 S.h("h-segundo-1825")
 S.p("CONTRATO25", "ficha", "h-segundo-1825", 0, YA, 400, titulo="SEGUNDO PRÉSTAMO · ENERO DE 1825", texto="£616 000 · OTRA VEZ CON KINDER", sub="Q, P. 139", tam=28, rot=-1)
 S.h("h-robertson-1825", etiqueta=False)
-S.foto("ROBERTSON", "h-robertson-1825", 470, YA + 20, med("silueta-robertson"), "ROBERTSON", "investigado", segun="AGENTE DEL PERÚ", ancla="John Parish Robertson", w=190, rot=1.5, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9})
+S.foto("ROBERTSON", "h-robertson-1825", 470, YA + 20, med("silueta-robertson"), "ROBERTSON", "investigado", segun="AGENTE DEL PERÚ", ancla="John Parish Robertson", rot=1.5, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9})
 S.expresion("ROBERTSON", "firma"); S.expresion("ROBERTSON", "presenta", "una comisión del dos por ciento")
 S.fl("CONTRATO25", "ROBERTSON", "dinero", "COMISIÓN: 2 %", "una comisión del dos por ciento", foco=6, curva=-0.2, lado=-1)
 S.h("h-no-entrego")
@@ -610,6 +653,7 @@ S.encima += [Tx(["¿CON QUÉ IBA A PAGAR EL PERÚ ESA DEUDA,", "Y QUIÉN IBA A C
 x0, x1 = EP.x(1822.4), EP.x(1827.6)
 S.tomas_extra.append({"en": round(pr2 - 0.4, 2), "dura": 2.2, "x": round((x0 + x1) / 2), "y": 1050, "escala": round(1880 / (x1 - x0), 3), "peso": "solemne", "ano": 1825,
                       "motivo": "vista del tramo 1822-1826 por el carril de afuera, con la pregunta de la segunda mitad"})
+aplica(S)
 S.cierra()
 
 # ══════════ s06 · la plata que se iba por mar ══════════
@@ -705,7 +749,7 @@ OCUP.append(("V_MUELLE", *caja(EP.piezas["V_MUELLE"][1])))
 S.h("h-prefecto", etiqueta=False)
 S.p("PREFECTO", "tira", "h-prefecto", 0, YB2 + 60, 300, ancla="El prefecto era la autoridad", texto=["PREFECTO = LA AUTORIDAD DEL GOBIERNO", "EN UN DEPARTAMENTO"], sub="DICCIONARIO DE AMERICANISMOS", tam=27, filete="#b3261e")
 S.h("h-barrere-1831")
-S.foto("BARRERE", "h-barrere-1831", 60, YB, med("silueta-barrere"), "BARRÈRE", "denuncio", segun="DIPLOMÁTICO FRANCÉS", ancla="Según un diplomático francés", w=185, rot=1.5, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9})
+S.foto("BARRERE", "h-barrere-1831", 60, YB, med("silueta-barrere"), "BARRÈRE", "denuncio", segun="DIPLOMÁTICO FRANCÉS", ancla="Según un diplomático francés", rot=1.5, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9})
 S.expresion("BARRERE", "escribe"); S.expresion("BARRERE", "informa", "La Fuente protegía el contrabando", desfase=0.4)
 S.h("h-la-fuente-prefecto")
 S.p("LF_MANOSO", "imagen", "h-la-fuente-prefecto", 40, YB + 10, 290, ancla="La Fuente protegía el contrabando", src=XP + "la-fuente-manoso.png", aspecto=0.8, pie="LA FUENTE, PREFECTO", recreacion=True, rot=-1.5)
@@ -727,6 +771,7 @@ S.p("LEY_ADUANA", "ficha", "h-aduaneros", 420, YB2 + 80, 400, ancla="protegida p
 OCUP.append(("ADUANEROS~", 18000, 1910, 340, 85))     # 4-dic: ADUANEROS sobra (copiaba la voz); su lugar queda reservado
 S.mod("LEY_ADUANA", "que debían detenerla", en=round(S.F("debían detenerla") + 0.4, 2), motivo="el sello cae cuando termina la frase", sello={"texto": "RARA VEZ", "clase": "hueco", "en": None})
 S.sfx.append({"en": round(S.F("debían detenerla") + 0.4, 2), "nombre": "sello", "volumen": 0.4})
+aplica(S)
 S.cierra()
 
 # ══════════ s07 · un tesoro de excremento (toma conservada) ══════════
@@ -751,7 +796,7 @@ S.h("h-experimentos")
 S.h("h-contrato-1840")
 S.foto("GAMARRA", "h-contrato-1840", -420, YB, med("gamarra"), "GAMARRA", "investigado", segun="PRESIDENTE", ancla="el presidente Agustín Gamarra", rot=-1.5)
 # 4-dic: el cargo, en la foto (la flecha que lo decía pasaba detrás de la miniatura de las islas)
-S.foto("CASTILLA", "h-contrato-1840", -150, YB, med("castilla"), "CASTILLA", "investigado", segun="MINISTRO DE HACIENDA", ancla="Ramón Castilla", w=190, rot=1.5)
+S.foto("CASTILLA", "h-contrato-1840", -150, YB, med("castilla"), "CASTILLA", "investigado", segun="MINISTRO DE HACIENDA", ancla="Ramón Castilla", rot=1.5)
 S.expresion("GAMARRA", "neutral"); S.expresion("CASTILLA", "neutral")
 S.expresion("GAMARRA", "firma", "dieron el primer contrato del guano"); S.expresion("CASTILLA", "firma", "dieron el primer contrato del guano", desfase=0.4)
 S.p("CONTRATO40", "ficha", "h-contrato-1840", -280, YB2 + 20, 420, ancla="dieron el primer contrato del guano", titulo="PRIMER CONTRATO DEL GUANO", texto="NOVIEMBRE DE 1840 · UNA SOLA SOCIEDAD, 9 AÑOS", sub="TODO EL GUANO QUE QUISIERA VENDER EN EUROPA · Q, P. 165", tam=27, rot=-1)
@@ -761,10 +806,11 @@ S.p("SOCIOS", "ficha", "h-socios", 1050, YB2 + 20, 380, titulo="LA SOCIEDAD", te
 # el arco de Quirós: vuelve a Londres, 1822-1825, y regresa
 S.h("h-quiros", barra=2.4)
 fper = S.F("en Londres")
-S.pz("QUIROS_LON", "ficha", 1823.6, 0, YA2 + 20, 440, "socio de Kinder y de Robertson", en=round(fper + 0.3, 2), motivo="la cámara viaja a Londres mientras la voz lo dice; la ficha se clava al llegar",
+S.pz("QUIROS_LON", "ficha", 1823.6, 0, YA2 + 46, 440, "socio de Kinder y de Robertson", en=round(fper + 0.3, 2), motivo="la cámara viaja a Londres mientras la voz lo dice; la ficha se clava al llegar",
      titulo="FRANCISCO QUIRÓS (CON S)", texto="SOCIO DE KINDER Y DE ROBERTSON EN LONDRES, 1822-1825", sub="Q, P. 154, N. 69", bando="investigado", tam=28, rot=-1)
 S.fl("QUIROS_LON", "KINDER", "negocio", "", "socio de Kinder y de Robertson", en=round(fper + 0.9, 2), motivo="espera a la ficha", foco=4, curva=0.15)
 S.foto("QUIROS", "h-contrato-1840", 420, YB, med("quiros"), "QUIRÓS", "investigado", segun="FRANCISCO QUIRÓS", ancla="El peruano había sido socio", en=round(n90 - 0.5, 2), motivo="la misma persona, dieciocho años después: se clava cuando la cámara vuelve a 1840", rot=1.5)
+S.quita("GAMARRA", n90 - 0.9)           # composición 5-dic (A13): con el «entonces» (contrato, sociedad, socio, erario) quedaban 5 encendidas; Gamarra ya firmó y el recap no lo usa
 S.plano(n90 - 0.7, ["QUIROS", "SOCIOS", "CONTRATO40"], emax=1.0, dura=1.0, motivo="vuelve de Londres a 1840 por el riel: el antiguo socio del banquero, ahora con el contrato", ano=1840.8)
 S.h("h-90000", etiqueta=False)
 S.p("ERARIO40", "ficha", "h-contrato-1840", 420, YB2 + 250, 340, ancla="la sociedad pagó solo noventa mil pesos", titulo="EL ERARIO", texto="RECIBE 90 000 PESOS", sub="18 000 LIBRAS · EN CUOTAS, EN EFECTIVO Y EN BILLETES · Q, P. 165", tam=26, rot=-1)
@@ -773,13 +819,17 @@ S.h("h-guerra-bolivia")
 # densidad (3.ª pasada): fuera la tira URGENCIA (la voz da la razón; el riel marca «GUERRA CON BOLIVIA · RESCINDIDO»)
 OCUP.append(("URGENCIA~", 22680, 1520, 829, 82))
 S.h("h-pickett-1841")
-S.foto("PICKETT", "h-pickett-1841", 160, YB, med("silueta-pickett"), "PICKETT", None, segun="DIPLOMÁTICO DE EE. UU. · TESTIGO", w=185, rot=-1.5, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9})
+S.foto("PICKETT", "h-pickett-1841", 160, YB, med("silueta-pickett"), "PICKETT", None, segun="DIPLOMÁTICO DE EE. UU. · TESTIGO", rot=-1.5, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9})
 S.expresion("PICKETT", "escribe"); S.expresion("PICKETT", "afirma", "una ganancia neta de al menos cincuenta por ciento")
 S.p("G50", "ficha", "h-pickett-1841", 560, YB + 10, 380, ancla="una ganancia neta de al menos cincuenta por ciento", titulo="GANANCIA NETA: ≥\u00a050\u00a0%", texto="LO QUE DEJA EL GUANO EN INGLATERRA", sub="SEGÚN PICKETT, 1841 · TESTIGO", tam=30, filete="#b3261e", rot=1)
 # M7 (escalón 2, pico): la sorpresa del gato sobre ocre
 f50 = S.F("al menos cincuenta por ciento")
 S.sorp.append({"en": round(f50 + 0.35, 2), "dura": 1.4})
 MASCOTAS.append((7, "s07", 2, "la sorpresa del gato sobre fondo ocre, 1,4 s, corte seco de ida y de vuelta"))
+# composición 5-dic (A13, esquema B: escalones SOCIOS → ERARIO → PICKETT → G50): los dos planos del testigo ponen la cámara a mano para que Quirós, Castilla y las
+# islas queden fuera y solo estén encendidas las tres piezas que cuenta la voz (antes: 5 encendidas y 7 a la vista)
+toma(S, pic - 0.45, ["PICKETT", "ERARIO40", "SOCIOS"], 22263, 1974, 1.3, "composición: el testigo Pickett con el erario y la sociedad, sin Quirós ni las islas")
+toma(S, S.A("una ganancia neta de al menos cincuenta por ciento") - 0.45, ["PICKETT", "G50", "ERARIO40"], 22983, 1764, 1.1, "composición: la ganancia de Pickett sube en diagonal desde el erario; fuera la sociedad")
 S.h("h-sobornos", etiqueta=False)
 quiroz(S, S.A("Según Quiroz, fuentes independientes"), vid - 0.3, "SEGÚN QUIROZ: SOBORNOS A LAS MÁS ALTAS AUTORIDADES · Q, P. 165", w=760)     # densidad: la idea va con el medallón
 S.mod("QUIROS", "fuentes independientes dan fe de sobornos", desfase=0.4, exagera={"en": None, "nivel": 1, "lentes": 1})
@@ -790,7 +840,7 @@ for _q in ("PICKETT", "G50"):
     S.quita(_q, S.A("El general Francisco de Vidal") - 0.5)   # NIVEL_EP1 (A13): Pickett y su ganancia dejan sitio a Vidal y Fonseca (≤ 4 encendidas)
 S.foto("VIDAL", "h-vidal", 1500, YB, med("vidal"), "VIDAL", "denuncio", segun="GENERAL", ancla="El general Francisco de Vidal", rot=1.5)
 S.expresion("VIDAL", "escribe")
-S.foto("FONSECA", "h-vidal", 1150, YB, med("silueta-fonseca"), "FONSECA", "investigado", segun="AGENTE DE LA SOCIEDAD", ancla="un agente de esa sociedad", w=185, rot=-2, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9},
+S.foto("FONSECA", "h-vidal", 1150, YB, med("silueta-fonseca"), "FONSECA", "investigado", segun="AGENTE DE LA SOCIEDAD", ancla="un agente de esa sociedad", rot=-2, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9},
        utileria={"en": round(S.A("un agente de esa sociedad") + 0.5, 2), "piezas": [{"cual": "fajo-billetes", "x": 0.82, "y": 0.9, "ancho": 0.3, "rot": 12}]})
 S.fl("FONSECA", "VIDAL", "dinero", "SOBORNO OFRECIDO", "el dinero que le ofrecía", foco=10, estado="no_paso", curva=0.25, lado=-1)   # 4-dic: del lado libre (la recreación de Vidal tapaba el rótulo)
 S.expresion("FONSECA", "ofrece"); S.expresion("VIDAL", "desconfia", "el dinero que le ofrecía", desfase=0.4)
@@ -804,6 +854,7 @@ S.h("h-acta-quiros")
 ha = S.acta(round(S.F("del banquero de los préstamos") - 1.6, 2), "investigado", "CAPITALISTA · EL GUANO, 1840", med("quiros"),
             [("NOMBRE", "FRANCISCO QUIRÓS"), ("CARGO Y AÑOS", "CAPITALISTA, SOCIO DE KINDER · 1822-1825"), ("QUÉ HIZO", "OBTUVO EL PRIMER CONTRATO DEL GUANO POR 90 000 PESOS"), ("CUÁNTO DINERO SE LLEVÓ", "NO CONSTA EN EL LIBRO"), ("QUÉ LE PASÓ", "EL CONTRATO SE RESCINDIÓ EN 1841"), ("FUENTE", "QUIROZ, P. 154, N. 69; P. 165")], sello="SIN PENA REGISTRADA")
 S.mod("QUIROS", "un antiguo socio del banquero", en=round(ha + 0.05, 2), motivo="el sello queda en su foto al cerrarse el acta", sello={"texto": "SIN PENA REGISTRADA", "en": None})
+aplica(S)
 S.cierra()
 
 # ══════════ s08 · la década de los adelantos ══════════
@@ -817,8 +868,8 @@ FL = lambda pts, t, **kw: {"tipo": "flecha", "puntos": pts, "en": round(t, 2), "
 vent(S, "V_CONSIG", "h-consignacion", 0, "LA CONSIGNACIÓN DEL GUANO", [
     L("islas-guaneras", w=2900, nivel=0.42),
     Im(RCE + "barcos/barco-guanero-1840.png", 960, 250, 330, 0, entra="aparece", z=0.05, opacidad=0.9, flota={"amp": 3, "vel": 0.3, "giro": 0.5}),
-    Tx("ESTADO (DUEÑO)", 330, 520, 0.5, 40, fuente="imprenta", w=460), Tx("CONSIGNATARIO", 960, 520, csg, 40, fuente="imprenta", w=460), Tx("COMPRADORES EN EL EXTRANJERO", 1590, 520, S.A("vendía el guano en el extranjero"), 34, fuente="imprenta", w=560),
-    FL([[560, 520], [740, 520]], csg + 0.4), FL([[1180, 520], [1320, 520]], S.A("vendía el guano en el extranjero") + 0.4),
+    Tx("ESTADO (DUEÑO)", 330, 520, 0.5, 40, fuente="imprenta", w=460), Tx("CONSIGNATARIO", 960, 520, csg, 40, fuente="imprenta", w=460), Tx("COMPRADORES EN EL EXTRANJERO", 1590, 520, S.A("vendía el guano en el extranjero"), 34, fuente="imprenta", w=560, sale=round(adl + 0.3, 2)),
+    FL([[560, 520], [740, 520]], csg + 0.4), FL([[1180, 520], [1320, 520]], S.A("vendía el guano en el extranjero") + 0.4, sale=round(adl + 0.3, 2)),   # composición 5-dic (A13): al entrar el adelanto (consignatario ↔ Estado) se va el tercer nodo, para quedar en 4 textos
     # 4-dic: sin «ENCARGA LA VENTA» (repetía la flecha); comisión y gastos, a dato
     # densidad (3.ª pasada): comisión y gastos en un solo rótulo, que se va cuando empieza el adelanto
     Tx(["COBRA COMISIÓN", "Y LE CARGA LOS GASTOS AL ESTADO"], 760, 670, com, 30, fuente="maquina", w=700, sale=round(adl + 0.3, 2)),
@@ -836,6 +887,7 @@ S.p("SOBORNAR", "tira", "h-consignacion", 640, YB + 0, 300, ancla="sobornar a fu
 S.h("h-gibbs-1842")
 S.p("GIBBS42", "ficha", "h-gibbs-1842", 1080, YB + 10, 420, titulo="CASA ANTONY GIBBS", texto="CONSIGNATARIO MÁS IMPORTANTE DESDE 1842", sub="LA MISMA DEL DESPACHO DE PLATA DE WITT, 1825", bando="investigado", tam=27, rot=-1)
 S.h("h-dos-sombreros")
+S.quita("FONSECA", S.A("pocos incentivos") - 0.3)     # composición 5-dic (A13): con Gibbs, los sombreros y los incentivos quedaban 5 encendidas; el agente de la sociedad ya cumplió en s07
 # 4-dic: los «dos sombreros», en una columna a la derecha de GIBBS42 y en el orden en que se dicen (el acomodo los dejaba en tres esquinas)
 OCUP += [("SOMB1~", 23500, 2180, 445, 48), ("SOMB2~", 23700, 1820, 285, 48), ("INCENT~", 24420, 1980, 856, 82)]     # sus lugares viejos quedan reservados
 # densidad (3.ª pasada): los dos sombreros en una sola tira (la segunda línea, «Y ADEMÁS PRESTA», va en la misma frase de la voz)
@@ -876,6 +928,7 @@ x0, x1 = EP.x(1839.7), EP.x(1849.2)
 S.tomas_extra.append({"en": round(S.F("le prestaba al Estado") + 0.2, 2), "dura": 2.2, "x": round((x0 + x1) / 2), "y": 1560, "escala": round(1880 / (x1 - x0), 3), "peso": "solemne", "ano": 1844,
                       "motivo": "vista del tramo 1840-1848: el contrato de 1840, la barra de Gibbs, que sigue más allá del cuadro, y Clay en 1848"})
 S.encima += [Tx("EL QUE VENDE EL GUANO ES EL QUE PRESTA · GIBBS: CONTINÚA EN EL EP. 4", 960, 990, S.F("le prestaba al Estado") + 1.2, 30, fuente="maquina", w=1500)]
+aplica(S)
 S.cierra()
 
 # ══════════ s09 · el arreglo de 1849 y el balance ══════════
@@ -890,14 +943,14 @@ arr, cmi, acu, cje, itr, dob, mit, cas, gib, sol, mur, pre, bon, cta, col, ind, 
     S.A("en general esa deuda no se había reconocido"), S.A("Eran reclamos que casi no valían nada"), S.A("Castilla firmó una ley"), S.A("Próximo episodio"))
 S.h("h-decreto-1842", etiqueta=False)
 S.h("h-comisionados-1848")
-S.foto("OSMA", "h-comisionados-1848", -60, YA, med("osma"), "OSMA", "investigado", segun="OSMA · COMISIONADO", ancla="dos comisionados peruanos", rot=-1.5)
-S.foto("BARREDA", "h-comisionados-1848", 150, YA, med("silueta-barreda"), "BARREDA", "investigado", segun="BARREDA · COMISIONADO", ancla="dos comisionados peruanos", desfase=0.4, w=185, rot=1.5, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9})
-S.p("ENCARGO", "tira", "h-comisionados-1848", 0, YA2 + 20, 300, ancla="Castilla, ya presidente", texto="CASTILLA, PRESIDENTE: ENCARGA EL ARREGLO", sub="1848 · Q, P. 178", tam=26)     # 3.ª pasada: el nombramiento de diciembre de 1848 está en Q, p. 178
+S.foto("OSMA", "h-comisionados-1848", -150, YA, med("osma"), "OSMA", "investigado", segun="OSMA · COMISIONADO", ancla="dos comisionados peruanos", rot=-1.5)
+S.foto("BARREDA", "h-comisionados-1848", 201, YA, med("silueta-barreda"), "BARREDA", "investigado", segun="BARREDA · COMISIONADO", ancla="dos comisionados peruanos", desfase=0.4, rot=1.5, recorte={"cx": 0.5, "cy": 0.5, "ancho": 0.9})
+S.p("ENCARGO", "tira", "h-comisionados-1848", -22, YA2 + 20, 300, ancla="Castilla, ya presidente", texto="CASTILLA, PRESIDENTE: ENCARGA EL ARREGLO", sub="1848 · Q, P. 178", tam=26)     # 3.ª pasada: el nombramiento de diciembre de 1848 está en Q, p. 178
 S.quita("ENCARGO", cas)               # 4-dic: seguía a la vista unos 50 s, más grande que lo nuevo
 S.h("h-arreglo-1849")
 S.h("h-canje", etiqueta=False); S.h("h-intereses"); S.h("h-doble", etiqueta=False); S.h("h-mitad-guano", etiqueta=False)
 BO = RCE + "bonos/"
-vent(S, "V_CANJE", "h-canje", 560, "EL CANJE · LONDRES, 1849", [
+vent(S, "V_CANJE", "h-canje", 650, "EL CANJE · LONDRES, 1849", [
     L("casa-bancaria-vacia", w=2040, nivel=0.5),
     Im(BO + "bono-viejo-1822.png", 330, 520, 250, 0, entra="aparece", rot=-5), Im(BO + "bono-viejo-1825.png", 480, 560, 250, 0, entra="aparece", rot=4),
     # densidad (3.ª pasada): fuera «BONOS VIEJOS · IMPAGOS DESDE 1826» (la voz: «los bonos viejos, que ya nadie pagaba»; la flecha va
@@ -913,7 +966,7 @@ vent(S, "V_CANJE", "h-canje", 560, "EL CANJE · LONDRES, 1849", [
     Tx("SE PAGA CON LA MITAD DEL GUANO VENDIDO EN GRAN BRETAÑA", 960, 1000, mit, 32, fuente="maquina", w=1500),
 ], "El arreglo fue un canje", cas - 0.3, y=YA2 + 80, rot="1849", empuje=(960, 540, 1.02))     # 4-dic: en la fila de abajo, para que las flechas a Murrieta no pasen detrás
 abajo_v(S, "V_CANJE", 1849, "ENERO · EL CANJE", ())   # A6 (NIVEL_EP1): el cursor lleva solo el año
-S.p("GIBBS49", "ficha", "h-gibbs-medio", -700, YA + 0, 360, ancla="Primero fueron a la casa Gibbs", titulo="CASA GIBBS · LONDRES", texto="LE PIDEN 0,5 % PARA ELLOS", tam=26, rot=-1)
+S.p("GIBBS49", "ficha", "h-gibbs-medio", -700, YA + 35, 360, ancla="Primero fueron a la casa Gibbs", titulo="CASA GIBBS · LONDRES", texto="LE PIDEN 0,5 % PARA ELLOS", tam=26, rot=-1)
 S.h("h-gibbs-medio", etiqueta=False)
 S.fl("OSMA", "GIBBS49", "dinero", "",      # 4-dic: la cifra va a la ficha (el rótulo quedaba cortado bajo el riel)
       "una comisión de medio por ciento", foco=10, estado="no_paso", curva=0.2)
@@ -921,7 +974,7 @@ S.fl("OSMA", "GIBBS49", "dinero", "",      # 4-dic: la cifra va a la ficha (el r
 # estaba claramente justificada y sustentada ante el gobierno peruano»)
 S.p("SOLOSI", "tira", "h-gibbs-medio", -700, YA2 + 20, 300, ancla="solo habría aceptado pagarla", texto=["GIBBS SOLO HABRÍA PAGADO", "SI SE JUSTIFICABA ANTE EL GOBIERNO"], sub="SEGÚN QUIROZ, P. 178", tam=26)
 S.h("h-murrieta-1849")
-S.p("MURRIETA", "ficha", "h-murrieta-1849", 1250, YA + 10, 380, ancla="Terminaron eligiendo a otra casa", titulo="CASA MURRIETA", texto="DE DUDOSO PRESTIGIO, SEGÚN QUIROZ", sub="HACE EL CANJE · Q, P. 178", tam=27, rot=1)     # 3.ª pasada: «de dudoso prestigio», Q, p. 178
+S.p("MURRIETA", "ficha", "h-murrieta-1849", 1340, YA + 35, 380, ancla="Terminaron eligiendo a otra casa", titulo="CASA MURRIETA", texto="DE DUDOSO PRESTIGIO, SEGÚN QUIROZ", sub="HACE EL CANJE · Q, P. 178", tam=27, rot=1)     # 3.ª pasada: «de dudoso prestigio», Q, p. 178
 S.fl("OSMA", "MURRIETA", "contrato", "", "Terminaron eligiendo a otra casa", desfase=0.5, foco=5, curva=-0.25, lado=-1)
 S.h("h-premio", etiqueta=False)
 S.fl("MURRIETA", "BARREDA", "dinero", "«PREMIO» NO REVELADO", "un premio no revelado para ellos", foco=12, curva=-0.2, lado=1)
@@ -930,10 +983,19 @@ S.h("h-comision-bonos", etiqueta=False)
 S.mod("OSMA", "más que duplicaron ese beneficio", desfase=0.2, exagera={"en": None, "nivel": 1, "lentes": 1})
 S.mod("BARREDA", "más que duplicaron ese beneficio", desfase=0.5, exagera={"en": None, "nivel": 1, "lentes": 1})
 S.quita_flecha("«PREMIO» NO REVELADO", S.A("Además recibieron una comisión en bonos nuevos") - 0.3)   # composición 5-dic (#4): la tira tapaba la etiqueta y se cruzaba con la flecha
-S.p("DUPLICAN", "tira", "h-comisionados-1848", 420, YA2 + 130, 300, ancla="Además recibieron una comisión en bonos nuevos", texto=["COMISIÓN EN BONOS NUEVOS:", "LA MÁS QUE DUPLICAN EN POCO TIEMPO"], sub="SEGÚN QUIROZ · P. 179", tam=26, filete="#b3261e")
+# composición 5-dic (esquema A bajo los dos comisionados): la comisión es de los dos, así que va centrada bajo Osma y Barreda, con los bordes del par (OSMA y BARREDA a 586 px de ancho);
+# antes estaba sobre la ventana del canje y la cortaban el borde y esa ventana. Ocupa el lugar de ENCARGO, que sale a los 38 s (`libre`)
+S.p("DUPLICAN", "tira", "h-comisionados-1848", 32, YA2 + 20, 300, libre=True, ancla="Además recibieron una comisión en bonos nuevos", texto=["COMISIÓN EN BONOS NUEVOS:", "LA MÁS QUE DUPLICAN EN POCO TIEMPO"], sub="SEGÚN QUIROZ · P. 179", tam=28, filete="#b3261e")
+# composición 5-dic (rutina §6, esquema C): cámaras a mano en la fila de 1849 para que ninguna pieza quede cortada por el borde y lo vecino (Barreda, la ventana del
+# canje, Clay) no asome; los números salen de probar posiciones contra la rejilla
+toma(S, cmi - 0.45, ["OSMA", "BARREDA", "ENCARGO"], 26578, 870, 1.3, "composición: los dos comisionados y el encargo de Castilla, centrados")
+toma(S, S.A("Primero fueron a la casa Gibbs") - 0.45, ["GIBBS49", "OSMA"], 26127, 770, 1.1, "composición: Osma a la derecha y la casa Gibbs a la izquierda")
+toma(S, S.A("solo habría aceptado pagarla") - 0.45, ["SOLOSI", "GIBBS49", "OSMA"], 26194, 870, 1.2, "composición: la cautela de Gibbs bajo su ficha; Osma a la derecha, sin tocar el borde")
+toma(S, S.A("Terminaron eligiendo a otra casa") - 0.45, ["MURRIETA", "BARREDA", "V_CANJE"], 27444, 910, 1.15, "composición: la casa elegida a la derecha, Barreda y el canje a la izquierda")
+toma(S, S.A("Además recibieron una comisión en bonos nuevos") - 0.45, ["DUPLICAN", "OSMA", "BARREDA"], 26946, 890, 1.3, "composición: la comisión centrada bajo los dos comisionados (esquema A)")
 fd = S.F("en poco tiempo")
 hx, hy = hueco("BARREDA", 480, 270)
-cerca(S, fd + 0.2, ["OSMA", "BARREDA"], dura=1.0, mas=[(hx, hy, 480, 270)], motivo="respiro: la cadena y los lentes de los comisionados; lugar para la mascota 9")
+toma(S, fd + 0.2, ["OSMA", "BARREDA", "DUPLICAN"], 27286, 705, 0.9, "composición: respiro con los comisionados y su comisión bajo ellos (esquema A); arriba, lugar para la mascota 9", dura=1.0)
 # M9 (escalón 3): el gato se frota los ojos, se saca la chistera y la pisa; el cuervo se tapa la cara con un ala
 gx, gy = hx - 90, hy + 125
 S.mascota(9, 3, "el gato se frota los ojos, se saca la chistera y la pisa; el cuervo se tapa la cara con un ala", "gato", [
@@ -968,7 +1030,7 @@ S.pz("ACTA_KINDER", "ficha", 1826.37, 380, YA + 300, 420, "Contra Kinder", titul
 S.sfx.append({"en": round(S.F("un juicio en Inglaterra") + 0.5, 2), "nombre": "sello", "volumen": 0.45})
 S.fl("OLMEDO", "ACTA_KINDER", "denuncia", "", "los diplomáticos peruanos vieron", foco=7, curva=0.15)
 S.h("h-la-fuente-1831")
-S.foto("LAFUENTE31", "h-la-fuente-1831", 620, YB + 320, med("la-fuente"), "LA FUENTE", "doble", segun="LA FUENTE · VICEPRESIDENTE", ancla="A La Fuente lo sacaron de la vicepresidencia", w=210, rot=-1.5,
+S.foto("LAFUENTE31", "h-la-fuente-1831", 620, YB + 320, med("la-fuente"), "LA FUENTE", "doble", segun="LA FUENTE · VICEPRESIDENTE", ancla="A La Fuente lo sacaron de la vicepresidencia", rot=-1.5,
        sello={"texto": "DESTITUIDO · 1831", "en": round(S.A("acusado de conspiración") + 0.2, 2)})
 S.sfx.append({"en": round(S.A("acusado de conspiración") + 0.2, 2), "nombre": "sello", "volumen": 0.45})
 S.h("h-peculado", etiqueta=False)
@@ -976,7 +1038,7 @@ S.p("PECULADO", "tira", "h-la-fuente-1831", 1080, YB + 300, 300, ancla="Peculado
 cerca(S, pec + 0.3, ["LAFUENTE31", "PECULADO"], emax=1.0, dura=3.0, motivo="auditoría 4-dic: el concepto nuevo, de cerca y quieto antes de seguir a 1843")
 S.h("h-la-fuente-1843")
 fmh = S.F("llegó a ministro de Hacienda")
-S.foto("LAFUENTE43", "h-la-fuente-1843", 0, YB + 20, med("la-fuente"), "LA FUENTE", "doble", segun="LA FUENTE · 1843", ancla="Años después volvió al gobierno", w=210, rot=1.5,
+S.foto("LAFUENTE43", "h-la-fuente-1843", 0, YB + 20, med("la-fuente"), "LA FUENTE", "doble", segun="LA FUENTE · 1843", ancla="Años después volvió al gobierno", rot=1.5,
        sello={"texto": "MINISTRO DE HACIENDA", "clase": "sigue", "en": round(fmh + 0.1, 2)})
 S.sfx.append({"en": round(fmh + 0.1, 2), "nombre": "sello", "volumen": 0.45})
 # 4-dic: pegada bajo la foto de La Fuente de 1843 (el acomodo la dejaba lejos, entre tiras de Gibbs); su lugar viejo queda reservado
@@ -996,7 +1058,7 @@ S.mascota(10, 3, "(el cuervo le sube la mandíbula con el pico)", "cuervo", [{"e
 MASCOTAS.pop()
 # sin voz: la cámara sigue por el riel hasta 1849 y cae el sello de los comisionados (orden de años)
 S.h("h-comisionados-sello", en=round(fmh + 5.0, 2), motivo="sin voz propia (la frase de la sospecha se recortó): cae al llegar la cámara a 1849, después de los dos sellos de La Fuente")
-cerca(S, fmh + 4.6, ["OSMA", "BARREDA"], dura=1.0, motivo="sigue por el riel de 1843 a 1849: el sello de los comisionados, el último en orden de años")
+toma(S, fmh + 4.6, ["OSMA", "BARREDA", "DUPLICAN"], 26946, 890, 1.3, "sigue por el riel de 1843 a 1849: el sello de los comisionados, el último en orden de años (composición: los dos y su comisión, alineados)", dura=1.0)
 S.mod("OSMA", "llegó a ministro de Hacienda", en=round(fmh + 5.1, 2), motivo="sin voz propia: cae al llegar la cámara a 1849 (orden de años: 1826, 1831, 1843, 1849)", sello={"texto": "SIN PENA REGISTRADA", "en": None})
 S.sfx.append({"en": round(fmh + 5.1, 2), "nombre": "sello", "volumen": 0.45})
 # la excepción: La Mar, 1827 (la cámara vuelve una sola vez)
@@ -1086,4 +1148,5 @@ S.encima += [{"tipo": "velo", "color": "#16120e", "opacidad": 0.9, "en": round(p
 S.encima += LEY_CAPAS + MASC_CAPAS
 MASCOTAS.append((12, "s09", 3, "en el negro del cierre, el gato en cuatro patas jala con los dientes una bolsa de monedas y el cuervo, de espaldas, jala la suya con el pico; cruzan y se van hacia el Ep. 3"))
 S.oculto.append([round(prx - 0.4, 2), S.fin])
+aplica(S)
 S.cierra()
