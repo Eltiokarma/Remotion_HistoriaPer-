@@ -427,34 +427,53 @@ export const lugarDeHito = (linea: Linea, h: Hito, y = 0): { x: number; y: numbe
  */
 /** Un rótulo bajo la línea del riel de cuadro: el año al que cuelga, lo que dice, sus íconos (rutas de public/), fila (0 o 1), hacia dónde se extiende desde su año y cuánto está (0–1). */
 export type RotuloAbajo = { ano: number; texto: string; iconos: string[]; fila: number; ancla: 'izq' | 'der' | 'centro'; k: number };
-const ICONO = 44;
-const ALTO_ABAJO = 54;
+const ICONO = 38;
+const ALTO_ABAJO = 46;
+const LETRA_ABAJO = 26;
 
-const RotulosAbajo: React.FC<{ linea: Linea; rotulos: RotuloAbajo[]; px: (a: number) => number; ancho: number; M: number }> = ({ linea, rotulos, px, ancho, M }) => {
-  const TOP = 34 + 44 + 8;                                   // justo bajo la cinta
+/** Las cajas de los rótulos de abajo: el ancho por su texto y sus íconos, el lado hacia el que se extienden desde su año y, en una
+ *  misma fila, separadas al menos 16 px (dos fechas cercanas se empujan hacia afuera en vez de encimarse; auditoría del riel, Ep. 1). */
+const cajasAbajo = (rotulos: RotuloAbajo[], px: (a: number) => number, ancho: number, M: number) => {
+  const cajas = rotulos.map((r) => {
+    const x = px(r.ano);
+    const w = r.iconos.length * (ICONO + 6) + r.texto.length * LETRA_ABAJO * 0.64 + 24;
+    const left = r.ancla === 'izq' ? x + 24 - w : r.ancla === 'der' ? x - 24 : x - w / 2;
+    return { r, x, w, L: clamp(left, M - 40, ancho - M + 40 - w) };
+  });
+  for (const fila of [0, 1]) {
+    const f = cajas.filter((c) => c.r.fila === fila).sort((a, b) => a.x - b.x);
+    for (let vuelta = 0; vuelta < 3; vuelta++) {
+      for (let i = 1; i < f.length; i++) {
+        const o = f[i - 1].L + f[i - 1].w + 16 - f[i].L;
+        if (o > 0) { f[i - 1].L -= o / 2; f[i].L += o / 2; }
+      }
+      for (const c of f) c.L = clamp(c.L, M - 40, ancho - M + 40 - c.w);
+    }
+  }
+  return cajas;
+};
+
+const RotulosAbajo: React.FC<{ linea: Linea; rotulos: RotuloAbajo[]; px: (a: number) => number; ancho: number; M: number }> = ({ rotulos, px, ancho, M }) => {
+  const TOP = 34 + 44 + 6;                                   // justo bajo la cinta
   return (
     <>
-      {rotulos.map((r) => {
-        const x = px(r.ano);
-        const w = r.iconos.length * (ICONO + 6) + r.texto.length * 28 * 0.6 + 26;
-        const left = r.ancla === 'izq' ? x + 26 - w : r.ancla === 'der' ? x - 26 : x - w / 2;
-        const L = clamp(left, M - 40, ancho - M + 40 - w);
+      {cajasAbajo(rotulos, px, ancho, M).map(({ r, x, w, L }) => {
         const top = TOP + r.fila * (ALTO_ABAJO + 8);
         const centro = clamp(x, L + 12, L + w - 12);
         return (
-          <div key={`ab${r.ano}-${r.texto}`} style={{ opacity: clamp(r.k * 1.5) }}>
+          <div key={`ab${r.ano}-${r.texto}-${r.fila}`} style={{ opacity: clamp(r.k * 1.5) }}>
             <svg width={ancho} height={TOP + 2 * (ALTO_ABAJO + 8)} style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible' }}>
               <line x1={x} x2={x} y1={34 + 44 - 2} y2={top + 6} stroke={TINTA_MEMORIA} strokeWidth={2.4} />
               <line x1={x} x2={centro} y1={top + 6} y2={top + 6} stroke={TINTA_MEMORIA} strokeWidth={2.4} />
             </svg>
-            <div style={{ position: 'absolute', left: L, top, width: w, height: ALTO_ABAJO, display: 'flex', alignItems: 'center', gap: 6, padding: '0 12px 0 5px', boxSizing: 'border-box',
+            <div style={{ position: 'absolute', left: L, top, width: w, height: ALTO_ABAJO, display: 'flex', alignItems: 'center', gap: 6, padding: '0 12px 0 4px', boxSizing: 'border-box',
               background: PAPEL, boxShadow: `inset 0 0 0 2px ${TINTA_MEMORIA}, 0 2px 4px rgba(0,0,0,.4)`, borderRadius: 4, whiteSpace: 'nowrap' }}>
-              {r.iconos.map((s) => (
-                <span key={s} style={{ width: ICONO, height: ICONO, borderRadius: '50%', overflow: 'hidden', flex: 'none', boxShadow: `inset 0 0 0 2px ${TINTA_MEMORIA}`, background: '#e3d2b4', display: 'block' }}>
-                  <Img src={staticFile(s)} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+              {r.iconos.map((src) => (
+                <span key={src} style={{ width: ICONO, height: ICONO, borderRadius: '50%', overflow: 'hidden', flex: 'none', boxShadow: `inset 0 0 0 2px ${TINTA_MEMORIA}`, background: '#e3d2b4', display: 'block' }}>
+                  <Img src={staticFile(src)} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
                 </span>
               ))}
-              <span style={{ fontFamily: fuente.maquina, fontSize: 28, lineHeight: 1, color: TINTA, letterSpacing: '0.04em', paddingTop: 3 }}>{r.texto}</span>
+              <span style={{ fontFamily: fuente.maquina, fontSize: LETRA_ABAJO, lineHeight: 1, color: TINTA, letterSpacing: '0.04em', paddingTop: 3 }}>{r.texto}</span>
             </div>
           </div>
         );
@@ -531,7 +550,8 @@ export const RielCuadro: React.FC<{ linea: Linea; cursor: number; k: number; rot
         {/* el cursor: una cuña de latón sobre la tira */}
         <path d={`M${xc} ${34 + H - 7} L${xc - 13} ${30} L${xc + 13} ${30} Z`} fill="#a8862f" stroke="#4a3413" strokeWidth={2} strokeLinejoin="round" />
       </svg>
-      {años.map((a) => (Math.abs(px(a) - xc) < anchoRotulo / 2 + 40 ? null : (
+      {/* el año de la regla se calla bajo el cursor y bajo una pestaña de la memoria: no se enciman (auditoría del riel, Ep. 1, 2026-12-05) */}
+      {años.map((a) => (Math.abs(px(a) - xc) < anchoRotulo / 2 + 40 || marcas.some((m) => m.ve && px(a) + 52 > m.xt - m.w / 2 - 4 && px(a) < m.xt + m.w / 2 + 4) ? null : (
         <div key={a} style={{ position: 'absolute', left: px(a) + 5, top: 38, fontFamily: fuente.mono, fontSize: 21, lineHeight: 1, color: TINTA, opacity: 0.8 }}>{a}</div>
       )))}
       {marcas.filter((m) => m.ve).map((m) => (

@@ -2917,17 +2917,77 @@
       {
        "desde": 0,
        "hasta": 36.88,
-       "texto": "HUANCAVELICA · 1758"
+       "texto": "1758"
       },
       {
        "desde": 36.93,
        "hasta": 60.32,
-       "texto": "1755-1758 · EL INTERINO"
+       "texto": "1755-1758"
       },
       {
        "desde": 90.47,
        "hasta": 99.38,
-       "texto": "1750 · LOS REGALOS DE PLATA"
+       "texto": "1755-1758"
+      }
+     ],
+     "abajo": [
+      {
+       "ano": 1758,
+       "texto": "HUANCAVELICA",
+       "en": 0.8,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 36.28,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
+        "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png"
+       ]
+      },
+      {
+       "ano": 1755,
+       "texto": "EL INTERINO",
+       "en": 37.73,
+       "fila": 0,
+       "ancla": "izq",
+       "sale": 59.72,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-vega.png"
+       ]
+      },
+      {
+       "ano": 1758,
+       "texto": "HUANCAVELICA",
+       "en": 37.73,
+       "fila": 0,
+       "ancla": "der",
+       "sale": 59.72,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
+        "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png"
+       ]
+      },
+      {
+       "ano": 1755,
+       "texto": "EL INTERINO",
+       "en": 91.27,
+       "fila": 0,
+       "ancla": "izq",
+       "sale": 98.78,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-vega.png"
+       ]
+      },
+      {
+       "ano": 1758,
+       "texto": "HUANCAVELICA",
+       "en": 91.27,
+       "fila": 0,
+       "ancla": "der",
+       "sale": 98.78,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
+        "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png"
+       ]
       }
      ]
     },
@@ -5525,12 +5585,19 @@
       {
        "ano": 1744,
        "texto": "1744",
-       "en": 44.26
+       "en": 44.26,
+       "sale": 46.49
       },
       {
        "ano": 1749,
        "texto": "1749",
        "en": 73.15
+      },
+      {
+       "ano": 1758,
+       "texto": "1758",
+       "en": 46.59,
+       "sale": 68.56
       }
      ],
      "cuentas": []
@@ -6052,10 +6119,22 @@
       {
        "ano": 1758,
        "texto": "HUANCAVELICA",
-       "en": 5.6,
+       "en": 8.77,
        "fila": 0,
        "ancla": "der",
-       "sale": 90.46,
+       "sale": 21.08,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
+        "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png"
+       ]
+      },
+      {
+       "ano": 1758,
+       "texto": "HUANCAVELICA",
+       "en": 47.59,
+       "fila": 0,
+       "ancla": "der",
+       "sale": 68.26,
        "iconos": [
         "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-ulloa.png",
         "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png"
@@ -6064,10 +6143,21 @@
       {
        "ano": 1735,
        "texto": "QUITO",
-       "en": 8.0,
+       "en": 8.77,
        "fila": 0,
        "ancla": "izq",
-       "sale": 90.46,
+       "sale": 21.08,
+       "iconos": [
+        "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/quito-volcan.png"
+       ]
+      },
+      {
+       "ano": 1735,
+       "texto": "QUITO",
+       "en": 47.59,
+       "fila": 0,
+       "ancla": "izq",
+       "sale": 68.26,
        "iconos": [
         "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/quito-volcan.png"
        ]
@@ -6075,10 +6165,10 @@
       {
        "ano": 1749,
        "texto": "EL INFORME SECRETO",
-       "en": 46.24,
+       "en": 47.59,
        "fila": 1,
        "ancla": "centro",
-       "sale": 90.46,
+       "sale": 68.26,
        "iconos": [
         "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png"
        ]
@@ -8434,13 +8524,7 @@
        "ano": 1749,
        "texto": "1749",
        "en": -1,
-       "sale": 54.78
-      },
-      {
-       "ano": 1729,
-       "texto": "1729",
-       "en": 8.48,
-       "sale": 55.84
+       "sale": 35.89
       },
       {
        "ano": 1633,
@@ -8451,6 +8535,12 @@
        "ano": 1660,
        "texto": "1660",
        "en": 55.84
+      },
+      {
+       "ano": 1633,
+       "texto": "1633",
+       "en": 35.99,
+       "sale": 54.13
       }
      ],
      "cuentas": []
@@ -9054,12 +9144,58 @@
       {
        "desde": 8.93,
        "hasta": 35.32,
-       "texto": "DESDE 1633"
+       "texto": "1633"
       },
       {
        "desde": 36.19,
        "hasta": 54.43,
        "texto": "DÉCADA DE 1690"
+      }
+     ],
+     "abajo": [
+      {
+       "ano": 1633,
+       "texto": "SE VENDEN CARGOS",
+       "en": 9.73,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 34.72,
+       "iconos": [
+        "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png"
+       ]
+      },
+      {
+       "ano": 1749,
+       "texto": "EL INFORME SECRETO",
+       "en": 9.73,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 34.72,
+       "iconos": [
+        "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png"
+       ]
+      },
+      {
+       "ano": 1690,
+       "texto": "SE VENDE EL VIRREINATO",
+       "en": 36.99,
+       "fila": 0,
+       "ancla": "der",
+       "sale": 53.83,
+       "iconos": [
+        "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-virrey.png"
+       ]
+      },
+      {
+       "ano": 1633,
+       "texto": "SE VENDEN CARGOS",
+       "en": 36.99,
+       "fila": 0,
+       "ancla": "izq",
+       "sale": 53.83,
+       "iconos": [
+        "compartido/imagenes/expediente/recortes/bolsa-monedas-cargo.png"
+       ]
       }
      ]
     },
@@ -10296,7 +10432,7 @@
       {
        "en": 93.39,
        "dura": 1.25,
-       "ano": 1709,
+       "ano": 1710,
        "peso": "pesado"
       },
       {
@@ -12103,7 +12239,7 @@
          "tipo": "texto",
          "texto": "3 BARCOS FRANCESES · PISCO",
          "x": 476,
-         "y": 190,
+         "y": 226,
          "w": 720,
          "en": 55.5,
          "size": 46,
@@ -12119,7 +12255,7 @@
          "tipo": "texto",
          "texto": "LOS BARCOS VAN SIN BANDERA",
          "x": 476,
-         "y": 290,
+         "y": 307,
          "w": 720,
          "en": 56.0,
          "size": 26,
@@ -12140,7 +12276,7 @@
           "SU HOMBRE DE CONFIANZA"
          ],
          "x": 496,
-         "y": 200,
+         "y": 239,
          "w": 760,
          "en": 71.02,
          "size": 34,
@@ -12154,7 +12290,7 @@
          "tipo": "texto",
          "texto": "COBRABA POR NOMBRAR AUTORIDADES INTERINAS",
          "x": 496,
-         "y": 326,
+         "y": 338,
          "w": 760,
          "en": 74.52,
          "size": 34,
@@ -12379,7 +12515,7 @@
          "tipo": "texto",
          "texto": "CERCA DE 100 MILLONES DE PESOS EN 10 AÑOS",
          "x": 1260,
-         "y": 215,
+         "y": 226,
          "w": 1036,
          "en": 97.76,
          "size": 46,
@@ -12462,12 +12598,7 @@
        "ano": 1660,
        "texto": "1660",
        "en": -1,
-       "sale": 48.71
-      },
-      {
-       "ano": 1812,
-       "texto": "1812",
-       "en": 2.83
+       "sale": 0.0
       },
       {
        "ano": 1707,
@@ -12675,17 +12806,63 @@
       {
        "desde": 4.33,
        "hasta": 48.36,
-       "texto": "1707 · LIMA"
+       "texto": "1707"
       },
       {
        "desde": 55.05,
        "hasta": 85.34,
-       "texto": "1707-1710 · PISCO"
+       "texto": "1707-1710"
       },
       {
        "desde": 93.39,
        "hasta": 105.62,
-       "texto": "1710 · MADRID"
+       "texto": "1710"
+      }
+     ],
+     "abajo": [
+      {
+       "ano": 1707,
+       "texto": "LIMA",
+       "en": 5.13,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 47.76,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png"
+       ]
+      },
+      {
+       "ano": 1707,
+       "texto": "PISCO",
+       "en": 55.85,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 84.74,
+       "iconos": [
+        "compartido/imagenes/expediente/barcos/navio-frances.png"
+       ]
+      },
+      {
+       "ano": 1707,
+       "texto": "LIMA",
+       "en": 94.19,
+       "fila": 0,
+       "ancla": "izq",
+       "sale": 105.02,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-castelldosrius.png"
+       ]
+      },
+      {
+       "ano": 1710,
+       "texto": "MADRID",
+       "en": 94.19,
+       "fila": 0,
+       "ancla": "der",
+       "sale": 105.02,
+       "iconos": [
+        "compartido/imagenes/expediente/recortes/corona-real.png"
+       ]
       }
      ]
     },
@@ -13919,37 +14096,37 @@
       {
        "en": 0.05,
        "dura": 2.4,
-       "ano": 1575,
+       "ano": 1565,
        "peso": "solemne"
       },
       {
        "en": 6.07,
        "dura": 1.25,
-       "ano": 1575,
+       "ano": 1565,
        "peso": "pesado"
       },
       {
        "en": 24.46,
        "dura": 0.75,
-       "ano": 1575,
+       "ano": 1565,
        "peso": "pesado"
       },
       {
        "en": 25.21,
        "dura": 1.25,
-       "ano": 1575,
+       "ano": 1565,
        "peso": "pesado"
       },
       {
        "en": 35.88,
        "dura": 1.3,
-       "ano": 1575,
+       "ano": 1565,
        "peso": "pesado"
       },
       {
        "en": 38.68,
        "dura": 1.0,
-       "ano": 1575,
+       "ano": 1565,
        "peso": "pesado"
       },
       {
@@ -13967,19 +14144,19 @@
       {
        "en": 70.47,
        "dura": 2.4,
-       "ano": 1575,
+       "ano": 1565,
        "peso": "solemne"
       },
       {
        "en": 72.87,
        "dura": 1.25,
-       "ano": 1575,
+       "ano": 1565,
        "peso": "pesado"
       },
       {
        "en": 82.5,
        "dura": 1.3,
-       "ano": 1575,
+       "ano": 1565,
        "peso": "pesado"
       }
      ]
@@ -15923,7 +16100,7 @@
          "tipo": "texto",
          "texto": "REPARTO = VENTA FORZADA DE MERCANCÍAS Y MULAS",
          "x": 960,
-         "y": 185,
+         "y": 218,
          "w": 1031,
          "en": 26.56,
          "size": 34,
@@ -16361,7 +16538,7 @@
          "tipo": "texto",
          "texto": "JUICIO DE RESIDENCIA",
          "x": 960,
-         "y": 205,
+         "y": 226,
          "w": 616,
          "en": 72.32,
          "size": 46,
@@ -16508,18 +16685,13 @@
        "ano": 1812,
        "texto": "1812",
        "en": -1,
-       "sale": 39.73
+       "sale": 0.0
       },
       {
        "ano": 1707,
        "texto": "1707",
        "en": -1,
-       "sale": 56.31
-      },
-      {
-       "ano": 1702,
-       "texto": "1702",
-       "en": 39.73
+       "sale": 0.0
       },
       {
        "ano": 1560,
@@ -16673,22 +16845,68 @@
       {
        "desde": 6.07,
        "hasta": 25.06,
-       "texto": "LO QUE SE SACABA DESDE ABAJO"
+       "texto": "DÉCADA DE 1560"
       },
       {
        "desde": 25.21,
        "hasta": 36.48,
-       "texto": "EL REPARTO"
+       "texto": "DÉCADA DE 1560"
       },
       {
        "desde": 44.61,
        "hasta": 55.96,
-       "texto": "1622 · LA MITA"
+       "texto": "1622"
       },
       {
        "desde": 72.87,
        "hasta": 83.1,
        "texto": "AL TERMINAR EL MANDATO"
+      }
+     ],
+     "abajo": [
+      {
+       "ano": 1565,
+       "texto": "EL CORREGIDOR",
+       "en": 6.87,
+       "fila": 0,
+       "ancla": "der",
+       "sale": 24.46,
+       "iconos": [
+        "compartido/imagenes/expediente/recortes/casa-corregidor.png"
+       ]
+      },
+      {
+       "ano": 1565,
+       "texto": "EL CORREGIDOR",
+       "en": 26.01,
+       "fila": 0,
+       "ancla": "der",
+       "sale": 35.88,
+       "iconos": [
+        "compartido/imagenes/expediente/recortes/casa-corregidor.png"
+       ]
+      },
+      {
+       "ano": 1622,
+       "texto": "HUANCAVELICA · LA MITA",
+       "en": 45.41,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 55.36,
+       "iconos": [
+        "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/fig-mitayos.png"
+       ]
+      },
+      {
+       "ano": 1565,
+       "texto": "JUICIO DE RESIDENCIA",
+       "en": 73.67,
+       "fila": 0,
+       "ancla": "der",
+       "sale": 82.5,
+       "iconos": [
+        "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez-residencia.png"
+       ]
       }
      ]
     },
@@ -17887,7 +18105,7 @@
       "peso": "solemne",
       "viaje": 14,
       "anticipa": 0.012,
-      "motivo": "viaje por el riel de 1575 a 1756: el salto se recorre",
+      "motivo": "viaje por el riel de 1565 a 1756: el salto se recorre",
       "x": 12462,
       "y": 565.0,
       "escala": 0.8
@@ -18038,108 +18256,108 @@
      }
     ],
     "cursor": {
-     "ano": 1575,
+     "ano": 1565,
      "mueve": [
       {
        "en": 0.05,
        "dura": 4.2,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "solemne"
       },
       {
        "en": 4.25,
        "dura": 1.25,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 21.3,
        "dura": 0.75,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 22.05,
        "dura": 1.25,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 33.34,
        "dura": 0.75,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 34.09,
        "dura": 1.25,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 55.76,
        "dura": 0.75,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 56.51,
        "dura": 1.25,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 80.3,
        "dura": 1.3,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 82.33,
        "dura": 0.95,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 85.09,
        "dura": 0.95,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 92.07,
        "dura": 1.25,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 99.79,
        "dura": 0.7,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 100.49,
        "dura": 1.25,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 110.04,
        "dura": 1.3,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 123.23,
        "dura": 1.25,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       },
       {
        "en": 133.68,
        "dura": 1.3,
-       "ano": 1756.4,
+       "ano": 1758,
        "peso": "pesado"
       }
      ]
@@ -19875,7 +20093,7 @@
          "tipo": "texto",
          "texto": "LA MINA DEL REY · HUANCAVELICA",
          "x": 960,
-         "y": 190,
+         "y": 226,
          "w": 906,
          "en": 3.78,
          "sale": 6.54,
@@ -19890,7 +20108,7 @@
          "tipo": "texto",
          "texto": "EL ALMACÉN REAL DE AZOGUE",
          "x": 960,
-         "y": 190,
+         "y": 226,
          "w": 817,
          "en": 8.56,
          "size": 46,
@@ -19919,7 +20137,7 @@
          "tipo": "texto",
          "texto": "MONOPOLIO REAL: SOLO EL REY COMPRA Y REPARTE EL MERCURIO",
          "x": 960,
-         "y": 290,
+         "y": 312,
          "w": 1280,
          "en": 10.62,
          "size": 34,
@@ -20041,7 +20259,7 @@
          "tipo": "texto",
          "texto": "¿PARA QUÉ SERVÍA EL MERCURIO?",
          "x": 960,
-         "y": 185,
+         "y": 226,
          "w": 875,
          "en": 21.5,
          "size": 46,
@@ -20055,7 +20273,7 @@
          "tipo": "texto",
          "texto": "1 · EL MINERAL SE MUELE",
          "x": 520,
-         "y": 185,
+         "y": 218,
          "w": 508,
          "en": 24.78,
          "size": 34,
@@ -20088,7 +20306,7 @@
          "tipo": "texto",
          "texto": "2 · SE MEZCLA CON MERCURIO",
          "x": 1400,
-         "y": 185,
+         "y": 218,
          "w": 596,
          "en": 25.96,
          "size": 34,
@@ -20296,7 +20514,7 @@
          "tipo": "texto",
          "texto": "3 · LA PASTA SE EXPRIME EN UN PAÑO",
          "x": 560,
-         "y": 185,
+         "y": 218,
          "w": 714,
          "en": 35.08,
          "size": 34,
@@ -20322,7 +20540,7 @@
          "tipo": "texto",
          "texto": "4 · SE CALIENTA BAJO UNA CAMPANA",
          "x": 1400,
-         "y": 185,
+         "y": 218,
          "w": 696,
          "en": 36.56,
          "size": 34,
@@ -20405,7 +20623,7 @@
          "tipo": "texto",
          "texto": "PLATA PIÑA",
          "x": 960,
-         "y": 190,
+         "y": 226,
          "w": 305,
          "en": 50.48,
          "size": 46,
@@ -20730,7 +20948,7 @@
          "tipo": "texto",
          "texto": "QUINTAR = PAGAR AL REY EL QUINTO",
          "x": 960,
-         "y": 175,
+         "y": 218,
          "w": 730,
          "en": 69.74,
          "size": 34,
@@ -20985,7 +21203,7 @@
          "tipo": "texto",
          "texto": "PLATA PIÑA QUE NADIE REGISTRA",
          "x": 960,
-         "y": 195,
+         "y": 226,
          "w": 884,
          "en": 91.52,
          "size": 46,
@@ -21175,7 +21393,7 @@
          "tipo": "texto",
          "texto": "LA PIÑA SIN QUINTAR PAGA EL CONTRABANDO",
          "x": 860,
-         "y": 185,
+         "y": 218,
          "w": 899,
          "en": 100.24,
          "size": 34,
@@ -21188,7 +21406,7 @@
          "tipo": "texto",
          "texto": "«EL MEDIO PREFERIDO»",
          "x": 960,
-         "y": 287,
+         "y": 292,
          "w": 399,
          "en": 101.84,
          "size": 26,
@@ -21400,7 +21618,7 @@
          "tipo": "texto",
          "texto": "DEUDAS DE LOS MINEROS: AÑOS SIN COBRARSE · SEGÚN ULLOA",
          "x": 960,
-         "y": 200,
+         "y": 218,
          "w": 1190,
          "en": 122.55,
          "size": 34,
@@ -21490,12 +21708,14 @@
       {
        "ano": 1560,
        "texto": "1560",
-       "en": -1
+       "en": -1,
+       "sale": 0.0
       },
       {
        "ano": 1702,
        "texto": "1702",
-       "en": -1
+       "en": -1,
+       "sale": 0.0
       }
      ],
      "cuentas": []
@@ -23199,37 +23419,116 @@
       {
        "desde": 3.13,
        "hasta": 21.9,
-       "texto": "1758 · LA MINA Y EL ALMACÉN DEL REY"
+       "texto": "1758"
       },
       {
        "desde": 22.05,
        "hasta": 33.94,
-       "texto": "1758 · PARA QUÉ SERVÍA EL MERCURIO"
+       "texto": "1758"
       },
       {
        "desde": 34.09,
        "hasta": 56.36,
-       "texto": "1758 · QUÉ ES LA PIÑA"
+       "texto": "1758"
       },
       {
        "desde": 56.51,
        "hasta": 80.9,
-       "texto": "1758 · EL QUINTO REAL"
+       "texto": "1758"
       },
       {
        "desde": 92.07,
        "hasta": 100.39,
-       "texto": "1758 · LA PIÑA SIN QUINTAR"
+       "texto": "1758"
       },
       {
        "desde": 100.49,
        "hasta": 110.64,
-       "texto": "1758 · EL CONTRABANDO"
+       "texto": "1758"
       },
       {
        "desde": 123.23,
        "hasta": 134.28,
-       "texto": "1758 · LA MINA"
+       "texto": "1758"
+      }
+     ],
+     "abajo": [
+      {
+       "ano": 1758,
+       "texto": "LA MINA Y EL ALMACÉN DEL REY",
+       "en": 3.93,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 21.3,
+       "iconos": [
+        "compartido/imagenes/expediente/recortes/frasco-azogue.png"
+       ]
+      },
+      {
+       "ano": 1758,
+       "texto": "PARA QUÉ SERVÍA EL MERCURIO",
+       "en": 22.85,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 33.34,
+       "iconos": [
+        "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png"
+       ]
+      },
+      {
+       "ano": 1758,
+       "texto": "QUÉ ES LA PIÑA",
+       "en": 34.89,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 55.76,
+       "iconos": [
+        "compartido/imagenes/expediente/recortes/plata-pina-cono.png"
+       ]
+      },
+      {
+       "ano": 1758,
+       "texto": "EL QUINTO REAL",
+       "en": 57.31,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 80.3,
+       "iconos": [
+        "compartido/imagenes/expediente/recortes/barra-plata.png"
+       ]
+      },
+      {
+       "ano": 1758,
+       "texto": "LA PIÑA SIN QUINTAR",
+       "en": 92.87,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 99.79,
+       "iconos": [
+        "compartido/imagenes/expediente/recortes/plata-pina-cono.png"
+       ]
+      },
+      {
+       "ano": 1758,
+       "texto": "EL CONTRABANDO",
+       "en": 101.29,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 110.04,
+       "iconos": [
+        "compartido/imagenes/expediente/recortes/contrabando-barriles.png"
+       ]
+      },
+      {
+       "ano": 1758,
+       "texto": "LA MINA",
+       "en": 124.03,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 133.68,
+       "iconos": [
+        "compartido/imagenes/expediente/recortes/bocamina.png"
+       ]
       }
      ]
     },
@@ -24637,7 +24936,7 @@
      }
     ],
     "cursor": {
-     "ano": 1756.4,
+     "ano": 1758,
      "mueve": [
       {
        "en": 2.91,
@@ -27668,18 +27967,7 @@
        "ano": 1560,
        "texto": "1560",
        "en": -1,
-       "sale": 16.78
-      },
-      {
-       "ano": 1622,
-       "texto": "1622",
-       "en": 1.64,
-       "sale": 76.73
-      },
-      {
-       "ano": 1760,
-       "texto": "1760",
-       "en": 16.78
+       "sale": 0.0
       },
       {
        "ano": 1761,
@@ -32429,7 +32717,7 @@
          "tipo": "texto",
          "texto": "LA CORONA ABOLIÓ, EN 1784:",
          "x": 960,
-         "y": 205,
+         "y": 226,
          "w": 749,
          "en": 64.94,
          "size": 46,
@@ -32765,7 +33053,7 @@
        "ano": 1776,
        "texto": "1776",
        "en": 7.08,
-       "sale": 57.77
+       "sale": 27.21
       },
       {
        "ano": 1777,
@@ -32776,35 +33064,17 @@
       {
        "ano": 1780,
        "texto": "1780",
-       "en": 57.77
+       "en": 57.77,
+       "sale": 89.34
       },
       {
        "ano": 1781,
        "texto": "1781",
-       "en": 62.96
-      },
-      {
-       "ano": 1776,
-       "texto": "1776",
-       "en": 57.77,
-       "sale": 62.96
+       "en": 62.96,
+       "sale": 65.19
       }
      ],
-     "cuentas": [
-      {
-       "de": 1776,
-       "a": 1781,
-       "texto": "CASI 5 AÑOS",
-       "en": 57.77,
-       "sale": 62.96
-      },
-      {
-       "de": 1780,
-       "a": 1784,
-       "texto": "4 AÑOS",
-       "en": 66.74
-      }
-     ]
+     "cuentas": []
     },
     "luz": [],
     "flechas": [
@@ -33086,12 +33356,58 @@
       {
        "desde": 27.51,
        "hasta": 48.68,
-       "texto": "1780 · EL CUZCO"
+       "texto": "1780"
       },
       {
        "desde": 65.49,
        "hasta": 89.34,
-       "texto": "1784 · LAS INTENDENCIAS"
+       "texto": "1784"
+      }
+     ],
+     "abajo": [
+      {
+       "ano": 1780,
+       "texto": "EL CUZCO",
+       "en": 28.31,
+       "fila": 0,
+       "ancla": "der",
+       "sale": 48.08,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tupac-amaru.png"
+       ]
+      },
+      {
+       "ano": 1777,
+       "texto": "ARECHE",
+       "en": 28.31,
+       "fila": 0,
+       "ancla": "izq",
+       "sale": 48.08,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-areche.png"
+       ]
+      },
+      {
+       "ano": 1784,
+       "texto": "LAS INTENDENCIAS",
+       "en": 66.29,
+       "fila": 0,
+       "ancla": "der",
+       "sale": 88.74,
+       "iconos": [
+        "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-intendente.png"
+       ]
+      },
+      {
+       "ano": 1780,
+       "texto": "EL CUZCO",
+       "en": 66.29,
+       "fila": 0,
+       "ancla": "izq",
+       "sale": 88.74,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tupac-amaru.png"
+       ]
       }
      ]
     },
@@ -38034,17 +38350,13 @@
        "ano": 1780,
        "texto": "1780",
        "en": -1,
-       "sale": 92.54
+       "sale": 0.0
       },
       {
        "ano": 1781,
        "texto": "1781",
-       "en": -1
-      },
-      {
-       "ano": 1784,
-       "texto": "1784",
-       "en": 92.54
+       "en": -1,
+       "sale": 0.0
       }
      ],
      "cuentas": []
@@ -39424,7 +39736,20 @@
       {
        "desde": 94.33,
        "hasta": 98.52,
-       "texto": "1786 · EL DERRUMBE"
+       "texto": "1786"
+      }
+     ],
+     "abajo": [
+      {
+       "ano": 1786,
+       "texto": "HUANCAVELICA",
+       "en": 95.13,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 97.92,
+       "iconos": [
+        "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/derrumbe-3-polvo.png"
+       ]
       }
      ]
     },
@@ -44124,7 +44449,7 @@
          "tipo": "texto",
          "texto": "LO DESVIADO, EN CUATRO PISOS",
          "x": 960,
-         "y": 200,
+         "y": 218,
          "w": 635,
          "en": 4.68,
          "size": 34,
@@ -44174,7 +44499,7 @@
          "tipo": "texto",
          "texto": "1750-1759 · LA DÉCADA EN QUE LLEGA ULLOA",
          "x": 520,
-         "y": 185,
+         "y": 218,
          "w": 820,
          "en": 19.48,
          "size": 34,
@@ -45245,7 +45570,7 @@
          "tipo": "texto",
          "texto": "LAS SIETE DÉCADAS DEL EPISODIO · Q, CUADRO 1.2, P. 125",
          "x": 960,
-         "y": 185,
+         "y": 218,
          "w": 1040,
          "en": 89.98,
          "size": 34,
@@ -45306,12 +45631,14 @@
       {
        "ano": 1784,
        "texto": "1784",
-       "en": -1
+       "en": -1,
+       "sale": 0.0
       },
       {
        "ano": 1781,
        "texto": "1781",
-       "en": -1
+       "en": -1,
+       "sale": 0.0
       }
      ],
      "cuentas": []
@@ -45596,7 +45923,20 @@
       {
        "desde": 5.03,
        "hasta": 104.44,
-       "texto": "1750-1819 · LA CUENTA"
+       "texto": "1750-1819"
+      }
+     ],
+     "abajo": [
+      {
+       "ano": 1806,
+       "texto": "LA CUENTA DE QUIROZ",
+       "en": 5.83,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 103.84,
+       "iconos": [
+        "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png"
+       ]
       }
      ]
     },

@@ -293,6 +293,7 @@ class Esc:
         self.encima_camara = []     # la Mesa de encima puede tener su cámara (la apertura con mapa: un solo zoom)
         self.dichas, self.cuentas = [], []   # la memoria del riel (§24.6): fechas dichas en esta escena y cuentas pedidas
         self.abajo = []                      # rótulos bajo la línea del riel de cuadro (G5/G9, Ep. 1): [{ano, texto, iconos, en, sale, fila, ancla}]
+        self.olvidar, self.marcas_extra, self.cursor_mapa = [], [], {}   # la línea clara en todo el Ep. 1 (auditoría del riel, 2026-12-05): ver `olvida`, `marca`, `cursor_en`
         self.focos = []                      # la luz de foco del corcho (§25.2): [(pieza, desde, hasta pedido)]
         self.fin = round(V.total(s) + COLA[s], 2)
 
@@ -650,17 +651,78 @@ class Esc:
         EP.piezas[vid] = (self.k, p, [], ano)
         self.entra(vid, a, hasta, rot)
 
-    def rotulo_abajo(self, ano, texto, en, sale=None, iconos=(), fila=0, ancla="centro"):
+    def _abajo_en_ventanas(self):
+        """Los rótulos de abajo se ven solo mientras la cámara está dentro de una foto (auditoría del riel, 2026-12-05): en el corcho, bajo el riel
+        de cuadro hay tiras y fotos clavadas, y el rótulo las pisaba (s01, 1744). Cada rótulo se parte en un tramo por foto."""
+        out = []
+        for r in self.abajo:
+            if r.pop("corcho", False):
+                out.append(r)
+                continue
+            for v in self.vent:
+                # entra cuando la foto ya llenó el cuadro (+0,8 s) y se va antes de que vuelva el corcho: en el acercamiento el rótulo pisaba piezas
+                a, b = max(r["en"], v["a"] + 0.8), min(r.get("sale", 9e9), v["b"])
+                if b - a >= 0.5:
+                    out.append({**r, "en": round(a, 2), "sale": round(b, 2)})
+        self.abajo = out
+
+    def _libra_rotulos_abajo(self, piezas):
+        """Lo que está arriba en una foto baja lo justo para dejar libres los rótulos de abajo del riel de cuadro (G9: «si alguien se va a chocar
+        con eso, vas a tener que reacomodarlo»). Los rótulos llegan hasta y = 130 de pantalla; con el acercamiento de la foto (~1,12), un texto
+        cuyo borde de arriba queda en y ≥ 186 del escenario deja ~14 px de aire. Solo en las fotos con rótulos de abajo encendidos."""
+        P = {q["id"]: q for q in piezas}
+        for v in self.vent:
+            q = P.get(v["id"])
+            if not q or "mesa" not in q or not any(r["en"] < v["b"] + 0.3 and r.get("sale", 9e9) > v["a"] - 0.2 for r in self.abajo):
+                continue
+            # en cascada: lo que baja empuja a lo que tiene debajo (misma columna, a la vez en pantalla), para no encimarse con su vecino
+            ts = [c for c in q["mesa"]["capas"] if c.get("tipo") == "texto" and not c.get("mueve") and not c.get("toponimo") and isinstance(c.get("y"), (int, float))]
+            alto = lambda c: (len(c["texto"]) if isinstance(c["texto"], list) else 1) * c.get("size", 40) * 0.6 + 12   # noqa: E731  (medio alto con su cartela)
+            vive = lambda c: (c.get("en", 0), c.get("sale", 9e9))                                                    # noqa: E731
+            hechos = []
+            for c in sorted(ts, key=lambda c: c["y"]):
+                y0 = c["y"]
+                d = max(0, 186 - (y0 - alto(c)))
+                for o, oy0 in hechos:
+                    (a0, a1), (b0, b1) = vive(c), vive(o)
+                    if min(a1, b1) - max(a0, b0) <= 0 or abs(o["x"] - c["x"]) * 2 >= o.get("w", 1500) + c.get("w", 1500):
+                        continue
+                    if o["y"] != oy0 and (o["y"] + alto(o) + 14) > (y0 + d - alto(c)) and oy0 < y0:
+                        d = max(d, round(o["y"] + alto(o) + 14 - (y0 - alto(c))))
+                if d > 0:
+                    c["y"] = round(y0 + d)
+                    EP.arreglos.append(f"{self.s}/{v['id']}: «{' '.join(C._lineas(c['texto']))[:40]}» baja {round(d)} px: deja libres los rótulos de abajo del riel")
+                hechos.append((c, y0))
+
+    def rotulo_abajo(self, ano, texto, en, sale=None, iconos=(), fila=0, ancla="centro", corcho=False):
         """Un rótulo DEBAJO de la línea del riel de cuadro, colgado del año `ano` con su guion (Gerson, 2026-12-05, G5/G9): el lugar o lo que pasó
         ese año («Quito», «Huancavelica»), con un ícono chico de lo que se habla (`iconos`: rutas de imagen, se recortan en círculo). `fila` 0 o 1
         (dos filas para que los rótulos de años cercanos no se pisen); `ancla`: `izq` (el rótulo se extiende a la izquierda de su año), `der` o `centro`.
         Solo lo usa quien lo pide: sin esto, el riel de cuadro queda como estaba (Ep. 3 no cambia)."""
-        r = {"ano": ano, "texto": texto, "en": round(en, 2), "fila": fila, "ancla": ancla}
+        r = {"ano": ano, "texto": texto, "en": round(en, 2), "fila": fila, "ancla": ancla, **({"corcho": True} if corcho else {})}
         if sale is not None:
             r["sale"] = round(sale, 2)
         if iconos:
             r["iconos"] = list(iconos)
         self.abajo.append(r)
+
+    def olvida(self, anos, en=0.0):
+        """La memoria del riel (§24.6) suelta estas fechas desde `en` (s de la escena): «lo viejo sale cuando ya no sirve» (auditoría del riel,
+        Ep. 1, 2026-12-05). Una pestaña con un año que no se explica en esta escena es un año suelto. Solo vale para esta escena."""
+        for a in ([anos] if isinstance(anos, (int, float)) else anos):
+            self.olvidar.append((a, round(en, 2)))
+
+    def marca(self, ano, en, sale=None, texto=None):
+        """Una pestaña de memoria a mano (§24.6): el año de un rótulo de abajo que la voz ya dijo pero que la memoria automática no muestra."""
+        m = {"ano": ano, "texto": texto or str(ano), "en": round(en, 2)}
+        if sale is not None:
+            m["sale"] = round(sale, 2)
+        self.marcas_extra.append(m)
+
+    def cursor_en(self, desde, hasta):
+        """El cursor del riel de cuadro que cae en `desde` (el año del sitio de la foto en el corcho) se pone en `hasta` (el año del que habla la voz),
+        para que la cuña y el rótulo de abajo señalen el mismo año. Solo el cursor: las piezas y la cámara no se mueven."""
+        self.cursor_mapa[round(desde, 2)] = hasta
 
     def entra(self, vid, a, hasta, rot=None):
         p = EP.piezas[vid][1]
@@ -874,6 +936,8 @@ class Esc:
         inicio = {k: EP.cam[k] for k in ("x", "y", "escala")}
         cursor0 = EP.cursor
         tomas, cur = self._camara()
+        for m in cur:
+            m["ano"] = self.cursor_mapa.get(round(m["ano"], 2), m["ano"])
         self.cur, self.cursor0 = cur, cursor0
         if tomas:
             EP.cam = {k: tomas[-1][k] for k in ("x", "y", "escala")}
@@ -920,6 +984,8 @@ class Esc:
                 EP.errores.append(f"{self.s}: el hito {hid} dice que su fuente está en {fe}, y esa pieza no está en el corcho")
         self._pausas_ciclos(piezas, tomas)
         self._compone_ventanas(piezas)
+        self._abajo_en_ventanas()
+        self._libra_rotulos_abajo(piezas)
         self._atenua(piezas)
         hitos = {}
         for hid, h in EP.hitos.items():
@@ -935,6 +1001,11 @@ class Esc:
                 e["sale"] = h["sale"][1]
             hitos[hid] = e
         memoria = self._memoria()
+        for a, t in self.olvidar:          # `olvida`: la pestaña sale (con su fundido) en `t`
+            for m in memoria["marcas"]:
+                if m["ano"] == a and m.get("sale", 9e9) > t:
+                    m["sale"] = t if t > m["en"] else round(m["en"] + 0.01, 2)
+        memoria["marcas"] = [m for m in memoria["marcas"] if not (m["en"] >= 0 and m.get("sale", 9e9) - m["en"] < 0.05)] + self.marcas_extra
         luz = self._luz(piezas)
         props = {"linea": EP.linea, "inicio": inicio, "tomas": tomas, "cursor": {"ano": cursor0, "mueve": cur}, "hitos": hitos, "piezas": piezas, "memoria": memoria, "luz": luz,
                  "flechas": [(_ya(copy.deepcopy(f)) | {"foco": _arrastra(f["foco"], k, self.k)}) if k < self.k else f for k, f in EP.flechas if k <= self.k and f.get("sale", 0) != -1],
