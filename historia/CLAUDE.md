@@ -271,7 +271,7 @@ Todo lo que se muestra se alinea a una rejilla; reglas completas y rutina en [`v
 - **Rejilla de tercios** (1920 × 1080): x = 96 · 640 · 960 · 1280 · 1824; y = 140 · 360 · 540 · 720 · 984. Los cuatro puntos fuertes (640/1280, 360/720). Texto dentro de x 96–1824, y 140–984.
 - **Tolerancia del 10 %**: ±64 px en x, ±36 px en y. Una pieza está alineada si un borde o su centro cae en una banda. Dos bordes del mismo tipo entre 7 y 48 px («casi») son un error: se igualan o se separan.
 - **Un esquema por plano, declarado, sin mezclar**: A simetría sobre 960, B escalones (pasos regulares ±10 %), C asimetría equilibrada por pesos. Masa pesada en un tercio, texto de contrapeso en el opuesto; nunca centro y esquinas a la vez sin razón.
-- **Saturación**: como mucho 2 rótulos nuevos a la vez, 4 piezas con texto encendidas y 6 visibles; 2–3 tamaños de letra. Cuando entra otra, las anteriores se agrupan, se atenúan o salen (nada se borra: pasan a otra hoja del corcho).
+- **Saturación**: como mucho 2 rótulos nuevos a la vez, 4 piezas con texto encendidas y 6 visibles; 2–3 tamaños de letra. Cuando el plano se llena, la salida es pasar a otra hoja del corcho (nada se borra; Gerson, 2026-12-05); dentro de una hoja, lo anterior se agrupa o se atenúa.
 - **Rutina en cada plano**: cuadros → `scripts/rejilla_cuadros.py` → hoja de contactos → `scripts/composicion_comprueba.py` (avisos, nunca errores).
 
 ## 6. Sonido

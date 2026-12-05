@@ -137,7 +137,7 @@ medallón, rótulo de franja o título; no cuentan las referencias ni los sellos
 2. **Se atenúan** al nivel único del motor (§22.4: saturación × 0,4, brillo × 0,74, desenfoque de 1 px; el texto nunca baja de 4,5:1). A
    mano, en las capas de una ventana, que no tienen ese nivel: opacidad **0,55 fija**. Una pieza atenuada solo puede bajar de ahí
    cuando sale. No más de 2 atenuadas a la vez.
-3. **Pasan a otra hoja del corcho.** Es el caso de la regla de Gerson «nada se borra» (Ep. 3: «lo ya dicho pasa a otra hoja del
+3. **Pasan a otra hoja del corcho.** Es la salida cuando el plano se llena (confirmado por Gerson el 2026-12-05). Es el caso de la regla de Gerson «nada se borra» (Ep. 3: «lo ya dicho pasa a otra hoja del
    corcho»): la pieza no desaparece, se queda en su hoja y la cámara se va a la siguiente. En una ventana, el texto viejo sale con un
    fundido de 0,3 s cuando entra el nuevo, y vuelve a estar en la hoja de la foto en el corcho.
 
@@ -203,7 +203,7 @@ programa no ve el peso ni lo que tapa una mascota.
 | §22.2: retícula de 20 px | Módulo del motor | Las líneas de §1 se redondean al módulo de 20 cuando una pieza se coloca por el motor: 640, 960, 1280, 360, 540, 720, 140, 980. 96 → 100; 984 → 980 |
 | §20.16 / P26 (alineación de medallones y nombres) | Ya vigente | Este manual lo generaliza a todas las piezas y le pone números |
 | CLAUDE §5: «El centro con intención; los tercios para tensión» | Principio | Se queda; §3.3 y §3.4 lo vuelven operativo |
-| El Ep. 3, «pasa a otra hoja del corcho» (`pendientes_2026-12-05.md`) | Provisional | §5 la adopta como tercera salida; Gerson la confirma o la cambia |
+| El Ep. 3, «pasa a otra hoja del corcho» (`pendientes_2026-12-05.md`) | Confirmada por Gerson el 2026-12-05 | Cuando el plano se llena, la salida es pasar a otra hoja del corcho (§5.3) |
 
 ## 9. Herramientas
 
