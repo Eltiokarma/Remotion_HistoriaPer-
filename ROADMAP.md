@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **107** · 🔄 en curso: **14** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **109** · 🔄 en curso: **14** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -163,6 +163,8 @@ gantt
   Ep. 3 · Música y sonido montados sobre la voz final :done, e3sonidomontaje, 2026-12-04, 1d
   Ep. 3 · Cinco auditorías visuales del animatic A1 y árbitro :done, e3auditoriavisuala1, 2026-12-04, 1d
   Ep. 3 · Dos muestras de 2 minutos (< 40 MB) :done, e3muestras2min, 2026-12-04, 1d
+  Ep. 3 · Nivel Ep. 1 y arbitraje visual en todo el episodio :done, e3nivelep1, 2026-12-05, 1d
+  Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md) riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones :done, e2nivelep1, 2026-12-05, 1d
 ```
 
 Sin fecha (30): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-gerson-2026-12-05-hi` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
@@ -1071,7 +1073,7 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-04
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Decisiones de Gerson pendientes aplicadas de forma provisional (ver el informe). Sin video completo renderizado.
-  - Evidencia: [003-la-deuda-defraudada/animatic_a2_2026-12-04.md](historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md) · [ep3-a2/hojaA.jpg](historia/out/ep3-a2/hojaA.jpg) · [ep3-a2/hojaB.jpg](historia/out/ep3-a2/hojaB.jpg)
+  - Evidencia: [003-la-deuda-defraudada/animatic_a2_2026-12-04.md](historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md)
 - [x] **Ep. 3 · Música y sonido montados sobre la voz final** `e3-sonido-montaje` — ✅ hecho
   - Entregable: Bloque audio en las 8 escenas, medido con mezcla_audio.
   - Depende de: `e3-voz-v6`
@@ -1099,6 +1101,19 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Pausado: Gerson pidió volver al Ep. 1 el 2026-12-05.
   - Evidencia: [003-la-deuda-defraudada/pendientes_2026-12-05.md](historia/videos/003-la-deuda-defraudada/pendientes_2026-12-05.md)
+- [x] **Ep. 3 · Nivel Ep. 1 y arbitraje visual en todo el episodio** `e3-nivel-ep1` — ✅ hecho
+  - Entregable: Animatic con hojas, cuatro pantallas negras, regla de 16 y barras 100/65 en casillas, actas con las tres preguntas, fe del Escribano y nota de revisión (sin render de video).
+  - Depende de: `e3-auditoria-visual-a1`
+  - Prevista: — · Real: 2026-12-05
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Rama de la sesión, no main. Decisiones para Gerson en la nota (rótulos con corcho, sello de Novoa, color de casillas, PBI y otras).
+  - Evidencia: [003-la-deuda-defraudada/nivel_ep1_aplicado_2026-12-05.md](historia/videos/003-la-deuda-defraudada/nivel_ep1_aplicado_2026-12-05.md) · [003-la-deuda-defraudada/fe_nivel_ep1_2026-12-05.md](historia/videos/003-la-deuda-defraudada/fe_nivel_ep1_2026-12-05.md) · [003-la-deuda-defraudada/escenas.json](historia/videos/003-la-deuda-defraudada/escenas.json)
+- [x] **Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones** `e2-nivel-ep1` — ✅ hecho
+  - Entregable: s02, s08 y s09 regrabadas; animatic con las correcciones de composición (A6, A7, A8, A13, A16); música v3 continua de la biblioteca, voz 20,6-23,7 dB sobre la música, un solo silencio (s03, 2,08 s). Los cuatro arreglos que faltaban (PREG de s00, V_BONO, DUPLICAN, V_CUENTA) aplicados el 5-dic; música v3 con cinco pistas leídas de los WAV de Drive (tajadas, país, la deuda, el hombre y tres velocidades), mismas medidas. Sin escuchar: falta que Gerson la oiga
+  - Depende de: `e2-gancho-v7-cierre`
+  - Prevista: — · Real: 2026-12-05
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md](historia/videos/002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md) · [002-saqueo-patriota/auditoria_composicion_2026-12-05.md](historia/videos/002-saqueo-patriota/auditoria_composicion_2026-12-05.md) · [002-saqueo-patriota/auditoria_nivel_guion_2026-12-05.md](historia/videos/002-saqueo-patriota/auditoria_nivel_guion_2026-12-05.md) · [002-saqueo-patriota/animatic_escenas.py](historia/videos/002-saqueo-patriota/animatic_escenas.py) · [002-saqueo-patriota/fuentes.md](historia/videos/002-saqueo-patriota/fuentes.md) · [002-saqueo-patriota/musica_v3_2026-12-05.md](historia/videos/002-saqueo-patriota/musica_v3_2026-12-05.md) · [002-saqueo-patriota/musica_v3_medidas.json](historia/videos/002-saqueo-patriota/musica_v3_medidas.json) · [002-saqueo-patriota/musica_maestros.json](historia/videos/002-saqueo-patriota/musica_maestros.json)
 
 ## Máquinas
 

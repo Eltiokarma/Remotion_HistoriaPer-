@@ -3732,9 +3732,7 @@
       },
       "bloqueo": null,
       "evidencia": [
-        "historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md",
-        "historia/out/ep3-a2/hojaA.jpg",
-        "historia/out/ep3-a2/hojaB.jpg"
+        "historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md"
       ],
       "tiempo": {
         "humano_min": null,
@@ -3849,6 +3847,34 @@
         "maquina": null
       },
       "nota": "Pausado: Gerson pidió volver al Ep. 1 el 2026-12-05."
+    },
+    {
+      "id": "e3-nivel-ep1",
+      "fase": "e2",
+      "titulo": "Ep. 3 · Nivel Ep. 1 y arbitraje visual en todo el episodio",
+      "entregable": "Animatic con hojas, cuatro pantallas negras, regla de 16 y barras 100/65 en casillas, actas con las tres preguntas, fe del Escribano y nota de revisión (sin render de video).",
+      "estado": "hecho",
+      "depende_de": [
+        "e3-auditoria-visual-a1"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-05",
+        "fin": "2026-12-05"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/nivel_ep1_aplicado_2026-12-05.md",
+        "historia/videos/003-la-deuda-defraudada/fe_nivel_ep1_2026-12-05.md",
+        "historia/videos/003-la-deuda-defraudada/escenas.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Rama de la sesión, no main. Decisiones para Gerson en la nota (rótulos con corcho, sello de Novoa, color de casillas, PBI y otras)."
     },
     {
       "id": "e1-revision-gerson-2026-12-05",
