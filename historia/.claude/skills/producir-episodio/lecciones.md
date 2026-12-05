@@ -259,6 +259,13 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
   centrado bajo su medallón.** El orden visual se arma con una fila y una columna, no pieza por pieza. **[Gerson]** (Ep. 1 G6,
   G8, G12 y G13.)
 
+- **P27. Composición en pantalla por rejilla y por esquema.** Todo plano declara uno de tres esquemas (A simetría sobre 960, B
+  escalones, C asimetría equilibrada por pesos) y alinea sus piezas con texto a los tercios (x 640/1280, y 360/720), al centro
+  (960/540) o a los márgenes (96/1824/140/984) con ±10 % (±64 px en x, ±36 en y). Dos bordes del mismo tipo entre 7 y 48 px son «casi
+  alineados»: se igualan o se separan. Tope: 2 rótulos nuevos, 4 piezas con texto encendidas, 6 visibles; las que sobran se agrupan, se
+  atenúan o pasan a otra hoja del corcho. Rutina de 12 pasos con `rejilla_cuadros.py` y `composicion_comprueba.py`; el Ep. 1 tiene
+  10 rótulos a la vez en la plaza de Lima (s03). **[Gerson]** (5-dic; `videos/COMPOSICION_PANTALLA.md`; Dirección §27.)
+
 ## Movimiento y cámara
 
 - **M1. Nada aparece ni desaparece de golpe:** flechas, mascotas y piezas entran y salen con movimiento o desvanecido. «Las

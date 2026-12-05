@@ -156,6 +156,9 @@ faltan_aplanar = riel_motor.escribe_aplanar(EP)
 # M7 (arbitraje visual): rótulos por ventana de 60 s, visibles y encendidas por cuadro, tomas de mapa y letra chica; son avisos, no bloquean
 import riel_comprueba  # noqa: E402
 AVISOS_EP, MEDIDAS_EP = riel_comprueba.comprobar_episodio(ESC, riel_motor.caja)
+# Composición en pantalla (videos/COMPOSICION_PANTALLA.md): AVISOS, nunca errores; se apagan con --sin-composicion
+import composicion_comprueba  # noqa: E402
+AVISOS_COMP = [] if "--sin-composicion" in sys.argv else composicion_comprueba.comprobar_episodio([(S.s, props, S.fin) for S, props in ESC])[0]
 (AQUI.parent.parent / "out" / "ep3-a1").mkdir(parents=True, exist_ok=True)
 (AQUI.parent.parent / "out" / "ep3-a1" / "constructor.json").write_text(json.dumps({"cuenta": EP.cuenta, "arreglos": EP.arreglos, "avisos": EP.avisos, "errores": EP.errores, "avisos_episodio": AVISOS_EP, "medidas_episodio": MEDIDAS_EP}, ensure_ascii=False, indent=1), encoding="utf-8")
 total = sum(S.fin for S, _ in ESC)
@@ -169,6 +172,10 @@ for a in EP.avisos:
     print("AVISO ·", a)
 for a in AVISOS_EP:
     print("AVISO (M7) ·", a)
+for a in AVISOS_COMP[:15]:
+    print("AVISO ·", a[:260])
+if len(AVISOS_COMP) > 15:
+    print(f"AVISO · composición · … y {len(AVISOS_COMP) - 15} más: python3 scripts/composicion_comprueba.py videos/<video>/escenas.json --todo")
 print("medidas (M7):", json.dumps(MEDIDAS_EP, ensure_ascii=False))
 for a in EP.errores:
     print("ERROR ·", a)

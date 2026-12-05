@@ -167,6 +167,9 @@ video = {
 }
 (AQUI / "escenas.json").write_text(json.dumps(video, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 faltan_aplanar = riel_motor.escribe_aplanar(EP)
+# Composición en pantalla (videos/COMPOSICION_PANTALLA.md): AVISOS, nunca errores; se apagan con --sin-composicion
+import composicion_comprueba  # noqa: E402
+AVISOS_COMP = [] if "--sin-composicion" in sys.argv else composicion_comprueba.comprobar_episodio([(S.s, props, S.fin) for S, props in ESC])[0]
 (AQUI.parent.parent / "out" / "ep1-a6").mkdir(parents=True, exist_ok=True)
 (AQUI.parent.parent / "out" / "ep1-a6" / "constructor.json").write_text(json.dumps({"cuenta": EP.cuenta, "arreglos": EP.arreglos, "avisos": EP.avisos, "errores": EP.errores}, ensure_ascii=False, indent=1), encoding="utf-8")
 total = sum(S.fin for S, _ in ESC)
@@ -178,6 +181,10 @@ for a in (EP.arreglos if "--arreglos" in sys.argv else []):
     print("ARREGLO ·", a)
 for a in EP.avisos:
     print("AVISO ·", a)
+for a in AVISOS_COMP[:15]:
+    print("AVISO ·", a[:260])
+if len(AVISOS_COMP) > 15:
+    print(f"AVISO · composición · … y {len(AVISOS_COMP) - 15} más: python3 scripts/composicion_comprueba.py videos/<video>/escenas.json --todo")
 for a in EP.errores:
     print("ERROR ·", a)
 for m in MASCOTAS:

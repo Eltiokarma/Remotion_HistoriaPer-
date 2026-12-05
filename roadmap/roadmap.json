@@ -3896,7 +3896,9 @@
         "historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05c.md",
         "historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05_HI_aplicada.md",
         "historia/videos/005-la-plata-y-el-mercurio/musica_v3_2026-12-05.md",
-        "historia/musica/BIBLIOTECA.md"
+        "historia/musica/BIBLIOTECA.md",
+        "historia/videos/COMPOSICION_PANTALLA.md",
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_composicion_2026-12-05.md"
       ],
       "tiempo": {
         "humano_min": null,
@@ -3904,7 +3906,7 @@
         "render_s": null,
         "maquina": "contenedor de la sesión"
       },
-      "nota": "Voz nueva de s00, s01, s02 (respiro), s03 y s08. Imagen y música montadas; sin render (Gerson pidió no renderizar todavía). Pendiente de Gerson: silencio de s06, ducking 21–23 dB, corruptela a pantalla negra, escuchar los cruces de música y la ESC 8 completa."
+      "nota": "Voz nueva de s00, s01, s02 (respiro), s03 y s08. Imagen y música montadas; sin render (Gerson pidió no renderizar todavía). Decididos por Gerson: silencio de s06 se queda, ducking 20–24 dB, corruptela en el corcho, ficha antes de «su premio». Reglas de composición en pantalla escritas (manual, rejilla y comprobador de avisos); falta aplicarlas a s00–s03 según la auditoría. Pendiente: escuchar los cruces de música y la ESC 8 completa."
     }
   ]
 }

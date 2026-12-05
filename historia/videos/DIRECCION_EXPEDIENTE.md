@@ -889,6 +889,28 @@ Fuente del método: `005-…/equivalencia_pesos_soles_2026-12-03.md` (Gerson apr
    motor, sus equivalencias pasan por `S.equivale` (con su nota propia en `NOTA_EQUIV`, que habrá que agregar) para que
    rijan las mismas comprobaciones.
 
+## 27. Composición en pantalla: rejilla, esquemas y tope de notas (decidido por Gerson, 2026-12-05)
+
+Gerson, tras ver el Ep. 1: todos los videos «han llegado a sentirse desordenados», sobre todo cuando se satura de notas escritas. Pidió
+una regla de alineación (tercios, el centro, variaciones del 10 %), el uso de los pesos para ubicar el texto, simetría o escalones, y
+que quede en las instrucciones del proyecto. Los números y la rutina están en [`COMPOSICION_PANTALLA.md`](COMPOSICION_PANTALLA.md); aquí,
+lo que vale para el motor y los constructores:
+
+1. **Rejilla**: x = 96, 640, 960, 1280, 1824; y = 140, 360, 540, 720, 984, con bandas de ±64 px en x y ±36 en y (±24 en los márgenes).
+   Una pieza con texto toca una banda por un borde o por el centro. Entre 7 y 48 px de diferencia entre dos bordes del mismo tipo es
+   un error («casi alineados»).
+2. **Un esquema por plano** (A simetría, B escalones, C asimetría equilibrada), declarado y sin mezclar.
+3. **Tope de notas**: 2 rótulos nuevos a la vez (ya vigente), 4 piezas con texto encendidas, 6 visibles. Las que sobran se agrupan,
+   se atenúan o pasan a otra hoja del corcho; toda capa de texto de una ventana declara su `sale`.
+4. **Alineación de lo que queda**: columna común, mismo ancho (±6 px), mismo interlineado, 2–3 tamaños de letra por plano.
+5. **Comprobación**: `scripts/composicion_comprueba.py` (avisos, nunca errores; los constructores de los Ep. 1 y 3 lo corren) y
+   `scripts/rejilla_cuadros.py` sobre las hojas de cuadros. Lo que el programa no ve (el peso, lo que tapa una mascota) se mira.
+6. **Qué precisa o aclara.** §22.2 conserva sus 70 px laterales y sus 1040 abajo como límite duro: 96 y 984 son el objetivo. CLAUDE §5
+   («no más de dos rótulos a la vez») se lee como dos rótulos **nuevos** juntos; en pantalla caben cuatro. §20.16 (alineación de
+   medallones y nombres) queda como caso particular. **Pendiente de Gerson:** si el motor debe pasar los tres esquemas a campo de
+   `escenas.json` (`composicion`) y si el aviso de «casi alineados» sube a error en los episodios nuevos.
+7. **Diagnóstico del Ep. 1** (s00–s03): `005-la-plata-y-el-mercurio/auditoria_composicion_2026-12-05.md`. No se corrige hasta que Gerson decida el orden.
+
 ## Música continua (Gerson, 2026-12-05)
 
 «Todo el video tiene que tener música.» Regla vigente, y deja sin efecto el «ausente» del spotting por estados de la música v2:

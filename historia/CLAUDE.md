@@ -258,11 +258,21 @@ hacia el clímax y no es plana (desviación ≥ 1).
 **Reglas de cuadro.**
 
 - Una idea por cuadro. Si hay que leer, escuchar y mirar algo distinto al mismo tiempo, sobra algo.
-- El texto en pantalla no transcribe la narración: no se escribe la frase. Pero **cada dato clave que dice la voz se escribe en pantalla, corto, cuando se dice**: la persona con su cargo, la fecha, la cifra, el lugar y el concepto nuevo. Así lo pidió Gerson el 2026-11-29, para que el espectador retenga la información, como al comienzo del proyecto con las fichas y las tiras de cartón. Además, la pantalla aporta lo que la voz no dice: la fecha exacta, el nombre completo, la cifra exacta y la cita con su página. No van más de dos rótulos a la vez, y cada uno dura lo que se tarda en leerlo (17 caracteres por segundo). Excepción de la serie: la palabra clave (§1.3).
+- El texto en pantalla no transcribe la narración: no se escribe la frase. Pero **cada dato clave que dice la voz se escribe en pantalla, corto, cuando se dice**: la persona con su cargo, la fecha, la cifra, el lugar y el concepto nuevo. Así lo pidió Gerson el 2026-11-29, para que el espectador retenga la información, como al comienzo del proyecto con las fichas y las tiras de cartón. Además, la pantalla aporta lo que la voz no dice: la fecha exacta, el nombre completo, la cifra exacta y la cita con su página. No entran más de dos rótulos nuevos a la vez ni quedan más de cuatro encendidos en pantalla (§ Composición en pantalla), y cada uno dura lo que se tarda en leerlo (17 caracteres por segundo). Excepción de la serie: la palabra clave (§1.3).
 - El centro con intención (poder, solemnidad); los tercios para tensión y dirección.
 - Aire en la dirección de la mirada o del movimiento.
 - **Paleta por video** en `escenas.json`: tinta (`fondo`), `papel` y tres acentos (`ocre`, `rojo`,
   `verde`). No se sale de ahí sin declarar la excepción.
+
+### Composición en pantalla (Gerson, 2026-12-05)
+
+Todo lo que se muestra se alinea a una rejilla; reglas completas y rutina en [`videos/COMPOSICION_PANTALLA.md`](videos/COMPOSICION_PANTALLA.md).
+
+- **Rejilla de tercios** (1920 × 1080): x = 96 · 640 · 960 · 1280 · 1824; y = 140 · 360 · 540 · 720 · 984. Los cuatro puntos fuertes (640/1280, 360/720). Texto dentro de x 96–1824, y 140–984.
+- **Tolerancia del 10 %**: ±64 px en x, ±36 px en y. Una pieza está alineada si un borde o su centro cae en una banda. Dos bordes del mismo tipo entre 7 y 48 px («casi») son un error: se igualan o se separan.
+- **Un esquema por plano, declarado, sin mezclar**: A simetría sobre 960, B escalones (pasos regulares ±10 %), C asimetría equilibrada por pesos. Masa pesada en un tercio, texto de contrapeso en el opuesto; nunca centro y esquinas a la vez sin razón.
+- **Saturación**: como mucho 2 rótulos nuevos a la vez, 4 piezas con texto encendidas y 6 visibles; 2–3 tamaños de letra. Cuando entra otra, las anteriores se agrupan, se atenúan o salen (nada se borra: pasan a otra hoja del corcho).
+- **Rutina en cada plano**: cuadros → `scripts/rejilla_cuadros.py` → hoja de contactos → `scripts/composicion_comprueba.py` (avisos, nunca errores).
 
 ## 6. Sonido
 

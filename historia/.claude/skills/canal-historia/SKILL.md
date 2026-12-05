@@ -81,6 +81,10 @@ Pasos y comandos en [`procedimiento.md`](procedimiento.md). En corto:
 - Duración y formato contados con ffprobe, no supuestos.
 - El revisor automático no ve todo: solapes, textos equivocados, contenido incorrecto y cambios de
   color con el mismo brillo los ve una persona. Mirar los recortes.
+- **Composición en pantalla** (Gerson, 2026-12-05): antes de dar una escena de episodio por buena, correr la rutina de
+  `videos/COMPOSICION_PANTALLA.md` §6: esquema declarado (A, B o C), cuadros con `scripts/rejilla_cuadros.py`, hoja de contactos y
+  `scripts/composicion_comprueba.py` (avisos). Tope de 2 rótulos nuevos, 4 piezas con texto encendidas y 6 visibles; alineación a
+  tercios, centro y márgenes con ±10 %.
 - Si algo era intermitente, varios renders limpios no lo descartan: decirlo así.
 - Si una afirmación anterior resultó inexacta, corregirla en el informe y en la conversación (pasó
   con el «roce» de las monedas, que era un solape de 39 px).
