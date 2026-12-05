@@ -45,10 +45,6 @@
    "motivo": "las escenas duran lo que dura su voz (s03, s04 y s05 quedan a menos de 10 %); adentro de cada una los planos alternan ventanas largas y piezas cortas"
   },
   {
-   "regla": "estados-musica",
-   "motivo": "animatic: música provisional de la biblioteca del canal, continua (LECCIONES_ANIMATIC, 21)"
-  },
-  {
    "regla": "camara-con-motivo",
    "motivo": "deriva lenta del punto de fuga y del giro en los planos quietos del corcho, para que se sienta la profundidad: decisión de Gerson al aprobar la muestra 20 B (DIRECCION_EXPEDIENTE §19). Es lenta y no compite con la pieza que entra"
   }
@@ -3854,12 +3850,17 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s00-a3.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
-   }
+    "musica": [
+     {
+      "archivo": "s00-m3.mp3",
+      "nivel": 1.0,
+      "desde_s": 0.0,
+      "mezcla": "pista"
+     }
+    ],
+    "duck_db": -22
+   },
+   "estado_musica": "bajo → presente desde la pregunta central → sigue por el corte"
   },
   {
    "id": "s01",
@@ -8184,12 +8185,17 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s01-a3.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
-   }
+    "musica": [
+     {
+      "archivo": "s01-m3.mp3",
+      "nivel": 1.0,
+      "desde_s": 0.0,
+      "mezcla": "pista"
+     }
+    ],
+    "duck_db": -22
+   },
+   "estado_musica": "presente (país nuevo) → bajo → presente en «las dos deudas» y en la cifra → bajo → presente en «el país nació con dos deudas»"
   },
   {
    "id": "s02",
@@ -13105,12 +13111,17 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s02-a3.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
-   }
+    "musica": [
+     {
+      "archivo": "s02-m3.mp3",
+      "nivel": 1.0,
+      "desde_s": 0.0,
+      "mezcla": "pista"
+     }
+    ],
+    "duck_db": -22
+   },
+   "estado_musica": "bajo (mecanismo) → presente en «secuestro» → presente (la deuda) → bajo → presente en «premio» y en «Quiroz le puso un nombre»"
   },
   {
    "id": "s03",
@@ -17832,16 +17843,27 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s03-a3.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15,
+    "musica": [
+     {
+      "archivo": "s03-m3a.mp3",
+      "nivel": 1.0,
+      "desde_s": 0.0,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s03-m3b.mp3",
+      "nivel": 1.0,
+      "desde_s": 79.4,
+      "mezcla": "pista"
+     }
+    ],
+    "duck_db": -22,
     "silencio": {
      "desde_beat": "sil_desde",
      "hasta_beat": "sil_hasta"
     }
-   }
+   },
+   "estado_musica": "bajo (puente) → presente → presente justo antes del silencio (se corta) → bajo (cuenta) al volver"
   },
   {
    "id": "s04",
@@ -24097,12 +24119,17 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s04-a3.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
-   }
+    "musica": [
+     {
+      "archivo": "s04-m3.mp3",
+      "nivel": 1.0,
+      "desde_s": 0.0,
+      "mezcla": "pista"
+     }
+    ],
+    "duck_db": -22
+   },
+   "estado_musica": "bajo (cuenta, vuelve tras el silencio) → presente en el bono y en «setenta y cinco» → bajo en la usura → presente en el Congreso (objeciones)"
   },
   {
    "id": "s05",
@@ -30731,11 +30758,15 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s05-a3.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s05-m3.mp3",
+      "nivel": 1.0,
+      "desde_s": 0.0,
+      "mezcla": "pista"
+     }
+    ],
+    "duck_db": -22
    },
    "voz_respiros": [
     {
@@ -30762,7 +30793,8 @@
      "en": 70.44,
      "dura": 1.0
     }
-   ]
+   ],
+   "estado_musica": "presente (objeciones crece) → presente en «se desplomó la bolsa» → bajo (aprender a medir) → presente en la deuda de Londres → bajo bajo la pregunta"
   },
   {
    "id": "s06",
@@ -37587,12 +37619,17 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s06-a3.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
-   }
+    "musica": [
+     {
+      "archivo": "s06-m3.mp3",
+      "nivel": 1.0,
+      "desde_s": 0.0,
+      "mezcla": "pista"
+     }
+    ],
+    "duck_db": -22
+   },
+   "estado_musica": "presente (pulso del mar) → bajo en el diario de Witt → presente → bajo → presente en la protección del prefecto"
   },
   {
    "id": "s07",
@@ -44244,11 +44281,15 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s07-a3.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s07-m3.mp3",
+      "nivel": 1.0,
+      "desde_s": 0.0,
+      "mezcla": "pista"
+     }
+    ],
+    "duck_db": -22
    },
    "voz_respiros": [
     {
@@ -44275,7 +44316,8 @@
      "en": 72.32,
      "dura": 0.8
     }
-   ]
+   ],
+   "estado_musica": "presente (capas) → protagonista en los respiros → presente (pulsos) → bajo (Vidal) → presente"
   },
   {
    "id": "s08",
@@ -51650,18 +51692,23 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s08-a3.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
+    "musica": [
+     {
+      "archivo": "s08-m3.mp3",
+      "nivel": 1.0,
+      "desde_s": 0.0,
+      "mezcla": "pista"
+     }
+    ],
+    "duck_db": -22
    },
    "voz_respiros": [
     {
      "en": 89.76,
      "dura": 3.2
     }
-   ]
+   ],
+   "estado_musica": "presente (seria) → presente en «el uno por ciento al mes» → bajo → bajo (cama) → presente en el diplomático y en «el guano se gastaba antes de venderse»"
   },
   {
    "id": "s09",
@@ -62407,12 +62454,23 @@
     }
    },
    "audio": {
-    "musica": {
-     "archivo": "s09-a3.mp3",
-     "nivel": 0.34
-    },
-    "duck_db": -15
-   }
+    "musica": [
+     {
+      "archivo": "s09-m3a.mp3",
+      "nivel": 1.0,
+      "desde_s": 0.0,
+      "mezcla": "pista"
+     },
+     {
+      "archivo": "s09-m3b.mp3",
+      "nivel": 1.0,
+      "desde_s": 93.1,
+      "mezcla": "pista"
+     }
+    ],
+    "duck_db": -22
+   },
+   "estado_musica": "bajo → presente → bajo (cuenta de Quiroz) → presente en la última pregunta → bajo → presente → tema protagonista hasta el final"
   }
  ]
 }

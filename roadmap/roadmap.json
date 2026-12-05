@@ -3913,7 +3913,7 @@
       "id": "e2-nivel-ep1",
       "fase": "e2",
       "titulo": "Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones",
-      "entregable": "s02, s08 y s09 regrabadas; animatic con las correcciones de composición (A6, A7, A8, A13, A16); música continua con ducking de 20-24 dB pendiente del agente de música",
+      "entregable": "s02, s08 y s09 regrabadas; animatic con las correcciones de composición (A6, A7, A8, A13, A16); música v3 continua de la biblioteca, voz 20,6-23,7 dB sobre la música, un solo silencio (s03, 2,08 s). Quedan del informe de composición: DUPLICAN, V_BONO, V_CUENTA y PREG de s00",
       "estado": "en_curso",
       "depende_de": [
         "e2-gancho-v7-cierre"
@@ -3929,7 +3929,9 @@
         "historia/videos/002-saqueo-patriota/auditoria_composicion_2026-12-05.md",
         "historia/videos/002-saqueo-patriota/auditoria_nivel_guion_2026-12-05.md",
         "historia/videos/002-saqueo-patriota/animatic_escenas.py",
-        "historia/videos/002-saqueo-patriota/fuentes.md"
+        "historia/videos/002-saqueo-patriota/fuentes.md",
+        "historia/videos/002-saqueo-patriota/musica_v3_2026-12-05.md",
+        "historia/videos/002-saqueo-patriota/musica_v3_medidas.json"
       ],
       "tiempo": {
         "humano_min": null,
