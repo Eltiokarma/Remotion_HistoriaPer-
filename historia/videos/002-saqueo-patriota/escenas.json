@@ -1838,7 +1838,7 @@
       "en": 12.82,
       "dura": 1.3,
       "x": 10048,
-      "y": 820,
+      "y": 809,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_BANCO, PREG"
@@ -2938,7 +2938,7 @@
       "id": "PREG",
       "tipo": "ficha",
       "x": 10405,
-      "y": 730,
+      "y": 708,
       "ancho": 470,
       "en": 13.32,
       "titulo": "¿CUÁN ENDEUDADO NACE UN PAÍS QUE ACABA DE INDEPENDIZARSE?",
@@ -6980,7 +6980,7 @@
       "id": "PREG",
       "tipo": "ficha",
       "x": 10405,
-      "y": 730,
+      "y": 708,
       "ancho": 470,
       "en": -1,
       "titulo": "¿CUÁN ENDEUDADO NACE UN PAÍS QUE ACABA DE INDEPENDIZARSE?",
@@ -10084,7 +10084,7 @@
      {
       "en": 96.71,
       "dura": 0.95,
-      "x": 9105,
+      "x": 9110,
       "y": 1908,
       "escala": 0.804,
       "peso": "pesado",
@@ -10102,7 +10102,7 @@
      {
       "en": 106.56,
       "dura": 1.3,
-      "x": 9834,
+      "x": 9840,
       "y": 1698,
       "escala": 1.24,
       "peso": "solemne",
@@ -11273,7 +11273,7 @@
       "id": "PREG",
       "tipo": "ficha",
       "x": 10405,
-      "y": 730,
+      "y": 708,
       "ancho": 470,
       "en": -1,
       "titulo": "¿CUÁN ENDEUDADO NACE UN PAÍS QUE ACABA DE INDEPENDIZARSE?",
@@ -11681,7 +11681,7 @@
       "id": "VECINOS",
       "tipo": "ficha",
       "x": 7700,
-      "y": 1510,
+      "y": 1535,
       "ancho": 380,
       "en": 22.42,
       "titulo": "PERUANOS INDIGNADOS",
@@ -12315,7 +12315,7 @@
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
-      "y": 1860,
+      "y": 1882,
       "ancho": 380,
       "en": 85.37,
       "titulo": "OFICIALES PREMIADOS",
@@ -12379,7 +12379,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 9270,
+      "x": 9281,
       "y": 1550,
       "ancho": 200,
       "en": 97.46,
@@ -12710,11 +12710,11 @@
      {
       "de": [
        7494,
-       1515
+       1535
       ],
       "a": [
        6735,
-       1532
+       1535
       ],
       "tipo": "denuncia",
       "texto": "",
@@ -12752,12 +12752,12 @@
      },
      {
       "de": [
-       9199,
-       1970
+       9189,
+       1992
       ],
       "a": [
        8915,
-       2163
+       2168
       ],
       "tipo": "flujo",
       "texto": "",
@@ -14906,7 +14906,7 @@
      ]
     },
     "inicio": {
-     "x": 9834,
+     "x": 9840,
      "y": 1698,
      "escala": 1.24
     },
@@ -14915,7 +14915,7 @@
       "en": 0.64,
       "dura": 2.4,
       "x": 12757,
-      "y": 1533,
+      "y": 1565,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1821 a 1824: el salto se recorre",
@@ -14926,7 +14926,7 @@
       "en": 12.09,
       "dura": 0.95,
       "x": 12441,
-      "y": 1535,
+      "y": 1567,
       "escala": 1.194,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: BOLIVAR, CARTA_TUDOR"
@@ -14935,7 +14935,7 @@
       "en": 25.57,
       "dura": 1.25,
       "x": 12460,
-      "y": 1974.0,
+      "y": 2024.0,
       "escala": 3.243,
       "peso": "pesado",
       "motivo": "entra en la foto «EL CALLAO · 1824-1825», que cobra vida (transición 1)"
@@ -16576,7 +16576,7 @@
       "id": "VECINOS",
       "tipo": "ficha",
       "x": 7700,
-      "y": 1510,
+      "y": 1535,
       "ancho": 380,
       "en": -1,
       "titulo": "PERUANOS INDIGNADOS",
@@ -16738,7 +16738,7 @@
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
-      "y": 1860,
+      "y": 1882,
       "ancho": 380,
       "en": -1,
       "titulo": "OFICIALES PREMIADOS",
@@ -16791,7 +16791,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 9270,
+      "x": 9281,
       "y": 1550,
       "ancho": 200,
       "en": -1,
@@ -16875,7 +16875,7 @@
       "id": "TUDOR",
       "tipo": "foto",
       "x": 12473,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": 2.84,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tudor.png",
@@ -16922,10 +16922,6 @@
       "atenua": [
        [
         12.09,
-        33.68
-       ],
-       [
-        51.15,
         90.46
        ]
       ]
@@ -16945,7 +16941,7 @@
       "ref": "Q, P. 135 Y N. 18",
       "atenua": [
        [
-        51.15,
+        33.68,
         90.46
        ]
       ]
@@ -16954,7 +16950,7 @@
       "id": "BOLIVAR",
       "tipo": "foto",
       "x": 11840,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": 12.84,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
@@ -17015,7 +17011,7 @@
       "id": "V_CALLAO",
       "tipo": "ventana",
       "x": 12460,
-      "y": 1990,
+      "y": 2040,
       "ancho": 620,
       "en": 25.07,
       "pie": "EL CALLAO · 1824-1825",
@@ -17453,11 +17449,11 @@
      {
       "de": [
        7494,
-       1515
+       1535
       ],
       "a": [
        6735,
-       1532
+       1535
       ],
       "tipo": "denuncia",
       "texto": "",
@@ -17485,12 +17481,12 @@
      },
      {
       "de": [
-       9199,
-       1970
+       9189,
+       1992
       ],
       "a": [
        8915,
-       2163
+       2168
       ],
       "tipo": "flujo",
       "texto": "",
@@ -17502,11 +17498,11 @@
      {
       "de": [
        14614,
-       1521
+       1523
       ],
       "a": [
        11975,
-       1535
+       1565
       ],
       "tipo": "dinero",
       "texto": "",
@@ -19674,7 +19670,7 @@
       "en": 67.89,
       "dura": 0.95,
       "x": 11354,
-      "y": 919,
+      "y": 959,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: IMPROPIOS"
@@ -21013,10 +21009,6 @@
       "atenua": [
        [
         -1,
-        64.26
-       ],
-       [
-        67.89,
         100.27
        ]
       ]
@@ -21371,7 +21363,7 @@
       "id": "VECINOS",
       "tipo": "ficha",
       "x": 7700,
-      "y": 1510,
+      "y": 1535,
       "ancho": 380,
       "en": -1,
       "titulo": "PERUANOS INDIGNADOS",
@@ -21533,7 +21525,7 @@
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
-      "y": 1860,
+      "y": 1882,
       "ancho": 380,
       "en": -1,
       "titulo": "OFICIALES PREMIADOS",
@@ -21586,7 +21578,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 9270,
+      "x": 9281,
       "y": 1550,
       "ancho": 200,
       "en": -1,
@@ -21615,6 +21607,10 @@
       "atenua": [
        [
         -1,
+        64.26
+       ],
+       [
+        67.89,
         100.27
        ]
       ]
@@ -21671,7 +21667,7 @@
       "id": "TUDOR",
       "tipo": "foto",
       "x": 12473,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tudor.png",
@@ -21724,7 +21720,7 @@
       "id": "BOLIVAR",
       "tipo": "foto",
       "x": 11840,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
@@ -21763,7 +21759,7 @@
       "id": "V_CALLAO",
       "tipo": "ventana",
       "x": 12460,
-      "y": 1990,
+      "y": 2040,
       "ancho": 620,
       "en": -1,
       "pie": "EL CALLAO · 1824-1825",
@@ -22573,7 +22569,7 @@
       "id": "CONGRESO23",
       "tipo": "ficha",
       "x": 9920,
-      "y": 1510,
+      "y": 1535,
       "ancho": 340,
       "en": 75.62,
       "titulo": "EL CONGRESO · 1823",
@@ -22739,11 +22735,11 @@
      {
       "de": [
        7494,
-       1515
+       1535
       ],
       "a": [
        6735,
-       1532
+       1535
       ],
       "tipo": "denuncia",
       "texto": "",
@@ -22771,12 +22767,12 @@
      },
      {
       "de": [
-       9199,
-       1970
+       9189,
+       1992
       ],
       "a": [
        8915,
-       2163
+       2168
       ],
       "tipo": "flujo",
       "texto": "",
@@ -22788,11 +22784,11 @@
      {
       "de": [
        14614,
-       1521
+       1523
       ],
       "a": [
        11975,
-       1535
+       1565
       ],
       "tipo": "dinero",
       "texto": "",
@@ -22863,11 +22859,11 @@
      {
       "de": [
        10106,
-       1520
+       1535
       ],
       "a": [
        10245,
-       1528
+       1535
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -25938,7 +25934,7 @@
      {
       "en": 48.86,
       "dura": 1.3,
-      "x": 15862,
+      "x": 15868,
       "y": 923,
       "escala": 1.3,
       "peso": "solemne",
@@ -27732,7 +27728,7 @@
       "id": "VECINOS",
       "tipo": "ficha",
       "x": 7700,
-      "y": 1510,
+      "y": 1535,
       "ancho": 380,
       "en": -1,
       "titulo": "PERUANOS INDIGNADOS",
@@ -27894,7 +27890,7 @@
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
-      "y": 1860,
+      "y": 1882,
       "ancho": 380,
       "en": -1,
       "titulo": "OFICIALES PREMIADOS",
@@ -27947,7 +27943,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 9270,
+      "x": 9281,
       "y": 1550,
       "ancho": 200,
       "en": -1,
@@ -27984,7 +27980,7 @@
       "id": "TUDOR",
       "tipo": "foto",
       "x": 12473,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tudor.png",
@@ -28037,7 +28033,7 @@
       "id": "BOLIVAR",
       "tipo": "foto",
       "x": 11840,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
@@ -28076,7 +28072,7 @@
       "id": "V_CALLAO",
       "tipo": "ventana",
       "x": 12460,
-      "y": 1990,
+      "y": 2040,
       "ancho": 620,
       "en": -1,
       "pie": "EL CALLAO · 1824-1825",
@@ -28577,7 +28573,7 @@
       "id": "CONGRESO23",
       "tipo": "ficha",
       "x": 9920,
-      "y": 1510,
+      "y": 1535,
       "ancho": 340,
       "en": -1,
       "titulo": "EL CONGRESO · 1823",
@@ -29065,8 +29061,8 @@
      {
       "id": "OLMEDO",
       "tipo": "ficha",
-      "x": 16067,
-      "y": 740,
+      "x": 16078,
+      "y": 752,
       "ancho": 400,
       "en": 50.21,
       "titulo": "OLMEDO Y PAREDES",
@@ -29246,11 +29242,11 @@
      {
       "de": [
        7494,
-       1515
+       1535
       ],
       "a": [
        6735,
-       1532
+       1535
       ],
       "tipo": "denuncia",
       "texto": "",
@@ -29278,12 +29274,12 @@
      },
      {
       "de": [
-       9199,
-       1970
+       9189,
+       1992
       ],
       "a": [
        8915,
-       2163
+       2168
       ],
       "tipo": "flujo",
       "texto": "",
@@ -29295,11 +29291,11 @@
      {
       "de": [
        14614,
-       1521
+       1523
       ],
       "a": [
        11975,
-       1535
+       1565
       ],
       "tipo": "dinero",
       "texto": "",
@@ -29360,11 +29356,11 @@
      {
       "de": [
        10106,
-       1520
+       1535
       ],
       "a": [
        10245,
-       1528
+       1535
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -29419,11 +29415,11 @@
      },
      {
       "de": [
-       16183,
-       646
+       16178,
+       658
       ],
       "a": [
-       16181,
+       16189,
        648
       ],
       "tipo": "deuda",
@@ -32604,36 +32600,36 @@
      {
       "en": 80.03,
       "dura": 0.95,
-      "x": 17510,
+      "x": 17506,
       "y": 1651,
-      "escala": 1.109,
+      "escala": 1.104,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PREFECTO, BARRERE"
      },
      {
       "en": 85.31,
       "dura": 0.95,
-      "x": 17510,
+      "x": 17506,
       "y": 1649,
-      "escala": 1.109,
+      "escala": 1.104,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: LF_MANOSO, PREFECTO, BARRERE"
      },
      {
       "en": 88.51,
       "dura": 0.95,
-      "x": 17510,
+      "x": 17506,
       "y": 1766,
       "escala": 1.046,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: FORTUNA, PREFECTO, BARRERE"
      },
      {
-      "en": 90.46,
-      "dura": 2.62,
-      "x": 10703,
-      "y": 1191,
-      "escala": 0.681,
+      "en": 90.6,
+      "dura": 2.48,
+      "x": 11048,
+      "y": 1290,
+      "escala": 1.001,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1828 a 1823: el salto se recorre",
       "viaje": -14,
@@ -32651,9 +32647,9 @@
      {
       "en": 102.73,
       "dura": 2.55,
-      "x": 17510,
+      "x": 17506,
       "y": 1736,
-      "escala": 1.109,
+      "escala": 1.104,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1823 a 1828: el salto se recorre",
       "viaje": 14,
@@ -32760,8 +32756,8 @@
        "peso": "pesado"
       },
       {
-       "en": 90.46,
-       "dura": 2.62,
+       "en": 90.6,
+       "dura": 2.48,
        "ano": 1823,
        "peso": "solemne"
       },
@@ -34526,7 +34522,7 @@
       "id": "VECINOS",
       "tipo": "ficha",
       "x": 7700,
-      "y": 1510,
+      "y": 1535,
       "ancho": 380,
       "en": -1,
       "titulo": "PERUANOS INDIGNADOS",
@@ -34688,7 +34684,7 @@
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
-      "y": 1860,
+      "y": 1882,
       "ancho": 380,
       "en": -1,
       "titulo": "OFICIALES PREMIADOS",
@@ -34741,7 +34737,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 9270,
+      "x": 9281,
       "y": 1550,
       "ancho": 200,
       "en": -1,
@@ -34778,7 +34774,7 @@
       "id": "TUDOR",
       "tipo": "foto",
       "x": 12473,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tudor.png",
@@ -34831,7 +34827,7 @@
       "id": "BOLIVAR",
       "tipo": "foto",
       "x": 11840,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
@@ -34870,7 +34866,7 @@
       "id": "V_CALLAO",
       "tipo": "ventana",
       "x": 12460,
-      "y": 1990,
+      "y": 2040,
       "ancho": 620,
       "en": -1,
       "pie": "EL CALLAO · 1824-1825",
@@ -35239,6 +35235,10 @@
       "atenua": [
        [
         -1,
+        90.6
+       ],
+       [
+        93.3,
         112.6
        ]
       ]
@@ -35278,10 +35278,6 @@
       "atenua": [
        [
         -1,
-        90.46
-       ],
-       [
-        93.3,
         112.6
        ]
       ]
@@ -35301,7 +35297,7 @@
       "atenua": [
        [
         -1,
-        90.46
+        90.6
        ],
        [
         93.3,
@@ -35313,7 +35309,7 @@
       "id": "CONGRESO23",
       "tipo": "ficha",
       "x": 9920,
-      "y": 1510,
+      "y": 1535,
       "ancho": 340,
       "en": -1,
       "titulo": "EL CONGRESO · 1823",
@@ -35325,10 +35321,6 @@
       "atenua": [
        [
         -1,
-        90.46
-       ],
-       [
-        93.3,
         112.6
        ]
       ]
@@ -35349,7 +35341,7 @@
       "atenua": [
        [
         -1,
-        90.46
+        90.6
        ],
        [
         102.73,
@@ -35407,7 +35399,7 @@
       "atenua": [
        [
         -1,
-        90.46
+        90.6
        ],
        [
         102.73,
@@ -35573,8 +35565,8 @@
      {
       "id": "OLMEDO",
       "tipo": "ficha",
-      "x": 16067,
-      "y": 740,
+      "x": 16078,
+      "y": 752,
       "ancho": 400,
       "en": -1,
       "titulo": "OLMEDO Y PAREDES",
@@ -36300,7 +36292,7 @@
      {
       "id": "PREFECTO",
       "tipo": "tira",
-      "x": 17060,
+      "x": 17053,
       "y": 1880,
       "ancho": 300,
       "en": 80.78,
@@ -36313,7 +36305,7 @@
       "filete": "#b3261e",
       "atenua": [
        [
-        90.46,
+        90.6,
         102.73
        ]
       ]
@@ -36397,7 +36389,7 @@
      {
       "id": "LEY_ADUANA",
       "tipo": "ficha",
-      "x": 17620,
+      "x": 17600,
       "y": 1974,
       "ancho": 400,
       "en": 105.08,
@@ -36528,11 +36520,11 @@
      {
       "de": [
        7494,
-       1515
+       1535
       ],
       "a": [
        6735,
-       1532
+       1535
       ],
       "tipo": "denuncia",
       "texto": "",
@@ -36560,12 +36552,12 @@
      },
      {
       "de": [
-       9199,
-       1970
+       9189,
+       1992
       ],
       "a": [
        8915,
-       2163
+       2168
       ],
       "tipo": "flujo",
       "texto": "",
@@ -36577,11 +36569,11 @@
      {
       "de": [
        14614,
-       1521
+       1523
       ],
       "a": [
        11975,
-       1535
+       1565
       ],
       "tipo": "dinero",
       "texto": "",
@@ -36642,11 +36634,11 @@
      {
       "de": [
        10106,
-       1520
+       1535
       ],
       "a": [
        10245,
-       1528
+       1535
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -36691,11 +36683,11 @@
      },
      {
       "de": [
-       16183,
-       646
+       16178,
+       658
       ],
       "a": [
-       16181,
+       16189,
        648
       ],
       "tipo": "deuda",
@@ -39274,9 +39266,9 @@
      ]
     },
     "inicio": {
-     "x": 17510,
+     "x": 17506,
      "y": 1736,
-     "escala": 1.109
+     "escala": 1.104
     },
     "tomas": [
      {
@@ -39349,8 +39341,8 @@
       "en": 40.76,
       "dura": 4.16,
       "x": 21776,
-      "y": 1769,
-      "escala": 1.048,
+      "y": 1766,
+      "escala": 1.041,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1824 a 1841: el salto se recorre",
       "viaje": 14,
@@ -39360,7 +39352,7 @@
       "en": 44.92,
       "dura": 1.0,
       "x": 21743,
-      "y": 1770,
+      "y": 1767,
       "escala": 1.0,
       "peso": "pesado",
       "motivo": "vuelve de Londres a 1840 por el riel: el antiguo socio del banquero, ahora con el contrato"
@@ -39387,7 +39379,7 @@
       "en": 67.61,
       "dura": 0.95,
       "x": 22593,
-      "y": 1772,
+      "y": 1769,
       "escala": 0.934,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: SOBRE, G50, QUIROS"
@@ -39396,8 +39388,8 @@
       "en": 71.65,
       "dura": 0.95,
       "x": 22536,
-      "y": 1769,
-      "escala": 1.048,
+      "y": 1766,
+      "escala": 1.041,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: VIDAL, ERARIO40, SOCIOS"
      },
@@ -39414,7 +39406,7 @@
       "en": 84.34,
       "dura": 1.2,
       "x": 21743,
-      "y": 1770,
+      "y": 1767,
       "escala": 1.0,
       "peso": "solemne",
       "motivo": "«entonces»: el contrato, la sociedad y el antiguo socio, juntos"
@@ -41322,7 +41314,7 @@
       "id": "VECINOS",
       "tipo": "ficha",
       "x": 7700,
-      "y": 1510,
+      "y": 1535,
       "ancho": 380,
       "en": -1,
       "titulo": "PERUANOS INDIGNADOS",
@@ -41484,7 +41476,7 @@
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
-      "y": 1860,
+      "y": 1882,
       "ancho": 380,
       "en": -1,
       "titulo": "OFICIALES PREMIADOS",
@@ -41537,7 +41529,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 9270,
+      "x": 9281,
       "y": 1550,
       "ancho": 200,
       "en": -1,
@@ -41574,7 +41566,7 @@
       "id": "TUDOR",
       "tipo": "foto",
       "x": 12473,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tudor.png",
@@ -41627,7 +41619,7 @@
       "id": "BOLIVAR",
       "tipo": "foto",
       "x": 11840,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
@@ -41666,7 +41658,7 @@
       "id": "V_CALLAO",
       "tipo": "ventana",
       "x": 12460,
-      "y": 1990,
+      "y": 2040,
       "ancho": 620,
       "en": -1,
       "pie": "EL CALLAO · 1824-1825",
@@ -42093,7 +42085,7 @@
       "id": "CONGRESO23",
       "tipo": "ficha",
       "x": 9920,
-      "y": 1510,
+      "y": 1535,
       "ancho": 340,
       "en": -1,
       "titulo": "EL CONGRESO · 1823",
@@ -42340,8 +42332,8 @@
      {
       "id": "OLMEDO",
       "tipo": "ficha",
-      "x": 16067,
-      "y": 740,
+      "x": 16078,
+      "y": 752,
       "ancho": 400,
       "en": -1,
       "titulo": "OLMEDO Y PAREDES",
@@ -42724,7 +42716,7 @@
      {
       "id": "PREFECTO",
       "tipo": "tira",
-      "x": 17060,
+      "x": 17053,
       "y": 1880,
       "ancho": 300,
       "en": -1,
@@ -42823,7 +42815,7 @@
      {
       "id": "LEY_ADUANA",
       "tipo": "ficha",
-      "x": 17620,
+      "x": 17600,
       "y": 1974,
       "ancho": 400,
       "en": -1,
@@ -43203,7 +43195,7 @@
       "id": "QUIROS",
       "tipo": "foto",
       "x": 22093,
-      "y": 1550,
+      "y": 1544,
       "ancho": 200,
       "en": 44.72,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-quiros.png",
@@ -43254,7 +43246,7 @@
       "id": "PICKETT",
       "tipo": "foto",
       "x": 22753,
-      "y": 1800,
+      "y": 1783,
       "ancho": 200,
       "en": 55.74,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-pickett.png",
@@ -43302,7 +43294,7 @@
       "id": "G50",
       "tipo": "ficha",
       "x": 23313,
-      "y": 1510,
+      "y": 1529,
       "ancho": 380,
       "en": 59.48,
       "titulo": "GANANCIA NETA: ≥ 50 %",
@@ -43534,11 +43526,11 @@
      {
       "de": [
        7494,
-       1515
+       1535
       ],
       "a": [
        6735,
-       1532
+       1535
       ],
       "tipo": "denuncia",
       "texto": "",
@@ -43566,12 +43558,12 @@
      },
      {
       "de": [
-       9199,
-       1970
+       9189,
+       1992
       ],
       "a": [
        8915,
-       2163
+       2168
       ],
       "tipo": "flujo",
       "texto": "",
@@ -43583,11 +43575,11 @@
      {
       "de": [
        14614,
-       1521
+       1523
       ],
       "a": [
        11975,
-       1535
+       1565
       ],
       "tipo": "dinero",
       "texto": "",
@@ -43648,11 +43640,11 @@
      {
       "de": [
        10106,
-       1520
+       1535
       ],
       "a": [
        10245,
-       1528
+       1535
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -43697,11 +43689,11 @@
      },
      {
       "de": [
-       16183,
-       646
+       16178,
+       658
       ],
       "a": [
-       16181,
+       16189,
        648
       ],
       "tipo": "deuda",
@@ -45919,7 +45911,7 @@
     },
     "inicio": {
      "x": 21743,
-     "y": 1770,
+     "y": 1767,
      "escala": 1.0
     },
     "tomas": [
@@ -45947,7 +45939,7 @@
       "en": 36.22,
       "dura": 1.3,
       "x": 23236,
-      "y": 1820,
+      "y": 1817,
       "escala": 0.678,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CONSIG, SOBORNAR, ERARIO40"
@@ -47972,7 +47964,7 @@
       "id": "VECINOS",
       "tipo": "ficha",
       "x": 7700,
-      "y": 1510,
+      "y": 1535,
       "ancho": 380,
       "en": -1,
       "titulo": "PERUANOS INDIGNADOS",
@@ -48134,7 +48126,7 @@
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
-      "y": 1860,
+      "y": 1882,
       "ancho": 380,
       "en": -1,
       "titulo": "OFICIALES PREMIADOS",
@@ -48187,7 +48179,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 9270,
+      "x": 9281,
       "y": 1550,
       "ancho": 200,
       "en": -1,
@@ -48224,7 +48216,7 @@
       "id": "TUDOR",
       "tipo": "foto",
       "x": 12473,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tudor.png",
@@ -48277,7 +48269,7 @@
       "id": "BOLIVAR",
       "tipo": "foto",
       "x": 11840,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
@@ -48316,7 +48308,7 @@
       "id": "V_CALLAO",
       "tipo": "ventana",
       "x": 12460,
-      "y": 1990,
+      "y": 2040,
       "ancho": 620,
       "en": -1,
       "pie": "EL CALLAO · 1824-1825",
@@ -48739,7 +48731,7 @@
       "id": "CONGRESO23",
       "tipo": "ficha",
       "x": 9920,
-      "y": 1510,
+      "y": 1535,
       "ancho": 340,
       "en": -1,
       "titulo": "EL CONGRESO · 1823",
@@ -48986,8 +48978,8 @@
      {
       "id": "OLMEDO",
       "tipo": "ficha",
-      "x": 16067,
-      "y": 740,
+      "x": 16078,
+      "y": 752,
       "ancho": 400,
       "en": -1,
       "titulo": "OLMEDO Y PAREDES",
@@ -49370,7 +49362,7 @@
      {
       "id": "PREFECTO",
       "tipo": "tira",
-      "x": 17060,
+      "x": 17053,
       "y": 1880,
       "ancho": 300,
       "en": -1,
@@ -49469,7 +49461,7 @@
      {
       "id": "LEY_ADUANA",
       "tipo": "ficha",
-      "x": 17620,
+      "x": 17600,
       "y": 1974,
       "ancho": 400,
       "en": -1,
@@ -49638,7 +49630,7 @@
       "id": "QUIROS",
       "tipo": "foto",
       "x": 22093,
-      "y": 1550,
+      "y": 1544,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-quiros.png",
@@ -50451,11 +50443,11 @@
      {
       "de": [
        7494,
-       1515
+       1535
       ],
       "a": [
        6735,
-       1532
+       1535
       ],
       "tipo": "denuncia",
       "texto": "",
@@ -50483,12 +50475,12 @@
      },
      {
       "de": [
-       9199,
-       1970
+       9189,
+       1992
       ],
       "a": [
        8915,
-       2163
+       2168
       ],
       "tipo": "flujo",
       "texto": "",
@@ -50500,11 +50492,11 @@
      {
       "de": [
        14614,
-       1521
+       1523
       ],
       "a": [
        11975,
-       1535
+       1565
       ],
       "tipo": "dinero",
       "texto": "",
@@ -50565,11 +50557,11 @@
      {
       "de": [
        10106,
-       1520
+       1535
       ],
       "a": [
        10245,
-       1528
+       1535
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -50614,11 +50606,11 @@
      },
      {
       "de": [
-       16183,
-       646
+       16178,
+       658
       ],
       "a": [
-       16181,
+       16189,
        648
       ],
       "tipo": "deuda",
@@ -53336,11 +53328,11 @@
      {
       "en": 115.77,
       "dura": 0.95,
-      "x": 18165,
-      "y": 1738,
-      "escala": 1.124,
+      "x": 18537,
+      "y": 1668,
+      "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: LAFUENTE31, BARRERE, LEY_ADUANA"
+      "motivo": "va a lo que nombra la voz: LAFUENTE31, BARRERE"
      },
      {
       "en": 122.21,
@@ -53363,9 +53355,9 @@
      {
       "en": 124.32,
       "dura": 2.62,
-      "x": 25872,
+      "x": 25868,
       "y": 1697,
-      "escala": 1.122,
+      "escala": 1.116,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1831 a 1843: el salto se recorre",
       "viaje": 14,
@@ -53404,7 +53396,7 @@
       "en": 151.06,
       "dura": 0.9,
       "x": 17008,
-      "y": 1800,
+      "y": 1824,
       "escala": 0.748,
       "peso": "pesado",
       "motivo": "respiro: La Mar, la hacienda devuelta y, al lado, la coda del gato"
@@ -53424,7 +53416,7 @@
       "en": 172.39,
       "dura": 0.95,
       "x": 27660,
-      "y": 1290,
+      "y": 1235,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: NORECON, ARREGLADO"
@@ -53432,11 +53424,11 @@
      {
       "en": 177.91,
       "dura": 0.95,
-      "x": 26740,
-      "y": 1638,
-      "escala": 1.164,
+      "x": 27352,
+      "y": 1620,
+      "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: RECL0, NORECON, V_CLAY"
+      "motivo": "va a lo que nombra la voz: RECL0, NORECON"
      },
      {
       "en": 184.01,
@@ -55665,7 +55657,7 @@
       "id": "VECINOS",
       "tipo": "ficha",
       "x": 7700,
-      "y": 1510,
+      "y": 1535,
       "ancho": 380,
       "en": -1,
       "titulo": "PERUANOS INDIGNADOS",
@@ -55827,7 +55819,7 @@
       "id": "OFICIALES",
       "tipo": "ficha",
       "x": 9360,
-      "y": 1860,
+      "y": 1882,
       "ancho": 380,
       "en": -1,
       "titulo": "OFICIALES PREMIADOS",
@@ -55884,7 +55876,7 @@
      {
       "id": "COCHRANE",
       "tipo": "foto",
-      "x": 9270,
+      "x": 9281,
       "y": 1550,
       "ancho": 200,
       "en": -1,
@@ -55921,7 +55913,7 @@
       "id": "TUDOR",
       "tipo": "foto",
       "x": 12473,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-tudor.png",
@@ -55974,7 +55966,7 @@
       "id": "BOLIVAR",
       "tipo": "foto",
       "x": 11840,
-      "y": 1550,
+      "y": 1582,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-bolivar.png",
@@ -56013,7 +56005,7 @@
       "id": "V_CALLAO",
       "tipo": "ventana",
       "x": 12460,
-      "y": 1990,
+      "y": 2040,
       "ancho": 620,
       "en": -1,
       "pie": "EL CALLAO · 1824-1825",
@@ -56448,7 +56440,7 @@
       "id": "CONGRESO23",
       "tipo": "ficha",
       "x": 9920,
-      "y": 1510,
+      "y": 1535,
       "ancho": 340,
       "en": -1,
       "titulo": "EL CONGRESO · 1823",
@@ -56699,8 +56691,8 @@
      {
       "id": "OLMEDO",
       "tipo": "ficha",
-      "x": 16067,
-      "y": 740,
+      "x": 16078,
+      "y": 752,
       "ancho": 400,
       "en": -1,
       "titulo": "OLMEDO Y PAREDES",
@@ -57092,7 +57084,7 @@
      {
       "id": "PREFECTO",
       "tipo": "tira",
-      "x": 17060,
+      "x": 17053,
       "y": 1880,
       "ancho": 300,
       "en": -1,
@@ -57199,7 +57191,7 @@
      {
       "id": "LEY_ADUANA",
       "tipo": "ficha",
-      "x": 17620,
+      "x": 17600,
       "y": 1974,
       "ancho": 400,
       "en": -1,
@@ -57218,10 +57210,6 @@
       "atenua": [
        [
         -1,
-        115.77
-       ],
-       [
-        122.21,
         213.01
        ]
       ]
@@ -57373,7 +57361,7 @@
       "id": "QUIROS",
       "tipo": "foto",
       "x": 22093,
-      "y": 1550,
+      "y": 1544,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-quiros.png",
@@ -57627,10 +57615,6 @@
        ],
        [
         134.68,
-        177.91
-       ],
-       [
-        184.01,
         213.01
        ]
       ]
@@ -58214,7 +58198,6 @@
        "en": 120.52
       },
       "origen": 2048,
-      "selloAncho": 0.936,
       "atenua": [
        [
         130.28,
@@ -58271,7 +58254,7 @@
      {
       "id": "SOSPECHA",
       "tipo": "tira",
-      "x": 25380,
+      "x": 25372,
       "y": 1965,
       "ancho": 300,
       "en": 128.82,
@@ -58318,7 +58301,7 @@
       "id": "HAC_LAMAR",
       "tipo": "imagen",
       "x": 17500,
-      "y": 1530,
+      "y": 1554,
       "ancho": 420,
       "en": 145.82,
       "src": "videos/002-saqueo-patriota/imagenes/higgsfield/recortes/haciendas/hacienda-vina-lagar.png",
@@ -58355,7 +58338,7 @@
       "id": "MONEDA_CODA",
       "tipo": "recorte",
       "x": 17890,
-      "y": 2164,
+      "y": 2188,
       "ancho": 70,
       "en": 153.86,
       "src": "compartido/imagenes/expediente/recortes/moneda-plata.png",
@@ -58418,7 +58401,7 @@
       "id": "NORECON",
       "tipo": "ficha",
       "x": 27260,
-      "y": 1520,
+      "y": 1489,
       "ancho": 420,
       "en": 173.14,
       "titulo": "LA DEUDA DE ADENTRO",
@@ -58606,11 +58589,11 @@
      {
       "de": [
        7494,
-       1515
+       1535
       ],
       "a": [
        6735,
-       1532
+       1535
       ],
       "tipo": "denuncia",
       "texto": "",
@@ -58638,12 +58621,12 @@
      },
      {
       "de": [
-       9199,
-       1970
+       9189,
+       1992
       ],
       "a": [
        8915,
-       2163
+       2168
       ],
       "tipo": "flujo",
       "texto": "",
@@ -58655,11 +58638,11 @@
      {
       "de": [
        14614,
-       1521
+       1523
       ],
       "a": [
        11975,
-       1535
+       1565
       ],
       "tipo": "dinero",
       "texto": "",
@@ -58720,11 +58703,11 @@
      {
       "de": [
        10106,
-       1520
+       1535
       ],
       "a": [
        10245,
-       1528
+       1535
       ],
       "tipo": "dinero",
       "texto": "100 000 PESOS Y TIERRAS",
@@ -58769,11 +58752,11 @@
      },
      {
       "de": [
-       16183,
-       646
+       16178,
+       658
       ],
       "a": [
-       16181,
+       16189,
        648
       ],
       "tipo": "deuda",
@@ -58984,12 +58967,12 @@
      },
      {
       "de": [
-       16283,
-       800
+       16294,
+       810
       ],
       "a": [
        16878,
-       965
+       967
       ],
       "tipo": "denuncia",
       "texto": "",
@@ -60976,7 +60959,7 @@
        {
         "en": 153.21,
         "x": 18040.0,
-        "y": 2204.357142857143,
+        "y": 2228.357142857143,
         "pose": "chistera-moneda",
         "alto": 210,
         "opacidad": 0
@@ -60985,14 +60968,14 @@
         "en": 153.26000000000002,
         "dura": 0.3,
         "x": 18040.0,
-        "y": 2204.357142857143,
+        "y": 2228.357142857143,
         "pose": "chistera-moneda",
         "opacidad": 1
        },
        {
         "en": 153.86,
         "x": 18040.0,
-        "y": 2204.357142857143,
+        "y": 2228.357142857143,
         "pose": "patas-vacias",
         "alto": 200
        }
