@@ -90,10 +90,10 @@ Gancho. Abre con el caso, no con el contexto (`experto-youtube`, «Inicio: el ca
 
 **VO:**
 <!-- {tono: sobrio, de quien abre un caso; sin anunciarlo | etiquetas: [calm] [serious]} -->
-El presidente del Perú le dice en persona a un intermediario que el reclamo que gestiona ante el Estado está fuera de plazo. [PAUSA 0,5s] Días después, el gobierno aprueba ese reclamo por mucho más de lo pedido. [PAUSA 0,6s]
+El presidente del Perú le dice en persona a un intermediario que el reclamo que gestiona ante el Estado está fuera de plazo. [PAUSA 0,5s] Días después, el gobierno aprueba ese reclamo por mucho más de lo pedido. [PAUSA 1s] <!-- Gerson, 5 dic.: 1 s entre la escena del palacio y la pregunta; antes la voz entraba de frente -->
 
 <!-- {tono: la pregunta, abierta y sin dramatizar | etiquetas: [calm] [thoughtful]} -->
-¿Cómo se infló la deuda justo cuando, gracias al guano, por fin había con qué pagarla? [PAUSA 1,5s] <!-- respiro de montaje +1 s: la pregunta en la pizarrita, junto al saco de guano -->
+¿Cómo se enriquecieron los primeros gobernantes con el dinero del guano? [PAUSA 1,5s] <!-- pregunta nueva de Gerson (5 dic.); antes: «¿Cómo se infló la deuda justo cuando, gracias al guano, por fin había con qué pagarla?». [VERIFICAR, Escribano] «primeros gobernantes» --> <!-- respiro de montaje +1 s: la pregunta en la pizarrita, junto al saco de guano -->
 
 <!-- {tono: serio, la cuenta que crece; las cifras despacio | etiquetas: [calm] [slowly]} -->
 Y aquel reclamo no fue un caso suelto. [PAUSA 0,4s] En un año, la deuda que el Estado reconocía dentro del país pasó de cinco a veinticuatro millones de pesos. [PAUSA 1,2s] <!-- respiro de montaje +2 s: las dos pilas a la misma escala, quietas -->
