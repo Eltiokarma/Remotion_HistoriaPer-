@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **106** · 🔄 en curso: **13** · ⏳ pendiente: **6** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **106** · 🔄 en curso: **14** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -164,7 +164,7 @@ gantt
   Ep. 3 · Dos muestras de 2 minutos (< 40 MB) :done, e3muestras2min, 2026-12-04, 1d
 ```
 
-Sin fecha (28): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado).
+Sin fecha (30): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-gerson-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
 
 ## Tareas
 
@@ -637,6 +637,11 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Nota: Huecos de silencio digital: 34 → 1 (el silencio deliberado de «y perdió», intacto). Sin render de video: falta oír en render si el tono de sala hace clic al dar la vuelta en s06, s08 y s09. Faltan en la biblioteca: destello del oro, quintales de azogue, murmullo del juicio, rebuzno de la mula, lentes que caen, gorra, barreta, la pella, la muela, el ala del cuervo y el oleaje de la ESC 1. Licencias [VERIFICAR].
   - Evidencia: [005-la-plata-y-el-mercurio/sonido_v2_2026-12-03.md](historia/videos/005-la-plata-y-el-mercurio/sonido_v2_2026-12-03.md) · [005-la-plata-y-el-mercurio/sonido_v2.json](historia/videos/005-la-plata-y-el-mercurio/sonido_v2.json) · [005-la-plata-y-el-mercurio/sonido_construir.py](historia/videos/005-la-plata-y-el-mercurio/sonido_construir.py) · [scripts/sonido_spotting.py](historia/scripts/sonido_spotting.py)
+- [ ] **Ep. 1 · Apuntes de Gerson sobre los dos primeros minutos (G1–G13)** `e1-revision-gerson-2026-12-05` — 🔄 en curso
+  - Entregable: Gancho reescrito, voz de la ESC 0, línea de tiempo clara, composición de la ESC 1 y frase importante a pantalla completa.
+  - Prevista: — · Real: 2026-12-05 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [005-la-plata-y-el-mercurio/revision_gerson_2026-12-05.md](historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05.md)
 
 ### Episodio 0·3 · La deuda defraudada
 
@@ -1079,6 +1084,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 886 s en contenedor de la sesión · tokens ¿?
   - Nota: Render por tramos a escala 0,75: A 390 s, B 496 s (suma de tiempos.txt). Mezcla −15,8 y −15,9 LUFS; silencio de Novoa medido 1,5 s bajo −50 dB. Archivos (fuera de git): historia/out/ep3-muestra-A-gancho-0000-0200.mp4 y ep3-muestra-B-cuatro-manos-novoa-0356-0556.mp4.
   - Evidencia: [003-la-deuda-defraudada/animatic_a2_2026-12-04.md](historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md) · [scripts/render_tramos.sh](historia/scripts/render_tramos.sh)
+- [ ] **Ep. 3 · Pendientes para la versión completa** `e3-pendientes-version-completa` — ⏳ pendiente
+  - Entregable: Decisiones de Gerson, arbitraje visual fuera de las muestras, escucha y render completo.
+  - Prevista: — · Real: 2026-12-05 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Pausado: Gerson pidió volver al Ep. 1 el 2026-12-05.
+  - Evidencia: [003-la-deuda-defraudada/pendientes_2026-12-05.md](historia/videos/003-la-deuda-defraudada/pendientes_2026-12-05.md)
 
 ## Máquinas
 

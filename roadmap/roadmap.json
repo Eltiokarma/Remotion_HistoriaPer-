@@ -3825,6 +3825,54 @@
         "maquina": "contenedor de la sesión"
       },
       "nota": "Render por tramos a escala 0,75: A 390 s, B 496 s (suma de tiempos.txt). Mezcla −15,8 y −15,9 LUFS; silencio de Novoa medido 1,5 s bajo −50 dB. Archivos (fuera de git): historia/out/ep3-muestra-A-gancho-0000-0200.mp4 y ep3-muestra-B-cuatro-manos-novoa-0356-0556.mp4."
+    },
+    {
+      "id": "e3-pendientes-version-completa",
+      "fase": "e2",
+      "titulo": "Ep. 3 · Pendientes para la versión completa",
+      "entregable": "Decisiones de Gerson, arbitraje visual fuera de las muestras, escucha y render completo.",
+      "estado": "pendiente",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-05",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/003-la-deuda-defraudada/pendientes_2026-12-05.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Pausado: Gerson pidió volver al Ep. 1 el 2026-12-05."
+    },
+    {
+      "id": "e1-revision-gerson-2026-12-05",
+      "fase": "e1",
+      "titulo": "Ep. 1 · Apuntes de Gerson sobre los dos primeros minutos (G1–G13)",
+      "entregable": "Gancho reescrito, voz de la ESC 0, línea de tiempo clara, composición de la ESC 1 y frase importante a pantalla completa.",
+      "estado": "en_curso",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-05",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": null
     }
   ]
 }
