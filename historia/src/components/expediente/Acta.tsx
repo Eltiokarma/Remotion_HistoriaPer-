@@ -403,7 +403,8 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
               </div>
             ))}
           </div>
-          <div style={{ position: 'absolute', left: 60, top: 600 }}>{etiqueta('QUÉ LE PASÓ')}</div>
+          {/* la etiqueta del sello cuelga bajo la foto solo si el acta no tiene ya su campo «QUÉ LE PASÓ» en la columna: una sola etiqueta, nunca dos (COMPOSICION_PANTALLA §2, Acta) */}
+          {filas.some((f) => f.etiqueta.trim().toUpperCase().startsWith('QUÉ LE PASÓ')) ? null : <div style={{ position: 'absolute', left: 60, top: 600 }}>{etiqueta('QUÉ LE PASÓ')}</div>}
           {/* acta abierta (sin sello, o con el banderín CONTINÚA por sello): el lugar del sello, vacío hasta que cae */}
           {sellos.length === 0 || (claseDe(sellos[0]) === 'sigue' && t < sellos[0].en - 0.16) ? (
             <div style={{ position: 'absolute', left: 58, top: 646, width: 314, height: 150, border: `2.5px dashed ${ETIQUETA}bb`, borderRadius: 8, transform: 'rotate(-2deg)' }} />

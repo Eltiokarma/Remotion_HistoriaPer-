@@ -5,6 +5,8 @@ SOLO = [a.split("=")[1] for a in sys.argv if a.startswith("--solo=")]
 CAP, MASC, MIN, E_R = P5 + "capas/", EXP + "mascotas/", ESCN + "mineria/", ESCN + "reparto/"
 H8 = P5 + "v8/"        # recursos de la v8 (carta de Panamá y cuenta: recursos_v8.md)
 DOR, ROJ = "#f3d58a", "#f3a08c"
+# el empuje lento de la cámara dentro de una ventana (1,04 por defecto) corre los bordes ~45 px hacia afuera: con 1,02 sobre el centro, un borde en 116 queda en ~99 y uno en 1812, en ~1829 (dentro del margen duro de §22.2)
+EMPUJE_SUAVE = (960, 540, 1.02)
 YT = 165          # un rótulo dentro de una foto nunca sube de aquí: arriba va el riel de cuadro (nota 25; §20.2)
 
 
@@ -118,7 +120,18 @@ t_150 = max(c["en"] for c in cue if "150 VECES" in json.dumps(c, ensure_ascii=Fa
 # G3 (Gerson, 2026-12-05): la silueta del trabajador libre mira a la izquierda, hacia su barra (voltea=True)
 # tanda 3 (§25.3): el trabajador libre de la mina, con su cobro (ciclo v7 «cobra», una vez), junto a la barra de sus 200 pesos
 cue.append(PZ.figura("trabajador", 1790, 975, 300, S.A("Un trabajador libre"), semilla=2, cps=6, bucle=False, tramo="cobra", z=0.3, voltea=True))
-S.ventana("V_CUENTAS", 1755, 520, "LAS CUENTAS DEL INTERINO", cue, "mandaba un gobernador interino", max(lib - 0.5, t_150 + 3.0), rot="1755-1758 · EL INTERINO")
+# composición: C (Gerson, 2026-12-05; auditoría §4). El medallón, su placa y el «MÁS DE 150 VECES» comparten un solo eje (x = 410: la placa mide 611 px y así queda a ≥ 96 del borde); las tres cuentas
+# no entregadas y las dos barras se corren 40 px a la derecha del eje para que el borde izquierdo de las barras caiga en el tercio 640 y el «150» no las pise.
+for _c in cue:
+    if "medallon-silueta-vega" in _c.get("src", "") or (_c.get("tipo") == "texto" and "150 VECES" in json.dumps(_c, ensure_ascii=False)):
+        _c["x"] = 405
+        if _c.get("tipo") == "texto":
+            _c["w"], _c["alinea"], _c["x"], _c["respaldo"] = 710, "izquierda", 455, True      # «MÁS DE 150 VECES / CÁLCULO NUESTRO: 30 000 ÷ 200»: dos líneas, no tres; mismo borde izquierdo que la placa (100); más ancha que ella en ≥ 98 px, para que sus ejes no «casi» coincidan
+    elif _c.get("tipo") == "barra":
+        _c["x"], _c["w"] = 1290, 900      # borde izquierdo en 840 (≥ 24 px de la cartela del «150»); las dos barras conservan su proporción
+    elif "obj-09-folio-sencillo" in _c.get("src", ""):
+        _c["x"] += 40
+S.ventana("V_CUENTAS", 1755, 520, "LAS CUENTAS DEL INTERINO", cue, "mandaba un gobernador interino", max(lib - 0.5, t_150 + 3.0), empuje=EMPUJE_SUAVE, rot="1755-1758 · EL INTERINO")
 S.hito("h-vega-1755", "mandaba un gobernador interino", barra=1.2)
 # mascota 1 (escalón 1): el cuervo llega volando desde la derecha (mirando hacia donde va: nota 2), aterriza, ladea la cabeza y se lleva UNA moneda
 cx, cy = dentro("V_CUENTAS", 1560, 800)
@@ -128,7 +141,7 @@ S.mascota(1, 1, "el cuervo llega volando al pie de la barra de «más de 30 000 
 S.sfx += [{"en": round(gan + 2.9, 2), "nombre": "tic", "volumen": 0.3}, {"en": round(gan + 3.5, 2), "nombre": "monedas", "volumen": 0.2, "dura": 0.6}]
 # el libro y su autor, en la franja de abajo
 S.pz("QUIROZ", "foto", 1755, -640, YP + 10, 180, "Alfonso Quiroz", src=QUIROZ, origen=1024, pie="QUIROZ", rot=1.5)
-S.pz("LIBRO", "ficha", 1755, -650, 910, 350, "Historia de la corrupción en el Perú", titulo="«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»", texto="ALFONSO W. QUIROZ · HISTORIADOR · 2013", tam=26, rot=-1)   # H7 (Gerson, 2026-12-05b): sin «el capítulo 1 empieza en Huancavelica»
+S.pz("LIBRO", "ficha", 1755, -640, 910, 350, "Historia de la corrupción en el Perú", titulo="«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»", texto="ALFONSO W. QUIROZ · HISTORIADOR · 2013", tam=26, rot=-1)   # H7 (Gerson, 2026-12-05b): sin «el capítulo 1 empieza en Huancavelica»
 # nota 3: cuando la voz dice «para responder esa pregunta», la pregunta está a cuadro, grande y en foco
 S.pz("PREG", "ficha", 1758, -330, 880, 500, "Para responder esa pregunta", desfase=0.0, titulo="¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?", texto="DURANTE EL VIRREINATO", sub="LA PREGUNTA DEL EXPEDIENTE",
      tam=32, filete="#b3261e", rot=-1.5)
@@ -216,7 +229,7 @@ def _c(capas, que):
 # G6–G8 (Gerson, 2026-12-05): medallones de Felipe V, Ulloa y Juan a la MISMA altura (y = ROW) con sus nombres debajo, a la misma distancia; el fondo, partido en diagonal:
 # a la izquierda el mapa del virreinato con Quito señalado, a la derecha la imagen de siempre con sus nubes; todo lo que se explica queda a la derecha, y los dos
 # textos, centrados bajo los medallones de Ulloa y Juan. «Medir la forma de la Tierra…» sigue en tinta negra (la cartela oscura); «Orden aparte…» pasa a texto negro sin cartela.
-ROW, X_REY, X_ULLOA, X_JUAN = 410, 330, 1230, 1640
+ROW, X_REY, X_ULLOA, X_JUAN = 410, 360, 1205, 1627   # X_REY 360: el borde de su placa queda en ~125 (el empuje de cámara corre los bordes ~20 px hacia afuera)
 CX = (X_ULLOA + X_JUAN) / 2
 rey, ull, jj, cua, orden = _c(qui, "medallon-felipe-v"), _c(qui, "medallon-ulloa"), _c(qui, "medallon-jorge-juan"), _c(qui, "obj-cuadrante"), _c(qui, "ORDEN APARTE")
 rey.update(x=X_REY, y=ROW)
@@ -227,8 +240,8 @@ t_medir, t_orden = cua["etiqueta"]["en"], orden["en"]
 cua.pop("etiqueta")
 cua.update(x=985, y=735, w=220)     # H3: sale del mapa (tapaba Lima y Huancavelica)
 qui.remove(orden)
-qui += [Tx(["MEDIR LA FORMA DE LA TIERRA", "CON CIENTÍFICOS FRANCESES"], CX, 770, t_medir, 32, w=700, respaldoAlfa=0.86),
-        Tx(["ORDEN APARTE:", "INFORMAR AL REY SOBRE", "LOS LUGARES Y SU GENTE"], CX, 915, t_orden, 32, color="tinta", w=700, respaldo=False, halo="#f1e8d2")]
+qui += [Tx(["MEDIR LA FORMA DE LA TIERRA", "CON CIENTÍFICOS FRANCESES"], X_JUAN + 158 - 316, 770, t_medir, 32, w=700, respaldoAlfa=0.86, sale=round(t_orden - 0.2, 2)),
+        Tx(["ORDEN APARTE:", "INFORMAR AL REY SOBRE", "LOS LUGARES Y SU GENTE"], X_JUAN + 158 - 280, 915, t_orden, 32, color="tinta", w=560, alinea="derecha", respaldo=False, halo="#f1e8d2")]
 # el mapa (H3, Gerson 2026-12-05b): el mismo mapa ilustrado, ahora en un encuadre donde caben QUITO, LIMA y HUANCAVELICA para comparar las distancias, y sin el pie de la atribución
 # (va a fuentes.md). El cuadro es la hoja entera (3312 × 2480 px, equirrectangular −92…−53° y 4,25…−25°) a K px por px de la hoja.
 K = 0.62
@@ -255,13 +268,16 @@ qui.insert(i_volcan + 1, mapa_q)
 t_rey = rey["en"]
 t_lima, t_hua = t_rey + 0.5, t_rey + 1.0
 TINTA_MAPA = "#3a2c1e"
+# composición: C (masa a la izquierda con el mapa, el par Ulloa–Juan a la derecha). Los rótulos del mapa (los topónimos) cuentan como rótulos: salen con fundido
+# cuando ya están los tres retratos (hoja 2: los tres nombres + lo que se explica); «MEDIR LA FORMA…» sale cuando entra la orden aparte.
+t_ull, t_top = ull["en"], round(jj["en"] + 0.8, 2)
 qui += [{"tipo": "flecha", "puntos": [list(BORDE[0]), list(BORDE[1])], "color": "#efe6d2", "grosor": 5, "punta": False, "en": 0.05, "dura": 0.01, "entra": "corte"},
         # los tres lugares: punto y rótulo (el punto es un círculo de tinta; Huancavelica, en rojo como en el mapa de la apertura)
-        Tx("●", QX, QY, t_rey - 0.1, 44, color=TINTA_MAPA, w=80, respaldo=False, halo="#e9ddb9"), Tx("QUITO", QX + 105, QY, t_rey - 0.1, 28, w=170, respaldoAlfa=0.86),
-        Tx("●", LIM[0], LIM[1], t_lima, 44, color=TINTA_MAPA, w=80, respaldo=False, halo="#e9ddb9"), Tx("LIMA", LIM[0] - 100, LIM[1] - 4, t_lima, 28, w=130, respaldoAlfa=0.86),
-        Tx("●", HUA[0], HUA[1], t_hua, 44, color="#b3261e", w=80, respaldo=False, halo="#e9ddb9"), Tx("HUANCAVELICA", HUA[0] - 50, HUA[1] + 58, t_hua, 28, w=300, respaldoAlfa=0.86),
-        Tx("VIRREINATO DEL PERÚ", 300, 700, t_rey - 0.1, 26, w=420, respaldoAlfa=0.86)]
-S.ventana("V_QUITO", 1735, 420, "QUITO · 1735", qui, "el rey Felipe Quinto", f3 + 0.3)
+        Tx("●", QX, QY, t_rey - 0.1, 44, color=TINTA_MAPA, w=80, respaldo=False, halo="#e9ddb9"), Tx("QUITO", QX + 105, QY, t_rey - 0.1, 26, w=170, respaldoAlfa=0.86, sale=t_top),
+        Tx("●", LIM[0], LIM[1], t_lima, 44, color=TINTA_MAPA, w=80, respaldo=False, halo="#e9ddb9"), Tx("LIMA", LIM[0] - 100, LIM[1] - 4, t_lima, 26, w=130, respaldoAlfa=0.86, sale=t_top),
+        Tx("●", HUA[0], HUA[1], t_hua, 44, color="#b3261e", w=80, respaldo=False, halo="#e9ddb9"), Tx("HUANCAVELICA", HUA[0] - 76, HUA[1] + 58, t_hua, 26, w=300, respaldoAlfa=0.86, sale=t_top),
+        Tx("VIRREINATO DEL PERÚ", 412, 700, t_rey - 0.1, 26, w=420, respaldoAlfa=0.86, sale=round(t_rey + 2.4, 2))]
+S.ventana("V_QUITO", 1735, 420, "QUITO · 1735", qui, "el rey Felipe Quinto", f3 + 0.3, empuje=EMPUJE_SUAVE)
 S.pz("JJ", "foto", 1735, -60, YP, 200, "Jorge Juan", src=RT + "medallon-jorge-juan.png", pie="JORGE JUAN", bando="denuncio", rot=-2)
 # H4 (Gerson, 2026-12-05b): el regreso de 1744 ya tiene voz (s01, frases 5 a 8; Q, pp. 65-66): barcos separados, Juan llega sin problemas, la marina británica captura el barco de Ulloa y él
 # echa al mar los papeles secretos, y en Londres la Royal Society lo hace miembro (vuelve a España en julio de 1746). Cada cosa entra con su frase.
@@ -341,11 +357,16 @@ S.hito("h-venta-1633", "desde mil seiscientos treinta y tres", barra=7.0)
 # nota 9: Felipe IV, con cara y nombre, sobre 1633. Nota 10: el comprador sube y la definición baja a su renglón: ya no se tocan.
 # nota 12: «para pagar sus guerras en Europa» deja de ser una caja de texto: es un recorte con dos palabras
 rem = [c for c in EP.lugar("s02", 0) if c["tipo"] != "regla" and "GUERRAS" not in json.dumps(c, ensure_ascii=False)]
-cambia(rem, "medallon-silueta-rey", src=RT + "medallon-felipe-iv.png", w=250, x=330, y=440, en=round(S.A("en el reinado de Felipe Cuarto"), 2), etiqueta=etq(["FELIPE IV", "REY DE ESPAÑA · 1621-1665"], S.A("en el reinado de Felipe Cuarto") + 0.4))
-rem = a_figura(rem, "comprador-a-toma-folio", "comprador-1633", 700, 432, x=1590, semilla=1, cps=8, bucle=False)     # §25.3: el criollo rico paga por el cargo (una vez)
-cambia(rem, "CARGO VENAL", x=1180, y=930, w=1000)
-rem.append(Im(RC + "guerra-europa.png", 330, 850, 400, S.A("para pagar sus guerras"), piso=True, z=0.3, etiqueta=etq(["PARA FINANCIAR GUERRAS", "EN EUROPA"], S.A("para pagar sus guerras") + 0.3, "abajo", 26)))      # I9 (Gerson, 2026-12-05): el rótulo va bajo la imagen de la guerra (Q, p. 70)
-S.ventana("V_REMATE", 1633, 430, "SE VENDEN CARGOS · DESDE 1633", rem, "desde mil seiscientos treinta y tres", can - 0.3, rot="DESDE 1633")
+cambia(rem, "medallon-silueta-rey", src=RT + "medallon-felipe-iv.png", w=250, x=480, y=360, en=round(S.A("en el reinado de Felipe Cuarto"), 2), etiqueta=etq(["FELIPE IV", "REY DE ESPAÑA · 1621-1665"], S.A("en el reinado de Felipe Cuarto") + 0.4))
+rem = a_figura(rem, "comprador-a-toma-folio", "comprador-1633", 730, 432, x=1523, semilla=1, cps=8, bucle=False)     # §25.3: el criollo rico paga por el cargo (una vez)
+cambia(rem, "CARGO VENAL", x=1100, y=930, w=1000)
+# composición: B (Gerson, 2026-12-05): Felipe IV → los cargos → los criollos ricos, con pasos iguales (x 480 · 1000 · 1520; y 360 · 440 · 514 de centro) y cada placa centrada bajo su pieza, dentro de x 96–1824;
+# «cargo venal» un poco a la derecha (borde izquierdo en el tercio 640) y la guerra, abajo a la izquierda, con su rótulo debajo (Gerson, 2026-12-05).
+_f = [c for c in rem if "obj-09-folio-sencillo" in c.get("src", "")]
+for _c, _x in zip(_f, (850, 1150)):
+    _c["x"], _c["y"] = _x, 440
+rem.append(Im(RC + "guerra-europa.png", 393, 721, 300, S.A("para pagar sus guerras"), piso=True, z=0.3, etiqueta=etq(["PARA FINANCIAR GUERRAS", "EN EUROPA"], S.A("para pagar sus guerras") + 0.3, "abajo", 26)))      # I9 (Gerson, 2026-12-05): el rótulo va bajo la imagen de la guerra (Q, p. 70)
+S.ventana("V_REMATE", 1633, 430, "SE VENDEN CARGOS · DESDE 1633", rem, "desde mil seiscientos treinta y tres", can - 0.3, empuje=EMPUJE_SUAVE, rot="DESDE 1633")
 S.pz("LLAVE", "recorte", 1633, 70, YP - 10, 190, tras="h-venta-1633", desfase=0.5, src=RC + "llave-caja-real.png", z=120, rot=-8, cam=False)
 S.hito("h-oidor-1687", "hasta el de juez")
 S.hito("h-canete-1690", "el conde de Cañete", barra=1.0)
@@ -396,24 +417,35 @@ S.hito("h-castelldosrius-1707", "En mil setecientos siete", barra=1.2)
 lle, fel, reco, endeu, fort = A("el virrey marqués de Castelldosrius"), A("Felipe Quinto"), A("como recompensa"), A("fuertemente endeudado"), A("recuperar su fortuna")
 lim = base(EP.lugar("s03", 0))
 lim.insert(2, nubes(180, 330, op=0.26))
-lim += [Im(CAST, 470, 430, 330, lle, etiqueta=etq(["MARQUÉS DE CASTELLDOSRIUS", "VIRREY DEL PERÚ, 1707-1710"], lle + 0.4, size=28, estilo="persona")),
-        Im(RT + "medallon-felipe-v.png", 1010, 300, 220, fel, etiqueta=etq(["FELIPE V", "PRIMER REY BORBÓN, 1700-1746"], fel + 0.4, "der", 24)),
-        {"tipo": "flecha", "x": 960, "y": 540, "puntos": [[890, 330], [760, 350], [660, 400]], "en": round(A("el rey le dio el virreinato"), 2), "dura": 0.7, "color": "ocre", "grosor": 7},
+# composición: B por hojas (COMPOSICION_PANTALLA §4–§5; Gerson, 2026-12-05: cuando el plano se llena, la salida es pasar a otra hoja; en una ventana, lo viejo sale con fundido).
+#   Hoja 1 (identidades): fila de tres medallones del mismo tamaño y a la misma altura, paso de 600 en x (centros 432 · 1068 · 1640; la placa de Castelldosrius mide 633 px y necesita sus 96 de margen), cada nombre bajo su medallón en el mismo eje y a la misma y.
+#   Hoja 2 (1702 → 1706 → Barcelona): columna con borde izquierdo en 640 y pasos iguales de 100 px (y = 690 · 790 · 890); Castelldosrius se queda a la izquierda; Luis XIV y Felipe V salen con fundido.
+#   Hoja 3 (la deuda) y hoja 4 (la licencia): la misma columna (mismo borde 640, mismas filas); no hay más de 4 rótulos encendidos ni 2 nuevos a la vez.
+FILA, DIAM, PASO_X = 380, 250, 600
+X_CAST, X_FEL, X_LUIS = 432, 1068, 1640   # pasos de 636 y 572 (10 %); las placas de nombre quedan a ≥ 49 px una de otra
+COL_W = 1000                                  # ancho común de las fichas de la columna (alinea=izquierda: la cartela conserva su ancho)
+COL_X = 640 + COL_W // 2                      # borde izquierdo en el tercio 640
+FILAS = (690, 790, 890)
+t_fuera1, t_fuera2, t_fuera3 = round(reco - 0.25, 2), round(A("mil setecientos seis") - 0.2, 2), round(endeu - 0.5, 2)
+t_lic = round(A("Pidió la licencia de viaje") - 0.1, 2)
+lim += [Im(CAST, X_CAST, FILA, DIAM, lle, etiqueta=etq(["MARQUÉS DE CASTELLDOSRIUS", "VIRREY DEL PERÚ, 1707-1710"], lle + 0.4, size=28, estilo="persona")),
+        Im(RT + "medallon-felipe-v.png", X_FEL, FILA, DIAM, fel, sale=t_fuera2, etiqueta=etq(["FELIPE V", "PRIMER REY BORBÓN, 1700-1746"], fel + 0.4, "abajo", 24, hasta=t_fuera2)),
+        {"tipo": "flecha", "x": 960, "y": 540, "puntos": [[X_FEL - 130, FILA], [(X_FEL + X_CAST) // 2, FILA], [X_CAST + 130, FILA]], "en": round(A("el rey le dio el virreinato"), 2), "dura": 0.7, "color": "ocre", "grosor": 7, "sale": t_fuera2},
         # I5/I6 (Gerson, 2026-12-05): la voz nueva dice quién era (embajador ante Luis XIV), la recompensa de 1702, que la guerra lo retuvo hasta 1706 y le costó Barcelona;
         # cada cosa entra con su frase. Luis XIV va como silueta de rey con su nombre (no hay retrato suyo en los recursos; el libro no lo describe).
-        Im(SIL["rey"], 1700, 235, 190, A("corte de Luis Catorce"), etiqueta=etq(["LUIS XIV", "REY DE FRANCIA"], A("corte de Luis Catorce") + 0.3, "abajo", 24)),
-        Tx(["FUE EMBAJADOR", "EN SU CORTE"], 1700, 455, A("embajador de España"), 28, w=420),
-        Tx("1702 · EL VIRREINATO, EN RECOMPENSA", 1330, 560, reco, 34, w=780),
-        Tx("1706 · RECIÉN PUEDE EMBARCARSE", 470, 800, A("mil setecientos seis"), 34, w=800),
-        Im(RC + "guerra-europa.png", 810, 905, 120, A("la guerra en el mar"), z=0.3),
-        Tx("PIERDE SUS PROPIEDADES EN BARCELONA", 440, 895, A("en Barcelona"), 30, w=760),
-        Tx("«FUERTEMENTE ENDEUDADO»", 1330, 645, endeu, 40, color=ROJ, w=780, enfasis="ENDEUDADO", sale=round(A("Pidió la licencia de viaje") - 0.1, 2)),
-        Im(RC + "pagare.png", 1800, 660, 150, endeu + 0.25, z=0.3, sale=round(A("Pidió la licencia de viaje") - 0.1, 2)),
-        Tx("PROMETÍA DEVOLVER FAVORES", 1330, 715, A("prometía devolver favores"), 30, w=780, sale=round(A("Pidió la licencia de viaje") - 0.1, 2)),
-        Tx("TAL VEZ CONTABA CON RECUPERAR SU FORTUNA", 1330, 785, A("tal vez contaba"), 30, w=780, sale=round(A("Pidió la licencia de viaje") - 0.1, 2)),
+        Im(SIL["rey"], X_LUIS, FILA, DIAM, A("corte de Luis Catorce"), sale=t_fuera1, etiqueta=etq(["LUIS XIV", "REY DE FRANCIA"], A("corte de Luis Catorce") + 0.3, "abajo", 24, hasta=t_fuera1)),
+        Tx(["FUE EMBAJADOR", "EN SU CORTE"], X_LUIS, 700, A("embajador de España"), 28, w=380, alinea="izquierda", sale=t_fuera1),
+        Tx("1702 · EL VIRREINATO, EN RECOMPENSA", COL_X, FILAS[0], reco, 34, w=COL_W, alinea="izquierda", sale=t_fuera3),
+        Tx("1706 · RECIÉN PUEDE EMBARCARSE", COL_X, FILAS[1], A("mil setecientos seis"), 34, w=COL_W, alinea="izquierda", sale=t_fuera3),
+        Im(RC + "guerra-europa.png", 1750, FILAS[1], 120, A("la guerra en el mar"), z=0.3, sale=t_fuera3),
+        Tx("PIERDE SUS PROPIEDADES EN BARCELONA", COL_X, FILAS[2], A("en Barcelona"), 34, w=COL_W, alinea="izquierda", sale=t_fuera3),
+        Tx("«FUERTEMENTE ENDEUDADO»", COL_X, FILAS[0], endeu, 46, color=ROJ, w=COL_W, alinea="izquierda", enfasis="ENDEUDADO", sale=t_lic),
+        Im(RC + "pagare.png", 1750, FILAS[0], 150, endeu + 0.25, z=0.3, sale=t_lic),
+        Tx("PROMETÍA DEVOLVER FAVORES", COL_X, FILAS[1], A("prometía devolver favores"), 34, w=COL_W, alinea="izquierda", sale=t_lic),
+        Tx("TAL VEZ CONTABA CON RECUPERAR SU FORTUNA", COL_X, FILAS[2], A("tal vez contaba"), 34, w=COL_W, alinea="izquierda", sale=t_lic),
         # v6.2b: la licencia para un séquito inusualmente grande, con muchos franceses (Q, p. 94)
-        Tx(["LICENCIA DE VIAJE DE COSTUMBRE,", "PERO CON UN SÉQUITO MUY GRANDE: MUCHOS FRANCESES"], 1330, 700, A("Pidió la licencia de viaje"), 30, w=860), Tx("Q, P. 94", 1330, 785, A("para un séquito") + 0.25, 22, fuente="mono", color="ocre", w=240)]
-S.ventana("V_LIMA", 1707, 820, "LIMA · 1707", lim, "llegó a Lima", aso - 0.3, rot="1707 · LIMA")
+        Tx(["LICENCIA DE VIAJE DE COSTUMBRE,", "PERO CON UN SÉQUITO MUY GRANDE: MUCHOS FRANCESES"], 640 + 590, FILAS[0] + 40, A("Pidió la licencia de viaje"), 34, w=1180, alinea="izquierda"), Tx("Q, P. 94", 640 + COL_W - 120, FILAS[1] + 10, A("para un séquito") + 0.25, 22, fuente="mono", color="ocre", w=240)]
+S.ventana("V_LIMA", 1707, 820, "LIMA · 1707", lim, "llegó a Lima", aso - 0.3, empuje=EMPUJE_SUAVE, rot="1707 · LIMA")
 S.hito("h-recompensa-1702", "como recompensa")
 S.pz("CASTELL", "foto", 1707, -40, YP, 210, "el virrey marqués de Castelldosrius", src=CAST, pie="CASTELLDOSRIUS", bando="investigado", rot=-1.5)
 S.expresion("CASTELL", "trama")          # §25.1: «Se asoció…»; las demás, con su frase más abajo
@@ -429,6 +461,7 @@ S.plano(merc + 0.2, ["SOCIOS", "CONTRABANDO", "C_TELAS", "C_BARRILES", "C_PURO",
 # que cruza hasta la playa, y recién ahí aparecen los fardos en la arena
 CD = CAP + "costa-dia/"
 t1, t2, t3, tl = bar + 0.7, bar + 1.7, bar + 2.6, fbar + 0.6
+t_h2 = round(A("un hombre de su confianza") - 0.3, 2)   # la hoja 1 (título, subtítulo, ficha doble) sale con fundido cuando entra la hoja 2
 pis = [dict(PZ.cielo_capa(rec(CD + "cielo.jpg", LOC + "costa-pisco.jpg"), w=2600, y=150, vx=0.5, z=-0.4)[0], id="fondo"),
        {"tipo": "imagen", "src": rec(CD + "mar.jpg", LOC + "costa-pisco.jpg"), "x": 960, "y": 900, "w": 2400, "en": 0, "entra": "corte", "sombra": False, "z": -0.3, "id": "fondo", "ondula": {"amp": 7, "bandas": 18, "vel": 0.2, "fase": 1.7}},
        *[Im(CAP + f"nubes/nube-{n}.png", x, y, w, 0, entra="corte", sombra=False, z=-0.35, opacidad=0.9, mueve=[{"en": 0, "dura": 60, "x": x + dx, "peso": "natural"}]) for n, x, y, w, dx in [(4, 380, 150, 620, 230), (1, 1350, 110, 700, 160), (6, 1750, 250, 300, 260)]],
@@ -438,15 +471,17 @@ pis = [dict(PZ.cielo_capa(rec(CD + "cielo.jpg", LOC + "costa-pisco.jpg"), w=2600
        Im(BARCO + "navio-frances.png", 1450, 540, 540, t3, entra="der", dura=2.4, peso="pesado", z=0.05, sombra=False, flota={"amp": 5, "vel": 0.22, "giro": 0.5}),
        {**Im(BARCO + "lancha-fardos-remada-1.png", 1240, 700, 400, tl, entra="aparece", dura=0.5, z=0.2, sombra=False, flota={"amp": 3, "vel": 0.5, "giro": 0.8}, mueve=[{"en": round(tl + 0.2, 2), "dura": 3.4, "x": 600, "y": 640, "escala": 0.55, "peso": "natural"}]),
         "cuadros": {"lista": [BARCO + f"lancha-fardos-remada-{i}.png" for i in (1, 2, 3, 4)], "cps": 5, "hasta": round(tl + 3.6, 2)}, "voltea": True},
-       Im(rec(ESCN + "carga/fardo-rayado.png", RC + "saco-guano.png"), 330, 590, 84, tl + 3.7, piso=True, z=0.1), Im(rec(ESCN + "carga/tonel.png", RC + "saco-guano.png"), 415, 598, 62, tl + 3.95, piso=True, z=0.1),
-       Im(rec(ESCN + "carga/cajon.png", RC + "saco-guano.png"), 250, 596, 72, tl + 4.2, piso=True, z=0.1),
-       Tx("3 BARCOS FRANCESES · PISCO", 960, YT, bar + 1.0, 44), Tx("Q, P. 94 · LOS BARCOS VAN SIN BANDERA", 960, YT + 62, bar + 1.5, 24, fuente="mono", color="ocre"),
+       Im(rec(ESCN + "carga/fardo-rayado.png", RC + "saco-guano.png"), 330, 624, 84, tl + 3.7, piso=True, z=0.1), Im(rec(ESCN + "carga/tonel.png", RC + "saco-guano.png"), 415, 632, 62, tl + 3.95, piso=True, z=0.1),
+       Im(rec(ESCN + "carga/cajon.png", RC + "saco-guano.png"), 250, 630, 72, tl + 4.2, piso=True, z=0.1),
+       # composición: B por hojas, con la columna del margen izquierdo (borde en 96) y la ficha doble del tercio derecho (borde derecho en 1824). Hoja 1: título, subtítulo y la ficha doble
+       # «3 millones / 25 %» (4 rótulos); al nombrar al hombre de confianza pasa a la hoja 2: la columna de tres (nada se borra: la cámara vuelve al corcho con todo en la foto).
+       Tx("3 BARCOS FRANCESES · PISCO", 116 + 360, YT + 25, bar + 1.0, 44, w=720, alinea="izquierda", sale=t_h2), Tx("Q, P. 94 · LOS BARCOS VAN SIN BANDERA", 116 + 360, YT + 125, bar + 1.5, 24, fuente="mono", color="ocre", w=720, alinea="izquierda", sale=t_h2),
        # v6.2b: el hombre de confianza que cobraba por el virrey (Q, p. 94-95: Antonio Marí Ginovés) y el interino de Pisco en lugar del titular Espinosa (Q, p. 95); sin decir que pagó
-       Tx(["ANTONIO MARÍ GINOVÉS,", "SU HOMBRE DE CONFIANZA"], 560, 270, A("un hombre de su confianza"), 32, w=700),
-       Tx("COBRABA POR NOMBRAR AUTORIDADES INTERINAS", 560, 375, A("por nombrar autoridades interinas"), 28, w=700),
-       Tx(["EN PISCO, UN INTERINO OCUPA", "EL LUGAR DEL TITULAR FRANCISCO ESPINOSA"], 560, 470, A("En Pisco"), 30, w=860), Tx("Q, P. 94-95", 560, 540, A("En Pisco") + 0.3, 22, fuente="mono", color="ocre", w=240),
-       Tx("UNOS 3 MILLONES DE PESOS EN MERCANCÍA", 1330, 880, A("unos tres millones de pesos"), 36, w=900), Tx("25 %: LA CUARTA PARTE, PARA EL VIRREY", 1330, 985, cuarta, 40, color=DOR, w=900, enfasis="25 %")]
-S.ventana("V_PISCO", 1707, 1520, "LA COSTA DE PISCO", pis, "capitanes de barcos franceses", den - 0.3, empuje=(1000, 560, 1.05), rot="1707-1710 · PISCO")
+       Tx(["ANTONIO MARÍ GINOVÉS,", "SU HOMBRE DE CONFIANZA"], 116 + 380, 200, A("un hombre de su confianza"), 32, w=760, alinea="izquierda"),
+       Tx("COBRABA POR NOMBRAR AUTORIDADES INTERINAS", 116 + 380, 326, A("por nombrar autoridades interinas"), 28, w=760, alinea="izquierda"),
+       Tx(["EN PISCO, UN INTERINO OCUPA", "EL LUGAR DEL TITULAR FRANCISCO ESPINOSA"], 116 + 380, 481, A("En Pisco"), 30, w=760, alinea="izquierda"), Tx("Q, P. 94-95", 116 + 380, 560, A("En Pisco") + 0.3, 22, fuente="mono", color="ocre", w=240),
+       Tx("UNOS 3 MILLONES DE PESOS EN MERCANCÍA", 1812 - 450, 830, A("unos tres millones de pesos"), 36, w=900, alinea="derecha", sale=t_h2), Tx("25 %: LA CUARTA PARTE, PARA EL VIRREY", 1812 - 450, 925, cuarta, 40, color=DOR, w=900, alinea="derecha", enfasis="25 %", sale=t_h2)]
+S.ventana("V_PISCO", 1707, 1520, "LA COSTA DE PISCO", pis, "capitanes de barcos franceses", den - 0.3, empuje=EMPUJE_SUAVE, rot="1707-1710 · PISCO")
 # nota 16 (§20.5): el negocio redondo no es para el gato sorprendido: es el gato «thug life», en primer plano, con el oro que brilla y un guiño
 THUG = MASC + "gato/gato-thug-"
 S.sorp.append({"en": round(fcuarta + 0.3, 2), "dura": 2.4, "src": rec(THUG + "base.png"), "brillo": True, "cuadros": [{"src": rec(THUG + "brillo.png"), "en": 0.75}, {"src": rec(THUG + "guino.png"), "en": 1.3}]})
