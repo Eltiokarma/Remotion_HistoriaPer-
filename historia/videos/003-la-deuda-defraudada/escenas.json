@@ -2968,6 +2968,17 @@
        "iconos": [
         "videos/003-la-deuda-defraudada/imagenes/v5/utileria/saco-guano-abierto.png"
        ]
+      },
+      {
+       "ano": 1849,
+       "texto": "ACREEDORES DE LONDRES",
+       "en": 61.62,
+       "fila": 0,
+       "ancla": "izq",
+       "sale": 79.2,
+       "iconos": [
+        "compartido/imagenes/expediente/recortes/bono-londres.png"
+       ]
       }
      ]
     },
@@ -13237,7 +13248,7 @@
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {},
-   "intencion": "el acta de Echenique se sella CONTINÚA; la grava es una sola pieza; las dos barras (100 y 65) van juntas y la segunda base (PBI) llega en el respiro",
+   "intencion": "el acta de Echenique se sella CONTINÚA; la grava es una sola pieza; las dos barras (100 y 65) van juntas y sin PBI (G5; Gerson, 5 dic.)",
    "props": {
     "linea": {
      "desde": 1831,
@@ -16916,7 +16927,7 @@
       "en": 33.15,
       "hasta": 52.88,
       "bando": "investigado",
-      "sub": "JOSÉ RUFINO ECHENIQUE",
+      "sub": "DECLARÓ: NO HABERSE BENEFICIADO PERSONALMENTE",
       "foto": {
        "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-echenique.png"
       },
@@ -19675,7 +19686,20 @@
     "sorpresas": [],
     "rielCuadro": {
      "oculto": [],
-     "rotulos": []
+     "rotulos": [],
+     "abajo": [
+      {
+       "ano": 1853,
+       "texto": "MENDIBURU A LONDRES",
+       "en": 53.8,
+       "fila": 0,
+       "ancla": "centro",
+       "sale": 65.26,
+       "iconos": [
+        "videos/003-la-deuda-defraudada/imagenes/v5/utileria/contrato-emprestito.png"
+       ]
+      }
+     ]
     },
     "sfx": [
      {

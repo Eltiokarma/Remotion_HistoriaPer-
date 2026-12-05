@@ -137,6 +137,9 @@ S.ventana("V_CHINCHA", 1849, 700, "LAS ISLAS DE CHINCHA", chi, "muchos brazos", 
 # A6: el cursor lleva solo el año; el lugar va DEBAJO de la línea, con su ícono, mientras la cámara está dentro de la foto (fuente: CHINCHA, Cancino 1950)
 S.rotulo_abajo(1849, "ISLAS DE CHINCHA", S.A("muchos brazos"), sig_brazos - 0.2, iconos=[UT + "saco-guano-abierto.png"], fila=0, ancla="der")
 S.hito("h-arreglo-londres", barra=None)
+# A6 con corcho (Gerson, 5 dic.: «acepto tus recomendaciones»): 3 rótulos de abajo sin foto; fe del Escribano §2. LEY DE CONSOLIDACIÓN no va: entra
+# con la ficha LEY y la repetiría (condición del Escribano)
+S.rotulo_abajo(1849, "ACREEDORES DE LONDRES", S.A("reanudar los pagos"), S.A("el gobierno de Ramón Castilla") - 0.2, iconos=[RC + "bono-londres.png"], fila=0, ancla="izq", corcho=True)
 S.pz("DEUDAINT", "tira", 1850, -380, HB2, 520, "la deuda interna", texto=["DEUDA INTERNA:", "LA QUE EL ESTADO TENÍA CON GENTE DEL PAÍS"], tam=28, rot=-1)
 S.hito("h-ley-consolidacion", barra=None)
 S.pz("LEY", "ficha", 1850, 80, HB0, 380, "para ordenar la deuda interna", desfase=0.2, titulo="16 DE MARZO DE 1850", texto="LEY DE CONSOLIDACIÓN", sub="Q, P. 170, N. 111", tam=28, rot=-1)
@@ -253,7 +256,7 @@ S.hito("h-segunda-carta-elias", "En la segunda contó el caso de Novoa", barra=N
 S.pz("CARTA2", "tira", 1853, 960, HT0 + 530, 440, "En la segunda contó el caso de Novoa", texto="CARTA DEL 16 DE AGOSTO DE 1853", ref="Q, N. 112", tam=26, rot=-1)
 S.pz("RECIB", "ficha", 1852, 580, HA1, 420, "ciento ochenta mil pesos", titulo="NOVOA RECIBIÓ", texto="PROBABLEMENTE ≈ 180 000 EN VALES", ref="Q, N. 113", tam=28, rot=1)
 # A4/A14 (nivel Ep. 1): el acta responde las tres preguntas (qué hizo, cuánto se llevó, qué le pasó), con la fe del Escribano (fe_nivel_ep1_2026-12-05 §1.1);
-# Novoa no es investigada ni denunciante: sin bando. [Gerson] sello: CONTINÚA o SIN DATO EN EL LIBRO (el Escribano recomienda lo segundo si el Ep. 4 no la retoma)
+# Novoa no es investigada ni denunciante: sin bando. Sello CONTINÚA: el Ep. 4 retoma «el caso Novoa» (Gerson, 5 dic., con la condición del Escribano)
 S.acta(A("no hizo nada para llevar a juicio") - 4.2, None, "EL RECLAMO DE NOVOA", MED("novoa"),
        [("NOMBRE", "IGNACIA NOVOA DE ARREDONDO"), ("CARGO Y AÑOS", "RECLAMANTE, SIN CARGO · 1852"), ("QUÉ HIZO", "RECLAMÓ POR UNA HACIENDA EXPROPIADA"),
         ("CUÁNTO DINERO SE LLEVÓ", "APROBADOS 948 500 EN VALES · COBRÓ PROB. ≈ 180 000"), ("QUÉ LE PASÓ", "SEGÚN ELÍAS, SE APROBÓ SIN CUMPLIR EL PLAZO OFICIAL"),
@@ -302,6 +305,7 @@ S.pz("GAL2", "imagen", 1855, G_DX - 480, G_Y, G_ANCHO, "un grabado de Lima retra
      src=GAL + "gallinazos-2-animacion-15s.mp4", libre=True, video={"desde": 3, "corte": True, "inicio": round(g0 + 8.0, 2)}, **GR)
 S.quita("GAL1", round(g0 + 8.0, 2))
 S.plano(A("Antonio Gutiérrez de la Fuente") - 0.3, ["LF", "ACUS"], emax=1.2, dura=1.0, peso="pesado", motivo="la escena abre en su hoja: La Fuente y su acusación (C13)")
+# ACUSACIÓN (1831) no va abajo: el riel de cuadro empieza en 1851 y el rótulo quedaba fuera (cuadros del 5 dic.)
 S.plano(A("En mil ochocientos treinta y uno") - 0.2, ["LF", "ACUS"], emax=1.2, dura=1.0, peso="pesado", ano=1831, motivo="el cursor del riel va a 1831 cuando la voz dice el año de la acusación (A6); la cámara no se mueve")
 S.plano(A("Años después") - 0.2, ["LF", "VUELVE"], emax=1.2, dura=1.0, peso="pesado", motivo="el cursor vuelve a los años de la consolidación con «regresó al gobierno»")
 S.plano(g0 - 0.2, ["GAL1"], emax=1.0, dura=1.4, peso="pesado", motivo="el grabado: la cámara lo toma entero y se queda hasta el cigarro (la pieza lleva 23 s de video)")
@@ -351,7 +355,7 @@ S.cierra()
 # ══════════ s06 · la defensa de Echenique ══════════
 Y6a, Y6b, Y6c, Y6d = 19900, 20150, 20400, 20650
 S = Esc("s06", "III · la defensa de Echenique", 3, "de «Echenique dijo que miles de familias se beneficiaron» a «la consolidación concentró la riqueza del guano y dañó el crédito que debía levantar»",
-        "el acta de Echenique se sella CONTINÚA; la grava es una sola pieza; las dos barras (100 y 65) van juntas y la segunda base (PBI) llega en el respiro")
+        "el acta de Echenique se sella CONTINÚA; la grava es una sola pieza; las dos barras (100 y 65) van juntas y sin PBI (G5; Gerson, 5 dic.)")
 A = S.A
 S.pz("LIB55", "recorte", 1855, -400, Y6a, 260, "publicó su defensa", src=RC + "libro-cuero.png", prop=prop(RC + "libro-cuero.png"), z=55, rot=-3, cam=False)
 S.pz("FAM", "ficha", 1855, 0, Y6a, 520, "miles de familias", titulo="BENEFICIO PARA MILES DE FAMILIAS", texto="PARÁFRASIS DE LO QUE SOSTENÍA SU DEFENSA", sub="RECREACIÓN", ref="Q, P. 173, N. 117", tam=26, rot=1)
@@ -359,10 +363,10 @@ S.plano(A("publicó su defensa") - 0.3, ["LIB55", "FAM"], emax=1.2, dura=1.0, pe
 S.pz("CINIC", "tira", 1855, 520, Y6a, 520, "una cínica pretensión", texto="«LA CÍNICA PRETENSIÓN DE ECHENIQUE»", ref="Q, P. 173", tam=26, rot=-1)
 S.pz("POCOS", "ficha", 1855, -400, Y6b, 560, "casi todos los vales que aún faltaba pagar", titulo="CASI TODOS LOS VALES PENDIENTES", texto="EN MANOS DE UNOS CUANTOS COMERCIANTES Y ESPECULADORES", ref="Q, P. 173", tam=26, rot=1)
 S.pz("FUERA6", "tira", 1855, 280, Y6b, 520, "quedaron fuera", texto="LA MAYORÍA DE LOS RECLAMANTES ORIGINALES QUEDÓ FUERA", ref="Q, P. 173", tam=24, rot=-1)
-h_ech = S.acta(A("trece mil ochocientos") - 3.2, "investigado", "JOSÉ RUFINO ECHENIQUE", MED("echenique"),
+h_ech = S.acta(A("trece mil ochocientos") - 3.2, "investigado", "DECLARÓ: NO HABERSE BENEFICIADO PERSONALMENTE", MED("echenique"),
        [("NOMBRE", "JOSÉ RUFINO ECHENIQUE"), ("CARGO Y AÑOS", "PRESIDENTE DEL PERÚ · 1851-1855"), ("QUÉ HIZO", "LE DIJO A ELÍAS QUE EL RECLAMO NO CUMPLÍA EL PLAZO"),
         ("CUÁNTO DINERO SE LLEVÓ", "OFICIAL: 13 800 EN VALES · SOSPECHA: HASTA 2 MILLONES"), ("QUÉ LE PASÓ", "SE DEFENDIÓ EN 1855 · EXILIO; VOLVIÓ Y SE REHABILITÓ"),
-        ("FUENTE", "QUIROZ, PP. 168, 171, 173, 176, 205, N. 126")], sello="CONTINÚA")   # fe §1.3; [Gerson] DECLARÓ como sub
+        ("FUENTE", "QUIROZ, PP. 168, 171, 173, 176, 205, N. 126")], sello="CONTINÚA")   # fe §1.3; DECLARÓ va como sub (Gerson, 5 dic.)
 # C31 · mascota (escalón 2; guion ESC 6: «el gato, en el único respiro sin víctimas a la vista»): al cerrarse el acta, entra caminando y se sienta junto al libro de la defensa
 _cj = caja(EP.piezas["LIB55"][1])
 _gx, _gy = _cj[0] - _cj[2] / 2 - 120, _cj[1] + _cj[3] / 2 - 30
@@ -413,6 +417,7 @@ S.hito("h-carta-murrieta", "a la casa de comercio Murrieta, de Londres", barra=N
 S.pz("ARR49", "tira", 1855, 250, H7c, 480, "el arreglo de la deuda con Londres de mil ochocientos cuarenta y nueve", texto="1849 · ARREGLO DE LA DEUDA EXTERNA", ref="Q, P. 178", tam=24, rot=-1)
 S.plano(A("el ministro al que La Fuente le pidió firmar") - 0.2, ["MEND"], emax=1.6, dura=1.6, peso="pesado", motivo="vuelve Mendiburu entre las dos cartas de La Fuente (Ep. 3, ESC 4)")
 S.hito("h-mision-mendiburu", "Echenique lo envió a Londres", barra=None)
+S.rotulo_abajo(1853, "MENDIBURU A LONDRES", S.A("Echenique lo envió a Londres"), S.A("parte de la deuda que se infló en Lima") - 0.2, iconos=[UT + "contrato-emprestito.png"], fila=0, ancla="centro", corcho=True)
 # C22 (composición: A, los dos encargos en espejo sobre 960): dos sobres (imágenes, ya no tiras que describen un sobre que no está); del segundo asoma un vale
 S.pz("SOB1", "imagen", 1855, -300, H7d, 300, "Uno era renegociar aquel arreglo", src=UT + "sobre-pago.png", aspecto=asp(UT + "sobre-pago.png"), pie="RENEGOCIAR EL ARREGLO DE 1849", ref="Q, P. 179", recreacion=True, rot=-1.5)
 S.pz("SOB2", "imagen", 1855, 300, H7d, 300, "el otro tenía que ver con estos mismos vales", src=UT + "sobre-pago.png", aspecto=asp(UT + "sobre-pago.png"), pie="ESTOS MISMOS VALES", ref="Q, P. 179", recreacion=True, rot=1.5)
