@@ -1477,7 +1477,7 @@ def _esc_atenua(self, piezas):
         if ids is None:
             continue
         tramos.append([t_prev, en, lit])
-        lit, t_prev = C.encendidas([i for i in ids if i in orden], lambda i: orden[i]), en
+        lit, t_prev = C.encendidas([i for i in ids if i in orden], lambda i: orden[i], getattr(EP, "presupuesto", C.PRESUPUESTO)), en
     tramos.append([t_prev, self.fin + 1, lit])
     texto = [p for p in piezas if p["tipo"] in C.CON_TEXTO]
     vent = {}
