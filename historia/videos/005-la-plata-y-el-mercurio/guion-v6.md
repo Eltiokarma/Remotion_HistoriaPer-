@@ -5,7 +5,7 @@
 **Estado:** versión 6 del 3 de diciembre de 2026, sobre `guion-v5.md` (el del animatic A6, que no se toca: es el historial). Responde a las dos notas de Gerson al A6 que piden más guion: la carta de Ulloa a Amat (ESC 6, hacia 10:45) y la cuenta de la corrupción (ESC 9). Plan: [`plan_revision_s06_s09_2026-12-03.md`](plan_revision_s06_s09_2026-12-03.md). Cambian **solo la cola de la ESC 6** (lo que sigue al silencio de «y perdió») **y la ESC 9 entera**; lo demás es la v5 tal cual, y el estado de la v5 sigue valiendo para lo que no cambió. Cotejo independiente frase por frase: [`revision_manuscrito_v6.md`](revision_manuscrito_v6.md); prueba de comprensión con un lector sin contexto e informe: [`revision_s06_s09_2026-12-03.md`](revision_s06_s09_2026-12-03.md). Tomas de voz: [`tomas_v6.md`](tomas_v6.md). Recursos nuevos: [`recursos_v8.md`](recursos_v8.md).
 **Estado de la v5, que sigue valiendo para lo que no cambió:** versión 5 del 3 de diciembre de 2026, sobre `guion-v4.md`; aplica las notas de tipo GUION de [`revision_gerson_A4_2026-12-02.md`](revision_gerson_A4_2026-12-02.md).
 **Recotejo con el libro (pp. 59-104):** hecho el 1 de diciembre de 2026 contra `../../bibliografia/quiroz-2013-texto/Parte_01_PDF_001-103.md`, cuando Gerson entregó la parte 1. Tabla dato por dato y lo que se corrigió aquí: [`recotejo_parte1_2026-12-01.md`](recotejo_parte1_2026-12-01.md).
-**Pregunta central:** si los que debían corregir el abuso eran los que abusaban, ¿quién podía pararlo? (Q, p. 72). Suena hacia los 10 s y se responde en la ESC 8 (Q, p. 126).
+**Pregunta central:** ¿quién podía parar la corrupción si quienes debían corregirla eran los corruptos? (Q, p. 72). Empieza hacia los 14 s y se responde en la ESC 8 (Q, p. 126).
 **Palabra del episodio:** *premio* (Q, p. 122). No cambia.
 **Duración estimada:** la de la v5 más unos 45 s de voz en la ESC 6 y unos 45 s en la ESC 9; se mide con las tomas (`tomas_v6.md`).
 **Formato para los scripts.** Igual que la v5. `narracion_construir.py` lee ya este archivo (`guion-v6.md`), con `EMOCION` al día (s06: 25 frases; s07: 17; s09: 17).
@@ -257,14 +257,14 @@ La pregunta para cada concepto: ¿un espectador nuevo entiende **cómo funciona*
 
 ## ESC 0 — Gancho: Huancavelica, 1758
 
-Recoge la última frase del Prólogo («El libro empieza en Huancavelica, en mil setecientos cincuenta y ocho… Intentó limpiarla. Y perdió.») y la cumple en ocho segundos.
+Recoge la última frase del Prólogo («El libro empieza en Huancavelica, en mil setecientos cincuenta y ocho… Intentó limpiarla. Y perdió.») y la cumple en unos catorce segundos (v6.1: antes de la pregunta hay que decir de qué se limpia).
 
 **Cambio:** de «llega un gobierno nuevo» a «el que llegó a limpiar es el acusado, y se abre un expediente para saber qué le pasó a cada uno».
 
 **VO:**
-Huancavelica, mil setecientos cincuenta y ocho. [PAUSA 0,6s] Antonio de Ulloa llega a gobernar este pueblo y su mina, e intenta limpiarla. [PAUSA 0,6s] En menos de seis años, el acusado es él. [PAUSA 1,2s]
+Huancavelica, mil setecientos cincuenta y ocho. [PAUSA 0,6s] Antonio de Ulloa llega a gobernar este pueblo y su mina, donde encuentra fraudes en las rentas del rey. [PAUSA 0,5s] Intenta castigarlos y, en menos de seis años, el acusado es él. [PAUSA 1s]
 
-Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién podía pararlo? [PAUSA 1,5s]
+¿Quién podía parar la corrupción si quienes debían corregirla eran los corruptos? [PAUSA 1,5s]
 
 Ulloa era marino y hombre de ciencia, y la mina era la única fuente importante de mercurio en América. [PAUSA 0,6s] A ese metal también se le llamaba azogue, y era fundamental para refinar la plata. [PAUSA 1,2s]
 
@@ -276,6 +276,8 @@ Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia 
 
 **Voz v4:** **cambia** (13 frases; la v3 tenía 12). Una frase nueva, la 11: «Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú.» Las otras doce, iguales. Por qué: quien llega del Prólogo oye que esto es lo que se le prometió, y quien llega de la calle se entera de que hay un libro y un autor antes de que aparezca el corcho. Va **después** del gancho y de la pregunta: los primeros diez segundos no se tocan.
 
+**Voz v6 → v6.1 (5 dic.):** **cambian las tres primeras frases y la pregunta; siguen 13 frases** (s00 conserva las etiquetas: la pregunta, frase 4, baja con `[serious] [softly]`). Apuntes G1 y G2 de Gerson (`revision_gerson_2026-12-05.md`). G1: «e intenta limpiarla» no decía de qué; ahora dice qué encontró Ulloa («fraudes en las rentas del rey», Q, p. 59, que él «se encontró con» al llegar en noviembre de 1758) y qué intentó («castigarlos», Q, p. 60: «esfuerzos reformistas […] por corregir y castigar estas transgresiones»). No se dice que lo mandaran a averiguar por qué la mina rendía poco: Q no lo dice. G2: la pregunta ya no repite «los mismos que abusaban», que, pegada a «el acusado es él», hacía creer que Ulloa robaba; ahora pregunta por la corrupción y por quienes debían corregirla, con las palabras de la cita de la ESC 1 («aquellos que debieran corregirlo», Q, p. 72), que así queda como su respuesta. Medida: unos 17,7 s hasta el final de la pregunta, que empieza hacia los 14 s (la v6 llegaba a 16,8 s; ver `gancho_v61_2026-12-05.md`). **Ajuste que queda para Gerson:** la ESC 8 repite la pregunta con «Entonces, ¿quién podía pararlo?»; para que siga siendo eco exacto pasaría a «¿quién podía pararla?» (una palabra, toma nueva de esa frase). Mientras no se cambie, «pararlo» se entiende por «el abuso» de la ESC 1.
+
 **Línea:** el riel se dibuja por primera vez con la pregunta (ver Aire). Cursor en **1758**. Hitos: `h-ulloa-llega-1758`, `h-acusado-1764`, `h-vega-1755`.
 
 **Piezas y anclas:**
@@ -286,9 +288,10 @@ Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia 
 | «Huancavelica, mil setecientos cincuenta y ocho» | Mapa: de Sudamérica a los Andes centrales, hasta el punto rojo. Ficha `HUANCAVELICA · 4 DE NOVIEMBRE DE 1758` | Q, p. 59 y n. 1 (el día está donde la nota continúa, p. 60) |
 | «Antonio de Ulloa» | Su foto, con marco **añil** y pestaña `DENUNCIÓ`. Ficha `ANTONIO DE ULLOA (1716-1795) · GOBERNADOR Y SUPERINTENDENTE DE LA MINA` | Q, p. 59; p. 60 |
 | «este pueblo y su mina» | La villa de Huancavelica (imagen grande, paneo corto) y, al fondo, la bocamina | Q, p. 59 |
-| «e intenta limpiarla» | La gota de mercurio sobre la bocamina se limpia de polvo | — |
+| «donde encuentra fraudes en las rentas del rey» | El libro de cuentas de la mina, con la columna de rentas reales marcada por el corrector: `FRAUDES EN LA RECEPCIÓN Y CONTABILIDAD DE RENTAS REALES` | Q, p. 59 |
+| «Intenta castigarlos» | La gota de mercurio sobre la bocamina se limpia de polvo (el gesto de «limpiar» pasa a la imagen) | Q, p. 60 |
 | «el acusado es él» | Sello rojo `ACUSADO` sobre la franja blanca de la foto. Recorte del reloj de bolsillo, `EN MENOS DE 6 AÑOS` | Q, p. 88; p. 84 |
-| «¿quién podía pararlo?» | La pregunta en una ficha a máquina, `¿QUIÉN PODÍA PARARLO?`. Después, en el aire, el riel | Q, p. 72 |
+| «¿quién podía parar la corrupción…?» | La pregunta en una ficha a máquina, `¿QUIÉN PODÍA PARAR LA CORRUPCIÓN?`. Después, en el aire, el riel | Q, p. 72 |
 | «marino y hombre de ciencia» | Recorte del cuadrante (`obj-cuadrante.png`) junto a su foto | Q, p. 59 |
 | «la única fuente importante de mercurio en América» | Ficha `A UNOS 3600 METROS · LA ÚNICA FUENTE IMPORTANTE DE MERCURIO EN AMÉRICA` | Q, p. 59 |
 | «azogue» | La gota cae y se aplasta. Rótulo `AZOGUE = MERCURIO`; recorte de la badana | Q, p. 59 |
@@ -303,7 +306,7 @@ Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia 
 | «qué hizo, a quién perjudicó y qué le pasó» | El acta vacía de Vega: se enciende un campo por palabra. `QUÉ LE PASÓ: —`. **Mascota 2** | DIRECCION §3 |
 
 **Aire:**
-- Después de «¿quién podía pararlo?» (pausa de 1,5 s, que pasa a 4,5): **+3 s**. La pregunta queda sola y, debajo de ella, se traza el riel de izquierda a derecha, de `1560` a `1826`; se enciende el tramo `1750-1820` y el cursor cae en 1758 con un tic. Es la primera vez que el espectador ve la columna del video: necesita mirarla sin que le hablen.
+- Después de «¿quién podía parar la corrupción…?» (pausa de 1,5 s, que pasa a 4,5): **+3 s**. La pregunta queda sola y, debajo de ella, se traza el riel de izquierda a derecha, de `1560` a `1826`; se enciende el tramo `1750-1820` y el cursor cae en 1758 con un tic. Es la primera vez que el espectador ve la columna del video: necesita mirarla sin que le hablen.
 - La sorpresa del gato de la v3 (1,5 s) sale de aquí: pasa a la ESC 3. El respiro después de «unos doscientos» se queda en 1,5 s, con la llave roja quieta.
 - Total nuevo: **+1,5 s** (3 − 1,5).
 

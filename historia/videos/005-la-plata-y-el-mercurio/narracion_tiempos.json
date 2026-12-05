@@ -1,83 +1,83 @@
 {
  "s00": {
-  "duracion": 66.25,
+  "duracion": 69.19,
   "frases": [
    {
     "texto": "Huancavelica, mil setecientos cincuenta y ocho.",
     "desde": 0.3,
-    "hasta": 3.1,
+    "hasta": 3.18,
     "cubre": 1.0
    },
    {
-    "texto": "Antonio de Ulloa llega a gobernar este pueblo y su mina, e intenta limpiarla.",
-    "desde": 3.68,
-    "hasta": 7.84,
+    "texto": "Antonio de Ulloa llega a gobernar este pueblo y su mina, donde encuentra fraudes en las rentas del rey.",
+    "desde": 3.78,
+    "hasta": 8.96,
     "cubre": 1.0
    },
    {
-    "texto": "En menos de seis años, el acusado es él.",
-    "desde": 8.279,
-    "hasta": 10.88,
+    "texto": "Intenta castigarlos y, en menos de seis años, el acusado es él.",
+    "desde": 9.44,
+    "hasta": 13.76,
     "cubre": 1.0
    },
    {
-    "texto": "Si los que debían corregir el abuso eran los mismos que abusaban, ¿quién podía pararlo?",
-    "desde": 12.08,
-    "hasta": 16.78,
+    "texto": "¿Quién podía parar la corrupción si quienes debían corregirla eran los corruptos?",
+    "desde": 14.96,
+    "hasta": 19.3,
     "cubre": 1.0
    },
    {
     "texto": "Ulloa era marino y hombre de ciencia, y la mina era la única fuente importante de mercurio en América.",
-    "desde": 18.28,
-    "hasta": 23.98,
+    "desde": 20.8,
+    "hasta": 26.56,
     "cubre": 1.0
    },
    {
     "texto": "A ese metal también se le llamaba azogue, y era fundamental para refinar la plata.",
-    "desde": 24.34,
-    "hasta": 28.86,
+    "desde": 26.94,
+    "hasta": 31.46,
     "cubre": 1.0
    },
    {
     "texto": "Hasta que llegó Ulloa, mandaba un gobernador interino, es decir, provisional, y ese interino tenía que entregarle las cuentas.",
-    "desde": 30.06,
-    "hasta": 36.76,
+    "desde": 32.66,
+    "hasta": 39.54,
     "cubre": 1.0
    },
    {
     "texto": "No se las entregó: ni las del tesoro, ni las de los mineros, ni las del mercurio.",
-    "desde": 37.16,
-    "hasta": 41.56,
+    "desde": 39.98,
+    "hasta": 44.24,
     "cubre": 1.0
    },
    {
     "texto": "Según Ulloa, el interino había ganado por medios ilícitos más de treinta mil pesos al año.",
-    "desde": 42.56,
-    "hasta": 47.52,
+    "desde": 45.24,
+    "hasta": 50.32,
     "cubre": 0.9375
    },
    {
     "texto": "Un trabajador libre de la mina recibía unos doscientos.",
-    "desde": 47.82,
-    "hasta": 50.54,
+    "desde": 50.66,
+    "hasta": 53.48,
     "cubre": 1.0
    },
    {
     "texto": "Con este caso empieza el primer capítulo del libro de Alfonso Quiroz, Historia de la corrupción en el Perú.",
-    "desde": 52.04,
-    "hasta": 57.3,
+    "desde": 54.98,
+    "hasta": 60.14,
     "cubre": 1.0
    },
    {
     "texto": "Para responder esa pregunta, aquí se abre un expediente.",
-    "desde": 57.58,
-    "hasta": 60.46,
+    "desde": 60.5,
+    "hasta": 63.42,
     "cubre": 1.0
    },
    {
     "texto": "De cada persona de esta historia vamos a anotar qué hizo, a quién perjudicó y qué le pasó.",
-    "desde": 60.8,
-    "hasta": 65.96,
+    "desde": 63.8,
+    "hasta": 68.859,
     "cubre": 1.0
    }
   ]
