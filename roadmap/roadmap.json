@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -3881,14 +3881,14 @@
       "fase": "e1",
       "titulo": "Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie",
       "entregable": "Pregunta central nueva, expediente de Vega, regreso de 1744, corruptela con voz, cadena criollo-juez, Castelldosrius con los puntos unidos (fe del Escribano), «¿Cuánto dinero se llevó?», ESC 8 con la pregunta nueva y música de punta a punta desde la biblioteca común.",
-      "estado": "en_curso",
+      "estado": "hecho",
       "depende_de": [
         "e1-revision-gerson-2026-12-05"
       ],
       "prevista": null,
       "real": {
         "inicio": "2026-12-05",
-        "fin": null
+        "fin": "2026-12-05"
       },
       "bloqueo": null,
       "evidencia": [
@@ -3909,7 +3909,35 @@
         "render_s": 5035,
         "maquina": "contenedor de la sesión"
       },
-      "nota": "Voz nueva de s00, s01, s02 (respiro), s03 y s08. Imagen y música montadas; sin render (Gerson pidió no renderizar todavía). Decididos por Gerson: silencio de s06 se queda, ducking 20–24 dB, corruptela en el corcho, ficha antes de «su premio». Reglas de composición en pantalla escritas (manual, rejilla y comprobador de avisos); falta aplicarlas a s00–s03 según la auditoría.  Composición de s00–s03 corregida (Lima, Pisco, Quito, Vega, Felipe IV, actas) y riel de tiempo de todo el episodio con rótulos de abajo (cuadros fijos revisados, sin render). Antes de la muestra: dos respiros de 1,5 s en la ESC 3 (misma toma), sello de la ESC 8 en la pausa y efectos bajados bajo la voz. Muestra v8 renderizada en el contenedor el 2026-12-05 (GitHub Actions respondió 403 al lanzarla): 21:35, 720p, 64 MB, −16,2 LUFS, historia/out/muestra-ep1/ep1-v8-muestra.mp4 fuera de git (script: historia/scripts/muestra_50mb.sh); se sigue en otra cuenta desde historia/videos/005-la-plata-y-el-mercurio/RETOMAR_EP1.md; render 4494 s y total con compresión 5035 s, para escuchar los cruces de música y la ESC 8 completa."
+      "nota": "Voz nueva de s00, s01, s02 (respiro), s03 y s08. Imagen y música montadas; sin render (Gerson pidió no renderizar todavía). Decididos por Gerson: silencio de s06 se queda, ducking 20–24 dB, corruptela en el corcho, ficha antes de «su premio». Reglas de composición en pantalla escritas (manual, rejilla y comprobador de avisos); falta aplicarlas a s00–s03 según la auditoría.  Composición de s00–s03 corregida (Lima, Pisco, Quito, Vega, Felipe IV, actas) y riel de tiempo de todo el episodio con rótulos de abajo (cuadros fijos revisados, sin render). Antes de la muestra: dos respiros de 1,5 s en la ESC 3 (misma toma), sello de la ESC 8 en la pausa y efectos bajados bajo la voz. Muestra v8 renderizada en el contenedor el 2026-12-05 (GitHub Actions respondió 403 al lanzarla): 21:35, 720p, 64 MB, −16,2 LUFS, historia/out/muestra-ep1/ep1-v8-muestra.mp4 fuera de git (script: historia/scripts/muestra_50mb.sh); se sigue en otra cuenta desde historia/videos/005-la-plata-y-el-mercurio/RETOMAR_EP1.md; render 4494 s y total con compresión 5035 s, para escuchar los cruces de música y la ESC 8 completa. Cerrada al entregar la muestra v8; la revisión de Gerson sobre ella sigue en e1-revision-v8-2026-12-05."
+    },
+    {
+      "id": "e1-revision-v8-2026-12-05",
+      "fase": "e1",
+      "titulo": "Ep. 1 · Revisión de Gerson de la muestra v8 y corcho bajo el riel en la ESC 5, 6 y 8",
+      "entregable": "Apuntes de Gerson sobre la muestra v8 aplicados (revision_gerson_<fecha>.md) y ninguna pieza del corcho bajo el riel en la ESC 5 (10:17), la ESC 6 (11:21) y la ESC 8 (16:33–16:58).",
+      "estado": "en_curso",
+      "depende_de": [
+        "e1-revision-gerson-2026-12-05-hi"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-05",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_riel_2026-12-05.md",
+        "historia/videos/005-la-plata-y-el-mercurio/riel_v8_antes_despues.jpg",
+        "historia/scripts/riel_bajo_mide.py"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      },
+      "nota": "Retomado en otra cuenta desde RETOMAR_EP1.md. Corcho bajo el riel cerrado en la ESC 5, 6 y 8 desde animatic_escenas.py, sin tocar el motor ni el empuje global: de 309,0 a 228,0 segundos-pieza (scripts/riel_bajo_mide.py, nuevo), cuadros a 1080p revisados; validar, tsc y reglas limpios; sin render. Faltan los apuntes de Gerson sobre la v8 y sus respuestas a la Parte D de NIVEL_EP1. En R2, 18 ventanas aplanadas del Ep. 1 no coinciden con la huella del manifiesto (se bajaron otras versiones): no se tocaron."
     },
     {
       "id": "e2-nivel-ep1",

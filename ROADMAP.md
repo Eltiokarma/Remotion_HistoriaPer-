@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-05**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-12-04**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **108** · 🔄 en curso: **14** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **109** · 🔄 en curso: **14** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -106,6 +106,7 @@ gantt
   Motor A7, tandas 3 y 4 cuenta 1776–1781, foco más visible, lentes por ángulo, mula terca, soles de hoy y referencias chicas :done, e1nep1motora7tandas34, 2026-12-03, 1d
   Ep. 1 efectos y ambientes montados por escena (sonido v2) :done, e1oep1sonidov2efectosambientes, 2026-12-03, 1d
   Ep. 1 · Apuntes de Gerson sobre los dos primeros minutos (G1–G13) :done, e1revisiongerson20261205, 2026-12-05, 1d
+  Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie :done, e1revisiongerson20261205hi, 2026-12-05, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -166,7 +167,7 @@ gantt
   Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md) riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones :done, e2nivelep1, 2026-12-05, 1d
 ```
 
-Sin fecha (30): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-gerson-2026-12-05-hi` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
+Sin fecha (30): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
 
 ## Tareas
 
@@ -645,13 +646,20 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 674 s en contenedor de la sesión · tokens ¿?
   - Nota: G1–G13 aplicados en s00–s01; muestra 0:00–2:15 entregada (historia/out/ep1-muestra-revision-G-0000-0215.mp4, fuera de git). Pendiente de Gerson: tres preguntas (¿A quién perjudicó? no se responde), «pararlo» en ESC 8, libro de cuentas de fraudes.
   - Evidencia: [005-la-plata-y-el-mercurio/revision_gerson_2026-12-05.md](historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05.md) · [005-la-plata-y-el-mercurio/revision_gerson_2026-12-05_aplicada.md](historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05_aplicada.md) · [005-la-plata-y-el-mercurio/gancho_v61_2026-12-05.md](historia/videos/005-la-plata-y-el-mercurio/gancho_v61_2026-12-05.md)
-- [ ] **Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie** `e1-revision-gerson-2026-12-05-hi` — 🔄 en curso
+- [x] **Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie** `e1-revision-gerson-2026-12-05-hi` — ✅ hecho
   - Entregable: Pregunta central nueva, expediente de Vega, regreso de 1744, corruptela con voz, cadena criollo-juez, Castelldosrius con los puntos unidos (fe del Escribano), «¿Cuánto dinero se llevó?», ESC 8 con la pregunta nueva y música de punta a punta desde la biblioteca común.
   - Depende de: `e1-revision-gerson-2026-12-05`
-  - Prevista: — · Real: 2026-12-05 → …
+  - Prevista: — · Real: 2026-12-05
   - Tiempo: H ¿? · A ¿? · R 5035 s en contenedor de la sesión · tokens ¿?
-  - Nota: Voz nueva de s00, s01, s02 (respiro), s03 y s08. Imagen y música montadas; sin render (Gerson pidió no renderizar todavía). Decididos por Gerson: silencio de s06 se queda, ducking 20–24 dB, corruptela en el corcho, ficha antes de «su premio». Reglas de composición en pantalla escritas (manual, rejilla y comprobador de avisos); falta aplicarlas a s00–s03 según la auditoría.  Composición de s00–s03 corregida (Lima, Pisco, Quito, Vega, Felipe IV, actas) y riel de tiempo de todo el episodio con rótulos de abajo (cuadros fijos revisados, sin render). Antes de la muestra: dos respiros de 1,5 s en la ESC 3 (misma toma), sello de la ESC 8 en la pausa y efectos bajados bajo la voz. Muestra v8 renderizada en el contenedor el 2026-12-05 (GitHub Actions respondió 403 al lanzarla): 21:35, 720p, 64 MB, −16,2 LUFS, historia/out/muestra-ep1/ep1-v8-muestra.mp4 fuera de git (script: historia/scripts/muestra_50mb.sh); se sigue en otra cuenta desde historia/videos/005-la-plata-y-el-mercurio/RETOMAR_EP1.md; render 4494 s y total con compresión 5035 s, para escuchar los cruces de música y la ESC 8 completa.
+  - Nota: Voz nueva de s00, s01, s02 (respiro), s03 y s08. Imagen y música montadas; sin render (Gerson pidió no renderizar todavía). Decididos por Gerson: silencio de s06 se queda, ducking 20–24 dB, corruptela en el corcho, ficha antes de «su premio». Reglas de composición en pantalla escritas (manual, rejilla y comprobador de avisos); falta aplicarlas a s00–s03 según la auditoría.  Composición de s00–s03 corregida (Lima, Pisco, Quito, Vega, Felipe IV, actas) y riel de tiempo de todo el episodio con rótulos de abajo (cuadros fijos revisados, sin render). Antes de la muestra: dos respiros de 1,5 s en la ESC 3 (misma toma), sello de la ESC 8 en la pausa y efectos bajados bajo la voz. Muestra v8 renderizada en el contenedor el 2026-12-05 (GitHub Actions respondió 403 al lanzarla): 21:35, 720p, 64 MB, −16,2 LUFS, historia/out/muestra-ep1/ep1-v8-muestra.mp4 fuera de git (script: historia/scripts/muestra_50mb.sh); se sigue en otra cuenta desde historia/videos/005-la-plata-y-el-mercurio/RETOMAR_EP1.md; render 4494 s y total con compresión 5035 s, para escuchar los cruces de música y la ESC 8 completa. Cerrada al entregar la muestra v8; la revisión de Gerson sobre ella sigue en e1-revision-v8-2026-12-05.
   - Evidencia: [005-la-plata-y-el-mercurio/revision_gerson_2026-12-05b.md](historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05b.md) · [005-la-plata-y-el-mercurio/revision_gerson_2026-12-05c.md](historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05c.md) · [005-la-plata-y-el-mercurio/revision_gerson_2026-12-05_HI_aplicada.md](historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05_HI_aplicada.md) · [005-la-plata-y-el-mercurio/musica_v3_2026-12-05.md](historia/videos/005-la-plata-y-el-mercurio/musica_v3_2026-12-05.md) · [musica/BIBLIOTECA.md](historia/musica/BIBLIOTECA.md) · [videos/COMPOSICION_PANTALLA.md](historia/videos/COMPOSICION_PANTALLA.md) · [005-la-plata-y-el-mercurio/auditoria_composicion_2026-12-05.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_composicion_2026-12-05.md) · [005-la-plata-y-el-mercurio/auditoria_riel_2026-12-05.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_riel_2026-12-05.md) · [005-la-plata-y-el-mercurio/RETOMAR_EP1.md](historia/videos/005-la-plata-y-el-mercurio/RETOMAR_EP1.md) · [scripts/muestra_50mb.sh](historia/scripts/muestra_50mb.sh)
+- [ ] **Ep. 1 · Revisión de Gerson de la muestra v8 y corcho bajo el riel en la ESC 5, 6 y 8** `e1-revision-v8-2026-12-05` — 🔄 en curso
+  - Entregable: Apuntes de Gerson sobre la muestra v8 aplicados (revision_gerson_<fecha>.md) y ninguna pieza del corcho bajo el riel en la ESC 5 (10:17), la ESC 6 (11:21) y la ESC 8 (16:33–16:58).
+  - Depende de: `e1-revision-gerson-2026-12-05-hi`
+  - Prevista: — · Real: 2026-12-05 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Retomado en otra cuenta desde RETOMAR_EP1.md. Corcho bajo el riel cerrado en la ESC 5, 6 y 8 desde animatic_escenas.py, sin tocar el motor ni el empuje global: de 309,0 a 228,0 segundos-pieza (scripts/riel_bajo_mide.py, nuevo), cuadros a 1080p revisados; validar, tsc y reglas limpios; sin render. Faltan los apuntes de Gerson sobre la v8 y sus respuestas a la Parte D de NIVEL_EP1. En R2, 18 ventanas aplanadas del Ep. 1 no coinciden con la huella del manifiesto (se bajaron otras versiones): no se tocaron.
+  - Evidencia: [005-la-plata-y-el-mercurio/auditoria_riel_2026-12-05.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_riel_2026-12-05.md) · [005-la-plata-y-el-mercurio/riel_v8_antes_despues.jpg](historia/videos/005-la-plata-y-el-mercurio/riel_v8_antes_despues.jpg) · [scripts/riel_bajo_mide.py](historia/scripts/riel_bajo_mide.py)
 
 ### Episodio 0·3 · La deuda defraudada
 
