@@ -331,8 +331,10 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
 
 ## Música
 
-- **Mu1. La música no es una alfombra:** entra, sale y cambia, con tres estados (ausente, presente, protagonista) más bajo y
-  nota; no empieza hasta que cae la pregunta central. Con la alfombra provisional la música bombeaba: 88 subidas de 8 dB o más
+- **Mu1. La música no es una alfombra, pero tampoco se va (revisada 2026-12-05, Gerson: «todo el video tiene que tener música»):** suena de
+  punta a punta y cambia de estado (bajo, presente, protagonista, nota) y de pista; la única ausencia es el silencio deliberado.
+  Sale de la biblioteca común (`historia/musica/BIBLIOTECA.md`), no se hace música por episodio. Antes (v2): tres estados con ausente,
+  sin música hasta la pregunta central. Con la alfombra provisional la música bombeaba: 88 subidas de 8 dB o más
   en 18 minutos. (`auditoria_sonido_2026-12-03` §0; `musica_v2_2026-12-03` §2.)
 - **Mu2. En las pausas de la voz la música sube como máximo 5 dB, y en 1,5 s en vez de 0,75;** vuelve despacio solo en las
   pausas largas. Solo los respiros que el plan declara libres escapan al tope. **[Gerson]** («en los silencios deberías bajarle
@@ -344,8 +346,9 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
   escucha.)
 - **Mu5. El silencio deliberado se prepara:** la música debe estar presente justo antes («para que se sienta»), se corta en
   seco y nada de mesa, mundo ni efectos entra durante el silencio de «y perdió» (2,35 s). (`musica_v2` §2; `sonido_v2`.)
-- **Mu6. La música sale antes del corte y la escena nueva abre sin música** («como una página nueva»); la música nunca entra
-  dentro del mundo de la mina. (`musica_v2` §2, puentes s00→s01 y s04→s05.)
+- **Mu6. (Sustituida el 2026-12-05.) Antes: la música salía antes del corte y la escena nueva abría sin música.** Ahora la música cruza los
+  cortes (J/L, fundido igual-potencia sobre pulso o compás, bucles en compases enteros). Lo que queda vigente: la música nunca entra
+  dentro del mundo de la mina como si sonara en él. (`musica_v2` §2, puentes s00→s01 y s04→s05.)
 - **Mu7. Ninguna tarjeta final queda muda ni empieza antes de tiempo:** el tema del canal entraba 20 s antes, bajo la voz, y los
   últimos 10 s del Ep. 1 y los 10,9 s finales de la ESC 4 del Ep. 2 quedaban sin música. El tema se ancla a la tarjeta o al
   negro. **[trampa]** (`auditoria_sonido_2026-12-03` §0.)
@@ -508,8 +511,8 @@ Reglas que chocan entre documentos. Aquí se listan; el árbitro decide cuál ma
 
 1. **Música continua o con ausencias.** `LECCIONES_ANIMATIC` §21 pide «música continua en cada escena, sin silencios internos»;
    CLAUDE §6 y la música v2 piden estados con ausencia, silencio deliberado y «puentes» sin música. La auditoría del 3-dic
-   mostró que la alfombra bombea. Propuesta: manda el spotting por estados (Mu1); Lecciones §21 queda solo para animatics
-   provisionales.
+   mostró que la alfombra bombea. **Resuelta por Gerson el 2026-12-05:** música continua en todo el video (Mu1); manda el spotting por
+   estados, pero sin tramos sin música salvo el silencio deliberado.
 2. **Pausas dentro de la voz.** Lecciones §3 dice que ninguna pausa pasa de 1,5 s salvo el silencio deliberado (1,5–2 s);
    CLAUDE §6 dice 1,5–3 s; el Ep. 2 A3 dejó pausas de acta de 4–4,5 s (y de 6 s en el muelle) y el Ep. 1 respiros de 14 s con
    música. Falta distinguir «pausa dentro de la toma» de «respiro de montaje» y fijar el tope de cada una.

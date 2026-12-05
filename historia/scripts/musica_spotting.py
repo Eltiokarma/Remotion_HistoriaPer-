@@ -245,7 +245,7 @@ class Capa:
     pista: str
     t_pista: float
     t_escena: float
-    env: list[tuple[float, str | None]]
+    env: list[tuple[float, str | tuple[str, float] | None]]
     stems: tuple[str, ...] | None = None
     motivo: str = ""
     db: float = 0.0            # ajuste fino sobre el estado
@@ -317,9 +317,14 @@ def render_escena(esc: Escena, capas: list[Capa], fuentes: Fuentes, libres: list
             if s is None:
                 sin_a.append(0.0); bajo_a.append(0.0)
             else:
+                # un punto puede ser («estado», g): el estado por una ganancia en amplitud g (0–1); así se hacen los fundidos cruzados
+                # de potencia constante entre dos pistas distintas (v3 del Ep. 1)
+                g_ = 1.0
+                if isinstance(s, tuple):
+                    s, g_ = s
                 ds, db_ = ESTADOS[s]
-                sin_a.append(10 ** ((esc.voz_lufs + ds + c.db - ref) / 20))
-                bajo_a.append(10 ** ((esc.voz_lufs + min(db_, ds) + c.db - ref) / 20))
+                sin_a.append(g_ * 10 ** ((esc.voz_lufs + ds + c.db - ref) / 20))
+                bajo_a.append(g_ * 10 ** ((esc.voz_lufs + min(db_, ds) + c.db - ref) / 20))
         gs = np.interp(tt, pts, sin_a)
         gb = np.interp(tt, pts, bajo_a)
         mm = m[ia:ib]
@@ -329,7 +334,7 @@ def render_escena(esc: Escena, capas: list[Capa], fuentes: Fuentes, libres: list
         mix[ia:ib] += frag * g[:, None]
         informe.append({"pista": c.pista + (f" [{'+'.join(c.stems)}]" if c.stems else ""), "pista_desde": round(c.t_pista + (a - c.t_escena), 2),
                         "pista_hasta": round(c.t_pista + (b - c.t_escena), 2), "escena_desde": round(a, 2), "escena_hasta": round(b, 2),
-                        "estados": sorted({s for _, s in c.env if s}), "motivo": c.motivo, "lufs_fragmento": round(ref, 1)})
+                        "estados": sorted({(s[0] if isinstance(s, tuple) else s) for _, s in c.env if s}), "motivo": c.motivo, "lufs_fragmento": round(ref, 1)})
     # el silencio declarado: corte con 6 cuadros de fundido al entrar, y nada hasta su final
     if esc.silencio:
         a, b = esc.silencio

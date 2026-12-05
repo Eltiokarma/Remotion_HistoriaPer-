@@ -135,7 +135,7 @@ export const REGLAS_DE_OFICIO = {
   'intensidad-plana': 'curva de intensidad plana',
   'pico-temprano': 'el pico de intensidad muy al principio',
   'sin-silencio': 'ningún silencio deliberado',
-  'estados-musica': 'la música no pasa por ausente, presente y protagonista',
+  'estados-musica': 'la música no pasa por bajo, presente y protagonista (la música es continua desde 2026-12-05)',
   ducking: 'ducking fuera de −12 a −18 dB',
   'largo-silencio': 'silencio fuera de 1,5–3 s',
   paleta: 'un color fuera de la paleta',

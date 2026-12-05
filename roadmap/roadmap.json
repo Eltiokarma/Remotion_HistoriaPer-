@@ -3875,6 +3875,36 @@
         "maquina": "contenedor de la sesión"
       },
       "nota": "G1–G13 aplicados en s00–s01; muestra 0:00–2:15 entregada (historia/out/ep1-muestra-revision-G-0000-0215.mp4, fuera de git). Pendiente de Gerson: tres preguntas (¿A quién perjudicó? no se responde), «pararlo» en ESC 8, libro de cuentas de fraudes."
+    },
+    {
+      "id": "e1-revision-gerson-2026-12-05-hi",
+      "fase": "e1",
+      "titulo": "Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie",
+      "entregable": "Pregunta central nueva, expediente de Vega, regreso de 1744, corruptela con voz, cadena criollo-juez, Castelldosrius con los puntos unidos (fe del Escribano), «¿Cuánto dinero se llevó?», ESC 8 con la pregunta nueva y música de punta a punta desde la biblioteca común.",
+      "estado": "en_curso",
+      "depende_de": [
+        "e1-revision-gerson-2026-12-05"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-05",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05b.md",
+        "historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05c.md",
+        "historia/videos/005-la-plata-y-el-mercurio/revision_gerson_2026-12-05_HI_aplicada.md",
+        "historia/videos/005-la-plata-y-el-mercurio/musica_v3_2026-12-05.md",
+        "historia/musica/BIBLIOTECA.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      },
+      "nota": "Voz nueva de s00, s01, s02 (respiro), s03 y s08. Imagen y música montadas; sin render (Gerson pidió no renderizar todavía). Pendiente de Gerson: silencio de s06, ducking 21–23 dB, corruptela a pantalla negra, escuchar los cruces de música y la ESC 8 completa."
     }
   ]
 }

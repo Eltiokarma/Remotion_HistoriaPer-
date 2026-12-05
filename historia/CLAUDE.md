@@ -273,8 +273,10 @@ El sonido transforma lo que se ve; no lo acompaña nomás (Michel Chion). Es la 
   sostiene en las pausas cortas entre frases y vuelve despacio solo en las pausas largas.
 - **Silencio deliberado:** al menos un momento de 1,5–3 s sin música por video, justo antes o
   después del dato más fuerte. En el guion: `[SILENCIO 2s]`; en `escenas.json`: `audio.silencio`.
-- **La música no es una alfombra:** entra, sale, cambia. Mínimo tres estados por video (ausente,
-  presente, protagonista). Se compone sobre los beats de cada escena (`scripts/generar_audio.py`).
+- **Música continua (Gerson, 2026-12-05):** todo el video lleva música de principio a fin, sin
+  tramos vacíos; la única ausencia permitida es el silencio deliberado de arriba. Sale de la
+  biblioteca común (`musica/BIBLIOTECA.md`), no de piezas hechas para un episodio. Sigue sin ser
+  alfombra: cambia de estado (bajo, presente, protagonista, nota) y de pista. Se compone sobre los beats de cada escena (`scripts/generar_audio.py`).
 - **Cortes J y L** entre escenas por defecto (12 y 15 frames); un corte duro es la excepción y se
   declara (`"transicion_salida": "duro"`).
 - **Ambiente real:** viento, agua del lago, feria, campanas. Preferir grabaciones propias de Gerson.
@@ -419,7 +421,7 @@ exactamente qué campo está mal.
 **Sonido**
 
 - [ ] Al menos un silencio deliberado.
-- [ ] La música cambia de estado al menos tres veces.
+- [ ] La música suena de punta a punta (salvo el silencio deliberado) y cambia de estado al menos tres veces.
 - [ ] Transiciones con J/L por defecto.
 - [ ] Ningún audio entra o sale en seco sin intención.
 

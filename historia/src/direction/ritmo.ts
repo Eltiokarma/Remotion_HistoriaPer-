@@ -12,7 +12,7 @@ export const SILENCIO_S: [number, number] = [1.5, 3];
 /** Ducking de la música bajo la voz, en dB. */
 export const DUCKING_DB: [number, number] = [-18, -12];
 /** Estados que debe recorrer la música en un video (al menos tres). */
-export const ESTADOS_MUSICA = ['ausente', 'presente', 'protagonista'] as const;
+export const ESTADOS_MUSICA = ['bajo', 'presente', 'protagonista'] as const;
 
 /** Índices i tales que las escenas i, i+1 e i+2 duran casi lo mismo. */
 export const triosParejos = (duraciones: number[], tolerancia = TOLERANCIA_DURACION): number[] => {

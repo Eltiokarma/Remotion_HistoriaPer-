@@ -888,3 +888,13 @@ Fuente del método: `005-…/equivalencia_pesos_soles_2026-12-03.md` (Gerson apr
 7. **Para el Ep. 2 y el 3.** Siguen con su método aprobado (precios de EE. UU.) hasta que Gerson decida; al rehacerlos con el
    motor, sus equivalencias pasan por `S.equivale` (con su nota propia en `NOTA_EQUIV`, que habrá que agregar) para que
    rijan las mismas comprobaciones.
+
+## Música continua (Gerson, 2026-12-05)
+
+«Todo el video tiene que tener música.» Regla vigente, y deja sin efecto el «ausente» del spotting por estados de la música v2:
+
+1. La música suena de principio a fin, también bajo el gancho y en los puentes entre escenas; cruza los cortes J/L.
+2. La única ausencia es el silencio deliberado de CLAUDE §6 (en el Ep. 1, los 2 s tras «y perdió», s06).
+3. No se hace música por episodio: se arma con las pistas de la biblioteca común (`historia/musica/BIBLIOTECA.md`) y se reutilizan.
+4. Se conservan los estados (bajo, presente, protagonista, nota) y el ducking v2; lo que cambia es que ninguno es «ausente».
+5. El Ep. 1 se rehízo así: `videos/005-la-plata-y-el-mercurio/musica_v3_2026-12-05.md`. Los Ep. 2 y 3 deben revisarse con esta regla.

@@ -219,10 +219,10 @@ PLAN[s] = p
 s = "s01"
 p = PlanEscena(motivo="Quito: viento de altura con un pájaro lejano mientras la cámara está en la foto. El informe secreto es mesa (seca). "
                       "El gato roba y come: foley, no música (la música le da su motivo; el foley, el cuerpo).")
-barco = pieza(s, "BARCO44")["en"]
-r_mar = respiro_de(s, barco)
-# el viaje de 1736 a 1744 se recorre en el respiro (el barco cruza el riel): se oye el mar, como una ventana corta que se va con la voz
-mar = Amb(A["pisco"], barco - 1.0, r_mar[1] + 0.4, 0.7, 0.8, "el viaje de 1736 a 1744, en el respiro: el oleaje del barco que cruza (auditoría §4)")
+barco = pieza(s, "NAVU")["en"]
+fin_mar = pieza(s, "MAR44")["en"] + 3.0
+# v6.2 (apunte H4): el regreso de 1744 ya tiene voz; el mar acompaña desde que entran los barcos hasta los papeles al agua
+mar = Amb(A["pisco"], barco - 0.5, fin_mar, 0.7, 0.8, "el regreso de 1744: barcos separados, la captura y los papeles al mar (Q, pp. 65-66)")
 p.ambientes = con_mesa(s, [mundo(s, "V_QUITO", "aves", motivo="Quito, 1735: viento de altura y aves lejanas (las aves y nubes de la imagen)"), mar])
 p.efectos = [
     Efe(H + "41-gato-pasos-b", mascota(s, "gato", "camina", 1), "mascota", "el gato llega"),

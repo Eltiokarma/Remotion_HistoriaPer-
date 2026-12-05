@@ -302,7 +302,10 @@ def mide(capas, filas, fps, total, escenas_json: Path, tmp: Path) -> dict:
             if not len(idx):
                 return None
             partes = [mus[int((t_db[sel][k] - 0.2 - a) * SR):int((t_db[sel][k] + 0.2 - a) * SR)] for k in idx[::4]]
-            x = np.concatenate([p for p in partes if len(p)]) if partes else np.zeros((1, 2))
+            partes = [p for p in partes if len(p)]
+            if not partes:
+                return None
+            x = np.concatenate(partes)
             v_ = lufs(x)
             return None if v_ <= -69 else round(v_, 1)
         lv = lufs(voz)
@@ -316,7 +319,10 @@ def mide(capas, filas, fps, total, escenas_json: Path, tmp: Path) -> dict:
             if not len(idx):
                 return None
             partes = [amb[int((t_db[sel][k] - 0.2 - a) * SR):int((t_db[sel][k] + 0.2 - a) * SR)] for k in idx[::2]]
-            x = np.concatenate([p for p in partes if len(p)]) if partes else np.zeros((1, 2))
+            partes = [p for p in partes if len(p)]
+            if not partes:
+                return None
+            x = np.concatenate(partes)
             v_ = lufs(x)
             return None if v_ <= -69 else round(v_, 1)
         a_voz_l, a_sin_l = lufs_amb(hay_voz & hay_amb), lufs_amb(~hay_voz & hay_amb)
