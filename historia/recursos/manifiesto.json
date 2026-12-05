@@ -1931,6 +1931,36 @@
       "bytes": 200836,
       "subido": "2026-12-05"
     },
+    "public/compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-01.png": {
+      "sha256": "fd8f78366a1be6b63ecb16fe15e4ba91a615a4195da6388cd16dc4e3f42f03c5",
+      "bytes": 276230,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-02.png": {
+      "sha256": "f56c09d442edaf6f290d47852a8fce1af259a36348e8b4d5925c1f4016c04cc6",
+      "bytes": 366137,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-03.png": {
+      "sha256": "3ebc83b70a390f3d7fefdfab7ef93a59b1d06edf0befcbd607271a02c937351f",
+      "bytes": 320145,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-04.png": {
+      "sha256": "3f7ee22077d11e475e878cc8187da5a94e75796490dcc8247ccf8959f5ea9e26",
+      "bytes": 312176,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-05.png": {
+      "sha256": "e9e2c36a1d869ef384c470f5e008207f8a934e91a46fdc22c6b83eef61a41782",
+      "bytes": 369882,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/echenique-fuera-de-plazo/echenique-fuera-de-plazo-06.png": {
+      "sha256": "3534a654f25fb9d6d1030ea74ccb551aa9b3157c29941573a66ef5d24b8831f5",
+      "bytes": 282547,
+      "subido": "2026-12-05"
+    },
     "public/compartido/imagenes/expediente/figuras/v7/esclavizado-barreta/esclavizado-barreta-01.png": {
       "sha256": "cc2de654f382be2bd400590d692832df633c1f187923f1478002ba5726b66597",
       "bytes": 1250019,
@@ -2511,6 +2541,66 @@
       "bytes": 957517,
       "subido": "2026-12-04"
     },
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-01.png": {
+      "sha256": "8189e422149873dddc0dd2d1eb2d4444c61c01bd639e31240bd8fec605a1bf00",
+      "bytes": 337104,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-02.png": {
+      "sha256": "994c93a5009759fc133f3dc76e26ff89c0200def7b4a4bfa0fd1eb7f473e7d1a",
+      "bytes": 430137,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-03.png": {
+      "sha256": "3ac5333a14fcf4fe72c2225adb637bf8c74bc5a5594547c55e58b276a691f9e3",
+      "bytes": 418904,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-04.png": {
+      "sha256": "8e28c0a9e8da0f6f7a5a66ac2517dd45b857ad6f00e97ce6606108b73f743f86",
+      "bytes": 357161,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-05.png": {
+      "sha256": "60ddb83be5cd7616c21a3e3990facf591eff9cc1e9a66d0213c2261dddabc9b5",
+      "bytes": 445680,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-presenta/intermediario-presenta-06.png": {
+      "sha256": "6ae688051efad9f897ab4f9a8b61a1a1d8241bfb3c036c83b205738f7157f875",
+      "bytes": 375661,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-01.png": {
+      "sha256": "4a6f49f0cea3bdd31bd7fc50e0b8d40de470d37d55ea4a90b5676ef999b8eb50",
+      "bytes": 394114,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-02.png": {
+      "sha256": "6ff84cdf5bfe954315ecd636d6d0da8cae383bf026753129fc03096a07dc1e25",
+      "bytes": 369252,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-03.png": {
+      "sha256": "779cab5e00cdaa8b5b2efda0f2f44f0d87d5f6be6e307bf97dc8657ce5622a7f",
+      "bytes": 313671,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-04.png": {
+      "sha256": "e1d9e0300f7531b8a71c1b13a5f1bcdb4f1ddc9c8bec287162056e99ffd5e8ba",
+      "bytes": 352242,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-05.png": {
+      "sha256": "6bbd39ea7a0dac82403e2dfdcda6bb01a5cb8cd9c09ea651202a774a016a7775",
+      "bytes": 357933,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/intermediario-recibe-aprobado/intermediario-recibe-aprobado-06.png": {
+      "sha256": "d49b6d53b8675c165989e1629b5d432f82084dbef1096571ce372e568c133b5c",
+      "bytes": 372584,
+      "subido": "2026-12-05"
+    },
     "public/compartido/imagenes/expediente/figuras/v7/intermediario-tramite/intermediario-tramite-01.png": {
       "sha256": "c9600bb6fc7bafe7aca091254e51da79c2b5d26d29260389332dfc046816e627",
       "bytes": 1088783,
@@ -3000,6 +3090,36 @@
       "sha256": "080b20d371105e6035a2b89998c5d93704eff4b4f750a6a9f0f63434d08a3d29",
       "bytes": 1175036,
       "subido": "2026-12-04"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-01.png": {
+      "sha256": "c41fbe1be9a6ab11a9ee0278e3cf68c889186a5dbf178aeb3e0907e01cae7a6d",
+      "bytes": 250695,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-02.png": {
+      "sha256": "03e5ec16433ea4e368c94959036332b13001b600a7caa86dca792b5cfdd5949c",
+      "bytes": 215023,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-03.png": {
+      "sha256": "5c8d85bf93e2814114352e0d03ca8cdd9b41e8b9cde7b731110783a5a3cf103a",
+      "bytes": 235137,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-04.png": {
+      "sha256": "5188cadb496bd44bac3d2fc8b8676114d2c501e88b5abdad5d7dcd58bf7f87a5",
+      "bytes": 208944,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-05.png": {
+      "sha256": "64e643ace7bc36af97ea45e09855cdfde9a6f290dfcea957d29aac741434960c",
+      "bytes": 280968,
+      "subido": "2026-12-05"
+    },
+    "public/compartido/imagenes/expediente/figuras/v7/torrico-sombra-sella/torrico-sombra-sella-06.png": {
+      "sha256": "0b4032f1b843aba8cdf9b4871339bda2363ad28cfe201e169df2529b23723974",
+      "bytes": 184047,
+      "subido": "2026-12-05"
     },
     "public/compartido/imagenes/expediente/figuras/v7/trabajador-barreta/trabajador-barreta-01.png": {
       "sha256": "e1f0c227540eaf373ea82e57dd061c807683e0dff66eeb8c57ea1e4014fcc571",
@@ -7846,6 +7966,11 @@
       "bytes": 422788,
       "subido": "2026-12-04"
     },
+    "public/videos/003-la-deuda-defraudada/imagenes/aplanadas/V_PALACIO.jpg": {
+      "sha256": "5d710d5997eb785ef048bcb6ae5219a63162efaf5b440b9efc3a2b96c1b7e7cb",
+      "bytes": 303503,
+      "subido": "2026-12-05"
+    },
     "public/videos/003-la-deuda-defraudada/imagenes/aplanadas/V_REG16.jpg": {
       "sha256": "363a9a4a33b1b21814a57e936d90a73a03ccdad4364ccd4804f424f02928cb3d",
       "bytes": 92631,
@@ -8330,6 +8455,26 @@
       "sha256": "984aeaf7151e7e172048943d70e5e0de74c11a4e1fb7e0eeab8ec2e72375a8aa",
       "bytes": 326409,
       "subido": "2026-12-03"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt-v4/hojas-cuerpo/echenique-plazo.png": {
+      "sha256": "b40f59b191a9ecf618b45e462cf9012108bf893502c7a89519ad0119520af97b",
+      "bytes": 3121628,
+      "subido": "2026-12-05"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt-v4/hojas-cuerpo/intermediario-aprobado.png": {
+      "sha256": "18ab2afc3f514c81e862a51566feb4cbe4fff826768f787151740ebbf6384251",
+      "bytes": 3373757,
+      "subido": "2026-12-05"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt-v4/hojas-cuerpo/intermediario-plazo.png": {
+      "sha256": "d499081be4858b6695e89916d741b18f7c333800273c4379eb16a1339387f7bf",
+      "bytes": 3521540,
+      "subido": "2026-12-05"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/chatgpt-v4/hojas-cuerpo/torrico-sombra-sello.png": {
+      "sha256": "7c6652e2b84d4c61d7e0bb7d7da9af54c5fe4bdac927b86099fe8261a666bae4",
+      "bytes": 2358664,
+      "subido": "2026-12-05"
     },
     "public/videos/003-la-deuda-defraudada/imagenes/chatgpt-v4/hojas/albertini.png": {
       "sha256": "ff313734a2583591980e6f3fc734c61dbe9c38eca5e2c6fc09e98f5e5c8a845a",
@@ -9195,6 +9340,11 @@
       "sha256": "bce9608ff0a240929108270982467267ef48c592928fbc447e962bcbeaabaa0e",
       "bytes": 162632,
       "subido": "2026-11-28"
+    },
+    "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/fondos/palacio-lima-1850-recreacion.png": {
+      "sha256": "a0496caa6f7d8e1a231515288e4096ce87f829bc4574918d88ec6a4984b8055b",
+      "bytes": 8826909,
+      "subido": "2026-12-05"
     },
     "public/videos/003-la-deuda-defraudada/imagenes/higgsfield/hacendado-reclama.png": {
       "sha256": "78534eecc4024e96bf9e70fa6146003759a2cee6c1a5c34af51f2bb6688811ef",

@@ -85,22 +85,61 @@ S = Esc("s00", "I · por qué justo entonces: el caso", 4, "de «una deuda es un
         "el caso sin nombres ni cifra: la cifra es un hueco en el sello; paga la ESC 3. La pregunta suena hacia el segundo 17, después del caso (gancho_youtube_2026-12-04). Elías, silueta sin nombre y sin banda (C02)")
 A = S.A
 S.tiende = 0.6
-S.hito("h-aviso-plazo-novoa", "está fuera de plazo", barra=None, etiqueta=False)   # C01: ningún hito del gancho asoma recortado en el borde del cuadro
-foto(S, "ECH0", "echenique", 1852, -330, YP, "El presidente del Perú", rot=-1.5)
+# Gerson, 5 dic. (bloque 0:00-2:00): los primeros segundos no van en el corcho. Abren DENTRO de una ventana-escenario: el Palacio de Gobierno
+# de Lima hacia 1850 (RECREACIÓN: la imagen de época de dominio público queda pendiente) con los dos personajes de cuerpo entero, que actúan
+# en ciclos de 6 cuadros anclados a la voz (pose a pose, §4 «Directo y pose a pose»). Desde «Días después» (≈ 7,5 s), otros 6 cuadros por
+# personaje: una silueta sin nombre aprueba y sella el expediente del intermediario. Después, 1 s de aire, la pregunta en negro y el corcho.
+def pose(accion, x, alto, tiempos, en, sale, voltea=False, y_pies=1010, z=0.3):
+    """Un ciclo de cuerpo entero (cuerpo_entero_recortar.py) que cambia de pose en los segundos de `tiempos` (uno por cuadro, desde `en`): la lista
+    de cuadros a 10 c/s repite cada pose lo que dura. Corre una vez y queda en la última pose; nadie se mueve a la vez que la cámara."""
+    f = PZ.figura(accion, x, y_pies, alto, en, bucle=False, cps=10, voltea=voltea, sale=sale, z=z, entra="aparece")
+    cuadros = f["cuadros"]["lista"] if f["cuadros"]["desfase"] == 0 else PZ.cuadros_figura(accion)[0]
+    marcas = [max(en, t) for t in tiempos] + [sale]
+    lista = []
+    for i, cu in enumerate(cuadros):
+        lista += [cu] * max(1, round((marcas[i + 1] - marcas[i]) * 10))
+    f["cuadros"] = dict(f["cuadros"], lista=lista, desfase=0, arranca=round(en, 2))
+    f["src"] = lista[0]
+    return f
+
+
+T0 = round(A("Días después") - 0.12, 2)                        # el corte a la segunda acción
+t_q0 = round(A("Cómo se enriquecieron") - 0.15, 2)              # entra el negro de la pregunta
+fp0, fp1 = A("está fuera de plazo"), S.F("está fuera de plazo")
+apr = A("aprueba ese reclamo")
+pal = fondo_img(rec("videos/003-la-deuda-defraudada/imagenes/higgsfield/fondos/palacio-lima-1850-recreacion.png"), w=1990, z=-0.25, nivel=0.8)
+pal["apaga"] = pal["apaga"] + [{"en": T0, "nivel": 0.5, "dura": 0.7}]     # «Días después»: la plaza se apaga y la silueta se queda en penumbra
+esc = [pal,
+       # 0-7,5 s: el presidente (izquierda, mira a la derecha) le dice al intermediario que su reclamo venció
+       pose("echenique-fuera-de-plazo", 640, 640, [0.2, A("le dice en persona"), A("que el reclamo"), A("ante el Estado"), fp0, fp1 + 0.15], 0.2, T0),
+       pose("intermediario-presenta", 1270, 650, [0.2, A("a un intermediario"), A("que gestiona"), fp0 + 0.3, fp1 - 0.35, fp1 + 0.2], 0.2, T0, voltea=True),
+       # 7,5-12,8 s: «Días después»: la silueta recibe el expediente, lo sella y lo devuelve
+       pose("intermediario-recibe-aprobado", 700, 650, [T0, T0 + 0.25, A("el gobierno") + 0.3, apr + 1.6, A("mucho más"), S.F("de lo pedido") + 0.3], T0, t_q0),
+       pose("torrico-sombra-sella", 1240, 640, [T0 + 0.2, A("el gobierno") + 0.3, apr - 0.25, apr + 0.3, apr + 1.2, apr + 1.6], T0 + 0.2, t_q0, voltea=True, z=0.28),
+       # lo que la voz dice y la imagen no: el lugar, el año, la cautela del dato y la fuente (§5, «cada dato clave que dice la voz se escribe»)
+       Tx("PALACIO DE GOBIERNO · LIMA, 1852", 960, YT + 30, 0.4, 40, fuente="imprenta", w=1300, sale=T0),
+       Tx("FUERA DE PLAZO · Q, P. 171", 960, 905, fp0, 34, fuente="maquina", w=900, sale=T0 + 0.6),
+       Tx("DÍAS DESPUÉS", 960, YT + 30, T0 + 0.1, 40, fuente="imprenta", w=900, sale=t_q0),
+       Tx("APROBADO: MÁS DE LO PEDIDO · Q, P. 171", 960, 905, apr + 0.35, 34, fuente="maquina", w=1100, sale=t_q0)]
+S.ventana("V_PALACIO", 1852, -1500, "PALACIO DE GOBIERNO · LIMA", esc, ya=True, hasta=t_q0 + 0.4, rot="RECREACIÓN · LIMA, 1852", recreacion=True, empuje=(960, 540, 1.0))
+adentro("V_PALACIO")
+S.sfx += [{"en": round(apr + 0.32, 2), "nombre": "sello", "volumen": 0.45}, {"en": round(T0 + 0.25, 2), "nombre": "carpeta", "volumen": 0.3}]
+# la pregunta nueva (Gerson, 5 dic.): una sola vez, sobre negro y en grande, con 1 s de aire antes (la voz ya no entra de frente)
+t_preg = negro(S, t_q0, max(S.F("dinero del guano") + 0.35, t_q0 + 3.2),
+               ["¿Cómo se enriquecieron", "los primeros gobernantes", "con el dinero del guano?"], size=96, clase="cita")
+# después de la pregunta, el corcho con las fotos del caso (Gerson, 5 dic.): lo que se vio en el palacio queda clavado como evidencia, de a dos
+fotos = "después de la pregunta, el corcho junta el caso que se vio en el palacio (Gerson, 5 dic.)"
+foto(S, "ECH0", "echenique", 1852, -330, YP, "El presidente del Perú", en=round(t_preg + 0.2, 2), motivo=fotos, rot=-1.5)
 # C02: «un intermediario» es una silueta civil, sin nombre y sin banda; el retrato de Elías llega en la ESC 3, cuando la voz dice su nombre
-S.pz("ELI0", "foto", 1852, 40, YP, 210, "un intermediario", src=RT + "medallon-silueta-civil-1830-chistera.png", persona="silueta-civil-1830-chistera", rot=1.5)
-S.pz("FUERA", "ficha", 1852, -150, Y2, 360, "está fuera de plazo", desfase=0.2, titulo="FUERA DE PLAZO", texto="EL RECLAMO YA VENCIÓ", sub="Q, P. 171, N. 112", tam=30, rot=-1)   # C06: es un hecho de plazo, sin rojo
-S.pz("RELOJ", "recorte", 1852, -420, Y2 + 20, 120, "está fuera de plazo", desfase=0.5, src=RC + "reloj-bolsillo.png", prop=prop(RC + "reloj-bolsillo.png"), z=60, rot=-6, cam=False)
-S.pz("CARP", "ficha", 1852, 330, Y2 - 30, 340, "aprueba ese reclamo", desfase=0.2, titulo="EL EXPEDIENTE", texto=["SUMA APROBADA: ________"], sub="RECLAMO ATADO EN UNA CARPETA", tam=28, rot=1.5)
-S.mod("CARP", "aprueba ese reclamo", desfase=0.5, sello={"texto": "APROBADO", "en": None})
-S.hito("h-aprobacion-novoa", "aprueba ese reclamo", barra=None, etiqueta=False)    # C01: la cifra no está en el riel del gancho; el hito de la ESC 3 la ancla a la voz
-S.pz("PED", "tira", 1852, 620, Y3, 300, "mucho más de lo pedido", desfase=0.1, texto="LO PEDIDO", tam=28, rot=-1)
-S.fl("PED", "CARP", "dinero", "MÁS DE LO PEDIDO", "mucho más de lo pedido", desfase=0.5, foco=6.0)
-# A7 (G11): la pregunta central va una sola vez, sobre negro y en grande, mientras la voz la dice; ya no queda como ficha en el corcho (PREG salió)
-t_preg = negro(S, S.A("Cómo se infló la deuda") - 0.15, max(S.F("con qué pagarla") + 0.35, S.A("Cómo se infló la deuda") + 3.0),
-               ["¿Cómo se infló la deuda", "justo cuando había con qué pagarla?"], size=100, clase="cita")
-S.pz("SACO", "recorte", 1852, 660, Y2 - 40, 170, "había con qué pagarla", en=round(t_preg + 0.2, 2), motivo="espera a que se vaya el negro de la pregunta (A7)", src=UT + "saco-guano-abierto.png", prop=prop(UT + "saco-guano-abierto.png"), z=60, rot=-3, cam=False)
-S.fl("SACO", "CARP", "dinero", "", "había con qué pagarla", en=round(t_preg + 0.7, 2), motivo="espera al saco", foco=5.0)
+S.pz("ELI0", "foto", 1852, 40, YP, 210, "un intermediario", en=round(t_preg + 0.5, 2), motivo=fotos, src=RT + "medallon-silueta-civil-1830-chistera.png", persona="silueta-civil-1830-chistera", rot=1.5)
+S.pz("FUERA", "ficha", 1852, -150, Y2, 360, "está fuera de plazo", en=round(t_preg + 1.1, 2), motivo=fotos, titulo="FUERA DE PLAZO", texto="EL RECLAMO YA VENCIÓ", sub="Q, P. 171, N. 112", tam=30, rot=-1)   # C06: es un hecho de plazo, sin rojo
+S.pz("RELOJ", "recorte", 1852, -420, Y2 + 20, 120, "está fuera de plazo", en=round(t_preg + 1.4, 2), motivo=fotos, src=RC + "reloj-bolsillo.png", prop=prop(RC + "reloj-bolsillo.png"), z=60, rot=-6, cam=False)
+S.pz("CARP", "ficha", 1852, 330, Y2 - 30, 340, "aprueba ese reclamo", en=round(t_preg + 2.0, 2), motivo=fotos, titulo="EL EXPEDIENTE", texto=["SUMA APROBADA: ________"], sub="RECLAMO ATADO EN UNA CARPETA", tam=28, rot=1.5)
+S.mod("CARP", "aprueba ese reclamo", en=round(t_preg + 2.4, 2), motivo=fotos, sello={"texto": "APROBADO", "en": None})
+S.hito("h-aviso-plazo-novoa", "está fuera de plazo", en=round(t_preg + 1.1, 2), barra=None, etiqueta=False)   # C01: ningún hito del gancho asoma recortado
+S.hito("h-aprobacion-novoa", "aprueba ese reclamo", en=round(t_preg + 2.0, 2), barra=None, etiqueta=False)    # C01: la cifra no está en el riel del gancho
+S.pz("SACO", "recorte", 1852, 660, Y2 - 40, 170, "dinero del guano", en=round(t_preg + 2.9, 2), motivo="el guano de la pregunta, junto al expediente aprobado", src=UT + "saco-guano-abierto.png", prop=prop(UT + "saco-guano-abierto.png"), z=60, rot=-3, cam=False)
+S.fl("SACO", "CARP", "dinero", "", "dinero del guano", en=round(t_preg + 3.3, 2), motivo="espera al saco", foco=5.0)
 S.hito("h-saldo-1851", "pasó de cinco")
 S.pz("PILA51", "recorte", 1851, 200, Y4, 170, "pasó de cinco", src=UT + "pila-vales.png", prop=prop(UT + "pila-vales.png"), z=50, cam=True)
 S.pz("T51", "tira", 1851, 200, Y4 + 150, 300, "pasó de cinco", desfase=0.3, texto="1851 · 5 MILLONES DE PESOS", tam=26, rot=-1)

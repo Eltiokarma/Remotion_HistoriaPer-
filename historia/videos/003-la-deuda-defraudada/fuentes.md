@@ -741,3 +741,27 @@ Decisión de Gerson: los soles de hoy se calculan por sueldos, como en el Ep. 1,
 | 500 000–600 000 (pedido de Elías, ESC 3) | 500 000 × 92,25 = 46,1 M; 600 000 × 107,63 = 64,6 M | `≈ 46–65 MILLONES DE SOLES DE HOY*` |
 
 Nota en pantalla: `* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO`. Es la única cifra en soles del episodio (guion v6, ESC 3) y va en el respiro que sigue a la cifra en pesos. Usar un sueldo de la década de 1750 para 1852 es una aproximación nuestra: por eso va como cálculo propio y en rango.
+
+## Gancho en el palacio (5 de diciembre de 2026)
+
+Pedido de Gerson (bloque 0:00–2:00): los primeros segundos no van en el corcho, sino frente al Palacio de Gobierno de Lima de esa fecha, con
+los dos personajes de cuerpo entero y una silueta que aprueba el expediente.
+
+| Archivo | Origen | Licencia |
+|---|---|---|
+| `public/videos/003-la-deuda-defraudada/imagenes/higgsfield/fondos/palacio-lima-1850-recreacion.png` | Higgsfield `gpt_image_2_6`, 5-dic-2026. **Recreación**, no imagen de época: el antiguo palacio de los virreyes hacia 1850 visto desde la Plaza Mayor (portada central, balcones de madera, cajones al frente, pila de bronce) | Generado: [VERIFICAR] términos de Higgsfield |
+| `public/videos/003-la-deuda-defraudada/imagenes/chatgpt-v4/hojas-cuerpo/{echenique-plazo,intermediario-plazo,intermediario-aprobado,torrico-sombra-sello}.png` | Higgsfield `gpt_image_2_6`, 5-dic-2026, con las hojas del episodio como referencia (busto de Echenique, hoja del intermediario, hoja de Torrico) | Generado: [VERIFICAR] términos de Higgsfield |
+| `compartido/imagenes/expediente/figuras/v7/{echenique-fuera-de-plazo,intermediario-presenta,intermediario-recibe-aprobado,torrico-sombra-sella}/` | Cuadros recortados de esas hojas con `cuerpo_entero_recortar.py` (lienzo común, pies alineados) | Ídem |
+| `compartido/audio/ambiente/higgsfield/03-plaza-lima-1707.mp3` | Ambiente de plaza de Lima de la serie (Ep. 1), reutilizado | Ver el Ep. 1 |
+
+**[VERIFICAR] Imagen de época del palacio.** El pedido era una imagen de esa fecha. Hay que buscarla en Wikimedia Commons (grabados y
+litografías de la Plaza Mayor de Lima de 1830–1860, de dominio público) y registrarla aquí. La descarga desde esta sesión quedó bloqueada,
+así que la recreación queda **provisional** y lleva el sello RECREACIÓN en el riel de cuadro.
+
+**Lo que dice la imagen y no el libro.** Que Echenique comunicó el plazo vencido «en persona» está en Q, p. 171. La escena del reloj y la plaza
+son puesta en escena. La silueta que sella no lleva nombre en pantalla. Que el aprobador fuera Torrico es decisión de dirección de Gerson
+(5 dic.) y **el Escribano debe cotejarla** con Q, pp. 171-172 antes del render final, porque el libro dice «el gobierno».
+
+**Pregunta nueva** (Gerson, 5 dic.): «¿Cómo se enriquecieron los primeros gobernantes con el dinero del guano?». **[VERIFICAR, Escribano]**
+«Primeros gobernantes» es impreciso: Castilla (1845) y Echenique (1851) no fueron los primeros de la república, aunque sí los primeros de
+la era del guano. Una variante fiel sería «los gobernantes de la era del guano».

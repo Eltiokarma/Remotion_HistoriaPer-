@@ -41,7 +41,7 @@ def _k(s, texto):
 
 # ───────── respiros de montaje (guion-v5, «respiro de montaje +n s»): (frase después de la cual va, segundos) ─────────
 _RESP = {
-    "s00": [("había con qué pagarla", 1.0), ("a veinticuatro millones de pesos", 2.0)],
+    "s00": [("con el dinero del guano", 1.0), ("a veinticuatro millones de pesos", 2.0)],
     "s01": [("sometidos a trabajo forzoso", 2.5), ("les puso precio a esos reclamos viejos", 2.5), ("plazo oficial para aprobarse", 1.0), ("toque de Midas de la consolidación", 2.0), ("se volvieron cobrables", 2.0)],
     "s02": [("traspasarlos de una persona a otra", 1.5), ("un funcionario lo aprobaba", 3.0), ("quienes sabían cobrarlos", 2.0)],
     "s03": [("se abolió recién en mil ochocientos cincuenta y cuatro", 1.0), ("entre quinientos mil y seiscientos mil pesos", 1.5), ("En la segunda contó el caso de Novoa", 1.5), ("también en vales", 2.5), ("la trama que denunció Elías", 1.5)],
@@ -145,7 +145,7 @@ for S, props in ESC:
 video = {
     "id": "003-la-deuda-defraudada", "titulo": "Ep. 3 · La deuda defraudada", "formato": "largo", "fps": 30, "ancho": 1920, "alto": 1080,
     "paleta": {"fondo": "#1c1b19", "papel": "#ede4d3", "ocre": "#c2a878", "rojo": "#b3261e", "verde": "#5e6b4e"},
-    "pregunta_central": "¿Cómo se infló la deuda justo cuando, por fin, había con qué pagarla?",
+    "pregunta_central": "¿Cómo se enriquecieron los primeros gobernantes con el dinero del guano?",
     "atmosfera": {"grano": 0.08, "vineta": 0.4},
     "excepciones": [
         {"regla": "paleta", "motivo": "ilustraciones de Higgsfield y de ChatGPT; la paleta de relaciones del expediente (tintas de flecha) y los dos bandos, almagre y añil, fijos para la serie (DIRECCION_EXPEDIENTE §8 y §17.4)"},
