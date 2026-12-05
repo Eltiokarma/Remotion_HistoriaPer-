@@ -4,7 +4,7 @@
  "version": "v5 · 2026-12-01 · manuscrito, sin aprobar · con la pasada de fe (revision_manuscrito_v5_fe.md) · A3 (2026-12-02): recortes de la fe aplicados; sin h-sucre ni h-vizcarra; el sello de los comisionados, sin voz propia, después de La Fuente 1843 (orden de años)",
  "esquema": "DIRECCION_EXPEDIENTE.md §17.2. Extensiones propuestas (si el constructor no las lee, puede ignorarlas): tramos[].px_por_ano, hitos[].escena, hitos[].bando, hitos[].verificar, la fecha «fuera» y la lista «mascotas».",
  "desde": 1777,
- "hasta": 1850,
+ "hasta": 1849.6,
  "px_por_ano": 400,
  "nota_px": "px_por_ano es el valor único por si el constructor no admite un valor por tramo. Con un valor por tramo, el riel mide unos 10 600 px.",
  "carriles": {
@@ -60,7 +60,7 @@
   {
    "id": "t5",
    "desde": 1849,
-   "hasta": 1850,
+   "hasta": 1849.6,
    "titulo": "El arreglo",
    "px_por_ano": 900
   }
@@ -721,7 +721,7 @@
    "id": "h-gente-comun",
    "escena": "s03",
    "fecha": "1826",
-   "hasta": "1850",
+   "hasta": "1849",
    "carril": "abajo",
    "piezas": [
     "gente_comun",
@@ -2091,7 +2091,7 @@
   {
    "id": "h-ley-1850",
    "escena": "s09",
-   "fecha": "1850-03-16",
+   "fecha": "fuera",
    "hasta": null,
    "carril": "abajo",
    "piezas": [
@@ -2101,7 +2101,8 @@
    "ancla_voz": "una ley abrió el camino para pagarlos",
    "fuente": "Q, p. 170 y n. 111",
    "bando": null,
-   "verificar": null
+   "verificar": null,
+   "nota": "Gerson, 5-dic: el riel cierra en 1849; la ley de 1850 se muestra en el cierre y no cuelga del riel"
   }
  ],
  "mascotas": [
