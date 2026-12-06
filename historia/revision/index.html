@@ -195,6 +195,8 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .compo-herr input{font:16px var(--f-ui);min-height:38px;border:1px solid var(--linea);border-radius:10px;padding:4px 10px;background:var(--plano);color:var(--tinta);flex:1 1 12em;max-width:22em}
 .escenario .vacio-c{position:absolute;inset:0;display:grid;place-items:center;font-size:13.5px;color:var(--sub);padding:20px;text-align:center;pointer-events:none}
 .guia{position:absolute;pointer-events:none;background:var(--lila)}
+.guia-o{position:absolute;pointer-events:none;z-index:4;opacity:.6}.guia-o.v{width:0;border-left:1px dashed var(--rojo)}.guia-o.h{height:0;border-top:1px dashed var(--rojo)}
+.guia-o.f{opacity:1;border-style:solid}.guia-o.v.f{border-left-width:2px;margin-left:-.5px}.guia-o.h.f{border-top-width:2px;margin-top:-.5px}
 .guia.v{top:0;bottom:0;width:1px}.guia.h{left:0;right:0;height:1px}.guia.m{background:var(--naranja)}
 .riel-f{position:absolute;inset:0 0 auto;height:9.63%;background:var(--linea);display:grid;place-items:center;font:600 11px var(--f-ui);color:var(--sub);pointer-events:none}
 .compo-lado{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;align-items:start}
@@ -524,6 +526,7 @@ td:first-child{font-weight:500}
           <div class="compo-herr" role="toolbar" aria-label="Guías y alineación">
             <button class="tecla chica" data-guia="tercios" aria-pressed="true" type="button">Tercios</button>
             <button class="tecla chica" data-guia="margenes" aria-pressed="true" type="button">Márgenes</button>
+            <button class="tecla chica" data-guia="objetos" aria-pressed="true" type="button" title="Al mover una pieza, las piezas cercanas muestran su eje central y la pieza se pega a él">Ejes de objetos</button>
             <button class="tecla chica" data-guia="iman" aria-pressed="true" type="button">Imán a las guías</button>
             <span class="sub" style="margin-inline:6px 0">Alinear:</span>
             <button class="tecla chica" data-al="izq" type="button">Izquierda</button><button class="tecla chica" data-al="cx" type="button">Centro</button><button class="tecla chica" data-al="der" type="button">Derecha</button>
@@ -817,8 +820,24 @@ function irA(t){const a=asegúrateAudio();if(!a)return;try{a.currentTime=t}catch
 
 /* ---------- disposición ---------- */
 const GX=[96,640,960,1280,1824],GY=[140,360,540,720,984];
+// Ejes de objetos: al mover una pieza, cada pieza cercana muestra su eje central (vertical y horizontal) y la que se mueve
+// se pega a él. Cercana: a menos de CERCA px (en el cuadro de 1920) de borde a borde; el imán mira todas; los ejes punteados, las 4 más próximas.
+const CERCA=320,IMAN_O=10;
+function vecinas(o,max){return OBJ.filter(v=>v.id!==o.id&&v.capa!=="fondo"&&L[v.capa].ver&&v.w<1800)
+  .map(v=>({v,d:Math.hypot(Math.max(0,v.x-(o.x+o.w),o.x-(v.x+v.w)),Math.max(0,v.y-(o.y+o.h),o.y-(v.y+v.h)))}))
+  .filter(z=>z.d<CERCA).sort((a,b)=>a.d-b.d).slice(0,max||1e3).map(z=>z.v)}
+// Un eje va de una pieza a la otra. Línea llena cuando los centros coinciden (con cualquier pieza cercana);
+// punteada, el eje de las 4 piezas más próximas, para ver hacia dónde alinear.
+function ejes(o){const G=[],cerca=new Set(vecinas(o,4));for(const v of vecinas(o)){const cx=v.x+v.w/2,cy=v.y+v.h/2,fv=Math.abs(o.x+o.w/2-cx)<1,fh=Math.abs(o.y+o.h/2-cy)<1;
+  if(fv||cerca.has(v))G.push({t:"v",p:cx,a:Math.min(o.y,v.y),b:Math.max(o.y+o.h,v.y+v.h),f:fv});
+  if(fh||cerca.has(v))G.push({t:"h",p:cy,a:Math.min(o.x,v.x),b:Math.max(o.x+o.w,v.x+v.w),f:fh})}return G}
+// El imán de objetos: el centro de la pieza se pega al eje más cercano de una vecina, si está a menos de IMAN_O px.
+function imanObjetos(o,x,y){let bx=null,by=null;for(const v of vecinas(Object.assign({},o,{x,y}))){
+  const dx=Math.abs(x+o.w/2-(v.x+v.w/2)),dy=Math.abs(y+o.h/2-(v.y+v.h/2));
+  if(dx<IMAN_O&&(!bx||dx<bx.d))bx={d:dx,val:v.x+v.w/2-o.w/2};if(dy<IMAN_O&&(!by||dy<by.d))by={d:dy,val:v.y+v.h/2-o.h/2}}
+  return [bx?bx.val:null,by?by.val:null]}
 const COLS=["--durazno","--amar","--salvia","--lila","--naranja"];
-let OBJ=[];const C={sel:null,apunta:null,tercios:true,margenes:true,iman:true,tocado:false,clave:null};
+let OBJ=[];const C={sel:null,apunta:null,tercios:true,margenes:true,iman:true,objetos:true,guiasO:[],tocado:false,clave:null};
 const CAPAS=[["texto","Textos"],["dibujo","Dibujos"],["imagen","Imágenes"],["fondo","Fondo"]];
 const L={texto:{bloq:false,ver:true,abierta:true},dibujo:{bloq:false,ver:true,abierta:false},imagen:{bloq:false,ver:true,abierta:false},fondo:{bloq:true,ver:true,abierta:false}};
 const areaEn=z=>Math.max(0,Math.min(1920,z.x+z.w)-Math.max(0,z.x))*Math.max(0,Math.min(1080,z.y+z.h)-Math.max(0,z.y));
@@ -873,6 +892,7 @@ function pintaCompo(){
   E.innerHTML=`<div class="riel-f">riel, de 0 a 104 px</div>`
     +(C.tercios?[640,1280].map(x=>`<i class="guia v" style="left:${px(x)}"></i>`).join("")+[360,720].map(y=>`<i class="guia h" style="top:${py(y)}"></i>`).join(""):"")
     +(C.margenes?[96,1824].map(x=>`<i class="guia v m" style="left:${px(x)}"></i>`).join("")+[140,984].map(y=>`<i class="guia h m" style="top:${py(y)}"></i>`).join(""):"")
+    +C.guiasO.map(g=>g.t==="v"?`<i class="guia-o v${g.f?" f":""}" style="left:${px(g.p)};top:${py(g.a)};height:${py(g.b-g.a)}"></i>`:`<i class="guia-o h${g.f?" f":""}" style="top:${py(g.p)};left:${px(g.a)};width:${px(g.b-g.a)}"></i>`).join("")
     +(OBJ.length?"":`<p class="vacio-c">${escena()&&escena().cuadros?"En este momento de la escena no hay objetos a la vista.":"Esta escena no tiene cajas medidas."} Puedes agregar piezas con un nombre arriba.</p>`)
     +OBJ.slice().sort((a,b)=>(a.z??0)-(b.z??0)).map(pieza).join("")
     +rot(OBJ.find(o=>o.id===C.sel),"")+(C.apunta&&C.apunta!==C.sel?rot(OBJ.find(o=>o.id===C.apunta),"apunta"):"");
@@ -927,9 +947,10 @@ $("#escenario").addEventListener("pointermove",ev=>{if(!arr){if(ev.pointerType!=
   C.tocado=true;
   if(arr.m){o.w=Math.round(Math.max(20,Math.min(1920-o.x,arr.w0+(ev.clientX-arr.dx)*arr.k)));o.h=Math.round(Math.max(12,Math.min(1080-o.y,arr.h0+(ev.clientY-arr.dy)*arr.k)));pintaCompo();return}
   let x=arr.x0+(ev.clientX-arr.dx)*arr.k,y=arr.y0+(ev.clientY-arr.dy)*arr.k;
-  if(C.iman){const im=(v,t,G)=>{for(const g of G)for(const d of [0,t/2,t])if(Math.abs(v+d-g)<18)return g-d;return v};x=im(x,o.w,GX);y=im(y,o.h,GY)}
-  o.x=Math.round(Math.max(0,Math.min(1920-o.w,x)));o.y=Math.round(Math.max(0,Math.min(1080-o.h,y)));pintaCompo();if(S.pieza===o.id)pintaPieza()});
-const suelta=ev=>{if(!arr)return;const a=arr;arr=null;
+  const [ox,oy]=C.objetos?imanObjetos(o,x,y):[null,null];if(ox!=null)x=ox;if(oy!=null)y=oy;
+  if(C.iman){const im=(v,t,G)=>{for(const g of G)for(const d of [0,t/2,t])if(Math.abs(v+d-g)<18)return g-d;return v};if(ox==null)x=im(x,o.w,GX);if(oy==null)y=im(y,o.h,GY)}
+  o.x=Math.round(Math.max(0,Math.min(1920-o.w,x)));o.y=Math.round(Math.max(0,Math.min(1080-o.h,y)));C.guiasO=C.objetos?ejes(o):[];pintaCompo();if(S.pieza===o.id)pintaPieza()});
+const suelta=ev=>{if(!arr)return;const a=arr;arr=null;if(C.guiasO.length){C.guiasO=[];pintaCompo()}
   // Toque en el celular: si el dedo no se movió, elige la pieza tocada o suelta la elegida; si se movió, fue un desplazamiento de la página.
   if(a.toque){if(ev&&ev.type==="pointerup"&&!a.movio){if(a.o){C.sel=a.o.id;L[a.o.capa].abierta=true;pintaCompo();muestraFila(a.o.id);ultClic={id:a.o.id,t:Date.now()}}else if(C.sel){C.sel=null;pintaCompo();ultClic={}}}return}
   if(ev&&ev.type==="pointerup"&&!a.movio&&!a.m){const t=Date.now();if(ultClic.id===a.o.id&&t-ultClic.t<450){ultClic={};anotaPieza(a.o.id);return}ultClic={id:a.o.id,t}}else ultClic={}};
