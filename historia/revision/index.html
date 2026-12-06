@@ -324,6 +324,10 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .pensando{font-size:13px;color:var(--sub);border-top:1px solid var(--linea);padding-top:10px}
 
 /* muelle */
+.muelle-cab{display:flex;padding:6px 16px 0}
+.muelle[hidden]{display:none!important}
+.plegador{display:inline-flex;align-items:center;gap:4px;border:0;background:none;box-shadow:none;color:var(--sub);font:600 12px var(--f-ui);padding:2px 6px}
+.plegador .ico{width:16px;height:16px;transition:transform .2s}.plegador[aria-expanded=false] .ico{transform:rotate(-90deg)}
 .muelle{display:flex;flex-wrap:wrap;gap:8px 18px;padding:8px 16px 10px;border-bottom:1px solid var(--linea);align-items:center}
 .muelle .grupo{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
 .muelle .grupo>span{font:600 12px var(--f-ui);color:var(--sub)}
@@ -452,6 +456,7 @@ td:first-child{font-weight:500}
     <nav class="pest" id="pest" aria-label="Vistas"></nav>
   </header>
 
+  <div class="muelle-cab"><button class="tecla chica plegador" id="muelle-plegar" type="button" aria-expanded="true" aria-controls="muelle"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>Skills y herramientas</button></div>
   <div class="muelle" id="muelle" aria-label="Skills y herramientas"></div>
 
   <div class="guardado" id="guardado" role="region" aria-label="Guardado y envío">
@@ -1114,6 +1119,7 @@ function vaAEscena(id,esc){
 }
 document.addEventListener("click",ev=>{
   const t=ev.target;
+  if(t.closest("#muelle-plegar")){pliegaMuelle(!$("#muelle").hidden);return}
   if(t.closest("[data-plegar]")){$(".cuerpo").classList.toggle("plegado");return}
   if(t.closest("[data-minact]")){$(".cuerpo").classList.toggle("act-min");return}
   const cg=t.closest("[data-carga]");if(cg){const it=MUELLE.flatMap(g=>g[1]).find(z=>z[0]===cg.dataset.carga),tx=$("#txt-nota");
@@ -1311,6 +1317,9 @@ addEventListener("pagehide",()=>{if(!borradorListo)return;try{localStorage.setIt
 /* ---------- arranque ---------- */
 $("#muelle").innerHTML=MUELLE.map(g=>`<div class="grupo"><span>${g[0]}</span><div class="fila">${g[1].map(t=>`<button class="tecla tk" type="button" data-carga="${t[0]}" title="Cargar en tu nota el pedido para ${t[0]}"><i style="background:var(${t[2]})">${t[1]}</i>${t[0]}</button>`).join("")}</div></div>`).join("");
 if(innerWidth<760)$(".cuerpo").classList.add("plegado");
+// Los skills y las herramientas de arriba se pliegan con su flecha; la página recuerda cómo los dejaste.
+function pliegaMuelle(pl){$("#muelle").hidden=pl;$("#muelle-plegar").setAttribute("aria-expanded",!pl);guarda("muelle",pl)}
+pliegaMuelle(!!lee("muelle",false));
 pintaNav();ruta();pintaCompo();pintaSkill();etiquetaVoz();pintaBarra();
 
 function pintaTodo(){pintaNav();pintaArbol();pintaMesa();pintaBandeja();pintaFeed();pintaBarra();if(!$("#pg").hidden)pintaPG()}
