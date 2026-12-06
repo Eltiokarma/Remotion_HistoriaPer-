@@ -706,7 +706,7 @@ function pintaMesa(){
   // panel derecho
   let guion;
   if(F)guion=F.map((g,i)=>{const ns=notasFrase(i),b=ns.find(n=>n.edicion);
-    return `<button class="frase${i===S.sel?" sel":""}" type="button" data-i="${i}"><time class="tn">${mmss(g[1])}–${mmss(g[2])}</time><p>${b?`<del>${h(g[0])}</del><ins>Boceto: ${h(b.edicion)}</ins>`:h(g[0])}${ns.map(n=>`<span class="n">${n.n}</span>`).join("")}</p></button>`}).join("");
+    return `<button class="frase${i===S.sel?" sel":""}" type="button" data-i="${i}"><time class="tn">${mmss(g[1])}–${mmss(g[2])}</time><p>${b?`<del>${h(g[0])}</del><ins>Boceto: ${h(b.edicion)}</ins>`:h(g[0])}${ns.map(n=>`<span class="n">${h(n.n)}</span>`).join("")}</p></button>`}).join("");
   else if(e.guion)guion=`<p class="sub" style="padding:8px 12px">Guion vigente: <code>${h(e.guion.archivo)}</code>. Toca un párrafo para amarrar la nota a él.</p>`+e.guion.parrafos.map((p,i)=>`<button class="frase par${i===S.par?" sel":""}" type="button" data-par="${i}"><p>${h(p.replace(/^#+\s*/,"").replace(/\*\*/g,""))}</p></button>`).join("");
   else guion=`<p class="tl-msg" style="padding:12px">Esta escena no tiene frases medidas todavía: aparecerán cuando exista su <code>narracion_tiempos.json</code>.</p>`;
   const grid=e.e.length?`<div class="esc-grid">${e.e.map(y=>`<button class="esc-card" type="button" data-ep="${h(e.id)}" data-esc="${h(y.id)}" aria-current="${y.id===S.esc}"><b>${nEsc(y.id)}</b><span>${h(y.sec)}</span><span class="sub tn">${mmss(y.durVoz||y.dur)} · intensidad ${y.int}</span><i style="background:${tono(y.int)}"></i></button>`).join("")}</div>`:`<p class="tl-msg" style="padding:12px">Este episodio todavía no tiene <code>escenas.json</code>.</p>`;
@@ -715,7 +715,7 @@ function pintaMesa(){
   const pct=t=>(Math.min(Math.max(t,0),D_)/D_*100).toFixed(2)+"%";
   const pistaEp=e.e.length?`<div class="pista"><span>Escenas</span><div class="carril ep">${e.e.map(y=>`<button type="button" data-ep="${h(e.id)}" data-esc="${h(y.id)}" aria-current="${y.id===S.esc}" style="flex:${y.durVoz||y.dur};background:${tono(y.int)}" title="${nEsc(y.id)} · ${h(y.sec)} · ${mmss(y.durVoz||y.dur)}">${+y.id.slice(1)}</button>`).join("")}</div></div>`:"";
   const onda=(a,b,k)=>Array.from({length:Math.max(4,Math.round((b-a)*3))},(_,j)=>`<i style="height:${25+Math.round(65*Math.abs(Math.sin(j*1.3+k*2)))}%"></i>`).join("");
-  const marcas=notasEscena().map(n=>{const t=n.rango?n.rango[0]:(F&&n.fr!=null&&F[n.fr]?F[n.fr][1]:null);return t==null?"":`<span class="marca-n" style="left:${pct(t)}" title="Nota ${n.n}, ${h(n.tipo)}">${n.n}</span>`}).join("");
+  const marcas=notasEscena().map(n=>{const t=n.rango?n.rango[0]:(F&&n.fr!=null&&F[n.fr]?F[n.fr][1]:null);return t==null?"":`<span class="marca-n" style="left:${pct(t)}" title="Nota ${h(n.n)}, ${h(n.tipo)}">${h(n.n)}</span>`}).join("");
   const tics=[];if(D_){const paso=D_>90?15:D_>40?5:2;for(let t=0;t<=D_;t+=paso)tics.push(t)}
   $("#tl").innerHTML=`<div class="tl-in">${pistaEp}${x&&D_?`
     <div class="pista"><span></span><div class="tl-sub">Dentro de la ${nEsc(x.id)}, segundo a segundo. Arrastra sobre la regla para amarrar tu nota a un tramo.</div></div>
@@ -765,7 +765,7 @@ function pintaSkill(){const tp=chip("ch-tipo"),al=chip("ch-alc");
   $("#skill").innerHTML=al==="Todo el canal"?"<b>Regla propuesta: espera tu aprobación.</b> No se ejecuta ningún skill y, cuando la apruebes, Claude la escribirá en lecciones.md de producir-episodio o en historia/CLAUDE.md.":`${S.pide?`Pediste que la trabaje <b>${h(S.pide)}</b>. `:`<b>${SKILL[tp][0]}</b> `}${LEE[al]}`}
 function pintaAdh(){
   const ns=notasEscena();
-  $("#adh-notas").innerHTML=ns.length?ns.map(n=>{const ok=n.est==="hecha"||n.est==="verif";return `<li><span class="chk${ok?" ok":""}">${ok?"✓":""}</span><span>#${n.n} ${h(n.tipo)}: ${h(n.texto.length>70?n.texto.slice(0,68)+"…":n.texto)}</span></li>`}).join(""):`<li><span></span><span>${db?"Esta escena todavía no tiene notas.":"Las notas no se pueden leer en esta vista."}</span></li>`;
+  $("#adh-notas").innerHTML=ns.length?ns.map(n=>{const ok=n.est==="hecha"||n.est==="verif";return `<li><span class="chk${ok?" ok":""}">${ok?"✓":""}</span><span>#${h(n.n)} ${h(n.tipo)}: ${h(n.texto.length>70?n.texto.slice(0,68)+"…":n.texto)}</span></li>`}).join(""):`<li><span></span><span>${db?"Esta escena todavía no tiene notas.":"Las notas no se pueden leer en esta vista."}</span></li>`;
   const rs=NOTAS.filter(n=>n.est==="regla"&&!n.decision);
   $("#adh-reglas").innerHTML=rs.length?rs.map((r,i)=>`<li><span>${i+1}.</span><span>${h(r.texto)}</span></li>`).join(""):`<li><span></span><span>No hay reglas esperando tu decisión.</span></li>`;
 }
@@ -953,11 +953,11 @@ function notaHTML(n){
   if(n.est==="abierta")acc=`<button class="tecla chica" type="button" data-borra="${h(n.id)}">${confirma[n.id]?"Sí, borrarla":"Borrar"}</button>`;
   if(n.est==="hecha")acc=`<button class="tecla chica on" type="button" data-est="${h(n.id)}|verif">Dar por verificada</button><button class="tecla chica" type="button" data-est="${h(n.id)}|abierta">Reabrir</button>`;
   if(n.est==="verif")acc=`<button class="tecla chica" type="button" data-est="${h(n.id)}|abierta">Reabrir</button>`;
-  return `<article class="nota"><header><b>#${n.n} · ${h(n.tipo)}</b><span class="est ${h(n.est)}">${ESTN[n.est]||h(n.est)}</span><span>${h(donde)} · ${h(n.alcance)}</span></header>
+  return `<article class="nota"><header><b>#${h(n.n)} · ${h(n.tipo)}</b><span class="est ${h(n.est)}">${ESTN[n.est]||h(n.est)}</span><span>${h(donde)} · ${h(n.alcance)}</span></header>
   ${n.cita?`<p class="cita">«${h(n.cita)}»</p>`:""}
   ${n.edicion?`<p class="cita">Boceto: ${h(n.edicion)}</p>`:""}
-  ${n.pieza?`<p class="sub">Pieza «${h(n.pieza.n)}» en x ${n.pieza.x}, y ${n.pieza.y}.</p>`:""}
-  ${n.disposicion?`<p class="sub">Lleva una disposición de ${n.disposicion.length} ${n.disposicion.length>1?"piezas":"pieza"}${n.disposicion.some(z=>z.cambio)?`, con ${n.disposicion.filter(z=>z.cambio).length} movidas o nuevas`:""}.</p>`:""}
+  ${n.pieza?`<p class="sub">Pieza «${h(n.pieza.n)}» en x ${h(n.pieza.x)}, y ${h(n.pieza.y)}.</p>`:""}
+  ${Array.isArray(n.disposicion)?`<p class="sub">Lleva una disposición de ${n.disposicion.length} ${n.disposicion.length>1?"piezas":"pieza"}${n.disposicion.some(z=>z.cambio)?`, con ${n.disposicion.filter(z=>z.cambio).length} movidas o nuevas`:""}.</p>`:""}
   <p>${h(n.texto)}</p>
   ${n.resp?`<div class="resp"><strong>Claude respondió</strong>${n.skill?` <span class="pil">${h(n.skill)}</span>`:""}${n.commit?` <code>${h(n.commit)}</code>`:""}<br>${h(n.resp)}</div>`:""}
   ${acc?`<div class="acc">${acc}</div>`:""}</article>`}
@@ -969,7 +969,7 @@ function pintaBandeja(){
   const COLS4=[["Abiertas",["abierta"]],["En curso",["curso"]],["Hechas",["hecha"]],["Verificadas",["verif"]]];
   $("#kanban").innerHTML=COLS4.map(([t,es])=>{const ns=V.filter(n=>es.includes(n.est)).sort((a,b)=>b.n-a.n);return `<div class="col"><h3><span>${t}</span><span class="pil">${ns.length}</span></h3>${ns.map(notaHTML).join("")||`<p class="vacia">Nada por aquí.</p>`}</div>`}).join("");
   const rs=V.filter(n=>n.est==="regla").sort((a,b)=>b.n-a.n);
-  $("#reglas").innerHTML=rs.length?rs.map(r=>`<div class="r"><p>${h(r.texto)}<small>Sale de la nota ${r.n}${r.esc?`, en la ${nEsc(r.esc)}`:""} de ${h((ep(r.ep)||{t:r.ep}).t)}. ${r.decision==="aprobada"?"<b>Aprobada:</b> Claude la escribirá al procesar la bandeja.":""}</small></p><div class="acc">${r.decision==="aprobada"?`<button class="tecla chica" type="button" data-dec="${h(r.id)}|">Deshacer</button>`:`<button class="tecla on" type="button" data-dec="${h(r.id)}|aprobada">Aprobar</button><button class="tecla" type="button" data-est="${h(r.id)}|rechazada">Rechazar</button>`}</div></div>`).join(""):`<p class="sub" style="padding-top:8px">No hay reglas propuestas.</p>`;
+  $("#reglas").innerHTML=rs.length?rs.map(r=>`<div class="r"><p>${h(r.texto)}<small>Sale de la nota ${h(r.n)}${r.esc?`, en la ${nEsc(r.esc)}`:""} de ${h((ep(r.ep)||{t:r.ep}).t)}. ${r.decision==="aprobada"?"<b>Aprobada:</b> Claude la escribirá al procesar la bandeja.":""}</small></p><div class="acc">${r.decision==="aprobada"?`<button class="tecla chica" type="button" data-dec="${h(r.id)}|">Deshacer</button>`:`<button class="tecla on" type="button" data-dec="${h(r.id)}|aprobada">Aprobar</button><button class="tecla" type="button" data-est="${h(r.id)}|rechazada">Rechazar</button>`}</div></div>`).join(""):`<p class="sub" style="padding-top:8px">No hay reglas propuestas.</p>`;
 }
 
 /* ---------- plan ---------- */
@@ -1202,9 +1202,9 @@ function pintaBarra(){
 function pintaPG(){
   const L=lote().sort((a,b)=>a.n-b.n);
   $("#pg").innerHTML=`<div><h3>Sin enviar</h3><p class="sub">Claude no las ve hasta que toques «Enviar todo a Claude».</p>
-    ${L.length?`<ul>${L.map(n=>{const e=ep(n.ep);return `<li><span>#${n.n} · ${h(n.tipo)}${n.disposicion?" · disposición":""}${n.edicion?" · frase corregida":""}<small>${h(e?e.t:n.ep)}${n.esc?" · "+nEsc(n.esc):""} · ${h(n.texto.length>90?n.texto.slice(0,88)+"…":n.texto)}</small></span><button class="tecla chica" type="button" data-quitalote="${h(n.id)}">Quitar</button></li>`}).join("")}</ul>`:`<p class="sub">No hay nada por enviar.</p>`}</div>
+    ${L.length?`<ul>${L.map(n=>{const e=ep(n.ep);return `<li><span>#${h(n.n)} · ${h(n.tipo)}${n.disposicion?" · disposición":""}${n.edicion?" · frase corregida":""}<small>${h(e?e.t:n.ep)}${n.esc?" · "+nEsc(n.esc):""} · ${h(n.texto.length>90?n.texto.slice(0,88)+"…":n.texto)}</small></span><button class="tecla chica" type="button" data-quitalote="${h(n.id)}">Quitar</button></li>`}).join("")}</ul>`:`<p class="sub">No hay nada por enviar.</p>`}</div>
     <div><h3>Puntos guardados</h3><p class="sub">Se conservan los ${MAX_PUNTOS} más recientes. Cargar uno reemplaza lo que tienes abierto en la mesa: tu nota, el ancla y las piezas.</p>
-    ${PUNTOS.length?`<ul>${PUNTOS.map(pu=>{const [d,c]=resumen(pu);return `<li><span><b class="tn">${h(pu.creado.slice(0,16))}</b> · ${h(d)}<small>${h(c)}</small></span><button class="tecla chica on" type="button" data-punto="${h(pu.id)}">Cargar</button></li>`}).join("")}</ul>`:`<p class="sub">${db?"Todavía no guardaste ningún punto. Toca «Guardar ahora».":"Los puntos guardados necesitan la base de datos."}</p>`}</div>`;
+    ${PUNTOS.length?`<ul>${PUNTOS.map(pu=>{const [d,c]=resumen(pu);return `<li><span><b class="tn">${h(String(pu.creado||"").slice(0,16))}</b> · ${h(d)}<small>${h(c)}</small></span><button class="tecla chica on" type="button" data-punto="${h(pu.id)}">Cargar</button></li>`}).join("")}</ul>`:`<p class="sub">${db?"Todavía no guardaste ningún punto. Toca «Guardar ahora».":"Los puntos guardados necesitan la base de datos."}</p>`}</div>`;
 }
 async function guardaDisposicion(){
   if(!db){msg("Esta vista no puede guardar: ábrela en claude.ai con tu sesión iniciada.","mal");return}
@@ -1259,7 +1259,7 @@ if(cl&&cl.use){
     db.collection("puntos").orderBy("creado","desc").limit(MAX_PUNTOS).onSnapshot(sn=>{PUNTOS=sn.docs.map(d=>Object.assign({id:d.id},d.data()));if(!$("#pg").hidden)pintaPG()},()=>{});
     db.collection("notas").onSnapshot(snap=>{
       if(!snap.metadata.fromCache){primero=true;clearTimeout(reloj);estadoBarra()}
-      NOTAS=snap.docs.map(d=>Object.assign({id:d.id},d.data()));pintaTodo();
+      NOTAS=snap.docs.map(d=>{const z=Object.assign({id:d.id},d.data());z.texto=String(z.texto??"");if(z.resp!=null)z.resp=String(z.resp);for(const k of ["creada","respondida"])if(z[k]!=null)z[k]=String(z[k]);return z});pintaTodo();
     },err=>{clearTimeout(reloj);alertaBarra("Se perdió la conexión con las notas. Recarga la página para volver a verlas.")});
   }).catch(()=>{db=null;estadoBarra();dbRespondio=true;arrancaBorrador()});
   cl.use("dictation").then(x=>{dict=x;if(!dict){$("#btn-voz").title="En el iPhone o el iPad, usa el micrófono del teclado";return}
