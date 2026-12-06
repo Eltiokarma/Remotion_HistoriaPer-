@@ -925,6 +925,10 @@ const suelta=ev=>{if(!arr)return;const a=arr;arr=null;
 $("#escenario").addEventListener("pointerup",suelta);$("#escenario").addEventListener("pointercancel",suelta);
 $("#escenario").addEventListener("pointerleave",()=>{if(!arr&&C.apunta){C.apunta=null;pintaCompo()}});
 if(window.ResizeObserver)new ResizeObserver(()=>{if(!arr)pintaCompo()}).observe($("#escenario"));
+// La barra de guardado es fija arriba en pantalla ancha: lo que se lleva a la vista (por foco o con scrollIntoView) se detiene
+// debajo de ella y no detrás. Su alto cambia cuando el texto pasa a dos renglones, así que el margen se mide.
+{const gd=$("#guardado"),margen=()=>{document.documentElement.style.scrollPaddingTop=getComputedStyle(gd).position==="sticky"?gd.offsetHeight+8+"px":""};
+  margen();addEventListener("resize",margen);if(window.ResizeObserver)new ResizeObserver(margen).observe(gd)}
 // Teclado: Ctrl+Z deshace, Ctrl+Y o Ctrl+Mayús+Z rehace, y las flechas mueven la pieza elegida (con Mayús, de a 10 px).
 document.addEventListener("keydown",ev=>{
   if(ev.target.closest&&ev.target.closest("input,textarea,select,[contenteditable]"))return;
