@@ -1225,7 +1225,7 @@ async function enviaLote(){
   $("#g-estado").innerHTML=mal?`<b>No se enviaron ${mal} de ${L.length}.</b> Vuelve a tocar «Enviar todo a Claude».`:`<b>Enviado.</b> Claude verá ${L.length} ${L.length>1?"cambios":"cambio"} cuando procese la bandeja.`;
 }
 setInterval(()=>guardaBorrador(false),4000);
-addEventListener("pagehide",()=>{try{localStorage.setItem("rev.borrador",JSON.stringify(foto()))}catch(e){}});
+addEventListener("pagehide",()=>{if(!borradorListo)return;try{localStorage.setItem("rev.borrador",JSON.stringify(foto()))}catch(e){}});
 
 /* ---------- arranque ---------- */
 $("#muelle").innerHTML=MUELLE.map(g=>`<div class="grupo"><span>${g[0]}</span><div class="fila">${g[1].map(t=>`<button class="tecla tk" type="button" data-carga="${t[0]}" title="Cargar en tu nota el pedido para ${t[0]}"><i style="background:var(${t[2]})">${t[1]}</i>${t[0]}</button>`).join("")}</div></div>`).join("");
