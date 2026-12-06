@@ -222,6 +222,8 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .obj.oculta{display:none}
 .asa{position:absolute;right:-8px;bottom:-8px;width:14px;height:14px;border-radius:50%;background:var(--tinta);border:2px solid var(--panel);cursor:nwse-resize;touch-action:none}
 .asa::before{content:"";position:absolute;inset:-8px}
+.solo-cel{display:none}
+@media (max-width:760px){.escenario,.obj{touch-action:pan-y}.obj.sel,.asa{touch-action:none}.solo-cel{display:block}}
 .rot{position:absolute;z-index:5;display:flex;align-items:center;gap:6px;max-width:min(92%,340px);padding:3px 8px;border-radius:8px;background:var(--tinta);color:var(--ventana);font:600 12px/1.25 var(--f-ui);pointer-events:none;box-shadow:0 4px 10px var(--sombra);white-space:nowrap}
 .rot b{overflow:hidden;text-overflow:ellipsis;font-weight:600}
 .rot span{opacity:.75;font-weight:500;flex:none}
@@ -520,6 +522,7 @@ td:first-child{font-weight:500}
             <button class="tecla chica" data-al="arr" type="button">Arriba</button><button class="tecla chica" data-al="cy" type="button">Medio</button><button class="tecla chica" data-al="aba" type="button">Abajo</button>
             <button class="tecla chica on" data-anota="1" type="button">Anotar esta pieza</button>
           </div>
+          <p class="sub solo-cel">En el celular, toca una pieza para elegirla y después arrástrala. Fuera de la pieza elegida, el dedo desplaza la página.</p>
           <div class="compo-g"><div class="escenario" id="escenario"></div><div class="capas"><div class="capas-cab"><h3>Capas</h3><span class="sub">de adelante hacia atrás</span></div><div class="capas-lista" id="capas"></div></div></div>
           <div class="compo-lado">
             <div class="tabla"><table style="min-width:0;font-size:12.5px"><thead><tr><th>Lo que cambiaste</th><th>x</th><th>y</th><th>ancho</th><th>alto</th></tr></thead><tbody id="compo-t"></tbody></table></div>
@@ -893,14 +896,21 @@ const deshacer=()=>vuelve(HIST.atras,HIST.adelante),rehacer=()=>vuelve(HIST.adel
 function botonesHist(){const d=$("#h-deshacer"),r=$("#h-rehacer");if(d)d.disabled=!HIST.atras.length;if(r)r.disabled=!HIST.adelante.length}
 let arr=null,ultClic={};
 // Un clic elige; arrastrar mueve; dos clics seguidos sin mover la pieza la amarran a la nota.
-$("#escenario").addEventListener("pointerdown",ev=>{const el=ev.target.closest("[data-obj]");if(!el){if(C.sel){C.sel=null;pintaCompo()}return}const o=OBJ.find(z=>z.id===el.dataset.obj),r=$("#escenario").getBoundingClientRect();
+// En el celular (dedo y pantalla angosta) el cuadro ocupa casi todo el ancho: ahí el dedo desplaza la página, un toque elige
+// y solo la pieza ya elegida se arrastra. Con ratón, lápiz o pantalla ancha nada cambia.
+const dedoCel=ev=>ev.pointerType==="touch"&&matchMedia("(max-width:760px)").matches;
+const muestraFila=id=>{const fi=document.querySelector(`[data-fila="${id}"]`);if(fi){const l=$("#capas"),a=fi.getBoundingClientRect(),b=l.getBoundingClientRect();if(a.top<b.top)l.scrollTop-=b.top-a.top;else if(a.bottom>b.bottom)l.scrollTop+=a.bottom-b.bottom}};
+$("#escenario").addEventListener("pointerdown",ev=>{const el=ev.target.closest("[data-obj]");
+  if(dedoCel(ev)&&!(el&&el.dataset.obj===C.sel)){const o=el&&OBJ.find(z=>z.id===el.dataset.obj);arr={toque:true,o:o&&!bloqueada(o)?o:null,dx:ev.clientX,dy:ev.clientY,movio:false};return}
+  if(!el){if(C.sel){C.sel=null;pintaCompo()}return}const o=OBJ.find(z=>z.id===el.dataset.obj),r=$("#escenario").getBoundingClientRect();
   if(!o||bloqueada(o))return;
   const base={o,k:1920/r.width,dx:ev.clientX,dy:ev.clientY,x0:o.x,y0:o.y,w0:o.w,h0:o.h,foto:fotoCompo(),movio:false};
   arr=ev.target.classList.contains("asa")?Object.assign(base,{m:1}):base;
   C.sel=o.id;L[o.capa].abierta=true;try{$("#escenario").setPointerCapture(ev.pointerId)}catch(e){}pintaCompo();ev.preventDefault();
   // La fila se muestra desplazando solo la lista de capas: scrollIntoView movía también la página y, en la tableta, el escenario se corría bajo el dedo.
-  const fi=document.querySelector(`[data-fila="${o.id}"]`);if(fi){const l=$("#capas"),a=fi.getBoundingClientRect(),b=l.getBoundingClientRect();if(a.top<b.top)l.scrollTop-=b.top-a.top;else if(a.bottom>b.bottom)l.scrollTop+=a.bottom-b.bottom}});
+  muestraFila(o.id)});
 $("#escenario").addEventListener("pointermove",ev=>{if(!arr){if(ev.pointerType!=="mouse")return;const el=ev.target.closest&&ev.target.closest("[data-obj]"),id=el?el.dataset.obj:null;if(id!==C.apunta){C.apunta=id;pintaCompo()}return}const o=arr.o;
+  if(arr.toque){if(Math.hypot(ev.clientX-arr.dx,ev.clientY-arr.dy)>8)arr.movio=true;return}
   if(!arr.movio&&Math.hypot(ev.clientX-arr.dx,ev.clientY-arr.dy)<3)return;
   if(!arr.movio){arr.movio=true;memoria(arr.foto)}
   C.tocado=true;
@@ -909,6 +919,8 @@ $("#escenario").addEventListener("pointermove",ev=>{if(!arr){if(ev.pointerType!=
   if(C.iman){const im=(v,t,G)=>{for(const g of G)for(const d of [0,t/2,t])if(Math.abs(v+d-g)<18)return g-d;return v};x=im(x,o.w,GX);y=im(y,o.h,GY)}
   o.x=Math.round(Math.max(0,Math.min(1920-o.w,x)));o.y=Math.round(Math.max(0,Math.min(1080-o.h,y)));pintaCompo();if(S.pieza===o.id)pintaPieza()});
 const suelta=ev=>{if(!arr)return;const a=arr;arr=null;
+  // Toque en el celular: si el dedo no se movió, elige la pieza tocada o suelta la elegida; si se movió, fue un desplazamiento de la página.
+  if(a.toque){if(ev&&ev.type==="pointerup"&&!a.movio){if(a.o){C.sel=a.o.id;L[a.o.capa].abierta=true;pintaCompo();muestraFila(a.o.id);ultClic={id:a.o.id,t:Date.now()}}else if(C.sel){C.sel=null;pintaCompo();ultClic={}}}return}
   if(ev&&ev.type==="pointerup"&&!a.movio&&!a.m){const t=Date.now();if(ultClic.id===a.o.id&&t-ultClic.t<450){ultClic={};anotaPieza(a.o.id);return}ultClic={id:a.o.id,t}}else ultClic={}};
 $("#escenario").addEventListener("pointerup",suelta);$("#escenario").addEventListener("pointercancel",suelta);
 $("#escenario").addEventListener("pointerleave",()=>{if(!arr&&C.apunta){C.apunta=null;pintaCompo()}});
