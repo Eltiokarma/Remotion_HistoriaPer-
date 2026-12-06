@@ -23,3 +23,5 @@ laboratorio/muestras/17-animatic-s04/public/
 public/compartido/imagenes/
 # muestra 19: el tramo del Ep. 2 renderizado y su cuadro congelado (se rehacen con el comando del INFORME)
 public/laboratorio/19-mascotas-en-el-video/
+# Página de revisión: datos.json se regenera con npm run revision:datos.
+revision/salida/

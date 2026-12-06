@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -3995,6 +3995,31 @@
         "humano_min": null,
         "agente": null,
         "render_s": 9103,
+        "maquina": "contenedor"
+      }
+    },
+    {
+      "id": "f4-pagina-revision",
+      "fase": "f4",
+      "titulo": "Página de revisión de episodios (notas por escena, dictado, bandeja y plan)",
+      "entregable": "Página en claude.ai (slug 6b5a0e70-fed0-4ed3-9bdc-c139d6ea05a2) con base de datos «notas» y dictado. Lee los 7 episodios del repositorio (51 escenas; 001, 002, 003 y 005 con frases medidas). Probada en Chromium de escritorio y de celular sin errores. Una nota de prueba se escribió, se leyó y se borró. Sin voz: los MP3 no se publican. Falta que Gerson la use desde el celular y la tablet.",
+      "estado": "en_curso",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-06",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/revision/README.md",
+        "historia/revision/index.html",
+        "historia/revision/datos.mjs"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
         "maquina": "contenedor"
       }
     }

@@ -1,0 +1,76 @@
+# Página de revisión de episodios
+
+Gerson revisa los episodios en una página de claude.ai, desde la laptop, el celular o la tablet, sin render.
+Ahí lee el guion frase por frase con sus segundos reales y deja notas por escrito o dictadas. Las notas
+quedan en la base de datos de la página, y Claude las lee desde cualquier sesión.
+
+- Página: https://claude.ai/artifact/EFs3astzo6UAJpAVoZ65Y5 (slug `6b5a0e70-fed0-4ed3-9bdc-c139d6ea05a2`).
+- Base de datos: la colección `notas`.
+- Archivos: `index.html` (la página) y `datos.mjs` (arma `salida/datos.json` desde el repositorio).
+  `archivar.mjs` copia las notas a `videos/<episodio>/revision.json`.
+
+## Actualizar los datos de la página
+
+Cuando cambia un episodio (guion, escenas, voz medida, rondas de revisión, roadmap), se regenera y
+se republica:
+
+1. `npm run revision:datos` desde `historia/`. Publica sin voz: Claude no sube archivos que no puede revisar, y un MP3 no lo puede escuchar.
+2. Republicar con `list_files` y luego `publish_files` (modo patch), con `index.html` y
+   `salida/datos.json`. Nunca se republica con `mode: replace` sin mirar antes la lista.
+
+Un episodio nuevo aparece solo: basta con que su carpeta se llame `videos/NNN-nombre`.
+
+## Procesar la bandeja
+
+Al empezar una sesión de trabajo en el canal, Claude consulta la bandeja:
+`db_query` sobre el slug, colección `notas`, con `est` igual a `abierta`. También busca las reglas con
+`decision` igual a `aprobada`.
+
+Por cada nota abierta:
+
+1. La marca `est: "curso"` con `db_write` (update, con su `ifVersion`), para que Gerson vea que se tomó.
+2. Lee solo lo que pide el alcance, sin pasar skills por todo el video:
+
+   | Alcance | Qué lee el agente |
+   |---|---|
+   | Esta escena | la frase o el tramo marcados, su escena y su entrada en `escenas.json` |
+   | El episodio | la lista de escenas con su intención |
+   | Todo el canal | nada: es una regla propuesta y espera la aprobación de Gerson |
+
+3. Usa el skill que corresponde al tipo de nota. Si la nota pide otro skill en `pide`, manda ese.
+
+   | Tipo | Skills |
+   |---|---|
+   | Guion | taller-de-mairena, escribidor-escribano, direccion-historia |
+   | Estructura | direccion-historia, multimedia-learning |
+   | Visual | estructura-visual-motion, más teoria-del-color si habla de color |
+   | Sonido | audiovision, o audiovision-2 si habla de música |
+   | Rigor | ningún skill de estilo: decide la fuente (`fuentes.md`, `bibliografia/`) |
+
+4. Si el cambio toca el texto de una escena, la cascada es: volver a generar la voz de esa escena (una
+   toma por escena, según `docs/RUTINA_ELEVENLABS.md`), luego `beats_a_la_voz`, luego `montar_musica`, y
+   al final `npm run validar` sobre el episodio entero. Si dos notas se contradicen, decide el árbitro de
+   producir-episodio.
+5. Responde en la misma nota con `update`: `est: "hecha"`, `resp` (qué cambió y por qué, en dos o tres
+   frases claras), `skill` (el skill que usó), `commit` (el hash corto) y `respondida`
+   (`AAAA-MM-DD HH:MM`).
+
+Solo Gerson pasa una nota a `verif`, o la reabre (`reabierta: true`). Una regla con
+`decision: "aprobada"` la escribe Claude en `historia/.claude/skills/producir-episodio/lecciones.md` o en
+`historia/CLAUDE.md`, con la fecha y el número de la nota. Después la marca con `est: "hecha"` y `resp`.
+
+## Archivar
+
+La base de datos guarda hasta 25 000 notas, pero el historial también debe quedar en git. Cada cierto tiempo, o
+cuando la bandeja crece, Claude vuelca las notas con `db_query` (`as_file: true`) y corre
+`node revision/archivar.mjs <volcado>`. Eso escribe `videos/<episodio>/revision.json`. Las notas
+verificadas y ya archivadas se pueden borrar de la base de datos.
+
+## Límites conocidos
+
+- **Dictado.** Funciona en Chrome y Edge, y en la app de escritorio de Claude. No funciona en Safari,
+  el iPhone, el iPad ni las apps móviles de Claude. Ahí se usa el micrófono del teclado, que escribe en
+  el mismo cuadro.
+- **Audio.** No se pueden grabar notas de audio: la página no tiene acceso al micrófono. Tampoco se
+  publica la voz del episodio, porque Claude no sube archivos que no puede revisar.
+- **Concurrencia.** Si dos personas cambian la misma nota al mismo tiempo, gana el último cambio.

@@ -5,6 +5,10 @@ Dos proyectos independientes:
 - **`historia/`** — videos animados del canal de historia del altiplano (Remotion). Antes de tocar
   algo ahí, leer **`historia/CLAUDE.md`**: son las reglas del canal (rigor, dirección, sonido, cómo
   enseñar) y cómo está ordenado el código.
+  **Bandeja de revisión:** Gerson deja sus notas en la página de revisión
+  (https://claude.ai/artifact/EFs3astzo6UAJpAVoZ65Y5). Al empezar una sesión en `historia/`, consultar las notas
+  abiertas y las reglas aprobadas con `db_query` sobre el slug `6b5a0e70-fed0-4ed3-9bdc-c139d6ea05a2`, colección `notas`,
+  y procesarlas como dice `historia/revision/README.md`.
 - **`karaoke-fansub/`** — editor local de karaoke (ver su README).
 
 **Roadmap (requisito de todos los proyectos).** El estado del trabajo vive en
