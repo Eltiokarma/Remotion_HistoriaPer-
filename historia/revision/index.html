@@ -1130,7 +1130,7 @@ $("#tl").addEventListener("pointerup",finTramo);$("#tl").addEventListener("point
 addEventListener("hashchange",()=>ruta());
 
 /* ---------- guardado automático, puntos guardados y envío por lote ---------- */
-let sinDatos=false,PUNTOS=[],ultimoBorrador=null,guardando=false,horaGuardado=null,borradorListo=false;
+let sinDatos=false,avisoEnvio=null,PUNTOS=[],ultimoBorrador=null,guardando=false,horaGuardado=null,borradorListo=false;
 const MAX_PUNTOS=20;
 const ahoraSeg=()=>ahora()+":"+p2(new Date().getSeconds());
 function foto(){
@@ -1197,7 +1197,7 @@ function pintaBarra(){
   const L=lote(),pend=guardando||!borradorListo;
   $("#punto").classList.toggle("pend",pend||!db);
   const est=!D?(sinDatos?"No se cargaron los datos del repositorio, así que no se puede guardar el borrador.":"Preparando el guardado…"):guardando?"Guardando…":!db?`Guardado solo en este navegador${horaGuardado?" a las "+h(horaGuardado):""}: para seguir desde otro equipo, abre la página en claude.ai.`:`<b>Todo guardado</b>${horaGuardado?" a las "+h(horaGuardado):""}, también lo que escribes.`;
-  $("#g-estado").innerHTML=est+(L.length?` Sin enviar: <b>${desglose(L)}</b>.`:"");
+  $("#g-estado").innerHTML=(avisoEnvio||est)+(L.length?` Sin enviar: <b>${desglose(L)}</b>.`:"");
   const b=$("#g-enviar");b.textContent=`Enviar todo a Claude (${L.length})`;b.disabled=!db||!L.length;
   $("#g-ahora").disabled=$("#g-cargar").disabled=!D;
 }
@@ -1222,7 +1222,9 @@ async function enviaLote(){
   const L=lote();if(!db||!L.length)return;
   const b=$("#g-enviar");b.disabled=true;let mal=0;
   for(const n of L){try{await db.collection("notas").doc(n.id).update({est:n.alcance==="Todo el canal"?"regla":"abierta",enviada:ahora(),actualizada:ahora()})}catch(e){mal++}}
-  $("#g-estado").innerHTML=mal?`<b>No se enviaron ${mal} de ${L.length}.</b> Vuelve a tocar «Enviar todo a Claude».`:`<b>Enviado.</b> Claude verá ${L.length} ${L.length>1?"cambios":"cambio"} cuando procese la bandeja.`;
+  // El aviso queda unos segundos: la respuesta de la base de datos repinta la barra enseguida.
+  avisoEnvio=mal?`<b>No se enviaron ${mal} de ${L.length}.</b> Vuelve a tocar «Enviar todo a Claude».`:`<b>Enviado.</b> Claude verá ${L.length} ${L.length>1?"cambios":"cambio"} cuando procese la bandeja.`;
+  pintaBarra();const este=avisoEnvio;setTimeout(()=>{if(avisoEnvio===este){avisoEnvio=null;pintaBarra()}},8000);
 }
 setInterval(()=>guardaBorrador(false),4000);
 addEventListener("pagehide",()=>{if(!borradorListo)return;try{localStorage.setItem("rev.borrador",JSON.stringify(foto()))}catch(e){}});
