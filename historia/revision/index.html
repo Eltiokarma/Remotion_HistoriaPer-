@@ -163,6 +163,7 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .tl{overflow-x:auto;border-radius:16px;background:var(--pizarra);box-shadow:inset 0 3px 8px var(--hundido);padding:10px}
 .tl-sub{font:600 12px var(--f-ui);color:var(--sub);border-top:1px dashed var(--linea);padding-top:6px;margin-top:2px}
 .tl-in{min-width:540px;display:grid;gap:6px;position:relative}
+.tl-esc{display:grid;gap:6px;position:relative}
 .pista{display:grid;grid-template-columns:70px minmax(0,1fr);gap:8px;align-items:center}
 .pista>span{font:600 11.5px var(--f-ui);color:var(--sub)}
 .carril{position:relative;height:32px}
@@ -171,7 +172,7 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .carril.ep button[aria-current=true]{border-color:var(--amar);box-shadow:0 0 0 2px var(--tinta)}
 .carril.regla{height:30px;border-bottom:1px solid var(--linea);cursor:crosshair;touch-action:none;background:var(--linea-f);border-radius:8px 8px 0 0}
 .carril.regla span{position:absolute;bottom:2px;font-size:11px;white-space:nowrap;color:var(--sub);transform:translateX(-50%);pointer-events:none}
-.tramo{position:absolute;top:48px;bottom:0;background:var(--amar);opacity:.45;border-inline:2px solid var(--tinta);pointer-events:none;border-radius:4px}
+.tramo{position:absolute;top:0;bottom:0;background:var(--amar);opacity:.45;border-inline:2px solid var(--tinta);pointer-events:none;border-radius:4px}
 .clip{position:absolute;top:2px;bottom:2px;border:2px solid transparent;border-radius:8px;padding:0 6px;font:500 12px/1 var(--f-ui);overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:left;color:#2b261f}
 .clip.fr{background:var(--durazno)}.clip.fr.sel{background:var(--naranja);border-color:var(--amar)}
 .clip.vz{background:var(--salvia);display:flex;align-items:center;gap:1px;padding:0 3px}
@@ -729,13 +730,13 @@ function pintaMesa(){
   const tics=[];if(D_){const paso=D_>90?15:D_>40?5:2;for(let t=0;t<=D_;t+=paso)tics.push(t)}
   $("#tl").innerHTML=`<div class="tl-in">${pistaEp}${x&&D_?`
     <div class="pista"><span></span><div class="tl-sub">Dentro de la ${nEsc(x.id)}, segundo a segundo. Arrastra el cabezal o toca la regla para ver otro momento; arrastra sobre la regla para amarrar tu nota a un tramo.</div></div>
-    <div class="pista"><span></span><div class="carril regla">${tics.map(t=>`<span class="tn" style="left:${pct(t)}">${t} s</span>`).join("")}</div></div>
+    <div class="tl-esc"><div class="pista"><span></span><div class="carril regla">${tics.map(t=>`<span class="tn" style="left:${pct(t)}">${t} s</span>`).join("")}</div></div>
     <div class="pista"><span>Notas</span><div class="carril">${marcas}</div></div>
     <div class="pista"><span>Beats</span><div class="carril">${Object.entries(x.beats||{}).map(([k,t])=>`<span class="marca-b" style="left:${pct(t)}" title="beat «${h(k)}» en el segundo ${coma(t)}"></span>`).join("")}</div></div>
     ${F?`<div class="pista"><span>Frases</span><div class="carril">${F.map((g,i)=>`<button class="clip fr${i===S.sel?" sel":""}" type="button" data-i="${i}" style="left:${pct(g[1])};width:${pct(g[2]-g[1])}" title="${h(g[0])}">${h(g[0])}</button>`).join("")}</div></div>
     <div class="pista"><span>Voz</span><div class="carril">${F.map((g,i)=>`<span class="clip vz" style="left:${pct(g[1])};width:${pct(g[2]-g[1])}">${onda(g[1],g[2],i)}</span>`).join("")}</div></div>`:""}
     <span class="cabezal" id="cabezal" tabindex="0" role="slider" aria-label="Momento de la escena: arrástralo o usa las flechas" aria-valuemin="0" aria-valuemax="${Math.round(D_)}" aria-valuenow="${Math.round(S.t??(f?f[1]:0))}" style="left:calc(78px + (100% - 78px) * ${Math.min(S.t??(f?f[1]:0),D_)/D_})"></span>
-    <span class="tramo" id="tramo" ${S.rango?`style="left:calc(78px + (100% - 78px) * ${S.rango[0]/D_});width:calc((100% - 78px) * ${(S.rango[1]-S.rango[0])/D_})"`:"hidden"}></span>`:""}</div>
+    <span class="tramo" id="tramo" ${S.rango?`style="left:calc(78px + (100% - 78px) * ${S.rango[0]/D_});width:calc((100% - 78px) * ${(S.rango[1]-S.rango[0])/D_})"`:"hidden"}></span></div>`:""}</div>
     <p class="tl-msg">${x?`Los rombos son los beats de <code>escenas.json</code> y cada frase ocupa sus segundos reales de <code>narracion_tiempos.json</code>. La forma de onda es un dibujo; el sonido real sale del botón de play.`:""}</p>`;
   pintaPrec();pintaAncla();pintaAdh();pintaRamas();cargaEscenaCompo(false);pintaCompo();
 }
