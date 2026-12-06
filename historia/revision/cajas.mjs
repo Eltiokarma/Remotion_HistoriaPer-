@@ -49,10 +49,10 @@ function medir() {
     if (r.width >= W * 0.98 && r.height >= H * 0.98 && k !== "imagen") return; // contenedores que llenan el cuadro
     const clave = [k, n, Math.round(r.left), Math.round(r.top)].join("|");
     if (vistos.has(clave)) return; vistos.add(clave);
-    out.push({ k, n: n.slice(0, 60), x: Math.round(r.left), y: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height) });
+    out.push({ z: out.length, k, n: n.slice(0, 60), x: Math.round(r.left), y: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height) });
   };
-  for (const el of document.querySelectorAll("img")) agrega(el, "imagen", nombreImg(el.currentSrc || el.src));
   for (const el of document.querySelectorAll("*")) {
+    if (el.tagName.toLowerCase() === "img") { agrega(el, "imagen", nombreImg(el.currentSrc || el.src)); continue; }
     if (el.closest("svg") && el.tagName.toLowerCase() !== "svg") continue;
     const bg = getComputedStyle(el).backgroundImage;
     const m = bg && /url\(["']?([^"')]+)/.exec(bg);
@@ -65,7 +65,8 @@ function medir() {
     const propio = [...el.childNodes].filter((n) => n.nodeType === 3).map((n) => n.textContent).join(" ").replace(/\s+/g, " ").trim();
     if (propio.length > 1) agrega(el, "texto", (el.textContent || "").replace(/\s+/g, " ").trim());
   }
-  return out.sort((a, b) => b.w * b.h - a.w * a.h).slice(0, 40);
+  const grandes = new Set(out.slice().sort((a, b) => b.w * b.h - a.w * a.h).slice(0, 40));
+  return out.filter((c) => grandes.has(c)).map((c, i) => ({ ...c, z: i }));
 }
 
 console.log("Empaquetando el proyecto…");

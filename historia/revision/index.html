@@ -161,6 +161,18 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .mq.imagen{background:color-mix(in srgb,var(--durazno) 60%,transparent)}.mq.texto{background:color-mix(in srgb,var(--amar) 75%,transparent)}.mq.dibujo{background:color-mix(in srgb,var(--lila) 50%,transparent)}
 .mq.fondo,.obj-f{background:none;border:1.5px dashed var(--sub);opacity:.45;color:var(--sub)}
 .obj-f{position:absolute;border-radius:6px;pointer-events:none;font:600 11px var(--f-ui);padding:2px 4px}
+.obj.fondo{color:var(--sub);font-weight:500;align-items:start;justify-items:start}
+.obj.bloq{opacity:.45;pointer-events:none;box-shadow:none;border-style:dashed;border-color:var(--sub)}
+.capas{display:grid;gap:10px;max-height:340px;overflow-y:auto;padding-right:4px}
+.capa-cab{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.capa ul{list-style:none;margin:0;padding:0 0 0 8px;display:grid;gap:2px;border-inline-start:1px solid var(--linea)}
+.capa li{display:grid;grid-template-columns:minmax(0,1fr) 36px;align-items:center;border-radius:8px}
+.capa li.sel{background:var(--lila-t)}.capa li.bloq .capa-n{color:var(--sub)}
+.capa-n{display:flex;align-items:center;gap:6px;min-height:34px;border:0;background:none;text-align:left;font-size:13px;padding:2px 6px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.capa-n:disabled{cursor:default;opacity:1}
+.mu{width:10px;height:10px;border-radius:3px;flex:none;border:1px solid var(--linea)}
+.capa-b{display:grid;place-items:center;width:34px;height:34px;border:0;background:none;border-radius:8px;color:var(--sub)}
+.capa-b[aria-pressed=true]{color:var(--tinta);background:var(--linea-f)}
 .obj.mov{box-shadow:0 0 0 3px var(--naranja),0 3px 6px var(--sombra)}
 .tl{overflow-x:auto;border-radius:16px;background:var(--pizarra);box-shadow:inset 0 3px 8px var(--hundido);padding:10px}
 .tl-sub{font:600 12px var(--f-ui);color:var(--sub);border-top:1px dashed var(--linea);padding-top:6px;margin-top:2px}
@@ -467,7 +479,8 @@ td:first-child{font-weight:500}
           </div>
           <div class="escenario" id="escenario"></div>
           <div class="compo-lado">
-            <div class="tabla"><table style="min-width:0;font-size:12.5px"><thead><tr><th>Pieza</th><th>x</th><th>y</th><th>ancho</th><th>alto</th></tr></thead><tbody id="compo-t"></tbody></table></div>
+            <div><h3 style="margin-bottom:6px">Capas</h3><div class="capas" id="capas"></div></div>
+            <div class="tabla"><table style="min-width:0;font-size:12.5px"><thead><tr><th>Lo que cambiaste</th><th>x</th><th>y</th><th>ancho</th><th>alto</th></tr></thead><tbody id="compo-t"></tbody></table></div>
             <ul class="reglas-c" id="compo-r"></ul>
             <div class="acc"><button class="tecla" id="con-disp" type="button" aria-pressed="false">Adjuntarla a mi nota</button><button class="tecla on" id="disp-guardar" type="button">Guardar esta disposición</button></div>
           </div>
@@ -746,47 +759,61 @@ function irA(t){const a=asegúrateAudio();if(!a)return;try{a.currentTime=t}catch
 /* ---------- disposición ---------- */
 const GX=[96,640,960,1280,1824],GY=[140,360,540,720,984];
 const COLS=["--durazno","--amar","--salvia","--lila","--naranja"];
-let OBJ=[],FONDOS=[];const C={sel:null,tercios:true,margenes:true,iman:true,tocado:false,clave:null};
-const COLK={imagen:"--durazno",texto:"--amar",dibujo:"--lila"};
+let OBJ=[];const C={sel:null,tercios:true,margenes:true,iman:true,tocado:false,clave:null,bloqCapa:new Set(["fondo"])};
+const COLK={imagen:"--durazno",texto:"--amar",dibujo:"--lila",fondo:"--linea"};
+const CAPAS=[["texto","Textos"],["dibujo","Dibujos"],["imagen","Imágenes"],["fondo","Fondo"]];
 const areaEn=z=>Math.max(0,Math.min(1920,z.x+z.w)-Math.max(0,z.x))*Math.max(0,Math.min(1080,z.y+z.h)-Math.max(0,z.y));
-const esFondo=z=>z.k==="imagen"&&areaEn(z)>1920*1080*.6;
+// Fondo: imágenes que cubren gran parte del cuadro, o texturas por su nombre.
+const esFondo=z=>z.k==="imagen"&&(areaEn(z)>1920*1080*.25||/corcho|grano|cielo|textura|mosaico|papel|fondo/i.test(z.n));
+const capaDe=z=>esFondo(z)?"fondo":z.k||"imagen";
+const bloqueada=o=>!!o.bloq||C.bloqCapa.has(o.capa);
 function cuadroActual(){const x=escena();if(!x||!x.cuadros||!x.cuadros.length)return null;const Q=x.cuadros;
   if(x.frases&&Q.length===x.frases.length&&!S.rango)return Q[S.sel??0];
   const t=S.rango?(S.rango[0]+S.rango[1])/2:0;return Q.reduce((a,b)=>Math.abs(b.t-t)<Math.abs(a.t-t)?b:a)}
 function maqueta(c){if(!c)return"";const pc=(v,b)=>(v/b*100).toFixed(2)+"%";
-  return `<div class="mqz">${c.cajas.slice().sort((a,b)=>areaEn(b)-areaEn(a)).map(z=>`<span class="mq ${esFondo(z)?"fondo":h(z.k)}" style="left:${pc(z.x,1920)};top:${pc(z.y,1080)};width:${pc(z.w,1920)};height:${pc(z.h,1080)}" title="${h(z.n)}">${h(z.n)}</span>`).join("")}</div>`}
+  return `<div class="mqz">${c.cajas.slice().sort((a,b)=>(a.z??0)-(b.z??0)).map(z=>`<span class="mq ${esFondo(z)?"fondo":h(z.k)}" style="left:${pc(z.x,1920)};top:${pc(z.y,1080)};width:${pc(z.w,1920)};height:${pc(z.h,1080)}" title="${h(z.n)}">${h(z.n)}</span>`).join("")}</div>`}
 function cargaEscenaCompo(forzar){
   const c=cuadroActual(),clave=S.ep+"|"+S.esc+"|"+(c?c.t:"");
   if(!forzar&&(C.tocado||C.clave===clave))return;
   C.clave=clave;C.tocado=false;C.sel=null;S.pieza=null;
-  FONDOS=c?c.cajas.filter(esFondo):[];
-  OBJ=c?c.cajas.filter(z=>!esFondo(z)).map((z,i)=>{const x=Math.max(0,z.x),y=Math.max(0,z.y),w=Math.min(1920,z.x+z.w)-x,hh=Math.min(1080,z.y+z.h)-y;
-    return w<10||hh<10?null:{id:"e"+i,n:z.n,k:z.k,c:COLK[z.k]||"--durazno",x,y,w,h:hh,ox:x,oy:y,ow:w,oh:hh}}).filter(Boolean):[];
+  OBJ=c?c.cajas.map((z,i)=>{const x=Math.max(0,z.x),y=Math.max(0,z.y),w=Math.min(1920,z.x+z.w)-x,hh=Math.min(1080,z.y+z.h)-y,capa=capaDe(z);
+    return w<10||hh<10?null:{id:"e"+i,n:z.n,k:z.k,capa,z:z.z??i,c:COLK[capa],x,y,w,h:hh,ox:x,oy:y,ow:w,oh:hh,bloq:false}}).filter(Boolean):[];
 }
 const movida=o=>o.ox==null||o.x!==o.ox||o.y!==o.oy||o.w!==o.ow||o.h!==o.oh;
-const dispo=()=>OBJ.map(z=>({n:z.n,k:z.k||null,x:z.x,y:z.y,w:z.w,h:z.h,cambio:movida(z),antes:z.ox==null?null:{x:z.ox,y:z.oy,w:z.ow,h:z.oh}}));
+const dispo=()=>OBJ.map(z=>({n:z.n,k:z.k||null,capa:z.capa||null,z:z.z??null,x:z.x,y:z.y,w:z.w,h:z.h,bloqueada:bloqueada(z),cambio:movida(z),antes:z.ox==null?null:{x:z.ox,y:z.oy,w:z.ow,h:z.oh}}));
+const candado=b=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="${b?"M8 11V8a4 4 0 0 1 8 0v3":"M8 11V8a4 4 0 0 1 7.5-2"}"/></svg>`;
+function pintaCapas(){
+  const grupos=CAPAS.map(([k,t])=>[k,t,OBJ.filter(o=>(o.capa||"imagen")===k).sort((a,b)=>(b.z??0)-(a.z??0))]).filter(g=>g[2].length);
+  $("#capas").innerHTML=grupos.length?grupos.map(([k,t,l])=>{const bc=C.bloqCapa.has(k);
+    return `<div class="capa"><div class="capa-cab"><button class="tecla chica${bc?" on":""}" type="button" data-bloqcapa="${k}" aria-pressed="${bc}" aria-label="${bc?"Desbloquear":"Bloquear"} la capa ${t}">${candado(bc)}</button><b>${t}</b><span class="pil">${l.length}</span></div>
+    <ul>${l.map(o=>{const b=bloqueada(o);return `<li class="${o.id===C.sel?"sel":""}${b?" bloq":""}"><button type="button" class="capa-n" data-elige="${o.id}"${b?" disabled":""}><span class="mu" style="background:var(${o.c})"></span>${h(o.n)}${movida(o)?` <span class="est lote">${o.ox==null?"nueva":"movida"}</span>`:""}</button><button type="button" class="capa-b" data-bloq="${o.id}" aria-pressed="${!!o.bloq}" aria-label="${o.bloq?"Desbloquear":"Bloquear"} «${h(o.n)}»"${C.bloqCapa.has(o.capa)?" disabled":""}>${candado(b)}</button></li>`}).join("")}</ul></div>`}).join(""):`<p class="sub">Sin objetos.</p>`;
+}
 function pintaCompo(){
   const px=v=>(v/1920*100).toFixed(3)+"%",py=v=>(v/1080*100).toFixed(3)+"%";
+  // Las reglas se revisan solo en lo que Gerson movió o agregó: los objetos de la escena real ya están decididos.
+  const libres=OBJ.filter(o=>!bloqueada(o)&&o.capa!=="fondo"),rev=libres.filter(movida);
   const choca=(a,b)=>a.x<b.x+b.w+24&&b.x<a.x+a.w+24&&a.y<b.y+b.h+24&&b.y<a.y+a.h+24;
-  const pares=[];OBJ.forEach((a,i)=>OBJ.slice(i+1).forEach(b=>{if(choca(a,b))pares.push([a,b])}));
-  const fuera=OBJ.filter(o=>o.x<96||o.x+o.w>1824||o.y+o.h>984),riel=OBJ.filter(o=>o.y<140);
-  const sinLinea=OBJ.filter(o=>![96,640,960,1280].some(g=>Math.abs(o.x-g)<=64||Math.abs(o.x+o.w/2-g)<=64));
-  const mal=new Set([...pares.flat(),...fuera,...riel].map(o=>o.id));
+  const pares=[];rev.forEach(a=>OBJ.forEach(b=>{if(b!==a&&b.capa!=="fondo"&&choca(a,b)&&!pares.some(p=>p.includes(a)&&p.includes(b)))pares.push([a,b])}));
+  const fuera=rev.filter(o=>o.x<96||o.x+o.w>1824||o.y+o.h>984),riel=rev.filter(o=>o.y<140);
+  const sinLinea=rev.filter(o=>![96,640,960,1280].some(g=>Math.abs(o.x-g)<=64||Math.abs(o.x+o.w/2-g)<=64));
+  const mal=new Set([...pares.map(p=>p[0]),...fuera,...riel].map(o=>o.id));
+  const orden=OBJ.slice().sort((a,b)=>(a.z??0)-(b.z??0));
   $("#escenario").innerHTML=`<div class="riel-f">riel, de 0 a 104 px</div>`
-    +(C.tercios?[640,1280].map(x=>`<i class="guia v" style="left:${px(x)}"></i>`).join("")+[360,720].map(y=>`<i class="guia h" style="top:${py(y)}"></i>`).join(""):"")
-    +(C.margenes?[96,1824].map(x=>`<i class="guia v m" style="left:${px(x)}"></i>`).join("")+[140,984].map(y=>`<i class="guia h m" style="top:${py(y)}"></i>`).join(""):"")
-    +FONDOS.map(z=>`<span class="obj-f" style="left:${px(Math.max(0,z.x))};top:${py(Math.max(0,z.y))};width:${px(Math.min(1920,z.x+z.w)-Math.max(0,z.x))};height:${py(Math.min(1080,z.y+z.h)-Math.max(0,z.y))}">fondo · ${h(z.n)}</span>`).join("")
     +(OBJ.length?"":`<p class="vacio-c">${escena()&&escena().cuadros?"En este momento de la escena no hay objetos a la vista.":"Esta escena no tiene cajas medidas."} Puedes agregar piezas con un nombre arriba.</p>`)
-    +OBJ.map(o=>`<div class="obj${o.id===C.sel?" sel":""}${mal.has(o.id)?" mal":""}${movida(o)?" mov":""}" data-obj="${o.id}" style="left:${px(o.x)};top:${py(o.y)};width:${px(o.w)};height:${py(o.h)};background:var(${o.c})">${h(o.n)}${o.id===C.sel?`<i class="asa"></i>`:""}</div>`).join("");
-  $("#compo-t").innerHTML=OBJ.length?OBJ.map(o=>`<tr><td>${h(o.n)}${movida(o)?` <span class="est lote">${o.ox==null?"nueva":"movida"}</span>`:""}</td><td class="tn">${Math.round(o.x)}</td><td class="tn">${Math.round(o.y)}</td><td class="tn">${Math.round(o.w)}</td><td class="tn">${Math.round(o.h)}</td></tr>`).join(""):`<tr><td colspan="5">Sin piezas.</td></tr>`;
+    +orden.map(o=>{const b=bloqueada(o);return `<div class="obj${o.capa==="fondo"?" fondo":""}${b?" bloq":""}${o.id===C.sel?" sel":""}${mal.has(o.id)?" mal":""}${movida(o)?" mov":""}" data-obj="${o.id}" style="left:${px(o.x)};top:${py(o.y)};width:${px(o.w)};height:${py(o.h)};background:var(${o.c})" title="${h(o.n)}${b?" · bloqueada":""}">${h(o.n)}${o.id===C.sel&&!b?`<i class="asa"></i>`:""}</div>`}).join("")
+    +(C.tercios?[640,1280].map(x=>`<i class="guia v" style="left:${px(x)}"></i>`).join("")+[360,720].map(y=>`<i class="guia h" style="top:${py(y)}"></i>`).join(""):"")
+    +(C.margenes?[96,1824].map(x=>`<i class="guia v m" style="left:${px(x)}"></i>`).join("")+[140,984].map(y=>`<i class="guia h m" style="top:${py(y)}"></i>`).join(""):"");
+  pintaCapas();
+  const cambiadas=OBJ.filter(movida);
+  $("#compo-t").innerHTML=cambiadas.length?cambiadas.map(o=>`<tr><td>${h(o.n)} <span class="est lote">${o.ox==null?"nueva":"movida"}</span></td><td class="tn">${o.ox==null||o.ox===o.x?"":`${o.ox} → `}${Math.round(o.x)}</td><td class="tn">${o.oy==null||o.oy===o.y?"":`${o.oy} → `}${Math.round(o.y)}</td><td class="tn">${o.ow==null||o.ow===o.w?"":`${o.ow} → `}${Math.round(o.w)}</td><td class="tn">${o.oh==null||o.oh===o.h?"":`${o.oh} → `}${Math.round(o.h)}</td></tr>`).join(""):`<tr><td colspan="5">Todavía no moviste ni agregaste nada.</td></tr>`;
   const li=(ok,t)=>`<li><span class="${ok?"si":"no"}">${ok?"✓":"✕"}</span><span>${t}</span></li>`;
   const nom=l=>l.map(o=>"«"+h(o.n)+"»").join(" y ");
-  $("#compo-r").innerHTML=OBJ.length?li(!riel.length,riel.length?`${nom(riel)} sube de los 140 px, donde manda el riel.`:"Ninguna pieza sube de los 140 px, donde manda el riel.")
-    +li(!fuera.length,fuera.length?`${nom(fuera)} se sale de los márgenes de 96, 1824 y 984 px.`:"Todas las piezas quedan dentro de los márgenes de 96, 1824 y 984 px.")
-    +li(!pares.length,pares.length?`Entre «${h(pares[0][0].n)}» y «${h(pares[0][1].n)}» hay menos de 24 px de aire.`:"Cada pieza tiene al menos 24 px de aire con su vecina.")
-    +li(!sinLinea.length,sinLinea.length?`El borde izquierdo o el centro de ${nom(sinLinea)} no cae en ninguna línea de la rejilla.`:"Cada pieza cae en una línea de la rejilla."):"";
+  $("#compo-r").innerHTML=rev.length?li(!riel.length,riel.length?`${nom(riel)} sube de los 140 px, donde manda el riel.`:"Lo que moviste no sube de los 140 px, donde manda el riel.")
+    +li(!fuera.length,fuera.length?`${nom(fuera)} se sale de los márgenes de 96, 1824 y 984 px.`:"Lo que moviste queda dentro de los márgenes de 96, 1824 y 984 px.")
+    +li(!pares.length,pares.length?`Entre «${h(pares[0][0].n)}» y «${h(pares[0][1].n)}» hay menos de 24 px de aire.`:"Lo que moviste tiene al menos 24 px de aire con sus vecinos.")
+    +li(!sinLinea.length,sinLinea.length?`El borde izquierdo o el centro de ${nom(sinLinea)} no cae en ninguna línea de la rejilla.`:"Lo que moviste cae en una línea de la rejilla."):`<li><span></span><span>Las reglas de composición se revisan en lo que muevas o agregues.</span></li>`;
   const cq=cuadroActual(),xq=escena();
-  $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(cq.t)}</b>${xq.frases&&!S.rango?`, a mitad de la frase ${(S.sel??0)+1}`:""}, medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Arrástralos o estíralos desde su esquina oscura para proponer otra disposición; lo que muevas queda marcado en naranja. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
+  $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(cq.t)}</b>${xq.frases&&!S.rango?`, a mitad de la frase ${(S.sel??0)+1}`:""}, medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Cada objeto está en su capa. Bloquea con el candado lo que no quieres tocar; el fondo empieza bloqueado. Lo que muevas o estires queda marcado en naranja. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
   $("#con-disp").setAttribute("aria-pressed",S.conDisp);$("#con-disp").disabled=$("#disp-guardar").disabled=!OBJ.length;
 }
 function pintaPieza(){const o=OBJ.find(z=>z.id===S.pieza),p=$("#pieza");p.hidden=!o;if(o)p.innerHTML=`La nota también apunta a la pieza <b>«${h(o.n)}»</b>, en x <b class="tn">${Math.round(o.x)}</b> e y <b class="tn">${Math.round(o.y)}</b> del cuadro. <button class="plegar" data-quita="1" type="button">Quitar la pieza</button>`}
@@ -805,7 +832,7 @@ $("#escenario").addEventListener("pointermove",ev=>{if(!arr)return;const o=arr.o
   o.x=Math.round(Math.max(0,Math.min(1920-o.w,x)));o.y=Math.round(Math.max(0,Math.min(1080-o.h,y)));pintaCompo();if(S.pieza===o.id)pintaPieza()});
 const suelta=()=>{arr=null};$("#escenario").addEventListener("pointerup",suelta);$("#escenario").addEventListener("pointercancel",suelta);
 function agregaPieza(){const n=$("#pieza-nom").value.trim();if(!n){$("#pieza-nom").focus();return}
-  const i=OBJ.length,o={id:"p"+Date.now().toString(36),n:n.slice(0,60),c:COLS[i%COLS.length],x:[640,96,1280,640,96][i%5],y:[360,360,360,720,720][i%5],w:520,h:180};
+  const i=OBJ.length,o={id:"p"+Date.now().toString(36),n:n.slice(0,60),capa:"imagen",k:"imagen",z:1e6+i,bloq:false,c:COLS[i%COLS.length],x:[640,96,1280,640,96][i%5],y:[360,360,360,720,720][i%5],w:520,h:180};
   if(o.x+o.w>1824)o.x=1824-o.w;OBJ.push(o);C.tocado=true;C.sel=o.id;$("#pieza-nom").value="";pintaCompo()}
 
 /* ---------- ramas ---------- */
@@ -962,6 +989,9 @@ document.addEventListener("click",ev=>{
   if(t.closest("#seg-ti")){S.agrupa="tipo";recuerda();pintaArbol();return}
   const ti=t.closest("[data-tipo]");if(ti){location.hash="bandeja";return}
   if(t.closest("#pieza-add")){agregaPieza();return}
+  const bc=t.closest("[data-bloqcapa]");if(bc){const k=bc.dataset.bloqcapa;C.bloqCapa.has(k)?C.bloqCapa.delete(k):C.bloqCapa.add(k);if(OBJ.some(o=>o.id===C.sel&&bloqueada(o)))C.sel=null;pintaCompo();return}
+  const bo1=t.closest("[data-bloq]");if(bo1){const o=OBJ.find(z=>z.id===bo1.dataset.bloq);if(o){o.bloq=!o.bloq;C.tocado=true;if(o.bloq&&C.sel===o.id)C.sel=null}pintaCompo();return}
+  const el1=t.closest("[data-elige]");if(el1){C.sel=el1.dataset.elige;pintaCompo();return}
   if(t.closest("#compo-recarga")){cargaEscenaCompo(true);pintaCompo();pintaPieza();return}
   if(t.closest("#pieza-del")){C.tocado=true;OBJ=OBJ.filter(o=>o.id!==C.sel);if(S.pieza===C.sel)S.pieza=null;C.sel=OBJ[0]?OBJ[0].id:null;pintaCompo();pintaPieza();return}
   if(t.closest("[data-anota]")){if(C.sel)anotaPieza(C.sel);return}
@@ -1022,14 +1052,14 @@ function foto(){
   const x=escena(),F=x&&x.frases,ed=$("#edita"),f=F&&S.sel!=null?F[S.sel]:null;
   return {texto:$("#txt-nota").value,ep:S.ep,esc:S.esc,sel:S.sel,rango:S.rango,par:S.par,pal:[...S.pal],
     edicion:ed&&f&&ed.value.trim()!==f[0]?ed.value:null,tipo:chip("ch-tipo"),alcance:chip("ch-alc"),pide:S.pide||null,
-    piezas:C.tocado?OBJ.map(o=>({id:o.id,n:o.n,k:o.k||null,c:o.c,x:o.x,y:o.y,w:o.w,h:o.h,ox:o.ox??null,oy:o.oy??null,ow:o.ow??null,oh:o.oh??null})):[],pieza:S.pieza||null,conDisp:!!S.conDisp};
+    piezas:C.tocado?OBJ.map(o=>({id:o.id,n:o.n,k:o.k||null,capa:o.capa||null,z:o.z??null,bloq:!!o.bloq,c:o.c,x:o.x,y:o.y,w:o.w,h:o.h,ox:o.ox??null,oy:o.oy??null,ow:o.ow??null,oh:o.oh??null})):[],pieza:S.pieza||null,conDisp:!!S.conDisp};
 }
 function aplica(z){
   if(!D||!ep(z.ep))return;
   if(audio&&!audio.paused)audio.pause();
   S.ep=z.ep;S.esc=z.esc||null;if(S.esc&&!escena())S.esc=null;
   S.sel=z.sel??null;S.rango=z.rango||null;S.par=z.par??null;S.pal=new Set(z.pal||[]);S.pide=z.pide||null;S.conDisp=!!z.conDisp;
-  OBJ=(z.piezas||[]).map(o=>Object.assign({},o));C.tocado=OBJ.length>0;C.clave=null;FONDOS=[];S.pieza=OBJ.some(o=>o.id===z.pieza)?z.pieza:null;C.sel=OBJ[0]?OBJ[0].id:null;
+  OBJ=(z.piezas||[]).map(o=>Object.assign({},o));C.tocado=OBJ.length>0;C.clave=null;S.pieza=OBJ.some(o=>o.id===z.pieza)?z.pieza:null;C.sel=OBJ[0]?OBJ[0].id:null;
   if(!S.abiertos.includes(S.ep))S.abiertos.push(S.ep);
   if(z.tipo)ponChip("ch-tipo",z.tipo);if(z.alcance)ponChip("ch-alc",z.alcance);
   $("#txt-nota").value=z.texto||"";
