@@ -191,6 +191,23 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 
 /* disposición */
 .compo{padding:0 14px 14px;display:grid;gap:10px}
+.compo-intro{margin:0;font-size:14px;color:var(--sub)}.compo-intro b{color:var(--tinta)}
+/* Barra de herramientas: grupos como píldoras, con íconos; lo encendido se ve claro. */
+.compo-barra{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.grupo{display:inline-flex;align-items:center;gap:2px;background:var(--linea-f);border-radius:12px;padding:3px}
+.g-eti{font:600 11px var(--f-ui);color:var(--sub);text-transform:uppercase;letter-spacing:.04em;padding:0 6px 0 7px}
+.gb{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:34px;min-height:34px;padding:0 8px;border:0;border-radius:9px;background:none;color:var(--tinta);font:500 13px var(--f-ui);cursor:pointer}
+.gb .ico{width:18px;height:18px}.gb.txt{padding:0 10px}
+.gb:hover:not(:disabled){background:color-mix(in srgb,var(--plano) 70%,transparent)}
+.gb:focus-visible{outline:2px solid var(--naranja);outline-offset:1px}
+.gb:disabled{opacity:.35;cursor:default}
+.gb[aria-pressed=true]{background:var(--plano);box-shadow:0 1px 3px var(--sombra);color:var(--tinta)}
+.gb[aria-pressed=false]{color:var(--sub)}
+.gb.on{background:var(--lila);color:#2b2140}
+.grupo.nueva input{font:14px var(--f-ui);min-height:34px;border:0;border-radius:9px;padding:0 10px;background:var(--plano);color:var(--tinta);width:15em;max-width:42vw}
+.gb.suelto{background:none;color:var(--sub);padding:0 6px}.gb.suelto:hover{color:var(--tinta)}
+.compo-como{font-size:13px;color:var(--sub)}.compo-como summary{cursor:pointer;width:max-content;font-weight:600}
+.compo-como ul{margin:6px 0 0;padding-left:18px;display:grid;gap:3px;max-width:86ch}
 .compo-herr{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .compo-herr input{font:16px var(--f-ui);min-height:38px;border:1px solid var(--linea);border-radius:10px;padding:4px 10px;background:var(--plano);color:var(--tinta);flex:1 1 12em;max-width:22em}
 .escenario .vacio-c{position:absolute;inset:0;display:grid;place-items:center;font-size:13.5px;color:var(--sub);padding:20px;text-align:center;pointer-events:none}
@@ -574,25 +591,32 @@ td:first-child{font-weight:500}
 
         <details class="plg barro"><summary>Disposición de los objetos en pantalla <span class="sub">· boceto, no toca el video</span></summary>
         <div class="compo">
-          <p class="sub" style="max-width:78ch" id="compo-ayuda"></p>
-          <div class="compo-herr">
-            <input id="pieza-nom" placeholder="Nombre de la pieza, por ejemplo «Rótulo del año»" aria-label="Nombre de la pieza nueva">
-            <button class="tecla chica on" id="pieza-add" type="button">Agregar pieza</button>
-            <button class="tecla chica" id="pieza-del" type="button">Quitar la elegida</button>
-            <button class="tecla chica" id="compo-recarga" type="button">Volver a cargar la escena</button>
-            <button class="tecla chica" id="h-deshacer" type="button" disabled title="Ctrl+Z">Deshacer</button><button class="tecla chica" id="h-rehacer" type="button" disabled title="Ctrl+Y">Rehacer</button>
+          <p class="compo-intro" id="compo-ayuda"></p>
+          <div class="compo-barra" role="toolbar" aria-label="Herramientas de la disposición">
+            <div class="grupo" role="group" aria-label="Historial">
+              <button class="gb" id="h-deshacer" type="button" disabled title="Deshacer (Ctrl+Z)" aria-label="Deshacer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button><button class="gb" id="h-rehacer" type="button" disabled title="Rehacer (Ctrl+Y)" aria-label="Rehacer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 14 5-5-5-5M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg></button>
+            </div>
+            <div class="grupo nueva" role="group" aria-label="Pieza nueva">
+              <input id="pieza-nom" placeholder="Pieza nueva, p. ej. «Rótulo del año»" aria-label="Nombre de la pieza nueva"><button class="gb on" id="pieza-add" type="button" title="Agregar la pieza en el segundo del cabezal" aria-label="Agregar pieza"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            </div>
+            <div class="grupo" role="group" aria-label="Pieza elegida">
+              <span class="g-eti">Elegida</span><button class="gb txt" data-anota="1" type="button" title="Escribir una nota sobre la pieza elegida"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4"/></svg>Anotar</button><button class="gb txt" id="pieza-del" type="button" title="Quitar la pieza elegida de la escena"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12"/></svg>Quitar</button>
+            </div>
+            <div class="grupo" role="group" aria-label="Alinear la pieza elegida">
+              <span class="g-eti">Alinear</span><button class="gb" data-al="izq" type="button" title="Alinear a la izquierda" aria-label="Alinear a la izquierda"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v18M8 7h11M8 14h7"/></svg></button><button class="gb" data-al="cx" type="button" title="Centrar en horizontal" aria-label="Centrar en horizontal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M6 7h12M8 14h8"/></svg></button><button class="gb" data-al="der" type="button" title="Alinear a la derecha" aria-label="Alinear a la derecha"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 3v18M5 7h11M9 14h7"/></svg></button><button class="gb" data-al="arr" type="button" title="Alinear arriba" aria-label="Alinear arriba"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18M7 8v11M14 8v7"/></svg></button><button class="gb" data-al="cy" type="button" title="Centrar en vertical" aria-label="Centrar en vertical"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M7 6v12M14 8v8"/></svg></button><button class="gb" data-al="aba" type="button" title="Alinear abajo" aria-label="Alinear abajo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M7 5v11M14 9v7"/></svg></button>
+            </div>
+            <div class="grupo" role="group" aria-label="Guías">
+              <span class="g-eti">Guías</span><button class="gb txt" data-guia="tercios" aria-pressed="true" type="button" title="Rejilla de tercios">Tercios</button><button class="gb txt" data-guia="margenes" aria-pressed="true" type="button" title="Márgenes de 96, 1824 y 984 px">Márgenes</button><button class="gb txt" data-guia="objetos" aria-pressed="true" type="button" title="Al mover una pieza, las cercanas muestran su eje central y la pieza se pega a él">Ejes</button><button class="gb txt" data-guia="iman" aria-pressed="true" type="button" title="La pieza se pega a las guías">Imán</button><button class="gb txt" data-guia="recto" aria-pressed="false" type="button" title="Arrastrar solo en horizontal o en vertical, y estirar sin deformar (o mantener Mayús o Alt)">Recto</button>
+            </div>
+            <button class="gb txt suelto" id="compo-recarga" type="button" title="Descarta todos tus cambios de esta escena"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4h4"/></svg>Volver a lo medido</button>
           </div>
-          <div class="compo-herr" role="toolbar" aria-label="Guías y alineación">
-            <button class="tecla chica" data-guia="tercios" aria-pressed="true" type="button">Tercios</button>
-            <button class="tecla chica" data-guia="margenes" aria-pressed="true" type="button">Márgenes</button>
-            <button class="tecla chica" data-guia="objetos" aria-pressed="true" type="button" title="Al mover una pieza, las piezas cercanas muestran su eje central y la pieza se pega a él">Ejes de objetos</button>
-            <button class="tecla chica" data-guia="iman" aria-pressed="true" type="button">Imán a las guías</button>
-            <button class="tecla chica" data-guia="recto" aria-pressed="false" type="button" title="Arrastrar solo en horizontal o en vertical, y estirar sin deformar. En la computadora, lo mismo manteniendo Mayús o Alt mientras arrastras">Mover recto</button>
-            <span class="sub" style="margin-inline:6px 0">Alinear:</span>
-            <button class="tecla chica" data-al="izq" type="button">Izquierda</button><button class="tecla chica" data-al="cx" type="button">Centro</button><button class="tecla chica" data-al="der" type="button">Derecha</button>
-            <button class="tecla chica" data-al="arr" type="button">Arriba</button><button class="tecla chica" data-al="cy" type="button">Medio</button><button class="tecla chica" data-al="aba" type="button">Abajo</button>
-            <button class="tecla chica on" data-anota="1" type="button">Anotar esta pieza</button>
-          </div>
+          <details class="compo-como"><summary>Cómo funciona</summary><ul>
+            <li>Los objetos siguen al cabezal. Mover, estirar o alinear una pieza deja un keyframe suyo en ese segundo; entre keyframes va en línea recta.</li>
+            <li>Lo que cambias aquí se ve también arriba, en el visor de la escena: allá queda la vista final, sin marcas.</li>
+            <li>Lo movido queda en naranja, con su lugar de antes punteado. Mayús o Alt (o «Recto») mueven solo en horizontal o en vertical y estiran sin deformar.</li>
+            <li>Con el candado bloqueas una capa o una pieza, y con el ojo la escondes (solo aquí); el fondo y el riel empiezan bloqueados.</li>
+            <li>Las cajas están medidas en la escena real de Remotion, sin imágenes: el alto de una imagen es aproximado. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.</li>
+          </ul></details>
           <p class="sub solo-cel">En el celular, toca una pieza para elegirla y después arrástrala. Fuera de la pieza elegida, el dedo desplaza la página.</p>
           <div class="compo-g"><div class="escenario" id="escenario"></div><div class="capas"><div class="capas-cab"><h3>Capas</h3><span class="sub">de adelante hacia atrás</span></div><div class="capas-lista" id="capas"></div></div></div>
           <div class="pistas" id="pistas">
@@ -1077,7 +1101,7 @@ function pintaCompo(){
     +li(!R.pares.length,R.pares.length?`Entre «${h(R.pares[0][0].n)}» y «${h(R.pares[0][1].n)}» hay menos de 24 px de aire.`:"Lo que moviste tiene al menos 24 px de aire con sus vecinos.")
     +li(!R.sinLinea.length,R.sinLinea.length?`El borde izquierdo o el centro de ${nom(R.sinLinea)} no cae en ninguna línea de la rejilla.`:"Lo que moviste cae en una línea de la rejilla."):`<li><span></span><span>Las reglas de composición se revisan en lo que muevas o agregues.</span></li>`;
   const cq=cuadroActual(),xq=escena();
-  $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(tKF())}</b>${xq.frases&&!S.rango&&S.t==null&&S.sel!=null?`, al empezar la frase ${S.sel+1}`:""}: siguen al cabezal de la línea de tiempo. Mover, estirar o alinear una pieza deja un keyframe suyo en ese segundo, y entre un keyframe y el siguiente la pieza va en línea recta. Están medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Toca una pieza o su fila para ver su nombre completo. Con el candado bloqueas una capa o una pieza, y con el ojo la escondes; el fondo y el riel empiezan bloqueados. Lo que muevas queda en naranja, con su lugar de antes punteado. Con Mayús o Alt (o «Mover recto») la pieza va solo en horizontal o en vertical, y al estirarla conserva su proporción. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
+  $("#compo-ayuda").innerHTML=cq?`${nEsc(xq.id)} en el segundo <b class="tn">${coma(tKF())}</b>${xq.frases&&!S.rango&&S.t==null&&S.sel!=null?`, al empezar la frase ${S.sel+1}`:""}. Lo que cambies aquí se ve también en el visor de arriba.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
   $("#con-disp").setAttribute("aria-pressed",S.conDisp);$("#con-disp").disabled=$("#disp-guardar").disabled=!(OBJ.length||tocado());
   pintaPistas();pintaBarra();pintaVisor();
 }
