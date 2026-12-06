@@ -1,6 +1,6 @@
 // Mide dónde cae cada objeto de cada escena, para que la página de revisión los muestre como cajas.
-// Abre la escena real de Remotion en un navegador, salta a la mitad de cada frase (o a tres momentos si la
-// escena no tiene frases medidas) y anota la caja de cada imagen, texto y dibujo visible.
+// Abre la escena real de Remotion en un navegador, salta a la mitad de cada frase y a un momento por segundo de toda
+// la escena (CAJAS_PASO lo cambia) y anota la caja de cada imagen, texto y dibujo visible.
 // No baja imágenes: las que no están en disco se sirven como un cuadro gris, así que el alto de una imagen
 // sin «h» puede no ser el real (queda marcado con aprox).
 // Uso (desde historia/): node revision/cajas.mjs [episodio...]   → revision/salida/cajas.json
@@ -17,6 +17,8 @@ const AQUI = dirname(fileURLToPath(import.meta.url));
 const HISTORIA = join(AQUI, "..");
 const SALIDA = join(AQUI, "salida");
 const pedidos = process.argv.slice(2);
+// Cada cuántos segundos se mide la escena, además de la mitad de cada frase (CAJAS_PASO=0.5 para más detalle).
+const PASO = Math.max(0.25, Number(process.env.CAJAS_PASO) || 1);
 // Playwright: el del proyecto si está instalado; si no, el global (en la nube de Claude viene preinstalado).
 let chromium;
 try { ({ chromium } = createRequire(import.meta.url)("playwright")); }
@@ -121,16 +123,23 @@ for (const id of readdirSync(join(HISTORIA, "videos")).sort()) {
         { id: comp, props: m.serializedResolvedPropsWithCustomSchema, dur: m.durationInFrames, fps: m.fps, h: m.height, w: m.width, codec: m.defaultCodec, out: m.defaultOutName, img: m.defaultVideoImageFormat, pix: m.defaultPixelFormat, prores: m.defaultProResProfile, sr: m.defaultSampleRate });
       await listo();
       const frases = tiempos[e.id]?.frases;
-      // Segundos de la página: los de la voz si hay frases; si no, los de la escena.
-      const momentos = frases?.length
-        ? frases.map((f) => { const t = (f.desde + f.hasta) / 2; return [Math.round(t * 100) / 100, (e.voz_retraso_s ?? 0) + vozAEscena(e, t)]; })
-        : [0.15, 0.5, 0.85].map((k) => { const t = Math.round(e.duracion_s * k * 100) / 100; return [t, t]; });
+      // Segundos de la página: los de la voz si hay frases; si no, los de la escena. Se mide la mitad de cada frase
+      // y, además, un momento cada PASO segundos de toda la línea de tiempo, para que lo que aparece entre frases
+      // también llegue a la página. Un momento igual al anterior no se guarda: la página muestra el último que ya pasó.
+      const fin = frases?.length ? (tiempos[e.id]?.duracion || Math.max(...frases.map((f) => f.hasta))) : e.duracion_s;
+      const enPag = new Set();
+      for (let t = 0; t <= fin + 1e-6; t += PASO) enPag.add(Math.round(t * 100) / 100);
+      for (const f of frases ?? []) enPag.add(Math.round(((f.desde + f.hasta) / 2) * 100) / 100);
+      const momentos = [...enPag].sort((a, b) => a - b).map((t) => [t, frases?.length ? (e.voz_retraso_s ?? 0) + vozAEscena(e, t) : t]);
       const cuadros = [];
+      let antes = "";
       for (const [tPag, tEsc] of momentos) {
         const f = Math.max(0, Math.min(m.durationInFrames - 1, Math.round(tEsc * m.fps)));
         await page.evaluate(([fr, c]) => void window.remotion_setFrame(fr, c, 1), [f, comp]);
         await listo();
-        cuadros.push({ t: tPag, cajas: await page.evaluate(medir) });
+        const cajas = await page.evaluate(medir), firma = JSON.stringify(cajas);
+        if (firma !== antes) cuadros.push({ t: tPag, cajas });
+        antes = firma;
       }
       res[id][e.id] = cuadros;
       console.log(`${id} ${e.id}: ${cuadros.length} momentos, ${Math.max(...cuadros.map((c) => c.cajas.length))} cajas como máximo`);
