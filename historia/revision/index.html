@@ -1199,7 +1199,7 @@ $("#tl").addEventListener("pointerup",finTramo);$("#tl").addEventListener("point
 addEventListener("hashchange",()=>ruta());
 
 /* ---------- guardado automático, puntos guardados y envío por lote ---------- */
-let sinDatos=false,avisoEnvio=null,PUNTOS=[],ultimoBorrador=null,guardando=false,horaGuardado=null,borradorListo=false;
+let errGuardado=false,sinDatos=false,avisoEnvio=null,PUNTOS=[],ultimoBorrador=null,guardando=false,horaGuardado=null,borradorListo=false;
 const MAX_PUNTOS=20;
 const ahoraSeg=()=>ahora()+":"+p2(new Date().getSeconds());
 function foto(){
@@ -1213,7 +1213,8 @@ function aplica(z){
   if(audio&&!audio.paused)audio.pause();
   S.ep=z.ep;S.esc=z.esc||null;if(S.esc&&!escena())S.esc=null;
   S.sel=z.sel??null;S.t=null;S.rango=z.rango||null;S.par=z.par??null;S.pal=new Set(z.pal||[]);S.pide=z.pide||null;S.conDisp=!!z.conDisp;
-  OBJ=(z.piezas||[]).map(o=>Object.assign({},o));C.tocado=OBJ.length>0;C.clave=null;HIST.atras=[];HIST.adelante=[];botonesHist();S.pieza=OBJ.some(o=>o.id===z.pieza)?z.pieza:null;C.sel=S.pieza;
+  // Los borradores viejos guardaban las piezas sin su capa: se le pone la que le toca.
+  OBJ=(z.piezas||[]).map(o=>Object.assign({},o,{capa:L[o.capa]?o.capa:capaDe(o)}));C.tocado=OBJ.length>0;C.clave=null;HIST.atras=[];HIST.adelante=[];botonesHist();S.pieza=OBJ.some(o=>o.id===z.pieza)?z.pieza:null;C.sel=S.pieza;
   if(!S.abiertos.includes(S.ep))S.abiertos.push(S.ep);
   if(z.tipo)ponChip("ch-tipo",z.tipo);if(z.alcance)ponChip("ch-alc",z.alcance);
   $("#txt-nota").value=z.texto||"";
@@ -1221,7 +1222,10 @@ function aplica(z){
   recuerda();pintaArbol();pintaMesa();if(!C.tocado){cargaEscenaCompo(true);pintaCompo()}
   ultimoBorrador=JSON.stringify(foto());
 }
-function hayAlgo(z){return !!(z.texto.trim()||z.edicion||z.piezas.length)}
+// Solo hay algo que retomar si hay texto, una frase corregida o piezas que de verdad cambiaron. Las piezas tal como vienen
+// de la escena no cuentan: antes bastaban para que cada recarga volviera a la escena del borrador.
+const piezaCambio=o=>o.ox==null||o.x!==o.ox||o.y!==o.oy||o.w!==o.ow||o.h!==o.oh;
+function hayAlgo(z){return !!((z.texto||"").trim()||z.edicion||(z.piezas||[]).some(piezaCambio))}
 async function guardaBorrador(forzar){
   if(!D||!borradorListo||guardando)return;
   const z=foto(),js=JSON.stringify(z);
@@ -1229,8 +1233,9 @@ async function guardaBorrador(forzar){
   try{localStorage.setItem("rev.borrador",js)}catch(e){}
   if(!db){ultimoBorrador=js;horaGuardado=ahora().slice(11);pintaBarra();return}
   guardando=true;pintaBarra();
-  try{await db.doc("borradores/actual").set(Object.assign({actualizado:ahoraSeg()},z));ultimoBorrador=js;horaGuardado=ahora().slice(11)}
-  catch(e){horaGuardado=null}
+  // Pasa por JSON para que ningún campo vaya como undefined, que la base de datos puede rechazar.
+  try{await db.doc("borradores/actual").set(JSON.parse(JSON.stringify(Object.assign({actualizado:ahoraSeg()},z))));ultimoBorrador=js;horaGuardado=ahora().slice(11);errGuardado=false}
+  catch(e){horaGuardado=null;errGuardado=true;console.warn("No se pudo guardar el borrador",e)}
   finally{guardando=false;pintaBarra()}
 }
 async function cargaBorrador(){
@@ -1265,7 +1270,7 @@ function desglose(L){
 function pintaBarra(){
   const L=lote(),pend=guardando||!borradorListo;
   $("#punto").classList.toggle("pend",pend||!db);
-  const est=!D?(sinDatos?"No se cargaron los datos del repositorio, así que no se puede guardar el borrador.":"Preparando el guardado…"):guardando?"Guardando…":!db?`Guardado solo en este navegador${horaGuardado?" a las "+h(horaGuardado):""}: para seguir desde otro equipo, abre la página en claude.ai.`:`<b>Todo guardado</b>${horaGuardado?" a las "+h(horaGuardado):""}, también lo que escribes.`;
+  const est=!D?(sinDatos?"No se cargaron los datos del repositorio, así que no se puede guardar el borrador.":"Preparando el guardado…"):guardando?"Guardando…":!db?`Guardado solo en este navegador${horaGuardado?" a las "+h(horaGuardado):""}: para seguir desde otro equipo, abre la página en claude.ai.`:errGuardado?"<b>No se pudo guardar en la nube.</b> Lo que escribes queda en este navegador; se vuelve a intentar solo.":`<b>Todo guardado</b>${horaGuardado?" a las "+h(horaGuardado):""}, también lo que escribes.`;
   $("#g-estado").innerHTML=(avisoEnvio||est)+(L.length?` Sin enviar: <b>${desglose(L)}</b>.`:"");
   const b=$("#g-enviar");b.textContent=`Enviar todo a Claude (${L.length})`;b.disabled=!db||!L.length;
   $("#g-ahora").disabled=$("#g-cargar").disabled=!D;
