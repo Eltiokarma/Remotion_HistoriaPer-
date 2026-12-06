@@ -966,7 +966,7 @@ function pintaBandeja(){
   const f=$("#f-ep").value||"";
   const V=NOTAS.filter(n=>!f||n.ep===f);
   const ab=V.filter(ABIERTA).length;
-  $("#tit-bandeja").textContent=!db?"La bandeja necesita la base de datos":NOTAS.length?`${ab} ${ab===1?"nota espera":"notas esperan"} respuesta${f?"":` en ${new Set(NOTAS.filter(ABIERTA).map(n=>n.ep)).size} episodios`}`:"Todavía no hay notas";
+  $("#tit-bandeja").textContent=!db?"La bandeja necesita la base de datos":NOTAS.length?`${ab} ${ab===1?"nota espera":"notas esperan"} respuesta${f?"":(k=>k>1?` en ${k} episodios`:k?" en un episodio":"")(new Set(NOTAS.filter(ABIERTA).map(n=>n.ep)).size)}`:"Todavía no hay notas";
   const COLS4=[["Abiertas",["abierta"]],["En curso",["curso"]],["Hechas",["hecha"]],["Verificadas",["verif"]]];
   $("#kanban").innerHTML=COLS4.map(([t,es])=>{const ns=V.filter(n=>es.includes(n.est)).sort((a,b)=>b.n-a.n);return `<div class="col"><h3><span>${t}</span><span class="pil">${ns.length}</span></h3>${ns.map(notaHTML).join("")||`<p class="vacia">Nada por aquí.</p>`}</div>`}).join("");
   const rs=V.filter(n=>n.est==="regla").sort((a,b)=>b.n-a.n);
