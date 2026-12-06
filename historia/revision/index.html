@@ -1142,7 +1142,7 @@ function aplica(z){
   if(audio&&!audio.paused)audio.pause();
   S.ep=z.ep;S.esc=z.esc||null;if(S.esc&&!escena())S.esc=null;
   S.sel=z.sel??null;S.rango=z.rango||null;S.par=z.par??null;S.pal=new Set(z.pal||[]);S.pide=z.pide||null;S.conDisp=!!z.conDisp;
-  OBJ=(z.piezas||[]).map(o=>Object.assign({},o));C.tocado=OBJ.length>0;C.clave=null;S.pieza=OBJ.some(o=>o.id===z.pieza)?z.pieza:null;C.sel=OBJ[0]?OBJ[0].id:null;
+  OBJ=(z.piezas||[]).map(o=>Object.assign({},o));C.tocado=OBJ.length>0;C.clave=null;HIST.atras=[];HIST.adelante=[];botonesHist();S.pieza=OBJ.some(o=>o.id===z.pieza)?z.pieza:null;C.sel=OBJ[0]?OBJ[0].id:null;
   if(!S.abiertos.includes(S.ep))S.abiertos.push(S.ep);
   if(z.tipo)ponChip("ch-tipo",z.tipo);if(z.alcance)ponChip("ch-alc",z.alcance);
   $("#txt-nota").value=z.texto||"";
