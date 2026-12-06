@@ -220,7 +220,8 @@ primero que se nombra.
   quede encimado.
 - **Regla:** cuando la cámara se acerca al corcho, ninguna tira ni foto queda debajo del riel. Es encuadre de la cámara del corcho,
   no del riel. En el Ep. 1 queda pendiente en s01 2:30, s04 7:48–8:00, s05 9:51–10:27, s06 11:21–11:24, s07 15:09–15:18 y s08
-  15:51–16:09 y 16:42–16:51.
+  15:51–16:09 y 16:42–16:51.. *(Ronda v8: cerrados s05 10:17, s06 11:21 y s08 16:33–16:58;
+  lo que sigue asomando, con su medida, está al final de `auditoria_riel_2026-12-05.md`.)*
 - **Dónde vive:** `DIRECCION_EXPEDIENTE.md` §20.2 («El riel nunca tapa») y §28.4; `COMPOSICION_PANTALLA.md` §2 (fila «Riel»);
   `lecciones.md` P31.
 
@@ -398,6 +399,11 @@ regenerado y comprobado, con los tiempos que no se midieron en `null`.
   (`005-la-plata-y-el-mercurio`), no el identificador de la composición (`v005-…`).
 - **Ventanas sin aplanar.** Si cambia una ventana, la foto que queda clavada en el corcho sigue mostrando la versión vieja hasta que se
   aplana de nuevo (`node scripts/aplanar.mjs <carpeta> --solo V_X`); después, `recursos:subir` y commit del manifiesto.
+- **Una pieza a menos de ~120 px de lo nombrado siempre asoma bajo el riel.** Con el riel de cuadro, lo nombrado lleva 200 px de pantalla
+  de aire (`AIRE_RIEL`); si otra pieza está más cerca que eso, ningún recentrado la saca y abrir la toma mete más piezas (`_abre` abre en
+  cascada: en la ESC 8 llegó a 0,68). Salidas, de menos a más: una toma con posición fija (`S.tomas_extra`, con `_ids` para lo que queda
+  encendido) que deje fuera, de costado, lo que estorba; o pasar lo nombrado a otra hoja del corcho. Se mide con `scripts/riel_bajo_mide.py`
+  y se mira con cuadros, porque la medida no ve las etiquetas del propio riel.
 - **El agente da por bueno lo que no lo está.** En esta ronda, la revisión del orquestador sobre las hojas «después» encontró placas
   montadas, un cartel desbordado, texto cortado en el borde y un rótulo bajo el margen, que el agente había dado por buenos. El
   orquestador mira las hojas con sus propios ojos antes de pasárselas a Gerson.
@@ -409,8 +415,9 @@ regenerado y comprobado, con los tiempos que no se midieron en `null`.
 ## Parte D · Lo que quedó abierto en el Ep. 1 (5 de diciembre de 2026)
 
 - Corcho bajo el riel (A17): corregido en el motor detrás de la bandera `EP.bajo_riel` (solo Ep. 1; el Ep. 3 sale idéntico). Recentra,
-  aleja (×0,93, ×0,86, nunca < 0,7) o abre la toma. Siguen asomando bordes en s05 (10:17), s06 (11:21, ~114 px) y s08 (~16:40, toma
-  abierta a 0,6); bajo el riel en total pasó de 561,5 a 454 segundos-pieza. Para otro episodio: activar la bandera y comparar antes y después.
+  aleja (×0,93, ×0,86, nunca < 0,7) o abre la toma. Para otro episodio: activar la bandera y comparar antes y después. Lo que quedaba en
+  s05 (10:17), s06 (11:21) y s08 (16:33–16:58) se cerró en la ronda de la muestra v8, desde el constructor del episodio y sin tocar el motor
+  (`005-…/auditoria_riel_2026-12-05.md`, al final): de 309,0 a 228,0 segundos-pieza, medidos con `scripts/riel_bajo_mide.py`.
 - Alasta: el riel ya no muestra año (campo `fecha_texto` del hito, «TRAS LA CARTA DE DICIEMBRE DE 1764»); el hito dejó de estar en `verificar`.
 - El Ep. 2 no construye («no existe el ciclo gato-arrastra-bolsa-der»): falla anterior a esta ronda.
 - Ventanas cuyo título bajó por los rótulos de abajo: se aplanaron y subieron en el commit `9446ca7`; si se vuelven a tocar, se

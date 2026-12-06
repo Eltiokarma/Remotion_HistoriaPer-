@@ -724,23 +724,34 @@ cx, cy = dentro("V_PLAYA", 430, 930)
 ax_, ay_ = dentro("V_PLAYA", -200, 520)
 S.mascota(6, 2, "el cuervo llega volando por un conito de piña, espía cómo la lancha se lleva la pila entera, queda con el pico abierto y sale volando", "cuervo",
           PZ.vuelo(ax_, ay_, cx, cy, fcon + 0.9, 1.3, "espia", alto=64) + [{"en": fcon + 4.2, "x": cx, "y": cy, "pose": "pico-abierto"}] + PZ.se_va(cx, cy, ax_, ay_ - 20, lima - 1.7, 1.3), alto=64, z=40)
-S.pz("COMERCIANTES", "ficha", X0, PASO + 1650, Y3 - 60, 400, "los comerciantes de Lima", titulo="COMERCIANTES DE LIMA", texto="LOS QUE MÁS GANAN CON EL CONTRABANDO", sub="Q, P. 93", tam=27, bando="investigado", rot=1)
+S.pz("COMERCIANTES", "ficha", X0, PASO + 1650, Y3 - 60, 400, "los comerciantes de Lima", titulo="COMERCIANTES DE LIMA", texto="LOS QUE MÁS GANAN CON EL CONTRABANDO", sub="Q, P. 93", tam=27, bando="investigado", rot=1, cam=False)
 # tanda 3 (§25.3): el comerciante de Lima cuenta, muerde la moneda y la esconde (ciclo v7, una vez), junto a su ficha
 S.pz("COMERCIANTE5", "recorte", X0, PASO + 2140, Y3 - 40, 170, "los comerciantes de Lima", desfase=0.6, src=PZ.cuadros_figura("comerciante-lima")[0][0],
-     prop=round(1056 / 598, 3), z=45, desde=[200, 0], motivo="entra detrás de su ficha, que lo presenta", figuras=[dict(f, dy=f["dy"] + 150) for f in PZ.grupo([("comerciante-lima", 0, 3, False)], 300, cps=5, bucle=False)])
+     prop=round(1056 / 598, 3), z=45, desde=[200, 0], cam=False, motivo="entra detrás de su ficha, que lo presenta", figuras=[dict(f, dy=f["dy"] + 150) for f in PZ.grupo([("comerciante-lima", 0, 3, False)], 300, cps=5, bucle=False)])
 S.quita("COMERCIANTE5", round(A("Entonces, el virrey cobraba") - 0.6, 2))   # su número es corto; se descuelga antes de que llegue la ficha de los pisos (no le quita sitio)
 S.pz("FAJO5", "recorte", X0, PASO + 1880, Y3 - 130, 110, tras="COMERCIANTES", desfase=0.3, src=EXP + "utileria/fajo-billetes.png", rot=14, z=70, cam=False)
-S.pz("PURO5", "recorte", X0, PASO + 1470, Y3 - 140, 50, tras="COMERCIANTES", desfase=0.4, src=EXP + "utileria/puro.png", rot=55, z=70, cam=False)
-S.pz("CASILLAS", "ficha", X0, PASO + 1650, Y3 + 300, 440, "Así el rey perdía dos veces", titulo="EL LIBRO DEL REY", texto=["QUINTO REAL: —", "ALCABALA (IMPUESTO A LAS VENTAS): —"], sub="EL REY PIERDE DOS VECES · Q, P. 122", tam=28, filete="#b3261e", rot=-1)
+S.pz("PURO5", "recorte", X0, PASO + 1590, Y3 + 20, 50, tras="COMERCIANTES", desfase=0.4, src=EXP + "utileria/puro.png", rot=55, z=70, cam=False)
+S.pz("CASILLAS", "ficha", X0, PASO + 1650, Y3 + 300, 440, "Así el rey perdía dos veces", titulo="EL LIBRO DEL REY", texto=["QUINTO REAL: —", "ALCABALA (IMPUESTO A LAS VENTAS): —"], sub="EL REY PIERDE DOS VECES · Q, P. 122", tam=28, filete="#b3261e", rot=-1, cam=False)
+# A17 (corcho bajo el riel, 10:17): al salir de la playa, la toma automática juntaba la playa con los comerciantes y dejaba el pie de V_HORNO detrás del
+# riel (y PARTICULARES cortada a la izquierda). V_HORNO, PARTICULARES y la playa quedan a menos de 120 px de esta columna: ningún recentrado los deja
+# enteros. La cámara sale de la foto directo a la columna de los comerciantes, corrida a la derecha hasta dejar afuera, de costado, la playa y el horno
+# (borde izquierdo en x = 14525, el de la playa llega a 14522); arriba, 200 px de aire bajo el riel (AIRE_RIEL); abajo, el gato entero.
+from riel_compone import caja_pieza as _caja_pieza  # noqa: E402
+_l5 = [_caja_pieza(EP.piezas[i][1], MARCO) for i in ("COMERCIANTES", "CASILLAS")]
+_x0, _e5 = min(c[0] for c in _l5) - 87, 1.3
+S.tomas_extra.append({"en": round(lima - 0.1, 2), "dura": 1.3, "x": round(_x0 + 960 / _e5), "y": round(min(c[1] for c in _l5) - 186 / _e5 + 540 / _e5), "escala": _e5,
+                      "peso": "solemne", "ano": EP.piezas["COMERCIANTES"][3], "_ids": ["COMERCIANTES", "COMERCIANTE5", "CASILLAS"],
+                      "motivo": "vuelve de la playa a lo que se clava: los comerciantes de Lima y el libro del rey; la playa y el horno quedan fuera de cuadro"})
 # mascota 7 (escalón 2): miran las casillas vacías; el cuervo devuelve su moneda de la ESC 0. No alcanza. Los dos entran y salen con movimiento (nota 38)
 fdos = S.F("Así el rey perdía dos veces")
 c = caja(EP.piezas["CASILLAS"][1])
 S.mascota(7, 2, "el cuervo devuelve su moneda de la ESC 0 junto a las casillas vacías del rey; no alcanza", "cuervo", [
     {"en": fdos + 0.4, "x": c[0] + 620, "y": c[1] - 300, "pose": "vuela-moneda", "alto": 130, "opacidad": 0}, {"en": fdos + 0.42, "dura": 1.0, "x": c[0] + 300, "y": c[1] + 90, "pose": "vuela-moneda", "opacidad": 1},
     {"en": fdos + 1.5, "x": c[0] + 300, "y": c[1] + 90, "pose": "deja-moneda"}, {"en": fdos + 3.0, "x": c[0] + 300, "y": c[1] + 90, "pose": "ladeado"}] + PZ.se_va(c[0] + 300, c[1] + 90, c[0] + 700, c[1] - 260, deu - 3.0, 1.3), alto=130, z=50)
-S.mascota(7, 2, "el gato llega caminando y mira de reojo las dos casillas vacías", "gato", [{"en": fdos + 0.3, "x": c[0] - 640, "y": c[1] + 130, "pose": "camina", "alto": 230, "opacidad": 0},
-          {"en": fdos + 0.35, "dura": 1.6, "x": c[0] - 330, "y": c[1] + 130, "pose": "camina", "opacidad": 1}, {"en": fdos + 2.0, "x": c[0] - 330, "y": c[1] + 130, "pose": "reojo"},
-          {"en": deu - 3.3, "dura": 1.6, "x": c[0] - 700, "y": c[1] + 130, "pose": "camina"}, {"en": deu - 2.3, "dura": 0.6, "x": c[0] - 700, "y": c[1] + 130, "pose": "camina", "opacidad": 0}], alto=230, z=34)
+# el gato llega por la derecha (A17: la toma de los comerciantes deja fuera de cuadro el corcho a la izquierda del libro del rey)
+S.mascota(7, 2, "el gato llega caminando y mira de reojo las dos casillas vacías", "gato", [{"en": fdos + 0.3, "x": c[0] + 880, "y": c[1] + 130, "pose": "camina", "alto": 230, "opacidad": 0},
+          {"en": fdos + 0.35, "dura": 1.6, "x": c[0] + 560, "y": c[1] + 130, "pose": "camina", "opacidad": 1}, {"en": fdos + 2.0, "x": c[0] + 560, "y": c[1] + 130, "pose": "reojo"},
+          {"en": deu - 3.3, "dura": 1.6, "x": c[0] + 900, "y": c[1] + 130, "pose": "camina"}, {"en": deu - 2.3, "dura": 0.6, "x": c[0] + 900, "y": c[1] + 130, "pose": "camina", "opacidad": 0}], alto=230, z=34)
 roca = EP.lugar("s05", 1) + PZ.caida(960, 120, 1300, 980, en=0, n=14, hilos=3, rachas=(A("sacaban mineral") + 0.6, A("tapaban el hueco") + 0.4))
 S.ventana("V_ROCA", X0, 2 * PASO + 300, "LA ROCA QUE SOSTIENE LA MINA", roca, "las deudas de los mineros", ent - 0.2, y=Y3 + 410, rot="1758")
 # la línea clara (auditoría del riel, 2026-12-05): el cursor de cuadro, en 1758 (no en 1756, el sitio de las fotos); el año arriba y lo que se explica, abajo
@@ -779,7 +790,9 @@ S.olvida([1560, 1622], 0.0)
 S.olvida(1760, 0.0)
 silueta(S, "MESIA", "mesia", 1760, 1420, YP - 10, "un juez de Lima", "MESÍA · OIDOR DE LIMA", None, w=185, rot=-2)
 S.expresion("MESIA", "suelta"); S.expresion("MESIA", "rompe-papel", "cortó su proceso")
-S.pz("HOLGADO", "foto", 1760, 1400, YB + 330, 185, "el fiscal Diego de Holgado", src=SIL["juez"], pie="HOLGADO · FISCAL", rot=2, persona="holgado")
+S.pz("HOLGADO", "foto", 1760, 1400, YB + 330, 185, "el fiscal Diego de Holgado", src=SIL["juez"], pie="HOLGADO · FISCAL", rot=2, persona="holgado", cam=False)
+# A17 (corcho bajo el riel, 11:21): la toma de Holgado dejaba las fotos de Aguirre y Mesía cortadas detrás del riel (~115 px); se abre hasta dejarlas enteras
+S.plano(A("el fiscal Diego de Holgado") + 0.1, ["HOLGADO", "ULLOA2", "MESIA"], emax=1.2, motivo="«el fiscal Diego de Holgado le abrió a Ulloa…»: Holgado entra junto a los que defendían a los veedores; nada queda cortado bajo el riel")
 S.expresion("HOLGADO", "documento")
 S.fl("HOLGADO", "ULLOA2", "denuncia", "LE ABRE JUICIO DE RESIDENCIA", "le abrió a Ulloa", foco=6, curva=0.08, lado=-1)
 S.pz("FAVOR", "tira", 1760, 940, YB + 300, 420, "a su favor", texto="PRIMERAS DECISIONES: A FAVOR DE ULLOA", sub="Q, P. 88", tam=25, filete="#5e6b4e")
@@ -968,7 +981,7 @@ A = S.A
 # la franja de s08 baja 140 px (era 1560 y 2060): pegada bajo las piezas de s07 (DESPOTICA, INTEND), con la cámara cerca sus tiras
 # quedaban asomando bajo el riel de cuadro (s08 15:51–16:09 y 16:42–16:51; auditoría del riel, 2026-12-05). Con aire entre las dos
 # franjas, el encuadre deja lo de s07 fuera de cuadro, por encima. s09 vuelve a YC = 1560
-YC, YD = 1700, 2200
+YC, YD = 1700, 2500
 S.pz("INEFICACIA", "tira", 1777, -200, YC - 60, 480, "de prominente ineficacia", texto=["JUICIOS DE RESIDENCIA:", "«DE PROMINENTE INEFICACIA»"], sub="Q, P. 69", tam=30, filete="#b3261e")
 S.pz("ABSUELTOS", "tira", 1777, -200, YC + 130, 520, "absueltos o reprendidos levemente", texto=["«…ABSUELTOS O REPRENDIDOS", "LEVEMENTE»"], sub="Q, P. 69", tam=28)
 S.hito("h-residencia-1717", "Algunos virreyes perdieron el cargo")
@@ -1018,12 +1031,26 @@ cx8, cy8 = ar["x"] + 330, ar["y"] + 210
 S.mascota(8, 3, "el cuervo baja volando, mira, se tapa los ojos con un ala y se queda espiando", "cuervo",
           PZ.vuelo(cx8 + 520, cy8 - 380, cx8, cy8, jl + 1.6, 1.4, "ladeado", alto=150) + [{"en": h8 + 1.7, "x": cx8, "y": cy8, "pose": "tapa-ojos"}, {"en": h8 + 4.6, "x": cx8, "y": cy8, "pose": "espia"}], alto=150, z=50)
 S.plano(h8 + 0.3, ["AMAT_R", "CARGOS_R"], emax=1.25, motivo="vuelve del acta al sello: al que más cargos tuvo no le pasa nada (mascota 8, escalón 3)")
-S.pz("HISTORIADOR", "tira", 1777, 620, YD, 640, "el historiador no es un juez", texto=["EL HISTORIADOR NO ES UN JUEZ:", "SIN SENTENCIA NO QUIERE DECIR SIN CORRUPCIÓN"], sub="QUIROZ · P. 43", tam=27)
+S.pz("HISTORIADOR", "tira", 1777, 620, YD, 640, "el historiador no es un juez", texto=["EL HISTORIADOR NO ES UN JUEZ:", "SIN SENTENCIA NO QUIERE DECIR SIN CORRUPCIÓN"], sub="QUIROZ · P. 43", tam=27, cam=False)
 S.hito("h-oficial-1711", "o sobre los que denunciaban")
-S.pz("MEDIANOS", "tira", 1777, 1500, YD, 600, "funcionarios medianos", texto=["LOS CASTIGOS CLAROS: FUNCIONARIOS MEDIANOS", "Y LOS QUE DENUNCIABAN (ALASTA; EL OFICIAL DE 1711)"], sub="Q, P. 90; P. 96", tam=25)
+S.pz("MEDIANOS", "tira", 1777, 618, YD + 150, 600, "funcionarios medianos", texto=["LOS CASTIGOS CLAROS: FUNCIONARIOS MEDIANOS", "Y LOS QUE DENUNCIABAN (ALASTA; EL OFICIAL DE 1711)"], sub="Q, P. 90; P. 96", tam=25, cam=False)
+# A17 (corcho bajo el riel, ~16:40): la toma automática se abría a 0,68 y dejaba seis piezas cortadas detrás del riel. Las dos tiras de la conclusión
+# pasan a otra hoja, debajo de la columna de Amat (YD: la tira «≈ 75 millones» quedaba a 110 px y ningún encuadre la dejaba fuera), una sobre otra con el
+# borde izquierdo común (composición: B, escalones), solas y centradas. La cámara llega a la hoja con la primera tira y se queda quieta
+# cuando la segunda se clava debajo (antes, la tira del historiador quedaba arriba con el cuadro vacío)
+_t8 = [_caja_pieza(EP.piezas[i][1], MARCO) for i in ("HISTORIADOR", "MEDIANOS")]
+S.tomas_extra.append({"en": round(A("el historiador no es un juez") - 0.75, 2), "dura": 0.95, "x": round((_t8[0][0] + _t8[0][2]) / 2), "y": round((_t8[0][1] + _t8[1][3]) / 2),
+                      "escala": 1.2, "peso": "pesado", "ano": EP.piezas["HISTORIADOR"][3], "_ids": ["HISTORIADOR", "MEDIANOS"],
+                      "motivo": "«el historiador no es un juez»: la hoja de la conclusión, centrada; la cámara se queda quieta cuando llega la segunda tira debajo"})
 S.hito("h-empleados-presos", "un intendente metió presos", etiqueta=False)
-S.pz("EMPLEADOS", "ficha", 1777, 2230, YC + 40, 400, "a tres empleados", titulo="TRES EMPLEADOS DE LA MINA", texto="PRESOS POR UN INTENDENTE, A FINES DE LA DÉCADA DE 1780", sub="Q, P. 118, N. 142", tam=27, bando="investigado", rot=-1,
+S.pz("EMPLEADOS", "ficha", 1777, 2230, YC + 40, 400, "a tres empleados", titulo="TRES EMPLEADOS DE LA MINA", texto="PRESOS POR UN INTENDENTE, A FINES DE LA DÉCADA DE 1780", sub="Q, P. 118, N. 142", tam=27, bando="investigado", rot=-1, cam=False,
      sello={"texto": "PRESOS Y SIN BIENES", "en": round(A("les confiscó sus bienes") + 0.3, 2)})
+# A17: la ficha de los empleados, sola y corrida a la derecha: a la izquierda, a 184 px, quedan las tiras de las demandas a Amat (si entran a medias, el
+# borde las corta); arriba, las fotos de 1780-1784 quedan fuera de cuadro. Borde izquierdo en x = 19910 (las tiras llegan a 19906).
+_ce = _caja_pieza(EP.piezas["EMPLEADOS"][1], MARCO)
+_xi = max(_caja_pieza(EP.piezas[i][1], MARCO)[2] for i in ("FIADORES", "DEMANDAS", "DEMANDAS_SOLES")) + 4
+S.tomas_extra.append({"en": round(A("a tres empleados") - 0.2, 2), "dura": 1.0, "x": round(_xi + 960 / 1.2), "y": round((_ce[1] + _ce[3]) / 2), "escala": 1.2, "peso": "pesado",
+                      "ano": EP.piezas["EMPLEADOS"][3], "_ids": ["EMPLEADOS"], "motivo": "«a tres empleados»: su ficha y el sello que le cae; las tiras de la conclusión quedaron abajo, en su hoja"})
 S.hito("h-derrumbe-1786", "En mil setecientos ochenta y seis")
 S.ventana("V_DERRUMBE", 1786, 780, "HUANCAVELICA · 1786", EP.lugar("s08", 1), "una parte de la mina", A("Un viejo minero") - 0.3, rot="1786")
 abajo_v(S, "V_DERRUMBE", 1786, "HUANCAVELICA", [I_DERRUMBE])                              # «En 1786, una parte de la mina de Huancavelica se vino abajo» (Q, p. 118)
