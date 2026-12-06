@@ -181,6 +181,7 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .cabezal{position:absolute;top:0;bottom:0;width:2px;background:var(--tinta);pointer-events:none}
 .cabezal::before{content:"";position:absolute;top:0;left:-5px;width:12px;height:10px;border-radius:3px 3px 6px 6px;background:var(--tinta)}
 .cabezal{touch-action:none}
+.tl .carril:not(.ep):not(.regla){touch-action:pan-y}
 .cabezal::after{content:"";position:absolute;top:-6px;left:-13px;width:28px;height:28px;pointer-events:auto;cursor:ew-resize}
 .cabezal:focus-visible{outline:none}.cabezal:focus-visible::before{outline:3px solid var(--naranja);outline-offset:2px}
 .tl-msg{font-size:13.5px;color:var(--sub);padding:6px 4px;max-width:75ch}
@@ -1133,14 +1134,19 @@ $("#sel-ep").addEventListener("change",()=>{carpeta=null;pintaArch()});
 let tr=null;
 const segDe=ev=>{const r=$("#tl .carril.regla").getBoundingClientRect();return Math.max(0,Math.min(dur(),(ev.clientX-r.left)/r.width*dur()))};
 // El cabezal se arrastra para mirar otro momento: el visor, Disposición y la frase elegida lo siguen.
-let cab=null;
+let cab=null,cabPend=null,cabIni=null;
 function ponMomento(t){const x=escena(),F=x&&x.frases;S.t=Math.round(Math.max(0,Math.min(dur(),t))*100)/100;
   if(F){const i=F.findIndex(g=>S.t>=g[1]&&S.t<g[2]);if(i>=0&&i!==S.sel){S.sel=i;S.pal=new Set()}}
   const c=cuadroActual();if(c!==ponMomento.c||(F&&S.sel!==ponMomento.sel)){ponMomento.c=c;ponMomento.sel=S.sel;pintaMesa();return}
   const el=$("#cabezal");if(el){el.style.left=`calc(78px + (100% - 78px) * ${S.t/dur()})`;el.setAttribute("aria-valuenow",Math.round(S.t))}pintaReloj()}
-$("#tl").addEventListener("pointerdown",ev=>{if(!ev.target.closest(".cabezal"))return;cab=ev.pointerId;$("#tl").setPointerCapture(ev.pointerId);ev.preventDefault();ev.stopImmediatePropagation()});
-$("#tl").addEventListener("pointermove",ev=>{if(cab!==ev.pointerId)return;ponMomento(segDe(ev));ev.stopImmediatePropagation()});
-const finCab=ev=>{if(cab===null||cab!==ev.pointerId)return;cab=null;pintaMesa();const el=$("#cabezal");if(el)el.focus({preventScroll:true})};
+// Se agarra por la manija, por cualquier punto de la línea (±10 px) o tocando una pista sin botones (notas, beats, voz).
+const cercaCab=ev=>{const c=$("#cabezal");if(!c||ev.target.closest(".carril.ep,.carril.regla"))return false;const r=c.getBoundingClientRect();return ev.clientY>=r.top&&ev.clientY<=r.bottom&&Math.abs(ev.clientX-r.left-1)<=10};
+const pistaLibre=ev=>{const k=ev.target.closest(".carril");return !!k&&!k.matches(".ep,.regla")&&!ev.target.closest("button")};
+$("#tl").addEventListener("pointerdown",ev=>{const enCab=ev.target.closest(".cabezal")||cercaCab(ev),libre=!enCab&&pistaLibre(ev);if(!enCab&&!libre)return;
+  // En una pista libre el cabezal espera a un toque o a un arrastre: si el dedo desplaza la página, no se mueve.
+  cab=ev.pointerId;cabPend=libre?segDe(ev):null;cabIni=[ev.clientX,ev.clientY];$("#tl").setPointerCapture(ev.pointerId);ev.preventDefault();ev.stopImmediatePropagation()});
+$("#tl").addEventListener("pointermove",ev=>{if(cab!==ev.pointerId){if(ev.pointerType==="mouse"&&tr===null)$("#tl").style.cursor=cercaCab(ev)?"ew-resize":"";return}if(cabPend!=null){const dx=Math.abs(ev.clientX-cabIni[0]),dy=Math.abs(ev.clientY-cabIni[1]);if(dx<8||dx<dy)return}cabPend=null;ponMomento(segDe(ev));ev.stopImmediatePropagation()});
+const finCab=ev=>{if(cab===null||cab!==ev.pointerId)return;cab=null;const p=cabPend;cabPend=null;if(p!=null&&ev.type==="pointerup")ponMomento(p);pintaMesa();const el=$("#cabezal");if(el)el.focus({preventScroll:true})};
 $("#tl").addEventListener("pointerup",finCab);$("#tl").addEventListener("pointercancel",finCab);
 $("#tl").addEventListener("keydown",ev=>{if(!ev.target.closest(".cabezal"))return;const d={ArrowLeft:-1,ArrowRight:1,Home:-1e6,End:1e6}[ev.key];if(d==null)return;
   ev.preventDefault();ev.stopPropagation();ponMomento(tVisor()+d*(ev.shiftKey?5:1));const el=$("#cabezal");if(el)el.focus({preventScroll:true})});
