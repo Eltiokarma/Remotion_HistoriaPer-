@@ -7,10 +7,16 @@ quedan en la base de datos de la página, y Claude las lee desde cualquier sesi�
 - Página: https://claude.ai/artifact/EFs3astzo6UAJpAVoZ65Y5 (slug `6b5a0e70-fed0-4ed3-9bdc-c139d6ea05a2`).
 - Base de datos: `notas` (las notas), `borradores/actual` (lo que Gerson tiene a medio hacer, guardado solo
   cada pocos segundos para retomarlo en otro equipo) y `puntos` (los puntos que guarda a mano, se conservan los 20 más recientes).
-- Archivos: `index.html` (la página) y `datos.mjs` (arma `salida/datos.json` desde el repositorio).
+- Archivos: `index.html` (la página), `cajas.mjs` (mide los objetos de cada escena) y `datos.mjs` (arma `salida/datos.json` desde el repositorio).
   `archivar.mjs` copia las notas a `videos/<episodio>/revision.json`.
 
 ## Actualizar los datos de la página
+
+Las cajas del visor y de «Disposición» se miden con `npm run revision:cajas`. Abre cada escena real de Remotion
+en un navegador y salta a la mitad de cada frase, o a tres momentos si la escena no tiene frases medidas. Ahí anota la caja
+de cada imagen, texto y dibujo visible. No baja imágenes de R2: las que no están en disco se miden con un cuadro gris,
+así que el alto de una imagen puede no ser el real. Tarda unos tres minutos con todos los episodios y escribe
+`salida/cajas.json`; `datos.mjs` lo incluye si existe, así que se corre antes que él.
 
 Cuando cambia un episodio (guion, escenas, voz medida, rondas de revisión, roadmap), se regenera y
 se republica:

@@ -156,6 +156,12 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .esc-card[aria-current=true]{border-color:var(--amar);background:var(--amar-t)}
 .esc-card b{font-size:13px}
 .esc-card i{display:block;height:6px;border-radius:3px}
+.mqz{position:absolute;inset:0;overflow:hidden;border-radius:16px;pointer-events:none}
+.mq{position:absolute;border:1.5px solid rgba(43,38,31,.5);border-radius:4px;font:600 clamp(8px,.75vw,11px)/1.15 var(--f-ui);color:#2b261f;padding:1px 3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mq.imagen{background:color-mix(in srgb,var(--durazno) 60%,transparent)}.mq.texto{background:color-mix(in srgb,var(--amar) 75%,transparent)}.mq.dibujo{background:color-mix(in srgb,var(--lila) 50%,transparent)}
+.mq.fondo,.obj-f{background:none;border:1.5px dashed var(--sub);opacity:.45;color:var(--sub)}
+.obj-f{position:absolute;border-radius:6px;pointer-events:none;font:600 11px var(--f-ui);padding:2px 4px}
+.obj.mov{box-shadow:0 0 0 3px var(--naranja),0 3px 6px var(--sombra)}
 .tl{overflow-x:auto;border-radius:16px;background:var(--pizarra);box-shadow:inset 0 3px 8px var(--hundido);padding:10px}
 .tl-sub{font:600 12px var(--f-ui);color:var(--sub);border-top:1px dashed var(--linea);padding-top:6px;margin-top:2px}
 .tl-in{min-width:540px;display:grid;gap:6px;position:relative}
@@ -166,7 +172,7 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .carril.ep button{border:2px solid transparent;border-radius:8px;padding:0 4px;font:600 11.5px var(--f-ui);color:#2b261f;overflow:hidden;white-space:nowrap}
 .carril.ep button[aria-current=true]{border-color:var(--amar);box-shadow:0 0 0 2px var(--tinta)}
 .carril.regla{height:30px;border-bottom:1px solid var(--linea);cursor:crosshair;touch-action:none;background:var(--linea-f);border-radius:8px 8px 0 0}
-.carril.regla span{position:absolute;bottom:2px;font-size:11px;color:var(--sub);transform:translateX(-50%);pointer-events:none}
+.carril.regla span{position:absolute;bottom:2px;font-size:11px;white-space:nowrap;color:var(--sub);transform:translateX(-50%);pointer-events:none}
 .tramo{position:absolute;top:48px;bottom:0;background:var(--amar);opacity:.45;border-inline:2px solid var(--tinta);pointer-events:none;border-radius:4px}
 .clip{position:absolute;top:2px;bottom:2px;border:2px solid transparent;border-radius:8px;padding:0 6px;font:500 12px/1 var(--f-ui);overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:left;color:#2b261f}
 .clip.fr{background:var(--durazno)}.clip.fr.sel{background:var(--naranja);border-color:var(--amar)}
@@ -357,6 +363,7 @@ td:first-child{font-weight:500}
   .cuerpo.plegado .arbol>:not(.arbol-cab){display:none}
   .ed-top{grid-template-columns:minmax(0,1fr)}
   .muelle,.muelle .grupo,.muelle .fila{flex-wrap:nowrap}.muelle{overflow-x:auto}.muelle .grupo{flex:none}
+  .guardado{position:static}.guardado .estado{flex-basis:100%;font-size:12.5px}
   .riel{display:none}.pest{display:flex}
   .barra .aviso{margin:0;text-align:left;max-width:none}
   .arbol{border-inline-end:0;border-bottom:1px solid var(--linea)}
@@ -442,11 +449,12 @@ td:first-child{font-weight:500}
 
         <details class="plg barro"><summary>Disposición de los objetos en pantalla <span class="sub">· boceto, no toca el video</span></summary>
         <div class="compo">
-          <p class="sub" style="max-width:78ch">Agrega las piezas que quieres ver en el cuadro, arrástralas y estíralas desde su esquina oscura. Las guías son las de <code>COMPOSICION_PANTALLA.md</code> para 1920 × 1080: los tercios, los márgenes y la franja del riel. Con doble clic, o con «Anotar esta pieza», la pieza se amarra a tu nota; la disposición entera viaja con la nota si la marcas.</p>
+          <p class="sub" style="max-width:78ch" id="compo-ayuda"></p>
           <div class="compo-herr">
             <input id="pieza-nom" placeholder="Nombre de la pieza, por ejemplo «Rótulo del año»" aria-label="Nombre de la pieza nueva">
             <button class="tecla chica on" id="pieza-add" type="button">Agregar pieza</button>
             <button class="tecla chica" id="pieza-del" type="button">Quitar la elegida</button>
+            <button class="tecla chica" id="compo-recarga" type="button">Volver a cargar la escena</button>
           </div>
           <div class="compo-herr" role="toolbar" aria-label="Guías y alineación">
             <button class="tecla chica" data-guia="tercios" aria-pressed="true" type="button">Tercios</button>
@@ -642,7 +650,8 @@ function pintaMesa(){
   // visor
   const f=F&&S.sel!=null?F[S.sel]:null;
   const bt=x&&f?Object.entries(x.beats||{}).filter(b=>b[1]<=f[1]+.05).sort((a,b)=>b[1]-a[1])[0]:null;
-  $("#cuadro").innerHTML=`<p class="sin">${x&&x.voz?"Aquí no hay render. Dale play para oír la voz de la escena mientras lees, o toca una frase para anotarla.":x&&x.durVoz?"La voz de esta escena está en el repositorio, pero no viaja a esta página. Lee las frases con sus segundos reales y toca una para anotarla.":x?"Esta escena todavía no tiene voz en el repositorio, así que solo se puede leer.":"Este episodio todavía no tiene escenas: lee su guion a la derecha y toca un párrafo para anotarlo."}</p>${bt?`<span class="beat">beat «${h(bt[0])}»</span>`:""}${f?`<p class="subt">${h(f[0])}</p>`:""}`;
+  const cq=cuadroActual();
+  $("#cuadro").innerHTML=cq?maqueta(cq)+`${bt?`<span class="beat">beat «${h(bt[0])}»</span>`:""}`:`<p class="sin">${x&&x.voz?"Aquí no hay render. Dale play para oír la voz de la escena mientras lees, o toca una frase para anotarla.":x&&x.durVoz?"La voz de esta escena está en el repositorio, pero no viaja a esta página. Lee las frases con sus segundos reales y toca una para anotarla.":x?"Esta escena todavía no tiene voz en el repositorio, así que solo se puede leer.":"Este episodio todavía no tiene escenas: lee su guion a la derecha y toca un párrafo para anotarlo."}</p>${bt?`<span class="beat">beat «${h(bt[0])}»</span>`:""}${f?`<p class="subt">${h(f[0])}</p>`:""}`;
   pintaReloj();
   $("#t-play").disabled=$("#t-stop").disabled=!(x&&x.voz);
   $("#t-ant").disabled=$("#t-sig").disabled=!F;
@@ -670,7 +679,7 @@ function pintaMesa(){
     <span class="cabezal" id="cabezal" style="left:calc(78px + (100% - 78px) * ${(f?f[1]:0)/D_})"></span>
     <span class="tramo" id="tramo" ${S.rango?`style="left:calc(78px + (100% - 78px) * ${S.rango[0]/D_});width:calc((100% - 78px) * ${(S.rango[1]-S.rango[0])/D_})"`:"hidden"}></span>`:""}</div>
     <p class="tl-msg">${x?`Los rombos son los beats de <code>escenas.json</code> y cada frase ocupa sus segundos reales de <code>narracion_tiempos.json</code>. La forma de onda es un dibujo; el sonido real sale del botón de play.`:""}</p>`;
-  pintaPrec();pintaAncla();pintaAdh();pintaRamas();
+  pintaPrec();pintaAncla();pintaAdh();pintaRamas();cargaEscenaCompo(false);pintaCompo();
 }
 function pintaReloj(){const x=escena(),F=x&&x.frases,t=audio&&audioSrc===(x&&x.voz)?audio.currentTime:(F&&S.sel!=null?F[S.sel][1]:0);$("#reloj-t").textContent=x?`${mmss(t)} de ${mmss(dur())}`:"sin escenas"}
 function pintaPrec(){
@@ -737,7 +746,25 @@ function irA(t){const a=asegúrateAudio();if(!a)return;try{a.currentTime=t}catch
 /* ---------- disposición ---------- */
 const GX=[96,640,960,1280,1824],GY=[140,360,540,720,984];
 const COLS=["--durazno","--amar","--salvia","--lila","--naranja"];
-let OBJ=[];const C={sel:null,tercios:true,margenes:true,iman:true};
+let OBJ=[],FONDOS=[];const C={sel:null,tercios:true,margenes:true,iman:true,tocado:false,clave:null};
+const COLK={imagen:"--durazno",texto:"--amar",dibujo:"--lila"};
+const areaEn=z=>Math.max(0,Math.min(1920,z.x+z.w)-Math.max(0,z.x))*Math.max(0,Math.min(1080,z.y+z.h)-Math.max(0,z.y));
+const esFondo=z=>z.k==="imagen"&&areaEn(z)>1920*1080*.6;
+function cuadroActual(){const x=escena();if(!x||!x.cuadros||!x.cuadros.length)return null;const Q=x.cuadros;
+  if(x.frases&&Q.length===x.frases.length&&!S.rango)return Q[S.sel??0];
+  const t=S.rango?(S.rango[0]+S.rango[1])/2:0;return Q.reduce((a,b)=>Math.abs(b.t-t)<Math.abs(a.t-t)?b:a)}
+function maqueta(c){if(!c)return"";const pc=(v,b)=>(v/b*100).toFixed(2)+"%";
+  return `<div class="mqz">${c.cajas.slice().sort((a,b)=>areaEn(b)-areaEn(a)).map(z=>`<span class="mq ${esFondo(z)?"fondo":h(z.k)}" style="left:${pc(z.x,1920)};top:${pc(z.y,1080)};width:${pc(z.w,1920)};height:${pc(z.h,1080)}" title="${h(z.n)}">${h(z.n)}</span>`).join("")}</div>`}
+function cargaEscenaCompo(forzar){
+  const c=cuadroActual(),clave=S.ep+"|"+S.esc+"|"+(c?c.t:"");
+  if(!forzar&&(C.tocado||C.clave===clave))return;
+  C.clave=clave;C.tocado=false;C.sel=null;S.pieza=null;
+  FONDOS=c?c.cajas.filter(esFondo):[];
+  OBJ=c?c.cajas.filter(z=>!esFondo(z)).map((z,i)=>{const x=Math.max(0,z.x),y=Math.max(0,z.y),w=Math.min(1920,z.x+z.w)-x,hh=Math.min(1080,z.y+z.h)-y;
+    return w<10||hh<10?null:{id:"e"+i,n:z.n,k:z.k,c:COLK[z.k]||"--durazno",x,y,w,h:hh,ox:x,oy:y,ow:w,oh:hh}}).filter(Boolean):[];
+}
+const movida=o=>o.ox==null||o.x!==o.ox||o.y!==o.oy||o.w!==o.ow||o.h!==o.oh;
+const dispo=()=>OBJ.map(z=>({n:z.n,k:z.k||null,x:z.x,y:z.y,w:z.w,h:z.h,cambio:movida(z),antes:z.ox==null?null:{x:z.ox,y:z.oy,w:z.ow,h:z.oh}}));
 function pintaCompo(){
   const px=v=>(v/1920*100).toFixed(3)+"%",py=v=>(v/1080*100).toFixed(3)+"%";
   const choca=(a,b)=>a.x<b.x+b.w+24&&b.x<a.x+a.w+24&&a.y<b.y+b.h+24&&b.y<a.y+a.h+24;
@@ -748,15 +775,18 @@ function pintaCompo(){
   $("#escenario").innerHTML=`<div class="riel-f">riel, de 0 a 104 px</div>`
     +(C.tercios?[640,1280].map(x=>`<i class="guia v" style="left:${px(x)}"></i>`).join("")+[360,720].map(y=>`<i class="guia h" style="top:${py(y)}"></i>`).join(""):"")
     +(C.margenes?[96,1824].map(x=>`<i class="guia v m" style="left:${px(x)}"></i>`).join("")+[140,984].map(y=>`<i class="guia h m" style="top:${py(y)}"></i>`).join(""):"")
-    +(OBJ.length?"":`<p class="vacio-c">Todavía no hay piezas. Escribe un nombre arriba y toca «Agregar pieza».</p>`)
-    +OBJ.map(o=>`<div class="obj${o.id===C.sel?" sel":""}${mal.has(o.id)?" mal":""}" data-obj="${o.id}" style="left:${px(o.x)};top:${py(o.y)};width:${px(o.w)};height:${py(o.h)};background:var(${o.c})">${h(o.n)}${o.id===C.sel?`<i class="asa"></i>`:""}</div>`).join("");
-  $("#compo-t").innerHTML=OBJ.length?OBJ.map(o=>`<tr><td>${h(o.n)}</td><td class="tn">${Math.round(o.x)}</td><td class="tn">${Math.round(o.y)}</td><td class="tn">${Math.round(o.w)}</td><td class="tn">${Math.round(o.h)}</td></tr>`).join(""):`<tr><td colspan="5">Sin piezas.</td></tr>`;
+    +FONDOS.map(z=>`<span class="obj-f" style="left:${px(Math.max(0,z.x))};top:${py(Math.max(0,z.y))};width:${px(Math.min(1920,z.x+z.w)-Math.max(0,z.x))};height:${py(Math.min(1080,z.y+z.h)-Math.max(0,z.y))}">fondo · ${h(z.n)}</span>`).join("")
+    +(OBJ.length?"":`<p class="vacio-c">${escena()&&escena().cuadros?"En este momento de la escena no hay objetos a la vista.":"Esta escena no tiene cajas medidas."} Puedes agregar piezas con un nombre arriba.</p>`)
+    +OBJ.map(o=>`<div class="obj${o.id===C.sel?" sel":""}${mal.has(o.id)?" mal":""}${movida(o)?" mov":""}" data-obj="${o.id}" style="left:${px(o.x)};top:${py(o.y)};width:${px(o.w)};height:${py(o.h)};background:var(${o.c})">${h(o.n)}${o.id===C.sel?`<i class="asa"></i>`:""}</div>`).join("");
+  $("#compo-t").innerHTML=OBJ.length?OBJ.map(o=>`<tr><td>${h(o.n)}${movida(o)?` <span class="est lote">${o.ox==null?"nueva":"movida"}</span>`:""}</td><td class="tn">${Math.round(o.x)}</td><td class="tn">${Math.round(o.y)}</td><td class="tn">${Math.round(o.w)}</td><td class="tn">${Math.round(o.h)}</td></tr>`).join(""):`<tr><td colspan="5">Sin piezas.</td></tr>`;
   const li=(ok,t)=>`<li><span class="${ok?"si":"no"}">${ok?"✓":"✕"}</span><span>${t}</span></li>`;
   const nom=l=>l.map(o=>"«"+h(o.n)+"»").join(" y ");
   $("#compo-r").innerHTML=OBJ.length?li(!riel.length,riel.length?`${nom(riel)} sube de los 140 px, donde manda el riel.`:"Ninguna pieza sube de los 140 px, donde manda el riel.")
     +li(!fuera.length,fuera.length?`${nom(fuera)} se sale de los márgenes de 96, 1824 y 984 px.`:"Todas las piezas quedan dentro de los márgenes de 96, 1824 y 984 px.")
     +li(!pares.length,pares.length?`Entre «${h(pares[0][0].n)}» y «${h(pares[0][1].n)}» hay menos de 24 px de aire.`:"Cada pieza tiene al menos 24 px de aire con su vecina.")
     +li(!sinLinea.length,sinLinea.length?`El borde izquierdo o el centro de ${nom(sinLinea)} no cae en ninguna línea de la rejilla.`:"Cada pieza cae en una línea de la rejilla."):"";
+  const cq=cuadroActual(),xq=escena();
+  $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(cq.t)}</b>${xq.frases&&!S.rango?`, a mitad de la frase ${(S.sel??0)+1}`:""}, medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Arrástralos o estíralos desde su esquina oscura para proponer otra disposición; lo que muevas queda marcado en naranja. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
   $("#con-disp").setAttribute("aria-pressed",S.conDisp);$("#con-disp").disabled=$("#disp-guardar").disabled=!OBJ.length;
 }
 function pintaPieza(){const o=OBJ.find(z=>z.id===S.pieza),p=$("#pieza");p.hidden=!o;if(o)p.innerHTML=`La nota también apunta a la pieza <b>«${h(o.n)}»</b>, en x <b class="tn">${Math.round(o.x)}</b> e y <b class="tn">${Math.round(o.y)}</b> del cuadro. <button class="plegar" data-quita="1" type="button">Quitar la pieza</button>`}
@@ -768,6 +798,7 @@ $("#escenario").addEventListener("pointerdown",ev=>{const el=ev.target.closest("
   const t=Date.now();if(ult.id===o.id&&t-ult.t<420){ult={};arr=null;anotaPieza(o.id);ev.preventDefault();return}ult={id:o.id,t};
   C.sel=o.id;arr={o,k:1920/r.width,dx:ev.clientX,dy:ev.clientY,x0:o.x,y0:o.y};$("#escenario").setPointerCapture(ev.pointerId);pintaCompo();ev.preventDefault()});
 $("#escenario").addEventListener("pointermove",ev=>{if(!arr)return;const o=arr.o;
+  C.tocado=true;
   if(arr.m){o.w=Math.round(Math.max(60,Math.min(1920-o.x,arr.w0+(ev.clientX-arr.dx)*arr.k)));o.h=Math.round(Math.max(40,Math.min(1080-o.y,arr.h0+(ev.clientY-arr.dy)*arr.k)));pintaCompo();return}
   let x=arr.x0+(ev.clientX-arr.dx)*arr.k,y=arr.y0+(ev.clientY-arr.dy)*arr.k;
   if(C.iman){const im=(v,t,G)=>{for(const g of G)for(const d of [0,t/2,t])if(Math.abs(v+d-g)<18)return g-d;return v};x=im(x,o.w,GX);y=im(y,o.h,GY)}
@@ -775,7 +806,7 @@ $("#escenario").addEventListener("pointermove",ev=>{if(!arr)return;const o=arr.o
 const suelta=()=>{arr=null};$("#escenario").addEventListener("pointerup",suelta);$("#escenario").addEventListener("pointercancel",suelta);
 function agregaPieza(){const n=$("#pieza-nom").value.trim();if(!n){$("#pieza-nom").focus();return}
   const i=OBJ.length,o={id:"p"+Date.now().toString(36),n:n.slice(0,60),c:COLS[i%COLS.length],x:[640,96,1280,640,96][i%5],y:[360,360,360,720,720][i%5],w:520,h:180};
-  if(o.x+o.w>1824)o.x=1824-o.w;OBJ.push(o);C.sel=o.id;$("#pieza-nom").value="";pintaCompo()}
+  if(o.x+o.w>1824)o.x=1824-o.w;OBJ.push(o);C.tocado=true;C.sel=o.id;$("#pieza-nom").value="";pintaCompo()}
 
 /* ---------- ramas ---------- */
 function pintaRamas(){
@@ -822,7 +853,7 @@ function notaHTML(n){
   ${n.cita?`<p class="cita">«${h(n.cita)}»</p>`:""}
   ${n.edicion?`<p class="cita">Boceto: ${h(n.edicion)}</p>`:""}
   ${n.pieza?`<p class="sub">Pieza «${h(n.pieza.n)}» en x ${n.pieza.x}, y ${n.pieza.y}.</p>`:""}
-  ${n.disposicion?`<p class="sub">Lleva una disposición de ${n.disposicion.length} ${n.disposicion.length>1?"piezas":"pieza"}.</p>`:""}
+  ${n.disposicion?`<p class="sub">Lleva una disposición de ${n.disposicion.length} ${n.disposicion.length>1?"piezas":"pieza"}${n.disposicion.some(z=>z.cambio)?`, con ${n.disposicion.filter(z=>z.cambio).length} movidas o nuevas`:""}.</p>`:""}
   <p>${h(n.texto)}</p>
   ${n.resp?`<div class="resp"><strong>Claude respondió</strong>${n.skill?` <span class="pil">${h(n.skill)}</span>`:""}${n.commit?` <code>${h(n.commit)}</code>`:""}<br>${h(n.resp)}</div>`:""}
   ${acc?`<div class="acc">${acc}</div>`:""}</article>`}
@@ -880,7 +911,7 @@ async function guardarNota(){
   const o=OBJ.find(z=>z.id===S.pieza);
   const doc={n,ep:S.ep,esc:x?x.id:null,fr:!S.rango&&f?S.sel:null,rango:S.rango?[Math.round(S.rango[0]*100)/100,Math.round(S.rango[1]*100)/100]:null,
     cita:f&&!S.rango?f[0]:(!x&&e.guion&&S.par!=null?e.guion.parrafos[S.par].slice(0,600):null),par:!x&&S.par!=null?S.par:null,palabras:pal||null,edicion,
-    pieza:o?{n:o.n,x:o.x,y:o.y,w:o.w,h:o.h}:null,disposicion:S.conDisp&&OBJ.length?OBJ.map(z=>({n:z.n,x:z.x,y:z.y,w:z.w,h:z.h})):null,
+    pieza:o?{n:o.n,x:o.x,y:o.y,w:o.w,h:o.h}:null,disposicion:S.conDisp&&OBJ.length?dispo():null,
     tipo,alcance:alc,pide:S.pide||null,texto:texto||"Corrección de la frase en boceto.",est:"lote",
     creada:ahora(),actualizada:ahora(),origen:"página"};
   const bt=$("#btn-guardar");bt.disabled=true;
@@ -916,7 +947,7 @@ function voz(){
 /* ---------- eventos ---------- */
 function eligeEscena(id,esc){
   if(audio&&!audio.paused)audio.pause();
-  S.ep=id;S.esc=esc;S.sel=null;S.rango=null;S.pal=new Set();S.par=null;S.med=null;S.nodo=null;
+  S.ep=id;S.esc=esc;S.sel=null;S.rango=null;S.pal=new Set();S.par=null;S.med=null;S.nodo=null;C.tocado=false;
   if(!S.abiertos.includes(id))S.abiertos.push(id);recuerda();pintaArbol();pintaMesa();
 }
 document.addEventListener("click",ev=>{
@@ -931,12 +962,13 @@ document.addEventListener("click",ev=>{
   if(t.closest("#seg-ti")){S.agrupa="tipo";recuerda();pintaArbol();return}
   const ti=t.closest("[data-tipo]");if(ti){location.hash="bandeja";return}
   if(t.closest("#pieza-add")){agregaPieza();return}
-  if(t.closest("#pieza-del")){OBJ=OBJ.filter(o=>o.id!==C.sel);if(S.pieza===C.sel)S.pieza=null;C.sel=OBJ[0]?OBJ[0].id:null;pintaCompo();pintaPieza();return}
+  if(t.closest("#compo-recarga")){cargaEscenaCompo(true);pintaCompo();pintaPieza();return}
+  if(t.closest("#pieza-del")){C.tocado=true;OBJ=OBJ.filter(o=>o.id!==C.sel);if(S.pieza===C.sel)S.pieza=null;C.sel=OBJ[0]?OBJ[0].id:null;pintaCompo();pintaPieza();return}
   if(t.closest("[data-anota]")){if(C.sel)anotaPieza(C.sel);return}
   if(t.closest("#con-disp")){S.conDisp=!S.conDisp;pintaCompo();return}
   if(t.closest("[data-quita]")){S.pieza=null;pintaPieza();return}
   const gu=t.closest("[data-guia]");if(gu){C[gu.dataset.guia]=!C[gu.dataset.guia];gu.setAttribute("aria-pressed",C[gu.dataset.guia]);pintaCompo();return}
-  const al=t.closest("[data-al]");if(al){const o=OBJ.find(z=>z.id===C.sel);if(!o)return;const k=al.dataset.al;if(k==="izq")o.x=96;if(k==="cx")o.x=960-o.w/2;if(k==="der")o.x=1824-o.w;if(k==="arr")o.y=140;if(k==="cy")o.y=540-o.h/2;if(k==="aba")o.y=984-o.h;pintaCompo();if(S.pieza===o.id)pintaPieza();return}
+  const al=t.closest("[data-al]");if(al){const o=OBJ.find(z=>z.id===C.sel);if(!o)return;const k=al.dataset.al;C.tocado=true;if(k==="izq")o.x=96;if(k==="cx")o.x=960-o.w/2;if(k==="der")o.x=1824-o.w;if(k==="arr")o.y=140;if(k==="cy")o.y=540-o.h/2;if(k==="aba")o.y=984-o.h;pintaCompo();if(S.pieza===o.id)pintaPieza();return}
   const pw=t.closest("[data-w]");if(pw){const i=+pw.dataset.w;S.pal.has(i)?S.pal.delete(i):S.pal.add(i);pw.setAttribute("aria-pressed",S.pal.has(i));pintaAncla();return}
   const md=t.closest("[data-med]");if(md){S.med=md.dataset.med;pintaMesa();return}
   if(t.closest("#t-play")){const a=asegúrateAudio();if(!a)return;if(a.paused){const x=escena();if(x.frases&&S.sel!=null&&Math.abs(a.currentTime-x.frases[S.sel][1])>1)irA(x.frases[S.sel][1]);a.play().catch(()=>msg("El navegador no dejó reproducir la voz. Toca play otra vez.","info"))}else a.pause();return}
@@ -990,18 +1022,18 @@ function foto(){
   const x=escena(),F=x&&x.frases,ed=$("#edita"),f=F&&S.sel!=null?F[S.sel]:null;
   return {texto:$("#txt-nota").value,ep:S.ep,esc:S.esc,sel:S.sel,rango:S.rango,par:S.par,pal:[...S.pal],
     edicion:ed&&f&&ed.value.trim()!==f[0]?ed.value:null,tipo:chip("ch-tipo"),alcance:chip("ch-alc"),pide:S.pide||null,
-    piezas:OBJ.map(o=>({id:o.id,n:o.n,c:o.c,x:o.x,y:o.y,w:o.w,h:o.h})),pieza:S.pieza||null,conDisp:!!S.conDisp};
+    piezas:C.tocado?OBJ.map(o=>({id:o.id,n:o.n,k:o.k||null,c:o.c,x:o.x,y:o.y,w:o.w,h:o.h,ox:o.ox??null,oy:o.oy??null,ow:o.ow??null,oh:o.oh??null})):[],pieza:S.pieza||null,conDisp:!!S.conDisp};
 }
 function aplica(z){
   if(!D||!ep(z.ep))return;
   if(audio&&!audio.paused)audio.pause();
   S.ep=z.ep;S.esc=z.esc||null;if(S.esc&&!escena())S.esc=null;
   S.sel=z.sel??null;S.rango=z.rango||null;S.par=z.par??null;S.pal=new Set(z.pal||[]);S.pide=z.pide||null;S.conDisp=!!z.conDisp;
-  OBJ=(z.piezas||[]).map(o=>Object.assign({},o));S.pieza=OBJ.some(o=>o.id===z.pieza)?z.pieza:null;C.sel=OBJ[0]?OBJ[0].id:null;
+  OBJ=(z.piezas||[]).map(o=>Object.assign({},o));C.tocado=OBJ.length>0;C.clave=null;FONDOS=[];S.pieza=OBJ.some(o=>o.id===z.pieza)?z.pieza:null;C.sel=OBJ[0]?OBJ[0].id:null;
   if(!S.abiertos.includes(S.ep))S.abiertos.push(S.ep);
   if(z.tipo)ponChip("ch-tipo",z.tipo);if(z.alcance)ponChip("ch-alc",z.alcance);
   $("#txt-nota").value=z.texto||"";
-  recuerda();pintaArbol();pintaMesa();pintaCompo();
+  recuerda();pintaArbol();pintaMesa();if(!C.tocado){cargaEscenaCompo(true);pintaCompo()}
   if(z.edicion&&$("#edita")){$("#edita").value=z.edicion;pintaDif()}
   ultimoBorrador=JSON.stringify(foto());
 }
@@ -1066,7 +1098,7 @@ async function guardaDisposicion(){
   if(!OBJ.length)return;
   const x=escena(),n=NOTAS.reduce((m,z)=>Math.max(m,z.n||0),0)+1,tx=$("#txt-nota").value.trim();
   const doc={n,ep:S.ep,esc:x?x.id:null,fr:null,rango:null,cita:null,par:null,palabras:null,edicion:null,pieza:null,
-    disposicion:OBJ.map(z=>({n:z.n,x:z.x,y:z.y,w:z.w,h:z.h})),tipo:"Visual",alcance:"Esta escena",pide:null,
+    disposicion:dispo(),tipo:"Visual",alcance:"Esta escena",pide:null,
     texto:tx||`Disposición propuesta para la ${x?nEsc(x.id):"escena"}.`,est:"lote",creada:ahora(),actualizada:ahora(),origen:"página"};
   try{await db.collection("notas").doc("n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36)).set(doc);msg(`La disposición quedó guardada como nota ${n}, sin enviar.`,"ok");if(tx)$("#txt-nota").value=""}
   catch(e){msg("No se pudo guardar la disposición. Vuelve a intentarlo.","mal")}

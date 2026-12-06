@@ -59,6 +59,8 @@ function rondas(archivos) {
     .sort((a, b) => (a.fecha || "0000").localeCompare(b.fecha || "0000") || a.archivo.localeCompare(b.archivo));
 }
 
+// Cajas de cada escena, medidas con revision/cajas.mjs (si ya se corrió).
+const CAJAS = hay(join(SALIDA, "cajas.json")) ? leeJSON(join(SALIDA, "cajas.json")) : {};
 const voces = [];
 const eps = [];
 for (const id of readdirSync(VIDEOS).sort()) {
@@ -90,6 +92,7 @@ for (const id of readdirSync(VIDEOS).sort()) {
       frases: t?.frases ? t.frases.map((f) => [f.texto, r2(f.desde), r2(f.hasta)]) : null,
       durVoz: t?.duracion ? r2(t.duracion) : null,
       voz,
+      cuadros: CAJAS[id]?.[e.id] || null,
     };
   });
 
