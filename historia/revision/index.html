@@ -867,6 +867,8 @@ function cargaEscenaCompo(forzar){
   C.base=null;OBJ=c?c.cajas.map((z,i)=>{const x=Math.max(0,z.x),y=Math.max(0,z.y),w=Math.min(1920,z.x+z.w)-x,hh=Math.min(1080,z.y+z.h)-y;
     return w<10||hh<10?null:{id:"e"+i,n:z.n,k:z.k,capa:capaDe(z),z:z.z??i,x,y,w,h:hh,ox:x,oy:y,ow:w,oh:hh,bloq:esRiel(z)}}).filter(Boolean):[];
 }
+// El segundo de la escena (en la línea de tiempo de la página) en que se midieron las cajas de esta disposición.
+const momentoCompo=()=>{const c=cuadroActual();return c?c.t:null};
 const movida=o=>o.ox==null||o.x!==o.ox||o.y!==o.oy||o.w!==o.ow||o.h!==o.oh;
 const dispo=()=>OBJ.map(z=>({n:z.n,k:z.k||null,capa:z.capa||null,z:z.z??null,x:z.x,y:z.y,w:z.w,h:z.h,bloqueada:bloqueada(z),cambio:movida(z),antes:z.ox==null?null:{x:z.ox,y:z.oy,w:z.ow,h:z.oh}}));
 // Reglas de composición: solo en lo que Gerson movió o agregó; los objetos de la escena real ya están decididos.
@@ -1084,7 +1086,7 @@ async function guardarNota(){
   const o=OBJ.find(z=>z.id===S.pieza);
   const doc={n,ep:S.ep,esc:x?x.id:null,fr:!S.rango&&f?S.sel:null,rango:S.rango?[Math.round(S.rango[0]*100)/100,Math.round(S.rango[1]*100)/100]:null,
     cita:f&&!S.rango?f[0]:(!x&&e.guion&&S.par!=null?e.guion.parrafos[S.par].slice(0,600):null),par:!x&&S.par!=null?S.par:null,palabras:pal||null,edicion,
-    pieza:o?{n:o.n,x:o.x,y:o.y,w:o.w,h:o.h}:null,disposicion:S.conDisp&&OBJ.length?dispo():null,
+    pieza:o?{n:o.n,x:o.x,y:o.y,w:o.w,h:o.h}:null,disposicion:S.conDisp&&OBJ.length?dispo():null,momento:S.conDisp&&OBJ.length?momentoCompo():null,
     tipo,alcance:alc,pide:S.pide||null,texto:texto||"Corrección de la frase en boceto.",est:"lote",
     creada:ahora(),actualizada:ahora(),origen:"página"};
   const bt=$("#btn-guardar");bt.disabled=true;
@@ -1319,7 +1321,7 @@ async function guardaDisposicion(){
   if(!OBJ.length)return;
   const x=escena(),n=siguienteN(),tx=$("#txt-nota").value.trim();
   const doc={n,ep:S.ep,esc:x?x.id:null,fr:null,rango:null,cita:null,par:null,palabras:null,edicion:null,pieza:null,
-    disposicion:dispo(),tipo:"Visual",alcance:"Esta escena",pide:null,
+    disposicion:dispo(),momento:momentoCompo(),tipo:"Visual",alcance:"Esta escena",pide:null,
     texto:tx||`Disposición propuesta para la ${x?nEsc(x.id):"escena"}.`,est:"lote",creada:ahora(),actualizada:ahora(),origen:"página"};
   try{await db.collection("notas").doc("n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36)).set(doc);C.base=firmaCompo();msg(`La disposición quedó guardada como nota ${n}, sin enviar.`,"ok");if(tx)$("#txt-nota").value="";return true}
   catch(e){devuelveN(n);msg("No se pudo guardar la disposición. Vuelve a intentarlo.","mal");return false}

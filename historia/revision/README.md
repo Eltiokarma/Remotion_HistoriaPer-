@@ -15,7 +15,7 @@ quedan en la base de datos de la página, y Claude las lee desde cualquier sesi�
 Las cajas del visor y de «Disposición» se miden con `npm run revision:cajas`. Abre cada escena real de Remotion
 en un navegador y salta a la mitad de cada frase y a un momento por segundo de toda la escena (`CAJAS_PASO=0.5` lo afina). Un momento igual al anterior no se guarda. Ahí anota la caja
 de cada imagen, texto y dibujo visible. No baja imágenes de R2: las que no están en disco se miden con un cuadro gris,
-así que el alto de una imagen puede no ser el real. En la página, el cabezal de la línea de tiempo se arrastra (o se toca la regla) y el visor y «Disposición» muestran el último momento medido que ya pasó. Cada caja guarda su orden de pintado (`z`); en la página se agrupan en capas (fondo, imágenes, dibujos y textos) que se bloquean enteras o por objeto. Una disposición guardada lleva, por pieza, su capa, si estaba bloqueada, si cambió y su posición de antes. Tarda unos tres minutos con todos los episodios y escribe
+así que el alto de una imagen puede no ser el real. En la página, el cabezal de la línea de tiempo se arrastra (o se toca la regla) y el visor y «Disposición» muestran el último momento medido que ya pasó. Cada caja guarda su orden de pintado (`z`); en la página se agrupan en capas (fondo, imágenes, dibujos y textos) que se bloquean enteras o por objeto. Al mover una pieza, las piezas cercanas muestran su eje central (vertical y horizontal) y la pieza se pega a él («Ejes de objetos»). Una disposición guardada lleva el segundo de la escena en que se midió (`momento`) y, por pieza, su capa, si estaba bloqueada, si cambió y su posición de antes. Tarda unos tres minutos con todos los episodios y escribe
 `salida/cajas.json`; `datos.mjs` lo incluye si existe, así que se corre antes que él.
 
 Cuando cambia un episodio (guion, escenas, voz medida, rondas de revisión, roadmap), se regenera y
@@ -64,6 +64,10 @@ Por cada nota abierta:
    toma por escena, según `docs/RUTINA_ELEVENLABS.md`), luego `beats_a_la_voz`, luego `montar_musica`, y
    al final `npm run validar` sobre el episodio entero. Si dos notas se contradicen, decide el árbitro de
    producir-episodio.
+   Una disposición no tiene fotogramas clave: la posición nueva de cada pieza es su **posición de reposo** en la
+   escena, la que tiene en su `momento`. Su entrada, su salida y el movimiento de la cámara se conservan y terminan en
+   esa posición. Si Gerson guardó varias disposiciones de la misma escena en momentos distintos, cada una vale desde
+   su momento.
 5. Responde en la misma nota con `update`: `est: "hecha"`, `resp` (qué cambió y por qué, en dos o tres
    frases claras), `skill` (el skill que usó), `commit` (el hash corto) y `respondida`
    (`AAAA-MM-DD HH:MM`).
