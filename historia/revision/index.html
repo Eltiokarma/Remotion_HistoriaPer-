@@ -269,6 +269,18 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .tk{flex:none;min-height:36px;min-width:0;gap:6px;padding:4px 10px 4px 5px;border-radius:12px;font-size:12.5px;font-weight:500;white-space:nowrap}
 .tk i{width:22px;height:22px;border-radius:7px;display:grid;place-items:center;font:700 10px var(--f-ui);font-style:normal;color:#2b261f;box-shadow:inset 0 2px 0 rgba(255,255,255,.5),inset 0 -2px 0 rgba(0,0,0,.1)}
 
+/* guardado y envío */
+.guardado{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:8px 16px;border-bottom:1px solid var(--linea);background:var(--ventana)}
+.punto{width:10px;height:10px;border-radius:50%;background:var(--verde);flex:none}
+.punto.pend{background:var(--naranja)}
+.guardado .estado{font-size:13.5px;color:var(--sub);flex:1 1 16em}
+.guardado .estado b{color:var(--tinta)}
+.pg{padding:12px 16px 16px;border-bottom:1px solid var(--linea);display:grid;gap:14px;background:var(--panel)}
+.pg ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.pg li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:8px 10px;border-radius:12px;background:var(--plano);border:1px solid var(--linea-f);font-size:13.5px}
+.pg li small{display:block;color:var(--sub)}
+.est.lote{background:var(--naranja-t);color:var(--tinta)}
+
 /* bandeja */
 .filtros{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .filtros select{font:15px var(--f-ui);min-height:40px;border:1px solid var(--linea);border-radius:10px;background:var(--plano);color:var(--tinta);padding:0 8px;max-width:100%}
@@ -322,6 +334,7 @@ th{font-weight:500;color:var(--sub);font-size:13px}
 tr:last-child td{border-bottom:0}
 td:first-child{font-weight:500}
 .barra-tel{display:none}
+.pg[hidden]{display:none}
 .barra-tel[hidden],.act[hidden]{display:none!important}
 .carga{padding:40px 20px;text-align:center;color:var(--sub)}
 
@@ -374,6 +387,15 @@ td:first-child{font-weight:500}
   </header>
 
   <div class="muelle" id="muelle" aria-label="Skills y herramientas"></div>
+
+  <div class="guardado" id="guardado" role="region" aria-label="Guardado y envío">
+    <span class="punto pend" id="punto" aria-hidden="true"></span>
+    <p class="estado" id="g-estado" aria-live="polite">Preparando el guardado…</p>
+    <button class="tecla chica" id="g-ahora" type="button">Guardar ahora</button>
+    <button class="tecla chica" id="g-cargar" type="button" aria-expanded="false" aria-controls="pg">Cargar guardados</button>
+    <button class="tecla chica nar" id="g-enviar" type="button">Enviar todo a Claude (0)</button>
+  </div>
+  <div class="pg" id="pg" hidden></div>
 
   <div class="cuerpo">
     <nav class="riel" id="riel" aria-label="Vistas"></nav>
@@ -439,7 +461,7 @@ td:first-child{font-weight:500}
           <div class="compo-lado">
             <div class="tabla"><table style="min-width:0;font-size:12.5px"><thead><tr><th>Pieza</th><th>x</th><th>y</th><th>ancho</th><th>alto</th></tr></thead><tbody id="compo-t"></tbody></table></div>
             <ul class="reglas-c" id="compo-r"></ul>
-            <button class="tecla" id="con-disp" type="button" aria-pressed="false">Enviar la disposición con la nota</button>
+            <div class="acc"><button class="tecla" id="con-disp" type="button" aria-pressed="false">Adjuntarla a mi nota</button><button class="tecla on" id="disp-guardar" type="button">Guardar esta disposición</button></div>
           </div>
         </div></details>
 
@@ -530,7 +552,7 @@ const ahora=()=>{const d=new Date();return `${d.getFullYear()}-${p2(d.getMonth()
 const guarda=(k,v)=>{try{localStorage.setItem("rev."+k,JSON.stringify(v))}catch(e){}};
 const lee=(k,d)=>{try{const v=localStorage.getItem("rev."+k);return v?JSON.parse(v):d}catch(e){return d}};
 
-const ESTN={abierta:"abierta",curso:"en curso",hecha:"hecha",verif:"verificada",regla:"regla propuesta",rechazada:"rechazada"};
+const ESTN={lote:"sin enviar",abierta:"abierta",curso:"en curso",hecha:"hecha",verif:"verificada",regla:"regla propuesta",rechazada:"rechazada"};
 const ABIERTA=n=>n.est==="abierta"||n.est==="curso"||(n.est==="regla"&&!n.decision);
 const SKILL={Guion:["La trabajarán taller-de-mairena, escribidor-escribano y direccion-historia.","taller-de-mairena + escribidor-escribano"],Estructura:["La trabajarán direccion-historia y multimedia-learning.","direccion-historia + multimedia-learning"],Visual:["La trabajará estructura-visual-motion, y también teoria-del-color si la nota habla de color.","estructura-visual-motion"],Sonido:["La trabajará audiovision, o audiovision-2 si la nota habla de la música.","audiovision"],Rigor:["No la trabaja ningún skill de estilo, porque decide la fuente: fuentes.md y la carpeta bibliografia/.","fuentes.md y bibliografia/"]};
 const LEE={"Esta escena":"El agente leerá solo lo que marcaste, su escena y su entrada en escenas.json.","El episodio":"El agente leerá la lista de escenas con su intención, no todo el texto del episodio."};
@@ -735,7 +757,7 @@ function pintaCompo(){
     +li(!fuera.length,fuera.length?`${nom(fuera)} se sale de los márgenes de 96, 1824 y 984 px.`:"Todas las piezas quedan dentro de los márgenes de 96, 1824 y 984 px.")
     +li(!pares.length,pares.length?`Entre «${h(pares[0][0].n)}» y «${h(pares[0][1].n)}» hay menos de 24 px de aire.`:"Cada pieza tiene al menos 24 px de aire con su vecina.")
     +li(!sinLinea.length,sinLinea.length?`El borde izquierdo o el centro de ${nom(sinLinea)} no cae en ninguna línea de la rejilla.`:"Cada pieza cae en una línea de la rejilla."):"";
-  $("#con-disp").setAttribute("aria-pressed",S.conDisp);$("#con-disp").disabled=!OBJ.length;
+  $("#con-disp").setAttribute("aria-pressed",S.conDisp);$("#con-disp").disabled=$("#disp-guardar").disabled=!OBJ.length;
 }
 function pintaPieza(){const o=OBJ.find(z=>z.id===S.pieza),p=$("#pieza");p.hidden=!o;if(o)p.innerHTML=`La nota también apunta a la pieza <b>«${h(o.n)}»</b>, en x <b class="tn">${Math.round(o.x)}</b> e y <b class="tn">${Math.round(o.y)}</b> del cuadro. <button class="plegar" data-quita="1" type="button">Quitar la pieza</button>`}
 function anotaPieza(id){const o=OBJ.find(z=>z.id===id);if(!o)return;C.sel=id;S.pieza=id;pintaCompo();pintaPieza();ponChip("ch-tipo","Visual");pintaSkill();
@@ -859,11 +881,11 @@ async function guardarNota(){
   const doc={n,ep:S.ep,esc:x?x.id:null,fr:!S.rango&&f?S.sel:null,rango:S.rango?[Math.round(S.rango[0]*100)/100,Math.round(S.rango[1]*100)/100]:null,
     cita:f&&!S.rango?f[0]:(!x&&e.guion&&S.par!=null?e.guion.parrafos[S.par].slice(0,600):null),par:!x&&S.par!=null?S.par:null,palabras:pal||null,edicion,
     pieza:o?{n:o.n,x:o.x,y:o.y,w:o.w,h:o.h}:null,disposicion:S.conDisp&&OBJ.length?OBJ.map(z=>({n:z.n,x:z.x,y:z.y,w:z.w,h:z.h})):null,
-    tipo,alcance:alc,pide:S.pide||null,texto:texto||"Corrección de la frase en boceto.",est:alc==="Todo el canal"?"regla":"abierta",
+    tipo,alcance:alc,pide:S.pide||null,texto:texto||"Corrección de la frase en boceto.",est:"lote",
     creada:ahora(),actualizada:ahora(),origen:"página"};
   const bt=$("#btn-guardar");bt.disabled=true;
   try{const id="n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36);await db.collection("notas").doc(id).set(doc);
-    msg(`Guardada como nota ${n}. ${alc==="Todo el canal"?"Espera tu aprobación en la bandeja.":"Claude la leerá cuando le pidas que procese la bandeja."}`,"ok");
+    msg(`Guardada como nota ${n}. Queda sin enviar hasta que toques «Enviar todo a Claude».`,"ok");
     $("#txt-nota").value="";S.pide=null;S.pal=new Set();S.pieza=null;S.conDisp=false;pintaPrec();pintaAncla();pintaCompo()}
   catch(err){msg(err&&err.code==="quota_exceeded"?"La base de datos está llena: pídele a Claude que archive las notas verificadas.":"No se pudo guardar la nota. Vuelve a intentarlo en un momento; el texto sigue aquí.","mal")}
   finally{bt.disabled=!db}
@@ -934,6 +956,12 @@ document.addEventListener("click",ev=>{
   if(t.closest("#h-ant,#h-sig")){const e=ep(S.ep);if(!e||!e.e.length)return;let i=e.e.findIndex(x=>x.id===S.esc)+(t.closest("#h-sig")?1:-1);i=Math.max(0,Math.min(e.e.length-1,i));eligeEscena(S.ep,e.e[i].id);return}
   if(t.closest("#h-letra")){S.grande=!S.grande;recuerda();pintaMesa();return}
   if(t.closest("#btn-guardar")){guardarNota();return}
+  if(t.closest("#disp-guardar")){guardaDisposicion();return}
+  if(t.closest("#g-ahora")){guardaPunto();return}
+  if(t.closest("#g-cargar")){const pg=$("#pg"),ab=pg.hidden;pg.hidden=!ab;$("#g-cargar").setAttribute("aria-expanded",ab);if(ab)pintaPG();return}
+  if(t.closest("#g-enviar")){enviaLote();return}
+  const cpu=t.closest("[data-punto]");if(cpu){const pu=PUNTOS.find(z=>z.id===cpu.dataset.punto);if(pu){aplica(pu);$("#pg").hidden=true;$("#g-cargar").setAttribute("aria-expanded",false);location.hash="mesa"}return}
+  const qlo=t.closest("[data-quitalote]");if(qlo){borra(qlo.dataset.quitalote);return}
   if(t.closest("#btn-voz,#btn-voz-tel")){voz();return}
   const bo=t.closest("[data-borra]");if(bo){const id=bo.dataset.borra;if(confirma[id]){delete confirma[id];borra(id)}else{confirma[id]=1;pintaBandeja();setTimeout(()=>{delete confirma[id];pintaBandeja()},4000)}return}
   const est=t.closest("[data-est]");if(est){const [id,v]=est.dataset.est.split("|");cambia(id,v==="abierta"?{est:"abierta",reabierta:true}:{est:v});return}
@@ -954,12 +982,110 @@ const finTramo=()=>{if(tr===null)return;tr=null;if(S.rango[1]-S.rango[0]<0.3)S.r
 $("#tl").addEventListener("pointerup",finTramo);$("#tl").addEventListener("pointercancel",finTramo);
 addEventListener("hashchange",()=>ruta());
 
+/* ---------- guardado automático, puntos guardados y envío por lote ---------- */
+let PUNTOS=[],ultimoBorrador=null,guardando=false,horaGuardado=null,borradorListo=false;
+const MAX_PUNTOS=20;
+const ahoraSeg=()=>ahora()+":"+p2(new Date().getSeconds());
+function foto(){
+  const x=escena(),F=x&&x.frases,ed=$("#edita"),f=F&&S.sel!=null?F[S.sel]:null;
+  return {texto:$("#txt-nota").value,ep:S.ep,esc:S.esc,sel:S.sel,rango:S.rango,par:S.par,pal:[...S.pal],
+    edicion:ed&&f&&ed.value.trim()!==f[0]?ed.value:null,tipo:chip("ch-tipo"),alcance:chip("ch-alc"),pide:S.pide||null,
+    piezas:OBJ.map(o=>({id:o.id,n:o.n,c:o.c,x:o.x,y:o.y,w:o.w,h:o.h})),pieza:S.pieza||null,conDisp:!!S.conDisp};
+}
+function aplica(z){
+  if(!D||!ep(z.ep))return;
+  if(audio&&!audio.paused)audio.pause();
+  S.ep=z.ep;S.esc=z.esc||null;if(S.esc&&!escena())S.esc=null;
+  S.sel=z.sel??null;S.rango=z.rango||null;S.par=z.par??null;S.pal=new Set(z.pal||[]);S.pide=z.pide||null;S.conDisp=!!z.conDisp;
+  OBJ=(z.piezas||[]).map(o=>Object.assign({},o));S.pieza=OBJ.some(o=>o.id===z.pieza)?z.pieza:null;C.sel=OBJ[0]?OBJ[0].id:null;
+  if(!S.abiertos.includes(S.ep))S.abiertos.push(S.ep);
+  if(z.tipo)ponChip("ch-tipo",z.tipo);if(z.alcance)ponChip("ch-alc",z.alcance);
+  $("#txt-nota").value=z.texto||"";
+  recuerda();pintaArbol();pintaMesa();pintaCompo();
+  if(z.edicion&&$("#edita")){$("#edita").value=z.edicion;pintaDif()}
+  ultimoBorrador=JSON.stringify(foto());
+}
+function hayAlgo(z){return !!(z.texto.trim()||z.edicion||z.piezas.length)}
+async function guardaBorrador(forzar){
+  if(!D||!borradorListo||guardando)return;
+  const z=foto(),js=JSON.stringify(z);
+  if(!forzar&&js===ultimoBorrador)return;
+  try{localStorage.setItem("rev.borrador",js)}catch(e){}
+  if(!db){ultimoBorrador=js;horaGuardado=ahora().slice(11);pintaBarra();return}
+  guardando=true;pintaBarra();
+  try{await db.doc("borradores/actual").set(Object.assign({actualizado:ahoraSeg()},z));ultimoBorrador=js;horaGuardado=ahora().slice(11)}
+  catch(e){horaGuardado=null}
+  finally{guardando=false;pintaBarra()}
+}
+async function cargaBorrador(){
+  let z=null;
+  if(db){try{const s=await db.doc("borradores/actual").get();if(s&&s.exists!==false&&typeof s.data==="function")z=s.data()||null}catch(e){}}
+  if(!z){try{z=JSON.parse(localStorage.getItem("rev.borrador")||"null")}catch(e){}}
+  if(z&&z.ep&&hayAlgo(Object.assign({texto:"",piezas:[]},z))&&!$("#txt-nota").value.trim()){aplica(Object.assign({texto:"",piezas:[]},z));msg("Retomaste lo que dejaste a medio hacer.","info")}
+  else ultimoBorrador=JSON.stringify(foto());
+  borradorListo=true;pintaBarra();
+}
+function resumen(z){const e=ep(z.ep),x=e&&z.esc?e.e.find(y=>y.id===z.esc):null;
+  const partes=[];if(z.texto&&z.texto.trim())partes.push("«"+(z.texto.trim().length>80?z.texto.trim().slice(0,78)+"…":z.texto.trim())+"»");
+  if(z.edicion)partes.push("una frase corregida");if(z.piezas&&z.piezas.length)partes.push(z.piezas.length+(z.piezas.length>1?" piezas":" pieza"));
+  return [(e?e.t:z.ep)+(x?" · "+nEsc(x.id)+" · "+x.sec:""),partes.join(", ")||"sin texto todavía"]}
+async function guardaPunto(){
+  if(!D)return;
+  await guardaBorrador(true);
+  if(!db){alertaBarra("Los puntos guardados necesitan la base de datos: abre la página en claude.ai.");return}
+  const z=foto();
+  try{
+    if(PUNTOS.length>=MAX_PUNTOS){const viejo=PUNTOS[PUNTOS.length-1];await db.collection("puntos").doc(viejo.id).delete()}
+    await db.collection("puntos").doc("p"+Date.now().toString(36)).set(Object.assign({creado:ahoraSeg()},z));
+    $("#g-estado").innerHTML=`<b>Punto guardado</b> a las ${h(ahora().slice(11))}. Lo encuentras en «Cargar guardados».`;
+  }catch(e){alertaBarra("No se pudo guardar el punto. Vuelve a intentarlo.")}
+}
+function lote(){return NOTAS.filter(n=>n.est==="lote")}
+function desglose(L){
+  const d=L.filter(n=>n.disposicion&&!n.edicion).length,f=L.filter(n=>n.edicion).length,n=L.length-d-f,p=[];
+  if(n)p.push(`${n} ${n>1?"notas":"nota"}`);if(d)p.push(`${d} ${d>1?"disposiciones":"disposición"}`);if(f)p.push(`${f} ${f>1?"frases corregidas":"frase corregida"}`);
+  return p.length>1?p.slice(0,-1).join(", ")+" y "+p[p.length-1]:p[0]||"";
+}
+function pintaBarra(){
+  const L=lote(),pend=guardando||!borradorListo;
+  $("#punto").classList.toggle("pend",pend||!db);
+  const est=!D?"Preparando el guardado…":guardando?"Guardando…":!db?`Guardado solo en este navegador${horaGuardado?" a las "+h(horaGuardado):""}: para seguir desde otro equipo, abre la página en claude.ai.`:`<b>Todo guardado</b>${horaGuardado?" a las "+h(horaGuardado):""}, también lo que escribes.`;
+  $("#g-estado").innerHTML=est+(L.length?` Sin enviar: <b>${desglose(L)}</b>.`:"");
+  const b=$("#g-enviar");b.textContent=`Enviar todo a Claude (${L.length})`;b.disabled=!db||!L.length;
+  $("#g-ahora").disabled=$("#g-cargar").disabled=!D;
+}
+function pintaPG(){
+  const L=lote().sort((a,b)=>a.n-b.n);
+  $("#pg").innerHTML=`<div><h3>Sin enviar</h3><p class="sub">Claude no las ve hasta que toques «Enviar todo a Claude».</p>
+    ${L.length?`<ul>${L.map(n=>{const e=ep(n.ep);return `<li><span>#${n.n} · ${h(n.tipo)}${n.disposicion?" · disposición":""}${n.edicion?" · frase corregida":""}<small>${h(e?e.t:n.ep)}${n.esc?" · "+nEsc(n.esc):""} · ${h(n.texto.length>90?n.texto.slice(0,88)+"…":n.texto)}</small></span><button class="tecla chica" type="button" data-quitalote="${h(n.id)}">Quitar</button></li>`}).join("")}</ul>`:`<p class="sub">No hay nada por enviar.</p>`}</div>
+    <div><h3>Puntos guardados</h3><p class="sub">Se conservan los ${MAX_PUNTOS} más recientes. Cargar uno reemplaza lo que tienes abierto en la mesa: tu nota, el ancla y las piezas.</p>
+    ${PUNTOS.length?`<ul>${PUNTOS.map(pu=>{const [d,c]=resumen(pu);return `<li><span><b class="tn">${h(pu.creado.slice(0,16))}</b> · ${h(d)}<small>${h(c)}</small></span><button class="tecla chica on" type="button" data-punto="${h(pu.id)}">Cargar</button></li>`}).join("")}</ul>`:`<p class="sub">${db?"Todavía no guardaste ningún punto. Toca «Guardar ahora».":"Los puntos guardados necesitan la base de datos."}</p>`}</div>`;
+}
+async function guardaDisposicion(){
+  if(!db){msg("Esta vista no puede guardar: ábrela en claude.ai con tu sesión iniciada.","mal");return}
+  if(!OBJ.length)return;
+  const x=escena(),n=NOTAS.reduce((m,z)=>Math.max(m,z.n||0),0)+1,tx=$("#txt-nota").value.trim();
+  const doc={n,ep:S.ep,esc:x?x.id:null,fr:null,rango:null,cita:null,par:null,palabras:null,edicion:null,pieza:null,
+    disposicion:OBJ.map(z=>({n:z.n,x:z.x,y:z.y,w:z.w,h:z.h})),tipo:"Visual",alcance:"Esta escena",pide:null,
+    texto:tx||`Disposición propuesta para la ${x?nEsc(x.id):"escena"}.`,est:"lote",creada:ahora(),actualizada:ahora(),origen:"página"};
+  try{await db.collection("notas").doc("n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36)).set(doc);msg(`La disposición quedó guardada como nota ${n}, sin enviar.`,"ok");if(tx)$("#txt-nota").value=""}
+  catch(e){msg("No se pudo guardar la disposición. Vuelve a intentarlo.","mal")}
+}
+async function enviaLote(){
+  const L=lote();if(!db||!L.length)return;
+  const b=$("#g-enviar");b.disabled=true;let mal=0;
+  for(const n of L){try{await db.collection("notas").doc(n.id).update({est:n.alcance==="Todo el canal"?"regla":"abierta",enviada:ahora(),actualizada:ahora()})}catch(e){mal++}}
+  $("#g-estado").innerHTML=mal?`<b>No se enviaron ${mal} de ${L.length}.</b> Vuelve a tocar «Enviar todo a Claude».`:`<b>Enviado.</b> Claude verá ${L.length} ${L.length>1?"cambios":"cambio"} cuando procese la bandeja.`;
+}
+setInterval(()=>guardaBorrador(false),4000);
+addEventListener("pagehide",()=>{try{localStorage.setItem("rev.borrador",JSON.stringify(foto()))}catch(e){}});
+
 /* ---------- arranque ---------- */
 $("#muelle").innerHTML=MUELLE.map(g=>`<div class="grupo"><span>${g[0]}</span><div class="fila">${g[1].map(t=>`<button class="tecla tk" type="button" data-carga="${t[0]}" title="Cargar en tu nota el pedido para ${t[0]}"><i style="background:var(${t[2]})">${t[1]}</i>${t[0]}</button>`).join("")}</div></div>`).join("");
 if(innerWidth<760)$(".cuerpo").classList.add("plegado");
 pintaNav();ruta();pintaCompo();pintaSkill();etiquetaVoz();
 
-function pintaTodo(){pintaNav();pintaArbol();pintaMesa();pintaBandeja();pintaFeed()}
+function pintaTodo(){pintaNav();pintaArbol();pintaMesa();pintaBandeja();pintaFeed();pintaBarra();if(!$("#pg").hidden)pintaPG()}
 function estadoBarra(){
   const a=$("#aviso");a.classList.remove("mal");
   if(!D){return}
@@ -973,27 +1099,30 @@ fetch("datos.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   $("#tot-ep").textContent=D.eps.length+" en total";
   const op=D.eps.map(e=>`<option value="${h(e.id)}">${h(e.t)}</option>`).join("");
   $("#f-ep").innerHTML=`<option value="">Todos</option>`+op;$("#sel-ep").innerHTML=op;$("#sel-ep").value=S.ep;
-  estadoBarra();pintaTodo();pintaPlan();pintaArch();
+  estadoBarra();pintaTodo();pintaPlan();pintaArch();arrancaBorrador();
 }).catch(()=>{$("#aviso").innerHTML="<b>No se pudieron cargar los datos del repositorio.</b> Recarga la página en un momento.";$("#aviso").classList.add("mal");$("#tit-esc").textContent="Sin datos"});
 
 /* base de datos y dictado: se encienden cuando la plataforma responde */
+let dbRespondio=false,borradorArrancado=false;
+function arrancaBorrador(){if(borradorArrancado||!D||!dbRespondio)return;borradorArrancado=true;cargaBorrador()}
 const cl=window.claude;
 if(cl&&cl.use){
   cl.use("db").then(x=>{
     db=x;$("#btn-guardar").disabled=!db;estadoBarra();
-    if(!db){pintaTodo();return}
+    dbRespondio=true;arrancaBorrador();if(!db){pintaTodo();return}
     let primero=false;const reloj=setTimeout(()=>{if(!primero)alertaBarra("Las notas todavía no cargan; puede que la conexión esté lenta.")},10000);
+    db.collection("puntos").orderBy("creado","desc").limit(MAX_PUNTOS).onSnapshot(sn=>{PUNTOS=sn.docs.map(d=>Object.assign({id:d.id},d.data()));if(!$("#pg").hidden)pintaPG()},()=>{});
     db.collection("notas").onSnapshot(snap=>{
       if(!snap.metadata.fromCache){primero=true;clearTimeout(reloj);estadoBarra()}
       NOTAS=snap.docs.map(d=>Object.assign({id:d.id},d.data()));pintaTodo();
     },err=>{clearTimeout(reloj);alertaBarra("Se perdió la conexión con las notas. Recarga la página para volver a verlas.")});
-  }).catch(()=>{db=null;estadoBarra()});
+  }).catch(()=>{db=null;estadoBarra();dbRespondio=true;arrancaBorrador()});
   cl.use("dictation").then(x=>{dict=x;if(!dict){$("#btn-voz").title="En el iPhone o el iPad, usa el micrófono del teclado";return}
     dict.onFinal(({text})=>{const t=$("#txt-nota"),s=String(text||"").trim();if(s)t.value=t.value.trim()?t.value.replace(/\s*$/," ")+s:s;$("#oye").textContent=""});
     dict.onPartial(({text})=>{$("#oye").textContent=text?"Escuchando: "+text:""});
     dict.onState(({state,reason})=>{dictando=state!=="idle";etiquetaVoz();if(state==="idle"){$("#oye").textContent="";if(reason==="not_granted")msg("El dictado está bloqueado para esta página: actívalo en su menú de permisos o usa el micrófono del teclado.","mal");if(reason==="upstream_error")msg("Falló el dictado. Vuelve a intentarlo.","mal")}});
   }).catch(()=>{dict=null});
-}else{$("#btn-guardar").disabled=true}
+}else{$("#btn-guardar").disabled=true;dbRespondio=true}
 }
 </script>
 </body>

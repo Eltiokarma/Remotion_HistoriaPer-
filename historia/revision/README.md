@@ -5,7 +5,8 @@ Ahí lee el guion frase por frase con sus segundos reales y deja notas por escri
 quedan en la base de datos de la página, y Claude las lee desde cualquier sesión.
 
 - Página: https://claude.ai/artifact/EFs3astzo6UAJpAVoZ65Y5 (slug `6b5a0e70-fed0-4ed3-9bdc-c139d6ea05a2`).
-- Base de datos: la colección `notas`.
+- Base de datos: `notas` (las notas), `borradores/actual` (lo que Gerson tiene a medio hacer, guardado solo
+  cada pocos segundos para retomarlo en otro equipo) y `puntos` (los puntos que guarda a mano, se conservan los 20 más recientes).
 - Archivos: `index.html` (la página) y `datos.mjs` (arma `salida/datos.json` desde el repositorio).
   `archivar.mjs` copia las notas a `videos/<episodio>/revision.json`.
 
@@ -19,6 +20,12 @@ se republica:
    `salida/datos.json`. Nunca se republica con `mode: replace` sin mirar antes la lista.
 
 Un episodio nuevo aparece solo: basta con que su carpeta se llame `videos/NNN-nombre`.
+
+## Guardar y enviar
+
+Una nota guardada queda con `est: "lote"`: está en la base de datos, pero Claude no la procesa. El botón
+«Enviar todo a Claude» pasa todo el lote a `abierta`, o a `regla` si su alcance es todo el canal, y le pone
+`enviada`. En el lote entran las notas, las disposiciones de piezas y las frases corregidas.
 
 ## Procesar la bandeja
 
