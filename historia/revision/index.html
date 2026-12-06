@@ -196,6 +196,7 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .escenario .vacio-c{position:absolute;inset:0;display:grid;place-items:center;font-size:13.5px;color:var(--sub);padding:20px;text-align:center;pointer-events:none}
 .guia{position:absolute;pointer-events:none;background:var(--lila)}
 .guia-o{position:absolute;pointer-events:none;z-index:4;opacity:.6}.guia-o.v{width:0;border-left:1px dashed var(--rojo)}.guia-o.h{height:0;border-top:1px dashed var(--rojo)}
+.guia-o.r{border-color:var(--tinta);opacity:.55}
 .guia-o.f{opacity:1;border-style:solid}.guia-o.v.f{border-left-width:2px;margin-left:-.5px}.guia-o.h.f{border-top-width:2px;margin-top:-.5px}
 .guia.v{top:0;bottom:0;width:1px}.guia.h{left:0;right:0;height:1px}.guia.m{background:var(--naranja)}
 .riel-f{position:absolute;inset:0 0 auto;height:9.63%;background:var(--linea);display:grid;place-items:center;font:600 11px var(--f-ui);color:var(--sub);pointer-events:none}
@@ -586,6 +587,7 @@ td:first-child{font-weight:500}
             <button class="tecla chica" data-guia="margenes" aria-pressed="true" type="button">Márgenes</button>
             <button class="tecla chica" data-guia="objetos" aria-pressed="true" type="button" title="Al mover una pieza, las piezas cercanas muestran su eje central y la pieza se pega a él">Ejes de objetos</button>
             <button class="tecla chica" data-guia="iman" aria-pressed="true" type="button">Imán a las guías</button>
+            <button class="tecla chica" data-guia="recto" aria-pressed="false" type="button" title="Arrastrar solo en horizontal o en vertical, y estirar sin deformar. En la computadora, lo mismo manteniendo Mayús o Alt mientras arrastras">Mover recto</button>
             <span class="sub" style="margin-inline:6px 0">Alinear:</span>
             <button class="tecla chica" data-al="izq" type="button">Izquierda</button><button class="tecla chica" data-al="cx" type="button">Centro</button><button class="tecla chica" data-al="der" type="button">Derecha</button>
             <button class="tecla chica" data-al="arr" type="button">Arriba</button><button class="tecla chica" data-al="cy" type="button">Medio</button><button class="tecla chica" data-al="aba" type="button">Abajo</button>
@@ -904,7 +906,7 @@ function imanObjetos(o,x,y){let bx=null,by=null;for(const v of vecinas(Object.as
   if(dx<IMAN_O&&(!bx||dx<bx.d))bx={d:dx,val:v.x+v.w/2-o.w/2};if(dy<IMAN_O&&(!by||dy<by.d))by={d:dy,val:v.y+v.h/2-o.h/2}}
   return [bx?bx.val:null,by?by.val:null]}
 const COLS=["--durazno","--amar","--salvia","--lila","--naranja"];
-let OBJ=[];const C={sel:null,apunta:null,tercios:true,margenes:true,iman:true,objetos:true,guiasO:[],tocado:false,clave:null};
+let OBJ=[];const C={sel:null,apunta:null,tercios:true,margenes:true,iman:true,objetos:true,recto:false,guiasO:[],tocado:false,clave:null};
 const CAPAS=[["texto","Textos"],["dibujo","Dibujos"],["imagen","Imágenes"],["fondo","Fondo"]];
 const L={texto:{bloq:false,ver:true,abierta:true},dibujo:{bloq:false,ver:true,abierta:false},imagen:{bloq:false,ver:true,abierta:false},fondo:{bloq:true,ver:true,abierta:false}};
 const areaEn=z=>Math.max(0,Math.min(1920,z.x+z.w)-Math.max(0,z.x))*Math.max(0,Math.min(1080,z.y+z.h)-Math.max(0,z.y));
@@ -1047,7 +1049,7 @@ function pintaCompo(){
   E.innerHTML=`<div class="riel-f">riel, de 0 a 104 px</div>`
     +(C.tercios?[640,1280].map(x=>`<i class="guia v" style="left:${px(x)}"></i>`).join("")+[360,720].map(y=>`<i class="guia h" style="top:${py(y)}"></i>`).join(""):"")
     +(C.margenes?[96,1824].map(x=>`<i class="guia v m" style="left:${px(x)}"></i>`).join("")+[140,984].map(y=>`<i class="guia h m" style="top:${py(y)}"></i>`).join(""):"")
-    +C.guiasO.map(g=>g.t==="v"?`<i class="guia-o v${g.f?" f":""}" style="left:${px(g.p)};top:${py(g.a)};height:${py(g.b-g.a)}"></i>`:`<i class="guia-o h${g.f?" f":""}" style="top:${py(g.p)};left:${px(g.a)};width:${px(g.b-g.a)}"></i>`).join("")
+    +C.guiasO.map(g=>g.t==="v"?`<i class="guia-o v${g.f?" f":""}${g.r?" r":""}" style="left:${px(g.p)};top:${py(g.a)};height:${py(g.b-g.a)}"></i>`:`<i class="guia-o h${g.f?" f":""}${g.r?" r":""}" style="top:${py(g.p)};left:${px(g.a)};width:${px(g.b-g.a)}"></i>`).join("")
     +(OBJ.length?"":`<p class="vacio-c">${escena()&&escena().cuadros?"En este momento de la escena no hay objetos a la vista.":"Esta escena no tiene cajas medidas."} Puedes agregar piezas con un nombre arriba.</p>`)
     +OBJ.slice().sort((a,b)=>(a.z??0)-(b.z??0)).map(pieza).join("")
     +rot(OBJ.find(o=>o.id===C.sel),"")+(C.apunta&&C.apunta!==C.sel?rot(OBJ.find(o=>o.id===C.apunta),"apunta"):"");
@@ -1071,7 +1073,7 @@ function pintaCompo(){
     +li(!R.pares.length,R.pares.length?`Entre «${h(R.pares[0][0].n)}» y «${h(R.pares[0][1].n)}» hay menos de 24 px de aire.`:"Lo que moviste tiene al menos 24 px de aire con sus vecinos.")
     +li(!R.sinLinea.length,R.sinLinea.length?`El borde izquierdo o el centro de ${nom(R.sinLinea)} no cae en ninguna línea de la rejilla.`:"Lo que moviste cae en una línea de la rejilla."):`<li><span></span><span>Las reglas de composición se revisan en lo que muevas o agregues.</span></li>`;
   const cq=cuadroActual(),xq=escena();
-  $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(tKF())}</b>${xq.frases&&!S.rango&&S.t==null&&S.sel!=null?`, al empezar la frase ${S.sel+1}`:""}: siguen al cabezal de la línea de tiempo. Mover, estirar o alinear una pieza deja un keyframe suyo en ese segundo, y entre un keyframe y el siguiente la pieza va en línea recta. Están medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Toca una pieza o su fila para ver su nombre completo. Con el candado bloqueas una capa o una pieza, y con el ojo la escondes; el fondo y el riel empiezan bloqueados. Lo que muevas queda en naranja, con su lugar de antes punteado. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
+  $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(tKF())}</b>${xq.frases&&!S.rango&&S.t==null&&S.sel!=null?`, al empezar la frase ${S.sel+1}`:""}: siguen al cabezal de la línea de tiempo. Mover, estirar o alinear una pieza deja un keyframe suyo en ese segundo, y entre un keyframe y el siguiente la pieza va en línea recta. Están medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Toca una pieza o su fila para ver su nombre completo. Con el candado bloqueas una capa o una pieza, y con el ojo la escondes; el fondo y el riel empiezan bloqueados. Lo que muevas queda en naranja, con su lugar de antes punteado. Con Mayús o Alt (o «Mover recto») la pieza va solo en horizontal o en vertical, y al estirarla conserva su proporción. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
   $("#con-disp").setAttribute("aria-pressed",S.conDisp);$("#con-disp").disabled=$("#disp-guardar").disabled=!(OBJ.length||tocado());
   pintaPistas();pintaBarra();
 }
@@ -1204,11 +1206,21 @@ $("#escenario").addEventListener("pointermove",ev=>{if(!arr){if(ev.pointerType!=
   if(arr.toque){if(Math.hypot(ev.clientX-arr.dx,ev.clientY-arr.dy)>8)arr.movio=true;return}
   if(!arr.movio&&Math.hypot(ev.clientX-arr.dx,ev.clientY-arr.dy)<3)return;
   if(!arr.movio){arr.movio=true;memoria(arr.foto)}
-  if(arr.m){o.w=Math.round(Math.max(20,Math.min(1920-o.x,arr.w0+(ev.clientX-arr.dx)*arr.k)));o.h=Math.round(Math.max(12,Math.min(1080-o.y,arr.h0+(ev.clientY-arr.dy)*arr.k)));fija(o);pintaCompo();return}
-  let x=arr.x0+(ev.clientX-arr.dx)*arr.k,y=arr.y0+(ev.clientY-arr.dy)*arr.k;
-  const [ox,oy]=C.objetos?imanObjetos(o,x,y):[null,null];if(ox!=null)x=ox;if(oy!=null)y=oy;
-  if(C.iman){const im=(v,t,G)=>{for(const g of G)for(const d of [0,t/2,t])if(Math.abs(v+d-g)<18)return g-d;return v};if(ox==null)x=im(x,o.w,GX);if(oy==null)y=im(y,o.h,GY)}
-  o.x=Math.round(Math.max(0,Math.min(1920-o.w,x)));o.y=Math.round(Math.max(0,Math.min(1080-o.h,y)));fija(o);C.guiasO=C.objetos?ejes(o):[];pintaCompo();if(S.pieza===o.id)pintaPieza()});
+  // Recto: con «Mover recto», o manteniendo Mayús o Alt, como en los programas de diseño. Al mover, la pieza va solo por el
+  // eje en que más se arrastró (el otro queda como estaba); al estirar, conserva su proporción.
+  const recto=C.recto||ev.shiftKey||ev.altKey;
+  if(arr.m){let w=arr.w0+(ev.clientX-arr.dx)*arr.k,hh=arr.h0+(ev.clientY-arr.dy)*arr.k;
+    if(recto){const f=Math.max(w/arr.w0,hh/arr.h0,20/arr.w0,12/arr.h0),fm=Math.min((1920-o.x)/arr.w0,(1080-o.y)/arr.h0);const g=Math.min(f,fm);w=arr.w0*g;hh=arr.h0*g}
+    o.w=Math.round(Math.max(20,Math.min(1920-o.x,w)));o.h=Math.round(Math.max(12,Math.min(1080-o.y,hh)));fija(o);pintaCompo();return}
+  const ddx=ev.clientX-arr.dx,ddy=ev.clientY-arr.dy,eje=recto?(Math.abs(ddx)>=Math.abs(ddy)?"h":"v"):null;
+  let x=arr.x0+(eje==="v"?0:ddx)*arr.k,y=arr.y0+(eje==="h"?0:ddy)*arr.k;
+  let [ox,oy]=C.objetos?imanObjetos(o,x,y):[null,null];if(eje==="h")oy=null;if(eje==="v")ox=null;if(ox!=null)x=ox;if(oy!=null)y=oy;
+  if(C.iman){const im=(v,t,G)=>{for(const g of G)for(const d of [0,t/2,t])if(Math.abs(v+d-g)<18)return g-d;return v};if(ox==null&&eje!=="v")x=im(x,o.w,GX);if(oy==null&&eje!=="h")y=im(y,o.h,GY)}
+  o.x=Math.round(Math.max(0,Math.min(1920-o.w,x)));o.y=Math.round(Math.max(0,Math.min(1080-o.h,y)));fija(o);
+  C.guiasO=(C.objetos?ejes(o):[]).filter(g=>!eje||g.t!==eje);
+  // La línea del recorrido recto, por el centro de donde estaba la pieza.
+  if(eje==="h")C.guiasO.push({t:"h",p:arr.y0+arr.h0/2,a:0,b:1920,f:false,r:true});if(eje==="v")C.guiasO.push({t:"v",p:arr.x0+arr.w0/2,a:0,b:1080,f:false,r:true});
+  pintaCompo();if(S.pieza===o.id)pintaPieza()});
 const suelta=ev=>{if(!arr)return;const a=arr;arr=null;if(C.guiasO.length){C.guiasO=[];pintaCompo()}
   // Toque en el celular: si el dedo no se movió, elige la pieza tocada o suelta la elegida; si se movió, fue un desplazamiento de la página.
   if(a.toque){if(ev&&ev.type==="pointerup"&&!a.movio){if(a.o){C.sel=a.o.id;L[a.o.capa].abierta=true;pintaCompo();muestraFila(a.o.id);ultClic={id:a.o.id,t:Date.now()}}else if(C.sel){C.sel=null;pintaCompo();ultClic={}}}return}
