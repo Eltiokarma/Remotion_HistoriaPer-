@@ -3732,9 +3732,7 @@
       },
       "bloqueo": null,
       "evidencia": [
-        "historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md",
-        "historia/out/ep3-a2/hojaA.jpg",
-        "historia/out/ep3-a2/hojaB.jpg"
+        "historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md"
       ],
       "tiempo": {
         "humano_min": null,
@@ -3742,7 +3740,7 @@
         "render_s": null,
         "maquina": "contenedor"
       },
-      "nota": "Decisiones de Gerson pendientes aplicadas de forma provisional (ver el informe). Sin video completo renderizado."
+      "nota": "Decisiones de Gerson pendientes aplicadas de forma provisional (ver el informe). Sin video completo renderizado. Las hojas de contactos (historia/out/ep3-a2/hojaA.jpg y hojaB.jpg) quedaron fuera de git, en out/."
     },
     {
       "id": "e3-sonido-montaje",
