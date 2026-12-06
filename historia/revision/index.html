@@ -222,6 +222,9 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .pz-res{position:relative;height:12px;cursor:pointer}
 .pz-res i{position:absolute;top:2px;bottom:2px;border-radius:3px;opacity:.55;pointer-events:none}
 .pz-res i.texto{background:var(--amar)}.pz-res i.dibujo{background:var(--lila)}.pz-res i.imagen{background:var(--durazno)}
+.pz-nav{display:inline-flex;align-items:center;gap:6px}.pz-nav .tecla{min-width:34px;justify-content:center}.pz-nav .ico{width:16px;height:16px}
+.pz-solo{display:inline-flex;align-items:center;gap:4px;font:600 12px var(--f-ui);color:var(--sub);cursor:pointer}.pz-solo input{accent-color:var(--tinta)}
+.pz-evento{font:500 12px var(--f-ui);color:var(--tinta);max-width:360px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pz-zoom{display:inline-flex;align-items:center;gap:6px;font:600 12px var(--f-ui);color:var(--sub)}
 .pz-zoom input{width:150px;accent-color:var(--tinta)}
 .pz-zoom .tecla{min-width:28px;justify-content:center}
@@ -587,6 +590,7 @@ td:first-child{font-weight:500}
           <div class="pistas" id="pistas">
             <div class="pistas-cab"><b>Pistas de los objetos</b><span>Por capas. Cada barra va de la entrada a la salida del objeto; rombo gris: keyframe medido; naranja: tuyo. Acerca el mouse a un rombo para ver qué hace. La regla de arriba mueve el cabezal; el zoom llega a ver fotograma por fotograma (30 por segundo).</span>
               <span class="pz-zoom"><button class="tecla chica" id="pz-menos" type="button" aria-label="Alejar">−</button><input type="range" id="pz-zoom" min="0" max="100" step="1" value="0" aria-label="Zoom de las pistas"><button class="tecla chica" id="pz-mas" type="button" aria-label="Acercar">+</button><button class="tecla chica" id="pz-todo" type="button">Ver toda</button></span>
+              <span class="pz-nav"><button class="tecla chica" id="pz-ant" type="button" aria-label="Keyframe, entrada o salida anterior" title="Anterior: keyframe, entrada o salida de cualquier objeto"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 9 12l9 6zM6 6v12"/></svg></button><button class="tecla chica" id="pz-sig" type="button" aria-label="Keyframe, entrada o salida siguiente" title="Siguiente: keyframe, entrada o salida de cualquier objeto"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 9 6-9 6zM18 6v12"/></svg></button><label class="pz-solo"><input type="checkbox" id="pz-solo"> Solo la elegida</label><span class="pz-evento" id="pz-evento" aria-live="polite"></span></span>
               <button class="tecla chica" id="kf-del" type="button" disabled>Quitar el keyframe elegido</button></div>
             <div class="pz-vista" id="pz-vista"></div>
             <div class="pz-tip" id="pz-tip" role="tooltip" hidden></div>
@@ -1082,7 +1086,23 @@ function pintaPistas(){
   C.pzTUlt=t;pintaRegla();
   const ii=$("#pz-zoom");if(document.activeElement!==ii)ii.value=C.pzZoom;
   const kfOk=C.kfSel&&(E.nuevas.find(z=>z.id===C.kfSel.id)||{kf:(E.p[C.kfSel.id]||{}).kf||[]}).kf.some(k=>Math.abs(k.t-C.kfSel.t)<.05);
-  $("#kf-del").disabled=!kfOk}
+  $("#kf-del").disabled=!kfOk;pintaEvento()}
+// Los momentos a los que saltan «anterior» y «siguiente»: entradas, salidas (su último fotograma visible) y los rombos de
+// todos los objetos, por fotograma. Cada uno dice qué pasa ahí y de qué pieza.
+function eventosPz(){const e=ep(S.ep),x=escena();if(!e||!x)return [];const {P}=pistasDe(e,x),E=edEsc(),M=new Map(),fin=dur();
+  const add=(t,txt,id)=>{if(t<0||t>fin+1e-6)return;const f=fotog(t);if(!M.has(f))M.set(f,[]);M.get(f).push({txt,id})};
+  const filas=[...P.filter(p=>p.capa!=="fondo"&&!p.riel).map(p=>({p,v:E.p[p.id]||{},nueva:false})),...E.nuevas.map(p=>({p,v:p,nueva:true}))];
+  const solo=$("#pz-solo").checked&&C.sel;
+  for(const {p,v,nueva} of filas){if(v.quitada||(solo&&p.id!==C.sel))continue;const d=nueva?p.desde:(v.desde??p.desde),ha=nueva?p.hasta:(v.hasta??p.hasta),n=`«${p.n}»`,g=(nueva?p.kf:v.kf)||[];
+    add(d,`entra ${n}`,p.id);add(Math.max(d,ha-1/FPS),`sale ${n}`,p.id);
+    if(!nueva)for(const z of p.cambios)if(!g.some(k=>Math.abs(k.t-z)<.05)&&z>d+1e-6&&z<ha-1e-6)add(z,`keyframe medido de ${n}`,p.id);
+    for(const k of g)if(k.t>d+1e-6&&k.t<ha-1e-6)add(k.t,`tu keyframe de ${n}`,p.id)}
+  return [...M.entries()].sort((a,b)=>a[0]-b[0])}
+function pzSalta(dir){const ev=eventosPz(),f=fotog(tKF()),q=dir>0?ev.find(([k])=>k>f):[...ev].reverse().find(([k])=>k<f);
+  if(!q){$("#pz-evento").textContent=$("#pz-solo").checked&&!C.sel?"Elige una pieza para recorrer solo sus momentos.":dir>0?"No hay nada más después.":"No hay nada antes.";return}
+  C.sel=q[1][0].id;C.kfSel=null;ponMomento(q[0]/FPS);cargaEscenaCompo();pintaCompo()}
+function pintaEvento(){const el=$("#pz-evento");if(!el)return;const f=fotog(tKF()),q=eventosPz().find(([k])=>k===f);
+  el.textContent=q?`${tc(f/FPS)}: ${q[1].map(z=>z.txt).slice(0,3).join(", ")}${q[1].length>3?` y ${q[1].length-3} más`:""}`:"";el.title=q?q[1].map(z=>z.txt).join("\n"):""}
 // La regla: solo las marcas que se ven (con zoom puede haber miles de fotogramas).
 function pintaRegla(){const rg=$("#pz-regla");if(!rg)return;const v=$("#pz-vista"),W=rg.offsetWidth||1,D_=pzDur(),pxs=W/D_,t=tKF();
   const PASOS=[1/FPS,2/FPS,5/FPS,10/FPS,15/FPS,1,2,5,10,15,30,60,120],may=PASOS.find(q=>q*pxs>=70)||120,men=[...PASOS].reverse().find(q=>q<may&&q*pxs>=7&&Math.abs(may/q-Math.round(may/q))<1e-6);
@@ -1163,7 +1183,7 @@ $("#pistas").addEventListener("pointermove",ev=>{if(!pzArr)return;const f=pistaV
   if(pzArr.campo==="desde")t=Math.min(t,f.ha-.1);else t=Math.max(t,f.d+.1);
   const E=edEsc(true),v=f.nueva?E.nuevas.find(z=>z.id===pzArr.id):(E.p[pzArr.id]||(E.p[pzArr.id]={}));v[pzArr.campo]=t;
   cargaEscenaCompo();pintaCompo()});
-const sueltaPz=()=>{if(pzArr){pzArr=null;pintaCompo()}if(pzReg){pzReg=false;pintaCompo()}};
+const sueltaPz=()=>{if(pzArr){const a=pzArr;pzArr=null;if(!a.movio){const f=pistaVista(a.id);if(f){C.sel=a.id;ponMomento(a.campo==="desde"?f.d:Math.max(f.d,f.ha-1/FPS))}}pintaCompo()}if(pzReg){pzReg=false;pintaCompo()}};
 // La regla de las pistas (y el resumen de una capa plegada): tocar o arrastrar mueve el cabezal, al fotograma.
 var pzReg=false;
 const tRegla=(ev,el)=>{const r=el.getBoundingClientRect();return Math.round(Math.max(0,Math.min(1,(ev.clientX-r.left)/r.width))*pzDur()*FPS)/FPS};
@@ -1175,6 +1195,7 @@ function pzZoom(z,anclaX){const v=$("#pz-vista"),{D_,pxs}=pzEscala(),W0=Math.max
   const off=anclaX!=null?anclaX:(xc>=0&&xc<=v.clientWidth?xc:v.clientWidth/2),ta=(v.scrollLeft+off)*D_/W0;
   C.pzZoom=Math.max(0,Math.min(100,Math.round(z)));guarda("pzZoom",C.pzZoom);pintaPistas();const W1=($("#pz-regla")||{}).offsetWidth||W0;v.scrollLeft=Math.max(0,ta*W1/D_-off);pintaRegla()}
 $("#pz-zoom").addEventListener("input",ev=>pzZoom(+ev.target.value));
+$("#pz-solo").addEventListener("change",pintaEvento);
 $("#pz-vista").addEventListener("wheel",ev=>{if(!ev.ctrlKey&&!ev.metaKey)return;ev.preventDefault();const rg=$("#pz-regla");if(!rg)return;
   pzZoom(C.pzZoom+(ev.deltaY<0?6:-6),ev.clientX-rg.getBoundingClientRect().left-$("#pz-vista").scrollLeft)},{passive:false});
 {let q=0;$("#pz-vista").addEventListener("scroll",()=>{tipOculta();if(q)return;q=requestAnimationFrame(()=>{q=0;pintaRegla()})})}
@@ -1376,6 +1397,7 @@ document.addEventListener("click",ev=>{
     if(o.nueva)E.nuevas=E.nuevas.filter(z=>z.id!==o.id);else(E.p[o.id]||(E.p[o.id]={})).quitada=true;
     if(S.pieza===o.id)S.pieza=null;C.sel=null;C.kfSel=null;cargaEscenaCompo();pintaCompo();pintaPieza();return}
   const cp1=t.closest("[data-pz-capa]");if(cp1){const k=cp1.dataset.pzCapa;C.pzPleg[k]=!C.pzPleg[k];guarda("pzPleg",C.pzPleg);pintaPistas();return}
+  if(t.closest("#pz-ant")){pzSalta(-1);return}if(t.closest("#pz-sig")){pzSalta(1);return}
   if(t.closest("#pz-menos")){pzZoom(C.pzZoom-10);return}if(t.closest("#pz-mas")){pzZoom(C.pzZoom+10);return}if(t.closest("#pz-todo")){pzZoom(0);return}
   if(t.closest("#kf-del")){const k=C.kfSel;if(!k)return;const E=edEsc(),v=E.nuevas.find(z=>z.id===k.id)||E.p[k.id];if(!v||!v.kf)return;
     if(E.nuevas.includes(v)&&v.kf.length<2){msg("Una pieza nueva necesita al menos un keyframe: para sacarla, usa «Quitar la elegida».","info");return}

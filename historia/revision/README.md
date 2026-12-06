@@ -43,7 +43,10 @@ el movimiento cambia; una deriva lenta en línea recta no deja rombos. Entre dos
   la barra de desplazamiento, y la vista sigue al cabezal cuando sale de ella. «Ver toda» vuelve a la escena entera.
 - Al acercar el mouse a un rombo (en el celular, al tocarlo) un recuadro dice qué hace: si es medido o tuyo, su
   segundo y fotograma, dónde está y qué cambia desde el keyframe anterior. Las asas y las barras también se explican.
-- Arrastrar un extremo de la barra cambia la entrada o la salida. Un clic en el carril lleva el cabezal a ese
+- Los botones de anterior y siguiente del panel saltan al keyframe, la entrada o la salida más cercana de cualquier
+  objeto (la salida es su último fotograma visible) y eligen esa pieza; al lado se lee qué pasa en ese fotograma. Con
+  «Solo la elegida» recorren solo los momentos de la pieza elegida. El cabezal del editor de escena se mueve con ellos.
+- Arrastrar un extremo de la barra cambia la entrada o la salida; un clic en él, sin arrastrar, lleva el cabezal ahí. Un clic en el carril lleva el cabezal a ese
   segundo; un clic en un rombo, a su keyframe. «Quitar el keyframe elegido» borra uno naranja.
 - Los botones lilas «◂ ESC N» y «ESC N ▸» marcan la continuidad: el objeto viene de la escena anterior (estaba en su
   último momento, con el mismo tipo y nombre, a menos de 80 px) o sigue en la siguiente. Llevan a esa escena. Las
