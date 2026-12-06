@@ -502,6 +502,7 @@ td:first-child{font-weight:500}
             <button class="tecla chica on" id="pieza-add" type="button">Agregar pieza</button>
             <button class="tecla chica" id="pieza-del" type="button">Quitar la elegida</button>
             <button class="tecla chica" id="compo-recarga" type="button">Volver a cargar la escena</button>
+            <button class="tecla chica" id="h-deshacer" type="button" disabled title="Ctrl+Z">Deshacer</button><button class="tecla chica" id="h-rehacer" type="button" disabled title="Ctrl+Y">Rehacer</button>
           </div>
           <div class="compo-herr" role="toolbar" aria-label="Guías y alineación">
             <button class="tecla chica" data-guia="tercios" aria-pressed="true" type="button">Tercios</button>
@@ -812,7 +813,7 @@ function maqueta(c){if(!c)return"";const pc=(v,b)=>(v/b*100).toFixed(2)+"%";
 function cargaEscenaCompo(forzar){
   const c=cuadroActual(),clave=S.ep+"|"+S.esc+"|"+(c?c.t:"");
   if(!forzar&&(C.tocado||C.clave===clave))return;
-  C.clave=clave;C.tocado=false;C.sel=null;C.apunta=null;S.pieza=null;
+  C.clave=clave;C.tocado=false;C.sel=null;C.apunta=null;S.pieza=null;if(!forzar){HIST.atras=[];HIST.adelante=[];botonesHist()}
   OBJ=c?c.cajas.map((z,i)=>{const x=Math.max(0,z.x),y=Math.max(0,z.y),w=Math.min(1920,z.x+z.w)-x,hh=Math.min(1080,z.y+z.h)-y;
     return w<10||hh<10?null:{id:"e"+i,n:z.n,k:z.k,capa:capaDe(z),z:z.z??i,x,y,w,h:hh,ox:x,oy:y,ow:w,oh:hh,bloq:esRiel(z)}}).filter(Boolean):[];
 }
@@ -866,22 +867,45 @@ function pintaCompo(){
 function pintaPieza(){const o=OBJ.find(z=>z.id===S.pieza),p=$("#pieza");p.hidden=!o;if(o)p.innerHTML=`La nota también apunta a la pieza <b>«${h(o.n)}»</b>, en x <b class="tn">${Math.round(o.x)}</b> e y <b class="tn">${Math.round(o.y)}</b> del cuadro. <button class="plegar" data-quita="1" type="button">Quitar la pieza</button>`}
 function anotaPieza(id){const o=OBJ.find(z=>z.id===id);if(!o)return;C.sel=id;S.pieza=id;pintaCompo();pintaPieza();ponChip("ch-tipo","Visual");pintaSkill();
   const tx=$("#txt-nota");if(!tx.value.trim())tx.value=`Sobre la pieza «${o.n}»: `;$("#caja-nota").open=true;tx.focus();tx.setSelectionRange(tx.value.length,tx.value.length)}
-let arr=null,ult={};
+/* deshacer y rehacer: cada cambio guarda antes una foto de las piezas y de las capas */
+const HIST={atras:[],adelante:[]};
+const fotoCompo=()=>JSON.stringify({OBJ,L,tocado:C.tocado,sel:C.sel});
+function memoria(f){HIST.atras.push(f||fotoCompo());if(HIST.atras.length>100)HIST.atras.shift();HIST.adelante=[];botonesHist()}
+function vuelve(de,a){if(!de.length)return;a.push(fotoCompo());const z=JSON.parse(de.pop());OBJ=z.OBJ;Object.keys(L).forEach(k=>Object.assign(L[k],z.L[k]));C.tocado=z.tocado;C.sel=OBJ.some(o=>o.id===z.sel)?z.sel:null;arr=null;pintaCompo();pintaPieza();botonesHist()}
+const deshacer=()=>vuelve(HIST.atras,HIST.adelante),rehacer=()=>vuelve(HIST.adelante,HIST.atras);
+function botonesHist(){const d=$("#h-deshacer"),r=$("#h-rehacer");if(d)d.disabled=!HIST.atras.length;if(r)r.disabled=!HIST.adelante.length}
+let arr=null,ultClic={};
+// Un clic elige; arrastrar mueve; dos clics seguidos sin mover la pieza la amarran a la nota.
 $("#escenario").addEventListener("pointerdown",ev=>{const el=ev.target.closest("[data-obj]");if(!el){if(C.sel){C.sel=null;pintaCompo()}return}const o=OBJ.find(z=>z.id===el.dataset.obj),r=$("#escenario").getBoundingClientRect();
-  if(ev.target.classList.contains("asa")){C.sel=o.id;arr={o,m:1,k:1920/r.width,dx:ev.clientX,dy:ev.clientY,w0:o.w,h0:o.h};$("#escenario").setPointerCapture(ev.pointerId);ev.preventDefault();return}
-  const t=Date.now();if(ult.id===o.id&&t-ult.t<420){ult={};arr=null;anotaPieza(o.id);ev.preventDefault();return}ult={id:o.id,t};
-  C.sel=o.id;L[o.capa].abierta=true;arr={o,k:1920/r.width,dx:ev.clientX,dy:ev.clientY,x0:o.x,y0:o.y};$("#escenario").setPointerCapture(ev.pointerId);pintaCompo();ev.preventDefault();
+  if(!o||bloqueada(o))return;
+  const base={o,k:1920/r.width,dx:ev.clientX,dy:ev.clientY,x0:o.x,y0:o.y,w0:o.w,h0:o.h,foto:fotoCompo(),movio:false};
+  arr=ev.target.classList.contains("asa")?Object.assign(base,{m:1}):base;
+  C.sel=o.id;L[o.capa].abierta=true;try{$("#escenario").setPointerCapture(ev.pointerId)}catch(e){}pintaCompo();ev.preventDefault();
   const fi=document.querySelector(`[data-fila="${o.id}"]`);if(fi)fi.scrollIntoView({block:"nearest"})});
 $("#escenario").addEventListener("pointermove",ev=>{if(!arr){if(ev.pointerType!=="mouse")return;const el=ev.target.closest&&ev.target.closest("[data-obj]"),id=el?el.dataset.obj:null;if(id!==C.apunta){C.apunta=id;pintaCompo()}return}const o=arr.o;
+  if(!arr.movio&&Math.hypot(ev.clientX-arr.dx,ev.clientY-arr.dy)<3)return;
+  if(!arr.movio){arr.movio=true;memoria(arr.foto)}
   C.tocado=true;
   if(arr.m){o.w=Math.round(Math.max(20,Math.min(1920-o.x,arr.w0+(ev.clientX-arr.dx)*arr.k)));o.h=Math.round(Math.max(12,Math.min(1080-o.y,arr.h0+(ev.clientY-arr.dy)*arr.k)));pintaCompo();return}
   let x=arr.x0+(ev.clientX-arr.dx)*arr.k,y=arr.y0+(ev.clientY-arr.dy)*arr.k;
   if(C.iman){const im=(v,t,G)=>{for(const g of G)for(const d of [0,t/2,t])if(Math.abs(v+d-g)<18)return g-d;return v};x=im(x,o.w,GX);y=im(y,o.h,GY)}
   o.x=Math.round(Math.max(0,Math.min(1920-o.w,x)));o.y=Math.round(Math.max(0,Math.min(1080-o.h,y)));pintaCompo();if(S.pieza===o.id)pintaPieza()});
-const suelta=()=>{arr=null};$("#escenario").addEventListener("pointerup",suelta);$("#escenario").addEventListener("pointercancel",suelta);
+const suelta=ev=>{if(!arr)return;const a=arr;arr=null;
+  if(ev&&ev.type==="pointerup"&&!a.movio&&!a.m){const t=Date.now();if(ultClic.id===a.o.id&&t-ultClic.t<450){ultClic={};anotaPieza(a.o.id);return}ultClic={id:a.o.id,t}}else ultClic={}};
+$("#escenario").addEventListener("pointerup",suelta);$("#escenario").addEventListener("pointercancel",suelta);
 $("#escenario").addEventListener("pointerleave",()=>{if(!arr&&C.apunta){C.apunta=null;pintaCompo()}});
 if(window.ResizeObserver)new ResizeObserver(()=>{if(!arr)pintaCompo()}).observe($("#escenario"));
-function agregaPieza(){const n=$("#pieza-nom").value.trim();if(!n){$("#pieza-nom").focus();return}
+// Teclado: Ctrl+Z deshace, Ctrl+Y o Ctrl+Mayús+Z rehace, y las flechas mueven la pieza elegida (con Mayús, de a 10 px).
+document.addEventListener("keydown",ev=>{
+  if(ev.target.closest&&ev.target.closest("input,textarea,select,[contenteditable]"))return;
+  const mod=ev.ctrlKey||ev.metaKey,k=ev.key.toLowerCase();
+  if(mod&&k==="z"&&!ev.shiftKey){ev.preventDefault();deshacer();return}
+  if(mod&&(k==="y"||(k==="z"&&ev.shiftKey))){ev.preventDefault();rehacer();return}
+  const o=OBJ.find(z=>z.id===C.sel);if(!o||bloqueada(o))return;
+  const d={arrowleft:[-1,0],arrowright:[1,0],arrowup:[0,-1],arrowdown:[0,1]}[k];if(!d||!$("#escenario").offsetParent)return;
+  ev.preventDefault();memoria();const p=ev.shiftKey?10:1;C.tocado=true;
+  o.x=Math.max(0,Math.min(1920-o.w,o.x+d[0]*p));o.y=Math.max(0,Math.min(1080-o.h,o.y+d[1]*p));pintaCompo();if(S.pieza===o.id)pintaPieza()});
+function agregaPieza(){const n=$("#pieza-nom").value.trim();if(!n){$("#pieza-nom").focus();return}memoria();
   const i=OBJ.length,o={id:"p"+Date.now().toString(36),n:n.slice(0,60),capa:"imagen",k:"imagen",z:1e6+i,bloq:false,x:[640,96,1280,640,96][i%5],y:[360,360,360,720,720][i%5],w:520,h:180};
   if(o.x+o.w>1824)o.x=1824-o.w;OBJ.push(o);C.tocado=true;C.sel=o.id;$("#pieza-nom").value="";pintaCompo()}
 
@@ -1041,16 +1065,16 @@ document.addEventListener("click",ev=>{
   if(t.closest("#pieza-add")){agregaPieza();return}
   const ab1=t.closest("[data-abre]");if(ab1){const l=L[ab1.dataset.abre];l.abierta=!l.abierta;pintaCompo();return}
   const vr1=t.closest("[data-ver]");if(vr1){const l=L[vr1.dataset.ver];l.ver=!l.ver;pintaCompo();return}
-  const cd1=t.closest("[data-cand]");if(cd1){const l=L[cd1.dataset.cand];l.bloq=!l.bloq;if(OBJ.some(o=>o.id===C.sel&&bloqueada(o)))C.sel=null;pintaCompo();return}
-  const co1=t.closest("[data-cando]");if(co1){const o=OBJ.find(z=>z.id===co1.dataset.cando);if(o){o.bloq=!o.bloq;C.tocado=true;if(o.bloq&&C.sel===o.id)C.sel=null}pintaCompo();return}
+  const cd1=t.closest("[data-cand]");if(cd1){memoria();const l=L[cd1.dataset.cand];l.bloq=!l.bloq;if(OBJ.some(o=>o.id===C.sel&&bloqueada(o)))C.sel=null;pintaCompo();return}
+  const co1=t.closest("[data-cando]");if(co1){memoria();const o=OBJ.find(z=>z.id===co1.dataset.cando);if(o){o.bloq=!o.bloq;C.tocado=true;if(o.bloq&&C.sel===o.id)C.sel=null}pintaCompo();return}
   const fi1=t.closest("[data-fila]");if(fi1){C.sel=fi1.dataset.fila;pintaCompo();return}
-  if(t.closest("#compo-recarga")){cargaEscenaCompo(true);pintaCompo();pintaPieza();return}
-  if(t.closest("#pieza-del")){C.tocado=true;OBJ=OBJ.filter(o=>o.id!==C.sel);if(S.pieza===C.sel)S.pieza=null;C.sel=OBJ[0]?OBJ[0].id:null;pintaCompo();pintaPieza();return}
+  if(t.closest("#compo-recarga")){memoria();cargaEscenaCompo(true);pintaCompo();pintaPieza();return}
+  if(t.closest("#pieza-del")){const o=OBJ.find(z=>z.id===C.sel);if(!o||bloqueada(o))return;memoria();C.tocado=true;OBJ=OBJ.filter(z=>z!==o);if(S.pieza===o.id)S.pieza=null;C.sel=null;pintaCompo();pintaPieza();return}
   if(t.closest("[data-anota]")){if(C.sel)anotaPieza(C.sel);return}
   if(t.closest("#con-disp")){S.conDisp=!S.conDisp;pintaCompo();return}
   if(t.closest("[data-quita]")){S.pieza=null;pintaPieza();return}
   const gu=t.closest("[data-guia]");if(gu){C[gu.dataset.guia]=!C[gu.dataset.guia];gu.setAttribute("aria-pressed",C[gu.dataset.guia]);pintaCompo();return}
-  const al=t.closest("[data-al]");if(al){const o=OBJ.find(z=>z.id===C.sel);if(!o)return;const k=al.dataset.al;C.tocado=true;if(k==="izq")o.x=96;if(k==="cx")o.x=960-o.w/2;if(k==="der")o.x=1824-o.w;if(k==="arr")o.y=140;if(k==="cy")o.y=540-o.h/2;if(k==="aba")o.y=984-o.h;pintaCompo();if(S.pieza===o.id)pintaPieza();return}
+  const al=t.closest("[data-al]");if(al){const o=OBJ.find(z=>z.id===C.sel);if(!o||bloqueada(o))return;memoria();const k=al.dataset.al;C.tocado=true;if(k==="izq")o.x=96;if(k==="cx")o.x=960-o.w/2;if(k==="der")o.x=1824-o.w;if(k==="arr")o.y=140;if(k==="cy")o.y=540-o.h/2;if(k==="aba")o.y=984-o.h;pintaCompo();if(S.pieza===o.id)pintaPieza();return}
   const pw=t.closest("[data-w]");if(pw){const i=+pw.dataset.w;S.pal.has(i)?S.pal.delete(i):S.pal.add(i);pw.setAttribute("aria-pressed",S.pal.has(i));pintaAncla();return}
   const md=t.closest("[data-med]");if(md){S.med=md.dataset.med;pintaMesa();return}
   if(t.closest("#t-play")){const a=asegúrateAudio();if(!a)return;if(a.paused){const x=escena();if(x.frases&&S.sel!=null&&Math.abs(a.currentTime-x.frases[S.sel][1])>1)irA(x.frases[S.sel][1]);a.play().catch(()=>msg("El navegador no dejó reproducir la voz. Toca play otra vez.","info"))}else a.pause();return}
@@ -1068,6 +1092,8 @@ document.addEventListener("click",ev=>{
   const nd=t.closest("[data-nodo]");if(nd){S.nodo=nd.dataset.nodo;pintaRamas();return}
   const ch=t.closest(".chips button");if(ch){[...ch.parentElement.querySelectorAll("button")].forEach(z=>z.setAttribute("aria-pressed",z===ch));if(ch.closest("#ch-tipo"))S.pide=null;pintaSkill();return}
   if(t.closest("#h-ant,#h-sig")){const e=ep(S.ep);if(!e||!e.e.length)return;let i=e.e.findIndex(x=>x.id===S.esc)+(t.closest("#h-sig")?1:-1);i=Math.max(0,Math.min(e.e.length-1,i));eligeEscena(S.ep,e.e[i].id);return}
+  if(t.closest("#h-deshacer")){deshacer();return}
+  if(t.closest("#h-rehacer")){rehacer();return}
   if(t.closest("#h-letra")){S.grande=!S.grande;recuerda();pintaMesa();return}
   if(t.closest("#btn-guardar")){guardarNota();return}
   if(t.closest("#disp-guardar")){guardaDisposicion();return}
