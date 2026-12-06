@@ -884,7 +884,8 @@ $("#escenario").addEventListener("pointerdown",ev=>{const el=ev.target.closest("
   const base={o,k:1920/r.width,dx:ev.clientX,dy:ev.clientY,x0:o.x,y0:o.y,w0:o.w,h0:o.h,foto:fotoCompo(),movio:false};
   arr=ev.target.classList.contains("asa")?Object.assign(base,{m:1}):base;
   C.sel=o.id;L[o.capa].abierta=true;try{$("#escenario").setPointerCapture(ev.pointerId)}catch(e){}pintaCompo();ev.preventDefault();
-  const fi=document.querySelector(`[data-fila="${o.id}"]`);if(fi)fi.scrollIntoView({block:"nearest"})});
+  // La fila se muestra desplazando solo la lista de capas: scrollIntoView movía también la página y, en la tableta, el escenario se corría bajo el dedo.
+  const fi=document.querySelector(`[data-fila="${o.id}"]`);if(fi){const l=$("#capas"),a=fi.getBoundingClientRect(),b=l.getBoundingClientRect();if(a.top<b.top)l.scrollTop-=b.top-a.top;else if(a.bottom>b.bottom)l.scrollTop+=a.bottom-b.bottom}});
 $("#escenario").addEventListener("pointermove",ev=>{if(!arr){if(ev.pointerType!=="mouse")return;const el=ev.target.closest&&ev.target.closest("[data-obj]"),id=el?el.dataset.obj:null;if(id!==C.apunta){C.apunta=id;pintaCompo()}return}const o=arr.o;
   if(!arr.movio&&Math.hypot(ev.clientX-arr.dx,ev.clientY-arr.dy)<3)return;
   if(!arr.movio){arr.movio=true;memoria(arr.foto)}
