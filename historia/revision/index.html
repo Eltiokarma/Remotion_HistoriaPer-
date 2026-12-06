@@ -180,6 +180,9 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .marca-n{position:absolute;top:4px;margin-left:-9px;font:700 11px/18px var(--f-ui);min-width:18px;text-align:center;background:var(--rojo);color:#fff;border-radius:99px;padding:0 4px}
 .cabezal{position:absolute;top:0;bottom:0;width:2px;background:var(--tinta);pointer-events:none}
 .cabezal::before{content:"";position:absolute;top:0;left:-5px;width:12px;height:10px;border-radius:3px 3px 6px 6px;background:var(--tinta)}
+.cabezal{touch-action:none}
+.cabezal::after{content:"";position:absolute;top:-6px;left:-13px;width:28px;height:28px;pointer-events:auto;cursor:ew-resize}
+.cabezal:focus-visible{outline:none}.cabezal:focus-visible::before{outline:3px solid var(--naranja);outline-offset:2px}
 .tl-msg{font-size:13.5px;color:var(--sub);padding:6px 4px;max-width:75ch}
 
 /* disposición */
@@ -638,7 +641,7 @@ const grupoDe=n=>(GRUPOS.find(g=>g[1].test(n))||["Otros"])[0];
 /* ---------- estado ---------- */
 let D=null,NOTAS=[],db=null,dict=null,escribe=null;
 const S=Object.assign({ep:null,esc:null,sel:null,rango:null,pal:new Set(),par:null,med:null,abiertos:[],nodo:null,pieza:null,conDisp:false,pide:null,agrupa:"ep",grande:false},lee("estado",{}));
-S.pal=new Set();S.rango=null;S.pieza=null;S.conDisp=false;S.pide=null;
+S.pal=new Set();S.rango=null;S.pieza=null;S.conDisp=false;S.pide=null;S.t=null;
 const ep=id=>D&&D.eps.find(e=>e.id===id);
 const escena=()=>{const e=ep(S.ep);return e?e.e.find(x=>x.id===S.esc)||null:null};
 const abiertasDe=(e,s)=>NOTAS.filter(n=>n.ep===e&&(!s||n.esc===s)&&ABIERTA(n)).length;
@@ -718,18 +721,18 @@ function pintaMesa(){
   const marcas=notasEscena().map(n=>{const t=n.rango?n.rango[0]:(F&&n.fr!=null&&F[n.fr]?F[n.fr][1]:null);return t==null?"":`<span class="marca-n" style="left:${pct(t)}" title="Nota ${h(n.n)}, ${h(n.tipo)}">${h(n.n)}</span>`}).join("");
   const tics=[];if(D_){const paso=D_>90?15:D_>40?5:2;for(let t=0;t<=D_;t+=paso)tics.push(t)}
   $("#tl").innerHTML=`<div class="tl-in">${pistaEp}${x&&D_?`
-    <div class="pista"><span></span><div class="tl-sub">Dentro de la ${nEsc(x.id)}, segundo a segundo. Arrastra sobre la regla para amarrar tu nota a un tramo.</div></div>
+    <div class="pista"><span></span><div class="tl-sub">Dentro de la ${nEsc(x.id)}, segundo a segundo. Arrastra el cabezal o toca la regla para ver otro momento; arrastra sobre la regla para amarrar tu nota a un tramo.</div></div>
     <div class="pista"><span></span><div class="carril regla">${tics.map(t=>`<span class="tn" style="left:${pct(t)}">${t} s</span>`).join("")}</div></div>
     <div class="pista"><span>Notas</span><div class="carril">${marcas}</div></div>
     <div class="pista"><span>Beats</span><div class="carril">${Object.entries(x.beats||{}).map(([k,t])=>`<span class="marca-b" style="left:${pct(t)}" title="beat «${h(k)}» en el segundo ${coma(t)}"></span>`).join("")}</div></div>
     ${F?`<div class="pista"><span>Frases</span><div class="carril">${F.map((g,i)=>`<button class="clip fr${i===S.sel?" sel":""}" type="button" data-i="${i}" style="left:${pct(g[1])};width:${pct(g[2]-g[1])}" title="${h(g[0])}">${h(g[0])}</button>`).join("")}</div></div>
     <div class="pista"><span>Voz</span><div class="carril">${F.map((g,i)=>`<span class="clip vz" style="left:${pct(g[1])};width:${pct(g[2]-g[1])}">${onda(g[1],g[2],i)}</span>`).join("")}</div></div>`:""}
-    <span class="cabezal" id="cabezal" style="left:calc(78px + (100% - 78px) * ${(f?f[1]:0)/D_})"></span>
+    <span class="cabezal" id="cabezal" tabindex="0" role="slider" aria-label="Momento de la escena: arrástralo o usa las flechas" aria-valuemin="0" aria-valuemax="${Math.round(D_)}" aria-valuenow="${Math.round(S.t??(f?f[1]:0))}" style="left:calc(78px + (100% - 78px) * ${Math.min(S.t??(f?f[1]:0),D_)/D_})"></span>
     <span class="tramo" id="tramo" ${S.rango?`style="left:calc(78px + (100% - 78px) * ${S.rango[0]/D_});width:calc((100% - 78px) * ${(S.rango[1]-S.rango[0])/D_})"`:"hidden"}></span>`:""}</div>
     <p class="tl-msg">${x?`Los rombos son los beats de <code>escenas.json</code> y cada frase ocupa sus segundos reales de <code>narracion_tiempos.json</code>. La forma de onda es un dibujo; el sonido real sale del botón de play.`:""}</p>`;
   pintaPrec();pintaAncla();pintaAdh();pintaRamas();cargaEscenaCompo(false);pintaCompo();
 }
-function pintaReloj(){const x=escena(),F=x&&x.frases,t=audio&&audioSrc===(x&&x.voz)?audio.currentTime:(F&&S.sel!=null?F[S.sel][1]:0);$("#reloj-t").textContent=x?`${mmss(t)} de ${mmss(dur())}`:"sin escenas"}
+function pintaReloj(){const x=escena(),F=x&&x.frases,t=audio&&audioSrc===(x&&x.voz)?audio.currentTime:S.t!=null?S.t:(F&&S.sel!=null?F[S.sel][1]:0);$("#reloj-t").textContent=x?`${mmss(t)} de ${mmss(dur())}`:"sin escenas"}
 function pintaPrec(){
   const x=escena(),F=x&&x.frases;
   if(!F||S.sel==null){$("#prec").innerHTML="";return}
@@ -808,9 +811,11 @@ const esRiel=z=>z.k==="dibujo"&&z.w>=1800&&z.y<140&&z.h<=160;
 const bloqueada=o=>!!o.bloq||L[o.capa].bloq;
 const ICO={cand:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',abierto:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/>',ojo:'<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>',ojono:'<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4M6.5 6.6C3.7 8.5 2 12 2 12s3.6 7 10 7a9.6 9.6 0 0 0 4-.9"/>'};
 const svgI=k=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg>`;
-function cuadroActual(){const x=escena();if(!x||!x.cuadros||!x.cuadros.length)return null;const Q=x.cuadros;
-  if(x.frases&&Q.length===x.frases.length&&!S.rango)return Q[S.sel??0];
-  const t=S.rango?(S.rango[0]+S.rango[1])/2:0;return Q.reduce((a,b)=>Math.abs(b.t-t)<Math.abs(a.t-t)?b:a)}
+// El segundo que se mira: el que dejó el cabezal; si no, la mitad del tramo o de la frase elegida.
+function tVisor(){const x=escena(),F=x&&x.frases;if(S.t!=null)return S.t;if(S.rango)return (S.rango[0]+S.rango[1])/2;return F&&S.sel!=null?(F[S.sel][1]+F[S.sel][2])/2:0}
+// Los momentos medidos van en orden y uno igual al anterior no se guarda: se muestra el último que ya pasó.
+function cuadroActual(){const x=escena();if(!x||!x.cuadros||!x.cuadros.length)return null;const Q=x.cuadros,t=tVisor()+.01;
+  let c=Q[0];for(const q of Q){if(q.t<=t)c=q;else break}return c}
 function maqueta(c){if(!c)return"";const pc=(v,b)=>(v/b*100).toFixed(2)+"%";
   return `<div class="mqz">${c.cajas.slice().sort((a,b)=>(a.z??0)-(b.z??0)).map(z=>`<span class="mq ${esFondo(z)?"fondo":h(z.k)}" style="left:${pc(z.x,1920)};top:${pc(z.y,1080)};width:${pc(z.w,1920)};height:${pc(z.h,1080)}" title="${h(z.n)}">${h(z.n)}</span>`).join("")}</div>`}
 function cargaEscenaCompo(forzar){
@@ -864,7 +869,7 @@ function pintaCompo(){
     +li(!R.pares.length,R.pares.length?`Entre «${h(R.pares[0][0].n)}» y «${h(R.pares[0][1].n)}» hay menos de 24 px de aire.`:"Lo que moviste tiene al menos 24 px de aire con sus vecinos.")
     +li(!R.sinLinea.length,R.sinLinea.length?`El borde izquierdo o el centro de ${nom(R.sinLinea)} no cae en ninguna línea de la rejilla.`:"Lo que moviste cae en una línea de la rejilla."):`<li><span></span><span>Las reglas de composición se revisan en lo que muevas o agregues.</span></li>`;
   const cq=cuadroActual(),xq=escena();
-  $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(cq.t)}</b>${xq.frases&&!S.rango?`, a mitad de la frase ${(S.sel??0)+1}`:""}, medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Toca una pieza o su fila para ver su nombre completo. Con el candado bloqueas una capa o una pieza, y con el ojo la escondes; el fondo y el riel empiezan bloqueados. Lo que muevas queda en naranja, con su lugar de antes punteado. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
+  $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(cq.t)}</b>${xq.frases&&!S.rango&&S.t==null&&S.sel!=null?`, a mitad de la frase ${S.sel+1}`:""}, medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Toca una pieza o su fila para ver su nombre completo. Con el candado bloqueas una capa o una pieza, y con el ojo la escondes; el fondo y el riel empiezan bloqueados. Lo que muevas queda en naranja, con su lugar de antes punteado. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
   $("#con-disp").setAttribute("aria-pressed",S.conDisp);$("#con-disp").disabled=$("#disp-guardar").disabled=!OBJ.length;
 }
 function pintaPieza(){const o=OBJ.find(z=>z.id===S.pieza),p=$("#pieza");p.hidden=!o;if(o)p.innerHTML=`La nota también apunta a la pieza <b>«${h(o.n)}»</b>, en x <b class="tn">${Math.round(o.x)}</b> e y <b class="tn">${Math.round(o.y)}</b> del cuadro. <button class="plegar" data-quita="1" type="button">Quitar la pieza</button>`}
@@ -1060,7 +1065,7 @@ function eligeEscena(id,esc){
   if(audio&&!audio.paused)audio.pause();
   // Solo otra escena recarga las piezas: volver a tocar la misma no descarta lo que se movió.
   if(S.ep!==id||S.esc!==esc)C.tocado=false;
-  S.ep=id;S.esc=esc;S.sel=null;S.rango=null;S.pal=new Set();S.par=null;S.med=null;S.nodo=null;
+  S.ep=id;S.esc=esc;S.sel=null;S.t=null;S.rango=null;S.pal=new Set();S.par=null;S.med=null;S.nodo=null;
   if(!S.abiertos.includes(id))S.abiertos.push(id);recuerda();pintaArbol();pintaMesa();
 }
 document.addEventListener("click",ev=>{
@@ -1089,13 +1094,13 @@ document.addEventListener("click",ev=>{
   const al=t.closest("[data-al]");if(al){const o=OBJ.find(z=>z.id===C.sel);if(!o||bloqueada(o))return;memoria();const k=al.dataset.al;C.tocado=true;if(k==="izq")o.x=96;if(k==="cx")o.x=960-o.w/2;if(k==="der")o.x=1824-o.w;if(k==="arr")o.y=140;if(k==="cy")o.y=540-o.h/2;if(k==="aba")o.y=984-o.h;pintaCompo();if(S.pieza===o.id)pintaPieza();return}
   const pw=t.closest("[data-w]");if(pw){const i=+pw.dataset.w;S.pal.has(i)?S.pal.delete(i):S.pal.add(i);pw.setAttribute("aria-pressed",S.pal.has(i));pintaAncla();return}
   const md=t.closest("[data-med]");if(md){S.med=md.dataset.med;pintaMesa();return}
-  if(t.closest("#t-play")){const a=asegúrateAudio();if(!a)return;if(a.paused){const x=escena();if(x.frases&&S.sel!=null&&Math.abs(a.currentTime-x.frases[S.sel][1])>1)irA(x.frases[S.sel][1]);a.play().catch(()=>msg("El navegador no dejó reproducir la voz. Toca play otra vez.","info"))}else a.pause();return}
+  if(t.closest("#t-play")){const a=asegúrateAudio();if(!a)return;if(a.paused){S.t=null;const x=escena();if(x.frases&&S.sel!=null&&Math.abs(a.currentTime-x.frases[S.sel][1])>1)irA(x.frases[S.sel][1]);a.play().catch(()=>msg("El navegador no dejó reproducir la voz. Toca play otra vez.","info"))}else a.pause();return}
   if(t.closest("#t-stop")){if(audio){audio.pause();irA(0)}return}
-  if(t.closest("#t-ant,#t-sig")){const x=escena();if(!x||!x.frases)return;S.sel=Math.max(0,Math.min(x.frases.length-1,(S.sel??-1)+(t.closest("#t-sig")?1:-1)));S.rango=null;S.pal=new Set();if(audio&&audioSrc===x.voz)irA(x.frases[S.sel][1]);pintaMesa();return}
+  if(t.closest("#t-ant,#t-sig")){const x=escena();if(!x||!x.frases)return;S.t=null;S.sel=Math.max(0,Math.min(x.frases.length-1,(S.sel??-1)+(t.closest("#t-sig")?1:-1)));S.rango=null;S.pal=new Set();if(audio&&audioSrc===x.voz)irA(x.frases[S.sel][1]);pintaMesa();return}
   if(t.closest("[data-sintramo]")){S.rango=null;pintaMesa();return}
-  if(t.closest("[data-sinfrase]")){S.sel=null;S.pal=new Set();pintaMesa();return}
+  if(t.closest("[data-sinfrase]")){S.sel=null;S.t=null;S.pal=new Set();pintaMesa();return}
   if(t.closest("[data-sinpar]")){S.par=null;pintaMesa();return}
-  const fr=t.closest("[data-i]");if(fr){S.sel=+fr.dataset.i;S.rango=null;S.pal=new Set();const x=escena();if(audio&&audioSrc===x.voz)irA(x.frases[S.sel][1]);pintaMesa();return}
+  const fr=t.closest("[data-i]");if(fr){S.t=null;S.sel=+fr.dataset.i;S.rango=null;S.pal=new Set();const x=escena();if(audio&&audioSrc===x.voz)irA(x.frases[S.sel][1]);pintaMesa();return}
   const pa=t.closest("[data-par]");if(pa){S.par=+pa.dataset.par;pintaMesa();$("#caja-nota").open=true;return}
   const es=t.closest("[data-esc]");if(es){eligeEscena(es.dataset.ep,es.dataset.esc);if(location.hash&&location.hash!=="#mesa")location.hash="mesa";return}
   const eb=t.closest(".ep-btn");if(eb){const id=eb.dataset.ep,e=ep(id);
@@ -1127,10 +1132,23 @@ $("#f-ep").addEventListener("change",pintaBandeja);
 $("#sel-ep").addEventListener("change",()=>{carpeta=null;pintaArch()});
 let tr=null;
 const segDe=ev=>{const r=$("#tl .carril.regla").getBoundingClientRect();return Math.max(0,Math.min(dur(),(ev.clientX-r.left)/r.width*dur()))};
+// El cabezal se arrastra para mirar otro momento: el visor, Disposición y la frase elegida lo siguen.
+let cab=null;
+function ponMomento(t){const x=escena(),F=x&&x.frases;S.t=Math.round(Math.max(0,Math.min(dur(),t))*100)/100;
+  if(F){const i=F.findIndex(g=>S.t>=g[1]&&S.t<g[2]);if(i>=0&&i!==S.sel){S.sel=i;S.pal=new Set()}}
+  const c=cuadroActual();if(c!==ponMomento.c||(F&&S.sel!==ponMomento.sel)){ponMomento.c=c;ponMomento.sel=S.sel;pintaMesa();return}
+  const el=$("#cabezal");if(el){el.style.left=`calc(78px + (100% - 78px) * ${S.t/dur()})`;el.setAttribute("aria-valuenow",Math.round(S.t))}pintaReloj()}
+$("#tl").addEventListener("pointerdown",ev=>{if(!ev.target.closest(".cabezal"))return;cab=ev.pointerId;$("#tl").setPointerCapture(ev.pointerId);ev.preventDefault();ev.stopImmediatePropagation()});
+$("#tl").addEventListener("pointermove",ev=>{if(cab!==ev.pointerId)return;ponMomento(segDe(ev));ev.stopImmediatePropagation()});
+const finCab=ev=>{if(cab===null||cab!==ev.pointerId)return;cab=null;pintaMesa();const el=$("#cabezal");if(el)el.focus({preventScroll:true})};
+$("#tl").addEventListener("pointerup",finCab);$("#tl").addEventListener("pointercancel",finCab);
+$("#tl").addEventListener("keydown",ev=>{if(!ev.target.closest(".cabezal"))return;const d={ArrowLeft:-1,ArrowRight:1,Home:-1e6,End:1e6}[ev.key];if(d==null)return;
+  ev.preventDefault();ev.stopPropagation();ponMomento(tVisor()+d*(ev.shiftKey?5:1));const el=$("#cabezal");if(el)el.focus({preventScroll:true})});
 $("#tl").addEventListener("pointerdown",ev=>{if(!ev.target.closest(".carril.regla"))return;tr=segDe(ev);S.rango=[tr,tr];$("#tl").setPointerCapture(ev.pointerId);ev.preventDefault()});
 $("#tl").addEventListener("pointermove",ev=>{if(tr===null)return;const s=segDe(ev),D_=dur();S.rango=[Math.min(tr,s),Math.max(tr,s)];const el=$("#tramo");if(!el)return;el.hidden=false;
   el.style.left=`calc(78px + (100% - 78px) * ${S.rango[0]/D_})`;el.style.width=`calc((100% - 78px) * ${(S.rango[1]-S.rango[0])/D_})`;const [a,tt]=anclaTexto();$("#ancla").innerHTML=a;$("#ancla-tel").textContent=tt});
-const finTramo=()=>{if(tr===null)return;tr=null;if(S.rango[1]-S.rango[0]<0.3)S.rango=null;else{S.sel=null;S.pal=new Set()}pintaMesa()};
+// Un toque en la regla (sin arrastrar) lleva el cabezal a ese segundo; arrastrar marca un tramo.
+const finTramo=()=>{if(tr===null)return;const t0=tr;tr=null;if(S.rango[1]-S.rango[0]<0.3){S.rango=null;ponMomento(t0);pintaMesa()}else{S.sel=null;S.t=null;S.pal=new Set();pintaMesa()}};
 $("#tl").addEventListener("pointerup",finTramo);$("#tl").addEventListener("pointercancel",finTramo);
 addEventListener("hashchange",()=>ruta());
 
@@ -1148,7 +1166,7 @@ function aplica(z){
   if(!D||!ep(z.ep))return;
   if(audio&&!audio.paused)audio.pause();
   S.ep=z.ep;S.esc=z.esc||null;if(S.esc&&!escena())S.esc=null;
-  S.sel=z.sel??null;S.rango=z.rango||null;S.par=z.par??null;S.pal=new Set(z.pal||[]);S.pide=z.pide||null;S.conDisp=!!z.conDisp;
+  S.sel=z.sel??null;S.t=null;S.rango=z.rango||null;S.par=z.par??null;S.pal=new Set(z.pal||[]);S.pide=z.pide||null;S.conDisp=!!z.conDisp;
   OBJ=(z.piezas||[]).map(o=>Object.assign({},o));C.tocado=OBJ.length>0;C.clave=null;HIST.atras=[];HIST.adelante=[];botonesHist();S.pieza=OBJ.some(o=>o.id===z.pieza)?z.pieza:null;C.sel=S.pieza;
   if(!S.abiertos.includes(S.ep))S.abiertos.push(S.ep);
   if(z.tipo)ponChip("ch-tipo",z.tipo);if(z.alcance)ponChip("ch-alc",z.alcance);
