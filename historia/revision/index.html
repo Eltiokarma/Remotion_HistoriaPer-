@@ -203,7 +203,11 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .pistas{display:grid;gap:6px;border:1px solid var(--linea);border-radius:10px;padding:8px 10px;background:var(--plano);min-width:0}
 /* La vista de las pistas: se desplaza a lo ancho (por el zoom) y a lo alto; la regla queda arriba y los nombres a la izquierda. */
 .pz-vista{overflow:auto;max-height:400px;overscroll-behavior:contain;position:relative}
-.pz-lienzo{display:grid;gap:3px;width:max-content;min-width:100%;padding-bottom:4px}
+/* Las filas que no se ven dentro de la vista no se calculan ni se pintan: con cientos de pistas, mover el cabezal trababa. */
+.pz:not(.pz-fregla){content-visibility:auto;contain-intrinsic-size:auto 26px}
+.pz-vista{contain:layout paint}
+.pz-cabT{position:absolute;top:38px;bottom:0;left:0;width:2px;margin-left:-1px;background:var(--tinta);pointer-events:none;z-index:4;will-change:transform}
+.pz-lienzo{position:relative;display:grid;gap:3px;width:max-content;min-width:100%;padding-bottom:4px}
 .pz-izq{position:sticky;left:0;z-index:6;display:grid;grid-template-columns:150px 46px;gap:8px;align-items:center;align-self:stretch;background:var(--plano)}
 .pz-fregla{position:sticky;top:0;z-index:8;background:var(--plano);padding-top:14px}
 .pz-fregla .pz-izq{z-index:9;font:600 11px var(--f-ui);color:var(--sub);align-items:end;padding-bottom:4px}
@@ -937,15 +941,26 @@ function simplifica(m){if(m.length<3)return m.slice();const K=[m[0]];
   for(let i=1;i<m.length-1;i++){const a=K[K.length-1],c=m[i+1],u=(m[i].t-a.t)/(c.t-a.t);
     if(["x","y","w","h"].some(k=>Math.abs(a[k]+(c[k]-a[k])*u-m[i][k])>=1.5))K.push(m[i])}
   K.push(m[m.length-1]);return K}
+// Dos keyframes son el mismo si caen en el mismo fotograma (1/30 s); los segundos van redondeados a centésimas.
+const MISMO=.015;
 const igualCaja=(a,b)=>Math.abs(a.x-b.x)<1&&Math.abs(a.y-b.y)<1&&Math.abs(a.w-b.w)<1&&Math.abs(a.h-b.h)<1;
 function pistasDe(e,x){const ck=e.id+"|"+x.id;if(PISTAS[ck])return PISTAS[ck];
-  const Q=x.cuadros||[],fin=x.durVoz||x.dur||0,P=[];let vivas=[];
+  const Q=x.cuadros||[],fin=x.durVoz||x.dur||0,P=[];let vivas=[],tAnt=null;
+  // El medidor mira cada segundo (PASO) y la mitad de cada frase, pero no guarda un momento igual al anterior. Así que
+  // entre dos momentos guardados la pieza estuvo quieta hasta el último que se miró antes del segundo: ahí va un punto
+  // de «quieta hasta aquí», para que no se deslice despacio por todo el hueco.
+  const PASO=1,mitades=(x.frases||[]).map(f=>Math.round((f[1]+f[2])/2*100)/100);
+  const antesDe=(t,ta)=>Math.max(ta,Math.round(Math.floor((t-1e-6)/PASO)*PASO*100)/100,...mitades.filter(m=>m<t-1e-6));
   for(const q of Q){const cs=q.cajas.map(z=>({z,r:recorta(z)})).filter(c=>c.r),pares=[];
     cs.forEach((c,ci)=>{for(const p of vivas)if(p.clave===clavePista(c.z)){const u=p.m[p.m.length-1];pares.push([Math.hypot(u.x+u.w/2-c.r.x-c.r.w/2,u.y+u.h/2-c.r.y-c.r.h/2),p,ci])}});
     pares.sort((a,b)=>a[0]-b[0]);const usP=new Set(),usC=new Set(),nuevas=[];
-    for(const [,p,ci] of pares){if(usP.has(p)||usC.has(ci))continue;usP.add(p);usC.add(ci);p.m.push(Object.assign({t:q.t,z:cs[ci].z.z??0},cs[ci].r))}
+    for(const [,p,ci] of pares){if(usP.has(p)||usC.has(ci))continue;usP.add(p);usC.add(ci);
+      const u=p.m[p.m.length-1],nv=Object.assign({t:q.t,z:cs[ci].z.z??0},cs[ci].r);
+      if(tAnt!=null&&u.t===tAnt&&!igualCaja(u,nv)){const hq=antesDe(q.t,tAnt);if(hq>u.t+1e-6)p.m.push(Object.assign({},u,{t:hq}))}
+      p.m.push(nv)}
     cs.forEach((c,ci)=>{if(usC.has(ci))return;const p={id:"k"+P.length,n:c.z.n,k:c.z.k,clave:clavePista(c.z),capa:capaDe(c.z),riel:esRiel(c.z),desde:q.t,hasta:null,m:[Object.assign({t:q.t,z:c.z.z??0},c.r)]};P.push(p);nuevas.push(p)});
     for(const p of vivas)if(!usP.has(p))p.hasta=q.t;
+    tAnt=q.t;
     vivas=[...usP,...nuevas]}
   for(const p of vivas)p.hasta=Math.max(fin,p.m[p.m.length-1].t+.01);
   for(const p of P){const m=p.m;p.kf=simplifica(m);p.cambios=p.kf.slice(1).filter(c=>{const i=m.indexOf(c);return !igualCaja(c,m[i-1])||(i<m.length-1&&!igualCaja(c,m[i+1]))}).map(c=>c.t)}
@@ -960,10 +975,21 @@ const claveC=()=>S.ep+"|"+S.esc;
 function edEsc(crea){const k=claveC();if(!ED[k]&&crea)ED[k]={p:{},nuevas:[]};return ED[k]||{p:{},nuevas:[]}}
 const pistaEditada=v=>!!v&&((v.kf&&v.kf.length>0)||v.bloq!=null||!!v.quitada||v.desde!=null||v.hasta!=null);
 const edVacio=E=>!E||(!(E.nuevas||[]).length&&!Object.values(E.p||{}).some(pistaEditada));
+// Cada cambio lleva la firma de su pista (tipo y nombre, y el segundo en que entra según la medida). Las pistas se numeran
+// al leer los datos; si los datos se regeneran, la numeración puede correrse y la firma permite reubicar el cambio.
+function edP(E,id){if(!E.p[id]){const e=ep(S.ep),x=escena(),p=e&&x?pistasDe(e,x).P.find(z=>z.id===id):null;E.p[id]=p?{_c:p.clave,_d:p.desde}:{}}return E.p[id]}
+function reconcilia(k){const [a,b]=k.split("|"),e=ep(a),x=e&&e.e.find(y=>y.id===b),E=ED[k];if(!E||!x)return 0;
+  const P=pistasDe(e,x).P,nuevo={},usado=new Set(),va=Object.entries(E.p||{});let perdidos=0;
+  for(const [id,v] of va)if(v._c==null){nuevo[id]=v;usado.add(id)}
+  for(const [id,v] of va){if(v._c==null)continue;const p=P.find(z=>z.id===id);
+    let dest=p&&!usado.has(id)&&p.clave===v._c&&Math.abs(p.desde-v._d)<.6?id:null;
+    if(!dest){const c=P.filter(z=>z.clave===v._c&&!usado.has(z.id)&&Math.abs(z.desde-v._d)<1.5).sort((a,b)=>Math.abs(a.desde-v._d)-Math.abs(b.desde-v._d))[0];dest=c?c.id:null}
+    if(dest){usado.add(dest);nuevo[dest]=v}else perdidos++}
+  E.p=nuevo;return perdidos}
 const tocado=()=>!edVacio(ED[claveC()]);
 const firmaEd=k=>JSON.stringify(ED[k]||null);
 const tKF=()=>Math.round(tVisor()*100)/100;
-function kfsDe(p,v){const g=(v&&v.kf)||[];return [...p.kf.filter(m=>!g.some(k=>Math.abs(k.t-m.t)<.05)).map(m=>Object.assign({o:"medido"},m)),...g.map(k=>Object.assign({o:"Gerson"},k))].sort((a,b)=>a.t-b.t)}
+function kfsDe(p,v){const g=(v&&v.kf)||[];return [...p.kf.filter(m=>!g.some(k=>Math.abs(k.t-m.t)<MISMO)).map(m=>Object.assign({o:"medido"},m)),...g.map(k=>Object.assign({o:"Gerson"},k))].sort((a,b)=>a.t-b.t)}
 const redondea=o=>{for(const c of ["x","y","w","h","ox","oy","ow","oh"])if(o[c]!=null)o[c]=Math.round(o[c]);return o};
 function cargaEscenaCompo(){
   const e=ep(S.ep),x=escena(),t=tKF(),k=claveC();
@@ -976,8 +1002,8 @@ function cargaEscenaCompo(){
 }
 // Mover, estirar o alinear una pieza deja un keyframe suyo en el segundo del cabezal (o cambia el que ya había ahí).
 function fija(o){const E=edEsc(true),t=tKF(),kf={t,x:Math.round(o.x),y:Math.round(o.y),w:Math.round(o.w),h:Math.round(o.h)};
-  const due=o.nueva?E.nuevas.find(z=>z.id===o.id):(E.p[o.id]||(E.p[o.id]={}));if(!due)return;const lst=due.kf||(due.kf=[]);
-  const i=lst.findIndex(z=>Math.abs(z.t-t)<.05);if(i>=0)lst[i]=Object.assign({},lst[i],kf);else{lst.push(kf);lst.sort((a,b)=>a.t-b.t)}
+  const due=o.nueva?E.nuevas.find(z=>z.id===o.id):(edP(E,o.id));if(!due)return;const lst=due.kf||(due.kf=[]);
+  const i=lst.findIndex(z=>Math.abs(z.t-t)<MISMO);if(i>=0)lst[i]=Object.assign({},lst[i],kf);else{lst.push(kf);lst.sort((a,b)=>a.t-b.t)}
   C.kfSel={id:o.id,t}}
 // Una pista sigue de la escena anterior si entra en el primer momento medido y allá había una con su nombre, en el último
 // momento y a menos de 80 px; lo mismo hacia la escena siguiente.
@@ -1057,12 +1083,20 @@ const fotog=t=>Math.round(t*FPS);
 const tc=t=>{const f=fotog(t);return `${mmssF(f/FPS)} · f${f%FPS}`};
 function pzDur(){const e=ep(S.ep),x=escena();return e&&x?Math.max(pistasDe(e,x).fin,dur())||1:1}
 // Escala: píxeles por segundo. En cero se ve la escena entera; en cien, 16 px por fotograma.
-function pzEscala(){const v=$("#pz-vista"),ch=innerWidth<760,disp=Math.max(160,(v.clientWidth||600)-(ch?128+4+40+4:204+8+46+8)-6),D_=pzDur(),fit=disp/D_,max=FPS*16;
+function pzEscala(){const v=$("#pz-vista"),ch=innerWidth<760,disp=Math.max(160,(C.pzAncho||v.clientWidth||600)-(ch?128+4+40+4:204+8+46+8)-6),D_=pzDur(),fit=disp/D_,max=FPS*16;
   return {D_,disp,pxs:fit*Math.pow(Math.max(1,max/fit),C.pzZoom/100)}}
 const capaPz=p=>["texto","dibujo","imagen"].includes(p.capa)?p.capa:"imagen";
 function pintaPistas(){
   const v=$("#pz-vista"),e=ep(S.ep),x=escena();if(!e||!x){v.innerHTML="";$("#kf-del").disabled=true;return}
-  const {P}=pistasDe(e,x),E=edEsc(),t=tKF(),{D_,disp,pxs}=pzEscala(),W=Math.max(disp,Math.round(D_*pxs)),pc=q=>(Math.max(0,Math.min(q,D_))/D_*100).toFixed(3)+"%",c=continuidad(e,x);
+  const E=edEsc(),t=tKF(),{D_,disp,pxs}=pzEscala(),W=Math.max(disp,Math.round(D_*pxs)),pc=q=>(Math.max(0,Math.min(q,D_))/D_*100).toFixed(3)+"%";
+  // Rehacer cientos de filas en cada movimiento del cabezal trababa la página. Si no cambió nada más que el tiempo (o se
+  // está arrastrando una pieza o un asa), solo se mueve el cabezal, con una variable de estilo, y la barra arrastrada.
+  const lz=v.querySelector(".pz-lienzo"),firma=JSON.stringify([e.id,x.id,ED[claveC()]||null,C.sel,C.kfSel,C.pzZoom,C.pzPleg,W]);
+  if(lz&&(firma===C.pzFirma||arr||pzArr)){ponCabT(t,W,D_);
+    if(pzArr){const f=pistaVista(pzArr.id),b=v.querySelector(`[data-pz-barra="${CSS.escape(pzArr.id)}"]`);if(f&&b){b.style.left=pc(f.d);b.style.width=`calc(${pc(f.ha)} - ${pc(f.d)})`}}
+    sigueCab(t,W,D_,disp);pintaRegla();pintaEvento();botonesPz(E,t);return}
+  C.pzFirma=firma;
+  const {P}=pistasDe(e,x),c=continuidad(e,x);
   // Una cola: la pieza solo asoma en el primer segundo porque viene saliendo de la escena anterior. Va al final de su capa.
   const cola=f=>!f.nueva&&c.de[f.p.id]&&f.ha<=f.d+1?1:0;
   const filas=[...P.filter(p=>p.capa!=="fondo"&&!p.riel).map(p=>({p,v:E.p[p.id]||{},nueva:false})),...E.nuevas.map(p=>({p,v:p,nueva:true}))]
@@ -1072,28 +1106,34 @@ function pintaPistas(){
     return `<div class="pz${id===C.sel?" sel":""}${v.quitada?" quitada":""}"><div class="pz-izq"><button class="pz-nom" type="button" data-pz="${id}" title="${h(p.n)}">${h(p.n)}</button>
       ${c.de[id]?`<button class="pz-cont de" type="button" data-salta="${h(c.de[id])}|fin" title="Viene de la ${nEs(c.de[id])}: ir a su final">◂ ${nEs(c.de[id])}</button>`:hueco}</div>
       <div class="pz-carril" data-pz-carril="${id}"><span class="pz-barra ${h(p.k||"imagen")}${ed?" ed":""}" data-pz-barra="${id}" style="left:${pc(d)};width:calc(${pc(ha)} - ${pc(d)})">${v.quitada?"":`<i class="pz-asa ent" data-pz-asa="${id}|desde"></i><i class="pz-asa sal" data-pz-asa="${id}|hasta"></i>`}</span>
-      ${nueva?"":p.cambios.filter(z=>!g.some(k=>Math.abs(k.t-z)<.05)).map(z=>`<button class="kf" type="button" data-kf="${id}|${z}" style="left:${pc(z)}" aria-label="Keyframe medido en ${coma(z)} s"></button>`).join("")}
-      ${g.map(k=>`<button class="kf g${k.accion?" ac":""}${C.kfSel&&C.kfSel.id===id&&Math.abs(C.kfSel.t-k.t)<.05?" sel":""}" type="button" data-kf="${id}|${k.t}" style="left:${pc(k.t)}" aria-label="Tu keyframe en ${coma(k.t)} s${k.accion?`: ${h(k.accion)}`:""}"></button>`).join("")}
-      <i class="pz-cab" style="left:${pc(t)}"></i></div>
+      ${nueva?"":p.cambios.filter(z=>!g.some(k=>Math.abs(k.t-z)<MISMO)).map(z=>`<button class="kf" type="button" data-kf="${id}|${z}" style="left:${pc(z)}" aria-label="Keyframe medido en ${coma(z)} s"></button>`).join("")}
+      ${g.map(k=>`<button class="kf g${k.accion?" ac":""}${C.kfSel&&C.kfSel.id===id&&Math.abs(C.kfSel.t-k.t)<MISMO?" sel":""}" type="button" data-kf="${id}|${k.t}" style="left:${pc(k.t)}" aria-label="Tu keyframe en ${coma(k.t)} s${k.accion?`: ${h(k.accion)}`:""}"></button>`).join("")}
+</div>
       ${c.en[id]?`<button class="pz-cont en" type="button" data-salta="${h(c.en[id])}|0" title="Sigue en la ${nEs(c.en[id])}: ir a su comienzo">${nEs(c.en[id])} ▸</button>`:hueco}</div>`};
   const grupos=CAPAS.filter(([id])=>id!=="fondo").map(([id,nom])=>{const fs=filas.filter(f=>capaPz(f.p)===id);if(!fs.length)return"";const pl=!!C.pzPleg[id];
     return `<div class="pz pz-capa"><div class="pz-izq"><button class="pz-capa-b" type="button" data-pz-capa="${id}" aria-expanded="${!pl}"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><i class="mu ${id}"></i>${nom}<span class="pil">${fs.length}</span></button></div>
-      <div class="pz-res" data-pz-res="1">${pl?fs.map(f=>`<i class="${id}" style="left:${pc(f.d)};width:calc(${pc(f.ha)} - ${pc(f.d)})"></i>`).join(""):""}<i class="pz-cab" style="left:${pc(t)}"></i></div>${hueco}</div>`
+      <div class="pz-res" data-pz-res="1">${pl?fs.map(f=>`<i class="${id}" style="left:${pc(f.d)};width:calc(${pc(f.ha)} - ${pc(f.d)})"></i>`).join(""):""}</div>${hueco}</div>`
       +(pl?"":fs.map(fila).join(""))}).join("");
   const sl=v.scrollLeft,st=v.scrollTop;
-  v.innerHTML=filas.length?`<div class="pz-lienzo" style="--pzw:${W}px"><div class="pz pz-fregla"><div class="pz-izq">Tiempo</div><div class="pz-regla" id="pz-regla" data-pz-regla="1"></div>${hueco}</div>${grupos}</div>`
+  v.innerHTML=filas.length?`<div class="pz-lienzo" style="--pzw:${W}px"><i class="pz-cabT" id="pz-cabT"></i><div class="pz pz-fregla"><div class="pz-izq">Tiempo</div><div class="pz-regla" id="pz-regla" data-pz-regla="1"></div>${hueco}</div>${grupos}</div>`
     :`<p class="sub">Esta escena no tiene objetos medidos fuera del fondo.</p>`;
   v.scrollLeft=sl;v.scrollTop=st;
-  // Si el cabezal cambió de segundo y quedó fuera de la vista, la vista lo sigue (menos mientras se arrastra en la regla).
-  if(C.pzTUlt!==t&&!pzReg){const xx=t*W/D_;if(xx<v.scrollLeft||xx>v.scrollLeft+disp-16)v.scrollLeft=Math.max(0,xx-disp*.3)}
-  C.pzTUlt=t;pintaRegla();
+  C.pzX0=$("#pz-regla")?$("#pz-regla").offsetLeft:0;ponCabT(t,W,D_);sigueCab(t,W,D_,disp);pintaRegla();
   const ii=$("#pz-zoom");if(document.activeElement!==ii)ii.value=C.pzZoom;
-  const kfOk=C.kfSel&&(E.nuevas.find(z=>z.id===C.kfSel.id)||{kf:(E.p[C.kfSel.id]||{}).kf||[]}).kf.some(k=>Math.abs(k.t-C.kfSel.t)<.05);
-  $("#kf-del").disabled=!kfOk;pintaEvento();
+  pintaEvento();botonesPz(E,t)}
+// Si el cabezal cambió de segundo y quedó fuera de la vista, la vista lo sigue (menos mientras se arrastra en la regla).
+// Una sola línea cruza todas las pistas: moverla no obliga al navegador a recalcular cada fila.
+function ponCabT(t,W,D_){const l=$("#pz-cabT");if(l)l.style.transform=`translateX(${(C.pzX0||0)+Math.max(0,Math.min(t,D_))*W/D_}px)`}
+function sigueCab(t,W,D_,disp){const v=$("#pz-vista");if(C.pzTUlt!==t&&!pzReg){const xx=t*W/D_;if(xx<v.scrollLeft||xx>v.scrollLeft+disp-16)v.scrollLeft=Math.max(0,xx-disp*.3)}C.pzTUlt=t}
+function botonesPz(E,t){
+  const kfOk=C.kfSel&&(E.nuevas.find(z=>z.id===C.kfSel.id)||{kf:(E.p[C.kfSel.id]||{}).kf||[]}).kf.some(k=>Math.abs(k.t-C.kfSel.t)<MISMO);
+  $("#kf-del").disabled=!kfOk;
+  // La acción que se trajo de un rombo elegido no se queda pegada cuando ese rombo deja de estar elegido.
+  if(C.accDeKf&&!kfOk){C.accDeKf=false;$("#kf-accion").value=""}
   // Agregar keyframe: solo con una pieza elegida que se ve en este segundo. Si ya tiene uno tuyo aquí, se le cambia la acción.
   const oS=OBJ.find(o=>o.id===C.sel),ya=oS&&kfAqui(oS.id),bA=$("#kf-add");bA.disabled=!oS;
   bA.textContent=ya?"Guardar la acción":"Agregar keyframe";bA.title=oS?`${ya?"Cambia la acción del keyframe":"Agrega un keyframe"} de «${oS.n}» en ${coma(t)} s`:"Elige una pieza que se vea en este segundo"}
-function kfAqui(id){const E=edEsc(),v=E.nuevas.find(z=>z.id===id)||E.p[id];return v&&v.kf&&v.kf.find(k=>Math.abs(k.t-tKF())<.05)}
+function kfAqui(id){const E=edEsc(),v=E.nuevas.find(z=>z.id===id)||E.p[id];return v&&v.kf&&v.kf.find(k=>Math.abs(k.t-tKF())<MISMO)}
 function agregaKf(){const o=OBJ.find(z=>z.id===C.sel);if(!o)return;const ac=$("#kf-accion").value.trim();memoria();fija(o);
   const k=kfAqui(o.id);if(k){if(ac)k.accion=ac;else delete k.accion}$("#kf-accion").value="";cargaEscenaCompo();pintaCompo()}
 // Los momentos a los que saltan «anterior» y «siguiente»: entradas, salidas (su último fotograma visible) y los rombos de
@@ -1104,7 +1144,7 @@ function eventosPz(){const e=ep(S.ep),x=escena();if(!e||!x)return [];const {P}=p
   const solo=$("#pz-solo").checked&&C.sel;
   for(const {p,v,nueva} of filas){if(v.quitada||(solo&&p.id!==C.sel))continue;const d=nueva?p.desde:(v.desde??p.desde),ha=nueva?p.hasta:(v.hasta??p.hasta),n=`«${p.n}»`,g=(nueva?p.kf:v.kf)||[];
     add(d,`entra ${n}`,p.id);add(Math.max(d,ha-1/FPS),`sale ${n}`,p.id);
-    if(!nueva)for(const z of p.cambios)if(!g.some(k=>Math.abs(k.t-z)<.05)&&z>d+1e-6&&z<ha-1e-6)add(z,`keyframe medido de ${n}`,p.id);
+    if(!nueva)for(const z of p.cambios)if(!g.some(k=>Math.abs(k.t-z)<MISMO)&&z>d+1e-6&&z<ha-1e-6)add(z,`keyframe medido de ${n}`,p.id);
     for(const k of g)if(k.t>=d-1e-6&&k.t<ha-1e-6)add(k.t,`tu keyframe de ${n}${k.accion?` (${k.accion})`:""}`,p.id)}
   return [...M.entries()].sort((a,b)=>a[0]-b[0])}
 function pzSalta(dir){const ev=eventosPz(),f=fotog(tKF()),q=dir>0?ev.find(([k])=>k>f):[...ev].reverse().find(([k])=>k<f);
@@ -1121,7 +1161,7 @@ function pintaRegla(){const rg=$("#pz-regla");if(!rg)return;const v=$("#pz-vista
   if(men)marca(men,"pz-tick");marca(may,"pz-tick may");
   rg.innerHTML=M.join("")+`<i class="pz-cabr" style="left:${(t*pxs).toFixed(1)}px"><span>${tc(t)}</span></i>`}
 // Lo que hace un keyframe, en palabras: dónde está y qué cambia desde el anterior.
-function tipKf(id,t){const f=pistaVista(id);if(!f)return"";const K=f.nueva?f.p.kf.map(k=>Object.assign({o:"Gerson"},k)):kfsDe(f.p,f.v),i=K.findIndex(k=>Math.abs(k.t-t)<.05);if(i<0)return"";
+function tipKf(id,t){const f=pistaVista(id);if(!f)return"";const K=f.nueva?f.p.kf.map(k=>Object.assign({o:"Gerson"},k)):kfsDe(f.p,f.v),i=K.findIndex(k=>Math.abs(k.t-t)<MISMO);if(i<0)return"";
   const k=K[i],a=K[i-1],R=Math.round,tu=k.o==="Gerson";let que;
   if(!a)que="Es el primero: así aparece.";else{const dx=R(k.x-a.x),dy=R(k.y-a.y),pz=[];
     if(dx||dy)pz.push("se mueve "+[dx?`${Math.abs(dx)} px a la ${dx>0?"derecha":"izquierda"}`:"",dy?`${Math.abs(dy)} px hacia ${dy>0?"abajo":"arriba"}`:""].filter(Boolean).join(" y "));
@@ -1185,25 +1225,33 @@ let pzArr=null;
 function pistaVista(id){const e=ep(S.ep),x=escena();if(!e||!x)return null;const E=edEsc(),n=E.nuevas.find(z=>z.id===id);if(n)return {p:n,v:n,nueva:true,d:n.desde,ha:n.hasta};
   const p=pistasDe(e,x).P.find(z=>z.id===id);if(!p)return null;const v=E.p[id]||{};return {p,v,nueva:false,d:v.desde??p.desde,ha:v.hasta??p.hasta}}
 $("#pistas").addEventListener("pointerdown",ev=>{const a=ev.target.closest("[data-pz-asa]");if(!a)return;const [id,campo]=a.dataset.pzAsa.split("|");
-  pzArr={id,campo,carril:a.closest(".pz-carril").getBoundingClientRect(),foto:fotoCompo(),movio:false};C.sel=id;try{$("#pistas").setPointerCapture(ev.pointerId)}catch(e){}ev.preventDefault();ev.stopPropagation()});
+  // Se guarda dónde se agarró respecto del borde, para que la entrada no salte al puntero al primer píxel.
+  const cr=a.closest(".pz-carril").getBoundingClientRect(),f0=pistaVista(id),D0=pzDur(),tp=(ev.clientX-cr.left)/cr.width*D0;
+  pzArr={id,campo,carril:cr,foto:fotoCompo(),movio:false,x0:ev.clientX,off:f0?(campo==="desde"?f0.d:f0.ha)-tp:0};C.sel=id;try{$("#pistas").setPointerCapture(ev.pointerId)}catch(e){}ev.preventDefault();ev.stopPropagation()});
 $("#pistas").addEventListener("pointermove",ev=>{if(!pzArr)return;const f=pistaVista(pzArr.id);if(!f)return;const D_=Math.max(pistasDe(ep(S.ep),escena()).fin,dur())||1;
-  let t=Math.round(Math.round(Math.max(0,Math.min(1,(ev.clientX-pzArr.carril.left)/pzArr.carril.width))*D_*FPS)/FPS*100)/100;tipOculta();
+  if(!pzArr.movio&&Math.abs(ev.clientX-pzArr.x0)<3)return;
+  let t=Math.round(Math.round(Math.max(0,Math.min(D_,(ev.clientX-pzArr.carril.left)/pzArr.carril.width*D_+pzArr.off))*FPS)/FPS*100)/100;tipOculta();
   if(!pzArr.movio){pzArr.movio=true;memoria(pzArr.foto)}
   if(pzArr.campo==="desde")t=Math.min(t,f.ha-.1);else t=Math.max(t,f.d+.1);
-  const E=edEsc(true),v=f.nueva?E.nuevas.find(z=>z.id===pzArr.id):(E.p[pzArr.id]||(E.p[pzArr.id]={}));v[pzArr.campo]=t;
+  const E=edEsc(true),v=f.nueva?E.nuevas.find(z=>z.id===pzArr.id):(edP(E,pzArr.id));v[pzArr.campo]=t;
   cargaEscenaCompo();pintaCompo()});
-const sueltaPz=()=>{if(pzArr){const a=pzArr;pzArr=null;if(!a.movio){const f=pistaVista(a.id);if(f){C.sel=a.id;ponMomento(a.campo==="desde"?f.d:Math.max(f.d,f.ha-1/FPS))}}pintaCompo()}if(pzReg){pzReg=false;pintaCompo()}};
+const sueltaPz=()=>{if(pzReg&&pzRegT!=null){cancelAnimationFrame(pzRegQ);pzRegQ=0;const q=pzRegT;pzRegT=null;ponMomento(q)}if(pzArr){const a=pzArr;pzArr=null;if(!a.movio){const f=pistaVista(a.id);if(f){C.sel=a.id;ponMomento(a.campo==="desde"?f.d:Math.max(f.d,f.ha-1/FPS))}}pintaCompo()}if(pzReg){pzReg=false;pintaCompo()}};
 // La regla de las pistas (y el resumen de una capa plegada): tocar o arrastrar mueve el cabezal, al fotograma.
 var pzReg=false;
 const tRegla=(ev,el)=>{const r=el.getBoundingClientRect();return Math.round(Math.max(0,Math.min(1,(ev.clientX-r.left)/r.width))*pzDur()*FPS)/FPS};
 $("#pistas").addEventListener("pointerdown",ev=>{const rg=ev.target.closest("[data-pz-regla],[data-pz-res]");if(!rg||ev.button>0)return;
   pzReg=rg;try{$("#pistas").setPointerCapture(ev.pointerId)}catch(e){}ponMomento(tRegla(ev,rg));ev.preventDefault()});
-$("#pistas").addEventListener("pointermove",ev=>{if(pzReg)ponMomento(tRegla(ev,pzReg.isConnected?pzReg:($("#pz-regla")||pzReg)))});
+// Al arrastrar en la regla se junta todo lo que pasó en un cuadro de pantalla: un solo repintado por cuadro.
+let pzRegT=null,pzRegQ=0;
+$("#pistas").addEventListener("pointermove",ev=>{if(!pzReg)return;pzRegT=tRegla(ev,pzReg.isConnected?pzReg:($("#pz-regla")||pzReg));
+  if(!pzRegQ)pzRegQ=requestAnimationFrame(()=>{pzRegQ=0;if(pzRegT!=null){const q=pzRegT;pzRegT=null;ponMomento(q)}})});
 // Zoom: queda fijo el segundo del cabezal si se ve; si no, el centro de la vista.
 function pzZoom(z,anclaX){const v=$("#pz-vista"),{D_,pxs}=pzEscala(),W0=Math.max(1,($("#pz-regla")||{}).offsetWidth||D_*pxs),xc=tKF()*W0/D_-v.scrollLeft;
   const off=anclaX!=null?anclaX:(xc>=0&&xc<=v.clientWidth?xc:v.clientWidth/2),ta=(v.scrollLeft+off)*D_/W0;
   C.pzZoom=Math.max(0,Math.min(100,Math.round(z)));guarda("pzZoom",C.pzZoom);pintaPistas();const W1=($("#pz-regla")||{}).offsetWidth||W0;v.scrollLeft=Math.max(0,ta*W1/D_-off);pintaRegla()}
 $("#pz-zoom").addEventListener("input",ev=>pzZoom(+ev.target.value));
+// El ancho de la vista se lee al cambiar de tamaño, no en cada repintado (leerlo obliga a recalcular la página).
+if(window.ResizeObserver)new ResizeObserver(en=>{const w=Math.round(en[0].contentRect.width);if(w&&w!==C.pzAncho){C.pzAncho=w;pintaPistas()}}).observe($("#pz-vista"));
 $("#pz-solo").addEventListener("change",pintaEvento);
 $("#kf-accion").addEventListener("keydown",ev=>{if(ev.key==="Enter"&&!$("#kf-add").disabled){ev.preventDefault();agregaKf()}});
 $("#pz-vista").addEventListener("wheel",ev=>{if(!ev.ctrlKey&&!ev.metaKey)return;ev.preventDefault();const rg=$("#pz-regla");if(!rg)return;
@@ -1211,11 +1259,16 @@ $("#pz-vista").addEventListener("wheel",ev=>{if(!ev.ctrlKey&&!ev.metaKey)return;
 {let q=0;$("#pz-vista").addEventListener("scroll",()=>{tipOculta();if(q)return;q=requestAnimationFrame(()=>{q=0;pintaRegla()})})}
 // El recuadro que explica un rombo, un asa o una barra al acercar el mouse (en el celular, al tocarlo).
 const tipOculta=()=>{$("#pz-tip").hidden=true};
-$("#pz-vista").addEventListener("pointerover",ev=>{const tx=tipPz(ev.target);const tp=$("#pz-tip");if(!tx){tp.hidden=true;return}
-  tp.innerHTML=tx;tp.hidden=false;const W=tp.offsetWidth,H=tp.offsetHeight;let x=ev.clientX+14,y=ev.clientY+16;
-  if(x+W>innerWidth-8)x=Math.max(8,ev.clientX-W-10);if(y+H>innerHeight-8)y=Math.max(8,ev.clientY-H-12);tp.style.left=x+"px";tp.style.top=y+"px";
-  clearTimeout(tipOculta.t);if(ev.pointerType==="touch")tipOculta.t=setTimeout(tipOculta,3500)});
-$("#pz-vista").addEventListener("pointerleave",tipOculta);
+let tipToque=false;
+function muestraTip(tx,cx,cy){const tp=$("#pz-tip");if(!tx){tp.hidden=true;return}
+  tp.innerHTML=tx;tp.hidden=false;const W=tp.offsetWidth,H=tp.offsetHeight;let x=cx+14,y=cy+16;
+  if(x+W>innerWidth-8)x=Math.max(8,cx-W-10);if(y+H>innerHeight-8)y=Math.max(8,cy-H-12);tp.style.left=x+"px";tp.style.top=y+"px";
+  clearTimeout(tipOculta.t);if(tipToque)tipOculta.t=setTimeout(tipOculta,3500)}
+$("#pz-vista").addEventListener("pointerover",ev=>{tipToque=ev.pointerType==="touch";muestraTip(tipPz(ev.target),ev.clientX,ev.clientY)});
+// Con el dedo, el puntero «sale» al levantarlo: ahí no se cierra; se cierra solo a los 3,5 s o al desplazar.
+$("#pz-vista").addEventListener("pointerleave",ev=>{if(ev.pointerType!=="touch")tipOculta()});
+// Tocar un rombo redibuja las pistas (y puede mover la vista): el recuadro se vuelve a mostrar junto al rombo nuevo.
+function tipTrasToque(sel){if(!tipToque)return;setTimeout(()=>{const el=document.querySelector(sel);if(!el)return;const b=el.getBoundingClientRect();muestraTip(tipPz(el),b.x+b.width/2,b.y+b.height/2)},60)}
 $("#pistas").addEventListener("pointerup",sueltaPz);$("#pistas").addEventListener("pointercancel",sueltaPz);
 // Teclado: Ctrl+Z deshace, Ctrl+Y o Ctrl+Mayús+Z rehace, y las flechas mueven la pieza elegida (con Mayús, de a 10 px).
 document.addEventListener("keydown",ev=>{
@@ -1400,11 +1453,14 @@ document.addEventListener("click",ev=>{
   const ab1=t.closest("[data-abre]");if(ab1){const l=L[ab1.dataset.abre];l.abierta=!l.abierta;pintaCompo();return}
   const vr1=t.closest("[data-ver]");if(vr1){const l=L[vr1.dataset.ver];l.ver=!l.ver;pintaCompo();return}
   const cd1=t.closest("[data-cand]");if(cd1){memoria();const l=L[cd1.dataset.cand];l.bloq=!l.bloq;if(OBJ.some(o=>o.id===C.sel&&bloqueada(o)))C.sel=null;pintaCompo();return}
-  const co1=t.closest("[data-cando]");if(co1){const o=OBJ.find(z=>z.id===co1.dataset.cando);if(o){memoria();const E=edEsc(true),v=o.nueva?E.nuevas.find(z=>z.id===o.id):(E.p[o.id]||(E.p[o.id]={}));v.bloq=!o.bloq;if(v.bloq&&C.sel===o.id)C.sel=null;cargaEscenaCompo()}pintaCompo();return}
+  const co1=t.closest("[data-cando]");if(co1){const o=OBJ.find(z=>z.id===co1.dataset.cando);if(o){memoria();const E=edEsc(true),v=o.nueva?E.nuevas.find(z=>z.id===o.id):(edP(E,o.id));v.bloq=!o.bloq;
+    // Si vuelve a como venía medido (solo el riel viene bloqueado), deja de contar como un cambio.
+    if(!o.nueva){const pm=pistasDe(ep(S.ep),escena()).P.find(z=>z.id===o.id);if(v.bloq===!!(pm&&pm.riel))delete v.bloq}
+    if(v.bloq&&C.sel===o.id)C.sel=null;cargaEscenaCompo()}pintaCompo();return}
   const fi1=t.closest("[data-fila]");if(fi1){C.sel=fi1.dataset.fila;pintaCompo();return}
   if(t.closest("#compo-recarga")){memoria();delete ED[claveC()];C.kfSel=null;cargaEscenaCompo();pintaCompo();pintaPieza();return}
   if(t.closest("#pieza-del")){const o=OBJ.find(z=>z.id===C.sel);if(!o||bloqueada(o))return;memoria();const E=edEsc(true);
-    if(o.nueva)E.nuevas=E.nuevas.filter(z=>z.id!==o.id);else(E.p[o.id]||(E.p[o.id]={})).quitada=true;
+    if(o.nueva)E.nuevas=E.nuevas.filter(z=>z.id!==o.id);else(edP(E,o.id)).quitada=true;
     if(S.pieza===o.id)S.pieza=null;C.sel=null;C.kfSel=null;cargaEscenaCompo();pintaCompo();pintaPieza();return}
   const cp1=t.closest("[data-pz-capa]");if(cp1){const k=cp1.dataset.pzCapa;C.pzPleg[k]=!C.pzPleg[k];guarda("pzPleg",C.pzPleg);pintaPistas();return}
   if(t.closest("#kf-add")){agregaKf();return}
@@ -1412,9 +1468,9 @@ document.addEventListener("click",ev=>{
   if(t.closest("#pz-menos")){pzZoom(C.pzZoom-10);return}if(t.closest("#pz-mas")){pzZoom(C.pzZoom+10);return}if(t.closest("#pz-todo")){pzZoom(0);return}
   if(t.closest("#kf-del")){const k=C.kfSel;if(!k)return;const E=edEsc(),v=E.nuevas.find(z=>z.id===k.id)||E.p[k.id];if(!v||!v.kf)return;
     if(E.nuevas.includes(v)&&v.kf.length<2){msg("Una pieza nueva necesita al menos un keyframe: para sacarla, usa «Quitar la elegida».","info");return}
-    memoria();v.kf=v.kf.filter(z=>Math.abs(z.t-k.t)>=.05);C.kfSel=null;cargaEscenaCompo();pintaCompo();return}
+    memoria();v.kf=v.kf.filter(z=>Math.abs(z.t-k.t)>=MISMO);C.kfSel=null;cargaEscenaCompo();pintaCompo();return}
   const kf1=t.closest("[data-kf]");if(kf1){const [id,tt]=kf1.dataset.kf.split("|");C.sel=id;const E=edEsc(),v=E.nuevas.find(z=>z.id===id)||E.p[id];
-    C.kfSel=v&&v.kf&&v.kf.some(z=>Math.abs(z.t-+tt)<.05)?{id,t:+tt}:null;if(C.kfSel)$("#kf-accion").value=(v.kf.find(z=>Math.abs(z.t-+tt)<.05).accion)||"";ponMomento(+tt);cargaEscenaCompo();pintaCompo();return}
+    C.kfSel=v&&v.kf&&v.kf.some(z=>Math.abs(z.t-+tt)<MISMO)?{id,t:+tt}:null;if(C.kfSel){C.accDeKf=true;$("#kf-accion").value=(v.kf.find(z=>Math.abs(z.t-+tt)<MISMO).accion)||"";}ponMomento(+tt);cargaEscenaCompo();pintaCompo();tipTrasToque(`[data-kf="${CSS.escape(kf1.dataset.kf)}"]`);return}
   const sa1=t.closest("[data-salta]");if(sa1){const [esc,tt]=sa1.dataset.salta.split("|"),sel=C.sel;eligeEscena(S.ep,esc);if(tt==="fin")ponMomento(dur()-.01);else ponMomento(0);cargaEscenaCompo();pintaCompo();$("#pistas").scrollIntoView({block:"nearest"});return}
   const pz1=t.closest("[data-pz]");if(pz1){const id=pz1.dataset.pz;C.sel=id;if(!OBJ.some(o=>o.id===id)){const f=pistaVista(id);if(f)ponMomento(f.d)}cargaEscenaCompo();pintaCompo();return}
   const pc1=t.closest("[data-pz-carril]");if(pc1&&!t.closest("[data-pz-asa]")){const r=pc1.getBoundingClientRect(),D_=Math.max(pistasDe(ep(S.ep),escena()).fin,dur())||1;C.sel=pc1.dataset.pzCarril;ponMomento(Math.round(Math.max(0,Math.min(1,(ev.clientX-r.left)/r.width))*D_*FPS)/FPS);cargaEscenaCompo();pintaCompo();return}
@@ -1465,7 +1521,8 @@ let tr=null;
 const segDe=ev=>{const r=$("#tl .carril.regla").getBoundingClientRect();return Math.max(0,Math.min(dur(),(ev.clientX-r.left)/r.width*dur()))};
 // El cabezal se arrastra para mirar otro momento: el visor, Disposición y la frase elegida lo siguen.
 let cab=null,cabPend=null,cabIni=null;
-function ponMomento(t){const x=escena(),F=x&&x.frases;S.t=Math.round(Math.max(0,Math.min(dur(),t))*100)/100;
+// El último momento es el último fotograma (dur − 1/30): en dur exacto ya no se ve nada.
+function ponMomento(t){const x=escena(),F=x&&x.frases;S.t=Math.round(Math.max(0,Math.min(dur()-1/30,t))*100)/100;
   if(F){const i=F.findIndex(g=>S.t>=g[1]&&S.t<g[2]);if(i>=0&&i!==S.sel){S.sel=i;S.pal=new Set()}}
   const c=cuadroActual();if(c!==ponMomento.c||(F&&S.sel!==ponMomento.sel)){ponMomento.c=c;ponMomento.sel=S.sel;pintaMesa();return}
   const el=$("#cabezal");if(el){el.style.left=`calc(78px + (100% - 78px) * ${S.t/dur()})`;el.setAttribute("aria-valuenow",Math.round(S.t))}pintaReloj();
@@ -1506,6 +1563,7 @@ function aplica(z){
   S.sel=z.sel??null;S.t=null;S.rango=z.rango||null;S.par=z.par??null;S.pal=new Set(z.pal||[]);S.pide=z.pide||null;S.conDisp=!!z.conDisp;
   // Los borradores de antes de los keyframes guardaban «piezas» de un solo momento: esas no se retoman.
   for(const k of Object.keys(ED))delete ED[k];Object.assign(ED,JSON.parse(JSON.stringify(z.ed||{})));S.t=z.t??null;
+  {const pe=Object.keys(ED).reduce((n,k)=>n+reconcilia(k),0);if(pe)console.warn(`Borrador: ${pe} cambios de disposición no encontraron su pieza (los datos cambiaron).`)}
   C.clave=claveC();C.kfSel=null;HIST.atras=[];HIST.adelante=[];botonesHist();
   if(!S.abiertos.includes(S.ep))S.abiertos.push(S.ep);
   if(z.tipo)ponChip("ch-tipo",z.tipo);if(z.alcance)ponChip("ch-alc",z.alcance);
