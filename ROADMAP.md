@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-12-05**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-12-05**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **109** · 🔄 en curso: **14** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **110** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -165,9 +165,10 @@ gantt
   Ep. 3 · Cinco auditorías visuales del animatic A1 y árbitro :done, e3auditoriavisuala1, 2026-12-04, 1d
   Ep. 3 · Dos muestras de 2 minutos (< 40 MB) :done, e3muestras2min, 2026-12-04, 1d
   Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md) riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones :done, e2nivelep1, 2026-12-05, 1d
+  Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
 ```
 
-Sin fecha (30): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
+Sin fecha (31): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
 
 ## Tareas
 
@@ -441,6 +442,11 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-11-10 → …
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [docs/RUTINA_ELEVENLABS.md](docs/RUTINA_ELEVENLABS.md)
+- [ ] **Página de revisión de episodios (notas por escena, dictado, bandeja y plan)** `f4-pagina-revision` — 🔄 en curso
+  - Entregable: Página en claude.ai (slug 6b5a0e70-fed0-4ed3-9bdc-c139d6ea05a2) con base de datos «notas» y dictado. Lee los 7 episodios del repositorio. Editor de disposición con capas, ejes de objetos y pistas por objeto: keyframes medidos y de Gerson (con acción), entrada y salida arrastrables, continuidad entre escenas, regla con zoom al fotograma y navegación por keyframes; todo viaja en la nota (campo `pistas`). Gerson la probó en la PC el 2026-12-06. Sin voz: los MP3 no se publican. Pendiente: que el video aplique solo las `pistas` (hoy las aplica Claude al procesar la bandeja).
+  - Prevista: — · Real: 2026-12-06 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [revision/README.md](historia/revision/README.md) · [revision/index.html](historia/revision/index.html) · [revision/datos.mjs](historia/revision/datos.mjs)
 
 ### Fase 5 · Medir en las máquinas reales
 
@@ -1079,8 +1085,8 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Entregable: historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md + motor Riel (M1, M2, M5, M6, M7, M11)
   - Prevista: — · Real: 2026-12-04
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Decisiones de Gerson pendientes aplicadas de forma provisional (ver el informe). Sin video completo renderizado.
-  - Evidencia: [003-la-deuda-defraudada/animatic_a2_2026-12-04.md](historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md) · [ep3-a2/hojaA.jpg](historia/out/ep3-a2/hojaA.jpg) · [ep3-a2/hojaB.jpg](historia/out/ep3-a2/hojaB.jpg)
+  - Nota: Decisiones de Gerson pendientes aplicadas de forma provisional (ver el informe). Sin video completo renderizado. Las hojas de contactos (historia/out/ep3-a2/hojaA.jpg y hojaB.jpg) quedaron fuera de git, en out/.
+  - Evidencia: [003-la-deuda-defraudada/animatic_a2_2026-12-04.md](historia/videos/003-la-deuda-defraudada/animatic_a2_2026-12-04.md)
 - [x] **Ep. 3 · Música y sonido montados sobre la voz final** `e3-sonido-montaje` — ✅ hecho
   - Entregable: Bloque audio en las 8 escenas, medido con mezcla_audio.
   - Depende de: `e3-voz-v6`
@@ -1114,6 +1120,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-05
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md](historia/videos/002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md) · [002-saqueo-patriota/auditoria_composicion_2026-12-05.md](historia/videos/002-saqueo-patriota/auditoria_composicion_2026-12-05.md) · [002-saqueo-patriota/auditoria_nivel_guion_2026-12-05.md](historia/videos/002-saqueo-patriota/auditoria_nivel_guion_2026-12-05.md) · [002-saqueo-patriota/animatic_escenas.py](historia/videos/002-saqueo-patriota/animatic_escenas.py) · [002-saqueo-patriota/fuentes.md](historia/videos/002-saqueo-patriota/fuentes.md) · [002-saqueo-patriota/musica_v3_2026-12-05.md](historia/videos/002-saqueo-patriota/musica_v3_2026-12-05.md) · [002-saqueo-patriota/musica_v3_medidas.json](historia/videos/002-saqueo-patriota/musica_v3_medidas.json) · [002-saqueo-patriota/musica_maestros.json](historia/videos/002-saqueo-patriota/musica_maestros.json) · [002-saqueo-patriota/musica_v4_2026-12-05.md](historia/videos/002-saqueo-patriota/musica_v4_2026-12-05.md) · [002-saqueo-patriota/musica_v4_medidas.json](historia/videos/002-saqueo-patriota/musica_v4_medidas.json)
+- [x] **Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB)** `e2-vista-m4` — ✅ hecho
+  - Entregable: out/002-saqueo-patriota-m4-vista.mp4 (fuera de git): 1280×720, 1080,9 s, 47,5 MB, video 260 kb/s y audio AAC 80 kb/s, voz integrada −15,9 LUFS, un solo silencio (350,8–352,8 s, el de s03). Render por trozos de 3000 frames a escala 2/3, el audio también por trozos (el render del audio entero de una vez hizo caer la página de Chrome). Sin escuchar: falta que Gerson la oiga.
+  - Depende de: `e2-nivel-ep1`
+  - Prevista: — · Real: 2026-12-05 → 2026-12-06
+  - Tiempo: H ¿? · A ¿? · R 9103 s en contenedor · tokens ¿?
+  - Evidencia: [002-saqueo-patriota/musica_v4_2026-12-05.md](historia/videos/002-saqueo-patriota/musica_v4_2026-12-05.md)
 
 ## Máquinas
 
