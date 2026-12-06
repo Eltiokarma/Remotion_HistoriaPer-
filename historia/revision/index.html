@@ -1005,6 +1005,11 @@ function pintaArch(){
 }
 
 /* ---------- notas: guardar y cambiar ---------- */
+// Número de nota: el mayor entre lo que ya trajo la base de datos y lo que esta página reservó, para que dos
+// guardados seguidos, antes de que llegue la respuesta, no salgan con el mismo número.
+let ultimoN=0;
+function siguienteN(){ultimoN=Math.max(ultimoN,NOTAS.reduce((m,z)=>Math.max(m,+z.n||0),0))+1;return ultimoN}
+function devuelveN(n){if(ultimoN===n)ultimoN--}
 function msg(t,cl){const m=$("#msg-nota");m.textContent=t;m.className="msg "+(cl||"")}
 async function guardarNota(){
   if(!db){msg("Esta vista no puede guardar notas: ábrela en claude.ai con tu sesión iniciada.","mal");return}
@@ -1012,7 +1017,7 @@ async function guardarNota(){
   const e=ep(S.ep),x=escena(),F=x&&x.frases,texto=$("#txt-nota").value.trim();
   const ke=claveEd(),edita=$("#edita"),f=F&&S.sel!=null?F[S.sel]:null,edicion=edita&&f&&edita.value.trim()&&edita.value.trim()!==f[0]?edita.value.trim():null;
   if(!texto&&!edicion){msg("Escribe o dicta qué cambiarías antes de guardar.","info");$("#txt-nota").focus();return}
-  const alc=chip("ch-alc"),tipo=chip("ch-tipo"),n=NOTAS.reduce((m,z)=>Math.max(m,z.n||0),0)+1;
+  const alc=chip("ch-alc"),tipo=chip("ch-tipo"),n=siguienteN();
   const ws=f?f[0].split(" "):[],pal=[...S.pal].sort((a,b)=>a-b).map(i=>ws[i]).join(" ");
   const o=OBJ.find(z=>z.id===S.pieza);
   const doc={n,ep:S.ep,esc:x?x.id:null,fr:!S.rango&&f?S.sel:null,rango:S.rango?[Math.round(S.rango[0]*100)/100,Math.round(S.rango[1]*100)/100]:null,
@@ -1024,7 +1029,7 @@ async function guardarNota(){
   try{const id="n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36);await db.collection("notas").doc(id).set(doc);
     msg(`Guardada como nota ${n}. Queda sin enviar hasta que toques «Enviar todo a Claude».`,"ok");
     if(edicion)delete EDIC[ke];$("#txt-nota").value="";S.pide=null;S.pal=new Set();S.pieza=null;S.conDisp=false;pintaPrec();pintaAncla();pintaCompo()}
-  catch(err){msg(err&&err.code==="quota_exceeded"?"La base de datos está llena: pídele a Claude que archive las notas verificadas.":"No se pudo guardar la nota. Vuelve a intentarlo en un momento; el texto sigue aquí.","mal")}
+  catch(err){devuelveN(n);msg(err&&err.code==="quota_exceeded"?"La base de datos está llena: pídele a Claude que archive las notas verificadas.":"No se pudo guardar la nota. Vuelve a intentarlo en un momento; el texto sigue aquí.","mal")}
   finally{bt.disabled=!db}
 }
 async function cambia(id,cambio){
@@ -1211,12 +1216,12 @@ function pintaPG(){
 async function guardaDisposicion(){
   if(!db){msg("Esta vista no puede guardar: ábrela en claude.ai con tu sesión iniciada.","mal");return}
   if(!OBJ.length)return;
-  const x=escena(),n=NOTAS.reduce((m,z)=>Math.max(m,z.n||0),0)+1,tx=$("#txt-nota").value.trim();
+  const x=escena(),n=siguienteN(),tx=$("#txt-nota").value.trim();
   const doc={n,ep:S.ep,esc:x?x.id:null,fr:null,rango:null,cita:null,par:null,palabras:null,edicion:null,pieza:null,
     disposicion:dispo(),tipo:"Visual",alcance:"Esta escena",pide:null,
     texto:tx||`Disposición propuesta para la ${x?nEsc(x.id):"escena"}.`,est:"lote",creada:ahora(),actualizada:ahora(),origen:"página"};
   try{await db.collection("notas").doc("n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36)).set(doc);msg(`La disposición quedó guardada como nota ${n}, sin enviar.`,"ok");if(tx)$("#txt-nota").value=""}
-  catch(e){msg("No se pudo guardar la disposición. Vuelve a intentarlo.","mal")}
+  catch(e){devuelveN(n);msg("No se pudo guardar la disposición. Vuelve a intentarlo.","mal")}
 }
 async function enviaLote(){
   const L=lote();if(!db||!L.length)return;
