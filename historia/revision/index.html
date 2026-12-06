@@ -927,6 +927,10 @@ function cuadroActual(){const x=escena();if(!x||!x.cuadros||!x.cuadros.length)re
   // Con datos viejos, que solo miden la mitad de cada frase, el comienzo de la frase caería en la anterior: se toma el de esta.
   const F=x.frases;if(S.t==null&&!S.rango&&F&&S.sel!=null&&Q.length<=F.length&&c.t<F[S.sel][1]){const d=Q.find(q=>q.t>=F[S.sel][1]&&q.t<=F[S.sel][2]);if(d)c=d}
   return c}
+// El visor de la escena muestra la vista final: las piezas como quedan con los cambios de Gerson en este segundo, sin las
+// marcas del editor (ni naranja, ni lo de antes, ni capas escondidas). Se repinta con cada cambio de la disposición.
+function pintaVisor(){const m=$("#cuadro .mqz");if(!m||!escena()||C.clave!==claveC())return;const pc=(v,b)=>(v/b*100).toFixed(2)+"%";
+  m.innerHTML=OBJ.slice().sort((a,b)=>(a.z??0)-(b.z??0)).map(o=>`<span class="mq ${o.capa==="fondo"?"fondo":h(o.k||"imagen")}" style="left:${pc(o.x,1920)};top:${pc(o.y,1080)};width:${pc(o.w,1920)};height:${pc(o.h,1080)}" title="${h(o.n)}">${h(o.n)}</span>`).join("")}
 function maqueta(c){if(!c)return"";const pc=(v,b)=>(v/b*100).toFixed(2)+"%";
   return `<div class="mqz">${c.cajas.slice().sort((a,b)=>(a.z??0)-(b.z??0)).map(z=>`<span class="mq ${esFondo(z)?"fondo":h(z.k)}" style="left:${pc(z.x,1920)};top:${pc(z.y,1080)};width:${pc(z.w,1920)};height:${pc(z.h,1080)}" title="${h(z.n)}">${h(z.n)}</span>`).join("")}</div>`}
 /* pistas: cada objeto medido, seguido de un momento al siguiente, con sus keyframes */
@@ -1075,7 +1079,7 @@ function pintaCompo(){
   const cq=cuadroActual(),xq=escena();
   $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(tKF())}</b>${xq.frases&&!S.rango&&S.t==null&&S.sel!=null?`, al empezar la frase ${S.sel+1}`:""}: siguen al cabezal de la línea de tiempo. Mover, estirar o alinear una pieza deja un keyframe suyo en ese segundo, y entre un keyframe y el siguiente la pieza va en línea recta. Están medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Toca una pieza o su fila para ver su nombre completo. Con el candado bloqueas una capa o una pieza, y con el ojo la escondes; el fondo y el riel empiezan bloqueados. Lo que muevas queda en naranja, con su lugar de antes punteado. Con Mayús o Alt (o «Mover recto») la pieza va solo en horizontal o en vertical, y al estirarla conserva su proporción. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
   $("#con-disp").setAttribute("aria-pressed",S.conDisp);$("#con-disp").disabled=$("#disp-guardar").disabled=!(OBJ.length||tocado());
-  pintaPistas();pintaBarra();
+  pintaPistas();pintaBarra();pintaVisor();
 }
 // Pistas por capa, con regla, zoom y desplazamiento. Solo se reescribe la vista (#pz-vista): el zoom y el botón quedan.
 const FPS=30;

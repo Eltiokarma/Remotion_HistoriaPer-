@@ -55,6 +55,8 @@ el movimiento cambia; una deriva lenta en línea recta no deja rombos. Entre dos
 - Los botones lilas «◂ ESC N» y «ESC N ▸» marcan la continuidad: el objeto viene de la escena anterior (estaba en su
   último momento, con el mismo tipo y nombre, a menos de 80 px) o sigue en la siguiente. Llevan a esa escena. Las
   piezas que solo asoman al empezar, porque vienen saliendo de la anterior, van al final de la lista.
+- El visor de la escena (arriba) muestra la vista final con lo que cambiaste, sin las marcas del editor: se mueve con
+  cada cambio, con deshacer y con las piezas nuevas. Las capas escondidas con el ojo solo se esconden en «Disposición».
 - Lo cambiado se guarda por escena: cambiar de escena no lo pierde, y el borrador (`ed`) lo devuelve al recargar.
   La barra de abajo avisa en qué escenas hay una disposición sin guardar como nota.
 
