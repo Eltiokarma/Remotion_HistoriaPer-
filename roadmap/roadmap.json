@@ -3942,6 +3942,31 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "e2-vista-m4",
+      "fase": "e2",
+      "titulo": "Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB)",
+      "entregable": "out/002-saqueo-patriota-m4-vista.mp4 (fuera de git): 1280×720, 1080,9 s, 47,5 MB, video 260 kb/s y audio AAC 80 kb/s, voz integrada −15,9 LUFS, un solo silencio (350,8–352,8 s, el de s03). Render por trozos de 3000 frames a escala 2/3, el audio también por trozos (el render del audio entero de una vez hizo caer la página de Chrome). Sin escuchar: falta que Gerson la oiga.",
+      "estado": "hecho",
+      "depende_de": [
+        "e2-nivel-ep1"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-05",
+        "fin": "2026-12-06"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/musica_v4_2026-12-05.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 9103,
+        "maquina": "contenedor"
+      }
     }
   ]
 }
