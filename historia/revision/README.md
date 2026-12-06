@@ -43,6 +43,10 @@ el movimiento cambia; una deriva lenta en línea recta no deja rombos. Entre dos
   la barra de desplazamiento, y la vista sigue al cabezal cuando sale de ella. «Ver toda» vuelve a la escena entera.
 - Al acercar el mouse a un rombo (en el celular, al tocarlo) un recuadro dice qué hace: si es medido o tuyo, su
   segundo y fotograma, dónde está y qué cambia desde el keyframe anterior. Las asas y las barras también se explican.
+- «Agregar keyframe» pone un keyframe a la pieza elegida en el segundo del cabezal, sin moverla, con la acción que
+  se escriba al lado («brilla», «se tacha»…). El rombo de una acción es lila con borde naranja; elegirlo trae su acción
+  al campo para cambiarla. En la nota va como `accion` en ese keyframe, y Claude la convierte en un beat o una
+  animación de la escena.
 - Los botones de anterior y siguiente del panel saltan al keyframe, la entrada o la salida más cercana de cualquier
   objeto (la salida es su último fotograma visible) y eligen esa pieza; al lado se lee qué pasa en ese fotograma. Con
   «Solo la elegida» recorren solo los momentos de la pieza elegida. El cabezal del editor de escena se mueve con ellos.
@@ -93,7 +97,7 @@ Por cada nota abierta:
    producir-episodio.
    Una disposición manda por su campo `pistas`: una entrada por cada pieza que Gerson tocó, con `entrada` y
    `salida` (y las medidas, `entrada_medida` y `salida_medida`), `keyframes` en orden con `t` (segundo de la escena),
-   `x`, `y`, `w`, `h` en el cuadro de 1920 × 1080 y `origen` (`medido` o `Gerson`), y además `quitada`, `bloqueada`,
+   `x`, `y`, `w`, `h` en el cuadro de 1920 × 1080, `origen` (`medido` o `Gerson`) y, si Gerson la escribió, `accion` (lo que la pieza hace en ese segundo), y además `quitada`, `bloqueada`,
    `viene_de` y `sigue_en` (la escena con la que continúa). Las piezas nuevas llevan `nueva: true`. Entre dos keyframes
    la pieza va en línea recta; en la escena se traduce a sus props o a sus beats con el peso que corresponda (§4 del
    CLAUDE.md del canal), no con una recta. Si la pieza sigue en otra escena, se cambia en las dos para que el corte no
