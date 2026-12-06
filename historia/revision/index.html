@@ -271,7 +271,7 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .dif .q{text-decoration:line-through;color:var(--rojo)}
 .dif .p{background:var(--salvia-t);border-radius:4px;padding:0 3px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.chips .rot{font-size:13px;color:var(--sub);min-width:4.6em}
+.chips .eti{font-size:13px;color:var(--sub);min-width:4.6em}
 .chips button{min-height:36px;padding:4px 12px;border-radius:99px;border:1px solid var(--linea);background:var(--plano);font-size:13.5px}
 .chips button[aria-pressed=true]{background:var(--tinta);color:var(--ventana);border-color:var(--tinta)}
 .chips button.canal[aria-pressed=true]{background:var(--lila);color:#2b2140;border-color:var(--lila)}
@@ -537,8 +537,8 @@ td:first-child{font-weight:500}
           <p class="ancla" id="ancla"></p>
           <p class="ancla" id="pieza" hidden></p>
           <div class="prec" id="prec"></div>
-          <div class="chips" role="group" aria-label="Tipo de nota" id="ch-tipo"><span class="rot">Tipo</span><button type="button" aria-pressed="true">Guion</button><button type="button" aria-pressed="false">Estructura</button><button type="button" aria-pressed="false">Visual</button><button type="button" aria-pressed="false">Sonido</button><button type="button" aria-pressed="false">Rigor</button></div>
-          <div class="chips" role="group" aria-label="Alcance de la nota" id="ch-alc"><span class="rot">Vale para</span><button type="button" aria-pressed="true">Esta escena</button><button type="button" aria-pressed="false">El episodio</button><button class="canal" type="button" aria-pressed="false">Todo el canal</button></div>
+          <div class="chips" role="group" aria-label="Tipo de nota" id="ch-tipo"><span class="eti">Tipo</span><button type="button" aria-pressed="true">Guion</button><button type="button" aria-pressed="false">Estructura</button><button type="button" aria-pressed="false">Visual</button><button type="button" aria-pressed="false">Sonido</button><button type="button" aria-pressed="false">Rigor</button></div>
+          <div class="chips" role="group" aria-label="Alcance de la nota" id="ch-alc"><span class="eti">Vale para</span><button type="button" aria-pressed="true">Esta escena</button><button type="button" aria-pressed="false">El episodio</button><button class="canal" type="button" aria-pressed="false">Todo el canal</button></div>
           <p class="ancla" id="skill"></p>
           <div class="escribe">
             <textarea id="txt-nota" placeholder="Explica qué cambiarías y por qué, o toca el botón naranja y dilo en voz alta." aria-label="Texto de la nota"></textarea>
