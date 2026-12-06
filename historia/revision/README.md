@@ -15,7 +15,7 @@ quedan en la base de datos de la página, y Claude las lee desde cualquier sesi�
 Las cajas del visor y de «Disposición» se miden con `npm run revision:cajas`. Abre cada escena real de Remotion
 en un navegador y salta a la mitad de cada frase y a un momento por segundo de toda la escena (`CAJAS_PASO=0.5` lo afina). Un momento igual al anterior no se guarda. Ahí anota la caja
 de cada imagen, texto y dibujo visible. No baja imágenes de R2: las que no están en disco se miden con un cuadro gris,
-así que el alto de una imagen puede no ser el real. En la página, el cabezal de la línea de tiempo se arrastra (o se toca la regla) y el visor y «Disposición» muestran el último momento medido que ya pasó. Cada caja guarda su orden de pintado (`z`); en la página se agrupan en capas (fondo, imágenes, dibujos y textos) que se bloquean enteras o por objeto. Al mover una pieza, las piezas cercanas muestran su eje central (vertical y horizontal) y la pieza se pega a él («Ejes de objetos»). Una disposición guardada lleva el segundo de la escena en que se midió (`momento`) y, por pieza, su capa, si estaba bloqueada, si cambió y su posición de antes. Tarda unos tres minutos con todos los episodios y escribe
+así que el alto de una imagen puede no ser el real. En la página, el cabezal de la línea de tiempo se arrastra (o se toca la regla) y el visor muestra el último momento medido que ya pasó; «Disposición» pone cada pieza en línea recta entre sus keyframes (ver «Pistas y keyframes»). Cada caja guarda su orden de pintado (`z`); en la página se agrupan en capas (fondo, imágenes, dibujos y textos) que se bloquean enteras o por objeto. Al mover una pieza, las piezas cercanas muestran su eje central (vertical y horizontal) y la pieza se pega a él («Ejes de objetos»). Una disposición guardada lleva el segundo de la escena en que se guardó (`momento`), por pieza su capa, si estaba bloqueada, si cambió y su posición de antes, y el campo `pistas`. Tarda unos tres minutos con todos los episodios y escribe
 `salida/cajas.json`; `datos.mjs` lo incluye si existe, así que se corre antes que él.
 
 Cuando cambia un episodio (guion, escenas, voz medida, rondas de revisión, roadmap), se regenera y
@@ -26,6 +26,23 @@ se republica:
    `salida/datos.json`. Nunca se republica con `mode: replace` sin mirar antes la lista.
 
 Un episodio nuevo aparece solo: basta con que su carpeta se llame `videos/NNN-nombre`.
+
+## Pistas y keyframes
+
+Bajo el escenario de «Disposición», cada objeto de la escena tiene su pista: una barra de su entrada a su salida.
+La página arma las pistas con los momentos medidos (una caja sigue a la del momento anterior si tiene el mismo
+tipo y nombre, y se queda con la más cercana). Los rombos grises son los keyframes medidos: solo los momentos donde
+el movimiento cambia; una deriva lenta en línea recta no deja rombos. Entre dos keyframes, la pieza va en línea recta.
+
+- Mover, estirar o alinear una pieza deja un keyframe de Gerson (rombo naranja) en el segundo del cabezal. La pieza
+  va de su keyframe anterior a este y de este al siguiente; fuera de ese tramo sigue lo medido. No se congela.
+- Arrastrar un extremo de la barra cambia la entrada o la salida. Un clic en el carril lleva el cabezal a ese
+  segundo; un clic en un rombo, a su keyframe. «Quitar el keyframe elegido» borra uno naranja.
+- Los botones lilas «◂ ESC N» y «ESC N ▸» marcan la continuidad: el objeto viene de la escena anterior (estaba en su
+  último momento, con el mismo tipo y nombre, a menos de 80 px) o sigue en la siguiente. Llevan a esa escena. Las
+  piezas que solo asoman al empezar, porque vienen saliendo de la anterior, van al final de la lista.
+- Lo cambiado se guarda por escena: cambiar de escena no lo pierde, y el borrador (`ed`) lo devuelve al recargar.
+  La barra de abajo avisa en qué escenas hay una disposición sin guardar como nota.
 
 ## Guardar y enviar
 
@@ -64,10 +81,13 @@ Por cada nota abierta:
    toma por escena, según `docs/RUTINA_ELEVENLABS.md`), luego `beats_a_la_voz`, luego `montar_musica`, y
    al final `npm run validar` sobre el episodio entero. Si dos notas se contradicen, decide el árbitro de
    producir-episodio.
-   Una disposición no tiene fotogramas clave: la posición nueva de cada pieza es su **posición de reposo** en la
-   escena, la que tiene en su `momento`. Su entrada, su salida y el movimiento de la cámara se conservan y terminan en
-   esa posición. Si Gerson guardó varias disposiciones de la misma escena en momentos distintos, cada una vale desde
-   su momento.
+   Una disposición manda por su campo `pistas`: una entrada por cada pieza que Gerson tocó, con `entrada` y
+   `salida` (y las medidas, `entrada_medida` y `salida_medida`), `keyframes` en orden con `t` (segundo de la escena),
+   `x`, `y`, `w`, `h` en el cuadro de 1920 × 1080 y `origen` (`medido` o `Gerson`), y además `quitada`, `bloqueada`,
+   `viene_de` y `sigue_en` (la escena con la que continúa). Las piezas nuevas llevan `nueva: true`. Entre dos keyframes
+   la pieza va en línea recta; en la escena se traduce a sus props o a sus beats con el peso que corresponda (§4 del
+   CLAUDE.md del canal), no con una recta. Si la pieza sigue en otra escena, se cambia en las dos para que el corte no
+   salte. Las notas viejas sin `pistas` valen como posición de reposo desde su `momento`.
 5. Responde en la misma nota con `update`: `est: "hecha"`, `resp` (qué cambió y por qué, en dos o tres
    frases claras), `skill` (el skill que usó), `commit` (el hash corto) y `respondida`
    (`AAAA-MM-DD HH:MM`).

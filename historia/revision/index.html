@@ -200,6 +200,32 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .guia.v{top:0;bottom:0;width:1px}.guia.h{left:0;right:0;height:1px}.guia.m{background:var(--naranja)}
 .riel-f{position:absolute;inset:0 0 auto;height:9.63%;background:var(--linea);display:grid;place-items:center;font:600 11px var(--f-ui);color:var(--sub);pointer-events:none}
 .compo-lado{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;align-items:start}
+.pistas{display:grid;gap:3px;max-height:320px;overflow:auto;border:1px solid var(--linea);border-radius:10px;padding:8px 10px;background:var(--plano)}
+.pistas-cab{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:12.5px;color:var(--sub);padding-bottom:4px}
+.pistas-cab b{color:var(--tinta);font-size:13.5px}
+.pz{display:grid;grid-template-columns:150px 46px minmax(0,1fr) 46px;gap:8px;align-items:center;min-height:26px}
+.pz-nom{all:unset;cursor:pointer;font:500 12.5px var(--f-ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:2px 6px;border-radius:6px}
+.pz-nom:focus-visible{outline:2px solid var(--naranja)}
+.pz.sel .pz-nom{background:var(--tinta);color:var(--ventana)}
+.pz.quitada{opacity:.45}.pz.quitada .pz-nom{text-decoration:line-through}
+.pz-carril{position:relative;height:22px;background:var(--pizarra);border-radius:6px;cursor:pointer;touch-action:pan-y}
+.pz-barra{position:absolute;top:5px;bottom:5px;border-radius:4px;background:color-mix(in srgb,var(--durazno) 75%,transparent)}
+.pz-barra.texto{background:color-mix(in srgb,var(--amar) 85%,transparent)}.pz-barra.dibujo{background:color-mix(in srgb,var(--lila) 70%,transparent)}
+.pz-barra.ed{box-shadow:0 0 0 2px var(--naranja)}
+/* Las asas quedan por fuera de la barra, para que un rombo en la entrada o la salida no las tape. */
+.pz-asa{position:absolute;top:-5px;bottom:-5px;width:8px;z-index:5;cursor:ew-resize;touch-action:none;border-radius:3px;background:var(--tinta);opacity:.3}
+.pz-asa::before{content:"";position:absolute;inset:-4px -2px}
+.pz-asa.ent{left:-10px}.pz-asa.sal{right:-10px}.pz.sel .pz-asa,.pz-carril:hover .pz-asa{opacity:.85}
+.kf{position:absolute;top:50%;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;transform:rotate(45deg);border:0;padding:0;border-radius:1px;background:var(--sub);opacity:.55;cursor:pointer;z-index:1}
+.kf:hover,.kf:focus-visible{opacity:1}
+.kf::before{content:"";position:absolute;inset:-5px}
+.kf.g{background:var(--naranja);width:13px;height:13px;margin:-6.5px 0 0 -6.5px;opacity:1;z-index:3}.kf.g.sel{box-shadow:0 0 0 2px var(--tinta)}
+.pz-cab{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--tinta);pointer-events:none;z-index:4}
+/* La continuidad va en su propia columna, a cada lado del carril, para no tapar la barra ni sus asas. */
+.pz-cont{height:20px;border:0;border-radius:4px;font:600 10px var(--f-ui);padding:0 5px;background:var(--lila);color:#2b2140;cursor:pointer}
+.pz-cont.de{justify-self:end}.pz-cont.en{justify-self:start}
+.pz-hueco{display:block}
+@media (max-width:760px){.pz{grid-template-columns:84px 40px minmax(0,1fr) 40px;gap:4px}.pz-cont{padding:0 3px;font-size:9.5px}}
 .reglas-c{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:13.5px}
 .reglas-c li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:6px}
 .reglas-c .si{color:var(--verde);font-weight:700}.reglas-c .no{color:var(--rojo);font-weight:700}
@@ -350,7 +376,6 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .est.lote{background:var(--naranja-t);color:var(--tinta)}
 
 /* bandeja */
-.dlg{max-width:min(460px,92vw);border:1px solid var(--linea);border-radius:14px;background:var(--plano);color:var(--tinta);padding:18px 20px}.dlg::backdrop{background:rgba(0,0,0,.35)}.dlg h2{margin:0 0 8px;font-size:18px}.dlg .acc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .filtros{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .filtros select{font:15px var(--f-ui);min-height:40px;border:1px solid var(--linea);border-radius:10px;background:var(--plano);color:var(--tinta);padding:0 8px;max-width:100%}
 .kanban{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -452,9 +477,7 @@ td:first-child{font-weight:500}
 <div class="app">
   <header class="barra">
     <div class="marca"><i aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 19V7l7-3 7 3v12M9 19v-6h6v6"/></svg></i>Revisión · Historia del Altiplano</div>
-    <dialog id="dlg-esc" class="dlg" aria-labelledby="dlg-esc-tit"><h2 id="dlg-esc-tit">La disposición no está guardada</h2><p id="dlg-esc-txt"></p>
-      <div class="acc"><button class="tecla on" type="button" data-dlg="guardar">Guardarla y seguir</button><button class="tecla" type="button" data-dlg="descartar">Descartar y seguir</button><button class="tecla" type="button" data-dlg="quedar">Quedarme</button></div></dialog>
-    <p class="aviso" id="aviso">Cargando los episodios del repositorio…</p>
+        <p class="aviso" id="aviso">Cargando los episodios del repositorio…</p>
     <nav class="pest" id="pest" aria-label="Vistas"></nav>
   </header>
 
@@ -535,6 +558,7 @@ td:first-child{font-weight:500}
           </div>
           <p class="sub solo-cel">En el celular, toca una pieza para elegirla y después arrástrala. Fuera de la pieza elegida, el dedo desplaza la página.</p>
           <div class="compo-g"><div class="escenario" id="escenario"></div><div class="capas"><div class="capas-cab"><h3>Capas</h3><span class="sub">de adelante hacia atrás</span></div><div class="capas-lista" id="capas"></div></div></div>
+          <div class="pistas" id="pistas"></div>
           <div class="compo-lado">
             <div class="tabla"><table style="min-width:0;font-size:12.5px"><thead><tr><th>Lo que cambiaste</th><th>x</th><th>y</th><th>ancho</th><th>alto</th></tr></thead><tbody id="compo-t"></tbody></table></div>
             <ul class="reglas-c" id="compo-r"></ul>
@@ -860,15 +884,79 @@ function cuadroActual(){const x=escena();if(!x||!x.cuadros||!x.cuadros.length)re
   return c}
 function maqueta(c){if(!c)return"";const pc=(v,b)=>(v/b*100).toFixed(2)+"%";
   return `<div class="mqz">${c.cajas.slice().sort((a,b)=>(a.z??0)-(b.z??0)).map(z=>`<span class="mq ${esFondo(z)?"fondo":h(z.k)}" style="left:${pc(z.x,1920)};top:${pc(z.y,1080)};width:${pc(z.w,1920)};height:${pc(z.h,1080)}" title="${h(z.n)}">${h(z.n)}</span>`).join("")}</div>`}
-function cargaEscenaCompo(forzar){
-  const c=cuadroActual(),clave=S.ep+"|"+S.esc+"|"+(c?c.t:"");
-  if(!forzar&&(C.tocado||C.clave===clave))return;
-  C.clave=clave;C.tocado=false;C.sel=null;C.apunta=null;S.pieza=null;if(!forzar){HIST.atras=[];HIST.adelante=[];botonesHist()}
-  C.base=null;OBJ=c?c.cajas.map((z,i)=>{const x=Math.max(0,z.x),y=Math.max(0,z.y),w=Math.min(1920,z.x+z.w)-x,hh=Math.min(1080,z.y+z.h)-y;
-    return w<10||hh<10?null:{id:"e"+i,n:z.n,k:z.k,capa:capaDe(z),z:z.z??i,x,y,w,h:hh,ox:x,oy:y,ow:w,oh:hh,bloq:esRiel(z)}}).filter(Boolean):[];
+/* pistas: cada objeto medido, seguido de un momento al siguiente, con sus keyframes */
+// Las cajas medidas se encadenan por nombre y tipo: en cada momento, cada caja se une a la pista viva más cercana con su mismo
+// nombre. Una pista entra en el primer momento en que su objeto se ve y sale en el primero en que ya no está. Sus keyframes
+// medidos son los momentos en que la caja cambia y el último de cada tramo quieto. Entre dos keyframes, la posición se
+// interpola en línea recta. Un keyframe de Gerson reemplaza al medido del mismo segundo.
+const PISTAS={};
+const recorta=z=>{const x=Math.max(0,z.x),y=Math.max(0,z.y),w=Math.min(1920,z.x+z.w)-x,hh=Math.min(1080,z.y+z.h)-y;return w<10||hh<10?null:{x,y,w,h:hh}};
+const clavePista=z=>z.k+"|"+z.n;
+// Keyframes medidos: se queda un momento solo si la línea recta entre el anterior que quedó y el siguiente no pasa por él
+// (más de 1,5 px de diferencia). Así una deriva lenta de 1 px por segundo no deja un rombo en cada segundo.
+function simplifica(m){if(m.length<3)return m.slice();const K=[m[0]];
+  for(let i=1;i<m.length-1;i++){const a=K[K.length-1],c=m[i+1],u=(m[i].t-a.t)/(c.t-a.t);
+    if(["x","y","w","h"].some(k=>Math.abs(a[k]+(c[k]-a[k])*u-m[i][k])>=1.5))K.push(m[i])}
+  K.push(m[m.length-1]);return K}
+const igualCaja=(a,b)=>Math.abs(a.x-b.x)<1&&Math.abs(a.y-b.y)<1&&Math.abs(a.w-b.w)<1&&Math.abs(a.h-b.h)<1;
+function pistasDe(e,x){const ck=e.id+"|"+x.id;if(PISTAS[ck])return PISTAS[ck];
+  const Q=x.cuadros||[],fin=x.durVoz||x.dur||0,P=[];let vivas=[];
+  for(const q of Q){const cs=q.cajas.map(z=>({z,r:recorta(z)})).filter(c=>c.r),pares=[];
+    cs.forEach((c,ci)=>{for(const p of vivas)if(p.clave===clavePista(c.z)){const u=p.m[p.m.length-1];pares.push([Math.hypot(u.x+u.w/2-c.r.x-c.r.w/2,u.y+u.h/2-c.r.y-c.r.h/2),p,ci])}});
+    pares.sort((a,b)=>a[0]-b[0]);const usP=new Set(),usC=new Set(),nuevas=[];
+    for(const [,p,ci] of pares){if(usP.has(p)||usC.has(ci))continue;usP.add(p);usC.add(ci);p.m.push(Object.assign({t:q.t,z:cs[ci].z.z??0},cs[ci].r))}
+    cs.forEach((c,ci)=>{if(usC.has(ci))return;const p={id:"k"+P.length,n:c.z.n,k:c.z.k,clave:clavePista(c.z),capa:capaDe(c.z),riel:esRiel(c.z),desde:q.t,hasta:null,m:[Object.assign({t:q.t,z:c.z.z??0},c.r)]};P.push(p);nuevas.push(p)});
+    for(const p of vivas)if(!usP.has(p))p.hasta=q.t;
+    vivas=[...usP,...nuevas]}
+  for(const p of vivas)p.hasta=Math.max(fin,p.m[p.m.length-1].t+.01);
+  for(const p of P){const m=p.m;p.kf=simplifica(m);p.cambios=p.kf.slice(1).filter(c=>{const i=m.indexOf(c);return !igualCaja(c,m[i-1])||(i<m.length-1&&!igualCaja(c,m[i+1]))}).map(c=>c.t)}
+  return PISTAS[ck]={P,fin,primero:Q.length?Q[0].t:0,ultimo:Q.length?Q[Q.length-1].t:0}}
+// Posición en el segundo t: en línea recta entre el keyframe anterior y el siguiente; antes del primero y después del último, quieta.
+function interp(K,t){if(!K.length)return null;if(t<=K[0].t)return K[0];const u=K[K.length-1];if(t>=u.t)return u;
+  for(let i=1;i<K.length;i++)if(K[i].t>=t){const a=K[i-1],b=K[i],f=(t-a.t)/((b.t-a.t)||1);return {x:a.x+(b.x-a.x)*f,y:a.y+(b.y-a.y)*f,w:a.w+(b.w-a.w)*f,h:a.h+(b.h-a.h)*f}}return u}
+// Lo que Gerson cambió, por escena: keyframes, entrada y salida, candado y piezas quitadas o nuevas. Se conserva al ir a otra
+// escena y viaja en el borrador.
+const ED={},GUARD={};
+const claveC=()=>S.ep+"|"+S.esc;
+function edEsc(crea){const k=claveC();if(!ED[k]&&crea)ED[k]={p:{},nuevas:[]};return ED[k]||{p:{},nuevas:[]}}
+const pistaEditada=v=>!!v&&((v.kf&&v.kf.length>0)||v.bloq!=null||!!v.quitada||v.desde!=null||v.hasta!=null);
+const edVacio=E=>!E||(!(E.nuevas||[]).length&&!Object.values(E.p||{}).some(pistaEditada));
+const tocado=()=>!edVacio(ED[claveC()]);
+const firmaEd=k=>JSON.stringify(ED[k]||null);
+const tKF=()=>Math.round(tVisor()*100)/100;
+function kfsDe(p,v){const g=(v&&v.kf)||[];return [...p.kf.filter(m=>!g.some(k=>Math.abs(k.t-m.t)<.05)).map(m=>Object.assign({o:"medido"},m)),...g.map(k=>Object.assign({o:"Gerson"},k))].sort((a,b)=>a.t-b.t)}
+const redondea=o=>{for(const c of ["x","y","w","h","ox","oy","ow","oh"])if(o[c]!=null)o[c]=Math.round(o[c]);return o};
+function cargaEscenaCompo(){
+  const e=ep(S.ep),x=escena(),t=tKF(),k=claveC();
+  if(C.clave!==k){C.clave=k;C.sel=null;C.apunta=null;C.kfSel=null;S.pieza=null;HIST.atras=[];HIST.adelante=[];botonesHist()}
+  OBJ=[];if(!e||!x)return;const E=edEsc(),{P}=pistasDe(e,x);
+  for(const p of P){const v=E.p[p.id]||{};if(v.quitada)continue;const d=v.desde??p.desde,ha=v.hasta??p.hasta;if(t<d-1e-6||t>=ha)continue;
+    const m=interp(p.kf,t),q=v.kf&&v.kf.length?interp(kfsDe(p,v),t):m,zs=p.m.filter(c=>c.t<=t+1e-6).pop()||p.m[0];
+    OBJ.push(redondea({id:p.id,n:p.n,k:p.k,capa:p.capa,z:zs.z,x:q.x,y:q.y,w:q.w,h:q.h,ox:m.x,oy:m.y,ow:m.w,oh:m.h,bloq:v.bloq??p.riel}))}
+  E.nuevas.forEach((p,i)=>{if(t<p.desde-1e-6||t>=p.hasta)return;const q=interp(p.kf,t);if(q)OBJ.push(redondea({id:p.id,n:p.n,k:p.k,capa:p.capa,z:1e6+i,x:q.x,y:q.y,w:q.w,h:q.h,ox:null,oy:null,ow:null,oh:null,bloq:!!p.bloq,nueva:true}))});
 }
+// Mover, estirar o alinear una pieza deja un keyframe suyo en el segundo del cabezal (o cambia el que ya había ahí).
+function fija(o){const E=edEsc(true),t=tKF(),kf={t,x:Math.round(o.x),y:Math.round(o.y),w:Math.round(o.w),h:Math.round(o.h)};
+  const due=o.nueva?E.nuevas.find(z=>z.id===o.id):(E.p[o.id]||(E.p[o.id]={}));if(!due)return;const lst=due.kf||(due.kf=[]);
+  const i=lst.findIndex(z=>Math.abs(z.t-t)<.05);if(i>=0)lst[i]=kf;else{lst.push(kf);lst.sort((a,b)=>a.t-b.t)}
+  C.kfSel={id:o.id,t}}
+// Una pista sigue de la escena anterior si entra en el primer momento medido y allá había una con su nombre, en el último
+// momento y a menos de 80 px; lo mismo hacia la escena siguiente.
+function continuidad(e,x){const i=e.e.findIndex(y=>y.id===x.id),A=e.e[i-1],B=e.e[i+1],{P,primero,ultimo}=pistasDe(e,x),de={},en={};
+  const cerca=(a,b)=>Math.hypot(a.x+a.w/2-b.x-b.w/2,a.y+a.h/2-b.y-b.h/2)<80;
+  if(A&&A.cuadros&&A.cuadros.length){const pa=pistasDe(e,A);for(const p of P)if(p.desde<=primero+1e-6){const q=pa.P.find(q=>q.clave===p.clave&&q.m[q.m.length-1].t>=pa.ultimo-1e-6&&cerca(q.m[q.m.length-1],p.m[0]));if(q)de[p.id]=A.id}}
+  if(B&&B.cuadros&&B.cuadros.length){const pb=pistasDe(e,B);for(const p of P)if(p.m[p.m.length-1].t>=ultimo-1e-6){const q=pb.P.find(q=>q.clave===p.clave&&q.desde<=pb.primero+1e-6&&cerca(q.m[0],p.m[p.m.length-1]));if(q)en[p.id]=B.id}}
+  return {de,en}}
+// Para la nota: cada pista que Gerson tocó, con su entrada, su salida y todos sus keyframes (medidos y suyos).
+function pistasNota(){const e=ep(S.ep),x=escena();if(!e||!x)return null;const E=edEsc(),{P}=pistasDe(e,x),c=continuidad(e,x),r2=v=>Math.round(v*100)/100;
+  const caja=k=>({t:r2(k.t),x:Math.round(k.x),y:Math.round(k.y),w:Math.round(k.w),h:Math.round(k.h)}),out=[];
+  for(const p of P){const v=E.p[p.id];if(!pistaEditada(v))continue;
+    out.push({n:p.n,k:p.k,capa:p.capa,entrada:r2(v.desde??p.desde),salida:r2(v.hasta??p.hasta),entrada_medida:r2(p.desde),salida_medida:r2(p.hasta),
+      keyframes:kfsDe(p,v).map(k=>Object.assign(caja(k),{origen:k.o})),quitada:!!v.quitada,bloqueada:v.bloq??p.riel,viene_de:c.de[p.id]||null,sigue_en:c.en[p.id]||null})}
+  for(const p of E.nuevas)out.push({n:p.n,k:p.k,capa:p.capa,nueva:true,entrada:r2(p.desde),salida:r2(p.hasta),keyframes:p.kf.map(k=>Object.assign(caja(k),{origen:"Gerson"})),bloqueada:!!p.bloq});
+  return out.length?out:null}
 // El segundo de la escena (en la línea de tiempo de la página) en que se midieron las cajas de esta disposición.
-const momentoCompo=()=>{const c=cuadroActual();return c?c.t:null};
+const momentoCompo=()=>tKF();
 const movida=o=>o.ox==null||o.x!==o.ox||o.y!==o.oy||o.w!==o.ow||o.h!==o.oh;
 const dispo=()=>OBJ.map(z=>({n:z.n,k:z.k||null,capa:z.capa||null,z:z.z??null,x:z.x,y:z.y,w:z.w,h:z.h,bloqueada:bloqueada(z),cambio:movida(z),antes:z.ox==null?null:{x:z.ox,y:z.oy,w:z.ow,h:z.oh}}));
 // Reglas de composición: solo en lo que Gerson movió o agregó; los objetos de la escena real ya están decididos.
@@ -905,8 +993,12 @@ function pintaCompo(){
       <button class="ic" type="button" data-cand="${id}" aria-pressed="${l.bloq}" aria-label="${l.bloq?"Desbloquear":"Bloquear"} la capa ${nom}" title="${l.bloq?"Desbloquear":"Bloquear"} la capa">${svgI(l.bloq?"cand":"abierto")}</button></header>
       <ul>${os.map(o=>`<li class="fila${o.id===C.sel?" sel":""}${bloqueada(o)?" bloq":""}" data-fila="${o.id}">${inc(o)?`<i class="pt mal" title="Incumple una regla"></i>`:movida(o)?`<i class="pt mov" title="Movida"></i>`:""}<span class="nom">${h(o.n)}</span><span class="med tn">${Math.round(o.w)} × ${Math.round(o.h)}</span>
         <button class="ic" type="button" data-cando="${o.id}" aria-pressed="${!!o.bloq}" ${l.bloq?"disabled":""} aria-label="${o.bloq?"Desbloquear":"Bloquear"} ${h(o.n)}">${svgI(o.bloq||l.bloq?"cand":"abierto")}</button></li>`).join("")}</ul></section>`}).join("")||`<p class="sub" style="padding:10px 12px">Sin objetos.</p>`;
-  const cambiadas=OBJ.filter(movida),fl=(a,b)=>a==null||a===b?"":`${a} → `;
-  $("#compo-t").innerHTML=cambiadas.length?cambiadas.map(o=>`<tr><td>${h(o.n)} <span class="est lote">${o.ox==null?"nueva":"movida"}</span></td><td class="tn">${fl(o.ox,o.x)}${Math.round(o.x)}</td><td class="tn">${fl(o.oy,o.y)}${Math.round(o.y)}</td><td class="tn">${fl(o.ow,o.w)}${Math.round(o.w)}</td><td class="tn">${fl(o.oh,o.h)}${Math.round(o.h)}</td></tr>`).join(""):`<tr><td colspan="5">Todavía no moviste ni agregaste nada.</td></tr>`;
+  const EE=edEsc(),pz=ep(S.ep)&&escena()?pistasDe(ep(S.ep),escena()).P:[],nomP=id=>(pz.find(p=>p.id===id)||{n:id}).n,filasT=[];
+  for(const [id,v] of Object.entries(EE.p)){if(v.quitada)filasT.push(`<tr><td>${h(nomP(id))} <span class="est lote">quitada</span></td><td colspan="4"></td></tr>`);
+    if(v.desde!=null||v.hasta!=null)filasT.push(`<tr><td>${h(nomP(id))} <span class="est lote">entra y sale</span></td><td colspan="4" class="tn">${v.desde!=null?`entra en ${coma(v.desde)} s `:""}${v.hasta!=null?`sale en ${coma(v.hasta)} s`:""}</td></tr>`);
+    for(const k of v.kf||[])filasT.push(`<tr><td>${h(nomP(id))} <span class="est lote">${coma(k.t)} s</span></td><td class="tn">${k.x}</td><td class="tn">${k.y}</td><td class="tn">${k.w}</td><td class="tn">${k.h}</td></tr>`)}
+  for(const p of EE.nuevas)for(const k of p.kf)filasT.push(`<tr><td>${h(p.n)} <span class="est lote">nueva · ${coma(k.t)} s</span></td><td class="tn">${k.x}</td><td class="tn">${k.y}</td><td class="tn">${k.w}</td><td class="tn">${k.h}</td></tr>`);
+  $("#compo-t").innerHTML=filasT.length?filasT.join(""):`<tr><td colspan="5">Todavía no moviste ni agregaste nada.</td></tr>`;
   const li=(ok,t)=>`<li><span class="${ok?"si":"no"}">${ok?"✓":"✕"}</span><span>${t}</span></li>`;
   const nom=l=>l.map(o=>"«"+h(o.n)+"»").join(" y ");
   $("#compo-r").innerHTML=R.rev.length?li(!R.riel.length,R.riel.length?`${nom(R.riel)} sube de los 140 px, donde manda el riel.`:"Lo que moviste no sube de los 140 px, donde manda el riel.")
@@ -914,17 +1006,39 @@ function pintaCompo(){
     +li(!R.pares.length,R.pares.length?`Entre «${h(R.pares[0][0].n)}» y «${h(R.pares[0][1].n)}» hay menos de 24 px de aire.`:"Lo que moviste tiene al menos 24 px de aire con sus vecinos.")
     +li(!R.sinLinea.length,R.sinLinea.length?`El borde izquierdo o el centro de ${nom(R.sinLinea)} no cae en ninguna línea de la rejilla.`:"Lo que moviste cae en una línea de la rejilla."):`<li><span></span><span>Las reglas de composición se revisan en lo que muevas o agregues.</span></li>`;
   const cq=cuadroActual(),xq=escena();
-  $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(cq.t)}</b>${xq.frases&&!S.rango&&S.t==null&&S.sel!=null?`, al empezar la frase ${S.sel+1}`:""}, medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Toca una pieza o su fila para ver su nombre completo. Con el candado bloqueas una capa o una pieza, y con el ojo la escondes; el fondo y el riel empiezan bloqueados. Lo que muevas queda en naranja, con su lugar de antes punteado. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
-  $("#con-disp").setAttribute("aria-pressed",S.conDisp);$("#con-disp").disabled=$("#disp-guardar").disabled=!OBJ.length;
+  $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(tKF())}</b>${xq.frases&&!S.rango&&S.t==null&&S.sel!=null?`, al empezar la frase ${S.sel+1}`:""}: siguen al cabezal de la línea de tiempo. Mover, estirar o alinear una pieza deja un keyframe suyo en ese segundo, y entre un keyframe y el siguiente la pieza va en línea recta. Están medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Toca una pieza o su fila para ver su nombre completo. Con el candado bloqueas una capa o una pieza, y con el ojo la escondes; el fondo y el riel empiezan bloqueados. Lo que muevas queda en naranja, con su lugar de antes punteado. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
+  $("#con-disp").setAttribute("aria-pressed",S.conDisp);$("#con-disp").disabled=$("#disp-guardar").disabled=!(OBJ.length||tocado());
+  pintaPistas();pintaBarra();
+}
+function pintaPistas(){
+  const box=$("#pistas"),e=ep(S.ep),x=escena();if(!e||!x){box.innerHTML="";return}
+  const {P,fin}=pistasDe(e,x),E=edEsc(),t=tKF(),D_=Math.max(fin,dur())||1,pc=v=>(Math.max(0,Math.min(v,D_))/D_*100).toFixed(2)+"%",c=continuidad(e,x);
+  // Una cola: la pieza solo asoma en el primer segundo porque viene saliendo de la escena anterior. Va al final de la lista.
+  const cola=f=>!f.nueva&&c.de[f.p.id]&&f.ha<=f.d+1?1:0;
+  const filas=[...P.filter(p=>p.capa!=="fondo"&&!p.riel).map(p=>({p,v:E.p[p.id]||{},nueva:false})),...E.nuevas.map(p=>({p,v:p,nueva:true}))]
+    .map(f=>Object.assign(f,{d:f.nueva?f.p.desde:(f.v.desde??f.p.desde),ha:f.nueva?f.p.hasta:(f.v.hasta??f.p.hasta)})).sort((a,b)=>cola(a)-cola(b)||a.d-b.d||a.p.n.localeCompare(b.p.n));
+  const nEs=id=>nEsc(id);
+  const fila=({p,v,nueva,d,ha})=>{const id=p.id,g=(nueva?p.kf:v.kf)||[],ed=nueva||v.desde!=null||v.hasta!=null;
+    return `<div class="pz${id===C.sel?" sel":""}${v.quitada?" quitada":""}"><button class="pz-nom" type="button" data-pz="${id}" title="${h(p.n)} · entra en ${coma(Math.round(d*100)/100)} s y sale en ${coma(Math.round(ha*100)/100)} s">${h(p.n)}</button>
+      ${c.de[id]?`<button class="pz-cont de" type="button" data-salta="${h(c.de[id])}|fin" title="Viene de la ${nEs(c.de[id])}: ir a su final">◂ ${nEs(c.de[id])}</button>`:`<i class="pz-hueco"></i>`}
+      <div class="pz-carril" data-pz-carril="${id}"><span class="pz-barra ${h(p.k||"imagen")}${ed?" ed":""}" style="left:${pc(d)};width:calc(${pc(ha)} - ${pc(d)})">${v.quitada?"":`<i class="pz-asa ent" data-pz-asa="${id}|desde" title="Entrada: arrástrala"></i><i class="pz-asa sal" data-pz-asa="${id}|hasta" title="Salida: arrástrala"></i>`}</span>
+      ${nueva?"":p.cambios.filter(z=>!g.some(k=>Math.abs(k.t-z)<.05)).map(z=>`<button class="kf" type="button" data-kf="${id}|${z}" style="left:${pc(z)}" title="Keyframe medido en ${coma(z)} s"></button>`).join("")}
+      ${g.map(k=>`<button class="kf g${C.kfSel&&C.kfSel.id===id&&Math.abs(C.kfSel.t-k.t)<.05?" sel":""}" type="button" data-kf="${id}|${k.t}" style="left:${pc(k.t)}" title="Tu keyframe en ${coma(k.t)} s"></button>`).join("")}
+      <i class="pz-cab" style="left:${pc(t)}"></i></div>
+      ${c.en[id]?`<button class="pz-cont en" type="button" data-salta="${h(c.en[id])}|0" title="Sigue en la ${nEs(c.en[id])}: ir a su comienzo">${nEs(c.en[id])} ▸</button>`:`<i class="pz-hueco"></i>`}</div>`};
+  const kfOk=C.kfSel&&(edEsc().nuevas.find(z=>z.id===C.kfSel.id)||{kf:(E.p[C.kfSel.id]||{}).kf||[]}).kf.some(k=>Math.abs(k.t-C.kfSel.t)<.05);
+  box.innerHTML=`<div class="pistas-cab"><b>Pistas de los objetos</b><span>Cada barra va de la entrada a la salida del objeto. Rombo gris: keyframe medido; naranja: tuyo. Arrastra los extremos de una barra para cambiar su entrada o su salida.</span>
+    <button class="tecla chica" id="kf-del" type="button" ${kfOk?"":"disabled"}>Quitar el keyframe elegido</button></div>`
+    +(filas.length?filas.map(fila).join(""):`<p class="sub">Esta escena no tiene objetos medidos fuera del fondo.</p>`);
 }
 function pintaPieza(){const o=OBJ.find(z=>z.id===S.pieza),p=$("#pieza");p.hidden=!o;if(o)p.innerHTML=`La nota también apunta a la pieza <b>«${h(o.n)}»</b>, en x <b class="tn">${Math.round(o.x)}</b> e y <b class="tn">${Math.round(o.y)}</b> del cuadro. <button class="plegar" data-quita="1" type="button">Quitar la pieza</button>`}
 function anotaPieza(id){const o=OBJ.find(z=>z.id===id);if(!o)return;C.sel=id;S.pieza=id;pintaCompo();pintaPieza();ponChip("ch-tipo","Visual");pintaSkill();
   const tx=$("#txt-nota");if(!tx.value.trim())tx.value=`Sobre la pieza «${o.n}»: `;$("#caja-nota").open=true;tx.focus();tx.setSelectionRange(tx.value.length,tx.value.length)}
 /* deshacer y rehacer: cada cambio guarda antes una foto de las piezas y de las capas */
 const HIST={atras:[],adelante:[]};
-const fotoCompo=()=>JSON.stringify({OBJ,L,tocado:C.tocado,sel:C.sel});
+const fotoCompo=()=>JSON.stringify({ed:ED[claveC()]||null,L,sel:C.sel,kfSel:C.kfSel||null});
 function memoria(f){HIST.atras.push(f||fotoCompo());if(HIST.atras.length>100)HIST.atras.shift();HIST.adelante=[];botonesHist()}
-function vuelve(de,a){if(!de.length)return;a.push(fotoCompo());const z=JSON.parse(de.pop());OBJ=z.OBJ;Object.keys(L).forEach(k=>Object.assign(L[k],z.L[k]));C.tocado=z.tocado;C.sel=OBJ.some(o=>o.id===z.sel)?z.sel:null;arr=null;pintaCompo();pintaPieza();botonesHist()}
+function vuelve(de,a){if(!de.length)return;a.push(fotoCompo());const z=JSON.parse(de.pop());if(z.ed)ED[claveC()]=z.ed;else delete ED[claveC()];Object.keys(L).forEach(k=>Object.assign(L[k],z.L[k]));C.sel=z.sel;C.kfSel=z.kfSel;arr=null;cargaEscenaCompo();pintaCompo();pintaPieza();botonesHist()}
 const deshacer=()=>vuelve(HIST.atras,HIST.adelante),rehacer=()=>vuelve(HIST.adelante,HIST.atras);
 function botonesHist(){const d=$("#h-deshacer"),r=$("#h-rehacer");if(d)d.disabled=!HIST.atras.length;if(r)r.disabled=!HIST.adelante.length}
 let arr=null,ultClic={};
@@ -946,12 +1060,11 @@ $("#escenario").addEventListener("pointermove",ev=>{if(!arr){if(ev.pointerType!=
   if(arr.toque){if(Math.hypot(ev.clientX-arr.dx,ev.clientY-arr.dy)>8)arr.movio=true;return}
   if(!arr.movio&&Math.hypot(ev.clientX-arr.dx,ev.clientY-arr.dy)<3)return;
   if(!arr.movio){arr.movio=true;memoria(arr.foto)}
-  C.tocado=true;
-  if(arr.m){o.w=Math.round(Math.max(20,Math.min(1920-o.x,arr.w0+(ev.clientX-arr.dx)*arr.k)));o.h=Math.round(Math.max(12,Math.min(1080-o.y,arr.h0+(ev.clientY-arr.dy)*arr.k)));pintaCompo();return}
+  if(arr.m){o.w=Math.round(Math.max(20,Math.min(1920-o.x,arr.w0+(ev.clientX-arr.dx)*arr.k)));o.h=Math.round(Math.max(12,Math.min(1080-o.y,arr.h0+(ev.clientY-arr.dy)*arr.k)));fija(o);pintaCompo();return}
   let x=arr.x0+(ev.clientX-arr.dx)*arr.k,y=arr.y0+(ev.clientY-arr.dy)*arr.k;
   const [ox,oy]=C.objetos?imanObjetos(o,x,y):[null,null];if(ox!=null)x=ox;if(oy!=null)y=oy;
   if(C.iman){const im=(v,t,G)=>{for(const g of G)for(const d of [0,t/2,t])if(Math.abs(v+d-g)<18)return g-d;return v};if(ox==null)x=im(x,o.w,GX);if(oy==null)y=im(y,o.h,GY)}
-  o.x=Math.round(Math.max(0,Math.min(1920-o.w,x)));o.y=Math.round(Math.max(0,Math.min(1080-o.h,y)));C.guiasO=C.objetos?ejes(o):[];pintaCompo();if(S.pieza===o.id)pintaPieza()});
+  o.x=Math.round(Math.max(0,Math.min(1920-o.w,x)));o.y=Math.round(Math.max(0,Math.min(1080-o.h,y)));fija(o);C.guiasO=C.objetos?ejes(o):[];pintaCompo();if(S.pieza===o.id)pintaPieza()});
 const suelta=ev=>{if(!arr)return;const a=arr;arr=null;if(C.guiasO.length){C.guiasO=[];pintaCompo()}
   // Toque en el celular: si el dedo no se movió, elige la pieza tocada o suelta la elegida; si se movió, fue un desplazamiento de la página.
   if(a.toque){if(ev&&ev.type==="pointerup"&&!a.movio){if(a.o){C.sel=a.o.id;L[a.o.capa].abierta=true;pintaCompo();muestraFila(a.o.id);ultClic={id:a.o.id,t:Date.now()}}else if(C.sel){C.sel=null;pintaCompo();ultClic={}}}return}
@@ -963,6 +1076,20 @@ if(window.ResizeObserver)new ResizeObserver(()=>{if(!arr)pintaCompo()}).observe(
 // debajo de ella y no detrás. Su alto cambia cuando el texto pasa a dos renglones, así que el margen se mide.
 {const gd=$("#guardado"),margen=()=>{document.documentElement.style.scrollPaddingTop=getComputedStyle(gd).position==="sticky"?gd.offsetHeight+8+"px":""};
   margen();addEventListener("resize",margen);if(window.ResizeObserver)new ResizeObserver(margen).observe(gd)}
+// Entrada y salida: se arrastran los extremos de la barra de cada pista.
+let pzArr=null;
+function pistaVista(id){const e=ep(S.ep),x=escena();if(!e||!x)return null;const E=edEsc(),n=E.nuevas.find(z=>z.id===id);if(n)return {p:n,v:n,nueva:true,d:n.desde,ha:n.hasta};
+  const p=pistasDe(e,x).P.find(z=>z.id===id);if(!p)return null;const v=E.p[id]||{};return {p,v,nueva:false,d:v.desde??p.desde,ha:v.hasta??p.hasta}}
+$("#pistas").addEventListener("pointerdown",ev=>{const a=ev.target.closest("[data-pz-asa]");if(!a)return;const [id,campo]=a.dataset.pzAsa.split("|");
+  pzArr={id,campo,carril:a.closest(".pz-carril").getBoundingClientRect(),foto:fotoCompo(),movio:false};C.sel=id;try{$("#pistas").setPointerCapture(ev.pointerId)}catch(e){}ev.preventDefault();ev.stopPropagation()});
+$("#pistas").addEventListener("pointermove",ev=>{if(!pzArr)return;const f=pistaVista(pzArr.id);if(!f)return;const D_=Math.max(pistasDe(ep(S.ep),escena()).fin,dur())||1;
+  let t=Math.round(Math.max(0,Math.min(1,(ev.clientX-pzArr.carril.left)/pzArr.carril.width))*D_*100)/100;
+  if(!pzArr.movio){pzArr.movio=true;memoria(pzArr.foto)}
+  if(pzArr.campo==="desde")t=Math.min(t,f.ha-.1);else t=Math.max(t,f.d+.1);
+  const E=edEsc(true),v=f.nueva?E.nuevas.find(z=>z.id===pzArr.id):(E.p[pzArr.id]||(E.p[pzArr.id]={}));v[pzArr.campo]=t;
+  cargaEscenaCompo();pintaCompo()});
+const sueltaPz=()=>{if(pzArr){pzArr=null;pintaCompo()}};
+$("#pistas").addEventListener("pointerup",sueltaPz);$("#pistas").addEventListener("pointercancel",sueltaPz);
 // Teclado: Ctrl+Z deshace, Ctrl+Y o Ctrl+Mayús+Z rehace, y las flechas mueven la pieza elegida (con Mayús, de a 10 px).
 document.addEventListener("keydown",ev=>{
   if(ev.target.closest&&ev.target.closest("input,textarea,select,[contenteditable]"))return;
@@ -971,11 +1098,14 @@ document.addEventListener("keydown",ev=>{
   if(mod&&(k==="y"||(k==="z"&&ev.shiftKey))){ev.preventDefault();rehacer();return}
   const o=OBJ.find(z=>z.id===C.sel);if(!o||bloqueada(o))return;
   const d={arrowleft:[-1,0],arrowright:[1,0],arrowup:[0,-1],arrowdown:[0,1]}[k];if(!d||!$("#escenario").offsetParent)return;
-  ev.preventDefault();memoria();const p=ev.shiftKey?10:1;C.tocado=true;
-  o.x=Math.max(0,Math.min(1920-o.w,o.x+d[0]*p));o.y=Math.max(0,Math.min(1080-o.h,o.y+d[1]*p));pintaCompo();if(S.pieza===o.id)pintaPieza()});
-function agregaPieza(){const n=$("#pieza-nom").value.trim();if(!n){$("#pieza-nom").focus();return}memoria();
-  const i=OBJ.length,o={id:"p"+Date.now().toString(36),n:n.slice(0,60),capa:"imagen",k:"imagen",z:1e6+i,bloq:false,x:[640,96,1280,640,96][i%5],y:[360,360,360,720,720][i%5],w:520,h:180};
-  if(o.x+o.w>1824)o.x=1824-o.w;L.imagen.ver=true;L.imagen.abierta=true;OBJ.push(o);C.tocado=true;C.sel=o.id;$("#pieza-nom").value="";pintaCompo()}
+  ev.preventDefault();memoria();const p=ev.shiftKey?10:1;
+  o.x=Math.max(0,Math.min(1920-o.w,o.x+d[0]*p));o.y=Math.max(0,Math.min(1080-o.h,o.y+d[1]*p));fija(o);pintaCompo();if(S.pieza===o.id)pintaPieza()});
+// Una pieza nueva entra en el segundo del cabezal y queda hasta el final de la escena; su entrada y su salida se cambian en su pista.
+function agregaPieza(){const n=$("#pieza-nom").value.trim();if(!n){$("#pieza-nom").focus();return}if(!escena())return;memoria();
+  const E=edEsc(true),i=OBJ.length,t=tKF(),fin=Math.max(dur(),t+1),q={x:[640,96,1280,640,96][i%5],y:[360,360,360,720,720][i%5],w:520,h:180};
+  if(q.x+q.w>1824)q.x=1824-q.w;const id="p"+Date.now().toString(36);
+  E.nuevas.push({id,n:n.slice(0,60),capa:"imagen",k:"imagen",bloq:false,desde:t,hasta:fin,kf:[Object.assign({t},q)]});
+  L.imagen.ver=true;L.imagen.abierta=true;cargaEscenaCompo();C.sel=id;C.kfSel={id,t};$("#pieza-nom").value="";pintaCompo()}
 
 /* ---------- ramas ---------- */
 function pintaRamas(){
@@ -1086,11 +1216,11 @@ async function guardarNota(){
   const o=OBJ.find(z=>z.id===S.pieza);
   const doc={n,ep:S.ep,esc:x?x.id:null,fr:!S.rango&&f?S.sel:null,rango:S.rango?[Math.round(S.rango[0]*100)/100,Math.round(S.rango[1]*100)/100]:null,
     cita:f&&!S.rango?f[0]:(!x&&e.guion&&S.par!=null?e.guion.parrafos[S.par].slice(0,600):null),par:!x&&S.par!=null?S.par:null,palabras:pal||null,edicion,
-    pieza:o?{n:o.n,x:o.x,y:o.y,w:o.w,h:o.h}:null,disposicion:S.conDisp&&OBJ.length?dispo():null,momento:S.conDisp&&OBJ.length?momentoCompo():null,
+    pieza:o?{n:o.n,x:o.x,y:o.y,w:o.w,h:o.h,t:tKF()}:null,disposicion:S.conDisp&&(OBJ.length||tocado())?dispo():null,momento:S.conDisp&&(OBJ.length||tocado())?momentoCompo():null,pistas:S.conDisp?pistasNota():null,
     tipo,alcance:alc,pide:S.pide||null,texto:texto||"Corrección de la frase en boceto.",est:"lote",
     creada:ahora(),actualizada:ahora(),origen:"página"};
   const bt=$("#btn-guardar");bt.disabled=true;
-  try{const id="n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36);await db.collection("notas").doc(id).set(doc);if(doc.disposicion)C.base=firmaCompo();
+  try{const id="n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36);await db.collection("notas").doc(id).set(doc);if(doc.disposicion)GUARD[claveC()]=firmaEd(claveC());
     msg(`Guardada como nota ${n}. Queda sin enviar hasta que toques «Enviar todo a Claude».`,"ok");
     if(edicion)delete EDIC[ke];$("#txt-nota").value="";S.pide=null;S.pal=new Set();S.pieza=null;S.conDisp=false;pintaPrec();pintaAncla();pintaCompo()}
   catch(err){devuelveN(n);msg(err&&err.code==="quota_exceeded"?"La base de datos está llena: pídele a Claude que archive las notas verificadas.":"No se pudo guardar la nota. Vuelve a intentarlo en un momento; el texto sigue aquí.","mal")}
@@ -1120,23 +1250,10 @@ function voz(){
 }
 
 /* ---------- eventos ---------- */
-// Cambios de la disposición que no se guardaron: lo movido, agregado, quitado o con candado propio desde que se cargó o se guardó.
-const firmaCompo=()=>JSON.stringify(OBJ.map(o=>[o.id,o.x,o.y,o.w,o.h,!!o.bloq]));
-const sinGuardar=()=>C.tocado&&OBJ.length>0&&firmaCompo()!==C.base;
-// Antes de ir a otra escena con la disposición sin guardar, se pregunta: guardarla, descartarla o quedarse.
-function eligeEscena(id,esc){
-  if((S.ep!==id||S.esc!==esc)&&sinGuardar()){
-    const d=$("#dlg-esc"),n=OBJ.filter(movida).length,x=escena();
-    $("#dlg-esc-txt").textContent=`En la ${x?nEsc(x.id):"escena"} tienes ${n?`${n} ${n>1?"piezas movidas o nuevas":"pieza movida o nueva"}`:"cambios en las piezas"} sin guardar. Si cambias de escena, se pierden.`;
-    d.ir=()=>vaAEscena(id,esc);
-    if(d.showModal){d.showModal();return}
-  }
-  vaAEscena(id,esc);
-}
+// Lo hecho en la disposición de cada escena se conserva al cambiar de escena (y viaja en el borrador).
+function eligeEscena(id,esc){vaAEscena(id,esc)}
 function vaAEscena(id,esc){
   if(audio&&!audio.paused)audio.pause();
-  // Solo otra escena recarga las piezas: volver a tocar la misma no descarta lo que se movió.
-  if(S.ep!==id||S.esc!==esc)C.tocado=false;
   S.ep=id;S.esc=esc;S.sel=null;S.t=null;S.rango=null;S.pal=new Set();S.par=null;S.med=null;S.nodo=null;
   if(!S.abiertos.includes(id))S.abiertos.push(id);recuerda();pintaArbol();pintaMesa();
 }
@@ -1152,21 +1269,29 @@ document.addEventListener("click",ev=>{
   if(t.closest("#seg-ep")){S.agrupa="ep";recuerda();pintaArbol();return}
   if(t.closest("#seg-ti")){S.agrupa="tipo";recuerda();pintaArbol();return}
   const ti=t.closest("[data-tipo]");if(ti){$("#f-tipo").value=ti.dataset.tipo;pintaBandeja();location.hash="bandeja";return}
-  const dl=t.closest("[data-dlg]");if(dl){const d=$("#dlg-esc"),k=dl.dataset.dlg,ir=d.ir;d.close();d.ir=null;
-    if(k==="descartar"&&ir)ir();if(k==="guardar"&&ir)guardaDisposicion().then(ok=>{if(ok)ir()});return}
   if(t.closest("#pieza-add")){agregaPieza();return}
   const ab1=t.closest("[data-abre]");if(ab1){const l=L[ab1.dataset.abre];l.abierta=!l.abierta;pintaCompo();return}
   const vr1=t.closest("[data-ver]");if(vr1){const l=L[vr1.dataset.ver];l.ver=!l.ver;pintaCompo();return}
   const cd1=t.closest("[data-cand]");if(cd1){memoria();const l=L[cd1.dataset.cand];l.bloq=!l.bloq;if(OBJ.some(o=>o.id===C.sel&&bloqueada(o)))C.sel=null;pintaCompo();return}
-  const co1=t.closest("[data-cando]");if(co1){memoria();const o=OBJ.find(z=>z.id===co1.dataset.cando);if(o){o.bloq=!o.bloq;C.tocado=true;if(o.bloq&&C.sel===o.id)C.sel=null}pintaCompo();return}
+  const co1=t.closest("[data-cando]");if(co1){const o=OBJ.find(z=>z.id===co1.dataset.cando);if(o){memoria();const E=edEsc(true),v=o.nueva?E.nuevas.find(z=>z.id===o.id):(E.p[o.id]||(E.p[o.id]={}));v.bloq=!o.bloq;if(v.bloq&&C.sel===o.id)C.sel=null;cargaEscenaCompo()}pintaCompo();return}
   const fi1=t.closest("[data-fila]");if(fi1){C.sel=fi1.dataset.fila;pintaCompo();return}
-  if(t.closest("#compo-recarga")){memoria();cargaEscenaCompo(true);pintaCompo();pintaPieza();return}
-  if(t.closest("#pieza-del")){const o=OBJ.find(z=>z.id===C.sel);if(!o||bloqueada(o))return;memoria();C.tocado=true;OBJ=OBJ.filter(z=>z!==o);if(S.pieza===o.id)S.pieza=null;C.sel=null;pintaCompo();pintaPieza();return}
+  if(t.closest("#compo-recarga")){memoria();delete ED[claveC()];C.kfSel=null;cargaEscenaCompo();pintaCompo();pintaPieza();return}
+  if(t.closest("#pieza-del")){const o=OBJ.find(z=>z.id===C.sel);if(!o||bloqueada(o))return;memoria();const E=edEsc(true);
+    if(o.nueva)E.nuevas=E.nuevas.filter(z=>z.id!==o.id);else(E.p[o.id]||(E.p[o.id]={})).quitada=true;
+    if(S.pieza===o.id)S.pieza=null;C.sel=null;C.kfSel=null;cargaEscenaCompo();pintaCompo();pintaPieza();return}
+  if(t.closest("#kf-del")){const k=C.kfSel;if(!k)return;const E=edEsc(),v=E.nuevas.find(z=>z.id===k.id)||E.p[k.id];if(!v||!v.kf)return;
+    if(E.nuevas.includes(v)&&v.kf.length<2){msg("Una pieza nueva necesita al menos un keyframe: para sacarla, usa «Quitar la elegida».","info");return}
+    memoria();v.kf=v.kf.filter(z=>Math.abs(z.t-k.t)>=.05);C.kfSel=null;cargaEscenaCompo();pintaCompo();return}
+  const kf1=t.closest("[data-kf]");if(kf1){const [id,tt]=kf1.dataset.kf.split("|");C.sel=id;const E=edEsc(),v=E.nuevas.find(z=>z.id===id)||E.p[id];
+    C.kfSel=v&&v.kf&&v.kf.some(z=>Math.abs(z.t-+tt)<.05)?{id,t:+tt}:null;ponMomento(+tt);cargaEscenaCompo();pintaCompo();return}
+  const sa1=t.closest("[data-salta]");if(sa1){const [esc,tt]=sa1.dataset.salta.split("|"),sel=C.sel;eligeEscena(S.ep,esc);if(tt==="fin")ponMomento(dur()-.01);else ponMomento(0);cargaEscenaCompo();pintaCompo();$("#pistas").scrollIntoView({block:"nearest"});return}
+  const pz1=t.closest("[data-pz]");if(pz1){const id=pz1.dataset.pz;C.sel=id;if(!OBJ.some(o=>o.id===id)){const f=pistaVista(id);if(f)ponMomento(f.d)}cargaEscenaCompo();pintaCompo();return}
+  const pc1=t.closest("[data-pz-carril]");if(pc1&&!t.closest("[data-pz-asa]")){const r=pc1.getBoundingClientRect(),D_=Math.max(pistasDe(ep(S.ep),escena()).fin,dur())||1;C.sel=pc1.dataset.pzCarril;ponMomento(Math.max(0,Math.min(1,(ev.clientX-r.left)/r.width))*D_);cargaEscenaCompo();pintaCompo();return}
   if(t.closest("[data-anota]")){if(C.sel)anotaPieza(C.sel);return}
   if(t.closest("#con-disp")){S.conDisp=!S.conDisp;pintaCompo();return}
   if(t.closest("[data-quita]")){S.pieza=null;pintaPieza();return}
   const gu=t.closest("[data-guia]");if(gu){C[gu.dataset.guia]=!C[gu.dataset.guia];gu.setAttribute("aria-pressed",C[gu.dataset.guia]);pintaCompo();return}
-  const al=t.closest("[data-al]");if(al){const o=OBJ.find(z=>z.id===C.sel);if(!o||bloqueada(o))return;memoria();const k=al.dataset.al;C.tocado=true;if(k==="izq")o.x=96;if(k==="cx")o.x=960-o.w/2;if(k==="der")o.x=1824-o.w;if(k==="arr")o.y=140;if(k==="cy")o.y=540-o.h/2;if(k==="aba")o.y=984-o.h;pintaCompo();if(S.pieza===o.id)pintaPieza();return}
+  const al=t.closest("[data-al]");if(al){const o=OBJ.find(z=>z.id===C.sel);if(!o||bloqueada(o))return;memoria();const k=al.dataset.al;if(k==="izq")o.x=96;if(k==="cx")o.x=960-o.w/2;if(k==="der")o.x=1824-o.w;if(k==="arr")o.y=140;if(k==="cy")o.y=540-o.h/2;if(k==="aba")o.y=984-o.h;fija(o);cargaEscenaCompo();pintaCompo();if(S.pieza===o.id)pintaPieza();return}
   const pw=t.closest("[data-w]");if(pw){const i=+pw.dataset.w;S.pal.has(i)?S.pal.delete(i):S.pal.add(i);pw.setAttribute("aria-pressed",S.pal.has(i));pintaAncla();return}
   const md=t.closest("[data-med]");if(md){S.med=md.dataset.med;pintaMesa();return}
   if(t.closest("#t-play")){const a=asegúrateAudio();if(!a)return;if(a.paused){S.t=null;const x=escena();if(x.frases&&S.sel!=null&&Math.abs(a.currentTime-x.frases[S.sel][1])>1)irA(x.frases[S.sel][1]);a.play().catch(()=>msg("El navegador no dejó reproducir la voz. Toca play otra vez.","info"))}else a.pause();return}
@@ -1212,7 +1337,8 @@ let cab=null,cabPend=null,cabIni=null;
 function ponMomento(t){const x=escena(),F=x&&x.frases;S.t=Math.round(Math.max(0,Math.min(dur(),t))*100)/100;
   if(F){const i=F.findIndex(g=>S.t>=g[1]&&S.t<g[2]);if(i>=0&&i!==S.sel){S.sel=i;S.pal=new Set()}}
   const c=cuadroActual();if(c!==ponMomento.c||(F&&S.sel!==ponMomento.sel)){ponMomento.c=c;ponMomento.sel=S.sel;pintaMesa();return}
-  const el=$("#cabezal");if(el){el.style.left=`calc(78px + (100% - 78px) * ${S.t/dur()})`;el.setAttribute("aria-valuenow",Math.round(S.t))}pintaReloj()}
+  const el=$("#cabezal");if(el){el.style.left=`calc(78px + (100% - 78px) * ${S.t/dur()})`;el.setAttribute("aria-valuenow",Math.round(S.t))}pintaReloj();
+  if(!arr){cargaEscenaCompo();pintaCompo()}}
 // Se agarra por la manija, por cualquier punto de la línea (±10 px) o tocando una pista sin botones (notas, beats, voz).
 const cercaCab=ev=>{const c=$("#cabezal");if(!c||ev.target.closest(".carril.ep,.carril.regla"))return false;const r=c.getBoundingClientRect();return ev.clientY>=r.top&&ev.clientY<=r.bottom&&Math.abs(ev.clientX-r.left-1)<=10};
 const pistaLibre=ev=>{const k=ev.target.closest(".carril");return !!k&&!k.matches(".ep,.regla")&&!ev.target.closest("button")};
@@ -1240,26 +1366,25 @@ function foto(){
   const x=escena(),F=x&&x.frases,ed=$("#edita"),f=F&&S.sel!=null?F[S.sel]:null;
   return {texto:$("#txt-nota").value,ep:S.ep,esc:S.esc,sel:S.sel,rango:S.rango,par:S.par,pal:[...S.pal],
     edicion:ed&&f&&ed.value.trim()!==f[0]?ed.value:null,tipo:chip("ch-tipo"),alcance:chip("ch-alc"),pide:S.pide||null,
-    piezas:C.tocado?OBJ.map(o=>({id:o.id,n:o.n,k:o.k||null,capa:o.capa||null,z:o.z??null,bloq:!!o.bloq,c:o.c,x:o.x,y:o.y,w:o.w,h:o.h,ox:o.ox??null,oy:o.oy??null,ow:o.ow??null,oh:o.oh??null})):[],pieza:S.pieza||null,conDisp:!!S.conDisp};
+    ed:Object.fromEntries(Object.entries(ED).filter(([,E])=>!edVacio(E))),t:S.t??null,pieza:S.pieza||null,conDisp:!!S.conDisp};
 }
 function aplica(z){
   if(!D||!ep(z.ep))return;
   if(audio&&!audio.paused)audio.pause();
   S.ep=z.ep;S.esc=z.esc||null;if(S.esc&&!escena())S.esc=null;
   S.sel=z.sel??null;S.t=null;S.rango=z.rango||null;S.par=z.par??null;S.pal=new Set(z.pal||[]);S.pide=z.pide||null;S.conDisp=!!z.conDisp;
-  // Los borradores viejos guardaban las piezas sin su capa: se le pone la que le toca.
-  OBJ=(z.piezas||[]).map(o=>Object.assign({},o,{capa:L[o.capa]?o.capa:capaDe(o)}));C.tocado=OBJ.length>0;C.clave=null;HIST.atras=[];HIST.adelante=[];botonesHist();S.pieza=OBJ.some(o=>o.id===z.pieza)?z.pieza:null;C.sel=S.pieza;
+  // Los borradores de antes de los keyframes guardaban «piezas» de un solo momento: esas no se retoman.
+  for(const k of Object.keys(ED))delete ED[k];Object.assign(ED,JSON.parse(JSON.stringify(z.ed||{})));S.t=z.t??null;
+  C.clave=claveC();C.kfSel=null;HIST.atras=[];HIST.adelante=[];botonesHist();
   if(!S.abiertos.includes(S.ep))S.abiertos.push(S.ep);
   if(z.tipo)ponChip("ch-tipo",z.tipo);if(z.alcance)ponChip("ch-alc",z.alcance);
   $("#txt-nota").value=z.texto||"";
   if(z.edicion&&S.sel!=null)EDIC[claveEd()]=z.edicion;
-  recuerda();pintaArbol();pintaMesa();if(!C.tocado){cargaEscenaCompo(true);pintaCompo()}
+  recuerda();pintaArbol();pintaMesa();S.pieza=OBJ.some(o=>o.id===z.pieza)?z.pieza:null;C.sel=S.pieza;pintaCompo();pintaPieza();
   ultimoBorrador=JSON.stringify(foto());
 }
-// Solo hay algo que retomar si hay texto, una frase corregida o piezas que de verdad cambiaron. Las piezas tal como vienen
-// de la escena no cuentan: antes bastaban para que cada recarga volviera a la escena del borrador.
-const piezaCambio=o=>o.ox==null||o.x!==o.ox||o.y!==o.oy||o.w!==o.ow||o.h!==o.oh;
-function hayAlgo(z){return !!((z.texto||"").trim()||z.edicion||(z.piezas||[]).some(piezaCambio))}
+// Solo hay algo que retomar si hay texto, una frase corregida o cambios en la disposición de alguna escena.
+function hayAlgo(z){return !!((z.texto||"").trim()||z.edicion||Object.values(z.ed||{}).some(E=>!edVacio(E)))}
 async function guardaBorrador(forzar){
   if(!D||!borradorListo||guardando)return;
   const z=foto(),js=JSON.stringify(z);
@@ -1282,7 +1407,7 @@ async function cargaBorrador(){
 }
 function resumen(z){const e=ep(z.ep),x=e&&z.esc?e.e.find(y=>y.id===z.esc):null;
   const partes=[];if(z.texto&&z.texto.trim())partes.push("«"+(z.texto.trim().length>80?z.texto.trim().slice(0,78)+"…":z.texto.trim())+"»");
-  if(z.edicion)partes.push("una frase corregida");if(z.piezas&&z.piezas.length)partes.push(z.piezas.length+(z.piezas.length>1?" piezas":" pieza"));
+  if(z.edicion)partes.push("una frase corregida");const ne=Object.values(z.ed||{}).filter(E=>!edVacio(E)).length;if(ne)partes.push(`cambios de disposición en ${ne} ${ne>1?"escenas":"escena"}`);
   return [(e?e.t:z.ep)+(x?" · "+nEsc(x.id)+" · "+x.sec:""),partes.join(", ")||"sin texto todavía"]}
 async function guardaPunto(){
   if(!D)return;
@@ -1305,7 +1430,8 @@ function pintaBarra(){
   const L=lote(),pend=guardando||!borradorListo;
   $("#punto").classList.toggle("pend",pend||!db);
   const est=!D?(sinDatos?"No se cargaron los datos del repositorio, así que no se puede guardar el borrador.":"Preparando el guardado…"):guardando?"Guardando…":!db?`Guardado solo en este navegador${horaGuardado?" a las "+h(horaGuardado):""}: para seguir desde otro equipo, abre la página en claude.ai.`:errGuardado?"<b>No se pudo guardar en la nube.</b> Lo que escribes queda en este navegador; se vuelve a intentar solo.":`<b>Todo guardado</b>${horaGuardado?" a las "+h(horaGuardado):""}, también lo que escribes.`;
-  $("#g-estado").innerHTML=(avisoEnvio||est)+(L.length?` Sin enviar: <b>${desglose(L)}</b>.`:"");
+  const sinNota=Object.keys(ED).filter(k=>!edVacio(ED[k])&&GUARD[k]!==firmaEd(k)).map(k=>{const [a,b]=k.split("|");return (a===S.ep?"":(ep(a)||{t:a}).t+" · ")+nEsc(b)});
+  $("#g-estado").innerHTML=(avisoEnvio||est)+(L.length?` Sin enviar: <b>${desglose(L)}</b>.`:"")+(sinNota.length?` Disposición sin guardar como nota en ${h(sinNota.join(", "))}.`:"");
   const b=$("#g-enviar");b.textContent=`Enviar todo a Claude (${L.length})`;b.disabled=!db||!L.length;
   $("#g-ahora").disabled=$("#g-cargar").disabled=!D;
 }
@@ -1318,12 +1444,12 @@ function pintaPG(){
 }
 async function guardaDisposicion(){
   if(!db){msg("Esta vista no puede guardar: ábrela en claude.ai con tu sesión iniciada.","mal");return}
-  if(!OBJ.length)return;
+  if(!OBJ.length&&!tocado())return;
   const x=escena(),n=siguienteN(),tx=$("#txt-nota").value.trim();
   const doc={n,ep:S.ep,esc:x?x.id:null,fr:null,rango:null,cita:null,par:null,palabras:null,edicion:null,pieza:null,
-    disposicion:dispo(),momento:momentoCompo(),tipo:"Visual",alcance:"Esta escena",pide:null,
+    disposicion:dispo(),momento:momentoCompo(),pistas:pistasNota(),tipo:"Visual",alcance:"Esta escena",pide:null,
     texto:tx||`Disposición propuesta para la ${x?nEsc(x.id):"escena"}.`,est:"lote",creada:ahora(),actualizada:ahora(),origen:"página"};
-  try{await db.collection("notas").doc("n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36)).set(doc);C.base=firmaCompo();msg(`La disposición quedó guardada como nota ${n}, sin enviar.`,"ok");if(tx)$("#txt-nota").value="";return true}
+  try{await db.collection("notas").doc("n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36)).set(doc);GUARD[claveC()]=firmaEd(claveC());pintaBarra();msg(`La disposición quedó guardada como nota ${n}, sin enviar.`,"ok");if(tx)$("#txt-nota").value="";return true}
   catch(e){devuelveN(n);msg("No se pudo guardar la disposición. Vuelve a intentarlo.","mal");return false}
 }
 async function enviaLote(){
