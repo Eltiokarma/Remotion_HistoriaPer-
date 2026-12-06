@@ -809,7 +809,8 @@ const areaEn=z=>Math.max(0,Math.min(1920,z.x+z.w)-Math.max(0,z.x))*Math.max(0,Ma
 const esFondo=z=>z.k==="imagen"&&z.w*z.h>1920*1080*.2;
 const capaDe=z=>esFondo(z)?"fondo":z.k||"imagen";
 const esRiel=z=>z.k==="dibujo"&&z.w>=1800&&z.y<140&&z.h<=160;
-const bloqueada=o=>!!o.bloq||L[o.capa].bloq;
+// Una pieza que agregó Gerson (sin posición de origen) no la bloquea el candado de su capa: solo el suyo.
+const bloqueada=o=>!!o.bloq||(o.ox!=null&&L[o.capa].bloq);
 const ICO={cand:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',abierto:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/>',ojo:'<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>',ojono:'<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4M6.5 6.6C3.7 8.5 2 12 2 12s3.6 7 10 7a9.6 9.6 0 0 0 4-.9"/>'};
 const svgI=k=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg>`;
 // El segundo que se mira: el que dejó el cabezal; si no, la mitad del tramo o el comienzo de la frase elegida,
