@@ -36,6 +36,13 @@ el movimiento cambia; una deriva lenta en línea recta no deja rombos. Entre dos
 
 - Mover, estirar o alinear una pieza deja un keyframe de Gerson (rombo naranja) en el segundo del cabezal. La pieza
   va de su keyframe anterior a este y de este al siguiente; fuera de ese tramo sigue lo medido. No se congela.
+- Las pistas van agrupadas por capa (textos, dibujos, imágenes); cada capa se pliega con su flecha y, plegada, muestra
+  un resumen de sus barras. La página recuerda qué capas dejaste plegadas.
+- Arriba va la regla del tiempo con su cabezal: tocarla o arrastrarla mueve el cabezal, al fotograma. El zoom (barra,
+  botones − y +, o Ctrl con la rueda) va de la escena entera a 16 px por fotograma (30 por segundo); con zoom aparece
+  la barra de desplazamiento, y la vista sigue al cabezal cuando sale de ella. «Ver toda» vuelve a la escena entera.
+- Al acercar el mouse a un rombo (en el celular, al tocarlo) un recuadro dice qué hace: si es medido o tuyo, su
+  segundo y fotograma, dónde está y qué cambia desde el keyframe anterior. Las asas y las barras también se explican.
 - Arrastrar un extremo de la barra cambia la entrada o la salida. Un clic en el carril lleva el cabezal a ese
   segundo; un clic en un rombo, a su keyframe. «Quitar el keyframe elegido» borra uno naranja.
 - Los botones lilas «◂ ESC N» y «ESC N ▸» marcan la continuidad: el objeto viene de la escena anterior (estaba en su
