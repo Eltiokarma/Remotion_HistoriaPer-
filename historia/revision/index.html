@@ -1051,7 +1051,9 @@ function voz(){
 /* ---------- eventos ---------- */
 function eligeEscena(id,esc){
   if(audio&&!audio.paused)audio.pause();
-  S.ep=id;S.esc=esc;S.sel=null;S.rango=null;S.pal=new Set();S.par=null;S.med=null;S.nodo=null;C.tocado=false;
+  // Solo otra escena recarga las piezas: volver a tocar la misma no descarta lo que se movió.
+  if(S.ep!==id||S.esc!==esc)C.tocado=false;
+  S.ep=id;S.esc=esc;S.sel=null;S.rango=null;S.pal=new Set();S.par=null;S.med=null;S.nodo=null;
   if(!S.abiertos.includes(id))S.abiertos.push(id);recuerda();pintaArbol();pintaMesa();
 }
 document.addEventListener("click",ev=>{
