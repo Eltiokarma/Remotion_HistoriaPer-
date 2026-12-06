@@ -701,7 +701,7 @@ function pintaMesa(){
   $("#sum-ramas").textContent=`Avance de ${e.t} y sus rondas de revisión`;
   // visor
   const f=F&&S.sel!=null?F[S.sel]:null;
-  const bt=x&&f?Object.entries(x.beats||{}).filter(b=>b[1]<=f[1]+.05).sort((a,b)=>b[1]-a[1])[0]:null;
+  const bt=x&&(f||S.t!=null)?Object.entries(x.beats||{}).filter(b=>b[1]<=tVisor()+.05).sort((a,b)=>b[1]-a[1])[0]:null;
   const cq=cuadroActual();
   $("#cuadro").innerHTML=cq?maqueta(cq)+`${bt?`<span class="beat">beat «${h(bt[0])}»</span>`:""}`:`<p class="sin">${x&&x.voz?"Aquí no hay render. Dale play para oír la voz de la escena mientras lees, o toca una frase para anotarla.":x&&x.durVoz?"La voz de esta escena está en el repositorio, pero no viaja a esta página. Lee las frases con sus segundos reales y toca una para anotarla.":x?"Esta escena todavía no tiene voz en el repositorio, así que solo se puede leer.":"Este episodio todavía no tiene escenas: lee su guion a la derecha y toca un párrafo para anotarlo."}</p>${bt?`<span class="beat">beat «${h(bt[0])}»</span>`:""}${f?`<p class="subt">${h(f[0])}</p>`:""}`;
   pintaReloj();
@@ -812,11 +812,15 @@ const esRiel=z=>z.k==="dibujo"&&z.w>=1800&&z.y<140&&z.h<=160;
 const bloqueada=o=>!!o.bloq||L[o.capa].bloq;
 const ICO={cand:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',abierto:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/>',ojo:'<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>',ojono:'<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4M6.5 6.6C3.7 8.5 2 12 2 12s3.6 7 10 7a9.6 9.6 0 0 0 4-.9"/>'};
 const svgI=k=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg>`;
-// El segundo que se mira: el que dejó el cabezal; si no, la mitad del tramo o de la frase elegida.
-function tVisor(){const x=escena(),F=x&&x.frases;if(S.t!=null)return S.t;if(S.rango)return (S.rango[0]+S.rango[1])/2;return F&&S.sel!=null?(F[S.sel][1]+F[S.sel][2])/2:0}
+// El segundo que se mira: el que dejó el cabezal; si no, la mitad del tramo o el comienzo de la frase elegida,
+// que es donde se ponen el reloj y el cabezal (antes el visor mostraba la mitad de la frase y no coincidían).
+function tVisor(){const x=escena(),F=x&&x.frases;if(S.t!=null)return S.t;if(S.rango)return (S.rango[0]+S.rango[1])/2;return F&&S.sel!=null?F[S.sel][1]:0}
 // Los momentos medidos van en orden y uno igual al anterior no se guarda: se muestra el último que ya pasó.
-function cuadroActual(){const x=escena();if(!x||!x.cuadros||!x.cuadros.length)return null;const Q=x.cuadros,t=tVisor()+.01;
-  let c=Q[0];for(const q of Q){if(q.t<=t)c=q;else break}return c}
+function cuadroActual(){const x=escena();if(!x||!x.cuadros||!x.cuadros.length)return null;const Q=x.cuadros,t=tVisor()+.05;
+  let c=Q[0];for(const q of Q){if(q.t<=t)c=q;else break}
+  // Con datos viejos, que solo miden la mitad de cada frase, el comienzo de la frase caería en la anterior: se toma el de esta.
+  const F=x.frases;if(S.t==null&&!S.rango&&F&&S.sel!=null&&Q.length<=F.length&&c.t<F[S.sel][1]){const d=Q.find(q=>q.t>=F[S.sel][1]&&q.t<=F[S.sel][2]);if(d)c=d}
+  return c}
 function maqueta(c){if(!c)return"";const pc=(v,b)=>(v/b*100).toFixed(2)+"%";
   return `<div class="mqz">${c.cajas.slice().sort((a,b)=>(a.z??0)-(b.z??0)).map(z=>`<span class="mq ${esFondo(z)?"fondo":h(z.k)}" style="left:${pc(z.x,1920)};top:${pc(z.y,1080)};width:${pc(z.w,1920)};height:${pc(z.h,1080)}" title="${h(z.n)}">${h(z.n)}</span>`).join("")}</div>`}
 function cargaEscenaCompo(forzar){
@@ -870,7 +874,7 @@ function pintaCompo(){
     +li(!R.pares.length,R.pares.length?`Entre «${h(R.pares[0][0].n)}» y «${h(R.pares[0][1].n)}» hay menos de 24 px de aire.`:"Lo que moviste tiene al menos 24 px de aire con sus vecinos.")
     +li(!R.sinLinea.length,R.sinLinea.length?`El borde izquierdo o el centro de ${nom(R.sinLinea)} no cae en ninguna línea de la rejilla.`:"Lo que moviste cae en una línea de la rejilla."):`<li><span></span><span>Las reglas de composición se revisan en lo que muevas o agregues.</span></li>`;
   const cq=cuadroActual(),xq=escena();
-  $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(cq.t)}</b>${xq.frases&&!S.rango&&S.t==null&&S.sel!=null?`, a mitad de la frase ${S.sel+1}`:""}, medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Toca una pieza o su fila para ver su nombre completo. Con el candado bloqueas una capa o una pieza, y con el ojo la escondes; el fondo y el riel empiezan bloqueados. Lo que muevas queda en naranja, con su lugar de antes punteado. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
+  $("#compo-ayuda").innerHTML=cq?`Son los objetos de la ${nEsc(xq.id)} en el segundo <b class="tn">${coma(cq.t)}</b>${xq.frases&&!S.rango&&S.t==null&&S.sel!=null?`, al empezar la frase ${S.sel+1}`:""}, medidos en la escena real de Remotion y dibujados como cajas, sin imágenes: el alto de una imagen es aproximado. Toca una pieza o su fila para ver su nombre completo. Con el candado bloqueas una capa o una pieza, y con el ojo la escondes; el fondo y el riel empiezan bloqueados. Lo que muevas queda en naranja, con su lugar de antes punteado. Las guías son las de <code>COMPOSICION_PANTALLA.md</code>.`:"Esta escena no tiene cajas medidas. Agrega piezas con su nombre para dibujar la disposición que propones.";
   $("#con-disp").setAttribute("aria-pressed",S.conDisp);$("#con-disp").disabled=$("#disp-guardar").disabled=!OBJ.length;
 }
 function pintaPieza(){const o=OBJ.find(z=>z.id===S.pieza),p=$("#pieza");p.hidden=!o;if(o)p.innerHTML=`La nota también apunta a la pieza <b>«${h(o.n)}»</b>, en x <b class="tn">${Math.round(o.x)}</b> e y <b class="tn">${Math.round(o.y)}</b> del cuadro. <button class="plegar" data-quita="1" type="button">Quitar la pieza</button>`}
