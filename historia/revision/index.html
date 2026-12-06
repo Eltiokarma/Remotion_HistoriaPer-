@@ -1092,7 +1092,7 @@ document.addEventListener("click",ev=>{
   const pa=t.closest("[data-par]");if(pa){S.par=+pa.dataset.par;pintaMesa();$("#caja-nota").open=true;return}
   const es=t.closest("[data-esc]");if(es){eligeEscena(es.dataset.ep,es.dataset.esc);if(location.hash&&location.hash!=="#mesa")location.hash="mesa";return}
   const eb=t.closest(".ep-btn");if(eb){const id=eb.dataset.ep,e=ep(id);
-    if(S.abiertos.includes(id)&&S.ep===id)S.abiertos=S.abiertos.filter(z=>z!==id);else{if(!S.abiertos.includes(id))S.abiertos.push(id);eligeEscena(id,e.e[0]?e.e[0].id:null)}
+    if(S.abiertos.includes(id)&&S.ep===id)S.abiertos=S.abiertos.filter(z=>z!==id);else{if(!S.abiertos.includes(id))S.abiertos.push(id);if(S.ep!==id)eligeEscena(id,e.e[0]?e.e[0].id:null)}
     recuerda();pintaArbol();return}
   const nd=t.closest("[data-nodo]");if(nd){S.nodo=nd.dataset.nodo;pintaRamas();return}
   const ch=t.closest(".chips button");if(ch){[...ch.parentElement.querySelectorAll("button")].forEach(z=>z.setAttribute("aria-pressed",z===ch));if(ch.closest("#ch-tipo"))S.pide=null;pintaSkill();return}
