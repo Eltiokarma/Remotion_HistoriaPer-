@@ -1007,6 +1007,7 @@ function pintaArch(){
 function msg(t,cl){const m=$("#msg-nota");m.textContent=t;m.className="msg "+(cl||"")}
 async function guardarNota(){
   if(!db){msg("Esta vista no puede guardar notas: ábrela en claude.ai con tu sesión iniciada.","mal");return}
+  if(!ep(S.ep)){msg("Sin los datos del repositorio no se sabe a qué episodio va la nota. Recarga la página; el texto sigue aquí.","mal");return}
   const e=ep(S.ep),x=escena(),F=x&&x.frases,texto=$("#txt-nota").value.trim();
   const ke=claveEd(),edita=$("#edita"),f=F&&S.sel!=null?F[S.sel]:null,edicion=edita&&f&&edita.value.trim()&&edita.value.trim()!==f[0]?edita.value.trim():null;
   if(!texto&&!edicion){msg("Escribe o dicta qué cambiarías antes de guardar.","info");$("#txt-nota").focus();return}
@@ -1128,7 +1129,7 @@ $("#tl").addEventListener("pointerup",finTramo);$("#tl").addEventListener("point
 addEventListener("hashchange",()=>ruta());
 
 /* ---------- guardado automático, puntos guardados y envío por lote ---------- */
-let PUNTOS=[],ultimoBorrador=null,guardando=false,horaGuardado=null,borradorListo=false;
+let sinDatos=false,PUNTOS=[],ultimoBorrador=null,guardando=false,horaGuardado=null,borradorListo=false;
 const MAX_PUNTOS=20;
 const ahoraSeg=()=>ahora()+":"+p2(new Date().getSeconds());
 function foto(){
@@ -1194,7 +1195,7 @@ function desglose(L){
 function pintaBarra(){
   const L=lote(),pend=guardando||!borradorListo;
   $("#punto").classList.toggle("pend",pend||!db);
-  const est=!D?"Preparando el guardado…":guardando?"Guardando…":!db?`Guardado solo en este navegador${horaGuardado?" a las "+h(horaGuardado):""}: para seguir desde otro equipo, abre la página en claude.ai.`:`<b>Todo guardado</b>${horaGuardado?" a las "+h(horaGuardado):""}, también lo que escribes.`;
+  const est=!D?(sinDatos?"No se cargaron los datos del repositorio, así que no se puede guardar el borrador.":"Preparando el guardado…"):guardando?"Guardando…":!db?`Guardado solo en este navegador${horaGuardado?" a las "+h(horaGuardado):""}: para seguir desde otro equipo, abre la página en claude.ai.`:`<b>Todo guardado</b>${horaGuardado?" a las "+h(horaGuardado):""}, también lo que escribes.`;
   $("#g-estado").innerHTML=est+(L.length?` Sin enviar: <b>${desglose(L)}</b>.`:"");
   const b=$("#g-enviar");b.textContent=`Enviar todo a Claude (${L.length})`;b.disabled=!db||!L.length;
   $("#g-ahora").disabled=$("#g-cargar").disabled=!D;
@@ -1228,7 +1229,7 @@ addEventListener("pagehide",()=>{try{localStorage.setItem("rev.borrador",JSON.st
 /* ---------- arranque ---------- */
 $("#muelle").innerHTML=MUELLE.map(g=>`<div class="grupo"><span>${g[0]}</span><div class="fila">${g[1].map(t=>`<button class="tecla tk" type="button" data-carga="${t[0]}" title="Cargar en tu nota el pedido para ${t[0]}"><i style="background:var(${t[2]})">${t[1]}</i>${t[0]}</button>`).join("")}</div></div>`).join("");
 if(innerWidth<760)$(".cuerpo").classList.add("plegado");
-pintaNav();ruta();pintaCompo();pintaSkill();etiquetaVoz();
+pintaNav();ruta();pintaCompo();pintaSkill();etiquetaVoz();pintaBarra();
 
 function pintaTodo(){pintaNav();pintaArbol();pintaMesa();pintaBandeja();pintaFeed();pintaBarra();if(!$("#pg").hidden)pintaPG()}
 function estadoBarra(){
@@ -1245,7 +1246,7 @@ fetch("datos.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   const op=D.eps.map(e=>`<option value="${h(e.id)}">${h(e.t)}</option>`).join("");
   $("#f-ep").innerHTML=`<option value="">Todos</option>`+op;$("#sel-ep").innerHTML=op;$("#sel-ep").value=S.ep;
   estadoBarra();pintaTodo();pintaPlan();pintaArch();arrancaBorrador();
-}).catch(()=>{$("#aviso").innerHTML="<b>No se pudieron cargar los datos del repositorio.</b> Recarga la página en un momento.";$("#aviso").classList.add("mal");$("#tit-esc").textContent="Sin datos"});
+}).catch(()=>{$("#aviso").innerHTML="<b>No se pudieron cargar los datos del repositorio.</b> Recarga la página en un momento.";$("#aviso").classList.add("mal");$("#tit-esc").textContent="Sin datos";sinDatos=true;pintaBarra()});
 
 /* base de datos y dictado: se encienden cuando la plataforma responde */
 let dbRespondio=false,borradorArrancado=false;
