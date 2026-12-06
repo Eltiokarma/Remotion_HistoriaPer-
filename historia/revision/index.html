@@ -339,6 +339,7 @@ ins{display:block;text-decoration:none;font-style:italic;color:var(--rojo)}
 .est.lote{background:var(--naranja-t);color:var(--tinta)}
 
 /* bandeja */
+.dlg{max-width:min(460px,92vw);border:1px solid var(--linea);border-radius:14px;background:var(--plano);color:var(--tinta);padding:18px 20px}.dlg::backdrop{background:rgba(0,0,0,.35)}.dlg h2{margin:0 0 8px;font-size:18px}.dlg .acc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .filtros{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .filtros select{font:15px var(--f-ui);min-height:40px;border:1px solid var(--linea);border-radius:10px;background:var(--plano);color:var(--tinta);padding:0 8px;max-width:100%}
 .kanban{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -440,6 +441,8 @@ td:first-child{font-weight:500}
 <div class="app">
   <header class="barra">
     <div class="marca"><i aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 19V7l7-3 7 3v12M9 19v-6h6v6"/></svg></i>Revisión · Historia del Altiplano</div>
+    <dialog id="dlg-esc" class="dlg" aria-labelledby="dlg-esc-tit"><h2 id="dlg-esc-tit">La disposición no está guardada</h2><p id="dlg-esc-txt"></p>
+      <div class="acc"><button class="tecla on" type="button" data-dlg="guardar">Guardarla y seguir</button><button class="tecla" type="button" data-dlg="descartar">Descartar y seguir</button><button class="tecla" type="button" data-dlg="quedar">Quedarme</button></div></dialog>
     <p class="aviso" id="aviso">Cargando los episodios del repositorio…</p>
     <nav class="pest" id="pest" aria-label="Vistas"></nav>
   </header>
@@ -828,7 +831,7 @@ function cargaEscenaCompo(forzar){
   const c=cuadroActual(),clave=S.ep+"|"+S.esc+"|"+(c?c.t:"");
   if(!forzar&&(C.tocado||C.clave===clave))return;
   C.clave=clave;C.tocado=false;C.sel=null;C.apunta=null;S.pieza=null;if(!forzar){HIST.atras=[];HIST.adelante=[];botonesHist()}
-  OBJ=c?c.cajas.map((z,i)=>{const x=Math.max(0,z.x),y=Math.max(0,z.y),w=Math.min(1920,z.x+z.w)-x,hh=Math.min(1080,z.y+z.h)-y;
+  C.base=null;OBJ=c?c.cajas.map((z,i)=>{const x=Math.max(0,z.x),y=Math.max(0,z.y),w=Math.min(1920,z.x+z.w)-x,hh=Math.min(1080,z.y+z.h)-y;
     return w<10||hh<10?null:{id:"e"+i,n:z.n,k:z.k,capa:capaDe(z),z:z.z??i,x,y,w,h:hh,ox:x,oy:y,ow:w,oh:hh,bloq:esRiel(z)}}).filter(Boolean):[];
 }
 const movida=o=>o.ox==null||o.x!==o.ox||o.y!==o.oy||o.w!==o.ow||o.h!==o.oh;
@@ -1037,7 +1040,7 @@ async function guardarNota(){
     tipo,alcance:alc,pide:S.pide||null,texto:texto||"Corrección de la frase en boceto.",est:"lote",
     creada:ahora(),actualizada:ahora(),origen:"página"};
   const bt=$("#btn-guardar");bt.disabled=true;
-  try{const id="n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36);await db.collection("notas").doc(id).set(doc);
+  try{const id="n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36);await db.collection("notas").doc(id).set(doc);if(doc.disposicion)C.base=firmaCompo();
     msg(`Guardada como nota ${n}. Queda sin enviar hasta que toques «Enviar todo a Claude».`,"ok");
     if(edicion)delete EDIC[ke];$("#txt-nota").value="";S.pide=null;S.pal=new Set();S.pieza=null;S.conDisp=false;pintaPrec();pintaAncla();pintaCompo()}
   catch(err){devuelveN(n);msg(err&&err.code==="quota_exceeded"?"La base de datos está llena: pídele a Claude que archive las notas verificadas.":"No se pudo guardar la nota. Vuelve a intentarlo en un momento; el texto sigue aquí.","mal")}
@@ -1067,7 +1070,20 @@ function voz(){
 }
 
 /* ---------- eventos ---------- */
+// Cambios de la disposición que no se guardaron: lo movido, agregado, quitado o con candado propio desde que se cargó o se guardó.
+const firmaCompo=()=>JSON.stringify(OBJ.map(o=>[o.id,o.x,o.y,o.w,o.h,!!o.bloq]));
+const sinGuardar=()=>C.tocado&&OBJ.length>0&&firmaCompo()!==C.base;
+// Antes de ir a otra escena con la disposición sin guardar, se pregunta: guardarla, descartarla o quedarse.
 function eligeEscena(id,esc){
+  if((S.ep!==id||S.esc!==esc)&&sinGuardar()){
+    const d=$("#dlg-esc"),n=OBJ.filter(movida).length,x=escena();
+    $("#dlg-esc-txt").textContent=`En la ${x?nEsc(x.id):"escena"} tienes ${n?`${n} ${n>1?"piezas movidas o nuevas":"pieza movida o nueva"}`:"cambios en las piezas"} sin guardar. Si cambias de escena, se pierden.`;
+    d.ir=()=>vaAEscena(id,esc);
+    if(d.showModal){d.showModal();return}
+  }
+  vaAEscena(id,esc);
+}
+function vaAEscena(id,esc){
   if(audio&&!audio.paused)audio.pause();
   // Solo otra escena recarga las piezas: volver a tocar la misma no descarta lo que se movió.
   if(S.ep!==id||S.esc!==esc)C.tocado=false;
@@ -1085,6 +1101,8 @@ document.addEventListener("click",ev=>{
   if(t.closest("#seg-ep")){S.agrupa="ep";recuerda();pintaArbol();return}
   if(t.closest("#seg-ti")){S.agrupa="tipo";recuerda();pintaArbol();return}
   const ti=t.closest("[data-tipo]");if(ti){$("#f-tipo").value=ti.dataset.tipo;pintaBandeja();location.hash="bandeja";return}
+  const dl=t.closest("[data-dlg]");if(dl){const d=$("#dlg-esc"),k=dl.dataset.dlg,ir=d.ir;d.close();d.ir=null;
+    if(k==="descartar"&&ir)ir();if(k==="guardar"&&ir)guardaDisposicion().then(ok=>{if(ok)ir()});return}
   if(t.closest("#pieza-add")){agregaPieza();return}
   const ab1=t.closest("[data-abre]");if(ab1){const l=L[ab1.dataset.abre];l.abierta=!l.abierta;pintaCompo();return}
   const vr1=t.closest("[data-ver]");if(vr1){const l=L[vr1.dataset.ver];l.ver=!l.ver;pintaCompo();return}
@@ -1249,8 +1267,8 @@ async function guardaDisposicion(){
   const doc={n,ep:S.ep,esc:x?x.id:null,fr:null,rango:null,cita:null,par:null,palabras:null,edicion:null,pieza:null,
     disposicion:dispo(),tipo:"Visual",alcance:"Esta escena",pide:null,
     texto:tx||`Disposición propuesta para la ${x?nEsc(x.id):"escena"}.`,est:"lote",creada:ahora(),actualizada:ahora(),origen:"página"};
-  try{await db.collection("notas").doc("n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36)).set(doc);msg(`La disposición quedó guardada como nota ${n}, sin enviar.`,"ok");if(tx)$("#txt-nota").value=""}
-  catch(e){devuelveN(n);msg("No se pudo guardar la disposición. Vuelve a intentarlo.","mal")}
+  try{await db.collection("notas").doc("n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36)).set(doc);C.base=firmaCompo();msg(`La disposición quedó guardada como nota ${n}, sin enviar.`,"ok");if(tx)$("#txt-nota").value="";return true}
+  catch(e){devuelveN(n);msg("No se pudo guardar la disposición. Vuelve a intentarlo.","mal");return false}
 }
 async function enviaLote(){
   const L=lote();if(!db||!L.length)return;
