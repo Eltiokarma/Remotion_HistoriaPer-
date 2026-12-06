@@ -61,6 +61,19 @@ function rondas(archivos) {
 
 // Cajas de cada escena, medidas con revision/cajas.mjs (si ya se corrió).
 const CAJAS = hay(join(SALIDA, "cajas.json")) ? leeJSON(join(SALIDA, "cajas.json")) : {};
+// Las cajas viajan compactas: con un momento por segundo, el formato largo pesaba 7,8 MB.
+// { n: [[nombre, tipo], …], q: [[segundo, [[índice del nombre, x, y, ancho, alto], …]], …] }; el orden es el de pintado.
+// La página las expande al cargar.
+const compacta = (Q) => {
+  if (!Q?.length) return null;
+  const N = [], idx = new Map();
+  const q = Q.map((c) => [c.t, [...c.cajas].sort((a, b) => (a.z ?? 0) - (b.z ?? 0)).map((z) => {
+    const k = `${z.n}\u0000${z.k}`;
+    if (!idx.has(k)) { idx.set(k, N.length); N.push([z.n, z.k]); }
+    return [idx.get(k), z.x, z.y, z.w, z.h];
+  })]);
+  return { n: N, q };
+};
 const voces = [];
 const eps = [];
 for (const id of readdirSync(VIDEOS).sort()) {
@@ -92,7 +105,7 @@ for (const id of readdirSync(VIDEOS).sort()) {
       frases: t?.frases ? t.frases.map((f) => [f.texto, r2(f.desde), r2(f.hasta)]) : null,
       durVoz: t?.duracion ? r2(t.duracion) : null,
       voz,
-      cuadros: CAJAS[id]?.[e.id] || null,
+      cuadros: compacta(CAJAS[id]?.[e.id]),
     };
   });
 

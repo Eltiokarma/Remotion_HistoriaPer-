@@ -1263,7 +1263,10 @@ function estadoBarra(){
   if(!D){return}
   a.innerHTML=db?`Datos del repositorio al <b>${h(D.generado)}</b>. Tus notas se guardan solas y Claude las lee desde cualquier sesión.`:`Datos del repositorio al <b>${h(D.generado)}</b>. <b>Modo lectura:</b> esta vista no puede guardar notas; ábrela en claude.ai con tu sesión iniciada.`;
 }
+// Las cajas llegan compactas desde datos.mjs ({n: nombres, q: momentos}); aquí vuelven a su forma larga.
+const expande=c=>!c||Array.isArray(c)?c:c.q.map(([t,cs])=>({t,cajas:cs.map(([i,x,y,w,hh],z)=>({n:c.n[i][0],k:c.n[i][1],x,y,w,h:hh,z}))}));
 fetch("datos.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  d.eps.forEach(e=>e.e.forEach(x=>{x.cuadros=expande(x.cuadros)}));
   D=d;
   if(!ep(S.ep)){const e=D.eps.find(z=>z.e.some(x=>x.frases))||D.eps[0];S.ep=e.id;S.esc=e.e[0]?e.e[0].id:null}
   else if(S.esc&&!escena())S.esc=(ep(S.ep).e[0]||{}).id||null;
