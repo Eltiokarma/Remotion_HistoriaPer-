@@ -911,7 +911,7 @@ document.addEventListener("keydown",ev=>{
   o.x=Math.max(0,Math.min(1920-o.w,o.x+d[0]*p));o.y=Math.max(0,Math.min(1080-o.h,o.y+d[1]*p));pintaCompo();if(S.pieza===o.id)pintaPieza()});
 function agregaPieza(){const n=$("#pieza-nom").value.trim();if(!n){$("#pieza-nom").focus();return}memoria();
   const i=OBJ.length,o={id:"p"+Date.now().toString(36),n:n.slice(0,60),capa:"imagen",k:"imagen",z:1e6+i,bloq:false,x:[640,96,1280,640,96][i%5],y:[360,360,360,720,720][i%5],w:520,h:180};
-  if(o.x+o.w>1824)o.x=1824-o.w;OBJ.push(o);C.tocado=true;C.sel=o.id;$("#pieza-nom").value="";pintaCompo()}
+  if(o.x+o.w>1824)o.x=1824-o.w;L.imagen.ver=true;L.imagen.abierta=true;OBJ.push(o);C.tocado=true;C.sel=o.id;$("#pieza-nom").value="";pintaCompo()}
 
 /* ---------- ramas ---------- */
 function pintaRamas(){
