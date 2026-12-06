@@ -559,7 +559,7 @@ td:first-child{font-weight:500}
       <section class="vista" id="v-bandeja">
         <h1 id="tit-bandeja">Bandeja</h1>
         <p class="sub" style="max-width:72ch">Cada nota pasa por cuatro estados: tú la abres, Claude la toma y la resuelve, y solo tú la das por verificada después de leer su respuesta. Si una nota quedó mal resuelta, la reabres.</p>
-        <div class="filtros"><label class="sub" for="f-ep">Episodio</label><select id="f-ep"></select></div>
+        <div class="filtros"><label class="sub" for="f-ep">Episodio</label><select id="f-ep"></select><label class="sub" for="f-tipo">Tipo</label><select id="f-tipo"></select></div>
         <div class="kanban" id="kanban"></div>
         <div class="reglas barro">
           <h2>Reglas propuestas para todo el canal</h2>
@@ -973,10 +973,10 @@ function notaHTML(n){
   ${n.resp?`<div class="resp"><strong>Claude respondió</strong>${n.skill?` <span class="pil">${h(n.skill)}</span>`:""}${n.commit?` <code>${h(n.commit)}</code>`:""}<br>${h(n.resp)}</div>`:""}
   ${acc?`<div class="acc">${acc}</div>`:""}</article>`}
 function pintaBandeja(){
-  const f=$("#f-ep").value||"";
-  const V=NOTAS.filter(n=>!f||n.ep===f);
+  const f=$("#f-ep").value||"",ft=$("#f-tipo").value||"";
+  const V=NOTAS.filter(n=>(!f||n.ep===f)&&(!ft||n.tipo===ft));
   const ab=V.filter(ABIERTA).length;
-  $("#tit-bandeja").textContent=!db?"La bandeja necesita la base de datos":NOTAS.length?`${ab} ${ab===1?"nota espera":"notas esperan"} respuesta${f?"":(k=>k>1?` en ${k} episodios`:k?" en un episodio":"")(new Set(NOTAS.filter(ABIERTA).map(n=>n.ep)).size)}`:"Todavía no hay notas";
+  $("#tit-bandeja").textContent=!db?"La bandeja necesita la base de datos":NOTAS.length?`${ab} ${ab===1?"nota espera":"notas esperan"} respuesta${ft?` de tipo ${ft}`:""}${f?"":(k=>k>1?` en ${k} episodios`:k?" en un episodio":"")(new Set(V.filter(ABIERTA).map(n=>n.ep)).size)}`:"Todavía no hay notas";
   const COLS4=[["Abiertas",["abierta"]],["En curso",["curso"]],["Hechas",["hecha"]],["Verificadas",["verif"]]];
   $("#kanban").innerHTML=COLS4.map(([t,es])=>{const ns=V.filter(n=>es.includes(n.est)).sort((a,b)=>b.n-a.n);return `<div class="col"><h3><span>${t}</span><span class="pil">${ns.length}</span></h3>${ns.map(notaHTML).join("")||`<p class="vacia">Nada por aquí.</p>`}</div>`}).join("");
   const rs=V.filter(n=>n.est==="regla").sort((a,b)=>b.n-a.n);
@@ -1083,7 +1083,7 @@ document.addEventListener("click",ev=>{
     $("#caja-nota").open=true;if(location.hash&&location.hash!=="#mesa")location.hash="mesa";tx.focus();tx.setSelectionRange(tx.value.length,tx.value.length);return}
   if(t.closest("#seg-ep")){S.agrupa="ep";recuerda();pintaArbol();return}
   if(t.closest("#seg-ti")){S.agrupa="tipo";recuerda();pintaArbol();return}
-  const ti=t.closest("[data-tipo]");if(ti){location.hash="bandeja";return}
+  const ti=t.closest("[data-tipo]");if(ti){$("#f-tipo").value=ti.dataset.tipo;pintaBandeja();location.hash="bandeja";return}
   if(t.closest("#pieza-add")){agregaPieza();return}
   const ab1=t.closest("[data-abre]");if(ab1){const l=L[ab1.dataset.abre];l.abierta=!l.abierta;pintaCompo();return}
   const vr1=t.closest("[data-ver]");if(vr1){const l=L[vr1.dataset.ver];l.ver=!l.ver;pintaCompo();return}
@@ -1133,7 +1133,7 @@ document.addEventListener("click",ev=>{
 document.addEventListener("keydown",ev=>{if((ev.key==="Enter"||ev.key===" ")&&ev.target.dataset&&ev.target.dataset.nodo){ev.preventDefault();S.nodo=ev.target.dataset.nodo;pintaRamas()}});
 document.addEventListener("input",ev=>{if(ev.target.id==="edita"){anotaEdic();pintaDif()}if(ev.target.id==="busca")pintaArbol()});
 $("#pieza-nom").addEventListener("keydown",ev=>{if(ev.key==="Enter"){ev.preventDefault();agregaPieza()}});
-$("#f-ep").addEventListener("change",pintaBandeja);
+$("#f-ep").addEventListener("change",pintaBandeja);$("#f-tipo").addEventListener("change",pintaBandeja);
 $("#sel-ep").addEventListener("change",()=>{carpeta=null;pintaArch()});
 let tr=null;
 const segDe=ev=>{const r=$("#tl .carril.regla").getBoundingClientRect();return Math.max(0,Math.min(dur(),(ev.clientX-r.left)/r.width*dur()))};
@@ -1283,7 +1283,7 @@ fetch("datos.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   if(!S.abiertos.includes(S.ep))S.abiertos.push(S.ep);
   $("#tot-ep").textContent=D.eps.length+" en total";
   const op=D.eps.map(e=>`<option value="${h(e.id)}">${h(e.t)}</option>`).join("");
-  $("#f-ep").innerHTML=`<option value="">Todos</option>`+op;$("#sel-ep").innerHTML=op;$("#sel-ep").value=S.ep;
+  $("#f-ep").innerHTML=`<option value="">Todos</option>`+op;$("#f-tipo").innerHTML=`<option value="">Todos</option>`+Object.keys(SKILL).map(t=>`<option value="${h(t)}">${h(t)}</option>`).join("");$("#sel-ep").innerHTML=op;$("#sel-ep").value=S.ep;
   estadoBarra();pintaTodo();pintaPlan();pintaArch();arrancaBorrador();
 }).catch(()=>{$("#aviso").innerHTML="<b>No se pudieron cargar los datos del repositorio.</b> Recarga la página en un momento.";$("#aviso").classList.add("mal");$("#tit-esc").textContent="Sin datos";sinDatos=true;pintaBarra()});
 
