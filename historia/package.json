@@ -14,6 +14,7 @@
     "reglas": "tsx scripts/reglas.ts",
     "recursos:subir": "node scripts/recursos.mjs subir",
     "recursos:bajar": "node scripts/recursos.mjs bajar",
+    "previa": "node revision/previa.mjs",
     "recursos:estado": "node scripts/recursos.mjs estado",
     "revision:cajas": "node revision/cajas.mjs",
     "revision:datos": "node revision/datos.mjs --sin-voz"

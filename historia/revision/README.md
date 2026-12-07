@@ -115,6 +115,9 @@ Por cada nota abierta:
    los `mueve`, y mide la escena hasta que todo cae a 2 px de lo dibujado (unos 90 s). Al final lista lo que hay que hacer
    a mano: piezas nuevas o quitadas, acciones escritas, una línea suelta de un rótulo de varias. `--probar` no escribe.
    Para medir una sola escena: `node revision/cajas.mjs <episodio>:<escena>` (unos 20 s).
+   Para que Gerson vea el cambio: `npm run previa -- <episodio> <escena> <desde> <hasta>`, con los segundos de la página;
+   sale en baja (960 × 540) y solo ese tramo, en menos de un minuto (`out/previa-…mp4`), y se le manda por el chat. Nada
+   en HD para una previa (Gerson, 2026-12-07).
 5. Responde en la misma nota con `update`: `est: "hecha"`, `resp` (qué cambió y por qué, en dos o tres
    frases claras), `skill` (el skill que usó), `commit` (el hash corto) y `respondida`
    (`AAAA-MM-DD HH:MM`).

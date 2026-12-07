@@ -443,10 +443,10 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [docs/RUTINA_ELEVENLABS.md](docs/RUTINA_ELEVENLABS.md)
 - [ ] **Página de revisión de episodios (notas por escena, dictado, bandeja y plan)** `f4-pagina-revision` — 🔄 en curso
-  - Entregable: Página en claude.ai (slug 6b5a0e70-fed0-4ed3-9bdc-c139d6ea05a2) con base de datos «notas» y dictado. Lee los 7 episodios del repositorio. Editor de disposición con capas, ejes de objetos y pistas por objeto: keyframes medidos y de Gerson (con acción), entrada y salida arrastrables, continuidad entre escenas, regla con zoom al fotograma y navegación por keyframes; todo viaja en la nota (campo `pistas`). Gerson la probó en la PC el 2026-12-06. Sin voz: los MP3 no se publican. Pendiente: que el video aplique solo las `pistas` (hoy las aplica Claude al procesar la bandeja).
+  - Entregable: Página en claude.ai (slug 6b5a0e70-fed0-4ed3-9bdc-c139d6ea05a2) con base de datos «notas» y dictado. Lee los 7 episodios del repositorio. Editor de disposición con capas, ejes de objetos y pistas por objeto: keyframes medidos y de Gerson (con acción), entrada y salida arrastrables, continuidad entre escenas, regla con zoom al fotograma y navegación por keyframes; todo viaja en la nota (campo `pistas`). Gerson la probó en la PC el 2026-12-06. Sin voz: los MP3 no se publican. «Enviar todo» lleva siempre lo dibujado (2026-12-07). Claude aplica las `pistas` con `revision/aplicar_pistas.mjs` (mide la escena hasta 2 px, ~90 s) y manda una previa en baja del tramo con `npm run previa` (<1 min).
   - Prevista: — · Real: 2026-12-06 → …
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Evidencia: [revision/README.md](historia/revision/README.md) · [revision/index.html](historia/revision/index.html) · [revision/datos.mjs](historia/revision/datos.mjs)
+  - Evidencia: [revision/README.md](historia/revision/README.md) · [revision/index.html](historia/revision/index.html) · [revision/datos.mjs](historia/revision/datos.mjs) · [revision/aplicar_pistas.mjs](historia/revision/aplicar_pistas.mjs) · [revision/previa.mjs](historia/revision/previa.mjs) · [revision/cajas.mjs](historia/revision/cajas.mjs)
 
 ### Fase 5 · Medir en las máquinas reales
 
