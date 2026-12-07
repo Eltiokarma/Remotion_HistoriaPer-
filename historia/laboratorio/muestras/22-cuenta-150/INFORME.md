@@ -78,9 +78,10 @@ Gerson ni se midió a 1080p.**
 | Render | Pared | Pico de memoria | Registro |
 |---|---|---|---|
 | Previa 1 (antes de corregir la caída) | 16,9 s | PSS 2171 MB | `resultados/22-cuenta-150/previa.json` |
-| Previa 2 (la que vale) | 14,9 s | PSS 1849 MB | `resultados/22-cuenta-150/previa-20261207T220244Z.json` |
+| Previa 2 (caída corregida) | 14,9 s | PSS 1849 MB | `resultados/22-cuenta-150/previa-20261207T220244Z.json` |
+| Previa 3 (la que vale: `SEGÚN ULLOA` a 26 px) | 14,8 s | PSS 1845 MB | `resultados/22-cuenta-150/previa-20261207T220907Z.json` |
 
-`scripts/revisar.py` sobre la previa 2: 360 cuadros, sin parpadeos, sin cuadros vacíos (`revision.json`, `hoja.jpg`).
+`scripts/revisar.py` sobre la previa 3: 360 cuadros, sin parpadeos, sin cuadros vacíos (`revision.json`, `hoja.jpg`).
 Contados con ffprobe: 360 cuadros de video, 960 × 540, y pista de audio (la voz y los efectos).
 
 ## Pendiente para integrarla
