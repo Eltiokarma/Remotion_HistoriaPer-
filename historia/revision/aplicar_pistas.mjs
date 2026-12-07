@@ -9,9 +9,11 @@
 //   - La pieza se busca por su nombre: la imagen por el nombre del archivo, el texto por lo que dice, y el rótulo pegado a
 //     un objeto (etiqueta) por su texto. Si hay más de una candidata, no se toca y se avisa.
 //   - Los segundos de la página son los de la voz; se pasan a los de la escena con los respiros, como en cajas.mjs.
-//   - Imagen o texto: el primer keyframe de Gerson es su posición de partida y cada keyframe siguiente, un `mueve` hasta ese
-//     punto, con peso natural (nunca lineal, CLAUDE §4). La forma de entrar (cae, desde un lado) no se cambia: la pieza
-//     llega a su primer keyframe con ella. Mientras entra no se compara con lo dibujado.
+//   - Imagen o texto: cada keyframe de Gerson corrige la decisión de Claude de ese momento, sin rehacer el movimiento.
+//     Si cae donde la pieza está quieta, se corrige esa posición (la de partida o el destino del `mueve` que terminó
+//     antes); si cae a mitad de un `mueve`, ese movimiento se parte en dos con el mismo peso y pasa por el punto de Gerson.
+//     Los tiempos, los pesos, la forma de entrar y los demás movimientos de Claude no se tocan. Mientras entra no se
+//     compara con lo dibujado.
 //   - Etiqueta: se queda pegada a su objeto; se elige el lado (arriba, abajo, izquierda, derecha) y la distancia según el
 //     último keyframe.
 //   - Lo que no sabe traducir (piezas nuevas o quitadas, acciones escritas, una sola línea de un rótulo de dos, cambios
@@ -80,6 +82,22 @@ function caja(med, n, t, w) {
   return cs.sort((a, b) => Math.abs(a.w - w) - Math.abs(b.w - w))[0] ?? null;
 }
 const centro = (b) => ({ x: b.x + b.w / 2, y: b.y + b.h / 2 });
+// Qué decisión de Claude rige en el segundo ts de la escena: la posición de partida, el destino del último `mueve` que ya
+// terminó o, a mitad de un `mueve`, su primera mitad (se parte en dos, con el mismo peso).
+function destino(nodo, ts) {
+  const M = nodo.mueve ?? [];
+  for (let i = 0; i < M.length; i++) {
+    const m = M[i], fin = m.en + m.dura;
+    if (ts > m.en + 0.1 && ts < fin - 0.1) {
+      const a = { ...m, dura: r2(ts - m.en) }, b = { ...m, en: r2(ts), dura: r2(fin - ts) };
+      M.splice(i, 1, a, b);
+      return { obj: a, que: `se parte el movimiento de ${m.en} s y pasa por aquí` };
+    }
+  }
+  let obj = nodo, que = "se corrige la posición de partida";
+  M.forEach((m, i) => { if (m.en + m.dura - 0.1 <= ts) { obj = m; que = `se corrige el destino del movimiento ${i + 1} (${m.en} s)`; } });
+  return { obj, que };
+}
 
 // ---------- plan ----------
 const aMano = [], plan = [];
@@ -123,15 +141,14 @@ for (const x of vivos) {
   }
   if (x.tipo === "etiqueta" || !kfs.length) continue;
   const aNodo = (k) => ({ x: r1((k.x + k.w / 2 - x.ax) / x.s), y: r1((k.y + k.h / 2 - x.ay) / x.s) });
-  const [k0, ...resto] = kfs;
-  Object.assign(nodo, aNodo(k0));
-  if (nodo.mueve?.length) cambios.push(`${p.n}: se reemplazan sus ${nodo.mueve.length} movimientos anteriores`);
-  if (resto.length) {
-    let antes = k0;
-    nodo.mueve = resto.map((k) => { const m = { en: r2(aEscena(antes.t)), dura: r2(Math.max(0.1, aEscena(k.t) - aEscena(antes.t))), ...aNodo(k), peso: "natural" }; antes = k; return m; });
-  } else delete nodo.mueve;
-  if (x.tipo === "imagen" && nodo.w && Math.abs(k0.w - x.s * nodo.w) / k0.w > 0.03) { nodo.w = r1(k0.w / x.s); cambios.push(`${p.n}: ancho ${nodo.w}`); }
-  if (x.tipo === "texto" && Math.abs(k0.w - kfs.at(-1).w) > 4) aMano.push(`${p.n}: cambia de tamaño (un texto no se estira)`);
+  x.dest = kfs.map((k) => {
+    const d = destino(nodo, aEscena(k.t));
+    Object.assign(d.obj, aNodo(k));
+    cambios.push(`${p.n}, ${k.t} s: ${d.que}`);
+    if (d.obj === nodo && x.tipo === "imagen" && nodo.w && Math.abs(k.w - x.s * nodo.w) / k.w > 0.03) { nodo.w = r1(k.w / x.s); cambios.push(`${p.n}: ancho ${nodo.w}`); }
+    return d.obj;
+  });
+  if (x.tipo === "texto" && Math.abs(kfs[0].w - kfs.at(-1).w) > 4) aMano.push(`${p.n}: cambia de tamaño (un texto no se estira)`);
 }
 // etiquetas: lado y distancia según dónde quedó el rótulo respecto de su objeto, en el último keyframe
 for (const x of vivos.filter((z) => z.tipo === "etiqueta" && z.kfs.length)) {
@@ -167,7 +184,7 @@ for (let vuelta = 1; vuelta <= 3; vuelta++) {
         if (e !== undefined && Math.abs(e) > 2) x.nodo.etiqueta.margen = r1((x.nodo.etiqueta.margen ?? 14) + e / (vivos.find((z) => z.nodo === x.nodo && z.s)?.s ?? 1));
         peor = Math.max(peor, Math.abs(ex), Math.abs(ey));
       } else if (x.s) {
-        const dest = i === 0 ? x.nodo : x.nodo.mueve?.[i - 1];
+        const dest = x.dest?.[i];
         if (dest && (Math.abs(ex) > 2 || Math.abs(ey) > 2)) { dest.x = r1(dest.x + ex / x.s); dest.y = r1(dest.y + ey / x.s); }
         peor = Math.max(peor, Math.abs(ex), Math.abs(ey));
       }

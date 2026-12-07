@@ -34,12 +34,14 @@ La página arma las pistas con los momentos medidos (una caja sigue a la del mom
 tipo y nombre, y se queda con la más cercana). Los rombos grises son los keyframes medidos: solo los momentos donde
 el movimiento cambia; una deriva lenta en línea recta no deja rombos. Entre dos keyframes, la pieza va en línea recta.
 
-- Mover, estirar o alinear una pieza deja un keyframe de Gerson (rombo naranja) en el segundo del cabezal. Desde el
-  primer keyframe de Gerson, el recorrido de esa pieza es solo suyo (los rombos grises se apagan): desde la entrada está
-  donde puso el primero, va en línea recta de uno al siguiente y después del último se queda quieta hasta la salida. Es
-  lo mismo que hace `aplicar_pistas.mjs` en el video, así que la página y la previa coinciden. Tocar la punta izquierda
-  de la barra lleva al primer fotograma en que la pieza se ve (la entrada medida puede caer entre dos fotogramas) y la
-  derecha, al último.
+- Gerson corrige las decisiones de Claude, no arma el movimiento de nuevo. Mover, estirar o alinear una pieza deja un
+  keyframe suyo (rombo naranja) en el segundo del cabezal; si el cabezal está a un fotograma o menos de un rombo gris,
+  el naranja toma el segundo exacto de ese rombo y lo reemplaza. La entrada cuenta como un rombo: la punta izquierda de
+  la barra lleva al primer fotograma en que la pieza se ve, y moverla ahí corrige la posición de partida. Si la pieza
+  estaba quieta en ese momento, todo el tramo quieto se corre con ella; el resto de los rombos grises no cambia.
+- `aplicar_pistas.mjs` hace lo mismo en `escenas.json`: un keyframe donde la pieza está quieta corrige esa posición (la
+  de partida o el destino del `mueve` que terminó antes); uno a mitad de un `mueve` lo parte en dos, con el mismo peso,
+  para que pase por ahí. Tiempos, pesos, forma de entrar y los demás movimientos de Claude quedan como estaban.
 - La regla marca los segundos con números grandes y tira una línea vertical por cada marca sobre todas las pistas,
   como cuadrícula.
 - Las pistas van agrupadas por capa (textos, dibujos, imágenes); cada capa se pliega con su flecha y, plegada, muestra

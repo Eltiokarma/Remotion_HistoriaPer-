@@ -624,7 +624,7 @@ td:first-child{font-weight:500}
           <p class="sub solo-cel">En el celular, toca una pieza para elegirla y después arrástrala. Fuera de la pieza elegida, el dedo desplaza la página.</p>
           <div class="compo-g"><div class="escenario" id="escenario"></div><div class="capas"><div class="capas-cab"><h3>Capas</h3><span class="sub">de adelante hacia atrás</span></div><div class="capas-lista" id="capas"></div></div></div>
           <div class="pistas" id="pistas">
-            <div class="pistas-cab"><b>Pistas de los objetos</b><span>Por capas. Cada barra va de la entrada a la salida del objeto; rombo gris: keyframe medido; naranja: tuyo. Con uno tuyo, el recorrido es solo tuyo: desde la entrada está donde pusiste el primero y tras el último se queda quieta. La punta izquierda de la barra lleva al primer fotograma visible. Acerca el mouse a un rombo para ver qué hace. La regla de arriba mueve el cabezal; el zoom llega a ver fotograma por fotograma (30 por segundo).</span>
+            <div class="pistas-cab"><b>Pistas de los objetos</b><span>Por capas. Cada barra va de la entrada a la salida del objeto; rombo gris: keyframe medido; naranja: tuyo. Para corregir a Claude, ve a su rombo (o a la punta izquierda de la barra, la entrada) y mueve la pieza: tu rombo toma su lugar y el resto del movimiento sigue igual. Acerca el mouse a un rombo para ver qué hace. La regla de arriba mueve el cabezal; el zoom llega a ver fotograma por fotograma (30 por segundo).</span>
               <span class="pz-zoom"><button class="tecla chica" id="pz-menos" type="button" aria-label="Alejar">−</button><input type="range" id="pz-zoom" min="0" max="100" step="1" value="0" aria-label="Zoom de las pistas"><button class="tecla chica" id="pz-mas" type="button" aria-label="Acercar">+</button><button class="tecla chica" id="pz-todo" type="button">Ver toda</button></span>
               <span class="pz-nav"><button class="tecla chica" id="pz-ant" type="button" aria-label="Keyframe, entrada o salida anterior" title="Anterior: keyframe, entrada o salida de cualquier objeto"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 9 12l9 6zM6 6v12"/></svg></button><button class="tecla chica" id="pz-sig" type="button" aria-label="Keyframe, entrada o salida siguiente" title="Siguiente: keyframe, entrada o salida de cualquier objeto"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 9 6-9 6zM18 6v12"/></svg></button><label class="pz-solo"><input type="checkbox" id="pz-solo"> Solo la elegida</label><span class="pz-evento" id="pz-evento" aria-live="polite"></span></span>
               <span class="pz-accion"><input type="text" id="kf-accion" maxlength="140" placeholder="Acción en este segundo, p. ej. «brilla» o «se tacha»" aria-label="Acción del keyframe (opcional)"><button class="tecla chica" id="kf-add" type="button" disabled title="Agrega un keyframe a la pieza elegida en el segundo del cabezal, con la acción escrita">Agregar keyframe</button></span>
@@ -1023,9 +1023,21 @@ function reconcilia(k){const [a,b]=k.split("|"),e=ep(a),x=e&&e.e.find(y=>y.id===
 const tocado=()=>!edVacio(ED[claveC()]);
 const firmaEd=k=>JSON.stringify(ED[k]||null);
 const tKF=()=>Math.round(tVisor()*100)/100;
-// Si Gerson puso aunque sea un keyframe, el recorrido es solo suyo: antes del primero la pieza ya está donde él la puso
-// (desde la entrada) y después del último se queda quieta hasta la salida. Así lo aplica aplicar_pistas.mjs al video.
-function kfsDe(p,v){const g=(v&&v.kf)||[];return g.length?g.map(k=>Object.assign({o:"Gerson"},k)).sort((a,b)=>a.t-b.t):p.kf.map(m=>Object.assign({o:"medido"},m))}
+// Un keyframe de Gerson corrige uno de Claude, no lo reemplaza todo: toma el lugar del medido de ese instante y, si ahí la
+// pieza estaba quieta, corre con él todo ese tramo quieto (en el video se corrige esa misma posición). El resto del
+// movimiento de Claude sigue igual. Así lo aplica aplicar_pistas.mjs.
+function kfsDe(p,v){const g=((v&&v.kf)||[]).slice().sort((a,b)=>a.t-b.t),M=p.kf.map(m=>Object.assign({o:"medido"},m));if(!g.length)return M;
+  const out=M.filter(m=>!g.some(k=>Math.abs(k.t-m.t)<MISMO));
+  g.forEach((k,n)=>{const b=interp(p.kf,k.t);if(!b)return;const dx=k.x-b.x,dy=k.y-b.y,dw=k.w-b.w,dh=k.h-b.h,lo=n?g[n-1].t:-1e9,hi=n<g.length-1?g[n+1].t:1e9;
+    const corre=m=>{m.x+=dx;m.y+=dy;m.w+=dw;m.h+=dh;m.corregido=true},i0=out.findIndex(m=>m.t>k.t),i=i0<0?out.length:i0;
+    for(let j=i-1;j>=0&&out[j].t>lo&&!out[j].corregido&&igualCaja(out[j],b);j--)corre(out[j]);
+    for(let j=i;j<out.length&&out[j].t<hi&&!out[j].corregido&&igualCaja(out[j],b);j++)corre(out[j])});
+  return [...out,...g.map(k=>Object.assign({o:"Gerson"},k))].sort((a,b)=>a.t-b.t)}
+// Corregir en el fotograma de un keyframe (o a un fotograma de él) es corregir ese keyframe: el tuyo cae en su mismo
+// segundo. En la entrada, el primer fotograma visible corrige el keyframe de entrada.
+const AJUSTA=1/30+.006;
+function tAjusta(id,t){const f=pistaVista(id);if(!f)return t;const K=[...((f.nueva?f.p.kf:f.v.kf)||[]),...(f.nueva?[]:f.p.kf)];
+  const c=K.filter(k=>Math.abs(k.t-t)<=AJUSTA).sort((a,b)=>Math.abs(a.t-t)-Math.abs(b.t-t))[0];return c?c.t:t}
 // El primer fotograma en que la pieza se ve (la entrada medida puede caer entre dos fotogramas).
 const fEnt=d=>Math.ceil(d*FPS-1e-6)/FPS;
 const redondea=o=>{for(const c of ["x","y","w","h","ox","oy","ow","oh"])if(o[c]!=null)o[c]=Math.round(o[c]);return o};
@@ -1039,7 +1051,7 @@ function cargaEscenaCompo(){
   E.nuevas.forEach((p,i)=>{if(t<p.desde-.006||t>=p.hasta)return;const q=interp(p.kf,t);if(q)OBJ.push(redondea({id:p.id,n:p.n,k:p.k,capa:p.capa,z:1e6+i,x:q.x,y:q.y,w:q.w,h:q.h,ox:null,oy:null,ow:null,oh:null,bloq:!!p.bloq,nueva:true}))});
 }
 // Mover, estirar o alinear una pieza deja un keyframe suyo en el segundo del cabezal (o cambia el que ya había ahí).
-function fija(o){const E=edEsc(true),t=tKF(),kf={t,x:Math.round(o.x),y:Math.round(o.y),w:Math.round(o.w),h:Math.round(o.h)};
+function fija(o){const E=edEsc(true),t=tAjusta(o.id,tKF()),kf={t,x:Math.round(o.x),y:Math.round(o.y),w:Math.round(o.w),h:Math.round(o.h)};
   const due=o.nueva?E.nuevas.find(z=>z.id===o.id):(edP(E,o.id));if(!due)return;const lst=due.kf||(due.kf=[]);
   const i=lst.findIndex(z=>Math.abs(z.t-t)<MISMO);if(i>=0)lst[i]=Object.assign({},lst[i],kf);else{lst.push(kf);lst.sort((a,b)=>a.t-b.t)}
   C.kfSel={id:o.id,t}}
@@ -1144,7 +1156,7 @@ function pintaPistas(){
     return `<div class="pz${id===C.sel?" sel":""}${v.quitada?" quitada":""}"><div class="pz-izq"><button class="pz-nom" type="button" data-pz="${id}" title="${h(p.n)}">${h(p.n)}</button>
       ${c.de[id]?`<button class="pz-cont de" type="button" data-salta="${h(c.de[id])}|fin" title="Viene de la ${nEs(c.de[id])}: ir a su final">◂ ${nEs(c.de[id])}</button>`:hueco}</div>
       <div class="pz-carril" data-pz-carril="${id}"><span class="pz-barra ${h(p.k||"imagen")}${ed?" ed":""}" data-pz-barra="${id}" style="left:${pc(d)};width:calc(${pc(ha)} - ${pc(d)})">${v.quitada?"":`<i class="pz-asa ent" data-pz-asa="${id}|desde"></i><i class="pz-asa sal" data-pz-asa="${id}|hasta"></i>`}</span>
-      ${nueva||g.length?"":p.cambios.map(z=>`<button class="kf" type="button" data-kf="${id}|${z}" style="left:${pc(z)}" aria-label="Keyframe medido en ${coma(z)} s"></button>`).join("")}
+      ${nueva?"":p.cambios.filter(z=>!g.some(k=>Math.abs(k.t-z)<MISMO)).map(z=>`<button class="kf" type="button" data-kf="${id}|${z}" style="left:${pc(z)}" aria-label="Keyframe medido en ${coma(z)} s"></button>`).join("")}
       ${g.map(k=>`<button class="kf g${k.accion?" ac":""}${C.kfSel&&C.kfSel.id===id&&Math.abs(C.kfSel.t-k.t)<MISMO?" sel":""}" type="button" data-kf="${id}|${k.t}" style="left:${pc(k.t)}" aria-label="Tu keyframe en ${coma(k.t)} s${k.accion?`: ${h(k.accion)}`:""}"></button>`).join("")}
 </div>
       ${c.en[id]?`<button class="pz-cont en" type="button" data-salta="${h(c.en[id])}|0" title="Sigue en la ${nEs(c.en[id])}: ir a su comienzo">${nEs(c.en[id])} ▸</button>`:hueco}</div>`};
@@ -1171,7 +1183,7 @@ function botonesPz(E,t){
   // Agregar keyframe: solo con una pieza elegida que se ve en este segundo. Si ya tiene uno tuyo aquí, se le cambia la acción.
   const oS=OBJ.find(o=>o.id===C.sel),ya=oS&&kfAqui(oS.id),bA=$("#kf-add");bA.disabled=!oS;
   bA.textContent=ya?"Guardar la acción":"Agregar keyframe";bA.title=oS?`${ya?"Cambia la acción del keyframe":"Agrega un keyframe"} de «${oS.n}» en ${coma(t)} s`:"Elige una pieza que se vea en este segundo"}
-function kfAqui(id){const E=edEsc(),v=E.nuevas.find(z=>z.id===id)||E.p[id];return v&&v.kf&&v.kf.find(k=>Math.abs(k.t-tKF())<MISMO)}
+function kfAqui(id){const E=edEsc(),v=E.nuevas.find(z=>z.id===id)||E.p[id],t=tAjusta(id,tKF());return v&&v.kf&&v.kf.find(k=>Math.abs(k.t-t)<MISMO)}
 function agregaKf(){const o=OBJ.find(z=>z.id===C.sel);if(!o)return;const ac=$("#kf-accion").value.trim();memoria();fija(o);
   const k=kfAqui(o.id);if(k){if(ac)k.accion=ac;else delete k.accion}$("#kf-accion").value="";cargaEscenaCompo();pintaCompo()}
 // Los momentos a los que saltan «anterior» y «siguiente»: entradas, salidas (su último fotograma visible) y los rombos de
@@ -1182,7 +1194,7 @@ function eventosPz(){const e=ep(S.ep),x=escena();if(!e||!x)return [];const {P}=p
   const solo=$("#pz-solo").checked&&C.sel;
   for(const {p,v,nueva} of filas){if(v.quitada||(solo&&p.id!==C.sel))continue;const d=nueva?p.desde:(v.desde??p.desde),ha=nueva?p.hasta:(v.hasta??p.hasta),n=`«${p.n}»`,g=(nueva?p.kf:v.kf)||[];
     add(fEnt(d),`entra ${n}`,p.id);add(Math.max(d,ha-1/FPS),`sale ${n}`,p.id);
-    if(!nueva&&!g.length)for(const z of p.cambios)if(z>d+1e-6&&z<ha-1e-6)add(z,`keyframe medido de ${n}`,p.id);
+    if(!nueva)for(const z of p.cambios)if(!g.some(k=>Math.abs(k.t-z)<MISMO)&&z>d+1e-6&&z<ha-1e-6)add(z,`keyframe medido de ${n}`,p.id);
     for(const k of g)if(k.t>=d-1e-6&&k.t<ha-1e-6)add(k.t,`tu keyframe de ${n}${k.accion?` (${k.accion})`:""}`,p.id)}
   return [...M.entries()].sort((a,b)=>a[0]-b[0])}
 function pzSalta(dir){const ev=eventosPz(),f=fotog(tKF()),q=dir>0?ev.find(([k])=>k>f):[...ev].reverse().find(([k])=>k<f);
