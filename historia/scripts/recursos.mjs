@@ -8,6 +8,9 @@
  *   node scripts/recursos.mjs subir      sube lo local que falta en R2, o lo que cambió, y actualiza el manifiesto
  *   node scripts/recursos.mjs bajar      baja de R2 lo que figura en el manifiesto y falta en disco, o es distinto
  *   node scripts/recursos.mjs estado     compara disco, manifiesto y R2, sin tocar nada
+ *   node scripts/recursos.mjs bajar --video NNN-slug
+ *                                        baja solo las imágenes que nombran ese episodio o el código (para el render en
+ *                                        GitHub: ~0,9 GB en vez de los 5 GB del bucket entero)
  *
  * Autenticación: el token de la API de Cloudflare va en la variable CLOUDFLARE_API_TOKEN, con permiso
  * «Workers R2 Storage: Edit». En la nube de Claude, el proxy inyecta el token y la variable puede quedar vacía.
@@ -99,10 +102,36 @@ function subir() {
   console.log(`Subidos ${n}. El manifiesto tiene ${Object.keys(m.archivos).length} archivos: hay que commitear recursos/manifiesto.json.`);
 }
 
+/**
+ * Las imágenes que puede usar un episodio: las que su escenas.json o el código de src/ nombran (por el nombre del archivo,
+ * con o sin extensión, porque el código arma algunas rutas). Sobra algo, pero no falta nada.
+ */
+function delVideo(video) {
+  const escenas = path.join(RAIZ, 'videos', video, 'escenas.json');
+  if (!fs.existsSync(escenas)) throw new Error(`No existe videos/${video}/escenas.json`);
+  let texto = fs.readFileSync(escenas, 'utf8');
+  const recorrer = (dir) => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const abs = path.join(dir, e.name);
+      if (e.isDirectory()) recorrer(abs);
+      else if (/\.(tsx?|json)$/.test(e.name)) texto += fs.readFileSync(abs, 'utf8');
+    }
+  };
+  recorrer(path.join(RAIZ, 'src'));
+  return (rel) => {
+    if (!/\/imagenes\//.test(rel)) return false;
+    const base = path.posix.basename(rel), raiz = base.replace(/\.[^.]+$/, '');
+    return texto.includes(base) || (raiz.length > 3 && texto.includes(raiz));
+  };
+}
+
 function bajar() {
   const m = leerManifiesto();
+  const i = process.argv.indexOf('--video');
+  const quiere = i > 0 ? delVideo(process.argv[i + 1]) : () => true;
   let n = 0;
   for (const [rel, info] of Object.entries(m.archivos)) {
+    if (!quiere(rel)) continue;
     const abs = path.join(RAIZ, rel);
     if (fs.existsSync(abs) && huella(abs) === info.sha256) continue;
     fs.mkdirSync(path.dirname(abs), { recursive: true });
@@ -111,7 +140,7 @@ function bajar() {
     n++;
     console.log(`↓ ${rel}`);
   }
-  console.log(`Bajados ${n}. Todo lo del manifiesto está en disco.`);
+  console.log(`Bajados ${n}. ${i > 0 ? `Lo que usa ${process.argv[i + 1]} está en disco.` : 'Todo lo del manifiesto está en disco.'}`);
 }
 
 function estado() {
