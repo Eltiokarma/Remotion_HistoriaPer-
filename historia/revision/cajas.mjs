@@ -159,4 +159,4 @@ for (const id of readdirSync(join(HISTORIA, "videos")).sort()) {
 await navegador.close();
 mkdirSync(SALIDA, { recursive: true });
 writeFileSync(join(SALIDA, "cajas.json"), JSON.stringify(res));
-console.log(`cajas.json listo. Imágenes que no estaban en disco y se midieron con un cuadro gris: ${faltan.size}`);
+console.log(`cajas.json listo. Imágenes que no estaban en disco y se midieron con un cuadro gris: ${faltan.size}${faltan.size ? ` (${[...faltan].join(", ")})` : ""}`);
