@@ -512,6 +512,17 @@ la regla lo avisa. Las reglas que chocan entre documentos están al final, en «
 - **R11. Ventana que cambia, ventana que se aplana:** `node scripts/aplanar.mjs <carpeta> --solo V_X`; después `npm run
   recursos:subir` y commit del manifiesto. Si no, la foto del corcho sigue mostrando la versión vieja. **[trampa]** (Ep. 1
   `auditoria_riel_2026-12-05.md`; commit 9446ca7.)
+- **R12. R2 es la única fuente; nada vive en una computadora.** Se sube a R2 y se commitea el manifiesto en la misma sesión que
+  genera la imagen. Una sesión nueva baja lo del episodio (`node scripts/recursos.mjs bajar --video <carpeta>`) antes de medir o
+  renderizar; si R2 no coincide con el manifiesto, manda R2 y se commitea el manifiesto corregido. **[Gerson] [trampa]** (2026-12-07:
+  18 ventanas `aplanadas` del Ep. 1 de la plata se resubieron sin commitear el manifiesto; la bajada se cortaba, Claude buscó el
+  render en GitHub Actions, que no baja de R2, y le pidió a Gerson subir «desde su computadora» originales que no existen. Una previa
+  de un cambio chico tomó horas.)
+- **R13. Previa de un cambio de la página de revisión: en baja y solo el tramo.** `node revision/aplicar_pistas.mjs` aplica las
+  pistas y `npm run previa -- <carpeta> <escena> <desde> <hasta>` saca el tramo a 960 × 540 en menos de un minuto; se manda por el
+  chat. Los segundos de la página son los de la voz: con un respiro de montaje, la escena va adelantada (la ESC 0 del Ep. 1 de la
+  plata, 3 s desde el 19,6). Y el episodio se nombra por su título («Ep. 1 · La plata y el mercurio»), no por su carpeta (`005-…`).
+  **[Gerson] [trampa]** (2026-12-07; `historia/revision/README.md`.)
 
 ## Trabajo entre agentes y git
 

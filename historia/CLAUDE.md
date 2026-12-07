@@ -65,6 +65,13 @@ No tienen excepción.
    música ya recortada a la escena en MP3, a 128–192 kb/s y 2 MB o menos por escena, y la narración
    de ElevenLabs en MP3 en `voz/`. Los WAV originales de Suno y sus stems quedan fuera, en
    `musica/suno/`. Decidido por Gerson el 2026-11-10).
+   **R2 es la única fuente** (Gerson, 2026-12-07). No hay originales en ninguna computadora: las imágenes se generan en
+   Higgsfield (o con un script, como `aplanar.mjs`) y se suben a R2 en la misma sesión, con `npm run recursos:subir` y el
+   commit de `recursos/manifiesto.json` en el mismo commit que las usa. Una sesión nueva empieza sin imágenes: antes de
+   medir, sacar cuadros o renderizar, baja las del episodio con `node scripts/recursos.mjs bajar --video <carpeta>` (~1 GB,
+   unos 2 min), sin pedir permiso aparte, porque es parte del render. Si R2 y el manifiesto no coinciden, manda R2: la bajada
+   corrige el manifiesto y hay que commitearlo. Nunca se le pide a Gerson que suba algo «desde su computadora», y el render
+   de GitHub Actions no baja de R2 (saldría con huecos): las previas se hacen en la sesión.
 
 ### 1.2 Reglas de oficio
 

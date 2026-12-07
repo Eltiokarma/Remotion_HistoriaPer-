@@ -6,6 +6,9 @@
 #   final        → 1080p, H.264 CRF 18, audio AAC 320k; antes corre `npm run validar -- <video> --final`,
 #                  que exige la voz definitiva en public/videos/<video>/voz/
 #
+# OJO: este workflow no baja las imágenes de R2 (CLAUDE §1.1·5): un render aquí sale con huecos donde van las imágenes. Las
+# previas se hacen en la sesión de Claude (`npm run previa`, desde historia/) después de `node scripts/recursos.mjs bajar --video`.
+#
 # La voz: la narración de ElevenLabs está en git (public/videos/*/voz/*.mp3; decidido por Gerson el
 # 2026-11-10), así que el final la encuentra. Se lanza desde la rama que tiene el trabajo
 # («Use workflow from»), no hace falta fusionar antes con main.

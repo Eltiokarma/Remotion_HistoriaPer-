@@ -24,6 +24,10 @@ propuesta o pendiente. Las pruebas de herramientas nuevas van en `historia/labor
 README), nunca dentro de un episodio.
 Los prompts de Suno siguen `docs/REGLAS_SUNO.md`; ElevenLabs, `docs/RUTINA_ELEVENLABS.md`.
 
+**Imágenes y archivos pesados: R2 es la única fuente.** Nada queda en una computadora: lo que se genera se sube a R2 con su
+manifiesto en la misma sesión, y una sesión nueva baja de R2 lo que necesita antes de medir o renderizar (`historia/CLAUDE.md`
+§1.1·5).
+
 **Producir un episodio:** con agentes en paralelo según el skill `historia/.claude/skills/producir-episodio/` (el
 orquestador es el modelo más avanzado; los agentes, modelos intermedios, cada uno con su skill; auditorías en paralelo y un
 árbitro). Decidido por Gerson el 2026-12-04.
