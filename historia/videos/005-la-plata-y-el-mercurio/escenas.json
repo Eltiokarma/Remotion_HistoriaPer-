@@ -4186,7 +4186,7 @@
      {
       "en": 24.13,
       "dura": 0.95,
-      "x": 10125,
+      "x": 10130,
       "y": 380,
       "escala": 1.101,
       "peso": "pesado",
@@ -4195,53 +4195,53 @@
      {
       "en": 27.65,
       "dura": 0.95,
-      "x": 10328,
-      "y": 578,
-      "escala": 0.785,
+      "x": 10318,
+      "y": 600,
+      "escala": 0.761,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: JJ44, LLEGO, CAPT"
      },
      {
       "en": 33.43,
       "dura": 0.95,
-      "x": 10444,
-      "y": 875,
-      "escala": 0.888,
+      "x": 10434,
+      "y": 871,
+      "escala": 0.899,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PAPELES, MAR44, JJ44"
      },
      {
       "en": 38.59,
       "dura": 0.95,
-      "x": 10398,
-      "y": 685,
-      "escala": 0.721,
+      "x": 10358,
+      "y": 699,
+      "escala": 0.7,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: LOND, MAR44, V_QUITO"
      },
      {
       "en": 41.59,
       "dura": 0.95,
-      "x": 10398,
-      "y": 685,
-      "escala": 0.721,
+      "x": 10358,
+      "y": 699,
+      "escala": 0.7,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: REG46, MAR44, LOND"
      },
      {
       "en": 45.31,
       "dura": 0.95,
-      "x": 11194,
-      "y": 541,
-      "escala": 0.829,
+      "x": 11583,
+      "y": 565,
+      "escala": 0.8,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: COAUTORES, LOND, REG46"
      },
      {
       "en": 46.79,
       "dura": 1.25,
-      "x": 10120,
-      "y": 1384.0,
+      "x": 10100,
+      "y": 1424.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «EL INFORME SECRETO · 1749», que cobra vida (transición 1)"
@@ -4250,8 +4250,8 @@
       "en": 68.26,
       "dura": 0.96,
       "x": 10602,
-      "y": 1093,
-      "escala": 0.874,
+      "y": 1111,
+      "escala": 0.837,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_DISCURSO, MAR44, CAPT"
      },
@@ -4483,6 +4483,10 @@
       "atenua": [
        [
         -1,
+        45.31
+       ],
+       [
+        68.26,
         96.81
        ]
       ]
@@ -5153,7 +5157,7 @@
      {
       "id": "OCT44",
       "tipo": "tira",
-      "x": 10590,
+      "x": 10599,
       "y": 470,
       "ancho": 420,
       "en": 24.88,
@@ -5237,8 +5241,8 @@
      {
       "id": "LLEGO",
       "tipo": "tira",
-      "x": 10500,
-      "y": 1140,
+      "x": 10487,
+      "y": 1180,
       "ancho": 380,
       "en": 28.6,
       "texto": "LLEGÓ SIN PROBLEMAS",
@@ -5247,15 +5251,15 @@
       "atenua": [
        [
         38.59,
-        96.81
+        69.22
        ]
       ]
      },
      {
       "id": "CAPT",
       "tipo": "tira",
-      "x": 11000,
-      "y": 1080,
+      "x": 10980,
+      "y": 1100,
       "ancho": 520,
       "en": 30.22,
       "texto": [
@@ -5267,7 +5271,7 @@
       "atenua": [
        [
         41.59,
-        68.26
+        45.31
        ]
       ]
      },
@@ -5295,8 +5299,8 @@
      {
       "id": "MAR44",
       "tipo": "tira",
-      "x": 10760,
-      "y": 1230,
+      "x": 10740,
+      "y": 1260,
       "ancho": 480,
       "en": 34.38,
       "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
@@ -5306,6 +5310,10 @@
        [
         45.31,
         68.26
+       ],
+       [
+        69.22,
+        96.81
        ]
       ]
      },
@@ -5332,8 +5340,8 @@
      {
       "id": "REG46",
       "tipo": "tira",
-      "x": 10730,
-      "y": 880,
+      "x": 10740,
+      "y": 900,
       "ancho": 380,
       "en": 42.34,
       "texto": "VUELVE A ESPAÑA EN 1746",
@@ -5351,8 +5359,8 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10120,
-      "y": 1400,
+      "x": 10100,
+      "y": 1440,
       "ancho": 640,
       "en": 46.29,
       "pie": "EL INFORME SECRETO · 1749",
@@ -7738,7 +7746,7 @@
      {
       "id": "OCT44",
       "tipo": "tira",
-      "x": 10590,
+      "x": 10599,
       "y": 470,
       "ancho": 420,
       "en": -1,
@@ -7814,8 +7822,8 @@
      {
       "id": "LLEGO",
       "tipo": "tira",
-      "x": 10500,
-      "y": 1140,
+      "x": 10487,
+      "y": 1180,
       "ancho": 380,
       "en": -1,
       "texto": "LLEGÓ SIN PROBLEMAS",
@@ -7823,7 +7831,7 @@
       "rot": 1,
       "atenua": [
        [
-        -1,
+        34.72,
         78.95
        ]
       ]
@@ -7831,8 +7839,8 @@
      {
       "id": "CAPT",
       "tipo": "tira",
-      "x": 11000,
-      "y": 1080,
+      "x": 10980,
+      "y": 1100,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -7872,8 +7880,8 @@
      {
       "id": "MAR44",
       "tipo": "tira",
-      "x": 10760,
-      "y": 1230,
+      "x": 10740,
+      "y": 1260,
       "ancho": 480,
       "en": -1,
       "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
@@ -7881,7 +7889,7 @@
       "rot": 1,
       "atenua": [
        [
-        34.72,
+        -1,
         78.95
        ]
       ]
@@ -7909,8 +7917,8 @@
      {
       "id": "REG46",
       "tipo": "tira",
-      "x": 10730,
-      "y": 880,
+      "x": 10740,
+      "y": 900,
       "ancho": 380,
       "en": -1,
       "texto": "VUELVE A ESPAÑA EN 1746",
@@ -7928,8 +7936,8 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10120,
-      "y": 1400,
+      "x": 10100,
+      "y": 1440,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -10343,7 +10351,7 @@
      {
       "en": 54.38,
       "dura": 1.0,
-      "x": 6420,
+      "x": 6410,
       "y": 612,
       "escala": 0.748,
       "peso": "pesado",
@@ -10361,9 +10369,9 @@
      {
       "en": 87.0,
       "dura": 1.3,
-      "x": 7387,
-      "y": 981,
-      "escala": 0.821,
+      "x": 7407,
+      "y": 974,
+      "escala": 0.809,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PISCO, ESPINOSA, FACCION"
      },
@@ -10907,7 +10915,7 @@
      {
       "id": "OCT44",
       "tipo": "tira",
-      "x": 10590,
+      "x": 10599,
       "y": 470,
       "ancho": 420,
       "en": -1,
@@ -10983,8 +10991,8 @@
      {
       "id": "LLEGO",
       "tipo": "tira",
-      "x": 10500,
-      "y": 1140,
+      "x": 10487,
+      "y": 1180,
       "ancho": 380,
       "en": -1,
       "texto": "LLEGÓ SIN PROBLEMAS",
@@ -11000,8 +11008,8 @@
      {
       "id": "CAPT",
       "tipo": "tira",
-      "x": 11000,
-      "y": 1080,
+      "x": 10980,
+      "y": 1100,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -11041,8 +11049,8 @@
      {
       "id": "MAR44",
       "tipo": "tira",
-      "x": 10760,
-      "y": 1230,
+      "x": 10740,
+      "y": 1260,
       "ancho": 480,
       "en": -1,
       "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
@@ -11078,8 +11086,8 @@
      {
       "id": "REG46",
       "tipo": "tira",
-      "x": 10730,
-      "y": 880,
+      "x": 10740,
+      "y": 900,
       "ancho": 380,
       "en": -1,
       "texto": "VUELVE A ESPAÑA EN 1746",
@@ -11097,8 +11105,8 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10120,
-      "y": 1400,
+      "x": 10100,
+      "y": 1440,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -11820,8 +11828,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5510,
-      "y": 580,
+      "x": 5490,
+      "y": 569,
       "ancho": 360,
       "en": 49.24,
       "titulo": "SUS SOCIOS",
@@ -11841,7 +11849,7 @@
      {
       "id": "CONTRABANDO",
       "tipo": "tira",
-      "x": 6040,
+      "x": 6058,
       "y": 1180,
       "ancho": 600,
       "en": 54.48,
@@ -11950,8 +11958,8 @@
      {
       "id": "C_PURO",
       "tipo": "recorte",
-      "x": 6490,
-      "y": 1090,
+      "x": 6470,
+      "y": 1070,
       "ancho": 70,
       "en": 55.63,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -12413,7 +12421,7 @@
       "id": "FACCION",
       "tipo": "tira",
       "x": 6830,
-      "y": 620,
+      "y": 607,
       "ancho": 470,
       "en": 90.56,
       "texto": [
@@ -12686,12 +12694,12 @@
      },
      {
       "de": [
-       5706,
-       601
+       5686,
+       592
       ],
       "a": [
        6189,
-       653
+       651
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
@@ -14027,7 +14035,7 @@
       "en": 25.21,
       "dura": 1.25,
       "x": 1940,
-      "y": 944.0,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «EL REPARTO», que cobra vida (transición 1)"
@@ -14062,9 +14070,9 @@
      {
       "en": 55.36,
       "dura": 1.3,
-      "x": 2570,
-      "y": 696,
-      "escala": 0.975,
+      "x": 2050,
+      "y": 746,
+      "escala": 0.951,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MINA, APONTE, GUAMAN"
      },
@@ -14091,9 +14099,9 @@
      {
       "en": 82.5,
       "dura": 1.3,
-      "x": 280,
-      "y": 703,
-      "escala": 0.664,
+      "x": 630,
+      "y": 790,
+      "escala": 0.6,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_JUICIO, JUECES, CICLO"
      }
@@ -14650,7 +14658,7 @@
      {
       "id": "OCT44",
       "tipo": "tira",
-      "x": 10590,
+      "x": 10599,
       "y": 470,
       "ancho": 420,
       "en": -1,
@@ -14726,8 +14734,8 @@
      {
       "id": "LLEGO",
       "tipo": "tira",
-      "x": 10500,
-      "y": 1140,
+      "x": 10487,
+      "y": 1180,
       "ancho": 380,
       "en": -1,
       "texto": "LLEGÓ SIN PROBLEMAS",
@@ -14743,8 +14751,8 @@
      {
       "id": "CAPT",
       "tipo": "tira",
-      "x": 11000,
-      "y": 1080,
+      "x": 10980,
+      "y": 1100,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -14784,8 +14792,8 @@
      {
       "id": "MAR44",
       "tipo": "tira",
-      "x": 10760,
-      "y": 1230,
+      "x": 10740,
+      "y": 1260,
       "ancho": 480,
       "en": -1,
       "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
@@ -14821,8 +14829,8 @@
      {
       "id": "REG46",
       "tipo": "tira",
-      "x": 10730,
-      "y": 880,
+      "x": 10740,
+      "y": 900,
       "ancho": 380,
       "en": -1,
       "texto": "VUELVE A ESPAÑA EN 1746",
@@ -14840,8 +14848,8 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10120,
-      "y": 1400,
+      "x": 10100,
+      "y": 1440,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -15219,8 +15227,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5510,
-      "y": 580,
+      "x": 5490,
+      "y": 569,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -15240,7 +15248,7 @@
      {
       "id": "CONTRABANDO",
       "tipo": "tira",
-      "x": 6040,
+      "x": 6058,
       "y": 1180,
       "ancho": 600,
       "en": -1,
@@ -15349,8 +15357,8 @@
      {
       "id": "C_PURO",
       "tipo": "recorte",
-      "x": 6490,
-      "y": 1090,
+      "x": 6470,
+      "y": 1070,
       "ancho": 70,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -15434,7 +15442,7 @@
       "id": "FACCION",
       "tipo": "tira",
       "x": 6830,
-      "y": 620,
+      "y": 607,
       "ancho": 470,
       "en": -1,
       "texto": [
@@ -15812,7 +15820,7 @@
         {
          "tipo": "texto",
          "texto": "CÓMPLICES DE LA DOBLE CUENTA",
-         "x": 535,
+         "x": 551,
          "y": 570,
          "w": 539,
          "en": 16.7,
@@ -15876,7 +15884,7 @@
       "atenua": [
        [
         55.36,
-        82.5
+        95.53
        ]
       ]
      },
@@ -15884,7 +15892,7 @@
       "id": "CACIQUE",
       "tipo": "foto",
       "x": 140,
-      "y": 990,
+      "y": 980,
       "ancho": 165,
       "en": 25.41,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-curaca.png",
@@ -15919,7 +15927,7 @@
       "id": "CURA",
       "tipo": "foto",
       "x": -70,
-      "y": 1000,
+      "y": 980,
       "ancho": 165,
       "en": 25.81,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-cura-doctrinero.png",
@@ -15954,7 +15962,7 @@
       "id": "V_REPARTO",
       "tipo": "ventana",
       "x": 1940,
-      "y": 960,
+      "y": 900,
       "ancho": 640,
       "en": 24.71,
       "pie": "EL REPARTO",
@@ -16165,7 +16173,7 @@
         {
          "tipo": "texto",
          "texto": "UNA MULA",
-         "x": 560,
+         "x": 568,
          "y": 990,
          "w": 248,
          "en": 29.76,
@@ -16195,7 +16203,7 @@
       "atenua": [
        [
         55.36,
-        95.53
+        82.5
        ]
       ]
      },
@@ -16455,7 +16463,7 @@
       "id": "APONTE",
       "tipo": "foto",
       "x": 2550,
-      "y": 590,
+      "y": 571,
       "ancho": 185,
       "en": 56.71,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aponte.png",
@@ -16484,8 +16492,8 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1910,
-      "y": 610,
+      "x": 1750,
+      "y": 549,
       "ancho": 400,
       "en": 57.72,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -16497,13 +16505,7 @@
       "bando": "denuncio",
       "rot": -1.5,
       "ref": "Q, P. 77",
-      "alto": 241,
-      "atenua": [
-       [
-        82.5,
-        95.53
-       ]
-      ]
+      "alto": 241
      },
      {
       "id": "V_JUICIO",
@@ -16631,8 +16633,8 @@
      {
       "id": "JUECES",
       "tipo": "foto",
-      "x": -120,
-      "y": 620,
+      "x": -100,
+      "y": 600,
       "ancho": 230,
       "en": 83.45,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
@@ -16658,7 +16660,7 @@
      {
       "id": "FAJO4",
       "tipo": "recorte",
-      "x": 80,
+      "x": 100,
       "y": 555,
       "ancho": 105,
       "en": 84.25,
@@ -16759,12 +16761,12 @@
      },
      {
       "de": [
-       5706,
-       601
+       5686,
+       592
       ],
       "a": [
        6189,
-       653
+       651
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
@@ -16791,10 +16793,10 @@
      {
       "de": [
        248,
-       890
+       883
       ],
       "a": [
-       438,
+       433,
        750
       ],
       "tipo": "favor",
@@ -16811,11 +16813,11 @@
      {
       "de": [
        384,
-       622
+       615
       ],
       "a": [
-       32,
-       608
+       52,
+       593
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -18113,9 +18115,9 @@
      ]
     },
     "inicio": {
-     "x": 280,
-     "y": 703,
-     "escala": 0.664
+     "x": 630,
+     "y": 790,
+     "escala": 0.6
     },
     "tomas": [
      {
@@ -18204,7 +18206,7 @@
      {
       "en": 82.33,
       "dura": 0.95,
-      "x": 13652,
+      "x": 13622,
       "y": 2203,
       "escala": 1.3,
       "peso": "pesado",
@@ -18876,7 +18878,7 @@
      {
       "id": "OCT44",
       "tipo": "tira",
-      "x": 10590,
+      "x": 10599,
       "y": 470,
       "ancho": 420,
       "en": -1,
@@ -18952,8 +18954,8 @@
      {
       "id": "LLEGO",
       "tipo": "tira",
-      "x": 10500,
-      "y": 1140,
+      "x": 10487,
+      "y": 1180,
       "ancho": 380,
       "en": -1,
       "texto": "LLEGÓ SIN PROBLEMAS",
@@ -18969,8 +18971,8 @@
      {
       "id": "CAPT",
       "tipo": "tira",
-      "x": 11000,
-      "y": 1080,
+      "x": 10980,
+      "y": 1100,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -19010,8 +19012,8 @@
      {
       "id": "MAR44",
       "tipo": "tira",
-      "x": 10760,
-      "y": 1230,
+      "x": 10740,
+      "y": 1260,
       "ancho": 480,
       "en": -1,
       "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
@@ -19047,8 +19049,8 @@
      {
       "id": "REG46",
       "tipo": "tira",
-      "x": 10730,
-      "y": 880,
+      "x": 10740,
+      "y": 900,
       "ancho": 380,
       "en": -1,
       "texto": "VUELVE A ESPAÑA EN 1746",
@@ -19066,8 +19068,8 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10120,
-      "y": 1400,
+      "x": 10100,
+      "y": 1440,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -19445,8 +19447,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5510,
-      "y": 580,
+      "x": 5490,
+      "y": 569,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -19466,7 +19468,7 @@
      {
       "id": "CONTRABANDO",
       "tipo": "tira",
-      "x": 6040,
+      "x": 6058,
       "y": 1180,
       "ancho": 600,
       "en": -1,
@@ -19575,8 +19577,8 @@
      {
       "id": "C_PURO",
       "tipo": "recorte",
-      "x": 6490,
-      "y": 1090,
+      "x": 6470,
+      "y": 1070,
       "ancho": 70,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -19660,7 +19662,7 @@
       "id": "FACCION",
       "tipo": "tira",
       "x": 6830,
-      "y": 620,
+      "y": 607,
       "ancho": 470,
       "en": -1,
       "texto": [
@@ -19778,7 +19780,7 @@
       },
       "atenua": [
        [
-        21.3,
+        -1,
         148.39
        ]
       ]
@@ -19787,7 +19789,7 @@
       "id": "CACIQUE",
       "tipo": "foto",
       "x": 140,
-      "y": 990,
+      "y": 980,
       "ancho": 165,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-curaca.png",
@@ -19818,7 +19820,7 @@
       "id": "CURA",
       "tipo": "foto",
       "x": -70,
-      "y": 1000,
+      "y": 980,
       "ancho": 165,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-cura-doctrinero.png",
@@ -19849,7 +19851,7 @@
       "id": "V_REPARTO",
       "tipo": "ventana",
       "x": 1940,
-      "y": 960,
+      "y": 900,
       "ancho": 640,
       "en": -1,
       "pie": "EL REPARTO",
@@ -19872,7 +19874,7 @@
       },
       "atenua": [
        [
-        -1,
+        21.3,
         148.39
        ]
       ]
@@ -19913,7 +19915,7 @@
       "id": "APONTE",
       "tipo": "foto",
       "x": 2550,
-      "y": 590,
+      "y": 571,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aponte.png",
@@ -19942,8 +19944,8 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1910,
-      "y": 610,
+      "x": 1750,
+      "y": 549,
       "ancho": 400,
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -19958,7 +19960,7 @@
       "alto": 241,
       "atenua": [
        [
-        -1,
+        21.3,
         148.39
        ]
       ]
@@ -19998,8 +20000,8 @@
      {
       "id": "JUECES",
       "tipo": "foto",
-      "x": -120,
-      "y": 620,
+      "x": -100,
+      "y": 600,
       "ancho": 230,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
@@ -20031,7 +20033,7 @@
      {
       "id": "FAJO4",
       "tipo": "recorte",
-      "x": 80,
+      "x": 100,
       "y": 555,
       "ancho": 105,
       "en": -1,
@@ -20585,7 +20587,7 @@
         {
          "tipo": "texto",
          "texto": "EL MERCURIO SE VA EN VAPOR…",
-         "x": 1380,
+         "x": 1400,
          "y": 950,
          "w": 623,
          "en": 39.42,
@@ -21041,7 +21043,7 @@
          "tipo": "texto",
          "texto": "SIN SELLO: PROHIBIDO VENDERLA",
          "x": 1340,
-         "y": 950,
+         "y": 970,
          "w": 677,
          "en": 76.76,
          "size": 34,
@@ -21079,7 +21081,7 @@
      {
       "id": "MINEROS",
       "tipo": "ficha",
-      "x": 13212,
+      "x": 13182,
       "y": 2010,
       "ancho": 400,
       "en": 83.08,
@@ -21102,7 +21104,7 @@
       "id": "PARTICULARES",
       "tipo": "ficha",
       "x": 13802,
-      "y": 1970,
+      "y": 2010,
       "ancho": 300,
       "en": 85.84,
       "titulo": "PARTICULARES",
@@ -21783,12 +21785,12 @@
      },
      {
       "de": [
-       5706,
-       601
+       5686,
+       592
       ],
       "a": [
        6189,
-       653
+       651
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
@@ -21815,10 +21817,10 @@
      {
       "de": [
        248,
-       890
+       883
       ],
       "a": [
-       438,
+       433,
        750
       ],
       "tipo": "favor",
@@ -21830,11 +21832,11 @@
      {
       "de": [
        384,
-       622
+       615
       ],
       "a": [
-       32,
-       608
+       52,
+       593
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -21845,12 +21847,12 @@
      },
      {
       "de": [
-       13428,
-       1995
+       13398,
+       2010
       ],
       "a": [
        13628,
-       1982
+       2010
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
@@ -21862,7 +21864,8 @@
         94.24
        ]
       ],
-      "pos": 0.68
+      "pos": 0.6,
+      "aleja": 30
      }
     ],
     "hilos": [
@@ -24756,78 +24759,78 @@
       "en": 2.91,
       "dura": 0.95,
       "x": 14803,
-      "y": 790,
-      "escala": 1.209,
+      "y": 775,
+      "escala": 1.189,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ULLOA2, VEEDORES"
      },
      {
       "en": 9.07,
       "dura": 0.95,
-      "x": 14804,
-      "y": 790,
-      "escala": 1.209,
+      "x": 14805,
+      "y": 775,
+      "escala": 1.189,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PELIGRO, ULLOA2, VEEDORES"
      },
      {
       "en": 12.31,
       "dura": 0.95,
-      "x": 14862,
-      "y": 749,
-      "escala": 1.109,
+      "x": 14863,
+      "y": 752,
+      "escala": 1.118,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: AGUIRRE, VEEDORES, PELIGRO"
      },
      {
       "en": 17.87,
       "dura": 0.95,
-      "x": 15000,
-      "y": 365,
-      "escala": 1.137,
+      "x": 14545,
+      "y": 636,
+      "escala": 0.723,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: MESIA, AGUIRRE, VEEDORES"
+      "motivo": "va a lo que nombra la voz: MESIA, PELIGRO, AGUIRRE"
      },
      {
       "en": 27.7,
       "dura": 1.0,
-      "x": 15161,
-      "y": 923,
-      "escala": 0.803,
+      "x": 15222,
+      "y": 937,
+      "escala": 0.794,
       "peso": "pesado",
       "motivo": "«el fiscal Diego de Holgado le abrió a Ulloa…»: Holgado entra junto a los que defendían a los veedores; nada queda cortado bajo el riel"
      },
      {
       "en": 32.57,
       "dura": 0.95,
-      "x": 15866,
-      "y": 914,
-      "escala": 0.82,
+      "x": 15436,
+      "y": 952,
+      "escala": 0.784,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: FAVOR, AMAT, HOLGADO"
      },
      {
       "en": 45.02,
       "dura": 1.0,
-      "x": 16150,
-      "y": 424,
-      "escala": 1.011,
+      "x": 15666,
+      "y": 752,
+      "escala": 1.118,
       "peso": "pesado",
       "motivo": "«Amat estaba furioso»: a su foto; sale de su marco (la expresión es versión de Ulloa)"
      },
      {
       "en": 51.53,
       "dura": 1.0,
-      "x": 15876,
-      "y": 914,
-      "escala": 0.82,
+      "x": 15926,
+      "y": 952,
+      "escala": 0.784,
       "peso": "pesado",
       "motivo": "vuelve a los dos: el soborno que no pasó"
      },
      {
       "en": 61.39,
       "dura": 0.95,
-      "x": 16190,
+      "x": 16150,
       "y": 1413,
       "escala": 1.3,
       "peso": "pesado",
@@ -24845,7 +24848,7 @@
      {
       "en": 77.41,
       "dura": 0.95,
-      "x": 16900,
+      "x": 16920,
       "y": 305,
       "escala": 1.3,
       "peso": "pesado",
@@ -24854,52 +24857,52 @@
      {
       "en": 90.81,
       "dura": 1.2,
-      "x": 15551,
-      "y": 790,
-      "escala": 0.6,
+      "x": 16964,
+      "y": 658,
+      "escala": 0.777,
       "peso": "pesado",
       "motivo": "«Madrid ya había aceptado relevar a Ulloa»: la orden llega a Amat"
      },
      {
       "en": 95.25,
       "dura": 0.95,
-      "x": 16459,
-      "y": 1272,
-      "escala": 1.3,
+      "x": 16054,
+      "y": 937,
+      "escala": 0.794,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ORDEN_T, PREMIO6, PREMIO6_SOLES"
+      "motivo": "va a lo que nombra la voz: ORDEN_T, RECREA6, PREMIO6"
      },
      {
       "en": 101.99,
       "dura": 0.95,
-      "x": 16499,
-      "y": 843,
-      "escala": 0.742,
+      "x": 16519,
+      "y": 837,
+      "escala": 0.734,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PANAMA, ORDEN_T, AMAT"
      },
      {
       "en": 106.28,
       "dura": 1.2,
-      "x": 16340,
-      "y": 430,
-      "escala": 1.0,
+      "x": 16360,
+      "y": 441,
+      "escala": 0.979,
       "peso": "pesado",
       "motivo": "la carta sale de Panamá y va a Amat: los dos en el mismo cuadro"
      },
      {
       "en": 111.51,
       "dura": 0.65,
-      "x": 16569,
-      "y": 1263,
-      "escala": 1.285,
+      "x": 17059,
+      "y": 690,
+      "escala": 0.722,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: LISTA, ORDEN_T, PREMIO6"
+      "motivo": "va a lo que nombra la voz: LISTA, RECREA6, ORDEN_T"
      },
      {
       "en": 112.16,
       "dura": 1.1,
-      "x": 16755,
+      "x": 16731,
       "y": 764,
       "escala": 0.728,
       "peso": "pesado",
@@ -24908,36 +24911,36 @@
      {
       "en": 113.75,
       "dura": 0.95,
-      "x": 16835,
-      "y": 1294,
-      "escala": 1.118,
+      "x": 16864,
+      "y": 949,
+      "escala": 1.013,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: DELITOS, BERANGER, ORDEN_T"
+      "motivo": "va a lo que nombra la voz: DELITOS, BERANGER, RECREA6"
      },
      {
       "en": 121.67,
       "dura": 1.2,
-      "x": 16190,
-      "y": 751,
-      "escala": 0.627,
+      "x": 16466,
+      "y": 441,
+      "escala": 0.979,
       "peso": "pesado",
       "motivo": "de Amat a Madrid: la copia y lo que pide"
      },
      {
       "en": 124.4,
       "dura": 0.95,
-      "x": 16755,
-      "y": 773,
-      "escala": 0.735,
+      "x": 16474,
+      "y": 441,
+      "escala": 0.979,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CITA74, CONSEJO, RECREA6B"
      },
      {
       "en": 131.26,
       "dura": 1.0,
-      "x": 17061,
-      "y": 946,
-      "escala": 0.765,
+      "x": 17091,
+      "y": 943,
+      "escala": 0.79,
       "peso": "pesado",
       "motivo": "Alasta, que seguía en el Perú: se presenta antes de la venganza"
      }
@@ -25311,6 +25314,10 @@
       "atenua": [
        [
         -1,
+        17.87
+       ],
+       [
+        27.7,
         165.1
        ]
       ]
@@ -25628,7 +25635,7 @@
      {
       "id": "OCT44",
       "tipo": "tira",
-      "x": 10590,
+      "x": 10599,
       "y": 470,
       "ancho": 420,
       "en": -1,
@@ -25704,8 +25711,8 @@
      {
       "id": "LLEGO",
       "tipo": "tira",
-      "x": 10500,
-      "y": 1140,
+      "x": 10487,
+      "y": 1180,
       "ancho": 380,
       "en": -1,
       "texto": "LLEGÓ SIN PROBLEMAS",
@@ -25721,8 +25728,8 @@
      {
       "id": "CAPT",
       "tipo": "tira",
-      "x": 11000,
-      "y": 1080,
+      "x": 10980,
+      "y": 1100,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -25762,8 +25769,8 @@
      {
       "id": "MAR44",
       "tipo": "tira",
-      "x": 10760,
-      "y": 1230,
+      "x": 10740,
+      "y": 1260,
       "ancho": 480,
       "en": -1,
       "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
@@ -25799,8 +25806,8 @@
      {
       "id": "REG46",
       "tipo": "tira",
-      "x": 10730,
-      "y": 880,
+      "x": 10740,
+      "y": 900,
       "ancho": 380,
       "en": -1,
       "texto": "VUELVE A ESPAÑA EN 1746",
@@ -25818,8 +25825,8 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10120,
-      "y": 1400,
+      "x": 10100,
+      "y": 1440,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -26193,8 +26200,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5510,
-      "y": 580,
+      "x": 5490,
+      "y": 569,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -26214,7 +26221,7 @@
      {
       "id": "CONTRABANDO",
       "tipo": "tira",
-      "x": 6040,
+      "x": 6058,
       "y": 1180,
       "ancho": 600,
       "en": -1,
@@ -26323,8 +26330,8 @@
      {
       "id": "C_PURO",
       "tipo": "recorte",
-      "x": 6490,
-      "y": 1090,
+      "x": 6470,
+      "y": 1070,
       "ancho": 70,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -26408,7 +26415,7 @@
       "id": "FACCION",
       "tipo": "tira",
       "x": 6830,
-      "y": 620,
+      "y": 607,
       "ancho": 470,
       "en": -1,
       "texto": [
@@ -26535,7 +26542,7 @@
       "id": "CACIQUE",
       "tipo": "foto",
       "x": 140,
-      "y": 990,
+      "y": 980,
       "ancho": 165,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-curaca.png",
@@ -26566,7 +26573,7 @@
       "id": "CURA",
       "tipo": "foto",
       "x": -70,
-      "y": 1000,
+      "y": 980,
       "ancho": 165,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-cura-doctrinero.png",
@@ -26597,7 +26604,7 @@
       "id": "V_REPARTO",
       "tipo": "ventana",
       "x": 1940,
-      "y": 960,
+      "y": 900,
       "ancho": 640,
       "en": -1,
       "pie": "EL REPARTO",
@@ -26661,7 +26668,7 @@
       "id": "APONTE",
       "tipo": "foto",
       "x": 2550,
-      "y": 590,
+      "y": 571,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aponte.png",
@@ -26690,8 +26697,8 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1910,
-      "y": 610,
+      "x": 1750,
+      "y": 549,
       "ancho": 400,
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -26746,8 +26753,8 @@
      {
       "id": "JUECES",
       "tipo": "foto",
-      "x": -120,
-      "y": 620,
+      "x": -100,
+      "y": 600,
       "ancho": 230,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
@@ -26779,7 +26786,7 @@
      {
       "id": "FAJO4",
       "tipo": "recorte",
-      "x": 80,
+      "x": 100,
       "y": 555,
       "ancho": 105,
       "en": -1,
@@ -26950,7 +26957,7 @@
      {
       "id": "MINEROS",
       "tipo": "ficha",
-      "x": 13212,
+      "x": 13182,
       "y": 2010,
       "ancho": 400,
       "en": -1,
@@ -26973,7 +26980,7 @@
       "id": "PARTICULARES",
       "tipo": "ficha",
       "x": 13802,
-      "y": 1970,
+      "y": 2010,
       "ancho": 300,
       "en": -1,
       "titulo": "PARTICULARES",
@@ -27242,7 +27249,7 @@
         "fondo": "#e3d2b4"
        }
       ],
-      "selloAncho": 0.936,
+      "selloAncho": 0.979,
       "atenua": [
        [
         72.91,
@@ -27254,7 +27261,7 @@
       "id": "VEEDORES",
       "tipo": "ficha",
       "x": 14490,
-      "y": 630,
+      "y": 610,
       "ancho": 420,
       "en": 4.6,
       "titulo": "LOS VEEDORES DE LA MINA",
@@ -27279,7 +27286,7 @@
       "id": "REJA",
       "tipo": "recorte",
       "x": 14650,
-      "y": 845,
+      "y": 825,
       "ancho": 250,
       "en": 5.0,
       "src": "compartido/imagenes/expediente/escenarios/carcel/reja.png",
@@ -27300,7 +27307,7 @@
      {
       "id": "PELIGRO",
       "tipo": "tira",
-      "x": 14390,
+      "x": 14432,
       "y": 1090,
       "ancho": 560,
       "en": 9.82,
@@ -27323,7 +27330,7 @@
       "id": "AGUIRRE",
       "tipo": "foto",
       "x": 15300,
-      "y": 620,
+      "y": 625,
       "ancho": 185,
       "en": 13.06,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aguirre.png",
@@ -27347,6 +27354,10 @@
       "atenua": [
        [
         27.7,
+        45.02
+       ],
+       [
+        51.53,
         165.1
        ]
       ]
@@ -27355,7 +27366,7 @@
       "id": "MESIA",
       "tipo": "foto",
       "x": 15610,
-      "y": 620,
+      "y": 610,
       "ancho": 220,
       "en": 18.62,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-mesia.png",
@@ -27442,8 +27453,8 @@
      {
       "id": "FAVOR",
       "tipo": "tira",
-      "x": 15130,
-      "y": 1300,
+      "x": 15090,
+      "y": 1330,
       "ancho": 420,
       "en": 33.32,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
@@ -27460,8 +27471,8 @@
      {
       "id": "AMAT",
       "tipo": "foto",
-      "x": 16090,
-      "y": 710,
+      "x": 16150,
+      "y": 742,
       "ancho": 230,
       "en": 35.6,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
@@ -27510,7 +27521,7 @@
       "atenua": [
        [
         72.91,
-        101.99
+        90.81
        ]
       ]
      },
@@ -27518,7 +27529,7 @@
       "id": "AMAT_FURIOSO",
       "tipo": "fuera",
       "x": 16093,
-      "y": 820.4,
+      "y": 852.4,
       "ancho": 290,
       "en": 45.42,
       "src": "compartido/imagenes/expediente/expresiones/amat-furioso.png",
@@ -27533,7 +27544,7 @@
       "id": "AMAT_MANO",
       "tipo": "fuera",
       "x": 16093,
-      "y": 820.4,
+      "y": 852.4,
       "ancho": 290,
       "en": 47.58,
       "src": "compartido/imagenes/expediente/expresiones/amat-mano-extendida.png",
@@ -27547,8 +27558,8 @@
      {
       "id": "RECREA6",
       "tipo": "tira",
-      "x": 16360,
-      "y": 760,
+      "x": 16420,
+      "y": 874,
       "ancho": 260,
       "en": 45.77,
       "texto": [
@@ -27561,6 +27572,14 @@
       "atenua": [
        [
         61.39,
+        95.25
+       ],
+       [
+        101.99,
+        113.75
+       ],
+       [
+        121.67,
         165.1
        ]
       ]
@@ -27568,7 +27587,7 @@
      {
       "id": "PREMIO6",
       "tipo": "tira",
-      "x": 16190,
+      "x": 16150,
       "y": 1200,
       "ancho": 300,
       "en": 62.14,
@@ -27595,7 +27614,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16520,
+      "x": 16500,
       "y": 1200,
       "ancho": 130,
       "en": 62.54,
@@ -27624,7 +27643,7 @@
      {
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
-      "x": 16170.0,
+      "x": 16150.0,
       "y": 1286,
       "ancho": 400,
       "en": 63.33,
@@ -27636,7 +27655,7 @@
       "atenua": [
        [
         72.91,
-        90.81
+        95.25
        ],
        [
         106.28,
@@ -27684,7 +27703,7 @@
       "ref": "Q, P. 83 Y N. 54",
       "atenua": [
        [
-        95.25,
+        90.81,
         165.1
        ]
       ]
@@ -27692,8 +27711,8 @@
      {
       "id": "RELEVO",
       "tipo": "tira",
-      "x": 16520,
-      "y": 560,
+      "x": 16540,
+      "y": 440,
       "ancho": 420,
       "en": 78.16,
       "texto": "PIDIÓ EL RELEVO UNA Y OTRA VEZ",
@@ -27807,7 +27826,7 @@
       "rot": -2,
       "atenua": [
        [
-        131.26,
+        124.4,
         165.1
        ]
       ]
@@ -27815,7 +27834,7 @@
      {
       "id": "DELITOS",
       "tipo": "tira",
-      "x": 17110,
+      "x": 17082,
       "y": 1330,
       "ancho": 560,
       "en": 114.5,
@@ -27828,7 +27847,7 @@
       "ref": "Q, P. 90",
       "atenua": [
        [
-        131.26,
+        124.4,
         165.1
        ]
       ]
@@ -27836,8 +27855,8 @@
      {
       "id": "BERANGER",
       "tipo": "foto",
-      "x": 17460,
-      "y": 1090,
+      "x": 17489,
+      "y": 1060,
       "ancho": 170,
       "en": 115.2,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-beranger.png",
@@ -27845,7 +27864,7 @@
       "rot": 2,
       "atenua": [
        [
-        131.26,
+        124.4,
         165.1
        ]
       ]
@@ -27878,8 +27897,8 @@
      {
       "id": "CITA74",
       "tipo": "tira",
-      "x": 16950,
-      "y": 910,
+      "x": 16970,
+      "y": 857,
       "ancho": 560,
       "en": 125.32,
       "texto": [
@@ -27894,7 +27913,7 @@
       "id": "AMAT_FURIOSO2",
       "tipo": "fuera",
       "x": 16093,
-      "y": 820.4,
+      "y": 852.4,
       "ancho": 290,
       "en": 124.8,
       "src": "compartido/imagenes/expediente/expresiones/amat-furioso.png",
@@ -27908,8 +27927,8 @@
      {
       "id": "RECREA6B",
       "tipo": "tira",
-      "x": 16380,
-      "y": 760,
+      "x": 16440,
+      "y": 874,
       "ancho": 260,
       "en": 125.15,
       "texto": [
@@ -27924,7 +27943,7 @@
       "id": "ALASTA",
       "tipo": "foto",
       "x": 16430,
-      "y": 810,
+      "y": 775,
       "ancho": 200,
       "en": 131.36,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-libre.png",
@@ -27950,7 +27969,7 @@
       "id": "ALASTA_PRESO",
       "tipo": "foto",
       "x": 16430,
-      "y": 810,
+      "y": 775,
       "ancho": 200,
       "en": 138.58,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-preso.png",
@@ -27961,7 +27980,7 @@
        "clase": "represalia",
        "en": 142.82
       },
-      "selloAncho": 0.982
+      "selloAncho": 0.951
      }
     ],
     "memoria": {
@@ -28036,12 +28055,12 @@
      },
      {
       "de": [
-       5706,
-       601
+       5686,
+       592
       ],
       "a": [
        6189,
-       653
+       651
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
@@ -28068,10 +28087,10 @@
      {
       "de": [
        248,
-       890
+       883
       ],
       "a": [
-       438,
+       433,
        750
       ],
       "tipo": "favor",
@@ -28083,11 +28102,11 @@
      {
       "de": [
        384,
-       622
+       615
       ],
       "a": [
-       32,
-       608
+       52,
+       593
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -28098,49 +28117,51 @@
      },
      {
       "de": [
-       13428,
-       1995
+       13398,
+       2010
       ],
       "a": [
        13628,
-       1982
+       2010
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.68
+      "pos": 0.6,
+      "aleja": 30
      },
      {
       "de": [
        14957,
-       901
+       896
       ],
       "a": [
        14724,
-       766
+       753
       ],
       "tipo": "castigo",
       "texto": "PRESOS EN 1760",
       "en": 4.32,
-      "lado": 1,
+      "lado": -1,
       "foco": [
        [
         4.32,
         18.32
        ]
       ],
-      "tachaEn": 20.9
+      "tachaEn": 20.9,
+      "pos": 0.32
      },
      {
       "de": [
        15181,
-       609
+       610
       ],
       "a": [
        14724,
-       623
+       610
       ],
       "tipo": "proteccion",
       "texto": "CONTACTOS EN LA CORTE",
@@ -28177,12 +28198,12 @@
      },
      {
       "de": [
-       15946,
-       728
+       16006,
+       753
       ],
       "a": [
        15231,
-       937
+       943
       ],
       "tipo": "denuncia",
       "texto": "NUEVAS INVESTIGACIONES",
@@ -28194,16 +28215,16 @@
         44.14
        ]
       ],
-      "curva": 0.0
+      "curva": 0.05
      },
      {
       "de": [
        15223,
-       939
+       945
       ],
       "a": [
-       15938,
-       730
+       15998,
+       755
       ],
       "tipo": "dinero",
       "texto": "SOBORNO NEGADO: 10 000 PESOS",
@@ -28221,11 +28242,11 @@
      {
       "de": [
        16744,
-       689
+       698
       ],
       "a": [
-       16242,
-       686
+       16302,
+       712
       ],
       "tipo": "denuncia",
       "texto": "A LA CARA: CARTA A AMAT",
@@ -28241,12 +28262,12 @@
      },
      {
       "de": [
-       16234,
-       654
+       16294,
+       678
       ],
       "a": [
        16736,
-       542
+       555
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -28261,12 +28282,12 @@
      },
      {
       "de": [
-       16234,
-       738
+       16294,
+       747
       ],
       "a": [
        16306,
-       765
+       750
       ],
       "tipo": "castigo",
       "texto": "PRESO EN VENGANZA",
@@ -28278,9 +28299,9 @@
         150.78
        ]
       ],
-      "curva": -0.26,
-      "pos": 0.68,
-      "aleja": 100
+      "curva": 0.5,
+      "pos": 0.32,
+      "aleja": 150
      }
     ],
     "hilos": [
@@ -29434,35 +29455,35 @@
      ]
     },
     "inicio": {
-     "x": 17061,
-     "y": 946,
-     "escala": 0.765
+     "x": 17091,
+     "y": 943,
+     "escala": 0.79
     },
     "tomas": [
      {
       "en": 8.63,
       "dura": 0.95,
-      "x": 17060,
-      "y": 623,
-      "escala": 0.737,
+      "x": 17077,
+      "y": 584,
+      "escala": 0.778,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ARECHE, VISITADOR, PANAMA"
+      "motivo": "va a lo que nombra la voz: ARECHE, VISITADOR, CITA74"
      },
      {
       "en": 15.13,
       "dura": 0.95,
-      "x": 17060,
-      "y": 623,
-      "escala": 0.737,
+      "x": 17314,
+      "y": 589,
+      "escala": 0.955,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: COPIA, ARECHE, VISITADOR"
      },
      {
       "en": 21.51,
       "dura": 0.95,
-      "x": 18104,
+      "x": 18074,
       "y": 777,
-      "escala": 1.209,
+      "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: RENTAS, COPIA"
      },
@@ -29478,27 +29499,27 @@
      {
       "en": 48.08,
       "dura": 1.3,
-      "x": 18615,
-      "y": 1010,
-      "escala": 0.712,
+      "x": 18455,
+      "y": 1048,
+      "escala": 0.819,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUZCO, TRADICION, TUPAC"
      },
      {
       "en": 53.84,
       "dura": 1.0,
-      "x": 17715,
-      "y": 1409,
-      "escala": 1.1,
+      "x": 18315,
+      "y": 1109,
+      "escala": 0.946,
       "peso": "pesado",
       "motivo": "«fue apresado y ejecutado»: a su foto, para que el sello se lea (28 px, §24.1)"
      },
      {
       "en": 56.51,
       "dura": 0.9,
-      "x": 18615,
-      "y": 1010,
-      "escala": 0.712,
+      "x": 18455,
+      "y": 1048,
+      "escala": 0.819,
       "peso": "pesado",
       "motivo": "la fecha de la ejecución y su fuente, junto a su foto, el tiempo de leerla"
      },
@@ -29523,7 +29544,7 @@
      {
       "en": 93.91,
       "dura": 0.95,
-      "x": 19658,
+      "x": 19138,
       "y": 675,
       "escala": 0.746,
       "peso": "pesado",
@@ -30192,7 +30213,7 @@
      {
       "id": "OCT44",
       "tipo": "tira",
-      "x": 10590,
+      "x": 10599,
       "y": 470,
       "ancho": 420,
       "en": -1,
@@ -30268,8 +30289,8 @@
      {
       "id": "LLEGO",
       "tipo": "tira",
-      "x": 10500,
-      "y": 1140,
+      "x": 10487,
+      "y": 1180,
       "ancho": 380,
       "en": -1,
       "texto": "LLEGÓ SIN PROBLEMAS",
@@ -30285,8 +30306,8 @@
      {
       "id": "CAPT",
       "tipo": "tira",
-      "x": 11000,
-      "y": 1080,
+      "x": 10980,
+      "y": 1100,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -30326,8 +30347,8 @@
      {
       "id": "MAR44",
       "tipo": "tira",
-      "x": 10760,
-      "y": 1230,
+      "x": 10740,
+      "y": 1260,
       "ancho": 480,
       "en": -1,
       "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
@@ -30363,8 +30384,8 @@
      {
       "id": "REG46",
       "tipo": "tira",
-      "x": 10730,
-      "y": 880,
+      "x": 10740,
+      "y": 900,
       "ancho": 380,
       "en": -1,
       "texto": "VUELVE A ESPAÑA EN 1746",
@@ -30382,8 +30403,8 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10120,
-      "y": 1400,
+      "x": 10100,
+      "y": 1440,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -30757,8 +30778,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5510,
-      "y": 580,
+      "x": 5490,
+      "y": 569,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -30778,7 +30799,7 @@
      {
       "id": "CONTRABANDO",
       "tipo": "tira",
-      "x": 6040,
+      "x": 6058,
       "y": 1180,
       "ancho": 600,
       "en": -1,
@@ -30887,8 +30908,8 @@
      {
       "id": "C_PURO",
       "tipo": "recorte",
-      "x": 6490,
-      "y": 1090,
+      "x": 6470,
+      "y": 1070,
       "ancho": 70,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -30972,7 +30993,7 @@
       "id": "FACCION",
       "tipo": "tira",
       "x": 6830,
-      "y": 620,
+      "y": 607,
       "ancho": 470,
       "en": -1,
       "texto": [
@@ -31099,7 +31120,7 @@
       "id": "CACIQUE",
       "tipo": "foto",
       "x": 140,
-      "y": 990,
+      "y": 980,
       "ancho": 165,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-curaca.png",
@@ -31130,7 +31151,7 @@
       "id": "CURA",
       "tipo": "foto",
       "x": -70,
-      "y": 1000,
+      "y": 980,
       "ancho": 165,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-cura-doctrinero.png",
@@ -31161,7 +31182,7 @@
       "id": "V_REPARTO",
       "tipo": "ventana",
       "x": 1940,
-      "y": 960,
+      "y": 900,
       "ancho": 640,
       "en": -1,
       "pie": "EL REPARTO",
@@ -31225,7 +31246,7 @@
       "id": "APONTE",
       "tipo": "foto",
       "x": 2550,
-      "y": 590,
+      "y": 571,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aponte.png",
@@ -31254,8 +31275,8 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1910,
-      "y": 610,
+      "x": 1750,
+      "y": 549,
       "ancho": 400,
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -31310,8 +31331,8 @@
      {
       "id": "JUECES",
       "tipo": "foto",
-      "x": -120,
-      "y": 620,
+      "x": -100,
+      "y": 600,
       "ancho": 230,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
@@ -31343,7 +31364,7 @@
      {
       "id": "FAJO4",
       "tipo": "recorte",
-      "x": 80,
+      "x": 100,
       "y": 555,
       "ancho": 105,
       "en": -1,
@@ -31514,7 +31535,7 @@
      {
       "id": "MINEROS",
       "tipo": "ficha",
-      "x": 13212,
+      "x": 13182,
       "y": 2010,
       "ancho": 400,
       "en": -1,
@@ -31537,7 +31558,7 @@
       "id": "PARTICULARES",
       "tipo": "ficha",
       "x": 13802,
-      "y": 1970,
+      "y": 2010,
       "ancho": 300,
       "en": -1,
       "titulo": "PARTICULARES",
@@ -31784,7 +31805,7 @@
         "fondo": "#e3d2b4"
        }
       ],
-      "selloAncho": 0.936,
+      "selloAncho": 0.979,
       "atenua": [
        [
         -1,
@@ -31796,7 +31817,7 @@
       "id": "VEEDORES",
       "tipo": "ficha",
       "x": 14490,
-      "y": 630,
+      "y": 610,
       "ancho": 420,
       "en": -1,
       "titulo": "LOS VEEDORES DE LA MINA",
@@ -31821,7 +31842,7 @@
       "id": "AGUIRRE",
       "tipo": "foto",
       "x": 15300,
-      "y": 620,
+      "y": 625,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aguirre.png",
@@ -31853,7 +31874,7 @@
       "id": "MESIA",
       "tipo": "foto",
       "x": 15610,
-      "y": 620,
+      "y": 610,
       "ancho": 220,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-mesia.png",
@@ -31912,8 +31933,8 @@
      {
       "id": "FAVOR",
       "tipo": "tira",
-      "x": 15130,
-      "y": 1300,
+      "x": 15090,
+      "y": 1330,
       "ancho": 420,
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
@@ -31930,8 +31951,8 @@
      {
       "id": "AMAT",
       "tipo": "foto",
-      "x": 16090,
-      "y": 710,
+      "x": 16150,
+      "y": 742,
       "ancho": 230,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
@@ -31961,7 +31982,7 @@
      {
       "id": "PREMIO6",
       "tipo": "tira",
-      "x": 16190,
+      "x": 16150,
       "y": 1200,
       "ancho": 300,
       "en": -1,
@@ -31980,7 +32001,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16520,
+      "x": 16500,
       "y": 1200,
       "ancho": 130,
       "en": -1,
@@ -31997,7 +32018,7 @@
      {
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
-      "x": 16170.0,
+      "x": 16150.0,
       "y": 1286,
       "ancho": 400,
       "en": -1,
@@ -32106,6 +32127,10 @@
       "atenua": [
        [
         -1,
+        8.63
+       ],
+       [
+        21.51,
         102.83
        ]
       ]
@@ -32123,10 +32148,6 @@
       "atenua": [
        [
         -1,
-        8.63
-       ],
-       [
-        21.51,
         102.83
        ]
       ]
@@ -32134,7 +32155,7 @@
      {
       "id": "DELITOS",
       "tipo": "tira",
-      "x": 17110,
+      "x": 17082,
       "y": 1330,
       "ancho": 560,
       "en": -1,
@@ -32155,8 +32176,8 @@
      {
       "id": "BERANGER",
       "tipo": "foto",
-      "x": 17460,
-      "y": 1090,
+      "x": 17489,
+      "y": 1060,
       "ancho": 170,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-beranger.png",
@@ -32192,8 +32213,8 @@
      {
       "id": "COPIA",
       "tipo": "imagen",
-      "x": 17630,
-      "y": 660,
+      "x": 17710,
+      "y": 900,
       "ancho": 220,
       "en": 15.88,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png",
@@ -32205,6 +32226,10 @@
       "atenua": [
        [
         48.08,
+        56.51
+       ],
+       [
+        88.74,
         102.83
        ]
       ]
@@ -32212,8 +32237,8 @@
      {
       "id": "CITA74",
       "tipo": "tira",
-      "x": 16950,
-      "y": 910,
+      "x": 16970,
+      "y": 857,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -32229,7 +32254,7 @@
         8.63
        ],
        [
-        21.51,
+        15.13,
         102.83
        ]
       ]
@@ -32258,7 +32283,7 @@
       "id": "ALASTA_PRESO",
       "tipo": "foto",
       "x": 16430,
-      "y": 810,
+      "y": 775,
       "ancho": 200,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-preso.png",
@@ -32269,14 +32294,14 @@
        "clase": "represalia",
        "en": -1
       },
-      "selloAncho": 0.982,
+      "selloAncho": 0.951,
       "atenua": [
        [
         0.0,
         8.63
        ],
        [
-        21.51,
+        15.13,
         102.83
        ]
       ]
@@ -32315,8 +32340,8 @@
      {
       "id": "VISITADOR",
       "tipo": "tira",
-      "x": 17760,
-      "y": 890,
+      "x": 17340,
+      "y": 330,
       "ancho": 560,
       "en": 10.98,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
@@ -32332,8 +32357,8 @@
      {
       "id": "RENTAS",
       "tipo": "tira",
-      "x": 18040,
-      "y": 980,
+      "x": 18140,
+      "y": 900,
       "ancho": 460,
       "en": 22.26,
       "texto": "LA META: MÁS RENTAS PARA LA CORONA",
@@ -32473,7 +32498,7 @@
          "tipo": "texto",
          "texto": "PEDÍA ABOLIR:",
          "x": 480,
-         "y": 560,
+         "y": 520,
          "w": 315,
          "en": 40.16,
          "size": 34,
@@ -32495,7 +32520,7 @@
          "tipo": "imagen",
          "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas-v7/medallon-silueta-corregidor-erguido.png",
          "x": 250,
-         "y": 790,
+         "y": 835,
          "w": 220,
          "en": 40.46,
          "entra": "cae",
@@ -32542,8 +32567,8 @@
         {
          "tipo": "texto",
          "texto": "EL TRIBUTO",
-         "x": 1010,
-         "y": 800,
+         "x": 1033,
+         "y": 986,
          "w": 277,
          "en": 42.98,
          "size": 34,
@@ -32555,8 +32580,8 @@
         {
          "tipo": "texto",
          "texto": "LA MITA",
-         "x": 1330,
-         "y": 860,
+         "x": 1296,
+         "y": 986,
          "w": 199,
          "en": 43.8,
          "size": 34,
@@ -32593,7 +32618,7 @@
       "id": "TUPAC",
       "tipo": "foto",
       "x": 18320,
-      "y": 1330,
+      "y": 1250,
       "ancho": 290,
       "en": 49.03,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
@@ -32768,7 +32793,7 @@
          "tipo": "imagen",
          "src": "compartido/imagenes/expediente/figuras/v7/mula-terca/mula-terca-01.png",
          "x": 1500,
-         "y": 540,
+         "y": 534,
          "w": 431,
          "en": 65.54,
          "entra": "cae",
@@ -32927,7 +32952,7 @@
         {
          "tipo": "texto",
          "texto": "LA VENTA FORZADA SIGUIÓ",
-         "x": 1140,
+         "x": 960,
          "y": 350,
          "w": 550,
          "en": 86.08,
@@ -32966,7 +32991,7 @@
       "id": "INTEND",
       "tipo": "foto",
       "x": 20010,
-      "y": 1010,
+      "y": 962,
       "ancho": 190,
       "en": 89.69,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-intendente.png",
@@ -32990,7 +33015,7 @@
      {
       "id": "DESPOTICA",
       "tipo": "tira",
-      "x": 19530,
+      "x": 19510,
       "y": 1220,
       "ancho": 560,
       "en": 90.49,
@@ -33006,8 +33031,8 @@
      {
       "id": "ESCOBEDO",
       "tipo": "foto",
-      "x": 19980,
-      "y": 650,
+      "x": 20010,
+      "y": 610,
       "ancho": 185,
       "en": 94.66,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
@@ -33125,12 +33150,12 @@
      },
      {
       "de": [
-       5706,
-       601
+       5686,
+       592
       ],
       "a": [
        6189,
-       653
+       651
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
@@ -33157,10 +33182,10 @@
      {
       "de": [
        248,
-       890
+       883
       ],
       "a": [
-       438,
+       433,
        750
       ],
       "tipo": "favor",
@@ -33172,11 +33197,11 @@
      {
       "de": [
        384,
-       622
+       615
       ],
       "a": [
-       32,
-       608
+       52,
+       593
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -33187,44 +33212,46 @@
      },
      {
       "de": [
-       13428,
-       1995
+       13398,
+       2010
       ],
       "a": [
        13628,
-       1982
+       2010
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.68
+      "pos": 0.6,
+      "aleja": 30
      },
      {
       "de": [
        14957,
-       901
+       896
       ],
       "a": [
        14724,
-       766
+       753
       ],
       "tipo": "castigo",
       "texto": "PRESOS EN 1760",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
-      "tachaEn": -1
+      "tachaEn": -1,
+      "pos": 0.32
      },
      {
       "de": [
        15181,
-       609
+       610
       ],
       "a": [
        14724,
-       623
+       610
       ],
       "tipo": "proteccion",
       "texto": "CONTACTOS EN LA CORTE",
@@ -33251,28 +33278,28 @@
      },
      {
       "de": [
-       15946,
-       728
+       16006,
+       753
       ],
       "a": [
        15231,
-       937
+       943
       ],
       "tipo": "denuncia",
       "texto": "NUEVAS INVESTIGACIONES",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": 0.0
+      "curva": 0.05
      },
      {
       "de": [
        15223,
-       939
+       945
       ],
       "a": [
-       15938,
-       730
+       15998,
+       755
       ],
       "tipo": "dinero",
       "texto": "SOBORNO NEGADO: 10 000 PESOS",
@@ -33285,11 +33312,11 @@
      {
       "de": [
        16744,
-       689
+       698
       ],
       "a": [
-       16242,
-       686
+       16302,
+       712
       ],
       "tipo": "denuncia",
       "texto": "A LA CARA: CARTA A AMAT",
@@ -33300,12 +33327,12 @@
      },
      {
       "de": [
-       16234,
-       654
+       16294,
+       678
       ],
       "a": [
        16736,
-       542
+       555
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -33315,21 +33342,21 @@
      },
      {
       "de": [
-       16234,
-       738
+       16294,
+       747
       ],
       "a": [
        16306,
-       765
+       750
       ],
       "tipo": "castigo",
       "texto": "PRESO EN VENGANZA",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.26,
-      "pos": 0.68,
-      "aleja": 100
+      "curva": 0.5,
+      "pos": 0.32,
+      "aleja": 150
      }
     ],
     "hilos": [
@@ -34354,7 +34381,7 @@
      ]
     },
     "inicio": {
-     "x": 19658,
+     "x": 19138,
      "y": 675,
      "escala": 0.746
     },
@@ -34371,7 +34398,7 @@
      {
       "en": 10.89,
       "dura": 0.95,
-      "x": 17460,
+      "x": 17461,
       "y": 1569,
       "escala": 1.3,
       "peso": "pesado",
@@ -34380,7 +34407,7 @@
      {
       "en": 14.35,
       "dura": 0.95,
-      "x": 18189,
+      "x": 18187,
       "y": 1731,
       "escala": 1.3,
       "peso": "pesado",
@@ -34399,7 +34426,7 @@
       "en": 24.69,
       "dura": 0.95,
       "x": 18490,
-      "y": 1598,
+      "y": 1678,
       "escala": 1.101,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CORRUPTELAS, NINGUNA, AMAT_R"
@@ -34416,7 +34443,7 @@
      {
       "en": 34.71,
       "dura": 0.95,
-      "x": 19511,
+      "x": 19486,
       "y": 1698,
       "escala": 1.3,
       "peso": "pesado",
@@ -34425,7 +34452,7 @@
      {
       "en": 38.97,
       "dura": 0.95,
-      "x": 19511,
+      "x": 19486,
       "y": 1698,
       "escala": 1.3,
       "peso": "pesado",
@@ -34434,7 +34461,7 @@
      {
       "en": 69.5,
       "dura": 1.0,
-      "x": 19550,
+      "x": 19540,
       "y": 1714,
       "escala": 1.25,
       "peso": "pesado",
@@ -34479,9 +34506,9 @@
      {
       "en": 101.57,
       "dura": 0.95,
-      "x": 20680,
-      "y": 764,
-      "escala": 1.056,
+      "x": 20649,
+      "y": 743,
+      "escala": 1.127,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CITA_MINERO, V_DERRUMBE, MINERO"
      }
@@ -35208,7 +35235,7 @@
      {
       "id": "OCT44",
       "tipo": "tira",
-      "x": 10590,
+      "x": 10599,
       "y": 470,
       "ancho": 420,
       "en": -1,
@@ -35284,8 +35311,8 @@
      {
       "id": "LLEGO",
       "tipo": "tira",
-      "x": 10500,
-      "y": 1140,
+      "x": 10487,
+      "y": 1180,
       "ancho": 380,
       "en": -1,
       "texto": "LLEGÓ SIN PROBLEMAS",
@@ -35301,8 +35328,8 @@
      {
       "id": "CAPT",
       "tipo": "tira",
-      "x": 11000,
-      "y": 1080,
+      "x": 10980,
+      "y": 1100,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -35342,8 +35369,8 @@
      {
       "id": "MAR44",
       "tipo": "tira",
-      "x": 10760,
-      "y": 1230,
+      "x": 10740,
+      "y": 1260,
       "ancho": 480,
       "en": -1,
       "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
@@ -35379,8 +35406,8 @@
      {
       "id": "REG46",
       "tipo": "tira",
-      "x": 10730,
-      "y": 880,
+      "x": 10740,
+      "y": 900,
       "ancho": 380,
       "en": -1,
       "texto": "VUELVE A ESPAÑA EN 1746",
@@ -35398,8 +35425,8 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10120,
-      "y": 1400,
+      "x": 10100,
+      "y": 1440,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -35773,8 +35800,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5510,
-      "y": 580,
+      "x": 5490,
+      "y": 569,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -35794,7 +35821,7 @@
      {
       "id": "CONTRABANDO",
       "tipo": "tira",
-      "x": 6040,
+      "x": 6058,
       "y": 1180,
       "ancho": 600,
       "en": -1,
@@ -35903,8 +35930,8 @@
      {
       "id": "C_PURO",
       "tipo": "recorte",
-      "x": 6490,
-      "y": 1090,
+      "x": 6470,
+      "y": 1070,
       "ancho": 70,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -35988,7 +36015,7 @@
       "id": "FACCION",
       "tipo": "tira",
       "x": 6830,
-      "y": 620,
+      "y": 607,
       "ancho": 470,
       "en": -1,
       "texto": [
@@ -36115,7 +36142,7 @@
       "id": "CACIQUE",
       "tipo": "foto",
       "x": 140,
-      "y": 990,
+      "y": 980,
       "ancho": 165,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-curaca.png",
@@ -36146,7 +36173,7 @@
       "id": "CURA",
       "tipo": "foto",
       "x": -70,
-      "y": 1000,
+      "y": 980,
       "ancho": 165,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-cura-doctrinero.png",
@@ -36177,7 +36204,7 @@
       "id": "V_REPARTO",
       "tipo": "ventana",
       "x": 1940,
-      "y": 960,
+      "y": 900,
       "ancho": 640,
       "en": -1,
       "pie": "EL REPARTO",
@@ -36241,7 +36268,7 @@
       "id": "APONTE",
       "tipo": "foto",
       "x": 2550,
-      "y": 590,
+      "y": 571,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aponte.png",
@@ -36270,8 +36297,8 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1910,
-      "y": 610,
+      "x": 1750,
+      "y": 549,
       "ancho": 400,
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -36326,8 +36353,8 @@
      {
       "id": "JUECES",
       "tipo": "foto",
-      "x": -120,
-      "y": 620,
+      "x": -100,
+      "y": 600,
       "ancho": 230,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
@@ -36359,7 +36386,7 @@
      {
       "id": "FAJO4",
       "tipo": "recorte",
-      "x": 80,
+      "x": 100,
       "y": 555,
       "ancho": 105,
       "en": -1,
@@ -36530,7 +36557,7 @@
      {
       "id": "MINEROS",
       "tipo": "ficha",
-      "x": 13212,
+      "x": 13182,
       "y": 2010,
       "ancho": 400,
       "en": -1,
@@ -36553,7 +36580,7 @@
       "id": "PARTICULARES",
       "tipo": "ficha",
       "x": 13802,
-      "y": 1970,
+      "y": 2010,
       "ancho": 300,
       "en": -1,
       "titulo": "PARTICULARES",
@@ -36800,7 +36827,7 @@
         "fondo": "#e3d2b4"
        }
       ],
-      "selloAncho": 0.936,
+      "selloAncho": 0.979,
       "atenua": [
        [
         -1,
@@ -36812,7 +36839,7 @@
       "id": "VEEDORES",
       "tipo": "ficha",
       "x": 14490,
-      "y": 630,
+      "y": 610,
       "ancho": 420,
       "en": -1,
       "titulo": "LOS VEEDORES DE LA MINA",
@@ -36837,7 +36864,7 @@
       "id": "AGUIRRE",
       "tipo": "foto",
       "x": 15300,
-      "y": 620,
+      "y": 625,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aguirre.png",
@@ -36869,7 +36896,7 @@
       "id": "MESIA",
       "tipo": "foto",
       "x": 15610,
-      "y": 620,
+      "y": 610,
       "ancho": 220,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-mesia.png",
@@ -36928,8 +36955,8 @@
      {
       "id": "FAVOR",
       "tipo": "tira",
-      "x": 15130,
-      "y": 1300,
+      "x": 15090,
+      "y": 1330,
       "ancho": 420,
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
@@ -36946,8 +36973,8 @@
      {
       "id": "AMAT",
       "tipo": "foto",
-      "x": 16090,
-      "y": 710,
+      "x": 16150,
+      "y": 742,
       "ancho": 230,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
@@ -36977,7 +37004,7 @@
      {
       "id": "PREMIO6",
       "tipo": "tira",
-      "x": 16190,
+      "x": 16150,
       "y": 1200,
       "ancho": 300,
       "en": -1,
@@ -36996,7 +37023,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16520,
+      "x": 16500,
       "y": 1200,
       "ancho": 130,
       "en": -1,
@@ -37013,7 +37040,7 @@
      {
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
-      "x": 16170.0,
+      "x": 16150.0,
       "y": 1286,
       "ancho": 400,
       "en": -1,
@@ -37146,7 +37173,7 @@
      {
       "id": "DELITOS",
       "tipo": "tira",
-      "x": 17110,
+      "x": 17082,
       "y": 1330,
       "ancho": 560,
       "en": -1,
@@ -37167,8 +37194,8 @@
      {
       "id": "BERANGER",
       "tipo": "foto",
-      "x": 17460,
-      "y": 1090,
+      "x": 17489,
+      "y": 1060,
       "ancho": 170,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-beranger.png",
@@ -37204,8 +37231,8 @@
      {
       "id": "COPIA",
       "tipo": "imagen",
-      "x": 17630,
-      "y": 660,
+      "x": 17710,
+      "y": 900,
       "ancho": 220,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png",
@@ -37224,8 +37251,8 @@
      {
       "id": "CITA74",
       "tipo": "tira",
-      "x": 16950,
-      "y": 910,
+      "x": 16970,
+      "y": 857,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -37266,7 +37293,7 @@
       "id": "ALASTA_PRESO",
       "tipo": "foto",
       "x": 16430,
-      "y": 810,
+      "y": 775,
       "ancho": 200,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-preso.png",
@@ -37277,7 +37304,7 @@
        "clase": "represalia",
        "en": -1
       },
-      "selloAncho": 0.982,
+      "selloAncho": 0.951,
       "atenua": [
        [
         -1,
@@ -37319,8 +37346,8 @@
      {
       "id": "VISITADOR",
       "tipo": "tira",
-      "x": 17760,
-      "y": 890,
+      "x": 17340,
+      "y": 330,
       "ancho": 560,
       "en": -1,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
@@ -37336,8 +37363,8 @@
      {
       "id": "RENTAS",
       "tipo": "tira",
-      "x": 18040,
-      "y": 980,
+      "x": 18140,
+      "y": 900,
       "ancho": 460,
       "en": -1,
       "texto": "LA META: MÁS RENTAS PARA LA CORONA",
@@ -37386,7 +37413,7 @@
       "id": "TUPAC",
       "tipo": "foto",
       "x": 18320,
-      "y": 1330,
+      "y": 1250,
       "ancho": 290,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
@@ -37475,7 +37502,7 @@
       "id": "INTEND",
       "tipo": "foto",
       "x": 20010,
-      "y": 1010,
+      "y": 962,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-intendente.png",
@@ -37505,7 +37532,7 @@
      {
       "id": "DESPOTICA",
       "tipo": "tira",
-      "x": 19530,
+      "x": 19510,
       "y": 1220,
       "ancho": 560,
       "en": -1,
@@ -37527,8 +37554,8 @@
      {
       "id": "ESCOBEDO",
       "tipo": "foto",
-      "x": 19980,
-      "y": 650,
+      "x": 20010,
+      "y": 610,
       "ancho": 185,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
@@ -37557,7 +37584,7 @@
      {
       "id": "INEFICACIA",
       "tipo": "tira",
-      "x": 17860,
+      "x": 17896,
       "y": 1680,
       "ancho": 480,
       "en": 6.16,
@@ -37578,8 +37605,8 @@
      {
       "id": "ABSUELTOS",
       "tipo": "tira",
-      "x": 17860,
-      "y": 1830,
+      "x": 17896,
+      "y": 1850,
       "ancho": 520,
       "en": 11.64,
       "texto": [
@@ -37599,7 +37626,7 @@
       "id": "GUIRIOR",
       "tipo": "foto",
       "x": 18440,
-      "y": 1760,
+      "y": 1700,
       "ancho": 200,
       "en": 15.1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
@@ -37777,7 +37804,7 @@
      {
       "id": "CARGOS_R",
       "tipo": "tira",
-      "x": 19070,
+      "x": 19060,
       "y": 1960,
       "ancho": 400,
       "en": 30.92,
@@ -38016,7 +38043,7 @@
       "id": "DEMANDAS",
       "tipo": "tira",
       "x": 19620,
-      "y": 1930,
+      "y": 1960,
       "ancho": 480,
       "en": 40.94,
       "texto": "DEMANDAS: MÁS DE 750 000 PESOS",
@@ -38034,7 +38061,7 @@
       "id": "DEMANDAS_SOLES",
       "tipo": "tira",
       "x": 19620.0,
-      "y": 2018,
+      "y": 2048,
       "ancho": 400,
       "en": 43.39,
       "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
@@ -38246,7 +38273,7 @@
      {
       "id": "MINERO",
       "tipo": "foto",
-      "x": 20480,
+      "x": 20470,
       "y": 530,
       "ancho": 190,
       "en": 98.32,
@@ -38280,7 +38307,7 @@
       "id": "CITA_MINERO",
       "tipo": "tira",
       "x": 20940,
-      "y": 590,
+      "y": 530,
       "ancho": 560,
       "en": 102.32,
       "texto": [
@@ -38385,12 +38412,12 @@
      },
      {
       "de": [
-       5706,
-       601
+       5686,
+       592
       ],
       "a": [
        6189,
-       653
+       651
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
@@ -38417,10 +38444,10 @@
      {
       "de": [
        248,
-       890
+       883
       ],
       "a": [
-       438,
+       433,
        750
       ],
       "tipo": "favor",
@@ -38432,11 +38459,11 @@
      {
       "de": [
        384,
-       622
+       615
       ],
       "a": [
-       32,
-       608
+       52,
+       593
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -38447,44 +38474,46 @@
      },
      {
       "de": [
-       13428,
-       1995
+       13398,
+       2010
       ],
       "a": [
        13628,
-       1982
+       2010
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.68
+      "pos": 0.6,
+      "aleja": 30
      },
      {
       "de": [
        14957,
-       901
+       896
       ],
       "a": [
        14724,
-       766
+       753
       ],
       "tipo": "castigo",
       "texto": "PRESOS EN 1760",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
-      "tachaEn": -1
+      "tachaEn": -1,
+      "pos": 0.32
      },
      {
       "de": [
        15181,
-       609
+       610
       ],
       "a": [
        14724,
-       623
+       610
       ],
       "tipo": "proteccion",
       "texto": "CONTACTOS EN LA CORTE",
@@ -38511,28 +38540,28 @@
      },
      {
       "de": [
-       15946,
-       728
+       16006,
+       753
       ],
       "a": [
        15231,
-       937
+       943
       ],
       "tipo": "denuncia",
       "texto": "NUEVAS INVESTIGACIONES",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": 0.0
+      "curva": 0.05
      },
      {
       "de": [
        15223,
-       939
+       945
       ],
       "a": [
-       15938,
-       730
+       15998,
+       755
       ],
       "tipo": "dinero",
       "texto": "SOBORNO NEGADO: 10 000 PESOS",
@@ -38545,11 +38574,11 @@
      {
       "de": [
        16744,
-       689
+       698
       ],
       "a": [
-       16242,
-       686
+       16302,
+       712
       ],
       "tipo": "denuncia",
       "texto": "A LA CARA: CARTA A AMAT",
@@ -38560,12 +38589,12 @@
      },
      {
       "de": [
-       16234,
-       654
+       16294,
+       678
       ],
       "a": [
        16736,
-       542
+       555
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -38575,21 +38604,21 @@
      },
      {
       "de": [
-       16234,
-       738
+       16294,
+       747
       ],
       "a": [
        16306,
-       765
+       750
       ],
       "tipo": "castigo",
       "texto": "PRESO EN VENGANZA",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.26,
-      "pos": 0.68,
-      "aleja": 100
+      "curva": 0.5,
+      "pos": 0.32,
+      "aleja": 150
      }
     ],
     "hilos": [
@@ -40860,9 +40889,9 @@
      ]
     },
     "inicio": {
-     "x": 20680,
-     "y": 764,
-     "escala": 1.056
+     "x": 20649,
+     "y": 743,
+     "escala": 1.127
     },
     "tomas": [
      {
@@ -40886,7 +40915,7 @@
      {
       "en": 103.84,
       "dura": 1.3,
-      "x": 21780,
+      "x": 21795,
       "y": 1713,
       "escala": 1.115,
       "peso": "solemne",
@@ -41509,7 +41538,7 @@
      {
       "id": "OCT44",
       "tipo": "tira",
-      "x": 10590,
+      "x": 10599,
       "y": 470,
       "ancho": 420,
       "en": -1,
@@ -41585,8 +41614,8 @@
      {
       "id": "LLEGO",
       "tipo": "tira",
-      "x": 10500,
-      "y": 1140,
+      "x": 10487,
+      "y": 1180,
       "ancho": 380,
       "en": -1,
       "texto": "LLEGÓ SIN PROBLEMAS",
@@ -41602,8 +41631,8 @@
      {
       "id": "CAPT",
       "tipo": "tira",
-      "x": 11000,
-      "y": 1080,
+      "x": 10980,
+      "y": 1100,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -41643,8 +41672,8 @@
      {
       "id": "MAR44",
       "tipo": "tira",
-      "x": 10760,
-      "y": 1230,
+      "x": 10740,
+      "y": 1260,
       "ancho": 480,
       "en": -1,
       "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
@@ -41680,8 +41709,8 @@
      {
       "id": "REG46",
       "tipo": "tira",
-      "x": 10730,
-      "y": 880,
+      "x": 10740,
+      "y": 900,
       "ancho": 380,
       "en": -1,
       "texto": "VUELVE A ESPAÑA EN 1746",
@@ -41699,8 +41728,8 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10120,
-      "y": 1400,
+      "x": 10100,
+      "y": 1440,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -42074,8 +42103,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5510,
-      "y": 580,
+      "x": 5490,
+      "y": 569,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -42095,7 +42124,7 @@
      {
       "id": "CONTRABANDO",
       "tipo": "tira",
-      "x": 6040,
+      "x": 6058,
       "y": 1180,
       "ancho": 600,
       "en": -1,
@@ -42204,8 +42233,8 @@
      {
       "id": "C_PURO",
       "tipo": "recorte",
-      "x": 6490,
-      "y": 1090,
+      "x": 6470,
+      "y": 1070,
       "ancho": 70,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -42289,7 +42318,7 @@
       "id": "FACCION",
       "tipo": "tira",
       "x": 6830,
-      "y": 620,
+      "y": 607,
       "ancho": 470,
       "en": -1,
       "texto": [
@@ -42416,7 +42445,7 @@
       "id": "CACIQUE",
       "tipo": "foto",
       "x": 140,
-      "y": 990,
+      "y": 980,
       "ancho": 165,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-curaca.png",
@@ -42447,7 +42476,7 @@
       "id": "CURA",
       "tipo": "foto",
       "x": -70,
-      "y": 1000,
+      "y": 980,
       "ancho": 165,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-cura-doctrinero.png",
@@ -42478,7 +42507,7 @@
       "id": "V_REPARTO",
       "tipo": "ventana",
       "x": 1940,
-      "y": 960,
+      "y": 900,
       "ancho": 640,
       "en": -1,
       "pie": "EL REPARTO",
@@ -42542,7 +42571,7 @@
       "id": "APONTE",
       "tipo": "foto",
       "x": 2550,
-      "y": 590,
+      "y": 571,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aponte.png",
@@ -42571,8 +42600,8 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1910,
-      "y": 610,
+      "x": 1750,
+      "y": 549,
       "ancho": 400,
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -42627,8 +42656,8 @@
      {
       "id": "JUECES",
       "tipo": "foto",
-      "x": -120,
-      "y": 620,
+      "x": -100,
+      "y": 600,
       "ancho": 230,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
@@ -42660,7 +42689,7 @@
      {
       "id": "FAJO4",
       "tipo": "recorte",
-      "x": 80,
+      "x": 100,
       "y": 555,
       "ancho": 105,
       "en": -1,
@@ -42831,7 +42860,7 @@
      {
       "id": "MINEROS",
       "tipo": "ficha",
-      "x": 13212,
+      "x": 13182,
       "y": 2010,
       "ancho": 400,
       "en": -1,
@@ -42854,7 +42883,7 @@
       "id": "PARTICULARES",
       "tipo": "ficha",
       "x": 13802,
-      "y": 1970,
+      "y": 2010,
       "ancho": 300,
       "en": -1,
       "titulo": "PARTICULARES",
@@ -43101,7 +43130,7 @@
         "fondo": "#e3d2b4"
        }
       ],
-      "selloAncho": 0.936,
+      "selloAncho": 0.979,
       "atenua": [
        [
         0.05,
@@ -43113,7 +43142,7 @@
       "id": "VEEDORES",
       "tipo": "ficha",
       "x": 14490,
-      "y": 630,
+      "y": 610,
       "ancho": 420,
       "en": -1,
       "titulo": "LOS VEEDORES DE LA MINA",
@@ -43138,7 +43167,7 @@
       "id": "AGUIRRE",
       "tipo": "foto",
       "x": 15300,
-      "y": 620,
+      "y": 625,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aguirre.png",
@@ -43170,7 +43199,7 @@
       "id": "MESIA",
       "tipo": "foto",
       "x": 15610,
-      "y": 620,
+      "y": 610,
       "ancho": 220,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-mesia.png",
@@ -43229,8 +43258,8 @@
      {
       "id": "FAVOR",
       "tipo": "tira",
-      "x": 15130,
-      "y": 1300,
+      "x": 15090,
+      "y": 1330,
       "ancho": 420,
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
@@ -43247,8 +43276,8 @@
      {
       "id": "AMAT",
       "tipo": "foto",
-      "x": 16090,
-      "y": 710,
+      "x": 16150,
+      "y": 742,
       "ancho": 230,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
@@ -43278,7 +43307,7 @@
      {
       "id": "PREMIO6",
       "tipo": "tira",
-      "x": 16190,
+      "x": 16150,
       "y": 1200,
       "ancho": 300,
       "en": -1,
@@ -43297,7 +43326,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16520,
+      "x": 16500,
       "y": 1200,
       "ancho": 130,
       "en": -1,
@@ -43314,7 +43343,7 @@
      {
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
-      "x": 16170.0,
+      "x": 16150.0,
       "y": 1286,
       "ancho": 400,
       "en": -1,
@@ -43447,7 +43476,7 @@
      {
       "id": "DELITOS",
       "tipo": "tira",
-      "x": 17110,
+      "x": 17082,
       "y": 1330,
       "ancho": 560,
       "en": -1,
@@ -43468,8 +43497,8 @@
      {
       "id": "BERANGER",
       "tipo": "foto",
-      "x": 17460,
-      "y": 1090,
+      "x": 17489,
+      "y": 1060,
       "ancho": 170,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-beranger.png",
@@ -43505,8 +43534,8 @@
      {
       "id": "COPIA",
       "tipo": "imagen",
-      "x": 17630,
-      "y": 660,
+      "x": 17710,
+      "y": 900,
       "ancho": 220,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png",
@@ -43525,8 +43554,8 @@
      {
       "id": "CITA74",
       "tipo": "tira",
-      "x": 16950,
-      "y": 910,
+      "x": 16970,
+      "y": 857,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -43567,7 +43596,7 @@
       "id": "ALASTA_PRESO",
       "tipo": "foto",
       "x": 16430,
-      "y": 810,
+      "y": 775,
       "ancho": 200,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-preso.png",
@@ -43578,7 +43607,7 @@
        "clase": "represalia",
        "en": -1
       },
-      "selloAncho": 0.982,
+      "selloAncho": 0.951,
       "atenua": [
        [
         0.05,
@@ -43620,8 +43649,8 @@
      {
       "id": "VISITADOR",
       "tipo": "tira",
-      "x": 17760,
-      "y": 890,
+      "x": 17340,
+      "y": 330,
       "ancho": 560,
       "en": -1,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
@@ -43637,8 +43666,8 @@
      {
       "id": "RENTAS",
       "tipo": "tira",
-      "x": 18040,
-      "y": 980,
+      "x": 18140,
+      "y": 900,
       "ancho": 460,
       "en": -1,
       "texto": "LA META: MÁS RENTAS PARA LA CORONA",
@@ -43687,7 +43716,7 @@
       "id": "TUPAC",
       "tipo": "foto",
       "x": 18320,
-      "y": 1330,
+      "y": 1250,
       "ancho": 290,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
@@ -43772,7 +43801,7 @@
       "id": "INTEND",
       "tipo": "foto",
       "x": 20010,
-      "y": 1010,
+      "y": 962,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-intendente.png",
@@ -43802,7 +43831,7 @@
      {
       "id": "DESPOTICA",
       "tipo": "tira",
-      "x": 19530,
+      "x": 19510,
       "y": 1220,
       "ancho": 560,
       "en": -1,
@@ -43824,8 +43853,8 @@
      {
       "id": "ESCOBEDO",
       "tipo": "foto",
-      "x": 19980,
-      "y": 650,
+      "x": 20010,
+      "y": 610,
       "ancho": 185,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
@@ -43854,7 +43883,7 @@
      {
       "id": "INEFICACIA",
       "tipo": "tira",
-      "x": 17860,
+      "x": 17896,
       "y": 1680,
       "ancho": 480,
       "en": -1,
@@ -43875,8 +43904,8 @@
      {
       "id": "ABSUELTOS",
       "tipo": "tira",
-      "x": 17860,
-      "y": 1830,
+      "x": 17896,
+      "y": 1850,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -43896,7 +43925,7 @@
       "id": "GUIRIOR",
       "tipo": "foto",
       "x": 18440,
-      "y": 1760,
+      "y": 1700,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
@@ -44037,7 +44066,7 @@
      {
       "id": "CARGOS_R",
       "tipo": "tira",
-      "x": 19070,
+      "x": 19060,
       "y": 1960,
       "ancho": 400,
       "en": -1,
@@ -44168,7 +44197,7 @@
       "id": "DEMANDAS",
       "tipo": "tira",
       "x": 19620,
-      "y": 1930,
+      "y": 1960,
       "ancho": 480,
       "en": -1,
       "texto": "DEMANDAS: MÁS DE 750 000 PESOS",
@@ -44186,7 +44215,7 @@
       "id": "DEMANDAS_SOLES",
       "tipo": "tira",
       "x": 19620.0,
-      "y": 2018,
+      "y": 2048,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
@@ -44301,7 +44330,7 @@
      {
       "id": "MINERO",
       "tipo": "foto",
-      "x": 20480,
+      "x": 20470,
       "y": 530,
       "ancho": 190,
       "en": -1,
@@ -44331,7 +44360,7 @@
       "id": "CITA_MINERO",
       "tipo": "tira",
       "x": 20940,
-      "y": 590,
+      "y": 530,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -45563,7 +45592,7 @@
      {
       "id": "RESUMEN9",
       "tipo": "tira",
-      "x": 21960,
+      "x": 21990,
       "y": 2060,
       "ancho": 760,
       "en": 104.44,
@@ -45643,12 +45672,12 @@
      },
      {
       "de": [
-       5706,
-       601
+       5686,
+       592
       ],
       "a": [
        6189,
-       653
+       651
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
@@ -45675,10 +45704,10 @@
      {
       "de": [
        248,
-       890
+       883
       ],
       "a": [
-       438,
+       433,
        750
       ],
       "tipo": "favor",
@@ -45690,11 +45719,11 @@
      {
       "de": [
        384,
-       622
+       615
       ],
       "a": [
-       32,
-       608
+       52,
+       593
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -45705,44 +45734,46 @@
      },
      {
       "de": [
-       13428,
-       1995
+       13398,
+       2010
       ],
       "a": [
        13628,
-       1982
+       2010
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.68
+      "pos": 0.6,
+      "aleja": 30
      },
      {
       "de": [
        14957,
-       901
+       896
       ],
       "a": [
        14724,
-       766
+       753
       ],
       "tipo": "castigo",
       "texto": "PRESOS EN 1760",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
-      "tachaEn": -1
+      "tachaEn": -1,
+      "pos": 0.32
      },
      {
       "de": [
        15181,
-       609
+       610
       ],
       "a": [
        14724,
-       623
+       610
       ],
       "tipo": "proteccion",
       "texto": "CONTACTOS EN LA CORTE",
@@ -45769,28 +45800,28 @@
      },
      {
       "de": [
-       15946,
-       728
+       16006,
+       753
       ],
       "a": [
        15231,
-       937
+       943
       ],
       "tipo": "denuncia",
       "texto": "NUEVAS INVESTIGACIONES",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": 0.0
+      "curva": 0.05
      },
      {
       "de": [
        15223,
-       939
+       945
       ],
       "a": [
-       15938,
-       730
+       15998,
+       755
       ],
       "tipo": "dinero",
       "texto": "SOBORNO NEGADO: 10 000 PESOS",
@@ -45803,11 +45834,11 @@
      {
       "de": [
        16744,
-       689
+       698
       ],
       "a": [
-       16242,
-       686
+       16302,
+       712
       ],
       "tipo": "denuncia",
       "texto": "A LA CARA: CARTA A AMAT",
@@ -45818,12 +45849,12 @@
      },
      {
       "de": [
-       16234,
-       654
+       16294,
+       678
       ],
       "a": [
        16736,
-       542
+       555
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -45833,21 +45864,21 @@
      },
      {
       "de": [
-       16234,
-       738
+       16294,
+       747
       ],
       "a": [
        16306,
-       765
+       750
       ],
       "tipo": "castigo",
       "texto": "PRESO EN VENGANZA",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.26,
-      "pos": 0.68,
-      "aleja": 100
+      "curva": 0.5,
+      "pos": 0.32,
+      "aleja": 150
      }
     ],
     "hilos": [
@@ -46801,7 +46832,7 @@
      ]
     },
     "inicio": {
-     "x": 21780,
+     "x": 21795,
      "y": 1713,
      "escala": 1.115
     },
@@ -46836,7 +46867,7 @@
      {
       "en": 18.96,
       "dura": 0.95,
-      "x": 24562,
+      "x": 24572,
       "y": 741,
       "escala": 1.3,
       "peso": "pesado",
@@ -46863,7 +46894,7 @@
      {
       "en": 38.35,
       "dura": 0.9,
-      "x": 24343,
+      "x": 24168,
       "y": 1008,
       "escala": 0.715,
       "peso": "pesado",
@@ -46872,16 +46903,16 @@
      {
       "en": 41.15,
       "dura": 0.95,
-      "x": 24570,
-      "y": 1113,
-      "escala": 1.089,
+      "x": 24380,
+      "y": 1079,
+      "escala": 0.885,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: GOLPE, CASTELL10, AMAT10"
      },
      {
       "en": 46.55,
       "dura": 0.95,
-      "x": 24160,
+      "x": 24170,
       "y": 1008,
       "escala": 0.715,
       "peso": "pesado",
@@ -46890,18 +46921,18 @@
      {
       "en": 57.35,
       "dura": 0.95,
-      "x": 23320,
-      "y": 1268,
-      "escala": 1.3,
+      "x": 23908,
+      "y": 917,
+      "escala": 0.914,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CREDITO, PAGARE"
+      "motivo": "va a lo que nombra la voz: CREDITO, PAGARE, CAUSA"
      },
      {
       "en": 66.27,
       "dura": 0.95,
-      "x": 24000,
-      "y": 1067,
-      "escala": 0.666,
+      "x": 23793,
+      "y": 1174,
+      "escala": 0.783,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: OFICIAL, CAUDILLO, HEREDAN"
      },
@@ -46926,7 +46957,7 @@
      {
       "en": 100.13,
       "dura": 0.95,
-      "x": 25645,
+      "x": 25640,
       "y": 994,
       "escala": 1.3,
       "peso": "pesado",
@@ -47705,7 +47736,7 @@
      {
       "id": "OCT44",
       "tipo": "tira",
-      "x": 10590,
+      "x": 10599,
       "y": 470,
       "ancho": 420,
       "en": -1,
@@ -47781,8 +47812,8 @@
      {
       "id": "LLEGO",
       "tipo": "tira",
-      "x": 10500,
-      "y": 1140,
+      "x": 10487,
+      "y": 1180,
       "ancho": 380,
       "en": -1,
       "texto": "LLEGÓ SIN PROBLEMAS",
@@ -47798,8 +47829,8 @@
      {
       "id": "CAPT",
       "tipo": "tira",
-      "x": 11000,
-      "y": 1080,
+      "x": 10980,
+      "y": 1100,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -47839,8 +47870,8 @@
      {
       "id": "MAR44",
       "tipo": "tira",
-      "x": 10760,
-      "y": 1230,
+      "x": 10740,
+      "y": 1260,
       "ancho": 480,
       "en": -1,
       "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
@@ -47876,8 +47907,8 @@
      {
       "id": "REG46",
       "tipo": "tira",
-      "x": 10730,
-      "y": 880,
+      "x": 10740,
+      "y": 900,
       "ancho": 380,
       "en": -1,
       "texto": "VUELVE A ESPAÑA EN 1746",
@@ -47895,8 +47926,8 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10120,
-      "y": 1400,
+      "x": 10100,
+      "y": 1440,
       "ancho": 640,
       "en": -1,
       "pie": "EL INFORME SECRETO · 1749",
@@ -48270,8 +48301,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5510,
-      "y": 580,
+      "x": 5490,
+      "y": 569,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -48291,7 +48322,7 @@
      {
       "id": "CONTRABANDO",
       "tipo": "tira",
-      "x": 6040,
+      "x": 6058,
       "y": 1180,
       "ancho": 600,
       "en": -1,
@@ -48400,8 +48431,8 @@
      {
       "id": "C_PURO",
       "tipo": "recorte",
-      "x": 6490,
-      "y": 1090,
+      "x": 6470,
+      "y": 1070,
       "ancho": 70,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -48485,7 +48516,7 @@
       "id": "FACCION",
       "tipo": "tira",
       "x": 6830,
-      "y": 620,
+      "y": 607,
       "ancho": 470,
       "en": -1,
       "texto": [
@@ -48612,7 +48643,7 @@
       "id": "CACIQUE",
       "tipo": "foto",
       "x": 140,
-      "y": 990,
+      "y": 980,
       "ancho": 165,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-curaca.png",
@@ -48643,7 +48674,7 @@
       "id": "CURA",
       "tipo": "foto",
       "x": -70,
-      "y": 1000,
+      "y": 980,
       "ancho": 165,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-cura-doctrinero.png",
@@ -48674,7 +48705,7 @@
       "id": "V_REPARTO",
       "tipo": "ventana",
       "x": 1940,
-      "y": 960,
+      "y": 900,
       "ancho": 640,
       "en": -1,
       "pie": "EL REPARTO",
@@ -48738,7 +48769,7 @@
       "id": "APONTE",
       "tipo": "foto",
       "x": 2550,
-      "y": 590,
+      "y": 571,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aponte.png",
@@ -48767,8 +48798,8 @@
      {
       "id": "GUAMAN",
       "tipo": "ficha",
-      "x": 1910,
-      "y": 610,
+      "x": 1750,
+      "y": 549,
       "ancho": 400,
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -48823,8 +48854,8 @@
      {
       "id": "JUECES",
       "tipo": "foto",
-      "x": -120,
-      "y": 620,
+      "x": -100,
+      "y": 600,
       "ancho": 230,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
@@ -48856,7 +48887,7 @@
      {
       "id": "FAJO4",
       "tipo": "recorte",
-      "x": 80,
+      "x": 100,
       "y": 555,
       "ancho": 105,
       "en": -1,
@@ -49027,7 +49058,7 @@
      {
       "id": "MINEROS",
       "tipo": "ficha",
-      "x": 13212,
+      "x": 13182,
       "y": 2010,
       "ancho": 400,
       "en": -1,
@@ -49050,7 +49081,7 @@
       "id": "PARTICULARES",
       "tipo": "ficha",
       "x": 13802,
-      "y": 1970,
+      "y": 2010,
       "ancho": 300,
       "en": -1,
       "titulo": "PARTICULARES",
@@ -49297,7 +49328,7 @@
         "fondo": "#e3d2b4"
        }
       ],
-      "selloAncho": 0.936,
+      "selloAncho": 0.979,
       "atenua": [
        [
         -1,
@@ -49309,7 +49340,7 @@
       "id": "VEEDORES",
       "tipo": "ficha",
       "x": 14490,
-      "y": 630,
+      "y": 610,
       "ancho": 420,
       "en": -1,
       "titulo": "LOS VEEDORES DE LA MINA",
@@ -49334,7 +49365,7 @@
       "id": "AGUIRRE",
       "tipo": "foto",
       "x": 15300,
-      "y": 620,
+      "y": 625,
       "ancho": 185,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-aguirre.png",
@@ -49366,7 +49397,7 @@
       "id": "MESIA",
       "tipo": "foto",
       "x": 15610,
-      "y": 620,
+      "y": 610,
       "ancho": 220,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-silueta-mesia.png",
@@ -49425,8 +49456,8 @@
      {
       "id": "FAVOR",
       "tipo": "tira",
-      "x": 15130,
-      "y": 1300,
+      "x": 15090,
+      "y": 1330,
       "ancho": 420,
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
@@ -49443,8 +49474,8 @@
      {
       "id": "AMAT",
       "tipo": "foto",
-      "x": 16090,
-      "y": 710,
+      "x": 16150,
+      "y": 742,
       "ancho": 230,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-amat.png",
@@ -49474,7 +49505,7 @@
      {
       "id": "PREMIO6",
       "tipo": "tira",
-      "x": 16190,
+      "x": 16150,
       "y": 1200,
       "ancho": 300,
       "en": -1,
@@ -49493,7 +49524,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16520,
+      "x": 16500,
       "y": 1200,
       "ancho": 130,
       "en": -1,
@@ -49510,7 +49541,7 @@
      {
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
-      "x": 16170.0,
+      "x": 16150.0,
       "y": 1286,
       "ancho": 400,
       "en": -1,
@@ -49643,7 +49674,7 @@
      {
       "id": "DELITOS",
       "tipo": "tira",
-      "x": 17110,
+      "x": 17082,
       "y": 1330,
       "ancho": 560,
       "en": -1,
@@ -49664,8 +49695,8 @@
      {
       "id": "BERANGER",
       "tipo": "foto",
-      "x": 17460,
-      "y": 1090,
+      "x": 17489,
+      "y": 1060,
       "ancho": 170,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-beranger.png",
@@ -49701,8 +49732,8 @@
      {
       "id": "COPIA",
       "tipo": "imagen",
-      "x": 17630,
-      "y": 660,
+      "x": 17710,
+      "y": 900,
       "ancho": 220,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/libro-manuscrito.png",
@@ -49721,8 +49752,8 @@
      {
       "id": "CITA74",
       "tipo": "tira",
-      "x": 16950,
-      "y": 910,
+      "x": 16970,
+      "y": 857,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -49763,7 +49794,7 @@
       "id": "ALASTA_PRESO",
       "tipo": "foto",
       "x": 16430,
-      "y": 810,
+      "y": 775,
       "ancho": 200,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/medallon-silueta-alasta-preso.png",
@@ -49774,7 +49805,7 @@
        "clase": "represalia",
        "en": -1
       },
-      "selloAncho": 0.982,
+      "selloAncho": 0.951,
       "atenua": [
        [
         -1,
@@ -49816,8 +49847,8 @@
      {
       "id": "VISITADOR",
       "tipo": "tira",
-      "x": 17760,
-      "y": 890,
+      "x": 17340,
+      "y": 330,
       "ancho": 560,
       "en": -1,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
@@ -49833,8 +49864,8 @@
      {
       "id": "RENTAS",
       "tipo": "tira",
-      "x": 18040,
-      "y": 980,
+      "x": 18140,
+      "y": 900,
       "ancho": 460,
       "en": -1,
       "texto": "LA META: MÁS RENTAS PARA LA CORONA",
@@ -49883,7 +49914,7 @@
       "id": "TUPAC",
       "tipo": "foto",
       "x": 18320,
-      "y": 1330,
+      "y": 1250,
       "ancho": 290,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/tupac-amaru-de-pie.png",
@@ -49968,7 +49999,7 @@
       "id": "INTEND",
       "tipo": "foto",
       "x": 20010,
-      "y": 1010,
+      "y": 962,
       "ancho": 190,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-intendente.png",
@@ -49998,7 +50029,7 @@
      {
       "id": "DESPOTICA",
       "tipo": "tira",
-      "x": 19530,
+      "x": 19510,
       "y": 1220,
       "ancho": 560,
       "en": -1,
@@ -50020,8 +50051,8 @@
      {
       "id": "ESCOBEDO",
       "tipo": "foto",
-      "x": 19980,
-      "y": 650,
+      "x": 20010,
+      "y": 610,
       "ancho": 185,
       "en": -1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-visitador-togado.png",
@@ -50050,7 +50081,7 @@
      {
       "id": "INEFICACIA",
       "tipo": "tira",
-      "x": 17860,
+      "x": 17896,
       "y": 1680,
       "ancho": 480,
       "en": -1,
@@ -50071,8 +50102,8 @@
      {
       "id": "ABSUELTOS",
       "tipo": "tira",
-      "x": 17860,
-      "y": 1830,
+      "x": 17896,
+      "y": 1850,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -50092,7 +50123,7 @@
       "id": "GUIRIOR",
       "tipo": "foto",
       "x": 18440,
-      "y": 1760,
+      "y": 1700,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
@@ -50233,7 +50264,7 @@
      {
       "id": "CARGOS_R",
       "tipo": "tira",
-      "x": 19070,
+      "x": 19060,
       "y": 1960,
       "ancho": 400,
       "en": -1,
@@ -50364,7 +50395,7 @@
       "id": "DEMANDAS",
       "tipo": "tira",
       "x": 19620,
-      "y": 1930,
+      "y": 1960,
       "ancho": 480,
       "en": -1,
       "texto": "DEMANDAS: MÁS DE 750 000 PESOS",
@@ -50382,7 +50413,7 @@
       "id": "DEMANDAS_SOLES",
       "tipo": "tira",
       "x": 19620.0,
-      "y": 2018,
+      "y": 2048,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
@@ -50497,7 +50528,7 @@
      {
       "id": "MINERO",
       "tipo": "foto",
-      "x": 20480,
+      "x": 20470,
       "y": 530,
       "ancho": 190,
       "en": -1,
@@ -50527,7 +50558,7 @@
       "id": "CITA_MINERO",
       "tipo": "tira",
       "x": 20940,
-      "y": 590,
+      "y": 530,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -50596,7 +50627,7 @@
      {
       "id": "RESUMEN9",
       "tipo": "tira",
-      "x": 21960,
+      "x": 21990,
       "y": 2060,
       "ancho": 760,
       "en": -1,
@@ -50707,7 +50738,7 @@
       "id": "CITA_PEZ",
       "tipo": "tira",
       "x": 23560,
-      "y": 640,
+      "y": 658,
       "ancho": 520,
       "en": 9.54,
       "texto": [
@@ -50728,7 +50759,7 @@
       "id": "COMERC10",
       "tipo": "ficha",
       "x": 24760,
-      "y": 600,
+      "y": 658,
       "ancho": 380,
       "en": 15.56,
       "titulo": "LIMA, 1818 · UNA CARTA",
@@ -50772,7 +50803,7 @@
      {
       "id": "T300",
       "tipo": "ficha",
-      "x": 24780,
+      "x": 24760,
       "y": 870,
       "ancho": 400,
       "en": 19.91,
@@ -50830,7 +50861,7 @@
      {
       "id": "AMAT10",
       "tipo": "foto",
-      "x": 24580,
+      "x": 24643,
       "y": 1330,
       "ancho": 150,
       "en": 35.32,
@@ -50885,7 +50916,7 @@
       "id": "LASERNA",
       "tipo": "foto",
       "x": 23900,
-      "y": 1350,
+      "y": 1450,
       "ancho": 200,
       "en": 39.1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-la-serna.png",
@@ -50915,7 +50946,7 @@
      {
       "id": "GOLPE",
       "tipo": "tira",
-      "x": 24540,
+      "x": 24533,
       "y": 1060,
       "ancho": 560,
       "en": 41.9,
@@ -50936,7 +50967,7 @@
       "id": "CAUSA",
       "tipo": "tira",
       "x": 23420,
-      "y": 820,
+      "y": 870,
       "ancho": 600,
       "en": 47.3,
       "texto": [
@@ -50946,10 +50977,6 @@
       "tam": 26,
       "ref": "Q, P. 115; P. 119; P. 129",
       "atenua": [
-       [
-        57.35,
-        66.27
-       ],
        [
         90.38,
         136.23
@@ -51257,7 +51284,7 @@
      {
       "id": "HERENCIA",
       "tipo": "tira",
-      "x": 25220,
+      "x": 25200,
       "y": 1220,
       "ancho": 380,
       "en": 100.88,
@@ -51575,12 +51602,12 @@
      },
      {
       "de": [
-       5706,
-       601
+       5686,
+       592
       ],
       "a": [
        6189,
-       653
+       651
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
@@ -51607,10 +51634,10 @@
      {
       "de": [
        248,
-       890
+       883
       ],
       "a": [
-       438,
+       433,
        750
       ],
       "tipo": "favor",
@@ -51622,11 +51649,11 @@
      {
       "de": [
        384,
-       622
+       615
       ],
       "a": [
-       32,
-       608
+       52,
+       593
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -51637,44 +51664,46 @@
      },
      {
       "de": [
-       13428,
-       1995
+       13398,
+       2010
       ],
       "a": [
        13628,
-       1982
+       2010
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.68
+      "pos": 0.6,
+      "aleja": 30
      },
      {
       "de": [
        14957,
-       901
+       896
       ],
       "a": [
        14724,
-       766
+       753
       ],
       "tipo": "castigo",
       "texto": "PRESOS EN 1760",
       "en": -1,
-      "lado": 1,
+      "lado": -1,
       "foco": [],
-      "tachaEn": -1
+      "tachaEn": -1,
+      "pos": 0.32
      },
      {
       "de": [
        15181,
-       609
+       610
       ],
       "a": [
        14724,
-       623
+       610
       ],
       "tipo": "proteccion",
       "texto": "CONTACTOS EN LA CORTE",
@@ -51701,28 +51730,28 @@
      },
      {
       "de": [
-       15946,
-       728
+       16006,
+       753
       ],
       "a": [
        15231,
-       937
+       943
       ],
       "tipo": "denuncia",
       "texto": "NUEVAS INVESTIGACIONES",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": 0.0
+      "curva": 0.05
      },
      {
       "de": [
        15223,
-       939
+       945
       ],
       "a": [
-       15938,
-       730
+       15998,
+       755
       ],
       "tipo": "dinero",
       "texto": "SOBORNO NEGADO: 10 000 PESOS",
@@ -51735,11 +51764,11 @@
      {
       "de": [
        16744,
-       689
+       698
       ],
       "a": [
-       16242,
-       686
+       16302,
+       712
       ],
       "tipo": "denuncia",
       "texto": "A LA CARA: CARTA A AMAT",
@@ -51750,12 +51779,12 @@
      },
      {
       "de": [
-       16234,
-       654
+       16294,
+       678
       ],
       "a": [
        16736,
-       542
+       555
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -51765,35 +51794,35 @@
      },
      {
       "de": [
-       16234,
-       738
+       16294,
+       747
       ],
       "a": [
        16306,
-       765
+       750
       ],
       "tipo": "castigo",
       "texto": "PRESO EN VENGANZA",
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": -0.26,
-      "pos": 0.68,
-      "aleja": 100
+      "curva": 0.5,
+      "pos": 0.32,
+      "aleja": 150
      },
      {
       "de": [
        24554,
-       617
+       658
       ],
       "a": [
        24201,
-       646
+       658
       ],
       "tipo": "dinero",
       "texto": "SEGÚN UNA CARTA DE 1818",
       "en": 18.9,
-      "lado": -1,
+      "lado": 1,
       "foco": [
        [
         18.9,
@@ -51805,11 +51834,11 @@
      },
      {
       "de": [
-       23935,
-       1198
+       23931,
+       1298
       ],
       "a": [
-       24014,
+       24019,
        858
       ],
       "tipo": "cargo",
