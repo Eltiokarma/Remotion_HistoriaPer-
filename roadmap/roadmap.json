@@ -4048,6 +4048,32 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "e1p-ep1-auditoria-cuenta",
+      "fase": "e1",
+      "titulo": "Ep. 1, 0:36–1:02: auditoría de la cuenta del interino y propuesta con su proporción verdadera",
+      "entregable": "Auditoría con Block, Shaw y Mayer sobre 27 cuadros (uno por segundo) y muestra 22 del laboratorio: 150 montoncitos de un año de paga contra uno, sobre la voz real (12 s). No toca el episodio; se integra si Karma y Gerson la aprueban.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-07",
+        "fin": "2026-12-07"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_2026-12-07.md",
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_antes_propuesta.jpg",
+        "historia/laboratorio/muestras/22-cuenta-150/INFORME.md",
+        "historia/laboratorio/resultados/22-cuenta-150/previa-20261207T220907Z.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 14.8,
+        "maquina": "contenedor"
+      }
     }
   ]
 }
