@@ -121,7 +121,11 @@ function delVideo(video) {
   return (rel) => {
     if (!/\/imagenes\//.test(rel)) return false;
     const base = path.posix.basename(rel), raiz = base.replace(/\.[^.]+$/, '');
-    return texto.includes(base) || (raiz.length > 3 && texto.includes(raiz));
+    if (texto.includes(base) || (raiz.length > 3 && texto.includes(raiz))) return true;
+    // nombres que el código arma con una variable (`corcho/chinches/chinche-${color}.png`): carpeta y comienzo del nombre
+    const carpeta = path.posix.dirname(rel).split('/').slice(-2).join('/');
+    const comienzo = base.replace(/[-_]?[^-_]*\.[^.]+$/, '');
+    return comienzo.length > 3 && texto.includes(`${carpeta}/${comienzo}`);
   };
 }
 
