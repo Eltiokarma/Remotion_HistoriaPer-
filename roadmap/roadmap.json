@@ -4074,6 +4074,34 @@
         "render_s": 14.8,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "e1q-ep1-auditoria-cuenta-s09",
+      "fase": "e1",
+      "titulo": "Ep. 1, ESC 9 (17:30–19:20): auditoría de «la cuenta de la colonia» y propuesta «dos varas de medir»",
+      "entregable": "Auditoría con Block, Shaw y Mayer sobre 109 cuadros (uno por segundo) y muestra 23 del laboratorio: la columna de lo desviado fija y una regla visible que cambia al entrar el PBI (44,5 s sobre la voz real). La auditoría de V_CUENTAS (ESC 0) queda como anexo. No toca el episodio; se integra si Karma y Gerson la aprueban.",
+      "estado": "hecho",
+      "depende_de": [
+        "e1p-ep1-auditoria-cuenta"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-07",
+        "fin": "2026-12-07"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md",
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_s09_antes_propuesta.jpg",
+        "historia/laboratorio/muestras/23-dos-varas/INFORME.md",
+        "historia/laboratorio/resultados/23-dos-varas/previa.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 31.0,
+        "maquina": "contenedor"
+      }
     }
   ]
 }

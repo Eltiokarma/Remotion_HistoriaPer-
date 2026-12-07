@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **112** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **113** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -109,6 +109,7 @@ gantt
   Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie :done, e1revisiongerson20261205hi, 2026-12-05, 1d
   Ep. 1 · Alineación visual de 0 00 a 2 00 con el skill de alineación :done, e1alineacion0000020020261207, 2026-12-07, 1d
   Ep. 1, 0 36–1 02 auditoría de la cuenta del interino y propuesta con su proporción verdadera :done, e1pep1auditoriacuenta, 2026-12-07, 1d
+  Ep. 1, ESC 9 (17 30–19 20) auditoría de «la cuenta de la colonia» y propuesta «dos varas de medir» :done, e1qep1auditoriacuentas09, 2026-12-07, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -678,6 +679,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-07
   - Tiempo: H ¿? · A ¿? · R 14.8 s en contenedor · tokens ¿?
   - Evidencia: [005-la-plata-y-el-mercurio/auditoria_cuenta_2026-12-07.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_2026-12-07.md) · [005-la-plata-y-el-mercurio/auditoria_cuenta_antes_propuesta.jpg](historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_antes_propuesta.jpg) · [22-cuenta-150/INFORME.md](historia/laboratorio/muestras/22-cuenta-150/INFORME.md) · [22-cuenta-150/previa-20261207T220907Z.json](historia/laboratorio/resultados/22-cuenta-150/previa-20261207T220907Z.json)
+- [x] **Ep. 1, ESC 9 (17:30–19:20): auditoría de «la cuenta de la colonia» y propuesta «dos varas de medir»** `e1q-ep1-auditoria-cuenta-s09` — ✅ hecho
+  - Entregable: Auditoría con Block, Shaw y Mayer sobre 109 cuadros (uno por segundo) y muestra 23 del laboratorio: la columna de lo desviado fija y una regla visible que cambia al entrar el PBI (44,5 s sobre la voz real). La auditoría de V_CUENTAS (ESC 0) queda como anexo. No toca el episodio; se integra si Karma y Gerson la aprueban.
+  - Depende de: `e1p-ep1-auditoria-cuenta`
+  - Prevista: — · Real: 2026-12-07
+  - Tiempo: H ¿? · A ¿? · R 31 s en contenedor · tokens ¿?
+  - Evidencia: [005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md) · [005-la-plata-y-el-mercurio/auditoria_cuenta_s09_antes_propuesta.jpg](historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_s09_antes_propuesta.jpg) · [23-dos-varas/INFORME.md](historia/laboratorio/muestras/23-dos-varas/INFORME.md) · [23-dos-varas/previa.json](historia/laboratorio/resultados/23-dos-varas/previa.json)
 
 ### Episodio 0·3 · La deuda defraudada
 
