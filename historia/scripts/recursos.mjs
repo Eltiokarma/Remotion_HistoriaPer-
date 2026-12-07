@@ -130,16 +130,20 @@ function bajar() {
   const i = process.argv.indexOf('--video');
   const quiere = i > 0 ? delVideo(process.argv[i + 1]) : () => true;
   let n = 0;
+  const distintos = [];
   for (const [rel, info] of Object.entries(m.archivos)) {
     if (!quiere(rel)) continue;
     const abs = path.join(RAIZ, rel);
     if (fs.existsSync(abs) && huella(abs) === info.sha256) continue;
     fs.mkdirSync(path.dirname(abs), { recursive: true });
     curl(['-o', abs, `${API}/${encodeURI(rel)}`]);
-    if (huella(abs) !== info.sha256) throw new Error(`La huella no coincide después de bajar ${rel}`);
+    // R2 tiene otra versión que la del manifiesto (se subió sin commitear el manifiesto): se queda la de R2, se avisa y se
+    // sigue (Gerson, 2026-12-07); el arreglo es correr «subir» donde está el original y commitear el manifiesto
+    if (huella(abs) !== info.sha256) { distintos.push(rel); continue; }
     n++;
     console.log(`↓ ${rel}`);
   }
+  if (distintos.length) console.log(`⚠ En R2 hay otra versión que la del manifiesto (quedó la de R2):\n  ${distintos.join('\n  ')}`);
   console.log(`Bajados ${n}. ${i > 0 ? `Lo que usa ${process.argv[i + 1]} está en disco.` : 'Todo lo del manifiesto está en disco.'}`);
 }
 
