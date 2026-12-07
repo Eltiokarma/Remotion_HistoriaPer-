@@ -1094,30 +1094,41 @@
         {
          "tipo": "imagen",
          "src": "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png",
-         "x": 700,
-         "y": 790,
+         "x": 582,
+         "y": 716,
          "w": 340,
          "en": 27.92,
          "entra": "cae",
          "piso": true,
          "z": 0.1,
          "etiqueta": {
-          "texto": [
-           "MERCURIO · AZOGUE",
-           "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"
-          ],
+          "texto": "MERCURIO · AZOGUE",
           "en": 31.33,
           "lado": "arriba",
           "size": 26,
-          "margen": 14,
+          "margen": 40,
           "filete": "ocre"
          }
         },
         {
+         "tipo": "texto",
+         "texto": "LA ÚNICA MINA IMPORTANTE DE AMÉRICA",
+         "x": 976,
+         "y": 355,
+         "w": 760,
+         "en": 31.33,
+         "size": 26,
+         "color": "ocre",
+         "fuente": "mono",
+         "respaldo": true,
+         "respaldoAlfa": 0.86,
+         "z": 0.1
+        },
+        {
          "tipo": "imagen",
          "src": "videos/001-el-hombre/imagenes/higgsfield/obj-barras-plata.png",
-         "x": 1110,
-         "y": 830,
+         "x": 1393,
+         "y": 733,
          "w": 280,
          "en": 33.72,
          "entra": "cae",
@@ -1128,7 +1139,7 @@
           "en": 33.92,
           "lado": "arriba",
           "size": 26,
-          "margen": 14,
+          "margen": 82,
           "filete": "ocre"
          }
         }
