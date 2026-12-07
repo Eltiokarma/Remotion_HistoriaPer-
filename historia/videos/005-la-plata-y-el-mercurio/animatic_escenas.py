@@ -357,7 +357,7 @@ S.pz("JJ44", "foto", 1744, -140, 960, 150, "Juan llegó sin problemas", desfase=
 S.pz("LLEGO", "tira", 1744, -43, 1180, 380, "Juan llegó sin problemas", desfase=0.3, texto="LLEGÓ SIN PROBLEMAS", tam=26, rot=1)
 S.pz("CAPT", "tira", 1744, 450, 1100, 520, "La marina británica capturó el barco de Ulloa", desfase=0.2, texto=["CAPTURADO POR LA MARINA BRITÁNICA", "EL BARCO FRANCÉS DE ULLOA"], tam=26, rot=-1)
 S.pz("PAPELES", "recorte", 1744, 90, 780, 110, "echó al mar los papeles secretos", desfase=0.1, src=rec(PLG, RC + "pluma-tintero.png"), prop=prop(PLG), rot=-8, desde=[0, -180])
-S.pz("MAR44", "tira", 1744, 210, 1260, 480, "echó al mar los papeles secretos", desfase=0.3, texto="ECHÓ AL MAR LOS PAPELES SECRETOS", tam=26, rot=1)
+S.pz("MAR44", "tira", 1744, 210, 1310, 480, "echó al mar los papeles secretos", desfase=0.3, texto="ECHÓ AL MAR LOS PAPELES SECRETOS", tam=26, rot=1)
 S.pz("LOND", "tira", 1746, 300, 280, 480, "la Royal Society", desfase=0.2, texto=["LONDRES · LA ROYAL SOCIETY", "LO HACE MIEMBRO"], tam=26, rot=-1)
 S.pz("REG46", "tira", 1746, -10, 900, 380, "lo hizo miembro", desfase=0.2, texto="VUELVE A ESPAÑA EN 1746", sub="Q, P. 66", tam=26, rot=1, refTam=17)
 S.hito("h-discurso-1749", "En mil setecientos cuarenta y nueve")
