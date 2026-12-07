@@ -25,6 +25,7 @@ import { MuestraLineaDeTiempo, TOTAL_20 } from '../muestras/20-linea-de-tiempo/M
 import { MuestraLineaDeTiempoB, TOTAL_20B } from '../muestras/20-linea-de-tiempo/MuestraB';
 import { muestra21, VARIANTES_21 } from '../muestras/21-fondos-vivos/Muestra';
 import { MuestraCuenta, TOTAL_22 } from '../muestras/22-cuenta-150/Muestra';
+import { MuestraDosVaras, TOTAL_23 } from '../muestras/23-dos-varas/Muestra';
 import { ALTO, ANCHO, DURACION, FPS } from './comun';
 
 /**
@@ -32,6 +33,7 @@ import { ALTO, ANCHO, DURACION, FPS } from './comun';
  * el corcho (8 s), las actas (12–14 s y 8 s) y los dos corchos nuevos (6 s) de la muestra 18 necesitan tiempo para ir y volver y para leer (DIRECCION_EXPEDIENTE §12);
  * las dos de la 19 duran 15 s porque Gerson pidió ver las mascotas dentro de un tramo de video de ese largo (§14);
  * la 20 dura 62,5 s: es un tramo real del Ep. 1 con su voz, pedido así en DIRECCION_EXPEDIENTE §18 (paso 2a);
+ * la 23 dura 44,5 s: el tramo real de la voz de «dos varas de medir» (Ep. 1, ESC 9, 43,3–87,8);
  * la 22 dura 12 s: el tramo real de la voz de la cuenta del interino (Ep. 1, ESC 0, 45,0–57,0), con su pausa de 1,4 s.
  */
 const MUESTRAS: { id: string; componente: React.FC; frames?: number }[] = [
@@ -67,6 +69,8 @@ const MUESTRAS: { id: string; componente: React.FC; frames?: number }[] = [
   ...VARIANTES_21.map((v) => ({ id: `lab-21${v}`, componente: muestra21(v) })),
   // la 22: la cuenta del interino (Ep. 1, ESC 0) con su proporción verdadera; 12 s porque es el tramo real de la voz (45,0–57,0)
   { id: 'lab-22-cuenta-150', componente: MuestraCuenta, frames: TOTAL_22 },
+  // la 23: «dos varas de medir» (Ep. 1, ESC 9); 44,5 s porque es el tramo real de la voz (43,3–87,8)
+  { id: 'lab-23-dos-varas', componente: MuestraDosVaras, frames: TOTAL_23 },
 ];
 
 /** Cada muestra lleva la misma precarga de texturas que los episodios (VideoLargo). */
