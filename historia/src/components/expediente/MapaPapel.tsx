@@ -72,7 +72,9 @@ export const MapaPapel: React.FC<{ w: number; h: number; t: number; encuadre?: [
         const [x, y] = xyMapa(encuadre, w, l.lon, l.lat, src ? h : undefined);
         const r = l.principal ? 13 : 7;
         const lado = l.lado ?? 'der';
-        const pos = lado === 'der' ? { left: r + 12, top: -20 } : lado === 'izq' ? { right: r + 12, top: -20 } : lado === 'arriba' ? { left: 0, bottom: r + 10, transform: 'translateX(-50%)' } : { left: 0, top: r + 10, transform: 'translateX(-50%)' };
+        // el rótulo se aparta del anillo que late alrededor del lugar principal (radio r·2,6, hasta ×1,5): si no, el anillo pisa el nombre
+        const aire = l.principal ? Math.ceil(r * 2.6 * 1.5) + 6 : r + 10;
+        const pos = lado === 'der' ? { left: aire + 2, top: -20 } : lado === 'izq' ? { right: aire + 2, top: -20 } : lado === 'arriba' ? { left: 0, bottom: aire, transform: 'translateX(-50%)' } : { left: 0, top: aire, transform: 'translateX(-50%)' };
         const late = l.principal ? 1 + 0.5 * (0.5 + 0.5 * Math.sin((t - en) * 3.2)) : 1;
         return (
           <div key={i} style={{ position: 'absolute', left: x, top: y, opacity: clamp(k * 3) * letras }}>
