@@ -1094,8 +1094,8 @@
         {
          "tipo": "imagen",
          "src": "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png",
-         "x": 700,
-         "y": 790,
+         "x": 660,
+         "y": 833,
          "w": 340,
          "en": 27.92,
          "entra": "cae",
@@ -1116,8 +1116,8 @@
         {
          "tipo": "imagen",
          "src": "videos/001-el-hombre/imagenes/higgsfield/obj-barras-plata.png",
-         "x": 1110,
-         "y": 830,
+         "x": 1300,
+         "y": 843,
          "w": 280,
          "en": 33.72,
          "entra": "cae",

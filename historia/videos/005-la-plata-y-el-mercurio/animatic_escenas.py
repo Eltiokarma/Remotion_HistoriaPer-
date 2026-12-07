@@ -127,6 +127,28 @@ S.encima += mapa + [dict(c, respaldo=True) if c["tipo"] != "velo" else dict(c, o
 S.encima_camara = cam_mapa
 S.sfx += [{"en": 0.4, "nombre": "tic", "volumen": 0.35}, {"en": round(S.A("Antonio de Ulloa") + 0.5, 2), "nombre": "golpe", "volumen": 0.35}]
 hua = vivo("villa-huancavelica.jpg", w=2520, nivel=0.95, cielo=(0.0, 0.3), opacidad_nubes=0.28, sombras=(0.5, 0.85)) + [c for c in EP.lugar("s00", 0) if "obj-mercurio" in c.get("src", "") or "obj-barras" in c.get("src", "")]
+# alineación (2026-12-07; composición B, un escalón de causa a efecto): el frasco en el tercio izquierdo y las barras en el derecho, apoyados en la MISMA
+# línea de suelo (borde de abajo en 950; antes 960 y 935, un «casi»). Cada placa va sobre su objeto y en su eje; antes las dos placas se solapaban en x y
+# «SIRVE PARA REFINAR LA PLATA» quedaba tan cerca de la placa del mercurio como de sus barras (no se sabía con cuál iba)
+# El suelo es el del contorno VISIBLE (alfa > 40), no el de la caja: el PNG del frasco tiene ~68 px de aire transparente abajo y el de las barras ~12.
+SUELO = 935
+
+
+def _pie_visible(c):
+    """Del centro de la capa al borde de abajo de lo que se ve, en px de la ventana."""
+    from pathlib import Path as _P
+    from PIL import Image
+    im = Image.open(_P("public") / c["src"]).convert("RGBA")
+    abajo = im.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox()[3]
+    k = c["w"] / im.width
+    return (abajo - im.height / 2) * k
+
+
+for _c in hua:
+    if "obj-mercurio" in _c.get("src", ""):
+        _c["x"], _c["y"] = 660, round(SUELO - _pie_visible(_c))
+    elif "obj-barras" in _c.get("src", ""):
+        _c["x"], _c["y"] = 1300, round(SUELO - _pie_visible(_c))
 S.ventana("V_HUANCA", 1758, 460, "HUANCAVELICA · 1758", hua, ya=True, hasta=inte - 0.1, rot="1758")
 abajo_v(S, "V_HUANCA", 1758, "HUANCAVELICA", [I_ULLOA, I_MERC])
 adentro("V_HUANCA")
