@@ -877,7 +877,7 @@
     },
     "inicio": {
      "x": 13690,
-     "y": 884,
+     "y": 884.0,
      "escala": 3.137
     },
     "tomas": [
@@ -894,7 +894,7 @@
       "en": 36.93,
       "dura": 1.25,
       "x": 12310,
-      "y": 884,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «LAS CUENTAS DEL INTERINO», que cobra vida (transición 1)"
@@ -930,14 +930,14 @@
       "en": 90.47,
       "dura": 1.25,
       "x": 13020,
-      "y": 1204,
+      "y": 1204.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «REGALOS A LAS ALTAS AUTORIDADES», que cobra vida (transición 1)"
      },
      {
       "en": 98.78,
-      "dura": 2,
+      "dura": 2.0,
       "x": 12492,
       "y": 790,
       "escala": 0.6,
@@ -986,7 +986,7 @@
       },
       {
        "en": 98.78,
-       "dura": 2,
+       "dura": 2.0,
        "ano": 1755,
        "peso": "pesado"
       }
@@ -1053,7 +1053,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -1094,59 +1094,30 @@
         {
          "tipo": "imagen",
          "src": "videos/001-el-hombre/imagenes/higgsfield/obj-mercurio.png",
-         "x": 675.7,
-         "y": 546.9,
+         "x": 700,
+         "y": 790,
          "w": 340,
          "en": 27.92,
          "entra": "cae",
          "piso": true,
          "z": 0.1,
          "etiqueta": {
-          "texto": "MERCURIO · AZOGUE",
+          "texto": [
+           "MERCURIO · AZOGUE",
+           "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"
+          ],
           "en": 31.33,
-          "lado": "abajo",
+          "lado": "arriba",
           "size": 26,
-          "margen": 86.6,
+          "margen": 14,
           "filete": "ocre"
-         },
-         "mueve": [
-          {
-           "en": 29,
-           "dura": 6.97,
-           "x": 701.6,
-           "y": 546.5,
-           "peso": "natural"
-          }
-         ]
-        },
-        {
-         "tipo": "texto",
-         "texto": "LA ÚNICA MINA IMPORTANTE DE AMÉRICA",
-         "x": 1058.1,
-         "y": 321.6,
-         "w": 760,
-         "en": 31.33,
-         "size": 26,
-         "color": "ocre",
-         "fuente": "mono",
-         "respaldo": true,
-         "respaldoAlfa": 0.86,
-         "z": 0.1,
-         "mueve": [
-          {
-           "en": 34,
-           "dura": 1.97,
-           "x": 1026,
-           "y": 269.3,
-           "peso": "natural"
-          }
-         ]
+         }
         },
         {
          "tipo": "imagen",
          "src": "videos/001-el-hombre/imagenes/higgsfield/obj-barras-plata.png",
-         "x": 1503.3,
-         "y": 575.1,
+         "x": 1110,
+         "y": 830,
          "w": 280,
          "en": 33.72,
          "entra": "cae",
@@ -1155,33 +1126,17 @@
          "etiqueta": {
           "texto": "SIRVE PARA REFINAR LA PLATA",
           "en": 33.92,
-          "lado": "abajo",
+          "lado": "arriba",
           "size": 26,
-          "margen": 153.6,
+          "margen": 14,
           "filete": "ocre"
-         },
-         "mueve": [
-          {
-           "en": 34,
-           "dura": 1,
-           "x": 1461.8,
-           "y": 545.9,
-           "peso": "natural"
-          },
-          {
-           "en": 35,
-           "dura": 0.97,
-           "x": 1442,
-           "y": 545.9,
-           "peso": "natural"
-          }
-         ]
+         }
         }
        ],
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -1230,7 +1185,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -1297,7 +1252,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -1342,7 +1297,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -1387,7 +1342,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -1426,7 +1381,7 @@
          "w": 900,
          "h": 60,
          "valor": 0.7,
-         "llena": 56,
+         "llena": 56.0,
          "en": 55.69,
          "color": "#f3d58a",
          "fondo": "#5a4636",
@@ -1514,7 +1469,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -1731,7 +1686,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -1775,7 +1730,7 @@
          "respaldo": true,
          "respaldoAlfa": 0.86,
          "ref": "Q, P. 85",
-         "refTam": 17
+         "refTam": 17.0
         },
         {
          "tipo": "flecha",
@@ -1797,7 +1752,7 @@
          "grosor": 7,
          "punta": true,
          "en": 94.58,
-         "dura": 1,
+         "dura": 1.0,
          "peso": "pesado"
         },
         {
@@ -1849,7 +1804,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -1909,7 +1864,7 @@
         "alto": 56
        },
        {
-        "en": 52,
+        "en": 52.0,
         "dura": 1.1,
         "x": 12501.2,
         "y": 966.9,
@@ -2425,7 +2380,7 @@
        },
        {
         "en": 99.23,
-        "dura": 2,
+        "dura": 2.0,
         "x": 11375.642672955017,
         "y": 890.7777058672391,
         "pose": "camina",
@@ -2942,11 +2897,11 @@
     "cruces": [
      {
       "en": 74.26,
-      "dura": 1
+      "dura": 1.0
      },
      {
       "en": 89.91,
-      "dura": 1,
+      "dura": 1.0,
       "desde": "der"
      }
     ],
@@ -3062,7 +3017,7 @@
       "de": "hoja"
      },
      {
-      "en": 52,
+      "en": 52.0,
       "nombre": "higgsfield/38-cuervo-aleteo-b",
       "volumen": 0.08,
       "de": "sonido"
@@ -3111,7 +3066,7 @@
      }
     ],
     "rotulos": [],
-    "derivaFase": 0,
+    "derivaFase": 0.0,
     "tiende": 36.58,
     "encima": {
      "fondo": "transparent",
@@ -3129,7 +3084,7 @@
       },
       {
        "tipo": "mapa",
-       "x": 1192,
+       "x": 1192.0,
        "y": 451.6,
        "w": 2400,
        "h": 1797.1,
@@ -3139,9 +3094,9 @@
        "sombra": false,
        "datos": {
         "encuadre": [
-         -92,
-         -25,
-         -53,
+         -92.0,
+         -25.0,
+         -53.0,
          4.25
         ],
         "lugares": [
@@ -3317,8 +3272,8 @@
     "musica": [
      {
       "archivo": "s00-m3.mp3",
-      "nivel": 1,
-      "desde_s": 0,
+      "nivel": 1.0,
+      "desde_s": 0.0,
       "mezcla": "pista"
      }
     ],
@@ -3338,7 +3293,7 @@
    "voz_respiros": [
     {
      "en": 19.63,
-     "dura": 3
+     "dura": 3.0
     }
    ],
    "estado_musica": "bajo (madera y arpa) → presente (con el pedal, desde la pregunta) → sigue por el corte"
@@ -3348,13 +3303,13 @@
    "seccion": "el informe secreto",
    "componente": "Riel",
    "duracion_s": 84.81,
-   "cola_s": 9,
+   "cola_s": 9.0,
    "intensidad": 1,
    "cambio": "de «la colonia era un orden» a «dos marinos del rey escribieron que el abuso empezaba en los que debían corregirlo»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
-    "amb0_d": 0,
+    "amb0_d": 0.0,
     "amb0_h": 8.07,
     "amb1_d": 21.28,
     "amb1_h": 25.48,
@@ -4190,7 +4145,7 @@
     "tomas": [
      {
       "en": 0.4,
-      "dura": 1,
+      "dura": 1.0,
       "x": 13110,
       "y": 308,
       "escala": 1.291,
@@ -4205,14 +4160,14 @@
       "anticipa": 0.012,
       "motivo": "viaje por el riel de 1758 a 1735: el salto se recorre",
       "x": 9960,
-      "y": 565,
+      "y": 565.0,
       "escala": 0.8
      },
      {
       "en": 7.97,
       "dura": 1.25,
       "x": 9960,
-      "y": 884,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «QUITO · 1735», que cobra vida (transición 1)"
@@ -4284,7 +4239,7 @@
       "en": 46.79,
       "dura": 1.25,
       "x": 10120,
-      "y": 1384,
+      "y": 1384.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «EL INFORME SECRETO · 1749», que cobra vida (transición 1)"
@@ -4313,7 +4268,7 @@
      "mueve": [
       {
        "en": 0.4,
-       "dura": 1,
+       "dura": 1.0,
        "ano": 1758,
        "peso": "pesado"
       },
@@ -4691,7 +4646,7 @@
       ],
       "atenua": [
        [
-        0,
+        0.0,
         45.31
        ],
        [
@@ -4791,7 +4746,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -4846,7 +4801,7 @@
          ],
          "z": -0.35,
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -4865,7 +4820,7 @@
          "z": -0.2,
          "ajuste": {
           "brillo": 0.96,
-          "contraste": 1,
+          "contraste": 1.0,
           "saturacion": 0.95,
           "tono": 0,
           "sepia": 0
@@ -4975,7 +4930,7 @@
          "x": 1469,
          "y": 770,
          "w": 631,
-         "en": 13,
+         "en": 13.0,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -5123,7 +5078,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -5420,7 +5375,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -5442,7 +5397,7 @@
             "Y REFLEXIONES",
             "POLÍTICAS…»"
            ],
-           "x": 210,
+           "x": 210.0,
            "y": 190,
            "w": 302.4,
            "en": 46.62,
@@ -5454,7 +5409,7 @@
           {
            "tipo": "texto",
            "texto": "ULLOA Y JUAN · 1749",
-           "x": 210,
+           "x": 210.0,
            "y": 296,
            "w": 302.4,
            "en": 46.81,
@@ -5555,7 +5510,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -6345,8 +6300,8 @@
     "musica": [
      {
       "archivo": "s01-m3.mp3",
-      "nivel": 1,
-      "desde_s": 0,
+      "nivel": 1.0,
+      "desde_s": 0.0,
       "mezcla": "pista"
      }
     ],
@@ -6386,7 +6341,7 @@
    "voz_respiros": [
     {
      "en": 3.12,
-     "dura": 2
+     "dura": 2.0
     }
    ],
    "estado_musica": "presente → bajo en la cita → presente; mascotas presente en el gato"
@@ -6396,13 +6351,13 @@
    "seccion": "cargos en venta",
    "componente": "Riel",
    "duracion_s": 67.448,
-   "cola_s": 6,
+   "cola_s": 6.0,
    "intensidad": 3,
    "cambio": "de «el rey nombraba a sus funcionarios» a «la Corona les vendía el cargo para pagar sus guerras»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
-    "amb0_d": 0
+    "amb0_d": 0.0
    },
    "intencion": "",
    "props": {
@@ -7236,14 +7191,14 @@
       "anticipa": 0.012,
       "motivo": "viaje por el riel de 1729 a 1633: el salto se recorre",
       "x": 3350,
-      "y": 565,
+      "y": 565.0,
       "escala": 0.8
      },
      {
       "en": 8.93,
       "dura": 1.25,
       "x": 3350,
-      "y": 884,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «SE VENDEN CARGOS · DESDE 1633», que cobra vida (transición 1)"
@@ -7261,7 +7216,7 @@
       "en": 36.19,
       "dura": 1.25,
       "x": 5630,
-      "y": 884,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «EL CARGO DE VIRREY, EN VENTA», que cobra vida (transición 1)"
@@ -7387,7 +7342,7 @@
       ],
       "barra": {
        "en": 8.88,
-       "dura": 7
+       "dura": 7.0
       }
      },
      "h-oidor-1687": {
@@ -7411,7 +7366,7 @@
       ],
       "barra": {
        "en": 37.88,
-       "dura": 1
+       "dura": 1.0
       }
      },
      "h-carta-1660": {
@@ -8072,7 +8027,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -8126,7 +8081,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -8159,7 +8114,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -8258,7 +8213,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -8324,7 +8279,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -8379,7 +8334,7 @@
           "filete": "ocre"
          },
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -8460,7 +8415,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -8667,7 +8622,7 @@
        },
        {
         "en": 42.63,
-        "dura": 1,
+        "dura": 1.0,
         "x": 5566.2,
         "y": 915.9,
         "pose": "vuela",
@@ -9448,7 +9403,7 @@
        "tipo": "texto",
        "texto": "LA PALABRA DE QUIROZ · Q, p. 122",
        "x": 960,
-       "y": 671,
+       "y": 671.0,
        "w": 900,
        "en": 64.04,
        "size": 22,
@@ -9471,8 +9426,8 @@
     "musica": [
      {
       "archivo": "s02-m3.mp3",
-      "nivel": 1,
-      "desde_s": 0,
+      "nivel": 1.0,
+      "desde_s": 0.0,
       "mezcla": "pista"
      }
     ],
@@ -9487,7 +9442,7 @@
    "voz_respiros": [
     {
      "en": 3.763,
-     "dura": 3
+     "dura": 3.0
     },
     {
      "en": 39.971,
@@ -9501,13 +9456,13 @@
    "seccion": "el virrey que llegó endeudado",
    "componente": "Riel",
    "duracion_s": 113.85,
-   "cola_s": 2,
+   "cola_s": 2.0,
    "intensidad": 3,
    "cambio": "de «el virrey representa al rey» a «el virrey viene a recuperar lo suyo»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
-    "amb0_d": 0,
+    "amb0_d": 0.0,
     "amb0_h": 4.45,
     "amb1_d": 48.69,
     "amb1_h": 56.21,
@@ -10353,14 +10308,14 @@
       "anticipa": 0.012,
       "motivo": "viaje por el riel de 1812 a 1707: el salto se recorre",
       "x": 7190,
-      "y": 565,
+      "y": 565.0,
       "escala": 0.8
      },
      {
       "en": 4.35,
       "dura": 1.25,
       "x": 7190,
-      "y": 884,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «LIMA · 1707», que cobra vida (transición 1)"
@@ -10385,7 +10340,7 @@
      },
      {
       "en": 54.38,
-      "dura": 1,
+      "dura": 1.0,
       "x": 6420,
       "y": 612,
       "escala": 0.748,
@@ -10396,13 +10351,13 @@
       "en": 56.11,
       "dura": 1.25,
       "x": 7890,
-      "y": 884,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «LA COSTA DE PISCO», que cobra vida (transición 1)"
      },
      {
-      "en": 87,
+      "en": 87.0,
       "dura": 1.3,
       "x": 7387,
       "y": 981,
@@ -10414,14 +10369,14 @@
       "en": 95.65,
       "dura": 1.25,
       "x": 8590,
-      "y": 1004,
+      "y": 1004.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «MADRID · EL CONSEJO DE INDIAS», que cobra vida (transición 1)"
      },
      {
       "en": 107.28,
-      "dura": 1,
+      "dura": 1.0,
       "x": 5630,
       "y": 405,
       "escala": 1.048,
@@ -10458,7 +10413,7 @@
       },
       {
        "en": 54.38,
-       "dura": 1,
+       "dura": 1.0,
        "ano": 1707,
        "peso": "pesado"
       },
@@ -10469,7 +10424,7 @@
        "peso": "pesado"
       },
       {
-       "en": 87,
+       "en": 87.0,
        "dura": 1.3,
        "ano": 1707,
        "peso": "pesado"
@@ -10482,7 +10437,7 @@
       },
       {
        "en": 107.28,
-       "dura": 1,
+       "dura": 1.0,
        "ano": 1707,
        "peso": "pesado"
       }
@@ -11433,7 +11388,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -11488,7 +11443,7 @@
          ],
          "z": -0.35,
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -11699,7 +11654,7 @@
          "x": 1140,
          "y": 790,
          "w": 1000,
-         "en": 37,
+         "en": 37.0,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
@@ -11739,14 +11694,14 @@
          "respaldo": true,
          "alinea": "izquierda",
          "ref": "Q, P. 94",
-         "refTam": 17,
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         }
        ],
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -11897,7 +11852,7 @@
       "ref": "Q, P. 93 Y N. 79",
       "atenua": [
        [
-        87,
+        87.0,
         137.95
        ]
       ]
@@ -11919,7 +11874,7 @@
       ],
       "atenua": [
        [
-        87,
+        87.0,
         137.95
        ]
       ]
@@ -11941,7 +11896,7 @@
       ],
       "atenua": [
        [
-        87,
+        87.0,
         137.95
        ]
       ]
@@ -11963,7 +11918,7 @@
       ],
       "atenua": [
        [
-        87,
+        87.0,
         137.95
        ]
       ]
@@ -11985,7 +11940,7 @@
       ],
       "atenua": [
        [
-        87,
+        87.0,
         137.95
        ]
       ]
@@ -12006,7 +11961,7 @@
       ],
       "atenua": [
        [
-        87,
+        87.0,
         107.28
        ]
       ]
@@ -12038,7 +11993,7 @@
          "encuadre": "0% 50%",
          "id": "fondo",
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -12063,7 +12018,7 @@
           "fase": 1.7
          },
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -12178,7 +12133,7 @@
          "z": -0.1,
          "id": "fondo",
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -12361,7 +12316,7 @@
          "respaldo": true,
          "alinea": "izquierda",
          "ref": "Q, P. 94-95",
-         "refTam": 17,
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         },
         {
@@ -12401,7 +12356,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -12503,7 +12458,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -12544,7 +12499,7 @@
          "x": 1260,
          "y": 1030,
          "w": 1150,
-         "en": 100,
+         "en": 100.0,
          "dura": 4.2,
          "entra": "corte",
          "sombra": false,
@@ -12552,7 +12507,7 @@
          "datos": {
           "cols": 18,
           "filas": 10,
-          "aleja": 3,
+          "aleja": 3.0,
           "aspecto": 1.375
          }
         },
@@ -12562,7 +12517,7 @@
          "x": 1260,
          "y": 226,
          "w": 1036,
-         "en": 100,
+         "en": 100.0,
          "size": 46,
          "color": "papel",
          "fuente": "imprenta",
@@ -12603,7 +12558,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -12643,7 +12598,7 @@
        "ano": 1660,
        "texto": "1660",
        "en": -1,
-       "sale": 0
+       "sale": 0.0
       },
       {
        "ano": 1707,
@@ -12819,11 +12774,11 @@
     "cruces": [
      {
       "en": 113.4,
-      "dura": 1
+      "dura": 1.0
      },
      {
       "en": 132.84,
-      "dura": 1,
+      "dura": 1.0,
       "desde": "der"
      }
     ],
@@ -12882,7 +12837,7 @@
        "en": 56.91,
        "fila": 0,
        "ancla": "centro",
-       "sale": 87,
+       "sale": 87.0,
        "iconos": [
         "compartido/imagenes/expediente/barcos/navio-frances.png"
        ]
@@ -13111,13 +13066,13 @@
     "musica": [
      {
       "archivo": "s03-m3a.mp3",
-      "nivel": 1,
-      "desde_s": 0,
+      "nivel": 1.0,
+      "desde_s": 0.0,
       "mezcla": "pista"
      },
      {
       "archivo": "s03-m3b.mp3",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_s": 75.1,
       "mezcla": "pista"
      }
@@ -13148,19 +13103,19 @@
      },
      {
       "nombre": "higgsfield/03-plaza-lima-1707",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb4_d",
       "hasta_beat": "amb4_h"
      },
      {
       "nombre": "higgsfield/04-costa-pisco",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb5_d",
       "hasta_beat": "amb5_h"
      },
      {
       "nombre": "higgsfield/10-sala-consejo-indias",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb6_d",
       "hasta_beat": "amb6_h"
      }
@@ -13177,7 +13132,7 @@
     },
     {
      "en": 106.4,
-     "dura": 14
+     "dura": 14.0
     }
    ],
    "estado_musica": "bajo (arpa) → presente (virrey) → chacona presente → bajo en el gato → protagonista (respiro largo) → bajo"
@@ -13187,13 +13142,13 @@
    "seccion": "lo que se sacaba desde abajo",
    "componente": "Riel",
    "duracion_s": 79.03,
-   "cola_s": 5,
+   "cola_s": 5.0,
    "intensidad": 3,
    "cambio": "de «el cargo cuesta» a «el cargo se recupera exprimiendo a los indios, y al final se compra al juez»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
-    "amb0_d": 0,
+    "amb0_d": 0.0,
     "amb0_h": 6.17,
     "amb1_d": 24.66,
     "amb1_h": 25.31,
@@ -14052,7 +14007,7 @@
       "en": 6.07,
       "dura": 1.25,
       "x": 1240,
-      "y": 884,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «EL TRIBUTO Y LA DOBLE CUENTA», que cobra vida (transición 1)"
@@ -14070,7 +14025,7 @@
       "en": 25.21,
       "dura": 1.25,
       "x": 1940,
-      "y": 944,
+      "y": 944.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «EL REPARTO», que cobra vida (transición 1)"
@@ -14086,7 +14041,7 @@
      },
      {
       "en": 38.68,
-      "dura": 1,
+      "dura": 1.0,
       "x": 1049,
       "y": 659,
       "escala": 0.702,
@@ -14097,7 +14052,7 @@
       "en": 44.61,
       "dura": 1.25,
       "x": 2630,
-      "y": 944,
+      "y": 944.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «LA MITA · HUANCAVELICA», que cobra vida (transición 1)"
@@ -14119,14 +14074,14 @@
       "anticipa": 0.012,
       "motivo": "viaje por el riel de 1622 a 1575: el salto se recorre",
       "x": -680,
-      "y": 565,
+      "y": 565.0,
       "escala": 0.8
      },
      {
       "en": 72.87,
       "dura": 1.25,
       "x": -680,
-      "y": 884,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «EL JUICIO DE RESIDENCIA», que cobra vida (transición 1)"
@@ -14176,7 +14131,7 @@
       },
       {
        "en": 38.68,
-       "dura": 1,
+       "dura": 1.0,
        "ano": 1565,
        "peso": "pesado"
       },
@@ -14323,7 +14278,7 @@
       ],
       "barra": {
        "en": 39.18,
-       "dura": 1
+       "dura": 1.0
       }
      },
      "h-aponte-1622": {
@@ -15610,7 +15565,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -15665,7 +15620,7 @@
          ],
          "z": -0.35,
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -15743,7 +15698,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -15791,7 +15746,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -15881,7 +15836,7 @@
          "respaldo": true,
          "ref": "Q, PP. 67-68 Y N. 16",
          "clase": "cifra",
-         "refTam": 17,
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         },
         {
@@ -15903,7 +15858,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -16020,7 +15975,7 @@
          "encuadre": "0% 50%",
          "id": "fondo",
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -16099,7 +16054,7 @@
          "z": -0.2,
          "id": "fondo",
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -16202,7 +16157,7 @@
          "enfasis": "EXORBITANTES",
          "ref": "Q, P. 68",
          "clase": "cita",
-         "refTam": 17,
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         },
         {
@@ -16222,7 +16177,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -16272,7 +16227,7 @@
          ],
          "z": -0.3,
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -16293,7 +16248,7 @@
          "apaga": [
           {
            "en": 53.57,
-           "nivel": 0,
+           "nivel": 0.0,
            "dura": 1.2
           }
          ]
@@ -16377,7 +16332,7 @@
          "mueve": [
           {
            "en": 46.36,
-           "dura": 9,
+           "dura": 9.0,
            "x": 700,
            "peso": "natural"
           }
@@ -16421,7 +16376,7 @@
          "mueve": [
           {
            "en": 46.36,
-           "dura": 9,
+           "dura": 9.0,
            "x": 260,
            "peso": "natural"
           }
@@ -16474,7 +16429,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -16578,7 +16533,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -16597,7 +16552,7 @@
          "fuente": "imprenta",
          "respaldo": true,
          "ref": "Q, P. 68",
-         "refTam": 23,
+         "refTam": 23.0,
          "respaldoAlfa": 0.86
         },
         {
@@ -16657,7 +16612,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -16736,13 +16691,13 @@
        "ano": 1812,
        "texto": "1812",
        "en": -1,
-       "sale": 0
+       "sale": 0.0
       },
       {
        "ano": 1707,
        "texto": "1707",
        "en": -1,
-       "sale": 0
+       "sale": 0.0
       },
       {
        "ano": 1560,
@@ -17143,7 +17098,7 @@
       "de": "hoja"
      },
      {
-      "en": 71,
+      "en": 71.0,
       "nombre": "higgsfield/35-clic-madera-a",
       "volumen": 0.155,
       "de": "tic"
@@ -17192,8 +17147,8 @@
     "musica": [
      {
       "archivo": "s04-m3.mp3",
-      "nivel": 1,
-      "desde_s": 0,
+      "nivel": 1.0,
+      "desde_s": 0.0,
       "mezcla": "pista"
      }
     ],
@@ -17235,13 +17190,13 @@
      },
      {
       "nombre": "higgsfield/11-patio-obraje",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb6_d",
       "hasta_beat": "amb6_h"
      },
      {
       "nombre": "higgsfield/06-interior-mina",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb7_d",
       "hasta_beat": "amb7_h",
       "rampa_s": 0.6
@@ -17263,7 +17218,7 @@
    "voz_respiros": [
     {
      "en": 21.91,
-     "dura": 2
+     "dura": 2.0
     },
     {
      "en": 29.51,
@@ -17271,11 +17226,11 @@
     },
     {
      "en": 34.96,
-     "dura": 2
+     "dura": 2.0
     },
     {
      "en": 58.6,
-     "dura": 2
+     "dura": 2.0
     }
    ],
    "estado_musica": "presente → bajo en la mita y Guamán Poma → presente en el juicio de residencia"
@@ -17291,7 +17246,7 @@
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
-    "amb0_d": 0,
+    "amb0_d": 0.0,
     "amb0_h": 4.35,
     "amb1_d": 21.5,
     "amb1_h": 22.15,
@@ -17311,7 +17266,7 @@
     "amb9_d": 5.01,
     "amb9_h": 10.01,
     "amb10_d": 9.51,
-    "amb10_h": 22,
+    "amb10_h": 22.0,
     "amb11_d": 21.65,
     "amb11_h": 31.34,
     "amb12_d": 30.84,
@@ -17329,7 +17284,7 @@
     "amb18_d": 73.06,
     "amb18_h": 76.57,
     "amb19_d": 76.07,
-    "amb19_h": 81,
+    "amb19_h": 81.0,
     "amb20_d": 91.67,
     "amb20_h": 100.49,
     "amb21_d": 100.09,
@@ -18169,14 +18124,14 @@
       "anticipa": 0.012,
       "motivo": "viaje por el riel de 1565 a 1756: el salto se recorre",
       "x": 12462,
-      "y": 565,
+      "y": 565.0,
       "escala": 0.8
      },
      {
       "en": 4.25,
       "dura": 1.25,
       "x": 12462,
-      "y": 1644,
+      "y": 1644.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «DE LA MINA AL ALMACÉN DEL REY», que cobra vida (transición 1)"
@@ -18194,7 +18149,7 @@
       "en": 22.05,
       "dura": 1.25,
       "x": 13182,
-      "y": 1644,
+      "y": 1644.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «PASOS 1 Y 2 · MOLER Y MEZCLAR», que cobra vida (transición 1)"
@@ -18212,7 +18167,7 @@
       "en": 34.09,
       "dura": 1.25,
       "x": 13902,
-      "y": 1544,
+      "y": 1544.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «PASOS 3 Y 4 · EXPRIMIR Y CALENTAR», que cobra vida (transición 1)"
@@ -18230,7 +18185,7 @@
       "en": 56.51,
       "dura": 1.25,
       "x": 12462,
-      "y": 2094,
+      "y": 2094.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR», que cobra vida (transición 1)"
@@ -18266,7 +18221,7 @@
       "en": 92.07,
       "dura": 1.25,
       "x": 13482,
-      "y": 2424,
+      "y": 2424.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «A ESCONDIDAS, DE NOCHE», que cobra vida (transición 1)"
@@ -18284,7 +18239,7 @@
       "en": 100.49,
       "dura": 1.25,
       "x": 14202,
-      "y": 2424,
+      "y": 2424.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «UNA PLAYA, DE NOCHE», que cobra vida (transición 1)"
@@ -18302,7 +18257,7 @@
       "en": 123.23,
       "dura": 1.25,
       "x": 14202,
-      "y": 2864,
+      "y": 2864.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «LA ROCA QUE SOSTIENE LA MINA», que cobra vida (transición 1)"
@@ -19789,7 +19744,7 @@
       "alto": 191,
       "atenua": [
        [
-        0,
+        0.0,
         148.39
        ]
       ]
@@ -20144,7 +20099,7 @@
          ],
          "id": "fondo",
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -20249,14 +20204,14 @@
          "respaldo": true,
          "fija": true,
          "ref": "Q, P. 59; P. 84",
-         "refTam": 17,
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         }
        ],
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -20264,7 +20219,7 @@
          "dura": 3.9,
          "x": 6021,
          "y": 540,
-         "escala": 1,
+         "escala": 1.0,
          "peso": "solemne"
         }
        ]
@@ -20310,7 +20265,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -20490,7 +20445,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -20548,7 +20503,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -20569,7 +20524,7 @@
          "color": "#ffb347",
          "datos": {
           "chispas": 6,
-          "fuerza": 1
+          "fuerza": 1.0
          }
         },
         {
@@ -20725,7 +20680,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -20775,7 +20730,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -20796,7 +20751,7 @@
          "color": "#ffb347",
          "datos": {
           "chispas": 7,
-          "fuerza": 1
+          "fuerza": 1.0
          }
         },
         {
@@ -21077,7 +21032,7 @@
          "fuente": "imprenta",
          "respaldo": true,
          "ref": "Q, P. 92; P. 129, N. 2",
-         "refTam": 17,
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         },
         {
@@ -21099,7 +21054,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -21185,12 +21140,12 @@
          "apaga": [
           {
            "en": 0,
-           "nivel": 1,
+           "nivel": 1.0,
            "dura": 0.01
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -21287,14 +21242,14 @@
          "respaldo": true,
          "enfasis": "SIN QUINTO",
          "ref": "QUIROZ, P. 84; P. 92",
-         "refTam": 17,
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         }
        ],
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -21333,12 +21288,12 @@
          "apaga": [
           {
            "en": 0,
-           "nivel": 1,
+           "nivel": 1.0,
            "dura": 0.01
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -21358,13 +21313,13 @@
          "apaga": [
           {
            "en": 0,
-           "nivel": 1,
+           "nivel": 1.0,
            "dura": 0.01
           }
          ],
          "mascara": {
-          "y0": 56,
-          "y1": 88,
+          "y0": 56.0,
+          "y1": 88.0,
           "suave": 3
          },
          "ondula": {
@@ -21427,7 +21382,7 @@
          "en": 100.14,
          "entra": "izq",
          "z": 0.25,
-         "dura": 1,
+         "dura": 1.0,
          "sombra": false,
          "flota": {
           "amp": 2,
@@ -21492,7 +21447,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -21614,7 +21569,7 @@
       "x": 14832,
       "y": 2330,
       "ancho": 440,
-      "en": 112,
+      "en": 112.0,
       "titulo": "EL LIBRO DEL REY",
       "texto": [
        "QUINTO REAL: —",
@@ -21663,7 +21618,7 @@
          ],
          "z": -0.3,
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -21724,7 +21679,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -21765,13 +21720,13 @@
        "ano": 1560,
        "texto": "1560",
        "en": -1,
-       "sale": 0
+       "sale": 0.0
       },
       {
        "ano": 1702,
        "texto": "1702",
        "en": -1,
-       "sale": 0
+       "sale": 0.0
       }
      ],
      "cuentas": []
@@ -22457,51 +22412,51 @@
       "detras": false,
       "claves": [
        {
-        "en": 117,
-        "x": 15452,
-        "y": 2030,
+        "en": 117.0,
+        "x": 15452.0,
+        "y": 2030.0,
         "pose": "vuela-moneda",
         "alto": 130,
         "opacidad": 0
        },
        {
         "en": 117.02,
-        "dura": 1,
-        "x": 15132,
-        "y": 2420,
+        "dura": 1.0,
+        "x": 15132.0,
+        "y": 2420.0,
         "pose": "vuela-moneda",
         "opacidad": 1
        },
        {
         "en": 118.1,
-        "x": 15132,
-        "y": 2420,
+        "x": 15132.0,
+        "y": 2420.0,
         "pose": "deja-moneda"
        },
        {
         "en": 119.6,
-        "x": 15132,
-        "y": 2420,
+        "x": 15132.0,
+        "y": 2420.0,
         "pose": "ladeado"
        },
        {
         "en": 119.68,
-        "x": 15132,
-        "y": 2420,
+        "x": 15132.0,
+        "y": 2420.0,
         "pose": "despega"
        },
        {
         "en": 120.18,
         "dura": 1.3,
-        "x": 15532,
-        "y": 2070,
+        "x": 15532.0,
+        "y": 2070.0,
         "pose": "vuela"
        },
        {
         "en": 120.96,
         "dura": 0.52,
-        "x": 15532,
-        "y": 2070,
+        "x": 15532.0,
+        "y": 2070.0,
         "pose": "vuela",
         "opacidad": 0
        }
@@ -22986,8 +22941,8 @@
       "claves": [
        {
         "en": 116.89999999999999,
-        "x": 15712,
-        "y": 2460,
+        "x": 15712.0,
+        "y": 2460.0,
         "pose": "camina",
         "alto": 230,
         "opacidad": 0
@@ -22995,29 +22950,29 @@
        {
         "en": 116.94999999999999,
         "dura": 1.6,
-        "x": 15392,
-        "y": 2460,
+        "x": 15392.0,
+        "y": 2460.0,
         "pose": "camina",
         "opacidad": 1
        },
        {
         "en": 118.6,
-        "x": 15392,
-        "y": 2460,
+        "x": 15392.0,
+        "y": 2460.0,
         "pose": "reojo"
        },
        {
         "en": 119.38000000000001,
         "dura": 1.6,
-        "x": 15732,
-        "y": 2460,
+        "x": 15732.0,
+        "y": 2460.0,
         "pose": "camina"
        },
        {
         "en": 120.38000000000001,
         "dura": 0.6,
-        "x": 15732,
-        "y": 2460,
+        "x": 15732.0,
+        "y": 2460.0,
         "pose": "camina",
         "opacidad": 0
        }
@@ -23672,7 +23627,7 @@
       "nombre": "higgsfield/25-llama-prende",
       "volumen": 0.036,
       "de": "sonido",
-      "dura": 1
+      "dura": 1.0
      },
      {
       "en": 39.42,
@@ -23772,13 +23727,13 @@
     "musica": [
      {
       "archivo": "s05-m3a.mp3",
-      "nivel": 1,
-      "desde_s": 0,
+      "nivel": 1.0,
+      "desde_s": 0.0,
       "mezcla": "pista"
      },
      {
       "archivo": "s05-m3b.mp3",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_s": 101.6333,
       "mezcla": "pista"
      }
@@ -23833,7 +23788,7 @@
      },
      {
       "nombre": "higgsfield/01-viento-puna",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb8_d",
       "hasta_beat": "amb8_h"
      },
@@ -23851,7 +23806,7 @@
      },
      {
       "nombre": "higgsfield/09-ingenio-amalgamacion",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb11_d",
       "hasta_beat": "amb11_h"
      },
@@ -23863,13 +23818,13 @@
      },
      {
       "nombre": "higgsfield/09-ingenio-amalgamacion",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb13_d",
       "hasta_beat": "amb13_h"
      },
      {
       "nombre": "higgsfield/07-horno-desazogar",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb14_d",
       "hasta_beat": "amb14_h",
       "rampa_s": 0.4
@@ -23883,7 +23838,7 @@
      },
      {
       "nombre": "higgsfield/07-horno-desazogar",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb16_d",
       "hasta_beat": "amb16_h",
       "rampa_s": 0.4
@@ -23908,19 +23863,19 @@
      },
      {
       "nombre": "higgsfield/08-fuego-clandestino",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb20_d",
       "hasta_beat": "amb20_h"
      },
      {
       "nombre": "higgsfield/05-playa-noche",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb21_d",
       "hasta_beat": "amb21_h"
      },
      {
       "nombre": "higgsfield/06-interior-mina",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb22_d",
       "hasta_beat": "amb22_h"
      }
@@ -23937,7 +23892,7 @@
     },
     {
      "en": 36.04,
-     "dura": 3
+     "dura": 3.0
     },
     {
      "en": 63.57,
@@ -23945,11 +23900,11 @@
     },
     {
      "en": 89.56,
-     "dura": 5
+     "dura": 5.0
     },
     {
      "en": 100.1,
-     "dura": 3
+     "dura": 3.0
     }
    ],
    "estado_musica": "presente → protagonista en los respiros (chacona) → presente (tensión) → bajo en la playa y la roca → presente con «Entonces…»"
@@ -23959,7 +23914,7 @@
    "seccion": "Ulloa contra la red",
    "componente": "Riel",
    "duracion_s": 136.105,
-   "cola_s": 20,
+   "cola_s": 20.0,
    "intensidad": 5,
    "cambio": "de «llega el honesto y gana el juicio» a «al honesto lo acusan de lo mismo, y pierde»",
    "transicion_salida": "corte",
@@ -23967,7 +23922,7 @@
    "beats": {
     "sil_desde": 88.76,
     "sil_hasta": 91.11,
-    "amb0_d": 0,
+    "amb0_d": 0.0,
     "amb0_h": 88.76,
     "amb1_d": 91.11
    },
@@ -24833,7 +24788,7 @@
      },
      {
       "en": 27.7,
-      "dura": 1,
+      "dura": 1.0,
       "x": 15161,
       "y": 923,
       "escala": 0.803,
@@ -24851,7 +24806,7 @@
      },
      {
       "en": 45.02,
-      "dura": 1,
+      "dura": 1.0,
       "x": 16150,
       "y": 424,
       "escala": 1.011,
@@ -24860,7 +24815,7 @@
      },
      {
       "en": 51.53,
-      "dura": 1,
+      "dura": 1.0,
       "x": 15876,
       "y": 914,
       "escala": 0.82,
@@ -24926,7 +24881,7 @@
       "dura": 1.2,
       "x": 16340,
       "y": 430,
-      "escala": 1,
+      "escala": 1.0,
       "peso": "pesado",
       "motivo": "la carta sale de Panamá y va a Amat: los dos en el mismo cuadro"
      },
@@ -24977,7 +24932,7 @@
      },
      {
       "en": 131.26,
-      "dura": 1,
+      "dura": 1.0,
       "x": 17061,
       "y": 946,
       "escala": 0.765,
@@ -25014,7 +24969,7 @@
       },
       {
        "en": 27.7,
-       "dura": 1,
+       "dura": 1.0,
        "ano": 1760,
        "peso": "pesado"
       },
@@ -25026,13 +24981,13 @@
       },
       {
        "en": 45.02,
-       "dura": 1,
+       "dura": 1.0,
        "ano": 1760,
        "peso": "pesado"
       },
       {
        "en": 51.53,
-       "dura": 1,
+       "dura": 1.0,
        "ano": 1760,
        "peso": "pesado"
       },
@@ -25110,7 +25065,7 @@
       },
       {
        "en": 131.26,
-       "dura": 1,
+       "dura": 1.0,
        "ano": 1764,
        "peso": "pesado"
       }
@@ -27324,7 +27279,7 @@
       "x": 14650,
       "y": 845,
       "ancho": 250,
-      "en": 5,
+      "en": 5.0,
       "src": "compartido/imagenes/expediente/escenarios/carcel/reja.png",
       "z": 40,
       "prop": 0.57,
@@ -27667,14 +27622,14 @@
      {
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
-      "x": 16170,
+      "x": 16170.0,
       "y": 1286,
       "ancho": 400,
       "en": 63.33,
       "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
       "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
       "tam": 28,
-      "rot": -1,
+      "rot": -1.0,
       "filete": "#b3261e",
       "atenua": [
        [
@@ -27778,7 +27733,7 @@
       "x": 16680,
       "y": 1060,
       "ancho": 500,
-      "en": 96,
+      "en": 96.0,
       "texto": [
        "MADRID, JULIO DE 1764: ULLOA PASA A CUBA",
        "AL VIRREY: NO INTERFERIR CON SU PARTIDA"
@@ -27946,7 +27901,7 @@
        2227
       ],
       "z": 150,
-      "sale": 128
+      "sale": 128.0
      },
      {
       "id": "RECREA6B",
@@ -27961,7 +27916,7 @@
       ],
       "tam": 26,
       "z": 215,
-      "sale": 128
+      "sale": 128.0
      },
      {
       "id": "ALASTA",
@@ -28019,7 +27974,7 @@
        "ano": 1560,
        "texto": "1560",
        "en": -1,
-       "sale": 0
+       "sale": 0.0
       },
       {
        "ano": 1761,
@@ -28237,7 +28192,7 @@
         44.14
        ]
       ],
-      "curva": 0
+      "curva": 0.0
      },
      {
       "de": [
@@ -28388,11 +28343,11 @@
     "cruces": [
      {
       "en": 145.28,
-      "dura": 1
+      "dura": 1.0
      },
      {
       "en": 165.95,
-      "dura": 1,
+      "dura": 1.0,
       "desde": "der"
      }
     ],
@@ -28595,13 +28550,13 @@
     "musica": [
      {
       "archivo": "s06-m3a.mp3",
-      "nivel": 1,
-      "desde_s": 0,
+      "nivel": 1.0,
+      "desde_s": 0.0,
       "mezcla": "pista"
      },
      {
       "archivo": "s06-m3b.mp3",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_s": 91.1333,
       "mezcla": "pista"
      }
@@ -28628,11 +28583,11 @@
    "voz_respiros": [
     {
      "en": 23.34,
-     "dura": 3
+     "dura": 3.0
     },
     {
      "en": 60.93,
-     "dura": 5
+     "dura": 5.0
     }
    ],
    "estado_musica": "presente (tensión) → bajo/presente (golpe) → pico → silencio de 2,35 s (confirmado por Gerson el 2026-12-05) → bajo (ep2-recorrido)"
@@ -28642,13 +28597,13 @@
    "seccion": "la rebelión y la reforma",
    "componente": "Riel",
    "duracion_s": 92.83,
-   "cola_s": 6,
+   "cola_s": 6.0,
    "intensidad": 4,
    "cambio": "de «la Corona reforma» a «reforma después de una rebelión, y los nuevos funcionarios hacen lo mismo»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
-    "amb0_d": 0,
+    "amb0_d": 0.0,
     "amb0_h": 27.61,
     "amb1_d": 48.28,
     "amb1_h": 65.59,
@@ -29513,7 +29468,7 @@
       "en": 27.51,
       "dura": 1.25,
       "x": 18840,
-      "y": 884,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «EL CUZCO · 1780», que cobra vida (transición 1)"
@@ -29529,7 +29484,7 @@
      },
      {
       "en": 53.84,
-      "dura": 1,
+      "dura": 1.0,
       "x": 17715,
       "y": 1409,
       "escala": 1.1,
@@ -29549,7 +29504,7 @@
       "en": 65.49,
       "dura": 1.25,
       "x": 19510,
-      "y": 884,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «1784 · LO QUE SE ABOLIÓ», que cobra vida (transición 1)"
@@ -29608,7 +29563,7 @@
       },
       {
        "en": 53.84,
-       "dura": 1,
+       "dura": 1.0,
        "ano": 1780,
        "peso": "pesado"
       },
@@ -29827,7 +29782,7 @@
       ],
       "barra": {
        "en": 7.2,
-       "dura": 1
+       "dura": 1.0
       }
      },
      "h-rebelion-1780": {
@@ -32040,14 +31995,14 @@
      {
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
-      "x": 16170,
+      "x": 16170.0,
       "y": 1286,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
       "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
       "tam": 28,
-      "rot": -1,
+      "rot": -1.0,
       "filete": "#b3261e",
       "atenua": [
        [
@@ -32227,7 +32182,7 @@
       "alto": 186,
       "atenua": [
        [
-        0,
+        0.0,
         102.83
        ]
       ]
@@ -32268,7 +32223,7 @@
       "filete": "#7B2D18",
       "atenua": [
        [
-        0,
+        0.0,
         8.63
        ],
        [
@@ -32315,7 +32270,7 @@
       "selloAncho": 0.982,
       "atenua": [
        [
-        0,
+        0.0,
         8.63
        ],
        [
@@ -32427,7 +32382,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -32468,7 +32423,7 @@
          ],
          "z": -0.35,
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -32524,7 +32479,7 @@
          "fuente": "imprenta",
          "respaldo": true,
          "ref": "Q, P. 112",
-         "refTam": 17,
+         "refTam": 17.0,
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -32612,7 +32567,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -32734,7 +32689,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -32768,7 +32723,7 @@
          "respaldo": true,
          "ref": "Q, P. 114",
          "clase": "cifra",
-         "refTam": 23,
+         "refTam": 23.0,
          "respaldoAlfa": 0.86
         },
         {
@@ -32957,7 +32912,7 @@
          "enfasis": "DESPÓTICA",
          "ref": "Q, P. 117",
          "clase": "cita",
-         "refTam": 17,
+         "refTam": 17.0,
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -32985,7 +32940,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -33306,7 +33261,7 @@
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": 0
+      "curva": 0.0
      },
      {
       "de": [
@@ -33516,8 +33471,8 @@
     "musica": [
      {
       "archivo": "s07-m3.mp3",
-      "nivel": 1,
-      "desde_s": 0,
+      "nivel": 1.0,
+      "desde_s": 0.0,
       "mezcla": "pista"
      }
     ],
@@ -33556,7 +33511,7 @@
    "voz_respiros": [
     {
      "en": 50.66,
-     "dura": 3
+     "dura": 3.0
     }
    ],
    "estado_musica": "bajo (mar) → presente → protagonista → derrumbe (protagonista) → bajo con lo abolido"
@@ -33572,7 +33527,7 @@
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
-    "amb0_d": 0,
+    "amb0_d": 0.0,
     "amb0_h": 95.43,
     "amb1_d": 99.02,
     "amb2_d": 93.93,
@@ -34476,7 +34431,7 @@
      },
      {
       "en": 69.5,
-      "dura": 1,
+      "dura": 1.0,
       "x": 19550,
       "y": 1714,
       "escala": 1.25,
@@ -34494,7 +34449,7 @@
      },
      {
       "en": 86.24,
-      "dura": 1,
+      "dura": 1.0,
       "x": 20710,
       "y": 1740,
       "escala": 1.2,
@@ -34505,7 +34460,7 @@
       "en": 94.33,
       "dura": 1.25,
       "x": 20470,
-      "y": 884,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «HUANCAVELICA · 1786», que cobra vida (transición 1)"
@@ -34582,7 +34537,7 @@
       },
       {
        "en": 69.5,
-       "dura": 1,
+       "dura": 1.0,
        "ano": 1777,
        "peso": "pesado"
       },
@@ -34594,7 +34549,7 @@
       },
       {
        "en": 86.24,
-       "dura": 1,
+       "dura": 1.0,
        "ano": 1777,
        "peso": "pesado"
       },
@@ -34855,12 +34810,12 @@
       ]
      },
      "h-residencia-amat-1777": {
-      "en": 44,
+      "en": 44.0,
       "etiqueta": true,
       "foco": [
        [
-        44,
-        53
+        44.0,
+        53.0
        ]
       ]
      },
@@ -37056,14 +37011,14 @@
      {
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
-      "x": 16170,
+      "x": 16170.0,
       "y": 1286,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
       "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
       "tam": 28,
-      "rot": -1,
+      "rot": -1.0,
       "filete": "#b3261e",
       "atenua": [
        [
@@ -38076,14 +38031,14 @@
      {
       "id": "DEMANDAS_SOLES",
       "tipo": "tira",
-      "x": 19620,
+      "x": 19620.0,
       "y": 2018,
       "ancho": 400,
       "en": 43.39,
       "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
       "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
       "tam": 28,
-      "rot": 0,
+      "rot": 0.0,
       "atenua": [
        [
         69.5,
@@ -38272,12 +38227,12 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
          "en": 94.33,
-         "dura": 4,
+         "dura": 4.0,
          "x": 975,
          "y": 545,
          "escala": 1.04,
@@ -38341,13 +38296,13 @@
        "ano": 1780,
        "texto": "1780",
        "en": -1,
-       "sale": 0
+       "sale": 0.0
       },
       {
        "ano": 1781,
        "texto": "1781",
        "en": -1,
-       "sale": 0
+       "sale": 0.0
       }
      ],
      "cuentas": []
@@ -38355,7 +38310,7 @@
     "luz": [
      {
       "id": "GUIRIOR",
-      "en": 15,
+      "en": 15.0,
       "sale": 22.88
      },
      {
@@ -38566,7 +38521,7 @@
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": 0
+      "curva": 0.0
      },
      {
       "de": [
@@ -39180,7 +39135,7 @@
         "pose": "tapa-ojos"
        },
        {
-        "en": 74,
+        "en": 74.0,
         "x": 19390,
         "y": 1910,
         "pose": "espia"
@@ -39707,11 +39662,11 @@
     "cruces": [
      {
       "en": 50.52,
-      "dura": 1
+      "dura": 1.0
      },
      {
       "en": 68.9,
-      "dura": 1,
+      "dura": 1.0,
       "desde": "der"
      }
     ],
@@ -39864,7 +39819,7 @@
      {
       "en": 96.3,
       "nombre": "higgsfield/45-derrumbe-1786",
-      "volumen": 1,
+      "volumen": 1.0,
       "de": "sonido"
      },
      {
@@ -40019,13 +39974,13 @@
     "musica": [
      {
       "archivo": "s08-m3a.mp3",
-      "nivel": 1,
-      "desde_s": 0,
+      "nivel": 1.0,
+      "desde_s": 0.0,
       "mezcla": "pista"
      },
      {
       "archivo": "s08-m3b.mp3",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_s": 118.8667,
       "mezcla": "pista"
      }
@@ -40062,7 +40017,7 @@
     },
     {
      "en": 68.419,
-     "dura": 2
+     "dura": 2.0
     },
     {
      "en": 73.509,
@@ -40082,7 +40037,7 @@
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
-    "amb0_d": 0
+    "amb0_d": 0.0
    },
    "intencion": "una sola pila que no cambia de tamaño, puesta al lado de dos cosas de tamaño muy distinto: la cámara se abre cuando cambia la vara de medir",
    "props": {
@@ -40921,7 +40876,7 @@
       "en": 5.03,
       "dura": 1.25,
       "x": 21990,
-      "y": 1724,
+      "y": 1724.0,
       "escala": 2.623,
       "peso": "pesado",
       "motivo": "entra en la foto «LA CUENTA · 1750-1819», que cobra vida (transición 1)"
@@ -43357,14 +43312,14 @@
      {
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
-      "x": 16170,
+      "x": 16170.0,
       "y": 1286,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
       "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
       "tam": 28,
-      "rot": -1,
+      "rot": -1.0,
       "filete": "#b3261e",
       "atenua": [
        [
@@ -44228,14 +44183,14 @@
      {
       "id": "DEMANDAS_SOLES",
       "tipo": "tira",
-      "x": 19620,
+      "x": 19620.0,
       "y": 2018,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
       "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
       "tam": 28,
-      "rot": 0,
+      "rot": 0.0,
       "atenua": [
        [
         0.05,
@@ -44431,7 +44386,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.97,
           "saturacion": 0.86,
           "tono": -4,
@@ -44524,7 +44479,7 @@
            "dura": 1.8,
            "x": 470,
            "y": 808.5,
-           "escala": 1,
+           "escala": 1.0,
            "peso": "solemne"
           }
          ],
@@ -44618,8 +44573,8 @@
            "en": 60.56,
            "dura": 1.8,
            "x": 250,
-           "y": 787,
-           "escala": 1,
+           "y": 787.0,
+           "escala": 1.0,
            "peso": "solemne"
           }
          ],
@@ -44627,8 +44582,8 @@
           {
            "tipo": "imagen",
            "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/arca-caja-real.png",
-           "x": 93,
-           "y": 93,
+           "x": 93.0,
+           "y": 93.0,
            "w": 115,
            "en": 44.08,
            "entra": "cae",
@@ -44884,7 +44839,7 @@
         {
          "tipo": "caja",
          "x": 1320,
-         "y": 530,
+         "y": 530.0,
          "w": 700,
          "h": 700,
          "color": "#4f5a42",
@@ -45049,7 +45004,7 @@
          "x": 250,
          "y": 474,
          "w": 236,
-         "en": 75,
+         "en": 75.0,
          "size": 34,
          "color": "papel",
          "fuente": "titulo",
@@ -45598,7 +45553,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": []
       }
@@ -45625,13 +45580,13 @@
        "ano": 1784,
        "texto": "1784",
        "en": -1,
-       "sale": 0
+       "sale": 0.0
       },
       {
        "ano": 1781,
        "texto": "1781",
        "en": -1,
-       "sale": 0
+       "sale": 0.0
       }
      ],
      "cuentas": []
@@ -45824,7 +45779,7 @@
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": 0
+      "curva": 0.0
      },
      {
       "de": [
@@ -45984,8 +45939,8 @@
     "musica": [
      {
       "archivo": "s09-m3.mp3",
-      "nivel": 1,
-      "desde_s": 0,
+      "nivel": 1.0,
+      "desde_s": 0.0,
       "mezcla": "pista"
      }
     ],
@@ -46000,7 +45955,7 @@
    "voz_respiros": [
     {
      "en": 86.78,
-     "dura": 2
+     "dura": 2.0
     }
    ],
    "estado_musica": "bajo → presente"
@@ -46010,13 +45965,13 @@
    "seccion": "lo que hereda la república",
    "componente": "Riel",
    "duracion_s": 118.23,
-   "cola_s": 9,
+   "cola_s": 9.0,
    "intensidad": 1,
    "cambio": "de «se acaba la colonia» a «el sistema pasa a la república, y la plata sigue saliendo»",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
-    "amb0_d": 0,
+    "amb0_d": 0.0,
     "amb0_h": 77.13,
     "amb1_d": 90.58,
     "amb1_h": 108.83,
@@ -46952,7 +46907,7 @@
       "en": 77.03,
       "dura": 1.25,
       "x": 25770,
-      "y": 884,
+      "y": 884.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «LONDRES · 1826», que cobra vida (transición 1)"
@@ -46979,7 +46934,7 @@
       "en": 107.73,
       "dura": 1.25,
       "x": 25235,
-      "y": 1524,
+      "y": 1524.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «LA MISMA PLAYA · 1825», que cobra vida (transición 1)"
@@ -49553,14 +49508,14 @@
      {
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
-      "x": 16170,
+      "x": 16170.0,
       "y": 1286,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
       "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
       "tam": 28,
-      "rot": -1,
+      "rot": -1.0,
       "filete": "#b3261e",
       "atenua": [
        [
@@ -50424,14 +50379,14 @@
      {
       "id": "DEMANDAS_SOLES",
       "tipo": "tira",
-      "x": 19620,
+      "x": 19620.0,
       "y": 2018,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
       "ref": "* EQUIVALENCIA APROXIMADA, POR SUELDOS · CÁLCULO NUESTRO",
       "tam": 28,
-      "rot": 0,
+      "rot": 0.0,
       "atenua": [
        [
         -1,
@@ -51118,7 +51073,7 @@
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -51143,8 +51098,8 @@
           }
          ],
          "mascara": {
-          "y0": 50,
-          "y1": 72,
+          "y0": 50.0,
+          "y1": 72.0,
           "suave": 3
          },
          "ondula": {
@@ -51235,14 +51190,14 @@
          "fuente": "imprenta",
          "respaldo": true,
          "ref": "Q, P. 61 Y N. 3",
-         "refTam": 17,
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         }
        ],
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -51339,12 +51294,12 @@
          "apaga": [
           {
            "en": 0,
-           "nivel": 1,
+           "nivel": 1.0,
            "dura": 0.01
           }
          ],
          "ajuste": {
-          "brillo": 1,
+          "brillo": 1.0,
           "contraste": 0.92,
           "saturacion": 0.85,
           "tono": 0,
@@ -51364,13 +51319,13 @@
          "apaga": [
           {
            "en": 0,
-           "nivel": 1,
+           "nivel": 1.0,
            "dura": 0.01
           }
          ],
          "mascara": {
-          "y0": 56,
-          "y1": 88,
+          "y0": 56.0,
+          "y1": 88.0,
           "suave": 3
          },
          "ondula": {
@@ -51442,7 +51397,7 @@
          "en": 107.48,
          "entra": "izq",
          "z": 0.25,
-         "dura": 1,
+         "dura": 1.0,
          "sombra": false,
          "flota": {
           "amp": 2,
@@ -51493,7 +51448,7 @@
        "inicio": {
         "x": 960,
         "y": 540,
-        "escala": 1
+        "escala": 1.0
        },
        "camara": [
         {
@@ -51756,7 +51711,7 @@
       "en": -1,
       "lado": -1,
       "foco": [],
-      "curva": 0
+      "curva": 0.0
      },
      {
       "de": [
@@ -53614,13 +53569,13 @@
     "musica": [
      {
       "archivo": "s10-m3a.mp3",
-      "nivel": 1,
-      "desde_s": 0,
+      "nivel": 1.0,
+      "desde_s": 0.0,
       "mezcla": "pista"
      },
      {
       "archivo": "s10-m3b.mp3",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_s": 103.5,
       "mezcla": "pista"
      }
@@ -53640,13 +53595,13 @@
      },
      {
       "nombre": "higgsfield/12-imprenta-londres-b",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb2_d",
       "hasta_beat": "amb2_h"
      },
      {
       "nombre": "higgsfield/05-playa-noche",
-      "nivel": 1,
+      "nivel": 1.0,
       "desde_beat": "amb3_d",
       "hasta_beat": "amb3_h",
       "rampa_s": 1.5
@@ -53660,7 +53615,7 @@
     },
     {
      "en": 102.14,
-     "dura": 2
+     "dura": 2.0
     },
     {
      "en": 108.79,
