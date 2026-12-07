@@ -34,8 +34,14 @@ La página arma las pistas con los momentos medidos (una caja sigue a la del mom
 tipo y nombre, y se queda con la más cercana). Los rombos grises son los keyframes medidos: solo los momentos donde
 el movimiento cambia; una deriva lenta en línea recta no deja rombos. Entre dos keyframes, la pieza va en línea recta.
 
-- Mover, estirar o alinear una pieza deja un keyframe de Gerson (rombo naranja) en el segundo del cabezal. La pieza
-  va de su keyframe anterior a este y de este al siguiente; fuera de ese tramo sigue lo medido. No se congela.
+- Mover, estirar o alinear una pieza deja un keyframe de Gerson (rombo naranja) en el segundo del cabezal. Desde el
+  primer keyframe de Gerson, el recorrido de esa pieza es solo suyo (los rombos grises se apagan): desde la entrada está
+  donde puso el primero, va en línea recta de uno al siguiente y después del último se queda quieta hasta la salida. Es
+  lo mismo que hace `aplicar_pistas.mjs` en el video, así que la página y la previa coinciden. Tocar la punta izquierda
+  de la barra lleva al primer fotograma en que la pieza se ve (la entrada medida puede caer entre dos fotogramas) y la
+  derecha, al último.
+- La regla marca los segundos con números grandes y tira una línea vertical por cada marca sobre todas las pistas,
+  como cuadrícula.
 - Las pistas van agrupadas por capa (textos, dibujos, imágenes); cada capa se pliega con su flecha y, plegada, muestra
   un resumen de sus barras. La página recuerda qué capas dejaste plegadas.
 - Arriba va la regla del tiempo con su cabezal: tocarla o arrastrarla mueve el cabezal, al fotograma. El zoom (barra,
