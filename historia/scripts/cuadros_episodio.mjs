@@ -21,7 +21,17 @@ if (!process.argv.includes('--reusar') || !fs.existsSync(path.join(paquete, 'ind
   const ap = `videos/${id}/imagenes/aplanadas`;
   if (fs.existsSync(path.join('public', ap))) fs.cpSync(path.join('public', ap), path.join(paquete, 'public', ap), { recursive: true });
 }
-const navegador = await openBrowser('chrome');
+// el navegador: el de Remotion si ya lo bajó; si no, el que trae la nube de Claude (como revision/previa.mjs)
+const chromeNube = (() => {
+  const base = '/opt/pw-browsers';
+  if (!fs.existsSync(base)) return null;
+  for (const d of fs.readdirSync(base).filter((x) => x.startsWith('chromium_headless_shell')).sort().reverse()) {
+    const f = path.join(base, d, 'chrome-headless-shell-linux64', 'chrome-headless-shell');
+    if (fs.existsSync(f)) return f;
+  }
+  return null;
+})();
+const navegador = await openBrowser('chrome', chromeNube ? { browserExecutable: chromeNube } : {});
 const paso = Math.round(Number(cada) * video.fps);
 let f0 = 0;
 for (const e of video.escenas) {

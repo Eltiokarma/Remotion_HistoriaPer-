@@ -21,7 +21,17 @@ for (const e of video.escenas) {
   delete p.encima;
 }
 const serveUrl = await bundle({ entryPoint: path.resolve('src/index.ts'), publicDir: path.resolve('public'), outDir: path.resolve('out/.paquete-cuadros'), enableCaching: true });
-const navegador = await openBrowser('chrome');
+// el navegador: el de Remotion si ya lo bajó; si no, el que trae la nube de Claude (como revision/previa.mjs)
+const chromeNube = (() => {
+  const base = '/opt/pw-browsers';
+  if (!fs.existsSync(base)) return null;
+  for (const d of fs.readdirSync(base).filter((x) => x.startsWith('chromium_headless_shell')).sort().reverse()) {
+    const f = path.join(base, d, 'chrome-headless-shell-linux64', 'chrome-headless-shell');
+    if (fs.existsSync(f)) return f;
+  }
+  return null;
+})();
+const navegador = await openBrowser('chrome', chromeNube ? { browserExecutable: chromeNube } : {});
 for (const t of tareas) {
   // la cámara, quieta y dentro de la ventana (aunque en la escena no llegue a entrar): marco de 14 px a los lados y 46 abajo
   const esc = video.escenas.find((e) => e.id === t.escena);
