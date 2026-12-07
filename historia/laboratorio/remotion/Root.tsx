@@ -24,13 +24,15 @@ import { MuestraRespiro, TOTAL_19A } from '../muestras/19-mascotas-en-el-video/M
 import { MuestraLineaDeTiempo, TOTAL_20 } from '../muestras/20-linea-de-tiempo/Muestra';
 import { MuestraLineaDeTiempoB, TOTAL_20B } from '../muestras/20-linea-de-tiempo/MuestraB';
 import { muestra21, VARIANTES_21 } from '../muestras/21-fondos-vivos/Muestra';
+import { MuestraCuenta, TOTAL_22 } from '../muestras/22-cuenta-150/Muestra';
 import { ALTO, ANCHO, DURACION, FPS } from './comun';
 
 /**
  * Las muestras del laboratorio: 5 s exactos, 1920 × 1080, 30 fps. Excepción declarada (con motivo, en su INFORME):
  * el corcho (8 s), las actas (12–14 s y 8 s) y los dos corchos nuevos (6 s) de la muestra 18 necesitan tiempo para ir y volver y para leer (DIRECCION_EXPEDIENTE §12);
  * las dos de la 19 duran 15 s porque Gerson pidió ver las mascotas dentro de un tramo de video de ese largo (§14);
- * la 20 dura 62,5 s: es un tramo real del Ep. 1 con su voz, pedido así en DIRECCION_EXPEDIENTE §18 (paso 2a).
+ * la 20 dura 62,5 s: es un tramo real del Ep. 1 con su voz, pedido así en DIRECCION_EXPEDIENTE §18 (paso 2a);
+ * la 22 dura 12 s: el tramo real de la voz de la cuenta del interino (Ep. 1, ESC 0, 45,0–57,0), con su pausa de 1,4 s.
  */
 const MUESTRAS: { id: string; componente: React.FC; frames?: number }[] = [
   { id: 'lab-02-cordillera-tinta', componente: CordilleraTinta },
@@ -63,6 +65,8 @@ const MUESTRAS: { id: string; componente: React.FC; frames?: number }[] = [
   { id: 'lab-20b-linea-de-tiempo', componente: MuestraLineaDeTiempoB, frames: TOTAL_20B },
   // la 21: una composición por variante (fondos vivos, cifras hechas cantidad, mascotas con ciclo, mapa y cierre)
   ...VARIANTES_21.map((v) => ({ id: `lab-21${v}`, componente: muestra21(v) })),
+  // la 22: la cuenta del interino (Ep. 1, ESC 0) con su proporción verdadera; 12 s porque es el tramo real de la voz (45,0–57,0)
+  { id: 'lab-22-cuenta-150', componente: MuestraCuenta, frames: TOTAL_22 },
 ];
 
 /** Cada muestra lleva la misma precarga de texturas que los episodios (VideoLargo). */
