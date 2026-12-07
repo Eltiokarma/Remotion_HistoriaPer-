@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **111** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **112** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -108,6 +108,7 @@ gantt
   Ep. 1 · Apuntes de Gerson sobre los dos primeros minutos (G1–G13) :done, e1revisiongerson20261205, 2026-12-05, 1d
   Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie :done, e1revisiongerson20261205hi, 2026-12-05, 1d
   Ep. 1 · Alineación visual de 0 00 a 2 00 con el skill de alineación :done, e1alineacion0000020020261207, 2026-12-07, 1d
+  Ep. 1 · Alineación visual de 2 03 a 21 35 (ESC 1 a 8 y 10) :done, e1alineacion0203213520261207, 2026-12-07, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -672,6 +673,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-07
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [005-la-plata-y-el-mercurio/alineacion_0000-0200_2026-12-07.md](historia/videos/005-la-plata-y-el-mercurio/alineacion_0000-0200_2026-12-07.md) · [005-la-plata-y-el-mercurio/alineacion_0000-0200_antes_despues.jpg](historia/videos/005-la-plata-y-el-mercurio/alineacion_0000-0200_antes_despues.jpg) · [expediente/MapaPapel.tsx](historia/src/components/expediente/MapaPapel.tsx)
+- [x] **Ep. 1 · Alineación visual de 2:03 a 21:35 (ESC 1 a 8 y 10)** `e1-alineacion-0203-2135-2026-12-07` — ✅ hecho
+  - Entregable: Cuadros cada 3 s antes y después, sin render; «casi alineadas» de 59 a 10 corridas, piezas pedidas en su sitio final del motor; la ESC 9 queda para después de su auditoría; fuera de zona empeora en la ESC 6 (pendiente)
+  - Depende de: `e1-alineacion-0000-0200-2026-12-07`
+  - Prevista: — · Real: 2026-12-07
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [005-la-plata-y-el-mercurio/alineacion_0203-2135_2026-12-07.md](historia/videos/005-la-plata-y-el-mercurio/alineacion_0203-2135_2026-12-07.md) · [scripts/composicion_comprueba.py](historia/scripts/composicion_comprueba.py)
 
 ### Episodio 0·3 · La deuda defraudada
 
