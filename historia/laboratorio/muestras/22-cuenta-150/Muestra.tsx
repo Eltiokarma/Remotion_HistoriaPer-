@@ -197,10 +197,10 @@ export const MuestraCuenta: React.FC = () => {
           ))}
 
         {/* el rótulo del muro: entra con la cifra (la voz la dice; la pantalla la escribe exacta y con su fuente) */}
-        <Texto x={X0} y={300} t={t} en={A.treinta - 0.1} size={32}>
+        <Texto x={X0} y={296} t={t} en={A.treinta - 0.1} size={32}>
           EL INTERINO: MÁS DE <Cifra>30 000</Cifra> PESOS AL AÑO
         </Texto>
-        <Texto x={X0} y={334} t={t} en={A.treinta + 0.1} size={20} color={OCRE} familia={fuente.mono}>
+        <Texto x={X0} y={338} t={t} en={A.treinta + 0.1} size={26} color={OCRE} familia={fuente.mono}>
           SEGÚN ULLOA (QUIROZ, P. 85)
         </Texto>
 

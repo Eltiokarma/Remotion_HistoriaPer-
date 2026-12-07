@@ -64,7 +64,7 @@ Sonido en los golpes (`Sfx`): monedas al subir el muro y al caer la paga, metal 
 ## Qué salió mal y se corrigió
 
 - La imprenta del canal (IM Fell) solo tiene números antiguos: `30 000` se leía «3o ooo» y `200`, «2oo». Las cifras van en
-  EB Garamond con números de caja alta (`Cifra`). **El episodio tiene el mismo defecto** (auditoría, hallazgo 6).
+  EB Garamond con números de caja alta (`Cifra`). (En el episodio no pasa: sus rótulos de barra ya salen con números modernos.)
 - El subrayado rojo caía bajo «DE 15»: se midió el ancho real con fontTools («MÁS DE » = 278,7 px y «150» = 99,7 px a
   72 px en Playfair) y se ancló ahí.
 - La fila de arriba del muro caía desde 60 px y cruzaba `SEGÚN ULLOA`: la caída pasó a 24 px.
