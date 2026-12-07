@@ -4,6 +4,8 @@
 // No baja imágenes: las que no están en disco se sirven como un cuadro gris, así que el alto de una imagen
 // sin «h» puede no ser el real (queda marcado con aprox).
 // Uso (desde historia/): node revision/cajas.mjs [episodio...]   → revision/salida/cajas.json
+//   Solo unas escenas: node revision/cajas.mjs 005-la-plata-y-el-mercurio:s00,s03 (unos 20 s por escena en vez de minutos
+//   por episodio); las demás escenas conservan su medida anterior.
 import { bundle } from "@remotion/bundler";
 import { NoReactInternals } from "remotion/no-react";
 import { createRequire } from "node:module";
@@ -16,7 +18,8 @@ import { deflateSync } from "node:zlib";
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const HISTORIA = join(AQUI, "..");
 const SALIDA = join(AQUI, "salida");
-const pedidos = process.argv.slice(2);
+// «episodio» o «episodio:s00,s03»: el episodio por el comienzo de su carpeta y, si se dan, solo esas escenas.
+const pedidos = process.argv.slice(2).map((a) => { const [ep, esc] = a.split(":"); return { ep, escenas: esc ? esc.split(",").filter(Boolean) : null }; });
 // Cada cuántos segundos se mide la escena, además de la mitad de cada frase (CAJAS_PASO=0.5 para más detalle).
 const PASO = Math.max(0.25, Number(process.env.CAJAS_PASO) || 1);
 // Playwright: el del proyecto si está instalado; si no, el global (en la nube de Claude viene preinstalado).
@@ -103,14 +106,17 @@ const listo = () => page.waitForFunction(() => window.remotion_renderReady === t
 const previo = existsSync(join(SALIDA, "cajas.json")) ? JSON.parse(readFileSync(join(SALIDA, "cajas.json"), "utf8")) : {};
 const res = { ...previo };
 for (const id of readdirSync(join(HISTORIA, "videos")).sort()) {
-  if (!/^\d{3}-/.test(id) || (pedidos.length && !pedidos.some((p) => id.startsWith(p)))) continue;
+  const pedido = pedidos.find((p) => id.startsWith(p.ep));
+  if (!/^\d{3}-/.test(id) || (pedidos.length && !pedido)) continue;
+  const soloEstas = pedido?.escenas;
   const fe = join(HISTORIA, "videos", id, "escenas.json");
   if (!existsSync(fe)) continue;
   const escenas = JSON.parse(readFileSync(fe, "utf8")).escenas;
   const ft = join(HISTORIA, "videos", id, "narracion_tiempos.json");
   const tiempos = existsSync(ft) ? JSON.parse(readFileSync(ft, "utf8")) : {};
-  res[id] = {};
+  res[id] = soloEstas ? { ...(previo[id] || {}) } : {};
   for (const e of escenas) {
+    if (soloEstas && !soloEstas.includes(e.id)) continue;
     const comp = `v${id}-${e.id}`;
     try {
       await page.goto("http://cajas.local/index.html");
