@@ -141,13 +141,17 @@ function bajar() {
     if (fs.existsSync(abs) && huella(abs) === info.sha256) continue;
     fs.mkdirSync(path.dirname(abs), { recursive: true });
     curl(['-o', abs, `${API}/${encodeURI(rel)}`]);
-    // R2 tiene otra versión que la del manifiesto (se subió sin commitear el manifiesto): se queda la de R2, se avisa y se
-    // sigue (Gerson, 2026-12-07); el arreglo es correr «subir» donde está el original y commitear el manifiesto
-    if (huella(abs) !== info.sha256) { distintos.push(rel); continue; }
+    // R2 manda: las imágenes se generan en Higgsfield y se suben directo a R2, sin otro original (Gerson, 2026-12-07). Si
+    // R2 tiene otra versión, el manifiesto quedó viejo: se le pone la huella de R2 y hay que commitearlo.
+    const sha = huella(abs);
+    if (sha !== info.sha256) { m.archivos[rel] = { ...info, sha256: sha, bytes: fs.statSync(abs).size, corregido: new Date().toISOString().slice(0, 10) }; distintos.push(rel); continue; }
     n++;
     console.log(`↓ ${rel}`);
   }
-  if (distintos.length) console.log(`⚠ En R2 hay otra versión que la del manifiesto (quedó la de R2):\n  ${distintos.join('\n  ')}`);
+  if (distintos.length) {
+    guardarManifiesto(m);
+    console.log(`El manifiesto tenía la huella vieja de ${distintos.length} archivos; ahora tiene la de R2. Hay que commitear recursos/manifiesto.json:\n  ${distintos.join('\n  ')}`);
+  }
   console.log(`Bajados ${n}. ${i > 0 ? `Lo que usa ${process.argv[i + 1]} está en disco.` : 'Todo lo del manifiesto está en disco.'}`);
 }
 
