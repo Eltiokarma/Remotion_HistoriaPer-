@@ -145,7 +145,9 @@ for _c in cue:
         _c["x"] = 405
         if _c.get("tipo") == "texto":
             _c["w"], _c["alinea"], _c["x"], _c["respaldo"] = 710, "izquierda", 455, True
-            _c["texto"] = [s.replace("30 000 ÷ 200", "30 000 ENTRE 200") for s in _c["texto"]]   # el «÷» de la imprenta se lee como guion a tamaño de pantalla      # «MÁS DE 150 VECES / CÁLCULO NUESTRO: 30 000 ÷ 200»: dos líneas, no tres; mismo borde izquierdo que la placa (100); más ancha que ella en ≥ 98 px, para que sus ejes no «casi» coincidan
+            # alineación (2026-12-07): «CÁLCULO NUESTRO: 30 000 ENTRE 200» no cabía en 710 px y el «200» caía solo en una tercera línea; ensanchar la cartela
+            # empujaba las barras y su rótulo se salía del cuadro. «CÁLCULO NUESTRO» es la fuente del número: pasa a la referencia de la esquina (§24.8)
+            _c["texto"], _c["ref"], _c["refTam"] = ["MÁS DE 150 VECES", "30 000 ENTRE 200"], "CÁLCULO NUESTRO", 17   # el «÷» de la imprenta se lee como guion a tamaño de pantalla      # «MÁS DE 150 VECES / CÁLCULO NUESTRO: 30 000 ÷ 200»: dos líneas, no tres; mismo borde izquierdo que la placa (100); más ancha que ella en ≥ 98 px, para que sus ejes no «casi» coincidan
     elif _c.get("tipo") == "barra":
         _c["x"], _c["w"] = 1290, 900      # borde izquierdo en 840 (≥ 24 px de la cartela del «150»); las dos barras conservan su proporción
     elif "obj-09-folio-sencillo" in _c.get("src", ""):
@@ -214,12 +216,16 @@ for _x in S.sfx:
 # H2: lo que el libro sí cuenta, y responde «hasta qué nivel»: las más altas autoridades recibían barras de plata de regalo. Una ventana: la plata sube de abajo hacia ellas.
 t_si, t_alt, t_reg, t_bar, t_san = S.A("Sí cuenta por qué"), S.A("las más altas autoridades"), S.A("de regalo"), S.A("barras de plata"), S.A("el día de su santo")
 RG = [c for c in base(EP.lugar("s01", 1))]
-RG += [capa_img(SIL["virrey"], 1380, 470, 250, t_alt, entra="crece", peso="ligero", dura=0.45), capa_img(SIL["juez"], 1690, 470, 250, t_alt + 0.25, entra="crece", peso="ligero", dura=0.45),
-       Tx("LAS MÁS ALTAS AUTORIDADES", 1535, 280, t_alt + 0.1, 40, w=900, respaldoAlfa=0.86),
-       {"tipo": "flecha", "puntos": [[500, 800], [760, 700], [1020, 600]], "color": "#f3d58a", "grosor": 7, "punta": True, "en": round(t_reg, 2), "dura": 1.0, "peso": "pesado"},
-       capa_img(rec(RC + "cajon-barras-plata.png"), 400, 860, 380, t_reg, entra="cae", mueve=[{"en": round(t_bar + 0.4, 2), "dura": 2.8, "x": 1130, "y": 620, "peso": "solemne"}]),
-       Tx("REGALO: BARRAS DE PLATA", 400, 1000, t_bar, 36, w=700, respaldoAlfa=0.86),
-       Tx("EL DÍA DE SU SANTO", 1130, 850, t_san, 36, w=700, respaldoAlfa=0.86),
+# alineación (2026-12-07): el par de autoridades se corre 50 px a la izquierda para que su título (centrado en el eje del par) no pase del margen 1824; el cajón
+# llega a x = 940 (antes 1130 pisaba el medallón del virrey) y sus dos rótulos van apilados debajo, en el mismo eje: el de las barras dejaba de estar al pie del
+# cajón cuando este se iba y quedaba solo en la esquina, bajo el borde de 1040
+X_VIR, X_JUEZ, X_CAJ = 1330, 1640, 940
+RG += [capa_img(SIL["virrey"], X_VIR, 470, 250, t_alt, entra="crece", peso="ligero", dura=0.45), capa_img(SIL["juez"], X_JUEZ, 470, 250, t_alt + 0.25, entra="crece", peso="ligero", dura=0.45),
+       Tx("LAS MÁS ALTAS AUTORIDADES", (X_VIR + X_JUEZ) / 2, 280, t_alt + 0.1, 40, w=900, respaldoAlfa=0.86),
+       {"tipo": "flecha", "puntos": [[500, 800], [700, 710], [900, 630]], "color": "#f3d58a", "grosor": 7, "punta": True, "en": round(t_reg, 2), "dura": 1.0, "peso": "pesado"},
+       capa_img(rec(RC + "cajon-barras-plata.png"), 400, 860, 380, t_reg, entra="cae", mueve=[{"en": round(t_bar + 0.4, 2), "dura": 2.8, "x": X_CAJ, "y": 600, "peso": "solemne"}]),
+       Tx("REGALO: BARRAS DE PLATA", X_CAJ, 830, t_bar, 36, w=700, respaldoAlfa=0.86),
+       Tx("EL DÍA DE SU SANTO", X_CAJ, 895, t_san, 36, w=700, respaldoAlfa=0.86),
        Tx("Q, P. 85", 1700, 1000, t_alt + 0.5, 24, color="ocre", fuente="mono", w=300, respaldo=False)]
 S.ventana("V_REGALOS", 1758, -150, "REGALOS A LAS ALTAS AUTORIDADES", RG, "Sí cuenta por qué", round(S.F("el día de su santo") + 1.6, 2), rot="1755-1758")
 # (antes «1750 · LOS REGALOS DE PLATA»: el año 1750 no está en el guion ni en fuentes.md para los regalos; Q, p. 85 los cuenta en el gobierno de Vega)

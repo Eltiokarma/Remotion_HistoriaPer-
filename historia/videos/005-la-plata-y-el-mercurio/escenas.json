@@ -1403,7 +1403,7 @@
          "tipo": "texto",
          "texto": [
           "MÁS DE 150 VECES",
-          "CÁLCULO NUESTRO: 30 000 ENTRE 200"
+          "30 000 ENTRE 200"
          ],
          "x": 455,
          "y": 800,
@@ -1414,6 +1414,8 @@
          "fuente": "imprenta",
          "alinea": "izquierda",
          "respaldo": true,
+         "ref": "CÁLCULO NUESTRO",
+         "refTam": 17.0,
          "clase": "cifra",
          "respaldoAlfa": 0.86
         },
@@ -1696,7 +1698,7 @@
         {
          "tipo": "imagen",
          "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-virrey.png",
-         "x": 1380,
+         "x": 1330,
          "y": 470,
          "w": 250,
          "en": 92.24,
@@ -1708,7 +1710,7 @@
         {
          "tipo": "imagen",
          "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/medallon-silueta-juez.png",
-         "x": 1690,
+         "x": 1640,
          "y": 470,
          "w": 250,
          "en": 92.49,
@@ -1720,7 +1722,7 @@
         {
          "tipo": "texto",
          "texto": "LAS MÁS ALTAS AUTORIDADES",
-         "x": 1535,
+         "x": 1485.0,
          "y": 280,
          "w": 589,
          "en": 92.34,
@@ -1740,12 +1742,12 @@
            800
           ],
           [
-           760,
-           700
+           700,
+           710
           ],
           [
-           1020,
-           600
+           900,
+           630
           ]
          ],
          "color": "#f3d58a",
@@ -1768,8 +1770,8 @@
           {
            "en": 95.5,
            "dura": 2.8,
-           "x": 1130,
-           "y": 620,
+           "x": 940,
+           "y": 600,
            "peso": "solemne"
           }
          ]
@@ -1777,8 +1779,8 @@
         {
          "tipo": "texto",
          "texto": "REGALO: BARRAS DE PLATA",
-         "x": 400,
-         "y": 1000,
+         "x": 940,
+         "y": 830,
          "w": 540,
          "en": 95.1,
          "size": 34,
@@ -1790,8 +1792,8 @@
         {
          "tipo": "texto",
          "texto": "EL DÍA DE SU SANTO",
-         "x": 1130,
-         "y": 850,
+         "x": 940,
+         "y": 935,
          "w": 416,
          "en": 95.98,
          "size": 34,
