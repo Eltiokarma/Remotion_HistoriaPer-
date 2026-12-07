@@ -66,6 +66,12 @@ Una nota guardada queda con `est: "lote"`: está en la base de datos, pero Claud
 «Enviar todo a Claude» pasa todo el lote a `abierta`, o a `regla` si su alcance es todo el canal, y le pone
 `enviada`. En el lote entran las notas, las disposiciones de piezas y las frases corregidas.
 
+Lo dibujado en la disposición (keyframes, entradas y salidas, piezas quitadas o nuevas) viaja siempre: si una escena tiene
+cambios que ninguna nota lleva, «Enviar todo» la guarda primero como nota de disposición, con sus `pistas`, y la manda con
+el resto. Cada nota con pistas lleva `firma` (el estado exacto de lo dibujado), así que al recargar la página sabe qué ya
+viajó y no lo repite. Antes del 2026-12-07 solo viajaba si se tocaba «Adjuntarla a mi nota» o «Guardar esta disposición»,
+y unos keyframes de la ESC 0 del Ep. 1 de la plata se quedaron en el borrador.
+
 ## Procesar la bandeja
 
 Al empezar una sesión de trabajo en el canal, Claude consulta la bandeja:

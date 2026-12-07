@@ -1439,6 +1439,7 @@ async function guardarNota(){
     pieza:o?{n:o.n,x:o.x,y:o.y,w:o.w,h:o.h,t:tKF()}:null,disposicion:S.conDisp&&(OBJ.length||tocado())?dispo():null,momento:S.conDisp&&(OBJ.length||tocado())?momentoCompo():null,pistas:S.conDisp?pistasNota():null,
     tipo,alcance:alc,pide:S.pide||null,texto:texto||"Corrección de la frase en boceto.",est:"lote",
     creada:ahora(),actualizada:ahora(),origen:"página"};
+  if(doc.pistas)doc.firma=firmaEd(claveC());
   const bt=$("#btn-guardar");bt.disabled=true;
   try{const id="n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36);await db.collection("notas").doc(id).set(doc);if(doc.disposicion)GUARD[claveC()]=firmaEd(claveC());
     msg(`Guardada como nota ${n}. Queda sin enviar hasta que toques «Enviar todo a Claude».`,"ok");
@@ -1659,9 +1660,9 @@ function pintaBarra(){
   const L=lote(),pend=guardando||!borradorListo;
   $("#punto").classList.toggle("pend",pend||!db);
   const est=!D?(sinDatos?"No se cargaron los datos del repositorio, así que no se puede guardar el borrador.":"Preparando el guardado…"):guardando?"Guardando…":!db?`Guardado solo en este navegador${horaGuardado?" a las "+h(horaGuardado):""}: para seguir desde otro equipo, abre la página en claude.ai.`:errGuardado?"<b>No se pudo guardar en la nube.</b> Lo que escribes queda en este navegador; se vuelve a intentar solo.":`<b>Todo guardado</b>${horaGuardado?" a las "+h(horaGuardado):""}, también lo que escribes.`;
-  const sinNota=Object.keys(ED).filter(k=>!edVacio(ED[k])&&GUARD[k]!==firmaEd(k)).map(k=>{const [a,b]=k.split("|");return (a===S.ep?"":(ep(a)||{t:a}).t+" · ")+nEsc(b)});
-  $("#g-estado").innerHTML=(avisoEnvio||est)+(L.length?` Sin enviar: <b>${desglose(L)}</b>.`:"")+(sinNota.length?` Disposición sin guardar como nota en ${h(sinNota.join(", "))}.`:"");
-  const b=$("#g-enviar");b.textContent=`Enviar todo a Claude (${L.length})`;b.disabled=!db||!L.length;
+  const pd=sinNota(),nomPd=pd.map(k=>{const [a,b]=k.split("|");return (a===S.ep?"":(ep(a)||{t:a}).t+" · ")+nEsc(b)});
+  $("#g-estado").innerHTML=(avisoEnvio||est)+(L.length?` Sin enviar: <b>${desglose(L)}</b>.`:"")+(pd.length?` Disposición dibujada en ${h(nomPd.join(", "))}: viaja como nota al enviar.`:"");
+  const b=$("#g-enviar");b.textContent=`Enviar todo a Claude (${L.length+pd.length})`;b.disabled=!db||!(L.length+pd.length);
   $("#g-ahora").disabled=$("#g-cargar").disabled=!D;
 }
 function pintaPG(){
@@ -1671,19 +1672,32 @@ function pintaPG(){
     <div><h3>Puntos guardados</h3><p class="sub">Se conservan los ${MAX_PUNTOS} más recientes. Cargar uno reemplaza lo que tienes abierto en la mesa: tu nota, el ancla y las piezas.</p>
     ${PUNTOS.length?`<ul>${PUNTOS.map(pu=>{const [d,c]=resumen(pu);return `<li><span><b class="tn">${h(String(pu.creado||"").slice(0,16))}</b> · ${h(d)}<small>${h(c)}</small></span><button class="tecla chica on" type="button" data-punto="${h(pu.id)}">Cargar</button></li>`}).join("")}</ul>`:`<p class="sub">${db?"Todavía no guardaste ningún punto. Toca «Guardar ahora».":"Los puntos guardados necesitan la base de datos."}</p>`}</div>`;
 }
-async function guardaDisposicion(){
+async function guardaDisposicion(auto){
   if(!db){msg("Esta vista no puede guardar: ábrela en claude.ai con tu sesión iniciada.","mal");return}
   if(!OBJ.length&&!tocado())return;
-  const x=escena(),n=siguienteN(),tx=$("#txt-nota").value.trim();
+  const x=escena(),n=siguienteN(),tx=auto?"":$("#txt-nota").value.trim();
   const doc={n,ep:S.ep,esc:x?x.id:null,fr:null,rango:null,cita:null,par:null,palabras:null,edicion:null,pieza:null,
     disposicion:dispo(),momento:momentoCompo(),pistas:pistasNota(),tipo:"Visual",alcance:"Esta escena",pide:null,
-    texto:tx||`Disposición propuesta para la ${x?nEsc(x.id):"escena"}.`,est:"lote",creada:ahora(),actualizada:ahora(),origen:"página"};
-  try{await db.collection("notas").doc("n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36)).set(doc);GUARD[claveC()]=firmaEd(claveC());pintaBarra();msg(`La disposición quedó guardada como nota ${n}, sin enviar.`,"ok");if(tx)$("#txt-nota").value="";return true}
+    texto:tx||`Disposición propuesta para la ${x?nEsc(x.id):"escena"}.`,est:"lote",creada:ahora(),actualizada:ahora(),origen:"página",firma:firmaEd(claveC())};
+  try{await db.collection("notas").doc("n"+String(n).padStart(4,"0")+"-"+Date.now().toString(36)).set(doc);GUARD[claveC()]=firmaEd(claveC());pintaBarra();if(!auto)msg(`La disposición quedó guardada como nota ${n}, sin enviar.`,"ok");if(tx)$("#txt-nota").value="";return true}
   catch(e){devuelveN(n);msg("No se pudo guardar la disposición. Vuelve a intentarlo.","mal");return false}
 }
+// Escenas con cambios en la disposición (keyframes, entradas, piezas) que ninguna nota lleva todavía.
+const sinNota=()=>Object.keys(ED).filter(k=>!edVacio(ED[k])&&GUARD[k]!==firmaEd(k));
+// Las guarda como notas de disposición antes de enviar: lo dibujado viaja aunque no se haya tocado «Adjuntarla» (bug del
+// 2026-12-07: los keyframes de la ESC 0 se quedaron en el borrador). Vuelve a la escena abierta sin perder la selección.
+async function adjuntaPendientes(){
+  const P=sinNota();if(!P.length)return 0;
+  const vuelve={ep:S.ep,esc:S.esc,t:S.t,sel:C.sel,apunta:C.apunta,kfSel:C.kfSel,pieza:S.pieza,atras:HIST.atras,adelante:HIST.adelante,clave:C.clave};let n=0;
+  try{for(const k of P){const [a,b]=k.split("|");S.ep=a;S.esc=b;cargaEscenaCompo();if(await guardaDisposicion(true))n++}}
+  finally{S.ep=vuelve.ep;S.esc=vuelve.esc;S.t=vuelve.t;C.clave=null;cargaEscenaCompo();
+    Object.assign(C,{sel:vuelve.sel,apunta:vuelve.apunta,kfSel:vuelve.kfSel});S.pieza=vuelve.pieza;HIST.atras=vuelve.atras;HIST.adelante=vuelve.adelante;botonesHist();pintaCompo()}
+  return n}
 async function enviaLote(){
-  const L=lote();if(!db||!L.length)return;
-  const b=$("#g-enviar");b.disabled=true;let mal=0;
+  if(!db)return;const b=$("#g-enviar");b.disabled=true;
+  await adjuntaPendientes();
+  const L=lote();if(!L.length){pintaBarra();return}
+  let mal=0;
   for(const n of L){try{await db.collection("notas").doc(n.id).update({est:n.alcance==="Todo el canal"?"regla":"abierta",enviada:ahora(),actualizada:ahora()})}catch(e){mal++}}
   // El aviso queda unos segundos: la respuesta de la base de datos repinta la barra enseguida.
   avisoEnvio=mal?`<b>No se enviaron ${mal} de ${L.length}.</b> Vuelve a tocar «Enviar todo a Claude».`:`<b>Enviado.</b> Claude verá ${L.length} ${L.length>1?"cambios":"cambio"} cuando procese la bandeja.`;
@@ -1732,7 +1746,9 @@ if(cl&&cl.use){
     db.collection("puntos").orderBy("creado","desc").limit(MAX_PUNTOS).onSnapshot(sn=>{PUNTOS=sn.docs.map(d=>Object.assign({id:d.id},d.data()));if(!$("#pg").hidden)pintaPG()},()=>{});
     db.collection("notas").onSnapshot(snap=>{
       if(!snap.metadata.fromCache){primero=true;clearTimeout(reloj);estadoBarra()}
-      NOTAS=snap.docs.map(d=>{const z=Object.assign({id:d.id},d.data());z.texto=String(z.texto??"");if(z.resp!=null)z.resp=String(z.resp);for(const k of ["creada","respondida"])if(z[k]!=null)z[k]=String(z[k]);return z});pintaTodo();
+      NOTAS=snap.docs.map(d=>{const z=Object.assign({id:d.id},d.data());z.texto=String(z.texto??"");if(z.resp!=null)z.resp=String(z.resp);for(const k of ["creada","respondida"])if(z[k]!=null)z[k]=String(z[k]);return z});
+      for(const z of [...NOTAS].sort((a,b)=>(+a.n||0)-(+b.n||0)))if(typeof z.firma==="string"&&z.ep&&z.esc)GUARD[z.ep+"|"+z.esc]=z.firma;
+      pintaTodo();
     },err=>{clearTimeout(reloj);alertaBarra("Se perdió la conexión con las notas. Recarga la página para volver a verlas.")});
   }).catch(()=>{db=null;estadoBarra();dbRespondio=true;arrancaBorrador()});
   cl.use("dictation").then(x=>{dict=x;if(!dict){$("#btn-voz").title="En el iPhone o el iPad, usa el micrófono del teclado";return}
