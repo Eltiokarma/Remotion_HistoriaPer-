@@ -135,8 +135,22 @@ def huerfana(caja):
     return not any(_banda(v, LINEAS_X) for v in xs) and not any(_banda(v, LINEAS_Y) for v in ys)
 
 
+def _ya_alineadas(items, eje):
+    """{(id, id)} de los pares que ya comparten un borde o el centro en ese eje (≤ EXACTO): ahí, que los otros bordes difieran es
+    consecuencia de sus tamaños distintos, no un descuido (alineacion-visual: se alinea un borde y el resto sigue)."""
+    k = (0, 2) if eje == "x" else (1, 3)
+    par = set()
+    for i, a in enumerate(items):
+        for b in items[i + 1:]:
+            A, B = a["caja"], b["caja"]
+            if min(abs(A[k[0]] - B[k[0]]), abs(A[k[1]] - B[k[1]]), abs((A[k[0]] + A[k[1]]) / 2 - (B[k[0]] + B[k[1]]) / 2)) <= EXACTO:
+                par |= {(a["id"], b["id"]), (b["id"], a["id"])}
+    return par
+
+
 def casi_alineadas(items):
-    """[(eje, borde, [ids], [valores])]: grupos de 2 o más piezas cuyo mismo borde (o centro) difiere entre EXACTO y CASI_MAX px."""
+    """[(eje, borde, [ids], [valores])]: grupos de 2 o más piezas cuyo mismo borde (o centro) difiere entre EXACTO y CASI_MAX px.
+    Un grupo en que cada par ya comparte otro borde del mismo eje no cuenta (es consecuencia, no descuido)."""
     res = []
     for eje, idx_borde in (("x", (("izq", 0), ("centro", None), ("der", 2))), ("y", (("arriba", 1), ("centro", None), ("abajo", 3)))):
         for nombre, k in idx_borde:
@@ -154,7 +168,8 @@ def casi_alineadas(items):
                     _cierra(res, eje, nombre, grupo)
                     grupo = [(v, i)]
             _cierra(res, eje, nombre, grupo)
-    return res
+    ya = {e: _ya_alineadas(items, e) for e in ("x", "y")}
+    return [g for g in res if not all((i, j) in ya[g[0]] for n, i in enumerate(g[2]) for j in g[2][n + 1:])]
 
 
 def _cierra(res, eje, nombre, grupo):
