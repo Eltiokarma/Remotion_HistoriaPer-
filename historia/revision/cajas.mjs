@@ -136,6 +136,8 @@ for (const id of readdirSync(join(HISTORIA, "videos")).sort()) {
       const enPag = new Set();
       for (let t = 0; t <= fin + 1e-6; t += PASO) enPag.add(Math.round(t * 100) / 100);
       for (const f of frases ?? []) enPag.add(Math.round(((f.desde + f.hasta) / 2) * 100) / 100);
+      // Momentos extra (segundos de la página), para comprobar keyframes que no caen en la grilla: CAJAS_MOMENTOS=31,32.97
+      for (const x of (process.env.CAJAS_MOMENTOS || "").split(",").map(Number).filter((x) => x >= 0 && x <= fin)) enPag.add(Math.round(x * 100) / 100);
       const momentos = [...enPag].sort((a, b) => a - b).map((t) => [t, frases?.length ? (e.voz_retraso_s ?? 0) + vozAEscena(e, t) : t]);
       const cuadros = [];
       let antes = "";

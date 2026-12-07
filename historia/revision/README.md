@@ -110,6 +110,11 @@ Por cada nota abierta:
    la pieza va en línea recta; en la escena se traduce a sus props o a sus beats con el peso que corresponda (§4 del
    CLAUDE.md del canal), no con una recta. Si la pieza sigue en otra escena, se cambia en las dos para que el corte no
    salte. Las notas viejas sin `pistas` valen como posición de reposo desde su `momento`.
+   Las pistas se aplican con `node revision/aplicar_pistas.mjs <episodio> <escena> <nota.json>` (la nota bajada de la
+   bandeja): busca cada pieza en `escenas.json`, pasa los segundos de la página a los de la escena, escribe la posición y
+   los `mueve`, y mide la escena hasta que todo cae a 2 px de lo dibujado (unos 90 s). Al final lista lo que hay que hacer
+   a mano: piezas nuevas o quitadas, acciones escritas, una línea suelta de un rótulo de varias. `--probar` no escribe.
+   Para medir una sola escena: `node revision/cajas.mjs <episodio>:<escena>` (unos 20 s).
 5. Responde en la misma nota con `update`: `est: "hecha"`, `resp` (qué cambió y por qué, en dos o tres
    frases claras), `skill` (el skill que usó), `commit` (el hash corto) y `respondida`
    (`AAAA-MM-DD HH:MM`).
