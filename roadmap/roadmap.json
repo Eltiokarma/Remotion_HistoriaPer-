@@ -4377,6 +4377,31 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "e1s-ep1-vista-previa-bloque4",
+      "fase": "e1",
+      "titulo": "Vista previa del Ep. 1 completo con el bloque 4 de tipografía (540p, menos de 50 MB)",
+      "entregable": "out/005-la-plata-y-el-mercurio-vista-previa-2703d29.mp4 (fuera de git): 960×540, 1295,1 s, 49,6 MB, video 232 kb/s en dos pasadas y audio AAC 64 kb/s con limitador a −1 dBFS. Render en la sesión, de una pasada, a escala 0,5 sobre el commit 2703d29 (bloques 4a a 4d), después de bajar R2; a 540p y no 720p por pedido de Karma, para verla antes. El primer intento murió por ocho poses del cuervo que «bajar --video» no traía: corregido en scripts/recursos.mjs. Sin ver entera: revisados cuadros sueltos; falta la revisión de Gerson.",
+      "estado": "hecho",
+      "depende_de": [
+        "tipografia-bloque4-2026-12-08"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": "2026-12-08"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/scripts/recursos.mjs"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 2944,
+        "maquina": "contenedor"
+      }
     }
   ]
 }

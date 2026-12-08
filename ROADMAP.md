@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **123** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **124** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -120,6 +120,7 @@ gantt
   Ep. 1, 0 36–1 02 auditoría de la cuenta del interino y propuesta con su proporción verdadera :done, e1pep1auditoriacuenta, 2026-12-07, 1d
   Ep. 1, ESC 9 (17 30–19 20) auditoría de «la cuenta de la colonia» y propuesta «dos varas de medir» :done, e1qep1auditoriacuentas09, 2026-12-07, 1d
   Ep. 1, ESC 9 «dos varas de medir» integrada en el episodio :done, e1rep1integraciondosvaras, 2026-12-08, 1d
+  Vista previa del Ep. 1 completo con el bloque 4 de tipografía (540p, menos de 50 MB) :done, e1sep1vistapreviabloque4, 2026-12-08, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -754,6 +755,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-08
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [graficos/DosVaras.tsx](historia/src/components/graficos/DosVaras.tsx) · [005-la-plata-y-el-mercurio/integracion_s09_antes_ahora.jpg](historia/videos/005-la-plata-y-el-mercurio/integracion_s09_antes_ahora.jpg) · [005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md)
+- [x] **Vista previa del Ep. 1 completo con el bloque 4 de tipografía (540p, menos de 50 MB)** `e1s-ep1-vista-previa-bloque4` — ✅ hecho
+  - Entregable: out/005-la-plata-y-el-mercurio-vista-previa-2703d29.mp4 (fuera de git): 960×540, 1295,1 s, 49,6 MB, video 232 kb/s en dos pasadas y audio AAC 64 kb/s con limitador a −1 dBFS. Render en la sesión, de una pasada, a escala 0,5 sobre el commit 2703d29 (bloques 4a a 4d), después de bajar R2; a 540p y no 720p por pedido de Karma, para verla antes. El primer intento murió por ocho poses del cuervo que «bajar --video» no traía: corregido en scripts/recursos.mjs. Sin ver entera: revisados cuadros sueltos; falta la revisión de Gerson.
+  - Depende de: `tipografia-bloque4-2026-12-08`
+  - Prevista: — · Real: 2026-12-08
+  - Tiempo: H ¿? · A ¿? · R 2944 s en contenedor · tokens ¿?
+  - Evidencia: [scripts/recursos.mjs](historia/scripts/recursos.mjs)
 
 ### Episodio 0·3 · La deuda defraudada
 
