@@ -358,12 +358,17 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
       if (clase === 'concepto') return <span style={{ opacity: tramo(t, c.en + (i > 0 ? 0.3 : 0), 0.32, 'natural') }}>{escribe(l)}</span>;
       return escribe(l);
     };
+    // la cartela entra con su primer renglón, no antes: con la caja entera desde `en` se veía vacía mientras la letra llegaba
+    // (9:03, pasos 3 y 4; auditoría tipográfica 2026-12-08)
+    const kCaja = clase === 'fecha' ? tramo(t, c.en, ENTRADA.fecha, 'ligero') : clase === 'fuente' ? tramo(t, c.en, ENTRADA.fuente, 'natural')
+      : clase === 'cifra' ? tramo(t, c.en, ENTRADA.cifra, 'natural') : clase === 'cita' ? tramo(t, c.en, 0.3, 'solemne')
+      : clase === 'concepto' ? tramo(t, c.en, 0.32, 'natural') : 1;
     return (
       <div style={{ ...base, width: c.w, textAlign: c.alinea === 'izquierda' ? 'left' : c.alinea === 'derecha' ? 'right' : 'center',
         fontFamily: fuente[c.fuente as keyof typeof fuente], fontSize: c.size, lineHeight: 1.15, color: enfasis ? pal.papel : color, fontWeight: c.negrita ? 700 : c.fuente === 'mono' ? 600 : 400,
         letterSpacing: c.fuente === 'mono' || c.fuente === 'maquina' ? '0.06em' : undefined, fontVariantNumeric: c.fuente === 'titulo' ? 'lining-nums' : undefined,
         ...(c.halo ? { WebkitTextStroke: `${Math.max(4, c.size * 0.16)}px ${c.halo}`, paintOrder: 'stroke fill', textShadow: `0 0 10px ${c.halo}, 0 0 20px ${c.halo}` } : {}),
-        ...(c.respaldo ? { background: `rgba(20,16,12,${c.respaldoAlfa ?? 0.78})`, padding: '10px 18px 12px', boxShadow: '0 6px 18px rgba(0,0,0,.35)' } : {}),
+        ...(c.respaldo ? { background: `rgba(20,16,12,${(c.respaldoAlfa ?? 0.78) * kCaja})`, padding: '10px 18px 12px', boxShadow: `0 6px 18px rgba(0,0,0,${0.35 * kCaja})` } : {}),
         ...(c.ref ? { paddingBottom: (c.respaldo ? 12 : 0) + (c.refTam ?? c.size * 0.5) * 1.1 * (Array.isArray(c.ref) ? c.ref.length : 1) } : {}) }}>
         {/* la referencia al libro (§24.8): chica, en la esquina de abajo a la derecha; no es un renglón del texto */}
         {c.ref ? <div style={{ position: 'absolute', right: c.respaldo ? 18 : 0, bottom: c.respaldo ? 8 : 0, fontFamily: fuente.mono, fontWeight: 600, fontSize: c.refTam ?? c.size * 0.5,
