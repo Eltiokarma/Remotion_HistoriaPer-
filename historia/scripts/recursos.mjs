@@ -110,6 +110,7 @@ function delVideo(video) {
   const escenas = path.join(RAIZ, 'videos', video, 'escenas.json');
   if (!fs.existsSync(escenas)) throw new Error(`No existe videos/${video}/escenas.json`);
   let texto = fs.readFileSync(escenas, 'utf8');
+  let delEpisodio = texto;
   const recorrer = (dir) => {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
       const abs = path.join(dir, e.name);
@@ -118,8 +119,18 @@ function delVideo(video) {
     }
   };
   recorrer(path.join(RAIZ, 'src'));
+  // el constructor del episodio (animatic_*.py) dice qué mascotas salen, aunque escenas.json todavía no las tenga
+  const carpetaVideo = path.join(RAIZ, 'videos', video);
+  for (const f of fs.readdirSync(carpetaVideo)) if (f.endsWith('.py')) delEpisodio += fs.readFileSync(path.join(carpetaVideo, f), 'utf8');
+  texto += delEpisodio;
   return (rel) => {
     if (!/\/imagenes\//.test(rel)) return false;
+    // los cuadros de los ciclos de una mascota viajan juntos: el constructor los descubre en el disco
+    // (scripts/riel_piezas.py, `_v6` y `ciclos_de`) y escenas.json los nombra sin la especie («ciclos/v6/asoma-der-01»), así que
+    // por nombre no se encontraban y una sesión nueva reconstruía las mascotas distinto (auditoría del piso, 2026-12-08)
+    const ciclo = rel.match(/\/mascotas\/([^/]+)\/ciclos\//);
+    // (la especie se busca solo en el episodio: src/ nombra a todas)
+    if (ciclo) return new RegExp(`["']${ciclo[1]}["']|mascotas/${ciclo[1]}/`).test(delEpisodio);
     const base = path.posix.basename(rel), raiz = base.replace(/\.[^.]+$/, '');
     if (texto.includes(base) || (raiz.length > 3 && texto.includes(raiz))) return true;
     // nombres que el código arma con una variable (`corcho/chinches/chinche-${color}.png`): carpeta y comienzo del nombre
