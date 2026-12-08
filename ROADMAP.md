@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **119** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **120** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -113,6 +113,7 @@ gantt
   Grano de película más bajo dentro de las ventanas del Riel (la madera oscura temblaba) :done, granoventana20261208, 2026-12-08, 1d
   Tipografía del Ep. 1 · bloque 1 errores sueltos de las dos auditorías :done, tipografiabloque120261208, 2026-12-08, 1d
   Tipografía del Ep. 1 · bloque 2 jerarquía y piso de lectura en pantalla :done, tipografiabloque220261208, 2026-12-08, 1d
+  Tipografía del Ep. 1 · bloque 3 coherencia (referencia, interletrado, cortes de renglón) :done, tipografiabloque320261208, 2026-12-08, 1d
   Ep. 1, 0 36–1 02 auditoría de la cuenta del interino y propuesta con su proporción verdadera :done, e1pep1auditoriacuenta, 2026-12-07, 1d
   Ep. 1, ESC 9 (17 30–19 20) auditoría de «la cuenta de la colonia» y propuesta «dos varas de medir» :done, e1qep1auditoriacuentas09, 2026-12-07, 1d
   Ep. 1, ESC 9 «dos varas de medir» integrada en el episodio :done, e1rep1integraciondosvaras, 2026-12-08, 1d
@@ -710,6 +711,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-08
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [Riel/Escena.tsx](historia/src/escenas/Riel/Escena.tsx) · [expediente/Acta.tsx](historia/src/components/expediente/Acta.tsx) · [scripts/riel_compone.py](historia/scripts/riel_compone.py) · [scripts/riel_comprueba.py](historia/scripts/riel_comprueba.py) · [scripts/riel_motor.py](historia/scripts/riel_motor.py) · [005-la-plata-y-el-mercurio/escenas.json](historia/videos/005-la-plata-y-el-mercurio/escenas.json)
+- [x] **Tipografía del Ep. 1 · bloque 3: coherencia (referencia, interletrado, cortes de renglón)** `tipografia-bloque3-2026-12-08` — ✅ hecho
+  - Entregable: Una sola forma de referencia «Q, P. 66» (riel_compone.forma_ref; «Q, N.» y «Q, CUADRO» salen a la esquina); un interletrado por familia en estilo/fuentes.ts (imprenta 0,04, máquina 0,03, mono 0,03, etiquetas 0,08), medido igual en riel_compone; el motor iguala bordes casi alineados de las cartelas de ventana (8 en el Ep. 1); cortes por sentido: espacio indivisible cifra-unidad, día-mes y palabra corta, solo si no suma renglón ni desborda, y text-wrap: balance en cartelas y fichas. Ep. 1: casi alineadas 8, avisos sin cambio
+  - Depende de: `tipografia-bloque2-2026-12-08`
+  - Prevista: — · Real: 2026-12-08
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [scripts/riel_compone.py](historia/scripts/riel_compone.py) · [scripts/riel_motor.py](historia/scripts/riel_motor.py) · [estilo/fuentes.ts](historia/src/estilo/fuentes.ts) · [Mesa/Escena.tsx](historia/src/escenas/Mesa/Escena.tsx) · [Riel/Escena.tsx](historia/src/escenas/Riel/Escena.tsx) · [005-la-plata-y-el-mercurio/escenas.json](historia/videos/005-la-plata-y-el-mercurio/escenas.json)
 - [x] **Ep. 1, 0:36–1:02: auditoría de la cuenta del interino y propuesta con su proporción verdadera** `e1p-ep1-auditoria-cuenta` — ✅ hecho
   - Entregable: Auditoría con Block, Shaw y Mayer sobre 27 cuadros (uno por segundo) y muestra 22 del laboratorio: 150 montoncitos de un año de paga contra uno, sobre la voz real (12 s). No toca el episodio; se integra si Karma y Gerson la aprueban.
   - Prevista: — · Real: 2026-12-07

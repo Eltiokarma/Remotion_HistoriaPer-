@@ -4104,6 +4104,36 @@
       }
     },
     {
+      "id": "tipografia-bloque3-2026-12-08",
+      "fase": "e1",
+      "titulo": "Tipografía del Ep. 1 · bloque 3: coherencia (referencia, interletrado, cortes de renglón)",
+      "entregable": "Una sola forma de referencia «Q, P. 66» (riel_compone.forma_ref; «Q, N.» y «Q, CUADRO» salen a la esquina); un interletrado por familia en estilo/fuentes.ts (imprenta 0,04, máquina 0,03, mono 0,03, etiquetas 0,08), medido igual en riel_compone; el motor iguala bordes casi alineados de las cartelas de ventana (8 en el Ep. 1); cortes por sentido: espacio indivisible cifra-unidad, día-mes y palabra corta, solo si no suma renglón ni desborda, y text-wrap: balance en cartelas y fichas. Ep. 1: casi alineadas 8, avisos sin cambio",
+      "estado": "hecho",
+      "depende_de": [
+        "tipografia-bloque2-2026-12-08"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": "2026-12-08"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/scripts/riel_compone.py",
+        "historia/scripts/riel_motor.py",
+        "historia/src/estilo/fuentes.ts",
+        "historia/src/escenas/Mesa/Escena.tsx",
+        "historia/src/escenas/Riel/Escena.tsx",
+        "historia/videos/005-la-plata-y-el-mercurio/escenas.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      }
+    },
+    {
       "id": "e2-nivel-ep1",
       "fase": "e2",
       "titulo": "Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones",
