@@ -4231,22 +4231,13 @@
       "motivo": "va a lo que nombra la voz: PAPELES, MAR44, JJ44"
      },
      {
-      "en": 38.59,
+      "en": 38.39,
       "dura": 0.95,
-      "x": 10398,
-      "y": 702,
-      "escala": 0.723,
+      "x": 10593,
+      "y": 453,
+      "escala": 0.958,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: LOND, MAR44, V_QUITO"
-     },
-     {
-      "en": 41.59,
-      "dura": 0.95,
-      "x": 10398,
-      "y": 702,
-      "escala": 0.723,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: REG46, MAR44, LOND"
+      "motivo": "«la Royal Society… lo hizo miembro»: Londres y la vuelta a España, juntas"
      },
      {
       "en": 45.31,
@@ -4331,13 +4322,7 @@
        "peso": "pesado"
       },
       {
-       "en": 38.59,
-       "dura": 0.95,
-       "ano": 1746,
-       "peso": "pesado"
-      },
-      {
-       "en": 41.59,
+       "en": 38.39,
        "dura": 0.95,
        "ano": 1746,
        "peso": "pesado"
@@ -5116,10 +5101,6 @@
       "atenua": [
        [
         24.13,
-        38.59
-       ],
-       [
-        45.31,
         68.26
        ],
        [
@@ -5183,7 +5164,7 @@
       "ref": "Q, P. 65",
       "atenua": [
        [
-        38.59,
+        38.39,
         96.81
        ]
       ]
@@ -5203,7 +5184,7 @@
       ],
       "atenua": [
        [
-        38.59,
+        38.39,
         96.81
        ]
       ]
@@ -5223,10 +5204,6 @@
       ],
       "atenua": [
        [
-        38.59,
-        41.59
-       ],
-       [
         45.31,
         69.22
        ]
@@ -5245,7 +5222,7 @@
       "rot": 2,
       "atenua": [
        [
-        38.59,
+        38.39,
         68.26
        ],
        [
@@ -5266,7 +5243,7 @@
       "rot": 1,
       "atenua": [
        [
-        38.59,
+        38.39,
         69.22
        ]
       ]
@@ -5286,7 +5263,7 @@
       "rot": -1,
       "atenua": [
        [
-        41.59,
+        45.31,
         68.26
        ]
       ]

@@ -94,12 +94,13 @@ def prop(src):
     return round(b / a, 3)
 
 
-def toma_lectura(S, en, ids, motivo, escala=1.0, cinta=True, arriba=150, dura=0.95):
+def toma_lectura(S, en, ids, motivo, escala=1.0, cinta=True, arriba=150, dura=0.95, corre=0):
     """Una toma escrita a mano para que lo nombrado se lea a 24 px o más (auditoría de dirección del piso, 2026-12-08). No pasa por
     `_abre` (que aleja el plano para no cortar piezas del borde). `cinta=True`: el encuadre del motor con la cinta arriba, con
     `escala` como máximo. `cinta=False`: la cinta sale y queda el riel de cuadro; el borde de arriba del grupo cae a `arriba` px de
     pantalla (150 por defecto: debajo del riel de cuadro y de las etiquetas de los hitos, que quedan tras él). `ids[0]` es lo que
-    hay que leer: su año es el que marca el cursor del riel."""
+    hay que leer: su año es el que marca el cursor del riel. `corre`: px de pantalla que el cuadro se corre a la derecha (negativo: a la
+    izquierda), para dejar entera o fuera una pieza que el borde cortaba."""
     cj = [caja(EP.piezas[i][1]) for i in ids]
     if cinta:
         enc = encuadre(cj, escala)
@@ -109,6 +110,7 @@ def toma_lectura(S, en, ids, motivo, escala=1.0, cinta=True, arriba=150, dura=0.
         m = riel_motor.C.CUADRO      # los márgenes del encuadre del motor (110 a los lados, 80 abajo)
         e = round(min(escala, (1920 - 2 * m["lado"]) / (x1 - x0), (1080 - arriba - m["abajo"]) / (y1 - y0)), 3)
         enc = {"x": round((x0 + x1) / 2), "y": round(y0 + (540 - arriba) / e), "escala": e}
+    enc = dict(enc, x=round(enc["x"] - corre / enc["escala"]))
     S.tomas_extra.append({"en": round(en, 2), "dura": dura, **enc, "peso": "pesado", "ano": EP.piezas[ids[0]][3], "_ids": list(ids), "motivo": motivo})
     return enc
 
@@ -381,8 +383,13 @@ toma_lectura(S, S.A("Juan llegó sin problemas") - 0.75, ["LLEGO", "CAPT", "JJ44
              motivo="«Juan llegó sin problemas»: los dos barcos y sus dos destinos, y Jorge Juan, que guarda el secreto; la cinta sale y queda el riel de cuadro")
 S.pz("PAPELES", "recorte", 1744, 90, 780, 110, "echó al mar los papeles secretos", desfase=0.1, src=rec(PLG, RC + "pluma-tintero.png"), prop=prop(PLG), rot=-8, desde=[0, -180])
 S.pz("MAR44", "tira", 1744, 210, 1310, 480, "echó al mar los papeles secretos", desfase=0.3, texto="ECHÓ AL MAR LOS PAPELES SECRETOS", tam=26, rot=1)
-S.pz("LOND", "tira", 1746, 300, 280, 480, "la Royal Society", desfase=0.2, texto=["LONDRES · LA ROYAL SOCIETY", "LO HACE MIEMBRO"], tam=26, rot=-1)
-S.pz("REG46", "tira", 1746, -10, 900, 380, "lo hizo miembro", desfase=0.2, texto="VUELVE A ESPAÑA EN 1746", sub="Q, P. 66", tam=26, rot=1, refTam=17)
+S.pz("LOND", "tira", 1746, 300, 280, 480, "la Royal Society", desfase=0.2, texto=["LONDRES · LA ROYAL SOCIETY", "LO HACE MIEMBRO"], tam=26, rot=-1, cam=False)
+S.pz("REG46", "tira", 1746, -10, 900, 380, "lo hizo miembro", desfase=0.2, texto="VUELVE A ESPAÑA EN 1746", sub="Q, P. 66", tam=26, rot=1, refTam=17, cam=False)
+# auditoría de dirección del piso (2026-12-08): dos tomas automáticas iguales (0,72, la segunda no se movía) dejaban LOND y REG46 a 20 px.
+# Una sola, con la cinta, sobre las dos: Londres y la vuelta. Corrida 300 px a la derecha: la etiqueta de Vega (1755, lo que viene) quedaba cortada
+# a media palabra en el borde y ahora queda fuera; a la izquierda asoma un borde de la de 1735, junto a la foto de Quito, que ya pasó.
+# A los 45 s la cámara ya se va a COAUTORES
+toma_lectura(S, S.A("la Royal Society") - 0.75, ["LOND", "REG46"], corre=300, motivo="«la Royal Society… lo hizo miembro»: Londres y la vuelta a España, juntas")
 S.hito("h-discurso-1749", "En mil setecientos cuarenta y nueve")
 dis = EP.lugar("s01", 1)
 # G11 (regla de Gerson, 2026-12-05): la frase importante va una sola vez, a pantalla completa, sobre negro y en grande; ya no se repite en la mesa
