@@ -314,3 +314,15 @@ una hoja nueva para la venganza.
 **Lo que aprendí al aplicarlas, para quien escriba tomas a mano:** una toma sin la cinta hay que mirarla en el cuadro. La
 etiqueta de un hito que queda justo debajo o encima del riel de cuadro asoma cortada, y ninguna comprobación lo avisa. Pasó en
 LLEGO, CICLO y ORDEN_T, y en cada caso se arregló con `arriba`.
+
+## Excepción declarada: CREDITO (s10), 22,0 px (2026-12-08)
+
+**Composición: se rompe a propósito** (COMPOSICION_PANTALLA §6, punto 11). El cuerpo de la tira CREDITO («PRÉSTAMOS CON
+INTERÉS AL TESORO · DESDE 1777») se lee a 22,0 px mientras la voz la nombra, 2 px bajo el piso de 24. Queda así, por decisión
+del árbitro de la vista previa (sesión Fable, 2026-12-08):
+
+- **Motivo:** en esa toma manda la cita del golpe («quizás fuera el primer golpe militar moderno en el Perú»): emoción primero.
+  Cerrar la cámara por 2 px movería piezas de s10 ya auditadas (CAUSA, GOLPE, CASTELL10, BOLSA300).
+- **Prueba hecha:** subir `tam` de 26 a 28 y a 29 no cambia nada. El cuerpo de una tira va por niveles: 26, 28 y 29 caen en
+  el mismo y siguen en 22,0 px. Llegar a 24 pide el nivel 1, y esa pieza no lo es. Se deja `tam=26`.
+- Tampoco pasó a caja baja en el bloque 4d: es un rótulo sin verbo, no una frase.
