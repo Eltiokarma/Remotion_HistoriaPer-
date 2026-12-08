@@ -892,6 +892,17 @@ class Esc:
                         ids.append(pid)
             ids = [i for i in ids if P[i]["tipo"] != "fuera"] or ids
             enc, ids = self._abre(ids, g["t"], g.get("emax", 1.3), P)
+            # piso de lectura en pantalla (auditoría tipográfica 2026-12-08): si lo que nombra la voz queda bajo 24 px por el
+            # contexto que se sumó (lo nombrado hace poco y cerca), esta toma encuadra solo lo nombrado; el contexto vuelve
+            # en la toma siguiente. Las tomas fijas (`plano`) y las vueltas de una foto se respetan.
+            if not g.get("fijo") and not g.get("sale"):
+                nombradas = [i for i in dict.fromkeys(g["ids"]) if C.cuerpo_mundo(P[i])]
+                if nombradas and min(C.cuerpo_mundo(P[i]) for i in nombradas) * enc["escala"] < C.PISO_CUERPO:
+                    solo = [i for i in dict.fromkeys(g["ids"]) if P[i]["tipo"] != "fuera"] or list(dict.fromkeys(g["ids"]))
+                    enc2, ids2 = self._abre(solo, g["t"], g.get("emax", 1.3), P)
+                    if enc2["escala"] > enc["escala"] * 1.03:
+                        enc, ids = enc2, ids2
+                        EP.cuenta["tomas_al_piso"] = EP.cuenta.get("tomas_al_piso", 0) + 1
             if g.get("sale"):
                 tomas.append({"en": g["t"], "dura": 1.3, **enc, "peso": "solemne", "motivo": f"vuelve de la foto al corcho, a lo que se clava: {', '.join(ids[:3])}", "ano": g["ano"], "_ids": ids})
             else:
