@@ -219,7 +219,7 @@ s03 = {"capas": g3, "camara": [{"en": W(s, 0), "dura": 5.0, "x": 1000, "y": 580,
                                 {"en": W(s, 1) - 0.1, "dura": 4.7, "x": round(SIL_X - (640 - 960) / 1.3), "y": round(SIL_Y - (400 - 540) / 1.3), "escala": 1.3, "peso": "solemne"}],
        "sfx": [{"en": en + 0.5, "nombre": "afiche", "volumen": 0.35} for _, _, _, en in AF] + [{"en": W(s, 4, "trotskista") + 0.5, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 0, "universidad"), "ficha", ["PUCP · INGRESO 1974", "ENTRE LOS PRIMEROS PUESTOS"], 110, 110, hasta=afi - 0.3),
-                   rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=W(s, 5) - 0.2),
+                   rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=min(en for _, _, _, en in AF) - 0.2),  # sale antes del primer afiche: quedan 4 piezas con texto, no 5
                    rot(afi, "ficha", "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO", 110, 110, hasta=W(s, 4) - 0.2, size=22)]}
 
 # ───────── s04 · Braudel: tres velocidades, una sobre otra ─────────
@@ -264,10 +264,12 @@ lima = [{"tipo": "imagen", "src": H + "capas/cielo-lima.png", "x": 1200, "y": 16
         {"tipo": "imagen", "src": H + "capas/lima-calles.png", "x": BW / 2, "y": -19, "w": BW, "en": 0, "entra": "corte", "sombra": False,
          "apaga": [{"en": c2 + 9, "nivel": 0.92, "dura": 5}, {"en": c2 + 17, "nivel": 1, "dura": 6}]},
         # la economía y la sociedad cambian lento: la misma calle pasa de casonas a las fachadas pintadas de la Lima del 2000
-        # (Gerson, 2026-12-08). Un clip de 10 s que empieza en la calle de siempre y termina en la imagen pintada, que queda
-        {"tipo": "video", "src": V9 + "lima-2000-transicion.mp4", "x": BW / 2, "y": -19, "w": BW, "h": round(BW * 1080 / 1920), "bucle": 10.0, "ritmo": 1,
+        # (Gerson, 2026-12-08). Un clip de 10 s que empieza en la calle de siempre y termina en la imagen pintada, que queda.
+        # A media velocidad (segunda opinión, 2026-12-08): a ritmo 1 casi todo el color cambiaba en 2 s y contradecía el rótulo
+        # «lento»; a 0,5 el cambio ocupa la frase entera («la economía y la sociedad, a un paso más lento», 21,6–24,4 s)
+        {"tipo": "video", "src": V9 + "lima-2000-transicion.mp4", "x": BW / 2, "y": -19, "w": BW, "h": round(BW * 1080 / 1920), "bucle": 10.0, "ritmo": 0.5,
          "en": round(c2 + 0.6, 2), "entra": "corte", "sombra": False},
-        img(V9 + "lima-2000.png", BW / 2, -19, BW, round(c2 + 0.6 + 10.0, 2), entra="aparece", dura=0.3, sombra=False),
+        img(V9 + "lima-2000.png", BW / 2, -19, BW, round(c2 + 0.6 + 20.0, 2), entra="aparece", dura=0.3, sombra=False),
         ]  # sin cargadores ni mulas (Gerson, 2026-12-08)
 # 3 · los andenes (casi no se mueve): la pintura quieta; solo pasan sombras de nubes, muy lento, y brilla el río
 SOMBRA = "radial-gradient(ellipse at center, rgba(22,15,8,0.5) 0%, rgba(22,15,8,0.28) 42%, rgba(22,15,8,0) 70%)"
@@ -340,10 +342,11 @@ max_en = W(s, 10)
 g6a = [fondo(V9 + "paris-1980.png", nivel=0.85, w=2000),
        txt(["SUS PROFESORES", "SE FORMARON EN PARÍS"], 719, 316, 600, W(s, 1, "profesores"), 28, "papel", "mono", respaldo=True)]
 g6b = [fondo(V9 + "ny-1980.png", nivel=0.85, w=2000),
-       medallon(QUIROZ_B, 600, 700, 220, ny + 0.4, etiqueta=eti(["COLUMBIA UNIVERSITY", "NUEVA YORK"], ny + 0.8)),
+       # entra cuando la cámara ya llegó (ny + 1,7): durante el paneo nada más se mueve (§4)
+       medallon(QUIROZ_B, 600, 700, 220, ny + 1.75, etiqueta=eti(["COLUMBIA UNIVERSITY", "NUEVA YORK"], ny + 2.15)),
        medallon(H3 + "medallon-silueta-anciano.png", 1300, 700, 200, kl, etiqueta=eti(["HERBERT S. KLEIN", "HISTORIADOR · LE OFRECE UNA BECA"], kl + 0.3)),
        ]
-s06_main = {"capas": celdas_puente([g6a, g6b], [("puente-paris-ny.png", ny - 0.75, ny + 1.7)]),
+s06_main = {"capas": celdas_puente([g6a, g6b], [("puente-paris-ny-cielo.png", ny - 0.75, ny + 1.7)]),
             "camara": [cam(0.3, 0, 9.0, 1000, 500, 1.14, "solemne"), cam(ny - 0.7, 2, 2.4), cam(ny + 1.8, 2, 7.8, 960, 560, 1.12, "solemne")],
             "rotulos": [rot(W(s, 0, "comienzos"), "ficha", "COMIENZOS DE LOS AÑOS OCHENTA", 110, 110, hasta=ny - 0.4),
                         rot(W(s, 4, "cuantitativa"), "tira", ["HISTORIA CUANTITATIVA", "EL PASADO CON NÚMEROS"], 110, 110, hasta=reg)]}
@@ -384,8 +387,8 @@ g7b = [*vivo(H + "capas/biblioteca-sala.png", nivel=0.7,
            etiqueta=eti(["ENSAYO · 2000", "HOMENAJE A FÉLIX DENEGRI LUNA"], W(s, 5, "homenaje") - ens)),
        img(H + "obj-vhs.png", 1350, 640, 460, cai - ens, entra="cae", etiqueta=eti(["CAE EL RÉGIMEN · NOV. DE 2000", "ABUNDANTES PRUEBAS"], cai - ens + 0.4))]
 s07_main = {"capas": g7a, "sfx": [{"en": 0.3, "nombre": "carpeta", "volumen": 0.3}, {"en": W(s, 1, "prefacio") + 0.3, "nombre": "golpe", "volumen": 0.25}],
-            "rotulos": [rot(W(s, 2) - 0.3, "cita", "«…la mayoría de estudiosos consideraba anecdótico, intratable por lo espinoso y hasta de cierta utilidad práctica»", 960, 150, alinea="centro", pie="A. W. QUIROZ, PREFACIO, P. 31", ancho=1400, hasta=W(s, 3, "cinco") - 0.2),
-                        rot(W(s, 3, "cinco"), "ficha", ["1995", "ESTUDIOS: LA CORRUPCIÓN DAÑA EL CRECIMIENTO"], 110, 110, hasta=ens - 0.2)]}
+            "rotulos": [rot(W(s, 2) - 0.55, "cita", "«…la mayoría de estudiosos consideraba anecdótico, intratable por lo espinoso y hasta de cierta utilidad práctica»", 960, 150, alinea="centro", pie="A. W. QUIROZ, PREFACIO, P. 31", ancho=1400, hasta=W(s, 3, "cinco") + 0.1),  # 8,6 s: lo que pide su lectura (17 c/s)
+                        rot(W(s, 3, "cinco") + 0.3, "ficha", ["1995", "ESTUDIOS: LA CORRUPCIÓN DAÑA EL CRECIMIENTO"], 110, 110, hasta=ens - 0.2)]}
 s07_b = {"capas": g7b, "sfx": [{"en": cai - ens + 0.35, "nombre": "golpe", "volumen": 0.25}],
          "rotulos": [rot(cai - ens + 0.2, "ficha", ["A. FUJIMORI, PRESIDENTE", "V. MONTESINOS, ASESOR"], 110, 110, hasta=cta - ens - 0.1)]}
 

@@ -173,6 +173,7 @@ Las cuatro dudosas de verdad (sin WAV que las explique): `s02-nadador` (001 y 00
 | `puente-biblioteca-mar.png` | `ae2bc474-0ffa-49b0-b3fc-b5915b2616cf` | s05: la biblioteca da a un balcón sobre el mar (recortado su marco derecho) |
 | `puente-mar-mesa.png` | `14810838-3973-4674-8cf5-0553bb400ada` (reemplaza a `5f16057f…`) | s05: oficina de un puerto del Callao hacia 1850: el mar por la puerta, el escritorio a la derecha |
 | `puente-paris-ny.png` | `27890c65-de8e-4c57-ae67-5a2c3975a786` (reemplaza a `ed2d6655…`) | s06: techos de París, un 747 sobre las nubes, Manhattan con las Torres Gemelas |
+| `puente-paris-ny-cielo.png` | recorte de `puente-paris-ny.png` (`27890c65…`), hecho con un script en la sesión | s06: el cielo, las nubes y el 747 del puente, sin la segunda Torre Eiffel ni el segundo Manhattan; es el que se usa |
 | `paris-1980.png` | `2c21273e-64e6-44fd-92b7-e4cfd759e3a3` | s06: París hacia 1980 (Torre Eiffel, Sacré-Cœur, columna Morris, un 2CV y un Renault 5) |
 | `ny-1980.png` | `1cec16d5-3b7d-4642-a266-4b7257590275` | s06: Bajo Manhattan desde Nueva Jersey hacia 1980 (Torres Gemelas, taxis Checker) |
 | `lima-2000.png` | `21640e70-9e3f-4f3a-b8e5-c4c16074a9a3` | s04: la misma calle de `lima-calles.png` con fachadas pintadas y autos de la Lima del 2000 |
@@ -184,3 +185,15 @@ Las cuatro dudosas de verdad (sin WAV que las explique): `s02-nadador` (001 y 00
 **Medallón de Marcos Cueto.** Redibujo con Higgsfield, en el estilo de `medallon-quiroz-b.png`, de la foto *Marcos Cueto ICHST 2025 MRD.jpg* de **Mike Dickison**, licencia **CC BY 4.0**, vía Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Marcos_Cueto_ICHST_2025_MRD.jpg). Crédito: «Foto: Mike Dickison, CC BY 4.0, vía Wikimedia Commons», que va en la descripción del video. La licencia permite obras derivadas con atribución. Se cotejó con la foto: el pelo, la barba, la bufanda y la sonrisa coinciden, y el rostro sale algo más delgado. Es una ilustración basada en la foto, no la foto.
 
 **Retratos que no se pudieron conseguir (2026-12-08).** No hay foto libre de **Félix Denegri Luna** (1919–1998, según Wikidata), **Herbert S. Klein** ni **Franklin Pease**. La única de **Fernand Braudel** en Commons (Jerry Bauer, 1988, solapa de un libro, 434 × 563 px) tiene un pedido de borrado. Siguen como silueta sin rasgos (lección I2) hasta que Gerson dé una foto para redibujar.
+
+**Segunda opinión antes del render de revisión (2026-12-08).** Decisiones tomadas con cuadros fijos antes y después, por encargo de Gerson:
+
+| Consulta | Decisión | Motivo |
+|---|---|---|
+| Medallón de Cueto | Se queda | Se lo reconoce (pelo, barba, bufanda, sonrisa); a 260 px el rostro algo más delgado no se nota, y una silueta le quitaría el único rostro real de la escena además de Quiroz |
+| Puente París → Nueva York (s06) | Se ajusta: `puente-paris-ny-cielo.png` | El puente original repetía la Torre Eiffel junto a la de `paris-1980` y las Torres Gemelas junto a las de `ny-1980`. El nuevo es un recorte del mismo original (x 575–1625, y 330–766 de 2688 × 1152, ampliado a 2600 × 1080, bordes fundidos): quedan el cielo, las nubes y el 747. Sin generación nueva; misma licencia que el original. Queda algo blando por la ampliación (2,5 ×); se ve solo durante el paneo de 2,4 s. Además, el medallón de Quiroz entra cuando la cámara ya llegó (antes aparecía en pleno paneo) |
+| s03, cinco piezas con texto | Se recorta a cuatro | La tira «GOBIERNO MILITAR · 1968–1980» sale 0,2 s antes del primer afiche (queda 5,5 s en pantalla); después conviven la ficha de Velasco y los tres afiches |
+| s04, clip de Lima | `ritmo` 0,5 | A velocidad normal casi todo el color cambiaba en 2 s, contra el rótulo «lento». A la mitad, el cambio ocupa la frase «la economía y la sociedad, a un paso más lento» (21,6–24,4 s). El clip corre a 12 cuadros por segundo efectivos |
+| s07, la cita del prefacio | 8,6 s | Entra 0,25 s antes y sale 0,3 s después; la ficha «1995» entra 0,3 s después de su palabra. El validador ya no avisa |
+| `[VERIFICAR]` de licencias y música | Sin tocar | No bloquean un render de revisión; siguen pendientes para la publicación |
+

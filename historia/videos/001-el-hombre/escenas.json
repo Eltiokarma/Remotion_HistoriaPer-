@@ -1917,7 +1917,7 @@
       "x": 1810,
       "y": 952,
       "alinea": "derecha",
-      "hasta": 24.06,
+      "hasta": 12.47,
       "caja": false,
       "abajo": 996
      },
@@ -2148,7 +2148,7 @@
         "w": 1700,
         "h": 956,
         "bucle": 10.0,
-        "ritmo": 1,
+        "ritmo": 0.5,
         "en": 21.0,
         "entra": "corte",
         "sombra": false
@@ -2159,7 +2159,7 @@
         "x": 850.0,
         "y": -19,
         "w": 1700,
-        "en": 31.0,
+        "en": 41.0,
         "entra": "aparece",
         "dura": 0.3,
         "sombra": false
@@ -3139,7 +3139,7 @@
       "x": 4600,
       "y": 700,
       "w": 220,
-      "en": 11.700000000000001,
+      "en": 13.05,
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
@@ -3148,7 +3148,7 @@
         "COLUMBIA UNIVERSITY",
         "NUEVA YORK"
        ],
-       "en": 12.1,
+       "en": 13.45,
        "lado": "abajo",
        "size": 24,
        "margen": 14
@@ -3177,7 +3177,7 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/v9/puente-paris-ny.png",
+      "src": "imagenes/higgsfield/v9/puente-paris-ny-cielo.png",
       "x": 2960,
       "y": 540,
       "w": 2600,
@@ -3707,7 +3707,7 @@
     ],
     "rotulos": [
      {
-      "en": 11.48,
+      "en": 11.23,
       "forma": "cita",
       "texto": "«…la mayoría de estudiosos consideraba anecdótico, intratable por lo espinoso y hasta de cierta utilidad práctica»",
       "x": 960,
@@ -3715,11 +3715,11 @@
       "alinea": "centro",
       "pie": "A. W. QUIROZ, PREFACIO, P. 31",
       "ancho": 1400,
-      "hasta": 19.46,
+      "hasta": 19.76,
       "caja": true
      },
      {
-      "en": 19.66,
+      "en": 19.96,
       "forma": "ficha",
       "texto": [
        "1995",
