@@ -24769,17 +24769,17 @@
       "en": 9.07,
       "dura": 0.95,
       "x": 14825,
-      "y": 768,
-      "escala": 1.167,
+      "y": 769,
+      "escala": 1.165,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PELIGRO, ULLOA2, VEEDORES"
      },
      {
       "en": 12.31,
       "dura": 0.95,
-      "x": 14925,
-      "y": 752,
-      "escala": 1.118,
+      "x": 14926,
+      "y": 753,
+      "escala": 1.116,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: AGUIRRE, VEEDORES, PELIGRO"
      },
@@ -24832,7 +24832,7 @@
       "en": 61.39,
       "dura": 0.95,
       "x": 16150,
-      "y": 1413,
+      "y": 1409,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PREMIO6"
@@ -24840,34 +24840,36 @@
      {
       "en": 72.91,
       "dura": 0.95,
-      "x": 14745,
-      "y": 815,
+      "x": 14250,
+      "y": 1390,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PURGATORIO"
      },
      {
-      "en": 77.41,
-      "dura": 0.95,
+      "en": 75.96,
+      "dura": 2.4,
       "x": 16936,
       "y": 305,
       "escala": 1.3,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: RELEVO"
+      "peso": "solemne",
+      "motivo": "viaje por el riel de 1760 a 1764: el salto se recorre",
+      "viaje": 14,
+      "anticipa": 0.012
      },
      {
       "en": 90.81,
       "dura": 1.2,
-      "x": 17011,
-      "y": 658,
-      "escala": 0.777,
+      "x": 16952,
+      "y": 660,
+      "escala": 0.773,
       "peso": "pesado",
       "motivo": "«Madrid ya había aceptado relevar a Ulloa»: la orden llega a Amat"
      },
      {
       "en": 95.25,
       "dura": 0.95,
-      "x": 16054,
+      "x": 15941,
       "y": 937,
       "escala": 0.794,
       "peso": "pesado",
@@ -24894,29 +24896,29 @@
      {
       "en": 111.51,
       "dura": 0.65,
-      "x": 17059,
-      "y": 690,
-      "escala": 0.722,
+      "x": 16505,
+      "y": 817,
+      "escala": 0.845,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: LISTA, RECREA6, ORDEN_T"
      },
      {
       "en": 112.16,
       "dura": 1.1,
-      "x": 16731,
-      "y": 764,
-      "escala": 0.728,
+      "x": 16753,
+      "y": 773,
+      "escala": 0.715,
       "peso": "pesado",
       "motivo": "la lista: de quién son los delitos (de los que Amat dejó pasar)"
      },
      {
       "en": 113.75,
       "dura": 0.95,
-      "x": 16864,
-      "y": 945,
-      "escala": 1.003,
+      "x": 17182,
+      "y": 1204,
+      "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: DELITOS, BERANGER, RECREA6"
+      "motivo": "va a lo que nombra la voz: DELITOS, BERANGER"
      },
      {
       "en": 121.67,
@@ -24930,18 +24932,18 @@
      {
       "en": 124.4,
       "dura": 0.95,
-      "x": 16751,
-      "y": 759,
-      "escala": 0.716,
+      "x": 16926,
+      "y": 680,
+      "escala": 0.908,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CITA74, CONSEJO, RECREA6B"
      },
      {
       "en": 131.26,
       "dura": 1.0,
-      "x": 17091,
-      "y": 943,
-      "escala": 0.79,
+      "x": 17119,
+      "y": 952,
+      "escala": 0.775,
       "peso": "pesado",
       "motivo": "Alasta, que seguía en el Perú: se presenta antes de la venganza"
      }
@@ -25010,10 +25012,10 @@
        "peso": "pesado"
       },
       {
-       "en": 77.41,
-       "dura": 0.95,
+       "en": 75.96,
+       "dura": 2.4,
        "ano": 1764,
-       "peso": "pesado"
+       "peso": "solemne"
       },
       {
        "en": 90.81,
@@ -27577,10 +27579,6 @@
        ],
        [
         101.99,
-        113.75
-       ],
-       [
-        121.67,
         165.1
        ]
       ]
@@ -27615,7 +27613,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16500,
+      "x": 16540,
       "y": 1200,
       "ancho": 130,
       "en": 62.54,
@@ -27633,10 +27631,6 @@
        ],
        [
         112.16,
-        113.75
-       ],
-       [
-        121.67,
         165.1
        ]
       ]
@@ -27645,7 +27639,7 @@
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
       "x": 16150.0,
-      "y": 1286,
+      "y": 1291,
       "ancho": 400,
       "en": 63.33,
       "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
@@ -27690,8 +27684,8 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14470,
-      "y": 1090,
+      "x": 14270,
+      "y": 1210,
       "ancho": 600,
       "en": 73.66,
       "texto": [
@@ -27769,10 +27763,6 @@
        ],
        [
         112.16,
-        113.75
-       ],
-       [
-        121.67,
         165.1
        ]
       ]
@@ -27836,7 +27826,7 @@
       "id": "DELITOS",
       "tipo": "tira",
       "x": 17082,
-      "y": 1330,
+      "y": 1350,
       "ancho": 560,
       "en": 114.5,
       "texto": [
@@ -27956,7 +27946,7 @@
       "id": "FIADOR",
       "tipo": "tira",
       "x": 16580,
-      "y": 1480,
+      "y": 1500,
       "ancho": 520,
       "en": 133.12,
       "texto": [
@@ -27981,7 +27971,7 @@
        "clase": "represalia",
        "en": 142.82
       },
-      "selloAncho": 0.951
+      "selloAncho": 0.97
      }
     ],
     "memoria": {
@@ -29456,17 +29446,17 @@
      ]
     },
     "inicio": {
-     "x": 17091,
-     "y": 943,
-     "escala": 0.79
+     "x": 17119,
+     "y": 952,
+     "escala": 0.775
     },
     "tomas": [
      {
       "en": 8.63,
       "dura": 0.95,
-      "x": 17070,
-      "y": 623,
-      "escala": 0.737,
+      "x": 17009,
+      "y": 625,
+      "escala": 0.735,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ARECHE, VISITADOR, CITA74"
      },
@@ -29500,17 +29490,17 @@
      {
       "en": 48.08,
       "dura": 1.3,
-      "x": 18468,
-      "y": 1048,
-      "escala": 0.819,
+      "x": 18936,
+      "y": 1065,
+      "escala": 0.751,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUZCO, TRADICION, TUPAC"
      },
      {
       "en": 53.84,
       "dura": 1.0,
-      "x": 18328,
-      "y": 1109,
+      "x": 18600,
+      "y": 1189,
       "escala": 0.946,
       "peso": "pesado",
       "motivo": "«fue apresado y ejecutado»: a su foto, para que el sello se lea (28 px, §24.1)"
@@ -29518,9 +29508,9 @@
      {
       "en": 56.51,
       "dura": 0.9,
-      "x": 18468,
-      "y": 1048,
-      "escala": 0.819,
+      "x": 18542,
+      "y": 991,
+      "escala": 0.744,
       "peso": "pesado",
       "motivo": "la fecha de la ejecución y su fuente, junto a su foto, el tiempo de leerla"
      },
@@ -29536,9 +29526,9 @@
      {
       "en": 88.74,
       "dura": 1.3,
-      "x": 19198,
-      "y": 1064,
-      "escala": 0.917,
+      "x": 19318,
+      "y": 924,
+      "escala": 1.066,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_ABOLIDO, INTEND, DESPOTICA"
      },
@@ -29546,7 +29536,7 @@
       "en": 93.91,
       "dura": 0.95,
       "x": 19138,
-      "y": 675,
+      "y": 676,
       "escala": 0.746,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ESCOBEDO, INTEND, DESPOTICA"
@@ -32002,7 +31992,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16500,
+      "x": 16540,
       "y": 1200,
       "ancho": 130,
       "en": -1,
@@ -32020,7 +32010,7 @@
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
       "x": 16150.0,
-      "y": 1286,
+      "y": 1291,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
@@ -32038,8 +32028,8 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14470,
-      "y": 1090,
+      "x": 14270,
+      "y": 1210,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -32149,6 +32139,10 @@
       "atenua": [
        [
         -1,
+        8.63
+       ],
+       [
+        15.13,
         102.83
        ]
       ]
@@ -32157,7 +32151,7 @@
       "id": "DELITOS",
       "tipo": "tira",
       "x": 17082,
-      "y": 1330,
+      "y": 1350,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -32264,7 +32258,7 @@
       "id": "FIADOR",
       "tipo": "tira",
       "x": 16580,
-      "y": 1480,
+      "y": 1500,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -32295,7 +32289,7 @@
        "clase": "represalia",
        "en": -1
       },
-      "selloAncho": 0.951,
+      "selloAncho": 0.97,
       "atenua": [
        [
         0.0,
@@ -32648,8 +32642,8 @@
      {
       "id": "TRADICION",
       "tipo": "tira",
-      "x": 17780,
-      "y": 1510,
+      "x": 18180,
+      "y": 1590,
       "ancho": 560,
       "en": 48.58,
       "texto": [
@@ -34383,24 +34377,24 @@
     },
     "inicio": {
      "x": 19138,
-     "y": 675,
+     "y": 676,
      "escala": 0.746
     },
     "tomas": [
      {
       "en": 5.41,
       "dura": 0.95,
-      "x": 17460,
-      "y": 1569,
-      "escala": 1.3,
+      "x": 17569,
+      "y": 1297,
+      "escala": 0.878,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: INEFICACIA, TRADICION"
+      "motivo": "va a lo que nombra la voz: INEFICACIA, TRADICION, TUPAC"
      },
      {
       "en": 10.89,
       "dura": 0.95,
-      "x": 17461,
-      "y": 1569,
+      "x": 18227,
+      "y": 1788,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ABSUELTOS, INEFICACIA, TRADICION"
@@ -34408,8 +34402,8 @@
      {
       "en": 14.35,
       "dura": 0.95,
-      "x": 18187,
-      "y": 1731,
+      "x": 18247,
+      "y": 1788,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: GUIRIOR, NINGUNA, INEFICACIA"
@@ -34417,25 +34411,25 @@
      {
       "en": 22.23,
       "dura": 0.95,
-      "x": 18426,
-      "y": 1782,
-      "escala": 1.118,
+      "x": 18466,
+      "y": 1804,
+      "escala": 1.202,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: AMAT_R, GUIRIOR, NINGUNA"
      },
      {
       "en": 24.69,
       "dura": 0.95,
-      "x": 18490,
-      "y": 1678,
-      "escala": 1.101,
+      "x": 18449,
+      "y": 1705,
+      "escala": 1.031,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CORRUPTELAS, NINGUNA, AMAT_R"
      },
      {
       "en": 30.17,
       "dura": 0.95,
-      "x": 19500,
+      "x": 19380,
       "y": 1673,
       "escala": 1.3,
       "peso": "pesado",
@@ -34445,7 +34439,7 @@
       "en": 34.71,
       "dura": 0.95,
       "x": 19520,
-      "y": 1698,
+      "y": 1678,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: FIADORES, CARGOS_R"
@@ -34454,7 +34448,7 @@
       "en": 38.97,
       "dura": 0.95,
       "x": 19520,
-      "y": 1698,
+      "y": 1678,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ACREEDORES, DEMANDAS, CARGOS_R"
@@ -37024,7 +37018,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16500,
+      "x": 16540,
       "y": 1200,
       "ancho": 130,
       "en": -1,
@@ -37042,7 +37036,7 @@
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
       "x": 16150.0,
-      "y": 1286,
+      "y": 1291,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
@@ -37060,8 +37054,8 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14470,
-      "y": 1090,
+      "x": 14270,
+      "y": 1210,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -37175,7 +37169,7 @@
       "id": "DELITOS",
       "tipo": "tira",
       "x": 17082,
-      "y": 1330,
+      "y": 1350,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -37274,7 +37268,7 @@
       "id": "FIADOR",
       "tipo": "tira",
       "x": 16580,
-      "y": 1480,
+      "y": 1500,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -37305,7 +37299,7 @@
        "clase": "represalia",
        "en": -1
       },
-      "selloAncho": 0.951,
+      "selloAncho": 0.97,
       "atenua": [
        [
         -1,
@@ -37436,6 +37430,10 @@
       "atenua": [
        [
         -1,
+        5.41
+       ],
+       [
+        10.89,
         130.03
        ]
       ]
@@ -37443,8 +37441,8 @@
      {
       "id": "TRADICION",
       "tipo": "tira",
-      "x": 17780,
-      "y": 1510,
+      "x": 18180,
+      "y": 1590,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -37462,7 +37460,7 @@
         5.41
        ],
        [
-        14.35,
+        22.23,
         130.03
        ]
       ]
@@ -37586,7 +37584,7 @@
       "id": "INEFICACIA",
       "tipo": "tira",
       "x": 17896,
-      "y": 1680,
+      "y": 1760,
       "ancho": 480,
       "en": 6.16,
       "texto": [
@@ -37607,7 +37605,7 @@
       "id": "ABSUELTOS",
       "tipo": "tira",
       "x": 17896,
-      "y": 1850,
+      "y": 1890,
       "ancho": 520,
       "en": 11.64,
       "texto": [
@@ -37627,7 +37625,7 @@
       "id": "GUIRIOR",
       "tipo": "foto",
       "x": 18440,
-      "y": 1700,
+      "y": 1900,
       "ancho": 200,
       "en": 15.1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
@@ -37674,7 +37672,7 @@
       "id": "NINGUNA",
       "tipo": "tira",
       "x": 18390,
-      "y": 1970,
+      "y": 2110,
       "ancho": 620,
       "en": 17.22,
       "texto": "PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO",
@@ -38062,7 +38060,7 @@
       "id": "DEMANDAS_SOLES",
       "tipo": "tira",
       "x": 19620.0,
-      "y": 2048,
+      "y": 2049,
       "ancho": 400,
       "en": 43.39,
       "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
@@ -40916,9 +40914,9 @@
      {
       "en": 103.84,
       "dura": 1.3,
-      "x": 21953,
-      "y": 1699,
-      "escala": 1.077,
+      "x": 21973,
+      "y": 1688,
+      "escala": 1.05,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTA, RESUMEN9, CUENTA"
      }
@@ -43327,7 +43325,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16500,
+      "x": 16540,
       "y": 1200,
       "ancho": 130,
       "en": -1,
@@ -43345,7 +43343,7 @@
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
       "x": 16150.0,
-      "y": 1286,
+      "y": 1291,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
@@ -43363,8 +43361,8 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14470,
-      "y": 1090,
+      "x": 14270,
+      "y": 1210,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -43478,7 +43476,7 @@
       "id": "DELITOS",
       "tipo": "tira",
       "x": 17082,
-      "y": 1330,
+      "y": 1350,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -43577,7 +43575,7 @@
       "id": "FIADOR",
       "tipo": "tira",
       "x": 16580,
-      "y": 1480,
+      "y": 1500,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -43608,7 +43606,7 @@
        "clase": "represalia",
        "en": -1
       },
-      "selloAncho": 0.951,
+      "selloAncho": 0.97,
       "atenua": [
        [
         0.05,
@@ -43746,8 +43744,8 @@
      {
       "id": "TRADICION",
       "tipo": "tira",
-      "x": 17780,
-      "y": 1510,
+      "x": 18180,
+      "y": 1590,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -43885,7 +43883,7 @@
       "id": "INEFICACIA",
       "tipo": "tira",
       "x": 17896,
-      "y": 1680,
+      "y": 1760,
       "ancho": 480,
       "en": -1,
       "texto": [
@@ -43906,7 +43904,7 @@
       "id": "ABSUELTOS",
       "tipo": "tira",
       "x": 17896,
-      "y": 1850,
+      "y": 1890,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -43926,7 +43924,7 @@
       "id": "GUIRIOR",
       "tipo": "foto",
       "x": 18440,
-      "y": 1700,
+      "y": 1900,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
@@ -43962,7 +43960,7 @@
       "id": "NINGUNA",
       "tipo": "tira",
       "x": 18390,
-      "y": 1970,
+      "y": 2110,
       "ancho": 620,
       "en": -1,
       "texto": "PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO",
@@ -44216,7 +44214,7 @@
       "id": "DEMANDAS_SOLES",
       "tipo": "tira",
       "x": 19620.0,
-      "y": 2048,
+      "y": 2049,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
@@ -45278,7 +45276,7 @@
       "id": "RESUMEN9",
       "tipo": "tira",
       "x": 22121,
-      "y": 2040,
+      "y": 2060,
       "ancho": 760,
       "en": 104.44,
       "texto": [
@@ -46577,9 +46575,9 @@
      ]
     },
     "inicio": {
-     "x": 21953,
-     "y": 1699,
-     "escala": 1.077
+     "x": 21973,
+     "y": 1688,
+     "escala": 1.05
     },
     "tomas": [
      {
@@ -46702,7 +46700,7 @@
      {
       "en": 100.13,
       "dura": 0.95,
-      "x": 25335,
+      "x": 25320,
       "y": 934,
       "escala": 1.118,
       "peso": "pesado",
@@ -46712,7 +46710,7 @@
       "en": 107.73,
       "dura": 1.25,
       "x": 25235,
-      "y": 1524.0,
+      "y": 1564.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «LA MISMA PLAYA · 1825», que cobra vida (transición 1)"
@@ -46721,7 +46719,7 @@
       "en": 134.61,
       "dura": 0.5,
       "x": 24595,
-      "y": 1560,
+      "y": 1619,
       "escala": 0.885,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA2, AMAT10, TRES10"
@@ -49269,7 +49267,7 @@
      {
       "id": "BOLSA6",
       "tipo": "recorte",
-      "x": 16500,
+      "x": 16540,
       "y": 1200,
       "ancho": 130,
       "en": -1,
@@ -49287,7 +49285,7 @@
       "id": "PREMIO6_SOLES",
       "tipo": "tira",
       "x": 16150.0,
-      "y": 1286,
+      "y": 1291,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 1 MILLÓN DE SOLES DE HOY*",
@@ -49305,8 +49303,8 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14470,
-      "y": 1090,
+      "x": 14270,
+      "y": 1210,
       "ancho": 600,
       "en": -1,
       "texto": [
@@ -49420,7 +49418,7 @@
       "id": "DELITOS",
       "tipo": "tira",
       "x": 17082,
-      "y": 1330,
+      "y": 1350,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -49519,7 +49517,7 @@
       "id": "FIADOR",
       "tipo": "tira",
       "x": 16580,
-      "y": 1480,
+      "y": 1500,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -49550,7 +49548,7 @@
        "clase": "represalia",
        "en": -1
       },
-      "selloAncho": 0.951,
+      "selloAncho": 0.97,
       "atenua": [
        [
         -1,
@@ -49688,8 +49686,8 @@
      {
       "id": "TRADICION",
       "tipo": "tira",
-      "x": 17780,
-      "y": 1510,
+      "x": 18180,
+      "y": 1590,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -49827,7 +49825,7 @@
       "id": "INEFICACIA",
       "tipo": "tira",
       "x": 17896,
-      "y": 1680,
+      "y": 1760,
       "ancho": 480,
       "en": -1,
       "texto": [
@@ -49848,7 +49846,7 @@
       "id": "ABSUELTOS",
       "tipo": "tira",
       "x": 17896,
-      "y": 1850,
+      "y": 1890,
       "ancho": 520,
       "en": -1,
       "texto": [
@@ -49868,7 +49866,7 @@
       "id": "GUIRIOR",
       "tipo": "foto",
       "x": 18440,
-      "y": 1700,
+      "y": 1900,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-guirior.png",
@@ -49904,7 +49902,7 @@
       "id": "NINGUNA",
       "tipo": "tira",
       "x": 18390,
-      "y": 1970,
+      "y": 2110,
       "ancho": 620,
       "en": -1,
       "texto": "PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO",
@@ -50158,7 +50156,7 @@
       "id": "DEMANDAS_SOLES",
       "tipo": "tira",
       "x": 19620.0,
-      "y": 2048,
+      "y": 2049,
       "ancho": 400,
       "en": -1,
       "texto": "≈ 75 MILLONES DE SOLES DE HOY*",
@@ -50373,7 +50371,7 @@
       "id": "RESUMEN9",
       "tipo": "tira",
       "x": 22121,
-      "y": 2040,
+      "y": 2060,
       "ancho": 760,
       "en": -1,
       "texto": [
@@ -51025,8 +51023,8 @@
      {
       "id": "HERENCIA",
       "tipo": "tira",
-      "x": 25240,
-      "y": 1220,
+      "x": 25200,
+      "y": 1260,
       "ancho": 380,
       "en": 100.88,
       "texto": [
@@ -51043,7 +51041,7 @@
       "id": "V_PLAYA2",
       "tipo": "ventana",
       "x": 25235,
-      "y": 1540,
+      "y": 1580,
       "ancho": 640,
       "en": 107.23,
       "pie": "LA MISMA PLAYA · 1825",
@@ -51236,7 +51234,7 @@
       "id": "SIGUE",
       "tipo": "tira",
       "x": 26520,
-      "y": 630,
+      "y": 610,
       "ancho": 300,
       "en": 136.18,
       "texto": "1822 →",

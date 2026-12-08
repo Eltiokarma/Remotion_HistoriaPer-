@@ -286,11 +286,11 @@ def caja_pieza(p, marco):
         tam = p.get("tam", 28)
         w = max(ancho_texto(l, "maquina", tam, 0.03) for l in _lineas(p.get("texto")))
         if p.get("sub"):
-            w = max(w, ancho_texto(p["sub"], "mono", sub_de(tam, 0.62), 0.02))
+            w = max(w, ancho_texto(p["sub"], "mono", sub_de(tam, 1), 0.02))
         if p.get("ref"):
             w = max([w] + [ancho_texto(l, "mono", ref_tam(p), 0.02) for l in _lineas(p["ref"])])
         w += tam * 1.2 + max(4, tam * 0.2)
-        h = len(_lineas(p.get("texto"))) * tam * 1.14 + tam * 0.58 + (sub_de(tam, 0.62) * 1.2 + tam * 0.1 if p.get("sub") else 0) + (ref_tam(p) * REF["renglon"] * len(_lineas(p["ref"])) if p.get("ref") else 0)
+        h = len(_lineas(p.get("texto"))) * tam * 1.14 + tam * 0.58 + (sub_de(tam, 1) * 1.2 + tam * 0.1 if p.get("sub") else 0) + (ref_tam(p) * REF["renglon"] * len(_lineas(p["ref"])) if p.get("ref") else 0)
         return (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
     if t == "ventana":
         h = (a - 2 * marco["lado"]) * 9 / 16 + marco["lado"] + marco["pie"]

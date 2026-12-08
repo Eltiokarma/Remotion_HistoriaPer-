@@ -145,7 +145,8 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
       <div style={{ position: 'absolute', left: p.x, top: p.y, transform: `translate(-50%, -50%) rotate(${p.rot}deg) scale(${mix(1.18, 1, k)})`, opacity: clamp(k * 3) * op, background: PAPEL, color: TINTA, filter: [filtroAtenua(kAten), fs].filter(Boolean).join(' ') || undefined,
         padding: `${p.tam * 0.32}px ${p.tam * 0.6}px ${p.tam * 0.26 + refTam(tamRef(p)) * REF.renglon * renglonesRef(p.ref)}px`, borderLeft: `${Math.max(4, p.tam * 0.2)}px solid ${p.filete ?? TINTA}`, boxShadow: sombraCaja(3, p.tam / 26), whiteSpace: 'nowrap' }}>
         {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam, lineHeight: 1.14, letterSpacing: '0.03em' }}>{l}</div>)}
-        {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 0.62), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: '0.02em', marginTop: p.tam * 0.1 }}>{p.sub}</div> : null}
+        {/* el sub de la tira, al mismo cuerpo que el texto: 28 contra 26 parecía un error; lo ordenan familia, peso y color (auditoría tipográfica 2026-12-08) */}
+        {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 1), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: '0.02em', marginTop: p.tam * 0.1 }}>{p.sub}</div> : null}
         {p.ref ? <><AnchoRef texto={p.ref} tam={tamRef(p)} /><Referencia texto={p.ref} tam={tamRef(p)} derecha={p.tam * 0.6} abajo={p.tam * 0.16} /></> : null}
       </div>
     );
