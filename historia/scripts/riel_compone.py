@@ -212,8 +212,24 @@ def numero_nivel(size):
 
 
 def sub_de(tam, k):
-    """El `sub` de una tira (k = 0,62) o ficha (0,56): nunca baja del nivel 3 (Riel/Escena.tsx, `subDe`)."""
+    """El `sub` de una tira (k = 1) o ficha (0,56): nunca baja del nivel 3 (Riel/Escena.tsx, `subDe`)."""
     return max(NIVEL3, tam * k)
+
+
+# piso de lectura medido en PANTALLA (auditoría tipográfica 2026-12-08): el cuerpo de una tira o ficha, mientras la voz la
+# nombra, a 24 px o más (un 1080p en un celular apaisado: ~11 pt, el piso del teléfono). En el mundo, el nivel 3 ya es 26,
+# pero la cámara del corcho lo muestra entre 0,6 y 1,3.
+PISO_CUERPO = 24
+
+
+def cuerpo_mundo(p):
+    """El cuerpo del texto de una tira o ficha en px del mundo (Riel/Escena.tsx); None si la pieza no tiene cuerpo que leer."""
+    tam = p.get("tam", 28)
+    if p["tipo"] == "tira":
+        return tam
+    if p["tipo"] == "ficha" and p.get("texto"):
+        return sub_de(tam, 0.93)
+    return None
 
 
 def franja_sello(ancho):

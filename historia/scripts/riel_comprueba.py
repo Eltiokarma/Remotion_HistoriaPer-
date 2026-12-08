@@ -168,6 +168,7 @@ def comprobar(S, props, EP, caja, alto_img=None):
     atras = {}
     rot = [r for r in (props.get("rotulos") or []) if isinstance(r, dict)]
     cerca_ref = {}          # id → la escala de cámara más cercana con que se ve su referencia (§24.8)
+    cerca_cuerpo = {}       # id → la escala más cercana mientras se lee su cuerpo (piso en pantalla, auditoría tipográfica 2026-12-08)
     for d0, d1, c in estados:
         e = c["escala"]
         if e > 1.6:          # dentro de una foto
@@ -187,6 +188,10 @@ def comprobar(S, props, EP, caja, alto_img=None):
             vis.append((p, bx, a0, a1))
             if p.get("ref") and a1 - a0 >= 1.0:
                 cerca_ref[p["id"]] = max(cerca_ref.get(p["id"], 0), e)
+            if p.get("en", -1) >= 0 and C.cuerpo_mundo(p):        # mientras se lee: desde que entra, lo que tarda en leerse
+                lee = p["en"] + len(_texto_pieza(p)) / 17 + 1.0
+                if min(a1, lee) - a0 >= 0.4:
+                    cerca_cuerpo[p["id"]] = max(cerca_cuerpo.get(p["id"], 0), e)
         # etiquetas de hitos a la vista
         etq = []
         for hid, st in props["hitos"].items():
@@ -250,6 +255,10 @@ def comprobar(S, props, EP, caja, alto_img=None):
         px = C.ref_tam(piezas[pid]) * e
         if px < C.REF["pantalla"] - 0.05:
             av.append(f"{S.s}: la referencia «{piezas[pid]['ref']}» de {pid} mide {px:.1f} px en pantalla con la cámara más cercana (piso {C.REF['pantalla']} px, §24.8)")
+    for pid, e in cerca_cuerpo.items():
+        px = C.cuerpo_mundo(piezas[pid]) * e
+        if px < C.PISO_CUERPO - 0.05:
+            av.append(f"{S.s}: el cuerpo de {pid} se lee a {px:.1f} px en pantalla mientras la voz lo nombra (cámara a {e:.2f}; piso {C.PISO_CUERPO} px)")
     for pid, vs in atras.items():
         vs.sort()
         junt = [vs[0]]
