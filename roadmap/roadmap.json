@@ -4112,27 +4112,29 @@
       "id": "p-prologo-estetica-2026-12-08",
       "fase": "e1",
       "titulo": "Prólogo: ronda estética de Gerson (puentes entre lugares, carrusel vertical de s03, París y Nueva York de 1980, Lima del 2000, medallón de Cueto)",
-      "entregable": "animatic_construir.py, escenas.json, fuentes.md, 12 recursos nuevos en R2 (imagenes/higgsfield/v9/)",
-      "estado": "en_curso",
+      "entregable": "animatic_construir.py, escenas.json, fuentes.md, 12 recursos nuevos en R2 (imagenes/higgsfield/v9/); render de revisión a 720p (historia/out/prologo-final/prologo-el-hombre-720p.mp4, fuera de git)",
+      "estado": "hecho",
       "depende_de": [
         "p-prologo-arbitraje-p2p3-2026-12-08"
       ],
       "prevista": null,
       "real": {
         "inicio": "2026-12-08",
-        "fin": null
+        "fin": "2026-12-08"
       },
       "bloqueo": null,
       "evidencia": [
-        "historia/videos/001-el-hombre/fuentes.md"
+        "historia/videos/001-el-hombre/fuentes.md",
+        "historia/videos/001-el-hombre/animatic_construir.py",
+        "historia/videos/001-el-hombre/auditoria_2026-12-08/decisiones_gerson.html"
       ],
       "tiempo": {
         "humano_min": null,
         "agente": null,
-        "render_s": null,
-        "maquina": null
+        "render_s": 1725,
+        "maquina": "contenedor de la sesión en la nube (4 núcleos, 15 GB)"
       },
-      "nota": "Cada imagen se revisó de cerca por coherencia; cuatro se corrigieron. El render final (~50 MB) lo hace una sesión aparte, a pedido de Gerson."
+      "nota": "Cada imagen se revisó de cerca por coherencia; cuatro se corrigieron. El render final (~50 MB) lo hace una sesión aparte, a pedido de Gerson. Segunda opinión y render el 2026-12-08: puente París–Nueva York recortado (sin Torre Eiffel ni Manhattan repetidos), Lima a ritmo 0,5, s03 con cuatro piezas con texto, cita de s07 a 8,6 s; decisiones en fuentes.md. Render medido: 14 341 cuadros a 1440 × 810 en 6 tramos, 1725 s; recodificado a 1280 × 720, 50,6 MB, 7:58 (ffprobe). Los [VERIFICAR] de licencias y música siguen pendientes para la publicación."
     }
   ]
 }
