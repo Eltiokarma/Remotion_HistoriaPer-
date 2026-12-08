@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **112** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **113** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -109,6 +109,7 @@ gantt
   Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie :done, e1revisiongerson20261205hi, 2026-12-05, 1d
   Prólogo auditoría en paralelo (tipografía, audiovision, audiovision-2, alineación visual, color) y árbitro :done, pprologoauditoriaparalela20261208, 2026-12-08, 1d
   Prólogo aplicar la prioridad 1 del arbitraje (zona segura, s08, s09, música sin quena ni bombo, tema completo, tope de +5 dB, ducking) :done, pprologoarbitrajep120261208, 2026-12-08, 1d
+  Prólogo quitar las cinco preguntas y aplicar las prioridades 2 y 3 del arbitraje :done, pprologoarbitrajep2p320261208, 2026-12-08, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -682,6 +683,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 896 s en contenedor de la nube de Claude (14 601 cuadros a escala 0,5, 6 tramos, concurrencia 3) · tokens ¿?
   - Nota: Duración nueva: 8:06,7. Las pistas de s07–s09 son provisionales hasta que Gerson las escuche. Faltan las prioridades 2 y 3 y los puntos [Gerson].
   - Evidencia: [auditoria_2026-12-08/arbitraje_2026-12-08.md](historia/videos/001-el-hombre/auditoria_2026-12-08/arbitraje_2026-12-08.md)
+- [x] **Prólogo: quitar las cinco preguntas y aplicar las prioridades 2 y 3 del arbitraje** `p-prologo-arbitraje-p2p3-2026-12-08` — ✅ hecho
+  - Entregable: animatic_construir.py, musica_construir.py, src/ (GraficoNiveles, LaCuenta, Mesa, Rotulos, Tarjeta), voz s08, fuentes.md, decisiones_gerson.html; render de revisión historia/out/prologo-p2.mp4 (fuera de git)
+  - Depende de: `p-prologo-arbitraje-p1-2026-12-08`
+  - Prevista: — · Real: 2026-12-08
+  - Tiempo: H ¿? · A ¿? · R 960 s en contenedor de la nube de Claude (14 341 cuadros a escala 0,5, 6 tramos, concurrencia 3; t04 y t05 dos veces) · tokens ¿?
+  - Nota: Duración 7:58,1. Cambio 24 bloqueado (WAV de Suno). Bloquea publicar: licencias y cinco pistas sin origen ([VERIFICAR] en fuentes.md). Música de s07–s09 provisional hasta que Gerson la oiga.
+  - Evidencia: [auditoria_2026-12-08/arbitraje_2026-12-08.md](historia/videos/001-el-hombre/auditoria_2026-12-08/arbitraje_2026-12-08.md) · [auditoria_2026-12-08/decisiones_gerson.html](historia/videos/001-el-hombre/auditoria_2026-12-08/decisiones_gerson.html)
 
 ### Episodio 0·3 · La deuda defraudada
 

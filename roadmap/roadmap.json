@@ -4080,6 +4080,33 @@
         "maquina": "contenedor de la nube de Claude (14 601 cuadros a escala 0,5, 6 tramos, concurrencia 3)"
       },
       "nota": "Duración nueva: 8:06,7. Las pistas de s07–s09 son provisionales hasta que Gerson las escuche. Faltan las prioridades 2 y 3 y los puntos [Gerson]."
+    },
+    {
+      "id": "p-prologo-arbitraje-p2p3-2026-12-08",
+      "fase": "e1",
+      "titulo": "Prólogo: quitar las cinco preguntas y aplicar las prioridades 2 y 3 del arbitraje",
+      "entregable": "animatic_construir.py, musica_construir.py, src/ (GraficoNiveles, LaCuenta, Mesa, Rotulos, Tarjeta), voz s08, fuentes.md, decisiones_gerson.html; render de revisión historia/out/prologo-p2.mp4 (fuera de git)",
+      "estado": "hecho",
+      "depende_de": [
+        "p-prologo-arbitraje-p1-2026-12-08"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": "2026-12-08"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/auditoria_2026-12-08/arbitraje_2026-12-08.md",
+        "historia/videos/001-el-hombre/auditoria_2026-12-08/decisiones_gerson.html"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 960,
+        "maquina": "contenedor de la nube de Claude (14 341 cuadros a escala 0,5, 6 tramos, concurrencia 3; t04 y t05 dos veces)"
+      },
+      "nota": "Duración 7:58,1. Cambio 24 bloqueado (WAV de Suno). Bloquea publicar: licencias y cinco pistas sin origen ([VERIFICAR] en fuentes.md). Música de s07–s09 provisional hasta que Gerson la oiga."
     }
   ]
 }

@@ -270,3 +270,27 @@ Render de revisión: `historia/out/prologo-p1.mp4` (fuera de git), 14 601 cuadro
 
 `npm run typecheck`, `npm run reglas` (179 archivos) y `npm run validar -- 001-el-hombre` sin errores; solo avisos de beats que la Mesa no usa y los dos `[VERIFICAR]` de licencias.
 Pendiente: prioridades 2 y 3, los puntos **[Gerson]** y una escucha de las pistas nuevas de s07–s09.
+
+## Estado de la revisión · prioridades 2 y 3 aplicadas y corte de las cinco preguntas (2026-12-08, orquestador)
+
+**Corte pedido por Gerson.** Quitadas de la voz de s08 las frases «Nos haremos cinco preguntas… ¿impunes?» (36,40–45,05 s de la toma, fundido de 10 ms), con sus chips, el recuadro ¿IMPUNES?, sus efectos y su lugar en el guion (`guion-v2.md`, en comentario). El video pasa de 8:06,7 a 7:58,1. Esto deja sin objeto los cambios 20 y 36b.
+
+**Prioridad 2.**
+- **Aplicados:** 8 (París a 719/316), 9 (REGRESIÓN a 280/80), 10 (preguntas de s03 en 1040; velo 0,96), 11, 12, 13 (el barco arranca en 540 y llega a 700), 14 (cita textual del prefacio, p. 31, recortada con «…» para que se lea en 8 s; la ficha 1995 entra con «cinco»), 15, 16, 17 (+0,2 s al contacto; cada botín suena a su material; tic en las capas de s04; foley en s06, s07 y s09), 18, 19, 21 (estados de música reales; fuera la excepción `estados-musica`), 22 y 23 (tabla de origen en `fuentes.md`, con cinco pistas `[VERIFICAR]`).
+- **Sin objeto por el corte:** 20.
+
+**Prioridad 3.**
+- **Aplicados:** 25 (s00 entra en 0,2 s), 26 (medallón 640/540 y libro 1280/540; se conserva el «1870»), 27, 28 (lujos y Estado a y 420, las dos etiquetas arriba a la misma altura), 29, 30 (s02; s01 queda como está porque su libro centrado es el esquema A), 31 (gráfico a 0,85, no a 0,70: a 0,70 no se leen los rótulos), 32, 33, 34, 35 (excepción de paleta para los rojos aclarados de s00 y s08), 36a y 37.
+- **Bloqueado:** 24, porque necesita los WAV de Suno para anclar las capas.
+
+**Arreglo encontrado al medir.** `musica_construir.py` calculaba el largo antes de quitar los silencios, así que s08 salía de 41,6 s para una escena de 48,6 s y los últimos 7 s iban sin música. Ahora mide el resultado y agrega pistas hasta cubrir la escena. Solo cambió `s08-p6.mp3`.
+
+**Medido en `out/prologo-p2.mp4`.** Validador sin errores. Distancia entre la voz y la música, en dB:
+
+| Escena | s01 | s02 | s03 | s05 | s08 | s09 |
+|---|---|---|---|---|---|---|
+| Música bajo la voz | 23,9 | 24,3 | 25,1 | 23,9 | 23,1 | 24,9 |
+
+Cuando calla la voz, la música sube +4,3 / +1,4 / +6,2 / +5,8 / +8,7 dB en s01, s02, s03, s05 y s08. El tema del cierre llega a su acorde y se funde. s00, s04, s06 y s07 no se pueden medir con la resta de la voz (g ≠ 1).
+
+**Lo que queda para Gerson:** `decisiones_gerson.html` (solo lo urgente) y §5.
