@@ -28,7 +28,7 @@ const mueve = z.object({
 type CapaIn = {
   id?: string;
   tipo: 'imagen' | 'texto' | 'tiza' | 'pila' | 'barra' | 'flecha' | 'engranaje' | 'siluetas' | 'pizarra' | 'velo' | 'caja' | 'aves' | 'luz' | 'regla' | 'dispersion' | 'particulas' | 'video' | 'corcho' | 'pieza' | 'relacion' | 'hilo' | 'acta' | 'mascota' | 'recorte' | 'sorpresa'
-    | 'nubes' | 'fuego' | 'viento' | 'caida' | 'reflejo' | 'monedas' | 'muro' | 'equis' | 'animal' | 'mapa';
+    | 'nubes' | 'fuego' | 'viento' | 'caida' | 'reflejo' | 'monedas' | 'muro' | 'equis' | 'animal' | 'mapa' | 'varas';
   [k: string]: unknown;
 };
 
@@ -44,7 +44,10 @@ export const esquemaCapa: z.ZodType<CapaIn> = z.lazy(() =>
       // · reflejo (w × h: la columna de luz sobre el agua; `n`) · monedas (w × h; `datos.de`, `datos.a`, `n`, `dura`, `datos.plata`)
       // · muro (w; `src`, `datos.cols`, `datos.filas`, `dura`, `datos.aleja`) · equis (w × h: la caja que tacha; `datos.quita`)
       // · animal (una mascota con ciclos: `datos` = la mascota de la escena Riel) · mapa (w × h; `datos.encuadre`, `datos.lugares`)
-      'nubes', 'fuego', 'viento', 'caida', 'reflejo', 'monedas', 'muro', 'equis', 'animal', 'mapa']),
+      'nubes', 'fuego', 'viento', 'caida', 'reflejo', 'monedas', 'muro', 'equis', 'animal', 'mapa',
+      // varas (w × h: columnas de largo sobre una base común con una regla que cambia de escala; `datos` documentado en
+      // components/graficos/DosVaras.tsx. Ep. 1, ESC 9, «dos varas de medir»; laboratorio, muestra 23)
+      'varas']),
     /** Imagen: ruta en public/videos/<video>/ (o `compartido/...`). */
     src: z.string().optional(),
     x: z.number().default(960),

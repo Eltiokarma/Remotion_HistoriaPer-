@@ -19,6 +19,7 @@ import { MarcaRecreacion } from '../../components/expediente/Recreacion';
 import { MascotaCiclo } from '../../components/expediente/Mascota';
 import { MapaPapel } from '../../components/expediente/MapaPapel';
 import { Caida, Equis, Fuego, LluviaMonedas, Muro, Nubes, Reflejo, Viento } from '../../components/expediente/Vivo';
+import { DosVaras } from '../../components/graficos/DosVaras';
 
 type P = z.infer<typeof esquema>;
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -482,6 +483,7 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
   if (c.tipo === 'muro') return <div style={{ ...vivo, height: undefined, opacity: c.opacidad * (1 - s), transform: `translate(-50%, -100%)` }}><Muro t={t} en={c.en} dura={c.dura === 0.6 ? 3 : c.dura} w={c.w} src={src(c.src)} cols={d.cols ?? 12} filas={d.filas ?? 8}
     aspecto={d.aspecto} aleja={d.aleja} semilla={c.semilla} /></div>;
   if (c.tipo === 'equis') return <div style={{ ...vivo, opacity: c.opacidad }}><Equis t={t} en={c.en} w={c.w} h={H} quita={d.quita} semilla={c.semilla} color={c.color === 'tinta' ? undefined : colorDe(c.color, pal)} /></div>;
+  if (c.tipo === 'varas') return <div style={vivo}><DosVaras t={t} w={c.w} h={H} d={d as Parameters<typeof DosVaras>[0]['d']} src={src} /></div>;
   if (c.tipo === 'animal') return <div style={{ position: 'absolute', left: 0, top: 0, opacity: c.opacidad }}><MascotaCiclo m={d} t={t} fps={fps} /></div>;
   if (c.tipo === 'mapa') return <div style={vivo}><MapaPapel w={c.w} h={H} t={t} encuadre={d.encuadre} lugares={d.lugares ?? []} titulo={d.titulo} mar={d.mar} tierra={d.tierra} apaga={d.apaga} src={c.src} />{hijos}</div>;
   if (c.tipo === 'luz') {
