@@ -1004,7 +1004,6 @@ S.pz("TUPAC", "foto", 1780, -130, YP, 200, "Túpac Amaru Segundo", src=RT + "tup
 S.pz("TRADICION", "tira", 1780, -330, 1150, 560, "en la tradición de Guamán Poma", texto=["HACIA 1615 · GUAMÁN POMA", "1749 · ULLOA Y JUAN", "1780 · TÚPAC AMARU II"], sub="LA MISMA DENUNCIA, A LO LARGO DE 165 AÑOS · Q, PP. 112-113", tam=30, filete="#3E5C9E")
 S.luz("h-rebelion-1780", A("en la tradición de Guamán Poma"), A("En mil setecientos ochenta y cuatro"))
 S.mod("TUPAC", "Fue apresado y ejecutado", desfase=0.5, sello={"texto": "APRESADO Y EJECUTADO", "clase": "represalia", "en": None})
-S.plano(A("Fue apresado y ejecutado") + 0.1, ["TUPAC", "TRADICION"], emax=1.1, motivo="«fue apresado y ejecutado»: a su foto, para que el sello se lea (28 px, §24.1)")
 S.sfx.append({"en": round(A("Fue apresado y ejecutado") + 0.5, 2), "nombre": "sello", "volumen": 0.45})
 # tanda 3 (§25.6): la fecha de la ejecución no está en Quiroz. Su fuente va una sola vez, en una tira junto a la foto de Túpac Amaru
 # (la etiqueta del riel no la repite: RIEL["h-ejecucion-1781"]["fuente_en"]), y la cámara se queda en él lo que tarda en leerse.
@@ -1013,9 +1012,14 @@ S.sfx.append({"en": round(A("Fue apresado y ejecutado") + 0.5, 2), "nombre": "se
 S.hito("h-ejecucion-1781")
 # (G5, auditoría del riel del 5 dic.: sin cuentas escritas en la línea; antes «1776 · CASI 5 AÑOS»)
 # (TUPAC queda en y 1350: el motor la baja 720 px bajo V_CUZCO; la tira va a su derecha, a su altura)
-S.pz("FUENTE_1781", "tira", 1780, 240, 1330, 430, "mayo de mil setecientos ochenta y uno", texto="FECHA DE LA EJECUCIÓN", sub="NO ESTÁ EN QUIROZ", ref="REAL ACADEMIA DE LA HISTORIA · CH. WALKER (2014)", tam=26)   # tanda 4 (§24.8): la fuente, chica en la esquina
-S.plano(A("mayo de mil setecientos ochenta y uno"), ["TUPAC", "FUENTE_1781"], emax=1.1, dura=0.9, ano=1781,
-        motivo="la fecha de la ejecución y su fuente, junto a su foto, el tiempo de leerla")
+S.pz("FUENTE_1781", "tira", 1780, 240, 1330, 430, "mayo de mil setecientos ochenta y uno", texto="FECHA DE LA EJECUCIÓN", sub="NO ESTÁ EN QUIROZ", ref="REAL ACADEMIA DE LA HISTORIA · CH. WALKER (2014)", tam=26, cam=False)   # tanda 4 (§24.8): la fuente, chica en la esquina
+# auditoría de dirección del piso (2026-12-08): tres movimientos en 8,5 s para tres piezas juntas (la vuelta a 0,75, el plano del sello y el de la
+# fuente) dejaban la síntesis de 165 años a 21 px y la fuente a 21. Una sola toma de lectura para el párrafo, al asentarse la vuelta de la foto:
+# sin la cinta, a 1,0, Túpac Amaru, la síntesis y el lugar de la fuente; quieta hasta la foto de lo abolido. El sello queda más grande que con
+# el plano de antes (0,946) y la vuelta ancha, que orienta (la foto del Cuzco vuelve a su lugar), se conserva. `corre=-270`: el borde
+# izquierdo de la síntesis cae en el margen 96 y Túpac Amaru en el tercio 640; la mitad derecha, de aire hacia la foto de lo abolido
+toma_lectura(S, A("en la tradición de Guamán Poma") + 1.0, ["TRADICION", "TUPAC", "FUENTE_1781"], cinta=False, corre=-270, dura=1.0,
+             motivo="el párrafo de Túpac Amaru: la tradición, el sello de la ejecución y la fuente de su fecha, en un mismo cuadro")
 S.quita("FUENTE_1781", A("abolió dos de las cosas"))   # ya leída, se descuelga mientras la cámara está dentro de V_ABOLIDO: no le quita sitio a s08
 S.hito("h-intendencias-1784", "En mil setecientos ochenta y cuatro")
 # (G5, auditoría del riel del 5 dic.: sin cuentas escritas en la línea; antes «1780 · 4 AÑOS»)
