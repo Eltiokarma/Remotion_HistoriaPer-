@@ -256,8 +256,9 @@ export const RielMundo: React.FC<{
         const bajoCuna = cursor !== null && (() => { const cx = xDeAno(linea, cursor); return left < cx + 66 && left + estimado > cx - 66; })();
         if (ancho < 90 || bajoCuna) return null;
         return (
-          <div key={`t${s.x0}`} style={{ position: 'absolute', left, top: y + ALTO_RIEL / 2 - 32, maxWidth: ancho, overflow: 'hidden', textOverflow: 'ellipsis',
-            fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1, color: LETRA_CHICA, letterSpacing: '0.08em', whiteSpace: 'nowrap' }}>{texto}</div>
+          <div key={`t${s.x0}`} style={{ position: 'absolute', left, top: y + ALTO_RIEL / 2 - 38, maxWidth: ancho, overflow: 'hidden', textOverflow: 'ellipsis',
+            // 6 px arriba para la tilde de la mayúscula: con lineHeight 1 la caja la cortaba («REBELION», auditoría 2026-12-08)
+            fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1, paddingTop: 6, color: LETRA_CHICA, letterSpacing: '0.08em', whiteSpace: 'nowrap' }}>{texto}</div>
         );
       })}
 
