@@ -900,7 +900,7 @@ class Esc:
                 if nombradas and min(C.cuerpo_mundo(P[i]) for i in nombradas) * enc["escala"] < C.PISO_CUERPO:
                     solo = [i for i in dict.fromkeys(g["ids"]) if P[i]["tipo"] != "fuera"] or list(dict.fromkeys(g["ids"]))
                     enc2, ids2 = self._abre(solo, g["t"], g.get("emax", 1.3), P)
-                    if enc2["escala"] > enc["escala"] * 1.03:
+                    if enc2["escala"] > enc["escala"] * 1.03 and self._cortadas(enc2, g["t"]) <= self._cortadas(enc, g["t"]):
                         enc, ids = enc2, ids2
                         EP.cuenta["tomas_al_piso"] = EP.cuenta.get("tomas_al_piso", 0) + 1
             if g.get("sale"):
@@ -910,7 +910,7 @@ class Esc:
                 leer = [i for i in dict.fromkeys(g["ids"]) if C.cuerpo_mundo(P[i]) and P[i].get("en", -1) >= 0]
                 if leer and min(C.cuerpo_mundo(P[i]) for i in leer) * enc["escala"] < C.PISO_CUERPO:
                     enc2, ids2 = self._abre(leer, g["t"], g.get("emax", 1.3), P)
-                    if enc2["escala"] > enc["escala"] * 1.03:
+                    if enc2["escala"] > enc["escala"] * 1.03 and self._cortadas(enc2, g["t"]) <= self._cortadas(enc, g["t"]):
                         t2 = max(g["t"] + 1.6, max(P[i]["en"] for i in leer) - 0.2)
                         tomas.append({"en": round(t2, 2), "dura": 0.95, **enc2, "peso": "pesado", "motivo": f"se acerca a lo que hay que leer: {', '.join(ids2[:3])}", "ano": g["ano"], "_ids": ids2})
                         EP.cuenta["tomas_al_piso"] = EP.cuenta.get("tomas_al_piso", 0) + 1
@@ -973,6 +973,23 @@ class Esc:
             t.pop("abre", None)
             t.pop("_ids", None)
         return out, cur
+
+    def _cortadas(self, enc, t):
+        """Cuántas piezas con texto ya clavadas a `t` quedan a la vista pero cruzando la zona segura de la pantalla (x < 70,
+        x > 1850, y > 1040: la de composicion_comprueba). Para no aceptar una toma más cerrada que corta más texto."""
+        e, n = enc["escala"], 0
+        for pid, (k, p, mods, _) in EP.piezas.items():
+            if k > self.k or p["tipo"] not in C.CON_TEXTO or (k == self.k and p["en"] > t + 1.0):
+                continue
+            if any("sale" in kw and (km < self.k or kw["sale"] < t + 1.5) for km, kw in mods):
+                continue
+            x0, y0, x1, y1 = C.caja_pieza(p, MARCO)
+            sx0, sx1, sy0, sy1 = 960 + (x0 - enc["x"]) * e, 960 + (x1 - enc["x"]) * e, 540 + (y0 - enc["y"]) * e, 540 + (y1 - enc["y"]) * e
+            if sx1 < 0 or sx0 > 1920 or sy1 < 0 or sy0 > 1080:
+                continue
+            if sx0 < 70 or sx1 > 1850 or sy1 > 1040:
+                n += 1
+        return n
 
     def _abre(self, ids, t, emax, P):
         """El encuadre de un grupo, abierto hasta dejar ENTERA cualquier pieza con texto que el borde iba a cortar (si alejarse cuesta

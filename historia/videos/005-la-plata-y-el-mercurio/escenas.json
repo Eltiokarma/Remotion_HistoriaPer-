@@ -4215,9 +4215,9 @@
      {
       "en": 27.65,
       "dura": 0.95,
-      "x": 10587,
-      "y": 770,
-      "escala": 1.032,
+      "x": 10318,
+      "y": 600,
+      "escala": 0.761,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: JJ44, LLEGO, CAPT"
      },
@@ -4233,20 +4233,20 @@
      {
       "en": 38.59,
       "dura": 0.95,
-      "x": 10891,
-      "y": 361,
-      "escala": 1.146,
+      "x": 10398,
+      "y": 702,
+      "escala": 0.723,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: LOND, QUIROZ, OCT44"
+      "motivo": "va a lo que nombra la voz: LOND, MAR44, V_QUITO"
      },
      {
       "en": 41.59,
       "dura": 0.95,
-      "x": 10482,
-      "y": 545,
-      "escala": 0.825,
+      "x": 10398,
+      "y": 702,
+      "escala": 0.723,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: REG46, LIBRO, V_QUITO"
+      "motivo": "va a lo que nombra la voz: REG46, MAR44, LOND"
      },
      {
       "en": 45.31,
@@ -4521,10 +4521,6 @@
       "atenua": [
        [
         -1,
-        38.59
-       ],
-       [
-        41.59,
         96.81
        ]
       ]
@@ -4544,10 +4540,6 @@
       "atenua": [
        [
         -1,
-        41.59
-       ],
-       [
-        45.31,
         96.81
        ]
       ]
@@ -5124,7 +5116,7 @@
       "atenua": [
        [
         24.13,
-        41.59
+        38.59
        ],
        [
         45.31,
@@ -5191,7 +5183,7 @@
       "ref": "Q, P. 65",
       "atenua": [
        [
-        41.59,
+        38.59,
         96.81
        ]
       ]
@@ -5211,7 +5203,7 @@
       ],
       "atenua": [
        [
-        41.59,
+        38.59,
         96.81
        ]
       ]
@@ -5254,10 +5246,6 @@
       "atenua": [
        [
         38.59,
-        41.59
-       ],
-       [
-        45.31,
         68.26
        ],
        [
@@ -14163,15 +14151,6 @@
       "escala": 0.6,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_JUICIO, JUECES, CICLO"
-     },
-     {
-      "en": 85.4,
-      "dura": 0.95,
-      "x": 820,
-      "y": 796,
-      "escala": 1.3,
-      "peso": "pesado",
-      "motivo": "se acerca a lo que hay que leer: CICLO"
      }
     ],
     "cursor": {
@@ -14246,12 +14225,6 @@
       {
        "en": 82.5,
        "dura": 1.3,
-       "ano": 1565,
-       "peso": "pesado"
-      },
-      {
-       "en": 85.4,
-       "dura": 0.95,
        "ano": 1565,
        "peso": "pesado"
       }
@@ -16284,10 +16257,6 @@
        [
         55.36,
         82.5
-       ],
-       [
-        85.4,
-        95.53
        ]
       ]
      },
@@ -16517,10 +16486,6 @@
            [
             82.5,
             83.8
-           ],
-           [
-            85.4,
-            86.35
            ]
           ]
          },
@@ -16597,13 +16562,7 @@
       "bando": "denuncio",
       "rot": -1.5,
       "ref": "Q, P. 77",
-      "alto": 297,
-      "atenua": [
-       [
-        85.4,
-        95.53
-       ]
-      ]
+      "alto": 297
      },
      {
       "id": "V_JUICIO",
@@ -16726,13 +16685,7 @@
          "peso": "natural"
         }
        ]
-      },
-      "atenua": [
-       [
-        85.4,
-        95.53
-       ]
-      ]
+      }
      },
      {
       "id": "JUECES",
@@ -18220,9 +18173,9 @@
      ]
     },
     "inicio": {
-     "x": 820,
-     "y": 796,
-     "escala": 1.3
+     "x": 630,
+     "y": 790,
+     "escala": 0.6
     },
     "tomas": [
      {
@@ -19994,7 +19947,7 @@
       },
       "atenua": [
        [
-        -1,
+        21.3,
         148.39
        ]
       ]
@@ -20080,7 +20033,7 @@
       "alto": 297,
       "atenua": [
        [
-        -1,
+        21.3,
         148.39
        ]
       ]
@@ -20112,7 +20065,7 @@
       },
       "atenua": [
        [
-        -1,
+        21.3,
         148.39
        ]
       ]
@@ -20145,7 +20098,7 @@
       ],
       "atenua": [
        [
-        0.0,
+        21.3,
         148.39
        ]
       ]
@@ -20166,7 +20119,7 @@
       ],
       "atenua": [
        [
-        0.0,
+        21.3,
         148.39
        ]
       ]
@@ -29633,15 +29586,6 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUZCO, TRADICION, TUPAC"
      },
      {
-      "en": 49.68,
-      "dura": 0.95,
-      "x": 17800,
-      "y": 1315,
-      "escala": 1.135,
-      "peso": "pesado",
-      "motivo": "se acerca a lo que hay que leer: TRADICION, TUPAC"
-     },
-     {
       "en": 53.84,
       "dura": 1.0,
       "x": 18600,
@@ -29717,12 +29661,6 @@
       {
        "en": 48.08,
        "dura": 1.3,
-       "ano": 1780,
-       "peso": "pesado"
-      },
-      {
-       "en": 49.68,
-       "dura": 0.95,
        "ano": 1780,
        "peso": "pesado"
       },
@@ -32754,7 +32692,7 @@
       },
       "atenua": [
        [
-        49.68,
+        53.84,
         56.51
        ]
       ]
