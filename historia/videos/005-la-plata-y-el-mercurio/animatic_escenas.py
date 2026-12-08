@@ -1215,7 +1215,7 @@ abajo_v(S, "V_CUENTA", 1806, "LA CUENTA DE QUIROZ", [I_QUIROZ])                 
 S.olvida([1781, 1784], 0.0)          # la ejecución y las intendencias no se explican en la cuenta: años sueltos
 # nota 39: el cierre ya no repite «entre tres y seis»: dice «más de la mitad», y se escriben las dos décadas de Ulloa
 # revisión de Karma: la tira, con el borde izquierdo de la foto (medido en pantalla: foto y tira en x 650; con dx 251 la tira caía 128 px a la derecha) y 29 px de aire bajo la foto
-S.pz("RESUMEN9", "tira", 1806, 131, YC + 460, 760, "más de la mitad del gasto", en=round(fin9 + 0.9, 2), motivo="sin voz: al volver al corcho, en la cola, la imagen que junta lo dicho", texto=["EN LOS AÑOS DE ULLOA: MÁS DE LA MITAD DEL GASTO", "1750-59 · 59 %     1760-69 · 55 %"],
+S.pz("RESUMEN9", "tira", 1806, 131, YC + 460, 760, "más de la mitad del gasto", en=round(fin9 + 0.9, 2), motivo="sin voz: al volver al corcho, en la cola, la imagen que junta lo dicho", texto=["EN LOS AÑOS DE ULLOA: MÁS DE LA MITAD DEL GASTO", "1750-59 · 59 % — 1760-69 · 55 %"],   # con raya: los cinco espacios los juntaba el navegador y el 59 % se pegaba a la década siguiente (auditoría tipográfica 2026-12-08)
      sub="CÁLCULO «PROVISIONAL» Y «CONSERVADOR» · Q, CUADRO 1.2, P. 125", tam=28, filete="#b3261e")
 S.rotulos = []
 S.cierra()
