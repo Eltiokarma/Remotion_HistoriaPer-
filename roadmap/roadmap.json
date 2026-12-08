@@ -4077,15 +4077,15 @@
       "id": "tipografia-bloque2-2026-12-08",
       "fase": "e1",
       "titulo": "Tipografía del Ep. 1 · bloque 2: jerarquía y piso de lectura en pantalla",
-      "entregable": "Ficha (título tam·1,2; cuerpo y sub al nivel 3), tira (sub al cuerpo del texto), acta (cuatro cuerpos, cifras alineadas en el nombre), aviso del comprobador para cuerpo bajo 24 px de pantalla mientras se lee, y motor: la toma encuadra solo lo nombrado si el contexto lo deja bajo el piso, y se acerca a lo que hay que leer al volver de una foto. Ep. 1: avisos de cuerpo 21 → 12; mediana del cuerpo al entrar 26,1 → 30,2 px; piezas bajo 24 px 25 → 14. Falta: el repaso de alineación (los avisos de composición subieron de 102 a 120: casi alineadas 9 → 21) y 12 piezas en tomas fijas escritas a mano",
-      "estado": "en_curso",
+      "entregable": "Ficha (título tam·1,2; cuerpo y sub al nivel 3), tira (sub al cuerpo del texto), acta (cuatro cuerpos, cifras alineadas en el nombre), aviso del comprobador para cuerpo bajo 24 px de pantalla mientras se lee, y motor: la toma encuadra solo lo nombrado si el contexto lo deja bajo el piso, y se acerca a lo que hay que leer al volver de una foto, sin cortar más texto por el borde. Repaso de alineación del corcho después del cambio de tamaños. Ep. 1: avisos de cuerpo 21 → 13; mediana del cuerpo al entrar 26,1 → 30,2 px; piezas bajo 24 px 25 → 15; avisos de composición 106 → 101 (casi alineadas 13 → 10, todas previas). Quedan las tomas anchas escritas a mano (CONTRABANDO, CICLO…): decisión de dirección por plano",
+      "estado": "hecho",
       "depende_de": [
         "tipografia-bloque1-2026-12-08"
       ],
       "prevista": null,
       "real": {
         "inicio": "2026-12-08",
-        "fin": null
+        "fin": "2026-12-08"
       },
       "bloqueo": null,
       "evidencia": [
