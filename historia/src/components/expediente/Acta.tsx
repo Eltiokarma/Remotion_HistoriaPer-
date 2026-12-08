@@ -3,6 +3,7 @@ import { asienta, clamp, mix, tramo } from '../../direction/anim';
 import { Papel } from '../atmosfera/Papel';
 import { FiltroDesgaste } from '../graficos/svg';
 import { fuente } from '../../estilo/fuentes';
+import { ConCifras } from '../texto/Cifras';
 import { textura } from '../../estilo/recursos';
 import { TINTA } from './Corcho';
 import { BANDOS, MarcoBando, PestanaBando, type Bando } from './Bandos';
@@ -328,7 +329,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
   // el golpe de cada sello mueve apenas la hoja (papel sobre carpeta: no se deforma, se sacude 2 px)
   const golpe = [...sellos.map((s) => s.en), ...(continua ? [continua.en] : [])].reduce((g, en) => g + asienta(t, en, 2.2, 38, 16), 0);
   // el texto completo ocupa su lugar desde el principio (invisible) y la máquina escribe encima: nada se corre al escribir
-  const reserva = (completo: string, escrito: string, estilo: React.CSSProperties) => (
+  const reserva = (completo: React.ReactNode, escrito: React.ReactNode, estilo: React.CSSProperties) => (
     <div style={{ position: 'relative', ...estilo }}>
       <div style={{ visibility: 'hidden' }}>{completo || ' '}</div>
       <div style={{ position: 'absolute', left: 0, top: 0, right: 0 }}>{escrito}</div>
@@ -336,9 +337,17 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
   );
   // campo pendiente (acta abierta): una línea en blanco, punteada, del alto de un renglón
   const enBlanco = (tam: number) => <div style={{ height: tam * 1.22, width: '62%', borderBottom: `2px dotted ${ETIQUETA}99` }} />;
-  const campo = (c: CampoActa, tam: number, fam: string = fuente.maquina) =>
-    c.valor === '' ? enBlanco(tam) : reserva(c.valor, aMaquina(c.valor, t, c.en, cps), { fontFamily: fam, fontSize: tam, color: TINTA, lineHeight: 1.22 });
-  const etiqueta = (s: string) => <div style={{ fontFamily: fuente.imprenta, fontSize: densa ? 19 : 25, color: ETIQUETA, letterSpacing: '0.08em', lineHeight: 1, marginBottom: densa ? 2 : 4 }}>{s}</div>;
+  // en IM Fell, las cifras van alineadas como en el resto del episodio (§24.2·1): «ANTONIO DE ULLOA (1716-1795)» salía con
+  // las cifras de estilo antiguo (auditoría tipográfica 2026-12-08)
+  const campo = (c: CampoActa, tam: number, fam: string = fuente.maquina) => {
+    if (c.valor === '') return enBlanco(tam);
+    const escrito = aMaquina(c.valor, t, c.en, cps);
+    const imp = fam === fuente.imprenta;
+    return reserva(imp ? <ConCifras texto={c.valor} /> : c.valor, imp ? <ConCifras texto={escrito} /> : escrito, { fontFamily: fam, fontSize: tam, color: TINTA, lineHeight: 1.22 });
+  };
+  // cuatro cuerpos en el acta (auditoría tipográfica 2026-12-08): nombre 46, encabezado 34, cargo y filas 28, etiquetas 22;
+  // antes eran seis, y el encabezado (igual en todas las actas) pesaba lo mismo que el nombre
+  const etiqueta = (s: string) => <div style={{ fontFamily: fuente.imprenta, fontSize: densa ? 18 : 22, color: ETIQUETA, letterSpacing: '0.08em', lineHeight: 1, marginBottom: densa ? 2 : 4 }}>{s}</div>;
   // dónde cae cada sello: uno solo, como siempre; dos pasos, el primero más arriba y el segundo debajo, girado al revés
   const lugar = (i: number) => (dosPasos
     ? (i === 0 ? { x: 46, y: 636, ancho: 280, rot: -7 } : { x: 58, y: 778, ancho: 280, rot: 3 })
@@ -378,7 +387,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
           ))}
           {/* encabezado */}
           <div style={{ position: 'absolute', left: 56, right: 56, top: 34, display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', borderBottom: `3px double ${ETIQUETA}`, paddingBottom: 12 }}>
-            <div style={{ fontFamily: fuente.imprenta, fontSize: 46, color: TINTA, letterSpacing: '0.06em' }}>{encabezado}</div>
+            <div style={{ fontFamily: fuente.imprenta, fontSize: 34, color: TINTA, letterSpacing: '0.06em' }}>{encabezado}</div>
             {sub ? <div style={{ fontFamily: fuente.maquina, fontSize: 26, color: ETIQUETA }}>{sub}</div> : null}
           </div>
           {/* columna de la foto */}
@@ -391,7 +400,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
             {campo(nombre, densa ? 40 : 46, fuente.imprenta)}
             <div style={{ height: densa ? 6 : 12 }} />
             {etiqueta(etiquetaCargo ?? 'CARGO Y AÑOS')}
-            {campo(cargo, densa ? 23 : 30)}
+            {campo(cargo, densa ? 23 : 28)}
           </div>
           {/* filas */}
           <div style={{ position: 'absolute', left: 400, right: 60, top: densa ? 300 : 330 }}>
