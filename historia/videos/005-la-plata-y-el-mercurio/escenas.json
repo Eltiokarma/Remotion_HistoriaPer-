@@ -24911,9 +24911,9 @@
      {
       "en": 32.57,
       "dura": 0.95,
-      "x": 15296,
-      "y": 887,
-      "escala": 0.875,
+      "x": 15305,
+      "y": 888,
+      "escala": 0.873,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: FAVOR, AMAT"
      },
@@ -27571,7 +27571,7 @@
       "ancho": 420,
       "en": 33.32,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
-      "tam": 26,
+      "tam": 28,
       "filete": "#5e6b4e",
       "ref": "Q, P. 88",
       "atenua": [
@@ -27790,7 +27790,7 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14270,
+      "x": 14250,
       "y": 1210,
       "ancho": 600,
       "en": 73.66,
@@ -32036,7 +32036,7 @@
       "ancho": 420,
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
-      "tam": 26,
+      "tam": 28,
       "filete": "#5e6b4e",
       "ref": "Q, P. 88",
       "atenua": [
@@ -32135,7 +32135,7 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14270,
+      "x": 14250,
       "y": 1210,
       "ancho": 600,
       "en": -1,
@@ -37059,7 +37059,7 @@
       "ancho": 420,
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
-      "tam": 26,
+      "tam": 28,
       "filete": "#5e6b4e",
       "ref": "Q, P. 88",
       "atenua": [
@@ -37158,7 +37158,7 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14270,
+      "x": 14250,
       "y": 1210,
       "ancho": 600,
       "en": -1,
@@ -43367,7 +43367,7 @@
       "ancho": 420,
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
-      "tam": 26,
+      "tam": 28,
       "filete": "#5e6b4e",
       "ref": "Q, P. 88",
       "atenua": [
@@ -43466,7 +43466,7 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14270,
+      "x": 14250,
       "y": 1210,
       "ancho": 600,
       "en": -1,
@@ -49312,7 +49312,7 @@
       "ancho": 420,
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
-      "tam": 26,
+      "tam": 28,
       "filete": "#5e6b4e",
       "ref": "Q, P. 88",
       "atenua": [
@@ -49411,7 +49411,7 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14270,
+      "x": 14250,
       "y": 1210,
       "ancho": 600,
       "en": -1,

@@ -874,7 +874,9 @@ S.pz("HOLGADO", "foto", 1760, 1400, YB + 330, 185, "el fiscal Diego de Holgado",
 S.plano(A("el fiscal Diego de Holgado") + 0.1, ["HOLGADO", "ULLOA2", "MESIA"], emax=1.2, motivo="«el fiscal Diego de Holgado le abrió a Ulloa…»: Holgado entra junto a los que defendían a los veedores; nada queda cortado bajo el riel")
 S.expresion("HOLGADO", "documento")
 S.fl("HOLGADO", "ULLOA2", "denuncia", "LE ABRE JUICIO DE RESIDENCIA", "le abrió a Ulloa", foco=6, curva=0.08, lado=1)   # lado 1: el rótulo tapaba la tira FAVOR (auditoría tipográfica 2026-12-08)
-S.pz("FAVOR", "tira", 1760, 900, YB + 330, 420, "a su favor", texto="PRIMERAS DECISIONES: A FAVOR DE ULLOA", sub="Q, P. 88", tam=25, filete="#5e6b4e")
+# auditoría de dirección del piso (2026-12-08): la toma ancha (0,875) es para la flecha de Amat a Ulloa, que se ve con sus dos extremos;
+# acercarse a FAVOR y volver a abrir al segundo sería mover por mover. La tira pasa del nivel 3 al 2 (26 → 28), como las demás tiras de dato
+S.pz("FAVOR", "tira", 1760, 900, YB + 330, 420, "a su favor", texto="PRIMERAS DECISIONES: A FAVOR DE ULLOA", sub="Q, P. 88", tam=28, filete="#5e6b4e")
 S.hito("h-amat-1761", "el nuevo virrey, Manuel de Amat", barra=1.6)
 S.pz("AMAT", "foto", 1760, 1960, YP + 112, 230, "Manuel de Amat", src=RT + "medallon-amat.png", pie="AMAT", bando="investigado", rot=1.5)
 S.expresion("AMAT", "furioso-neutral"); S.expresion("HOLGADO", "acusa", "iniciaron nuevas investigaciones"); S.expresion("AMAT", "ceno", "iniciaron nuevas investigaciones", desfase=0.4)
