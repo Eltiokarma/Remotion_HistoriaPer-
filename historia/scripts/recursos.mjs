@@ -131,6 +131,10 @@ function delVideo(video) {
     const ciclo = rel.match(/\/mascotas\/([^/]+)\/ciclos\//);
     // (la especie se busca solo en el episodio: src/ nombra a todas)
     if (ciclo) return new RegExp(`["']${ciclo[1]}["']|mascotas/${ciclo[1]}/`).test(delEpisodio);
+    // las poses sueltas de una mascota también viajan juntas: el código arma el nombre con la pose (`cuervo-${pose}.png` en
+    // Cuervo.tsx), así que «cuervo-chinche-frente» no aparece escrito en ningún lado y el render moría con un 404 (2026-12-08)
+    const pose = rel.match(/\/mascotas\/([^/]+)\/\1-[^/]+$/);
+    if (pose) return new RegExp(`["']${pose[1]}["']|mascotas/${pose[1]}/`).test(delEpisodio);
     const base = path.posix.basename(rel), raiz = base.replace(/\.[^.]+$/, '');
     if (texto.includes(base) || (raiz.length > 3 && texto.includes(raiz))) return true;
     // nombres que el código arma con una variable (`corcho/chinches/chinche-${color}.png`): carpeta y comienzo del nombre
