@@ -40,3 +40,8 @@ Reglas de YouTube para que los capítulos aparezcan: el primero en 0:00, al meno
 - Título y miniatura (prueba A/B), descripción con fuentes y declaración de voz generada (`CLAUDE.md` §1.1·1).
 - Los `[VERIFICAR]` de `linea.json` y de `fuentes.md`: ninguno puede ir a un render final.
 - Subtítulos: `subtitulos.es.srt` (258 bloques; los cortes dentro de una frase son estimados y se revisan contra el render).
+
+
+## Créditos de imágenes (8 de diciembre de 2026)
+
+- Retratos de José de La Mar y Juan Francisco de Vidal: fotos de «Foto historico», CC BY-SA 3.0, Wikimedia Commons (`File:Jose de La Mar 3.JPG`, `File:Francisco Vidal 1.jpg`). Los medallones redibujados se comparten con la misma licencia.

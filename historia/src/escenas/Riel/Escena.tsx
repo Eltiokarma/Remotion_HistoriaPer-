@@ -134,6 +134,20 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
   const ap = p.apaga ? 1 - 0.55 * encendido(t, p.apaga) : 1;
   if (p.sale !== undefined && t >= p.sale + 0.4) return null;
   const op = (p.sale !== undefined ? 1 - tramo(t, p.sale, 0.4, 'natural') : 1) * ap;
+  if (p.puente && p.src) {
+    // la imagen puente: sin marco, con los cuatro bordes difuminados, entra y sale con fundido (nunca cae)
+    const k = p.en < 0 ? 1 : tramo(t, p.en, 0.35, 'natural');
+    if (k <= 0) return null;
+    const h = p.ancho / (p.aspecto ?? 21 / 9);
+    const borde = 'linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%)';
+    const bordeV = 'linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%)';
+    return (
+      <div style={{ position: 'absolute', left: p.x - p.ancho / 2, top: p.y - h / 2, width: p.ancho, height: h, opacity: k * op,
+        WebkitMaskImage: `${borde}, ${bordeV}`, WebkitMaskComposite: 'source-in', maskImage: `${borde}, ${bordeV}`, maskComposite: 'intersect' }}>
+        <Img src={staticFile(p.src)} style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover' }} />
+      </div>
+    );
+  }
   if (p.tipo === 'tira') {
     const k = p.en < 0 ? 1 : tramo(t, p.en, 0.3, 'tenso');
     if (k <= 0) return null;

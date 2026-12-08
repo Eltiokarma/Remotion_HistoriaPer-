@@ -30,6 +30,8 @@ const SALIDA = 0.45;
 /** La referencia al libro sobre la cartela oscura (§24.8): el ocre de letra chica, 4,98:1 con la ventana al 83 % (`riel_compone.OCRE_CHICO`). */
 const REF_CARTELA = '#cbb488';
 
+/** Rojo del corrector para texto sobre fondo oscuro: ≥ 4,5:1 contra el respaldo rgba(20,16,12,.78). */
+const ROJO_SOBRE_OSCURO = '#ff6a5c';
 const colorDe = (c: string | undefined, pal: Paleta): string => {
   if (!c) return pal.fondo;
   if (c.startsWith('#') || c.startsWith('rgb')) return c;
@@ -325,7 +327,8 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
     const lineas: string[] = Array.isArray(c.texto) ? c.texto : [c.texto ?? ''];
     const sub = c.subraya === undefined ? -1 : tramo(t, c.subraya, 0.6, 'natural');
     const tac = c.tacha === undefined ? -1 : tramo(t, c.tacha, 0.55, 'tenso');
-    const color = colorDe(c.color, pal);
+    // el rojo del corrector sobre el respaldo oscuro no llega a 3:1; ahí va un rojo más claro, el mismo tono (auditoría de color del Ep. 2, 2026-12-08)
+    const color = c.respaldo && (c.color === 'rojo' || c.color === pal.rojo) ? ROJO_SOBRE_OSCURO : colorDe(c.color, pal);
     // énfasis (§24.5): la palabra lleva el color y el resto va en papel; apagado, la palabra vuelve a papel
     const enfasis: string | undefined = c.enfasis;
     const colorEnfasis = kApagaTexto > 0 ? `color-mix(in srgb, ${color} ${(100 * (1 - kApagaTexto)).toFixed(1)}%, ${pal.papel})` : color;

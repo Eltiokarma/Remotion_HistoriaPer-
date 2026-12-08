@@ -113,6 +113,7 @@ for h in _L["hitos"]:
 LINEA = {"desde": _L["desde"], "hasta": _L["hasta"], "px_por_ano": ESCALAS["resto"], "tramos": _tr, "hitos": _hitos}
 
 EP = M.Episodio(AQUI, RESP, ESCALAS, RIEL, linea=LINEA, a3=None)
+EP.bajo_riel = True      # 8-dic (alineación G-4/G-10): las tomas del corcho no dejan nada asomando bajo el riel de cuadro (riel_motor.Esc._bajo_riel, como el Ep. 1)
 for h in EP.linea["hitos"]:           # la barra dice lo que el rótulo no dice; sin texto, el rótulo
     if h.get("hasta") is not None and "barra" not in h:
         h["barra"] = h.get("rotulo", "")
@@ -393,6 +394,54 @@ for S, props in M.ESC:
         e["audio"] = a
         e["estado_musica"] = MUSICA_V2[S.s]["estado"]
     escenas.append(e)
+# ── Puentes entre lugares (Gerson, 2026-12-08; el patrón es `celdas_puente` del Prólogo). Cuando la cámara viaja por el riel de la
+# ventana de un lugar a la de otro (Lima o el Callao ↔ Londres, Londres ↔ las islas del guano), entre las dos ventanas aparece una
+# ilustración ancha que une los dos lugares, sin marco y con los bordes difuminados, por encima de las piezas del corcho que el viaje cruza y solo mientras dura el viaje: el espectador cruza
+# el océano en vez de mirar corcho vacío. Cada imagen tiene su versión en el otro sentido (no se espeja: San Pablo no se invierte).
+PUENTES = {("P", "L"): "puente-lima-londres.jpg", ("L", "P"): "puente-londres-lima.jpg",
+           ("L", "I"): "puente-londres-islas.jpg", ("I", "L"): "puente-islas-londres.jpg"}
+
+
+def _lugar(pie):
+    pie = (pie or "").upper()
+    if "LONDRES" in pie or "CITY" in pie:
+        return "L"
+    if "ISLAS" in pie:
+        return "I"
+    if any(k in pie for k in ("LIMA", "CALLAO", "COSTA", "PLAYA", "VALLE")):
+        return "P"
+    return None
+
+
+def puentes(props, sid):
+    vent = [p for p in props["piezas"] if p["tipo"] == "ventana"]
+
+    def cerca_de(x, t):
+        vv = [v for v in vent if v["en"] <= t + 0.5 and (v.get("sale") is None or v["sale"] >= t - 0.5)]
+        v = min(vv, key=lambda v: abs(v["x"] - x)) if vv else None
+        return v if v and abs(v["x"] - x) < 1800 else None     # la ventana tiene que estar donde la cámara sale o llega
+    n, prev = 0, None
+    for tm in props["tomas"]:
+        if prev and str(tm.get("motivo", "")).startswith("viaje por el riel") and abs(tm["x"] - prev["x"]) > 2500:
+            a, b = cerca_de(prev["x"], tm["en"]), cerca_de(tm["x"], tm["en"] + tm.get("dura", 0))
+            la, lb = (_lugar(a["pie"]) if a else None), (_lugar(b["pie"]) if b else None)
+            if la and lb and la != lb:
+                izq, der = (la, lb) if prev["x"] < tm["x"] else (lb, la)
+                src = PUENTES.get((izq, der))
+                ancho = min(7000, abs(tm["x"] - prev["x"]) - 900)
+                if src and ancho >= 1800:
+                    n += 1
+                    props["piezas"].append({"id": f"PUENTE_{sid}_{n}", "tipo": "imagen", "puente": True, "src": P2 + "puentes/" + src, "aspecto": round(21 / 9, 4),
+                                            "x": round((prev["x"] + tm["x"]) / 2), "y": round((prev["y"] + tm["y"]) / 2), "ancho": round(ancho), "z": 58, "rot": 0,
+                                            "en": round(tm["en"] - 0.15, 2), "sale": round(tm["en"] + tm.get("dura", 2.4) - 0.45, 2)})
+        prev = tm
+    return n
+
+
+N_PUENTES = sum(puentes(e["props"], e["id"]) for e in escenas)
+# el bono de Londres del tablero del Ep. 1 traía el Big Ben y el Parlamento neogótico (1840–70): en este episodio va la versión
+# corregida, con la abadía de Westminster de 1820 (auditoria_imagenes_2026-12-08.md). El archivo compartido no se toca.
+escenas = json.loads(json.dumps(escenas, ensure_ascii=False).replace("compartido/imagenes/expediente/recortes/bono-londres.png", P2 + "v10/bono-londres-1822.png"))
 video = {
     "id": "002-saqueo-patriota", "titulo": "Ep. 2 · Saqueo patriota", "formato": "largo", "fps": 30, "ancho": 1920, "alto": 1080,
     "paleta": {"fondo": "#1c1b19", "papel": "#ede4d3", "ocre": "#c2a878", "rojo": "#b3261e", "verde": "#5e6b4e"},
@@ -400,9 +449,8 @@ video = {
     "atmosfera": {"grano": 0.08, "vineta": 0.4},
     "excepciones": [
         {"regla": "paleta", "motivo": "ilustraciones de Higgsfield y de la galería del Ep. 3; la paleta de relaciones del expediente (tintas de flecha, el ultramar del gato) y los "
-                                      "dos bandos, almagre y añil, fijos para la serie (DIRECCION_EXPEDIENTE §8 y §17.4); las banderas de planos_v5 §3.1, desaturadas"},
+                                      "dos bandos, almagre y añil, fijos para la serie (DIRECCION_EXPEDIENTE §8 y §17.4); las banderas de planos_v5 §3.1, desaturadas. Las definiciones neutras («VIRREINATO =», «BILLETE =», «PLATA PIÑA =», «PREFECTO =») llevan filete ocre; el rojo queda para la culpa y el corrector (auditoría de color del 8-dic). El almagre y el añil marcan además «adentro» y «afuera» en el gancho: son las dos orillas del episodio, no bandos"},
         {"regla": "texto-repite-voz", "escenas": ["s00", "s02", "s03", "s05"], "motivo": "la pregunta central, la pregunta de la segunda mitad, la respuesta y la palabra del episodio se escriben mientras se dicen"},
-        {"regla": "pregunta-tardia", "motivo": "la pregunta central suena hacia los 0:37; el bucle se abre en los primeros 10 s: un país en guerra que firma un préstamo (guion-v5)"},
         {"regla": "intensidad-plana", "motivo": "la curva es la del guion v5 (3·2·3·4·3·4·3·5·3·3): sube, baja y tiene un solo pico en la ESC 7"},
         {"regla": "duraciones-parejas", "motivo": "las escenas duran lo que dura su voz (s03, s04 y s05 quedan a menos de 10 %); adentro de cada una los planos alternan ventanas largas y piezas cortas"},
         *([] if MUSICA_V2 else [{"regla": "estados-musica", "motivo": "animatic: música provisional de la biblioteca del canal, continua (LECCIONES_ANIMATIC, 21)"}]),

@@ -82,6 +82,9 @@ const pieza = z.object({
   foco: ventana.optional(),
   mesa: esquemaMesa.optional(),
   recreacion: z.boolean().optional(),
+  /** imagen puente (Gerson, 2026-12-08): una ilustración ancha sin marco ni chinche, con los bordes difuminados, entre dos lugares;
+   * aparece al empezar el viaje de la cámara (`en`) y se va al llegar (`sale`). La pone el constructor sobre los viajes largos. */
+  puente: z.boolean().optional(),
   /** tira y ficha: tamaño propio de la referencia, px del mundo (una nota que condiciona una cifra; Ep. 3, C18). Sin él, la mitad de `tam`. */
   refTam: z.number().positive().optional(),
   /**

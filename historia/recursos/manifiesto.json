@@ -7536,6 +7536,26 @@
       "bytes": 4577919,
       "subido": "2026-12-03"
     },
+    "public/videos/002-saqueo-patriota/imagenes/higgsfield/puentes/puente-islas-londres.jpg": {
+      "sha256": "a832fa52a138f58456e86f50de28dbad0a26423761cc94ff60170072585275ec",
+      "bytes": 561798,
+      "subido": "2026-12-08"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/higgsfield/puentes/puente-lima-londres.jpg": {
+      "sha256": "551a63e469201c56349af2526d4965a1ebea93e9bef37d374c96ee4034edccf0",
+      "bytes": 590476,
+      "subido": "2026-12-08"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/higgsfield/puentes/puente-londres-islas.jpg": {
+      "sha256": "81bdf1f082b6a9fe87ce31a8b29fed0f43c24658368efb5fe0ade5a02de23009",
+      "bytes": 596254,
+      "subido": "2026-12-08"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/higgsfield/puentes/puente-londres-lima.jpg": {
+      "sha256": "5f1bd0d1105cd58511ac38531fdcf93fd9ecb9a06e312194d0dc80cde6312b89",
+      "bytes": 573344,
+      "subido": "2026-12-08"
+    },
     "public/videos/002-saqueo-patriota/imagenes/higgsfield/recortes/aves/guanay-alas-abajo.png": {
       "sha256": "08b462f4cb11179e8e4bb66b8319a671948fc2210401d79d649c243e099c00a6",
       "bytes": 898088,
@@ -7820,6 +7840,36 @@
       "sha256": "e91410bc555da790cd38f63ee705eb2730ae75783bd99821826392c1ab1ed21c",
       "bytes": 947561,
       "subido": "2026-12-03"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/higgsfield/v10/bono-londres-1822.png": {
+      "sha256": "f5712e48e02efecfc0fddb3739a44907466fbf91e2ca24c143ba33825dae127d",
+      "bytes": 2359888,
+      "subido": "2026-12-08"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg": {
+      "sha256": "4d8b54f9d023a1cabefaa9dd3217705fbe6c1cfd37e7cabf0b9cce79b3b156a7",
+      "bytes": 1017740,
+      "subido": "2026-12-08"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-vacia.jpg": {
+      "sha256": "68496efa196daee3ebc9f2330d6efc89152a530e08f376b41e0a5d58d9028dea",
+      "bytes": 751488,
+      "subido": "2026-12-08"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/higgsfield/v10/city-patio-corredores.jpg": {
+      "sha256": "4b3ce6a0029ca9420231c40d70a4cc1c9fb69765d20647bc94a371f82ad49721",
+      "bytes": 1082411,
+      "subido": "2026-12-08"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/higgsfield/v10/fondo-callao-noche.jpg": {
+      "sha256": "084b17d772dfb82b42558d75c0bc75311dc7adc069ad47a136c4ed611e7fcad6",
+      "bytes": 998665,
+      "subido": "2026-12-08"
+    },
+    "public/videos/002-saqueo-patriota/imagenes/higgsfield/v10/ley-1850-documento.png": {
+      "sha256": "3990c508591bb05dea122dd19238deee40970743e867e9d8969a2159eb76b8ae",
+      "bytes": 3239459,
+      "subido": "2026-12-08"
     },
     "public/videos/002-saqueo-patriota/imagenes/higgsfield/v8/hojas/sil-ep2-v8-hoja.png": {
       "sha256": "a0e4d3a30d772604ff0f684b39b7204ec38d2dc996f538e954482bc9a5e9b17e",
@@ -10125,10 +10175,10 @@
       "corregido": "2026-12-07"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_CUENTA.jpg": {
-      "sha256": "1ae87af0f3997574d7258044ad024dc4d9119b0cf3daffd416b460a0479b9b91",
-      "bytes": 255548,
+      "sha256": "e4cbeee5d8dadb0186fc85d923a928df65676a445498c4f5ec8c639360efad64",
+      "bytes": 254578,
       "subido": "2026-12-05",
-      "corregido": "2026-12-07"
+      "corregido": "2026-12-08"
     },
     "public/videos/005-la-plata-y-el-mercurio/imagenes/aplanadas/V_CUENTAS.jpg": {
       "sha256": "3a44330fde60a337384bd85d3d559e32e164fab37a04aae7b6058d5e7ff0bbcc",

@@ -20,7 +20,7 @@
  "excepciones": [
   {
    "regla": "paleta",
-   "motivo": "ilustraciones de Higgsfield y de la galería del Ep. 3; la paleta de relaciones del expediente (tintas de flecha, el ultramar del gato) y los dos bandos, almagre y añil, fijos para la serie (DIRECCION_EXPEDIENTE §8 y §17.4); las banderas de planos_v5 §3.1, desaturadas"
+   "motivo": "ilustraciones de Higgsfield y de la galería del Ep. 3; la paleta de relaciones del expediente (tintas de flecha, el ultramar del gato) y los dos bandos, almagre y añil, fijos para la serie (DIRECCION_EXPEDIENTE §8 y §17.4); las banderas de planos_v5 §3.1, desaturadas. Las definiciones neutras («VIRREINATO =», «BILLETE =», «PLATA PIÑA =», «PREFECTO =») llevan filete ocre; el rojo queda para la culpa y el corrector (auditoría de color del 8-dic). El almagre y el añil marcan además «adentro» y «afuera» en el gancho: son las dos orillas del episodio, no bandos"
   },
   {
    "regla": "texto-repite-voz",
@@ -31,10 +31,6 @@
     "s05"
    ],
    "motivo": "la pregunta central, la pregunta de la segunda mitad, la respuesta y la palabra del episodio se escriben mientras se dicen"
-  },
-  {
-   "regla": "pregunta-tardia",
-   "motivo": "la pregunta central suena hacia los 0:37; el bucle se abre en los primeros 10 s: un país en guerra que firma un préstamo (guion-v5)"
   },
   {
    "regla": "intensidad-plana",
@@ -515,7 +511,6 @@
        ],
        "ancla_voz": "el almirante Thomas Cochrane",
        "fuente": "Q, p",
-       "verificar": "[VERIFICAR] retrato y licencia (el año ya tiene fuente). Bus",
        "rotulo": "COCHRANE SE LLEVA LA PLATA",
        "bando": "investigado"
       },
@@ -606,7 +601,7 @@
         "recibo-prestamo-forzoso"
        ],
        "ancla_voz": "le quedaba un reclamo contra el Estado",
-       "fuente": "Q, pp. 135 y 169; V, p. 20",
+       "fuente": "Q, pp. 135 y 169",
        "barra": "RECLAMOS Y BILLETES SIN PAGAR · 1821-1845",
        "fila": 6
       },
@@ -908,7 +903,6 @@
        ],
        "ancla_voz": "se desplomó la bolsa de Londres",
        "fuente": "Q, p. 136",
-       "verificar": "[VERIFICAR] cómo se publicaban los precios del bono peruano ",
        "rotulo": "SE DESPLOMA LA BOLSA"
       },
       {
@@ -1025,7 +1019,6 @@
        ],
        "ancla_voz": "El cónsul británico en Lima hizo una cuenta",
        "fuente": "Q, p. 142, n. 33",
-       "verificar": "[VERIFICAR] el color del pabellón de los barcos de guerra br",
        "barra": "LA CUENTA DEL CÓNSUL RICKETTS · 1819-1825",
        "fila": 6
       },
@@ -1381,7 +1374,6 @@
        ],
        "ancla_voz": "El general Francisco de Vidal recordó en sus memorias",
        "fuente": "Q, p. 165",
-       "verificar": "[VERIFICAR] la fecha del ofrecimiento: Q, p. 165, no la da; ",
        "barra": "",
        "fila": 3
       },
@@ -1595,7 +1587,6 @@
        ],
        "ancla_voz": "también se les dio su bono",
        "fuente": "V, p",
-       "verificar": "[VERIFICAR] la deuda reconocida: V (p. 11 y tabla 1) da 25 %",
        "barra": "23 AÑOS DE INTERESES SIN PAGAR",
        "fila": 6
       },
@@ -1609,8 +1600,7 @@
         "contorno-1816000"
        ],
        "ancla_voz": "casi el doble de lo prestado",
-       "fuente": "V, tabla 1, p",
-       "verificar": "[VERIFICAR] la conversión a soles de las £3 613 800 de 1849 "
+       "fuente": "V, tabla 1, p"
       },
       {
        "id": "h-mitad-guano",
@@ -1797,7 +1787,6 @@
        ],
        "ancla_voz": "José de La Mar devolvió a su legítimo dueño la hacienda",
        "fuente": "Q, p. 146 y n. 48",
-       "verificar": "[VERIFICAR] fecha del premio y de la devolución: Q, p. 146, ",
        "rotulo": "LA MAR DEVUELVE LA HACIENDA",
        "bando": "denuncio"
       },
@@ -1844,7 +1833,7 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_BANCO, PREG"
      },
      {
-      "en": 15.39,
+      "en": 16.19,
       "dura": 2.4,
       "peso": "solemne",
       "viaje": -14,
@@ -1855,7 +1844,7 @@
       "escala": 0.8
      },
      {
-      "en": 17.79,
+      "en": 18.59,
       "dura": 1.25,
       "x": 5540,
       "y": 1624.0,
@@ -1873,9 +1862,9 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_LIMA"
      },
      {
-      "en": 32.27,
-      "dura": 3.17,
-      "x": 13785,
+      "en": 32.29,
+      "dura": 3.15,
+      "x": 13735,
       "y": 867,
       "escala": 1.3,
       "peso": "solemne",
@@ -1894,13 +1883,13 @@
        "peso": "pesado"
       },
       {
-       "en": 15.39,
+       "en": 16.19,
        "dura": 2.4,
        "ano": 1821,
        "peso": "solemne"
       },
       {
-       "en": 17.79,
+       "en": 18.59,
        "dura": 1.25,
        "ano": 1821,
        "peso": "pesado"
@@ -1912,8 +1901,8 @@
        "peso": "pesado"
       },
       {
-       "en": 32.27,
-       "dura": 3.17,
+       "en": 32.29,
+       "dura": 3.15,
        "ano": 1825.0,
        "peso": "solemne"
       }
@@ -2552,7 +2541,7 @@
       "y": 690,
       "ancho": 260,
       "en": -1,
-      "src": "compartido/imagenes/expediente/recortes/bono-londres.png",
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/bono-londres-1822.png",
       "z": 120,
       "rot": 5,
       "atenua": [
@@ -2771,7 +2760,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -2810,7 +2799,7 @@
           "en": 8.58,
           "lado": "abajo",
           "size": 26,
-          "hasta": 12.92,
+          "hasta": 9.1,
           "margen": 14,
           "filete": "ocre"
          }
@@ -3039,7 +3028,7 @@
        },
        "camara": [
         {
-         "en": 17.79,
+         "en": 18.59,
          "dura": 12.45,
          "x": 960,
          "y": 540,
@@ -3066,7 +3055,7 @@
      {
       "id": "IMPAGO",
       "tipo": "ficha",
-      "x": 14060,
+      "x": 13960,
       "y": 740,
       "ancho": 360,
       "en": 38.06,
@@ -3075,6 +3064,20 @@
       "filete": "#b3261e",
       "rot": -2,
       "alto": 72
+     },
+     {
+      "id": "PUENTE_s00_1",
+      "tipo": "imagen",
+      "puente": true,
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/puentes/puente-lima-londres.jpg",
+      "aspecto": 2.3333,
+      "x": 7794,
+      "y": 687,
+      "ancho": 3608,
+      "z": 58,
+      "rot": 0,
+      "en": 16.04,
+      "sale": 18.14
      }
     ],
     "memoria": {
@@ -3132,7 +3135,7 @@
       "claves": [
        {
         "en": 40.58,
-        "x": 14120.0,
+        "x": 14020.0,
         "y": 1071.9312,
         "pose": "chistera-moneda",
         "alto": 220,
@@ -3141,7 +3144,7 @@
        {
         "en": 40.629999999999995,
         "dura": 0.3,
-        "x": 14120.0,
+        "x": 14020.0,
         "y": 1071.9312,
         "pose": "chistera-moneda",
         "opacidad": 1
@@ -3628,7 +3631,7 @@
       {
        "ano": 1821,
        "texto": "LIMA · LO DE ADENTRO",
-       "en": 18.59,
+       "en": 19.39,
        "fila": 0,
        "ancla": "centro",
        "sale": 30.24,
@@ -3757,9 +3760,9 @@
       {
        "tipo": "imagen",
        "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
-       "x": 150,
-       "y": 950,
-       "w": 170,
+       "x": 190,
+       "y": 905,
+       "w": 150,
        "en": 23.18,
        "entra": "izq",
        "z": 0.1,
@@ -3769,8 +3772,8 @@
       {
        "tipo": "texto",
        "texto": "SEGÚN ALFONSO W. QUIROZ",
-       "x": 440,
-       "y": 990,
+       "x": 480.0,
+       "y": 940,
        "w": 420,
        "en": 23.38,
        "size": 26,
@@ -3783,7 +3786,7 @@
       {
        "tipo": "imagen",
        "src": "compartido/imagenes/expediente/figuras/v7/gato-sigilo-der/gato-sigilo-der-06.png",
-       "x": 1006,
+       "x": 940,
        "y": 680,
        "w": 167,
        "en": 39.38,
@@ -3818,7 +3821,7 @@
         {
          "en": 39.38,
          "dura": 1.3,
-         "x": 1396,
+         "x": 1330,
          "y": 680,
          "peso": "natural"
         }
@@ -4327,7 +4330,6 @@
        ],
        "ancla_voz": "el almirante Thomas Cochrane",
        "fuente": "Q, p",
-       "verificar": "[VERIFICAR] retrato y licencia (el año ya tiene fuente). Bus",
        "rotulo": "COCHRANE SE LLEVA LA PLATA",
        "bando": "investigado"
       },
@@ -4418,7 +4420,7 @@
         "recibo-prestamo-forzoso"
        ],
        "ancla_voz": "le quedaba un reclamo contra el Estado",
-       "fuente": "Q, pp. 135 y 169; V, p. 20",
+       "fuente": "Q, pp. 135 y 169",
        "barra": "RECLAMOS Y BILLETES SIN PAGAR · 1821-1845",
        "fila": 6
       },
@@ -4720,7 +4722,6 @@
        ],
        "ancla_voz": "se desplomó la bolsa de Londres",
        "fuente": "Q, p. 136",
-       "verificar": "[VERIFICAR] cómo se publicaban los precios del bono peruano ",
        "rotulo": "SE DESPLOMA LA BOLSA"
       },
       {
@@ -4837,7 +4838,6 @@
        ],
        "ancla_voz": "El cónsul británico en Lima hizo una cuenta",
        "fuente": "Q, p. 142, n. 33",
-       "verificar": "[VERIFICAR] el color del pabellón de los barcos de guerra br",
        "barra": "LA CUENTA DEL CÓNSUL RICKETTS · 1819-1825",
        "fila": 6
       },
@@ -5193,7 +5193,6 @@
        ],
        "ancla_voz": "El general Francisco de Vidal recordó en sus memorias",
        "fuente": "Q, p. 165",
-       "verificar": "[VERIFICAR] la fecha del ofrecimiento: Q, p. 165, no la da; ",
        "barra": "",
        "fila": 3
       },
@@ -5407,7 +5406,6 @@
        ],
        "ancla_voz": "también se les dio su bono",
        "fuente": "V, p",
-       "verificar": "[VERIFICAR] la deuda reconocida: V (p. 11 y tabla 1) da 25 %",
        "barra": "23 AÑOS DE INTERESES SIN PAGAR",
        "fila": 6
       },
@@ -5421,8 +5419,7 @@
         "contorno-1816000"
        ],
        "ancla_voz": "casi el doble de lo prestado",
-       "fuente": "V, tabla 1, p",
-       "verificar": "[VERIFICAR] la conversión a soles de las £3 613 800 de 1849 "
+       "fuente": "V, tabla 1, p"
       },
       {
        "id": "h-mitad-guano",
@@ -5609,7 +5606,6 @@
        ],
        "ancla_voz": "José de La Mar devolvió a su legítimo dueño la hacienda",
        "fuente": "Q, p. 146 y n. 48",
-       "verificar": "[VERIFICAR] fecha del premio y de la devolución: Q, p. 146, ",
        "rotulo": "LA MAR DEVUELVE LA HACIENDA",
        "bando": "denuncio"
       },
@@ -5641,14 +5637,14 @@
      ]
     },
     "inicio": {
-     "x": 13785,
+     "x": 13735,
      "y": 867,
      "escala": 1.3
     },
     "tomas": [
      {
-      "en": 3.73,
-      "dura": 3.31,
+      "en": 3.75,
+      "dura": 3.29,
       "x": 5191,
       "y": 1597,
       "escala": 1.29,
@@ -5670,7 +5666,7 @@
       "en": 11.8,
       "dura": 1.3,
       "x": 4866,
-      "y": 1768,
+      "y": 1748,
       "escala": 0.863,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_BAHIA, VIRREINATO, SANMARTIN"
@@ -5718,18 +5714,18 @@
      {
       "en": 50.89,
       "dura": 0.95,
-      "x": 4992,
-      "y": 1763,
-      "escala": 0.99,
+      "x": 4982,
+      "y": 1704,
+      "escala": 0.979,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ELITE, SANMARTIN, V_BAHIA"
      },
      {
       "en": 55.8,
       "dura": 1.2,
-      "x": 5296,
+      "x": 5286,
       "y": 1808,
-      "escala": 0.731,
+      "escala": 0.724,
       "peso": "pesado",
       "motivo": "auditoría 4-dic: la élite, la flecha y el erario en un solo cuadro"
      },
@@ -5745,10 +5741,10 @@
       "anticipa": 0.012
      },
      {
-      "en": 69.15,
-      "dura": 3.53,
-      "x": -450,
-      "y": 1334,
+      "en": 69.12,
+      "dura": 3.56,
+      "x": -510,
+      "y": 974,
       "escala": 1.0,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1822 a 1815: el salto se recorre",
@@ -5758,9 +5754,9 @@
      {
       "en": 78.36,
       "dura": 2.4,
-      "x": 5296,
-      "y": 1842,
-      "escala": 0.731,
+      "x": 5352,
+      "y": 1834,
+      "escala": 0.771,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1815 a 1821: el salto se recorre",
       "viaje": 14,
@@ -5769,9 +5765,9 @@
      {
       "en": 88.61,
       "dura": 0.95,
-      "x": 6000,
-      "y": 1829,
-      "escala": 1.102,
+      "x": 5680,
+      "y": 1789,
+      "escala": 0.948,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: RECLAMOS7, DEUDA14, V_LIMA"
      },
@@ -5809,8 +5805,8 @@
      "ano": 1825.0,
      "mueve": [
       {
-       "en": 3.73,
-       "dura": 3.31,
+       "en": 3.75,
+       "dura": 3.29,
        "ano": 1820.67,
        "peso": "solemne"
       },
@@ -5869,8 +5865,8 @@
        "peso": "solemne"
       },
       {
-       "en": 69.15,
-       "dura": 3.53,
+       "en": 69.12,
+       "dura": 3.56,
        "ano": 1815,
        "peso": "solemne"
       },
@@ -6519,7 +6515,7 @@
       "atenua": [
        [
         -1,
-        69.15
+        69.12
        ],
        [
         78.36,
@@ -6550,7 +6546,7 @@
       "atenua": [
        [
         -1,
-        69.15
+        69.12
        ],
        [
         78.36,
@@ -6715,7 +6711,7 @@
       "y": 690,
       "ancho": 260,
       "en": -1,
-      "src": "compartido/imagenes/expediente/recortes/bono-londres.png",
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/bono-londres-1822.png",
       "z": 120,
       "rot": 5,
       "atenua": [
@@ -6950,7 +6946,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -7035,7 +7031,7 @@
        ],
        [
         55.8,
-        88.61
+        78.36
        ]
       ]
      },
@@ -7062,7 +7058,7 @@
      {
       "id": "IMPAGO",
       "tipo": "ficha",
-      "x": 14060,
+      "x": 13960,
       "y": 740,
       "ancho": 360,
       "en": -1,
@@ -7096,9 +7092,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
         "origen": 1094,
         "recorte": {
-         "cx": 0.4159,
-         "cy": 0.3507,
-         "ancho": 0.5232
+         "cx": 0.3871,
+         "cy": 0.3181,
+         "ancho": 0.4742
         },
         "fondo": "#e3d2b4"
        }
@@ -7167,27 +7163,11 @@
          }
         },
         {
-         "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/banderas/chilena-1817.png",
-         "x": 870,
-         "y": 520,
-         "w": 70,
-         "en": 0,
-         "entra": "aparece",
-         "z": 0.1,
-         "sombra": false,
-         "flota": {
-          "amp": 2,
-          "vel": 0.6,
-          "giro": 1.5
-         }
-        },
-        {
          "tipo": "texto",
-         "texto": "8 DE SEPTIEMBRE DE 1820 · DESEMBARCA",
+         "texto": "8 DE SEPTIEMBRE DE 1820 · DESEMBARCAN EN PARACAS",
          "x": 960,
          "y": 930,
-         "w": 805,
+         "w": 1054,
          "en": 8.54,
          "size": 34,
          "color": "papel",
@@ -7243,7 +7223,7 @@
       ],
       "sub": "DLE, S. V. VIRREINATO",
       "tam": 28,
-      "filete": "#b3261e",
+      "filete": "#c2a878",
       "sale": 21.0,
       "atenua": [
        [
@@ -7286,7 +7266,7 @@
       "alto": 167,
       "atenua": [
        [
-        69.15,
+        69.12,
         78.36
        ],
        [
@@ -7298,7 +7278,7 @@
      {
       "id": "ELITE",
       "tipo": "ficha",
-      "x": 4333,
+      "x": 4313,
       "y": 2030,
       "ancho": 400,
       "en": 51.64,
@@ -7311,11 +7291,7 @@
       "alto": 195,
       "atenua": [
        [
-        69.15,
-        78.36
-       ],
-       [
-        88.61,
+        69.12,
         117.15
        ]
       ]
@@ -7398,6 +7374,20 @@
       "rot": 1,
       "ref": "Q, P. 135",
       "alto": 200
+     },
+     {
+      "id": "PUENTE_s01_1",
+      "tipo": "imagen",
+      "puente": true,
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/puentes/puente-lima-londres.jpg",
+      "aspecto": 2.3333,
+      "x": 7013,
+      "y": 1354,
+      "ancho": 2554,
+      "z": 58,
+      "rot": 0,
+      "en": 60.59,
+      "sale": 62.69
      }
     ],
     "memoria": {
@@ -7480,8 +7470,8 @@
      },
      {
       "de": [
-       4549,
-       1975
+       4529,
+       1976
       ],
       "a": [
        6056,
@@ -8134,9 +8124,9 @@
       {
        "tipo": "imagen",
        "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
-       "x": 150,
-       "y": 950,
-       "w": 170,
+       "x": 190,
+       "y": 905,
+       "w": 150,
        "en": 78.2,
        "entra": "izq",
        "z": 0.1,
@@ -8146,8 +8136,8 @@
       {
        "tipo": "texto",
        "texto": "SEGÚN ALFONSO W. QUIROZ",
-       "x": 440,
-       "y": 990,
+       "x": 480.0,
+       "y": 940,
        "w": 420,
        "en": 78.4,
        "size": 26,
@@ -8662,7 +8652,6 @@
        ],
        "ancla_voz": "el almirante Thomas Cochrane",
        "fuente": "Q, p",
-       "verificar": "[VERIFICAR] retrato y licencia (el año ya tiene fuente). Bus",
        "rotulo": "COCHRANE SE LLEVA LA PLATA",
        "bando": "investigado"
       },
@@ -8753,7 +8742,7 @@
         "recibo-prestamo-forzoso"
        ],
        "ancla_voz": "le quedaba un reclamo contra el Estado",
-       "fuente": "Q, pp. 135 y 169; V, p. 20",
+       "fuente": "Q, pp. 135 y 169",
        "barra": "RECLAMOS Y BILLETES SIN PAGAR · 1821-1845",
        "fila": 6
       },
@@ -9055,7 +9044,6 @@
        ],
        "ancla_voz": "se desplomó la bolsa de Londres",
        "fuente": "Q, p. 136",
-       "verificar": "[VERIFICAR] cómo se publicaban los precios del bono peruano ",
        "rotulo": "SE DESPLOMA LA BOLSA"
       },
       {
@@ -9172,7 +9160,6 @@
        ],
        "ancla_voz": "El cónsul británico en Lima hizo una cuenta",
        "fuente": "Q, p. 142, n. 33",
-       "verificar": "[VERIFICAR] el color del pabellón de los barcos de guerra br",
        "barra": "LA CUENTA DEL CÓNSUL RICKETTS · 1819-1825",
        "fila": 6
       },
@@ -9528,7 +9515,6 @@
        ],
        "ancla_voz": "El general Francisco de Vidal recordó en sus memorias",
        "fuente": "Q, p. 165",
-       "verificar": "[VERIFICAR] la fecha del ofrecimiento: Q, p. 165, no la da; ",
        "barra": "",
        "fila": 3
       },
@@ -9742,7 +9728,6 @@
        ],
        "ancla_voz": "también se les dio su bono",
        "fuente": "V, p",
-       "verificar": "[VERIFICAR] la deuda reconocida: V (p. 11 y tabla 1) da 25 %",
        "barra": "23 AÑOS DE INTERESES SIN PAGAR",
        "fila": 6
       },
@@ -9756,8 +9741,7 @@
         "contorno-1816000"
        ],
        "ancla_voz": "casi el doble de lo prestado",
-       "fuente": "V, tabla 1, p",
-       "verificar": "[VERIFICAR] la conversión a soles de las £3 613 800 de 1849 "
+       "fuente": "V, tabla 1, p"
       },
       {
        "id": "h-mitad-guano",
@@ -9944,7 +9928,6 @@
        ],
        "ancla_voz": "José de La Mar devolvió a su legítimo dueño la hacienda",
        "fuente": "Q, p. 146 y n. 48",
-       "verificar": "[VERIFICAR] fecha del premio y de la devolución: Q, p. 146, ",
        "rotulo": "LA MAR DEVUELVE LA HACIENDA",
        "bando": "denuncio"
       },
@@ -9984,9 +9967,9 @@
      {
       "en": 0.05,
       "dura": 4.2,
-      "x": 5352,
-      "y": 1803,
-      "escala": 0.698,
+      "x": 5342,
+      "y": 1804,
+      "escala": 0.692,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1849 a 1821: el salto se recorre (sin anticipación: abre la escena)",
       "viaje": -14
@@ -10003,9 +9986,9 @@
      {
       "en": 20.3,
       "dura": 1.2,
-      "x": 6638,
-      "y": 1512,
-      "escala": 1.1,
+      "x": 6258,
+      "y": 1632,
+      "escala": 0.946,
       "peso": "pesado",
       "motivo": "auditoría 4-dic: el ministro, con su cargo, y lo que hizo, juntos"
      },
@@ -10028,8 +10011,28 @@
       "motivo": "va a lo que nombra la voz: IGLESIAS, MONTEAGUDO, VECINOS"
      },
      {
+      "en": 43.67,
+      "dura": 0.9,
+      "x": 8780,
+      "y": 565.0,
+      "escala": 0.8,
+      "peso": "pesado",
+      "motivo": "sale de la foto y sube a la cinta antes de viajar"
+     },
+     {
+      "en": 44.57,
+      "dura": 0.56,
+      "x": 6300,
+      "y": 1777,
+      "escala": 0.794,
+      "peso": "solemne",
+      "motivo": "viaje por el riel de 1821 a 1821: el salto se recorre",
+      "viaje": -14,
+      "anticipa": 0.012
+     },
+     {
       "en": 45.13,
-      "dura": 0.89,
+      "dura": 1.25,
       "x": 8780,
       "y": 1804.0,
       "escala": 2.857,
@@ -10037,19 +10040,10 @@
       "motivo": "entra en la foto «LA COSTA CENTRAL · HACIENDAS SECUESTRADAS», que cobra vida (transición 1)"
      },
      {
-      "en": 46.02,
-      "dura": 0.95,
-      "x": 7020,
-      "y": 2268,
-      "escala": 1.3,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: SECUESTRO"
-     },
-     {
       "en": 82.82,
       "dura": 1.3,
       "x": 8320,
-      "y": 1705,
+      "y": 1685,
       "escala": 1.049,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_VALLE, CARRIL_B, VECINOS"
@@ -10058,7 +10052,7 @@
       "en": 84.62,
       "dura": 0.95,
       "x": 8799,
-      "y": 1703,
+      "y": 1663,
       "escala": 1.132,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: OFICIALES, V_VALLE, CARRIL_B"
@@ -10066,27 +10060,27 @@
      {
       "en": 89.05,
       "dura": 0.95,
-      "x": 8990,
-      "y": 2020,
-      "escala": 1.024,
+      "x": 8799,
+      "y": 1829,
+      "escala": 0.75,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ECHENIQUE, OFICIALES, V_VALLE"
      },
      {
       "en": 90.6,
       "dura": 1.2,
-      "x": 8990,
-      "y": 2020,
-      "escala": 1.024,
+      "x": 8799,
+      "y": 1829,
+      "escala": 0.75,
       "peso": "pesado",
       "motivo": "auditoría 4-dic: los oficiales premiados y uno de ellos, con la flecha entera"
      },
      {
       "en": 96.71,
       "dura": 0.95,
-      "x": 9110,
-      "y": 1908,
-      "escala": 0.804,
+      "x": 9170,
+      "y": 1828,
+      "escala": 0.748,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: COCHRANE, ECHENIQUE"
      },
@@ -10102,9 +10096,9 @@
      {
       "en": 106.56,
       "dura": 1.3,
-      "x": 9840,
-      "y": 1698,
-      "escala": 1.24,
+      "x": 9900,
+      "y": 1658,
+      "escala": 1.153,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_COCHRANE, OFICIALES, COCHRANE"
      }
@@ -10143,14 +10137,20 @@
        "peso": "pesado"
       },
       {
-       "en": 45.13,
-       "dura": 0.89,
+       "en": 43.67,
+       "dura": 0.9,
        "ano": 1821,
        "peso": "pesado"
       },
       {
-       "en": 46.02,
-       "dura": 0.95,
+       "en": 44.57,
+       "dura": 0.56,
+       "ano": 1821,
+       "peso": "solemne"
+      },
+      {
+       "en": 45.13,
+       "dura": 1.25,
        "ano": 1821,
        "peso": "pesado"
       },
@@ -11024,7 +11024,7 @@
       "y": 690,
       "ancho": 260,
       "en": -1,
-      "src": "compartido/imagenes/expediente/recortes/bono-londres.png",
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/bono-londres-1822.png",
       "z": 120,
       "rot": 5,
       "atenua": [
@@ -11243,7 +11243,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -11352,7 +11352,7 @@
      {
       "id": "IMPAGO",
       "tipo": "ficha",
-      "x": 14060,
+      "x": 13960,
       "y": 740,
       "ancho": 360,
       "en": -1,
@@ -11386,9 +11386,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
         "origen": 1094,
         "recorte": {
-         "cx": 0.4159,
-         "cy": 0.3507,
-         "ancho": 0.5232
+         "cx": 0.3871,
+         "cy": 0.3181,
+         "ancho": 0.4742
         },
         "fondo": "#e3d2b4"
        }
@@ -11478,6 +11478,10 @@
       "atenua": [
        [
         17.29,
+        44.57
+       ],
+       [
+        82.82,
         114.89
        ]
       ]
@@ -11485,7 +11489,7 @@
      {
       "id": "ELITE",
       "tipo": "ficha",
-      "x": 4333,
+      "x": 4313,
       "y": 2030,
       "ancho": 400,
       "en": -1,
@@ -11562,6 +11566,10 @@
       "atenua": [
        [
         17.29,
+        44.57
+       ],
+       [
+        82.82,
         114.89
        ]
       ]
@@ -11583,6 +11591,10 @@
       "atenua": [
        [
         17.29,
+        44.57
+       ],
+       [
+        82.82,
         114.89
        ]
       ]
@@ -11633,9 +11645,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-01-neutral.png",
         "origen": 932,
         "recorte": {
-         "cx": 0.4973,
-         "cy": 0.4502,
-         "ancho": 0.6259
+         "cx": 0.5016,
+         "cy": 0.4618,
+         "ancho": 0.6273
         },
         "fondo": "#e3d2b4"
        },
@@ -11644,16 +11656,16 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
         "origen": 932,
         "recorte": {
-         "cx": 0.4973,
-         "cy": 0.4502,
-         "ancho": 0.6259
+         "cx": 0.5016,
+         "cy": 0.4618,
+         "ancho": 0.6273
         },
         "fondo": "#e3d2b4"
        }
       ],
       "atenua": [
        [
-        46.02,
+        82.82,
         114.89
        ]
       ]
@@ -11672,7 +11684,7 @@
       "ref": "Q, P. 130",
       "atenua": [
        [
-        46.02,
+        82.82,
         114.89
        ]
       ]
@@ -11693,7 +11705,7 @@
       "alto": 162,
       "atenua": [
        [
-        46.02,
+        44.57,
         82.82
        ],
        [
@@ -11741,8 +11753,8 @@
           26.72
          ],
          [
-          45.13,
-          46.97
+          43.67,
+          46.38
          ],
          [
           82.82,
@@ -11798,8 +11810,8 @@
           26.72
          ],
          [
-          45.13,
-          46.97
+          43.67,
+          46.38
          ],
          [
           82.82,
@@ -11834,11 +11846,7 @@
       ],
       "atenua": [
        [
-        46.02,
-        82.82
-       ],
-       [
-        84.62,
+        44.57,
         114.89
        ]
       ]
@@ -11857,13 +11865,10 @@
       "rot": 1,
       "ref": "Q, P. 131, N. 5",
       "alto": 153,
+      "sale": 46.92,
       "atenua": [
        [
-        46.02,
-        82.82
-       ],
-       [
-        84.62,
+        44.57,
         114.89
        ]
       ]
@@ -12351,9 +12356,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-01-neutral.png",
         "origen": 973,
         "recorte": {
-         "cx": 0.4671,
-         "cy": 0.4029,
-         "ancho": 0.5756
+         "cx": 0.5303,
+         "cy": 0.4145,
+         "ancho": 0.5909
         },
         "fondo": "#e3d2b4"
        },
@@ -12362,9 +12367,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
         "origen": 973,
         "recorte": {
-         "cx": 0.4671,
-         "cy": 0.4029,
-         "ancho": 0.5756
+         "cx": 0.5303,
+         "cy": 0.4145,
+         "ancho": 0.5909
         },
         "fondo": "#e3d2b4"
        }
@@ -12482,31 +12487,6 @@
            "dura": 3.6,
            "x": -500,
            "y": 420,
-           "peso": "pesado"
-          }
-         ]
-        },
-        {
-         "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/banderas/chilena-1817.png",
-         "x": 1510,
-         "y": 300,
-         "w": 64,
-         "en": 0,
-         "entra": "aparece",
-         "z": 0.1,
-         "sombra": false,
-         "flota": {
-          "amp": 2,
-          "vel": 0.6,
-          "giro": 1.5
-         },
-         "mueve": [
-          {
-           "en": 103.2,
-           "dura": 3.6,
-           "x": -240,
-           "y": 290,
            "peso": "pesado"
           }
          ]
@@ -12672,8 +12652,8 @@
      },
      {
       "de": [
-       4549,
-       1975
+       4529,
+       1976
       ],
       "a": [
        6056,
@@ -13592,7 +13572,6 @@
        ],
        "ancla_voz": "el almirante Thomas Cochrane",
        "fuente": "Q, p",
-       "verificar": "[VERIFICAR] retrato y licencia (el año ya tiene fuente). Bus",
        "rotulo": "COCHRANE SE LLEVA LA PLATA",
        "bando": "investigado"
       },
@@ -13683,7 +13662,7 @@
         "recibo-prestamo-forzoso"
        ],
        "ancla_voz": "le quedaba un reclamo contra el Estado",
-       "fuente": "Q, pp. 135 y 169; V, p. 20",
+       "fuente": "Q, pp. 135 y 169",
        "barra": "RECLAMOS Y BILLETES SIN PAGAR · 1821-1845",
        "fila": 6
       },
@@ -13985,7 +13964,6 @@
        ],
        "ancla_voz": "se desplomó la bolsa de Londres",
        "fuente": "Q, p. 136",
-       "verificar": "[VERIFICAR] cómo se publicaban los precios del bono peruano ",
        "rotulo": "SE DESPLOMA LA BOLSA"
       },
       {
@@ -14102,7 +14080,6 @@
        ],
        "ancla_voz": "El cónsul británico en Lima hizo una cuenta",
        "fuente": "Q, p. 142, n. 33",
-       "verificar": "[VERIFICAR] el color del pabellón de los barcos de guerra br",
        "barra": "LA CUENTA DEL CÓNSUL RICKETTS · 1819-1825",
        "fila": 6
       },
@@ -14458,7 +14435,6 @@
        ],
        "ancla_voz": "El general Francisco de Vidal recordó en sus memorias",
        "fuente": "Q, p. 165",
-       "verificar": "[VERIFICAR] la fecha del ofrecimiento: Q, p. 165, no la da; ",
        "barra": "",
        "fila": 3
       },
@@ -14672,7 +14648,6 @@
        ],
        "ancla_voz": "también se les dio su bono",
        "fuente": "V, p",
-       "verificar": "[VERIFICAR] la deuda reconocida: V (p. 11 y tabla 1) da 25 %",
        "barra": "23 AÑOS DE INTERESES SIN PAGAR",
        "fila": 6
       },
@@ -14686,8 +14661,7 @@
         "contorno-1816000"
        ],
        "ancla_voz": "casi el doble de lo prestado",
-       "fuente": "V, tabla 1, p",
-       "verificar": "[VERIFICAR] la conversión a soles de las £3 613 800 de 1849 "
+       "fuente": "V, tabla 1, p"
       },
       {
        "id": "h-mitad-guano",
@@ -14874,7 +14848,6 @@
        ],
        "ancla_voz": "José de La Mar devolvió a su legítimo dueño la hacienda",
        "fuente": "Q, p. 146 y n. 48",
-       "verificar": "[VERIFICAR] fecha del premio y de la devolución: Q, p. 146, ",
        "rotulo": "LA MAR DEVUELVE LA HACIENDA",
        "bando": "denuncio"
       },
@@ -14906,9 +14879,9 @@
      ]
     },
     "inicio": {
-     "x": 9840,
-     "y": 1698,
-     "escala": 1.24
+     "x": 9900,
+     "y": 1658,
+     "escala": 1.153
     },
     "tomas": [
      {
@@ -14952,7 +14925,7 @@
      {
       "en": 51.15,
       "dura": 0.95,
-      "x": 14450,
+      "x": 14580,
       "y": 1688,
       "escala": 1.3,
       "peso": "pesado",
@@ -14961,8 +14934,8 @@
      {
       "en": 54.05,
       "dura": 0.95,
-      "x": 14828,
-      "y": 1528,
+      "x": 14820,
+      "y": 1603,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: BILLETE, RECIBO, T_BILLETE"
@@ -14970,36 +14943,36 @@
      {
       "en": 59.51,
       "dura": 0.95,
-      "x": 14940,
-      "y": 1573,
-      "escala": 1.196,
+      "x": 15075,
+      "y": 1598,
+      "escala": 1.188,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: BILLETE2, T_SINRESP, T_RECLAMO"
      },
      {
       "en": 64.27,
       "dura": 0.95,
-      "x": 15380,
-      "y": 1597,
-      "escala": 1.277,
+      "x": 15202,
+      "y": 1603,
+      "escala": 1.009,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: COFRE, T_BILLETE, T_SINRESP"
      },
      {
       "en": 70.29,
       "dura": 0.95,
-      "x": 14940,
-      "y": 1939,
-      "escala": 1.196,
+      "x": 15075,
+      "y": 1954,
+      "escala": 1.188,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PILA, T_PILA, T_RECLAMO"
      },
      {
       "en": 73.51,
       "dura": 0.95,
-      "x": 14960,
-      "y": 1939,
-      "escala": 1.164,
+      "x": 15075,
+      "y": 1954,
+      "escala": 1.188,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: GENTE, T_PILA, T_RECLAMO"
      },
@@ -15985,7 +15958,7 @@
       "y": 690,
       "ancho": 260,
       "en": -1,
-      "src": "compartido/imagenes/expediente/recortes/bono-londres.png",
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/bono-londres-1822.png",
       "z": 120,
       "rot": 5,
       "atenua": [
@@ -16204,7 +16177,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -16292,7 +16265,7 @@
      {
       "id": "IMPAGO",
       "tipo": "ficha",
-      "x": 14060,
+      "x": 13960,
       "y": 740,
       "ancho": 360,
       "en": -1,
@@ -16326,9 +16299,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
         "origen": 1094,
         "recorte": {
-         "cx": 0.4159,
-         "cy": 0.3507,
-         "ancho": 0.5232
+         "cx": 0.3871,
+         "cy": 0.3181,
+         "ancho": 0.4742
         },
         "fondo": "#e3d2b4"
        }
@@ -16421,7 +16394,7 @@
      {
       "id": "ELITE",
       "tipo": "ficha",
-      "x": 4333,
+      "x": 4313,
       "y": 2030,
       "ancho": 400,
       "en": -1,
@@ -16539,9 +16512,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
         "origen": 932,
         "recorte": {
-         "cx": 0.4973,
-         "cy": 0.4502,
-         "ancho": 0.6259
+         "cx": 0.5016,
+         "cy": 0.4618,
+         "ancho": 0.6273
         },
         "fondo": "#e3d2b4"
        }
@@ -16653,27 +16626,6 @@
       ]
      },
      {
-      "id": "IGLESIAS",
-      "tipo": "ficha",
-      "x": 7710,
-      "y": 1840,
-      "ancho": 400,
-      "en": -1,
-      "titulo": "LAS IGLESIAS DE LIMA",
-      "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
-      "tam": 26,
-      "rot": 1,
-      "ref": "Q, P. 131, N. 5",
-      "alto": 153,
-      "atenua": [
-       [
-        -1,
-        90.46
-       ]
-      ]
-     },
-     {
       "id": "SECUESTRO",
       "tipo": "tira",
       "x": 7020,
@@ -16774,9 +16726,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
         "origen": 973,
         "recorte": {
-         "cx": 0.4671,
-         "cy": 0.4029,
-         "ancho": 0.5756
+         "cx": 0.5303,
+         "cy": 0.4145,
+         "ancho": 0.5909
         },
         "fondo": "#e3d2b4"
        }
@@ -16891,7 +16843,7 @@
         "origen": 952,
         "recorte": {
          "cx": 0.52,
-         "cy": 0.4039,
+         "cy": 0.3997,
          "ancho": 0.6026
         },
         "fondo": "#e3d2b4"
@@ -16902,7 +16854,7 @@
         "origen": 952,
         "recorte": {
          "cx": 0.52,
-         "cy": 0.4039,
+         "cy": 0.3997,
          "ancho": 0.6026
         },
         "fondo": "#e3d2b4"
@@ -16913,7 +16865,7 @@
         "origen": 952,
         "recorte": {
          "cx": 0.52,
-         "cy": 0.4039,
+         "cy": 0.3997,
          "ancho": 0.6026
         },
         "fondo": "#e3d2b4"
@@ -16970,8 +16922,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-01-neutral.png",
         "origen": 884,
         "recorte": {
-         "cx": 0.4989,
-         "cy": 0.4071,
+         "cx": 0.4977,
+         "cy": 0.406,
          "ancho": 0.6226
         },
         "fondo": "#e3d2b4"
@@ -16981,8 +16933,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-02-resuelto.png",
         "origen": 884,
         "recorte": {
-         "cx": 0.4989,
-         "cy": 0.4071,
+         "cx": 0.4977,
+         "cy": 0.406,
          "ancho": 0.6226
         },
         "fondo": "#e3d2b4"
@@ -16992,8 +16944,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
         "origen": 884,
         "recorte": {
-         "cx": 0.4989,
-         "cy": 0.4071,
+         "cx": 0.4977,
+         "cy": 0.406,
          "ancho": 0.6226
         },
         "fondo": "#e3d2b4"
@@ -17142,7 +17094,7 @@
       "id": "RECIBO",
       "tipo": "recorte",
       "x": 14440,
-      "y": 1480,
+      "y": 1530,
       "ancho": 170,
       "en": 55.44,
       "src": "compartido/imagenes/expediente/recortes/recibo-prestamo-forzoso.png",
@@ -17155,24 +17107,18 @@
      {
       "id": "T_RECLAMO",
       "tipo": "tira",
-      "x": 14450,
+      "x": 14580,
       "y": 1690,
       "ancho": 300,
       "en": 51.9,
       "texto": "RECLAMO CONTRA EL ESTADO",
-      "tam": 28,
-      "atenua": [
-       [
-        64.27,
-        70.29
-       ]
-      ]
+      "tam": 28
      },
      {
       "id": "BILLETE",
       "tipo": "recorte",
       "x": 15160,
-      "y": 1470,
+      "y": 1520,
       "ancho": 250,
       "en": 54.8,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -17183,7 +17129,7 @@
       "rot": 3,
       "atenua": [
        [
-        70.29,
+        64.27,
         90.46
        ]
       ]
@@ -17191,13 +17137,13 @@
      {
       "id": "T_BILLETE",
       "tipo": "tira",
-      "x": 15070,
-      "y": 1690,
+      "x": 14930,
+      "y": 1790,
       "ancho": 300,
       "en": 56.32,
       "texto": "BILLETE = PAPEL QUE PROMETE PAGAR DESPUÉS",
       "tam": 28,
-      "filete": "#b3261e",
+      "filete": "#c2a878",
       "atenua": [
        [
         70.29,
@@ -17209,7 +17155,7 @@
       "id": "BILLETE2",
       "tipo": "recorte",
       "x": 15430,
-      "y": 1440,
+      "y": 1490,
       "ancho": 210,
       "en": 60.26,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -17217,13 +17163,7 @@
        0,
        -200
       ],
-      "rot": -6,
-      "atenua": [
-       [
-        73.51,
-        90.46
-       ]
-      ]
+      "rot": -6
      },
      {
       "id": "BILLETE3",
@@ -17237,19 +17177,13 @@
        0,
        -200
       ],
-      "rot": 5,
-      "atenua": [
-       [
-        73.51,
-        90.46
-       ]
-      ]
+      "rot": 5
      },
      {
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1540,
+      "y": 1620,
       "ancho": 210,
       "en": 60.66,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -17257,30 +17191,18 @@
        0,
        -200
       ],
-      "rot": -2,
-      "atenua": [
-       [
-        73.51,
-        90.46
-       ]
-      ]
+      "rot": -2
      },
      {
       "id": "T_SINRESP",
       "tipo": "tira",
-      "x": 15420,
+      "x": 15560,
       "y": 1790,
       "ancho": 300,
       "en": 61.4,
       "texto": "MÁS BILLETES, SIN RESPALDO",
       "tam": 28,
-      "ref": "Q, P. 135",
-      "atenua": [
-       [
-        73.51,
-        90.46
-       ]
-      ]
+      "ref": "Q, P. 135"
      },
      {
       "id": "COFRE",
@@ -17312,7 +17234,7 @@
       "id": "T_PILA",
       "tipo": "tira",
       "x": 15180,
-      "y": 2170,
+      "y": 2200,
       "ancho": 300,
       "en": 71.34,
       "texto": "TAPAR EL SAQUEO CON MÁS DEUDA PÚBLICA",
@@ -17416,8 +17338,8 @@
      },
      {
       "de": [
-       4549,
-       1975
+       4529,
+       1976
       ],
       "a": [
        6056,
@@ -17710,9 +17632,9 @@
       {
        "tipo": "imagen",
        "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
-       "x": 150,
-       "y": 950,
-       "w": 170,
+       "x": 190,
+       "y": 905,
+       "w": 150,
        "en": 68.4,
        "entra": "izq",
        "z": 0.1,
@@ -17722,8 +17644,8 @@
       {
        "tipo": "texto",
        "texto": "SEGÚN QUIROZ: UNA COSTUMBRE",
-       "x": 440,
-       "y": 990,
+       "x": 480.0,
+       "y": 940,
        "w": 420,
        "en": 68.6,
        "size": 26,
@@ -18282,7 +18204,6 @@
        ],
        "ancla_voz": "el almirante Thomas Cochrane",
        "fuente": "Q, p",
-       "verificar": "[VERIFICAR] retrato y licencia (el año ya tiene fuente). Bus",
        "rotulo": "COCHRANE SE LLEVA LA PLATA",
        "bando": "investigado"
       },
@@ -18373,7 +18294,7 @@
         "recibo-prestamo-forzoso"
        ],
        "ancla_voz": "le quedaba un reclamo contra el Estado",
-       "fuente": "Q, pp. 135 y 169; V, p. 20",
+       "fuente": "Q, pp. 135 y 169",
        "barra": "RECLAMOS Y BILLETES SIN PAGAR · 1821-1845",
        "fila": 6
       },
@@ -18675,7 +18596,6 @@
        ],
        "ancla_voz": "se desplomó la bolsa de Londres",
        "fuente": "Q, p. 136",
-       "verificar": "[VERIFICAR] cómo se publicaban los precios del bono peruano ",
        "rotulo": "SE DESPLOMA LA BOLSA"
       },
       {
@@ -18792,7 +18712,6 @@
        ],
        "ancla_voz": "El cónsul británico en Lima hizo una cuenta",
        "fuente": "Q, p. 142, n. 33",
-       "verificar": "[VERIFICAR] el color del pabellón de los barcos de guerra br",
        "barra": "LA CUENTA DEL CÓNSUL RICKETTS · 1819-1825",
        "fila": 6
       },
@@ -19148,7 +19067,6 @@
        ],
        "ancla_voz": "El general Francisco de Vidal recordó en sus memorias",
        "fuente": "Q, p. 165",
-       "verificar": "[VERIFICAR] la fecha del ofrecimiento: Q, p. 165, no la da; ",
        "barra": "",
        "fila": 3
       },
@@ -19362,7 +19280,6 @@
        ],
        "ancla_voz": "también se les dio su bono",
        "fuente": "V, p",
-       "verificar": "[VERIFICAR] la deuda reconocida: V (p. 11 y tabla 1) da 25 %",
        "barra": "23 AÑOS DE INTERESES SIN PAGAR",
        "fila": 6
       },
@@ -19376,8 +19293,7 @@
         "contorno-1816000"
        ],
        "ancla_voz": "casi el doble de lo prestado",
-       "fuente": "V, tabla 1, p",
-       "verificar": "[VERIFICAR] la conversión a soles de las £3 613 800 de 1849 "
+       "fuente": "V, tabla 1, p"
       },
       {
        "id": "h-mitad-guano",
@@ -19564,7 +19480,6 @@
        ],
        "ancla_voz": "José de La Mar devolvió a su legítimo dueño la hacienda",
        "fuente": "Q, p. 146 y n. 48",
-       "verificar": "[VERIFICAR] fecha del premio y de la devolución: Q, p. 146, ",
        "rotulo": "LA MAR DEVUELVE LA HACIENDA",
        "bando": "denuncio"
       },
@@ -19608,23 +19523,23 @@
       "y": 924.0,
       "escala": 3.243,
       "peso": "pesado",
-      "motivo": "entra en la foto «LONDRES · LA CITY, HACIA 1822», que cobra vida (transición 1)"
+      "motivo": "entra en la foto «LONDRES · LA CITY, 1822», que cobra vida (transición 1)"
      },
      {
       "en": 9.0,
       "dura": 1.3,
-      "x": 8646,
-      "y": 1102,
-      "escala": 1.113,
+      "x": 8506,
+      "y": 1042,
+      "escala": 0.957,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CITY, GARCIA, ENVIADOS"
      },
      {
       "en": 11.69,
       "dura": 0.95,
-      "x": 8078,
-      "y": 923,
-      "escala": 1.3,
+      "x": 8018,
+      "y": 903,
+      "escala": 1.209,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PAROISSIEN, GARCIA, ENVIADOS"
      },
@@ -19669,11 +19584,11 @@
      {
       "en": 67.89,
       "dura": 0.95,
-      "x": 11354,
-      "y": 959,
-      "escala": 1.3,
+      "x": 12441,
+      "y": 1387,
+      "escala": 1.194,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: IMPROPIOS"
+      "motivo": "va a lo que nombra la voz: IMPROPIOS, TUDOR, CARTA_TUDOR"
      },
      {
       "en": 71.22,
@@ -20768,7 +20683,7 @@
       "y": 690,
       "ancho": 260,
       "en": -1,
-      "src": "compartido/imagenes/expediente/recortes/bono-londres.png",
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/bono-londres-1822.png",
       "z": 120,
       "rot": 5,
       "atenua": [
@@ -20987,7 +20902,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -21075,7 +20990,7 @@
      {
       "id": "IMPAGO",
       "tipo": "ficha",
-      "x": 14060,
+      "x": 13960,
       "y": 740,
       "ancho": 360,
       "en": -1,
@@ -21109,9 +21024,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
         "origen": 1094,
         "recorte": {
-         "cx": 0.4159,
-         "cy": 0.3507,
-         "ancho": 0.5232
+         "cx": 0.3871,
+         "cy": 0.3181,
+         "ancho": 0.4742
         },
         "fondo": "#e3d2b4"
        }
@@ -21204,7 +21119,7 @@
      {
       "id": "ELITE",
       "tipo": "ficha",
-      "x": 4333,
+      "x": 4313,
       "y": 2030,
       "ancho": 400,
       "en": -1,
@@ -21326,9 +21241,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
         "origen": 932,
         "recorte": {
-         "cx": 0.4973,
-         "cy": 0.4502,
-         "ancho": 0.6259
+         "cx": 0.5016,
+         "cy": 0.4618,
+         "ancho": 0.6273
         },
         "fondo": "#e3d2b4"
        }
@@ -21435,27 +21350,10 @@
       "atenua": [
        [
         -1,
-        100.27
-       ]
-      ]
-     },
-     {
-      "id": "IGLESIAS",
-      "tipo": "ficha",
-      "x": 7710,
-      "y": 1840,
-      "ancho": 400,
-      "en": -1,
-      "titulo": "LAS IGLESIAS DE LIMA",
-      "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
-      "tam": 26,
-      "rot": 1,
-      "ref": "Q, P. 131, N. 5",
-      "alto": 153,
-      "atenua": [
+        9.0
+       ],
        [
-        -1,
+        11.69,
         100.27
        ]
       ]
@@ -21565,9 +21463,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
         "origen": 973,
         "recorte": {
-         "cx": 0.4671,
-         "cy": 0.4029,
-         "ancho": 0.5756
+         "cx": 0.5303,
+         "cy": 0.4145,
+         "ancho": 0.5909
         },
         "fondo": "#e3d2b4"
        }
@@ -21687,7 +21585,7 @@
         "origen": 952,
         "recorte": {
          "cx": 0.52,
-         "cy": 0.4039,
+         "cy": 0.3997,
          "ancho": 0.6026
         },
         "fondo": "#e3d2b4"
@@ -21696,6 +21594,10 @@
       "atenua": [
        [
         -1,
+        67.89
+       ],
+       [
+        71.22,
         100.27
        ]
       ]
@@ -21716,6 +21618,10 @@
       "atenua": [
        [
         -1,
+        67.89
+       ],
+       [
+        71.22,
         100.27
        ]
       ]
@@ -21744,8 +21650,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
         "origen": 884,
         "recorte": {
-         "cx": 0.4989,
-         "cy": 0.4071,
+         "cx": 0.4977,
+         "cy": 0.406,
          "ancho": 0.6226
         },
         "fondo": "#e3d2b4"
@@ -21755,6 +21661,10 @@
       "atenua": [
        [
         -1,
+        67.89
+       ],
+       [
+        71.22,
         100.27
        ]
       ]
@@ -21802,7 +21712,7 @@
       "id": "RECIBO",
       "tipo": "recorte",
       "x": 14440,
-      "y": 1480,
+      "y": 1530,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/recibo-prestamo-forzoso.png",
@@ -21821,7 +21731,7 @@
      {
       "id": "T_RECLAMO",
       "tipo": "tira",
-      "x": 14450,
+      "x": 14580,
       "y": 1690,
       "ancho": 300,
       "en": -1,
@@ -21838,7 +21748,7 @@
       "id": "BILLETE",
       "tipo": "recorte",
       "x": 15160,
-      "y": 1470,
+      "y": 1520,
       "ancho": 250,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -21857,13 +21767,13 @@
      {
       "id": "T_BILLETE",
       "tipo": "tira",
-      "x": 15070,
-      "y": 1690,
+      "x": 14930,
+      "y": 1790,
       "ancho": 300,
       "en": -1,
       "texto": "BILLETE = PAPEL QUE PROMETE PAGAR DESPUÉS",
       "tam": 28,
-      "filete": "#b3261e",
+      "filete": "#c2a878",
       "atenua": [
        [
         -1,
@@ -21875,7 +21785,7 @@
       "id": "BILLETE2",
       "tipo": "recorte",
       "x": 15430,
-      "y": 1440,
+      "y": 1490,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -21886,7 +21796,7 @@
       "rot": -6,
       "atenua": [
        [
-        -1,
+        9.0,
         100.27
        ]
       ]
@@ -21906,7 +21816,7 @@
       "rot": 5,
       "atenua": [
        [
-        -1,
+        9.0,
         100.27
        ]
       ]
@@ -21915,7 +21825,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1540,
+      "y": 1620,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -21926,7 +21836,7 @@
       "rot": -2,
       "atenua": [
        [
-        -1,
+        9.0,
         100.27
        ]
       ]
@@ -21934,7 +21844,7 @@
      {
       "id": "T_SINRESP",
       "tipo": "tira",
-      "x": 15420,
+      "x": 15560,
       "y": 1790,
       "ancho": 300,
       "en": -1,
@@ -21943,7 +21853,7 @@
       "ref": "Q, P. 135",
       "atenua": [
        [
-        -1,
+        9.0,
         100.27
        ]
       ]
@@ -21962,7 +21872,7 @@
       ],
       "atenua": [
        [
-        0.0,
+        9.0,
         100.27
        ]
       ]
@@ -21990,7 +21900,7 @@
       "id": "T_PILA",
       "tipo": "tira",
       "x": 15180,
-      "y": 2170,
+      "y": 2200,
       "ancho": 300,
       "en": -1,
       "texto": "TAPAR EL SAQUEO CON MÁS DEUDA PÚBLICA",
@@ -22031,7 +21941,7 @@
       "y": 940,
       "ancho": 620,
       "en": 5.81,
-      "pie": "LONDRES · LA CITY, HACIA 1822",
+      "pie": "LONDRES · LA CITY, 1822",
       "mesa": {
        "fondo": "#1c1b19",
        "capas": [
@@ -22181,9 +22091,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
         "origen": 977,
         "recorte": {
-         "cx": 0.5768,
-         "cy": 0.394,
-         "ancho": 0.5878
+         "cx": 0.4852,
+         "cy": 0.4041,
+         "ancho": 0.5924
         },
         "fondo": "#e3d2b4"
        }
@@ -22276,7 +22186,7 @@
        ],
        [
         77.53,
-        100.27
+        95.16
        ]
       ]
      },
@@ -22496,7 +22406,7 @@
           "texto": [
            "UN ABOGADO DE LA CORONA:",
            "NULO EN LA PRÁCTICA",
-           "RECREACIÓN · Q, P. 138, N. 25"
+           "RECREACIÓN · Q, P. 138"
           ],
           "en": 46.87,
           "lado": "izq",
@@ -22549,7 +22459,7 @@
      {
       "id": "IMPROPIOS",
       "tipo": "tira",
-      "x": 11354,
+      "x": 12394,
       "y": 1161,
       "ancho": 300,
       "en": 68.64,
@@ -22561,7 +22471,7 @@
       "atenua": [
        [
         91.57,
-        95.16
+        100.27
        ]
       ]
      },
@@ -22612,8 +22522,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
         "origen": 927,
         "recorte": {
-         "cx": 0.4773,
-         "cy": 0.3885,
+         "cx": 0.4736,
+         "cy": 0.3852,
          "ancho": 0.5923
         },
         "fondo": "#e3d2b4"
@@ -22702,8 +22612,8 @@
      },
      {
       "de": [
-       4549,
-       1975
+       4529,
+       1976
       ],
       "a": [
        6056,
@@ -22911,8 +22821,8 @@
       "claves": [
        {
         "en": 71.72,
-        "x": 11085.0,
-        "y": 1485.0,
+        "x": 10585.0,
+        "y": 1420.0,
         "pose": "pluma",
         "alto": 190,
         "opacidad": 0
@@ -22920,15 +22830,15 @@
        {
         "en": 71.77000000000001,
         "dura": 0.3,
-        "x": 11065.0,
-        "y": 1485.0,
+        "x": 10565.0,
+        "y": 1420.0,
         "pose": "pluma",
         "opacidad": 1
        },
        {
         "en": 72.12,
-        "x": 11065.0,
-        "y": 1485.0,
+        "x": 10565.0,
+        "y": 1420.0,
         "pose": "pluma"
        }
       ],
@@ -23384,8 +23294,8 @@
       "claves": [
        {
         "en": 71.82000000000001,
-        "x": 11105.0,
-        "y": 1485.0,
+        "x": 10605.0,
+        "y": 1420.0,
         "pose": "perfil",
         "alto": 120,
         "voltea": true,
@@ -23394,16 +23304,16 @@
        {
         "en": 71.87,
         "dura": 0.3,
-        "x": 11105.0,
-        "y": 1485.0,
+        "x": 10605.0,
+        "y": 1420.0,
         "pose": "perfil",
         "voltea": true,
         "opacidad": 1
        },
        {
         "en": 73.02000000000001,
-        "x": 11105.0,
-        "y": 1485.0,
+        "x": 10605.0,
+        "y": 1420.0,
         "pose": "ladeado",
         "voltea": true
        }
@@ -24015,8 +23925,8 @@
       {
        "tipo": "imagen",
        "src": "compartido/imagenes/expediente/figuras/v7/gato-cuatro-patas-izq/gato-cuatro-patas-izq-06.png",
-       "x": 1272,
-       "y": 847,
+       "x": 622,
+       "y": 763,
        "w": 214,
        "en": 72.32,
        "entra": "aparece",
@@ -24050,8 +23960,8 @@
         {
          "en": 72.32,
          "dura": 1.7,
-         "x": 674,
-         "y": 847,
+         "x": 24,
+         "y": 763,
          "peso": "natural"
         }
        ]
@@ -24548,7 +24458,6 @@
        ],
        "ancla_voz": "el almirante Thomas Cochrane",
        "fuente": "Q, p",
-       "verificar": "[VERIFICAR] retrato y licencia (el año ya tiene fuente). Bus",
        "rotulo": "COCHRANE SE LLEVA LA PLATA",
        "bando": "investigado"
       },
@@ -24639,7 +24548,7 @@
         "recibo-prestamo-forzoso"
        ],
        "ancla_voz": "le quedaba un reclamo contra el Estado",
-       "fuente": "Q, pp. 135 y 169; V, p. 20",
+       "fuente": "Q, pp. 135 y 169",
        "barra": "RECLAMOS Y BILLETES SIN PAGAR · 1821-1845",
        "fila": 6
       },
@@ -24941,7 +24850,6 @@
        ],
        "ancla_voz": "se desplomó la bolsa de Londres",
        "fuente": "Q, p. 136",
-       "verificar": "[VERIFICAR] cómo se publicaban los precios del bono peruano ",
        "rotulo": "SE DESPLOMA LA BOLSA"
       },
       {
@@ -25058,7 +24966,6 @@
        ],
        "ancla_voz": "El cónsul británico en Lima hizo una cuenta",
        "fuente": "Q, p. 142, n. 33",
-       "verificar": "[VERIFICAR] el color del pabellón de los barcos de guerra br",
        "barra": "LA CUENTA DEL CÓNSUL RICKETTS · 1819-1825",
        "fila": 6
       },
@@ -25414,7 +25321,6 @@
        ],
        "ancla_voz": "El general Francisco de Vidal recordó en sus memorias",
        "fuente": "Q, p. 165",
-       "verificar": "[VERIFICAR] la fecha del ofrecimiento: Q, p. 165, no la da; ",
        "barra": "",
        "fila": 3
       },
@@ -25628,7 +25534,6 @@
        ],
        "ancla_voz": "también se les dio su bono",
        "fuente": "V, p",
-       "verificar": "[VERIFICAR] la deuda reconocida: V (p. 11 y tabla 1) da 25 %",
        "barra": "23 AÑOS DE INTERESES SIN PAGAR",
        "fila": 6
       },
@@ -25642,8 +25547,7 @@
         "contorno-1816000"
        ],
        "ancla_voz": "casi el doble de lo prestado",
-       "fuente": "V, tabla 1, p",
-       "verificar": "[VERIFICAR] la conversión a soles de las £3 613 800 de 1849 "
+       "fuente": "V, tabla 1, p"
       },
       {
        "id": "h-mitad-guano",
@@ -25830,7 +25734,6 @@
        ],
        "ancla_voz": "José de La Mar devolvió a su legítimo dueño la hacienda",
        "fuente": "Q, p. 146 y n. 48",
-       "verificar": "[VERIFICAR] fecha del premio y de la devolución: Q, p. 146, ",
        "rotulo": "LA MAR DEVUELVE LA HACIENDA",
        "bando": "denuncio"
       },
@@ -25871,7 +25774,7 @@
       "en": 0.06,
       "dura": 2.4,
       "x": 13540,
-      "y": 978,
+      "y": 958,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1823 a 1825: el salto se recorre (sin anticipación: abre la escena)",
@@ -25889,7 +25792,7 @@
      {
       "en": 8.19,
       "dura": 0.95,
-      "x": 13930,
+      "x": 13870,
       "y": 827,
       "escala": 1.3,
       "peso": "pesado",
@@ -25898,7 +25801,7 @@
      {
       "en": 22.43,
       "dura": 1.25,
-      "x": 14860,
+      "x": 14740,
       "y": 814.0,
       "escala": 3.243,
       "peso": "pesado",
@@ -25907,11 +25810,11 @@
      {
       "en": 33.92,
       "dura": 1.3,
-      "x": 14250,
-      "y": 1124,
-      "escala": 0.889,
+      "x": 14350,
+      "y": 1064,
+      "escala": 0.827,
       "peso": "solemne",
-      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MITAD, OFI_BOL, MITAD"
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MITAD, OFI_BOL"
      },
      {
       "en": 37.3,
@@ -25934,8 +25837,8 @@
      {
       "en": 48.86,
       "dura": 1.3,
-      "x": 15868,
-      "y": 923,
+      "x": 15788,
+      "y": 883,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PATIO, A30, OLMEDO"
@@ -25944,7 +25847,7 @@
       "en": 58.13,
       "dura": 0.95,
       "x": 15909,
-      "y": 896,
+      "y": 856,
       "escala": 1.228,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: SUELDOS, OLMEDO, V_PATIO"
@@ -25953,7 +25856,7 @@
       "en": 72.07,
       "dura": 0.95,
       "x": 16034,
-      "y": 834,
+      "y": 934,
       "escala": 1.041,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: DEUDA18, OLMEDO, V_PATIO"
@@ -27132,7 +27035,7 @@
       "y": 690,
       "ancho": 260,
       "en": -1,
-      "src": "compartido/imagenes/expediente/recortes/bono-londres.png",
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/bono-londres-1822.png",
       "z": 120,
       "rot": 5,
       "atenua": [
@@ -27351,7 +27254,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -27432,10 +27335,6 @@
       "atenua": [
        [
         0.06,
-        33.92
-       ],
-       [
-        48.86,
         93.3
        ]
       ]
@@ -27443,7 +27342,7 @@
      {
       "id": "IMPAGO",
       "tipo": "ficha",
-      "x": 14060,
+      "x": 13960,
       "y": 740,
       "ancho": 360,
       "en": -1,
@@ -27478,9 +27377,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
         "origen": 1094,
         "recorte": {
-         "cx": 0.4159,
-         "cy": 0.3507,
-         "ancho": 0.5232
+         "cx": 0.3871,
+         "cy": 0.3181,
+         "ancho": 0.4742
         },
         "fondo": "#e3d2b4"
        }
@@ -27573,7 +27472,7 @@
      {
       "id": "ELITE",
       "tipo": "ficha",
-      "x": 4333,
+      "x": 4313,
       "y": 2030,
       "ancho": 400,
       "en": -1,
@@ -27691,9 +27590,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
         "origen": 932,
         "recorte": {
-         "cx": 0.4973,
-         "cy": 0.4502,
-         "ancho": 0.6259
+         "cx": 0.5016,
+         "cy": 0.4618,
+         "ancho": 0.6273
         },
         "fondo": "#e3d2b4"
        }
@@ -27805,27 +27704,6 @@
       ]
      },
      {
-      "id": "IGLESIAS",
-      "tipo": "ficha",
-      "x": 7710,
-      "y": 1840,
-      "ancho": 400,
-      "en": -1,
-      "titulo": "LAS IGLESIAS DE LIMA",
-      "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
-      "tam": 26,
-      "rot": 1,
-      "ref": "Q, P. 131, N. 5",
-      "alto": 153,
-      "atenua": [
-       [
-        0.06,
-        93.3
-       ]
-      ]
-     },
-     {
       "id": "SECUESTRO",
       "tipo": "tira",
       "x": 7020,
@@ -27926,9 +27804,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
         "origen": 973,
         "recorte": {
-         "cx": 0.4671,
-         "cy": 0.4029,
-         "ancho": 0.5756
+         "cx": 0.5303,
+         "cy": 0.4145,
+         "ancho": 0.5909
         },
         "fondo": "#e3d2b4"
        }
@@ -27996,7 +27874,7 @@
         "origen": 952,
         "recorte": {
          "cx": 0.52,
-         "cy": 0.4039,
+         "cy": 0.3997,
          "ancho": 0.6026
         },
         "fondo": "#e3d2b4"
@@ -28053,8 +27931,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
         "origen": 884,
         "recorte": {
-         "cx": 0.4989,
-         "cy": 0.4071,
+         "cx": 0.4977,
+         "cy": 0.406,
          "ancho": 0.6226
         },
         "fondo": "#e3d2b4"
@@ -28111,7 +27989,7 @@
       "id": "RECIBO",
       "tipo": "recorte",
       "x": 14440,
-      "y": 1480,
+      "y": 1530,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/recibo-prestamo-forzoso.png",
@@ -28130,7 +28008,7 @@
      {
       "id": "T_RECLAMO",
       "tipo": "tira",
-      "x": 14450,
+      "x": 14580,
       "y": 1690,
       "ancho": 300,
       "en": -1,
@@ -28148,7 +28026,7 @@
       "id": "BILLETE",
       "tipo": "recorte",
       "x": 15160,
-      "y": 1470,
+      "y": 1520,
       "ancho": 250,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -28167,13 +28045,13 @@
      {
       "id": "T_BILLETE",
       "tipo": "tira",
-      "x": 15070,
-      "y": 1690,
+      "x": 14930,
+      "y": 1790,
       "ancho": 300,
       "en": -1,
       "texto": "BILLETE = PAPEL QUE PROMETE PAGAR DESPUÉS",
       "tam": 28,
-      "filete": "#b3261e",
+      "filete": "#c2a878",
       "sale": 21.08,
       "atenua": [
        [
@@ -28186,7 +28064,7 @@
       "id": "BILLETE2",
       "tipo": "recorte",
       "x": 15430,
-      "y": 1440,
+      "y": 1490,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -28226,7 +28104,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1540,
+      "y": 1620,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -28245,7 +28123,7 @@
      {
       "id": "T_SINRESP",
       "tipo": "tira",
-      "x": 15420,
+      "x": 15560,
       "y": 1790,
       "ancho": 300,
       "en": -1,
@@ -28306,13 +28184,14 @@
       "id": "T_PILA",
       "tipo": "tira",
       "x": 15180,
-      "y": 2170,
+      "y": 2200,
       "ancho": 300,
       "en": -1,
       "texto": "TAPAR EL SAQUEO CON MÁS DEUDA PÚBLICA",
       "sub": "LA DEUDA DE ADENTRO CRECE",
       "tam": 28,
       "filete": "#b3261e",
+      "sale": 21.08,
       "atenua": [
        [
         0.06,
@@ -28348,7 +28227,7 @@
       "y": 940,
       "ancho": 620,
       "en": -1,
-      "pie": "LONDRES · LA CITY, HACIA 1822",
+      "pie": "LONDRES · LA CITY, 1822",
       "mesa": {
        "fondo": "#1c1b19",
        "capas": [
@@ -28430,9 +28309,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
         "origen": 977,
         "recorte": {
-         "cx": 0.5768,
-         "cy": 0.394,
-         "ancho": 0.5878
+         "cx": 0.4852,
+         "cy": 0.4041,
+         "ancho": 0.5924
         },
         "fondo": "#e3d2b4"
        }
@@ -28553,7 +28432,7 @@
      {
       "id": "IMPROPIOS",
       "tipo": "tira",
-      "x": 11354,
+      "x": 12394,
       "y": 1161,
       "ancho": 300,
       "en": -1,
@@ -28628,8 +28507,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
         "origen": 927,
         "recorte": {
-         "cx": 0.4773,
-         "cy": 0.3885,
+         "cx": 0.4736,
+         "cy": 0.3852,
          "ancho": 0.5923
         },
         "fondo": "#e3d2b4"
@@ -28657,7 +28536,7 @@
       "alto": 133,
       "atenua": [
        [
-        48.86,
+        33.92,
         93.3
        ]
       ]
@@ -28665,7 +28544,7 @@
      {
       "id": "ROBERTSON",
       "tipo": "foto",
-      "x": 14410,
+      "x": 14290,
       "y": 800,
       "ancho": 200,
       "en": 8.94,
@@ -28712,7 +28591,7 @@
      {
       "id": "V_MITAD",
       "tipo": "ventana",
-      "x": 14860,
+      "x": 14740,
       "y": 830,
       "ancho": 620,
       "en": 21.93,
@@ -28722,7 +28601,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -28878,7 +28757,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/city-patio-corredores.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/city-patio-corredores.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -29209,8 +29088,8 @@
      },
      {
       "de": [
-       4549,
-       1975
+       4529,
+       1976
       ],
       "a": [
        6056,
@@ -29395,11 +29274,11 @@
      {
       "de": [
        13756,
-       932
+       924
       ],
       "a": [
-       14275,
-       816
+       14155,
+       820
       ],
       "tipo": "dinero",
       "texto": "COMISIÓN: 2 %",
@@ -29446,7 +29325,7 @@
       "claves": [
        {
         "en": 29.38,
-        "x": 14872.3,
+        "x": 14752.3,
         "y": 908.0,
         "pose": "sorprendido",
         "alto": 86,
@@ -29455,14 +29334,14 @@
        {
         "en": 29.43,
         "dura": 0.25,
-        "x": 14872.3,
+        "x": 14752.3,
         "y": 908.0,
         "pose": "sorprendido",
         "opacidad": 1
        },
        {
         "en": 30.58,
-        "x": 14872.3,
+        "x": 14752.3,
         "y": 908.0,
         "pose": "moneda-escondida",
         "alto": 86
@@ -30565,9 +30444,9 @@
       {
        "tipo": "imagen",
        "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
-       "x": 150,
-       "y": 950,
-       "w": 170,
+       "x": 190,
+       "y": 905,
+       "w": 150,
        "en": 32.7,
        "entra": "izq",
        "z": 0.1,
@@ -30577,8 +30456,8 @@
       {
        "tipo": "texto",
        "texto": "SEGÚN ALFONSO W. QUIROZ",
-       "x": 440,
-       "y": 990,
+       "x": 480.0,
+       "y": 940,
        "w": 420,
        "en": 32.9,
        "size": 26,
@@ -30591,9 +30470,9 @@
       {
        "tipo": "imagen",
        "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
-       "x": 150,
-       "y": 950,
-       "w": 170,
+       "x": 190,
+       "y": 905,
+       "w": 150,
        "en": 63.42,
        "entra": "izq",
        "z": 0.1,
@@ -30603,8 +30482,8 @@
       {
        "tipo": "texto",
        "texto": "SEGÚN QUIROZ: SE ENRIQUECEN CON COMISIONES Y TRATOS IMPROPIOS",
-       "x": 440,
-       "y": 990,
+       "x": 680.0,
+       "y": 940,
        "w": 820,
        "en": 63.62,
        "size": 26,
@@ -31161,7 +31040,6 @@
        ],
        "ancla_voz": "el almirante Thomas Cochrane",
        "fuente": "Q, p",
-       "verificar": "[VERIFICAR] retrato y licencia (el año ya tiene fuente). Bus",
        "rotulo": "COCHRANE SE LLEVA LA PLATA",
        "bando": "investigado"
       },
@@ -31252,7 +31130,7 @@
         "recibo-prestamo-forzoso"
        ],
        "ancla_voz": "le quedaba un reclamo contra el Estado",
-       "fuente": "Q, pp. 135 y 169; V, p. 20",
+       "fuente": "Q, pp. 135 y 169",
        "barra": "RECLAMOS Y BILLETES SIN PAGAR · 1821-1845",
        "fila": 6
       },
@@ -31554,7 +31432,6 @@
        ],
        "ancla_voz": "se desplomó la bolsa de Londres",
        "fuente": "Q, p. 136",
-       "verificar": "[VERIFICAR] cómo se publicaban los precios del bono peruano ",
        "rotulo": "SE DESPLOMA LA BOLSA"
       },
       {
@@ -31671,7 +31548,6 @@
        ],
        "ancla_voz": "El cónsul británico en Lima hizo una cuenta",
        "fuente": "Q, p. 142, n. 33",
-       "verificar": "[VERIFICAR] el color del pabellón de los barcos de guerra br",
        "barra": "LA CUENTA DEL CÓNSUL RICKETTS · 1819-1825",
        "fila": 6
       },
@@ -32027,7 +31903,6 @@
        ],
        "ancla_voz": "El general Francisco de Vidal recordó en sus memorias",
        "fuente": "Q, p. 165",
-       "verificar": "[VERIFICAR] la fecha del ofrecimiento: Q, p. 165, no la da; ",
        "barra": "",
        "fila": 3
       },
@@ -32241,7 +32116,6 @@
        ],
        "ancla_voz": "también se les dio su bono",
        "fuente": "V, p",
-       "verificar": "[VERIFICAR] la deuda reconocida: V (p. 11 y tabla 1) da 25 %",
        "barra": "23 AÑOS DE INTERESES SIN PAGAR",
        "fila": 6
       },
@@ -32255,8 +32129,7 @@
         "contorno-1816000"
        ],
        "ancla_voz": "casi el doble de lo prestado",
-       "fuente": "V, tabla 1, p",
-       "verificar": "[VERIFICAR] la conversión a soles de las £3 613 800 de 1849 "
+       "fuente": "V, tabla 1, p"
       },
       {
        "id": "h-mitad-guano",
@@ -32443,7 +32316,6 @@
        ],
        "ancla_voz": "José de La Mar devolvió a su legítimo dueño la hacienda",
        "fuente": "Q, p. 146 y n. 48",
-       "verificar": "[VERIFICAR] fecha del premio y de la devolución: Q, p. 146, ",
        "rotulo": "LA MAR DEVUELVE LA HACIENDA",
        "bando": "denuncio"
       },
@@ -32528,17 +32400,17 @@
      {
       "en": 40.83,
       "dura": 0.95,
-      "x": 14749,
-      "y": 2453,
-      "escala": 1.135,
+      "x": 14382,
+      "y": 2570,
+      "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: BARCO_G, IMPUESTO, T_PILA"
+      "motivo": "va a lo que nombra la voz: BARCO_G, IMPUESTO"
      },
      {
       "en": 43.29,
       "dura": 0.95,
       "x": 14383,
-      "y": 2641,
+      "y": 2621,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: T_BARCO, IMPUESTO"
@@ -32555,8 +32427,8 @@
      {
       "en": 48.75,
       "dura": 0.95,
-      "x": 14615,
-      "y": 2641,
+      "x": 14605,
+      "y": 2621,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: WITT, T_BARCO, IMPUESTO"
@@ -32565,7 +32437,7 @@
       "en": 56.23,
       "dura": 0.95,
       "x": 14870,
-      "y": 2689,
+      "y": 2649,
       "escala": 0.977,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: GIBBS25, WITT, T_BARCO"
@@ -32592,7 +32464,7 @@
       "en": 76.06,
       "dura": 1.3,
       "x": 15490,
-      "y": 3238,
+      "y": 3218,
       "escala": 1.288,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MUELLE, V_AREQUIPA"
@@ -32619,8 +32491,8 @@
       "en": 88.51,
       "dura": 0.95,
       "x": 17506,
-      "y": 1766,
-      "escala": 1.046,
+      "y": 1706,
+      "escala": 0.973,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: FORTUNA, PREFECTO, BARRERE"
      },
@@ -32628,7 +32500,7 @@
       "en": 90.62,
       "dura": 2.46,
       "x": 11120,
-      "y": 1636,
+      "y": 1656,
       "escala": 1.15,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1828 a 1823: el salto se recorre",
@@ -32648,8 +32520,8 @@
       "en": 102.73,
       "dura": 2.55,
       "x": 17506,
-      "y": 1736,
-      "escala": 1.104,
+      "y": 1676,
+      "escala": 1.027,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1823 a 1828: el salto se recorre",
       "viaje": 14,
@@ -33950,7 +33822,7 @@
       "y": 690,
       "ancho": 260,
       "en": -1,
-      "src": "compartido/imagenes/expediente/recortes/bono-londres.png",
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/bono-londres-1822.png",
       "z": 120,
       "rot": 5,
       "atenua": [
@@ -34169,7 +34041,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -34272,9 +34144,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
         "origen": 1094,
         "recorte": {
-         "cx": 0.4159,
-         "cy": 0.3507,
-         "ancho": 0.5232
+         "cx": 0.3871,
+         "cy": 0.3181,
+         "ancho": 0.4742
         },
         "fondo": "#e3d2b4"
        }
@@ -34367,7 +34239,7 @@
      {
       "id": "ELITE",
       "tipo": "ficha",
-      "x": 4333,
+      "x": 4313,
       "y": 2030,
       "ancho": 400,
       "en": -1,
@@ -34485,9 +34357,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
         "origen": 932,
         "recorte": {
-         "cx": 0.4973,
-         "cy": 0.4502,
-         "ancho": 0.6259
+         "cx": 0.5016,
+         "cy": 0.4618,
+         "ancho": 0.6273
         },
         "fondo": "#e3d2b4"
        }
@@ -34599,27 +34471,6 @@
       ]
      },
      {
-      "id": "IGLESIAS",
-      "tipo": "ficha",
-      "x": 7710,
-      "y": 1840,
-      "ancho": 400,
-      "en": -1,
-      "titulo": "LAS IGLESIAS DE LIMA",
-      "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
-      "tam": 26,
-      "rot": 1,
-      "ref": "Q, P. 131, N. 5",
-      "alto": 153,
-      "atenua": [
-       [
-        -1,
-        112.6
-       ]
-      ]
-     },
-     {
       "id": "SECUESTRO",
       "tipo": "tira",
       "x": 7020,
@@ -34720,9 +34571,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
         "origen": 973,
         "recorte": {
-         "cx": 0.4671,
-         "cy": 0.4029,
-         "ancho": 0.5756
+         "cx": 0.5303,
+         "cy": 0.4145,
+         "ancho": 0.5909
         },
         "fondo": "#e3d2b4"
        }
@@ -34790,7 +34641,7 @@
         "origen": 952,
         "recorte": {
          "cx": 0.52,
-         "cy": 0.4039,
+         "cy": 0.3997,
          "ancho": 0.6026
         },
         "fondo": "#e3d2b4"
@@ -34847,8 +34698,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
         "origen": 884,
         "recorte": {
-         "cx": 0.4989,
-         "cy": 0.4071,
+         "cx": 0.4977,
+         "cy": 0.406,
          "ancho": 0.6226
         },
         "fondo": "#e3d2b4"
@@ -34905,7 +34756,7 @@
       "id": "RECIBO",
       "tipo": "recorte",
       "x": 14440,
-      "y": 1480,
+      "y": 1530,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/recibo-prestamo-forzoso.png",
@@ -34925,7 +34776,7 @@
       "id": "BILLETE",
       "tipo": "recorte",
       "x": 15160,
-      "y": 1470,
+      "y": 1520,
       "ancho": 250,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -34936,11 +34787,7 @@
       "rot": 3,
       "atenua": [
        [
-        -1,
-        40.83
-       ],
-       [
-        43.29,
+        5.99,
         112.6
        ]
       ]
@@ -34949,7 +34796,7 @@
       "id": "BILLETE2",
       "tipo": "recorte",
       "x": 15430,
-      "y": 1440,
+      "y": 1490,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -34989,7 +34836,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1540,
+      "y": 1620,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -35000,11 +34847,7 @@
       "rot": -2,
       "atenua": [
        [
-        -1,
-        40.83
-       ],
-       [
-        43.29,
+        5.99,
         112.6
        ]
       ]
@@ -35043,32 +34886,10 @@
       "atenua": [
        [
         -1,
-        40.83
+        48.75
        ],
        [
-        43.29,
-        112.6
-       ]
-      ]
-     },
-     {
-      "id": "T_PILA",
-      "tipo": "tira",
-      "x": 15180,
-      "y": 2170,
-      "ancho": 300,
-      "en": -1,
-      "texto": "TAPAR EL SAQUEO CON MÁS DEUDA PÚBLICA",
-      "sub": "LA DEUDA DE ADENTRO CRECE",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        -1,
-        40.83
-       ],
-       [
-        43.29,
+        76.06,
         112.6
        ]
       ]
@@ -35080,7 +34901,7 @@
       "y": 940,
       "ancho": 620,
       "en": -1,
-      "pie": "LONDRES · LA CITY, HACIA 1822",
+      "pie": "LONDRES · LA CITY, 1822",
       "mesa": {
        "fondo": "#1c1b19",
        "capas": [
@@ -35162,9 +34983,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
         "origen": 977,
         "recorte": {
-         "cx": 0.5768,
-         "cy": 0.394,
-         "ancho": 0.5878
+         "cx": 0.4852,
+         "cy": 0.4041,
+         "ancho": 0.5924
         },
         "fondo": "#e3d2b4"
        }
@@ -35285,7 +35106,7 @@
      {
       "id": "IMPROPIOS",
       "tipo": "tira",
-      "x": 11354,
+      "x": 12394,
       "y": 1161,
       "ancho": 300,
       "en": -1,
@@ -35385,8 +35206,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
         "origen": 927,
         "recorte": {
-         "cx": 0.4773,
-         "cy": 0.3885,
+         "cx": 0.4736,
+         "cy": 0.3852,
          "ancho": 0.5923
         },
         "fondo": "#e3d2b4"
@@ -35426,7 +35247,7 @@
      {
       "id": "ROBERTSON",
       "tipo": "foto",
-      "x": 14410,
+      "x": 14290,
       "y": 800,
       "ancho": 200,
       "en": -1,
@@ -35463,7 +35284,7 @@
      {
       "id": "V_MITAD",
       "tipo": "ventana",
-      "x": 14860,
+      "x": 14740,
       "y": 830,
       "ancho": 620,
       "en": -1,
@@ -35473,7 +35294,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -35532,7 +35353,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/city-patio-corredores.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/city-patio-corredores.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -35895,7 +35716,7 @@
       ],
       "sub": "DLE, S. V. PIÑA",
       "tam": 28,
-      "filete": "#b3261e",
+      "filete": "#c2a878",
       "atenua": [
        [
         40.83,
@@ -35929,8 +35750,8 @@
      {
       "id": "MANO",
       "tipo": "recorte",
-      "x": 13840,
-      "y": 2600,
+      "x": 13980,
+      "y": 2700,
       "ancho": 230,
       "en": 37.64,
       "src": "compartido/imagenes/expediente/utileria/mano-recibe-monedas.png",
@@ -35985,7 +35806,7 @@
      {
       "id": "WITT",
       "tipo": "ficha",
-      "x": 15040,
+      "x": 15020,
       "y": 2640,
       "ancho": 380,
       "en": 49.5,
@@ -36187,7 +36008,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-callao-noche.png",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/fondo-callao-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -36298,7 +36119,7 @@
       ],
       "sub": "DICCIONARIO DE AMERICANISMOS",
       "tam": 28,
-      "filete": "#b3261e",
+      "filete": "#c2a878",
       "atenua": [
        [
         90.62,
@@ -36400,6 +36221,34 @@
        "clase": "hueco",
        "en": 108.04
       }
+     },
+     {
+      "id": "PUENTE_s06_1",
+      "tipo": "imagen",
+      "puente": true,
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/puentes/puente-londres-lima.jpg",
+      "aspecto": 2.3333,
+      "x": 14313,
+      "y": 1681,
+      "ancho": 5486,
+      "z": 58,
+      "rot": 0,
+      "en": 90.47,
+      "sale": 92.63
+     },
+     {
+      "id": "PUENTE_s06_2",
+      "tipo": "imagen",
+      "puente": true,
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/puentes/puente-londres-lima.jpg",
+      "aspecto": 2.3333,
+      "x": 14188,
+      "y": 1668,
+      "ancho": 5737,
+      "z": 58,
+      "rot": 0,
+      "en": 102.58,
+      "sale": 104.83
      }
     ],
     "memoria": {
@@ -36483,8 +36332,8 @@
      },
      {
       "de": [
-       4549,
-       1975
+       4529,
+       1976
       ],
       "a": [
        6056,
@@ -36664,11 +36513,11 @@
      {
       "de": [
        13756,
-       932
+       924
       ],
       "a": [
-       14275,
-       816
+       14155,
+       820
       ],
       "tipo": "dinero",
       "texto": "COMISIÓN: 2 %",
@@ -36697,11 +36546,11 @@
      {
       "de": [
        13361,
-       2600
+       2614
       ],
       "a": [
-       13701,
-       2600
+       13841,
+       2681
       ],
       "tipo": "flujo",
       "texto": "",
@@ -36717,12 +36566,12 @@
      },
      {
       "de": [
-       13971,
-       2602
+       14111,
+       2681
       ],
       "a": [
        14411,
-       2608
+       2637
       ],
       "tipo": "flujo",
       "texto": "",
@@ -36760,7 +36609,7 @@
      },
      {
       "de": [
-       15246,
+       15226,
        2648
       ],
       "a": [
@@ -36778,7 +36627,7 @@
        ]
       ],
       "curva": 0.5,
-      "pos": 0.32,
+      "pos": 0.4,
       "aleja": 30
      },
      {
@@ -37948,7 +37797,6 @@
        ],
        "ancla_voz": "el almirante Thomas Cochrane",
        "fuente": "Q, p",
-       "verificar": "[VERIFICAR] retrato y licencia (el año ya tiene fuente). Bus",
        "rotulo": "COCHRANE SE LLEVA LA PLATA",
        "bando": "investigado"
       },
@@ -38039,7 +37887,7 @@
         "recibo-prestamo-forzoso"
        ],
        "ancla_voz": "le quedaba un reclamo contra el Estado",
-       "fuente": "Q, pp. 135 y 169; V, p. 20",
+       "fuente": "Q, pp. 135 y 169",
        "barra": "RECLAMOS Y BILLETES SIN PAGAR · 1821-1845",
        "fila": 6
       },
@@ -38341,7 +38189,6 @@
        ],
        "ancla_voz": "se desplomó la bolsa de Londres",
        "fuente": "Q, p. 136",
-       "verificar": "[VERIFICAR] cómo se publicaban los precios del bono peruano ",
        "rotulo": "SE DESPLOMA LA BOLSA"
       },
       {
@@ -38458,7 +38305,6 @@
        ],
        "ancla_voz": "El cónsul británico en Lima hizo una cuenta",
        "fuente": "Q, p. 142, n. 33",
-       "verificar": "[VERIFICAR] el color del pabellón de los barcos de guerra br",
        "barra": "LA CUENTA DEL CÓNSUL RICKETTS · 1819-1825",
        "fila": 6
       },
@@ -38814,7 +38660,6 @@
        ],
        "ancla_voz": "El general Francisco de Vidal recordó en sus memorias",
        "fuente": "Q, p. 165",
-       "verificar": "[VERIFICAR] la fecha del ofrecimiento: Q, p. 165, no la da; ",
        "barra": "",
        "fila": 3
       },
@@ -39028,7 +38873,6 @@
        ],
        "ancla_voz": "también se les dio su bono",
        "fuente": "V, p",
-       "verificar": "[VERIFICAR] la deuda reconocida: V (p. 11 y tabla 1) da 25 %",
        "barra": "23 AÑOS DE INTERESES SIN PAGAR",
        "fila": 6
       },
@@ -39042,8 +38886,7 @@
         "contorno-1816000"
        ],
        "ancla_voz": "casi el doble de lo prestado",
-       "fuente": "V, tabla 1, p",
-       "verificar": "[VERIFICAR] la conversión a soles de las £3 613 800 de 1849 "
+       "fuente": "V, tabla 1, p"
       },
       {
        "id": "h-mitad-guano",
@@ -39230,7 +39073,6 @@
        ],
        "ancla_voz": "José de La Mar devolvió a su legítimo dueño la hacienda",
        "fuente": "Q, p. 146 y n. 48",
-       "verificar": "[VERIFICAR] fecha del premio y de la devolución: Q, p. 146, ",
        "rotulo": "LA MAR DEVUELVE LA HACIENDA",
        "bando": "denuncio"
       },
@@ -39263,8 +39105,8 @@
     },
     "inicio": {
      "x": 17506,
-     "y": 1736,
-     "escala": 1.104
+     "y": 1676,
+     "escala": 1.027
     },
     "tomas": [
      {
@@ -39317,7 +39159,7 @@
       "en": 35.74,
       "dura": 4.2,
       "x": 10200,
-      "y": 954,
+      "y": 934,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1840 a 1824: el salto se recorre",
@@ -39337,8 +39179,8 @@
       "en": 40.76,
       "dura": 4.16,
       "x": 21776,
-      "y": 1766,
-      "escala": 1.041,
+      "y": 1674,
+      "escala": 1.031,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1824 a 1841: el salto se recorre",
       "viaje": 14,
@@ -39348,7 +39190,7 @@
       "en": 44.92,
       "dura": 1.0,
       "x": 21743,
-      "y": 1767,
+      "y": 1692,
       "escala": 1.0,
       "peso": "pesado",
       "motivo": "vuelve de Londres a 1840 por el riel: el antiguo socio del banquero, ahora con el contrato"
@@ -39374,27 +39216,27 @@
      {
       "en": 67.61,
       "dura": 0.95,
-      "x": 22593,
-      "y": 1769,
-      "escala": 0.934,
+      "x": 22682,
+      "y": 1577,
+      "escala": 0.961,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: SOBRE, G50, QUIROS"
      },
      {
       "en": 71.65,
       "dura": 0.95,
-      "x": 22536,
-      "y": 1766,
-      "escala": 1.041,
+      "x": 23080,
+      "y": 1923,
+      "escala": 1.3,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: VIDAL, ERARIO40, SOCIOS"
+      "motivo": "va a lo que nombra la voz: VIDAL"
      },
      {
       "en": 75.69,
       "dura": 0.95,
       "x": 23392,
-      "y": 1721,
-      "escala": 1.17,
+      "y": 1672,
+      "escala": 1.06,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: FONSECA, VIDAL"
      },
@@ -39402,7 +39244,7 @@
       "en": 84.34,
       "dura": 1.2,
       "x": 21743,
-      "y": 1767,
+      "y": 1692,
       "escala": 1.0,
       "peso": "solemne",
       "motivo": "«entonces»: el contrato, la sociedad y el antiguo socio, juntos"
@@ -40738,7 +40580,7 @@
       "y": 690,
       "ancho": 260,
       "en": -1,
-      "src": "compartido/imagenes/expediente/recortes/bono-londres.png",
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/bono-londres-1822.png",
       "z": 120,
       "rot": 5,
       "atenua": [
@@ -40957,7 +40799,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -41060,9 +40902,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
         "origen": 1094,
         "recorte": {
-         "cx": 0.4159,
-         "cy": 0.3507,
-         "ancho": 0.5232
+         "cx": 0.3871,
+         "cy": 0.3181,
+         "ancho": 0.4742
         },
         "fondo": "#e3d2b4"
        }
@@ -41155,7 +40997,7 @@
      {
       "id": "ELITE",
       "tipo": "ficha",
-      "x": 4333,
+      "x": 4313,
       "y": 2030,
       "ancho": 400,
       "en": -1,
@@ -41273,9 +41115,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
         "origen": 932,
         "recorte": {
-         "cx": 0.4973,
-         "cy": 0.4502,
-         "ancho": 0.6259
+         "cx": 0.5016,
+         "cy": 0.4618,
+         "ancho": 0.6273
         },
         "fondo": "#e3d2b4"
        }
@@ -41387,27 +41229,6 @@
       ]
      },
      {
-      "id": "IGLESIAS",
-      "tipo": "ficha",
-      "x": 7710,
-      "y": 1840,
-      "ancho": 400,
-      "en": -1,
-      "titulo": "LAS IGLESIAS DE LIMA",
-      "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
-      "tam": 26,
-      "rot": 1,
-      "ref": "Q, P. 131, N. 5",
-      "alto": 153,
-      "atenua": [
-       [
-        -1,
-        97.89
-       ]
-      ]
-     },
-     {
       "id": "SECUESTRO",
       "tipo": "tira",
       "x": 7020,
@@ -41508,9 +41329,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
         "origen": 973,
         "recorte": {
-         "cx": 0.4671,
-         "cy": 0.4029,
-         "ancho": 0.5756
+         "cx": 0.5303,
+         "cy": 0.4145,
+         "ancho": 0.5909
         },
         "fondo": "#e3d2b4"
        }
@@ -41578,7 +41399,7 @@
         "origen": 952,
         "recorte": {
          "cx": 0.52,
-         "cy": 0.4039,
+         "cy": 0.3997,
          "ancho": 0.6026
         },
         "fondo": "#e3d2b4"
@@ -41635,8 +41456,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
         "origen": 884,
         "recorte": {
-         "cx": 0.4989,
-         "cy": 0.4071,
+         "cx": 0.4977,
+         "cy": 0.406,
          "ancho": 0.6226
         },
         "fondo": "#e3d2b4"
@@ -41693,7 +41514,7 @@
       "id": "RECIBO",
       "tipo": "recorte",
       "x": 14440,
-      "y": 1480,
+      "y": 1530,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/recibo-prestamo-forzoso.png",
@@ -41713,7 +41534,7 @@
       "id": "BILLETE",
       "tipo": "recorte",
       "x": 15160,
-      "y": 1470,
+      "y": 1520,
       "ancho": 250,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -41733,7 +41554,7 @@
       "id": "BILLETE2",
       "tipo": "recorte",
       "x": 15430,
-      "y": 1440,
+      "y": 1490,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -41773,7 +41594,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1540,
+      "y": 1620,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -41828,31 +41649,13 @@
       ]
      },
      {
-      "id": "T_PILA",
-      "tipo": "tira",
-      "x": 15180,
-      "y": 2170,
-      "ancho": 300,
-      "en": -1,
-      "texto": "TAPAR EL SAQUEO CON MÁS DEUDA PÚBLICA",
-      "sub": "LA DEUDA DE ADENTRO CRECE",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        -1,
-        97.89
-       ]
-      ]
-     },
-     {
       "id": "V_CITY",
       "tipo": "ventana",
       "x": 9100,
       "y": 940,
       "ancho": 620,
       "en": -1,
-      "pie": "LONDRES · LA CITY, HACIA 1822",
+      "pie": "LONDRES · LA CITY, 1822",
       "mesa": {
        "fondo": "#1c1b19",
        "capas": [
@@ -41934,9 +41737,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
         "origen": 977,
         "recorte": {
-         "cx": 0.5768,
-         "cy": 0.394,
-         "ancho": 0.5878
+         "cx": 0.4852,
+         "cy": 0.4041,
+         "ancho": 0.5924
         },
         "fondo": "#e3d2b4"
        }
@@ -42061,7 +41864,7 @@
      {
       "id": "IMPROPIOS",
       "tipo": "tira",
-      "x": 11354,
+      "x": 12394,
       "y": 1161,
       "ancho": 300,
       "en": -1,
@@ -42156,8 +41959,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
         "origen": 927,
         "recorte": {
-         "cx": 0.4773,
-         "cy": 0.3885,
+         "cx": 0.4736,
+         "cy": 0.3852,
          "ancho": 0.5923
         },
         "fondo": "#e3d2b4"
@@ -42193,7 +41996,7 @@
      {
       "id": "ROBERTSON",
       "tipo": "foto",
-      "x": 14410,
+      "x": 14290,
       "y": 800,
       "ancho": 200,
       "en": -1,
@@ -42230,7 +42033,7 @@
      {
       "id": "V_MITAD",
       "tipo": "ventana",
-      "x": 14860,
+      "x": 14740,
       "y": 830,
       "ancho": 620,
       "en": -1,
@@ -42240,7 +42043,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -42299,7 +42102,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/city-patio-corredores.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/city-patio-corredores.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -42500,7 +42303,7 @@
       ],
       "sub": "DLE, S. V. PIÑA",
       "tam": 28,
-      "filete": "#b3261e",
+      "filete": "#c2a878",
       "atenua": [
        [
         -1,
@@ -42530,8 +42333,8 @@
      {
       "id": "MANO",
       "tipo": "recorte",
-      "x": 13840,
-      "y": 2600,
+      "x": 13980,
+      "y": 2700,
       "ancho": 230,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/mano-recibe-monedas.png",
@@ -42586,7 +42389,7 @@
      {
       "id": "WITT",
       "tipo": "ficha",
-      "x": 15040,
+      "x": 15020,
       "y": 2640,
       "ancho": 380,
       "en": -1,
@@ -42675,7 +42478,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-callao-noche.png",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/fondo-callao-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -42722,7 +42525,7 @@
       ],
       "sub": "DICCIONARIO DE AMERICANISMOS",
       "tam": 28,
-      "filete": "#b3261e",
+      "filete": "#c2a878",
       "atenua": [
        [
         18.42,
@@ -43023,10 +42826,6 @@
        ],
        [
         44.92,
-        54.99
-       ],
-       [
-        58.73,
         97.89
        ]
       ]
@@ -43051,8 +42850,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/gamarra/gamarra-01-neutral.png",
         "origen": 984,
         "recorte": {
-         "cx": 0.533,
-         "cy": 0.4182,
+         "cx": 0.5391,
+         "cy": 0.4202,
          "ancho": 0.5797
         },
         "fondo": "#e3d2b4"
@@ -43062,8 +42861,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/gamarra/gamarra-02-firma.png",
         "origen": 984,
         "recorte": {
-         "cx": 0.533,
-         "cy": 0.4182,
+         "cx": 0.5391,
+         "cy": 0.4202,
          "ancho": 0.5797
         },
         "fondo": "#e3d2b4"
@@ -43095,9 +42894,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/castilla/castilla-01-neutral.png",
         "origen": 945,
         "recorte": {
-         "cx": 0.4804,
-         "cy": 0.4245,
-         "ancho": 0.5879
+         "cx": 0.5,
+         "cy": 0.4592,
+         "ancho": 0.6296
         },
         "fondo": "#e3d2b4"
        },
@@ -43106,9 +42905,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/castilla/castilla-02-firma.png",
         "origen": 945,
         "recorte": {
-         "cx": 0.4804,
-         "cy": 0.4245,
-         "ancho": 0.5879
+         "cx": 0.5,
+         "cy": 0.4592,
+         "ancho": 0.6296
         },
         "fondo": "#e3d2b4"
        }
@@ -43134,6 +42933,7 @@
       "rot": -1,
       "ref": "Q, P. 165",
       "alto": 257,
+      "sale": 44.92,
       "atenua": [
        [
         35.74,
@@ -43159,9 +42959,10 @@
       "tam": 28,
       "rot": 1,
       "alto": 207,
+      "sale": 58.98,
       "atenua": [
        [
-        75.69,
+        58.73,
         84.34
        ]
       ]
@@ -43212,7 +43013,11 @@
       },
       "atenua": [
        [
-        75.69,
+        58.73,
+        67.61
+       ],
+       [
+        71.65,
         84.34
        ]
       ]
@@ -43221,7 +43026,7 @@
       "id": "ERARIO40",
       "tipo": "ficha",
       "x": 22373,
-      "y": 2070,
+      "y": 1970,
       "ancho": 340,
       "en": 45.32,
       "titulo": "EL ERARIO",
@@ -43231,9 +43036,10 @@
       "rot": -1,
       "ref": "Q, P. 165",
       "alto": 199,
+      "sale": 58.98,
       "atenua": [
        [
-        75.69,
+        67.61,
         84.34
        ]
       ]
@@ -43326,7 +43132,7 @@
       "id": "VIDAL",
       "tipo": "foto",
       "x": 23080,
-      "y": 1920,
+      "y": 1940,
       "ancho": 200,
       "en": 72.4,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-vidal.png",
@@ -43341,7 +43147,7 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/vidal/vidal-02-escribe.png",
         "origen": 951,
         "recorte": {
-         "cx": 0.4984,
+         "cx": 0.5068,
          "cy": 0.427,
          "ancho": 0.6209
         },
@@ -43352,7 +43158,7 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/vidal/vidal-03-desconfia.png",
         "origen": 951,
         "recorte": {
-         "cx": 0.4984,
+         "cx": 0.5068,
          "cy": 0.427,
          "ancho": 0.6209
         },
@@ -43412,6 +43218,34 @@
         }
        }
       ]
+     },
+     {
+      "id": "PUENTE_s07_1",
+      "tipo": "imagen",
+      "puente": true,
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/puentes/puente-londres-islas.jpg",
+      "aspecto": 2.3333,
+      "x": 15892,
+      "y": 1337,
+      "ancho": 7000,
+      "z": 58,
+      "rot": 0,
+      "en": 35.59,
+      "sale": 39.49
+     },
+     {
+      "id": "PUENTE_s07_2",
+      "tipo": "imagen",
+      "puente": true,
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/puentes/puente-londres-islas.jpg",
+      "aspecto": 2.3333,
+      "x": 16368,
+      "y": 1267,
+      "ancho": 7000,
+      "z": 58,
+      "rot": 0,
+      "en": 40.61,
+      "sale": 44.47
      }
     ],
     "memoria": {
@@ -43489,8 +43323,8 @@
      },
      {
       "de": [
-       4549,
-       1975
+       4529,
+       1976
       ],
       "a": [
        6056,
@@ -43670,11 +43504,11 @@
      {
       "de": [
        13756,
-       932
+       924
       ],
       "a": [
-       14275,
-       816
+       14155,
+       820
       ],
       "tipo": "dinero",
       "texto": "COMISIÓN: 2 %",
@@ -43703,11 +43537,11 @@
      {
       "de": [
        13361,
-       2600
+       2614
       ],
       "a": [
-       13701,
-       2600
+       13841,
+       2681
       ],
       "tipo": "flujo",
       "texto": "",
@@ -43718,12 +43552,12 @@
      },
      {
       "de": [
-       13971,
-       2602
+       14111,
+       2681
       ],
       "a": [
        14411,
-       2608
+       2637
       ],
       "tipo": "flujo",
       "texto": "",
@@ -43751,7 +43585,7 @@
      },
      {
       "de": [
-       15246,
+       15226,
        2648
       ],
       "a": [
@@ -43764,7 +43598,7 @@
       "lado": 1,
       "foco": [],
       "curva": 0.5,
-      "pos": 0.32,
+      "pos": 0.4,
       "aleja": 30
      },
      {
@@ -43807,11 +43641,11 @@
      {
       "de": [
        22156,
-       1978
+       1929
       ],
       "a": [
        22179,
-       1987
+       1933
       ],
       "tipo": "dinero",
       "texto": "",
@@ -43828,11 +43662,11 @@
      {
       "de": [
        23550,
-       1621
+       1625
       ],
       "a": [
        23215,
-       1823
+       1839
       ],
       "tipo": "dinero",
       "texto": "SOBORNO OFRECIDO",
@@ -44050,9 +43884,9 @@
       {
        "tipo": "imagen",
        "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
-       "x": 150,
-       "y": 950,
-       "w": 170,
+       "x": 190,
+       "y": 905,
+       "w": 150,
        "en": 65.34,
        "entra": "izq",
        "z": 0.1,
@@ -44061,9 +43895,9 @@
       },
       {
        "tipo": "texto",
-       "texto": "SEGÚN QUIROZ: SOBORNOS A LAS MÁS ALTAS AUTORIDADES",
-       "x": 440,
-       "y": 990,
+       "texto": "SEGÚN QUIROZ: SOBORNOS A ALTAS AUTORIDADES",
+       "x": 650.0,
+       "y": 940,
        "w": 760,
        "en": 65.54,
        "size": 26,
@@ -44592,7 +44426,6 @@
        ],
        "ancla_voz": "el almirante Thomas Cochrane",
        "fuente": "Q, p",
-       "verificar": "[VERIFICAR] retrato y licencia (el año ya tiene fuente). Bus",
        "rotulo": "COCHRANE SE LLEVA LA PLATA",
        "bando": "investigado"
       },
@@ -44683,7 +44516,7 @@
         "recibo-prestamo-forzoso"
        ],
        "ancla_voz": "le quedaba un reclamo contra el Estado",
-       "fuente": "Q, pp. 135 y 169; V, p. 20",
+       "fuente": "Q, pp. 135 y 169",
        "barra": "RECLAMOS Y BILLETES SIN PAGAR · 1821-1845",
        "fila": 6
       },
@@ -44985,7 +44818,6 @@
        ],
        "ancla_voz": "se desplomó la bolsa de Londres",
        "fuente": "Q, p. 136",
-       "verificar": "[VERIFICAR] cómo se publicaban los precios del bono peruano ",
        "rotulo": "SE DESPLOMA LA BOLSA"
       },
       {
@@ -45102,7 +44934,6 @@
        ],
        "ancla_voz": "El cónsul británico en Lima hizo una cuenta",
        "fuente": "Q, p. 142, n. 33",
-       "verificar": "[VERIFICAR] el color del pabellón de los barcos de guerra br",
        "barra": "LA CUENTA DEL CÓNSUL RICKETTS · 1819-1825",
        "fila": 6
       },
@@ -45458,7 +45289,6 @@
        ],
        "ancla_voz": "El general Francisco de Vidal recordó en sus memorias",
        "fuente": "Q, p. 165",
-       "verificar": "[VERIFICAR] la fecha del ofrecimiento: Q, p. 165, no la da; ",
        "barra": "",
        "fila": 3
       },
@@ -45672,7 +45502,6 @@
        ],
        "ancla_voz": "también se les dio su bono",
        "fuente": "V, p",
-       "verificar": "[VERIFICAR] la deuda reconocida: V (p. 11 y tabla 1) da 25 %",
        "barra": "23 AÑOS DE INTERESES SIN PAGAR",
        "fila": 6
       },
@@ -45686,8 +45515,7 @@
         "contorno-1816000"
        ],
        "ancla_voz": "casi el doble de lo prestado",
-       "fuente": "V, tabla 1, p",
-       "verificar": "[VERIFICAR] la conversión a soles de las £3 613 800 de 1849 "
+       "fuente": "V, tabla 1, p"
       },
       {
        "id": "h-mitad-guano",
@@ -45874,7 +45702,6 @@
        ],
        "ancla_voz": "José de La Mar devolvió a su legítimo dueño la hacienda",
        "fuente": "Q, p. 146 y n. 48",
-       "verificar": "[VERIFICAR] fecha del premio y de la devolución: Q, p. 146, ",
        "rotulo": "LA MAR DEVUELVE LA HACIENDA",
        "bando": "denuncio"
       },
@@ -45907,7 +45734,7 @@
     },
     "inicio": {
      "x": 21743,
-     "y": 1767,
+     "y": 1692,
      "escala": 1.0
     },
     "tomas": [
@@ -45932,29 +45759,29 @@
       "motivo": "entra en la foto «LA CONSIGNACIÓN DEL GUANO», que cobra vida (transición 1)"
      },
      {
-      "en": 36.22,
+      "en": 35.87,
       "dura": 1.3,
-      "x": 23236,
-      "y": 1817,
-      "escala": 0.678,
+      "x": 24180,
+      "y": 1638,
+      "escala": 1.3,
       "peso": "solemne",
-      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CONSIG, SOBORNAR, ERARIO40"
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CONSIG"
      },
      {
       "en": 41.25,
       "dura": 0.95,
-      "x": 23280,
-      "y": 2194,
-      "escala": 1.198,
+      "x": 23770,
+      "y": 1679,
+      "escala": 1.04,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: GIBBS42, SOBORNAR"
+      "motivo": "va a lo que nombra la voz: GIBBS42, VIDAL, FONSECA"
      },
      {
       "en": 50.47,
       "dura": 0.95,
       "x": 24108,
-      "y": 1739,
-      "escala": 1.121,
+      "y": 1679,
+      "escala": 1.043,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: SOMB1, FONSECA, V_CONSIG"
      },
@@ -45962,8 +45789,8 @@
       "en": 56.93,
       "dura": 0.95,
       "x": 24120,
-      "y": 1778,
-      "escala": 1.25,
+      "y": 1718,
+      "escala": 1.163,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: INCENT, SOMB1, V_CONSIG"
      },
@@ -46038,7 +45865,7 @@
        "peso": "pesado"
       },
       {
-       "en": 36.22,
+       "en": 35.87,
        "dura": 1.3,
        "ano": 1842,
        "peso": "pesado"
@@ -47388,7 +47215,7 @@
       "y": 690,
       "ancho": 260,
       "en": -1,
-      "src": "compartido/imagenes/expediente/recortes/bono-londres.png",
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/bono-londres-1822.png",
       "z": 120,
       "rot": 5,
       "atenua": [
@@ -47607,7 +47434,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -47710,9 +47537,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
         "origen": 1094,
         "recorte": {
-         "cx": 0.4159,
-         "cy": 0.3507,
-         "ancho": 0.5232
+         "cx": 0.3871,
+         "cy": 0.3181,
+         "ancho": 0.4742
         },
         "fondo": "#e3d2b4"
        }
@@ -47805,7 +47632,7 @@
      {
       "id": "ELITE",
       "tipo": "ficha",
-      "x": 4333,
+      "x": 4313,
       "y": 2030,
       "ancho": 400,
       "en": -1,
@@ -47923,9 +47750,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
         "origen": 932,
         "recorte": {
-         "cx": 0.4973,
-         "cy": 0.4502,
-         "ancho": 0.6259
+         "cx": 0.5016,
+         "cy": 0.4618,
+         "ancho": 0.6273
         },
         "fondo": "#e3d2b4"
        }
@@ -48037,27 +47864,6 @@
       ]
      },
      {
-      "id": "IGLESIAS",
-      "tipo": "ficha",
-      "x": 7710,
-      "y": 1840,
-      "ancho": 400,
-      "en": -1,
-      "titulo": "LAS IGLESIAS DE LIMA",
-      "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
-      "tam": 26,
-      "rot": 1,
-      "ref": "Q, P. 131, N. 5",
-      "alto": 153,
-      "atenua": [
-       [
-        -1,
-        107.11
-       ]
-      ]
-     },
-     {
       "id": "SECUESTRO",
       "tipo": "tira",
       "x": 7020,
@@ -48158,9 +47964,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
         "origen": 973,
         "recorte": {
-         "cx": 0.4671,
-         "cy": 0.4029,
-         "ancho": 0.5756
+         "cx": 0.5303,
+         "cy": 0.4145,
+         "ancho": 0.5909
         },
         "fondo": "#e3d2b4"
        }
@@ -48228,7 +48034,7 @@
         "origen": 952,
         "recorte": {
          "cx": 0.52,
-         "cy": 0.4039,
+         "cy": 0.3997,
          "ancho": 0.6026
         },
         "fondo": "#e3d2b4"
@@ -48285,8 +48091,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
         "origen": 884,
         "recorte": {
-         "cx": 0.4989,
-         "cy": 0.4071,
+         "cx": 0.4977,
+         "cy": 0.406,
          "ancho": 0.6226
         },
         "fondo": "#e3d2b4"
@@ -48343,7 +48149,7 @@
       "id": "RECIBO",
       "tipo": "recorte",
       "x": 14440,
-      "y": 1480,
+      "y": 1530,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/recibo-prestamo-forzoso.png",
@@ -48363,7 +48169,7 @@
       "id": "BILLETE",
       "tipo": "recorte",
       "x": 15160,
-      "y": 1470,
+      "y": 1520,
       "ancho": 250,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -48383,7 +48189,7 @@
       "id": "BILLETE2",
       "tipo": "recorte",
       "x": 15430,
-      "y": 1440,
+      "y": 1490,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -48423,7 +48229,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1540,
+      "y": 1620,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -48478,31 +48284,13 @@
       ]
      },
      {
-      "id": "T_PILA",
-      "tipo": "tira",
-      "x": 15180,
-      "y": 2170,
-      "ancho": 300,
-      "en": -1,
-      "texto": "TAPAR EL SAQUEO CON MÁS DEUDA PÚBLICA",
-      "sub": "LA DEUDA DE ADENTRO CRECE",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        -1,
-        107.11
-       ]
-      ]
-     },
-     {
       "id": "V_CITY",
       "tipo": "ventana",
       "x": 9100,
       "y": 940,
       "ancho": 620,
       "en": -1,
-      "pie": "LONDRES · LA CITY, HACIA 1822",
+      "pie": "LONDRES · LA CITY, 1822",
       "mesa": {
        "fondo": "#1c1b19",
        "capas": [
@@ -48584,9 +48372,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
         "origen": 977,
         "recorte": {
-         "cx": 0.5768,
-         "cy": 0.394,
-         "ancho": 0.5878
+         "cx": 0.4852,
+         "cy": 0.4041,
+         "ancho": 0.5924
         },
         "fondo": "#e3d2b4"
        }
@@ -48707,7 +48495,7 @@
      {
       "id": "IMPROPIOS",
       "tipo": "tira",
-      "x": 11354,
+      "x": 12394,
       "y": 1161,
       "ancho": 300,
       "en": -1,
@@ -48802,8 +48590,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
         "origen": 927,
         "recorte": {
-         "cx": 0.4773,
-         "cy": 0.3885,
+         "cx": 0.4736,
+         "cy": 0.3852,
          "ancho": 0.5923
         },
         "fondo": "#e3d2b4"
@@ -48839,7 +48627,7 @@
      {
       "id": "ROBERTSON",
       "tipo": "foto",
-      "x": 14410,
+      "x": 14290,
       "y": 800,
       "ancho": 200,
       "en": -1,
@@ -48876,7 +48664,7 @@
      {
       "id": "V_MITAD",
       "tipo": "ventana",
-      "x": 14860,
+      "x": 14740,
       "y": 830,
       "ancho": 620,
       "en": -1,
@@ -48886,7 +48674,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -48945,7 +48733,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/city-patio-corredores.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/city-patio-corredores.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -49146,7 +48934,7 @@
       ],
       "sub": "DLE, S. V. PIÑA",
       "tam": 28,
-      "filete": "#b3261e",
+      "filete": "#c2a878",
       "atenua": [
        [
         -1,
@@ -49176,8 +48964,8 @@
      {
       "id": "MANO",
       "tipo": "recorte",
-      "x": 13840,
-      "y": 2600,
+      "x": 13980,
+      "y": 2700,
       "ancho": 230,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/mano-recibe-monedas.png",
@@ -49232,7 +49020,7 @@
      {
       "id": "WITT",
       "tipo": "ficha",
-      "x": 15040,
+      "x": 15020,
       "y": 2640,
       "ancho": 380,
       "en": -1,
@@ -49321,7 +49109,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-callao-noche.png",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/fondo-callao-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -49368,7 +49156,7 @@
       ],
       "sub": "DICCIONARIO DE AMERICANISMOS",
       "tam": 28,
-      "filete": "#b3261e",
+      "filete": "#c2a878",
       "atenua": [
        [
         -1,
@@ -49545,9 +49333,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/castilla/castilla-02-firma.png",
         "origen": 945,
         "recorte": {
-         "cx": 0.4804,
-         "cy": 0.4245,
-         "ancho": 0.5879
+         "cx": 0.5,
+         "cy": 0.4592,
+         "ancho": 0.6296
         },
         "fondo": "#e3d2b4"
        }
@@ -49555,48 +49343,6 @@
       "atenua": [
        [
         -1,
-        107.11
-       ]
-      ]
-     },
-     {
-      "id": "CONTRATO40",
-      "tipo": "ficha",
-      "x": 21153,
-      "y": 2010,
-      "ancho": 420,
-      "en": -1,
-      "titulo": "PRIMER CONTRATO DEL GUANO",
-      "texto": "NOVIEMBRE DE 1840 · UNA SOLA SOCIEDAD, 9 AÑOS",
-      "sub": "TODO EL GUANO QUE QUISIERA VENDER EN EUROPA",
-      "tam": 28,
-      "rot": -1,
-      "ref": "Q, P. 165",
-      "alto": 257,
-      "atenua": [
-       [
-        36.22,
-        107.11
-       ]
-      ]
-     },
-     {
-      "id": "SOCIOS",
-      "tipo": "ficha",
-      "x": 21950,
-      "y": 1890,
-      "ancho": 380,
-      "en": -1,
-      "titulo": "LA SOCIEDAD",
-      "texto": "UN CAPITALISTA PERUANO Y TRES FRANCESES",
-      "sub": "QUIRÓS, ALLIER Y COMPAÑÍA",
-      "bando": "investigado",
-      "tam": 28,
-      "rot": 1,
-      "alto": 207,
-      "atenua": [
-       [
-        41.25,
         107.11
        ]
       ]
@@ -49647,28 +49393,7 @@
       },
       "atenua": [
        [
-        41.25,
-        107.11
-       ]
-      ]
-     },
-     {
-      "id": "ERARIO40",
-      "tipo": "ficha",
-      "x": 22373,
-      "y": 2070,
-      "ancho": 340,
-      "en": -1,
-      "titulo": "EL ERARIO",
-      "texto": "RECIBE 90 000 PESOS",
-      "sub": "18 000 LIBRAS · EN CUOTAS, EN EFECTIVO Y EN BILLETES",
-      "tam": 28,
-      "rot": -1,
-      "ref": "Q, P. 165",
-      "alto": 199,
-      "atenua": [
-       [
-        41.25,
+        35.87,
         107.11
        ]
       ]
@@ -49677,7 +49402,7 @@
       "id": "VIDAL",
       "tipo": "foto",
       "x": 23080,
-      "y": 1920,
+      "y": 1940,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-vidal.png",
@@ -49692,7 +49417,7 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/vidal/vidal-03-desconfia.png",
         "origen": 951,
         "recorte": {
-         "cx": 0.4984,
+         "cx": 0.5068,
          "cy": 0.427,
          "ancho": 0.6209
         },
@@ -49702,6 +49427,10 @@
       "atenua": [
        [
         0.0,
+        41.25
+       ],
+       [
+        50.47,
         107.11
        ]
       ]
@@ -49752,7 +49481,7 @@
       "atenua": [
        [
         0.0,
-        50.47
+        41.25
        ],
        [
         56.93,
@@ -50035,10 +49764,6 @@
       },
       "atenua": [
        [
-        41.25,
-        50.47
-       ],
-       [
         66.27,
         107.11
        ]
@@ -50047,8 +49772,8 @@
      {
       "id": "SOBORNAR",
       "tipo": "tira",
-      "x": 22920,
-      "y": 2200,
+      "x": 22580,
+      "y": 2150,
       "ancho": 300,
       "en": 36.62,
       "texto": "CASAS DISPUESTAS A SOBORNAR FUNCIONARIOS",
@@ -50274,7 +49999,7 @@
         {
          "tipo": "texto",
          "texto": "DICE 25 · VALE ≈ 5",
-         "x": 1410,
+         "x": 1380,
          "y": 312,
          "w": 350,
          "en": 81.22,
@@ -50406,8 +50131,8 @@
      },
      {
       "de": [
-       4549,
-       1975
+       4529,
+       1976
       ],
       "a": [
        6056,
@@ -50587,11 +50312,11 @@
      {
       "de": [
        13756,
-       932
+       924
       ],
       "a": [
-       14275,
-       816
+       14155,
+       820
       ],
       "tipo": "dinero",
       "texto": "COMISIÓN: 2 %",
@@ -50620,11 +50345,11 @@
      {
       "de": [
        13361,
-       2600
+       2614
       ],
       "a": [
-       13701,
-       2600
+       13841,
+       2681
       ],
       "tipo": "flujo",
       "texto": "",
@@ -50635,12 +50360,12 @@
      },
      {
       "de": [
-       13971,
-       2602
+       14111,
+       2681
       ],
       "a": [
        14411,
-       2608
+       2637
       ],
       "tipo": "flujo",
       "texto": "",
@@ -50668,7 +50393,7 @@
      },
      {
       "de": [
-       15246,
+       15226,
        2648
       ],
       "a": [
@@ -50681,7 +50406,7 @@
       "lado": 1,
       "foco": [],
       "curva": 0.5,
-      "pos": 0.32,
+      "pos": 0.4,
       "aleja": 30
      },
      {
@@ -50719,11 +50444,11 @@
      {
       "de": [
        22156,
-       1978
+       1929
       ],
       "a": [
        22179,
-       1987
+       1933
       ],
       "tipo": "dinero",
       "texto": "",
@@ -50735,11 +50460,11 @@
      {
       "de": [
        23550,
-       1621
+       1625
       ],
       "a": [
        23215,
-       1823
+       1839
       ],
       "tipo": "dinero",
       "texto": "SOBORNO OFRECIDO",
@@ -51371,9 +51096,9 @@
      "capas": [
       {
        "tipo": "texto",
-       "texto": "EL QUE VENDE EL GUANO ES EL QUE PRESTA · GIBBS: CONTINÚA EN EL EP. 4",
+       "texto": "EL QUE VENDE EL GUANO ES EL QUE PRESTA · SIGUE EN EL EP. 4",
        "x": 960,
-       "y": 990,
+       "y": 955,
        "w": 1500,
        "en": 103.04,
        "size": 30,
@@ -51879,7 +51604,6 @@
        ],
        "ancla_voz": "el almirante Thomas Cochrane",
        "fuente": "Q, p",
-       "verificar": "[VERIFICAR] retrato y licencia (el año ya tiene fuente). Bus",
        "rotulo": "COCHRANE SE LLEVA LA PLATA",
        "bando": "investigado"
       },
@@ -51970,7 +51694,7 @@
         "recibo-prestamo-forzoso"
        ],
        "ancla_voz": "le quedaba un reclamo contra el Estado",
-       "fuente": "Q, pp. 135 y 169; V, p. 20",
+       "fuente": "Q, pp. 135 y 169",
        "barra": "RECLAMOS Y BILLETES SIN PAGAR · 1821-1845",
        "fila": 6
       },
@@ -52272,7 +51996,6 @@
        ],
        "ancla_voz": "se desplomó la bolsa de Londres",
        "fuente": "Q, p. 136",
-       "verificar": "[VERIFICAR] cómo se publicaban los precios del bono peruano ",
        "rotulo": "SE DESPLOMA LA BOLSA"
       },
       {
@@ -52389,7 +52112,6 @@
        ],
        "ancla_voz": "El cónsul británico en Lima hizo una cuenta",
        "fuente": "Q, p. 142, n. 33",
-       "verificar": "[VERIFICAR] el color del pabellón de los barcos de guerra br",
        "barra": "LA CUENTA DEL CÓNSUL RICKETTS · 1819-1825",
        "fila": 6
       },
@@ -52745,7 +52467,6 @@
        ],
        "ancla_voz": "El general Francisco de Vidal recordó en sus memorias",
        "fuente": "Q, p. 165",
-       "verificar": "[VERIFICAR] la fecha del ofrecimiento: Q, p. 165, no la da; ",
        "barra": "",
        "fila": 3
       },
@@ -52959,7 +52680,6 @@
        ],
        "ancla_voz": "también se les dio su bono",
        "fuente": "V, p",
-       "verificar": "[VERIFICAR] la deuda reconocida: V (p. 11 y tabla 1) da 25 %",
        "barra": "23 AÑOS DE INTERESES SIN PAGAR",
        "fila": 6
       },
@@ -52973,8 +52693,7 @@
         "contorno-1816000"
        ],
        "ancla_voz": "casi el doble de lo prestado",
-       "fuente": "V, tabla 1, p",
-       "verificar": "[VERIFICAR] la conversión a soles de las £3 613 800 de 1849 "
+       "fuente": "V, tabla 1, p"
       },
       {
        "id": "h-mitad-guano",
@@ -53161,7 +52880,6 @@
        ],
        "ancla_voz": "José de La Mar devolvió a su legítimo dueño la hacienda",
        "fuente": "Q, p. 146 y n. 48",
-       "verificar": "[VERIFICAR] fecha del premio y de la devolución: Q, p. 146, ",
        "rotulo": "LA MAR DEVUELVE LA HACIENDA",
        "bando": "denuncio"
       },
@@ -53213,7 +52931,7 @@
       "en": 5.85,
       "dura": 0.95,
       "x": 26585,
-      "y": 863,
+      "y": 843,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: OSMA, BARREDA, ENCARGO"
@@ -53231,8 +52949,8 @@
       "en": 38.18,
       "dura": 1.3,
       "x": 26983,
-      "y": 917,
-      "escala": 1.275,
+      "y": 877,
+      "escala": 1.186,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CANJE, BARREDA, OSMA"
      },
@@ -53324,9 +53042,9 @@
      {
       "en": 115.77,
       "dura": 0.95,
-      "x": 18537,
-      "y": 1668,
-      "escala": 1.3,
+      "x": 18597,
+      "y": 1628,
+      "escala": 1.209,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: LAFUENTE31, BARRERE"
      },
@@ -53352,7 +53070,7 @@
       "en": 124.32,
       "dura": 2.62,
       "x": 25868,
-      "y": 1697,
+      "y": 1677,
       "escala": 1.116,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1831 a 1843: el salto se recorre",
@@ -53401,7 +53119,7 @@
       "en": 164.25,
       "dura": 4.19,
       "x": 27900,
-      "y": 1086,
+      "y": 1066,
       "escala": 1.0,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1827 a 1849: el salto se recorre",
@@ -53411,9 +53129,9 @@
      {
       "en": 172.39,
       "dura": 0.95,
-      "x": 27660,
-      "y": 1245,
-      "escala": 1.3,
+      "x": 27720,
+      "y": 1205,
+      "escala": 1.209,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: NORECON, ARREGLADO"
      },
@@ -53421,7 +53139,7 @@
       "en": 177.91,
       "dura": 0.95,
       "x": 27352,
-      "y": 1620,
+      "y": 1660,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: RECL0, NORECON"
@@ -53429,9 +53147,9 @@
      {
       "en": 184.01,
       "dura": 0.95,
-      "x": 27755,
-      "y": 1234,
-      "escala": 1.116,
+      "x": 27815,
+      "y": 1035,
+      "escala": 0.793,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: LEY50, V_CANJE, ARREGLADO"
      },
@@ -55081,7 +54799,7 @@
       "y": 690,
       "ancho": 260,
       "en": -1,
-      "src": "compartido/imagenes/expediente/recortes/bono-londres.png",
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/bono-londres-1822.png",
       "z": 120,
       "rot": 5,
       "atenua": [
@@ -55300,7 +55018,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -55403,9 +55121,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/san-martin/san-martin-02-resuelto.png",
         "origen": 1094,
         "recorte": {
-         "cx": 0.4159,
-         "cy": 0.3507,
-         "ancho": 0.5232
+         "cx": 0.3871,
+         "cy": 0.3181,
+         "ancho": 0.4742
         },
         "fondo": "#e3d2b4"
        }
@@ -55498,7 +55216,7 @@
      {
       "id": "ELITE",
       "tipo": "ficha",
-      "x": 4333,
+      "x": 4313,
       "y": 2030,
       "ancho": 400,
       "en": -1,
@@ -55616,9 +55334,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/monteagudo/monteagudo-02-firma.png",
         "origen": 932,
         "recorte": {
-         "cx": 0.4973,
-         "cy": 0.4502,
-         "ancho": 0.6259
+         "cx": 0.5016,
+         "cy": 0.4618,
+         "ancho": 0.6273
         },
         "fondo": "#e3d2b4"
        }
@@ -55730,27 +55448,6 @@
       ]
      },
      {
-      "id": "IGLESIAS",
-      "tipo": "ficha",
-      "x": 7710,
-      "y": 1840,
-      "ancho": 400,
-      "en": -1,
-      "titulo": "LAS IGLESIAS DE LIMA",
-      "texto": "SUS TESOROS, «PARA PAGAR ESPÍAS Y OBRAS INÚTILES»",
-      "sub": "SEGÚN EL FOLLETO",
-      "tam": 26,
-      "rot": 1,
-      "ref": "Q, P. 131, N. 5",
-      "alto": 153,
-      "atenua": [
-       [
-        -1,
-        213.01
-       ]
-      ]
-     },
-     {
       "id": "SECUESTRO",
       "tipo": "tira",
       "x": 7020,
@@ -55851,9 +55548,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/echenique/echenique-02-recibe.png",
         "origen": 973,
         "recorte": {
-         "cx": 0.4671,
-         "cy": 0.4029,
-         "ancho": 0.5756
+         "cx": 0.5303,
+         "cy": 0.4145,
+         "ancho": 0.5909
         },
         "fondo": "#e3d2b4"
        }
@@ -55925,7 +55622,7 @@
         "origen": 952,
         "recorte": {
          "cx": 0.52,
-         "cy": 0.4039,
+         "cy": 0.3997,
          "ancho": 0.6026
         },
         "fondo": "#e3d2b4"
@@ -55982,8 +55679,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/bolivar/bolivar-08-recibe.png",
         "origen": 884,
         "recorte": {
-         "cx": 0.4989,
-         "cy": 0.4071,
+         "cx": 0.4977,
+         "cy": 0.406,
          "ancho": 0.6226
         },
         "fondo": "#e3d2b4"
@@ -56040,7 +55737,7 @@
       "id": "RECIBO",
       "tipo": "recorte",
       "x": 14440,
-      "y": 1480,
+      "y": 1530,
       "ancho": 170,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/recibo-prestamo-forzoso.png",
@@ -56060,7 +55757,7 @@
       "id": "BILLETE",
       "tipo": "recorte",
       "x": 15160,
-      "y": 1470,
+      "y": 1520,
       "ancho": 250,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -56072,6 +55769,10 @@
       "atenua": [
        [
         -1,
+        141.15
+       ],
+       [
+        164.25,
         213.01
        ]
       ]
@@ -56080,7 +55781,7 @@
       "id": "BILLETE2",
       "tipo": "recorte",
       "x": 15430,
-      "y": 1440,
+      "y": 1490,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -56128,7 +55829,7 @@
       "id": "BILLETE4",
       "tipo": "recorte",
       "x": 15400,
-      "y": 1540,
+      "y": 1620,
       "ancho": 210,
       "en": -1,
       "src": "compartido/imagenes/expediente/recortes/billete-gobierno.png",
@@ -56140,6 +55841,10 @@
       "atenua": [
        [
         -1,
+        141.15
+       ],
+       [
+        164.25,
         213.01
        ]
       ]
@@ -56183,31 +55888,13 @@
       ]
      },
      {
-      "id": "T_PILA",
-      "tipo": "tira",
-      "x": 15180,
-      "y": 2170,
-      "ancho": 300,
-      "en": -1,
-      "texto": "TAPAR EL SAQUEO CON MÁS DEUDA PÚBLICA",
-      "sub": "LA DEUDA DE ADENTRO CRECE",
-      "tam": 28,
-      "filete": "#b3261e",
-      "atenua": [
-       [
-        -1,
-        213.01
-       ]
-      ]
-     },
-     {
       "id": "V_CITY",
       "tipo": "ventana",
       "x": 9100,
       "y": 940,
       "ancho": 620,
       "en": -1,
-      "pie": "LONDRES · LA CITY, HACIA 1822",
+      "pie": "LONDRES · LA CITY, 1822",
       "mesa": {
        "fondo": "#1c1b19",
        "capas": [
@@ -56289,9 +55976,9 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/paroissien/paroissien-02-negocia.png",
         "origen": 977,
         "recorte": {
-         "cx": 0.5768,
-         "cy": 0.394,
-         "ancho": 0.5878
+         "cx": 0.4852,
+         "cy": 0.4041,
+         "ancho": 0.5924
         },
         "fondo": "#e3d2b4"
        }
@@ -56412,7 +56099,7 @@
      {
       "id": "IMPROPIOS",
       "tipo": "tira",
-      "x": 11354,
+      "x": 12394,
       "y": 1161,
       "ancho": 300,
       "en": -1,
@@ -56507,8 +56194,8 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/la-fuente/la-fuente-02-ceno.png",
         "origen": 927,
         "recorte": {
-         "cx": 0.4773,
-         "cy": 0.3885,
+         "cx": 0.4736,
+         "cy": 0.3852,
          "ancho": 0.5923
         },
         "fondo": "#e3d2b4"
@@ -56544,7 +56231,7 @@
      {
       "id": "ROBERTSON",
       "tipo": "foto",
-      "x": 14410,
+      "x": 14290,
       "y": 800,
       "ancho": 200,
       "en": -1,
@@ -56581,7 +56268,7 @@
      {
       "id": "V_MITAD",
       "tipo": "ventana",
-      "x": 14860,
+      "x": 14740,
       "y": 830,
       "ancho": 620,
       "en": -1,
@@ -56591,7 +56278,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-noche.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -56650,7 +56337,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/city-patio-corredores.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/city-patio-corredores.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -56864,7 +56551,7 @@
       ],
       "sub": "DLE, S. V. PIÑA",
       "tam": 28,
-      "filete": "#b3261e",
+      "filete": "#c2a878",
       "atenua": [
        [
         -1,
@@ -56894,8 +56581,8 @@
      {
       "id": "MANO",
       "tipo": "recorte",
-      "x": 13840,
-      "y": 2600,
+      "x": 13980,
+      "y": 2700,
       "ancho": 230,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/mano-recibe-monedas.png",
@@ -56950,7 +56637,7 @@
      {
       "id": "WITT",
       "tipo": "ficha",
-      "x": 15040,
+      "x": 15020,
       "y": 2640,
       "ancho": 380,
       "en": -1,
@@ -57039,7 +56726,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-callao-noche.png",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/fondo-callao-noche.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -57086,7 +56773,7 @@
       ],
       "sub": "DICCIONARIO DE AMERICANISMOS",
       "tam": 28,
-      "filete": "#b3261e",
+      "filete": "#c2a878",
       "sale": 141.08,
       "atenua": [
        [
@@ -57272,55 +56959,13 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/castilla/castilla-02-firma.png",
         "origen": 945,
         "recorte": {
-         "cx": 0.4804,
-         "cy": 0.4245,
-         "ancho": 0.5879
+         "cx": 0.5,
+         "cy": 0.4592,
+         "ancho": 0.6296
         },
         "fondo": "#e3d2b4"
        }
       ],
-      "atenua": [
-       [
-        -1,
-        213.01
-       ]
-      ]
-     },
-     {
-      "id": "CONTRATO40",
-      "tipo": "ficha",
-      "x": 21153,
-      "y": 2010,
-      "ancho": 420,
-      "en": -1,
-      "titulo": "PRIMER CONTRATO DEL GUANO",
-      "texto": "NOVIEMBRE DE 1840 · UNA SOLA SOCIEDAD, 9 AÑOS",
-      "sub": "TODO EL GUANO QUE QUISIERA VENDER EN EUROPA",
-      "tam": 28,
-      "rot": -1,
-      "ref": "Q, P. 165",
-      "alto": 257,
-      "atenua": [
-       [
-        -1,
-        213.01
-       ]
-      ]
-     },
-     {
-      "id": "SOCIOS",
-      "tipo": "ficha",
-      "x": 21950,
-      "y": 1890,
-      "ancho": 380,
-      "en": -1,
-      "titulo": "LA SOCIEDAD",
-      "texto": "UN CAPITALISTA PERUANO Y TRES FRANCESES",
-      "sub": "QUIRÓS, ALLIER Y COMPAÑÍA",
-      "bando": "investigado",
-      "tam": 28,
-      "rot": 1,
-      "alto": 207,
       "atenua": [
        [
         -1,
@@ -57380,31 +57025,10 @@
       ]
      },
      {
-      "id": "ERARIO40",
-      "tipo": "ficha",
-      "x": 22373,
-      "y": 2070,
-      "ancho": 340,
-      "en": -1,
-      "titulo": "EL ERARIO",
-      "texto": "RECIBE 90 000 PESOS",
-      "sub": "18 000 LIBRAS · EN CUOTAS, EN EFECTIVO Y EN BILLETES",
-      "tam": 28,
-      "rot": -1,
-      "ref": "Q, P. 165",
-      "alto": 199,
-      "atenua": [
-       [
-        -1,
-        213.01
-       ]
-      ]
-     },
-     {
       "id": "VIDAL",
       "tipo": "foto",
       "x": 23080,
-      "y": 1920,
+      "y": 1940,
       "ancho": 200,
       "en": -1,
       "src": "videos/003-la-deuda-defraudada/imagenes/retratos/medallon-vidal.png",
@@ -57419,7 +57043,7 @@
         "src": "compartido/imagenes/expediente/expresiones/v7/vidal/vidal-03-desconfia.png",
         "origen": 951,
         "recorte": {
-         "cx": 0.4984,
+         "cx": 0.5068,
          "cy": 0.427,
          "ancho": 0.6209
         },
@@ -57475,8 +57099,8 @@
      {
       "id": "SOBORNAR",
       "tipo": "tira",
-      "x": 22920,
-      "y": 2200,
+      "x": 22580,
+      "y": 2150,
       "ancho": 300,
       "en": -1,
       "texto": "CASAS DISPUESTAS A SOBORNAR FUNCIONARIOS",
@@ -57727,7 +57351,7 @@
        "capas": [
         {
          "tipo": "imagen",
-         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/fondos/casa-bancaria-vacia.jpg",
+         "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/casa-bancaria-vacia.jpg",
          "x": 960,
          "y": 540,
          "w": 2040,
@@ -57818,7 +57442,7 @@
         {
          "tipo": "texto",
          "texto": "23 AÑOS DE INTERESES SIN PAGAR: TAMBIÉN SU BONO",
-         "x": 1330,
+         "x": 1280,
          "y": 900,
          "w": 1000,
          "en": 21.8,
@@ -58100,10 +57724,10 @@
         },
         {
          "tipo": "texto",
-         "texto": "PASA DE 10: INCLUYE COSTOS INDIRECTOS (EL CONTRABANDO, LA INVERSIÓN QUE NO LLEGÓ)",
+         "texto": "PASA DE 10: COSTOS INDIRECTOS (CONTRABANDO, INVERSIÓN QUE NO LLEGÓ)",
          "x": 960,
          "y": 900,
-         "w": 1700,
+         "w": 1442,
          "en": 93.5,
          "size": 34,
          "color": "papel",
@@ -58298,7 +57922,7 @@
       "en": 145.82,
       "src": "videos/002-saqueo-patriota/imagenes/higgsfield/recortes/haciendas/hacienda-vina-lagar.png",
       "aspecto": 1.47,
-      "pie": "DEVUELTA A SU LEGÍTIMO DUEÑO",
+      "pie": "DEVUELTA A SU DUEÑO",
       "rot": 1.5,
       "alto": 349,
       "atenua": [
@@ -58465,6 +58089,34 @@
       "filete": "#b3261e",
       "rot": -1,
       "alto": 180
+     },
+     {
+      "id": "PUENTE_s09_1",
+      "tipo": "imagen",
+      "puente": true,
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/puentes/puente-lima-londres.jpg",
+      "aspecto": 2.3333,
+      "x": 21705,
+      "y": 1046,
+      "ancho": 7000,
+      "z": 58,
+      "rot": 0,
+      "en": 141.0,
+      "sale": 144.73
+     },
+     {
+      "id": "PUENTE_s09_2",
+      "tipo": "imagen",
+      "puente": true,
+      "src": "videos/002-saqueo-patriota/imagenes/higgsfield/puentes/puente-lima-londres.jpg",
+      "aspecto": 2.3333,
+      "x": 22454,
+      "y": 1445,
+      "ancho": 7000,
+      "z": 58,
+      "rot": 0,
+      "en": 164.1,
+      "sale": 167.99
      }
     ],
     "memoria": {
@@ -58548,8 +58200,8 @@
      },
      {
       "de": [
-       4549,
-       1975
+       4529,
+       1976
       ],
       "a": [
        6056,
@@ -58729,11 +58381,11 @@
      {
       "de": [
        13756,
-       932
+       924
       ],
       "a": [
-       14275,
-       816
+       14155,
+       820
       ],
       "tipo": "dinero",
       "texto": "COMISIÓN: 2 %",
@@ -58762,11 +58414,11 @@
      {
       "de": [
        13361,
-       2600
+       2614
       ],
       "a": [
-       13701,
-       2600
+       13841,
+       2681
       ],
       "tipo": "flujo",
       "texto": "",
@@ -58777,12 +58429,12 @@
      },
      {
       "de": [
-       13971,
-       2602
+       14111,
+       2681
       ],
       "a": [
        14411,
-       2608
+       2637
       ],
       "tipo": "flujo",
       "texto": "",
@@ -58810,7 +58462,7 @@
      },
      {
       "de": [
-       15246,
+       15226,
        2648
       ],
       "a": [
@@ -58823,7 +58475,7 @@
       "lado": 1,
       "foco": [],
       "curva": 0.5,
-      "pos": 0.32,
+      "pos": 0.4,
       "aleja": 30
      },
      {
@@ -58862,11 +58514,11 @@
      {
       "de": [
        22156,
-       1978
+       1929
       ],
       "a": [
        22179,
-       1987
+       1933
       ],
       "tipo": "dinero",
       "texto": "",
@@ -58878,11 +58530,11 @@
      {
       "de": [
        23550,
-       1621
+       1625
       ],
       "a": [
        23215,
-       1823
+       1839
       ],
       "tipo": "dinero",
       "texto": "SOBORNO OFRECIDO",
@@ -61675,9 +61327,9 @@
       {
        "tipo": "imagen",
        "src": "videos/001-el-hombre/imagenes/higgsfield/medallon-quiroz-b.png",
-       "x": 150,
-       "y": 950,
-       "w": 170,
+       "x": 190,
+       "y": 905,
+       "w": 150,
        "en": 75.58,
        "entra": "izq",
        "z": 0.1,
@@ -61687,8 +61339,8 @@
       {
        "tipo": "texto",
        "texto": "LA CUENTA DE ALFONSO W. QUIROZ",
-       "x": 440,
-       "y": 990,
+       "x": 480.0,
+       "y": 940,
        "w": 420,
        "en": 75.78,
        "size": 26,
@@ -61833,7 +61485,7 @@
       },
       {
        "tipo": "imagen",
-       "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v9/ley-1850-documento.png",
+       "src": "videos/002-saqueo-patriota/imagenes/higgsfield/v10/ley-1850-documento.png",
        "x": 1520,
        "y": 470,
        "w": 360,
@@ -61845,12 +61497,15 @@
       },
       {
        "tipo": "texto",
-       "texto": "LEY · 16 DE MARZO DE 1850",
+       "texto": [
+        "LEY DEL",
+        "16 DE MARZO DE 1850"
+       ],
        "x": 1520,
-       "y": 370,
-       "w": 300,
+       "y": 361,
+       "w": 330,
        "en": 199.88,
-       "size": 17,
+       "size": 26,
        "color": "#2b2118",
        "fuente": "maquina",
        "respaldo": false,
@@ -61859,11 +61514,11 @@
       {
        "tipo": "texto",
        "texto": "RAMÓN CASTILLA",
-       "x": 1592,
+       "x": 1578,
        "y": 707,
-       "w": 220,
+       "w": 240,
        "en": 200.48,
-       "size": 16,
+       "size": 26,
        "color": "#2b2118",
        "fuente": "imprenta",
        "respaldo": false,
@@ -61873,10 +61528,10 @@
        "tipo": "texto",
        "texto": "RECREACIÓN",
        "x": 1520,
-       "y": 764,
+       "y": 766,
        "w": 300,
        "en": 199.88,
-       "size": 18,
+       "size": 26,
        "color": "ocre",
        "fuente": "mono",
        "respaldo": false,
@@ -61885,12 +61540,12 @@
       {
        "tipo": "texto",
        "texto": "ECHENIQUE RECIBIÓ 13 800 PESOS EN VALES",
-       "x": 1520,
-       "y": 804,
-       "w": 520,
+       "x": 1460,
+       "y": 826,
+       "w": 720,
        "en": 201.38,
-       "size": 22,
-       "color": "#b3261e",
+       "size": 26,
+       "color": "#ff6a5c",
        "fuente": "maquina",
        "respaldo": true,
        "fija": true,
@@ -61900,7 +61555,7 @@
        "tipo": "imagen",
        "src": "compartido/imagenes/expediente/figuras/v7/gato-arrastra-bolsa-der/gato-arrastra-bolsa-der-06.png",
        "x": -330,
-       "y": 923,
+       "y": 903,
        "w": 290,
        "en": 198.98,
        "entra": "aparece",
