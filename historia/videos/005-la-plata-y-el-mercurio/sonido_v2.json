@@ -2641,8 +2641,75 @@
   "quitados": {},
   "sello_seco": false,
   "sin_efectos": [],
-  "genericos": [],
+  "genericos": [
+   {
+    "de": "pluma",
+    "k": 0,
+    "en": 52.18,
+    "queda": "higgsfield/36-pluma-b"
+   },
+   {
+    "de": "monedas",
+    "k": 0,
+    "en": 67.82,
+    "queda": "higgsfield/17-monedas-madera-a"
+   },
+   {
+    "de": "tic",
+    "k": 0,
+    "en": 74.3,
+    "queda": "higgsfield/35-clic-madera-a"
+   },
+   {
+    "de": "tic",
+    "k": 1,
+    "en": 74.51,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 2,
+    "en": 74.72,
+    "queda": "higgsfield/35-clic-madera-b"
+   },
+   {
+    "de": "tic",
+    "k": 3,
+    "en": 74.93,
+    "queda": "higgsfield/35-clic-madera-a"
+   },
+   {
+    "de": "tic",
+    "k": 4,
+    "en": 75.14,
+    "queda": "higgsfield/35-clic-madera-c"
+   },
+   {
+    "de": "tic",
+    "k": 5,
+    "en": 75.35,
+    "queda": "higgsfield/35-clic-madera-d"
+   },
+   {
+    "de": "tic",
+    "k": 6,
+    "en": 75.56,
+    "queda": "higgsfield/35-clic-madera-a"
+   },
+   {
+    "de": "tic",
+    "k": 7,
+    "en": 75.77,
+    "queda": "higgsfield/35-clic-madera-d"
+   }
+  ],
   "ajustes_voz": {
+   "higgsfield/17-monedas-madera-a@67.82": -5.4,
+   "higgsfield/35-clic-madera-d@74.51": -1.9,
+   "higgsfield/35-clic-madera-b@74.72": -11.6,
+   "higgsfield/35-clic-madera-a@74.93": -7.7,
+   "higgsfield/35-clic-madera-d@75.35": -7.5,
+   "higgsfield/35-clic-madera-d@75.77": -6.9,
    "higgsfield/35-clic-madera-b@90.78": -2.1,
    "higgsfield/35-clic-madera-a@91.53": -3.1
   }
@@ -2808,7 +2875,7 @@
     "de": "pluma",
     "k": 0,
     "en": 18.9,
-    "queda": "higgsfield/36-pluma-b"
+    "queda": "higgsfield/36-pluma-c"
    },
    {
     "de": "pluma",
