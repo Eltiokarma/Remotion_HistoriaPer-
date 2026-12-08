@@ -4043,6 +4043,37 @@
       }
     },
     {
+      "id": "tipografia-bloque1-2026-12-08",
+      "fase": "e1",
+      "titulo": "Tipografía del Ep. 1 · bloque 1: errores sueltos de las dos auditorías",
+      "entregable": "Nueve arreglos, un commit cada uno: fuente de 12 hitos sin cortar («Quiroz p»), tilde del título de tramo (REBELIÓN), rótulo de flecha fuera de la tira FAVOR (11:30), cartela para ORDEN APARTE (2:03) y CARGO VENAL (3:48), «≈» en Playfair, la cartela entra con su letra (9:03), SIN SELLO se tacha después de leerse (9:45), RESUMEN9 con raya (19:15) y sello de foto al 70 % y 80 % del ancho (ya no tapa el nombre). Comprobado en cuadros; validar, reglas y typecheck en verde; sin avisos nuevos del constructor",
+      "estado": "hecho",
+      "depende_de": [
+        "grano-ventana-2026-12-08"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": "2026-12-08"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/scripts/riel_motor.py",
+        "historia/src/components/expediente/Linea.tsx",
+        "historia/src/components/texto/Cifras.tsx",
+        "historia/src/escenas/Mesa/Escena.tsx",
+        "historia/src/escenas/Riel/Escena.tsx",
+        "historia/videos/005-la-plata-y-el-mercurio/animatic_escenas.py",
+        "historia/videos/005-la-plata-y-el-mercurio/escenas.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      }
+    },
+    {
       "id": "e2-nivel-ep1",
       "fase": "e2",
       "titulo": "Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones",

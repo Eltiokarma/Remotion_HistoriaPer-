@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **117** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **118** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -111,6 +111,7 @@ gantt
   Ep. 1 · Alineación visual de 2 03 a 21 35 (ESC 1 a 8 y 10) :done, e1alineacion0203213520261207, 2026-12-07, 1d
   Motor del corcho · el encuadre lleva al margen de la rejilla el borde que queda a 64 px o menos de él :done, motorencuadremargen20261208, 2026-12-08, 1d
   Grano de película más bajo dentro de las ventanas del Riel (la madera oscura temblaba) :done, granoventana20261208, 2026-12-08, 1d
+  Tipografía del Ep. 1 · bloque 1 errores sueltos de las dos auditorías :done, tipografiabloque120261208, 2026-12-08, 1d
   Ep. 1, 0 36–1 02 auditoría de la cuenta del interino y propuesta con su proporción verdadera :done, e1pep1auditoriacuenta, 2026-12-07, 1d
   Ep. 1, ESC 9 (17 30–19 20) auditoría de «la cuenta de la colonia» y propuesta «dos varas de medir» :done, e1qep1auditoriacuentas09, 2026-12-07, 1d
   Ep. 1, ESC 9 «dos varas de medir» integrada en el episodio :done, e1rep1integraciondosvaras, 2026-12-08, 1d
@@ -696,6 +697,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-08
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [templates/VideoLargo.tsx](historia/src/templates/VideoLargo.tsx) · [Riel/Escena.tsx](historia/src/escenas/Riel/Escena.tsx) · [src/esquema.ts](historia/src/esquema.ts) · [005-la-plata-y-el-mercurio/escenas.json](historia/videos/005-la-plata-y-el-mercurio/escenas.json)
+- [x] **Tipografía del Ep. 1 · bloque 1: errores sueltos de las dos auditorías** `tipografia-bloque1-2026-12-08` — ✅ hecho
+  - Entregable: Nueve arreglos, un commit cada uno: fuente de 12 hitos sin cortar («Quiroz p»), tilde del título de tramo (REBELIÓN), rótulo de flecha fuera de la tira FAVOR (11:30), cartela para ORDEN APARTE (2:03) y CARGO VENAL (3:48), «≈» en Playfair, la cartela entra con su letra (9:03), SIN SELLO se tacha después de leerse (9:45), RESUMEN9 con raya (19:15) y sello de foto al 70 % y 80 % del ancho (ya no tapa el nombre). Comprobado en cuadros; validar, reglas y typecheck en verde; sin avisos nuevos del constructor
+  - Depende de: `grano-ventana-2026-12-08`
+  - Prevista: — · Real: 2026-12-08
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [scripts/riel_motor.py](historia/scripts/riel_motor.py) · [expediente/Linea.tsx](historia/src/components/expediente/Linea.tsx) · [texto/Cifras.tsx](historia/src/components/texto/Cifras.tsx) · [Mesa/Escena.tsx](historia/src/escenas/Mesa/Escena.tsx) · [Riel/Escena.tsx](historia/src/escenas/Riel/Escena.tsx) · [005-la-plata-y-el-mercurio/animatic_escenas.py](historia/videos/005-la-plata-y-el-mercurio/animatic_escenas.py) · [005-la-plata-y-el-mercurio/escenas.json](historia/videos/005-la-plata-y-el-mercurio/escenas.json)
 - [x] **Ep. 1, 0:36–1:02: auditoría de la cuenta del interino y propuesta con su proporción verdadera** `e1p-ep1-auditoria-cuenta` — ✅ hecho
   - Entregable: Auditoría con Block, Shaw y Mayer sobre 27 cuadros (uno por segundo) y muestra 22 del laboratorio: 150 montoncitos de un año de paga contra uno, sobre la voz real (12 s). No toca el episodio; se integra si Karma y Gerson la aprueban.
   - Prevista: — · Real: 2026-12-07
