@@ -326,3 +326,7 @@ del árbitro de la vista previa (sesión Fable, 2026-12-08):
 - **Prueba hecha:** subir `tam` de 26 a 28 y a 29 no cambia nada. El cuerpo de una tira va por niveles: 26, 28 y 29 caen en
   el mismo y siguen en 22,0 px. Llegar a 24 pide el nivel 1, y esa pieza no lo es. Se deja `tam=26`.
 - Tampoco pasó a caja baja en el bloque 4d: es un rótulo sin verbo, no una frase.
+
+**Los otros cuatro avisos de cuerpo** (CORRUPTELA 22,7 px, SOCIOS 21,5, CONTRABANDO 18,3 y FIADOR 20,5) ya estaban antes del
+bloque 4 de tipografía. No bloquean la vista previa de ~50 MB (`validar` pasa sin errores; decisión del árbitro, 2026-12-08),
+pero **no se aceptan como excepción**: siguen esperando la dirección de Gerson, como dice el párrafo «Quedan bajo el piso».
