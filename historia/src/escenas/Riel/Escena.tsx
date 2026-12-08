@@ -246,16 +246,17 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
   if (fa) fl.push(fa);
   if (fs) fl.push(fs);
   // el sello va en una capa hermana, fuera de los filtros de la pieza: el veredicto no se atenúa con ella (§24.1); como
-  // mucho baja a brightness(.9). Cae en la franja del pie (no sobre la cara), por encima de la utilería y los pegados.
+  // mucho baja a brightness(.9). En la foto cae sobre el pecho, encima del pie sin taparlo (al 70 % y al 80 % del ancho: al 82 % y al 92 % tapaba el nombre,
+  // «DEPUESTO» sobre PEZUELA; auditoría tipográfica 2026-12-08) y nunca sobre la cara; por encima de la utilería y los pegados.
   const sello = p.sello && (p.tipo === 'foto' || p.tipo === 'ficha') ? p.sello : undefined;
   const altoCuerpo = p.tipo === 'foto' ? (p.ancho * 0.88) / (p.aspecto ?? 0.8) + p.ancho * (p.pie ? 0.26 : 0.2) : alto;
-  const anchoSello = p.ancho * (p.selloAncho ?? (p.tipo === 'foto' ? 0.92 : 0.62));
+  const anchoSello = p.ancho * (p.selloAncho ?? (p.tipo === 'foto' ? 0.8 : 0.62));
   const capaSello = sello ? (
     <div style={{ opacity: op, filter: kAten > 0.01 || sombra > 0.01 ? `brightness(${Math.min(mix(1, 0.9, kAten), mix(1, 0.93, sombra)).toFixed(3)})` : undefined }}>
       <Pieza x={p.x} y={p.y} ancho={p.ancho} rot={p.rot} cae={cae} t={t} style={{ filter: undefined }}>
         <div style={{ position: 'relative', width: p.ancho, height: altoCuerpo }}>
           <SelloCae t={t} en={sello.en} centrado soporte="papel" texto={sello.texto} clase={sello.clase} tono={sello.tono} id={`sello-${p.id}`} semilla={p.id.length * 7} ancho={anchoSello}
-            {...(p.tipo === 'foto' ? { x: '50%', y: '82%', rot: -6 } : { x: p.ancho - anchoSello / 2 - p.ancho * 0.04, y: altoCuerpo - franjaSello(p.ancho) / 2 - p.ancho * 0.01, rot: -3 })} />
+            {...(p.tipo === 'foto' ? { x: '50%', y: '70%', rot: -6 } : { x: p.ancho - anchoSello / 2 - p.ancho * 0.04, y: altoCuerpo - franjaSello(p.ancho) / 2 - p.ancho * 0.01, rot: -3 })} />
         </div>
       </Pieza>
     </div>
