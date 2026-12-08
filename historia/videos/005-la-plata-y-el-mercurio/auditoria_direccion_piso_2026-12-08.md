@@ -285,3 +285,32 @@ No verificado: la propuesta no pasó por el motor (los cuadros se hicieron edita
 Hipótesis: con ≥ 24 px durante la ventana de lectura, la tira se lee en un 1080p apaisado en celular (el piso de la auditoría tipográfica); se comprueba mirando la hoja a tamaño de teléfono.
 Conflictos: ninguno con el repo; el choque _abre/piso es del motor, no de este skill.
 ```
+
+## Estado de la aplicación (2026-12-08, pedido de Karma)
+
+Apliqué las propuestas que no dependen de Gerson, una por commit, en la rama `claude/auditoria-direccion-piso`. En cada paso
+reconstruí, comparé los avisos con el paso anterior, corrí `npm run validar` y `npm run reglas` (las dos sin errores) y miré los
+cuadros fijos. Para que la reconstrucción saliera igual al commit tuve que bajar **todo** el manifiesto (`recursos.mjs bajar`):
+con `--video` no se bajan los ciclos de las mascotas (`ciclos/v6`), y sin ellos el constructor arma otras mascotas.
+
+| Pieza | Antes | Queda | Commit | Cómo quedó (cambios frente a la propuesta) |
+|---|---|---|---|---|
+| s01 LLEGO | 21,3 px | **25,1 px** | `a9931c0` | Sin la cinta, pero a **0,896** y no a 1,0: hubo que sumar la foto de Jorge Juan, porque su cara cambia a «secreto» en ese momento y sin ella salía un aviso nuevo. Con `arriba=110`, las etiquetas de 1735 y 1744 quedan fuera de cuadro. |
+| s01 LOND / REG46 | 20,2 px | **26,8 px** | `3423b3c` | Una toma con la cinta, corrida 300 px para que la etiqueta de Vega no quede cortada a media palabra. Queda un borde de la etiqueta de 1735, a la izquierda, junto a la foto de Quito: a 0,958 no hay un corrimiento que deje fuera las dos. |
+| s04 CICLO | 16,8 px | **28,0 px** | `dbf06c7` | **Sin la cinta, a 1,0** (con la cinta, los curas y caciques no dejan pasar de 0,83). Entran enteros los cinco actores del ciclo. `tam` sin cambio. Queda un «casi» de 14 px entre los bordes izquierdos de CICLO y CORREG: el motor fija CICLO en el tercio 640 y no se deja correr. |
+| s06 FAVOR | 22,8 px | **24,5 px** | `71521cd` | `tam` 25 → 28, como se propuso. |
+| s06 ORDEN_T | 22,2 px | **28,0 px** | `509ba7b` | Como se propuso; `arriba=90` deja fuera la etiqueta del hito de 1764. |
+| s07 VISITADOR | 21,8 px | **28,0 px** | `696b5d7` | La toma arranca con «José Antonio de Areche», no con «un visitador», para no mover la cámara después de que Areche entró. |
+| s07 TRADICION / FUENTE_1781 | 21,0 / 20,8 px | **28,0 / 28,0 px** | `9e2cfcb` | Corrida 270 px: la síntesis cae en el margen 96 y Túpac Amaru en el tercio 640. |
+
+Para escribir estas tomas agregué en `animatic_escenas.py` el ayudante `toma_lectura()`, con o sin la cinta, que respeta los
+márgenes de `C.CUADRO` y deja correr el cuadro. Al final del episodio hay 129 tomas, 2 menos que antes, y 153,8 s de cámara en
+movimiento sobre 1295 s.
+
+**Quedan bajo el piso, esperando a Gerson:** CORRUPTELA (22,7 px) y SOCIOS (21,5 px), que dependen de si se acepta el nivel 1
+en el corcho; CONTRABANDO (18,3 px), que depende de pasar la definición a la foto de Pisco; y FIADOR (20,2 px), que depende de
+una hoja nueva para la venganza.
+
+**Lo que aprendí al aplicarlas, para quien escriba tomas a mano:** una toma sin la cinta hay que mirarla en el cuadro. La
+etiqueta de un hito que queda justo debajo o encima del riel de cuadro asoma cortada, y ninguna comprobación lo avisa. Pasó en
+LLEGO, CICLO y ORDEN_T, y en cada caso se arregló con `arriba`.
