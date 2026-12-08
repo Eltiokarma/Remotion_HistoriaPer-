@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **114** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **115** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -111,6 +111,7 @@ gantt
   Ep. 1 · Alineación visual de 2 03 a 21 35 (ESC 1 a 8 y 10) :done, e1alineacion0203213520261207, 2026-12-07, 1d
   Ep. 1, 0 36–1 02 auditoría de la cuenta del interino y propuesta con su proporción verdadera :done, e1pep1auditoriacuenta, 2026-12-07, 1d
   Ep. 1, ESC 9 (17 30–19 20) auditoría de «la cuenta de la colonia» y propuesta «dos varas de medir» :done, e1qep1auditoriacuentas09, 2026-12-07, 1d
+  Ep. 1, ESC 9 «dos varas de medir» integrada en el episodio :done, e1rep1integraciondosvaras, 2026-12-08, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -692,6 +693,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-07
   - Tiempo: H ¿? · A ¿? · R 31 s en contenedor · tokens ¿?
   - Evidencia: [005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md) · [005-la-plata-y-el-mercurio/auditoria_cuenta_s09_antes_propuesta.jpg](historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_s09_antes_propuesta.jpg) · [23-dos-varas/INFORME.md](historia/laboratorio/muestras/23-dos-varas/INFORME.md) · [23-dos-varas/previa.json](historia/laboratorio/resultados/23-dos-varas/previa.json)
+- [x] **Ep. 1, ESC 9: «dos varas de medir» integrada en el episodio** `e1r-ep1-integracion-dos-varas` — ✅ hecho
+  - Entregable: Capa nueva `varas` de la Mesa (DosVaras.tsx) y la ESC 9 rehecha con ella: columna de lo desviado fija y regla que cambia, las dos lecturas en paralelo, raya del 50 % en las décadas y sin el apagado del 59 y el 55 % de Ulloa. V_CUENTA reaplanada y subida a R2. Aprobado por Karma el 2026-12-08; falta la revisión de Gerson y el render.
+  - Depende de: `e1q-ep1-auditoria-cuenta-s09`
+  - Prevista: — · Real: 2026-12-08
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [graficos/DosVaras.tsx](historia/src/components/graficos/DosVaras.tsx) · [005-la-plata-y-el-mercurio/integracion_s09_antes_ahora.jpg](historia/videos/005-la-plata-y-el-mercurio/integracion_s09_antes_ahora.jpg) · [005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md)
 
 ### Episodio 0·3 · La deuda defraudada
 

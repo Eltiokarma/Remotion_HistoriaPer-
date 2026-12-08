@@ -4128,6 +4128,33 @@
         "render_s": 31.0,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "e1r-ep1-integracion-dos-varas",
+      "fase": "e1",
+      "titulo": "Ep. 1, ESC 9: «dos varas de medir» integrada en el episodio",
+      "entregable": "Capa nueva `varas` de la Mesa (DosVaras.tsx) y la ESC 9 rehecha con ella: columna de lo desviado fija y regla que cambia, las dos lecturas en paralelo, raya del 50 % en las décadas y sin el apagado del 59 y el 55 % de Ulloa. V_CUENTA reaplanada y subida a R2. Aprobado por Karma el 2026-12-08; falta la revisión de Gerson y el render.",
+      "estado": "hecho",
+      "depende_de": [
+        "e1q-ep1-auditoria-cuenta-s09"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": "2026-12-08"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/src/components/graficos/DosVaras.tsx",
+        "historia/videos/005-la-plata-y-el-mercurio/integracion_s09_antes_ahora.jpg",
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
     }
   ]
 }

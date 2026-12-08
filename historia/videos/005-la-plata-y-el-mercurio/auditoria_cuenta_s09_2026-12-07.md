@@ -268,3 +268,32 @@ completo está en [`auditoria_cuenta_2026-12-07.md`](auditoria_cuenta_2026-12-07
 lejos de las barras; el cuervo tapa `SEGÚN ULLOA` en 0:53; 9 piezas en pantalla. La propuesta: 150 montoncitos de un año de
 paga contra uno, que se cuentan en la pausa de 1,4 s. El patrón es el mismo que en la ESC 9: **datos honestos codificados en una
 forma que el ojo no puede comparar**, y la comparación delegada al texto.
+
+## Estado de la integración (2026-12-08)
+
+Karma aprobó la propuesta y pidió integrarla. Quedó en el episodio con la capa nueva `varas` de la Mesa
+(`src/components/graficos/DosVaras.tsx`) y el bloque de la ESC 9 en `animatic_escenas.py`. Comparación con los cuadros reales:
+[`integracion_s09_antes_ahora.jpg`](integracion_s09_antes_ahora.jpg).
+
+| Hoja | Qué se hizo |
+|---|---|
+| 1 · La constante cambia | Lo desviado es una columna fija (x = 820, 170 px de ancho); al entrar el PBI se aprieta la regla (de 125 a 14,2 px por millón) y sus números pasan de 1, 2, 3 a 10, 20, 30, 40 |
+| 2 · Áreas | Columnas de largo sobre una base común; el gasto en diez partes y sus rayas punteadas sobre lo desviado hasta «casi 6»; el PBI se arma con la plata × 10; la columna roja se copia 24 veces por el PBI |
+| 3 · El 59 % en el cuadrado equivocado | Las dos lecturas de lo desviado, en paralelo en el tercio derecho: `CONTRA EL GASTO: 59 %` / `CASI 6 DE CADA 10` y `CONTRA EL PBI: 4 %` / `4 DE CADA 100`, y debajo `LOS MISMOS 2 MILLONES, DOS VARAS DE MEDIR` |
+| 4 · El principio | Los cuatro pisos entran cada uno con su palabra. La regla y la base aparecen con «Tomemos una sola década» y la columna roja sube con «dos millones». Los pisos **no** se dibujaron como bloques que arman la columna: el cuadro 1.2 no da su reparto por década |
+| 5 · Sin raya del 50 % | Raya punteada en el 50 %, con su leyenda (`RAYA: LA MITAD`) |
+| 6 · Texto que repite la voz | La tira del corcho dice `LA CUENTA DE QUIROZ · CUADRO 1.2`; sin la cartela «¿MUCHO O POCO?»; las siluetas dicen `CADA FIGURA, 500` |
+| 7 · Pulido | Rótulos de una línea, sin palabras huérfanas; el arca y la pila quedan como remate de su columna (la identidad que la muestra 23 había perdido) |
+
+**Arreglos que salieron al integrarla.**
+- En las barras por década, el tope de carteles y la regla de un solo acento **apagaban justo el 59 % y el 55 %** de las décadas de
+  Ulloa (ya pasaba antes de esta integración). Los porcentajes pasaron a nota y el % del PBI a ocre: ya no se apaga ninguno.
+- La raya del 50 % primero fue una `caja`: el motor la tomó por objeto y subió los rótulos del 43 % y el 41 % por encima de la
+  mitad, lo que engañaba. Ahora es una línea de dibujo.
+- La música no se reconstruyó: `musica_construir.py` necesita los WAV originales de Suno, que no están en R2. La voz de la ESC 9
+  no cambió, así que la música vigente sigue sirviendo.
+- Al subir V_CUENTA a R2 se pisaron por error seis aplanadas de la otra sesión con copias viejas; se regeneraron (idénticas byte
+  por byte a las suyas) y se volvieron a subir el mismo día.
+
+**Comprobado:** `npm run validar` sin errores, `tsc` y `npm run reglas` limpios, `composicion_comprueba.py` sin avisos de alineación
+en lo nuevo, cuadros mirados uno por uno. **Sin render completo** (CLAUDE §14) y **sin revisión de Gerson** todavía.
