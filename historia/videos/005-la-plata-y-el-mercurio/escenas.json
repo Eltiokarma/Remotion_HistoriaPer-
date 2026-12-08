@@ -168,7 +168,7 @@
         "barra-venta-de-cargos"
        ],
        "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 70",
        "rotulo": "SE VENDEN LOS CARGOS DEL TESORO",
        "barra": "LA VENTA DE CARGOS · 1633-1812",
        "fila": 0
@@ -451,7 +451,7 @@
         "casillas-quinto-y-alcabala"
        ],
        "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 84",
        "rotulo": "PLATA PIÑA SIN QUINTAR"
       },
       {
@@ -467,7 +467,7 @@
         "gota-mercurio"
        ],
        "ancla_voz": "Huancavelica, mil setecientos cincuenta y ocho.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 59 y n. 1",
        "rotulo": "ULLOA LLEGA A HUANCAVELICA",
        "barra": "ULLOA, GOBERNADOR · 1758-1764",
        "fila": 1,
@@ -529,7 +529,7 @@
         "tira-orden-madrid"
        ],
        "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
-       "fuente": "Quiroz p"
+       "fuente": "Quiroz p. 90"
       },
       {
        "id": "h-carta-panama-1764",
@@ -541,7 +541,7 @@
         "flecha-ultima-carta"
        ],
        "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 90 y n. 74",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
       {
@@ -554,7 +554,7 @@
         "ficha-amat-al-consejo"
        ],
        "ancla_voz": "Quiroz la cita de una copia.",
-       "fuente": "Quiroz n"
+       "fuente": "Quiroz n. 74"
       },
       {
        "id": "h-deja-peru-1764",
@@ -578,7 +578,7 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp",
+       "fuente": "Quiroz pp. 87, 91 y 109",
        "rotulo": "AMAT DEJA EL CARGO"
       },
       {
@@ -662,7 +662,7 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "fuente": "[EXT] Laviana Cuetos",
        "rotulo": "EJECUTAN A TÚPAC AMARU II",
        "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
@@ -729,7 +729,7 @@
         "tarjeta-cita-minero"
        ],
        "ancla_voz": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118, n. 142",
        "rotulo": "DECLARA UN VIEJO MINERO"
       },
       {
@@ -826,7 +826,7 @@
         "sello-presos-y-sin-bienes"
        ],
        "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118",
        "precision": "decada",
        "rotulo": "TRES EMPLEADOS PRESOS · A FINES DE LA DÉCADA"
       },
@@ -841,7 +841,7 @@
         "buque-britanico"
        ],
        "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 141 y n. 33",
        "rotulo": "UN CASO: 4 DE JULIO DE 1825"
       },
       {
@@ -854,7 +854,7 @@
         "expediente-residencia-ulloa"
        ],
        "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88",
        "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
        "barra": "PROCESO DE HOLGADO"
       },
@@ -870,7 +870,7 @@
         "amat-mano-extendida"
        ],
        "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88 y n. 68",
        "rotulo": "SOBORNO NEGADO · SEGÚN ULLOA",
        "barra": "AMAT VIRREY Y ULLOA GOBERNADOR"
       }
@@ -3432,7 +3432,7 @@
         "barra-venta-de-cargos"
        ],
        "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 70",
        "rotulo": "SE VENDEN LOS CARGOS DEL TESORO",
        "barra": "LA VENTA DE CARGOS · 1633-1812",
        "fila": 0
@@ -3715,7 +3715,7 @@
         "casillas-quinto-y-alcabala"
        ],
        "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 84",
        "rotulo": "PLATA PIÑA SIN QUINTAR"
       },
       {
@@ -3731,7 +3731,7 @@
         "gota-mercurio"
        ],
        "ancla_voz": "Huancavelica, mil setecientos cincuenta y ocho.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 59 y n. 1",
        "rotulo": "ULLOA LLEGA A HUANCAVELICA",
        "barra": "ULLOA, GOBERNADOR · 1758-1764",
        "fila": 1,
@@ -3793,7 +3793,7 @@
         "tira-orden-madrid"
        ],
        "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
-       "fuente": "Quiroz p"
+       "fuente": "Quiroz p. 90"
       },
       {
        "id": "h-carta-panama-1764",
@@ -3805,7 +3805,7 @@
         "flecha-ultima-carta"
        ],
        "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 90 y n. 74",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
       {
@@ -3818,7 +3818,7 @@
         "ficha-amat-al-consejo"
        ],
        "ancla_voz": "Quiroz la cita de una copia.",
-       "fuente": "Quiroz n"
+       "fuente": "Quiroz n. 74"
       },
       {
        "id": "h-deja-peru-1764",
@@ -3842,7 +3842,7 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp",
+       "fuente": "Quiroz pp. 87, 91 y 109",
        "rotulo": "AMAT DEJA EL CARGO"
       },
       {
@@ -3926,7 +3926,7 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "fuente": "[EXT] Laviana Cuetos",
        "rotulo": "EJECUTAN A TÚPAC AMARU II",
        "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
@@ -3993,7 +3993,7 @@
         "tarjeta-cita-minero"
        ],
        "ancla_voz": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118, n. 142",
        "rotulo": "DECLARA UN VIEJO MINERO"
       },
       {
@@ -4090,7 +4090,7 @@
         "sello-presos-y-sin-bienes"
        ],
        "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118",
        "precision": "decada",
        "rotulo": "TRES EMPLEADOS PRESOS · A FINES DE LA DÉCADA"
       },
@@ -4105,7 +4105,7 @@
         "buque-britanico"
        ],
        "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 141 y n. 33",
        "rotulo": "UN CASO: 4 DE JULIO DE 1825"
       },
       {
@@ -4118,7 +4118,7 @@
         "expediente-residencia-ulloa"
        ],
        "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88",
        "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
        "barra": "PROCESO DE HOLGADO"
       },
@@ -4134,7 +4134,7 @@
         "amat-mano-extendida"
        ],
        "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88 y n. 68",
        "rotulo": "SOBORNO NEGADO · SEGÚN ULLOA",
        "barra": "AMAT VIRREY Y ULLOA GOBERNADOR"
       }
@@ -6480,7 +6480,7 @@
         "barra-venta-de-cargos"
        ],
        "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 70",
        "rotulo": "SE VENDEN LOS CARGOS DEL TESORO",
        "barra": "LA VENTA DE CARGOS · 1633-1812",
        "fila": 0
@@ -6763,7 +6763,7 @@
         "casillas-quinto-y-alcabala"
        ],
        "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 84",
        "rotulo": "PLATA PIÑA SIN QUINTAR"
       },
       {
@@ -6779,7 +6779,7 @@
         "gota-mercurio"
        ],
        "ancla_voz": "Huancavelica, mil setecientos cincuenta y ocho.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 59 y n. 1",
        "rotulo": "ULLOA LLEGA A HUANCAVELICA",
        "barra": "ULLOA, GOBERNADOR · 1758-1764",
        "fila": 1,
@@ -6841,7 +6841,7 @@
         "tira-orden-madrid"
        ],
        "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
-       "fuente": "Quiroz p"
+       "fuente": "Quiroz p. 90"
       },
       {
        "id": "h-carta-panama-1764",
@@ -6853,7 +6853,7 @@
         "flecha-ultima-carta"
        ],
        "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 90 y n. 74",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
       {
@@ -6866,7 +6866,7 @@
         "ficha-amat-al-consejo"
        ],
        "ancla_voz": "Quiroz la cita de una copia.",
-       "fuente": "Quiroz n"
+       "fuente": "Quiroz n. 74"
       },
       {
        "id": "h-deja-peru-1764",
@@ -6890,7 +6890,7 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp",
+       "fuente": "Quiroz pp. 87, 91 y 109",
        "rotulo": "AMAT DEJA EL CARGO"
       },
       {
@@ -6974,7 +6974,7 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "fuente": "[EXT] Laviana Cuetos",
        "rotulo": "EJECUTAN A TÚPAC AMARU II",
        "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
@@ -7041,7 +7041,7 @@
         "tarjeta-cita-minero"
        ],
        "ancla_voz": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118, n. 142",
        "rotulo": "DECLARA UN VIEJO MINERO"
       },
       {
@@ -7138,7 +7138,7 @@
         "sello-presos-y-sin-bienes"
        ],
        "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118",
        "precision": "decada",
        "rotulo": "TRES EMPLEADOS PRESOS · A FINES DE LA DÉCADA"
       },
@@ -7153,7 +7153,7 @@
         "buque-britanico"
        ],
        "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 141 y n. 33",
        "rotulo": "UN CASO: 4 DE JULIO DE 1825"
       },
       {
@@ -7166,7 +7166,7 @@
         "expediente-residencia-ulloa"
        ],
        "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88",
        "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
        "barra": "PROCESO DE HOLGADO"
       },
@@ -7182,7 +7182,7 @@
         "amat-mano-extendida"
        ],
        "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88 y n. 68",
        "rotulo": "SOBORNO NEGADO · SEGÚN ULLOA",
        "barra": "AMAT VIRREY Y ULLOA GOBERNADOR"
       }
@@ -9597,7 +9597,7 @@
         "barra-venta-de-cargos"
        ],
        "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 70",
        "rotulo": "SE VENDEN LOS CARGOS DEL TESORO",
        "barra": "LA VENTA DE CARGOS · 1633-1812",
        "fila": 0
@@ -9880,7 +9880,7 @@
         "casillas-quinto-y-alcabala"
        ],
        "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 84",
        "rotulo": "PLATA PIÑA SIN QUINTAR"
       },
       {
@@ -9896,7 +9896,7 @@
         "gota-mercurio"
        ],
        "ancla_voz": "Huancavelica, mil setecientos cincuenta y ocho.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 59 y n. 1",
        "rotulo": "ULLOA LLEGA A HUANCAVELICA",
        "barra": "ULLOA, GOBERNADOR · 1758-1764",
        "fila": 1,
@@ -9958,7 +9958,7 @@
         "tira-orden-madrid"
        ],
        "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
-       "fuente": "Quiroz p"
+       "fuente": "Quiroz p. 90"
       },
       {
        "id": "h-carta-panama-1764",
@@ -9970,7 +9970,7 @@
         "flecha-ultima-carta"
        ],
        "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 90 y n. 74",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
       {
@@ -9983,7 +9983,7 @@
         "ficha-amat-al-consejo"
        ],
        "ancla_voz": "Quiroz la cita de una copia.",
-       "fuente": "Quiroz n"
+       "fuente": "Quiroz n. 74"
       },
       {
        "id": "h-deja-peru-1764",
@@ -10007,7 +10007,7 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp",
+       "fuente": "Quiroz pp. 87, 91 y 109",
        "rotulo": "AMAT DEJA EL CARGO"
       },
       {
@@ -10091,7 +10091,7 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "fuente": "[EXT] Laviana Cuetos",
        "rotulo": "EJECUTAN A TÚPAC AMARU II",
        "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
@@ -10158,7 +10158,7 @@
         "tarjeta-cita-minero"
        ],
        "ancla_voz": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118, n. 142",
        "rotulo": "DECLARA UN VIEJO MINERO"
       },
       {
@@ -10255,7 +10255,7 @@
         "sello-presos-y-sin-bienes"
        ],
        "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118",
        "precision": "decada",
        "rotulo": "TRES EMPLEADOS PRESOS · A FINES DE LA DÉCADA"
       },
@@ -10270,7 +10270,7 @@
         "buque-britanico"
        ],
        "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 141 y n. 33",
        "rotulo": "UN CASO: 4 DE JULIO DE 1825"
       },
       {
@@ -10283,7 +10283,7 @@
         "expediente-residencia-ulloa"
        ],
        "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88",
        "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
        "barra": "PROCESO DE HOLGADO"
       },
@@ -10299,7 +10299,7 @@
         "amat-mano-extendida"
        ],
        "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88 y n. 68",
        "rotulo": "SOBORNO NEGADO · SEGÚN ULLOA",
        "barra": "AMAT VIRREY Y ULLOA GOBERNADOR"
       }
@@ -13289,7 +13289,7 @@
         "barra-venta-de-cargos"
        ],
        "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 70",
        "rotulo": "SE VENDEN LOS CARGOS DEL TESORO",
        "barra": "LA VENTA DE CARGOS · 1633-1812",
        "fila": 0
@@ -13572,7 +13572,7 @@
         "casillas-quinto-y-alcabala"
        ],
        "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 84",
        "rotulo": "PLATA PIÑA SIN QUINTAR"
       },
       {
@@ -13588,7 +13588,7 @@
         "gota-mercurio"
        ],
        "ancla_voz": "Huancavelica, mil setecientos cincuenta y ocho.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 59 y n. 1",
        "rotulo": "ULLOA LLEGA A HUANCAVELICA",
        "barra": "ULLOA, GOBERNADOR · 1758-1764",
        "fila": 1,
@@ -13650,7 +13650,7 @@
         "tira-orden-madrid"
        ],
        "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
-       "fuente": "Quiroz p"
+       "fuente": "Quiroz p. 90"
       },
       {
        "id": "h-carta-panama-1764",
@@ -13662,7 +13662,7 @@
         "flecha-ultima-carta"
        ],
        "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 90 y n. 74",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
       {
@@ -13675,7 +13675,7 @@
         "ficha-amat-al-consejo"
        ],
        "ancla_voz": "Quiroz la cita de una copia.",
-       "fuente": "Quiroz n"
+       "fuente": "Quiroz n. 74"
       },
       {
        "id": "h-deja-peru-1764",
@@ -13699,7 +13699,7 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp",
+       "fuente": "Quiroz pp. 87, 91 y 109",
        "rotulo": "AMAT DEJA EL CARGO"
       },
       {
@@ -13783,7 +13783,7 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "fuente": "[EXT] Laviana Cuetos",
        "rotulo": "EJECUTAN A TÚPAC AMARU II",
        "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
@@ -13850,7 +13850,7 @@
         "tarjeta-cita-minero"
        ],
        "ancla_voz": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118, n. 142",
        "rotulo": "DECLARA UN VIEJO MINERO"
       },
       {
@@ -13947,7 +13947,7 @@
         "sello-presos-y-sin-bienes"
        ],
        "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118",
        "precision": "decada",
        "rotulo": "TRES EMPLEADOS PRESOS · A FINES DE LA DÉCADA"
       },
@@ -13962,7 +13962,7 @@
         "buque-britanico"
        ],
        "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 141 y n. 33",
        "rotulo": "UN CASO: 4 DE JULIO DE 1825"
       },
       {
@@ -13975,7 +13975,7 @@
         "expediente-residencia-ulloa"
        ],
        "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88",
        "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
        "barra": "PROCESO DE HOLGADO"
       },
@@ -13991,7 +13991,7 @@
         "amat-mano-extendida"
        ],
        "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88 y n. 68",
        "rotulo": "SOBORNO NEGADO · SEGÚN ULLOA",
        "barra": "AMAT VIRREY Y ULLOA GOBERNADOR"
       }
@@ -17407,7 +17407,7 @@
         "barra-venta-de-cargos"
        ],
        "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 70",
        "rotulo": "SE VENDEN LOS CARGOS DEL TESORO",
        "barra": "LA VENTA DE CARGOS · 1633-1812",
        "fila": 0
@@ -17690,7 +17690,7 @@
         "casillas-quinto-y-alcabala"
        ],
        "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 84",
        "rotulo": "PLATA PIÑA SIN QUINTAR"
       },
       {
@@ -17706,7 +17706,7 @@
         "gota-mercurio"
        ],
        "ancla_voz": "Huancavelica, mil setecientos cincuenta y ocho.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 59 y n. 1",
        "rotulo": "ULLOA LLEGA A HUANCAVELICA",
        "barra": "ULLOA, GOBERNADOR · 1758-1764",
        "fila": 1,
@@ -17768,7 +17768,7 @@
         "tira-orden-madrid"
        ],
        "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
-       "fuente": "Quiroz p"
+       "fuente": "Quiroz p. 90"
       },
       {
        "id": "h-carta-panama-1764",
@@ -17780,7 +17780,7 @@
         "flecha-ultima-carta"
        ],
        "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 90 y n. 74",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
       {
@@ -17793,7 +17793,7 @@
         "ficha-amat-al-consejo"
        ],
        "ancla_voz": "Quiroz la cita de una copia.",
-       "fuente": "Quiroz n"
+       "fuente": "Quiroz n. 74"
       },
       {
        "id": "h-deja-peru-1764",
@@ -17817,7 +17817,7 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp",
+       "fuente": "Quiroz pp. 87, 91 y 109",
        "rotulo": "AMAT DEJA EL CARGO"
       },
       {
@@ -17901,7 +17901,7 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "fuente": "[EXT] Laviana Cuetos",
        "rotulo": "EJECUTAN A TÚPAC AMARU II",
        "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
@@ -17968,7 +17968,7 @@
         "tarjeta-cita-minero"
        ],
        "ancla_voz": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118, n. 142",
        "rotulo": "DECLARA UN VIEJO MINERO"
       },
       {
@@ -18065,7 +18065,7 @@
         "sello-presos-y-sin-bienes"
        ],
        "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118",
        "precision": "decada",
        "rotulo": "TRES EMPLEADOS PRESOS · A FINES DE LA DÉCADA"
       },
@@ -18080,7 +18080,7 @@
         "buque-britanico"
        ],
        "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 141 y n. 33",
        "rotulo": "UN CASO: 4 DE JULIO DE 1825"
       },
       {
@@ -18093,7 +18093,7 @@
         "expediente-residencia-ulloa"
        ],
        "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88",
        "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
        "barra": "PROCESO DE HOLGADO"
       },
@@ -18109,7 +18109,7 @@
         "amat-mano-extendida"
        ],
        "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88 y n. 68",
        "rotulo": "SOBORNO NEGADO · SEGÚN ULLOA",
        "barra": "AMAT VIRREY Y ULLOA GOBERNADOR"
       }
@@ -24042,7 +24042,7 @@
         "barra-venta-de-cargos"
        ],
        "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 70",
        "rotulo": "SE VENDEN LOS CARGOS DEL TESORO",
        "barra": "LA VENTA DE CARGOS · 1633-1812",
        "fila": 0
@@ -24325,7 +24325,7 @@
         "casillas-quinto-y-alcabala"
        ],
        "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 84",
        "rotulo": "PLATA PIÑA SIN QUINTAR"
       },
       {
@@ -24341,7 +24341,7 @@
         "gota-mercurio"
        ],
        "ancla_voz": "Huancavelica, mil setecientos cincuenta y ocho.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 59 y n. 1",
        "rotulo": "ULLOA LLEGA A HUANCAVELICA",
        "barra": "ULLOA, GOBERNADOR · 1758-1764",
        "fila": 1,
@@ -24403,7 +24403,7 @@
         "tira-orden-madrid"
        ],
        "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
-       "fuente": "Quiroz p"
+       "fuente": "Quiroz p. 90"
       },
       {
        "id": "h-carta-panama-1764",
@@ -24415,7 +24415,7 @@
         "flecha-ultima-carta"
        ],
        "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 90 y n. 74",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
       {
@@ -24428,7 +24428,7 @@
         "ficha-amat-al-consejo"
        ],
        "ancla_voz": "Quiroz la cita de una copia.",
-       "fuente": "Quiroz n"
+       "fuente": "Quiroz n. 74"
       },
       {
        "id": "h-deja-peru-1764",
@@ -24452,7 +24452,7 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp",
+       "fuente": "Quiroz pp. 87, 91 y 109",
        "rotulo": "AMAT DEJA EL CARGO"
       },
       {
@@ -24536,7 +24536,7 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "fuente": "[EXT] Laviana Cuetos",
        "rotulo": "EJECUTAN A TÚPAC AMARU II",
        "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
@@ -24603,7 +24603,7 @@
         "tarjeta-cita-minero"
        ],
        "ancla_voz": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118, n. 142",
        "rotulo": "DECLARA UN VIEJO MINERO"
       },
       {
@@ -24700,7 +24700,7 @@
         "sello-presos-y-sin-bienes"
        ],
        "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118",
        "precision": "decada",
        "rotulo": "TRES EMPLEADOS PRESOS · A FINES DE LA DÉCADA"
       },
@@ -24715,7 +24715,7 @@
         "buque-britanico"
        ],
        "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 141 y n. 33",
        "rotulo": "UN CASO: 4 DE JULIO DE 1825"
       },
       {
@@ -24728,7 +24728,7 @@
         "expediente-residencia-ulloa"
        ],
        "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88",
        "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
        "barra": "PROCESO DE HOLGADO"
       },
@@ -24744,7 +24744,7 @@
         "amat-mano-extendida"
        ],
        "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88 y n. 68",
        "rotulo": "SOBORNO NEGADO · SEGÚN ULLOA",
        "barra": "AMAT VIRREY Y ULLOA GOBERNADOR"
       }
@@ -28747,7 +28747,7 @@
         "barra-venta-de-cargos"
        ],
        "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 70",
        "rotulo": "SE VENDEN LOS CARGOS DEL TESORO",
        "barra": "LA VENTA DE CARGOS · 1633-1812",
        "fila": 0
@@ -29030,7 +29030,7 @@
         "casillas-quinto-y-alcabala"
        ],
        "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 84",
        "rotulo": "PLATA PIÑA SIN QUINTAR"
       },
       {
@@ -29046,7 +29046,7 @@
         "gota-mercurio"
        ],
        "ancla_voz": "Huancavelica, mil setecientos cincuenta y ocho.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 59 y n. 1",
        "rotulo": "ULLOA LLEGA A HUANCAVELICA",
        "barra": "ULLOA, GOBERNADOR · 1758-1764",
        "fila": 1,
@@ -29108,7 +29108,7 @@
         "tira-orden-madrid"
        ],
        "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
-       "fuente": "Quiroz p"
+       "fuente": "Quiroz p. 90"
       },
       {
        "id": "h-carta-panama-1764",
@@ -29120,7 +29120,7 @@
         "flecha-ultima-carta"
        ],
        "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 90 y n. 74",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
       {
@@ -29133,7 +29133,7 @@
         "ficha-amat-al-consejo"
        ],
        "ancla_voz": "Quiroz la cita de una copia.",
-       "fuente": "Quiroz n"
+       "fuente": "Quiroz n. 74"
       },
       {
        "id": "h-deja-peru-1764",
@@ -29157,7 +29157,7 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp",
+       "fuente": "Quiroz pp. 87, 91 y 109",
        "rotulo": "AMAT DEJA EL CARGO"
       },
       {
@@ -29241,7 +29241,7 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "fuente": "[EXT] Laviana Cuetos",
        "rotulo": "EJECUTAN A TÚPAC AMARU II",
        "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
@@ -29308,7 +29308,7 @@
         "tarjeta-cita-minero"
        ],
        "ancla_voz": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118, n. 142",
        "rotulo": "DECLARA UN VIEJO MINERO"
       },
       {
@@ -29405,7 +29405,7 @@
         "sello-presos-y-sin-bienes"
        ],
        "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118",
        "precision": "decada",
        "rotulo": "TRES EMPLEADOS PRESOS · A FINES DE LA DÉCADA"
       },
@@ -29420,7 +29420,7 @@
         "buque-britanico"
        ],
        "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 141 y n. 33",
        "rotulo": "UN CASO: 4 DE JULIO DE 1825"
       },
       {
@@ -29433,7 +29433,7 @@
         "expediente-residencia-ulloa"
        ],
        "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88",
        "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
        "barra": "PROCESO DE HOLGADO"
       },
@@ -29449,7 +29449,7 @@
         "amat-mano-extendida"
        ],
        "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88 y n. 68",
        "rotulo": "SOBORNO NEGADO · SEGÚN ULLOA",
        "barra": "AMAT VIRREY Y ULLOA GOBERNADOR"
       }
@@ -33673,7 +33673,7 @@
         "barra-venta-de-cargos"
        ],
        "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 70",
        "rotulo": "SE VENDEN LOS CARGOS DEL TESORO",
        "barra": "LA VENTA DE CARGOS · 1633-1812",
        "fila": 0
@@ -33956,7 +33956,7 @@
         "casillas-quinto-y-alcabala"
        ],
        "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 84",
        "rotulo": "PLATA PIÑA SIN QUINTAR"
       },
       {
@@ -33972,7 +33972,7 @@
         "gota-mercurio"
        ],
        "ancla_voz": "Huancavelica, mil setecientos cincuenta y ocho.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 59 y n. 1",
        "rotulo": "ULLOA LLEGA A HUANCAVELICA",
        "barra": "ULLOA, GOBERNADOR · 1758-1764",
        "fila": 1,
@@ -34034,7 +34034,7 @@
         "tira-orden-madrid"
        ],
        "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
-       "fuente": "Quiroz p"
+       "fuente": "Quiroz p. 90"
       },
       {
        "id": "h-carta-panama-1764",
@@ -34046,7 +34046,7 @@
         "flecha-ultima-carta"
        ],
        "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 90 y n. 74",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
       {
@@ -34059,7 +34059,7 @@
         "ficha-amat-al-consejo"
        ],
        "ancla_voz": "Quiroz la cita de una copia.",
-       "fuente": "Quiroz n"
+       "fuente": "Quiroz n. 74"
       },
       {
        "id": "h-deja-peru-1764",
@@ -34083,7 +34083,7 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp",
+       "fuente": "Quiroz pp. 87, 91 y 109",
        "rotulo": "AMAT DEJA EL CARGO"
       },
       {
@@ -34167,7 +34167,7 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "fuente": "[EXT] Laviana Cuetos",
        "rotulo": "EJECUTAN A TÚPAC AMARU II",
        "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
@@ -34234,7 +34234,7 @@
         "tarjeta-cita-minero"
        ],
        "ancla_voz": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118, n. 142",
        "rotulo": "DECLARA UN VIEJO MINERO"
       },
       {
@@ -34331,7 +34331,7 @@
         "sello-presos-y-sin-bienes"
        ],
        "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118",
        "precision": "decada",
        "rotulo": "TRES EMPLEADOS PRESOS · A FINES DE LA DÉCADA"
       },
@@ -34346,7 +34346,7 @@
         "buque-britanico"
        ],
        "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 141 y n. 33",
        "rotulo": "UN CASO: 4 DE JULIO DE 1825"
       },
       {
@@ -34359,7 +34359,7 @@
         "expediente-residencia-ulloa"
        ],
        "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88",
        "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
        "barra": "PROCESO DE HOLGADO"
       },
@@ -34375,7 +34375,7 @@
         "amat-mano-extendida"
        ],
        "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88 y n. 68",
        "rotulo": "SOBORNO NEGADO · SEGÚN ULLOA",
        "barra": "AMAT VIRREY Y ULLOA GOBERNADOR"
       }
@@ -40181,7 +40181,7 @@
         "barra-venta-de-cargos"
        ],
        "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 70",
        "rotulo": "SE VENDEN LOS CARGOS DEL TESORO",
        "barra": "LA VENTA DE CARGOS · 1633-1812",
        "fila": 0
@@ -40464,7 +40464,7 @@
         "casillas-quinto-y-alcabala"
        ],
        "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 84",
        "rotulo": "PLATA PIÑA SIN QUINTAR"
       },
       {
@@ -40480,7 +40480,7 @@
         "gota-mercurio"
        ],
        "ancla_voz": "Huancavelica, mil setecientos cincuenta y ocho.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 59 y n. 1",
        "rotulo": "ULLOA LLEGA A HUANCAVELICA",
        "barra": "ULLOA, GOBERNADOR · 1758-1764",
        "fila": 1,
@@ -40542,7 +40542,7 @@
         "tira-orden-madrid"
        ],
        "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
-       "fuente": "Quiroz p"
+       "fuente": "Quiroz p. 90"
       },
       {
        "id": "h-carta-panama-1764",
@@ -40554,7 +40554,7 @@
         "flecha-ultima-carta"
        ],
        "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 90 y n. 74",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
       {
@@ -40567,7 +40567,7 @@
         "ficha-amat-al-consejo"
        ],
        "ancla_voz": "Quiroz la cita de una copia.",
-       "fuente": "Quiroz n"
+       "fuente": "Quiroz n. 74"
       },
       {
        "id": "h-deja-peru-1764",
@@ -40591,7 +40591,7 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp",
+       "fuente": "Quiroz pp. 87, 91 y 109",
        "rotulo": "AMAT DEJA EL CARGO"
       },
       {
@@ -40675,7 +40675,7 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "fuente": "[EXT] Laviana Cuetos",
        "rotulo": "EJECUTAN A TÚPAC AMARU II",
        "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
@@ -40742,7 +40742,7 @@
         "tarjeta-cita-minero"
        ],
        "ancla_voz": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118, n. 142",
        "rotulo": "DECLARA UN VIEJO MINERO"
       },
       {
@@ -40839,7 +40839,7 @@
         "sello-presos-y-sin-bienes"
        ],
        "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118",
        "precision": "decada",
        "rotulo": "TRES EMPLEADOS PRESOS · A FINES DE LA DÉCADA"
       },
@@ -40854,7 +40854,7 @@
         "buque-britanico"
        ],
        "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 141 y n. 33",
        "rotulo": "UN CASO: 4 DE JULIO DE 1825"
       },
       {
@@ -40867,7 +40867,7 @@
         "expediente-residencia-ulloa"
        ],
        "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88",
        "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
        "barra": "PROCESO DE HOLGADO"
       },
@@ -40883,7 +40883,7 @@
         "amat-mano-extendida"
        ],
        "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88 y n. 68",
        "rotulo": "SOBORNO NEGADO · SEGÚN ULLOA",
        "barra": "AMAT VIRREY Y ULLOA GOBERNADOR"
       }
@@ -45868,7 +45868,7 @@
         "barra-venta-de-cargos"
        ],
        "ancla_voz": "Según Ulloa y Juan, desde mil seiscientos treinta y tres, en el reinado de Felipe Cuarto, la Corona vendía en el Perú los puestos de su tesoro.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 70",
        "rotulo": "SE VENDEN LOS CARGOS DEL TESORO",
        "barra": "LA VENTA DE CARGOS · 1633-1812",
        "fila": 0
@@ -46151,7 +46151,7 @@
         "casillas-quinto-y-alcabala"
        ],
        "ancla_voz": "Con ese mercurio desviado, dice Quiroz, se hacía plata piña que nadie registraba y que no pagaba el quinto.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 84",
        "rotulo": "PLATA PIÑA SIN QUINTAR"
       },
       {
@@ -46167,7 +46167,7 @@
         "gota-mercurio"
        ],
        "ancla_voz": "Huancavelica, mil setecientos cincuenta y ocho.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 59 y n. 1",
        "rotulo": "ULLOA LLEGA A HUANCAVELICA",
        "barra": "ULLOA, GOBERNADOR · 1758-1764",
        "fila": 1,
@@ -46229,7 +46229,7 @@
         "tira-orden-madrid"
        ],
        "ancla_voz": "Madrid ya había aceptado relevar a Ulloa, y al virrey Amat le había ordenado no interferir con su partida.",
-       "fuente": "Quiroz p"
+       "fuente": "Quiroz p. 90"
       },
       {
        "id": "h-carta-panama-1764",
@@ -46241,7 +46241,7 @@
         "flecha-ultima-carta"
        ],
        "ancla_voz": "Ulloa salió del Perú y, desde Panamá, le escribió una última carta al virrey.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 90 y n. 74",
        "rotulo": "ÚLTIMA CARTA A AMAT"
       },
       {
@@ -46254,7 +46254,7 @@
         "ficha-amat-al-consejo"
        ],
        "ancla_voz": "Quiroz la cita de una copia.",
-       "fuente": "Quiroz n"
+       "fuente": "Quiroz n. 74"
       },
       {
        "id": "h-deja-peru-1764",
@@ -46278,7 +46278,7 @@
         "marca-fin-amat"
        ],
        "ancla_voz": "Amat dejó el cargo en mil setecientos setenta y seis.",
-       "fuente": "Quiroz pp",
+       "fuente": "Quiroz pp. 87, 91 y 109",
        "rotulo": "AMAT DEJA EL CARGO"
       },
       {
@@ -46362,7 +46362,7 @@
         "silueta-tupac-amaru"
        ],
        "ancla_voz": "La ejecución fue en mayo de mil setecientos ochenta y uno, en la plaza del Cuzco.",
-       "fuente": "[EXT] Laviana Cuetos, «José Gabriel Cond",
+       "fuente": "[EXT] Laviana Cuetos",
        "rotulo": "EJECUTAN A TÚPAC AMARU II",
        "fuente_en": "FUENTE_1781",
        "bando": "denuncio"
@@ -46429,7 +46429,7 @@
         "tarjeta-cita-minero"
        ],
        "ancla_voz": "Un viejo minero declaró después que, desde que Ulloa la entregó, todos aseguraban que se iba a caer.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118, n. 142",
        "rotulo": "DECLARA UN VIEJO MINERO"
       },
       {
@@ -46526,7 +46526,7 @@
         "sello-presos-y-sin-bienes"
        ],
        "ancla_voz": "En Huancavelica, por ejemplo, un intendente metió presos a tres empleados y les confiscó sus bienes.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 118",
        "precision": "decada",
        "rotulo": "TRES EMPLEADOS PRESOS · A FINES DE LA DÉCADA"
       },
@@ -46541,7 +46541,7 @@
         "buque-britanico"
        ],
        "ancla_voz": "Y la plata piña siguió saliendo a escondidas, ahora muchas veces en barcos de guerra británicos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 141 y n. 33",
        "rotulo": "UN CASO: 4 DE JULIO DE 1825"
       },
       {
@@ -46554,7 +46554,7 @@
         "expediente-residencia-ulloa"
        ],
        "ancla_voz": "Después, el fiscal Diego de Holgado le abrió a Ulloa un juicio de residencia.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88",
        "rotulo": "EL PROCESO DE HOLGADO CONTRA ULLOA",
        "barra": "PROCESO DE HOLGADO"
       },
@@ -46570,7 +46570,7 @@
         "amat-mano-extendida"
        ],
        "ancla_voz": "Según Ulloa, Amat estaba furioso porque él se negó a pagarle el soborno acostumbrado de ese puesto: diez mil pesos.",
-       "fuente": "Quiroz p",
+       "fuente": "Quiroz p. 88 y n. 68",
        "rotulo": "SOBORNO NEGADO · SEGÚN ULLOA",
        "barra": "AMAT VIRREY Y ULLOA GOBERNADOR"
       }

@@ -71,7 +71,10 @@ class Episodio:
         for h in self.linea["hitos"]:
             h.update(riel.get(h["id"], {}))
             if len(h["fuente"]) > 34:      # en la etiqueta va la página; la cita completa queda en linea.json
-                h["fuente"] = h["fuente"].split(" (")[0].split(". ")[0].split(";")[0][:40]
+                # se corta en el paréntesis o en el «;» (otra cita), nunca en el punto de «p. 90» (salía «Quiroz p»,
+                # auditoría tipográfica 2026-12-08); si aún no cabe, en la última coma antes de 40 caracteres
+                f = h["fuente"].split(" (")[0].split(";")[0].strip()
+                h["fuente"] = f if len(f) <= 40 else f[:40].rsplit(",", 1)[0]
             for k in ("escena", "tramo", "nota"):
                 h.pop(k, None)
         self.linea = {k: self.linea[k] for k in ("desde", "hasta", "px_por_ano", "tramos", "hitos")}
