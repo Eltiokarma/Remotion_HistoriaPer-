@@ -709,6 +709,13 @@ S.expresion("JUECES", "recibe-bolsa")
 S.fl("CORREG", "JUECES", "dinero", "SOBORNO AL JUEZ", "sobornaban al juez", desfase=0.5, lado=-1, curva=0.2)
 S.pz("FAJO4", "recorte", 1575, -520, YP - 75, 105, "sobornaban al juez", desfase=1.1, motivo="cae sobre la flecha cuando ya está trazada", src=EXP + "utileria/fajo-billetes.png", rot=-10, z=90, cam=False, desde=[0, -200])
 S.pz("CICLO", "tira", 1575, 40, 950, 430, "pagar por el cargo", texto=["1 · PAGAR POR EL CARGO", "2 · RECUPERARLO DESDE ABAJO", "3 · COMPRAR AL JUEZ"], sub="EL CICLO · SÍNTESIS NUESTRA", tam=30, filete="#b3261e")
+# auditoría de dirección del piso (2026-12-08): al volver del juicio, la cámara quedaba a 0,60 hasta el final de la escena (la síntesis a 17 px
+# durante 9 s). La vuelta abierta se queda con el «Entonces…» (se ve el tablero entero) y, con «pagar por el cargo», la cámara va a la
+# síntesis junto a sus actores: los corregidores (paso 1), curas y caciques (paso 2) y los jueces con el soborno (paso 3). Sin la cinta y a 1,0
+# (con la cinta, los curas no dejan pasar de 0,83); `arriba=276` deja entera bajo el riel de cuadro la etiqueta «DÉCADA DE 1560». Queda un
+# «casi» de 14 px entre los bordes izquierdos de CICLO y CORREG: el motor fija CICLO en el tercio 640 y no se deja correr
+toma_lectura(S, A("pagar por el cargo") - 0.1, ["CICLO", "CORREG", "JUECES", "CURA", "CACIQUE"], cinta=False, arriba=276, dura=1.2,
+             motivo="«Entonces, el ciclo»: del tablero entero a la síntesis, junto a los corregidores y los jueces")
 S.rotulos = []
 S.cierra()
 
