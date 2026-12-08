@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **115** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **116** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -109,6 +109,7 @@ gantt
   Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie :done, e1revisiongerson20261205hi, 2026-12-05, 1d
   Ep. 1 · Alineación visual de 0 00 a 2 00 con el skill de alineación :done, e1alineacion0000020020261207, 2026-12-07, 1d
   Ep. 1 · Alineación visual de 2 03 a 21 35 (ESC 1 a 8 y 10) :done, e1alineacion0203213520261207, 2026-12-07, 1d
+  Motor del corcho · el encuadre lleva al margen de la rejilla el borde que queda a 64 px o menos de él :done, motorencuadremargen20261208, 2026-12-08, 1d
   Ep. 1, 0 36–1 02 auditoría de la cuenta del interino y propuesta con su proporción verdadera :done, e1pep1auditoriacuenta, 2026-12-07, 1d
   Ep. 1, ESC 9 (17 30–19 20) auditoría de «la cuenta de la colonia» y propuesta «dos varas de medir» :done, e1qep1auditoriacuentas09, 2026-12-07, 1d
   Ep. 1, ESC 9 «dos varas de medir» integrada en el episodio :done, e1rep1integraciondosvaras, 2026-12-08, 1d
@@ -682,6 +683,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-07
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [005-la-plata-y-el-mercurio/alineacion_0203-2135_2026-12-07.md](historia/videos/005-la-plata-y-el-mercurio/alineacion_0203-2135_2026-12-07.md) · [scripts/composicion_comprueba.py](historia/scripts/composicion_comprueba.py)
+- [x] **Motor del corcho · el encuadre lleva al margen de la rejilla el borde que queda a 64 px o menos de él** `motor-encuadre-margen-2026-12-08` — ✅ hecho
+  - Entregable: riel_motor._a_margen: la cámara se corre hasta dejar en 110 px el borde de lo enfocado que caía apenas fuera de la banda del margen (96 ± 24). Ep. 1: 25 tomas corridas entre 10 y 73 px; piezas «sin ninguna línea» de 24 a 19 (la tira CUENTA de la ESC 9 entre ellas); casi, fuera de zona y saturación sin cambio; sin avisos nuevos del constructor
+  - Depende de: `e1-alineacion-0203-2135-2026-12-07`
+  - Prevista: — · Real: 2026-12-08
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [scripts/riel_motor.py](historia/scripts/riel_motor.py) · [005-la-plata-y-el-mercurio/escenas.json](historia/videos/005-la-plata-y-el-mercurio/escenas.json)
 - [x] **Ep. 1, 0:36–1:02: auditoría de la cuenta del interino y propuesta con su proporción verdadera** `e1p-ep1-auditoria-cuenta` — ✅ hecho
   - Entregable: Auditoría con Block, Shaw y Mayer sobre 27 cuadros (uno por segundo) y muestra 22 del laboratorio: 150 montoncitos de un año de paga contra uno, sobre la voz real (12 s). No toca el episodio; se integra si Karma y Gerson la aprueban.
   - Prevista: — · Real: 2026-12-07

@@ -264,6 +264,26 @@ def encuadre(cajas, emax=1.3, emin=0.6):
     return {"x": round((x0 + x1) / 2), "y": round(max(540 / e - m["cinta"], y0 + (540 - m["arriba"]) / e)), "escala": round(e, 3)}
 
 
+def _a_margen(enc, cj, banda=(72, 120), casi=64, meta=None):
+    """Rejilla de pantalla (COMPOSICION_PANTALLA.md, Karma 2026-12-08): si el borde izquierdo de lo enfocado (`cj`, cajas del mundo
+    x0, y0, x1, y1) queda apenas a la derecha de la banda del margen (96 ± 24 px de pantalla, la de `composicion_comprueba.LINEAS_X`),
+    a `casi` px o menos (la tolerancia de la rejilla en x), la cámara se corre hasta dejarlo en `meta` (el margen del encuadre, C.CUADRO["lado"]); lo mismo, en espejo,
+    con el borde derecho. Un borde que ya cae en su banda no se toca. Sin esto, el
+    encuadre centra el grupo y la pieza de la orilla queda a 9 px de la línea, «sin ninguna línea de alineación»."""
+    e, meta = enc["escala"], C.CUADRO["lado"] if meta is None else meta
+    x0, x1 = min(c[0] for c in cj), max(c[2] for c in cj)
+    sl, sr = 960 + (x0 - enc["x"]) * e, 960 + (x1 - enc["x"]) * e
+    dentro = lambda v, b: b[0] <= v <= b[1]
+    der = (1920 - banda[1], 1920 - banda[0])
+    if dentro(sl, banda) or dentro(sr, der):
+        return enc
+    if banda[1] < sl <= banda[1] + casi:            # todo se corre a la izquierda: el borde derecho se aleja del suyo
+        return dict(enc, x=round(enc["x"] + (sl - meta) / e))
+    if der[0] - casi <= sr < der[0]:                # en espejo
+        return dict(enc, x=round(enc["x"] - (1920 - meta - sr) / e))
+    return enc
+
+
 def _franja_riel(enc, c, hasta):
     """Área (px del mundo) de la caja `c` que cae en la franja de pantalla 0–`hasta` bajo el riel de cuadro, con la cámara `enc`."""
     e = enc["escala"]
@@ -967,7 +987,7 @@ class Esc:
         libx = (1920 - 2 * C.CUADRO["lado"]) / e - (x1 - x0)
         sin_cinta = enc["y"] > 540 / e - C.CUADRO["cinta"] + 5
         if sin_cinta and EP.bajo_riel:
-            return self._bajo_riel(enc, cj, vivas, t), ids
+            return _a_margen(self._bajo_riel(enc, cj, vivas, t), cj), ids
         dys = [0]
         if sin_cinta:
             ya, yb = y1 - (540 - C.CUADRO["abajo"]) / e - enc["y"], y0 + (540 - C.CUADRO["arriba"]) / e - enc["y"]
@@ -988,7 +1008,7 @@ class Esc:
             if (mejor[2] or mejor[3]) and mejor[0] < corte(0, 0) - 400:
                 enc = dict(enc, x=enc["x"] + mejor[2], y=round(enc["y"] + mejor[3]))
                 EP.cuenta["encuadres_corridos"] += 1
-        return enc, ids
+        return _a_margen(enc, cj), ids
 
     def _bajo_riel(self, enc, cj, vivas, t):
         """Una toma del corcho con el riel de cuadro arriba (la cinta quedó fuera de cuadro). El riel tapa la franja de pantalla

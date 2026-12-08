@@ -3989,6 +3989,32 @@
       }
     },
     {
+      "id": "motor-encuadre-margen-2026-12-08",
+      "fase": "e1",
+      "titulo": "Motor del corcho · el encuadre lleva al margen de la rejilla el borde que queda a 64 px o menos de él",
+      "entregable": "riel_motor._a_margen: la cámara se corre hasta dejar en 110 px el borde de lo enfocado que caía apenas fuera de la banda del margen (96 ± 24). Ep. 1: 25 tomas corridas entre 10 y 73 px; piezas «sin ninguna línea» de 24 a 19 (la tira CUENTA de la ESC 9 entre ellas); casi, fuera de zona y saturación sin cambio; sin avisos nuevos del constructor",
+      "estado": "hecho",
+      "depende_de": [
+        "e1-alineacion-0203-2135-2026-12-07"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": "2026-12-08"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/scripts/riel_motor.py",
+        "historia/videos/005-la-plata-y-el-mercurio/escenas.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      }
+    },
+    {
       "id": "e2-nivel-ep1",
       "fase": "e2",
       "titulo": "Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones",
