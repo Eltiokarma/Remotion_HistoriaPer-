@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-08",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -4174,6 +4174,30 @@
         "historia/src/components/graficos/DosVaras.tsx",
         "historia/videos/005-la-plata-y-el-mercurio/integracion_s09_antes_ahora.jpg",
         "historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
+    },
+    {
+      "id": "e1s-ep1-tipografia-mitad1",
+      "fase": "e1",
+      "titulo": "Ep. 1, auditoría tipográfica de la primera mitad (0:00–10:55, s00–s05)",
+      "entregable": "Informe con el criterio de skill-tipografico: 8 hallazgos sistémicos con su diff sugerido (mayúsculas sostenidas en frases, piso de tamaño medido en pantalla para el corcho, jerarquía invertida de la ficha, interletrado único por familia, referencias en un tamaño y un formato, «≈» fuera de IM Fell, cortes de renglón, papeles de las familias) y 26 puntuales con minuto, pieza y archivo; hoja de contactos con los 12 peores casos. Sin cambios al episodio ni a src/: decide Karma. La otra mitad la audita una sesión gemela.",
+      "estado": "hecho",
+      "depende_de": [],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": "2026-12-08"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_tipografia_mitad1_2026-12-08.md",
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_tipografia_mitad1_hoja.jpg"
       ],
       "tiempo": {
         "humano_min": null,
