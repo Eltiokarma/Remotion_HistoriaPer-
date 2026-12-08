@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **122** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **122** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **6** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -31,6 +31,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 - `e2-narracion` Narración del 0·3 con ElevenLabs (Joder Jolines, eleven_v4), con emoción por frase y tiempos reales: Falta que Gerson la escuche (pronunciación de nombres, emoción, ritmo) antes de cuadrar los beats.
 - `e2-arco-guiones` Guiones del Prólogo (puente) y de los episodios 1 a 4, escritos con escribidor-escribano y diseno-y-animacion y revisados por el Escribano: Espera las decisiones de Gerson: recortes propuestos por el Escribano en cada episodio (el Ep. 3 tiene fe; los Ep. 1, 2 y 4 la tienen al aplicar los recortes) y las frases que son inferencia nuestra. Después: adaptar narracion_construir.py y storyboard a los guiones v2 y regenerar la voz.
 - `serie-biblioteca-referencias-r2-20261204` Biblioteca R2 completa para la nueva tanda de recursos: La descarga íntegra requiere una conexión de nube con acceso de lectura a historia-recursos.
+- `tipografia-bloque4-2026-12-08` Tipografía del Ep. 1 · bloque 4: caja baja en frases y citas (muestra 24 del laboratorio): Decide Gerson: mayúsculas o caja baja en las frases, y con qué letra (A, C o D); sugerida una prueba con tres personas, A contra D
 
 ## Vista temporal
 
@@ -180,7 +181,7 @@ gantt
   Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
 ```
 
-Sin fecha (31): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
+Sin fecha (32): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `tipografia-bloque4-2026-12-08` (⛔ bloqueado), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
 
 ## Tareas
 
@@ -730,6 +731,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-08
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [scripts/recursos.mjs](historia/scripts/recursos.mjs)
+- [ ] **Tipografía del Ep. 1 · bloque 4: caja baja en frases y citas (muestra 24 del laboratorio)** `tipografia-bloque4-2026-12-08` — ⛔ bloqueado
+  - Entregable: Muestra lab-24-caja-baja: cinco piezas reales del Ep. 1 en cuatro versiones (A mayúsculas de hoy, B misma familia en caja baja, C EB Garamond, D Garamond × 1,25), a 1:1 y a escala de celular, con anchos y alturas medidos. D es más angosta que A en las cinco (V_LIMA 816 contra 1130 px) con x de 17 px; B no sirve en IM Fell (sale versalita). Recomendado: D para frases de ventana y citas (citas en cursiva), B para las tiras a máquina que no son cita. No toca el episodio
+  - Depende de: `tipografia-bloque3-2026-12-08`
+  - Prevista: — · Real: 2026-12-08 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Bloqueo: Decide Gerson: mayúsculas o caja baja en las frases, y con qué letra (A, C o D); sugerida una prueba con tres personas, A contra D
+  - Evidencia: [24-caja-baja/INFORME.md](historia/laboratorio/muestras/24-caja-baja/INFORME.md) · [24-caja-baja/hoja-celular.jpg](historia/laboratorio/resultados/24-caja-baja/hoja-celular.jpg)
 - [x] **Ep. 1, 0:36–1:02: auditoría de la cuenta del interino y propuesta con su proporción verdadera** `e1p-ep1-auditoria-cuenta` — ✅ hecho
   - Entregable: Auditoría con Block, Shaw y Mayer sobre 27 cuadros (uno por segundo) y muestra 22 del laboratorio: 150 montoncitos de un año de paga contra uno, sobre la voz real (12 s). No toca el episodio; se integra si Karma y Gerson la aprueban.
   - Prevista: — · Real: 2026-12-07

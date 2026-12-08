@@ -4184,6 +4184,32 @@
       "fase": "e1"
     },
     {
+      "id": "tipografia-bloque4-2026-12-08",
+      "titulo": "Tipografía del Ep. 1 · bloque 4: caja baja en frases y citas (muestra 24 del laboratorio)",
+      "entregable": "Muestra lab-24-caja-baja: cinco piezas reales del Ep. 1 en cuatro versiones (A mayúsculas de hoy, B misma familia en caja baja, C EB Garamond, D Garamond × 1,25), a 1:1 y a escala de celular, con anchos y alturas medidos. D es más angosta que A en las cinco (V_LIMA 816 contra 1130 px) con x de 17 px; B no sirve en IM Fell (sale versalita). Recomendado: D para frases de ventana y citas (citas en cursiva), B para las tiras a máquina que no son cita. No toca el episodio",
+      "estado": "bloqueado",
+      "depende_de": [
+        "tipografia-bloque3-2026-12-08"
+      ],
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": null
+      },
+      "evidencia": [
+        "historia/laboratorio/muestras/24-caja-baja/INFORME.md",
+        "historia/laboratorio/resultados/24-caja-baja/hoja-celular.jpg"
+      ],
+      "prevista": null,
+      "bloqueo": "Decide Gerson: mayúsculas o caja baja en las frases, y con qué letra (A, C o D); sugerida una prueba con tres personas, A contra D",
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      },
+      "fase": "e1"
+    },
+    {
       "id": "e2-nivel-ep1",
       "fase": "e2",
       "titulo": "Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones",
