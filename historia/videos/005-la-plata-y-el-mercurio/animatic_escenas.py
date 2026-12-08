@@ -94,6 +94,27 @@ def prop(src):
     return round(b / a, 3)
 
 
+def toma_lectura(S, en, ids, motivo, escala=1.0, cinta=True, arriba=150, dura=0.95, corre=0):
+    """Una toma escrita a mano para que lo nombrado se lea a 24 px o más (auditoría de dirección del piso, 2026-12-08). No pasa por
+    `_abre` (que aleja el plano para no cortar piezas del borde). `cinta=True`: el encuadre del motor con la cinta arriba, con
+    `escala` como máximo. `cinta=False`: la cinta sale y queda el riel de cuadro; el borde de arriba del grupo cae a `arriba` px de
+    pantalla (150 por defecto: debajo del riel de cuadro y de las etiquetas de los hitos, que quedan tras él). `ids[0]` es lo que
+    hay que leer: su año es el que marca el cursor del riel. `corre`: px de pantalla que el cuadro se corre a la derecha (negativo: a la
+    izquierda), para dejar entera o fuera una pieza que el borde cortaba."""
+    cj = [caja(EP.piezas[i][1]) for i in ids]
+    if cinta:
+        enc = encuadre(cj, escala)
+    else:
+        x0, x1 = min(c[0] - c[2] / 2 for c in cj), max(c[0] + c[2] / 2 for c in cj)
+        y0, y1 = min(c[1] - c[3] / 2 for c in cj), max(c[1] + c[3] / 2 for c in cj)
+        m = riel_motor.C.CUADRO      # los márgenes del encuadre del motor (110 a los lados, 80 abajo)
+        e = round(min(escala, (1920 - 2 * m["lado"]) / (x1 - x0), (1080 - arriba - m["abajo"]) / (y1 - y0)), 3)
+        enc = {"x": round((x0 + x1) / 2), "y": round(y0 + (540 - arriba) / e), "escala": e}
+    enc = dict(enc, x=round(enc["x"] - corre / enc["escala"]))
+    S.tomas_extra.append({"en": round(en, 2), "dura": dura, **enc, "peso": "pesado", "ano": EP.piezas[ids[0]][3], "_ids": list(ids), "motivo": motivo})
+    return enc
+
+
 def etq(texto, en, lado="abajo", size=26, **kw):
     return {"texto": texto, "en": round(en, 2), "lado": lado, "size": size, **kw}
 
@@ -353,13 +374,22 @@ NAVJ, NAVU, PLG = BARCO + "fragata-de-popa.png", BARCO + "navio-frances.png", RC
 S.pz("OCT44", "tira", 1744, 69, 470, 420, "barcos separados", desfase=0.2, texto="OCTUBRE DE 1744 · BARCOS SEPARADOS", sub="Q, P. 65", tam=26, rot=-1)
 S.pz("NAVJ", "recorte", 1744, -150, 650, 170, "barcos separados", desfase=0.4, src=rec(NAVJ, RC + "pluma-tintero.png"), prop=prop(NAVJ), desde=[-260, 0])
 S.pz("NAVU", "recorte", 1744, 150, 700, 240, "barcos separados", desfase=0.5, src=rec(NAVU, NAVJ), prop=prop(NAVU), desde=[260, 0])
-S.pz("JJ44", "foto", 1744, -140, 960, 150, "Juan llegó sin problemas", desfase=0.1, src=RT + "medallon-jorge-juan.png", pie="JUAN", bando="denuncio", rot=2)
-S.pz("LLEGO", "tira", 1744, -43, 1180, 380, "Juan llegó sin problemas", desfase=0.3, texto="LLEGÓ SIN PROBLEMAS", tam=26, rot=1)
-S.pz("CAPT", "tira", 1744, 450, 1100, 520, "La marina británica capturó el barco de Ulloa", desfase=0.2, texto=["CAPTURADO POR LA MARINA BRITÁNICA", "EL BARCO FRANCÉS DE ULLOA"], tam=26, rot=-1)
+S.pz("JJ44", "foto", 1744, -140, 960, 150, "Juan llegó sin problemas", desfase=0.1, src=RT + "medallon-jorge-juan.png", pie="JUAN", bando="denuncio", rot=2, cam=False)
+S.pz("LLEGO", "tira", 1744, -43, 1180, 380, "Juan llegó sin problemas", desfase=0.3, texto="LLEGÓ SIN PROBLEMAS", tam=26, rot=1, cam=False)
+S.pz("CAPT", "tira", 1744, 450, 1100, 520, "La marina británica capturó el barco de Ulloa", desfase=0.2, texto=["CAPTURADO POR LA MARINA BRITÁNICA", "EL BARCO FRANCÉS DE ULLOA"], tam=26, rot=-1, cam=False)
+# auditoría de dirección del piso (2026-12-08): la toma automática juntaba a Juan, LLEGO y CAPT con la cinta arriba y no pasaba de 0,76
+# (LLEGO a 21 px). Una sola toma sin la cinta, a 0,9 (lo que deja el ancho del grupo), con OCT44 justo bajo el riel de cuadro y las etiquetas de 1735 y 1744 fuera de cuadro: el título del viaje, los dos barcos y sus dos destinos, y la foto de Jorge Juan (su cara cambia a «secreto»)
+toma_lectura(S, S.A("Juan llegó sin problemas") - 0.75, ["LLEGO", "CAPT", "JJ44", "NAVJ", "NAVU", "OCT44", "JJ"], cinta=False, arriba=110,
+             motivo="«Juan llegó sin problemas»: los dos barcos y sus dos destinos, y Jorge Juan, que guarda el secreto; la cinta sale y queda el riel de cuadro")
 S.pz("PAPELES", "recorte", 1744, 90, 780, 110, "echó al mar los papeles secretos", desfase=0.1, src=rec(PLG, RC + "pluma-tintero.png"), prop=prop(PLG), rot=-8, desde=[0, -180])
 S.pz("MAR44", "tira", 1744, 210, 1310, 480, "echó al mar los papeles secretos", desfase=0.3, texto="ECHÓ AL MAR LOS PAPELES SECRETOS", tam=26, rot=1)
-S.pz("LOND", "tira", 1746, 300, 280, 480, "la Royal Society", desfase=0.2, texto=["LONDRES · LA ROYAL SOCIETY", "LO HACE MIEMBRO"], tam=26, rot=-1)
-S.pz("REG46", "tira", 1746, -10, 900, 380, "lo hizo miembro", desfase=0.2, texto="VUELVE A ESPAÑA EN 1746", sub="Q, P. 66", tam=26, rot=1, refTam=17)
+S.pz("LOND", "tira", 1746, 300, 280, 480, "la Royal Society", desfase=0.2, texto=["LONDRES · LA ROYAL SOCIETY", "LO HACE MIEMBRO"], tam=26, rot=-1, cam=False)
+S.pz("REG46", "tira", 1746, -10, 900, 380, "lo hizo miembro", desfase=0.2, texto="VUELVE A ESPAÑA EN 1746", sub="Q, P. 66", tam=26, rot=1, refTam=17, cam=False)
+# auditoría de dirección del piso (2026-12-08): dos tomas automáticas iguales (0,72, la segunda no se movía) dejaban LOND y REG46 a 20 px.
+# Una sola, con la cinta, sobre las dos: Londres y la vuelta. Corrida 300 px a la derecha: la etiqueta de Vega (1755, lo que viene) quedaba cortada
+# a media palabra en el borde y ahora queda fuera; a la izquierda asoma un borde de la de 1735, junto a la foto de Quito, que ya pasó.
+# A los 45 s la cámara ya se va a COAUTORES
+toma_lectura(S, S.A("la Royal Society") - 0.75, ["LOND", "REG46"], corre=300, motivo="«la Royal Society… lo hizo miembro»: Londres y la vuelta a España, juntas")
 S.hito("h-discurso-1749", "En mil setecientos cuarenta y nueve")
 dis = EP.lugar("s01", 1)
 # G11 (regla de Gerson, 2026-12-05): la frase importante va una sola vez, a pantalla completa, sobre negro y en grande; ya no se repite en la mesa
@@ -605,7 +635,7 @@ S = Esc("s04", "lo que se sacaba desde abajo", 3, "de «el cargo cuesta» a «el
         "cada concepto llega con su imagen; al «Entonces», los tres pasos quedan juntos en el extremo izquierdo del riel")
 A = S.A
 rep, que, mit, gua, res_, cac, sob, ciclo = A("Además estaba el reparto"), A("Las quejas contra ese cargo"), A("Y estaba la mita"), A("Unos años antes"), A("Al terminar su mandato"), A("caciques y curas"), A("sobornaban al juez"), A("Entonces, el ciclo")
-S.pz("CORREG", "ficha", 1575, 0, YP, 400, "el corregidor", titulo="LOS CORREGIDORES", texto="LA AUTORIDAD DEL REY EN UNA PROVINCIA", sub="CARGO VENAL DESDE 1678 · Q, P. 70", tam=28, bando="investigado", segun="SEGÚN ULLOA Y JUAN", rot=-1.5)
+S.pz("CORREG", "ficha", 1575, 0, YP + 34, 400, "el corregidor", titulo="LOS CORREGIDORES", texto="LA AUTORIDAD DEL REY EN UNA PROVINCIA", sub="CARGO VENAL DESDE 1678 · Q, P. 70", tam=28, bando="investigado", segun="SEGÚN ULLOA Y JUAN", rot=-1.5)
 # nota 18: viento en la pampa. Nota 20: cuando la voz dice «caciques y curas», los dos tienen figura, al lado del corregidor
 CURACA, CURA, JUEZR, INTEN, TOGADO = (P5 + f"medallon-silueta-{q}.png" for q in ("curaca", "cura-doctrinero", "juez-residencia", "intendente", "visitador-togado"))
 pue = [c for c in EP.lugar("s04", 0) if "obj-mulas" not in c.get("src", "") and "obj-reparto" not in c.get("src", "")]
@@ -678,7 +708,14 @@ S.pz("JUECES", "foto", 1575, -700, YP + 10, 185, "sobornaban al juez", src=TOGAD
 S.expresion("JUECES", "recibe-bolsa")
 S.fl("CORREG", "JUECES", "dinero", "SOBORNO AL JUEZ", "sobornaban al juez", desfase=0.5, lado=-1, curva=0.2)
 S.pz("FAJO4", "recorte", 1575, -520, YP - 75, 105, "sobornaban al juez", desfase=1.1, motivo="cae sobre la flecha cuando ya está trazada", src=EXP + "utileria/fajo-billetes.png", rot=-10, z=90, cam=False, desde=[0, -200])
-S.pz("CICLO", "tira", 1575, 40, 950, 430, "pagar por el cargo", texto=["1 · PAGAR POR EL CARGO", "2 · RECUPERARLO DESDE ABAJO", "3 · COMPRAR AL JUEZ"], sub="EL CICLO · SÍNTESIS NUESTRA", tam=30, filete="#b3261e")
+S.pz("CICLO", "tira", 1575, 0, 960, 430, "pagar por el cargo", texto=["1 · PAGAR POR EL CARGO", "2 · RECUPERARLO DESDE ABAJO", "3 · COMPRAR AL JUEZ"], sub="EL CICLO · SÍNTESIS NUESTRA", tam=30, filete="#b3261e")
+# auditoría de dirección del piso (2026-12-08): al volver del juicio, la cámara quedaba a 0,60 hasta el final de la escena (la síntesis a 17 px
+# durante 9 s). La vuelta abierta se queda con el «Entonces…» (se ve el tablero entero) y, con «pagar por el cargo», la cámara va a la
+# síntesis junto a sus actores: los corregidores (paso 1), curas y caciques (paso 2) y los jueces con el soborno (paso 3). Sin la cinta y a 1,0
+# (con la cinta, los curas no dejan pasar de 0,83); `arriba=276` deja entera bajo el riel de cuadro la etiqueta «DÉCADA DE 1560». Queda un
+# «casi» de 14 px entre los bordes izquierdos de CICLO y CORREG: el motor fija CICLO en el tercio 640 y no se deja correr
+toma_lectura(S, A("pagar por el cargo") - 0.1, ["CICLO", "CORREG", "JUECES", "CURA", "CACIQUE"], cinta=False, arriba=276, dura=1.2,
+             motivo="«Entonces, el ciclo»: del tablero entero a la síntesis, junto a los corregidores y los jueces")
 S.rotulos = []
 S.cierra()
 
@@ -837,7 +874,9 @@ S.pz("HOLGADO", "foto", 1760, 1400, YB + 330, 185, "el fiscal Diego de Holgado",
 S.plano(A("el fiscal Diego de Holgado") + 0.1, ["HOLGADO", "ULLOA2", "MESIA"], emax=1.2, motivo="«el fiscal Diego de Holgado le abrió a Ulloa…»: Holgado entra junto a los que defendían a los veedores; nada queda cortado bajo el riel")
 S.expresion("HOLGADO", "documento")
 S.fl("HOLGADO", "ULLOA2", "denuncia", "LE ABRE JUICIO DE RESIDENCIA", "le abrió a Ulloa", foco=6, curva=0.08, lado=1)   # lado 1: el rótulo tapaba la tira FAVOR (auditoría tipográfica 2026-12-08)
-S.pz("FAVOR", "tira", 1760, 900, YB + 330, 420, "a su favor", texto="PRIMERAS DECISIONES: A FAVOR DE ULLOA", sub="Q, P. 88", tam=25, filete="#5e6b4e")
+# auditoría de dirección del piso (2026-12-08): la toma ancha (0,875) es para la flecha de Amat a Ulloa, que se ve con sus dos extremos;
+# acercarse a FAVOR y volver a abrir al segundo sería mover por mover. La tira pasa del nivel 3 al 2 (26 → 28), como las demás tiras de dato
+S.pz("FAVOR", "tira", 1760, 900, YB + 330, 420, "a su favor", texto="PRIMERAS DECISIONES: A FAVOR DE ULLOA", sub="Q, P. 88", tam=28, filete="#5e6b4e")
 S.hito("h-amat-1761", "el nuevo virrey, Manuel de Amat", barra=1.6)
 S.pz("AMAT", "foto", 1760, 1960, YP + 112, 230, "Manuel de Amat", src=RT + "medallon-amat.png", pie="AMAT", bando="investigado", rot=1.5)
 S.expresion("AMAT", "furioso-neutral"); S.expresion("HOLGADO", "acusa", "iniciaron nuevas investigaciones"); S.expresion("AMAT", "ceno", "iniciaron nuevas investigaciones", desfase=0.4)
@@ -877,9 +916,13 @@ S.beats.update({"sil_desde": round(fper + 0.1, 2), "sil_hasta": round(madrid - 0
 # ── v6 (guion-v6.md; nota de Gerson al A6, 10:45): después del silencio, cuatro tiempos, cada uno anclado a su frase ──
 # 1. la orden de Madrid: a Amat le ordenan no interferir con la partida de Ulloa (Q, p. 90)
 S.hito("h-orden-madrid-1764", "Madrid ya había aceptado relevar a Ulloa")
-S.pz("ORDEN", "recorte", 1764, 150, YB + 40, 150, "Madrid ya había aceptado relevar a Ulloa", desfase=0.3, src=H8 + "orden-real-sello.png", z=120, rot=-3)
-S.pz("ORDEN_T", "tira", 1764, 470, YB + 60, 500, "no interferir con su partida", texto=["MADRID, JULIO DE 1764: ULLOA PASA A CUBA", "AL VIRREY: NO INTERFERIR CON SU PARTIDA"], sub="Q, P. 90", tam=26)
-S.plano(madrid + 0.2, ["AMAT", "ORDEN", "ORDEN_T"], emax=1.1, dura=1.2, motivo="«Madrid ya había aceptado relevar a Ulloa»: la orden llega a Amat")
+S.pz("ORDEN", "recorte", 1764, 150, YB + 40, 150, "Madrid ya había aceptado relevar a Ulloa", desfase=0.3, src=H8 + "orden-real-sello.png", z=120, rot=-3, cam=False)
+S.pz("ORDEN_T", "tira", 1764, 470, YB + 60, 500, "no interferir con su partida", texto=["MADRID, JULIO DE 1764: ULLOA PASA A CUBA", "AL VIRREY: NO INTERFERIR CON SU PARTIDA"], sub="Q, P. 90", tam=26, cam=False)
+# auditoría de dirección del piso (2026-12-08): el plano quedaba a 0,77 (la tira está abajo y con la cinta no pasa de 0,82) y, 5 s después, una
+# toma automática a 0,79 sumaba RECREA6 y PREMIO6: ORDEN_T a 22 px. Un solo movimiento después del silencio, sin la cinta y a 1,0: Amat, el
+# pliego con su sello y lo que ordena Madrid; quieta hasta Panamá. La mitad derecha queda de aire hacia donde entra la carta. `arriba=90`:
+# la etiqueta del hito de 1764 queda fuera de cuadro, sobre el riel de cuadro
+toma_lectura(S, madrid + 0.2, ["ORDEN_T", "ORDEN", "AMAT"], cinta=False, arriba=90, dura=1.2, motivo="«Madrid ya había aceptado relevar a Ulloa»: la orden llega a Amat")
 # 2. la carta: de Panamá al propio Amat, a la cara (no a un juez ni al rey)
 S.hito("h-carta-panama-1764", "desde Panamá, le escribió")
 S.pz("PANAMA", "ficha", 1764, 860, YP + 60, 420, "una última carta", desfase=0.3, titulo="PANAMÁ · 5 DE DICIEMBRE DE 1764", texto="ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ", sub="Q, P. 90 Y N. 74", tam=26, filete="#3E5C9E", rot=1)
@@ -932,9 +975,12 @@ A = S.A
 CORR = JUEZR        # no hay medallón propio del corregidor: va la silueta con vara (la vara era la insignia del corregidor)
 S.hito("h-amat-deja-1776")   # v6.3: cierra la barra de Amat; la voz y el riel dicen solo el año
 S.hito("h-areche-1777", "Desde mil setecientos setenta y siete", barra=1.0)
-silueta(S, "ARECHE", "areche", 1777, -40, YP, "José Antonio de Areche", "ARECHE · VISITADOR", "denuncio", w=200, rot=-1.5)
+silueta(S, "ARECHE", "areche", 1777, -40, YP, "José Antonio de Areche", "ARECHE · VISITADOR", "denuncio", w=200, rot=-1.5, cam=False)
 S.expresion("ARECHE", "avanza-informe")     # tanda 3 (§25.1): llega con el informe; se va impopular, abajo
-S.pz("VISITADOR", "tira", 1777, -480, YP - 20, 560, "un visitador", texto="VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES", sub="Q, P. 110", tam=26)
+S.pz("VISITADOR", "tira", 1777, -480, YP - 20, 560, "un visitador", texto="VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES", sub="Q, P. 110", tam=26, cam=False)
+# auditoría de dirección del piso (2026-12-08): la toma automática sumaba CITA74 y abría a 0,78 sobre toda la hoja de Amat (15 piezas):
+# VISITADOR a 22 px, leída como parte de esa hoja. Personaje nuevo y sección nueva: Areche y qué es un visitador, con la cinta, a 1,0
+toma_lectura(S, A("José Antonio de Areche") - 0.75, ["VISITADOR", "ARECHE"], motivo="«José Antonio de Areche, un visitador»: el personaje nuevo y lo que es")
 S.pz("COPIA", "imagen", 1777, -350, 900, 220, "una copia del informe secreto", src=P5 + "libro-manuscrito.png", aspecto=0.75, pie="LA COPIA DE ARECHE", recreacion=True, rot=-3)
 S.pz("RENTAS", "tira", 1777, 80, 900, 460, "más rentas para la Corona", texto="LA META: MÁS RENTAS PARA LA CORONA", sub="SEGÚN QUIROZ · P. 63", tam=27)
 S.hito("h-rebelion-1780", "En mil setecientos ochenta")
@@ -958,7 +1004,6 @@ S.pz("TUPAC", "foto", 1780, -130, YP, 200, "Túpac Amaru Segundo", src=RT + "tup
 S.pz("TRADICION", "tira", 1780, -330, 1150, 560, "en la tradición de Guamán Poma", texto=["HACIA 1615 · GUAMÁN POMA", "1749 · ULLOA Y JUAN", "1780 · TÚPAC AMARU II"], sub="LA MISMA DENUNCIA, A LO LARGO DE 165 AÑOS · Q, PP. 112-113", tam=30, filete="#3E5C9E")
 S.luz("h-rebelion-1780", A("en la tradición de Guamán Poma"), A("En mil setecientos ochenta y cuatro"))
 S.mod("TUPAC", "Fue apresado y ejecutado", desfase=0.5, sello={"texto": "APRESADO Y EJECUTADO", "clase": "represalia", "en": None})
-S.plano(A("Fue apresado y ejecutado") + 0.1, ["TUPAC", "TRADICION"], emax=1.1, motivo="«fue apresado y ejecutado»: a su foto, para que el sello se lea (28 px, §24.1)")
 S.sfx.append({"en": round(A("Fue apresado y ejecutado") + 0.5, 2), "nombre": "sello", "volumen": 0.45})
 # tanda 3 (§25.6): la fecha de la ejecución no está en Quiroz. Su fuente va una sola vez, en una tira junto a la foto de Túpac Amaru
 # (la etiqueta del riel no la repite: RIEL["h-ejecucion-1781"]["fuente_en"]), y la cámara se queda en él lo que tarda en leerse.
@@ -967,9 +1012,14 @@ S.sfx.append({"en": round(A("Fue apresado y ejecutado") + 0.5, 2), "nombre": "se
 S.hito("h-ejecucion-1781")
 # (G5, auditoría del riel del 5 dic.: sin cuentas escritas en la línea; antes «1776 · CASI 5 AÑOS»)
 # (TUPAC queda en y 1350: el motor la baja 720 px bajo V_CUZCO; la tira va a su derecha, a su altura)
-S.pz("FUENTE_1781", "tira", 1780, 240, 1330, 430, "mayo de mil setecientos ochenta y uno", texto="FECHA DE LA EJECUCIÓN", sub="NO ESTÁ EN QUIROZ", ref="REAL ACADEMIA DE LA HISTORIA · CH. WALKER (2014)", tam=26)   # tanda 4 (§24.8): la fuente, chica en la esquina
-S.plano(A("mayo de mil setecientos ochenta y uno"), ["TUPAC", "FUENTE_1781"], emax=1.1, dura=0.9, ano=1781,
-        motivo="la fecha de la ejecución y su fuente, junto a su foto, el tiempo de leerla")
+S.pz("FUENTE_1781", "tira", 1780, 240, 1330, 430, "mayo de mil setecientos ochenta y uno", texto="FECHA DE LA EJECUCIÓN", sub="NO ESTÁ EN QUIROZ", ref="REAL ACADEMIA DE LA HISTORIA · CH. WALKER (2014)", tam=26, cam=False)   # tanda 4 (§24.8): la fuente, chica en la esquina
+# auditoría de dirección del piso (2026-12-08): tres movimientos en 8,5 s para tres piezas juntas (la vuelta a 0,75, el plano del sello y el de la
+# fuente) dejaban la síntesis de 165 años a 21 px y la fuente a 21. Una sola toma de lectura para el párrafo, al asentarse la vuelta de la foto:
+# sin la cinta, a 1,0, Túpac Amaru, la síntesis y el lugar de la fuente; quieta hasta la foto de lo abolido. El sello queda más grande que con
+# el plano de antes (0,946) y la vuelta ancha, que orienta (la foto del Cuzco vuelve a su lugar), se conserva. `corre=-270`: el borde
+# izquierdo de la síntesis cae en el margen 96 y Túpac Amaru en el tercio 640; la mitad derecha, de aire hacia la foto de lo abolido
+toma_lectura(S, A("en la tradición de Guamán Poma") + 1.0, ["TRADICION", "TUPAC", "FUENTE_1781"], cinta=False, corre=-270, dura=1.0,
+             motivo="el párrafo de Túpac Amaru: la tradición, el sello de la ejecución y la fuente de su fecha, en un mismo cuadro")
 S.quita("FUENTE_1781", A("abolió dos de las cosas"))   # ya leída, se descuelga mientras la cámara está dentro de V_ABOLIDO: no le quita sitio a s08
 S.hito("h-intendencias-1784", "En mil setecientos ochenta y cuatro")
 # (G5, auditoría del riel del 5 dic.: sin cuentas escritas en la línea; antes «1780 · 4 AÑOS»)

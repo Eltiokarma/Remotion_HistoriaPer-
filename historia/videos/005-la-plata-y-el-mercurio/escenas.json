@@ -4213,13 +4213,13 @@
       "motivo": "va a lo que nombra la voz: OCT44, NAVJ, NAVU"
      },
      {
-      "en": 27.65,
+      "en": 27.55,
       "dura": 0.95,
       "x": 10318,
-      "y": 600,
-      "escala": 0.761,
+      "y": 918,
+      "escala": 0.896,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: JJ44, LLEGO, CAPT"
+      "motivo": "«Juan llegó sin problemas»: los dos barcos y sus dos destinos, y Jorge Juan, que guarda el secreto; la cinta sale y queda el riel de cuadro"
      },
      {
       "en": 33.43,
@@ -4231,22 +4231,13 @@
       "motivo": "va a lo que nombra la voz: PAPELES, MAR44, JJ44"
      },
      {
-      "en": 38.59,
+      "en": 38.39,
       "dura": 0.95,
-      "x": 10398,
-      "y": 702,
-      "escala": 0.723,
+      "x": 10593,
+      "y": 453,
+      "escala": 0.958,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: LOND, MAR44, V_QUITO"
-     },
-     {
-      "en": 41.59,
-      "dura": 0.95,
-      "x": 10398,
-      "y": 702,
-      "escala": 0.723,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: REG46, MAR44, LOND"
+      "motivo": "«la Royal Society… lo hizo miembro»: Londres y la vuelta a España, juntas"
      },
      {
       "en": 45.31,
@@ -4319,7 +4310,7 @@
        "peso": "pesado"
       },
       {
-       "en": 27.65,
+       "en": 27.55,
        "dura": 0.95,
        "ano": 1744,
        "peso": "pesado"
@@ -4331,13 +4322,7 @@
        "peso": "pesado"
       },
       {
-       "en": 38.59,
-       "dura": 0.95,
-       "ano": 1746,
-       "peso": "pesado"
-      },
-      {
-       "en": 41.59,
+       "en": 38.39,
        "dura": 0.95,
        "ano": 1746,
        "peso": "pesado"
@@ -5116,10 +5101,6 @@
       "atenua": [
        [
         24.13,
-        38.59
-       ],
-       [
-        45.31,
         68.26
        ],
        [
@@ -5183,7 +5164,7 @@
       "ref": "Q, P. 65",
       "atenua": [
        [
-        38.59,
+        38.39,
         96.81
        ]
       ]
@@ -5203,7 +5184,7 @@
       ],
       "atenua": [
        [
-        38.59,
+        38.39,
         96.81
        ]
       ]
@@ -5223,10 +5204,6 @@
       ],
       "atenua": [
        [
-        38.59,
-        41.59
-       ],
-       [
         45.31,
         69.22
        ]
@@ -5245,7 +5222,7 @@
       "rot": 2,
       "atenua": [
        [
-        38.59,
+        38.39,
         68.26
        ],
        [
@@ -5266,7 +5243,7 @@
       "rot": 1,
       "atenua": [
        [
-        38.59,
+        38.39,
         69.22
        ]
       ]
@@ -5286,7 +5263,7 @@
       "rot": -1,
       "atenua": [
        [
-        41.59,
+        45.31,
         68.26
        ]
       ]
@@ -14044,8 +14021,8 @@
       "en": 0.05,
       "dura": 2.4,
       "x": 600,
-      "y": 354,
-      "escala": 1.163,
+      "y": 372,
+      "escala": 1.119,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1707 a 1575: el salto se recorre",
       "viaje": -14,
@@ -14151,6 +14128,15 @@
       "escala": 0.6,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_JUICIO, JUECES, CICLO"
+     },
+     {
+      "en": 85.4,
+      "dura": 1.2,
+      "x": 315,
+      "y": 646,
+      "escala": 1.0,
+      "peso": "pesado",
+      "motivo": "«Entonces, el ciclo»: del tablero entero a la síntesis, junto a los corregidores y los jueces"
      }
     ],
     "cursor": {
@@ -14225,6 +14211,12 @@
       {
        "en": 82.5,
        "dura": 1.3,
+       "ano": 1565,
+       "peso": "pesado"
+      },
+      {
+       "en": 85.4,
+       "dura": 1.2,
        "ano": 1565,
        "peso": "pesado"
       }
@@ -15567,7 +15559,7 @@
       "id": "CORREG",
       "tipo": "ficha",
       "x": 600,
-      "y": 630,
+      "y": 664,
       "ancho": 400,
       "en": 2.2,
       "titulo": "LOS CORREGIDORES",
@@ -15972,7 +15964,7 @@
        ],
        [
         55.36,
-        95.53
+        85.4
        ]
       ]
      },
@@ -16007,7 +15999,7 @@
        ],
        [
         55.36,
-        95.53
+        85.4
        ]
       ]
      },
@@ -16257,6 +16249,10 @@
        [
         55.36,
         82.5
+       ],
+       [
+        85.4,
+        95.53
        ]
       ]
      },
@@ -16486,6 +16482,10 @@
            [
             82.5,
             83.8
+           ],
+           [
+            85.4,
+            86.6
            ]
           ]
          },
@@ -16562,7 +16562,13 @@
       "bando": "denuncio",
       "rot": -1.5,
       "ref": "Q, P. 77",
-      "alto": 297
+      "alto": 297,
+      "atenua": [
+       [
+        85.4,
+        95.53
+       ]
+      ]
      },
      {
       "id": "V_JUICIO",
@@ -16685,7 +16691,13 @@
          "peso": "natural"
         }
        ]
-      }
+      },
+      "atenua": [
+       [
+        85.4,
+        95.53
+       ]
+      ]
      },
      {
       "id": "JUECES",
@@ -16732,8 +16744,8 @@
      {
       "id": "CICLO",
       "tipo": "tira",
-      "x": 620,
-      "y": 950,
+      "x": 600,
+      "y": 960,
       "ancho": 430,
       "en": 85.6,
       "texto": [
@@ -16851,11 +16863,11 @@
      {
       "de": [
        248,
-       883
+       891
       ],
       "a": [
-       400,
-       774
+       377,
+       808
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -16871,11 +16883,11 @@
      {
       "de": [
        384,
-       615
+       639
       ],
       "a": [
        52,
-       593
+       600
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -16898,7 +16910,7 @@
       ],
       "a": [
        600,
-       518
+       552
       ],
       "en": 39.28
      }
@@ -18173,9 +18185,9 @@
      ]
     },
     "inicio": {
-     "x": 630,
-     "y": 790,
-     "escala": 0.6
+     "x": 315,
+     "y": 646,
+     "escala": 1.0
     },
     "tomas": [
      {
@@ -19807,7 +19819,7 @@
       "id": "CORREG",
       "tipo": "ficha",
       "x": 600,
-      "y": 630,
+      "y": 664,
       "ancho": 400,
       "en": -1,
       "titulo": "LOS CORREGIDORES",
@@ -19821,7 +19833,7 @@
       "alto": 239,
       "atenua": [
        [
-        0.0,
+        21.3,
         148.39
        ]
       ]
@@ -19884,7 +19896,7 @@
       ],
       "atenua": [
        [
-        -1,
+        21.3,
         148.39
        ]
       ]
@@ -19915,7 +19927,7 @@
       ],
       "atenua": [
        [
-        -1,
+        21.3,
         148.39
        ]
       ]
@@ -19947,7 +19959,7 @@
       },
       "atenua": [
        [
-        21.3,
+        -1,
         148.39
        ]
       ]
@@ -20033,7 +20045,7 @@
       "alto": 297,
       "atenua": [
        [
-        21.3,
+        -1,
         148.39
        ]
       ]
@@ -20065,7 +20077,7 @@
       },
       "atenua": [
        [
-        21.3,
+        -1,
         148.39
        ]
       ]
@@ -20127,8 +20139,8 @@
      {
       "id": "CICLO",
       "tipo": "tira",
-      "x": 620,
-      "y": 950,
+      "x": 600,
+      "y": 960,
       "ancho": 430,
       "en": -1,
       "texto": [
@@ -21916,11 +21928,11 @@
      {
       "de": [
        248,
-       883
+       891
       ],
       "a": [
-       400,
-       774
+       377,
+       808
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -21931,11 +21943,11 @@
      {
       "de": [
        384,
-       615
+       639
       ],
       "a": [
        52,
-       593
+       600
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -21975,7 +21987,7 @@
       ],
       "a": [
        600,
-       518
+       552
       ],
       "en": -1
      }
@@ -24902,9 +24914,9 @@
      {
       "en": 32.57,
       "dura": 0.95,
-      "x": 15296,
-      "y": 887,
-      "escala": 0.875,
+      "x": 15305,
+      "y": 888,
+      "escala": 0.873,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: FAVOR, AMAT"
      },
@@ -24956,22 +24968,13 @@
       "anticipa": 0.012
      },
      {
-      "en": 90.81,
+      "en": 91.46,
       "dura": 1.2,
-      "x": 16947,
-      "y": 660,
-      "escala": 0.773,
+      "x": 16517,
+      "y": 974,
+      "escala": 1.0,
       "peso": "pesado",
       "motivo": "«Madrid ya había aceptado relevar a Ulloa»: la orden llega a Amat"
-     },
-     {
-      "en": 95.25,
-      "dura": 0.95,
-      "x": 15941,
-      "y": 937,
-      "escala": 0.794,
-      "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ORDEN_T, RECREA6, PREMIO6"
      },
      {
       "en": 101.99,
@@ -25116,14 +25119,8 @@
        "peso": "solemne"
       },
       {
-       "en": 90.81,
+       "en": 91.46,
        "dura": 1.2,
-       "ano": 1760,
-       "peso": "pesado"
-      },
-      {
-       "en": 95.25,
-       "dura": 0.95,
        "ano": 1764,
        "peso": "pesado"
       },
@@ -26588,7 +26585,7 @@
       "id": "CORREG",
       "tipo": "ficha",
       "x": 600,
-      "y": 630,
+      "y": 664,
       "ancho": 400,
       "en": -1,
       "titulo": "LOS CORREGIDORES",
@@ -26908,8 +26905,8 @@
      {
       "id": "CICLO",
       "tipo": "tira",
-      "x": 620,
-      "y": 950,
+      "x": 600,
+      "y": 960,
       "ancho": 430,
       "en": -1,
       "texto": [
@@ -27562,7 +27559,7 @@
       "ancho": 420,
       "en": 33.32,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
-      "tam": 26,
+      "tam": 28,
       "filete": "#5e6b4e",
       "ref": "Q, P. 88",
       "atenua": [
@@ -27625,7 +27622,7 @@
       "atenua": [
        [
         72.91,
-        90.81
+        91.46
        ]
       ]
      },
@@ -27676,10 +27673,6 @@
       "atenua": [
        [
         61.39,
-        95.25
-       ],
-       [
-        101.99,
         165.1
        ]
       ]
@@ -27699,10 +27692,6 @@
       "atenua": [
        [
         72.91,
-        90.81
-       ],
-       [
-        101.99,
         111.51
        ],
        [
@@ -27724,7 +27713,7 @@
       "atenua": [
        [
         72.91,
-        90.81
+        91.46
        ],
        [
         101.99,
@@ -27751,10 +27740,6 @@
       "atenua": [
        [
         72.91,
-        95.25
-       ],
-       [
-        101.99,
         111.51
        ],
        [
@@ -27781,7 +27766,7 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14270,
+      "x": 14250,
       "y": 1210,
       "ancho": 600,
       "en": 73.66,
@@ -27795,7 +27780,7 @@
       "ref": "Q, P. 83 Y N. 54",
       "atenua": [
        [
-        90.81,
+        91.46,
         165.1
        ]
       ]
@@ -27814,7 +27799,7 @@
       "sale": 90.96,
       "atenua": [
        [
-        90.81,
+        91.46,
         165.1
        ]
       ]
@@ -28177,11 +28162,11 @@
      {
       "de": [
        248,
-       883
+       891
       ],
       "a": [
-       400,
-       774
+       377,
+       808
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -28192,11 +28177,11 @@
      {
       "de": [
        384,
-       615
+       639
       ],
       "a": [
        52,
-       593
+       600
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -28402,7 +28387,7 @@
       ],
       "a": [
        600,
-       518
+       552
       ],
       "en": -1
      }
@@ -29551,13 +29536,13 @@
     },
     "tomas": [
      {
-      "en": 8.63,
+      "en": 8.53,
       "dura": 0.95,
-      "x": 17115,
-      "y": 584,
-      "escala": 0.778,
+      "x": 17534,
+      "y": 430,
+      "escala": 1.0,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ARECHE, VISITADOR, CITA74"
+      "motivo": "«José Antonio de Areche, un visitador»: el personaje nuevo y lo que es"
      },
      {
       "en": 15.13,
@@ -29596,22 +29581,13 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUZCO, TRADICION, TUPAC"
      },
      {
-      "en": 53.84,
+      "en": 49.48,
       "dura": 1.0,
-      "x": 18600,
-      "y": 1189,
-      "escala": 0.946,
+      "x": 18660,
+      "y": 1365,
+      "escala": 1.0,
       "peso": "pesado",
-      "motivo": "«fue apresado y ejecutado»: a su foto, para que el sello se lea (28 px, §24.1)"
-     },
-     {
-      "en": 56.51,
-      "dura": 0.9,
-      "x": 18542,
-      "y": 991,
-      "escala": 0.744,
-      "peso": "pesado",
-      "motivo": "la fecha de la ejecución y su fuente, junto a su foto, el tiempo de leerla"
+      "motivo": "el párrafo de Túpac Amaru: la tradición, el sello de la ejecución y la fuente de su fecha, en un mismo cuadro"
      },
      {
       "en": 65.49,
@@ -29645,7 +29621,7 @@
      "ano": 1764,
      "mueve": [
       {
-       "en": 8.63,
+       "en": 8.53,
        "dura": 0.95,
        "ano": 1777,
        "peso": "pesado"
@@ -29675,15 +29651,9 @@
        "peso": "pesado"
       },
       {
-       "en": 53.84,
+       "en": 49.48,
        "dura": 1.0,
        "ano": 1780,
-       "peso": "pesado"
-      },
-      {
-       "en": 56.51,
-       "dura": 0.9,
-       "ano": 1781,
        "peso": "pesado"
       },
       {
@@ -31155,7 +31125,7 @@
       "id": "CORREG",
       "tipo": "ficha",
       "x": 600,
-      "y": 630,
+      "y": 664,
       "ancho": 400,
       "en": -1,
       "titulo": "LOS CORREGIDORES",
@@ -31475,8 +31445,8 @@
      {
       "id": "CICLO",
       "tipo": "tira",
-      "x": 620,
-      "y": 950,
+      "x": 600,
+      "y": 960,
       "ancho": 430,
       "en": -1,
       "texto": [
@@ -32027,7 +31997,7 @@
       "ancho": 420,
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
-      "tam": 26,
+      "tam": 28,
       "filete": "#5e6b4e",
       "ref": "Q, P. 88",
       "atenua": [
@@ -32063,7 +32033,7 @@
       ],
       "atenua": [
        [
-        8.63,
+        8.53,
         102.83
        ]
       ]
@@ -32126,7 +32096,7 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14270,
+      "x": 14250,
       "y": 1210,
       "ancho": 600,
       "en": -1,
@@ -32216,7 +32186,7 @@
       "atenua": [
        [
         -1,
-        8.63
+        8.53
        ],
        [
         21.51,
@@ -32315,10 +32285,6 @@
       "atenua": [
        [
         48.08,
-        56.51
-       ],
-       [
-        88.74,
         102.83
        ]
       ]
@@ -32341,10 +32307,6 @@
       "atenua": [
        [
         0.0,
-        8.63
-       ],
-       [
-        15.13,
         102.83
        ]
       ]
@@ -32364,7 +32326,7 @@
       "ref": "Q, P. 90",
       "atenua": [
        [
-        8.63,
+        8.53,
         102.83
        ]
       ]
@@ -32388,10 +32350,6 @@
       "atenua": [
        [
         0.0,
-        8.63
-       ],
-       [
-        15.13,
         102.83
        ]
       ]
@@ -32699,8 +32657,8 @@
       },
       "atenua": [
        [
-        53.84,
-        56.51
+        49.48,
+        88.74
        ]
       ]
      },
@@ -33273,11 +33231,11 @@
      {
       "de": [
        248,
-       883
+       891
       ],
       "a": [
-       400,
-       774
+       377,
+       808
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -33288,11 +33246,11 @@
      {
       "de": [
        384,
-       615
+       639
       ],
       "a": [
        52,
-       593
+       600
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -33458,7 +33416,7 @@
       ],
       "a": [
        600,
-       518
+       552
       ],
       "en": -1
      }
@@ -36178,7 +36136,7 @@
       "id": "CORREG",
       "tipo": "ficha",
       "x": 600,
-      "y": 630,
+      "y": 664,
       "ancho": 400,
       "en": -1,
       "titulo": "LOS CORREGIDORES",
@@ -36498,8 +36456,8 @@
      {
       "id": "CICLO",
       "tipo": "tira",
-      "x": 620,
-      "y": 950,
+      "x": 600,
+      "y": 960,
       "ancho": 430,
       "en": -1,
       "texto": [
@@ -37050,7 +37008,7 @@
       "ancho": 420,
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
-      "tam": 26,
+      "tam": 28,
       "filete": "#5e6b4e",
       "ref": "Q, P. 88",
       "atenua": [
@@ -37149,7 +37107,7 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14270,
+      "x": 14250,
       "y": 1210,
       "ancho": 600,
       "en": -1,
@@ -38540,11 +38498,11 @@
      {
       "de": [
        248,
-       883
+       891
       ],
       "a": [
-       400,
-       774
+       377,
+       808
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -38555,11 +38513,11 @@
      {
       "de": [
        384,
-       615
+       639
       ],
       "a": [
        52,
-       593
+       600
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -38725,7 +38683,7 @@
       ],
       "a": [
        600,
-       518
+       552
       ],
       "en": -1
      }
@@ -42486,7 +42444,7 @@
       "id": "CORREG",
       "tipo": "ficha",
       "x": 600,
-      "y": 630,
+      "y": 664,
       "ancho": 400,
       "en": -1,
       "titulo": "LOS CORREGIDORES",
@@ -42806,8 +42764,8 @@
      {
       "id": "CICLO",
       "tipo": "tira",
-      "x": 620,
-      "y": 950,
+      "x": 600,
+      "y": 960,
       "ancho": 430,
       "en": -1,
       "texto": [
@@ -43358,7 +43316,7 @@
       "ancho": 420,
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
-      "tam": 26,
+      "tam": 28,
       "filete": "#5e6b4e",
       "ref": "Q, P. 88",
       "atenua": [
@@ -43457,7 +43415,7 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14270,
+      "x": 14250,
       "y": 1210,
       "ancho": 600,
       "en": -1,
@@ -45487,11 +45445,11 @@
      {
       "de": [
        248,
-       883
+       891
       ],
       "a": [
-       400,
-       774
+       377,
+       808
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -45502,11 +45460,11 @@
      {
       "de": [
        384,
-       615
+       639
       ],
       "a": [
        52,
-       593
+       600
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -45672,7 +45630,7 @@
       ],
       "a": [
        600,
-       518
+       552
       ],
       "en": -1
      }
@@ -48431,7 +48389,7 @@
       "id": "CORREG",
       "tipo": "ficha",
       "x": 600,
-      "y": 630,
+      "y": 664,
       "ancho": 400,
       "en": -1,
       "titulo": "LOS CORREGIDORES",
@@ -48751,8 +48709,8 @@
      {
       "id": "CICLO",
       "tipo": "tira",
-      "x": 620,
-      "y": 950,
+      "x": 600,
+      "y": 960,
       "ancho": 430,
       "en": -1,
       "texto": [
@@ -49303,7 +49261,7 @@
       "ancho": 420,
       "en": -1,
       "texto": "PRIMERAS DECISIONES: A FAVOR DE ULLOA",
-      "tam": 26,
+      "tam": 28,
       "filete": "#5e6b4e",
       "ref": "Q, P. 88",
       "atenua": [
@@ -49402,7 +49360,7 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14270,
+      "x": 14250,
       "y": 1210,
       "ancho": 600,
       "en": -1,
@@ -51475,11 +51433,11 @@
      {
       "de": [
        248,
-       883
+       891
       ],
       "a": [
-       400,
-       774
+       377,
+       808
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -51490,11 +51448,11 @@
      {
       "de": [
        384,
-       615
+       639
       ],
       "a": [
        52,
-       593
+       600
       ],
       "tipo": "dinero",
       "texto": "SOBORNO AL JUEZ",
@@ -51702,7 +51660,7 @@
       ],
       "a": [
        600,
-       518
+       552
       ],
       "en": -1
      }
