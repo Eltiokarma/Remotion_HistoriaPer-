@@ -4054,6 +4054,32 @@
         "maquina": "contenedor de la nube de Claude (render completo de auditoría, 14 421 cuadros a escala 0,5, 6 tramos, concurrencia 3)"
       },
       "nota": "Solo auditoría: no se aplicó ningún cambio. Pendiente: aplicar la prioridad 1 (en animatic_construir.py, musica_construir.py y MezclaEscena.tsx; escenas.json se genera) y las decisiones [Gerson]."
+    },
+    {
+      "id": "p-prologo-arbitraje-p1-2026-12-08",
+      "fase": "e1",
+      "titulo": "Prólogo: aplicar la prioridad 1 del arbitraje (zona segura, s08, s09, música sin quena ni bombo, tema completo, tope de +5 dB, ducking)",
+      "entregable": "animatic_construir.py, musica_construir.py, MezclaEscena.tsx, Rotulos.tsx, esquema.ts, esquemaRotulos.ts, s07–s09-p6.mp3; render de revisión historia/out/prologo-p1.mp4 (fuera de git)",
+      "estado": "hecho",
+      "depende_de": [
+        "p-prologo-auditoria-paralela-2026-12-08"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": "2026-12-08"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/auditoria_2026-12-08/arbitraje_2026-12-08.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 896,
+        "maquina": "contenedor de la nube de Claude (14 601 cuadros a escala 0,5, 6 tramos, concurrencia 3)"
+      },
+      "nota": "Duración nueva: 8:06,7. Las pistas de s07–s09 son provisionales hasta que Gerson las escuche. Faltan las prioridades 2 y 3 y los puntos [Gerson]."
     }
   ]
 }

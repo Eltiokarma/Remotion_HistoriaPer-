@@ -253,3 +253,20 @@ Marca: **[V]** = el árbitro lo verificó; el resto lo toma de la auditoría ind
 3. Cambios 5 y 7: regenerar música; medir con el método de las auditorías.
 4. Cambios 11, 12, 14–17, 21–23 y los leves.
 5. Un solo render de revisión; las cinco auditorías se pasan solo sobre los puntos que cambiaron.
+
+## Estado de la revisión · prioridad 1 aplicada (2026-12-08, orquestador)
+
+Render de revisión: `historia/out/prologo-p1.mp4` (fuera de git), 14 601 cuadros = 8:06,7, 896 s en 6 tramos (escala 0,5, concurrencia 3). Medición de audio: la mezcla del render menos la voz, alineada a la muestra (48 kHz) y con su ganancia ajustada por mínimos cuadrados; vale donde la ganancia sale ≈ 1 (s01–s03, s05, s08–s10).
+
+| # | Hecho | Cómo quedó (medido u observado) |
+|---|---|---|
+| 1 | Ancla nueva `abajo` en `esquemaRotulos.ts` y `Rotulos.tsx`; `a_carriles()` ancla la franja en y 996 | Observado en stills de 1080p a 0:06, 1:35, 2:10, 3:35 y 7:36: las cajas terminan en y ≈ 995 y el texto queda por encima de 984 |
+| 2 | s08: placas a una sola altura (tope en y 740), repartidas de 96 a 1824 por su ancho medido; «+ SU CIFRA» en y 870; botín en y 940; hilos a y 392; `ROJO_CLARO` con nombre | Still de 1080p a 6:57: ninguna pieza pisa a otra; huecos de ≈ 28 px; la caja de la X llega a x ≈ 1832, con el texto dentro de 1824. La línea 1 va a 20 px y no a 22–24: a 22 px las cinco placas suman 1670 de 1728 px. La línea 2 sigue en 26 px (nivel 3 de Gerson). La X dice «ESTADO CAPTURADO / X · 1990–2000» (`mapa-serie.md`) en lugar de «HASTA 2000 / X · ESTADO CAPTURADO» |
+| 3 | s09: mercurio x 640 → 740; plata x 1000 → 1080, con su etiqueta a la derecha de las barras. El texto «LA ÚNICA MINA IMPORTANTE DE AMÉRICA» no se acorta: es la cautela del libro | Still a 7:44: «SIRVE PARA REFINAR LA PLATA» completo; la etiqueta del mercurio empieza en x ≈ 160 |
+| 4 | `musica_construir.py`: s07 = `s00-tajadas` + `s06-la-deuda`; s08 = `s04-tres-velocidades`; s09 = `s06-puente` (recortes del Prólogo cuyos prompts excluyen quena y bombo; `s03-pais-nuevo` se descartó porque trae bombo y charango) | Provisional: los WAV de `ep1-tension_v2` y `ep1-respiro_v1` no están en la sesión (Mu11). La elección final se hace de oído: **[Gerson] 3** |
+| 5 | s10: `cola_s` 6,5 → 12,5; la música se funde en `fin_musica`; `duck_db` −8 declarado como excepción `ducking` | Últimos 8 s del video: −21,8 / −20,8 / −20,4 / −19,7 / −24,7 / −22,6 / −27,9 / −39,6 dB: el acorde suena y se funde. Captura a 8:04: la tarjeta, completa |
+| 6 | `MezclaEscena.tsx`: la música no pasa de +5 dB sobre su nivel bajo la voz fuera de `respiros_libres` (nuevo en `esquema.ts`); `SUELTA_S` 1,1 → 1,5 s. Solo afecta a la mezcla `motor` (000 y 001); los Ep. 1–3 usan `pista` | Subida de la música en la cola sobre su nivel bajo la voz: s01 +4,4, s02 +1,4, s03 +6,0, s05 +5,9, s08 +8,1 dB. El tope limita la ganancia; lo que pasa de 5 dB en s03, s05 y s08 lo sube la propia pista (las capas de `tres-velocidades` entran al final de s08) |
+| 7 | `duck_db` −20 en s00–s09 (rango del canal; ya no hay aviso), con el nivel compensado para no cambiar lo que se oye bajo la voz. s04–s09 calculados para 22 dB bajo la voz con ebur128 sobre cada pista y su voz | Brecha voz − música bajo la voz: s01 24,0 · s02 24,4 · s03 24,9 · s05 23,9 · s08 22,7 · s09 24,9 dB. s00, s04, s06 y s07: la resta no sale limpia (ganancia 0,71–0,94), sin medir. El silencio de s07 sigue en −80 dB |
+
+`npm run typecheck`, `npm run reglas` (179 archivos) y `npm run validar -- 001-el-hombre` sin errores; solo avisos de beats que la Mesa no usa y los dos `[VERIFICAR]` de licencias.
+Pendiente: prioridades 2 y 3, los puntos **[Gerson]** y una escucha de las pistas nuevas de s07–s09.
