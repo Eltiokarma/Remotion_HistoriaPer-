@@ -307,7 +307,7 @@ cua.pop("etiqueta")
 cua.update(x=985, y=735, w=220)     # H3: sale del mapa (tapaba Lima y Huancavelica)
 qui.remove(orden)
 qui += [Tx(["MEDIR LA FORMA DE LA TIERRA", "CON CIENTÍFICOS FRANCESES"], X_JUAN + 158 - 316, 770, t_medir, 32, w=700, respaldoAlfa=0.86, sale=round(t_orden - 0.2, 2)),
-        Tx(["ORDEN APARTE:", "INFORMAR AL REY SOBRE", "LOS LUGARES Y SU GENTE"], X_JUAN + 158 - 280, 915, t_orden, 32, color="tinta", w=560, alinea="derecha", respaldo=False, halo="#f1e8d2")]
+        Tx(["ORDEN APARTE:", "INFORMAR AL REY SOBRE", "LOS LUGARES Y SU GENTE"], X_JUAN + 158 - 280, 915, t_orden, 32, w=560, alinea="derecha", respaldoAlfa=0.86)]   # con cartela: sin ella, tinta sobre el paisaje daba 2,2:1 (auditoría tipográfica 2026-12-08)
 # el mapa (H3, Gerson 2026-12-05b): el mismo mapa ilustrado, ahora en un encuadre donde caben QUITO, LIMA y HUANCAVELICA para comparar las distancias, y sin el pie de la atribución
 # (va a fuentes.md). El cuadro es la hoja entera (3312 × 2480 px, equirrectangular −92…−53° y 4,25…−25°) a K px por px de la hoja.
 K = 0.62
@@ -427,7 +427,7 @@ S.hito("h-venta-1633", "desde mil seiscientos treinta y tres", barra=7.0)
 rem = [c for c in EP.lugar("s02", 0) if c["tipo"] != "regla" and "GUERRAS" not in json.dumps(c, ensure_ascii=False)]
 cambia(rem, "medallon-silueta-rey", src=RT + "medallon-felipe-iv.png", w=250, x=480, y=360, en=round(S.A("en el reinado de Felipe Cuarto"), 2), etiqueta=etq(["FELIPE IV", "REY DE ESPAÑA · 1621-1665"], S.A("en el reinado de Felipe Cuarto") + 0.4))
 rem = a_figura(rem, "comprador-a-toma-folio", "comprador-1633", 730, 432, x=1523, semilla=1, cps=8, bucle=False)     # §25.3: el criollo rico paga por el cargo (una vez)
-cambia(rem, "CARGO VENAL", x=1100, y=930, w=1000)
+cambia(rem, "CARGO VENAL", x=1100, y=930, w=1000, respaldo=True, respaldoAlfa=0.86)   # es una definición: con cartela, que las vetas no crucen las letras (auditoría tipográfica 2026-12-08)
 # composición: B (Gerson, 2026-12-05): Felipe IV → los cargos → los criollos ricos, con pasos iguales (x 480 · 1000 · 1520; y 360 · 440 · 514 de centro) y cada placa centrada bajo su pieza, dentro de x 96–1824;
 # «cargo venal» un poco a la derecha (borde izquierdo en el tercio 640) y la guerra, abajo a la izquierda, con su rótulo debajo (Gerson, 2026-12-05).
 _f = [c for c in rem if "obj-09-folio-sencillo" in c.get("src", "")]

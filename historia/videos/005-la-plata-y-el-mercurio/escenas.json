@@ -4957,11 +4957,11 @@
          "w": 560,
          "en": 17.11,
          "size": 34,
-         "color": "tinta",
+         "color": "papel",
          "fuente": "imprenta",
-         "respaldo": false,
+         "respaldo": true,
          "alinea": "derecha",
-         "halo": "#f1e8d2"
+         "respaldoAlfa": 0.86
         },
         {
          "tipo": "flecha",
@@ -8190,13 +8190,15 @@
           "CARGO VENAL:",
           "UN CARGO QUE SE PAGABA PARA OBTENERLO"
          ],
-         "x": 1100,
+         "x": 1140,
          "y": 930,
-         "w": 1000,
+         "w": 870,
          "en": 23.69,
          "size": 34,
          "color": "#f3d58a",
-         "fuente": "imprenta"
+         "fuente": "imprenta",
+         "respaldo": true,
+         "respaldoAlfa": 0.86
         },
         {
          "tipo": "imagen",
