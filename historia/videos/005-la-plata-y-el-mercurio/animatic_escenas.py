@@ -1141,16 +1141,21 @@ gasto, tres, diez, seis = A("La primera es el gasto"), A("Eran unos tres millone
 segunda, plata, cuarenta = A("La segunda es mucho más grande"), A("a partir de la plata"), A("unos cuarenta y ocho millones")
 cuatro, cien, nosondos = A("los mismos dos millones equivalían"), A("cuatro de cada cien"), A("No son dos resultados")
 mismos, otras = A("son los mismos dos millones"), A("Las otras décadas del episodio")
+sumo, elpbi = A("lo desviado sumó"), A("el PBI")       # revisión de Karma (2026-12-08): la regla entra con «lo desviado sumó»; el PBI, con el cambio de vara
 pisos = [("I · EL PREMIO DEL VIRREY", A("el premio del virrey")), ("II · LO QUE SACABAN LOS CARGOS", A("lo que sacaban los cargos")),
          ("III · LAS DEUDAS SIN COBRAR", A("las deudas sin cobrar")), ("IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO", A("los impuestos perdidos"))]
 FONDO9 = {"tipo": "imagen", "src": G3 + "fondo-mesa-expediente.png", "x": 960, "y": 540, "w": 2040, "en": 0, "id": "fondo", "sombra": False, "entra": "corte",
           "apaga": [{"en": 0, "nivel": 0.5, "dura": 0.01}], "ajuste": {"brillo": 1.0, "contraste": 0.97, "saturacion": 0.86, "tono": -4, "sepia": 0.14}}
-VARAS = {"tipo": "varas", "x": 960, "y": 540, "w": 1920, "h": 1080, "en": round(dec + 0.3, 2), "entra": "aparece", "dura": 0.6, "sombra": False, "sale": round(otras - 0.4, 2),
-         "datos": {"base": BASE9, "tope": TOPE9, "xRegla": XR9, "xFin": XP9 + ANCHO9 + 10, "maxRaya": 48,
-                   "escalas": [{"en": 0, "px": S_A}, {"en": round(segunda + 0.5, 2), "dura": 2.2, "px": S_B}],
-                   "columnas": [{"x": XG9, "ancho": ANCHO9, "valor": GASTO, "color": "#8a6a3e", "en": round(gasto, 2), "icono": {"src": H8 + "arca-caja-real.png", "w": 96}},
-                                {"x": XD9, "ancho": ANCHO9, "valor": COSTO, "color": "#7b2d18", "en": round(dosm, 2), "icono": {"src": H8 + "pila-pesos-plata.png", "w": 84}},
-                                {"x": XP9, "ancho": ANCHO9, "valor": PBI, "color": "#4f5a42", "en": round(plata + 0.6, 2), "dura": 1.4}],
+VARAS = {"tipo": "varas", "x": 960, "y": 540, "w": 1920, "h": 1080, "en": round(sumo, 2), "entra": "aparece", "dura": 0.6, "sombra": False, "sale": round(otras - 0.4, 2),
+         "datos": {"base": BASE9, "tope": TOPE9, "xRegla": XR9, "xFin": XP9 + ANCHO9 + 10, "maxRaya": 48, "unidad": ["MILLONES", "DE PESOS", "AL AÑO"],
+                   "escalas": [{"en": 0, "px": S_A}, {"en": round(segunda + 0.3, 2), "dura": 2.2, "px": S_B}],
+                   "columnas": [{"x": XG9, "ancho": ANCHO9, "valor": GASTO, "color": "#8a6a3e", "en": round(gasto, 2), "icono": {"src": H8 + "arca-caja-real.png", "w": 96},
+                                 "etiquetas": [{"texto": ["GASTO · 3,4"], "en": round(tres, 2)}]},
+                                {"x": XD9, "ancho": ANCHO9, "valor": COSTO, "color": "#7b2d18", "en": round(dosm, 2), "icono": {"src": H8 + "pila-pesos-plata.png", "w": 84},
+                                 "etiquetas": [{"texto": ["DESVIADO · 2,0"], "en": round(dosm + 0.5, 2)}]},
+                                {"x": XP9, "ancho": ANCHO9, "valor": PBI, "color": "#4f5a42", "en": round(segunda + 0.8, 2), "dura": 2.0,
+                                 # primero el concepto, con su palabra; después la cifra
+                                 "etiquetas": [{"texto": ["PBI:", "LO PRODUCIDO"], "en": round(elpbi, 2), "sale": round(cuarenta, 2)}, {"texto": ["PBI · 48"], "en": round(cuarenta + 0.3, 2)}]}],   # sube mientras la regla se aprieta (antes quedaban 6 s con la escala nueva y sin PBI)
                    # «por cada diez pesos… casi seis»: el gasto en diez partes y sus rayas, punteadas, sobre lo desviado (las monedas de 18:26 hechas regla)
                    "partes": {"col": 0, "n": 10, "en": round(diez, 2), "sobre": 1, "hasta": 6, "enSobre": round(seis, 2), "sale": round(segunda + 0.3, 2)},
                    # «a partir de la plata»: el PBI es la plata × 10 (supuesto de Quiroz, Q, p. 125, nota a)
@@ -1160,28 +1165,25 @@ VARAS = {"tipo": "varas", "x": 960, "y": 540, "w": 1920, "h": 1080, "en": round(
 cap9 = [FONDO9,
         Tx("LO DESVIADO, EN CUATRO PISOS", 960, 200, suma + 0.2, 46, color="papel", fuente="imprenta", w=1400, sale=dec - 0.3)]
 # hoja 4: cada piso entra con su palabra (antes la lista de los cuatro entraba entera de golpe mientras la voz los nombraba durante 8 s)
-cap9 += [Tx(txt, 960, 310 + 76 * i, en, 26, color="papel", fuente="imprenta", w=1400, sale=dec - 0.3) for i, (txt, en) in enumerate(pisos)]
-cap9 += [Tx("«PROVISIONALMENTE», «DE MODO CONSERVADOR»: CALCULADO POR LO BAJO · Q, P. 122", 960, 640, adv + 0.6, 26, color="#f3d58a", fuente="mono", w=1500, sale=dec - 0.3),
+cap9 += [Tx(txt, 960, 310 + 76 * i, en, 26, color="papel", fuente="imprenta", w=1400, sale=sumo - 0.2) for i, (txt, en) in enumerate(pisos)]   # se quedan hasta que entra la regla: no hay pantalla vacía
+cap9 += [Tx("«PROVISIONALMENTE», «DE MODO CONSERVADOR»: CALCULADO POR LO BAJO · Q, P. 122", 960, 640, adv + 0.6, 26, color="#f3d58a", fuente="mono", w=1500, sale=sumo - 0.2),
          VARAS,
-         Tx("1750-1759 · LLEGA ULLOA", (574 + 1017) / 2, 190, dec + 0.4, 26, color="papel", fuente="imprenta", w=1017 - 574, alinea="derecha",   # bordes de la caja = el izquierdo de «GASTO» y el derecho de «DESVIADO»
-         ref="Q, CUADRO 1.2, P. 125", sale=otras - 0.4),
-         Tx(["CADA RAYA:", "UN MILLÓN DE", "PESOS AL AÑO"], XR9 - 150, BASE9 + 71, dec + 0.8, 26, color="ocre", fuente="mono", w=300, alinea="derecha", sale=otras - 0.4),   # bajo los números de la regla, alineada con ellos (arriba tapaba el arca)
-         Tx("DESVIADO · 2,0", eje(XD9), BASE9 + 36, dosm + 0.5, 26, color="papel", fuente="libro", w=224, sale=otras - 0.4),
+         # la década entra con su palabra en el lugar del título de los pisos y, cuando entra la regla, se desliza a su sitio: bordes de la caja = el
+         # izquierdo de «GASTO» (574) y el derecho de «DESVIADO» (1017)
+         Tx("1750-1759 · LLEGA ULLOA", 960, 200, dec + 0.4, 26, color="papel", fuente="imprenta", w=1017 - 574, ref="Q, CUADRO 1.2, P. 125", sale=otras - 0.4,
+            mueve=[{"en": round(sumo, 2), "dura": 1.0, "x": (574 + 1017) / 2, "y": 190, "peso": "natural"}]),
          # hoja 6: las veinte siluetas dicen cuánto vale cada una (antes eran 20 por 10 000, sin unidad)
-         {"tipo": "siluetas", "x": XT9 + WT9 / 2, "y": 600, "w": WT9, "h": 70, "n": 20, "en": cuen + 1.0, "color": "#cdb58a", "sale": gasto - 0.2},
-         der(["SUELDO DE UN AÑO DE 10 000 TRABAJADORES", "LIBRES DE LA MINA · CADA FIGURA, 500 · CUENTA NUESTRA"], 700, cuen + 1.4, 26, color="papel", fuente="mono", ref="Q, P. 85", sale=gasto - 0.2),
+         {"tipo": "siluetas", "x": XT9 + WT9 / 2, "y": 560, "w": WT9, "h": 110, "n": 20, "en": cuen + 1.0, "color": "#cdb58a", "sale": gasto + 1.0},
+         der(["LO QUE COBRABAN EN UN AÑO", "10 000 TRABAJADORES", "DE LA MINA"], 690, cuen + 1.4, 34, color="papel", fuente="libro", ref="CADA FIGURA, 500 · CUENTA NUESTRA · Q, P. 85", sale=gasto + 1.0),
          # (hoja 6: sin la cartela «¿MUCHO O POCO? DEPENDE DE CONTRA QUÉ SE MIDA», que era la frase de la voz)
-         Tx("GASTO · 3,4", eje(XG9), BASE9 + 36, tres, 26, color="papel", fuente="libro", w=224, sale=otras - 0.4),
-         Tx("PBI · 48", eje(XP9), BASE9 + 36, cuarenta, 26, color="papel", fuente="libro", w=224, sale=otras - 0.4),
-         Tx("TODO LO PRODUCIDO", eje(XP9), BASE9 + 170, cuarenta + 0.2, 26, color="ocre", fuente="mono", w=340, sale=otras - 0.4),
          # el tercio derecho: las dos lecturas de lo desviado, en paralelo y con el mismo cuerpo (hoja 3: antes el 59 % estaba sobre el gasto).
          # Dos piezas por lectura: la cifra exacta va en el encabezado; «aparte de esos diez» y «cabe 24 veces» ya los dicen las rayas y las copias
-         der("CONTRA EL GASTO: 59 %", 290, seis + 0.6, 26, color="ocre", fuente="imprenta", sale=otras - 0.4),
-         der("CASI 6 DE CADA 10", 396, seis + 0.6, 46, color="papel", fuente="titulo", sale=otras - 0.4),
-         der(["PBI ≈ LA PLATA × 10", "SUPUESTO DE QUIROZ"], 566, plata + 1.0, 26, color="ocre", fuente="mono", ref="Q, P. 125, NOTA A", sale=cuatro),
-         der("CONTRA EL PBI: 4 %", 520, cien, 26, color="ocre", fuente="imprenta", sale=otras - 0.4),
-         der("4 DE CADA 100", 616, cien, 46, color="papel", fuente="titulo", sale=otras - 0.4),
-         der(["LOS MISMOS 2 MILLONES,", "DOS VARAS DE MEDIR"], 766, mismos, 34, color="#f3d58a", fuente="libro", sale=otras - 0.4),
+         # revisión de Karma: una pieza por lectura, con la cifra exacta (la voz dice «casi seis de cada diez» y «cuatro de cada cien»;
+         # el «casi 6» se ve en la columna); sin los encabezados «contra…»
+         der("59 % DEL GASTO", 330, seis + 0.6, 46, color="papel", fuente="titulo", sale=otras - 0.4),
+         der(["PBI ≈ LA PLATA × 10", "SUPUESTO DE QUIROZ"], 520, plata + 1.0, 26, color="ocre", fuente="mono", ref="Q, P. 125, NOTA A", sale=cuatro),
+         der("4 % DEL PBI", 500, cien, 46, color="papel", fuente="titulo", sale=otras - 0.4),
+         der(["LOS MISMOS 2 MILLONES,", "DOS VARAS DE MEDIR"], 680, mismos, 34, color="#f3d58a", fuente="libro", sale=otras - 0.4),
          ]
 # las siete décadas del episodio: la barra es el % del gasto; abajo, el % del PBI; las dos de Ulloa, en ocre claro (el rojo es del corrector y la culpa)
 X0, PASO9, BASEB = 330, 210, 690
@@ -1208,7 +1210,8 @@ S.ventana("V_CUENTA", 1806, 0, "LA CUENTA · 1750-1819", cap9, "Primero suma lo 
 abajo_v(S, "V_CUENTA", 1806, "LA CUENTA DE QUIROZ", [I_QUIROZ])                          # Q, cuadro 1.2, p. 125 (1750-1819)
 S.olvida([1781, 1784], 0.0)          # la ejecución y las intendencias no se explican en la cuenta: años sueltos
 # nota 39: el cierre ya no repite «entre tres y seis»: dice «más de la mitad», y se escriben las dos décadas de Ulloa
-S.pz("RESUMEN9", "tira", 1806, 0, YC + 420, 760, "más de la mitad del gasto", en=round(fin9 + 0.9, 2), motivo="sin voz: al volver al corcho, en la cola, la imagen que junta lo dicho", texto=["EN LOS AÑOS DE ULLOA: MÁS DE LA MITAD DEL GASTO", "1750-59 · 59 %     1760-69 · 55 %"],
+# revisión de Karma: la tira, con el borde izquierdo de la foto (la foto se corre +120 y mide 760; la tira mide 1022) y 40 px más de aire
+S.pz("RESUMEN9", "tira", 1806, 251, YC + 460, 760, "más de la mitad del gasto", en=round(fin9 + 0.9, 2), motivo="sin voz: al volver al corcho, en la cola, la imagen que junta lo dicho", texto=["EN LOS AÑOS DE ULLOA: MÁS DE LA MITAD DEL GASTO", "1750-59 · 59 %     1760-69 · 55 %"],
      sub="CÁLCULO «PROVISIONAL» Y «CONSERVADOR» · Q, CUADRO 1.2, P. 125", tam=28, filete="#b3261e")
 S.rotulos = []
 S.cierra()

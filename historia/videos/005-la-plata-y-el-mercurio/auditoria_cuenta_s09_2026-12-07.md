@@ -297,3 +297,13 @@ Karma aprobó la propuesta y pidió integrarla. Quedó en el episodio con la cap
 
 **Comprobado:** `npm run validar` sin errores, `tsc` y `npm run reglas` limpios, `composicion_comprueba.py` sin avisos de alineación
 en lo nuevo, cuadros mirados uno por uno. **Sin render completo** (CLAUDE §14) y **sin revisión de Gerson** todavía.
+
+## Ronda de Karma (2026-12-08): cinco correcciones
+
+1. **17:51–17:57, pantalla casi vacía.** Los cuatro pisos y la cautela se quedan hasta «lo desviado sumó», y el gráfico entra en ese mismo momento. No quedan huecos de más de 1 s (el único es el cambio de hoja hacia las décadas).
+2. **18:54, demasiado texto.** Se sacaron los «contra…» y el «CADA RAYA». Los rótulos de las columnas (GASTO, DESVIADO, PBI) los dibuja ahora `DosVaras` bajo la base, como los números de un eje, y el texto encendido queda en cuatro piezas o menos.
+3. **18:33–18:36, el PBI no estaba.** La columna del PBI entra con el cambio de vara (segunda + 0,8 s). Primero se lee «PBI: LO PRODUCIDO» y después «PBI · 48».
+4. **Siluetas (18:03–18:12).** Van a 34 px, en tres renglones, y se quedan hasta 1 s después de que entra el gasto.
+5. **Cierre en el corcho.** La tira RESUMEN9 baja 40 px (YC + 460) y queda alineada al borde izquierdo de la foto.
+
+`composicion_comprueba --solo s09 --todo` todavía avisa en 11–26 s (los pisos, que son una lista agrupada) y en 106–110 s («casi alineadas» en el corcho, 214 vs 240), que son de antes. V_CUENTA se volvió a aplanar y salió idéntica a la de R2, así que no se subió nada.

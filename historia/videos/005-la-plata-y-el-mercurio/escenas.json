@@ -40915,9 +40915,9 @@
      {
       "en": 103.84,
       "dura": 1.3,
-      "x": 21833,
-      "y": 1671,
-      "escala": 1.182,
+      "x": 21958,
+      "y": 1689,
+      "escala": 1.07,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTA, RESUMEN9, CUENTA"
      }
@@ -44449,7 +44449,7 @@
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
-         "sale": 18.779999999999998,
+         "sale": 25.36,
          "respaldoAlfa": 0.86
         },
         {
@@ -44463,7 +44463,7 @@
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
-         "sale": 18.779999999999998,
+         "sale": 25.36,
          "respaldoAlfa": 0.86
         },
         {
@@ -44477,7 +44477,7 @@
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
-         "sale": 18.779999999999998,
+         "sale": 25.36,
          "respaldoAlfa": 0.86
         },
         {
@@ -44491,7 +44491,7 @@
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
-         "sale": 18.779999999999998,
+         "sale": 25.36,
          "respaldoAlfa": 0.86
         },
         {
@@ -44505,7 +44505,7 @@
          "color": "#f3d58a",
          "fuente": "mono",
          "respaldo": true,
-         "sale": 18.779999999999998,
+         "sale": 25.36,
          "ref": "Q, P. 122",
          "clase": "cita",
          "refTam": 13,
@@ -44517,7 +44517,7 @@
          "y": 540,
          "w": 1920,
          "h": 1080,
-         "en": 19.38,
+         "en": 25.56,
          "entra": "aparece",
          "dura": 0.6,
          "sombra": false,
@@ -44528,13 +44528,18 @@
           "xRegla": 530,
           "xFin": 1250,
           "maxRaya": 48,
+          "unidad": [
+           "MILLONES",
+           "DE PESOS",
+           "AL AÑO"
+          ],
           "escalas": [
            {
             "en": 0,
             "px": 125
            },
            {
-            "en": 60.86,
+            "en": 60.66,
             "dura": 2.2,
             "px": 14.17
            }
@@ -44549,7 +44554,15 @@
             "icono": {
              "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/arca-caja-real.png",
              "w": 96
-            }
+            },
+            "etiquetas": [
+             {
+              "texto": [
+               "GASTO · 3,4"
+              ],
+              "en": 48.56
+             }
+            ]
            },
            {
             "x": 820,
@@ -44560,15 +44573,39 @@
             "icono": {
              "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/v8/pila-pesos-plata.png",
              "w": 84
-            }
+            },
+            "etiquetas": [
+             {
+              "texto": [
+               "DESVIADO · 2,0"
+              ],
+              "en": 28.16
+             }
+            ]
            },
            {
             "x": 1070,
             "ancho": 170,
             "valor": 48.0,
             "color": "#4f5a42",
-            "en": 67.72,
-            "dura": 1.4
+            "en": 61.16,
+            "dura": 2.0,
+            "etiquetas": [
+             {
+              "texto": [
+               "PBI:",
+               "LO PRODUCIDO"
+              ],
+              "en": 62.12,
+              "sale": 69.36
+             },
+             {
+              "texto": [
+               "PBI · 48"
+              ],
+              "en": 69.66
+             }
+            ]
            }
           ],
           "partes": {
@@ -44607,155 +44644,68 @@
         {
          "tipo": "texto",
          "texto": "1750-1759 · LLEGA ULLOA",
-         "x": 795.5,
-         "y": 214,
-         "w": 443,
+         "x": 960,
+         "y": 200,
+         "w": 379,
          "en": 19.48,
          "size": 26,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
-         "alinea": "derecha",
          "ref": "Q, CUADRO 1.2, P. 125",
          "sale": 89.38,
+         "mueve": [
+          {
+           "en": 25.56,
+           "dura": 1.0,
+           "x": 795.5,
+           "y": 190,
+           "peso": "natural"
+          }
+         ],
          "clase": "fecha",
          "refTam": 13,
          "respaldoAlfa": 0.86,
          "desde": "izq"
         },
         {
-         "tipo": "texto",
-         "texto": [
-          "CADA RAYA:",
-          "UN MILLÓN DE",
-          "PESOS AL AÑO"
-         ],
-         "x": 380,
-         "y": 911,
-         "w": 300,
-         "en": 19.88,
-         "size": 26,
-         "color": "#cbb488",
-         "fuente": "mono",
-         "respaldo": true,
-         "alinea": "derecha",
-         "sale": 89.38,
-         "clase": "fuente",
-         "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "DESVIADO · 2,0",
-         "x": 905.0,
-         "y": 876,
-         "w": 224,
-         "en": 28.16,
-         "size": 26,
-         "color": "papel",
-         "fuente": "libro",
-         "respaldo": true,
-         "sale": 89.38,
-         "clase": "cifra",
-         "respaldoAlfa": 0.86
-        },
-        {
          "tipo": "siluetas",
          "x": 1530.0,
-         "y": 600,
+         "y": 560,
          "w": 580,
-         "h": 70,
+         "h": 110,
          "n": 20,
          "en": 31.24,
          "color": "#cdb58a",
-         "sale": 43.58
+         "sale": 44.78
         },
         {
          "tipo": "texto",
          "texto": [
-          "SUELDO DE UN AÑO DE 10 000 TRABAJADORES",
-          "LIBRES DE LA MINA · CADA FIGURA, 500 · CUENTA NUESTRA"
+          "LO QUE COBRABAN EN UN AÑO",
+          "10 000 TRABAJADORES",
+          "DE LA MINA"
          ],
          "x": 1530.0,
-         "y": 700,
+         "y": 690,
          "w": 580,
          "en": 31.64,
-         "size": 26,
-         "color": "papel",
-         "fuente": "mono",
-         "respaldo": true,
-         "alinea": "izquierda",
-         "ref": "Q, P. 85",
-         "sale": 43.58,
-         "clase": "fuente",
-         "refTam": 13,
-         "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "GASTO · 3,4",
-         "x": 665.0,
-         "y": 876,
-         "w": 183,
-         "en": 48.56,
-         "size": 26,
+         "size": 34,
          "color": "papel",
          "fuente": "libro",
          "respaldo": true,
-         "sale": 89.38,
-         "clase": "cifra",
-         "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "PBI · 48",
-         "x": 1155.0,
-         "y": 876,
-         "w": 129,
-         "en": 69.36,
-         "size": 26,
-         "color": "papel",
-         "fuente": "libro",
-         "respaldo": true,
-         "sale": 89.38,
-         "clase": "cifra",
-         "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "TODO LO PRODUCIDO",
-         "x": 1155.0,
-         "y": 1010,
-         "w": 340,
-         "en": 69.56,
-         "size": 26,
-         "color": "#cbb488",
-         "fuente": "mono",
-         "respaldo": true,
-         "sale": 89.38,
-         "clase": "fuente",
-         "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "CONTRA EL GASTO: 59 %",
-         "x": 1530.0,
-         "y": 290,
-         "w": 580,
-         "en": 55.12,
-         "size": 26,
-         "color": "#cbb488",
-         "fuente": "imprenta",
-         "respaldo": true,
          "alinea": "izquierda",
-         "sale": 89.38,
+         "ref": "CADA FIGURA, 500 · CUENTA NUESTRA · Q, P. 85",
+         "sale": 44.78,
          "clase": "cifra",
+         "refTam": 17.0,
          "respaldoAlfa": 0.86
         },
         {
          "tipo": "texto",
-         "texto": "CASI 6 DE CADA 10",
+         "texto": "59 % DEL GASTO",
          "x": 1530.0,
-         "y": 396,
+         "y": 330,
          "w": 580,
          "en": 55.12,
          "size": 46,
@@ -44774,7 +44724,7 @@
           "SUPUESTO DE QUIROZ"
          ],
          "x": 1530.0,
-         "y": 566,
+         "y": 520,
          "w": 580,
          "en": 68.12,
          "size": 26,
@@ -44790,25 +44740,9 @@
         },
         {
          "tipo": "texto",
-         "texto": "CONTRA EL PBI: 4 %",
+         "texto": "4 % DEL PBI",
          "x": 1530.0,
-         "y": 520,
-         "w": 580,
-         "en": 75.69,
-         "size": 26,
-         "color": "#cbb488",
-         "fuente": "imprenta",
-         "respaldo": true,
-         "alinea": "izquierda",
-         "sale": 89.38,
-         "clase": "cifra",
-         "respaldoAlfa": 0.86
-        },
-        {
-         "tipo": "texto",
-         "texto": "4 DE CADA 100",
-         "x": 1530.0,
-         "y": 616,
+         "y": 500,
          "w": 580,
          "en": 75.69,
          "size": 46,
@@ -44827,7 +44761,7 @@
           "DOS VARAS DE MEDIR"
          ],
          "x": 1530.0,
-         "y": 766,
+         "y": 680,
          "w": 580,
          "en": 80.78,
          "size": 34,
@@ -45341,8 +45275,8 @@
      {
       "id": "RESUMEN9",
       "tipo": "tira",
-      "x": 21990,
-      "y": 1980,
+      "x": 22241,
+      "y": 2020,
       "ancho": 760,
       "en": 104.44,
       "texto": [
@@ -46641,9 +46575,9 @@
      ]
     },
     "inicio": {
-     "x": 21833,
-     "y": 1671,
-     "escala": 1.182
+     "x": 21958,
+     "y": 1689,
+     "escala": 1.07
     },
     "tomas": [
      {
@@ -50436,8 +50370,8 @@
      {
       "id": "RESUMEN9",
       "tipo": "tira",
-      "x": 21990,
-      "y": 1980,
+      "x": 22241,
+      "y": 2020,
       "ancho": 760,
       "en": -1,
       "texto": [

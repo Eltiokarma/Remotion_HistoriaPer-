@@ -10,16 +10,19 @@ import { fuente } from '../../estilo/fuentes';
  *
  * Todo viene por `datos` (capa `varas` de la Mesa), en px de la caja de la capa (w × h, desde su esquina de arriba a la izquierda)
  * y en segundos de la escena:
+ * - `unidad`: los renglones de la unidad de la regla, bajo el 0
  * - `base`: y de la base común · `xRegla`: x de los números de la regla (alineados a la derecha) · `xFin`: hasta dónde llegan las rayas
  * - `escalas`: [{ en, dura, px }] px por unidad; la primera vale desde el principio (su `en` y `dura` se ignoran)
- * - `columnas`: [{ x, ancho, valor, color, en, dura?, sale?, icono?: { src, w } }] (x = borde izquierdo)
+ * - `columnas`: [{ x, ancho, valor, color, en, dura?, sale?, icono?: { src, w }, etiquetas?: [{ texto: [renglones], en, sale? }] }] (x = borde
+ *   izquierdo). Las etiquetas son los rótulos de la columna, bajo la base: parte del gráfico, como los números de un eje (no cuentan como carteles)
  * - `partes`: { col, n, en, sobre?, hasta?, enSobre?, sale? } la columna `col` en n partes numeradas; sus rayas siguen punteadas
  *   sobre la columna `sobre` hasta la parte `hasta` («casi hasta»: la última va con el rótulo «casi N»)
  * - `apiladas`: [{ col, valor, color, en, n, paso?, apaga? }] dentro de la columna `col`, un bloque de `valor` que se copia hasta n
  *   veces (punteado); con `apaga`, se apaga a ese segundo
  * - `copias`: [{ sobre, valor, color, en, n, paso? }] el mismo bloque copiado n veces por la columna `sobre` (la primera, rellena)
  */
-type Col = { x: number; ancho: number; valor: number; color: string; en: number; dura?: number; sale?: number; icono?: { src: string; w: number } };
+type Etiqueta = { texto: string[]; en: number; sale?: number };
+type Col = { x: number; ancho: number; valor: number; color: string; en: number; dura?: number; sale?: number; icono?: { src: string; w: number }; etiquetas?: Etiqueta[] };
 type Datos = {
   base: number;
   xRegla: number;
@@ -31,6 +34,8 @@ type Datos = {
   apiladas?: { col: number; valor: number; color: string; en: number; n: number; paso?: number; apaga?: number }[];
   copias?: { sobre: number; valor: number; color: string; en: number; n: number; paso?: number; sale?: number }[];
   maxRaya?: number;
+  /** La unidad de la regla, en renglones, bajo el 0 y alineada con sus números («MILLONES DE», «PESOS AL AÑO»). */
+  unidad?: string[];
 };
 
 const PAPEL = '#ede4d3';
@@ -75,6 +80,11 @@ export const DosVaras: React.FC<{ t: number; w: number; h: number; d: Datos; src
         );
       })}
 
+      {(d.unidad ?? []).map((u, i) => (
+        <text key={`u${i}`} x={d.xRegla} y={d.base + 34 + i * 24} fontSize={20} fill={REGLA} fontFamily={fuente.mono} textAnchor="end">
+          {u}
+        </text>
+      ))}
       {/* las columnas, con su objeto encima (la identidad de cada cantidad) */}
       {d.columnas.map((c, i) =>
         vivo(c) ? (
@@ -153,6 +163,26 @@ export const DosVaras: React.FC<{ t: number; w: number; h: number; d: Datos; src
           </g>
         );
       })}
+
+      {/* los rótulos de cada columna, bajo la base, en su placa (el estilo de las cartelas del canal) */}
+      {d.columnas.flatMap((c, i) =>
+        (c.etiquetas ?? []).map((e, j) => {
+          const k = tramo(t, e.en, 0.35) * (e.sale === undefined ? 1 : 1 - tramo(t, e.sale, 0.3)) * fuera(c);
+          if (k <= 0) return null;
+          const alto = 14 + e.texto.length * 30;
+          const cx = c.x + c.ancho / 2;
+          return (
+            <g key={`e${i}-${j}`} opacity={k}>
+              <rect x={cx - 112} y={d.base + 14} width={224} height={alto} rx={3} fill={TINTA} opacity={0.86} />
+              {e.texto.map((r, n) => (
+                <text key={n} x={cx} y={d.base + 14 + 32 + n * 30} fontSize={26} fill={PAPEL} fontFamily={fuente.libro} textAnchor="middle" style={{ fontVariantNumeric: 'lining-nums' }}>
+                  {r}
+                </text>
+              ))}
+            </g>
+          );
+        }),
+      )}
 
       {/* el objeto de cada columna, apoyado en su borde de arriba (sigue a la columna cuando cambia la vara) */}
       {d.columnas.map((c, i) => {
