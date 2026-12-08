@@ -28189,7 +28189,7 @@
       "tipo": "denuncia",
       "texto": "LE ABRE JUICIO DE RESIDENCIA",
       "en": 29.16,
-      "lado": -1,
+      "lado": 1,
       "foco": [
        [
         29.16,
@@ -28197,7 +28197,7 @@
        ]
       ],
       "curva": 0.08,
-      "pos": 0.68
+      "pos": 0.4
      },
      {
       "de": [
@@ -33274,10 +33274,10 @@
       "tipo": "denuncia",
       "texto": "LE ABRE JUICIO DE RESIDENCIA",
       "en": -1,
-      "lado": -1,
+      "lado": 1,
       "foco": [],
       "curva": 0.08,
-      "pos": 0.68
+      "pos": 0.4
      },
      {
       "de": [
@@ -38536,10 +38536,10 @@
       "tipo": "denuncia",
       "texto": "LE ABRE JUICIO DE RESIDENCIA",
       "en": -1,
-      "lado": -1,
+      "lado": 1,
       "foco": [],
       "curva": 0.08,
-      "pos": 0.68
+      "pos": 0.4
      },
      {
       "de": [
@@ -45480,10 +45480,10 @@
       "tipo": "denuncia",
       "texto": "LE ABRE JUICIO DE RESIDENCIA",
       "en": -1,
-      "lado": -1,
+      "lado": 1,
       "foco": [],
       "curva": 0.08,
-      "pos": 0.68
+      "pos": 0.4
      },
      {
       "de": [
@@ -51470,10 +51470,10 @@
       "tipo": "denuncia",
       "texto": "LE ABRE JUICIO DE RESIDENCIA",
       "en": -1,
-      "lado": -1,
+      "lado": 1,
       "foco": [],
       "curva": 0.08,
-      "pos": 0.68
+      "pos": 0.4
      },
      {
       "de": [
