@@ -23,6 +23,10 @@ export const esquemaRotulo = z.object({
   /** Lugar en el cuadro de 1920 × 1080: el borde que dice `alinea` y el borde de arriba. */
   x: z.number(),
   y: z.number(),
+  /** Si está, el rótulo se ancla por abajo: su borde inferior (con la caja) queda en esta y y crece hacia arriba. Así la
+   *  franja baja no pasa de la zona de texto (y ≤ 984; COMPOSICION_PANTALLA) aunque cambie el número de renglones o el
+   *  tamaño (auditoría del Prólogo, 2026-12-08). */
+  abajo: z.number().optional(),
   alinea: z.enum(['izquierda', 'centro', 'derecha']).default('izquierda'),
   /** Ancho máximo (en la cita, donde se parte la línea). */
   ancho: z.number().positive().optional(),

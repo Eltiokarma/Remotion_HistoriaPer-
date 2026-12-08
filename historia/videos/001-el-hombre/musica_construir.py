@@ -24,9 +24,12 @@ PLAN = {
     "s04": [M1 + "s04-tres-velocidades.mp3", M1 + "s04-capas.mp3"],
     "s05": [M1 + "s06-la-deuda.mp3", M1 + "s06-puente.mp3"],
     "s06": [M1 + "s05-aprender-a-medir.mp3"],
-    "s07": [M0 + "s07-objeciones.mp3", M0 + "s08-cuenta.mp3"],
-    "s08": [M0 + "s10-serie.mp3"],
-    "s09": [M0 + "s06-pregunta.mp3"],
+    # auditoría del Prólogo (2026-12-08, arbitraje cambio 4): las pistas del video 000 traían quena (s07, s08) y bombo (s09), que
+    # son del tema del canal y suenan solo al final (§1.3, Mu9). Se reemplazan por recortes del propio Prólogo sin quena ni
+    # percusión (prompts en musicalizacion.md). Provisional: la elección final se hace de oído ([Gerson] 3 del arbitraje).
+    "s07": [M1 + "s00-tajadas.mp3", M1 + "s06-la-deuda.mp3"],  # la cuenta: vuelve el pulso frío del gancho (re frigio)
+    "s08": [M1 + "s04-tres-velocidades.mp3"],  # la serie de tramos: las capas que entran de a una
+    "s09": [M1 + "s06-puente.mp3"],  # Huancavelica: el puente quieto en re menor, hacia el tema en la menor
 }
 
 

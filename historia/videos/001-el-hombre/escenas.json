@@ -72,6 +72,13 @@
    "motivo": "las cinco preguntas son la ficha que vuelve en cada episodio; se escriben mientras se dicen (Gerson, 29 de noviembre de 2026)"
   },
   {
+   "regla": "ducking",
+   "escenas": [
+    "s10"
+   ],
+   "motivo": "el tema del canal es protagonista del cierre: bajo las tres frases finales baja 8 dB, para que la quena se oiga en cuanto calla la voz (auditoría del Prólogo, 2026-12-08)"
+  },
+  {
    "regla": "paleta",
    "escenas": [
     "s00",
@@ -864,9 +871,10 @@
       "forma": "tira",
       "texto": "QUIROZ · APÉNDICE, PP. 548–554",
       "x": 110,
-      "y": 990,
+      "y": 952,
       "hasta": 17.4,
       "caja": false,
+      "abajo": 996,
       "alinea": "izquierda"
      }
     ],
@@ -875,9 +883,9 @@
    "audio": {
     "musica": {
      "archivo": "s00-p6.mp3",
-     "nivel": 0.39
+     "nivel": 0.778
     },
-    "duck_db": -14
+    "duck_db": -20
    },
    "estado_musica": "presente (pulso) → se apaga sobre el libro"
   },
@@ -1194,9 +1202,10 @@
       "forma": "ficha",
       "texto": "NUEVA YORK · 2012",
       "x": 110,
-      "y": 996,
+      "y": 952,
       "hasta": 8.34,
       "caja": true,
+      "abajo": 996,
       "alinea": "izquierda"
      }
     ],
@@ -1205,9 +1214,9 @@
    "audio": {
     "musica": {
      "archivo": "s01-p6.mp3",
-     "nivel": 0.39
+     "nivel": 0.618
     },
-    "duck_db": -16
+    "duck_db": -20
    },
    "camara": [
     {
@@ -1600,9 +1609,10 @@
       "forma": "ficha",
       "texto": "LIMA · 1956",
       "x": 110,
-      "y": 996,
+      "y": 952,
       "hasta": 6.56,
       "caja": true,
+      "abajo": 996,
       "alinea": "izquierda"
      },
      {
@@ -1610,9 +1620,10 @@
       "forma": "tira",
       "texto": "LA DISCIPLINA DE LA PISCINA, A LOS ARCHIVOS",
       "x": 110,
-      "y": 990,
+      "y": 952,
       "hasta": 23.08,
       "caja": false,
+      "abajo": 996,
       "alinea": "izquierda"
      }
     ],
@@ -1621,9 +1632,9 @@
    "audio": {
     "musica": {
      "archivo": "s02-p6.mp3",
-     "nivel": 0.39
+     "nivel": 0.694
     },
-    "duck_db": -15
+    "duck_db": -20
    },
    "estado_musica": "presente"
   },
@@ -1880,9 +1891,10 @@
        "ENTRE LOS PRIMEROS PUESTOS"
       ],
       "x": 110,
-      "y": 952,
+      "y": 908,
       "hasta": 10.52,
       "caja": true,
+      "abajo": 996,
       "alinea": "izquierda"
      },
      {
@@ -1890,20 +1902,22 @@
       "forma": "tira",
       "texto": "GOBIERNO MILITAR · 1968–1980",
       "x": 1810,
-      "y": 990,
+      "y": 952,
       "alinea": "derecha",
       "hasta": 24.06,
-      "caja": false
+      "caja": false,
+      "abajo": 996
      },
      {
       "en": 10.82,
       "forma": "ficha",
       "texto": "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO",
       "x": 110,
-      "y": 996,
+      "y": 952,
       "size": 22,
       "hasta": 18.76,
       "caja": true,
+      "abajo": 996,
       "alinea": "izquierda"
      }
     ],
@@ -1912,9 +1926,9 @@
    "audio": {
     "musica": {
      "archivo": "s03-p6.mp3",
-     "nivel": 0.42
+     "nivel": 0.747
     },
-    "duck_db": -15
+    "duck_db": -20
    },
    "camara": [
     {
@@ -2424,9 +2438,10 @@
        "PROFESOR DE LA PUCP"
       ],
       "x": 110,
-      "y": 952,
+      "y": 908,
       "hasta": 4.72,
       "caja": true,
+      "abajo": 996,
       "alinea": "izquierda"
      },
      {
@@ -2437,9 +2452,10 @@
        "HISTORIADOR FRANCÉS · 1902–1985"
       ],
       "x": 110,
-      "y": 952,
+      "y": 908,
       "hasta": 11.86,
       "caja": true,
+      "abajo": 996,
       "alinea": "izquierda"
      },
      {
@@ -2447,19 +2463,21 @@
       "forma": "pie",
       "texto": "«LA LONGUE DURÉE» · F. BRAUDEL, ANNALES, 1958",
       "x": 110,
-      "y": 996,
+      "y": 952,
       "alinea": "izquierda",
       "hasta": 41.26,
-      "caja": true
+      "caja": true,
+      "abajo": 996
      },
      {
       "en": 42.98,
       "forma": "tira",
       "texto": "QUIROZ: MIRAR LO QUE PERSISTE",
       "x": 110,
-      "y": 990,
+      "y": 952,
       "hasta": 49.62,
       "caja": false,
+      "abajo": 996,
       "alinea": "izquierda"
      }
     ],
@@ -2468,9 +2486,9 @@
    "audio": {
     "musica": {
      "archivo": "s04-p6.mp3",
-     "nivel": 0.31
+     "nivel": 0.966
     },
-    "duck_db": -15
+    "duck_db": -20
    },
    "estado_musica": "ausente → las capas entran con su frase (arriba, debajo, al fondo) → solo el fondo en la palabra → vuelven todas"
   },
@@ -2954,9 +2972,10 @@
       "forma": "tira",
       "texto": "DEUDA INFLADA · PRÓLOGO, P. 18",
       "x": 110,
-      "y": 990,
+      "y": 952,
       "hasta": 39.77,
       "caja": false,
+      "abajo": 996,
       "alinea": "izquierda"
      }
     ],
@@ -2965,9 +2984,9 @@
    "audio": {
     "musica": {
      "archivo": "s05-p6.mp3",
-     "nivel": 0.4
+     "nivel": 1.047
     },
-    "duck_db": -15
+    "duck_db": -20
    },
    "camara": [
     {
@@ -3271,9 +3290,10 @@
       "forma": "ficha",
       "texto": "COMIENZOS DE LOS AÑOS OCHENTA",
       "x": 110,
-      "y": 996,
+      "y": 952,
       "hasta": 10.9,
       "caja": true,
+      "abajo": 996,
       "alinea": "izquierda"
      },
      {
@@ -3284,9 +3304,10 @@
        "EL PASADO CON NÚMEROS"
       ],
       "x": 110,
-      "y": 946,
+      "y": 908,
       "hasta": 25.01,
       "caja": false,
+      "abajo": 996,
       "alinea": "izquierda"
      }
     ],
@@ -3597,9 +3618,9 @@
    "audio": {
     "musica": {
      "archivo": "s06-p6.mp3",
-     "nivel": 0.29
+     "nivel": 1.175
     },
-    "duck_db": -15
+    "duck_db": -20
    },
    "camara": [
     {
@@ -3745,10 +3766,11 @@
       "forma": "pie",
       "texto": "PREFACIO, P. 31",
       "x": 110,
-      "y": 996,
+      "y": 952,
       "alinea": "izquierda",
       "hasta": 18.18,
-      "caja": true
+      "caja": true,
+      "abajo": 996
      },
      {
       "en": 18.4,
@@ -3758,9 +3780,10 @@
        "ESTUDIOS: LA CORRUPCIÓN DAÑA EL CRECIMIENTO"
       ],
       "x": 110,
-      "y": 952,
+      "y": 908,
       "hasta": 25.15,
       "caja": true,
+      "abajo": 996,
       "alinea": "izquierda"
      }
     ],
@@ -3886,9 +3909,10 @@
          "V. MONTESINOS, ASESOR"
         ],
         "x": 110,
-        "y": 952,
+        "y": 908,
         "hasta": 16.84,
         "caja": true,
+        "abajo": 996,
         "alinea": "izquierda"
        }
       ],
@@ -4155,9 +4179,9 @@
     },
     "musica": {
      "archivo": "s07-p6.mp3",
-     "nivel": 0.34
+     "nivel": 1.084
     },
-    "duck_db": -15
+    "duck_db": -20
    },
    "estado_musica": "ausente: no hay pista para esta escena (las de Suno del Prólogo no existen todavía); el silencio deliberado de 2 s va tras «Ninguna de corrupción baja»"
   },
@@ -4280,7 +4304,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-barras-plata.png",
-      "x": 290,
+      "x": 258,
       "y": 600,
       "w": 230,
       "en": 15.74,
@@ -4295,20 +4319,20 @@
        ],
        "en": 15.99,
        "lado": "abajo",
-       "size": 18,
-       "margen": 14
+       "size": 20,
+       "margen": 54
       }
      },
      {
       "tipo": "flecha",
       "puntos": [
        [
-        290,
-        500
+        258,
+        504
        ],
        [
         160.0,
-        372
+        392
        ]
       ],
       "en": 15.94,
@@ -4323,8 +4347,8 @@
      {
       "tipo": "texto",
       "texto": "+ SU CIFRA",
-      "x": 290,
-      "y": 815,
+      "x": 258,
+      "y": 870,
       "w": 300,
       "en": 24.97,
       "size": 24,
@@ -4335,7 +4359,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-10-bono-deuda-externa.png",
-      "x": 625,
+      "x": 644,
       "y": 600,
       "w": 230,
       "en": 18.08,
@@ -4350,8 +4374,8 @@
        ],
        "en": 18.33,
        "lado": "abajo",
-       "size": 18,
-       "margen": 96
+       "size": 20,
+       "margen": 63
       },
       "ajuste": {
        "brillo": 1.0,
@@ -4365,12 +4389,12 @@
       "tipo": "flecha",
       "puntos": [
        [
-        625,
-        500
+        644,
+        513
        ],
        [
         614.4,
-        372
+        392
        ]
       ],
       "en": 18.279999999999998,
@@ -4385,8 +4409,8 @@
      {
       "tipo": "texto",
       "texto": "+ SU CIFRA",
-      "x": 625,
-      "y": 815,
+      "x": 644,
+      "y": 870,
       "w": 300,
       "en": 25.22,
       "size": 24,
@@ -4397,7 +4421,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-02-saco-guano-cerrado.png",
-      "x": 960,
+      "x": 1016,
       "y": 600,
       "w": 230,
       "en": 19.58,
@@ -4412,8 +4436,8 @@
        ],
        "en": 19.83,
        "lado": "abajo",
-       "size": 18,
-       "margen": 14
+       "size": 20,
+       "margen": 25
       },
       "ajuste": {
        "brillo": 1.0,
@@ -4427,12 +4451,12 @@
       "tipo": "flecha",
       "puntos": [
        [
-        960,
-        500
+        1016,
+        475
        ],
        [
         736.0,
-        372
+        392
        ]
       ],
       "en": 19.779999999999998,
@@ -4447,8 +4471,8 @@
      {
       "tipo": "texto",
       "texto": "+ SU CIFRA",
-      "x": 960,
-      "y": 815,
+      "x": 1016,
+      "y": 870,
       "w": 300,
       "en": 25.47,
       "size": 24,
@@ -4459,7 +4483,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-riel.png",
-      "x": 1295,
+      "x": 1329,
       "y": 600,
       "w": 230,
       "en": 20.24,
@@ -4474,20 +4498,20 @@
        ],
        "en": 20.49,
        "lado": "abajo",
-       "size": 18,
-       "margen": 96
+       "size": 20,
+       "margen": 75
       }
      },
      {
       "tipo": "flecha",
       "puntos": [
        [
-        1295,
-        500
+        1329,
+        525
        ],
        [
         864.0,
-        372
+        392
        ]
       ],
       "en": 20.439999999999998,
@@ -4502,8 +4526,8 @@
      {
       "tipo": "texto",
       "texto": "+ SU CIFRA",
-      "x": 1295,
-      "y": 815,
+      "x": 1329,
+      "y": 870,
       "w": 300,
       "en": 25.72,
       "size": 24,
@@ -4514,7 +4538,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-vhs.png",
-      "x": 1630,
+      "x": 1659,
       "y": 600,
       "w": 230,
       "en": 22.28,
@@ -4524,25 +4548,25 @@
       "piso": true,
       "etiqueta": {
        "texto": [
-        "HASTA 2000",
-        "X · EL ESTADO CAPTURADO"
+        "ESTADO CAPTURADO",
+        "X · 1990–2000"
        ],
        "en": 22.53,
        "lado": "abajo",
-       "size": 18,
-       "margen": 14
+       "size": 20,
+       "margen": 54
       }
      },
      {
       "tipo": "flecha",
       "puntos": [
        [
-        1630,
-        500
+        1659,
+        504
        ],
        [
         1760.0,
-        372
+        392
        ]
       ],
       "en": 22.48,
@@ -4557,8 +4581,8 @@
      {
       "tipo": "texto",
       "texto": "+ SU CIFRA",
-      "x": 1630,
-      "y": 815,
+      "x": 1659,
+      "y": 870,
       "w": 300,
       "en": 25.97,
       "size": 24,
@@ -4570,7 +4594,7 @@
       "tipo": "texto",
       "texto": "EL BOTÍN: LO QUE SE REPARTÍA EN CADA ÉPOCA",
       "x": 960,
-      "y": 900,
+      "y": 940,
       "w": 1400,
       "en": 14.79,
       "size": 28,
@@ -4912,9 +4936,9 @@
    "audio": {
     "musica": {
      "archivo": "s08-p6.mp3",
-     "nivel": 0.34
+     "nivel": 0.822
     },
-    "duck_db": -15
+    "duck_db": -20
    },
    "estado_musica": "ausente: no hay pista para esta escena (la del Prólogo no existe todavía; el storyboard pedía presente sin duelo)"
   },
@@ -5011,7 +5035,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-mercurio.png",
-      "x": 640,
+      "x": 740,
       "y": 780,
       "w": 360,
       "en": 6.84,
@@ -5032,7 +5056,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-barras-plata.png",
-      "x": 1000,
+      "x": 1080,
       "y": 820,
       "w": 300,
       "en": 10.14,
@@ -5042,9 +5066,9 @@
       "etiqueta": {
        "texto": "SIRVE PARA REFINAR LA PLATA",
        "en": 10.34,
-       "lado": "arriba",
+       "lado": "der",
        "size": 24,
-       "margen": 14
+       "margen": 18
       }
      },
      {
@@ -5085,9 +5109,10 @@
       "forma": "ficha",
       "texto": "HUANCAVELICA · 1758",
       "x": 110,
-      "y": 996,
+      "y": 952,
       "hasta": 14.55,
       "caja": true,
+      "abajo": 996,
       "alinea": "izquierda"
      }
     ],
@@ -5096,9 +5121,9 @@
    "audio": {
     "musica": {
      "archivo": "s09-p6.mp3",
-     "nivel": 0.34
+     "nivel": 0.881
     },
-    "duck_db": -15
+    "duck_db": -20
    },
    "estado_musica": "ausente: viento de altura; con «Y perdió», todo se corta con el negro"
   },
@@ -5107,7 +5132,7 @@
    "seccion": "cierre",
    "componente": "Cierre",
    "duracion_s": 3.77,
-   "cola_s": 6.5,
+   "cola_s": 12.5,
    "voz_retraso_s": 2.2,
    "intensidad": 1,
    "cambio": "del honesto que pierde a la promesa del próximo episodio",
@@ -5116,7 +5141,8 @@
    "beats": {
     "cerrar": 0.3,
     "negro": 2.0,
-    "tarjeta": 2.5
+    "tarjeta": 2.5,
+    "fin_musica": 17.87
    },
    "props": {
     "limpiar": false,
@@ -5133,9 +5159,16 @@
    "audio": {
     "musica": {
      "archivo": "s07-tema.mp3",
-     "nivel": 0.55
+     "nivel": 0.55,
+     "hasta_beat": "fin_musica"
     },
-    "duck_db": -12
+    "duck_db": -8,
+    "respiros_libres": [
+     {
+      "desde_s": 0,
+      "hasta_s": 999
+     }
+    ]
    },
    "camara": [
     {
@@ -5144,7 +5177,7 @@
      "motivo": "la música se queda sobre el final (revisión del director): el plano respira mientras se asienta la tristeza, sin congelarse"
     }
    ],
-   "estado_musica": "protagonista (el tema del canal entra con el negro y se queda ~5 s sobre la tarjeta)"
+   "estado_musica": "protagonista: el tema del canal entra con el negro (tras 0,5 s de silencio propio del archivo), se oye la quena al callar la voz y llega a su acorde final sobre la tarjeta"
   }
  ]
 }

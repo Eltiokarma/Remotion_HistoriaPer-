@@ -21,7 +21,7 @@ const TIRA: React.CSSProperties = {
 };
 
 const anclaje = (r: Rotulo): React.CSSProperties => ({
-  position: 'absolute', top: r.y,
+  position: 'absolute', ...(r.abajo !== undefined ? { bottom: 1080 - r.abajo } : { top: r.y }),
   ...(r.alinea === 'derecha' ? { right: 1920 - r.x } : r.alinea === 'centro' ? { left: r.x, transform: 'translateX(-50%)' } : { left: r.x }),
 });
 

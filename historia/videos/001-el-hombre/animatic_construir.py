@@ -350,23 +350,37 @@ s07_b = {"capas": g7b,
 # ───────── s08 · la serie: la pregunta, los tramos por botín, los denunciantes, las cinco preguntas ─────────
 s = "s08"
 tra, bot, cif, den, cin, cue = W(s, 2, "tramos"), W(s, 2, "botín"), W(s, 4, "cifra"), W(s, 5, "denunció"), W(s, 7, "cinco"), W(s, 9, "marcos")
-TR = [("obj-barras-plata.png", H, ["PLATA Y MERCURIO", "I · 1750–1820"], W(s, 3, "plata")),
-      ("obj-10-bono-deuda-externa.png", G3, ["PRÉSTAMOS DE LONDRES", "II · 1821–1849"], W(s, 3, "préstamos")),
-      ("obj-02-saco-guano-cerrado.png", G3, ["GUANO", "III · 1840–1859"], W(s, 3, "guano")),
-      ("obj-riel.png", H, ["FERROCARRILES", "IV · 1860–1879"], W(s, 3, "ferrocarriles")),
-      ("obj-vhs.png", H, ["HASTA 2000", "X · EL ESTADO CAPTURADO"], W(s, 3, "dos mil"))]
+TR = [("obj-barras-plata.png", H, ["PLATA Y MERCURIO", "I · 1750–1820"], W(s, 3, "plata"), 0.747),
+      ("obj-10-bono-deuda-externa.png", G3, ["PRÉSTAMOS DE LONDRES", "II · 1821–1849"], W(s, 3, "préstamos"), 0.667),
+      ("obj-02-saco-guano-cerrado.png", G3, ["GUANO", "III · 1840–1859"], W(s, 3, "guano"), 1.0),
+      ("obj-riel.png", H, ["FERROCARRILES", "IV · 1860–1879"], W(s, 3, "ferrocarriles"), 0.566),
+      ("obj-vhs.png", H, ["ESTADO CAPTURADO", "X · 1990–2000"], W(s, 3, "dos mil"), 0.747)]
 g8 = [mesa(),
       txt(["¿Por qué el Perú nunca", "logró controlarla?"], 960, 170, 1500, W(s, 0, "por qué"), 52, "papel", "libro", sale=den - 0.4),
       {"tipo": "regla", "x": 960, "y": 330, "w": 1600, "h": 110, "anios": [1750, 2000], "en": W(s, 1, "orden"), "dura": 2.0, "sale": den - 0.4,
        "marcas": [{"anio": a_, "en": en_, "arriba": False} for a_, en_ in [(1750, W(s, 1, "mil setecientos")), (1821, W(s, 3, "préstamos")), (1840, W(s, 3, "guano")),
                                                                          (1860, W(s, 3, "ferrocarriles")), (2000, W(s, 3, "dos mil"))]]}]
-for k, (src, base, nom, en) in enumerate(TR):
-    x = 290 + k * 335
-    g8.append(img(base + src, x, 600, 230, en, entra="cae", dura=0.4, sale=den - 0.4, piso=True, etiqueta=eti(nom, en + 0.25, size=18, margen=14 if k % 2 == 0 else 96)))
-    g8.append({"tipo": "flecha", "puntos": [[x, 500], [160 + (( [1750, 1821, 1840, 1860, 2000][k] - 1750) / 250) * 1600, 372]], "en": en + 0.2, "dura": 0.5,
+# auditoría del Prólogo (2026-12-08, arbitraje cambio 2): las cinco placas a una misma altura (tope en y 740) y a paso parejo de
+# separación (ninguna se pisa: antes se escalonaban a cinco alturas); «+ SU CIFRA» debajo de su placa, sin
+# tocarla; los hilos salen del borde del objeto y terminan 14 px bajo los años, sin cruzarlos. La imagen se ancla por su
+# centro (y 600, ancho 230): el margen de cada etiqueta compensa el alto de cada objeto (alto/ancho del archivo).
+ROJO_CLARO = "#f3a08c"  # el rojo de la paleta aclarado para pasar contraste sobre la madera (C1); solo para «+ SU CIFRA»
+ETI_TOPE, OBJ_Y, OBJ_W = 740, 600, 230
+# anchos de las cinco placas con la línea 1 a 20 px (medidos en un still de 1080p; la X, como las otras: botín y tramo con
+# sus años, de mapa-serie.md): se reparten de 96 a 1824 con el mismo
+# espacio entre placas, y cada objeto va sobre el centro de su placa. A 22 px no caben (suman 1670 de 1728 px).
+ANCHO_ETI = [325, 400, 298, 284, 330]
+hueco = (1728 - sum(ANCHO_ETI)) / 4
+CX = [round(96 + sum(ANCHO_ETI[:k]) + k * hueco + ANCHO_ETI[k] / 2) for k in range(5)]
+for k, (src, base, nom, en, prop) in enumerate(TR):
+    x = CX[k]
+    medio = OBJ_W * prop / 2
+    g8.append(img(base + src, x, OBJ_Y, OBJ_W, en, entra="cae", dura=0.4, sale=den - 0.4, piso=True,
+                  etiqueta=eti(nom, en + 0.25, size=20, margen=round(ETI_TOPE - (OBJ_Y + medio)))))
+    g8.append({"tipo": "flecha", "puntos": [[x, round(OBJ_Y - medio - 10)], [160 + (( [1750, 1821, 1840, 1860, 2000][k] - 1750) / 250) * 1600, 392]], "en": en + 0.2, "dura": 0.5,
                "color": "papel", "grosor": 2, "punteada": True, "punta": False, "opacidad": 0.55, "sale": den - 0.4})
-    g8.append(txt("+ SU CIFRA", x, 815, 300, cif + 0.25 * k, 24, "#f3a08c", "mono", sale=den - 0.4))
-g8.append(txt("EL BOTÍN: LO QUE SE REPARTÍA EN CADA ÉPOCA", 960, 900, 1400, bot, 28, "ocre", "imprenta", sale=den - 0.4))
+    g8.append(txt("+ SU CIFRA", x, 870, 300, cif + 0.25 * k, 24, ROJO_CLARO, "mono", sale=den - 0.4))
+g8.append(txt("EL BOTÍN: LO QUE SE REPARTÍA EN CADA ÉPOCA", 960, 940, 1400, bot, 28, "ocre", "imprenta", sale=den - 0.4))
 for k in range(5):
     g8.append(medallon([H3 + "medallon-silueta-coronel.png", H3 + "medallon-silueta-anciano.png", QUIROZ, H3 + "medallon-silueta-mariscal.png", H + "medallon-silueta-marino.png"][k],
                        400 + k * 280, 380, 170, den + 0.2 * k, sale=cin - 0.4))
@@ -381,15 +395,18 @@ g8 += [libro("historia", 760, 560, 320, cue, ["HISTORIA DE LA", "CORRUPCIÓN", "
            etiqueta=eti(["MARCOS CUETO", "RÍO DE JANEIRO · FEBRERO DE 2013"], cue + 0.4)),
        medallon(QUIROZ_B, 1300, 520, 260, cue + 0.6, apaga=[{"en": cue + 0.6, "nivel": 0.55, "dura": 0.01}])]
 s08 = {"capas": g8,
-       "sfx": [{"en": en + 0.3, "nombre": "golpe", "volumen": 0.2} for *_, en in TR] + [{"en": W(s, 7, p), "nombre": "lapiz", "volumen": 0.2} for _, p in PR],
+       "sfx": [{"en": en + 0.3, "nombre": "golpe", "volumen": 0.2} for _, _, _, en, _ in TR] + [{"en": W(s, 7, p), "nombre": "lapiz", "volumen": 0.2} for _, p in PR],
        "rotulos": [rot(W(s, 10, "escribió"), "cita", "«Únicamente nos queda leer y estudiar sus publicaciones»", 960, 880, alinea="centro", pie="M. CUETO, PRÓLOGO, P. 29", ancho=1300)]}
 
 # ───────── s09 · Huancavelica, 1758: la mina, el mercurio, Ulloa ─────────
 s = "s09"
 ul = W(s, 2, "antonio")
+# auditoría del Prólogo (2026-12-08, arbitraje cambio 3): con la cámara a ×1,2 sobre x 1060, la etiqueta del mercurio salía por la
+# izquierda (x≈40) y la de la plata quedaba debajo de la de Ulloa («…LA PLAT»). El mercurio y la plata se corren a la derecha y la
+# plata lleva su etiqueta a su lado, a la altura de las barras, lejos de la de Ulloa.
 g9 = [*vivo(H + "capas/huancavelica-montes.png", cielo=H + "capas/cielo-andino.png", aves=(2, 160, 160, 14, 22), apaga=[{"en": 0, "nivel": 0.85, "dura": 0.01}, {"en": W(s, 4, "perdió"), "nivel": 0.55, "dura": 1.0}]),
-      img(H + "obj-mercurio.png", 640, 780, 360, W(s, 1, "mercurio"), entra="cae", piso=True, z=0.1, etiqueta=eti(["MERCURIO", "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"], W(s, 1, "mercurio") + 0.3, "arriba")),
-      img(H + "obj-barras-plata.png", 1000, 820, 300, W(s, 1, "plata"), entra="cae", piso=True, z=0.1, etiqueta=eti("SIRVE PARA REFINAR LA PLATA", W(s, 1, "plata") + 0.2, "arriba")),
+      img(H + "obj-mercurio.png", 740, 780, 360, W(s, 1, "mercurio"), entra="cae", piso=True, z=0.1, etiqueta=eti(["MERCURIO", "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"], W(s, 1, "mercurio") + 0.3, "arriba")),
+      img(H + "obj-barras-plata.png", 1080, 820, 300, W(s, 1, "plata"), entra="cae", piso=True, z=0.1, etiqueta=eti("SIRVE PARA REFINAR LA PLATA", W(s, 1, "plata") + 0.2, "der", margen=18)),
       medallon(H + "medallon-silueta-marino.png", 1480, 420, 320, ul, etiqueta=eti(["ANTONIO DE ULLOA", "MARINO · GOBERNADOR, 1758–1764"], ul + 0.3))]
 s09 = {"capas": g9, "camara": [{"en": 0.3, "dura": 16.0, "x": 1060, "y": 540, "escala": 1.2, "peso": "solemne"}],
        "rotulos": [rot(W(s, 0, "huancavelica"), "ficha", "HUANCAVELICA · 1758", 110, 110, hasta=ul - 0.3)]}
@@ -444,6 +461,7 @@ viejo["excepciones"] = [x for x in viejo.get("excepciones", []) if not (x["regla
 viejo["excepciones"] += [
     {"regla": "texto-repite-voz", "escenas": ["s03"], "motivo": "las dos preguntas de 1974 se escriben mientras se dicen: son la pregunta que la serie responde"},
     {"regla": "texto-repite-voz", "escenas": ["s08"], "motivo": "las cinco preguntas son la ficha que vuelve en cada episodio; se escriben mientras se dicen (Gerson, 29 de noviembre de 2026)"},
+    {"regla": "ducking", "escenas": ["s10"], "motivo": "el tema del canal es protagonista del cierre: bajo las tres frases finales baja 8 dB, para que la quena se oiga en cuanto calla la voz (auditoría del Prólogo, 2026-12-08)"},
     {"regla": "paleta", "escenas": ["s00", "s01", "s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09"], "motivo": "ilustraciones de Higgsfield y de la galería del Ep. 3, con un mismo grado de color (Mesa)"},
 ]
 for e in esc.values():
@@ -463,6 +481,36 @@ for e in esc.values():
     if not a_["ambientes"]:
         a_.pop("ambientes")
 esc["s01"]["audio"].pop("silencio", None)
+# auditoría del Prólogo (2026-12-08, arbitraje cambios 5–7):
+# - la música bajo la voz va a 20–24 dB (Mu3, Gerson 5-dic): medida en las pausas quedaba a 25–29 dB en s04–s09. Valores de
+#   partida del árbitro; se re-miden después del render (con el tope de +5 dB de MezclaEscena, las colas ya no suben de más);
+# - en las pausas la música sube como máximo 5 dB (Mu2, en MezclaEscena); solo son libres la cola de s05 (el acorde después de
+#   la pregunta que no se dice, Mu4) y el tema del cierre;
+# - s10: el tema llega a su acorde final (cae a los 15,0 s del archivo): la cola pasa de 6,5 a 12,5 s y la música se funde en
+#   `fin_musica`; la quena se oye al callar la voz (duck de −12 a −8 dB).
+# s04–s09: 22 dB bajo la voz, calculado (no a ojo) con la sonoridad integrada de cada pista p6 y de su voz (ebur128):
+# nivel = 10^((voz − 22 − pista + 20)/20) con duck −20. Se aplica después del paso de duck de abajo, que no los toca.
+NIVEL_22DB = {"s04": 0.966, "s05": 1.047, "s06": 1.175, "s07": 1.084, "s08": 0.822, "s09": 0.881}
+# duck_db al rango del canal (−20 dB, Mu3; el validador lo exige) sin cambiar lo que se oye bajo la voz: el nivel sube lo mismo
+# que baja el duck (nivel·10^((duck+20)/20)). Con el tope de +5 dB, la pausa queda donde la dejaba el árbitro. La cola de s05
+# no se declara libre: con el duck nuevo, su nivel entero quedaría ~20 dB sobre el de la voz; el acorde suena con el tope.
+for e_ in esc.values():
+    if e_["id"] == "s10":
+        continue
+    a_ = e_["audio"]
+    d_ = a_.get("duck_db", -14)
+    a_["musica"]["nivel"] = round(a_["musica"]["nivel"] * 10 ** ((d_ + 20) / 20), 3)
+    a_["duck_db"] = -20
+for sid, n_ in NIVEL_22DB.items():
+    esc[sid]["audio"]["musica"]["nivel"] = n_
+e10 = esc["s10"]
+e10["cola_s"] = 12.5
+e10["beats"]["fin_musica"] = round(e10.get("voz_retraso_s", 0) + e10["duracion_s"] + e10["cola_s"] - 0.6, 2)
+e10["audio"]["duck_db"] = -8
+e10["audio"]["musica"]["hasta_beat"] = "fin_musica"
+e10["audio"]["respiros_libres"] = [{"desde_s": 0, "hasta_s": 999}]
+e10["estado_musica"] = ("protagonista: el tema del canal entra con el negro (tras 0,5 s de silencio propio del archivo), se oye la "
+                        "quena al callar la voz y llega a su acorde final sobre la tarjeta")
 # los rótulos de fondo oscuro (ficha, tira, pie) van a un carril fijo abajo, a la izquierda o a la derecha; si dos coinciden en el
 # tiempo, cada uno en su carril: así no tapan lo que ya está escrito arriba (auditoría de diseño y animación, 29 nov. 2026)
 def a_carriles(rotulos, fin):
@@ -474,7 +522,10 @@ def a_carriles(rotulos, fin):
         carril = "izq" if all(h <= r["en"] for (_, h) in ocupado["izq"]) else "der"
         ocupado[carril].append((r["en"], hasta))
         n = len(r["texto"]) if isinstance(r["texto"], list) else 1
-        r["y"] = 1040 - 44 * n - (6 if r["forma"] == "tira" else 0)
+        # anclado por abajo: el borde inferior de la caja en y 996 deja el texto dentro de 984 (zona de texto) sea cual sea el
+        # número de renglones; antes `y = 1040 − 44·n` dejaba la caja en y 1040–1079 (auditoría del Prólogo, 2026-12-08)
+        r["y"] = 996 - 44 * n
+        r["abajo"] = 996
         r["x"], r["alinea"] = (110, "izquierda") if carril == "izq" else (1810, "derecha")
         r["caja"] = r["forma"] != "tira"
 for e in esc.values():

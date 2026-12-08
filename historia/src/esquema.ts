@@ -67,6 +67,12 @@ export const esquemaAudio = z.object({
   silencio: z.object({ desde_beat: z.string(), hasta_beat: z.string() }).optional(),
   /** Cuánto baja la música cuando habla la voz (dB negativos). */
   duck_db: z.number().min(-30).max(0).optional(),
+  /**
+   * Respiros libres: tramos (segundos de la escena) en que la música de mezcla `motor` puede volver a su nivel entero al
+   * callar la voz. Fuera de ellos, en las pausas sube como máximo 5 dB sobre su nivel bajo la voz (Mu2, Gerson, 3-dic;
+   * auditoría del Prólogo, 2026-12-08).
+   */
+  respiros_libres: z.array(z.object({ desde_s: z.number(), hasta_s: z.number() })).optional(),
   /** Cuánto bajan los ambientes cuando habla la voz (por defecto −8 dB). */
   duck_ambiente_db: z.number().min(-30).max(0).optional(),
 });

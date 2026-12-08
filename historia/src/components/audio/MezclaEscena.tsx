@@ -21,8 +21,10 @@ const FADE_MIN = 6; // ningún sonido entra ni sale en seco
 const RAMPA_S = 0.5;
 /** Cuánto se sostiene el ducking después de una palabra: las pausas cortas entre frases no lo sueltan. */
 const SOSTEN_S = 0.9;
-/** Y después, cuánto tarda en volver (constante de tiempo). */
-const SUELTA_S = 1.1;
+/** Y después, cuánto tarda en volver (constante de tiempo): 1,5 s (Mu2, Gerson, 3-dic). */
+const SUELTA_S = 1.5;
+/** En las pausas de la voz la música sube como máximo esto sobre su nivel bajo la voz, salvo en los respiros libres (Mu2). */
+const TOPE_PAUSA_DB = 5;
 /** Los ambientes también bajan cuando habla la voz (menos que la música). */
 const DUCK_AMBIENTE_DB = -8;
 /** Cuadros en que el ambiente baja antes de que vuelva la voz al terminar un respiro de montaje (sin escalón). */
@@ -73,6 +75,7 @@ const Mezcla: React.FC<Props & { actividad: number[] | null }> = ({ escena, vide
   const b = escena.beats;
   const total = escena.frames + j + l;
   const duck = Math.pow(10, (cfg.duck_db ?? -14) / 20);
+  const tope = Math.min(1, duck * Math.pow(10, TOPE_PAUSA_DB / 20));
   const duckAmbiente = Math.pow(10, (cfg.duck_ambiente_db ?? DUCK_AMBIENTE_DB) / 20);
   const sil = cfg.silencio;
   const retraso = Math.round((escena.voz_retraso_s ?? 0) * fps);
@@ -97,7 +100,14 @@ const Mezcla: React.FC<Props & { actividad: number[] | null }> = ({ escena, vide
     const silencio = sil ? 1 - ventana(t, b[sil.desde_beat], b[sil.hasta_beat], 0.35) : 1;
     const fv = aVoz(f - j - retraso); // frame de la voz (empieza después del retraso; en un respiro de montaje, no habla)
     const habla = conDuck && actividad && fv >= 0 ? actividad[Math.min(actividad.length - 1, fv)] ?? 0 : 0;
-    return Math.max(0, p.nivel * bordes * tramo * silencio * (1 - (1 - cuanto) * habla));
+    let ganancia = 1 - (1 - cuanto) * habla;
+    // tope de la pausa (Mu2): con voz en la escena, la música no vuelve a su nivel entero fuera de un respiro libre; de un
+    // estado al otro pasa con una rampa de 1 s para que el límite no se oiga como escalón
+    if (conDuck && actividad && cuanto === duck) {
+      const r = (cfg.respiros_libres ?? []).reduce((m, x) => Math.max(m, ventana(t, x.desde_s, x.hasta_s, 1)), 0);
+      ganancia = Math.min(ganancia, tope + (1 - tope) * r);
+    }
+    return Math.max(0, p.nivel * bordes * tramo * silencio * ganancia);
   };
 
   /**
