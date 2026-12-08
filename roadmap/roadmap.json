@@ -1598,30 +1598,32 @@
       "fase": "e2",
       "titulo": "0·2 Saqueo patriota (episodio nuevo, Q pp. 130–144): guion con Escribidor y Escribano; renumeración de la serie (la deuda pasa a 0·3)",
       "entregable": "historia/videos/002-saqueo-patriota/guion.md",
-      "estado": "en_curso",
+      "estado": "hecho",
       "depende_de": [],
       "prevista": null,
       "real": {
         "inicio": "2026-11-21",
-        "fin": null
+        "fin": "2026-12-04"
       },
       "bloqueo": null,
       "evidencia": [
-        "historia/videos/002-saqueo-patriota/guion.md"
+        "historia/videos/002-saqueo-patriota/guion-v7.md",
+        "historia/videos/002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md"
       ],
       "tiempo": {
         "humano_min": null,
         "agente": null,
         "render_s": null,
         "maquina": null
-      }
+      },
+      "nota": "Cerrada en la ronda del 2026-12-08: el guion vigente es guion-v7.md, grabado con la voz de Higgsfield el 2026-12-04 (guion.md es el borrador del 21-nov). La fecha de fin es la de la toma de voz del v7."
     },
     {
       "id": "e2b-saqueo-storyboard",
       "fase": "e2",
       "titulo": "0·2 Saqueo patriota: storyboard (con libras esterlinas en soles de hoy)",
       "entregable": "historia/videos/002-saqueo-patriota/storyboard.json, storyboard.md y storyboard.html",
-      "estado": "en_curso",
+      "estado": "descartado",
       "depende_de": [
         "e2b-saqueo-guion"
       ],
@@ -1640,7 +1642,8 @@
         "agente": null,
         "render_s": null,
         "maquina": null
-      }
+      },
+      "nota": "Reemplazado por el animatic sobre el riel (A3 del 2026-12-02 en adelante; e2e-saqueo-animatic-a3). Cerrado en la ronda del 2026-12-08."
     },
     {
       "id": "e2-arco-estructura",
@@ -4135,6 +4138,34 @@
         "maquina": "contenedor de la sesión en la nube (4 núcleos, 15 GB)"
       },
       "nota": "Cada imagen se revisó de cerca por coherencia; cuatro se corrigieron. El render final (~50 MB) lo hace una sesión aparte, a pedido de Gerson. Segunda opinión y render el 2026-12-08: puente París–Nueva York recortado (sin Torre Eiffel ni Manhattan repetidos), Lima a ritmo 0,5, s03 con cuatro piezas con texto, cita de s07 a 8,6 s; decisiones en fuentes.md. Render medido: 14 341 cuadros a 1440 × 810 en 6 tramos, 1725 s; recodificado a 1280 × 720, 50,6 MB, 7:58 (ffprobe). Los [VERIFICAR] de licencias y música siguen pendientes para la publicación."
+    },
+    {
+      "id": "e2n-saqueo-sin-observaciones-2026-12-08",
+      "fase": "e2",
+      "titulo": "Ep. 2 Saqueo patriota: ronda sin observaciones (puentes entre lugares, imágenes corregidas, rigor del riel, auditorías en paralelo con árbitro y vista de baja resolución)",
+      "entregable": "historia/videos/002-saqueo-patriota/arbitraje_2026-12-08.md, auditoria_*_2026-12-08.md, rigor_2026-12-08.md, decisiones_urgentes_2026-12-08.html, animatic_construir.py, animatic_escenas.py, linea.json, fuentes.md, 10 recursos nuevos en R2 (imagenes/higgsfield/puentes/ y v10/); vista en historia/out/ep2-vista/ (fuera de git)",
+      "estado": "en_curso",
+      "depende_de": [
+        "e2k-saqueo-pantalla-a7"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/002-saqueo-patriota/arbitraje_2026-12-08.md",
+        "historia/videos/002-saqueo-patriota/decisiones_urgentes_2026-12-08.html",
+        "historia/videos/002-saqueo-patriota/rigor_2026-12-08.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "En curso: render de la vista."
     }
   ]
 }

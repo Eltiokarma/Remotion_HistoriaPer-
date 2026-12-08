@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **114** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **115** · 🔄 en curso: **14** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **2**
 
 **Bloqueos y condiciones abiertas**
 
@@ -114,6 +114,7 @@ gantt
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
+  0·2 Saqueo patriota (episodio nuevo, Q pp. 130–144) guion con Escribidor y Escribano renumeración de la serie (la deuda pasa a 0·3) :done, e2bsaqueoguion, 2026-11-21, 14d
   Estructura escena por escena del arco de presentación (final del 0·1, 0·2, 0·3 partido en dos, ¿se puede medir?), con expedientes de fuentes y acta del Escribano :done, e2arcoestructura, 2026-11-21, 1d
   Animatic del Ep. 3 (guion v2) con el material de la galería y VectorCraft voz eleven_v4, pieza Mesa, 7 imágenes de Higgsfield :done, e2animaticep3v2, 2026-11-29, 1d
   Auditoría YouTube de los guiones del Ep. 2, Ep. 3 y Ep. 4 :done, serieauditoriayoutubeguionesep24, 2026-12-01, 1d
@@ -172,7 +173,7 @@ gantt
   Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
 ```
 
-Sin fecha (31): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
+Sin fecha (31): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-storyboard` (✖️ descartado), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente), `e2n-saqueo-sin-observaciones-2026-12-08` (🔄 en curso).
 
 ## Tareas
 
@@ -759,16 +760,18 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-11-21 → …
   - Tiempo: H ¿? · A ¿? · R 736.1 s en contenedor · tokens ¿?
   - Evidencia: [diseno/plan-animatic-s04.md](historia/videos/003-la-deuda-defraudada/diseno/plan-animatic-s04.md) · [17-animatic-s04/README.md](historia/laboratorio/muestras/17-animatic-s04/README.md) · [resultados/render-A.json](historia/laboratorio/muestras/17-animatic-s04/resultados/render-A.json) · [17-animatic-s04/INFORME.md](historia/laboratorio/muestras/17-animatic-s04/INFORME.md) · [resultados/render-A8.json](historia/laboratorio/muestras/17-animatic-s04/resultados/render-A8.json)
-- [ ] **0·2 Saqueo patriota (episodio nuevo, Q pp. 130–144): guion con Escribidor y Escribano; renumeración de la serie (la deuda pasa a 0·3)** `e2b-saqueo-guion` — 🔄 en curso
+- [x] **0·2 Saqueo patriota (episodio nuevo, Q pp. 130–144): guion con Escribidor y Escribano; renumeración de la serie (la deuda pasa a 0·3)** `e2b-saqueo-guion` — ✅ hecho
   - Entregable: historia/videos/002-saqueo-patriota/guion.md
-  - Prevista: — · Real: 2026-11-21 → …
+  - Prevista: — · Real: 2026-11-21 → 2026-12-04
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Evidencia: [002-saqueo-patriota/guion.md](historia/videos/002-saqueo-patriota/guion.md)
-- [ ] **0·2 Saqueo patriota: storyboard (con libras esterlinas en soles de hoy)** `e2b-saqueo-storyboard` — 🔄 en curso
+  - Nota: Cerrada en la ronda del 2026-12-08: el guion vigente es guion-v7.md, grabado con la voz de Higgsfield el 2026-12-04 (guion.md es el borrador del 21-nov). La fecha de fin es la de la toma de voz del v7.
+  - Evidencia: [002-saqueo-patriota/guion-v7.md](historia/videos/002-saqueo-patriota/guion-v7.md) · [002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md](historia/videos/002-saqueo-patriota/voz_higgsfield_v7_2026-12-04.md)
+- [ ] **0·2 Saqueo patriota: storyboard (con libras esterlinas en soles de hoy)** `e2b-saqueo-storyboard` — ✖️ descartado
   - Entregable: historia/videos/002-saqueo-patriota/storyboard.json, storyboard.md y storyboard.html
   - Depende de: `e2b-saqueo-guion`
   - Prevista: — · Real: 2026-11-21 → …
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: Reemplazado por el animatic sobre el riel (A3 del 2026-12-02 en adelante; e2e-saqueo-animatic-a3). Cerrado en la ronda del 2026-12-08.
   - Evidencia: [002-saqueo-patriota/storyboard.html](historia/videos/002-saqueo-patriota/storyboard.html) · [002-saqueo-patriota/fuentes.md](historia/videos/002-saqueo-patriota/fuentes.md)
 - [x] **Estructura escena por escena del arco de presentación (final del 0·1, 0·2, 0·3 partido en dos, ¿se puede medir?), con expedientes de fuentes y acta del Escribano** `e2-arco-estructura` — ✅ hecho
   - Entregable: historia/videos/arco-estructura.md y los expedientes en 002/diseno, 003/diseno y 000-quiroz/diseno
@@ -1158,6 +1161,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-05 → 2026-12-06
   - Tiempo: H ¿? · A ¿? · R 9103 s en contenedor · tokens ¿?
   - Evidencia: [002-saqueo-patriota/musica_v4_2026-12-05.md](historia/videos/002-saqueo-patriota/musica_v4_2026-12-05.md)
+- [ ] **Ep. 2 Saqueo patriota: ronda sin observaciones (puentes entre lugares, imágenes corregidas, rigor del riel, auditorías en paralelo con árbitro y vista de baja resolución)** `e2n-saqueo-sin-observaciones-2026-12-08` — 🔄 en curso
+  - Entregable: historia/videos/002-saqueo-patriota/arbitraje_2026-12-08.md, auditoria_*_2026-12-08.md, rigor_2026-12-08.md, decisiones_urgentes_2026-12-08.html, animatic_construir.py, animatic_escenas.py, linea.json, fuentes.md, 10 recursos nuevos en R2 (imagenes/higgsfield/puentes/ y v10/); vista en historia/out/ep2-vista/ (fuera de git)
+  - Depende de: `e2k-saqueo-pantalla-a7`
+  - Prevista: — · Real: 2026-12-08 → …
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Nota: En curso: render de la vista.
+  - Evidencia: [002-saqueo-patriota/arbitraje_2026-12-08.md](historia/videos/002-saqueo-patriota/arbitraje_2026-12-08.md) · [002-saqueo-patriota/decisiones_urgentes_2026-12-08.html](historia/videos/002-saqueo-patriota/decisiones_urgentes_2026-12-08.html) · [002-saqueo-patriota/rigor_2026-12-08.md](historia/videos/002-saqueo-patriota/rigor_2026-12-08.md)
 
 ## Máquinas
 
