@@ -662,7 +662,7 @@ mina += [dict(PZ.figura("mitayo-barreta", 1560, 1000, 500, 0, semilla=3, entra="
 S.ventana("V_MINA", 1622, 150, "LA MITA · HUANCAVELICA", mina, "Y estaba la mita", gua - 0.2, y=YV + 60, rot="1622")
 abajo_v(S, "V_MINA", 1622, "HUANCAVELICA · LA MITA", [I_MITA])                         # «Ya en 1622 se denunciaba que en Huancavelica…» (Q, p. 80)
 S.hito("h-aponte-1622", "Ya en mil seiscientos veintidós")
-silueta(S, "APONTE", "aponte", 1622, 70, YP - 59, "se denunciaba", "APONTE · 1622", "denuncio", w=185, rot=2)
+silueta(S, "APONTE", "aponte", 1622, 70, YP - 92, "se denunciaba", "APONTE · 1622", "denuncio", w=185, rot=2)
 S.expresion("APONTE", "alarma")
 S.hito("h-guaman-poma-1615", "el cronista indígena Guamán Poma")
 # nota 22: Guamán Poma a la izquierda y Aponte a la derecha, sobre las fotos del reparto y de la mina, que quedan atrás (el motor les baja la opacidad y las desenfoca: §20.8)
@@ -737,8 +737,8 @@ S.ventana("V_FUNDICION", X0, 0, "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR", [L("c
 S.sfx.append({"en": round(golpe5, 2), "nombre": "golpe", "volumen": 0.5})
 ESQ = ["V_BOCA", "V_INGENIO", "V_HORNO", "V_FUNDICION"]
 S.plano(fra + 0.1, ESQ, emax=0.62, dura=1.3, peso="solemne", motivo="«ahí entraba el fraude»: todo lo anterior queda chico, como esquema de pasos")
-S.pz("MINEROS", "ficha", X0, PASO + 0, Y3 - 20, 400, "los mineros de Huancavelica vendían mercurio", titulo="MINEROS DE AZOGUE", texto="VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY", sub="Q, P. 86", tam=27, bando="investigado", segun="SEGÚN ULLOA", rot=-1)
-S.pz("PARTICULARES", "ficha", X0, PASO + 620, Y3 - 20, 300, "a particulares", titulo="PARTICULARES", texto="COMPRAN EL AZOGUE DESVIADO", tam=27, rot=1.5)
+S.pz("MINEROS", "ficha", X0, PASO + 0, Y3 + 70, 400, "los mineros de Huancavelica vendían mercurio", titulo="MINEROS DE AZOGUE", texto="VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY", sub="Q, P. 86", tam=27, bando="investigado", segun="SEGÚN ULLOA", rot=-1)
+S.pz("PARTICULARES", "ficha", X0, PASO + 620, Y3 + 70, 300, "a particulares", titulo="PARTICULARES", texto="COMPRAN EL AZOGUE DESVIADO", tam=27, rot=1.5)
 S.fl("MINEROS", "PARTICULARES", "flujo", "AZOGUE DESVIADO", "a particulares", desfase=0.5)
 reg, noq, contra, lima, dos, deu, ent = A("se hacía plata piña que nadie registraba"), A("no pagaba el quinto"), A("para pagar la mercancía de contrabando"), A("los comerciantes de Lima"), A("Así el rey perdía dos veces"), A("las deudas de los mineros"), A("Entonces, el virrey cobraba")
 S.hito("h-pina-fraude-1758", "se hacía plata piña que nadie registraba")
@@ -802,7 +802,7 @@ S.olvida([1560, 1702], 0.0)          # 1560 y 1702 no se explican en la mina de 
 for _vid, _tx, _ic in (("V_BOCA", "LA MINA Y EL ALMACÉN DEL REY", I_AZOGUE), ("V_INGENIO", "PARA QUÉ SERVÍA EL MERCURIO", I_MERC), ("V_HORNO", "QUÉ ES LA PIÑA", I_PINA),
                        ("V_FUNDICION", "EL QUINTO REAL", I_BARRA), ("V_NOCHE", "LA PIÑA SIN QUINTAR", I_PINA), ("V_PLAYA", "EL CONTRABANDO", I_CONTRA), ("V_ROCA", "LA MINA", I_BOCA)):
     abajo_v(S, _vid, 1758, _tx, [_ic])
-S.pz("PISOS", "ficha", X0, 2 * PASO + 1500, Y3 - 20, 520, "Entonces, el virrey cobraba su premio", titulo="LO DESVIADO, POR PISOS", texto=["I · EL PREMIO DEL VIRREY", "II · LO QUE SACABAN LOS CARGOS", "III · LAS DEUDAS SIN COBRAR", "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"],
+S.pz("PISOS", "ficha", X0, 2 * PASO + 1500, Y3 - 46, 520, "Entonces, el virrey cobraba su premio", titulo="LO DESVIADO, POR PISOS", texto=["I · EL PREMIO DEL VIRREY", "II · LO QUE SACABAN LOS CARGOS", "III · LAS DEUDAS SIN COBRAR", "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"],
      sub="Q, P. 122; P. 124", tam=28, filete="#b3261e", rot=-1)
 S.rotulos = []
 S.cierra()
@@ -899,7 +899,7 @@ S.pz("CONSEJO", "ficha", 1765, 380, YP - 140, 420, "Esa copia la mandó el propi
 S.pz("COPIA", "recorte", 1765, 700, YP - 60, 150, tras="CONSEJO", desfase=0.2, src=H8 + "copia-con-nota.png", z=120, rot=-5, cam=False)
 S.fl("AMAT", "CONSEJO", "flujo", "COPIA A MADRID", "Esa copia la mandó el propio Amat", desfase=0.4, foco=10)
 S.expresion("AMAT", "venganza-mirada-fria", "Esa copia la mandó el propio Amat", desfase=0.4)
-S.pz("CITA74", "tira", 1765, 380, YB - 143, 560, "la conducta de Ulloa no quedara sin castigo", texto=["«LA MALA CONDUCTA DE ULLOA Y LA NECESIDAD QUE HAY", "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"], sub="AMAT AL CONSEJO · Q, N. 74", tam=25, filete="#7B2D18")
+S.pz("CITA74", "tira", 1765, 380, YB - 143, 560, "la conducta de Ulloa no quedara sin castigo", texto=["«LA MALA CONDUCTA DE ULLOA Y LA NECESIDAD QUE HAY", "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"], sub="AMAT AL CONSEJO · Q, N. 74", tam=25, filete="#7B2D18", sobre=("PANAMA",))
 S.plano(A("Esa copia la mandó el propio Amat") + 0.3, ["AMAT", "CONSEJO", "CITA74"], emax=1.0, dura=1.2, motivo="de Amat a Madrid: la copia y lo que pide")
 pide = A("pidió que la conducta de Ulloa")
 S.pz("AMAT_FURIOSO2", "fuera", 1760, 1903, bajo, 290, "pidió que la conducta de Ulloa", desfase=0.0, src=EXP + "expresiones/amat-furioso.png", px=[1775, 2227], z=150, sale=round(pide + 3.2, 2), cam=False)
@@ -1025,10 +1025,10 @@ A = S.A
 # franjas, el encuadre deja lo de s07 fuera de cuadro, por encima. s09 vuelve a YC = 1560
 YC, YD = 1700, 2500
 S.pz("INEFICACIA", "tira", 1777, -164, YC - 20, 480, "de prominente ineficacia", texto=["JUICIOS DE RESIDENCIA:", "«DE PROMINENTE INEFICACIA»"], sub="Q, P. 69", tam=30, filete="#b3261e")
-S.pz("ABSUELTOS", "tira", 1777, -164, YC + 150, 520, "absueltos o reprendidos levemente", texto=["«…ABSUELTOS O REPRENDIDOS", "LEVEMENTE»"], sub="Q, P. 69", tam=28)
+S.pz("ABSUELTOS", "tira", 1777, -164, YC + 220, 520, "absueltos o reprendidos levemente", texto=["«…ABSUELTOS O REPRENDIDOS", "LEVEMENTE»"], sub="Q, P. 69", tam=28)
 S.hito("h-residencia-1717", "Algunos virreyes perdieron el cargo")
 S.hito("h-guirior-1780", "Algunos virreyes perdieron el cargo", desfase=0.3)
-S.pz("GUIRIOR", "foto", 1777, 380, YC, 200, "Algunos virreyes perdieron el cargo", src=RT + "medallon-guirior.png", pie="GUIRIOR", bando="investigado", rot=-2, sello={"texto": "ABSUELTO", "en": round(A("Algunos virreyes perdieron el cargo") + 1.3, 2)})
+S.pz("GUIRIOR", "foto", 1777, 380, YC + 21, 200, "Algunos virreyes perdieron el cargo", src=RT + "medallon-guirior.png", pie="GUIRIOR", bando="investigado", rot=-2, sello={"texto": "ABSUELTO", "en": round(A("Algunos virreyes perdieron el cargo") + 1.3, 2)})
 S.expresion("GUIRIOR", "ansioso"); S.expresion("GUIRIOR", "alivio", "Algunos virreyes perdieron el cargo", desfase=1.3, motivo="con su sello ABSUELTO"); S.foco("GUIRIOR")
 S.pz("NINGUNA", "tira", 1777, 330, YC + 270, 620, "el libro no registra", texto="PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO", sub="Q, P. 95; PP. 111-112", tam=25)
 S.pz("AMAT_R", "foto", 1777, 1000, YC, 230, "Amat, el que acusó a Ulloa", src=RT + "medallon-amat.png", pie="AMAT · SU RESIDENCIA", bando="investigado", rot=1.5)
@@ -1246,7 +1246,7 @@ S.expresion("LASERNA", "brazos-cruzados"); S.expresion("PEZUELA", "humillado", "
 S.lentes("PEZUELA", "lo depuso", desfase=1.5, motivo="tanda 4 (§25.7): después del último gesto (humillado); la cadena ya cayó con «Castelldosrius, Amat y Pezuela»")
 S.fl("LASERNA", "PEZUELA", "cargo", "LO DEPONE, 1821", "lo depuso", desfase=0.6, motivo="espera a la foto de La Serna")
 S.plano(A("lo depuso") + 0.4, ["LASERNA", "PEZUELA"], emax=1.1, dura=0.9, motivo="tanda 4 (§25.7): «lo depuso»: La Serna y Pezuela en cuadro; el gesto humillado y después los lentes se ven (antes caían fuera de cuadro)")
-S.pz("GOLPE", "tira", 1821, 413, 1060, 560, "el primer golpe militar moderno", texto=["«QUIZÁS FUERA EL PRIMER GOLPE", "MILITAR MODERNO EN EL PERÚ»"], sub="Q, P. 121", tam=27)
+S.pz("GOLPE", "tira", 1821, 420, 1060, 560, "el primer golpe militar moderno", texto=["«QUIZÁS FUERA EL PRIMER GOLPE", "MILITAR MODERNO EN EL PERÚ»"], sub="Q, P. 121", tam=27)
 # nota 42: por qué había deuda (lo dice la voz; aquí, la causa en dos líneas) y un solo rótulo para los préstamos, sin repetirlo arriba ni abajo
 S.pz("CAUSA", "tira", 1815, 200, 870, 600, "los gastos militares", texto=["LOS GASTOS MILITARES VACÍAN EL TESORO", "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"], sub="Q, P. 115; P. 119; P. 129", tam=25)
 S.hito("h-credito-1777", "En mil setecientos setenta y siete", etiqueta=False)
