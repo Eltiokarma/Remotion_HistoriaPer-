@@ -4215,16 +4215,16 @@
      {
       "en": 27.55,
       "dura": 0.95,
-      "x": 10318,
+      "x": 10317,
       "y": 918,
-      "escala": 0.896,
+      "escala": 0.897,
       "peso": "pesado",
       "motivo": "«Juan llegó sin problemas»: los dos barcos y sus dos destinos, y Jorge Juan, que guarda el secreto; la cinta sale y queda el riel de cuadro"
      },
      {
       "en": 33.43,
       "dura": 0.95,
-      "x": 10434,
+      "x": 10432,
       "y": 872,
       "escala": 0.895,
       "peso": "pesado",
@@ -4233,7 +4233,7 @@
      {
       "en": 38.39,
       "dura": 0.95,
-      "x": 10593,
+      "x": 10590,
       "y": 453,
       "escala": 0.958,
       "peso": "pesado",
@@ -4251,7 +4251,7 @@
      {
       "en": 46.79,
       "dura": 1.25,
-      "x": 10100,
+      "x": 10120,
       "y": 1424.0,
       "escala": 3.137,
       "peso": "pesado",
@@ -4260,9 +4260,9 @@
      {
       "en": 68.26,
       "dura": 0.96,
-      "x": 10656,
-      "y": 1111,
-      "escala": 0.837,
+      "x": 10552,
+      "y": 1196,
+      "escala": 0.998,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_DISCURSO, MAR44, CAPT"
      },
@@ -5101,10 +5101,6 @@
       "atenua": [
        [
         24.13,
-        68.26
-       ],
-       [
-        69.22,
         96.81
        ]
       ]
@@ -5223,10 +5219,6 @@
       "atenua": [
        [
         38.39,
-        68.26
-       ],
-       [
-        69.22,
         96.81
        ]
       ]
@@ -5256,8 +5248,8 @@
       "ancho": 520,
       "en": 30.22,
       "texto": [
-       "CAPTURADO POR LA MARINA BRITÁNICA",
-       "EL BARCO FRANCÉS DE ULLOA"
+       "Capturado por la Marina británica",
+       "el barco francés de Ulloa"
       ],
       "tam": 28,
       "rot": -1,
@@ -5296,7 +5288,7 @@
       "y": 1310,
       "ancho": 480,
       "en": 34.38,
-      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "texto": "Echó al mar los papeles secretos",
       "tam": 28,
       "rot": 1,
       "atenua": [
@@ -5318,8 +5310,8 @@
       "ancho": 480,
       "en": 39.34,
       "texto": [
-       "LONDRES · LA ROYAL SOCIETY",
-       "LO HACE MIEMBRO"
+       "Londres · la Royal Society",
+       "lo hace miembro"
       ],
       "tam": 28,
       "rot": -1,
@@ -5352,7 +5344,7 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10100,
+      "x": 10120,
       "y": 1440,
       "ancho": 640,
       "en": 46.29,
@@ -7837,8 +7829,8 @@
       "ancho": 520,
       "en": -1,
       "texto": [
-       "CAPTURADO POR LA MARINA BRITÁNICA",
-       "EL BARCO FRANCÉS DE ULLOA"
+       "Capturado por la Marina británica",
+       "el barco francés de Ulloa"
       ],
       "tam": 28,
       "rot": -1,
@@ -7877,7 +7869,7 @@
       "y": 1310,
       "ancho": 480,
       "en": -1,
-      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "texto": "Echó al mar los papeles secretos",
       "tam": 28,
       "rot": 1,
       "atenua": [
@@ -7895,8 +7887,8 @@
       "ancho": 480,
       "en": -1,
       "texto": [
-       "LONDRES · LA ROYAL SOCIETY",
-       "LO HACE MIEMBRO"
+       "Londres · la Royal Society",
+       "lo hace miembro"
       ],
       "tam": 28,
       "rot": -1,
@@ -7929,7 +7921,7 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10100,
+      "x": 10120,
       "y": 1440,
       "ancho": 640,
       "en": -1,
@@ -11023,8 +11015,8 @@
       "ancho": 520,
       "en": -1,
       "texto": [
-       "CAPTURADO POR LA MARINA BRITÁNICA",
-       "EL BARCO FRANCÉS DE ULLOA"
+       "Capturado por la Marina británica",
+       "el barco francés de Ulloa"
       ],
       "tam": 28,
       "rot": -1,
@@ -11063,7 +11055,7 @@
       "y": 1310,
       "ancho": 480,
       "en": -1,
-      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "texto": "Echó al mar los papeles secretos",
       "tam": 28,
       "rot": 1,
       "atenua": [
@@ -11081,8 +11073,8 @@
       "ancho": 480,
       "en": -1,
       "texto": [
-       "LONDRES · LA ROYAL SOCIETY",
-       "LO HACE MIEMBRO"
+       "Londres · la Royal Society",
+       "lo hace miembro"
       ],
       "tam": 28,
       "rot": -1,
@@ -11115,7 +11107,7 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10100,
+      "x": 10120,
       "y": 1440,
       "ancho": 640,
       "en": -1,
@@ -14801,8 +14793,8 @@
       "ancho": 520,
       "en": -1,
       "texto": [
-       "CAPTURADO POR LA MARINA BRITÁNICA",
-       "EL BARCO FRANCÉS DE ULLOA"
+       "Capturado por la Marina británica",
+       "el barco francés de Ulloa"
       ],
       "tam": 28,
       "rot": -1,
@@ -14841,7 +14833,7 @@
       "y": 1310,
       "ancho": 480,
       "en": -1,
-      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "texto": "Echó al mar los papeles secretos",
       "tam": 28,
       "rot": 1,
       "atenua": [
@@ -14859,8 +14851,8 @@
       "ancho": 480,
       "en": -1,
       "texto": [
-       "LONDRES · LA ROYAL SOCIETY",
-       "LO HACE MIEMBRO"
+       "Londres · la Royal Society",
+       "lo hace miembro"
       ],
       "tam": 28,
       "rot": -1,
@@ -14893,7 +14885,7 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10100,
+      "x": 10120,
       "y": 1440,
       "ancho": 640,
       "en": -1,
@@ -16555,8 +16547,8 @@
       "en": 57.72,
       "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "Cronista indígena · dibujó los abusos",
+       "para Quiroz, el primer tratado contra la corrupción"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -18267,7 +18259,7 @@
      {
       "en": 80.3,
       "dura": 1.3,
-      "x": 12523,
+      "x": 12527,
       "y": 805,
       "escala": 0.6,
       "peso": "solemne",
@@ -19061,8 +19053,8 @@
       "ancho": 520,
       "en": -1,
       "texto": [
-       "CAPTURADO POR LA MARINA BRITÁNICA",
-       "EL BARCO FRANCÉS DE ULLOA"
+       "Capturado por la Marina británica",
+       "el barco francés de Ulloa"
       ],
       "tam": 28,
       "rot": -1,
@@ -19101,7 +19093,7 @@
       "y": 1310,
       "ancho": 480,
       "en": -1,
-      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "texto": "Echó al mar los papeles secretos",
       "tam": 28,
       "rot": 1,
       "atenua": [
@@ -19119,8 +19111,8 @@
       "ancho": 480,
       "en": -1,
       "texto": [
-       "LONDRES · LA ROYAL SOCIETY",
-       "LO HACE MIEMBRO"
+       "Londres · la Royal Society",
+       "lo hace miembro"
       ],
       "tam": 28,
       "rot": -1,
@@ -19153,7 +19145,7 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10100,
+      "x": 10120,
       "y": 1440,
       "ancho": 640,
       "en": -1,
@@ -20035,8 +20027,8 @@
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "Cronista indígena · dibujó los abusos",
+       "para Quiroz, el primer tratado contra la corrupción"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -21171,7 +21163,7 @@
       "ancho": 400,
       "en": 83.08,
       "titulo": "MINEROS DE AZOGUE",
-      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
+      "texto": "Venden mercurio por su cuenta, en vez de entregarlo al almacén del rey",
       "tam": 28,
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
@@ -21569,7 +21561,7 @@
       "ancho": 400,
       "en": 110.34,
       "titulo": "COMERCIANTES DE LIMA",
-      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
+      "texto": "Los que más ganan con el contrabando",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -24874,7 +24866,7 @@
      {
       "en": 9.07,
       "dura": 0.95,
-      "x": 14825,
+      "x": 14815,
       "y": 769,
       "escala": 1.165,
       "peso": "pesado",
@@ -24883,7 +24875,7 @@
      {
       "en": 12.31,
       "dura": 0.95,
-      "x": 14926,
+      "x": 14853,
       "y": 753,
       "escala": 1.116,
       "peso": "pesado",
@@ -24892,16 +24884,16 @@
      {
       "en": 17.87,
       "dura": 0.95,
-      "x": 14545,
-      "y": 636,
-      "escala": 0.723,
+      "x": 15009,
+      "y": 780,
+      "escala": 1.03,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: MESIA, PELIGRO, AGUIRRE"
      },
      {
       "en": 27.7,
       "dura": 1.0,
-      "x": 15235,
+      "x": 15252,
       "y": 937,
       "escala": 0.794,
       "peso": "pesado",
@@ -24955,7 +24947,7 @@
      {
       "en": 77.41,
       "dura": 0.95,
-      "x": 16936,
+      "x": 16940,
       "y": 305,
       "escala": 1.3,
       "peso": "pesado",
@@ -24964,7 +24956,7 @@
      {
       "en": 91.46,
       "dura": 1.2,
-      "x": 16517,
+      "x": 16513,
       "y": 974,
       "escala": 1.0,
       "peso": "pesado",
@@ -25009,8 +25001,8 @@
      {
       "en": 113.75,
       "dura": 0.95,
-      "x": 17182,
-      "y": 1204,
+      "x": 17175,
+      "y": 1224,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: DELITOS, BERANGER"
@@ -25406,10 +25398,6 @@
       "atenua": [
        [
         -1,
-        17.87
-       ],
-       [
-        27.7,
         165.1
        ]
       ]
@@ -25825,8 +25813,8 @@
       "ancho": 520,
       "en": -1,
       "texto": [
-       "CAPTURADO POR LA MARINA BRITÁNICA",
-       "EL BARCO FRANCÉS DE ULLOA"
+       "Capturado por la Marina británica",
+       "el barco francés de Ulloa"
       ],
       "tam": 28,
       "rot": -1,
@@ -25865,7 +25853,7 @@
       "y": 1310,
       "ancho": 480,
       "en": -1,
-      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "texto": "Echó al mar los papeles secretos",
       "tam": 28,
       "rot": 1,
       "atenua": [
@@ -25883,8 +25871,8 @@
       "ancho": 480,
       "en": -1,
       "texto": [
-       "LONDRES · LA ROYAL SOCIETY",
-       "LO HACE MIEMBRO"
+       "Londres · la Royal Society",
+       "lo hace miembro"
       ],
       "tam": 28,
       "rot": -1,
@@ -25917,7 +25905,7 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10100,
+      "x": 10120,
       "y": 1440,
       "ancho": 640,
       "en": -1,
@@ -26795,8 +26783,8 @@
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "Cronista indígena · dibujó los abusos",
+       "para Quiroz, el primer tratado contra la corrupción"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -27054,7 +27042,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
-      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
+      "texto": "Venden mercurio por su cuenta, en vez de entregarlo al almacén del rey",
       "tam": 28,
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
@@ -27159,7 +27147,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "COMERCIANTES DE LIMA",
-      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
+      "texto": "Los que más ganan con el contrabando",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -27398,13 +27386,13 @@
      {
       "id": "PELIGRO",
       "tipo": "tira",
-      "x": 14432,
+      "x": 14442,
       "y": 1090,
       "ancho": 560,
       "en": 9.82,
       "texto": [
-       "YERNO Y CONCUÑADO DE UN VEEDOR",
-       "SACABAN MINERAL DEL ESTRIBO"
+       "Yerno y concuñado de un veedor",
+       "sacaban mineral del estribo"
       ],
       "sub": "SEGÚN ULLOA",
       "tam": 28,
@@ -27786,7 +27774,7 @@
       "y": 440,
       "ancho": 420,
       "en": 78.16,
-      "texto": "PIDIÓ EL RELEVO UNA Y OTRA VEZ",
+      "texto": "Pidió el relevo una y otra vez",
       "sub": "DEJA EL PERÚ EN 1764",
       "tam": 28,
       "ref": "Q, P. 84; P. 90",
@@ -27827,8 +27815,8 @@
       "ancho": 500,
       "en": 96.0,
       "texto": [
-       "MADRID, JULIO DE 1764: ULLOA PASA A CUBA",
-       "AL VIRREY: NO INTERFERIR CON SU PARTIDA"
+       "Madrid, julio de 1764: Ulloa pasa a Cuba",
+       "Al virrey: no interferir con su partida"
       ],
       "tam": 28,
       "ref": "Q, P. 90",
@@ -27906,8 +27894,8 @@
       "ancho": 560,
       "en": 114.5,
       "texto": [
-       "LOS DELITOS QUE AMAT DEJÓ PASAR SIN CASTIGO",
-       "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"
+       "Los delitos que Amat dejó pasar sin castigo",
+       "Entre ellos: su reemplazo por Beranger, un dependiente de Amat"
       ],
       "sub": "LA LISTA COMPLETA NO ESTÁ EN EL LIBRO",
       "tam": 26,
@@ -30365,8 +30353,8 @@
       "ancho": 520,
       "en": -1,
       "texto": [
-       "CAPTURADO POR LA MARINA BRITÁNICA",
-       "EL BARCO FRANCÉS DE ULLOA"
+       "Capturado por la Marina británica",
+       "el barco francés de Ulloa"
       ],
       "tam": 28,
       "rot": -1,
@@ -30405,7 +30393,7 @@
       "y": 1310,
       "ancho": 480,
       "en": -1,
-      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "texto": "Echó al mar los papeles secretos",
       "tam": 28,
       "rot": 1,
       "atenua": [
@@ -30423,8 +30411,8 @@
       "ancho": 480,
       "en": -1,
       "texto": [
-       "LONDRES · LA ROYAL SOCIETY",
-       "LO HACE MIEMBRO"
+       "Londres · la Royal Society",
+       "lo hace miembro"
       ],
       "tam": 28,
       "rot": -1,
@@ -30457,7 +30445,7 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10100,
+      "x": 10120,
       "y": 1440,
       "ancho": 640,
       "en": -1,
@@ -31335,8 +31323,8 @@
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "Cronista indígena · dibujó los abusos",
+       "para Quiroz, el primer tratado contra la corrupción"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -31594,7 +31582,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
-      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
+      "texto": "Venden mercurio por su cuenta, en vez de entregarlo al almacén del rey",
       "tam": 28,
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
@@ -31699,7 +31687,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "COMERCIANTES DE LIMA",
-      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
+      "texto": "Los que más ganan con el contrabando",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -32134,8 +32122,8 @@
       "ancho": 500,
       "en": -1,
       "texto": [
-       "MADRID, JULIO DE 1764: ULLOA PASA A CUBA",
-       "AL VIRREY: NO INTERFERIR CON SU PARTIDA"
+       "Madrid, julio de 1764: Ulloa pasa a Cuba",
+       "Al virrey: no interferir con su partida"
       ],
       "tam": 28,
       "ref": "Q, P. 90",
@@ -32213,8 +32201,8 @@
       "ancho": 560,
       "en": -1,
       "texto": [
-       "LOS DELITOS QUE AMAT DEJÓ PASAR SIN CASTIGO",
-       "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"
+       "Los delitos que Amat dejó pasar sin castigo",
+       "Entre ellos: su reemplazo por Beranger, un dependiente de Amat"
       ],
       "sub": "LA LISTA COMPLETA NO ESTÁ EN EL LIBRO",
       "tam": 26,
@@ -34441,7 +34429,7 @@
      {
       "en": 10.89,
       "dura": 0.95,
-      "x": 18172,
+      "x": 18152,
       "y": 1788,
       "escala": 1.3,
       "peso": "pesado",
@@ -34550,7 +34538,7 @@
       "en": 101.57,
       "dura": 0.95,
       "x": 20659,
-      "y": 743,
+      "y": 723,
       "escala": 1.127,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CITA_MINERO, V_DERRUMBE, MINERO"
@@ -35376,8 +35364,8 @@
       "ancho": 520,
       "en": -1,
       "texto": [
-       "CAPTURADO POR LA MARINA BRITÁNICA",
-       "EL BARCO FRANCÉS DE ULLOA"
+       "Capturado por la Marina británica",
+       "el barco francés de Ulloa"
       ],
       "tam": 28,
       "rot": -1,
@@ -35416,7 +35404,7 @@
       "y": 1310,
       "ancho": 480,
       "en": -1,
-      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "texto": "Echó al mar los papeles secretos",
       "tam": 28,
       "rot": 1,
       "atenua": [
@@ -35434,8 +35422,8 @@
       "ancho": 480,
       "en": -1,
       "texto": [
-       "LONDRES · LA ROYAL SOCIETY",
-       "LO HACE MIEMBRO"
+       "Londres · la Royal Society",
+       "lo hace miembro"
       ],
       "tam": 28,
       "rot": -1,
@@ -35468,7 +35456,7 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10100,
+      "x": 10120,
       "y": 1440,
       "ancho": 640,
       "en": -1,
@@ -36346,8 +36334,8 @@
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "Cronista indígena · dibujó los abusos",
+       "para Quiroz, el primer tratado contra la corrupción"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -36605,7 +36593,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
-      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
+      "texto": "Venden mercurio por su cuenta, en vez de entregarlo al almacén del rey",
       "tam": 28,
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
@@ -36710,7 +36698,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "COMERCIANTES DE LIMA",
-      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
+      "texto": "Los que más ganan con el contrabando",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -37145,8 +37133,8 @@
       "ancho": 500,
       "en": -1,
       "texto": [
-       "MADRID, JULIO DE 1764: ULLOA PASA A CUBA",
-       "AL VIRREY: NO INTERFERIR CON SU PARTIDA"
+       "Madrid, julio de 1764: Ulloa pasa a Cuba",
+       "Al virrey: no interferir con su partida"
       ],
       "tam": 28,
       "ref": "Q, P. 90",
@@ -37220,8 +37208,8 @@
       "ancho": 560,
       "en": -1,
       "texto": [
-       "LOS DELITOS QUE AMAT DEJÓ PASAR SIN CASTIGO",
-       "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"
+       "Los delitos que Amat dejó pasar sin castigo",
+       "Entre ellos: su reemplazo por Beranger, un dependiente de Amat"
       ],
       "sub": "LA LISTA COMPLETA NO ESTÁ EN EL LIBRO",
       "tam": 26,
@@ -38130,8 +38118,8 @@
       "ancho": 640,
       "en": 72.06,
       "texto": [
-       "EL HISTORIADOR NO ES UN JUEZ:",
-       "SIN SENTENCIA NO QUIERE DECIR SIN CORRUPCIÓN"
+       "El historiador no es un juez:",
+       "sin sentencia no quiere decir sin corrupción"
       ],
       "tam": 28,
       "ref": "Q, P. 43",
@@ -38150,8 +38138,8 @@
       "ancho": 600,
       "en": 80.7,
       "texto": [
-       "LOS CASTIGOS CLAROS: FUNCIONARIOS MEDIANOS",
-       "Y LOS QUE DENUNCIABAN (ALASTA; EL OFICIAL DE 1711)"
+       "Los castigos claros: funcionarios medianos",
+       "y los que denunciaban (Alasta; el oficial de 1711)"
       ],
       "tam": 26,
       "ref": "Q, P. 90; P. 96",
@@ -38358,8 +38346,8 @@
       "ancho": 560,
       "en": 102.32,
       "texto": [
-       "DESDE QUE ULLOA LA ENTREGÓ,",
-       "TODOS ASEGURABAN QUE SE IBA A CAER"
+       "Desde que Ulloa la entregó,",
+       "todos aseguraban que se iba a caer"
       ],
       "sub": "DECLARÓ EN 1791",
       "tam": 28,
@@ -40938,7 +40926,7 @@
     },
     "inicio": {
      "x": 20659,
-     "y": 743,
+     "y": 723,
      "escala": 1.127
     },
     "tomas": [
@@ -41684,8 +41672,8 @@
       "ancho": 520,
       "en": -1,
       "texto": [
-       "CAPTURADO POR LA MARINA BRITÁNICA",
-       "EL BARCO FRANCÉS DE ULLOA"
+       "Capturado por la Marina británica",
+       "el barco francés de Ulloa"
       ],
       "tam": 28,
       "rot": -1,
@@ -41724,7 +41712,7 @@
       "y": 1310,
       "ancho": 480,
       "en": -1,
-      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "texto": "Echó al mar los papeles secretos",
       "tam": 28,
       "rot": 1,
       "atenua": [
@@ -41742,8 +41730,8 @@
       "ancho": 480,
       "en": -1,
       "texto": [
-       "LONDRES · LA ROYAL SOCIETY",
-       "LO HACE MIEMBRO"
+       "Londres · la Royal Society",
+       "lo hace miembro"
       ],
       "tam": 28,
       "rot": -1,
@@ -41776,7 +41764,7 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10100,
+      "x": 10120,
       "y": 1440,
       "ancho": 640,
       "en": -1,
@@ -42654,8 +42642,8 @@
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "Cronista indígena · dibujó los abusos",
+       "para Quiroz, el primer tratado contra la corrupción"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -42913,7 +42901,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
-      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
+      "texto": "Venden mercurio por su cuenta, en vez de entregarlo al almacén del rey",
       "tam": 28,
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
@@ -43018,7 +43006,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "COMERCIANTES DE LIMA",
-      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
+      "texto": "Los que más ganan con el contrabando",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -43453,8 +43441,8 @@
       "ancho": 500,
       "en": -1,
       "texto": [
-       "MADRID, JULIO DE 1764: ULLOA PASA A CUBA",
-       "AL VIRREY: NO INTERFERIR CON SU PARTIDA"
+       "Madrid, julio de 1764: Ulloa pasa a Cuba",
+       "Al virrey: no interferir con su partida"
       ],
       "tam": 28,
       "ref": "Q, P. 90",
@@ -43528,8 +43516,8 @@
       "ancho": 560,
       "en": -1,
       "texto": [
-       "LOS DELITOS QUE AMAT DEJÓ PASAR SIN CASTIGO",
-       "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"
+       "Los delitos que Amat dejó pasar sin castigo",
+       "Entre ellos: su reemplazo por Beranger, un dependiente de Amat"
       ],
       "sub": "LA LISTA COMPLETA NO ESTÁ EN EL LIBRO",
       "tam": 26,
@@ -44285,8 +44273,8 @@
       "ancho": 640,
       "en": -1,
       "texto": [
-       "EL HISTORIADOR NO ES UN JUEZ:",
-       "SIN SENTENCIA NO QUIERE DECIR SIN CORRUPCIÓN"
+       "El historiador no es un juez:",
+       "sin sentencia no quiere decir sin corrupción"
       ],
       "tam": 28,
       "ref": "Q, P. 43",
@@ -44305,8 +44293,8 @@
       "ancho": 600,
       "en": -1,
       "texto": [
-       "LOS CASTIGOS CLAROS: FUNCIONARIOS MEDIANOS",
-       "Y LOS QUE DENUNCIABAN (ALASTA; EL OFICIAL DE 1711)"
+       "Los castigos claros: funcionarios medianos",
+       "y los que denunciaban (Alasta; el oficial de 1711)"
       ],
       "tam": 26,
       "ref": "Q, P. 90; P. 96",
@@ -44412,8 +44400,8 @@
       "ancho": 560,
       "en": -1,
       "texto": [
-       "DESDE QUE ULLOA LA ENTREGÓ,",
-       "TODOS ASEGURABAN QUE SE IBA A CAER"
+       "Desde que Ulloa la entregó,",
+       "todos aseguraban que se iba a caer"
       ],
       "sub": "DECLARÓ EN 1791",
       "tam": 28,
@@ -46707,7 +46695,7 @@
      {
       "en": 46.55,
       "dura": 0.95,
-      "x": 23914,
+      "x": 23933,
       "y": 1188,
       "escala": 0.947,
       "peso": "pesado",
@@ -46716,7 +46704,7 @@
      {
       "en": 57.35,
       "dura": 0.95,
-      "x": 24099,
+      "x": 24116,
       "y": 927,
       "escala": 0.787,
       "peso": "pesado",
@@ -46725,9 +46713,9 @@
      {
       "en": 66.27,
       "dura": 0.95,
-      "x": 23531,
-      "y": 1299,
-      "escala": 0.937,
+      "x": 23471,
+      "y": 1266,
+      "escala": 0.874,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: OFICIAL, CAUDILLO, HEREDAN"
      },
@@ -47629,8 +47617,8 @@
       "ancho": 520,
       "en": -1,
       "texto": [
-       "CAPTURADO POR LA MARINA BRITÁNICA",
-       "EL BARCO FRANCÉS DE ULLOA"
+       "Capturado por la Marina británica",
+       "el barco francés de Ulloa"
       ],
       "tam": 28,
       "rot": -1,
@@ -47669,7 +47657,7 @@
       "y": 1310,
       "ancho": 480,
       "en": -1,
-      "texto": "ECHÓ AL MAR LOS PAPELES SECRETOS",
+      "texto": "Echó al mar los papeles secretos",
       "tam": 28,
       "rot": 1,
       "atenua": [
@@ -47687,8 +47675,8 @@
       "ancho": 480,
       "en": -1,
       "texto": [
-       "LONDRES · LA ROYAL SOCIETY",
-       "LO HACE MIEMBRO"
+       "Londres · la Royal Society",
+       "lo hace miembro"
       ],
       "tam": 28,
       "rot": -1,
@@ -47721,7 +47709,7 @@
      {
       "id": "V_DISCURSO",
       "tipo": "ventana",
-      "x": 10100,
+      "x": 10120,
       "y": 1440,
       "ancho": 640,
       "en": -1,
@@ -48599,8 +48587,8 @@
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "Cronista indígena · dibujó los abusos",
+       "para Quiroz, el primer tratado contra la corrupción"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -48858,7 +48846,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
-      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
+      "texto": "Venden mercurio por su cuenta, en vez de entregarlo al almacén del rey",
       "tam": 28,
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
@@ -48963,7 +48951,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "COMERCIANTES DE LIMA",
-      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
+      "texto": "Los que más ganan con el contrabando",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -49398,8 +49386,8 @@
       "ancho": 500,
       "en": -1,
       "texto": [
-       "MADRID, JULIO DE 1764: ULLOA PASA A CUBA",
-       "AL VIRREY: NO INTERFERIR CON SU PARTIDA"
+       "Madrid, julio de 1764: Ulloa pasa a Cuba",
+       "Al virrey: no interferir con su partida"
       ],
       "tam": 28,
       "ref": "Q, P. 90",
@@ -49473,8 +49461,8 @@
       "ancho": 560,
       "en": -1,
       "texto": [
-       "LOS DELITOS QUE AMAT DEJÓ PASAR SIN CASTIGO",
-       "ENTRE ELLOS: SU REEMPLAZO POR BERANGER, UN DEPENDIENTE DE AMAT"
+       "Los delitos que Amat dejó pasar sin castigo",
+       "Entre ellos: su reemplazo por Beranger, un dependiente de Amat"
       ],
       "sub": "LA LISTA COMPLETA NO ESTÁ EN EL LIBRO",
       "tam": 26,
@@ -50230,8 +50218,8 @@
       "ancho": 640,
       "en": -1,
       "texto": [
-       "EL HISTORIADOR NO ES UN JUEZ:",
-       "SIN SENTENCIA NO QUIERE DECIR SIN CORRUPCIÓN"
+       "El historiador no es un juez:",
+       "sin sentencia no quiere decir sin corrupción"
       ],
       "tam": 28,
       "ref": "Q, P. 43",
@@ -50250,8 +50238,8 @@
       "ancho": 600,
       "en": -1,
       "texto": [
-       "LOS CASTIGOS CLAROS: FUNCIONARIOS MEDIANOS",
-       "Y LOS QUE DENUNCIABAN (ALASTA; EL OFICIAL DE 1711)"
+       "Los castigos claros: funcionarios medianos",
+       "y los que denunciaban (Alasta; el oficial de 1711)"
       ],
       "tam": 26,
       "ref": "Q, P. 90; P. 96",
@@ -50357,8 +50345,8 @@
       "ancho": 560,
       "en": -1,
       "texto": [
-       "DESDE QUE ULLOA LA ENTREGÓ,",
-       "TODOS ASEGURABAN QUE SE IBA A CAER"
+       "Desde que Ulloa la entregó,",
+       "todos aseguraban que se iba a caer"
       ],
       "sub": "DECLARÓ EN 1791",
       "tam": 28,
@@ -50692,7 +50680,7 @@
       "y": 1540,
       "ancho": 520,
       "en": 30.7,
-      "texto": "LOS TRES VIRREYES QUE MÁS GANANCIAS PRIVADAS AMASARON",
+      "texto": "Los tres virreyes que más ganancias privadas amasaron",
       "sub": "DE LOS QUE QUIROZ COMPARA",
       "tam": 26,
       "filete": "#7B2D18",
@@ -50763,8 +50751,8 @@
       "ancho": 600,
       "en": 47.3,
       "texto": [
-       "LOS GASTOS MILITARES VACÍAN EL TESORO",
-       "LA ÉLITE DE LIMA PREFIERE PRESTAR A PAGAR IMPUESTOS"
+       "Los gastos militares vacían el Tesoro",
+       "La élite de Lima prefiere prestar a pagar impuestos"
       ],
       "tam": 26,
       "ref": "Q, P. 115; P. 119; P. 129",
@@ -50830,8 +50818,8 @@
      {
       "id": "CAUDILLO",
       "tipo": "recorte",
-      "x": 23680,
-      "y": 1420,
+      "x": 23920,
+      "y": 1080,
       "ancho": 190,
       "en": 69.1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-caudillo.png",
@@ -50840,7 +50828,7 @@
       "atenua": [
        [
         90.38,
-        136.23
+        134.61
        ]
       ]
      },
