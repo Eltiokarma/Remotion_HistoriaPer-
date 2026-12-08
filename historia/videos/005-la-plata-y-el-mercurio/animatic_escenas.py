@@ -1119,7 +1119,8 @@ A = S.A
 YC = 1560           # la franja de s09 no cambia (s08 bajó la suya)
 ent9 = A("Entonces, según la cuenta de Quiroz")
 # hoja 6 de la auditoría: la tira ya no repite la frase de la voz («Quiroz no buscó condenas: sacó la cuenta»); dice lo que la voz no da
-S.pz("CUENTA", "tira", 1806, -560, YC - 120, 520, "Quiroz no buscó condenas", texto="LA CUENTA DE QUIROZ · CUADRO 1.2", sub="Q, PP. 122-125", tam=28)
+S.pz("CUENTA", "tira", 1806, -560, YC - 146, 520,   # alineación (Karma, 2026-12-08): 26 px más arriba, para que su borde de arriba no quede a 28 px del de la foto; en el cierre el motor la deja en y 199, bajo el riel (más abajo choca con la foto y el encuadre la corre)
+      "Quiroz no buscó condenas", texto="LA CUENTA DE QUIROZ · CUADRO 1.2", sub="Q, PP. 122-125", tam=28)
 # «Dos varas de medir» (auditoria_cuenta_s09_2026-12-07.md; laboratorio, muestra 23; Karma la aprobó el 2026-12-08). Cuadro 1.2 (Q, p. 125), década
 # 1750-1759, millones de pesos al año. Los datos van en LARGO sobre una base común (el área se juzga mal: hoja 2) y la vara es una regla visible, una
 # raya por millón. La columna roja de lo desviado no cambia nunca de lugar ni de ancho; al entrar el PBI cambia la REGLA (sus rayas se aprietan y sus
@@ -1198,7 +1199,10 @@ for i, (d, g, pbi) in enumerate(DEC):
              Tx(f"{g} %", x, BASEB - g * 6 - 30, en + 0.3, 26, color="papel", fuente="titulo", w=170),   # nota (26): el tope de carteles apagaba justo el 59 y el 55 % de Ulloa
              Tx(d, x, BASEB + 35, en, 24, color="#f3d58a" if ulloa else "papel", fuente="mono", w=190),
              Tx(f"{pbi} %", x, BASEB + 80, en + 0.5, 24, color="ocre", fuente="mono", w=150)]   # ocre (neutro): el verde apagaba el acento de las décadas de Ulloa (un acento por cuadro)
-cap9 += [Tx("LAS SIETE DÉCADAS DEL EPISODIO · Q, CUADRO 1.2, P. 125", 960, YT + 20, otras + 0.2, 30, color="papel", fuente="imprenta", w=1500),
+# el título nombra el gráfico: va sobre su eje (960) y su placa es una banda que lo cubre entero, 54 px más ancha que los rótulos de
+# los extremos por cada lado (190 → 1730). Ceñida al texto, su borde derecho caía a 14 px del rótulo 1800-09; ceñida a las barras,
+# a 31 px del rótulo 1750-59 (los rótulos están cada 210 px y no dejan otro sitio limpio)
+cap9 += [Tx("LAS SIETE DÉCADAS DEL EPISODIO · Q, CUADRO 1.2, P. 125", 960, YT + 20, otras + 0.2, 34, color="papel", fuente="imprenta", w=1540, alinea="izquierda"),
          Tx("BARRA: % DEL GASTO · RAYA: LA MITAD · DEBAJO: % DEL PBI", 960, BASEB + 150, otras + 2.2, 24, color="papel", fuente="mono", w=1200)]
 # el sonido de los golpes de «dos varas» (muestra 23): la pluma parte el gasto, la regla cambia, la plata se apila, la columna roja se copia
 S.sfx += [{"en": round(diez + 0.2, 2), "nombre": "pluma", "volumen": 0.25, "dura": 0.8}, {"en": round(segunda + 0.5, 2), "nombre": "engranaje", "volumen": 0.18, "dura": 2.0},
@@ -1210,8 +1214,8 @@ S.ventana("V_CUENTA", 1806, 0, "LA CUENTA · 1750-1819", cap9, "Primero suma lo 
 abajo_v(S, "V_CUENTA", 1806, "LA CUENTA DE QUIROZ", [I_QUIROZ])                          # Q, cuadro 1.2, p. 125 (1750-1819)
 S.olvida([1781, 1784], 0.0)          # la ejecución y las intendencias no se explican en la cuenta: años sueltos
 # nota 39: el cierre ya no repite «entre tres y seis»: dice «más de la mitad», y se escriben las dos décadas de Ulloa
-# revisión de Karma: la tira, con el borde izquierdo de la foto (la foto se corre +120 y mide 760; la tira mide 1022) y 40 px más de aire
-S.pz("RESUMEN9", "tira", 1806, 251, YC + 460, 760, "más de la mitad del gasto", en=round(fin9 + 0.9, 2), motivo="sin voz: al volver al corcho, en la cola, la imagen que junta lo dicho", texto=["EN LOS AÑOS DE ULLOA: MÁS DE LA MITAD DEL GASTO", "1750-59 · 59 %     1760-69 · 55 %"],
+# revisión de Karma: la tira, con el borde izquierdo de la foto (medido en pantalla: foto y tira en x 650; con dx 251 la tira caía 128 px a la derecha) y 29 px de aire bajo la foto
+S.pz("RESUMEN9", "tira", 1806, 131, YC + 460, 760, "más de la mitad del gasto", en=round(fin9 + 0.9, 2), motivo="sin voz: al volver al corcho, en la cola, la imagen que junta lo dicho", texto=["EN LOS AÑOS DE ULLOA: MÁS DE LA MITAD DEL GASTO", "1750-59 · 59 %     1760-69 · 55 %"],
      sub="CÁLCULO «PROVISIONAL» Y «CONSERVADOR» · Q, CUADRO 1.2, P. 125", tam=28, filete="#b3261e")
 S.rotulos = []
 S.cierra()

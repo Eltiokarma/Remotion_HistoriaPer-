@@ -304,6 +304,36 @@ en lo nuevo, cuadros mirados uno por uno. **Sin render completo** (CLAUDE §14) 
 2. **18:54, demasiado texto.** Se sacaron los «contra…» y el «CADA RAYA». Los rótulos de las columnas (GASTO, DESVIADO, PBI) los dibuja ahora `DosVaras` bajo la base, como los números de un eje, y el texto encendido queda en cuatro piezas o menos.
 3. **18:33–18:36, el PBI no estaba.** La columna del PBI entra con el cambio de vara (segunda + 0,8 s). Primero se lee «PBI: LO PRODUCIDO» y después «PBI · 48».
 4. **Siluetas (18:03–18:12).** Van a 34 px, en tres renglones, y se quedan hasta 1 s después de que entra el gasto.
-5. **Cierre en el corcho.** La tira RESUMEN9 baja 40 px (YC + 460) y queda alineada al borde izquierdo de la foto.
+5. **Cierre en el corcho.** La tira RESUMEN9 baja 40 px (YC + 460). *Corrección:* en el commit 05c7b98 decía que quedaba alineada al borde izquierdo de la foto, y no era así: medida en pantalla, caía 128 px más a la derecha (716 contra 588). Lo arregla la pasada de alineación de abajo.
 
 `composicion_comprueba --solo s09 --todo` todavía avisa en 11–26 s (los pisos, que son una lista agrupada) y en 106–110 s («casi alineadas» en el corcho, 214 vs 240), que son de antes. V_CUENTA se volvió a aplanar y salió idéntica a la de R2, así que no se subió nada.
+
+## Alineación visual de la ESC 9 (skill `alineacion-visual`, 2026-12-08)
+
+Pedido de Karma, a través de la sesión principal. La auditoría anterior decía «sin avisos de alineación», pero eso valía para la muestra del laboratorio, no para el episodio integrado. Aquí está el episodio, medido en pantalla con `composicion_comprueba.py --solo s09 --todo` y comprobado en cuadros con la rejilla encima.
+
+| Relación que debe leerse | Referencia | Rasgo que coincide | Qué fallaba | Corrección |
+|---|---|---|---|---|
+| El resumen es el pie de la foto | La foto V_CUENTA (objeto clave) | El borde izquierdo | La tira caía 128 px a la derecha de la foto y su borde derecho quedaba a 13 px del de la foto (1737 contra 1750) | dx de 251 a 131: la foto y la tira empiezan en x 650 y entre las dos quedan 29 px de aire (817 → 846). La tira es más ancha que la foto (1101 contra 818 px): se igualan los bordes de inicio, no los dos |
+| El título nombra el gráfico de las décadas | El eje del bloque de barras (960) | El centro | La cartela se ajustaba al texto y su borde derecho quedaba a 14 px del rótulo 1800-09 (1480 contra 1466) | El título queda centrado y su placa se vuelve una banda de 1540 px (de 190 a 1730), con 54 px de vuelo sobre los rótulos de los extremos. Ajustada a las barras (275 → 1645), quedaba a 31 px del rótulo 1750-59, y los rótulos, uno cada 210 px, no dejan otro sitio limpio |
+| La tira de la fuente es el encabezado del corcho | El riel | El borde de arriba | Su borde de arriba quedaba a 28 px del de la foto (229 contra 201) | Sube 26 px. Con el nuevo encuadre, la foto baja a y 309 y la tira se queda en y 199, debajo del riel, así que ya no hay un «casi» |
+| Los porcentajes, cada uno sobre su barra | El tope de cada barra (el dato) | La altura | «Casi» en y entre 59 % y 55 % (280 contra 304) y entre 43 % y 38 % (376 contra 406) | **Se dejan así.** Cada rótulo sigue a su dato: igualarlos mentiría sobre la altura de las barras |
+| Los cuatro pisos son una sola lista | Su título y la región común | El eje 960 | 6 piezas con texto a la vez a los 11–26 s (el título, I–IV y la cautela) | **Se declaran.** Es una lista numerada bajo su título, que entra piso por piso con la voz, más la cautela del autor, que es obligatoria (§1.1·2). Juntarla en una sola pieza haría que los pisos volvieran a entrar todos de golpe |
+| El gráfico de las décadas es una sola pieza | El gráfico | La base común | 16 piezas con texto | **Se declara.** Son rótulos de datos de un mismo gráfico (lo aceptó la sesión principal) |
+
+**Lo que no se pudo:** la tira CUENTA no cae en ninguna línea de la rejilla durante el cierre (106–110 s). El motor la pone en x 169, a 9 px fuera de la banda del margen (96 ± 64), y en y 199, debajo del riel. Probé dx de −470 a −620, un ancho de 470 y la letra a 26: el encuadre del corcho se rehace con cada cambio y la tira vuelve a x 169, o la foto y el resumen pierden su alineación. Lo dejo declarado. Arreglarlo es cosa del motor (el margen del corcho), no de esta escena.
+
+**V_CUENTA** cambió porque la banda del título de las décadas forma parte de la foto. Se volvió a aplanar (sha e4cbeee5…) y se subió sola a R2, con curl PUT. La copia bajada de R2 tiene la misma huella. En el manifiesto solo cambió esa entrada.
+
+### Avisos antes (eed1c38, la integración) y después
+
+| Aviso | Antes | Después |
+|---|---|---|
+| Piezas con texto encendidas, 1106–1140 (el bloque de las dos varas) | 11 | **ya no aparece** (≤ 4) |
+| Piezas a la vista, 1119–1140 | 11 | **ya no aparece** |
+| Piezas encendidas, lista de los pisos | 6 (1061–1069) | 6 (1061–1076, porque los pisos se quedan hasta que entra la regla): declarado |
+| Piezas, gráfico de las décadas, 1141–1154 | 16 | 16: declarado (un gráfico) |
+| «Casi», décadas | 7 grupos (con título contra 1800-09) | 6 grupos, todos entre rótulos de porcentaje: declarados (siguen al dato) |
+| «Casi», cierre | 2 (borde derecho de la foto contra el del resumen; borde de arriba de la foto contra el de CUENTA) | **0** |
+| Piezas sin línea de la rejilla | 1 (CUENTA) | 1 (CUENTA): declarado arriba |
+| Conteo de corridas | activas 3 · visibles 2 · huérfanas 1 · casi 2 | activas 2 · visibles 1 · huérfanas 1 · casi 1 |

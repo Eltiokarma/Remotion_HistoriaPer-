@@ -40898,7 +40898,7 @@
       "en": 0.05,
       "dura": 0.95,
       "x": 21430,
-      "y": 1668,
+      "y": 1642,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CUENTA"
@@ -40906,8 +40906,8 @@
      {
       "en": 5.03,
       "dura": 1.25,
-      "x": 22110,
-      "y": 1604.0,
+      "x": 21990,
+      "y": 1704.0,
       "escala": 2.623,
       "peso": "pesado",
       "motivo": "entra en la foto «LA CUENTA · 1750-1819», que cobra vida (transición 1)"
@@ -40915,9 +40915,9 @@
      {
       "en": 103.84,
       "dura": 1.3,
-      "x": 21958,
-      "y": 1689,
-      "escala": 1.07,
+      "x": 21898,
+      "y": 1699,
+      "escala": 1.077,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTA, RESUMEN9, CUENTA"
      }
@@ -44381,7 +44381,7 @@
       "id": "CUENTA",
       "tipo": "tira",
       "x": 21430,
-      "y": 1440,
+      "y": 1414,
       "ancho": 520,
       "en": 0.68,
       "texto": "LA CUENTA DE QUIROZ · CUADRO 1.2",
@@ -44391,8 +44391,8 @@
      {
       "id": "V_CUENTA",
       "tipo": "ventana",
-      "x": 22110,
-      "y": 1620,
+      "x": 21990,
+      "y": 1720,
       "ancho": 760,
       "en": 4.53,
       "pie": "LA CUENTA · 1750-1819",
@@ -45240,12 +45240,13 @@
          "texto": "LAS SIETE DÉCADAS DEL EPISODIO · Q, CUADRO 1.2, P. 125",
          "x": 960,
          "y": 218,
-         "w": 1040,
+         "w": 1540,
          "en": 89.98,
          "size": 34,
          "color": "papel",
          "fuente": "imprenta",
          "respaldo": true,
+         "alinea": "izquierda",
          "clase": "cifra",
          "respaldoAlfa": 0.86
         },
@@ -45275,8 +45276,8 @@
      {
       "id": "RESUMEN9",
       "tipo": "tira",
-      "x": 22241,
-      "y": 2020,
+      "x": 22121,
+      "y": 2040,
       "ancho": 760,
       "en": 104.44,
       "texto": [
@@ -46575,9 +46576,9 @@
      ]
     },
     "inicio": {
-     "x": 21958,
-     "y": 1689,
-     "escala": 1.07
+     "x": 21898,
+     "y": 1699,
+     "escala": 1.077
     },
     "tomas": [
      {
@@ -50322,7 +50323,7 @@
       "id": "CUENTA",
       "tipo": "tira",
       "x": 21430,
-      "y": 1440,
+      "y": 1414,
       "ancho": 520,
       "en": -1,
       "texto": "LA CUENTA DE QUIROZ · CUADRO 1.2",
@@ -50338,8 +50339,8 @@
      {
       "id": "V_CUENTA",
       "tipo": "ventana",
-      "x": 22110,
-      "y": 1620,
+      "x": 21990,
+      "y": 1720,
       "ancho": 760,
       "en": -1,
       "pie": "LA CUENTA · 1750-1819",
@@ -50370,8 +50371,8 @@
      {
       "id": "RESUMEN9",
       "tipo": "tira",
-      "x": 22241,
-      "y": 2020,
+      "x": 22121,
+      "y": 2040,
       "ancho": 760,
       "en": -1,
       "texto": [
