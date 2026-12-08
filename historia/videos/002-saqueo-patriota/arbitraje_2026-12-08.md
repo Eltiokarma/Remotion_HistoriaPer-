@@ -67,4 +67,4 @@ neutras («VIRREINATO =», «BILLETE =», «PLATA PIÑA =», «PREFECTO =») lle
 ## Lo que queda solo para Gerson
 
 En `decisiones_urgentes_2026-12-08.html`: la licencia comercial de las imágenes de Higgsfield (10 marcas `[VERIFICAR]` de
-herramienta; nada más queda abierto en `fuentes.md`) y escuchar la vista. La bandeja de revisión no se pudo leer desde esta sesión.
+herramienta; nada más queda abierto en `fuentes.md`) y escuchar la vista (`out/ep2-saqueo-patriota-2026-12-08-vista.mp4`, 18:01, 36,7 MB, fuera de git). La bandeja de revisión no se pudo leer desde esta sesión.

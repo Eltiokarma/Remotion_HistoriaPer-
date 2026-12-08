@@ -4144,14 +4144,14 @@
       "fase": "e2",
       "titulo": "Ep. 2 Saqueo patriota: ronda sin observaciones (puentes entre lugares, imágenes corregidas, rigor del riel, auditorías en paralelo con árbitro y vista de baja resolución)",
       "entregable": "historia/videos/002-saqueo-patriota/arbitraje_2026-12-08.md, auditoria_*_2026-12-08.md, rigor_2026-12-08.md, decisiones_urgentes_2026-12-08.html, animatic_construir.py, animatic_escenas.py, linea.json, fuentes.md, 10 recursos nuevos en R2 (imagenes/higgsfield/puentes/ y v10/); vista en historia/out/ep2-vista/ (fuera de git)",
-      "estado": "en_curso",
+      "estado": "hecho",
       "depende_de": [
         "e2k-saqueo-pantalla-a7"
       ],
       "prevista": null,
       "real": {
         "inicio": "2026-12-08",
-        "fin": null
+        "fin": "2026-12-08"
       },
       "bloqueo": null,
       "evidencia": [
@@ -4162,10 +4162,10 @@
       "tiempo": {
         "humano_min": null,
         "agente": null,
-        "render_s": null,
-        "maquina": null
+        "render_s": 2948,
+        "maquina": "contenedor de la sesión en la nube (4 núcleos, 15 GB)"
       },
-      "nota": "En curso: render de la vista."
+      "nota": "Seis auditorías en paralelo (alineación, gancho, color, tipografía, imágenes, rigor) y arbitraje. 8 puentes entre lugares; 6 imágenes corregidas por edición; [VERIFICAR] de fuentes.md de 51 a 10 (las 10 son la licencia de Higgsfield, para Gerson); corcho bajo el riel de 281,0 a 110,5 segundos-pieza (riel_bajo_mide.py). Render medido: 32 427 cuadros a 960 × 540 en 13 tramos, 2948 s; vista recodificada con crf 32: 36,7 MB, 18:00,9 (ffprobe), en historia/out/ep2-saqueo-patriota-2026-12-08-vista.mp4 (fuera de git). La bandeja de revisión no se pudo leer desde esta sesión."
     }
   ]
 }
