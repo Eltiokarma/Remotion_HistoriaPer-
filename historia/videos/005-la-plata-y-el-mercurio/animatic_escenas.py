@@ -731,7 +731,7 @@ S.ventana("V_FUNDICION", X0, 0, "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR", [L("c
           Tx("ANTES: LA QUINTA PARTE", 1160, 560, cinco + 0.3, 28, w=520, sale=sello - 0.2), *caj10, Tx("EN EL PERÚ, DESDE 1736: LA DÉCIMA", 1230, 660, diez + 0.3, 28, w=660, sale=sello - 0.2),
           Tx("QUINTAR = PAGAR AL REY EL QUINTO", 960, YT + 10, quintar, 40, color=DOR, w=1100, enfasis="QUINTAR"),
           Im(rec(MIN + "barra-marcada.png", RC + "barra-plata.png"), 620, 700, 460, golpe5 - 0.05, entra="crece", dura=0.3, peso="tenso", piso=True, z=0.3), Im(rec(MIN + "punzon-martillo.png", RC + "sello-lacre.png"), 760, 520, 220, golpe5 - 0.25, entra="arriba", dura=0.25, peso="tenso", z=0.4, sale=golpe5 + 1.3),
-          Im(RC + "plata-pina-cono.png", 1340, 690, 300, golpe5 + 0.7, piso=True, z=0.3), Tx("CON SELLO: PUEDE VENDERSE", 620, 970, ley, 32, w=700), Tx("SIN SELLO: PROHIBIDO VENDERLA", 1340, 970, ley + 0.5, 32, color=ROJ, w=700, enfasis="PROHIBIDO", tacha=round(ley + 1.6, 2)),
+          Im(RC + "plata-pina-cono.png", 1340, 690, 300, golpe5 + 0.7, piso=True, z=0.3), Tx("CON SELLO: PUEDE VENDERSE", 620, 970, ley, 32, w=700), Tx("SIN SELLO: PROHIBIDO VENDERLA", 1340, 970, ley + 0.5, 32, color=ROJ, w=700, enfasis="PROHIBIDO", tacha=round(ley + 2.3, 2)),   # tachado después de leerla: 29 caracteres a 17 c/s piden 1,7 s (auditoría tipográfica 2026-12-08)
           Tx("Q, P. 92; P. 129, N. 2", 960, 1030, ley + 0.9, 22, fuente="mono", color="ocre", w=420)],
           "Había que llevarla a la fundición oficial", fra - 0.2, y=Y3, rot="1758")
 S.sfx.append({"en": round(golpe5, 2), "nombre": "golpe", "volumen": 0.5})
