@@ -3963,6 +3963,32 @@
       }
     },
     {
+      "id": "e1-alineacion-0203-2135-2026-12-07",
+      "fase": "e1",
+      "titulo": "Ep. 1 · Alineación visual de 2:03 a 21:35 (ESC 1 a 8 y 10)",
+      "entregable": "Cuadros cada 3 s antes y después, sin render; «casi alineadas» de 59 a 10 corridas, piezas pedidas en su sitio final del motor; la ESC 9 queda para después de su auditoría; fuera de zona empeora en la ESC 6 (pendiente)",
+      "estado": "hecho",
+      "depende_de": [
+        "e1-alineacion-0000-0200-2026-12-07"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-07",
+        "fin": "2026-12-07"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/alineacion_0203-2135_2026-12-07.md",
+        "historia/scripts/composicion_comprueba.py"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      }
+    },
+    {
       "id": "e2-nivel-ep1",
       "fase": "e2",
       "titulo": "Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones",

@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **113** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **114** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -108,6 +108,7 @@ gantt
   Ep. 1 · Apuntes de Gerson sobre los dos primeros minutos (G1–G13) :done, e1revisiongerson20261205, 2026-12-05, 1d
   Ep. 1 · Segunda y tercera ronda de apuntes de Gerson (H1–H7, I1–I9) y música continua de la serie :done, e1revisiongerson20261205hi, 2026-12-05, 1d
   Ep. 1 · Alineación visual de 0 00 a 2 00 con el skill de alineación :done, e1alineacion0000020020261207, 2026-12-07, 1d
+  Ep. 1 · Alineación visual de 2 03 a 21 35 (ESC 1 a 8 y 10) :done, e1alineacion0203213520261207, 2026-12-07, 1d
   Ep. 1, 0 36–1 02 auditoría de la cuenta del interino y propuesta con su proporción verdadera :done, e1pep1auditoriacuenta, 2026-12-07, 1d
   Ep. 1, ESC 9 (17 30–19 20) auditoría de «la cuenta de la colonia» y propuesta «dos varas de medir» :done, e1qep1auditoriacuentas09, 2026-12-07, 1d
   section Episodio 0·3 · La deuda defraudada
@@ -674,6 +675,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-07
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [005-la-plata-y-el-mercurio/alineacion_0000-0200_2026-12-07.md](historia/videos/005-la-plata-y-el-mercurio/alineacion_0000-0200_2026-12-07.md) · [005-la-plata-y-el-mercurio/alineacion_0000-0200_antes_despues.jpg](historia/videos/005-la-plata-y-el-mercurio/alineacion_0000-0200_antes_despues.jpg) · [expediente/MapaPapel.tsx](historia/src/components/expediente/MapaPapel.tsx)
+- [x] **Ep. 1 · Alineación visual de 2:03 a 21:35 (ESC 1 a 8 y 10)** `e1-alineacion-0203-2135-2026-12-07` — ✅ hecho
+  - Entregable: Cuadros cada 3 s antes y después, sin render; «casi alineadas» de 59 a 10 corridas, piezas pedidas en su sitio final del motor; la ESC 9 queda para después de su auditoría; fuera de zona empeora en la ESC 6 (pendiente)
+  - Depende de: `e1-alineacion-0000-0200-2026-12-07`
+  - Prevista: — · Real: 2026-12-07
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [005-la-plata-y-el-mercurio/alineacion_0203-2135_2026-12-07.md](historia/videos/005-la-plata-y-el-mercurio/alineacion_0203-2135_2026-12-07.md) · [scripts/composicion_comprueba.py](historia/scripts/composicion_comprueba.py)
 - [x] **Ep. 1, 0:36–1:02: auditoría de la cuenta del interino y propuesta con su proporción verdadera** `e1p-ep1-auditoria-cuenta` — ✅ hecho
   - Entregable: Auditoría con Block, Shaw y Mayer sobre 27 cuadros (uno por segundo) y muestra 22 del laboratorio: 150 montoncitos de un año de paga contra uno, sobre la voz real (12 s). No toca el episodio; se integra si Karma y Gerson la aprueban.
   - Prevista: — · Real: 2026-12-07
