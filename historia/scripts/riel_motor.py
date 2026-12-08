@@ -905,6 +905,15 @@ class Esc:
                         EP.cuenta["tomas_al_piso"] = EP.cuenta.get("tomas_al_piso", 0) + 1
             if g.get("sale"):
                 tomas.append({"en": g["t"], "dura": 1.3, **enc, "peso": "solemne", "motivo": f"vuelve de la foto al corcho, a lo que se clava: {', '.join(ids[:3])}", "ano": g["ano"], "_ids": ids})
+                # y si lo que se clava al volver no se lee (bajo 24 px), la cámara se acerca a eso después de asentarse (auditoría
+                # tipográfica 2026-12-08: la síntesis CICLO quedaba 9 s a 17 px)
+                leer = [i for i in dict.fromkeys(g["ids"]) if C.cuerpo_mundo(P[i]) and P[i].get("en", -1) >= 0]
+                if leer and min(C.cuerpo_mundo(P[i]) for i in leer) * enc["escala"] < C.PISO_CUERPO:
+                    enc2, ids2 = self._abre(leer, g["t"], g.get("emax", 1.3), P)
+                    if enc2["escala"] > enc["escala"] * 1.03:
+                        t2 = max(g["t"] + 1.6, max(P[i]["en"] for i in leer) - 0.2)
+                        tomas.append({"en": round(t2, 2), "dura": 0.95, **enc2, "peso": "pesado", "motivo": f"se acerca a lo que hay que leer: {', '.join(ids2[:3])}", "ano": g["ano"], "_ids": ids2})
+                        EP.cuenta["tomas_al_piso"] = EP.cuenta.get("tomas_al_piso", 0) + 1
             else:
                 d = g.get("dura", 0.95)
                 tomas.append({"en": round(g["t"] - (0.2 if g.get("fijo") else 0.75), 2), "dura": d, **enc, "peso": g.get("peso", "pesado"),

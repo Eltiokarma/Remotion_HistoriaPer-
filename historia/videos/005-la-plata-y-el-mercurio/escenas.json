@@ -910,6 +910,15 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUENTAS, QUIROZ, LIBRO"
      },
      {
+      "en": 61.32,
+      "dura": 0.95,
+      "x": 11150,
+      "y": 778,
+      "escala": 1.3,
+      "peso": "pesado",
+      "motivo": "se acerca a lo que hay que leer: LIBRO, QUIROZ"
+     },
+     {
       "en": 62.81,
       "dura": 0.9,
       "x": 12640,
@@ -964,6 +973,12 @@
       {
        "en": 59.72,
        "dura": 1.3,
+       "ano": 1755,
+       "peso": "pesado"
+      },
+      {
+       "en": 61.32,
+       "dura": 0.95,
        "ano": 1755,
        "peso": "pesado"
       },
@@ -1447,6 +1462,10 @@
             61.02
            ],
            [
+            61.32,
+            62.27
+           ],
+           [
             62.81,
             63.71
            ],
@@ -1487,7 +1506,7 @@
       },
       "atenua": [
        [
-        62.81,
+        61.32,
         103.57
        ]
       ]
@@ -10387,6 +10406,15 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PISCO, ESPINOSA, FACCION"
      },
      {
+      "en": 90.36,
+      "dura": 0.95,
+      "x": 6842,
+      "y": 751,
+      "escala": 1.3,
+      "peso": "pesado",
+      "motivo": "se acerca a lo que hay que leer: FACCION, CASTELL, V_LIMA"
+     },
+     {
       "en": 95.65,
       "dura": 1.25,
       "x": 8590,
@@ -10447,6 +10475,12 @@
       {
        "en": 87.0,
        "dura": 1.3,
+       "ano": 1707,
+       "peso": "pesado"
+      },
+      {
+       "en": 90.36,
+       "dura": 0.95,
        "ano": 1707,
        "peso": "pesado"
       },
@@ -11738,6 +11772,10 @@
       "atenua": [
        [
         53.73,
+        90.36
+       ],
+       [
+        107.28,
         137.95
        ]
       ]
@@ -12392,7 +12430,7 @@
       },
       "atenua": [
        [
-        107.28,
+        90.36,
         137.95
        ]
       ]
@@ -14089,6 +14127,15 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MINA, APONTE, GUAMAN"
      },
      {
+      "en": 57.52,
+      "dura": 0.95,
+      "x": 1970,
+      "y": 305,
+      "escala": 1.3,
+      "peso": "pesado",
+      "motivo": "se acerca a lo que hay que leer: GUAMAN"
+     },
+     {
       "en": 70.47,
       "dura": 2.4,
       "peso": "solemne",
@@ -14116,6 +14163,15 @@
       "escala": 0.6,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_JUICIO, JUECES, CICLO"
+     },
+     {
+      "en": 85.4,
+      "dura": 0.95,
+      "x": 820,
+      "y": 796,
+      "escala": 1.3,
+      "peso": "pesado",
+      "motivo": "se acerca a lo que hay que leer: CICLO"
      }
     ],
     "cursor": {
@@ -14170,6 +14226,12 @@
        "peso": "pesado"
       },
       {
+       "en": 57.52,
+       "dura": 0.95,
+       "ano": 1622,
+       "peso": "pesado"
+      },
+      {
        "en": 70.47,
        "dura": 2.4,
        "ano": 1565,
@@ -14184,6 +14246,12 @@
       {
        "en": 82.5,
        "dura": 1.3,
+       "ano": 1565,
+       "peso": "pesado"
+      },
+      {
+       "en": 85.4,
+       "dura": 0.95,
        "ano": 1565,
        "peso": "pesado"
       }
@@ -14980,7 +15048,7 @@
         55.36
        ],
        [
-        82.5,
+        57.52,
         95.53
        ]
       ]
@@ -16216,6 +16284,10 @@
        [
         55.36,
         82.5
+       ],
+       [
+        85.4,
+        95.53
        ]
       ]
      },
@@ -16435,12 +16507,20 @@
             56.66
            ],
            [
+            57.52,
+            58.47
+           ],
+           [
             70.47,
             74.12
            ],
            [
             82.5,
             83.8
+           ],
+           [
+            85.4,
+            86.35
            ]
           ]
          },
@@ -16466,7 +16546,7 @@
       },
       "atenua": [
        [
-        82.5,
+        57.52,
         95.53
        ]
       ]
@@ -16517,7 +16597,13 @@
       "bando": "denuncio",
       "rot": -1.5,
       "ref": "Q, P. 77",
-      "alto": 297
+      "alto": 297,
+      "atenua": [
+       [
+        85.4,
+        95.53
+       ]
+      ]
      },
      {
       "id": "V_JUICIO",
@@ -16640,7 +16726,13 @@
          "peso": "natural"
         }
        ]
-      }
+      },
+      "atenua": [
+       [
+        85.4,
+        95.53
+       ]
+      ]
      },
      {
       "id": "JUECES",
@@ -18128,9 +18220,9 @@
      ]
     },
     "inicio": {
-     "x": 630,
-     "y": 790,
-     "escala": 0.6
+     "x": 820,
+     "y": 796,
+     "escala": 1.3
     },
     "tomas": [
      {
@@ -18287,6 +18379,15 @@
       "escala": 0.6,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_ROCA, PISOS, V_HORNO"
+     },
+     {
+      "en": 135.28,
+      "dura": 0.95,
+      "x": 15266,
+      "y": 2128,
+      "escala": 1.3,
+      "peso": "pesado",
+      "motivo": "se acerca a lo que hay que leer: PISOS, COMERCIANTES, CASILLAS"
      }
     ],
     "cursor": {
@@ -18391,6 +18492,12 @@
       {
        "en": 133.68,
        "dura": 1.3,
+       "ano": 1758,
+       "peso": "pesado"
+      },
+      {
+       "en": 135.28,
+       "dura": 0.95,
        "ano": 1758,
        "peso": "pesado"
       }
@@ -19887,7 +19994,7 @@
       },
       "atenua": [
        [
-        21.3,
+        -1,
         148.39
        ]
       ]
@@ -19973,7 +20080,7 @@
       "alto": 297,
       "atenua": [
        [
-        21.3,
+        -1,
         148.39
        ]
       ]
@@ -20005,7 +20112,7 @@
       },
       "atenua": [
        [
-        21.3,
+        -1,
         148.39
        ]
       ]
@@ -20038,7 +20145,7 @@
       ],
       "atenua": [
        [
-        21.3,
+        0.0,
         148.39
        ]
       ]
@@ -20059,7 +20166,7 @@
       ],
       "atenua": [
        [
-        21.3,
+        0.0,
         148.39
        ]
       ]
@@ -21084,6 +21191,10 @@
        [
         85.09,
         133.68
+       ],
+       [
+        135.28,
+        148.39
        ]
       ]
      },
@@ -21274,7 +21385,13 @@
          "peso": "natural"
         }
        ]
-      }
+      },
+      "atenua": [
+       [
+        135.28,
+        148.39
+       ]
+      ]
      },
      {
       "id": "V_PLAYA",
@@ -21472,7 +21589,13 @@
          "peso": "natural"
         }
        ]
-      }
+      },
+      "atenua": [
+       [
+        135.28,
+        148.39
+       ]
+      ]
      },
      {
       "id": "COMERCIANTES",
@@ -21491,7 +21614,7 @@
       "atenua": [
        [
         133.68,
-        148.39
+        135.28
        ]
       ]
      },
@@ -21536,6 +21659,10 @@
          [
           133.68,
           134.98
+         ],
+         [
+          135.28,
+          136.23
          ]
         ]
        }
@@ -21555,7 +21682,7 @@
       "atenua": [
        [
         133.68,
-        148.39
+        135.28
        ]
       ]
      },
@@ -21572,7 +21699,7 @@
       "atenua": [
        [
         133.68,
-        148.39
+        135.28
        ]
       ]
      },
@@ -21597,7 +21724,7 @@
       "atenua": [
        [
         133.68,
-        148.39
+        135.28
        ]
       ]
      },
@@ -21704,7 +21831,13 @@
          "peso": "natural"
         }
        ]
-      }
+      },
+      "atenua": [
+       [
+        135.28,
+        148.39
+       ]
+      ]
      },
      {
       "id": "PISOS",
@@ -24759,9 +24892,9 @@
      ]
     },
     "inicio": {
-     "x": 13856,
-     "y": 961,
-     "escala": 0.6
+     "x": 15266,
+     "y": 2128,
+     "escala": 1.3
     },
     "tomas": [
      {
@@ -26960,7 +27093,7 @@
       },
       "atenua": [
        [
-        2.91,
+        -1,
         165.1
        ]
       ]
@@ -27033,7 +27166,7 @@
       },
       "atenua": [
        [
-        2.91,
+        -1,
         165.1
        ]
       ]
@@ -27065,7 +27198,7 @@
       },
       "atenua": [
        [
-        2.91,
+        -1,
         165.1
        ]
       ]
@@ -27086,7 +27219,7 @@
       "alto": 203,
       "atenua": [
        [
-        -1,
+        2.91,
         165.1
        ]
       ]
@@ -27103,7 +27236,7 @@
       "z": 70,
       "atenua": [
        [
-        -1,
+        2.91,
         165.1
        ]
       ]
@@ -27120,7 +27253,7 @@
       "z": 70,
       "atenua": [
        [
-        -1,
+        2.91,
         165.1
        ]
       ]
@@ -27145,7 +27278,7 @@
       "alto": 206,
       "atenua": [
        [
-        -1,
+        2.91,
         165.1
        ]
       ]
@@ -27177,7 +27310,7 @@
       },
       "atenua": [
        [
-        2.91,
+        -1,
         165.1
        ]
       ]
@@ -29500,6 +29633,15 @@
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_CUZCO, TRADICION, TUPAC"
      },
      {
+      "en": 49.68,
+      "dura": 0.95,
+      "x": 17800,
+      "y": 1315,
+      "escala": 1.135,
+      "peso": "pesado",
+      "motivo": "se acerca a lo que hay que leer: TRADICION, TUPAC"
+     },
+     {
       "en": 53.84,
       "dura": 1.0,
       "x": 18600,
@@ -29575,6 +29717,12 @@
       {
        "en": 48.08,
        "dura": 1.3,
+       "ano": 1780,
+       "peso": "pesado"
+      },
+      {
+       "en": 49.68,
+       "dura": 0.95,
        "ano": 1780,
        "peso": "pesado"
       },
@@ -32606,7 +32754,7 @@
       },
       "atenua": [
        [
-        53.84,
+        49.68,
         56.51
        ]
       ]
