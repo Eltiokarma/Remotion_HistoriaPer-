@@ -94,6 +94,25 @@ def prop(src):
     return round(b / a, 3)
 
 
+def toma_lectura(S, en, ids, motivo, escala=1.0, cinta=True, arriba=150, dura=0.95):
+    """Una toma escrita a mano para que lo nombrado se lea a 24 px o más (auditoría de dirección del piso, 2026-12-08). No pasa por
+    `_abre` (que aleja el plano para no cortar piezas del borde). `cinta=True`: el encuadre del motor con la cinta arriba, con
+    `escala` como máximo. `cinta=False`: la cinta sale y queda el riel de cuadro; el borde de arriba del grupo cae a `arriba` px de
+    pantalla (150 por defecto: debajo del riel de cuadro y de las etiquetas de los hitos, que quedan tras él). `ids[0]` es lo que
+    hay que leer: su año es el que marca el cursor del riel."""
+    cj = [caja(EP.piezas[i][1]) for i in ids]
+    if cinta:
+        enc = encuadre(cj, escala)
+    else:
+        x0, x1 = min(c[0] - c[2] / 2 for c in cj), max(c[0] + c[2] / 2 for c in cj)
+        y0, y1 = min(c[1] - c[3] / 2 for c in cj), max(c[1] + c[3] / 2 for c in cj)
+        m = riel_motor.C.CUADRO      # los márgenes del encuadre del motor (110 a los lados, 80 abajo)
+        e = round(min(escala, (1920 - 2 * m["lado"]) / (x1 - x0), (1080 - arriba - m["abajo"]) / (y1 - y0)), 3)
+        enc = {"x": round((x0 + x1) / 2), "y": round(y0 + (540 - arriba) / e), "escala": e}
+    S.tomas_extra.append({"en": round(en, 2), "dura": dura, **enc, "peso": "pesado", "ano": EP.piezas[ids[0]][3], "_ids": list(ids), "motivo": motivo})
+    return enc
+
+
 def etq(texto, en, lado="abajo", size=26, **kw):
     return {"texto": texto, "en": round(en, 2), "lado": lado, "size": size, **kw}
 
@@ -353,9 +372,13 @@ NAVJ, NAVU, PLG = BARCO + "fragata-de-popa.png", BARCO + "navio-frances.png", RC
 S.pz("OCT44", "tira", 1744, 69, 470, 420, "barcos separados", desfase=0.2, texto="OCTUBRE DE 1744 · BARCOS SEPARADOS", sub="Q, P. 65", tam=26, rot=-1)
 S.pz("NAVJ", "recorte", 1744, -150, 650, 170, "barcos separados", desfase=0.4, src=rec(NAVJ, RC + "pluma-tintero.png"), prop=prop(NAVJ), desde=[-260, 0])
 S.pz("NAVU", "recorte", 1744, 150, 700, 240, "barcos separados", desfase=0.5, src=rec(NAVU, NAVJ), prop=prop(NAVU), desde=[260, 0])
-S.pz("JJ44", "foto", 1744, -140, 960, 150, "Juan llegó sin problemas", desfase=0.1, src=RT + "medallon-jorge-juan.png", pie="JUAN", bando="denuncio", rot=2)
-S.pz("LLEGO", "tira", 1744, -43, 1180, 380, "Juan llegó sin problemas", desfase=0.3, texto="LLEGÓ SIN PROBLEMAS", tam=26, rot=1)
-S.pz("CAPT", "tira", 1744, 450, 1100, 520, "La marina británica capturó el barco de Ulloa", desfase=0.2, texto=["CAPTURADO POR LA MARINA BRITÁNICA", "EL BARCO FRANCÉS DE ULLOA"], tam=26, rot=-1)
+S.pz("JJ44", "foto", 1744, -140, 960, 150, "Juan llegó sin problemas", desfase=0.1, src=RT + "medallon-jorge-juan.png", pie="JUAN", bando="denuncio", rot=2, cam=False)
+S.pz("LLEGO", "tira", 1744, -43, 1180, 380, "Juan llegó sin problemas", desfase=0.3, texto="LLEGÓ SIN PROBLEMAS", tam=26, rot=1, cam=False)
+S.pz("CAPT", "tira", 1744, 450, 1100, 520, "La marina británica capturó el barco de Ulloa", desfase=0.2, texto=["CAPTURADO POR LA MARINA BRITÁNICA", "EL BARCO FRANCÉS DE ULLOA"], tam=26, rot=-1, cam=False)
+# auditoría de dirección del piso (2026-12-08): la toma automática juntaba a Juan, LLEGO y CAPT con la cinta arriba y no pasaba de 0,76
+# (LLEGO a 21 px). Una sola toma sin la cinta, a 0,9 (lo que deja el ancho del grupo), con OCT44 justo bajo el riel de cuadro y las etiquetas de 1735 y 1744 fuera de cuadro: el título del viaje, los dos barcos y sus dos destinos, y la foto de Jorge Juan (su cara cambia a «secreto»)
+toma_lectura(S, S.A("Juan llegó sin problemas") - 0.75, ["LLEGO", "CAPT", "JJ44", "NAVJ", "NAVU", "OCT44", "JJ"], cinta=False, arriba=110,
+             motivo="«Juan llegó sin problemas»: los dos barcos y sus dos destinos, y Jorge Juan, que guarda el secreto; la cinta sale y queda el riel de cuadro")
 S.pz("PAPELES", "recorte", 1744, 90, 780, 110, "echó al mar los papeles secretos", desfase=0.1, src=rec(PLG, RC + "pluma-tintero.png"), prop=prop(PLG), rot=-8, desde=[0, -180])
 S.pz("MAR44", "tira", 1744, 210, 1310, 480, "echó al mar los papeles secretos", desfase=0.3, texto="ECHÓ AL MAR LOS PAPELES SECRETOS", tam=26, rot=1)
 S.pz("LOND", "tira", 1746, 300, 280, 480, "la Royal Society", desfase=0.2, texto=["LONDRES · LA ROYAL SOCIETY", "LO HACE MIEMBRO"], tam=26, rot=-1)

@@ -4213,13 +4213,13 @@
       "motivo": "va a lo que nombra la voz: OCT44, NAVJ, NAVU"
      },
      {
-      "en": 27.65,
+      "en": 27.55,
       "dura": 0.95,
       "x": 10318,
-      "y": 600,
-      "escala": 0.761,
+      "y": 918,
+      "escala": 0.896,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: JJ44, LLEGO, CAPT"
+      "motivo": "«Juan llegó sin problemas»: los dos barcos y sus dos destinos, y Jorge Juan, que guarda el secreto; la cinta sale y queda el riel de cuadro"
      },
      {
       "en": 33.43,
@@ -4319,7 +4319,7 @@
        "peso": "pesado"
       },
       {
-       "en": 27.65,
+       "en": 27.55,
        "dura": 0.95,
        "ano": 1744,
        "peso": "pesado"
