@@ -63,6 +63,10 @@ const altoFoto = (ancho: number, aspecto = 0.8) => (ancho * 0.88) / aspecto + an
 /** Alto de la franja que una ficha guarda abajo para su sello (px del mundo; `riel_compone.franja_sello` usa lo mismo). */
 const franjaSello = (ancho: number) => ancho * 0.62 * 0.5 + ancho * 0.06;
 
+/** Cuánto está la cámara dentro de una ventana (0 = en el corcho, 1 = sobre la Mesa): lo opuesto de `kVentana`, sin el foco.
+ * VideoLargo lo usa para bajar el grano de película sobre la madera oscura, donde se lee como temblor (Karma 2026-12-08). */
+export const dentroDeVentana = (t: number, p: P): number => 1 - clamp((2.4 - camara3D(t, p.inicio, p.tomas).escala) / 0.9);
+
 /** La cámara de la escena: las tomas, la inclinación de los viajes por el riel y la deriva lenta de los planos quietos (§19). */
 const camaraEn = (t: number, p: P): Camara => {
   const c = camara3D(t, p.inicio, p.tomas);

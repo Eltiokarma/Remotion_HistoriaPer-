@@ -15,7 +15,8 @@
  "pregunta_central": "¿Hasta qué nivel había llegado la corrupción durante el virreinato?",
  "atmosfera": {
   "grano": 0.08,
-  "vineta": 0.4
+  "vineta": 0.4,
+  "grano_ventana": 0.03
  },
  "excepciones": [
   {

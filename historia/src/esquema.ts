@@ -163,7 +163,12 @@ export const esquemaVideo = z.object({
   paleta: esquemaPaleta,
   pregunta_central: z.string().optional(),
   /** Capa de película sobre todo el video. */
-  atmosfera: z.object({ grano: z.number().min(0).max(1), vineta: z.number().min(0).max(1) }).optional(),
+  atmosfera: z.object({
+    grano: z.number().min(0).max(1),
+    vineta: z.number().min(0).max(1),
+    /** Grano dentro de las ventanas del Riel (la madera oscura): ahí el de 12 Hz se lee como temblor. Si falta, el mismo `grano`. */
+    grano_ventana: z.number().min(0).max(1).optional(),
+  }).optional(),
   /** Reglas de oficio que este video rompe a propósito, cada una con su motivo (CLAUDE.md §1.2). */
   excepciones: z.array(esquemaExcepcion).optional(),
   escenas: z.array(esquemaEscena).min(1),

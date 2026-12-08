@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **116** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **117** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -110,6 +110,7 @@ gantt
   Ep. 1 · Alineación visual de 0 00 a 2 00 con el skill de alineación :done, e1alineacion0000020020261207, 2026-12-07, 1d
   Ep. 1 · Alineación visual de 2 03 a 21 35 (ESC 1 a 8 y 10) :done, e1alineacion0203213520261207, 2026-12-07, 1d
   Motor del corcho · el encuadre lleva al margen de la rejilla el borde que queda a 64 px o menos de él :done, motorencuadremargen20261208, 2026-12-08, 1d
+  Grano de película más bajo dentro de las ventanas del Riel (la madera oscura temblaba) :done, granoventana20261208, 2026-12-08, 1d
   Ep. 1, 0 36–1 02 auditoría de la cuenta del interino y propuesta con su proporción verdadera :done, e1pep1auditoriacuenta, 2026-12-07, 1d
   Ep. 1, ESC 9 (17 30–19 20) auditoría de «la cuenta de la colonia» y propuesta «dos varas de medir» :done, e1qep1auditoriacuentas09, 2026-12-07, 1d
   Ep. 1, ESC 9 «dos varas de medir» integrada en el episodio :done, e1rep1integraciondosvaras, 2026-12-08, 1d
@@ -689,6 +690,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-08
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [scripts/riel_motor.py](historia/scripts/riel_motor.py) · [005-la-plata-y-el-mercurio/escenas.json](historia/videos/005-la-plata-y-el-mercurio/escenas.json)
+- [x] **Grano de película más bajo dentro de las ventanas del Riel (la madera oscura temblaba)** `grano-ventana-2026-12-08` — ✅ hecho
+  - Entregable: atmosfera.grano_ventana (esquema y constructor): VideoLargo baja el grano de 0.08 a 0.03 mientras la cámara del Riel está dentro de una ventana, siguiendo su escala (dentroDeVentana, lo opuesto de kVentana). Clip de prueba 2:30–2:35 a crf 18: 12,1 MB → 6,1 MB; el corcho a 1:01 conserva su grano (3,1 MB contra 1,5 MB con grano bajo)
+  - Depende de: `motor-encuadre-margen-2026-12-08`
+  - Prevista: — · Real: 2026-12-08
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [templates/VideoLargo.tsx](historia/src/templates/VideoLargo.tsx) · [Riel/Escena.tsx](historia/src/escenas/Riel/Escena.tsx) · [src/esquema.ts](historia/src/esquema.ts) · [005-la-plata-y-el-mercurio/escenas.json](historia/videos/005-la-plata-y-el-mercurio/escenas.json)
 - [x] **Ep. 1, 0:36–1:02: auditoría de la cuenta del interino y propuesta con su proporción verdadera** `e1p-ep1-auditoria-cuenta` — ✅ hecho
   - Entregable: Auditoría con Block, Shaw y Mayer sobre 27 cuadros (uno por segundo) y muestra 22 del laboratorio: 150 montoncitos de un año de paga contra uno, sobre la voz real (12 s). No toca el episodio; se integra si Karma y Gerson la aprueban.
   - Prevista: — · Real: 2026-12-07

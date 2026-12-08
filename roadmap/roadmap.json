@@ -4015,6 +4015,34 @@
       }
     },
     {
+      "id": "grano-ventana-2026-12-08",
+      "fase": "e1",
+      "titulo": "Grano de película más bajo dentro de las ventanas del Riel (la madera oscura temblaba)",
+      "entregable": "atmosfera.grano_ventana (esquema y constructor): VideoLargo baja el grano de 0.08 a 0.03 mientras la cámara del Riel está dentro de una ventana, siguiendo su escala (dentroDeVentana, lo opuesto de kVentana). Clip de prueba 2:30–2:35 a crf 18: 12,1 MB → 6,1 MB; el corcho a 1:01 conserva su grano (3,1 MB contra 1,5 MB con grano bajo)",
+      "estado": "hecho",
+      "depende_de": [
+        "motor-encuadre-margen-2026-12-08"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": "2026-12-08"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/src/templates/VideoLargo.tsx",
+        "historia/src/escenas/Riel/Escena.tsx",
+        "historia/src/esquema.ts",
+        "historia/videos/005-la-plata-y-el-mercurio/escenas.json"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor de la sesión"
+      }
+    },
+    {
       "id": "e2-nivel-ep1",
       "fase": "e2",
       "titulo": "Ep. 2 al nivel del Ep. 1 (NIVEL_EP1.md): riel hasta 1849, Castilla firma la ley de 1850 en la voz, gato en cuatro patas y sigiloso, tres preguntas, «se volvió deuda» y eco de la pregunta en negro, actas de 6 campos, rótulos bajo el riel, saturación y medallones",
