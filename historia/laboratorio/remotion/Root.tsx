@@ -26,6 +26,7 @@ import { MuestraLineaDeTiempoB, TOTAL_20B } from '../muestras/20-linea-de-tiempo
 import { muestra21, VARIANTES_21 } from '../muestras/21-fondos-vivos/Muestra';
 import { MuestraCuenta, TOTAL_22 } from '../muestras/22-cuenta-150/Muestra';
 import { MuestraDosVaras, TOTAL_23 } from '../muestras/23-dos-varas/Muestra';
+import { MuestraCajaBaja } from '../muestras/24-caja-baja/Muestra';
 import { ALTO, ANCHO, DURACION, FPS } from './comun';
 
 /**
@@ -71,6 +72,8 @@ const MUESTRAS: { id: string; componente: React.FC; frames?: number }[] = [
   { id: 'lab-22-cuenta-150', componente: MuestraCuenta, frames: TOTAL_22 },
   // la 23: «dos varas de medir» (Ep. 1, ESC 9); 44,5 s porque es el tramo real de la voz (43,3–87,8)
   { id: 'lab-23-dos-varas', componente: MuestraDosVaras, frames: TOTAL_23 },
+  // la 24: bloque 4 de la auditoría tipográfica (mayúsculas o caja baja en frases y citas); 5 piezas del Ep. 1, una por segundo
+  { id: 'lab-24-caja-baja', componente: MuestraCajaBaja },
 ];
 
 /** Cada muestra lleva la misma precarga de texturas que los episodios (VideoLargo). */
