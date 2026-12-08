@@ -1418,8 +1418,8 @@
         {
          "tipo": "texto",
          "texto": [
-          "MÁS DE 150 VECES",
-          "30 000 ENTRE 200"
+          "MÁS DE 150 VECES",
+          "30 000 ENTRE 200"
          ],
          "x": 455,
          "y": 800,
@@ -1537,7 +1537,7 @@
       "ancho": 350,
       "en": 61.4,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
-      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
+      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
       "alto": 194,
@@ -1555,8 +1555,8 @@
       "y": 880,
       "ancho": 500,
       "en": 63.56,
-      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
-      "texto": "DURANTE EL VIRREINATO",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
@@ -1741,7 +1741,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "LAS MÁS ALTAS AUTORIDADES",
+         "texto": "LAS MÁS ALTAS AUTORIDADES",
          "x": 1485.0,
          "y": 280,
          "w": 623,
@@ -1798,7 +1798,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "REGALO: BARRAS DE PLATA",
+         "texto": "REGALO: BARRAS DE PLATA",
          "x": 940,
          "y": 830,
          "w": 572,
@@ -1811,7 +1811,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "EL DÍA DE SU SANTO",
+         "texto": "EL DÍA DE SU SANTO",
          "x": 940,
          "y": 935,
          "w": 441,
@@ -4533,7 +4533,7 @@
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
-      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
+      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
       "alto": 194,
@@ -4551,8 +4551,8 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
-      "texto": "DURANTE EL VIRREINATO",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
@@ -4946,7 +4946,7 @@
         {
          "tipo": "texto",
          "texto": [
-          "MEDIR LA FORMA DE LA TIERRA",
+          "MEDIR LA FORMA DE LA TIERRA",
           "CON CIENTÍFICOS FRANCESES"
          ],
          "x": 1444,
@@ -4964,8 +4964,8 @@
          "tipo": "texto",
          "texto": [
           "ORDEN APARTE:",
-          "INFORMAR AL REY SOBRE",
-          "LOS LUGARES Y SU GENTE"
+          "INFORMAR AL REY SOBRE",
+          "LOS LUGARES Y SU GENTE"
          ],
          "x": 1498,
          "y": 915,
@@ -5083,7 +5083,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "VIRREINATO DEL PERÚ",
+         "texto": "VIRREINATO DEL PERÚ",
          "x": 412,
          "y": 700,
          "w": 393,
@@ -5496,12 +5496,12 @@
         {
          "tipo": "texto",
          "texto": [
-          "TEXTO FUNDADOR DE LA TRADICIÓN ANTICORRUPCIÓN",
+          "TEXTO FUNDADOR DE LA TRADICIÓN ANTICORRUPCIÓN",
           "SEGÚN QUIROZ"
          ],
          "x": 1450,
          "y": 335,
-         "w": 779,
+         "w": 771,
          "en": 64.26,
          "size": 34,
          "color": "papel",
@@ -5583,7 +5583,7 @@
       "en": 70.12,
       "titulo": "CORRUPTELA",
       "texto": [
-       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
+       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
       ],
       "sub": "DICCIONARIO DE AUTORIDADES, 1729",
       "tam": 28,
@@ -7507,7 +7507,7 @@
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
-      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
+      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
       "alto": 194,
@@ -7525,8 +7525,8 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
-      "texto": "DURANTE EL VIRREINATO",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
@@ -8008,7 +8008,7 @@
       "en": -1,
       "titulo": "CORRUPTELA",
       "texto": [
-       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
+       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
       ],
       "sub": "DICCIONARIO DE AUTORIDADES, 1729",
       "tam": 28,
@@ -8203,7 +8203,7 @@
          "tipo": "texto",
          "texto": [
           "CARGO VENAL:",
-          "UN CARGO QUE SE PAGABA PARA OBTENERLO"
+          "UN CARGO QUE SE PAGABA PARA OBTENERLO"
          ],
          "x": 1200,
          "y": 930,
@@ -8371,7 +8371,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "MURIÓ ANTES DE LLEGAR A LIMA",
+         "texto": "MURIÓ ANTES DE LLEGAR A LIMA",
          "x": 500,
          "y": 230,
          "w": 697,
@@ -8422,7 +8422,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "≈ 25 MILLONES DE SOLES DE HOY*",
+         "texto": "≈ 25 MILLONES DE SOLES DE HOY*",
          "x": 1040,
          "y": 980,
          "w": 667,
@@ -8470,8 +8470,8 @@
       "y": 470,
       "ancho": 520,
       "en": 58.35,
-      "titulo": "LO QUE EL VIRREY GANABA",
-      "texto": "ILEGALMENTE, DESDE SU PUESTO",
+      "titulo": "LO QUE EL VIRREY GANABA",
+      "texto": "ILEGALMENTE, DESDE SU PUESTO",
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
@@ -10693,7 +10693,7 @@
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
-      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
+      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
       "alto": 194,
@@ -10711,8 +10711,8 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
-      "texto": "DURANTE EL VIRREINATO",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
@@ -11194,7 +11194,7 @@
       "en": -1,
       "titulo": "CORRUPTELA",
       "texto": [
-       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
+       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
       ],
       "sub": "DICCIONARIO DE AUTORIDADES, 1729",
       "tam": 28,
@@ -11302,8 +11302,8 @@
       "y": 470,
       "ancho": 520,
       "en": -1,
-      "titulo": "LO QUE EL VIRREY GANABA",
-      "texto": "ILEGALMENTE, DESDE SU PUESTO",
+      "titulo": "LO QUE EL VIRREY GANABA",
+      "texto": "ILEGALMENTE, DESDE SU PUESTO",
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
@@ -11589,7 +11589,7 @@
          "tipo": "texto",
          "texto": [
           "FUE EMBAJADOR",
-          "EN SU CORTE"
+          "EN SU CORTE"
          ],
          "x": 1640,
          "y": 700,
@@ -11605,7 +11605,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "1702 · EL VIRREINATO, EN RECOMPENSA",
+         "texto": "1702 · EL VIRREINATO, EN RECOMPENSA",
          "x": 1140,
          "y": 690,
          "w": 1000,
@@ -11622,7 +11622,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "1706 · RECIÉN PUEDE EMBARCARSE",
+         "texto": "1706 · RECIÉN PUEDE EMBARCARSE",
          "x": 1140,
          "y": 790,
          "w": 1000,
@@ -11650,7 +11650,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "PIERDE SUS PROPIEDADES EN BARCELONA",
+         "texto": "PIERDE SUS PROPIEDADES EN BARCELONA",
          "x": 1140,
          "y": 890,
          "w": 1000,
@@ -11708,7 +11708,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "TAL VEZ CONTABA CON RECUPERAR SU FORTUNA",
+         "texto": "TAL VEZ CONTABA CON RECUPERAR SU FORTUNA",
          "x": 1140,
          "y": 890,
          "w": 1000,
@@ -11724,8 +11724,8 @@
         {
          "tipo": "texto",
          "texto": [
-          "LICENCIA DE VIAJE DE COSTUMBRE,",
-          "PERO CON UN SÉQUITO MUY GRANDE: MUCHOS FRANCESES"
+          "LICENCIA DE VIAJE DE COSTUMBRE,",
+          "PERO CON UN SÉQUITO MUY GRANDE: MUCHOS FRANCESES"
          ],
          "x": 1230,
          "y": 730,
@@ -11869,8 +11869,8 @@
       "y": 589,
       "ancho": 360,
       "en": 49.24,
-      "titulo": "SUS SOCIOS",
-      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
+      "titulo": "SUS SOCIOS",
+      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -12284,7 +12284,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "3 BARCOS FRANCESES · PISCO",
+         "texto": "3 BARCOS FRANCESES · PISCO",
          "x": 476,
          "y": 226,
          "w": 720,
@@ -12300,7 +12300,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "LOS BARCOS VAN SIN BANDERA",
+         "texto": "LOS BARCOS VAN SIN BANDERA",
          "x": 476,
          "y": 350,
          "w": 720,
@@ -12320,7 +12320,7 @@
          "tipo": "texto",
          "texto": [
           "ANTONIO MARÍ GINOVÉS,",
-          "SU HOMBRE DE CONFIANZA"
+          "SU HOMBRE DE CONFIANZA"
          ],
          "x": 496,
          "y": 239,
@@ -12350,8 +12350,8 @@
         {
          "tipo": "texto",
          "texto": [
-          "EN PISCO, UN INTERINO OCUPA",
-          "EL LUGAR DEL TITULAR FRANCISCO ESPINOSA"
+          "EN PISCO, UN INTERINO OCUPA",
+          "EL LUGAR DEL TITULAR FRANCISCO ESPINOSA"
          ],
          "x": 496,
          "y": 481,
@@ -12368,7 +12368,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "UNOS 3 MILLONES DE PESOS EN MERCANCÍA",
+         "texto": "UNOS 3 MILLONES DE PESOS EN MERCANCÍA",
          "x": 1362,
          "y": 830,
          "w": 900,
@@ -12384,7 +12384,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "25 %: LA CUARTA PARTE, PARA EL VIRREY",
+         "texto": "25 %: LA CUARTA PARTE, PARA EL VIRREY",
          "x": 1362,
          "y": 925,
          "w": 900,
@@ -12560,10 +12560,10 @@
         },
         {
          "tipo": "texto",
-         "texto": "CERCA DE 100 MILLONES DE PESOS EN 10 AÑOS",
+         "texto": "CERCA DE 100 MILLONES DE PESOS EN 10 AÑOS",
          "x": 1260,
          "y": 226,
-         "w": 1100,
+         "w": 698,
          "en": 100.0,
          "size": 46,
          "color": "papel",
@@ -12574,7 +12574,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "SEGÚN EL FISCAL DEL CONSEJO, 1710",
+         "texto": "SEGÚN EL FISCAL DEL CONSEJO, 1710",
          "x": 1260,
          "y": 340,
          "w": 600,
@@ -12590,7 +12590,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "EL PALACIO DEL VIRREY: UN «BURDEL»",
+         "texto": "EL PALACIO DEL VIRREY: UN «BURDEL»",
          "x": 1260,
          "y": 445,
          "w": 806,
@@ -14456,7 +14456,7 @@
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
-      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
+      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
       "alto": 194,
@@ -14474,8 +14474,8 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
-      "texto": "DURANTE EL VIRREINATO",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
@@ -14957,7 +14957,7 @@
       "en": -1,
       "titulo": "CORRUPTELA",
       "texto": [
-       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
+       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
       ],
       "sub": "DICCIONARIO DE AUTORIDADES, 1729",
       "tam": 28,
@@ -15065,8 +15065,8 @@
       "y": 470,
       "ancho": 520,
       "en": -1,
-      "titulo": "LO QUE EL VIRREY GANABA",
-      "texto": "ILEGALMENTE, DESDE SU PUESTO",
+      "titulo": "LO QUE EL VIRREY GANABA",
+      "texto": "ILEGALMENTE, DESDE SU PUESTO",
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
@@ -15284,8 +15284,8 @@
       "y": 589,
       "ancho": 360,
       "en": -1,
-      "titulo": "SUS SOCIOS",
-      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
+      "titulo": "SUS SOCIOS",
+      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -15571,7 +15571,7 @@
       "ancho": 400,
       "en": 2.2,
       "titulo": "LOS CORREGIDORES",
-      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
+      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
       "sub": "CARGO VENAL DESDE 1678",
       "tam": 28,
       "bando": "investigado",
@@ -15872,7 +15872,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "CÓMPLICES DE LA DOBLE CUENTA",
+         "texto": "CÓMPLICES DE LA DOBLE CUENTA",
          "x": 590,
          "y": 570,
          "w": 516,
@@ -15888,7 +15888,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "TRIBUTO: ENTRE 4 Y 9 PESOS AL AÑO",
+         "texto": "TRIBUTO: ENTRE 4 Y 9 PESOS AL AÑO",
          "x": 470,
          "y": 950,
          "w": 756,
@@ -15904,7 +15904,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "≈ DE UNA A DOS SEMANAS DE TRABAJO EN LA MINA*",
+         "texto": "≈ DE UNA A DOS SEMANAS DE TRABAJO EN LA MINA*",
          "x": 1280,
          "y": 960,
          "w": 807,
@@ -16167,7 +16167,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "REPARTO = VENTA FORZADA DE MERCANCÍAS Y MULAS",
+         "texto": "REPARTO = VENTA FORZADA DE MERCANCÍAS Y MULAS",
          "x": 960,
          "y": 218,
          "w": 1094,
@@ -16208,7 +16208,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "«A PRECIOS EXORBITANTES»",
+         "texto": "«A PRECIOS EXORBITANTES»",
          "x": 1209,
          "y": 990,
          "w": 596,
@@ -16225,7 +16225,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "UNA MULA",
+         "texto": "UNA MULA",
          "x": 542,
          "y": 990,
          "w": 259,
@@ -16319,8 +16319,8 @@
         {
          "tipo": "texto",
          "texto": [
-          "1622: LOS DERRUMBES DE HUANCAVELICA",
-          "MATABAN A MUCHOS INDIOS"
+          "1622: LOS DERRUMBES DE HUANCAVELICA",
+          "MATABAN A MUCHOS INDIOS"
          ],
          "x": 1420,
          "y": 300,
@@ -16553,10 +16553,10 @@
       "y": 509,
       "ancho": 400,
       "en": 57.72,
-      "titulo": "GUAMÁN POMA DE AYALA",
+      "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
+       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -16603,7 +16603,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "JUICIO DE RESIDENCIA",
+         "texto": "JUICIO DE RESIDENCIA",
          "x": 960,
          "y": 226,
          "w": 653,
@@ -16657,7 +16657,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "SOBORNO AL JUEZ · SEGÚN ULLOA Y JUAN",
+         "texto": "SOBORNO AL JUEZ · SEGÚN ULLOA Y JUAN",
          "x": 960,
          "y": 1000,
          "w": 857,
@@ -18688,7 +18688,7 @@
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
-      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
+      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
       "alto": 194,
@@ -18706,8 +18706,8 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
-      "texto": "DURANTE EL VIRREINATO",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
@@ -19201,7 +19201,7 @@
       "en": -1,
       "titulo": "CORRUPTELA",
       "texto": [
-       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
+       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
       ],
       "sub": "DICCIONARIO DE AUTORIDADES, 1729",
       "tam": 28,
@@ -19305,8 +19305,8 @@
       "y": 470,
       "ancho": 520,
       "en": -1,
-      "titulo": "LO QUE EL VIRREY GANABA",
-      "texto": "ILEGALMENTE, DESDE SU PUESTO",
+      "titulo": "LO QUE EL VIRREY GANABA",
+      "texto": "ILEGALMENTE, DESDE SU PUESTO",
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
@@ -19524,8 +19524,8 @@
       "y": 589,
       "ancho": 360,
       "en": -1,
-      "titulo": "SUS SOCIOS",
-      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
+      "titulo": "SUS SOCIOS",
+      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -19811,7 +19811,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "LOS CORREGIDORES",
-      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
+      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
       "sub": "CARGO VENAL DESDE 1678",
       "tam": 28,
       "bando": "investigado",
@@ -20021,10 +20021,10 @@
       "y": 509,
       "ancho": 400,
       "en": -1,
-      "titulo": "GUAMÁN POMA DE AYALA",
+      "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
+       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -20185,7 +20185,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "LA MINA DEL REY · HUANCAVELICA",
+         "texto": "LA MINA DEL REY · HUANCAVELICA",
          "x": 960,
          "y": 226,
          "w": 962,
@@ -20200,7 +20200,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "EL ALMACÉN REAL DE AZOGUE",
+         "texto": "EL ALMACÉN REAL DE AZOGUE",
          "x": 960,
          "y": 226,
          "w": 864,
@@ -20229,7 +20229,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "MONOPOLIO REAL: SOLO EL REY COMPRA Y REPARTE EL MERCURIO",
+         "texto": "MONOPOLIO REAL: SOLO EL REY COMPRA Y REPARTE EL MERCURIO",
          "x": 960,
          "y": 312,
          "w": 1357,
@@ -20268,8 +20268,8 @@
         {
          "tipo": "texto",
          "texto": [
-          "ADELANTOS DEL TESORO",
-          "A LOS MINEROS DE HUANCAVELICA"
+          "ADELANTOS DEL TESORO",
+          "A LOS MINEROS DE HUANCAVELICA"
          ],
          "x": 960,
          "y": 660,
@@ -20351,7 +20351,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "¿PARA QUÉ SERVÍA EL MERCURIO?",
+         "texto": "¿PARA QUÉ SERVÍA EL MERCURIO?",
          "x": 960,
          "y": 226,
          "w": 929,
@@ -20365,7 +20365,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "1 · EL MINERAL SE MUELE",
+         "texto": "1 · EL MINERAL SE MUELE",
          "x": 520,
          "y": 218,
          "w": 540,
@@ -20398,7 +20398,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "2 · SE MEZCLA CON MERCURIO",
+         "texto": "2 · SE MEZCLA CON MERCURIO",
          "x": 1400,
          "y": 218,
          "w": 632,
@@ -20602,7 +20602,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "3 · LA PASTA SE EXPRIME EN UN PAÑO",
+         "texto": "3 · LA PASTA SE EXPRIME EN UN PAÑO",
          "x": 560,
          "y": 218,
          "w": 761,
@@ -20628,7 +20628,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "4 · SE CALIENTA BAJO UNA CAMPANA",
+         "texto": "4 · SE CALIENTA BAJO UNA CAMPANA",
          "x": 1400,
          "y": 218,
          "w": 740,
@@ -20655,7 +20655,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "EL MERCURIO SE VA EN VAPOR…",
+         "texto": "EL MERCURIO SE VA EN VAPOR…",
          "x": 1400,
          "y": 950,
          "w": 660,
@@ -20669,7 +20669,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "…Y UNA PARTE SE RECUPERA",
+         "texto": "…Y UNA PARTE SE RECUPERA",
          "x": 960,
          "y": 852,
          "w": 598,
@@ -20724,7 +20724,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "MASA ESPONJOSA DE PLATA, EN FORMA DE CONO",
+         "texto": "MASA ESPONJOSA DE PLATA, EN FORMA DE CONO",
          "x": 960,
          "y": 970,
          "w": 983,
@@ -20841,7 +20841,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "QUINTO REAL = LA PARTE DEL REY",
+         "texto": "QUINTO REAL = LA PARTE DEL REY",
          "x": 620,
          "y": 440,
          "w": 720,
@@ -20907,10 +20907,10 @@
         },
         {
          "tipo": "texto",
-         "texto": "ANTES: LA QUINTA PARTE",
+         "texto": "ANTES: LA QUINTA PARTE",
          "x": 1160,
          "y": 560,
-         "w": 413,
+         "w": 400,
          "en": 64.32,
          "size": 34,
          "color": "papel",
@@ -21021,10 +21021,10 @@
         },
         {
          "tipo": "texto",
-         "texto": "EN EL PERÚ, DESDE 1736: LA DÉCIMA",
-         "x": 1240,
+         "texto": "EN EL PERÚ, DESDE 1736: LA DÉCIMA",
+         "x": 1230,
          "y": 700,
-         "w": 573,
+         "w": 424,
          "en": 67.68,
          "size": 34,
          "color": "papel",
@@ -21036,8 +21036,8 @@
         },
         {
          "tipo": "texto",
-         "texto": "QUINTAR = PAGAR AL REY EL QUINTO",
-         "x": 980,
+         "texto": "QUINTAR = PAGAR AL REY EL QUINTO",
+         "x": 973,
          "y": 218,
          "w": 774,
          "en": 69.74,
@@ -21158,8 +21158,8 @@
       "y": 2100,
       "ancho": 400,
       "en": 83.08,
-      "titulo": "MINEROS DE AZOGUE",
-      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
+      "titulo": "MINEROS DE AZOGUE",
+      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
       "tam": 28,
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
@@ -21181,7 +21181,7 @@
       "ancho": 300,
       "en": 85.84,
       "titulo": "PARTICULARES",
-      "texto": "COMPRAN EL AZOGUE DESVIADO",
+      "texto": "COMPRAN EL AZOGUE DESVIADO",
       "tam": 28,
       "rot": 1.5,
       "alto": 124,
@@ -21308,7 +21308,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "SIN FUNDICIÓN · SIN QUINTO · SIN SELLO",
+         "texto": "SIN FUNDICIÓN · SIN QUINTO · SIN SELLO",
          "x": 960,
          "y": 975,
          "w": 854,
@@ -21485,7 +21485,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "LA PIÑA SIN QUINTAR PAGA EL CONTRABANDO",
+         "texto": "LA PIÑA SIN QUINTAR PAGA EL CONTRABANDO",
          "x": 840,
          "y": 218,
          "w": 953,
@@ -21498,7 +21498,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "«EL MEDIO PREFERIDO»",
+         "texto": "«EL MEDIO PREFERIDO»",
          "x": 960,
          "y": 292,
          "w": 383,
@@ -21515,8 +21515,8 @@
         {
          "tipo": "texto",
          "texto": [
-          "NI LA LANCHA NI EL BARCO LLEVAN BANDERA:",
-          "EL LIBRO NO DICE DE QUÉ PAÍS ERAN"
+          "NI LA LANCHA NI EL BARCO LLEVAN BANDERA:",
+          "EL LIBRO NO DICE DE QUÉ PAÍS ERAN"
          ],
          "x": 960,
          "y": 990,
@@ -21560,8 +21560,8 @@
       "y": 1970,
       "ancho": 400,
       "en": 110.34,
-      "titulo": "COMERCIANTES DE LIMA",
-      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
+      "titulo": "COMERCIANTES DE LIMA",
+      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -21666,10 +21666,10 @@
       "y": 2330,
       "ancho": 440,
       "en": 112.0,
-      "titulo": "EL LIBRO DEL REY",
+      "titulo": "EL LIBRO DEL REY",
       "texto": [
        "QUINTO REAL: —",
-       "ALCABALA (IMPUESTO A LAS VENTAS): —"
+       "ALCABALA (IMPUESTO A LAS VENTAS): —"
       ],
       "sub": "EL REY PIERDE DOS VECES",
       "tam": 28,
@@ -21723,7 +21723,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "DEUDAS DE LOS MINEROS: AÑOS SIN COBRARSE · SEGÚN ULLOA",
+         "texto": "DEUDAS DE LOS MINEROS: AÑOS SIN COBRARSE · SEGÚN ULLOA",
          "x": 960,
          "y": 218,
          "w": 1265,
@@ -21737,8 +21737,8 @@
         {
          "tipo": "texto",
          "texto": [
-          "SACABAN MINERAL DE LA ROCA QUE SOSTENÍA LA MINA",
-          "Y TAPABAN EL HUECO CON DESMONTE"
+          "SACABAN MINERAL DE LA ROCA QUE SOSTENÍA LA MINA",
+          "Y TAPABAN EL HUECO CON DESMONTE"
          ],
          "x": 960,
          "y": 860,
@@ -21804,10 +21804,10 @@
       "en": 133.98,
       "titulo": "LO DESVIADO, POR PISOS",
       "texto": [
-       "I · EL PREMIO DEL VIRREY",
-       "II · LO QUE SACABAN LOS CARGOS",
-       "III · LAS DEUDAS SIN COBRAR",
-       "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"
+       "I · EL PREMIO DEL VIRREY",
+       "II · LO QUE SACABAN LOS CARGOS",
+       "III · LAS DEUDAS SIN COBRAR",
+       "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"
       ],
       "tam": 28,
       "filete": "#b3261e",
@@ -25481,7 +25481,7 @@
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
-      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
+      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
       "alto": 194,
@@ -25499,8 +25499,8 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
-      "texto": "DURANTE EL VIRREINATO",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
@@ -25982,7 +25982,7 @@
       "en": -1,
       "titulo": "CORRUPTELA",
       "texto": [
-       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
+       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
       ],
       "sub": "DICCIONARIO DE AUTORIDADES, 1729",
       "tam": 28,
@@ -26086,8 +26086,8 @@
       "y": 470,
       "ancho": 520,
       "en": -1,
-      "titulo": "LO QUE EL VIRREY GANABA",
-      "texto": "ILEGALMENTE, DESDE SU PUESTO",
+      "titulo": "LO QUE EL VIRREY GANABA",
+      "texto": "ILEGALMENTE, DESDE SU PUESTO",
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
@@ -26305,8 +26305,8 @@
       "y": 589,
       "ancho": 360,
       "en": -1,
-      "titulo": "SUS SOCIOS",
-      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
+      "titulo": "SUS SOCIOS",
+      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -26592,7 +26592,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "LOS CORREGIDORES",
-      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
+      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
       "sub": "CARGO VENAL DESDE 1678",
       "tam": 28,
       "bando": "investigado",
@@ -26802,10 +26802,10 @@
       "y": 509,
       "ancho": 400,
       "en": -1,
-      "titulo": "GUAMÁN POMA DE AYALA",
+      "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
+       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -27062,8 +27062,8 @@
       "y": 2100,
       "ancho": 400,
       "en": -1,
-      "titulo": "MINEROS DE AZOGUE",
-      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
+      "titulo": "MINEROS DE AZOGUE",
+      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
       "tam": 28,
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
@@ -27085,7 +27085,7 @@
       "ancho": 300,
       "en": -1,
       "titulo": "PARTICULARES",
-      "texto": "COMPRAN EL AZOGUE DESVIADO",
+      "texto": "COMPRAN EL AZOGUE DESVIADO",
       "tam": 28,
       "rot": 1.5,
       "alto": 124,
@@ -27167,8 +27167,8 @@
       "y": 1970,
       "ancho": 400,
       "en": -1,
-      "titulo": "COMERCIANTES DE LIMA",
-      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
+      "titulo": "COMERCIANTES DE LIMA",
+      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -27222,10 +27222,10 @@
       "y": 2330,
       "ancho": 440,
       "en": -1,
-      "titulo": "EL LIBRO DEL REY",
+      "titulo": "EL LIBRO DEL REY",
       "texto": [
        "QUINTO REAL: —",
-       "ALCABALA (IMPUESTO A LAS VENTAS): —"
+       "ALCABALA (IMPUESTO A LAS VENTAS): —"
       ],
       "sub": "EL REY PIERDE DOS VECES",
       "tam": 28,
@@ -27281,10 +27281,10 @@
       "en": -1,
       "titulo": "LO DESVIADO, POR PISOS",
       "texto": [
-       "I · EL PREMIO DEL VIRREY",
-       "II · LO QUE SACABAN LOS CARGOS",
-       "III · LAS DEUDAS SIN COBRAR",
-       "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"
+       "I · EL PREMIO DEL VIRREY",
+       "II · LO QUE SACABAN LOS CARGOS",
+       "III · LAS DEUDAS SIN COBRAR",
+       "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"
       ],
       "tam": 28,
       "filete": "#b3261e",
@@ -27364,10 +27364,10 @@
       "y": 610,
       "ancho": 420,
       "en": 4.6,
-      "titulo": "LOS VEEDORES DE LA MINA",
+      "titulo": "LOS VEEDORES DE LA MINA",
       "texto": [
-       "CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO",
-       "VEEDOR = ENCARGADO DE VIGILAR LA MINA"
+       "CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO",
+       "VEEDOR = ENCARGADO DE VIGILAR LA MINA"
       ],
       "tam": 28,
       "bando": "investigado",
@@ -27872,7 +27872,7 @@
       "ancho": 420,
       "en": 102.74,
       "titulo": "PANAMÁ · 5 DE DICIEMBRE DE 1764",
-      "texto": "ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ",
+      "texto": "ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ",
       "tam": 28,
       "filete": "#3E5C9E",
       "rot": 1,
@@ -27964,8 +27964,8 @@
       "y": 470,
       "ancho": 420,
       "en": 122.42,
-      "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
-      "texto": "COPIA DE LA CARTA DE ULLOA",
+      "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
+      "texto": "COPIA DE LA CARTA DE ULLOA",
       "tam": 28,
       "rot": -1,
       "ref": "Q, N. 74",
@@ -30048,7 +30048,7 @@
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
-      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
+      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
       "alto": 194,
@@ -30066,8 +30066,8 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
-      "texto": "DURANTE EL VIRREINATO",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
@@ -30549,7 +30549,7 @@
       "en": -1,
       "titulo": "CORRUPTELA",
       "texto": [
-       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
+       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
       ],
       "sub": "DICCIONARIO DE AUTORIDADES, 1729",
       "tam": 28,
@@ -30653,8 +30653,8 @@
       "y": 470,
       "ancho": 520,
       "en": -1,
-      "titulo": "LO QUE EL VIRREY GANABA",
-      "texto": "ILEGALMENTE, DESDE SU PUESTO",
+      "titulo": "LO QUE EL VIRREY GANABA",
+      "texto": "ILEGALMENTE, DESDE SU PUESTO",
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
@@ -30872,8 +30872,8 @@
       "y": 589,
       "ancho": 360,
       "en": -1,
-      "titulo": "SUS SOCIOS",
-      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
+      "titulo": "SUS SOCIOS",
+      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -31159,7 +31159,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "LOS CORREGIDORES",
-      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
+      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
       "sub": "CARGO VENAL DESDE 1678",
       "tam": 28,
       "bando": "investigado",
@@ -31369,10 +31369,10 @@
       "y": 509,
       "ancho": 400,
       "en": -1,
-      "titulo": "GUAMÁN POMA DE AYALA",
+      "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
+       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -31629,8 +31629,8 @@
       "y": 2100,
       "ancho": 400,
       "en": -1,
-      "titulo": "MINEROS DE AZOGUE",
-      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
+      "titulo": "MINEROS DE AZOGUE",
+      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
       "tam": 28,
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
@@ -31652,7 +31652,7 @@
       "ancho": 300,
       "en": -1,
       "titulo": "PARTICULARES",
-      "texto": "COMPRAN EL AZOGUE DESVIADO",
+      "texto": "COMPRAN EL AZOGUE DESVIADO",
       "tam": 28,
       "rot": 1.5,
       "alto": 124,
@@ -31734,8 +31734,8 @@
       "y": 1970,
       "ancho": 400,
       "en": -1,
-      "titulo": "COMERCIANTES DE LIMA",
-      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
+      "titulo": "COMERCIANTES DE LIMA",
+      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -31789,10 +31789,10 @@
       "y": 2330,
       "ancho": 440,
       "en": -1,
-      "titulo": "EL LIBRO DEL REY",
+      "titulo": "EL LIBRO DEL REY",
       "texto": [
        "QUINTO REAL: —",
-       "ALCABALA (IMPUESTO A LAS VENTAS): —"
+       "ALCABALA (IMPUESTO A LAS VENTAS): —"
       ],
       "sub": "EL REY PIERDE DOS VECES",
       "tam": 28,
@@ -31848,10 +31848,10 @@
       "en": -1,
       "titulo": "LO DESVIADO, POR PISOS",
       "texto": [
-       "I · EL PREMIO DEL VIRREY",
-       "II · LO QUE SACABAN LOS CARGOS",
-       "III · LAS DEUDAS SIN COBRAR",
-       "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"
+       "I · EL PREMIO DEL VIRREY",
+       "II · LO QUE SACABAN LOS CARGOS",
+       "III · LAS DEUDAS SIN COBRAR",
+       "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"
       ],
       "tam": 28,
       "filete": "#b3261e",
@@ -31909,10 +31909,10 @@
       "y": 610,
       "ancho": 420,
       "en": -1,
-      "titulo": "LOS VEEDORES DE LA MINA",
+      "titulo": "LOS VEEDORES DE LA MINA",
       "texto": [
-       "CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO",
-       "VEEDOR = ENCARGADO DE VIGILAR LA MINA"
+       "CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO",
+       "VEEDOR = ENCARGADO DE VIGILAR LA MINA"
       ],
       "tam": 28,
       "bando": "investigado",
@@ -32190,7 +32190,7 @@
       "ancho": 420,
       "en": -1,
       "titulo": "PANAMÁ · 5 DE DICIEMBRE DE 1764",
-      "texto": "ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ",
+      "texto": "ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ",
       "tam": 28,
       "filete": "#3E5C9E",
       "rot": 1,
@@ -32286,8 +32286,8 @@
       "y": 470,
       "ancho": 420,
       "en": -1,
-      "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
-      "texto": "COPIA DE LA CARTA DE ULLOA",
+      "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
+      "texto": "COPIA DE LA CARTA DE ULLOA",
       "tam": 28,
       "rot": -1,
       "ref": "Q, N. 74",
@@ -32656,7 +32656,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "EL TRIBUTO",
+         "texto": "EL TRIBUTO",
          "x": 1048,
          "y": 986,
          "w": 291,
@@ -32669,7 +32669,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "LA MITA",
+         "texto": "LA MITA",
          "x": 1356,
          "y": 986,
          "w": 209,
@@ -32829,7 +32829,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "LA CORONA ABOLIÓ, EN 1784:",
+         "texto": "LA CORONA ABOLIÓ, EN 1784:",
          "x": 960,
          "y": 226,
          "w": 798,
@@ -33015,8 +33015,8 @@
         {
          "tipo": "texto",
          "texto": [
-          "«LA MISMA AUTORIDAD DESPÓTICA",
-          "QUE LOS CORREGIDORES»"
+          "«LA MISMA AUTORIDAD DESPÓTICA",
+          "QUE LOS CORREGIDORES»"
          ],
          "x": 960,
          "y": 960,
@@ -33041,7 +33041,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "LA VENTA FORZADA SIGUIÓ",
+         "texto": "LA VENTA FORZADA SIGUIÓ",
          "x": 960,
          "y": 350,
          "w": 560,
@@ -35071,7 +35071,7 @@
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
-      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
+      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
       "alto": 194,
@@ -35089,8 +35089,8 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
-      "texto": "DURANTE EL VIRREINATO",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
@@ -35572,7 +35572,7 @@
       "en": -1,
       "titulo": "CORRUPTELA",
       "texto": [
-       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
+       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
       ],
       "sub": "DICCIONARIO DE AUTORIDADES, 1729",
       "tam": 28,
@@ -35676,8 +35676,8 @@
       "y": 470,
       "ancho": 520,
       "en": -1,
-      "titulo": "LO QUE EL VIRREY GANABA",
-      "texto": "ILEGALMENTE, DESDE SU PUESTO",
+      "titulo": "LO QUE EL VIRREY GANABA",
+      "texto": "ILEGALMENTE, DESDE SU PUESTO",
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
@@ -35895,8 +35895,8 @@
       "y": 589,
       "ancho": 360,
       "en": -1,
-      "titulo": "SUS SOCIOS",
-      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
+      "titulo": "SUS SOCIOS",
+      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -36182,7 +36182,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "LOS CORREGIDORES",
-      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
+      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
       "sub": "CARGO VENAL DESDE 1678",
       "tam": 28,
       "bando": "investigado",
@@ -36392,10 +36392,10 @@
       "y": 509,
       "ancho": 400,
       "en": -1,
-      "titulo": "GUAMÁN POMA DE AYALA",
+      "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
+       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -36652,8 +36652,8 @@
       "y": 2100,
       "ancho": 400,
       "en": -1,
-      "titulo": "MINEROS DE AZOGUE",
-      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
+      "titulo": "MINEROS DE AZOGUE",
+      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
       "tam": 28,
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
@@ -36675,7 +36675,7 @@
       "ancho": 300,
       "en": -1,
       "titulo": "PARTICULARES",
-      "texto": "COMPRAN EL AZOGUE DESVIADO",
+      "texto": "COMPRAN EL AZOGUE DESVIADO",
       "tam": 28,
       "rot": 1.5,
       "alto": 124,
@@ -36757,8 +36757,8 @@
       "y": 1970,
       "ancho": 400,
       "en": -1,
-      "titulo": "COMERCIANTES DE LIMA",
-      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
+      "titulo": "COMERCIANTES DE LIMA",
+      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -36812,10 +36812,10 @@
       "y": 2330,
       "ancho": 440,
       "en": -1,
-      "titulo": "EL LIBRO DEL REY",
+      "titulo": "EL LIBRO DEL REY",
       "texto": [
        "QUINTO REAL: —",
-       "ALCABALA (IMPUESTO A LAS VENTAS): —"
+       "ALCABALA (IMPUESTO A LAS VENTAS): —"
       ],
       "sub": "EL REY PIERDE DOS VECES",
       "tam": 28,
@@ -36871,10 +36871,10 @@
       "en": -1,
       "titulo": "LO DESVIADO, POR PISOS",
       "texto": [
-       "I · EL PREMIO DEL VIRREY",
-       "II · LO QUE SACABAN LOS CARGOS",
-       "III · LAS DEUDAS SIN COBRAR",
-       "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"
+       "I · EL PREMIO DEL VIRREY",
+       "II · LO QUE SACABAN LOS CARGOS",
+       "III · LAS DEUDAS SIN COBRAR",
+       "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"
       ],
       "tam": 28,
       "filete": "#b3261e",
@@ -36932,10 +36932,10 @@
       "y": 610,
       "ancho": 420,
       "en": -1,
-      "titulo": "LOS VEEDORES DE LA MINA",
+      "titulo": "LOS VEEDORES DE LA MINA",
       "texto": [
-       "CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO",
-       "VEEDOR = ENCARGADO DE VIGILAR LA MINA"
+       "CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO",
+       "VEEDOR = ENCARGADO DE VIGILAR LA MINA"
       ],
       "tam": 28,
       "bando": "investigado",
@@ -37213,7 +37213,7 @@
       "ancho": 420,
       "en": -1,
       "titulo": "PANAMÁ · 5 DE DICIEMBRE DE 1764",
-      "texto": "ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ",
+      "texto": "ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ",
       "tam": 28,
       "filete": "#3E5C9E",
       "rot": 1,
@@ -37305,8 +37305,8 @@
       "y": 470,
       "ancho": 420,
       "en": -1,
-      "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
-      "texto": "COPIA DE LA CARTA DE ULLOA",
+      "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
+      "texto": "COPIA DE LA CARTA DE ULLOA",
       "tam": 28,
       "rot": -1,
       "ref": "Q, N. 74",
@@ -38217,8 +38217,8 @@
       "y": 1740,
       "ancho": 400,
       "en": 86.54,
-      "titulo": "TRES EMPLEADOS DE LA MINA",
-      "texto": "PRESOS POR UN INTENDENTE, A FINES DE LA DÉCADA DE 1780",
+      "titulo": "TRES EMPLEADOS DE LA MINA",
+      "texto": "PRESOS POR UN INTENDENTE, A FINES DE LA DÉCADA DE 1780",
       "tam": 28,
       "bando": "investigado",
       "rot": -1,
@@ -41379,7 +41379,7 @@
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
-      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
+      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
       "alto": 194,
@@ -41397,8 +41397,8 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
-      "texto": "DURANTE EL VIRREINATO",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
@@ -41880,7 +41880,7 @@
       "en": -1,
       "titulo": "CORRUPTELA",
       "texto": [
-       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
+       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
       ],
       "sub": "DICCIONARIO DE AUTORIDADES, 1729",
       "tam": 28,
@@ -41984,8 +41984,8 @@
       "y": 470,
       "ancho": 520,
       "en": -1,
-      "titulo": "LO QUE EL VIRREY GANABA",
-      "texto": "ILEGALMENTE, DESDE SU PUESTO",
+      "titulo": "LO QUE EL VIRREY GANABA",
+      "texto": "ILEGALMENTE, DESDE SU PUESTO",
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
@@ -42203,8 +42203,8 @@
       "y": 589,
       "ancho": 360,
       "en": -1,
-      "titulo": "SUS SOCIOS",
-      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
+      "titulo": "SUS SOCIOS",
+      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -42490,7 +42490,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "LOS CORREGIDORES",
-      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
+      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
       "sub": "CARGO VENAL DESDE 1678",
       "tam": 28,
       "bando": "investigado",
@@ -42700,10 +42700,10 @@
       "y": 509,
       "ancho": 400,
       "en": -1,
-      "titulo": "GUAMÁN POMA DE AYALA",
+      "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
+       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -42960,8 +42960,8 @@
       "y": 2100,
       "ancho": 400,
       "en": -1,
-      "titulo": "MINEROS DE AZOGUE",
-      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
+      "titulo": "MINEROS DE AZOGUE",
+      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
       "tam": 28,
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
@@ -42983,7 +42983,7 @@
       "ancho": 300,
       "en": -1,
       "titulo": "PARTICULARES",
-      "texto": "COMPRAN EL AZOGUE DESVIADO",
+      "texto": "COMPRAN EL AZOGUE DESVIADO",
       "tam": 28,
       "rot": 1.5,
       "alto": 124,
@@ -43065,8 +43065,8 @@
       "y": 1970,
       "ancho": 400,
       "en": -1,
-      "titulo": "COMERCIANTES DE LIMA",
-      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
+      "titulo": "COMERCIANTES DE LIMA",
+      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -43120,10 +43120,10 @@
       "y": 2330,
       "ancho": 440,
       "en": -1,
-      "titulo": "EL LIBRO DEL REY",
+      "titulo": "EL LIBRO DEL REY",
       "texto": [
        "QUINTO REAL: —",
-       "ALCABALA (IMPUESTO A LAS VENTAS): —"
+       "ALCABALA (IMPUESTO A LAS VENTAS): —"
       ],
       "sub": "EL REY PIERDE DOS VECES",
       "tam": 28,
@@ -43179,10 +43179,10 @@
       "en": -1,
       "titulo": "LO DESVIADO, POR PISOS",
       "texto": [
-       "I · EL PREMIO DEL VIRREY",
-       "II · LO QUE SACABAN LOS CARGOS",
-       "III · LAS DEUDAS SIN COBRAR",
-       "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"
+       "I · EL PREMIO DEL VIRREY",
+       "II · LO QUE SACABAN LOS CARGOS",
+       "III · LAS DEUDAS SIN COBRAR",
+       "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"
       ],
       "tam": 28,
       "filete": "#b3261e",
@@ -43240,10 +43240,10 @@
       "y": 610,
       "ancho": 420,
       "en": -1,
-      "titulo": "LOS VEEDORES DE LA MINA",
+      "titulo": "LOS VEEDORES DE LA MINA",
       "texto": [
-       "CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO",
-       "VEEDOR = ENCARGADO DE VIGILAR LA MINA"
+       "CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO",
+       "VEEDOR = ENCARGADO DE VIGILAR LA MINA"
       ],
       "tam": 28,
       "bando": "investigado",
@@ -43521,7 +43521,7 @@
       "ancho": 420,
       "en": -1,
       "titulo": "PANAMÁ · 5 DE DICIEMBRE DE 1764",
-      "texto": "ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ",
+      "texto": "ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ",
       "tam": 28,
       "filete": "#3E5C9E",
       "rot": 1,
@@ -43613,8 +43613,8 @@
       "y": 470,
       "ancho": 420,
       "en": -1,
-      "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
-      "texto": "COPIA DE LA CARTA DE ULLOA",
+      "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
+      "texto": "COPIA DE LA CARTA DE ULLOA",
       "tam": 28,
       "rot": -1,
       "ref": "Q, N. 74",
@@ -44372,8 +44372,8 @@
       "y": 1740,
       "ancho": 400,
       "en": -1,
-      "titulo": "TRES EMPLEADOS DE LA MINA",
-      "texto": "PRESOS POR UN INTENDENTE, A FINES DE LA DÉCADA DE 1780",
+      "titulo": "TRES EMPLEADOS DE LA MINA",
+      "texto": "PRESOS POR UN INTENDENTE, A FINES DE LA DÉCADA DE 1780",
       "tam": 28,
       "bando": "investigado",
       "rot": -1,
@@ -44522,7 +44522,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "LO DESVIADO, EN CUATRO PISOS",
+         "texto": "LO DESVIADO, EN CUATRO PISOS",
          "x": 960,
          "y": 226,
          "w": 894,
@@ -44536,7 +44536,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "I · EL PREMIO DEL VIRREY",
+         "texto": "I · EL PREMIO DEL VIRREY",
          "x": 960,
          "y": 310,
          "w": 432,
@@ -44550,7 +44550,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "II · LO QUE SACABAN LOS CARGOS",
+         "texto": "II · LO QUE SACABAN LOS CARGOS",
          "x": 960,
          "y": 386,
          "w": 540,
@@ -44564,7 +44564,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "III · LAS DEUDAS SIN COBRAR",
+         "texto": "III · LAS DEUDAS SIN COBRAR",
          "x": 960,
          "y": 462,
          "w": 473,
@@ -44578,7 +44578,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO",
+         "texto": "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO",
          "x": 960,
          "y": 538,
          "w": 846,
@@ -44592,7 +44592,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "«PROVISIONALMENTE», «DE MODO CONSERVADOR»: CALCULADO POR LO BAJO",
+         "texto": "«PROVISIONALMENTE», «DE MODO CONSERVADOR»: CALCULADO POR LO BAJO",
          "x": 960,
          "y": 640,
          "w": 1118,
@@ -44739,7 +44739,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "1750-1759 · LLEGA ULLOA",
+         "texto": "1750-1759 · LLEGA ULLOA",
          "x": 960,
          "y": 200,
          "w": 403,
@@ -44778,9 +44778,9 @@
         {
          "tipo": "texto",
          "texto": [
-          "LO QUE COBRABAN EN UN AÑO",
-          "10 000 TRABAJADORES",
-          "DE LA MINA"
+          "LO QUE COBRABAN EN UN AÑO",
+          "10 000 TRABAJADORES",
+          "DE LA MINA"
          ],
          "x": 1530.0,
          "y": 690,
@@ -44799,7 +44799,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "59 % DEL GASTO",
+         "texto": "59 % DEL GASTO",
          "x": 1530.0,
          "y": 330,
          "w": 580,
@@ -44816,8 +44816,8 @@
         {
          "tipo": "texto",
          "texto": [
-          "PBI ≈ LA PLATA × 10",
-          "SUPUESTO DE QUIROZ"
+          "PBI ≈ LA PLATA × 10",
+          "SUPUESTO DE QUIROZ"
          ],
          "x": 1530.0,
          "y": 520,
@@ -44836,7 +44836,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "4 % DEL PBI",
+         "texto": "4 % DEL PBI",
          "x": 1530.0,
          "y": 500,
          "w": 580,
@@ -44853,8 +44853,8 @@
         {
          "tipo": "texto",
          "texto": [
-          "LOS MISMOS 2 MILLONES,",
-          "DOS VARAS DE MEDIR"
+          "LOS MISMOS 2 MILLONES,",
+          "DOS VARAS DE MEDIR"
          ],
          "x": 1530.0,
          "y": 680,
@@ -44912,7 +44912,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "59 %",
+         "texto": "59 %",
          "x": 330,
          "y": 306,
          "w": 99,
@@ -44941,7 +44941,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "4 %",
+         "texto": "4 %",
          "x": 330,
          "y": 810,
          "w": 99,
@@ -44975,10 +44975,10 @@
         },
         {
          "tipo": "texto",
-         "texto": "55 %",
+         "texto": "55 %",
          "x": 540,
          "y": 330,
-         "w": 96,
+         "w": 97,
          "en": 90.73,
          "size": 26,
          "color": "papel",
@@ -45004,7 +45004,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "4 %",
+         "texto": "4 %",
          "x": 540,
          "y": 810,
          "w": 99,
@@ -45038,7 +45038,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "43 %",
+         "texto": "43 %",
          "x": 750,
          "y": 402,
          "w": 99,
@@ -45067,7 +45067,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "3 %",
+         "texto": "3 %",
          "x": 750,
          "y": 810,
          "w": 99,
@@ -45101,7 +45101,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "38 %",
+         "texto": "38 %",
          "x": 960,
          "y": 432,
          "w": 101,
@@ -45130,7 +45130,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "5 %",
+         "texto": "5 %",
          "x": 960,
          "y": 810,
          "w": 99,
@@ -45164,7 +45164,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "28 %",
+         "texto": "28 %",
          "x": 1170,
          "y": 492,
          "w": 101,
@@ -45193,7 +45193,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "2 %",
+         "texto": "2 %",
          "x": 1170,
          "y": 810,
          "w": 99,
@@ -45227,7 +45227,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "33 %",
+         "texto": "33 %",
          "x": 1380,
          "y": 462,
          "w": 99,
@@ -45256,7 +45256,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "3 %",
+         "texto": "3 %",
          "x": 1380,
          "y": 810,
          "w": 99,
@@ -45290,7 +45290,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "41 %",
+         "texto": "41 %",
          "x": 1590,
          "y": 414,
          "w": 98,
@@ -45319,7 +45319,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "4 %",
+         "texto": "4 %",
          "x": 1590,
          "y": 810,
          "w": 99,
@@ -45333,7 +45333,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "LAS SIETE DÉCADAS DEL EPISODIO",
+         "texto": "LAS SIETE DÉCADAS DEL EPISODIO",
          "x": 960,
          "y": 218,
          "w": 1540,
@@ -45349,7 +45349,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "BARRA: % DEL GASTO · RAYA: LA MITAD · DEBAJO: % DEL PBI",
+         "texto": "BARRA: % DEL GASTO · RAYA: LA MITAD · DEBAJO: % DEL PBI",
          "x": 960,
          "y": 900,
          "w": 967,
@@ -47324,7 +47324,7 @@
       "ancho": 350,
       "en": -1,
       "titulo": "«HISTORIA DE LA CORRUPCIÓN EN EL PERÚ»",
-      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
+      "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
       "alto": 194,
@@ -47342,8 +47342,8 @@
       "y": 880,
       "ancho": 500,
       "en": -1,
-      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
-      "texto": "DURANTE EL VIRREINATO",
+      "titulo": "¿HASTA QUÉ NIVEL HABÍA LLEGADO LA CORRUPCIÓN?",
+      "texto": "DURANTE EL VIRREINATO",
       "sub": "LA PREGUNTA DEL EXPEDIENTE",
       "tam": 34,
       "filete": "#b3261e",
@@ -47825,7 +47825,7 @@
       "en": -1,
       "titulo": "CORRUPTELA",
       "texto": [
-       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
+       "«MALA COSTUMBRE, O ABUSO, INTRODUCIDO CONTRA LA LEY»"
       ],
       "sub": "DICCIONARIO DE AUTORIDADES, 1729",
       "tam": 28,
@@ -47929,8 +47929,8 @@
       "y": 470,
       "ancho": 520,
       "en": -1,
-      "titulo": "LO QUE EL VIRREY GANABA",
-      "texto": "ILEGALMENTE, DESDE SU PUESTO",
+      "titulo": "LO QUE EL VIRREY GANABA",
+      "texto": "ILEGALMENTE, DESDE SU PUESTO",
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
@@ -48148,8 +48148,8 @@
       "y": 589,
       "ancho": 360,
       "en": -1,
-      "titulo": "SUS SOCIOS",
-      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
+      "titulo": "SUS SOCIOS",
+      "texto": "COMERCIANTES DE ALTO RANGO, NACIDOS EN ESPAÑA",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -48435,7 +48435,7 @@
       "ancho": 400,
       "en": -1,
       "titulo": "LOS CORREGIDORES",
-      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
+      "texto": "LA AUTORIDAD DEL REY EN UNA PROVINCIA",
       "sub": "CARGO VENAL DESDE 1678",
       "tam": 28,
       "bando": "investigado",
@@ -48645,10 +48645,10 @@
       "y": 509,
       "ancho": 400,
       "en": -1,
-      "titulo": "GUAMÁN POMA DE AYALA",
+      "titulo": "GUAMÁN POMA DE AYALA",
       "texto": [
-       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
-       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
+       "CRONISTA INDÍGENA · DIBUJÓ LOS ABUSOS",
+       "PARA QUIROZ, EL PRIMER TRATADO CONTRA LA CORRUPCIÓN"
       ],
       "tam": 28,
       "bando": "denuncio",
@@ -48905,8 +48905,8 @@
       "y": 2100,
       "ancho": 400,
       "en": -1,
-      "titulo": "MINEROS DE AZOGUE",
-      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
+      "titulo": "MINEROS DE AZOGUE",
+      "texto": "VENDEN MERCURIO POR SU CUENTA, EN VEZ DE ENTREGARLO AL ALMACÉN DEL REY",
       "tam": 28,
       "bando": "investigado",
       "segun": "SEGÚN ULLOA",
@@ -48928,7 +48928,7 @@
       "ancho": 300,
       "en": -1,
       "titulo": "PARTICULARES",
-      "texto": "COMPRAN EL AZOGUE DESVIADO",
+      "texto": "COMPRAN EL AZOGUE DESVIADO",
       "tam": 28,
       "rot": 1.5,
       "alto": 124,
@@ -49010,8 +49010,8 @@
       "y": 1970,
       "ancho": 400,
       "en": -1,
-      "titulo": "COMERCIANTES DE LIMA",
-      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
+      "titulo": "COMERCIANTES DE LIMA",
+      "texto": "LOS QUE MÁS GANAN CON EL CONTRABANDO",
       "tam": 28,
       "bando": "investigado",
       "rot": 1,
@@ -49065,10 +49065,10 @@
       "y": 2330,
       "ancho": 440,
       "en": -1,
-      "titulo": "EL LIBRO DEL REY",
+      "titulo": "EL LIBRO DEL REY",
       "texto": [
        "QUINTO REAL: —",
-       "ALCABALA (IMPUESTO A LAS VENTAS): —"
+       "ALCABALA (IMPUESTO A LAS VENTAS): —"
       ],
       "sub": "EL REY PIERDE DOS VECES",
       "tam": 28,
@@ -49124,10 +49124,10 @@
       "en": -1,
       "titulo": "LO DESVIADO, POR PISOS",
       "texto": [
-       "I · EL PREMIO DEL VIRREY",
-       "II · LO QUE SACABAN LOS CARGOS",
-       "III · LAS DEUDAS SIN COBRAR",
-       "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"
+       "I · EL PREMIO DEL VIRREY",
+       "II · LO QUE SACABAN LOS CARGOS",
+       "III · LAS DEUDAS SIN COBRAR",
+       "IV · LOS IMPUESTOS PERDIDOS POR EL CONTRABANDO"
       ],
       "tam": 28,
       "filete": "#b3261e",
@@ -49185,10 +49185,10 @@
       "y": 610,
       "ancho": 420,
       "en": -1,
-      "titulo": "LOS VEEDORES DE LA MINA",
+      "titulo": "LOS VEEDORES DE LA MINA",
       "texto": [
-       "CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO",
-       "VEEDOR = ENCARGADO DE VIGILAR LA MINA"
+       "CAMPUZANO Y AFINO · Y SU ASISTENTE, GORDILLO",
+       "VEEDOR = ENCARGADO DE VIGILAR LA MINA"
       ],
       "tam": 28,
       "bando": "investigado",
@@ -49466,7 +49466,7 @@
       "ancho": 420,
       "en": -1,
       "titulo": "PANAMÁ · 5 DE DICIEMBRE DE 1764",
-      "texto": "ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ",
+      "texto": "ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ",
       "tam": 28,
       "filete": "#3E5C9E",
       "rot": 1,
@@ -49558,8 +49558,8 @@
       "y": 470,
       "ancho": 420,
       "en": -1,
-      "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
-      "texto": "COPIA DE LA CARTA DE ULLOA",
+      "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
+      "texto": "COPIA DE LA CARTA DE ULLOA",
       "tam": 28,
       "rot": -1,
       "ref": "Q, N. 74",
@@ -50317,8 +50317,8 @@
       "y": 1740,
       "ancho": 400,
       "en": -1,
-      "titulo": "TRES EMPLEADOS DE LA MINA",
-      "texto": "PRESOS POR UN INTENDENTE, A FINES DE LA DÉCADA DE 1780",
+      "titulo": "TRES EMPLEADOS DE LA MINA",
+      "texto": "PRESOS POR UN INTENDENTE, A FINES DE LA DÉCADA DE 1780",
       "tam": 28,
       "bando": "investigado",
       "rot": -1,
@@ -50606,8 +50606,8 @@
       "y": 658,
       "ancho": 380,
       "en": 15.56,
-      "titulo": "LIMA, 1818 · UNA CARTA",
-      "texto": "UNOS COMERCIANTES",
+      "titulo": "LIMA, 1818 · UNA CARTA",
+      "texto": "UNOS COMERCIANTES",
       "tam": 28,
       "rot": 1.5,
       "ref": "Q, P. 121, N. 150",
@@ -50651,7 +50651,7 @@
       "y": 890,
       "ancho": 400,
       "en": 19.91,
-      "titulo": "300 000 PESOS",
+      "titulo": "300 000 PESOS",
       "texto": "A CAMBIO: AZÚCAR Y TABACO SIN IMPUESTOS, EN LOS BARCOS DE UNA EXPEDICIÓN MILITAR",
       "sub": "SEGÚN UNA CARTA DE 1818",
       "tam": 28,
@@ -51005,7 +51005,7 @@
         {
          "tipo": "texto",
          "texto": [
-          "«NOTICIAS SECRETAS DE AMÉRICA»",
+          "«NOTICIAS SECRETAS DE AMÉRICA»",
           "LONDRES, 1826"
          ],
          "x": 1330,
@@ -51035,7 +51035,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "77 AÑOS DESPUÉS DEL INFORME DE 1749",
+         "texto": "77 AÑOS DESPUÉS DEL INFORME DE 1749",
          "x": 1330,
          "y": 460,
          "w": 803,
@@ -51052,7 +51052,7 @@
          "texto": "EDITOR: DAVID BARRY, COMERCIANTE INGLÉS",
          "x": 1330,
          "y": 620,
-         "w": 793,
+         "w": 497,
          "en": 83.24,
          "size": 34,
          "color": "papel",
@@ -51286,7 +51286,7 @@
         },
         {
          "tipo": "texto",
-         "texto": "LA PLATA PIÑA SIGUE SALIENDO A ESCONDIDAS",
+         "texto": "LA PLATA PIÑA SIGUE SALIENDO A ESCONDIDAS",
          "x": 960,
          "y": 185,
          "w": 963,
@@ -51350,7 +51350,7 @@
       "y": 850,
       "ancho": 420,
       "en": 136.58,
-      "titulo": "PRÓXIMO · LONDRES, 1822",
+      "titulo": "PRÓXIMO · LONDRES, 1822",
       "texto": "SAQUEO PATRIOTA",
       "sub": "EL EXPEDIENTE SIGUE ABIERTO",
       "tam": 34,

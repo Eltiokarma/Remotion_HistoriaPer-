@@ -105,8 +105,68 @@ def ancho_texto(texto, fuente, size, espaciado=0.0):
     return _fuente(fuente).getlength(texto) * size / 100 + espaciado * size * len(texto)
 
 
-def envuelve(texto, fuente, size, ancho, espaciado=0.0):
-    """Las líneas en que el navegador parte `texto` en una caja de `ancho` px (por palabras)."""
+def envuelve(texto, fuente, size, ancho, espaciado=0.0, parejo=False):
+    """Las líneas en que el navegador parte `texto` en una caja de `ancho` px (por palabras; el espacio indivisible de
+    `junta` no corta). `parejo`: como `text-wrap: balance` (Chrome): el mismo número de renglones, del largo más parejo,
+    que se busca angostando la caja mientras no aparezca un renglón más."""
+    out = _voraz(texto, fuente, size, ancho, espaciado)
+    if parejo and len(out) > 1:
+        lo, hi = 0.0, float(ancho)
+        for _ in range(14):
+            mid = (lo + hi) / 2
+            if len(_voraz(texto, fuente, size, mid, espaciado)) <= len(out):
+                hi = mid
+            else:
+                lo = mid
+        out = _voraz(texto, fuente, size, hi, espaciado)
+    return out
+
+
+NBSP = "\u00a0"
+_CORTAS = r"(?:LA|EL|LOS|LAS|UN|UNA|UNOS|DE|DEL|EN|Y|E|A|AL|O|SU|SUS)"     # artículos y preposiciones de una o dos letras
+_MESES = r"(?:ENERO|FEBRERO|MARZO|ABRIL|MAYO|JUNIO|JULIO|AGOSTO|SEPTIEMBRE|SETIEMBRE|OCTUBRE|NOVIEMBRE|DICIEMBRE)"
+
+
+def junta(texto):
+    """Espacio indivisible donde un corte de renglón rompe el sentido (bloque 3 de la auditoría tipográfica, 2026-12-08;
+    skill-tipografico: «mantén unidos el número y su unidad»): la cifra con lo que mide («10 AÑOS», «25 %»), la palabra
+    corta con la que sigue («LA DÉCIMA», «EN PISCO») y el punto medio con lo que tiene delante (no abre renglón)."""
+    if isinstance(texto, (list, tuple)):
+        return [junta(t) for t in texto]
+    if not isinstance(texto, str):
+        return texto
+    # no se encadenan: la cifra no se pega a una palabra corta («5 DE»), ni la palabra corta a una cifra («DE 1764»); si no,
+    # «5 DE DICIEMBRE DE 1764» queda en un bloque que no cabe y la ficha gana un renglón (PANAMÁ, Ep. 1)
+    texto = re.sub(r"\b(\d{1,2}) DE (" + _MESES + r")\b", "\\1" + NBSP + "DE" + NBSP + "\\2", texto, flags=re.I)   # «3 DE MARZO», el día con su mes
+    t = re.sub(r"(\d) (?!" + _CORTAS + r"\b)(?=[A-ZÁÉÍÓÚÑa-záéíóúñ%])", "\\1" + NBSP, texto, flags=re.I)
+    t = re.sub(r"(?<![\wÁÉÍÓÚÑáéíóúñ])(" + _CORTAS + r") (?=[^\s\d])", "\\1" + NBSP, t, flags=re.I)
+    return t.replace(" · ", NBSP + "· ")
+
+
+def junta_si_cabe(texto, fuente, size, ancho, espaciado=0.0):
+    """`junta`, renglón por renglón, solo donde no agrega un renglón: pegar palabras es una preferencia; si el bloque pegado
+    no cabe y obliga a partir en uno más («PANAMÁ · 5 / DE DICIEMBRE / DE 1764»), queda el texto como venía."""
+    if isinstance(texto, (list, tuple)):
+        return [junta_si_cabe(t, fuente, size, ancho, espaciado) for t in texto]
+    if not isinstance(texto, str):
+        return texto
+    j = junta(texto)
+    lj = _voraz(j, fuente, size, ancho, espaciado)
+    cabe = all(ancho_texto(x, fuente, size, espaciado) <= ancho for x in lj if NBSP in x)      # un bloque pegado no se sale de la caja
+    return j if cabe and len(lj) <= len(_voraz(texto, fuente, size, ancho, espaciado)) else texto
+
+
+def junta_ficha(p):
+    """El título y el cuerpo de una ficha, con `junta_si_cabe` al ancho que les deja la ficha (el de `alto_ficha`)."""
+    tam = p.get("tam", 28)
+    disp = p["ancho"] - tam * (1.0 + (0.24 if p.get("filete") else 0))
+    if p.get("titulo"):
+        p["titulo"] = junta_si_cabe(p["titulo"], "imprenta", tam * 1.2, disp, ESPACIADO["imprenta"])
+    if p.get("texto"):
+        p["texto"] = junta_si_cabe(p["texto"], "maquina", sub_de(tam, 0.93), disp, ESPACIADO["maquina"])
+
+
+def _voraz(texto, fuente, size, ancho, espaciado=0.0):
     out, linea = [], ""
     for pal in texto.split(" "):
         prueba = pal if not linea else linea + " " + pal
@@ -254,11 +314,11 @@ def alto_ficha(p):
     if p.get("bando") or p.get("segun"):
         h += tam * 0.6 * 1.15 + tam * 0.34
     if p.get("titulo"):
-        h += len(envuelve(p["titulo"], "imprenta", tam * 1.2, disp, ESPACIADO["imprenta"])) * tam * 1.2 * 1.04 + tam * 0.2
+        h += len(envuelve(p["titulo"], "imprenta", tam * 1.2, disp, ESPACIADO["imprenta"], parejo=True)) * tam * 1.2 * 1.04 + tam * 0.2
     for l in _lineas(p.get("texto")):
         if l:
             cu = sub_de(tam, 0.93)      # el cuerpo, al nivel 3 (Riel/Escena.tsx; auditoría tipográfica 2026-12-08)
-            h += len(envuelve(l, "maquina", cu, disp, ESPACIADO["maquina"])) * cu * 1.2
+            h += len(envuelve(l, "maquina", cu, disp, ESPACIADO["maquina"], parejo=True)) * cu * 1.2
     if p.get("sub"):
         ss = sub_de(tam, 0.56)
         h += len(envuelve(p["sub"], "mono", ss, disp, ESPACIADO["mono"])) * ss * 1.2 + tam * 0.16
@@ -527,7 +587,7 @@ def medir_texto(c):
     esp = ESPACIADO.get(f, 0.0)
     ls = []
     for l in _lineas(c.get("texto")):
-        ls += envuelve(l, f, size, c.get("w", 400) - (36 if c.get("respaldo") else 0), esp)      # la caja es border-box: el relleno de la cartela resta
+        ls += envuelve(l, f, size, c.get("w", 400) - (36 if c.get("respaldo") else 0), esp, parejo=True)      # la caja es border-box: el relleno de la cartela resta
     w, h = max(ancho_texto(l, f, size, esp) for l in ls), len(ls) * size * 1.15
     if c.get("ref"):                          # la referencia, en su renglón chico abajo a la derecha (§24.8)
         rt = c.get("refTam") or ref_tam_capa(c)
@@ -871,6 +931,10 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
     cercano (sin pisar otro texto, un objeto, una cara ni el riel de cuadro); más de TEXTOS_VENTANA carteles a la vez apagan al
     más viejo; un solo acento de color encendido; el fondo baja contraste y saturación si hay carteles encima; contraste medido."""
     err, arr = une_referencias(capas, quien)
+    for c in capas:
+        if c.get("tipo") == "texto":
+            c["texto"] = junta_si_cabe(c.get("texto"), c.get("fuente", "libro"), c.get("size", 40),
+                                       c.get("w", 400) - (36 if c.get("respaldo") else 0), ESPACIADO.get(c.get("fuente", "libro"), 0.0))
     n = {"movidos": 0, "apagados": 0, "respaldos": 0, "tamanos": 0, "lados": 0, "igualados": 0}
     abajo = 1080 - (MARGEN["abajo_con_rotulo"] if hay_rotulo_abajo else MARGEN["abajo"])
     vive = lambda c: (max(a, c.get("en", 0)), min(b, c.get("sale", 9e9)))     # noqa: E731

@@ -364,7 +364,7 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
       : clase === 'cifra' ? tramo(t, c.en, ENTRADA.cifra, 'natural') : clase === 'cita' ? tramo(t, c.en, 0.3, 'solemne')
       : clase === 'concepto' ? tramo(t, c.en, 0.32, 'natural') : 1;
     return (
-      <div style={{ ...base, width: c.w, textAlign: c.alinea === 'izquierda' ? 'left' : c.alinea === 'derecha' ? 'right' : 'center',
+      <div style={{ ...base, width: c.w, textWrap: 'balance', textAlign: c.alinea === 'izquierda' ? 'left' : c.alinea === 'derecha' ? 'right' : 'center',
         fontFamily: fuente[c.fuente as keyof typeof fuente], fontSize: c.size, lineHeight: 1.15, color: enfasis ? pal.papel : color, fontWeight: c.negrita ? 700 : c.fuente === 'mono' ? 600 : 400,
         letterSpacing: espaciadoDe(c.fuente), fontVariantNumeric: c.fuente === 'titulo' ? 'lining-nums' : undefined,
         ...(c.halo ? { WebkitTextStroke: `${Math.max(4, c.size * 0.16)}px ${c.halo}`, paintOrder: 'stroke fill', textShadow: `0 0 10px ${c.halo}, 0 0 20px ${c.halo}` } : {}),

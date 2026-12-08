@@ -463,6 +463,8 @@ class Esc:
             if nv != p.get("tam", 28):
                 EP.cuenta["tamanos"] += 1
             p["tam"] = nv
+        if tipo == "ficha":                               # cortes de renglón por sentido (bloque 3), si no le suman un renglón
+            C.junta_ficha(p)
         if tipo == "foto" and p.get("pie"):               # el pie entra en el borde de su foto, o no va
             tp, a2 = C.tam_pie(p)
             if tp == -1:
