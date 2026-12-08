@@ -163,3 +163,24 @@ Del Ep. 3 se reutilizan la galería (mar, islas, barco, mesa, archivo, vales, Es
 | s10 | `001/s07-tema` (tema del canal provisional) | sin origen anotado en la biblioteca | **[VERIFICAR]** |
 
 Las cuatro dudosas de verdad (sin WAV que las explique): `s02-nadador` (001 y 000), `s06-puente`, `s05-aprender-a-medir` y `s04-capas`; también el tema provisional `s07-tema`. Licencia de toda la familia B: plan Pro de Suno, **[VERIFICAR]** términos vigentes (fila de arriba). s07–s09 son provisionales hasta que Gerson las apruebe de oído.
+
+**Ronda estética de Gerson (2026-12-08): puentes, París y Nueva York de 1980, el carrusel de s03, Lima del 2000.** Todo en `imagenes/higgsfield/v9/` y en R2. Generadas con Higgsfield (`gpt_image_2_6`, calidad alta) con las ilustraciones del episodio como referencia de estilo; son **recreaciones ilustradas, no fotografías ni documentos de época**. Licencia de uso de las salidas: plan de Higgsfield, **[VERIFICAR]** términos vigentes. Ninguna lleva texto legible; nadie muestra el rostro, salvo el medallón de Cueto (abajo). Se revisaron de cerca por coherencia («que no parezcan AI slop», Gerson): cuatro se corrigieron (multitud clonada, libros sin sentido en la escalinata, París sobre el mar, muelle fundido con una mesa).
+
+| Archivo | Trabajo | Qué es |
+|---|---|---|
+| `puente-lima-piscina.png` | `54230ced-7d4b-486c-a441-c63c58ece29c` | s02: la calle de Lima se abre al malecón y la piscina |
+| `puente-piscina-archivo.png` | `d28b1176-1bd8-4066-89bf-cebe21f9c352` | s02: de la piscina, por los vestuarios, a los estantes del archivo |
+| `puente-biblioteca-mar.png` | `ae2bc474-0ffa-49b0-b3fc-b5915b2616cf` | s05: la biblioteca da a un balcón sobre el mar (recortado su marco derecho) |
+| `puente-mar-mesa.png` | `14810838-3973-4674-8cf5-0553bb400ada` (reemplaza a `5f16057f…`) | s05: oficina de un puerto del Callao hacia 1850: el mar por la puerta, el escritorio a la derecha |
+| `puente-paris-ny.png` | `27890c65-de8e-4c57-ae67-5a2c3975a786` (reemplaza a `ed2d6655…`) | s06: techos de París, un 747 sobre las nubes, Manhattan con las Torres Gemelas |
+| `paris-1980.png` | `2c21273e-64e6-44fd-92b7-e4cfd759e3a3` | s06: París hacia 1980 (Torre Eiffel, Sacré-Cœur, columna Morris, un 2CV y un Renault 5) |
+| `ny-1980.png` | `1cec16d5-3b7d-4642-a266-4b7257590275` | s06: Bajo Manhattan desde Nueva Jersey hacia 1980 (Torres Gemelas, taxis Checker) |
+| `lima-2000.png` | `21640e70-9e3f-4f3a-b8e5-c4c16074a9a3` | s04: la misma calle de `lima-calles.png` con fachadas pintadas y autos de la Lima del 2000 |
+| `lima-2000-transicion.mp4` | `298ad65f-6990-4dbf-a503-5bf314eca9ef` (`minimax_h3`, 10 s, de `lima-calles` a `lima-2000`) | s04: las fachadas cambian de color (franja «economía y sociedad · lento»); recodificado a 1920 px |
+| `s03-columna-a.png` | `202b60df-10f7-4caa-add1-b26217b4c218` (edición de `53a8aa2d…`) | s03, de abajo arriba: postulantes de espaldas ante las listas de ingreso, una hacienda abierta a los campesinos (reforma agraria), una refinería con la bandera (nacionalización) |
+| `s03-columna-b.png` | `0a841f17-90d7-4cda-b312-a28fd780ea76` (edición de `ffe3eeb7…`) | s03: oleoducto en el desierto, tanquetas en desfile, la casona de la oligarquía cerrada con cadena, el Palacio con la silueta sin rasgos de Velasco en el balcón |
+| `medallon-cueto.png` | `9ce50d7d-c48d-4840-8320-17f861bc30a4` | s02: redibujo de una foto de Marcos Cueto (abajo) |
+
+**Medallón de Marcos Cueto.** Redibujo con Higgsfield, en el estilo de `medallon-quiroz-b.png`, de la foto *Marcos Cueto ICHST 2025 MRD.jpg* de **Mike Dickison**, licencia **CC BY 4.0**, vía Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Marcos_Cueto_ICHST_2025_MRD.jpg). Crédito: «Foto: Mike Dickison, CC BY 4.0, vía Wikimedia Commons», que va en la descripción del video. La licencia permite obras derivadas con atribución. Se cotejó con la foto: el pelo, la barba, la bufanda y la sonrisa coinciden, y el rostro sale algo más delgado. Es una ilustración basada en la foto, no la foto.
+
+**Retratos que no se pudieron conseguir (2026-12-08).** No hay foto libre de **Félix Denegri Luna** (1919–1998, según Wikidata), **Herbert S. Klein** ni **Franklin Pease**. La única de **Fernand Braudel** en Commons (Jerry Bauer, 1988, solapa de un libro, 434 × 563 px) tiene un pedido de borrado. Siguen como silueta sin rasgos (lección I2) hasta que Gerson dé una foto para redibujar.

@@ -19,7 +19,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent.parent / "scripts"))
-from mesa_lib import Voz, ajustar_fuentes, cam, celdas, eti, fondo, img, medallon, rot, tiza, txt, vivo  # noqa: E402
+from mesa_lib import CELDA, Voz, ajustar_fuentes, cam, celdas, eti, fondo, img, medallon, mover, rot, tiza, txt, vivo  # noqa: E402
 
 V = Voz(AQUI)
 W, FIN = V.W, V.FIN
@@ -48,7 +48,7 @@ def libro(cual, x, y, w, en, titulo, pie=None, **kw):
     src, cx, cy = LIBROS[cual]
     h = w * 4 / 3
     lineas = titulo if isinstance(titulo, list) else [titulo]
-    size = w * (0.095 if len(lineas) <= 2 else 0.075)
+    size = w * kw.pop("escala_titulo", 0.095 if len(lineas) <= 2 else 0.075)
     hijos = [txt(lineas, w * cx, h * cy - (size * 0.2 if pie else 0), w * 0.72, en + 0.2, round(size), "tinta", "titulo", dura=0.4)]
     if pie:
         hijos.append(txt(pie, w * cx, h * cy + size * 0.62 * len(lineas) + size * 0.15, w * 0.72, en + 0.4, round(size * 0.5), "#6b4a2e", "mono", dura=0.4))
@@ -57,6 +57,23 @@ def libro(cual, x, y, w, en, titulo, pie=None, **kw):
 
 def mesa(nivel=0.55):
     return fondo(G3 + "fondo-mesa-expediente.png", apaga=[{"en": 0, "nivel": nivel, "dura": 0.01}])
+
+
+V9 = H + "v9/"  # imágenes de la ronda estética de Gerson del 2026-12-08 (puentes, París y Nueva York de 1980, s03 vertical)
+S2 = 2 * CELDA  # con puentes, los lugares van a 4000 px: entre dos lugares cabe una imagen de transición
+
+
+def celdas_puente(grupos, puentes):
+    """Los lugares a 4000 px y, entre cada par, un puente: una ilustración ancha que une lo que se ve a los dos lados
+    (Gerson, 2026-12-08: «generar imágenes intermedias cuando el movimiento de cámara sea de izquierda a derecha»).
+    El puente aparece solo durante su paneo (`en` → `sale`), para no velar el borde de los lugares cuando la cámara descansa.
+    puentes = [(archivo en v9/, en, sale)]; las celdas de cam() se cuentan de a dos (el lugar k es la celda 2k)."""
+    out = []
+    for k, g in enumerate(grupos):
+        out += mover(g, S2 * k)
+    for k, (src, en, sale) in enumerate(puentes):
+        out.append(img(V9 + src, 960 + S2 * k + CELDA, 540, 2600, round(en, 2), sombra=False, entra="aparece", dura=0.35, sale=round(sale, 2)))
+    return out
 
 
 def velo(color="#14110e", **kw):
@@ -164,11 +181,13 @@ g2b = [*vivo(H + "capas/piscina-recinto.png", cielo=H + "capas/cielo-lima.png", 
        txt(["NADADOR DE COMPETENCIA", "PERÚ · INFANTIL Y JUVENIL"], 1350, 300, 640, pis + 0.3, 30, "papel", "mono", respaldo=True),
        ]
 g2c = [fondo(G3 + "fondo-archivo.png", apaga=[{"en": 0, "nivel": 0.5, "dura": 0.01}]),
-       libro("historia", 640, 560, 300, cue - 0.2, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PRÓLOGO DE M. CUETO",
-           etiqueta=eti(["MARCOS CUETO", "HISTORIADOR · AMIGO DESDE LOS 15"], cue + 0.4)),
+       # Marcos Cueto con su rostro: redibujo de su foto libre (Mike Dickison, CC BY 4.0; fuentes.md), junto a su prólogo
+       medallon(V9 + "medallon-cueto.png", 300, 600, 260, cue - 0.1, etiqueta=eti(["MARCOS CUETO", "HISTORIADOR · AMIGO DESDE LOS 15"], cue + 0.4, "arriba")),
+       libro("historia", 780, 560, 300, cue - 0.2, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PRÓLOGO DE M. CUETO"),
        txt("inagotable", 1260, 560, 760, W(s, 6, "inagotable"), 110, "papel", "libro", peso="solemne", dura=0.9, respaldo=True),
        txt("M. CUETO, PRÓLOGO, P. 15", 1260, 670, 700, W(s, 6, "inagotable") + 0.7, 24, "papel", "mono", respaldo=True)]
-s02 = {"capas": celdas(g2a, g2b, g2c), "camara": [cam(0.3, 0, lima + 3.0, 900, 560, 1.18, "solemne"), cam(pis - 0.4, 1, 1.2), cam(pis + 1.0, 1, 4.5, 1000, 600, 1.15, "solemne"), cam(W(s, 3) - 0.6, 2, 1.6)],
+s02 = {"capas": celdas_puente([g2a, g2b, g2c], [("puente-lima-piscina.png", pis - 0.75, pis + 1.1), ("puente-piscina-archivo.png", W(s, 3) - 1.05, W(s, 3) + 1.0)]),
+       "camara": [cam(0.3, 0, lima + 3.0, 900, 560, 1.18, "solemne"), cam(pis - 0.7, 2, 1.8), cam(pis + 1.2, 2, 4.3, 1000, 600, 1.15, "solemne"), cam(W(s, 3) - 1.0, 4, 2.0)],
        "sfx": [{"en": pis + 0.6, "nombre": "soplo", "volumen": 0.2}],
        "rotulos": [rot(lima, "ficha", "LIMA · 1956", 110, 110, hasta=pis - 0.4),
                    rot(W(s, 4, "piscina"), "tira", "LA DISCIPLINA DE LA PISCINA, A LOS ARCHIVOS", 110, 900, hasta=W(s, 5) + 2.1)]}
@@ -176,16 +195,28 @@ s02 = {"capas": celdas(g2a, g2b, g2c), "camara": [cam(0.3, 0, lima + 3.0, 900, 5
 # ───────── s03 · 1974: la Católica, el gobierno militar, la pregunta ─────────
 s = "s03"
 afi = W(s, 3, "régimen")
-AF = [(445, 520, "REFORMA AGRARIA", W(s, 3, "reforma")), (960, 470, "NACIONALIZACIÓN", W(s, 3, "empresas")), (1475, 520, "UN PAÍS NUEVO", W(s, 3, "país"))]
-g3 = [*vivo(H + "capas/patio-arquitectura.png", cielo=H + "capas/cielo-lima.png", aves=(4, 90, 120, 26, 10))]
+# Gerson, 2026-12-08: primero la Católica con los postulantes buscando su nombre en las listas (de espaldas, sin rostros); después
+# la cámara sube por un carrusel vertical sin cielo (cada imagen termina donde empieza la siguiente): reforma agraria, la
+# refinería nacionalizada, el oleoducto, las tanquetas, la casona de la oligarquía cerrada, y se asienta en el Palacio con la
+# silueta de Velasco en el balcón. Dos columnas de 2160×3840 mostradas a 1920 de ancho (3413 de alto); B pisa 120 px a A.
+HC = 1920 * 3840 / 2160
+YA = 1080 - HC / 2                 # A: su borde de abajo en el borde de abajo del cuadro
+YB = 1080 - HC + 120 - HC / 2      # B: encima de A
+g3 = [img(V9 + "s03-columna-a.png", 960, round(YA, 1), 1920, 0, sombra=False, entra="corte"),
+      img(V9 + "s03-columna-b.png", 960, round(YB, 1), 1920, 0, sombra=False, entra="corte")]
+# los afiches, en pantalla (fijos), en escalón sobre la pared blanca a la derecha del balcón
+AF = [(1440, 330, "REFORMA AGRARIA", W(s, 3, "reforma")), (1440, 480, "NACIONALIZACIÓN", W(s, 3, "empresas")), (1440, 630, "UN PAÍS NUEVO", W(s, 3, "país"))]
 for x, y, t3, en in AF:
-    g3.append({"tipo": "caja", "x": x, "y": y, "w": 380, "h": 120, "color": "#a3322a", "en": en, "entra": "cae", "dura": 0.35,
+    g3.append({"tipo": "caja", "x": x, "y": y, "w": 380, "h": 120, "color": "#a3322a", "en": en, "entra": "cae", "dura": 0.35, "fija": True,
                "hijos": [txt(t3, 190, 60, 360, en, 34, "papel", "afiche", negrita=True)]})
-g3 += [img(H + "obj-volantes.png", 1500, 820, 420, W(s, 4, "trotskista"), entra="cae", etiqueta=eti(["MILITANTE", "PARTIDO TROTSKISTA"], W(s, 4, "trotskista") + 0.3, "izq")),
-       {"tipo": "velo", "color": "#0e0c0a", "w": 2400, "en": W(s, 6) - 0.3, "dura": 0.6, "opacidad": 0.96},
-       txt("¿El país estaba cambiando de verdad?", 1040, 517, 1300, W(s, 6), 56, "papel", "libro"),
-       txt("¿O repetía lo de siempre?", 1040, 612, 1300, W(s, 7), 56, "papel", "libro")]
-s03 = {"capas": g3, "camara": [{"en": W(s, 0), "dura": 14.0, "x": 1040, "y": 560, "escala": 1.16, "peso": "solemne"}],
+g3 += [img(H + "obj-volantes.png", 1440, 860, 380, W(s, 4, "trotskista"), entra="cae", fija=True, etiqueta=eti(["MILITANTE", "PARTIDO TROTSKISTA"], W(s, 4, "trotskista") + 0.3, "izq")),
+       {"tipo": "velo", "color": "#0e0c0a", "w": 2400, "en": W(s, 6) - 0.3, "dura": 0.6, "opacidad": 0.96, "fija": True},
+       {**txt("¿El país estaba cambiando de verdad?", 1040, 517, 1300, W(s, 6), 56, "papel", "libro"), "fija": True},
+       {**txt("¿O repetía lo de siempre?", 1040, 612, 1300, W(s, 7), 56, "papel", "libro"), "fija": True}]
+# la silueta (765, 465 del original) queda en el punto fuerte (640, 400) a escala 1,3: el viaje frena en Velasco antes de nombrarlo
+SIL_X, SIL_Y = 765 * 1920 / 2160, (YB - HC / 2) + 465 * 1920 / 2160
+s03 = {"capas": g3, "camara": [{"en": W(s, 0), "dura": 5.0, "x": 1000, "y": 580, "escala": 1.08, "peso": "solemne"},
+                                {"en": W(s, 1) - 0.1, "dura": 4.7, "x": round(SIL_X - (640 - 960) / 1.3), "y": round(SIL_Y - (400 - 540) / 1.3), "escala": 1.3, "peso": "solemne"}],
        "sfx": [{"en": en + 0.5, "nombre": "afiche", "volumen": 0.35} for _, _, _, en in AF] + [{"en": W(s, 4, "trotskista") + 0.5, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 0, "universidad"), "ficha", ["PUCP · INGRESO 1974", "ENTRE LOS PRIMEROS PUESTOS"], 110, 110, hasta=afi - 0.3),
                    rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=W(s, 5) - 0.2),
@@ -232,8 +263,12 @@ lima = [{"tipo": "imagen", "src": H + "capas/cielo-lima.png", "x": 1200, "y": 16
          "mueve": [{"en": c2, "dura": FIN4 - c2, "x": 1200 - 9 * (FIN4 - c2), "peso": "natural"}]},  # sus nubes pintadas pasan (las «nubes sueltas» se descartaron por caricatura)
         {"tipo": "imagen", "src": H + "capas/lima-calles.png", "x": BW / 2, "y": -19, "w": BW, "en": 0, "entra": "corte", "sombra": False,
          "apaga": [{"en": c2 + 9, "nivel": 0.92, "dura": 5}, {"en": c2 + 17, "nivel": 1, "dura": 6}]},
-        cruza(M5 + "fig-mitayos.png", 271, 207, 760, 1420, c2 + 0.3, 36.0, piso=True),
-        cruza(M5 + "obj-mulas.png", 278, 228, 1800, 1160, c2 + 4.0, 34.0, piso=True)]
+        # la economía y la sociedad cambian lento: la misma calle pasa de casonas a las fachadas pintadas de la Lima del 2000
+        # (Gerson, 2026-12-08). Un clip de 10 s que empieza en la calle de siempre y termina en la imagen pintada, que queda
+        {"tipo": "video", "src": V9 + "lima-2000-transicion.mp4", "x": BW / 2, "y": -19, "w": BW, "h": round(BW * 1080 / 1920), "bucle": 10.0, "ritmo": 1,
+         "en": round(c2 + 0.6, 2), "entra": "corte", "sombra": False},
+        img(V9 + "lima-2000.png", BW / 2, -19, BW, round(c2 + 0.6 + 10.0, 2), entra="aparece", dura=0.3, sombra=False),
+        ]  # sin cargadores ni mulas (Gerson, 2026-12-08)
 # 3 · los andenes (casi no se mueve): la pintura quieta; solo pasan sombras de nubes, muy lento, y brilla el río
 SOMBRA = "radial-gradient(ellipse at center, rgba(22,15,8,0.5) 0%, rgba(22,15,8,0.28) 42%, rgba(22,15,8,0) 70%)"
 andes = [{**img(H + "bg-andes.png", BW / 2, BH / 2, BW, 0, h=BH, encuadre="50% 55%", sombra=False, entra="corte"),
@@ -289,8 +324,11 @@ g5c = [mesa(),
         "pasos": [{"en": W(s, 6, "inflado"), "n": 16, "dura": 2.0}]},
        medallon(H3 + "medallon-silueta-coronel.png", 1120, 420, 120, W(s, 6, "funcionarios")),
        medallon(H3 + "medallon-silueta-anciano.png", 1640, 420, 120, W(s, 6, "funcionarios") + 0.2),
-       libro("tesis", 760, 720, 300, tes - 0.3, ["LA CONSOLIDACIÓN", "DE LA DEUDA", "INTERNA PERUANA"], "TESIS · PUCP · 1980", entra="cae")]
-s05 = {"capas": celdas(g5a, g5b, g5c), "camara": [cam(0.3, 0, 9.0, 1100, 520, 1.16, "solemne"), cam(W(s, 2) - 0.5, 1, 1.4, 960, 540, 1.0), cam(W(s, 2) + 1.0, 1, 8.0, 1060, 520, 1.25, "solemne"), cam(luj - 0.5, 2, 1.4)],
+       # la tesis cae en la mesa libre (tercio derecho bajo), no sobre los lujos; su título de tres renglones más chico, para que quepa
+       # en la etiqueta de la portada (Gerson, 2026-12-08: se salía y quedaba tachado por el borde)
+       libro("tesis", 1000, 790, 280, tes - 0.3, ["LA CONSOLIDACIÓN", "DE LA DEUDA", "INTERNA PERUANA"], "TESIS · PUCP · 1980", entra="cae", escala_titulo=0.06)]
+s05 = {"capas": celdas_puente([g5a, g5b, g5c], [("puente-biblioteca-mar.png", W(s, 2) - 0.85, W(s, 2) + 1.0), ("puente-mar-mesa.png", luj - 0.85, luj + 1.0)]),
+       "camara": [cam(0.3, 0, 9.0, 1100, 520, 1.16, "solemne"), cam(W(s, 2) - 0.8, 2, 1.8, 960, 540, 1.0), cam(W(s, 2) + 1.1, 2, 7.9, 1060, 520, 1.25, "solemne"), cam(luj - 0.8, 4, 1.8)],
        "sfx": [{"en": peo + 0.1, "nombre": "lapiz", "volumen": 0.35}, {"en": W(s, 6, "inflado") + 2.2, "nombre": "golpe", "volumen": 0.3}, {"en": tes + 0.2, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 6, "enriquecieran"), "tira", "DEUDA INFLADA · M. CUETO, PRÓLOGO, P. 18", 110, 110, hasta=tes - 0.2)]}
 
@@ -298,13 +336,15 @@ s05 = {"capas": celdas(g5a, g5b, g5c), "camara": [cam(0.3, 0, 9.0, 1100, 520, 1.
 s = "s06"
 ny, kl, reg = W(s, 2, "nueva york"), W(s, 3, "herbert"), V.f(s, 5)["desde"] - 0.25
 max_en = W(s, 10)
-g6a = [*vivo(H + "capas/paris-techos.png", cielo=H + "capas/cielo-atardecer.png", aves=(6, 170, 160, 20, 11), luces=[(380, 640, 70, "#ffcf7a"), (760, 700, 60, "#ffcf7a"), (1180, 690, 60, "#ffcf7a")]),
+# París y Nueva York como eran en 1980 (Gerson, 2026-12-08): la Torre Eiffel y el Sacré-Cœur; las Torres Gemelas y los taxis Checker
+g6a = [fondo(V9 + "paris-1980.png", nivel=0.85, w=2000),
        txt(["SUS PROFESORES", "SE FORMARON EN PARÍS"], 719, 316, 600, W(s, 1, "profesores"), 28, "papel", "mono", respaldo=True)]
-g6b = [*vivo(H + "capas/ny-skyline.png", cielo=H + "capas/cielo-rio-ny.png", aves=(4, 140, 140, -28, 11), y=600),
+g6b = [fondo(V9 + "ny-1980.png", nivel=0.85, w=2000),
        medallon(QUIROZ_B, 600, 700, 220, ny + 0.4, etiqueta=eti(["COLUMBIA UNIVERSITY", "NUEVA YORK"], ny + 0.8)),
        medallon(H3 + "medallon-silueta-anciano.png", 1300, 700, 200, kl, etiqueta=eti(["HERBERT S. KLEIN", "HISTORIADOR · LE OFRECE UNA BECA"], kl + 0.3)),
        ]
-s06_main = {"capas": celdas(g6a, g6b), "camara": [cam(0.3, 0, 9.0, 1000, 500, 1.14, "solemne"), cam(ny - 0.5, 1, 2.0), cam(ny + 1.6, 1, 8.0, 960, 560, 1.12, "solemne")],
+s06_main = {"capas": celdas_puente([g6a, g6b], [("puente-paris-ny.png", ny - 0.75, ny + 1.7)]),
+            "camara": [cam(0.3, 0, 9.0, 1000, 500, 1.14, "solemne"), cam(ny - 0.7, 2, 2.4), cam(ny + 1.8, 2, 7.8, 960, 560, 1.12, "solemne")],
             "rotulos": [rot(W(s, 0, "comienzos"), "ficha", "COMIENZOS DE LOS AÑOS OCHENTA", 110, 110, hasta=ny - 0.4),
                         rot(W(s, 4, "cuantitativa"), "tira", ["HISTORIA CUANTITATIVA", "EL PASADO CON NÚMEROS"], 110, 110, hasta=reg)]}
 g6c = [mesa(),

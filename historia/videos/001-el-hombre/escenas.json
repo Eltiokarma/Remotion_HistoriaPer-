@@ -1393,7 +1393,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/capas/cielo-lima.png",
-      "x": 2960,
+      "x": 4960,
       "y": 540,
       "w": 2700,
       "en": 0,
@@ -1412,7 +1412,7 @@
        {
         "en": 0,
         "dura": 70,
-        "x": 2610,
+        "x": 4610,
         "peso": "natural"
        }
       ]
@@ -1420,7 +1420,7 @@
      {
       "tipo": "aves",
       "id": "fondo",
-      "x": 2960,
+      "x": 4960,
       "y": 120,
       "w": 1920,
       "h": 120,
@@ -1435,7 +1435,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/capas/piscina-recinto.png",
-      "x": 2960,
+      "x": 4960,
       "y": 540,
       "w": 2040,
       "en": 0,
@@ -1457,7 +1457,7 @@
        "NADADOR DE COMPETENCIA",
        "PERÚ · INFANTIL Y JUVENIL"
       ],
-      "x": 3350,
+      "x": 5350,
       "y": 300,
       "w": 640,
       "en": 7.26,
@@ -1469,7 +1469,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-archivo.png",
-      "x": 4960,
+      "x": 8960,
       "y": 540,
       "w": 2040,
       "en": 0,
@@ -1493,8 +1493,29 @@
      },
      {
       "tipo": "imagen",
+      "src": "imagenes/higgsfield/v9/medallon-cueto.png",
+      "x": 8300,
+      "y": 600,
+      "w": 260,
+      "en": 14.63,
+      "entra": "crece",
+      "peso": "ligero",
+      "dura": 0.45,
+      "etiqueta": {
+       "texto": [
+        "MARCOS CUETO",
+        "HISTORIADOR · AMIGO DESDE LOS 15"
+       ],
+       "en": 15.13,
+       "lado": "arriba",
+       "size": 24,
+       "margen": 14
+      }
+     },
+     {
+      "tipo": "imagen",
       "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
-      "x": 4640,
+      "x": 8780,
       "y": 560,
       "w": 300,
       "en": 14.530000000000001,
@@ -1527,22 +1548,12 @@
         "fuente": "mono",
         "dura": 0.4
        }
-      ],
-      "etiqueta": {
-       "texto": [
-        "MARCOS CUETO",
-        "HISTORIADOR · AMIGO DESDE LOS 15"
-       ],
-       "en": 15.13,
-       "lado": "abajo",
-       "size": 24,
-       "margen": 14
-      }
+      ]
      },
      {
       "tipo": "texto",
       "texto": "inagotable",
-      "x": 5260,
+      "x": 9260,
       "y": 560,
       "w": 760,
       "en": 24.78,
@@ -1556,7 +1567,7 @@
      {
       "tipo": "texto",
       "texto": "M. CUETO, PRÓLOGO, P. 15",
-      "x": 5260,
+      "x": 9260,
       "y": 670,
       "w": 700,
       "en": 25.48,
@@ -1564,6 +1575,30 @@
       "color": "papel",
       "fuente": "mono",
       "respaldo": true
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v9/puente-lima-piscina.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2600,
+      "en": 6.21,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.35,
+      "sale": 8.06
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v9/puente-piscina-archivo.png",
+      "x": 6960,
+      "y": 540,
+      "w": 2600,
+      "en": 11.49,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.35,
+      "sale": 13.54
      }
     ],
     "camara": [
@@ -1576,25 +1611,25 @@
       "peso": "solemne"
      },
      {
-      "en": 6.56,
-      "dura": 1.2,
-      "x": 2960,
+      "en": 6.26,
+      "dura": 1.8,
+      "x": 4960,
       "y": 540,
       "escala": 1,
       "peso": "pesado"
      },
      {
-      "en": 7.96,
-      "dura": 4.5,
-      "x": 3000,
+      "en": 8.16,
+      "dura": 4.3,
+      "x": 5000,
       "y": 600,
       "escala": 1.15,
       "peso": "solemne"
      },
      {
-      "en": 11.94,
-      "dura": 1.6,
-      "x": 4960,
+      "en": 11.54,
+      "dura": 2.0,
+      "x": 8960,
       "y": 540,
       "escala": 1,
       "peso": "pesado"
@@ -1670,75 +1705,35 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/cielo-lima.png",
+      "src": "imagenes/higgsfield/v9/s03-columna-a.png",
       "x": 960,
-      "y": 540,
-      "w": 2700,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "z": -1.2,
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.8,
-        "dura": 0.01
-       }
-      ],
-      "mueve": [
-       {
-        "en": 0,
-        "dura": 70,
-        "x": 610,
-        "peso": "natural"
-       }
-      ]
-     },
-     {
-      "tipo": "aves",
-      "id": "fondo",
-      "x": 960,
-      "y": 90,
+      "y": -626.7,
       "w": 1920,
-      "h": 120,
-      "n": 4,
-      "vel": 26,
-      "size": 10,
       "en": 0,
-      "entra": "corte",
-      "semilla": 94,
-      "z": -0.7749999999999999
+      "sombra": false,
+      "entra": "corte"
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/patio-arquitectura.png",
+      "src": "imagenes/higgsfield/v9/s03-columna-b.png",
       "x": 960,
-      "y": 540,
-      "w": 2040,
+      "y": -3920.0,
+      "w": 1920,
       "en": 0,
-      "id": "fondo",
       "sombra": false,
-      "entra": "corte",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.8,
-        "dura": 0.01
-       }
-      ],
-      "z": -0.35
+      "entra": "corte"
      },
      {
       "tipo": "caja",
-      "x": 445,
-      "y": 520,
+      "x": 1440,
+      "y": 330,
       "w": 380,
       "h": 120,
       "color": "#a3322a",
       "en": 13.39,
       "entra": "cae",
       "dura": 0.35,
+      "fija": true,
       "hijos": [
        {
         "tipo": "texto",
@@ -1756,14 +1751,15 @@
      },
      {
       "tipo": "caja",
-      "x": 960,
-      "y": 470,
+      "x": 1440,
+      "y": 480,
       "w": 380,
       "h": 120,
       "color": "#a3322a",
       "en": 14.4,
       "entra": "cae",
       "dura": 0.35,
+      "fija": true,
       "hijos": [
        {
         "tipo": "texto",
@@ -1781,14 +1777,15 @@
      },
      {
       "tipo": "caja",
-      "x": 1475,
-      "y": 520,
+      "x": 1440,
+      "y": 630,
       "w": 380,
       "h": 120,
       "color": "#a3322a",
       "en": 12.67,
       "entra": "cae",
       "dura": 0.35,
+      "fija": true,
       "hijos": [
        {
         "tipo": "texto",
@@ -1807,11 +1804,12 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-volantes.png",
-      "x": 1500,
-      "y": 820,
-      "w": 420,
+      "x": 1440,
+      "y": 860,
+      "w": 380,
       "en": 21.06,
       "entra": "cae",
+      "fija": true,
       "etiqueta": {
        "texto": [
         "MILITANTE",
@@ -1829,7 +1827,8 @@
       "w": 2400,
       "en": 30.18,
       "dura": 0.6,
-      "opacidad": 0.96
+      "opacidad": 0.96,
+      "fija": true
      },
      {
       "tipo": "texto",
@@ -1840,7 +1839,8 @@
       "en": 30.48,
       "size": 56,
       "color": "papel",
-      "fuente": "libro"
+      "fuente": "libro",
+      "fija": true
      },
      {
       "tipo": "texto",
@@ -1851,16 +1851,25 @@
       "en": 32.66,
       "size": 56,
       "color": "papel",
-      "fuente": "libro"
+      "fuente": "libro",
+      "fija": true
      }
     ],
     "camara": [
      {
       "en": 0.3,
-      "dura": 14.0,
-      "x": 1040,
-      "y": 560,
-      "escala": 1.16,
+      "dura": 5.0,
+      "x": 1000,
+      "y": 580,
+      "escala": 1.08,
+      "peso": "solemne"
+     },
+     {
+      "en": 6.0,
+      "dura": 4.7,
+      "x": 926,
+      "y": -5106,
+      "escala": 1.3,
       "peso": "solemne"
      }
     ],
@@ -2132,42 +2141,28 @@
         ]
        },
        {
-        "tipo": "imagen",
-        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/fig-mitayos.png",
-        "x": 760,
-        "y": 207,
-        "w": 271,
-        "en": 20.7,
+        "tipo": "video",
+        "src": "imagenes/higgsfield/v9/lima-2000-transicion.mp4",
+        "x": 850.0,
+        "y": -19,
+        "w": 1700,
+        "h": 956,
+        "bucle": 10.0,
+        "ritmo": 1,
+        "en": 21.0,
         "entra": "corte",
-        "sombra": false,
-        "mueve": [
-         {
-          "en": 20.7,
-          "dura": 36.0,
-          "x": 1420,
-          "peso": "natural"
-         }
-        ],
-        "piso": true
+        "sombra": false
        },
        {
         "tipo": "imagen",
-        "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/obj-mulas.png",
-        "x": 1800,
-        "y": 228,
-        "w": 278,
-        "en": 24.4,
-        "entra": "corte",
-        "sombra": false,
-        "mueve": [
-         {
-          "en": 24.4,
-          "dura": 34.0,
-          "x": 1160,
-          "peso": "natural"
-         }
-        ],
-        "piso": true
+        "src": "imagenes/higgsfield/v9/lima-2000.png",
+        "x": 850.0,
+        "y": -19,
+        "w": 1700,
+        "en": 31.0,
+        "entra": "aparece",
+        "dura": 0.3,
+        "sombra": false
        }
       ],
       "etiqueta": {
@@ -2644,7 +2639,7 @@
      {
       "tipo": "aves",
       "id": "fondo",
-      "x": 2960,
+      "x": 4960,
       "y": 200,
       "w": 1920,
       "h": 240,
@@ -2659,7 +2654,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/bg-mar-panoramico.png",
-      "x": 2960,
+      "x": 4960,
       "y": 540,
       "w": 2700,
       "en": 0,
@@ -2678,7 +2673,7 @@
        {
         "en": 0,
         "dura": 60,
-        "x": 2760,
+        "x": 4760,
         "peso": "natural"
        }
       ]
@@ -2686,7 +2681,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/isla-guano-lejana.png",
-      "x": 3580,
+      "x": 5580,
       "y": 440,
       "w": 620,
       "en": 0,
@@ -2708,7 +2703,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/isla-guano-completa.png",
-      "x": 2980,
+      "x": 4980,
       "y": 420,
       "w": 1200,
       "en": 0,
@@ -2733,7 +2728,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png",
-      "x": 2540,
+      "x": 4540,
       "y": 760,
       "w": 440,
       "en": 0,
@@ -2755,7 +2750,7 @@
        {
         "en": 0,
         "dura": 14,
-        "x": 2700,
+        "x": 4700,
         "peso": "natural"
        }
       ],
@@ -2770,7 +2765,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/fondo-mesa-expediente.png",
-      "x": 4960,
+      "x": 8960,
       "y": 540,
       "w": 2040,
       "en": 0,
@@ -2795,7 +2790,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-lujos.png",
-      "x": 4560,
+      "x": 8560,
       "y": 420,
       "w": 560,
       "en": 21.8,
@@ -2817,7 +2812,7 @@
      },
      {
       "tipo": "caja",
-      "x": 4560,
+      "x": 8560,
       "y": 420,
       "w": 560,
       "h": 8,
@@ -2830,7 +2825,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-08-estado.png",
-      "x": 5380,
+      "x": 9380,
       "y": 420,
       "w": 560,
       "en": 24.18,
@@ -2853,7 +2848,7 @@
      {
       "tipo": "pila",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj-04-vale.png",
-      "x": 5380,
+      "x": 9380,
       "y": 860,
       "w": 300,
       "n": 3,
@@ -2877,7 +2872,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-coronel.png",
-      "x": 5120,
+      "x": 9120,
       "y": 420,
       "w": 120,
       "en": 35.5,
@@ -2888,7 +2883,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png",
-      "x": 5640,
+      "x": 9640,
       "y": 420,
       "w": 120,
       "en": 35.7,
@@ -2899,9 +2894,9 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/libros/libro-tesis.png",
-      "x": 4760,
-      "y": 720,
-      "w": 300,
+      "x": 9000,
+      "y": 790,
+      "w": 280,
       "en": 39.67,
       "hijos": [
        {
@@ -2911,11 +2906,11 @@
          "DE LA DEUDA",
          "INTERNA PERUANA"
         ],
-        "x": 159.0,
-        "y": 107.50000000000001,
-        "w": 216.0,
+        "x": 148.4,
+        "y": 101.17333333333333,
+        "w": 201.6,
         "en": 39.870000000000005,
-        "size": 22,
+        "size": 17,
         "color": "tinta",
         "fuente": "titulo",
         "dura": 0.4
@@ -2923,17 +2918,41 @@
        {
         "tipo": "texto",
         "texto": "TESIS · PUCP · 1980",
-        "x": 159.0,
-        "y": 157.22500000000002,
-        "w": 216.0,
+        "x": 148.4,
+        "y": 138.30133333333333,
+        "w": 201.6,
         "en": 40.07,
-        "size": 11,
+        "size": 8,
         "color": "#6b4a2e",
         "fuente": "mono",
         "dura": 0.4
        }
       ],
       "entra": "cae"
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v9/puente-biblioteca-mar.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2600,
+      "en": 11.75,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.35,
+      "sale": 13.6
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v9/puente-mar-mesa.png",
+      "x": 6960,
+      "y": 540,
+      "w": 2600,
+      "en": 21.15,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.35,
+      "sale": 23.0
      }
     ],
     "camara": [
@@ -2946,25 +2965,25 @@
       "peso": "solemne"
      },
      {
-      "en": 12.1,
-      "dura": 1.4,
-      "x": 2960,
+      "en": 11.8,
+      "dura": 1.8,
+      "x": 4960,
       "y": 540,
       "escala": 1.0,
       "peso": "pesado"
      },
      {
-      "en": 13.6,
-      "dura": 8.0,
-      "x": 3060,
+      "en": 13.7,
+      "dura": 7.9,
+      "x": 5060,
       "y": 520,
       "escala": 1.25,
       "peso": "solemne"
      },
      {
-      "en": 21.5,
-      "dura": 1.4,
-      "x": 4960,
+      "en": 21.2,
+      "dura": 1.8,
+      "x": 8960,
       "y": 540,
       "escala": 1,
       "peso": "pesado"
@@ -3065,100 +3084,21 @@
     "capas": [
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/cielo-atardecer.png",
+      "src": "imagenes/higgsfield/v9/paris-1980.png",
       "x": 960,
       "y": 540,
-      "w": 2700,
+      "w": 2000,
       "en": 0,
       "id": "fondo",
       "sombra": false,
       "entra": "corte",
-      "z": -1.2,
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.8,
+        "nivel": 0.85,
         "dura": 0.01
-       }
-      ],
-      "mueve": [
-       {
-        "en": 0,
-        "dura": 70,
-        "x": 610,
-        "peso": "natural"
        }
       ]
-     },
-     {
-      "tipo": "aves",
-      "id": "fondo",
-      "x": 960,
-      "y": 170,
-      "w": 1920,
-      "h": 160,
-      "n": 6,
-      "vel": 20,
-      "size": 11,
-      "en": 0,
-      "entra": "corte",
-      "semilla": 176,
-      "z": -0.7749999999999999
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/paris-techos.png",
-      "x": 960,
-      "y": 540,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.8,
-        "dura": 0.01
-       }
-      ],
-      "z": -0.35
-     },
-     {
-      "tipo": "luz",
-      "id": "fondo",
-      "x": 380,
-      "y": 640,
-      "w": 70,
-      "color": "#ffcf7a",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.5,
-      "z": -0.35
-     },
-     {
-      "tipo": "luz",
-      "id": "fondo",
-      "x": 760,
-      "y": 700,
-      "w": 60,
-      "color": "#ffcf7a",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.5,
-      "z": -0.35
-     },
-     {
-      "tipo": "luz",
-      "id": "fondo",
-      "x": 1180,
-      "y": 690,
-      "w": 60,
-      "color": "#ffcf7a",
-      "en": 0,
-      "entra": "corte",
-      "opacidad": 0.5,
-      "z": -0.35
      },
      {
       "tipo": "texto",
@@ -3177,69 +3117,26 @@
      },
      {
       "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/cielo-rio-ny.png",
-      "x": 2960,
+      "src": "imagenes/higgsfield/v9/ny-1980.png",
+      "x": 4960,
       "y": 540,
-      "w": 2700,
+      "w": 2000,
       "en": 0,
       "id": "fondo",
       "sombra": false,
       "entra": "corte",
-      "z": -1.2,
       "apaga": [
        {
         "en": 0,
-        "nivel": 0.8,
+        "nivel": 0.85,
         "dura": 0.01
-       }
-      ],
-      "mueve": [
-       {
-        "en": 0,
-        "dura": 70,
-        "x": 2610,
-        "peso": "natural"
        }
       ]
      },
      {
-      "tipo": "aves",
-      "id": "fondo",
-      "x": 2960,
-      "y": 140,
-      "w": 1920,
-      "h": 140,
-      "n": 4,
-      "vel": -28,
-      "size": 11,
-      "en": 0,
-      "entra": "corte",
-      "semilla": 144,
-      "z": -0.7749999999999999
-     },
-     {
-      "tipo": "imagen",
-      "src": "imagenes/higgsfield/capas/ny-skyline.png",
-      "x": 2960,
-      "y": 600,
-      "w": 2040,
-      "en": 0,
-      "id": "fondo",
-      "sombra": false,
-      "entra": "corte",
-      "apaga": [
-       {
-        "en": 0,
-        "nivel": 0.8,
-        "dura": 0.01
-       }
-      ],
-      "z": -0.35
-     },
-     {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/medallon-quiroz-b.png",
-      "x": 2600,
+      "x": 4600,
       "y": 700,
       "w": 220,
       "en": 11.700000000000001,
@@ -3260,7 +3157,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/higgsfield/medallon-silueta-anciano.png",
-      "x": 3300,
+      "x": 5300,
       "y": 700,
       "w": 200,
       "en": 16.41,
@@ -3277,6 +3174,18 @@
        "size": 24,
        "margen": 14
       }
+     },
+     {
+      "tipo": "imagen",
+      "src": "imagenes/higgsfield/v9/puente-paris-ny.png",
+      "x": 2960,
+      "y": 540,
+      "w": 2600,
+      "en": 10.55,
+      "sombra": false,
+      "entra": "aparece",
+      "dura": 0.35,
+      "sale": 13.0
      }
     ],
     "camara": [
@@ -3289,17 +3198,17 @@
       "peso": "solemne"
      },
      {
-      "en": 10.8,
-      "dura": 2.0,
-      "x": 2960,
+      "en": 10.6,
+      "dura": 2.4,
+      "x": 4960,
       "y": 540,
       "escala": 1,
       "peso": "pesado"
      },
      {
-      "en": 12.9,
-      "dura": 8.0,
-      "x": 2960,
+      "en": 13.1,
+      "dura": 7.8,
+      "x": 4960,
       "y": 560,
       "escala": 1.12,
       "peso": "solemne"

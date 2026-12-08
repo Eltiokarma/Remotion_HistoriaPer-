@@ -4107,6 +4107,32 @@
         "maquina": "contenedor de la nube de Claude (14 341 cuadros a escala 0,5, 6 tramos, concurrencia 3; t04 y t05 dos veces)"
       },
       "nota": "Duración 7:58,1. Cambio 24 bloqueado (WAV de Suno). Bloquea publicar: licencias y cinco pistas sin origen ([VERIFICAR] en fuentes.md). Música de s07–s09 provisional hasta que Gerson la oiga."
+    },
+    {
+      "id": "p-prologo-estetica-2026-12-08",
+      "fase": "e1",
+      "titulo": "Prólogo: ronda estética de Gerson (puentes entre lugares, carrusel vertical de s03, París y Nueva York de 1980, Lima del 2000, medallón de Cueto)",
+      "entregable": "animatic_construir.py, escenas.json, fuentes.md, 12 recursos nuevos en R2 (imagenes/higgsfield/v9/)",
+      "estado": "en_curso",
+      "depende_de": [
+        "p-prologo-arbitraje-p2p3-2026-12-08"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": null
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/fuentes.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": null
+      },
+      "nota": "Cada imagen se revisó de cerca por coherencia; cuatro se corrigieron. El render final (~50 MB) lo hace una sesión aparte, a pedido de Gerson."
     }
   ]
 }
