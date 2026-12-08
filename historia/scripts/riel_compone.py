@@ -121,6 +121,12 @@ def letra_tira(p):
     return "maquina", tam, ESPACIADO["maquina"], 1.14
 
 
+def sub_tira(p):
+    """El cuerpo del `sub` de una tira: el de su texto (nunca bajo el nivel 3); bajo una cita en Garamond, el nivel 3, para que
+    el rótulo de quién lo dijo no pese más que la cita (muestra 24, PURGATORIO)."""
+    return NIVEL3 if letra_tira(p)[0] == "libroItalica" else sub_de(p.get("tam", 28), 1)
+
+
 def frase_corcho(tam):
     return FRASE["dato"] if tam >= TIPO_CORCHO[2] else FRASE["nota"]
 
@@ -412,11 +418,11 @@ def caja_pieza(p, marco):
         lf, lt, le, li = letra_tira(p)
         w = max(ancho_texto(l, lf, lt, le) for l in _lineas(p.get("texto")))
         if p.get("sub"):
-            w = max(w, ancho_texto(p["sub"], "mono", sub_de(tam, 1), ESPACIADO["mono"]))
+            w = max(w, ancho_texto(p["sub"], "mono", sub_tira(p), ESPACIADO["mono"]))
         if p.get("ref"):
             w = max([w] + [ancho_texto(l, "mono", ref_tam(p), ESPACIADO["mono"]) for l in _lineas(p["ref"])])
         w += tam * 1.2 + max(4, tam * 0.2)
-        h = len(_lineas(p.get("texto"))) * lt * li + tam * 0.58 + (sub_de(tam, 1) * 1.2 + tam * 0.1 if p.get("sub") else 0) + (ref_tam(p) * REF["renglon"] * len(_lineas(p["ref"])) if p.get("ref") else 0)
+        h = len(_lineas(p.get("texto"))) * lt * li + tam * 0.58 + (sub_tira(p) * 1.2 + tam * 0.1 if p.get("sub") else 0) + (ref_tam(p) * REF["renglon"] * len(_lineas(p["ref"])) if p.get("ref") else 0)
         return (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
     if t == "ventana":
         h = (a - 2 * marco["lado"]) * 9 / 16 + marco["lado"] + marco["pie"]

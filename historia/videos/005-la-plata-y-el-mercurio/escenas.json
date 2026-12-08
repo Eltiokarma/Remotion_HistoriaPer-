@@ -11642,17 +11642,17 @@
         },
         {
          "tipo": "texto",
-         "texto": "«FUERTEMENTE ENDEUDADO»",
+         "texto": "«Fuertemente endeudado»",
          "x": 1140,
          "y": 690,
          "w": 1000,
          "en": 35.1,
          "size": 46,
          "color": "#f3a08c",
-         "fuente": "imprenta",
+         "fuente": "libro",
          "respaldo": true,
          "alinea": "izquierda",
-         "enfasis": "ENDEUDADO",
+         "enfasis": "endeudado",
          "sale": 41.5,
          "clase": "cita",
          "respaldoAlfa": 0.86
@@ -16200,19 +16200,19 @@
         },
         {
          "tipo": "texto",
-         "texto": "«A PRECIOS EXORBITANTES»",
-         "x": 1209,
+         "texto": "«a precios exorbitantes»",
+         "x": 1288,
          "y": 990,
-         "w": 596,
+         "w": 438,
          "en": 29.7,
-         "size": 34,
+         "size": 42,
          "color": "#f3d58a",
-         "fuente": "imprenta",
+         "fuente": "libro",
          "respaldo": true,
-         "enfasis": "EXORBITANTES",
+         "enfasis": "exorbitantes",
          "ref": "Q, P. 68",
          "clase": "cita",
-         "refTam": 17.0,
+         "refTam": 21.0,
          "respaldoAlfa": 0.86
         },
         {
@@ -21510,18 +21510,18 @@
         },
         {
          "tipo": "texto",
-         "texto": "«EL MEDIO PREFERIDO»",
+         "texto": "«el medio preferido»",
          "x": 960,
-         "y": 292,
-         "w": 383,
+         "y": 299,
+         "w": 358,
          "en": 101.84,
-         "size": 26,
+         "size": 38,
          "color": "#cbb488",
-         "fuente": "mono",
+         "fuente": "libro",
          "respaldo": true,
          "ref": "Q, P. 92",
          "clase": "cita",
-         "refTam": 13,
+         "refTam": 19.0,
          "respaldoAlfa": 0.86
         },
         {
@@ -24950,22 +24950,20 @@
      {
       "en": 72.91,
       "dura": 0.95,
-      "x": 14250,
-      "y": 1390,
+      "x": 14740,
+      "y": 824,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PURGATORIO"
      },
      {
-      "en": 75.96,
-      "dura": 2.4,
+      "en": 77.41,
+      "dura": 0.95,
       "x": 16936,
       "y": 305,
       "escala": 1.3,
-      "peso": "solemne",
-      "motivo": "viaje por el riel de 1760 a 1764: el salto se recorre",
-      "viaje": 14,
-      "anticipa": 0.012
+      "peso": "pesado",
+      "motivo": "va a lo que nombra la voz: RELEVO"
      },
      {
       "en": 91.46,
@@ -25024,8 +25022,8 @@
      {
       "en": 121.67,
       "dura": 1.2,
-      "x": 16466,
-      "y": 441,
+      "x": 16465,
+      "y": 442,
       "escala": 0.979,
       "peso": "pesado",
       "motivo": "de Amat a Madrid: la copia y lo que pide"
@@ -25033,8 +25031,8 @@
      {
       "en": 124.4,
       "dura": 0.95,
-      "x": 16474,
-      "y": 441,
+      "x": 16473,
+      "y": 442,
       "escala": 0.979,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CITA74, CONSEJO, RECREA6B"
@@ -25113,10 +25111,10 @@
        "peso": "pesado"
       },
       {
-       "en": 75.96,
-       "dura": 2.4,
+       "en": 77.41,
+       "dura": 0.95,
        "ano": 1764,
-       "peso": "solemne"
+       "peso": "pesado"
       },
       {
        "en": 91.46,
@@ -27766,13 +27764,13 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14250,
-      "y": 1210,
+      "x": 14470,
+      "y": 1090,
       "ancho": 600,
       "en": 73.66,
       "texto": [
-       "«UN PURGATORIO DE CONTINUOS",
-       "DESABRIMIENTOS»"
+       "«un purgatorio de continuos",
+       "desabrimientos»"
       ],
       "sub": "ULLOA · DESABRIMIENTO: DISGUSTO · RECREACIÓN",
       "tam": 34,
@@ -27853,7 +27851,7 @@
       "id": "PANAMA",
       "tipo": "ficha",
       "x": 16970,
-      "y": 690,
+      "y": 672,
       "ancho": 420,
       "en": 102.74,
       "titulo": "PANAMÁ · 5 DE DICIEMBRE DE 1764",
@@ -27971,12 +27969,12 @@
       "id": "CITA74",
       "tipo": "tira",
       "x": 16970,
-      "y": 850,
+      "y": 835,
       "ancho": 560,
       "en": 125.32,
       "texto": [
-       "«LA MALA CONDUCTA DE ULLOA Y LA NECESIDAD QUE HAY",
-       "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"
+       "«la mala conducta de Ulloa y la necesidad que hay",
+       "de que un hecho igual no quede sin castigo»"
       ],
       "sub": "AMAT AL CONSEJO",
       "tam": 26,
@@ -28317,11 +28315,11 @@
      {
       "de": [
        16744,
-       698
+       685
       ],
       "a": [
        16302,
-       712
+       709
       ],
       "tipo": "denuncia",
       "texto": "A LA CARA: CARTA A AMAT",
@@ -29610,9 +29608,9 @@
      {
       "en": 93.91,
       "dura": 0.95,
-      "x": 19138,
-      "y": 676,
-      "escala": 0.746,
+      "x": 19158,
+      "y": 683,
+      "escala": 0.734,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ESCOBEDO, INTEND, DESPOTICA"
      }
@@ -32096,13 +32094,13 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14250,
-      "y": 1210,
+      "x": 14470,
+      "y": 1090,
       "ancho": 600,
       "en": -1,
       "texto": [
-       "«UN PURGATORIO DE CONTINUOS",
-       "DESABRIMIENTOS»"
+       "«un purgatorio de continuos",
+       "desabrimientos»"
       ],
       "sub": "ULLOA · DESABRIMIENTO: DISGUSTO · RECREACIÓN",
       "tam": 34,
@@ -32156,7 +32154,7 @@
       "id": "PANAMA",
       "tipo": "ficha",
       "x": 16970,
-      "y": 690,
+      "y": 672,
       "ancho": 420,
       "en": -1,
       "titulo": "PANAMÁ · 5 DE DICIEMBRE DE 1764",
@@ -32293,12 +32291,12 @@
       "id": "CITA74",
       "tipo": "tira",
       "x": 16970,
-      "y": 850,
+      "y": 835,
       "ancho": 560,
       "en": -1,
       "texto": [
-       "«LA MALA CONDUCTA DE ULLOA Y LA NECESIDAD QUE HAY",
-       "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"
+       "«la mala conducta de Ulloa y la necesidad que hay",
+       "de que un hecho igual no quede sin castigo»"
       ],
       "sub": "AMAT AL CONSEJO",
       "tam": 26,
@@ -32973,21 +32971,21 @@
         {
          "tipo": "texto",
          "texto": [
-          "«LA MISMA AUTORIDAD DESPÓTICA",
-          "QUE LOS CORREGIDORES»"
+          "«la misma autoridad despótica",
+          "que los corregidores»"
          ],
          "x": 960,
          "y": 960,
-         "w": 727,
+         "w": 554,
          "en": 82.38,
-         "size": 34,
+         "size": 42,
          "color": "#f3a08c",
-         "fuente": "imprenta",
+         "fuente": "libro",
          "respaldo": true,
-         "enfasis": "DESPÓTICA",
+         "enfasis": "despótica",
          "ref": "Q, P. 117",
          "clase": "cita",
-         "refTam": 17.0,
+         "refTam": 21.0,
          "respaldoAlfa": 0.86,
          "apaga": [
           {
@@ -33068,8 +33066,8 @@
       "ancho": 560,
       "en": 90.49,
       "texto": [
-       "«LA MISMA AUTORIDAD DESPÓTICA",
-       "QUE LOS CORREGIDORES»"
+       "«la misma autoridad despótica",
+       "que los corregidores»"
       ],
       "sub": "LA VENTA FORZADA SIGUIÓ",
       "tam": 28,
@@ -33361,11 +33359,11 @@
      {
       "de": [
        16744,
-       698
+       685
       ],
       "a": [
        16302,
-       712
+       709
       ],
       "tipo": "denuncia",
       "texto": "A LA CARA: CARTA A AMAT",
@@ -34430,24 +34428,24 @@
      ]
     },
     "inicio": {
-     "x": 19138,
-     "y": 676,
-     "escala": 0.746
+     "x": 19158,
+     "y": 683,
+     "escala": 0.734
     },
     "tomas": [
      {
       "en": 5.41,
       "dura": 0.95,
-      "x": 17592,
-      "y": 1297,
-      "escala": 0.878,
+      "x": 17652,
+      "y": 1377,
+      "escala": 0.95,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: INEFICACIA, TRADICION, TUPAC"
      },
      {
       "en": 10.89,
       "dura": 0.95,
-      "x": 18170,
+      "x": 18172,
       "y": 1788,
       "escala": 1.3,
       "peso": "pesado",
@@ -34456,7 +34454,7 @@
      {
       "en": 14.35,
       "dura": 0.95,
-      "x": 18247,
+      "x": 18249,
       "y": 1788,
       "escala": 1.3,
       "peso": "pesado",
@@ -34474,17 +34472,17 @@
      {
       "en": 24.69,
       "dura": 0.95,
-      "x": 18449,
-      "y": 1705,
-      "escala": 1.031,
+      "x": 18435,
+      "y": 1720,
+      "escala": 1.02,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CORRUPTELAS, NINGUNA, AMAT_R"
      },
      {
       "en": 30.17,
       "dura": 0.95,
-      "x": 19380,
-      "y": 1673,
+      "x": 19300,
+      "y": 1664,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CARGOS_R, AMAT_R, CORRUPTELAS"
@@ -37107,13 +37105,13 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14250,
-      "y": 1210,
+      "x": 14470,
+      "y": 1090,
       "ancho": 600,
       "en": -1,
       "texto": [
-       "«UN PURGATORIO DE CONTINUOS",
-       "DESABRIMIENTOS»"
+       "«un purgatorio de continuos",
+       "desabrimientos»"
       ],
       "sub": "ULLOA · DESABRIMIENTO: DISGUSTO · RECREACIÓN",
       "tam": 34,
@@ -37167,7 +37165,7 @@
       "id": "PANAMA",
       "tipo": "ficha",
       "x": 16970,
-      "y": 690,
+      "y": 672,
       "ancho": 420,
       "en": -1,
       "titulo": "PANAMÁ · 5 DE DICIEMBRE DE 1764",
@@ -37300,12 +37298,12 @@
       "id": "CITA74",
       "tipo": "tira",
       "x": 16970,
-      "y": 850,
+      "y": 835,
       "ancho": 560,
       "en": -1,
       "texto": [
-       "«LA MALA CONDUCTA DE ULLOA Y LA NECESIDAD QUE HAY",
-       "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"
+       "«la mala conducta de Ulloa y la necesidad que hay",
+       "de que un hecho igual no quede sin castigo»"
       ],
       "sub": "AMAT AL CONSEJO",
       "tam": 26,
@@ -37590,8 +37588,8 @@
       "ancho": 560,
       "en": -1,
       "texto": [
-       "«LA MISMA AUTORIDAD DESPÓTICA",
-       "QUE LOS CORREGIDORES»"
+       "«la misma autoridad despótica",
+       "que los corregidores»"
       ],
       "sub": "LA VENTA FORZADA SIGUIÓ",
       "tam": 28,
@@ -37663,8 +37661,8 @@
       "ancho": 520,
       "en": 11.64,
       "texto": [
-       "«…ABSUELTOS O REPRENDIDOS",
-       "LEVEMENTE»"
+       "«…absueltos o reprendidos",
+       "levemente»"
       ],
       "tam": 28,
       "ref": "Q, P. 69",
@@ -37843,7 +37841,7 @@
       "y": 1405,
       "ancho": 480,
       "en": 25.44,
-      "texto": "«MÚLTIPLES CORRUPTELAS»",
+      "texto": "«múltiples corruptelas»",
       "tam": 28,
       "filete": "#7B2D18",
       "ref": "Q, P. 106",
@@ -38628,11 +38626,11 @@
      {
       "de": [
        16744,
-       698
+       685
       ],
       "a": [
        16302,
-       712
+       709
       ],
       "tipo": "denuncia",
       "texto": "A LA CARA: CARTA A AMAT",
@@ -43415,13 +43413,13 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14250,
-      "y": 1210,
+      "x": 14470,
+      "y": 1090,
       "ancho": 600,
       "en": -1,
       "texto": [
-       "«UN PURGATORIO DE CONTINUOS",
-       "DESABRIMIENTOS»"
+       "«un purgatorio de continuos",
+       "desabrimientos»"
       ],
       "sub": "ULLOA · DESABRIMIENTO: DISGUSTO · RECREACIÓN",
       "tam": 34,
@@ -43475,7 +43473,7 @@
       "id": "PANAMA",
       "tipo": "ficha",
       "x": 16970,
-      "y": 690,
+      "y": 672,
       "ancho": 420,
       "en": -1,
       "titulo": "PANAMÁ · 5 DE DICIEMBRE DE 1764",
@@ -43608,12 +43606,12 @@
       "id": "CITA74",
       "tipo": "tira",
       "x": 16970,
-      "y": 850,
+      "y": 835,
       "ancho": 560,
       "en": -1,
       "texto": [
-       "«LA MALA CONDUCTA DE ULLOA Y LA NECESIDAD QUE HAY",
-       "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"
+       "«la mala conducta de Ulloa y la necesidad que hay",
+       "de que un hecho igual no quede sin castigo»"
       ],
       "sub": "AMAT AL CONSEJO",
       "tam": 26,
@@ -43890,8 +43888,8 @@
       "ancho": 560,
       "en": -1,
       "texto": [
-       "«LA MISMA AUTORIDAD DESPÓTICA",
-       "QUE LOS CORREGIDORES»"
+       "«la misma autoridad despótica",
+       "que los corregidores»"
       ],
       "sub": "LA VENTA FORZADA SIGUIÓ",
       "tam": 28,
@@ -43963,8 +43961,8 @@
       "ancho": 520,
       "en": -1,
       "texto": [
-       "«…ABSUELTOS O REPRENDIDOS",
-       "LEVEMENTE»"
+       "«…absueltos o reprendidos",
+       "levemente»"
       ],
       "tam": 28,
       "ref": "Q, P. 69",
@@ -44106,7 +44104,7 @@
       "y": 1405,
       "ancho": 480,
       "en": -1,
-      "texto": "«MÚLTIPLES CORRUPTELAS»",
+      "texto": "«múltiples corruptelas»",
       "tam": 28,
       "filete": "#7B2D18",
       "ref": "Q, P. 106",
@@ -44550,19 +44548,19 @@
         },
         {
          "tipo": "texto",
-         "texto": "«PROVISIONALMENTE», «DE MODO CONSERVADOR»: CALCULADO POR LO BAJO",
+         "texto": "«provisionalmente», «de modo conservador»: calculado por lo bajo",
          "x": 960,
          "y": 640,
-         "w": 1118,
+         "w": 1023,
          "en": 13.8,
-         "size": 26,
+         "size": 38,
          "color": "#f3d58a",
-         "fuente": "mono",
+         "fuente": "libro",
          "respaldo": true,
          "sale": 25.36,
          "ref": "Q, P. 122",
          "clase": "cita",
-         "refTam": 13,
+         "refTam": 19.0,
          "respaldoAlfa": 0.86
         },
         {
@@ -45575,11 +45573,11 @@
      {
       "de": [
        16744,
-       698
+       685
       ],
       "a": [
        16302,
-       712
+       709
       ],
       "tipo": "denuncia",
       "texto": "A LA CARA: CARTA A AMAT",
@@ -46650,7 +46648,7 @@
      {
       "en": 8.79,
       "dura": 0.95,
-      "x": 23730,
+      "x": 23735,
       "y": 400,
       "escala": 1.059,
       "peso": "pesado",
@@ -46659,9 +46657,9 @@
      {
       "en": 14.81,
       "dura": 0.95,
-      "x": 24117,
-      "y": 419,
-      "escala": 1.021,
+      "x": 24122,
+      "y": 416,
+      "escala": 1.027,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: COMERC10, PEZUELA, CITA_PEZ"
      },
@@ -46704,7 +46702,7 @@
      {
       "en": 41.15,
       "dura": 0.95,
-      "x": 24388,
+      "x": 24400,
       "y": 1077,
       "escala": 0.88,
       "peso": "pesado",
@@ -46713,27 +46711,27 @@
      {
       "en": 46.55,
       "dura": 0.95,
-      "x": 23170,
-      "y": 1155,
-      "escala": 1.04,
+      "x": 23914,
+      "y": 1188,
+      "escala": 0.947,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CAUSA, LASERNA"
+      "motivo": "va a lo que nombra la voz: CAUSA, LASERNA, GOLPE"
      },
      {
       "en": 57.35,
       "dura": 0.95,
-      "x": 23948,
-      "y": 917,
-      "escala": 0.914,
+      "x": 24099,
+      "y": 927,
+      "escala": 0.787,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CREDITO, PAGARE, CAUSA"
+      "motivo": "va a lo que nombra la voz: CREDITO, PAGARE, GOLPE"
      },
      {
       "en": 66.27,
       "dura": 0.95,
-      "x": 23440,
-      "y": 1375,
-      "escala": 1.119,
+      "x": 23531,
+      "y": 1299,
+      "escala": 0.937,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: OFICIAL, CAUDILLO, HEREDAN"
      },
@@ -46749,7 +46747,7 @@
      {
       "en": 90.38,
       "dura": 1.3,
-      "x": 25330,
+      "x": 25402,
       "y": 900,
       "escala": 1.118,
       "peso": "solemne",
@@ -46758,7 +46756,7 @@
      {
       "en": 100.13,
       "dura": 0.95,
-      "x": 25320,
+      "x": 25380,
       "y": 934,
       "escala": 1.118,
       "peso": "pesado",
@@ -46768,7 +46766,7 @@
       "en": 107.73,
       "dura": 1.25,
       "x": 25235,
-      "y": 1564.0,
+      "y": 1524.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «LA MISMA PLAYA · 1825», que cobra vida (transición 1)"
@@ -46776,9 +46774,9 @@
      {
       "en": 134.61,
       "dura": 0.5,
-      "x": 24595,
-      "y": 1619,
-      "escala": 0.885,
+      "x": 24600,
+      "y": 1433,
+      "escala": 0.89,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA2, AMAT10, TRES10"
      }
@@ -49360,13 +49358,13 @@
      {
       "id": "PURGATORIO",
       "tipo": "tira",
-      "x": 14250,
-      "y": 1210,
+      "x": 14470,
+      "y": 1090,
       "ancho": 600,
       "en": -1,
       "texto": [
-       "«UN PURGATORIO DE CONTINUOS",
-       "DESABRIMIENTOS»"
+       "«un purgatorio de continuos",
+       "desabrimientos»"
       ],
       "sub": "ULLOA · DESABRIMIENTO: DISGUSTO · RECREACIÓN",
       "tam": 34,
@@ -49420,7 +49418,7 @@
       "id": "PANAMA",
       "tipo": "ficha",
       "x": 16970,
-      "y": 690,
+      "y": 672,
       "ancho": 420,
       "en": -1,
       "titulo": "PANAMÁ · 5 DE DICIEMBRE DE 1764",
@@ -49553,12 +49551,12 @@
       "id": "CITA74",
       "tipo": "tira",
       "x": 16970,
-      "y": 850,
+      "y": 835,
       "ancho": 560,
       "en": -1,
       "texto": [
-       "«LA MALA CONDUCTA DE ULLOA Y LA NECESIDAD QUE HAY",
-       "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"
+       "«la mala conducta de Ulloa y la necesidad que hay",
+       "de que un hecho igual no quede sin castigo»"
       ],
       "sub": "AMAT AL CONSEJO",
       "tam": 26,
@@ -49835,8 +49833,8 @@
       "ancho": 560,
       "en": -1,
       "texto": [
-       "«LA MISMA AUTORIDAD DESPÓTICA",
-       "QUE LOS CORREGIDORES»"
+       "«la misma autoridad despótica",
+       "que los corregidores»"
       ],
       "sub": "LA VENTA FORZADA SIGUIÓ",
       "tam": 28,
@@ -49908,8 +49906,8 @@
       "ancho": 520,
       "en": -1,
       "texto": [
-       "«…ABSUELTOS O REPRENDIDOS",
-       "LEVEMENTE»"
+       "«…absueltos o reprendidos",
+       "levemente»"
       ],
       "tam": 28,
       "ref": "Q, P. 69",
@@ -50051,7 +50049,7 @@
       "y": 1405,
       "ancho": 480,
       "en": -1,
-      "texto": "«MÚLTIPLES CORRUPTELAS»",
+      "texto": "«múltiples corruptelas»",
       "tam": 28,
       "filete": "#7B2D18",
       "ref": "Q, P. 106",
@@ -50544,8 +50542,8 @@
       "ancho": 520,
       "en": 9.54,
       "texto": [
-       "«POR SUS CLARAS FALENCIAS,",
-       "DEFECTOS MILITARES Y VENALIDAD»"
+       "«Por sus claras falencias,",
+       "defectos militares y venalidad»"
       ],
       "tam": 28,
       "filete": "#7B2D18",
@@ -50597,8 +50595,8 @@
         41.15
        ],
        [
-        46.55,
-        136.23
+        66.27,
+        134.61
        ]
       ]
      },
@@ -50706,7 +50704,7 @@
       "atenua": [
        [
         41.15,
-        134.61
+        136.23
        ]
       ]
      },
@@ -50744,20 +50742,20 @@
      {
       "id": "GOLPE",
       "tipo": "tira",
-      "x": 24760,
-      "y": 1100,
+      "x": 24280,
+      "y": 1060,
       "ancho": 560,
       "en": 41.9,
       "texto": [
-       "«QUIZÁS FUERA EL PRIMER GOLPE",
-       "MILITAR MODERNO EN EL PERÚ»"
+       "«quizás fuera el primer golpe",
+       "militar moderno en el Perú»"
       ],
       "tam": 28,
       "ref": "Q, P. 121",
       "atenua": [
        [
-        57.35,
-        136.23
+        66.27,
+        134.61
        ]
       ]
      },
@@ -50765,7 +50763,7 @@
       "id": "CAUSA",
       "tipo": "tira",
       "x": 23420,
-      "y": 870,
+      "y": 858,
       "ancho": 600,
       "en": 47.3,
       "texto": [
@@ -50785,7 +50783,7 @@
       "id": "CREDITO",
       "tipo": "tira",
       "x": 23420,
-      "y": 1040,
+      "y": 964,
       "ancho": 600,
       "en": 58.1,
       "texto": "PRÉSTAMOS CON INTERÉS AL TESORO · DESDE 1777",
@@ -50836,8 +50834,8 @@
      {
       "id": "CAUDILLO",
       "tipo": "recorte",
-      "x": 24120,
-      "y": 1260,
+      "x": 23680,
+      "y": 1420,
       "ancho": 190,
       "en": 69.1,
       "src": "videos/005-la-plata-y-el-mercurio/imagenes/higgsfield/siluetas/silueta-caudillo.png",
@@ -50858,8 +50856,8 @@
       "ancho": 560,
       "en": 69.4,
       "texto": [
-       "«HEREDARON LA INFLUENCIA DE LOS",
-       "OFICIALES MILITARES»"
+       "«heredaron la influencia de los",
+       "oficiales militares»"
       ],
       "tam": 28,
       "ref": "Q, P. 127",
@@ -51065,7 +51063,7 @@
       "id": "DOSVECES",
       "tipo": "tira",
       "x": 25200,
-      "y": 960,
+      "y": 1060,
       "ancho": 380,
       "en": 94.16,
       "texto": "DOS PRÉSTAMOS EN LONDRES",
@@ -51083,7 +51081,7 @@
       "id": "HERENCIA",
       "tipo": "tira",
       "x": 25200,
-      "y": 1260,
+      "y": 1220,
       "ancho": 380,
       "en": 100.88,
       "texto": [
@@ -51100,7 +51098,7 @@
       "id": "V_PLAYA2",
       "tipo": "ventana",
       "x": 25235,
-      "y": 1580,
+      "y": 1540,
       "ancho": 640,
       "en": 107.23,
       "pie": "LA MISMA PLAYA · 1825",
@@ -51563,11 +51561,11 @@
      {
       "de": [
        16744,
-       698
+       685
       ],
       "a": [
        16302,
-       712
+       709
       ],
       "tipo": "denuncia",
       "texto": "A LA CARA: CARTA A AMAT",
