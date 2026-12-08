@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **113** · 🔄 en curso: **16** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **114** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -110,6 +110,7 @@ gantt
   Prólogo auditoría en paralelo (tipografía, audiovision, audiovision-2, alineación visual, color) y árbitro :done, pprologoauditoriaparalela20261208, 2026-12-08, 1d
   Prólogo aplicar la prioridad 1 del arbitraje (zona segura, s08, s09, música sin quena ni bombo, tema completo, tope de +5 dB, ducking) :done, pprologoarbitrajep120261208, 2026-12-08, 1d
   Prólogo quitar las cinco preguntas y aplicar las prioridades 2 y 3 del arbitraje :done, pprologoarbitrajep2p320261208, 2026-12-08, 1d
+  Prólogo ronda estética de Gerson (puentes entre lugares, carrusel vertical de s03, París y Nueva York de 1980, Lima del 2000, medallón de Cueto) :done, pprologoestetica20261208, 2026-12-08, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -171,7 +172,7 @@ gantt
   Vista previa del Ep. 2 con la música v4 (720p, menos de 50 MB) :done, e2vistam4, 2026-12-05, 2d
 ```
 
-Sin fecha (32): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `p-prologo-estetica-2026-12-08` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
+Sin fecha (31): `f0-skill-canal` (🔄 en curso), `f0-skill-medir` (⏳ pendiente), `es-blueprint` (💡 propuesto), `es-recorte` (💡 propuesto), `es-ticket` (💡 propuesto), `es-isometrico` (💡 propuesto), `es-pincel` (💡 propuesto), `es-descartados` (✖️ descartado), `t4-houdini-preparar` (⏳ pendiente), `t4-houdini-prueba` (⛔ bloqueado), `t4-unreal-preparar` (⏳ pendiente), `t4-unreal-prueba` (⛔ bloqueado), `t4-comfyui` (⏳ pendiente), `t4-elevenlabs` (🔄 en curso), `f4-pagina-revision` (🔄 en curso), `f5-pc` (⛔ bloqueado), `e1-revision-laminas` (⏳ pendiente), `e1-musica` (🔄 en curso), `e1-revision-v8-2026-12-05` (🔄 en curso), `e2-recursos-escena01` (🔄 en curso), `e2-recursos-escena02` (🔄 en curso), `e2-recursos-escena03` (🔄 en curso), `e2-guion-locucion` (🔄 en curso), `e2-storyboard-adaptado` (🔄 en curso), `e2-narracion` (🔄 en curso), `e2-animatic-s04` (🔄 en curso), `e2b-saqueo-guion` (🔄 en curso), `e2b-saqueo-storyboard` (🔄 en curso), `e2-arco-guiones` (⛔ bloqueado), `serie-biblioteca-referencias-r2-20261204` (⛔ bloqueado), `e3-pendientes-version-completa` (⏳ pendiente).
 
 ## Tareas
 
@@ -690,13 +691,13 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Tiempo: H ¿? · A ¿? · R 960 s en contenedor de la nube de Claude (14 341 cuadros a escala 0,5, 6 tramos, concurrencia 3; t04 y t05 dos veces) · tokens ¿?
   - Nota: Duración 7:58,1. Cambio 24 bloqueado (WAV de Suno). Bloquea publicar: licencias y cinco pistas sin origen ([VERIFICAR] en fuentes.md). Música de s07–s09 provisional hasta que Gerson la oiga.
   - Evidencia: [auditoria_2026-12-08/arbitraje_2026-12-08.md](historia/videos/001-el-hombre/auditoria_2026-12-08/arbitraje_2026-12-08.md) · [auditoria_2026-12-08/decisiones_gerson.html](historia/videos/001-el-hombre/auditoria_2026-12-08/decisiones_gerson.html)
-- [ ] **Prólogo: ronda estética de Gerson (puentes entre lugares, carrusel vertical de s03, París y Nueva York de 1980, Lima del 2000, medallón de Cueto)** `p-prologo-estetica-2026-12-08` — 🔄 en curso
-  - Entregable: animatic_construir.py, escenas.json, fuentes.md, 12 recursos nuevos en R2 (imagenes/higgsfield/v9/)
+- [x] **Prólogo: ronda estética de Gerson (puentes entre lugares, carrusel vertical de s03, París y Nueva York de 1980, Lima del 2000, medallón de Cueto)** `p-prologo-estetica-2026-12-08` — ✅ hecho
+  - Entregable: animatic_construir.py, escenas.json, fuentes.md, 12 recursos nuevos en R2 (imagenes/higgsfield/v9/); render de revisión a 720p (historia/out/prologo-final/prologo-el-hombre-720p.mp4, fuera de git)
   - Depende de: `p-prologo-arbitraje-p2p3-2026-12-08`
-  - Prevista: — · Real: 2026-12-08 → …
-  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
-  - Nota: Cada imagen se revisó de cerca por coherencia; cuatro se corrigieron. El render final (~50 MB) lo hace una sesión aparte, a pedido de Gerson.
-  - Evidencia: [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md)
+  - Prevista: — · Real: 2026-12-08
+  - Tiempo: H ¿? · A ¿? · R 1725 s en contenedor de la sesión en la nube (4 núcleos, 15 GB) · tokens ¿?
+  - Nota: Cada imagen se revisó de cerca por coherencia; cuatro se corrigieron. El render final (~50 MB) lo hace una sesión aparte, a pedido de Gerson. Segunda opinión y render el 2026-12-08: puente París–Nueva York recortado (sin Torre Eiffel ni Manhattan repetidos), Lima a ritmo 0,5, s03 con cuatro piezas con texto, cita de s07 a 8,6 s; decisiones en fuentes.md. Render medido: 14 341 cuadros a 1440 × 810 en 6 tramos, 1725 s; recodificado a 1280 × 720, 50,6 MB, 7:58 (ffprobe). Los [VERIFICAR] de licencias y música siguen pendientes para la publicación.
+  - Evidencia: [001-el-hombre/fuentes.md](historia/videos/001-el-hombre/fuentes.md) · [001-el-hombre/animatic_construir.py](historia/videos/001-el-hombre/animatic_construir.py) · [auditoria_2026-12-08/decisiones_gerson.html](historia/videos/001-el-hombre/auditoria_2026-12-08/decisiones_gerson.html)
 
 ### Episodio 0·3 · La deuda defraudada
 
