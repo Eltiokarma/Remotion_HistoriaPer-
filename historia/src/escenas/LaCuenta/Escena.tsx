@@ -11,6 +11,13 @@ import { fuente } from '../../estilo/fuentes';
 import type { esquema } from './esquema';
 
 type P = z.infer<typeof esquema>;
+/** Volante de s07: esquina superior izquierda en la rejilla (1280, 160); ancho ≤ 480 → termina en 1760 (dentro de 96–1824). */
+const VOLANTE_X = 1280, VOLANTE_Y = 160, VOLANTE_W = 440;
+/** El gráfico de niveles se achica y baja para dejar libre la esquina del volante. */
+const GRAF_ESCALA = 0.85, GRAF_BAJA = 70, GRAF_ORIGEN_Y = 918;
+/** La cinta de gobiernos vive en x 96–1824 y se funde en los bordes: ningún nombre se ve cortado por el cuadro. */
+const CINTA_X0 = 96, CINTA_X1 = 1824;
+const MASCARA_CINTA = 'linear-gradient(to right, transparent 0, #000 56px, #000 calc(100% - 120px), transparent 100%)';
 const PERIODO_PIB = 1.15; // una franja por "año"
 
 export const LaCuenta: React.FC<EscenaProps<P>> = ({ escena, props, video }) => {
@@ -50,45 +57,44 @@ export const LaCuenta: React.FC<EscenaProps<P>> = ({ escena, props, video }) => 
     // el volante baja en arco y se apoya (papel: casi no se aplasta); con él, el gráfico se atenúa
     const kv = tramo(t, tVolante, 0.9, 'pesado');
     const atenua = 1 - 0.35 * tramo(t, tVolante, 0.8, 'natural') * (1 - tramo(t, tPicos - 0.5, 0.8, 'natural'));
-    // la línea de 1970: dónde se apoya el volante (mismas cuentas que GraficoNiveles)
-    const todas = [...(props.niveles.colonia ?? []), ...props.niveles.serie];
-    const d0 = todas[0].desde, d1 = props.niveles.serie[props.niveles.serie.length - 1].desde + 10;
-    const xVol = 330 + (((props.volante?.en ?? 1970) - d0) / (d1 - d0)) * 1310;
     const nombres = props.gobiernos ?? [];
     return (
       <AbsoluteFill style={{ backgroundColor: noche }}>
         <Luz color={pal.ocre} x={50} y={45} radio={65} intensidad={0.14} />
         {/* «Entonces»: el gráfico baja y se achica (la cámara se abre) y arriba vuelve la capa que se mueve rápido */}
         <AbsoluteFill style={{ transformOrigin: '50% 100%', transform: `translateY(${-40 * capa}px) scale(${1 - 0.3 * capa})`, opacity: atenua }}>
+          {/* el gráfico se achica y baja un poco: arriba a la derecha queda el vacío donde se apoya el volante (rejilla: esquina en 1280, 160) */}
+          <AbsoluteFill style={{ transformOrigin: `50% ${GRAF_ORIGEN_Y}px`, transform: `translateY(${GRAF_BAJA}px) scale(${GRAF_ESCALA})` }}>
           <GraficoNiveles paleta={pal} id={`${escena.id}-niv`} serie={props.niveles.serie} umbrales={props.niveles.umbrales} eje={props.niveles.eje}
             colonia={props.niveles.colonia} aparece={tramo(t, tNiveles, 0.8, 'natural')} linea={tramo(t, tNiveles + 0.6, 5, 'pesado')}
             realce={realce} vacia={tramo(t, tVacia, 0.6, 'natural')} parpadeo={clamp((t - tBaja) / 0.8)} minimo={tramo(t, tBaja + 0.3, 0.8, 'natural')}
             picos={picos} vara={tramo(t, tVara, 1.2, 'ligero')} tinte={0.55}
             corchete={props.niveles.corchete ? { ...props.niveles.corchete, k: tramo(t, tCorchete, 0.6, 'natural') } : undefined} />
+          </AbsoluteFill>
         </AbsoluteFill>
         {props.volante && kv > 0 ? (
-          <div style={{ position: 'absolute', left: xVol - 150, top: 150, width: 300, padding: '22px 22px 18px', background: mezclar(pal.papel, pal.ocre, 0.12),
+          <div style={{ position: 'absolute', left: VOLANTE_X, top: VOLANTE_Y, width: VOLANTE_W, padding: '20px 24px 16px', background: mezclar(pal.papel, pal.ocre, 0.12),
             boxShadow: `3px 5px 4px ${alfa('#000000', 0.45)}, 10px 16px 18px ${alfa('#000000', 0.3)}`,
             opacity: clamp(kv * 3) * (1 - capa),
             transform: `translate(${(1 - kv) * 260}px, ${-(1 - kv) * 140 - 4 * Math.sin(kv * Math.PI) * 10}px) rotate(${3 + (1 - kv) * 12}deg)` }}>
-            <div style={{ fontFamily: fuente.afiche, fontWeight: 700, fontSize: 34, lineHeight: 1.05, textTransform: 'uppercase', color: pal.fondo }}>{props.volante.titulo}</div>
-            {props.volante.pie ? <div style={{ marginTop: 14, fontFamily: fuente.mono, fontSize: 15, letterSpacing: '0.1em', color: alfa(pal.fondo, 0.7) }}>{props.volante.pie}</div> : null}
+            <div style={{ fontFamily: fuente.afiche, fontWeight: 700, fontSize: 38, lineHeight: 1.05, textTransform: 'uppercase', color: pal.fondo }}>{props.volante.titulo}</div>
+            {props.volante.pie ? <div style={{ marginTop: 14, fontFamily: fuente.mono, fontSize: 18, letterSpacing: '0.1em', color: alfa(pal.fondo, 0.78) }}>{props.volante.pie}</div> : null}
           </div>
         ) : null}
         {nombres.length && capa > 0 ? (
-          <div style={{ position: 'absolute', left: 0, right: 0, top: 70, height: 150, overflow: 'hidden', opacity: capa }}>
-            <div style={{ position: 'absolute', left: 120, top: 0, fontFamily: fuente.mono, fontSize: 21, letterSpacing: '0.16em', color: alfa(pal.papel, 0.65) }}>{props.capa_rotulo ?? ''}</div>
+          <div style={{ position: 'absolute', left: CINTA_X0, width: CINTA_X1 - CINTA_X0, top: 108, height: 150, overflow: 'hidden', opacity: capa, WebkitMaskImage: MASCARA_CINTA, maskImage: MASCARA_CINTA }}>
+            <div style={{ position: 'absolute', left: 64, top: 0, fontFamily: fuente.mono, fontSize: 21, letterSpacing: '0.16em', color: alfa(pal.papel, 0.65) }}>{props.capa_rotulo ?? ''}</div>
             {/* los gobiernos pasan rápido, de derecha a izquierda: la capa nerviosa */}
             {nombres.map((n, i) => {
               // cada nombre ocupa lo que mide: así no se pisan al pasar
               const ancho = (m: string) => m.length * 30 + 110;
               const antes = nombres.slice(0, i).reduce((a, m) => a + ancho(m), 0);
               const vuelta = nombres.reduce((a, m) => a + ancho(m), 0);
-              const x = 1920 - (((t - tCapa) * 260 + vuelta - antes) % vuelta);
+              const x = 1920 - (((t - tCapa) * 260 + vuelta - antes) % vuelta) - CINTA_X0;
               return <div key={n} style={{ position: 'absolute', left: x, top: 52, fontFamily: fuente.imprenta, fontSize: 40, letterSpacing: '0.18em', whiteSpace: 'nowrap',
                 color: alfa(pal.papel, 0.55 + 0.3 * Math.sin(t * 7 + i)) }}>{n}</div>;
             })}
-            <div style={{ position: 'absolute', left: 120, right: 120, top: 128, height: 1, background: alfa(pal.papel, 0.3) }} />
+            <div style={{ position: 'absolute', left: 0, right: 0, top: 128, height: 1, background: alfa(pal.papel, 0.3) }} />
           </div>
         ) : null}
         <div style={{ position: 'absolute', left: 120, bottom: 54, fontFamily: fuente.mono, fontSize: 22, letterSpacing: '0.12em', color: alfa(pal.papel, 0.65),

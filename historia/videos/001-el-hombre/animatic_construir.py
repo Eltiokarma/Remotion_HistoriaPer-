@@ -83,6 +83,7 @@ s = "s00"
 fig1, medida, pres, fig2 = P(s, "3", 1), P(s, "medida"), P(s, "presupuesto"), P(s, "3", 2)
 sis_en, his_en = W(s, 2, "sistema"), W(s, 3, "historiador")
 AMBAR = "#f3d58a"
+ROJO_SUBRAYA = "#e0553f"  # el rojo de corrector, aclarado para pasar 3:1 sobre la madera (auditoría de color H6, 2026-12-08)
 BX0 = 260  # borde izquierdo de las dos bases: la barra y la fila de monedas empiezan en el mismo lugar
 monedas = []
 for k in range(10):
@@ -91,7 +92,7 @@ for k in range(10):
     monedas.append(img(G3 + "obj-12-monedas.png", x, 500, 140, pres + 0.06 * k, entra="cae", dura=0.35,
                        apaga=[{"en": fig2, "nivel": 1 if roja else 0.3, "dura": 0.6}]))
     if roja:  # la cuarta va a media tinta: «tres o cuatro»
-        monedas.append({"tipo": "caja", "x": x, "y": 572, "w": 120, "h": 8, "color": "rojo", "en": fig2 + 0.1 * k, "entra": "izq", "dura": 0.3,
+        monedas.append({"tipo": "caja", "x": x, "y": 572, "w": 120, "h": 9, "color": ROJO_SUBRAYA, "en": fig2 + 0.1 * k, "entra": "izq", "dura": 0.3,
                         "opacidad": 1 if k < 3 else 0.45})
 cadena = [("obj-barras-plata.png", "COLONIA", H), ("obj-02-saco-guano-cerrado.png", "GUANO", G3), ("obj-riel.png", "FERROCARRILES", H), ("obj-vhs.png", "2000", H)]
 g0 = [mesa(),
@@ -100,7 +101,7 @@ g0 = [mesa(),
       # base 1: todo lo que producía el país (el PBI), una barra entera; la cifra es su rebanada
       {"tipo": "barra", "x": 960, "y": 420, "w": 1400, "h": 80, "valor": 3.5, "llena": fig1 - 0.1, "en": 2.0, "color": AMBAR, "fondo": "#5a4636", "sale": medida,
        "hijos": [txt("TODO LO QUE PRODUCÍA EL PAÍS (PBI)", 700, -50, 1300, 2.2, 36, "papel", "imprenta")]},
-      txt("3–4 %", BX0 + 300, 530, 600, fig1, 96, AMBAR, "titulo", alinea="izquierda", sale=medida),
+      txt("3–4 %", BX0 + 300, 530, 600, fig1, 96, AMBAR, "titulo", alinea="izquierda", sale=medida),
       txt("DEL PBI · CADA AÑO, EN PROMEDIO", BX0 + 400, 610, 800, fig1 + 0.4, 32, "ocre", "imprenta", alinea="izquierda", sale=medida),
       # base 2: el presupuesto del Estado, diez monedas; la cifra son cuatro de ellas
       txt("EL PRESUPUESTO DEL ESTADO", 960, 380, 1300, pres, 36, "papel", "imprenta", sale=sis_en - 0.3),
@@ -120,12 +121,12 @@ for k, (src, nombre, base) in enumerate(cadena):
                "punteada": True, "punta": False, "opacidad": 0.6, "sale": his_en - 0.3})
 g0 += [{"tipo": "regla", "x": RX0 + RW / 2, "y": 760, "w": RW, "h": 120, "anios": list(RA), "en": sis_en - 0.2, "dura": 1.6, "sale": his_en - 0.3,
         "marcas": [{"anio": a_, "en": sis_en + 0.3 * k + 0.3, "arriba": False} for k, a_ in enumerate(CAD_ANIO)]},
-       medallon(QUIROZ, 760, 520, 420, his_en, etiqueta=eti("UN HISTORIADOR LIMEÑO", his_en + 0.3)),
-       libro("historia", 1300, 560, 300, W(s, 4, "libro"), ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], entra="der", etiqueta=eti("SU LIBRO EN ESPAÑOL", W(s, 4, "libro") + 0.2))]
+       medallon(QUIROZ, 640, 540, 420, his_en, etiqueta=eti("UN HISTORIADOR LIMEÑO", his_en + 0.3)),
+       libro("historia", 1280, 540, 300, W(s, 4, "libro"), ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], entra="der", etiqueta=eti("SU LIBRO EN ESPAÑOL", W(s, 4, "libro") + 0.2))]
 s00 = {"capas": g0, "sfx": [{"en": pres + 0.06 * k, "nombre": "monedas", "volumen": 0.12} for k in range(0, 10, 3)]
-       + [{"en": sis_en + 0.25 * k + 0.3, "nombre": "golpe", "volumen": 0.2} for k in range(4)],
+       + [{"en": sis_en + 0.25 * k + 0.3, "nombre": n_, "volumen": 0.2} for k, n_ in enumerate(["metal", "saco", "metal", "carpeta"])],
        # la fuente, sin cifra (las cifras ya están con su base): una sola tira para las dos
-       "rotulos": [rot(fig1 + 0.6, "tira", "QUIROZ · APÉNDICE, PP. 548–554", 110, 110, hasta=sis_en - 0.2)]}
+       "rotulos": [rot(fig1 + 0.6, "tira", "QUIROZ, APÉNDICE, PP. 548–554", 110, 110, hasta=sis_en - 0.2)]}
 
 # ───────── s01 · Nueva York: las pruebas, el tiempo que queda, la muerte, el libro ─────────
 s = "s01"
@@ -147,7 +148,7 @@ g1 = [*vivo(H + "capas/estudio-sala.png", apaga=[{"en": 0, "nivel": 0.85, "dura"
       medallon(QUIROZ_B, 1450, 520, 260, W(s, 8, "hombre"), etiqueta=eti("ESE HOMBRE", W(s, 8, "hombre") + 0.2))]
 s01 = {"capas": g1, "camara": [{"en": 0.2, "dura": 9.0, "x": 900, "y": 600, "escala": 1.14, "peso": "solemne"},
                                {"en": sal - 0.6, "dura": 0.01, "x": 960, "y": 540, "escala": 1, "peso": "natural"}],
-       "sfx": [{"en": W(s, 1, "pruebas"), "nombre": "hoja", "volumen": 0.3}, {"en": sal + 0.4, "nombre": "golpe", "volumen": 0.2}],
+       "sfx": [{"en": W(s, 1, "pruebas") + 0.2, "nombre": "hoja", "volumen": 0.3}, {"en": sal + 0.6, "nombre": "golpe", "volumen": 0.2}],
        "rotulos": [rot(W(s, 0, "nueva"), "ficha", "NUEVA YORK · 2012", 110, 110, hasta=W(s, 3) - 0.2)]}
 
 # ───────── s02 · quién era: Lima 1956, la piscina, Cueto, «inagotable» ─────────
@@ -156,36 +157,36 @@ lima, pis, cue = W(s, 1, "lima"), W(s, 2, "nadador"), W(s, 3, "cueto")
 g2a = [*vivo(H + "capas/lima-calles.png", cielo=H + "capas/cielo-lima.png", aves=(5, 150, 160, 22, 12), entra="aparece", dura=0.8,
              extras=[img(H + "capas/lima-auto.png", 1700, 930, 520, 0, sombra=False, z=0.15, piso=True,
                          mueve=[{"en": 0.5, "dura": 22, "x": 1420, "y": 960, "escala": 1.12, "peso": "natural"}])]),
-       medallon(QUIROZ, 960, 470, 420, 0.2, mueve=[{"en": lima - 0.1, "dura": 0.8, "x": 1560, "y": 300, "escala": 0.5}],
+       medallon(QUIROZ, 960, 470, 420, 0.2, mueve=[{"en": lima - 0.1, "dura": 0.8, "x": 1552, "y": 300, "escala": 0.5}],
                 etiqueta=eti(["ALFONSO W. QUIROZ NORRIS", "HISTORIADOR · 1956–2013"], 0.6, hasta=lima - 0.2)),
        ]
 g2b = [*vivo(H + "capas/piscina-recinto.png", cielo=H + "capas/cielo-lima.png", aves=(3, 120, 120, 30, 11)),
        txt(["NADADOR DE COMPETENCIA", "PERÚ · INFANTIL Y JUVENIL"], 1350, 300, 640, pis + 0.3, 30, "papel", "mono", respaldo=True),
        ]
 g2c = [fondo(G3 + "fondo-archivo.png", apaga=[{"en": 0, "nivel": 0.5, "dura": 0.01}]),
-       libro("historia", 560, 560, 300, cue - 0.2, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PRÓLOGO DE M. CUETO",
+       libro("historia", 640, 560, 300, cue - 0.2, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PRÓLOGO DE M. CUETO",
            etiqueta=eti(["MARCOS CUETO", "HISTORIADOR · AMIGO DESDE LOS 15"], cue + 0.4)),
        txt("inagotable", 1260, 560, 760, W(s, 6, "inagotable"), 110, "papel", "libro", peso="solemne", dura=0.9, respaldo=True),
-       txt("M. CUETO, PRÓLOGO, P. 15", 1260, 660, 700, W(s, 6, "inagotable") + 0.7, 20, "papel", "mono", opacidad=0.7)]
+       txt("M. CUETO, PRÓLOGO, P. 15", 1260, 670, 700, W(s, 6, "inagotable") + 0.7, 24, "papel", "mono", respaldo=True)]
 s02 = {"capas": celdas(g2a, g2b, g2c), "camara": [cam(0.3, 0, lima + 3.0, 900, 560, 1.18, "solemne"), cam(pis - 0.4, 1, 1.2), cam(pis + 1.0, 1, 4.5, 1000, 600, 1.15, "solemne"), cam(W(s, 3) - 0.6, 2, 1.6)],
-       "sfx": [{"en": pis + 0.4, "nombre": "agua" if False else "soplo", "volumen": 0.2}],
+       "sfx": [{"en": pis + 0.6, "nombre": "soplo", "volumen": 0.2}],
        "rotulos": [rot(lima, "ficha", "LIMA · 1956", 110, 110, hasta=pis - 0.4),
-                   rot(W(s, 4, "piscina"), "tira", "LA DISCIPLINA DE LA PISCINA, A LOS ARCHIVOS", 110, 900, hasta=W(s, 5) + 0.9)]}
+                   rot(W(s, 4, "piscina"), "tira", "LA DISCIPLINA DE LA PISCINA, A LOS ARCHIVOS", 110, 900, hasta=W(s, 5) + 2.1)]}
 
 # ───────── s03 · 1974: la Católica, el gobierno militar, la pregunta ─────────
 s = "s03"
 afi = W(s, 3, "régimen")
-AF = [(565, 520, "REFORMA AGRARIA", W(s, 3, "reforma")), (1010, 470, "NACIONALIZACIÓN", W(s, 3, "empresas")), (1440, 520, "UN PAÍS NUEVO", W(s, 3, "país"))]
+AF = [(445, 520, "REFORMA AGRARIA", W(s, 3, "reforma")), (960, 470, "NACIONALIZACIÓN", W(s, 3, "empresas")), (1475, 520, "UN PAÍS NUEVO", W(s, 3, "país"))]
 g3 = [*vivo(H + "capas/patio-arquitectura.png", cielo=H + "capas/cielo-lima.png", aves=(4, 90, 120, 26, 10))]
 for x, y, t3, en in AF:
     g3.append({"tipo": "caja", "x": x, "y": y, "w": 380, "h": 120, "color": "#a3322a", "en": en, "entra": "cae", "dura": 0.35,
                "hijos": [txt(t3, 190, 60, 360, en, 34, "papel", "afiche", negrita=True)]})
 g3 += [img(H + "obj-volantes.png", 1500, 820, 420, W(s, 4, "trotskista"), entra="cae", etiqueta=eti(["MILITANTE", "PARTIDO TROTSKISTA"], W(s, 4, "trotskista") + 0.3, "izq")),
-       {"tipo": "velo", "color": "#0e0c0a", "w": 2400, "en": W(s, 6) - 0.3, "dura": 0.6, "opacidad": 0.82},
-       txt("¿El país estaba cambiando de verdad?", 960, 470, 1500, W(s, 6), 56, "papel", "libro"),
-       txt("¿O repetía lo de siempre?", 960, 570, 1500, W(s, 7), 56, "papel", "libro")]
+       {"tipo": "velo", "color": "#0e0c0a", "w": 2400, "en": W(s, 6) - 0.3, "dura": 0.6, "opacidad": 0.96},
+       txt("¿El país estaba cambiando de verdad?", 1040, 517, 1300, W(s, 6), 56, "papel", "libro"),
+       txt("¿O repetía lo de siempre?", 1040, 612, 1300, W(s, 7), 56, "papel", "libro")]
 s03 = {"capas": g3, "camara": [{"en": W(s, 0), "dura": 14.0, "x": 1040, "y": 560, "escala": 1.16, "peso": "solemne"}],
-       "sfx": [{"en": en + 0.3, "nombre": "afiche", "volumen": 0.35} for _, _, _, en in AF] + [{"en": W(s, 4, "trotskista") + 0.3, "nombre": "hoja", "volumen": 0.3}],
+       "sfx": [{"en": en + 0.5, "nombre": "afiche", "volumen": 0.35} for _, _, _, en in AF] + [{"en": W(s, 4, "trotskista") + 0.5, "nombre": "hoja", "volumen": 0.3}],
        "rotulos": [rot(W(s, 0, "universidad"), "ficha", ["PUCP · INGRESO 1974", "ENTRE LOS PRIMEROS PUESTOS"], 110, 110, hasta=afi - 0.3),
                    rot(W(s, 1, "gobierno"), "tira", "GOBIERNO MILITAR · 1968–1980", 1810, 110, alinea="derecha", hasta=W(s, 5) - 0.2),
                    rot(afi, "ficha", "JUAN VELASCO ALVARADO · PRESIDENTE DE FACTO", 110, 110, hasta=W(s, 4) - 0.2, size=22)]}
@@ -256,10 +257,10 @@ g4.append({"tipo": "caja", "x": 1960 + FILA / 2, "y": 220, "w": FILA, "h": 56, "
            "mueve": [{"en": gobs - 0.4, "dura": 9.6, "x": -60 - FILA / 2, "peso": "natural"}],
            "hijos": [txt(g_, PASO / 2 + PASO * k, 28, 340, gobs - 0.4, 30, "papel", "imprenta", respaldo=True) for k, g_ in enumerate(GOB)]})
 g4 += [txt("la larga duración", 960, 860, 900, pal, 84, "papel", "libro", peso="solemne", dura=0.9, respaldo=True)]
-s04 = {"capas": g4, "grado": {"contraste": 1.04, "saturacion": 0.8, "brillo": 0.95, "calidez": 0.16, "negros": 0.05},
+s04 = {"capas": g4, "sfx": [{"en": round(e_ + 0.1, 2), "nombre": "tic", "volumen": 0.35} for e_ in (c1, c2, c3)], "grado": {"contraste": 1.04, "saturacion": 0.8, "brillo": 0.95, "calidez": 0.16, "negros": 0.05},
        "rotulos": [rot(W(s, 0, "franklin"), "ficha", ["FRANKLIN PEASE", "PROFESOR DE LA PUCP"], 110, 110, hasta=W(s, 0, "fernand") - 0.1),
                    rot(W(s, 0, "fernand"), "ficha", ["FERNAND BRAUDEL", "HISTORIADOR FRANCÉS · 1902–1985"], 110, 110, hasta=c1 - 0.3),
-                   rot(pal + 1.0, "pie", "«LA LONGUE DURÉE» · F. BRAUDEL, ANNALES, 1958", 960, 960, alinea="centro", hasta=W(s, 8) + 2),
+                   rot(pal + 1.0, "pie", "F. BRAUDEL, «LA LONGUE DURÉE», ANNALES, 1958", 960, 960, alinea="centro", hasta=W(s, 8) + 2),
                    rot(W(s, 8, "estructuras"), "tira", "QUIROZ: MIRAR LO QUE PERSISTE", 110, 110, hasta=W(s, 10) - 0.2)]}
 
 # ───────── s05 · Denegri, el guano, los lujos que no fueron, la deuda inflada ─────────
@@ -276,28 +277,29 @@ g5b = [*vivo(H + "bg-mar-panoramico.png", aves=(7, 200, 240, -34, 13), z=-0.8, w
        img(H + "isla-guano-lejana.png", 1580, 440, 620, 0, sombra=False, z=-0.55, mascara={"y0": 0, "y1": 90, "suave": 2}, ajuste={"brillo": 1.04, "contraste": 0.9, "saturacion": 0.8, "tono": 0, "sepia": 0.05}),
        img(H + "isla-guano-completa.png", 980, 420, 1200, 0, sombra=False, z=-0.25, mascara={"y0": 0, "y1": 99, "suave": 1},
            etiqueta=eti(["GUANO", "EXCREMENTO DE AVES MARINAS"], gua + 0.3, "arriba", margen=-260)),
-       img(G3 + "obj01-07-barco.png", 330, 760, 440, 0, flota={"amp": 4, "vel": 0.22, "giro": 0.6}, z=0.12, piso=True, etiqueta=eti("ABONO PARA EUROPA", W(s, 2, "europa"), "arriba"),
-           mueve=[{"en": 0, "dura": 14, "x": 520, "peso": "natural"}])]
+       img(G3 + "obj01-07-barco.png", 540, 760, 440, 0, flota={"amp": 4, "vel": 0.22, "giro": 0.6}, z=0.12, piso=True, etiqueta=eti("ABONO PARA EUROPA", W(s, 2, "europa"), "arriba"),
+           mueve=[{"en": 0, "dura": 14, "x": 700, "peso": "natural"}])]
 g5c = [mesa(),
-       img(H + "obj-lujos.png", 560, 520, 560, luj - 0.2, etiqueta=eti("LO QUE SE DECÍA: SE DERROCHÓ EN LUJOS", luj + 0.2, hasta=peo + 0.6),
+       # 28 · lujos y Estado a la misma altura (y 420) y con la etiqueta arriba las dos: se leen como par (antes vs. lo que fue)
+       img(H + "obj-lujos.png", 560, 420, 560, luj - 0.2, etiqueta=eti("LO QUE SE DECÍA: SE DERROCHÓ EN LUJOS", luj + 0.2, "arriba", hasta=peo + 0.6),
            apaga=[{"en": peo, "nivel": 0.35, "dura": 0.6}]),
-       {"tipo": "caja", "x": 560, "y": 520, "w": 560, "h": 8, "color": "rojo", "en": peo + 0.1, "entra": "izq", "dura": 0.4, "rot": -12},
-       img(G3 + "obj01-08-estado.png", 1380, 420, 560, deu - 0.2, etiqueta=eti("EL ESTADO PAGA SU DEUDA · 1850", deu + 0.3, "arriba", hasta=W(s, 6, "funcionarios"))),
+       {"tipo": "caja", "x": 560, "y": 420, "w": 560, "h": 8, "color": "rojo", "en": peo + 0.1, "entra": "izq", "dura": 0.4, "rot": -12},
+       img(G3 + "obj01-08-estado.png", 1380, 420, 560, deu - 0.2, etiqueta=eti("EL ESTADO PAGA SU DEUDA · 1850", deu + 0.3, "arriba", margen=14 + round(560 * (0.747 - 0.667) / 2), hasta=W(s, 6, "funcionarios"))),
        {"tipo": "pila", "src": G3 + "obj-04-vale.png", "x": 1380, "y": 860, "w": 300, "n": 3, "en": deu + 0.6, "dy": -10,
         "pasos": [{"en": W(s, 6, "inflado"), "n": 16, "dura": 2.0}]},
        medallon(H3 + "medallon-silueta-coronel.png", 1120, 420, 120, W(s, 6, "funcionarios")),
        medallon(H3 + "medallon-silueta-anciano.png", 1640, 420, 120, W(s, 6, "funcionarios") + 0.2),
        libro("tesis", 760, 720, 300, tes - 0.3, ["LA CONSOLIDACIÓN", "DE LA DEUDA", "INTERNA PERUANA"], "TESIS · PUCP · 1980", entra="cae")]
 s05 = {"capas": celdas(g5a, g5b, g5c), "camara": [cam(0.3, 0, 9.0, 1100, 520, 1.16, "solemne"), cam(W(s, 2) - 0.5, 1, 1.4, 960, 540, 1.0), cam(W(s, 2) + 1.0, 1, 8.0, 1060, 520, 1.25, "solemne"), cam(luj - 0.5, 2, 1.4)],
-       "sfx": [{"en": peo + 0.1, "nombre": "lapiz", "volumen": 0.35}, {"en": W(s, 6, "inflado") + 2.0, "nombre": "golpe", "volumen": 0.3}, {"en": tes, "nombre": "hoja", "volumen": 0.3}],
-       "rotulos": [rot(W(s, 6, "enriquecieran"), "tira", "DEUDA INFLADA · PRÓLOGO, P. 18", 110, 110, hasta=tes - 0.2)]}
+       "sfx": [{"en": peo + 0.1, "nombre": "lapiz", "volumen": 0.35}, {"en": W(s, 6, "inflado") + 2.2, "nombre": "golpe", "volumen": 0.3}, {"en": tes + 0.2, "nombre": "hoja", "volumen": 0.3}],
+       "rotulos": [rot(W(s, 6, "enriquecieran"), "tira", "DEUDA INFLADA · M. CUETO, PRÓLOGO, P. 18", 110, 110, hasta=tes - 0.2)]}
 
 # ───────── s06 · París o Nueva York; la regresión (tramo de datos); la máxima autoridad ─────────
 s = "s06"
 ny, kl, reg = W(s, 2, "nueva york"), W(s, 3, "herbert"), V.f(s, 5)["desde"] - 0.25
 max_en = W(s, 10)
 g6a = [*vivo(H + "capas/paris-techos.png", cielo=H + "capas/cielo-atardecer.png", aves=(6, 170, 160, 20, 11), luces=[(380, 640, 70, "#ffcf7a"), (760, 700, 60, "#ffcf7a"), (1180, 690, 60, "#ffcf7a")]),
-       txt(["SUS PROFESORES", "SE FORMARON EN PARÍS"], 1500, 260, 600, W(s, 1, "profesores"), 28, "papel", "mono", respaldo=True)]
+       txt(["SUS PROFESORES", "SE FORMARON EN PARÍS"], 719, 316, 600, W(s, 1, "profesores"), 28, "papel", "mono", respaldo=True)]
 g6b = [*vivo(H + "capas/ny-skyline.png", cielo=H + "capas/cielo-rio-ny.png", aves=(4, 140, 140, -28, 11), y=600),
        medallon(QUIROZ_B, 600, 700, 220, ny + 0.4, etiqueta=eti(["COLUMBIA UNIVERSITY", "NUEVA YORK"], ny + 0.8)),
        medallon(H3 + "medallon-silueta-anciano.png", 1300, 700, 200, kl, etiqueta=eti(["HERBERT S. KLEIN", "HISTORIADOR · LE OFRECE UNA BECA"], kl + 0.3)),
@@ -315,41 +317,43 @@ g6c = [mesa(),
 T6 = lambda i, w=None: round(W(s, i, w) - reg, 2)
 g6r = [mesa(),
        {"tipo": "caja", "x": 960, "y": 560, "w": 1400, "h": 820, "color": "#e9dfc8", "en": 0.1, "entra": "abajo", "dura": 0.7, "peso": "pesado", "sombra": True, "hijos": [
-           txt("REGRESIÓN", 180, 70, 360, T6(5, "regresión"), 40, "tinta", "imprenta", alinea="izquierda"),
+           txt("REGRESIÓN", 280, 80, 360, T6(5, "regresión"), 40, "tinta", "imprenta", alinea="izquierda"),
            {"tipo": "dispersion", "x": 700, "y": 470, "w": 1080, "h": 560, "n": 30, "semilla": 11, "en": T6(6, "puntos"), "dura": 2.4,
             "recta": T6(8, "traza"), "residuos": T6(9, "tendencia")},
            txt("CADA PUNTO, UN DATO", 1050, 80, 560, T6(6, "cada"), 30, "rojo", "mono", sale=T6(7)),
            txt("A SIMPLE VISTA: RUIDO", 1050, 80, 560, T6(7), 30, "rojo", "mono", sale=T6(8)),
            txt("LA RECTA QUE MEJOR PASA", 1050, 80, 560, T6(8), 30, "rojo", "mono", sale=T6(9)),
            txt("LA TENDENCIA Y SU FUERZA", 1050, 80, 560, T6(9, "tendencia"), 30, "rojo", "mono")]}]
-s06_reg = {"capas": g6r, "sfx": [{"en": T6(8, "traza"), "nombre": "lapiz", "volumen": 0.3}]}
-s06_fin = {"capas": g6c,
+s06_reg = {"capas": g6r, "sfx": [{"en": 0.5, "nombre": "hoja", "volumen": 0.35}, {"en": T6(8, "traza"), "nombre": "lapiz", "volumen": 0.3}]}
+s06_fin = {"capas": g6c, "sfx": [{"en": 0.4, "nombre": "carpeta", "volumen": 0.3}, {"en": 0.7, "nombre": "carpeta", "volumen": 0.25}],
            "rotulos": [rot(0.3, "cita", "«la máxima autoridad en la historia financiera peruana»", 110, 880, pie="M. CUETO, PRÓLOGO", hasta=W(s, 11) - max_en - 0.2)]}
 
 # ───────── s07 · los escándalos, el prefacio, 1995, el ensayo de 2000, la caída; la cuenta (tramo de datos) ─────────
 s = "s07"
 ens, cai = W(s, 4, "dos mil"), W(s, 6, "cayó")
 cta = 42.29
+ETI7 = 840  # las etiquetas de periódicos y libro arrancan a la misma altura (arbitraje cambio 27)
 g7a = [mesa(),
-       img(H + "obj-periodicos.png", 520, 560, 560, 0.2, etiqueta=eti("OTROS ESCÁNDALOS", 0.6)),
-       libro("historia", 1300, 560, 360, W(s, 1, "prefacio"), ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PREFACIO", entra="der",
-           etiqueta=eti("NO ESPORÁDICA: SISTÉMICA", W(s, 1, "sistémica") + 0.1)),
-       txt(["LA MAYORÍA DE LOS ESTUDIOSOS:", "«ANECDÓTICO… Y HASTA DE CIERTA UTILIDAD»"], 960, 190, 1500, W(s, 2, "anecdótica"), 30, "papel", "mono"),
+       img(H + "obj-periodicos.png", 640, 560, 560, 0.2, etiqueta=eti("OTROS ESCÁNDALOS", 0.6, margen=ETI7 - round(560 + 560 * 0.747 / 2))),
+       libro("historia", 1280, 560, 360, W(s, 1, "prefacio"), ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PREFACIO", entra="der",
+           etiqueta=eti("NO ESPORÁDICA: SISTÉMICA", W(s, 1, "sistémica") + 0.1, margen=ETI7 - round(560 + 360 * 4 / 3 / 2))),
        ]
 g7b = [*vivo(H + "capas/biblioteca-sala.png", nivel=0.7,
              extras=[img(H + "capas/biblioteca-mesa.png", 900, 820, 1150, 0, sombra=False, z=0.14, apaga=[{"en": 0, "nivel": 0.7, "dura": 0.01}])]),
        libro("homenaje", 700, 600, 360, 0.2, ["¿ES FACTIBLE", "SU ESTUDIO?"], "ENSAYO · 2000",
            etiqueta=eti(["ENSAYO · 2000", "HOMENAJE A FÉLIX DENEGRI LUNA"], W(s, 5, "homenaje") - ens)),
        img(H + "obj-vhs.png", 1350, 640, 460, cai - ens, entra="cae", etiqueta=eti(["CAE EL RÉGIMEN · NOV. DE 2000", "ABUNDANTES PRUEBAS"], cai - ens + 0.4))]
-s07_main = {"capas": g7a,
-            "rotulos": [rot(W(s, 1, "prefacio") + 0.6, "pie", "PREFACIO, P. 31", 1300, 860, alinea="centro", hasta=W(s, 3) - 0.2),
-                        rot(W(s, 3, "mil novecientos"), "ficha", ["1995", "ESTUDIOS: LA CORRUPCIÓN DAÑA EL CRECIMIENTO"], 110, 110, hasta=ens - 0.2)]}
-s07_b = {"capas": g7b,
+s07_main = {"capas": g7a, "sfx": [{"en": 0.3, "nombre": "carpeta", "volumen": 0.3}, {"en": W(s, 1, "prefacio") + 0.3, "nombre": "golpe", "volumen": 0.25}],
+            "rotulos": [rot(W(s, 2) - 0.3, "cita", "«…la mayoría de estudiosos consideraba anecdótico, intratable por lo espinoso y hasta de cierta utilidad práctica»", 960, 150, alinea="centro", pie="A. W. QUIROZ, PREFACIO, P. 31", ancho=1400, hasta=W(s, 3, "cinco") - 0.2),
+                        rot(W(s, 3, "cinco"), "ficha", ["1995", "ESTUDIOS: LA CORRUPCIÓN DAÑA EL CRECIMIENTO"], 110, 110, hasta=ens - 0.2)]}
+s07_b = {"capas": g7b, "sfx": [{"en": cai - ens + 0.35, "nombre": "golpe", "volumen": 0.25}],
          "rotulos": [rot(cai - ens + 0.2, "ficha", ["A. FUJIMORI, PRESIDENTE", "V. MONTESINOS, ASESOR"], 110, 110, hasta=cta - ens - 0.1)]}
 
 # ───────── s08 · la serie: la pregunta, los tramos por botín, los denunciantes, las cinco preguntas ─────────
 s = "s08"
-tra, bot, cif, den, cin, cue = W(s, 2, "tramos"), W(s, 2, "botín"), W(s, 4, "cifra"), W(s, 5, "denunció"), W(s, 7, "cinco"), W(s, 9, "marcos")
+# las cinco preguntas («En cada video responderemos cinco preguntas…», «Y si hubo castigo.») las quitó Gerson el 2026-12-08: se
+# cortaron de la toma (36,40–45,05 s) y de la imagen; las frases de después corren dos lugares
+tra, bot, cif, den, cue = W(s, 2, "tramos"), W(s, 2, "botín"), W(s, 4, "cifra"), W(s, 5, "denunció"), W(s, 7, "marcos")
 TR = [("obj-barras-plata.png", H, ["PLATA Y MERCURIO", "I · 1750–1820"], W(s, 3, "plata"), 0.747),
       ("obj-10-bono-deuda-externa.png", G3, ["PRÉSTAMOS DE LONDRES", "II · 1821–1849"], W(s, 3, "préstamos"), 0.667),
       ("obj-02-saco-guano-cerrado.png", G3, ["GUANO", "III · 1840–1859"], W(s, 3, "guano"), 1.0),
@@ -383,20 +387,16 @@ for k, (src, base, nom, en, prop) in enumerate(TR):
 g8.append(txt("EL BOTÍN: LO QUE SE REPARTÍA EN CADA ÉPOCA", 960, 940, 1400, bot, 28, "ocre", "imprenta", sale=den - 0.4))
 for k in range(5):
     g8.append(medallon([H3 + "medallon-silueta-coronel.png", H3 + "medallon-silueta-anciano.png", QUIROZ, H3 + "medallon-silueta-mariscal.png", H + "medallon-silueta-marino.png"][k],
-                       400 + k * 280, 380, 170, den + 0.2 * k, sale=cin - 0.4))
-g8.append(txt("EN CADA CAPÍTULO, ALGUIEN QUE DENUNCIÓ", 960, 580, 1500, den + 0.4, 40, "papel", "imprenta", sale=cin - 0.4))
-PR = [("¿DESDE CUÁNDO?", "cuándo"), ("¿QUIÉNES?", "quiénes"), ("¿CÓMO?", "cómo"), ("¿CUÁNTO?", "cuánto")]
-for k, (q, p) in enumerate(PR):
-    g8.append({"tipo": "caja", "x": 240 + k * 360, "y": 540, "w": 340, "h": 150, "color": "#26392f", "en": W(s, 7, p), "entra": "cae", "dura": 0.35,
-               "hijos": [tiza(q, 170, 75, 330, W(s, 7, p) + 0.1, 33, alinea="centro")], "sale": cue - 0.5})
-g8.append({"tipo": "caja", "x": 1680, "y": 540, "w": 340, "h": 150, "color": "#3b1f1a", "en": W(s, 8, "castigo") - 0.3, "entra": "cae", "dura": 0.35,
-           "hijos": [tiza("¿IMPUNES?", 170, 75, 330, W(s, 8, "castigo"), 33, alinea="centro")], "sale": cue - 0.5})
-g8 += [libro("historia", 760, 560, 320, cue, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PRÓLOGO DE M. CUETO",
+                       400 + k * 280, 380, 170, den + 0.2 * k, sale=cue - 0.4))
+g8.append(txt("EN CADA CAPÍTULO, ALGUIEN QUE DENUNCIÓ", 960, 580, 1500, den + 0.4, 40, "papel", "imprenta", sale=cue - 0.4))
+# Cueto (arbitraje cambio 18): libro y retrato a la misma altura, sobre los tercios (640 y 1280); la cita, debajo de la etiqueta
+# del libro, de un ancho que la deja en una línea y termina antes de 984
+g8 += [libro("historia", 640, 500, 260, cue, ["HISTORIA DE LA", "CORRUPCIÓN", "EN EL PERÚ"], "PRÓLOGO DE M. CUETO",
            etiqueta=eti(["MARCOS CUETO", "RÍO DE JANEIRO · FEBRERO DE 2013"], cue + 0.4)),
-       medallon(QUIROZ_B, 1300, 520, 260, cue + 0.6, apaga=[{"en": cue + 0.6, "nivel": 0.55, "dura": 0.01}])]
+       medallon(QUIROZ_B, 1280, 500, 260, cue + 0.6, apaga=[{"en": cue + 0.6, "nivel": 0.55, "dura": 0.01}])]
 s08 = {"capas": g8,
-       "sfx": [{"en": en + 0.3, "nombre": "golpe", "volumen": 0.2} for _, _, _, en, _ in TR] + [{"en": W(s, 7, p), "nombre": "lapiz", "volumen": 0.2} for _, p in PR],
-       "rotulos": [rot(W(s, 10, "escribió"), "cita", "«Únicamente nos queda leer y estudiar sus publicaciones»", 960, 880, alinea="centro", pie="M. CUETO, PRÓLOGO, P. 29", ancho=1300)]}
+       "sfx": [{"en": en + 0.3, "nombre": n_, "volumen": 0.2} for (_, _, _, en, _), n_ in zip(TR, ["metal", "carpeta", "saco", "metal", "carpeta"])],
+       "rotulos": [rot(W(s, 8, "escribió"), "cita", "«Únicamente nos queda leer y estudiar sus publicaciones»", 960, 836, alinea="centro", pie="M. CUETO, PRÓLOGO, P. 29", ancho=1100)]}
 
 # ───────── s09 · Huancavelica, 1758: la mina, el mercurio, Ulloa ─────────
 s = "s09"
@@ -408,7 +408,7 @@ g9 = [*vivo(H + "capas/huancavelica-montes.png", cielo=H + "capas/cielo-andino.p
       img(H + "obj-mercurio.png", 740, 780, 360, W(s, 1, "mercurio"), entra="cae", piso=True, z=0.1, etiqueta=eti(["MERCURIO", "LA ÚNICA MINA IMPORTANTE DE AMÉRICA"], W(s, 1, "mercurio") + 0.3, "arriba")),
       img(H + "obj-barras-plata.png", 1080, 820, 300, W(s, 1, "plata"), entra="cae", piso=True, z=0.1, etiqueta=eti("SIRVE PARA REFINAR LA PLATA", W(s, 1, "plata") + 0.2, "der", margen=18)),
       medallon(H + "medallon-silueta-marino.png", 1480, 420, 320, ul, etiqueta=eti(["ANTONIO DE ULLOA", "MARINO · GOBERNADOR, 1758–1764"], ul + 0.3))]
-s09 = {"capas": g9, "camara": [{"en": 0.3, "dura": 16.0, "x": 1060, "y": 540, "escala": 1.2, "peso": "solemne"}],
+s09 = {"capas": g9, "sfx": [{"en": W(s, 1, "mercurio") + 0.35, "nombre": "gota", "volumen": 0.35}, {"en": W(s, 1, "plata") + 0.35, "nombre": "metal", "volumen": 0.25}], "camara": [{"en": 0.3, "dura": 16.0, "x": 1060, "y": 540, "escala": 1.2, "peso": "solemne"}],
        "rotulos": [rot(W(s, 0, "huancavelica"), "ficha", "HUANCAVELICA · 1758", 110, 110, hasta=ul - 0.3)]}
 
 AJ_G3 = {"brillo": 1.0, "contraste": 0.97, "saturacion": 0.86, "tono": -4, "sepia": 0.14}
@@ -433,6 +433,8 @@ for e in viejo["escenas"]:
 # la imagen terminada a la vista) y deja el Prólogo en 8:00,7, con margen sobre el umbral de anuncios intermedios
 # (antes medía 14 400 cuadros justos: 8:00,0). La música de s04 se rehace con `musica_construir.py s04`.
 esc["s04"]["cola_s"] = 3.0
+# los beats de la pizarra vieja de s08 (pz_*) no los usa la Mesa y, sin las cinco preguntas, caían fuera de la escena
+esc["s08"]["beats"] = {k: v for k, v in esc["s08"]["beats"].items() if not k.startswith("pz_")}
 NUEVO = {"s00": s00, "s01": s01, "s02": s02, "s03": s03, "s04": s04, "s05": s05, "s08": s08, "s09": s09}
 for sid, props in NUEVO.items():
     e = esc[sid]
@@ -460,7 +462,7 @@ e["tramos"] = [{"desde_s": ens - 0.3, "componente": "Mesa", "beats": {}, "props"
 viejo["excepciones"] = [x for x in viejo.get("excepciones", []) if not (x["regla"] == "texto-repite-voz" and x.get("escenas") == ["s08"])]
 viejo["excepciones"] += [
     {"regla": "texto-repite-voz", "escenas": ["s03"], "motivo": "las dos preguntas de 1974 se escriben mientras se dicen: son la pregunta que la serie responde"},
-    {"regla": "texto-repite-voz", "escenas": ["s08"], "motivo": "las cinco preguntas son la ficha que vuelve en cada episodio; se escriben mientras se dicen (Gerson, 29 de noviembre de 2026)"},
+    {"regla": "texto-repite-voz", "escenas": ["s08"], "motivo": "la pregunta de la serie se escribe mientras se dice: es la frase que la gente anota (Gerson, 29 de noviembre de 2026; las cinco preguntas se quitaron el 2026-12-08)"},
     {"regla": "ducking", "escenas": ["s10"], "motivo": "el tema del canal es protagonista del cierre: bajo las tres frases finales baja 8 dB, para que la quena se oiga en cuanto calla la voz (auditoría del Prólogo, 2026-12-08)"},
     {"regla": "paleta", "escenas": ["s00", "s01", "s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09"], "motivo": "ilustraciones de Higgsfield y de la galería del Ep. 3, con un mismo grado de color (Mesa)"},
 ]
@@ -511,6 +513,31 @@ e10["audio"]["musica"]["hasta_beat"] = "fin_musica"
 e10["audio"]["respiros_libres"] = [{"desde_s": 0, "hasta_s": 999}]
 e10["estado_musica"] = ("protagonista: el tema del canal entra con el negro (tras 0,5 s de silencio propio del archivo), se oye la "
                         "quena al callar la voz y llega a su acorde final sobre la tarjeta")
+# arbitraje cambio 21: el estado de la música dice lo que suena (las pistas existen desde la P6; la excepción «estados-musica» ya
+# no tiene motivo) — bajo · presente · protagonista
+ESTADO_MUS = {
+    "s00": "presente: el pulso frío de «tajadas» marca cada cifra → se apaga sobre el libro",
+    "s01": "bajo: «nadador» (biblioteca del canal) desde la muerte hasta las pruebas de imprenta",
+    "s02": "presente: el retrato en re menor; con la piscina, «nadador» sigue sin corte",
+    "s03": "presente: «país nuevo», pareja y abierta, hasta que el afiche se despega y queda en suspenso",
+    "s04": "presente: las tres capas entran de a una con las capas de Braudel; bajo en la palabra",
+    "s05": "presente (tensión, «la deuda») → el acorde sin resolver queda solo después de la pregunta",
+    "s06": "presente: «aprender a medir», calma medida para la regresión",
+    "s07": "presente: vuelve el pulso frío del gancho (re frigio) para la cuenta; silencio deliberado de 2 s tras «Ninguna de corrupción baja»",
+    "s08": "bajo: las capas de «tres velocidades» bajo la pizarra que acumula",
+    "s09": "presente: el puente quieto en re menor; se corta en seco con «Y perdió»",
+}
+for sid, t_ in ESTADO_MUS.items():
+    esc[sid]["estado_musica"] = t_
+viejo["excepciones"] = [x for x in viejo["excepciones"] if x["regla"] != "estados-musica"]
+viejo["excepciones"].append({"regla": "paleta", "escenas": ["s08"], "motivo": f"ROJO_CLARO {ROJO_CLARO} y el subrayado {ROJO_SUBRAYA} de s00: el rojo del corrector aclarado para pasar contraste sobre la madera oscura (auditoría de color, 2026-12-08)"})
+viejo["excepciones"][-1]["escenas"] = ["s00", "s08"]
+# arbitraje cambio 37: cada escena declara su esquema de composición (COMPOSICION_PANTALLA: A simetría, B escalones, C asimetría)
+ESQUEMA = {"s00": "C", "s01": "A", "s02": "C", "s03": "A", "s04": "B", "s05": "C", "s06": "A/C", "s07": "C", "s08": "B", "s09": "C", "s10": "A"}
+NOMBRE_ESQ = {"A": "simetría sobre 960", "B": "escalones", "C": "asimetría equilibrada", "A/C": "simetría en la regresión, asimetría en el viaje"}
+for sid, k_ in ESQUEMA.items():
+    i_ = esc[sid]["intencion"].split(" · Esquema ")[0]
+    esc[sid]["intencion"] = f"{i_} · Esquema {k_} ({NOMBRE_ESQ[k_]})"
 # los rótulos de fondo oscuro (ficha, tira, pie) van a un carril fijo abajo, a la izquierda o a la derecha; si dos coinciden en el
 # tiempo, cada uno en su carril: así no tapan lo que ya está escrito arriba (auditoría de diseño y animación, 29 nov. 2026)
 def a_carriles(rotulos, fin):

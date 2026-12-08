@@ -61,7 +61,9 @@ for s, fuentes in PLAN.items():
     for i in range(1, len(ins)):
         fc += f"{cadena}[s{i}]acrossfade=d=3:c1=tri:c2=tri[x{i}];"
         cadena = f"[x{i}]"
-    fc += f"{cadena}atrim=0:{L:.2f},afade=t=in:d=1.0,afade=t=out:st={L - 0.8:.2f}:d=0.8"
+    # s00 abre el video: el pulso frío tiene que estar con la primera cifra, no subir durante un segundo (arbitraje cambio 25)
+    fin_ = 0.2 if s == "s00" else 1.0
+    fc += f"{cadena}atrim=0:{L:.2f},afade=t=in:d={fin_},afade=t=out:st={L - 0.8:.2f}:d=0.8"
     out = PUB / "001-el-hombre" / "musica" / f"{s}-p6.mp3"
     subprocess.run(["ffmpeg", "-v", "error", "-y", *args, "-filter_complex", fc, "-b:a", "128k", str(out)], check=True)
     print(s, f"{L:.1f} s", out.name, f"{out.stat().st_size / 1e6:.1f} MB")

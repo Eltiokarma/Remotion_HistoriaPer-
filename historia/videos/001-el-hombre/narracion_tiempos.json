@@ -514,7 +514,7 @@
   ]
  },
  "s08": {
-  "duracion": 55.19,
+  "duracion": 46.58,
   "frases": [
    {
     "texto": "De ahí nace la pregunta de esta serie: ¿por qué el Perú nunca logró controlarla?",
@@ -559,33 +559,21 @@
     "cubre": 1.0
    },
    {
-    "texto": "En cada video responderemos cinco preguntas: desde cuándo, quiénes, cómo, cuánto.",
-    "desde": 36.82,
-    "hasta": 42.7,
-    "cubre": 1.0
-   },
-   {
-    "texto": "Y si hubo castigo.",
-    "desde": 43.1,
-    "hasta": 44.1,
-    "cubre": 1.0
-   },
-   {
     "texto": "Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo.",
-    "desde": 45.6,
-    "hasta": 49.3,
+    "desde": 36.96,
+    "hasta": 40.66,
     "cubre": 1.0
    },
    {
     "texto": "Escribió que solo nos quedaba leer y estudiar sus publicaciones.",
-    "desde": 49.74,
-    "hasta": 53.22,
+    "desde": 41.1,
+    "hasta": 44.58,
     "cubre": 1.0
    },
    {
     "texto": "Eso haremos.",
-    "desde": 54.22,
-    "hasta": 54.84,
+    "desde": 45.58,
+    "hasta": 46.2,
     "cubre": 1.0
    }
   ]

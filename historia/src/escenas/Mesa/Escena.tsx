@@ -24,6 +24,8 @@ type P = z.infer<typeof esquema>;
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type C = any; // una capa ya validada (el esquema es recursivo: zod no da un tipo cómodo)
 
+/** Años de la regla de tiempo: papel cálido, contraste ≥ 4,5:1 sobre la madera (el ocre de la paleta no llega). */
+const ANIO_REGLA = '#e0d2ac';
 const SALIDA = 0.45;
 /** La referencia al libro sobre la cartela oscura (§24.8): el ocre de letra chica, 4,98:1 con la ventana al 83 % (`riel_compone.OCRE_CHICO`). */
 const REF_CARTELA = '#cbb488';
@@ -521,7 +523,7 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
               <div style={{ position: 'absolute', left: -7, top: -7, width: 14, height: 14, borderRadius: '50%', background: ocre, boxShadow: `0 0 0 4px rgba(194,168,120,.25)`, transform: `scale(${0.6 + 0.4 * k})` }} />
               <div style={{ position: 'absolute', left: 0, transform: 'translateX(-50%)', ...(arriba ? { bottom: 18 } : { top: 18 }), textAlign: 'center', whiteSpace: 'nowrap' }}>
                 {arriba && m.texto ? <div style={{ fontFamily: fuente.imprenta, fontSize: 30, color: papel, letterSpacing: '0.04em' }}>{m.texto}</div> : null}
-                <div style={{ fontFamily: fuente.mono, fontSize: 24, color: ocre, letterSpacing: '0.12em' }}>{m.anio}</div>
+                <div style={{ fontFamily: fuente.mono, fontSize: 24, color: ANIO_REGLA, letterSpacing: '0.12em' }}>{m.anio}</div>
                 {!arriba && m.texto ? <div style={{ fontFamily: fuente.imprenta, fontSize: 30, color: papel, letterSpacing: '0.04em' }}>{m.texto}</div> : null}
               </div>
             </div>

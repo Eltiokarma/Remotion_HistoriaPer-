@@ -43,8 +43,12 @@ type Props = {
   vara?: number;
   /** Cuánto rojo llevan las bandas (1 = como en el 000). Con un gráfico más alto, menos: el rojo no puede ser el fondo. */
   tinte?: number;
+  /** Rotula las dos zonas (COLONIA / REPÚBLICA) cuando hay tramo colonial. Por defecto, sí. */
+  zonas?: boolean;
 };
 
+/** Relleno del punto de cada década: el rojo de corrector, con trazo papel de 2 px para que pase sobre la zona roja. */
+const PUNTO_ROJO = '#d8483a';
 const NIVELES: Nivel[] = ['baja', 'moderada', 'alta', 'muy alta'];
 const G = { x0: 330, x1: 1640, y0: 150, y1: 810 };
 
@@ -56,7 +60,7 @@ const coma = (n: number) => n.toFixed(1).replace('.', ',');
  * puede marcarse para que se vea que llega al borde y no lo cruza.
  */
 export const GraficoNiveles: React.FC<Props> = ({ paleta, id, serie, umbrales, eje, unidad = ' %', aparece, linea, parpadeo = 0, minimo = 0,
-  colonia, realce, vacia = 1, picos = [], corchete, vara = 0, tinte = 1 }) => {
+  colonia, realce, vacia = 1, picos = [], corchete, vara = 0, tinte = 1, zonas = true }) => {
   const todas = [...(colonia ?? []), ...serie];
   const desde = todas[0].desde;
   const hasta = serie[serie.length - 1].desde + 10;
@@ -98,6 +102,13 @@ export const GraficoNiveles: React.FC<Props> = ({ paleta, id, serie, umbrales, e
           </g>
         );
       })}
+      {/* los dos regímenes, rotulados: la partición no puede depender solo del matiz */}
+      {zonas && colonia?.length ? (
+        <g fontFamily={fuente.mono} fontSize={26} letterSpacing={3} fill={alfa(paleta.papel, 0.8)}>
+          <text x={G.x0 + 14} y={G.y0 + 30}>COLONIA</text>
+          <text x={xb + 14} y={G.y0 + 30}>REPÚBLICA</text>
+        </g>
+      ) : null}
       {/* los bordes de cada nivel, con su número: la escala es la de Quiroz, no una impresión */}
       {umbrales.map((u) => (
         <g key={u}>
@@ -126,7 +137,7 @@ export const GraficoNiveles: React.FC<Props> = ({ paleta, id, serie, umbrales, e
         {dColonia ? <path d={dColonia} fill="none" stroke={alfa(paleta.papel, 0.75)} strokeWidth={4} strokeLinejoin="round" /> : null}
         {colonia?.map((s) => <circle key={`c${s.desde}`} cx={X(s.desde + 5)} cy={Y(s.valor)} r={5} fill={alfa(paleta.papel, 0.85)} />)}
         <path d={d} fill="none" stroke={paleta.papel} strokeWidth={5} strokeLinejoin="round" />
-        {serie.map((s) => <circle key={s.desde} cx={X(s.desde + 5)} cy={Y(s.valor)} r={6} fill={paleta.rojo} stroke={paleta.papel} strokeWidth={2} />)}
+        {serie.map((s) => <circle key={s.desde} cx={X(s.desde + 5)} cy={Y(s.valor)} r={6} fill={PUNTO_ROJO} stroke={paleta.papel} strokeWidth={2} />)}
       </g>
       {/* sobre la línea, los escalones del periodo encendido en ocre */}
       {picos.map((p, i) => (p.k > 0 ? (

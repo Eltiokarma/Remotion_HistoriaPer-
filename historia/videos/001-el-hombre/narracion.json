@@ -11,9 +11,6 @@
  "respiro_minimo": 1.0,
  "nota_respiro": "v4 encadena los párrafos (las pausas de 1 a 1,2 s salían de ~0,45 s): desde 1 s se garantizan con el aire de la toma, para que cada párrafo tenga su corte al editar.",
  "cortes": {
-  "s01": {
-   "6": 6.0
-  },
   "s07": {
    "9": 2.0
   }
@@ -68,7 +65,7 @@
    ],
    [
     "[serious] [softly] Murió en enero de dos mil trece.",
-    6.0
+    1.5
    ],
    [
     "[serious] [softly] El libro salió en mayo.",
@@ -379,14 +376,6 @@
    [
     "[calm] [warm] Quiroz contó cada etapa desde esos denunciantes, y así la contaremos nosotros.",
     1.0
-   ],
-   [
-    "[calm] [warm] En cada video responderemos cinco preguntas: desde cuándo, quiénes, cómo, cuánto.",
-    0.5
-   ],
-   [
-    "[calm] [serious] Y si hubo castigo.",
-    1.5
    ],
    [
     "[serious] [softly] Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo.",

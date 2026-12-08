@@ -54,10 +54,6 @@
    "motivo": "la voz pasa del 70 % que pide la meta del episodio: Gerson decidió no recortar el Prólogo (29 de noviembre de 2026)"
   },
   {
-   "regla": "estados-musica",
-   "motivo": "animatic: las pistas de Suno de las ESC 7 a 9 del Prólogo no existen todavía; esas escenas van sin música hasta que Gerson las genere"
-  },
-  {
    "regla": "texto-repite-voz",
    "escenas": [
     "s03"
@@ -69,7 +65,7 @@
    "escenas": [
     "s08"
    ],
-   "motivo": "las cinco preguntas son la ficha que vuelve en cada episodio; se escriben mientras se dicen (Gerson, 29 de noviembre de 2026)"
+   "motivo": "la pregunta de la serie se escribe mientras se dice: es la frase que la gente anota (Gerson, 29 de noviembre de 2026; las cinco preguntas se quitaron el 2026-12-08)"
   },
   {
    "regla": "ducking",
@@ -93,6 +89,14 @@
     "s09"
    ],
    "motivo": "ilustraciones de Higgsfield y de la galería del Ep. 3, con un mismo grado de color (Mesa)"
+  },
+  {
+   "regla": "paleta",
+   "escenas": [
+    "s00",
+    "s08"
+   ],
+   "motivo": "ROJO_CLARO #f3a08c y el subrayado #e0553f de s00: el rojo del corrector aclarado para pasar contraste sobre la madera oscura (auditoría de color, 2026-12-08)"
   }
  ],
  "escenas": [
@@ -104,7 +108,7 @@
    "cola_s": 1.4,
    "intensidad": 4,
    "cambio": "de «la corrupción son casos sueltos» a «es un sistema con una cifra, y alguien la calculó»",
-   "intencion": "primero el golpe, después el hombre (DIRECCION_DE_VIDEO §2.5): cinco cuadros, uno por frase, que acumulan; termina en el libro que no llegó a ver en español, y la escena siguiente abre con sus pruebas de imprenta. Yuxtaposición: la cifra fría contra el libro solo en la penumbra",
+   "intencion": "primero el golpe, después el hombre (DIRECCION_DE_VIDEO §2.5): cinco cuadros, uno por frase, que acumulan; termina en el libro que no llegó a ver en español, y la escena siguiente abre con sus pruebas de imprenta. Yuxtaposición: la cifra fría contra el libro solo en la penumbra · Esquema C (asimetría equilibrada)",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
@@ -199,7 +203,7 @@
      },
      {
       "tipo": "texto",
-      "texto": "3–4 %",
+      "texto": "3–4 %",
       "x": 560,
       "y": 530,
       "w": 600,
@@ -265,8 +269,8 @@
       "x": 330,
       "y": 572,
       "w": 120,
-      "h": 8,
-      "color": "rojo",
+      "h": 9,
+      "color": "#e0553f",
       "en": 11.26,
       "entra": "izq",
       "dura": 0.3,
@@ -303,8 +307,8 @@
       "x": 470,
       "y": 572,
       "w": 120,
-      "h": 8,
-      "color": "rojo",
+      "h": 9,
+      "color": "#e0553f",
       "en": 11.36,
       "entra": "izq",
       "dura": 0.3,
@@ -341,8 +345,8 @@
       "x": 610,
       "y": 572,
       "w": 120,
-      "h": 8,
-      "color": "rojo",
+      "h": 9,
+      "color": "#e0553f",
       "en": 11.459999999999999,
       "entra": "izq",
       "dura": 0.3,
@@ -379,8 +383,8 @@
       "x": 750,
       "y": 572,
       "w": 120,
-      "h": 8,
-      "color": "rojo",
+      "h": 9,
+      "color": "#e0553f",
       "en": 11.56,
       "entra": "izq",
       "dura": 0.3,
@@ -773,8 +777,8 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/medallon-quiroz-a.png",
-      "x": 760,
-      "y": 520,
+      "x": 640,
+      "y": 540,
       "w": 420,
       "en": 21.6,
       "entra": "crece",
@@ -791,8 +795,8 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
-      "x": 1300,
-      "y": 560,
+      "x": 1280,
+      "y": 540,
       "w": 300,
       "en": 23.87,
       "hijos": [
@@ -846,22 +850,22 @@
      },
      {
       "en": 17.900000000000002,
-      "nombre": "golpe",
+      "nombre": "metal",
       "volumen": 0.2
      },
      {
       "en": 18.150000000000002,
-      "nombre": "golpe",
+      "nombre": "saco",
       "volumen": 0.2
      },
      {
       "en": 18.400000000000002,
-      "nombre": "golpe",
+      "nombre": "metal",
       "volumen": 0.2
      },
      {
       "en": 18.650000000000002,
-      "nombre": "golpe",
+      "nombre": "carpeta",
       "volumen": 0.2
      }
     ],
@@ -869,7 +873,7 @@
      {
       "en": 5.76,
       "forma": "tira",
-      "texto": "QUIROZ · APÉNDICE, PP. 548–554",
+      "texto": "QUIROZ, APÉNDICE, PP. 548–554",
       "x": 110,
       "y": 952,
       "hasta": 17.4,
@@ -887,7 +891,7 @@
     },
     "duck_db": -20
    },
-   "estado_musica": "presente (pulso) → se apaga sobre el libro"
+   "estado_musica": "presente: el pulso frío de «tajadas» marca cada cifra → se apaga sobre el libro"
   },
   {
    "id": "s01",
@@ -897,7 +901,7 @@
    "cola_s": 1.2,
    "intensidad": 2,
    "cambio": "de una cifra sin dueño a un hombre que corrige su libro contra el tiempo",
-   "intencion": "abrir con la muerte y el libro sin decir quién es: los meses entre una y otro se recorren con la cámara, del punto oscuro a la luz; la muerte no es un dato más: cruz sobre negro, la frase entera, la fecha, y recién después el punto rojo",
+   "intencion": "abrir con la muerte y el libro sin decir quién es: los meses entre una y otro se recorren con la cámara, del punto oscuro a la luz; la muerte no es un dato más: cruz sobre negro, la frase entera, la fecha, y recién después el punto rojo · Esquema A (simetría sobre 960)",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
@@ -1186,12 +1190,12 @@
     ],
     "sfx": [
      {
-      "en": 3.64,
+      "en": 3.8400000000000003,
       "nombre": "hoja",
       "volumen": 0.3
      },
      {
-      "en": 26.79,
+      "en": 26.990000000000002,
       "nombre": "golpe",
       "volumen": 0.2
      }
@@ -1240,7 +1244,7 @@
      "motivo": "«ese hombre» y «lo que encontró» son las dos puntas de la línea"
     }
    ],
-   "estado_musica": "ausente → entra con «Estos videos…» y sigue sin corte en s02 (pista B de Suno)"
+   "estado_musica": "bajo: «nadador» (biblioteca del canal) desde la muerte hasta las pruebas de imprenta"
   },
   {
    "id": "s02",
@@ -1250,7 +1254,7 @@
    "cola_s": 1.8,
    "intensidad": 2,
    "cambio": "de un desconocido a alguien con una disciplina que va a llevar a los archivos",
-   "intencion": "página → piscina → página: el agua llega con «nadador» y se vuelve a secar en renglones con «archivos»; Cueto, que va a cerrar el arco, se presenta con su ficha",
+   "intencion": "página → piscina → página: el agua llega con «nadador» y se vuelve a secar en renglones con «archivos»; Cueto, que va a cerrar el arco, se presenta con su ficha · Esquema C (asimetría equilibrada)",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
@@ -1369,7 +1373,7 @@
        {
         "en": 3.4099999999999997,
         "dura": 0.8,
-        "x": 1560,
+        "x": 1552,
         "y": 300,
         "escala": 0.5
        }
@@ -1490,7 +1494,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
-      "x": 4560,
+      "x": 4640,
       "y": 560,
       "w": 300,
       "en": 14.530000000000001,
@@ -1551,15 +1555,15 @@
      },
      {
       "tipo": "texto",
-      "texto": "M. CUETO, PRÓLOGO, P. 15",
+      "texto": "M. CUETO, PRÓLOGO, P. 15",
       "x": 5260,
-      "y": 660,
+      "y": 670,
       "w": 700,
       "en": 25.48,
-      "size": 20,
+      "size": 24,
       "color": "papel",
       "fuente": "mono",
-      "opacidad": 0.7
+      "respaldo": true
      }
     ],
     "camara": [
@@ -1598,7 +1602,7 @@
     ],
     "sfx": [
      {
-      "en": 7.36,
+      "en": 7.56,
       "nombre": "soplo",
       "volumen": 0.2
      }
@@ -1621,7 +1625,7 @@
       "texto": "LA DISCIPLINA DE LA PISCINA, A LOS ARCHIVOS",
       "x": 110,
       "y": 952,
-      "hasta": 23.08,
+      "hasta": 24.28,
       "caja": false,
       "abajo": 996,
       "alinea": "izquierda"
@@ -1636,7 +1640,7 @@
     },
     "duck_db": -20
    },
-   "estado_musica": "presente"
+   "estado_musica": "presente: el retrato en re menor; con la piscina, «nadador» sigue sin corte"
   },
   {
    "id": "s03",
@@ -1646,7 +1650,7 @@
    "cola_s": 2.3,
    "intensidad": 3,
    "cambio": "de «un estudiante brillante» a «un estudiante contra el régimen, con una pregunta que no sabe contestar»",
-   "intencion": "los afiches gritan cambio; con «¿o repetía lo de siempre?», el afiche nuevo se despega y debajo asoma uno viejo, igual de prometedor; la pregunta queda en el aire",
+   "intencion": "los afiches gritan cambio; con «¿o repetía lo de siempre?», el afiche nuevo se despega y debajo asoma uno viejo, igual de prometedor; la pregunta queda en el aire · Esquema A (simetría sobre 960)",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
@@ -1727,7 +1731,7 @@
      },
      {
       "tipo": "caja",
-      "x": 565,
+      "x": 445,
       "y": 520,
       "w": 380,
       "h": 120,
@@ -1752,7 +1756,7 @@
      },
      {
       "tipo": "caja",
-      "x": 1010,
+      "x": 960,
       "y": 470,
       "w": 380,
       "h": 120,
@@ -1777,7 +1781,7 @@
      },
      {
       "tipo": "caja",
-      "x": 1440,
+      "x": 1475,
       "y": 520,
       "w": 380,
       "h": 120,
@@ -1825,14 +1829,14 @@
       "w": 2400,
       "en": 30.18,
       "dura": 0.6,
-      "opacidad": 0.82
+      "opacidad": 0.96
      },
      {
       "tipo": "texto",
       "texto": "¿El país estaba cambiando de verdad?",
-      "x": 960,
-      "y": 470,
-      "w": 1500,
+      "x": 1040,
+      "y": 517,
+      "w": 1300,
       "en": 30.48,
       "size": 56,
       "color": "papel",
@@ -1841,9 +1845,9 @@
      {
       "tipo": "texto",
       "texto": "¿O repetía lo de siempre?",
-      "x": 960,
-      "y": 570,
-      "w": 1500,
+      "x": 1040,
+      "y": 612,
+      "w": 1300,
       "en": 32.66,
       "size": 56,
       "color": "papel",
@@ -1862,22 +1866,22 @@
     ],
     "sfx": [
      {
-      "en": 13.690000000000001,
+      "en": 13.89,
       "nombre": "afiche",
       "volumen": 0.35
      },
      {
-      "en": 14.700000000000001,
+      "en": 14.9,
       "nombre": "afiche",
       "volumen": 0.35
      },
      {
-      "en": 12.97,
+      "en": 13.17,
       "nombre": "afiche",
       "volumen": 0.35
      },
      {
-      "en": 21.36,
+      "en": 21.56,
       "nombre": "hoja",
       "volumen": 0.3
      }
@@ -1942,7 +1946,7 @@
      "motivo": "«Para un estudiante de esa época…»: de él a su generación"
     }
    ],
-   "estado_musica": "presente → en suspenso con el despegue"
+   "estado_musica": "presente: «país nuevo», pareja y abierta, hasta que el afiche se despega y queda en suspenso"
   },
   {
    "id": "s04",
@@ -1952,7 +1956,7 @@
    "cola_s": 3.0,
    "intensidad": 3,
    "cambio": "de «la historia es lo que pasa» a «la historia corre a tres velocidades, y lo lento es lo que persiste»",
-   "intencion": "la clase: Braudel en la pizarra; las capas se dibujan con tiza y brilla solo la que se nombra; la palabra del episodio; la nota y el remate escritos con peso",
+   "intencion": "la clase: Braudel en la pizarra; las capas se dibujan con tiza y brilla solo la que se nombra; la palabra del episodio; la nota y el remate escritos con peso · Esquema B (escalones)",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
@@ -2422,6 +2426,23 @@
       "respaldo": true
      }
     ],
+    "sfx": [
+     {
+      "en": 12.26,
+      "nombre": "tic",
+      "volumen": 0.35
+     },
+     {
+      "en": 20.5,
+      "nombre": "tic",
+      "volumen": 0.35
+     },
+     {
+      "en": 25.88,
+      "nombre": "tic",
+      "volumen": 0.35
+     }
+    ],
     "grado": {
      "contraste": 1.04,
      "saturacion": 0.8,
@@ -2461,7 +2482,7 @@
      {
       "en": 37.24,
       "forma": "pie",
-      "texto": "«LA LONGUE DURÉE» · F. BRAUDEL, ANNALES, 1958",
+      "texto": "F. BRAUDEL, «LA LONGUE DURÉE», ANNALES, 1958",
       "x": 110,
       "y": 952,
       "alinea": "izquierda",
@@ -2490,7 +2511,7 @@
     },
     "duck_db": -20
    },
-   "estado_musica": "ausente → las capas entran con su frase (arriba, debajo, al fondo) → solo el fondo en la palabra → vuelven todas"
+   "estado_musica": "presente: las tres capas entran de a una con las capas de Braudel; bajo en la palabra"
   },
   {
    "id": "s05",
@@ -2500,7 +2521,7 @@
    "cola_s": 4.8,
    "intensidad": 4,
    "cambio": "de «la élite derrochó la riqueza del guano» a «la deuda se infló a propósito, con funcionarios cómplices adentro del Estado»",
-   "intencion": "el primer caso, en su año: del libro que se hojea al grabado, de la plata al Estado y a los vales; la versión de entonces, clavada en una tira de cartón, la tacha el corrector con «algo peor»; la pregunta queda escrita sin voz",
+   "intencion": "el primer caso, en su año: del libro que se hojea al grabado, de la plata al Estado y a los vales; la versión de entonces, clavada en una tira de cartón, la tacha el corrector con «algo peor»; la pregunta queda escrita sin voz · Esquema C (asimetría equilibrada)",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
@@ -2712,7 +2733,7 @@
      {
       "tipo": "imagen",
       "src": "videos/003-la-deuda-defraudada/imagenes/chatgpt/obj01-07-barco.png",
-      "x": 2330,
+      "x": 2540,
       "y": 760,
       "w": 440,
       "en": 0,
@@ -2734,7 +2755,7 @@
        {
         "en": 0,
         "dura": 14,
-        "x": 2520,
+        "x": 2700,
         "peso": "natural"
        }
       ],
@@ -2775,13 +2796,13 @@
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-lujos.png",
       "x": 4560,
-      "y": 520,
+      "y": 420,
       "w": 560,
       "en": 21.8,
       "etiqueta": {
        "texto": "LO QUE SE DECÍA: SE DERROCHÓ EN LUJOS",
        "en": 22.2,
-       "lado": "abajo",
+       "lado": "arriba",
        "size": 24,
        "margen": 14,
        "hasta": 30.77
@@ -2797,7 +2818,7 @@
      {
       "tipo": "caja",
       "x": 4560,
-      "y": 520,
+      "y": 420,
       "w": 560,
       "h": 8,
       "color": "rojo",
@@ -2818,7 +2839,7 @@
        "en": 24.68,
        "lado": "arriba",
        "size": 24,
-       "margen": 14,
+       "margen": 36,
        "hasta": 35.5
       },
       "ajuste": {
@@ -2956,12 +2977,12 @@
       "volumen": 0.35
      },
      {
-      "en": 33.86,
+      "en": 34.06,
       "nombre": "golpe",
       "volumen": 0.3
      },
      {
-      "en": 39.97,
+      "en": 40.17,
       "nombre": "hoja",
       "volumen": 0.3
      }
@@ -2970,7 +2991,7 @@
      {
       "en": 33.5,
       "forma": "tira",
-      "texto": "DEUDA INFLADA · PRÓLOGO, P. 18",
+      "texto": "DEUDA INFLADA · M. CUETO, PRÓLOGO, P. 18",
       "x": 110,
       "y": 952,
       "hasta": 39.77,
@@ -3005,7 +3026,7 @@
      "motivo": "«una deuda que el Estado decidió pagar con esa plata»: la plata va a los vales; paneo antes que corte (§2.11)"
     }
    ],
-   "estado_musica": "presente (tensión, pista G) → el acorde sin resolver queda solo después de la pregunta"
+   "estado_musica": "presente (tensión, «la deuda») → el acorde sin resolver queda solo después de la pregunta"
   },
   {
    "id": "s06",
@@ -3015,7 +3036,7 @@
    "cola_s": 1.8,
    "intensidad": 2,
    "cambio": "de «encontró un caso» a «aprendió a contar, y a contrastar cada cifra con los documentos»",
-   "intencion": "el viaje a Nueva York (París se apaga); la regresión explicada en tres tiempos (ruido, la recta que busca, cuánto pesa); la carrera se lee en el estante, no se narra; al final vuelven juntos el fichero y la nube: número y documento",
+   "intencion": "el viaje a Nueva York (París se apaga); la regresión explicada en tres tiempos (ruido, la recta que busca, cuánto pesa); la carrera se lee en el estante, no se narra; al final vuelven juntos el fichero y la nube: número y documento · Esquema A/C (simetría en la regresión, asimetría en el viaje)",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
@@ -3145,8 +3166,8 @@
        "SUS PROFESORES",
        "SE FORMARON EN PARÍS"
       ],
-      "x": 1500,
-      "y": 260,
+      "x": 719,
+      "y": 316,
       "w": 600,
       "en": 8.79,
       "size": 28,
@@ -3361,8 +3382,8 @@
          {
           "tipo": "texto",
           "texto": "REGRESIÓN",
-          "x": 180,
-          "y": 70,
+          "x": 280,
+          "y": 80,
           "w": 360,
           "en": 1.76,
           "size": 40,
@@ -3434,6 +3455,11 @@
        }
       ],
       "sfx": [
+       {
+        "en": 0.5,
+        "nombre": "hoja",
+        "volumen": 0.35
+       },
        {
         "en": 9.46,
         "nombre": "lapiz",
@@ -3598,6 +3624,18 @@
         "fuente": "libro"
        }
       ],
+      "sfx": [
+       {
+        "en": 0.4,
+        "nombre": "carpeta",
+        "volumen": 0.3
+       },
+       {
+        "en": 0.7,
+        "nombre": "carpeta",
+        "volumen": 0.25
+       }
+      ],
       "rotulos": [
        {
         "en": 0.3,
@@ -3634,7 +3672,7 @@
      "motivo": "Comparar el destino elegido con la alternativa de París."
     }
    ],
-   "estado_musica": "presente (Suno F: piano; el clarinete entra con «mide su fuerza»)"
+   "estado_musica": "presente: «aprender a medir», calma medida para la regresión"
   },
   {
    "id": "s07",
@@ -3644,7 +3682,7 @@
    "cola_s": 2.4,
    "intensidad": 5,
    "cambio": "de «¿el país cambia o repite?» a «cambiaron los gobiernos y la corrupción nunca fue baja; y el régimen contra el que militó salió el más corrupto de su periodo, medido con la misma vara»",
-   "intencion": "el pico del episodio: las pruebas vuelven abiertas en el prefacio; el ensayo de 2000 y el televisor; la cuenta década por década, con la banda vacía y el silencio; el volante de 1974 sobre el escalón de los setenta (la yuxtaposición deliberada del video); los picos en ocre a los dos lados del espectro; y la imagen que junta el episodio: arriba los gobiernos pasan, abajo la línea persiste",
+   "intencion": "el pico del episodio: las pruebas vuelven abiertas en el prefacio; el ensayo de 2000 y el televisor; la cuenta década por década, con la banda vacía y el silencio; el volante de 1974 sobre el escalón de los setenta (la yuxtaposición deliberada del video); los picos en ocre a los dos lados del espectro; y la imagen que junta el episodio: arriba los gobiernos pasan, abajo la línea persiste · Esquema C (asimetría equilibrada)",
    "transicion_salida": "corte",
    "beats_ajustados": true,
    "beats": {
@@ -3687,7 +3725,7 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/obj-periodicos.png",
-      "x": 520,
+      "x": 640,
       "y": 560,
       "w": 560,
       "en": 0.2,
@@ -3696,13 +3734,13 @@
        "en": 0.6,
        "lado": "abajo",
        "size": 24,
-       "margen": 14
+       "margen": 71
       }
      },
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
-      "x": 1300,
+      "x": 1280,
       "y": 560,
       "w": 360,
       "en": 3.49,
@@ -3742,38 +3780,37 @@
        "en": 9.68,
        "lado": "abajo",
        "size": 24,
-       "margen": 14
+       "margen": 40
       }
+     }
+    ],
+    "sfx": [
+     {
+      "en": 0.3,
+      "nombre": "carpeta",
+      "volumen": 0.3
      },
      {
-      "tipo": "texto",
-      "texto": [
-       "LA MAYORÍA DE LOS ESTUDIOSOS:",
-       "«ANECDÓTICO… Y HASTA DE CIERTA UTILIDAD»"
-      ],
-      "x": 960,
-      "y": 190,
-      "w": 1500,
-      "en": 14.86,
-      "size": 30,
-      "color": "papel",
-      "fuente": "mono"
+      "en": 3.79,
+      "nombre": "golpe",
+      "volumen": 0.25
      }
     ],
     "rotulos": [
      {
-      "en": 4.09,
-      "forma": "pie",
-      "texto": "PREFACIO, P. 31",
-      "x": 110,
-      "y": 952,
-      "alinea": "izquierda",
-      "hasta": 18.18,
-      "caja": true,
-      "abajo": 996
+      "en": 11.48,
+      "forma": "cita",
+      "texto": "«…la mayoría de estudiosos consideraba anecdótico, intratable por lo espinoso y hasta de cierta utilidad práctica»",
+      "x": 960,
+      "y": 150,
+      "alinea": "centro",
+      "pie": "A. W. QUIROZ, PREFACIO, P. 31",
+      "ancho": 1400,
+      "hasta": 19.46,
+      "caja": true
      },
      {
-      "en": 18.4,
+      "en": 19.66,
       "forma": "ficha",
       "texto": [
        "1995",
@@ -3898,6 +3935,13 @@
          "size": 24,
          "margen": 14
         }
+       }
+      ],
+      "sfx": [
+       {
+        "en": 11.92,
+        "nombre": "golpe",
+        "volumen": 0.25
        }
       ],
       "rotulos": [
@@ -4183,41 +4227,20 @@
     },
     "duck_db": -20
    },
-   "estado_musica": "ausente: no hay pista para esta escena (las de Suno del Prólogo no existen todavía); el silencio deliberado de 2 s va tras «Ninguna de corrupción baja»"
+   "estado_musica": "presente: vuelve el pulso frío del gancho (re frigio) para la cuenta; silencio deliberado de 2 s tras «Ninguna de corrupción baja»"
   },
   {
    "id": "s08",
    "seccion": "la serie",
    "componente": "Mesa",
-   "duracion_s": 55.19,
+   "duracion_s": 46.58,
    "cola_s": 2.0,
    "intensidad": 3,
    "cambio": "de «un libro» a «una serie con mapa: un tramo por botín, cada uno con su cuenta y su denunciante»",
-   "intencion": "la pizarra acumula: la pregunta arriba toda la escena, la línea de 1750 a 2000 cortada por botín, las casillas vacías que llenará cada episodio, los cuadritos rojos de los que denunciaron y las preguntas de cada video; Cueto vuelve con su ficha; el índice cierra",
+   "intencion": "la pizarra acumula: la pregunta arriba toda la escena, la línea de 1750 a 2000 cortada por botín, las casillas vacías que llenará cada episodio, los cuadritos rojos de los que denunciaron y las preguntas de cada video; Cueto vuelve con su ficha; el índice cierra · Esquema B (escalones)",
    "transicion_salida": "corte",
    "beats_ajustados": true,
-   "beats": {
-    "pz_pregunta": 2.8,
-    "pz_sube": 6.16,
-    "pz_linea": 9.14,
-    "pz_marcas": 11.84,
-    "pz_botin": 14.78,
-    "pz_tramo_1": 15.84,
-    "pz_tramo_2": 18.0,
-    "pz_tramo_3": 19.48,
-    "pz_tramo_4": 20.28,
-    "pz_resto": 21.62,
-    "pz_casillas": 24.98,
-    "pz_denuncia": 29.82,
-    "pz_columna": 36.62,
-    "pz_q1": 39.58,
-    "pz_q2": 40.72,
-    "pz_q3": 41.58,
-    "pz_q4": 42.3,
-    "pz_q5": 43.42,
-    "pz_apaga": 45.3,
-    "pz_indice": 54.24
-   },
+   "beats": {},
    "props": {
     "capas": [
      {
@@ -4612,7 +4635,7 @@
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
-      "sale": 38.33
+      "sale": 36.440000000000005
      },
      {
       "tipo": "imagen",
@@ -4624,7 +4647,7 @@
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
-      "sale": 38.33
+      "sale": 36.440000000000005
      },
      {
       "tipo": "imagen",
@@ -4636,7 +4659,7 @@
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
-      "sale": 38.33
+      "sale": 36.440000000000005
      },
      {
       "tipo": "imagen",
@@ -4648,7 +4671,7 @@
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
-      "sale": 38.33
+      "sale": 36.440000000000005
      },
      {
       "tipo": "imagen",
@@ -4660,7 +4683,7 @@
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
-      "sale": 38.33
+      "sale": 36.440000000000005
      },
      {
       "tipo": "texto",
@@ -4672,145 +4695,15 @@
       "size": 40,
       "color": "papel",
       "fuente": "imprenta",
-      "sale": 38.33
-     },
-     {
-      "tipo": "caja",
-      "x": 240,
-      "y": 540,
-      "w": 340,
-      "h": 150,
-      "color": "#26392f",
-      "en": 40.4,
-      "entra": "cae",
-      "dura": 0.35,
-      "hijos": [
-       {
-        "tipo": "tiza",
-        "texto": "¿DESDE CUÁNDO?",
-        "x": 170,
-        "y": 75,
-        "w": 330,
-        "en": 40.5,
-        "size": 33,
-        "color": "tiza",
-        "fuente": "imprenta",
-        "alinea": "centro"
-       }
-      ],
-      "sale": 44.98
-     },
-     {
-      "tipo": "caja",
-      "x": 600,
-      "y": 540,
-      "w": 340,
-      "h": 150,
-      "color": "#26392f",
-      "en": 40.98,
-      "entra": "cae",
-      "dura": 0.35,
-      "hijos": [
-       {
-        "tipo": "tiza",
-        "texto": "¿QUIÉNES?",
-        "x": 170,
-        "y": 75,
-        "w": 330,
-        "en": 41.08,
-        "size": 33,
-        "color": "tiza",
-        "fuente": "imprenta",
-        "alinea": "centro"
-       }
-      ],
-      "sale": 44.98
-     },
-     {
-      "tipo": "caja",
-      "x": 960,
-      "y": 540,
-      "w": 340,
-      "h": 150,
-      "color": "#26392f",
-      "en": 41.64,
-      "entra": "cae",
-      "dura": 0.35,
-      "hijos": [
-       {
-        "tipo": "tiza",
-        "texto": "¿CÓMO?",
-        "x": 170,
-        "y": 75,
-        "w": 330,
-        "en": 41.74,
-        "size": 33,
-        "color": "tiza",
-        "fuente": "imprenta",
-        "alinea": "centro"
-       }
-      ],
-      "sale": 44.98
-     },
-     {
-      "tipo": "caja",
-      "x": 1320,
-      "y": 540,
-      "w": 340,
-      "h": 150,
-      "color": "#26392f",
-      "en": 42.07,
-      "entra": "cae",
-      "dura": 0.35,
-      "hijos": [
-       {
-        "tipo": "tiza",
-        "texto": "¿CUÁNTO?",
-        "x": 170,
-        "y": 75,
-        "w": 330,
-        "en": 42.17,
-        "size": 33,
-        "color": "tiza",
-        "fuente": "imprenta",
-        "alinea": "centro"
-       }
-      ],
-      "sale": 44.98
-     },
-     {
-      "tipo": "caja",
-      "x": 1680,
-      "y": 540,
-      "w": 340,
-      "h": 150,
-      "color": "#3b1f1a",
-      "en": 43.24,
-      "entra": "cae",
-      "dura": 0.35,
-      "hijos": [
-       {
-        "tipo": "tiza",
-        "texto": "¿IMPUNES?",
-        "x": 170,
-        "y": 75,
-        "w": 330,
-        "en": 43.54,
-        "size": 33,
-        "color": "tiza",
-        "fuente": "imprenta",
-        "alinea": "centro"
-       }
-      ],
-      "sale": 44.98
+      "sale": 36.440000000000005
      },
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/libros/libro-historia-corrupcion.png",
-      "x": 760,
-      "y": 560,
-      "w": 320,
-      "en": 45.48,
+      "x": 640,
+      "y": 500,
+      "w": 260,
+      "en": 36.84,
       "hijos": [
        {
         "tipo": "texto",
@@ -4819,11 +4712,11 @@
          "CORRUPCIÓN",
          "EN EL PERÚ"
         ],
-        "x": 160.0,
-        "y": 101.86666666666667,
-        "w": 230.39999999999998,
-        "en": 45.68,
-        "size": 24,
+        "x": 130.0,
+        "y": 82.76666666666667,
+        "w": 187.2,
+        "en": 37.040000000000006,
+        "size": 20,
         "color": "tinta",
         "fuente": "titulo",
         "dura": 0.4
@@ -4831,11 +4724,11 @@
        {
         "tipo": "texto",
         "texto": "PRÓLOGO DE M. CUETO",
-        "x": 160.0,
-        "y": 154.90666666666667,
-        "w": 230.39999999999998,
-        "en": 45.879999999999995,
-        "size": 12,
+        "x": 130.0,
+        "y": 125.86166666666666,
+        "w": 187.2,
+        "en": 37.24,
+        "size": 10,
         "color": "#6b4a2e",
         "fuente": "mono",
         "dura": 0.4
@@ -4846,7 +4739,7 @@
         "MARCOS CUETO",
         "RÍO DE JANEIRO · FEBRERO DE 2013"
        ],
-       "en": 45.88,
+       "en": 37.24,
        "lado": "abajo",
        "size": 24,
        "margen": 14
@@ -4855,16 +4748,16 @@
      {
       "tipo": "imagen",
       "src": "imagenes/higgsfield/medallon-quiroz-b.png",
-      "x": 1300,
-      "y": 520,
+      "x": 1280,
+      "y": 500,
       "w": 260,
-      "en": 46.08,
+      "en": 37.440000000000005,
       "entra": "crece",
       "peso": "ligero",
       "dura": 0.45,
       "apaga": [
        {
-        "en": 46.08,
+        "en": 37.440000000000005,
         "nivel": 0.55,
         "dura": 0.01
        }
@@ -4874,60 +4767,40 @@
     "sfx": [
      {
       "en": 16.04,
-      "nombre": "golpe",
+      "nombre": "metal",
       "volumen": 0.2
      },
      {
       "en": 18.38,
-      "nombre": "golpe",
+      "nombre": "carpeta",
       "volumen": 0.2
      },
      {
       "en": 19.88,
-      "nombre": "golpe",
+      "nombre": "saco",
       "volumen": 0.2
      },
      {
       "en": 20.54,
-      "nombre": "golpe",
+      "nombre": "metal",
       "volumen": 0.2
      },
      {
       "en": 22.580000000000002,
-      "nombre": "golpe",
-      "volumen": 0.2
-     },
-     {
-      "en": 40.4,
-      "nombre": "lapiz",
-      "volumen": 0.2
-     },
-     {
-      "en": 40.98,
-      "nombre": "lapiz",
-      "volumen": 0.2
-     },
-     {
-      "en": 41.64,
-      "nombre": "lapiz",
-      "volumen": 0.2
-     },
-     {
-      "en": 42.07,
-      "nombre": "lapiz",
+      "nombre": "carpeta",
       "volumen": 0.2
      }
     ],
     "rotulos": [
      {
-      "en": 49.62,
+      "en": 40.98,
       "forma": "cita",
       "texto": "«Únicamente nos queda leer y estudiar sus publicaciones»",
       "x": 960,
-      "y": 880,
+      "y": 836,
       "alinea": "centro",
-      "pie": "M. CUETO, PRÓLOGO, P. 29",
-      "ancho": 1300,
+      "pie": "M. CUETO, PRÓLOGO, P. 29",
+      "ancho": 1100,
       "caja": true
      }
     ],
@@ -4940,7 +4813,7 @@
     },
     "duck_db": -20
    },
-   "estado_musica": "ausente: no hay pista para esta escena (la del Prólogo no existe todavía; el storyboard pedía presente sin duelo)"
+   "estado_musica": "bajo: las capas de «tres velocidades» bajo la pizarra que acumula"
   },
   {
    "id": "s09",
@@ -4950,7 +4823,7 @@
    "cola_s": 0.6,
    "intensidad": 4,
    "cambio": "de «vamos a leerlo» a «el libro empieza con un honesto que pierde»",
-   "intencion": "el puente al Ep. 1: la cordillera y el punto que baja al lugar; el mercurio que se vuelve plata; un brillo intenta limpiarla; «Y perdió»: negro",
+   "intencion": "el puente al Ep. 1: la cordillera y el punto que baja al lugar; el mercurio que se vuelve plata; un brillo intenta limpiarla; «Y perdió»: negro · Esquema C (asimetría equilibrada)",
    "transicion_salida": "duro",
    "beats_ajustados": true,
    "beats": {
@@ -5093,6 +4966,18 @@
       }
      }
     ],
+    "sfx": [
+     {
+      "en": 7.1899999999999995,
+      "nombre": "gota",
+      "volumen": 0.35
+     },
+     {
+      "en": 10.49,
+      "nombre": "metal",
+      "volumen": 0.25
+     }
+    ],
     "camara": [
      {
       "en": 0.3,
@@ -5125,7 +5010,7 @@
     },
     "duck_db": -20
    },
-   "estado_musica": "ausente: viento de altura; con «Y perdió», todo se corta con el negro"
+   "estado_musica": "presente: el puente quieto en re menor; se corta en seco con «Y perdió»"
   },
   {
    "id": "s10",
@@ -5136,7 +5021,7 @@
    "voz_retraso_s": 2.2,
    "intensidad": 1,
    "cambio": "del honesto que pierde a la promesa del próximo episodio",
-   "intencion": "las pruebas de imprenta del comienzo se cierran; el tema entra unos segundos antes y se queda después, para que la tristeza se asiente (DIRECCION_DE_VIDEO §2.15)",
+   "intencion": "las pruebas de imprenta del comienzo se cierran; el tema entra unos segundos antes y se queda después, para que la tristeza se asiente (DIRECCION_DE_VIDEO §2.15) · Esquema A (simetría sobre 960)",
    "beats_ajustados": true,
    "beats": {
     "cerrar": 0.3,

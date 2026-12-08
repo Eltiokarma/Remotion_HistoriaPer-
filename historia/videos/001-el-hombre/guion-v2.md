@@ -338,7 +338,7 @@ En esa cuenta también aparece el régimen contra el que militó de estudiante. 
 **VO:**
 De ahí nace la pregunta de esta serie: ¿por qué el Perú nunca logró controlarla? [PAUSA 1,5s] Para responderla, seguiremos su libro en orden, desde mil setecientos cincuenta. [PAUSA 0,6s] Lo dividimos en tramos, según lo que se repartía en cada época: el botín. [PAUSA 0,8s] La plata y el mercurio de la colonia, los préstamos de Londres, el guano, los ferrocarriles, y así hasta el año dos mil. [PAUSA 1,2s]
 
-Cada tramo trae la cifra que Quiroz calculó para sus años. [PAUSA 0,8s] Y en cada capítulo de su libro aparece alguien que denunció. [PAUSA 0,5s] Quiroz contó cada etapa desde esos denunciantes, y así la contaremos nosotros. [PAUSA 1s] En cada video responderemos cinco preguntas: desde cuándo, quiénes, cómo, cuánto. [PAUSA 0,5s] Y si hubo castigo. [PAUSA 1,5s]
+Cada tramo trae la cifra que Quiroz calculó para sus años. [PAUSA 0,8s] Y en cada capítulo de su libro aparece alguien que denunció. [PAUSA 0,5s] Quiroz contó cada etapa desde esos denunciantes, y así la contaremos nosotros. [PAUSA 1s] <!-- Quitado por Gerson el 2026-12-08: «En cada video responderemos cinco preguntas: desde cuándo, quiénes, cómo, cuánto. [PAUSA 0,5s] Y si hubo castigo. [PAUSA 1,5s]». Se cortó de la toma de s08 (36,40–45,05 s) junto con su imagen (las cinco preguntas en la pizarra). -->
 
 Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo. [PAUSA 0,5s] Escribió que solo nos quedaba leer y estudiar sus publicaciones. [PAUSA 1s] Eso haremos. [PAUSA 1,5s]
 
@@ -348,11 +348,11 @@ Marcos Cueto firmó su prólogo semanas después de la muerte de su amigo. [PAUS
 - «el botín»: la palabra se escribe en tiza junto a la línea. Con cada botín que la voz nombra, su tramo se enciende con su objeto y sus años: una gota de mercurio (`1750–1820`), un bono de Londres (`1821–1849`), un saco de guano (`1840–1859`) y un riel (`1860–1879`). Con «y así hasta el año dos mil», la cámara recorre hacia la derecha el resto de los tramos (`pesado`; el motivo es el tiempo que falta), que se encienden sin nombre, solo con sus años, y frena en `2000`. [DEFINIR: ver «Pendientes».]
 - «su cuenta»: en cada tramo encendido aparece una casilla de cifra vacía, `¿?`, con su cuadro debajo, como en `mapa-serie.md`: `CUADROS 1.1 Y 1.2` (I), `A.3` (II), `A.3` (III) y `A.3 Y A.4` (IV). Las casillas no se llenan: eso lo hace cada episodio.
 - «alguien que denunció»: sobre la línea, un cuadrito de corrector por capítulo, siete en total, que se encienden de izquierda a derecha con un tic cada uno (`ligero`). Solo el primero lleva nombre legible: `ANTONIO DE ULLOA · 1758`, porque es el del episodio siguiente. Los otros seis (Domingo Elías, Francisco García Calderón Landa, Manuel González Prada, Jorge Basadre, Héctor Vargas Haya y Mario Vargas Llosa, p. 55) entran con su nombre en su episodio. Siete nombres en unos 5 s no se leen a 17 caracteres por segundo, y la escena ya tiene un foco: la línea.
-- «desde cuándo, quiénes…»: en la pizarra, cinco preguntas en columna, que se escriben con la voz: `¿DESDE CUÁNDO?`, `¿QUIÉNES?`, `¿CÓMO?`, `¿CUÁNTO?` y `¿IMPUNES?`. La última se subraya en rojo.
+- ~~«desde cuándo, quiénes…»: en la pizarra, cinco preguntas en columna, que se escriben con la voz: `¿DESDE CUÁNDO?`, `¿QUIÉNES?`, `¿CÓMO?`, `¿CUÁNTO?` y `¿IMPUNES?`. La última se subraya en rojo.~~ (quitado el 2026-12-08)
 - «Marcos Cueto»: vuelve su ficha de la ESC 2, con una línea más: `RÍO DE JANEIRO · FEBRERO DE 2013`. Debajo, la cita textual: «Únicamente nos queda leer y estudiar sus publicaciones» (p. 29).
 - «Eso vamos a hacer.»: la línea baja y arriba aparece el índice de la serie (`IndiceSerie`), con el Prólogo encendido (gramática de la serie, §1.3).
 
-**Sonido:** la música entra presente, por primera vez sin duelo; un tic por tramo que se enciende (CLAUDE §4, «el movimiento guía»); tiza en las cinco preguntas; con la ficha de Cueto, la música baja a casi nada.
+**Sonido:** la música entra presente, por primera vez sin duelo; un tic por tramo que se enciende (CLAUDE §4, «el movimiento guía»); con la ficha de Cueto, la música baja a casi nada.
 
 **Fuente:**
 - Los tramos por botín: `mapa-serie.md`, decidido por Gerson el 21 de noviembre de 2026. La plata y el mercurio: cap. 1. Los préstamos de Londres: cap. 2, «Turbios préstamos externos» (p. 136). El guano: cap. 2, «El azote del régimen guanero» (p. 164). Los ferrocarriles: cap. 3, «Avalancha de obras públicas» (p. 215), y apéndice, p. 545.

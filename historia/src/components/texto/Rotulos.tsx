@@ -13,6 +13,10 @@ import { TrazoRojo } from './TrazoRojo';
 const CPS_FICHA = 26;
 const CPS_TIZA = 16;
 const SALE = 0.4;
+/** Cuerpos mínimos legibles (px a 1920×1080): línea 2 de ficha, línea 2 de tira y pies. */
+const MIN_FICHA2 = 26;
+const MIN_TIRA2 = 24;
+const MIN_PIE = 24;
 
 /** Etiqueta como objeto del mundo: una tira de cartón oscuro, algo torcida, con su sombra de contacto (muestra 16, versión E6). */
 const TIRA: React.CSSProperties = {
@@ -54,9 +58,11 @@ const UnRotulo: React.FC<{ r: Rotulo; t: number; i: number; escenaId: string; pa
               const ya = j < r.ya_escritas;
               const tl = ya ? 99 : dt - desde;
               if (!ya) desde += l.length / CPS_FICHA + 0.15;
+              // la caja crece con los renglones ya empezados: el que aún no le toca no deja hueco ni cursor
+              if (tl < 0) return null;
               return (
                 <div key={j} style={{ opacity: apaga }}>
-                  <Ficha texto={l} t={tl} color={tinta} acento={j === 0 ? paleta.rojo : 'transparent'} size={j === 0 ? size : size * 0.85} cps={CPS_FICHA} />
+                  <Ficha texto={l} t={tl} color={tinta} acento={j === 0 ? paleta.rojo : 'transparent'} size={j === 0 ? size : Math.max(MIN_FICHA2, size * 0.85)} cps={CPS_FICHA} />
                 </div>
               );
             })}
@@ -78,7 +84,7 @@ const UnRotulo: React.FC<{ r: Rotulo; t: number; i: number; escenaId: string; pa
           <span style={{ width: 10, height: 10, marginTop: size * 0.42, background: paleta.rojo, flex: 'none' }} />
           <div style={{ display: 'flex', flexDirection: 'column', gap: 4, fontFamily: fuente.mono, fontSize: size, letterSpacing: '0.12em', color: paleta.papel,
             whiteSpace: 'nowrap', opacity: apaga }}>
-            {lineas.map((l, j) => <span key={j} style={{ fontSize: j === 0 ? size : size * 0.82, opacity: j === 0 ? 1 : 0.8 }}>{tachable(l, j)}</span>)}
+            {lineas.map((l, j) => <span key={j} style={{ fontSize: j === 0 ? size : Math.max(MIN_TIRA2, size * 0.82) }}>{tachable(l, j)}</span>)}
           </div>
         </div>
       </div>
@@ -96,7 +102,7 @@ const UnRotulo: React.FC<{ r: Rotulo; t: number; i: number; escenaId: string; pa
             {lineas.map((l, j) => <div key={j}>{tachable(l, j)}</div>)}
           </div>
           {r.pie ? (
-            <div style={{ marginTop: 12, fontFamily: fuente.mono, fontSize: 19, letterSpacing: '0.12em', color: alfa(tinta, 0.72),
+            <div style={{ marginTop: 12, fontFamily: fuente.mono, fontSize: MIN_PIE, letterSpacing: '0.12em', color: alfa(tinta, 0.72),
               textAlign: r.alinea === 'centro' ? 'center' : r.alinea === 'derecha' ? 'right' : 'left', opacity: tramo(t, r.en + 0.5, 0.6, 'natural') }}>{r.pie}</div>
           ) : null}
         </Caja>
@@ -107,7 +113,7 @@ const UnRotulo: React.FC<{ r: Rotulo; t: number; i: number; escenaId: string; pa
   if (r.forma === 'pie') {
     const k = tramo(t, r.en, 0.6, 'natural');
     return (
-      <div style={{ ...anclaje(r), opacity: k * (1 - salida), fontFamily: fuente.mono, fontSize: r.size ?? 21, letterSpacing: '0.14em', color: alfa(tinta, 0.7),
+      <div style={{ ...anclaje(r), opacity: k * (1 - salida), fontFamily: fuente.mono, fontSize: Math.max(MIN_PIE, r.size ?? 24), letterSpacing: '0.14em', color: alfa(tinta, 0.7),
         whiteSpace: 'nowrap', display: 'flex', flexDirection: 'column', gap: 6 }}>
         <Caja si={r.caja}>{lineas.map((l, j) => <div key={j}>{l}</div>)}</Caja>
       </div>
