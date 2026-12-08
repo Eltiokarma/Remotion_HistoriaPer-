@@ -4186,21 +4186,22 @@
     {
       "id": "tipografia-bloque4-2026-12-08",
       "titulo": "Tipografía del Ep. 1 · bloque 4: caja baja en frases y citas (muestra 24 del laboratorio)",
-      "entregable": "Muestra lab-24-caja-baja: cinco piezas reales del Ep. 1 en cuatro versiones (A mayúsculas de hoy, B misma familia en caja baja, C EB Garamond, D Garamond × 1,25), a 1:1 y a escala de celular, con anchos y alturas medidos. D es más angosta que A en las cinco (V_LIMA 816 contra 1130 px) con x de 17 px; B no sirve en IM Fell (sale versalita). Recomendado: D para frases de ventana y citas (citas en cursiva), B para las tiras a máquina que no son cita. No toca el episodio",
-      "estado": "bloqueado",
+      "entregable": "Muestra lab-24-caja-baja (A, B, C, D) y su aplicación al Ep. 1. Decisión del usuario el 2026-12-08: los tamaños de D entran a la escala (frase 42 y 38, títulos siguen en 46), sin prueba con tres personas. 4a: escala y cursiva de cita en el motor y en Riel/Mesa. 4b: las citas a EB Garamond cursiva en caja baja (8 tiras y 5 ventanas; el mensaje de e9db4cf dice «siete tiras… seis cartelas» por error). 4c: unas 20 frases de ventana a Garamond caja baja. 4d: 15 tiras y fichas que son frase, a máquina en caja baja (B). Quedan en mayúsculas títulos, fechas, cifras, definiciones con «=», fuentes y rótulos de nombre. Composición del episodio: casi 7 antes y después; avisos de cuerpo: los mismos 5 de antes (CORRUPTELA, SOCIOS, CONTRABANDO, FIADOR, CREDITO). Commits: c8f62d1 (4a), e9db4cf (4b), 5230a89 (4c), 6182031 (4d)",
+      "estado": "hecho",
       "depende_de": [
         "tipografia-bloque3-2026-12-08"
       ],
       "real": {
         "inicio": "2026-12-08",
-        "fin": null
+        "fin": "2026-12-08"
       },
       "evidencia": [
         "historia/laboratorio/muestras/24-caja-baja/INFORME.md",
-        "historia/laboratorio/resultados/24-caja-baja/hoja-celular.jpg"
+        "historia/laboratorio/resultados/24-caja-baja/hoja-celular.jpg",
+        "historia/scripts/riel_compone.py",
+        "historia/videos/005-la-plata-y-el-mercurio/animatic_escenas.py"
       ],
       "prevista": null,
-      "bloqueo": "Decide Gerson: mayúsculas o caja baja en las frases, y con qué letra (A, C o D); sugerida una prueba con tres personas, A contra D",
       "tiempo": {
         "humano_min": null,
         "agente": null,
