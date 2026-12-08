@@ -51,5 +51,15 @@ export const espaciado = {
   mono: '0.03em',
   etiqueta: '0.08em',
 } as const;
+/**
+ * Las frases y citas en caja baja van en EB Garamond, un cuarto más grandes que la letra a la que reemplazan (bloque 4 de la
+ * auditoría tipográfica, muestra 24 del laboratorio; decidido el 2026-12-08). En una ventana, el dato (34) pasa a 42 y la nota
+ * (26) a 38; en una tira, `tam` ≥ 28 a 42 y 26 a 38. Los mismos números tiene `FRASE` en scripts/riel_compone.py.
+ */
+export const frase = { dato: 42, nota: 38 } as const;
+/** ¿El texto está en caja baja? (una frase o cita del bloque 4; un rótulo va en mayúsculas) */
+export const enCajaBaja = (t: string | string[] | undefined): boolean => /\p{Ll}/u.test(Array.isArray(t) ? t.join(' ') : t ?? '');
+/** ¿Es una cita? (abre con comillas latinas) */
+export const esCita = (t: string | string[] | undefined): boolean => (Array.isArray(t) ? t.join(' ') : t ?? '').trimStart().startsWith('«');
 /** El interletrado de una familia por su nombre (las que no están en `espaciado`, como el libro, van a 0). */
 export const espaciadoDe = (familia: string): string | undefined => (espaciado as Record<string, string>)[familia];

@@ -20,7 +20,7 @@ import { CarpetaQueCruza, CruzaYTapa } from '../../components/expediente/Transic
 import { FueraDeMarco, salida, Utileria } from '../../components/expediente/Utileria';
 import { clamp, mix, tramo } from '../../direction/anim';
 import type { EscenaProps } from '../../esquema';
-import { espaciado, fuente } from '../../estilo/fuentes';
+import { enCajaBaja, esCita, espaciado, frase, fuente } from '../../estilo/fuentes';
 import { ConCifras } from '../../components/texto/Cifras';
 import { Mesa } from '../Mesa/Escena';
 import { FUNDE_EXPRESION, avanceCiclo, pasoCiclo } from '../Mesa/ciclo';
@@ -56,6 +56,13 @@ const AnchoRef: React.FC<{ texto: string | string[]; tam: number }> = ({ texto, 
     {(Array.isArray(texto) ? texto : [texto]).map((l, i) => <div key={i}>{l}</div>)}
   </div>
 );
+/**
+ * La letra del texto de una tira (riel_compone.letra_tira): a máquina, en mayúsculas o en caja baja; la cita en caja baja va en
+ * EB Garamond cursiva, al cuerpo de frase (bloque 4 de la auditoría tipográfica: `tam` ≥ 28 a 42, 26 a 38).
+ */
+const letraTira = (p: { tam: number; texto?: string | string[] }): React.CSSProperties => (enCajaBaja(p.texto) && esCita(p.texto)
+  ? { fontFamily: fuente.libro, fontStyle: 'italic', fontSize: p.tam >= 28 ? frase.dato : frase.nota, lineHeight: 1.18 }
+  : { fontFamily: fuente.maquina, fontSize: p.tam, lineHeight: 1.14, letterSpacing: espaciado.maquina });
 /** Marco de papel de una ventana (px del mundo): lados y arriba, y abajo (donde va el pie). El constructor usa los mismos. */
 export const MARCO_VENTANA = { lado: 14, pie: 46 };
 const lineas = (x?: string | string[]): string[] => (x === undefined ? [] : Array.isArray(x) ? x : [x]);
@@ -144,7 +151,7 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
     return (
       <div style={{ position: 'absolute', left: p.x, top: p.y, transform: `translate(-50%, -50%) rotate(${p.rot}deg) scale(${mix(1.18, 1, k)})`, opacity: clamp(k * 3) * op, background: PAPEL, color: TINTA, filter: [filtroAtenua(kAten), fs].filter(Boolean).join(' ') || undefined,
         padding: `${p.tam * 0.32}px ${p.tam * 0.6}px ${p.tam * 0.26 + refTam(tamRef(p)) * REF.renglon * renglonesRef(p.ref)}px`, borderLeft: `${Math.max(4, p.tam * 0.2)}px solid ${p.filete ?? TINTA}`, boxShadow: sombraCaja(3, p.tam / 26), whiteSpace: 'nowrap' }}>
-        {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam, lineHeight: 1.14, letterSpacing: espaciado.maquina }}>{l}</div>)}
+        {lineas(p.texto).map((l, i) => <div key={i} style={letraTira(p)}>{l}</div>)}
         {/* el sub de la tira, al mismo cuerpo que el texto: 28 contra 26 parecía un error; lo ordenan familia, peso y color (auditoría tipográfica 2026-12-08) */}
         {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 1), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: espaciado.mono, marginTop: p.tam * 0.1 }}>{p.sub}</div> : null}
         {p.ref ? <><AnchoRef texto={p.ref} tam={tamRef(p)} /><Referencia texto={p.ref} tam={tamRef(p)} derecha={p.tam * 0.6} abajo={p.tam * 0.16} /></> : null}

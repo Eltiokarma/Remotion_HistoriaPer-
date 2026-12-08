@@ -46,6 +46,11 @@ AIRE_HITO = 14                   # una pieza junto a la etiqueta de un hito del 
 Y_MIN_CORCHO = 190               # borde de arriba más alto que puede tener una pieza (debajo de la cinta y sus barras)
 TIPO_VENTANA = {1: 46, 2: 34, 3: 26}     # título · dato · fuente o nota (el 3 era 24 hasta el A7: §24.2)
 TIPO_CORCHO = {1: 34, 2: 28, 3: 26}      # `tam` de fichas y tiras
+# Las frases y citas en caja baja van en EB Garamond, un cuarto más grandes que la letra a la que reemplazan (bloque 4 de la
+# auditoría tipográfica, muestra 24 del laboratorio; decidido el 2026-12-08): la x de la Garamond mide el 60 % de la mayúscula
+# de IM Fell y su caja baja ocupa un 38 % menos de ancho, así que a 42 sigue más angosta que la mayúscula a 34. Los mismos
+# números tiene `frase` en src/estilo/fuentes.ts.
+FRASE = {"dato": 42, "nota": 38}         # ventana: el dato (34) pasa a 42; la nota (26) a 38. Tira: `tam` ≥ 28 a 42; 26 a 38
 NIVEL3 = 26                      # nada con texto baja de aquí (px del mundo a escala 1, o de pantalla en una ventana); va en Plex Mono SemiBold
 LETRA_SELLO = 28                 # la letra de un sello, px de pantalla al caer (§24.1)
 # las familias por nivel (§24.7) quedaron descartadas por Gerson el 3 dic: las cifras en letra de máquina pierden peso
@@ -89,6 +94,40 @@ def _fuente(nombre):
 
 
 ARCHIVO["cifras"] = "PlayfairDisplay-VF.ttf"           # las cifras de un texto en IM Fell (src/components/texto/Cifras.tsx)
+ARCHIVO["libroItalica"] = "EBGaramond-Italic-VF.ttf"    # la cita en caja baja (bloque 4)
+
+
+def en_caja_baja(texto):
+    """¿El texto está escrito en caja baja? (una frase o una cita del bloque 4; un rótulo va en mayúsculas)."""
+    return any(ch.islower() for ch in " ".join(_lineas(texto)))
+
+
+def es_cita(texto):
+    return " ".join(_lineas(texto)).lstrip().startswith("«")
+
+
+def letra_capa(c):
+    """La familia con que se mide una capa `texto`: la cita en Garamond va en cursiva (Mesa/Escena.tsx)."""
+    f = c.get("fuente", "libro")
+    return "libroItalica" if f == "libro" and en_caja_baja(c.get("texto")) and es_cita(c.get("texto")) else f
+
+
+def letra_tira(p):
+    """(familia, cuerpo, interletrado, interlineado) del texto de una tira (Riel/Escena.tsx, `letraTira`): a máquina en
+    mayúsculas o en caja baja; la cita en caja baja, en Garamond cursiva al cuerpo de frase."""
+    tam = p.get("tam", 28)
+    if en_caja_baja(p.get("texto")) and es_cita(p.get("texto")):
+        return "libroItalica", frase_corcho(tam), 0.0, 1.18
+    return "maquina", tam, ESPACIADO["maquina"], 1.14
+
+
+def frase_corcho(tam):
+    return FRASE["dato"] if tam >= TIPO_CORCHO[2] else FRASE["nota"]
+
+
+def nivel_frase(size):
+    """El nivel de una frase de ventana en Garamond y caja baja: el título se queda en 46; el dato, 42; la nota, 38."""
+    return TIPO_VENTANA[1] if size >= 46 else FRASE["dato"] if size >= 28 else FRASE["nota"]
 ESPACIADO = {"imprenta": 0.04, "maquina": 0.03, "mono": 0.03, "etiqueta": 0.08}   # em; el mismo `espaciado` de src/estilo/fuentes.ts
 RACHA_CIFRAS = re.compile(r"(?:≈\s?)?\d(?:[\d.,]|\s(?=\d)|[-–](?=\d))*(?:\s?%)?|≈")      # la misma de Cifras.tsx
 
@@ -296,7 +335,7 @@ def cuerpo_mundo(p):
     """El cuerpo del texto de una tira o ficha en px del mundo (Riel/Escena.tsx); None si la pieza no tiene cuerpo que leer."""
     tam = p.get("tam", 28)
     if p["tipo"] == "tira":
-        return tam
+        return letra_tira(p)[1]
     if p["tipo"] == "ficha" and p.get("texto"):
         return sub_de(tam, 0.93)
     return None
@@ -370,13 +409,14 @@ def caja_pieza(p, marco):
         return (x - a / 2, y - h / 2, x + a / 2, y + h / 2)
     if t == "tira":
         tam = p.get("tam", 28)
-        w = max(ancho_texto(l, "maquina", tam, ESPACIADO["maquina"]) for l in _lineas(p.get("texto")))
+        lf, lt, le, li = letra_tira(p)
+        w = max(ancho_texto(l, lf, lt, le) for l in _lineas(p.get("texto")))
         if p.get("sub"):
             w = max(w, ancho_texto(p["sub"], "mono", sub_de(tam, 1), ESPACIADO["mono"]))
         if p.get("ref"):
             w = max([w] + [ancho_texto(l, "mono", ref_tam(p), ESPACIADO["mono"]) for l in _lineas(p["ref"])])
         w += tam * 1.2 + max(4, tam * 0.2)
-        h = len(_lineas(p.get("texto"))) * tam * 1.14 + tam * 0.58 + (sub_de(tam, 1) * 1.2 + tam * 0.1 if p.get("sub") else 0) + (ref_tam(p) * REF["renglon"] * len(_lineas(p["ref"])) if p.get("ref") else 0)
+        h = len(_lineas(p.get("texto"))) * lt * li + tam * 0.58 + (sub_de(tam, 1) * 1.2 + tam * 0.1 if p.get("sub") else 0) + (ref_tam(p) * REF["renglon"] * len(_lineas(p["ref"])) if p.get("ref") else 0)
         return (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
     if t == "ventana":
         h = (a - 2 * marco["lado"]) * 9 / 16 + marco["lado"] + marco["pie"]
@@ -583,12 +623,12 @@ def caja_capa_img(c, carpeta=None):
 
 def medir_texto(c):
     """(ancho, alto, líneas) del texto de una capa `texto` de la Mesa, sin su cartela."""
-    f, size = c.get("fuente", "libro"), c.get("size", 40)
+    f, size = letra_capa(c), c.get("size", 40)
     esp = ESPACIADO.get(f, 0.0)
     ls = []
     for l in _lineas(c.get("texto")):
         ls += envuelve(l, f, size, c.get("w", 400) - (36 if c.get("respaldo") else 0), esp, parejo=True)      # la caja es border-box: el relleno de la cartela resta
-    w, h = max(ancho_texto(l, f, size, esp) for l in ls), len(ls) * size * 1.15
+    w, h = max(ancho_texto(l, f, size, esp) for l in ls), len(ls) * size * (1.18 if f.startswith("libro") and en_caja_baja(c.get("texto")) else 1.15)
     if c.get("ref"):                          # la referencia, en su renglón chico abajo a la derecha (§24.8)
         rt = c.get("refTam") or ref_tam_capa(c)
         w, h = max([w] + [ancho_texto(l, "mono", rt, ESPACIADO["mono"]) for l in _lineas(c["ref"])]), h + rt * REF["renglon"] * len(_lineas(c["ref"]))
@@ -933,7 +973,7 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
     err, arr = une_referencias(capas, quien)
     for c in capas:
         if c.get("tipo") == "texto":
-            c["texto"] = junta_si_cabe(c.get("texto"), c.get("fuente", "libro"), c.get("size", 40),
+            c["texto"] = junta_si_cabe(c.get("texto"), letra_capa(c), c.get("size", 40),
                                        c.get("w", 400) - (36 if c.get("respaldo") else 0), ESPACIADO.get(c.get("fuente", "libro"), 0.0))
     n = {"movidos": 0, "apagados": 0, "respaldos": 0, "tamanos": 0, "lados": 0, "igualados": 0}
     abajo = 1080 - (MARGEN["abajo_con_rotulo"] if hay_rotulo_abajo else MARGEN["abajo"])
@@ -943,7 +983,7 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
     # 1 · tres niveles; la clase de dato (cómo entra, §24.4)
     for c in cuenta:
         if c.get("tipo") == "texto" and not c.get("clave") and len("".join(_lineas(c.get("texto")))) > 1:
-            nv = nivel_ventana(c.get("size", 40))
+            nv = (nivel_frase if c.get("fuente", "libro") == "libro" and en_caja_baja(c.get("texto")) else nivel_ventana)(c.get("size", 40))
             if nv != c.get("size"):
                 c["size"] = nv
                 n["tamanos"] += 1

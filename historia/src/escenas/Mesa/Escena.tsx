@@ -11,7 +11,7 @@ import { asienta, clamp, mix, tramo } from '../../direction/anim';
 import { azar } from '../../direction/azar';
 import type { EscenaProps, Paleta } from '../../esquema';
 import { compartido, delVideo } from '../../estilo/recursos';
-import { espaciado, espaciadoDe, fuente } from '../../estilo/fuentes';
+import { enCajaBaja, esCita, espaciado, espaciadoDe, fuente } from '../../estilo/fuentes';
 import type { esquema } from './esquema';
 import { FUNDE_EXPRESION, pasoCiclo } from './ciclo';
 import { CapaExpediente, esExpediente } from './expediente';
@@ -363,9 +363,11 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
     const kCaja = clase === 'fecha' ? tramo(t, c.en, ENTRADA.fecha, 'ligero') : clase === 'fuente' ? tramo(t, c.en, ENTRADA.fuente, 'natural')
       : clase === 'cifra' ? tramo(t, c.en, ENTRADA.cifra, 'natural') : clase === 'cita' ? tramo(t, c.en, 0.3, 'solemne')
       : clase === 'concepto' ? tramo(t, c.en, 0.32, 'natural') : 1;
+    // una frase o cita en caja baja y en Garamond (bloque 4): un poco más de interlineado; la cita, en cursiva (riel_compone.letra_capa)
+    const frase_ = c.fuente === 'libro' && enCajaBaja(c.texto);
     return (
       <div style={{ ...base, width: c.w, textWrap: 'balance', textAlign: c.alinea === 'izquierda' ? 'left' : c.alinea === 'derecha' ? 'right' : 'center',
-        fontFamily: fuente[c.fuente as keyof typeof fuente], fontSize: c.size, lineHeight: 1.15, color: enfasis ? pal.papel : color, fontWeight: c.negrita ? 700 : c.fuente === 'mono' ? 600 : 400,
+        fontFamily: fuente[c.fuente as keyof typeof fuente], fontSize: c.size, lineHeight: frase_ ? 1.18 : 1.15, fontStyle: frase_ && esCita(c.texto) ? 'italic' : undefined, color: enfasis ? pal.papel : color, fontWeight: c.negrita ? 700 : c.fuente === 'mono' ? 600 : 400,
         letterSpacing: espaciadoDe(c.fuente), fontVariantNumeric: c.fuente === 'titulo' ? 'lining-nums' : undefined,
         ...(c.halo ? { WebkitTextStroke: `${Math.max(4, c.size * 0.16)}px ${c.halo}`, paintOrder: 'stroke fill', textShadow: `0 0 10px ${c.halo}, 0 0 20px ${c.halo}` } : {}),
         ...(c.respaldo ? { background: `rgba(20,16,12,${(c.respaldoAlfa ?? 0.78) * kCaja})`, padding: '10px 18px 12px', boxShadow: `0 6px 18px rgba(0,0,0,${0.35 * kCaja})` } : {}),
