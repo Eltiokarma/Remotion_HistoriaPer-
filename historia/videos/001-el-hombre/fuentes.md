@@ -145,3 +145,21 @@ Del Ep. 3 se reutilizan la galería (mar, islas, barco, mesa, archivo, vales, Es
 - Nada más se generó. Total del P8: **12 créditos** (saldo 788,75 antes y 776,75 después, medidos con `balance`). **Falta subir a R2** los dos MP4 (`npm run recursos:subir`).
 
 **Textos nuevos del gancho (P7).** `TODO LO QUE PRODUCÍA EL PAÍS (PBI)` · `3–4 %` · `DEL PBI · CADA AÑO, EN PROMEDIO` y, después, `EL PRESUPUESTO DEL ESTADO` · `3–4 DE CADA 10` · `SOLES QUE GASTABA EL ESTADO`, con la tira `QUIROZ · APÉNDICE, PP. 548–554`. Mismas fuentes que las filas de s00 de la tabla (cuadros A.4 y A.6, pp. 548 y 550; p. 554; epílogo, p. 532). Los «soles» siguen siendo la imagen de hoy para el presupuesto, como dice la fila de las diez monedas.
+
+**Música del montaje actual, escena por escena (auditoría del Prólogo, 2026-12-08, arbitraje cambio 23).** Cada `musica/sNN-p6.mp3` se arma con `musica_construir.py` uniendo pistas de la biblioteca del canal (`musica/BIBLIOTECA.md`). Origen de cada una, según esa biblioteca:
+
+| Escena | Pistas que la forman | Origen | Estado del origen |
+|---|---|---|---|
+| s00 | `001/s00-tajadas` | Suno de Gerson, plan Pro, 10-nov-2026 (`V01_mus01_ver03`) | demostrado contra el WAV (r = 1,000) |
+| s01 | `000/s02-nadador` | familia C del Prólogo largo (pistas de `000-quiroz/musica/`) | **[VERIFICAR] sin origen anotado** |
+| s02 | `001/s02-el-hombre`, `001/s02-nadador` | `s02-el-hombre`: Suno, `V01_mus02_ver02`; `s02-nadador`: sin maestro | `s02-nadador` **[VERIFICAR]** |
+| s03 | `001/s03-pais-nuevo` | Suno, `V01_mus03_ver01_5` | demostrado (r = 1,000) |
+| s04 | `001/s04-tres-velocidades`, `001/s04-capas` | Suno, capas `V01_mus-E01/E02/E03`; `s04-capas` sin maestro (parecido flojo) | `s04-capas` **[VERIFICAR]** |
+| s05 | `001/s06-la-deuda`, `001/s06-puente` | `s06-la-deuda`: Suno, `V01_mus-G_ver01_3`; `s06-puente`: sin maestro | `s06-puente` **[VERIFICAR]** |
+| s06 | `001/s05-aprender-a-medir` | Suno del Prólogo (familia B), sin maestro demostrado | **[VERIFICAR]** |
+| s07 | `001/s00-tajadas`, `001/s06-la-deuda` | Suno (`V01_mus01_ver03`, `V01_mus-G_ver01_3`) | demostrado |
+| s08 | `001/s04-tres-velocidades` | Suno, capas E01–E03 | demostrado |
+| s09 | `001/s06-puente` | sin maestro | **[VERIFICAR]** |
+| s10 | `001/s07-tema` (tema del canal provisional) | sin origen anotado en la biblioteca | **[VERIFICAR]** |
+
+Las cuatro dudosas de verdad (sin WAV que las explique): `s02-nadador` (001 y 000), `s06-puente`, `s05-aprender-a-medir` y `s04-capas`; también el tema provisional `s07-tema`. Licencia de toda la familia B: plan Pro de Suno, **[VERIFICAR]** términos vigentes (fila de arriba). s07–s09 son provisionales hasta que Gerson las apruebe de oído.

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prólogo · lo que tienes que decidir tú</title>
+<style>
+  :root { --tinta:#1c1b19; --papel:#f1e8d6; --ocre:#c9973e; --rojo:#b8402f; --gris:#6d6457; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--papel); color:var(--tinta); font:17px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  h1 { font-size:1.7rem; line-height:1.2; margin:0 0 .4rem; }
+  .sub { color:var(--gris); margin:0 0 2rem; font-size:.95rem; }
+  ol { padding:0; margin:0; list-style:none; counter-reset:d; }
+  li { counter-increment:d; background:#fffaf0; border:1px solid #d9ccb3; border-left:6px solid var(--ocre); border-radius:6px; padding:1.1rem 1.25rem 1.2rem; margin:0 0 1.1rem; }
+  li.bloquea { border-left-color:var(--rojo); }
+  li h2 { font-size:1.15rem; margin:0 0 .35rem; }
+  li h2::before { content:counter(d) ". "; color:var(--gris); }
+  .tag { display:inline-block; font:600 .72rem/1 ui-monospace, Menlo, monospace; letter-spacing:.04em; text-transform:uppercase; padding:.3rem .45rem; border-radius:3px; margin-bottom:.55rem; }
+  .tag.r { background:var(--rojo); color:#fff; }
+  .tag.o { background:var(--ocre); color:var(--tinta); }
+  p { margin:.4rem 0; }
+  .pide { font-weight:bold; }
+  code { font:.85em ui-monospace, Menlo, monospace; background:#efe4cf; padding:.05rem .3rem; border-radius:3px; }
+  ul { margin:.4rem 0 .2rem 1.1rem; padding:0; }
+  ul li { all:unset; display:list-item; list-style:disc; margin:.15rem 0; }
+  footer { color:var(--gris); font-size:.85rem; margin-top:2rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Prólogo · lo que tienes que decidir tú</h1>
+  <p class="sub">Solo lo urgente. Ya están aplicadas las prioridades 1, 2 y 3 del arbitraje del 8 de diciembre de 2026 y el corte de «las cinco preguntas». Lo demás puede esperar.</p>
+
+  <ol>
+    <li class="bloquea">
+      <span class="tag r">Bloquea publicar</span>
+      <h2>Licencias de la música y de la voz</h2>
+      <p>El validador final no pasa mientras <code>fuentes.md</code> tenga licencias sin confirmar.</p>
+      <ul>
+        <li><b>Suno:</b> confirma que las pistas del Prólogo se generaron con plan Pro (10 de noviembre de 2026) y pega el enlace de cada canción.</li>
+        <li><b>ElevenLabs:</b> confirma que la voz se generó con plan Creator y que los términos permiten monetizar.</li>
+        <li><b>Cinco pistas sin origen conocido:</b> ningún WAV de tu Drive las explica. Son <code>s02-nadador</code> (s01 y s02), <code>s04-capas</code> (s04), <code>s05-aprender-a-medir</code> (s06), <code>s06-puente</code> (s05 y s09) y el tema provisional <code>s07-tema</code> (s10).</li>
+      </ul>
+      <p class="pide">Para cada una de las cinco, dime de dónde salió o dime que la cambie por otra de la biblioteca que sí tenga origen.</p>
+    </li>
+
+    <li>
+      <span class="tag o">Antes del render final</span>
+      <h2>Escucha la música provisional de s07, s08 y s09</h2>
+      <p>Las pistas de esas escenas traían quena y bombo, que son del tema del canal, así que las cambié por recortes del propio Prólogo:</p>
+      <ul>
+        <li><b>s07</b> (la cuenta): vuelve el pulso frío del gancho («tajadas» y «la deuda»).</li>
+        <li><b>s08</b> (la pizarra): «tres velocidades».</li>
+        <li><b>s09</b> (Huancavelica): «el puente».</li>
+      </ul>
+      <p>La música se elige de oído. Eso lo tienes que hacer tú.</p>
+      <p class="pide">En el video de revisión, ¿apruebas estas tres o quieres otras?</p>
+    </li>
+
+    <li>
+      <span class="tag o">Rápido</span>
+      <h2>¿Quedó bien el corte de «las cinco preguntas»?</h2>
+      <p>Quité la voz de «Nos haremos cinco preguntas… ¿impunes?», sus chips en la pizarra y su música.</p>
+      <ul>
+        <li>En el video nuevo, el corte está hacia el <b>7:07</b>. La voz pasa de «…y así la contaremos nosotros» a «Marcos Cueto firmó su prólogo…».</li>
+        <li>El video pasó de 8:07 a 7:58.</li>
+      </ul>
+      <p class="pide">Escúchalo una vez: ¿la frase de después entra natural?</p>
+    </li>
+  </ol>
+
+  <footer>Lo que no es urgente sigue en <code>arbitraje_2026-12-08.md</code> §5: ambientes, el rojo de los afiches de s03, el título de s04 y la altura de los subtítulos. No bloquea nada.</footer>
+</main>
+</body>
+</html>
