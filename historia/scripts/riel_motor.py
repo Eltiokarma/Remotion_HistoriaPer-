@@ -75,6 +75,7 @@ class Episodio:
                 # auditoría tipográfica 2026-12-08); si aún no cabe, en la última coma antes de 40 caracteres
                 f = h["fuente"].split(" (")[0].split(";")[0].strip()
                 h["fuente"] = f if len(f) <= 40 else f[:40].rsplit(",", 1)[0]
+            h["fuente"] = C.forma_ref(h["fuente"])      # «Quiroz p. 66» → «Q, P. 66», como las tiras (bloque 3)
             for k in ("escena", "tramo", "nota"):
                 h.pop(k, None)
         self.linea = {k: self.linea[k] for k in ("desde", "hasta", "px_por_ano", "tramos", "hitos")}

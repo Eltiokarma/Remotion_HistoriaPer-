@@ -123,10 +123,19 @@ def _lineas(x):
 
 
 # ───────── la referencia bibliográfica, aparte del texto (§24.8) ─────────
-_REF_Q = re.compile(r"^Q, ?PP?\. ?\d")                  # «Q, P. 94», «Q, PP. 112-113», «Q, P. 93 Y N. 79»
+_REF_Q = re.compile(r"^Q, ?(PP?\.|NN?\.|CUADRO) ?\d")    # «Q, P. 94», «Q, PP. 112-113», «Q, P. 93 Y N. 79», «Q, N. 74», «Q, CUADRO 1.2, P. 125»
 _REF_PAG = re.compile(r"^PP?\. ?\d")                     # «P. 106» suelto, después de «SEGÚN QUIROZ»
 _REF_QUIROZ = re.compile(r"^(SEGÚN )?QUIROZ(, ?(PP?\. ?\d.*))?$")
-_REF_DENTRO = re.compile(r"(\bQ, ?PP?\. ?\d|\bQUIROZ\s*[,·]\s*PP?\. ?\d)")
+_REF_DENTRO = re.compile(r"(\bQ, ?(PP?\.|NN?\.|CUADRO) ?\d|\bQUIROZ\s*[,·]\s*PP?\. ?\d)")
+
+
+def forma_ref(s):
+    """La forma única de la referencia al libro (§24.8; bloque 3 de la auditoría tipográfica, 2026-12-08): «Q, P. 66»,
+    «Q, PP. 63-64 Y N. 7», «Q, N. 74», «Q, CUADRO 1.2, P. 125». Antes convivían «Quiroz p. 66» (hitos), «QUIROZ, P. 66»
+    (fichas), «Q, p. 66» (citas) y «Q, P. 66» (tiras), a veces en el mismo cuadro."""
+    if not s:
+        return s
+    return re.sub(r"^(?:SEGÚN\s+)?QUIROZ\b\s*,?\s*", "Q, ", s.strip(), flags=re.I).upper()
 
 
 def separa_ref(texto):
@@ -142,9 +151,9 @@ def separa_ref(texto):
         if _REF_Q.match(g):
             refs.append(segs[i])
         elif m and m.group(3):
-            refs.append("QUIROZ, " + segs[i].split(",", 1)[1].strip())
+            refs.append("Q, " + segs[i].split(",", 1)[1].strip())
         elif m and i + 1 < len(segs) and _REF_PAG.match(segs[i + 1].upper()):
-            refs.append("QUIROZ, " + segs[i + 1])
+            refs.append("Q, " + segs[i + 1])
             i += 1
         elif _REF_PAG.match(g) and (refs or resto):
             refs.append("Q, " + segs[i])
@@ -153,7 +162,7 @@ def separa_ref(texto):
         i += 1
     if not refs:
         return texto, None
-    return (" · ".join(resto) or None), "; ".join(refs)
+    return (" · ".join(resto) or None), forma_ref("; ".join(refs))
 
 
 def ref_dentro(texto):

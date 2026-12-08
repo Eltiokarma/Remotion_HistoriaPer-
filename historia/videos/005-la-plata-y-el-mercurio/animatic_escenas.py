@@ -237,7 +237,7 @@ f_pa = S.F("el libro no lo cuenta")
 t_ac = max(t_ac + 0.5, _negro_b + 0.15)
 S.acta(t_ac, "investigado", "EP. 1 · SEGÚN ULLOA", RT + "medallon-silueta-vega.png", [("NOMBRE", "PABLO DE LA VEGA Y BÁRCENA"), ("CARGO Y AÑOS", "GOBERNADOR INTERINO · 1755-1758"),
        ("QUÉ HIZO · LA MINA", "LA EXPLOTÓ SIN CUIDAR QUE SE DERRUMBARA"), ("QUÉ HIZO · EL MERCURIO", "SU VENTA SE VOLVIÓ UN NEGOCIO PRIVADO"),
-       ("CUÁNTO DINERO SE LLEVÓ", "MÁS DE 30 000 PESOS AL AÑO · SEGÚN ULLOA"), ("QUÉ LE PASÓ", "EL LIBRO NO LO CUENTA"), ("FUENTE", "QUIROZ, P. 85")], sello=("SIN DATO EN EL LIBRO", "hueco"))
+       ("CUÁNTO DINERO SE LLEVÓ", "MÁS DE 30 000 PESOS AL AÑO · SEGÚN ULLOA"), ("QUÉ LE PASÓ", "EL LIBRO NO LO CUENTA"), ("FUENTE", "Q, P. 85")], sello=("SIN DATO EN EL LIBRO", "hueco"))
 _a = S.actas[-1]
 for _c, _t in zip(_a["campos"], [t_ac + 0.2, t_ac + 0.8, t_h1 + 0.1, t_h2 + 0.1, t_pj + 0.1, t_pa + 0.1, t_pa + 0.1]):
     _c["en"] = round(_t, 2)
@@ -363,7 +363,7 @@ S.pz("REG46", "tira", 1746, -10, 900, 380, "lo hizo miembro", desfase=0.2, texto
 S.hito("h-discurso-1749", "En mil setecientos cuarenta y nueve")
 dis = EP.lugar("s01", 1)
 # G11 (regla de Gerson, 2026-12-05): la frase importante va una sola vez, a pantalla completa, sobre negro y en grande; ya no se repite en la mesa
-cita = [_c(dis, "«Empieza el abuso"), _c(dis, "SEGÚN Q, p. 72")]
+cita = [_c(dis, "«Empieza el abuso"), _c(dis, "SEGÚN Q, P. 72")]
 for c in cita:
     dis.remove(c)
 t_c0 = round(S.A("Empieza el abuso") - 0.15, 2)
@@ -371,7 +371,7 @@ t_c1 = round(max(S.F("corregirlo") + 0.35, t_c0 + 3.9), 2)      # I2/H5: al meno
 S.encima += [{"tipo": "velo", "color": "#0b0a09", "x": 960, "y": 540, "en": t_c0, "sale": t_c1, "entra": "aparece", "dura": 0.3, "fija": True, "opacidad": 1},
              {"tipo": "texto", "texto": ["«Empieza el abuso del Perú", "desde aquellos que debieran corregirlo»"], "x": 960, "y": 470, "w": 1800, "size": 106, "color": "papel", "fuente": "libro", "fija": True, "negrita": True,
               "en": round(t_c0 + 0.2, 2), "sale": t_c1, "clase": "cita"},   # H5: sin subrayado rojo; en negrita y un 10 % más grande (96 → 106 px)
-             {"tipo": "texto", "texto": "ULLOA Y JUAN, SEGÚN Q, p. 72", "x": 960, "y": 700, "w": 1200, "size": 34, "color": "ocre", "fuente": "mono", "fija": True, "en": round(t_c0 + 0.9, 2), "sale": t_c1, "clase": "fuente"}]
+             {"tipo": "texto", "texto": "ULLOA Y JUAN, SEGÚN Q, P. 72", "x": 960, "y": 700, "w": 1200, "size": 34, "color": "ocre", "fuente": "mono", "fija": True, "en": round(t_c0 + 0.9, 2), "sale": t_c1, "clase": "fuente"}]
 # G10: la recreación del «Discurso y reflexiones políticas», ordenada: el título CENTRADO dentro de la cartela del libro (a la altura de su centro) y los autores FUERA de la
 # cartela, debajo. G12: el medallón del virrey, a la altura del Discurso, con su texto centrado debajo. G13: Quiroz a la derecha, y «texto fundador» más arriba con una flecha al libro.
 ROW2 = 560
@@ -595,7 +595,7 @@ S.lentes("CASTELL", "Castelldosrius fue separado", desfase=1.4, con=("gorra", "p
 fsep = S.F("Castelldosrius fue separado")
 S.plano(sep + 0.4, ["CASTELL"], emax=1.2, motivo="«fue separado del cargo»: vuelve a él; cae el sello (más cerca: la letra del sello mide 28 px, §24.1)")
 S.acta(fsep + 0.9, "investigado", "EP. 1 · LA PLATA Y EL MERCURIO", CAST, [("NOMBRE", "MARQUÉS DE CASTELLDOSRIUS"), ("CARGO Y AÑOS", "VIRREY DEL PERÚ · 1707-1710"),
-       ("QUÉ HIZO", "SE ASOCIÓ CON COMERCIANTES EN EL CONTRABANDO CON CAPITANES FRANCESES"), ("CUÁNTO DINERO SE LLEVÓ", "EL 25 % DE UNOS 3 MILLONES DE PESOS"), ("QUÉ LE PASÓ", "SEPARADO DEL CARGO EN 1709; MURIÓ EN LIMA EN 1710, ESPERANDO SU APELACIÓN"), ("FUENTE", "QUIROZ, PP. 94-95")], sello=("SEPARADO DEL CARGO", "gris"))
+       ("QUÉ HIZO", "SE ASOCIÓ CON COMERCIANTES EN EL CONTRABANDO CON CAPITANES FRANCESES"), ("CUÁNTO DINERO SE LLEVÓ", "EL 25 % DE UNOS 3 MILLONES DE PESOS"), ("QUÉ LE PASÓ", "SEPARADO DEL CARGO EN 1709; MURIÓ EN LIMA EN 1710, ESPERANDO SU APELACIÓN"), ("FUENTE", "Q, PP. 94-95")], sello=("SEPARADO DEL CARGO", "gris"))
 S.encima += EP.fijas("s03")
 S.rotulos = []
 S.cierra()
@@ -899,7 +899,7 @@ S.pz("CONSEJO", "ficha", 1765, 380, YP - 140, 420, "Esa copia la mandó el propi
 S.pz("COPIA", "recorte", 1765, 700, YP - 60, 150, tras="CONSEJO", desfase=0.2, src=H8 + "copia-con-nota.png", z=120, rot=-5, cam=False)
 S.fl("AMAT", "CONSEJO", "flujo", "COPIA A MADRID", "Esa copia la mandó el propio Amat", desfase=0.4, foco=10)
 S.expresion("AMAT", "venganza-mirada-fria", "Esa copia la mandó el propio Amat", desfase=0.4)
-S.pz("CITA74", "tira", 1765, 380, YB - 143, 560, "la conducta de Ulloa no quedara sin castigo", texto=["«LA MALA CONDUCTA DE ULLOA Y LA NECESIDAD QUE HAY", "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"], sub="AMAT AL CONSEJO · Q, N. 74", tam=25, filete="#7B2D18", sobre=("PANAMA",))
+S.pz("CITA74", "tira", 1765, 380, YB - 150, 560, "la conducta de Ulloa no quedara sin castigo", texto=["«LA MALA CONDUCTA DE ULLOA Y LA NECESIDAD QUE HAY", "DE QUE UN HECHO IGUAL NO QUEDE SIN CASTIGO»"], sub="AMAT AL CONSEJO · Q, N. 74", tam=25, filete="#7B2D18", sobre=("PANAMA",))
 S.plano(A("Esa copia la mandó el propio Amat") + 0.3, ["AMAT", "CONSEJO", "CITA74"], emax=1.0, dura=1.2, motivo="de Amat a Madrid: la copia y lo que pide")
 pide = A("pidió que la conducta de Ulloa")
 S.pz("AMAT_FURIOSO2", "fuera", 1760, 1903, bajo, 290, "pidió que la conducta de Ulloa", desfase=0.0, src=EXP + "expresiones/amat-furioso.png", px=[1775, 2227], z=150, sale=round(pide + 3.2, 2), cam=False)
@@ -922,7 +922,7 @@ fin6 = S.F("señales de locura")
 S.acta(fin6 + 2.4, "denuncio", "DENUNCIANTE · EP. 1", RT + "medallon-ulloa.png", [("NOMBRE", "ANTONIO DE ULLOA (1716-1795)"), ("CARGO Y AÑOS", "GOBERNADOR DE HUANCAVELICA · 1758-1764"),
        ("QUÉ HIZO", "DENUNCIÓ EL FRAUDE Y ENCARCELÓ A LOS VEEDORES"), ("CUÁNTO DINERO SE LLEVÓ", "NO CONSTA EN EL LIBRO · SEGÚN ÉL, NO PAGÓ EL SOBORNO DE 10 000"),
        ("QUÉ LE PASÓ", "HOLGADO Y AMAT LO ACUSARON DE LO MISMO QUE ÉL DENUNCIÓ; DEJÓ EL PERÚ EN 1764"),
-       ("FUENTE", "QUIROZ, PP. 83-90")], sello=("ACUSADO", "rojo"))
+       ("FUENTE", "Q, PP. 83-90")], sello=("ACUSADO", "rojo"))
 S.rotulos = [r for r in EP.rotulos("s06") if "ULLOA" not in json.dumps(r, ensure_ascii=False)]       # el nombre ya está bajo su foto (§20.7)
 S.cierra()
 
@@ -1059,7 +1059,7 @@ f8 = S.F("el libro no dice cómo terminó")
 h8 = S.acta(f8 + 0.9, "investigado", "EP. 1 · LA PLATA Y EL MERCURIO", RT + "medallon-amat.png", [("NOMBRE", "MANUEL DE AMAT Y JUNYENT"), ("CARGO Y AÑOS", "VIRREY DEL PERÚ · 1761-1776"),
             ("QUÉ HIZO", "«MÚLTIPLES CORRUPTELAS», SEGÚN QUIROZ"), ("CUÁNTO DINERO SE LLEVÓ", "NO CONSTA EN EL LIBRO"),
             ("QUÉ LE PASÓ", "LE PIDIERON FIADORES POR 100 000 PESOS; LO DEMANDARON POR MÁS DE 750 000; SIN SENTENCIA EN EL LIBRO"),
-            ("FUENTE", "QUIROZ, PP. 106-109")], sello=("SIN PENA REGISTRADA", "gris"))
+            ("FUENTE", "Q, PP. 106-109")], sello=("SIN PENA REGISTRADA", "gris"))
 # mascota 8 (escalón 3; nota 38): entran antes y con movimiento (el gato llega caminando mientras se habla del juicio más largo, el cuervo baja volando), hacen su número
 # cuando cae el sello y se quedan: no desaparecen
 ar = EP.piezas["AMAT_R"][1]
