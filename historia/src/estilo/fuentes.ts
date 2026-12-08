@@ -37,3 +37,19 @@ export const fuente = {
   /** palo seco condensado (Oswald): afiches, carteles, titulares de época */
   afiche: '"HA Afiche", Impact, sans-serif',
 };
+
+/**
+ * Interletrado de cada familia, en un solo lugar (bloque 3 de la auditoría tipográfica, 2026-12-08). La misma IM Fell iba
+ * a 0 en las cartelas, 0,03 en la ficha, 0,04 en la Mesa y 0,05 en los hitos; la máquina y la mono, de 0,02 a 0,06. El
+ * skill tipográfico pide +0,04–0,08 em en mayúsculas breves: las tres familias del expediente escriben en mayúsculas.
+ * `etiqueta`: rótulos chicos (≤ 22 px) que nombran un campo, más abiertos para que se lean a ese tamaño.
+ * Los mismos números mide `ESPACIADO` en scripts/riel_compone.py: si cambian aquí, cambian allá.
+ */
+export const espaciado = {
+  imprenta: '0.04em',
+  maquina: '0.03em',
+  mono: '0.03em',
+  etiqueta: '0.08em',
+} as const;
+/** El interletrado de una familia por su nombre (las que no están en `espaciado`, como el libro, van a 0). */
+export const espaciadoDe = (familia: string): string | undefined => (espaciado as Record<string, string>)[familia];

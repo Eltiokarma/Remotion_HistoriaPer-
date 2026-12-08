@@ -11,7 +11,7 @@ import { asienta, clamp, mix, tramo } from '../../direction/anim';
 import { azar } from '../../direction/azar';
 import type { EscenaProps, Paleta } from '../../esquema';
 import { compartido, delVideo } from '../../estilo/recursos';
-import { fuente } from '../../estilo/fuentes';
+import { espaciado, espaciadoDe, fuente } from '../../estilo/fuentes';
 import type { esquema } from './esquema';
 import { FUNDE_EXPRESION, pasoCiclo } from './ciclo';
 import { CapaExpediente, esExpediente } from './expediente';
@@ -88,10 +88,10 @@ const Etiqueta: React.FC<{ e: C; t: number; pal: Paleta }> = ({ e, t, pal }) => 
   const l1: CSSProperties = estilo === 'dato'
     ? { fontFamily: fuente.titulo, fontSize: e.size * 1.7, color: pal.papel, lineHeight: 1.0, letterSpacing: '0.01em', fontVariantNumeric: 'lining-nums' }
     : estilo === 'persona'
-      ? { fontFamily: fuente.imprenta, fontSize: e.size * 1.3, color: pal.papel, lineHeight: 1.1, letterSpacing: '0.04em' }
-      : { fontFamily: fuente.imprenta, fontSize: e.size * 1.1, color: pal.papel, lineHeight: 1.15, letterSpacing: '0.04em' };
+      ? { fontFamily: fuente.imprenta, fontSize: e.size * 1.3, color: pal.papel, lineHeight: 1.1, letterSpacing: espaciado.imprenta }
+      : { fontFamily: fuente.imprenta, fontSize: e.size * 1.1, color: pal.papel, lineHeight: 1.15, letterSpacing: espaciado.imprenta };
   // la segunda línea (cargo, años) es nivel 3: 26 px en Plex Mono SemiBold, espaciado 0,06 em (§24.2)
-  const l2: CSSProperties = { fontFamily: fuente.mono, fontWeight: 600, fontSize: 26, color: pal.ocre, letterSpacing: '0.06em', lineHeight: 1.35, marginTop: 4 };
+  const l2: CSSProperties = { fontFamily: fuente.mono, fontWeight: 600, fontSize: 26, color: pal.ocre, letterSpacing: espaciado.mono, lineHeight: 1.35, marginTop: 4 };
   return (
     <div style={{ position: 'absolute', ...pos, opacity: clamp(k * 3) * (1 - sale) }}>
       <div style={{ background: 'rgba(36,26,19,.94)', boxShadow: '0 2px 3px rgba(0,0,0,.5), 0 10px 22px rgba(0,0,0,.35)',
@@ -366,13 +366,13 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
     return (
       <div style={{ ...base, width: c.w, textAlign: c.alinea === 'izquierda' ? 'left' : c.alinea === 'derecha' ? 'right' : 'center',
         fontFamily: fuente[c.fuente as keyof typeof fuente], fontSize: c.size, lineHeight: 1.15, color: enfasis ? pal.papel : color, fontWeight: c.negrita ? 700 : c.fuente === 'mono' ? 600 : 400,
-        letterSpacing: c.fuente === 'mono' || c.fuente === 'maquina' ? '0.06em' : undefined, fontVariantNumeric: c.fuente === 'titulo' ? 'lining-nums' : undefined,
+        letterSpacing: espaciadoDe(c.fuente), fontVariantNumeric: c.fuente === 'titulo' ? 'lining-nums' : undefined,
         ...(c.halo ? { WebkitTextStroke: `${Math.max(4, c.size * 0.16)}px ${c.halo}`, paintOrder: 'stroke fill', textShadow: `0 0 10px ${c.halo}, 0 0 20px ${c.halo}` } : {}),
         ...(c.respaldo ? { background: `rgba(20,16,12,${(c.respaldoAlfa ?? 0.78) * kCaja})`, padding: '10px 18px 12px', boxShadow: `0 6px 18px rgba(0,0,0,${0.35 * kCaja})` } : {}),
         ...(c.ref ? { paddingBottom: (c.respaldo ? 12 : 0) + (c.refTam ?? c.size * 0.5) * 1.1 * (Array.isArray(c.ref) ? c.ref.length : 1) } : {}) }}>
         {/* la referencia al libro (§24.8): chica, en la esquina de abajo a la derecha; no es un renglón del texto */}
         {c.ref ? <div style={{ position: 'absolute', right: c.respaldo ? 18 : 0, bottom: c.respaldo ? 8 : 0, fontFamily: fuente.mono, fontWeight: 600, fontSize: c.refTam ?? c.size * 0.5,
-          lineHeight: 1.1, letterSpacing: '0.04em', color: c.respaldo ? REF_CARTELA : color, opacity: c.respaldo ? 1 : 0.85, whiteSpace: 'nowrap', textAlign: 'right' }}>
+          lineHeight: 1.1, letterSpacing: espaciado.mono, color: c.respaldo ? REF_CARTELA : color, opacity: c.respaldo ? 1 : 0.85, whiteSpace: 'nowrap', textAlign: 'right' }}>
           {(Array.isArray(c.ref) ? c.ref : [c.ref]).map((l: string, i: number) => <div key={i}>{l}</div>)}</div> : null}
         {lineas.map((l, i) => (
           <div key={i}>
@@ -527,9 +527,9 @@ const Capa: React.FC<{ c: C; t: number; pal: Paleta; videoId: string; fps: numbe
             <div key={i} style={{ position: 'absolute', left: x, top: y0, opacity: k }}>
               <div style={{ position: 'absolute', left: -7, top: -7, width: 14, height: 14, borderRadius: '50%', background: ocre, boxShadow: `0 0 0 4px rgba(194,168,120,.25)`, transform: `scale(${0.6 + 0.4 * k})` }} />
               <div style={{ position: 'absolute', left: 0, transform: 'translateX(-50%)', ...(arriba ? { bottom: 18 } : { top: 18 }), textAlign: 'center', whiteSpace: 'nowrap' }}>
-                {arriba && m.texto ? <div style={{ fontFamily: fuente.imprenta, fontSize: 30, color: papel, letterSpacing: '0.04em' }}>{m.texto}</div> : null}
+                {arriba && m.texto ? <div style={{ fontFamily: fuente.imprenta, fontSize: 30, color: papel, letterSpacing: espaciado.imprenta }}>{m.texto}</div> : null}
                 <div style={{ fontFamily: fuente.mono, fontSize: 24, color: ocre, letterSpacing: '0.12em' }}>{m.anio}</div>
-                {!arriba && m.texto ? <div style={{ fontFamily: fuente.imprenta, fontSize: 30, color: papel, letterSpacing: '0.04em' }}>{m.texto}</div> : null}
+                {!arriba && m.texto ? <div style={{ fontFamily: fuente.imprenta, fontSize: 30, color: papel, letterSpacing: espaciado.imprenta }}>{m.texto}</div> : null}
               </div>
             </div>
           );

@@ -20,7 +20,7 @@ import { CarpetaQueCruza, CruzaYTapa } from '../../components/expediente/Transic
 import { FueraDeMarco, salida, Utileria } from '../../components/expediente/Utileria';
 import { clamp, mix, tramo } from '../../direction/anim';
 import type { EscenaProps } from '../../esquema';
-import { fuente } from '../../estilo/fuentes';
+import { espaciado, fuente } from '../../estilo/fuentes';
 import { ConCifras } from '../../components/texto/Cifras';
 import { Mesa } from '../Mesa/Escena';
 import { FUNDE_EXPRESION, avanceCiclo, pasoCiclo } from '../Mesa/ciclo';
@@ -46,13 +46,13 @@ const tamRef = (p: { tam: number; refTam?: number }) => (p.refTam ? p.refTam * 2
 const refTam = (tam: number) => Math.round(Math.max(REF.min, REF.k * tam) * 10) / 10;
 const renglonesRef = (r?: string | string[]) => (r === undefined ? 0 : Array.isArray(r) ? r.length : 1);
 const Referencia: React.FC<{ texto: string | string[]; tam: number; derecha: number; abajo: number }> = ({ texto, tam, derecha, abajo }) => (
-  <div style={{ position: 'absolute', right: derecha, bottom: abajo, fontFamily: fuente.mono, fontWeight: 600, fontSize: refTam(tam), lineHeight: REF.renglon, color: REF.color, letterSpacing: '0.02em', whiteSpace: 'nowrap', textAlign: 'right' }}>
+  <div style={{ position: 'absolute', right: derecha, bottom: abajo, fontFamily: fuente.mono, fontWeight: 600, fontSize: refTam(tam), lineHeight: REF.renglon, color: REF.color, letterSpacing: espaciado.mono, whiteSpace: 'nowrap', textAlign: 'right' }}>
     {(Array.isArray(texto) ? texto : [texto]).map((l, i) => <div key={i}>{l}</div>)}
   </div>
 );
 /** Una referencia más ancha que el cuerpo ensancha la caja (lo mismo mide `caja_pieza`): copia invisible, de alto cero. */
 const AnchoRef: React.FC<{ texto: string | string[]; tam: number }> = ({ texto, tam }) => (
-  <div aria-hidden style={{ height: 0, overflow: 'hidden', visibility: 'hidden', fontFamily: fuente.mono, fontWeight: 600, fontSize: refTam(tam), letterSpacing: '0.02em', whiteSpace: 'nowrap' }}>
+  <div aria-hidden style={{ height: 0, overflow: 'hidden', visibility: 'hidden', fontFamily: fuente.mono, fontWeight: 600, fontSize: refTam(tam), letterSpacing: espaciado.mono, whiteSpace: 'nowrap' }}>
     {(Array.isArray(texto) ? texto : [texto]).map((l, i) => <div key={i}>{l}</div>)}
   </div>
 );
@@ -144,9 +144,9 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
     return (
       <div style={{ position: 'absolute', left: p.x, top: p.y, transform: `translate(-50%, -50%) rotate(${p.rot}deg) scale(${mix(1.18, 1, k)})`, opacity: clamp(k * 3) * op, background: PAPEL, color: TINTA, filter: [filtroAtenua(kAten), fs].filter(Boolean).join(' ') || undefined,
         padding: `${p.tam * 0.32}px ${p.tam * 0.6}px ${p.tam * 0.26 + refTam(tamRef(p)) * REF.renglon * renglonesRef(p.ref)}px`, borderLeft: `${Math.max(4, p.tam * 0.2)}px solid ${p.filete ?? TINTA}`, boxShadow: sombraCaja(3, p.tam / 26), whiteSpace: 'nowrap' }}>
-        {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam, lineHeight: 1.14, letterSpacing: '0.03em' }}>{l}</div>)}
+        {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam, lineHeight: 1.14, letterSpacing: espaciado.maquina }}>{l}</div>)}
         {/* el sub de la tira, al mismo cuerpo que el texto: 28 contra 26 parecía un error; lo ordenan familia, peso y color (auditoría tipográfica 2026-12-08) */}
-        {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 1), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: '0.02em', marginTop: p.tam * 0.1 }}>{p.sub}</div> : null}
+        {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 1), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: espaciado.mono, marginTop: p.tam * 0.1 }}>{p.sub}</div> : null}
         {p.ref ? <><AnchoRef texto={p.ref} tam={tamRef(p)} /><Referencia texto={p.ref} tam={tamRef(p)} derecha={p.tam * 0.6} abajo={p.tam * 0.16} /></> : null}
       </div>
     );
@@ -203,9 +203,9 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
         <div style={{ position: 'relative', background: PAPEL, color: TINTA, padding: `${p.tam * 0.4}px ${p.tam * 0.5}px ${p.tam * 0.34 + refTam(tamRef(p)) * REF.renglon * renglonesRef(p.ref)}px`, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.14)', borderLeft: p.filete ? `${p.tam * 0.24}px solid ${p.filete}` : undefined }}>
           {/* tres niveles (auditoría tipográfica 2026-12-08): título tam·1,2; cuerpo y sub al nivel 3, los separan familia y color.
               Antes el cuerpo (tam·0,78 = 21,8) quedaba bajo su propio sub (26): la jerarquía al revés. */}
-          {p.titulo ? <div style={{ fontFamily: fuente.imprenta, fontSize: p.tam * 1.2, lineHeight: 1.04, letterSpacing: '0.03em' }}><ConCifras texto={p.titulo} /></div> : null}
-          {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: subDe(p.tam, 0.93), lineHeight: 1.2, marginTop: i === 0 && p.titulo ? p.tam * 0.2 : 0 }}>{l}</div>)}
-          {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 0.56), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: '0.02em', marginTop: p.tam * 0.16 }}>{p.sub}</div> : null}
+          {p.titulo ? <div style={{ fontFamily: fuente.imprenta, fontSize: p.tam * 1.2, lineHeight: 1.04, letterSpacing: espaciado.imprenta }}><ConCifras texto={p.titulo} /></div> : null}
+          {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: subDe(p.tam, 0.93), lineHeight: 1.2, letterSpacing: espaciado.maquina, marginTop: i === 0 && p.titulo ? p.tam * 0.2 : 0 }}>{l}</div>)}
+          {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 0.56), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: espaciado.mono, marginTop: p.tam * 0.16 }}>{p.sub}</div> : null}
           {p.ref ? <Referencia texto={p.ref} tam={tamRef(p)} derecha={p.tam * 0.5} abajo={p.tam * 0.2} /> : null}
         </div>
         {/* con sello, la ficha guarda abajo su franja (la reserva el constructor, `riel_compone.franja_sello`): el sello no tapa el texto */}

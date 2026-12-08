@@ -2,7 +2,7 @@ import { useVideoConfig } from 'remotion';
 import { asienta, clamp, mix, tramo } from '../../direction/anim';
 import { Papel } from '../atmosfera/Papel';
 import { FiltroDesgaste } from '../graficos/svg';
-import { fuente } from '../../estilo/fuentes';
+import { espaciado, fuente } from '../../estilo/fuentes';
 import { ConCifras } from '../texto/Cifras';
 import { textura } from '../../estilo/recursos';
 import { TINTA } from './Corcho';
@@ -347,7 +347,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
   };
   // cuatro cuerpos en el acta (auditoría tipográfica 2026-12-08): nombre 46, encabezado 34, cargo y filas 28, etiquetas 22;
   // antes eran seis, y el encabezado (igual en todas las actas) pesaba lo mismo que el nombre
-  const etiqueta = (s: string) => <div style={{ fontFamily: fuente.imprenta, fontSize: densa ? 18 : 22, color: ETIQUETA, letterSpacing: '0.08em', lineHeight: 1, marginBottom: densa ? 2 : 4 }}>{s}</div>;
+  const etiqueta = (s: string) => <div style={{ fontFamily: fuente.imprenta, fontSize: densa ? 18 : 22, color: ETIQUETA, letterSpacing: espaciado.etiqueta, lineHeight: 1, marginBottom: densa ? 2 : 4 }}>{s}</div>;
   // dónde cae cada sello: uno solo, como siempre; dos pasos, el primero más arriba y el segundo debajo, girado al revés
   const lugar = (i: number) => (dosPasos
     ? (i === 0 ? { x: 46, y: 636, ancho: 280, rot: -7 } : { x: 58, y: 778, ancho: 280, rot: 3 })
@@ -387,7 +387,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
           ))}
           {/* encabezado */}
           <div style={{ position: 'absolute', left: 56, right: 56, top: 34, display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', borderBottom: `3px double ${ETIQUETA}`, paddingBottom: 12 }}>
-            <div style={{ fontFamily: fuente.imprenta, fontSize: 34, color: TINTA, letterSpacing: '0.06em' }}>{encabezado}</div>
+            <div style={{ fontFamily: fuente.imprenta, fontSize: 34, color: TINTA, letterSpacing: espaciado.imprenta }}>{encabezado}</div>
             {sub ? <div style={{ fontFamily: fuente.maquina, fontSize: 26, color: ETIQUETA }}>{sub}</div> : null}
           </div>
           {/* columna de la foto */}
@@ -433,7 +433,7 @@ export const Acta: React.FC<ActaProps> = ({ t, encabezado, sub, foto, nombre, ca
             </svg>
           ) : null}
           {referencia ? (
-            <div style={{ position: 'absolute', right: 60, bottom: 26, fontFamily: fuente.mono, fontWeight: 600, fontSize: densa ? 12 : 14, color: ETIQUETA, letterSpacing: '0.04em', whiteSpace: 'nowrap' }}>{referencia}</div>
+            <div style={{ position: 'absolute', right: 60, bottom: 26, fontFamily: fuente.mono, fontWeight: 600, fontSize: densa ? 12 : 14, color: ETIQUETA, letterSpacing: espaciado.mono, whiteSpace: 'nowrap' }}>{referencia}</div>
           ) : null}
           {/* CONTINÚA chico, al pie de la hoja, a la derecha: el caso sigue en otro episodio */}
           {continua ? (

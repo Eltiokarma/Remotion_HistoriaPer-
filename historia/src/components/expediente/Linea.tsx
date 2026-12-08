@@ -1,7 +1,7 @@
 import { Img, staticFile } from 'remotion';
 import { z } from 'zod';
 import { asienta, clamp, mix, tramo } from '../../direction/anim';
-import { fuente } from '../../estilo/fuentes';
+import { espaciado, fuente } from '../../estilo/fuentes';
 import { BANDOS } from './Bandos';
 import { vistaDe, type Camara } from './Camara3D';
 import { TINTA } from './Corcho';
@@ -219,7 +219,7 @@ export const RielMundo: React.FC<{
       marcas.push(<line key={`m${a}`} x1={x} x2={x} y1={ALTO_RIEL / 2 - largo} y2={ALTO_RIEL / 2} stroke={TINTA} strokeWidth={decada ? 3 : 1.6} opacity={decada ? 0.85 : 0.55} />);
       if (a % cadaNumero === 0 && a !== s.hasta) {
         numeros.push(<div key={`n${a}`} style={{ position: 'absolute', left: x + 7, top: y - ALTO_RIEL / 2 + 4, fontFamily: fuente.imprenta, fontSize: 46, lineHeight: 1,
-          color: TINTA, letterSpacing: '0.04em', whiteSpace: 'nowrap' }}><ConCifras texto={String(a)} /></div>);
+          color: TINTA, letterSpacing: espaciado.imprenta, whiteSpace: 'nowrap' }}><ConCifras texto={String(a)} /></div>);
       }
     }
   }
@@ -258,7 +258,7 @@ export const RielMundo: React.FC<{
         return (
           <div key={`t${s.x0}`} style={{ position: 'absolute', left, top: y + ALTO_RIEL / 2 - 38, maxWidth: ancho, overflow: 'hidden', textOverflow: 'ellipsis',
             // 6 px arriba para la tilde de la mayúscula: con lineHeight 1 la caja la cortaba («REBELION», auditoría 2026-12-08)
-            fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1, paddingTop: 6, color: LETRA_CHICA, letterSpacing: '0.08em', whiteSpace: 'nowrap' }}>{texto}</div>
+            fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1, paddingTop: 6, color: LETRA_CHICA, letterSpacing: espaciado.etiqueta, whiteSpace: 'nowrap' }}>{texto}</div>
         );
       })}
 
@@ -331,12 +331,12 @@ export const RielMundo: React.FC<{
             </svg>
             <div style={{ position: 'absolute', left: x, top: yEt, transform: `translate(-50%, -50%) scale(${mix(1.25, 1, k)}) rotate(${s * 0.8}deg)` }}>
               <div style={{ background: '#f1eadb', boxShadow: sombraCaja(3), borderLeft: `7px solid ${color}`, padding: '6px 14px 5px 12px', whiteSpace: 'nowrap', textAlign: 'left' }}>
-                <div style={{ fontFamily: fuente.imprenta, fontSize: 36, lineHeight: 1.05, color: TINTA, letterSpacing: '0.05em' }}>
+                <div style={{ fontFamily: fuente.imprenta, fontSize: 36, lineHeight: 1.05, color: TINTA, letterSpacing: espaciado.imprenta }}>
                   <ConCifras texto={fechaEscrita(h)} />{dudoso ? <span style={{ fontFamily: fuente.maquina, fontSize: 26, color: LETRA_CHICA }}> [VERIFICAR]</span> : null}
                 </div>
                 {h.rotulo ? <div style={{ fontFamily: fuente.maquina, fontSize: 26, lineHeight: 1.15, color: TINTA, marginTop: 2 }}>{h.rotulo}</div> : null}
                 {/* la fuente del hito es referencia (§24.8, decisión de Gerson del 3 dic): chica, a la derecha, abajo; la cinta va a escala 1 de pantalla, así que 13 px es el piso */}
-                {h.fuente_en ? null : <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: 13, lineHeight: 1.1, color: REF_HITO, letterSpacing: '0.02em', marginTop: 3, textAlign: 'right' }}>{h.fuente}</div>}
+                {h.fuente_en ? null : <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: 13, lineHeight: 1.1, color: REF_HITO, letterSpacing: espaciado.mono, marginTop: 3, textAlign: 'right' }}>{h.fuente}</div>}
               </div>
             </div>
           </div>
@@ -479,7 +479,7 @@ const RotulosAbajo: React.FC<{ linea: Linea; rotulos: RotuloAbajo[]; px: (a: num
                   <Img src={staticFile(src)} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
                 </span>
               ))}
-              <span style={{ fontFamily: fuente.maquina, fontSize: LETRA_ABAJO, lineHeight: 1, color: TINTA, letterSpacing: '0.04em', paddingTop: 3 }}>{r.texto}</span>
+              <span style={{ fontFamily: fuente.maquina, fontSize: LETRA_ABAJO, lineHeight: 1, color: TINTA, letterSpacing: espaciado.maquina, paddingTop: 3 }}>{r.texto}</span>
             </div>
           </div>
         );

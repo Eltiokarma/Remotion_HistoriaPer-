@@ -91,7 +91,7 @@ class Episodio:
         self.lit, self.atenuadas = set(), set()    # lo encendido y lo atenuado al terminar la escena anterior
         self.t0 = 0.0                              # segundo del episodio en que empieza la escena que se arma (fase de la deriva)
         self.aplanar = []                          # ventanas que hay que aplanar a una imagen (scripts/aplanar.mjs)
-        self.cuenta = {"piezas_movidas": 0, "flechas_enrutadas": 0, "textos_movidos": 0, "carteles_apagados": 0, "cartelas": 0, "tamanos": 0, "etiquetas_de_lado": 0, "pies": 0, "atenuaciones": 0, "encuadres_abiertos": 0, "encuadres_corridos": 0, "tomas_fundidas": 0}
+        self.cuenta = {"piezas_movidas": 0, "flechas_enrutadas": 0, "textos_movidos": 0, "carteles_apagados": 0, "cartelas": 0, "tamanos": 0, "etiquetas_de_lado": 0, "bordes_igualados": 0, "pies": 0, "atenuaciones": 0, "encuadres_abiertos": 0, "encuadres_corridos": 0, "tomas_fundidas": 0}
         self.equivalencias = []      # (escena, segundo, texto, nota): las líneas en soles de hoy (§26), en el orden del episodio
         self.lentes_puestos = []     # (escena, pieza, cara, pose, variante, espejo, segundo): para el informe de la tanda 4 (§25.7)
         self.hitos_caja = C.cajas_hitos(self.linea, X.x_de_ano, X.ano_de)
@@ -1520,7 +1520,7 @@ def _esc_compone_ventanas(self, piezas):
         self._fechas_al_cursor(p["mesa"]["capas"], v["a"], v["b"])
         EP.errores += err
         EP.arreglos += arr
-        for a, b in (("textos_movidos", "movidos"), ("carteles_apagados", "apagados"), ("cartelas", "respaldos"), ("tamanos", "tamanos"), ("etiquetas_de_lado", "lados")):
+        for a, b in (("textos_movidos", "movidos"), ("carteles_apagados", "apagados"), ("cartelas", "respaldos"), ("tamanos", "tamanos"), ("etiquetas_de_lado", "lados"), ("bordes_igualados", "igualados")):
             EP.cuenta[a] += n[b]
         src = f"videos/{EP.carpeta.name}/imagenes/aplanadas/{v['id']}.jpg"
         fondo = next((c.get("src") for c in p["mesa"]["capas"] if c.get("id") == "fondo" and c["tipo"] == "imagen"), None)

@@ -433,7 +433,7 @@ cambia(rem, "CARGO VENAL", x=1100, y=930, w=1000, respaldo=True, respaldoAlfa=0.
 _f = [c for c in rem if "obj-09-folio-sencillo" in c.get("src", "")]
 for _c, _x in zip(_f, (850, 1150)):
     _c["x"], _c["y"] = _x, 440
-rem.append(Im(RC + "guerra-europa.png", 393, 721, 300, S.A("para pagar sus guerras"), piso=True, z=0.3, etiqueta=etq(["PARA FINANCIAR GUERRAS", "EN EUROPA"], S.A("para pagar sus guerras") + 0.3, "abajo", 26)))      # I9 (Gerson, 2026-12-05): el rótulo va bajo la imagen de la guerra (Q, p. 70)
+rem.append(Im(RC + "guerra-europa.png", 432, 721, 300, S.A("para pagar sus guerras"), piso=True, z=0.3, etiqueta=etq(["PARA FINANCIAR GUERRAS", "EN EUROPA"], S.A("para pagar sus guerras") + 0.3, "abajo", 26)))      # I9 (Gerson, 2026-12-05): el rótulo va bajo la imagen de la guerra (Q, p. 70)
 S.ventana("V_REMATE", 1633, 430, "SE VENDEN CARGOS · DESDE 1633", rem, "desde mil seiscientos treinta y tres", can - 0.3, empuje=EMPUJE_SUAVE, rot="1633")
 _v = abajo_v(S, "V_REMATE", 1633, "SE VENDEN CARGOS", [I_CARGOS])                     # Q, p. 70 (según Ulloa y Juan)
 abajo_v(S, "V_REMATE", 1749, "EL INFORME SECRETO", [I_LIBRO])                         # «según Ulloa y Juan»: su informe de 1749 (Q, p. 60; p. 72)
@@ -759,7 +759,7 @@ S.ventana("V_PLAYA", X0, PASO + 1020, "UNA PLAYA, DE NOCHE", [*vivo("playa-noche
           Im(rec(BARCO + "lancha-pinas-noche.png", BARCO + "lancha-pinas.png"), 520, 820, 330, contra + 0.2, entra="izq", dura=1.0, z=0.25, sombra=False, flota={"amp": 2, "vel": 0.5, "giro": 0.7},
              mueve=[{"en": round(fcon + 0.4, 2), "dura": 3.6, "x": 1300, "y": 600, "escala": 0.5, "peso": "solemne"}]),
           Tx("LA PIÑA SIN QUINTAR PAGA EL CONTRABANDO", 960, YT, contra + 0.3, 40, w=1700), Tx("«EL MEDIO PREFERIDO» · Q, P. 92", 960, YT + 62, contra + 0.9, 24, fuente="mono", color="ocre"),
-          Tx("NI LA LANCHA NI EL BARCO LLEVAN BANDERA: EL LIBRO NO DICE DE QUÉ PAÍS ERAN", 960, 1040, fcon + 1.2, 22, fuente="mono", color="papel", w=1800)],
+          Tx(["NI LA LANCHA NI EL BARCO LLEVAN BANDERA:", "EL LIBRO NO DICE DE QUÉ PAÍS ERAN"], 960, 1010, fcon + 1.2, 22, fuente="mono", color="papel", w=1800)],
           "para pagar la mercancía de contrabando", lima - 0.2, y=Y3 + 410, rot="1758")
 # mascota 6 (escalón 2): el cuervo va por un conito de piña y llega tarde
 cx, cy = dentro("V_PLAYA", 430, 930)
@@ -947,7 +947,7 @@ for c in cuz:
         c.update(src=RT + "tupac-amaru-de-pie.png", x=1560, y=520, w=300, recreacion=True, piso=True)   # Gerson, 3 de diciembre de 2026: la candidata E de recursos_v7.md, de pie
 cuz += [Tx("PEDÍA ABOLIR:", 480, 520, ped, 40, w=420),
         Im(sil7("corregidor", "erguido"), 250, 835, 220, ped + 0.3, etiqueta=etq("EL CORREGIDOR", ped + 0.5)), Im(E_R + "mula-sacos.png", 620, 800, 300, t_rep7, piso=True, z=0.3, etiqueta=etq("EL REPARTO", t_rep7 + 0.2)),
-        Im(RC + "moneda-plata.png", 770, 880, 64, t_rep7 + 0.3, piso=True, z=0.35), Tx("EL TRIBUTO", 1033, 986, A("el tributo y la mita"), 40, w=360), Tx("LA MITA", 1296, 986, A("la mita"), 40, w=280),
+        Im(RC + "moneda-plata.png", 770, 880, 64, t_rep7 + 0.3, piso=True, z=0.35), Tx("EL TRIBUTO", 1048, 986, A("el tributo y la mita"), 40, w=360), Tx("LA MITA", 1356, 986, A("la mita"), 40, w=280),
         Tx("Q, P. 112", 560, 1030, ped + 1.0, 22, fuente="mono", color="ocre", w=260)]
 S.ventana("V_CUZCO", 1780, 330, "EL CUZCO · 1780", cuz, "una gran rebelión", A("en la tradición de Guamán Poma") - 0.4, rot="1780")
 _v = abajo_v(S, "V_CUZCO", 1780, "EL CUZCO", [I_TUPAC], ancla="der")                     # la rebelión de 1780 (Q, pp. 112-113)
@@ -1028,7 +1028,7 @@ S.pz("INEFICACIA", "tira", 1777, -164, YC - 20, 480, "de prominente ineficacia",
 S.pz("ABSUELTOS", "tira", 1777, -164, YC + 220, 520, "absueltos o reprendidos levemente", texto=["«…ABSUELTOS O REPRENDIDOS", "LEVEMENTE»"], sub="Q, P. 69", tam=28)
 S.hito("h-residencia-1717", "Algunos virreyes perdieron el cargo")
 S.hito("h-guirior-1780", "Algunos virreyes perdieron el cargo", desfase=0.3)
-S.pz("GUIRIOR", "foto", 1777, 380, YC + 21, 200, "Algunos virreyes perdieron el cargo", src=RT + "medallon-guirior.png", pie="GUIRIOR", bando="investigado", rot=-2, sello={"texto": "ABSUELTO", "en": round(A("Algunos virreyes perdieron el cargo") + 1.3, 2)})
+S.pz("GUIRIOR", "foto", 1777, 390, YC + 21, 200, "Algunos virreyes perdieron el cargo", src=RT + "medallon-guirior.png", pie="GUIRIOR", bando="investigado", rot=-2, sello={"texto": "ABSUELTO", "en": round(A("Algunos virreyes perdieron el cargo") + 1.3, 2)})
 S.expresion("GUIRIOR", "ansioso"); S.expresion("GUIRIOR", "alivio", "Algunos virreyes perdieron el cargo", desfase=1.3, motivo="con su sello ABSUELTO"); S.foco("GUIRIOR")
 S.pz("NINGUNA", "tira", 1777, 330, YC + 270, 620, "el libro no registra", texto="PENA POR CORRUPCIÓN EN SU RESIDENCIA: NINGUNA EN EL LIBRO", sub="Q, P. 95; PP. 111-112", tam=25)
 S.pz("AMAT_R", "foto", 1777, 1000, YC, 230, "Amat, el que acusó a Ulloa", src=RT + "medallon-amat.png", pie="AMAT · SU RESIDENCIA", bando="investigado", rot=1.5)

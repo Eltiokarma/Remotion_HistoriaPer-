@@ -89,6 +89,7 @@ def _fuente(nombre):
 
 
 ARCHIVO["cifras"] = "PlayfairDisplay-VF.ttf"           # las cifras de un texto en IM Fell (src/components/texto/Cifras.tsx)
+ESPACIADO = {"imprenta": 0.04, "maquina": 0.03, "mono": 0.03, "etiqueta": 0.08}   # em; el mismo `espaciado` de src/estilo/fuentes.ts
 RACHA_CIFRAS = re.compile(r"(?:≈\s?)?\d(?:[\d.,]|\s(?=\d)|[-–](?=\d))*(?:\s?%)?|≈")      # la misma de Cifras.tsx
 
 
@@ -253,14 +254,14 @@ def alto_ficha(p):
     if p.get("bando") or p.get("segun"):
         h += tam * 0.6 * 1.15 + tam * 0.34
     if p.get("titulo"):
-        h += len(envuelve(p["titulo"], "imprenta", tam * 1.2, disp, 0.03)) * tam * 1.2 * 1.04 + tam * 0.2
+        h += len(envuelve(p["titulo"], "imprenta", tam * 1.2, disp, ESPACIADO["imprenta"])) * tam * 1.2 * 1.04 + tam * 0.2
     for l in _lineas(p.get("texto")):
         if l:
             cu = sub_de(tam, 0.93)      # el cuerpo, al nivel 3 (Riel/Escena.tsx; auditoría tipográfica 2026-12-08)
-            h += len(envuelve(l, "maquina", cu, disp)) * cu * 1.2
+            h += len(envuelve(l, "maquina", cu, disp, ESPACIADO["maquina"])) * cu * 1.2
     if p.get("sub"):
         ss = sub_de(tam, 0.56)
-        h += len(envuelve(p["sub"], "mono", ss, disp, 0.02)) * ss * 1.2 + tam * 0.16
+        h += len(envuelve(p["sub"], "mono", ss, disp, ESPACIADO["mono"])) * ss * 1.2 + tam * 0.16
     if p.get("ref"):
         h += ref_tam(p) * REF["renglon"] * len(_lineas(p["ref"]))
     if p.get("sello"):
@@ -309,11 +310,11 @@ def caja_pieza(p, marco):
         return (x - a / 2, y - h / 2, x + a / 2, y + h / 2)
     if t == "tira":
         tam = p.get("tam", 28)
-        w = max(ancho_texto(l, "maquina", tam, 0.03) for l in _lineas(p.get("texto")))
+        w = max(ancho_texto(l, "maquina", tam, ESPACIADO["maquina"]) for l in _lineas(p.get("texto")))
         if p.get("sub"):
-            w = max(w, ancho_texto(p["sub"], "mono", sub_de(tam, 1), 0.02))
+            w = max(w, ancho_texto(p["sub"], "mono", sub_de(tam, 1), ESPACIADO["mono"]))
         if p.get("ref"):
-            w = max([w] + [ancho_texto(l, "mono", ref_tam(p), 0.02) for l in _lineas(p["ref"])])
+            w = max([w] + [ancho_texto(l, "mono", ref_tam(p), ESPACIADO["mono"]) for l in _lineas(p["ref"])])
         w += tam * 1.2 + max(4, tam * 0.2)
         h = len(_lineas(p.get("texto"))) * tam * 1.14 + tam * 0.58 + (sub_de(tam, 1) * 1.2 + tam * 0.1 if p.get("sub") else 0) + (ref_tam(p) * REF["renglon"] * len(_lineas(p["ref"])) if p.get("ref") else 0)
         return (x - w / 2, y - h / 2, x + w / 2, y + h / 2)
@@ -349,9 +350,9 @@ def cajas_hitos(linea, x_de_ano, ano_de, franja=None):
     out = {}
     for h in linea["hitos"]:
         x = x_de_ano(linea, ano_de(h["fecha"]))
-        w = max(ancho_texto(h.get("rotulo") or "", "maquina", 26), ancho_texto("" if h.get("fuente_en") else (h.get("fuente") or ""), "mono", REF["min"], 0.02), 150) + 40     # la fuente del hito va chica (§24.8)
+        w = max(ancho_texto(h.get("rotulo") or "", "maquina", 26), ancho_texto("" if h.get("fuente_en") else (h.get("fuente") or ""), "mono", REF["min"], ESPACIADO["mono"]), 150) + 40     # la fuente del hito va chica (§24.8)
         if h.get("fecha_texto"):      # la línea grande dice otra cosa en lugar del año (`fecha_texto`, Linea.tsx): se mide
-            w = max(w, ancho_texto(h["fecha_texto"], "imprenta", 36, 0.05) + 40)
+            w = max(w, ancho_texto(h["fecha_texto"], "imprenta", 36, ESPACIADO["imprenta"]) + 40)
         y = franja["cerca"] if h.get("carril", "arriba") == "arriba" else franja["lejos"]
         out[h["id"]] = (x - w / 2, y - 58, x + w / 2, y + 58)
     return out
@@ -523,14 +524,14 @@ def caja_capa_img(c, carpeta=None):
 def medir_texto(c):
     """(ancho, alto, líneas) del texto de una capa `texto` de la Mesa, sin su cartela."""
     f, size = c.get("fuente", "libro"), c.get("size", 40)
-    esp = 0.06 if f in ("mono", "maquina") else 0.0
+    esp = ESPACIADO.get(f, 0.0)
     ls = []
     for l in _lineas(c.get("texto")):
         ls += envuelve(l, f, size, c.get("w", 400) - (36 if c.get("respaldo") else 0), esp)      # la caja es border-box: el relleno de la cartela resta
     w, h = max(ancho_texto(l, f, size, esp) for l in ls), len(ls) * size * 1.15
     if c.get("ref"):                          # la referencia, en su renglón chico abajo a la derecha (§24.8)
         rt = c.get("refTam") or ref_tam_capa(c)
-        w, h = max([w] + [ancho_texto(l, "mono", rt, 0.04) for l in _lineas(c["ref"])]), h + rt * REF["renglon"] * len(_lineas(c["ref"]))
+        w, h = max([w] + [ancho_texto(l, "mono", rt, ESPACIADO["mono"]) for l in _lineas(c["ref"])]), h + rt * REF["renglon"] * len(_lineas(c["ref"]))
     return w, h, len(ls)
 
 
@@ -580,6 +581,33 @@ def une_referencias(capas, quien):
     return err, arr
 
 
+CASI = (6, 48)       # px de la Mesa: ≤ 6 es la misma línea; de 7 a 48, «casi» (composicion_comprueba.py, EXACTO y CASI_MAX)
+
+
+def _bordes_x(b):
+    return (b[0], (b[0] + b[2]) / 2, b[2])
+
+
+def _casi_x(b, otras):
+    """¿Algún borde o centro en x de `b` queda «casi» en la línea del mismo borde de una de `otras`?"""
+    return any(CASI[0] < abs(p - q) <= CASI[1] for o in otras for p, q in zip(_bordes_x(b), _bordes_x(o)))
+
+
+def _iguala(bx, v, puestos):
+    """Corrimiento en x (px) que lleva un borde o el centro de una cartela a la línea del mismo borde de otro texto que está
+    a la vista a la vez, cuando quedaban «casi» (de 7 a 48 px; COMPOSICION_PANTALLA §2: se igualan o se separan). Los anchos
+    de las cartelas siguen al texto (se ciñen), así que un cambio de letra o de interletrado descuadraba alineaciones hechas
+    a mano (bloque 3 de la auditoría tipográfica, 2026-12-08). 0 si no hace falta o si al igualar queda otro «casi»."""
+    otras = [b for b, w in puestos if w[1] > v[0] + 0.4 and w[0] < v[1] - 0.4]
+    if not _casi_x(bx, otras):
+        return 0
+    cands = sorted({round(q - p) for o in otras for p, q in zip(_bordes_x(bx), _bordes_x(o)) if CASI[0] < abs(q - p) <= CASI[1]}, key=abs)
+    for d in cands:
+        if not _casi_x(mueve(bx, d, 0), otras):
+            return d
+    return 0
+
+
 def caja_capa_texto(c):
     w, h, _ = medir_texto(c)
     x, y = c.get("x", 960), c.get("y", 540)
@@ -599,7 +627,7 @@ def caja_etiqueta(c, lado=None, carpeta=None):
     estilo = e.get("estilo") or ("persona" if len(ls) > 1 else "nota")
     k1, lh1, f1 = (1.7, 1.0, "titulo") if estilo == "dato" else (1.3, 1.1, "imprenta") if estilo == "persona" else (1.1, 1.15, "imprenta")
     s2 = NIVEL3                                   # la segunda línea es nivel 3 (Mesa/Escena.tsx, `Etiqueta`): 26 px SemiBold, 0,06 em
-    w = max([ancho_texto(ls[0], f1, size * k1, 0.04 if f1 == "imprenta" else 0.01)] + [ancho_texto(l, "mono", s2, 0.06) for l in ls[1:]]) + 40
+    w = max([ancho_texto(ls[0], f1, size * k1, ESPACIADO["imprenta"] if f1 == "imprenta" else 0.01)] + [ancho_texto(l, "mono", s2, ESPACIADO["mono"]) for l in ls[1:]]) + 40
     h = size * k1 * lh1 + sum(s2 * 1.35 for _ in ls[1:]) + (4 if len(ls) > 1 else 0) + 21
     b = caja_capa_img(c, carpeta)
     m = e.get("margen", 14)
@@ -843,7 +871,7 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
     cercano (sin pisar otro texto, un objeto, una cara ni el riel de cuadro); más de TEXTOS_VENTANA carteles a la vez apagan al
     más viejo; un solo acento de color encendido; el fondo baja contraste y saturación si hay carteles encima; contraste medido."""
     err, arr = une_referencias(capas, quien)
-    n = {"movidos": 0, "apagados": 0, "respaldos": 0, "tamanos": 0, "lados": 0}
+    n = {"movidos": 0, "apagados": 0, "respaldos": 0, "tamanos": 0, "lados": 0, "igualados": 0}
     abajo = 1080 - (MARGEN["abajo_con_rotulo"] if hay_rotulo_abajo else MARGEN["abajo"])
     vive = lambda c: (max(a, c.get("en", 0)), min(b, c.get("sale", 9e9)))     # noqa: E731
     juntos = lambda u, v: min(u[1], v[1]) - max(u[0], v[0]) >= 0.4              # noqa: E731
@@ -967,6 +995,13 @@ def componer_mesa(capas, a, b, quien, carpeta=None, hay_rotulo_abajo=False, pane
         if c.get("mueve") or c.get("hijos"):
             puestos.append((nom, bx, v, c, "texto"))
             continue
+        if c.get("respaldo"):
+            d = _iguala(bx, v, [(q[1], q[2]) for q in puestos if q[4] in ("texto", "etiqueta")])
+            if d:
+                c["x"] = c.get("x", 960) + d
+                bx = mueve(bx, d, 0)
+                n["igualados"] += 1
+                arr.append(f"{quien}: «{nom[:40]}» se corre {d:+d} px: un borde quedaba casi en la línea de otro texto")
         con = choque(bx, v, propio=c)
         if con is not None:
             mejor = None
