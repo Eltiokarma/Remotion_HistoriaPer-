@@ -328,5 +328,8 @@ del árbitro de la vista previa (sesión Fable, 2026-12-08):
 - Tampoco pasó a caja baja en el bloque 4d: es un rótulo sin verbo, no una frase.
 
 **Los otros cuatro avisos de cuerpo** (CORRUPTELA 22,7 px, SOCIOS 21,5, CONTRABANDO 18,3 y FIADOR 20,5) ya estaban antes del
-bloque 4 de tipografía. No bloquean la vista previa de ~50 MB (`validar` pasa sin errores; decisión del árbitro, 2026-12-08),
-pero **no se aceptan como excepción**: siguen esperando la dirección de Gerson, como dice el párrafo «Quedan bajo el piso».
+bloque 4 de tipografía. No bloquean la vista previa de ~50 MB (`validar` pasa sin errores; decisión del árbitro, 2026-12-08)
+y **quedan aceptados como excepción de composición: aceptado por Gerson, 2026-12-08** (lo dijo en la sesión del árbitro de la
+vista previa, a las 20:20 UTC). Con eso se cierran los cinco avisos de cuerpo del Ep. 1: CREDITO, CORRUPTELA, SOCIOS,
+CONTRABANDO y FIADOR quedan bajo el piso de 24 px a propósito. Los arreglos propuestos arriba (nivel 1 en el corcho, la
+definición en la foto de Pisco, la hoja nueva para la venganza) dejan de ser pendientes; se retoman solo si él los pide.
