@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **120** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **122** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -114,6 +114,8 @@ gantt
   Tipografía del Ep. 1 · bloque 1 errores sueltos de las dos auditorías :done, tipografiabloque120261208, 2026-12-08, 1d
   Tipografía del Ep. 1 · bloque 2 jerarquía y piso de lectura en pantalla :done, tipografiabloque220261208, 2026-12-08, 1d
   Tipografía del Ep. 1 · bloque 3 coherencia (referencia, interletrado, cortes de renglón) :done, tipografiabloque320261208, 2026-12-08, 1d
+  Ep. 1 · auditoría de dirección del piso de lectura (sesión paralela, skill diseno-y-animacion) :done, pisodireccion20261208, 2026-12-08, 1d
+  recursos.mjs «bajar --video» trae los ciclos de las mascotas :done, recursosciclos20261208, 2026-12-08, 1d
   Ep. 1, 0 36–1 02 auditoría de la cuenta del interino y propuesta con su proporción verdadera :done, e1pep1auditoriacuenta, 2026-12-07, 1d
   Ep. 1, ESC 9 (17 30–19 20) auditoría de «la cuenta de la colonia» y propuesta «dos varas de medir» :done, e1qep1auditoriacuentas09, 2026-12-07, 1d
   Ep. 1, ESC 9 «dos varas de medir» integrada en el episodio :done, e1rep1integraciondosvaras, 2026-12-08, 1d
@@ -717,6 +719,17 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-08
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [scripts/riel_compone.py](historia/scripts/riel_compone.py) · [scripts/riel_motor.py](historia/scripts/riel_motor.py) · [estilo/fuentes.ts](historia/src/estilo/fuentes.ts) · [Mesa/Escena.tsx](historia/src/escenas/Mesa/Escena.tsx) · [Riel/Escena.tsx](historia/src/escenas/Riel/Escena.tsx) · [005-la-plata-y-el-mercurio/escenas.json](historia/videos/005-la-plata-y-el-mercurio/escenas.json)
+- [x] **Ep. 1 · auditoría de dirección del piso de lectura (sesión paralela, skill diseno-y-animacion)** `piso-direccion-2026-12-08` — ✅ hecho
+  - Entregable: Auditoría de las 13 piezas del corcho que se leían bajo 24 px y 7 tomas de lectura aplicadas (LLEGO, LOND/REG46, CICLO, FAVOR, ORDEN_T, VISITADOR, TRADICION/FUENTE_1781): avisos de cuerpo 13 → 4, dos tomas menos (131 → 129). Fusionada con el bloque 3: casi 7, margen 32. Esperan a Gerson: CONTRABANDO a la foto de Pisco, FIADOR en hoja nueva y si el nivel 1 (34) vale para síntesis en el corcho (CORRUPTELA, SOCIOS)
+  - Depende de: `tipografia-bloque2-2026-12-08`
+  - Prevista: — · Real: 2026-12-08
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [005-la-plata-y-el-mercurio/auditoria_direccion_piso_2026-12-08.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_direccion_piso_2026-12-08.md) · [005-la-plata-y-el-mercurio/auditoria_direccion_piso_hoja.jpg](historia/videos/005-la-plata-y-el-mercurio/auditoria_direccion_piso_hoja.jpg) · [005-la-plata-y-el-mercurio/animatic_escenas.py](historia/videos/005-la-plata-y-el-mercurio/animatic_escenas.py)
+- [x] **recursos.mjs: «bajar --video» trae los ciclos de las mascotas** `recursos-ciclos-2026-12-08` — ✅ hecho
+  - Entregable: Los cuadros de mascotas/<especie>/ciclos/ se bajan si el episodio usa la especie; probado con la bajada real del Ep. 1 (400 cuadros idénticos, escenas.json igual al commit)
+  - Prevista: — · Real: 2026-12-08
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [scripts/recursos.mjs](historia/scripts/recursos.mjs)
 - [x] **Ep. 1, 0:36–1:02: auditoría de la cuenta del interino y propuesta con su proporción verdadera** `e1p-ep1-auditoria-cuenta` — ✅ hecho
   - Entregable: Auditoría con Block, Shaw y Mayer sobre 27 cuadros (uno por segundo) y muestra 22 del laboratorio: 150 montoncitos de un año de paga contra uno, sobre la voz real (12 s). No toca el episodio; se integra si Karma y Gerson la aprueban.
   - Prevista: — · Real: 2026-12-07
