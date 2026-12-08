@@ -10,8 +10,11 @@ import { fuente } from '../../estilo/fuentes';
  * `lining-nums`, al mismo cuerpo. Probado en Chrome el 3 de diciembre de 2026 (`out/a7/lnum.png`): a 1,0 × la cifra
  * queda un 7 % más alta que la mayúscula de IM Fell; a 1,08 × (lo que proponía la auditoría), un 15 %, y se ve otra letra.
  * `scripts/riel_compone.py` (`ancho_texto`) mide esas rachas con Playfair para que las cajas sigan siendo exactas.
+ *
+ * El «≈» entra a la racha (pegado a su cifra o solo): IM Fell no lo tiene y salía de una fuente de respaldo, más fino y de
+ * otro dibujo (auditoría tipográfica 2026-12-08, S6); Playfair sí lo trae.
  */
-export const RACHA_CIFRAS = /\d(?:[\d.,]|\s(?=\d)|[-–](?=\d))*(?:\s?%)?/g;
+export const RACHA_CIFRAS = /(?:≈\s?)?\d(?:[\d.,]|\s(?=\d)|[-–](?=\d))*(?:\s?%)?|≈/g;
 
 export const estiloCifra: React.CSSProperties = { fontFamily: fuente.titulo, fontWeight: 600, fontVariantNumeric: 'lining-nums', letterSpacing: '0.01em' };
 

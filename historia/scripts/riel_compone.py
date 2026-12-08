@@ -89,7 +89,7 @@ def _fuente(nombre):
 
 
 ARCHIVO["cifras"] = "PlayfairDisplay-VF.ttf"           # las cifras de un texto en IM Fell (src/components/texto/Cifras.tsx)
-RACHA_CIFRAS = re.compile(r"\d(?:[\d.,]|\s(?=\d)|[-–](?=\d))*(?:\s?%)?")      # la misma de Cifras.tsx
+RACHA_CIFRAS = re.compile(r"(?:≈\s?)?\d(?:[\d.,]|\s(?=\d)|[-–](?=\d))*(?:\s?%)?|≈")      # la misma de Cifras.tsx
 
 
 def ancho_texto(texto, fuente, size, espaciado=0.0):
