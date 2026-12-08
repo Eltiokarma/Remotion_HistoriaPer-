@@ -4023,6 +4023,37 @@
         "render_s": null,
         "maquina": "contenedor"
       }
+    },
+    {
+      "id": "p-prologo-auditoria-paralela-2026-12-08",
+      "fase": "e1",
+      "titulo": "Prólogo: auditoría en paralelo (tipografía, audiovision, audiovision-2, alineación visual, color) y árbitro",
+      "entregable": "historia/videos/001-el-hombre/auditoria_2026-12-08/ (5 auditorías + arbitraje_2026-12-08.md con 37 cambios: 7 de prioridad 1, 16 de prioridad 2, 14 de prioridad 3; 6 puntos [Gerson])",
+      "estado": "hecho",
+      "depende_de": [
+        "p-prologo-p7-gancho-braudel"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": "2026-12-08"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/001-el-hombre/auditoria_2026-12-08/arbitraje_2026-12-08.md",
+        "historia/videos/001-el-hombre/auditoria_2026-12-08/auditoria_tipografia.md",
+        "historia/videos/001-el-hombre/auditoria_2026-12-08/auditoria_audiovision.md",
+        "historia/videos/001-el-hombre/auditoria_2026-12-08/auditoria_audiovision2.md",
+        "historia/videos/001-el-hombre/auditoria_2026-12-08/auditoria_alineacion.md",
+        "historia/videos/001-el-hombre/auditoria_2026-12-08/auditoria_color.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": 785,
+        "maquina": "contenedor de la nube de Claude (render completo de auditoría, 14 421 cuadros a escala 0,5, 6 tramos, concurrencia 3)"
+      },
+      "nota": "Solo auditoría: no se aplicó ningún cambio. Pendiente: aplicar la prioridad 1 (en animatic_construir.py, musica_construir.py y MezclaEscena.tsx; escenas.json se genera) y las decisiones [Gerson]."
     }
   ]
 }
