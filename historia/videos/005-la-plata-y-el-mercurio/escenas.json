@@ -913,7 +913,7 @@
       "en": 62.81,
       "dura": 0.9,
       "x": 12640,
-      "y": 990,
+      "y": 983,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "«para responder esa pregunta»: la pregunta, sola y en foco (nota 3)"
@@ -931,7 +931,7 @@
       "en": 90.47,
       "dura": 1.25,
       "x": 13020,
-      "y": 1204.0,
+      "y": 1224.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «REGALOS A LAS ALTAS AUTORIDADES», que cobra vida (transición 1)"
@@ -1521,7 +1521,7 @@
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
-      "alto": 177,
+      "alto": 194,
       "atenua": [
        [
         98.78,
@@ -1542,7 +1542,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 219
+      "alto": 234
      },
      {
       "id": "ULLOA",
@@ -1664,7 +1664,7 @@
       "id": "V_REGALOS",
       "tipo": "ventana",
       "x": 13020,
-      "y": 1220,
+      "y": 1240,
       "ancho": 640,
       "en": 89.97,
       "pie": "REGALOS A LAS ALTAS AUTORIDADES",
@@ -4259,11 +4259,11 @@
      {
       "en": 69.22,
       "dura": 0.95,
-      "x": 8840,
-      "y": 367,
-      "escala": 1.133,
+      "x": 9304,
+      "y": 588,
+      "escala": 0.871,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CORRUPTELA"
+      "motivo": "va a lo que nombra la voz: CORRUPTELA, V_QUITO"
      }
     ],
     "cursor": {
@@ -4521,7 +4521,7 @@
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
-      "alto": 177,
+      "alto": 194,
       "atenua": [
        [
         -1,
@@ -4542,7 +4542,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 219,
+      "alto": 234,
       "atenua": [
        [
         0.4,
@@ -4687,7 +4687,7 @@
       "id": "V_REGALOS",
       "tipo": "ventana",
       "x": 13020,
-      "y": 1220,
+      "y": 1240,
       "ancho": 640,
       "en": -1,
       "pie": "REGALOS A LAS ALTAS AUTORIDADES",
@@ -5576,7 +5576,7 @@
       "filete": "#b3261e",
       "rot": 1.5,
       "ref": "Q, P. 76, N. 39",
-      "alto": 205
+      "alto": 217
      }
     ],
     "memoria": {
@@ -7189,9 +7189,9 @@
      ]
     },
     "inicio": {
-     "x": 8840,
-     "y": 367,
-     "escala": 1.133
+     "x": 9304,
+     "y": 588,
+     "escala": 0.871
     },
     "tomas": [
      {
@@ -7245,8 +7245,8 @@
       "en": 55.13,
       "dura": 4.2,
       "x": 22065,
-      "y": 432,
-      "escala": 0.997,
+      "y": 442,
+      "escala": 0.978,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1690 a 1812: el salto se recorre",
       "viaje": 14,
@@ -7495,7 +7495,7 @@
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
-      "alto": 177,
+      "alto": 194,
       "atenua": [
        [
         -1,
@@ -7516,7 +7516,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 219,
+      "alto": 234,
       "atenua": [
        [
         -1,
@@ -7653,7 +7653,7 @@
       "id": "V_REGALOS",
       "tipo": "ventana",
       "x": 13020,
-      "y": 1220,
+      "y": 1240,
       "ancho": 640,
       "en": -1,
       "pie": "REGALOS A LAS ALTAS AUTORIDADES",
@@ -8001,7 +8001,7 @@
       "filete": "#b3261e",
       "rot": 1.5,
       "ref": "Q, P. 76, N. 39",
-      "alto": 205,
+      "alto": 217,
       "atenua": [
        [
         34.72,
@@ -8460,7 +8460,7 @@
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
-      "alto": 107
+      "alto": 149
      },
      {
       "id": "CORONA",
@@ -8478,7 +8478,7 @@
       "id": "CRIOLLO",
       "tipo": "recorte",
       "x": 22010,
-      "y": 720,
+      "y": 740,
       "ancho": 190,
       "en": 68.44,
       "src": "compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-01.png",
@@ -8579,11 +8579,11 @@
      {
       "de": [
        21591,
-       752
+       756
       ],
       "a": [
        21891,
-       729
+       744
       ],
       "tipo": "cargo",
       "texto": "VENDE CARGOS",
@@ -8599,11 +8599,11 @@
      {
       "de": [
        22121,
-       729
+       746
       ],
       "a": [
        22431,
-       756
+       761
       ],
       "tipo": "dinero",
       "texto": "CORRUPTELA",
@@ -10309,8 +10309,8 @@
     },
     "inicio": {
      "x": 22065,
-     "y": 432,
-     "escala": 0.997
+     "y": 442,
+     "escala": 0.978
     },
     "tomas": [
      {
@@ -10336,9 +10336,9 @@
      {
       "en": 48.49,
       "dura": 1.1,
-      "x": 6410,
-      "y": 589,
-      "escala": 0.773,
+      "x": 5678,
+      "y": 545,
+      "escala": 0.825,
       "peso": "pesado",
       "motivo": "«Se asoció con comerciantes»: la cámara se corre a la izquierda, a los socios (I6)"
      },
@@ -10354,9 +10354,9 @@
      {
       "en": 54.38,
       "dura": 1.0,
-      "x": 6446,
-      "y": 612,
-      "escala": 0.748,
+      "x": 6210,
+      "y": 716,
+      "escala": 0.654,
       "peso": "pesado",
       "motivo": "«metían mercancía de contrabando»: la mercancía entra pieza por pieza bajo los socios (nota 14)"
      },
@@ -10666,7 +10666,7 @@
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
-      "alto": 177,
+      "alto": 194,
       "atenua": [
        [
         -1,
@@ -10687,7 +10687,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 219,
+      "alto": 234,
       "atenua": [
        [
         -1,
@@ -10824,7 +10824,7 @@
       "id": "V_REGALOS",
       "tipo": "ventana",
       "x": 13020,
-      "y": 1220,
+      "y": 1240,
       "ancho": 640,
       "en": -1,
       "pie": "REGALOS A LAS ALTAS AUTORIDADES",
@@ -11172,7 +11172,7 @@
       "filete": "#b3261e",
       "rot": 1.5,
       "ref": "Q, P. 76, N. 39",
-      "alto": 205,
+      "alto": 217,
       "atenua": [
        [
         -1,
@@ -11277,7 +11277,7 @@
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
-      "alto": 107,
+      "alto": 149,
       "atenua": [
        [
         48.49,
@@ -11307,7 +11307,7 @@
       "id": "CRIOLLO",
       "tipo": "recorte",
       "x": 22010,
-      "y": 720,
+      "y": 740,
       "ancho": 190,
       "en": -1,
       "src": "compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-01.png",
@@ -11831,8 +11831,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5490,
-      "y": 569,
+      "x": 5090,
+      "y": 589,
       "ancho": 360,
       "en": 49.24,
       "titulo": "SUS SOCIOS",
@@ -11841,7 +11841,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 94",
-      "alto": 156,
+      "alto": 199,
       "atenua": [
        [
         107.28,
@@ -12658,11 +12658,11 @@
      {
       "de": [
        21591,
-       752
+       756
       ],
       "a": [
        21891,
-       729
+       744
       ],
       "tipo": "cargo",
       "texto": "VENDE CARGOS",
@@ -12678,11 +12678,11 @@
      {
       "de": [
        22121,
-       729
+       746
       ],
       "a": [
        22431,
-       756
+       761
       ],
       "tipo": "dinero",
       "texto": "CORRUPTELA",
@@ -12697,12 +12697,12 @@
      },
      {
       "de": [
-       5686,
-       592
+       5286,
+       601
       ],
       "a": [
        6189,
-       651
+       659
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
@@ -12713,7 +12713,8 @@
         88.75,
         96.75
        ]
-      ]
+      ],
+      "curva": 0.0
      },
      {
       "de": [
@@ -14009,8 +14010,8 @@
       "en": 0.05,
       "dura": 2.4,
       "x": 600,
-      "y": 341,
-      "escala": 1.197,
+      "y": 354,
+      "escala": 1.163,
       "peso": "solemne",
       "motivo": "viaje por el riel de 1707 a 1575: el salto se recorre",
       "viaje": -14,
@@ -14073,9 +14074,9 @@
      {
       "en": 55.36,
       "dura": 1.3,
-      "x": 2050,
-      "y": 746,
-      "escala": 0.951,
+      "x": 2010,
+      "y": 668,
+      "escala": 0.912,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_MINA, APONTE, GUAMAN"
      },
@@ -14409,7 +14410,7 @@
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
-      "alto": 177,
+      "alto": 194,
       "atenua": [
        [
         0.05,
@@ -14430,7 +14431,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 219,
+      "alto": 234,
       "atenua": [
        [
         0.05,
@@ -14567,7 +14568,7 @@
       "id": "V_REGALOS",
       "tipo": "ventana",
       "x": 13020,
-      "y": 1220,
+      "y": 1240,
       "ancho": 640,
       "en": -1,
       "pie": "REGALOS A LAS ALTAS AUTORIDADES",
@@ -14915,7 +14916,7 @@
       "filete": "#b3261e",
       "rot": 1.5,
       "ref": "Q, P. 76, N. 39",
-      "alto": 205,
+      "alto": 217,
       "atenua": [
        [
         0.05,
@@ -15020,7 +15021,7 @@
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
-      "alto": 107,
+      "alto": 149,
       "atenua": [
        [
         0.05,
@@ -15050,7 +15051,7 @@
       "id": "CRIOLLO",
       "tipo": "recorte",
       "x": 22010,
-      "y": 720,
+      "y": 740,
       "ancho": 190,
       "en": -1,
       "src": "compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-01.png",
@@ -15230,8 +15231,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5490,
-      "y": 569,
+      "x": 5090,
+      "y": 589,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -15240,7 +15241,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 94",
-      "alto": 156,
+      "alto": 199,
       "atenua": [
        [
         0.05,
@@ -15528,7 +15529,7 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
       "ref": "Q, P. 70",
-      "alto": 191,
+      "alto": 239,
       "atenua": [
        [
         35.88,
@@ -16496,7 +16497,7 @@
       "id": "GUAMAN",
       "tipo": "ficha",
       "x": 1750,
-      "y": 549,
+      "y": 509,
       "ancho": 400,
       "en": 57.72,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -16508,7 +16509,7 @@
       "bando": "denuncio",
       "rot": -1.5,
       "ref": "Q, P. 77",
-      "alto": 241
+      "alto": 297
      },
      {
       "id": "V_JUICIO",
@@ -16735,11 +16736,11 @@
      {
       "de": [
        21591,
-       752
+       756
       ],
       "a": [
        21891,
-       729
+       744
       ],
       "tipo": "cargo",
       "texto": "VENDE CARGOS",
@@ -16750,11 +16751,11 @@
      {
       "de": [
        22121,
-       729
+       746
       ],
       "a": [
        22431,
-       756
+       761
       ],
       "tipo": "dinero",
       "texto": "CORRUPTELA",
@@ -16764,18 +16765,19 @@
      },
      {
       "de": [
-       5686,
-       592
+       5286,
+       601
       ],
       "a": [
        6189,
-       651
+       659
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
       "en": -1,
       "lado": -1,
-      "foco": []
+      "foco": [],
+      "curva": 0.0
      },
      {
       "de": [
@@ -16799,8 +16801,8 @@
        883
       ],
       "a": [
-       433,
-       750
+       400,
+       774
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -16843,7 +16845,7 @@
       ],
       "a": [
        600,
-       542
+       518
       ],
       "en": 39.28
      }
@@ -18130,15 +18132,15 @@
       "viaje": 14,
       "anticipa": 0.012,
       "motivo": "viaje por el riel de 1565 a 1756: el salto se recorre",
-      "x": 12462,
+      "x": 12342,
       "y": 565.0,
       "escala": 0.8
      },
      {
       "en": 4.25,
       "dura": 1.25,
-      "x": 12462,
-      "y": 1644.0,
+      "x": 12342,
+      "y": 1544.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «DE LA MINA AL ALMACÉN DEL REY», que cobra vida (transición 1)"
@@ -18146,9 +18148,9 @@
      {
       "en": 21.3,
       "dura": 0.75,
-      "x": 12062,
-      "y": 1738,
-      "escala": 1.209,
+      "x": 12002,
+      "y": 1618,
+      "escala": 1.3,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_BOCA"
      },
@@ -18156,7 +18158,7 @@
       "en": 22.05,
       "dura": 1.25,
       "x": 13182,
-      "y": 1644.0,
+      "y": 1664.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «PASOS 1 Y 2 · MOLER Y MEZCLAR», que cobra vida (transición 1)"
@@ -18164,9 +18166,9 @@
      {
       "en": 33.34,
       "dura": 0.75,
-      "x": 12802,
-      "y": 1778,
-      "escala": 1.209,
+      "x": 13516,
+      "y": 1698,
+      "escala": 1.3,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_INGENIO"
      },
@@ -18192,7 +18194,7 @@
       "en": 56.51,
       "dura": 1.25,
       "x": 12462,
-      "y": 2094.0,
+      "y": 2014.0,
       "escala": 3.137,
       "peso": "pesado",
       "motivo": "entra en la foto «PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR», que cobra vida (transición 1)"
@@ -18209,18 +18211,18 @@
      {
       "en": 82.33,
       "dura": 0.95,
-      "x": 13636,
-      "y": 2203,
-      "escala": 1.3,
+      "x": 12682,
+      "y": 1804,
+      "escala": 1.048,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: MINEROS"
+      "motivo": "va a lo que nombra la voz: MINEROS, V_INGENIO, V_FUNDICION"
      },
      {
       "en": 85.09,
       "dura": 0.95,
-      "x": 13567,
-      "y": 1740,
-      "escala": 1.2,
+      "x": 13682,
+      "y": 1781,
+      "escala": 1.037,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PARTICULARES, MINEROS, V_INGENIO"
      },
@@ -18236,11 +18238,11 @@
      {
       "en": 99.79,
       "dura": 0.7,
-      "x": 13842,
-      "y": 2510,
-      "escala": 1.25,
+      "x": 13752,
+      "y": 2271,
+      "escala": 1.104,
       "peso": "solemne",
-      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_NOCHE, V_PLAYA"
+      "motivo": "vuelve de la foto al corcho, a lo que se clava: V_NOCHE, MINEROS, V_PLAYA"
      },
      {
       "en": 100.49,
@@ -18255,7 +18257,7 @@
       "en": 110.04,
       "dura": 1.3,
       "x": 15263,
-      "y": 2148,
+      "y": 2141,
       "escala": 1.3,
       "peso": "solemne",
       "motivo": "vuelve de la playa a lo que se clava: los comerciantes de Lima y el libro del rey; la playa y el horno quedan fuera de cuadro"
@@ -18621,7 +18623,7 @@
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
-      "alto": 177,
+      "alto": 194,
       "atenua": [
        [
         -1,
@@ -18642,7 +18644,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 219,
+      "alto": 234,
       "atenua": [
        [
         -1,
@@ -18787,7 +18789,7 @@
       "id": "V_REGALOS",
       "tipo": "ventana",
       "x": 13020,
-      "y": 1220,
+      "y": 1240,
       "ancho": 640,
       "en": -1,
       "pie": "REGALOS A LAS ALTAS AUTORIDADES",
@@ -19139,7 +19141,7 @@
       "filete": "#b3261e",
       "rot": 1.5,
       "ref": "Q, P. 76, N. 39",
-      "alto": 205,
+      "alto": 217,
       "atenua": [
        [
         -1,
@@ -19240,7 +19242,7 @@
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
-      "alto": 107,
+      "alto": 149,
       "atenua": [
        [
         -1,
@@ -19270,7 +19272,7 @@
       "id": "CRIOLLO",
       "tipo": "recorte",
       "x": 22010,
-      "y": 720,
+      "y": 740,
       "ancho": 190,
       "en": -1,
       "src": "compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-01.png",
@@ -19450,8 +19452,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5490,
-      "y": 569,
+      "x": 5090,
+      "y": 589,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -19460,7 +19462,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 94",
-      "alto": 156,
+      "alto": 199,
       "atenua": [
        [
         -1,
@@ -19748,7 +19750,7 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
       "ref": "Q, P. 70",
-      "alto": 191,
+      "alto": 239,
       "atenua": [
        [
         0.0,
@@ -19948,7 +19950,7 @@
       "id": "GUAMAN",
       "tipo": "ficha",
       "x": 1750,
-      "y": 549,
+      "y": 509,
       "ancho": 400,
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -19960,7 +19962,7 @@
       "bando": "denuncio",
       "rot": -1.5,
       "ref": "Q, P. 77",
-      "alto": 241,
+      "alto": 297,
       "atenua": [
        [
         21.3,
@@ -20079,8 +20081,8 @@
      {
       "id": "V_BOCA",
       "tipo": "ventana",
-      "x": 12462,
-      "y": 1660,
+      "x": 12342,
+      "y": 1560,
       "ancho": 640,
       "en": 2.63,
       "pie": "DE LA MINA AL ALMACÉN DEL REY",
@@ -20246,7 +20248,7 @@
       "id": "V_INGENIO",
       "tipo": "ventana",
       "x": 13182,
-      "y": 1660,
+      "y": 1680,
       "ancho": 640,
       "en": 21.55,
       "pie": "PASOS 1 Y 2 · MOLER Y MEZCLAR",
@@ -20469,10 +20471,6 @@
        [
         55.76,
         80.3
-       ],
-       [
-        82.33,
-        85.09
        ],
        [
         99.79,
@@ -20711,7 +20709,7 @@
       "id": "V_FUNDICION",
       "tipo": "ventana",
       "x": 12462,
-      "y": 2110,
+      "y": 2030,
       "ancho": 640,
       "en": 56.01,
       "pie": "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR",
@@ -21076,7 +21074,7 @@
       },
       "atenua": [
        [
-        82.33,
+        85.09,
         133.68
        ]
       ]
@@ -21085,7 +21083,7 @@
       "id": "MINEROS",
       "tipo": "ficha",
       "x": 13182,
-      "y": 2010,
+      "y": 2050,
       "ancho": 400,
       "en": 83.08,
       "titulo": "MINEROS DE AZOGUE",
@@ -21095,10 +21093,10 @@
       "segun": "SEGÚN ULLOA",
       "rot": -1,
       "ref": "Q, P. 86",
-      "alto": 214,
+      "alto": 265,
       "atenua": [
        [
-        99.79,
+        110.04,
         148.39
        ]
       ]
@@ -21114,7 +21112,7 @@
       "texto": "COMPRAN EL AZOGUE DESVIADO",
       "tam": 28,
       "rot": 1.5,
-      "alto": 111,
+      "alto": 124,
       "atenua": [
        [
         99.79,
@@ -21481,7 +21479,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 93",
-      "alto": 188,
+      "alto": 203,
       "atenua": [
        [
         133.68,
@@ -21557,7 +21555,7 @@
       "id": "PURO5",
       "tipo": "recorte",
       "x": 14772,
-      "y": 2110,
+      "y": 2130,
       "ancho": 50,
       "en": 110.74,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -21587,7 +21585,7 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 122",
-      "alto": 189,
+      "alto": 206,
       "atenua": [
        [
         133.68,
@@ -21718,7 +21716,7 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 122; P. 124",
-      "alto": 205
+      "alto": 233
      }
     ],
     "memoria": {
@@ -21759,11 +21757,11 @@
      {
       "de": [
        21591,
-       752
+       756
       ],
       "a": [
        21891,
-       729
+       744
       ],
       "tipo": "cargo",
       "texto": "VENDE CARGOS",
@@ -21774,11 +21772,11 @@
      {
       "de": [
        22121,
-       729
+       746
       ],
       "a": [
        22431,
-       756
+       761
       ],
       "tipo": "dinero",
       "texto": "CORRUPTELA",
@@ -21788,18 +21786,19 @@
      },
      {
       "de": [
-       5686,
-       592
+       5286,
+       601
       ],
       "a": [
        6189,
-       651
+       659
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
       "en": -1,
       "lado": -1,
-      "foco": []
+      "foco": [],
+      "curva": 0.0
      },
      {
       "de": [
@@ -21823,8 +21822,8 @@
        883
       ],
       "a": [
-       433,
-       750
+       400,
+       774
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -21851,11 +21850,11 @@
      {
       "de": [
        13398,
-       2010
+       2036
       ],
       "a": [
        13628,
-       2010
+       2021
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
@@ -21867,8 +21866,7 @@
         94.24
        ]
       ],
-      "pos": 0.6,
-      "aleja": 30
+      "pos": 0.6
      }
     ],
     "hilos": [
@@ -21879,7 +21877,7 @@
       ],
       "a": [
        600,
-       542
+       518
       ],
       "en": -1
      }
@@ -24761,18 +24759,18 @@
      {
       "en": 2.91,
       "dura": 0.95,
-      "x": 14803,
-      "y": 775,
-      "escala": 1.189,
+      "x": 14823,
+      "y": 768,
+      "escala": 1.168,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ULLOA2, VEEDORES"
      },
      {
       "en": 9.07,
       "dura": 0.95,
-      "x": 14805,
-      "y": 775,
-      "escala": 1.189,
+      "x": 14825,
+      "y": 768,
+      "escala": 1.167,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: PELIGRO, ULLOA2, VEEDORES"
      },
@@ -24915,26 +24913,26 @@
       "en": 113.75,
       "dura": 0.95,
       "x": 16864,
-      "y": 949,
-      "escala": 1.013,
+      "y": 945,
+      "escala": 1.003,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: DELITOS, BERANGER, RECREA6"
      },
      {
       "en": 121.67,
       "dura": 1.2,
-      "x": 16466,
-      "y": 441,
-      "escala": 0.979,
+      "x": 16244,
+      "y": 736,
+      "escala": 0.639,
       "peso": "pesado",
       "motivo": "de Amat a Madrid: la copia y lo que pide"
      },
      {
       "en": 124.4,
       "dura": 0.95,
-      "x": 16474,
-      "y": 441,
-      "escala": 0.979,
+      "x": 16751,
+      "y": 759,
+      "escala": 0.716,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CITA74, CONSEJO, RECREA6B"
      },
@@ -25386,7 +25384,7 @@
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
-      "alto": 177,
+      "alto": 194,
       "atenua": [
        [
         -1,
@@ -25407,7 +25405,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 219,
+      "alto": 234,
       "atenua": [
        [
         -1,
@@ -25544,7 +25542,7 @@
       "id": "V_REGALOS",
       "tipo": "ventana",
       "x": 13020,
-      "y": 1220,
+      "y": 1240,
       "ancho": 640,
       "en": -1,
       "pie": "REGALOS A LAS ALTAS AUTORIDADES",
@@ -25892,7 +25890,7 @@
       "filete": "#b3261e",
       "rot": 1.5,
       "ref": "Q, P. 76, N. 39",
-      "alto": 205,
+      "alto": 217,
       "atenua": [
        [
         -1,
@@ -25993,7 +25991,7 @@
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
-      "alto": 107,
+      "alto": 149,
       "atenua": [
        [
         -1,
@@ -26023,7 +26021,7 @@
       "id": "CRIOLLO",
       "tipo": "recorte",
       "x": 22010,
-      "y": 720,
+      "y": 740,
       "ancho": 190,
       "en": -1,
       "src": "compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-01.png",
@@ -26203,8 +26201,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5490,
-      "y": 569,
+      "x": 5090,
+      "y": 589,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -26213,7 +26211,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 94",
-      "alto": 156,
+      "alto": 199,
       "atenua": [
        [
         -1,
@@ -26501,7 +26499,7 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
       "ref": "Q, P. 70",
-      "alto": 191,
+      "alto": 239,
       "atenua": [
        [
         -1,
@@ -26701,7 +26699,7 @@
       "id": "GUAMAN",
       "tipo": "ficha",
       "x": 1750,
-      "y": 549,
+      "y": 509,
       "ancho": 400,
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -26713,7 +26711,7 @@
       "bando": "denuncio",
       "rot": -1.5,
       "ref": "Q, P. 77",
-      "alto": 241,
+      "alto": 297,
       "atenua": [
        [
         -1,
@@ -26832,8 +26830,8 @@
      {
       "id": "V_BOCA",
       "tipo": "ventana",
-      "x": 12462,
-      "y": 1660,
+      "x": 12342,
+      "y": 1560,
       "ancho": 640,
       "en": -1,
       "pie": "DE LA MINA AL ALMACÉN DEL REY",
@@ -26865,7 +26863,7 @@
       "id": "V_INGENIO",
       "tipo": "ventana",
       "x": 13182,
-      "y": 1660,
+      "y": 1680,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 1 Y 2 · MOLER Y MEZCLAR",
@@ -26929,7 +26927,7 @@
       "id": "V_FUNDICION",
       "tipo": "ventana",
       "x": 12462,
-      "y": 2110,
+      "y": 2030,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR",
@@ -26961,7 +26959,7 @@
       "id": "MINEROS",
       "tipo": "ficha",
       "x": 13182,
-      "y": 2010,
+      "y": 2050,
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
@@ -26971,7 +26969,7 @@
       "segun": "SEGÚN ULLOA",
       "rot": -1,
       "ref": "Q, P. 86",
-      "alto": 214,
+      "alto": 265,
       "atenua": [
        [
         -1,
@@ -26990,7 +26988,7 @@
       "texto": "COMPRAN EL AZOGUE DESVIADO",
       "tam": 28,
       "rot": 1.5,
-      "alto": 111,
+      "alto": 124,
       "atenua": [
        [
         -1,
@@ -27075,7 +27073,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 93",
-      "alto": 188,
+      "alto": 203,
       "atenua": [
        [
         -1,
@@ -27104,7 +27102,7 @@
       "id": "PURO5",
       "tipo": "recorte",
       "x": 14772,
-      "y": 2110,
+      "y": 2130,
       "ancho": 50,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -27134,7 +27132,7 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 122",
-      "alto": 189,
+      "alto": 206,
       "atenua": [
        [
         -1,
@@ -27192,7 +27190,7 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 122; P. 124",
-      "alto": 205,
+      "alto": 233,
       "atenua": [
        [
         2.91,
@@ -27277,7 +27275,7 @@
       "segun": "SEGÚN ULLOA",
       "rot": -1,
       "ref": "Q, P. 87 Y N. 64",
-      "alto": 241,
+      "alto": 265,
       "atenua": [
        [
         27.7,
@@ -27792,7 +27790,7 @@
       "filete": "#3E5C9E",
       "rot": 1,
       "ref": "Q, P. 90 Y N. 74",
-      "alto": 159,
+      "alto": 174,
       "atenua": [
        [
         121.67,
@@ -27829,7 +27827,7 @@
       "rot": -2,
       "atenua": [
        [
-        124.4,
+        131.26,
         165.1
        ]
       ]
@@ -27850,7 +27848,7 @@
       "ref": "Q, P. 90",
       "atenua": [
        [
-        124.4,
+        131.26,
         165.1
        ]
       ]
@@ -27867,7 +27865,7 @@
       "rot": 2,
       "atenua": [
        [
-        124.4,
+        131.26,
         165.1
        ]
       ]
@@ -27876,7 +27874,7 @@
       "id": "CONSEJO",
       "tipo": "ficha",
       "x": 16970,
-      "y": 490,
+      "y": 470,
       "ancho": 420,
       "en": 122.42,
       "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
@@ -27884,7 +27882,7 @@
       "sub": "Q, N. 74",
       "tam": 28,
       "rot": -1,
-      "alto": 186
+      "alto": 198
      },
      {
       "id": "COPIA",
@@ -27901,7 +27899,7 @@
       "id": "CITA74",
       "tipo": "tira",
       "x": 16970,
-      "y": 857,
+      "y": 877,
       "ancho": 560,
       "en": 125.32,
       "texto": [
@@ -28029,11 +28027,11 @@
      {
       "de": [
        21591,
-       752
+       756
       ],
       "a": [
        21891,
-       729
+       744
       ],
       "tipo": "cargo",
       "texto": "VENDE CARGOS",
@@ -28044,11 +28042,11 @@
      {
       "de": [
        22121,
-       729
+       746
       ],
       "a": [
        22431,
-       756
+       761
       ],
       "tipo": "dinero",
       "texto": "CORRUPTELA",
@@ -28058,18 +28056,19 @@
      },
      {
       "de": [
-       5686,
-       592
+       5286,
+       601
       ],
       "a": [
        6189,
-       651
+       659
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
       "en": -1,
       "lado": -1,
-      "foco": []
+      "foco": [],
+      "curva": 0.0
      },
      {
       "de": [
@@ -28093,8 +28092,8 @@
        883
       ],
       "a": [
-       433,
-       750
+       400,
+       774
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -28121,19 +28120,18 @@
      {
       "de": [
        13398,
-       2010
+       2036
       ],
       "a": [
        13628,
-       2010
+       2021
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.6,
-      "aleja": 30
+      "pos": 0.6
      },
      {
       "de": [
@@ -28266,11 +28264,11 @@
      {
       "de": [
        16294,
-       678
+       674
       ],
       "a": [
        16736,
-       555
+       541
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -28315,7 +28313,7 @@
       ],
       "a": [
        600,
-       542
+       518
       ],
       "en": -1
      }
@@ -29466,18 +29464,18 @@
      {
       "en": 8.63,
       "dura": 0.95,
-      "x": 17115,
-      "y": 584,
-      "escala": 0.778,
+      "x": 17070,
+      "y": 623,
+      "escala": 0.737,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: ARECHE, VISITADOR, CITA74"
      },
      {
       "en": 15.13,
       "dura": 0.95,
-      "x": 17241,
-      "y": 589,
-      "escala": 0.955,
+      "x": 17267,
+      "y": 524,
+      "escala": 0.852,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: COPIA, ARECHE, VISITADOR"
      },
@@ -29964,7 +29962,7 @@
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
-      "alto": 177,
+      "alto": 194,
       "atenua": [
        [
         -1,
@@ -29985,7 +29983,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 219,
+      "alto": 234,
       "atenua": [
        [
         -1,
@@ -30122,7 +30120,7 @@
       "id": "V_REGALOS",
       "tipo": "ventana",
       "x": 13020,
-      "y": 1220,
+      "y": 1240,
       "ancho": 640,
       "en": -1,
       "pie": "REGALOS A LAS ALTAS AUTORIDADES",
@@ -30470,7 +30468,7 @@
       "filete": "#b3261e",
       "rot": 1.5,
       "ref": "Q, P. 76, N. 39",
-      "alto": 205,
+      "alto": 217,
       "atenua": [
        [
         -1,
@@ -30571,7 +30569,7 @@
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
-      "alto": 107,
+      "alto": 149,
       "atenua": [
        [
         -1,
@@ -30601,7 +30599,7 @@
       "id": "CRIOLLO",
       "tipo": "recorte",
       "x": 22010,
-      "y": 720,
+      "y": 740,
       "ancho": 190,
       "en": -1,
       "src": "compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-01.png",
@@ -30781,8 +30779,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5490,
-      "y": 569,
+      "x": 5090,
+      "y": 589,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -30791,7 +30789,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 94",
-      "alto": 156,
+      "alto": 199,
       "atenua": [
        [
         -1,
@@ -31079,7 +31077,7 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
       "ref": "Q, P. 70",
-      "alto": 191,
+      "alto": 239,
       "atenua": [
        [
         -1,
@@ -31279,7 +31277,7 @@
       "id": "GUAMAN",
       "tipo": "ficha",
       "x": 1750,
-      "y": 549,
+      "y": 509,
       "ancho": 400,
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -31291,7 +31289,7 @@
       "bando": "denuncio",
       "rot": -1.5,
       "ref": "Q, P. 77",
-      "alto": 241,
+      "alto": 297,
       "atenua": [
        [
         -1,
@@ -31410,8 +31408,8 @@
      {
       "id": "V_BOCA",
       "tipo": "ventana",
-      "x": 12462,
-      "y": 1660,
+      "x": 12342,
+      "y": 1560,
       "ancho": 640,
       "en": -1,
       "pie": "DE LA MINA AL ALMACÉN DEL REY",
@@ -31443,7 +31441,7 @@
       "id": "V_INGENIO",
       "tipo": "ventana",
       "x": 13182,
-      "y": 1660,
+      "y": 1680,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 1 Y 2 · MOLER Y MEZCLAR",
@@ -31507,7 +31505,7 @@
       "id": "V_FUNDICION",
       "tipo": "ventana",
       "x": 12462,
-      "y": 2110,
+      "y": 2030,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR",
@@ -31539,7 +31537,7 @@
       "id": "MINEROS",
       "tipo": "ficha",
       "x": 13182,
-      "y": 2010,
+      "y": 2050,
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
@@ -31549,7 +31547,7 @@
       "segun": "SEGÚN ULLOA",
       "rot": -1,
       "ref": "Q, P. 86",
-      "alto": 214,
+      "alto": 265,
       "atenua": [
        [
         -1,
@@ -31568,7 +31566,7 @@
       "texto": "COMPRAN EL AZOGUE DESVIADO",
       "tam": 28,
       "rot": 1.5,
-      "alto": 111,
+      "alto": 124,
       "atenua": [
        [
         -1,
@@ -31653,7 +31651,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 93",
-      "alto": 188,
+      "alto": 203,
       "atenua": [
        [
         -1,
@@ -31682,7 +31680,7 @@
       "id": "PURO5",
       "tipo": "recorte",
       "x": 14772,
-      "y": 2110,
+      "y": 2130,
       "ancho": 50,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -31712,7 +31710,7 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 122",
-      "alto": 189,
+      "alto": 206,
       "atenua": [
        [
         -1,
@@ -31770,7 +31768,7 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 122; P. 124",
-      "alto": 205,
+      "alto": 233,
       "atenua": [
        [
         -1,
@@ -31833,7 +31831,7 @@
       "segun": "SEGÚN ULLOA",
       "rot": -1,
       "ref": "Q, P. 87 Y N. 64",
-      "alto": 241,
+      "alto": 265,
       "atenua": [
        [
         -1,
@@ -32109,7 +32107,7 @@
       "filete": "#3E5C9E",
       "rot": 1,
       "ref": "Q, P. 90 Y N. 74",
-      "alto": 159,
+      "alto": 174,
       "atenua": [
        [
         -1,
@@ -32197,7 +32195,7 @@
       "id": "CONSEJO",
       "tipo": "ficha",
       "x": 16970,
-      "y": 490,
+      "y": 470,
       "ancho": 420,
       "en": -1,
       "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
@@ -32205,7 +32203,7 @@
       "sub": "Q, N. 74",
       "tam": 28,
       "rot": -1,
-      "alto": 186,
+      "alto": 198,
       "atenua": [
        [
         0.0,
@@ -32241,7 +32239,7 @@
       "id": "CITA74",
       "tipo": "tira",
       "x": 16970,
-      "y": 857,
+      "y": 877,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -32344,7 +32342,7 @@
       "id": "VISITADOR",
       "tipo": "tira",
       "x": 17340,
-      "y": 330,
+      "y": 310,
       "ancho": 560,
       "en": 10.98,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
@@ -33124,11 +33122,11 @@
      {
       "de": [
        21591,
-       752
+       756
       ],
       "a": [
        21891,
-       729
+       744
       ],
       "tipo": "cargo",
       "texto": "VENDE CARGOS",
@@ -33139,11 +33137,11 @@
      {
       "de": [
        22121,
-       729
+       746
       ],
       "a": [
        22431,
-       756
+       761
       ],
       "tipo": "dinero",
       "texto": "CORRUPTELA",
@@ -33153,18 +33151,19 @@
      },
      {
       "de": [
-       5686,
-       592
+       5286,
+       601
       ],
       "a": [
        6189,
-       651
+       659
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
       "en": -1,
       "lado": -1,
-      "foco": []
+      "foco": [],
+      "curva": 0.0
      },
      {
       "de": [
@@ -33188,8 +33187,8 @@
        883
       ],
       "a": [
-       433,
-       750
+       400,
+       774
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -33216,19 +33215,18 @@
      {
       "de": [
        13398,
-       2010
+       2036
       ],
       "a": [
        13628,
-       2010
+       2021
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.6,
-      "aleja": 30
+      "pos": 0.6
      },
      {
       "de": [
@@ -33331,11 +33329,11 @@
      {
       "de": [
        16294,
-       678
+       674
       ],
       "a": [
        16736,
-       555
+       541
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -33370,7 +33368,7 @@
       ],
       "a": [
        600,
-       542
+       518
       ],
       "en": -1
      }
@@ -34986,7 +34984,7 @@
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
-      "alto": 177,
+      "alto": 194,
       "atenua": [
        [
         -1,
@@ -35007,7 +35005,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 219,
+      "alto": 234,
       "atenua": [
        [
         -1,
@@ -35144,7 +35142,7 @@
       "id": "V_REGALOS",
       "tipo": "ventana",
       "x": 13020,
-      "y": 1220,
+      "y": 1240,
       "ancho": 640,
       "en": -1,
       "pie": "REGALOS A LAS ALTAS AUTORIDADES",
@@ -35492,7 +35490,7 @@
       "filete": "#b3261e",
       "rot": 1.5,
       "ref": "Q, P. 76, N. 39",
-      "alto": 205,
+      "alto": 217,
       "atenua": [
        [
         -1,
@@ -35593,7 +35591,7 @@
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
-      "alto": 107,
+      "alto": 149,
       "atenua": [
        [
         -1,
@@ -35623,7 +35621,7 @@
       "id": "CRIOLLO",
       "tipo": "recorte",
       "x": 22010,
-      "y": 720,
+      "y": 740,
       "ancho": 190,
       "en": -1,
       "src": "compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-01.png",
@@ -35803,8 +35801,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5490,
-      "y": 569,
+      "x": 5090,
+      "y": 589,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -35813,7 +35811,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 94",
-      "alto": 156,
+      "alto": 199,
       "atenua": [
        [
         -1,
@@ -36101,7 +36099,7 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
       "ref": "Q, P. 70",
-      "alto": 191,
+      "alto": 239,
       "atenua": [
        [
         -1,
@@ -36301,7 +36299,7 @@
       "id": "GUAMAN",
       "tipo": "ficha",
       "x": 1750,
-      "y": 549,
+      "y": 509,
       "ancho": 400,
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -36313,7 +36311,7 @@
       "bando": "denuncio",
       "rot": -1.5,
       "ref": "Q, P. 77",
-      "alto": 241,
+      "alto": 297,
       "atenua": [
        [
         -1,
@@ -36432,8 +36430,8 @@
      {
       "id": "V_BOCA",
       "tipo": "ventana",
-      "x": 12462,
-      "y": 1660,
+      "x": 12342,
+      "y": 1560,
       "ancho": 640,
       "en": -1,
       "pie": "DE LA MINA AL ALMACÉN DEL REY",
@@ -36465,7 +36463,7 @@
       "id": "V_INGENIO",
       "tipo": "ventana",
       "x": 13182,
-      "y": 1660,
+      "y": 1680,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 1 Y 2 · MOLER Y MEZCLAR",
@@ -36529,7 +36527,7 @@
       "id": "V_FUNDICION",
       "tipo": "ventana",
       "x": 12462,
-      "y": 2110,
+      "y": 2030,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR",
@@ -36561,7 +36559,7 @@
       "id": "MINEROS",
       "tipo": "ficha",
       "x": 13182,
-      "y": 2010,
+      "y": 2050,
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
@@ -36571,7 +36569,7 @@
       "segun": "SEGÚN ULLOA",
       "rot": -1,
       "ref": "Q, P. 86",
-      "alto": 214,
+      "alto": 265,
       "atenua": [
        [
         -1,
@@ -36590,7 +36588,7 @@
       "texto": "COMPRAN EL AZOGUE DESVIADO",
       "tam": 28,
       "rot": 1.5,
-      "alto": 111,
+      "alto": 124,
       "atenua": [
        [
         -1,
@@ -36675,7 +36673,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 93",
-      "alto": 188,
+      "alto": 203,
       "atenua": [
        [
         -1,
@@ -36704,7 +36702,7 @@
       "id": "PURO5",
       "tipo": "recorte",
       "x": 14772,
-      "y": 2110,
+      "y": 2130,
       "ancho": 50,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -36734,7 +36732,7 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 122",
-      "alto": 189,
+      "alto": 206,
       "atenua": [
        [
         -1,
@@ -36792,7 +36790,7 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 122; P. 124",
-      "alto": 205,
+      "alto": 233,
       "atenua": [
        [
         -1,
@@ -36855,7 +36853,7 @@
       "segun": "SEGÚN ULLOA",
       "rot": -1,
       "ref": "Q, P. 87 Y N. 64",
-      "alto": 241,
+      "alto": 265,
       "atenua": [
        [
         -1,
@@ -37131,7 +37129,7 @@
       "filete": "#3E5C9E",
       "rot": 1,
       "ref": "Q, P. 90 Y N. 74",
-      "alto": 159,
+      "alto": 174,
       "atenua": [
        [
         -1,
@@ -37215,7 +37213,7 @@
       "id": "CONSEJO",
       "tipo": "ficha",
       "x": 16970,
-      "y": 490,
+      "y": 470,
       "ancho": 420,
       "en": -1,
       "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
@@ -37223,7 +37221,7 @@
       "sub": "Q, N. 74",
       "tam": 28,
       "rot": -1,
-      "alto": 186,
+      "alto": 198,
       "atenua": [
        [
         -1,
@@ -37255,7 +37253,7 @@
       "id": "CITA74",
       "tipo": "tira",
       "x": 16970,
-      "y": 857,
+      "y": 877,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -37350,7 +37348,7 @@
       "id": "VISITADOR",
       "tipo": "tira",
       "x": 17340,
-      "y": 330,
+      "y": 310,
       "ancho": 560,
       "en": -1,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
@@ -38136,7 +38134,7 @@
        "en": 87.9
       },
       "ref": "Q, P. 118, N. 142",
-      "alto": 336,
+      "alto": 382,
       "atenua": [
        [
         97.92,
@@ -38386,11 +38384,11 @@
      {
       "de": [
        21591,
-       752
+       756
       ],
       "a": [
        21891,
-       729
+       744
       ],
       "tipo": "cargo",
       "texto": "VENDE CARGOS",
@@ -38401,11 +38399,11 @@
      {
       "de": [
        22121,
-       729
+       746
       ],
       "a": [
        22431,
-       756
+       761
       ],
       "tipo": "dinero",
       "texto": "CORRUPTELA",
@@ -38415,18 +38413,19 @@
      },
      {
       "de": [
-       5686,
-       592
+       5286,
+       601
       ],
       "a": [
        6189,
-       651
+       659
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
       "en": -1,
       "lado": -1,
-      "foco": []
+      "foco": [],
+      "curva": 0.0
      },
      {
       "de": [
@@ -38450,8 +38449,8 @@
        883
       ],
       "a": [
-       433,
-       750
+       400,
+       774
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -38478,19 +38477,18 @@
      {
       "de": [
        13398,
-       2010
+       2036
       ],
       "a": [
        13628,
-       2010
+       2021
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.6,
-      "aleja": 30
+      "pos": 0.6
      },
      {
       "de": [
@@ -38593,11 +38591,11 @@
      {
       "de": [
        16294,
-       678
+       674
       ],
       "a": [
        16736,
-       555
+       541
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -38632,7 +38630,7 @@
       ],
       "a": [
        600,
-       542
+       518
       ],
       "en": -1
      }
@@ -41289,7 +41287,7 @@
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
-      "alto": 177,
+      "alto": 194,
       "atenua": [
        [
         0.05,
@@ -41310,7 +41308,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 219,
+      "alto": 234,
       "atenua": [
        [
         0.05,
@@ -41447,7 +41445,7 @@
       "id": "V_REGALOS",
       "tipo": "ventana",
       "x": 13020,
-      "y": 1220,
+      "y": 1240,
       "ancho": 640,
       "en": -1,
       "pie": "REGALOS A LAS ALTAS AUTORIDADES",
@@ -41795,7 +41793,7 @@
       "filete": "#b3261e",
       "rot": 1.5,
       "ref": "Q, P. 76, N. 39",
-      "alto": 205,
+      "alto": 217,
       "atenua": [
        [
         0.05,
@@ -41896,7 +41894,7 @@
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
-      "alto": 107,
+      "alto": 149,
       "atenua": [
        [
         0.05,
@@ -41926,7 +41924,7 @@
       "id": "CRIOLLO",
       "tipo": "recorte",
       "x": 22010,
-      "y": 720,
+      "y": 740,
       "ancho": 190,
       "en": -1,
       "src": "compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-01.png",
@@ -42106,8 +42104,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5490,
-      "y": 569,
+      "x": 5090,
+      "y": 589,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -42116,7 +42114,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 94",
-      "alto": 156,
+      "alto": 199,
       "atenua": [
        [
         0.05,
@@ -42404,7 +42402,7 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
       "ref": "Q, P. 70",
-      "alto": 191,
+      "alto": 239,
       "atenua": [
        [
         0.05,
@@ -42604,7 +42602,7 @@
       "id": "GUAMAN",
       "tipo": "ficha",
       "x": 1750,
-      "y": 549,
+      "y": 509,
       "ancho": 400,
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -42616,7 +42614,7 @@
       "bando": "denuncio",
       "rot": -1.5,
       "ref": "Q, P. 77",
-      "alto": 241,
+      "alto": 297,
       "atenua": [
        [
         0.05,
@@ -42735,8 +42733,8 @@
      {
       "id": "V_BOCA",
       "tipo": "ventana",
-      "x": 12462,
-      "y": 1660,
+      "x": 12342,
+      "y": 1560,
       "ancho": 640,
       "en": -1,
       "pie": "DE LA MINA AL ALMACÉN DEL REY",
@@ -42768,7 +42766,7 @@
       "id": "V_INGENIO",
       "tipo": "ventana",
       "x": 13182,
-      "y": 1660,
+      "y": 1680,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 1 Y 2 · MOLER Y MEZCLAR",
@@ -42832,7 +42830,7 @@
       "id": "V_FUNDICION",
       "tipo": "ventana",
       "x": 12462,
-      "y": 2110,
+      "y": 2030,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR",
@@ -42864,7 +42862,7 @@
       "id": "MINEROS",
       "tipo": "ficha",
       "x": 13182,
-      "y": 2010,
+      "y": 2050,
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
@@ -42874,7 +42872,7 @@
       "segun": "SEGÚN ULLOA",
       "rot": -1,
       "ref": "Q, P. 86",
-      "alto": 214,
+      "alto": 265,
       "atenua": [
        [
         0.05,
@@ -42893,7 +42891,7 @@
       "texto": "COMPRAN EL AZOGUE DESVIADO",
       "tam": 28,
       "rot": 1.5,
-      "alto": 111,
+      "alto": 124,
       "atenua": [
        [
         0.05,
@@ -42978,7 +42976,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 93",
-      "alto": 188,
+      "alto": 203,
       "atenua": [
        [
         0.05,
@@ -43007,7 +43005,7 @@
       "id": "PURO5",
       "tipo": "recorte",
       "x": 14772,
-      "y": 2110,
+      "y": 2130,
       "ancho": 50,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -43037,7 +43035,7 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 122",
-      "alto": 189,
+      "alto": 206,
       "atenua": [
        [
         0.05,
@@ -43095,7 +43093,7 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 122; P. 124",
-      "alto": 205,
+      "alto": 233,
       "atenua": [
        [
         0.05,
@@ -43158,7 +43156,7 @@
       "segun": "SEGÚN ULLOA",
       "rot": -1,
       "ref": "Q, P. 87 Y N. 64",
-      "alto": 241,
+      "alto": 265,
       "atenua": [
        [
         0.05,
@@ -43434,7 +43432,7 @@
       "filete": "#3E5C9E",
       "rot": 1,
       "ref": "Q, P. 90 Y N. 74",
-      "alto": 159,
+      "alto": 174,
       "atenua": [
        [
         0.05,
@@ -43518,7 +43516,7 @@
       "id": "CONSEJO",
       "tipo": "ficha",
       "x": 16970,
-      "y": 490,
+      "y": 470,
       "ancho": 420,
       "en": -1,
       "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
@@ -43526,7 +43524,7 @@
       "sub": "Q, N. 74",
       "tam": 28,
       "rot": -1,
-      "alto": 186,
+      "alto": 198,
       "atenua": [
        [
         0.05,
@@ -43558,7 +43556,7 @@
       "id": "CITA74",
       "tipo": "tira",
       "x": 16970,
-      "y": 857,
+      "y": 877,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -43653,7 +43651,7 @@
       "id": "VISITADOR",
       "tipo": "tira",
       "x": 17340,
-      "y": 330,
+      "y": 310,
       "ancho": 560,
       "en": -1,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
@@ -44290,7 +44288,7 @@
        "en": -1
       },
       "ref": "Q, P. 118, N. 142",
-      "alto": 336,
+      "alto": 382,
       "atenua": [
        [
         0.05,
@@ -45330,11 +45328,11 @@
      {
       "de": [
        21591,
-       752
+       756
       ],
       "a": [
        21891,
-       729
+       744
       ],
       "tipo": "cargo",
       "texto": "VENDE CARGOS",
@@ -45345,11 +45343,11 @@
      {
       "de": [
        22121,
-       729
+       746
       ],
       "a": [
        22431,
-       756
+       761
       ],
       "tipo": "dinero",
       "texto": "CORRUPTELA",
@@ -45359,18 +45357,19 @@
      },
      {
       "de": [
-       5686,
-       592
+       5286,
+       601
       ],
       "a": [
        6189,
-       651
+       659
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
       "en": -1,
       "lado": -1,
-      "foco": []
+      "foco": [],
+      "curva": 0.0
      },
      {
       "de": [
@@ -45394,8 +45393,8 @@
        883
       ],
       "a": [
-       433,
-       750
+       400,
+       774
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -45422,19 +45421,18 @@
      {
       "de": [
        13398,
-       2010
+       2036
       ],
       "a": [
        13628,
-       2010
+       2021
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.6,
-      "aleja": 30
+      "pos": 0.6
      },
      {
       "de": [
@@ -45537,11 +45535,11 @@
      {
       "de": [
        16294,
-       678
+       674
       ],
       "a": [
        16736,
-       555
+       541
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -45576,7 +45574,7 @@
       ],
       "a": [
        600,
-       542
+       518
       ],
       "en": -1
      }
@@ -46633,7 +46631,7 @@
       "en": 34.17,
       "dura": 0.95,
       "x": 24465,
-      "y": 1424,
+      "y": 1444,
       "escala": 1.3,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: CASTELL10, AMAT10, TRES10"
@@ -46650,25 +46648,25 @@
      {
       "en": 41.15,
       "dura": 0.95,
-      "x": 24380,
-      "y": 1079,
-      "escala": 0.885,
+      "x": 24385,
+      "y": 1077,
+      "escala": 0.88,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: GOLPE, CASTELL10, AMAT10"
      },
      {
       "en": 46.55,
       "dura": 0.95,
-      "x": 24208,
-      "y": 1008,
-      "escala": 0.715,
+      "x": 23170,
+      "y": 1155,
+      "escala": 1.04,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: CAUSA, LASERNA, GOLPE"
+      "motivo": "va a lo que nombra la voz: CAUSA, LASERNA"
      },
      {
       "en": 57.35,
       "dura": 0.95,
-      "x": 23949,
+      "x": 23948,
       "y": 917,
       "escala": 0.914,
       "peso": "pesado",
@@ -46695,18 +46693,18 @@
      {
       "en": 90.38,
       "dura": 1.3,
-      "x": 25230,
-      "y": 653,
-      "escala": 0.988,
+      "x": 25330,
+      "y": 900,
+      "escala": 1.118,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_LONDRES, BONO, DOSVECES"
      },
      {
       "en": 100.13,
       "dura": 0.95,
-      "x": 25640,
-      "y": 994,
-      "escala": 1.3,
+      "x": 25335,
+      "y": 934,
+      "escala": 1.118,
       "peso": "pesado",
       "motivo": "va a lo que nombra la voz: HERENCIA, DOSVECES"
      },
@@ -46723,7 +46721,7 @@
       "en": 134.61,
       "dura": 0.5,
       "x": 24595,
-      "y": 1480,
+      "y": 1560,
       "escala": 0.885,
       "peso": "solemne",
       "motivo": "vuelve de la foto al corcho, a lo que se clava: V_PLAYA2, AMAT10, TRES10"
@@ -47231,7 +47229,7 @@
       "texto": "ALFONSO W. QUIROZ · HISTORIADOR · 2013",
       "tam": 28,
       "rot": -1,
-      "alto": 177,
+      "alto": 194,
       "atenua": [
        [
         -1,
@@ -47252,7 +47250,7 @@
       "tam": 34,
       "filete": "#b3261e",
       "rot": -1.5,
-      "alto": 219,
+      "alto": 234,
       "atenua": [
        [
         -1,
@@ -47389,7 +47387,7 @@
       "id": "V_REGALOS",
       "tipo": "ventana",
       "x": 13020,
-      "y": 1220,
+      "y": 1240,
       "ancho": 640,
       "en": -1,
       "pie": "REGALOS A LAS ALTAS AUTORIDADES",
@@ -47737,7 +47735,7 @@
       "filete": "#b3261e",
       "rot": 1.5,
       "ref": "Q, P. 76, N. 39",
-      "alto": 205,
+      "alto": 217,
       "atenua": [
        [
         -1,
@@ -47838,7 +47836,7 @@
       "tam": 28,
       "refTam": 20,
       "ref": "Q, P. 122",
-      "alto": 107,
+      "alto": 149,
       "atenua": [
        [
         -1,
@@ -47868,7 +47866,7 @@
       "id": "CRIOLLO",
       "tipo": "recorte",
       "x": 22010,
-      "y": 720,
+      "y": 740,
       "ancho": 190,
       "en": -1,
       "src": "compartido/imagenes/expediente/figuras/v7/criollo-a-juez/criollo-a-juez-01.png",
@@ -48048,8 +48046,8 @@
      {
       "id": "SOCIOS",
       "tipo": "ficha",
-      "x": 5490,
-      "y": 569,
+      "x": 5090,
+      "y": 589,
       "ancho": 360,
       "en": -1,
       "titulo": "SUS SOCIOS",
@@ -48058,7 +48056,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 94",
-      "alto": 156,
+      "alto": 199,
       "atenua": [
        [
         -1,
@@ -48346,7 +48344,7 @@
       "segun": "SEGÚN ULLOA Y JUAN",
       "rot": -1.5,
       "ref": "Q, P. 70",
-      "alto": 191,
+      "alto": 239,
       "atenua": [
        [
         -1,
@@ -48546,7 +48544,7 @@
       "id": "GUAMAN",
       "tipo": "ficha",
       "x": 1750,
-      "y": 549,
+      "y": 509,
       "ancho": 400,
       "en": -1,
       "titulo": "GUAMÁN POMA DE AYALA",
@@ -48558,7 +48556,7 @@
       "bando": "denuncio",
       "rot": -1.5,
       "ref": "Q, P. 77",
-      "alto": 241,
+      "alto": 297,
       "atenua": [
        [
         -1,
@@ -48677,8 +48675,8 @@
      {
       "id": "V_BOCA",
       "tipo": "ventana",
-      "x": 12462,
-      "y": 1660,
+      "x": 12342,
+      "y": 1560,
       "ancho": 640,
       "en": -1,
       "pie": "DE LA MINA AL ALMACÉN DEL REY",
@@ -48710,7 +48708,7 @@
       "id": "V_INGENIO",
       "tipo": "ventana",
       "x": 13182,
-      "y": 1660,
+      "y": 1680,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 1 Y 2 · MOLER Y MEZCLAR",
@@ -48774,7 +48772,7 @@
       "id": "V_FUNDICION",
       "tipo": "ventana",
       "x": 12462,
-      "y": 2110,
+      "y": 2030,
       "ancho": 640,
       "en": -1,
       "pie": "PASOS 5 Y 6 · FUNDIR, QUINTAR Y SELLAR",
@@ -48806,7 +48804,7 @@
       "id": "MINEROS",
       "tipo": "ficha",
       "x": 13182,
-      "y": 2010,
+      "y": 2050,
       "ancho": 400,
       "en": -1,
       "titulo": "MINEROS DE AZOGUE",
@@ -48816,7 +48814,7 @@
       "segun": "SEGÚN ULLOA",
       "rot": -1,
       "ref": "Q, P. 86",
-      "alto": 214,
+      "alto": 265,
       "atenua": [
        [
         -1,
@@ -48835,7 +48833,7 @@
       "texto": "COMPRAN EL AZOGUE DESVIADO",
       "tam": 28,
       "rot": 1.5,
-      "alto": 111,
+      "alto": 124,
       "atenua": [
        [
         -1,
@@ -48920,7 +48918,7 @@
       "bando": "investigado",
       "rot": 1,
       "ref": "Q, P. 93",
-      "alto": 188,
+      "alto": 203,
       "atenua": [
        [
         -1,
@@ -48949,7 +48947,7 @@
       "id": "PURO5",
       "tipo": "recorte",
       "x": 14772,
-      "y": 2110,
+      "y": 2130,
       "ancho": 50,
       "en": -1,
       "src": "compartido/imagenes/expediente/utileria/puro.png",
@@ -48979,7 +48977,7 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 122",
-      "alto": 189,
+      "alto": 206,
       "atenua": [
        [
         -1,
@@ -49037,7 +49035,7 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 122; P. 124",
-      "alto": 205,
+      "alto": 233,
       "atenua": [
        [
         -1,
@@ -49100,7 +49098,7 @@
       "segun": "SEGÚN ULLOA",
       "rot": -1,
       "ref": "Q, P. 87 Y N. 64",
-      "alto": 241,
+      "alto": 265,
       "atenua": [
        [
         -1,
@@ -49376,7 +49374,7 @@
       "filete": "#3E5C9E",
       "rot": 1,
       "ref": "Q, P. 90 Y N. 74",
-      "alto": 159,
+      "alto": 174,
       "atenua": [
        [
         -1,
@@ -49460,7 +49458,7 @@
       "id": "CONSEJO",
       "tipo": "ficha",
       "x": 16970,
-      "y": 490,
+      "y": 470,
       "ancho": 420,
       "en": -1,
       "titulo": "AMAT AL CONSEJO · LIMA, 3 DE MARZO DE 1765",
@@ -49468,7 +49466,7 @@
       "sub": "Q, N. 74",
       "tam": 28,
       "rot": -1,
-      "alto": 186,
+      "alto": 198,
       "atenua": [
        [
         -1,
@@ -49500,7 +49498,7 @@
       "id": "CITA74",
       "tipo": "tira",
       "x": 16970,
-      "y": 857,
+      "y": 877,
       "ancho": 560,
       "en": -1,
       "texto": [
@@ -49595,7 +49593,7 @@
       "id": "VISITADOR",
       "tipo": "tira",
       "x": 17340,
-      "y": 330,
+      "y": 310,
       "ancho": 560,
       "en": -1,
       "texto": "VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES",
@@ -50232,7 +50230,7 @@
        "en": -1
       },
       "ref": "Q, P. 118, N. 142",
-      "alto": 336,
+      "alto": 382,
       "atenua": [
        [
         -1,
@@ -50514,7 +50512,7 @@
       "tam": 28,
       "rot": 1.5,
       "ref": "Q, P. 121, N. 150",
-      "alto": 133,
+      "alto": 143,
       "atenua": [
        [
         29.95,
@@ -50542,7 +50540,7 @@
         41.15
        ],
        [
-        57.35,
+        46.55,
         136.23
        ]
       ]
@@ -50551,7 +50549,7 @@
       "id": "T300",
       "tipo": "ficha",
       "x": 24760,
-      "y": 870,
+      "y": 890,
       "ancho": 400,
       "en": 19.91,
       "titulo": "300 000 PESOS",
@@ -50561,14 +50559,14 @@
       "filete": "#b3261e",
       "rot": -1,
       "ref": "Q, P. 121, N. 150",
-      "alto": 220,
+      "alto": 269,
       "atenua": [
        [
         29.95,
         41.15
        ],
        [
-        57.35,
+        46.55,
         136.23
        ]
       ]
@@ -50651,10 +50649,6 @@
       "atenua": [
        [
         41.15,
-        46.55
-       ],
-       [
-        57.35,
         134.61
        ]
       ]
@@ -50693,8 +50687,8 @@
      {
       "id": "GOLPE",
       "tipo": "tira",
-      "x": 24533,
-      "y": 1060,
+      "x": 24753,
+      "y": 1100,
       "ancho": 560,
       "en": 41.9,
       "texto": [
@@ -51014,7 +51008,7 @@
       "id": "DOSVECES",
       "tipo": "tira",
       "x": 25200,
-      "y": 1060,
+      "y": 960,
       "ancho": 380,
       "en": 94.16,
       "texto": "DOS PRÉSTAMOS EN LONDRES",
@@ -51031,7 +51025,7 @@
      {
       "id": "HERENCIA",
       "tipo": "tira",
-      "x": 25200,
+      "x": 25240,
       "y": 1220,
       "ancho": 380,
       "en": 100.88,
@@ -51263,7 +51257,7 @@
       "tam": 34,
       "filete": "#c2a878",
       "rot": -1,
-      "alto": 211
+      "alto": 223
      }
     ],
     "memoria": {
@@ -51320,11 +51314,11 @@
      {
       "de": [
        21591,
-       752
+       756
       ],
       "a": [
        21891,
-       729
+       744
       ],
       "tipo": "cargo",
       "texto": "VENDE CARGOS",
@@ -51335,11 +51329,11 @@
      {
       "de": [
        22121,
-       729
+       746
       ],
       "a": [
        22431,
-       756
+       761
       ],
       "tipo": "dinero",
       "texto": "CORRUPTELA",
@@ -51349,18 +51343,19 @@
      },
      {
       "de": [
-       5686,
-       592
+       5286,
+       601
       ],
       "a": [
        6189,
-       651
+       659
       ],
       "tipo": "dinero",
       "texto": "25 % DE UNOS 3 MILLONES",
       "en": -1,
       "lado": -1,
-      "foco": []
+      "foco": [],
+      "curva": 0.0
      },
      {
       "de": [
@@ -51384,8 +51379,8 @@
        883
       ],
       "a": [
-       433,
-       750
+       400,
+       774
       ],
       "tipo": "favor",
       "texto": "COMPLICIDAD",
@@ -51412,19 +51407,18 @@
      {
       "de": [
        13398,
-       2010
+       2036
       ],
       "a": [
        13628,
-       2010
+       2021
       ],
       "tipo": "flujo",
       "texto": "AZOGUE DESVIADO",
       "en": -1,
       "lado": 1,
       "foco": [],
-      "pos": 0.6,
-      "aleja": 30
+      "pos": 0.6
      },
      {
       "de": [
@@ -51527,11 +51521,11 @@
      {
       "de": [
        16294,
-       678
+       674
       ],
       "a": [
        16736,
-       555
+       541
       ],
       "tipo": "flujo",
       "texto": "COPIA A MADRID",
@@ -51608,7 +51602,7 @@
       ],
       "a": [
        600,
-       542
+       518
       ],
       "en": -1
      }

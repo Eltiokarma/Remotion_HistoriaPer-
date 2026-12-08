@@ -200,8 +200,10 @@ const Dibuja: React.FC<{ p: Pz; t: number; fps: number; mesa: (m: NonNullable<Pz
       <div style={{ width: p.ancho }}>
         <Cabecera bando={p.bando} segun={p.segun} tam={p.tam} />
         <div style={{ position: 'relative', background: PAPEL, color: TINTA, padding: `${p.tam * 0.4}px ${p.tam * 0.5}px ${p.tam * 0.34 + refTam(tamRef(p)) * REF.renglon * renglonesRef(p.ref)}px`, boxShadow: 'inset 0 0 0 1px rgba(0,0,0,.14)', borderLeft: p.filete ? `${p.tam * 0.24}px solid ${p.filete}` : undefined }}>
-          {p.titulo ? <div style={{ fontFamily: fuente.imprenta, fontSize: p.tam * 1.12, lineHeight: 1.04, letterSpacing: '0.03em' }}><ConCifras texto={p.titulo} /></div> : null}
-          {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: p.tam * 0.78, lineHeight: 1.2, marginTop: i === 0 && p.titulo ? p.tam * 0.2 : 0 }}>{l}</div>)}
+          {/* tres niveles (auditoría tipográfica 2026-12-08): título tam·1,2; cuerpo y sub al nivel 3, los separan familia y color.
+              Antes el cuerpo (tam·0,78 = 21,8) quedaba bajo su propio sub (26): la jerarquía al revés. */}
+          {p.titulo ? <div style={{ fontFamily: fuente.imprenta, fontSize: p.tam * 1.2, lineHeight: 1.04, letterSpacing: '0.03em' }}><ConCifras texto={p.titulo} /></div> : null}
+          {lineas(p.texto).map((l, i) => <div key={i} style={{ fontFamily: fuente.maquina, fontSize: subDe(p.tam, 0.93), lineHeight: 1.2, marginTop: i === 0 && p.titulo ? p.tam * 0.2 : 0 }}>{l}</div>)}
           {p.sub ? <div style={{ fontFamily: fuente.mono, fontWeight: 600, fontSize: subDe(p.tam, 0.56), lineHeight: 1.2, color: OCRE_OSCURO, letterSpacing: '0.02em', marginTop: p.tam * 0.16 }}>{p.sub}</div> : null}
           {p.ref ? <Referencia texto={p.ref} tam={tamRef(p)} derecha={p.tam * 0.5} abajo={p.tam * 0.2} /> : null}
         </div>

@@ -228,10 +228,11 @@ def alto_ficha(p):
     if p.get("bando") or p.get("segun"):
         h += tam * 0.6 * 1.15 + tam * 0.34
     if p.get("titulo"):
-        h += len(envuelve(p["titulo"], "imprenta", tam * 1.12, disp, 0.03)) * tam * 1.12 * 1.04 + tam * 0.2
+        h += len(envuelve(p["titulo"], "imprenta", tam * 1.2, disp, 0.03)) * tam * 1.2 * 1.04 + tam * 0.2
     for l in _lineas(p.get("texto")):
         if l:
-            h += len(envuelve(l, "maquina", tam * 0.78, disp)) * tam * 0.78 * 1.2
+            cu = sub_de(tam, 0.93)      # el cuerpo, al nivel 3 (Riel/Escena.tsx; auditoría tipográfica 2026-12-08)
+            h += len(envuelve(l, "maquina", cu, disp)) * cu * 1.2
     if p.get("sub"):
         ss = sub_de(tam, 0.56)
         h += len(envuelve(p["sub"], "mono", ss, disp, 0.02)) * ss * 1.2 + tam * 0.16
