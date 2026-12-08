@@ -916,9 +916,13 @@ S.beats.update({"sil_desde": round(fper + 0.1, 2), "sil_hasta": round(madrid - 0
 # ── v6 (guion-v6.md; nota de Gerson al A6, 10:45): después del silencio, cuatro tiempos, cada uno anclado a su frase ──
 # 1. la orden de Madrid: a Amat le ordenan no interferir con la partida de Ulloa (Q, p. 90)
 S.hito("h-orden-madrid-1764", "Madrid ya había aceptado relevar a Ulloa")
-S.pz("ORDEN", "recorte", 1764, 150, YB + 40, 150, "Madrid ya había aceptado relevar a Ulloa", desfase=0.3, src=H8 + "orden-real-sello.png", z=120, rot=-3)
-S.pz("ORDEN_T", "tira", 1764, 470, YB + 60, 500, "no interferir con su partida", texto=["MADRID, JULIO DE 1764: ULLOA PASA A CUBA", "AL VIRREY: NO INTERFERIR CON SU PARTIDA"], sub="Q, P. 90", tam=26)
-S.plano(madrid + 0.2, ["AMAT", "ORDEN", "ORDEN_T"], emax=1.1, dura=1.2, motivo="«Madrid ya había aceptado relevar a Ulloa»: la orden llega a Amat")
+S.pz("ORDEN", "recorte", 1764, 150, YB + 40, 150, "Madrid ya había aceptado relevar a Ulloa", desfase=0.3, src=H8 + "orden-real-sello.png", z=120, rot=-3, cam=False)
+S.pz("ORDEN_T", "tira", 1764, 470, YB + 60, 500, "no interferir con su partida", texto=["MADRID, JULIO DE 1764: ULLOA PASA A CUBA", "AL VIRREY: NO INTERFERIR CON SU PARTIDA"], sub="Q, P. 90", tam=26, cam=False)
+# auditoría de dirección del piso (2026-12-08): el plano quedaba a 0,77 (la tira está abajo y con la cinta no pasa de 0,82) y, 5 s después, una
+# toma automática a 0,79 sumaba RECREA6 y PREMIO6: ORDEN_T a 22 px. Un solo movimiento después del silencio, sin la cinta y a 1,0: Amat, el
+# pliego con su sello y lo que ordena Madrid; quieta hasta Panamá. La mitad derecha queda de aire hacia donde entra la carta. `arriba=90`:
+# la etiqueta del hito de 1764 queda fuera de cuadro, sobre el riel de cuadro
+toma_lectura(S, madrid + 0.2, ["ORDEN_T", "ORDEN", "AMAT"], cinta=False, arriba=90, dura=1.2, motivo="«Madrid ya había aceptado relevar a Ulloa»: la orden llega a Amat")
 # 2. la carta: de Panamá al propio Amat, a la cara (no a un juez ni al rey)
 S.hito("h-carta-panama-1764", "desde Panamá, le escribió")
 S.pz("PANAMA", "ficha", 1764, 860, YP + 60, 420, "una última carta", desfase=0.3, titulo="PANAMÁ · 5 DE DICIEMBRE DE 1764", texto="ÚLTIMA CARTA DE ULLOA, YA FUERA DEL PERÚ", sub="Q, P. 90 Y N. 74", tam=26, filete="#3E5C9E", rot=1)
