@@ -2,7 +2,7 @@
 
 <!-- GENERADO por roadmap/generar.mjs a partir de roadmap/roadmap.json. No editar a mano: editar el JSON y regenerar. -->
 
-Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
+Actualizado: **2026-12-08**. Fuente única: [`roadmap/roadmap.json`](roadmap/roadmap.json). Para cambiar algo, se edita el JSON y se corre `node roadmap/generar.mjs` (la CI comprueba que este archivo coincida).
 
 - Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.
 - Tiempo humano y tokens: null = desconocido (no medido). No se estiman.
@@ -12,7 +12,7 @@ Actualizado: **2026-12-06**. Fuente única: [`roadmap/roadmap.json`](roadmap/roa
 
 ## Resumen
 
-✅ hecho: **116** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
+✅ hecho: **117** · 🔄 en curso: **15** · ⏳ pendiente: **7** · 💡 propuesto: **11** · ⛔ bloqueado: **5** · ✖️ descartado: **1**
 
 **Bloqueos y condiciones abiertas**
 
@@ -113,6 +113,7 @@ gantt
   Ep. 1, 0 36–1 02 auditoría de la cuenta del interino y propuesta con su proporción verdadera :done, e1pep1auditoriacuenta, 2026-12-07, 1d
   Ep. 1, ESC 9 (17 30–19 20) auditoría de «la cuenta de la colonia» y propuesta «dos varas de medir» :done, e1qep1auditoriacuentas09, 2026-12-07, 1d
   Ep. 1, ESC 9 «dos varas de medir» integrada en el episodio :done, e1rep1integraciondosvaras, 2026-12-08, 1d
+  Ep. 1, 10 55–21 35 (s06–s10) auditoría tipográfica con el skill tipográfico :done, e1tipografiamitad2, 2026-12-08, 1d
   section Episodio 0·3 · La deuda defraudada
   Animatic de la escena 3 del 0·3 sobre la voz real versiones A–D, auditoría E1–E6 y la F (presentación de personajes y un papel por dueño), en revisión de Gerson :done, e2animatics03, 2026-11-20, 2d
   Tres papeles distintos para la escena 3 del 0·3 (carta de Elías, oficio del gobierno, recibo de Novoa), pedidos a ChatGPT :done, e2folioss03, 2026-11-21, 1d
@@ -706,6 +707,12 @@ Tiempo: **H** = humano (min), **A** = ejecución del agente (ventana de reloj), 
   - Prevista: — · Real: 2026-12-08
   - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
   - Evidencia: [graficos/DosVaras.tsx](historia/src/components/graficos/DosVaras.tsx) · [005-la-plata-y-el-mercurio/integracion_s09_antes_ahora.jpg](historia/videos/005-la-plata-y-el-mercurio/integracion_s09_antes_ahora.jpg) · [005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md)
+- [x] **Ep. 1, 10:55–21:35 (s06–s10): auditoría tipográfica con el skill tipográfico** `e1-tipografia-mitad2` — ✅ hecho
+  - Entregable: Informe con 13 hallazgos sistémicos (con diff sugerido) y 12 puntuales por minuto, contraste medido y hoja de contactos de los casos peores. Graves: la fuente de 12 hitos sale «Quiroz p» sin página (riel_motor.py:74), el título de tramo del riel pierde la tilde de las mayúsculas (Linea.tsx:259) y un rótulo de flecha tapa una tira en 11:30. No toca el episodio ni src/: decide Karma. La otra mitad la audita una sesión gemela.
+  - Depende de: `e1r-ep1-integracion-dos-varas`
+  - Prevista: — · Real: 2026-12-08
+  - Tiempo: H ¿? · A ¿? · R ¿? · tokens ¿?
+  - Evidencia: [005-la-plata-y-el-mercurio/auditoria_tipografia_mitad2_2026-12-08.md](historia/videos/005-la-plata-y-el-mercurio/auditoria_tipografia_mitad2_2026-12-08.md) · [005-la-plata-y-el-mercurio/auditoria_tipografia_mitad2_casos.jpg](historia/videos/005-la-plata-y-el-mercurio/auditoria_tipografia_mitad2_casos.jpg)
 
 ### Episodio 0·3 · La deuda defraudada
 

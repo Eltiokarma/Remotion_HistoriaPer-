@@ -1,6 +1,6 @@
 {
   "titulo": "Roadmap del laboratorio y la base de producción",
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-08",
   "notas": [
     "Fechas `prevista` con origen «propuesta» las propuso el agente y esperan que Gerson las confirme; no son compromisos.",
     "Tiempo humano y tokens: null = desconocido (no medido). No se estiman.",
@@ -4174,6 +4174,32 @@
         "historia/src/components/graficos/DosVaras.tsx",
         "historia/videos/005-la-plata-y-el-mercurio/integracion_s09_antes_ahora.jpg",
         "historia/videos/005-la-plata-y-el-mercurio/auditoria_cuenta_s09_2026-12-07.md"
+      ],
+      "tiempo": {
+        "humano_min": null,
+        "agente": null,
+        "render_s": null,
+        "maquina": "contenedor"
+      }
+    },
+    {
+      "id": "e1-tipografia-mitad2",
+      "fase": "e1",
+      "titulo": "Ep. 1, 10:55–21:35 (s06–s10): auditoría tipográfica con el skill tipográfico",
+      "entregable": "Informe con 13 hallazgos sistémicos (con diff sugerido) y 12 puntuales por minuto, contraste medido y hoja de contactos de los casos peores. Graves: la fuente de 12 hitos sale «Quiroz p» sin página (riel_motor.py:74), el título de tramo del riel pierde la tilde de las mayúsculas (Linea.tsx:259) y un rótulo de flecha tapa una tira en 11:30. No toca el episodio ni src/: decide Karma. La otra mitad la audita una sesión gemela.",
+      "estado": "hecho",
+      "depende_de": [
+        "e1r-ep1-integracion-dos-varas"
+      ],
+      "prevista": null,
+      "real": {
+        "inicio": "2026-12-08",
+        "fin": "2026-12-08"
+      },
+      "bloqueo": null,
+      "evidencia": [
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_tipografia_mitad2_2026-12-08.md",
+        "historia/videos/005-la-plata-y-el-mercurio/auditoria_tipografia_mitad2_casos.jpg"
       ],
       "tiempo": {
         "humano_min": null,
