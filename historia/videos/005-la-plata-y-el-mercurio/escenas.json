@@ -29533,13 +29533,13 @@
     },
     "tomas": [
      {
-      "en": 8.63,
+      "en": 8.53,
       "dura": 0.95,
-      "x": 17115,
-      "y": 584,
-      "escala": 0.778,
+      "x": 17534,
+      "y": 430,
+      "escala": 1.0,
       "peso": "pesado",
-      "motivo": "va a lo que nombra la voz: ARECHE, VISITADOR, CITA74"
+      "motivo": "«José Antonio de Areche, un visitador»: el personaje nuevo y lo que es"
      },
      {
       "en": 15.13,
@@ -29627,7 +29627,7 @@
      "ano": 1764,
      "mueve": [
       {
-       "en": 8.63,
+       "en": 8.53,
        "dura": 0.95,
        "ano": 1777,
        "peso": "pesado"
@@ -32045,7 +32045,7 @@
       ],
       "atenua": [
        [
-        8.63,
+        8.53,
         102.83
        ]
       ]
@@ -32198,7 +32198,7 @@
       "atenua": [
        [
         -1,
-        8.63
+        8.53
        ],
        [
         21.51,
@@ -32323,10 +32323,6 @@
       "atenua": [
        [
         0.0,
-        8.63
-       ],
-       [
-        15.13,
         102.83
        ]
       ]
@@ -32346,7 +32342,7 @@
       "ref": "Q, P. 90",
       "atenua": [
        [
-        8.63,
+        8.53,
         102.83
        ]
       ]
@@ -32370,10 +32366,6 @@
       "atenua": [
        [
         0.0,
-        8.63
-       ],
-       [
-        15.13,
         102.83
        ]
       ]

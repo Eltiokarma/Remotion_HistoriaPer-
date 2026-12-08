@@ -975,9 +975,12 @@ A = S.A
 CORR = JUEZR        # no hay medallón propio del corregidor: va la silueta con vara (la vara era la insignia del corregidor)
 S.hito("h-amat-deja-1776")   # v6.3: cierra la barra de Amat; la voz y el riel dicen solo el año
 S.hito("h-areche-1777", "Desde mil setecientos setenta y siete", barra=1.0)
-silueta(S, "ARECHE", "areche", 1777, -40, YP, "José Antonio de Areche", "ARECHE · VISITADOR", "denuncio", w=200, rot=-1.5)
+silueta(S, "ARECHE", "areche", 1777, -40, YP, "José Antonio de Areche", "ARECHE · VISITADOR", "denuncio", w=200, rot=-1.5, cam=False)
 S.expresion("ARECHE", "avanza-informe")     # tanda 3 (§25.1): llega con el informe; se va impopular, abajo
-S.pz("VISITADOR", "tira", 1777, -480, YP - 20, 560, "un visitador", texto="VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES", sub="Q, P. 110", tam=26)
+S.pz("VISITADOR", "tira", 1777, -480, YP - 20, 560, "un visitador", texto="VISITADOR = ENVIADO DEL REY CON AMPLIOS PODERES", sub="Q, P. 110", tam=26, cam=False)
+# auditoría de dirección del piso (2026-12-08): la toma automática sumaba CITA74 y abría a 0,78 sobre toda la hoja de Amat (15 piezas):
+# VISITADOR a 22 px, leída como parte de esa hoja. Personaje nuevo y sección nueva: Areche y qué es un visitador, con la cinta, a 1,0
+toma_lectura(S, A("José Antonio de Areche") - 0.75, ["VISITADOR", "ARECHE"], motivo="«José Antonio de Areche, un visitador»: el personaje nuevo y lo que es")
 S.pz("COPIA", "imagen", 1777, -350, 900, 220, "una copia del informe secreto", src=P5 + "libro-manuscrito.png", aspecto=0.75, pie="LA COPIA DE ARECHE", recreacion=True, rot=-3)
 S.pz("RENTAS", "tira", 1777, 80, 900, 460, "más rentas para la Corona", texto="LA META: MÁS RENTAS PARA LA CORONA", sub="SEGÚN QUIROZ · P. 63", tam=27)
 S.hito("h-rebelion-1780", "En mil setecientos ochenta")
